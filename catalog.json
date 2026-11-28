@@ -6427,10 +6427,10 @@
     "v": "1.0",
     "vd": "2026-11-04",
     "sz": 1036228,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/redeg-vita/b71c042dd9e7392bdb48f8b23e6949765d218346b295f60e6854980e160d4ca4.png",
+    "ic": "https://archive.org/download/psvitaalive-redeg-vita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/redeg-vita/4961b9a960d9b773fa61306f343c5287bbbed4cd9aab54c927bcc2245462f44d.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/redeg-vita/411bf8344bc2f43d5d6b7cd10c712bab7ce72792af9289432ed2f6b8703ec545.png"
+      "https://archive.org/download/psvitaalive-redeg-vita/shot_01.png",
+      "https://archive.org/download/psvitaalive-redeg-vita/shot_02.png"
     ],
     "sn": "Orbit",
     "si": "gh:1445132016",
@@ -6445,7 +6445,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/lferrete/redeg-vita/releases/download/v1.0/redeg.vpk",
+        "u": "https://archive.org/download/psvitaalive-redeg-vita/redeg-vita%20v1.0.vpk",
         "rec": true
       }
     ]
@@ -6726,10 +6726,10 @@
     "v": "1.0.3",
     "vd": "2026-11-02",
     "sz": 1741737,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/descent-vita/ef18d18f56e726ad7ccb2e66206d6918007cecbb47c7a663b42ffd44049cf8cb.png",
+    "ic": "https://archive.org/download/psvitaalive-descent-vita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/descent-vita/57e57ae63b7d59c427f81e6f11fd70b56ba938eb7a329bb17482f5fde0bfbc84.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/descent-vita/420a838385998ec2aae1f7eae36d591b80c405f57481276be0cac838476b92a0.png"
+      "https://archive.org/download/psvitaalive-descent-vita/shot_01.png",
+      "https://archive.org/download/psvitaalive-descent-vita/shot_02.png"
     ],
     "sn": "Orbit",
     "si": "gh:1413519935",
@@ -6744,7 +6744,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/KiddRwxSsj/descent-vita/releases/download/1.0.3/Descent1.0.3.vpk",
+        "u": "https://archive.org/download/psvitaalive-descent-vita/descent-vita%20v1.0.3.vpk",
         "rec": true
       }
     ]
