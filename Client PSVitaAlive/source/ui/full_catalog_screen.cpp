@@ -91,6 +91,8 @@ constexpr int FILTER_MODAL_LIST_TOP = FILTER_MODAL_Y + 72;
 // Only active queue frames, and only genuinely slow calls. Each call site
 // owns a separate rate limit; logging never happens for normal frames.
 extern bool gQueueSessionProtection;
+void startAsyncInstallProbe();
+void stopAsyncInstallProbe();
 struct QueueUiSpan {
     const char* label;
     uint64_t& lastLog;
@@ -3483,6 +3485,7 @@ bool FullCatalogScreen::init(){
     }
     state_=UiState{};
     startUx0SnapshotWorker();
+    startAsyncInstallProbe();
     ready_=true;
     diagnostics::log("[UI] initialized");
     return true;
@@ -4166,6 +4169,7 @@ void FullCatalogScreen::drawStorageOverlay() {
 }
 
 void FullCatalogScreen::shutdown(){
+    stopAsyncInstallProbe();
     if(installedDataWorker_>=0){
         sceKernelWaitThreadEnd(installedDataWorker_,nullptr,nullptr);
         sceKernelDeleteThread(installedDataWorker_);
@@ -8964,6 +8968,177 @@ std::string installProbeKey(const std::string& titleId, const std::string& versi
     return titleId + "\n" + version + "\n" + std::to_string(dataRevision);
 }
 
+// Shared read-only filesystem probe. No UI, cache, or queue state is accessed here.
+LocalInstallInfo readHomebrewInstallStatus(const std::string& tid,
+        const std::string& originalTitleId, const std::string& version, uint32_t dataRevision) {
+    LocalInstallInfo info;
+    info.state = LocalInstallState::NotInstalled;
+
+    const std::string candidates[] = {
+        std::string("ux0:app/") + tid,
+        (tid == originalTitleId) ? std::string() : (std::string("ux0:app/") + originalTitleId),
+    };
+
+    std::string paramPath;
+    bool foundAppDir = false;
+    bool hasParam = false;
+
+    for (const std::string&dir : candidates) {
+        if (dir.empty()) continue;
+        SceIoStat dirStat{};
+        if (sceIoGetstat(dir.c_str(), &dirStat) < 0) continue;
+        foundAppDir = true;
+        paramPath = dir + "/sce_sys/param.sfo";
+        SceIoStat paramStat{};
+        hasParam = sceIoGetstat(paramPath.c_str(), &paramStat) >= 0;
+        break;
+    }
+
+    if (!foundAppDir) {
+        info.state = LocalInstallState::NotInstalled;
+    } else {
+        std::string ver;
+        if (hasParam) {
+            if (!readSfoStringKey(paramPath, "APP_VER", ver))
+                readSfoStringKey(paramPath, "VERSION", ver);
+            info.installedVersion = ver;
+        }
+
+        ::psvitaalive::update::UpdateDetectionMeta meta{}; // no catalog signatures yet → fallback policy
+        ::psvitaalive::update::ReceiptEvidence receiptEv{};
+        ::psvitaalive::update::InstallReceipt diskReceipt{};
+        if (::psvitaalive::update::InstalledReleaseTracker::readReceipt(tid, diskReceipt)) {
+            receiptEv.present = true;
+            receiptEv.catalogVersion = diskReceipt.catalogVersion;
+            receiptEv.versionDate = diskReceipt.versionDate;
+            receiptEv.releaseRevision = diskReceipt.releaseRevision;
+            // Phase 1: version receipts without digest are accepted only to confirm
+            // "we installed this catalog version". Older receipts without digest do
+            // not alone force UpdateAvailable (decideInstallState + empty digest).
+            if (diskReceipt.verifyDigest.empty()) {
+                receiptEv.fingerprintMatchesInstalled =
+                    (!diskReceipt.catalogVersion.empty() &&
+                     !version.empty() &&
+                     compareVersionStrings(diskReceipt.catalogVersion, version) == 0);
+            } else {
+                // Digest present but live re-hash not yet wired → treat as unverified.
+                receiptEv.fingerprintMatchesInstalled = false;
+            }
+        }
+        ::psvitaalive::update::FingerprintEvidence fpEv{};
+        ::psvitaalive::update::SfoEvidence sfoEv{};
+        sfoEv.hasAppVer = !ver.empty();
+        sfoEv.appVer = ver;
+
+        const auto decided = ::psvitaalive::update::decideInstallState(
+            true, version, meta, receiptEv, fpEv, sfoEv);
+
+        switch (decided.state) {
+        case ::psvitaalive::update::InstallDetectState::NotInstalled:
+            info.state = LocalInstallState::NotInstalled; break;
+        case ::psvitaalive::update::InstallDetectState::Installed:
+            info.state = LocalInstallState::Installed; break;
+        case ::psvitaalive::update::InstallDetectState::UpdateAvailable:
+            info.state = LocalInstallState::UpdateAvailable; break;
+        case ::psvitaalive::update::InstallDetectState::InstalledUnknown:
+            info.state = LocalInstallState::InstalledUnknown; break;
+        default:
+            info.state = LocalInstallState::InstalledUnknown; break;
+        }
+        if (!decided.installedVersion.empty())
+            info.installedVersion = decided.installedVersion;
+        if (dataRevision > 0) {
+            // Old installs without dr count as revision 0 until Install All
+            // succeeds. Migrate the previous .txt receipt if it exists.
+            info.dataRevision = ::psvitaalive::update::InstalledReleaseTracker::
+                readDataRevision(tid, diskReceipt);
+        }
+    }
+
+    return info;
+}
+
+// Single-flight mailbox: the UI owns the request until Pending is published;
+// the worker owns it until Ready is published. No shared map or blocking UI lock.
+enum class InstallProbeSlot : unsigned { Empty, Pending, Ready };
+struct AsyncInstallProbe {
+    std::atomic<InstallProbeSlot> slot{InstallProbeSlot::Empty};
+    std::atomic<bool> stop{false};
+    SceUID thread = -1;
+    SceUID wake = -1;
+    // Epoch is UI-owned. The worker never reads it; it only reads request data.
+    uint64_t epoch = 0;
+    uint64_t requestEpoch = 0;
+    std::string tid, originalTitleId, version, key;
+    uint32_t dataRevision = 0;
+    LocalInstallInfo result;
+    uint64_t checkedMs = 0;
+};
+AsyncInstallProbe gAsyncInstallProbe;
+
+int asyncInstallProbeWorker(SceSize, void*) {
+    auto& p = gAsyncInstallProbe;
+    while (!p.stop.load(std::memory_order_acquire)) {
+        if (sceKernelWaitSema(p.wake, 1, nullptr) < 0) break;
+        if (p.stop.load(std::memory_order_acquire)) break;
+        if (p.slot.load(std::memory_order_acquire) != InstallProbeSlot::Pending) continue;
+        const uint64_t begin = sceKernelGetProcessTimeWide();
+        p.result = readHomebrewInstallStatus(p.tid, p.originalTitleId, p.version, p.dataRevision);
+        p.checkedMs = sceKernelGetProcessTimeWide() / 1000ULL;
+        const uint64_t elapsedMs = p.checkedMs - begin / 1000ULL;
+        // Separate worker telemetry from QueueUiPerf (which measures UI stalls).
+        if (elapsedMs >= 100)
+            diagnostics::log("[InstallStatusWorker] probe_ms=" + std::to_string(elapsedMs) + " title_id=" + p.tid);
+        p.slot.store(InstallProbeSlot::Ready, std::memory_order_release);
+    }
+    return 0;
+}
+
+void startAsyncInstallProbe() {
+    auto& p = gAsyncInstallProbe;
+    if (p.thread >= 0) return;
+    p.stop.store(false, std::memory_order_relaxed);
+    p.slot.store(InstallProbeSlot::Empty, std::memory_order_relaxed);
+    p.wake = sceKernelCreateSema("PSVAInstallProbeWake", 0, 0, 1, nullptr);
+    if (p.wake < 0) {
+        diagnostics::log("[InstallStatusWorker] semaphore unavailable; passive cache only");
+        return;
+    }
+    p.thread = sceKernelCreateThread("PSVAInstallProbe", asyncInstallProbeWorker,
+        0x10000120, 32 * 1024, 0, 0, nullptr);
+    if (p.thread < 0 || sceKernelStartThread(p.thread, 0, nullptr) < 0) {
+        if (p.thread >= 0) sceKernelDeleteThread(p.thread);
+        sceKernelDeleteSema(p.wake);
+        p.thread = p.wake = -1;
+        diagnostics::log("[InstallStatusWorker] start failed; passive cache only");
+        return;
+    }
+    diagnostics::log("[InstallStatusWorker] started single-flight stack=32768");
+}
+
+void stopAsyncInstallProbe() {
+    auto& p = gAsyncInstallProbe;
+    if (p.thread >= 0) {
+        p.stop.store(true, std::memory_order_release);
+        sceKernelSignalSema(p.wake, 1);
+        sceKernelWaitThreadEnd(p.thread, nullptr, nullptr);
+        sceKernelDeleteThread(p.thread);
+        sceKernelDeleteSema(p.wake);
+        p.thread = p.wake = -1;
+    }
+    p.slot.store(InstallProbeSlot::Empty, std::memory_order_relaxed);
+    ++p.epoch;
+}
+
+void invalidateAsyncInstallProbe() { ++gAsyncInstallProbe.epoch; }
+
+bool queueInstallProbePhaseSafe(const ::psvitaalive::InstallStatus& status, bool pausing) {
+    using I = ::psvitaalive::InstallStatus::State;
+    return !pausing && !status.zipRecoveryAvailable &&
+        (status.state == I::Idle || status.state == I::Paused ||
+         (status.state == I::Downloading && status.stage == "Downloading"));
+}
+
 } // namespace (install-status helpers)
 
 LocalInstallInfo FullCatalogScreen::queryLocalInstall(const CatalogItem& item) {
@@ -9033,89 +9208,8 @@ LocalInstallInfo FullCatalogScreen::queryLocalInstall(const CatalogItem& item) {
     static uint64_t lastLog=0;
     QueueUiSpan perf("install_probe",lastLog);
 
-    LocalInstallInfo info;
-    info.state = LocalInstallState::NotInstalled;
-
-    const std::string candidates[] = {
-        std::string("ux0:app/") + tid,
-        (tid == item.titleId) ? std::string() : (std::string("ux0:app/") + item.titleId),
-    };
-
-    std::string paramPath;
-    bool foundAppDir = false;
-    bool hasParam = false;
-
-    for (const std::string&dir : candidates) {
-        if (dir.empty()) continue;
-        SceIoStat dirStat{};
-        if (sceIoGetstat(dir.c_str(), &dirStat) < 0) continue;
-        foundAppDir = true;
-        paramPath = dir + "/sce_sys/param.sfo";
-        SceIoStat paramStat{};
-        hasParam = sceIoGetstat(paramPath.c_str(), &paramStat) >= 0;
-        break;
-    }
-
-    if (!foundAppDir) {
-        info.state = LocalInstallState::NotInstalled;
-    } else {
-        std::string ver;
-        if (hasParam) {
-            if (!readSfoStringKey(paramPath, "APP_VER", ver))
-                readSfoStringKey(paramPath, "VERSION", ver);
-            info.installedVersion = ver;
-        }
-
-        ::psvitaalive::update::UpdateDetectionMeta meta{}; // no catalog signatures yet → fallback policy
-        ::psvitaalive::update::ReceiptEvidence receiptEv{};
-        ::psvitaalive::update::InstallReceipt diskReceipt{};
-        if (::psvitaalive::update::InstalledReleaseTracker::readReceipt(tid, diskReceipt)) {
-            receiptEv.present = true;
-            receiptEv.catalogVersion = diskReceipt.catalogVersion;
-            receiptEv.versionDate = diskReceipt.versionDate;
-            receiptEv.releaseRevision = diskReceipt.releaseRevision;
-            // Phase 1: version receipts without digest are accepted only to confirm
-            // "we installed this catalog version". Older receipts without digest do
-            // not alone force UpdateAvailable (decideInstallState + empty digest).
-            if (diskReceipt.verifyDigest.empty()) {
-                receiptEv.fingerprintMatchesInstalled =
-                    (!diskReceipt.catalogVersion.empty() &&
-                     !item.version.empty() &&
-                     compareVersionStrings(diskReceipt.catalogVersion, item.version) == 0);
-            } else {
-                // Digest present but live re-hash not yet wired → treat as unverified.
-                receiptEv.fingerprintMatchesInstalled = false;
-            }
-        }
-        ::psvitaalive::update::FingerprintEvidence fpEv{};
-        ::psvitaalive::update::SfoEvidence sfoEv{};
-        sfoEv.hasAppVer = !ver.empty();
-        sfoEv.appVer = ver;
-
-        const auto decided = ::psvitaalive::update::decideInstallState(
-            true, item.version, meta, receiptEv, fpEv, sfoEv);
-
-        switch (decided.state) {
-        case ::psvitaalive::update::InstallDetectState::NotInstalled:
-            info.state = LocalInstallState::NotInstalled; break;
-        case ::psvitaalive::update::InstallDetectState::Installed:
-            info.state = LocalInstallState::Installed; break;
-        case ::psvitaalive::update::InstallDetectState::UpdateAvailable:
-            info.state = LocalInstallState::UpdateAvailable; break;
-        case ::psvitaalive::update::InstallDetectState::InstalledUnknown:
-            info.state = LocalInstallState::InstalledUnknown; break;
-        default:
-            info.state = LocalInstallState::InstalledUnknown; break;
-        }
-        if (!decided.installedVersion.empty())
-            info.installedVersion = decided.installedVersion;
-        if (item.dataRevision > 0) {
-            // Old installs without dr count as revision 0 until Install All
-            // succeeds. Migrate the previous .txt receipt if it exists.
-            info.dataRevision = ::psvitaalive::update::InstalledReleaseTracker::
-                readDataRevision(tid, diskReceipt);
-        }
-    }
+    invalidateAsyncInstallProbe(); // An explicit/newer synchronous result wins.
+    LocalInstallInfo info = readHomebrewInstallStatus(tid, item.titleId, item.version, item.dataRevision);
 
     InstallProbeEntry& entry = cache[key];
     entry.info = info;
@@ -9128,19 +9222,33 @@ LocalInstallInfo FullCatalogScreen::queryLocalInstall(const CatalogItem& item) {
 }
 
 // Populate the same version-aware cache consumed by passive drawing, but
-// outside rendering and only for the currently visible Homebrew. No catalog
-// scan, new worker, or reads during extraction/promotion/verification.
+// asynchronously for currently visible Homebrew. No catalog scan; no new
+// passive requests during extraction/promotion/verification.
 void FullCatalogScreen::refreshVisibleQueueInstallStatus() {
-    using I=::psvitaalive::InstallStatus::State;
-    if(!queueProtected_ || queueVisible_ || gProtectionActive || catalogLoading_ ||
+    auto& p = gAsyncInstallProbe;
+    const bool safe = queueProtected_ && queueInstallProbePhaseSafe(queueStatus_, queuePauseTransition_);
+    // Harvest even if navigation changed or the queue ended. Only publish a
+    // current-generation result obtained in a still-safe queue phase.
+    if (p.slot.load(std::memory_order_acquire) == InstallProbeSlot::Ready) {
+        if (safe && !catalogLoading_ && state_.catalog == CatalogType::Homebrew &&
+            p.requestEpoch == p.epoch && p.result.state != LocalInstallState::Unknown) {
+            auto& entry = installProbeCache()[p.key];
+            entry.info = p.result;
+            entry.checkedMs = p.checkedMs;
+            entry.valid = true;
+            installStatusCache_[p.originalTitleId] = p.result;
+            if (p.tid != p.originalTitleId) installStatusCache_[p.tid] = p.result;
+        }
+        p.slot.store(InstallProbeSlot::Empty, std::memory_order_release);
+    }
+    if(p.thread < 0 || p.slot.load(std::memory_order_acquire) != InstallProbeSlot::Empty ||
+       !queueProtected_ || queueVisible_ || gProtectionActive || catalogLoading_ ||
        installProgressActive_ || storageVisible_ || installedDataVisible_ ||
        keyboard_.active() || state_.mode==UiMode::SETTINGS ||
        state_.catalog!=CatalogType::Homebrew || queuePauseTransition_ ||
        queueStorageContended() || queueStatus_.zipRecoveryAvailable ||
        catalogSwitchCooldownFrames_!=0 || isTransitioning() || verticalNavHeld_)
         return;
-    const bool safe=queueStatus_.state==I::Idle || queueStatus_.state==I::Paused ||
-        (queueStatus_.state==I::Downloading && queueStatus_.stage=="Downloading");
     if(!safe || std::fabs(static_cast<float>(state_.catalogScrollRow)-visualCatalogScroll_)>0.08f)
         return;
     const uint64_t now=sceKernelGetProcessTimeWide(), nowMs=now/1000ULL;
@@ -9168,13 +9276,25 @@ void FullCatalogScreen::refreshVisibleQueueInstallStatus() {
     if(candidate<0)for(int i=first;i<end;++i)if(rank(i)==2){candidate=i;break;}
     if(candidate<0 && rank(selected)==1)candidate=selected;
     if(candidate<0)for(int i=first;i<end;++i)if(rank(i)==1){candidate=i;break;}
-    // One attempt per 250 ms, also subject to the existing shared budget.
-    // Even a denied attempt is paced; drawing remains cache-only.
+    // At most one outstanding request and one submission attempt per 250 ms.
+    // Drawing remains cache-only.
     queueInstallProbeAfterUs_=now+250000ULL;
-    if(candidate>=0)queryLocalInstall(view[candidate]);
+    if(candidate<0)return;
+    const auto& item=view[candidate];
+    p.originalTitleId=item.titleId;
+    p.tid=item.titleId;
+    for(char& ch:p.tid)if(ch>='a' && ch<='z')ch=static_cast<char>(ch-'a'+'A');
+    p.version=item.version;
+    p.dataRevision=item.dataRevision;
+    p.key=installProbeKey(p.tid,p.version,p.dataRevision);
+    p.requestEpoch=p.epoch;
+    p.slot.store(InstallProbeSlot::Pending,std::memory_order_release);
+    if(sceKernelSignalSema(p.wake,1)<0)
+        p.slot.store(InstallProbeSlot::Empty,std::memory_order_release);
 }
 
 void FullCatalogScreen::invalidateInstallStatus(const std::string& titleId) {
+    invalidateAsyncInstallProbe();
     detailGameFilesCheckMs_ = 0;
     installedGameIndex().invalidate();
     if (titleId.empty()) {
@@ -12689,6 +12809,11 @@ void FullCatalogScreen::setQueueFrame(bool protectedSession,bool report,
         const ::psvitaalive::InstallStatus& status,bool waitingSpace,bool invariantBlocked,
         bool waitingNetwork,bool globalPaused,bool pauseTransition) {
     const bool changed=queueProtected_!=protectedSession;
+    // A probe crossing an installer mutation or session boundary is discarded,
+    // even if the worker finishes after the next download starts.
+    if (changed || (queueInstallProbePhaseSafe(queueStatus_, queuePauseTransition_) &&
+                    !queueInstallProbePhaseSafe(status, pauseTransition)))
+        invalidateAsyncInstallProbe();
     const bool newReport=report && !queueReport_;
     queueProtected_=protectedSession; queueReport_=report;
     using TimingState=::psvitaalive::InstallStatus::State;
