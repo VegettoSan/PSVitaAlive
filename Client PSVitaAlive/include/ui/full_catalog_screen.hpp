@@ -243,6 +243,15 @@ private:
     QueueGroupFn queueGroup_;
     QueueActionFn queueAction_;
     ::psvitaalive::InstallStatus queueStatus_;
+    // Session-local active time. Accumulate only intervals owned by a live job;
+    // no disk writes or changes to the native install state.
+    std::unordered_map<uint64_t,uint64_t> queueActiveTimeUs_;
+    uint64_t queueTimingJob_=0,queueTimingSampleUs_=0;
+    uint64_t queueTimingSeconds(uint64_t id) const {
+        const auto it=queueActiveTimeUs_.find(id);
+        return it==queueActiveTimeUs_.end()?0:it->second/1000000ULL;
+    }
+    uint64_t queuePauseTouchJob_=0;
     bool queueProtected_=false,queueReport_=false,queueVisible_=false,queueDetail_=false;
     bool queueWaitingSpace_=false,queueInvariantBlocked_=false,queueConfirmCancel_=false;
     bool queueAwaitRelease_=false,queueTouchDown_=false,queueTouchAwaitRelease_=false;
