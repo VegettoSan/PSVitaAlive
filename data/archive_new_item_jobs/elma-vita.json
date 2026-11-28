@@ -1,0 +1,50 @@
+{
+  "app_id": "elma-vita",
+  "identifier": "psvitaalive-elma-vita",
+  "source_url": "https://github.com/bosshunter/elma-vita/releases/download/v1.1/elma.vpk",
+  "files": {
+    "elma-vita v1.1.vpk": {
+      "size": 574454,
+      "md5": "ab9719ab12ae6f93001d6bf679ac7690",
+      "sha256": "072bf8f85888d1e38cf19c6d98263225997c61d7b39c81f7f2c542ed4a6081b3"
+    },
+    "icon0.png": {
+      "size": 6533,
+      "md5": "b1fd282bdf013b6344517920757e7541",
+      "sha256": "99c12558923b919df1e6a8a5c7a209bf1ac688b37995522253f1ceee7ec23959"
+    },
+    "shot_01.png": {
+      "size": 127637,
+      "md5": "70bd048c59916757a55ca10e35effd89",
+      "sha256": "83fd24fbb9df3147f601f002f952e868045037c867803d866297a159e0b4d13e"
+    },
+    "SOURCES.txt": {
+      "size": 631,
+      "md5": "9db2354737b46cf7df7d47c166ac23d6",
+      "sha256": "96144f32291330f4e1dc0e9818fa7f38bc0d8560e3b514d06446c5cd3be66105"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/elma-vita/99c12558923b919df1e6a8a5c7a209bf1ac688b37995522253f1ceee7ec23959.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/elma-vita/83fd24fbb9df3147f601f002f952e868045037c867803d866297a159e0b4d13e.png": "shot_01.png"
+  },
+  "attempted": [
+    "elma-vita v1.1.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-11-28T16:04:15+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "ELMA00001",
+    "name": "Elasto Mania",
+    "search_title": "Elasto Mania",
+    "version": "1.1",
+    "repo": "bosshunter/elma-vita",
+    "tag": "v1.1",
+    "asset": "elma.vpk",
+    "url": "https://github.com/bosshunter/elma-vita/releases/download/v1.1/elma.vpk",
+    "size": 574454,
+    "sha256": "072bf8f85888d1e38cf19c6d98263225997c61d7b39c81f7f2c542ed4a6081b3",
+    "creator": "bosshunter"
+  }
+}
