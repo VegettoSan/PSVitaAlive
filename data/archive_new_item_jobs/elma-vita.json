@@ -34,7 +34,7 @@
     "shot_01.png",
     "SOURCES.txt"
   ],
-  "status": "CREATING",
+  "status": "PUBLISHED_VERIFIED",
   "created_at": "2026-11-28T16:04:15+00:00",
   "source_spec": {
     "automatic": true,
@@ -49,5 +49,6 @@
     "size": 574454,
     "sha256": "072bf8f85888d1e38cf19c6d98263225997c61d7b39c81f7f2c542ed4a6081b3",
     "creator": "bosshunter"
-  }
+  },
+  "completed_at": "2026-11-28T16:06:54+00:00"
 }

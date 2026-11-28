@@ -16,9 +16,9 @@
   "v": "1.1",
   "vd": "2026-10-21",
   "sz": 574454,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/elma-vita/99c12558923b919df1e6a8a5c7a209bf1ac688b37995522253f1ceee7ec23959.png",
+  "ic": "https://archive.org/download/psvitaalive-elma-vita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/elma-vita/83fd24fbb9df3147f601f002f952e868045037c867803d866297a159e0b4d13e.png"
+    "https://archive.org/download/psvitaalive-elma-vita/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:1425826313",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/bosshunter/elma-vita/releases/download/v1.1/elma.vpk",
+      "u": "https://archive.org/download/psvitaalive-elma-vita/elma-vita%20v1.1.vpk",
       "rec": true
     }
   ]
