@@ -16,10 +16,10 @@
   "v": "pk",
   "vd": "2026-10-04",
   "sz": 2319858,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/amazing-alex-vita/7ce065040448d4021bac1b2a12e441668a059722d29836a7846f7e69fa12cca1.png",
+  "ic": "https://archive.org/download/psvitaalive-amazing-alex-vita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/amazing-alex-vita/3072663a5c5a57d29204549994adcc7afe0aa748b5825c6d03219d3b906117d9.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/amazing-alex-vita/96c322026aefd20c9a750b0d251b27a717ec20908a23f2a8955ad8975a151e62.png"
+    "https://archive.org/download/psvitaalive-amazing-alex-vita/shot_01.png",
+    "https://archive.org/download/psvitaalive-amazing-alex-vita/shot_02.png"
   ],
   "sn": "Orbit",
   "si": "gh:1403894678",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/jwfeniello/Amazing-Alex-Vita/releases/download/vpk/Amazing-Alex-Vita-v0.4.vpk",
+      "u": "https://archive.org/download/psvitaalive-amazing-alex-vita/amazing-alex-vita%20pk--eb3102a6cb586765d01fad32.vpk",
       "rec": true
     }
   ]
