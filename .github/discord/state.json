@@ -1113,6 +1113,9 @@
     "FLYCASTDC": {
       "version": "v.1.1"
     },
+    "FNAF20002": {
+      "version": "1.0.2"
+    },
     "FNAF2VITA": {
       "version": "v.0.3.5"
     },
@@ -2429,6 +2432,9 @@
     },
     "PSVIDENT0": {
       "version": "1.01"
+    },
+    "PSVITAHUB": {
+      "version": "1.0.0"
     },
     "PSVNOVA02": {
       "version": "1.1"
