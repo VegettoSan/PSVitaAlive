@@ -36,7 +36,8 @@
   },
   "attempted": [
     "brucelee-vita v1.0.1.vpk",
-    "icon0.png"
+    "icon0.png",
+    "shot_01.png"
   ],
   "status": "CREATING",
   "created_at": "2026-11-28T16:02:13+00:00",
