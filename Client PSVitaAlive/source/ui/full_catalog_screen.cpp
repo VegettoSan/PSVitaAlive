@@ -9004,7 +9004,7 @@ LocalInstallInfo FullCatalogScreen::queryLocalInstall(const CatalogItem& item) {
     }
     // Fast negative for Homebrew status filters: only actually installed
     // Homebrew need SFO + conservative release decision checks.
-    if (isInstallStateFilter()) {
+    if (isInstallStateFilter() && !queueProtected_) {
         index.refresh();
         if (index.appScanOk && index.liveAreaIds.count(tid) == 0) {
             LocalInstallInfo absent;
@@ -9125,6 +9125,53 @@ LocalInstallInfo FullCatalogScreen::queryLocalInstall(const CatalogItem& item) {
     installStatusCache_[item.titleId] = info;
     if (tid != item.titleId) installStatusCache_[tid] = info;
     return info;
+}
+
+// Populate the same version-aware cache consumed by passive drawing, but
+// outside rendering and only for the currently visible Homebrew. No catalog
+// scan, new worker, or reads during extraction/promotion/verification.
+void FullCatalogScreen::refreshVisibleQueueInstallStatus() {
+    using I=::psvitaalive::InstallStatus::State;
+    if(!queueProtected_ || queueVisible_ || gProtectionActive || catalogLoading_ ||
+       installProgressActive_ || storageVisible_ || installedDataVisible_ ||
+       keyboard_.active() || state_.mode==UiMode::SETTINGS ||
+       state_.catalog!=CatalogType::Homebrew || queuePauseTransition_ ||
+       queueStorageContended() || queueStatus_.zipRecoveryAvailable ||
+       catalogSwitchCooldownFrames_!=0 || isTransitioning() || verticalNavHeld_)
+        return;
+    const bool safe=queueStatus_.state==I::Idle || queueStatus_.state==I::Paused ||
+        (queueStatus_.state==I::Downloading && queueStatus_.stage=="Downloading");
+    if(!safe || std::fabs(static_cast<float>(state_.catalogScrollRow)-visualCatalogScroll_)>0.08f)
+        return;
+    const uint64_t now=sceKernelGetProcessTimeWide(), nowMs=now/1000ULL;
+    if(now<queueInstallProbeAfterUs_ || nowMs<installStatusWarmupUntilMs_)return;
+    const auto& view=catalogView();
+    if(view.empty())return;
+    const int selected=state_.mode==UiMode::FULL_CATALOG?state_.focusIndex:selectedIndex();
+    const bool full=state_.mode==UiMode::FULL_CATALOG;
+    const int first=std::max(0,state_.catalogScrollRow*(full?3:1));
+    const int end=std::min(static_cast<int>(view.size()),first+(full?12:visibleRowsSplit()+1));
+    const auto& cache=installProbeCache();
+    const auto rank=[&](int i) {
+        if(i<0 || i>=static_cast<int>(view.size()) || view[i].titleId.empty() || queuedJobFor(view[i]))return 0;
+        const auto& item=view[i];
+        std::string tid=item.titleId;
+        for(char& ch:tid)if(ch>='a' && ch<='z')ch=static_cast<char>(ch-'a'+'A');
+        const auto it=cache.find(installProbeKey(tid,item.version,item.dataRevision));
+        if(it==cache.end() || !it->second.valid)return 2;
+        const uint64_t ttl=it->second.info.state==LocalInstallState::NotInstalled?4000ULL:8000ULL;
+        return nowMs>=it->second.checkedMs && nowMs-it->second.checkedMs>=ttl?1:0;
+    };
+    int candidate=-1;
+    // A missing selected detail takes precedence over every background card.
+    if(rank(selected)==2)candidate=selected;
+    if(candidate<0)for(int i=first;i<end;++i)if(rank(i)==2){candidate=i;break;}
+    if(candidate<0 && rank(selected)==1)candidate=selected;
+    if(candidate<0)for(int i=first;i<end;++i)if(rank(i)==1){candidate=i;break;}
+    // One attempt per 250 ms, also subject to the existing shared budget.
+    // Even a denied attempt is paced; drawing remains cache-only.
+    queueInstallProbeAfterUs_=now+250000ULL;
+    if(candidate>=0)queryLocalInstall(view[candidate]);
 }
 
 void FullCatalogScreen::invalidateInstallStatus(const std::string& titleId) {
@@ -13828,6 +13875,7 @@ void FullCatalogScreen::draw(){
     protectionServiceMascot();
     updateAnimations();
     advanceInstallFilterScan();
+    refreshVisibleQueueInstallStatus();
     // Settings is image-worker quiet except for its installed-data overlay,
     // which has its own bounded icon residency and no decodes during deletion.
     if((state_.mode!=UiMode::SETTINGS || installedDataVisible_)&&catalogSwitchCooldownFrames_==0) {

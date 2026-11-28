@@ -270,6 +270,8 @@ private:
     void drawHistoryIcon(size_t index,int x,int y,int size);
     bool prepareHistoryIcon(size_t index);
     bool queueStorageContended() const;
+    void refreshVisibleQueueInstallStatus();
+    uint64_t queueInstallProbeAfterUs_=0;
     std::vector<uint64_t> queueDisplayIds_,queuePreviousDisplayIds_;
     uint64_t queueDisplayGeneration_=0,queueReorderUs_=0;
     int queuePreviousScroll_=0;
