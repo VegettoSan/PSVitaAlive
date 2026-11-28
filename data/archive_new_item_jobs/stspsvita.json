@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/stspsvita/dad000d61ecae0e6dde82571989b6f45cb4b998d70bd21485d9c4ee313ef0cb1.png": "shot_01.png"
   },
   "attempted": [
-    "stspsvita v1.0.3.vpk"
+    "stspsvita v1.0.3.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-11-28T22:01:12+00:00",
