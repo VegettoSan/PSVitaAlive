@@ -7,6 +7,7 @@
 #include "diagnostic_logger.hpp"
 #include <psp2/net/netctl.h>
 #include "storage/storage_manager.hpp"
+#include "storage/storage_maintenance.hpp"
 #include "installer/plugin_detector.hpp"
 #include "installer/tai_config_editor.hpp"
 #include "storage/storage_manager.hpp"
@@ -328,6 +329,7 @@ bool InstallController::init() {
     });
     downloads_.setProgressCallback([this](const DownloadProgressEvent& event) {
         if (queueProtectionActive()) {
+            queueTransferPausable_.store(event.state==DownloadState::Downloading,std::memory_order_release);
             const uint64_t hint = std::max(event.total, event.downloaded);
             uint64_t old = queueObservedPayload_.load(std::memory_order_relaxed);
             while (hint > old && !queueObservedPayload_.compare_exchange_weak(
@@ -386,6 +388,7 @@ void InstallController::shutdown() {
         workerThread_ = -1;
     }
     queueProtection_.store(false);
+    storage::StorageMaintenance::setQueueDownloadProtection(false);
     unlockShellDuringJob();
     stopKeepAwakeThread();
     http_.shutdown();
@@ -442,6 +445,9 @@ void InstallController::pollDownloadRecovery() {
         cancelImpl();
         return;
     }
+    // The queue coordinator owns all nonterminal rotation/retry decisions.
+    // Cancellation above remains available for a stopping native worker.
+    if(ownsQueuedStep() && job->queueManaged)return;
     if (job->manualPauseRequested->load(std::memory_order_acquire)) {
         job->pausedForConnectivity = false;
         // A user press racing the worker's final publication must not leave
@@ -523,6 +529,7 @@ bool InstallController::resumeDownloadImpl(bool automatic) {
         resumeJob->state = DownloadState::Paused;
         resumeJob->retainedFailure = true;
         resumeJob->pausedForConnectivity = false;
+        resumeJob->pausedForInternet = false;
         resumeJob->pauseRequested->store(true, std::memory_order_release);
         setStage("Paused");
         setState(InstallStatus::State::Paused, ::psvitaalive::L("NET_PAUSED_KEEP"));
@@ -1208,7 +1215,10 @@ bool InstallController::requestInstall(
         return false;
     }
 
-    if (auto* download=downloads_.findJob(jobId)) download->queueManaged=ownsQueuedStep();
+    if (auto* download=downloads_.findJob(jobId)) {
+        download->queueManaged=ownsQueuedStep();
+        if(ownsQueuedStep())bindQueuedSignals(download);
+    }
     nextSpaceRecoveryPollUs_=0;
     activeJobId_ = jobId;
     activeZipDestination_ = zipDestination;
@@ -1290,6 +1300,7 @@ bool InstallController::beginQueueProtection() {
     // Roll back if either lock cannot be acquired.
     if (installedDataProtectionActive() || !tryLockShell()) return false;
     queueProtection_.store(true, std::memory_order_release);
+    storage::StorageMaintenance::setQueueDownloadProtection(true);
     sceKernelPowerTick(SCE_KERNEL_POWER_TICK_DISABLE_AUTO_SUSPEND);
     sceKernelPowerTick(SCE_KERNEL_POWER_TICK_DISABLE_OLED_OFF);
     sceKernelPowerTick(SCE_KERNEL_POWER_TICK_DISABLE_OLED_DIMMING);
@@ -1299,6 +1310,13 @@ bool InstallController::beginQueueProtection() {
 
 bool InstallController::endQueueProtection(const queue::Session& session) {
     if (session.protectedSession() || ownsQueuedStep() || busy()) return false;
+    cleanupDiscardedSuspended();
+    if(!suspendedDownloads_.empty()) {
+        // Never delete an unexpected checkpoint just to release the shell.
+        diagnostics::log("[Queue] leftover suspended records retained on disk");
+        suspendedDownloads_.clear();
+    }
+    storage::StorageMaintenance::setQueueDownloadProtection(false);
     if (queueProtection_.exchange(false, std::memory_order_acq_rel))
         unlockShellDuringJob();
     return true;
@@ -1307,6 +1325,7 @@ bool InstallController::endQueueProtection(const queue::Session& session) {
 queue::Snapshot InstallController::captureQueueSnapshot(const queue::Session& session) {
     queue::Snapshot out;
     out.generation = session.generation();
+    if(!ownsQueuedStep() && !busy())cleanupDiscardedSuspended();
     // Read only physically written prefixes published by the HTTP worker.
     // A reset epoch invalidates credit across truncate/retry/merge/cleanup.
     queue::Bytes stable{};
@@ -1366,6 +1385,47 @@ queue::Snapshot InstallController::captureQueueSnapshot(const queue::Session& se
                 live=queueLiveStaging_.sample(); useLiveCredit=true;
             }
         }
+    }
+    // Suspended records are immutable while another worker runs. Never read
+    // DownloadManager's vector here: that worker may erase its completed job.
+    for(const auto& entry:suspendedDownloads_) {
+        const auto* j=session.find(entry.job);
+        if(entry.discard || !j || j->state!=queue::State::Waiting || !j->suspended ||
+           entry.step!=j->nextStep || entry.step>=j->steps.size())continue;
+        const auto& step=j->steps[entry.step];
+        StorageManager storage;
+        const auto parts=parallelSavedBytes(entry.temporaryPath);
+        const auto serial=storage.fileSize(entry.temporaryPath);
+        const uint64_t physical=parts?parts:(serial>0?static_cast<uint64_t>(serial):0);
+        queue::Bytes credit{};
+        credit[0]=std::min(std::min(physical,entry.savedBytes),entry.payloadBound);
+        queue::Space revised;
+        const queue::Space* revision=nullptr;
+        if(entry.payloadBound>step.expectedBytes) {
+            queue::Job draft;draft.appId=j->appId;draft.titleId=j->titleId;
+            draft.steps.push_back(step);
+            draft.steps.front().state=queue::State::Waiting;
+            draft.steps.front().expectedBytes=entry.payloadBound;
+            if(!j->routing.matches(settings_) || prepareQueuedJob(draft)!=QueuePlan::Ready ||
+                draft.steps.front().component!=step.component || draft.steps.front().destination!=step.destination ||
+                (draft.exclusiveTail && !j->exclusiveTail))continue;
+            revised=draft.steps.front().space;revision=&revised;
+        }
+        auto space=queue::remainingGroupSpace(*j,credit,revision);
+        if(!queue::validSpace(space))continue;
+        if(!entry.step) {
+            auto originalCredit=credit;
+            for(size_t m=0;m<originalCredit.size();++m)
+                originalCredit[m]=std::min(originalCredit[m],j->admissionSpace.peak[m]);
+            const auto original=queue::creditStaging(j->admissionSpace,originalCredit);
+            if(!queue::validSpace(original))continue;
+            for(size_t m=0;m<space.peak.size();++m) {
+                space.peak[m]=std::max(space.peak[m],original.peak[m]);
+                space.retained[m]=std::max(space.retained[m],original.retained[m]);
+            }
+        }
+        space.peak[0]=std::max(space.peak[0],entry.spaceRetryNeed);
+        if(queue::validSpace(space))out.pendingRemaining.push_back({entry.job,entry.step,space});
     }
     const char* mounts[] = {"ux0:", "uma0:", "ur0:", "imc0:", "xmc0:"};
     static_assert(sizeof(mounts)/sizeof(mounts[0])==static_cast<size_t>(queue::Mount::Count),"mount table");
@@ -1562,6 +1622,8 @@ bool InstallController::startQueuedStep(const queue::Session& session, queue::To
         if(size!=step.expectedBytes)return false;
     }
     queuedToken_ = token;
+    queueTransferPausable_.store(false,std::memory_order_release);
+    bindQueuedSignals(nullptr);
     queueLiveStaging_.reset();
     queueObservedPayload_.store(0, std::memory_order_release);
     queuedDispatching_ = true;
@@ -1577,6 +1639,12 @@ bool InstallController::startQueuedStep(const queue::Session& session, queue::To
     setTitleId(""); setInstallPath(""); setStage("Preparing");
     setPendingCatalogMeta(job.appId, job.version, job.versionDate,
                           job.releaseRevision, job.titleId);
+    if(job.suspended) {
+        const bool restored=restoreSuspended(job,token);
+        queuedDispatching_=false;
+        if(!restored) {queuedToken_={};setStage("Idle");setState(InstallStatus::State::Idle,"Ready");}
+        return restored;
+    }
     const bool started = !step.savedZipPath.empty()
         ?requestSavedZipExtraction(job.appId,job.titleId,step.savedZipPath)
         :requestInstall(step.url, step.fileName, step.destination,
@@ -1591,11 +1659,124 @@ bool InstallController::startQueuedStep(const queue::Session& session, queue::To
     return true;
 }
 
+void InstallController::bindQueuedSignals(DownloadJob* job) {
+    queuedPauseFlag_=job?job->pauseRequested:nullptr;
+    queuedManualFlag_=job?job->manualPauseRequested:nullptr;
+    queuedCancelFlag_=job?job->cancelRequested:nullptr;
+}
+void InstallController::discardSuspended(uint64_t id) {
+    for(auto& entry:suspendedDownloads_)if(entry.job==id)entry.discard=true;
+    // Never erase/move DownloadManager jobs while the active worker uses one.
+    if(!ownsQueuedStep() && !busy())cleanupDiscardedSuspended();
+}
+void InstallController::cleanupDiscardedSuspended() {
+    if(ownsQueuedStep() || !workerDone_.load(std::memory_order_acquire) || busy())return;
+    if(workerThread_>=0) {
+        sceKernelWaitThreadEnd(workerThread_,nullptr,nullptr);
+        sceKernelDeleteThread(workerThread_);workerThread_=-1;
+    }
+    for(auto it=suspendedDownloads_.begin();it!=suspendedDownloads_.end();) {
+        if(!it->discard){++it;continue;}
+        const bool ok=downloads_.cleanupCompletedJob(it->downloadId);
+        if(!ok)diagnostics::log("[Queue] cancelled staging cleanup incomplete; physical bytes still charged");
+        it=suspendedDownloads_.erase(it);
+    }
+}
+bool InstallController::restoreSuspended(const queue::Job& job,queue::Token token) {
+    if(!workerDone_.load(std::memory_order_acquire))return false;
+    if(workerThread_>=0) {
+        sceKernelWaitThreadEnd(workerThread_,nullptr,nullptr);
+        sceKernelDeleteThread(workerThread_);workerThread_=-1;
+    }
+    const auto it=std::find_if(suspendedDownloads_.begin(),suspendedDownloads_.end(),[&](const auto& entry){
+        return !entry.discard && entry.job==job.id && entry.step==token.step;
+    });
+    if(it==suspendedDownloads_.end())return false;
+    auto* download=downloads_.findJob(it->downloadId);
+    const auto& step=job.steps[token.step];
+    if(!download || download->state!=DownloadState::Paused || download->url!=step.url ||
+        download->temporaryPath!=it->temporaryPath || download->cancelRequested->load())return false;
+    activeJobId_=it->downloadId;activeDisplayTitle_=it->displayTitle;
+    activeFileName_=step.fileName;activeZipDestination_=step.destination;
+    activeZrif_=step.zrif;activeContentId_=step.contentId;activeLinkType_=step.linkType;
+    activePluginSection_=step.pluginSection;activePluginLine_=step.pluginLine;
+    activeBgdlJob_=false;savedZipMode_=false;
+    installCancelRequested_.store(false,std::memory_order_release);
+    queueObservedPayload_.store(it->payloadBound,std::memory_order_release);
+    bindQueuedSignals(download);
+    download->manualPauseRequested->store(false,std::memory_order_release);
+    current_.store(download->downloadedSize);total_.store(download->expectedSize);speed_.store(0);
+    setFileName(step.fileName.c_str());setStage("Paused");
+    setState(InstallStatus::State::Paused,::psvitaalive::L("DOWNLOAD_PAUSED_NOTE"));
+    suspendedDownloads_.erase(it);
+    // Failure to create a worker, link loss, or a fresh capacity check
+    // leaves the native job paused. The next tick can suspend it again.
+    resumeDownloadImpl(true);
+    return true;
+}
+bool InstallController::suspendQueuedStep(queue::Session& session,const QueuedInstallObservation& observation,
+        uint64_t nowUs,bool manual,bool global,bool linkReady,queue::Hold& reason) {
+    using S=InstallStatus::State;
+    const auto token=observation.token;
+    if(!ownsQueuedStep() || !(queuedToken_==token) || !(session.activeToken()==token) ||
+       session.cancelRequested() || installCancelRequested_.load(std::memory_order_acquire) ||
+       !workerDone_.load(std::memory_order_acquire) || zipRecoveryAvailable_.load() ||
+       observation.status.state!=static_cast<S>(state_.load()))return false;
+    const auto* job=session.find(token.job);
+    if(!job || token.step>=job->steps.size())return false;
+    if(observation.status.state==S::Failed && activeJobId_.empty() &&
+       (observation.status.stage=="Network" || observation.status.stage=="Space")) {
+        reason=observation.status.stage=="Network"?queue::Hold::Network:queue::Hold::Space;
+        if(!session.deferUnstarted(token,reason,nowUs))return false;
+        queuedAcknowledging_=true;acknowledgeResult();queuedAcknowledging_=false;
+        queuedToken_={};bindQueuedSignals(nullptr);return true;
+    }
+    if(observation.status.state!=S::Paused || activeJobId_.empty() ||
+        job->steps[token.step].component==queue::Component::SystemPackage ||
+        job->steps[token.step].component==queue::Component::SavedZip)return false;
+    if(workerThread_>=0) {
+        sceKernelWaitThreadEnd(workerThread_,nullptr,nullptr);
+        sceKernelDeleteThread(workerThread_);workerThread_=-1;
+    }
+    auto* download=downloads_.findJob(activeJobId_);
+    if(!download || download->state!=DownloadState::Paused || download->cancelRequested->load())return false;
+    if(manual)reason=queue::Hold::Manual;
+    else if(global && download->manualPauseRequested->load())reason=queue::Hold::None;
+    else if(download->pausedForSpace)reason=queue::Hold::Space;
+    else if(!linkReady || downloadPreflightStatusKey(queryLinkConnectivity()) || download->pausedForInternet)
+        reason=queue::Hold::Network;
+    else if(download->pausedForConnectivity)reason=queue::Hold::Retry;
+    else if(download->retainedFailure)reason=queue::Hold::Exhausted;
+    else reason=queue::Hold::Manual;
+    SuspendedDownload entry;
+    entry.job=token.job;entry.step=token.step;entry.downloadId=activeJobId_;
+    entry.temporaryPath=download->temporaryPath;entry.displayTitle=activeDisplayTitle_;
+    entry.savedBytes=download->downloadedSize;
+    entry.payloadBound=std::max(std::max(download->expectedSize,job->steps[token.step].expectedBytes),
+        queueObservedPayload_.load(std::memory_order_acquire));
+    entry.spaceRetryNeed=download->spaceRetryNeed;
+    if(!session.suspend(token,reason,true,entry.savedBytes,download->expectedSize,nowUs))return false;
+    reason=session.find(token.job)->hold;
+    suspendedDownloads_.push_back(std::move(entry));
+    activeJobId_.clear();activeZrif_.clear();activeContentId_.clear();
+    queuedToken_={};queuedSavedZipPath_.clear();bindQueuedSignals(nullptr);
+    queueTransferPausable_.store(false,std::memory_order_release);queueLiveStaging_.reset();
+    current_.store(0);total_.store(0);speed_.store(0);
+    setStage("Idle");setState(S::Idle,::psvitaalive::L(::psvitaalive::TextId::InstMsgReady));
+    diagnostics::log("[Queue] suspended job="+std::to_string(token.job)+" reason="+std::to_string(static_cast<int>(reason)));
+    return true;
+}
 bool InstallController::pauseQueuedStep(queue::Token token) {
-    // UI availability is not a safety barrier. Recheck the native phase
-    // so a late button edge cannot request a pause during finalization.
-    return ownsQueuedStep() && queuedToken_ == token &&
-        std::strcmp(stage_,"Downloading")==0 && pauseDownloadImpl();
+    // Stable shared flags are bound before worker launch. The main thread
+    // never inspects or searches the worker's movable DownloadJob vector.
+    if(!ownsQueuedStep() || !(queuedToken_==token) ||
+       static_cast<InstallStatus::State>(state_.load())!=InstallStatus::State::Downloading ||
+       !queueTransferPausable_.load(std::memory_order_acquire) ||
+       workerDone_.load(std::memory_order_acquire) || !queuedPauseFlag_ || !queuedManualFlag_ ||
+       !queuedCancelFlag_ || queuedCancelFlag_->load(std::memory_order_acquire))return false;
+    if(queuedManualFlag_->exchange(true,std::memory_order_acq_rel))return false;
+    queuedPauseFlag_->store(true,std::memory_order_release);
+    return true;
 }
 
 bool InstallController::resumeQueuedStep(queue::Token token) {
@@ -1670,6 +1851,8 @@ bool InstallController::settleQueuedStep(queue::Session& session, const QueuedIn
     acknowledgeResult();
     queuedAcknowledging_ = false;
     queuedToken_ = {};
+    bindQueuedSignals(nullptr);
+    queueTransferPausable_.store(false,std::memory_order_release);
     queuedSavedZipPath_.clear();
     return true;
 }
@@ -2066,6 +2249,7 @@ int InstallController::workerMain() {
     }
 
     const bool downloaded = downloads_.processQueue();
+    queueTransferPausable_.store(false,std::memory_order_release);
     DownloadJob* job = downloads_.findJob(activeJobId_);
     if (!downloaded && job && job->state == DownloadState::Paused) {
         current_.store(job->downloadedSize);

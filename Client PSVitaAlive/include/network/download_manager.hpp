@@ -53,6 +53,7 @@ struct DownloadJob {
     // Only native queue requests opt into nonterminal capacity blockage.
     bool queueManaged = false;
     bool pausedForSpace = false;
+    bool pausedForInternet = false; // corroborated link loss or no HTTP response from independent probes
     uint64_t spaceRetryNeed = 0; // minimum additional ux0 bytes observed by HTTP preflight
     InstallSpaceMode spaceMode = InstallSpaceMode::DirectPackage; // runtime preflight only
     // Shared atomic remains stable when DownloadJob objects are copied/moved.

@@ -42,6 +42,9 @@ struct UsageSnapshot {
 class StorageMaintenance {
 public:
     static UsageSnapshot scan(bool includeReadOnlyCache = true, bool includeSavedZip = true);
+    // While the queue owns downloads, exclude all native job directories
+    // from cleanup inventory and its fresh deletion authorization.
+    static void setQueueDownloadProtection(bool protectedSession);
     // Refuses to delete a path that no longer appears in a fresh owned-file scan.
     static bool removeSelected(const UsageItem& selected, std::atomic<uint64_t>* removedEntries=nullptr);
     // Remove abandoned temporary work, never saved ZIPs or unknown user files.

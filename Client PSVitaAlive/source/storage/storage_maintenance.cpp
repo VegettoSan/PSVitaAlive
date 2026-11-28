@@ -181,7 +181,9 @@ void scanSaved(UsageSnapshot& snap,bool measureSizes) {
         }
     }
 }
+std::atomic<bool> queueDownloadProtected{false};
 void scanJobs(UsageSnapshot& snap,bool measureSizes) {
+    if(queueDownloadProtected.load(std::memory_order_acquire))return;
     StorageManager st;
     for(const auto& name:entries(kJobs)) {
         if(!starts(name,"job_")) continue;
@@ -232,6 +234,9 @@ UsageSnapshot scanInventory(bool includeReadOnlyCache, bool includeSavedZip,bool
 }
 } // namespace
 
+void StorageMaintenance::setQueueDownloadProtection(bool protectedSession) {
+    queueDownloadProtected.store(protectedSession,std::memory_order_release);
+}
 UsageSnapshot StorageMaintenance::scan(bool includeReadOnlyCache, bool includeSavedZip) {
     return scanInventory(includeReadOnlyCache,includeSavedZip,true);
 }

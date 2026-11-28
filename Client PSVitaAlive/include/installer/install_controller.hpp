@@ -138,6 +138,9 @@ public:
     bool pauseQueuedStep(queue::Token token);
     bool resumeQueuedStep(queue::Token token);
     bool queuedResumeCapacityDenied() const { return queuedResumeCapacityDenied_; }
+    bool suspendQueuedStep(queue::Session& session,const QueuedInstallObservation& observation,
+                           uint64_t nowUs,bool manual,bool global,bool linkReady,queue::Hold& reason);
+    void discardSuspended(uint64_t id);
     bool resolveQueuedZip(queue::Token token, bool keep, std::string* savedPath=nullptr);
     bool ownsQueuedStep() const { return queuedToken_.job != 0; }
 
@@ -162,6 +165,18 @@ private:
     std::atomic<uint64_t> queueObservedPayload_{0};
     queue::LiveStaging queueLiveStaging_;
     queue::Token queuedToken_{};
+    struct SuspendedDownload {
+        uint64_t job=0;size_t step=0;
+        std::string downloadId,temporaryPath,displayTitle;
+        uint64_t savedBytes=0,payloadBound=0,spaceRetryNeed=0;
+        bool discard=false;
+    };
+    std::vector<SuspendedDownload> suspendedDownloads_;
+    std::atomic<bool> queueTransferPausable_{false};
+    std::shared_ptr<std::atomic<bool>> queuedPauseFlag_,queuedManualFlag_,queuedCancelFlag_;
+    void bindQueuedSignals(DownloadJob* job);
+    void cleanupDiscardedSuspended();
+    bool restoreSuspended(const queue::Job& job,queue::Token token);
     bool queuedDispatching_=false;
     bool queuedAcknowledging_=false;
     bool queuedResolving_=false;

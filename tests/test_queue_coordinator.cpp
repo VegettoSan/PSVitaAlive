@@ -58,6 +58,8 @@ struct FakeBackend {
         if(!allowCancel || !(t==owner)) return false;
         ++cancels; return true;
     }
+    bool suspendQueuedStep(Session&,const FakeObservation&,uint64_t,bool,bool,bool,Hold&) { return false; }
+    void discardSuspended(uint64_t) {}
     bool pauseQueuedStep(Token t) { return t==owner; }
     bool resumeQueuedStep(Token t) { return t==owner; }
     bool resolveQueuedZip(Token t,bool keep,std::string* path) {
@@ -121,7 +123,7 @@ int main() {
         assert(q.submit(makeJob("B"),true).code==SubmitCode::Accepted);
         assert(q.cancel(q.session().jobs()[1].id) && b.cancels==0);
         assert(!q.pause({token.job,token.serial+1,token.step}));
-        assert(q.pause(token) && q.resume(token));
+        assert(q.pause(token) && !q.resume(token)); // transition is not yet settled
         b.status.terminal=true; b.status.needsReboot=true; b.allowSettle=false;
         assert(q.tick(true,31).state==TickState::Running && b.locked);
         b.allowSettle=true;

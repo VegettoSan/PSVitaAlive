@@ -271,6 +271,7 @@ bool DownloadManager::runJob(DownloadJob& job) {
     bool sizeLimitHit = false;
     bool diskSpaceHit = false;
     job.pausedForSpace = false;
+    job.pausedForInternet = false;
     job.spaceRetryNeed = 0;
     bool remoteTotalKnown = false;
     uint64_t headerCheckedTotal = 0;
@@ -410,6 +411,24 @@ bool DownloadManager::runJob(DownloadJob& job) {
     auto finishPaused = [&]() -> bool {
         job.pausedForConnectivity = automaticNetworkPause &&
             !job.manualPauseRequested->load(std::memory_order_acquire) && !job.retainedFailure;
+        if(job.queueManaged && job.pausedForConnectivity) {
+            job.pausedForInternet=downloadPreflightStatusKey(queryLinkConnectivity())!=nullptr;
+            // NetCtl only proves association. On a transport failure without
+            // HTTP response, check two already-used public service hosts on
+            // this same worker. Any HTTP response proves some connectivity.
+            // A dual failure is treated as suspected WAN outage, not proof.
+            if(!job.pausedForInternet && job.lastHttpStatus==0 &&
+                !job.cancelRequested->load(std::memory_order_acquire)) {
+                std::string etag,modified;
+                http_.fetchRemoteValidators("https://api.github.com/",etag,modified);
+                const bool githubReachable=http_.lastStatusCode()>0;
+                if(!githubReachable && !job.cancelRequested->load(std::memory_order_acquire) &&
+                    !job.manualPauseRequested->load(std::memory_order_acquire)) {
+                    http_.fetchRemoteValidators("https://archive.org/",etag,modified);
+                    job.pausedForInternet=http_.lastStatusCode()==0;
+                }
+            }
+        }
         activeJobId_.clear();
         // HttpClient has returned and flushed its serial buffer. Preserve the
         // actual file length (not an unflushed progress counter) for Range resume.

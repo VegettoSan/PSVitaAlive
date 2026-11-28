@@ -14,7 +14,7 @@ struct SubmitResult {
     Admission admission=Admission::Invalid;
 };
 enum class TickState { Idle, WaitingBarrier, WaitingSpace, Running, ZipDecision,
-                       Settled, StartFailed, Finished, InvariantBlocked };
+                       Settled, StartFailed, Finished, InvariantBlocked, Suspended, WaitingPause, WaitingNetwork };
 struct TickEvent {
     TickState state=TickState::Idle;
     uint64_t job=0;
@@ -48,6 +48,29 @@ public:
         return failed;
     }
     static constexpr uint64_t capacityRetryIntervalUs=15000000ULL;
+    bool globalPaused() const { return globalPaused_; }
+    bool pauseTransition() const { return manualPauseToken_.job || globalPauseToken_.job; }
+    bool setGlobalPaused(bool paused) {
+        if(!engaged_ || reportReady_ || !session_.protectedSession())return false;
+        globalPaused_=paused;return true;
+    }
+    bool pauseWaiting(uint64_t id) {
+        if(!session_.setManualHold(id,true))return false;
+        clearCapacityBlock();return true;
+    }
+    bool resumeWaiting(uint64_t id,uint64_t nowUs) {
+        if(!session_.setManualHold(id,false))return false;
+        const auto snap=backend_.captureQueueSnapshot(session_);
+        const auto result=session_.pendingCapacity(id,snap);
+        if(result==Dispatch::NoSpace || result==Dispatch::UnknownSpace) {
+            session_.holdForSpace(id,nowUs);
+            manualCapacityFailure_=true;
+        } else {
+            clearCapacityBlock();
+            if(!session_.activeToken().job)manualCapacityRetry_=true;
+        }
+        return true;
+    }
     // Optional durable checkpoint barrier: invoked after claim and before
     // the native worker can mutate disk. A failed save aborts this group.
     void setBeforeStart(std::function<bool(const Session&)> callback) { beforeStart_=std::move(callback); }
@@ -84,7 +107,11 @@ public:
     // Once per rendered frame, in place of legacy status() polling whenever
     // protectedSession() is true. A step launch and its first poll never
     // happen in the same tick, preserving BGDL's presentation contract.
-    TickEvent tick(bool externalReady,uint64_t nowUs) {
+    TickEvent tick(bool externalReady,uint64_t nowUs,bool linkReady=true) {
+        if(linkReady && !lastLinkReady_) {
+            networkRetryAtUs_=0;networkBackoffUs_=10000000ULL;session_.networkRestored();
+        }
+        lastLinkReady_=linkReady;
         if(!engaged_) {
             if(gateHeld_ && !releaseEmpty()) return {TickState::InvariantBlocked};
             if(hadJobs_) {
@@ -105,6 +132,8 @@ public:
         if(token.job) {
             if(!backend_.ownsQueuedStep()) return {TickState::InvariantBlocked,token.job,token.step};
             backend_.pollDownloadRecovery();
+            if(globalPaused_ && !pauseTransition() && !session_.cancelRequested() &&
+                backend_.pauseQueuedStep(token))globalPauseToken_=token;
             observed_=backend_.pollQueuedStep();
             if(!(observed_.token==token))
                 return {TickState::InvariantBlocked,token.job,token.step};
@@ -122,8 +151,23 @@ public:
                 }
                 return {TickState::ZipDecision,token.job,token.step};
             }
+            Hold reason=Hold::None;
+            if(backend_.suspendQueuedStep(session_,observed_,nowUs,manualPauseToken_==token,
+                    globalPauseToken_==token,linkReady,reason)) {
+                observed_={}; recoveryToken_={}; manualPauseToken_={};globalPauseToken_={};
+                clearCapacityBlock();
+                if(reason==Hold::Network) {
+                    networkRetryAtUs_=saturatingSpaceAdd(nowUs,networkBackoffUs_);
+                    networkBackoffUs_=networkBackoffUs_>=30000000ULL?60000000ULL:networkBackoffUs_*2;
+                } else if(reason!=Hold::Manual && reason!=Hold::Space) {
+                    networkRetryAtUs_=0;networkBackoffUs_=10000000ULL;
+                }
+                return {TickState::Suspended,token.job,token.step};
+            }
             if(backend_.settleQueuedStep(session_,observed_)) {
-                observed_={}; recoveryToken_={}; clearCapacityBlock();
+                observed_={}; recoveryToken_={};manualPauseToken_={};globalPauseToken_={};
+                networkRetryAtUs_=0;networkBackoffUs_=10000000ULL;
+                session_.wakeCapacity();clearCapacityBlock();
                 // The caller consumes terminal result/receipt events before
                 // the next tick claims another worker.
                 return {TickState::Settled,token.job,token.step};
@@ -133,6 +177,16 @@ public:
         if(backend_.ownsQueuedStep()) return {TickState::InvariantBlocked};
         if(!externalReady || !catalog_.installSessionQuiescent() ||
            !backend_.canStartQueuedStep()) return {TickState::WaitingBarrier};
+        if(globalPaused_)return {TickState::WaitingPause};
+        if(manualCapacityRetry_)session_.wakeCapacity();
+        const bool networkAllowed=linkReady && (!networkRetryAtUs_ || nowUs>=networkRetryAtUs_);
+        const auto readiness=session_.dispatchReadiness(nowUs,networkAllowed);
+        if(readiness==Dispatch::Network)return {TickState::WaitingNetwork};
+        if(readiness==Dispatch::Paused)return {TickState::WaitingPause};
+        if(readiness==Dispatch::NoSpace) {
+            if(blocked_==Dispatch::Nothing){blocked_=Dispatch::NoSpace;capacityCheckedUs_=nowUs;}
+            return {TickState::WaitingSpace,0,0,blocked_};
+        }
         // Keep the blocked jobs intact. Probe at a bounded cadence, or on
         // explicit retry/queue mutation. The external barrier above protects
         // storage maintenance and native ownership even at the retry deadline.
@@ -140,7 +194,7 @@ public:
            nowUs>=capacityCheckedUs_ && nowUs-capacityCheckedUs_<capacityRetryIntervalUs)
             return {TickState::WaitingSpace,0,0,blocked_};
         const auto snapshot=backend_.captureQueueSnapshot(session_);
-        const auto start=session_.claim(snapshot,true);
+        const auto start=session_.claim(snapshot,true,nowUs,networkAllowed);
         if(start.status==Dispatch::NoSpace || start.status==Dispatch::UnknownSpace) {
             blocked_=start.status;
             capacityCheckedUs_=nowUs;
@@ -151,6 +205,9 @@ public:
         clearCapacityBlock();
         if(start.status!=Dispatch::Started) return {TickState::WaitingBarrier,0,0,start.status};
         if(beforeStart_ && !beforeStart_(session_)) {
+            const auto* job=session_.find(start.token.job);
+            if(job && job->suspended && session_.deferUnstarted(start.token,Hold::Exhausted,nowUs))
+                return {TickState::Suspended,start.token.job,start.token.step};
             session_.cancel(start.token.job);
             if(!session_.settle(start.token,Outcome::Failed,true,false,"Queue checkpoint write failed"))
                 return {TickState::InvariantBlocked,start.token.job,start.token.step};
@@ -159,6 +216,9 @@ public:
         if(!backend_.startQueuedStep(session_,start.token)) {
             // The native contract returns false only before taking ownership.
             if(backend_.ownsQueuedStep()) return {TickState::InvariantBlocked,start.token.job,start.token.step};
+            const auto* job=session_.find(start.token.job);
+            if(job && job->suspended && session_.deferUnstarted(start.token,Hold::Exhausted,nowUs))
+                return {TickState::Suspended,start.token.job,start.token.step};
             if(!session_.settle(start.token,Outcome::Failed,true,false,"Could not start queued step"))
                 return {TickState::InvariantBlocked,start.token.job,start.token.step};
             return {TickState::StartFailed,start.token.job,start.token.step};
@@ -170,16 +230,20 @@ public:
         if(token.job==id && id!=0) {
             if(session_.cancelRequested() || !backend_.cancelQueuedStep(token)) return false;
         }
+        const auto* job=session_.find(id);
+        const bool suspended=job && job->suspended && token.job!=id;
         if(!session_.cancel(id)) return false;
-        clearCapacityBlock();
+        if(suspended)backend_.discardSuspended(id);
+        session_.wakeCapacity();clearCapacityBlock();
         return true;
     }
     bool pause(Token token) {
-        return token.job && token==session_.activeToken() &&
-            !session_.cancelRequested() && backend_.pauseQueuedStep(token);
+        if(!token.job || !(token==session_.activeToken()) || pauseTransition() ||
+            session_.cancelRequested() || !backend_.pauseQueuedStep(token))return false;
+        manualPauseToken_=token;return true;
     }
     bool resume(Token token) {
-        return token.job && token==session_.activeToken() &&
+        return token.job && token==session_.activeToken() && !pauseTransition() && !globalPaused_ &&
             !session_.cancelRequested() && backend_.resumeQueuedStep(token);
     }
     bool resolveZip(Token token,bool keep,std::string* savedPath=nullptr) {
@@ -197,7 +261,8 @@ public:
     }
     bool acknowledgeReport() {
         if(!reportReady_ || protectedSession() || !session_.clearFinished()) return false;
-        reportReady_=false; return true;
+        reportReady_=false;globalPaused_=false;networkRetryAtUs_=0;networkBackoffUs_=10000000ULL;
+        manualPauseToken_={};globalPauseToken_={};clearCapacityBlock();return true;
     }
 private:
     void clearCapacityBlock() {
@@ -226,6 +291,9 @@ private:
     Dispatch blocked_=Dispatch::Nothing;
     uint64_t capacityCheckedUs_=0;
     bool manualCapacityRetry_=false,manualCapacityFailure_=false;
+    bool globalPaused_=false,lastLinkReady_=true;
+    Token manualPauseToken_{},globalPauseToken_{};
+    uint64_t networkRetryAtUs_=0,networkBackoffUs_=10000000ULL;
     Token recoveryToken_{};
     uint64_t recoverySince_=0;
     bool autoKeepAttempted_=false;

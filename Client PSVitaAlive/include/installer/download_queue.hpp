@@ -335,16 +335,55 @@ public:
     Dispatch dispatchReadiness(uint64_t nowUs,bool linkReady) const {
         if(active_.job)return Dispatch::Busy;
         if(!protectedSession())return Dispatch::Nothing;
-        bool held=false,offline=false;
+        bool held=false,offline=false,spaceHeld=false;
         for(const auto& j:jobs_) {
             if(owner_ && j.id!=owner_)continue;
             if(j.state!=State::Waiting && j.state!=State::Running)continue;
             if(j.nextStep>=j.steps.size())continue;
-            if(!eligible(j,nowUs)) {held=true;continue;}
+            if(!eligible(j,nowUs)) {held=true;spaceHeld=spaceHeld||j.hold==Hold::Space;continue;}
             if(!linkReady && j.steps[j.nextStep].savedZipPath.empty()) {offline=true;continue;}
             return Dispatch::Started;
         }
-        return offline?Dispatch::Network:held?Dispatch::Paused:Dispatch::Nothing;
+        return offline?Dispatch::Network:spaceHeld?Dispatch::NoSpace:held?Dispatch::Paused:Dispatch::Nothing;
+    }
+    bool deferUnstarted(Token token,Hold reason,uint64_t nowUs) {
+        if(!token.job || !(token==active_) || cancel_)return false;
+        auto* j=mutableJob(token.job);
+        if(!j || j->nextStep!=token.step || token.step>=j->steps.size())return false;
+        j->steps[token.step].state=State::Waiting; j->state=State::Waiting;
+        j->hold=reason;j->resumePriority=reason==Hold::Network;
+        j->retryAtUs=reason==Hold::Space?saturatingSpaceAdd(nowUs,15000000ULL):0;
+        owner_=0;active_={};++generation_;return true;
+    }
+    Dispatch pendingCapacity(uint64_t id,const Snapshot& snapshot) const {
+        const auto* j=find(id);
+        if(!j || j->state!=State::Waiting || snapshot.generation!=generation_)return Dispatch::Stale;
+        const auto space=pendingSpace(*j,snapshot);
+        if(!snapshot.valid || !validSpace(space) || !mountsMeasured(space,snapshot.measured))
+            return Dispatch::UnknownSpace;
+        auto free=snapshot.free;
+        return consume(free,space)?Dispatch::Started:Dispatch::NoSpace;
+    }
+    void holdForSpace(uint64_t id,uint64_t nowUs) {
+        auto* j=mutableJob(id);
+        if(j && j->state==State::Waiting && j->hold!=Hold::Manual) {
+            j->hold=Hold::Space;j->retryAtUs=saturatingSpaceAdd(nowUs,15000000ULL);++generation_;
+        }
+    }
+    void wakeCapacity() {
+        bool changed=false;
+        for(auto& j:jobs_)if(j.state==State::Waiting && j.hold==Hold::Space && j.retryAtUs) {
+            j.retryAtUs=0;changed=true;
+        }
+        if(changed)++generation_;
+    }
+    void networkRestored() {
+        bool changed=false;
+        for(auto& j:jobs_)if(j.state==State::Waiting && j.hold==Hold::Exhausted &&
+                              j.retryAttempts>=maxDeferredAttempts) {
+            j.hold=Hold::Retry;j.retryAttempts=0;j.retryAtUs=0;j.resumePriority=true;changed=true;
+        }
+        if(changed)++generation_;
     }
     Admission admit(Job job,const Snapshot& snapshot) {
         if (snapshot.generation!=generation_) return Admission::Stale;
@@ -502,6 +541,7 @@ public:
             finish(*j,outcome==Outcome::Failed?State::Failed:State::Cancelled);
         } else if(j->nextStep==j->steps.size()) {
             finish(*j,State::Completed);
+            if(outcome==Outcome::Completed && lastDeferred_!=j->id)lastDeferred_=0;
         }
         ++generation_; return true;
     }
