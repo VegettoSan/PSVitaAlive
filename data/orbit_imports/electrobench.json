@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "app_id": "electrobench",
+  "candidate_key": "gh:791907698",
+  "repo": "deadbeef7/ElectroBench",
+  "tag": "v0.6",
+  "sha256": "96eb74faf150c2417ebc2dd83a7b31eff767933529fa73404421740ff58927f3"
+}

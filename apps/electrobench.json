@@ -1,0 +1,40 @@
+{
+  "id": "electrobench",
+  "tid": "ELEB00002",
+  "n": "ElectroBench",
+  "d": "A OpenGL 2.1/3.3 benchmark designed specifically to benchmark old and new PCs.",
+  "ld": "Pass `STATIC=1` to link everything statically (`-static -static-libgcc -static-libstdc++` + static dependency archives) (the app won't run outside of MSYS unless you build it statically):",
+  "aids": [
+    "deadbeef7"
+  ],
+  "cid": "demos",
+  "sids": [
+    "other"
+  ],
+  "req": "- no data",
+  "st": "Archive",
+  "v": "0.6",
+  "vd": "2026-11-24",
+  "sz": 931095,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/electrobench/63a12fe82da0028ff86a80e8f2eee6069ef5464b7391b06044d9bbafbeae02bd.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/electrobench/63a12fe82da0028ff86a80e8f2eee6069ef5464b7391b06044d9bbafbeae02bd.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:791907698",
+  "su": "https://github.com/deadbeef7/ElectroBench",
+  "rp": "https://github.com/deadbeef7/ElectroBench/releases/tag/v0.6",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/deadbeef7/ElectroBench"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/deadbeef7/ElectroBench/releases/download/v0.6/ElectroBench-vita.vpk",
+      "rec": true
+    }
+  ]
+}
