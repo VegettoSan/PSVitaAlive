@@ -16,9 +16,9 @@
   "v": "1.0",
   "vd": "2026-10-09",
   "sz": 13545235,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rua-vita/128268d3111883151136471abbdd45018841fbba91355e9058c6b4fa435990a3.png",
+  "ic": "https://archive.org/download/psvitaalive-rua-vita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rua-vita/fbdd157c8bcd281eaa99ffb4e7b4553c3fbb3eb88dde6926b402eb71be016140.png"
+    "https://archive.org/download/psvitaalive-rua-vita/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:1412361837",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/stoicpingu/RUA-vita/releases/download/v1.0/robot-unicorn-native.vpk",
+      "u": "https://archive.org/download/psvitaalive-rua-vita/rua-vita%20v1.0.vpk",
       "rec": true
     }
   ]
