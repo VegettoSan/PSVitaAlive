@@ -30,8 +30,11 @@ on:
 permissions:
   contents: write
 
+# Notifications only write .github/discord/state.json, not catalog sources.
+# Catalog and preservation writers already allow/rebase independent state changes.
+# Serialize catalog/release notifications together to preserve their shared state.
 concurrency:
-  group: vitahub-catalog-publisher
+  group: psvitaalive-discord-notifier
   cancel-in-progress: false
   queue: max
 
@@ -45,6 +48,7 @@ jobs:
       (github.event_name == 'workflow_run' &&
        github.event.workflow_run.conclusion == 'success' &&
        github.event.workflow_run.head_branch == 'main' &&
+       github.event.workflow_run.head_repository.full_name == github.repository &&
        (github.event.workflow_run.event == 'push' ||
         github.event.workflow_run.event == 'schedule' ||
         github.event.workflow_run.event == 'workflow_dispatch'))
