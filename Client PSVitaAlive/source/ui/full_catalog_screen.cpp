@@ -13306,10 +13306,10 @@ void FullCatalogScreen::drawQueueScreen() {
         struct ResultMetric { unsigned value; const char* name; unsigned color; };
         const ResultMetric metrics[]={
             {counts.completed,::psvitaalive::L("QUEUE_DONE"),ACCENT},
-            {counts.partial,::psvitaalive::L("QUEUE_PARTIAL"),RGBA8(0xF5,0x96,0x59,255)},
-            {counts.failed,::psvitaalive::L("QUEUE_FAILED"),RGBA8(0xE0,0x55,0x48,255)},
+            {counts.partial,::psvitaalive::L("QUEUE_PARTIAL"),static_cast<unsigned>(RGBA8(0xF5,0x96,0x59,255))},
+            {counts.failed,::psvitaalive::L("QUEUE_FAILED"),static_cast<unsigned>(RGBA8(0xE0,0x55,0x48,255))},
             {counts.cancelled,::psvitaalive::L("QUEUE_CANCELLED"),SILVER},
-            {counts.handedOff,"LiveArea",RGBA8(0x78,0xB6,0xFF,255)}
+            {counts.handedOff,"LiveArea",static_cast<unsigned>(RGBA8(0x78,0xB6,0xFF,255))}
         };
         constexpr int metricX=300, metricW=100, metricGap=6, metricY=15, metricH=46;
         const auto centered=[&](int x,int y,int width,unsigned color,float scale,const std::string& value) {
