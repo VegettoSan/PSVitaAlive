@@ -35,7 +35,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ferrari-gt-evolution-vita/0e431194aa0f80ca5cfed5dacf577ffbeca1bd3b338ab4d9dfad654d1383f69d.png": "shot_02.png"
   },
   "attempted": [
-    "ferrari-gt-evolution-vita v1.0.0.vpk"
+    "ferrari-gt-evolution-vita v1.0.0.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-11-28T16:30:06+00:00",
