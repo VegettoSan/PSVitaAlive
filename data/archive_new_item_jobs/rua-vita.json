@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rua-vita/fbdd157c8bcd281eaa99ffb4e7b4553c3fbb3eb88dde6926b402eb71be016140.png": "shot_01.png"
   },
   "attempted": [
-    "rua-vita v1.0.vpk"
+    "rua-vita v1.0.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-11-28T15:58:40+00:00",
