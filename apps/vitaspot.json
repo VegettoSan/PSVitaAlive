@@ -16,9 +16,9 @@
   "v": "0.0.4",
   "vd": "2026-10-24",
   "sz": 17123670,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitaspot/02a7281407184bd962d398d43ddc6da5698f6bfd5f9808cdafc7126929530405.png",
+  "ic": "https://archive.org/download/psvitaalive-vitaspot/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitaspot/b678fcc5d7729b79d3f1d8c46f404e62e6394742e453c8411e3b4f8e835c3643.png"
+    "https://archive.org/download/psvitaalive-vitaspot/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:1426173888",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/0oPerryo0/VitaSpot/releases/download/v0.0.4/VitaSpot.vpk",
+      "u": "https://archive.org/download/psvitaalive-vitaspot/vitaspot%20v0.0.4.vpk",
       "rec": true
     }
   ]
