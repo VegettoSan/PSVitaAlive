@@ -269,9 +269,9 @@
     "v": "1.0.3",
     "vd": "2026-11-28",
     "sz": 415891,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/stspsvita/6c49e7aff99f4ebdda76b7a02436044b585c2399373910e0fcf9754663fa2727.png",
+    "ic": "https://archive.org/download/psvitaalive-stspsvita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/stspsvita/dad000d61ecae0e6dde82571989b6f45cb4b998d70bd21485d9c4ee313ef0cb1.png"
+      "https://archive.org/download/psvitaalive-stspsvita/shot_01.png"
     ],
     "sn": "Orbit",
     "si": "gh:1298705695",
@@ -286,7 +286,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/mmrmagno/stspsvita/releases/download/v1.0.3/STSPSVITA.vpk",
+        "u": "https://archive.org/download/psvitaalive-stspsvita/stspsvita%20v1.0.3.vpk",
         "rec": true
       }
     ]
