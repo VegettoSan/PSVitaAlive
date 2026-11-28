@@ -35,7 +35,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/zenonia5-psvita-port/41bc3e4d510e4aeff06c50b16e05063879c7dfde7753850ebd35e5696365e04a.png": "shot_02.png"
   },
   "attempted": [
-    "zenonia5-psvita-port v0.2.vpk"
+    "zenonia5-psvita-port v0.2.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-11-28T16:28:10+00:00",
