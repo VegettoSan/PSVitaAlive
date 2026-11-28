@@ -47,10 +47,29 @@ class AutomaticTests(unittest.TestCase):
         from datetime import date
         self.assertEqual(len(self.rows(entry={**self.entry,"app_draft":{**self.entry["app_draft"],"version_date":date.today().isoformat()}})),1)
 
-    def test_future_fork_and_bundled_content_deferred(self):
-        for update in ({"lineage_is_fork":True},{"app_draft":{**self.entry["app_draft"],"version_date":"2099-01-01"}},
-                       {"app_draft":{**self.entry["app_draft"],"description":"Includes original commercial game files"}}):
+    def test_future_fork_and_explicit_repository_exclusions(self):
+        for update in ({"lineage_is_fork":True},
+                       {"app_draft":{**self.entry["app_draft"],"version_date":"2099-01-01"}}):
             self.assertEqual(self.rows(entry={**self.entry,**update}),[])
+        self.policy["excluded_projects"] = ["dev/demo"]
+        self.assertEqual(self.rows(), [])
+
+    def test_catalog_selection_does_not_gate_on_content_keywords(self):
+        # The catalog links upstream packages; text alone cannot establish rights.
+        for text in ("Does not include the original game data.",
+                     "This software does NOT contain original game code.",
+                     "Includes original commercial game files"):
+            with self.subTest(text=text):
+                for field in ("description", "long_description", "requirements"):
+                    entry = copy.deepcopy(self.entry)
+                    result = copy.deepcopy(self.result)
+                    if field == "requirements":
+                        result["requirements"] = {"state": "detected", "value": text}
+                    else:
+                        entry["app_draft"][field] = text
+                    self.assertEqual(len(self.rows(entry=entry, result=result)), 1)
+        # Removing text filtering does not waive binary or identity verification.
+        self.assertEqual(self.rows(result={**self.result, "vpk": {"state": "missing"}}), [])
 
     def test_separate_runtime_data_is_not_a_publication_blocker(self):
         for requirement in ("Requires original game files", "Bring your own BIOS and ROMs", "Requires commercial game data"):

@@ -177,14 +177,9 @@ def eligible_rows(inventory, state, policy, existing, retired, diagnostics=None,
             skip("category review"); continue
         if author.get("state") not in ("existing","draft") or req.get("state") == "review":
             skip("author or requirements review"); continue
-        # Requirements for separately supplied data do not establish that
-        # the upstream VPK contains third-party content. Register original
-        # homebrew links without rejecting descriptive keywords alone.
-        # Defer explicit indications of bundled third-party game content.
-        text = " ".join(str(x or "") for x in (
-            draft.get("description"), draft.get("long_description"), req.get("value")))
-        if re.search(r"\b(?:bundles?|bundled with|includes?|included with|ships? with|contains?)\s+(?:the\s+)?(?:(?:original|commercial|proprietary|copyrighted)\s+)+(?:game(?:\s+(?:data|files|assets))?|roms?|bios)\b", text, re.I):
-            skip("bundled third-party content review"); continue
+        # Catalog registration links to the independently verified upstream VPK.
+        # Descriptive text is not proof of package contents or redistribution rights.
+        # Explicit repository exclusions and the separate preservation policy remain authoritative.
         if not source_preflight_ready((key, entry, result), state):
             skip("awaiting current stable source preflight"); continue
         rows.append((key, entry, result))

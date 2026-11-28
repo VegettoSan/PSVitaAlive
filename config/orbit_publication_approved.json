@@ -52,6 +52,6 @@
       "vegettosan/psvitaalive",
       "vegettosan/psvita-homebrews-new-releases"
     ],
-    "note": "Automatic registration from verified public upstream VPKs. License metadata is not a catalog eligibility gate. Historical projects use Legacy; recent discoveries registered for preservation use Archive, never Verified. Existing preservation exclusions and source integrity checks continue to apply."
+    "note": "Automatic registration from verified public upstream VPKs. License metadata and descriptive content keywords are not catalog eligibility gates; registration links the original release and does not confer redistribution permission. Historical projects use Legacy; recent discoveries registered for preservation use Archive, never Verified. Existing preservation exclusions and source integrity checks continue to apply."
   }
 }
