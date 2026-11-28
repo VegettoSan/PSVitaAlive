@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "app_id": "zenonia5-psvita-port",
+  "candidate_key": "gh:1454641834",
+  "repo": "MetalSyntax/Zenonia5-psvita-port",
+  "tag": "v0.2",
+  "sha256": "5c23aaff0296028f41e6fccf5275cc04dc1445e39977055dbd3f401f024717ca"
+}

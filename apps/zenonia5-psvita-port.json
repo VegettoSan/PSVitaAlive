@@ -1,0 +1,41 @@
+{
+  "id": "zenonia5-psvita-port",
+  "tid": "PSVZ5I001",
+  "n": "Zenonia 5",
+  "d": "Unofficial iOS-to-PS Vita wrapper port of Zenonia 5: Wheel of Destiny (Mach-O loader)",
+  "ld": "Zenonia 5: Wheel of Destiny · PS Vita Port",
+  "aids": [
+    "metalsyntax"
+  ],
+  "cid": "emulators",
+  "sids": [
+    "other"
+  ],
+  "req": "- Enso 3.60/3.65, kubridge.skprx in ur0:tai/config.txt (KERNEL), libshacccg.suprx in ur0:data/ (ShaRKBR33D).\n- Game Files: a decrypted Zenonia 5 1.1.3 IPA (cryptid 0). On a PC with Python 3 (+ capstone) and ffmpeg, clone this repo, extract Payload/Zenonia5.app/ and run:\n- Copy to the Vita (ux0:data/zenonia5ios/), plus extras/controls.txt:\n- This software does NOT contain original game code, binaries, copyrighted graphics, or game assets. The authors do not promote or condone piracy in any way. To play, you must provide your own legally obtained, decrypted copy of the iOS .ipa.\n- > Game files are never distributed. You always need your own legally obtained copy of the game.",
+  "st": "Archive",
+  "v": "0.2",
+  "vd": "2026-11-18",
+  "sz": 2904106,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/zenonia5-psvita-port/28f959b90da292356f9a240ea44c89e0e4e5d99fd0fa50bedfd282d5b85f1196.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/zenonia5-psvita-port/5545f34a89e8c30a899ddadf1e8c10aba57a4092c8c8e90d32f275943e193c86.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/zenonia5-psvita-port/41bc3e4d510e4aeff06c50b16e05063879c7dfde7753850ebd35e5696365e04a.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1454641834",
+  "su": "https://github.com/MetalSyntax/Zenonia5-psvita-port",
+  "rp": "https://github.com/MetalSyntax/Zenonia5-psvita-port/releases/tag/v0.2",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/MetalSyntax/Zenonia5-psvita-port"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/MetalSyntax/Zenonia5-psvita-port/releases/download/v0.2/zenonia5ios.vpk",
+      "rec": true
+    }
+  ]
+}

@@ -180,9 +180,9 @@
     "v": "1.0.0",
     "vd": "2026-11-28",
     "sz": 3376002,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/psvitahub/d40920f3dfdefd693032a880f21d5cf641607009adbd5edf591fc8a8e3c9f4fb.png",
+    "ic": "https://archive.org/download/psvitaalive-psvitahub/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/psvitahub/988f3537222368bda6e478e972c9c4ea6e0dca1db2e8b4f4aa262c67d3982a64.png"
+      "https://archive.org/download/psvitaalive-psvitahub/shot_01.png"
     ],
     "sn": "Orbit",
     "si": "gh:1475355096",
@@ -197,7 +197,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/gt5juanpiquer-star/PSVitaHub/releases/download/v1.0.0/PSVitaHub.vpk",
+        "u": "https://archive.org/download/psvitaalive-psvitahub/psvitahub%20v1.0.0.vpk",
         "rec": true
       }
     ]
@@ -279,9 +279,9 @@
     "v": "1.0.2",
     "vd": "2026-11-27",
     "sz": 989682,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fnaf2-ps-vita/b599b8cc9ebc76ad2e1cbdf4012ce37a5e083654abbee4fbe3fb787a9dcd2c83.png",
+    "ic": "https://archive.org/download/psvitaalive-fnaf2-ps-vita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fnaf2-ps-vita/895c226cc8854492836c655f116160cd2d50b723ee3c6b96e27668e3bc380d1d.png"
+      "https://archive.org/download/psvitaalive-fnaf2-ps-vita/shot_01.png"
     ],
     "sn": "Orbit",
     "si": "gh:1467940122",
@@ -296,7 +296,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/noxgp/fnaf2_ps_vita/releases/download/v1.0.2/FNaF2_Vita_v1.0.2.vpk",
+        "u": "https://archive.org/download/psvitaalive-fnaf2-ps-vita/fnaf2-ps-vita%20v1.0.2.vpk",
         "rec": true
       }
     ]
@@ -2126,6 +2126,47 @@
     ]
   },
   {
+    "id": "the-sims-3-ambitions-ios-vita",
+    "tid": "PSVSIMS3A",
+    "n": "The Sims 3 Ambitions",
+    "d": "iOS to PSVita Port of The Sims 3 Ambitions",
+    "ld": "The Sims 3 Ambitions · PS Vita Port",
+    "aids": [
+      "metalsyntax"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- Extract the required game data files into ux0:data/sims3ambitions/ as detailed in the README.\n- Copy the game files to ux0:data/sims3ambitions/, for example with tools/deploy_data.py over FTP (VitaShell):\n- The original IPA and any extracted game files stay local. They are git-ignored (.ipa, .app/, game_app, ux0_data/, rebase.bin).\n- This software does NOT contain original game code, binaries, copyrighted graphics, or game assets. The authors do not promote or condone piracy in any way. To play, you must provide your own legally obtained copy of the game, as a decrypted iOS IPA (cryptid 0).\n- > Game files are never distributed. You always need your own legally obtained copy of the game.",
+    "st": "Archive",
+    "v": "0.1",
+    "vd": "2026-11-20",
+    "sz": 2533395,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/the-sims-3-ambitions-ios-vita/5ffb179dc46df1a3869034d5b97e793040f932cf68c932d6b3a09318a3c8b2b7.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/the-sims-3-ambitions-ios-vita/1dbc28f512371d78c03af2d582425b8d4229137de07b0ae23d815baf6fd11979.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/the-sims-3-ambitions-ios-vita/5972bc3f1d587c7eaa04b980c9e52878758a77fdc7c1f0d47629760a0840f5d3.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1463116850",
+    "su": "https://github.com/MetalSyntax/The-Sims-3-Ambitions-iOS-vita",
+    "rp": "https://github.com/MetalSyntax/The-Sims-3-Ambitions-iOS-vita/releases/tag/v0.1",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/MetalSyntax/The-Sims-3-Ambitions-iOS-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/MetalSyntax/The-Sims-3-Ambitions-iOS-vita/releases/download/v0.1/sims3ambitions.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "vitatwitch",
     "tid": "VTWI00001",
     "n": "VitaTwitch",
@@ -2852,6 +2893,47 @@
       "https://archive.org/download/ridge-racer-slipstream-vita/shot1.jpg",
       "https://archive.org/download/ridge-racer-slipstream-vita/shot2.jpg",
       "https://archive.org/download/ridge-racer-slipstream-vita/shot3.jpg"
+    ]
+  },
+  {
+    "id": "zenonia5-psvita-port",
+    "tid": "PSVZ5I001",
+    "n": "Zenonia 5",
+    "d": "Unofficial iOS-to-PS Vita wrapper port of Zenonia 5: Wheel of Destiny (Mach-O loader)",
+    "ld": "Zenonia 5: Wheel of Destiny · PS Vita Port",
+    "aids": [
+      "metalsyntax"
+    ],
+    "cid": "emulators",
+    "sids": [
+      "other"
+    ],
+    "req": "- Enso 3.60/3.65, kubridge.skprx in ur0:tai/config.txt (KERNEL), libshacccg.suprx in ur0:data/ (ShaRKBR33D).\n- Game Files: a decrypted Zenonia 5 1.1.3 IPA (cryptid 0). On a PC with Python 3 (+ capstone) and ffmpeg, clone this repo, extract Payload/Zenonia5.app/ and run:\n- Copy to the Vita (ux0:data/zenonia5ios/), plus extras/controls.txt:\n- This software does NOT contain original game code, binaries, copyrighted graphics, or game assets. The authors do not promote or condone piracy in any way. To play, you must provide your own legally obtained, decrypted copy of the iOS .ipa.\n- > Game files are never distributed. You always need your own legally obtained copy of the game.",
+    "st": "Archive",
+    "v": "0.2",
+    "vd": "2026-11-18",
+    "sz": 2904106,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/zenonia5-psvita-port/28f959b90da292356f9a240ea44c89e0e4e5d99fd0fa50bedfd282d5b85f1196.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/zenonia5-psvita-port/5545f34a89e8c30a899ddadf1e8c10aba57a4092c8c8e90d32f275943e193c86.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/zenonia5-psvita-port/41bc3e4d510e4aeff06c50b16e05063879c7dfde7753850ebd35e5696365e04a.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1454641834",
+    "su": "https://github.com/MetalSyntax/Zenonia5-psvita-port",
+    "rp": "https://github.com/MetalSyntax/Zenonia5-psvita-port/releases/tag/v0.2",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/MetalSyntax/Zenonia5-psvita-port"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/MetalSyntax/Zenonia5-psvita-port/releases/download/v0.2/zenonia5ios.vpk",
+        "rec": true
+      }
     ]
   },
   {
@@ -4920,6 +5002,47 @@
     ]
   },
   {
+    "id": "ferrari-gt-evolution-vita",
+    "tid": "PSVFGT001",
+    "n": "Ferrari GT Evolution",
+    "d": "iOS to PS Vita port of Ferrari GT Evolution",
+    "ld": "Ferrari GT Evolution · PS Vita Port",
+    "aids": [
+      "metalsyntax"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- libshacccg.suprx in ur0:data/ (extract it with ShaRKBR33D (https://github.com/OsirizX/ShaRKBR33D)).\n- Copy the staged data to ux0:data/ferrarigt/, for example with python3 -I tools/deploy_data.py (FTP to VitaShell).\n- This software does NOT contain original game code, binaries, copyrighted graphics, or game assets. The authors do not promote or condone piracy in any way. To play, you must provide your own legally obtained, decrypted copy of the iOS .ipa.\n- > Game files are never distributed. You always need your own legally obtained copy of the game.",
+    "st": "Archive",
+    "v": "1.0.0",
+    "vd": "2026-11-10",
+    "sz": 1697324,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ferrari-gt-evolution-vita/bfd73f295444fe840b650f8931637c485a92020d83564c2fd26c3dcdf920508c.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ferrari-gt-evolution-vita/6f4b19532862c79ed62e98c38e470579fa6b98a93abd430160aa16063532c786.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ferrari-gt-evolution-vita/0e431194aa0f80ca5cfed5dacf577ffbeca1bd3b338ab4d9dfad654d1383f69d.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1449072740",
+    "su": "https://github.com/MetalSyntax/Ferrari-GT-Evolution-vita",
+    "rp": "https://github.com/MetalSyntax/Ferrari-GT-Evolution-vita/releases/tag/v1.0.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/MetalSyntax/Ferrari-GT-Evolution-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/MetalSyntax/Ferrari-GT-Evolution-vita/releases/download/v1.0.0/ferrarigt.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "skate-3-vita",
     "tid": "SKTV00001",
     "n": "Skate 3 Vita",
@@ -6581,6 +6704,47 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-brucelee-vita/brucelee-vita%20v1.0.1.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "descent-vita",
+    "tid": "DSCT00001",
+    "n": "Descent ディセント",
+    "d": "Native PlayStation Vita port of Descent (1995), based on the original Parallax Software source code.",
+    "ld": "This is a native port of **Descent (1995)** to the PlayStation Vita, based on the original Parallax Software 1.5 source release.",
+    "aids": [
+      "kiddrwxssj"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- This port does not include the original game data. You'll need to obtain the files from a compatible Descent release and copy them to ux0:data/descent/.\n- Copy it to ux0:data/descent/.\n- Option 2: a recorded soundtrack (.dxa). The DXX-Rebirth soundtrack packs also work. They're recordings of the music played on real hardware, like the Roland SC-55 or the Sound Blaster AWE32. Download one of the Descent 1 packs (the ones starting with d1, or D1X-ARACHNO.DXA) from https://github.com/pudlez/dxx-addons/releases and copy the .dxa file as it is to ux0:data/descent/. Don't extract it, and only put one pack in the folder. A good one to start with is d1xr-sc55-music.dxa.\n- Install Descent ディセント.vpk using VitaShell, then copy the required game files to ux0:data/descent/.\n- You can also put additional command-line arguments in ux0:data/descent/args.txt. If the game encounters a fatal error, it writes the details to ux0:data/descent/error.log.",
+    "st": "Archive",
+    "v": "1.0.3",
+    "vd": "2026-11-02",
+    "sz": 1741737,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/descent-vita/ef18d18f56e726ad7ccb2e66206d6918007cecbb47c7a663b42ffd44049cf8cb.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/descent-vita/57e57ae63b7d59c427f81e6f11fd70b56ba938eb7a329bb17482f5fde0bfbc84.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/descent-vita/420a838385998ec2aae1f7eae36d591b80c405f57481276be0cac838476b92a0.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1413519935",
+    "su": "https://github.com/KiddRwxSsj/descent-vita",
+    "rp": "https://github.com/KiddRwxSsj/descent-vita/releases/tag/1.0.3",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/KiddRwxSsj/descent-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/KiddRwxSsj/descent-vita/releases/download/1.0.3/Descent1.0.3.vpk",
         "rec": true
       }
     ]

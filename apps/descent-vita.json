@@ -1,0 +1,41 @@
+{
+  "id": "descent-vita",
+  "tid": "DSCT00001",
+  "n": "Descent ディセント",
+  "d": "Native PlayStation Vita port of Descent (1995), based on the original Parallax Software source code.",
+  "ld": "This is a native port of **Descent (1995)** to the PlayStation Vita, based on the original Parallax Software 1.5 source release.",
+  "aids": [
+    "kiddrwxssj"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- This port does not include the original game data. You'll need to obtain the files from a compatible Descent release and copy them to ux0:data/descent/.\n- Copy it to ux0:data/descent/.\n- Option 2: a recorded soundtrack (.dxa). The DXX-Rebirth soundtrack packs also work. They're recordings of the music played on real hardware, like the Roland SC-55 or the Sound Blaster AWE32. Download one of the Descent 1 packs (the ones starting with d1, or D1X-ARACHNO.DXA) from https://github.com/pudlez/dxx-addons/releases and copy the .dxa file as it is to ux0:data/descent/. Don't extract it, and only put one pack in the folder. A good one to start with is d1xr-sc55-music.dxa.\n- Install Descent ディセント.vpk using VitaShell, then copy the required game files to ux0:data/descent/.\n- You can also put additional command-line arguments in ux0:data/descent/args.txt. If the game encounters a fatal error, it writes the details to ux0:data/descent/error.log.",
+  "st": "Archive",
+  "v": "1.0.3",
+  "vd": "2026-11-02",
+  "sz": 1741737,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/descent-vita/ef18d18f56e726ad7ccb2e66206d6918007cecbb47c7a663b42ffd44049cf8cb.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/descent-vita/57e57ae63b7d59c427f81e6f11fd70b56ba938eb7a329bb17482f5fde0bfbc84.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/descent-vita/420a838385998ec2aae1f7eae36d591b80c405f57481276be0cac838476b92a0.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1413519935",
+  "su": "https://github.com/KiddRwxSsj/descent-vita",
+  "rp": "https://github.com/KiddRwxSsj/descent-vita/releases/tag/1.0.3",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/KiddRwxSsj/descent-vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/KiddRwxSsj/descent-vita/releases/download/1.0.3/Descent1.0.3.vpk",
+      "rec": true
+    }
+  ]
+}
