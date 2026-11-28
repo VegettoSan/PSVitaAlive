@@ -35,7 +35,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/descent-vita/420a838385998ec2aae1f7eae36d591b80c405f57481276be0cac838476b92a0.png": "shot_02.png"
   },
   "attempted": [
-    "descent-vita v1.0.3.vpk"
+    "descent-vita v1.0.3.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-11-28T17:06:57+00:00",
