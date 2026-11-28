@@ -6896,6 +6896,21 @@
     "ic": "https://github.com/mmozeiko.png"
   },
   {
+    "id": "mmrmagno",
+    "n": "mmrmagno",
+    "b": "Developer",
+    "av": "https://avatars.githubusercontent.com/u/10365289?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/mmrmagno",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "mode8fx",
     "n": "Mode8fx",
     "av": "https://github.com/Mode8fx.png",

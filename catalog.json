@@ -252,6 +252,46 @@
     ]
   },
   {
+    "id": "stspsvita",
+    "tid": "STSV00001",
+    "n": "STSPSVITA",
+    "d": "Play Slay the Spire on PS Vita",
+    "ld": "The shape is simple: your `desktop-1.0.jar` goes in, one container builds the game for the Vita, and a small launcher starts it. Nothing from the game is in this repo or in the releases.",
+    "aids": [
+      "mmrmagno"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "launcher"
+    ],
+    "req": "- Copy the contents of out/ to ux0: on the Vita. Over Wi-Fi, press SELECT in VitaShell\n- Install ux0:SlayTheSpire.vpk with VitaShell.\n- Pull the new builder image and do the install again. Your saves in ux0:data/stsvita/ are",
+    "st": "Archive",
+    "v": "1.0.3",
+    "vd": "2026-11-28",
+    "sz": 415891,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/stspsvita/6c49e7aff99f4ebdda76b7a02436044b585c2399373910e0fcf9754663fa2727.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/stspsvita/dad000d61ecae0e6dde82571989b6f45cb4b998d70bd21485d9c4ee313ef0cb1.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1298705695",
+    "su": "https://github.com/mmrmagno/stspsvita",
+    "rp": "https://github.com/mmrmagno/stspsvita/releases/tag/v1.0.3",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/mmrmagno/stspsvita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/mmrmagno/stspsvita/releases/download/v1.0.3/STSPSVITA.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "super-mario-galaxy",
     "tid": "SMGV00001",
     "n": "Super Mario Galaxy",
