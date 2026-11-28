@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fnaf2-ps-vita/895c226cc8854492836c655f116160cd2d50b723ee3c6b96e27668e3bc380d1d.png": "shot_01.png"
   },
   "attempted": [
-    "fnaf2-ps-vita v1.0.2.vpk"
+    "fnaf2-ps-vita v1.0.2.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-11-28T16:17:55+00:00",
