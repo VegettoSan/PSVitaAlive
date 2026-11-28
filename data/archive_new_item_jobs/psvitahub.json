@@ -1,0 +1,50 @@
+{
+  "app_id": "psvitahub",
+  "identifier": "psvitaalive-psvitahub",
+  "source_url": "https://github.com/gt5juanpiquer-star/PSVitaHub/releases/download/v1.0.0/PSVitaHub.vpk",
+  "files": {
+    "psvitahub v1.0.0.vpk": {
+      "size": 3376002,
+      "md5": "0542fcb8390f6e221e061ae83a211942",
+      "sha256": "9af2feae01658caba5833f8b9f593697fcf507a8734719ec36d3999574a8f865"
+    },
+    "icon0.png": {
+      "size": 5794,
+      "md5": "67286763807d149a117935e4d00e629e",
+      "sha256": "d40920f3dfdefd693032a880f21d5cf641607009adbd5edf591fc8a8e3c9f4fb"
+    },
+    "shot_01.png": {
+      "size": 32500,
+      "md5": "fab19dc5abcc5ba299e9c35c55a583fd",
+      "sha256": "988f3537222368bda6e478e972c9c4ea6e0dca1db2e8b4f4aa262c67d3982a64"
+    },
+    "SOURCES.txt": {
+      "size": 673,
+      "md5": "38041b468e633fbe4021da9604e86a19",
+      "sha256": "84f8837a1196be931fb08e0c2979c4fc42834981a96b15c78c0d08f22e0210a2"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/psvitahub/d40920f3dfdefd693032a880f21d5cf641607009adbd5edf591fc8a8e3c9f4fb.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/psvitahub/988f3537222368bda6e478e972c9c4ea6e0dca1db2e8b4f4aa262c67d3982a64.png": "shot_01.png"
+  },
+  "attempted": [
+    "psvitahub v1.0.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-11-28T16:15:52+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "PSVITAHUB",
+    "name": "PS Vita Hub",
+    "search_title": "PS Vita Hub",
+    "version": "1.0.0",
+    "repo": "gt5juanpiquer-star/PSVitaHub",
+    "tag": "v1.0.0",
+    "asset": "PSVitaHub.vpk",
+    "url": "https://github.com/gt5juanpiquer-star/PSVitaHub/releases/download/v1.0.0/PSVitaHub.vpk",
+    "size": 3376002,
+    "sha256": "9af2feae01658caba5833f8b9f593697fcf507a8734719ec36d3999574a8f865",
+    "creator": "gt5juanpiquer-star"
+  }
+}
