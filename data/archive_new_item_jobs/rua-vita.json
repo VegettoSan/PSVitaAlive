@@ -31,7 +31,8 @@
   "attempted": [
     "rua-vita v1.0.vpk",
     "icon0.png",
-    "shot_01.png"
+    "shot_01.png",
+    "SOURCES.txt"
   ],
   "status": "CREATING",
   "created_at": "2026-11-28T15:58:40+00:00",
