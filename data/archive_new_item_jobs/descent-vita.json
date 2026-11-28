@@ -1,0 +1,56 @@
+{
+  "app_id": "descent-vita",
+  "identifier": "psvitaalive-descent-vita",
+  "source_url": "https://github.com/KiddRwxSsj/descent-vita/releases/download/1.0.3/Descent1.0.3.vpk",
+  "files": {
+    "descent-vita v1.0.3.vpk": {
+      "size": 1741737,
+      "md5": "8d95f3ad921a4636fb03d478b8c2322d",
+      "sha256": "023e80130e01df2c0443e00fbcf488a4e709e8e2a0d349d34c506e92627be933"
+    },
+    "icon0.png": {
+      "size": 12227,
+      "md5": "6682583711d5b95695cf0322068950e1",
+      "sha256": "ef18d18f56e726ad7ccb2e66206d6918007cecbb47c7a663b42ffd44049cf8cb"
+    },
+    "shot_01.png": {
+      "size": 330965,
+      "md5": "9072b54071664fa9980a4504a93901ee",
+      "sha256": "57e57ae63b7d59c427f81e6f11fd70b56ba938eb7a329bb17482f5fde0bfbc84"
+    },
+    "shot_02.png": {
+      "size": 334069,
+      "md5": "95bd7a4689d7a501c4b7b0c9bd8014a8",
+      "sha256": "420a838385998ec2aae1f7eae36d591b80c405f57481276be0cac838476b92a0"
+    },
+    "SOURCES.txt": {
+      "size": 836,
+      "md5": "8c96e899c85dc887f21a7baf6fd7e962",
+      "sha256": "c9ba0191e06fb6a12156ce1655539896a3153c2bb3a94feb093b1a40bf5cca0d"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/descent-vita/ef18d18f56e726ad7ccb2e66206d6918007cecbb47c7a663b42ffd44049cf8cb.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/descent-vita/57e57ae63b7d59c427f81e6f11fd70b56ba938eb7a329bb17482f5fde0bfbc84.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/descent-vita/420a838385998ec2aae1f7eae36d591b80c405f57481276be0cac838476b92a0.png": "shot_02.png"
+  },
+  "attempted": [
+    "descent-vita v1.0.3.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-11-28T17:06:57+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "DSCT00001",
+    "name": "Descent ディセント",
+    "search_title": "Descent",
+    "version": "1.0.3",
+    "repo": "KiddRwxSsj/descent-vita",
+    "tag": "1.0.3",
+    "asset": "Descent1.0.3.vpk",
+    "url": "https://github.com/KiddRwxSsj/descent-vita/releases/download/1.0.3/Descent1.0.3.vpk",
+    "size": 1741737,
+    "sha256": "023e80130e01df2c0443e00fbcf488a4e709e8e2a0d349d34c506e92627be933",
+    "creator": "KiddRwxSsj"
+  }
+}
