@@ -16,9 +16,9 @@
   "v": "0.6",
   "vd": "2026-11-24",
   "sz": 931095,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/electrobench/63a12fe82da0028ff86a80e8f2eee6069ef5464b7391b06044d9bbafbeae02bd.png",
+  "ic": "https://archive.org/download/psvitaalive-electrobench/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/electrobench/63a12fe82da0028ff86a80e8f2eee6069ef5464b7391b06044d9bbafbeae02bd.png"
+    "https://archive.org/download/psvitaalive-electrobench/icon0.png"
   ],
   "sn": "Orbit",
   "si": "gh:791907698",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/deadbeef7/ElectroBench/releases/download/v0.6/ElectroBench-vita.vpk",
+      "u": "https://archive.org/download/psvitaalive-electrobench/electrobench%20v0.6.vpk",
       "rec": true
     }
   ]

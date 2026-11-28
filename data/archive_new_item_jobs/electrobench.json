@@ -27,7 +27,7 @@
     "icon0.png",
     "SOURCES.txt"
   ],
-  "status": "CREATING",
+  "status": "PUBLISHED_VERIFIED",
   "created_at": "2026-11-28T16:22:58+00:00",
   "source_spec": {
     "automatic": true,
@@ -42,5 +42,6 @@
     "size": 931095,
     "sha256": "96eb74faf150c2417ebc2dd83a7b31eff767933529fa73404421740ff58927f3",
     "creator": "Ayoub Lakrad"
-  }
+  },
+  "completed_at": "2026-11-28T16:25:29+00:00"
 }
