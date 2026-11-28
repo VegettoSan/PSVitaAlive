@@ -16,10 +16,10 @@
   "v": "1.0.0",
   "vd": "2026-11-10",
   "sz": 1697324,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ferrari-gt-evolution-vita/bfd73f295444fe840b650f8931637c485a92020d83564c2fd26c3dcdf920508c.png",
+  "ic": "https://archive.org/download/psvitaalive-ferrari-gt-evolution-vita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ferrari-gt-evolution-vita/6f4b19532862c79ed62e98c38e470579fa6b98a93abd430160aa16063532c786.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ferrari-gt-evolution-vita/0e431194aa0f80ca5cfed5dacf577ffbeca1bd3b338ab4d9dfad654d1383f69d.png"
+    "https://archive.org/download/psvitaalive-ferrari-gt-evolution-vita/shot_01.png",
+    "https://archive.org/download/psvitaalive-ferrari-gt-evolution-vita/shot_02.png"
   ],
   "sn": "Orbit",
   "si": "gh:1449072740",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/MetalSyntax/Ferrari-GT-Evolution-vita/releases/download/v1.0.0/ferrarigt.vpk",
+      "u": "https://archive.org/download/psvitaalive-ferrari-gt-evolution-vita/ferrari-gt-evolution-vita%20v1.0.0.vpk",
       "rec": true
     }
   ]
