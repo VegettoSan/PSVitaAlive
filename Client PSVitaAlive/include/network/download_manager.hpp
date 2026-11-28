@@ -50,6 +50,10 @@ struct DownloadJob {
     bool pausedForConnectivity = false; // Runtime-only; manual pause remains distinct.
     DownloadRecoveryPolicy recovery; // accessed only after worker completion
     bool retainedFailure = false;
+    // Only native queue requests opt into nonterminal capacity blockage.
+    bool queueManaged = false;
+    bool pausedForSpace = false;
+    uint64_t spaceRetryNeed = 0; // minimum additional ux0 bytes observed by HTTP preflight
     InstallSpaceMode spaceMode = InstallSpaceMode::DirectPackage; // runtime preflight only
     // Shared atomic remains stable when DownloadJob objects are copied/moved.
     std::shared_ptr<std::atomic<bool>> cancelRequested =
