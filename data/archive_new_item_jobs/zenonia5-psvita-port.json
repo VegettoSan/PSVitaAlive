@@ -1,0 +1,56 @@
+{
+  "app_id": "zenonia5-psvita-port",
+  "identifier": "psvitaalive-zenonia5-psvita-port",
+  "source_url": "https://github.com/MetalSyntax/Zenonia5-psvita-port/releases/download/v0.2/zenonia5ios.vpk",
+  "files": {
+    "zenonia5-psvita-port v0.2.vpk": {
+      "size": 2904106,
+      "md5": "511f6ef67e0764fa42131824c41cd42a",
+      "sha256": "5c23aaff0296028f41e6fccf5275cc04dc1445e39977055dbd3f401f024717ca"
+    },
+    "icon0.png": {
+      "size": 9768,
+      "md5": "6de90ac49b822e96b0f46f92d7359a85",
+      "sha256": "28f959b90da292356f9a240ea44c89e0e4e5d99fd0fa50bedfd282d5b85f1196"
+    },
+    "shot_01.png": {
+      "size": 196603,
+      "md5": "40c628ba9aab0bccce78c105cb6bbc65",
+      "sha256": "5545f34a89e8c30a899ddadf1e8c10aba57a4092c8c8e90d32f275943e193c86"
+    },
+    "shot_02.png": {
+      "size": 168670,
+      "md5": "5960656b288717a3efe9684448052c24",
+      "sha256": "41bc3e4d510e4aeff06c50b16e05063879c7dfde7753850ebd35e5696365e04a"
+    },
+    "SOURCES.txt": {
+      "size": 870,
+      "md5": "e18cc375961328f8f053b0305276ec84",
+      "sha256": "432fc1a34881ef0d5e2c03d9a28b2bfd8cef6c7bd98b0df10ee7c4492f792b63"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/zenonia5-psvita-port/28f959b90da292356f9a240ea44c89e0e4e5d99fd0fa50bedfd282d5b85f1196.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/zenonia5-psvita-port/5545f34a89e8c30a899ddadf1e8c10aba57a4092c8c8e90d32f275943e193c86.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/zenonia5-psvita-port/41bc3e4d510e4aeff06c50b16e05063879c7dfde7753850ebd35e5696365e04a.png": "shot_02.png"
+  },
+  "attempted": [
+    "zenonia5-psvita-port v0.2.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-11-28T16:28:10+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "PSVZ5I001",
+    "name": "Zenonia 5",
+    "search_title": "Zenonia 5",
+    "version": "0.2",
+    "repo": "MetalSyntax/Zenonia5-psvita-port",
+    "tag": "v0.2",
+    "asset": "zenonia5ios.vpk",
+    "url": "https://github.com/MetalSyntax/Zenonia5-psvita-port/releases/download/v0.2/zenonia5ios.vpk",
+    "size": 2904106,
+    "sha256": "5c23aaff0296028f41e6fccf5275cc04dc1445e39977055dbd3f401f024717ca",
+    "creator": "MetalSyntax"
+  }
+}
