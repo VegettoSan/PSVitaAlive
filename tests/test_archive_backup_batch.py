@@ -99,10 +99,29 @@ class GitPublicationTests(unittest.TestCase):
                              run("ls-remote", "origin", "refs/heads/main").split()[0])
 
     def test_concurrent_main_changes(self):
-        for remote_path, should_retry in ((".github/discord/state.json", True),
-                                          ("apps/demo.json", False),
-                                          ("config/archive_backup_approved_apps.json", False)):
-            with self.subTest(remote_path=remote_path), tempfile.TemporaryDirectory() as tmp:
+        for remote_paths, should_retry in (
+            ((".github/discord/state.json",), True),
+            (("docs/SMART_DOWNLOAD_QUEUE_PENDING_20261128.md",), True),
+            (("Client PSVitaAlive/include/installer/download_queue.hpp",
+              "Client PSVitaAlive/source/installer/install_controller.cpp",
+              "tests/test_queue_coordinator.cpp", "docs/queue.md"), True),
+            (("Client PSVitaAlive/CMakeLists.txt", "Client PSVitaAlive/docs/guide.md"), True),
+            (("apps/demo.json",), False),
+            (("authors/demo.json",), False),
+            (("categories/demo.json",), False),
+            (("config/archive_backup_approved_apps.json",), False),
+            (("data/archive_backup_jobs.json",), False),
+            (("scripts/archive_upload_log.csv",), False),
+            (("scripts/archive_backup_batch.py",), False),
+            ((".github/workflows/validate.yml",), False),
+            (("catalog.json",), False),
+            (("docs/queue.md", "apps/demo.json"), False),
+            (("tests/test_archive_backup_batch.py",), False),
+            (("Client PSVitaAlive/config/catalog.json",), False),
+            (("docs/config.json",), False),
+            (("unknown.txt",), False),
+        ):
+            with self.subTest(remote_paths=remote_paths), tempfile.TemporaryDirectory() as tmp:
                 parent = Path(tmp)
                 def git(root, *args):
                     return subprocess.check_output(["git", *args], cwd=root,
@@ -121,9 +140,10 @@ class GitPublicationTests(unittest.TestCase):
                 other = parent / "other"
                 git(other, "config", "user.name", "Test")
                 git(other, "config", "user.email", "test@example.invalid")
-                path = other / remote_path
-                path.parent.mkdir(parents=True, exist_ok=True)
-                path.write_text("concurrent change")
+                for remote_path in remote_paths:
+                    path = other / remote_path
+                    path.parent.mkdir(parents=True, exist_ok=True)
+                    path.write_text("concurrent change")
                 git(other, "add", ".")
                 git(other, "commit", "-m", "concurrent update")
                 git(other, "push", "origin", "main")
@@ -132,7 +152,8 @@ class GitPublicationTests(unittest.TestCase):
                     git_publish(worker, ["checkpoint.json"], "checkpoint", validate=False)
                     git(other, "pull", "--ff-only")
                     self.assertEqual((other / "checkpoint.json").read_text(), "{}")
-                    self.assertEqual(path.read_text(), "concurrent change")
+                    for remote_path in remote_paths:
+                        self.assertEqual((other / remote_path).read_text(), "concurrent change")
                 else:
                     with self.assertRaises(Deferred) as exc:
                         git_publish(worker, ["checkpoint.json"], "checkpoint", validate=False)

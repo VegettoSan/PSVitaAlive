@@ -98,6 +98,18 @@ def write_state(root: Path, obj: dict) -> None:
     path.write_text(json.dumps(obj, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 
+def independent_concurrent_path(path: str) -> bool:
+    """Allow only known non-catalog paths; unknown paths remain blocking."""
+    if path in {".github/discord/state.json", "Client PSVitaAlive/CMakeLists.txt",
+                "Client PSVitaAlive/README.md", "Client PSVitaAlive/SETUP_COPIAR.md"}:
+        return True
+    if path.startswith(("docs/", "Client PSVitaAlive/docs/")) and path.endswith(".md"):
+        return True
+    if path.startswith(("Client PSVitaAlive/include/", "Client PSVitaAlive/source/")):
+        return Path(path).suffix in {".c", ".cc", ".cpp", ".cxx", ".h", ".hh", ".hpp", ".hxx", ".inl", ".ipp"}
+    return re.fullmatch(r"tests/test_[^/]+\.cpp", path) is not None
+
+
 def git_publish(root: Path, paths: list[str], message: str, *, validate: bool) -> None:
     """No upload starts unless its checkpoint was already pushed to main."""
     def git(*args):
@@ -118,11 +130,9 @@ def git_publish(root: Path, paths: list[str], message: str, *, validate: bool) -
         raise Deferred("CATALOG_PUSH_BLOCKED", "Unable to inspect Git staged changes; stop batch")
     if git("commit", "-m", message).returncode:
         raise Deferred("CATALOG_PUSH_BLOCKED", "Unable to commit preservation changes")
-    # The publisher lock cannot serialize Discord's independent state writes.
-    # Only this explicitly independent file may be rebased automatically:
-    # a change to catalog inputs, policy, scripts or backup state requires
-    # a fresh run, because the current batch may hold stale in-memory data.
-    safe_concurrent_paths = {".github/discord/state.json"}
+    # The publisher lock cannot serialize independent client/documentation work.
+    # Catalog inputs, policy, scripts, workflows and backup state still require
+    # a fresh run because the current batch may hold stale in-memory data.
     for attempt in range(4):
         pushed = git("push", "origin", "HEAD:main")
         if pushed.returncode == 0:
@@ -143,15 +153,16 @@ def git_publish(root: Path, paths: list[str], message: str, *, validate: bool) -
             print("Preservation: main unchanged after rejected push; retrying.", flush=True)
             time.sleep(2 ** attempt)
             continue
-        if not remote_paths <= safe_concurrent_paths:
-            print("Preservation: concurrent relevant paths: " + ", ".join(sorted(remote_paths)[:20]), flush=True)
+        blocked_paths = {path for path in remote_paths if not independent_concurrent_path(path)}
+        if blocked_paths:
+            print("Preservation: concurrent relevant paths: " + ", ".join(sorted(blocked_paths)[:20]), flush=True)
             break
         clean = git("status", "--porcelain", "--untracked-files=no")
         if clean.returncode or clean.stdout.strip():
             print("Preservation: tracked working tree not clean; safe rebase refused.", flush=True)
             break
         if git("rebase", "origin/main").returncode:
-            print("Preservation: independent state rebase failed; safe stop.", flush=True)
+            print("Preservation: independent changes rebase failed; safe stop.", flush=True)
             git("rebase", "--abort")
             break
         if validate:
@@ -159,7 +170,7 @@ def git_publish(root: Path, paths: list[str], message: str, *, validate: bool) -
                                cwd=root, capture_output=True, text=True, env=env)
             if r.returncode:
                 raise Deferred("CATALOG_PUSH_BLOCKED", "Canonical validation failed after concurrent state recovery")
-        print("Preservation: rebased independent Discord state change; retrying push.", flush=True)
+        print("Preservation: rebased independent changes; retrying push.", flush=True)
     raise Deferred("CATALOG_PUSH_BLOCKED",
                    "GitHub main changed in relevant files or push rejected; stop batch before any other uploads")
 
