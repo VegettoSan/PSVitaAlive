@@ -1052,6 +1052,8 @@ while(true){
 
         if(queue.protectedSession() || queue.reportReady()) {
             const auto event=queue.tick(screen.queueExternalReady(),sceKernelGetProcessTimeWide());
+            if(queue.takeManualCapacityFailure())
+                screen.showToast(psvitaalive::L("QUEUE_NO_SPACE"),5600);
             if(event.state==q::TickState::Settled || event.state==q::TickState::StartFailed) {
                 if(const auto* job=queue.session().find(event.job)) {
                     if(event.step<job->steps.size()) {
