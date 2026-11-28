@@ -1,0 +1,44 @@
+{
+  "app_id": "electrobench",
+  "identifier": "psvitaalive-electrobench",
+  "source_url": "https://github.com/deadbeef7/ElectroBench/releases/download/v0.6/ElectroBench-vita.vpk",
+  "files": {
+    "electrobench v0.6.vpk": {
+      "size": 931095,
+      "md5": "1a4e0954665d98f309e042b3bac23caa",
+      "sha256": "96eb74faf150c2417ebc2dd83a7b31eff767933529fa73404421740ff58927f3"
+    },
+    "icon0.png": {
+      "size": 1431,
+      "md5": "566508c828756af2f43637e4280df85a",
+      "sha256": "63a12fe82da0028ff86a80e8f2eee6069ef5464b7391b06044d9bbafbeae02bd"
+    },
+    "SOURCES.txt": {
+      "size": 490,
+      "md5": "122d7c0ff877c7b4690a5abd02272e7f",
+      "sha256": "ae8c3ef5e9ded4bd09ccaf4bbbc6197d391b25d1bf0cbb99de01229aba698717"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/electrobench/63a12fe82da0028ff86a80e8f2eee6069ef5464b7391b06044d9bbafbeae02bd.png": "icon0.png"
+  },
+  "attempted": [
+    "electrobench v0.6.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-11-28T16:22:58+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "ELEB00002",
+    "name": "ElectroBench",
+    "search_title": "ElectroBench",
+    "version": "0.6",
+    "repo": "deadbeef7/ElectroBench",
+    "tag": "v0.6",
+    "asset": "ElectroBench-vita.vpk",
+    "url": "https://github.com/deadbeef7/ElectroBench/releases/download/v0.6/ElectroBench-vita.vpk",
+    "size": 931095,
+    "sha256": "96eb74faf150c2417ebc2dd83a7b31eff767933529fa73404421740ff58927f3",
+    "creator": "Ayoub Lakrad"
+  }
+}
