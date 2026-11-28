@@ -195,7 +195,8 @@ def destination(root, app, state, owner):
         raise Deferred("VERIFYING", "Earlier ZIP first creation is still pending")
     title = re.sub(r"[^A-Za-z0-9 ._()-]", " ", app["name"]).strip()[:100].strip()
     identifier = initial.select_destination(app_id, owner,
-        search=lambda o: initial.search_pilot(o, app_id, title))
+        search=lambda o: initial.search_pilot(o, app_id, title),
+        unrelated=initial.catalog_search_exclusions(root, app))
     if identifier.casefold() in fresh.reserved_identifiers(root, app_id):
         raise Deferred("SOURCE_REVIEW", "Destination reserved by another app")
     return identifier, True

@@ -424,7 +424,8 @@ def run_one(root, app_id, spec, creds, counts):
     reserved = reserved_identifiers(root, app_id)
     def choose():
         candidate = initial.select_destination(app_id, creds[2],
-            search=lambda owner: initial.search_pilot(owner, app_id, spec["search_title"]))
+            search=lambda owner: initial.search_pilot(owner, app_id, spec["search_title"]),
+            unrelated=initial.catalog_search_exclusions(root, app))
         if candidate.casefold() in reserved:
             raise Deferred("PENDING_MANUAL", "Identifier reserved by another app checkpoint")
         return candidate

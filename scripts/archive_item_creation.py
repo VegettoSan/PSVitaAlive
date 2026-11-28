@@ -14,7 +14,7 @@ import time
 from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
-from urllib.parse import urlparse, quote
+from urllib.parse import urlparse, quote, unquote
 
 import requests
 
@@ -28,7 +28,7 @@ from scripts.archive_backup_batch_preview import (
 )
 from scripts.archive_owner_preflight import fetch_item_metadata
 from scripts.catalog_schema_v2 import to_v1
-from scripts.sync_release_updates import select_current_download
+from scripts.sync_release_updates import select_current_download, app_repositories, normalized_repo
 
 PILOT = "vitaforge"
 STATE = Path("data/archive_item_creation_jobs.json")
@@ -131,7 +131,73 @@ def search_pilot(owner, app_id=PILOT, title="VitaForge"):
         raise Deferred("WAITING_ARCHIVE", "Account search unavailable; do not create") from None
 
 
-def select_destination(app_id, owner, *, fetch=lookup, search=search_pilot):
+def vpk_name_family(name):
+    """Compare only trailing numeric version labels, not arbitrary substrings."""
+    return re.sub(r"[-_. ]+v?\d+(?:[._-]\d+)*$", "", name[:-4].casefold())
+
+
+def catalog_search_exclusions(root, app):
+    """Recognize search hits already assigned to a different canonical VPK.
+
+    A title substring or an uploader match alone is not identity. Require an
+    unambiguous canonical Download/VPK reference and its actual remote file.
+    Unknown, shared, conflicting or multi-package items stay under review.
+    This never authorizes reuse of the other item's identifier.
+    """
+    indexed = {}
+    target_tid = str(app.get("title_id") or "").casefold()
+    target_repos = app_repositories(app)
+    target_link, _ = select_current_download(app.get("links"))
+    target_file = unquote(urlparse(target_link["url"]).path.rsplit("/", 1)[-1]).casefold() if target_link and isinstance(target_link.get("url"), str) else ""
+    def title_key(value):
+        return " ".join(re.findall(r"\w+", str(value or "").casefold()))
+    for path in sorted((root / "apps").glob("*.json")):
+        other = to_v1(json.loads(path.read_text("utf-8")))
+        link, _ = select_current_download(other.get("links"))
+        url = link.get("url") if link else None
+        ident = archive_id(url)
+        if not ident:
+            continue
+        name = unquote(urlparse(url).path.rsplit("/", 1)[-1])
+        if not name.casefold().endswith(".vpk"):
+            continue
+        indexed.setdefault(ident, []).append((other, name))
+
+    def unrelated(identifier, md):
+        records = indexed.get(identifier, [])
+        if len(records) != 1:
+            return False
+        other, name = records[0]
+        other_tid = str(other.get("title_id") or "").casefold()
+        if (not target_tid or not other_tid or target_tid == other_tid
+                or other.get("id") == app.get("id")
+                or target_repos & app_repositories(other)):
+            return False
+        metadata = md.get("metadata", {})
+        if title_key(metadata.get("title")) == title_key(app.get("name")):
+            return False
+        for field in ("title_id", "titleid", "psvita_title_id"):
+            value = metadata.get(field)
+            values = value if isinstance(value, list) else [value]
+            if any(str(v or "").casefold() == target_tid for v in values):
+                return False
+        source = metadata.get("source")
+        sources = source if isinstance(source, list) else [source]
+        if any(normalized_repo(v) in target_repos for v in sources):
+            return False
+        files = md.get("files", [])
+        if not isinstance(files, list):
+            return False
+        vpks = [f["name"] for f in files if isinstance(f, dict)
+                and isinstance(f.get("name"), str) and f["name"].casefold().endswith(".vpk")]
+        if name not in vpks or any(v.casefold() == target_file or target_tid in v.casefold() for v in vpks):
+            return False
+        return all(vpk_name_family(v) == vpk_name_family(name) for v in vpks)
+
+    return unrelated
+
+
+def select_destination(app_id, owner, *, fetch=lookup, search=search_pilot, unrelated=None):
     """First free stable identifier; never duplicate a known owned item.
 
     Check all four options for ownership before selecting a free one.
@@ -163,6 +229,11 @@ def select_destination(app_id, owner, *, fetch=lookup, search=search_pilot):
         if not isinstance(uploader, str) or not uploader.strip():
             raise Deferred("PENDING_MANUAL", f"Unknown owner: {candidate}")
         if item_owned_by_account(md, owner)[0]:
+            # Only broad search hits may be ruled out. Occupied exact
+            # destination options remain protected, regardless of metadata.
+            if candidate not in options and unrelated is not None and unrelated(candidate, md):
+                print(f"Archive discovery: {candidate} belongs to a different canonical VPK; ignoring search hit", flush=True)
+                continue
             raise Deferred("PENDING_MANUAL", f"Existing own candidate: {candidate}")
         print(f"Archive discovery: {candidate} belongs to another account", flush=True)
     if not free:

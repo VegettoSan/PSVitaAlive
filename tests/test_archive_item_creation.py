@@ -1,4 +1,7 @@
 import unittest
+import json
+import tempfile
+from pathlib import Path
 from unittest.mock import patch
 from scripts import archive_item_creation as a
 from scripts.archive_backup_batch import Deferred
@@ -50,6 +53,46 @@ class CreationTests(unittest.TestCase):
             a.select_destination("vitaforge", "expected",
                 fetch=lambda i: data if i == "old-vitaforge" else None,
                 search=lambda owner: ["old-vitaforge"])
+
+    def test_distinct_canonical_vpk_ignores_false_title_match(self):
+        app = {"id": "descent-vita", "title_id": "DSCT00001", "name": "Descent ディセント",
+               "links": [{"type": "Download", "name": "VPK", "url": "https://github.com/dev/descent/releases/download/1.0.3/Descent1.0.3.vpk"}]}
+        other = {"id": "amnesia-the-dark-descent", "title_id": "AMNE00001", "name": "Amnesia: The Dark Descent",
+                 "links": [{"type": "Download", "name": "VPK", "url": "https://archive.org/download/amnesia-the-dark-descent_202608/Amnesia-Vita-01.50.vpk"}]}
+        ident = "amnesia-the-dark-descent_202608"
+        md = {"metadata": {"uploader": "expected", "title": other["name"]},
+              "files": [{"name": "Amnesia-Vita-01.50.vpk"}, {"name": "Amnesia-Vita-01.00.vpk"}, {"name": "Game Files.zip"}]}
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            (root / "apps").mkdir()
+            (root / "apps" / "amnesia.json").write_text(json.dumps(other), encoding="utf-8")
+            unrelated = a.catalog_search_exclusions(root, app)
+            def select(candidate_md):
+                return a.select_destination(app["id"], "expected",
+                    fetch=lambda i: candidate_md if i == ident else None,
+                    search=lambda owner: [ident], unrelated=unrelated)
+            self.assertEqual(select(md), "psvitaalive-descent-vita")
+            for ambiguous in (
+                {**md, "files": []},
+                {**md, "files": md["files"] + [{"name": "Descent1.0.3.vpk"}]},
+                {**md, "files": md["files"] + [{"name": "unidentified.vpk"}]},
+                {**md, "metadata": {**md["metadata"], "title_id": app["title_id"]}},
+                {**md, "metadata": {**md["metadata"], "title": app["name"]}},
+            ):
+                with self.subTest(ambiguous=ambiguous):
+                    with self.assertRaisesRegex(Deferred, "Existing own candidate"):
+                        select(ambiguous)
+            # A second canonical VPK reference makes the association ambiguous.
+            (root / "apps" / "shared.json").write_text(json.dumps({**other, "id": "shared", "title_id": "OTHER0001"}), encoding="utf-8")
+            unrelated = a.catalog_search_exclusions(root, app)
+            with self.assertRaisesRegex(Deferred, "Existing own candidate"):
+                select(md)
+
+    def test_exact_destination_never_ignored_by_search_exclusion(self):
+        with self.assertRaisesRegex(Deferred, "Existing own candidate"):
+            a.select_destination("descent-vita", "expected",
+                fetch=lambda i: {"metadata": {"uploader": "expected"}, "files": []} if i == "psvitaalive-descent-vita" else None,
+                search=lambda owner: [], unrelated=lambda candidate, md: True)
 
     def test_three_occupied_options_select_fourth(self):
         data = {"metadata": {"uploader": "other"}, "files": []}
