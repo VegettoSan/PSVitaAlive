@@ -16,10 +16,10 @@
   "v": "0.1",
   "vd": "2026-11-20",
   "sz": 2533395,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/the-sims-3-ambitions-ios-vita/5ffb179dc46df1a3869034d5b97e793040f932cf68c932d6b3a09318a3c8b2b7.png",
+  "ic": "https://archive.org/download/psvitaalive-the-sims-3-ambitions-ios-vita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/the-sims-3-ambitions-ios-vita/1dbc28f512371d78c03af2d582425b8d4229137de07b0ae23d815baf6fd11979.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/the-sims-3-ambitions-ios-vita/5972bc3f1d587c7eaa04b980c9e52878758a77fdc7c1f0d47629760a0840f5d3.png"
+    "https://archive.org/download/psvitaalive-the-sims-3-ambitions-ios-vita/shot_01.png",
+    "https://archive.org/download/psvitaalive-the-sims-3-ambitions-ios-vita/shot_02.png"
   ],
   "sn": "Orbit",
   "si": "gh:1463116850",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/MetalSyntax/The-Sims-3-Ambitions-iOS-vita/releases/download/v0.1/sims3ambitions.vpk",
+      "u": "https://archive.org/download/psvitaalive-the-sims-3-ambitions-ios-vita/the-sims-3-ambitions-ios-vita%20v0.1.vpk",
       "rec": true
     }
   ]
