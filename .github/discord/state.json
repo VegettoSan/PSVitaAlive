@@ -894,6 +894,9 @@
     "DS8L00001": {
       "version": "v.0.6.3"
     },
+    "DSCT00001": {
+      "version": "1.0.3"
+    },
     "DSEMU0000": {
       "version": "v.0.2"
     },
@@ -2421,6 +2424,9 @@
     "PSVELG001": {
       "version": "1.0.0"
     },
+    "PSVFGT001": {
+      "version": "1.0.0"
+    },
     "PSVGC0001": {
       "version": "v.2.0"
     },
@@ -2457,6 +2463,9 @@
     "PSVSGHD01": {
       "version": "1.4.0"
     },
+    "PSVSIMS3A": {
+      "version": "0.1"
+    },
     "PSVSM0001": {
       "version": "1.0.3"
     },
@@ -2480,6 +2489,9 @@
     },
     "PSVZ00004": {
       "version": "v.1.0.0"
+    },
+    "PSVZ5I001": {
+      "version": "0.2"
     },
     "PSVZI0001": {
       "version": "1.1"
