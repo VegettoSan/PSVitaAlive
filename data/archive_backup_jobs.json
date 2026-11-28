@@ -1,6 +1,19 @@
 {
   "schema_version": 1,
-  "inflight": {},
+  "inflight": {
+    "manhunt": {
+      "version": "0.10.7",
+      "source_url": "https://github.com/xesf/manhunt-releases/releases/download/v0.10.7/manhunt-v0.10.7-vita.vpk",
+      "archive_identifier": "manhunt-1-2-ps-vita-port",
+      "filename": "manhunt v0.10.7.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-11-28T20:47:47+00:00",
+      "size_bytes": 1891445,
+      "title_id": "MHRE00001",
+      "sha256": "0e49c5b4199dee50a0274bb23ecbb4338d6d2170fba9f051612c28020c00313a",
+      "md5": "e6c35aa2b0eaad97a6acb6a146b690e5"
+    }
+  },
   "superseded": {
     "nfs-carbon": {
       "nfs-carbon v0.1.6.vpk": {
