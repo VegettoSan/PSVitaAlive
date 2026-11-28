@@ -4,6 +4,10 @@ on:
   push:
     branches:
       - main
+    paths:
+      - "web/**"
+      - ".github/workflows/pages.yml"
+      - "!web/**/*.md"
 
   workflow_dispatch:
 
