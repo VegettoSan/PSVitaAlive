@@ -270,6 +270,8 @@ bool DownloadManager::runJob(DownloadJob& job) {
 
     bool sizeLimitHit = false;
     bool diskSpaceHit = false;
+    job.pausedForSpace = false;
+    job.spaceRetryNeed = 0;
     bool remoteTotalKnown = false;
     uint64_t headerCheckedTotal = 0;
     uint64_t lastSaved = job.downloadedSize;
@@ -301,6 +303,7 @@ bool DownloadManager::runJob(DownloadJob& job) {
                     p.total, alreadyOnDisk, job.spaceMode);
                 if (!StorageManager::queryUx0Space(freeB, totalB) || freeB < needed) {
                     diskSpaceHit = true; // local stop, not an explicit user cancellation
+                    job.spaceRetryNeed = needed;
                     diagnostics::log("[DownloadManager] HTTP size preflight blocked need=" +
                         std::to_string(needed) + " free=" + std::to_string(freeB) +
                         " remote=" + std::to_string(p.total));
@@ -427,7 +430,8 @@ bool DownloadManager::runJob(DownloadJob& job) {
             ev.downloaded = job.downloadedSize;
             ev.total = job.expectedSize;
             ev.state = DownloadState::Paused;
-            ev.message = job.retainedFailure ? ::psvitaalive::L("NET_PAUSED_KEEP") :
+            ev.message = job.pausedForSpace ? ::psvitaalive::L("QUEUE_NO_SPACE") :
+                job.retainedFailure ? ::psvitaalive::L("NET_PAUSED_KEEP") :
                 (job.pausedForConnectivity
                 ? ::psvitaalive::L(downloadPreflightStatusKey(queryLinkConnectivity())
                     ? "NET_PAUSED_AUTO_LINK" : "NET_PAUSED_AUTO_SOURCE")
@@ -664,7 +668,15 @@ bool DownloadManager::runJob(DownloadJob& job) {
     }
     activeJobId_.clear();
 
-    if (diskSpaceHit) {
+    if (diskSpaceHit && job.queueManaged && !sizeLimitHit &&
+        !job.cancelRequested->load(std::memory_order_acquire)) {
+        // A capacity failure before the first byte is still nonterminal.
+        // Keep the same job identity; the stopped worker publishes physical
+        // staging sizes in finishPaused and HTTP revalidates on retry.
+        job.pausedForSpace = true;
+        return holdSavedFailure("not enough free space while downloading");
+    }
+    if (diskSpaceHit && !job.cancelRequested->load(std::memory_order_acquire)) {
         if (hasSavedProgress()) {
             diagnostics::log("[DownloadManager] low space; existing download retained");
             return holdSavedFailure("not enough free space while downloading");
