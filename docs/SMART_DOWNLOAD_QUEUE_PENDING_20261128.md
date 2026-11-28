@@ -170,3 +170,29 @@ Client PSVitaAlive/include/installer/{download_queue,queue_coordinator,queue_rec
 - Pendiente: verificar compilación nueva, ajuste de texto en 960x544 con 8 idiomas/estilos de fuente, números de hasta 100, batería y selección/scroll. No publicar Release. No se altera el comportamiento del instalador ni el historial.
 
 - CI del rediseño: pruebas host #82 exitosas; build #1020 falló por conversiones implícitas narrowing de RGBA8 (int a unsigned) en tres colores de la tabla visual. Commit c79addd corrige con static_cast<unsigned>, sin cambiar diseño ni lógica. Nueva compilación pendiente de verificación.
+
+## Corrección de regresión UI: comprobación asíncrona de Homebrew (2026-11-28, fase 1)
+
+**Estado:** código integrado directamente en `main`, candidato pendiente de CI y de prueba física. No implica publicación de una Release. [Commit de implementación e37259d](https://github.com/VegettoSan/PSVitaAlive/commit/e37259d1cd7317dccd9c15e56f21ecdaf1ea9a50).
+
+### Diagnóstico
+El mantenedor reportó congelamientos intermitentes al probar el VPK posterior a la versión estable 02.20. El log contiene spans `[QueueUiPerf] operation=install_probe` de hasta 1451 ms y ventanas `[QueuePerf]` con `max_loop_ms=2133 max_ui_ms=2132`. No se atribuye cada frame lento exclusivamente a este probe. La función introducida por [12289f0](https://github.com/VegettoSan/PSVitaAlive/commit/12289f0d26822d5adeaee0c7b289f22d447a0a72) permitía llamadas síncronas desde update durante la descarga; la limitación de frecuencia no limita la duración de una llamada de disco. El log privado no se incorpora al repositorio. Falta confirmar el SHA exacto del VPK probado.
+
+### Implementación y límites
+- `Client PSVitaAlive/source/ui/full_catalog_screen.cpp`: extraer `readHomebrewInstallStatus` de `queryLocalInstall`; ambas rutas conservan las mismas reglas de SFO, recibos de instalación y revisión de datos (dr). No se agregan catálogos, archivos persistentes ni bases de datos.
+- `AsyncInstallProbe`: trabajador VitaSDK con pila de 32 KiB, prioridad 0x10000120 y semáforo de capacidad uno. No copia CatalogItem ni el catálogo; solo Title ID original/normalizado, versión, dr, clave y resultado. No hay lista de trabajos acumulados.
+- Mailbox `Empty -> Pending -> Ready -> Empty` con publicación release/acquire. El trabajador no toca UI, mapas ni estado mutable del catálogo. La UI es propietaria exclusiva de la caché y de la generación; nunca espera por el resultado durante navegación. El hilo espera el semáforo sin polling. En shutdown se solicita su parada y se espera su salida; no se fuerza la interrupción de una llamada de I/O en curso.
+- Se conserva prioridad a selección visible desconocida, otras tarjetas visibles desconocidas, selección caducada y otras visibles caducadas. Se mantiene intervalo de 250 ms y TTL previo de 4/8 s en esta fase para aislar la regresión; se revisará el TTL/eventos después de validar. Una consulta en curso impide despachar otra; si no arranca el trabajador se conserva caché/Unknown, no se retorna al probe pasivo bloqueante.
+- Solo se despachan consultas durante las fases existentes Idle, Paused o Downloading con stage Downloading y sin recovery/pausa en transición. Se respetan guardas de UI, scroll y almacenamiento. Una lectura iniciada puede terminar después de un cambio de fase: se invalida su generación y se descarta el resultado, no se intenta cancelar el I/O nativo. Un cambio de sesión, invalidación de instalación/catálogo o probe síncrono nuevo invalida resultados anteriores.
+- Los estados pasivos no autorizan una instalación ni borrado. Las comprobaciones explícitas existentes y la detección sin cola se mantienen sin cambios funcionales. No se cambia el escaneo de filtros durante una cola ni el índice de PSP/PS1/Vita Games en esta fase. No se añade precarga global al inicio: se crea el trabajador, pero solo recibe solicitudes visibles cuando la cola lo permite. Estas son limitaciones deliberadas de esta primera fase, no objetivos ya completados.
+- Telemetría: `[InstallStatusWorker] started single-flight stack=32768` y `probe_ms=... title_id=...` para probes de al menos 100 ms. Los spans síncronos explícitos conservan `QueueUiPerf install_probe`. No se modifica el sistema de descarga, recuperación, extracción, energía ni las reglas de instalación.
+
+### Validación pendiente
+1. CI VitaSDK y regresiones existentes; no afirmar compilación exitosa hasta comprobarla.
+2. Misma Vita, mismos archivos y configuración: navegar por Homebrew no visitados durante descarga activa, tanto instalados como ausentes y actualizables. Confirmar actualización de badge y Abrir sin pulsar Descargar; comprobar selección rápida y fichas.
+3. Comparar `QueuePerf` max_loop_ms/max_ui_ms y frecuencia de frames >=100 ms por minuto; los probes lentos automáticos pueden seguir existiendo, pero deben aparecer como trabajo de `InstallStatusWorker` y no como bloqueo UI atribuible a ellos.
+4. Probar pausa, reanudación, transición de descarga a extracción/promoción, fin de trabajo, desinstalación e invalidación, cambio de catálogo y salida/reinicio. Verificar que un resultado viejo no vuelva a marcar una aplicación incorrectamente.
+5. Medir RAM/CPU y velocidad de descarga; 32 KiB es solo la pila, no el coste total. Confirmar rendimiento en SD2Vita y almacenamiento interno si disponibles.
+6. Tras validar esta fase, evaluar TTL mayor/invalidation basada en eventos, precarga progresiva e integración de filtros con la caché asíncrona. Documentar cada fase y resultados reales antes de considerar una Release.
+
+Decisión del mantenedor: trabajar exclusivamente en `main`, sin crear ramas nuevas; mantener documentación técnica acumulativa y distinguir implementación de validación.
