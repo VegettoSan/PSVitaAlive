@@ -30,7 +30,8 @@ from scripts.sync_release_updates import normalized_repo, release_asset_url_matc
 
 ROOT = Path(__file__).resolve().parents[1]
 POLICY = Path("config/orbit_publication_approved.json")
-ORBIT = "https://raw.githubusercontent.com/VegettoSan/PsVita-Homebrews-New-Releases/main/data/discovery/candidates.json"
+ORBIT_REPO = "VegettoSan/PsVita-Homebrews-New-Releases"
+ORBIT_BASE = "https://raw.githubusercontent.com/" + ORBIT_REPO + "/"
 CANONICAL = "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/"
 MAX_VPK = 64 * 1024 * 1024
 MAX_MEDIA = 2 * 1024 * 1024
@@ -69,6 +70,34 @@ def public_bytes(url, limit, api=False):
 def api_json(repo, endpoint):
     return json.loads(public_bytes("https://api.github.com/repos/" + (repo + "/" + endpoint).rstrip("/"),
                                    2 * 1024 * 1024, api=True))
+
+
+def resolve_orbit_revision(requested=""):
+    """Resolve main once, or use the exact checkpoint from the producer event."""
+    revision = requested
+    if not revision:
+        ref = api_json(ORBIT_REPO, "git/ref/heads/main")
+        require(ref.get("ref") == "refs/heads/main" and ref.get("object", {}).get("type") == "commit",
+                "Invalid Orbit main ref")
+        revision = ref["object"]["sha"]
+    require(isinstance(revision, str) and re.fullmatch(r"[0-9a-f]{40}", revision),
+            "Invalid Orbit checkpoint SHA")
+    return revision
+
+
+def read_orbit_json(revision, filename, limit, expected_hash=""):
+    """Both files are read from the same immutable, fixed-repository revision."""
+    require(re.fullmatch(r"[0-9a-f]{40}", revision), "Invalid Orbit checkpoint SHA")
+    require(filename in {"candidates.json", "enrichment_state.json"}, "Invalid Orbit snapshot file")
+    if expected_hash:
+        require(re.fullmatch(r"[0-9a-f]{64}", expected_hash), "Invalid Orbit snapshot hash")
+    raw = public_bytes(ORBIT_BASE + revision + "/data/discovery/" + filename, limit)
+    digest = hashlib.sha256(raw).hexdigest()
+    require(not expected_hash or digest == expected_hash, "Orbit snapshot hash mismatch: " + filename)
+    value = json.loads(raw)
+    require(isinstance(value, dict), "Invalid Orbit snapshot document")
+    print(f"Orbit snapshot {revision} {filename} sha256={digest} bytes={len(raw)}", flush=True)
+    return value
 
 
 def reviewed_license(root, app_id, repo, tag):
@@ -306,7 +335,10 @@ def main():
     args = parser.parse_args()
     policy = json.loads((ROOT / POLICY).read_text("utf-8"))
     require(policy["schema_version"] == 1 and len(policy["approved"]) <= 10, "Unsupported approval policy")
-    inventory = json.loads(public_bytes(ORBIT, 16*1024*1024))
+    revision = resolve_orbit_revision(os.environ.get("ORBIT_CHECKPOINT_SHA", ""))
+    inventory = read_orbit_json(revision, "candidates.json", 16*1024*1024,
+                                os.environ.get("ORBIT_CANDIDATES_SHA256", ""))
+    print("Orbit checkpoint selected:", revision, flush=True)
     for spec in policy["approved"]:
         try:
             stage_one(ROOT, spec, inventory.get(spec["candidate_key"], {}))
@@ -316,10 +348,20 @@ def main():
     if not config.get("enabled"):
         return 0
     require(1 <= config["max_new"] <= 6 and config["max_new"] <= config["max_checks"] <= 30, "Unsafe automatic policy")
-    state = json.loads(public_bytes(auto.QUEUE,32*1024*1024))
+    state = read_orbit_json(revision, "enrichment_state.json", 32*1024*1024,
+                            os.environ.get("ORBIT_STATE_SHA256", ""))
+    hints = (state.get("publication_queue") or {}).get("records") or {}
+    ready_keys = sorted(k for k, v in hints.items()
+                        if re.fullmatch(r"gh:[0-9]+", k) and isinstance(v, dict)
+                        and v.get("state") == "READY_TO_PUBLISH")
+    print("Orbit READY_TO_PUBLISH received:", len(ready_keys), json.dumps(ready_keys[:50]), flush=True)
     registry = json.loads((ROOT/"registry/retired_ids.json").read_text("utf-8"))
     diagnostics = {}
-    rows = auto.eligible_rows(inventory,state,config,auto.canonical_records(ROOT,"apps"),registry,diagnostics)
+    ready_deferrals = {}
+    rows = auto.eligible_rows(inventory,state,config,auto.canonical_records(ROOT,"apps"),registry,
+                              diagnostics, ready_deferrals=ready_deferrals)
+    if ready_deferrals:
+        print("Orbit ready candidate deferrals:", json.dumps(ready_deferrals, sort_keys=True), flush=True)
     print("Automatic eligibility deferrals:", json.dumps(diagnostics,sort_keys=True), flush=True)
     cursor_path = ROOT/auto.CURSOR
     cursor = json.loads(cursor_path.read_text("utf-8")) if cursor_path.exists() else {"last_key":""}

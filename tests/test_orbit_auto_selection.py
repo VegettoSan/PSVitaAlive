@@ -100,6 +100,20 @@ class AutomaticTests(unittest.TestCase):
         self.assertEqual(auto.eligible_rows({row[0]: row[1]}, state, self.policy, [], self.retired), [])
         self.assertTrue(auto.source_preflight_ready(row, {}, now))
 
+    def test_ready_deferral_diagnostics_do_not_bypass_policy(self):
+        entry = self.entry
+        key = entry["key"]
+        state = {"schema_version": 1, "records": {key: {"fingerprint": auto.fingerprint(entry),
+                 "result": {**self.result, "category": {"state": "missing"}}}},
+                 "publication_queue": {"schema_version": 2, "records": {key: {
+                     "state": "READY_TO_PUBLISH", "fingerprint": auto.fingerprint(entry), "sha256": "a"*64}}}}
+        diagnostics, details = {}, {}
+        rows = auto.eligible_rows({key: entry}, state, self.policy, [], self.retired,
+                                  diagnostics, ready_deferrals=details)
+        self.assertEqual(rows, [])
+        self.assertEqual(details, {key: "category review"})
+        self.assertEqual(diagnostics, {"category review": 1})
+
     def test_license_at_exact_tag(self):
         def api(repo,path):
             self.assertEqual(path,"license?ref=v1")

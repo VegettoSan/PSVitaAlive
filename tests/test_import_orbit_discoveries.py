@@ -1,4 +1,5 @@
 import copy
+import hashlib
 import io
 import json
 import struct
@@ -34,6 +35,35 @@ class ImportTests(unittest.TestCase):
                     "browser_download_url":"https://github.com/dev/demo/releases/download/v1.0/demo.vpk"}
         self.release={"draft":False,"prerelease":False,"tag_name":"v1.0",
                       "published_at":"2020-01-01T00:00:00Z","assets":[self.asset]}
+
+    def test_orbit_snapshot_pins_both_files(self):
+        sha = "a"*40
+        raw = b'{"schema_version":1}'
+        with patch.object(imp, "api_json", return_value={
+                "ref": "refs/heads/main", "object": {"type": "commit", "sha": sha}}) as api, \
+                patch.object(imp, "public_bytes", return_value=raw) as fetch:
+            revision = imp.resolve_orbit_revision()
+            self.assertEqual(revision, sha)
+            api.assert_called_once_with(imp.ORBIT_REPO, "git/ref/heads/main")
+            digest = hashlib.sha256(raw).hexdigest()
+            self.assertEqual(imp.read_orbit_json(revision, "candidates.json", 100, digest), {"schema_version":1})
+            imp.read_orbit_json(revision, "enrichment_state.json", 100, digest)
+            self.assertEqual([call.args[0] for call in fetch.call_args_list], [
+                imp.ORBIT_BASE + sha + "/data/discovery/candidates.json",
+                imp.ORBIT_BASE + sha + "/data/discovery/enrichment_state.json"])
+
+    def test_orbit_event_revision_and_hash_fail_closed(self):
+        sha = "b"*40
+        with patch.object(imp, "api_json") as api, patch.object(imp, "public_bytes", return_value=b"{}"):
+            self.assertEqual(imp.resolve_orbit_revision(sha), sha)
+            api.assert_not_called()
+            for invalid in ("main", "../main", "https://example.org", "a"*39):
+                with self.assertRaisesRegex(ValueError, "checkpoint SHA"):
+                    imp.resolve_orbit_revision(invalid)
+            with self.assertRaisesRegex(ValueError, "hash mismatch"):
+                imp.read_orbit_json(sha, "candidates.json", 100, "c"*64)
+            with self.assertRaisesRegex(ValueError, "snapshot file"):
+                imp.read_orbit_json(sha, "../config.json", 100)
 
     def test_candidate_and_status_policy(self):
         imp.validate_approval(self.spec,self.entry)

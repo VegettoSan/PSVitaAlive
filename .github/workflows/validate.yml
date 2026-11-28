@@ -121,12 +121,17 @@ jobs:
            (github.event_name == 'repository_dispatch' && github.event.action == 'orbit_enrichment_ready'))
         env:
           GH_TOKEN: ${{ github.token }}
+          ORBIT_CHECKPOINT_SHA: ${{ github.event_name == 'repository_dispatch' && github.event.action == 'orbit_enrichment_ready' && github.event.client_payload.orbit_sha || '' }}
+          ORBIT_CANDIDATES_SHA256: ${{ github.event_name == 'repository_dispatch' && github.event.action == 'orbit_enrichment_ready' && github.event.client_payload.candidates_sha256 || '' }}
+          ORBIT_STATE_SHA256: ${{ github.event_name == 'repository_dispatch' && github.event.action == 'orbit_enrichment_ready' && github.event.client_payload.state_sha256 || '' }}
         shell: bash
         run: |
           set -euo pipefail
           # A temporary Orbit or network problem should not prevent rebuilding
           # the already registered canonical catalog.
           if python -m pip install 'internetarchive==5.13.0' 'requests==2.32.5' 'Pillow==12.1.1'; then
+            python -m unittest discover -s tests -p 'test_import_orbit_discoveries.py' -v
+            python -m unittest discover -s tests -p 'test_orbit_auto_selection.py' -v
             if ! python -m scripts.import_orbit_discoveries --stage; then
               echo "::warning::Orbit import did not complete; the next scheduled run will retry."
             fi

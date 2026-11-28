@@ -118,7 +118,7 @@ def source_preflight_ready(row, state, now=None):
             and (not asset.get("digest") or asset["digest"] == "sha256:" + str(vpk.get("sha256", ""))))
 
 
-def eligible_rows(inventory, state, policy, existing, retired, diagnostics=None):
+def eligible_rows(inventory, state, policy, existing, retired, diagnostics=None, ready_deferrals=None):
     require(state.get("schema_version") == 1 and isinstance(state.get("records"), dict)
             and len(state["records"]) <= 5000, "Invalid Orbit checkpoint")
     ids = {a.get("id") for a in existing} | set(retired["apps"]["ids"])
@@ -126,9 +126,14 @@ def eligible_rows(inventory, state, policy, existing, retired, diagnostics=None)
     sources = {str(a.get("source_url", "")).rstrip("/").casefold() for a in existing}
     source_ids = {a.get("source_id") for a in existing if a.get("source_name") == "Orbit"}
     rows = []
+    hints = (state.get("publication_queue") or {}).get("records") or {}
     def skip(reason):
         if diagnostics is not None:
             diagnostics[reason] = diagnostics.get(reason, 0) + 1
+        hint = hints.get(key, {})
+        if (ready_deferrals is not None and re.fullmatch(r"gh:[0-9]+", key)
+                and isinstance(hint, dict) and hint.get("state") == "READY_TO_PUBLISH"):
+            ready_deferrals[key] = reason
     for key, record in state["records"].items():
         entry = inventory.get(key)
         if not isinstance(entry, dict) or not isinstance(record, dict) or record.get("fingerprint") != fingerprint(entry):
@@ -187,7 +192,14 @@ def eligible_rows(inventory, state, policy, existing, retired, diagnostics=None)
     from collections import Counter
     tcounts = Counter(row[2]["vpk"]["title_id"] for row in rows)
     icounts = Counter(row[1]["app_draft"]["id"] for row in rows)
-    return [row for row in rows if tcounts[row[2]["vpk"]["title_id"]] == 1 and icounts[row[1]["app_draft"]["id"]] == 1]
+    selected = []
+    for row in rows:
+        if tcounts[row[2]["vpk"]["title_id"]] == 1 and icounts[row[1]["app_draft"]["id"]] == 1:
+            selected.append(row)
+        else:
+            key = row[0]
+            skip("conflicting eligible identities")
+    return selected
 
 
 def mit_notice(repo, tag, api_json, public_bytes):
