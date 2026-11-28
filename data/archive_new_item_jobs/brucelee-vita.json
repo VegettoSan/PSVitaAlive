@@ -35,7 +35,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/brucelee-vita/501ac4bc016852f1bca9f4a5978a9e44911546f3ced217a4958cbe061b9f61aa.png": "shot_02.png"
   },
   "attempted": [
-    "brucelee-vita v1.0.1.vpk"
+    "brucelee-vita v1.0.1.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-11-28T16:02:13+00:00",
