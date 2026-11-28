@@ -1707,9 +1707,22 @@ bool InstallController::restoreSuspended(const queue::Job& job,queue::Token toke
     setFileName(step.fileName.c_str());setStage("Paused");
     setState(InstallStatus::State::Paused,::psvitaalive::L("DOWNLOAD_PAUSED_NOTE"));
     suspendedDownloads_.erase(it);
-    // Failure to create a worker, link loss, or a fresh capacity check
-    // leaves the native job paused. The next tick can suspend it again.
-    resumeDownloadImpl(true);
+    // Explicit Play clears the native retry budget as well as the model's.
+    // Failure to start must remain a typed recoverable hold, not a phantom
+    // manual pause or a running owner that never receives bytes.
+    const bool started=resumeDownloadImpl(!job.explicitResume);
+    if(!started) {
+        if(downloadPreflightStatusKey(queryLinkConnectivity())) {
+            download->pausedForInternet=true;
+        } else if(!download->pausedForSpace) {
+            download->retainedFailure=true;
+        }
+        diagnostics::log("[Queue] resume deferred job="+std::to_string(token.job)+
+            " serial="+std::to_string(token.serial));
+    } else {
+        diagnostics::log("[Queue] resume started job="+std::to_string(token.job)+
+            " serial="+std::to_string(token.serial));
+    }
     return true;
 }
 bool InstallController::suspendQueuedStep(queue::Session& session,const QueuedInstallObservation& observation,
@@ -1738,14 +1751,15 @@ bool InstallController::suspendQueuedStep(queue::Session& session,const QueuedIn
     }
     auto* download=downloads_.findJob(activeJobId_);
     if(!download || download->state!=DownloadState::Paused || download->cancelRequested->load())return false;
-    if(manual)reason=queue::Hold::Manual;
+    if(manual || (!global && download->manualPauseRequested->load(std::memory_order_acquire)))
+        reason=queue::Hold::Manual;
     else if(global && download->manualPauseRequested->load())reason=queue::Hold::None;
     else if(download->pausedForSpace)reason=queue::Hold::Space;
     else if(!linkReady || downloadPreflightStatusKey(queryLinkConnectivity()) || download->pausedForInternet)
         reason=queue::Hold::Network;
     else if(download->pausedForConnectivity)reason=queue::Hold::Retry;
     else if(download->retainedFailure)reason=queue::Hold::Exhausted;
-    else reason=queue::Hold::Manual;
+    else reason=queue::Hold::Exhausted; // unexpected native stop, not a user pause
     SuspendedDownload entry;
     entry.job=token.job;entry.step=token.step;entry.downloadId=activeJobId_;
     entry.temporaryPath=download->temporaryPath;entry.displayTitle=activeDisplayTitle_;

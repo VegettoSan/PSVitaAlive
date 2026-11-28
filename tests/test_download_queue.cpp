@@ -46,6 +46,8 @@ int main() {
         assert((psvitaalive::ui::queueDisplayOrder(jobs)==std::vector<uint64_t>{2,4,5,1,3,6}));
         jobs[1].state=State::Completed; jobs[3].state=State::Running;
         assert((psvitaalive::ui::queueDisplayOrder(jobs)==std::vector<uint64_t>{4,5,1,2,3,6}));
+        jobs[3].state=State::Waiting; jobs[3].hold=Hold::Manual;
+        assert((psvitaalive::ui::queueDisplayOrder(jobs)==std::vector<uint64_t>{5,4,1,2,3,6}));
         for(size_t i=0;i<jobs.size();++i)assert(jobs[i].id==i+1);
     }
     // Hardware regression: Archive.org ZIP is 290 bytes larger than the

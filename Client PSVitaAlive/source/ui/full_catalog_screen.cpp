@@ -12827,7 +12827,12 @@ void FullCatalogScreen::syncQueueDisplay(bool allowAnimation) {
     auto next=queueDisplayOrder(queueSession_->jobs());
     if(next==queueDisplayIds_)return;
     const bool sameSize=next.size()==queueDisplayIds_.size();
-    const bool followHead=queueScroll_==0 && !queueDisplayIds_.empty() &&
+    const auto* selectedJob=queueSession_->find(queueSelectedId_);
+    // Do not silently move focus away from a job the user just paused;
+    // the next Square/Play must still refer to the same selected identity.
+    const bool heldSelection=selectedJob && selectedJob->state==::psvitaalive::queue::State::Waiting &&
+        (selectedJob->hold==::psvitaalive::queue::Hold::Manual || selectedJob->hold==::psvitaalive::queue::Hold::Exhausted);
+    const bool followHead=!heldSelection && queueScroll_==0 && !queueDisplayIds_.empty() &&
         queueSelectedId_==queueDisplayIds_.front() && !queueDetail_ && !queueConfirmCancel_;
     const bool animate=allowAnimation && sameSize && !next.empty() &&
         queueVisible_ && !queueHistoryMode() && !queueDetail_ && !queueConfirmCancel_ && !gProtectionActive;
@@ -13460,6 +13465,10 @@ void FullCatalogScreen::drawQueueScreen() {
     else if(queueWaitingNetwork_)label(24,447,910,ACCENT,.85f,::psvitaalive::L("QUEUE_NETWORK_NOTE"));
     else if(queueGlobalPaused_)label(24,447,910,ACCENT,.85f,
         ::psvitaalive::L(queueSession_->activeToken().job?"QUEUE_PAUSE_AFTER_STEP":"QUEUE_GLOBAL_PAUSED"));
+    if(!queueWaitingSpace_ && !queueWaitingNetwork_ && !queueGlobalPaused_ && !queueInvariantBlocked_ &&
+       !queueSession_->activeToken().job && selected && selected->state==State::Waiting &&
+       (selected->hold==Hold::Manual || selected->hold==Hold::Exhausted))
+        label(24,447,910,ACCENT,.85f,::psvitaalive::L("QUEUE_HOLD_RETRY"));
     if(queueInvariantBlocked_)label(24,447,910,ACCENT,.73f,::psvitaalive::L("QUEUE_BUSY"));
     const bool recovery=active && queueStatus_.zipRecoveryAvailable;
     btn(20,478,212,queueReport_ && !queueDetail_?"QUEUE_CLOSE_REPORT":"QUEUE_BACK",false,&ctrl_circle_classic);

@@ -332,5 +332,35 @@ int main() {
         assert(q.tick(true,53000003).state==TickState::Settled);
         assert(q.session().find(a.job)->activeTimeUs==5000000);
     }
+    {
+        // A is actively paused, C has never started. B may finish, but
+        // neither held item may acquire the worker without its own Play.
+        FakeBackend b; FakeCatalog c; TestQueue q(b,c); b.allowSuspend=true;
+        assert(q.submit(makeJob("A"),true).code==SubmitCode::Accepted);
+        assert(q.submit(makeJob("B"),true).code==SubmitCode::Accepted);
+        assert(q.submit(makeJob("C"),true).code==SubmitCode::Accepted);
+        const auto cId=q.session().jobs()[2].id;
+        assert(q.pauseWaiting(cId));
+        assert(q.tick(true,1).state==TickState::Running);
+        const auto a=b.owner;
+        assert(q.pause(a));b.stopped=true;
+        assert(q.tick(true,2).state==TickState::Suspended);
+        assert(q.tick(true,3).state==TickState::Running && b.owner.job!=a.job && b.owner.job!=cId);
+        b.status.terminal=true;
+        assert(q.tick(true,4).state==TickState::Settled);
+        assert(q.tick(true,5).state==TickState::WaitingPause && !b.owner.job && b.starts==2);
+        assert(q.tick(true,60000000,false).state==TickState::WaitingPause);
+        assert(q.tick(true,120000000,true).state==TickState::WaitingPause && b.starts==2);
+        assert(q.session().find(a.job)->hold==Hold::Manual && q.session().find(cId)->hold==Hold::Manual);
+        assert(q.resumeWaiting(a.job,120000001));
+        assert(q.tick(true,120000002).state==TickState::Running && b.owner.job==a.job && b.owner.serial!=a.serial);
+        assert(q.session().find(a.job)->explicitResume);
+        assert(q.session().find(cId)->hold==Hold::Manual);
+        b.status.terminal=true;
+        assert(q.tick(true,120000003).state==TickState::Settled);
+        assert(q.tick(true,120000004).state==TickState::WaitingPause);
+        assert(q.resumeWaiting(cId,120000005));
+        assert(q.tick(true,120000006).state==TickState::Running && b.owner.job==cId);
+    }
     std::cout<<"Queue coordinator tests passed\n";
 }

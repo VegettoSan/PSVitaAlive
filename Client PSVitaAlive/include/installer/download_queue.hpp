@@ -209,6 +209,7 @@ struct Job {
     // with recovery/history; never serialize an executable native handle.
     Hold hold=Hold::None;
     bool suspended=false, resumePriority=false;
+    bool explicitResume=false; // live user intent, not an automatic retry
     uint64_t savedBytes=0, savedTotal=0, retryAtUs=0, retryHighWater=0;
     unsigned retryAttempts=0;
     uint64_t activeTimeUs=0; // active work, excluding queued/paused time
@@ -304,11 +305,11 @@ public:
         if(!j || j->state!=State::Waiting || owner_==id || active_.job==id)return false;
         if(pause) {
             if(j->hold==Hold::Manual)return false;
-            j->hold=Hold::Manual; j->resumePriority=false;
+            j->hold=Hold::Manual; j->resumePriority=false; j->explicitResume=false;
         } else {
             if(j->hold==Hold::None && !j->suspended)return false;
             j->hold=Hold::None; j->retryAtUs=0; j->retryAttempts=0;
-            j->retryHighWater=j->savedBytes; j->resumePriority=true;
+            j->retryHighWater=j->savedBytes; j->resumePriority=true; j->explicitResume=true;
         }
         ++generation_; return true;
     }
@@ -330,7 +331,8 @@ public:
             if(j->retryAttempts>=maxDeferredAttempts)reason=Hold::Exhausted;
             else ++j->retryAttempts;
         }
-        j->hold=reason; j->resumePriority=reason==Hold::Retry || reason==Hold::None || reason==Hold::Network;
+        j->hold=reason; j->explicitResume=false;
+        j->resumePriority=reason==Hold::Retry || reason==Hold::None || reason==Hold::Network;
         const uint64_t delay=reason==Hold::Retry?5000000ULL*j->retryAttempts:
             reason==Hold::Space?15000000ULL:0;
         j->retryAtUs=saturatingSpaceAdd(nowUs,delay);
@@ -356,7 +358,7 @@ public:
         auto* j=mutableJob(token.job);
         if(!j || j->nextStep!=token.step || token.step>=j->steps.size())return false;
         j->steps[token.step].state=State::Waiting; j->state=State::Waiting;
-        j->hold=reason;j->resumePriority=reason==Hold::Network;
+        j->hold=reason;j->resumePriority=reason==Hold::Network;j->explicitResume=false;
         j->retryAtUs=reason==Hold::Space?saturatingSpaceAdd(nowUs,15000000ULL):0;
         owner_=0;active_={};++generation_;return true;
     }
@@ -429,7 +431,7 @@ public:
         }
         if(!consume(free,job.admissionSpace)) return Admission::NoSpace;
         job.id=nextId_++; job.state=State::Waiting; job.nextStep=0; job.aborted=false; job.handoffDeferred=false;
-        job.hold=Hold::None; job.suspended=job.resumePriority=false;
+        job.hold=Hold::None; job.suspended=job.resumePriority=job.explicitResume=false;
         job.savedBytes=job.savedTotal=job.retryAtUs=job.retryHighWater=job.activeTimeUs=0;job.retryAttempts=0;
         jobs_.push_back(std::move(job)); ++generation_;
         return Admission::Accepted;
@@ -463,7 +465,8 @@ public:
                 for(auto& candidate:jobs_) {
                     if(candidate.state!=State::Waiting || candidate.nextStep>=candidate.steps.size() ||
                        !eligible(candidate,nowUs) || (!linkReady && candidate.steps[candidate.nextStep].savedZipPath.empty()))continue;
-                    const int rank=candidate.id==lastDeferred_?2:(candidate.resumePriority?0:1);
+                    // Explicit Play overrides the automatic retry fairness penalty.
+                    const int rank=candidate.explicitResume?0:candidate.id==lastDeferred_?2:(candidate.resumePriority?0:1);
                     if(reordered && rank!=priority)continue;
                     if(!reordered && priority!=0)continue;
                     const Space space=pendingSpace(candidate,snapshot);
@@ -525,7 +528,7 @@ public:
         Job* j=mutableJob(token.job);
         if(!j || j->nextStep!=token.step) return false;
         j->suspended=false; j->savedBytes=j->savedTotal=0; j->retryAttempts=0;
-        j->retryAtUs=j->retryHighWater=0; j->hold=Hold::None; j->resumePriority=false;
+        j->retryAtUs=j->retryHighWater=0; j->hold=Hold::None; j->resumePriority=false; j->explicitResume=false;
         Step& s=j->steps[token.step]; s.result=std::move(result);
         s.details=std::move(details);
         s.state=outcome==Outcome::Completed?State::Completed:

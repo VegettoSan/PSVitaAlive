@@ -10,7 +10,13 @@ inline std::vector<uint64_t> queueDisplayOrder(const std::vector<queue::Job>& jo
     std::vector<uint64_t> ids;
     ids.reserve(jobs.size());
     for(const auto& job:jobs)if(job.state==queue::State::Running)ids.push_back(job.id);
-    for(const auto& job:jobs)if(job.state==queue::State::Waiting)ids.push_back(job.id);
+    // A held entry is not the next download. Keep it visible after the
+    // runnable entries, but before the terminal history of this session.
+    const auto manual=[](const queue::Job& job) {
+        return job.hold==queue::Hold::Manual || job.hold==queue::Hold::Exhausted;
+    };
+    for(const auto& job:jobs)if(job.state==queue::State::Waiting && !manual(job))ids.push_back(job.id);
+    for(const auto& job:jobs)if(job.state==queue::State::Waiting && manual(job))ids.push_back(job.id);
     for(const auto& job:jobs)
         if(job.state!=queue::State::Running && job.state!=queue::State::Waiting)ids.push_back(job.id);
     return ids;
