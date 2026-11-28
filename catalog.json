@@ -6442,10 +6442,10 @@
     "v": "1.0.1",
     "vd": "2026-11-02",
     "sz": 876952,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/brucelee-vita/d8e9a2bca5b52bfd83548e79ee0ead61d016b706b01585d729270d8f43ce0d8a.png",
+    "ic": "https://archive.org/download/psvitaalive-brucelee-vita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/brucelee-vita/7d046d2272025991c336ad2df120cfc7a648c5ae5913e944b847d52b9f1c196d.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/brucelee-vita/501ac4bc016852f1bca9f4a5978a9e44911546f3ced217a4958cbe061b9f61aa.png"
+      "https://archive.org/download/psvitaalive-brucelee-vita/shot_01.png",
+      "https://archive.org/download/psvitaalive-brucelee-vita/shot_02.png"
     ],
     "sn": "Orbit",
     "si": "gh:1442393826",
@@ -6460,7 +6460,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/lferrete/brucelee-vita/releases/download/v1.0.1/brucelee.vpk",
+        "u": "https://archive.org/download/psvitaalive-brucelee-vita/brucelee-vita%20v1.0.1.vpk",
         "rec": true
       }
     ]
@@ -8440,9 +8440,9 @@
     "v": "0.0.4",
     "vd": "2026-10-24",
     "sz": 17123670,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitaspot/02a7281407184bd962d398d43ddc6da5698f6bfd5f9808cdafc7126929530405.png",
+    "ic": "https://archive.org/download/psvitaalive-vitaspot/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitaspot/b678fcc5d7729b79d3f1d8c46f404e62e6394742e453c8411e3b4f8e835c3643.png"
+      "https://archive.org/download/psvitaalive-vitaspot/shot_01.png"
     ],
     "sn": "Orbit",
     "si": "gh:1426173888",
@@ -8457,7 +8457,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/0oPerryo0/VitaSpot/releases/download/v0.0.4/VitaSpot.vpk",
+        "u": "https://archive.org/download/psvitaalive-vitaspot/vitaspot%20v0.0.4.vpk",
         "rec": true
       }
     ]
@@ -8833,9 +8833,9 @@
     "v": "1.1",
     "vd": "2026-10-21",
     "sz": 574454,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/elma-vita/99c12558923b919df1e6a8a5c7a209bf1ac688b37995522253f1ceee7ec23959.png",
+    "ic": "https://archive.org/download/psvitaalive-elma-vita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/elma-vita/83fd24fbb9df3147f601f002f952e868045037c867803d866297a159e0b4d13e.png"
+      "https://archive.org/download/psvitaalive-elma-vita/shot_01.png"
     ],
     "sn": "Orbit",
     "si": "gh:1425826313",
@@ -8850,7 +8850,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/bosshunter/elma-vita/releases/download/v1.1/elma.vpk",
+        "u": "https://archive.org/download/psvitaalive-elma-vita/elma-vita%20v1.1.vpk",
         "rec": true
       }
     ]
@@ -9905,9 +9905,9 @@
     "v": "1.0",
     "vd": "2026-10-09",
     "sz": 13545235,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rua-vita/128268d3111883151136471abbdd45018841fbba91355e9058c6b4fa435990a3.png",
+    "ic": "https://archive.org/download/psvitaalive-rua-vita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rua-vita/fbdd157c8bcd281eaa99ffb4e7b4553c3fbb3eb88dde6926b402eb71be016140.png"
+      "https://archive.org/download/psvitaalive-rua-vita/shot_01.png"
     ],
     "sn": "Orbit",
     "si": "gh:1412361837",
@@ -9922,7 +9922,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/stoicpingu/RUA-vita/releases/download/v1.0/robot-unicorn-native.vpk",
+        "u": "https://archive.org/download/psvitaalive-rua-vita/rua-vita%20v1.0.vpk",
         "rec": true
       }
     ]
