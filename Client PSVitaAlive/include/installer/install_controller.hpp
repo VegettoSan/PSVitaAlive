@@ -137,6 +137,7 @@ public:
     bool cancelQueuedStep(queue::Token token);
     bool pauseQueuedStep(queue::Token token);
     bool resumeQueuedStep(queue::Token token);
+    bool queuedResumeCapacityDenied() const { return queuedResumeCapacityDenied_; }
     bool resolveQueuedZip(queue::Token token, bool keep, std::string* savedPath=nullptr);
     bool ownsQueuedStep() const { return queuedToken_.job != 0; }
 
