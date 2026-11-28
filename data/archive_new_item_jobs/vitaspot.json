@@ -1,0 +1,50 @@
+{
+  "app_id": "vitaspot",
+  "identifier": "psvitaalive-vitaspot",
+  "source_url": "https://github.com/0oPerryo0/VitaSpot/releases/download/v0.0.4/VitaSpot.vpk",
+  "files": {
+    "vitaspot v0.0.4.vpk": {
+      "size": 17123670,
+      "md5": "cd53d414a1b617a921c074596ec0b85f",
+      "sha256": "2990ed24543c63d00f87740b670f276f41d3d6a3482f038ef048d1e6f3112148"
+    },
+    "icon0.png": {
+      "size": 390,
+      "md5": "414f7ded94f0a44f7943147e7a1b3489",
+      "sha256": "02a7281407184bd962d398d43ddc6da5698f6bfd5f9808cdafc7126929530405"
+    },
+    "shot_01.png": {
+      "size": 1282,
+      "md5": "9f7ed930f2ddcf3a443230d2622256c5",
+      "sha256": "b678fcc5d7729b79d3f1d8c46f404e62e6394742e453c8411e3b4f8e835c3643"
+    },
+    "SOURCES.txt": {
+      "size": 624,
+      "md5": "e97e21993692ec00989fc8128d20e3db",
+      "sha256": "171c9f94dffe420dd141bf78812eca310db83f100ad556a51480dbda34b1cc14"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitaspot/02a7281407184bd962d398d43ddc6da5698f6bfd5f9808cdafc7126929530405.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitaspot/b678fcc5d7729b79d3f1d8c46f404e62e6394742e453c8411e3b4f8e835c3643.png": "shot_01.png"
+  },
+  "attempted": [
+    "vitaspot v0.0.4.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-11-28T16:00:36+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "VTAM00001",
+    "name": "VitaSpot",
+    "search_title": "VitaSpot",
+    "version": "0.0.4",
+    "repo": "0oPerryo0/VitaSpot",
+    "tag": "v0.0.4",
+    "asset": "VitaSpot.vpk",
+    "url": "https://github.com/0oPerryo0/VitaSpot/releases/download/v0.0.4/VitaSpot.vpk",
+    "size": 17123670,
+    "sha256": "2990ed24543c63d00f87740b670f276f41d3d6a3482f038ef048d1e6f3112148",
+    "creator": "Perry"
+  }
+}
