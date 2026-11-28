@@ -1,0 +1,40 @@
+{
+  "id": "psvitahub",
+  "tid": "PSVITAHUB",
+  "n": "PS Vita Hub",
+  "d": "PS Vita Hub — Modern PS5-inspired Homebrew & Store Client for PlayStation Vita",
+  "ld": "Cliente homebrew moderno de nueva generación para **PlayStation Vita** basado en los catálogos de **PSVitaAlive**, renderizado de forma nativa a **960×544 / 60 FPS** con aceleración por hardware (**VitaGL**).",
+  "aids": [
+    "gt5juanpiquer-star"
+  ],
+  "cid": "utilities",
+  "sids": [
+    "other"
+  ],
+  "req": "- After installing or updating to PS Vita Hub v1.0.0, you MUST reboot your PS Vita once so SceShell loads the updated 64-bit ur0:tai/psvitahub_daemon.suprx daemon (ZIP64 >2 GB extraction, LiveArea C2 error suppression, and SceShell uninstall fallback).",
+  "st": "Archive",
+  "v": "1.0.0",
+  "vd": "2026-11-28",
+  "sz": 3376002,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/psvitahub/d40920f3dfdefd693032a880f21d5cf641607009adbd5edf591fc8a8e3c9f4fb.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/psvitahub/988f3537222368bda6e478e972c9c4ea6e0dca1db2e8b4f4aa262c67d3982a64.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1475355096",
+  "su": "https://github.com/gt5juanpiquer-star/PSVitaHub",
+  "rp": "https://github.com/gt5juanpiquer-star/PSVitaHub/releases/tag/v1.0.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/gt5juanpiquer-star/PSVitaHub"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/gt5juanpiquer-star/PSVitaHub/releases/download/v1.0.0/PSVitaHub.vpk",
+      "rec": true
+    }
+  ]
+}

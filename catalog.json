@@ -163,6 +163,46 @@
     ]
   },
   {
+    "id": "psvitahub",
+    "tid": "PSVITAHUB",
+    "n": "PS Vita Hub",
+    "d": "PS Vita Hub — Modern PS5-inspired Homebrew & Store Client for PlayStation Vita",
+    "ld": "Cliente homebrew moderno de nueva generación para **PlayStation Vita** basado en los catálogos de **PSVitaAlive**, renderizado de forma nativa a **960×544 / 60 FPS** con aceleración por hardware (**VitaGL**).",
+    "aids": [
+      "gt5juanpiquer-star"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "other"
+    ],
+    "req": "- After installing or updating to PS Vita Hub v1.0.0, you MUST reboot your PS Vita once so SceShell loads the updated 64-bit ur0:tai/psvitahub_daemon.suprx daemon (ZIP64 >2 GB extraction, LiveArea C2 error suppression, and SceShell uninstall fallback).",
+    "st": "Archive",
+    "v": "1.0.0",
+    "vd": "2026-11-28",
+    "sz": 3376002,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/psvitahub/d40920f3dfdefd693032a880f21d5cf641607009adbd5edf591fc8a8e3c9f4fb.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/psvitahub/988f3537222368bda6e478e972c9c4ea6e0dca1db2e8b4f4aa262c67d3982a64.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1475355096",
+    "su": "https://github.com/gt5juanpiquer-star/PSVitaHub",
+    "rp": "https://github.com/gt5juanpiquer-star/PSVitaHub/releases/tag/v1.0.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/gt5juanpiquer-star/PSVitaHub"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/gt5juanpiquer-star/PSVitaHub/releases/download/v1.0.0/PSVitaHub.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "super-mario-galaxy",
     "tid": "SMGV00001",
     "n": "Super Mario Galaxy",
@@ -219,6 +259,46 @@
       "https://archive.org/download/smg-vita/shot0.png",
       "https://archive.org/download/smg-vita/shot.png",
       "https://archive.org/download/smg-vita/shot1.png"
+    ]
+  },
+  {
+    "id": "fnaf2-ps-vita",
+    "tid": "FNAF20002",
+    "n": "Five Nights at Freddy's 2",
+    "d": "Unofficial PS Vita port of FNaF 2 (Android 2.0.6)",
+    "ld": "An unofficial PS Vita port of **Five Nights at Freddy's 2** (Android version 2.0.7, also works with 2.0.6).",
+    "aids": [
+      "noxgp"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- You need a Vita with HENkaku/Ensō and VitaShell, and a PC with Python 3.8+ and ffmpeg.\n- Prepare the game data. Download FNaF2_Vita_DataTool.zip and extract it.\n- Copy the data to the Vita. Copy the game folder to ux0:data/fnaf2/, so you have ux0:data/fnaf2/game/application.ccn. Watch out for a nested game/game folder.\n- This repository contains no game files. You need your own legally obtained copy of the FNaF 2 Android APK.\n- You need a Vita with HENkaku/Ensō and VitaShell, plus a PC with Python 3.8+ and ffmpeg. Windows, macOS and Linux all work.\n- Copy the data to the Vita. Copy the game folder to ux0:data/fnaf2/, so you end up with ux0:data/fnaf2/game/application.ccn. Watch out for a nested game/game folder.",
+    "st": "Archive",
+    "v": "1.0.2",
+    "vd": "2026-11-27",
+    "sz": 989682,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fnaf2-ps-vita/b599b8cc9ebc76ad2e1cbdf4012ce37a5e083654abbee4fbe3fb787a9dcd2c83.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fnaf2-ps-vita/895c226cc8854492836c655f116160cd2d50b723ee3c6b96e27668e3bc380d1d.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1467940122",
+    "su": "https://github.com/noxgp/fnaf2_ps_vita",
+    "rp": "https://github.com/noxgp/fnaf2_ps_vita/releases/tag/v1.0.2",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/noxgp/fnaf2_ps_vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/noxgp/fnaf2_ps_vita/releases/download/v1.0.2/FNaF2_Vita_v1.0.2.vpk",
+        "rec": true
+      }
     ]
   },
   {
