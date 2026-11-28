@@ -42,6 +42,7 @@ struct HistoryEntry {
     std::string name, titleId, version;
     std::string iconCacheKey;
     uint64_t epoch=0;
+    uint64_t durationSeconds=UINT64_MAX; // unknown in v1/v2 history
     State state=State::Failed;
     bool installAll=false;
     std::vector<HistoryStep> steps;
@@ -77,6 +78,7 @@ public:
             if(validHistoryIconKey(job.iconCacheKey))e.iconCacheKey=job.iconCacheKey;
             if(e.name.empty()) e.name=e.titleId.empty()?"-":e.titleId;
             e.epoch=epoch; e.state=job.state; e.installAll=job.installAll;
+            e.durationSeconds=job.activeTimeUs/1000000ULL;
             bool valid=true;
             for(const auto& step:job.steps) {
                 if(!historyStepTerminal(step.state) || step.component>Component::Other) {valid=false;break;}
@@ -92,10 +94,10 @@ public:
     // Explicit little-endian format, independent of native struct padding.
     // The checksum detects torn writes/corruption, not malicious modification.
     std::string encode(uint64_t serial) const {
-        std::string out="PSQH2";
+        std::string out="PSQH3";
         put(out,serial,8); put(out,entries_.size(),1);
         for(const auto& e:entries_) {
-            put(out,e.epoch,8); put(out,static_cast<unsigned>(e.state),1);
+            put(out,e.epoch,8); put(out,e.durationSeconds,8); put(out,static_cast<unsigned>(e.state),1);
             put(out,e.installAll?1:0,1); str(out,e.name); str(out,e.titleId); str(out,e.version);
             str(out,e.iconCacheKey);
             put(out,e.steps.size(),1);
@@ -110,7 +112,8 @@ public:
     bool decode(const std::string& data,uint64_t& serial) {
         if(data.size()<18 || data.size()>maxBytes)return false;
         const bool legacy=data.compare(0,5,"PSQH1")==0;
-        if(!legacy && data.compare(0,5,"PSQH2")!=0)return false;
+        const bool v3=data.compare(0,5,"PSQH3")==0;
+        if(!legacy && !v3 && data.compare(0,5,"PSQH2")!=0)return false;
         const size_t end=data.size()-4; size_t pos=end; uint64_t crc=0;
         if(!get(data,pos,data.size(),4,crc) || crc!=checksum(data,end))return false;
         pos=5; uint64_t seq=0,count=0;
@@ -118,7 +121,8 @@ public:
         std::vector<HistoryEntry> loaded; loaded.reserve(static_cast<size_t>(count));
         for(size_t n=0;n<count;++n) {
             HistoryEntry e; uint64_t state=0,all=0,steps=0;
-            if(!get(data,pos,end,8,e.epoch) || !get(data,pos,end,1,state) ||
+            if(!get(data,pos,end,8,e.epoch) ||
+               (v3 && !get(data,pos,end,8,e.durationSeconds)) || !get(data,pos,end,1,state) ||
                state>static_cast<unsigned>(State::Skipped) || !historyJobTerminal(static_cast<State>(state)) ||
                !get(data,pos,end,1,all) || all>1 ||
                !readStr(data,pos,end,240,e.name) || e.name.empty() ||

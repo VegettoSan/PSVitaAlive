@@ -31,10 +31,12 @@ int main() {
     assert(!h.observe(s,1) && h.entries().empty());
     const auto start=s.claim(snap(s),true);
     assert(start.status==Dispatch::Started && !h.observe(s,2));
+    s.recordActiveTime(start.token,123000000);
     assert(s.settle(start.token,Outcome::Completed,true,false,"SECRET_RESULT"));
     assert(h.observe(s,3) && h.entries().size()==1 && !h.observe(s,4));
     assert(h.entries()[0].state==State::Completed && h.entries()[0].epoch==3);
     assert(h.entries()[0].steps[0].state==State::Completed);
+    assert(h.entries()[0].durationSeconds==123);
     const auto encoded=h.encode(1);
     assert(encoded.find("SECRET")==std::string::npos);
     History loaded;uint64_t serial=0;
@@ -43,8 +45,17 @@ int main() {
     assert(!validHistoryIconKey("../app_U_12345678.png"));
     assert(!validHistoryIconKey("ux0:app_U_12345678.png"));
     assert(validHistoryIconKey("app_U_12345678.img"));
-    // Convert this single fixture to the exact v1 layout and re-check checksum.
+    assert(loaded.entries()[0].durationSeconds==123);
+    // Convert this single fixture to the exact v2 layout and re-check checksum.
     std::string legacy=encoded;
+    legacy[4]='2';
+    legacy.erase(14+8,8);
+    legacy.resize(legacy.size()-4);
+    uint32_t v2crc=2166136261u;
+    for(unsigned char c:legacy){v2crc^=c;v2crc*=16777619u;}
+    for(unsigned i=0;i<4;++i)legacy.push_back(static_cast<char>((v2crc>>(8*i))&255));
+    History v2;uint64_t v2serial=0;
+    assert(v2.decode(legacy,v2serial) && v2.entries()[0].durationSeconds==UINT64_MAX);
     legacy[4]='1';
     const size_t keyOffset=14+8+1+1+2+1+2+9+2+3;
     legacy.erase(keyOffset,2+loaded.entries()[0].iconCacheKey.size());

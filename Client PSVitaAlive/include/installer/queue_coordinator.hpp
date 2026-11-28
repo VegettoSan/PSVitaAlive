@@ -108,6 +108,9 @@ public:
     // protectedSession() is true. A step launch and its first poll never
     // happen in the same tick, preserving BGDL's presentation contract.
     TickEvent tick(bool externalReady,uint64_t nowUs,bool linkReady=true) {
+        if(timingActive_ && nowUs>=timingAtUs_)
+            session_.recordActiveTime(timingToken_,nowUs-timingAtUs_);
+        timingActive_=false;timingAtUs_=nowUs;timingToken_=session_.activeToken();
         if(linkReady && !lastLinkReady_) {
             networkRetryAtUs_=0;networkBackoffUs_=10000000ULL;session_.networkRestored();
         }
@@ -137,6 +140,7 @@ public:
             observed_=backend_.pollQueuedStep();
             if(!(observed_.token==token))
                 return {TickState::InvariantBlocked,token.job,token.step};
+            timingActive_=backend_.queueTimingActive(observed_) && !pauseTransition();
             if(observed_.status.zipRecoveryAvailable) {
                 if(!(recoveryToken_==token)) {
                     recoveryToken_=token; recoverySince_=nowUs; autoKeepAttempted_=false;
@@ -154,6 +158,7 @@ public:
             Hold reason=Hold::None;
             if(backend_.suspendQueuedStep(session_,observed_,nowUs,manualPauseToken_==token,
                     globalPauseToken_==token,linkReady,reason)) {
+                timingActive_=false;
                 observed_={}; recoveryToken_={}; manualPauseToken_={};globalPauseToken_={};
                 clearCapacityBlock();
                 if(reason==Hold::Network) {
@@ -165,6 +170,7 @@ public:
                 return {TickState::Suspended,token.job,token.step};
             }
             if(backend_.settleQueuedStep(session_,observed_)) {
+                timingActive_=false;
                 observed_={}; recoveryToken_={};manualPauseToken_={};globalPauseToken_={};
                 networkRetryAtUs_=0;networkBackoffUs_=10000000ULL;
                 session_.wakeCapacity();clearCapacityBlock();
@@ -223,6 +229,7 @@ public:
                 return {TickState::InvariantBlocked,start.token.job,start.token.step};
             return {TickState::StartFailed,start.token.job,start.token.step};
         }
+        timingToken_=start.token;timingActive_=true;
         return {TickState::Running,start.token.job,start.token.step};
     }
     bool cancel(uint64_t id) {
@@ -293,6 +300,9 @@ private:
     bool manualCapacityRetry_=false,manualCapacityFailure_=false;
     bool globalPaused_=false,lastLinkReady_=true;
     Token manualPauseToken_{},globalPauseToken_{};
+    Token timingToken_{};
+    uint64_t timingAtUs_=0;
+    bool timingActive_=false;
     uint64_t networkRetryAtUs_=0,networkBackoffUs_=10000000ULL;
     Token recoveryToken_{};
     uint64_t recoverySince_=0;

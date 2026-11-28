@@ -133,6 +133,11 @@ public:
     bool canStartQueuedStep() const;
     bool startQueuedStep(const queue::Session& session, queue::Token token);
     QueuedInstallObservation pollQueuedStep() const;
+    bool queueTimingActive(const QueuedInstallObservation& observation) const {
+        const auto& status=observation.status;
+        return !status.zipRecoveryAvailable && status.stage!="Pausing" &&
+            (status.state==InstallStatus::State::Downloading || status.state==InstallStatus::State::Installing);
+    }
     bool settleQueuedStep(queue::Session& session, const QueuedInstallObservation& observed);
     bool cancelQueuedStep(queue::Token token);
     bool pauseQueuedStep(queue::Token token);

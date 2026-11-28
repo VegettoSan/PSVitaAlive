@@ -12644,19 +12644,7 @@ void FullCatalogScreen::setQueueFrame(bool protectedSession,bool report,
     const bool changed=queueProtected_!=protectedSession;
     const bool newReport=report && !queueReport_;
     queueProtected_=protectedSession; queueReport_=report;
-    // Charge only the previously observed active interval. The accumulator
-    // is keyed by immutable job ID and never advances while paused/waiting.
-    const uint64_t timingNow=sceKernelGetProcessTimeWide();
-    if(queueTimingJob_ && timingNow>=queueTimingSampleUs_)
-        queueActiveTimeUs_[queueTimingJob_]+=timingNow-queueTimingSampleUs_;
-    queueTimingSampleUs_=timingNow;
-    queueTimingJob_=0;
     using TimingState=::psvitaalive::InstallStatus::State;
-    if(protectedSession && queueSession_ && !status.zipRecoveryAvailable &&
-       status.stage!="Pausing" && !pauseTransition &&
-       (status.state==TimingState::Downloading || status.state==TimingState::Installing))
-        queueTimingJob_=queueSession_->activeToken().job;
-    if(!protectedSession && !report)queueActiveTimeUs_.clear();
     queueStatus_=status; queueWaitingSpace_=waitingSpace; queueInvariantBlocked_=invariantBlocked;
     queueWaitingNetwork_=waitingNetwork;queueGlobalPaused_=globalPaused;queuePauseTransition_=pauseTransition;
     if(pauseTransition && status.state==TimingState::Downloading) {
@@ -13204,6 +13192,11 @@ void FullCatalogScreen::drawQueueScreen() {
                     }
                 }
             }
+            if(e.durationSeconds!=UINT64_MAX) {
+                if(!line.empty())line+="  |  ";
+                line+=std::string(::psvitaalive::L("LABEL_ELAPSED"))+": "+
+                    (e.durationSeconds?formatEta(e.durationSeconds):"00:00");
+            }
             return line;
         };
         label(26,45,760,ACCENT,1.28f,::psvitaalive::L("QUEUE_HISTORY"));
@@ -13322,7 +13315,7 @@ void FullCatalogScreen::drawQueueScreen() {
         } else {
             label(144,181,780,DIM,1.00f,selected->installAll?"Install All":component(selected->steps.front().component));
             if(!selected->version.empty())label(36,239,888,TEXT,1.00f,selected->version);
-            if(queueActiveTimeUs_.count(selected->id))label(36,265,888,DIM,.92f,timingText(selected->id,0));
+            if(selected->activeTimeUs)label(36,265,888,DIM,.92f,timingText(selected->id,0));
         }
         const int maxScroll=std::max(0,(int)selected->steps.size()-kQueueStepRows);
         queueStepScroll_=std::max(0,std::min(maxScroll,queueStepScroll_));
@@ -13398,7 +13391,7 @@ void FullCatalogScreen::drawQueueScreen() {
                 const auto model=j.state==State::Completed?makeQueueProgress(1,1,0,false,false,false):
                     saved?makeQueueProgress(j.savedBytes,j.savedTotal,0,true,true,false):makeQueueProgress(queueStatus_.current,queueStatus_.total,queueStatus_.bytesPerSecond,
                         transfer || extracting,queueStatus_.state==I::Paused,unknown);
-                if(running || saved || queueActiveTimeUs_.count(j.id))
+                if(running || saved || j.activeTimeUs)
                     label(134,y+61,660,DIM,.92f,timingText(j.id,model.etaSeconds)+"  |  "+type);
                 else label(134,y+61,610,DIM,.98f,type+"  |  "+std::to_string(stepNumber)+"/"+std::to_string(j.steps.size()));
                 label(810,y+61,110,WHITE,1.00f,model.known?std::to_string(model.percent)+"%":"--%");

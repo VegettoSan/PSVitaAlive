@@ -52,6 +52,9 @@ struct FakeBackend {
     }
     void pollDownloadRecovery() { ++recoveryPolls; }
     FakeObservation pollQueuedStep() { ++polls; return {owner,status}; }
+    bool queueTimingActive(const FakeObservation& o) const {
+        return !stopped && !o.status.terminal && !o.status.zipRecoveryAvailable;
+    }
     bool settleQueuedStep(Session& s,const FakeObservation& o) {
         if(!allowSettle || !o.status.terminal || o.status.zipRecoveryAvailable ||
             !(o.token==owner)) return false;
@@ -312,6 +315,22 @@ int main() {
         assert(q.tick(true,5+TestQueue::capacityRetryIntervalUs).state==TickState::Suspended);
         assert(q.cancel(a) && b.discards==1);
         assert(q.tick(true,6+TestQueue::capacityRetryIntervalUs).state==TickState::Finished);
+    }
+    {
+        FakeBackend b; FakeCatalog c; TestQueue q(b,c); b.allowSuspend=true;
+        assert(q.submit(makeJob("clock"),true).code==SubmitCode::Accepted);
+        assert(q.tick(true,1).state==TickState::Running);
+        const auto a=b.owner;
+        assert(q.pause(a));
+        b.stopped=true;
+        assert(q.tick(true,2000001).state==TickState::Suspended);
+        assert(q.session().find(a.job)->activeTimeUs==2000000);
+        assert(q.tick(true,50000001).state==TickState::WaitingPause);
+        assert(q.resumeWaiting(a.job,50000002));
+        assert(q.tick(true,50000003).state==TickState::Running);
+        b.status.terminal=true;
+        assert(q.tick(true,53000003).state==TickState::Settled);
+        assert(q.session().find(a.job)->activeTimeUs==5000000);
     }
     std::cout<<"Queue coordinator tests passed\n";
 }

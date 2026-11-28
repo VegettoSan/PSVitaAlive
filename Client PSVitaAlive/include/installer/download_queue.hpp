@@ -211,6 +211,7 @@ struct Job {
     bool suspended=false, resumePriority=false;
     uint64_t savedBytes=0, savedTotal=0, retryAtUs=0, retryHighWater=0;
     unsigned retryAttempts=0;
+    uint64_t activeTimeUs=0; // active work, excluding queued/paused time
     std::string iconUrl; // live UI only; never serialized
     std::string iconCacheKey; // opaque display-only v3 app cache identity
 };
@@ -292,6 +293,10 @@ public:
     bool cancelRequested() const { return cancel_; }
     Token activeToken() const { return active_; }
     uint64_t ownerId() const { return owner_; }
+    void recordActiveTime(Token token,uint64_t deltaUs) {
+        if(token.job && token==active_)if(auto* j=mutableJob(token.job))
+            j->activeTimeUs=saturatingSpaceAdd(j->activeTimeUs,deltaUs);
+    }
     static constexpr unsigned maxDeferredAttempts=4;
     static constexpr uint64_t retryProgressBytes=1024ULL*1024ULL;
     bool setManualHold(uint64_t id,bool pause) {
@@ -425,7 +430,7 @@ public:
         if(!consume(free,job.admissionSpace)) return Admission::NoSpace;
         job.id=nextId_++; job.state=State::Waiting; job.nextStep=0; job.aborted=false; job.handoffDeferred=false;
         job.hold=Hold::None; job.suspended=job.resumePriority=false;
-        job.savedBytes=job.savedTotal=job.retryAtUs=job.retryHighWater=0;job.retryAttempts=0;
+        job.savedBytes=job.savedTotal=job.retryAtUs=job.retryHighWater=job.activeTimeUs=0;job.retryAttempts=0;
         jobs_.push_back(std::move(job)); ++generation_;
         return Admission::Accepted;
     }
@@ -449,7 +454,7 @@ public:
         } else {
             // Preserve FIFO in the ordinary path. For a reordered queue,
             // validate the candidate and every other remaining reservation.
-            bool reordered=false;
+            bool reordered=!linkReady;
             for(const auto& candidate:jobs_)if(candidate.state==State::Waiting &&
                 (candidate.suspended || candidate.hold!=Hold::None || candidate.resumePriority))reordered=true;
             Dispatch failure=Dispatch::NoSpace;

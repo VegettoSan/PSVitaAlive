@@ -29,7 +29,7 @@ inline uint64_t recoveryRouting(const Routing& r) {
            (static_cast<uint64_t>(r.format)<<16)|(static_cast<uint64_t>(r.storage)<<24);
 }
 inline bool recoveryRestorable(const Job& j) {
-    if(j.catalogType>3 || j.state!=State::Waiting || j.nextStep || j.aborted || j.suspended ||
+    if(j.catalogType>3 || j.state!=State::Waiting || j.nextStep || j.aborted ||
        j.provisionalSpace || j.exclusiveTail || j.appId.empty() || j.titleId.empty() ||
        j.appId.size()>128 || j.titleId.size()>32 || j.version.size()>64 || j.versionDate.size()>32 ||
        j.steps.empty() || j.steps.size()>Session::maxSteps)return false;
@@ -97,7 +97,9 @@ public:
             e.version=display(j.version,64);e.versionDate=display(j.versionDate,32);
             e.catalogType=j.catalogType;e.dataRevision=j.dataRevision<0?0:static_cast<uint32_t>(j.dataRevision);
             e.routing=recoveryRouting(j.routing);e.installAll=j.installAll;
-            e.interrupted=!deferred && (j.state==State::Running || j.suspended || j.nextStep!=0);e.systemDeferred=deferred;
+            // A safely suspended first transfer has not installed anything.
+            // Replan from zero on explicit recovery, never execute a saved native handle.
+            e.interrupted=!deferred && (j.state==State::Running || j.nextStep!=0);e.systemDeferred=deferred;
             e.restorable=recoveryRestorable(j) && e.appId==j.appId && e.titleId==j.titleId &&
                 e.version==j.version && e.versionDate==j.versionDate;
             for(const auto& s:j.steps)e.steps.push_back({recoverySource(s.url,s.linkType,s.contentId),recoveryRequest(s)});

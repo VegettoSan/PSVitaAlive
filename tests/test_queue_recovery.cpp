@@ -68,5 +68,15 @@ int main() {
         assert(group.clearFinished());checkpoints.observe(group);
         assert(checkpoints.entries().size()==1);
     }
+    {
+        Session s2;Recovery checkpoints;
+        assert(s2.admit(job("safe download"),snap(s2))==Admission::Accepted);
+        const auto t=s2.claim(snap(s2),true).token;
+        assert(s2.suspend(t,Hold::Manual,true,512,1024,100));
+        assert(checkpoints.observe(s2));
+        Recovery reboot;uint64_t seq=0;assert(reboot.decode(checkpoints.encode(1),seq));
+        assert(reboot.entries()[0].restorable && !reboot.entries()[0].interrupted);
+        assert(checkpoints.encode(1).find("SECRET")==std::string::npos);
+    }
     std::cout<<"Queue recovery tests passed\n";
 }

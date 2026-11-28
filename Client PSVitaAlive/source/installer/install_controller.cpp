@@ -530,6 +530,8 @@ bool InstallController::resumeDownloadImpl(bool automatic) {
         resumeJob->retainedFailure = true;
         resumeJob->pausedForConnectivity = false;
         resumeJob->pausedForInternet = false;
+        resumeJob->pausedForSpace = false;
+        resumeJob->spaceRetryNeed = 0;
         resumeJob->pauseRequested->store(true, std::memory_order_release);
         setStage("Paused");
         setState(InstallStatus::State::Paused, ::psvitaalive::L("NET_PAUSED_KEEP"));
@@ -1764,6 +1766,7 @@ bool InstallController::suspendQueuedStep(queue::Session& session,const QueuedIn
     current_.store(0);total_.store(0);speed_.store(0);
     setStage("Idle");setState(S::Idle,::psvitaalive::L(::psvitaalive::TextId::InstMsgReady));
     diagnostics::log("[Queue] suspended job="+std::to_string(token.job)+" reason="+std::to_string(static_cast<int>(reason)));
+    cleanupDiscardedSuspended();
     return true;
 }
 bool InstallController::pauseQueuedStep(queue::Token token) {
@@ -1854,6 +1857,7 @@ bool InstallController::settleQueuedStep(queue::Session& session, const QueuedIn
     bindQueuedSignals(nullptr);
     queueTransferPausable_.store(false,std::memory_order_release);
     queuedSavedZipPath_.clear();
+    cleanupDiscardedSuspended();
     return true;
 }
 
