@@ -666,7 +666,14 @@ int main(){
                 return true;
             }
             case QueueAction::Pause: return id==token.job && queue.pause(token);
-            case QueueAction::Resume: return id==token.job && queue.resume(token);
+            case QueueAction::Resume:
+                if(id!=token.job || !token.job)return false;
+                if(queue.resume(token))return true;
+                if(installer.queuedResumeCapacityDenied()) {
+                    screen.showToast(psvitaalive::L("QUEUE_NO_SPACE"),5600);
+                    return true; // handled; don't replace the capacity toast with QUEUE_BUSY
+                }
+                return false;
             case QueueAction::KeepZip: return id==token.job && queue.resolveZip(token,true);
             case QueueAction::DeleteZip: return id==token.job && queue.resolveZip(token,false);
             case QueueAction::RetrySpace: queue.retryCapacity(); return true;
