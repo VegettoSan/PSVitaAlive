@@ -13,6 +13,7 @@ Supplementary documentation for architecture, pipelines and client behaviour.
 
 | Location | Topic |
 |----------|--------|
+| [`docs/AUTOMATIC_CATALOG_PUBLICATION_20261128.md`](AUTOMATIC_CATALOG_PUBLICATION_20261128.md) | **Continuidad vigente (28/11):** encadenamiento Orbit, snapshot por SHA, clasificación, Discord independiente, preservación Descent y guía de reproducción | 
 | [`docs/AUTOMATIC_CATALOG_PUBLICATION_20261127.md`](AUTOMATIC_CATALOG_PUBLICATION_20261127.md) | **Automatización del catálogo y preservación:** Orbit, validación VPK, cola, concurrencia, PeelGallery, evidencia de CI y pendientes |
 | [`docs/VERIFIED_PR_AUTOMATION_PROPOSAL_20261127.md`](VERIFIED_PR_AUTOMATION_PROPOSAL_20261127.md) | **Propuesta aplazada (no implementada):** revisión/enriquecimiento de PR Verified, caso Five Nights at Freddy's, seguridad y plan de pruebas |
 | [`docs/CONTROLLER_INPUT_POLICY_20261126.md`](CONTROLLER_INPUT_POLICY_20261126.md) | **Entrada del mando:** acciones únicas globales, navegación continua preservada, implementación y pruebas |
