@@ -21,6 +21,25 @@ inline std::vector<uint64_t> queueDisplayOrder(const std::vector<queue::Job>& jo
         if(job.state!=queue::State::Running && job.state!=queue::State::Waiting)ids.push_back(job.id);
     return ids;
 }
+// Group outcomes, not component totals. A partial Install All belongs only
+// to Partial; a system handoff is not a verified successful installation.
+struct QueueReportCounts {
+    unsigned completed=0, partial=0, failed=0, cancelled=0, handedOff=0;
+};
+inline QueueReportCounts countQueueReport(const std::vector<queue::Job>& jobs) {
+    QueueReportCounts counts;
+    for(const auto& j:jobs) {
+        switch(j.state) {
+        case queue::State::Completed: ++counts.completed; break;
+        case queue::State::Partial: ++counts.partial; break;
+        case queue::State::Failed: ++counts.failed; break;
+        case queue::State::Cancelled: ++counts.cancelled; break;
+        case queue::State::HandedOff: ++counts.handedOff; break;
+        default: break;
+        }
+    }
+    return counts;
+}
 struct QueueProgressPresentation {
     bool known=false,indeterminate=false;
     unsigned percent=0;

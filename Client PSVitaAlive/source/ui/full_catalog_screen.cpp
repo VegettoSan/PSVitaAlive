@@ -13291,7 +13291,7 @@ void FullCatalogScreen::drawQueueScreen() {
         drawQueueBattery(); drawToast(); finishFrame(); return;
     }
     const auto& jobs=queueSession_->jobs();
-    label(26,45,queueReport_?480:queueProtected_?(queueWaitingSpace_?370:545):760,ACCENT,1.28f,::psvitaalive::L(queueReport_?"QUEUE_REPORT":"QUEUE_TITLE"));
+    label(26,45,queueReport_?266:queueProtected_?(queueWaitingSpace_?370:545):760,ACCENT,1.28f,::psvitaalive::L(queueReport_?"QUEUE_REPORT":"QUEUE_TITLE"));
     if(queueProtected_ && !queueReport_) {
         const char* globalKey=queueGlobalPaused_?"QUEUE_RESUME_ALL":"QUEUE_PAUSE_ALL";
         if(queueWaitingSpace_) {
@@ -13300,11 +13300,36 @@ void FullCatalogScreen::drawQueueScreen() {
         } else btn(692,16,248,globalKey,queueGlobalPauseAvailable(),&ctrl_l);
     }
     if(queueReport_) {
-        int done=0,partial=0,failed=0,cancelled=0,handoff=0;
-        for(const auto& j:jobs) { done+=j.state==State::Completed; partial+=j.state==State::Partial;
-            failed+=j.state==State::Failed; cancelled+=j.state==State::Cancelled; handoff+=j.state==State::HandedOff; }
-        const std::string counts="OK "+std::to_string(done)+"   ~ "+std::to_string(partial)+"   ! "+std::to_string(failed)+"   X "+std::to_string(cancelled)+"   > "+std::to_string(handoff);
-        label(515,45,290,TEXT,.73f,counts);
+        const auto counts=countQueueReport(jobs);
+        // Five read-only counters inside the existing 56px header. The
+        // battery keeps its original position; list/detail hitboxes do not move.
+        struct ResultMetric { unsigned value; const char* name; unsigned color; };
+        const ResultMetric metrics[]={
+            {counts.completed,::psvitaalive::L("QUEUE_DONE"),ACCENT},
+            {counts.partial,::psvitaalive::L("QUEUE_PARTIAL"),RGBA8(0xF5,0x96,0x59,255)},
+            {counts.failed,::psvitaalive::L("QUEUE_FAILED"),RGBA8(0xE0,0x55,0x48,255)},
+            {counts.cancelled,::psvitaalive::L("QUEUE_CANCELLED"),SILVER},
+            {counts.handedOff,"LiveArea",RGBA8(0x78,0xB6,0xFF,255)}
+        };
+        constexpr int metricX=300, metricW=100, metricGap=6, metricY=15, metricH=46;
+        const auto centered=[&](int x,int y,int width,unsigned color,float scale,const std::string& value) {
+            while(scale>.56f && ::psvitaalive::ui::uiTextWidth(&font_,scale,value.c_str())>width)
+                scale-=.04f;
+            const int textW=::psvitaalive::ui::uiTextWidth(&font_,scale,value.c_str());
+            const int offset=std::max(0,(width-textW)/2);
+            label(x+offset,y,width-offset,color,scale,value);
+        };
+        for(size_t i=0;i<sizeof(metrics)/sizeof(metrics[0]);++i) {
+            const int x=metricX+static_cast<int>(i)*(metricW+metricGap);
+            const auto& metric=metrics[i];
+            const unsigned tint=metric.value?metric.color:DIM;
+            skin::surface(skin::ui_atlas::ui_badge,x,metricY,metricW,metricH,SURFACE2);
+            // Small color rail + large number; labels remain legible even
+            // when the current count is zero or the theme uses other colors.
+            vita2d_draw_rectangle(x+5,metricY+8,3,metricH-16,tint);
+            centered(x+11,metricY+22,metricW-16,tint,1.24f,std::to_string(metric.value));
+            centered(x+11,metricY+39,metricW-16,TEXT,.78f,metric.name);
+        }
     }
     const auto* selected=queueSession_->find(queueSelectedId_);
     const bool active=selected && queueSession_->activeToken().job==selected->id;

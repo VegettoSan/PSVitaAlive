@@ -50,6 +50,25 @@ int main() {
         assert((psvitaalive::ui::queueDisplayOrder(jobs)==std::vector<uint64_t>{5,4,1,2,3,6}));
         for(size_t i=0;i<jobs.size();++i)assert(jobs[i].id==i+1);
     }
+    {
+        // The report counts jobs once, even an Install All with several
+        // successful components. LiveArea handoff is never counted as done.
+        std::vector<Job> jobs(9);
+        jobs[0].state=State::Completed; jobs[0].steps.resize(3);
+        for(auto& step:jobs[0].steps)step.state=State::Completed;
+        jobs[1].state=State::Completed;
+        jobs[2].state=State::Partial; jobs[2].steps.resize(2);
+        jobs[2].steps[0].state=State::Completed; jobs[2].steps[1].state=State::Failed;
+        jobs[3].state=State::Failed; jobs[4].state=State::Cancelled;
+        jobs[5].state=State::HandedOff; jobs[6].state=State::Waiting;
+        jobs[7].state=State::Running; jobs[8].state=State::Skipped;
+        const auto counts=psvitaalive::ui::countQueueReport(jobs);
+        assert(counts.completed==2 && counts.partial==1 && counts.failed==1 &&
+               counts.cancelled==1 && counts.handedOff==1);
+        const auto empty=psvitaalive::ui::countQueueReport({});
+        assert(!empty.completed && !empty.partial && !empty.failed &&
+               !empty.cancelled && !empty.handedOff);
+    }
     // Hardware regression: Archive.org ZIP is 290 bytes larger than the
     // catalog hint. Recalculate rather than reject the next job.
     {
