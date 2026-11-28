@@ -1,0 +1,40 @@
+{
+  "id": "elma-vita",
+  "tid": "ELMA00001",
+  "n": "Elasto Mania",
+  "d": "A native PlayStation Vita unofficial port of Elasto Mania (2000), built from the source code released by the Elasto Mania Team.",
+  "ld": "This is a PS Vita port of the **Elasto Mania (2000) source code** released by the Elasto Mania Team at https://github.com/elastomania/elma-classic. The game logic and level editor are the original code. The Windows platform layer (DirectDraw, DirectInput, DirectSound, Win32) has been replaced with a Vita one.",
+  "aids": [
+    "bosshunter"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- New install: copy the data from your own Elasto Mania copy (elma.res, state.dat, and the lev, lgr and rec folders) to ux0:data/elma/. Works with shareware 1.11a or registered 1.11a. No game data is included.\n- To go back to the v1.0 CPU drawing (for comparing), put an empty file named cpurajz.inf in ux0:data/elma/.\n- It contains no game assets. You need the data files from your own copy\n- Download: get elma.vpk from the Releases (https://github.com/bosshunter/elma-vita/releases) page and install it with VitaShell, then copy the game data (see [Installing the game data](#installing-the-game-data)).\n- wrong), put an empty file named cpurajz.inf in ux0:data/elma.",
+  "st": "Archive",
+  "v": "1.1",
+  "vd": "2026-10-21",
+  "sz": 574454,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/elma-vita/99c12558923b919df1e6a8a5c7a209bf1ac688b37995522253f1ceee7ec23959.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/elma-vita/83fd24fbb9df3147f601f002f952e868045037c867803d866297a159e0b4d13e.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1425826313",
+  "su": "https://github.com/bosshunter/elma-vita",
+  "rp": "https://github.com/bosshunter/elma-vita/releases/tag/v1.1",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/bosshunter/elma-vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/bosshunter/elma-vita/releases/download/v1.1/elma.vpk",
+      "rec": true
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "redeg-vita",
+  "tid": "REDEGEN01",
+  "n": "Resident Evil: Degeneration",
+  "d": "Unofficial PS Vita port of Resident Evil: Degeneration (iOS 1.03.00). Loader-only; game data not included.",
+  "ld": "Unofficial native port of the iOS game **Resident Evil: Degeneration** (Capcom, v1.03.00, bundle `jp.co.capcom.residentevil.en`, ARMv6) to the",
+  "aids": [
+    "lferrete"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- Loader-only VPK; game data must be supplied by the user.\n- The LiveArea artwork is derived from the original game and remains the property of its rights holders. Game data is not included; use your own legally acquired, decrypted copy of the iOS game.\n- > or any other game data. You must provide a legally obtained, decrypted\n- PS Vita / PSTV with CFW (HENkaku/Enso).\n- kubridge (https://github.com/TheOfficialFloW/kubridge/releases) kernel\n- plugin.\n- FdFix (https://github.com/TheOfficialFloW/FdFix/releases) (recommended;\n- do not use together with rePatch).\n- libshacccg.suprx in ur0:data/ — install via\n- About 50 MB free in ux0: for the game data, saves, logs and the VPK.\n- Copy kubridge.skprx and fd_fix.skprx to ux0:tai/ and add them to\n- > If you use rePatch, do not install fd_fix.skprx.",
+  "st": "Archive",
+  "v": "1.0",
+  "vd": "2026-11-04",
+  "sz": 1036228,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/redeg-vita/b71c042dd9e7392bdb48f8b23e6949765d218346b295f60e6854980e160d4ca4.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/redeg-vita/4961b9a960d9b773fa61306f343c5287bbbed4cd9aab54c927bcc2245462f44d.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/redeg-vita/411bf8344bc2f43d5d6b7cd10c712bab7ce72792af9289432ed2f6b8703ec545.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1445132016",
+  "su": "https://github.com/lferrete/redeg-vita",
+  "rp": "https://github.com/lferrete/redeg-vita/releases/tag/v1.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/lferrete/redeg-vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/lferrete/redeg-vita/releases/download/v1.0/redeg.vpk",
+      "rec": true
+    }
+  ]
+}

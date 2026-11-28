@@ -1,0 +1,40 @@
+{
+  "id": "vitaspot",
+  "tid": "VTAM00001",
+  "n": "VitaSpot",
+  "d": "Homebrew Spotify Connect client for the PS Vita, powered by librespot. Premium required.",
+  "ld": "A homebrew Spotify client for the PS Vita. It streams and plays music on the Vita itself through librespot, shows up as a Spotify Connect device in the official apps, and has a touch and button UI laid out like Spotify's own (sidebar, shelves, Now Playing) with its own branding. **Spotify Premium is required.",
+  "aids": [
+    "0operryo0"
+  ],
+  "cid": "media",
+  "sids": [
+    "music-player"
+  ],
+  "req": "- no data",
+  "st": "Archive",
+  "v": "0.0.4",
+  "vd": "2026-10-24",
+  "sz": 17123670,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitaspot/02a7281407184bd962d398d43ddc6da5698f6bfd5f9808cdafc7126929530405.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitaspot/b678fcc5d7729b79d3f1d8c46f404e62e6394742e453c8411e3b4f8e835c3643.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1426173888",
+  "su": "https://github.com/0oPerryo0/VitaSpot",
+  "rp": "https://github.com/0oPerryo0/VitaSpot/releases/tag/v0.0.4",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/0oPerryo0/VitaSpot"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/0oPerryo0/VitaSpot/releases/download/v0.0.4/VitaSpot.vpk",
+      "rec": true
+    }
+  ]
+}

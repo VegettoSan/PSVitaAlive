@@ -1,0 +1,41 @@
+{
+  "id": "brucelee-vita",
+  "tid": "BRUCELEE1",
+  "n": "Bruce Lee: Dragon Warrior",
+  "d": "Unofficial PS Vita port of Bruce Lee: Dragon Warrior (Android). Loader-only; game data not included.",
+  "ld": "Unofficial port of the Android game **Bruce Lee: Dragon Warrior** (Digital Legends / Sony Ericsson / Indiagames, v1.15.26, `armeabi`) to the **PS Vita**, using vitaGL and the `so_util`/FalsoJNI ecosystem.",
+  "aids": [
+    "lferrete"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- PS Vita/PSTV with CFW (HENkaku/Enso).\n- kubridge (https://github.com/TheOfficialFloW/kubridge/releases) kernel\n- plugin.\n- FdFix (https://github.com/TheOfficialFloW/FdFix/releases) (recommended).\n- libshacccg.suprx in ur0:data/ — install via\n- Free space in ux0: for the data (~220 MB) and the VPK.\n- Copy kubridge.skprx and fd_fix.skprx to ux0:tai/ and add to\n- > If you use rePatch, do not install fd_fix.skprx.\n- Reboot the console. Install libshacccg.suprx in ur0:data/.\n- copy its contents to ux0:data/brucelee/.\n- Copy kubridge.skprx and fd_fix.skprx to ux0:tai/ and edit",
+  "st": "Archive",
+  "v": "1.0.1",
+  "vd": "2026-11-02",
+  "sz": 876952,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/brucelee-vita/d8e9a2bca5b52bfd83548e79ee0ead61d016b706b01585d729270d8f43ce0d8a.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/brucelee-vita/7d046d2272025991c336ad2df120cfc7a648c5ae5913e944b847d52b9f1c196d.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/brucelee-vita/501ac4bc016852f1bca9f4a5978a9e44911546f3ced217a4958cbe061b9f61aa.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1442393826",
+  "su": "https://github.com/lferrete/brucelee-vita",
+  "rp": "https://github.com/lferrete/brucelee-vita/releases/tag/v1.0.1",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/lferrete/brucelee-vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/lferrete/brucelee-vita/releases/download/v1.0.1/brucelee.vpk",
+      "rec": true
+    }
+  ]
+}
