@@ -255,6 +255,9 @@ private:
     std::atomic<uint64_t> speed_{0};
     std::atomic<bool> workerDone_{true};
     uint64_t nextRecoveryPollUs_ = 0; // main-thread only
+    uint64_t nextSpaceRecoveryPollUs_ = 0;
+    bool queuedResumeCapacityDenied_ = false;
+    bool pausedDownloadSpaceAvailable(const DownloadJob& job) const;
     void cancelImpl();
     bool pauseDownloadImpl();
     bool resumeDownloadImpl(bool automatic);
