@@ -1282,9 +1282,7 @@ bool InstallController::beginInstalledDataProtection() {
     if (installedDataProtectionActive() || queueProtectionActive() || !canStartQueuedStep() ||
         keepAwakeThread_ < 0 || keepAwakeStop_.load() || !tryLockShell()) return false;
     installedDataProtection_.store(true, std::memory_order_release);
-    sceKernelPowerTick(SCE_KERNEL_POWER_TICK_DISABLE_AUTO_SUSPEND);
-    sceKernelPowerTick(SCE_KERNEL_POWER_TICK_DISABLE_OLED_OFF);
-    sceKernelPowerTick(SCE_KERNEL_POWER_TICK_DISABLE_OLED_DIMMING);
+    sceKernelPowerTick(SCE_KERNEL_POWER_TICK_DEFAULT);
     diagnostics::log("[Installer] installed data shell protection acquired");
     return true;
 }
@@ -1303,9 +1301,7 @@ bool InstallController::beginQueueProtection() {
     if (installedDataProtectionActive() || !tryLockShell()) return false;
     queueProtection_.store(true, std::memory_order_release);
     storage::StorageMaintenance::setQueueDownloadProtection(true);
-    sceKernelPowerTick(SCE_KERNEL_POWER_TICK_DISABLE_AUTO_SUSPEND);
-    sceKernelPowerTick(SCE_KERNEL_POWER_TICK_DISABLE_OLED_OFF);
-    sceKernelPowerTick(SCE_KERNEL_POWER_TICK_DISABLE_OLED_DIMMING);
+    sceKernelPowerTick(SCE_KERNEL_POWER_TICK_DEFAULT);
     diagnostics::log("[Installer] queue session shell protection acquired");
     return true;
 }
@@ -2053,7 +2049,7 @@ void InstallController::startKeepAwakeThread() {
 void InstallController::stopKeepAwakeThread() {
     if (keepAwakeThread_ < 0) return;
     keepAwakeStop_.store(true);
-    // Wake quickly: thread sleeps 5s max
+    // Power thread wakes within one second and releases its own lock.
     sceKernelWaitThreadEnd(keepAwakeThread_, nullptr, nullptr);
     sceKernelDeleteThread(keepAwakeThread_);
     keepAwakeThread_ = -1;
@@ -2076,7 +2072,8 @@ void InstallController::lockShellDuringJob() {
         diagnostics::log("[Installer] shell protection acquisition failed");
         return;
     }
-    diagnostics::log("[Installer] shell locked: PS blocked, soft power-off menu blocked, screen forced on");
+    sceKernelPowerTick(SCE_KERNEL_POWER_TICK_DEFAULT);
+    diagnostics::log("[Installer] shell locked: PS blocked, soft power-off menu blocked");
 }
 
 void InstallController::unlockShellDuringJob() {
@@ -2095,16 +2092,47 @@ int InstallController::keepAwakeEntry(SceSize args, void* argp) {
     InstallController* self = nullptr;
     if (argp) std::memcpy(&self, argp, sizeof(self));
     if (!self) return -1;
-    // While a job runs: no auto-suspend AND keep the screen fully on (no dim / no OLED off).
-    while (!self->keepAwakeStop_.load()) {
-        if (self->queueProtectionActive() || self->installedDataProtectionActive() || self->busy()) {
-            sceKernelPowerTick(SCE_KERNEL_POWER_TICK_DISABLE_AUTO_SUSPEND);
-            sceKernelPowerTick(SCE_KERNEL_POWER_TICK_DISABLE_OLED_OFF);
-            sceKernelPowerTick(SCE_KERNEL_POWER_TICK_DISABLE_OLED_DIMMING);
+    // One thread owns the kernel power lock, independently of shell locks.
+    bool powerLocked=false, activePreviously=false, tickFailed=false;
+    unsigned retryLockTicks=0;
+    const auto releasePower=[&]() {
+        if(!powerLocked)return;
+        const int rc=sceKernelPowerUnlock(SCE_KERNEL_POWER_TICK_DEFAULT);
+        if(rc<0) {
+            diagnostics::log("[Power] unlock failed rc="+std::to_string(rc));
+            return;
         }
-        // 5s is enough; PowerTick effect lasts until the idle timer would fire again.
-        sceKernelDelayThread(5 * 1000 * 1000);
+        powerLocked=false;
+        diagnostics::log("[Power] idle timers unlocked");
+    };
+    while (!self->keepAwakeStop_.load(std::memory_order_acquire)) {
+        // Avoid reading mutable native worker thread handles here.
+        const auto state=static_cast<InstallStatus::State>(self->state_.load(std::memory_order_acquire));
+        const bool active=self->queueProtectionActive() || self->installedDataProtectionActive() ||
+            !self->workerDone_.load(std::memory_order_acquire) ||
+            state==InstallStatus::State::Downloading || state==InstallStatus::State::Installing ||
+            state==InstallStatus::State::Paused;
+        if(active) {
+            if(!activePreviously)retryLockTicks=0;
+            if(!powerLocked && retryLockTicks==0) {
+                const int rc=sceKernelPowerLock(SCE_KERNEL_POWER_TICK_DEFAULT);
+                powerLocked=rc>=0;
+                diagnostics::log("[Power] lock rc="+std::to_string(rc));
+                retryLockTicks=30;
+            }
+            if(retryLockTicks)--retryLockTicks;
+            const int rc=sceKernelPowerTick(SCE_KERNEL_POWER_TICK_DEFAULT);
+            if(rc<0 && !tickFailed)diagnostics::log("[Power] default tick failed rc="+std::to_string(rc));
+            tickFailed=rc<0;
+            if(rc<0)sceKernelPowerTick(SCE_KERNEL_POWER_TICK_DISABLE_AUTO_SUSPEND);
+        } else {
+            releasePower();
+            tickFailed=false;
+        }
+        activePreviously=active;
+        sceKernelDelayThread(1000 * 1000);
     }
+    releasePower();
     return 0;
 }
 
