@@ -10606,6 +10606,47 @@
     "ua": "2026-08-13T15:34:48.333586+00:00"
   },
   {
+    "id": "amazing-alex-vita",
+    "tid": "ALEX00001",
+    "n": "Amazing Alex HD",
+    "d": "This is a **heavily AI-assisted** port of the Android version of Amazing Alex HD **1.0.5** to PlayStation Vita.",
+    "ld": "This is a **heavily AI-assisted** port of the Android version of Amazing Alex HD **1.0.5** to PlayStation Vita. The loader runs the original ARMv7 game engine using vitaGL, so_util and a small Java compatibility layer.",
+    "aids": [
+      "jwfeniello"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "launcher"
+    ],
+    "req": "- The Vita needs homebrew support, VitaShell, the kubridge kernel plugin and\n- ur0:data/libshacccg.suprx. The data preparation script requires Python 3.9+\n- Copy dist/data/amazingalex/ to ux0:data/amazingalex/ on the Vita. The\n- result must contain ux0:data/amazingalex/libamazingalex.so and",
+    "st": "Archive",
+    "v": "pk",
+    "vd": "2026-10-04",
+    "sz": 2319858,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/amazing-alex-vita/7ce065040448d4021bac1b2a12e441668a059722d29836a7846f7e69fa12cca1.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/amazing-alex-vita/3072663a5c5a57d29204549994adcc7afe0aa748b5825c6d03219d3b906117d9.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/amazing-alex-vita/96c322026aefd20c9a750b0d251b27a717ec20908a23f2a8955ad8975a151e62.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1403894678",
+    "su": "https://github.com/jwfeniello/Amazing-Alex-Vita",
+    "rp": "https://github.com/jwfeniello/Amazing-Alex-Vita/releases/tag/vpk",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/jwfeniello/Amazing-Alex-Vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/jwfeniello/Amazing-Alex-Vita/releases/download/vpk/Amazing-Alex-Vita-v0.4.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "plants-vs-zombies-2",
     "tid": "PVZ2VITA1",
     "n": "Plants vs Zombies 2",
