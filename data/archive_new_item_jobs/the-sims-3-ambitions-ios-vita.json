@@ -35,7 +35,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/the-sims-3-ambitions-ios-vita/5972bc3f1d587c7eaa04b980c9e52878758a77fdc7c1f0d47629760a0840f5d3.png": "shot_02.png"
   },
   "attempted": [
-    "the-sims-3-ambitions-ios-vita v0.1.vpk"
+    "the-sims-3-ambitions-ios-vita v0.1.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-11-28T16:26:30+00:00",
