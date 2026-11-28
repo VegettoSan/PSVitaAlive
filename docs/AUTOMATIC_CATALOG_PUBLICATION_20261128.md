@@ -1,7 +1,7 @@
 # PSVitaAlive + Orbit — continuidad técnica de la automatización (2026-11-28)
 
 **Estado:** implementado en main en ambos repositorios. Registro, notificación y preservación comprobados con siete altas; el nuevo encadenamiento descubrimiento → enriquecimiento → importación también se comprobó en un ciclo sin altas.
-**Corte de evidencia:** 28 de noviembre de 2026, 17:12:38 UTC (12:12:38 Colombia), con el lote #229 todavía activo en la última consulta. Las cifras son una fotografía histórica, no métricas en vivo.
+**Corte de evidencia:** 28 de noviembre de 2026, 17:12:38 UTC (12:12:38 Colombia), con el lote #229 todavía activo en la última consulta. Las cifras son una fotografía histórica, no métricas en vivo. **Comprobación posterior (17:14 UTC):** #229 y #3839 finalizaron correctamente; #3839 verificó y publicó los catálogos generados, commit [f2be6ff](https://github.com/VegettoSan/PSVitaAlive/commit/f2be6ff4ba6714d4dc3cdf35453425efb4d1f00b). El log de #229 confirmó explícitamente el VPK verificado y PUBLISHED_VERIFIED de Descent.
 **Alcance:** infraestructura; no se modifica el cliente ni su esquema público. Complementa y actualiza el [informe del 27/11](AUTOMATIC_CATALOG_PUBLICATION_20261127.md). En caso de discrepancia sobre concurrencia Discord, filtro textual de contenido o transporte entre repositorios, prevalece esta revisión y el código vigente.
 
 ## 1. Arquitectura y garantías
@@ -210,7 +210,7 @@ python -m unittest discover -s tests -p 'test_sync_release_updates.py' -v
 - Confirmar nuevos anuncios reales con el bloqueo independiente en futuras altas; no confundir un ciclo sin cambios con una prueba de entrega.
 - Los estados ambiguos de Archive.org sin evidencia suficiente requieren revisión humana. La heurística de desambiguación no sustituye una auditoría SFO/permiso de todos los ítems.
 - No relajar las protecciones solo para aumentar el número de altas. Mantener límites y feedback, revisar candidatos no elegibles individualmente.
-- El lote #229 todavía estaba en curso al corte; no se afirma éxito global. Descent sí estaba PUBLISHED_VERIFIED. Consultar el HEAD y la última generación antes de afirmar disponibilidad del nuevo enlace en cliente/web.
+- El lote #229 y la validación posterior #3839 terminaron correctamente en la comprobación posterior al corte. Consultar el HEAD y la última generación antes de afirmar disponibilidad del nuevo enlace en cliente/web; el éxito CI no demuestra por sí solo que cada consola haya refrescado su caché.
 - Mantener los documentos históricos como tales. Para cambios en main durante preservación, comprobar primero el bloqueo: incluso una modificación documental se considera relevante por el guardia actual de Git (solo permite rebase automático del estado Discord). Evitar interrumpir un lote por documentación.
 - No se realizaron pruebas físicas del cliente ni auditoría legal de cada paquete. La propuesta de PR Verified continúa separada.
 
