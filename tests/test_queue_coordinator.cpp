@@ -113,8 +113,9 @@ int main() {
         assert(q.tick(false,24).state==TickState::WaitingBarrier);
         assert(q.maintenanceAllowed() && b.probes==stopped && b.locked && c.gate);
         b.free=20*GiB; q.retryCapacity();
-        assert(!q.maintenanceAllowed());
+        assert(q.maintenanceAllowed()); // barrier remains until the fresh probe succeeds
         assert(q.tick(true,30).state==TickState::Running && b.polls==0);
+        assert(!q.takeManualCapacityFailure());
         const auto token=b.owner;
         assert(!q.maintenanceAllowed());
         assert(q.submit(makeJob("B"),true).code==SubmitCode::Accepted);
@@ -207,6 +208,29 @@ int main() {
         assert(q.tick(true,0).state==TickState::StartFailed && checkpoints==1 && b.starts==0);
         assert(q.session().jobs()[0].aborted && q.session().jobs()[0].steps[1].state==State::Skipped);
         assert(q.tick(true,1).state==TickState::Finished);
+    }
+    {
+        FakeBackend b; FakeCatalog c; TestQueue q(b,c);
+        assert(q.submit(makeJob("A"),true).code==SubmitCode::Accepted);
+        assert(q.submit(makeJob("B"),true).code==SubmitCode::Accepted);
+        b.free=0;
+        assert(q.tick(true,100).state==TickState::WaitingSpace);
+        const int probes=b.probes;
+        assert(q.tick(true,101).state==TickState::WaitingSpace && b.probes==probes);
+        assert(!q.takeManualCapacityFailure());
+        q.retryCapacity();
+        assert(q.tick(true,102).state==TickState::WaitingSpace && b.probes==probes+1);
+        assert(q.takeManualCapacityFailure() && !q.takeManualCapacityFailure());
+        const auto deadline=102+TestQueue::capacityRetryIntervalUs;
+        assert(q.tick(false,deadline).state==TickState::WaitingBarrier && b.probes==probes+1);
+        assert(q.tick(true,deadline).state==TickState::WaitingSpace && b.probes==probes+2);
+        assert(!q.takeManualCapacityFailure());
+        assert(q.session().jobs().size()==2 && q.session().jobs()[0].state==State::Waiting &&
+               q.session().jobs()[1].state==State::Waiting && !b.owner.job);
+        b.free=20*GiB;
+        assert(q.tick(true,deadline+TestQueue::capacityRetryIntervalUs).state==TickState::Running);
+        assert(b.starts==1 && b.owner.job==q.session().jobs()[0].id);
+        assert(!q.maintenanceAllowed() && !q.takeManualCapacityFailure());
     }
     std::cout<<"Queue coordinator tests passed\n";
 }
