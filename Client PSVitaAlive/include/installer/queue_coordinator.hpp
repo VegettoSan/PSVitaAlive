@@ -40,6 +40,14 @@ public:
             !session_.activeToken().job && !backend_.ownsQueuedStep() && backend_.canStartQueuedStep();
     }
     const Observation& observation() const { return observed_; }
+    // A failed explicit retry is a one-shot UI event, never repeated by
+    // background capacity probes.
+    bool takeManualCapacityFailure() {
+        const bool failed=manualCapacityFailure_;
+        manualCapacityFailure_=false;
+        return failed;
+    }
+    static constexpr uint64_t capacityRetryIntervalUs=15000000ULL;
     // Optional durable checkpoint barrier: invoked after claim and before
     // the native worker can mutate disk. A failed save aborts this group.
     void setBeforeStart(std::function<bool(const Session&)> callback) { beforeStart_=std::move(callback); }
@@ -69,7 +77,7 @@ public:
             if(first) releaseEmpty();
             return {SubmitCode::Rejected,result};
         }
-        hadJobs_=true; blocked_=Dispatch::Nothing;
+        hadJobs_=true; clearCapacityBlock();
         return {SubmitCode::Accepted,result};
     }
 
@@ -115,7 +123,7 @@ public:
                 return {TickState::ZipDecision,token.job,token.step};
             }
             if(backend_.settleQueuedStep(session_,observed_)) {
-                observed_={}; recoveryToken_={}; blocked_=Dispatch::Nothing;
+                observed_={}; recoveryToken_={}; clearCapacityBlock();
                 // The caller consumes terminal result/receipt events before
                 // the next tick claims another worker.
                 return {TickState::Settled,token.job,token.step};
@@ -125,16 +133,22 @@ public:
         if(backend_.ownsQueuedStep()) return {TickState::InvariantBlocked};
         if(!externalReady || !catalog_.installSessionQuiescent() ||
            !backend_.canStartQueuedStep()) return {TickState::WaitingBarrier};
-        // A failed capacity check is latched: retry on explicit user action
-        // or a queue mutation, never probe three mounts on every frame.
-        if(blocked_!=Dispatch::Nothing)
+        // Keep the blocked jobs intact. Probe at a bounded cadence, or on
+        // explicit retry/queue mutation. The external barrier above protects
+        // storage maintenance and native ownership even at the retry deadline.
+        if(blocked_!=Dispatch::Nothing && !manualCapacityRetry_ &&
+           nowUs>=capacityCheckedUs_ && nowUs-capacityCheckedUs_<capacityRetryIntervalUs)
             return {TickState::WaitingSpace,0,0,blocked_};
         const auto snapshot=backend_.captureQueueSnapshot(session_);
         const auto start=session_.claim(snapshot,true);
         if(start.status==Dispatch::NoSpace || start.status==Dispatch::UnknownSpace) {
             blocked_=start.status;
+            capacityCheckedUs_=nowUs;
+            manualCapacityFailure_=manualCapacityRetry_;
+            manualCapacityRetry_=false;
             return {TickState::WaitingSpace,0,0,blocked_};
         }
+        clearCapacityBlock();
         if(start.status!=Dispatch::Started) return {TickState::WaitingBarrier,0,0,start.status};
         if(beforeStart_ && !beforeStart_(session_)) {
             session_.cancel(start.token.job);
@@ -157,7 +171,7 @@ public:
             if(session_.cancelRequested() || !backend_.cancelQueuedStep(token)) return false;
         }
         if(!session_.cancel(id)) return false;
-        blocked_=Dispatch::Nothing;
+        clearCapacityBlock();
         return true;
     }
     bool pause(Token token) {
@@ -174,12 +188,23 @@ public:
         autoKeepAttempted_=true;
         return backend_.resolveQueuedZip(token,keep,savedPath);
     }
-    void retryCapacity() { blocked_=Dispatch::Nothing; }
+    void retryCapacity() {
+        if(blocked_!=Dispatch::Nothing) {
+            manualCapacityRetry_=true;
+            // Retain the barrier until a fresh snapshot actually succeeds.
+            // This also keeps restricted storage maintenance available.
+        }
+    }
     bool acknowledgeReport() {
         if(!reportReady_ || protectedSession() || !session_.clearFinished()) return false;
         reportReady_=false; return true;
     }
 private:
+    void clearCapacityBlock() {
+        blocked_=Dispatch::Nothing;
+        manualCapacityRetry_=manualCapacityFailure_=false;
+        capacityCheckedUs_=0;
+    }
     bool releaseEmpty() {
         if(session_.protectedSession() || backend_.ownsQueuedStep()) return false;
         if(engaged_) {
@@ -199,6 +224,8 @@ private:
     std::function<bool(const Session&)> beforeStart_;
     bool engaged_=false,gateHeld_=false,hadJobs_=false,reportReady_=false;
     Dispatch blocked_=Dispatch::Nothing;
+    uint64_t capacityCheckedUs_=0;
+    bool manualCapacityRetry_=false,manualCapacityFailure_=false;
     Token recoveryToken_{};
     uint64_t recoverySince_=0;
     bool autoKeepAttempted_=false;
