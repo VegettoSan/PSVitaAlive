@@ -1,0 +1,50 @@
+{
+  "app_id": "stspsvita",
+  "identifier": "psvitaalive-stspsvita",
+  "source_url": "https://github.com/mmrmagno/stspsvita/releases/download/v1.0.3/STSPSVITA.vpk",
+  "files": {
+    "stspsvita v1.0.3.vpk": {
+      "size": 415891,
+      "md5": "2e8e111d2182783d93e4b1f2fe2854d1",
+      "sha256": "ef86864d951bf6aaff289a481bee852ee0f847a1c6f3feb40c71083514d3db06"
+    },
+    "icon0.png": {
+      "size": 10546,
+      "md5": "911dd02dd21f0f0d196c6b7290dd1a1f",
+      "sha256": "6c49e7aff99f4ebdda76b7a02436044b585c2399373910e0fcf9754663fa2727"
+    },
+    "shot_01.png": {
+      "size": 126122,
+      "md5": "39642d2fecc6a16e120a54cb98ac4c44",
+      "sha256": "dad000d61ecae0e6dde82571989b6f45cb4b998d70bd21485d9c4ee313ef0cb1"
+    },
+    "SOURCES.txt": {
+      "size": 631,
+      "md5": "3a58f034abe4f7f2171e22179dda8b80",
+      "sha256": "c99c5dcfcc50591d25da4a35c5d475d1aed331f6a708d756c5144d7c6de1c535"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/stspsvita/6c49e7aff99f4ebdda76b7a02436044b585c2399373910e0fcf9754663fa2727.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/stspsvita/dad000d61ecae0e6dde82571989b6f45cb4b998d70bd21485d9c4ee313ef0cb1.png": "shot_01.png"
+  },
+  "attempted": [
+    "stspsvita v1.0.3.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-11-28T22:01:12+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "STSV00001",
+    "name": "STSPSVITA",
+    "search_title": "STSPSVITA",
+    "version": "1.0.3",
+    "repo": "mmrmagno/stspsvita",
+    "tag": "v1.0.3",
+    "asset": "STSPSVITA.vpk",
+    "url": "https://github.com/mmrmagno/stspsvita/releases/download/v1.0.3/STSPSVITA.vpk",
+    "size": 415891,
+    "sha256": "ef86864d951bf6aaff289a481bee852ee0f847a1c6f3feb40c71083514d3db06",
+    "creator": "mmrmagno"
+  }
+}
