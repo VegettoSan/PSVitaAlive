@@ -16,10 +16,10 @@
   "v": "0.2",
   "vd": "2026-11-18",
   "sz": 2904106,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/zenonia5-psvita-port/28f959b90da292356f9a240ea44c89e0e4e5d99fd0fa50bedfd282d5b85f1196.png",
+  "ic": "https://archive.org/download/psvitaalive-zenonia5-psvita-port/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/zenonia5-psvita-port/5545f34a89e8c30a899ddadf1e8c10aba57a4092c8c8e90d32f275943e193c86.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/zenonia5-psvita-port/41bc3e4d510e4aeff06c50b16e05063879c7dfde7753850ebd35e5696365e04a.png"
+    "https://archive.org/download/psvitaalive-zenonia5-psvita-port/shot_01.png",
+    "https://archive.org/download/psvitaalive-zenonia5-psvita-port/shot_02.png"
   ],
   "sn": "Orbit",
   "si": "gh:1454641834",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/MetalSyntax/Zenonia5-psvita-port/releases/download/v0.2/zenonia5ios.vpk",
+      "u": "https://archive.org/download/psvitaalive-zenonia5-psvita-port/zenonia5-psvita-port%20v0.2.vpk",
       "rec": true
     }
   ]
