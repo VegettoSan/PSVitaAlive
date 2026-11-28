@@ -4,6 +4,8 @@
 **Corte de evidencia:** 27 de noviembre de 2026, 23:17 UTC (18:17 Colombia). Los estados de los trabajos pueden cambiar después de este corte.
 **Alcance:** infraestructura del catálogo, Orbit, Archive.org, Discord y GitHub Pages. No se cambió el cliente nativo en estas correcciones. El plan para automatizar PR de autores sigue aplazado y se describe por separado en [VERIFIED_PR_AUTOMATION_PROPOSAL_20261127.md](VERIFIED_PR_AUTOMATION_PROPOSAL_20261127.md).
 
+**Actualización del 28/11:** consultar [continuidad técnica del 28/11](AUTOMATIC_CATALOG_PUBLICATION_20261128.md) para las reglas vigentes de transporte por SHA, eliminación del filtro textual de contenido, concurrencia independiente de Discord y desambiguación de ítems Archive.org. El resto de este documento conserva el contexto histórico del 27/11.
+
 ## 1. Objetivo y arquitectura
 
 PSVitaAlive busca descubrir, registrar, actualizar y preservar homebrew sin servidores propios. La fuente de verdad permanece en los JSON individuales:
