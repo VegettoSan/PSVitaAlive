@@ -16,10 +16,10 @@
   "v": "1.0.3",
   "vd": "2026-11-02",
   "sz": 1741737,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/descent-vita/ef18d18f56e726ad7ccb2e66206d6918007cecbb47c7a663b42ffd44049cf8cb.png",
+  "ic": "https://archive.org/download/psvitaalive-descent-vita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/descent-vita/57e57ae63b7d59c427f81e6f11fd70b56ba938eb7a329bb17482f5fde0bfbc84.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/descent-vita/420a838385998ec2aae1f7eae36d591b80c405f57481276be0cac838476b92a0.png"
+    "https://archive.org/download/psvitaalive-descent-vita/shot_01.png",
+    "https://archive.org/download/psvitaalive-descent-vita/shot_02.png"
   ],
   "sn": "Orbit",
   "si": "gh:1413519935",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/KiddRwxSsj/descent-vita/releases/download/1.0.3/Descent1.0.3.vpk",
+      "u": "https://archive.org/download/psvitaalive-descent-vita/descent-vita%20v1.0.3.vpk",
       "rec": true
     }
   ]
