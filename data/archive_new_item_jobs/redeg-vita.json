@@ -1,0 +1,56 @@
+{
+  "app_id": "redeg-vita",
+  "identifier": "psvitaalive-redeg-vita",
+  "source_url": "https://github.com/lferrete/redeg-vita/releases/download/v1.0/redeg.vpk",
+  "files": {
+    "redeg-vita v1.0.vpk": {
+      "size": 1036228,
+      "md5": "90332b1114ac80dd7ee13af9c5f6db51",
+      "sha256": "9194ad4397986f96da9723ba155eceb1b3dbd9d204d3663592d1fac560da9cd7"
+    },
+    "icon0.png": {
+      "size": 15497,
+      "md5": "d8c42a6e23a0c02e5464373868e259c6",
+      "sha256": "b71c042dd9e7392bdb48f8b23e6949765d218346b295f60e6854980e160d4ca4"
+    },
+    "shot_01.png": {
+      "size": 248543,
+      "md5": "512c241e9925cd3ceefc8c65716dc73c",
+      "sha256": "4961b9a960d9b773fa61306f343c5287bbbed4cd9aab54c927bcc2245462f44d"
+    },
+    "shot_02.png": {
+      "size": 214727,
+      "md5": "89166da8bbbc9fe9180ea46bec189239",
+      "sha256": "411bf8344bc2f43d5d6b7cd10c712bab7ce72792af9289432ed2f6b8703ec545"
+    },
+    "SOURCES.txt": {
+      "size": 810,
+      "md5": "35523bdf3bf5337c7a866b66cd5e923c",
+      "sha256": "5de8a7c8b918ca6bb4b3fb94fdc7590a55bf6081a7f59e9d84b8261891f459ba"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/redeg-vita/b71c042dd9e7392bdb48f8b23e6949765d218346b295f60e6854980e160d4ca4.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/redeg-vita/4961b9a960d9b773fa61306f343c5287bbbed4cd9aab54c927bcc2245462f44d.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/redeg-vita/411bf8344bc2f43d5d6b7cd10c712bab7ce72792af9289432ed2f6b8703ec545.png": "shot_02.png"
+  },
+  "attempted": [
+    "redeg-vita v1.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-11-28T17:09:24+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "REDEGEN01",
+    "name": "Resident Evil: Degeneration",
+    "search_title": "Resident Evil  Degeneration",
+    "version": "1.0",
+    "repo": "lferrete/redeg-vita",
+    "tag": "v1.0",
+    "asset": "redeg.vpk",
+    "url": "https://github.com/lferrete/redeg-vita/releases/download/v1.0/redeg.vpk",
+    "size": 1036228,
+    "sha256": "9194ad4397986f96da9723ba155eceb1b3dbd9d204d3663592d1fac560da9cd7",
+    "creator": "lferrete"
+  }
+}
