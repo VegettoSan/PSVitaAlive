@@ -34,7 +34,7 @@
     "shot_01.png",
     "SOURCES.txt"
   ],
-  "status": "CREATING",
+  "status": "PUBLISHED_VERIFIED",
   "created_at": "2026-11-28T16:15:52+00:00",
   "source_spec": {
     "automatic": true,
@@ -49,5 +49,6 @@
     "size": 3376002,
     "sha256": "9af2feae01658caba5833f8b9f593697fcf507a8734719ec36d3999574a8f865",
     "creator": "gt5juanpiquer-star"
-  }
+  },
+  "completed_at": "2026-11-28T16:20:40+00:00"
 }
