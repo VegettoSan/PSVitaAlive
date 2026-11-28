@@ -1,0 +1,56 @@
+{
+  "app_id": "brucelee-vita",
+  "identifier": "psvitaalive-brucelee-vita",
+  "source_url": "https://github.com/lferrete/brucelee-vita/releases/download/v1.0.1/brucelee.vpk",
+  "files": {
+    "brucelee-vita v1.0.1.vpk": {
+      "size": 876952,
+      "md5": "3e0f87be3177488d541561de502c7008",
+      "sha256": "b62e15cda88dedafce9108f9445acfd7ff27b0d7c38e5de47d0e76b0a523e7cf"
+    },
+    "icon0.png": {
+      "size": 10901,
+      "md5": "fd952d5cf2a9278442cab551cc1865c4",
+      "sha256": "d8e9a2bca5b52bfd83548e79ee0ead61d016b706b01585d729270d8f43ce0d8a"
+    },
+    "shot_01.png": {
+      "size": 76528,
+      "md5": "56d8aac1b28aef9e5006f31f696af855",
+      "sha256": "7d046d2272025991c336ad2df120cfc7a648c5ae5913e944b847d52b9f1c196d"
+    },
+    "shot_02.png": {
+      "size": 67002,
+      "md5": "06df6bad581f8d65e5ff285d808bff0f",
+      "sha256": "501ac4bc016852f1bca9f4a5978a9e44911546f3ced217a4958cbe061b9f61aa"
+    },
+    "SOURCES.txt": {
+      "size": 835,
+      "md5": "aa083bdb84a13892017004c80b1ff733",
+      "sha256": "23123571714192de8abfec8acbf364c849b96b801f58d1cb557deb6df9815226"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/brucelee-vita/d8e9a2bca5b52bfd83548e79ee0ead61d016b706b01585d729270d8f43ce0d8a.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/brucelee-vita/7d046d2272025991c336ad2df120cfc7a648c5ae5913e944b847d52b9f1c196d.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/brucelee-vita/501ac4bc016852f1bca9f4a5978a9e44911546f3ced217a4958cbe061b9f61aa.png": "shot_02.png"
+  },
+  "attempted": [
+    "brucelee-vita v1.0.1.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-11-28T16:02:13+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "BRUCELEE1",
+    "name": "Bruce Lee: Dragon Warrior",
+    "search_title": "Bruce Lee  Dragon Warrior",
+    "version": "1.0.1",
+    "repo": "lferrete/brucelee-vita",
+    "tag": "v1.0.1",
+    "asset": "brucelee.vpk",
+    "url": "https://github.com/lferrete/brucelee-vita/releases/download/v1.0.1/brucelee.vpk",
+    "size": 876952,
+    "sha256": "b62e15cda88dedafce9108f9445acfd7ff27b0d7c38e5de47d0e76b0a523e7cf",
+    "creator": "lferrete"
+  }
+}
