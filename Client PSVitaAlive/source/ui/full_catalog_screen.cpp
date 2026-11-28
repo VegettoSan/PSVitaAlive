@@ -12631,6 +12631,19 @@ void FullCatalogScreen::setQueueFrame(bool protectedSession,bool report,
     const bool changed=queueProtected_!=protectedSession;
     const bool newReport=report && !queueReport_;
     queueProtected_=protectedSession; queueReport_=report;
+    // Charge only the previously observed active interval. The accumulator
+    // is keyed by immutable job ID and never advances while paused/waiting.
+    const uint64_t timingNow=sceKernelGetProcessTimeWide();
+    if(queueTimingJob_ && timingNow>=queueTimingSampleUs_)
+        queueActiveTimeUs_[queueTimingJob_]+=timingNow-queueTimingSampleUs_;
+    queueTimingSampleUs_=timingNow;
+    queueTimingJob_=0;
+    using TimingState=::psvitaalive::InstallStatus::State;
+    if(protectedSession && queueSession_ && !status.zipRecoveryAvailable &&
+       status.stage!="Pausing" &&
+       (status.state==TimingState::Downloading || status.state==TimingState::Installing))
+        queueTimingJob_=queueSession_->activeToken().job;
+    if(!protectedSession && !report)queueActiveTimeUs_.clear();
     queueStatus_=status; queueWaitingSpace_=waitingSpace; queueInvariantBlocked_=invariantBlocked;
     syncQueueDisplay(!newReport);
     if(newReport) { queueDetail_=false; queueConfirmCancel_=false; queueMove(0); }
@@ -13041,8 +13054,15 @@ void FullCatalogScreen::drawQueueScreen() {
             if(!paused && queueStatus_.bytesPerSecond)progress+="  |  "+formatBytesShort(queueStatus_.bytesPerSecond)+"/s";
         }
         line(117,WHITE,.88f,progress);
-        if(transfer && !unknown && !paused)line(145,DIM,.80f,std::string(::psvitaalive::L(::psvitaalive::TextId::LabelEta))+": "+formatEta(model.etaSeconds));
-        else if(!transfer && token.job && !unknown)line(145,DIM,.80f,queueStatus_.message);
+        if(token.job) {
+            const auto elapsed=queueTimingSeconds(token.job);
+            const bool extracting=queueStatus_.state==I::Installing &&
+                (queueStatus_.stage.find("Extract")!=std::string::npos || queueStatus_.stage.find("Unzip")!=std::string::npos);
+            const auto eta=makeQueueProgress(queueStatus_.current,queueStatus_.total,queueStatus_.bytesPerSecond,
+                transfer || extracting,paused,unknown).etaSeconds;
+            line(145,DIM,.80f,std::string(::psvitaalive::L("LABEL_ELAPSED"))+": "+(elapsed?formatEta(elapsed):"00:00")+
+                "  |  "+::psvitaalive::L(::psvitaalive::TextId::LabelEta)+": "+(eta?"~"+formatEta(eta):"--:--"));
+        }
         line(174,ACCENT,.88f,std::string(::psvitaalive::L("QUEUE_WAITING"))+": "+std::to_string(waiting)+
             "  |  "+::psvitaalive::L("QUEUE_DONE")+": "+std::to_string(completed));
         drawBatteryIndicator(&font_,gProtectionX+kQueueProtectionBlockW/2,gProtectionY+188,.82f,true);
@@ -13082,6 +13102,11 @@ void FullCatalogScreen::drawQueueScreen() {
         case Component::SavedZip:return ::psvitaalive::L("ZIP_SAVED_SECTION");
         case Component::SystemPackage:return "PKG / LiveArea";
         case Component::PspMedia:return "PSP / PS1";default:return "ZIP";}
+    };
+    const auto timingText=[&](uint64_t id,uint64_t eta) {
+        const uint64_t elapsed=queueTimingSeconds(id);
+        return std::string(::psvitaalive::L("LABEL_ELAPSED"))+": "+(elapsed?formatEta(elapsed):"00:00")+
+            "  |  "+::psvitaalive::L(::psvitaalive::TextId::LabelEta)+": "+(eta?"~"+formatEta(eta):"--:--");
     };
     const auto drawQueueBattery=[&]() {
         vita2d_disable_clipping();
@@ -13218,8 +13243,10 @@ void FullCatalogScreen::drawQueueScreen() {
             const bool unknownPhase=queueStatus_.stage=="Verifying" || queueStatus_.stage=="BGDL" ||
                 queueStatus_.stage=="Preparing" || queueStatus_.stage=="Retrying" ||
                 queueStatus_.stage=="Pausing" || queueStatus_.zipRecoveryAvailable;
+            const bool extracting=queueStatus_.state==I::Installing &&
+                (queueStatus_.stage.find("Extract")!=std::string::npos || queueStatus_.stage.find("Unzip")!=std::string::npos);
             const auto model=makeQueueProgress(queueStatus_.current,queueStatus_.total,
-                queueStatus_.bytesPerSecond,transfer,paused,unknownPhase);
+                queueStatus_.bytesPerSecond,transfer || extracting,paused,unknownPhase);
             skin::surface(skin::ui_atlas::ui_progress_track,36,192,888,20,BORDER);
             if(model.indeterminate && !queueStatus_.zipRecoveryAvailable) {
                 const int pulse=200, travel=888-pulse;
@@ -13233,13 +13260,14 @@ void FullCatalogScreen::drawQueueScreen() {
             if(transfer && queueStatus_.stage!="BGDL") {
                 s+="  |  "+formatBytesShort(queueStatus_.current)+" / "+(queueStatus_.total?formatBytesShort(queueStatus_.total):"--");
                 if(!paused && queueStatus_.bytesPerSecond)s+="  |  "+formatBytesShort(queueStatus_.bytesPerSecond)+"/s";
-                s+="  |  "+std::string(::psvitaalive::L(::psvitaalive::TextId::LabelEta))+": "+formatEta(model.etaSeconds);
             }
             label(36,239,888,WHITE,1.04f,s);
-            label(36,265,888,DIM,.92f,queueStatus_.message);
+            label(36,265,480,DIM,.92f,timingText(selected->id,model.etaSeconds));
+            label(530,265,394,DIM,.82f,queueStatus_.message);
         } else {
             label(144,181,780,DIM,1.00f,selected->installAll?"Install All":component(selected->steps.front().component));
             if(!selected->version.empty())label(36,239,888,TEXT,1.00f,selected->version);
+            if(queueActiveTimeUs_.count(selected->id))label(36,265,888,DIM,.92f,timingText(selected->id,0));
         }
         const int maxScroll=std::max(0,(int)selected->steps.size()-kQueueStepRows);
         queueStepScroll_=std::max(0,std::min(maxScroll,queueStepScroll_));
@@ -13295,7 +13323,7 @@ void FullCatalogScreen::drawQueueScreen() {
             const std::string type=std::string(j.installAll?"Install All":component(j.steps.front().component))+(j.provisionalSpace?"  (?)":"");
             const auto successful=std::count_if(j.steps.begin(),j.steps.end(),[](const auto& step){return step.state==State::Completed;});
             const auto stepNumber=running?std::min(j.nextStep+1,j.steps.size()):static_cast<size_t>(successful);
-            label(134,y+61,610,DIM,.98f,type+"  |  "+std::to_string(stepNumber)+"/"+std::to_string(j.steps.size()));
+            if(!running)label(134,y+61,610,DIM,.98f,type+"  |  "+std::to_string(stepNumber)+"/"+std::to_string(j.steps.size()));
             const unsigned stateColor=j.state==State::Failed?RGBA8(0xE0,0x32,0x32,255):
                 j.state==State::Partial?RGBA8(0xF5,0x96,0x59,255):
                 j.state==State::Cancelled || j.state==State::Skipped?DIM:ACCENT;
@@ -13306,9 +13334,12 @@ void FullCatalogScreen::drawQueueScreen() {
                     queueStatus_.stage=="Preparing" || queueStatus_.stage=="Retrying" ||
                     queueStatus_.stage=="Pausing" || queueStatus_.zipRecoveryAvailable ||
                     queueStatus_.state==I::Idle;
+                const bool extracting=queueStatus_.state==I::Installing &&
+                    (queueStatus_.stage.find("Extract")!=std::string::npos || queueStatus_.stage.find("Unzip")!=std::string::npos);
                 const auto model=j.state==State::Completed?makeQueueProgress(1,1,0,false,false,false):
                     makeQueueProgress(queueStatus_.current,queueStatus_.total,queueStatus_.bytesPerSecond,
-                        transfer,queueStatus_.state==I::Paused,unknown);
+                        transfer || extracting,queueStatus_.state==I::Paused,unknown);
+                if(running)label(134,y+61,660,DIM,.92f,timingText(j.id,model.etaSeconds)+"  |  "+type);
                 label(810,y+61,110,WHITE,1.00f,model.known?std::to_string(model.percent)+"%":"--%");
                 skin::surface(skin::ui_atlas::ui_progress_track,134,y+76,786,16,BORDER);
                 if(model.known && model.percent)
@@ -13333,6 +13364,8 @@ void FullCatalogScreen::drawQueueScreen() {
     else if(queuePauseAvailable())btn(244,478,212,queueStatus_.state==I::Paused?"QUEUE_RESUME":"QUEUE_PAUSE",true,&ctrl_square_classic);
     if(queueCancelAvailable())btn(468,478,212,recovery?"QUEUE_DELETE":"QUEUE_CANCEL",false,&ctrl_triangle_classic);
     if(queueWaitingSpace_)btn(692,478,248,"QUEUE_RETRY",true,&ctrl_r);
+    else if(!queueDetail_ && !queueReorderActive() && queuePauseAvailable())
+        btn(692,478,248,queueStatus_.state==I::Paused?"QUEUE_RESUME":"QUEUE_PAUSE",true,&ctrl_square_classic);
     if(queueConfirmCancel_) {
         vita2d_draw_rectangle(0,0,SCREEN_W,SCREEN_H,RGBA8(0,0,0,180));
         skin::surface(skin::ui_atlas::ui_dialog,60,150,840,220,PANEL);
@@ -13414,7 +13447,7 @@ void FullCatalogScreen::handleQueueTouch(const SceTouchData& td) {
     if(!queueDetail_ && queueReorderActive()) {queueTouchDown_=false;queueTouchAwaitRelease_=td.reportNum>0;return;}
     if(td.reportNum>0) {
         const int y=td.report[0].y*SCREEN_H/1088;
-        if(!queueTouchDown_) {queueTouchDown_=true;queueTouchMoved_=false;queueTouchX_=td.report[0].x*SCREEN_W/1920;queueTouchY_=queueTouchLastY_=y;}
+        if(!queueTouchDown_) {queueTouchDown_=true;queueTouchMoved_=false;queueTouchX_=td.report[0].x*SCREEN_W/1920;queueTouchY_=queueTouchLastY_=y;queuePauseTouchJob_=queueSelectedId_;}
         else if(!queueConfirmCancel_ && queueTouchY_>=kQueueRowTop && queueTouchY_<(queueDetail_?kQueueStepTop+kQueueStepRows*kQueueStepPitch:kQueueRowTop+kQueueRows*kQueueRowPitch) && std::abs(y-queueTouchLastY_)>=45) {
             const int delta=y<queueTouchLastY_?1:-1;
             if(queueDetail_ && !queueHistoryMode())moveQueueStepFocus(delta);
@@ -13454,12 +13487,14 @@ void FullCatalogScreen::handleQueueTouch(const SceTouchData& td) {
         }
         if(x>=20 && x<232){if(queueDetail_)queueDetail_=false;else closeQueue();}
         else if(x>=244 && x<456){if(!queueDetail_ && queueSelectedId_){openQueueJobDetail();}
-            else if(recovery || queuePauseAvailable())queueCommand(recovery?QueueAction::KeepZip:queueStatus_.state==::psvitaalive::InstallStatus::State::Paused?QueueAction::Resume:QueueAction::Pause);}
+            else if(queuePauseTouchJob_==queueSelectedId_ && (recovery || queuePauseAvailable()))queueCommand(recovery?QueueAction::KeepZip:queueStatus_.state==::psvitaalive::InstallStatus::State::Paused?QueueAction::Resume:QueueAction::Pause);}
         else if(x>=468 && x<680 && queueCancelAvailable()) {
             queueConfirmAction_=recovery?QueueAction::DeleteZip:QueueAction::Cancel;
             queueConfirmId_=queueSelectedId_;queueConfirmCancel_=true;
         }
-        else if(x>=692 && queueWaitingSpace_)queueCommand(QueueAction::RetrySpace);
+        else if(x>=692 && x<940 && queueWaitingSpace_)queueCommand(QueueAction::RetrySpace);
+        else if(x>=692 && x<940 && !queueDetail_ && queuePauseTouchJob_==queueSelectedId_ && queuePauseAvailable())
+            queueCommand(queueStatus_.state==::psvitaalive::InstallStatus::State::Paused?QueueAction::Resume:QueueAction::Pause);
         return;
     }
     if(queueDetail_ && !queueHistoryMode() && x>=20 && x<940 && y>=kQueueStepTop && y<kQueueStepTop+kQueueStepRows*kQueueStepPitch) {
