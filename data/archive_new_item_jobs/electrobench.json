@@ -23,7 +23,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/electrobench/63a12fe82da0028ff86a80e8f2eee6069ef5464b7391b06044d9bbafbeae02bd.png": "icon0.png"
   },
   "attempted": [
-    "electrobench v0.6.vpk"
+    "electrobench v0.6.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-11-28T16:22:58+00:00",
