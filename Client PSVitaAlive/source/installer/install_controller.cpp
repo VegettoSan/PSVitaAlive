@@ -447,9 +447,17 @@ void InstallController::pollDownloadRecovery() {
         // A user press racing the worker's final publication must not leave
         // the overlay in "Pausing" or accidentally rearm recovery.
         if (std::strcmp(stage_, "Paused") != 0) setStage("Paused");
-        const char* note = ::psvitaalive::L(job->retainedFailure
+        const char* note = ::psvitaalive::L(job->pausedForSpace ? "QUEUE_NO_SPACE" : job->retainedFailure
             ? "NET_PAUSED_KEEP" : "DOWNLOAD_PAUSED_NOTE");
         if (std::strcmp(message_, note) != 0) setMessage(note);
+        return;
+    }
+    if (job->queueManaged && job->pausedForSpace) {
+        if (now < nextSpaceRecoveryPollUs_) return;
+        nextSpaceRecoveryPollUs_ = now + 15000000ULL;
+        if (pausedDownloadSpaceAvailable(*job) &&
+            !downloadPreflightStatusKey(queryLinkConnectivity()))
+            resumeDownloadImpl(true);
         return;
     }
     if (!job->pausedForConnectivity) return;
@@ -468,7 +476,24 @@ void InstallController::pollDownloadRecovery() {
     if (std::strcmp(message_, message) != 0) setMessage(message);
 }
 
+bool InstallController::pausedDownloadSpaceAvailable(const DownloadJob& job) const {
+    // Physical space is measured after the worker has stopped. Credit only
+    // existing bytes belonging to this job, capped by its recorded payload.
+    // The HTTP validator/header guard still runs before any new body bytes.
+    StorageManager storage;
+    const uint64_t parts = parallelSavedBytes(job.temporaryPath);
+    const int64_t serial = storage.fileSize(job.temporaryPath);
+    const uint64_t physical = parts ? parts : (serial > 0 ? static_cast<uint64_t>(serial) : 0);
+    const uint64_t credit = std::min(std::min(physical,job.downloadedSize),job.expectedSize);
+    const uint64_t full = initialInstallSpaceBytes(job.expectedSize,job.spaceMode);
+    if (full == UINT64_MAX) return false;
+    const uint64_t need = std::max(std::max(full-credit,job.spaceRetryNeed),16ULL*kSpaceMiB);
+    uint64_t free=0,total=0;
+    return StorageManager::queryUx0Space(free,total) && free>=need;
+}
+
 bool InstallController::resumeDownloadImpl(bool automatic) {
+    queuedResumeCapacityDenied_=false;
     // Do not destroy/requeue an intact checkpoint while the device has no
     // network link. The user may retry from the same saved bytes later.
     if (downloadPreflightStatusKey(queryLinkConnectivity())) {
@@ -486,6 +511,12 @@ bool InstallController::resumeDownloadImpl(bool automatic) {
     }
     auto* resumeJob = downloads_.findJob(activeJobId_);
     if (!resumeJob) return false;
+    if (resumeJob->queueManaged && resumeJob->pausedForSpace &&
+        !pausedDownloadSpaceAvailable(*resumeJob)) {
+        queuedResumeCapacityDenied_=!automatic;
+        setMessage(::psvitaalive::L("QUEUE_NO_SPACE"));
+        return false;
+    }
     if (!automatic) resumeJob->recovery = DownloadRecoveryPolicy{};
     if (!downloads_.resume(activeJobId_)) return false;
     auto restorePause = [&]() {
@@ -1177,6 +1208,8 @@ bool InstallController::requestInstall(
         return false;
     }
 
+    if (auto* download=downloads_.findJob(jobId)) download->queueManaged=ownsQueuedStep();
+    nextSpaceRecoveryPollUs_=0;
     activeJobId_ = jobId;
     activeZipDestination_ = zipDestination;
     activeFileName_ = fileName;
@@ -1559,7 +1592,10 @@ bool InstallController::startQueuedStep(const queue::Session& session, queue::To
 }
 
 bool InstallController::pauseQueuedStep(queue::Token token) {
-    return ownsQueuedStep() && queuedToken_ == token && pauseDownloadImpl();
+    // UI availability is not a safety barrier. Recheck the native phase
+    // so a late button edge cannot request a pause during finalization.
+    return ownsQueuedStep() && queuedToken_ == token &&
+        std::strcmp(stage_,"Downloading")==0 && pauseDownloadImpl();
 }
 
 bool InstallController::resumeQueuedStep(queue::Token token) {
@@ -2036,7 +2072,8 @@ int InstallController::workerMain() {
         total_.store(job->expectedSize);
         speed_.store(0);
         setStage("Paused");
-        setState(InstallStatus::State::Paused, job->retainedFailure
+        setState(InstallStatus::State::Paused, job->pausedForSpace
+            ? ::psvitaalive::L("QUEUE_NO_SPACE") : job->retainedFailure
             ? ::psvitaalive::L("NET_PAUSED_KEEP")
             : (job->pausedForConnectivity
             ? ::psvitaalive::L(downloadPreflightStatusKey(queryLinkConnectivity())
