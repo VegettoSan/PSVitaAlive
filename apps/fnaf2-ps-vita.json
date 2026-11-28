@@ -16,9 +16,9 @@
   "v": "1.0.2",
   "vd": "2026-11-27",
   "sz": 989682,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fnaf2-ps-vita/b599b8cc9ebc76ad2e1cbdf4012ce37a5e083654abbee4fbe3fb787a9dcd2c83.png",
+  "ic": "https://archive.org/download/psvitaalive-fnaf2-ps-vita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fnaf2-ps-vita/895c226cc8854492836c655f116160cd2d50b723ee3c6b96e27668e3bc380d1d.png"
+    "https://archive.org/download/psvitaalive-fnaf2-ps-vita/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:1467940122",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/noxgp/fnaf2_ps_vita/releases/download/v1.0.2/FNaF2_Vita_v1.0.2.vpk",
+      "u": "https://archive.org/download/psvitaalive-fnaf2-ps-vita/fnaf2-ps-vita%20v1.0.2.vpk",
       "rec": true
     }
   ]
