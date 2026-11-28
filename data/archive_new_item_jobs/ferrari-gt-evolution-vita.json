@@ -1,0 +1,56 @@
+{
+  "app_id": "ferrari-gt-evolution-vita",
+  "identifier": "psvitaalive-ferrari-gt-evolution-vita",
+  "source_url": "https://github.com/MetalSyntax/Ferrari-GT-Evolution-vita/releases/download/v1.0.0/ferrarigt.vpk",
+  "files": {
+    "ferrari-gt-evolution-vita v1.0.0.vpk": {
+      "size": 1697324,
+      "md5": "37c49a4a6b92c5dcdc0dd0fbe06513f7",
+      "sha256": "0cdda3c10e2e4d954318761764c5a705a554df39157464a5c625448f56e05423"
+    },
+    "icon0.png": {
+      "size": 12594,
+      "md5": "a125ab4bb10f1b3939466e7c31784785",
+      "sha256": "bfd73f295444fe840b650f8931637c485a92020d83564c2fd26c3dcdf920508c"
+    },
+    "shot_01.png": {
+      "size": 154271,
+      "md5": "01581225a73d65be02d633672cbdf3b1",
+      "sha256": "6f4b19532862c79ed62e98c38e470579fa6b98a93abd430160aa16063532c786"
+    },
+    "shot_02.png": {
+      "size": 126390,
+      "md5": "23f56b77996e038f30993ad5cf31b563",
+      "sha256": "0e431194aa0f80ca5cfed5dacf577ffbeca1bd3b338ab4d9dfad654d1383f69d"
+    },
+    "SOURCES.txt": {
+      "size": 915,
+      "md5": "76c1ad8ac9c918047294fc535529da6c",
+      "sha256": "92ea3c96c68fdbe9d2fc832db6ab9c9d21e52378079c99049a36416146d31d27"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ferrari-gt-evolution-vita/bfd73f295444fe840b650f8931637c485a92020d83564c2fd26c3dcdf920508c.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ferrari-gt-evolution-vita/6f4b19532862c79ed62e98c38e470579fa6b98a93abd430160aa16063532c786.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ferrari-gt-evolution-vita/0e431194aa0f80ca5cfed5dacf577ffbeca1bd3b338ab4d9dfad654d1383f69d.png": "shot_02.png"
+  },
+  "attempted": [
+    "ferrari-gt-evolution-vita v1.0.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-11-28T16:30:06+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "PSVFGT001",
+    "name": "Ferrari GT Evolution",
+    "search_title": "Ferrari GT Evolution",
+    "version": "1.0.0",
+    "repo": "MetalSyntax/Ferrari-GT-Evolution-vita",
+    "tag": "v1.0.0",
+    "asset": "ferrarigt.vpk",
+    "url": "https://github.com/MetalSyntax/Ferrari-GT-Evolution-vita/releases/download/v1.0.0/ferrarigt.vpk",
+    "size": 1697324,
+    "sha256": "0cdda3c10e2e4d954318761764c5a705a554df39157464a5c625448f56e05423",
+    "creator": "MetalSyntax"
+  }
+}
