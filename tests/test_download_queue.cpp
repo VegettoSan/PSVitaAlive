@@ -335,5 +335,40 @@ int main() {
         p=makeQueueProgress(101,100,1,true,false,false);
         assert(p.percent==100 && !p.etaSeconds);
     }
+    {
+        Session s;
+        assert(s.admit(job("suspended A",2*GiB),snap(s,20*GiB))==Admission::Accepted);
+        assert(s.admit(job("suspended B",GiB),snap(s,20*GiB))==Admission::Accepted);
+        const auto a=s.claim(snap(s,20*GiB),true);
+        assert(a.status==Dispatch::Started);
+        assert(!s.suspend(a.token,Hold::Manual,false,GiB,2*GiB,0));
+        assert(s.suspend(a.token,Hold::Manual,true,GiB,2*GiB,0));
+        assert(!s.activeToken().job && s.find(a.token.job)->suspended);
+        auto x=snap(s,19*GiB);
+        x.pendingRemaining.push_back({a.token.job,0,remainingGroupSpace(*s.find(a.token.job),Bytes{GiB,0,0})});
+        const auto b=s.claim(x,true,0);
+        assert(b.status==Dispatch::Started && b.token.job!=a.token.job);
+        assert(s.setManualHold(a.token.job,false));
+        assert(s.settle(b.token,Outcome::Completed,true,false,"done"));
+        auto y=snap(s,18*GiB);
+        y.pendingRemaining.push_back({a.token.job,0,remainingGroupSpace(*s.find(a.token.job),Bytes{GiB,0,0})});
+        const auto resumed=s.claim(y,true,1);
+        assert(resumed.status==Dispatch::Started && resumed.token.job==a.token.job &&
+            resumed.token.serial!=a.token.serial);
+        assert(!s.settle(a.token,Outcome::Completed,true,false,"stale"));
+        assert(s.settle(resumed.token,Outcome::Completed,true,false,"done"));
+    }
+    {
+        Session s;
+        assert(s.admit(job("retry",GiB),snap(s,10*GiB))==Admission::Accepted);
+        auto a=s.claim(snap(s,10*GiB),true);
+        assert(s.suspend(a.token,Hold::Retry,true,0,GiB,100));
+        assert(s.dispatchReadiness(101,true)==Dispatch::Paused);
+        assert(s.dispatchReadiness(5000100,false)==Dispatch::Network);
+        auto x=snap(s,10*GiB);
+        assert(s.claim(x,true,5000100).status==Dispatch::UnknownSpace);
+        x.pendingRemaining.push_back({a.token.job,0,remainingGroupSpace(*s.find(a.token.job))});
+        assert(s.claim(x,true,5000100).status==Dispatch::Started);
+    }
     std::cout<<"Queue core tests passed\n";
 }

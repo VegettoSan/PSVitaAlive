@@ -487,7 +487,7 @@ bool InstallController::pausedDownloadSpaceAvailable(const DownloadJob& job) con
     const uint64_t credit = std::min(std::min(physical,job.downloadedSize),job.expectedSize);
     const uint64_t full = initialInstallSpaceBytes(job.expectedSize,job.spaceMode);
     if (full == UINT64_MAX) return false;
-    const uint64_t need = std::max(std::max(full-credit,job.spaceRetryNeed),16ULL*kSpaceMiB);
+    const uint64_t need = std::max<uint64_t>(std::max(full-credit,job.spaceRetryNeed),16ULL*kSpaceMiB);
     uint64_t free=0,total=0;
     return StorageManager::queryUx0Space(free,total) && free>=need;
 }

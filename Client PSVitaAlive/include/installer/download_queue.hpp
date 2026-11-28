@@ -155,7 +155,8 @@ inline Space savedArchiveSpace(uint64_t compressed,Mount target) {
 enum class State { Waiting, Running, Completed, HandedOff, Partial, Failed, Cancelled, Skipped };
 enum class Outcome { Completed, HandedOff, Failed, Cancelled };
 enum class Admission { Accepted, Duplicate, Invalid, Limit, Stale, UnknownSpace, NoSpace };
-enum class Dispatch { Started, Nothing, Busy, Barrier, Stale, UnknownSpace, NoSpace };
+enum class Dispatch { Started, Nothing, Busy, Barrier, Stale, UnknownSpace, NoSpace, Paused, Network };
+enum class Hold { None, Manual, Retry, Space, Exhausted, Network };
 
 struct Routing {
     InstallMethod method=InstallMethod::Auto;
@@ -204,6 +205,12 @@ struct Job {
     uint64_t id=0;
     State state=State::Waiting;
     size_t nextStep=0;
+    // Live-session suspension only. State stays Waiting for compatibility
+    // with recovery/history; never serialize an executable native handle.
+    Hold hold=Hold::None;
+    bool suspended=false, resumePriority=false;
+    uint64_t savedBytes=0, savedTotal=0, retryAtUs=0, retryHighWater=0;
+    unsigned retryAttempts=0;
     std::string iconUrl; // live UI only; never serialized
     std::string iconCacheKey; // opaque display-only v3 app cache identity
 };
@@ -259,6 +266,9 @@ struct Snapshot {
     // account for its entire remaining peak/growth relative to current free.
     // This includes bytes already on disk, retained ZIPs and remaining steps.
     Space activeRemaining;
+    struct Remaining { uint64_t job=0; size_t step=0; Space space; };
+    // Measured for each suspended job, generation-matched with free bytes.
+    std::vector<Remaining> pendingRemaining;
 };
 struct Start {
     Dispatch status=Dispatch::Nothing;
@@ -282,6 +292,60 @@ public:
     bool cancelRequested() const { return cancel_; }
     Token activeToken() const { return active_; }
     uint64_t ownerId() const { return owner_; }
+    static constexpr unsigned maxDeferredAttempts=4;
+    static constexpr uint64_t retryProgressBytes=1024ULL*1024ULL;
+    bool setManualHold(uint64_t id,bool pause) {
+        auto* j=mutableJob(id);
+        if(!j || j->state!=State::Waiting || owner_==id || active_.job==id)return false;
+        if(pause) {
+            if(j->hold==Hold::Manual)return false;
+            j->hold=Hold::Manual; j->resumePriority=false;
+        } else {
+            if(j->hold==Hold::None && !j->suspended)return false;
+            j->hold=Hold::None; j->retryAtUs=0; j->retryAttempts=0;
+            j->retryHighWater=j->savedBytes; j->resumePriority=true;
+        }
+        ++generation_; return true;
+    }
+    // Only the native adapter may call this after the HTTP worker has stopped,
+    // ownership of the staging data is secured, and no critical phase began.
+    bool suspend(Token token,Hold reason,bool stopped,uint64_t saved,uint64_t total,uint64_t nowUs) {
+        if(!stopped || cancel_ || !(token==active_) || !token.job)return false;
+        auto* j=mutableJob(token.job);
+        if(!j || j->nextStep!=token.step || token.step>=j->steps.size())return false;
+        auto& step=j->steps[token.step];
+        if(step.component==Component::SystemPackage || step.component==Component::SavedZip)return false;
+        step.state=State::Waiting;
+        j->state=State::Waiting; j->suspended=true;
+        j->savedBytes=saved; j->savedTotal=total;
+        if(saved>=j->retryHighWater && saved-j->retryHighWater>=retryProgressBytes) {
+            j->retryAttempts=0; j->retryHighWater=saved;
+        }
+        if(reason==Hold::Retry) {
+            if(j->retryAttempts>=maxDeferredAttempts)reason=Hold::Exhausted;
+            else ++j->retryAttempts;
+        }
+        j->hold=reason; j->resumePriority=reason==Hold::Retry || reason==Hold::None || reason==Hold::Network;
+        const uint64_t delay=reason==Hold::Retry?5000000ULL*j->retryAttempts:
+            reason==Hold::Space?15000000ULL:0;
+        j->retryAtUs=saturatingSpaceAdd(nowUs,delay);
+        lastDeferred_=j->id;
+        owner_=0; active_={}; ++generation_; return true;
+    }
+    Dispatch dispatchReadiness(uint64_t nowUs,bool linkReady) const {
+        if(active_.job)return Dispatch::Busy;
+        if(!protectedSession())return Dispatch::Nothing;
+        bool held=false,offline=false;
+        for(const auto& j:jobs_) {
+            if(owner_ && j.id!=owner_)continue;
+            if(j.state!=State::Waiting && j.state!=State::Running)continue;
+            if(j.nextStep>=j.steps.size())continue;
+            if(!eligible(j,nowUs)) {held=true;continue;}
+            if(!linkReady && j.steps[j.nextStep].savedZipPath.empty()) {offline=true;continue;}
+            return Dispatch::Started;
+        }
+        return offline?Dispatch::Network:held?Dispatch::Paused:Dispatch::Nothing;
+    }
     Admission admit(Job job,const Snapshot& snapshot) {
         if (snapshot.generation!=generation_) return Admission::Stale;
         if (job.appKey.empty() || job.steps.empty() || job.steps.size()>maxSteps)
@@ -315,33 +379,83 @@ public:
             if(!consume(free,snapshot.activeRemaining)) return Admission::NoSpace;
         }
         for(const auto& j:jobs_) if(j.state==State::Waiting) {
-            if(!mountsMeasured(j.admissionSpace,snapshot.measured)) return Admission::UnknownSpace;
-            if(!consume(free,j.admissionSpace)) return Admission::NoSpace;
+            const Space space=pendingSpace(j,snapshot);
+            if(!validSpace(space) || !mountsMeasured(space,snapshot.measured)) return Admission::UnknownSpace;
+            if(!consume(free,space)) return Admission::NoSpace;
         }
         if(!consume(free,job.admissionSpace)) return Admission::NoSpace;
         job.id=nextId_++; job.state=State::Waiting; job.nextStep=0; job.aborted=false; job.handoffDeferred=false;
+        job.hold=Hold::None; job.suspended=job.resumePriority=false;
+        job.savedBytes=job.savedTotal=job.retryAtUs=job.retryHighWater=0;job.retryAttempts=0;
         jobs_.push_back(std::move(job)); ++generation_;
         return Admission::Accepted;
     }
     // Claim a step only after all other heavy operations have quiesced.
     // Adapter must use its token when publishing any result (including failure
     // to start). No callback or view is allowed to advance this session.
-    Start claim(const Snapshot& snapshot,bool barrierClear) {
+    Start claim(const Snapshot& snapshot,bool barrierClear,uint64_t nowUs=0,bool linkReady=true) {
         if(active_.job) return {Dispatch::Busy,{}};
         if(!protectedSession()) return {Dispatch::Nothing,{}};
         if(!barrierClear) return {Dispatch::Barrier,{}};
         if(snapshot.generation!=generation_) return {Dispatch::Stale,{}};
         if(!snapshot.valid) return {Dispatch::UnknownSpace,{}};
+        const Dispatch readiness=dispatchReadiness(nowUs,linkReady);
+        if(readiness!=Dispatch::Started)return {readiness,{}};
         Job* j=owner_?mutableJob(owner_):nullptr;
-        if(!j) for(auto& candidate:jobs_) if(candidate.state==State::Waiting) {
-            j=&candidate; break;
+        if(j) {
+            const Space space=remainingGroupSpace(*j);
+            Bytes free=snapshot.free;
+            if(!validSpace(space) || !mountsMeasured(space,snapshot.measured))return {Dispatch::UnknownSpace,{}};
+            if(!consume(free,space))return {Dispatch::NoSpace,{}};
+        } else {
+            // Preserve FIFO in the ordinary path. For a reordered queue,
+            // validate the candidate and every other remaining reservation.
+            bool reordered=false;
+            for(const auto& candidate:jobs_)if(candidate.state==State::Waiting &&
+                (candidate.suspended || candidate.hold!=Hold::None || candidate.resumePriority))reordered=true;
+            Dispatch failure=Dispatch::NoSpace;
+            Job* nonGrowing=nullptr;
+            for(int priority=0;priority<3 && !j;++priority) {
+                for(auto& candidate:jobs_) {
+                    if(candidate.state!=State::Waiting || candidate.nextStep>=candidate.steps.size() ||
+                       !eligible(candidate,nowUs) || (!linkReady && candidate.steps[candidate.nextStep].savedZipPath.empty()))continue;
+                    const int rank=candidate.id==lastDeferred_?2:(candidate.resumePriority?0:1);
+                    if(reordered && rank!=priority)continue;
+                    if(!reordered && priority!=0)continue;
+                    const Space space=pendingSpace(candidate,snapshot);
+                    Bytes free=snapshot.free;
+                    if(!validSpace(space) || !mountsMeasured(space,snapshot.measured)) {
+                        failure=Dispatch::UnknownSpace;
+                        if(!reordered)return {failure,{}};
+                        continue;
+                    }
+                    if(!consume(free,space)) {
+                        if(!reordered)return {Dispatch::NoSpace,{}};
+                        continue;
+                    }
+                    if(!reordered) {j=&candidate;break;}
+                    bool allFit=true;
+                    for(const auto& other:jobs_)if(other.state==State::Waiting && other.id!=candidate.id) {
+                        const auto rest=pendingSpace(other,snapshot);
+                        if(!validSpace(rest) || !mountsMeasured(rest,snapshot.measured)) {
+                            failure=Dispatch::UnknownSpace; allFit=false; break;
+                        }
+                        if(!consume(free,rest)) {allFit=false;break;}
+                    }
+                    if(allFit){j=&candidate;break;}
+                    // An already allocated payload can sometimes finish with
+                    // no estimated net growth. Allow that safe peak without
+                    // promising any future reclamation to other jobs.
+                    bool zeroGrowth=true;
+                    for(const auto bytes:space.retained)if(bytes)zeroGrowth=false;
+                    if(zeroGrowth && !nonGrowing)nonGrowing=&candidate;
+                }
+            }
+            if(!j)j=nonGrowing;
+            if(!j)return {failure,{}};
         }
-        if(!j || j->nextStep>=j->steps.size()) return {Dispatch::Nothing,{}};
-        const Space space=owner_?remainingGroupSpace(*j):j->admissionSpace;
-        Bytes free=snapshot.free;
-        if(!validSpace(space) || !mountsMeasured(space,snapshot.measured)) return {Dispatch::UnknownSpace,{}};
-        if(!consume(free,space)) return {Dispatch::NoSpace,{}};
-        owner_=j->id; j->state=State::Running;
+        if(!j || j->nextStep>=j->steps.size())return {Dispatch::Nothing,{}};
+        owner_=j->id; j->state=State::Running; j->hold=Hold::None; j->resumePriority=false;
         j->steps[j->nextStep].state=State::Running;
         active_={j->id,nextSerial_++,j->nextStep}; cancel_=false; ++generation_;
         return {Dispatch::Started,active_};
@@ -366,6 +480,8 @@ public:
         if(!settled || !active_.job || !(token==active_)) return false;
         Job* j=mutableJob(token.job);
         if(!j || j->nextStep!=token.step) return false;
+        j->suspended=false; j->savedBytes=j->savedTotal=0; j->retryAttempts=0;
+        j->retryAtUs=j->retryHighWater=0; j->hold=Hold::None; j->resumePriority=false;
         Step& s=j->steps[token.step]; s.result=std::move(result);
         s.details=std::move(details);
         s.state=outcome==Outcome::Completed?State::Completed:
@@ -393,9 +509,20 @@ public:
     // retained; only a verified reboot/explicit lifecycle policy may clear it.
     bool clearFinished() {
         if(protectedSession()) return false;
-        jobs_.clear(); ++generation_; return true;
+        jobs_.clear(); lastDeferred_=0; ++generation_; return true;
     }
 private:
+    static bool eligible(const Job& j,uint64_t nowUs) {
+        return j.hold!=Hold::Manual && j.hold!=Hold::Exhausted &&
+            (j.hold==Hold::None || j.hold==Hold::Network || nowUs>=j.retryAtUs);
+    }
+    static Space pendingSpace(const Job& j,const Snapshot& snapshot) {
+        if(!j.suspended && !j.nextStep)return j.admissionSpace;
+        if(!j.suspended)return remainingGroupSpace(j);
+        for(const auto& entry:snapshot.pendingRemaining)
+            if(entry.job==j.id && entry.step==j.nextStep)return entry.space;
+        return {}; // never speculate about unmeasured suspended staging
+    }
     Job* mutableJob(uint64_t id) {
         for(auto& j:jobs_) if(j.id==id) return &j;
         return nullptr;
@@ -417,7 +544,7 @@ private:
         if(owner_==j.id) owner_=0;
     }
     std::vector<Job> jobs_;
-    uint64_t generation_=1,nextId_=1,nextSerial_=1,owner_=0;
+    uint64_t generation_=1,nextId_=1,nextSerial_=1,owner_=0,lastDeferred_=0;
     Token active_{};
     bool cancel_=false,reboot_=false;
 };
