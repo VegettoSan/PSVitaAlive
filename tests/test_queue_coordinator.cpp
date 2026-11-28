@@ -21,7 +21,9 @@ struct FakeStatus {
 struct FakeObservation { Token token; FakeStatus status; };
 struct FakeBackend {
     bool locked=false, failAcquire=false, failStart=false, failKeep=false;
-    bool allowCancel=true, allowSettle=true;
+    bool allowCancel=true, allowSettle=true, allowSuspend=false, stopped=false;
+    Hold suspensionReason=Hold::Retry;
+    unsigned discards=0;
     uint64_t free=20*GiB;
     int probes=0, polls=0, recoveryPolls=0, keeps=0, cancels=0, starts=0;
     Token owner{};
@@ -37,6 +39,8 @@ struct FakeBackend {
         Snapshot x; x.generation=s.generation(); x.valid=true;
         x.free[0]=free; x.measured[0]=true;
         if(const auto* j=s.find(s.ownerId())) x.activeRemaining=remainingGroupSpace(*j);
+        for(const auto& j:s.jobs())if(j.state==State::Waiting && j.suspended)
+            x.pendingRemaining.push_back({j.id,j.nextStep,remainingGroupSpace(j)});
         return x;
     }
     bool ownsQueuedStep() const { return owner.job!=0; }
@@ -44,7 +48,7 @@ struct FakeBackend {
         ++starts;
         assert(locked && s.activeToken()==t && !owner.job);
         if(failStart) return false;
-        owner=t; status={}; return true;
+        owner=t; status={}; stopped=false; return true;
     }
     void pollDownloadRecovery() { ++recoveryPolls; }
     FakeObservation pollQueuedStep() { ++polls; return {owner,status}; }
@@ -58,8 +62,15 @@ struct FakeBackend {
         if(!allowCancel || !(t==owner)) return false;
         ++cancels; return true;
     }
-    bool suspendQueuedStep(Session&,const FakeObservation&,uint64_t,bool,bool,bool,Hold&) { return false; }
-    void discardSuspended(uint64_t) {}
+    bool suspendQueuedStep(Session& s,const FakeObservation& o,uint64_t now,bool manual,bool global,bool link,Hold& reason) {
+        if(!allowSuspend || !stopped || !(o.token==owner) || status.terminal || status.zipRecoveryAvailable)
+            return false;
+        reason=manual?Hold::Manual:global?Hold::None:!link?Hold::Network:suspensionReason;
+        if(!s.suspend(owner,reason,true,0,GiB,now))return false;
+        reason=s.find(owner.job)->hold;
+        owner={};status={};stopped=false;return true;
+    }
+    void discardSuspended(uint64_t) { ++discards; }
     bool pauseQueuedStep(Token t) { return t==owner; }
     bool resumeQueuedStep(Token t) { return t==owner; }
     bool resolveQueuedZip(Token t,bool keep,std::string* path) {
@@ -233,6 +244,74 @@ int main() {
         assert(q.tick(true,deadline+TestQueue::capacityRetryIntervalUs).state==TickState::Running);
         assert(b.starts==1 && b.owner.job==q.session().jobs()[0].id);
         assert(!q.maintenanceAllowed() && !q.takeManualCapacityFailure());
+    }
+    {
+        // Manual suspension keeps the session gate and retains the job.
+        // Neither a stale token nor a fast second press can resume it before
+        // the native worker confirms stop.
+        FakeBackend b;FakeCatalog c;TestQueue q(b,c);b.allowSuspend=true;
+        assert(q.submit(makeJob("A"),true).code==SubmitCode::Accepted);
+        assert(q.submit(makeJob("B"),true).code==SubmitCode::Accepted);
+        assert(q.tick(true,1).state==TickState::Running);
+        const auto a=b.owner;
+        assert(q.pause(a) && q.pauseTransition() && !q.resume(a));
+        assert(q.tick(true,2).state==TickState::Running && b.owner==a);
+        b.stopped=true;
+        assert(q.tick(true,3).state==TickState::Suspended && !q.pauseTransition());
+        assert(b.locked && c.gate && q.session().find(a.job)->hold==Hold::Manual);
+        assert(q.tick(true,4).state==TickState::Running && b.owner.job!=a.job);
+        const auto other=b.owner;
+        assert(q.resumeWaiting(a.job,5) && b.owner==other);
+        b.status.terminal=true;
+        assert(q.tick(true,6).state==TickState::Settled);
+        assert(q.tick(true,7).state==TickState::Running && b.owner.job==a.job);
+        assert(b.owner.serial!=a.serial && !q.pause(a));
+        b.status.terminal=true;
+        assert(q.tick(true,8).state==TickState::Settled);
+        assert(q.tick(true,9).state==TickState::Finished);
+    }
+    {
+        // Offline dispatch is nonterminal; reconnect cannot override a
+        // manual global pause or an individually paused job.
+        FakeBackend b;FakeCatalog c;TestQueue q(b,c);b.allowSuspend=true;
+        assert(q.submit(makeJob("A"),true).code==SubmitCode::Accepted);
+        assert(q.submit(makeJob("B"),true).code==SubmitCode::Accepted);
+        const auto a=q.session().jobs()[0].id;
+        assert(q.pauseWaiting(a));
+        assert(q.tick(true,1,false).state==TickState::WaitingNetwork && b.starts==0);
+        assert(q.setGlobalPaused(true));
+        assert(q.tick(true,2,true).state==TickState::WaitingPause && b.starts==0);
+        assert(q.setGlobalPaused(false));
+        assert(q.tick(true,3,true).state==TickState::Running && b.owner.job!=a);
+        b.stopped=true;
+        assert(q.tick(true,4,false).state==TickState::Suspended);
+        assert(q.tick(true,5,false).state==TickState::WaitingNetwork);
+        assert(q.tick(true,6,true).state==TickState::Running && b.owner.job!=a);
+        assert(q.session().find(a)->hold==Hold::Manual);
+        b.status.terminal=true;
+        assert(q.tick(true,7).state==TickState::Settled);
+        assert(q.tick(true,8).state==TickState::WaitingPause);
+        assert(q.cancel(a));
+        assert(q.tick(true,9).state==TickState::Finished);
+    }
+    {
+        // A stopped transfer with no capacity is retained and resumes on
+        // the timed check. A cancellation cleans the suspended job once.
+        FakeBackend b;FakeCatalog c;TestQueue q(b,c);b.allowSuspend=true;
+        assert(q.submit(makeJob("A"),true).code==SubmitCode::Accepted);
+        assert(q.tick(true,1).state==TickState::Running);
+        const auto a=b.owner.job;
+        b.free=0;b.stopped=true;b.suspensionReason=Hold::Space;
+        assert(q.tick(true,2).state==TickState::Suspended);
+        assert(q.tick(true,3).state==TickState::WaitingSpace);
+        assert(q.resumeWaiting(a,4) && q.takeManualCapacityFailure());
+        assert(!q.takeManualCapacityFailure() && q.session().find(a)->hold==Hold::Space);
+        b.free=20*GiB;
+        assert(q.tick(true,4+TestQueue::capacityRetryIntervalUs).state==TickState::Running);
+        b.free=0;b.stopped=true;
+        assert(q.tick(true,5+TestQueue::capacityRetryIntervalUs).state==TickState::Suspended);
+        assert(q.cancel(a) && b.discards==1);
+        assert(q.tick(true,6+TestQueue::capacityRetryIntervalUs).state==TickState::Finished);
     }
     std::cout<<"Queue coordinator tests passed\n";
 }
