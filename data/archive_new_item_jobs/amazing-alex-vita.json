@@ -1,0 +1,56 @@
+{
+  "app_id": "amazing-alex-vita",
+  "identifier": "psvitaalive-amazing-alex-vita",
+  "source_url": "https://github.com/jwfeniello/Amazing-Alex-Vita/releases/download/vpk/Amazing-Alex-Vita-v0.4.vpk",
+  "files": {
+    "amazing-alex-vita pk--eb3102a6cb586765d01fad32.vpk": {
+      "size": 2319858,
+      "md5": "0f6346e54f2dd0f24a50476518c130e2",
+      "sha256": "fe36c2ac6ecb15736f5e48120f0a82c1aac5785e7ba9333ce46a684f397ff1a6"
+    },
+    "icon0.png": {
+      "size": 10079,
+      "md5": "d3e5c8c205fe3da2f914ac1959ea35e2",
+      "sha256": "7ce065040448d4021bac1b2a12e441668a059722d29836a7846f7e69fa12cca1"
+    },
+    "shot_01.png": {
+      "size": 248438,
+      "md5": "a1786d60da5de8ecbada845f80f039be",
+      "sha256": "3072663a5c5a57d29204549994adcc7afe0aa748b5825c6d03219d3b906117d9"
+    },
+    "shot_02.png": {
+      "size": 208510,
+      "md5": "42b066223531a6bf9d7bdf8945b6b9f0",
+      "sha256": "96c322026aefd20c9a750b0d251b27a717ec20908a23f2a8955ad8975a151e62"
+    },
+    "SOURCES.txt": {
+      "size": 862,
+      "md5": "d2137f203cd2463ca7cbd7892b4a6e4b",
+      "sha256": "b34faaa273d40a423418e4ae3787e0217090a9fe2771514251e53efa107a5079"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/amazing-alex-vita/7ce065040448d4021bac1b2a12e441668a059722d29836a7846f7e69fa12cca1.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/amazing-alex-vita/3072663a5c5a57d29204549994adcc7afe0aa748b5825c6d03219d3b906117d9.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/amazing-alex-vita/96c322026aefd20c9a750b0d251b27a717ec20908a23f2a8955ad8975a151e62.png": "shot_02.png"
+  },
+  "attempted": [
+    "amazing-alex-vita pk--eb3102a6cb586765d01fad32.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-11-28T21:03:34+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "ALEX00001",
+    "name": "Amazing Alex HD",
+    "search_title": "Amazing Alex HD",
+    "version": "pk",
+    "repo": "jwfeniello/Amazing-Alex-Vita",
+    "tag": "vpk",
+    "asset": "Amazing-Alex-Vita-v0.4.vpk",
+    "url": "https://github.com/jwfeniello/Amazing-Alex-Vita/releases/download/vpk/Amazing-Alex-Vita-v0.4.vpk",
+    "size": 2319858,
+    "sha256": "fe36c2ac6ecb15736f5e48120f0a82c1aac5785e7ba9333ce46a684f397ff1a6",
+    "creator": "jwfeniello"
+  }
+}
