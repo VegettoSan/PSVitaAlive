@@ -665,9 +665,23 @@ int main(){
                 if(!syncRecovery(queue.session()))screen.showToast(psvitaalive::L("QUEUE_CHECKPOINT_FAILED"),5600);
                 return true;
             }
-            case QueueAction::Pause: return id==token.job && queue.pause(token);
+            case QueueAction::Pause:
+                if(id && id==token.job)return queue.pause(token);
+                if(!queue.pauseWaiting(id))return false;
+                if(!syncRecovery(queue.session()))screen.showToast(psvitaalive::L("QUEUE_CHECKPOINT_FAILED"),5600);
+                return true;
             case QueueAction::Resume:
-                if(id!=token.job || !token.job)return false;
+                if(id!=token.job || !token.job) {
+                    const auto* pending=queue.session().find(id);
+                    if(!pending || pending->state!=q::State::Waiting)return false;
+                    if(pending->hold==q::Hold::None && !pending->suspended) {
+                        queue.retryCapacity();return true;
+                    }
+                    if(!queue.resumeWaiting(id,sceKernelGetProcessTimeWide()))return false;
+                    if(!syncRecovery(queue.session()))screen.showToast(psvitaalive::L("QUEUE_CHECKPOINT_FAILED"),5600);
+                    else if(queue.takeManualCapacityFailure())screen.showToast(psvitaalive::L("QUEUE_NO_SPACE"),5600);
+                    return true;
+                }
                 if(queue.resume(token))return true;
                 if(installer.queuedResumeCapacityDenied()) {
                     screen.showToast(psvitaalive::L("QUEUE_NO_SPACE"),5600);
@@ -677,6 +691,7 @@ int main(){
             case QueueAction::KeepZip: return id==token.job && queue.resolveZip(token,true);
             case QueueAction::DeleteZip: return id==token.job && queue.resolveZip(token,false);
             case QueueAction::RetrySpace: queue.retryCapacity(); return true;
+            case QueueAction::ToggleGlobalPause: return queue.setGlobalPaused(!queue.globalPaused());
             case QueueAction::CloseReport: return queue.acknowledgeReport();
             case QueueAction::RestoreRecovery: return restoreRecovery(id);
             case QueueAction::DiscardRecovery: {
@@ -1058,7 +1073,23 @@ while(true){
         }
 
         if(queue.protectedSession() || queue.reportReady()) {
-            const auto event=queue.tick(screen.queueExternalReady(),sceKernelGetProcessTimeWide());
+            const auto queueNow=sceKernelGetProcessTimeWide();
+            // Association is sampled, not a blocking Internet request. The
+            // worker corroborates WAN failures with its bounded probes.
+            static uint64_t linkSampleAt=0,linkStableSince=0;
+            static bool queueLinkReady=true;
+            if(!linkSampleAt || queueNow<linkSampleAt || queueNow-linkSampleAt>=500000ULL) {
+                linkSampleAt=queueNow;
+                if(psvitaalive::downloadPreflightStatusKey(psvitaalive::queryLinkConnectivity())) {
+                    queueLinkReady=false;linkStableSince=0;
+                } else if(!queueLinkReady) {
+                    if(!linkStableSince)linkStableSince=queueNow;
+                    if(queueNow>=linkStableSince && queueNow-linkStableSince>=3000000ULL)
+                        queueLinkReady=true;
+                }
+            }
+            const auto event=queue.tick(screen.queueExternalReady(),queueNow,queueLinkReady);
+            if(event.state==q::TickState::Suspended)screen.requestUx0SpaceRefresh();
             if(queue.takeManualCapacityFailure())
                 screen.showToast(psvitaalive::L("QUEUE_NO_SPACE"),5600);
             if(event.state==q::TickState::Settled || event.state==q::TickState::StartFailed) {
@@ -1101,7 +1132,8 @@ while(true){
                 else psvitaalive::diagnostics::log("[Queue] history save failed; previous valid slot retained");
             }
             screen.setQueueFrame(queue.protectedSession(),queue.reportReady(),queue.observation().status,
-                event.state==q::TickState::WaitingSpace,event.state==q::TickState::InvariantBlocked);
+                event.state==q::TickState::WaitingSpace,event.state==q::TickState::InvariantBlocked,
+                event.state==q::TickState::WaitingNetwork,queue.globalPaused(),queue.pauseTransition());
             const auto& imageStatus=queue.observation().status;
             const bool imageTransfer=imageStatus.state==psvitaalive::InstallStatus::State::Downloading &&
                 imageStatus.stage=="Downloading" && !imageStatus.zipRecoveryAvailable;

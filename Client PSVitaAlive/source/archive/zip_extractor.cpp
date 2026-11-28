@@ -652,6 +652,9 @@ ZipResult ZipExtractor::extract(
     lastError_.clear();
     usedStagedMoves_ = false;
     StorageManager st;
+    const auto destinationColon=destinationDir.find(':');
+    const std::string destinationMount=destinationColon==std::string::npos?
+        std::string("ux0:"):destinationDir.substr(0,destinationColon+1);
 
     // VitaDB extracts into an already-installed app folder (ux0:/app/TITLEID). On real
     // hardware createDirectories(ux0:app/...) can fail even when the dir exists and is writable.
@@ -771,7 +774,7 @@ ZipResult ZipExtractor::extract(
 
     {
         uint64_t freeB = 0, totalB = 0;
-        const bool haveSpace = StorageManager::queryUx0Space(freeB, totalB);
+        const bool haveSpace = StorageManager::queryMountSpace(destinationMount.c_str(),freeB,totalB);
 
         // Direct replacement truncates the old file first, so those occupied
         // bytes are reusable. Only pay the extra stat cost on a space-constrained
@@ -1336,7 +1339,7 @@ ZipResult ZipExtractor::extract(
                 const int w = sceIoWrite(fd, buffer.data() + written, static_cast<int>(n) - written);
                 if (w <= 0) {
                     uint64_t freeB = 0, totalB = 0;
-                    const bool haveSpace = StorageManager::queryUx0Space(freeB, totalB);
+                    const bool haveSpace = StorageManager::queryMountSpace(destinationMount.c_str(),freeB,totalB);
                     char err[420];
                     sceClibSnprintf(
                         err, sizeof(err),

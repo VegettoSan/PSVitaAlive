@@ -938,3 +938,16 @@ ID_SECTION_PSP=Jogos PSP instalados
 ID_SECTION_PS1=Jogos PS1 instalados
 STORAGE_VISIBLE_TOTAL=Total exibido
 STORAGE_CONFIRM_TEMP_ONLY=Somente arquivos temporários. X/△: confirmar, O: cancelar
+
+# Smart download queue
+QUEUE_HOLD_MANUAL=Pausado manualmente
+QUEUE_RETRY_PENDING=Nova tentativa pendente
+QUEUE_WAIT_SPACE=Aguardando espaço
+QUEUE_WAIT_NETWORK=Aguardando Internet
+QUEUE_HOLD_RETRY=Pausado. Pressione Play
+QUEUE_PAUSING=Pausando download…
+QUEUE_PAUSE_ALL=Pausar tudo
+QUEUE_RESUME_ALL=Retomar tudo
+QUEUE_GLOBAL_PAUSED=Fila pausada
+QUEUE_NETWORK_NOTE=Aguardando Internet. Retomada automática.
+QUEUE_PAUSE_AFTER_STEP=Pausa após a operação atual.

@@ -938,3 +938,16 @@ ID_SECTION_PSP=Установленные игры PSP
 ID_SECTION_PS1=Установленные игры PS1
 STORAGE_VISIBLE_TOTAL=Отображаемый объём
 STORAGE_CONFIRM_TEMP_ONLY=Только временные файлы. X/△: подтвердить, O: отменить
+
+# Smart download queue
+QUEUE_HOLD_MANUAL=Пауза вручную
+QUEUE_RETRY_PENDING=Ожидание повтора
+QUEUE_WAIT_SPACE=Ожидание места
+QUEUE_WAIT_NETWORK=Ожидание Интернета
+QUEUE_HOLD_RETRY=Пауза. Нажмите Play
+QUEUE_PAUSING=Приостановка загрузки…
+QUEUE_PAUSE_ALL=Пауза всех
+QUEUE_RESUME_ALL=Продолжить все
+QUEUE_GLOBAL_PAUSED=Очередь на паузе
+QUEUE_NETWORK_NOTE=Ожидание Интернета. Возобновление автоматически.
+QUEUE_PAUSE_AFTER_STEP=Пауза после текущей операции.

@@ -117,14 +117,15 @@ public:
     void setLinkActionCallback(LinkActionFn callback);
     // Experimental queue integration. Session and status are main-thread-owned.
     using QueueGroupFn = std::function<int(const CatalogItem&,const std::vector<CatalogLink>&)>;
-    enum class QueueAction { Cancel, Pause, Resume, KeepZip, DeleteZip, RetrySpace, CloseReport, RestoreRecovery, DiscardRecovery };
+    enum class QueueAction { Cancel, Pause, Resume, KeepZip, DeleteZip, RetrySpace, CloseReport, RestoreRecovery, DiscardRecovery, ToggleGlobalPause };
     using QueueActionFn = std::function<bool(QueueAction,uint64_t)>;
     void setQueueCallbacks(const ::psvitaalive::queue::Session* session, QueueGroupFn group, QueueActionFn action);
     void setQueueHistory(const ::psvitaalive::queue::History* history) { queueHistory_=history; }
     void setQueueRecovery(const ::psvitaalive::queue::Recovery* recovery) { queueRecovery_=recovery; }
     bool queueRecoveryItem(const ::psvitaalive::queue::RecoveryEntry& record,CatalogItem& out) const;
     void setQueueFrame(bool protectedSession,bool report,const ::psvitaalive::InstallStatus& status,
-                       bool waitingSpace,bool invariantBlocked);
+                       bool waitingSpace,bool invariantBlocked,bool waitingNetwork=false,
+                       bool globalPaused=false,bool pauseTransition=false);
     void queueAccepted(uint64_t id,bool first);
     void queueJobSettled(const ::psvitaalive::queue::Job& job);
     bool queueExternalReady() const;
@@ -254,6 +255,8 @@ private:
     uint64_t queuePauseTouchJob_=0;
     bool queueProtected_=false,queueReport_=false,queueVisible_=false,queueDetail_=false;
     bool queueWaitingSpace_=false,queueInvariantBlocked_=false,queueConfirmCancel_=false;
+    bool queueWaitingNetwork_=false,queueGlobalPaused_=false,queuePauseTransition_=false;
+    uint64_t queuePauseInputAfterUs_=0;
     bool queueAwaitRelease_=false,queueTouchDown_=false,queueTouchAwaitRelease_=false;
     bool queueStorageReturn_=false;
     QueueAction queueConfirmAction_=QueueAction::Cancel;
@@ -305,6 +308,8 @@ private:
     void queueCommand(QueueAction action);
     void queueMove(int delta);
     bool queuePauseAvailable() const;
+    bool queueResumeSelected() const;
+    bool queueGlobalPauseAvailable() const;
     bool queueCancelAvailable() const;
     void openQueueStorage();
     SavedZipListFn savedZipList_;
