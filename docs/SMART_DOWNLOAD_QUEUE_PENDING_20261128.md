@@ -1,6 +1,57 @@
 # Smart Download Queue — implementación pendiente (2026-11-28)
 
-**Estado: PENDIENTE DE IMPLEMENTACIÓN Y VALIDACIÓN.** Continuidad entre chats. El mantenedor autorizó trabajar directamente en main; no publicar release ni cambiar APP_VER hasta validar en Vita física. Convertir este plan en documentación técnica solo después de confirmar las pruebas. No modificar catálogos, esquema ni servidor.
+**Estado vigente: IMPLEMENTACIÓN INTEGRADA EN MAIN — PENDIENTE DE VALIDACIÓN FÍSICA Y AJUSTES.** No publicar Release ni cambiar APP_VER hasta aprobación del mantenedor. Este documento es el punto de continuidad, no la documentación técnica definitiva. No modificar catálogos, esquema ni servidor como parte de este trabajo.
+
+## Punto de continuidad vigente — candidato #1017 (2026-11-28)
+El mantenedor recibió el VPK y va a probarlo en su PS Vita. No hay resultados físicos confirmados aún. Esta sección prevalece sobre las notas históricas y los estados anteriores de CI que se conservan más abajo.
+
+- Código del VPK: [09d497f](https://github.com/VegettoSan/PSVitaAlive/commit/09d497f1a6a28cb3eed0017a2346d9af308e7e95), rama main.
+- [Build PS Vita Client #1017](https://github.com/VegettoSan/PSVitaAlive/actions/runs/46194339213): completed/success. [Artefacto ZIP](https://github.com/VegettoSan/PSVitaAlive/actions/runs/46194339213/artifacts/15283195984), ID 15283195984, retención hasta 2026-12-12. Contiene PSVitaAlive.vpk, entregado como PSVitaAlive-1017.vpk.
+- VPK: 10 406 025 bytes; SHA-256 `01cfccb6eceacb161888970b1a0e96cbfad93d41c4f35e0629200f55fafbc44f`. Verificados localmente CRC de todas las entradas y presencia de eboot.bin y sce_sys/param.sfo. El checksum no equivale a una prueba en consola.
+- ZIP del artefacto: SHA-256 informado por Actions `9b489705206e9a33379e3ce4ae0bf42a8b26f3e1cdd892beef738280283e0ef8`. No confundir con SHA del VPK.
+- Pruebas host de cola #77–#80 exitosas; [#80](https://github.com/VegettoSan/PSVitaAlive/actions/runs/46189457771) corresponde a 2a841ca y cubre modelo/recuperación/historial, no el comportamiento físico de energía. La compilación #1017 incluye los cambios de 2a841ca y 09d497f.
+- El candidato #1017 sustituye al #1012 para las pruebas. No hay que volver a implementar los cambios de los commits citados.
+
+### Resumen de implementación y alcance
+| Área | Comportamiento del candidato / límites |
+| --- | --- |
+| Pausa individual | Cuadrado y botón táctil para selección en lista/detalle. Suspender HTTP cooperativamente; los pendientes pueden excluirse y volver a habilitarse. |
+| Pausa global | L; START si L está reservado a almacenamiento. Terminar fases críticas antes de detener despacho. No anular pausa manual por reconexión. |
+| Seguridad de transición | Identidad táctil, token de propietario, worker detenido antes de rotación y 500 ms de guarda de entrada. Un solo worker nativo de instalación. No pausar extracción, instalación, verificación, unión ni BGDL. |
+| Rotación y red | Conservar parciales, aplazar fallos recuperables, seleccionar siguiente elegible, reintentos acotados, espera global al perder enlace o sospechar caída WAN, reanudación al recuperarse. Wi-Fi asociado no prueba Internet; disponibilidad de fuentes no garantizada. |
+| Espacio | Medición de staging suspendido por trabajo y unidad, presupuestos de pico y crecimiento retenido, revalidación por generación, guardas de tamaño HTTP y extractor por mount de destino. Conservar trabajos bloqueados y revisar capacidad cada 15 s o tras mutación. No anticipar liberación de temporales. |
+| Aviso | «Espacio insuficiente. Completa o cancela otras descargas de la cola para liberar espacio.» Toast en reintento explícito sin capacidad, sin repetir automáticamente. |
+| Limpieza | Cancelación explícita y limpieza de temporales propios en punto seguro; protección frente a limpieza de directorios de jobs mientras la cola está protegida. No borrar archivos instalados por limpiar staging. |
+| Recuperación | Checkpoints alternados, revisión explícita al reiniciar. Replanificación de solicitudes seguras; no garantizar resume byte a byte tras cierre. ZIP cuyo precheck de extracción falla por espacio conserva recuperación ZIP existente; reincorporación automática aún no garantizada. |
+| Tiempo | Reloj activo acumulado por trabajo, excluye pausas y espera; ETA solo cuando medible. Lista, detalle y OLED. Historial PSQH3 con duración y lectura PSQH1/2. |
+| Historial | Decisión del mantenedor: conservar tal cual, últimos 40 registros terminales, expulsión por cantidad, máximo 32 KiB por snapshot, 64 KiB entre .a y .b. NO añadir caducidad de 30 días. No confundir con checkpoints de recuperación ni borrar pendientes por edad. |
+| Borrados | Mantener mejoras existentes de borrado de aplicaciones, Game/Data Files, medios y temporales. Progreso por entradas efectivamente eliminadas, tiempo y ETA cuando medible, pantalla OLED para operación destructiva; no afirmar mejora de velocidad cuantificada hasta probar hardware. |
+| Energía | Mismo hilo keep-awake; lock DEFAULT, tick cada segundo, liberación al terminar y logs [Power]. No alterar brillo/configuración ni garantizar contra suspensión manual o batería crítica. |
+
+### Borrado, protector OLED y pruebas de energía
+La UI usa `DeletionEta` (muestreo de entradas eliminadas cada 2 s, suavizado, descarta velocidad tras 8 s sin avance, no inventa ETA sin total). Los porcentajes de Installed Data no llegan a 100% antes de verificar éxito. `updateAndDraw()` sigue consultando los workers destructivos aunque el protector OLED esté activo, para no dejar la interfaz bloqueada al finalizar. El protector aparece tras 60 s de inactividad y desplaza su bloque cada 2 min; durante borrado presenta fase, ruta o nombre, contadores y tiempo. El control de energía es independiente de la pantalla visible. Referencias: `include/ui/deletion_eta.hpp`, `include/storage/installed_data_manager.hpp`, `source/storage/storage_maintenance.cpp`, `source/ui/full_catalog_screen.cpp`, `source/installer/install_controller.cpp` (todos dentro de Client PSVitaAlive). Ver también [Storage contextual](STORAGE_ACTIVE_CATALOG_20261126.md).
+
+### Registro de validación física (rellenar con resultados reales)
+| Prueba | Resultado |
+| --- | --- |
+| 3–5 descargas pequeñas: pausa individual, Play, transición rápida, siguiente trabajo | Pendiente |
+| Pausa de pendiente, pausa global, todos pausados, reconexión sin anular manuales | Pendiente |
+| Wi-Fi desconectado y router sin WAN, regreso tras caída prolongada, host individual caído | Pendiente |
+| 21 descargas nocturnas, reintentos agotados y único pendiente | Pendiente |
+| Parciales simultáneos, falta de espacio, toast, cancelación y recuperación automática | Pendiente |
+| ZIP grande, destino alternativo, extracción e instalación sin pausa, Install All y BGDL | Pendiente |
+| Borrado de App/Game Files/temporales, integridad de archivos ajenos, progreso/ETA y tiempos reales | Pendiente |
+| OLED durante borrado/descarga/extracción, interacción para salir sin repetir botón | Pendiente |
+| Suspensión configurada a 30 min: operación supera ese plazo sin suspender; ahorro vuelve al acabar | Pendiente |
+| Historial duración, límite de 40, lectura de formato previo y recuperación independiente | Pendiente |
+| RAM, FPS, estabilidad en Vita real, logs de sesión | Pendiente |
+
+Si se detecta error, registrar versión/commit, operación, Title ID, tipo de conexión, unidad y espacio, pasos de reproducción y extracto de `ux0:data/psvitaalive/logs/session.log` (o session_previous.log después de reiniciar; no publicar URLs privadas ni credenciales). Para energía buscar mensajes [Power] lock rc, default tick failed, unlock failed o idle timers unlocked. Para rendimiento de borrado anotar tipo, cantidad de entradas, tamaño aproximado y tiempo. Mantener este documento pendiente hasta la aprobación, sin lanzar Release ni marcar todas las fases como validadas.
+
+---
+
+## Plan original y registro histórico
+Las anotaciones inferiores conservan el diseño inicial y la evolución; referencias a cambios pendientes o builds en curso en fechas anteriores no sustituyen el estado vigente de arriba.
 
 ## Motivación
 Reporte de usuario: dejó 21 trabajos durante la noche, una transferencia se detuvo y no pudo continuar la lista sin agregar juegos individualmente. No hay logs para determinar la causa exacta. La recuperación actual conserva el controlador durante una pausa; no es suficiente para rotar trabajos.
@@ -94,7 +145,7 @@ Client PSVitaAlive/include/installer/{download_queue,queue_coordinator,queue_rec
 ### Cierre de integración para pruebas físicas (2026-11-28)
 - `2a841ca`: reloj activo centralizado por trabajo (se congela durante suspensión), historial PSQH3 con duración y lectura de PSQH1/PSQH2, replanificación explícita de solicitudes seguras suspendidas antes del primer componente tras reiniciar, y limpieza de cancelados en el siguiente cierre seguro aunque exista pausa global. Se mantienen revisión manual de instalaciones interrumpidas/ambiguas y las barreras de fases críticas. No se promete recuperar los bytes tras finalizar el proceso del cliente.
 - Pruebas host #79 y #80: completed/success. #80 corresponde a 2a841ca: https://github.com/VegettoSan/PSVitaAlive/actions/runs/46189457771. Build #1013 cancelado por compilación posterior; #1014 para 2a841ca en curso al consultar: https://github.com/VegettoSan/PSVitaAlive/actions/runs/46189457781. No declarar compilación exitosa hasta verificar conclusión y artefacto.
-- El candidato #1012 sigue siendo el último VPK confirmado al momento de esta anotación; no incluye los cambios de 2a841ca. Mantener este documento como pendiente de validación física; no publicar Release ni alterar versión pública. Priorizar prueba de 3 trabajos, pausas, WAN, capacidad y extracción, luego 21 trabajos y sesión prolongada. El caso de falta de espacio descubierto durante el precheck de extracción se conserva mediante el mecanismo existente de ZIP recuperable; su retorno automático a la cola sigue pendiente.
+- Históricamente, el candidato #1012 era el último VPK confirmado al momento de esta anotación; no incluye los cambios de 2a841ca. Mantener este documento como pendiente de validación física; no publicar Release ni alterar versión pública. Priorizar prueba de 3 trabajos, pausas, WAN, capacidad y extracción, luego 21 trabajos y sesión prolongada. El caso de falta de espacio descubierto durante el precheck de extracción se conserva mediante el mecanismo existente de ZIP recuperable; su retorno automático a la cola sigue pendiente.
 
 ## Protección energética — pendiente de prueba física
 - Reporte: la Vita llegó al límite de suspensión de 30 min durante un borrado anterior, aunque el bloqueo de salida funcionaba. En main existía keep-awake con tres ticks separados cada 5 s y protector OLED para borrado.
