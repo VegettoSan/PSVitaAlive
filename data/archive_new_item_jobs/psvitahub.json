@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/psvitahub/988f3537222368bda6e478e972c9c4ea6e0dca1db2e8b4f4aa262c67d3982a64.png": "shot_01.png"
   },
   "attempted": [
-    "psvitahub v1.0.0.vpk"
+    "psvitahub v1.0.0.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-11-28T16:15:52+00:00",
