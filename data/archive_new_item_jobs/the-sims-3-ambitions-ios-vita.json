@@ -1,0 +1,56 @@
+{
+  "app_id": "the-sims-3-ambitions-ios-vita",
+  "identifier": "psvitaalive-the-sims-3-ambitions-ios-vita",
+  "source_url": "https://github.com/MetalSyntax/The-Sims-3-Ambitions-iOS-vita/releases/download/v0.1/sims3ambitions.vpk",
+  "files": {
+    "the-sims-3-ambitions-ios-vita v0.1.vpk": {
+      "size": 2533395,
+      "md5": "865b1c4b902ade23f5acc643545d423b",
+      "sha256": "01e77ddfe60d39bdb5d9ff27f942accc67efcfce486b2976f3e325e30b32acb4"
+    },
+    "icon0.png": {
+      "size": 11379,
+      "md5": "1d1943070137ea9f6dc4944e471a85a8",
+      "sha256": "5ffb179dc46df1a3869034d5b97e793040f932cf68c932d6b3a09318a3c8b2b7"
+    },
+    "shot_01.png": {
+      "size": 102734,
+      "md5": "5832de26798551dae5cba10465140ee4",
+      "sha256": "1dbc28f512371d78c03af2d582425b8d4229137de07b0ae23d815baf6fd11979"
+    },
+    "shot_02.png": {
+      "size": 43015,
+      "md5": "e9a5a4b3b6f01321f350981a1d9acdec",
+      "sha256": "5972bc3f1d587c7eaa04b980c9e52878758a77fdc7c1f0d47629760a0840f5d3"
+    },
+    "SOURCES.txt": {
+      "size": 938,
+      "md5": "b8f18c69d5e27d458a2b307de8492c5e",
+      "sha256": "a161beb8cd5eb357f316e9cab71e23346ecc315ffadb45a1a86c44799296fdf2"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/the-sims-3-ambitions-ios-vita/5ffb179dc46df1a3869034d5b97e793040f932cf68c932d6b3a09318a3c8b2b7.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/the-sims-3-ambitions-ios-vita/1dbc28f512371d78c03af2d582425b8d4229137de07b0ae23d815baf6fd11979.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/the-sims-3-ambitions-ios-vita/5972bc3f1d587c7eaa04b980c9e52878758a77fdc7c1f0d47629760a0840f5d3.png": "shot_02.png"
+  },
+  "attempted": [
+    "the-sims-3-ambitions-ios-vita v0.1.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-11-28T16:26:30+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "PSVSIMS3A",
+    "name": "The Sims 3 Ambitions",
+    "search_title": "The Sims 3 Ambitions",
+    "version": "0.1",
+    "repo": "MetalSyntax/The-Sims-3-Ambitions-iOS-vita",
+    "tag": "v0.1",
+    "asset": "sims3ambitions.vpk",
+    "url": "https://github.com/MetalSyntax/The-Sims-3-Ambitions-iOS-vita/releases/download/v0.1/sims3ambitions.vpk",
+    "size": 2533395,
+    "sha256": "01e77ddfe60d39bdb5d9ff27f942accc67efcfce486b2976f3e325e30b32acb4",
+    "creator": "MetalSyntax"
+  }
+}
