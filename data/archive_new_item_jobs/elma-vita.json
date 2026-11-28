@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/elma-vita/83fd24fbb9df3147f601f002f952e868045037c867803d866297a159e0b4d13e.png": "shot_01.png"
   },
   "attempted": [
-    "elma-vita v1.1.vpk"
+    "elma-vita v1.1.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-11-28T16:04:15+00:00",
