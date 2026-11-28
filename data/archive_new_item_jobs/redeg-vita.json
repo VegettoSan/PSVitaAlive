@@ -35,7 +35,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/redeg-vita/411bf8344bc2f43d5d6b7cd10c712bab7ce72792af9289432ed2f6b8703ec545.png": "shot_02.png"
   },
   "attempted": [
-    "redeg-vita v1.0.vpk"
+    "redeg-vita v1.0.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-11-28T17:09:24+00:00",
