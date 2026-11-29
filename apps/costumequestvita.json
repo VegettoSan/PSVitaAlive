@@ -16,10 +16,10 @@
   "v": "1.01",
   "vd": "2026-10-26",
   "sz": 1046122,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/costumequestvita/6b45a467c85908f961812ffc81841a7455a2eb245456f4433f107984841c252f.png",
+  "ic": "https://archive.org/download/psvitaalive-costumequestvita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/costumequestvita/87eb8b4f6b16ca497ad6acd9f752caff736a1a86f89a101dfce63f1804ee1d19.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/costumequestvita/c90c401f76bda0dc9b84bd224bade82751649ebdd5f20b1ef2ee5a8e6c559243.png"
+    "https://archive.org/download/psvitaalive-costumequestvita/shot_01.png",
+    "https://archive.org/download/psvitaalive-costumequestvita/shot_02.png"
   ],
   "sn": "Orbit",
   "si": "gh:1424854171",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/ggdrn/CostumeQuestVita/releases/download/1.01/CostumeQuestVita-1.01.vpk",
+      "u": "https://archive.org/download/psvitaalive-costumequestvita/costumequestvita%20v1.01.vpk",
       "rec": true
     }
   ]
