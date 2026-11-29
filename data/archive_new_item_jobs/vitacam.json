@@ -30,7 +30,8 @@
   },
   "attempted": [
     "vitacam v0.1.vpk",
-    "icon0.png"
+    "icon0.png",
+    "shot_01.png"
   ],
   "status": "CREATING",
   "created_at": "2026-11-29T20:54:24+00:00",
