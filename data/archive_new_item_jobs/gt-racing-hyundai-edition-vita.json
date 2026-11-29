@@ -35,7 +35,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gt-racing-hyundai-edition-vita/3dc52a9568c738bac73c626dcb349ff71673b03cd66876cdb08c48e82992fe28.png": "shot_02.png"
   },
   "attempted": [
-    "gt-racing-hyundai-edition-vita v1.0.0.vpk"
+    "gt-racing-hyundai-edition-vita v1.0.0.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-11-29T22:42:09+00:00",
