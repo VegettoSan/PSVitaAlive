@@ -16,10 +16,10 @@
   "v": "0.5.0-Alpha",
   "vd": "2026-10-05",
   "sz": 6062051,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/solatro/3281d1ad2b408b4ea6d042cee23ac2aece58730896d38986371948caa49117fc.png",
+  "ic": "https://archive.org/download/psvitaalive-solatro/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/solatro/7e8d6ccc0aee49b87f2447a35a3f39d2886c058b5ff55af6552b885c59056334.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/solatro/b852b717ef11bc67456d9ccaff1f2d7d06008dafda08f03a08d4c3e84e5663fc.png"
+    "https://archive.org/download/psvitaalive-solatro/shot_01.png",
+    "https://archive.org/download/psvitaalive-solatro/shot_02.png"
   ],
   "sn": "Orbit",
   "si": "gh:1404978352",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/Digital33Studios/Solatro/releases/download/v0.5.0-Alpha/Solatro.VPK",
+      "u": "https://archive.org/download/psvitaalive-solatro/solatro%20v0.5.0-Alpha.vpk",
       "rec": true
     }
   ]
