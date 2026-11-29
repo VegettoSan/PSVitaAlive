@@ -1,0 +1,41 @@
+{
+  "id": "solatro",
+  "tid": "D33S00SOL",
+  "n": "SOLATRO",
+  "d": "PS Vita Solitaire Game based on Balatro",
+  "ld": "PS Vita Solitaire Game based on Balatro",
+  "aids": [
+    "digital33"
+  ],
+  "cid": "games",
+  "sids": [
+    "card"
+  ],
+  "req": "- Download and install to the main directory (usually ux0:) and choose install, once installed you can delete the Solatro.vpk file to prevent clutter:\n- No additional Data Files are required.",
+  "st": "Archive",
+  "v": "0.5.0-Alpha",
+  "vd": "2026-10-05",
+  "sz": 6062051,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/solatro/3281d1ad2b408b4ea6d042cee23ac2aece58730896d38986371948caa49117fc.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/solatro/7e8d6ccc0aee49b87f2447a35a3f39d2886c058b5ff55af6552b885c59056334.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/solatro/b852b717ef11bc67456d9ccaff1f2d7d06008dafda08f03a08d4c3e84e5663fc.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1404978352",
+  "su": "https://github.com/Digital33Studios/Solatro",
+  "rp": "https://github.com/Digital33Studios/Solatro/releases/tag/v0.5.0-Alpha",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/Digital33Studios/Solatro"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/Digital33Studios/Solatro/releases/download/v0.5.0-Alpha/Solatro.VPK",
+      "rec": true
+    }
+  ]
+}

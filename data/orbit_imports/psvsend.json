@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "app_id": "psvsend",
+  "candidate_key": "gh:1353487573",
+  "repo": "LinuxMint-User/PSVSend",
+  "tag": "v2.9.0",
+  "sha256": "0537c16d8c8c049820ecd9482b13ef57a540568d2fd46a9bd03e079f2caff01a"
+}

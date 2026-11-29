@@ -3147,6 +3147,21 @@
     "ic": "https://github.com/emiyl.png"
   },
   {
+    "id": "emrhky",
+    "n": "emrhky",
+    "b": "Developer",
+    "av": "https://avatars.githubusercontent.com/u/5989787?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/emrhky",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "endrift",
     "n": "endrift",
     "av": "https://github.com/mgba-emu.png",
@@ -3175,6 +3190,21 @@
       }
     ],
     "ic": "https://github.com/enriquesomolinos.png"
+  },
+  {
+    "id": "linuxmint-user",
+    "n": "Eric Chan",
+    "b": "Swim or drown.",
+    "av": "https://avatars.githubusercontent.com/u/55314107?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/LinuxMint-User",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
   },
   {
     "id": "erikpshat",
@@ -3216,6 +3246,21 @@
         "t": "Other",
         "n": "Buscar autor",
         "u": "https://github.com/search?q=Ethan+Bordeaux&type=users",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
+    "id": "eurycake",
+    "n": "Eurycake",
+    "b": "Developer",
+    "av": "https://avatars.githubusercontent.com/u/360123161?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Eurycake",
         "rec": true
       }
     ],
@@ -4566,6 +4611,21 @@
       }
     ],
     "ic": "https://github.com/Imroy.png"
+  },
+  {
+    "id": "ing156",
+    "n": "ing156",
+    "b": "Developer",
+    "av": "https://avatars.githubusercontent.com/u/17482678?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/ing156",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
   },
   {
     "id": "inquisitionimplied",
@@ -6628,6 +6688,21 @@
     "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
   },
   {
+    "id": "mxmgorin",
+    "n": "Maxim Gorin",
+    "b": "Software engineer, 8+ years. Mostly Rust, plenty of C#, some Go. Into emulators and old hardware.",
+    "av": "https://avatars.githubusercontent.com/u/102797145?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/mxmgorin",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "maximum-programmer32",
     "n": "Maximum-Programmer32",
     "av": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png",
@@ -6899,6 +6974,21 @@
       }
     ],
     "ic": "https://github.com/michal4132.png"
+  },
+  {
+    "id": "jajtic",
+    "n": "Mihael Jajtić",
+    "b": "Developer",
+    "av": "https://avatars.githubusercontent.com/u/93058030?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/jajtic",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
   },
   {
     "id": "mikr96ryuota",
@@ -7329,6 +7419,21 @@
       }
     ],
     "ic": "https://github.com/MyLegGuy.png"
+  },
+  {
+    "id": "myname24",
+    "n": "myname24",
+    "b": "Developer",
+    "av": "https://avatars.githubusercontent.com/u/15169682?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/myname24",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
   },
   {
     "id": "mysters789",

@@ -1,0 +1,41 @@
+{
+  "id": "psvsend",
+  "tid": "PSVSEND01",
+  "n": "PSVSend",
+  "d": "A Localsend compatible client for PS Vita.",
+  "ld": "面向 **PS Vita** 的 LocalSend 协议兼容客户端，可在同一局域网内与其他 LocalSend 设备（手机、PC）互相传输文件。",
+  "aids": [
+    "linuxmint-user"
+  ],
+  "cid": "networking",
+  "sids": [
+    "file-sharing",
+    "client"
+  ],
+  "req": "- This project is not affiliated with or endorsed by Sony or PlayStation. It requires a jailbroken console (e.g. HENkaku / Ensō) and must be used in compliance with local laws and platform terms. Use at your own risk; intended for lawful personal use only.\n- Developed and tested on HENkaku / Ensō 3.65. Other firmware / jailbreak versions (3.60, 3.68, 3.73, etc.) have not been individually verified. If you hit a problem, please open an issue with your firmware and jailbreak versions.\n- Copy psvsend.vpk to ux0:data/ on a jailbroken PS Vita.",
+  "st": "Archive",
+  "v": "2.9.0",
+  "vd": "2026-11-24",
+  "sz": 43092517,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/psvsend/751708431ab7ba9bf8cb38296a3d79464de0e96698afbdeca1b78ae19a7162d1.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/psvsend/5ffe50086754b2e4dd339bd8616589dc49a93606505f2ade58d6c485db419b7c.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1353487573",
+  "su": "https://github.com/LinuxMint-User/PSVSend",
+  "rp": "https://github.com/LinuxMint-User/PSVSend/releases/tag/v2.9.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/LinuxMint-User/PSVSend"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/LinuxMint-User/PSVSend/releases/download/v2.9.0/psvsend.vpk",
+      "rec": true
+    }
+  ]
+}

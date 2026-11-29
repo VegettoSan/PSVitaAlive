@@ -1,0 +1,41 @@
+{
+  "id": "vitaplane",
+  "tid": "VITAGRM01",
+  "n": "VitaPlane",
+  "d": "Telegram Client for PS Vita",
+  "ld": "Current version / Текущая версия: **0.39.05** · Vita package / Версия пакета: **39.05",
+  "aids": [
+    "ing156"
+  ],
+  "cid": "networking",
+  "sids": [
+    "messaging",
+    "client"
+  ],
+  "req": "- no data",
+  "st": "Archive",
+  "v": "0.40.06",
+  "vd": "2026-11-23",
+  "sz": 41164296,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitaplane/6cfc640d42c19e3b2894f1a539587a66b50b9c43dfde9394bc8d584d5b57631e.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitaplane/6cfc640d42c19e3b2894f1a539587a66b50b9c43dfde9394bc8d584d5b57631e.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1386107341",
+  "su": "https://github.com/ing156/VitaPlane",
+  "rp": "https://github.com/ing156/VitaPlane/releases/tag/v0.40.06",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/ing156/VitaPlane"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/ing156/VitaPlane/releases/download/v0.40.06/VitaPlane-0.40.06.vpk",
+      "rec": true
+    }
+  ]
+}

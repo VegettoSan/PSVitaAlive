@@ -1,0 +1,40 @@
+{
+  "id": "vitacam",
+  "tid": "VCAM00001",
+  "n": "VitaCam",
+  "d": "VitaCam turns your PlayStation Vita into a wireless webcam for your PC (OBS Studio, Discord, web browsers).",
+  "ld": "VitaCam turns your PlayStation Vita into a wireless webcam for your PC (OBS Studio, Discord, web browsers).",
+  "aids": [
+    "gustavo3211"
+  ],
+  "cid": "networking",
+  "sids": [
+    "other"
+  ],
+  "req": "- no data",
+  "st": "Archive",
+  "v": "0.1",
+  "vd": "2026-05-29",
+  "sz": 73265,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitacam/2436c6143f9bc4a9507d842f4708b75aa997337fb8e2d3f168c66eaa9ac9e9e3.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitacam/cb838c19e6580d29344e9b46082309591d2599b639f61492755f5fc886ca1130.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1252886484",
+  "su": "https://github.com/Gustavo3211/VitaCam",
+  "rp": "https://github.com/Gustavo3211/VitaCam/releases/tag/0.1",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/Gustavo3211/VitaCam"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/Gustavo3211/VitaCam/releases/download/0.1/VitaCam.vpk",
+      "rec": true
+    }
+  ]
+}

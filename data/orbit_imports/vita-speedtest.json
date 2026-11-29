@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "app_id": "vita-speedtest",
+  "candidate_key": "gh:1404739596",
+  "repo": "jajtic/vita-speedtest",
+  "tag": "v1.0",
+  "sha256": "23804b2370d14de65f5163a8b8706de84b5527f1cc5f7d9517b0badb5c6f12f9"
+}

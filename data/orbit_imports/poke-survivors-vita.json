@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "app_id": "poke-survivors-vita",
+  "candidate_key": "gh:1468401381",
+  "repo": "Eurycake/poke-survivors-vita",
+  "tag": "v0.9.2",
+  "sha256": "a849a990a94565efd5d4c8278463a01f67eafd12a3a5926591345367cdfc716b"
+}

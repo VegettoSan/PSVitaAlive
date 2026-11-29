@@ -1,0 +1,41 @@
+{
+  "id": "poke-survivors-vita",
+  "tid": "POKE30001",
+  "n": "poke-survivors vita",
+  "d": "A Vampire Survivors style fangame for the PS Vita (vitaGL + VitaSDK) with a Windows PC build.",
+  "ld": "A Vampire Survivors style fangame for the PS Vita written in C (`vitaGL` + `VitaSDK`). Also builds on Windows for quick testing.",
+  "aids": [
+    "eurycake"
+  ],
+  "cid": "games",
+  "sids": [
+    "other"
+  ],
+  "req": "- No ROMs are included here. You need to supply your own Pokemon Emerald (USA/Europe) .gba ROM to extract the maps and tilesets.\n- To install PSVshell: copy PSVshell.skprx to ur0:tai/ and add ur0:tai/PSVshell.skprx under KERNEL in ur0:tai/config.txt, then reboot (or install it via AutoPlugin II).",
+  "st": "Archive",
+  "v": "0.9.2",
+  "vd": "2026-11-25",
+  "sz": 1693500,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/poke-survivors-vita/04226331eb181f79cce750a0e8c7b18540773096ba44b414509fe4651a5a9ea3.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/poke-survivors-vita/deb420b60914a310779a845123b175130c9c9b5ce38adedc13356c9ac7538b64.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/poke-survivors-vita/9f04edd13ee05b7b0c75610256b7b1e6d99c3b7721cb274660f0384112264c30.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1468401381",
+  "su": "https://github.com/Eurycake/poke-survivors-vita",
+  "rp": "https://github.com/Eurycake/poke-survivors-vita/releases/tag/v0.9.2",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/Eurycake/poke-survivors-vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/Eurycake/poke-survivors-vita/releases/download/v0.9.2/poke-survivors.vita.vpk",
+      "rec": true
+    }
+  ]
+}

@@ -1238,6 +1238,47 @@
     ]
   },
   {
+    "id": "poke-survivors-vita",
+    "tid": "POKE30001",
+    "n": "poke-survivors vita",
+    "d": "A Vampire Survivors style fangame for the PS Vita (vitaGL + VitaSDK) with a Windows PC build.",
+    "ld": "A Vampire Survivors style fangame for the PS Vita written in C (`vitaGL` + `VitaSDK`). Also builds on Windows for quick testing.",
+    "aids": [
+      "eurycake"
+    ],
+    "cid": "games",
+    "sids": [
+      "other"
+    ],
+    "req": "- No ROMs are included here. You need to supply your own Pokemon Emerald (USA/Europe) .gba ROM to extract the maps and tilesets.\n- To install PSVshell: copy PSVshell.skprx to ur0:tai/ and add ur0:tai/PSVshell.skprx under KERNEL in ur0:tai/config.txt, then reboot (or install it via AutoPlugin II).",
+    "st": "Archive",
+    "v": "0.9.2",
+    "vd": "2026-11-25",
+    "sz": 1693500,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/poke-survivors-vita/04226331eb181f79cce750a0e8c7b18540773096ba44b414509fe4651a5a9ea3.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/poke-survivors-vita/deb420b60914a310779a845123b175130c9c9b5ce38adedc13356c9ac7538b64.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/poke-survivors-vita/9f04edd13ee05b7b0c75610256b7b1e6d99c3b7721cb274660f0384112264c30.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1468401381",
+    "su": "https://github.com/Eurycake/poke-survivors-vita",
+    "rp": "https://github.com/Eurycake/poke-survivors-vita/releases/tag/v0.9.2",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Eurycake/poke-survivors-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Eurycake/poke-survivors-vita/releases/download/v0.9.2/poke-survivors.vita.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "silent-hill-2",
     "tid": "SHIL00002",
     "n": "Silent Hill 2",
@@ -1682,6 +1723,47 @@
     ]
   },
   {
+    "id": "psvsend",
+    "tid": "PSVSEND01",
+    "n": "PSVSend",
+    "d": "A Localsend compatible client for PS Vita.",
+    "ld": "面向 **PS Vita** 的 LocalSend 协议兼容客户端，可在同一局域网内与其他 LocalSend 设备（手机、PC）互相传输文件。",
+    "aids": [
+      "linuxmint-user"
+    ],
+    "cid": "networking",
+    "sids": [
+      "file-sharing",
+      "client"
+    ],
+    "req": "- This project is not affiliated with or endorsed by Sony or PlayStation. It requires a jailbroken console (e.g. HENkaku / Ensō) and must be used in compliance with local laws and platform terms. Use at your own risk; intended for lawful personal use only.\n- Developed and tested on HENkaku / Ensō 3.65. Other firmware / jailbreak versions (3.60, 3.68, 3.73, etc.) have not been individually verified. If you hit a problem, please open an issue with your firmware and jailbreak versions.\n- Copy psvsend.vpk to ux0:data/ on a jailbroken PS Vita.",
+    "st": "Archive",
+    "v": "2.9.0",
+    "vd": "2026-11-24",
+    "sz": 43092517,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/psvsend/751708431ab7ba9bf8cb38296a3d79464de0e96698afbdeca1b78ae19a7162d1.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/psvsend/5ffe50086754b2e4dd339bd8616589dc49a93606505f2ade58d6c485db419b7c.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1353487573",
+    "su": "https://github.com/LinuxMint-User/PSVSend",
+    "rp": "https://github.com/LinuxMint-User/PSVSend/releases/tag/v2.9.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/LinuxMint-User/PSVSend"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/LinuxMint-User/PSVSend/releases/download/v2.9.0/psvsend.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "supertuxkart-vita",
     "tid": "STKV00001",
     "n": "SuperTuxKart Vita",
@@ -2044,6 +2126,47 @@
     "ic": "https://archive.org/download/pes6-psp-port-ps-vita/icon0.png",
     "ss": [
       "https://archive.org/download/pes6-psp-port-ps-vita/bg.png"
+    ]
+  },
+  {
+    "id": "vitaplane",
+    "tid": "VITAGRM01",
+    "n": "VitaPlane",
+    "d": "Telegram Client for PS Vita",
+    "ld": "Current version / Текущая версия: **0.39.05** · Vita package / Версия пакета: **39.05",
+    "aids": [
+      "ing156"
+    ],
+    "cid": "networking",
+    "sids": [
+      "messaging",
+      "client"
+    ],
+    "req": "- no data",
+    "st": "Archive",
+    "v": "0.40.06",
+    "vd": "2026-11-23",
+    "sz": 41164296,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitaplane/6cfc640d42c19e3b2894f1a539587a66b50b9c43dfde9394bc8d584d5b57631e.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitaplane/6cfc640d42c19e3b2894f1a539587a66b50b9c43dfde9394bc8d584d5b57631e.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1386107341",
+    "su": "https://github.com/ing156/VitaPlane",
+    "rp": "https://github.com/ing156/VitaPlane/releases/tag/v0.40.06",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/ing156/VitaPlane"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/ing156/VitaPlane/releases/download/v0.40.06/VitaPlane-0.40.06.vpk",
+        "rec": true
+      }
     ]
   },
   {
@@ -3072,6 +3195,46 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-twitch-vita/twitch-vita%20twitch--e32ac33fa53a3db6ed281b92.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "vitaiptv",
+    "tid": "VIPTV0001",
+    "n": "Vita IPTV",
+    "d": "Native IPTV player for PS Vita / PS TV – M3U, Xtream, HLS, HTTPS",
+    "ld": "A native IPTV player for the PlayStation Vita and PS TV (HENkaku / Ensō). Watch live TV, films and series and listen to radio from your own M3U playlists or Xtream accounts, decoded by the Vita's hardware H.264 decoder.",
+    "aids": [
+      "emrhky"
+    ],
+    "cid": "media",
+    "sids": [
+      "video-player"
+    ],
+    "req": "- Copy .m3u / .m3u8 files into ux0:data/VitaIPTV/ - they appear in the list automatically.\n- Copy vita_iptv_proxy.py to the phone, e.g. into Download, then termux-setup-storage and\n- prints on the Vita as above. The phone and the Vita must be in the same Wi-Fi network.",
+    "st": "Archive",
+    "v": "1.2.0",
+    "vd": "2026-11-19",
+    "sz": 1939948,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitaiptv/c0b15b1bc49d4e893ff5d91f86062735428d7740c3abba0f72af71f757563e55.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitaiptv/7ebdcf7ade1f78a68dc74d8c5d9928f51295b2d5ccc68e04902ec5e06fd633ad.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1404569110",
+    "su": "https://github.com/emrhky/VitaIPTV",
+    "rp": "https://github.com/emrhky/VitaIPTV/releases/tag/v1.2.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/emrhky/VitaIPTV"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/emrhky/VitaIPTV/releases/download/v1.2.0/VitaIPTV.vpk",
         "rec": true
       }
     ]
@@ -4247,6 +4410,46 @@
     ]
   },
   {
+    "id": "stepmania-psvita",
+    "tid": "SM50VITA1",
+    "n": "StepMania 5",
+    "d": "StepMania 5 for PlayStation Vita",
+    "ld": "Port of the rhythm game **StepMania 5.0.12** to the PS Vita. Toolchain: VitaSDK, graphics via vitaGL (fixed-function OpenGL over GXM).",
+    "aids": [
+      "luckyi13i"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- no data",
+    "st": "Archive",
+    "v": "b123",
+    "vd": "2026-11-15",
+    "sz": 43763397,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/stepmania-psvita/5c5f19e6b2554db06984eced1bef4a3c40848b275039fd86328b0b0c8bcc02b8.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/stepmania-psvita/53d2a448c2593eee42bc0ac5429ae38d792e08d9a1e2611ff3f26df03a87b4b0.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1412861960",
+    "su": "https://github.com/LuckyI13I/stepmania-psvita",
+    "rp": "https://github.com/LuckyI13I/stepmania-psvita/releases/tag/b123",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/LuckyI13I/stepmania-psvita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/LuckyI13I/stepmania-psvita/releases/download/b123/StepMania5-Vita50-b123.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "tntv",
     "tid": "NTET00001",
     "n": "TNTV - The New Tetris",
@@ -4287,6 +4490,46 @@
       "https://archive.org/download/psvitaalive-tntv/icon0.png"
     ],
     "rp": "https://github.com/T64NCollection/TNTV/releases/tag/v1.05"
+  },
+  {
+    "id": "vita-slims-editor",
+    "tid": "SLMS00001",
+    "n": "Vita Slim's Editor",
+    "d": "PS Vita save editor for Ratchet & Clank HD Collection (R&C 1, 2, 3) with touch and D-pad controls",
+    "ld": "A clean, modern save editor for the **Ratchet & Clank HD Collection** on PS Vita.",
+    "aids": [
+      "myname24"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "save-manager"
+    ],
+    "req": "- Download vitaslimseditor.vpk and install it with VitaShell. Requires Unsafe Homebrew enabled in HENkaku Settings.\n- HENkaku / Ensō with Unsafe Homebrew enabled (HENkaku Settings)",
+    "st": "Archive",
+    "v": "2.0.1",
+    "vd": "2026-11-15",
+    "sz": 1522777,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-slims-editor/2def6a146fcc353690c4c4015200aa41a36c985454f220ecdc273475782e3a17.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-slims-editor/2def6a146fcc353690c4c4015200aa41a36c985454f220ecdc273475782e3a17.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1127743529",
+    "su": "https://github.com/myname24/vita-slims-editor",
+    "rp": "https://github.com/myname24/vita-slims-editor/releases/tag/V2.0.1",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/myname24/vita-slims-editor"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/myname24/vita-slims-editor/releases/download/V2.0.1/vitaslimseditor.vpk",
+        "rec": true
+      }
+    ]
   },
   {
     "id": "burnout-legends-vita",
@@ -10156,6 +10399,47 @@
     ]
   },
   {
+    "id": "retsend",
+    "tid": "RTSD00001",
+    "n": "Retsend",
+    "d": "LocalSend client for retro handhelds, PS Vita, Android and Linux: transfer files over Wi-Fi",
+    "ld": "The app shows up in the Apps (or Applications) menu. How to quit on each system is in Controls. The Miyoo Mini build needs the Mini Plus or Mini Flip: the original Mini has no Wi-Fi.",
+    "aids": [
+      "mxmgorin"
+    ],
+    "cid": "networking",
+    "sids": [
+      "file-sharing",
+      "client"
+    ],
+    "req": "- no data",
+    "st": "Archive",
+    "v": "1.0.0",
+    "vd": "2026-10-18",
+    "sz": 5969638,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/retsend/48b1eaded3236d155044f81d05c0aa384a7c48a836978c31ef8bccf77af06afd.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/retsend/b4df0535345b6f191349eee44932132d94a10b3d91a4bba8dac91dba75dcfa83.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1307768239",
+    "su": "https://github.com/mxmgorin/retsend",
+    "rp": "https://github.com/mxmgorin/retsend/releases/tag/v1.0.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/mxmgorin/retsend"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/mxmgorin/retsend/releases/download/v1.0.0/retsend-vita.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "apollo-save-tool",
     "tid": "NP0APOLLO",
     "n": "Apollo Save Tool",
@@ -11148,6 +11432,48 @@
     ]
   },
   {
+    "id": "vita-speedtest",
+    "tid": "JAJTIC001",
+    "n": "Speedtest",
+    "d": "PS Vita speedtest app: a parallel-stream HTTP internet download test + an iperf3 client (upload and download)",
+    "ld": "A speedtest app for the PS Vita, made with VitaSDK. Offers two ways of measuring the Vita's Wi-Fi throughput:",
+    "aids": [
+      "jajtic"
+    ],
+    "cid": "networking",
+    "sids": [
+      "network-tools",
+      "client"
+    ],
+    "req": "- no data",
+    "st": "Archive",
+    "v": "1.0",
+    "vd": "2026-10-09",
+    "sz": 118545,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-speedtest/fa1fb0ec860a6ef1677c8d21588fc879b64a3146357c05bcd84ef2776d210664.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-speedtest/c9b5c615578bcf5e7c3f8e198c8f3fb202360ed6c84ddb9bfcd8964cb374a75c.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-speedtest/040c2cfc3db793c446cf45b4d8ce4736457039354a66fe486949f44eebcdbb84.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1404739596",
+    "su": "https://github.com/jajtic/vita-speedtest",
+    "rp": "https://github.com/jajtic/vita-speedtest/releases/tag/v1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/jajtic/vita-speedtest"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/jajtic/vita-speedtest/releases/download/v1.0/vitaspeed.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "paper-mario-vita",
     "tid": "PPMR00001",
     "n": "Paper Mario Vita",
@@ -11490,6 +11816,47 @@
     "su": "https://github.com/noword/Emu4VitaPlus",
     "rp": "https://github.com/noword/Emu4VitaPlus/releases",
     "ua": "2026-08-13T15:34:48.333586+00:00"
+  },
+  {
+    "id": "solatro",
+    "tid": "D33S00SOL",
+    "n": "SOLATRO",
+    "d": "PS Vita Solitaire Game based on Balatro",
+    "ld": "PS Vita Solitaire Game based on Balatro",
+    "aids": [
+      "digital33"
+    ],
+    "cid": "games",
+    "sids": [
+      "card"
+    ],
+    "req": "- Download and install to the main directory (usually ux0:) and choose install, once installed you can delete the Solatro.vpk file to prevent clutter:\n- No additional Data Files are required.",
+    "st": "Archive",
+    "v": "0.5.0-Alpha",
+    "vd": "2026-10-05",
+    "sz": 6062051,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/solatro/3281d1ad2b408b4ea6d042cee23ac2aece58730896d38986371948caa49117fc.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/solatro/7e8d6ccc0aee49b87f2447a35a3f39d2886c058b5ff55af6552b885c59056334.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/solatro/b852b717ef11bc67456d9ccaff1f2d7d06008dafda08f03a08d4c3e84e5663fc.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1404978352",
+    "su": "https://github.com/Digital33Studios/Solatro",
+    "rp": "https://github.com/Digital33Studios/Solatro/releases/tag/v0.5.0-Alpha",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Digital33Studios/Solatro"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Digital33Studios/Solatro/releases/download/v0.5.0-Alpha/Solatro.VPK",
+        "rec": true
+      }
+    ]
   },
   {
     "id": "amazing-alex-vita",
@@ -18593,6 +18960,46 @@
     "su": "https://github.com/huceus/vitavault-vpk",
     "rp": "https://github.com/huceus/vitavault-vpk/releases",
     "ua": "2026-08-13T15:34:48.343588+00:00"
+  },
+  {
+    "id": "vitacam",
+    "tid": "VCAM00001",
+    "n": "VitaCam",
+    "d": "VitaCam turns your PlayStation Vita into a wireless webcam for your PC (OBS Studio, Discord, web browsers).",
+    "ld": "VitaCam turns your PlayStation Vita into a wireless webcam for your PC (OBS Studio, Discord, web browsers).",
+    "aids": [
+      "gustavo3211"
+    ],
+    "cid": "networking",
+    "sids": [
+      "other"
+    ],
+    "req": "- no data",
+    "st": "Archive",
+    "v": "0.1",
+    "vd": "2026-05-29",
+    "sz": 73265,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitacam/2436c6143f9bc4a9507d842f4708b75aa997337fb8e2d3f168c66eaa9ac9e9e3.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitacam/cb838c19e6580d29344e9b46082309591d2599b639f61492755f5fc886ca1130.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1252886484",
+    "su": "https://github.com/Gustavo3211/VitaCam",
+    "rp": "https://github.com/Gustavo3211/VitaCam/releases/tag/0.1",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Gustavo3211/VitaCam"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Gustavo3211/VitaCam/releases/download/0.1/VitaCam.vpk",
+        "rec": true
+      }
+    ]
   },
   {
     "id": "minecraft-pe-demo",

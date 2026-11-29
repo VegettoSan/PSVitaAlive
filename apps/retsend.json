@@ -1,0 +1,41 @@
+{
+  "id": "retsend",
+  "tid": "RTSD00001",
+  "n": "Retsend",
+  "d": "LocalSend client for retro handhelds, PS Vita, Android and Linux: transfer files over Wi-Fi",
+  "ld": "The app shows up in the Apps (or Applications) menu. How to quit on each system is in Controls. The Miyoo Mini build needs the Mini Plus or Mini Flip: the original Mini has no Wi-Fi.",
+  "aids": [
+    "mxmgorin"
+  ],
+  "cid": "networking",
+  "sids": [
+    "file-sharing",
+    "client"
+  ],
+  "req": "- no data",
+  "st": "Archive",
+  "v": "1.0.0",
+  "vd": "2026-10-18",
+  "sz": 5969638,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/retsend/48b1eaded3236d155044f81d05c0aa384a7c48a836978c31ef8bccf77af06afd.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/retsend/b4df0535345b6f191349eee44932132d94a10b3d91a4bba8dac91dba75dcfa83.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1307768239",
+  "su": "https://github.com/mxmgorin/retsend",
+  "rp": "https://github.com/mxmgorin/retsend/releases/tag/v1.0.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/mxmgorin/retsend"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/mxmgorin/retsend/releases/download/v1.0.0/retsend-vita.vpk",
+      "rec": true
+    }
+  ]
+}

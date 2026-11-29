@@ -1,0 +1,40 @@
+{
+  "id": "vitaiptv",
+  "tid": "VIPTV0001",
+  "n": "Vita IPTV",
+  "d": "Native IPTV player for PS Vita / PS TV – M3U, Xtream, HLS, HTTPS",
+  "ld": "A native IPTV player for the PlayStation Vita and PS TV (HENkaku / Ensō). Watch live TV, films and series and listen to radio from your own M3U playlists or Xtream accounts, decoded by the Vita's hardware H.264 decoder.",
+  "aids": [
+    "emrhky"
+  ],
+  "cid": "media",
+  "sids": [
+    "video-player"
+  ],
+  "req": "- Copy .m3u / .m3u8 files into ux0:data/VitaIPTV/ - they appear in the list automatically.\n- Copy vita_iptv_proxy.py to the phone, e.g. into Download, then termux-setup-storage and\n- prints on the Vita as above. The phone and the Vita must be in the same Wi-Fi network.",
+  "st": "Archive",
+  "v": "1.2.0",
+  "vd": "2026-11-19",
+  "sz": 1939948,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitaiptv/c0b15b1bc49d4e893ff5d91f86062735428d7740c3abba0f72af71f757563e55.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitaiptv/7ebdcf7ade1f78a68dc74d8c5d9928f51295b2d5ccc68e04902ec5e06fd633ad.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1404569110",
+  "su": "https://github.com/emrhky/VitaIPTV",
+  "rp": "https://github.com/emrhky/VitaIPTV/releases/tag/v1.2.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/emrhky/VitaIPTV"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/emrhky/VitaIPTV/releases/download/v1.2.0/VitaIPTV.vpk",
+      "rec": true
+    }
+  ]
+}

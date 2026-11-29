@@ -1,0 +1,40 @@
+{
+  "id": "stepmania-psvita",
+  "tid": "SM50VITA1",
+  "n": "StepMania 5",
+  "d": "StepMania 5 for PlayStation Vita",
+  "ld": "Port of the rhythm game **StepMania 5.0.12** to the PS Vita. Toolchain: VitaSDK, graphics via vitaGL (fixed-function OpenGL over GXM).",
+  "aids": [
+    "luckyi13i"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- no data",
+  "st": "Archive",
+  "v": "b123",
+  "vd": "2026-11-15",
+  "sz": 43763397,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/stepmania-psvita/5c5f19e6b2554db06984eced1bef4a3c40848b275039fd86328b0b0c8bcc02b8.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/stepmania-psvita/53d2a448c2593eee42bc0ac5429ae38d792e08d9a1e2611ff3f26df03a87b4b0.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1412861960",
+  "su": "https://github.com/LuckyI13I/stepmania-psvita",
+  "rp": "https://github.com/LuckyI13I/stepmania-psvita/releases/tag/b123",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/LuckyI13I/stepmania-psvita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/LuckyI13I/stepmania-psvita/releases/download/b123/StepMania5-Vita50-b123.vpk",
+      "rec": true
+    }
+  ]
+}

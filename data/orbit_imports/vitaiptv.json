@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "app_id": "vitaiptv",
+  "candidate_key": "gh:1404569110",
+  "repo": "emrhky/VitaIPTV",
+  "tag": "v1.2.0",
+  "sha256": "c913fc5fc68de85ec631dc89c6cc5cc140cac60cc9a0741763d0e65d35861808"
+}
