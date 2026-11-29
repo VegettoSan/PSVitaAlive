@@ -31,7 +31,8 @@
   "attempted": [
     "neato-veta build-23--3c667b9b712184c3317a29a6.vpk",
     "icon0.png",
-    "shot_01.png"
+    "shot_01.png",
+    "SOURCES.txt"
   ],
   "status": "CREATING",
   "created_at": "2026-11-29T19:29:49+00:00",
