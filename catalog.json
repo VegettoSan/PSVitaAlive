@@ -101,6 +101,47 @@
     ]
   },
   {
+    "id": "asphalt7-android-port-for-psvita",
+    "tid": "ASPH70001",
+    "n": "Asphalt 7",
+    "d": "A port for PSVita of the Android Version of the Asphalt7",
+    "ld": "A port of the Android version of **Asphalt 7: Heat** (Gameloft, v1.1.2h) to the PlayStation Vita.",
+    "aids": [
+      "giancaldo"
+    ],
+    "cid": "ports",
+    "sids": [
+      "racing"
+    ],
+    "req": "- ⚠️ This repository contains no game files. You need your own legal copy\n- On the Vita (HENkaku / Ensō, with VitaShell):\n- kubridge (https://github.com/bythos14/kubridge/releases): kubridge.skprx,\n- added to the KERNEL section of ur0:tai/config.txt\n- firmware, for example with ShaRKBR33D) in ur0:data/libshacccg.suprx\n- (or ur0:data/external/libshacccg.suprx)\n- Saves go to ux0:data/asphalt7/files/. Copy this folder to keep your\n- \"kubridge.skprx is not installed\": install kubridge and restart the Vita.",
+    "st": "Archive",
+    "v": "VPK",
+    "vd": "2026-11-29",
+    "sz": 2316335,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/asphalt7-android-port-for-psvita/47d60d6de6b846aea272171bbfd77bbca416d4fe4404e8c17387b0702c8ccbb5.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/asphalt7-android-port-for-psvita/b0ee305645fd7a36a2e10f94390223e375e1f5905485fd619b35c4ac472762b7.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/asphalt7-android-port-for-psvita/e879c1093353678fcf64fb571c5db3c3d4e885472698c4d1232587f688c6b452.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1477076119",
+    "su": "https://github.com/Giancaldo/Asphalt7---Android-Port-for-PSVita",
+    "rp": "https://github.com/Giancaldo/Asphalt7---Android-Port-for-PSVita/releases/tag/VPK",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Giancaldo/Asphalt7---Android-Port-for-PSVita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Giancaldo/Asphalt7---Android-Port-for-PSVita/releases/download/VPK/asphalt7-latest.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "dqiv-vita",
     "tid": "DQIVN0001",
     "n": "Dragon Quest IV",
@@ -3286,9 +3327,9 @@
     "v": "1.0.4",
     "vd": "2026-11-20",
     "sz": 634306,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/hometidy-vita/e4e4d5e5604f9e6b0f6f25a0dbf2ad9189a62826b993171246807e9408d9a75f.png",
+    "ic": "https://archive.org/download/psvitaalive-hometidy-vita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/hometidy-vita/7cb282da7ddf22c666df73a6077f1dbf108426dde25f36f8a142376d1b09de6c.png"
+      "https://archive.org/download/psvitaalive-hometidy-vita/shot_01.png"
     ],
     "sn": "Orbit",
     "si": "gh:1454288161",
@@ -3303,7 +3344,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/orenatobr/hometidy-vita/releases/download/v1.0.4/HomeTidy.vpk",
+        "u": "https://archive.org/download/psvitaalive-hometidy-vita/hometidy-vita%20v1.0.4.vpk",
         "rec": true
       }
     ]
@@ -7027,10 +7068,10 @@
     "v": "1.0.0",
     "vd": "2026-11-10",
     "sz": 2074583,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/hawx-vita/cb13454cd59f84d3902ad0f20bd07893a9e49c268e0154edc6e04828b4803c7e.png",
+    "ic": "https://archive.org/download/psvitaalive-hawx-vita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/hawx-vita/228d56637186e144120a1b75c1d4f24733ef289641630ecd765c8a9f623edb89.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/hawx-vita/1697bef2f6c40c202fc7824d5dff712b457ce7f15b40b4abfac71deacfbabc05.png"
+      "https://archive.org/download/psvitaalive-hawx-vita/shot_01.png",
+      "https://archive.org/download/psvitaalive-hawx-vita/shot_02.png"
     ],
     "sn": "Orbit",
     "si": "gh:1452884264",
@@ -7045,7 +7086,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/MetalSyntax/HAWX-vita/releases/download/v1.0.0/hawx.vpk",
+        "u": "https://archive.org/download/psvitaalive-hawx-vita/hawx-vita%20v1.0.0.vpk",
         "rec": true
       }
     ]
@@ -8738,10 +8779,10 @@
     "v": "1.0.0",
     "vd": "2026-11-04",
     "sz": 2762566,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/hero-of-sparta-ii-vita/d760fb9bf228b37cd7680f5c75f58f63247a313ce627dd7d7fa9804d6353e948.png",
+    "ic": "https://archive.org/download/psvitaalive-hero-of-sparta-ii-vita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/hero-of-sparta-ii-vita/512fa5511401fa264093b0a2168b3b914f3cd39103c91a04d9d8c9a5dbcea9fc.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/hero-of-sparta-ii-vita/5cb118989ebdbf4a63472c2d09f83797a477e9732109583abf6ad308f6d0bbda.png"
+      "https://archive.org/download/psvitaalive-hero-of-sparta-ii-vita/shot_01.png",
+      "https://archive.org/download/psvitaalive-hero-of-sparta-ii-vita/shot_02.png"
     ],
     "sn": "Orbit",
     "si": "gh:1445858854",
@@ -8756,7 +8797,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/MetalSyntax/Hero-of-Sparta-II-vita/releases/download/v1.0.0/heroofspartaii.vpk",
+        "u": "https://archive.org/download/psvitaalive-hero-of-sparta-ii-vita/hero-of-sparta-ii-vita%20v1.0.0.vpk",
         "rec": true
       }
     ]
@@ -11886,10 +11927,10 @@
     "v": "1.1.0",
     "vd": "2026-10-18",
     "sz": 1924475,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gt-racing-motor-academy-hd-vita/4c560639264d5c55f285f59ce14d40c141b51fd9c1a00c1cc51cccbcc02d4a9d.png",
+    "ic": "https://archive.org/download/psvitaalive-gt-racing-motor-academy-hd-vita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gt-racing-motor-academy-hd-vita/9d85805048bfc6bbd20f881ff6d121cae940457b988f084ddc7a70b58f6b5e40.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gt-racing-motor-academy-hd-vita/0e0d9abaedefa7547a5d05e269bd96721dbf5f35ec40b61163b9c96cf490b73b.png"
+      "https://archive.org/download/psvitaalive-gt-racing-motor-academy-hd-vita/shot_01.png",
+      "https://archive.org/download/psvitaalive-gt-racing-motor-academy-hd-vita/shot_02.png"
     ],
     "sn": "Orbit",
     "si": "gh:1384534027",
@@ -11904,7 +11945,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/MetalSyntax/GT-Racing-Motor-Academy-HD-vita/releases/download/v1.1.0/gtracingmotoracademyhd.vpk",
+        "u": "https://archive.org/download/psvitaalive-gt-racing-motor-academy-hd-vita/gt-racing-motor-academy-hd-vita%20v1.1.0.vpk",
         "rec": true
       }
     ]

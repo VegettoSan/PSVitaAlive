@@ -1,0 +1,41 @@
+{
+  "id": "asphalt7-android-port-for-psvita",
+  "tid": "ASPH70001",
+  "n": "Asphalt 7",
+  "d": "A port for PSVita of the Android Version of the Asphalt7",
+  "ld": "A port of the Android version of **Asphalt 7: Heat** (Gameloft, v1.1.2h) to the PlayStation Vita.",
+  "aids": [
+    "giancaldo"
+  ],
+  "cid": "ports",
+  "sids": [
+    "racing"
+  ],
+  "req": "- ⚠️ This repository contains no game files. You need your own legal copy\n- On the Vita (HENkaku / Ensō, with VitaShell):\n- kubridge (https://github.com/bythos14/kubridge/releases): kubridge.skprx,\n- added to the KERNEL section of ur0:tai/config.txt\n- firmware, for example with ShaRKBR33D) in ur0:data/libshacccg.suprx\n- (or ur0:data/external/libshacccg.suprx)\n- Saves go to ux0:data/asphalt7/files/. Copy this folder to keep your\n- \"kubridge.skprx is not installed\": install kubridge and restart the Vita.",
+  "st": "Archive",
+  "v": "VPK",
+  "vd": "2026-11-29",
+  "sz": 2316335,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/asphalt7-android-port-for-psvita/47d60d6de6b846aea272171bbfd77bbca416d4fe4404e8c17387b0702c8ccbb5.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/asphalt7-android-port-for-psvita/b0ee305645fd7a36a2e10f94390223e375e1f5905485fd619b35c4ac472762b7.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/asphalt7-android-port-for-psvita/e879c1093353678fcf64fb571c5db3c3d4e885472698c4d1232587f688c6b452.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1477076119",
+  "su": "https://github.com/Giancaldo/Asphalt7---Android-Port-for-PSVita",
+  "rp": "https://github.com/Giancaldo/Asphalt7---Android-Port-for-PSVita/releases/tag/VPK",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/Giancaldo/Asphalt7---Android-Port-for-PSVita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/Giancaldo/Asphalt7---Android-Port-for-PSVita/releases/download/VPK/asphalt7-latest.vpk",
+      "rec": true
+    }
+  ]
+}
