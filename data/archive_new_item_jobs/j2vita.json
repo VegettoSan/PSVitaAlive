@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/j2vita/e0c3761172dd58534a002a0fcbf49f06cef038c0e7b17f4e42ddc202ed20ff55.png": "shot_01.png"
   },
   "attempted": [
-    "j2vita v0.9.2.vpk"
+    "j2vita v0.9.2.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-11-29T19:36:14+00:00",
