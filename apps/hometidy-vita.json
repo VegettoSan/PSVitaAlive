@@ -1,0 +1,40 @@
+{
+  "id": "hometidy-vita",
+  "tid": "VTDY00001",
+  "n": "HomeTidy",
+  "d": "PS Vita homebrew: reorder the LiveArea and the Adrenaline list, and mark finished games with a green check.",
+  "ld": "A PS Vita homebrew app that does two chores on the console itself, with no FTP and no computer:",
+  "aids": [
+    "orenatobr"
+  ],
+  "cid": "system",
+  "sids": [
+    "firmware"
+  ],
+  "req": "- You need a Vita with custom firmware that allows unsafe homebrew.\n- The release ships the author's lists as defaults (data/order.txt, data/psp-order.txt). To use your own, copy them to ux0:data/HomeTidy/ and edit:\n- To undo a reorder: copy backup/app.db.orig (or .last) over ur0:shell/db/app.db with VitaShell, then restart.\n- Renamed from VitaTidy in 1.0.4. The title id is unchanged, so installing the new VPK updates the old app in place. On first launch the app moves ux0:data/VitaTidy to ux0:data/HomeTidy, keeping your backups and original icons.",
+  "st": "Archive",
+  "v": "1.0.4",
+  "vd": "2026-11-20",
+  "sz": 634306,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/hometidy-vita/e4e4d5e5604f9e6b0f6f25a0dbf2ad9189a62826b993171246807e9408d9a75f.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/hometidy-vita/7cb282da7ddf22c666df73a6077f1dbf108426dde25f36f8a142376d1b09de6c.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1454288161",
+  "su": "https://github.com/orenatobr/hometidy-vita",
+  "rp": "https://github.com/orenatobr/hometidy-vita/releases/tag/v1.0.4",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/orenatobr/hometidy-vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/orenatobr/hometidy-vita/releases/download/v1.0.4/HomeTidy.vpk",
+      "rec": true
+    }
+  ]
+}

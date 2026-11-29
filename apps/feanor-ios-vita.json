@@ -1,0 +1,41 @@
+{
+  "id": "feanor-ios-vita",
+  "tid": "PSVFEANOR",
+  "n": "Inotia Legend of Feanor",
+  "d": "iOS to PSVita port of The Chronicles of Inotia: Legend of Feanor",
+  "ld": "The Chronicles of Inotia: Legend of Feanor · PS Vita Port",
+  "aids": [
+    "metalsyntax"
+  ],
+  "cid": "ports",
+  "sids": [
+    "rpg"
+  ],
+  "req": "- Install feanor.vpk with VitaShell (requires kubridge).\n- Copy your own legally obtained game data (the .app from the 1.0.4 IPA) to ux0:data/feanor/game_app/ and run tools/stage_feanor.sh to prepare it. This also converts the intro video to ux0:data/feanor/Feanor2i.mp4.\n- libshacccg.suprx in ur0:data/ (extract it with ShaRKBR33D).\n- Copy to the Vita (ux0:data/feanor/):\n- Game files are never distributed. You always need your own legally obtained copy of the game.",
+  "st": "Archive",
+  "v": "0.1.0",
+  "vd": "2026-11-11",
+  "sz": 3851393,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/feanor-ios-vita/772219e0441137632ef0bf75f2ade0bf86d06248ac3d842ab84baadb0b85aa9d.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/feanor-ios-vita/8f9431b8cfb8a0285a457af67d94ab6fade2fba1f39744f445969c08d74ca2ea.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/feanor-ios-vita/8993851f9cc2ce79d4a7062bd62c22b6d9e55b7823f4def34970efc866da3bd4.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1453487380",
+  "su": "https://github.com/MetalSyntax/Feanor-iOS-vita",
+  "rp": "https://github.com/MetalSyntax/Feanor-iOS-vita/releases/tag/v0.1.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/MetalSyntax/Feanor-iOS-vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/MetalSyntax/Feanor-iOS-vita/releases/download/v0.1.0/feanor.vpk",
+      "rec": true
+    }
+  ]
+}

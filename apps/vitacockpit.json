@@ -1,0 +1,40 @@
+{
+  "id": "vitacockpit",
+  "tid": "COCKPIT01",
+  "n": "COCKPIT",
+  "d": "A live system dashboard and taiHEN config.txt manager for the PS Vita — every number is real.",
+  "ld": "numbers that are real.** COCKPIT opens on the ledger: it lists every plugin in the active config, shows what is running now and what will run after the next boot, and stages enables and disables as one reviewed batch.",
+  "aids": [
+    "ghostmeson"
+  ],
+  "cid": "system",
+  "sids": [
+    "system-manager"
+  ],
+  "req": "- Enable Unsafe Homebrew in HENkaku Settings. The default eboot needs it\n- Copy cockpit-v01.04-b172.vpk to ux0:data.\n- Requires a PS Vita on 3.65 with permanent Enso. PSTV is not supported.\n- Copy it to ux0:data.",
+  "st": "Archive",
+  "v": "1.04",
+  "vd": "2026-11-10",
+  "sz": 146932,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitacockpit/1ff7c6c00a71682f495e57bf0dd4945c9625fea93db6e88c84c24bd2e1aa1dca.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitacockpit/0305edd12d2408c4e508fa57690f52dadf218e09c5a932c7f7c81aabef272d01.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1451040662",
+  "su": "https://github.com/ghostmeson/vitacockpit",
+  "rp": "https://github.com/ghostmeson/vitacockpit/releases/tag/v1.04",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/ghostmeson/vitacockpit"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/ghostmeson/vitacockpit/releases/download/v1.04/cockpit-v01.04-b172.vpk",
+      "rec": true
+    }
+  ]
+}

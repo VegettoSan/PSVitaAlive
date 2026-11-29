@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "app_id": "vitacell",
+  "candidate_key": "gh:1466426935",
+  "repo": "shadowmedicis/VitaCell",
+  "tag": "v0.3.0",
+  "sha256": "56ca74a24fc747c2d32a47f5d34a230b95d530e08863f96a17aa9e24c21dfdd0"
+}

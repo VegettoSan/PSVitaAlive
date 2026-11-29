@@ -1,0 +1,41 @@
+{
+  "id": "real-racing-hd-vita",
+  "tid": "PSVRRHD01",
+  "n": "Real Racing HD",
+  "d": "iOS to PS Vita port of Real Racing HD",
+  "ld": "An unofficial, native **iOS-to-PS Vita wrapper port** of *Real Racing HD* (originally developed by **Firemint**, iPad, 2010).",
+  "aids": [
+    "metalsyntax"
+  ],
+  "cid": "ports",
+  "sids": [
+    "racing"
+  ],
+  "req": "- Copy its contents to ux0:data/realracinghd/game_app/.\n- libshacccg.suprx in ur0:data/ (extract it with ShaRKBR33D (https://github.com/Rinnegatamante/ShaRKBR33D/releases/latest)).\n- Game files: a decrypted Real Racing HD 1.04 iOS .ipa (FairPlay cryptid 0, fmBuildNumber 06241337). Open it as a ZIP and extract Payload/RealRacingHD.app/. No other version works.\n- Copy the contents of Payload/RealRacingHD.app/ from your IPA to ux0:data/realracinghd/game_app/, untouched.\n- This software does NOT contain original game code, binaries, copyrighted graphics, or game assets. The authors do not promote or condone piracy in any way. To play, you must provide your own legally obtained, decrypted copy of the iOS .ipa.\n- Game files are never distributed. You always need your own legally obtained copy of the game.",
+  "st": "Archive",
+  "v": "1.0.0",
+  "vd": "2026-11-10",
+  "sz": 2354768,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/real-racing-hd-vita/6fe4d125a43ac618773c86c77200cc841e4166c98ac71f5bcf3379b94f057a2a.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/real-racing-hd-vita/21c26ba0f934b110cfeaea824b48959ff01340308016efe9383a46005cf872cd.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/real-racing-hd-vita/c95065f54a788672d5abbede69a79dc498f3f1a85b5f11f022e99abad21faaf5.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1452879487",
+  "su": "https://github.com/MetalSyntax/Real-Racing-HD-vita",
+  "rp": "https://github.com/MetalSyntax/Real-Racing-HD-vita/releases/tag/v1.0.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/MetalSyntax/Real-Racing-HD-vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/MetalSyntax/Real-Racing-HD-vita/releases/download/v1.0.0/realracinghd.vpk",
+      "rec": true
+    }
+  ]
+}

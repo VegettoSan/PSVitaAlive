@@ -3888,6 +3888,21 @@
     "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
   },
   {
+    "id": "ghostmeson",
+    "n": "ghostmeson",
+    "b": "Developer",
+    "av": "https://avatars.githubusercontent.com/u/345319374?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/ghostmeson",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "giancaldo",
     "n": "Giancaldo",
     "b": "Developer",
@@ -4406,6 +4421,21 @@
       }
     ],
     "ic": "https://avatars.githubusercontent.com/u/80368920?v=4"
+  },
+  {
+    "id": "hide1983",
+    "n": "hide1983",
+    "b": "Developer",
+    "av": "https://avatars.githubusercontent.com/u/1576070?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/hide1983",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
   },
   {
     "id": "hisarmman",
@@ -8766,6 +8796,21 @@
     "ic": "https://github.com/regularcharacter07.png"
   },
   {
+    "id": "orenatobr",
+    "n": "Renato F Pereira",
+    "b": "Data Scientist & MLOps Engineer | Scalable AI Solutions | AWS, Azure, Kubernetes, CI/CD for ML",
+    "av": "https://avatars.githubusercontent.com/u/35334500?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/orenatobr",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "reprep",
     "n": "Reprep",
     "av": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png",
@@ -9425,6 +9470,21 @@
         "t": "Other",
         "n": "Buscar autor",
         "u": "https://github.com/search?q=SG57&type=users",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
+    "id": "shadowmedicis",
+    "n": "shadowmedicis",
+    "b": "Developer",
+    "av": "https://avatars.githubusercontent.com/u/80291786?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/shadowmedicis",
         "rec": true
       }
     ],

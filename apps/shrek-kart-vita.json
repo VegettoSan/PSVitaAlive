@@ -1,0 +1,41 @@
+{
+  "id": "shrek-kart-vita",
+  "tid": "PSVSK0001",
+  "n": "Shrek Kart",
+  "d": "iOS to PS Vita port of Shrek Kart",
+  "ld": "An unofficial, native **iOS-to-PS Vita wrapper port** of *Shrek Kart* (originally developed by **Gameloft**, iPhone).",
+  "aids": [
+    "metalsyntax"
+  ],
+  "cid": "ports",
+  "sids": [
+    "racing"
+  ],
+  "req": "- Copy its contents to ux0:data/shrekkart/game_app/, and the three release files next to it.\n- Game Files: a decrypted Shrek Kart 1.1.0 iOS .ipa (FairPlay cryptid 0). Open it as a ZIP and extract Payload/ShrekKarting.app/. Other versions do not match rebase.bin / binds.bin.\n- Copy the game files to ux0:data/shrekkart/:\n- This software does NOT contain original game code, binaries, copyrighted graphics, or game assets. The authors do not promote or condone piracy in any way. To play, you must provide your own legally obtained, decrypted copy of the iOS .ipa.\n- Game files are never distributed. You always need your own legally obtained copy of the game.",
+  "st": "Archive",
+  "v": "1.0",
+  "vd": "2026-11-10",
+  "sz": 2041622,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/shrek-kart-vita/59165dc9d05dddcd877b7cd812d31b2a49d731c40e84f3d32e8db76fbc4159fd.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/shrek-kart-vita/d14cc0274a1ed1b026cb2b88e84d64cff184b784dc8b0949c6fabef6098d64ae.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/shrek-kart-vita/b46dad688297940a0f9a237a6950afc7b308093d0a537542743583221870df18.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1451966777",
+  "su": "https://github.com/MetalSyntax/Shrek-Kart-vita",
+  "rp": "https://github.com/MetalSyntax/Shrek-Kart-vita/releases/tag/v1.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/MetalSyntax/Shrek-Kart-vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/MetalSyntax/Shrek-Kart-vita/releases/download/v1.0/shrekkart.vpk",
+      "rec": true
+    }
+  ]
+}

@@ -60,6 +60,47 @@
     "ua": "2026-08-13T15:34:48.346042+00:00"
   },
   {
+    "id": "air-vita",
+    "tid": "AIRV00001",
+    "n": "AirVita",
+    "d": "Homebrew to connect PS vita to a mac using air play",
+    "ld": "PS Vita homebrew that turns the console into an **AirPlay display for the Mac** (screen mirroring with sound) and a **controller** for the Mac's games.",
+    "aids": [
+      "hide1983"
+    ],
+    "cid": "plugins",
+    "sids": [
+      "input",
+      "display"
+    ],
+    "req": "- By hand: install AirVita.vpk with VitaShell, and replace ur0:tai/vita_ns_controller.skprx. Then restart the Vita.",
+    "st": "Archive",
+    "v": "1.01",
+    "vd": "2026-11-29",
+    "sz": 3550836,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/air-vita/194799192bbad9a319a05acf90536fd31a582e9fdce745a2389cbf06fa29d5a6.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/air-vita/1c7cde0895e732858bef8af8aa31fb6e107abb791791306664a1467875f28580.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1475495384",
+    "su": "https://github.com/hide1983/air-vita",
+    "rp": "https://github.com/hide1983/air-vita/releases/tag/v1.01",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/hide1983/air-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/hide1983/air-vita/releases/download/v1.01/AirVita.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "dqiv-vita",
     "tid": "DQIVN0001",
     "n": "Dragon Quest IV",
@@ -2972,6 +3013,46 @@
     ]
   },
   {
+    "id": "vitacell",
+    "tid": "VCEL00001",
+    "n": "VitaCell",
+    "d": "Battery health homebrew for the PS Vita: real readings from the battery controller, history, runtime test, 20 languages.",
+    "ld": "Homebrew for HENkaku / Enso · 20 languages · read-only · no plugin",
+    "aids": [
+      "shadowmedicis"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "battery"
+    ],
+    "req": "- Install: copy VitaCell-v0.3.0.vpk to ux0: and open it in VitaShell. Your data in ux0:data/vitacell/ is kept when updating.\n- Copy it to ux0: (VitaShell › SELECT for FTP, or USB), open it in VitaShell, confirm.",
+    "st": "Archive",
+    "v": "0.3.0",
+    "vd": "2026-11-21",
+    "sz": 980864,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitacell/38c80e6fd99cefe395b9cc3ce46d24d694b46cc380d5075d3c89974dac3d31d2.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitacell/c428f0696725bdeb61266adddd0e5687ee62b539bb82a51137e4ed4effeb4d86.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1466426935",
+    "su": "https://github.com/shadowmedicis/VitaCell",
+    "rp": "https://github.com/shadowmedicis/VitaCell/releases/tag/v0.3.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/shadowmedicis/VitaCell"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/shadowmedicis/VitaCell/releases/download/v0.3.0/VitaCell-v0.3.0.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "vitamail",
     "tid": "VTML00001",
     "n": "VitaMail",
@@ -3143,6 +3224,46 @@
       "https://archive.org/download/dragon-ball-z-budokai-tenkaichi-3-ps-vita/shot1.png",
       "https://archive.org/download/dragon-ball-z-budokai-tenkaichi-3-ps-vita/shot2.png",
       "https://archive.org/download/dragon-ball-z-budokai-tenkaichi-3-ps-vita/shot3.png"
+    ]
+  },
+  {
+    "id": "hometidy-vita",
+    "tid": "VTDY00001",
+    "n": "HomeTidy",
+    "d": "PS Vita homebrew: reorder the LiveArea and the Adrenaline list, and mark finished games with a green check.",
+    "ld": "A PS Vita homebrew app that does two chores on the console itself, with no FTP and no computer:",
+    "aids": [
+      "orenatobr"
+    ],
+    "cid": "system",
+    "sids": [
+      "firmware"
+    ],
+    "req": "- You need a Vita with custom firmware that allows unsafe homebrew.\n- The release ships the author's lists as defaults (data/order.txt, data/psp-order.txt). To use your own, copy them to ux0:data/HomeTidy/ and edit:\n- To undo a reorder: copy backup/app.db.orig (or .last) over ur0:shell/db/app.db with VitaShell, then restart.\n- Renamed from VitaTidy in 1.0.4. The title id is unchanged, so installing the new VPK updates the old app in place. On first launch the app moves ux0:data/VitaTidy to ux0:data/HomeTidy, keeping your backups and original icons.",
+    "st": "Archive",
+    "v": "1.0.4",
+    "vd": "2026-11-20",
+    "sz": 634306,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/hometidy-vita/e4e4d5e5604f9e6b0f6f25a0dbf2ad9189a62826b993171246807e9408d9a75f.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/hometidy-vita/7cb282da7ddf22c666df73a6077f1dbf108426dde25f36f8a142376d1b09de6c.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1454288161",
+    "su": "https://github.com/orenatobr/hometidy-vita",
+    "rp": "https://github.com/orenatobr/hometidy-vita/releases/tag/v1.0.4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/orenatobr/hometidy-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/orenatobr/hometidy-vita/releases/download/v1.0.4/HomeTidy.vpk",
+        "rec": true
+      }
     ]
   },
   {
@@ -6432,6 +6553,47 @@
     ]
   },
   {
+    "id": "feanor-ios-vita",
+    "tid": "PSVFEANOR",
+    "n": "Inotia Legend of Feanor",
+    "d": "iOS to PSVita port of The Chronicles of Inotia: Legend of Feanor",
+    "ld": "The Chronicles of Inotia: Legend of Feanor · PS Vita Port",
+    "aids": [
+      "metalsyntax"
+    ],
+    "cid": "ports",
+    "sids": [
+      "rpg"
+    ],
+    "req": "- Install feanor.vpk with VitaShell (requires kubridge).\n- Copy your own legally obtained game data (the .app from the 1.0.4 IPA) to ux0:data/feanor/game_app/ and run tools/stage_feanor.sh to prepare it. This also converts the intro video to ux0:data/feanor/Feanor2i.mp4.\n- libshacccg.suprx in ur0:data/ (extract it with ShaRKBR33D).\n- Copy to the Vita (ux0:data/feanor/):\n- Game files are never distributed. You always need your own legally obtained copy of the game.",
+    "st": "Archive",
+    "v": "0.1.0",
+    "vd": "2026-11-11",
+    "sz": 3851393,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/feanor-ios-vita/772219e0441137632ef0bf75f2ade0bf86d06248ac3d842ab84baadb0b85aa9d.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/feanor-ios-vita/8f9431b8cfb8a0285a457af67d94ab6fade2fba1f39744f445969c08d74ca2ea.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/feanor-ios-vita/8993851f9cc2ce79d4a7062bd62c22b6d9e55b7823f4def34970efc866da3bd4.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1453487380",
+    "su": "https://github.com/MetalSyntax/Feanor-iOS-vita",
+    "rp": "https://github.com/MetalSyntax/Feanor-iOS-vita/releases/tag/v0.1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/MetalSyntax/Feanor-iOS-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/MetalSyntax/Feanor-iOS-vita/releases/download/v0.1.0/feanor.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "he-man",
     "tid": "HEMAN0001",
     "n": "He-Man",
@@ -6806,6 +6968,88 @@
     ]
   },
   {
+    "id": "hawx-vita",
+    "tid": "PSVHAWX01",
+    "n": "Tom Clancy's H.A.W.X",
+    "d": "iOS to PS Vita port of H.A.W.X",
+    "ld": "Tom Clancy's H.A.W.X · PS Vita Port",
+    "aids": [
+      "metalsyntax"
+    ],
+    "cid": "ports",
+    "sids": [
+      "simulation"
+    ],
+    "req": "- Copy its contents to ux0:data/hawx/game_app/.\n- Copy rebase.bin, binds.bin and nib.txt from this release to ux0:data/hawx/.\n- Game Files: a decrypted Tom Clancy's H.A.W.X 1.1.3 iOS .ipa (FairPlay cryptid 0, CFBundleVersion 1.1.3). Open it as a ZIP and extract Payload/Hawx.app/. No other version works with the provided rebase.bin / binds.bin.\n- Copy to the Vita (ux0:data/hawx/):\n- This software does NOT contain original game code, binaries, copyrighted graphics, or game assets. The authors do not promote or condone piracy in any way. To play, you must provide your own legally obtained, decrypted copy of the iOS .ipa.\n- Game files are never distributed. You always need your own legally obtained copy of the game.",
+    "st": "Archive",
+    "v": "1.0.0",
+    "vd": "2026-11-10",
+    "sz": 2074583,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/hawx-vita/cb13454cd59f84d3902ad0f20bd07893a9e49c268e0154edc6e04828b4803c7e.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/hawx-vita/228d56637186e144120a1b75c1d4f24733ef289641630ecd765c8a9f623edb89.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/hawx-vita/1697bef2f6c40c202fc7824d5dff712b457ce7f15b40b4abfac71deacfbabc05.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1452884264",
+    "su": "https://github.com/MetalSyntax/HAWX-vita",
+    "rp": "https://github.com/MetalSyntax/HAWX-vita/releases/tag/v1.0.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/MetalSyntax/HAWX-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/MetalSyntax/HAWX-vita/releases/download/v1.0.0/hawx.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "real-racing-hd-vita",
+    "tid": "PSVRRHD01",
+    "n": "Real Racing HD",
+    "d": "iOS to PS Vita port of Real Racing HD",
+    "ld": "An unofficial, native **iOS-to-PS Vita wrapper port** of *Real Racing HD* (originally developed by **Firemint**, iPad, 2010).",
+    "aids": [
+      "metalsyntax"
+    ],
+    "cid": "ports",
+    "sids": [
+      "racing"
+    ],
+    "req": "- Copy its contents to ux0:data/realracinghd/game_app/.\n- libshacccg.suprx in ur0:data/ (extract it with ShaRKBR33D (https://github.com/Rinnegatamante/ShaRKBR33D/releases/latest)).\n- Game files: a decrypted Real Racing HD 1.04 iOS .ipa (FairPlay cryptid 0, fmBuildNumber 06241337). Open it as a ZIP and extract Payload/RealRacingHD.app/. No other version works.\n- Copy the contents of Payload/RealRacingHD.app/ from your IPA to ux0:data/realracinghd/game_app/, untouched.\n- This software does NOT contain original game code, binaries, copyrighted graphics, or game assets. The authors do not promote or condone piracy in any way. To play, you must provide your own legally obtained, decrypted copy of the iOS .ipa.\n- Game files are never distributed. You always need your own legally obtained copy of the game.",
+    "st": "Archive",
+    "v": "1.0.0",
+    "vd": "2026-11-10",
+    "sz": 2354768,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/real-racing-hd-vita/6fe4d125a43ac618773c86c77200cc841e4166c98ac71f5bcf3379b94f057a2a.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/real-racing-hd-vita/21c26ba0f934b110cfeaea824b48959ff01340308016efe9383a46005cf872cd.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/real-racing-hd-vita/c95065f54a788672d5abbede69a79dc498f3f1a85b5f11f022e99abad21faaf5.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1452879487",
+    "su": "https://github.com/MetalSyntax/Real-Racing-HD-vita",
+    "rp": "https://github.com/MetalSyntax/Real-Racing-HD-vita/releases/tag/v1.0.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/MetalSyntax/Real-Racing-HD-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/MetalSyntax/Real-Racing-HD-vita/releases/download/v1.0.0/realracinghd.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "real-soccer-2009-vita",
     "tid": "PSVRS0009",
     "n": "Real Soccer 2009",
@@ -6888,6 +7132,47 @@
     ]
   },
   {
+    "id": "shrek-kart-vita",
+    "tid": "PSVSK0001",
+    "n": "Shrek Kart",
+    "d": "iOS to PS Vita port of Shrek Kart",
+    "ld": "An unofficial, native **iOS-to-PS Vita wrapper port** of *Shrek Kart* (originally developed by **Gameloft**, iPhone).",
+    "aids": [
+      "metalsyntax"
+    ],
+    "cid": "ports",
+    "sids": [
+      "racing"
+    ],
+    "req": "- Copy its contents to ux0:data/shrekkart/game_app/, and the three release files next to it.\n- Game Files: a decrypted Shrek Kart 1.1.0 iOS .ipa (FairPlay cryptid 0). Open it as a ZIP and extract Payload/ShrekKarting.app/. Other versions do not match rebase.bin / binds.bin.\n- Copy the game files to ux0:data/shrekkart/:\n- This software does NOT contain original game code, binaries, copyrighted graphics, or game assets. The authors do not promote or condone piracy in any way. To play, you must provide your own legally obtained, decrypted copy of the iOS .ipa.\n- Game files are never distributed. You always need your own legally obtained copy of the game.",
+    "st": "Archive",
+    "v": "1.0",
+    "vd": "2026-11-10",
+    "sz": 2041622,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/shrek-kart-vita/59165dc9d05dddcd877b7cd812d31b2a49d731c40e84f3d32e8db76fbc4159fd.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/shrek-kart-vita/d14cc0274a1ed1b026cb2b88e84d64cff184b784dc8b0949c6fabef6098d64ae.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/shrek-kart-vita/b46dad688297940a0f9a237a6950afc7b308093d0a537542743583221870df18.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1451966777",
+    "su": "https://github.com/MetalSyntax/Shrek-Kart-vita",
+    "rp": "https://github.com/MetalSyntax/Shrek-Kart-vita/releases/tag/v1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/MetalSyntax/Shrek-Kart-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/MetalSyntax/Shrek-Kart-vita/releases/download/v1.0/shrekkart.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "skate-3-vita",
     "tid": "SKTV00001",
     "n": "Skate 3 Vita",
@@ -6935,6 +7220,46 @@
     "ss": [
       "https://archive.org/download/skate-3-ps-vita-ports/shot0.png",
       "https://archive.org/download/skate-3-ps-vita-ports/shot1.png"
+    ]
+  },
+  {
+    "id": "vitacockpit",
+    "tid": "COCKPIT01",
+    "n": "COCKPIT",
+    "d": "A live system dashboard and taiHEN config.txt manager for the PS Vita — every number is real.",
+    "ld": "numbers that are real.** COCKPIT opens on the ledger: it lists every plugin in the active config, shows what is running now and what will run after the next boot, and stages enables and disables as one reviewed batch.",
+    "aids": [
+      "ghostmeson"
+    ],
+    "cid": "system",
+    "sids": [
+      "system-manager"
+    ],
+    "req": "- Enable Unsafe Homebrew in HENkaku Settings. The default eboot needs it\n- Copy cockpit-v01.04-b172.vpk to ux0:data.\n- Requires a PS Vita on 3.65 with permanent Enso. PSTV is not supported.\n- Copy it to ux0:data.",
+    "st": "Archive",
+    "v": "1.04",
+    "vd": "2026-11-10",
+    "sz": 146932,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitacockpit/1ff7c6c00a71682f495e57bf0dd4945c9625fea93db6e88c84c24bd2e1aa1dca.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitacockpit/0305edd12d2408c4e508fa57690f52dadf218e09c5a932c7f7c81aabef272d01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1451040662",
+    "su": "https://github.com/ghostmeson/vitacockpit",
+    "rp": "https://github.com/ghostmeson/vitacockpit/releases/tag/v1.04",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/ghostmeson/vitacockpit"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/ghostmeson/vitacockpit/releases/download/v1.04/cockpit-v01.04-b172.vpk",
+        "rec": true
+      }
     ]
   },
   {
