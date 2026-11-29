@@ -1,0 +1,56 @@
+{
+  "app_id": "inotia4-ios-vita",
+  "identifier": "psvitaalive-inotia4-ios-vita",
+  "source_url": "https://github.com/MetalSyntax/Inotia4-iOS-vita/releases/download/v0.2/inotia4ios.vpk",
+  "files": {
+    "inotia4-ios-vita v0.2.vpk": {
+      "size": 2834881,
+      "md5": "fb26e7bebdaf7806320e0d0ed03e3a20",
+      "sha256": "a2419e6c0796aa5db94611a68b2792ebf3306566d6c19a1194bcda56e24a4dba"
+    },
+    "icon0.png": {
+      "size": 15849,
+      "md5": "5d0300b1e0412308f637ff498fdc0eaf",
+      "sha256": "83148bb30905f8b299dba14557238ab56d247dc9d6c1f5c05c334fbb171b0980"
+    },
+    "shot_01.png": {
+      "size": 171612,
+      "md5": "4d01b2529f66562263c8fc3c47e98446",
+      "sha256": "6c2779d80ca2088bb152e1738b61e69b8b15a250d776eadcba717b4bdd2ae8cd"
+    },
+    "shot_02.png": {
+      "size": 119844,
+      "md5": "c5b8cabb00e7eb8789ca2c30ea57b64b",
+      "sha256": "e160c86ac13c4d141a5b74580981c53d87a7758dc39f440b5fcb142e6b770577"
+    },
+    "SOURCES.txt": {
+      "size": 844,
+      "md5": "4970ed69308e39c71c9e99672eadf693",
+      "sha256": "009fccced422bcb4273efd1df731eb865c36aa680d719fae32635fd03509603b"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/inotia4-ios-vita/83148bb30905f8b299dba14557238ab56d247dc9d6c1f5c05c334fbb171b0980.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/inotia4-ios-vita/6c2779d80ca2088bb152e1738b61e69b8b15a250d776eadcba717b4bdd2ae8cd.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/inotia4-ios-vita/e160c86ac13c4d141a5b74580981c53d87a7758dc39f440b5fcb142e6b770577.png": "shot_02.png"
+  },
+  "attempted": [
+    "inotia4-ios-vita v0.2.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-11-29T21:48:09+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "PSVI4I001",
+    "name": "Inotia 4",
+    "search_title": "Inotia 4",
+    "version": "0.2",
+    "repo": "MetalSyntax/Inotia4-iOS-vita",
+    "tag": "v0.2",
+    "asset": "inotia4ios.vpk",
+    "url": "https://github.com/MetalSyntax/Inotia4-iOS-vita/releases/download/v0.2/inotia4ios.vpk",
+    "size": 2834881,
+    "sha256": "a2419e6c0796aa5db94611a68b2792ebf3306566d6c19a1194bcda56e24a4dba",
+    "creator": "MetalSyntax"
+  }
+}
