@@ -35,7 +35,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/reckless-racing-3-android-port-for-psvita/fe854ca6fb5a899645bd2e19caf54f1f61db9fa276291f3a15284f9d9e0d1f75.png": "shot_02.png"
   },
   "attempted": [
-    "reckless-racing-3-android-port-for-psvita VPK--4f23b8dafecf9a8191049c12.vpk"
+    "reckless-racing-3-android-port-for-psvita VPK--4f23b8dafecf9a8191049c12.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-11-29T23:20:06+00:00",
