@@ -16,9 +16,9 @@
   "v": "1.0.0",
   "vd": "2026-11-09",
   "sz": 1500630,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/hermes-vita/d7e109f41658231d04ca827d71e7ec1ab12d89a0332c365ff7c8afec10fac0ca.png",
+  "ic": "https://archive.org/download/psvitaalive-hermes-vita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/hermes-vita/d7e109f41658231d04ca827d71e7ec1ab12d89a0332c365ff7c8afec10fac0ca.png"
+    "https://archive.org/download/psvitaalive-hermes-vita/icon0.png"
   ],
   "sn": "Orbit",
   "si": "gh:1451372316",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/forgoneops/hermes-vita/releases/download/v1.0.0/HermesVita.vpk",
+      "u": "https://archive.org/download/psvitaalive-hermes-vita/hermes-vita%20v1.0.0.vpk",
       "rec": true
     }
   ]
