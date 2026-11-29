@@ -1,0 +1,56 @@
+{
+  "app_id": "hawx-vita",
+  "identifier": "psvitaalive-hawx-vita",
+  "source_url": "https://github.com/MetalSyntax/HAWX-vita/releases/download/v1.0.0/hawx.vpk",
+  "files": {
+    "hawx-vita v1.0.0.vpk": {
+      "size": 2074583,
+      "md5": "d0e2c1479eacf42a61ca0fd74ddc207d",
+      "sha256": "1e09722422ae6ca921924436a6b13f57fd3bf3c77f3ed7ff5bc8e54b8c9825ce"
+    },
+    "icon0.png": {
+      "size": 13422,
+      "md5": "8d3838451d3b68cce693159bde5b622b",
+      "sha256": "cb13454cd59f84d3902ad0f20bd07893a9e49c268e0154edc6e04828b4803c7e"
+    },
+    "shot_01.png": {
+      "size": 270307,
+      "md5": "d1d55a108883d472a15636519a15d765",
+      "sha256": "228d56637186e144120a1b75c1d4f24733ef289641630ecd765c8a9f623edb89"
+    },
+    "shot_02.png": {
+      "size": 121645,
+      "md5": "c2eb25b535164f5e7f2a4903f833489a",
+      "sha256": "1697bef2f6c40c202fc7824d5dff712b457ce7f15b40b4abfac71deacfbabc05"
+    },
+    "SOURCES.txt": {
+      "size": 814,
+      "md5": "0fdad17a5f068da48c8b31a23bd75aa0",
+      "sha256": "3ef0127ca46d966f2ea41138cfdc6b4736ab4c72e08d61969c82f49cbc01d896"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/hawx-vita/cb13454cd59f84d3902ad0f20bd07893a9e49c268e0154edc6e04828b4803c7e.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/hawx-vita/228d56637186e144120a1b75c1d4f24733ef289641630ecd765c8a9f623edb89.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/hawx-vita/1697bef2f6c40c202fc7824d5dff712b457ce7f15b40b4abfac71deacfbabc05.png": "shot_02.png"
+  },
+  "attempted": [
+    "hawx-vita v1.0.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-11-29T22:48:13+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "PSVHAWX01",
+    "name": "Tom Clancy's H.A.W.X",
+    "search_title": "Tom Clancy s H.A.W.X",
+    "version": "1.0.0",
+    "repo": "MetalSyntax/HAWX-vita",
+    "tag": "v1.0.0",
+    "asset": "hawx.vpk",
+    "url": "https://github.com/MetalSyntax/HAWX-vita/releases/download/v1.0.0/hawx.vpk",
+    "size": 2074583,
+    "sha256": "1e09722422ae6ca921924436a6b13f57fd3bf3c77f3ed7ff5bc8e54b8c9825ce",
+    "creator": "MetalSyntax"
+  }
+}
