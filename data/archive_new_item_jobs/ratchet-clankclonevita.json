@@ -34,7 +34,7 @@
     "shot_01.png",
     "SOURCES.txt"
   ],
-  "status": "CREATING",
+  "status": "PUBLISHED_VERIFIED",
   "created_at": "2026-11-29T03:59:14+00:00",
   "source_spec": {
     "automatic": true,
@@ -49,5 +49,6 @@
     "size": 2686211,
     "sha256": "2d43ffe73565326ca64860f35d65f9f7f198c96d833bb9ebe95af6548222bf26",
     "creator": "Dmitriy Sikan"
-  }
+  },
+  "completed_at": "2026-11-29T05:08:18+00:00"
 }
