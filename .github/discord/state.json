@@ -69,6 +69,9 @@
     "ABOD17375": {
       "version": "v.1.0"
     },
+    "ABSV00001": {
+      "version": "0.1.2"
+    },
     "ABUSEVITA": {
       "version": "v.0.8"
     },
@@ -2081,6 +2084,9 @@
     },
     "NFSR00001": {
       "version": "1.00"
+    },
+    "NFSSE0001": {
+      "version": "1.5.0"
     },
     "NFSU2VITA": {
       "version": "0.9.1"
