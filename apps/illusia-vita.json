@@ -16,10 +16,10 @@
   "v": "1.0.1",
   "vd": "2026-09-02",
   "sz": 1355547,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/illusia-vita/3d0f2200405e69a679c6104f4ad145d97801042ba3556734091da2f156e6c677.png",
+  "ic": "https://archive.org/download/psvitaalive-illusia-vita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/illusia-vita/dd83dba3e3707cae95f5e68adcf3ed4e37ec00ab47bf3d4e78d0e00dda4098e6.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/illusia-vita/8ae9b62f94d63a5782aa8a2fb3e75d8ee377ba11535f352ed3ea8a41989f8b3a.png"
+    "https://archive.org/download/psvitaalive-illusia-vita/shot_01.png",
+    "https://archive.org/download/psvitaalive-illusia-vita/shot_02.png"
   ],
   "sn": "Orbit",
   "si": "gh:1351944387",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/MetalSyntax/ILLUSIA-vita/releases/download/v1.0.1/illusia.vpk",
+      "u": "https://archive.org/download/psvitaalive-illusia-vita/illusia-vita%20v1.0.1.vpk",
       "rec": true
     }
   ]
