@@ -612,6 +612,9 @@
     "CFFVNPGAW": {
       "version": "v.1.0"
     },
+    "CFNE00001": {
+      "version": "1.0.1"
+    },
     "CFTK12345": {
       "version": "v.1.35"
     },
@@ -1229,6 +1232,9 @@
     },
     "FTPK07004": {
       "version": "v.0.9"
+    },
+    "FTPV00001": {
+      "version": "1.0.0"
     },
     "FUCK42069": {
       "version": "v.1"
@@ -2897,6 +2903,9 @@
     },
     "RRCK20001": {
       "version": "PK"
+    },
+    "RRCK30001": {
+      "version": "VPK"
     },
     "RRSS00001": {
       "version": "1.0"
