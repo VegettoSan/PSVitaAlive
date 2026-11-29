@@ -9422,6 +9422,47 @@
     ]
   },
   {
+    "id": "biohazard-vita",
+    "tid": "RESI00001",
+    "n": "Resident Evil",
+    "d": "A PS Vita port of Resident Evil 1 PC based on the Decompilation",
+    "ld": "A PS Vita port of the Resident Evil 1 PC decompilation. It's the 1997 PC game's own code, rebuilt from the decomp with a new platform layer for the Vita: vitaGL for the renderer, sceCtrl and the touch panel for input, SceAudio for sound, ffmpeg and SceAvPlayer for the movies.",
+    "aids": [
+      "kiddrwxssj"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- No game files are included here or in the release. You need your own copy of the PC\n- Then the game files. Copy the folder of your PC install that has Stage1, Movie, Sound and\n- A mod is a folder in ux0:data/RE1/mods/ holding a copy of the parts of the game tree it changes,",
+    "st": "Archive",
+    "v": "1.0",
+    "vd": "2026-10-19",
+    "sz": 5631889,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/biohazard-vita/e03739176d4328a1a1f849ad02e5acf9e54ca39c9eeeb2f1a30903ff916b03f9.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/biohazard-vita/319b02bff846bbfded1728e4aab3fed3551bdb501012899db26610a6f1056100.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/biohazard-vita/b5076179ab9d300a61b603d5d4202e705c643d52db963863df1301edfacd640f.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1424449020",
+    "su": "https://github.com/KiddRwxSsj/biohazard-vita",
+    "rp": "https://github.com/KiddRwxSsj/biohazard-vita/releases/tag/1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/KiddRwxSsj/biohazard-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/KiddRwxSsj/biohazard-vita/releases/download/1.0/biohazard-vita.1.0.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "real-racing-3",
     "tid": "RR3VITA01",
     "n": "Real Racing 3",
