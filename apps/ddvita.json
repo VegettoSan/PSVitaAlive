@@ -16,10 +16,10 @@
   "v": "1.0",
   "vd": "2026-11-11",
   "sz": 2828592,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ddvita/51e5e737823d8c991abe1d61e9ca0da77a9aa00859c203f964df17a0ed259d87.png",
+  "ic": "https://archive.org/download/psvitaalive-ddvita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ddvita/383995c82cc8b6451607082090263dbe9c859113e649e4bfc5b00a733e2ab372.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ddvita/1e158909f19aa24df4bc6340c9d375656ece59e7ae7c84208ff2798d8b241793.png"
+    "https://archive.org/download/psvitaalive-ddvita/shot_01.png",
+    "https://archive.org/download/psvitaalive-ddvita/shot_02.png"
   ],
   "sn": "Orbit",
   "si": "gh:1443626005",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/Botarguirix/DDVita/releases/download/v1.0/ddvita.vpk",
+      "u": "https://archive.org/download/psvitaalive-ddvita/ddvita%20v1.0.vpk",
       "rec": true
     }
   ]
