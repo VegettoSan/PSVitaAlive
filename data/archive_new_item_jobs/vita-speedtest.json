@@ -35,7 +35,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-speedtest/040c2cfc3db793c446cf45b4d8ce4736457039354a66fe486949f44eebcdbb84.png": "shot_02.png"
   },
   "attempted": [
-    "vita-speedtest v1.0.vpk"
+    "vita-speedtest v1.0.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-11-29T21:03:58+00:00",
