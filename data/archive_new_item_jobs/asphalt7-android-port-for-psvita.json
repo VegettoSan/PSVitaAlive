@@ -1,0 +1,56 @@
+{
+  "app_id": "asphalt7-android-port-for-psvita",
+  "identifier": "psvitaalive-asphalt7-android-port-for-psvita",
+  "source_url": "https://github.com/Giancaldo/Asphalt7---Android-Port-for-PSVita/releases/download/VPK/asphalt7-latest.vpk",
+  "files": {
+    "asphalt7-android-port-for-psvita VPK--4f23b8dafecf9a8191049c12.vpk": {
+      "size": 2316335,
+      "md5": "51ad5650364962383a3e0223b40df6a4",
+      "sha256": "787982c380f4fe8b3c0ae4e6e140557445513441dca6d78f58464d7696ef877a"
+    },
+    "icon0.png": {
+      "size": 18475,
+      "md5": "ad6c8f353295fb86fd4f870ec9da935e",
+      "sha256": "47d60d6de6b846aea272171bbfd77bbca416d4fe4404e8c17387b0702c8ccbb5"
+    },
+    "shot_01.png": {
+      "size": 240316,
+      "md5": "0e03222d6d54e57e7fa0ab42f1789362",
+      "sha256": "b0ee305645fd7a36a2e10f94390223e375e1f5905485fd619b35c4ac472762b7"
+    },
+    "shot_02.png": {
+      "size": 187423,
+      "md5": "9ee42dc8de8523aec63baae19fe0d42b",
+      "sha256": "e879c1093353678fcf64fb571c5db3c3d4e885472698c4d1232587f688c6b452"
+    },
+    "SOURCES.txt": {
+      "size": 941,
+      "md5": "3a68aa63a66b4bc273a06595d6af0e51",
+      "sha256": "c08ce546904d07f926717c32eaff59bf2380e58cab8d3a5b8b62df9328596595"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/asphalt7-android-port-for-psvita/47d60d6de6b846aea272171bbfd77bbca416d4fe4404e8c17387b0702c8ccbb5.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/asphalt7-android-port-for-psvita/b0ee305645fd7a36a2e10f94390223e375e1f5905485fd619b35c4ac472762b7.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/asphalt7-android-port-for-psvita/e879c1093353678fcf64fb571c5db3c3d4e885472698c4d1232587f688c6b452.png": "shot_02.png"
+  },
+  "attempted": [
+    "asphalt7-android-port-for-psvita VPK--4f23b8dafecf9a8191049c12.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-11-29T23:31:53+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "ASPH70001",
+    "name": "Asphalt 7",
+    "search_title": "Asphalt 7",
+    "version": "VPK",
+    "repo": "Giancaldo/Asphalt7---Android-Port-for-PSVita",
+    "tag": "VPK",
+    "asset": "asphalt7-latest.vpk",
+    "url": "https://github.com/Giancaldo/Asphalt7---Android-Port-for-PSVita/releases/download/VPK/asphalt7-latest.vpk",
+    "size": 2316335,
+    "sha256": "787982c380f4fe8b3c0ae4e6e140557445513441dca6d78f58464d7696ef877a",
+    "creator": "Giancaldo"
+  }
+}
