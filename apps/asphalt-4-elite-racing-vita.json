@@ -16,10 +16,10 @@
   "v": "1.0.0",
   "vd": "2026-11-06",
   "sz": 3153327,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/asphalt-4-elite-racing-vita/eb76d0518dc2baad86ebd87b73f6d213ae5862ae9ba0b6223f8baf4896096e17.png",
+  "ic": "https://archive.org/download/psvitaalive-asphalt-4-elite-racing-vita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/asphalt-4-elite-racing-vita/3f80a0cdaf9ee5ccf1caf07d12fbf59c9094696da5a8bdc40515d9c8a15cc6f7.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/asphalt-4-elite-racing-vita/08e41b15f3155a6ee04acea86c7d9dbe8de9e7e9f19e9bbfff7ecb91c81cebd5.png"
+    "https://archive.org/download/psvitaalive-asphalt-4-elite-racing-vita/shot_01.png",
+    "https://archive.org/download/psvitaalive-asphalt-4-elite-racing-vita/shot_02.png"
   ],
   "sn": "Orbit",
   "si": "gh:1448804034",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/MetalSyntax/Asphalt-4-Elite-Racing-vita/releases/download/v1.0.0/asphalt4eliteracing.vpk",
+      "u": "https://archive.org/download/psvitaalive-asphalt-4-elite-racing-vita/asphalt-4-elite-racing-vita%20v1.0.0.vpk",
       "rec": true
     }
   ]
