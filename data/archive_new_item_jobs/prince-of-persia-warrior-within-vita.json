@@ -35,7 +35,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/prince-of-persia-warrior-within-vita/ed3bc7fcf378ca04c58a590f5bd279b86718eaf5dc6d2e34f29d7d2c239f6f32.png": "shot_02.png"
   },
   "attempted": [
-    "prince-of-persia-warrior-within-vita v1.1.1.vpk"
+    "prince-of-persia-warrior-within-vita v1.1.1.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-11-29T21:57:55+00:00",
