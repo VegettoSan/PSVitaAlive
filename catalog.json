@@ -3640,6 +3640,47 @@
     ]
   },
   {
+    "id": "inotia4-ios-vita",
+    "tid": "PSVI4I001",
+    "n": "Inotia 4",
+    "d": "iOS to PS Vita port of Inoita 4",
+    "ld": "Inotia 4: Assassin of Berkel · PS Vita Port",
+    "aids": [
+      "metalsyntax"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- inotia4-translation-es-pt.zip — Spanish and Portuguese translation pack (only the translated texts plus their string indices; no original game text). It is turned into memorytext_es.dat / memorytext_pt.dat from your own copy of the game.\n- Enso 3.60/3.65, kubridge in ur0:tai/config.txt (KERNEL section), and libshacccg.suprx in ur0:data/.\n- Game files: a decrypted Inotia 4 1.0.3 IPA. With Python 3 (lzma, capstone), clone the repo, extract Payload/Inotia4_global.app/ and run:\n- Copy ux0_data/inotia4ios/ to ux0:data/inotia4ios/ on the Vita (app bundle, rebase.bin, binds.bin, controls.txt).\n- Game Files: a decrypted Inotia 4 1.0.3 IPA (Inotia4_global, cryptid 0). On a PC with Python 3 (with the lzma module, + capstone), clone this repo, extract Payload/Inotia4_global.app/ and run:\n- Copy to the Vita (ux0:data/inotia4ios/):\n- This software does NOT contain original game code, binaries, copyrighted graphics, or game assets. The authors do not promote or condone piracy in any way. To play, you must provide your own legally obtained, decrypted copy of the iOS .ipa.\n- Game files are never distributed. You always need your own legally obtained copy of the game.",
+    "st": "Archive",
+    "v": "0.2",
+    "vd": "2026-11-18",
+    "sz": 2834881,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/inotia4-ios-vita/83148bb30905f8b299dba14557238ab56d247dc9d6c1f5c05c334fbb171b0980.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/inotia4-ios-vita/6c2779d80ca2088bb152e1738b61e69b8b15a250d776eadcba717b4bdd2ae8cd.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/inotia4-ios-vita/e160c86ac13c4d141a5b74580981c53d87a7758dc39f440b5fcb142e6b770577.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1457325286",
+    "su": "https://github.com/MetalSyntax/Inotia4-iOS-vita",
+    "rp": "https://github.com/MetalSyntax/Inotia4-iOS-vita/releases/tag/v0.2",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/MetalSyntax/Inotia4-iOS-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/MetalSyntax/Inotia4-iOS-vita/releases/download/v0.2/inotia4ios.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "monster-hunter-4-ultimate",
     "tid": "MH4UVITA0",
     "n": "Monster Hunter 4 Ultimate",
