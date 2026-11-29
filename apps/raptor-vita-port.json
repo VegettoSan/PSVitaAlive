@@ -16,10 +16,10 @@
   "v": "Raptor-Vita-Port-1.5",
   "vd": "2026-11-27",
   "sz": 1919053,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/raptor-vita-port/e29e619e6089d654aff55334c9716e2fe390659f1d84712f165b9ca24beaee43.png",
+  "ic": "https://archive.org/download/psvitaalive-raptor-vita-port/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/raptor-vita-port/33689adb6228ae4be7520fb4a9faa7c76415eb64682b98caa1663d5122b70d4d.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/raptor-vita-port/55e4cbe237ca063133bfb0f3fd595cc6478eaee02421f36cf60b6260b2b2eeca.png"
+    "https://archive.org/download/psvitaalive-raptor-vita-port/shot_01.png",
+    "https://archive.org/download/psvitaalive-raptor-vita-port/shot_02.png"
   ],
   "sn": "Orbit",
   "si": "gh:1455772587",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/Paxrisen/Raptor-Vita-Port/releases/download/Raptor-Vita-Port-1.5/Raptor-Vita-Port_v1.5.vpk",
+      "u": "https://archive.org/download/psvitaalive-raptor-vita-port/raptor-vita-port%20Raptor-Vita-Port-1.5--caf80c71c1eca42d4e56616a.vpk",
       "rec": true
     }
   ]
