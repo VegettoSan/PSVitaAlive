@@ -36,11 +36,21 @@ CANONICAL = "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/"
 MAX_VPK = 64 * 1024 * 1024
 MAX_MEDIA = 2 * 1024 * 1024
 MAX_UNPACKED = 256 * 1024 * 1024
+MAX_AUTOMATIC_NEW = 10
+MAX_AUTOMATIC_CHECKS = 30
 
 
 def require(ok, message):
     if not ok:
         raise ValueError(message)
+
+
+def validate_automatic_limits(config):
+    new, checks = config.get("max_new"), config.get("max_checks")
+    require(type(new) is int and type(checks) is int
+            and 1 <= new <= MAX_AUTOMATIC_NEW
+            and new <= checks <= MAX_AUTOMATIC_CHECKS,
+            "Unsafe automatic policy")
 
 
 def read_json(path):
@@ -347,7 +357,7 @@ def main():
     config = policy.get("automatic") or {}
     if not config.get("enabled"):
         return 0
-    require(1 <= config["max_new"] <= 6 and config["max_new"] <= config["max_checks"] <= 30, "Unsafe automatic policy")
+    validate_automatic_limits(config)
     state = read_orbit_json(revision, "enrichment_state.json", 32*1024*1024,
                             os.environ.get("ORBIT_STATE_SHA256", ""))
     hints = (state.get("publication_queue") or {}).get("records") or {}

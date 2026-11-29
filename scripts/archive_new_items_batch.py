@@ -501,11 +501,16 @@ def automatic_queue(root, creds, counts, *, execute):
                        for a, _, j in pending + fresh]
     # Separate budgets prevent waiting jobs from exhausting new-item capacity.
     # Rotate BOTH lanes so a permanently pending early job cannot starve later ones.
+    # A second workflow in the same hour must not always start at the same
+    # checkpoint. Use the official run number when available; keep the hourly
+    # fallback for local previews/tests. No persistent transfer state is reset.
     hour = int(time.time() // 3600)
+    run_number = os.environ.get("GITHUB_RUN_NUMBER", "")
+    run_number = int(run_number) if run_number.isdigit() else 0
     for lane, seconds, max_checks in ((pending, RESUME_SECONDS, MAX_RESUME),
                                       (fresh, AUTO_SECONDS, MAX_PREFLIGHT)):
         if lane:
-            offset = hour % len(lane)
+            offset = (hour + run_number * max_checks) % len(lane)
             lane = lane[offset:] + lane[:offset]
         deadline = time.monotonic() + seconds
         started = checked = used = 0

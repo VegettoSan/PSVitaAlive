@@ -129,6 +129,62 @@ class NewItemsBatchTests(unittest.TestCase):
             self.assertEqual(sum(r["status"] == "VERIFYING" for r in rows), 6)
             self.assertEqual(sum(r["status"] == "DEFERRED" for r in rows), 3)
 
+    def test_twenty_new_items_drain_over_multiple_runs(self):
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            counts = self.queue_fixture(root, pending_count=0)
+            for i in range(18):
+                app_id = f"extra-{i:02d}"
+                app = self.app("tntv")
+                app.update(id=app_id, title_id=f"EXTRA{i:04d}", name=app_id)
+                counts[app["title_id"]] = 1
+                (root / "apps" / (app_id + ".json")).write_text(json.dumps(app))
+            started, resumed = set(), set()
+            def run_one(root, app_id, spec, creds, counts):
+                if b.read_job(root, app_id):
+                    self.assertIn(app_id, started)
+                    resumed.add(app_id)
+                    b.write_job(root, app_id, {"app_id": app_id, "status": "PUBLISHED_VERIFIED"})
+                    return "PUBLISHED_VERIFIED"
+                self.assertNotIn(app_id, started)
+                started.add(app_id)
+                b.write_job(root, app_id, {"app_id": app_id, "status": "CREATING"})
+                raise Deferred("VERIFYING", "waiting for public verification")
+            with patch.object(b, "load_policy", return_value={"*": {"enabled": True}}), \
+                 patch.object(b, "upload_map", return_value={}), \
+                 patch.object(b, "auto_spec", return_value={"size": 1024}), \
+                 patch.object(b, "run_one", side_effect=run_one):
+                for n, expected in enumerate((6, 12, 18, 20, 20)):
+                    with patch.dict(b.os.environ, {"GITHUB_RUN_NUMBER": str(100+n)}):
+                        b.automatic_queue(root, (), counts, execute=True)
+                    self.assertEqual(len(started), expected)
+                self.assertEqual(resumed, started)
+                self.assertTrue(all(b.read_job(root, app_id)["status"] == "PUBLISHED_VERIFIED"
+                                    for app_id in started))
+
+    def test_same_hour_runs_rotate_pending_checks(self):
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            counts = self.queue_fixture(root, pending_count=17)
+            def run_one(root, app_id, spec, creds, counts):
+                raise Deferred("VERIFYING", "not visible yet")
+            with patch.object(b, "load_policy", return_value={"*": {"enabled": True}}), \
+                 patch.object(b, "upload_map", return_value={}), \
+                 patch.object(b, "auto_spec", return_value={"size": 1024}), \
+                 patch.object(b.time, "time", return_value=360000), \
+                 patch.object(b, "run_one", side_effect=run_one) as run:
+                visited = set()
+                for n in (100, 101):
+                    with patch.dict(b.os.environ, {"GITHUB_RUN_NUMBER": str(n)}):
+                        b.automatic_queue(root, (), counts, execute=True)
+                    current = {call.args[1] for call in run.call_args_list
+                               if call.args[1].startswith("pending-")}
+                    self.assertEqual(len(current), b.MAX_RESUME)
+                    self.assertFalse(visited & current)
+                    visited |= current
+                    run.reset_mock()
+                self.assertEqual(len(visited), 2*b.MAX_RESUME)
+
     def test_individual_uncertain_and_unavailable_do_not_stop_next(self):
         with tempfile.TemporaryDirectory() as td:
             root = Path(td)

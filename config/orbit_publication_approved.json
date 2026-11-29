@@ -29,7 +29,7 @@
   ],
   "automatic": {
     "enabled": true,
-    "max_new": 5,
+    "max_new": 10,
     "max_checks": 20,
     "allowed_categories": [
       "demos",
