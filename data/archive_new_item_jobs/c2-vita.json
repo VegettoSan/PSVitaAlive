@@ -1,0 +1,50 @@
+{
+  "app_id": "c2-vita",
+  "identifier": "psvitaalive-c2-vita",
+  "source_url": "https://github.com/Paxrisen/C2-Vita/releases/download/C2-Vita-v.1.1/C2-Vita_1.1.vpk",
+  "files": {
+    "c2-vita C2-Vita-v.1.1--2cf70c81266d0c7b501a5533.vpk": {
+      "size": 8971426,
+      "md5": "7a1642d69076e6728e40ffe7c930ff1a",
+      "sha256": "ccd6e19710b2e9ca6a0a082c02c401f5567d8aa3b875a2950147b2b45fa11a03"
+    },
+    "icon0.png": {
+      "size": 13773,
+      "md5": "24de82c13b5d4a091ca3ae07847212b9",
+      "sha256": "3b17adb0e7a81bcc34507e60013f6df24a27546c923755e0a8d486655bd47920"
+    },
+    "shot_01.png": {
+      "size": 298742,
+      "md5": "4c473cd199b62825b05c8c163939db8d",
+      "sha256": "20d141ed3e47de9287e176d6e927880a492bff858959089f37071caf2bb03607"
+    },
+    "SOURCES.txt": {
+      "size": 642,
+      "md5": "eabd6f46cdc7e440271969e81dee3077",
+      "sha256": "563d8f355a87ee7d023799975dc4cf8a1cc864788304c55591fb97df7bc5be77"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/c2-vita/3b17adb0e7a81bcc34507e60013f6df24a27546c923755e0a8d486655bd47920.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/c2-vita/20d141ed3e47de9287e176d6e927880a492bff858959089f37071caf2bb03607.png": "shot_01.png"
+  },
+  "attempted": [
+    "c2-vita C2-Vita-v.1.1--2cf70c81266d0c7b501a5533.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-11-29T20:04:52+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "CIV200002",
+    "name": "C2-Vita",
+    "search_title": "C2-Vita",
+    "version": "C2-Vita-v.1.1",
+    "repo": "Paxrisen/C2-Vita",
+    "tag": "C2-Vita-v.1.1",
+    "asset": "C2-Vita_1.1.vpk",
+    "url": "https://github.com/Paxrisen/C2-Vita/releases/download/C2-Vita-v.1.1/C2-Vita_1.1.vpk",
+    "size": 8971426,
+    "sha256": "ccd6e19710b2e9ca6a0a082c02c401f5567d8aa3b875a2950147b2b45fa11a03",
+    "creator": "Paxrisen"
+  }
+}
