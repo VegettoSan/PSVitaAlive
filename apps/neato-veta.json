@@ -16,9 +16,9 @@
   "v": "build-23",
   "vd": "2026-11-13",
   "sz": 799078,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/neato-veta/a9007925b062e1cae72a24815cac4244288744298da346ce169f64d9c9e152f9.png",
+  "ic": "https://archive.org/download/psvitaalive-neato-veta/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/neato-veta/a363711338ba7ebba0474f70691a54370bbe901776c52999d37d3e86bb55344c.png"
+    "https://archive.org/download/psvitaalive-neato-veta/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:1448217938",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/joeyv24-collab/neato.veta/releases/download/build-23/neato.vpk",
+      "u": "https://archive.org/download/psvitaalive-neato-veta/neato-veta%20build-23--3c667b9b712184c3317a29a6.vpk",
       "rec": true
     }
   ]
