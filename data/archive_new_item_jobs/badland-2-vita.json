@@ -35,7 +35,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/badland-2-vita/e6949f5ec1d7d0967f9c34cd171b4fb78c6c9cebcfbca92fcc0c6eef5ecfdc7b.png": "shot_02.png"
   },
   "attempted": [
-    "badland-2-vita v1.2.0.vpk"
+    "badland-2-vita v1.2.0.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-11-29T21:19:16+00:00",
