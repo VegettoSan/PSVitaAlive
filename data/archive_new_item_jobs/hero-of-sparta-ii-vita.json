@@ -36,7 +36,8 @@
   },
   "attempted": [
     "hero-of-sparta-ii-vita v1.0.0.vpk",
-    "icon0.png"
+    "icon0.png",
+    "shot_01.png"
   ],
   "status": "CREATING",
   "created_at": "2026-11-29T22:51:03+00:00",
