@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/psvsend/5ffe50086754b2e4dd339bd8616589dc49a93606505f2ade58d6c485db419b7c.png": "shot_01.png"
   },
   "attempted": [
-    "psvsend v2.9.0.vpk"
+    "psvsend v2.9.0.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-11-29T20:38:50+00:00",
