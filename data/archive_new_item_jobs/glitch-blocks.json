@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/glitch-blocks/065e60cb5748b5c4296235ce68691b06a2da42f73f0ef60e9e550b94eba80b46.png": "shot_01.png"
   },
   "attempted": [
-    "glitch-blocks v1.1.vpk"
+    "glitch-blocks v1.1.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-11-29T19:58:25+00:00",
