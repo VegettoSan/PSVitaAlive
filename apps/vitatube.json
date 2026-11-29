@@ -16,9 +16,9 @@
   "v": "1.0.0",
   "vd": "2026-11-12",
   "sz": 5957360,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitatube/88052ab528e4c63a7b8fdad9f495d291aa7ce4a7eced0425a94e49429b5e7c44.png",
+  "ic": "https://archive.org/download/psvitaalive-vitatube/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitatube/a412d1779b93b7d7c972e8c7c145171b3885979650b38d141d532bbb0e41d871.png"
+    "https://archive.org/download/psvitaalive-vitatube/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:1454638217",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/DIGP1/VitaTube/releases/download/v1.0.0/VitaTube.vpk",
+      "u": "https://archive.org/download/psvitaalive-vitatube/vitatube%20v1.0.0.vpk",
       "rec": true
     }
   ]
