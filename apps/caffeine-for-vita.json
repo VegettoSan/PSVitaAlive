@@ -16,9 +16,9 @@
   "v": "1.0.1",
   "vd": "2026-09-20",
   "sz": 80394,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/caffeine-for-vita/8dc9bf2e1628f16ef8a7e0bc4c1dda74ecb757cd618c9788618328166c175841.png",
+  "ic": "https://archive.org/download/psvitaalive-caffeine-for-vita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/caffeine-for-vita/8dc9bf2e1628f16ef8a7e0bc4c1dda74ecb757cd618c9788618328166c175841.png"
+    "https://archive.org/download/psvitaalive-caffeine-for-vita/icon0.png"
   ],
   "sn": "Orbit",
   "si": "gh:1368520073",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/M-Essa11/Caffeine-for-Vita/releases/download/v1.0.1/CaffeineForVita.vpk",
+      "u": "https://archive.org/download/psvitaalive-caffeine-for-vita/caffeine-for-vita%20v1.0.1.vpk",
       "rec": true
     }
   ]
