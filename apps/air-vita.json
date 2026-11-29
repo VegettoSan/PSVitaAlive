@@ -17,9 +17,9 @@
   "v": "1.01",
   "vd": "2026-11-29",
   "sz": 3550836,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/air-vita/194799192bbad9a319a05acf90536fd31a582e9fdce745a2389cbf06fa29d5a6.png",
+  "ic": "https://archive.org/download/psvitaalive-air-vita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/air-vita/1c7cde0895e732858bef8af8aa31fb6e107abb791791306664a1467875f28580.png"
+    "https://archive.org/download/psvitaalive-air-vita/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:1475495384",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/hide1983/air-vita/releases/download/v1.01/AirVita.vpk",
+      "u": "https://archive.org/download/psvitaalive-air-vita/air-vita%20v1.01.vpk",
       "rec": true
     }
   ]
