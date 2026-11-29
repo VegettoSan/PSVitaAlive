@@ -41,7 +41,7 @@
     "shot_02.png",
     "SOURCES.txt"
   ],
-  "status": "CREATING",
+  "status": "PUBLISHED_VERIFIED",
   "created_at": "2026-11-29T20:37:04+00:00",
   "source_spec": {
     "automatic": true,
@@ -56,5 +56,6 @@
     "size": 1693500,
     "sha256": "a849a990a94565efd5d4c8278463a01f67eafd12a3a5926591345367cdfc716b",
     "creator": "Eurycake"
-  }
+  },
+  "completed_at": "2026-11-29T20:52:59+00:00"
 }

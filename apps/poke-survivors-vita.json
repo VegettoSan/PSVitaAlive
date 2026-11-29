@@ -16,10 +16,10 @@
   "v": "0.9.2",
   "vd": "2026-11-25",
   "sz": 1693500,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/poke-survivors-vita/04226331eb181f79cce750a0e8c7b18540773096ba44b414509fe4651a5a9ea3.png",
+  "ic": "https://archive.org/download/psvitaalive-poke-survivors-vita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/poke-survivors-vita/deb420b60914a310779a845123b175130c9c9b5ce38adedc13356c9ac7538b64.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/poke-survivors-vita/9f04edd13ee05b7b0c75610256b7b1e6d99c3b7721cb274660f0384112264c30.png"
+    "https://archive.org/download/psvitaalive-poke-survivors-vita/shot_01.png",
+    "https://archive.org/download/psvitaalive-poke-survivors-vita/shot_02.png"
   ],
   "sn": "Orbit",
   "si": "gh:1468401381",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/Eurycake/poke-survivors-vita/releases/download/v0.9.2/poke-survivors.vita.vpk",
+      "u": "https://archive.org/download/psvitaalive-poke-survivors-vita/poke-survivors-vita%20v0.9.2.vpk",
       "rec": true
     }
   ]
