@@ -27,7 +27,7 @@
     "icon0.png",
     "SOURCES.txt"
   ],
-  "status": "CREATING",
+  "status": "PUBLISHED_VERIFIED",
   "created_at": "2026-11-29T23:35:44+00:00",
   "source_spec": {
     "automatic": true,
@@ -42,5 +42,6 @@
     "size": 91764,
     "sha256": "fcecc11b29e4c40b65393c0fa8aaea4256bb545b910b4d548f79470476d8043d",
     "creator": "M-Essa11"
-  }
+  },
+  "completed_at": "2026-11-29T23:37:52+00:00"
 }
