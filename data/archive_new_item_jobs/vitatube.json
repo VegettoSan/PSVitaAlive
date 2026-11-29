@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitatube/a412d1779b93b7d7c972e8c7c145171b3885979650b38d141d532bbb0e41d871.png": "shot_01.png"
   },
   "attempted": [
-    "vitatube v1.0.0.vpk"
+    "vitatube v1.0.0.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-11-29T20:00:52+00:00",
