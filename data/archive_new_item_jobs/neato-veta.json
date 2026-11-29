@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/neato-veta/a363711338ba7ebba0474f70691a54370bbe901776c52999d37d3e86bb55344c.png": "shot_01.png"
   },
   "attempted": [
-    "neato-veta build-23--3c667b9b712184c3317a29a6.vpk"
+    "neato-veta build-23--3c667b9b712184c3317a29a6.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-11-29T19:29:49+00:00",
