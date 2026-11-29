@@ -16,9 +16,9 @@
   "v": "1.0.1",
   "vd": "2026-11-07",
   "sz": 15161295,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bsky-vita/7f7094e661f480191a2f9f79e466c4a83a01c3a7b92a5e65737ab6d7915679f0.png",
+  "ic": "https://archive.org/download/psvitaalive-bsky-vita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bsky-vita/7f7094e661f480191a2f9f79e466c4a83a01c3a7b92a5e65737ab6d7915679f0.png"
+    "https://archive.org/download/psvitaalive-bsky-vita/icon0.png"
   ],
   "sn": "Orbit",
   "si": "gh:1253023716",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/koalabuttz/bsky-vita/releases/download/v1.0.1/bsky-vita.vpk",
+      "u": "https://archive.org/download/psvitaalive-bsky-vita/bsky-vita%20v1.0.1.vpk",
       "rec": true
     }
   ]
