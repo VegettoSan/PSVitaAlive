@@ -16,10 +16,10 @@
   "v": "1.0.0",
   "vd": "2026-11-10",
   "sz": 2055297,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/real-soccer-2010-vita/a008afdbd17952b862144071968202fa14594580e7e85b22c2150fdc84fd94f2.png",
+  "ic": "https://archive.org/download/psvitaalive-real-soccer-2010-vita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/real-soccer-2010-vita/3deda087b82aed463310c09d1318060581d864abb542f457f61d90f9e971b716.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/real-soccer-2010-vita/b176e2860cabc6eccaaa635b0b5b50c6518cedb59a0a7838702658ef2f6463c4.png"
+    "https://archive.org/download/psvitaalive-real-soccer-2010-vita/shot_01.png",
+    "https://archive.org/download/psvitaalive-real-soccer-2010-vita/shot_02.png"
   ],
   "sn": "Orbit",
   "si": "gh:1449073300",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/MetalSyntax/Real-Soccer-2010-vita/releases/download/v1.0.0/realsoccer10.vpk",
+      "u": "https://archive.org/download/psvitaalive-real-soccer-2010-vita/real-soccer-2010-vita%20v1.0.0.vpk",
       "rec": true
     }
   ]
