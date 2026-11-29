@@ -1,0 +1,56 @@
+{
+  "app_id": "rayman-fiesta-run-vita",
+  "identifier": "psvitaalive-rayman-fiesta-run-vita",
+  "source_url": "https://github.com/MetalSyntax/Rayman-Fiesta-Run-vita/releases/download/v0.1/raymanfiesta.vpk",
+  "files": {
+    "rayman-fiesta-run-vita v0.1.vpk": {
+      "size": 2009077,
+      "md5": "076c784b0dad8e2d149a08677be3070e",
+      "sha256": "901cc44d0223f8bb67dd0c301db11c0ffb4de17aab7e0edf7fc50e8f412f54ce"
+    },
+    "icon0.png": {
+      "size": 10811,
+      "md5": "42705cb630dc8a6b4cd165728d9fbd95",
+      "sha256": "7ef56ec84e0d2f8bc75728660f6e06023310222cd356033c57f660a174d81d2b"
+    },
+    "shot_01.png": {
+      "size": 189458,
+      "md5": "de7a35ee4594f241eb73405d9ef3ed84",
+      "sha256": "876b5d31fd263254614584c9bffb9f24008df7a3d55e091a65cf9449933ed290"
+    },
+    "shot_02.png": {
+      "size": 123053,
+      "md5": "78d4d215e905a000c38176b10cefb8bf",
+      "sha256": "af44532e891c037111c70c1b7b8b343eda5daccc8b4ff297adebc9e313b34ed6"
+    },
+    "SOURCES.txt": {
+      "size": 891,
+      "md5": "935e2167957b55286d21c5668c76ec74",
+      "sha256": "5ab300b84f8de66d0d5d96edcb2551ab519574c84c4145569dedcb4642aec404"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rayman-fiesta-run-vita/7ef56ec84e0d2f8bc75728660f6e06023310222cd356033c57f660a174d81d2b.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rayman-fiesta-run-vita/876b5d31fd263254614584c9bffb9f24008df7a3d55e091a65cf9449933ed290.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rayman-fiesta-run-vita/af44532e891c037111c70c1b7b8b343eda5daccc8b4ff297adebc9e313b34ed6.png": "shot_02.png"
+  },
+  "attempted": [
+    "rayman-fiesta-run-vita v0.1.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-11-29T22:23:35+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "PSVRFR001",
+    "name": "Rayman Fiesta Run",
+    "search_title": "Rayman Fiesta Run",
+    "version": "0.1",
+    "repo": "MetalSyntax/Rayman-Fiesta-Run-vita",
+    "tag": "v0.1",
+    "asset": "raymanfiesta.vpk",
+    "url": "https://github.com/MetalSyntax/Rayman-Fiesta-Run-vita/releases/download/v0.1/raymanfiesta.vpk",
+    "size": 2009077,
+    "sha256": "901cc44d0223f8bb67dd0c301db11c0ffb4de17aab7e0edf7fc50e8f412f54ce",
+    "creator": "MetalSyntax"
+  }
+}
