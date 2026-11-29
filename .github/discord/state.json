@@ -783,6 +783,9 @@
     "DBTB01178": {
       "version": "1.2"
     },
+    "DDBV00001": {
+      "version": "1.0"
+    },
     "DDEF00001": {
       "version": "v.1.01"
     },
@@ -1517,6 +1520,9 @@
     },
     "ILLU00001": {
       "version": "1.0"
+    },
+    "ILLUSIA01": {
+      "version": "1.0.1"
     },
     "ILLUSIA02": {
       "version": "1.0.0"
