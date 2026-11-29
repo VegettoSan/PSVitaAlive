@@ -1,0 +1,61 @@
+{
+  "id": "metroid-prime",
+  "tid": "MPPT00001",
+  "n": "Metroid Prime",
+  "d": "A port of Metroid Prime for the PS Vita based on Odrannnn's MetroidPrimePort",
+  "ld": "A port of Metroid Prime for the PS Vita based on Odrannnn's MetroidPrimePort",
+  "aids": [
+    "curiousfox446"
+  ],
+  "cid": "ports",
+  "sids": [
+    "action",
+    "adventure",
+    "fps",
+    "shooter",
+    "source-port"
+  ],
+  "v": "1.0",
+  "vd": "2026-11-26",
+  "req": "- libshacccg.suprx in ur0:data/.\n- Recommended: CapUnlocker. It opens the Vita's fourth CPU core to games.\n- Your own Metroid Prime GameCube disc image, as a plain .iso or .gcm.\n- About 1.6 GB free on ux0:",
+  "sz": 14470349,
+  "st": "Verified",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/psvitaalive-metroid-prime-ps-vita/MetroidPrimeVita%20v1.0.vpk",
+      "sz": 14470349,
+      "rec": true
+    },
+    {
+      "t": "Game Files",
+      "n": "Game Files English",
+      "u": "https://archive.org/download/psvitaalive-metroid-prime-ps-vita/Game%20Files%20English%20for%20PSVA.zip",
+      "sz": 1503238554,
+      "xp": "ux0:data/",
+      "ips": [
+        "MetroidPrime"
+      ]
+    },
+    {
+      "t": "Game Files",
+      "n": "Game Files Spanish",
+      "u": "https://archive.org/download/psvitaalive-metroid-prime-ps-vita/Game%20Files%20Spanish%20for%20PSVA.zip",
+      "sz": 1503238554,
+      "xp": "ux0:data/",
+      "ips": [
+        "MetroidPrime"
+      ]
+    },
+    {
+      "t": "Repository",
+      "n": "Github",
+      "u": "https://github.com/CuriousFox446/Metroid-Prime-Vita-Port"
+    }
+  ],
+  "ic": "https://archive.org/download/psvitaalive-metroid-prime-ps-vita/icon0.png",
+  "ss": [
+    "https://archive.org/download/psvitaalive-metroid-prime-ps-vita/shot0.png"
+  ]
+}
