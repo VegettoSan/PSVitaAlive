@@ -16,10 +16,10 @@
   "v": "1.0.0",
   "vd": "2026-09-24",
   "sz": 957216,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gt-racing-hyundai-edition-vita/4976789b47c42fd69d7a8622c37123e93d3de5b5ea3c0a2fb44adcf49a72f209.png",
+  "ic": "https://archive.org/download/psvitaalive-gt-racing-hyundai-edition-vita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gt-racing-hyundai-edition-vita/d2706a9246309ee4099a7a8cfe3b0fd9a217abfe69bc4502ea253b44fd6dac56.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gt-racing-hyundai-edition-vita/3dc52a9568c738bac73c626dcb349ff71673b03cd66876cdb08c48e82992fe28.png"
+    "https://archive.org/download/psvitaalive-gt-racing-hyundai-edition-vita/shot_01.png",
+    "https://archive.org/download/psvitaalive-gt-racing-hyundai-edition-vita/shot_02.png"
   ],
   "sn": "Orbit",
   "si": "gh:1385757170",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/MetalSyntax/GT-Racing-Hyundai-Edition-vita/releases/download/v1.0.0/gtracinghyundaiedition.vpk",
+      "u": "https://archive.org/download/psvitaalive-gt-racing-hyundai-edition-vita/gt-racing-hyundai-edition-vita%20v1.0.0.vpk",
       "rec": true
     }
   ]
