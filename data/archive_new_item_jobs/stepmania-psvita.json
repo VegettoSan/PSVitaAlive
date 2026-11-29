@@ -1,0 +1,50 @@
+{
+  "app_id": "stepmania-psvita",
+  "identifier": "psvitaalive-stepmania-psvita",
+  "source_url": "https://github.com/LuckyI13I/stepmania-psvita/releases/download/b123/StepMania5-Vita50-b123.vpk",
+  "files": {
+    "stepmania-psvita b123--60bcad77c43c4ab9840d8aa4.vpk": {
+      "size": 43763397,
+      "md5": "b50e06c435dfc878b35d1a00af527835",
+      "sha256": "9979b15416b12fa5cf9fcd68d7c057677aa8168e949ccfbf59f47b40a64b1377"
+    },
+    "icon0.png": {
+      "size": 6767,
+      "md5": "4bd0ea1fdf59ce68fb9deddf685cf6ae",
+      "sha256": "5c5f19e6b2554db06984eced1bef4a3c40848b275039fd86328b0b0c8bcc02b8"
+    },
+    "shot_01.png": {
+      "size": 44429,
+      "md5": "ab858cb3d4fad502de0fb7d5616a1ca4",
+      "sha256": "53d2a448c2593eee42bc0ac5429ae38d792e08d9a1e2611ff3f26df03a87b4b0"
+    },
+    "SOURCES.txt": {
+      "size": 679,
+      "md5": "4bb08811e98d8841b54f13a7de749ea3",
+      "sha256": "203dafd2262b00e56e0cf47e08310a232abeedd26d6623829d08227f47ef9542"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/stepmania-psvita/5c5f19e6b2554db06984eced1bef4a3c40848b275039fd86328b0b0c8bcc02b8.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/stepmania-psvita/53d2a448c2593eee42bc0ac5429ae38d792e08d9a1e2611ff3f26df03a87b4b0.png": "shot_01.png"
+  },
+  "attempted": [
+    "stepmania-psvita b123--60bcad77c43c4ab9840d8aa4.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-11-29T20:45:09+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "SM50VITA1",
+    "name": "StepMania 5",
+    "search_title": "StepMania 5",
+    "version": "b123",
+    "repo": "LuckyI13I/stepmania-psvita",
+    "tag": "b123",
+    "asset": "StepMania5-Vita50-b123.vpk",
+    "url": "https://github.com/LuckyI13I/stepmania-psvita/releases/download/b123/StepMania5-Vita50-b123.vpk",
+    "size": 43763397,
+    "sha256": "9979b15416b12fa5cf9fcd68d7c057677aa8168e949ccfbf59f47b40a64b1377",
+    "creator": "LuckyI13I"
+  }
+}
