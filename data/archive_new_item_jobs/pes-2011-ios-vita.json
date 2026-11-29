@@ -35,7 +35,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pes-2011-ios-vita/1f5f36c6d5c5cf7d1624678155ea757f4e97a75d7acf54bcbafee396001343d8.png": "shot_02.png"
   },
   "attempted": [
-    "pes-2011-ios-vita v0.1.vpk"
+    "pes-2011-ios-vita v0.1.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-11-29T22:20:11+00:00",
