@@ -1,0 +1,44 @@
+{
+  "app_id": "caffeine-for-vita",
+  "identifier": "psvitaalive-caffeine-for-vita",
+  "source_url": "https://github.com/M-Essa11/Caffeine-for-Vita/releases/download/v1.0.1/CaffeineForVita.vpk",
+  "files": {
+    "caffeine-for-vita v1.0.1.vpk": {
+      "size": 80394,
+      "md5": "c1011f8ba4be5a9527b635ccd37c3be3",
+      "sha256": "4b8deb48472f0f412d1eba3b3e23cc64816967904ec1f25a2c040877a62c1524"
+    },
+    "icon0.png": {
+      "size": 1940,
+      "md5": "91df9962aa40f293d2b0d3903cd1c482",
+      "sha256": "8dc9bf2e1628f16ef8a7e0bc4c1dda74ecb757cd618c9788618328166c175841"
+    },
+    "SOURCES.txt": {
+      "size": 513,
+      "md5": "865f0ea2ba4438f2c49f186359069a15",
+      "sha256": "6cfb2d46dcee4a4c253d50c4786e177d0d8f9c8813c39d5ff01831c5c91d57a3"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/caffeine-for-vita/8dc9bf2e1628f16ef8a7e0bc4c1dda74ecb757cd618c9788618328166c175841.png": "icon0.png"
+  },
+  "attempted": [
+    "caffeine-for-vita v1.0.1.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-11-29T23:33:59+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "CFNE00001",
+    "name": "Caffeine Installer",
+    "search_title": "Caffeine Installer",
+    "version": "1.0.1",
+    "repo": "M-Essa11/Caffeine-for-Vita",
+    "tag": "v1.0.1",
+    "asset": "CaffeineForVita.vpk",
+    "url": "https://github.com/M-Essa11/Caffeine-for-Vita/releases/download/v1.0.1/CaffeineForVita.vpk",
+    "size": 80394,
+    "sha256": "4b8deb48472f0f412d1eba3b3e23cc64816967904ec1f25a2c040877a62c1524",
+    "creator": "M-Essa11"
+  }
+}
