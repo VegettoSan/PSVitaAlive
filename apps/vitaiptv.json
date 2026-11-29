@@ -16,9 +16,9 @@
   "v": "1.2.0",
   "vd": "2026-11-19",
   "sz": 1939948,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitaiptv/c0b15b1bc49d4e893ff5d91f86062735428d7740c3abba0f72af71f757563e55.png",
+  "ic": "https://archive.org/download/psvitaalive-vitaiptv/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitaiptv/7ebdcf7ade1f78a68dc74d8c5d9928f51295b2d5ccc68e04902ec5e06fd633ad.png"
+    "https://archive.org/download/psvitaalive-vitaiptv/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:1404569110",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/emrhky/VitaIPTV/releases/download/v1.2.0/VitaIPTV.vpk",
+      "u": "https://archive.org/download/psvitaalive-vitaiptv/vitaiptv%20v1.2.0.vpk",
       "rec": true
     }
   ]
