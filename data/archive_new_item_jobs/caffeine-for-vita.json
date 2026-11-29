@@ -24,7 +24,8 @@
   },
   "attempted": [
     "caffeine-for-vita v1.0.1.vpk",
-    "icon0.png"
+    "icon0.png",
+    "SOURCES.txt"
   ],
   "status": "CREATING",
   "created_at": "2026-11-29T23:33:59+00:00",
