@@ -1,0 +1,50 @@
+{
+  "app_id": "mania-vita",
+  "identifier": "psvitaalive-mania-vita",
+  "source_url": "https://github.com/sadports102/mania-vita/releases/download/v1.1.0/maniavitav1.1.0.vpk",
+  "files": {
+    "mania-vita v1.1.0.vpk": {
+      "size": 4308343,
+      "md5": "d087c2a2a74981dd0dbf2c1c5457ccb0",
+      "sha256": "15f434bfab4ffc9939cd21d5226a8a170151eb18df067e68ad29b5b973f8bb1c"
+    },
+    "icon0.png": {
+      "size": 3234,
+      "md5": "ac079fd00ba37b3c7ebba494cdd0ed8c",
+      "sha256": "5ac51f86cde28f5e36d314754cb64dabd51c0a1a58cfa20af46441e54478fbc8"
+    },
+    "shot_01.png": {
+      "size": 51315,
+      "md5": "af8fb5835529cfb119f1d8bdb7437dc5",
+      "sha256": "5fd55f31f1fd3e5a9e633c56ce78dfe3c9e47def404b3ba02d00350cf8356541"
+    },
+    "SOURCES.txt": {
+      "size": 654,
+      "md5": "0b789b4a4d64c06e0c960098f457b5ed",
+      "sha256": "22968f33479dfd54a4e13d6cf12fa32f47e5b084d54fb9012180aec9bd8602ac"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mania-vita/5ac51f86cde28f5e36d314754cb64dabd51c0a1a58cfa20af46441e54478fbc8.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mania-vita/5fd55f31f1fd3e5a9e633c56ce78dfe3c9e47def404b3ba02d00350cf8356541.png": "shot_01.png"
+  },
+  "attempted": [
+    "mania-vita v1.1.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-11-29T19:49:53+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "MAVT00001",
+    "name": "maniaVita",
+    "search_title": "maniaVita",
+    "version": "1.1.0",
+    "repo": "sadports102/mania-vita",
+    "tag": "v1.1.0",
+    "asset": "maniavitav1.1.0.vpk",
+    "url": "https://github.com/sadports102/mania-vita/releases/download/v1.1.0/maniavitav1.1.0.vpk",
+    "size": 4308343,
+    "sha256": "15f434bfab4ffc9939cd21d5226a8a170151eb18df067e68ad29b5b973f8bb1c",
+    "creator": "sadports102"
+  }
+}
