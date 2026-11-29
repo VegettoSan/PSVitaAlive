@@ -1,0 +1,44 @@
+{
+  "app_id": "hermes-vita",
+  "identifier": "psvitaalive-hermes-vita",
+  "source_url": "https://github.com/forgoneops/hermes-vita/releases/download/v1.0.0/HermesVita.vpk",
+  "files": {
+    "hermes-vita v1.0.0.vpk": {
+      "size": 1500630,
+      "md5": "96109432109c0c033afd06a39cfd1014",
+      "sha256": "706809cd9bb26f2594e4f9c1c9cd5bce86d03cd397d2492ded26a2633f15271e"
+    },
+    "icon0.png": {
+      "size": 8587,
+      "md5": "ce644694449b452360ab52f9bee41991",
+      "sha256": "d7e109f41658231d04ca827d71e7ec1ab12d89a0332c365ff7c8afec10fac0ca"
+    },
+    "SOURCES.txt": {
+      "size": 478,
+      "md5": "a13ef70dea32560ae696cfd9d162df5c",
+      "sha256": "32da157bc46170c66eee592c7a5e2f839c53011fdfaff4dcc5088cb2825eac3b"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/hermes-vita/d7e109f41658231d04ca827d71e7ec1ab12d89a0332c365ff7c8afec10fac0ca.png": "icon0.png"
+  },
+  "attempted": [
+    "hermes-vita v1.0.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-11-29T19:46:19+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "HERM00002",
+    "name": "HermesVita",
+    "search_title": "HermesVita",
+    "version": "1.0.0",
+    "repo": "forgoneops/hermes-vita",
+    "tag": "v1.0.0",
+    "asset": "HermesVita.vpk",
+    "url": "https://github.com/forgoneops/hermes-vita/releases/download/v1.0.0/HermesVita.vpk",
+    "size": 1500630,
+    "sha256": "706809cd9bb26f2594e4f9c1c9cd5bce86d03cd397d2492ded26a2633f15271e",
+    "creator": "kbat"
+  }
+}
