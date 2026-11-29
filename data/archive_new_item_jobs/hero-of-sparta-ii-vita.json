@@ -1,0 +1,56 @@
+{
+  "app_id": "hero-of-sparta-ii-vita",
+  "identifier": "psvitaalive-hero-of-sparta-ii-vita",
+  "source_url": "https://github.com/MetalSyntax/Hero-of-Sparta-II-vita/releases/download/v1.0.0/heroofspartaii.vpk",
+  "files": {
+    "hero-of-sparta-ii-vita v1.0.0.vpk": {
+      "size": 2762566,
+      "md5": "242e199e4b8e550ead348b0ff617133e",
+      "sha256": "9438e97059b2f2e23389113adfd0af73fa6d9bbff1add962e3065e8caf88bf44"
+    },
+    "icon0.png": {
+      "size": 13587,
+      "md5": "e2a56f9c62c802a18a94a3c34310f753",
+      "sha256": "d760fb9bf228b37cd7680f5c75f58f63247a313ce627dd7d7fa9804d6353e948"
+    },
+    "shot_01.png": {
+      "size": 260220,
+      "md5": "e4a8fad631f8b8d8381f2822dd2f0d1e",
+      "sha256": "512fa5511401fa264093b0a2168b3b914f3cd39103c91a04d9d8c9a5dbcea9fc"
+    },
+    "shot_02.png": {
+      "size": 220632,
+      "md5": "2a7f6e4660c6570b3f73320a4a3bdb57",
+      "sha256": "5cb118989ebdbf4a63472c2d09f83797a477e9732109583abf6ad308f6d0bbda"
+    },
+    "SOURCES.txt": {
+      "size": 899,
+      "md5": "79db52747a89c3c86c46f0178007ef6e",
+      "sha256": "e33899d394d03ffdfefb33fb29f4f45aab76beb31f9a1b10bbb657a9f3250ef6"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/hero-of-sparta-ii-vita/d760fb9bf228b37cd7680f5c75f58f63247a313ce627dd7d7fa9804d6353e948.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/hero-of-sparta-ii-vita/512fa5511401fa264093b0a2168b3b914f3cd39103c91a04d9d8c9a5dbcea9fc.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/hero-of-sparta-ii-vita/5cb118989ebdbf4a63472c2d09f83797a477e9732109583abf6ad308f6d0bbda.png": "shot_02.png"
+  },
+  "attempted": [
+    "hero-of-sparta-ii-vita v1.0.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-11-29T22:51:03+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "PSVHOSII2",
+    "name": "Hero of Sparta II",
+    "search_title": "Hero of Sparta II",
+    "version": "1.0.0",
+    "repo": "MetalSyntax/Hero-of-Sparta-II-vita",
+    "tag": "v1.0.0",
+    "asset": "heroofspartaii.vpk",
+    "url": "https://github.com/MetalSyntax/Hero-of-Sparta-II-vita/releases/download/v1.0.0/heroofspartaii.vpk",
+    "size": 2762566,
+    "sha256": "9438e97059b2f2e23389113adfd0af73fa6d9bbff1add962e3065e8caf88bf44",
+    "creator": "MetalSyntax"
+  }
+}
