@@ -16,9 +16,9 @@
   "v": "01.56",
   "vd": "2026-11-29",
   "sz": 48391635,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mmmerge-vita/77d980dbc2f3b52074c4949f23413638de0eb951296f8d02e3c3e44297325e31.png",
+  "ic": "https://archive.org/download/psvitaalive-mmmerge-vita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mmmerge-vita/948c7fad04181baf3cfff51af602ce253816e4b5b4d28ce5e75d906773010c12.png"
+    "https://archive.org/download/psvitaalive-mmmerge-vita/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:1382411724",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/sapouni/MMMerge-Vita/releases/download/v01.56/MMMerge-Vita-01.56.vpk",
+      "u": "https://archive.org/download/psvitaalive-mmmerge-vita/mmmerge-vita%20v01.56.vpk",
       "rec": true
     }
   ]
