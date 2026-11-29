@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/absvita/4035c1d4b8ea78dae62013bc65b91bf3d7e6b0265b783086c81d6b8e76f988a8.png": "shot_01.png"
   },
   "attempted": [
-    "absvita v0.1.2.vpk"
+    "absvita v0.1.2.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-11-29T20:59:30+00:00",
