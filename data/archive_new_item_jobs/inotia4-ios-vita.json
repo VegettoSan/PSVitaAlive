@@ -35,7 +35,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/inotia4-ios-vita/e160c86ac13c4d141a5b74580981c53d87a7758dc39f440b5fcb142e6b770577.png": "shot_02.png"
   },
   "attempted": [
-    "inotia4-ios-vita v0.2.vpk"
+    "inotia4-ios-vita v0.2.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-11-29T21:48:09+00:00",
