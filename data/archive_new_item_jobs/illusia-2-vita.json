@@ -35,7 +35,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/illusia-2-vita/429a5b63110ee801b261bb48ba4d60ae81a263a3c02cc4cc12475f4a0459ffa5.png": "shot_02.png"
   },
   "attempted": [
-    "illusia-2-vita v1.0.0.vpk"
+    "illusia-2-vita v1.0.0.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-11-29T21:31:46+00:00",
