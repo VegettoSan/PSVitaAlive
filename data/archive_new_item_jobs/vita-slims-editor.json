@@ -23,7 +23,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-slims-editor/2def6a146fcc353690c4c4015200aa41a36c985454f220ecdc273475782e3a17.png": "icon0.png"
   },
   "attempted": [
-    "vita-slims-editor v2.0.1.vpk"
+    "vita-slims-editor v2.0.1.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-11-29T20:50:20+00:00",
