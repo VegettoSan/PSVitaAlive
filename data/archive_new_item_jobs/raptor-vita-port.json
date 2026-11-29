@@ -38,7 +38,8 @@
     "raptor-vita-port Raptor-Vita-Port-1.5--caf80c71c1eca42d4e56616a.vpk",
     "icon0.png",
     "shot_01.png",
-    "shot_02.png"
+    "shot_02.png",
+    "SOURCES.txt"
   ],
   "status": "CREATING",
   "created_at": "2026-11-29T22:21:47+00:00",
