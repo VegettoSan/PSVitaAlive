@@ -489,6 +489,9 @@
     "BSHT00016": {
       "version": "1.0.3"
     },
+    "BSKY00001": {
+      "version": "1.0.1"
+    },
     "BSTONE012": {
       "version": "v0.5.1"
     },
@@ -731,6 +734,9 @@
     },
     "CSTMLIVEA": {
       "version": "v.1.0"
+    },
+    "CSTMQST01": {
+      "version": "1.01"
     },
     "CTCB00000": {
       "version": "v.1.0"
@@ -1980,6 +1986,9 @@
     "MLVITA002": {
       "version": "0.8.16"
     },
+    "MMVITA001": {
+      "version": "01.56"
+    },
     "MNRXMB001": {
       "version": "v.1.0"
     },
@@ -2526,8 +2535,17 @@
     "PSVGMV002": {
       "version": "0.4.0"
     },
+    "PSVGTRHE1": {
+      "version": "1.0.0"
+    },
+    "PSVGTRMA1": {
+      "version": "1.1.0"
+    },
     "PSVHOS001": {
       "version": "1.0"
+    },
+    "PSVHOSII2": {
+      "version": "1.0.0"
     },
     "PSVI4I001": {
       "version": "0.2"
@@ -2558,6 +2576,12 @@
     },
     "PSVRJR001": {
       "version": "1.2.0"
+    },
+    "PSVRS0009": {
+      "version": "1.0.0"
+    },
+    "PSVRS0010": {
+      "version": "1.0.0"
     },
     "PSVRT0001": {
       "version": "1.0.2"
@@ -2887,6 +2911,9 @@
       "version": "v.0.3"
     },
     "RUA103001": {
+      "version": "1.0"
+    },
+    "RUFFLELDR": {
       "version": "1.0"
     },
     "RVGL00001": {
@@ -3470,6 +3497,9 @@
     },
     "TWTC00001": {
       "version": "twitch"
+    },
+    "TWVT00001": {
+      "version": "0.9.1"
     },
     "TXTE00001": {
       "version": "v.1.1.1"
