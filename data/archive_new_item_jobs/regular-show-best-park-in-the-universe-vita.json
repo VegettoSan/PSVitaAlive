@@ -1,0 +1,56 @@
+{
+  "app_id": "regular-show-best-park-in-the-universe-vita",
+  "identifier": "psvitaalive-regular-show-best-park-in-the-universe-vita",
+  "source_url": "https://github.com/jwfeniello/regular-show-best-park-in-the-universe-vita/releases/download/v0.10/best_park_vita.vpk",
+  "files": {
+    "regular-show-best-park-in-the-universe-vita v0.10.vpk": {
+      "size": 2375925,
+      "md5": "eaa827bc968209c90e9ffeb219b8af8b",
+      "sha256": "f3d0bfdc8ad42bb1fabba9fbd4e2910f84df1d7cbd9f9cfb5dc570ff906c3f83"
+    },
+    "icon0.png": {
+      "size": 12338,
+      "md5": "86f412032000b3e1a63a32459d856e57",
+      "sha256": "7bc618abcaa0a24a9465df485c65d2b621ab23f6577cc8b4bda9a5da96cafd24"
+    },
+    "shot_01.png": {
+      "size": 256065,
+      "md5": "8d98c8b80927464b2e6e955dddccadcc",
+      "sha256": "6c1ac481089306e69954959b10019fdbcc01c78fbed916279c8dd2bbaf3e317b"
+    },
+    "shot_02.png": {
+      "size": 236589,
+      "md5": "653d4882ecad00e624e79fecc0211aa8",
+      "sha256": "13df69f9bca5ef48aa113c933c3b298e2f1db88aadd77bc9924def584ee08760"
+    },
+    "SOURCES.txt": {
+      "size": 1026,
+      "md5": "d108c85e252b6ac69e0376e78cfd170f",
+      "sha256": "5d1ad607508d4cf6b8a8c60193bd7aa20e754958ae62c2d79773805ea0ac47e9"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/regular-show-best-park-in-the-universe-vita/7bc618abcaa0a24a9465df485c65d2b621ab23f6577cc8b4bda9a5da96cafd24.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/regular-show-best-park-in-the-universe-vita/6c1ac481089306e69954959b10019fdbcc01c78fbed916279c8dd2bbaf3e317b.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/regular-show-best-park-in-the-universe-vita/13df69f9bca5ef48aa113c933c3b298e2f1db88aadd77bc9924def584ee08760.png": "shot_02.png"
+  },
+  "attempted": [
+    "regular-show-best-park-in-the-universe-vita v0.10.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-11-29T21:15:33+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "BPARK0001",
+    "name": "Best Park in the Universe",
+    "search_title": "Best Park in the Universe",
+    "version": "0.10",
+    "repo": "jwfeniello/regular-show-best-park-in-the-universe-vita",
+    "tag": "v0.10",
+    "asset": "best_park_vita.vpk",
+    "url": "https://github.com/jwfeniello/regular-show-best-park-in-the-universe-vita/releases/download/v0.10/best_park_vita.vpk",
+    "size": 2375925,
+    "sha256": "f3d0bfdc8ad42bb1fabba9fbd4e2910f84df1d7cbd9f9cfb5dc570ff906c3f83",
+    "creator": "jwfeniello"
+  }
+}
