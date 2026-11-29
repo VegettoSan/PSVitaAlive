@@ -17,9 +17,9 @@
   "v": "1.0",
   "vd": "2026-06-13",
   "sz": 2600757,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ruffleloader/f901ad822adcb758b3164a552ca7a36e588976336abd2beba443c57de32eda9e.png",
+  "ic": "https://archive.org/download/psvitaalive-ruffleloader/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ruffleloader/b4eb26dcdcf9a8f810668cfec7de33d83e608ab8aa75ae9b7de26c81efa00b70.png"
+    "https://archive.org/download/psvitaalive-ruffleloader/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:1268542358",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/KiddRwxSsj/ruffleloader/releases/download/1.0/RuffleLoader.vpk",
+      "u": "https://archive.org/download/psvitaalive-ruffleloader/ruffleloader%20v1.0.vpk",
       "rec": true
     }
   ]
