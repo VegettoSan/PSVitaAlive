@@ -144,6 +144,9 @@
     "AIRPRESSR": {
       "version": "v.1.0.0"
     },
+    "AIRV00001": {
+      "version": "1.01"
+    },
     "ALEX00001": {
       "version": "pk"
     },
@@ -659,6 +662,9 @@
     },
     "CLST00001": {
       "version": "1.0"
+    },
+    "COCKPIT01": {
+      "version": "1.04"
     },
     "CODVIT001": {
       "version": "1.02"
@@ -2526,6 +2532,9 @@
     "PSVELG001": {
       "version": "1.0.0"
     },
+    "PSVFEANOR": {
+      "version": "0.1.0"
+    },
     "PSVFGT001": {
       "version": "1.0.0"
     },
@@ -2540,6 +2549,9 @@
     },
     "PSVGTRMA1": {
       "version": "1.1.0"
+    },
+    "PSVHAWX01": {
+      "version": "1.0.0"
     },
     "PSVHOS001": {
       "version": "1.0"
@@ -2577,6 +2589,9 @@
     "PSVRJR001": {
       "version": "1.2.0"
     },
+    "PSVRRHD01": {
+      "version": "1.0.0"
+    },
     "PSVRS0009": {
       "version": "1.0.0"
     },
@@ -2606,6 +2621,9 @@
     },
     "PSVSIMSMD": {
       "version": "0.1"
+    },
+    "PSVSK0001": {
+      "version": "1.0"
     },
     "PSVSM0001": {
       "version": "1.0.3"
@@ -3567,6 +3585,9 @@
     "VCAM00001": {
       "version": "0.1"
     },
+    "VCEL00001": {
+      "version": "0.3.0"
+    },
     "VCID00001": {
       "version": "v.1.0"
     },
@@ -3818,6 +3839,9 @@
     },
     "VTCD00001": {
       "version": "v.1.5fix1"
+    },
+    "VTDY00001": {
+      "version": "1.0.4"
     },
     "VTFY00001": {
       "version": "0.1.0"
