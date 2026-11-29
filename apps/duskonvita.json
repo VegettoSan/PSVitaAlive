@@ -16,9 +16,9 @@
   "v": "0.9.1",
   "vd": "2026-11-28",
   "sz": 11891454,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/duskonvita/333bca95a1c0c32f2d9d2fd00bdb1f39812a39302ececfeba433da013d2092b0.png",
+  "ic": "https://archive.org/download/psvitaalive-duskonvita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/duskonvita/46e586937a96966b6d772d9beaf039988291ced80d9a9a577f399e5b5ed774b3.png"
+    "https://archive.org/download/psvitaalive-duskonvita/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:1430483889",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/NathanKneT/DuskOnVita/releases/download/v0.9.1/DuskOnVita.vpk",
+      "u": "https://archive.org/download/psvitaalive-duskonvita/duskonvita%20v0.9.1.vpk",
       "rec": true
     }
   ]

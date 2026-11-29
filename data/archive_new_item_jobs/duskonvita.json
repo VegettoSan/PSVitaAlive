@@ -34,7 +34,7 @@
     "shot_01.png",
     "SOURCES.txt"
   ],
-  "status": "CREATING",
+  "status": "PUBLISHED_VERIFIED",
   "created_at": "2026-11-29T22:36:05+00:00",
   "source_spec": {
     "automatic": true,
@@ -49,5 +49,6 @@
     "size": 11891454,
     "sha256": "dadc0a8cf7e4227ff850a217501568cdf889f6a73ba232a2c61f1cca26cad96b",
     "creator": "Nathan Rihet"
-  }
+  },
+  "completed_at": "2026-11-29T22:47:25+00:00"
 }
