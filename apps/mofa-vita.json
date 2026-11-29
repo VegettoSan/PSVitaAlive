@@ -14,10 +14,10 @@
     "adventure",
     "engine-port"
   ],
-  "v": "1.20",
-  "vd": "2026-11-18",
+  "v": "1.21",
+  "vd": "2026-11-29",
   "req": "A homebrew-enabled PS Vita and user-supplied supported Switch game data. The documented conversion workflow uses the BASE game, update 1.02 and Chengkong MOD RomFS, plus your own keys, firmware fonts and the separately required conversion tools. Follow the linked English guide for exact requirements.\nInstall the VPK and copy matching generated assets to ux0:data/WitchontheHolyNight/assets/. Version 1.20 requires regenerated assets. The documented current asset delivery is about 4.69 GiB; allow additional free space for installation and saves, and substantially more PC space for conversion.\nRuntime shader fallback uses an existing ur0:data/libshacccg.suprx (not included). A minimum supported firmware version is not specified by this submission. Installing the VPK alone is insufficient to play.",
-  "sz": 4939696,
+  "sz": 6703828,
   "st": "Verified",
   "ic": "https://archive.org/download/psvitaalive-mofa-vita/icon0.png",
   "ss": [
@@ -30,8 +30,8 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-mofa-vita/mofa-vita%20v1.20.vpk",
-      "sz": 4939696,
+      "u": "https://github.com/ATSPwang618/mofa-vita/releases/download/1.21/mofa-vita-1.21.vpk",
+      "sz": 6703828,
       "rec": true
     },
     {
