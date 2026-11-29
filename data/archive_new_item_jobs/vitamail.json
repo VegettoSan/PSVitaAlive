@@ -1,0 +1,56 @@
+{
+  "app_id": "vitamail",
+  "identifier": "psvitaalive-vitamail",
+  "source_url": "https://github.com/Windows98SE-dev/VitaMail/releases/download/v1.0.2/VitaMail.vpk",
+  "files": {
+    "vitamail v1.0.2.vpk": {
+      "size": 2278186,
+      "md5": "0e2098a41c8e7eeb715b78ee2f079bff",
+      "sha256": "823d066f780c32b91bb277c660371c96731576b8e2641a9510b12e950b2bff68"
+    },
+    "icon0.png": {
+      "size": 494,
+      "md5": "ab8002ffe1b9b027beceb705bbb67bc7",
+      "sha256": "7a4f7b46c2d7b6ec1121daa26cb2b7ae5fb99fa6d410d52b436442bcb3635955"
+    },
+    "shot_01.png": {
+      "size": 1523,
+      "md5": "3994826ea961a38859d2b39379735f97",
+      "sha256": "0ce6789ed4d517f5f8458b7f6b9aad0d0eaa106c58041c591273b7c0f24c7b07"
+    },
+    "shot_02.png": {
+      "size": 1381,
+      "md5": "b1b680a0e89e03418ed8a3eb87a2ef35",
+      "sha256": "c9faafea018a4719d4250f0832afa171639af0ea78e16be6fffcd9413045904a"
+    },
+    "SOURCES.txt": {
+      "size": 816,
+      "md5": "13a803a96aa0374ea1dba6d7c10f17c1",
+      "sha256": "7ad814d2eae09f23efacd73f95e6a6f9a16704252d16c8b555b82a00e5429bc8"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitamail/7a4f7b46c2d7b6ec1121daa26cb2b7ae5fb99fa6d410d52b436442bcb3635955.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitamail/0ce6789ed4d517f5f8458b7f6b9aad0d0eaa106c58041c591273b7c0f24c7b07.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitamail/c9faafea018a4719d4250f0832afa171639af0ea78e16be6fffcd9413045904a.png": "shot_02.png"
+  },
+  "attempted": [
+    "vitamail v1.0.2.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-11-29T19:56:12+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "VTML00001",
+    "name": "VitaMail",
+    "search_title": "VitaMail",
+    "version": "1.0.2",
+    "repo": "Windows98SE-dev/VitaMail",
+    "tag": "v1.0.2",
+    "asset": "VitaMail.vpk",
+    "url": "https://github.com/Windows98SE-dev/VitaMail/releases/download/v1.0.2/VitaMail.vpk",
+    "size": 2278186,
+    "sha256": "823d066f780c32b91bb277c660371c96731576b8e2641a9510b12e950b2bff68",
+    "creator": "Windows98SE-dev"
+  }
+}
