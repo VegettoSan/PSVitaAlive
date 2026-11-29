@@ -16,9 +16,9 @@
   "v": "2.2.1",
   "vd": "2026-10-31",
   "sz": 567336,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/leftseat/19a2b54f32aa76ad41ac699d0d7c5aca0ff36d0ca662c8ebb0dccc3fa5a236e7.png",
+  "ic": "https://archive.org/download/psvitaalive-leftseat/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/leftseat/d4d2c78f043ef1c5bdd6e94803f859fcf87f60e71a21d85ffa552430f4bb6621.png"
+    "https://archive.org/download/psvitaalive-leftseat/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:1428397948",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/Av8t4/Leftseat/releases/download/v2.2.1/leftseat.vpk",
+      "u": "https://archive.org/download/psvitaalive-leftseat/leftseat%20v2.2.1.vpk",
       "rec": true
     }
   ]

@@ -34,7 +34,7 @@
     "shot_01.png",
     "SOURCES.txt"
   ],
-  "status": "CREATING",
+  "status": "PUBLISHED_VERIFIED",
   "created_at": "2026-11-29T19:27:52+00:00",
   "source_spec": {
     "automatic": true,
@@ -49,5 +49,6 @@
     "size": 567336,
     "sha256": "668d45968d359a834dc6fac781611470716f50fdd0055cace4f2003a75d1e44b",
     "creator": "Kyle Knowles"
-  }
+  },
+  "completed_at": "2026-11-29T19:39:42+00:00"
 }
