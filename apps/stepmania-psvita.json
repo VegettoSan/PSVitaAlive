@@ -16,9 +16,9 @@
   "v": "b123",
   "vd": "2026-11-15",
   "sz": 43763397,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/stepmania-psvita/5c5f19e6b2554db06984eced1bef4a3c40848b275039fd86328b0b0c8bcc02b8.png",
+  "ic": "https://archive.org/download/psvitaalive-stepmania-psvita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/stepmania-psvita/53d2a448c2593eee42bc0ac5429ae38d792e08d9a1e2611ff3f26df03a87b4b0.png"
+    "https://archive.org/download/psvitaalive-stepmania-psvita/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:1412861960",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/LuckyI13I/stepmania-psvita/releases/download/b123/StepMania5-Vita50-b123.vpk",
+      "u": "https://archive.org/download/psvitaalive-stepmania-psvita/stepmania-psvita%20b123--60bcad77c43c4ab9840d8aa4.vpk",
       "rec": true
     }
   ]
