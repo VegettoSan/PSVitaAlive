@@ -1,0 +1,50 @@
+{
+  "app_id": "ps-rescue-app",
+  "identifier": "psvitaalive-ps-rescue-app",
+  "source_url": "https://github.com/disp06/ps-rescue-app/releases/download/v1.0.0/VitaBootDiag.vpk",
+  "files": {
+    "ps-rescue-app v1.0.0.vpk": {
+      "size": 95844,
+      "md5": "073569c7eff2506c7f6e60161f44766a",
+      "sha256": "e75bfd3877c6515a3d69ce70a4fce7d1e5d77c870b11be936e1ed4983106977b"
+    },
+    "icon0.png": {
+      "size": 1469,
+      "md5": "34598646a70819cab2be595ab73bc326",
+      "sha256": "52a90c9fbd9e7852d9e75f63af872ae15685169efe7dff2fd4f6d0fc660bfd08"
+    },
+    "shot_01.png": {
+      "size": 9797,
+      "md5": "48cf872602987885e87bfeb53e3a8485",
+      "sha256": "08fd543bb5c9c49aecb99122b9021432fd2e262e657d81c1c98facb7775890e0"
+    },
+    "SOURCES.txt": {
+      "size": 649,
+      "md5": "8fffc66ee226ded33293bd0f69099e01",
+      "sha256": "fdf0907309be2bc6cb4638c11e6a48027dbfabd84c30127a3837ea3a1f9077c9"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ps-rescue-app/52a90c9fbd9e7852d9e75f63af872ae15685169efe7dff2fd4f6d0fc660bfd08.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ps-rescue-app/08fd543bb5c9c49aecb99122b9021432fd2e262e657d81c1c98facb7775890e0.png": "shot_01.png"
+  },
+  "attempted": [
+    "ps-rescue-app v1.0.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-11-29T19:52:01+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "VBDG00001",
+    "name": "VitaBootDiag",
+    "search_title": "VitaBootDiag",
+    "version": "1.0.0",
+    "repo": "disp06/ps-rescue-app",
+    "tag": "v1.0.0",
+    "asset": "VitaBootDiag.vpk",
+    "url": "https://github.com/disp06/ps-rescue-app/releases/download/v1.0.0/VitaBootDiag.vpk",
+    "size": 95844,
+    "sha256": "e75bfd3877c6515a3d69ce70a4fce7d1e5d77c870b11be936e1ed4983106977b",
+    "creator": "disp06"
+  }
+}
