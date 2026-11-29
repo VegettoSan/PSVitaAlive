@@ -35,7 +35,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/shrek-kart-vita/b46dad688297940a0f9a237a6950afc7b308093d0a537542743583221870df18.png": "shot_02.png"
   },
   "attempted": [
-    "shrek-kart-vita v1.0.vpk"
+    "shrek-kart-vita v1.0.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-11-29T23:23:35+00:00",
