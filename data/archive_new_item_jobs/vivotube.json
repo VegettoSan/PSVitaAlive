@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vivotube/711a898232b46662d4706b518c56e89c1a3e582e39758914c1dc2593fa497ff2.png": "shot_01.png"
   },
   "attempted": [
-    "vivotube v1.3.4.vpk"
+    "vivotube v1.3.4.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-11-29T20:02:41+00:00",
