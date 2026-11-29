@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitacell/c428f0696725bdeb61266adddd0e5687ee62b539bb82a51137e4ed4effeb4d86.png": "shot_01.png"
   },
   "attempted": [
-    "vitacell v0.3.0.vpk"
+    "vitacell v0.3.0.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-11-29T22:30:17+00:00",
