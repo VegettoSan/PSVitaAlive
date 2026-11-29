@@ -1,0 +1,50 @@
+{
+  "app_id": "absvita",
+  "identifier": "psvitaalive-absvita",
+  "source_url": "https://github.com/DarthTigerson/ABSvita/releases/download/v0.1.2/ABSvita.vpk",
+  "files": {
+    "absvita v0.1.2.vpk": {
+      "size": 1948819,
+      "md5": "e376ee5f2a29167141f65e9434727a21",
+      "sha256": "358d7d6515f88f5c871e63397b6aafb52b7fc7a4fb3ee37c4ce4359dac1279d7"
+    },
+    "icon0.png": {
+      "size": 1789,
+      "md5": "51d9c93620faf3aaa5ca00cbec6a15e0",
+      "sha256": "ec4c23d615a29252ded4e283356cf49467984d4a5c956aba5a44bfa06749c371"
+    },
+    "shot_01.png": {
+      "size": 10180,
+      "md5": "424b0623967242166cdfdf38c8ce03a8",
+      "sha256": "4035c1d4b8ea78dae62013bc65b91bf3d7e6b0265b783086c81d6b8e76f988a8"
+    },
+    "SOURCES.txt": {
+      "size": 638,
+      "md5": "e2283dcbc4451b7749e791878e43bd1b",
+      "sha256": "ef2430f94e35db1b51c982aea0966342d0900676b35ed6eb4901e53de9aea1be"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/absvita/ec4c23d615a29252ded4e283356cf49467984d4a5c956aba5a44bfa06749c371.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/absvita/4035c1d4b8ea78dae62013bc65b91bf3d7e6b0265b783086c81d6b8e76f988a8.png": "shot_01.png"
+  },
+  "attempted": [
+    "absvita v0.1.2.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-11-29T20:59:30+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "ABSV00001",
+    "name": "ABSvita",
+    "search_title": "ABSvita",
+    "version": "0.1.2",
+    "repo": "DarthTigerson/ABSvita",
+    "tag": "v0.1.2",
+    "asset": "ABSvita.vpk",
+    "url": "https://github.com/DarthTigerson/ABSvita/releases/download/v0.1.2/ABSvita.vpk",
+    "size": 1948819,
+    "sha256": "358d7d6515f88f5c871e63397b6aafb52b7fc7a4fb3ee37c4ce4359dac1279d7",
+    "creator": "Thomas Bonnici"
+  }
+}
