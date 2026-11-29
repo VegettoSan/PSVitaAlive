@@ -36,6 +36,11 @@ class ImportTests(unittest.TestCase):
         self.release={"draft":False,"prerelease":False,"tag_name":"v1.0",
                       "published_at":"2020-01-01T00:00:00Z","assets":[self.asset]}
 
+    def test_release_version_label_preserves_non_numeric_tags(self):
+        for tag, expected in (("VPK", "VPK"), ("v1.0", "1.0"), ("V2", "2"),
+                              ("Vita", "Vita"), ("Final", "Final"), ("v0.1.49", "0.1.49")):
+            self.assertEqual(imp.release_version_label(tag), expected)
+
     def test_automatic_policy_allows_ten_but_keeps_hard_bounds(self):
         for new, checks in ((1, 1), (5, 20), (10, 20), (10, 30)):
             imp.validate_automatic_limits({"max_new": new, "max_checks": checks})
