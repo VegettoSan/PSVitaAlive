@@ -16,9 +16,9 @@
   "v": "C2-Vita-v.1.1",
   "vd": "2026-11-18",
   "sz": 8971426,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/c2-vita/3b17adb0e7a81bcc34507e60013f6df24a27546c923755e0a8d486655bd47920.png",
+  "ic": "https://archive.org/download/psvitaalive-c2-vita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/c2-vita/20d141ed3e47de9287e176d6e927880a492bff858959089f37071caf2bb03607.png"
+    "https://archive.org/download/psvitaalive-c2-vita/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:1450137886",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/Paxrisen/C2-Vita/releases/download/C2-Vita-v.1.1/C2-Vita_1.1.vpk",
+      "u": "https://archive.org/download/psvitaalive-c2-vita/c2-vita%20C2-Vita-v.1.1--2cf70c81266d0c7b501a5533.vpk",
       "rec": true
     }
   ]
