@@ -1,0 +1,56 @@
+{
+  "app_id": "dqiv-vita",
+  "identifier": "psvitaalive-dqiv-vita",
+  "source_url": "https://github.com/frangarcj/dqiv_vita/releases/download/v1.0.0/dqivn.vpk",
+  "files": {
+    "dqiv-vita v1.0.0.vpk": {
+      "size": 1554246,
+      "md5": "f473a53ccff20d8b77a6131309ee23c8",
+      "sha256": "252d50b9aa913b4f137f8ea8900c88dfa835b6113690d3d0f3c52720a46391d5"
+    },
+    "icon0.png": {
+      "size": 15128,
+      "md5": "35453fbe30b8d709b24e68e3e9ed903f",
+      "sha256": "23b0d78942b4b0e49bac2bbafd78f56bd79377aa2932f9fe96c9b34a36d39fe2"
+    },
+    "shot_01.png": {
+      "size": 106088,
+      "md5": "87a0e3795c22bc726aac10223843ed1b",
+      "sha256": "7903fe4a433cde15f6f0e3d22ef15637591e3ff73836a86a3ea1706eb18fe3ae"
+    },
+    "shot_02.png": {
+      "size": 56910,
+      "md5": "f177472b45e64808f2ab49e4d0ac4db5",
+      "sha256": "834fc0b8f8e63604aedf36180f4e66b6541f0849479bbca997ab09e8a851569c"
+    },
+    "SOURCES.txt": {
+      "size": 802,
+      "md5": "a45fa5d533f03fc47c7cf6393088e2d7",
+      "sha256": "24a2e495f02b011e193eca1de9ddd5da1eef3a97b9798caf568dd864b1b4e1bb"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dqiv-vita/23b0d78942b4b0e49bac2bbafd78f56bd79377aa2932f9fe96c9b34a36d39fe2.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dqiv-vita/7903fe4a433cde15f6f0e3d22ef15637591e3ff73836a86a3ea1706eb18fe3ae.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dqiv-vita/834fc0b8f8e63604aedf36180f4e66b6541f0849479bbca997ab09e8a851569c.png": "shot_02.png"
+  },
+  "attempted": [
+    "dqiv-vita v1.0.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-11-29T21:29:28+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "DQIVN0001",
+    "name": "Dragon Quest IV",
+    "search_title": "Dragon Quest IV",
+    "version": "1.0.0",
+    "repo": "frangarcj/dqiv_vita",
+    "tag": "v1.0.0",
+    "asset": "dqivn.vpk",
+    "url": "https://github.com/frangarcj/dqiv_vita/releases/download/v1.0.0/dqivn.vpk",
+    "size": 1554246,
+    "sha256": "252d50b9aa913b4f137f8ea8900c88dfa835b6113690d3d0f3c52720a46391d5",
+    "creator": "frangarcj"
+  }
+}
