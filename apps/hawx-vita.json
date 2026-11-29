@@ -16,10 +16,10 @@
   "v": "1.0.0",
   "vd": "2026-11-10",
   "sz": 2074583,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/hawx-vita/cb13454cd59f84d3902ad0f20bd07893a9e49c268e0154edc6e04828b4803c7e.png",
+  "ic": "https://archive.org/download/psvitaalive-hawx-vita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/hawx-vita/228d56637186e144120a1b75c1d4f24733ef289641630ecd765c8a9f623edb89.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/hawx-vita/1697bef2f6c40c202fc7824d5dff712b457ce7f15b40b4abfac71deacfbabc05.png"
+    "https://archive.org/download/psvitaalive-hawx-vita/shot_01.png",
+    "https://archive.org/download/psvitaalive-hawx-vita/shot_02.png"
   ],
   "sn": "Orbit",
   "si": "gh:1452884264",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/MetalSyntax/HAWX-vita/releases/download/v1.0.0/hawx.vpk",
+      "u": "https://archive.org/download/psvitaalive-hawx-vita/hawx-vita%20v1.0.0.vpk",
       "rec": true
     }
   ]
