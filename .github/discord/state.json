@@ -627,6 +627,9 @@
     "CIRCDUDE1": {
       "version": "v.2.6.6"
     },
+    "CIV200002": {
+      "version": "C2-Vita-v.1.1"
+    },
     "CLEAN0000": {
       "version": "1.18"
     },
@@ -1284,6 +1287,9 @@
     "GITS00001": {
       "version": "1.0"
     },
+    "GLCH00004": {
+      "version": "1.1"
+    },
     "GMCA00001": {
       "version": "1.5.0"
     },
@@ -1412,6 +1418,9 @@
     },
     "HEMAN0001": {
       "version": "1.0"
+    },
+    "HERM00002": {
+      "version": "1.0.0"
     },
     "HERMES001": {
       "version": "v.1.10"
@@ -1638,6 +1647,9 @@
     "KHDD00358": {
       "version": "1.2.1"
     },
+    "KICK00001": {
+      "version": "kick"
+    },
     "KKRBROCRO": {
       "version": "v.1.0"
     },
@@ -1817,6 +1829,9 @@
     },
     "MASSEFFEC": {
       "version": "v.1.0"
+    },
+    "MAVT00001": {
+      "version": "1.1.0"
     },
     "MAXP00000": {
       "version": "r4"
@@ -3351,6 +3366,9 @@
     "TWOM00000": {
       "version": "v.1.0"
     },
+    "TWTC00001": {
+      "version": "twitch"
+    },
     "TXTE00001": {
       "version": "v.1.1.1"
     },
@@ -3407,6 +3425,9 @@
     },
     "VALHEARTS": {
       "version": "v.1.1.1"
+    },
+    "VBDG00001": {
+      "version": "1.0.0"
     },
     "VBRIGHTTL": {
       "version": "v.4.2"
@@ -3570,6 +3591,9 @@
     "VITBOGGLE": {
       "version": "v.ita"
     },
+    "VIVO00001": {
+      "version": "1.3.4"
+    },
     "VLLY22132": {
       "version": "v.1.0.1"
     },
@@ -3666,6 +3690,9 @@
     "VTHT52118": {
       "version": "v.1.07"
     },
+    "VTML00001": {
+      "version": "1.0.2"
+    },
     "VTMN00001": {
       "version": "v.1.0"
     },
@@ -3674,6 +3701,9 @@
     },
     "VTSOKOBAN": {
       "version": "02-11-25"
+    },
+    "VTTB00001": {
+      "version": "1.0.0"
     },
     "VTUB00001": {
       "version": "2.0"
