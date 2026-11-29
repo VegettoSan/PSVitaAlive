@@ -1,0 +1,50 @@
+{
+  "app_id": "ruffleloader",
+  "identifier": "psvitaalive-ruffleloader",
+  "source_url": "https://github.com/KiddRwxSsj/ruffleloader/releases/download/1.0/RuffleLoader.vpk",
+  "files": {
+    "ruffleloader v1.0.vpk": {
+      "size": 2600757,
+      "md5": "fc7b3ed88c0707825cebc26af7659511",
+      "sha256": "649a5f93245fec527ed4b9d49b765ddd25cf46b82efb7014da1f2ff947c33eb5"
+    },
+    "icon0.png": {
+      "size": 3965,
+      "md5": "8fe333d9728662d53c9a190f23452bc7",
+      "sha256": "f901ad822adcb758b3164a552ca7a36e588976336abd2beba443c57de32eda9e"
+    },
+    "shot_01.png": {
+      "size": 19718,
+      "md5": "f7e55c88e3fc0394333a447c5d4d5eb6",
+      "sha256": "b4eb26dcdcf9a8f810668cfec7de33d83e608ab8aa75ae9b7de26c81efa00b70"
+    },
+    "SOURCES.txt": {
+      "size": 651,
+      "md5": "f1262da46d5e6818703e8188f17e2fd3",
+      "sha256": "8feae42b340c6e5e3042e45525970ec43ff94be0e3f339da6b952243b7658ae7"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ruffleloader/f901ad822adcb758b3164a552ca7a36e588976336abd2beba443c57de32eda9e.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ruffleloader/b4eb26dcdcf9a8f810668cfec7de33d83e608ab8aa75ae9b7de26c81efa00b70.png": "shot_01.png"
+  },
+  "attempted": [
+    "ruffleloader v1.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-11-29T23:22:17+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "RUFFLELDR",
+    "name": "RuffleLoader",
+    "search_title": "RuffleLoader",
+    "version": "1.0",
+    "repo": "KiddRwxSsj/ruffleloader",
+    "tag": "1.0",
+    "asset": "RuffleLoader.vpk",
+    "url": "https://github.com/KiddRwxSsj/ruffleloader/releases/download/1.0/RuffleLoader.vpk",
+    "size": 2600757,
+    "sha256": "649a5f93245fec527ed4b9d49b765ddd25cf46b82efb7014da1f2ff947c33eb5",
+    "creator": "KiddRwxSsj"
+  }
+}
