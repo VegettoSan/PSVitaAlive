@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/air-vita/1c7cde0895e732858bef8af8aa31fb6e107abb791791306664a1467875f28580.png": "shot_01.png"
   },
   "attempted": [
-    "air-vita v1.01.vpk"
+    "air-vita v1.01.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-11-29T23:30:32+00:00",
