@@ -16,9 +16,9 @@
   "v": "1.0.0",
   "vd": "2026-11-24",
   "sz": 95844,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ps-rescue-app/52a90c9fbd9e7852d9e75f63af872ae15685169efe7dff2fd4f6d0fc660bfd08.png",
+  "ic": "https://archive.org/download/psvitaalive-ps-rescue-app/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ps-rescue-app/08fd543bb5c9c49aecb99122b9021432fd2e262e657d81c1c98facb7775890e0.png"
+    "https://archive.org/download/psvitaalive-ps-rescue-app/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:1464329412",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/disp06/ps-rescue-app/releases/download/v1.0.0/VitaBootDiag.vpk",
+      "u": "https://archive.org/download/psvitaalive-ps-rescue-app/ps-rescue-app%20v1.0.0.vpk",
       "rec": true
     }
   ]
