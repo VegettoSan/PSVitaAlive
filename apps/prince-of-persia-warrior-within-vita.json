@@ -16,10 +16,10 @@
   "v": "1.1.1",
   "vd": "2026-11-26",
   "sz": 3515735,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/prince-of-persia-warrior-within-vita/93c0df7ba002db6b564e9bf5448d9f83cac6312ce7981665caf49d9c91cc0178.png",
+  "ic": "https://archive.org/download/psvitaalive-prince-of-persia-warrior-within-vita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/prince-of-persia-warrior-within-vita/2d95acffa4e08a07d48e4a251c782995bde454e44861198211a4ee59f6cb9b0d.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/prince-of-persia-warrior-within-vita/ed3bc7fcf378ca04c58a590f5bd279b86718eaf5dc6d2e34f29d7d2c239f6f32.png"
+    "https://archive.org/download/psvitaalive-prince-of-persia-warrior-within-vita/shot_01.png",
+    "https://archive.org/download/psvitaalive-prince-of-persia-warrior-within-vita/shot_02.png"
   ],
   "sn": "Orbit",
   "si": "gh:1446460555",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/MetalSyntax/Prince-of-Persia-Warrior-Within-vita/releases/download/v1.1.1/princeofpersiawarriorwithin.vpk",
+      "u": "https://archive.org/download/psvitaalive-prince-of-persia-warrior-within-vita/prince-of-persia-warrior-within-vita%20v1.1.1.vpk",
       "rec": true
     }
   ]
