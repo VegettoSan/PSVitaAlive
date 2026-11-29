@@ -16,10 +16,10 @@
   "v": "1.0.0",
   "vd": "2026-11-10",
   "sz": 1724096,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/real-soccer-2009-vita/5259db867c60dfcedd61cdd7e8e7a8f1dee90d455670ae72afa901c6c71f5ac7.png",
+  "ic": "https://archive.org/download/psvitaalive-real-soccer-2009-vita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/real-soccer-2009-vita/d87817d7ae8b0cead30e874d51d788c3acb96fb5a7035a4eeb5604789de6de88.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/real-soccer-2009-vita/aa43d7f6babb4ecd75ce52c850cdddf20bd322becbc03cd5e2a632412787aa87.png"
+    "https://archive.org/download/psvitaalive-real-soccer-2009-vita/shot_01.png",
+    "https://archive.org/download/psvitaalive-real-soccer-2009-vita/shot_02.png"
   ],
   "sn": "Orbit",
   "si": "gh:1449050855",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/MetalSyntax/Real-Soccer-2009-vita/releases/download/v1.0.0/realsoccer09.vpk",
+      "u": "https://archive.org/download/psvitaalive-real-soccer-2009-vita/real-soccer-2009-vita%20v1.0.0.vpk",
       "rec": true
     }
   ]
