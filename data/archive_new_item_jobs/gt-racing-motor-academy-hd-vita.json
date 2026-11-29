@@ -1,0 +1,56 @@
+{
+  "app_id": "gt-racing-motor-academy-hd-vita",
+  "identifier": "psvitaalive-gt-racing-motor-academy-hd-vita",
+  "source_url": "https://github.com/MetalSyntax/GT-Racing-Motor-Academy-HD-vita/releases/download/v1.1.0/gtracingmotoracademyhd.vpk",
+  "files": {
+    "gt-racing-motor-academy-hd-vita v1.1.0.vpk": {
+      "size": 1924475,
+      "md5": "d634d916364e679f21a47527c67fffdb",
+      "sha256": "eec065f622a010c8e43bf7d8c63296c2169b24afc7a4ca576d46ffe8be7daa0b"
+    },
+    "icon0.png": {
+      "size": 8754,
+      "md5": "b9e5dc51a70700ac3abc7c362440c0bb",
+      "sha256": "4c560639264d5c55f285f59ce14d40c141b51fd9c1a00c1cc51cccbcc02d4a9d"
+    },
+    "shot_01.png": {
+      "size": 145380,
+      "md5": "730af2af666ee3cdfd01c464b49aee8e",
+      "sha256": "9d85805048bfc6bbd20f881ff6d121cae940457b988f084ddc7a70b58f6b5e40"
+    },
+    "shot_02.png": {
+      "size": 127267,
+      "md5": "7de1a062a7e56891f41b0146ea3c0476",
+      "sha256": "0e0d9abaedefa7547a5d05e269bd96721dbf5f35ec40b61163b9c96cf490b73b"
+    },
+    "SOURCES.txt": {
+      "size": 970,
+      "md5": "d4d1d8e141068c642da08049fe3affa5",
+      "sha256": "4cb0bcc308622f8bd66d17b852e1851b1d1233cbaa910cef8e456a44f1a363fc"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gt-racing-motor-academy-hd-vita/4c560639264d5c55f285f59ce14d40c141b51fd9c1a00c1cc51cccbcc02d4a9d.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gt-racing-motor-academy-hd-vita/9d85805048bfc6bbd20f881ff6d121cae940457b988f084ddc7a70b58f6b5e40.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gt-racing-motor-academy-hd-vita/0e0d9abaedefa7547a5d05e269bd96721dbf5f35ec40b61163b9c96cf490b73b.png": "shot_02.png"
+  },
+  "attempted": [
+    "gt-racing-motor-academy-hd-vita v1.1.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-11-29T22:43:58+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "PSVGTRMA1",
+    "name": "GT Racing Motor Academy HD",
+    "search_title": "GT Racing Motor Academy HD",
+    "version": "1.1.0",
+    "repo": "MetalSyntax/GT-Racing-Motor-Academy-HD-vita",
+    "tag": "v1.1.0",
+    "asset": "gtracingmotoracademyhd.vpk",
+    "url": "https://github.com/MetalSyntax/GT-Racing-Motor-Academy-HD-vita/releases/download/v1.1.0/gtracingmotoracademyhd.vpk",
+    "size": 1924475,
+    "sha256": "eec065f622a010c8e43bf7d8c63296c2169b24afc7a4ca576d46ffe8be7daa0b",
+    "creator": "MetalSyntax"
+  }
+}
