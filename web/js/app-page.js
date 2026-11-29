@@ -5,7 +5,7 @@
 
 function getTitleIdFromUrl() {
     const params = new URLSearchParams(window.location.search);
-    return params.get("title_id");
+    return (params.get("title_id") || "").trim().toUpperCase();
 }
 
 function displayValue(value, fallback = "Not available") {
@@ -363,9 +363,15 @@ function renderApplication(app, authors, category) {
     document.getElementById("app-content").hidden = false;
 }
 
-function showApplicationError() {
+function showApplicationError(kind = "missing") {
     document.getElementById("app-loading").hidden = true;
-    document.getElementById("app-error").hidden = false;
+    const panel = document.getElementById("app-error");
+    panel.querySelector("h1").textContent = kind === "load"
+        ? "Could not load current catalog" : "Application not found";
+    panel.querySelector("p").textContent = kind === "load"
+        ? "The latest catalog could not be checked. Please try again."
+        : "The requested application could not be found in the current catalog.";
+    panel.hidden = false;
 }
 
 async function initApplicationPage() {
@@ -378,10 +384,8 @@ async function initApplicationPage() {
             return;
         }
 
-        await loadVitaHubData();
-
         const app =
-            getAppByTitleId(titleId);
+            await findCurrentAppByTitleId(titleId);
 
         if (!app) {
             console.error(
@@ -419,7 +423,7 @@ async function initApplicationPage() {
             error
         );
 
-        showApplicationError();
+        showApplicationError("load");
     }
 }
 
