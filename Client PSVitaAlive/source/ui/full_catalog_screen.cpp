@@ -9076,10 +9076,24 @@ struct AsyncInstallProbe {
 };
 AsyncInstallProbe gAsyncInstallProbe;
 
+// Vita kernel errors are most useful in hexadecimal (SDK error constants).
+void logInstallProbeError(const char* operation, int rc) {
+    char message[128]{};
+    sceClibSnprintf(message, sizeof(message),
+        "[InstallStatusWorker] %s failed rc=0x%08X; passive cache only",
+        operation, static_cast<unsigned>(rc));
+    diagnostics::log(message);
+}
+
 int asyncInstallProbeWorker(SceSize, void*) {
     auto& p = gAsyncInstallProbe;
+    bool firstProbe = true;
     while (!p.stop.load(std::memory_order_acquire)) {
-        if (sceKernelWaitSema(p.wake, 1, nullptr) < 0) break;
+        const int waitRc = sceKernelWaitSema(p.wake, 1, nullptr);
+        if (waitRc < 0) {
+            logInstallProbeError("sceKernelWaitSema", waitRc);
+            break;
+        }
         if (p.stop.load(std::memory_order_acquire)) break;
         if (p.slot.load(std::memory_order_acquire) != InstallProbeSlot::Pending) continue;
         const uint64_t begin = sceKernelGetProcessTimeWide();
@@ -9087,8 +9101,10 @@ int asyncInstallProbeWorker(SceSize, void*) {
         p.checkedMs = sceKernelGetProcessTimeWide() / 1000ULL;
         const uint64_t elapsedMs = p.checkedMs - begin / 1000ULL;
         // Separate worker telemetry from QueueUiPerf (which measures UI stalls).
-        if (elapsedMs >= 100)
-            diagnostics::log("[InstallStatusWorker] probe_ms=" + std::to_string(elapsedMs) + " title_id=" + p.tid);
+        if (firstProbe || elapsedMs >= 100)
+            diagnostics::log("[InstallStatusWorker] probe_ms=" + std::to_string(elapsedMs) +
+                             " title_id=" + p.tid + (firstProbe ? " first=1" : ""));
+        firstProbe = false;
         p.slot.store(InstallProbeSlot::Ready, std::memory_order_release);
     }
     return 0;
@@ -9101,19 +9117,28 @@ void startAsyncInstallProbe() {
     p.slot.store(InstallProbeSlot::Empty, std::memory_order_relaxed);
     p.wake = sceKernelCreateSema("PSVAInstallProbeWake", 0, 0, 1, nullptr);
     if (p.wake < 0) {
-        diagnostics::log("[InstallStatusWorker] semaphore unavailable; passive cache only");
+        logInstallProbeError("sceKernelCreateSema", p.wake);
         return;
     }
+    // Match the already hardware-tested UX0 snapshot worker priority.
+    // 0x10000120 failed on hardware; the previous combined error hid the cause.
     p.thread = sceKernelCreateThread("PSVAInstallProbe", asyncInstallProbeWorker,
-        0x10000120, 32 * 1024, 0, 0, nullptr);
-    if (p.thread < 0 || sceKernelStartThread(p.thread, 0, nullptr) < 0) {
-        if (p.thread >= 0) sceKernelDeleteThread(p.thread);
+        0x10000110, 32 * 1024, 0, 0, nullptr);
+    if (p.thread < 0) {
+        logInstallProbeError("sceKernelCreateThread", p.thread);
+        sceKernelDeleteSema(p.wake);
+        p.wake = -1;
+        return;
+    }
+    const int startRc = sceKernelStartThread(p.thread, 0, nullptr);
+    if (startRc < 0) {
+        logInstallProbeError("sceKernelStartThread", startRc);
+        sceKernelDeleteThread(p.thread);
         sceKernelDeleteSema(p.wake);
         p.thread = p.wake = -1;
-        diagnostics::log("[InstallStatusWorker] start failed; passive cache only");
         return;
     }
-    diagnostics::log("[InstallStatusWorker] started single-flight stack=32768");
+    diagnostics::log("[InstallStatusWorker] started single-flight stack=32768 priority=0x10000110");
 }
 
 void stopAsyncInstallProbe() {
@@ -9289,8 +9314,11 @@ void FullCatalogScreen::refreshVisibleQueueInstallStatus() {
     p.key=installProbeKey(p.tid,p.version,p.dataRevision);
     p.requestEpoch=p.epoch;
     p.slot.store(InstallProbeSlot::Pending,std::memory_order_release);
-    if(sceKernelSignalSema(p.wake,1)<0)
+    const int signalRc = sceKernelSignalSema(p.wake,1);
+    if(signalRc<0) {
+        logInstallProbeError("sceKernelSignalSema", signalRc);
         p.slot.store(InstallProbeSlot::Empty,std::memory_order_release);
+    }
 }
 
 void FullCatalogScreen::invalidateInstallStatus(const std::string& titleId) {
