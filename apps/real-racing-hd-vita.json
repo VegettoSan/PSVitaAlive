@@ -16,10 +16,10 @@
   "v": "1.0.0",
   "vd": "2026-11-10",
   "sz": 2354768,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/real-racing-hd-vita/6fe4d125a43ac618773c86c77200cc841e4166c98ac71f5bcf3379b94f057a2a.png",
+  "ic": "https://archive.org/download/psvitaalive-real-racing-hd-vita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/real-racing-hd-vita/21c26ba0f934b110cfeaea824b48959ff01340308016efe9383a46005cf872cd.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/real-racing-hd-vita/c95065f54a788672d5abbede69a79dc498f3f1a85b5f11f022e99abad21faaf5.png"
+    "https://archive.org/download/psvitaalive-real-racing-hd-vita/shot_01.png",
+    "https://archive.org/download/psvitaalive-real-racing-hd-vita/shot_02.png"
   ],
   "sn": "Orbit",
   "si": "gh:1452879487",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/MetalSyntax/Real-Racing-HD-vita/releases/download/v1.0.0/realracinghd.vpk",
+      "u": "https://archive.org/download/psvitaalive-real-racing-hd-vita/real-racing-hd-vita%20v1.0.0.vpk",
       "rec": true
     }
   ]
