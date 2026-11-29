@@ -35,7 +35,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitamail/c9faafea018a4719d4250f0832afa171639af0ea78e16be6fffcd9413045904a.png": "shot_02.png"
   },
   "attempted": [
-    "vitamail v1.0.2.vpk"
+    "vitamail v1.0.2.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-11-29T19:56:12+00:00",
