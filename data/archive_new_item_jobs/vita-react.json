@@ -1,0 +1,50 @@
+{
+  "app_id": "vita-react",
+  "identifier": "psvitaalive-vita-react",
+  "source_url": "https://github.com/Freakler/vita-reAct/releases/download/v0.80/reAct_v080.vpk",
+  "files": {
+    "vita-react v0.80.vpk": {
+      "size": 189217,
+      "md5": "54ee75fca93a11ef5794e029a09832b1",
+      "sha256": "530ea9c315e51a950a20edf537560adc6f454ffd872a017049b9c625e4ea0d3f"
+    },
+    "icon0.png": {
+      "size": 221,
+      "md5": "c86d4509419c936197573de3f83a7e81",
+      "sha256": "bea7d15a1c524d480ab51902480bf9c699da67588a2887addad700a60e54cacb"
+    },
+    "shot_01.png": {
+      "size": 164157,
+      "md5": "e919f72d71ff3d7be809307acdc28971",
+      "sha256": "69528e414be8688bfe1ea8260c00c23b133f3e8551711f276bc696f91966e645"
+    },
+    "SOURCES.txt": {
+      "size": 630,
+      "md5": "db0eab922b1ffd903370556ad7b8ea6e",
+      "sha256": "aae7b54c27e306cc2f627f076550ae115e043d6a1c783d0b1a3f9d519221f709"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-react/bea7d15a1c524d480ab51902480bf9c699da67588a2887addad700a60e54cacb.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-react/69528e414be8688bfe1ea8260c00c23b133f3e8551711f276bc696f91966e645.png": "shot_01.png"
+  },
+  "attempted": [
+    "vita-react v0.80.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-11-29T22:10:23+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "REACT0000",
+    "name": "reAct",
+    "search_title": "reAct",
+    "version": "0.80",
+    "repo": "Freakler/vita-reAct",
+    "tag": "v0.80",
+    "asset": "reAct_v080.vpk",
+    "url": "https://github.com/Freakler/vita-reAct/releases/download/v0.80/reAct_v080.vpk",
+    "size": 189217,
+    "sha256": "530ea9c315e51a950a20edf537560adc6f454ffd872a017049b9c625e4ea0d3f",
+    "creator": "Freakler"
+  }
+}
