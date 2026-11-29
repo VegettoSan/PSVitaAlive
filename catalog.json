@@ -274,10 +274,10 @@
     "v": "PK",
     "vd": "2026-11-29",
     "sz": 2409924,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/reckless-racing-2-android-port-for-psvita/3f6cf3e2ad6170b26019342e7501c29cecbc221572b79d4de15f1a168c6dabc7.png",
+    "ic": "https://archive.org/download/psvitaalive-reckless-racing-2-android-port-for-psvita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/reckless-racing-2-android-port-for-psvita/30ab53d41ab93c5d6443aa289f3ed2dfa72537097b4971126936c977d4a0353e.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/reckless-racing-2-android-port-for-psvita/4a734d4e7d9b76110da9952c1efd9b5ea8fdc7787dd47714c4c742da4b808202.png"
+      "https://archive.org/download/psvitaalive-reckless-racing-2-android-port-for-psvita/shot_01.png",
+      "https://archive.org/download/psvitaalive-reckless-racing-2-android-port-for-psvita/shot_02.png"
     ],
     "sn": "Orbit",
     "si": "gh:1477010494",
@@ -292,7 +292,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Giancaldo/Reckless-Racing-2---Android-Port-for-PSVita/releases/download/VPK/reckless_racing_2-latest.vpk",
+        "u": "https://archive.org/download/psvitaalive-reckless-racing-2-android-port-for-psvita/reckless-racing-2-android-port-for-psvita%20PK--fcab7fcc2b4cffd9bb45003b.vpk",
         "rec": true
       }
     ]
@@ -5823,10 +5823,10 @@
     "v": "1.1.0",
     "vd": "2026-11-11",
     "sz": 3452864,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/blades-of-fury-vita/fc76dfc6621a4d2eebeedfe4a7c37b116d14d2ca56e12897eddda261d6435785.png",
+    "ic": "https://archive.org/download/psvitaalive-blades-of-fury-vita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/blades-of-fury-vita/0637deb72939501d0b63e6a23d58ca95c860dae9f9e8b226dea30c71b0748964.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/blades-of-fury-vita/c3dac71ba09b22283ff2df2b50f12656e36b7cd666920222c47efbf042a29d62.png"
+      "https://archive.org/download/psvitaalive-blades-of-fury-vita/shot_01.png",
+      "https://archive.org/download/psvitaalive-blades-of-fury-vita/shot_02.png"
     ],
     "sn": "Orbit",
     "si": "gh:1426476504",
@@ -5841,7 +5841,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/MetalSyntax/Blades-of-Fury-vita/releases/download/v1.1.0/bladesoffury.vpk",
+        "u": "https://archive.org/download/psvitaalive-blades-of-fury-vita/blades-of-fury-vita%20v1.1.0.vpk",
         "rec": true
       }
     ]
@@ -6897,10 +6897,10 @@
     "v": "1.0.0",
     "vd": "2026-11-06",
     "sz": 3153327,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/asphalt-4-elite-racing-vita/eb76d0518dc2baad86ebd87b73f6d213ae5862ae9ba0b6223f8baf4896096e17.png",
+    "ic": "https://archive.org/download/psvitaalive-asphalt-4-elite-racing-vita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/asphalt-4-elite-racing-vita/3f80a0cdaf9ee5ccf1caf07d12fbf59c9094696da5a8bdc40515d9c8a15cc6f7.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/asphalt-4-elite-racing-vita/08e41b15f3155a6ee04acea86c7d9dbe8de9e7e9f19e9bbfff7ecb91c81cebd5.png"
+      "https://archive.org/download/psvitaalive-asphalt-4-elite-racing-vita/shot_01.png",
+      "https://archive.org/download/psvitaalive-asphalt-4-elite-racing-vita/shot_02.png"
     ],
     "sn": "Orbit",
     "si": "gh:1448804034",
@@ -6915,7 +6915,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/MetalSyntax/Asphalt-4-Elite-Racing-vita/releases/download/v1.0.0/asphalt4eliteracing.vpk",
+        "u": "https://archive.org/download/psvitaalive-asphalt-4-elite-racing-vita/asphalt-4-elite-racing-vita%20v1.0.0.vpk",
         "rec": true
       }
     ]
@@ -6938,10 +6938,10 @@
     "v": "1.2.0",
     "vd": "2026-11-06",
     "sz": 1275357,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/badland-2-vita/657437ad17aa2ec0be36ae3580a2dbed21e30c4ac0eb9bcb715b082e2d8812e5.png",
+    "ic": "https://archive.org/download/psvitaalive-badland-2-vita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/badland-2-vita/0c6ae890add12285056f5ed025223b3a6120baf980787cf6d4170e9a65a3357f.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/badland-2-vita/e6949f5ec1d7d0967f9c34cd171b4fb78c6c9cebcfbca92fcc0c6eef5ecfdc7b.png"
+      "https://archive.org/download/psvitaalive-badland-2-vita/shot_01.png",
+      "https://archive.org/download/psvitaalive-badland-2-vita/shot_02.png"
     ],
     "sn": "Orbit",
     "si": "gh:1419957660",
@@ -6956,7 +6956,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/MetalSyntax/Badland-2-vita/releases/download/v1.2.0/badland2.vpk",
+        "u": "https://archive.org/download/psvitaalive-badland-2-vita/badland-2-vita%20v1.2.0.vpk",
         "rec": true
       }
     ]
@@ -7073,10 +7073,10 @@
     "v": "1.2.0",
     "vd": "2026-11-06",
     "sz": 1106213,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rayman-jungle-run-vita/96163cc72e8716e38c3080fbe6d7b678cffd03585259738347ca2999a9ff5185.png",
+    "ic": "https://archive.org/download/psvitaalive-rayman-jungle-run-vita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rayman-jungle-run-vita/a7b92df03d3ddae78578fc8cafcafeca034930eb06279535c1311ef36bb50d4d.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rayman-jungle-run-vita/6d153c2ccdd0eaaa8512802043b716341e603634db08b3705e0d16d051197677.png"
+      "https://archive.org/download/psvitaalive-rayman-jungle-run-vita/shot_01.png",
+      "https://archive.org/download/psvitaalive-rayman-jungle-run-vita/shot_02.png"
     ],
     "sn": "Orbit",
     "si": "gh:1418317870",
@@ -7091,7 +7091,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/MetalSyntax/Rayman-Jungle-Run-vita/releases/download/v1.2.0/raymanjunglerun.vpk",
+        "u": "https://archive.org/download/psvitaalive-rayman-jungle-run-vita/rayman-jungle-run-vita%20v1.2.0.vpk",
         "rec": true
       }
     ]
