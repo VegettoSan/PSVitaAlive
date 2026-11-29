@@ -5901,6 +5901,47 @@
     ]
   },
   {
+    "id": "ddvita",
+    "tid": "DDBV00001",
+    "n": "Dungeon Deathball PSVITA",
+    "d": "Port Nativo de Dungeon DeathBall, un RogueLike de DodgeBall donde tienes que pasar varios escenarios hasta llevar la pelota hasta ....",
+    "ld": "Port nativo de **Dungeon Deathball** para PlayStation Vita, escrito en C++17 desde cero (no es un emulador ni un wrapper de Unity). Todas las pantallas se reconstruyen a partir de los datos de interfaz del juego original, que se extraen de **tu propia copia de Steam** directamente en la consola.",
+    "aids": [
+      "botarguirix"
+    ],
+    "cid": "games",
+    "sids": [
+      "other"
+    ],
+    "req": "- Copy Dungeon Deathball_Data/ and UnityPlayer.dll from your Steam folder to ux0:data/ddvita/game/.\n- You need ur0:data/libshacccg.suprx (extract it with ShaRKBR33D). No plugins needed.\n- PS Vita o PS TV con HENkaku / h-encore / Enso (firmware modificado) y VitaShell.\n- ur0:data/libshacccg.suprx: el compilador de shaders que necesita vitaGL. Se extrae con ShaRKBR33D (o SharkF00D) en la propia consola. Es el mismo requisito que el de otros homebrew que usan vitaGL.\n- No hace falta ningún plugin de taiHEN.\n- Unos 300 MB libres en ux0:: unos 155 MB de la copia del juego más unos 105 MB de datos generados.\n- A native Dungeon Deathball port for the PlayStation Vita, written from scratch in C++17 (not an emulator or a Unity wrapper). Every screen is rebuilt from the original game's UI data, which is extracted from your own Steam copy on the console itself.\n- A PS Vita or PS TV with HENkaku / h-encore / Enso (custom firmware) and VitaShell.\n- No taiHEN plugins are needed.\n- About 300 MB free on ux0:: roughly 155 MB for the game copy plus 105 MB of generated data.\n- When it's done you can delete ux0:data/ddvita/game/ to free space. A future version of the port that exports more data will need it again.",
+    "st": "Archive",
+    "v": "1.0",
+    "vd": "2026-11-11",
+    "sz": 2828592,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ddvita/51e5e737823d8c991abe1d61e9ca0da77a9aa00859c203f964df17a0ed259d87.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ddvita/383995c82cc8b6451607082090263dbe9c859113e649e4bfc5b00a733e2ab372.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ddvita/1e158909f19aa24df4bc6340c9d375656ece59e7ae7c84208ff2798d8b241793.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1443626005",
+    "su": "https://github.com/Botarguirix/DDVita",
+    "rp": "https://github.com/Botarguirix/DDVita/releases/tag/v1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Botarguirix/DDVita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Botarguirix/DDVita/releases/download/v1.0/ddvita.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "he-man",
     "tid": "HEMAN0001",
     "n": "He-Man",
@@ -14008,6 +14049,47 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://github.com/MetalSyntax/ILLUSIA-2-Vita/releases/download/v1.0.0/illusia2.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "illusia-vita",
+    "tid": "ILLUSIA01",
+    "n": "Illusia",
+    "d": "Native PS Vita wrapper/port of Illusia, originally published by Gamevil for Android, built on soloader-boilerplate.",
+    "ld": "Native port of **ILLUSIA** (Android, `com.gamevil.illusia`, Gamevil **Nexus2** engine) to the PS Vita. It runs the original `libgameDSO.so` **unmodified** through a SoLoader + FalsoJNI bridge. No game logic was reimplemented: only the Android / JNI / OpenGL ES layer underneath it.",
+    "aids": [
+      "metalsyntax"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- Install kubridge.skprx if you don't already have it (checked explicitly\n- original ILLUSIA Android APK and copy it to ux0:data/illusia/assets/.\n- time it opens). It needs the translation pack illusia_vita_traduccion_ES_PT.zip extracted to the root of ux0:; it\n- Extract the assets/ folder from the original APK and copy it to ux0:data/illusia/assets/.\n- Game files are never distributed. You always need your own legally obtained copy of the game.",
+    "st": "Archive",
+    "v": "1.0.1",
+    "vd": "2026-09-02",
+    "sz": 1355547,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/illusia-vita/3d0f2200405e69a679c6104f4ad145d97801042ba3556734091da2f156e6c677.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/illusia-vita/dd83dba3e3707cae95f5e68adcf3ed4e37ec00ab47bf3d4e78d0e00dda4098e6.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/illusia-vita/8ae9b62f94d63a5782aa8a2fb3e75d8ee377ba11535f352ed3ea8a41989f8b3a.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1351944387",
+    "su": "https://github.com/MetalSyntax/ILLUSIA-vita",
+    "rp": "https://github.com/MetalSyntax/ILLUSIA-vita/releases/tag/v1.0.1",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/MetalSyntax/ILLUSIA-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/MetalSyntax/ILLUSIA-vita/releases/download/v1.0.1/illusia.vpk",
         "rec": true
       }
     ]

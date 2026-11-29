@@ -1,0 +1,41 @@
+{
+  "id": "ddvita",
+  "tid": "DDBV00001",
+  "n": "Dungeon Deathball PSVITA",
+  "d": "Port Nativo de Dungeon DeathBall, un RogueLike de DodgeBall donde tienes que pasar varios escenarios hasta llevar la pelota hasta ....",
+  "ld": "Port nativo de **Dungeon Deathball** para PlayStation Vita, escrito en C++17 desde cero (no es un emulador ni un wrapper de Unity). Todas las pantallas se reconstruyen a partir de los datos de interfaz del juego original, que se extraen de **tu propia copia de Steam** directamente en la consola.",
+  "aids": [
+    "botarguirix"
+  ],
+  "cid": "games",
+  "sids": [
+    "other"
+  ],
+  "req": "- Copy Dungeon Deathball_Data/ and UnityPlayer.dll from your Steam folder to ux0:data/ddvita/game/.\n- You need ur0:data/libshacccg.suprx (extract it with ShaRKBR33D). No plugins needed.\n- PS Vita o PS TV con HENkaku / h-encore / Enso (firmware modificado) y VitaShell.\n- ur0:data/libshacccg.suprx: el compilador de shaders que necesita vitaGL. Se extrae con ShaRKBR33D (o SharkF00D) en la propia consola. Es el mismo requisito que el de otros homebrew que usan vitaGL.\n- No hace falta ningún plugin de taiHEN.\n- Unos 300 MB libres en ux0:: unos 155 MB de la copia del juego más unos 105 MB de datos generados.\n- A native Dungeon Deathball port for the PlayStation Vita, written from scratch in C++17 (not an emulator or a Unity wrapper). Every screen is rebuilt from the original game's UI data, which is extracted from your own Steam copy on the console itself.\n- A PS Vita or PS TV with HENkaku / h-encore / Enso (custom firmware) and VitaShell.\n- No taiHEN plugins are needed.\n- About 300 MB free on ux0:: roughly 155 MB for the game copy plus 105 MB of generated data.\n- When it's done you can delete ux0:data/ddvita/game/ to free space. A future version of the port that exports more data will need it again.",
+  "st": "Archive",
+  "v": "1.0",
+  "vd": "2026-11-11",
+  "sz": 2828592,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ddvita/51e5e737823d8c991abe1d61e9ca0da77a9aa00859c203f964df17a0ed259d87.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ddvita/383995c82cc8b6451607082090263dbe9c859113e649e4bfc5b00a733e2ab372.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ddvita/1e158909f19aa24df4bc6340c9d375656ece59e7ae7c84208ff2798d8b241793.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1443626005",
+  "su": "https://github.com/Botarguirix/DDVita",
+  "rp": "https://github.com/Botarguirix/DDVita/releases/tag/v1.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/Botarguirix/DDVita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/Botarguirix/DDVita/releases/download/v1.0/ddvita.vpk",
+      "rec": true
+    }
+  ]
+}
