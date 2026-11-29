@@ -1,0 +1,56 @@
+{
+  "app_id": "mushihimesama-vita",
+  "identifier": "psvitaalive-mushihimesama-vita",
+  "source_url": "https://github.com/nahucirujano/mushihimesama-vita/releases/download/v1.0/Mushihimesama_1.0.vpk",
+  "files": {
+    "mushihimesama-vita v1.0.vpk": {
+      "size": 12868661,
+      "md5": "900a322d7097980c7e0c1a99ebd2509f",
+      "sha256": "2239e1136515ebfcfb42fe0b2a296a0c61825d3ff56d970fb604c3ba560dae06"
+    },
+    "icon0.png": {
+      "size": 16010,
+      "md5": "6fb97e52aec49b2c3c715ad8869e93da",
+      "sha256": "3729df16bdbfec5b40e59c136fb46201b024a594acc9345409b12163d99c20e8"
+    },
+    "shot_01.png": {
+      "size": 292749,
+      "md5": "73c6fe42d97f785683b77bd74f0a390d",
+      "sha256": "58173366aa67b5befd7594b8478bcf2d52c5d85d104a3710258393a34477a052"
+    },
+    "shot_02.png": {
+      "size": 211037,
+      "md5": "24cc52167efbf28f80be1906ad32a905",
+      "sha256": "90fe5873f60c230cfbb459546bc8ffe95f10e72e6211d4219ce63a1be99d8c82"
+    },
+    "SOURCES.txt": {
+      "size": 872,
+      "md5": "fbe86415f5ccada67d95b8eb39a200b5",
+      "sha256": "df59c55e4588d4629e89ccc8665e027c7f9f55bdd035f9aeb5273860af04d1a2"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mushihimesama-vita/3729df16bdbfec5b40e59c136fb46201b024a594acc9345409b12163d99c20e8.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mushihimesama-vita/58173366aa67b5befd7594b8478bcf2d52c5d85d104a3710258393a34477a052.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mushihimesama-vita/90fe5873f60c230cfbb459546bc8ffe95f10e72e6211d4219ce63a1be99d8c82.png": "shot_02.png"
+  },
+  "attempted": [
+    "mushihimesama-vita v1.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-11-29T22:14:30+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "BUGP00001",
+    "name": "Mushihimesama",
+    "search_title": "Mushihimesama",
+    "version": "1.0",
+    "repo": "nahucirujano/mushihimesama-vita",
+    "tag": "v1.0",
+    "asset": "Mushihimesama_1.0.vpk",
+    "url": "https://github.com/nahucirujano/mushihimesama-vita/releases/download/v1.0/Mushihimesama_1.0.vpk",
+    "size": 12868661,
+    "sha256": "2239e1136515ebfcfb42fe0b2a296a0c61825d3ff56d970fb604c3ba560dae06",
+    "creator": "nahucirujano"
+  }
+}
