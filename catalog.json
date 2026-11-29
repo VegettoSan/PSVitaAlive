@@ -3657,10 +3657,10 @@
     "v": "0.2",
     "vd": "2026-11-18",
     "sz": 2834881,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/inotia4-ios-vita/83148bb30905f8b299dba14557238ab56d247dc9d6c1f5c05c334fbb171b0980.png",
+    "ic": "https://archive.org/download/psvitaalive-inotia4-ios-vita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/inotia4-ios-vita/6c2779d80ca2088bb152e1738b61e69b8b15a250d776eadcba717b4bdd2ae8cd.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/inotia4-ios-vita/e160c86ac13c4d141a5b74580981c53d87a7758dc39f440b5fcb142e6b770577.png"
+      "https://archive.org/download/psvitaalive-inotia4-ios-vita/shot_01.png",
+      "https://archive.org/download/psvitaalive-inotia4-ios-vita/shot_02.png"
     ],
     "sn": "Orbit",
     "si": "gh:1457325286",
@@ -3675,7 +3675,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/MetalSyntax/Inotia4-iOS-vita/releases/download/v0.2/inotia4ios.vpk",
+        "u": "https://archive.org/download/psvitaalive-inotia4-ios-vita/inotia4-ios-vita%20v0.2.vpk",
         "rec": true
       }
     ]
