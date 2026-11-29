@@ -16,10 +16,10 @@
   "v": "0.1.0",
   "vd": "2026-11-11",
   "sz": 3851393,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/feanor-ios-vita/772219e0441137632ef0bf75f2ade0bf86d06248ac3d842ab84baadb0b85aa9d.png",
+  "ic": "https://archive.org/download/psvitaalive-feanor-ios-vita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/feanor-ios-vita/8f9431b8cfb8a0285a457af67d94ab6fade2fba1f39744f445969c08d74ca2ea.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/feanor-ios-vita/8993851f9cc2ce79d4a7062bd62c22b6d9e55b7823f4def34970efc866da3bd4.png"
+    "https://archive.org/download/psvitaalive-feanor-ios-vita/shot_01.png",
+    "https://archive.org/download/psvitaalive-feanor-ios-vita/shot_02.png"
   ],
   "sn": "Orbit",
   "si": "gh:1453487380",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/MetalSyntax/Feanor-iOS-vita/releases/download/v0.1.0/feanor.vpk",
+      "u": "https://archive.org/download/psvitaalive-feanor-ios-vita/feanor-ios-vita%20v0.1.0.vpk",
       "rec": true
     }
   ]
