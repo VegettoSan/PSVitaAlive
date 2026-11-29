@@ -1,0 +1,50 @@
+{
+  "app_id": "glitch-blocks",
+  "identifier": "psvitaalive-glitch-blocks",
+  "source_url": "https://github.com/tobipjuk/glitch-blocks/releases/download/v1.1/GlitchBlocks.vpk",
+  "files": {
+    "glitch-blocks v1.1.vpk": {
+      "size": 99358,
+      "md5": "31e2b38e3eae8918fc0fc1ef9bad89ce",
+      "sha256": "9dd294894a1817f56790a8b50fc3830a3981f688c7d8d2b33da0a04115c1efe8"
+    },
+    "icon0.png": {
+      "size": 369,
+      "md5": "8a47f1e3cca33636e4bf09dd49983b05",
+      "sha256": "fca4725abe4e9ada1e6e708af2c3b18c03e91dac115a8c0372e99074667d102d"
+    },
+    "shot_01.png": {
+      "size": 7270,
+      "md5": "35ede5ce499b70d2e171f571b3ed895c",
+      "sha256": "065e60cb5748b5c4296235ce68691b06a2da42f73f0ef60e9e550b94eba80b46"
+    },
+    "SOURCES.txt": {
+      "size": 651,
+      "md5": "fb1ccf0d6996c647624283c3e2448af5",
+      "sha256": "ad2c9ff827a892deaa2d0b4da714da6b4f8f0e65c5eca14a88ecc1f16b30233f"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/glitch-blocks/fca4725abe4e9ada1e6e708af2c3b18c03e91dac115a8c0372e99074667d102d.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/glitch-blocks/065e60cb5748b5c4296235ce68691b06a2da42f73f0ef60e9e550b94eba80b46.png": "shot_01.png"
+  },
+  "attempted": [
+    "glitch-blocks v1.1.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-11-29T19:58:25+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "GLCH00004",
+    "name": "Glitch Blocks",
+    "search_title": "Glitch Blocks",
+    "version": "1.1",
+    "repo": "tobipjuk/glitch-blocks",
+    "tag": "v1.1",
+    "asset": "GlitchBlocks.vpk",
+    "url": "https://github.com/tobipjuk/glitch-blocks/releases/download/v1.1/GlitchBlocks.vpk",
+    "size": 99358,
+    "sha256": "9dd294894a1817f56790a8b50fc3830a3981f688c7d8d2b33da0a04115c1efe8",
+    "creator": "Tobi PJ"
+  }
+}
