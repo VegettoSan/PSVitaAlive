@@ -1,19 +1,6 @@
 {
   "schema_version": 1,
-  "inflight": {
-    "mofa-vita": {
-      "version": "1.21",
-      "source_url": "https://github.com/ATSPwang618/mofa-vita/releases/download/1.21/mofa-vita-1.21.vpk",
-      "archive_identifier": "psvitaalive-mofa-vita",
-      "filename": "mofa-vita v1.21.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-11-29T07:24:27+00:00",
-      "size_bytes": 6703828,
-      "title_id": "KNIF00540",
-      "sha256": "b8def865a2217406313424f8621a13ec1c00cc6bc813ce5bc4dfd33507e8a0cf",
-      "md5": "1a9b1cac93b2204d708cb00dd8891a9e"
-    }
-  },
+  "inflight": {},
   "superseded": {
     "nfs-carbon": {
       "nfs-carbon v0.1.6.vpk": {
