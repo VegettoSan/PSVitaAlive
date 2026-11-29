@@ -16,10 +16,10 @@
   "v": "1.1.0",
   "vd": "2026-11-11",
   "sz": 3452864,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/blades-of-fury-vita/fc76dfc6621a4d2eebeedfe4a7c37b116d14d2ca56e12897eddda261d6435785.png",
+  "ic": "https://archive.org/download/psvitaalive-blades-of-fury-vita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/blades-of-fury-vita/0637deb72939501d0b63e6a23d58ca95c860dae9f9e8b226dea30c71b0748964.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/blades-of-fury-vita/c3dac71ba09b22283ff2df2b50f12656e36b7cd666920222c47efbf042a29d62.png"
+    "https://archive.org/download/psvitaalive-blades-of-fury-vita/shot_01.png",
+    "https://archive.org/download/psvitaalive-blades-of-fury-vita/shot_02.png"
   ],
   "sn": "Orbit",
   "si": "gh:1426476504",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/MetalSyntax/Blades-of-Fury-vita/releases/download/v1.1.0/bladesoffury.vpk",
+      "u": "https://archive.org/download/psvitaalive-blades-of-fury-vita/blades-of-fury-vita%20v1.1.0.vpk",
       "rec": true
     }
   ]
