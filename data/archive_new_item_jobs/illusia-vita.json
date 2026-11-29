@@ -1,0 +1,56 @@
+{
+  "app_id": "illusia-vita",
+  "identifier": "psvitaalive-illusia-vita",
+  "source_url": "https://github.com/MetalSyntax/ILLUSIA-vita/releases/download/v1.0.1/illusia.vpk",
+  "files": {
+    "illusia-vita v1.0.1.vpk": {
+      "size": 1355547,
+      "md5": "dfcf3c44ddb5329e21416be1524bed47",
+      "sha256": "ac7b821e6c6e7cac444547d4e6a3625c5cfcd490a7467c0a4df3a6a69625f29f"
+    },
+    "icon0.png": {
+      "size": 9513,
+      "md5": "4df49095720258e7a5a358e7e6a3c195",
+      "sha256": "3d0f2200405e69a679c6104f4ad145d97801042ba3556734091da2f156e6c677"
+    },
+    "shot_01.png": {
+      "size": 179029,
+      "md5": "00b1e4d62263b344b818be083a328b16",
+      "sha256": "dd83dba3e3707cae95f5e68adcf3ed4e37ec00ab47bf3d4e78d0e00dda4098e6"
+    },
+    "shot_02.png": {
+      "size": 153254,
+      "md5": "aed33406890e6346891928ea80755d53",
+      "sha256": "8ae9b62f94d63a5782aa8a2fb3e75d8ee377ba11535f352ed3ea8a41989f8b3a"
+    },
+    "SOURCES.txt": {
+      "size": 822,
+      "md5": "9d7b90f0d63a9b020244b5805fcc3e4b",
+      "sha256": "5290381b5988c01b80dff956e42a83e004b7c83cf59ada154a946731f451f0ec"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/illusia-vita/3d0f2200405e69a679c6104f4ad145d97801042ba3556734091da2f156e6c677.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/illusia-vita/dd83dba3e3707cae95f5e68adcf3ed4e37ec00ab47bf3d4e78d0e00dda4098e6.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/illusia-vita/8ae9b62f94d63a5782aa8a2fb3e75d8ee377ba11535f352ed3ea8a41989f8b3a.png": "shot_02.png"
+  },
+  "attempted": [
+    "illusia-vita v1.0.1.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-11-29T21:39:35+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "ILLUSIA01",
+    "name": "Illusia",
+    "search_title": "Illusia",
+    "version": "1.0.1",
+    "repo": "MetalSyntax/ILLUSIA-vita",
+    "tag": "v1.0.1",
+    "asset": "illusia.vpk",
+    "url": "https://github.com/MetalSyntax/ILLUSIA-vita/releases/download/v1.0.1/illusia.vpk",
+    "size": 1355547,
+    "sha256": "ac7b821e6c6e7cac444547d4e6a3625c5cfcd490a7467c0a4df3a6a69625f29f",
+    "creator": "MetalSyntax"
+  }
+}
