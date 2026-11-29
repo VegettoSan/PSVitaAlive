@@ -1,0 +1,50 @@
+{
+  "app_id": "hometidy-vita",
+  "identifier": "psvitaalive-hometidy-vita",
+  "source_url": "https://github.com/orenatobr/hometidy-vita/releases/download/v1.0.4/HomeTidy.vpk",
+  "files": {
+    "hometidy-vita v1.0.4.vpk": {
+      "size": 634306,
+      "md5": "70a213ca0bbff0825fc2df4240f2faee",
+      "sha256": "77c3836468ba5eba9d47883b4bc2d3cd486bdaa6736282342476bbea448d4c07"
+    },
+    "icon0.png": {
+      "size": 1239,
+      "md5": "12840e0ace0cbbea723e3cb14d5cc5d9",
+      "sha256": "e4e4d5e5604f9e6b0f6f25a0dbf2ad9189a62826b993171246807e9408d9a75f"
+    },
+    "shot_01.png": {
+      "size": 9840,
+      "md5": "7fbfddde2eefe3926ad5be8129ac3035",
+      "sha256": "7cb282da7ddf22c666df73a6077f1dbf108426dde25f36f8a142376d1b09de6c"
+    },
+    "SOURCES.txt": {
+      "size": 660,
+      "md5": "4a4976486b9bb26e22e98a2cf89877b1",
+      "sha256": "b31ed49c1d1df78f1bd9aabef48be2b35d10df24d84dd48d987b6839b7c16dc0"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/hometidy-vita/e4e4d5e5604f9e6b0f6f25a0dbf2ad9189a62826b993171246807e9408d9a75f.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/hometidy-vita/7cb282da7ddf22c666df73a6077f1dbf108426dde25f36f8a142376d1b09de6c.png": "shot_01.png"
+  },
+  "attempted": [
+    "hometidy-vita v1.0.4.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-11-29T22:52:53+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "VTDY00001",
+    "name": "HomeTidy",
+    "search_title": "HomeTidy",
+    "version": "1.0.4",
+    "repo": "orenatobr/hometidy-vita",
+    "tag": "v1.0.4",
+    "asset": "HomeTidy.vpk",
+    "url": "https://github.com/orenatobr/hometidy-vita/releases/download/v1.0.4/HomeTidy.vpk",
+    "size": 634306,
+    "sha256": "77c3836468ba5eba9d47883b4bc2d3cd486bdaa6736282342476bbea448d4c07",
+    "creator": "Renato F Pereira"
+  }
+}
