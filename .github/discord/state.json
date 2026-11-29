@@ -2535,6 +2535,9 @@
     "PSVNOVA02": {
       "version": "1.1"
     },
+    "PSVPOPWW1": {
+      "version": "1.1.1"
+    },
     "PSVRGP001": {
       "version": "1.0.3"
     },
@@ -2633,6 +2636,9 @@
     },
     "RANDOMPSV": {
       "version": "v.1.0"
+    },
+    "RAYV00001": {
+      "version": "1.0.0"
     },
     "RBSD00001": {
       "version": "v.1.08"
