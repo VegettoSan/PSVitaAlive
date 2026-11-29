@@ -759,6 +759,9 @@
     "D33S00002": {
       "version": "v.1.5"
     },
+    "D33S00SOL": {
+      "version": "0.5.0-Alpha"
+    },
     "DACC22232": {
       "version": "v.1.0.0a"
     },
@@ -1572,6 +1575,9 @@
     "JAIBRE001": {
       "version": "v.1.0"
     },
+    "JAJTIC001": {
+      "version": "1.0"
+    },
     "JAVITA001": {
       "version": "v.1.1.0"
     },
@@ -2361,6 +2367,9 @@
     "PNJN00001": {
       "version": "0.9.1"
     },
+    "POKE30001": {
+      "version": "0.9.2"
+    },
     "POMO00137": {
       "version": "v.0.9"
     },
@@ -2498,6 +2507,9 @@
     },
     "PSVRTGE02": {
       "version": "1.0.0"
+    },
+    "PSVSEND01": {
+      "version": "2.9.0"
     },
     "PSVSGHD01": {
       "version": "1.4.0"
@@ -2787,6 +2799,9 @@
     "RTRLVAREA": {
       "version": "v.1.0"
     },
+    "RTSD00001": {
+      "version": "1.0.0"
+    },
     "RTST00010": {
       "version": "v.0.3"
     },
@@ -2963,6 +2978,12 @@
     },
     "SLMR26110": {
       "version": "v.7"
+    },
+    "SLMS00001": {
+      "version": "2.0.1"
+    },
+    "SM50VITA1": {
+      "version": "b123"
     },
     "SMASHRUSH": {
       "version": "v.1.0"
@@ -3432,6 +3453,9 @@
     "VBRIGHTTL": {
       "version": "v.4.2"
     },
+    "VCAM00001": {
+      "version": "0.1"
+    },
     "VCID00001": {
       "version": "v.1.0"
     },
@@ -3498,6 +3522,9 @@
     "VIMM00001": {
       "version": "v.1.0.0"
     },
+    "VIPTV0001": {
+      "version": "1.2.0"
+    },
     "VIRC00001": {
       "version": "1.5"
     },
@@ -3539,6 +3566,9 @@
     },
     "VITAFORGE": {
       "version": "0.1.15"
+    },
+    "VITAGRM01": {
+      "version": "0.40.06"
     },
     "VITAHBSRT": {
       "version": "v.1.27"
