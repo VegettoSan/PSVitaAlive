@@ -1,0 +1,50 @@
+{
+  "app_id": "mmmerge-vita",
+  "identifier": "psvitaalive-mmmerge-vita",
+  "source_url": "https://github.com/sapouni/MMMerge-Vita/releases/download/v01.56/MMMerge-Vita-01.56.vpk",
+  "files": {
+    "mmmerge-vita v01.56.vpk": {
+      "size": 48391635,
+      "md5": "e114e5dff72eef9ce474b3e2882e0d55",
+      "sha256": "f7a23151a081d6969bbb37387cb06d30fd54a198d62fa0e72d752dc60cbc4db6"
+    },
+    "icon0.png": {
+      "size": 12256,
+      "md5": "52a74e33d80ba43f88e1d10c22e122ea",
+      "sha256": "77d980dbc2f3b52074c4949f23413638de0eb951296f8d02e3c3e44297325e31"
+    },
+    "shot_01.png": {
+      "size": 228558,
+      "md5": "e1f0c706fa033553b0c4e07480a6bbcd",
+      "sha256": "948c7fad04181baf3cfff51af602ce253816e4b5b4d28ce5e75d906773010c12"
+    },
+    "SOURCES.txt": {
+      "size": 654,
+      "md5": "fe48749d3fe41d0b0a34f11a1b1a8379",
+      "sha256": "550fe2ed30b91a3eccebb96dd4ade5eb6bcfc18ffaad0247a768e805bce7ce64"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mmmerge-vita/77d980dbc2f3b52074c4949f23413638de0eb951296f8d02e3c3e44297325e31.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mmmerge-vita/948c7fad04181baf3cfff51af602ce253816e4b5b4d28ce5e75d906773010c12.png": "shot_01.png"
+  },
+  "attempted": [
+    "mmmerge-vita v01.56.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-11-29T22:54:38+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "MMVITA001",
+    "name": "MMMerge Vita",
+    "search_title": "MMMerge Vita",
+    "version": "01.56",
+    "repo": "sapouni/MMMerge-Vita",
+    "tag": "v01.56",
+    "asset": "MMMerge-Vita-01.56.vpk",
+    "url": "https://github.com/sapouni/MMMerge-Vita/releases/download/v01.56/MMMerge-Vita-01.56.vpk",
+    "size": 48391635,
+    "sha256": "f7a23151a081d6969bbb37387cb06d30fd54a198d62fa0e72d752dc60cbc4db6",
+    "creator": "sapouni"
+  }
+}
