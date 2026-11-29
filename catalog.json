@@ -78,9 +78,9 @@
     "v": "1.01",
     "vd": "2026-11-29",
     "sz": 3550836,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/air-vita/194799192bbad9a319a05acf90536fd31a582e9fdce745a2389cbf06fa29d5a6.png",
+    "ic": "https://archive.org/download/psvitaalive-air-vita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/air-vita/1c7cde0895e732858bef8af8aa31fb6e107abb791791306664a1467875f28580.png"
+      "https://archive.org/download/psvitaalive-air-vita/shot_01.png"
     ],
     "sn": "Orbit",
     "si": "gh:1475495384",
@@ -95,7 +95,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/hide1983/air-vita/releases/download/v1.01/AirVita.vpk",
+        "u": "https://archive.org/download/psvitaalive-air-vita/air-vita%20v1.01.vpk",
         "rec": true
       }
     ]
@@ -118,10 +118,10 @@
     "v": "VPK",
     "vd": "2026-11-29",
     "sz": 2316335,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/asphalt7-android-port-for-psvita/47d60d6de6b846aea272171bbfd77bbca416d4fe4404e8c17387b0702c8ccbb5.png",
+    "ic": "https://archive.org/download/psvitaalive-asphalt7-android-port-for-psvita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/asphalt7-android-port-for-psvita/b0ee305645fd7a36a2e10f94390223e375e1f5905485fd619b35c4ac472762b7.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/asphalt7-android-port-for-psvita/e879c1093353678fcf64fb571c5db3c3d4e885472698c4d1232587f688c6b452.png"
+      "https://archive.org/download/psvitaalive-asphalt7-android-port-for-psvita/shot_01.png",
+      "https://archive.org/download/psvitaalive-asphalt7-android-port-for-psvita/shot_02.png"
     ],
     "sn": "Orbit",
     "si": "gh:1477076119",
@@ -136,7 +136,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Giancaldo/Asphalt7---Android-Port-for-PSVita/releases/download/VPK/asphalt7-latest.vpk",
+        "u": "https://archive.org/download/psvitaalive-asphalt7-android-port-for-psvita/asphalt7-android-port-for-psvita%20VPK--4f23b8dafecf9a8191049c12.vpk",
         "rec": true
       }
     ]
@@ -249,9 +249,9 @@
     "v": "01.56",
     "vd": "2026-11-29",
     "sz": 48391635,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mmmerge-vita/77d980dbc2f3b52074c4949f23413638de0eb951296f8d02e3c3e44297325e31.png",
+    "ic": "https://archive.org/download/psvitaalive-mmmerge-vita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mmmerge-vita/948c7fad04181baf3cfff51af602ce253816e4b5b4d28ce5e75d906773010c12.png"
+      "https://archive.org/download/psvitaalive-mmmerge-vita/shot_01.png"
     ],
     "sn": "Orbit",
     "si": "gh:1382411724",
@@ -266,7 +266,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/sapouni/MMMerge-Vita/releases/download/v01.56/MMMerge-Vita-01.56.vpk",
+        "u": "https://archive.org/download/psvitaalive-mmmerge-vita/mmmerge-vita%20v01.56.vpk",
         "rec": true
       }
     ]
@@ -438,10 +438,10 @@
     "v": "VPK",
     "vd": "2026-11-29",
     "sz": 2090728,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/reckless-racing-3-android-port-for-psvita/743305152f692dc785b84ab8e5d2b0c69c69cb0f5b2e19480332cb37cd5caaa2.png",
+    "ic": "https://archive.org/download/psvitaalive-reckless-racing-3-android-port-for-psvita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/reckless-racing-3-android-port-for-psvita/fe564d387b7eedcfc2af7ba270fe2dfb8a06e175b1865108c1bdfea7569e23be.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/reckless-racing-3-android-port-for-psvita/fe854ca6fb5a899645bd2e19caf54f1f61db9fa276291f3a15284f9d9e0d1f75.png"
+      "https://archive.org/download/psvitaalive-reckless-racing-3-android-port-for-psvita/shot_01.png",
+      "https://archive.org/download/psvitaalive-reckless-racing-3-android-port-for-psvita/shot_02.png"
     ],
     "sn": "Orbit",
     "si": "gh:1477095468",
@@ -456,7 +456,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Giancaldo/Reckless-Racing-3---Android-Port-for-PSVita/releases/download/VPK/reckless_racing_3-latest.vpk",
+        "u": "https://archive.org/download/psvitaalive-reckless-racing-3-android-port-for-psvita/reckless-racing-3-android-port-for-psvita%20VPK--4f23b8dafecf9a8191049c12.vpk",
         "rec": true
       }
     ]
@@ -7109,10 +7109,10 @@
     "v": "1.0.0",
     "vd": "2026-11-10",
     "sz": 2354768,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/real-racing-hd-vita/6fe4d125a43ac618773c86c77200cc841e4166c98ac71f5bcf3379b94f057a2a.png",
+    "ic": "https://archive.org/download/psvitaalive-real-racing-hd-vita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/real-racing-hd-vita/21c26ba0f934b110cfeaea824b48959ff01340308016efe9383a46005cf872cd.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/real-racing-hd-vita/c95065f54a788672d5abbede69a79dc498f3f1a85b5f11f022e99abad21faaf5.png"
+      "https://archive.org/download/psvitaalive-real-racing-hd-vita/shot_01.png",
+      "https://archive.org/download/psvitaalive-real-racing-hd-vita/shot_02.png"
     ],
     "sn": "Orbit",
     "si": "gh:1452879487",
@@ -7127,7 +7127,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/MetalSyntax/Real-Racing-HD-vita/releases/download/v1.0.0/realracinghd.vpk",
+        "u": "https://archive.org/download/psvitaalive-real-racing-hd-vita/real-racing-hd-vita%20v1.0.0.vpk",
         "rec": true
       }
     ]
@@ -7150,10 +7150,10 @@
     "v": "1.0.0",
     "vd": "2026-11-10",
     "sz": 1724096,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/real-soccer-2009-vita/5259db867c60dfcedd61cdd7e8e7a8f1dee90d455670ae72afa901c6c71f5ac7.png",
+    "ic": "https://archive.org/download/psvitaalive-real-soccer-2009-vita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/real-soccer-2009-vita/d87817d7ae8b0cead30e874d51d788c3acb96fb5a7035a4eeb5604789de6de88.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/real-soccer-2009-vita/aa43d7f6babb4ecd75ce52c850cdddf20bd322becbc03cd5e2a632412787aa87.png"
+      "https://archive.org/download/psvitaalive-real-soccer-2009-vita/shot_01.png",
+      "https://archive.org/download/psvitaalive-real-soccer-2009-vita/shot_02.png"
     ],
     "sn": "Orbit",
     "si": "gh:1449050855",
@@ -7168,7 +7168,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/MetalSyntax/Real-Soccer-2009-vita/releases/download/v1.0.0/realsoccer09.vpk",
+        "u": "https://archive.org/download/psvitaalive-real-soccer-2009-vita/real-soccer-2009-vita%20v1.0.0.vpk",
         "rec": true
       }
     ]
@@ -7191,10 +7191,10 @@
     "v": "1.0.0",
     "vd": "2026-11-10",
     "sz": 2055297,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/real-soccer-2010-vita/a008afdbd17952b862144071968202fa14594580e7e85b22c2150fdc84fd94f2.png",
+    "ic": "https://archive.org/download/psvitaalive-real-soccer-2010-vita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/real-soccer-2010-vita/3deda087b82aed463310c09d1318060581d864abb542f457f61d90f9e971b716.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/real-soccer-2010-vita/b176e2860cabc6eccaaa635b0b5b50c6518cedb59a0a7838702658ef2f6463c4.png"
+      "https://archive.org/download/psvitaalive-real-soccer-2010-vita/shot_01.png",
+      "https://archive.org/download/psvitaalive-real-soccer-2010-vita/shot_02.png"
     ],
     "sn": "Orbit",
     "si": "gh:1449073300",
@@ -7209,7 +7209,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/MetalSyntax/Real-Soccer-2010-vita/releases/download/v1.0.0/realsoccer10.vpk",
+        "u": "https://archive.org/download/psvitaalive-real-soccer-2010-vita/real-soccer-2010-vita%20v1.0.0.vpk",
         "rec": true
       }
     ]
@@ -7323,9 +7323,9 @@
     "v": "1.04",
     "vd": "2026-11-10",
     "sz": 146932,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitacockpit/1ff7c6c00a71682f495e57bf0dd4945c9625fea93db6e88c84c24bd2e1aa1dca.png",
+    "ic": "https://archive.org/download/psvitaalive-vitacockpit/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitacockpit/0305edd12d2408c4e508fa57690f52dadf218e09c5a932c7f7c81aabef272d01.png"
+      "https://archive.org/download/psvitaalive-vitacockpit/shot_01.png"
     ],
     "sn": "Orbit",
     "si": "gh:1451040662",
@@ -7340,7 +7340,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/ghostmeson/vitacockpit/releases/download/v1.04/cockpit-v01.04-b172.vpk",
+        "u": "https://archive.org/download/psvitaalive-vitacockpit/vitacockpit%20v1.04.vpk",
         "rec": true
       }
     ]
@@ -14564,9 +14564,9 @@
     "v": "1.0.1",
     "vd": "2026-09-20",
     "sz": 80394,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/caffeine-for-vita/8dc9bf2e1628f16ef8a7e0bc4c1dda74ecb757cd618c9788618328166c175841.png",
+    "ic": "https://archive.org/download/psvitaalive-caffeine-for-vita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/caffeine-for-vita/8dc9bf2e1628f16ef8a7e0bc4c1dda74ecb757cd618c9788618328166c175841.png"
+      "https://archive.org/download/psvitaalive-caffeine-for-vita/icon0.png"
     ],
     "sn": "Orbit",
     "si": "gh:1368520073",
@@ -14581,7 +14581,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/M-Essa11/Caffeine-for-Vita/releases/download/v1.0.1/CaffeineForVita.vpk",
+        "u": "https://archive.org/download/psvitaalive-caffeine-for-vita/caffeine-for-vita%20v1.0.1.vpk",
         "rec": true
       }
     ]
@@ -14653,9 +14653,9 @@
     "v": "1.0.0",
     "vd": "2026-09-20",
     "sz": 91764,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ftp-for-vita/39202f1473d9764315dfd07c59d53ca869c4aa58bde9fd8dca178dbe35ebb0dd.png",
+    "ic": "https://archive.org/download/psvitaalive-ftp-for-vita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ftp-for-vita/39202f1473d9764315dfd07c59d53ca869c4aa58bde9fd8dca178dbe35ebb0dd.png"
+      "https://archive.org/download/psvitaalive-ftp-for-vita/icon0.png"
     ],
     "sn": "Orbit",
     "si": "gh:1378749137",
@@ -14670,7 +14670,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/M-Essa11/FTP-for-Vita/releases/download/v1.0.0/FTPForVita.vpk",
+        "u": "https://archive.org/download/psvitaalive-ftp-for-vita/ftp-for-vita%20v1.0.0.vpk",
         "rec": true
       }
     ]
@@ -20571,9 +20571,9 @@
     "v": "1.0",
     "vd": "2026-06-13",
     "sz": 2600757,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ruffleloader/f901ad822adcb758b3164a552ca7a36e588976336abd2beba443c57de32eda9e.png",
+    "ic": "https://archive.org/download/psvitaalive-ruffleloader/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ruffleloader/b4eb26dcdcf9a8f810668cfec7de33d83e608ab8aa75ae9b7de26c81efa00b70.png"
+      "https://archive.org/download/psvitaalive-ruffleloader/shot_01.png"
     ],
     "sn": "Orbit",
     "si": "gh:1268542358",
@@ -20588,7 +20588,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/KiddRwxSsj/ruffleloader/releases/download/1.0/RuffleLoader.vpk",
+        "u": "https://archive.org/download/psvitaalive-ruffleloader/ruffleloader%20v1.0.vpk",
         "rec": true
       }
     ]
