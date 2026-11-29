@@ -16,10 +16,10 @@
   "v": "0.1",
   "vd": "2026-11-25",
   "sz": 3039059,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/brothers-in-arms-hour-of-heroes-vita/4ab5f17b899164e3a60e00b00331b1076357026b70a84741853366bbbcbf293b.png",
+  "ic": "https://archive.org/download/psvitaalive-brothers-in-arms-hour-of-heroes-vita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/brothers-in-arms-hour-of-heroes-vita/b521349125a18f4145062e38409d6783faeec1ccabf71c79763ceaa9fd866ed1.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/brothers-in-arms-hour-of-heroes-vita/b95753caa9b0cb88dbbd8168130f85c78f0eaabe6da30e6ad8bba4b54c7f8794.png"
+    "https://archive.org/download/psvitaalive-brothers-in-arms-hour-of-heroes-vita/shot_01.png",
+    "https://archive.org/download/psvitaalive-brothers-in-arms-hour-of-heroes-vita/shot_02.png"
   ],
   "sn": "Orbit",
   "si": "gh:1471855507",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/MetalSyntax/Brothers-In-Arms-Hour-of-Heroes-vita/releases/download/v0.1/brothersinarmshourofheroes.vpk",
+      "u": "https://archive.org/download/psvitaalive-brothers-in-arms-hour-of-heroes-vita/brothers-in-arms-hour-of-heroes-vita%20v0.1.vpk",
       "rec": true
     }
   ]
