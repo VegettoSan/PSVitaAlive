@@ -16,9 +16,9 @@
   "v": "1.0.0",
   "vd": "2026-11-11",
   "sz": 250692,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitaray/983e0c5df03c2e94a4716110cdcee41df63f6d8a2312ee042fef5bd7294f38e0.png",
+  "ic": "https://archive.org/download/psvitaalive-vitaray/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitaray/caf89059072d15fa58ecf1f24063559d68f5c0512cec1a60471128de3a0f0160.png"
+    "https://archive.org/download/psvitaalive-vitaray/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:1454515233",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/stevenjc2009-byte/vitaray/releases/download/v1.0.0/VitaRay.vpk",
+      "u": "https://archive.org/download/psvitaalive-vitaray/vitaray%20v1.0.0.vpk",
       "rec": true
     }
   ]
