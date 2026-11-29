@@ -30,7 +30,8 @@
   },
   "attempted": [
     "stepmania-psvita b123--60bcad77c43c4ab9840d8aa4.vpk",
-    "icon0.png"
+    "icon0.png",
+    "shot_01.png"
   ],
   "status": "CREATING",
   "created_at": "2026-11-29T20:45:09+00:00",
