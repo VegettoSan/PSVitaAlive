@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitacockpit/0305edd12d2408c4e508fa57690f52dadf218e09c5a932c7f7c81aabef272d01.png": "shot_01.png"
   },
   "attempted": [
-    "vitacockpit v1.04.vpk"
+    "vitacockpit v1.04.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-11-29T23:29:04+00:00",
