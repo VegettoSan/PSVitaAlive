@@ -1,0 +1,44 @@
+{
+  "app_id": "ftp-for-vita",
+  "identifier": "psvitaalive-ftp-for-vita",
+  "source_url": "https://github.com/M-Essa11/FTP-for-Vita/releases/download/v1.0.0/FTPForVita.vpk",
+  "files": {
+    "ftp-for-vita v1.0.0.vpk": {
+      "size": 91764,
+      "md5": "65515d2b9022c895d3408ca72b43d7ee",
+      "sha256": "fcecc11b29e4c40b65393c0fa8aaea4256bb545b910b4d548f79470476d8043d"
+    },
+    "icon0.png": {
+      "size": 1756,
+      "md5": "dcc9faca22bd478c6bc9acc4cbbaef49",
+      "sha256": "39202f1473d9764315dfd07c59d53ca869c4aa58bde9fd8dca178dbe35ebb0dd"
+    },
+    "SOURCES.txt": {
+      "size": 492,
+      "md5": "d0b8d1a1b599200ac7b410d319a34c9a",
+      "sha256": "c7ca911ec1aac785b1d0c936c5a1c02999b4b4b485bd20de9a1ce49c11ffa396"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ftp-for-vita/39202f1473d9764315dfd07c59d53ca869c4aa58bde9fd8dca178dbe35ebb0dd.png": "icon0.png"
+  },
+  "attempted": [
+    "ftp-for-vita v1.0.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-11-29T23:35:44+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "FTPV00001",
+    "name": "FTP for Vita Installer",
+    "search_title": "FTP for Vita Installer",
+    "version": "1.0.0",
+    "repo": "M-Essa11/FTP-for-Vita",
+    "tag": "v1.0.0",
+    "asset": "FTPForVita.vpk",
+    "url": "https://github.com/M-Essa11/FTP-for-Vita/releases/download/v1.0.0/FTPForVita.vpk",
+    "size": 91764,
+    "sha256": "fcecc11b29e4c40b65393c0fa8aaea4256bb545b910b4d548f79470476d8043d",
+    "creator": "M-Essa11"
+  }
+}
