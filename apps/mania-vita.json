@@ -16,9 +16,9 @@
   "v": "1.1.0",
   "vd": "2026-11-15",
   "sz": 4308343,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mania-vita/5ac51f86cde28f5e36d314754cb64dabd51c0a1a58cfa20af46441e54478fbc8.png",
+  "ic": "https://archive.org/download/psvitaalive-mania-vita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mania-vita/5fd55f31f1fd3e5a9e633c56ce78dfe3c9e47def404b3ba02d00350cf8356541.png"
+    "https://archive.org/download/psvitaalive-mania-vita/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:1450934420",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/sadports102/mania-vita/releases/download/v1.1.0/maniavitav1.1.0.vpk",
+      "u": "https://archive.org/download/psvitaalive-mania-vita/mania-vita%20v1.1.0.vpk",
       "rec": true
     }
   ]
