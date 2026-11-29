@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/hometidy-vita/7cb282da7ddf22c666df73a6077f1dbf108426dde25f36f8a142376d1b09de6c.png": "shot_01.png"
   },
   "attempted": [
-    "hometidy-vita v1.0.4.vpk"
+    "hometidy-vita v1.0.4.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-11-29T22:52:53+00:00",
