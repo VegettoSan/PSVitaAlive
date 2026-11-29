@@ -1,0 +1,56 @@
+{
+  "app_id": "godotvitasystemtest",
+  "identifier": "psvitaalive-godotvitasystemtest",
+  "source_url": "https://github.com/Bunkai9448/GodotVitaSystemTest/releases/download/v0.05-alpha/Operating.System.Testing.vpk",
+  "files": {
+    "godotvitasystemtest v0.05-alpha.vpk": {
+      "size": 19768772,
+      "md5": "c31d58a21f30708ac45499b668ae0f55",
+      "sha256": "de1e7a7e44669f1c871fdbd38b87fb5d8963d5275f896b47c833298e49d65db4"
+    },
+    "icon0.png": {
+      "size": 5180,
+      "md5": "0d2a89567ffcbd5836e81569ecfb1ab5",
+      "sha256": "e557211044c66f46b13daf5b931b81ec94b5302e449803f8308ec5bd46533e02"
+    },
+    "shot_01.png": {
+      "size": 11887,
+      "md5": "83b21273028dd5c4043b63e857e316d7",
+      "sha256": "c9bd7562279345cb71ac1dbf2861bbec056d52ce82ffab02e57575bd0936603a"
+    },
+    "shot_02.png": {
+      "size": 77101,
+      "md5": "1c6aa16980bd8294d08211b105e1266e",
+      "sha256": "6440f552500ce1c9a73af990fd8e02f53c30585391e048096d41ed8be2e91c0b"
+    },
+    "SOURCES.txt": {
+      "size": 905,
+      "md5": "168b90897f8230aad2313a09d5dd4102",
+      "sha256": "a5f2a770e2b5eafca07139c252bccd0aaf598c042473f1e1e6271cb65e6bac8f"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/godotvitasystemtest/e557211044c66f46b13daf5b931b81ec94b5302e449803f8308ec5bd46533e02.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/godotvitasystemtest/c9bd7562279345cb71ac1dbf2861bbec056d52ce82ffab02e57575bd0936603a.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/godotvitasystemtest/6440f552500ce1c9a73af990fd8e02f53c30585391e048096d41ed8be2e91c0b.png": "shot_02.png"
+  },
+  "attempted": [
+    "godotvitasystemtest v0.05-alpha.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-11-29T22:12:39+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "BUNKAI010",
+    "name": "Operating System Testing",
+    "search_title": "Operating System Testing",
+    "version": "0.05-alpha",
+    "repo": "Bunkai9448/GodotVitaSystemTest",
+    "tag": "v0.05-alpha",
+    "asset": "Operating.System.Testing.vpk",
+    "url": "https://github.com/Bunkai9448/GodotVitaSystemTest/releases/download/v0.05-alpha/Operating.System.Testing.vpk",
+    "size": 19768772,
+    "sha256": "de1e7a7e44669f1c871fdbd38b87fb5d8963d5275f896b47c833298e49d65db4",
+    "creator": "Bunkai"
+  }
+}
