@@ -1,0 +1,41 @@
+{
+  "id": "openrct2vita",
+  "tid": "ORCV00001",
+  "n": "OpenRCT2Vita",
+  "d": "OpenRCT2Vita is a new port built on a modern OpenRCT2 version instead of the old OpenRCT2-CE code base.",
+  "ld": "OpenRCT2Vita is a new port built on a modern OpenRCT2 version instead of the old OpenRCT2-CE code base. The focus is on performance, Vita-friendly controls and a few Vita-exclusive extras.",
+  "aids": [
+    "paxrisen"
+  ],
+  "cid": "ports",
+  "sids": [
+    "simulation"
+  ],
+  "req": "- Your own copy of RollerCoaster Tycoon 2 – no game files are included\n- Copy the OpenRCT2 data folder to ux0:data/OpenRCT2/data/.\n- Copy your RCT2 files (Data, ObjData, Landscapes, Scenarios, …) to ux0:data/OpenRCT2/rct2/.",
+  "st": "Archive",
+  "v": "OpenRCT2Vitav.1.0.3",
+  "vd": "2026-11-25",
+  "sz": 6914914,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/openrct2vita/9ae1639352be0e0b98ef3b32bf61a815ad88ae8f00c5f11c38fae3804ddab2e7.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/openrct2vita/c4f41db92b9a8d47fc6f6b0a0cfd89d2244d5c09ca9cd0de33231dbbb9ecdd91.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/openrct2vita/1b50479a8af7388a2e22cc36e13e2d311f00c4418fc6010bc2e224aec87d5190.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1459140302",
+  "su": "https://github.com/Paxrisen/OpenRCT2Vita",
+  "rp": "https://github.com/Paxrisen/OpenRCT2Vita/releases/tag/OpenRCT2Vitav.1.0.3",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/Paxrisen/OpenRCT2Vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/Paxrisen/OpenRCT2Vita/releases/download/OpenRCT2Vitav.1.0.3/OpenRCT2Vita_v1.0.3.vpk",
+      "rec": true
+    }
+  ]
+}

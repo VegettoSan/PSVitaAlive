@@ -1,0 +1,41 @@
+{
+  "id": "the-sims-medieval-ios-vita",
+  "tid": "PSVSIMSMD",
+  "n": "The Sims Medieval",
+  "d": "iOS to PSVita Port of The Sims Medieval",
+  "ld": "An unofficial, native **iOS-to-PS Vita wrapper port** of *The Sims Medieval* for iPad (v1.0.1, 32-bit ARMv7 Mach-O). A custom Mach-O loader runs the original executable on the Vita, while Apple's UIKit and Foundation calls are replaced by a high-level emulation (HLE) layer and rendering goes through vitaGL.",
+  "aids": [
+    "metalsyntax"
+  ],
+  "cid": "ports",
+  "sids": [
+    "simulation"
+  ],
+  "req": "- Extract the required game data files into ux0:data/simsmedieval/ as detailed in the README.\n- CFW & plugins: PS Vita on custom firmware, with the kubridge plugin required (the port uses\n- Game files: a decrypted IPA of The Sims Medieval for iPad (v1.0.1, FairPlay cryptid 0). Extract the\n- Stage the game data: put the Payload/<App>.app bundle in the repository root as game_app (a folder or a symlink),\n- Copy to the Vita (ux0:data/simsmedieval/): copy the contents of ux0_data/simsmedieval/ to that folder, with VitaShell\n- Your own decrypted game bundle as game_app (never committed; the repository .gitignore excludes game files).\n- This repository does NOT contain game code, binaries, graphics, or other game assets. To play, you must provide your own\n- Game files are never distributed. You always need your own legally obtained copy of the game.",
+  "st": "Archive",
+  "v": "0.1",
+  "vd": "2026-11-20",
+  "sz": 2906506,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/the-sims-medieval-ios-vita/c6104b8bd8a3fcb3a21cedede18311f457e744f4ccea511f2781959fe86bd658.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/the-sims-medieval-ios-vita/a7359628fdbcb3ddf696faafc6344532cec1c43309351d03e4b4042c79e922d9.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/the-sims-medieval-ios-vita/a59dd48e1f0bc1596565b568dcad838a3ed8537196df6fed3f2f54c8949a24de.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1463113851",
+  "su": "https://github.com/MetalSyntax/The-Sims-Medieval-iOS-vita",
+  "rp": "https://github.com/MetalSyntax/The-Sims-Medieval-iOS-vita/releases/tag/v0.1",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/MetalSyntax/The-Sims-Medieval-iOS-vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/MetalSyntax/The-Sims-Medieval-iOS-vita/releases/download/v0.1/simsmedieval.vpk",
+      "rec": true
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "mushihimesama-vita",
+  "tid": "BUGP00001",
+  "n": "Mushihimesama",
+  "d": "An unofficial PlayStation Vita port of iOS \"Bug Princess\" (CAVE).",
+  "ld": "An unofficial PlayStation Vita port of iOS **Mushihimesama** (Bug Princess, CAVE, 2011, version 1.0.8).",
+  "aids": [
+    "nahucirujano"
+  ],
+  "cid": "ports",
+  "sids": [
+    "shooter"
+  ],
+  "req": "- Plugins: kubridge.skprx (0.3.1 hotfix) and libshacccg.suprx must be installed.\n- Game files: No copyrighted game assets are included. You must provide the decrypted contents of deathsmiles.app/ from your own copy of Bug Princess 1.0.9 for iOS (.ipa) and place them in ux0:data/mushihimesama/app/.\n- The port runs the original iOS game code on the Vita through a custom loader that recreates the parts of iOS the game needs. It runs at 60 FPS on a stock Vita, without overclocking or plugins. You can play in landscape (YOKO) with physical buttons and side wallpapers, or in portrait (TATE) with the touch screen, just like on the iPhone. It also includes a controls menu styled after the PC version and a LiveArea manual.\n- This project contains no game files. You need your own copy of the iOS game.\n- A PlayStation Vita with HENkaku / h-encore / Ensō. Tested on PCH-2000 and PCH-1000, both on firmware 3.60 with Ensō.\n- kubridge v0.3.1 Hotfix installed (ur0:tai/kubridge.skprx listed under KERNEL in ur0:tai/config.txt).\n- libshacccg.suprx extracted to ur0:data/ (required by vitaGL).\n- Copy the game data. Copy the whole contents of mushihime1AC.app/ to ux0:data/mushihimesama/app/ on your Vita (for example with VitaShell over USB or FTP).\n- The Vita needs a plugin to use a Bluetooth controller. In TATE, the port reads controllers that a plugin adds as an extra controller, such as ds34vita (DualShock 3 / DualShock 4 / DualSense), VitaControl or X1Vita (Xbox One). It also reads plugins that merge the controller into the Vita's own buttons.\n- The bezels are included in the VPK. To use your own artwork, place a PNG with the same name in ux0:data/mushihimesama/; it takes priority over the built-in one.\n- Save data. Saves are written atomically, with a backup copy, to ux0:data/mushihimesama/Documents/.",
+  "st": "Archive",
+  "v": "1.0",
+  "vd": "2026-11-28",
+  "sz": 12868661,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mushihimesama-vita/3729df16bdbfec5b40e59c136fb46201b024a594acc9345409b12163d99c20e8.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mushihimesama-vita/58173366aa67b5befd7594b8478bcf2d52c5d85d104a3710258393a34477a052.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mushihimesama-vita/90fe5873f60c230cfbb459546bc8ffe95f10e72e6211d4219ce63a1be99d8c82.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1475118279",
+  "su": "https://github.com/nahucirujano/mushihimesama-vita",
+  "rp": "https://github.com/nahucirujano/mushihimesama-vita/releases/tag/v1.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/nahucirujano/mushihimesama-vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/nahucirujano/mushihimesama-vita/releases/download/v1.0/Mushihimesama_1.0.vpk",
+      "rec": true
+    }
+  ]
+}

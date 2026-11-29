@@ -7481,6 +7481,21 @@
     "ic": "https://github.com/Nyabsi.png"
   },
   {
+    "id": "nahucirujano",
+    "n": "nahucirujano",
+    "b": "Player of Tetris Grand Master, Left 4 Dead, Pac-Man Championship Edition, and Shmups.",
+    "av": "https://avatars.githubusercontent.com/u/19995906?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/nahucirujano",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "namelessghoul0",
     "n": "NamelessGhoul0",
     "av": "https://github.com/NamelessGhoul0.png",

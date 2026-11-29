@@ -1,0 +1,41 @@
+{
+  "id": "temple-run-ios-vita",
+  "tid": "PSVTEMRUN",
+  "n": "Temple Run",
+  "d": "An unofficial, native **iOS-to-PS Vita wrapper port** of *Temple Run* v1.5 (originally developed by **Imangi Studios**).",
+  "ld": "An unofficial, native **iOS-to-PS Vita wrapper port** of *Temple Run* v1.5 (originally developed by **Imangi Studios**).",
+  "aids": [
+    "metalsyntax"
+  ],
+  "cid": "ports",
+  "sids": [
+    "platformer"
+  ],
+  "req": "- Extract the required game data files into ux0:data/templerun/ as detailed in the README.\n- Copy the staged data to ux0:data/templerun/ on the Vita.\n- This software does NOT contain original game code, binaries, copyrighted graphics, or game assets. The authors do not promote or condone piracy in any way. To play, you must provide your own legally obtained, decrypted copy of the iOS .ipa (Temple Run v1.5, iOS 3.0+, cryptid 0).\n- Game files are never distributed. You always need your own legally obtained copy of the game.",
+  "st": "Archive",
+  "v": "0.1",
+  "vd": "2026-11-20",
+  "sz": 2931781,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/temple-run-ios-vita/47656dfe8aacc22ab231bd56cfc8c360f57b24c94f0679d50fc8e7ec76f4e9bc.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/temple-run-ios-vita/8c3267df2426cba870b05ee1e0eff6dbc182a1352f7087ec1ce429876a40db51.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/temple-run-ios-vita/09a6039a00da0d20262723c3e819717f759665eae15fb5d21d97832982b0473b.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1463671389",
+  "su": "https://github.com/MetalSyntax/Temple-Run-iOS-vita",
+  "rp": "https://github.com/MetalSyntax/Temple-Run-iOS-vita/releases/tag/v0.1",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/MetalSyntax/Temple-Run-iOS-vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/MetalSyntax/Temple-Run-iOS-vita/releases/download/v0.1/templerun.vpk",
+      "rec": true
+    }
+  ]
+}

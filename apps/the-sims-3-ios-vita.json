@@ -1,0 +1,41 @@
+{
+  "id": "the-sims-3-ios-vita",
+  "tid": "PSVSIMS3I",
+  "n": "The Sims 3",
+  "d": "iOS to PSVita Port of The Sims 3",
+  "ld": "Work-in-progress port of the iOS version of The Sims 3 (v1.3.86) to the PS Vita, using a custom Mach-O loader and Objective-C runtime. Not playable yet: it has not been run on hardware.",
+  "aids": [
+    "metalsyntax"
+  ],
+  "cid": "ports",
+  "sids": [
+    "simulation"
+  ],
+  "req": "- Extract the game data files into ux0:data/thesims3ios/.\n- libshacccg.suprx in ur0:data/ (extract it with ShaRKBR33D (https://github.com/Rinnegatamante/ShaRKBR33D/releases/latest)).\n- Game files are never distributed. You always need your own legally obtained copy of the game.",
+  "st": "Archive",
+  "v": "0.1",
+  "vd": "2026-11-20",
+  "sz": 2451576,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/the-sims-3-ios-vita/274bce26f8bb1e0022b09279198ca577fc84e8ebd7763c430cb1bcfc5307453b.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/the-sims-3-ios-vita/275d24564b56ace3e4d4ec3190d6cd4771a1d13efcdfdee7a4e02b87231cb624.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/the-sims-3-ios-vita/36af9d11ab21a8a5e2cbba248f8481e5011a31dadafaa62e7a2ee5b2acaf8745.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1456178119",
+  "su": "https://github.com/MetalSyntax/The-Sims-3-iOS-vita",
+  "rp": "https://github.com/MetalSyntax/The-Sims-3-iOS-vita/releases/tag/v0.1",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/MetalSyntax/The-Sims-3-iOS-vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/MetalSyntax/The-Sims-3-iOS-vita/releases/download/v0.1/thesims3ios.vpk",
+      "rec": true
+    }
+  ]
+}

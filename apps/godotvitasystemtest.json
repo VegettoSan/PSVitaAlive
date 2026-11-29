@@ -1,0 +1,41 @@
+{
+  "id": "godotvitasystemtest",
+  "tid": "BUNKAI010",
+  "n": "Operating System Testing",
+  "d": "A Godot mini tool to test various things so you can debug and tinker with simple parts before doing your big project.",
+  "ld": "This project is focused on creating homebrew for the PS Vita. However you should be able to reuse everything for any other platform, as long as you have the sdk and templates for such system.",
+  "aids": [
+    "bunkai"
+  ],
+  "cid": "development",
+  "sids": [
+    "development-tools"
+  ],
+  "req": "- no data",
+  "st": "Legacy",
+  "v": "0.05-alpha",
+  "vd": "2024-01-17",
+  "sz": 19768772,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/godotvitasystemtest/e557211044c66f46b13daf5b931b81ec94b5302e449803f8308ec5bd46533e02.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/godotvitasystemtest/c9bd7562279345cb71ac1dbf2861bbec056d52ce82ffab02e57575bd0936603a.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/godotvitasystemtest/6440f552500ce1c9a73af990fd8e02f53c30585391e048096d41ed8be2e91c0b.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:744140745",
+  "su": "https://github.com/Bunkai9448/GodotVitaSystemTest",
+  "rp": "https://github.com/Bunkai9448/GodotVitaSystemTest/releases/tag/v0.05-alpha",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/Bunkai9448/GodotVitaSystemTest"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/Bunkai9448/GodotVitaSystemTest/releases/download/v0.05-alpha/Operating.System.Testing.vpk",
+      "rec": true
+    }
+  ]
+}

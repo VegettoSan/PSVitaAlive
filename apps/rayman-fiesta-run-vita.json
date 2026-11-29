@@ -1,0 +1,41 @@
+{
+  "id": "rayman-fiesta-run-vita",
+  "tid": "PSVRFR001",
+  "n": "Rayman Fiesta Run",
+  "d": "iOS to PS Vita port of Ubisoft Rayman Fiesta Run",
+  "ld": "An unofficial, native **iOS-to-PS Vita wrapper port** of *Rayman Fiesta Run* (originally developed by **Ubisoft Montpellier** and **Pastagames**).",
+  "aids": [
+    "metalsyntax"
+  ],
+  "cid": "ports",
+  "sids": [
+    "platformer"
+  ],
+  "req": "- Enso 3.60/3.65, kubridge in ur0:tai/config.txt (KERNEL section), and libshacccg.suprx in ur0:data/.\n- Game files: a decrypted Rayman Fiesta Run 1.2.3 iOS .ipa (cryptid 0). Clone the repo, extract Payload/<App>.app/ (the folder with the rfr_dev executable), link it as game_app and run:\n- This stages ux0_data/raymanfiesta/ (game_app/, rebase.bin, binds.bin, nibs/, controls.txt) and converts the music to .ogg (needs ffmpeg). The game data is about 1.1 GB.\n- Copy ux0_data/raymanfiesta/ to ux0:raymanfiesta/ on the Vita (not ux0:data/: the game's folder tree is too deep for it). Documents/ and logs/ are created automatically.\n- libshacccg.suprx in ur0:data/ (extract it with ShaRKBR33D).\n- Copy ux0_data/raymanfiesta/ to ux0:raymanfiesta/ on the Vita. Do not use ux0:data/: the game's casa_gamedata tree is 9 folders deep under ux0:data/raymanfiesta/game_app/, and ux0: supports at most 8 nested folders. Documents/ and logs/ are created automatically.\n- This software does NOT contain original game code, binaries, copyrighted graphics, or game assets. The authors do not promote or condone piracy in any way. To play, you must provide your own legally obtained, decrypted copy of the iOS .ipa.\n- Game files are never distributed. You always need your own legally obtained copy of the game.",
+  "st": "Archive",
+  "v": "0.1",
+  "vd": "2026-11-12",
+  "sz": 2009077,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rayman-fiesta-run-vita/7ef56ec84e0d2f8bc75728660f6e06023310222cd356033c57f660a174d81d2b.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rayman-fiesta-run-vita/876b5d31fd263254614584c9bffb9f24008df7a3d55e091a65cf9449933ed290.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rayman-fiesta-run-vita/af44532e891c037111c70c1b7b8b343eda5daccc8b4ff297adebc9e313b34ed6.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1454637046",
+  "su": "https://github.com/MetalSyntax/Rayman-Fiesta-Run-vita",
+  "rp": "https://github.com/MetalSyntax/Rayman-Fiesta-Run-vita/releases/tag/v0.1",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/MetalSyntax/Rayman-Fiesta-Run-vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/MetalSyntax/Rayman-Fiesta-Run-vita/releases/download/v0.1/raymanfiesta.vpk",
+      "rec": true
+    }
+  ]
+}

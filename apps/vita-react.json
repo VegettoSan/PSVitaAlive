@@ -1,0 +1,40 @@
+{
+  "id": "vita-react",
+  "tid": "REACT0000",
+  "n": "reAct",
+  "d": "re-Activate Vita Dev/Testkits by tricking the clock",
+  "ld": "Re-Activate Vita Dev/Testkits by tricking the clock",
+  "aids": [
+    "freakler"
+  ],
+  "cid": "system",
+  "sids": [
+    "account"
+  ],
+  "req": "- no data",
+  "st": "Archive",
+  "v": "0.80",
+  "vd": "2026-03-21",
+  "sz": 189217,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-react/bea7d15a1c524d480ab51902480bf9c699da67588a2887addad700a60e54cacb.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-react/69528e414be8688bfe1ea8260c00c23b133f3e8551711f276bc696f91966e645.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1188282298",
+  "su": "https://github.com/Freakler/vita-reAct",
+  "rp": "https://github.com/Freakler/vita-reAct/releases/tag/v0.80",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/Freakler/vita-reAct"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/Freakler/vita-reAct/releases/download/v0.80/reAct_v080.vpk",
+      "rec": true
+    }
+  ]
+}
