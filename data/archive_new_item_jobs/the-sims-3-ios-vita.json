@@ -1,0 +1,56 @@
+{
+  "app_id": "the-sims-3-ios-vita",
+  "identifier": "psvitaalive-the-sims-3-ios-vita",
+  "source_url": "https://github.com/MetalSyntax/The-Sims-3-iOS-vita/releases/download/v0.1/thesims3ios.vpk",
+  "files": {
+    "the-sims-3-ios-vita v0.1.vpk": {
+      "size": 2451576,
+      "md5": "40bcc7f067a09e7a541440ad43dd6c49",
+      "sha256": "c0d7f7067dd25dc4bb81f3898543eeb217ed5832a661d015176e4ceaad6d1f86"
+    },
+    "icon0.png": {
+      "size": 6655,
+      "md5": "d71b10b1baea22eefcf5a3d768e8e25e",
+      "sha256": "274bce26f8bb1e0022b09279198ca577fc84e8ebd7763c430cb1bcfc5307453b"
+    },
+    "shot_01.png": {
+      "size": 73694,
+      "md5": "f3263cb0f1e16d491d61ea3c0f12e90d",
+      "sha256": "275d24564b56ace3e4d4ec3190d6cd4771a1d13efcdfdee7a4e02b87231cb624"
+    },
+    "shot_02.png": {
+      "size": 66988,
+      "md5": "dffe79da8e9c3bc73030bfee3d1161bf",
+      "sha256": "36af9d11ab21a8a5e2cbba248f8481e5011a31dadafaa62e7a2ee5b2acaf8745"
+    },
+    "SOURCES.txt": {
+      "size": 865,
+      "md5": "c1078ee923fb0c4cd5bc052e4ec7a6d7",
+      "sha256": "c403c2b8e52b5f16ff09c41398259b7e120f3c72cdfbb29a7e18c41b5576a031"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/the-sims-3-ios-vita/274bce26f8bb1e0022b09279198ca577fc84e8ebd7763c430cb1bcfc5307453b.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/the-sims-3-ios-vita/275d24564b56ace3e4d4ec3190d6cd4771a1d13efcdfdee7a4e02b87231cb624.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/the-sims-3-ios-vita/36af9d11ab21a8a5e2cbba248f8481e5011a31dadafaa62e7a2ee5b2acaf8745.png": "shot_02.png"
+  },
+  "attempted": [
+    "the-sims-3-ios-vita v0.1.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-11-29T22:06:23+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "PSVSIMS3I",
+    "name": "The Sims 3",
+    "search_title": "The Sims 3",
+    "version": "0.1",
+    "repo": "MetalSyntax/The-Sims-3-iOS-vita",
+    "tag": "v0.1",
+    "asset": "thesims3ios.vpk",
+    "url": "https://github.com/MetalSyntax/The-Sims-3-iOS-vita/releases/download/v0.1/thesims3ios.vpk",
+    "size": 2451576,
+    "sha256": "c0d7f7067dd25dc4bb81f3898543eeb217ed5832a661d015176e4ceaad6d1f86",
+    "creator": "MetalSyntax"
+  }
+}
