@@ -1,0 +1,41 @@
+{
+  "id": "costumequestvita",
+  "tid": "CSTMQST01",
+  "n": "Costume Quest",
+  "d": "PS Vita port of Costume Quest, based on the 2015 Android/OUYA PowerVR build.",
+  "ld": "PS Vita port of Costume Quest, based on the 2015 Android/OUYA PowerVR build. It loads the original ARM libraries from the APK using so_util, FalsoJNI and vitaGL, starting from the soloader-boilerplate.",
+  "aids": [
+    "ggdrn"
+  ],
+  "cid": "ports",
+  "sids": [
+    "rpg"
+  ],
+  "req": "- and libshacccg.suprx are still required. The package does not include original game files.\n- kubridge.skprx and libshacccg.suprx on the Vita.\n- The original game data pack, game libraries, saves and translations are not\n- Place translation tables in ux0:data/costumequest/translations/<name>/.\n- Install kubridge.skprx and provide libshacccg.suprx on your Vita.\n- Place your compatible game APK at ux0:data/costumequest/game.apk.",
+  "st": "Archive",
+  "v": "1.01",
+  "vd": "2026-10-26",
+  "sz": 1046122,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/costumequestvita/6b45a467c85908f961812ffc81841a7455a2eb245456f4433f107984841c252f.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/costumequestvita/87eb8b4f6b16ca497ad6acd9f752caff736a1a86f89a101dfce63f1804ee1d19.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/costumequestvita/c90c401f76bda0dc9b84bd224bade82751649ebdd5f20b1ef2ee5a8e6c559243.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1424854171",
+  "su": "https://github.com/ggdrn/CostumeQuestVita",
+  "rp": "https://github.com/ggdrn/CostumeQuestVita/releases/tag/1.01",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/ggdrn/CostumeQuestVita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/ggdrn/CostumeQuestVita/releases/download/1.01/CostumeQuestVita-1.01.vpk",
+      "rec": true
+    }
+  ]
+}

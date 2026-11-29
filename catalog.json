@@ -150,6 +150,46 @@
     ]
   },
   {
+    "id": "mmmerge-vita",
+    "tid": "MMVITA001",
+    "n": "MMMerge Vita",
+    "d": "MMMerge Vita: Might and Magic VI, VII and VIII on PlayStation Vita through OpenYAMM. Custom controls, touch aiming, adventure modes, an in-game guide and a Windows asset builder.",
+    "ld": "Downloads · Install · Build game data · Controls · Credits",
+    "aids": [
+      "sapouni"
+    ],
+    "cid": "ports",
+    "sids": [
+      "rpg"
+    ],
+    "req": "- Install MMMerge-Vita-01.56.vpk over the existing app using VitaShell. Keep your game data, settings and saves in ux0:data/openyamm. The title ID remains MMVITA001 and the save format remains 100134. VitaShell and catalog installers show 01.56. The game and its logs show 01.52 because the runtime binaries are unchanged.\n- Keep working YAMT/SD2Vita entries intact and back up the active tai configuration before plugin changes. Copying a kernel plugin alone does not activate it. No plugin changes are needed just to update an already working installation.\n- For a fresh physical Vita setup, copy the compatible kubridge.skprx and, if using the fourth core, CapUnlocker.skprx to ur0:tai/ with VitaShell. Add the applicable lines under the existing KERNEL section of your active tai configuration:\n- If you do not already have matching prepared game data, use the [Windows Asset Builder](#windows-asset-builder) to create it from your installed originals.\n- Copy engine.zip and the worlds folder into ux0:data/openyamm/assets/ exactly as shown below. Keep these five inner ZIPs packed.\n- Back up ux0:data/openyamm first, then install the new VPK over app ID MMVITA001. Saves and personal settings are outside the installed app and are not included or replaced by the update. Leave working game-data archives in place. Do not replace or delete the whole data folder and do not overwrite your settings with a preset fragment.\n- Use the same VPK and generated data files. Install the VPK and place the archives in Vita3K's emulated ux0/data/openyamm/assets. Do not install the physical-console kernel plugins into the emulator. Hardware Vita is the priority; emulator compatibility is not guaranteed and does not replace physical testing.",
+    "st": "Archive",
+    "v": "01.56",
+    "vd": "2026-11-29",
+    "sz": 48391635,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mmmerge-vita/77d980dbc2f3b52074c4949f23413638de0eb951296f8d02e3c3e44297325e31.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mmmerge-vita/948c7fad04181baf3cfff51af602ce253816e4b5b4d28ce5e75d906773010c12.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1382411724",
+    "su": "https://github.com/sapouni/MMMerge-Vita",
+    "rp": "https://github.com/sapouni/MMMerge-Vita/releases/tag/v01.56",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/sapouni/MMMerge-Vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/sapouni/MMMerge-Vita/releases/download/v01.56/MMMerge-Vita-01.56.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "mofa-vita",
     "tid": "KNIF00540",
     "n": "mofa-vita - Witch on the Holy Night",
@@ -354,6 +394,46 @@
       "https://archive.org/download/smg-vita/shot0.png",
       "https://archive.org/download/smg-vita/shot.png",
       "https://archive.org/download/smg-vita/shot1.png"
+    ]
+  },
+  {
+    "id": "duskonvita",
+    "tid": "TWVT00001",
+    "n": "DuskOnVita",
+    "d": "Independent, unofficial PS Vita port built on Dusklight.",
+    "ld": "A fan port of **The Legend of Zelda: Twilight Princess** to the PlayStation Vita. Unofficial, and very much a work in progress.",
+    "aids": [
+      "nathanknet"
+    ],
+    "cid": "ports",
+    "sids": [
+      "fps"
+    ],
+    "req": "- to the PS Vita, built on Dusklight. No game data is included: you need your own dump of the\n- No game data in here. You bring your own legally obtained copy of the game.\n- Copy your disc image into ux0:data/twilight-vita/ (the game creates the folder the first time",
+    "st": "Archive",
+    "v": "0.9.1",
+    "vd": "2026-11-28",
+    "sz": 11891454,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/duskonvita/333bca95a1c0c32f2d9d2fd00bdb1f39812a39302ececfeba433da013d2092b0.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/duskonvita/46e586937a96966b6d772d9beaf039988291ced80d9a9a577f399e5b5ed774b3.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1430483889",
+    "su": "https://github.com/NathanKneT/DuskOnVita",
+    "rp": "https://github.com/NathanKneT/DuskOnVita/releases/tag/v0.9.1",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/NathanKneT/DuskOnVita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/NathanKneT/DuskOnVita/releases/download/v0.9.1/DuskOnVita.vpk",
+        "rec": true
+      }
     ]
   },
   {
@@ -1108,10 +1188,10 @@
     "v": "1.1.1",
     "vd": "2026-11-26",
     "sz": 3515735,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/prince-of-persia-warrior-within-vita/93c0df7ba002db6b564e9bf5448d9f83cac6312ce7981665caf49d9c91cc0178.png",
+    "ic": "https://archive.org/download/psvitaalive-prince-of-persia-warrior-within-vita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/prince-of-persia-warrior-within-vita/2d95acffa4e08a07d48e4a251c782995bde454e44861198211a4ee59f6cb9b0d.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/prince-of-persia-warrior-within-vita/ed3bc7fcf378ca04c58a590f5bd279b86718eaf5dc6d2e34f29d7d2c239f6f32.png"
+      "https://archive.org/download/psvitaalive-prince-of-persia-warrior-within-vita/shot_01.png",
+      "https://archive.org/download/psvitaalive-prince-of-persia-warrior-within-vita/shot_02.png"
     ],
     "sn": "Orbit",
     "si": "gh:1446460555",
@@ -1126,7 +1206,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/MetalSyntax/Prince-of-Persia-Warrior-Within-vita/releases/download/v1.1.1/princeofpersiawarriorwithin.vpk",
+        "u": "https://archive.org/download/psvitaalive-prince-of-persia-warrior-within-vita/prince-of-persia-warrior-within-vita%20v1.1.1.vpk",
         "rec": true
       }
     ]
@@ -3083,10 +3163,10 @@
     "v": "0.1",
     "vd": "2026-11-20",
     "sz": 2931781,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/temple-run-ios-vita/47656dfe8aacc22ab231bd56cfc8c360f57b24c94f0679d50fc8e7ec76f4e9bc.png",
+    "ic": "https://archive.org/download/psvitaalive-temple-run-ios-vita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/temple-run-ios-vita/8c3267df2426cba870b05ee1e0eff6dbc182a1352f7087ec1ce429876a40db51.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/temple-run-ios-vita/09a6039a00da0d20262723c3e819717f759665eae15fb5d21d97832982b0473b.png"
+      "https://archive.org/download/psvitaalive-temple-run-ios-vita/shot_01.png",
+      "https://archive.org/download/psvitaalive-temple-run-ios-vita/shot_02.png"
     ],
     "sn": "Orbit",
     "si": "gh:1463671389",
@@ -3101,7 +3181,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/MetalSyntax/Temple-Run-iOS-vita/releases/download/v0.1/templerun.vpk",
+        "u": "https://archive.org/download/psvitaalive-temple-run-ios-vita/temple-run-ios-vita%20v0.1.vpk",
         "rec": true
       }
     ]
@@ -3165,10 +3245,10 @@
     "v": "0.1",
     "vd": "2026-11-20",
     "sz": 2451576,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/the-sims-3-ios-vita/274bce26f8bb1e0022b09279198ca577fc84e8ebd7763c430cb1bcfc5307453b.png",
+    "ic": "https://archive.org/download/psvitaalive-the-sims-3-ios-vita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/the-sims-3-ios-vita/275d24564b56ace3e4d4ec3190d6cd4771a1d13efcdfdee7a4e02b87231cb624.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/the-sims-3-ios-vita/36af9d11ab21a8a5e2cbba248f8481e5011a31dadafaa62e7a2ee5b2acaf8745.png"
+      "https://archive.org/download/psvitaalive-the-sims-3-ios-vita/shot_01.png",
+      "https://archive.org/download/psvitaalive-the-sims-3-ios-vita/shot_02.png"
     ],
     "sn": "Orbit",
     "si": "gh:1456178119",
@@ -3183,7 +3263,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/MetalSyntax/The-Sims-3-iOS-vita/releases/download/v0.1/thesims3ios.vpk",
+        "u": "https://archive.org/download/psvitaalive-the-sims-3-ios-vita/the-sims-3-ios-vita%20v0.1.vpk",
         "rec": true
       }
     ]
@@ -3206,10 +3286,10 @@
     "v": "0.1",
     "vd": "2026-11-20",
     "sz": 2906506,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/the-sims-medieval-ios-vita/c6104b8bd8a3fcb3a21cedede18311f457e744f4ccea511f2781959fe86bd658.png",
+    "ic": "https://archive.org/download/psvitaalive-the-sims-medieval-ios-vita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/the-sims-medieval-ios-vita/a7359628fdbcb3ddf696faafc6344532cec1c43309351d03e4b4042c79e922d9.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/the-sims-medieval-ios-vita/a59dd48e1f0bc1596565b568dcad838a3ed8537196df6fed3f2f54c8949a24de.png"
+      "https://archive.org/download/psvitaalive-the-sims-medieval-ios-vita/shot_01.png",
+      "https://archive.org/download/psvitaalive-the-sims-medieval-ios-vita/shot_02.png"
     ],
     "sn": "Orbit",
     "si": "gh:1463113851",
@@ -3224,7 +3304,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/MetalSyntax/The-Sims-Medieval-iOS-vita/releases/download/v0.1/simsmedieval.vpk",
+        "u": "https://archive.org/download/psvitaalive-the-sims-medieval-ios-vita/the-sims-medieval-ios-vita%20v0.1.vpk",
         "rec": true
       }
     ]
@@ -6612,9 +6692,9 @@
     "v": "1.0.0",
     "vd": "2026-11-11",
     "sz": 250692,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitaray/983e0c5df03c2e94a4716110cdcee41df63f6d8a2312ee042fef5bd7294f38e0.png",
+    "ic": "https://archive.org/download/psvitaalive-vitaray/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitaray/caf89059072d15fa58ecf1f24063559d68f5c0512cec1a60471128de3a0f0160.png"
+      "https://archive.org/download/psvitaalive-vitaray/shot_01.png"
     ],
     "sn": "Orbit",
     "si": "gh:1454515233",
@@ -6629,7 +6709,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/stevenjc2009-byte/vitaray/releases/download/v1.0.0/VitaRay.vpk",
+        "u": "https://archive.org/download/psvitaalive-vitaray/vitaray%20v1.0.0.vpk",
         "rec": true
       }
     ]
@@ -6721,6 +6801,88 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-ferrari-gt-evolution-vita/ferrari-gt-evolution-vita%20v1.0.0.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "real-soccer-2009-vita",
+    "tid": "PSVRS0009",
+    "n": "Real Soccer 2009",
+    "d": "iOS to PS Vita port of Real Soccer 2009",
+    "ld": "An unofficial, native **iOS-to-PS Vita wrapper port** of *Real Soccer 2009* (iOS v1.5.7, originally developed by",
+    "aids": [
+      "metalsyntax"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- libshacccg.suprx in ur0:data/ (extract it with ShaRKBR33D).\n- Copy the result to the Vita (ux0:data/realsoccer09/):\n- Game files are never distributed. You always need your own legally obtained copy of the game.",
+    "st": "Archive",
+    "v": "1.0.0",
+    "vd": "2026-11-10",
+    "sz": 1724096,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/real-soccer-2009-vita/5259db867c60dfcedd61cdd7e8e7a8f1dee90d455670ae72afa901c6c71f5ac7.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/real-soccer-2009-vita/d87817d7ae8b0cead30e874d51d788c3acb96fb5a7035a4eeb5604789de6de88.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/real-soccer-2009-vita/aa43d7f6babb4ecd75ce52c850cdddf20bd322becbc03cd5e2a632412787aa87.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1449050855",
+    "su": "https://github.com/MetalSyntax/Real-Soccer-2009-vita",
+    "rp": "https://github.com/MetalSyntax/Real-Soccer-2009-vita/releases/tag/v1.0.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/MetalSyntax/Real-Soccer-2009-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/MetalSyntax/Real-Soccer-2009-vita/releases/download/v1.0.0/realsoccer09.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "real-soccer-2010-vita",
+    "tid": "PSVRS0010",
+    "n": "Real Soccer 2010",
+    "d": "iOS to PS Vita port of Real Soccer 2010",
+    "ld": "An unofficial, native **iOS-to-PS Vita wrapper port** of *Real Soccer 2010* (originally developed by **Gameloft**, iPhone, 2009).",
+    "aids": [
+      "metalsyntax"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- libshacccg.suprx in ur0:data/ (extract it with ShaRKBR33D).\n- Extract the game files: open the .ipa as a ZIP and extract Payload/RSoccer10.app/.\n- Copy to the Vita (ux0:data/realsoccer10/):\n- Game files are never distributed. You always need your own legally obtained copy of the game.",
+    "st": "Archive",
+    "v": "1.0.0",
+    "vd": "2026-11-10",
+    "sz": 2055297,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/real-soccer-2010-vita/a008afdbd17952b862144071968202fa14594580e7e85b22c2150fdc84fd94f2.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/real-soccer-2010-vita/3deda087b82aed463310c09d1318060581d864abb542f457f61d90f9e971b716.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/real-soccer-2010-vita/b176e2860cabc6eccaaa635b0b5b50c6518cedb59a0a7838702658ef2f6463c4.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1449073300",
+    "su": "https://github.com/MetalSyntax/Real-Soccer-2010-vita",
+    "rp": "https://github.com/MetalSyntax/Real-Soccer-2010-vita/releases/tag/v1.0.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/MetalSyntax/Real-Soccer-2010-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/MetalSyntax/Real-Soccer-2010-vita/releases/download/v1.0.0/realsoccer10.vpk",
         "rec": true
       }
     ]
@@ -7318,6 +7480,46 @@
     "su": "https://github.com/ONElua/AutoPlugin2",
     "rp": "https://github.com/ONElua/AutoPlugin2/releases/tag/2.18",
     "ua": "2026-08-13T15:34:48.718920+00:00"
+  },
+  {
+    "id": "bsky-vita",
+    "tid": "BSKY00001",
+    "n": "BskyVita",
+    "d": "Bluesky (AT Protocol) homebrew client for PlayStation Vita",
+    "ld": "A native **Bluesky** (AT Protocol) client for the **PlayStation Vita**, written in Rust. Browse your timeline and custom feeds, post threads with images and alt text, watch video in colour, send DMs, and sign in with OAuth.",
+    "aids": [
+      "koalabuttz"
+    ],
+    "cid": "networking",
+    "sids": [
+      "messaging"
+    ],
+    "req": "- A homebrew-enabled Vita (HENkaku / h-encore / Enso) with VitaShell.",
+    "st": "Archive",
+    "v": "1.0.1",
+    "vd": "2026-11-07",
+    "sz": 15161295,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bsky-vita/7f7094e661f480191a2f9f79e466c4a83a01c3a7b92a5e65737ab6d7915679f0.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bsky-vita/7f7094e661f480191a2f9f79e466c4a83a01c3a7b92a5e65737ab6d7915679f0.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1253023716",
+    "su": "https://github.com/koalabuttz/bsky-vita",
+    "rp": "https://github.com/koalabuttz/bsky-vita/releases/tag/v1.0.1",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/koalabuttz/bsky-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/koalabuttz/bsky-vita/releases/download/v1.0.1/bsky-vita.vpk",
+        "rec": true
+      }
+    ]
   },
   {
     "id": "ultimate-spider-man",
@@ -8150,6 +8352,47 @@
     "su": "https://github.com/NekoMimiOfficial/NekoDrome",
     "rp": "https://github.com/NekoMimiOfficial/NekoDrome/releases/tag/v1.01",
     "ua": "2026-08-13T15:34:48.370319+00:00"
+  },
+  {
+    "id": "hero-of-sparta-ii-vita",
+    "tid": "PSVHOSII2",
+    "n": "Hero of Sparta II",
+    "d": "Android to PS Vita port of Hero of Sparta II for iOS",
+    "ld": "An unofficial, native **iOS-to-PS Vita wrapper port** of *Hero of Sparta II* (originally developed by **Gameloft**).",
+    "aids": [
+      "metalsyntax"
+    ],
+    "cid": "ports",
+    "sids": [
+      "action"
+    ],
+    "req": "- Copy its contents to ux0:data/heroofspartaii/game_app/.\n- Copy rebase.bin to ux0:data/heroofspartaii/rebase.bin.\n- Game Files: a decrypted Hero of Sparta II 1.0.2 iOS .ipa (FairPlay cryptid 0). Open it as a ZIP and extract Payload/HOS2.app/.\n- Copy the game files to ux0:data/heroofspartaii/:\n- This software does NOT contain original game code, binaries, copyrighted graphics, or game assets. The authors do not promote or condone piracy in any way. To play, you must provide your own legally obtained, decrypted copy of the iOS .ipa.\n- Game files are never distributed. You always need your own legally obtained copy of the game.",
+    "st": "Archive",
+    "v": "1.0.0",
+    "vd": "2026-11-04",
+    "sz": 2762566,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/hero-of-sparta-ii-vita/d760fb9bf228b37cd7680f5c75f58f63247a313ce627dd7d7fa9804d6353e948.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/hero-of-sparta-ii-vita/512fa5511401fa264093b0a2168b3b914f3cd39103c91a04d9d8c9a5dbcea9fc.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/hero-of-sparta-ii-vita/5cb118989ebdbf4a63472c2d09f83797a477e9732109583abf6ad308f6d0bbda.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1445858854",
+    "su": "https://github.com/MetalSyntax/Hero-of-Sparta-II-vita",
+    "rp": "https://github.com/MetalSyntax/Hero-of-Sparta-II-vita/releases/tag/v1.0.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/MetalSyntax/Hero-of-Sparta-II-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/MetalSyntax/Hero-of-Sparta-II-vita/releases/download/v1.0.0/heroofspartaii.vpk",
+        "rec": true
+      }
+    ]
   },
   {
     "id": "insurgency",
@@ -10028,6 +10271,47 @@
     "ua": "2026-08-13T15:34"
   },
   {
+    "id": "costumequestvita",
+    "tid": "CSTMQST01",
+    "n": "Costume Quest",
+    "d": "PS Vita port of Costume Quest, based on the 2015 Android/OUYA PowerVR build.",
+    "ld": "PS Vita port of Costume Quest, based on the 2015 Android/OUYA PowerVR build. It loads the original ARM libraries from the APK using so_util, FalsoJNI and vitaGL, starting from the soloader-boilerplate.",
+    "aids": [
+      "ggdrn"
+    ],
+    "cid": "ports",
+    "sids": [
+      "rpg"
+    ],
+    "req": "- and libshacccg.suprx are still required. The package does not include original game files.\n- kubridge.skprx and libshacccg.suprx on the Vita.\n- The original game data pack, game libraries, saves and translations are not\n- Place translation tables in ux0:data/costumequest/translations/<name>/.\n- Install kubridge.skprx and provide libshacccg.suprx on your Vita.\n- Place your compatible game APK at ux0:data/costumequest/game.apk.",
+    "st": "Archive",
+    "v": "1.01",
+    "vd": "2026-10-26",
+    "sz": 1046122,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/costumequestvita/6b45a467c85908f961812ffc81841a7455a2eb245456f4433f107984841c252f.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/costumequestvita/87eb8b4f6b16ca497ad6acd9f752caff736a1a86f89a101dfce63f1804ee1d19.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/costumequestvita/c90c401f76bda0dc9b84bd224bade82751649ebdd5f20b1ef2ee5a8e6c559243.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1424854171",
+    "su": "https://github.com/ggdrn/CostumeQuestVita",
+    "rp": "https://github.com/ggdrn/CostumeQuestVita/releases/tag/1.01",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/ggdrn/CostumeQuestVita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/ggdrn/CostumeQuestVita/releases/download/1.01/CostumeQuestVita-1.01.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "javita",
     "tid": "JAVITA001",
     "n": "JAVITA",
@@ -11215,6 +11499,47 @@
     "ic": "https://archive.org/download/real-racing-3-port-for-ps-vita/icon0.png",
     "ss": [
       "https://archive.org/download/real-racing-3-port-for-ps-vita/shot0.png"
+    ]
+  },
+  {
+    "id": "gt-racing-motor-academy-hd-vita",
+    "tid": "PSVGTRMA1",
+    "n": "GT Racing Motor Academy HD",
+    "d": "Android to PS Vita port of Gameloft's GT Racing Motor Academy HD",
+    "ld": "GT Racing: Motor Academy HD · PS Vita Port",
+    "aids": [
+      "metalsyntax"
+    ],
+    "cid": "ports",
+    "sids": [
+      "racing"
+    ],
+    "req": "- Copy libGTRacing.so to ux0:data/gtracingmotoracademyhd/.\n- Copy the entire GTRacing/ data folder (with audio, .ba4/.ba5 archives, gtracing.mp4) into ux0:data/gtracingmotoracademyhd/.\n- Copy libGTRacing.so to ux0:data/gtracingmotoracademyhd/ on your Vita.\n- This repository does not contain any copyrighted game assets, proprietary binaries, or media files. Users must provide their own\n- Game files are never distributed. You always need your own legally obtained copy of the game.",
+    "st": "Archive",
+    "v": "1.1.0",
+    "vd": "2026-10-18",
+    "sz": 1924475,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gt-racing-motor-academy-hd-vita/4c560639264d5c55f285f59ce14d40c141b51fd9c1a00c1cc51cccbcc02d4a9d.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gt-racing-motor-academy-hd-vita/9d85805048bfc6bbd20f881ff6d121cae940457b988f084ddc7a70b58f6b5e40.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gt-racing-motor-academy-hd-vita/0e0d9abaedefa7547a5d05e269bd96721dbf5f35ec40b61163b9c96cf490b73b.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1384534027",
+    "su": "https://github.com/MetalSyntax/GT-Racing-Motor-Academy-HD-vita",
+    "rp": "https://github.com/MetalSyntax/GT-Racing-Motor-Academy-HD-vita/releases/tag/v1.1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/MetalSyntax/GT-Racing-Motor-Academy-HD-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/MetalSyntax/GT-Racing-Motor-Academy-HD-vita/releases/download/v1.1.0/gtracingmotoracademyhd.vpk",
+        "rec": true
+      }
     ]
   },
   {
@@ -13460,6 +13785,47 @@
       "https://archive.org/download/arcaea-ps-vita/shot0.png",
       "https://archive.org/download/arcaea-ps-vita/shot1.png",
       "https://archive.org/download/arcaea-ps-vita/shot2.png"
+    ]
+  },
+  {
+    "id": "gt-racing-hyundai-edition-vita",
+    "tid": "PSVGTRHE1",
+    "n": "GT Racing Hyundai Edition",
+    "d": "Android to PS Vita port of Gameloft's GT Racing Hyundai Edition",
+    "ld": "This port runs the compiled native ARM library (`libGTRacing.so`) from the Android release directly on the PS Vita's ARM Cortex-A9 processor, using a custom dynamic loader (*soloader*) and an Android environment emulation layer (*FalsoJNI*), with vitaGL providing hardware-accelerated GLES 1.1 rendering.",
+    "aids": [
+      "metalsyntax"
+    ],
+    "cid": "ports",
+    "sids": [
+      "racing"
+    ],
+    "req": "- libshacccg.suprx (https://github.com/Rinnegatamante/ShaRKBR33D/releases/latest) installed in ur0:data/. Required: the GLES1 pipeline compiles shaders at runtime.\n- Copy libGTRacing.so to ux0:data/gtracinghyundaiedition/.\n- From the same .apk, copy the whole assets/ and res/ folders to ux0:data/gtracinghyundaiedition/ (keep the folder names and their contents as they are).\n- Create ux0:data/gtracinghyundaiedition/com.gameloft.android.ANMP.GloftGTHY/ and copy the OBB file into it, keeping its original name.\n- Vita portlibs: vitashark, kubridge, pthread.\n- This repository does not contain any copyrighted game assets, proprietary binaries, or media files. Users must provide their own legally acquired copy of the original Android release to play the game on PS Vita.\n- Game files are never distributed. You always need your own legally obtained copy of the game.",
+    "st": "Archive",
+    "v": "1.0.0",
+    "vd": "2026-09-24",
+    "sz": 957216,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gt-racing-hyundai-edition-vita/4976789b47c42fd69d7a8622c37123e93d3de5b5ea3c0a2fb44adcf49a72f209.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gt-racing-hyundai-edition-vita/d2706a9246309ee4099a7a8cfe3b0fd9a217abfe69bc4502ea253b44fd6dac56.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gt-racing-hyundai-edition-vita/3dc52a9568c738bac73c626dcb349ff71673b03cd66876cdb08c48e82992fe28.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1385757170",
+    "su": "https://github.com/MetalSyntax/GT-Racing-Hyundai-Edition-vita",
+    "rp": "https://github.com/MetalSyntax/GT-Racing-Hyundai-Edition-vita/releases/tag/v1.0.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/MetalSyntax/GT-Racing-Hyundai-Edition-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/MetalSyntax/GT-Racing-Hyundai-Edition-vita/releases/download/v1.0.0/gtracinghyundaiedition.vpk",
+        "rec": true
+      }
     ]
   },
   {
@@ -19699,6 +20065,47 @@
     "ua": "2026-08-13T15:34:48.340315+00:00"
   },
   {
+    "id": "ruffleloader",
+    "tid": "RUFFLELDR",
+    "n": "RuffleLoader",
+    "d": "Flash game launcher and custom input mapper for Ruffle on PS Vita.",
+    "ld": "RuffleLoader is a lightweight terminal-based GUI for the PS Vita. It automates the process of loading `.swf` files into the Ruffle emulator and allows users to create persistent, per-game control mappings using the console's physical buttons.",
+    "aids": [
+      "kiddrwxssj"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "launcher",
+      "terminal"
+    ],
+    "req": "- A modded PS Vita (HENkaku/Enso).\n- Games must be placed in ux0:data/FlashGames/.",
+    "st": "Archive",
+    "v": "1.0",
+    "vd": "2026-06-13",
+    "sz": 2600757,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ruffleloader/f901ad822adcb758b3164a552ca7a36e588976336abd2beba443c57de32eda9e.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ruffleloader/b4eb26dcdcf9a8f810668cfec7de33d83e608ab8aa75ae9b7de26c81efa00b70.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1268542358",
+    "su": "https://github.com/KiddRwxSsj/ruffleloader",
+    "rp": "https://github.com/KiddRwxSsj/ruffleloader/releases/tag/1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/KiddRwxSsj/ruffleloader"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/KiddRwxSsj/ruffleloader/releases/download/1.0/RuffleLoader.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "wrecking-wave",
     "tid": "AGKB22101",
     "n": "Wrecking Wave",
@@ -21605,9 +22012,9 @@
     "v": "0.80",
     "vd": "2026-03-21",
     "sz": 189217,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-react/bea7d15a1c524d480ab51902480bf9c699da67588a2887addad700a60e54cacb.png",
+    "ic": "https://archive.org/download/psvitaalive-vita-react/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-react/69528e414be8688bfe1ea8260c00c23b133f3e8551711f276bc696f91966e645.png"
+      "https://archive.org/download/psvitaalive-vita-react/shot_01.png"
     ],
     "sn": "Orbit",
     "si": "gh:1188282298",
@@ -21622,7 +22029,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Freakler/vita-reAct/releases/download/v0.80/reAct_v080.vpk",
+        "u": "https://archive.org/download/psvitaalive-vita-react/vita-react%20v0.80.vpk",
         "rec": true
       }
     ]
@@ -32498,10 +32905,10 @@
     "v": "0.05-alpha",
     "vd": "2024-01-17",
     "sz": 19768772,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/godotvitasystemtest/e557211044c66f46b13daf5b931b81ec94b5302e449803f8308ec5bd46533e02.png",
+    "ic": "https://archive.org/download/psvitaalive-godotvitasystemtest/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/godotvitasystemtest/c9bd7562279345cb71ac1dbf2861bbec056d52ce82ffab02e57575bd0936603a.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/godotvitasystemtest/6440f552500ce1c9a73af990fd8e02f53c30585391e048096d41ed8be2e91c0b.png"
+      "https://archive.org/download/psvitaalive-godotvitasystemtest/shot_01.png",
+      "https://archive.org/download/psvitaalive-godotvitasystemtest/shot_02.png"
     ],
     "sn": "Orbit",
     "si": "gh:744140745",
@@ -32516,7 +32923,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Bunkai9448/GodotVitaSystemTest/releases/download/v0.05-alpha/Operating.System.Testing.vpk",
+        "u": "https://archive.org/download/psvitaalive-godotvitasystemtest/godotvitasystemtest%20v0.05-alpha.vpk",
         "rec": true
       }
     ]

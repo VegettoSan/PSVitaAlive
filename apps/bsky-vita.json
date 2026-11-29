@@ -1,0 +1,40 @@
+{
+  "id": "bsky-vita",
+  "tid": "BSKY00001",
+  "n": "BskyVita",
+  "d": "Bluesky (AT Protocol) homebrew client for PlayStation Vita",
+  "ld": "A native **Bluesky** (AT Protocol) client for the **PlayStation Vita**, written in Rust. Browse your timeline and custom feeds, post threads with images and alt text, watch video in colour, send DMs, and sign in with OAuth.",
+  "aids": [
+    "koalabuttz"
+  ],
+  "cid": "networking",
+  "sids": [
+    "messaging"
+  ],
+  "req": "- A homebrew-enabled Vita (HENkaku / h-encore / Enso) with VitaShell.",
+  "st": "Archive",
+  "v": "1.0.1",
+  "vd": "2026-11-07",
+  "sz": 15161295,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bsky-vita/7f7094e661f480191a2f9f79e466c4a83a01c3a7b92a5e65737ab6d7915679f0.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bsky-vita/7f7094e661f480191a2f9f79e466c4a83a01c3a7b92a5e65737ab6d7915679f0.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1253023716",
+  "su": "https://github.com/koalabuttz/bsky-vita",
+  "rp": "https://github.com/koalabuttz/bsky-vita/releases/tag/v1.0.1",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/koalabuttz/bsky-vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/koalabuttz/bsky-vita/releases/download/v1.0.1/bsky-vita.vpk",
+      "rec": true
+    }
+  ]
+}

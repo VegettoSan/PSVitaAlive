@@ -1,0 +1,41 @@
+{
+  "id": "gt-racing-motor-academy-hd-vita",
+  "tid": "PSVGTRMA1",
+  "n": "GT Racing Motor Academy HD",
+  "d": "Android to PS Vita port of Gameloft's GT Racing Motor Academy HD",
+  "ld": "GT Racing: Motor Academy HD · PS Vita Port",
+  "aids": [
+    "metalsyntax"
+  ],
+  "cid": "ports",
+  "sids": [
+    "racing"
+  ],
+  "req": "- Copy libGTRacing.so to ux0:data/gtracingmotoracademyhd/.\n- Copy the entire GTRacing/ data folder (with audio, .ba4/.ba5 archives, gtracing.mp4) into ux0:data/gtracingmotoracademyhd/.\n- Copy libGTRacing.so to ux0:data/gtracingmotoracademyhd/ on your Vita.\n- This repository does not contain any copyrighted game assets, proprietary binaries, or media files. Users must provide their own\n- Game files are never distributed. You always need your own legally obtained copy of the game.",
+  "st": "Archive",
+  "v": "1.1.0",
+  "vd": "2026-10-18",
+  "sz": 1924475,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gt-racing-motor-academy-hd-vita/4c560639264d5c55f285f59ce14d40c141b51fd9c1a00c1cc51cccbcc02d4a9d.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gt-racing-motor-academy-hd-vita/9d85805048bfc6bbd20f881ff6d121cae940457b988f084ddc7a70b58f6b5e40.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gt-racing-motor-academy-hd-vita/0e0d9abaedefa7547a5d05e269bd96721dbf5f35ec40b61163b9c96cf490b73b.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1384534027",
+  "su": "https://github.com/MetalSyntax/GT-Racing-Motor-Academy-HD-vita",
+  "rp": "https://github.com/MetalSyntax/GT-Racing-Motor-Academy-HD-vita/releases/tag/v1.1.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/MetalSyntax/GT-Racing-Motor-Academy-HD-vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/MetalSyntax/GT-Racing-Motor-Academy-HD-vita/releases/download/v1.1.0/gtracingmotoracademyhd.vpk",
+      "rec": true
+    }
+  ]
+}

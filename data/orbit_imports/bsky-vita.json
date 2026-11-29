@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "app_id": "bsky-vita",
+  "candidate_key": "gh:1253023716",
+  "repo": "koalabuttz/bsky-vita",
+  "tag": "v1.0.1",
+  "sha256": "41913a12f2f5413a7bf1fd3f34be9442df18c0df526efa56dc6a0fd554c66836"
+}

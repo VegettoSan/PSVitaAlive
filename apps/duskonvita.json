@@ -1,0 +1,40 @@
+{
+  "id": "duskonvita",
+  "tid": "TWVT00001",
+  "n": "DuskOnVita",
+  "d": "Independent, unofficial PS Vita port built on Dusklight.",
+  "ld": "A fan port of **The Legend of Zelda: Twilight Princess** to the PlayStation Vita. Unofficial, and very much a work in progress.",
+  "aids": [
+    "nathanknet"
+  ],
+  "cid": "ports",
+  "sids": [
+    "fps"
+  ],
+  "req": "- to the PS Vita, built on Dusklight. No game data is included: you need your own dump of the\n- No game data in here. You bring your own legally obtained copy of the game.\n- Copy your disc image into ux0:data/twilight-vita/ (the game creates the folder the first time",
+  "st": "Archive",
+  "v": "0.9.1",
+  "vd": "2026-11-28",
+  "sz": 11891454,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/duskonvita/333bca95a1c0c32f2d9d2fd00bdb1f39812a39302ececfeba433da013d2092b0.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/duskonvita/46e586937a96966b6d772d9beaf039988291ced80d9a9a577f399e5b5ed774b3.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1430483889",
+  "su": "https://github.com/NathanKneT/DuskOnVita",
+  "rp": "https://github.com/NathanKneT/DuskOnVita/releases/tag/v0.9.1",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/NathanKneT/DuskOnVita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/NathanKneT/DuskOnVita/releases/download/v0.9.1/DuskOnVita.vpk",
+      "rec": true
+    }
+  ]
+}

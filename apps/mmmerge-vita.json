@@ -1,0 +1,40 @@
+{
+  "id": "mmmerge-vita",
+  "tid": "MMVITA001",
+  "n": "MMMerge Vita",
+  "d": "MMMerge Vita: Might and Magic VI, VII and VIII on PlayStation Vita through OpenYAMM. Custom controls, touch aiming, adventure modes, an in-game guide and a Windows asset builder.",
+  "ld": "Downloads · Install · Build game data · Controls · Credits",
+  "aids": [
+    "sapouni"
+  ],
+  "cid": "ports",
+  "sids": [
+    "rpg"
+  ],
+  "req": "- Install MMMerge-Vita-01.56.vpk over the existing app using VitaShell. Keep your game data, settings and saves in ux0:data/openyamm. The title ID remains MMVITA001 and the save format remains 100134. VitaShell and catalog installers show 01.56. The game and its logs show 01.52 because the runtime binaries are unchanged.\n- Keep working YAMT/SD2Vita entries intact and back up the active tai configuration before plugin changes. Copying a kernel plugin alone does not activate it. No plugin changes are needed just to update an already working installation.\n- For a fresh physical Vita setup, copy the compatible kubridge.skprx and, if using the fourth core, CapUnlocker.skprx to ur0:tai/ with VitaShell. Add the applicable lines under the existing KERNEL section of your active tai configuration:\n- If you do not already have matching prepared game data, use the [Windows Asset Builder](#windows-asset-builder) to create it from your installed originals.\n- Copy engine.zip and the worlds folder into ux0:data/openyamm/assets/ exactly as shown below. Keep these five inner ZIPs packed.\n- Back up ux0:data/openyamm first, then install the new VPK over app ID MMVITA001. Saves and personal settings are outside the installed app and are not included or replaced by the update. Leave working game-data archives in place. Do not replace or delete the whole data folder and do not overwrite your settings with a preset fragment.\n- Use the same VPK and generated data files. Install the VPK and place the archives in Vita3K's emulated ux0/data/openyamm/assets. Do not install the physical-console kernel plugins into the emulator. Hardware Vita is the priority; emulator compatibility is not guaranteed and does not replace physical testing.",
+  "st": "Archive",
+  "v": "01.56",
+  "vd": "2026-11-29",
+  "sz": 48391635,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mmmerge-vita/77d980dbc2f3b52074c4949f23413638de0eb951296f8d02e3c3e44297325e31.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mmmerge-vita/948c7fad04181baf3cfff51af602ce253816e4b5b4d28ce5e75d906773010c12.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1382411724",
+  "su": "https://github.com/sapouni/MMMerge-Vita",
+  "rp": "https://github.com/sapouni/MMMerge-Vita/releases/tag/v01.56",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/sapouni/MMMerge-Vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/sapouni/MMMerge-Vita/releases/download/v01.56/MMMerge-Vita-01.56.vpk",
+      "rec": true
+    }
+  ]
+}

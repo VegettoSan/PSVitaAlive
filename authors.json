@@ -2356,6 +2356,21 @@
     "ic": "https://github.com/darkduke606.png"
   },
   {
+    "id": "koalabuttz",
+    "n": "David",
+    "b": "Developer",
+    "av": "https://avatars.githubusercontent.com/u/27229333?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/koalabuttz",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "davidcralph",
     "n": "davidcralph",
     "av": "https://github.com/davidcralph.png",
@@ -7556,6 +7571,21 @@
     "ic": "https://github.com/ScratchEverywhere.png"
   },
   {
+    "id": "nathanknet",
+    "n": "Nathan Rihet",
+    "b": "Full Stack Engineer at Rokken · Open-source maintainer",
+    "av": "https://avatars.githubusercontent.com/u/50133907?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/NathanKneT",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "nathan-wray",
     "n": "Nathan Wray",
     "av": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png",
@@ -9234,6 +9264,21 @@
       }
     ],
     "ic": "https://github.com/DvaMishkiLapa.png"
+  },
+  {
+    "id": "sapouni",
+    "n": "sapouni",
+    "b": "Developer",
+    "av": "https://avatars.githubusercontent.com/u/332679882?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/sapouni",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
   },
   {
     "id": "scoobydouche",

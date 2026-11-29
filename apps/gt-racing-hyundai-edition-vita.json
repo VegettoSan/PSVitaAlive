@@ -1,0 +1,41 @@
+{
+  "id": "gt-racing-hyundai-edition-vita",
+  "tid": "PSVGTRHE1",
+  "n": "GT Racing Hyundai Edition",
+  "d": "Android to PS Vita port of Gameloft's GT Racing Hyundai Edition",
+  "ld": "This port runs the compiled native ARM library (`libGTRacing.so`) from the Android release directly on the PS Vita's ARM Cortex-A9 processor, using a custom dynamic loader (*soloader*) and an Android environment emulation layer (*FalsoJNI*), with vitaGL providing hardware-accelerated GLES 1.1 rendering.",
+  "aids": [
+    "metalsyntax"
+  ],
+  "cid": "ports",
+  "sids": [
+    "racing"
+  ],
+  "req": "- libshacccg.suprx (https://github.com/Rinnegatamante/ShaRKBR33D/releases/latest) installed in ur0:data/. Required: the GLES1 pipeline compiles shaders at runtime.\n- Copy libGTRacing.so to ux0:data/gtracinghyundaiedition/.\n- From the same .apk, copy the whole assets/ and res/ folders to ux0:data/gtracinghyundaiedition/ (keep the folder names and their contents as they are).\n- Create ux0:data/gtracinghyundaiedition/com.gameloft.android.ANMP.GloftGTHY/ and copy the OBB file into it, keeping its original name.\n- Vita portlibs: vitashark, kubridge, pthread.\n- This repository does not contain any copyrighted game assets, proprietary binaries, or media files. Users must provide their own legally acquired copy of the original Android release to play the game on PS Vita.\n- Game files are never distributed. You always need your own legally obtained copy of the game.",
+  "st": "Archive",
+  "v": "1.0.0",
+  "vd": "2026-09-24",
+  "sz": 957216,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gt-racing-hyundai-edition-vita/4976789b47c42fd69d7a8622c37123e93d3de5b5ea3c0a2fb44adcf49a72f209.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gt-racing-hyundai-edition-vita/d2706a9246309ee4099a7a8cfe3b0fd9a217abfe69bc4502ea253b44fd6dac56.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gt-racing-hyundai-edition-vita/3dc52a9568c738bac73c626dcb349ff71673b03cd66876cdb08c48e82992fe28.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1385757170",
+  "su": "https://github.com/MetalSyntax/GT-Racing-Hyundai-Edition-vita",
+  "rp": "https://github.com/MetalSyntax/GT-Racing-Hyundai-Edition-vita/releases/tag/v1.0.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/MetalSyntax/GT-Racing-Hyundai-Edition-vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/MetalSyntax/GT-Racing-Hyundai-Edition-vita/releases/download/v1.0.0/gtracinghyundaiedition.vpk",
+      "rec": true
+    }
+  ]
+}
