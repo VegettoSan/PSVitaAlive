@@ -1,0 +1,56 @@
+{
+  "app_id": "vita-speedtest",
+  "identifier": "psvitaalive-vita-speedtest",
+  "source_url": "https://github.com/jajtic/vita-speedtest/releases/download/v1.0/vitaspeed.vpk",
+  "files": {
+    "vita-speedtest v1.0.vpk": {
+      "size": 118545,
+      "md5": "9714ec02d6f2a33fdab53599d35b2f57",
+      "sha256": "23804b2370d14de65f5163a8b8706de84b5527f1cc5f7d9517b0badb5c6f12f9"
+    },
+    "icon0.png": {
+      "size": 582,
+      "md5": "0b72f2519bea5876a09b6ea3ea67cabf",
+      "sha256": "fa1fb0ec860a6ef1677c8d21588fc879b64a3146357c05bcd84ef2776d210664"
+    },
+    "shot_01.png": {
+      "size": 10558,
+      "md5": "7f4249387c4ab18cb1bd08c4899eccd1",
+      "sha256": "c9b5c615578bcf5e7c3f8e198c8f3fb202360ed6c84ddb9bfcd8964cb374a75c"
+    },
+    "shot_02.png": {
+      "size": 6224,
+      "md5": "4fddf4bf3b2c01fe6b5b09c648d781d3",
+      "sha256": "040c2cfc3db793c446cf45b4d8ce4736457039354a66fe486949f44eebcdbb84"
+    },
+    "SOURCES.txt": {
+      "size": 820,
+      "md5": "6a5753d0105a148d02688d7e36e8741d",
+      "sha256": "fc1e9a3d9e514894d4193d24ae6312e134896e070b00b6affaa967ae5522f0b3"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-speedtest/fa1fb0ec860a6ef1677c8d21588fc879b64a3146357c05bcd84ef2776d210664.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-speedtest/c9b5c615578bcf5e7c3f8e198c8f3fb202360ed6c84ddb9bfcd8964cb374a75c.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-speedtest/040c2cfc3db793c446cf45b4d8ce4736457039354a66fe486949f44eebcdbb84.png": "shot_02.png"
+  },
+  "attempted": [
+    "vita-speedtest v1.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-11-29T21:03:58+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "JAJTIC001",
+    "name": "Speedtest",
+    "search_title": "Speedtest",
+    "version": "1.0",
+    "repo": "jajtic/vita-speedtest",
+    "tag": "v1.0",
+    "asset": "vitaspeed.vpk",
+    "url": "https://github.com/jajtic/vita-speedtest/releases/download/v1.0/vitaspeed.vpk",
+    "size": 118545,
+    "sha256": "23804b2370d14de65f5163a8b8706de84b5527f1cc5f7d9517b0badb5c6f12f9",
+    "creator": "Mihael Jajtić"
+  }
+}
