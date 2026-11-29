@@ -1,0 +1,50 @@
+{
+  "app_id": "vitacam",
+  "identifier": "psvitaalive-vitacam",
+  "source_url": "https://github.com/Gustavo3211/VitaCam/releases/download/0.1/VitaCam.vpk",
+  "files": {
+    "vitacam v0.1.vpk": {
+      "size": 73265,
+      "md5": "0ef48af5094b2dfe3cd80cbc07ba761f",
+      "sha256": "89671350c8f5cf6ae7918ee7ec32f8705bb3bd79e2985eccc5eb435284822895"
+    },
+    "icon0.png": {
+      "size": 3688,
+      "md5": "b888ab948ca57a556a8ab1bd767e89db",
+      "sha256": "2436c6143f9bc4a9507d842f4708b75aa997337fb8e2d3f168c66eaa9ac9e9e3"
+    },
+    "shot_01.png": {
+      "size": 19575,
+      "md5": "be705d00f0bf7e877f1c732cd0b26a70",
+      "sha256": "cb838c19e6580d29344e9b46082309591d2599b639f61492755f5fc886ca1130"
+    },
+    "SOURCES.txt": {
+      "size": 620,
+      "md5": "2c02a1666f4e1b16f69ed2b813fb62c7",
+      "sha256": "f5ac57580e37d0f89eaf39eb3c3be977c54c8706720becba47665299d386c492"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitacam/2436c6143f9bc4a9507d842f4708b75aa997337fb8e2d3f168c66eaa9ac9e9e3.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitacam/cb838c19e6580d29344e9b46082309591d2599b639f61492755f5fc886ca1130.png": "shot_01.png"
+  },
+  "attempted": [
+    "vitacam v0.1.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-11-29T20:54:24+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "VCAM00001",
+    "name": "VitaCam",
+    "search_title": "VitaCam",
+    "version": "0.1",
+    "repo": "Gustavo3211/VitaCam",
+    "tag": "0.1",
+    "asset": "VitaCam.vpk",
+    "url": "https://github.com/Gustavo3211/VitaCam/releases/download/0.1/VitaCam.vpk",
+    "size": 73265,
+    "sha256": "89671350c8f5cf6ae7918ee7ec32f8705bb3bd79e2985eccc5eb435284822895",
+    "creator": "Gustavo3211"
+  }
+}
