@@ -1,0 +1,41 @@
+{
+  "id": "prince-of-persia-warrior-within-vita",
+  "tid": "PSVPOPWW1",
+  "n": "Prince of Persia Warrior Within",
+  "d": "Android to PS Vita port of Prince fo Persia Warrior Within for iOS",
+  "ld": "Prince of Persia: Warrior Within · PS Vita Port",
+  "aids": [
+    "metalsyntax"
+  ],
+  "cid": "media",
+  "sids": [
+    "other"
+  ],
+  "req": "- No game files are included. rebase.bin is still derived from your own copy of the game executable (see v1.0 notes below).\n- Enso 3.60/3.65, ur0:tai/kubridge.skprx under KERNEL, and libshacccg.suprx in ur0:data/.\n- Assets: from your FairPlay-decrypted v1.0.7 .ipa, copy the contents of Payload/<App>.app/ to ux0:data/princeofpersiawarriorwithin/game_app/. Put rebase.bin in ux0:data/princeofpersiawarriorwithin/.\n- Verified on PS Vita console. VPK version 01.11; install over v1.1.0, game data unchanged.\n- No game files are included. rebase.bin is derived from the game executable, so you generate it yourself from your own copy (see below).\n- The port has 13 trophies + platinum, mapped from the game's own achievements. The trophy set installs on the first launch. It needs NoTrpDrm.suprx under main in ur0:tai/config.txt (reboot after\n- libshacccg.suprx in ur0:data/ (extract it with ShaRKBR33D).\n- Copy to the Vita (ux0:data/princeofpersiawarriorwithin/):\n- Game files are never distributed. You always need your own legally obtained copy of the game.",
+  "st": "Archive",
+  "v": "1.1.1",
+  "vd": "2026-11-26",
+  "sz": 3515735,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/prince-of-persia-warrior-within-vita/93c0df7ba002db6b564e9bf5448d9f83cac6312ce7981665caf49d9c91cc0178.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/prince-of-persia-warrior-within-vita/2d95acffa4e08a07d48e4a251c782995bde454e44861198211a4ee59f6cb9b0d.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/prince-of-persia-warrior-within-vita/ed3bc7fcf378ca04c58a590f5bd279b86718eaf5dc6d2e34f29d7d2c239f6f32.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1446460555",
+  "su": "https://github.com/MetalSyntax/Prince-of-Persia-Warrior-Within-vita",
+  "rp": "https://github.com/MetalSyntax/Prince-of-Persia-Warrior-Within-vita/releases/tag/v1.1.1",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/MetalSyntax/Prince-of-Persia-Warrior-Within-vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/MetalSyntax/Prince-of-Persia-Warrior-Within-vita/releases/download/v1.1.1/princeofpersiawarriorwithin.vpk",
+      "rec": true
+    }
+  ]
+}

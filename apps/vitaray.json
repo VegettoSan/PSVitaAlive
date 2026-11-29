@@ -1,0 +1,40 @@
+{
+  "id": "vitaray",
+  "tid": "RAYV00001",
+  "n": "VitaRay",
+  "d": "Path-traced Cornell box for the PS Vita",
+  "ld": "A simple real-time path tracer for the PS Vita.",
+  "aids": [
+    "stevenjc2009-byte"
+  ],
+  "cid": "demos",
+  "sids": [
+    "graphics-demo"
+  ],
+  "req": "- no data",
+  "st": "Archive",
+  "v": "1.0.0",
+  "vd": "2026-11-11",
+  "sz": 250692,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitaray/983e0c5df03c2e94a4716110cdcee41df63f6d8a2312ee042fef5bd7294f38e0.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitaray/caf89059072d15fa58ecf1f24063559d68f5c0512cec1a60471128de3a0f0160.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1454515233",
+  "su": "https://github.com/stevenjc2009-byte/vitaray",
+  "rp": "https://github.com/stevenjc2009-byte/vitaray/releases/tag/v1.0.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/stevenjc2009-byte/vitaray"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/stevenjc2009-byte/vitaray/releases/download/v1.0.0/VitaRay.vpk",
+      "rec": true
+    }
+  ]
+}
