@@ -35,7 +35,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rayman-fiesta-run-vita/af44532e891c037111c70c1b7b8b343eda5daccc8b4ff297adebc9e313b34ed6.png": "shot_02.png"
   },
   "attempted": [
-    "rayman-fiesta-run-vita v0.1.vpk"
+    "rayman-fiesta-run-vita v0.1.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-11-29T22:23:35+00:00",
