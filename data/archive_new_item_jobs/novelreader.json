@@ -1,0 +1,56 @@
+{
+  "app_id": "novelreader",
+  "identifier": "psvitaalive-novelreader",
+  "source_url": "https://github.com/basitalitech/NovelReader/releases/download/v0.8.0/NovelReader.vpk",
+  "files": {
+    "novelreader v0.8.0.vpk": {
+      "size": 6854887,
+      "md5": "44fe3e79f5260a04c40f1218bd339f8c",
+      "sha256": "c9cda0de939039eb02106c0c4657915f3f619b9e7279b46b66367aa7211a33ca"
+    },
+    "icon0.png": {
+      "size": 7206,
+      "md5": "c446df0583ce2f080b8f89e9dcaf793c",
+      "sha256": "de4198f8bc297ab30c5fa437ec7d1dc170d7bebcf17bead938ba73d5465e43b6"
+    },
+    "shot_01.png": {
+      "size": 247765,
+      "md5": "2fd60504e428a5de7d2b0c249e348631",
+      "sha256": "fae99dcee68bda8b4c4252c74290e83c465536a02931d0db20faa1687803cdaa"
+    },
+    "shot_02.png": {
+      "size": 203981,
+      "md5": "12ca9b0082b93fc5cc66eaff84aa37da",
+      "sha256": "c4fbd1481609b573cff34ba58ab78b6139470575b69a072ae21741cb7c99b47b"
+    },
+    "SOURCES.txt": {
+      "size": 831,
+      "md5": "682d6895d28f53a0c764373c74acc92c",
+      "sha256": "3a73b407afbadab2cd23ca61f3bef345f65cda07e9621485f125e3bcb97f161a"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/novelreader/de4198f8bc297ab30c5fa437ec7d1dc170d7bebcf17bead938ba73d5465e43b6.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/novelreader/fae99dcee68bda8b4c4252c74290e83c465536a02931d0db20faa1687803cdaa.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/novelreader/c4fbd1481609b573cff34ba58ab78b6139470575b69a072ae21741cb7c99b47b.png": "shot_02.png"
+  },
+  "attempted": [
+    "novelreader v0.8.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-11-29T19:31:28+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "NVRD00001",
+    "name": "NovelReader",
+    "search_title": "NovelReader",
+    "version": "0.8.0",
+    "repo": "basitalitech/NovelReader",
+    "tag": "v0.8.0",
+    "asset": "NovelReader.vpk",
+    "url": "https://github.com/basitalitech/NovelReader/releases/download/v0.8.0/NovelReader.vpk",
+    "size": 6854887,
+    "sha256": "c9cda0de939039eb02106c0c4657915f3f619b9e7279b46b66367aa7211a33ca",
+    "creator": "Abdul Basit Ali"
+  }
+}
