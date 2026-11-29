@@ -1,0 +1,56 @@
+{
+  "app_id": "feanor-ios-vita",
+  "identifier": "psvitaalive-feanor-ios-vita",
+  "source_url": "https://github.com/MetalSyntax/Feanor-iOS-vita/releases/download/v0.1.0/feanor.vpk",
+  "files": {
+    "feanor-ios-vita v0.1.0.vpk": {
+      "size": 3851393,
+      "md5": "3d313cb0c5389b8cc478f49ccb02831b",
+      "sha256": "58c5c1b9e1be1beb762c22b661a5789dd7974057c27e89dff9121569e97fdfc2"
+    },
+    "icon0.png": {
+      "size": 12499,
+      "md5": "f498c0c2562b6337e9bdd1e86bfc31c0",
+      "sha256": "772219e0441137632ef0bf75f2ade0bf86d06248ac3d842ab84baadb0b85aa9d"
+    },
+    "shot_01.png": {
+      "size": 222065,
+      "md5": "53cfd7fc70f120f149d196a333912219",
+      "sha256": "8f9431b8cfb8a0285a457af67d94ab6fade2fba1f39744f445969c08d74ca2ea"
+    },
+    "shot_02.png": {
+      "size": 124480,
+      "md5": "a88828f1177cd338d85d9bee5bbb8373",
+      "sha256": "8993851f9cc2ce79d4a7062bd62c22b6d9e55b7823f4def34970efc866da3bd4"
+    },
+    "SOURCES.txt": {
+      "size": 855,
+      "md5": "f1b8a7e82838e04cb13ff11fd392efe2",
+      "sha256": "9403164592b3d798f1058eea467f6c2f3fcf1986893d84557101716e17b37e86"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/feanor-ios-vita/772219e0441137632ef0bf75f2ade0bf86d06248ac3d842ab84baadb0b85aa9d.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/feanor-ios-vita/8f9431b8cfb8a0285a457af67d94ab6fade2fba1f39744f445969c08d74ca2ea.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/feanor-ios-vita/8993851f9cc2ce79d4a7062bd62c22b6d9e55b7823f4def34970efc866da3bd4.png": "shot_02.png"
+  },
+  "attempted": [
+    "feanor-ios-vita v0.1.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-11-29T22:39:55+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "PSVFEANOR",
+    "name": "Inotia Legend of Feanor",
+    "search_title": "Inotia Legend of Feanor",
+    "version": "0.1.0",
+    "repo": "MetalSyntax/Feanor-iOS-vita",
+    "tag": "v0.1.0",
+    "asset": "feanor.vpk",
+    "url": "https://github.com/MetalSyntax/Feanor-iOS-vita/releases/download/v0.1.0/feanor.vpk",
+    "size": 3851393,
+    "sha256": "58c5c1b9e1be1beb762c22b661a5789dd7974057c27e89dff9121569e97fdfc2",
+    "creator": "MetalSyntax"
+  }
+}
