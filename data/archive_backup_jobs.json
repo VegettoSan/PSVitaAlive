@@ -1,6 +1,19 @@
 {
   "schema_version": 1,
-  "inflight": {},
+  "inflight": {
+    "vitadb-downloader": {
+      "version": "2.9",
+      "source_url": "https://github.com/Rinnegatamante/VitaDB-Downloader/releases/download/v.2.9/VitaDB.vpk",
+      "archive_identifier": "psvitaalive-vitadb-downloader",
+      "filename": "vitadb-downloader v2.9.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-11-29T17:51:10+00:00",
+      "size_bytes": 3425877,
+      "title_id": "VITADBDLD",
+      "sha256": "357b1b5eeea35a6a9307f9c78f3c245957b39c2088303c591f5a38ed0d074074",
+      "md5": "d98b4e3a8872acccbb606d42008bb313"
+    }
+  },
   "superseded": {
     "nfs-carbon": {
       "nfs-carbon v0.1.6.vpk": {
