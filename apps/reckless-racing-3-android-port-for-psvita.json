@@ -17,10 +17,10 @@
   "v": "VPK",
   "vd": "2026-11-29",
   "sz": 2090728,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/reckless-racing-3-android-port-for-psvita/743305152f692dc785b84ab8e5d2b0c69c69cb0f5b2e19480332cb37cd5caaa2.png",
+  "ic": "https://archive.org/download/psvitaalive-reckless-racing-3-android-port-for-psvita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/reckless-racing-3-android-port-for-psvita/fe564d387b7eedcfc2af7ba270fe2dfb8a06e175b1865108c1bdfea7569e23be.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/reckless-racing-3-android-port-for-psvita/fe854ca6fb5a899645bd2e19caf54f1f61db9fa276291f3a15284f9d9e0d1f75.png"
+    "https://archive.org/download/psvitaalive-reckless-racing-3-android-port-for-psvita/shot_01.png",
+    "https://archive.org/download/psvitaalive-reckless-racing-3-android-port-for-psvita/shot_02.png"
   ],
   "sn": "Orbit",
   "si": "gh:1477095468",
@@ -35,7 +35,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/Giancaldo/Reckless-Racing-3---Android-Port-for-PSVita/releases/download/VPK/reckless_racing_3-latest.vpk",
+      "u": "https://archive.org/download/psvitaalive-reckless-racing-3-android-port-for-psvita/reckless-racing-3-android-port-for-psvita%20VPK--4f23b8dafecf9a8191049c12.vpk",
       "rec": true
     }
   ]
