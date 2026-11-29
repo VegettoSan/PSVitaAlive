@@ -1,0 +1,50 @@
+{
+  "app_id": "ratchet-clankclonevita",
+  "identifier": "psvitaalive-ratchet-clankclonevita",
+  "source_url": "https://github.com/LokiDSx/Ratchet-ClankCloneVITA/releases/download/vita-v1.0.0/ratchet-clone-vita-v1.0.0.vpk",
+  "files": {
+    "ratchet-clankclonevita ita-v1.0.0--6f4027d93a5c81f4fa31884c.vpk": {
+      "size": 2686211,
+      "md5": "f266c16b1c65324fc6f34bb6612d39b4",
+      "sha256": "2d43ffe73565326ca64860f35d65f9f7f198c96d833bb9ebe95af6548222bf26"
+    },
+    "icon0.png": {
+      "size": 14403,
+      "md5": "9ad5670c619629f6b383949dba497e3a",
+      "sha256": "35f007d7277f5fbc3b71f17f270422eb4b8a5ae9eb83195e5cff1503eb3631b2"
+    },
+    "shot_01.png": {
+      "size": 194823,
+      "md5": "0afeefedca221538e179aca174de7a3d",
+      "sha256": "3f70cf27edaf522b5dc3cba943fa5b6e8aabdae366ceccde11730cb443e0ba58"
+    },
+    "SOURCES.txt": {
+      "size": 750,
+      "md5": "6b2f6e7995d3a0faf321c0c4673fc2fe",
+      "sha256": "85e5759fe4211fbfe584b70dd60bd22260665a84b164ffb0e632fa31356235ac"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ratchet-clankclonevita/35f007d7277f5fbc3b71f17f270422eb4b8a5ae9eb83195e5cff1503eb3631b2.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ratchet-clankclonevita/3f70cf27edaf522b5dc3cba943fa5b6e8aabdae366ceccde11730cb443e0ba58.png": "shot_01.png"
+  },
+  "attempted": [
+    "ratchet-clankclonevita ita-v1.0.0--6f4027d93a5c81f4fa31884c.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-11-29T03:59:14+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "RACH00001",
+    "name": "Ratchet and Clank - Clone Home",
+    "search_title": "Ratchet and Clank - Clone Home",
+    "version": "ita-v1.0.0",
+    "repo": "LokiDSx/Ratchet-ClankCloneVITA",
+    "tag": "vita-v1.0.0",
+    "asset": "ratchet-clone-vita-v1.0.0.vpk",
+    "url": "https://github.com/LokiDSx/Ratchet-ClankCloneVITA/releases/download/vita-v1.0.0/ratchet-clone-vita-v1.0.0.vpk",
+    "size": 2686211,
+    "sha256": "2d43ffe73565326ca64860f35d65f9f7f198c96d833bb9ebe95af6548222bf26",
+    "creator": "Dmitriy Sikan"
+  }
+}
