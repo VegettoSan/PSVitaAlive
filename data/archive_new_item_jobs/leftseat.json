@@ -1,0 +1,50 @@
+{
+  "app_id": "leftseat",
+  "identifier": "psvitaalive-leftseat",
+  "source_url": "https://github.com/Av8t4/Leftseat/releases/download/v2.2.1/leftseat.vpk",
+  "files": {
+    "leftseat v2.2.1.vpk": {
+      "size": 567336,
+      "md5": "4f530e9a9b81c165376cd1fe6f4c2f46",
+      "sha256": "668d45968d359a834dc6fac781611470716f50fdd0055cace4f2003a75d1e44b"
+    },
+    "icon0.png": {
+      "size": 7429,
+      "md5": "d3374a2152d2ad8f30f924161afcfec6",
+      "sha256": "19a2b54f32aa76ad41ac699d0d7c5aca0ff36d0ca662c8ebb0dccc3fa5a236e7"
+    },
+    "shot_01.png": {
+      "size": 34122,
+      "md5": "a24453e1d6bea264896c8f40c94c615b",
+      "sha256": "d4d2c78f043ef1c5bdd6e94803f859fcf87f60e71a21d85ffa552430f4bb6621"
+    },
+    "SOURCES.txt": {
+      "size": 620,
+      "md5": "9c1950c5fbc4b95fc64840073462aa3e",
+      "sha256": "57ce93a7b3db9f184dae94a43fb83868e536c81a7fbfc4bf30f8f3efb57e70e0"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/leftseat/19a2b54f32aa76ad41ac699d0d7c5aca0ff36d0ca662c8ebb0dccc3fa5a236e7.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/leftseat/d4d2c78f043ef1c5bdd6e94803f859fcf87f60e71a21d85ffa552430f4bb6621.png": "shot_01.png"
+  },
+  "attempted": [
+    "leftseat v2.2.1.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-11-29T19:27:52+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "SKYH00001",
+    "name": "Left Seat",
+    "search_title": "Left Seat",
+    "version": "2.2.1",
+    "repo": "Av8t4/Leftseat",
+    "tag": "v2.2.1",
+    "asset": "leftseat.vpk",
+    "url": "https://github.com/Av8t4/Leftseat/releases/download/v2.2.1/leftseat.vpk",
+    "size": 567336,
+    "sha256": "668d45968d359a834dc6fac781611470716f50fdd0055cace4f2003a75d1e44b",
+    "creator": "Kyle Knowles"
+  }
+}
