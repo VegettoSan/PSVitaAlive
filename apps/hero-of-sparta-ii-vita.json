@@ -16,10 +16,10 @@
   "v": "1.0.0",
   "vd": "2026-11-04",
   "sz": 2762566,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/hero-of-sparta-ii-vita/d760fb9bf228b37cd7680f5c75f58f63247a313ce627dd7d7fa9804d6353e948.png",
+  "ic": "https://archive.org/download/psvitaalive-hero-of-sparta-ii-vita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/hero-of-sparta-ii-vita/512fa5511401fa264093b0a2168b3b914f3cd39103c91a04d9d8c9a5dbcea9fc.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/hero-of-sparta-ii-vita/5cb118989ebdbf4a63472c2d09f83797a477e9732109583abf6ad308f6d0bbda.png"
+    "https://archive.org/download/psvitaalive-hero-of-sparta-ii-vita/shot_01.png",
+    "https://archive.org/download/psvitaalive-hero-of-sparta-ii-vita/shot_02.png"
   ],
   "sn": "Orbit",
   "si": "gh:1445858854",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/MetalSyntax/Hero-of-Sparta-II-vita/releases/download/v1.0.0/heroofspartaii.vpk",
+      "u": "https://archive.org/download/psvitaalive-hero-of-sparta-ii-vita/hero-of-sparta-ii-vita%20v1.0.0.vpk",
       "rec": true
     }
   ]
