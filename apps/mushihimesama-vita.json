@@ -16,10 +16,10 @@
   "v": "1.0",
   "vd": "2026-11-28",
   "sz": 12868661,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mushihimesama-vita/3729df16bdbfec5b40e59c136fb46201b024a594acc9345409b12163d99c20e8.png",
+  "ic": "https://archive.org/download/psvitaalive-mushihimesama-vita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mushihimesama-vita/58173366aa67b5befd7594b8478bcf2d52c5d85d104a3710258393a34477a052.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mushihimesama-vita/90fe5873f60c230cfbb459546bc8ffe95f10e72e6211d4219ce63a1be99d8c82.png"
+    "https://archive.org/download/psvitaalive-mushihimesama-vita/shot_01.png",
+    "https://archive.org/download/psvitaalive-mushihimesama-vita/shot_02.png"
   ],
   "sn": "Orbit",
   "si": "gh:1475118279",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/nahucirujano/mushihimesama-vita/releases/download/v1.0/Mushihimesama_1.0.vpk",
+      "u": "https://archive.org/download/psvitaalive-mushihimesama-vita/mushihimesama-vita%20v1.0.vpk",
       "rec": true
     }
   ]
