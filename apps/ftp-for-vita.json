@@ -1,0 +1,40 @@
+{
+  "id": "ftp-for-vita",
+  "tid": "FTPV00001",
+  "n": "FTP for Vita Installer",
+  "d": "VitaShell-compatible FTP server toggle for the PS Vita Quick Menu",
+  "ld": "FTP for Vita adds a VitaShell-compatible FTP server to the PS Vita Quick Menu. It starts disabled after every reboot and shows the current IP address and port next to the toggle while running.",
+  "aids": [
+    "m-essa11"
+  ],
+  "cid": "plugins",
+  "sids": [
+    "other"
+  ],
+  "req": "- Copy both files to ur0:QuickMenuReborn/.",
+  "st": "Archive",
+  "v": "1.0.0",
+  "vd": "2026-09-20",
+  "sz": 91764,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ftp-for-vita/39202f1473d9764315dfd07c59d53ca869c4aa58bde9fd8dca178dbe35ebb0dd.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ftp-for-vita/39202f1473d9764315dfd07c59d53ca869c4aa58bde9fd8dca178dbe35ebb0dd.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1378749137",
+  "su": "https://github.com/M-Essa11/FTP-for-Vita",
+  "rp": "https://github.com/M-Essa11/FTP-for-Vita/releases/tag/v1.0.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/M-Essa11/FTP-for-Vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/M-Essa11/FTP-for-Vita/releases/download/v1.0.0/FTPForVita.vpk",
+      "rec": true
+    }
+  ]
+}

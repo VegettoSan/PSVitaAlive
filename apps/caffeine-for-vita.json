@@ -1,0 +1,40 @@
+{
+  "id": "caffeine-for-vita",
+  "tid": "CFNE00001",
+  "n": "Caffeine Installer",
+  "d": "Sleep-prevention toggle for the PS Vita Quick Menu",
+  "ld": "Caffeine for Vita adds a sleep-prevention toggle to the PS Vita Quick Menu. When enabled, it keeps the display awake and prevents automatic suspend. Manual standby remains available.",
+  "aids": [
+    "m-essa11"
+  ],
+  "cid": "utilities",
+  "sids": [
+    "installer"
+  ],
+  "req": "- Copy both files to ur0:QuickMenuReborn/ with VitaShell.",
+  "st": "Archive",
+  "v": "1.0.1",
+  "vd": "2026-09-20",
+  "sz": 80394,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/caffeine-for-vita/8dc9bf2e1628f16ef8a7e0bc4c1dda74ecb757cd618c9788618328166c175841.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/caffeine-for-vita/8dc9bf2e1628f16ef8a7e0bc4c1dda74ecb757cd618c9788618328166c175841.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1368520073",
+  "su": "https://github.com/M-Essa11/Caffeine-for-Vita",
+  "rp": "https://github.com/M-Essa11/Caffeine-for-Vita/releases/tag/v1.0.1",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/M-Essa11/Caffeine-for-Vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/M-Essa11/Caffeine-for-Vita/releases/download/v1.0.1/CaffeineForVita.vpk",
+      "rec": true
+    }
+  ]
+}

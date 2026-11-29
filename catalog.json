@@ -379,6 +379,48 @@
     ]
   },
   {
+    "id": "reckless-racing-3-android-port-for-psvita",
+    "tid": "RRCK30001",
+    "n": "Reckless Racing 3",
+    "d": "A port for PSVita of the Android Version of the Game Reckless Racing 3",
+    "ld": "A port of the Android version of **Reckless Racing 3** (Pixelbite, Polarbit \"Fuse\" engine) to the PlayStation Vita.",
+    "aids": [
+      "giancaldo"
+    ],
+    "cid": "ports",
+    "sids": [
+      "fps",
+      "racing"
+    ],
+    "req": "- ⚠️ This repository contains no game files. You need your own legal copy\n- On the Vita (HENkaku / Ensō, with VitaShell):\n- kubridge (https://github.com/bythos14/kubridge/releases): kubridge.skprx,\n- added to the KERNEL section of ur0:tai/config.txt\n- firmware, for example with ShaRKBR33D) in ur0:data/libshacccg.suprx\n- (or ur0:data/external/libshacccg.suprx)\n- the two OBB data files: main.101.com.pixelbite.rr3.obb and\n- \"kubridge.skprx is not installed\": install kubridge and restart the Vita.",
+    "st": "Archive",
+    "v": "VPK",
+    "vd": "2026-11-29",
+    "sz": 2090728,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/reckless-racing-3-android-port-for-psvita/743305152f692dc785b84ab8e5d2b0c69c69cb0f5b2e19480332cb37cd5caaa2.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/reckless-racing-3-android-port-for-psvita/fe564d387b7eedcfc2af7ba270fe2dfb8a06e175b1865108c1bdfea7569e23be.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/reckless-racing-3-android-port-for-psvita/fe854ca6fb5a899645bd2e19caf54f1f61db9fa276291f3a15284f9d9e0d1f75.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1477095468",
+    "su": "https://github.com/Giancaldo/Reckless-Racing-3---Android-Port-for-PSVita",
+    "rp": "https://github.com/Giancaldo/Reckless-Racing-3---Android-Port-for-PSVita/releases/tag/VPK",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Giancaldo/Reckless-Racing-3---Android-Port-for-PSVita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Giancaldo/Reckless-Racing-3---Android-Port-for-PSVita/releases/download/VPK/reckless_racing_3-latest.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "super-mario-galaxy",
     "tid": "SMGV00001",
     "n": "Super Mario Galaxy",
@@ -455,9 +497,9 @@
     "v": "0.9.1",
     "vd": "2026-11-28",
     "sz": 11891454,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/duskonvita/333bca95a1c0c32f2d9d2fd00bdb1f39812a39302ececfeba433da013d2092b0.png",
+    "ic": "https://archive.org/download/psvitaalive-duskonvita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/duskonvita/46e586937a96966b6d772d9beaf039988291ced80d9a9a577f399e5b5ed774b3.png"
+      "https://archive.org/download/psvitaalive-duskonvita/shot_01.png"
     ],
     "sn": "Orbit",
     "si": "gh:1430483889",
@@ -472,7 +514,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/NathanKneT/DuskOnVita/releases/download/v0.9.1/DuskOnVita.vpk",
+        "u": "https://archive.org/download/psvitaalive-duskonvita/duskonvita%20v0.9.1.vpk",
         "rec": true
       }
     ]
@@ -599,10 +641,10 @@
     "v": "1.0",
     "vd": "2026-11-28",
     "sz": 12868661,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mushihimesama-vita/3729df16bdbfec5b40e59c136fb46201b024a594acc9345409b12163d99c20e8.png",
+    "ic": "https://archive.org/download/psvitaalive-mushihimesama-vita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mushihimesama-vita/58173366aa67b5befd7594b8478bcf2d52c5d85d104a3710258393a34477a052.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mushihimesama-vita/90fe5873f60c230cfbb459546bc8ffe95f10e72e6211d4219ce63a1be99d8c82.png"
+      "https://archive.org/download/psvitaalive-mushihimesama-vita/shot_01.png",
+      "https://archive.org/download/psvitaalive-mushihimesama-vita/shot_02.png"
     ],
     "sn": "Orbit",
     "si": "gh:1475118279",
@@ -617,7 +659,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/nahucirujano/mushihimesama-vita/releases/download/v1.0/Mushihimesama_1.0.vpk",
+        "u": "https://archive.org/download/psvitaalive-mushihimesama-vita/mushihimesama-vita%20v1.0.vpk",
         "rec": true
       }
     ]
@@ -968,10 +1010,10 @@
     "v": "Raptor-Vita-Port-1.5",
     "vd": "2026-11-27",
     "sz": 1919053,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/raptor-vita-port/e29e619e6089d654aff55334c9716e2fe390659f1d84712f165b9ca24beaee43.png",
+    "ic": "https://archive.org/download/psvitaalive-raptor-vita-port/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/raptor-vita-port/33689adb6228ae4be7520fb4a9faa7c76415eb64682b98caa1663d5122b70d4d.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/raptor-vita-port/55e4cbe237ca063133bfb0f3fd595cc6478eaee02421f36cf60b6260b2b2eeca.png"
+      "https://archive.org/download/psvitaalive-raptor-vita-port/shot_01.png",
+      "https://archive.org/download/psvitaalive-raptor-vita-port/shot_02.png"
     ],
     "sn": "Orbit",
     "si": "gh:1455772587",
@@ -986,7 +1028,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Paxrisen/Raptor-Vita-Port/releases/download/Raptor-Vita-Port-1.5/Raptor-Vita-Port_v1.5.vpk",
+        "u": "https://archive.org/download/psvitaalive-raptor-vita-port/raptor-vita-port%20Raptor-Vita-Port-1.5--caf80c71c1eca42d4e56616a.vpk",
         "rec": true
       }
     ]
@@ -1662,10 +1704,10 @@
     "v": "OpenRCT2Vitav.1.0.3",
     "vd": "2026-11-25",
     "sz": 6914914,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/openrct2vita/9ae1639352be0e0b98ef3b32bf61a815ad88ae8f00c5f11c38fae3804ddab2e7.png",
+    "ic": "https://archive.org/download/psvitaalive-openrct2vita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/openrct2vita/c4f41db92b9a8d47fc6f6b0a0cfd89d2244d5c09ca9cd0de33231dbbb9ecdd91.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/openrct2vita/1b50479a8af7388a2e22cc36e13e2d311f00c4418fc6010bc2e224aec87d5190.png"
+      "https://archive.org/download/psvitaalive-openrct2vita/shot_01.png",
+      "https://archive.org/download/psvitaalive-openrct2vita/shot_02.png"
     ],
     "sn": "Orbit",
     "si": "gh:1459140302",
@@ -1680,7 +1722,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Paxrisen/OpenRCT2Vita/releases/download/OpenRCT2Vitav.1.0.3/OpenRCT2Vita_v1.0.3.vpk",
+        "u": "https://archive.org/download/psvitaalive-openrct2vita/openrct2vita%20OpenRCT2Vitav.1.0.3--3f87ce9fd2ac37f6f5283511.vpk",
         "rec": true
       }
     ]
@@ -1703,10 +1745,10 @@
     "v": "0.1",
     "vd": "2026-11-25",
     "sz": 1938907,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pes-2011-ios-vita/ddde031eb542062ce0402a77ab62c3e3b6918209c47d16aaf3457283575ca2bd.png",
+    "ic": "https://archive.org/download/psvitaalive-pes-2011-ios-vita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pes-2011-ios-vita/d4dd951760a174266f93015c99908de1b8a2d5e6e8576f407856f3afb29e153f.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pes-2011-ios-vita/1f5f36c6d5c5cf7d1624678155ea757f4e97a75d7acf54bcbafee396001343d8.png"
+      "https://archive.org/download/psvitaalive-pes-2011-ios-vita/shot_01.png",
+      "https://archive.org/download/psvitaalive-pes-2011-ios-vita/shot_02.png"
     ],
     "sn": "Orbit",
     "si": "gh:1463672537",
@@ -1721,7 +1763,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/MetalSyntax/PES-2011-iOS-vita/releases/download/v0.1/pes2011ios.vpk",
+        "u": "https://archive.org/download/psvitaalive-pes-2011-ios-vita/pes-2011-ios-vita%20v0.1.vpk",
         "rec": true
       }
     ]
@@ -3030,9 +3072,9 @@
     "v": "0.3.0",
     "vd": "2026-11-21",
     "sz": 980864,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitacell/38c80e6fd99cefe395b9cc3ce46d24d694b46cc380d5075d3c89974dac3d31d2.png",
+    "ic": "https://archive.org/download/psvitaalive-vitacell/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitacell/c428f0696725bdeb61266adddd0e5687ee62b539bb82a51137e4ed4effeb4d86.png"
+      "https://archive.org/download/psvitaalive-vitacell/shot_01.png"
     ],
     "sn": "Orbit",
     "si": "gh:1466426935",
@@ -3047,7 +3089,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/shadowmedicis/VitaCell/releases/download/v0.3.0/VitaCell-v0.3.0.vpk",
+        "u": "https://archive.org/download/psvitaalive-vitacell/vitacell%20v0.3.0.vpk",
         "rec": true
       }
     ]
@@ -6167,10 +6209,10 @@
     "v": "0.1",
     "vd": "2026-11-12",
     "sz": 2009077,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rayman-fiesta-run-vita/7ef56ec84e0d2f8bc75728660f6e06023310222cd356033c57f660a174d81d2b.png",
+    "ic": "https://archive.org/download/psvitaalive-rayman-fiesta-run-vita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rayman-fiesta-run-vita/876b5d31fd263254614584c9bffb9f24008df7a3d55e091a65cf9449933ed290.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rayman-fiesta-run-vita/af44532e891c037111c70c1b7b8b343eda5daccc8b4ff297adebc9e313b34ed6.png"
+      "https://archive.org/download/psvitaalive-rayman-fiesta-run-vita/shot_01.png",
+      "https://archive.org/download/psvitaalive-rayman-fiesta-run-vita/shot_02.png"
     ],
     "sn": "Orbit",
     "si": "gh:1454637046",
@@ -6185,7 +6227,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/MetalSyntax/Rayman-Fiesta-Run-vita/releases/download/v0.1/raymanfiesta.vpk",
+        "u": "https://archive.org/download/psvitaalive-rayman-fiesta-run-vita/rayman-fiesta-run-vita%20v0.1.vpk",
         "rec": true
       }
     ]
@@ -6570,10 +6612,10 @@
     "v": "0.1.0",
     "vd": "2026-11-11",
     "sz": 3851393,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/feanor-ios-vita/772219e0441137632ef0bf75f2ade0bf86d06248ac3d842ab84baadb0b85aa9d.png",
+    "ic": "https://archive.org/download/psvitaalive-feanor-ios-vita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/feanor-ios-vita/8f9431b8cfb8a0285a457af67d94ab6fade2fba1f39744f445969c08d74ca2ea.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/feanor-ios-vita/8993851f9cc2ce79d4a7062bd62c22b6d9e55b7823f4def34970efc866da3bd4.png"
+      "https://archive.org/download/psvitaalive-feanor-ios-vita/shot_01.png",
+      "https://archive.org/download/psvitaalive-feanor-ios-vita/shot_02.png"
     ],
     "sn": "Orbit",
     "si": "gh:1453487380",
@@ -6588,7 +6630,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/MetalSyntax/Feanor-iOS-vita/releases/download/v0.1.0/feanor.vpk",
+        "u": "https://archive.org/download/psvitaalive-feanor-ios-vita/feanor-ios-vita%20v0.1.0.vpk",
         "rec": true
       }
     ]
@@ -7824,9 +7866,9 @@
     "v": "1.0.1",
     "vd": "2026-11-07",
     "sz": 15161295,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bsky-vita/7f7094e661f480191a2f9f79e466c4a83a01c3a7b92a5e65737ab6d7915679f0.png",
+    "ic": "https://archive.org/download/psvitaalive-bsky-vita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bsky-vita/7f7094e661f480191a2f9f79e466c4a83a01c3a7b92a5e65737ab6d7915679f0.png"
+      "https://archive.org/download/psvitaalive-bsky-vita/icon0.png"
     ],
     "sn": "Orbit",
     "si": "gh:1253023716",
@@ -7841,7 +7883,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/koalabuttz/bsky-vita/releases/download/v1.0.1/bsky-vita.vpk",
+        "u": "https://archive.org/download/psvitaalive-bsky-vita/bsky-vita%20v1.0.1.vpk",
         "rec": true
       }
     ]
@@ -10613,10 +10655,10 @@
     "v": "1.01",
     "vd": "2026-10-26",
     "sz": 1046122,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/costumequestvita/6b45a467c85908f961812ffc81841a7455a2eb245456f4433f107984841c252f.png",
+    "ic": "https://archive.org/download/psvitaalive-costumequestvita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/costumequestvita/87eb8b4f6b16ca497ad6acd9f752caff736a1a86f89a101dfce63f1804ee1d19.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/costumequestvita/c90c401f76bda0dc9b84bd224bade82751649ebdd5f20b1ef2ee5a8e6c559243.png"
+      "https://archive.org/download/psvitaalive-costumequestvita/shot_01.png",
+      "https://archive.org/download/psvitaalive-costumequestvita/shot_02.png"
     ],
     "sn": "Orbit",
     "si": "gh:1424854171",
@@ -10631,7 +10673,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/ggdrn/CostumeQuestVita/releases/download/1.01/CostumeQuestVita-1.01.vpk",
+        "u": "https://archive.org/download/psvitaalive-costumequestvita/costumequestvita%20v1.01.vpk",
         "rec": true
       }
     ]
@@ -14130,10 +14172,10 @@
     "v": "1.0.0",
     "vd": "2026-09-24",
     "sz": 957216,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gt-racing-hyundai-edition-vita/4976789b47c42fd69d7a8622c37123e93d3de5b5ea3c0a2fb44adcf49a72f209.png",
+    "ic": "https://archive.org/download/psvitaalive-gt-racing-hyundai-edition-vita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gt-racing-hyundai-edition-vita/d2706a9246309ee4099a7a8cfe3b0fd9a217abfe69bc4502ea253b44fd6dac56.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gt-racing-hyundai-edition-vita/3dc52a9568c738bac73c626dcb349ff71673b03cd66876cdb08c48e82992fe28.png"
+      "https://archive.org/download/psvitaalive-gt-racing-hyundai-edition-vita/shot_01.png",
+      "https://archive.org/download/psvitaalive-gt-racing-hyundai-edition-vita/shot_02.png"
     ],
     "sn": "Orbit",
     "si": "gh:1385757170",
@@ -14148,7 +14190,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/MetalSyntax/GT-Racing-Hyundai-Edition-vita/releases/download/v1.0.0/gtracinghyundaiedition.vpk",
+        "u": "https://archive.org/download/psvitaalive-gt-racing-hyundai-edition-vita/gt-racing-hyundai-edition-vita%20v1.0.0.vpk",
         "rec": true
       }
     ]
@@ -14464,6 +14506,46 @@
     "ua": "2026-08-13T15:34:48.621898+00:00"
   },
   {
+    "id": "caffeine-for-vita",
+    "tid": "CFNE00001",
+    "n": "Caffeine Installer",
+    "d": "Sleep-prevention toggle for the PS Vita Quick Menu",
+    "ld": "Caffeine for Vita adds a sleep-prevention toggle to the PS Vita Quick Menu. When enabled, it keeps the display awake and prevents automatic suspend. Manual standby remains available.",
+    "aids": [
+      "m-essa11"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "installer"
+    ],
+    "req": "- Copy both files to ur0:QuickMenuReborn/ with VitaShell.",
+    "st": "Archive",
+    "v": "1.0.1",
+    "vd": "2026-09-20",
+    "sz": 80394,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/caffeine-for-vita/8dc9bf2e1628f16ef8a7e0bc4c1dda74ecb757cd618c9788618328166c175841.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/caffeine-for-vita/8dc9bf2e1628f16ef8a7e0bc4c1dda74ecb757cd618c9788618328166c175841.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1368520073",
+    "su": "https://github.com/M-Essa11/Caffeine-for-Vita",
+    "rp": "https://github.com/M-Essa11/Caffeine-for-Vita/releases/tag/v1.0.1",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/M-Essa11/Caffeine-for-Vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/M-Essa11/Caffeine-for-Vita/releases/download/v1.0.1/CaffeineForVita.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "dungeon-hunter-2",
     "tid": "PSVDH0002",
     "n": "Dungeon Hunter 2",
@@ -14510,6 +14592,46 @@
     "ic": "https://archive.org/download/dungeon-hunter-2-ps-vita/icon0.png",
     "ss": [
       "https://archive.org/download/dungeon-hunter-2-ps-vita/shot0.png"
+    ]
+  },
+  {
+    "id": "ftp-for-vita",
+    "tid": "FTPV00001",
+    "n": "FTP for Vita Installer",
+    "d": "VitaShell-compatible FTP server toggle for the PS Vita Quick Menu",
+    "ld": "FTP for Vita adds a VitaShell-compatible FTP server to the PS Vita Quick Menu. It starts disabled after every reboot and shows the current IP address and port next to the toggle while running.",
+    "aids": [
+      "m-essa11"
+    ],
+    "cid": "plugins",
+    "sids": [
+      "other"
+    ],
+    "req": "- Copy both files to ur0:QuickMenuReborn/.",
+    "st": "Archive",
+    "v": "1.0.0",
+    "vd": "2026-09-20",
+    "sz": 91764,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ftp-for-vita/39202f1473d9764315dfd07c59d53ca869c4aa58bde9fd8dca178dbe35ebb0dd.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ftp-for-vita/39202f1473d9764315dfd07c59d53ca869c4aa58bde9fd8dca178dbe35ebb0dd.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1378749137",
+    "su": "https://github.com/M-Essa11/FTP-for-Vita",
+    "rp": "https://github.com/M-Essa11/FTP-for-Vita/releases/tag/v1.0.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/M-Essa11/FTP-for-Vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/M-Essa11/FTP-for-Vita/releases/download/v1.0.0/FTPForVita.vpk",
+        "rec": true
+      }
     ]
   },
   {
