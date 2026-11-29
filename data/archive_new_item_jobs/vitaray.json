@@ -1,0 +1,50 @@
+{
+  "app_id": "vitaray",
+  "identifier": "psvitaalive-vitaray",
+  "source_url": "https://github.com/stevenjc2009-byte/vitaray/releases/download/v1.0.0/VitaRay.vpk",
+  "files": {
+    "vitaray v1.0.0.vpk": {
+      "size": 250692,
+      "md5": "47dc16ae5ac7b3aeb46c7a1c9fb44bd7",
+      "sha256": "065bbaf346281b6c3a0b1f9f800a84960a01ca45399cd2b405709ba787141e5a"
+    },
+    "icon0.png": {
+      "size": 9780,
+      "md5": "69dc386abd7f3cedf66bc1343cae52ab",
+      "sha256": "983e0c5df03c2e94a4716110cdcee41df63f6d8a2312ee042fef5bd7294f38e0"
+    },
+    "shot_01.png": {
+      "size": 114130,
+      "md5": "80a4197f4881a5c14665fabc54b59f42",
+      "sha256": "caf89059072d15fa58ecf1f24063559d68f5c0512cec1a60471128de3a0f0160"
+    },
+    "SOURCES.txt": {
+      "size": 653,
+      "md5": "0e7a9e5cc9f63acabb0458c800586374",
+      "sha256": "dda3cd6965d7d8b8d4e3e84281ef3e4407fb23eb7621399bbbbc5456ed2fbca3"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitaray/983e0c5df03c2e94a4716110cdcee41df63f6d8a2312ee042fef5bd7294f38e0.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitaray/caf89059072d15fa58ecf1f24063559d68f5c0512cec1a60471128de3a0f0160.png": "shot_01.png"
+  },
+  "attempted": [
+    "vitaray v1.0.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-11-29T22:00:43+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "RAYV00001",
+    "name": "VitaRay",
+    "search_title": "VitaRay",
+    "version": "1.0.0",
+    "repo": "stevenjc2009-byte/vitaray",
+    "tag": "v1.0.0",
+    "asset": "VitaRay.vpk",
+    "url": "https://github.com/stevenjc2009-byte/vitaray/releases/download/v1.0.0/VitaRay.vpk",
+    "size": 250692,
+    "sha256": "065bbaf346281b6c3a0b1f9f800a84960a01ca45399cd2b405709ba787141e5a",
+    "creator": "stevenjc2009-byte"
+  }
+}
