@@ -41,7 +41,7 @@
     "shot_02.png",
     "SOURCES.txt"
   ],
-  "status": "CREATING",
+  "status": "PUBLISHED_VERIFIED",
   "created_at": "2026-11-29T19:56:12+00:00",
   "source_spec": {
     "automatic": true,
@@ -56,5 +56,6 @@
     "size": 2278186,
     "sha256": "823d066f780c32b91bb277c660371c96731576b8e2641a9510b12e950b2bff68",
     "creator": "Windows98SE-dev"
-  }
+  },
+  "completed_at": "2026-11-29T20:07:23+00:00"
 }
