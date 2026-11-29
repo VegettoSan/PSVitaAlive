@@ -16,10 +16,10 @@
   "v": "OpenRCT2Vitav.1.0.3",
   "vd": "2026-11-25",
   "sz": 6914914,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/openrct2vita/9ae1639352be0e0b98ef3b32bf61a815ad88ae8f00c5f11c38fae3804ddab2e7.png",
+  "ic": "https://archive.org/download/psvitaalive-openrct2vita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/openrct2vita/c4f41db92b9a8d47fc6f6b0a0cfd89d2244d5c09ca9cd0de33231dbbb9ecdd91.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/openrct2vita/1b50479a8af7388a2e22cc36e13e2d311f00c4418fc6010bc2e224aec87d5190.png"
+    "https://archive.org/download/psvitaalive-openrct2vita/shot_01.png",
+    "https://archive.org/download/psvitaalive-openrct2vita/shot_02.png"
   ],
   "sn": "Orbit",
   "si": "gh:1459140302",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/Paxrisen/OpenRCT2Vita/releases/download/OpenRCT2Vitav.1.0.3/OpenRCT2Vita_v1.0.3.vpk",
+      "u": "https://archive.org/download/psvitaalive-openrct2vita/openrct2vita%20OpenRCT2Vitav.1.0.3--3f87ce9fd2ac37f6f5283511.vpk",
       "rec": true
     }
   ]
