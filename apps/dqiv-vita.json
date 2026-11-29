@@ -16,10 +16,10 @@
   "v": "1.0.0",
   "vd": "2026-11-29",
   "sz": 1554246,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dqiv-vita/23b0d78942b4b0e49bac2bbafd78f56bd79377aa2932f9fe96c9b34a36d39fe2.png",
+  "ic": "https://archive.org/download/psvitaalive-dqiv-vita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dqiv-vita/7903fe4a433cde15f6f0e3d22ef15637591e3ff73836a86a3ea1706eb18fe3ae.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dqiv-vita/834fc0b8f8e63604aedf36180f4e66b6541f0849479bbca997ab09e8a851569c.png"
+    "https://archive.org/download/psvitaalive-dqiv-vita/shot_01.png",
+    "https://archive.org/download/psvitaalive-dqiv-vita/shot_02.png"
   ],
   "sn": "Orbit",
   "si": "gh:1441049745",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/frangarcj/dqiv_vita/releases/download/v1.0.0/dqivn.vpk",
+      "u": "https://archive.org/download/psvitaalive-dqiv-vita/dqiv-vita%20v1.0.0.vpk",
       "rec": true
     }
   ]
