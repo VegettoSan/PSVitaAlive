@@ -1,0 +1,50 @@
+{
+  "app_id": "vitatube",
+  "identifier": "psvitaalive-vitatube",
+  "source_url": "https://github.com/DIGP1/VitaTube/releases/download/v1.0.0/VitaTube.vpk",
+  "files": {
+    "vitatube v1.0.0.vpk": {
+      "size": 5957360,
+      "md5": "7532fc014b0f31cc74df5d41093d0b48",
+      "sha256": "4d32c3ae9048f6930142a7733b817433d0db9d718a7f83686aeb17d560c6a7dc"
+    },
+    "icon0.png": {
+      "size": 2019,
+      "md5": "63f4549c9a90bab1053594ac6e876f7e",
+      "sha256": "88052ab528e4c63a7b8fdad9f495d291aa7ce4a7eced0425a94e49429b5e7c44"
+    },
+    "shot_01.png": {
+      "size": 13686,
+      "md5": "0001573e803a71ba92c2e535802ce917",
+      "sha256": "a412d1779b93b7d7c972e8c7c145171b3885979650b38d141d532bbb0e41d871"
+    },
+    "SOURCES.txt": {
+      "size": 612,
+      "md5": "da028549d15255771711106c9ee673c0",
+      "sha256": "98eb1443e67f9402d9999f250087d7c47a90766e02a6632aa460c226458b375e"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitatube/88052ab528e4c63a7b8fdad9f495d291aa7ce4a7eced0425a94e49429b5e7c44.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitatube/a412d1779b93b7d7c972e8c7c145171b3885979650b38d141d532bbb0e41d871.png": "shot_01.png"
+  },
+  "attempted": [
+    "vitatube v1.0.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-11-29T20:00:52+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "VTTB00001",
+    "name": "VitaTube",
+    "search_title": "VitaTube",
+    "version": "1.0.0",
+    "repo": "DIGP1/VitaTube",
+    "tag": "v1.0.0",
+    "asset": "VitaTube.vpk",
+    "url": "https://github.com/DIGP1/VitaTube/releases/download/v1.0.0/VitaTube.vpk",
+    "size": 5957360,
+    "sha256": "4d32c3ae9048f6930142a7733b817433d0db9d718a7f83686aeb17d560c6a7dc",
+    "creator": "DIGP1"
+  }
+}
