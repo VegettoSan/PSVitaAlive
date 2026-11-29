@@ -35,7 +35,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/solatro/b852b717ef11bc67456d9ccaff1f2d7d06008dafda08f03a08d4c3e84e5663fc.png": "shot_02.png"
   },
   "attempted": [
-    "solatro v0.5.0-Alpha.vpk"
+    "solatro v0.5.0-Alpha.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-11-29T20:43:20+00:00",
