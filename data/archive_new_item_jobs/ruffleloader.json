@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ruffleloader/b4eb26dcdcf9a8f810668cfec7de33d83e608ab8aa75ae9b7de26c81efa00b70.png": "shot_01.png"
   },
   "attempted": [
-    "ruffleloader v1.0.vpk"
+    "ruffleloader v1.0.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-11-29T23:22:17+00:00",
