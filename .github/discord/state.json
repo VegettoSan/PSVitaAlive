@@ -462,6 +462,9 @@
     "BOZM00001": {
       "version": "1.0"
     },
+    "BPARK0001": {
+      "version": "0.10"
+    },
     "BPGS20201": {
       "version": "v.1.4"
     },
@@ -887,6 +890,9 @@
     },
     "DOS1RUKAV": {
       "version": "v.1.0"
+    },
+    "DQIVN0001": {
+      "version": "1.0.0"
     },
     "DRFINKLAB": {
       "version": "v.1.0"
@@ -1511,6 +1517,9 @@
     },
     "ILLU00001": {
       "version": "1.0"
+    },
+    "ILLUSIA02": {
+      "version": "1.0.0"
     },
     "IMMDUSK01": {
       "version": "v.1.0"
@@ -2454,8 +2463,23 @@
     "PSREGPROF": {
       "version": "v.1.0"
     },
+    "PSVAER004": {
+      "version": "1.0.0"
+    },
+    "PSVBB3U00": {
+      "version": "1.0"
+    },
     "PSVBIA002": {
       "version": "1.0"
+    },
+    "PSVBIAHOH": {
+      "version": "0.1"
+    },
+    "PSVBL0002": {
+      "version": "1.2.0"
+    },
+    "PSVBOF001": {
+      "version": "1.1.0"
     },
     "PSVCDH001": {
       "version": "1.2.0"
@@ -2504,6 +2528,9 @@
     },
     "PSVRGP001": {
       "version": "1.0.3"
+    },
+    "PSVRJR001": {
+      "version": "1.2.0"
     },
     "PSVRT0001": {
       "version": "1.0.2"
@@ -2780,6 +2807,9 @@
     },
     "RR3VITA01": {
       "version": "3.6.2"
+    },
+    "RRCK20001": {
+      "version": "PK"
     },
     "RRSS00001": {
       "version": "1.0"
