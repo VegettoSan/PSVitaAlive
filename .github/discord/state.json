@@ -96,6 +96,9 @@
     "ACTIVATE0": {
       "version": "latest"
     },
+    "ACTLOG3DS": {
+      "version": "release"
+    },
     "ACTM00003": {
       "version": "v.0.91"
     },
@@ -1599,6 +1602,9 @@
     "JONOFDUKE": {
       "version": "v.1.0"
     },
+    "JTVA00001": {
+      "version": "0.9.2"
+    },
     "JUKI00088": {
       "version": "v.1.01"
     },
@@ -2013,6 +2019,9 @@
     "NBDI56749": {
       "version": "v.1.0.1"
     },
+    "NEAT00001": {
+      "version": "build-23"
+    },
     "NECROVITA": {
       "version": "v.1.0"
     },
@@ -2111,6 +2120,9 @@
     },
     "NUMPTY001": {
       "version": "v.0.5"
+    },
+    "NVRD00001": {
+      "version": "0.8.0"
     },
     "NXEV00001": {
       "version": "v.2.6.5"
@@ -2921,6 +2933,9 @@
     },
     "SKTV00001": {
       "version": "0.3.0-beta"
+    },
+    "SKYH00001": {
+      "version": "2.2.1"
     },
     "SLCE12345": {
       "version": "v.1.2"
