@@ -16,10 +16,10 @@
   "v": "0.10",
   "vd": "2026-10-08",
   "sz": 2375925,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/regular-show-best-park-in-the-universe-vita/7bc618abcaa0a24a9465df485c65d2b621ab23f6577cc8b4bda9a5da96cafd24.png",
+  "ic": "https://archive.org/download/psvitaalive-regular-show-best-park-in-the-universe-vita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/regular-show-best-park-in-the-universe-vita/6c1ac481089306e69954959b10019fdbcc01c78fbed916279c8dd2bbaf3e317b.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/regular-show-best-park-in-the-universe-vita/13df69f9bca5ef48aa113c933c3b298e2f1db88aadd77bc9924def584ee08760.png"
+    "https://archive.org/download/psvitaalive-regular-show-best-park-in-the-universe-vita/shot_01.png",
+    "https://archive.org/download/psvitaalive-regular-show-best-park-in-the-universe-vita/shot_02.png"
   ],
   "sn": "Orbit",
   "si": "gh:1408881262",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/jwfeniello/regular-show-best-park-in-the-universe-vita/releases/download/v0.10/best_park_vita.vpk",
+      "u": "https://archive.org/download/psvitaalive-regular-show-best-park-in-the-universe-vita/regular-show-best-park-in-the-universe-vita%20v0.10.vpk",
       "rec": true
     }
   ]
