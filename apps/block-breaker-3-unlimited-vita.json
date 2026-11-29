@@ -16,10 +16,10 @@
   "v": "1.0",
   "vd": "2026-11-03",
   "sz": 2250331,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/block-breaker-3-unlimited-vita/33fe3bd8fd7466c3cd6832c90cdf7ec737f3a4023f2aa8b38fab71c3f32c9844.png",
+  "ic": "https://archive.org/download/psvitaalive-block-breaker-3-unlimited-vita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/block-breaker-3-unlimited-vita/afff984116f764cc4cb08e578807a59a5166820b01efb545bfdeb5beb8032388.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/block-breaker-3-unlimited-vita/a1fb66d4a9281a6d7d18246f272545ae8057d4088da968f25997677f2c1372fe.png"
+    "https://archive.org/download/psvitaalive-block-breaker-3-unlimited-vita/shot_01.png",
+    "https://archive.org/download/psvitaalive-block-breaker-3-unlimited-vita/shot_02.png"
   ],
   "sn": "Orbit",
   "si": "gh:1434959070",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/MetalSyntax/Block-Breaker-3-Unlimited-vita/releases/download/v1.0/blockbreaker3unlimited.vpk",
+      "u": "https://archive.org/download/psvitaalive-block-breaker-3-unlimited-vita/block-breaker-3-unlimited-vita%20v1.0.vpk",
       "rec": true
     }
   ]
