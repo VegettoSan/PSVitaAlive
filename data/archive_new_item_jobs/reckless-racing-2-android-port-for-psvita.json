@@ -38,7 +38,8 @@
     "reckless-racing-2-android-port-for-psvita PK--fcab7fcc2b4cffd9bb45003b.vpk",
     "icon0.png",
     "shot_01.png",
-    "shot_02.png"
+    "shot_02.png",
+    "SOURCES.txt"
   ],
   "status": "CREATING",
   "created_at": "2026-11-29T21:14:10+00:00",
