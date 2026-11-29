@@ -16,9 +16,9 @@
   "v": "1.0.4",
   "vd": "2026-11-20",
   "sz": 634306,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/hometidy-vita/e4e4d5e5604f9e6b0f6f25a0dbf2ad9189a62826b993171246807e9408d9a75f.png",
+  "ic": "https://archive.org/download/psvitaalive-hometidy-vita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/hometidy-vita/7cb282da7ddf22c666df73a6077f1dbf108426dde25f36f8a142376d1b09de6c.png"
+    "https://archive.org/download/psvitaalive-hometidy-vita/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:1454288161",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/orenatobr/hometidy-vita/releases/download/v1.0.4/HomeTidy.vpk",
+      "u": "https://archive.org/download/psvitaalive-hometidy-vita/hometidy-vita%20v1.0.4.vpk",
       "rec": true
     }
   ]
