@@ -17,9 +17,9 @@
   "v": "0.40.06",
   "vd": "2026-11-23",
   "sz": 41164296,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitaplane/6cfc640d42c19e3b2894f1a539587a66b50b9c43dfde9394bc8d584d5b57631e.png",
+  "ic": "https://archive.org/download/psvitaalive-vitaplane/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitaplane/6cfc640d42c19e3b2894f1a539587a66b50b9c43dfde9394bc8d584d5b57631e.png"
+    "https://archive.org/download/psvitaalive-vitaplane/icon0.png"
   ],
   "sn": "Orbit",
   "si": "gh:1386107341",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/ing156/VitaPlane/releases/download/v0.40.06/VitaPlane-0.40.06.vpk",
+      "u": "https://archive.org/download/psvitaalive-vitaplane/vitaplane%20v0.40.06.vpk",
       "rec": true
     }
   ]
