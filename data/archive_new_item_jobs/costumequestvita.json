@@ -1,0 +1,56 @@
+{
+  "app_id": "costumequestvita",
+  "identifier": "psvitaalive-costumequestvita",
+  "source_url": "https://github.com/ggdrn/CostumeQuestVita/releases/download/1.01/CostumeQuestVita-1.01.vpk",
+  "files": {
+    "costumequestvita v1.01.vpk": {
+      "size": 1046122,
+      "md5": "d2ef44a939d7e944d76977eaadbc792b",
+      "sha256": "c4a2b84fb7f3c2c0d2d022bf93d13c7b50ca22b8d222408ab4a00a166903c19a"
+    },
+    "icon0.png": {
+      "size": 12310,
+      "md5": "7d32de7c6e3eaaa6c912899bd74cc8ee",
+      "sha256": "6b45a467c85908f961812ffc81841a7455a2eb245456f4433f107984841c252f"
+    },
+    "shot_01.png": {
+      "size": 146942,
+      "md5": "baf232513c47648337bf5cca3c1f4924",
+      "sha256": "87eb8b4f6b16ca497ad6acd9f752caff736a1a86f89a101dfce63f1804ee1d19"
+    },
+    "shot_02.png": {
+      "size": 118017,
+      "md5": "44eaba638e4f31b73aba9aec8de77349",
+      "sha256": "c90c401f76bda0dc9b84bd224bade82751649ebdd5f20b1ef2ee5a8e6c559243"
+    },
+    "SOURCES.txt": {
+      "size": 836,
+      "md5": "47eaed9d38aa6cf4181a3d5b209a8cd9",
+      "sha256": "9d0f8e042871fec2b6d7ee3b6a2b8b1d8aacb7e78f93c84539f1770ed071a219"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/costumequestvita/6b45a467c85908f961812ffc81841a7455a2eb245456f4433f107984841c252f.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/costumequestvita/87eb8b4f6b16ca497ad6acd9f752caff736a1a86f89a101dfce63f1804ee1d19.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/costumequestvita/c90c401f76bda0dc9b84bd224bade82751649ebdd5f20b1ef2ee5a8e6c559243.png": "shot_02.png"
+  },
+  "attempted": [
+    "costumequestvita v1.01.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-11-29T22:34:25+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "CSTMQST01",
+    "name": "Costume Quest",
+    "search_title": "Costume Quest",
+    "version": "1.01",
+    "repo": "ggdrn/CostumeQuestVita",
+    "tag": "1.01",
+    "asset": "CostumeQuestVita-1.01.vpk",
+    "url": "https://github.com/ggdrn/CostumeQuestVita/releases/download/1.01/CostumeQuestVita-1.01.vpk",
+    "size": 1046122,
+    "sha256": "c4a2b84fb7f3c2c0d2d022bf93d13c7b50ca22b8d222408ab4a00a166903c19a",
+    "creator": "ggdrn"
+  }
+}
