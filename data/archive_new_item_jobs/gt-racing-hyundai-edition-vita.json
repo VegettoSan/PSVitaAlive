@@ -1,0 +1,56 @@
+{
+  "app_id": "gt-racing-hyundai-edition-vita",
+  "identifier": "psvitaalive-gt-racing-hyundai-edition-vita",
+  "source_url": "https://github.com/MetalSyntax/GT-Racing-Hyundai-Edition-vita/releases/download/v1.0.0/gtracinghyundaiedition.vpk",
+  "files": {
+    "gt-racing-hyundai-edition-vita v1.0.0.vpk": {
+      "size": 957216,
+      "md5": "e7204b6b7e71d1cb5008b719da764a83",
+      "sha256": "4080440460a5e44e456b8b6d96808b13e240d2c56653aec224eb774ac3d660bc"
+    },
+    "icon0.png": {
+      "size": 8100,
+      "md5": "bbe8e36b74d8f66694892b6bc358c94b",
+      "sha256": "4976789b47c42fd69d7a8622c37123e93d3de5b5ea3c0a2fb44adcf49a72f209"
+    },
+    "shot_01.png": {
+      "size": 169883,
+      "md5": "0cfa408a88943c2bd0e8be894a45aaca",
+      "sha256": "d2706a9246309ee4099a7a8cfe3b0fd9a217abfe69bc4502ea253b44fd6dac56"
+    },
+    "shot_02.png": {
+      "size": 150724,
+      "md5": "2f36c8062eeca61ceb64c748a36746ea",
+      "sha256": "3dc52a9568c738bac73c626dcb349ff71673b03cd66876cdb08c48e82992fe28"
+    },
+    "SOURCES.txt": {
+      "size": 963,
+      "md5": "56a8668d144832c94a13e242173fae8a",
+      "sha256": "77f970edd6b47e60cba122f15e18a2d86d496a23439b2d47358c904e997566bf"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gt-racing-hyundai-edition-vita/4976789b47c42fd69d7a8622c37123e93d3de5b5ea3c0a2fb44adcf49a72f209.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gt-racing-hyundai-edition-vita/d2706a9246309ee4099a7a8cfe3b0fd9a217abfe69bc4502ea253b44fd6dac56.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gt-racing-hyundai-edition-vita/3dc52a9568c738bac73c626dcb349ff71673b03cd66876cdb08c48e82992fe28.png": "shot_02.png"
+  },
+  "attempted": [
+    "gt-racing-hyundai-edition-vita v1.0.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-11-29T22:42:09+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "PSVGTRHE1",
+    "name": "GT Racing Hyundai Edition",
+    "search_title": "GT Racing Hyundai Edition",
+    "version": "1.0.0",
+    "repo": "MetalSyntax/GT-Racing-Hyundai-Edition-vita",
+    "tag": "v1.0.0",
+    "asset": "gtracinghyundaiedition.vpk",
+    "url": "https://github.com/MetalSyntax/GT-Racing-Hyundai-Edition-vita/releases/download/v1.0.0/gtracinghyundaiedition.vpk",
+    "size": 957216,
+    "sha256": "4080440460a5e44e456b8b6d96808b13e240d2c56653aec224eb774ac3d660bc",
+    "creator": "MetalSyntax"
+  }
+}
