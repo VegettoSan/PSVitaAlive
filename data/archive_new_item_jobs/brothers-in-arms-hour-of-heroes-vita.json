@@ -35,7 +35,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/brothers-in-arms-hour-of-heroes-vita/b95753caa9b0cb88dbbd8168130f85c78f0eaabe6da30e6ad8bba4b54c7f8794.png": "shot_02.png"
   },
   "attempted": [
-    "brothers-in-arms-hour-of-heroes-vita v0.1.vpk"
+    "brothers-in-arms-hour-of-heroes-vita v0.1.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-11-29T21:27:16+00:00",
