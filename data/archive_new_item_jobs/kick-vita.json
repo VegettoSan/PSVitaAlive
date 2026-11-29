@@ -1,0 +1,56 @@
+{
+  "app_id": "kick-vita",
+  "identifier": "psvitaalive-kick-vita",
+  "source_url": "https://github.com/xbnjx/kick_vita/releases/download/kick/Kick.vpk",
+  "files": {
+    "kick-vita kick--0db10f2c2f332cd27cf1407f.vpk": {
+      "size": 4311791,
+      "md5": "7fbc3d2b3adff8b69cd8983572379729",
+      "sha256": "10b4a25ef149a977b4bf3debef60a2804642a53ef84a1c5fdcbef7db6b9cab70"
+    },
+    "icon0.png": {
+      "size": 1334,
+      "md5": "9ef634ee0c59197fa7f8c098c49b2d82",
+      "sha256": "a64b539eec049ed7c6998da85032056f5217526a23a3302a5a8c4ba86684c637"
+    },
+    "shot_01.png": {
+      "size": 4724,
+      "md5": "948c805ce4e442a23496c2a81582bada",
+      "sha256": "1254be2339aeddc4e8f4411d15bd482f4cd389bd1f184710d6887834fa07f905"
+    },
+    "shot_02.png": {
+      "size": 14243,
+      "md5": "38f85954f72b87db721641ab50bf6da8",
+      "sha256": "1c66275739f4c6c63f5ec2a9118cb13eaf113a87f17a4b965714754640556cd2"
+    },
+    "SOURCES.txt": {
+      "size": 768,
+      "md5": "e19de8fa9603a47fcaa347888d00653f",
+      "sha256": "a5f133dacdcd8f0477b5179c4b35436fdf72e9ba4ec0f2c7185114e44fa270a2"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/kick-vita/a64b539eec049ed7c6998da85032056f5217526a23a3302a5a8c4ba86684c637.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/kick-vita/1254be2339aeddc4e8f4411d15bd482f4cd389bd1f184710d6887834fa07f905.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/kick-vita/1c66275739f4c6c63f5ec2a9118cb13eaf113a87f17a4b965714754640556cd2.png": "shot_02.png"
+  },
+  "attempted": [
+    "kick-vita kick--0db10f2c2f332cd27cf1407f.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-11-29T19:48:02+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "KICK00001",
+    "name": "Kick",
+    "search_title": "Kick",
+    "version": "kick",
+    "repo": "xbnjx/kick_vita",
+    "tag": "kick",
+    "asset": "Kick.vpk",
+    "url": "https://github.com/xbnjx/kick_vita/releases/download/kick/Kick.vpk",
+    "size": 4311791,
+    "sha256": "10b4a25ef149a977b4bf3debef60a2804642a53ef84a1c5fdcbef7db6b9cab70",
+    "creator": "xbnjx"
+  }
+}
