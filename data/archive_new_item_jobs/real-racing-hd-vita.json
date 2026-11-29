@@ -1,0 +1,56 @@
+{
+  "app_id": "real-racing-hd-vita",
+  "identifier": "psvitaalive-real-racing-hd-vita",
+  "source_url": "https://github.com/MetalSyntax/Real-Racing-HD-vita/releases/download/v1.0.0/realracinghd.vpk",
+  "files": {
+    "real-racing-hd-vita v1.0.0.vpk": {
+      "size": 2354768,
+      "md5": "148bdb36807eee03c14658699e585016",
+      "sha256": "00f99ea04c717305afb1af77d7b5dc7e883e8ff4ca12e900f5381f7467ff22ef"
+    },
+    "icon0.png": {
+      "size": 11834,
+      "md5": "5fe586be2e7a26da2d00509a76d163b1",
+      "sha256": "6fe4d125a43ac618773c86c77200cc841e4166c98ac71f5bcf3379b94f057a2a"
+    },
+    "shot_01.png": {
+      "size": 213201,
+      "md5": "b31b28a5e45a9bf4c6d999c275ec8291",
+      "sha256": "21c26ba0f934b110cfeaea824b48959ff01340308016efe9383a46005cf872cd"
+    },
+    "shot_02.png": {
+      "size": 125558,
+      "md5": "d454a6607665a8149e378410dfd527e7",
+      "sha256": "c95065f54a788672d5abbede69a79dc498f3f1a85b5f11f022e99abad21faaf5"
+    },
+    "SOURCES.txt": {
+      "size": 876,
+      "md5": "c2a6ca8674e696908de462dd3bec8406",
+      "sha256": "da7c8a71936aded5fb28e17c900372c2e78e89ceab2b8e16bfb0506ad080909b"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/real-racing-hd-vita/6fe4d125a43ac618773c86c77200cc841e4166c98ac71f5bcf3379b94f057a2a.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/real-racing-hd-vita/21c26ba0f934b110cfeaea824b48959ff01340308016efe9383a46005cf872cd.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/real-racing-hd-vita/c95065f54a788672d5abbede69a79dc498f3f1a85b5f11f022e99abad21faaf5.png": "shot_02.png"
+  },
+  "attempted": [
+    "real-racing-hd-vita v1.0.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-11-29T23:14:49+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "PSVRRHD01",
+    "name": "Real Racing HD",
+    "search_title": "Real Racing HD",
+    "version": "1.0.0",
+    "repo": "MetalSyntax/Real-Racing-HD-vita",
+    "tag": "v1.0.0",
+    "asset": "realracinghd.vpk",
+    "url": "https://github.com/MetalSyntax/Real-Racing-HD-vita/releases/download/v1.0.0/realracinghd.vpk",
+    "size": 2354768,
+    "sha256": "00f99ea04c717305afb1af77d7b5dc7e883e8ff4ca12e900f5381f7467ff22ef",
+    "creator": "MetalSyntax"
+  }
+}
