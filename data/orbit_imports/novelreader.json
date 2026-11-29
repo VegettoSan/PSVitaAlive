@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "app_id": "novelreader",
+  "candidate_key": "gh:1449183753",
+  "repo": "basitalitech/NovelReader",
+  "tag": "v0.8.0",
+  "sha256": "c9cda0de939039eb02106c0c4657915f3f619b9e7279b46b66367aa7211a33ca"
+}

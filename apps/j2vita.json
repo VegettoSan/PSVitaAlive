@@ -1,0 +1,40 @@
+{
+  "id": "j2vita",
+  "tid": "JTVA00001",
+  "n": "J2Vita",
+  "d": "Play your old Java ME (J2ME) phone games on the PS Vita.",
+  "ld": "Play your old Java ME (J2ME) phone games on the PS Vita.",
+  "aids": [
+    "kiddrwxssj"
+  ],
+  "cid": "emulators",
+  "sids": [
+    "other"
+  ],
+  "req": "- need a Vita on HENkaku/Ensō and libshacccg.suprx, which most homebrew already needs (install it\n- Copy your .jar files to ux0:data/j2vita/games/. Subfolders work too, and .zip files\n- you need either a PSP with version 1.5 firmware, or a PSP with custom firmware,",
+  "st": "Archive",
+  "v": "0.9.2",
+  "vd": "2026-11-04",
+  "sz": 38416280,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/j2vita/f968e46d90356fe4764ad8764ebfc2df7d8526d59158b3d9ac8779a85c9dd400.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/j2vita/e0c3761172dd58534a002a0fcbf49f06cef038c0e7b17f4e42ddc202ed20ff55.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1439949090",
+  "su": "https://github.com/KiddRwxSsj/j2vita",
+  "rp": "https://github.com/KiddRwxSsj/j2vita/releases/tag/v0.9.2",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/KiddRwxSsj/j2vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/KiddRwxSsj/j2vita/releases/download/v0.9.2/j2vita.vpk",
+      "rec": true
+    }
+  ]
+}

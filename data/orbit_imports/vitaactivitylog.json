@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "app_id": "vitaactivitylog",
+  "candidate_key": "gh:1439666427",
+  "repo": "Bioskopie/VitaActivityLog",
+  "tag": "release",
+  "sha256": "85d3929e6948fa05b9b5d15b429a67f444741b10eccbd301fe59f90fefabd385"
+}

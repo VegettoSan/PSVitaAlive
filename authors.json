@@ -180,6 +180,21 @@
     "ic": "https://github.com/TheOfficialFloW.png"
   },
   {
+    "id": "basitalitech",
+    "n": "Abdul Basit Ali",
+    "b": "I break things until they work.",
+    "av": "https://avatars.githubusercontent.com/u/99300643?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/basitalitech",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "acekone",
     "n": "Acekone",
     "av": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png",
@@ -1075,6 +1090,21 @@
         "t": "Other",
         "n": "Buscar autor",
         "u": "https://github.com/search?q=BetterWinds&type=users",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
+    "id": "bioskopie",
+    "n": "Bioskopie",
+    "b": "My name is Bioskopie, like the word 'bioscoop' in dutch.",
+    "av": "https://avatars.githubusercontent.com/u/291787395?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Bioskopie",
         "rec": true
       }
     ],
@@ -4963,6 +4993,21 @@
     "ic": "https://github.com/joel16.png"
   },
   {
+    "id": "joeyv24-collab",
+    "n": "joeyv24-collab",
+    "b": "Developer",
+    "av": "https://avatars.githubusercontent.com/u/257823629?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/joeyv24-collab",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "jomar-johansen",
     "n": "Jomar Johansen",
     "av": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png",
@@ -5532,6 +5577,21 @@
         "t": "Other",
         "n": "Buscar autor",
         "u": "https://github.com/search?q=Kuni59&type=users",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
+    "id": "av8t4",
+    "n": "Kyle Knowles",
+    "b": "Developer",
+    "av": "https://avatars.githubusercontent.com/u/105892954?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Av8t4",
         "rec": true
       }
     ],

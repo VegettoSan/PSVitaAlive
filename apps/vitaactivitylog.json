@@ -1,0 +1,40 @@
+{
+  "id": "vitaactivitylog",
+  "tid": "ACTLOG3DS",
+  "n": "3DS Activity Log",
+  "d": "Activity Log for the psvita",
+  "ld": "A custom homebrew application for the PS Vita that replicates the beloved **Nintendo 3DS Activity Log** experience. It tracks your playtime down to the exact day, week, month, year, and all-time, allowing you to browse your gaming habits with a clean 3DS-inspired grid interface.",
+  "aids": [
+    "bioskopie"
+  ],
+  "cid": "utilities",
+  "sids": [
+    "other"
+  ],
+  "req": "- Ensure you have BetterTrackPlug active in your taiHEN configuration file (ur0:tai/config.txt under KERNEL).",
+  "st": "Archive",
+  "v": "release",
+  "vd": "2026-10-30",
+  "sz": 378181,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitaactivitylog/c5a625e332c1e95f8c9074ba18420426470df0e4946d1b31542d738e19ae712d.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitaactivitylog/774ea3020495770891d3266ca0695d5b5c61371913a58030b11d463556742170.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1439666427",
+  "su": "https://github.com/Bioskopie/VitaActivityLog",
+  "rp": "https://github.com/Bioskopie/VitaActivityLog/releases/tag/release",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/Bioskopie/VitaActivityLog"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/Bioskopie/VitaActivityLog/releases/download/release/VitaActivityLog.vpk",
+      "rec": true
+    }
+  ]
+}

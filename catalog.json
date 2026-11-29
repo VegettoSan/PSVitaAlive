@@ -3743,6 +3743,47 @@
     ]
   },
   {
+    "id": "novelreader",
+    "tid": "NVRD00001",
+    "n": "NovelReader",
+    "d": "A native PS Vita homebrew app for reading",
+    "ld": "NovelReader is a native PS Vita homebrew app for reading Unicode text, DRM-free EPUBs, and downloaded web novels. It supports offline reading, illustrations, saved progress, bookmarks, and English text-to-speech. The current source version is",
+    "aids": [
+      "basitalitech"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "other"
+    ],
+    "req": "- Storage for the app, books, and downloads.\n- Wi-Fi for online browsing, chapter downloads, and update checks. Local reading and narration work offline.\n- Select the VPK in VitaShell and install it. The package requests extended filesystem access for reading and saving on user storage.\n- Copy supported books to ux0:data/NovelReader/books/, or another folder on ux0:.\n- Import saves references to files; it does not copy or move the originals. The browser currently exposes ux0: only and does not scan directories recursively.",
+    "st": "Archive",
+    "v": "0.8.0",
+    "vd": "2026-11-16",
+    "sz": 6854887,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/novelreader/de4198f8bc297ab30c5fa437ec7d1dc170d7bebcf17bead938ba73d5465e43b6.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/novelreader/fae99dcee68bda8b4c4252c74290e83c465536a02931d0db20faa1687803cdaa.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/novelreader/c4fbd1481609b573cff34ba58ab78b6139470575b69a072ae21741cb7c99b47b.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1449183753",
+    "su": "https://github.com/basitalitech/NovelReader",
+    "rp": "https://github.com/basitalitech/NovelReader/releases/tag/v0.8.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/basitalitech/NovelReader"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/basitalitech/NovelReader/releases/download/v0.8.0/NovelReader.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "ps-vita-recovery-menu-project",
     "tid": "RECM00001",
     "n": "PS Vita Recovery",
@@ -4353,6 +4394,46 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-linuxonvita/linuxonvita%20v1.6.0.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "neato-veta",
+    "tid": "NEAT00001",
+    "n": "Neato Saltreach",
+    "d": "A PS Vita homebrew open-world superhero game.",
+    "ld": "A PS Vita homebrew open-world superhero game. Neato survives an accident in the flooded, quarantined island district of Saltreach and comes out able to absorb kinetic energy: every fall, sprint and hit charges her up.",
+    "aids": [
+      "joeyv24-collab"
+    ],
+    "cid": "games",
+    "sids": [
+      "other"
+    ],
+    "req": "- Needs ur0:data/libshacccg.suprx (install it with ShaRKBR33D if missing).\n- ur0:data/libshacccg.suprx. Most modded Vitas already have it. If yours doesn't, install",
+    "st": "Archive",
+    "v": "build-23",
+    "vd": "2026-11-13",
+    "sz": 799078,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/neato-veta/a9007925b062e1cae72a24815cac4244288744298da346ce169f64d9c9e152f9.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/neato-veta/a363711338ba7ebba0474f70691a54370bbe901776c52999d37d3e86bb55344c.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1448217938",
+    "su": "https://github.com/joeyv24-collab/neato.veta",
+    "rp": "https://github.com/joeyv24-collab/neato.veta/releases/tag/build-23",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/joeyv24-collab/neato.veta"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/joeyv24-collab/neato.veta/releases/download/build-23/neato.vpk",
         "rec": true
       }
     ]
@@ -6647,6 +6728,46 @@
     ]
   },
   {
+    "id": "j2vita",
+    "tid": "JTVA00001",
+    "n": "J2Vita",
+    "d": "Play your old Java ME (J2ME) phone games on the PS Vita.",
+    "ld": "Play your old Java ME (J2ME) phone games on the PS Vita.",
+    "aids": [
+      "kiddrwxssj"
+    ],
+    "cid": "emulators",
+    "sids": [
+      "other"
+    ],
+    "req": "- need a Vita on HENkaku/Ensō and libshacccg.suprx, which most homebrew already needs (install it\n- Copy your .jar files to ux0:data/j2vita/games/. Subfolders work too, and .zip files\n- you need either a PSP with version 1.5 firmware, or a PSP with custom firmware,",
+    "st": "Archive",
+    "v": "0.9.2",
+    "vd": "2026-11-04",
+    "sz": 38416280,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/j2vita/f968e46d90356fe4764ad8764ebfc2df7d8526d59158b3d9ac8779a85c9dd400.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/j2vita/e0c3761172dd58534a002a0fcbf49f06cef038c0e7b17f4e42ddc202ed20ff55.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1439949090",
+    "su": "https://github.com/KiddRwxSsj/j2vita",
+    "rp": "https://github.com/KiddRwxSsj/j2vita/releases/tag/v0.9.2",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/KiddRwxSsj/j2vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/KiddRwxSsj/j2vita/releases/download/v0.9.2/j2vita.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "prince-of-persia-classic",
     "tid": "POPC00001",
     "n": "Prince of Persia Classic",
@@ -7506,6 +7627,46 @@
     ]
   },
   {
+    "id": "leftseat",
+    "tid": "SKYH00001",
+    "n": "Left Seat",
+    "d": "A flat-shaded flight simulator for the PS Vita. Written in C with VitaSDK.",
+    "ld": "A flight simulator for the PS Vita, in the spirit of the early-90s Microsoft Flight Simulator games. It has flat-shaded 3D, a working instrument panel, six aircraft and a small made-up world to fly around.",
+    "aids": [
+      "av8t4"
+    ],
+    "cid": "games",
+    "sids": [
+      "simulation"
+    ],
+    "req": "- You need a PS Vita running custom firmware (HENkaku, for example) with VitaShell. Left Seat will not install on an unmodified console. It has been tested on a PS Vita 1000.\n- Cannot allocate ... bytes for SCE data at end of segment 0. The converter sometimes needs a little free space after the code. fixpad.sh grows the padding in src/pad.c until it fits, then builds. It may edit src/pad.c, and that's expected.",
+    "st": "Archive",
+    "v": "2.2.1",
+    "vd": "2026-10-31",
+    "sz": 567336,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/leftseat/19a2b54f32aa76ad41ac699d0d7c5aca0ff36d0ca662c8ebb0dccc3fa5a236e7.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/leftseat/d4d2c78f043ef1c5bdd6e94803f859fcf87f60e71a21d85ffa552430f4bb6621.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1428397948",
+    "su": "https://github.com/Av8t4/Leftseat",
+    "rp": "https://github.com/Av8t4/Leftseat/releases/tag/v2.2.1",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Av8t4/Leftseat"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Av8t4/Leftseat/releases/download/v2.2.1/leftseat.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "romance-detective",
     "tid": "RPYRD1701",
     "n": "Romance Detective",
@@ -7791,6 +7952,46 @@
     "ic": "https://archive.org/download/the-house-of-the-dead-2-ps-vita/icon0.png",
     "ss": [
       "https://archive.org/download/the-house-of-the-dead-2-ps-vita/shot0.png"
+    ]
+  },
+  {
+    "id": "vitaactivitylog",
+    "tid": "ACTLOG3DS",
+    "n": "3DS Activity Log",
+    "d": "Activity Log for the psvita",
+    "ld": "A custom homebrew application for the PS Vita that replicates the beloved **Nintendo 3DS Activity Log** experience. It tracks your playtime down to the exact day, week, month, year, and all-time, allowing you to browse your gaming habits with a clean 3DS-inspired grid interface.",
+    "aids": [
+      "bioskopie"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "other"
+    ],
+    "req": "- Ensure you have BetterTrackPlug active in your taiHEN configuration file (ur0:tai/config.txt under KERNEL).",
+    "st": "Archive",
+    "v": "release",
+    "vd": "2026-10-30",
+    "sz": 378181,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitaactivitylog/c5a625e332c1e95f8c9074ba18420426470df0e4946d1b31542d738e19ae712d.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitaactivitylog/774ea3020495770891d3266ca0695d5b5c61371913a58030b11d463556742170.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1439666427",
+    "su": "https://github.com/Bioskopie/VitaActivityLog",
+    "rp": "https://github.com/Bioskopie/VitaActivityLog/releases/tag/release",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Bioskopie/VitaActivityLog"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Bioskopie/VitaActivityLog/releases/download/release/VitaActivityLog.vpk",
+        "rec": true
+      }
     ]
   },
   {

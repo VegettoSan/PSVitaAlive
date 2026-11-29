@@ -1,0 +1,40 @@
+{
+  "id": "leftseat",
+  "tid": "SKYH00001",
+  "n": "Left Seat",
+  "d": "A flat-shaded flight simulator for the PS Vita. Written in C with VitaSDK.",
+  "ld": "A flight simulator for the PS Vita, in the spirit of the early-90s Microsoft Flight Simulator games. It has flat-shaded 3D, a working instrument panel, six aircraft and a small made-up world to fly around.",
+  "aids": [
+    "av8t4"
+  ],
+  "cid": "games",
+  "sids": [
+    "simulation"
+  ],
+  "req": "- You need a PS Vita running custom firmware (HENkaku, for example) with VitaShell. Left Seat will not install on an unmodified console. It has been tested on a PS Vita 1000.\n- Cannot allocate ... bytes for SCE data at end of segment 0. The converter sometimes needs a little free space after the code. fixpad.sh grows the padding in src/pad.c until it fits, then builds. It may edit src/pad.c, and that's expected.",
+  "st": "Archive",
+  "v": "2.2.1",
+  "vd": "2026-10-31",
+  "sz": 567336,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/leftseat/19a2b54f32aa76ad41ac699d0d7c5aca0ff36d0ca662c8ebb0dccc3fa5a236e7.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/leftseat/d4d2c78f043ef1c5bdd6e94803f859fcf87f60e71a21d85ffa552430f4bb6621.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1428397948",
+  "su": "https://github.com/Av8t4/Leftseat",
+  "rp": "https://github.com/Av8t4/Leftseat/releases/tag/v2.2.1",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/Av8t4/Leftseat"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/Av8t4/Leftseat/releases/download/v2.2.1/leftseat.vpk",
+      "rec": true
+    }
+  ]
+}

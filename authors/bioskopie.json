@@ -1,0 +1,15 @@
+{
+  "id": "bioskopie",
+  "n": "Bioskopie",
+  "b": "My name is Bioskopie, like the word 'bioscoop' in dutch.",
+  "av": "https://avatars.githubusercontent.com/u/291787395?v=4",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/Bioskopie",
+      "rec": true
+    }
+  ],
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+}
