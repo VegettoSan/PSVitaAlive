@@ -16,10 +16,10 @@
   "v": "0.05-alpha",
   "vd": "2024-01-17",
   "sz": 19768772,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/godotvitasystemtest/e557211044c66f46b13daf5b931b81ec94b5302e449803f8308ec5bd46533e02.png",
+  "ic": "https://archive.org/download/psvitaalive-godotvitasystemtest/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/godotvitasystemtest/c9bd7562279345cb71ac1dbf2861bbec056d52ce82ffab02e57575bd0936603a.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/godotvitasystemtest/6440f552500ce1c9a73af990fd8e02f53c30585391e048096d41ed8be2e91c0b.png"
+    "https://archive.org/download/psvitaalive-godotvitasystemtest/shot_01.png",
+    "https://archive.org/download/psvitaalive-godotvitasystemtest/shot_02.png"
   ],
   "sn": "Orbit",
   "si": "gh:744140745",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/Bunkai9448/GodotVitaSystemTest/releases/download/v0.05-alpha/Operating.System.Testing.vpk",
+      "u": "https://archive.org/download/psvitaalive-godotvitasystemtest/godotvitasystemtest%20v0.05-alpha.vpk",
       "rec": true
     }
   ]
