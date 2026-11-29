@@ -36,7 +36,8 @@
   },
   "attempted": [
     "inotia4-ios-vita v0.2.vpk",
-    "icon0.png"
+    "icon0.png",
+    "shot_01.png"
   ],
   "status": "CREATING",
   "created_at": "2026-11-29T21:48:09+00:00",
