@@ -1,0 +1,56 @@
+{
+  "app_id": "reckless-racing-2-android-port-for-psvita",
+  "identifier": "psvitaalive-reckless-racing-2-android-port-for-psvita",
+  "source_url": "https://github.com/Giancaldo/Reckless-Racing-2---Android-Port-for-PSVita/releases/download/VPK/reckless_racing_2-latest.vpk",
+  "files": {
+    "reckless-racing-2-android-port-for-psvita PK--fcab7fcc2b4cffd9bb45003b.vpk": {
+      "size": 2409924,
+      "md5": "75392ae429bc2b8e09236c1d514fd7fc",
+      "sha256": "d5d7955fab7937865f6e279137dabd26aa7e07fa43ab42c0465af7976d812a5a"
+    },
+    "icon0.png": {
+      "size": 13668,
+      "md5": "e9e1d7e0f346a7ff95a303cdf426ccc3",
+      "sha256": "3f6cf3e2ad6170b26019342e7501c29cecbc221572b79d4de15f1a168c6dabc7"
+    },
+    "shot_01.png": {
+      "size": 312769,
+      "md5": "60faf494a9c740538b0aa4839911be7c",
+      "sha256": "30ab53d41ab93c5d6443aa289f3ed2dfa72537097b4971126936c977d4a0353e"
+    },
+    "shot_02.png": {
+      "size": 262106,
+      "md5": "0250a93131cd489efb53e03348e46f1b",
+      "sha256": "4a734d4e7d9b76110da9952c1efd9b5ea8fdc7787dd47714c4c742da4b808202"
+    },
+    "SOURCES.txt": {
+      "size": 1012,
+      "md5": "2e4a01cc85334ec77abf513908b7242c",
+      "sha256": "dccdf0e61413e15d482e281926499f541472f3896093a3eadaa0d3a32cbcb89a"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/reckless-racing-2-android-port-for-psvita/3f6cf3e2ad6170b26019342e7501c29cecbc221572b79d4de15f1a168c6dabc7.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/reckless-racing-2-android-port-for-psvita/30ab53d41ab93c5d6443aa289f3ed2dfa72537097b4971126936c977d4a0353e.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/reckless-racing-2-android-port-for-psvita/4a734d4e7d9b76110da9952c1efd9b5ea8fdc7787dd47714c4c742da4b808202.png": "shot_02.png"
+  },
+  "attempted": [
+    "reckless-racing-2-android-port-for-psvita PK--fcab7fcc2b4cffd9bb45003b.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-11-29T21:14:10+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "RRCK20001",
+    "name": "Reckless Racing 2",
+    "search_title": "Reckless Racing 2",
+    "version": "PK",
+    "repo": "Giancaldo/Reckless-Racing-2---Android-Port-for-PSVita",
+    "tag": "VPK",
+    "asset": "reckless_racing_2-latest.vpk",
+    "url": "https://github.com/Giancaldo/Reckless-Racing-2---Android-Port-for-PSVita/releases/download/VPK/reckless_racing_2-latest.vpk",
+    "size": 2409924,
+    "sha256": "d5d7955fab7937865f6e279137dabd26aa7e07fa43ab42c0465af7976d812a5a",
+    "creator": "Giancaldo"
+  }
+}
