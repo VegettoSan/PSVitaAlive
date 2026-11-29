@@ -1,0 +1,50 @@
+{
+  "app_id": "nfsse",
+  "identifier": "psvitaalive-nfsse",
+  "source_url": "https://github.com/Buyukcaglar/NFSSE/releases/download/v1.5.0/NFSSE-v1.5.0-PSVita-nodata.vpk",
+  "files": {
+    "nfsse v1.5.0.vpk": {
+      "size": 3812315,
+      "md5": "557cfa0a8e26a7f60eea31461e061fed",
+      "sha256": "3991fe9d21f0ac5a0ab18a039bb345a2efba0c1a00f94894e9357b01904c01eb"
+    },
+    "icon0.png": {
+      "size": 10492,
+      "md5": "7393b38342444a46091a6ee9d88c3aae",
+      "sha256": "ad954786bf217504481364464459f17dff987fe9c76bdc71837cf8eab95cf555"
+    },
+    "shot_01.png": {
+      "size": 69137,
+      "md5": "20ecb8c1d3d4c0ff9e48f28295f0cdf7",
+      "sha256": "4f864c345f4b6beda365b1c5edd9f9a3393641cd7e484324f4e4ff74cf53862e"
+    },
+    "SOURCES.txt": {
+      "size": 675,
+      "md5": "3a5973c4f561af3fad9a6e1764bd540b",
+      "sha256": "105ed203d40f25be14a3512e4975a41592ae7b0b32ea91009c48d112f672585c"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nfsse/ad954786bf217504481364464459f17dff987fe9c76bdc71837cf8eab95cf555.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nfsse/4f864c345f4b6beda365b1c5edd9f9a3393641cd7e484324f4e4ff74cf53862e.png": "shot_01.png"
+  },
+  "attempted": [
+    "nfsse v1.5.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-11-29T21:01:32+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "NFSSE0001",
+    "name": "The Need for Speed: Special Edition",
+    "search_title": "The Need for Speed  Special Edition",
+    "version": "1.5.0",
+    "repo": "Buyukcaglar/NFSSE",
+    "tag": "v1.5.0",
+    "asset": "NFSSE-v1.5.0-PSVita-nodata.vpk",
+    "url": "https://github.com/Buyukcaglar/NFSSE/releases/download/v1.5.0/NFSSE-v1.5.0-PSVita-nodata.vpk",
+    "size": 3812315,
+    "sha256": "3991fe9d21f0ac5a0ab18a039bb345a2efba0c1a00f94894e9357b01904c01eb",
+    "creator": "Onur Büyükçağlar"
+  }
+}
