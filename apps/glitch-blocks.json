@@ -16,9 +16,9 @@
   "v": "1.1",
   "vd": "2026-11-19",
   "sz": 99358,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/glitch-blocks/fca4725abe4e9ada1e6e708af2c3b18c03e91dac115a8c0372e99074667d102d.png",
+  "ic": "https://archive.org/download/psvitaalive-glitch-blocks/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/glitch-blocks/065e60cb5748b5c4296235ce68691b06a2da42f73f0ef60e9e550b94eba80b46.png"
+    "https://archive.org/download/psvitaalive-glitch-blocks/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:1464431354",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/tobipjuk/glitch-blocks/releases/download/v1.1/GlitchBlocks.vpk",
+      "u": "https://archive.org/download/psvitaalive-glitch-blocks/glitch-blocks%20v1.1.vpk",
       "rec": true
     }
   ]
