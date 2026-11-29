@@ -40,6 +40,11 @@ MAX_AUTOMATIC_NEW = 10
 MAX_AUTOMATIC_CHECKS = 30
 
 
+def release_version_label(tag: str) -> str:
+    """Strip only a version prefix before a digit; preserve nonnumeric labels."""
+    return re.sub(r"^[vV](?=\d)", "", tag)
+
+
 def require(ok, message):
     if not ok:
         raise ValueError(message)
@@ -288,7 +293,7 @@ def plan_one(root, spec, entry, new_author=None):
         app["status"] = "Legacy" if date.fromisoformat(published) <= date.today() - timedelta(days=365) else "Archive"
     app["name"] = native_name or spec["name"]
     print("Display name:", app_id, repr(app["name"]), "source:", name_field or "reviewed repository fallback", flush=True)
-    app.update(version=spec["tag"].lstrip("vV"), version_date=published, size=size,
+    app.update(version=release_version_label(spec["tag"]), version_date=published, size=size,
                icon=icon, screenshots=shots, source_name="Orbit", source_id=spec["candidate_key"],
                source_url="https://github.com/" + repo,
                release_page="https://github.com/" + repo + "/releases/tag/" + quote(spec["tag"], safe=""),
