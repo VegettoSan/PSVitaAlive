@@ -1,0 +1,56 @@
+{
+  "app_id": "twitch-vita",
+  "identifier": "psvitaalive-twitch-vita",
+  "source_url": "https://github.com/xbnjx/twitch_vita/releases/download/twitch/Twitch.vpk",
+  "files": {
+    "twitch-vita twitch--e32ac33fa53a3db6ed281b92.vpk": {
+      "size": 4589511,
+      "md5": "bc7fef533de2dd297e5c08fb94aa5531",
+      "sha256": "87cf2ca037b4f21b47a8ea2580db0b963a94ddfeaff74f4cc09dcf11baec4dd6"
+    },
+    "icon0.png": {
+      "size": 1502,
+      "md5": "5ed4534eb56d80b60f56640f63db1a02",
+      "sha256": "2dc1c997d1ac6ac3cc4382a60ad390e1f2c58f9ec5a5e29325b919c522a9b277"
+    },
+    "shot_01.png": {
+      "size": 167791,
+      "md5": "a4c12be3a7d81313a7b5059c2b18d6d5",
+      "sha256": "ef7238a21dca42453c57daabb74a1b425b7abb0e26f4b123fc94b0ae3fcf079b"
+    },
+    "shot_02.png": {
+      "size": 112925,
+      "md5": "080a8ab2ff4469aab9f71de43966f55f",
+      "sha256": "4f9547a1ce98cb71c84db4cf15d3088a7dc3f8d3302f9c4141a8f7769d150f16"
+    },
+    "SOURCES.txt": {
+      "size": 790,
+      "md5": "cf5e7f723338ee1addf47f724a47f06c",
+      "sha256": "2d4b5d8175038836d6350e231ce67b51cf0e042a1c3f59b0f1e140682463fe5a"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/twitch-vita/2dc1c997d1ac6ac3cc4382a60ad390e1f2c58f9ec5a5e29325b919c522a9b277.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/twitch-vita/ef7238a21dca42453c57daabb74a1b425b7abb0e26f4b123fc94b0ae3fcf079b.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/twitch-vita/4f9547a1ce98cb71c84db4cf15d3088a7dc3f8d3302f9c4141a8f7769d150f16.png": "shot_02.png"
+  },
+  "attempted": [
+    "twitch-vita twitch--e32ac33fa53a3db6ed281b92.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-11-29T19:54:06+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "TWTC00001",
+    "name": "Twitch",
+    "search_title": "Twitch",
+    "version": "twitch",
+    "repo": "xbnjx/twitch_vita",
+    "tag": "twitch",
+    "asset": "Twitch.vpk",
+    "url": "https://github.com/xbnjx/twitch_vita/releases/download/twitch/Twitch.vpk",
+    "size": 4589511,
+    "sha256": "87cf2ca037b4f21b47a8ea2580db0b963a94ddfeaff74f4cc09dcf11baec4dd6",
+    "creator": "xbnjx"
+  }
+}
