@@ -35,7 +35,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/kick-vita/1c66275739f4c6c63f5ec2a9118cb13eaf113a87f17a4b965714754640556cd2.png": "shot_02.png"
   },
   "attempted": [
-    "kick-vita kick--0db10f2c2f332cd27cf1407f.vpk"
+    "kick-vita kick--0db10f2c2f332cd27cf1407f.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-11-29T19:48:02+00:00",
