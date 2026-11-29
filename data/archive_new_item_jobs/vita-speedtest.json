@@ -41,7 +41,7 @@
     "shot_02.png",
     "SOURCES.txt"
   ],
-  "status": "CREATING",
+  "status": "PUBLISHED_VERIFIED",
   "created_at": "2026-11-29T21:03:58+00:00",
   "source_spec": {
     "automatic": true,
@@ -56,5 +56,6 @@
     "size": 118545,
     "sha256": "23804b2370d14de65f5163a8b8706de84b5527f1cc5f7d9517b0badb5c6f12f9",
     "creator": "Mihael Jajtić"
-  }
+  },
+  "completed_at": "2026-11-29T21:06:21+00:00"
 }

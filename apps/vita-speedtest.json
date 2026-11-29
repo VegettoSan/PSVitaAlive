@@ -17,10 +17,10 @@
   "v": "1.0",
   "vd": "2026-10-09",
   "sz": 118545,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-speedtest/fa1fb0ec860a6ef1677c8d21588fc879b64a3146357c05bcd84ef2776d210664.png",
+  "ic": "https://archive.org/download/psvitaalive-vita-speedtest/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-speedtest/c9b5c615578bcf5e7c3f8e198c8f3fb202360ed6c84ddb9bfcd8964cb374a75c.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-speedtest/040c2cfc3db793c446cf45b4d8ce4736457039354a66fe486949f44eebcdbb84.png"
+    "https://archive.org/download/psvitaalive-vita-speedtest/shot_01.png",
+    "https://archive.org/download/psvitaalive-vita-speedtest/shot_02.png"
   ],
   "sn": "Orbit",
   "si": "gh:1404739596",
@@ -35,7 +35,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/jajtic/vita-speedtest/releases/download/v1.0/vitaspeed.vpk",
+      "u": "https://archive.org/download/psvitaalive-vita-speedtest/vita-speedtest%20v1.0.vpk",
       "rec": true
     }
   ]
