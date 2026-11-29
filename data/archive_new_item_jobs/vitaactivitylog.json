@@ -30,7 +30,8 @@
   },
   "attempted": [
     "vitaactivitylog release--a4d451ec23463726f72c43d6.vpk",
-    "icon0.png"
+    "icon0.png",
+    "shot_01.png"
   ],
   "status": "CREATING",
   "created_at": "2026-11-29T19:34:01+00:00",
