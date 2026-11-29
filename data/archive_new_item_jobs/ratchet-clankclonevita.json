@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ratchet-clankclonevita/3f70cf27edaf522b5dc3cba943fa5b6e8aabdae366ceccde11730cb443e0ba58.png": "shot_01.png"
   },
   "attempted": [
-    "ratchet-clankclonevita ita-v1.0.0--6f4027d93a5c81f4fa31884c.vpk"
+    "ratchet-clankclonevita ita-v1.0.0--6f4027d93a5c81f4fa31884c.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-11-29T03:59:14+00:00",
