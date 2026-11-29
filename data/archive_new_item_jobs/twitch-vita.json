@@ -35,7 +35,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/twitch-vita/4f9547a1ce98cb71c84db4cf15d3088a7dc3f8d3302f9c4141a8f7769d150f16.png": "shot_02.png"
   },
   "attempted": [
-    "twitch-vita twitch--e32ac33fa53a3db6ed281b92.vpk"
+    "twitch-vita twitch--e32ac33fa53a3db6ed281b92.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-11-29T19:54:06+00:00",
