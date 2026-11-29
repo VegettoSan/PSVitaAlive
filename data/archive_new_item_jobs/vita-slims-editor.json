@@ -1,0 +1,44 @@
+{
+  "app_id": "vita-slims-editor",
+  "identifier": "psvitaalive-vita-slims-editor",
+  "source_url": "https://github.com/myname24/vita-slims-editor/releases/download/V2.0.1/vitaslimseditor.vpk",
+  "files": {
+    "vita-slims-editor v2.0.1.vpk": {
+      "size": 1522777,
+      "md5": "191d81be039cced136bb057b1e803671",
+      "sha256": "7ac0c457ac97be352e274f95dbfef8468b46c8058424430a59d0e8600304fa17"
+    },
+    "icon0.png": {
+      "size": 4987,
+      "md5": "190544c8d61f5ee5fa43380871a544a2",
+      "sha256": "2def6a146fcc353690c4c4015200aa41a36c985454f220ecdc273475782e3a17"
+    },
+    "SOURCES.txt": {
+      "size": 513,
+      "md5": "4ad91a90671e1af4f96ae90558622aa6",
+      "sha256": "b91a35d6188e17fadb936a70f93d8e5bb3512ae38fceb09e4eb2d112d35ecfd1"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-slims-editor/2def6a146fcc353690c4c4015200aa41a36c985454f220ecdc273475782e3a17.png": "icon0.png"
+  },
+  "attempted": [
+    "vita-slims-editor v2.0.1.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-11-29T20:50:20+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "SLMS00001",
+    "name": "Vita Slim's Editor",
+    "search_title": "Vita Slim s Editor",
+    "version": "2.0.1",
+    "repo": "myname24/vita-slims-editor",
+    "tag": "V2.0.1",
+    "asset": "vitaslimseditor.vpk",
+    "url": "https://github.com/myname24/vita-slims-editor/releases/download/V2.0.1/vitaslimseditor.vpk",
+    "size": 1522777,
+    "sha256": "7ac0c457ac97be352e274f95dbfef8468b46c8058424430a59d0e8600304fa17",
+    "creator": "myname24"
+  }
+}
