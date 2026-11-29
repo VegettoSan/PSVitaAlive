@@ -30,7 +30,8 @@
   },
   "attempted": [
     "vivotube v1.3.4.vpk",
-    "icon0.png"
+    "icon0.png",
+    "shot_01.png"
   ],
   "status": "CREATING",
   "created_at": "2026-11-29T20:02:41+00:00",
