@@ -1,0 +1,56 @@
+{
+  "app_id": "shrek-kart-vita",
+  "identifier": "psvitaalive-shrek-kart-vita",
+  "source_url": "https://github.com/MetalSyntax/Shrek-Kart-vita/releases/download/v1.0/shrekkart.vpk",
+  "files": {
+    "shrek-kart-vita v1.0.vpk": {
+      "size": 2041622,
+      "md5": "96823f0d04601bd8843be193ba90e4ec",
+      "sha256": "de733216a5b0719e41d8394bc5a2be46ede2e7db03b4c07d64f21ffea530fa33"
+    },
+    "icon0.png": {
+      "size": 13060,
+      "md5": "a915f475cbffcd9bef1a7471444ad6b3",
+      "sha256": "59165dc9d05dddcd877b7cd812d31b2a49d731c40e84f3d32e8db76fbc4159fd"
+    },
+    "shot_01.png": {
+      "size": 244953,
+      "md5": "884c8d803d37580f040351e5b76a46eb",
+      "sha256": "d14cc0274a1ed1b026cb2b88e84d64cff184b784dc8b0949c6fabef6098d64ae"
+    },
+    "shot_02.png": {
+      "size": 115203,
+      "md5": "f0d0b2b9bd01e4f4e60d5680fabcab33",
+      "sha256": "b46dad688297940a0f9a237a6950afc7b308093d0a537542743583221870df18"
+    },
+    "SOURCES.txt": {
+      "size": 839,
+      "md5": "db54dce156fa26838039417a3480a4fc",
+      "sha256": "ea39690698c99139ccd8b2bc122e5e0d41f6c6251bec46d5a63ea1cc36e3c742"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/shrek-kart-vita/59165dc9d05dddcd877b7cd812d31b2a49d731c40e84f3d32e8db76fbc4159fd.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/shrek-kart-vita/d14cc0274a1ed1b026cb2b88e84d64cff184b784dc8b0949c6fabef6098d64ae.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/shrek-kart-vita/b46dad688297940a0f9a237a6950afc7b308093d0a537542743583221870df18.png": "shot_02.png"
+  },
+  "attempted": [
+    "shrek-kart-vita v1.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-11-29T23:23:35+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "PSVSK0001",
+    "name": "Shrek Kart",
+    "search_title": "Shrek Kart",
+    "version": "1.0",
+    "repo": "MetalSyntax/Shrek-Kart-vita",
+    "tag": "v1.0",
+    "asset": "shrekkart.vpk",
+    "url": "https://github.com/MetalSyntax/Shrek-Kart-vita/releases/download/v1.0/shrekkart.vpk",
+    "size": 2041622,
+    "sha256": "de733216a5b0719e41d8394bc5a2be46ede2e7db03b4c07d64f21ffea530fa33",
+    "creator": "MetalSyntax"
+  }
+}
