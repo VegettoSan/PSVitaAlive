@@ -1,0 +1,50 @@
+{
+  "app_id": "retsend",
+  "identifier": "psvitaalive-retsend",
+  "source_url": "https://github.com/mxmgorin/retsend/releases/download/v1.0.0/retsend-vita.vpk",
+  "files": {
+    "retsend v1.0.0.vpk": {
+      "size": 5969638,
+      "md5": "3b2d44a05c7a225eefbaa3a17b14c5e5",
+      "sha256": "b976bc5a0678996555def6b7bbcefefe4749c2d1022b638b680f4f9e6771fcdf"
+    },
+    "icon0.png": {
+      "size": 3900,
+      "md5": "54a0c05d39e1f48bdfb76dcfc19229c3",
+      "sha256": "48b1eaded3236d155044f81d05c0aa384a7c48a836978c31ef8bccf77af06afd"
+    },
+    "shot_01.png": {
+      "size": 9300,
+      "md5": "4fc6a620c3d907840cf2294e75b44d54",
+      "sha256": "b4df0535345b6f191349eee44932132d94a10b3d91a4bba8dac91dba75dcfa83"
+    },
+    "SOURCES.txt": {
+      "size": 625,
+      "md5": "36de28f31edc702a6675158a70534e9b",
+      "sha256": "fc5f64b6f0b8800b345acc87b8317cc4703cc4701f8649b226e715cbfa436ca1"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/retsend/48b1eaded3236d155044f81d05c0aa384a7c48a836978c31ef8bccf77af06afd.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/retsend/b4df0535345b6f191349eee44932132d94a10b3d91a4bba8dac91dba75dcfa83.png": "shot_01.png"
+  },
+  "attempted": [
+    "retsend v1.0.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-11-29T20:41:27+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "RTSD00001",
+    "name": "Retsend",
+    "search_title": "Retsend",
+    "version": "1.0.0",
+    "repo": "mxmgorin/retsend",
+    "tag": "v1.0.0",
+    "asset": "retsend-vita.vpk",
+    "url": "https://github.com/mxmgorin/retsend/releases/download/v1.0.0/retsend-vita.vpk",
+    "size": 5969638,
+    "sha256": "b976bc5a0678996555def6b7bbcefefe4749c2d1022b638b680f4f9e6771fcdf",
+    "creator": "Maxim Gorin"
+  }
+}
