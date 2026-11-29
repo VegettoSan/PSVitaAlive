@@ -16,10 +16,10 @@
   "v": "1.2.0",
   "vd": "2026-11-06",
   "sz": 1106213,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rayman-jungle-run-vita/96163cc72e8716e38c3080fbe6d7b678cffd03585259738347ca2999a9ff5185.png",
+  "ic": "https://archive.org/download/psvitaalive-rayman-jungle-run-vita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rayman-jungle-run-vita/a7b92df03d3ddae78578fc8cafcafeca034930eb06279535c1311ef36bb50d4d.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rayman-jungle-run-vita/6d153c2ccdd0eaaa8512802043b716341e603634db08b3705e0d16d051197677.png"
+    "https://archive.org/download/psvitaalive-rayman-jungle-run-vita/shot_01.png",
+    "https://archive.org/download/psvitaalive-rayman-jungle-run-vita/shot_02.png"
   ],
   "sn": "Orbit",
   "si": "gh:1418317870",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/MetalSyntax/Rayman-Jungle-Run-vita/releases/download/v1.2.0/raymanjunglerun.vpk",
+      "u": "https://archive.org/download/psvitaalive-rayman-jungle-run-vita/rayman-jungle-run-vita%20v1.2.0.vpk",
       "rec": true
     }
   ]
