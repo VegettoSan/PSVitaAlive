@@ -16,9 +16,9 @@
   "v": "0.3.0",
   "vd": "2026-11-21",
   "sz": 980864,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitacell/38c80e6fd99cefe395b9cc3ce46d24d694b46cc380d5075d3c89974dac3d31d2.png",
+  "ic": "https://archive.org/download/psvitaalive-vitacell/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitacell/c428f0696725bdeb61266adddd0e5687ee62b539bb82a51137e4ed4effeb4d86.png"
+    "https://archive.org/download/psvitaalive-vitacell/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:1466426935",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/shadowmedicis/VitaCell/releases/download/v0.3.0/VitaCell-v0.3.0.vpk",
+      "u": "https://archive.org/download/psvitaalive-vitacell/vitacell%20v0.3.0.vpk",
       "rec": true
     }
   ]
