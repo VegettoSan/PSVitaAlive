@@ -16,10 +16,10 @@
   "v": "0.8.0",
   "vd": "2026-11-16",
   "sz": 6854887,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/novelreader/de4198f8bc297ab30c5fa437ec7d1dc170d7bebcf17bead938ba73d5465e43b6.png",
+  "ic": "https://archive.org/download/psvitaalive-novelreader/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/novelreader/fae99dcee68bda8b4c4252c74290e83c465536a02931d0db20faa1687803cdaa.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/novelreader/c4fbd1481609b573cff34ba58ab78b6139470575b69a072ae21741cb7c99b47b.png"
+    "https://archive.org/download/psvitaalive-novelreader/shot_01.png",
+    "https://archive.org/download/psvitaalive-novelreader/shot_02.png"
   ],
   "sn": "Orbit",
   "si": "gh:1449183753",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/basitalitech/NovelReader/releases/download/v0.8.0/NovelReader.vpk",
+      "u": "https://archive.org/download/psvitaalive-novelreader/novelreader%20v0.8.0.vpk",
       "rec": true
     }
   ]
