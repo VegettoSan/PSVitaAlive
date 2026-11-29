@@ -16,9 +16,9 @@
   "v": "0.1",
   "vd": "2026-05-29",
   "sz": 73265,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitacam/2436c6143f9bc4a9507d842f4708b75aa997337fb8e2d3f168c66eaa9ac9e9e3.png",
+  "ic": "https://archive.org/download/psvitaalive-vitacam/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitacam/cb838c19e6580d29344e9b46082309591d2599b639f61492755f5fc886ca1130.png"
+    "https://archive.org/download/psvitaalive-vitacam/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:1252886484",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/Gustavo3211/VitaCam/releases/download/0.1/VitaCam.vpk",
+      "u": "https://archive.org/download/psvitaalive-vitacam/vitacam%20v0.1.vpk",
       "rec": true
     }
   ]
