@@ -1,0 +1,50 @@
+{
+  "app_id": "vivotube",
+  "identifier": "psvitaalive-vivotube",
+  "source_url": "https://github.com/hamburger101/VivoTube/releases/download/v1.3.4/VivoTube.vpk",
+  "files": {
+    "vivotube v1.3.4.vpk": {
+      "size": 6889676,
+      "md5": "3762389b5aff2bf5c5f5d85aae142488",
+      "sha256": "0f1900dd679b21f0f53017820d70a7cf3a0a0c796f910a66d212184f2fa74696"
+    },
+    "icon0.png": {
+      "size": 3332,
+      "md5": "4cfc354c142cb413c02ea04da98ce61b",
+      "sha256": "f1e3767112da1c3b41ffc2c47b731886416eeded8580630863a65204b7d8b931"
+    },
+    "shot_01.png": {
+      "size": 14981,
+      "md5": "1e441668f3e3b30fd90c88cb7c293d48",
+      "sha256": "711a898232b46662d4706b518c56e89c1a3e582e39758914c1dc2593fa497ff2"
+    },
+    "SOURCES.txt": {
+      "size": 640,
+      "md5": "1f47cc65cc7c016125e357dca5e6d95a",
+      "sha256": "ea4e6dd68e986dd9cd1a21475108a2972c92daefe8e3167c09ea936ac6e2fc67"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vivotube/f1e3767112da1c3b41ffc2c47b731886416eeded8580630863a65204b7d8b931.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vivotube/711a898232b46662d4706b518c56e89c1a3e582e39758914c1dc2593fa497ff2.png": "shot_01.png"
+  },
+  "attempted": [
+    "vivotube v1.3.4.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-11-29T20:02:41+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "VIVO00001",
+    "name": "VivoTube",
+    "search_title": "VivoTube",
+    "version": "1.3.4",
+    "repo": "hamburger101/VivoTube",
+    "tag": "v1.3.4",
+    "asset": "VivoTube.vpk",
+    "url": "https://github.com/hamburger101/VivoTube/releases/download/v1.3.4/VivoTube.vpk",
+    "size": 6889676,
+    "sha256": "0f1900dd679b21f0f53017820d70a7cf3a0a0c796f910a66d212184f2fa74696",
+    "creator": "hamburger101"
+  }
+}
