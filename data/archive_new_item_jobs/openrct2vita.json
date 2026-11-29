@@ -35,7 +35,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/openrct2vita/1b50479a8af7388a2e22cc36e13e2d311f00c4418fc6010bc2e224aec87d5190.png": "shot_02.png"
   },
   "attempted": [
-    "openrct2vita OpenRCT2Vitav.1.0.3--3f87ce9fd2ac37f6f5283511.vpk"
+    "openrct2vita OpenRCT2Vitav.1.0.3--3f87ce9fd2ac37f6f5283511.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-11-29T22:17:10+00:00",
