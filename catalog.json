@@ -77,10 +77,10 @@
     "v": "1.0.0",
     "vd": "2026-11-29",
     "sz": 1554246,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dqiv-vita/23b0d78942b4b0e49bac2bbafd78f56bd79377aa2932f9fe96c9b34a36d39fe2.png",
+    "ic": "https://archive.org/download/psvitaalive-dqiv-vita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dqiv-vita/7903fe4a433cde15f6f0e3d22ef15637591e3ff73836a86a3ea1706eb18fe3ae.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dqiv-vita/834fc0b8f8e63604aedf36180f4e66b6541f0849479bbca997ab09e8a851569c.png"
+      "https://archive.org/download/psvitaalive-dqiv-vita/shot_01.png",
+      "https://archive.org/download/psvitaalive-dqiv-vita/shot_02.png"
     ],
     "sn": "Orbit",
     "si": "gh:1441049745",
@@ -95,7 +95,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/frangarcj/dqiv_vita/releases/download/v1.0.0/dqivn.vpk",
+        "u": "https://archive.org/download/psvitaalive-dqiv-vita/dqiv-vita%20v1.0.0.vpk",
         "rec": true
       }
     ]
@@ -1133,10 +1133,10 @@
     "v": "0.1",
     "vd": "2026-11-25",
     "sz": 3039059,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/brothers-in-arms-hour-of-heroes-vita/4ab5f17b899164e3a60e00b00331b1076357026b70a84741853366bbbcbf293b.png",
+    "ic": "https://archive.org/download/psvitaalive-brothers-in-arms-hour-of-heroes-vita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/brothers-in-arms-hour-of-heroes-vita/b521349125a18f4145062e38409d6783faeec1ccabf71c79763ceaa9fd866ed1.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/brothers-in-arms-hour-of-heroes-vita/b95753caa9b0cb88dbbd8168130f85c78f0eaabe6da30e6ad8bba4b54c7f8794.png"
+      "https://archive.org/download/psvitaalive-brothers-in-arms-hour-of-heroes-vita/shot_01.png",
+      "https://archive.org/download/psvitaalive-brothers-in-arms-hour-of-heroes-vita/shot_02.png"
     ],
     "sn": "Orbit",
     "si": "gh:1471855507",
@@ -1151,7 +1151,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/MetalSyntax/Brothers-In-Arms-Hour-of-Heroes-vita/releases/download/v0.1/brothersinarmshourofheroes.vpk",
+        "u": "https://archive.org/download/psvitaalive-brothers-in-arms-hour-of-heroes-vita/brothers-in-arms-hour-of-heroes-vita%20v0.1.vpk",
         "rec": true
       }
     ]
@@ -5918,10 +5918,10 @@
     "v": "1.0",
     "vd": "2026-11-11",
     "sz": 2828592,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ddvita/51e5e737823d8c991abe1d61e9ca0da77a9aa00859c203f964df17a0ed259d87.png",
+    "ic": "https://archive.org/download/psvitaalive-ddvita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ddvita/383995c82cc8b6451607082090263dbe9c859113e649e4bfc5b00a733e2ab372.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ddvita/1e158909f19aa24df4bc6340c9d375656ece59e7ae7c84208ff2798d8b241793.png"
+      "https://archive.org/download/psvitaalive-ddvita/shot_01.png",
+      "https://archive.org/download/psvitaalive-ddvita/shot_02.png"
     ],
     "sn": "Orbit",
     "si": "gh:1443626005",
@@ -5936,7 +5936,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Botarguirix/DDVita/releases/download/v1.0/ddvita.vpk",
+        "u": "https://archive.org/download/psvitaalive-ddvita/ddvita%20v1.0.vpk",
         "rec": true
       }
     ]
@@ -7904,10 +7904,10 @@
     "v": "1.0",
     "vd": "2026-11-03",
     "sz": 2250331,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/block-breaker-3-unlimited-vita/33fe3bd8fd7466c3cd6832c90cdf7ec737f3a4023f2aa8b38fab71c3f32c9844.png",
+    "ic": "https://archive.org/download/psvitaalive-block-breaker-3-unlimited-vita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/block-breaker-3-unlimited-vita/afff984116f764cc4cb08e578807a59a5166820b01efb545bfdeb5beb8032388.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/block-breaker-3-unlimited-vita/a1fb66d4a9281a6d7d18246f272545ae8057d4088da968f25997677f2c1372fe.png"
+      "https://archive.org/download/psvitaalive-block-breaker-3-unlimited-vita/shot_01.png",
+      "https://archive.org/download/psvitaalive-block-breaker-3-unlimited-vita/shot_02.png"
     ],
     "sn": "Orbit",
     "si": "gh:1434959070",
@@ -7922,7 +7922,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/MetalSyntax/Block-Breaker-3-Unlimited-vita/releases/download/v1.0/blockbreaker3unlimited.vpk",
+        "u": "https://archive.org/download/psvitaalive-block-breaker-3-unlimited-vita/block-breaker-3-unlimited-vita%20v1.0.vpk",
         "rec": true
       }
     ]
@@ -12040,10 +12040,10 @@
     "v": "0.10",
     "vd": "2026-10-08",
     "sz": 2375925,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/regular-show-best-park-in-the-universe-vita/7bc618abcaa0a24a9465df485c65d2b621ab23f6577cc8b4bda9a5da96cafd24.png",
+    "ic": "https://archive.org/download/psvitaalive-regular-show-best-park-in-the-universe-vita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/regular-show-best-park-in-the-universe-vita/6c1ac481089306e69954959b10019fdbcc01c78fbed916279c8dd2bbaf3e317b.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/regular-show-best-park-in-the-universe-vita/13df69f9bca5ef48aa113c933c3b298e2f1db88aadd77bc9924def584ee08760.png"
+      "https://archive.org/download/psvitaalive-regular-show-best-park-in-the-universe-vita/shot_01.png",
+      "https://archive.org/download/psvitaalive-regular-show-best-park-in-the-universe-vita/shot_02.png"
     ],
     "sn": "Orbit",
     "si": "gh:1408881262",
@@ -12058,7 +12058,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/jwfeniello/regular-show-best-park-in-the-universe-vita/releases/download/v0.10/best_park_vita.vpk",
+        "u": "https://archive.org/download/psvitaalive-regular-show-best-park-in-the-universe-vita/regular-show-best-park-in-the-universe-vita%20v0.10.vpk",
         "rec": true
       }
     ]
@@ -14030,10 +14030,10 @@
     "v": "1.0.0",
     "vd": "2026-09-02",
     "sz": 1187154,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/illusia-2-vita/877db735516f9809e93c9de837be0e14054308530e6877854eac6fc3975e725c.png",
+    "ic": "https://archive.org/download/psvitaalive-illusia-2-vita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/illusia-2-vita/6eb0aadfcb422b43a25fd406ad3946860892d96984468b5c3971ca91e7db46e8.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/illusia-2-vita/429a5b63110ee801b261bb48ba4d60ae81a263a3c02cc4cc12475f4a0459ffa5.png"
+      "https://archive.org/download/psvitaalive-illusia-2-vita/shot_01.png",
+      "https://archive.org/download/psvitaalive-illusia-2-vita/shot_02.png"
     ],
     "sn": "Orbit",
     "si": "gh:1351943690",
@@ -14048,7 +14048,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/MetalSyntax/ILLUSIA-2-Vita/releases/download/v1.0.0/illusia2.vpk",
+        "u": "https://archive.org/download/psvitaalive-illusia-2-vita/illusia-2-vita%20v1.0.0.vpk",
         "rec": true
       }
     ]
