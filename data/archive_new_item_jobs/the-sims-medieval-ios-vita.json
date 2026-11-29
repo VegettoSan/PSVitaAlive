@@ -35,7 +35,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/the-sims-medieval-ios-vita/a59dd48e1f0bc1596565b568dcad838a3ed8537196df6fed3f2f54c8949a24de.png": "shot_02.png"
   },
   "attempted": [
-    "the-sims-medieval-ios-vita v0.1.vpk"
+    "the-sims-medieval-ios-vita v0.1.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-11-29T22:08:12+00:00",
