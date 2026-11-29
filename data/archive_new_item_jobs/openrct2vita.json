@@ -1,0 +1,56 @@
+{
+  "app_id": "openrct2vita",
+  "identifier": "psvitaalive-openrct2vita",
+  "source_url": "https://github.com/Paxrisen/OpenRCT2Vita/releases/download/OpenRCT2Vitav.1.0.3/OpenRCT2Vita_v1.0.3.vpk",
+  "files": {
+    "openrct2vita OpenRCT2Vitav.1.0.3--3f87ce9fd2ac37f6f5283511.vpk": {
+      "size": 6914914,
+      "md5": "5df3fd5c4795beb0e73834d7352d219b",
+      "sha256": "0dfdf583230c89e36f685284afb4db5923465137b8609b37517d404f56e17e3f"
+    },
+    "icon0.png": {
+      "size": 5128,
+      "md5": "88ef48ab2c68ef1fd4eb16c73dca3456",
+      "sha256": "9ae1639352be0e0b98ef3b32bf61a815ad88ae8f00c5f11c38fae3804ddab2e7"
+    },
+    "shot_01.png": {
+      "size": 36900,
+      "md5": "687d08127b61a012af910721cb35d2df",
+      "sha256": "c4f41db92b9a8d47fc6f6b0a0cfd89d2244d5c09ca9cd0de33231dbbb9ecdd91"
+    },
+    "shot_02.png": {
+      "size": 35287,
+      "md5": "2fea2abaa5a0148d43210b58dc65cfd4",
+      "sha256": "1b50479a8af7388a2e22cc36e13e2d311f00c4418fc6010bc2e224aec87d5190"
+    },
+    "SOURCES.txt": {
+      "size": 866,
+      "md5": "8c16ec279c00672f746125ddbbea5afc",
+      "sha256": "4a972adc20857f322ce7fdb3e3f4de7d314eede0b2e23770fa102bafe9291e7c"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/openrct2vita/9ae1639352be0e0b98ef3b32bf61a815ad88ae8f00c5f11c38fae3804ddab2e7.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/openrct2vita/c4f41db92b9a8d47fc6f6b0a0cfd89d2244d5c09ca9cd0de33231dbbb9ecdd91.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/openrct2vita/1b50479a8af7388a2e22cc36e13e2d311f00c4418fc6010bc2e224aec87d5190.png": "shot_02.png"
+  },
+  "attempted": [
+    "openrct2vita OpenRCT2Vitav.1.0.3--3f87ce9fd2ac37f6f5283511.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-11-29T22:17:10+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "ORCV00001",
+    "name": "OpenRCT2Vita",
+    "search_title": "OpenRCT2Vita",
+    "version": "OpenRCT2Vitav.1.0.3",
+    "repo": "Paxrisen/OpenRCT2Vita",
+    "tag": "OpenRCT2Vitav.1.0.3",
+    "asset": "OpenRCT2Vita_v1.0.3.vpk",
+    "url": "https://github.com/Paxrisen/OpenRCT2Vita/releases/download/OpenRCT2Vitav.1.0.3/OpenRCT2Vita_v1.0.3.vpk",
+    "size": 6914914,
+    "sha256": "0dfdf583230c89e36f685284afb4db5923465137b8609b37517d404f56e17e3f",
+    "creator": "Paxrisen"
+  }
+}
