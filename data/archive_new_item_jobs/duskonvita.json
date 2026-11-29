@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/duskonvita/46e586937a96966b6d772d9beaf039988291ced80d9a9a577f399e5b5ed774b3.png": "shot_01.png"
   },
   "attempted": [
-    "duskonvita v0.9.1.vpk"
+    "duskonvita v0.9.1.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-11-29T22:36:05+00:00",
