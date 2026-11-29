@@ -1,0 +1,41 @@
+{
+  "id": "vitamail",
+  "tid": "VTML00001",
+  "n": "VitaMail",
+  "d": "Vibe-coded modern email client for the PS Vita",
+  "ld": "A native PS Vita email client supporting **IMAP4rev1 over TLS** (IMAPS / STARTTLS) and **SMTP over TLS** (SMTPS / STARTTLS), built with VitaSDK, SDL2, FreeType2, and mbedTLS.",
+  "aids": [
+    "windows98se-dev"
+  ],
+  "cid": "networking",
+  "sids": [
+    "client"
+  ],
+  "req": "- Enable Unsafe Homebrew in Settings -> HENkaku Settings -> Enable Unsafe Homebrew (required for VitaMail to read vs0:/data/external/cert/CA_LIST.cer).\n- Install iTLS-Enso (v3.2.1 or newer) on your PS Vita.\n- Open iTLS-Enso and select \"Install the full iTLS package\" (or \"Install the iTLS CA certs\").",
+  "st": "Archive",
+  "v": "1.0.2",
+  "vd": "2026-11-21",
+  "sz": 2278186,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitamail/7a4f7b46c2d7b6ec1121daa26cb2b7ae5fb99fa6d410d52b436442bcb3635955.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitamail/0ce6789ed4d517f5f8458b7f6b9aad0d0eaa106c58041c591273b7c0f24c7b07.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitamail/c9faafea018a4719d4250f0832afa171639af0ea78e16be6fffcd9413045904a.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1466650005",
+  "su": "https://github.com/Windows98SE-dev/VitaMail",
+  "rp": "https://github.com/Windows98SE-dev/VitaMail/releases/tag/v1.0.2",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/Windows98SE-dev/VitaMail"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/Windows98SE-dev/VitaMail/releases/download/v1.0.2/VitaMail.vpk",
+      "rec": true
+    }
+  ]
+}

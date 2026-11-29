@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "app_id": "twitch-vita",
+  "candidate_key": "gh:1463668244",
+  "repo": "xbnjx/twitch_vita",
+  "tag": "twitch",
+  "sha256": "87cf2ca037b4f21b47a8ea2580db0b963a94ddfeaff74f4cc09dcf11baec4dd6"
+}

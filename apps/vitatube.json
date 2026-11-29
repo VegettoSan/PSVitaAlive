@@ -1,0 +1,40 @@
+{
+  "id": "vitatube",
+  "tid": "VTTB00001",
+  "n": "VitaTube",
+  "d": "Unofficial YouTube homebrew client for PS Vita written in C, featuring video & live stream playback via libmpv/FFmpeg, search, and touch controls.",
+  "ld": "Un cliente homebrew de YouTube para PlayStation Vita escrito en C. Permite explorar tendencias, realizar búsquedas con sugerencias en vivo y reproducir tanto videos bajo demanda como transmisiones en directo directamente en la consola mediante `libmpv` y `FFmpeg` acelerados por GXM sobre `vita2d`.",
+  "aids": [
+    "digp1"
+  ],
+  "cid": "media",
+  "sids": [
+    "video-player"
+  ],
+  "req": "- no data",
+  "st": "Archive",
+  "v": "1.0.0",
+  "vd": "2026-11-12",
+  "sz": 5957360,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitatube/88052ab528e4c63a7b8fdad9f495d291aa7ce4a7eced0425a94e49429b5e7c44.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitatube/a412d1779b93b7d7c972e8c7c145171b3885979650b38d141d532bbb0e41d871.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1454638217",
+  "su": "https://github.com/DIGP1/VitaTube",
+  "rp": "https://github.com/DIGP1/VitaTube/releases/tag/v1.0.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/DIGP1/VitaTube"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/DIGP1/VitaTube/releases/download/v1.0.0/VitaTube.vpk",
+      "rec": true
+    }
+  ]
+}

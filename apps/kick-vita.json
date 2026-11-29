@@ -1,0 +1,41 @@
+{
+  "id": "kick-vita",
+  "tid": "KICK00001",
+  "n": "Kick",
+  "d": "Sigue estos pasos detallados para instalar el cliente de Kick en tu PlayStation Vita o PlayStation TV:",
+  "ld": "Sigue estos pasos detallados para instalar el cliente de Kick en tu PlayStation Vita o PlayStation TV:",
+  "aids": [
+    "xbnjx"
+  ],
+  "cid": "media",
+  "sids": [
+    "video-player"
+  ],
+  "req": "- Opción \"Activar homebrew no seguro\" (Enable Unsafe Homebrew) habilitada en Ajustes > Ajustes de HENkaku.\n- Entra en Ajustes de HENkaku y asegúrate de que la casilla \"Activar homebrew no seguro\" (Enable Unsafe Homebrew) esté marcada. Esto es indispensable para que las aplicaciones multimedia puedan acceder a las funciones de red y aceleración de video por hardware.",
+  "st": "Archive",
+  "v": "kick",
+  "vd": "2026-11-19",
+  "sz": 4311791,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/kick-vita/a64b539eec049ed7c6998da85032056f5217526a23a3302a5a8c4ba86684c637.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/kick-vita/1254be2339aeddc4e8f4411d15bd482f4cd389bd1f184710d6887834fa07f905.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/kick-vita/1c66275739f4c6c63f5ec2a9118cb13eaf113a87f17a4b965714754640556cd2.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1463667707",
+  "su": "https://github.com/xbnjx/kick_vita",
+  "rp": "https://github.com/xbnjx/kick_vita/releases/tag/kick",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/xbnjx/kick_vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/xbnjx/kick_vita/releases/download/kick/Kick.vpk",
+      "rec": true
+    }
+  ]
+}

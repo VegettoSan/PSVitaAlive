@@ -1,0 +1,40 @@
+{
+  "id": "hermes-vita",
+  "tid": "HERM00002",
+  "n": "HermesVita",
+  "d": "A PS Vita as a voice panel for Hermes Agent: hold SELECT, talk, and Hermes answers on the Vita, in text and out loud.",
+  "ld": "Turn a PS Vita into a little voice panel for Hermes Agent.",
+  "aids": [
+    "forgoneops"
+  ],
+  "cid": "networking",
+  "sids": [
+    "other"
+  ],
+  "req": "- Prefer to let Hermes do it? scripts/install-plugin.sh also copies the hermes-vita skill, so you can just ask Hermes: \"set up hermes-vita\".",
+  "st": "Archive",
+  "v": "1.0.0",
+  "vd": "2026-11-09",
+  "sz": 1500630,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/hermes-vita/d7e109f41658231d04ca827d71e7ec1ab12d89a0332c365ff7c8afec10fac0ca.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/hermes-vita/d7e109f41658231d04ca827d71e7ec1ab12d89a0332c365ff7c8afec10fac0ca.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1451372316",
+  "su": "https://github.com/forgoneops/hermes-vita",
+  "rp": "https://github.com/forgoneops/hermes-vita/releases/tag/v1.0.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/forgoneops/hermes-vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/forgoneops/hermes-vita/releases/download/v1.0.0/HermesVita.vpk",
+      "rec": true
+    }
+  ]
+}

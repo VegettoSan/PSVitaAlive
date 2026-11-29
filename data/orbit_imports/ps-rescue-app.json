@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "app_id": "ps-rescue-app",
+  "candidate_key": "gh:1464329412",
+  "repo": "disp06/ps-rescue-app",
+  "tag": "v1.0.0",
+  "sha256": "e75bfd3877c6515a3d69ce70a4fce7d1e5d77c870b11be936e1ed4983106977b"
+}

@@ -2647,6 +2647,21 @@
     "ic": "https://github.com/Digital33Studios.png"
   },
   {
+    "id": "digp1",
+    "n": "DIGP1",
+    "b": "Developer",
+    "av": "https://avatars.githubusercontent.com/u/102536593?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/DIGP1",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "digradi",
     "n": "digradi",
     "av": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png",
@@ -2686,6 +2701,21 @@
         "t": "Other",
         "n": "Buscar autor",
         "u": "https://github.com/search?q=Discord+Mods&type=users",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
+    "id": "disp06",
+    "n": "disp06",
+    "b": "Developer",
+    "av": "https://avatars.githubusercontent.com/u/59724061?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/disp06",
         "rec": true
       }
     ],
@@ -4128,6 +4158,21 @@
     "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
   },
   {
+    "id": "hamburger101",
+    "n": "hamburger101",
+    "b": "Developer",
+    "av": "https://avatars.githubusercontent.com/u/269990949?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/hamburger101",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "hammerill",
     "n": "Hammerill",
     "av": "https://github.com/hammerill.png",
@@ -5291,6 +5336,21 @@
       }
     ],
     "ic": "https://avatars.githubusercontent.com/u/290817416?v=4"
+  },
+  {
+    "id": "forgoneops",
+    "n": "kbat",
+    "b": "Building CAESAR, a cockpit for AI agents (Claude Code, Codex, Hermes).",
+    "av": "https://avatars.githubusercontent.com/u/304878347?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/forgoneops",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
   },
   {
     "id": "keltar",
@@ -7991,6 +8051,21 @@
     "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
   },
   {
+    "id": "paxrisen",
+    "n": "Paxrisen",
+    "b": "💻 Creating apps & ports with the help of AI.\r\n⚡️ Turning ideas into code using Gemini & Claude.",
+    "av": "https://avatars.githubusercontent.com/u/164684173?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Paxrisen",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "pelayodc",
     "n": "pelayodc",
     "av": "https://github.com/pelayodc.png",
@@ -8810,6 +8885,21 @@
         "t": "Other",
         "n": "Buscar autor",
         "u": "https://github.com/search?q=ruka&type=users",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
+    "id": "sadports102",
+    "n": "sadports102",
+    "b": "Developer",
+    "av": "https://avatars.githubusercontent.com/u/354300861?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/sadports102",
         "rec": true
       }
     ],
@@ -10199,6 +10289,21 @@
     "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
   },
   {
+    "id": "tobipjuk",
+    "n": "Tobi PJ",
+    "b": "Developer",
+    "av": "https://avatars.githubusercontent.com/u/192511527?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/tobipjuk",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "tobic-99",
     "n": "Tobic-99",
     "av": "https://avatars.githubusercontent.com/u/349544785?v=4",
@@ -10753,6 +10858,21 @@
     "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
   },
   {
+    "id": "windows98se-dev",
+    "n": "Windows98SE-dev",
+    "b": "IT Operations and Infrastructure Specialist student at EPTM. Sion, Switzerland",
+    "av": "https://avatars.githubusercontent.com/u/152313255?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Windows98SE-dev",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "windsurfer1122",
     "n": "windsurfer1122",
     "av": "https://github.com/windsurfer1122.png",
@@ -10931,6 +11051,21 @@
       }
     ],
     "ic": "https://github.com/omegastator.png"
+  },
+  {
+    "id": "xbnjx",
+    "n": "xbnjx",
+    "b": "Developer",
+    "av": "https://avatars.githubusercontent.com/u/179136594?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/xbnjx",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
   },
   {
     "id": "xcorra",

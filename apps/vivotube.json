@@ -1,0 +1,40 @@
+{
+  "id": "vivotube",
+  "tid": "VIVO00001",
+  "n": "VivoTube",
+  "d": "Unofficial YouTube client for the PlayStation Vita (homebrew)",
+  "ld": "An unofficial YouTube client for the PlayStation Vita, written from scratch as homebrew. It talks to YouTube's InnerTube API straight from the console (no companion server) and plays videos with the Vita's hardware H.264 and AAC decoders.",
+  "aids": [
+    "hamburger101"
+  ],
+  "cid": "media",
+  "sids": [
+    "video-player"
+  ],
+  "req": "- in place, it saves the package to ux0:data/VivoTube/ for you to install with VitaShell.\n- A google_client.json on the memory card takes the place of the built-in client.\n- Rename the file to google_client.json and copy it to ux0:data/VivoTube/ (VitaShell's FTP",
+  "st": "Archive",
+  "v": "1.3.4",
+  "vd": "2026-11-12",
+  "sz": 6889676,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vivotube/f1e3767112da1c3b41ffc2c47b731886416eeded8580630863a65204b7d8b931.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vivotube/711a898232b46662d4706b518c56e89c1a3e582e39758914c1dc2593fa497ff2.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1450461593",
+  "su": "https://github.com/hamburger101/VivoTube",
+  "rp": "https://github.com/hamburger101/VivoTube/releases/tag/v1.3.4",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/hamburger101/VivoTube"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/hamburger101/VivoTube/releases/download/v1.3.4/VivoTube.vpk",
+      "rec": true
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "glitch-blocks",
+  "tid": "GLCH00004",
+  "n": "Glitch Blocks",
+  "d": "8x8 block-placement puzzle for PS Vita homebrew (VitaSDK, MIT)",
+  "ld": "An 8x8 block-placement puzzle for the PS Vita, as homebrew for consoles running HENkaku (or another taiHEN-based homebrew enabler). Drop pieces from a tray of three onto the grid, fill rows and columns to clear them, and keep going as long as anything still fits. Neon-on-black look, synthesised chiptune audio, no network, no ads.",
+  "aids": [
+    "tobipjuk"
+  ],
+  "cid": "games",
+  "sids": [
+    "puzzle"
+  ],
+  "req": "- Install: copy GlitchBlocks.vpk to your Vita and install it with VitaShell (needs HENkaku/Ensō). Title ID GLCH00004.\n- Copy it to the Vita's memory card, for example over VitaShell's FTP or USB mode.",
+  "st": "Archive",
+  "v": "1.1",
+  "vd": "2026-11-19",
+  "sz": 99358,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/glitch-blocks/fca4725abe4e9ada1e6e708af2c3b18c03e91dac115a8c0372e99074667d102d.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/glitch-blocks/065e60cb5748b5c4296235ce68691b06a2da42f73f0ef60e9e550b94eba80b46.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1464431354",
+  "su": "https://github.com/tobipjuk/glitch-blocks",
+  "rp": "https://github.com/tobipjuk/glitch-blocks/releases/tag/v1.1",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/tobipjuk/glitch-blocks"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/tobipjuk/glitch-blocks/releases/download/v1.1/GlitchBlocks.vpk",
+      "rec": true
+    }
+  ]
+}

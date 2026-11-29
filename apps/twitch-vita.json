@@ -1,0 +1,41 @@
+{
+  "id": "twitch-vita",
+  "tid": "TWTC00001",
+  "n": "Twitch",
+  "d": "Cliente nativo no oficial de Twitch para las consolas PlayStation Vita y PlayStation TV, desarrollado en lenguaje C haciendo uso del toolchain de desarrollo VitaSDK.",
+  "ld": "Cliente nativo no oficial de Twitch para las consolas PlayStation Vita y PlayStation TV, desarrollado en lenguaje C haciendo uso del toolchain de desarrollo VitaSDK.",
+  "aids": [
+    "xbnjx"
+  ],
+  "cid": "media",
+  "sids": [
+    "video-player"
+  ],
+  "req": "- Entra en Ajustes de HENkaku y asegúrate de que la casilla \"Activar homebrew no seguro\" (Enable Unsafe Homebrew) esté marcada. Esto es indispensable para que las aplicaciones multimedia puedan acceder a las funciones de red y aceleración de video por hardware.",
+  "st": "Archive",
+  "v": "twitch",
+  "vd": "2026-11-19",
+  "sz": 4589511,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/twitch-vita/2dc1c997d1ac6ac3cc4382a60ad390e1f2c58f9ec5a5e29325b919c522a9b277.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/twitch-vita/ef7238a21dca42453c57daabb74a1b425b7abb0e26f4b123fc94b0ae3fcf079b.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/twitch-vita/4f9547a1ce98cb71c84db4cf15d3088a7dc3f8d3302f9c4141a8f7769d150f16.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1463668244",
+  "su": "https://github.com/xbnjx/twitch_vita",
+  "rp": "https://github.com/xbnjx/twitch_vita/releases/tag/twitch",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/xbnjx/twitch_vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/xbnjx/twitch_vita/releases/download/twitch/Twitch.vpk",
+      "rec": true
+    }
+  ]
+}

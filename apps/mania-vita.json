@@ -1,0 +1,40 @@
+{
+  "id": "mania-vita",
+  "tid": "MAVT00001",
+  "n": "maniaVita",
+  "d": "a mania for vita 1k -5k",
+  "ld": "A homebrew osu!mania-style rhythm game for the **PlayStation Vita**, written in C with SDL2.",
+  "aids": [
+    "sadports102"
+  ],
+  "cid": "games",
+  "sids": [
+    "rhythm"
+  ],
+  "req": "- A PS Vita / PS TV with HENkaku / Ensō (any homebrew-enabled firmware)\n- Put .osz files or song folders in ux0:data/osumania/songs/.",
+  "st": "Archive",
+  "v": "1.1.0",
+  "vd": "2026-11-15",
+  "sz": 4308343,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mania-vita/5ac51f86cde28f5e36d314754cb64dabd51c0a1a58cfa20af46441e54478fbc8.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mania-vita/5fd55f31f1fd3e5a9e633c56ce78dfe3c9e47def404b3ba02d00350cf8356541.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1450934420",
+  "su": "https://github.com/sadports102/mania-vita",
+  "rp": "https://github.com/sadports102/mania-vita/releases/tag/v1.1.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/sadports102/mania-vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/sadports102/mania-vita/releases/download/v1.1.0/maniavitav1.1.0.vpk",
+      "rec": true
+    }
+  ]
+}

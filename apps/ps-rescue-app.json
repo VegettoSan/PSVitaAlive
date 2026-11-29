@@ -1,0 +1,40 @@
+{
+  "id": "ps-rescue-app",
+  "tid": "VBDG00001",
+  "n": "VitaBootDiag",
+  "d": "Boot rescue & diagnostics for hacked PS Vita / PS TV (HENkaku / Enso + taiHEN).",
+  "ld": "Boot rescue & diagnostics for hacked PS Vita / PS TV (HENkaku / Enso + taiHEN).",
+  "aids": [
+    "disp06"
+  ],
+  "cid": "system",
+  "sids": [
+    "diagnostics"
+  ],
+  "req": "- on input — zero CPU work while idle. Plugins install no hooks; the kernel one runs one short thread\n- Install VitaBootDiag.vpk with VitaShell (it's an unsafe app — needed to read/write ur0:tai).\n- Automatic: app → Fixes → Install boot logger plugins, then reboot, or\n- Manual: copy both plugins to ur0:tai/ and edit ur0:tai/config.txt:\n- must run after every other main plugin. If a boot dies between the two, the next boot's log",
+  "st": "Archive",
+  "v": "1.0.0",
+  "vd": "2026-11-24",
+  "sz": 95844,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ps-rescue-app/52a90c9fbd9e7852d9e75f63af872ae15685169efe7dff2fd4f6d0fc660bfd08.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ps-rescue-app/08fd543bb5c9c49aecb99122b9021432fd2e262e657d81c1c98facb7775890e0.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1464329412",
+  "su": "https://github.com/disp06/ps-rescue-app",
+  "rp": "https://github.com/disp06/ps-rescue-app/releases/tag/v1.0.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/disp06/ps-rescue-app"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/disp06/ps-rescue-app/releases/download/v1.0.0/VitaBootDiag.vpk",
+      "rec": true
+    }
+  ]
+}

@@ -1642,6 +1642,46 @@
     ]
   },
   {
+    "id": "ps-rescue-app",
+    "tid": "VBDG00001",
+    "n": "VitaBootDiag",
+    "d": "Boot rescue & diagnostics for hacked PS Vita / PS TV (HENkaku / Enso + taiHEN).",
+    "ld": "Boot rescue & diagnostics for hacked PS Vita / PS TV (HENkaku / Enso + taiHEN).",
+    "aids": [
+      "disp06"
+    ],
+    "cid": "system",
+    "sids": [
+      "diagnostics"
+    ],
+    "req": "- on input — zero CPU work while idle. Plugins install no hooks; the kernel one runs one short thread\n- Install VitaBootDiag.vpk with VitaShell (it's an unsafe app — needed to read/write ur0:tai).\n- Automatic: app → Fixes → Install boot logger plugins, then reboot, or\n- Manual: copy both plugins to ur0:tai/ and edit ur0:tai/config.txt:\n- must run after every other main plugin. If a boot dies between the two, the next boot's log",
+    "st": "Archive",
+    "v": "1.0.0",
+    "vd": "2026-11-24",
+    "sz": 95844,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ps-rescue-app/52a90c9fbd9e7852d9e75f63af872ae15685169efe7dff2fd4f6d0fc660bfd08.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ps-rescue-app/08fd543bb5c9c49aecb99122b9021432fd2e262e657d81c1c98facb7775890e0.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1464329412",
+    "su": "https://github.com/disp06/ps-rescue-app",
+    "rp": "https://github.com/disp06/ps-rescue-app/releases/tag/v1.0.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/disp06/ps-rescue-app"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/disp06/ps-rescue-app/releases/download/v1.0.0/VitaBootDiag.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "supertuxkart-vita",
     "tid": "STKV00001",
     "n": "SuperTuxKart Vita",
@@ -2361,6 +2401,47 @@
     ]
   },
   {
+    "id": "vitamail",
+    "tid": "VTML00001",
+    "n": "VitaMail",
+    "d": "Vibe-coded modern email client for the PS Vita",
+    "ld": "A native PS Vita email client supporting **IMAP4rev1 over TLS** (IMAPS / STARTTLS) and **SMTP over TLS** (SMTPS / STARTTLS), built with VitaSDK, SDL2, FreeType2, and mbedTLS.",
+    "aids": [
+      "windows98se-dev"
+    ],
+    "cid": "networking",
+    "sids": [
+      "client"
+    ],
+    "req": "- Enable Unsafe Homebrew in Settings -> HENkaku Settings -> Enable Unsafe Homebrew (required for VitaMail to read vs0:/data/external/cert/CA_LIST.cer).\n- Install iTLS-Enso (v3.2.1 or newer) on your PS Vita.\n- Open iTLS-Enso and select \"Install the full iTLS package\" (or \"Install the iTLS CA certs\").",
+    "st": "Archive",
+    "v": "1.0.2",
+    "vd": "2026-11-21",
+    "sz": 2278186,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitamail/7a4f7b46c2d7b6ec1121daa26cb2b7ae5fb99fa6d410d52b436442bcb3635955.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitamail/0ce6789ed4d517f5f8458b7f6b9aad0d0eaa106c58041c591273b7c0f24c7b07.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitamail/c9faafea018a4719d4250f0832afa171639af0ea78e16be6fffcd9413045904a.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1466650005",
+    "su": "https://github.com/Windows98SE-dev/VitaMail",
+    "rp": "https://github.com/Windows98SE-dev/VitaMail/releases/tag/v1.0.2",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Windows98SE-dev/VitaMail"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Windows98SE-dev/VitaMail/releases/download/v1.0.2/VitaMail.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "silent-hill-3-enhanced-edition",
     "tid": "SH3EE0001",
     "n": "Silent Hill 3 Enhanced Edition",
@@ -2777,6 +2858,87 @@
     ]
   },
   {
+    "id": "glitch-blocks",
+    "tid": "GLCH00004",
+    "n": "Glitch Blocks",
+    "d": "8x8 block-placement puzzle for PS Vita homebrew (VitaSDK, MIT)",
+    "ld": "An 8x8 block-placement puzzle for the PS Vita, as homebrew for consoles running HENkaku (or another taiHEN-based homebrew enabler). Drop pieces from a tray of three onto the grid, fill rows and columns to clear them, and keep going as long as anything still fits. Neon-on-black look, synthesised chiptune audio, no network, no ads.",
+    "aids": [
+      "tobipjuk"
+    ],
+    "cid": "games",
+    "sids": [
+      "puzzle"
+    ],
+    "req": "- Install: copy GlitchBlocks.vpk to your Vita and install it with VitaShell (needs HENkaku/Ensō). Title ID GLCH00004.\n- Copy it to the Vita's memory card, for example over VitaShell's FTP or USB mode.",
+    "st": "Archive",
+    "v": "1.1",
+    "vd": "2026-11-19",
+    "sz": 99358,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/glitch-blocks/fca4725abe4e9ada1e6e708af2c3b18c03e91dac115a8c0372e99074667d102d.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/glitch-blocks/065e60cb5748b5c4296235ce68691b06a2da42f73f0ef60e9e550b94eba80b46.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1464431354",
+    "su": "https://github.com/tobipjuk/glitch-blocks",
+    "rp": "https://github.com/tobipjuk/glitch-blocks/releases/tag/v1.1",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/tobipjuk/glitch-blocks"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/tobipjuk/glitch-blocks/releases/download/v1.1/GlitchBlocks.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "kick-vita",
+    "tid": "KICK00001",
+    "n": "Kick",
+    "d": "Sigue estos pasos detallados para instalar el cliente de Kick en tu PlayStation Vita o PlayStation TV:",
+    "ld": "Sigue estos pasos detallados para instalar el cliente de Kick en tu PlayStation Vita o PlayStation TV:",
+    "aids": [
+      "xbnjx"
+    ],
+    "cid": "media",
+    "sids": [
+      "video-player"
+    ],
+    "req": "- Opción \"Activar homebrew no seguro\" (Enable Unsafe Homebrew) habilitada en Ajustes > Ajustes de HENkaku.\n- Entra en Ajustes de HENkaku y asegúrate de que la casilla \"Activar homebrew no seguro\" (Enable Unsafe Homebrew) esté marcada. Esto es indispensable para que las aplicaciones multimedia puedan acceder a las funciones de red y aceleración de video por hardware.",
+    "st": "Archive",
+    "v": "kick",
+    "vd": "2026-11-19",
+    "sz": 4311791,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/kick-vita/a64b539eec049ed7c6998da85032056f5217526a23a3302a5a8c4ba86684c637.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/kick-vita/1254be2339aeddc4e8f4411d15bd482f4cd389bd1f184710d6887834fa07f905.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/kick-vita/1c66275739f4c6c63f5ec2a9118cb13eaf113a87f17a4b965714754640556cd2.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1463667707",
+    "su": "https://github.com/xbnjx/kick_vita",
+    "rp": "https://github.com/xbnjx/kick_vita/releases/tag/kick",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/xbnjx/kick_vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/xbnjx/kick_vita/releases/download/kick/Kick.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "n-o-v-a-3-vita",
     "tid": "NOVA30001",
     "n": "N.O.V.A. 3 Vita",
@@ -2871,6 +3033,47 @@
     "ic": "https://archive.org/download/nfsmw-vita/icon0.png",
     "ss": [
       "https://archive.org/download/nfsmw-vita/shot0.png"
+    ]
+  },
+  {
+    "id": "twitch-vita",
+    "tid": "TWTC00001",
+    "n": "Twitch",
+    "d": "Cliente nativo no oficial de Twitch para las consolas PlayStation Vita y PlayStation TV, desarrollado en lenguaje C haciendo uso del toolchain de desarrollo VitaSDK.",
+    "ld": "Cliente nativo no oficial de Twitch para las consolas PlayStation Vita y PlayStation TV, desarrollado en lenguaje C haciendo uso del toolchain de desarrollo VitaSDK.",
+    "aids": [
+      "xbnjx"
+    ],
+    "cid": "media",
+    "sids": [
+      "video-player"
+    ],
+    "req": "- Entra en Ajustes de HENkaku y asegúrate de que la casilla \"Activar homebrew no seguro\" (Enable Unsafe Homebrew) esté marcada. Esto es indispensable para que las aplicaciones multimedia puedan acceder a las funciones de red y aceleración de video por hardware.",
+    "st": "Archive",
+    "v": "twitch",
+    "vd": "2026-11-19",
+    "sz": 4589511,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/twitch-vita/2dc1c997d1ac6ac3cc4382a60ad390e1f2c58f9ec5a5e29325b919c522a9b277.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/twitch-vita/ef7238a21dca42453c57daabb74a1b425b7abb0e26f4b123fc94b0ae3fcf079b.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/twitch-vita/4f9547a1ce98cb71c84db4cf15d3088a7dc3f8d3302f9c4141a8f7769d150f16.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1463668244",
+    "su": "https://github.com/xbnjx/twitch_vita",
+    "rp": "https://github.com/xbnjx/twitch_vita/releases/tag/twitch",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/xbnjx/twitch_vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/xbnjx/twitch_vita/releases/download/twitch/Twitch.vpk",
+        "rec": true
+      }
     ]
   },
   {
@@ -3027,6 +3230,46 @@
     "ic": "https://archive.org/download/asphalt-6-ps-vita/icon0.png",
     "ss": [
       "https://archive.org/download/asphalt-6-ps-vita/shot0.png"
+    ]
+  },
+  {
+    "id": "c2-vita",
+    "tid": "CIV200002",
+    "n": "C2-Vita",
+    "d": "C2-Vita runs the original Windows version of the game on a PS Vita. It ships",
+    "ld": "C2-Vita runs the original Windows version of the game on a PS Vita. It ships",
+    "aids": [
+      "paxrisen"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- Public VPK (C2-Vita_1.1.vpk): Runs the game in emulation mode. Copy your own Civilization II MGE game files to ux0:data/civ2/.\n- PS Vita with HENkaku/Ensō and kubridge\n- Your own copy of Civilization II: Multiplayer Gold Edition (PC). No game files are included.\n- no game files and no game code. You need your own legally obtained PC copy\n- PS Vita or PS TV on firmware 3.60–3.74 with HENkaku / Ensō (or h-encore)\n- kubridge (https://github.com/bythos14/kubridge) 0.3.1 or newer in ur0:tai/config.txt under KERNEL (required)\n- Recommended: vita-turbo-storage, plus about 400 MB free on ux0: for the game files\n- Install kubridge 0.3.1+ (add it under KERNEL in ur0:tai/config.txt) and reboot the Vita.\n- Copy your complete installed game folder to ux0:data/civ2/",
+    "st": "Archive",
+    "v": "C2-Vita-v.1.1",
+    "vd": "2026-11-18",
+    "sz": 8971426,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/c2-vita/3b17adb0e7a81bcc34507e60013f6df24a27546c923755e0a8d486655bd47920.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/c2-vita/20d141ed3e47de9287e176d6e927880a492bff858959089f37071caf2bb03607.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1450137886",
+    "su": "https://github.com/Paxrisen/C2-Vita",
+    "rp": "https://github.com/Paxrisen/C2-Vita/releases/tag/C2-Vita-v.1.1",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Paxrisen/C2-Vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Paxrisen/C2-Vita/releases/download/C2-Vita-v.1.1/C2-Vita_1.1.vpk",
+        "rec": true
+      }
     ]
   },
   {
@@ -3875,6 +4118,46 @@
     "ic": "https://archive.org/download/celeste-for-ps-vita/icon0.png",
     "ss": [
       "https://archive.org/download/celeste-for-ps-vita/shot0.png"
+    ]
+  },
+  {
+    "id": "mania-vita",
+    "tid": "MAVT00001",
+    "n": "maniaVita",
+    "d": "a mania for vita 1k -5k",
+    "ld": "A homebrew osu!mania-style rhythm game for the **PlayStation Vita**, written in C with SDL2.",
+    "aids": [
+      "sadports102"
+    ],
+    "cid": "games",
+    "sids": [
+      "rhythm"
+    ],
+    "req": "- A PS Vita / PS TV with HENkaku / Ensō (any homebrew-enabled firmware)\n- Put .osz files or song folders in ux0:data/osumania/songs/.",
+    "st": "Archive",
+    "v": "1.1.0",
+    "vd": "2026-11-15",
+    "sz": 4308343,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mania-vita/5ac51f86cde28f5e36d314754cb64dabd51c0a1a58cfa20af46441e54478fbc8.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mania-vita/5fd55f31f1fd3e5a9e633c56ce78dfe3c9e47def404b3ba02d00350cf8356541.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1450934420",
+    "su": "https://github.com/sadports102/mania-vita",
+    "rp": "https://github.com/sadports102/mania-vita/releases/tag/v1.1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/sadports102/mania-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/sadports102/mania-vita/releases/download/v1.1.0/maniavitav1.1.0.vpk",
+        "rec": true
+      }
     ]
   },
   {
@@ -4983,6 +5266,86 @@
     ]
   },
   {
+    "id": "vitatube",
+    "tid": "VTTB00001",
+    "n": "VitaTube",
+    "d": "Unofficial YouTube homebrew client for PS Vita written in C, featuring video & live stream playback via libmpv/FFmpeg, search, and touch controls.",
+    "ld": "Un cliente homebrew de YouTube para PlayStation Vita escrito en C. Permite explorar tendencias, realizar búsquedas con sugerencias en vivo y reproducir tanto videos bajo demanda como transmisiones en directo directamente en la consola mediante `libmpv` y `FFmpeg` acelerados por GXM sobre `vita2d`.",
+    "aids": [
+      "digp1"
+    ],
+    "cid": "media",
+    "sids": [
+      "video-player"
+    ],
+    "req": "- no data",
+    "st": "Archive",
+    "v": "1.0.0",
+    "vd": "2026-11-12",
+    "sz": 5957360,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitatube/88052ab528e4c63a7b8fdad9f495d291aa7ce4a7eced0425a94e49429b5e7c44.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitatube/a412d1779b93b7d7c972e8c7c145171b3885979650b38d141d532bbb0e41d871.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1454638217",
+    "su": "https://github.com/DIGP1/VitaTube",
+    "rp": "https://github.com/DIGP1/VitaTube/releases/tag/v1.0.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/DIGP1/VitaTube"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/DIGP1/VitaTube/releases/download/v1.0.0/VitaTube.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "vivotube",
+    "tid": "VIVO00001",
+    "n": "VivoTube",
+    "d": "Unofficial YouTube client for the PlayStation Vita (homebrew)",
+    "ld": "An unofficial YouTube client for the PlayStation Vita, written from scratch as homebrew. It talks to YouTube's InnerTube API straight from the console (no companion server) and plays videos with the Vita's hardware H.264 and AAC decoders.",
+    "aids": [
+      "hamburger101"
+    ],
+    "cid": "media",
+    "sids": [
+      "video-player"
+    ],
+    "req": "- in place, it saves the package to ux0:data/VivoTube/ for you to install with VitaShell.\n- A google_client.json on the memory card takes the place of the built-in client.\n- Rename the file to google_client.json and copy it to ux0:data/VivoTube/ (VitaShell's FTP",
+    "st": "Archive",
+    "v": "1.3.4",
+    "vd": "2026-11-12",
+    "sz": 6889676,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vivotube/f1e3767112da1c3b41ffc2c47b731886416eeded8580630863a65204b7d8b931.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vivotube/711a898232b46662d4706b518c56e89c1a3e582e39758914c1dc2593fa497ff2.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1450461593",
+    "su": "https://github.com/hamburger101/VivoTube",
+    "rp": "https://github.com/hamburger101/VivoTube/releases/tag/v1.3.4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/hamburger101/VivoTube"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/hamburger101/VivoTube/releases/download/v1.3.4/VivoTube.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "deltarune-vita",
     "tid": "DLTVITA01",
     "n": "Deltarune Vita",
@@ -5627,6 +5990,46 @@
     "ic": "https://archive.org/download/harry-potter-flipendo-ps-vita/icon0.png",
     "ss": [
       "https://archive.org/download/harry-potter-flipendo-ps-vita/shot0.png"
+    ]
+  },
+  {
+    "id": "hermes-vita",
+    "tid": "HERM00002",
+    "n": "HermesVita",
+    "d": "A PS Vita as a voice panel for Hermes Agent: hold SELECT, talk, and Hermes answers on the Vita, in text and out loud.",
+    "ld": "Turn a PS Vita into a little voice panel for Hermes Agent.",
+    "aids": [
+      "forgoneops"
+    ],
+    "cid": "networking",
+    "sids": [
+      "other"
+    ],
+    "req": "- Prefer to let Hermes do it? scripts/install-plugin.sh also copies the hermes-vita skill, so you can just ask Hermes: \"set up hermes-vita\".",
+    "st": "Archive",
+    "v": "1.0.0",
+    "vd": "2026-11-09",
+    "sz": 1500630,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/hermes-vita/d7e109f41658231d04ca827d71e7ec1ab12d89a0332c365ff7c8afec10fac0ca.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/hermes-vita/d7e109f41658231d04ca827d71e7ec1ab12d89a0332c365ff7c8afec10fac0ca.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1451372316",
+    "su": "https://github.com/forgoneops/hermes-vita",
+    "rp": "https://github.com/forgoneops/hermes-vita/releases/tag/v1.0.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/forgoneops/hermes-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/forgoneops/hermes-vita/releases/download/v1.0.0/HermesVita.vpk",
+        "rec": true
+      }
     ]
   },
   {

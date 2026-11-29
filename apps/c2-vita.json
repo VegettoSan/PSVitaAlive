@@ -1,0 +1,40 @@
+{
+  "id": "c2-vita",
+  "tid": "CIV200002",
+  "n": "C2-Vita",
+  "d": "C2-Vita runs the original Windows version of the game on a PS Vita. It ships",
+  "ld": "C2-Vita runs the original Windows version of the game on a PS Vita. It ships",
+  "aids": [
+    "paxrisen"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- Public VPK (C2-Vita_1.1.vpk): Runs the game in emulation mode. Copy your own Civilization II MGE game files to ux0:data/civ2/.\n- PS Vita with HENkaku/Ensō and kubridge\n- Your own copy of Civilization II: Multiplayer Gold Edition (PC). No game files are included.\n- no game files and no game code. You need your own legally obtained PC copy\n- PS Vita or PS TV on firmware 3.60–3.74 with HENkaku / Ensō (or h-encore)\n- kubridge (https://github.com/bythos14/kubridge) 0.3.1 or newer in ur0:tai/config.txt under KERNEL (required)\n- Recommended: vita-turbo-storage, plus about 400 MB free on ux0: for the game files\n- Install kubridge 0.3.1+ (add it under KERNEL in ur0:tai/config.txt) and reboot the Vita.\n- Copy your complete installed game folder to ux0:data/civ2/",
+  "st": "Archive",
+  "v": "C2-Vita-v.1.1",
+  "vd": "2026-11-18",
+  "sz": 8971426,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/c2-vita/3b17adb0e7a81bcc34507e60013f6df24a27546c923755e0a8d486655bd47920.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/c2-vita/20d141ed3e47de9287e176d6e927880a492bff858959089f37071caf2bb03607.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1450137886",
+  "su": "https://github.com/Paxrisen/C2-Vita",
+  "rp": "https://github.com/Paxrisen/C2-Vita/releases/tag/C2-Vita-v.1.1",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/Paxrisen/C2-Vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/Paxrisen/C2-Vita/releases/download/C2-Vita-v.1.1/C2-Vita_1.1.vpk",
+      "rec": true
+    }
+  ]
+}
