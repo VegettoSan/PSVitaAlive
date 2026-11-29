@@ -16,9 +16,9 @@
   "v": "1.04",
   "vd": "2026-11-10",
   "sz": 146932,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitacockpit/1ff7c6c00a71682f495e57bf0dd4945c9625fea93db6e88c84c24bd2e1aa1dca.png",
+  "ic": "https://archive.org/download/psvitaalive-vitacockpit/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitacockpit/0305edd12d2408c4e508fa57690f52dadf218e09c5a932c7f7c81aabef272d01.png"
+    "https://archive.org/download/psvitaalive-vitacockpit/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:1451040662",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/ghostmeson/vitacockpit/releases/download/v1.04/cockpit-v01.04-b172.vpk",
+      "u": "https://archive.org/download/psvitaalive-vitacockpit/vitacockpit%20v1.04.vpk",
       "rec": true
     }
   ]
