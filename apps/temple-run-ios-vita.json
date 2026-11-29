@@ -16,10 +16,10 @@
   "v": "0.1",
   "vd": "2026-11-20",
   "sz": 2931781,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/temple-run-ios-vita/47656dfe8aacc22ab231bd56cfc8c360f57b24c94f0679d50fc8e7ec76f4e9bc.png",
+  "ic": "https://archive.org/download/psvitaalive-temple-run-ios-vita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/temple-run-ios-vita/8c3267df2426cba870b05ee1e0eff6dbc182a1352f7087ec1ce429876a40db51.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/temple-run-ios-vita/09a6039a00da0d20262723c3e819717f759665eae15fb5d21d97832982b0473b.png"
+    "https://archive.org/download/psvitaalive-temple-run-ios-vita/shot_01.png",
+    "https://archive.org/download/psvitaalive-temple-run-ios-vita/shot_02.png"
   ],
   "sn": "Orbit",
   "si": "gh:1463671389",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/MetalSyntax/Temple-Run-iOS-vita/releases/download/v0.1/templerun.vpk",
+      "u": "https://archive.org/download/psvitaalive-temple-run-ios-vita/temple-run-ios-vita%20v0.1.vpk",
       "rec": true
     }
   ]
