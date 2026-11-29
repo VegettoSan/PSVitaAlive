@@ -1,0 +1,56 @@
+{
+  "app_id": "rayman-jungle-run-vita",
+  "identifier": "psvitaalive-rayman-jungle-run-vita",
+  "source_url": "https://github.com/MetalSyntax/Rayman-Jungle-Run-vita/releases/download/v1.2.0/raymanjunglerun.vpk",
+  "files": {
+    "rayman-jungle-run-vita v1.2.0.vpk": {
+      "size": 1106213,
+      "md5": "22fcc965e8702a63f4ff3400896c49e2",
+      "sha256": "7b89cf12e2921c137e15375088dc0ac2ffe0f78ccff2f350e347866a4f34b103"
+    },
+    "icon0.png": {
+      "size": 8695,
+      "md5": "f9adc08d3a3262e69f3282f9008a5a56",
+      "sha256": "96163cc72e8716e38c3080fbe6d7b678cffd03585259738347ca2999a9ff5185"
+    },
+    "shot_01.png": {
+      "size": 178588,
+      "md5": "177dbe14a2def1eb429a22aaf9466e92",
+      "sha256": "a7b92df03d3ddae78578fc8cafcafeca034930eb06279535c1311ef36bb50d4d"
+    },
+    "shot_02.png": {
+      "size": 151899,
+      "md5": "d5b6b329e541902d3f2803b3e8b33568",
+      "sha256": "6d153c2ccdd0eaaa8512802043b716341e603634db08b3705e0d16d051197677"
+    },
+    "SOURCES.txt": {
+      "size": 900,
+      "md5": "205c309665a36dad523ffeb8750bca8d",
+      "sha256": "f3e1ddcfade745ae63b638ab36659951ac3e6a83add4500cf63e990156ad3e5b"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rayman-jungle-run-vita/96163cc72e8716e38c3080fbe6d7b678cffd03585259738347ca2999a9ff5185.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rayman-jungle-run-vita/a7b92df03d3ddae78578fc8cafcafeca034930eb06279535c1311ef36bb50d4d.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rayman-jungle-run-vita/6d153c2ccdd0eaaa8512802043b716341e603634db08b3705e0d16d051197677.png": "shot_02.png"
+  },
+  "attempted": [
+    "rayman-jungle-run-vita v1.2.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-11-29T21:12:37+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "PSVRJR001",
+    "name": "Rayman Jungle Run",
+    "search_title": "Rayman Jungle Run",
+    "version": "1.2.0",
+    "repo": "MetalSyntax/Rayman-Jungle-Run-vita",
+    "tag": "v1.2.0",
+    "asset": "raymanjunglerun.vpk",
+    "url": "https://github.com/MetalSyntax/Rayman-Jungle-Run-vita/releases/download/v1.2.0/raymanjunglerun.vpk",
+    "size": 1106213,
+    "sha256": "7b89cf12e2921c137e15375088dc0ac2ffe0f78ccff2f350e347866a4f34b103",
+    "creator": "MetalSyntax"
+  }
+}
