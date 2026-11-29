@@ -2026,6 +2026,21 @@
     "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
   },
   {
+    "id": "curiousfox446",
+    "n": "CuriousFox446",
+    "av": "https://avatars.githubusercontent.com/u/79552166?v=4",
+    "b": "Developer",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/CuriousFox446",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "cxziaho",
     "n": "cxziaho",
     "av": "https://github.com/cxziaho.png",
@@ -8795,6 +8810,21 @@
         "t": "Other",
         "n": "Buscar autor",
         "u": "https://github.com/search?q=Sakya&type=users",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
+    "id": "zsamyman",
+    "n": "Samir Herculano",
+    "av": "https://avatars.githubusercontent.com/u/131015456?v=4",
+    "b": "Developer",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/zSamyMan",
         "rec": true
       }
     ],

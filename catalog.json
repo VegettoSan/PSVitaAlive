@@ -431,6 +431,55 @@
     ]
   },
   {
+    "id": "marvel-vs-capcom-2-dc-port",
+    "tid": "MVC200002",
+    "n": "Marvel vs. Capcom 2 (DC Port)",
+    "d": "A native PS Vita port of Marvel vs. Capcom 2: New Age of Heroes (Dreamcast/NAOMI version).",
+    "ld": "A native PS Vita port of Marvel vs. Capcom 2: New Age of Heroes (Dreamcast/NAOMI version). It is not an emulator: the game's code is natively compiled for the Vita's ARM CPU, and the port supplies what the Dreamcast and Sega's libraries did, with vitaGL drawing on the Vita's GPU.",
+    "aids": [
+      "zsamyman"
+    ],
+    "cid": "ports",
+    "sids": [
+      "arcade",
+      "strategy",
+      "source-port"
+    ],
+    "v": "1.0.0",
+    "vd": "2026-11-27",
+    "req": "- Put the USA image of the disc (.chd, .gdi, .cue, or an .iso of track 3), in ux0:data/mvc_2/disc/.",
+    "sz": 5347738,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://archive.org/download/psvitaalive-marvel-vs.-capcom-2-dc/mvc2dc%20v1.0.0.vpk",
+        "sz": 5347738,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/psvitaalive-marvel-vs.-capcom-2-dc/Game%20Files%20for%20PSVA.zip",
+        "sz": 220096102,
+        "xp": "ux0:data/",
+        "ips": [
+          "mvc_2"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/zSamyMan/mvc2-vita"
+      }
+    ],
+    "ic": "https://archive.org/download/psvitaalive-marvel-vs.-capcom-2-dc/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-marvel-vs.-capcom-2-dc/shot0.png"
+    ]
+  },
+  {
     "id": "nfs-underground-2",
     "tid": "NFSU2VITA",
     "n": "NFS Underground 2",
@@ -648,6 +697,67 @@
     "su": "https://github.com/OpenCloudGaming/OpenNOW-vita",
     "rp": "https://github.com/OpenCloudGaming/OpenNOW-vita/releases/tag/v0.3.1",
     "ua": "2026-08-13T15:34:48.324387+00:00"
+  },
+  {
+    "id": "metroid-prime",
+    "tid": "MPPT00001",
+    "n": "Metroid Prime",
+    "d": "A port of Metroid Prime for the PS Vita based on Odrannnn's MetroidPrimePort",
+    "ld": "A port of Metroid Prime for the PS Vita based on Odrannnn's MetroidPrimePort",
+    "aids": [
+      "curiousfox446"
+    ],
+    "cid": "ports",
+    "sids": [
+      "action",
+      "adventure",
+      "fps",
+      "shooter",
+      "source-port"
+    ],
+    "v": "1.0",
+    "vd": "2026-11-26",
+    "req": "- libshacccg.suprx in ur0:data/.\n- Recommended: CapUnlocker. It opens the Vita's fourth CPU core to games.\n- Your own Metroid Prime GameCube disc image, as a plain .iso or .gcm.\n- About 1.6 GB free on ux0:",
+    "sz": 14470349,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://archive.org/download/psvitaalive-metroid-prime-ps-vita/MetroidPrimeVita%20v1.0.vpk",
+        "sz": 14470349,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files English",
+        "u": "https://archive.org/download/psvitaalive-metroid-prime-ps-vita/Game%20Files%20English%20for%20PSVA.zip",
+        "sz": 1503238554,
+        "xp": "ux0:data/",
+        "ips": [
+          "MetroidPrime"
+        ]
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files Spanish",
+        "u": "https://archive.org/download/psvitaalive-metroid-prime-ps-vita/Game%20Files%20Spanish%20for%20PSVA.zip",
+        "sz": 1503238554,
+        "xp": "ux0:data/",
+        "ips": [
+          "MetroidPrime"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/CuriousFox446/Metroid-Prime-Vita-Port"
+      }
+    ],
+    "ic": "https://archive.org/download/psvitaalive-metroid-prime-ps-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-metroid-prime-ps-vita/shot0.png"
+    ]
   },
   {
     "id": "vitaforge",
