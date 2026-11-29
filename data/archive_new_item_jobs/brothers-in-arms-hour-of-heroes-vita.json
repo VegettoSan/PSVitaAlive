@@ -1,0 +1,56 @@
+{
+  "app_id": "brothers-in-arms-hour-of-heroes-vita",
+  "identifier": "psvitaalive-brothers-in-arms-hour-of-heroes-vita",
+  "source_url": "https://github.com/MetalSyntax/Brothers-In-Arms-Hour-of-Heroes-vita/releases/download/v0.1/brothersinarmshourofheroes.vpk",
+  "files": {
+    "brothers-in-arms-hour-of-heroes-vita v0.1.vpk": {
+      "size": 3039059,
+      "md5": "494b6bb62ba1fa670f612433eff55d12",
+      "sha256": "aa529c7042429f30e25ec6253b4291eb2b1f9d6ed4509dfb32f8ae63c23f307a"
+    },
+    "icon0.png": {
+      "size": 16663,
+      "md5": "4f5a2c12fd60be7f66251232f19c7a16",
+      "sha256": "4ab5f17b899164e3a60e00b00331b1076357026b70a84741853366bbbcbf293b"
+    },
+    "shot_01.png": {
+      "size": 129661,
+      "md5": "fc399ec1ce4350e709484f3f592d86b8",
+      "sha256": "b521349125a18f4145062e38409d6783faeec1ccabf71c79763ceaa9fd866ed1"
+    },
+    "shot_02.png": {
+      "size": 99822,
+      "md5": "f31bd1e9cc11171c7f99e9652fec97cc",
+      "sha256": "b95753caa9b0cb88dbbd8168130f85c78f0eaabe6da30e6ad8bba4b54c7f8794"
+    },
+    "SOURCES.txt": {
+      "size": 1003,
+      "md5": "92dbbe07b6c48271cbfaa8b6fe6f32c6",
+      "sha256": "f08b2188815e3c17b8ed870b8bc821e937667e16fd649136451aafd0e8890cb8"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/brothers-in-arms-hour-of-heroes-vita/4ab5f17b899164e3a60e00b00331b1076357026b70a84741853366bbbcbf293b.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/brothers-in-arms-hour-of-heroes-vita/b521349125a18f4145062e38409d6783faeec1ccabf71c79763ceaa9fd866ed1.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/brothers-in-arms-hour-of-heroes-vita/b95753caa9b0cb88dbbd8168130f85c78f0eaabe6da30e6ad8bba4b54c7f8794.png": "shot_02.png"
+  },
+  "attempted": [
+    "brothers-in-arms-hour-of-heroes-vita v0.1.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-11-29T21:27:16+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "PSVBIAHOH",
+    "name": "Brothers In Arms Hour of Heroes",
+    "search_title": "Brothers In Arms Hour of Heroes",
+    "version": "0.1",
+    "repo": "MetalSyntax/Brothers-In-Arms-Hour-of-Heroes-vita",
+    "tag": "v0.1",
+    "asset": "brothersinarmshourofheroes.vpk",
+    "url": "https://github.com/MetalSyntax/Brothers-In-Arms-Hour-of-Heroes-vita/releases/download/v0.1/brothersinarmshourofheroes.vpk",
+    "size": 3039059,
+    "sha256": "aa529c7042429f30e25ec6253b4291eb2b1f9d6ed4509dfb32f8ae63c23f307a",
+    "creator": "MetalSyntax"
+  }
+}
