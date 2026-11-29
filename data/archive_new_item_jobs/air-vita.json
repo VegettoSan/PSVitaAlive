@@ -1,0 +1,50 @@
+{
+  "app_id": "air-vita",
+  "identifier": "psvitaalive-air-vita",
+  "source_url": "https://github.com/hide1983/air-vita/releases/download/v1.01/AirVita.vpk",
+  "files": {
+    "air-vita v1.01.vpk": {
+      "size": 3550836,
+      "md5": "159aa526d91b2261aac931f7406113c1",
+      "sha256": "7d46f5d72f2fc107f5e0ea1e5b9df58807a728ad92e4eff33a88eeda2fd120ec"
+    },
+    "icon0.png": {
+      "size": 8052,
+      "md5": "3fcad55ee5743ca6d5d1529a1633af53",
+      "sha256": "194799192bbad9a319a05acf90536fd31a582e9fdce745a2389cbf06fa29d5a6"
+    },
+    "shot_01.png": {
+      "size": 13326,
+      "md5": "b4036f4dc3ae7df4bfb4f6672377f313",
+      "sha256": "1c7cde0895e732858bef8af8aa31fb6e107abb791791306664a1467875f28580"
+    },
+    "SOURCES.txt": {
+      "size": 619,
+      "md5": "a1eb1e6b76c125bd8f8157b17098bfd6",
+      "sha256": "569450f4cb3fe2be6e46dadd3afc8a1ad79d2a1adbd6671dd124fdf8d36fe886"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/air-vita/194799192bbad9a319a05acf90536fd31a582e9fdce745a2389cbf06fa29d5a6.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/air-vita/1c7cde0895e732858bef8af8aa31fb6e107abb791791306664a1467875f28580.png": "shot_01.png"
+  },
+  "attempted": [
+    "air-vita v1.01.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-11-29T23:30:32+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "AIRV00001",
+    "name": "AirVita",
+    "search_title": "AirVita",
+    "version": "1.01",
+    "repo": "hide1983/air-vita",
+    "tag": "v1.01",
+    "asset": "AirVita.vpk",
+    "url": "https://github.com/hide1983/air-vita/releases/download/v1.01/AirVita.vpk",
+    "size": 3550836,
+    "sha256": "7d46f5d72f2fc107f5e0ea1e5b9df58807a728ad92e4eff33a88eeda2fd120ec",
+    "creator": "hide1983"
+  }
+}
