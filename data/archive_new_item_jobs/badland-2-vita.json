@@ -1,0 +1,56 @@
+{
+  "app_id": "badland-2-vita",
+  "identifier": "psvitaalive-badland-2-vita",
+  "source_url": "https://github.com/MetalSyntax/Badland-2-vita/releases/download/v1.2.0/badland2.vpk",
+  "files": {
+    "badland-2-vita v1.2.0.vpk": {
+      "size": 1275357,
+      "md5": "52783517538addb532c1f417d20ee9eb",
+      "sha256": "a06d8ae718f9394185e1a4693d4775fb34f24172d2c2dbe8e505a8194d9ba557"
+    },
+    "icon0.png": {
+      "size": 7467,
+      "md5": "a0dff40b3a93e347a2cf3ca00a09a19f",
+      "sha256": "657437ad17aa2ec0be36ae3580a2dbed21e30c4ac0eb9bcb715b082e2d8812e5"
+    },
+    "shot_01.png": {
+      "size": 144818,
+      "md5": "02931645d0daf53643ec6e95c73e2fba",
+      "sha256": "0c6ae890add12285056f5ed025223b3a6120baf980787cf6d4170e9a65a3357f"
+    },
+    "shot_02.png": {
+      "size": 123303,
+      "md5": "ae66ef0760c60259c426f870deab9377",
+      "sha256": "e6949f5ec1d7d0967f9c34cd171b4fb78c6c9cebcfbca92fcc0c6eef5ecfdc7b"
+    },
+    "SOURCES.txt": {
+      "size": 837,
+      "md5": "378ed5666331ecf026d3db63af97a8c1",
+      "sha256": "afc8282a157a9a8115f517aaa0dedf396def608d16b0a8d8c56af84db1d5ae62"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/badland-2-vita/657437ad17aa2ec0be36ae3580a2dbed21e30c4ac0eb9bcb715b082e2d8812e5.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/badland-2-vita/0c6ae890add12285056f5ed025223b3a6120baf980787cf6d4170e9a65a3357f.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/badland-2-vita/e6949f5ec1d7d0967f9c34cd171b4fb78c6c9cebcfbca92fcc0c6eef5ecfdc7b.png": "shot_02.png"
+  },
+  "attempted": [
+    "badland-2-vita v1.2.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-11-29T21:19:16+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "PSVBL0002",
+    "name": "Badland 2",
+    "search_title": "Badland 2",
+    "version": "1.2.0",
+    "repo": "MetalSyntax/Badland-2-vita",
+    "tag": "v1.2.0",
+    "asset": "badland2.vpk",
+    "url": "https://github.com/MetalSyntax/Badland-2-vita/releases/download/v1.2.0/badland2.vpk",
+    "size": 1275357,
+    "sha256": "a06d8ae718f9394185e1a4693d4775fb34f24172d2c2dbe8e505a8194d9ba557",
+    "creator": "MetalSyntax"
+  }
+}
