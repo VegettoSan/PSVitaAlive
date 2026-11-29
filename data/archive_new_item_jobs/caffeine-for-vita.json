@@ -23,7 +23,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/caffeine-for-vita/8dc9bf2e1628f16ef8a7e0bc4c1dda74ecb757cd618c9788618328166c175841.png": "icon0.png"
   },
   "attempted": [
-    "caffeine-for-vita v1.0.1.vpk"
+    "caffeine-for-vita v1.0.1.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-11-29T23:33:59+00:00",
