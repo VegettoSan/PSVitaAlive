@@ -16,10 +16,10 @@
   "v": "0.1",
   "vd": "2026-11-20",
   "sz": 2906506,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/the-sims-medieval-ios-vita/c6104b8bd8a3fcb3a21cedede18311f457e744f4ccea511f2781959fe86bd658.png",
+  "ic": "https://archive.org/download/psvitaalive-the-sims-medieval-ios-vita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/the-sims-medieval-ios-vita/a7359628fdbcb3ddf696faafc6344532cec1c43309351d03e4b4042c79e922d9.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/the-sims-medieval-ios-vita/a59dd48e1f0bc1596565b568dcad838a3ed8537196df6fed3f2f54c8949a24de.png"
+    "https://archive.org/download/psvitaalive-the-sims-medieval-ios-vita/shot_01.png",
+    "https://archive.org/download/psvitaalive-the-sims-medieval-ios-vita/shot_02.png"
   ],
   "sn": "Orbit",
   "si": "gh:1463113851",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/MetalSyntax/The-Sims-Medieval-iOS-vita/releases/download/v0.1/simsmedieval.vpk",
+      "u": "https://archive.org/download/psvitaalive-the-sims-medieval-ios-vita/the-sims-medieval-ios-vita%20v0.1.vpk",
       "rec": true
     }
   ]
