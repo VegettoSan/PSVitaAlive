@@ -35,7 +35,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/real-soccer-2009-vita/aa43d7f6babb4ecd75ce52c850cdddf20bd322becbc03cd5e2a632412787aa87.png": "shot_02.png"
   },
   "attempted": [
-    "real-soccer-2009-vita v1.0.0.vpk"
+    "real-soccer-2009-vita v1.0.0.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-11-29T23:17:01+00:00",
