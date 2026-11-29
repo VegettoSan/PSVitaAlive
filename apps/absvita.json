@@ -1,0 +1,40 @@
+{
+  "id": "absvita",
+  "tid": "ABSV00001",
+  "n": "ABSvita",
+  "d": "Audiobook Shelf Client for Vita",
+  "ld": "An Audiobookshelf client for the PlayStation Vita. Stream your audiobooks from your own server, pick up where you left off, and keep your progress in sync with every other Audiobookshelf app.",
+  "aids": [
+    "darthtigerson"
+  ],
+  "cid": "media",
+  "sids": [
+    "audio"
+  ],
+  "req": "- You need a Vita with HENkaku/Ensō and VitaShell (https://github.com/TheOfficialFloW/VitaShell).\n- In VitaShell press SELECT to start the FTP server, and copy the file to ux0: (for",
+  "st": "Archive",
+  "v": "0.1.2",
+  "vd": "2026-10-11",
+  "sz": 1948819,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/absvita/ec4c23d615a29252ded4e283356cf49467984d4a5c956aba5a44bfa06749c371.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/absvita/4035c1d4b8ea78dae62013bc65b91bf3d7e6b0265b783086c81d6b8e76f988a8.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1413068460",
+  "su": "https://github.com/DarthTigerson/ABSvita",
+  "rp": "https://github.com/DarthTigerson/ABSvita/releases/tag/v0.1.2",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/DarthTigerson/ABSvita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/DarthTigerson/ABSvita/releases/download/v0.1.2/ABSvita.vpk",
+      "rec": true
+    }
+  ]
+}

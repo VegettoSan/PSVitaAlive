@@ -1,0 +1,40 @@
+{
+  "id": "nfsse",
+  "tid": "NFSSE0001",
+  "n": "The Need for Speed: Special Edition",
+  "d": "Native ports of The Need for Speed: Special Edition for Windows (64-bit), macOS, PlayStation 3 and PlayStation Vita, made by static recompilation of the original game program.",
+  "ld": "program by static recompilation and run natively, with no emulator or compatibility layer: Enhanced 3D at the display's resolution, a widescreen race, a longer draw distance, controllers with analog steering, force feedback, and network races between all of them on a local network. The downloads contain no game data: you need your own copy of the game.",
+  "aids": [
+    "buyukcaglar"
+  ],
+  "cid": "games",
+  "sids": [
+    "other"
+  ],
+  "req": "- The downloads contain no game data. You need your own copy of the game\n- The downloads contain no game data: you need your own copy of the game.\n- right way on mirrored tracks, and damaged files of the game copy are named",
+  "st": "Archive",
+  "v": "1.5.0",
+  "vd": "2026-11-29",
+  "sz": 3812315,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nfsse/ad954786bf217504481364464459f17dff987fe9c76bdc71837cf8eab95cf555.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nfsse/4f864c345f4b6beda365b1c5edd9f9a3393641cd7e484324f4e4ff74cf53862e.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1406368112",
+  "su": "https://github.com/Buyukcaglar/NFSSE",
+  "rp": "https://github.com/Buyukcaglar/NFSSE/releases/tag/v1.5.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/Buyukcaglar/NFSSE"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/Buyukcaglar/NFSSE/releases/download/v1.5.0/NFSSE-v1.5.0-PSVita-nodata.vpk",
+      "rec": true
+    }
+  ]
+}

@@ -7946,6 +7946,21 @@
     "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
   },
   {
+    "id": "buyukcaglar",
+    "n": "Onur Büyükçağlar",
+    "b": "Developer",
+    "av": "https://avatars.githubusercontent.com/u/4595315?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Buyukcaglar",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "onur-kuru",
     "n": "Onur Kuru",
     "av": "https://github.com/onurkuru.png",
@@ -10362,6 +10377,21 @@
       }
     ],
     "ic": "https://github.com/Wohlstand.png"
+  },
+  {
+    "id": "darthtigerson",
+    "n": "Thomas Bonnici",
+    "b": "Developer",
+    "av": "https://avatars.githubusercontent.com/u/109550180?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/DarthTigerson",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
   },
   {
     "id": "thp",

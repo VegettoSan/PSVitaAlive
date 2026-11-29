@@ -176,6 +176,46 @@
     "cl": "1.20: support for the updated higher-quality asset pack; assets must be regenerated. See the release page and preparation guide for the current pipeline."
   },
   {
+    "id": "nfsse",
+    "tid": "NFSSE0001",
+    "n": "The Need for Speed: Special Edition",
+    "d": "Native ports of The Need for Speed: Special Edition for Windows (64-bit), macOS, PlayStation 3 and PlayStation Vita, made by static recompilation of the original game program.",
+    "ld": "program by static recompilation and run natively, with no emulator or compatibility layer: Enhanced 3D at the display's resolution, a widescreen race, a longer draw distance, controllers with analog steering, force feedback, and network races between all of them on a local network. The downloads contain no game data: you need your own copy of the game.",
+    "aids": [
+      "buyukcaglar"
+    ],
+    "cid": "games",
+    "sids": [
+      "other"
+    ],
+    "req": "- The downloads contain no game data. You need your own copy of the game\n- The downloads contain no game data: you need your own copy of the game.\n- right way on mirrored tracks, and damaged files of the game copy are named",
+    "st": "Archive",
+    "v": "1.5.0",
+    "vd": "2026-11-29",
+    "sz": 3812315,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nfsse/ad954786bf217504481364464459f17dff987fe9c76bdc71837cf8eab95cf555.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nfsse/4f864c345f4b6beda365b1c5edd9f9a3393641cd7e484324f4e4ff74cf53862e.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1406368112",
+    "su": "https://github.com/Buyukcaglar/NFSSE",
+    "rp": "https://github.com/Buyukcaglar/NFSSE/releases/tag/v1.5.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Buyukcaglar/NFSSE"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Buyukcaglar/NFSSE/releases/download/v1.5.0/NFSSE-v1.5.0-PSVita-nodata.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "super-mario-galaxy",
     "tid": "SMGV00001",
     "n": "Super Mario Galaxy",
@@ -10973,6 +11013,46 @@
     "su": "https://github.com/jimbob4000/RetroFlow-Launcher",
     "rp": "https://github.com/jimbob4000/RetroFlow-Launcher/releases",
     "ua": "2026-08-13T15:34:48.332588+00:00"
+  },
+  {
+    "id": "absvita",
+    "tid": "ABSV00001",
+    "n": "ABSvita",
+    "d": "Audiobook Shelf Client for Vita",
+    "ld": "An Audiobookshelf client for the PlayStation Vita. Stream your audiobooks from your own server, pick up where you left off, and keep your progress in sync with every other Audiobookshelf app.",
+    "aids": [
+      "darthtigerson"
+    ],
+    "cid": "media",
+    "sids": [
+      "audio"
+    ],
+    "req": "- You need a Vita with HENkaku/Ensō and VitaShell (https://github.com/TheOfficialFloW/VitaShell).\n- In VitaShell press SELECT to start the FTP server, and copy the file to ux0: (for",
+    "st": "Archive",
+    "v": "0.1.2",
+    "vd": "2026-10-11",
+    "sz": 1948819,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/absvita/ec4c23d615a29252ded4e283356cf49467984d4a5c956aba5a44bfa06749c371.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/absvita/4035c1d4b8ea78dae62013bc65b91bf3d7e6b0265b783086c81d6b8e76f988a8.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1413068460",
+    "su": "https://github.com/DarthTigerson/ABSvita",
+    "rp": "https://github.com/DarthTigerson/ABSvita/releases/tag/v0.1.2",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/DarthTigerson/ABSvita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/DarthTigerson/ABSvita/releases/download/v0.1.2/ABSvita.vpk",
+        "rec": true
+      }
+    ]
   },
   {
     "id": "castle-of-illusion",
