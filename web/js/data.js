@@ -57,6 +57,44 @@ async function loadJSON(path) {
 /**
  * Carga los tres catálogos generados por VitaHub.
  */
+/**
+ * RAW main can still be stale behind a CDN even with a cache-buster.
+ * Resolve the current main commit only on a detail lookup miss. Fetch
+ * the same three canonical generated files from that immutable snapshot.
+ * No API requests on the normal successful path.
+ */
+async function refreshVitaHubDataFromMain() {
+    const response = await fetch(
+        "https://api.github.com/repos/VegettoSan/PSVitaAlive/commits/main",
+        { cache: "no-store", headers: { Accept: "application/vnd.github+json" } }
+    );
+    if (!response.ok) {
+        throw new Error("Could not resolve current catalog revision: " + response.status);
+    }
+    const revision = (await response.json()).sha;
+    if (typeof revision !== "string" || !/^[a-f0-9]{40}$/i.test(revision)) {
+        throw new Error("Invalid current catalog revision");
+    }
+    const base = "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/" + revision;
+    const [catalog, authors, categories] = await Promise.all(
+        ["catalog.json", "authors.json", "categories.json"].map(name => loadJSON(base + "/" + name))
+    );
+    if (![catalog, authors, categories].every(Array.isArray)) {
+        throw new Error("Invalid catalog snapshot");
+    }
+    // Commit atomically: never mix one revision's app with another's metadata.
+    Object.assign(VitaHubData, { catalog, authors, categories, loaded: true });
+    return VitaHubData;
+}
+
+async function findCurrentAppByTitleId(titleId) {
+    await loadVitaHubData();
+    const initial = getAppByTitleId(titleId);
+    if (initial) return initial;
+    await refreshVitaHubDataFromMain();
+    return getAppByTitleId(titleId);
+}
+
 async function loadVitaHubData() {
     if (VitaHubData.loaded) {
         return VitaHubData;
