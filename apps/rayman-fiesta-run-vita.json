@@ -16,10 +16,10 @@
   "v": "0.1",
   "vd": "2026-11-12",
   "sz": 2009077,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rayman-fiesta-run-vita/7ef56ec84e0d2f8bc75728660f6e06023310222cd356033c57f660a174d81d2b.png",
+  "ic": "https://archive.org/download/psvitaalive-rayman-fiesta-run-vita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rayman-fiesta-run-vita/876b5d31fd263254614584c9bffb9f24008df7a3d55e091a65cf9449933ed290.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rayman-fiesta-run-vita/af44532e891c037111c70c1b7b8b343eda5daccc8b4ff297adebc9e313b34ed6.png"
+    "https://archive.org/download/psvitaalive-rayman-fiesta-run-vita/shot_01.png",
+    "https://archive.org/download/psvitaalive-rayman-fiesta-run-vita/shot_02.png"
   ],
   "sn": "Orbit",
   "si": "gh:1454637046",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/MetalSyntax/Rayman-Fiesta-Run-vita/releases/download/v0.1/raymanfiesta.vpk",
+      "u": "https://archive.org/download/psvitaalive-rayman-fiesta-run-vita/rayman-fiesta-run-vita%20v0.1.vpk",
       "rec": true
     }
   ]
