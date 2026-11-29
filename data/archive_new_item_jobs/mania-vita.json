@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mania-vita/5fd55f31f1fd3e5a9e633c56ce78dfe3c9e47def404b3ba02d00350cf8356541.png": "shot_01.png"
   },
   "attempted": [
-    "mania-vita v1.1.0.vpk"
+    "mania-vita v1.1.0.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-11-29T19:49:53+00:00",
