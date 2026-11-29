@@ -35,7 +35,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/hero-of-sparta-ii-vita/5cb118989ebdbf4a63472c2d09f83797a477e9732109583abf6ad308f6d0bbda.png": "shot_02.png"
   },
   "attempted": [
-    "hero-of-sparta-ii-vita v1.0.0.vpk"
+    "hero-of-sparta-ii-vita v1.0.0.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-11-29T22:51:03+00:00",
