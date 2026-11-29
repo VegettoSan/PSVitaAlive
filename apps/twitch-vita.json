@@ -16,10 +16,10 @@
   "v": "twitch",
   "vd": "2026-11-19",
   "sz": 4589511,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/twitch-vita/2dc1c997d1ac6ac3cc4382a60ad390e1f2c58f9ec5a5e29325b919c522a9b277.png",
+  "ic": "https://archive.org/download/psvitaalive-twitch-vita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/twitch-vita/ef7238a21dca42453c57daabb74a1b425b7abb0e26f4b123fc94b0ae3fcf079b.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/twitch-vita/4f9547a1ce98cb71c84db4cf15d3088a7dc3f8d3302f9c4141a8f7769d150f16.png"
+    "https://archive.org/download/psvitaalive-twitch-vita/shot_01.png",
+    "https://archive.org/download/psvitaalive-twitch-vita/shot_02.png"
   ],
   "sn": "Orbit",
   "si": "gh:1463668244",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/xbnjx/twitch_vita/releases/download/twitch/Twitch.vpk",
+      "u": "https://archive.org/download/psvitaalive-twitch-vita/twitch-vita%20twitch--e32ac33fa53a3db6ed281b92.vpk",
       "rec": true
     }
   ]
