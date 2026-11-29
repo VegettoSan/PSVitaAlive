@@ -16,9 +16,9 @@
   "v": "2.0.1",
   "vd": "2026-11-15",
   "sz": 1522777,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-slims-editor/2def6a146fcc353690c4c4015200aa41a36c985454f220ecdc273475782e3a17.png",
+  "ic": "https://archive.org/download/psvitaalive-vita-slims-editor/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-slims-editor/2def6a146fcc353690c4c4015200aa41a36c985454f220ecdc273475782e3a17.png"
+    "https://archive.org/download/psvitaalive-vita-slims-editor/icon0.png"
   ],
   "sn": "Orbit",
   "si": "gh:1127743529",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/myname24/vita-slims-editor/releases/download/V2.0.1/vitaslimseditor.vpk",
+      "u": "https://archive.org/download/psvitaalive-vita-slims-editor/vita-slims-editor%20v2.0.1.vpk",
       "rec": true
     }
   ]
