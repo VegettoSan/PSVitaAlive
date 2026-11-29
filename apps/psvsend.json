@@ -17,9 +17,9 @@
   "v": "2.9.0",
   "vd": "2026-11-24",
   "sz": 43092517,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/psvsend/751708431ab7ba9bf8cb38296a3d79464de0e96698afbdeca1b78ae19a7162d1.png",
+  "ic": "https://archive.org/download/psvitaalive-psvsend/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/psvsend/5ffe50086754b2e4dd339bd8616589dc49a93606505f2ade58d6c485db419b7c.png"
+    "https://archive.org/download/psvitaalive-psvsend/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:1353487573",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/LinuxMint-User/PSVSend/releases/download/v2.9.0/psvsend.vpk",
+      "u": "https://archive.org/download/psvitaalive-psvsend/psvsend%20v2.9.0.vpk",
       "rec": true
     }
   ]
