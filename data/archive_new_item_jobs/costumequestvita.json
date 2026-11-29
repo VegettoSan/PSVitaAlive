@@ -35,7 +35,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/costumequestvita/c90c401f76bda0dc9b84bd224bade82751649ebdd5f20b1ef2ee5a8e6c559243.png": "shot_02.png"
   },
   "attempted": [
-    "costumequestvita v1.01.vpk"
+    "costumequestvita v1.01.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-11-29T22:34:25+00:00",
