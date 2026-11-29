@@ -16,10 +16,10 @@
   "v": "1.2.0",
   "vd": "2026-11-06",
   "sz": 1275357,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/badland-2-vita/657437ad17aa2ec0be36ae3580a2dbed21e30c4ac0eb9bcb715b082e2d8812e5.png",
+  "ic": "https://archive.org/download/psvitaalive-badland-2-vita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/badland-2-vita/0c6ae890add12285056f5ed025223b3a6120baf980787cf6d4170e9a65a3357f.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/badland-2-vita/e6949f5ec1d7d0967f9c34cd171b4fb78c6c9cebcfbca92fcc0c6eef5ecfdc7b.png"
+    "https://archive.org/download/psvitaalive-badland-2-vita/shot_01.png",
+    "https://archive.org/download/psvitaalive-badland-2-vita/shot_02.png"
   ],
   "sn": "Orbit",
   "si": "gh:1419957660",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/MetalSyntax/Badland-2-vita/releases/download/v1.2.0/badland2.vpk",
+      "u": "https://archive.org/download/psvitaalive-badland-2-vita/badland-2-vita%20v1.2.0.vpk",
       "rec": true
     }
   ]
