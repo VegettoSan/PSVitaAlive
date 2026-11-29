@@ -36,6 +36,50 @@ class ImportTests(unittest.TestCase):
         self.release={"draft":False,"prerelease":False,"tag_name":"v1.0",
                       "published_at":"2020-01-01T00:00:00Z","assets":[self.asset]}
 
+    def test_automatic_policy_allows_ten_but_keeps_hard_bounds(self):
+        for new, checks in ((1, 1), (5, 20), (10, 20), (10, 30)):
+            imp.validate_automatic_limits({"max_new": new, "max_checks": checks})
+        for new, checks in ((0, 20), (11, 20), (10, 9), (10, 31),
+                            (True, 20), (10, True), ("10", 20), (10, None)):
+            with self.subTest(new=new, checks=checks):
+                with self.assertRaises(ValueError):
+                    imp.validate_automatic_limits({"max_new": new, "max_checks": checks})
+
+    def test_automatic_batch_leaves_unprocessed_candidates_for_next_run(self):
+        # Exercise the real import loop, not just its policy validator.
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            policy_path = root / imp.POLICY
+            policy_path.parent.mkdir(parents=True)
+            policy_path.write_text(json.dumps({"schema_version": 1, "approved": [],
+                "automatic": {"enabled": True, "max_new": 10, "max_checks": 20}}))
+            (root / "registry").mkdir()
+            (root / "registry/retired_ids.json").write_text("{}")
+            keys = [f"gh:{100+i}" for i in range(21)]
+            inventory = {key: {} for key in keys}
+            published = set()
+            def eligible(*args, **kwargs):
+                return [(key, {}, {}) for key in keys if key not in published]
+            def spec(root, row, *args):
+                return {"key": row[0]}, None
+            def stage(root, spec, *args):
+                published.add(spec["key"])
+                return True
+            with patch.object(imp, "ROOT", root), \
+                 patch("sys.argv", ["import_orbit_discoveries", "--stage"]), \
+                 patch.object(imp, "resolve_orbit_revision", return_value="a"*40), \
+                 patch.object(imp, "read_orbit_json", side_effect=lambda rev, name, *args:
+                              inventory if name == "candidates.json" else {}), \
+                 patch.object(imp.auto, "canonical_records", return_value=[]), \
+                 patch.object(imp.auto, "eligible_rows", side_effect=eligible), \
+                 patch.object(imp.auto, "prepared_priority", return_value=True), \
+                 patch.object(imp.auto, "is_deferred", return_value=False), \
+                 patch.object(imp.auto, "automatic_spec", side_effect=spec), \
+                 patch.object(imp, "stage_one", side_effect=stage):
+                for count in (10, 20, 21, 21):
+                    self.assertEqual(imp.main(), 0)
+                    self.assertEqual(len(published), count)
+
     def test_orbit_snapshot_pins_both_files(self):
         sha = "a"*40
         raw = b'{"schema_version":1}'
