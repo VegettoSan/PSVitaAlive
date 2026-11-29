@@ -16,9 +16,9 @@
   "v": "1.5.0",
   "vd": "2026-11-29",
   "sz": 3812315,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nfsse/ad954786bf217504481364464459f17dff987fe9c76bdc71837cf8eab95cf555.png",
+  "ic": "https://archive.org/download/psvitaalive-nfsse/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nfsse/4f864c345f4b6beda365b1c5edd9f9a3393641cd7e484324f4e4ff74cf53862e.png"
+    "https://archive.org/download/psvitaalive-nfsse/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:1406368112",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/Buyukcaglar/NFSSE/releases/download/v1.5.0/NFSSE-v1.5.0-PSVita-nodata.vpk",
+      "u": "https://archive.org/download/psvitaalive-nfsse/nfsse%20v1.5.0.vpk",
       "rec": true
     }
   ]
