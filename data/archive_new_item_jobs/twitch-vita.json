@@ -36,7 +36,8 @@
   },
   "attempted": [
     "twitch-vita twitch--e32ac33fa53a3db6ed281b92.vpk",
-    "icon0.png"
+    "icon0.png",
+    "shot_01.png"
   ],
   "status": "CREATING",
   "created_at": "2026-11-29T19:54:06+00:00",
