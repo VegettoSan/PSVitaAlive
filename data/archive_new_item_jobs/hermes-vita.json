@@ -23,7 +23,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/hermes-vita/d7e109f41658231d04ca827d71e7ec1ab12d89a0332c365ff7c8afec10fac0ca.png": "icon0.png"
   },
   "attempted": [
-    "hermes-vita v1.0.0.vpk"
+    "hermes-vita v1.0.0.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-11-29T19:46:19+00:00",
