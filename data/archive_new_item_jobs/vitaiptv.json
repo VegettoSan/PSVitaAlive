@@ -1,0 +1,50 @@
+{
+  "app_id": "vitaiptv",
+  "identifier": "psvitaalive-vitaiptv",
+  "source_url": "https://github.com/emrhky/VitaIPTV/releases/download/v1.2.0/VitaIPTV.vpk",
+  "files": {
+    "vitaiptv v1.2.0.vpk": {
+      "size": 1939948,
+      "md5": "2b9f9ecb992e701ebb6d1c6ff40bc554",
+      "sha256": "c913fc5fc68de85ec631dc89c6cc5cc140cac60cc9a0741763d0e65d35861808"
+    },
+    "icon0.png": {
+      "size": 6640,
+      "md5": "132d3a962ecaedea534040171a406847",
+      "sha256": "c0b15b1bc49d4e893ff5d91f86062735428d7740c3abba0f72af71f757563e55"
+    },
+    "shot_01.png": {
+      "size": 39684,
+      "md5": "f06fcb4aaa90a4cf6d68a22efe8b4020",
+      "sha256": "7ebdcf7ade1f78a68dc74d8c5d9928f51295b2d5ccc68e04902ec5e06fd633ad"
+    },
+    "SOURCES.txt": {
+      "size": 617,
+      "md5": "ad57d38bbbecff91b45229cb43b58bfb",
+      "sha256": "a0f87f293a921beaecdbd08a9da4eceb0b86bc2c376da47e9c6947a8317ba423"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitaiptv/c0b15b1bc49d4e893ff5d91f86062735428d7740c3abba0f72af71f757563e55.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitaiptv/7ebdcf7ade1f78a68dc74d8c5d9928f51295b2d5ccc68e04902ec5e06fd633ad.png": "shot_01.png"
+  },
+  "attempted": [
+    "vitaiptv v1.2.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-11-29T20:56:08+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "VIPTV0001",
+    "name": "Vita IPTV",
+    "search_title": "Vita IPTV",
+    "version": "1.2.0",
+    "repo": "emrhky/VitaIPTV",
+    "tag": "v1.2.0",
+    "asset": "VitaIPTV.vpk",
+    "url": "https://github.com/emrhky/VitaIPTV/releases/download/v1.2.0/VitaIPTV.vpk",
+    "size": 1939948,
+    "sha256": "c913fc5fc68de85ec631dc89c6cc5cc140cac60cc9a0741763d0e65d35861808",
+    "creator": "emrhky"
+  }
+}
