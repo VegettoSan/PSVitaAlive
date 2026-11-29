@@ -2647,6 +2647,21 @@
     "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
   },
   {
+    "id": "lokidsx",
+    "n": "Dmitriy Sikan",
+    "b": "Developer",
+    "av": "https://avatars.githubusercontent.com/u/102375969?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/LokiDSx",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "dogo6647",
     "n": "Dogo6647",
     "av": "https://github.com/ScratchEverywhere.png",

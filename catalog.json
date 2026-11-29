@@ -252,6 +252,46 @@
     ]
   },
   {
+    "id": "ratchet-clankclonevita",
+    "tid": "RACH00001",
+    "n": "Ratchet and Clank - Clone Home",
+    "d": "Native PS Vita port of Ratchet & Clank: Clone Home (unreleased J2ME prototype): vita2d, SceCtrl, SDL2_mixer. Not an emulator; bring your own RP1-RP3 game data.",
+    "ld": "A **native PS Vita port** of *Ratchet & Clank: Clone Home*, the unreleased \"Ratchet and Clank 2\" J2ME prototype (240x320).",
+    "aids": [
+      "lokidsx"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- Copy the VPK to the memory card and install it with VitaShell (X).\n- Add your own game data: unpack the Clone Home jar and copy RP1, RP2 and RP3 into ux0:data/CloneHome/data/. A .jar is a zip, so any unarchiver can read it.\n- Requires a Vita on 3.60–3.74 with HENkaku/Enso.",
+    "st": "Archive",
+    "v": "ita-v1.0.0",
+    "vd": "2026-11-28",
+    "sz": 2686211,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ratchet-clankclonevita/35f007d7277f5fbc3b71f17f270422eb4b8a5ae9eb83195e5cff1503eb3631b2.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ratchet-clankclonevita/3f70cf27edaf522b5dc3cba943fa5b6e8aabdae366ceccde11730cb443e0ba58.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1475967422",
+    "su": "https://github.com/LokiDSx/Ratchet-ClankCloneVITA",
+    "rp": "https://github.com/LokiDSx/Ratchet-ClankCloneVITA/releases/tag/vita-v1.0.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/LokiDSx/Ratchet-ClankCloneVITA"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/LokiDSx/Ratchet-ClankCloneVITA/releases/download/vita-v1.0.0/ratchet-clone-vita-v1.0.0.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "stspsvita",
     "tid": "STSV00001",
     "n": "STSPSVITA",
