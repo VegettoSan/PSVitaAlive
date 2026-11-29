@@ -60,6 +60,47 @@
     "ua": "2026-08-13T15:34:48.346042+00:00"
   },
   {
+    "id": "dqiv-vita",
+    "tid": "DQIVN0001",
+    "n": "Dragon Quest IV",
+    "d": "Dragon Quest IV (Android) native Unity-free port for PS Vita",
+    "ld": "A port of *Dragon Quest IV: Chapters of the Chosen (Android)* for the **PlayStation Vita**, based on the original ARMv7 game. Like FF3 Vita and FF6 Vita, it loads the Android game files instead of including them in the download. Everything the Unity engine did is reimplemented natively. You'll need your own copy of the game.",
+    "aids": [
+      "frangarcj"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- A port of Dragon Quest IV: Chapters of the Chosen (Android) for the PlayStation Vita, based on the original ARMv7 game. Like FF3 Vita (https://github.com/frangarcj/ff3_vita) and FF6 Vita (https://github.com/frangarcj/ff6_vita), it loads the Android game files instead of including them in the download. Everything the Unity engine did is reimplemented natively. You'll need your own copy of the game.\n- Install kubridge (https://github.com/bythos14/kubridge/releases/) and FdFix (https://github.com/TheOfficialFloW/FdFix/releases/) in your Vita's active taiHEN plugins folder. Add them under KERNEL in config.txt, adjusting the paths if necessary:\n- Note: If you already use rePatch, don't install FdFix.\n- Copy the contents of the converted folder to ux0:data/dqiv/ on your Vita. It's about 380 MB in total.",
+    "st": "Archive",
+    "v": "1.0.0",
+    "vd": "2026-11-29",
+    "sz": 1554246,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dqiv-vita/23b0d78942b4b0e49bac2bbafd78f56bd79377aa2932f9fe96c9b34a36d39fe2.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dqiv-vita/7903fe4a433cde15f6f0e3d22ef15637591e3ff73836a86a3ea1706eb18fe3ae.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dqiv-vita/834fc0b8f8e63604aedf36180f4e66b6541f0849479bbca997ab09e8a851569c.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1441049745",
+    "su": "https://github.com/frangarcj/dqiv_vita",
+    "rp": "https://github.com/frangarcj/dqiv_vita/releases/tag/v1.0.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/frangarcj/dqiv_vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/frangarcj/dqiv_vita/releases/download/v1.0.0/dqivn.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "manhunt",
     "tid": "MHRE00001",
     "n": "Manhunt",
@@ -193,9 +234,9 @@
     "v": "1.5.0",
     "vd": "2026-11-29",
     "sz": 3812315,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nfsse/ad954786bf217504481364464459f17dff987fe9c76bdc71837cf8eab95cf555.png",
+    "ic": "https://archive.org/download/psvitaalive-nfsse/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nfsse/4f864c345f4b6beda365b1c5edd9f9a3393641cd7e484324f4e4ff74cf53862e.png"
+      "https://archive.org/download/psvitaalive-nfsse/shot_01.png"
     ],
     "sn": "Orbit",
     "si": "gh:1406368112",
@@ -210,7 +251,48 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Buyukcaglar/NFSSE/releases/download/v1.5.0/NFSSE-v1.5.0-PSVita-nodata.vpk",
+        "u": "https://archive.org/download/psvitaalive-nfsse/nfsse%20v1.5.0.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "reckless-racing-2-android-port-for-psvita",
+    "tid": "RRCK20001",
+    "n": "Reckless Racing 2",
+    "d": "A port for PSVita of the Android Version of the Game Reckless Racing 2",
+    "ld": "A port of the Android version of **Reckless Racing 2** (Polarbit, \"Fuse\" engine) to the PlayStation Vita.",
+    "aids": [
+      "giancaldo"
+    ],
+    "cid": "ports",
+    "sids": [
+      "racing"
+    ],
+    "req": "- ⚠️ This repository contains no game files. You need your own legal copy\n- On the Vita (HENkaku / Ensō, with VitaShell):\n- kubridge (https://github.com/bythos14/kubridge/releases): kubridge.skprx,\n- added to the KERNEL section of ur0:tai/config.txt\n- firmware, for example with ShaRKBR33D) in ur0:data/libshacccg.suprx\n- (or ur0:data/external/libshacccg.suprx)\n- main.103.com.polarbit.RecklessRacing2.obb, the game data file\n- \"kubridge.skprx is not installed\": install kubridge and restart the Vita.",
+    "st": "Archive",
+    "v": "PK",
+    "vd": "2026-11-29",
+    "sz": 2409924,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/reckless-racing-2-android-port-for-psvita/3f6cf3e2ad6170b26019342e7501c29cecbc221572b79d4de15f1a168c6dabc7.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/reckless-racing-2-android-port-for-psvita/30ab53d41ab93c5d6443aa289f3ed2dfa72537097b4971126936c977d4a0353e.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/reckless-racing-2-android-port-for-psvita/4a734d4e7d9b76110da9952c1efd9b5ea8fdc7787dd47714c4c742da4b808202.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1477010494",
+    "su": "https://github.com/Giancaldo/Reckless-Racing-2---Android-Port-for-PSVita",
+    "rp": "https://github.com/Giancaldo/Reckless-Racing-2---Android-Port-for-PSVita/releases/tag/VPK",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Giancaldo/Reckless-Racing-2---Android-Port-for-PSVita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Giancaldo/Reckless-Racing-2---Android-Port-for-PSVita/releases/download/VPK/reckless_racing_2-latest.vpk",
         "rec": true
       }
     ]
@@ -1034,6 +1116,47 @@
     ]
   },
   {
+    "id": "brothers-in-arms-hour-of-heroes-vita",
+    "tid": "PSVBIAHOH",
+    "n": "Brothers In Arms Hour of Heroes",
+    "d": "Brothers In Arms: Hour of Heroes (iOS) port for PS Vita — native Mach-O loader",
+    "ld": "Brothers In Arms: Hour of Heroes · PS Vita Port",
+    "aids": [
+      "metalsyntax"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- Enso 3.60/3.65, kubridge in ur0:tai/config.txt (KERNEL section), and libshacccg.suprx in ur0:data/.\n- Game files: a decrypted Brothers In Arms: Hour of Heroes 1.3.1 IPA (cryptid 0). Clone the repo, extract Payload/<App>.app/ (the executable is BIA), link it as game_app and run:\n- Copy ux0_data/brothersinarmshourofheroes/ to ux0:data/brothersinarmshourofheroes/ on the Vita (game_app/, rebase.bin). controls.txt, options.txt, saves/ and logs/ are created automatically.\n- libshacccg.suprx (https://github.com/Rinnegatamante/ShaRKBR33D/releases/latest) installed in ur0:data/ (extract it with ShaRKBR33D).\n- Copy to the Vita: copy ux0_data/brothersinarmshourofheroes/ to ux0:data/brothersinarmshourofheroes/ (game_app/, rebase.bin). controls.txt, options.txt, saves/ and logs/ are created automatically.\n- This software does NOT contain original game code, binaries, copyrighted graphics, or game assets. The authors do not promote or condone piracy in any way. To play, you must provide your own legally obtained, decrypted copy of the iOS .ipa.\n- Game files are never distributed. You always need your own legally obtained copy of the game.",
+    "st": "Archive",
+    "v": "0.1",
+    "vd": "2026-11-25",
+    "sz": 3039059,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/brothers-in-arms-hour-of-heroes-vita/4ab5f17b899164e3a60e00b00331b1076357026b70a84741853366bbbcbf293b.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/brothers-in-arms-hour-of-heroes-vita/b521349125a18f4145062e38409d6783faeec1ccabf71c79763ceaa9fd866ed1.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/brothers-in-arms-hour-of-heroes-vita/b95753caa9b0cb88dbbd8168130f85c78f0eaabe6da30e6ad8bba4b54c7f8794.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1471855507",
+    "su": "https://github.com/MetalSyntax/Brothers-In-Arms-Hour-of-Heroes-vita",
+    "rp": "https://github.com/MetalSyntax/Brothers-In-Arms-Hour-of-Heroes-vita/releases/tag/v0.1",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/MetalSyntax/Brothers-In-Arms-Hour-of-Heroes-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/MetalSyntax/Brothers-In-Arms-Hour-of-Heroes-vita/releases/download/v0.1/brothersinarmshourofheroes.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "gits-sac-first-assault",
     "tid": "GITS00001",
     "n": "GITS: SAC First Assault",
@@ -1295,10 +1418,10 @@
     "v": "0.9.2",
     "vd": "2026-11-25",
     "sz": 1693500,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/poke-survivors-vita/04226331eb181f79cce750a0e8c7b18540773096ba44b414509fe4651a5a9ea3.png",
+    "ic": "https://archive.org/download/psvitaalive-poke-survivors-vita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/poke-survivors-vita/deb420b60914a310779a845123b175130c9c9b5ce38adedc13356c9ac7538b64.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/poke-survivors-vita/9f04edd13ee05b7b0c75610256b7b1e6d99c3b7721cb274660f0384112264c30.png"
+      "https://archive.org/download/psvitaalive-poke-survivors-vita/shot_01.png",
+      "https://archive.org/download/psvitaalive-poke-survivors-vita/shot_02.png"
     ],
     "sn": "Orbit",
     "si": "gh:1468401381",
@@ -1313,7 +1436,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Eurycake/poke-survivors-vita/releases/download/v0.9.2/poke-survivors.vita.vpk",
+        "u": "https://archive.org/download/psvitaalive-poke-survivors-vita/poke-survivors-vita%20v0.9.2.vpk",
         "rec": true
       }
     ]
@@ -1781,9 +1904,9 @@
     "v": "2.9.0",
     "vd": "2026-11-24",
     "sz": 43092517,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/psvsend/751708431ab7ba9bf8cb38296a3d79464de0e96698afbdeca1b78ae19a7162d1.png",
+    "ic": "https://archive.org/download/psvitaalive-psvsend/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/psvsend/5ffe50086754b2e4dd339bd8616589dc49a93606505f2ade58d6c485db419b7c.png"
+      "https://archive.org/download/psvitaalive-psvsend/shot_01.png"
     ],
     "sn": "Orbit",
     "si": "gh:1353487573",
@@ -1798,7 +1921,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/LinuxMint-User/PSVSend/releases/download/v2.9.0/psvsend.vpk",
+        "u": "https://archive.org/download/psvitaalive-psvsend/psvsend%20v2.9.0.vpk",
         "rec": true
       }
     ]
@@ -2187,9 +2310,9 @@
     "v": "0.40.06",
     "vd": "2026-11-23",
     "sz": 41164296,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitaplane/6cfc640d42c19e3b2894f1a539587a66b50b9c43dfde9394bc8d584d5b57631e.png",
+    "ic": "https://archive.org/download/psvitaalive-vitaplane/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitaplane/6cfc640d42c19e3b2894f1a539587a66b50b9c43dfde9394bc8d584d5b57631e.png"
+      "https://archive.org/download/psvitaalive-vitaplane/icon0.png"
     ],
     "sn": "Orbit",
     "si": "gh:1386107341",
@@ -2204,7 +2327,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/ing156/VitaPlane/releases/download/v0.40.06/VitaPlane-0.40.06.vpk",
+        "u": "https://archive.org/download/psvitaalive-vitaplane/vitaplane%20v0.40.06.vpk",
         "rec": true
       }
     ]
@@ -3257,9 +3380,9 @@
     "v": "1.2.0",
     "vd": "2026-11-19",
     "sz": 1939948,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitaiptv/c0b15b1bc49d4e893ff5d91f86062735428d7740c3abba0f72af71f757563e55.png",
+    "ic": "https://archive.org/download/psvitaalive-vitaiptv/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitaiptv/7ebdcf7ade1f78a68dc74d8c5d9928f51295b2d5ccc68e04902ec5e06fd633ad.png"
+      "https://archive.org/download/psvitaalive-vitaiptv/shot_01.png"
     ],
     "sn": "Orbit",
     "si": "gh:1404569110",
@@ -3274,7 +3397,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/emrhky/VitaIPTV/releases/download/v1.2.0/VitaIPTV.vpk",
+        "u": "https://archive.org/download/psvitaalive-vitaiptv/vitaiptv%20v1.2.0.vpk",
         "rec": true
       }
     ]
@@ -4467,9 +4590,9 @@
     "v": "b123",
     "vd": "2026-11-15",
     "sz": 43763397,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/stepmania-psvita/5c5f19e6b2554db06984eced1bef4a3c40848b275039fd86328b0b0c8bcc02b8.png",
+    "ic": "https://archive.org/download/psvitaalive-stepmania-psvita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/stepmania-psvita/53d2a448c2593eee42bc0ac5429ae38d792e08d9a1e2611ff3f26df03a87b4b0.png"
+      "https://archive.org/download/psvitaalive-stepmania-psvita/shot_01.png"
     ],
     "sn": "Orbit",
     "si": "gh:1412861960",
@@ -4484,7 +4607,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/LuckyI13I/stepmania-psvita/releases/download/b123/StepMania5-Vita50-b123.vpk",
+        "u": "https://archive.org/download/psvitaalive-stepmania-psvita/stepmania-psvita%20b123--60bcad77c43c4ab9840d8aa4.vpk",
         "rec": true
       }
     ]
@@ -4549,9 +4672,9 @@
     "v": "2.0.1",
     "vd": "2026-11-15",
     "sz": 1522777,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-slims-editor/2def6a146fcc353690c4c4015200aa41a36c985454f220ecdc273475782e3a17.png",
+    "ic": "https://archive.org/download/psvitaalive-vita-slims-editor/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-slims-editor/2def6a146fcc353690c4c4015200aa41a36c985454f220ecdc273475782e3a17.png"
+      "https://archive.org/download/psvitaalive-vita-slims-editor/icon0.png"
     ],
     "sn": "Orbit",
     "si": "gh:1127743529",
@@ -4566,7 +4689,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/myname24/vita-slims-editor/releases/download/V2.0.1/vitaslimseditor.vpk",
+        "u": "https://archive.org/download/psvitaalive-vita-slims-editor/vita-slims-editor%20v2.0.1.vpk",
         "rec": true
       }
     ]
@@ -5683,6 +5806,47 @@
     "ua": "2026-08-13T15:34"
   },
   {
+    "id": "blades-of-fury-vita",
+    "tid": "PSVBOF001",
+    "n": "Blades of Fury",
+    "d": "iOS to PS Vita port of Blades of Fury of Gameloft",
+    "ld": "This port directly loads and executes the original ARMv6 32-bit Mach-O executable on the PlayStation Vita's ARM Cortex-A9 processor, bridging iOS system frameworks (UIKit, CoreFoundation, OpenGLES 1.1, OpenAL) through custom translation layers. The original iOS version is **1.1.3** (`Blades of Fury_v.1.1.3.ipa`, executable `BladesOfFury`).",
+    "aids": [
+      "metalsyntax"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- Install bladesoffury.vpk with VitaShell. Game data setup is unchanged from v1.0.0 (see README).\n- kubridge.skprx (v0.8.1 or higher): Required for user-memory dynamic mapping (kuKernelAllocMemBlock).\n- This software does NOT contain original game code, binaries, copyrighted graphics, or game assets. The authors do not promote or condone piracy in any way. To play, you must provide your own legally obtained, decrypted copy of the iOS .ipa.\n- Game files are never distributed. You always need your own legally obtained copy of the game.",
+    "st": "Archive",
+    "v": "1.1.0",
+    "vd": "2026-11-11",
+    "sz": 3452864,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/blades-of-fury-vita/fc76dfc6621a4d2eebeedfe4a7c37b116d14d2ca56e12897eddda261d6435785.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/blades-of-fury-vita/0637deb72939501d0b63e6a23d58ca95c860dae9f9e8b226dea30c71b0748964.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/blades-of-fury-vita/c3dac71ba09b22283ff2df2b50f12656e36b7cd666920222c47efbf042a29d62.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1426476504",
+    "su": "https://github.com/MetalSyntax/Blades-of-Fury-vita",
+    "rp": "https://github.com/MetalSyntax/Blades-of-Fury-vita/releases/tag/v1.1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/MetalSyntax/Blades-of-Fury-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/MetalSyntax/Blades-of-Fury-vita/releases/download/v1.1.0/bladesoffury.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "bloxicon",
     "tid": "RBXV00001",
     "n": "Bloxicon",
@@ -6716,6 +6880,88 @@
     ]
   },
   {
+    "id": "asphalt-4-elite-racing-vita",
+    "tid": "PSVAER004",
+    "n": "Asphalt 4 Elite Racing",
+    "d": "Asphalt 4: Elite Racing · PS Vita Port",
+    "ld": "Asphalt 4: Elite Racing · PS Vita Port",
+    "aids": [
+      "metalsyntax"
+    ],
+    "cid": "ports",
+    "sids": [
+      "racing"
+    ],
+    "req": "- libshacccg.suprx in ur0:data/ (extract it with ShaRKBR33D).\n- Copy the contents of the extracted ASPHALT4.app folder there, as ux0:data/asphalt4eliteracing/ASPHALT4.app/.\n- Copy the rebase.bin generated by tools/stage_data.sh to ux0:data/asphalt4eliteracing/. tools/stage_data.sh builds the whole layout from the .app folder.\n- This software does NOT contain original game code, binaries, copyrighted graphics, or game assets. The authors do not promote or condone piracy in any way. To play, you must provide your own legally obtained, decrypted copy of the iOS .ipa.\n- Game files are never distributed. You always need your own legally obtained copy of the game.",
+    "st": "Archive",
+    "v": "1.0.0",
+    "vd": "2026-11-06",
+    "sz": 3153327,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/asphalt-4-elite-racing-vita/eb76d0518dc2baad86ebd87b73f6d213ae5862ae9ba0b6223f8baf4896096e17.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/asphalt-4-elite-racing-vita/3f80a0cdaf9ee5ccf1caf07d12fbf59c9094696da5a8bdc40515d9c8a15cc6f7.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/asphalt-4-elite-racing-vita/08e41b15f3155a6ee04acea86c7d9dbe8de9e7e9f19e9bbfff7ecb91c81cebd5.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1448804034",
+    "su": "https://github.com/MetalSyntax/Asphalt-4-Elite-Racing-vita",
+    "rp": "https://github.com/MetalSyntax/Asphalt-4-Elite-Racing-vita/releases/tag/v1.0.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/MetalSyntax/Asphalt-4-Elite-Racing-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/MetalSyntax/Asphalt-4-Elite-Racing-vita/releases/download/v1.0.0/asphalt4eliteracing.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "badland-2-vita",
+    "tid": "PSVBL0002",
+    "n": "Badland 2",
+    "d": "Android to PS Vita port of Badland 2",
+    "ld": "80 native PS Vita trophies (79 achievements + Platinum, communication ID `BADL00002`), added in v1.20. The trophy pack is `sce_sys/trophy/BADL00002_00/TROPHY.TRP`, generated from `extras/trophy/trophies.json` (achievement table `BL2_ACHIEVEMENTS`). Achievements are reported by hooking the game's `SocialManager::reportAchievement` (completed = 100 %), because the Android Google Play Games path never runs on the Vita.",
+    "aids": [
+      "metalsyntax"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- Ensure you have kubridge.skprx, fd_fix.skprx, and libshacccg.suprx installed on your system.\n- Copy everything to ux0:data/badland2/:\n- Updating from v1.1: just install the new VPK; your ux0:data/badland2/ files stay as they are.\n- Make sure your PS Vita is running HENkaku / Enso on firmware 3.60 or 3.65 and has these plugins:\n- Game files are never distributed. You always need your own legally obtained copy of the game.",
+    "st": "Archive",
+    "v": "1.2.0",
+    "vd": "2026-11-06",
+    "sz": 1275357,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/badland-2-vita/657437ad17aa2ec0be36ae3580a2dbed21e30c4ac0eb9bcb715b082e2d8812e5.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/badland-2-vita/0c6ae890add12285056f5ed025223b3a6120baf980787cf6d4170e9a65a3357f.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/badland-2-vita/e6949f5ec1d7d0967f9c34cd171b4fb78c6c9cebcfbca92fcc0c6eef5ecfdc7b.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1419957660",
+    "su": "https://github.com/MetalSyntax/Badland-2-vita",
+    "rp": "https://github.com/MetalSyntax/Badland-2-vita/releases/tag/v1.2.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/MetalSyntax/Badland-2-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/MetalSyntax/Badland-2-vita/releases/download/v1.2.0/badland2.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "crash-woc",
     "tid": "CRWC00001",
     "n": "Crash WOC",
@@ -6807,6 +7053,47 @@
     "ss": [
       "https://archive.org/download/psvitaalive-inotia-3-children-of-carnia/shot_01.png",
       "https://archive.org/download/psvitaalive-inotia-3-children-of-carnia/shot_02.png"
+    ]
+  },
+  {
+    "id": "rayman-jungle-run-vita",
+    "tid": "PSVRJR001",
+    "n": "Rayman Jungle Run",
+    "d": "Android to PS Vita port of Ubisoft Rayman Jungle Run",
+    "ld": "An enhanced, native port of **Rayman Jungle Run** (Android) for the **PlayStation Vita** and **PlayStation TV**, powered by an ARMv7 dynamic shared library loader (`so-loader`) and custom `FalsoJNI` bridge.",
+    "aids": [
+      "metalsyntax"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- Same plugins as before (kubridge, fd_fix, libshacccg).\n- For trophies: NoTrpDrm (https://github.com/Rinnegatamante/NoTrpDrm/releases) under main in ur0:tai/config.txt, then reboot. Without it the game still runs normally, just without trophies.\n- Make sure your PS Vita is running Henkaku / Enso on firmware 3.60 or 3.65 and has the following plugins installed:\n- Copy the extracted files to your PS Vita storage under ux0:data/raymanjunglerun/:\n- This software does NOT contain original game code, binaries, copyrighted graphics, or game assets. The authors do not promote or condone piracy in any way. To play, you must provide your own legally obtained copy of the game in the form of an .apk file.\n- Game files are never distributed. You always need your own legally obtained copy of the game.",
+    "st": "Archive",
+    "v": "1.2.0",
+    "vd": "2026-11-06",
+    "sz": 1106213,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rayman-jungle-run-vita/96163cc72e8716e38c3080fbe6d7b678cffd03585259738347ca2999a9ff5185.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rayman-jungle-run-vita/a7b92df03d3ddae78578fc8cafcafeca034930eb06279535c1311ef36bb50d4d.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rayman-jungle-run-vita/6d153c2ccdd0eaaa8512802043b716341e603634db08b3705e0d16d051197677.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1418317870",
+    "su": "https://github.com/MetalSyntax/Rayman-Jungle-Run-vita",
+    "rp": "https://github.com/MetalSyntax/Rayman-Jungle-Run-vita/releases/tag/v1.2.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/MetalSyntax/Rayman-Jungle-Run-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/MetalSyntax/Rayman-Jungle-Run-vita/releases/download/v1.2.0/raymanjunglerun.vpk",
+        "rec": true
+      }
     ]
   },
   {
@@ -7554,6 +7841,47 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-redeg-vita/redeg-vita%20v1.0.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "block-breaker-3-unlimited-vita",
+    "tid": "PSVBB3U00",
+    "n": "Block Breaker 3 Unlimited",
+    "d": "iOS to PS Vita port of Block Breaker 3 Unlimited",
+    "ld": "Block Breaker 3 Unlimited · PS Vita Port",
+    "aids": [
+      "metalsyntax"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- Copy its contents to ux0:data/blockbreaker3unlimited/game_app/.\n- Copy rebase.bin to ux0:data/blockbreaker3unlimited/rebase.bin.\n- Game Files: a decrypted Block Breaker 3 Unlimited 1.6.0 iOS .ipa (FairPlay cryptid 0). Open it as a ZIP and extract Payload/BBD3.app/.\n- Copy to the Vita (ux0:data/blockbreaker3unlimited/):\n- This software does NOT contain original game code, binaries, copyrighted graphics, or game assets. The authors do not promote or condone piracy in any way. To play, you must provide your own legally obtained, decrypted copy of the iOS .ipa.\n- Game files are never distributed. You always need your own legally obtained copy of the game.",
+    "st": "Archive",
+    "v": "1.0",
+    "vd": "2026-11-03",
+    "sz": 2250331,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/block-breaker-3-unlimited-vita/33fe3bd8fd7466c3cd6832c90cdf7ec737f3a4023f2aa8b38fab71c3f32c9844.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/block-breaker-3-unlimited-vita/afff984116f764cc4cb08e578807a59a5166820b01efb545bfdeb5beb8032388.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/block-breaker-3-unlimited-vita/a1fb66d4a9281a6d7d18246f272545ae8057d4088da968f25997677f2c1372fe.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1434959070",
+    "su": "https://github.com/MetalSyntax/Block-Breaker-3-Unlimited-vita",
+    "rp": "https://github.com/MetalSyntax/Block-Breaker-3-Unlimited-vita/releases/tag/v1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/MetalSyntax/Block-Breaker-3-Unlimited-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/MetalSyntax/Block-Breaker-3-Unlimited-vita/releases/download/v1.0/blockbreaker3unlimited.vpk",
         "rec": true
       }
     ]
@@ -10457,9 +10785,9 @@
     "v": "1.0.0",
     "vd": "2026-10-18",
     "sz": 5969638,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/retsend/48b1eaded3236d155044f81d05c0aa384a7c48a836978c31ef8bccf77af06afd.png",
+    "ic": "https://archive.org/download/psvitaalive-retsend/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/retsend/b4df0535345b6f191349eee44932132d94a10b3d91a4bba8dac91dba75dcfa83.png"
+      "https://archive.org/download/psvitaalive-retsend/shot_01.png"
     ],
     "sn": "Orbit",
     "si": "gh:1307768239",
@@ -10474,7 +10802,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/mxmgorin/retsend/releases/download/v1.0.0/retsend-vita.vpk",
+        "u": "https://archive.org/download/psvitaalive-retsend/retsend%20v1.0.0.vpk",
         "rec": true
       }
     ]
@@ -11032,9 +11360,9 @@
     "v": "0.1.2",
     "vd": "2026-10-11",
     "sz": 1948819,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/absvita/ec4c23d615a29252ded4e283356cf49467984d4a5c956aba5a44bfa06749c371.png",
+    "ic": "https://archive.org/download/psvitaalive-absvita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/absvita/4035c1d4b8ea78dae62013bc65b91bf3d7e6b0265b783086c81d6b8e76f988a8.png"
+      "https://archive.org/download/psvitaalive-absvita/shot_01.png"
     ],
     "sn": "Orbit",
     "si": "gh:1413068460",
@@ -11049,7 +11377,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/DarthTigerson/ABSvita/releases/download/v0.1.2/ABSvita.vpk",
+        "u": "https://archive.org/download/psvitaalive-absvita/absvita%20v0.1.2.vpk",
         "rec": true
       }
     ]
@@ -11530,10 +11858,10 @@
     "v": "1.0",
     "vd": "2026-10-09",
     "sz": 118545,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-speedtest/fa1fb0ec860a6ef1677c8d21588fc879b64a3146357c05bcd84ef2776d210664.png",
+    "ic": "https://archive.org/download/psvitaalive-vita-speedtest/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-speedtest/c9b5c615578bcf5e7c3f8e198c8f3fb202360ed6c84ddb9bfcd8964cb374a75c.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-speedtest/040c2cfc3db793c446cf45b4d8ce4736457039354a66fe486949f44eebcdbb84.png"
+      "https://archive.org/download/psvitaalive-vita-speedtest/shot_01.png",
+      "https://archive.org/download/psvitaalive-vita-speedtest/shot_02.png"
     ],
     "sn": "Orbit",
     "si": "gh:1404739596",
@@ -11548,7 +11876,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/jajtic/vita-speedtest/releases/download/v1.0/vitaspeed.vpk",
+        "u": "https://archive.org/download/psvitaalive-vita-speedtest/vita-speedtest%20v1.0.vpk",
         "rec": true
       }
     ]
@@ -11651,6 +11979,47 @@
     "ic": "https://archive.org/download/paperboat-ps-vita/icon0.png",
     "ss": [
       "https://archive.org/download/paperboat-ps-vita/pic0.png"
+    ]
+  },
+  {
+    "id": "regular-show-best-park-in-the-universe-vita",
+    "tid": "BPARK0001",
+    "n": "Best Park in the Universe",
+    "d": "Heavily AI-assisted PS Vita port of Regular Show: Best Park in the Universe (Android 1.2.1).",
+    "ld": "A heavily AI-assisted port of the Android version of **Regular Show: Best Park in the Universe** (v1.2.1), using vitaGL. Includes physical controls, Vita button prompts, music and sound effects, and custom LiveArea artwork.",
+    "aids": [
+      "jwfeniello"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- Install kubridge (https://github.com/TheOfficialFloW/kubridge) and libshacccg.suprx (ShaRKBR33D (https://github.com/Rinnegatamante/ShaRKBR33D) can install it).\n- Obtain your own Android 1.2.1 / versionCode 16 game files. Download this repository, create a data folder inside it, and place these files there:\n- Copy all four files into ux0:data/bestpark/ on your Vita and launch the game.",
+    "st": "Archive",
+    "v": "0.10",
+    "vd": "2026-10-08",
+    "sz": 2375925,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/regular-show-best-park-in-the-universe-vita/7bc618abcaa0a24a9465df485c65d2b621ab23f6577cc8b4bda9a5da96cafd24.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/regular-show-best-park-in-the-universe-vita/6c1ac481089306e69954959b10019fdbcc01c78fbed916279c8dd2bbaf3e317b.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/regular-show-best-park-in-the-universe-vita/13df69f9bca5ef48aa113c933c3b298e2f1db88aadd77bc9924def584ee08760.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1408881262",
+    "su": "https://github.com/jwfeniello/regular-show-best-park-in-the-universe-vita",
+    "rp": "https://github.com/jwfeniello/regular-show-best-park-in-the-universe-vita/releases/tag/v0.10",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/jwfeniello/regular-show-best-park-in-the-universe-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/jwfeniello/regular-show-best-park-in-the-universe-vita/releases/download/v0.10/best_park_vita.vpk",
+        "rec": true
+      }
     ]
   },
   {
@@ -11915,10 +12284,10 @@
     "v": "0.5.0-Alpha",
     "vd": "2026-10-05",
     "sz": 6062051,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/solatro/3281d1ad2b408b4ea6d042cee23ac2aece58730896d38986371948caa49117fc.png",
+    "ic": "https://archive.org/download/psvitaalive-solatro/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/solatro/7e8d6ccc0aee49b87f2447a35a3f39d2886c058b5ff55af6552b885c59056334.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/solatro/b852b717ef11bc67456d9ccaff1f2d7d06008dafda08f03a08d4c3e84e5663fc.png"
+      "https://archive.org/download/psvitaalive-solatro/shot_01.png",
+      "https://archive.org/download/psvitaalive-solatro/shot_02.png"
     ],
     "sn": "Orbit",
     "si": "gh:1404978352",
@@ -11933,7 +12302,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Digital33Studios/Solatro/releases/download/v0.5.0-Alpha/Solatro.VPK",
+        "u": "https://archive.org/download/psvitaalive-solatro/solatro%20v0.5.0-Alpha.vpk",
         "rec": true
       }
     ]
@@ -13601,6 +13970,47 @@
     "su": "https://github.com/Brendonm17/Barony-Vita",
     "rp": "https://github.com/Brendonm17/Barony-Vita/releases",
     "ua": "2026-08-13T15:34"
+  },
+  {
+    "id": "illusia-2-vita",
+    "tid": "ILLUSIA02",
+    "n": "ILLUSIA 2",
+    "d": "Native PS Vita port of ILLUSIA 2, originally published by Gamevil for Android, built on soloader-boilerplate.",
+    "ld": "An ARM dynamic binary loader and native wrapper of **ILLUSIA 2** (Android v1.0.3, Gamevil) for the **PlayStation Vita** and **PlayStation TV**, using so-loader and vitaGL. The game's `libgameDSO.so` runs on the Vita, with the Android environment it needs provided by the port (JNI and Dalvik `ArrayObject` bridges, input and rendering HAL).",
+    "aids": [
+      "metalsyntax"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- Game files are never distributed. You always need your own legally obtained copy of the game.",
+    "st": "Archive",
+    "v": "1.0.0",
+    "vd": "2026-09-02",
+    "sz": 1187154,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/illusia-2-vita/877db735516f9809e93c9de837be0e14054308530e6877854eac6fc3975e725c.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/illusia-2-vita/6eb0aadfcb422b43a25fd406ad3946860892d96984468b5c3971ca91e7db46e8.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/illusia-2-vita/429a5b63110ee801b261bb48ba4d60ae81a263a3c02cc4cc12475f4a0459ffa5.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1351943690",
+    "su": "https://github.com/MetalSyntax/ILLUSIA-2-Vita",
+    "rp": "https://github.com/MetalSyntax/ILLUSIA-2-Vita/releases/tag/v1.0.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/MetalSyntax/ILLUSIA-2-Vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/MetalSyntax/ILLUSIA-2-Vita/releases/download/v1.0.0/illusia2.vpk",
+        "rec": true
+      }
+    ]
   },
   {
     "id": "lighthouse-vita",

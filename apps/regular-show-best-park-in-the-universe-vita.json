@@ -1,0 +1,41 @@
+{
+  "id": "regular-show-best-park-in-the-universe-vita",
+  "tid": "BPARK0001",
+  "n": "Best Park in the Universe",
+  "d": "Heavily AI-assisted PS Vita port of Regular Show: Best Park in the Universe (Android 1.2.1).",
+  "ld": "A heavily AI-assisted port of the Android version of **Regular Show: Best Park in the Universe** (v1.2.1), using vitaGL. Includes physical controls, Vita button prompts, music and sound effects, and custom LiveArea artwork.",
+  "aids": [
+    "jwfeniello"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- Install kubridge (https://github.com/TheOfficialFloW/kubridge) and libshacccg.suprx (ShaRKBR33D (https://github.com/Rinnegatamante/ShaRKBR33D) can install it).\n- Obtain your own Android 1.2.1 / versionCode 16 game files. Download this repository, create a data folder inside it, and place these files there:\n- Copy all four files into ux0:data/bestpark/ on your Vita and launch the game.",
+  "st": "Archive",
+  "v": "0.10",
+  "vd": "2026-10-08",
+  "sz": 2375925,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/regular-show-best-park-in-the-universe-vita/7bc618abcaa0a24a9465df485c65d2b621ab23f6577cc8b4bda9a5da96cafd24.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/regular-show-best-park-in-the-universe-vita/6c1ac481089306e69954959b10019fdbcc01c78fbed916279c8dd2bbaf3e317b.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/regular-show-best-park-in-the-universe-vita/13df69f9bca5ef48aa113c933c3b298e2f1db88aadd77bc9924def584ee08760.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1408881262",
+  "su": "https://github.com/jwfeniello/regular-show-best-park-in-the-universe-vita",
+  "rp": "https://github.com/jwfeniello/regular-show-best-park-in-the-universe-vita/releases/tag/v0.10",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/jwfeniello/regular-show-best-park-in-the-universe-vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/jwfeniello/regular-show-best-park-in-the-universe-vita/releases/download/v0.10/best_park_vita.vpk",
+      "rec": true
+    }
+  ]
+}

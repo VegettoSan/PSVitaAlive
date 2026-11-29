@@ -1,0 +1,41 @@
+{
+  "id": "blades-of-fury-vita",
+  "tid": "PSVBOF001",
+  "n": "Blades of Fury",
+  "d": "iOS to PS Vita port of Blades of Fury of Gameloft",
+  "ld": "This port directly loads and executes the original ARMv6 32-bit Mach-O executable on the PlayStation Vita's ARM Cortex-A9 processor, bridging iOS system frameworks (UIKit, CoreFoundation, OpenGLES 1.1, OpenAL) through custom translation layers. The original iOS version is **1.1.3** (`Blades of Fury_v.1.1.3.ipa`, executable `BladesOfFury`).",
+  "aids": [
+    "metalsyntax"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- Install bladesoffury.vpk with VitaShell. Game data setup is unchanged from v1.0.0 (see README).\n- kubridge.skprx (v0.8.1 or higher): Required for user-memory dynamic mapping (kuKernelAllocMemBlock).\n- This software does NOT contain original game code, binaries, copyrighted graphics, or game assets. The authors do not promote or condone piracy in any way. To play, you must provide your own legally obtained, decrypted copy of the iOS .ipa.\n- Game files are never distributed. You always need your own legally obtained copy of the game.",
+  "st": "Archive",
+  "v": "1.1.0",
+  "vd": "2026-11-11",
+  "sz": 3452864,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/blades-of-fury-vita/fc76dfc6621a4d2eebeedfe4a7c37b116d14d2ca56e12897eddda261d6435785.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/blades-of-fury-vita/0637deb72939501d0b63e6a23d58ca95c860dae9f9e8b226dea30c71b0748964.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/blades-of-fury-vita/c3dac71ba09b22283ff2df2b50f12656e36b7cd666920222c47efbf042a29d62.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1426476504",
+  "su": "https://github.com/MetalSyntax/Blades-of-Fury-vita",
+  "rp": "https://github.com/MetalSyntax/Blades-of-Fury-vita/releases/tag/v1.1.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/MetalSyntax/Blades-of-Fury-vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/MetalSyntax/Blades-of-Fury-vita/releases/download/v1.1.0/bladesoffury.vpk",
+      "rec": true
+    }
+  ]
+}

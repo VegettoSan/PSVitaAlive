@@ -1,0 +1,41 @@
+{
+  "id": "rayman-jungle-run-vita",
+  "tid": "PSVRJR001",
+  "n": "Rayman Jungle Run",
+  "d": "Android to PS Vita port of Ubisoft Rayman Jungle Run",
+  "ld": "An enhanced, native port of **Rayman Jungle Run** (Android) for the **PlayStation Vita** and **PlayStation TV**, powered by an ARMv7 dynamic shared library loader (`so-loader`) and custom `FalsoJNI` bridge.",
+  "aids": [
+    "metalsyntax"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- Same plugins as before (kubridge, fd_fix, libshacccg).\n- For trophies: NoTrpDrm (https://github.com/Rinnegatamante/NoTrpDrm/releases) under main in ur0:tai/config.txt, then reboot. Without it the game still runs normally, just without trophies.\n- Make sure your PS Vita is running Henkaku / Enso on firmware 3.60 or 3.65 and has the following plugins installed:\n- Copy the extracted files to your PS Vita storage under ux0:data/raymanjunglerun/:\n- This software does NOT contain original game code, binaries, copyrighted graphics, or game assets. The authors do not promote or condone piracy in any way. To play, you must provide your own legally obtained copy of the game in the form of an .apk file.\n- Game files are never distributed. You always need your own legally obtained copy of the game.",
+  "st": "Archive",
+  "v": "1.2.0",
+  "vd": "2026-11-06",
+  "sz": 1106213,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rayman-jungle-run-vita/96163cc72e8716e38c3080fbe6d7b678cffd03585259738347ca2999a9ff5185.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rayman-jungle-run-vita/a7b92df03d3ddae78578fc8cafcafeca034930eb06279535c1311ef36bb50d4d.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rayman-jungle-run-vita/6d153c2ccdd0eaaa8512802043b716341e603634db08b3705e0d16d051197677.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1418317870",
+  "su": "https://github.com/MetalSyntax/Rayman-Jungle-Run-vita",
+  "rp": "https://github.com/MetalSyntax/Rayman-Jungle-Run-vita/releases/tag/v1.2.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/MetalSyntax/Rayman-Jungle-Run-vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/MetalSyntax/Rayman-Jungle-Run-vita/releases/download/v1.2.0/raymanjunglerun.vpk",
+      "rec": true
+    }
+  ]
+}

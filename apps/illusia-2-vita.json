@@ -1,0 +1,41 @@
+{
+  "id": "illusia-2-vita",
+  "tid": "ILLUSIA02",
+  "n": "ILLUSIA 2",
+  "d": "Native PS Vita port of ILLUSIA 2, originally published by Gamevil for Android, built on soloader-boilerplate.",
+  "ld": "An ARM dynamic binary loader and native wrapper of **ILLUSIA 2** (Android v1.0.3, Gamevil) for the **PlayStation Vita** and **PlayStation TV**, using so-loader and vitaGL. The game's `libgameDSO.so` runs on the Vita, with the Android environment it needs provided by the port (JNI and Dalvik `ArrayObject` bridges, input and rendering HAL).",
+  "aids": [
+    "metalsyntax"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- Game files are never distributed. You always need your own legally obtained copy of the game.",
+  "st": "Archive",
+  "v": "1.0.0",
+  "vd": "2026-09-02",
+  "sz": 1187154,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/illusia-2-vita/877db735516f9809e93c9de837be0e14054308530e6877854eac6fc3975e725c.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/illusia-2-vita/6eb0aadfcb422b43a25fd406ad3946860892d96984468b5c3971ca91e7db46e8.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/illusia-2-vita/429a5b63110ee801b261bb48ba4d60ae81a263a3c02cc4cc12475f4a0459ffa5.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1351943690",
+  "su": "https://github.com/MetalSyntax/ILLUSIA-2-Vita",
+  "rp": "https://github.com/MetalSyntax/ILLUSIA-2-Vita/releases/tag/v1.0.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/MetalSyntax/ILLUSIA-2-Vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/MetalSyntax/ILLUSIA-2-Vita/releases/download/v1.0.0/illusia2.vpk",
+      "rec": true
+    }
+  ]
+}

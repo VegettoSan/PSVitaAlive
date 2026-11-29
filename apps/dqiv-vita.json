@@ -1,0 +1,41 @@
+{
+  "id": "dqiv-vita",
+  "tid": "DQIVN0001",
+  "n": "Dragon Quest IV",
+  "d": "Dragon Quest IV (Android) native Unity-free port for PS Vita",
+  "ld": "A port of *Dragon Quest IV: Chapters of the Chosen (Android)* for the **PlayStation Vita**, based on the original ARMv7 game. Like FF3 Vita and FF6 Vita, it loads the Android game files instead of including them in the download. Everything the Unity engine did is reimplemented natively. You'll need your own copy of the game.",
+  "aids": [
+    "frangarcj"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- A port of Dragon Quest IV: Chapters of the Chosen (Android) for the PlayStation Vita, based on the original ARMv7 game. Like FF3 Vita (https://github.com/frangarcj/ff3_vita) and FF6 Vita (https://github.com/frangarcj/ff6_vita), it loads the Android game files instead of including them in the download. Everything the Unity engine did is reimplemented natively. You'll need your own copy of the game.\n- Install kubridge (https://github.com/bythos14/kubridge/releases/) and FdFix (https://github.com/TheOfficialFloW/FdFix/releases/) in your Vita's active taiHEN plugins folder. Add them under KERNEL in config.txt, adjusting the paths if necessary:\n- Note: If you already use rePatch, don't install FdFix.\n- Copy the contents of the converted folder to ux0:data/dqiv/ on your Vita. It's about 380 MB in total.",
+  "st": "Archive",
+  "v": "1.0.0",
+  "vd": "2026-11-29",
+  "sz": 1554246,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dqiv-vita/23b0d78942b4b0e49bac2bbafd78f56bd79377aa2932f9fe96c9b34a36d39fe2.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dqiv-vita/7903fe4a433cde15f6f0e3d22ef15637591e3ff73836a86a3ea1706eb18fe3ae.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dqiv-vita/834fc0b8f8e63604aedf36180f4e66b6541f0849479bbca997ab09e8a851569c.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1441049745",
+  "su": "https://github.com/frangarcj/dqiv_vita",
+  "rp": "https://github.com/frangarcj/dqiv_vita/releases/tag/v1.0.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/frangarcj/dqiv_vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/frangarcj/dqiv_vita/releases/download/v1.0.0/dqivn.vpk",
+      "rec": true
+    }
+  ]
+}
