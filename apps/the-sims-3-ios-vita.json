@@ -16,10 +16,10 @@
   "v": "0.1",
   "vd": "2026-11-20",
   "sz": 2451576,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/the-sims-3-ios-vita/274bce26f8bb1e0022b09279198ca577fc84e8ebd7763c430cb1bcfc5307453b.png",
+  "ic": "https://archive.org/download/psvitaalive-the-sims-3-ios-vita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/the-sims-3-ios-vita/275d24564b56ace3e4d4ec3190d6cd4771a1d13efcdfdee7a4e02b87231cb624.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/the-sims-3-ios-vita/36af9d11ab21a8a5e2cbba248f8481e5011a31dadafaa62e7a2ee5b2acaf8745.png"
+    "https://archive.org/download/psvitaalive-the-sims-3-ios-vita/shot_01.png",
+    "https://archive.org/download/psvitaalive-the-sims-3-ios-vita/shot_02.png"
   ],
   "sn": "Orbit",
   "si": "gh:1456178119",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/MetalSyntax/The-Sims-3-iOS-vita/releases/download/v0.1/thesims3ios.vpk",
+      "u": "https://archive.org/download/psvitaalive-the-sims-3-ios-vita/the-sims-3-ios-vita%20v0.1.vpk",
       "rec": true
     }
   ]
