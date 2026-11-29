@@ -35,7 +35,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ddvita/1e158909f19aa24df4bc6340c9d375656ece59e7ae7c84208ff2798d8b241793.png": "shot_02.png"
   },
   "attempted": [
-    "ddvita v1.0.vpk"
+    "ddvita v1.0.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-11-29T21:37:11+00:00",
