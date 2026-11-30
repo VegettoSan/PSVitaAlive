@@ -16,9 +16,9 @@
   "v": "0.6",
   "vd": "2026-11-29",
   "sz": 1798118,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/lights-and-sirens-halden-3d/267ff9e3cd320365acd0c224098fd7d4483c8bec2a4fce38fd81e862cc2e5427.png",
+  "ic": "https://archive.org/download/psvitaalive-lights-and-sirens-halden-3d/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/lights-and-sirens-halden-3d/105df70d063ed80630147d08dc8358653f7b0d9782561f8f99d83f13024e6087.png"
+    "https://archive.org/download/psvitaalive-lights-and-sirens-halden-3d/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:1476483344",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/erinthegato/Lights-And-Sirens-Halden-3D/releases/download/v0.6/LASH3D.vpk",
+      "u": "https://archive.org/download/psvitaalive-lights-and-sirens-halden-3d/lights-and-sirens-halden-3d%20v0.6.vpk",
       "rec": true
     }
   ]
