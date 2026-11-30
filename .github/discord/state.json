@@ -1180,7 +1180,7 @@
       "version": "v.1.1"
     },
     "FNAF20002": {
-      "version": "1.0.2"
+      "version": "1.0.3"
     },
     "FNAF2VITA": {
       "version": "v.0.3.5"
@@ -1849,7 +1849,7 @@
       "version": "v.0.4.0.1"
     },
     "LNXONVITA": {
-      "version": "1.6.0"
+      "version": "1.7.0"
     },
     "LOON8VITA": {
       "version": "r66"
@@ -2155,16 +2155,16 @@
       "version": "0.1.2"
     },
     "NFSMWVITA": {
-      "version": "1.6.2"
+      "version": "1.6.3"
     },
     "NFSR00001": {
       "version": "1.00"
     },
     "NFSSE0001": {
-      "version": "1.5.0"
+      "version": "1.5.1"
     },
     "NFSU2VITA": {
-      "version": "0.9.2"
+      "version": "0.9.3"
     },
     "NFSUG1VTA": {
       "version": "1.0.2"
@@ -3769,7 +3769,7 @@
       "version": "v.1.57"
     },
     "VITAFORGE": {
-      "version": "0.1.15"
+      "version": "0.1.16"
     },
     "VITAGRM01": {
       "version": "0.40.06"
