@@ -17,10 +17,10 @@
   "v": "0.18.58",
   "vd": "2026-11-29",
   "sz": 3570209,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitasim/58fefcc6b966fb48393fa20333f65169ee54654092bb95ec95e56ca6044568e3.png",
+  "ic": "https://archive.org/download/psvitaalive-vitasim/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitasim/56e47b55868a073c52a863bab5c3fd86d8a7394202de7efa998b9baad188f77d.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitasim/a197d58d62801344d24f86d570e2e4d7d0223cc7e07515686b83e3efc79c2d77.png"
+    "https://archive.org/download/psvitaalive-vitasim/shot_01.png",
+    "https://archive.org/download/psvitaalive-vitasim/shot_02.png"
   ],
   "sn": "Orbit",
   "si": "gh:1462745727",
@@ -35,7 +35,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/Reyanon/VitaSim/releases/download/v0.18.58/VitaSim_v0.18.58.vpk",
+      "u": "https://archive.org/download/psvitaalive-vitasim/vitasim%20v0.18.58.vpk",
       "rec": true
     }
   ]
