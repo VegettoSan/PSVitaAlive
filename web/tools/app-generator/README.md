@@ -1,10 +1,11 @@
 # App generator tool
 
 > **Catalog Schema V2:** This editor accepts V1 and V2 JSON imports.
-> Its internal form logic keeps readable V1 property names, but preview,
-> copy and downloadable `apps/*.json` / `authors/*.json` output use
-> compact V2 field names. The public catalog remains V1 until the
-> dual-reading Vita client is released and V2 publication enabled.
+> Its form logic keeps readable V1 property names, but preview, copy and downloadable
+> app/author records use compact V2 keys. Main uses V2 for canonical homebrew
+> sources and generated public homebrew catalogs.
+>
+> [Open the live generator](https://vegettosan.github.io/PSVitaAlive/tools/app-generator/) · [Submission guide](../../../apps/README.md)
 
 Static helper to draft homebrew `apps/*.json` records for PS Vita Alive Store.
 
