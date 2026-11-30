@@ -543,6 +543,9 @@
     "BULLY0000": {
       "version": "v.1.01"
     },
+    "BUNKAI001": {
+      "version": "bmax-v2"
+    },
     "BUNKAI004": {
       "version": "v.1.0"
     },
@@ -1653,6 +1656,9 @@
     "JFTEKWAR1": {
       "version": "v.0.8"
     },
+    "JILLEX001": {
+      "version": "1.0"
+    },
     "JJH000001": {
       "version": "v.1.0"
     },
@@ -1991,6 +1997,9 @@
     },
     "MINITVITA": {
       "version": "v.1.1"
+    },
+    "MINZ00001": {
+      "version": "1.7"
     },
     "MIRR04040": {
       "version": "v.1.0"
@@ -2420,6 +2429,9 @@
     },
     "PKGJ00000": {
       "version": "0.61-test0"
+    },
+    "PKRV00001": {
+      "version": "1.1"
     },
     "PLMN00001": {
       "version": "v.2.5"
