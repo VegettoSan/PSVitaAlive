@@ -40,7 +40,7 @@ public:
     // visible on screen. Used at startup to warm the complete catalog cache.
     void preload(const std::vector<std::string>& urls, const std::string& namespaceName);
 
-    // Queue-mode handoff: bounded CPU pixels, never a GPU object.
+    // Shared image handoff: one bounded RGBA buffer, never a GPU object.
     struct DecodedIcon {
         unsigned width=0,height=0;
         std::vector<unsigned char> rgba;

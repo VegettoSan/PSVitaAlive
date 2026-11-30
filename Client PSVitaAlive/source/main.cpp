@@ -844,7 +844,7 @@ int main(){
     bool archiveProbeStarted = false;
     bool archiveProbeHandled = false;
     bool emptyCatalogRecoveryRequested[static_cast<int>(psvitaalive::ui::CatalogType::Count)] = {};
-    // Queue-only frame telemetry: bounded counters, at most one summary
+    // Browsing and queue frame telemetry: bounded counters, at most one summary
     // every 10 seconds (or on a phase change), and only if slow frames occurred.
     // Keep UI draw time distinct from the rest of the main-loop interval.
     struct QueueFrameStats {
@@ -852,7 +852,7 @@ int main(){
         std::string phase;
     } frameStats;
     auto flushFrameStats=[&]() {
-        if(frameStats.slow)psvitaalive::diagnostics::log("[QueuePerf] phase="+frameStats.phase+
+        if(frameStats.slow)psvitaalive::diagnostics::log(std::string(frameStats.phase=="Browsing"?"[UiPerf] phase=":"[QueuePerf] phase=")+frameStats.phase+
             " frames="+std::to_string(frameStats.frames)+" over50ms="+std::to_string(frameStats.slow)+
             " over100ms="+std::to_string(frameStats.verySlow)+" max_loop_ms="+std::to_string(frameStats.maxLoop/1000)+
             " max_ui_ms="+std::to_string(frameStats.maxUi/1000)+" max_other_ms="+std::to_string(frameStats.maxOther/1000));
@@ -860,7 +860,7 @@ int main(){
     };
 while(true){
         const bool measureQueue=queue.protectedSession();
-        const uint64_t frameBegin=measureQueue || frameStats.previous?sceKernelGetProcessTimeWide():0;
+        const uint64_t frameBegin=sceKernelGetProcessTimeWide();
         if(frameStats.previous && frameBegin>=frameStats.previous) {
             const uint64_t interval=frameBegin-frameStats.previous;
             ++frameStats.frames;
@@ -870,18 +870,17 @@ while(true){
             frameStats.maxUi=std::max(frameStats.maxUi,frameStats.lastUi);
             frameStats.maxOther=std::max<uint64_t>(frameStats.maxOther,interval>frameStats.lastUi?interval-frameStats.lastUi:0ULL);
         }
-        if(measureQueue) {
-            const auto& stage=queue.observation().status.stage;
+        {
+            static const std::string browseStage="Browsing";
+            const auto& stage=measureQueue?queue.observation().status.stage:browseStage;
             if(!frameStats.start || frameStats.phase!=stage || frameBegin-frameStats.start>=10000000ULL) {
                 flushFrameStats();
                 frameStats.phase=stage;frameStats.start=frameBegin;
             }
             frameStats.previous=frameBegin;
-        } else if(frameStats.previous) {
-            flushFrameStats();frameStats.previous=frameStats.start=0;
         }
         if (!screen.updateAndDraw()) break;
-        if(measureQueue)frameStats.lastUi=sceKernelGetProcessTimeWide()-frameBegin;
+        frameStats.lastUi=sceKernelGetProcessTimeWide()-frameBegin;
 
         // After a few frames, surface plugin warnings safely.        // After a few frames, surface plugin warnings safely.
         if (pluginWarnPending) {

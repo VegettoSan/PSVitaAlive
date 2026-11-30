@@ -332,17 +332,13 @@ void ImageCache::cancelQueuedExcept(const std::unordered_set<std::string>& keep)
     const uint64_t now = sceKernelGetSystemTimeWide();
     sceKernelLockMutex(mutex_, 1, nullptr);
     size_t removed = 0;
-    std::vector<Job> keptJobs;
-    keptJobs.reserve(queue_.size());
-    for (const Job& j : queue_) {
-        if (keep.find(j.path) != keep.end()) {
-            keptJobs.push_back(j);
-        } else {
-            pending_.erase(std::remove(pending_.begin(), pending_.end(), j.path), pending_.end());
-            ++removed;
-        }
-    }
-    queue_.swap(keptJobs);
+    // Prune in-place: no allocation/copy of every retained job on each frame.
+    queue_.erase(std::remove_if(queue_.begin(),queue_.end(),[&](const Job& j){
+        if(keep.count(j.path))return false;
+        pending_.erase(std::remove(pending_.begin(),pending_.end(),j.path),pending_.end());
+        ++removed;
+        return true;
+    }),queue_.end());
     decodeWanted_.erase(std::remove_if(decodeWanted_.begin(),decodeWanted_.end(),
         [&](const std::string& p){return keep.count(p)==0;}),decodeWanted_.end());
     if(!decodedPath_.empty() && keep.count(decodedPath_)==0) {
@@ -402,12 +398,12 @@ std::string ImageCache::request(const std::string&url,const std::string&ns){
     // Only queue work here: stat, PNG validation, and version cleanup belong
     // to the worker even for a warm disk cache.
     if(!bulkPreload_&&queue_.size()>=MAX_INTERACTIVE_QUEUE){
-        const Job dropped=queue_.back();queue_.pop_back();
-        pending_.erase(std::remove(pending_.begin(),pending_.end(),dropped.path),pending_.end());
+        sceKernelUnlockMutex(mutex_,1);return path;
     }
+    // Visible callers already traverse top-to-bottom. Preserve that order;
+    // never displace an earlier pending image with a later row.
     pending_.push_back(path);
-    if(bulkPreload_)queue_.push_back({full,path,0});
-    else queue_.insert(queue_.begin(),{full,path,0});
+    queue_.push_back({full,path,0});
     (void)supersededQueued;
     (void)cancelledSupersededActive;
     sceKernelUnlockMutex(mutex_,1);
@@ -425,15 +421,20 @@ std::string ImageCache::requestHistoryIcon(const std::string& key) {
     if(!contains(ready_,path)&&!contains(pending_,path)&&!networkPaused_ &&
        (retry==retryAfter_.end() || now>=retry->second) && queue_.size()<MAX_INTERACTIVE_QUEUE) {
         pending_.push_back(path);
-        queue_.insert(queue_.begin(),{"",path,0,false});
+        queue_.push_back({"",path,0,false});
     }
     sceKernelUnlockMutex(mutex_,1);
     return path;
 }
 void ImageCache::preload(const std::vector<std::string>&urls,const std::string&ns){if(mutex_<0||urls.empty())return;sceKernelLockMutex(mutex_,1,nullptr);bulkPreload_=true;sceKernelUnlockMutex(mutex_,1);size_t queued=0;for(const auto&url:urls){if(url.empty())continue;std::string before=request(url,ns);if(!before.empty())++queued;}sceKernelLockMutex(mutex_,1,nullptr);bulkPreload_=false;sceKernelUnlockMutex(mutex_,1);if(queued){char m[160];sceClibSnprintf(m,sizeof(m),"[ImageCache] preload requested ns=%s count=%u",ns.c_str(),(unsigned)queued);diagnostics::log(m);}}
 bool ImageCache::takeDecodedIcon(const std::string& path,DecodedIcon& out) {
-    if(mutex_<0 || ::psvitaalive::queue::historyIconKeyFromPath(path).empty())return false;
+    if(mutex_<0 || path.empty())return false;
     sceKernelLockMutex(mutex_,1,nullptr);
+    // Only paths published by this cache's worker are accepted. Screenshot
+    // decoding is excluded during protected queue phases.
+    if(!contains(ready_,path) || (queueIconsOnly_ && path.find("/app_")==std::string::npos)){
+        sceKernelUnlockMutex(mutex_,1);return false;
+    }
     if(decodedPath_==path) {
         out=std::move(decodedIcon_);decodedIcon_={};decodedPath_.clear();
         sceKernelUnlockMutex(mutex_,1);return true;
@@ -452,8 +453,9 @@ bool ImageCache::serviceDecodedIcon() {
     // All filesystem I/O and libpng work happen outside the UI and its mutex.
     DecodedIcon result;
     png_image image{};image.version=PNG_IMAGE_VERSION;
+    const unsigned maxDim=path.find("/app_")!=std::string::npos?APP_IMAGE_MAX_DIM:SCREENSHOT_IMAGE_MAX_DIM;
     if(png_image_begin_read_from_file(&image,path.c_str())) {
-        if(image.width>0 && image.height>0 && image.width<=APP_IMAGE_MAX_DIM && image.height<=APP_IMAGE_MAX_DIM) {
+        if(image.width>0 && image.height>0 && image.width<=maxDim && image.height<=maxDim) {
             image.format=PNG_FORMAT_RGBA;
             result.rgba.resize(PNG_IMAGE_SIZE(image));
             if(png_image_finish_read(&image,nullptr,result.rgba.data(),0,nullptr)) {
@@ -515,6 +517,11 @@ void ImageCache::setQueueImagePolicy(bool pauseNetwork,bool allowCachedIcons) {
     const bool entering=!queueIconsOnly_;
     const bool changed=entering || networkPaused_!=pauseNetwork || allowCachedIcons_!=allowCachedIcons;
     if(entering) {
+        decodeWanted_.erase(std::remove_if(decodeWanted_.begin(),decodeWanted_.end(),
+            [](const std::string& p){return p.find("/app_")==std::string::npos;}),decodeWanted_.end());
+        if(!decodedPath_.empty() && decodedPath_.find("/app_")==std::string::npos){
+            decodedPath_.clear();decodedIcon_={};
+        }
         for(auto it=queue_.begin();it!=queue_.end();) {
             if(it->path.find("/app_")==std::string::npos) {
                 pending_.erase(std::remove(pending_.begin(),pending_.end(),it->path),pending_.end());
@@ -611,13 +618,13 @@ int ImageCache::workerMain(){HttpClient http;if(http.init()!=HttpResult::Ok){dia
     const bool directoryReady=parent.empty()||ensureDirectory(parent);
     if(!directoryReady)diagnostics::log(std::string("[ImageCache] cannot create image bucket path=")+parent);
     HttpResult r=directoryReady?http.downloadToFile(job.url,job.path,0,onProgress,shouldCancel,attempts):HttpResult::IoError;
-    if(directoryReady&&archiveImage){/* archive.org image spacing */sceKernelDelayThread(150*1000);}const uint64_t doneBytes=latestDownloaded,doneTotal=latestTotal;sceKernelLockMutex(mutex_,1,nullptr);const bool cancelled=cancelRequested_||r==HttpResult::Cancelled||stopping_;sceKernelUnlockMutex(mutex_,1);if(cancelled){sceIoRemove(job.path.c_str());sceKernelLockMutex(mutex_,1,nullptr);pending_.erase(std::remove(pending_.begin(),pending_.end(),job.path),pending_.end());currentFile_.clear();currentPath_.clear();currentDownloaded_=0;currentTotal_=0;currentSpeed_=0;cancelRequested_=false;workerBusy_=false;sceKernelUnlockMutex(mutex_,1);/* routine off-screen image cancellation */continue;}bool valid=false;if(r==HttpResult::Ok){SceIoStat st={};valid=sceIoGetstat(job.path.c_str(),&st)>=0&&st.st_size>0;}if(valid)valid=normalizeImageForVita(job.path,job.path.find("/app_")!=std::string::npos?APP_IMAGE_MAX_DIM:SCREENSHOT_IMAGE_MAX_DIM);sceKernelLockMutex(mutex_,1,nullptr);const bool cancelledAfterNormalize=cancelRequested_||stopping_;if(!cancelledAfterNormalize&&r==HttpResult::Ok&&valid){completedBytes_+=doneBytes;if(doneTotal>0)completedTotalBytes_+=doneTotal;}currentFile_.clear();currentPath_.clear();currentDownloaded_=0;currentTotal_=0;currentSpeed_=0;cancelRequested_=false;sceKernelUnlockMutex(mutex_,1);if(cancelledAfterNormalize){if(valid){markReady(job.path);}else{sceIoRemove(job.path.c_str());}sceKernelLockMutex(mutex_,1,nullptr);pending_.erase(std::remove(pending_.begin(),pending_.end(),job.path),pending_.end());cancelRequested_=false;workerBusy_=false;sceKernelUnlockMutex(mutex_,1);/* Keep a fully normalized image on disk; a future visit needs no download. */continue;}if(valid){markReady(job.path);pruneSupersededVersions(job.path);/* Successful image downloads are silent. Errors remain logged below. */}else{sceIoRemove(job.path.c_str());char m[1000];sceClibSnprintf(m,sizeof(m),"[ImageCache] failed url=%s path=%s attempt=%d http=%d error=%s",job.url.c_str(),job.path.c_str(),job.attempt+1,http.lastStatusCode(),http.lastError().c_str());diagnostics::log(m);if(!http.lastSourceUnavailable()&&job.attempt+1<MAX_RETRIES&&!stopping_){sceKernelDelayThread((job.attempt+1)*250*1000);job.attempt++;sceKernelLockMutex(mutex_,1,nullptr);queue_.push_back(job);sceKernelUnlockMutex(mutex_,1);}else {
+    if(directoryReady&&archiveImage){/* archive.org image spacing */sceKernelDelayThread(150*1000);}const uint64_t doneBytes=latestDownloaded,doneTotal=latestTotal;sceKernelLockMutex(mutex_,1,nullptr);const bool cancelled=cancelRequested_||r==HttpResult::Cancelled||stopping_;sceKernelUnlockMutex(mutex_,1);if(cancelled){sceIoRemove(job.path.c_str());sceKernelLockMutex(mutex_,1,nullptr);pending_.erase(std::remove(pending_.begin(),pending_.end(),job.path),pending_.end());currentFile_.clear();currentPath_.clear();currentDownloaded_=0;currentTotal_=0;currentSpeed_=0;cancelRequested_=false;workerBusy_=false;sceKernelUnlockMutex(mutex_,1);/* routine off-screen image cancellation */continue;}bool valid=false;if(r==HttpResult::Ok){SceIoStat st={};valid=sceIoGetstat(job.path.c_str(),&st)>=0&&st.st_size>0;}if(valid)valid=normalizeImageForVita(job.path,job.path.find("/app_")!=std::string::npos?APP_IMAGE_MAX_DIM:SCREENSHOT_IMAGE_MAX_DIM);sceKernelLockMutex(mutex_,1,nullptr);const bool cancelledAfterNormalize=cancelRequested_||stopping_;if(!cancelledAfterNormalize&&r==HttpResult::Ok&&valid){completedBytes_+=doneBytes;if(doneTotal>0)completedTotalBytes_+=doneTotal;}currentFile_.clear();currentPath_.clear();currentDownloaded_=0;currentTotal_=0;currentSpeed_=0;cancelRequested_=false;sceKernelUnlockMutex(mutex_,1);if(cancelledAfterNormalize){if(valid){markReady(job.path);}else{sceIoRemove(job.path.c_str());}sceKernelLockMutex(mutex_,1,nullptr);pending_.erase(std::remove(pending_.begin(),pending_.end(),job.path),pending_.end());cancelRequested_=false;workerBusy_=false;sceKernelUnlockMutex(mutex_,1);/* Keep a fully normalized image on disk; a future visit needs no download. */continue;}if(valid){markReady(job.path);pruneSupersededVersions(job.path);/* Successful image downloads are silent. Errors remain logged below. */}else{sceIoRemove(job.path.c_str());char m[1000];sceClibSnprintf(m,sizeof(m),"[ImageCache] failed url=%s path=%s attempt=%d http=%d error=%s",job.url.c_str(),job.path.c_str(),job.attempt+1,http.lastStatusCode(),http.lastError().c_str());diagnostics::log(m);if(r!=HttpResult::Ok&&!http.lastSourceUnavailable()&&job.attempt+1<MAX_RETRIES&&!stopping_){sceKernelDelayThread((job.attempt+1)*250*1000);job.attempt++;sceKernelLockMutex(mutex_,1,nullptr);queue_.push_back(job);sceKernelUnlockMutex(mutex_,1);}else {
             // When an Archive edge serves HTTP 5xx, back off this single URL
             // so other visible icons have a chance to download first.
             const long status=http.lastStatusCode();
             // A currently unreachable host should not requeue the same icon
             // repeatedly while blocking images hosted on GitHub/GitLab.
-            const uint64_t retryDelay=(archiveImage &&
+            const uint64_t retryDelay=r==HttpResult::Ok?60000000ULL:(archiveImage &&
                 (http.lastSourceUnavailable() || (status>=500 && status<=599)))
                 ? 45000000ULL : RETRY_COOLDOWN_US;
             markFailed(job.path,retryDelay);

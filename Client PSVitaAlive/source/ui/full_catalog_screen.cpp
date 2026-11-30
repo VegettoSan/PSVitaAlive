@@ -98,13 +98,13 @@ struct QueueUiSpan {
     uint64_t& lastLog;
     uint64_t begin;
     QueueUiSpan(const char* name,uint64_t& last):label(name),lastLog(last),
-        begin(gQueueSessionProtection?sceKernelGetProcessTimeWide():0){}
+        begin(sceKernelGetProcessTimeWide()){}
     ~QueueUiSpan(){
         if(!begin)return;
         const uint64_t now=sceKernelGetProcessTimeWide();
         if(now-begin<100000ULL || (lastLog && now-lastLog<5000000ULL))return;
         lastLog=now;
-        diagnostics::log(std::string("[QueueUiPerf] operation=")+label+" ms="+std::to_string((now-begin)/1000ULL));
+        diagnostics::log(std::string(gQueueSessionProtection?"[QueueUiPerf] operation=":"[UiPerf] operation=")+label+" ms="+std::to_string((now-begin)/1000ULL));
     }
 };
 // The catalog and its embedded keyboard render with vita2d only.
@@ -8157,12 +8157,12 @@ bool FullCatalogScreen::prepareImageTexture(const std::string&url,const std::str
         const auto now=sceKernelGetProcessTimeWide();
         if(now<queueImageDecodeAfterUs_)return false;
     }
-    // In a protected queue session, never read or decode a PNG on the UI
-    // thread. The existing cache worker publishes one bounded RGBA image.
-    if(queueProtected_ && ns=="app") {
+    // All normalized catalog images are decoded on the existing cache worker.
+    // Only the bounded RGBA upload touches the GPU on the UI thread.
+    {
         ImageCache::DecodedIcon pixels;
         if(!imageCache_->takeDecodedIcon(path,pixels))return false;
-        queueImageDecodeAfterUs_=sceKernelGetProcessTimeWide()+350000ULL;
+        if(queueProtected_)queueImageDecodeAfterUs_=sceKernelGetProcessTimeWide()+350000ULL;
         if(!pixels.width || !pixels.height ||
            pixels.rgba.size()!=static_cast<size_t>(pixels.width)*pixels.height*4) {
             failedTextureLoads.insert(path);return true;
@@ -8183,18 +8183,6 @@ bool FullCatalogScreen::prepareImageTexture(const std::string&url,const std::str
         textures_[path]=texture;textureOrder_.push_back(path);
         return true;
     }
-    // Only completed, validated cache files are published as ready.
-    // Count a decode attempt even if it fails or replaces an LRU texture.
-    static uint64_t lastLog=0;
-    QueueUiSpan perf("icon_decode",lastLog);
-    vita2d_texture*t=nullptr;
-    const char*e=extOf(path);
-    if(std::strcmp(e,".jpg")==0||std::strcmp(e,".jpeg")==0)t=vita2d_load_JPEG_file(path.c_str());
-    else t=vita2d_load_PNG_file(path.c_str());
-    if(!t){failedTextureLoads.insert(path);SceIoStat st={};long long sz=-1;if(sceIoGetstat(path.c_str(),&st)>=0)sz=(long long)st.st_size;char m[700];sceClibSnprintf(m,sizeof(m),"[UI] texture load failed ns=%s path=%s size=%lld",ns.c_str(),path.c_str(),sz);diagnostics::log(m);return true;}
-    evictTextureIfNeeded(ns);
-    textures_[path]=t;textureOrder_.push_back(path);
-    return true;
 }
 int FullCatalogScreen::detailScreenshotContentOffset(const CatalogItem& item, int panelWidth) {
     // Exactly mirror drawDetailLinks + emitTextSection. Old visibility code
@@ -8250,12 +8238,23 @@ bool FullCatalogScreen::prepareHistoryIcon(size_t index) {
     if(it!=textures_.end() && it->second){touchTexture(path);return false;}
     imageCache_->requestHistoryIcon(key);
     if(!imageCache_->isReady(path))return false;
-    // v3 entries contain normalized PNGs, including the .img suffix.
-    auto* texture=vita2d_load_PNG_file(path.c_str());
-    if(texture) {
-        evictTextureIfNeeded("app");
-        textures_[path]=texture;textureOrder_.push_back(path);
-    } else historyFailedIconPaths_.insert(path);
+    ImageCache::DecodedIcon pixels;
+    if(!imageCache_->takeDecodedIcon(path,pixels))return false;
+    if(!pixels.width || !pixels.height ||
+       pixels.rgba.size()!=static_cast<size_t>(pixels.width)*pixels.height*4) {
+        historyFailedIconPaths_.insert(path);return true;
+    }
+    auto* texture=vita2d_create_empty_texture(pixels.width,pixels.height);
+    if(!texture){historyFailedIconPaths_.insert(path);return true;}
+    auto* dst=static_cast<unsigned char*>(vita2d_texture_get_datap(texture));
+    const size_t stride=vita2d_texture_get_stride(texture),rowBytes=static_cast<size_t>(pixels.width)*4;
+    if(!dst || stride<rowBytes) {
+        vita2d_free_texture(texture);historyFailedIconPaths_.insert(path);return true;
+    }
+    for(unsigned y=0;y<pixels.height;++y)
+        std::memcpy(dst+y*stride,pixels.rgba.data()+y*rowBytes,rowBytes);
+    evictTextureIfNeeded("app");
+    textures_[path]=texture;textureOrder_.push_back(path);
     return true;
 }
 void FullCatalogScreen::drawHistoryIcon(size_t index,int x,int y,int size) {
@@ -9225,11 +9224,22 @@ LocalInstallInfo FullCatalogScreen::queryLocalInstall(const CatalogItem& item) {
     if (catalogLoading_ || nowMs < installStatusWarmupUntilMs_) {
         return unknown;
     }
-    if(queuePassiveRead_ && queueProtected_) {
-        if(state_.catalog==CatalogType::Homebrew) {
-            const auto cached=installProbeCache().find(key);
-            return cached!=installProbeCache().end() && cached->second.valid?cached->second.info:unknown;
+    // Homebrew status is read from the shared worker snapshot, not SFO/receipts
+    // on the draw thread. Negative entries need no per-item allocation or stat.
+    if(state_.catalog==CatalogType::Homebrew) {
+        if(updateScanDirReady_ && !updateInstalledIds_.count(tid)) {
+            LocalInstallInfo absent;
+            absent.state=LocalInstallState::NotInstalled;
+            return absent;
         }
+        const auto cached=installProbeCache().find(key);
+        if(cached!=installProbeCache().end() && cached->second.valid)
+            return cached->second.info;
+        if(gAsyncInstallProbe.thread>=0 || queueProtected_)return unknown;
+        // Rare worker-init failure: preserve functionality via the old
+        // budgeted synchronous fallback, never during a protected queue.
+    }
+    if(queuePassiveRead_ && queueProtected_) {
         const auto cached=installStatusCache_.find(item.titleId);
         return cached==installStatusCache_.end()?unknown:cached->second;
     }
@@ -9258,16 +9268,6 @@ LocalInstallInfo FullCatalogScreen::queryLocalInstall(const CatalogItem& item) {
     auto& cache = installProbeCache();
     auto cached = cache.find(key);
 
-    constexpr uint64_t kPositiveTtlMs = 8000;
-    constexpr uint64_t kNegativeTtlMs = 4000;
-    if (cached != cache.end() && cached->second.valid) {
-        const uint64_t age = nowMs >= cached->second.checkedMs ? nowMs - cached->second.checkedMs : 0;
-        const uint64_t ttl =
-            (cached->second.info.state == LocalInstallState::NotInstalled)
-                ? kNegativeTtlMs
-                : kPositiveTtlMs;
-        if (age < ttl) return cached->second.info;
-    }
 
     if (!consumeInstallProbeBudget(nowMs)) {
         if (cached != cache.end() && cached->second.valid) return cached->second.info;
@@ -9334,17 +9334,14 @@ void FullCatalogScreen::refreshVisibleQueueInstallStatus() {
         const auto& item=view[i];
         std::string tid=item.titleId;
         for(char& ch:tid)if(ch>='a' && ch<='z')ch=static_cast<char>(ch-'a'+'A');
+        if(updateScanDirReady_ && !updateInstalledIds_.count(tid))return 0;
         const auto it=cache.find(installProbeKey(tid,item.version,item.dataRevision));
-        if(it==cache.end() || !it->second.valid)return 2;
-        const uint64_t ttl=it->second.info.state==LocalInstallState::NotInstalled?4000ULL:8000ULL;
-        return nowMs>=it->second.checkedMs && nowMs-it->second.checkedMs>=ttl?1:0;
+        return it==cache.end() || !it->second.valid?2:0;
     };
     int candidate=-1;
     // A missing selected detail takes precedence over every background card.
     if(rank(selected)==2)candidate=selected;
     if(candidate<0)for(int i=first;i<end;++i)if(rank(i)==2){candidate=i;break;}
-    if(candidate<0 && rank(selected)==1)candidate=selected;
-    if(candidate<0)for(int i=first;i<end;++i)if(rank(i)==1){candidate=i;break;}
     // At most one outstanding request and one submission attempt per 250 ms.
     // Drawing remains cache-only.
     queueInstallProbeAfterUs_=now+250000ULL;
@@ -9481,10 +9478,9 @@ bool FullCatalogScreen::detailNeedsGameFilesNotice(const CatalogItem& item, bool
     if(queuePassiveRead_ && queueProtected_)
         return detailGameFilesCheckMs_!=0 && detailGameFilesProbeId_==item.id && detailGameFilesAppInstalled_==installed && detailGameFilesMissing_;
     const uint64_t nowMs = sceKernelGetProcessTimeWide() / 1000ULL;
-    // Selected detail only, with bounded Getstat probes every four seconds.
+    // Selected detail only. Install/catalog invalidation resets this snapshot;
+    // repeatedly stat'ing identical game files while a detail is open is wasteful.
     if (detailGameFilesProbeId_ != item.id || detailGameFilesCheckMs_ == 0 ||
-        nowMs < detailGameFilesCheckMs_ ||
-        nowMs - detailGameFilesCheckMs_ >= 4000ULL ||
         detailGameFilesAppInstalled_ != installed) {
         detailGameFilesProbeId_ = item.id;
         detailGameFilesCheckMs_ = nowMs ? nowMs : 1;
@@ -13343,7 +13339,8 @@ void FullCatalogScreen::advanceUpdateScan() {
         !pluginChoiceModal_ && !pspSetupModal_ && !isTransitioning() && state_.mode!=UiMode::SETTINGS;
     const uint64_t now=sceKernelGetProcessTimeWide();
     if(p.globalScan && p.slot.load(std::memory_order_acquire)==InstallProbeSlot::Ready) {
-        if(safe && p.requestEpoch==p.epoch && updateScanDirty_) {
+        if(state_.catalog==CatalogType::Homebrew && !catalogLoading_ &&
+           p.requestEpoch==p.epoch && updateScanDirty_) {
             if(p.scanDirectory) {
                 if(p.directoryOk) {
                     updateInstalledIds_=std::move(p.directoryIds);updateScanDirReady_=true;
@@ -13366,12 +13363,15 @@ void FullCatalogScreen::advanceUpdateScan() {
         p.slot.store(InstallProbeSlot::Empty,std::memory_order_release);
     }
     if(!safe || p.thread<0 || now<updateScanAfterUs_ || now/1000ULL<installStatusWarmupUntilMs_ ||
-       catalogSwitchCooldownFrames_ || verticalNavHeld_ || updateBatchNext_<updateBatch_.size() ||
+       catalogSwitchCooldownFrames_ || verticalNavHeld_ ||
+       (!updateCenterVisible_ && (imageWorkResumeAfterUs_>now ||
+          std::fabs(static_cast<float>(state_.catalogScrollRow)-visualCatalogScroll_)>0.08f ||
+          std::fabs(static_cast<float>(state_.detailScroll)-visualDetailScroll_)>4.0f)) ||
+       updateBatchNext_<updateBatch_.size() ||
        p.slot.load(std::memory_order_acquire)!=InstallProbeSlot::Empty)return;
-    if(!updateScanDirty_) {
-        if(updateCenterVisible_)return;
-        resetUpdateScan(false);
-    }
+    // A completed scan remains authoritative until catalog/install invalidation.
+    // Merely waiting, navigating or closing the center must not restart it.
+    if(!updateScanDirty_)return;
     if(updateScanDirReady_) {
         unsigned examined=0;
         while(updateScanNext_<allItems_.size() && examined++<64) {
@@ -13382,14 +13382,15 @@ void FullCatalogScreen::advanceUpdateScan() {
         if(updateScanNext_>=allItems_.size()) {
             const size_t focusedIndex=updateFocus_>=0 && updateFocus_<static_cast<int>(updateRows_.size())?
                 updateRows_[updateFocus_].index:static_cast<size_t>(-1);
-            updateRows_.swap(updateScanRows_);updateScanRows_.clear();updateInstalledIds_.clear();
+            updateRows_.swap(updateScanRows_);updateScanRows_.clear();
+            // Keep the directory snapshot for cache-only negative badge/filter checks.
             for(size_t r=0;r<updateRows_.size();++r)if(updateRows_[r].index==focusedIndex){updateFocus_=static_cast<int>(r);break;}
             if(updateTouchDown_){updateTouchDown_=false;updateTouchAwaitRelease_=true;}
             for(auto it=updateSelected_.begin();it!=updateSelected_.end();) {
                 if(std::none_of(updateRows_.begin(),updateRows_.end(),[&](const auto& row){return row.index==*it;}))it=updateSelected_.erase(it);
                 else ++it;
             }
-            updateScanDirty_=false;updateScanActive_=false;updateScanAfterUs_=now+60000000ULL;moveUpdateFocus(0);
+            updateScanDirty_=false;updateScanActive_=false;updateScanAfterUs_=0;moveUpdateFocus(0);
             if(!updateChipVisible() && navigationFocus_.zone==FocusZone::Footer && navigationFocus_.index==4)navigationFocus_.index=2;
             diagnostics::log("[Updates] confirmed="+std::to_string(updateRows_.size()));
             return;
