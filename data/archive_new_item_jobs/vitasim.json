@@ -1,0 +1,56 @@
+{
+  "app_id": "vitasim",
+  "identifier": "psvitaalive-vitasim",
+  "source_url": "https://github.com/Reyanon/VitaSim/releases/download/v0.18.58/VitaSim_v0.18.58.vpk",
+  "files": {
+    "vitasim v0.18.58.vpk": {
+      "size": 3570209,
+      "md5": "fee3d2d67df6af99e45a311a64f1f365",
+      "sha256": "cdcd1f1134d75e86a276fc712ff690f6b8fa7f78d0fbcd66216551ba51d402b9"
+    },
+    "icon0.png": {
+      "size": 5280,
+      "md5": "fe0fbf5593ede2763ce3da3d314ec865",
+      "sha256": "58fefcc6b966fb48393fa20333f65169ee54654092bb95ec95e56ca6044568e3"
+    },
+    "shot_01.png": {
+      "size": 44542,
+      "md5": "52707e230b9e3ff609db2fdb1920cd71",
+      "sha256": "56e47b55868a073c52a863bab5c3fd86d8a7394202de7efa998b9baad188f77d"
+    },
+    "shot_02.png": {
+      "size": 20952,
+      "md5": "de85a9c6b76b09ea24f1883577822dfe",
+      "sha256": "a197d58d62801344d24f86d570e2e4d7d0223cc7e07515686b83e3efc79c2d77"
+    },
+    "SOURCES.txt": {
+      "size": 791,
+      "md5": "733a5bb6db3aa933ebd15361281ea811",
+      "sha256": "a4dd32dc31f643b3b045304d659150f143b3515e22c97a1113e773e3c0e1f22f"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitasim/58fefcc6b966fb48393fa20333f65169ee54654092bb95ec95e56ca6044568e3.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitasim/56e47b55868a073c52a863bab5c3fd86d8a7394202de7efa998b9baad188f77d.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitasim/a197d58d62801344d24f86d570e2e4d7d0223cc7e07515686b83e3efc79c2d77.png": "shot_02.png"
+  },
+  "attempted": [
+    "vitasim v0.18.58.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-11-30T18:36:40+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "SIMS00001",
+    "name": "VitaSim",
+    "search_title": "VitaSim",
+    "version": "0.18.58",
+    "repo": "Reyanon/VitaSim",
+    "tag": "v0.18.58",
+    "asset": "VitaSim_v0.18.58.vpk",
+    "url": "https://github.com/Reyanon/VitaSim/releases/download/v0.18.58/VitaSim_v0.18.58.vpk",
+    "size": 3570209,
+    "sha256": "cdcd1f1134d75e86a276fc712ff690f6b8fa7f78d0fbcd66216551ba51d402b9",
+    "creator": "Reyanon"
+  }
+}
