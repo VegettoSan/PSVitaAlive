@@ -501,9 +501,9 @@
     "v": "1.7",
     "vd": "2026-11-29",
     "sz": 2706073,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/minigore2-vita/4b538cad67c8a41167ebfdb11f04e8be564884e69df60d1a4b7f3ea1e2f6ed67.png",
+    "ic": "https://archive.org/download/psvitaalive-minigore2-vita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/minigore2-vita/33a07da1947e7d6e371ee64e9f665e04ff87a0fbd2c0f3ed48962864a1beff44.png"
+      "https://archive.org/download/psvitaalive-minigore2-vita/shot_01.png"
     ],
     "sn": "Orbit",
     "si": "gh:1475218993",
@@ -518,7 +518,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/storxenon122-cmyk/Minigore2-vita/releases/download/v1.7/minigore2-v1.7.vpk",
+        "u": "https://archive.org/download/psvitaalive-minigore2-vita/minigore2-vita%20v1.7.vpk",
         "rec": true
       }
     ]
@@ -8383,9 +8383,9 @@
     "v": "1.1",
     "vd": "2026-11-07",
     "sz": 3568699,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pokerogue-vita/77115d6aa1353eb2319cd5ad2e9daa39f6d0371dff7e299fc29f43bd4f7ac684.png",
+    "ic": "https://archive.org/download/psvitaalive-pokerogue-vita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pokerogue-vita/1339b8df0b7b7368f00a1b9ac5a8ac7e0f15c3ba881d9bd074c7adae4030f21b.png"
+      "https://archive.org/download/psvitaalive-pokerogue-vita/shot_01.png"
     ],
     "sn": "Orbit",
     "si": "gh:1418706879",
@@ -8400,7 +8400,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/krappaU/pokerogue-vita/releases/download/v1.1/pokerogue-1.1.vpk",
+        "u": "https://archive.org/download/psvitaalive-pokerogue-vita/pokerogue-vita%20v1.1.vpk",
         "rec": true
       }
     ]
@@ -11311,9 +11311,9 @@
     "v": "1.0.0",
     "vd": "2026-10-27",
     "sz": 5267991,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ufo-40/a5d68e233c3ecd2d8a363bef33a8b4e3ae7e2adcf4120c910e57d57d8b16ffe6.png",
+    "ic": "https://archive.org/download/psvitaalive-ufo-40/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ufo-40/737bedd6ca23fa2ef4c9bc9f4fe2a5808a123dbc19de9659846b488c8a86f935.png"
+      "https://archive.org/download/psvitaalive-ufo-40/shot_01.png"
     ],
     "sn": "Orbit",
     "si": "gh:1386331563",
@@ -11328,7 +11328,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/naniiic137/ufo-40/releases/download/v1.0.0/ufo40.vpk",
+        "u": "https://archive.org/download/psvitaalive-ufo-40/ufo-40%20v1.0.0.vpk",
         "rec": true
       }
     ]
@@ -52955,10 +52955,10 @@
     "v": "bmax-v2",
     "vd": "2020-09-22",
     "sz": 527449,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bmax/a52c1b25df4b2542f8fb6a113238321086f39d424203602924f3d1997b921a07.png",
+    "ic": "https://archive.org/download/psvitaalive-bmax/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bmax/ff490b4ec4bfb72bac9f9cf8d87abb1c048e41115ff4df9ca062e49db5c1a7b5.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bmax/c0d977244e7784b2937ae4f1feff7035c06f920e22f5b52cad0a29a9c1f8949e.png"
+      "https://archive.org/download/psvitaalive-bmax/shot_01.png",
+      "https://archive.org/download/psvitaalive-bmax/shot_02.png"
     ],
     "sn": "Orbit",
     "si": "gh:296150916",
@@ -52973,7 +52973,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Bunkai9448/BMAX/releases/download/bmax-v2/BMAX-v2.vpk",
+        "u": "https://archive.org/download/psvitaalive-bmax/bmax%20bmax-v2--47aac8af69ea81ce17210c2c.vpk",
         "rec": true
       }
     ]
