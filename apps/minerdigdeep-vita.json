@@ -16,9 +16,9 @@
   "v": "00.02",
   "vd": "2026-11-29",
   "sz": 2342617,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/minerdigdeep-vita/1ce21a5ea137786e195a1971e96ed6036e6047b6cc0dda56b64c24c077d7a8c6.png",
+  "ic": "https://archive.org/download/psvitaalive-minerdigdeep-vita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/minerdigdeep-vita/738c2b4f1ea7d4f0c73a4e3e6bf30020d67d8918070d2ce4d0d1435b239cfb1f.png"
+    "https://archive.org/download/psvitaalive-minerdigdeep-vita/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:1475947844",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/vitaslop/MinerDigDeep-Vita/releases/download/v00.02/MinerDigDeepVita-00.02.vpk",
+      "u": "https://archive.org/download/psvitaalive-minerdigdeep-vita/minerdigdeep-vita%20v00.02.vpk",
       "rec": true
     }
   ]
