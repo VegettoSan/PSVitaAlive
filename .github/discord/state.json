@@ -1723,7 +1723,7 @@
       "version": "v.1.0"
     },
     "KOTR00001": {
-      "version": "0.5.0"
+      "version": "0.5.2"
     },
     "KOTR00002": {
       "version": "0.6.0"
@@ -2365,13 +2365,13 @@
       "version": "1.10"
     },
     "PFBN00001": {
-      "version": "v.7.1"
+      "version": "7.2"
     },
     "PGBA00001": {
-      "version": "v.7.1"
+      "version": "7.2"
     },
     "PGEN00001": {
-      "version": "v.7.1"
+      "version": "7.2"
     },
     "PICKRV016": {
       "version": "v.1.1"
@@ -2404,7 +2404,7 @@
       "version": "v.0.05"
     },
     "PKGJ00000": {
-      "version": "v.0.57"
+      "version": "0.61-test0"
     },
     "PLMN00001": {
       "version": "v.2.5"
@@ -2422,7 +2422,7 @@
       "version": "v.1.0"
     },
     "PNES00001": {
-      "version": "v.7.1"
+      "version": "7.2"
     },
     "PNJN00001": {
       "version": "0.9.1"
@@ -2497,7 +2497,7 @@
       "version": "v.2.1"
     },
     "PSNE00001": {
-      "version": "v.7.1"
+      "version": "7.2"
     },
     "PSP2PUP00": {
       "version": "v.1.3"
@@ -2665,7 +2665,7 @@
       "version": "01.40"
     },
     "PSVZ00004": {
-      "version": "v.1.0.0"
+      "version": "1.2.0"
     },
     "PSVZ5I001": {
       "version": "0.2"
@@ -3337,7 +3337,7 @@
       "version": "v.1.3"
     },
     "STSV00001": {
-      "version": "1.0.3"
+      "version": "1.0.4"
     },
     "STWF00001": {
       "version": "v.0.9-hotfix.0"
@@ -3826,7 +3826,7 @@
       "version": "v.1.0"
     },
     "VRPS50001": {
-      "version": "v.3.1.0"
+      "version": "4.2.2"
     },
     "VRST00001": {
       "version": "v.0.10"
