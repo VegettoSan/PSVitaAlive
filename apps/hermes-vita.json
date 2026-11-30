@@ -9,7 +9,7 @@
   ],
   "cid": "networking",
   "sids": [
-    "other"
+    "ai-assistants"
   ],
   "req": "- Prefer to let Hermes do it? scripts/install-plugin.sh also copies the hermes-vita skill, so you can just ask Hermes: \"set up hermes-vita\".",
   "st": "Archive",

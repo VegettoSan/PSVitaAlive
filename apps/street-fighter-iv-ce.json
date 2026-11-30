@@ -9,9 +9,9 @@
   ],
   "cid": "ports",
   "sids": [
+    "fighting",
     "arcade",
-    "source-port",
-    "other"
+    "source-port"
   ],
   "v": "1.0 rc3",
   "vd": "2026-10-16",

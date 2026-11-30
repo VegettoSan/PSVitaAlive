@@ -10,6 +10,7 @@
   ],
   "cid": "ports",
   "sids": [
+    "open-world",
     "action",
     "shooter",
     "simulation",

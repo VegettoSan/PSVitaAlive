@@ -9,7 +9,7 @@
   ],
   "cid": "utilities",
   "sids": [
-    "other"
+    "homebrew-store"
   ],
   "req": "- After installing or updating to PS Vita Hub v1.0.0, you MUST reboot your PS Vita once so SceShell loads the updated 64-bit ur0:tai/psvitahub_daemon.suprx daemon (ZIP64 >2 GB extraction, LiveArea C2 error suppression, and SceShell uninstall fallback).",
   "st": "Archive",

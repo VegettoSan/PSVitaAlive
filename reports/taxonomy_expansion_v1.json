@@ -1,0 +1,7280 @@
+{
+  "schema_version": 1,
+  "scanned": 1388,
+  "changed": 186,
+  "changed_by_category": {
+    "ports": 124,
+    "media": 2,
+    "networking": 4,
+    "games": 34,
+    "utilities": 15,
+    "plugins": 2,
+    "emulators": 4,
+    "system": 1
+  },
+  "remaining_other": 906,
+  "changes": [
+    {
+      "id": "60-seconds",
+      "category": "ports",
+      "before": [
+        "simulation",
+        "strategy",
+        "source-port"
+      ],
+      "after": [
+        "survival",
+        "simulation",
+        "strategy",
+        "source-port"
+      ],
+      "evidence": [
+        "reviewed title: survival"
+      ]
+    },
+    {
+      "id": "absvita",
+      "category": "media",
+      "before": [
+        "audio"
+      ],
+      "after": [
+        "audiobooks",
+        "audio"
+      ],
+      "evidence": [
+        "reviewed application: audiobooks"
+      ]
+    },
+    {
+      "id": "air-vita",
+      "category": "networking",
+      "before": [
+        "streaming"
+      ],
+      "after": [
+        "wireless-display",
+        "streaming"
+      ],
+      "evidence": [
+        "reviewed application: wireless-display"
+      ]
+    },
+    {
+      "id": "alisa-vita",
+      "category": "ports",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "horror"
+      ],
+      "evidence": [
+        "reviewed title: horror"
+      ]
+    },
+    {
+      "id": "amnesia-the-dark-descent",
+      "category": "ports",
+      "before": [
+        "action",
+        "strategy"
+      ],
+      "after": [
+        "horror",
+        "action",
+        "strategy"
+      ],
+      "evidence": [
+        "reviewed title: horror"
+      ]
+    },
+    {
+      "id": "another-metroid-2-remake",
+      "category": "ports",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "metroidvania"
+      ],
+      "evidence": [
+        "reviewed title: metroidvania"
+      ]
+    },
+    {
+      "id": "arcaea",
+      "category": "ports",
+      "before": [
+        "arcade",
+        "puzzle",
+        "strategy"
+      ],
+      "after": [
+        "rhythm",
+        "arcade",
+        "puzzle",
+        "strategy"
+      ],
+      "evidence": [
+        "reviewed title: rhythm"
+      ]
+    },
+    {
+      "id": "balatro-vita",
+      "category": "ports",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "card"
+      ],
+      "evidence": [
+        "reviewed title: card"
+      ]
+    },
+    {
+      "id": "battleship-arena",
+      "category": "games",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "board"
+      ],
+      "evidence": [
+        "reviewed title: board"
+      ]
+    },
+    {
+      "id": "battleship-vita",
+      "category": "ports",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "board"
+      ],
+      "evidence": [
+        "reviewed title: board"
+      ]
+    },
+    {
+      "id": "beat2x-vita",
+      "category": "ports",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "rhythm"
+      ],
+      "evidence": [
+        "reviewed title: rhythm"
+      ]
+    },
+    {
+      "id": "benny",
+      "category": "games",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "horror"
+      ],
+      "evidence": [
+        "explicit description: horror"
+      ]
+    },
+    {
+      "id": "better-homebrew-browser",
+      "category": "utilities",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "homebrew-store"
+      ],
+      "evidence": [
+        "reviewed application: homebrew-store"
+      ]
+    },
+    {
+      "id": "better-qr-scanner",
+      "category": "utilities",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "qr-scanner"
+      ],
+      "evidence": [
+        "reviewed application: qr-scanner"
+      ]
+    },
+    {
+      "id": "biohazard-vita",
+      "category": "ports",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "horror"
+      ],
+      "evidence": [
+        "reviewed title: horror"
+      ]
+    },
+    {
+      "id": "biohazard4-vita",
+      "category": "ports",
+      "before": [
+        "fps",
+        "shooter",
+        "other"
+      ],
+      "after": [
+        "horror",
+        "fps",
+        "shooter"
+      ],
+      "evidence": [
+        "reviewed title: horror"
+      ]
+    },
+    {
+      "id": "blades-of-fury-vita",
+      "category": "ports",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "fighting"
+      ],
+      "evidence": [
+        "reviewed title: fighting"
+      ]
+    },
+    {
+      "id": "blasphemous-vita",
+      "category": "ports",
+      "before": [
+        "platformer"
+      ],
+      "after": [
+        "metroidvania",
+        "platformer"
+      ],
+      "evidence": [
+        "reviewed title: metroidvania"
+      ]
+    },
+    {
+      "id": "bloons-td-5-vita",
+      "category": "ports",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "tower-defense"
+      ],
+      "evidence": [
+        "reviewed title: tower-defense"
+      ]
+    },
+    {
+      "id": "bonkbots",
+      "category": "games",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "fighting"
+      ],
+      "evidence": [
+        "explicit description: fighting"
+      ]
+    },
+    {
+      "id": "bookr-mod-vita",
+      "category": "utilities",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "ebook-reader"
+      ],
+      "evidence": [
+        "reviewed application: ebook-reader"
+      ]
+    },
+    {
+      "id": "bsky-vita",
+      "category": "networking",
+      "before": [
+        "messaging"
+      ],
+      "after": [
+        "social-networks",
+        "messaging"
+      ],
+      "evidence": [
+        "reviewed application: social-networks"
+      ]
+    },
+    {
+      "id": "bubblepunk",
+      "category": "games",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "visual-novel"
+      ],
+      "evidence": [
+        "explicit description: visual-novel"
+      ]
+    },
+    {
+      "id": "bully-vita",
+      "category": "ports",
+      "before": [
+        "action",
+        "simulation",
+        "other"
+      ],
+      "after": [
+        "open-world",
+        "action",
+        "simulation"
+      ],
+      "evidence": [
+        "reviewed title: open-world"
+      ]
+    },
+    {
+      "id": "caffeine-for-vita",
+      "category": "plugins",
+      "before": [
+        "system"
+      ],
+      "after": [
+        "quick-menu",
+        "system"
+      ],
+      "evidence": [
+        "reviewed application: quick-menu"
+      ]
+    },
+    {
+      "id": "cardwars-vita",
+      "category": "ports",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "card"
+      ],
+      "evidence": [
+        "reviewed title: card"
+      ]
+    },
+    {
+      "id": "castlevania-attack-vita",
+      "category": "ports",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "metroidvania"
+      ],
+      "evidence": [
+        "reviewed title: metroidvania"
+      ]
+    },
+    {
+      "id": "chocolate-doom",
+      "category": "ports",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "fps"
+      ],
+      "evidence": [
+        "reviewed title: fps"
+      ]
+    },
+    {
+      "id": "coffee-talk-vita",
+      "category": "ports",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "visual-novel"
+      ],
+      "evidence": [
+        "reviewed title: visual-novel"
+      ]
+    },
+    {
+      "id": "connect-four",
+      "category": "games",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "board"
+      ],
+      "evidence": [
+        "reviewed title: board"
+      ]
+    },
+    {
+      "id": "cookie-clicker",
+      "category": "games",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "casual"
+      ],
+      "evidence": [
+        "reviewed title: casual"
+      ]
+    },
+    {
+      "id": "crosscraft-classic",
+      "category": "games",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "sandbox"
+      ],
+      "evidence": [
+        "reviewed title: sandbox"
+      ]
+    },
+    {
+      "id": "crosscraft-survivaltest",
+      "category": "games",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "survival"
+      ],
+      "evidence": [
+        "reviewed title: survival"
+      ]
+    },
+    {
+      "id": "crow-country",
+      "category": "ports",
+      "before": [
+        "strategy",
+        "source-port"
+      ],
+      "after": [
+        "horror",
+        "strategy",
+        "source-port"
+      ],
+      "evidence": [
+        "reviewed title: horror"
+      ]
+    },
+    {
+      "id": "cut-the-rope-classic",
+      "category": "ports",
+      "before": [
+        "arcade",
+        "puzzle"
+      ],
+      "after": [
+        "casual",
+        "arcade",
+        "puzzle"
+      ],
+      "evidence": [
+        "reviewed title: casual"
+      ]
+    },
+    {
+      "id": "cut-the-rope-magic",
+      "category": "ports",
+      "before": [
+        "arcade",
+        "puzzle"
+      ],
+      "after": [
+        "casual",
+        "arcade",
+        "puzzle"
+      ],
+      "evidence": [
+        "reviewed title: casual"
+      ]
+    },
+    {
+      "id": "cut-the-rope-vita",
+      "category": "games",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "casual"
+      ],
+      "evidence": [
+        "reviewed title: casual"
+      ]
+    },
+    {
+      "id": "dark-paradigm",
+      "category": "games",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "horror",
+        "survival"
+      ],
+      "evidence": [
+        "explicit description: horror",
+        "explicit description: survival"
+      ]
+    },
+    {
+      "id": "ddlc-love",
+      "category": "ports",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "visual-novel"
+      ],
+      "evidence": [
+        "reviewed title: visual-novel"
+      ]
+    },
+    {
+      "id": "ddvita",
+      "category": "ports",
+      "before": [
+        "strategy"
+      ],
+      "after": [
+        "roguelike",
+        "strategy"
+      ],
+      "evidence": [
+        "explicit description: roguelike"
+      ]
+    },
+    {
+      "id": "dead-space-vita",
+      "category": "ports",
+      "before": [
+        "action",
+        "shooter",
+        "strategy",
+        "other"
+      ],
+      "after": [
+        "horror",
+        "action",
+        "shooter",
+        "strategy"
+      ],
+      "evidence": [
+        "reviewed title: horror"
+      ]
+    },
+    {
+      "id": "demons-down",
+      "category": "games",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "fps"
+      ],
+      "evidence": [
+        "explicit description: fps"
+      ]
+    },
+    {
+      "id": "desert-golfing-vita",
+      "category": "ports",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "sports"
+      ],
+      "evidence": [
+        "reviewed title: sports"
+      ]
+    },
+    {
+      "id": "djmax-ray",
+      "category": "ports",
+      "before": [
+        "simulation",
+        "source-port"
+      ],
+      "after": [
+        "rhythm",
+        "simulation",
+        "source-port"
+      ],
+      "evidence": [
+        "reviewed title: rhythm"
+      ]
+    },
+    {
+      "id": "doki-doki-literature-club-vita",
+      "category": "ports",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "visual-novel"
+      ],
+      "evidence": [
+        "reviewed title: visual-novel"
+      ]
+    },
+    {
+      "id": "doom-vita",
+      "category": "games",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "fps"
+      ],
+      "evidence": [
+        "reviewed title: fps"
+      ]
+    },
+    {
+      "id": "doom64ex",
+      "category": "ports",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "fps"
+      ],
+      "evidence": [
+        "reviewed title: fps"
+      ]
+    },
+    {
+      "id": "dungeon-survivor",
+      "category": "ports",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "roguelike"
+      ],
+      "evidence": [
+        "explicit description: roguelike"
+      ]
+    },
+    {
+      "id": "easyvpk",
+      "category": "utilities",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "homebrew-store"
+      ],
+      "evidence": [
+        "reviewed application: homebrew-store"
+      ]
+    },
+    {
+      "id": "eduke32-vita",
+      "category": "ports",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "fps"
+      ],
+      "evidence": [
+        "reviewed title: fps"
+      ]
+    },
+    {
+      "id": "everlasting-summer-vita",
+      "category": "ports",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "visual-novel"
+      ],
+      "evidence": [
+        "reviewed title: visual-novel"
+      ]
+    },
+    {
+      "id": "fate-stay-night-realta-nua---ultimate-edition",
+      "category": "ports",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "visual-novel"
+      ],
+      "evidence": [
+        "reviewed title: visual-novel"
+      ]
+    },
+    {
+      "id": "five-nights-at-freddy-s",
+      "category": "ports",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "horror"
+      ],
+      "evidence": [
+        "reviewed title: horror"
+      ]
+    },
+    {
+      "id": "flycast-vita",
+      "category": "emulators",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "dreamcast"
+      ],
+      "evidence": [
+        "reviewed application: dreamcast"
+      ]
+    },
+    {
+      "id": "fnaf2-ps-vita",
+      "category": "ports",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "horror"
+      ],
+      "evidence": [
+        "reviewed title: horror"
+      ]
+    },
+    {
+      "id": "ftp-for-vita",
+      "category": "plugins",
+      "before": [
+        "networking"
+      ],
+      "after": [
+        "quick-menu",
+        "networking"
+      ],
+      "evidence": [
+        "reviewed application: quick-menu"
+      ]
+    },
+    {
+      "id": "gangstar-miami-vindication",
+      "category": "ports",
+      "before": [
+        "action",
+        "shooter",
+        "simulation",
+        "strategy",
+        "source-port"
+      ],
+      "after": [
+        "open-world",
+        "action",
+        "shooter",
+        "simulation",
+        "strategy",
+        "source-port"
+      ],
+      "evidence": [
+        "reviewed title: open-world"
+      ]
+    },
+    {
+      "id": "gangstar-rio",
+      "category": "ports",
+      "before": [
+        "action",
+        "shooter",
+        "simulation",
+        "strategy",
+        "source-port"
+      ],
+      "after": [
+        "open-world",
+        "action",
+        "shooter",
+        "simulation",
+        "strategy",
+        "source-port"
+      ],
+      "evidence": [
+        "reviewed title: open-world"
+      ]
+    },
+    {
+      "id": "gato-roboto",
+      "category": "ports",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "metroidvania"
+      ],
+      "evidence": [
+        "reviewed title: metroidvania"
+      ]
+    },
+    {
+      "id": "gta-3-vita",
+      "category": "ports",
+      "before": [
+        "action",
+        "shooter",
+        "simulation",
+        "strategy",
+        "source-port"
+      ],
+      "after": [
+        "open-world",
+        "action",
+        "shooter",
+        "simulation",
+        "strategy",
+        "source-port"
+      ],
+      "evidence": [
+        "reviewed title: open-world"
+      ]
+    },
+    {
+      "id": "gta-ctw-vita",
+      "category": "ports",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "open-world"
+      ],
+      "evidence": [
+        "reviewed title: open-world"
+      ]
+    },
+    {
+      "id": "gta-sa-vita",
+      "category": "ports",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "open-world"
+      ],
+      "evidence": [
+        "reviewed title: open-world"
+      ]
+    },
+    {
+      "id": "gta-vc-vita",
+      "category": "ports",
+      "before": [
+        "action",
+        "shooter",
+        "simulation",
+        "strategy",
+        "source-port"
+      ],
+      "after": [
+        "open-world",
+        "action",
+        "shooter",
+        "simulation",
+        "strategy",
+        "source-port"
+      ],
+      "evidence": [
+        "reviewed title: open-world"
+      ]
+    },
+    {
+      "id": "half-life-2",
+      "category": "ports",
+      "before": [
+        "fps",
+        "shooter",
+        "strategy",
+        "engine-port",
+        "other"
+      ],
+      "after": [
+        "fps",
+        "shooter",
+        "strategy",
+        "engine-port"
+      ],
+      "evidence": [
+        "reviewed title: fps"
+      ]
+    },
+    {
+      "id": "hermes-vita",
+      "category": "networking",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "ai-assistants"
+      ],
+      "evidence": [
+        "reviewed application: ai-assistants"
+      ]
+    },
+    {
+      "id": "higurashi-vita",
+      "category": "ports",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "visual-novel"
+      ],
+      "evidence": [
+        "reviewed title: visual-novel"
+      ]
+    },
+    {
+      "id": "hollow-knight-vita",
+      "category": "ports",
+      "before": [
+        "adventure",
+        "platformer",
+        "strategy",
+        "source-port",
+        "other"
+      ],
+      "after": [
+        "metroidvania",
+        "adventure",
+        "platformer",
+        "strategy",
+        "source-port"
+      ],
+      "evidence": [
+        "reviewed title: metroidvania"
+      ]
+    },
+    {
+      "id": "hyperfight-vita",
+      "category": "ports",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "fighting"
+      ],
+      "evidence": [
+        "reviewed title: fighting"
+      ]
+    },
+    {
+      "id": "imscared",
+      "category": "ports",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "horror"
+      ],
+      "evidence": [
+        "reviewed title: horror"
+      ]
+    },
+    {
+      "id": "inscryption-vita",
+      "category": "ports",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "card"
+      ],
+      "evidence": [
+        "reviewed title: card"
+      ]
+    },
+    {
+      "id": "j2vita",
+      "category": "emulators",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "java-me"
+      ],
+      "evidence": [
+        "reviewed application: java-me"
+      ]
+    },
+    {
+      "id": "jfblood-vita",
+      "category": "ports",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "fps"
+      ],
+      "evidence": [
+        "reviewed title: fps"
+      ]
+    },
+    {
+      "id": "jfduke3d-vita",
+      "category": "ports",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "fps"
+      ],
+      "evidence": [
+        "reviewed title: fps"
+      ]
+    },
+    {
+      "id": "jfsw-vita",
+      "category": "ports",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "fps"
+      ],
+      "evidence": [
+        "reviewed title: fps"
+      ]
+    },
+    {
+      "id": "juniper-s-knot-vita",
+      "category": "ports",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "visual-novel"
+      ],
+      "evidence": [
+        "reviewed title: visual-novel"
+      ]
+    },
+    {
+      "id": "katawa-shoujo-r7",
+      "category": "ports",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "visual-novel"
+      ],
+      "evidence": [
+        "reviewed title: visual-novel"
+      ]
+    },
+    {
+      "id": "katawa-shoujo",
+      "category": "ports",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "visual-novel"
+      ],
+      "evidence": [
+        "reviewed title: visual-novel"
+      ]
+    },
+    {
+      "id": "kof-a-2012",
+      "category": "ports",
+      "before": [
+        "arcade",
+        "source-port",
+        "other"
+      ],
+      "after": [
+        "fighting",
+        "arcade",
+        "source-port"
+      ],
+      "evidence": [
+        "reviewed title: fighting"
+      ]
+    },
+    {
+      "id": "kogre-s-mountain-kogremoun",
+      "category": "games",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "board"
+      ],
+      "evidence": [
+        "explicit description: board"
+      ]
+    },
+    {
+      "id": "kogre-s-mountain",
+      "category": "games",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "board"
+      ],
+      "evidence": [
+        "explicit description: board"
+      ]
+    },
+    {
+      "id": "mario-strikers-charged",
+      "category": "ports",
+      "before": [
+        "arcade",
+        "strategy",
+        "source-port",
+        "other"
+      ],
+      "after": [
+        "sports",
+        "arcade",
+        "strategy",
+        "source-port"
+      ],
+      "evidence": [
+        "reviewed title: sports"
+      ]
+    },
+    {
+      "id": "marvel-vs-capcom-2-dc-port",
+      "category": "ports",
+      "before": [
+        "arcade",
+        "source-port"
+      ],
+      "after": [
+        "fighting",
+        "arcade",
+        "source-port"
+      ],
+      "evidence": [
+        "reviewed title: fighting"
+      ]
+    },
+    {
+      "id": "marvel-vs-capcom-2",
+      "category": "ports",
+      "before": [
+        "arcade",
+        "strategy",
+        "source-port"
+      ],
+      "after": [
+        "fighting",
+        "arcade",
+        "strategy",
+        "source-port"
+      ],
+      "evidence": [
+        "reviewed title: fighting"
+      ]
+    },
+    {
+      "id": "minecraft-modern-legacy",
+      "category": "ports",
+      "before": [
+        "action",
+        "adventure",
+        "simulation",
+        "strategy",
+        "game-engine",
+        "other"
+      ],
+      "after": [
+        "sandbox",
+        "action",
+        "adventure",
+        "simulation",
+        "strategy",
+        "game-engine"
+      ],
+      "evidence": [
+        "reviewed title: sandbox"
+      ]
+    },
+    {
+      "id": "minecraft-pe-demo",
+      "category": "ports",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "sandbox"
+      ],
+      "evidence": [
+        "reviewed title: sandbox"
+      ]
+    },
+    {
+      "id": "minecraft-pe",
+      "category": "ports",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "sandbox"
+      ],
+      "evidence": [
+        "reviewed title: sandbox"
+      ]
+    },
+    {
+      "id": "modern-combat-2-black-pegasus",
+      "category": "ports",
+      "before": [
+        "action",
+        "fps",
+        "shooter",
+        "strategy"
+      ],
+      "after": [
+        "fps",
+        "action",
+        "shooter",
+        "strategy"
+      ],
+      "evidence": [
+        "reviewed title: fps"
+      ]
+    },
+    {
+      "id": "modern-combat-3-fallen-nation",
+      "category": "ports",
+      "before": [
+        "action",
+        "fps",
+        "shooter",
+        "strategy"
+      ],
+      "after": [
+        "fps",
+        "action",
+        "shooter",
+        "strategy"
+      ],
+      "evidence": [
+        "reviewed title: fps"
+      ]
+    },
+    {
+      "id": "n-o-v-a-3-vita",
+      "category": "ports",
+      "before": [
+        "action",
+        "fps",
+        "shooter"
+      ],
+      "after": [
+        "fps",
+        "action",
+        "shooter"
+      ],
+      "evidence": [
+        "reviewed title: fps"
+      ]
+    },
+    {
+      "id": "naruto-boruto",
+      "category": "games",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "fighting"
+      ],
+      "evidence": [
+        "explicit description: fighting"
+      ]
+    },
+    {
+      "id": "nba-2k16",
+      "category": "ports",
+      "before": [
+        "simulation",
+        "strategy",
+        "source-port"
+      ],
+      "after": [
+        "sports",
+        "simulation",
+        "strategy",
+        "source-port"
+      ],
+      "evidence": [
+        "reviewed title: sports"
+      ]
+    },
+    {
+      "id": "nba-jam-hd",
+      "category": "ports",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "sports"
+      ],
+      "evidence": [
+        "reviewed title: sports"
+      ]
+    },
+    {
+      "id": "nba-jam-vita",
+      "category": "ports",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "sports"
+      ],
+      "evidence": [
+        "reviewed title: sports"
+      ]
+    },
+    {
+      "id": "neato-veta",
+      "category": "games",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "open-world"
+      ],
+      "evidence": [
+        "reviewed title: open-world"
+      ]
+    },
+    {
+      "id": "neovitadb-downloader",
+      "category": "utilities",
+      "before": [
+        "backup",
+        "system-information",
+        "device-information",
+        "installer",
+        "downloader",
+        "updater"
+      ],
+      "after": [
+        "homebrew-store",
+        "backup",
+        "system-information",
+        "device-information",
+        "installer",
+        "downloader",
+        "updater"
+      ],
+      "evidence": [
+        "reviewed application: homebrew-store"
+      ]
+    },
+    {
+      "id": "neverputt-vita",
+      "category": "ports",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "sports"
+      ],
+      "evidence": [
+        "reviewed title: sports"
+      ]
+    },
+    {
+      "id": "noboru",
+      "category": "utilities",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "ebook-reader"
+      ],
+      "evidence": [
+        "reviewed application: ebook-reader"
+      ]
+    },
+    {
+      "id": "novelreader",
+      "category": "utilities",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "ebook-reader"
+      ],
+      "evidence": [
+        "reviewed application: ebook-reader"
+      ]
+    },
+    {
+      "id": "osu-octave",
+      "category": "ports",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "rhythm"
+      ],
+      "evidence": [
+        "reviewed title: rhythm"
+      ]
+    },
+    {
+      "id": "perfect-dark-vita",
+      "category": "ports",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "fps"
+      ],
+      "evidence": [
+        "reviewed title: fps"
+      ]
+    },
+    {
+      "id": "pes-2011-ios-vita",
+      "category": "ports",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "sports"
+      ],
+      "evidence": [
+        "reviewed title: sports"
+      ]
+    },
+    {
+      "id": "pes6-vita",
+      "category": "ports",
+      "before": [
+        "simulation",
+        "strategy",
+        "source-port"
+      ],
+      "after": [
+        "sports",
+        "simulation",
+        "strategy",
+        "source-port"
+      ],
+      "evidence": [
+        "reviewed title: sports"
+      ]
+    },
+    {
+      "id": "phoenix-wright-ace-attorney-trilogy",
+      "category": "ports",
+      "before": [
+        "adventure",
+        "puzzle",
+        "other"
+      ],
+      "after": [
+        "visual-novel",
+        "adventure",
+        "puzzle"
+      ],
+      "evidence": [
+        "reviewed title: visual-novel"
+      ]
+    },
+    {
+      "id": "pickleball-vita",
+      "category": "ports",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "sports"
+      ],
+      "evidence": [
+        "reviewed title: sports"
+      ]
+    },
+    {
+      "id": "pixel-chess",
+      "category": "games",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "board"
+      ],
+      "evidence": [
+        "reviewed title: board",
+        "explicit description: board"
+      ]
+    },
+    {
+      "id": "plants-vs-zombies-2",
+      "category": "ports",
+      "before": [
+        "arcade",
+        "puzzle",
+        "strategy"
+      ],
+      "after": [
+        "tower-defense",
+        "arcade",
+        "puzzle",
+        "strategy"
+      ],
+      "evidence": [
+        "reviewed title: tower-defense"
+      ]
+    },
+    {
+      "id": "poke-survivors-vita",
+      "category": "games",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "roguelite"
+      ],
+      "evidence": [
+        "reviewed title: roguelite"
+      ]
+    },
+    {
+      "id": "prboom-plus",
+      "category": "ports",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "fps"
+      ],
+      "evidence": [
+        "reviewed title: fps"
+      ]
+    },
+    {
+      "id": "psvitahub",
+      "category": "utilities",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "homebrew-store"
+      ],
+      "evidence": [
+        "reviewed application: homebrew-store"
+      ]
+    },
+    {
+      "id": "qr-scanner",
+      "category": "utilities",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "qr-scanner"
+      ],
+      "evidence": [
+        "reviewed application: qr-scanner"
+      ]
+    },
+    {
+      "id": "qrdecoder",
+      "category": "utilities",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "qr-scanner"
+      ],
+      "evidence": [
+        "reviewed application: qr-scanner"
+      ]
+    },
+    {
+      "id": "quakespasm-spiked",
+      "category": "ports",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "fps"
+      ],
+      "evidence": [
+        "reviewed title: fps"
+      ]
+    },
+    {
+      "id": "quakespasmsolitude",
+      "category": "ports",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "fps"
+      ],
+      "evidence": [
+        "reviewed title: fps"
+      ]
+    },
+    {
+      "id": "quantimmum-chess",
+      "category": "games",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "board"
+      ],
+      "evidence": [
+        "reviewed title: board"
+      ]
+    },
+    {
+      "id": "real-soccer-2009-vita",
+      "category": "ports",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "sports"
+      ],
+      "evidence": [
+        "reviewed title: sports"
+      ]
+    },
+    {
+      "id": "real-soccer-2010-vita",
+      "category": "ports",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "sports"
+      ],
+      "evidence": [
+        "reviewed title: sports"
+      ]
+    },
+    {
+      "id": "red-moon-of-april-rnpy20221",
+      "category": "games",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "visual-novel"
+      ],
+      "evidence": [
+        "explicit description: visual-novel"
+      ]
+    },
+    {
+      "id": "red-moon-of-april",
+      "category": "games",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "visual-novel"
+      ],
+      "evidence": [
+        "explicit description: visual-novel"
+      ]
+    },
+    {
+      "id": "resident-evil-4-gc",
+      "category": "ports",
+      "before": [
+        "action",
+        "shooter",
+        "source-port",
+        "other"
+      ],
+      "after": [
+        "horror",
+        "action",
+        "shooter",
+        "source-port"
+      ],
+      "evidence": [
+        "reviewed title: horror"
+      ]
+    },
+    {
+      "id": "resident-evil-code-veronica-x",
+      "category": "ports",
+      "before": [
+        "action",
+        "shooter",
+        "strategy",
+        "source-port"
+      ],
+      "after": [
+        "horror",
+        "action",
+        "shooter",
+        "strategy",
+        "source-port"
+      ],
+      "evidence": [
+        "reviewed title: horror"
+      ]
+    },
+    {
+      "id": "resident-evil-code-vita-mark00001",
+      "category": "games",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "horror"
+      ],
+      "evidence": [
+        "reviewed title: horror"
+      ]
+    },
+    {
+      "id": "resident-evil-code-vita",
+      "category": "games",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "horror"
+      ],
+      "evidence": [
+        "reviewed title: horror"
+      ]
+    },
+    {
+      "id": "resident-evil-degeneration",
+      "category": "ports",
+      "before": [
+        "action",
+        "shooter",
+        "source-port"
+      ],
+      "after": [
+        "horror",
+        "action",
+        "shooter",
+        "source-port"
+      ],
+      "evidence": [
+        "reviewed title: horror"
+      ]
+    },
+    {
+      "id": "resident-evil-mercenaries-vs",
+      "category": "ports",
+      "before": [
+        "action",
+        "shooter",
+        "source-port"
+      ],
+      "after": [
+        "horror",
+        "action",
+        "shooter",
+        "source-port"
+      ],
+      "evidence": [
+        "reviewed title: horror"
+      ]
+    },
+    {
+      "id": "roguelight",
+      "category": "ports",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "roguelike"
+      ],
+      "evidence": [
+        "reviewed title: roguelike"
+      ]
+    },
+    {
+      "id": "romance-detective",
+      "category": "ports",
+      "before": [
+        "source-port"
+      ],
+      "after": [
+        "visual-novel",
+        "source-port"
+      ],
+      "evidence": [
+        "reviewed title: visual-novel"
+      ]
+    },
+    {
+      "id": "shadow-fight-2",
+      "category": "ports",
+      "before": [
+        "arcade",
+        "source-port"
+      ],
+      "after": [
+        "fighting",
+        "arcade",
+        "source-port"
+      ],
+      "evidence": [
+        "reviewed title: fighting"
+      ]
+    },
+    {
+      "id": "silent-hill-2",
+      "category": "ports",
+      "before": [
+        "action",
+        "strategy",
+        "source-port",
+        "other"
+      ],
+      "after": [
+        "horror",
+        "action",
+        "strategy",
+        "source-port"
+      ],
+      "evidence": [
+        "reviewed title: horror"
+      ]
+    },
+    {
+      "id": "silent-hill-3-2003",
+      "category": "ports",
+      "before": [
+        "action",
+        "strategy",
+        "source-port"
+      ],
+      "after": [
+        "horror",
+        "action",
+        "strategy",
+        "source-port"
+      ],
+      "evidence": [
+        "reviewed title: horror"
+      ]
+    },
+    {
+      "id": "silent-hill-3-enhanced-edition",
+      "category": "ports",
+      "before": [
+        "action",
+        "adventure",
+        "puzzle",
+        "source-port"
+      ],
+      "after": [
+        "horror",
+        "action",
+        "adventure",
+        "puzzle",
+        "source-port"
+      ],
+      "evidence": [
+        "reviewed title: horror"
+      ]
+    },
+    {
+      "id": "silent-hill-3",
+      "category": "ports",
+      "before": [
+        "adventure",
+        "simulation",
+        "strategy",
+        "source-port"
+      ],
+      "after": [
+        "horror",
+        "adventure",
+        "simulation",
+        "strategy",
+        "source-port"
+      ],
+      "evidence": [
+        "reviewed title: horror"
+      ]
+    },
+    {
+      "id": "silent-hill-4-the-room",
+      "category": "ports",
+      "before": [
+        "action",
+        "puzzle",
+        "strategy",
+        "source-port",
+        "other"
+      ],
+      "after": [
+        "horror",
+        "action",
+        "puzzle",
+        "strategy",
+        "source-port"
+      ],
+      "evidence": [
+        "reviewed title: horror"
+      ]
+    },
+    {
+      "id": "skate-3-vita",
+      "category": "ports",
+      "before": [
+        "platformer",
+        "simulation",
+        "source-port"
+      ],
+      "after": [
+        "sports",
+        "platformer",
+        "simulation",
+        "source-port"
+      ],
+      "evidence": [
+        "reviewed title: sports"
+      ]
+    },
+    {
+      "id": "skater-nation-vita",
+      "category": "ports",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "sports"
+      ],
+      "evidence": [
+        "reviewed title: sports"
+      ]
+    },
+    {
+      "id": "slender---the-eight-pages",
+      "category": "ports",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "horror"
+      ],
+      "evidence": [
+        "reviewed title: horror"
+      ]
+    },
+    {
+      "id": "slenderman-returns",
+      "category": "ports",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "horror"
+      ],
+      "evidence": [
+        "reviewed title: horror"
+      ]
+    },
+    {
+      "id": "slendrina-free",
+      "category": "ports",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "horror"
+      ],
+      "evidence": [
+        "reviewed title: horror"
+      ]
+    },
+    {
+      "id": "slendrina-the-cellar",
+      "category": "ports",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "horror"
+      ],
+      "evidence": [
+        "reviewed title: horror"
+      ]
+    },
+    {
+      "id": "smash-melee-vita",
+      "category": "ports",
+      "before": [
+        "arcade",
+        "platformer",
+        "strategy"
+      ],
+      "after": [
+        "fighting",
+        "arcade",
+        "platformer",
+        "strategy"
+      ],
+      "evidence": [
+        "reviewed title: fighting"
+      ]
+    },
+    {
+      "id": "soul-knight",
+      "category": "ports",
+      "before": [
+        "arcade",
+        "platformer",
+        "strategy"
+      ],
+      "after": [
+        "roguelike",
+        "arcade",
+        "platformer",
+        "strategy"
+      ],
+      "evidence": [
+        "explicit description: roguelike"
+      ]
+    },
+    {
+      "id": "soulcalibur-vita",
+      "category": "ports",
+      "before": [
+        "arcade",
+        "other"
+      ],
+      "after": [
+        "fighting",
+        "arcade"
+      ],
+      "evidence": [
+        "reviewed title: fighting"
+      ]
+    },
+    {
+      "id": "ssx-2012",
+      "category": "ports",
+      "before": [
+        "arcade",
+        "simulation",
+        "strategy",
+        "other"
+      ],
+      "after": [
+        "sports",
+        "arcade",
+        "simulation",
+        "strategy"
+      ],
+      "evidence": [
+        "reviewed title: sports"
+      ]
+    },
+    {
+      "id": "stepmania-psvita",
+      "category": "ports",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "rhythm"
+      ],
+      "evidence": [
+        "reviewed title: rhythm"
+      ]
+    },
+    {
+      "id": "street-fighter-iii-3rd-strike",
+      "category": "ports",
+      "before": [
+        "arcade",
+        "strategy",
+        "source-port"
+      ],
+      "after": [
+        "fighting",
+        "arcade",
+        "strategy",
+        "source-port"
+      ],
+      "evidence": [
+        "reviewed title: fighting"
+      ]
+    },
+    {
+      "id": "street-fighter-iv-ce",
+      "category": "ports",
+      "before": [
+        "arcade",
+        "source-port",
+        "other"
+      ],
+      "after": [
+        "fighting",
+        "arcade",
+        "source-port"
+      ],
+      "evidence": [
+        "reviewed title: fighting"
+      ]
+    },
+    {
+      "id": "super-mario-strikers-vita",
+      "category": "ports",
+      "before": [
+        "strategy",
+        "engine-port"
+      ],
+      "after": [
+        "sports",
+        "strategy",
+        "engine-port"
+      ],
+      "evidence": [
+        "reviewed title: sports"
+      ]
+    },
+    {
+      "id": "tap-sonic",
+      "category": "ports",
+      "before": [
+        "arcade",
+        "source-port"
+      ],
+      "after": [
+        "rhythm",
+        "arcade",
+        "source-port"
+      ],
+      "evidence": [
+        "reviewed title: rhythm"
+      ]
+    },
+    {
+      "id": "the-binding-of-isaac-repentance",
+      "category": "ports",
+      "before": [
+        "platformer",
+        "strategy",
+        "source-port"
+      ],
+      "after": [
+        "roguelite",
+        "platformer",
+        "strategy",
+        "source-port"
+      ],
+      "evidence": [
+        "reviewed title: roguelite"
+      ]
+    },
+    {
+      "id": "the-conduit-hd-vita",
+      "category": "ports",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "fps"
+      ],
+      "evidence": [
+        "reviewed title: fps"
+      ]
+    },
+    {
+      "id": "the-four-of-us-are-dying-wscg00004",
+      "category": "games",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "horror",
+        "survival"
+      ],
+      "evidence": [
+        "explicit description: horror",
+        "explicit description: survival"
+      ]
+    },
+    {
+      "id": "the-four-of-us-are-dying",
+      "category": "games",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "horror",
+        "survival"
+      ],
+      "evidence": [
+        "explicit description: horror",
+        "explicit description: survival"
+      ]
+    },
+    {
+      "id": "the-other-her",
+      "category": "games",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "visual-novel"
+      ],
+      "evidence": [
+        "explicit description: visual-novel"
+      ]
+    },
+    {
+      "id": "tic-tac-toe",
+      "category": "games",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "board"
+      ],
+      "evidence": [
+        "reviewed title: board"
+      ]
+    },
+    {
+      "id": "tinycraft",
+      "category": "games",
+      "before": [
+        "simulation",
+        "adventure"
+      ],
+      "after": [
+        "sandbox",
+        "simulation",
+        "adventure"
+      ],
+      "evidence": [
+        "reviewed title: sandbox"
+      ]
+    },
+    {
+      "id": "touhou12-3vita-hisoutensoku",
+      "category": "ports",
+      "before": [
+        "puzzle",
+        "strategy",
+        "source-port"
+      ],
+      "after": [
+        "fighting",
+        "puzzle",
+        "strategy",
+        "source-port"
+      ],
+      "evidence": [
+        "reviewed title: fighting"
+      ]
+    },
+    {
+      "id": "tux-football-vita",
+      "category": "ports",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "sports"
+      ],
+      "evidence": [
+        "reviewed title: sports"
+      ]
+    },
+    {
+      "id": "ufe",
+      "category": "games",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "fighting"
+      ],
+      "evidence": [
+        "explicit description: fighting"
+      ]
+    },
+    {
+      "id": "ultimate-mortal-kombat-3",
+      "category": "ports",
+      "before": [
+        "action",
+        "arcade",
+        "strategy",
+        "source-port"
+      ],
+      "after": [
+        "fighting",
+        "action",
+        "arcade",
+        "strategy",
+        "source-port"
+      ],
+      "evidence": [
+        "reviewed title: fighting"
+      ]
+    },
+    {
+      "id": "unipcemu",
+      "category": "emulators",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "dos"
+      ],
+      "evidence": [
+        "reviewed application: dos"
+      ]
+    },
+    {
+      "id": "vampire-survivors",
+      "category": "ports",
+      "before": [
+        "rpg",
+        "strategy",
+        "engine-port"
+      ],
+      "after": [
+        "roguelite",
+        "rpg",
+        "strategy",
+        "engine-port"
+      ],
+      "evidence": [
+        "reviewed title: roguelite"
+      ]
+    },
+    {
+      "id": "vanillatd",
+      "category": "ports",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "tower-defense"
+      ],
+      "evidence": [
+        "reviewed title: tower-defense"
+      ]
+    },
+    {
+      "id": "vita-doom",
+      "category": "ports",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "fps"
+      ],
+      "evidence": [
+        "reviewed title: fps"
+      ]
+    },
+    {
+      "id": "vita-fighters",
+      "category": "games",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "fighting"
+      ],
+      "evidence": [
+        "reviewed title: fighting",
+        "explicit description: fighting"
+      ]
+    },
+    {
+      "id": "vita-homebrew-browser",
+      "category": "utilities",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "homebrew-store"
+      ],
+      "evidence": [
+        "reviewed application: homebrew-store"
+      ]
+    },
+    {
+      "id": "vita-j2me-emulator",
+      "category": "emulators",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "java-me"
+      ],
+      "evidence": [
+        "reviewed application: java-me"
+      ]
+    },
+    {
+      "id": "vita-surviving",
+      "category": "games",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "survival"
+      ],
+      "evidence": [
+        "reviewed title: survival"
+      ]
+    },
+    {
+      "id": "vitaactivitylog",
+      "category": "utilities",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "activity-tracker"
+      ],
+      "evidence": [
+        "reviewed application: activity-tracker"
+      ]
+    },
+    {
+      "id": "vitaairhockey",
+      "category": "games",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "sports"
+      ],
+      "evidence": [
+        "reviewed title: sports"
+      ]
+    },
+    {
+      "id": "vitabooks",
+      "category": "utilities",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "ebook-reader"
+      ],
+      "evidence": [
+        "reviewed application: ebook-reader"
+      ]
+    },
+    {
+      "id": "vitacockpit",
+      "category": "system",
+      "before": [
+        "system-manager"
+      ],
+      "after": [
+        "hardware-monitoring",
+        "system-manager"
+      ],
+      "evidence": [
+        "reviewed application: hardware-monitoring"
+      ]
+    },
+    {
+      "id": "vitadb-downloader",
+      "category": "utilities",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "homebrew-store"
+      ],
+      "evidence": [
+        "reviewed application: homebrew-store"
+      ]
+    },
+    {
+      "id": "vitahexenii",
+      "category": "ports",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "fps"
+      ],
+      "evidence": [
+        "reviewed title: fps"
+      ]
+    },
+    {
+      "id": "vitaiptv",
+      "category": "media",
+      "before": [
+        "video-player"
+      ],
+      "after": [
+        "iptv",
+        "video-player"
+      ],
+      "evidence": [
+        "reviewed application: iptv"
+      ]
+    },
+    {
+      "id": "vitamail",
+      "category": "networking",
+      "before": [
+        "client"
+      ],
+      "after": [
+        "email",
+        "client"
+      ],
+      "evidence": [
+        "reviewed application: email"
+      ]
+    },
+    {
+      "id": "vitamania",
+      "category": "games",
+      "before": [
+        "casual",
+        "music",
+        "rhythm"
+      ],
+      "after": [
+        "rhythm",
+        "casual",
+        "music"
+      ],
+      "evidence": [
+        "reviewed title: rhythm"
+      ]
+    },
+    {
+      "id": "vitapdf",
+      "category": "utilities",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "document-reader"
+      ],
+      "evidence": [
+        "reviewed application: document-reader"
+      ]
+    },
+    {
+      "id": "vitaquake",
+      "category": "ports",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "fps"
+      ],
+      "evidence": [
+        "reviewed title: fps"
+      ]
+    },
+    {
+      "id": "vitaquakeii",
+      "category": "ports",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "fps"
+      ],
+      "evidence": [
+        "reviewed title: fps"
+      ]
+    },
+    {
+      "id": "vitartcw",
+      "category": "ports",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "fps"
+      ],
+      "evidence": [
+        "reviewed title: fps"
+      ]
+    },
+    {
+      "id": "vitawolfen-vitawolfe",
+      "category": "ports",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "fps"
+      ],
+      "evidence": [
+        "reviewed title: fps"
+      ]
+    },
+    {
+      "id": "vitawolfen",
+      "category": "ports",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "fps"
+      ],
+      "evidence": [
+        "reviewed title: fps"
+      ]
+    },
+    {
+      "id": "vitaxash3d",
+      "category": "ports",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "fps"
+      ],
+      "evidence": [
+        "reviewed title: fps"
+      ]
+    },
+    {
+      "id": "wagic-the-homebrew-vita",
+      "category": "ports",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "card"
+      ],
+      "evidence": [
+        "reviewed title: card"
+      ]
+    },
+    {
+      "id": "wasteland-kings",
+      "category": "ports",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "roguelike"
+      ],
+      "evidence": [
+        "reviewed title: roguelike"
+      ]
+    },
+    {
+      "id": "xash3d-fwgs",
+      "category": "ports",
+      "before": [
+        "fps",
+        "shooter",
+        "other"
+      ],
+      "after": [
+        "fps",
+        "shooter"
+      ],
+      "evidence": [
+        "reviewed title: fps"
+      ]
+    },
+    {
+      "id": "zombiebound",
+      "category": "games",
+      "before": [
+        "other"
+      ],
+      "after": [
+        "survival"
+      ],
+      "evidence": [
+        "explicit description: survival"
+      ]
+    }
+  ],
+  "manual_review": [
+    {
+      "id": "2048-vita",
+      "category": "ports",
+      "description": "2048 port for PSVITA."
+    },
+    {
+      "id": "2playerspong",
+      "category": "games",
+      "description": "Local multiplayer Pong game."
+    },
+    {
+      "id": "2ship2harkinian-vita",
+      "category": "ports",
+      "description": "Port of 2ship2harkinian for PSVita."
+    },
+    {
+      "id": "32-secs-vita",
+      "category": "ports",
+      "description": "Port of 32 Secs for PSVita."
+    },
+    {
+      "id": "4rows",
+      "category": "ports",
+      "description": "Connect4 game for PSVITA."
+    },
+    {
+      "id": "7-billion-humans-vita",
+      "category": "ports",
+      "description": "Port of 7 Billion Humans for PSVITA."
+    },
+    {
+      "id": "8bitbayonetta",
+      "category": "ports",
+      "description": "Port of 8 Bit Bayonetta for PSVITA."
+    },
+    {
+      "id": "a-bite-at-freddy-s-vita",
+      "category": "ports",
+      "description": "Port of A Bite at Freddy's for PSVita."
+    },
+    {
+      "id": "a-maze-planet",
+      "category": "games",
+      "description": "Procedurally generated dungeon crawler for PSVITA."
+    },
+    {
+      "id": "a-super-small-shmup",
+      "category": "games",
+      "description": "Small Galaga type game for PSVITA."
+    },
+    {
+      "id": "abbaye-des-morts-vita",
+      "category": "ports",
+      "description": "Abbaye Des Morts port for PSVITA."
+    },
+    {
+      "id": "abbey-of-crime",
+      "category": "ports",
+      "description": "Port of Abbey of Crime for PSVITA/PSTV."
+    },
+    {
+      "id": "abuse-vita",
+      "category": "ports",
+      "description": "Port of Abuse for PSVITA/PSTV."
+    },
+    {
+      "id": "abyss",
+      "category": "games",
+      "description": "Third person shooter for PSVita."
+    },
+    {
+      "id": "accountswitcher",
+      "category": "utilities",
+      "description": "Utility to swap PSN accounts on a single SD."
+    },
+    {
+      "id": "activate-vpk",
+      "category": "games",
+      "description": ""
+    },
+    {
+      "id": "adrbubblebooterinstaller",
+      "category": "utilities",
+      "description": "Installer for AdrBubbleBooter."
+    },
+    {
+      "id": "adrenaline-bubbles-manager",
+      "category": "games",
+      "description": ""
+    },
+    {
+      "id": "adrenaline",
+      "category": "utilities",
+      "description": "Native ePSP CFW with enhanced features."
+    },
+    {
+      "id": "adrenalineeasyinstaller",
+      "category": "utilities",
+      "description": "Easy installer for Adrenaline."
+    },
+    {
+      "id": "advremap",
+      "category": "utilities",
+      "description": "Button remapper for PSVITA."
+    },
+    {
+      "id": "aerofoil-vita",
+      "category": "ports",
+      "description": "Port of Aerofoil for PSVITA."
+    },
+    {
+      "id": "after-burner-climax-vita",
+      "category": "ports",
+      "description": "Port of After Burner Climax for PSVita."
+    },
+    {
+      "id": "age-of-war-vita",
+      "category": "ports",
+      "description": "Port of Age of War for PSVITA."
+    },
+    {
+      "id": "agwoan",
+      "category": "games",
+      "description": "Platformer game for PSVITA"
+    },
+    {
+      "id": "air-pressure",
+      "category": "ports",
+      "description": "Port of Air Pressure for PSVITA."
+    },
+    {
+      "id": "an-untitled-story",
+      "category": "ports",
+      "description": "Port of An Untitled Story"
+    },
+    {
+      "id": "anarch-vita",
+      "category": "ports",
+      "description": "Port of Anarch for PSVITA."
+    },
+    {
+      "id": "angel-collide",
+      "category": "games",
+      "description": "Side-scrolling shmup for PSVITA."
+    },
+    {
+      "id": "animal-crossing-vita",
+      "category": "ports",
+      "description": "Port of Animal Crossing for PSVita."
+    },
+    {
+      "id": "animal-vitas",
+      "category": "games",
+      "description": "Clone of Animal Crossing for PSVITA."
+    },
+    {
+      "id": "animancer",
+      "category": "ports",
+      "description": "Port of Animancer for PSVITA."
+    },
+    {
+      "id": "anomaly-2-vita",
+      "category": "ports",
+      "description": "Port of Anomaly 2 for PSVITA."
+    },
+    {
+      "id": "anomaly-defenders-vita",
+      "category": "ports",
+      "description": "Port of Anomaly Defenders for PSVITA."
+    },
+    {
+      "id": "anomaly-korea-vita",
+      "category": "ports",
+      "description": "Port of Anomaly: Korea for PSVITA."
+    },
+    {
+      "id": "anomaly-we-vita",
+      "category": "ports",
+      "description": "Port of Anomaly: Warzone Earth HD for PSVITA."
+    },
+    {
+      "id": "another-world-vita",
+      "category": "ports",
+      "description": "Another World port for PSVITA."
+    },
+    {
+      "id": "antiblacklist",
+      "category": "utilities",
+      "description": "Advanced Whitelister for PSTV."
+    },
+    {
+      "id": "aperture-reconstructed",
+      "category": "games",
+      "description": "Reconstruction of Portal for PSVita."
+    },
+    {
+      "id": "app-db-tool",
+      "category": "utilities",
+      "description": "Utility to refresh app.db database."
+    },
+    {
+      "id": "application-storage-manager",
+      "category": "utilities",
+      "description": "Allows to use ur0:/ to install homebrews."
+    },
+    {
+      "id": "applocker",
+      "category": "utilities",
+      "description": "Lock and Unlock your apps quickly and easily"
+    },
+    {
+      "id": "ars-poetica",
+      "category": "games",
+      "description": "Escape-room puzzle game."
+    },
+    {
+      "id": "arx-libertatis",
+      "category": "ports",
+      "description": "Port of Arx Fatalis to PSVita."
+    },
+    {
+      "id": "assessment-examination-vita",
+      "category": "ports",
+      "description": "Port of Assessment Examination for PSVita."
+    },
+    {
+      "id": "astro-rush",
+      "category": "games",
+      "description": "Fast-paced endless runner for PSVITA."
+    },
+    {
+      "id": "atlantis",
+      "category": "ports",
+      "description": "Port of a clone of Atlantis for PSVITA."
+    },
+    {
+      "id": "atomiks-vita",
+      "category": "ports",
+      "description": "Port of Atomiks for PSVita."
+    },
+    {
+      "id": "attack-of-the-lettuce-munching-caterpillars",
+      "category": "games",
+      "description": "Shoot'em up for PSVITA/PSTV."
+    },
+    {
+      "id": "augustus",
+      "category": "ports",
+      "description": "Port of Augustus for PSVITA."
+    },
+    {
+      "id": "autoplugin-2",
+      "category": "games",
+      "description": ""
+    },
+    {
+      "id": "avp-gold",
+      "category": "ports",
+      "description": "Port of AvP Classic 2000 for PSVITA."
+    },
+    {
+      "id": "azahar-emulator-alpha",
+      "category": "emulators",
+      "description": "3DS Emulator from Ps Vita"
+    },
+    {
+      "id": "baba-is-you-vita",
+      "category": "ports",
+      "description": "Baba Is You port for PSVITA."
+    },
+    {
+      "id": "babel-rising-3d-vita",
+      "category": "ports",
+      "description": "Port of Babel Rising 3D for PSVita."
+    },
+    {
+      "id": "backrooms",
+      "category": "ports",
+      "description": "Port of Backrooms for PSVITA."
+    },
+    {
+      "id": "bad-apple-vita",
+      "category": "utilities",
+      "description": "Bad Apple with monoRLE graphical engine."
+    },
+    {
+      "id": "bad-piggies",
+      "category": "ports",
+      "description": "Port of Bad Piggies for PSVITA/PSTV."
+    },
+    {
+      "id": "baldi-s-basics-classic",
+      "category": "ports",
+      "description": "Port of Baldi's Basics Classics for PSVITA."
+    },
+    {
+      "id": "baldur-s-gate-dark-alliance-vita",
+      "category": "ports",
+      "description": "Port of Baldur's Gate: Dark Alliance for PSVita."
+    },
+    {
+      "id": "bartender",
+      "category": "utilities",
+      "description": "Trophy app for homebrews."
+    },
+    {
+      "id": "basilisk-ii",
+      "category": "emulators",
+      "description": "68k Macintosh emulator for PSVITA."
+    },
+    {
+      "id": "batman-doom",
+      "category": "ports",
+      "description": "Port of Batman Doom for PSVITA."
+    },
+    {
+      "id": "battery-indicator",
+      "category": "utilities",
+      "description": "Shows current battery percentage."
+    },
+    {
+      "id": "bc2-vita",
+      "category": "ports",
+      "description": "Port of Battlefield: Bad Company 2 Mobile for PSVITA."
+    },
+    {
+      "id": "beach-buggy-racing-vita",
+      "category": "ports",
+      "description": "Port of Beach Buggy Racing for PSVita."
+    },
+    {
+      "id": "beat-banger",
+      "category": "ports",
+      "description": "Adult rythm game for PSVita."
+    },
+    {
+      "id": "beat-hazard-2-vita",
+      "category": "ports",
+      "description": "Port of Beat Hazard 2 for PSVITA."
+    },
+    {
+      "id": "beat-master",
+      "category": "games",
+      "description": "Tetris clone for PSVITA."
+    },
+    {
+      "id": "beginning-of-the-end",
+      "category": "games",
+      "description": "Action/Adventure game for PSVITA."
+    },
+    {
+      "id": "behind-every-great-one",
+      "category": "ports",
+      "description": "Port of Behind Every Great One for PSVITA."
+    },
+    {
+      "id": "bermuda-vita",
+      "category": "ports",
+      "description": "Bermuda Syndrome port for PSVITA."
+    },
+    {
+      "id": "bernard-chronicles",
+      "category": "games",
+      "description": "Tetris Attack clone for PSVITA."
+    },
+    {
+      "id": "better-browser-downloader",
+      "category": "utilities",
+      "description": "Download homebrews directly from PSVITA."
+    },
+    {
+      "id": "bewilder-house-vita",
+      "category": "ports",
+      "description": "Port of Bewilder House for PSVITA."
+    },
+    {
+      "id": "bg2v",
+      "category": "ports",
+      "description": "Port of Baldur's Gate 2: Enhanced Edition for PSVita."
+    },
+    {
+      "id": "bigboyboxing-vita",
+      "category": "ports",
+      "description": "Port of Big Boy Boxing for PSVITA."
+    },
+    {
+      "id": "bikerace-vita",
+      "category": "ports",
+      "description": "A from-scratch C port of Bike Race Pro (Android, 2014) to the PS Vita and PlayStation TV. Contains no game assets."
+    },
+    {
+      "id": "billy-frontier-vita",
+      "category": "ports",
+      "description": "Port of Billy Frontier for PSVITA."
+    },
+    {
+      "id": "biplanes-revival",
+      "category": "ports",
+      "description": "Port of Biplanes Revival for PSVita."
+    },
+    {
+      "id": "bit-clicker",
+      "category": "games",
+      "description": "Clicker game for PSVITA/PSTV."
+    },
+    {
+      "id": "bitbot-runners",
+      "category": "ports",
+      "description": "Runner game for PSVITA."
+    },
+    {
+      "id": "black-sails-curse-of-the-deep",
+      "category": "games",
+      "description": "Swashbuckling arcade pirate combat game."
+    },
+    {
+      "id": "blakestone-vita",
+      "category": "ports",
+      "description": "Blake Stone port for PSVITA"
+    },
+    {
+      "id": "blockamok-remix",
+      "category": "ports",
+      "description": "Enhanced port of Blockamok for PSVita."
+    },
+    {
+      "id": "blockout-ii",
+      "category": "ports",
+      "description": "BlockOut II port for PSVITA."
+    },
+    {
+      "id": "blue-bayou",
+      "category": "games",
+      "description": "Gameboy styled boss-rush made with GMS2."
+    },
+    {
+      "id": "bogglevita-bogglestg",
+      "category": "games",
+      "description": "Boggle game for PSVITA."
+    },
+    {
+      "id": "bogglevita",
+      "category": "games",
+      "description": "Boggle game for PSVITA."
+    },
+    {
+      "id": "boiled-corn",
+      "category": "ports",
+      "description": "Short game for PSVita."
+    },
+    {
+      "id": "book-of-the-dead-vita",
+      "category": "ports",
+      "description": "Port of Book of the Dead: Lost Souls for PSVita."
+    },
+    {
+      "id": "bopit",
+      "category": "games",
+      "description": "A simple game of Bop It!"
+    },
+    {
+      "id": "boris-and-the-dark-survival",
+      "category": "games",
+      "description": "Demake of Boris and the Dark Survival."
+    },
+    {
+      "id": "bounce-vita",
+      "category": "ports",
+      "description": "Port of the Nokia Bounce game for PSVita."
+    },
+    {
+      "id": "boxing-girl",
+      "category": "games",
+      "description": "Scrolling platform game for PSVITA."
+    },
+    {
+      "id": "brain-splitter",
+      "category": "games",
+      "description": "Vertical scrolling shoot'em up."
+    },
+    {
+      "id": "breakveetout-bvo000001",
+      "category": "games",
+      "description": ""
+    },
+    {
+      "id": "breakveetout",
+      "category": "games",
+      "description": "Clone of BreakOut for the PS Vita."
+    },
+    {
+      "id": "brickrace-1990",
+      "category": "games",
+      "description": "Clone of BRICK RACE for PSVITA."
+    },
+    {
+      "id": "brothers-in-arms-hour-of-heroes-vita",
+      "category": "ports",
+      "description": "Brothers In Arms: Hour of Heroes (iOS) port for PS Vita — native Mach-O loader"
+    },
+    {
+      "id": "brucelee-vita",
+      "category": "ports",
+      "description": "Unofficial PS Vita port of Bruce Lee: Dragon Warrior (Android). Loader-only; game data not included."
+    },
+    {
+      "id": "bubble-recall",
+      "category": "utilities",
+      "description": "Quickly and easily save and restore your bubbles layouts."
+    },
+    {
+      "id": "bugdom-2-vita",
+      "category": "ports",
+      "description": "Port of Bugdom 2 for PSVita."
+    },
+    {
+      "id": "bugdom",
+      "category": "ports",
+      "description": "Port of Bugdom for the PSVITA."
+    },
+    {
+      "id": "button-swapper",
+      "category": "utilities",
+      "description": "Swaps X/O for Accept/Cancel"
+    },
+    {
+      "id": "c2-vita",
+      "category": "ports",
+      "description": "C2-Vita runs the original Windows version of the game on a PS Vita. It ships"
+    },
+    {
+      "id": "call-of-vita-hackzone",
+      "category": "games",
+      "description": "Online multiplayer FPS for PSVITA."
+    },
+    {
+      "id": "candy-crisis-vita",
+      "category": "ports",
+      "description": "Port of Candy Crisis for PSVITA."
+    },
+    {
+      "id": "candy-wrapper-vita",
+      "category": "ports",
+      "description": "Port of Candy Wrapper for PSVITA."
+    },
+    {
+      "id": "cannonball",
+      "category": "ports",
+      "description": "OutRun engine for PSVITA."
+    },
+    {
+      "id": "car-crossing",
+      "category": "games",
+      "description": "Frogger clone for PSVITA/PSTV."
+    },
+    {
+      "id": "cardunlock",
+      "category": "utilities",
+      "description": "MMC swapper utility for PSV Slim/PSTV."
+    },
+    {
+      "id": "cars-vita",
+      "category": "ports",
+      "description": "Port of Cars for PSVITA."
+    },
+    {
+      "id": "cartoon-combatt-flying-circus",
+      "category": "games",
+      "description": "Tight dogfights and strategy map domination for PSVita."
+    },
+    {
+      "id": "cat-quest-vita",
+      "category": "ports",
+      "description": "Port of Cat Quest for PSVita."
+    },
+    {
+      "id": "catacomb-vita",
+      "category": "ports",
+      "description": "Port of Catacomb II for PSVita."
+    },
+    {
+      "id": "catsfc-libretro-vita",
+      "category": "emulators",
+      "description": "SNES emulator."
+    },
+    {
+      "id": "ccleste-vita",
+      "category": "ports",
+      "description": "Port of Celeste Classic for PSVITA."
+    },
+    {
+      "id": "cex-2-rex-2-0",
+      "category": "utilities",
+      "description": "Install testkit firmware on a retail console."
+    },
+    {
+      "id": "chasing-dawn",
+      "category": "games",
+      "description": "A dark Gameboy styled adventure platformer."
+    },
+    {
+      "id": "chex-quest-vita",
+      "category": "ports",
+      "description": "Port of doomgeneric for PSVita."
+    },
+    {
+      "id": "chicken-launcher",
+      "category": "games",
+      "description": "Kitten Cannon clone."
+    },
+    {
+      "id": "chimerasnes",
+      "category": "emulators",
+      "description": "SNES emulator for PSVITA."
+    },
+    {
+      "id": "chinese-social-credit-test",
+      "category": "games",
+      "description": "Parody game for PSVita."
+    },
+    {
+      "id": "chro-mono-2",
+      "category": "ports",
+      "description": "Port of chro.mono 2 for PSVITA."
+    },
+    {
+      "id": "circuit-dude",
+      "category": "games",
+      "description": "Puzzle game for PSVITA/PSTV."
+    },
+    {
+      "id": "clonage-bulle-epsp",
+      "category": "utilities",
+      "description": "ePSP bubble cloner."
+    },
+    {
+      "id": "cod-boz-vita",
+      "category": "ports",
+      "description": "Port of Call of Duty: Black Ops Zombies for PSVita."
+    },
+    {
+      "id": "commander-genius",
+      "category": "ports",
+      "description": "Port of Commander Genius for PSVITA."
+    },
+    {
+      "id": "consoleid",
+      "category": "utilities",
+      "description": "App showing console unique ID."
+    },
+    {
+      "id": "consolepedia-3d",
+      "category": "utilities",
+      "description": "Virtual encyclopedia of game systems."
+    },
+    {
+      "id": "contract-demon-vita",
+      "category": "ports",
+      "description": "Port of Contract Demon for PSVITA/PSTV."
+    },
+    {
+      "id": "contrast",
+      "category": "ports",
+      "description": "Port of Contrast for PSVITA."
+    },
+    {
+      "id": "cook-serve-delicious-vita",
+      "category": "ports",
+      "description": "Port of Cook, Serve, Delicious! for PSVITA."
+    },
+    {
+      "id": "coordinated-motion",
+      "category": "games",
+      "description": "A puzzle game for PSVITA."
+    },
+    {
+      "id": "copyicons",
+      "category": "utilities",
+      "description": "Copies Livearea app assets to appmeta folder."
+    },
+    {
+      "id": "cordless",
+      "category": "utilities",
+      "description": "Discord client for PSVita."
+    },
+    {
+      "id": "covid-19-apocalypse",
+      "category": "games",
+      "description": "8 bit style point-and-shoot game."
+    },
+    {
+      "id": "crab-island",
+      "category": "games",
+      "description": "Action RPG for PSVITA."
+    },
+    {
+      "id": "cradle-song-vita",
+      "category": "ports",
+      "description": "Port of Cradle Song for PSVITA."
+    },
+    {
+      "id": "crash-dump-delete",
+      "category": "utilities",
+      "description": "Crashdumps deleter"
+    },
+    {
+      "id": "crashlands",
+      "category": "ports",
+      "description": "Port of Crashlands for PSVita."
+    },
+    {
+      "id": "crazy-cattle-vita",
+      "category": "ports",
+      "description": "Port of the Unity remake of Welcome to Crazy Cattle 3D."
+    },
+    {
+      "id": "crazy-traffic-jam-3d",
+      "category": "games",
+      "description": "3D arcade driving game."
+    },
+    {
+      "id": "crb",
+      "category": "ports",
+      "description": "Cuerpo Rompe Bolas port"
+    },
+    {
+      "id": "creeperdiver",
+      "category": "games",
+      "description": "Navigate a creeper through a cave."
+    },
+    {
+      "id": "crystal-archiver",
+      "category": "utilities",
+      "description": "One click mass archiver for PSM licenses."
+    },
+    {
+      "id": "crystal-psm",
+      "category": "utilities",
+      "description": "PSM runtime downloader and installer."
+    },
+    {
+      "id": "csd2vita",
+      "category": "ports",
+      "description": "Port of Cook, Serve, Delicious! 2 for PSVITA."
+    },
+    {
+      "id": "cspot_vita",
+      "category": "utilities",
+      "description": "Spotify client for PSVITA."
+    },
+    {
+      "id": "cspsv",
+      "category": "ports",
+      "description": "Port of CSPSP for PSVita."
+    },
+    {
+      "id": "cubic-conundrum",
+      "category": "ports",
+      "description": "3D Puzzle Game for PSVITA."
+    },
+    {
+      "id": "cubik-adventure",
+      "category": "games",
+      "description": "2D Platformer for PSVITA."
+    },
+    {
+      "id": "cup-critters",
+      "category": "games",
+      "description": "Clone of Cup Critters."
+    },
+    {
+      "id": "custom-boot-splash-manager",
+      "category": "utilities",
+      "description": "Change bootlogo with a custom one."
+    },
+    {
+      "id": "custom-livearea",
+      "category": "utilities",
+      "description": "App to customize your bubbles."
+    },
+    {
+      "id": "custom-themes-manager",
+      "category": "utilities",
+      "description": "Theme Manager for PSVITA."
+    },
+    {
+      "id": "cybershot",
+      "category": "games",
+      "description": "Shoot'em up for PSVITA."
+    },
+    {
+      "id": "daedalus-x64",
+      "category": "emulators",
+      "description": "N64 Emulator for PSVITA."
+    },
+    {
+      "id": "dariusburst-sp-vita",
+      "category": "ports",
+      "description": "Port of DARIUSBURST SP for PSVita."
+    },
+    {
+      "id": "dark-lands-vita",
+      "category": "ports",
+      "description": "Port of Dark Lands for PSVita."
+    },
+    {
+      "id": "database-updater-kana99999",
+      "category": "utilities",
+      "description": "App.db Database Updater for PSVITA."
+    },
+    {
+      "id": "database-updater",
+      "category": "utilities",
+      "description": "app.db management tool."
+    },
+    {
+      "id": "de-shinde",
+      "category": "ports",
+      "description": "Small, linear, slightly creepy horro game."
+    },
+    {
+      "id": "dead-knight",
+      "category": "ports",
+      "description": "Port of Dead Knight: Pocket Edition for PSVITA."
+    },
+    {
+      "id": "death-road-to-canada-lite",
+      "category": "ports",
+      "description": "Port of Death Road to Canada for PSVITA."
+    },
+    {
+      "id": "deathrun-to-vita",
+      "category": "games",
+      "description": "2D Platformer for PSVITA."
+    },
+    {
+      "id": "defender-ii-vita",
+      "category": "ports",
+      "description": "Port of Defender II for PSVita."
+    },
+    {
+      "id": "defendguin",
+      "category": "ports",
+      "description": "Port of Defendguin for PSVITA/PSTV."
+    },
+    {
+      "id": "deltarune-vita",
+      "category": "ports",
+      "description": "Port of Deltarune for PSVita."
+    },
+    {
+      "id": "descent-vita",
+      "category": "ports",
+      "description": "Native PlayStation Vita port of Descent (1995), based on the original Parallax Software source code."
+    },
+    {
+      "id": "desmume-vita",
+      "category": "emulators",
+      "description": "PoC NDS Emulator."
+    },
+    {
+      "id": "destinia-vita-destinia1",
+      "category": "ports",
+      "description": "Port of Destinia for PSVita."
+    },
+    {
+      "id": "destinia-vita",
+      "category": "ports",
+      "description": "Port of Destinia for PSVita."
+    },
+    {
+      "id": "destroy-the-dot",
+      "category": "ports",
+      "description": "Port of Destroy The Dot for PSVita."
+    },
+    {
+      "id": "dethkarz-remake",
+      "category": "games",
+      "description": "Remake of DethKarz for PSVita."
+    },
+    {
+      "id": "dethrace-vita",
+      "category": "ports",
+      "description": "Port of Dethrace for PSVITA."
+    },
+    {
+      "id": "devilutionx",
+      "category": "ports",
+      "description": "Port of Diablo for PSVITA/PSTV."
+    },
+    {
+      "id": "digital-clock-vita",
+      "category": "games",
+      "description": ""
+    },
+    {
+      "id": "dinosaur-2d",
+      "category": "games",
+      "description": "The Chrome offline dinosaur game for PSVITA."
+    },
+    {
+      "id": "diver-down-vita",
+      "category": "ports",
+      "description": "Port of Diver Down for PSVITA."
+    },
+    {
+      "id": "dj-escher",
+      "category": "games",
+      "description": "Music game for PSVita."
+    },
+    {
+      "id": "doggytwicevt",
+      "category": "games",
+      "description": "Logic game for PSVITA."
+    },
+    {
+      "id": "dolmexica-infinite",
+      "category": "emulators",
+      "description": "Multiplatform MUGEN interpreter."
+    },
+    {
+      "id": "dome-romantik-vita",
+      "category": "ports",
+      "description": "Port of Dome Romantik for PSVITA."
+    },
+    {
+      "id": "don-t-open-your-eyes",
+      "category": "ports",
+      "description": "Port of (Don't) Open Your Eyes for PSVITA."
+    },
+    {
+      "id": "doom-ii-rpg-vita",
+      "category": "ports",
+      "description": "Port of Doom II RPG for PSVita."
+    },
+    {
+      "id": "doom-rpg-vita",
+      "category": "ports",
+      "description": "Port of Doom RPG for PSVITA."
+    },
+    {
+      "id": "door-kickers-action-squad-vita",
+      "category": "ports",
+      "description": "Port of Door Kickers: Action Squad for PSVita."
+    },
+    {
+      "id": "drally-vita",
+      "category": "ports",
+      "description": "Port of Death Rally for PSVITA."
+    },
+    {
+      "id": "dream-punk",
+      "category": "games",
+      "description": "Platform game for PSVITA."
+    },
+    {
+      "id": "drone-sim-vita",
+      "category": "games",
+      "description": "Drone simulator game for PSVITA."
+    },
+    {
+      "id": "dropsy-vita",
+      "category": "ports",
+      "description": "Port of Dropsy for PSVITA."
+    },
+    {
+      "id": "ds8-drumstream",
+      "category": "utilities",
+      "description": "Drum synthesizer and groovebox for PSVita."
+    },
+    {
+      "id": "dstroy-vita",
+      "category": "ports",
+      "description": "Port of Dstroy for PSVITA."
+    },
+    {
+      "id": "dsvita",
+      "category": "emulators",
+      "description": "Nintendo DS emulator for PSVITA."
+    },
+    {
+      "id": "duck-hunt-remake",
+      "category": "games",
+      "description": "Duck Hunt clone for PSVITA."
+    },
+    {
+      "id": "dune-legacy",
+      "category": "ports",
+      "description": "Port of Dune Legacy for PSVITA."
+    },
+    {
+      "id": "dungeonrush",
+      "category": "ports",
+      "description": "Port of Dungeon Rush for PSVita."
+    },
+    {
+      "id": "dvd-screensaver",
+      "category": "utilities",
+      "description": "DVD logo screensaver app."
+    },
+    {
+      "id": "dzzee",
+      "category": "games",
+      "description": "Multiplatform Arcade game."
+    },
+    {
+      "id": "earn-to-die-vita",
+      "category": "ports",
+      "description": "Port of Earn to Die for PSVita."
+    },
+    {
+      "id": "easy-plugin",
+      "category": "utilities",
+      "description": "Plugins downloader linked to VitaDB."
+    },
+    {
+      "id": "easyrpg-player",
+      "category": "emulators",
+      "description": "RPG Maker 2k/2k3 player."
+    },
+    {
+      "id": "easyswitchvita",
+      "category": "utilities",
+      "description": "Easy config/installer for some plugins"
+    },
+    {
+      "id": "echo-moth",
+      "category": "ports",
+      "description": "Port of Echo Moth for PSVITA."
+    },
+    {
+      "id": "el-enviado",
+      "category": "games",
+      "description": "FMV game for PSVita."
+    },
+    {
+      "id": "el-pollo",
+      "category": "games",
+      "description": "Helicopter clone for PSVITA."
+    },
+    {
+      "id": "eldritch-vita",
+      "category": "ports",
+      "description": "Port of Eldritch for PSVITA."
+    },
+    {
+      "id": "electrobench",
+      "category": "demos",
+      "description": "A OpenGL 2.1/3.3 benchmark designed specifically to benchmark old and new PCs."
+    },
+    {
+      "id": "elevenmpv",
+      "category": "utilities",
+      "description": "Music Player for PSVITA."
+    },
+    {
+      "id": "elma-vita",
+      "category": "ports",
+      "description": "A native PlayStation Vita unofficial port of Elasto Mania (2000), built from the source code released by the Elasto Mania Team."
+    },
+    {
+      "id": "emu4vita-arch",
+      "category": "emulators",
+      "description": "Frontend for libretro."
+    },
+    {
+      "id": "emu4vita",
+      "category": "emulators",
+      "description": "Libretro frontend for PSVITA."
+    },
+    {
+      "id": "enbornx-vita",
+      "category": "ports",
+      "description": "Port of EnbornX for PSVITA."
+    },
+    {
+      "id": "enigma",
+      "category": "ports",
+      "description": "Enigma port for PSVITA"
+    },
+    {
+      "id": "enso-ex-installer",
+      "category": "utilities",
+      "description": "Untethered jailbreak and CFW loader for PlayStation Vita/TV units on firmware 3.65"
+    },
+    {
+      "id": "epicki-tw-j-stary",
+      "category": "games",
+      "description": "Minigame about avoiding falling objects."
+    },
+    {
+      "id": "epsp-bubble-installer",
+      "category": "utilities",
+      "description": "Creates a bubble for Adrenaline/ARK."
+    },
+    {
+      "id": "eqvita",
+      "category": "utilities",
+      "description": "System wide equalizer for PSVita."
+    },
+    {
+      "id": "erre",
+      "category": "ports",
+      "description": "Port of ERRE for PSVITA."
+    },
+    {
+      "id": "eucliod",
+      "category": "games",
+      "description": "Bullet Hell game for PSVITA."
+    },
+    {
+      "id": "eugene-onegin-vita",
+      "category": "ports",
+      "description": "Port of Eugene Onegin: A Novel-in-Electronic Game Remastered for PSVita."
+    },
+    {
+      "id": "everybody-s-bubbles",
+      "category": "ports",
+      "description": "Port of UnityBubbleGame for PSVITA."
+    },
+    {
+      "id": "evie",
+      "category": "games",
+      "description": "Top-down adventure game."
+    },
+    {
+      "id": "exult-vita",
+      "category": "ports",
+      "description": "Port of Ultima 7 for PSVITA."
+    },
+    {
+      "id": "fadetoblack",
+      "category": "ports",
+      "description": "Fade to Black port for PSVITA."
+    },
+    {
+      "id": "fahrenheit-vita",
+      "category": "ports",
+      "description": "Port of Fahrenheit: Indigo Prophecy for the PSVITA."
+    },
+    {
+      "id": "fake-08",
+      "category": "emulators",
+      "description": "Multiplatform Pico 8 player."
+    },
+    {
+      "id": "fakename-changer",
+      "category": "utilities",
+      "description": "Bubble names changer for PSVita."
+    },
+    {
+      "id": "fallen-knights",
+      "category": "games",
+      "description": "Soulslike game for PSVITA."
+    },
+    {
+      "id": "family-fisticuffs-vita",
+      "category": "ports",
+      "description": "Port of Family Fisticuffs for PSVITA."
+    },
+    {
+      "id": "faraway-space",
+      "category": "ports",
+      "description": "Port of Faraway Space for PSVITA."
+    },
+    {
+      "id": "fast-areas-neon",
+      "category": "ports",
+      "description": "Port of fast-areas NEON for PSVITA."
+    },
+    {
+      "id": "feather-park-vita",
+      "category": "ports",
+      "description": "Port of Feather Park for PSVITA."
+    },
+    {
+      "id": "feline-future",
+      "category": "games",
+      "description": "Sci-fi exploration action game for PSVITA."
+    },
+    {
+      "id": "ferrari-gt-evolution-vita",
+      "category": "ports",
+      "description": "iOS to PS Vita port of Ferrari GT Evolution"
+    },
+    {
+      "id": "ff4-vita",
+      "category": "ports",
+      "description": "Port of Final Fantasy IV (3D Remake) for PSVITA."
+    },
+    {
+      "id": "fingerprint",
+      "category": "utilities",
+      "description": "App showing console info."
+    },
+    {
+      "id": "fire-and-fondness---enhanced-edition",
+      "category": "ports",
+      "description": "Port of Fire and Fondness: Enhanced Edition for PSVITA."
+    },
+    {
+      "id": "fire-and-fondness-2",
+      "category": "ports",
+      "description": "Port of Fire and Fondness 2 for PSVITA."
+    },
+    {
+      "id": "fishpod",
+      "category": "games",
+      "description": "Platformer game for PSVITA."
+    },
+    {
+      "id": "five-beats-at-freddy-s",
+      "category": "games",
+      "description": "Rythm game for PSVita."
+    },
+    {
+      "id": "five-night-at-freddy-s-2-lite",
+      "category": "games",
+      "description": "Recreation of FNAF2 for PSVITA."
+    },
+    {
+      "id": "five-night-at-freddy-s-4-lite",
+      "category": "games",
+      "description": "Recreation of FNAF4 for PSVITA."
+    },
+    {
+      "id": "flappy-nyan-vita",
+      "category": "ports",
+      "description": "Port of Flappy Nyan for PSVita."
+    },
+    {
+      "id": "flappybird-classic",
+      "category": "games",
+      "description": "Flappy Bird clone for PSVITA."
+    },
+    {
+      "id": "flare-rpg",
+      "category": "ports",
+      "description": "Port of Flare engine for PSVita."
+    },
+    {
+      "id": "flash-light",
+      "category": "utilities",
+      "description": "Flashlight app for PSVITA."
+    },
+    {
+      "id": "flipper-volcano-vita",
+      "category": "ports",
+      "description": "Port of Flipper Volcano for PSVita."
+    },
+    {
+      "id": "flood-it",
+      "category": "games",
+      "description": "Small game powered by NotEngine."
+    },
+    {
+      "id": "flop-rocket",
+      "category": "ports",
+      "description": "Port of Flop Rocket for PSVITA."
+    },
+    {
+      "id": "flppy-bird",
+      "category": "games",
+      "description": "Flappy Bird clone for the PS Vita."
+    },
+    {
+      "id": "fmvita",
+      "category": "utilities",
+      "description": "Multifunctional file manager for PSVita."
+    },
+    {
+      "id": "fnaf-world-psvita-demake-gdot00083",
+      "category": "games",
+      "description": "Demake of FNaF World for PSVITA."
+    },
+    {
+      "id": "fnaf-world-psvita-demake",
+      "category": "games",
+      "description": "Fan-made clone of FNaF World for PSVita."
+    },
+    {
+      "id": "fontinstaller",
+      "category": "utilities",
+      "description": "fontRedirect plugin manager."
+    },
+    {
+      "id": "fran-bow---chapter-one-fbch42117",
+      "category": "ports",
+      "description": ""
+    },
+    {
+      "id": "fran-bow---chapter-one",
+      "category": "ports",
+      "description": "Port of Fran Bow - Chapter one for PSVITA."
+    },
+    {
+      "id": "fran-bow---chapter-three",
+      "category": "ports",
+      "description": "Port of Fran Bow - Chapter Three for PSVITA."
+    },
+    {
+      "id": "fran-bow---chapter-two",
+      "category": "ports",
+      "description": "Port of Fran Bow - Chapter 2 for PSVITA."
+    },
+    {
+      "id": "freegemas",
+      "category": "ports",
+      "description": "Port of Freegemas for PSVITA."
+    },
+    {
+      "id": "freespace-collection",
+      "category": "ports",
+      "description": "Port of Freespace and Freespace 2 for PSVITA."
+    },
+    {
+      "id": "freeway-mutant",
+      "category": "ports",
+      "description": "Platform game for PSVITA."
+    },
+    {
+      "id": "freeways-vita",
+      "category": "ports",
+      "description": "Port of Freeways for PSVITA."
+    },
+    {
+      "id": "froggy-s-battle-vita",
+      "category": "ports",
+      "description": "Port of Froggy's Battle for PSVita."
+    },
+    {
+      "id": "frozenengine",
+      "category": "games",
+      "description": "Sandbox platform game."
+    },
+    {
+      "id": "fruity",
+      "category": "games",
+      "description": "Puzzle game for PSVITA."
+    },
+    {
+      "id": "fryingmaster-frym12345",
+      "category": "games",
+      "description": "Frying game for PSVITA."
+    },
+    {
+      "id": "fryingmaster",
+      "category": "games",
+      "description": "Frying game for PSVITA."
+    },
+    {
+      "id": "ftplaystation",
+      "category": "utilities",
+      "description": "FTP server for PSVITA."
+    },
+    {
+      "id": "funky-smugglers-vita",
+      "category": "ports",
+      "description": "Port of Funky Smugglers for PSVITA."
+    },
+    {
+      "id": "g-w-octopus",
+      "category": "games",
+      "description": "Clone of Game and Watch Octopus game."
+    },
+    {
+      "id": "galactic-federation",
+      "category": "games",
+      "description": "Topdown action science fiction RPG."
+    },
+    {
+      "id": "galactic-missile-defense",
+      "category": "ports",
+      "description": "Port of Galactic Missile Defense for PSVITA."
+    },
+    {
+      "id": "galaxy-on-fire-2-vita",
+      "category": "ports",
+      "description": "Galaxy on Fire 2 port for PSVITA."
+    },
+    {
+      "id": "game-of-life",
+      "category": "games",
+      "description": "Game of Life clone."
+    },
+    {
+      "id": "game-shrinker",
+      "category": "utilities",
+      "description": "Rip your games to save SD space."
+    },
+    {
+      "id": "garfield-s-wild-ride-vita",
+      "category": "ports",
+      "description": "Port of Garfield's Wild Ride for PSVita."
+    },
+    {
+      "id": "gbvitaex",
+      "category": "emulators",
+      "description": "GB/GBC/GBA emulator for PSVita."
+    },
+    {
+      "id": "gctoolkit",
+      "category": "utilities",
+      "description": "Create backups of PSVITA game carts."
+    },
+    {
+      "id": "gemrb",
+      "category": "ports",
+      "description": "Port of GemRB for PSVITA/PSTV."
+    },
+    {
+      "id": "genesisplusgx",
+      "category": "emulators",
+      "description": "Sega Genesis/Megadrive emulator."
+    },
+    {
+      "id": "genki-vocab",
+      "category": "utilities",
+      "description": "Japanese learning utility for PSVITA."
+    },
+    {
+      "id": "geometrizer",
+      "category": "emulators",
+      "description": "Sega Model 1 emulator for PSVita."
+    },
+    {
+      "id": "geometry-dash-vita",
+      "category": "ports",
+      "description": "Port of Geometry Dash for PSVITA."
+    },
+    {
+      "id": "get-the-f-off-my-lawn",
+      "category": "ports",
+      "description": "Port of Get the F off my lawn"
+    },
+    {
+      "id": "ghost-of-tsushima-mini-games",
+      "category": "games",
+      "description": "Collection of minigames for PSVITA."
+    },
+    {
+      "id": "girls-are-weird-plus",
+      "category": "games",
+      "description": "Remaster of Girls are Weird for PSVITA."
+    },
+    {
+      "id": "girls-are-weird",
+      "category": "ports",
+      "description": "Remaster of Girls are Weird for PSVITA."
+    },
+    {
+      "id": "gmca",
+      "category": "utilities",
+      "description": "Media center client for PSVita."
+    },
+    {
+      "id": "gnu-robbo",
+      "category": "ports",
+      "description": "Atari XL/XE Robbo port."
+    },
+    {
+      "id": "gofvita",
+      "category": "ports",
+      "description": "Galaxy on Fire 3D · PS Vita IPA Loader"
+    },
+    {
+      "id": "gohan-parallel",
+      "category": "utilities",
+      "description": "Savedata modifier for PSVITA."
+    },
+    {
+      "id": "gohan",
+      "category": "utilities",
+      "description": "Savedata modifier for PSVITA."
+    },
+    {
+      "id": "going-nowhere",
+      "category": "ports",
+      "description": "Port of Going Nowhere for PSVITA."
+    },
+    {
+      "id": "goldenidol-vita",
+      "category": "ports",
+      "description": "Port of The Case of the Golden Idol for PSVita."
+    },
+    {
+      "id": "golfing-over-it-with-alva-majo",
+      "category": "ports",
+      "description": "Port of Golfing Over it With Alva Majo for PSVITA."
+    },
+    {
+      "id": "gone-home",
+      "category": "ports",
+      "description": "Port of Gone Home for PSVITA."
+    },
+    {
+      "id": "grave",
+      "category": "ports",
+      "description": "Port of Grave for PSVITA/PSTV."
+    },
+    {
+      "id": "gravity-hunters",
+      "category": "games",
+      "description": "Physics-driven artillery space shooter."
+    },
+    {
+      "id": "greenvita",
+      "category": "utilities",
+      "description": "Xbox Cloud Gaming on PlayStation Vita."
+    },
+    {
+      "id": "gridlocke",
+      "category": "ports",
+      "description": "Port of Gridlocke for PSVITA."
+    },
+    {
+      "id": "guardener-vita",
+      "category": "ports",
+      "description": "Port of Guardener for PSVITA."
+    },
+    {
+      "id": "guess-it",
+      "category": "games",
+      "description": "Multiplayer quiz game for PSVITA."
+    },
+    {
+      "id": "gun-godz",
+      "category": "ports",
+      "description": "Port of GUN GODZ for PSVITA."
+    },
+    {
+      "id": "gunman-clive",
+      "category": "ports",
+      "description": "Port of Gunman Clive for PSVita."
+    },
+    {
+      "id": "hack-ez-i",
+      "category": "ports",
+      "description": ".hack//ez-i port for PSVita."
+    },
+    {
+      "id": "hackinformer-app",
+      "category": "utilities",
+      "description": "HackInformer redirecter for PSVITA."
+    },
+    {
+      "id": "handyvita",
+      "category": "emulators",
+      "description": "Atari Linx emulator."
+    },
+    {
+      "id": "happy-blocks",
+      "category": "games",
+      "description": "Action puzzle game involving blocks."
+    },
+    {
+      "id": "happy-land",
+      "category": "games",
+      "description": "A game where you must find potatoes."
+    },
+    {
+      "id": "harvester-vita",
+      "category": "ports",
+      "description": "Port of Harvester for PSVITA."
+    },
+    {
+      "id": "hassey-collection",
+      "category": "ports",
+      "description": "Port of Galcon 2/BREAKFINITY for PSVITA."
+    },
+    {
+      "id": "have-a-good-one",
+      "category": "games",
+      "description": "Narrative puzzle game for PSVITA."
+    },
+    {
+      "id": "hbinjector",
+      "category": "utilities",
+      "description": "Inject VitaShell to a system bubble"
+    },
+    {
+      "id": "hcl-vita",
+      "category": "ports",
+      "description": "Hydra Castle Labyrinth port for PSVITA."
+    },
+    {
+      "id": "heart-potato",
+      "category": "games",
+      "description": "Original Game made in 48 hours for Chillenium Game Jam."
+    },
+    {
+      "id": "heboris-vita",
+      "category": "ports",
+      "description": "Port of Heboris for PSVITA."
+    },
+    {
+      "id": "helltaker",
+      "category": "ports",
+      "description": "Port of Helltaker for PSVITA."
+    },
+    {
+      "id": "hendoku",
+      "category": "games",
+      "description": "Sudoku game for PSVITA."
+    },
+    {
+      "id": "henkaku-offline-installer",
+      "category": "utilities",
+      "description": "Offline installer for Henkaku."
+    },
+    {
+      "id": "hermes",
+      "category": "games",
+      "description": "Platform game for PSVITA."
+    },
+    {
+      "id": "hex-a-hop-vita",
+      "category": "ports",
+      "description": "Port of Hex-A-Hop for PSVita."
+    },
+    {
+      "id": "hexagon-jumper",
+      "category": "games",
+      "description": "Platformer for PSVITA."
+    },
+    {
+      "id": "hexflow-launcher-custom",
+      "category": "utilities",
+      "description": "3D coverflow launcher for PSVITA."
+    },
+    {
+      "id": "hideko-vita",
+      "category": "ports",
+      "description": "Port of Hideko for PSVita."
+    },
+    {
+      "id": "hike-back-vita",
+      "category": "ports",
+      "description": "Port of HIKE BACK for PSVITA."
+    },
+    {
+      "id": "hill-climb-racing-vita",
+      "category": "ports",
+      "description": "Port of Hill Clamb Racing for PSVita."
+    },
+    {
+      "id": "history-deleter-kana00001",
+      "category": "utilities",
+      "description": "Purge game logs and errors."
+    },
+    {
+      "id": "history-deleter",
+      "category": "utilities",
+      "description": "Purge game logs and errors."
+    },
+    {
+      "id": "hit-em-balls",
+      "category": "games",
+      "description": "Minigolf game for PSVITA."
+    },
+    {
+      "id": "hode",
+      "category": "ports",
+      "description": "Port of Heart of Darkness for PSVITA."
+    },
+    {
+      "id": "homebrew-downloader",
+      "category": "utilities",
+      "description": "Homebrew downloader for PSVITA."
+    },
+    {
+      "id": "homm3hd-vita",
+      "category": "ports",
+      "description": "Port of HoMM III: HD for PSVITA/PSTV."
+    },
+    {
+      "id": "hota",
+      "category": "ports",
+      "description": "Heart of the Alien port"
+    },
+    {
+      "id": "how-to-rob-a-gas-station",
+      "category": "games",
+      "description": "Short multiplatform FPS game."
+    },
+    {
+      "id": "howard",
+      "category": "games",
+      "description": "Retro shoot-em up for PSVITA/PSTV."
+    },
+    {
+      "id": "human-resource-machine-vita",
+      "category": "ports",
+      "description": "Port of Human Resource Machine for PSVITA."
+    },
+    {
+      "id": "hurrican",
+      "category": "ports",
+      "description": "Port of Hurrican for PSVITA."
+    },
+    {
+      "id": "hyper-princess-pitch-vita",
+      "category": "ports",
+      "description": "Top-down shooter for PSVITA."
+    },
+    {
+      "id": "i-am-not-a-murderer",
+      "category": "games",
+      "description": "A short game for PSVITA."
+    },
+    {
+      "id": "i-wanna-reach-the-unity",
+      "category": "ports",
+      "description": "Port of I Wanna Reach The Unity for PSVITA."
+    },
+    {
+      "id": "i-was-rebuilt",
+      "category": "games",
+      "description": "Hardcore platformer game for PSVITA."
+    },
+    {
+      "id": "i-will-be-there",
+      "category": "games",
+      "description": "Procedurally-generated, point and click survival-adventure game."
+    },
+    {
+      "id": "idu-mode",
+      "category": "utilities",
+      "description": "Enables or disables IDU (Demo) mode"
+    },
+    {
+      "id": "imango",
+      "category": "utilities",
+      "description": "Media player for PSVita."
+    },
+    {
+      "id": "imcunlocklite",
+      "category": "utilities",
+      "description": "One-click internal ux storage enabler."
+    },
+    {
+      "id": "immortal-dusk-vita",
+      "category": "ports",
+      "description": "Port of Immortal Dusk for PSVita."
+    },
+    {
+      "id": "immultiple",
+      "category": "utilities",
+      "description": "Front time tracker for plural systems."
+    },
+    {
+      "id": "ink",
+      "category": "ports",
+      "description": "INK port for PSVita"
+    },
+    {
+      "id": "innyume",
+      "category": "ports",
+      "description": "Port of Innyume for PSVITA."
+    },
+    {
+      "id": "into-the-breach",
+      "category": "ports",
+      "description": "Port of Into the Breach for PSVita."
+    },
+    {
+      "id": "is-it-fake",
+      "category": "utilities",
+      "description": "Fake SD Card checker tool."
+    },
+    {
+      "id": "isabelle-dance-studio",
+      "category": "ports",
+      "description": "Port of Isabelle Dance Studio for PSVITA."
+    },
+    {
+      "id": "isotope-244-collection",
+      "category": "ports",
+      "description": "Port of Machines at War 3/Land Air Sea Warfare."
+    },
+    {
+      "id": "italian-plumber-adventures",
+      "category": "ports",
+      "description": "Port of Italian Plumber Adventures for PSVITA."
+    },
+    {
+      "id": "itls-enso",
+      "category": "utilities",
+      "description": "Adds TLS 1.2 to enso enabled devices."
+    },
+    {
+      "id": "jailbreaker-vita",
+      "category": "ports",
+      "description": "Port of the demo of Jailbreaker for PSVITA."
+    },
+    {
+      "id": "javitascript-snake",
+      "category": "ports",
+      "description": "Port of patorjk's JavaScript Snake for PSVITA."
+    },
+    {
+      "id": "jellycar",
+      "category": "games",
+      "description": "2D game with soft body physics."
+    },
+    {
+      "id": "jet-car-stunts-2-vita",
+      "category": "ports",
+      "description": "Port of Jet Car Stunts 2 for PSVITA."
+    },
+    {
+      "id": "jetman-3d",
+      "category": "games",
+      "description": "Game based on the ZX Spectrum classic Jetpac."
+    },
+    {
+      "id": "jftekwar-vita",
+      "category": "ports",
+      "description": "Port of William Shatner's Tekwar for PSVITA."
+    },
+    {
+      "id": "jinyong-legend",
+      "category": "ports",
+      "description": "Port of Jinyong Legend for PSVITA."
+    },
+    {
+      "id": "julius-vita",
+      "category": "ports",
+      "description": "Port of Caesar 3 for PSVITA."
+    },
+    {
+      "id": "jump-jump",
+      "category": "ports",
+      "description": "Jump Jump port for PSVITA."
+    },
+    {
+      "id": "jump-king-vita",
+      "category": "ports",
+      "description": "Port of a clone of Jump King for PSVITA."
+    },
+    {
+      "id": "jumpjumpjumpstart",
+      "category": "games",
+      "description": "Brutal platformer game for PSVITA."
+    },
+    {
+      "id": "jumpnbump",
+      "category": "ports",
+      "description": "Port of JumpNBump for PSVITA."
+    },
+    {
+      "id": "k-e-t-m-vita",
+      "category": "ports",
+      "description": "K.E.T.M. port for PSVITA."
+    },
+    {
+      "id": "kare-wa-kanojo-vita",
+      "category": "ports",
+      "description": "Port of Kare Wa Kanojo for PSVita."
+    },
+    {
+      "id": "katzenklein-redux-vita",
+      "category": "ports",
+      "description": "Port of KatzenKlein Redux for PSVita."
+    },
+    {
+      "id": "kero-blaster-vita",
+      "category": "ports",
+      "description": "Port of Kero Blaster for PSVITA."
+    },
+    {
+      "id": "kill-em-all",
+      "category": "games",
+      "description": "A third-person shooter for PSVITA"
+    },
+    {
+      "id": "king-of-machines",
+      "category": "ports",
+      "description": "King of Machines port for PS Vita"
+    },
+    {
+      "id": "la-deuda",
+      "category": "games",
+      "description": "Interactive movie for PSVita."
+    },
+    {
+      "id": "labyrinth-3d",
+      "category": "games",
+      "description": "A first person maze solving game in 3D."
+    },
+    {
+      "id": "lango-vita",
+      "category": "ports",
+      "description": "Port of Lango for PSVITA."
+    },
+    {
+      "id": "lantern-mouse",
+      "category": "games",
+      "description": "Third-person adventure game for PSVita."
+    },
+    {
+      "id": "lapy-games-collection",
+      "category": "games",
+      "description": "Collection of games made by Lapy."
+    },
+    {
+      "id": "late-shift-vita-lateshift",
+      "category": "ports",
+      "description": "Port of Late Shift for PSVITA."
+    },
+    {
+      "id": "late-shift-vita",
+      "category": "ports",
+      "description": "Port of Late Shift for PSVITA."
+    },
+    {
+      "id": "lcd-color-saturation",
+      "category": "utilities",
+      "description": "Color saturation enhancer for PSV Slim."
+    },
+    {
+      "id": "leap-of-faith",
+      "category": "ports",
+      "description": "Port of Leap of Faith for PSVITA."
+    },
+    {
+      "id": "left-4-dead-2d",
+      "category": "games",
+      "description": "2D demake of Left 4 Dead."
+    },
+    {
+      "id": "lego-island",
+      "category": "ports",
+      "description": "Port of LEGO Island for PSVITA."
+    },
+    {
+      "id": "leo-s-fortune-vita",
+      "category": "ports",
+      "description": "Port of Leo's Fortune for PSVita."
+    },
+    {
+      "id": "let-me-sleep",
+      "category": "ports",
+      "description": "Port of Let me Sleep for PSVITA."
+    },
+    {
+      "id": "lifelua",
+      "category": "utilities",
+      "description": "Lua interpreter for PSVITA."
+    },
+    {
+      "id": "log-reset-for-yoyo-loader",
+      "category": "utilities",
+      "description": "Logs purger and launcher for YoYo Loader."
+    },
+    {
+      "id": "loonies-8192",
+      "category": "games",
+      "description": "Puzzle game for PSVITA."
+    },
+    {
+      "id": "lost-on-island",
+      "category": "games",
+      "description": "Surviving game for PSVITA."
+    },
+    {
+      "id": "love",
+      "category": "ports",
+      "description": "Port of LOVE for PSVITA."
+    },
+    {
+      "id": "lsdrevamped-vita",
+      "category": "ports",
+      "description": "PS Vita port of LSD Revamped (LSD: Dream Emulator)"
+    },
+    {
+      "id": "lua-game-of-life",
+      "category": "games",
+      "description": "Game of Life clone."
+    },
+    {
+      "id": "lua-player-plus-vita",
+      "category": "utilities",
+      "description": "Lua interpreter for PSVITA."
+    },
+    {
+      "id": "luairc",
+      "category": "utilities",
+      "description": "IRC client for PSVITA."
+    },
+    {
+      "id": "luavitaseccy",
+      "category": "utilities",
+      "description": "Session ID calculator for PSO."
+    },
+    {
+      "id": "lugaru-hd",
+      "category": "ports",
+      "description": "Port of Lugaru for PSVITA."
+    },
+    {
+      "id": "lynne",
+      "category": "ports",
+      "description": "Port of Lynne for PSVITA/PSTV."
+    },
+    {
+      "id": "mad-bomber-vita",
+      "category": "ports",
+      "description": "Port of Mad Bomber for PSVITA/PSTV."
+    },
+    {
+      "id": "mad-bullets-vita",
+      "category": "ports",
+      "description": "Port of Mad Bullets for PSVITA."
+    },
+    {
+      "id": "madn",
+      "category": "games",
+      "description": "Puzzle game for PSVITA."
+    },
+    {
+      "id": "maidumptool",
+      "category": "utilities",
+      "description": "Decrypts content and installs decrypted content to the system."
+    },
+    {
+      "id": "manga-downloader",
+      "category": "utilities",
+      "description": "Manga downloader for PSVITA."
+    },
+    {
+      "id": "marmaladeboy_lcd",
+      "category": "ports",
+      "description": "Clone of MarmeladeBoy LCD console for PSVITA."
+    },
+    {
+      "id": "mass-effect-infiltrator-vita",
+      "category": "ports",
+      "description": "Port of Mass Effect Infiltrator for PSVITA."
+    },
+    {
+      "id": "maximilien-adventure",
+      "category": "ports",
+      "description": "Port of Parkour Labs for PSVITA."
+    },
+    {
+      "id": "mcdonalds-ecdp-keygen",
+      "category": "games",
+      "description": ""
+    },
+    {
+      "id": "mcpixel-3-vita",
+      "category": "ports",
+      "description": "Port of McPixel 3 for PSVITA."
+    },
+    {
+      "id": "media-importer",
+      "category": "utilities",
+      "description": "Import multimedia contents to official apps."
+    },
+    {
+      "id": "memcardswap",
+      "category": "utilities",
+      "description": "Helps during MC swap process."
+    },
+    {
+      "id": "memorygame",
+      "category": "games",
+      "description": "Brain training game for PSVITA."
+    },
+    {
+      "id": "meritous",
+      "category": "ports",
+      "description": "Port of meritous for PSVITA."
+    },
+    {
+      "id": "methane",
+      "category": "ports",
+      "description": "Super Methane Brothers for the Vita."
+    },
+    {
+      "id": "mgba",
+      "category": "emulators",
+      "description": "GBA emulator for PSVITA."
+    },
+    {
+      "id": "microchip",
+      "category": "emulators",
+      "description": "CHIP-8/SCHIP-8 Emulator."
+    },
+    {
+      "id": "mighty-mike-vita",
+      "category": "ports",
+      "description": "Port of Mighty Mike for PSVITA."
+    },
+    {
+      "id": "miku-vu",
+      "category": "utilities",
+      "description": "Hatsune Miku random image viewer."
+    },
+    {
+      "id": "milietetris",
+      "category": "games",
+      "description": "Tetris clone for PSVITA."
+    },
+    {
+      "id": "milkytracker-vita",
+      "category": "ports",
+      "description": "FT2 compatible music tracker."
+    },
+    {
+      "id": "minecraft-story-mode",
+      "category": "ports",
+      "description": "Minecraft: Story Mode Season 1 port."
+    },
+    {
+      "id": "minerdigdeep-vita",
+      "category": "ports",
+      "description": "Unofficial PS Vita port of Miner Dig Deep (XBLIG). Bring your own game file."
+    },
+    {
+      "id": "minesweeper",
+      "category": "games",
+      "description": "Minesweeper clone for PSVITA."
+    },
+    {
+      "id": "minicraft-vita",
+      "category": "ports",
+      "description": "Minicraft port for PSVITA."
+    },
+    {
+      "id": "miniretroxmb",
+      "category": "utilities",
+      "description": "RetroArch theme editor for PSVita."
+    },
+    {
+      "id": "minit-fun-racer",
+      "category": "ports",
+      "description": "Minit Fun Racer port for PS Vita."
+    },
+    {
+      "id": "minit",
+      "category": "ports",
+      "description": "Port of Minit for PSVITA/PSTV."
+    },
+    {
+      "id": "minotaur",
+      "category": "games",
+      "description": "Tense game of Cat and Mouse."
+    },
+    {
+      "id": "mirror",
+      "category": "games",
+      "description": "Abstract game for PSVITA."
+    },
+    {
+      "id": "mirrormagic",
+      "category": "ports",
+      "description": "Mirrormagic port for PSVITA"
+    },
+    {
+      "id": "mkmayhem",
+      "category": "games",
+      "description": "Goat Simulator clone in Mario theme."
+    },
+    {
+      "id": "mkrandom",
+      "category": "utilities",
+      "description": "Mario Kart races generator."
+    },
+    {
+      "id": "mltactivator",
+      "category": "utilities",
+      "description": "Offline Vita activator."
+    },
+    {
+      "id": "mobility",
+      "category": "ports",
+      "description": "Port of Mobility! for PSVITA."
+    },
+    {
+      "id": "modoru",
+      "category": "utilities",
+      "description": "Downgrader for PSVITA/PSTV."
+    },
+    {
+      "id": "mog-vita",
+      "category": "ports",
+      "description": "Port of Maze of Galious for PSVita."
+    },
+    {
+      "id": "monument-valley",
+      "category": "ports",
+      "description": "Port of Monument Valley for PSVITA."
+    },
+    {
+      "id": "moodiwalkisim",
+      "category": "games",
+      "description": "Moody walking simulator for PSVITA."
+    },
+    {
+      "id": "moon-whitelister",
+      "category": "utilities",
+      "description": "PSTV \"v1\" whitelisting app."
+    },
+    {
+      "id": "mother-encore-vita",
+      "category": "ports",
+      "description": "Port of MOTHER Encore for PSVita."
+    },
+    {
+      "id": "msweep",
+      "category": "games",
+      "description": "Minesweeper game for PSVITA."
+    },
+    {
+      "id": "mvplayer",
+      "category": "utilities",
+      "description": "Stylish video player for PSVITA."
+    },
+    {
+      "id": "my-bakku-pakku",
+      "category": "games",
+      "description": "Platform/Puzzle-action game."
+    },
+    {
+      "id": "my-shut-in-demon-port",
+      "category": "ports",
+      "description": ""
+    },
+    {
+      "id": "nanosaur-2-vita",
+      "category": "ports",
+      "description": "Port of Nanosaur 2 for PSVITA."
+    },
+    {
+      "id": "nanosaur-vita",
+      "category": "ports",
+      "description": "Port of Nanosaur for PSVITA."
+    },
+    {
+      "id": "nanospeed-gamer",
+      "category": "games",
+      "description": "Endless running game for PSVITA."
+    },
+    {
+      "id": "naught-2-vita",
+      "category": "ports",
+      "description": "Port of Naught 2 for PSVita."
+    },
+    {
+      "id": "naught-vita",
+      "category": "ports",
+      "description": "Port of Naught for PSVita."
+    },
+    {
+      "id": "nazi-zombies-portable",
+      "category": "ports",
+      "description": "Port of Nazi Zombies Portable for PSVITA."
+    },
+    {
+      "id": "neet-girl-date-night-vita",
+      "category": "ports",
+      "description": "Port of Neet Girl Date Night for PSVITA."
+    },
+    {
+      "id": "neighbours-from-hell",
+      "category": "ports",
+      "description": "Port of Neighbours From Hell for PSVita."
+    },
+    {
+      "id": "nekodrome",
+      "category": "utilities",
+      "description": "Navidrome/Subsonic client for the PSVita."
+    },
+    {
+      "id": "neopopvita",
+      "category": "emulators",
+      "description": "Neogeo Pocket Color emulator."
+    },
+    {
+      "id": "neverball-vita",
+      "category": "ports",
+      "description": "Port of Neverball for PSVITA/PSTV."
+    },
+    {
+      "id": "nextbot-for-psvita",
+      "category": "games",
+      "description": "Clone of Garrys Mod's Nextbot for PSVITA."
+    },
+    {
+      "id": "night-in-the-woods",
+      "category": "ports",
+      "description": "Port of Night in the Woods for PSVITA."
+    },
+    {
+      "id": "nkaruga",
+      "category": "ports",
+      "description": "Port of nKaruga for PSVITA."
+    },
+    {
+      "id": "no-more-dungeons",
+      "category": "games",
+      "description": "Dungeon crawler for PSVITA."
+    },
+    {
+      "id": "non-competitive-singing-potatoes",
+      "category": "ports",
+      "description": "Music homebrew game for PSVita."
+    },
+    {
+      "id": "noods",
+      "category": "emulators",
+      "description": "Multiplatform Nintendo DS emulator."
+    },
+    {
+      "id": "nosleep",
+      "category": "plugins",
+      "description": "Disable automatic standby."
+    },
+    {
+      "id": "notepad-vita-note00001",
+      "category": "utilities",
+      "description": "Notepad app for PSVITA."
+    },
+    {
+      "id": "notepad-vita",
+      "category": "utilities",
+      "description": "Notepad app for PSVITA."
+    },
+    {
+      "id": "nredneck-vita",
+      "category": "ports",
+      "description": "Port of NRedneck for PSVITA."
+    },
+    {
+      "id": "numpty-physics",
+      "category": "ports",
+      "description": "Numpty Physics port for PSVITA."
+    },
+    {
+      "id": "nxengine-evo",
+      "category": "ports",
+      "description": "Port of Cave Story for PSVITA."
+    },
+    {
+      "id": "nyan-cat-lost-in-space-vita",
+      "category": "ports",
+      "description": "Port of Nyan Cat: Lost in Space for PSVita."
+    },
+    {
+      "id": "oceanpop",
+      "category": "games",
+      "description": "Match-3 game for PSVITA."
+    },
+    {
+      "id": "omega-strike-vita",
+      "category": "ports",
+      "description": "Port of Omega Strike for PSVITA."
+    },
+    {
+      "id": "onscripter-jh-psvita",
+      "category": "emulators",
+      "description": "Port of ONScripter-jh for PSVITA."
+    },
+    {
+      "id": "onscripter-vita",
+      "category": "emulators",
+      "description": "Port of ONScripter for PSVITA."
+    },
+    {
+      "id": "onslaught-arena",
+      "category": "ports",
+      "description": "Port of Onslaught Arena for PSVITA."
+    },
+    {
+      "id": "openbor",
+      "category": "emulators",
+      "description": "Fighting game engine."
+    },
+    {
+      "id": "openhcl",
+      "category": "ports",
+      "description": "Port of Hydra Castle Labyrinth for PSVITA."
+    },
+    {
+      "id": "openjazz",
+      "category": "ports",
+      "description": "Jazz Jackrabbit port for PSVITA"
+    },
+    {
+      "id": "openmrac-vita",
+      "category": "ports",
+      "description": "Port of OpenMRac for PSVITA."
+    },
+    {
+      "id": "openmw-vita",
+      "category": "ports",
+      "description": "Port of Morrowind for PSVita."
+    },
+    {
+      "id": "opennow-vita",
+      "category": "utilities",
+      "description": "Nvidia GeForce Now client for PSVita."
+    },
+    {
+      "id": "openrct2-ce-vita",
+      "category": "ports",
+      "description": "Port of OpenRCT2 for PSVITA."
+    },
+    {
+      "id": "openseason",
+      "category": "games",
+      "description": "A deckbuilder game for PSVITA."
+    },
+    {
+      "id": "opensonic-vita",
+      "category": "ports",
+      "description": "Port of OpenSonic for PSVita."
+    },
+    {
+      "id": "opensupaplex",
+      "category": "ports",
+      "description": "Port of Supaplex for PSVITA."
+    },
+    {
+      "id": "opensyobon",
+      "category": "ports",
+      "description": "Syobon Action (aka Cat Mario) port."
+    },
+    {
+      "id": "opentitus",
+      "category": "ports",
+      "description": "Titus port for PSVITA."
+    },
+    {
+      "id": "openttd",
+      "category": "ports",
+      "description": "Transport Tycoon Deluxe port."
+    },
+    {
+      "id": "opentyrian2000-optiryan2",
+      "category": "ports",
+      "description": "Port of OpenTyrian for PSVITA."
+    },
+    {
+      "id": "opentyrian2000",
+      "category": "ports",
+      "description": "Port of OpenTyrian for PSVITA."
+    },
+    {
+      "id": "openvitaliero",
+      "category": "ports",
+      "description": "Port of OpenLiero for PSVita."
+    },
+    {
+      "id": "openxcom-extended",
+      "category": "ports",
+      "description": "Port of OpenXcom Extended for PSVITA."
+    },
+    {
+      "id": "openxcom",
+      "category": "ports",
+      "description": "Port of OpenXcom for PSVITA."
+    },
+    {
+      "id": "ottomatic-vita",
+      "category": "ports",
+      "description": "Port of Otto Matic for PSVita."
+    },
+    {
+      "id": "overcome-lapy10004",
+      "category": "games",
+      "description": "Snake-like 3D game."
+    },
+    {
+      "id": "overcome",
+      "category": "games",
+      "description": "Snake-like 3D game."
+    },
+    {
+      "id": "pako-forever",
+      "category": "ports",
+      "description": "Port of Pako Forever for PSVITA."
+    },
+    {
+      "id": "pancomos",
+      "category": "ports",
+      "description": "Port of PanComOS for PSVITA."
+    },
+    {
+      "id": "panelpop",
+      "category": "ports",
+      "description": "PanelPop port for PSVITA/PSTV."
+    },
+    {
+      "id": "paper-train-reloaded-vita",
+      "category": "ports",
+      "description": "Port of Paper Train Reloaded for PSVita."
+    },
+    {
+      "id": "paper-train-rush-vita",
+      "category": "ports",
+      "description": "Port of Paper Train: Rush for PSVita."
+    },
+    {
+      "id": "parental-control-bypass",
+      "category": "utilities",
+      "description": "Reset a forgotten parental control password."
+    },
+    {
+      "id": "parkour-labs",
+      "category": "ports",
+      "description": "Port of Parkour Labs for PSVITA."
+    },
+    {
+      "id": "partia-the-granian-trilogy",
+      "category": "ports",
+      "description": "Port of Partia 1, Partia 2 and Partia 3 for PSVITA."
+    },
+    {
+      "id": "party-hard-vita",
+      "category": "ports",
+      "description": "Port of Party Hard for PSVita."
+    },
+    {
+      "id": "pause",
+      "category": "games",
+      "description": "3D puzzle game for PSVITA."
+    },
+    {
+      "id": "pc-link",
+      "category": "utilities",
+      "description": "Stream PC session to your PSVITA."
+    },
+    {
+      "id": "pekka-kana-2-vita",
+      "category": "ports",
+      "description": "Port of Pekka Kana 2 for PSVITA."
+    },
+    {
+      "id": "pfba",
+      "category": "emulators",
+      "description": "Arcade emulator for PSVITA."
+    },
+    {
+      "id": "pfbn",
+      "category": "emulators",
+      "description": "Arcade emulator for PSVITA."
+    },
+    {
+      "id": "pgba",
+      "category": "emulators",
+      "description": "GBA emulator for PSVita."
+    },
+    {
+      "id": "pgen",
+      "category": "emulators",
+      "description": "Sega Genesis emulator for PSVITA."
+    },
+    {
+      "id": "pickr-vita",
+      "category": "ports",
+      "description": "Port of Pickr3ds for PSVITA."
+    },
+    {
+      "id": "picoloop",
+      "category": "utilities",
+      "description": "Synth and stepsequencer for PSVITA."
+    },
+    {
+      "id": "picrest",
+      "category": "games",
+      "description": "Picross game for PSVITA"
+    },
+    {
+      "id": "picture-poker",
+      "category": "games",
+      "description": "A game inspired by Luigi's Picture Poker."
+    },
+    {
+      "id": "pikuniku-vita",
+      "category": "ports",
+      "description": "Port of Pikuniku for PSVita."
+    },
+    {
+      "id": "pingo",
+      "category": "games",
+      "description": "Puzzle game for PSVITA."
+    },
+    {
+      "id": "pinkshake",
+      "category": "games",
+      "description": "3D Platformer for PSVITA."
+    },
+    {
+      "id": "pkgi",
+      "category": "utilities",
+      "description": "Download and install .pkg files."
+    },
+    {
+      "id": "pkginstaller-launcher",
+      "category": "utilities",
+      "description": "Package Installer partition changer."
+    },
+    {
+      "id": "pkgj",
+      "category": "utilities",
+      "description": "PKG downloader/installer that downloads and unpacks PKG files directly on the Vita, together with NoNpDrm/NoPsmDrm fake licenses. Supports PS Vita, PSP and PSX content."
+    },
+    {
+      "id": "please-don-t-touch-anything",
+      "category": "ports",
+      "description": "Port of Please, Don't Touch Anything for PSVITA."
+    },
+    {
+      "id": "plugins-manager",
+      "category": "utilities",
+      "description": "Plugin manager for PSVITA."
+    },
+    {
+      "id": "plumbersdontwearties-sdl-vita",
+      "category": "ports",
+      "description": "Port of Plumbers Don't Wear Ties for PSVITA."
+    },
+    {
+      "id": "pnes",
+      "category": "emulators",
+      "description": "NES emulator for PSVITA."
+    },
+    {
+      "id": "pnglive",
+      "category": "utilities",
+      "description": "Turn your PSVita into a PNGtuber."
+    },
+    {
+      "id": "pocket-mortys-vita",
+      "category": "ports",
+      "description": "Native port of Pocket Mortys."
+    },
+    {
+      "id": "pocket-wonder-sport",
+      "category": "ports",
+      "description": "Port of Pocket Wonder Sport for PSVITA/PSTV."
+    },
+    {
+      "id": "pong",
+      "category": "games",
+      "description": "Pong clone for PSVITA."
+    },
+    {
+      "id": "pony-island",
+      "category": "ports",
+      "description": "Port of Pony Island for PSVITA."
+    },
+    {
+      "id": "poppy-kart-collection",
+      "category": "ports",
+      "description": "Port of Poppy Kart and Poppy Kart 2 for PSVITA."
+    },
+    {
+      "id": "postal-vita",
+      "category": "ports",
+      "description": "Postal port for PSVITA."
+    },
+    {
+      "id": "prehistorik-2",
+      "category": "ports",
+      "description": "Port of Prehistorik 2 for PSVITA."
+    },
+    {
+      "id": "prince-of-persia-2-vita",
+      "category": "ports",
+      "description": "Port of Prince of Persia 2: The Shadow and the Flame for PSVita."
+    },
+    {
+      "id": "prince-of-persia",
+      "category": "ports",
+      "description": "Classic Prince of Persia port."
+    },
+    {
+      "id": "pro-camera-vita",
+      "category": "utilities",
+      "description": "Advanced camera app for PSVITA."
+    },
+    {
+      "id": "procedural-planets",
+      "category": "games",
+      "description": "Procedural planets generator."
+    },
+    {
+      "id": "professor-layton-curious-village-hd-vita",
+      "category": "ports",
+      "description": "Port of Professor Layton: Curious Village HD for PSVITA."
+    },
+    {
+      "id": "professor-layton-lost-future-hd-vita",
+      "category": "ports",
+      "description": "Port of Professor Layton: Lost Future HD for PSVita."
+    },
+    {
+      "id": "professor-layton-pandora-s-box-hd-vita",
+      "category": "ports",
+      "description": "Port of Professor Layton: Pandora's Box HD for PSVITA."
+    },
+    {
+      "id": "project-void",
+      "category": "games",
+      "description": "3D space shoot'em up."
+    },
+    {
+      "id": "protect-the-earth",
+      "category": "games",
+      "description": "Space shoot'em up for PSVITA."
+    },
+    {
+      "id": "prototype-vita",
+      "category": "ports",
+      "description": "Port of Prototype for PSVITA."
+    },
+    {
+      "id": "ps-scene-quiz",
+      "category": "games",
+      "description": "Quiz game for PSVITA/PSTV."
+    },
+    {
+      "id": "ps-vita-sync",
+      "category": "utilities",
+      "description": "Homebrew to sync savefiles with your Google Drive."
+    },
+    {
+      "id": "ps4linkcontrols-gui",
+      "category": "utilities",
+      "description": "GUI for ps4linkcontrols plugin."
+    },
+    {
+      "id": "psee-demo",
+      "category": "games",
+      "description": "Solve physics puzzles and help a mystical creature escape in world of Psee."
+    },
+    {
+      "id": "psm-manager",
+      "category": "utilities",
+      "description": "Bypass PSN for PSM titles."
+    },
+    {
+      "id": "psnes",
+      "category": "emulators",
+      "description": "SNES emulator for PSVITA."
+    },
+    {
+      "id": "psp-homebrew-browser",
+      "category": "utilities",
+      "description": "PSP homebrews downloader."
+    },
+    {
+      "id": "psp2-batteryfixer",
+      "category": "utilities",
+      "description": "Battery issues fixer for PSVITA."
+    },
+    {
+      "id": "psv-cleaner",
+      "category": "games",
+      "description": ""
+    },
+    {
+      "id": "psv-idps-dumper",
+      "category": "utilities",
+      "description": "IDPS Dumper for PSVITA."
+    },
+    {
+      "id": "psv-midi-player",
+      "category": "utilities",
+      "description": "MIDI player for PSVita."
+    },
+    {
+      "id": "psvibe",
+      "category": "utilities",
+      "description": "Controller vibrator for PSTV."
+    },
+    {
+      "id": "psvident",
+      "category": "utilities",
+      "description": "Shows info about your PSVITA."
+    },
+    {
+      "id": "punch-club-vita",
+      "category": "ports",
+      "description": "Port of Punch Club for PSVita."
+    },
+    {
+      "id": "pup-extractor",
+      "category": "utilities",
+      "description": "Extract PSVITA .PUP firmware updates."
+    },
+    {
+      "id": "quake-1-model-viewer",
+      "category": "utilities",
+      "description": "Model viewer for Quake 1 models."
+    },
+    {
+      "id": "quick-remounter",
+      "category": "utilities",
+      "description": "Quick and easily mount/remount your preferred storage"
+    },
+    {
+      "id": "quicklaunch-installer",
+      "category": "utilities",
+      "description": "Customizer for Quick Menu shortcuts."
+    },
+    {
+      "id": "random-vita-game-launcher",
+      "category": "utilities",
+      "description": "A random game launcher for PS Vita."
+    },
+    {
+      "id": "ratchet-clankclonevita",
+      "category": "ports",
+      "description": "Native PS Vita port of Ratchet & Clank: Clone Home (unreleased J2ME prototype): vita2d, SceCtrl, SDL2_mixer. Not an emulator; bring your own RP1-RP3 game data."
+    },
+    {
+      "id": "rct-classic-vita",
+      "category": "ports",
+      "description": "Port of RollerCoaster Tycoon Classic for PSVITA."
+    },
+    {
+      "id": "reaction-station",
+      "category": "games",
+      "description": "Generator and player for QTE games."
+    },
+    {
+      "id": "real-time-racing-manager-vita",
+      "category": "ports",
+      "description": "Port of Real-Time Racing Manager for PSVITA."
+    },
+    {
+      "id": "real-waiting-simulator",
+      "category": "games",
+      "description": "Simple graphics, realistic simulation!"
+    },
+    {
+      "id": "realboy",
+      "category": "emulators",
+      "description": "GB/GBC Emulator"
+    },
+    {
+      "id": "realpackage-installer",
+      "category": "utilities",
+      "description": "Package installer for PSVITA."
+    },
+    {
+      "id": "reboot-shortcut",
+      "category": "utilities",
+      "description": "Reboots your PSVITA."
+    },
+    {
+      "id": "red-runner",
+      "category": "ports",
+      "description": "Port of Red Runner for PSVITA."
+    },
+    {
+      "id": "red-space-vita",
+      "category": "ports",
+      "description": "Port of Red Space Remastered for PSVita."
+    },
+    {
+      "id": "redeg-vita",
+      "category": "ports",
+      "description": "Unofficial PS Vita port of Resident Evil: Degeneration (iOS 1.03.00). Loader-only; game data not included."
+    },
+    {
+      "id": "redriver2",
+      "category": "ports",
+      "description": "Port of REDRIVER2 for PSVITA."
+    },
+    {
+      "id": "registry-profiler",
+      "category": "utilities",
+      "description": "Registry editor for PSVITA."
+    },
+    {
+      "id": "registryeditor-mod",
+      "category": "utilities",
+      "description": "Modified version of Registry Editor."
+    },
+    {
+      "id": "regular-show-best-park-in-the-universe-vita",
+      "category": "ports",
+      "description": "Heavily AI-assisted PS Vita port of Regular Show: Best Park in the Universe (Android 1.2.1)."
+    },
+    {
+      "id": "rejuvesnake",
+      "category": "games",
+      "description": "Snake clone for PSVITA."
+    },
+    {
+      "id": "relic-looter-vita",
+      "category": "ports",
+      "description": "Port of Relic Looter for PSVita."
+    },
+    {
+      "id": "relink",
+      "category": "utilities",
+      "description": "Online ID changer for PSVITA."
+    },
+    {
+      "id": "reminiscence-vita",
+      "category": "ports",
+      "description": "Flashback port for PSVITA."
+    },
+    {
+      "id": "repatch-manager",
+      "category": "utilities",
+      "description": "Tools to manage rePatch games"
+    },
+    {
+      "id": "resolutiion-vita",
+      "category": "ports",
+      "description": "Port of RESOLUTIION for PSVita."
+    },
+    {
+      "id": "resurgent-resurgent",
+      "category": "ports",
+      "description": "Resurgent port for PSVITA."
+    },
+    {
+      "id": "resurgent",
+      "category": "ports",
+      "description": "Port of Resurgent for PSVITA."
+    },
+    {
+      "id": "retroarch-bubble-builder",
+      "category": "utilities",
+      "description": "Tool to create custom bubbles for Retroarch games."
+    },
+    {
+      "id": "retroarch",
+      "category": "emulators",
+      "description": "Collection of emulators for various platforms."
+    },
+    {
+      "id": "retroflow-launcher",
+      "category": "utilities",
+      "description": "3D Coverflow launcher for PSVITA."
+    },
+    {
+      "id": "retrolivearea",
+      "category": "utilities",
+      "description": "PSX/PSP Livearea bubbles enhancer"
+    },
+    {
+      "id": "reversme",
+      "category": "games",
+      "description": "Othello clone for PSVITA."
+    },
+    {
+      "id": "rigelengine-vita",
+      "category": "ports",
+      "description": "Port of Duke Nukem II for PSVITA."
+    },
+    {
+      "id": "rincheat-se",
+      "category": "utilities",
+      "description": "Savegames cheat application."
+    },
+    {
+      "id": "river-raid",
+      "category": "games",
+      "description": "Shoot'em up game for PSVITA."
+    },
+    {
+      "id": "road-of-mailhem",
+      "category": "games",
+      "description": "PSX style parkour runner through a zombie wasteland."
+    },
+    {
+      "id": "rock-recker",
+      "category": "games",
+      "description": "Clone of Asteroids for PSVITA."
+    },
+    {
+      "id": "rocket-cars-vita",
+      "category": "games",
+      "description": "Clone of Rocket League for PSVITA."
+    },
+    {
+      "id": "rocksndiamonds",
+      "category": "ports",
+      "description": "Rocks'n'Diamonds port for PSVITA."
+    },
+    {
+      "id": "rocky-castle-2-vita",
+      "category": "ports",
+      "description": "Port of Rocky Castle 2 for PSVita."
+    },
+    {
+      "id": "rocky-castle-vita",
+      "category": "ports",
+      "description": "Port of Rocky Castle for PSVita."
+    },
+    {
+      "id": "rolling-down-vita",
+      "category": "ports",
+      "description": "Port of Rolling Down: Emoji Adventure for PSVita."
+    },
+    {
+      "id": "rollypoly",
+      "category": "games",
+      "description": "Marble Madness like game for PSVITA."
+    },
+    {
+      "id": "rottexpr-vita",
+      "category": "ports",
+      "description": "Port of Rise of the Triad for PSVITA."
+    },
+    {
+      "id": "roulette-strategy-simulator-vita",
+      "category": "utilities",
+      "description": "Roulette simulator for PSVITA."
+    },
+    {
+      "id": "rpphs",
+      "category": "games",
+      "description": "Top down shooter game"
+    },
+    {
+      "id": "rtdink",
+      "category": "ports",
+      "description": "Port of Dink Smallwood HD for PSVITA."
+    },
+    {
+      "id": "rua-vita",
+      "category": "ports",
+      "description": "Robot Unicorn Attack Port for PSVita"
+    },
+    {
+      "id": "rubik-s-cube-solver",
+      "category": "utilities",
+      "description": "App that solves Rubik's cubes."
+    },
+    {
+      "id": "rukavychka",
+      "category": "games",
+      "description": "Puzzle game for PSVita."
+    },
+    {
+      "id": "runfromreality",
+      "category": "ports",
+      "description": "Port of Run From Reality."
+    },
+    {
+      "id": "rvgl-loader",
+      "category": "ports",
+      "description": "Port of RVGL for PSVITA."
+    },
+    {
+      "id": "sakura-pass",
+      "category": "games",
+      "description": "Topdown Touge/Drift Stage Battles."
+    },
+    {
+      "id": "sakura-succubus-ii-vita",
+      "category": "ports",
+      "description": "Port of Sakura Succubus 2 for PSVITA."
+    },
+    {
+      "id": "sakura-succubus-iii-vita",
+      "category": "ports",
+      "description": "Port of Sakura Succubus 3 for PSVITA."
+    },
+    {
+      "id": "sakura-succubus-iv-vita",
+      "category": "ports",
+      "description": "Port of Sakura Succubus 4 for PSVITA."
+    },
+    {
+      "id": "sakura-succubus-vita",
+      "category": "ports",
+      "description": "Port of Sakura Succubus for PSVITA."
+    },
+    {
+      "id": "sanicball-psvita",
+      "category": "ports",
+      "description": "Port of Sanicball for PSVITA."
+    },
+    {
+      "id": "save-cloud-vita",
+      "category": "utilities",
+      "description": "App to backup saves on the cloud."
+    },
+    {
+      "id": "save-keeper",
+      "category": "utilities",
+      "description": "Save backup manager with Google Drive sync."
+    },
+    {
+      "id": "save-sync",
+      "category": "utilities",
+      "description": "Self-hosted manual cloud save sync for PSVita."
+    },
+    {
+      "id": "save-the-scene",
+      "category": "games",
+      "description": "Missile command style game."
+    },
+    {
+      "id": "scratch-everywhere",
+      "category": "utilities",
+      "description": "Custom Scratch Runtime made in C++."
+    },
+    {
+      "id": "sculptor-vita",
+      "category": "ports",
+      "description": "Port of Sculptor for PSVITA."
+    },
+    {
+      "id": "scummvm",
+      "category": "emulators",
+      "description": "Maniac Mansion Virtual Machine emulator."
+    },
+    {
+      "id": "sdl-prince-of-persia-vita",
+      "category": "ports",
+      "description": "Port of SDLPoP for the PS Vita."
+    },
+    {
+      "id": "sdl-sopwith-vita",
+      "category": "ports",
+      "description": "Port of Sopwith for PSVita."
+    },
+    {
+      "id": "sdl2sand",
+      "category": "ports",
+      "description": "Port of SDL2Sand for PSVITA."
+    },
+    {
+      "id": "sdllopan",
+      "category": "ports",
+      "description": "Mahjongg game for PSVITA."
+    },
+    {
+      "id": "sdlpal",
+      "category": "ports",
+      "description": "Port of PAL for PSVITA."
+    },
+    {
+      "id": "serious-sam-tfe-vita",
+      "category": "ports",
+      "description": "Port of Serious Sam: The First Encounter for PSVita."
+    },
+    {
+      "id": "serious-sam-tse-vita",
+      "category": "ports",
+      "description": "Port of Serious Sam: The Second Encounter for PSVita."
+    },
+    {
+      "id": "server-room-simulator",
+      "category": "games",
+      "description": "Put out fires in a server room."
+    },
+    {
+      "id": "sf1mr-vita",
+      "category": "ports",
+      "description": "Port of SF1MR for PSVITA."
+    },
+    {
+      "id": "shark-shark",
+      "category": "games",
+      "description": "Re-creation of Shark! Shark! for PSVITA."
+    },
+    {
+      "id": "sharkbr33d",
+      "category": "utilities",
+      "description": "Automated libshacccg.suprx installer."
+    },
+    {
+      "id": "sharkf00d",
+      "category": "utilities",
+      "description": "SceShaccCg extractor and decrypter."
+    },
+    {
+      "id": "shiromino",
+      "category": "ports",
+      "description": "Port of Shiromino for PSVITA"
+    },
+    {
+      "id": "shutdown-shortcut",
+      "category": "utilities",
+      "description": "Shutdowns your PSVITA."
+    },
+    {
+      "id": "silly-tower",
+      "category": "games",
+      "description": "Physics based tower builder game."
+    },
+    {
+      "id": "simple-account-switcher",
+      "category": "utilities",
+      "description": "Clear account data and sign in with another account."
+    },
+    {
+      "id": "simple-fps-platformer",
+      "category": "utilities",
+      "description": "A simple first person platformer."
+    },
+    {
+      "id": "simple-text-editor",
+      "category": "utilities",
+      "description": "Text editor for PSVITA."
+    },
+    {
+      "id": "siren-head-dating-sim",
+      "category": "ports",
+      "description": "Port of Siren Head Dating Sim for PSVITA."
+    },
+    {
+      "id": "skyrift",
+      "category": "games",
+      "description": "Sky-gliding adventure game for PSVita."
+    },
+    {
+      "id": "sleepwalker-s-journey-vita",
+      "category": "ports",
+      "description": "Port of Sleepwalker's Journey for the PSVITA."
+    },
+    {
+      "id": "slime-vball",
+      "category": "ports",
+      "description": "Port of slime-vball for PSVITA/PSTV."
+    },
+    {
+      "id": "slither-io-vita",
+      "category": "ports",
+      "description": "Port of Slither Snake for PSVITA."
+    },
+    {
+      "id": "smash-rush-vita",
+      "category": "ports",
+      "description": "Port of Smash Rush for PSVITA."
+    },
+    {
+      "id": "smash-tv-hd-2d",
+      "category": "games",
+      "description": "Short action game for PSVITA."
+    },
+    {
+      "id": "smb2se-vita",
+      "category": "ports",
+      "description": "Port of Super Monkey Ball 2: Sakura Edition for PSVITA."
+    },
+    {
+      "id": "smsplusvita",
+      "category": "emulators",
+      "description": "Sega Master System emulator."
+    },
+    {
+      "id": "snake-snako0002",
+      "category": "games",
+      "description": "Snake game for PSVITA/PSTV."
+    },
+    {
+      "id": "snake",
+      "category": "games",
+      "description": "Snake clone for PSVITA."
+    },
+    {
+      "id": "snes9xvita",
+      "category": "emulators",
+      "description": "SNES emulator for the PS Vita."
+    },
+    {
+      "id": "snowball-fight",
+      "category": "games",
+      "description": "Classic arcade game for PSVita."
+    },
+    {
+      "id": "soda-dungeon-vita",
+      "category": "ports",
+      "description": "Port of Soda Dungeon for PSVita."
+    },
+    {
+      "id": "solstice",
+      "category": "ports",
+      "description": "Port of Solstice for PSVITA."
+    },
+    {
+      "id": "sonic-1-sms-remake-s1smsr001",
+      "category": "ports",
+      "description": "Port of Sonic 1 SMS Remake for PSVITA."
+    },
+    {
+      "id": "sonic-1-sms-remake",
+      "category": "ports",
+      "description": "Port of Sonic 1 SMS Remake for PSVITA."
+    },
+    {
+      "id": "sonic-1-vita",
+      "category": "ports",
+      "description": "Port of Sonic 1 for PSVITA."
+    },
+    {
+      "id": "sonic-1",
+      "category": "ports",
+      "description": "Port of Sonic The Hedgehog for PSVITA."
+    },
+    {
+      "id": "sonic-2-sms-remake-s2smsr001",
+      "category": "ports",
+      "description": "Port of Sonic 2 SMS Remake for PSVITA."
+    },
+    {
+      "id": "sonic-2-sms-remake",
+      "category": "ports",
+      "description": "Port of Sonic 2 SMS Remake for PSVITA."
+    },
+    {
+      "id": "sonic-2-vita",
+      "category": "ports",
+      "description": "Port of Sonic 2 for PSVITA/PSTV."
+    },
+    {
+      "id": "sonic-2",
+      "category": "ports",
+      "description": "Port of Sonic The Hedgehog 2 for PSVITA."
+    },
+    {
+      "id": "sonic-cd-vita",
+      "category": "ports",
+      "description": "Port of Sonic CD for PSVITA/PSTV."
+    },
+    {
+      "id": "sonic-cd",
+      "category": "ports",
+      "description": "Port of Sonic CD for PSVITA/PSTV."
+    },
+    {
+      "id": "sonic-sms-3-timelines",
+      "category": "ports",
+      "description": "Port of Sonic SMS 3 Timelines for PSVITA."
+    },
+    {
+      "id": "sonic-the-hedgehog-run",
+      "category": "games",
+      "description": "Fanmade Sonic game for PSVITA."
+    },
+    {
+      "id": "sonic-time-twisted",
+      "category": "ports",
+      "description": "Port of Sonic Time Twisted for PSVITA."
+    },
+    {
+      "id": "sonic-vitality",
+      "category": "games",
+      "description": "Sonic fanmade game."
+    },
+    {
+      "id": "sorcerer-s-job-vita",
+      "category": "ports",
+      "description": "Port of This is not a sorcerer's job for PSVITA."
+    },
+    {
+      "id": "sort-the-court-vita",
+      "category": "ports",
+      "description": "Port of Sort the Court for PSVita."
+    },
+    {
+      "id": "space-cadet-pinball-vita",
+      "category": "ports",
+      "description": "Port of Space Cadet for PSVITA."
+    },
+    {
+      "id": "speedrun-vita",
+      "category": "games",
+      "description": "3D platformer for PSVITA."
+    },
+    {
+      "id": "spelunky-classic-hd-vita",
+      "category": "ports",
+      "description": "Port of Spelunky Classic HD for PSVITA."
+    },
+    {
+      "id": "spidervita",
+      "category": "games",
+      "description": "Spider solitaire clone."
+    },
+    {
+      "id": "sqrxz-3",
+      "category": "ports",
+      "description": "Port of Sqrxz 3 to PSVITA/PSTV."
+    },
+    {
+      "id": "sqrxz-4",
+      "category": "ports",
+      "description": "Port of Sqrxz 4 for PSVITA/PSTV."
+    },
+    {
+      "id": "squid-game",
+      "category": "games",
+      "description": "A challenge based game inspired by the hit Netflix show."
+    },
+    {
+      "id": "stacker-for-vita",
+      "category": "games",
+      "description": "Stacker arcade game for PSVITA."
+    },
+    {
+      "id": "starcatcher",
+      "category": "ports",
+      "description": "Port of Starcatcher for PSVITA."
+    },
+    {
+      "id": "starfield-vita",
+      "category": "games",
+      "description": "Simple endless game for the PS Vita. Runs on Lua Player Plus Vita"
+    },
+    {
+      "id": "starkiller-2d",
+      "category": "games",
+      "description": "Basic 2D Puzzle Game for PSVITA."
+    },
+    {
+      "id": "stemloader",
+      "category": "utilities",
+      "description": "Load SELF files from MMC."
+    },
+    {
+      "id": "stock-app-remover",
+      "category": "utilities",
+      "description": "Quick and easy way to remove/hide stock apps."
+    },
+    {
+      "id": "sunshine-cat",
+      "category": "ports",
+      "description": "Port of Sunshine-Cat-Platformer for PSVITA."
+    },
+    {
+      "id": "super-console-wars",
+      "category": "games",
+      "description": "Shoot'em up for PSVITA."
+    },
+    {
+      "id": "super-crate-mod",
+      "category": "ports",
+      "description": "Port of Super Crate Box."
+    },
+    {
+      "id": "super-drone-racer-ultra",
+      "category": "games",
+      "description": "Arcade race game."
+    },
+    {
+      "id": "super-dungeon-delta",
+      "category": "ports",
+      "description": "Super Dungeon Delta port for PSVITA."
+    },
+    {
+      "id": "super-hero-chronicles",
+      "category": "games",
+      "description": "Shoot'em Up game for PSVITA."
+    },
+    {
+      "id": "super-hexagon-vita",
+      "category": "ports",
+      "description": "Port of Super Hexagon for PSVita."
+    },
+    {
+      "id": "super-mario-all-stars-vita",
+      "category": "ports",
+      "description": "Port of Super Mario All-Stars + World for PSVita."
+    },
+    {
+      "id": "super-mario-boom",
+      "category": "ports",
+      "description": "Port of Super Mario BOOM for PSVITA."
+    },
+    {
+      "id": "super-mario-unimaker",
+      "category": "ports",
+      "description": "Port of Super Mario UniMaker for PSVITA."
+    },
+    {
+      "id": "super-mega-runners-vita",
+      "category": "ports",
+      "description": "Port of Super Mega Runners for PSVita."
+    },
+    {
+      "id": "super-pixel-run",
+      "category": "games",
+      "description": "Platformer game for PSVITA."
+    },
+    {
+      "id": "superfluous-returnz-vita",
+      "category": "ports",
+      "description": "Port of Superfluous Returnz for PSVITA."
+    },
+    {
+      "id": "supermariobros-c-vita",
+      "category": "ports",
+      "description": "Port of Super Mario Bros for PSVita."
+    },
+    {
+      "id": "supermariowar",
+      "category": "ports",
+      "description": "Port of Super Mario War for PSVITA."
+    },
+    {
+      "id": "supertux-classic",
+      "category": "ports",
+      "description": "Port of SuperTux for PSVITA."
+    },
+    {
+      "id": "supra-mayro-kratt",
+      "category": "ports",
+      "description": "Port of supra mayro kratt for PSVITA."
+    },
+    {
+      "id": "switch-sd2vita",
+      "category": "utilities",
+      "description": "SD2Vita drivers manager."
+    },
+    {
+      "id": "switch-to-pstv",
+      "category": "utilities",
+      "description": "Helper for MiniVitaTV plugin."
+    },
+    {
+      "id": "switchfin",
+      "category": "utilities",
+      "description": "Jellyfin client for PSVITA."
+    },
+    {
+      "id": "switchkaku",
+      "category": "utilities",
+      "description": "Updated version of SwitchKaKu."
+    },
+    {
+      "id": "switchview-ui",
+      "category": "utilities",
+      "description": "Alternative app launcher."
+    },
+    {
+      "id": "sword-journey",
+      "category": "games",
+      "description": "3D hack'n'slash game."
+    },
+    {
+      "id": "swordigo-vita",
+      "category": "ports",
+      "description": "Port of Swordigo for PSVITA."
+    },
+    {
+      "id": "systemcheckenabled-actpsvita",
+      "category": "utilities",
+      "description": "Check if the console is enabled."
+    },
+    {
+      "id": "systemcheckenabled",
+      "category": "ports",
+      "description": "Port of System Shock for PSVITA."
+    },
+    {
+      "id": "t-rex",
+      "category": "games",
+      "description": "Remake of T-Rex by Google."
+    },
+    {
+      "id": "tactic-miner",
+      "category": "games",
+      "description": "Topside shoot'em up for PSVITA."
+    },
+    {
+      "id": "tamatool-vita",
+      "category": "emulators",
+      "description": "Vita port of Tamatool, a Tamagotchi emulator."
+    },
+    {
+      "id": "techmaniac-thpg",
+      "category": "ports",
+      "description": "Port of Techmaniac for PSVITA."
+    },
+    {
+      "id": "tema",
+      "category": "utilities",
+      "description": "Download Livearea/VitaShell themes from your PSVITA."
+    },
+    {
+      "id": "temporary-space-expanse",
+      "category": "games",
+      "description": "Asteroids clone for PSVITA."
+    },
+    {
+      "id": "temporary-space",
+      "category": "games",
+      "description": "Asteroids clone for PSVITA."
+    },
+    {
+      "id": "terri-fried",
+      "category": "games",
+      "description": "Multiplatform endless minigame."
+    },
+    {
+      "id": "tetromino-touhou-edition",
+      "category": "games",
+      "description": "Tetris clone with Touhou theme"
+    },
+    {
+      "id": "textquest",
+      "category": "games",
+      "description": "Text adventure for PSVITA."
+    },
+    {
+      "id": "the-blues-brothers-jukebox-adventure",
+      "category": "ports",
+      "description": "Port of The Blues Brothers: Jukebox Adventure for PSVITA."
+    },
+    {
+      "id": "the-blues-brothers",
+      "category": "ports",
+      "description": "Port of The Blues Brothers for PSVITA."
+    },
+    {
+      "id": "the-call",
+      "category": "ports",
+      "description": "Port of The Call for PSVITA."
+    },
+    {
+      "id": "the-curse-of-issyos",
+      "category": "ports",
+      "description": "Port of The Curse of Issyos for PSVITA."
+    },
+    {
+      "id": "the-great-adventures-of-nedmapagmahal",
+      "category": "games",
+      "description": "Platformer game for PSVITA/PSTV."
+    },
+    {
+      "id": "the-hallway",
+      "category": "games",
+      "description": "P.T. clone for PSVITA."
+    },
+    {
+      "id": "the-legend-of-edgar",
+      "category": "ports",
+      "description": "Port of The Legend of Edgar for PSVITA."
+    },
+    {
+      "id": "the-legend-of-lumina-vita",
+      "category": "ports",
+      "description": "Port of The Legend of Lumina for PSVITA."
+    },
+    {
+      "id": "the-orange-sunflower",
+      "category": "games",
+      "description": "Avoid to be hit game."
+    },
+    {
+      "id": "the-sims-3-ambitions-ios-vita",
+      "category": "ports",
+      "description": "iOS to PSVita Port of The Sims 3 Ambitions"
+    },
+    {
+      "id": "the-world-ends-with-you-vita",
+      "category": "ports",
+      "description": "Port of The World Ends With You for PSVITA."
+    },
+    {
+      "id": "theme-manager-ex",
+      "category": "utilities",
+      "description": "Advanced theme manager for PSVITA."
+    },
+    {
+      "id": "thextech",
+      "category": "ports",
+      "description": "Port of Super Mario Bros X for PSVITA."
+    },
+    {
+      "id": "thimbleweed-park-vita",
+      "category": "ports",
+      "description": "Port of Thimbleweed Park for PSVITA."
+    },
+    {
+      "id": "thrust-shot",
+      "category": "games",
+      "description": "Multiplayer TPS with bots support."
+    },
+    {
+      "id": "tie-vita",
+      "category": "ports",
+      "description": "Port of TIE for PSVita."
+    },
+    {
+      "id": "tile-world-vita",
+      "category": "ports",
+      "description": "Port of Tile World for PSVITA."
+    },
+    {
+      "id": "to-pieces",
+      "category": "games",
+      "description": "2D Arena Shooter for PSVITA."
+    },
+    {
+      "id": "toon-rescue-vita",
+      "category": "ports",
+      "description": "Port of Toon Rescue: Cube Blast Match for PSVita."
+    },
+    {
+      "id": "top-classic-plaigarized",
+      "category": "games",
+      "description": "Labyrinth game for PSVITA."
+    },
+    {
+      "id": "torn",
+      "category": "games",
+      "description": "Platformer puzzle game for PSVITA."
+    },
+    {
+      "id": "touhou-6-vita",
+      "category": "ports",
+      "description": "Port of Touhou 6 for PSVita."
+    },
+    {
+      "id": "toziuha-night-dracula-s-revenge-vita",
+      "category": "ports",
+      "description": "Port of Toziuha Night Dracula's Revenge for PSVita."
+    },
+    {
+      "id": "trainslive---london",
+      "category": "utilities",
+      "description": "Realtime London trains tracker app."
+    },
+    {
+      "id": "treasure-chasers",
+      "category": "games",
+      "description": "Pirate-themed precodural game."
+    },
+    {
+      "id": "tricky-towers-endless-race",
+      "category": "ports",
+      "description": "Port of Tricky Towers Endless Race."
+    },
+    {
+      "id": "trifle-psychotic",
+      "category": "ports",
+      "description": "Port of Trifle Psychotic for PSVITA."
+    },
+    {
+      "id": "trophaxse",
+      "category": "utilities",
+      "description": "Unlock trophies from the PSVITA itself."
+    },
+    {
+      "id": "trophy-dumper",
+      "category": "utilities",
+      "description": "Decrypt and encrypt trophy data files."
+    },
+    {
+      "id": "tropical-zone",
+      "category": "games",
+      "description": "Free roaming FPS game for PSVITA/PSTV."
+    },
+    {
+      "id": "twom-vita",
+      "category": "ports",
+      "description": "Port of This War of Mine for PSVITA."
+    },
+    {
+      "id": "uae4all",
+      "category": "emulators",
+      "description": "Amiga 500/1200 emulator."
+    },
+    {
+      "id": "ufoai-vita",
+      "category": "ports",
+      "description": "Port of UFO: Alien Invasion for PSVITA."
+    },
+    {
+      "id": "umario-vita",
+      "category": "ports",
+      "description": "Port of uMario for PSVITA."
+    },
+    {
+      "id": "umario",
+      "category": "ports",
+      "description": "Port of uMario for PSVITA."
+    },
+    {
+      "id": "undead-slayer",
+      "category": "ports",
+      "description": "Port of Undead Slayer for PSVITA."
+    },
+    {
+      "id": "unreal-vita",
+      "category": "ports",
+      "description": "Port of Unreal for PSVita."
+    },
+    {
+      "id": "unsighted-vita",
+      "category": "ports",
+      "description": "Port of Unsighted for PSVITA."
+    },
+    {
+      "id": "untitled50-vita",
+      "category": "ports",
+      "description": "Port of UNTITLED50 for PSVita."
+    },
+    {
+      "id": "uqm-vita",
+      "category": "ports",
+      "description": "Port of Ur-Quan Masters for PSVITA."
+    },
+    {
+      "id": "uricaller",
+      "category": "utilities",
+      "description": "Utility to call URIs."
+    },
+    {
+      "id": "ux0-to-sd-clonetool",
+      "category": "utilities",
+      "description": "Tool that semi-automates migration to an SD."
+    },
+    {
+      "id": "vagachatvita",
+      "category": "utilities",
+      "description": "VagaChatVITA es una aplicacion homebrew escrita en C que lleva la experiencia de VagaRoute AI a PlayStation Vita. La interfaz esta disenada para la pantalla de la consola, con navegacion por botones, soporte tactil y una"
+    },
+    {
+      "id": "valiant-hearts-vita",
+      "category": "ports",
+      "description": "Port of Valiant Hearts: The Great War for PSVita."
+    },
+    {
+      "id": "vanillara",
+      "category": "ports",
+      "description": "Port of C&C: Red Alert for PSVITA."
+    },
+    {
+      "id": "vanish-vita",
+      "category": "ports",
+      "description": "Port of Vanish for PSVITA."
+    },
+    {
+      "id": "vectorvita",
+      "category": "ports",
+      "description": "Native PS Vita loader for Vector (Nekki): runs the game's own Marmalade binary from your APK. Unofficial; no game files included."
+    },
+    {
+      "id": "very-obscure-souls",
+      "category": "games",
+      "description": "Dungeon crawler game for PSVITA."
+    },
+    {
+      "id": "vicevita",
+      "category": "emulators",
+      "description": "Commodore 64 emulator."
+    },
+    {
+      "id": "virtual-gc",
+      "category": "utilities",
+      "description": "Gamecard dumper/emulator for PSVITA."
+    },
+    {
+      "id": "vita-account-manager",
+      "category": "utilities",
+      "description": "Account Manager for PSVITA."
+    },
+    {
+      "id": "vita-activator",
+      "category": "utilities",
+      "description": "Activate your PSVITA."
+    },
+    {
+      "id": "vita-backup",
+      "category": "utilities",
+      "description": "Backup/Restore tool."
+    },
+    {
+      "id": "vita-bootanim",
+      "category": "utilities",
+      "description": "Set a custom animation as console bootlogo."
+    },
+    {
+      "id": "vita-calculator",
+      "category": "utilities",
+      "description": "Calculator for PSVITA."
+    },
+    {
+      "id": "vita-chain",
+      "category": "games",
+      "description": "Chain reaction game for PSVITA."
+    },
+    {
+      "id": "vita-deck",
+      "category": "utilities",
+      "description": "Stream Deck client for PSVita."
+    },
+    {
+      "id": "vita-drop",
+      "category": "utilities",
+      "description": "Wireless file server for PSVita."
+    },
+    {
+      "id": "vita-first-sight",
+      "category": "ports",
+      "description": "Port of Love at First Sight."
+    },
+    {
+      "id": "vita-flappy-bird",
+      "category": "games",
+      "description": "A Flappy Bird clone for the PS Vita."
+    },
+    {
+      "id": "vita-ftp-client",
+      "category": "utilities",
+      "description": "FTP client for PSVITA."
+    },
+    {
+      "id": "vita-hangman---touhou-edition-thhm00001",
+      "category": "games",
+      "description": "Hangman game for PSVITA."
+    },
+    {
+      "id": "vita-hangman---touhou-edition",
+      "category": "utilities",
+      "description": "Hangman game for PSVITA."
+    },
+    {
+      "id": "vita-hardware-test",
+      "category": "utilities",
+      "description": "Hardware tester for PSVITA."
+    },
+    {
+      "id": "vita-kohana",
+      "category": "ports",
+      "description": "Port of Kohana for PSVITA."
+    },
+    {
+      "id": "vita-launcher",
+      "category": "utilities",
+      "description": "Applications launcher for PSVita/PSTV."
+    },
+    {
+      "id": "vita-media-center",
+      "category": "utilities",
+      "description": "Video Player for PSVITA."
+    },
+    {
+      "id": "vita-media-player-psv",
+      "category": "utilities",
+      "description": "Opensource video player for PSVITA."
+    },
+    {
+      "id": "vita-mhdh",
+      "category": "ports",
+      "description": "Port of Monster Hunter Dynamic Hunting for PSVita."
+    },
+    {
+      "id": "vita-milk",
+      "category": "ports",
+      "description": "Port of Milk inside a bag of milk inside a bag of milk for PSVITA."
+    },
+    {
+      "id": "vita-moonlight",
+      "category": "utilities",
+      "description": "NVIDIA Moonlight Streamer port."
+    },
+    {
+      "id": "vita-net-check",
+      "category": "utilities",
+      "description": "Checks for your net profile."
+    },
+    {
+      "id": "vita-noautoavls",
+      "category": "utilities",
+      "description": "Disable Auto AVLS feature."
+    },
+    {
+      "id": "vita-object-loader",
+      "category": "utilities",
+      "description": "3D Model Viewer for PSVITA."
+    },
+    {
+      "id": "vita-pong",
+      "category": "games",
+      "description": "Pong clone for PSVita."
+    },
+    {
+      "id": "vita-ports-scanner",
+      "category": "utilities",
+      "description": "TCP hosts/ports scanner."
+    },
+    {
+      "id": "vita-reckoning",
+      "category": "games",
+      "description": "Vampire Survivors clone for PSVITA."
+    },
+    {
+      "id": "vita-restart",
+      "category": "utilities",
+      "description": "Reboots your PSVITA."
+    },
+    {
+      "id": "vita-sample-avplayer",
+      "category": "utilities",
+      "description": "Simple video player for PSVITA."
+    },
+    {
+      "id": "vita-savemgr",
+      "category": "utilities",
+      "description": "Savegame dumper/restorer."
+    },
+    {
+      "id": "vita-screen-test",
+      "category": "utilities",
+      "description": "Screen tester for PSVita."
+    },
+    {
+      "id": "vita-sketch",
+      "category": "utilities",
+      "description": "Etch a Sketch recreation for PSVita."
+    },
+    {
+      "id": "vita-smb-client",
+      "category": "utilities",
+      "description": "SMB client for PSVITA."
+    },
+    {
+      "id": "vita-sokoban",
+      "category": "games",
+      "description": "Sokoban game for the PSVita."
+    },
+    {
+      "id": "vita-stacks",
+      "category": "games",
+      "description": "Tower building game for PSVITA."
+    },
+    {
+      "id": "vita-tetromino",
+      "category": "games",
+      "description": "Tetris clone for PSVITA."
+    },
+    {
+      "id": "vita-timer-vitatimer",
+      "category": "utilities",
+      "description": "Stopwatch/timer for PSVITA."
+    },
+    {
+      "id": "vita-timer",
+      "category": "utilities",
+      "description": "Stopwatch utility for PSVITA."
+    },
+    {
+      "id": "vita-turbo-vpn",
+      "category": "plugins",
+      "description": "A VPN client for the whole PS Vita: every app and game through your own tunnel server (taiHEN plugin and app, firmware 3.60-3.74)"
+    },
+    {
+      "id": "vita-virtualkeyboard",
+      "category": "utilities",
+      "description": "Turn your PSVita into a USB keyboard."
+    },
+    {
+      "id": "vita-webdav-client",
+      "category": "utilities",
+      "description": "WebDAV client for PSVITA."
+    },
+    {
+      "id": "vita-webradios",
+      "category": "utilities",
+      "description": "Internet radio player for PSVita."
+    },
+    {
+      "id": "vitabatteryalarm",
+      "category": "utilities",
+      "description": "Wakes PSVita on a set battery percentage."
+    },
+    {
+      "id": "vitabright-lut-editor",
+      "category": "utilities",
+      "description": "Companion app for vitabright plugin."
+    },
+    {
+      "id": "vitabrot",
+      "category": "utilities",
+      "description": "Mandelbrot/Julia set explorer."
+    },
+    {
+      "id": "vitacam",
+      "category": "networking",
+      "description": "VitaCam turns your PlayStation Vita into a wireless webcam for your PC (OBS Studio, Discord, web browsers)."
+    },
+    {
+      "id": "vitacid",
+      "category": "utilities",
+      "description": "Gets your Vita's CID."
+    },
+    {
+      "id": "vitacord",
+      "category": "utilities",
+      "description": "Discord client for PSVITA."
+    },
+    {
+      "id": "vitadeploy",
+      "category": "utilities",
+      "description": "Toolbox that makes homebrewing the PSVITA easier."
+    },
+    {
+      "id": "vitadl",
+      "category": "utilities",
+      "description": "Download files from HTTP links."
+    },
+    {
+      "id": "vitaexhumed",
+      "category": "ports",
+      "description": "PowerSlave/Exhumed port for PSVITA."
+    },
+    {
+      "id": "vitafft-mfft00001",
+      "category": "utilities",
+      "description": "Audio spectrum analyzer for PSVITA."
+    },
+    {
+      "id": "vitafft",
+      "category": "utilities",
+      "description": "Audio spectrum analyzer for PSVITA."
+    },
+    {
+      "id": "vitaforecast",
+      "category": "utilities",
+      "description": "Weather application for PSVITA."
+    },
+    {
+      "id": "vitaforge",
+      "category": "utilities",
+      "description": "Homebrew catalog browser, installer and plugin manager for PS Vita."
+    },
+    {
+      "id": "vitagrafix-configurator",
+      "category": "utilities",
+      "description": "GUI for VitaGrafix configuration."
+    },
+    {
+      "id": "vitagraphs",
+      "category": "utilities",
+      "description": "Simple Graphing Calculator"
+    },
+    {
+      "id": "vitahot",
+      "category": "games",
+      "description": "Clone of SUPERHOT for PSVITA."
+    },
+    {
+      "id": "vitaident-gui",
+      "category": "utilities",
+      "description": "Shows info about your PSVITA."
+    },
+    {
+      "id": "vitaident",
+      "category": "utilities",
+      "description": "Shows info about your PSVITA."
+    },
+    {
+      "id": "vitaimmich",
+      "category": "utilities",
+      "description": "Immich client for PSVita."
+    },
+    {
+      "id": "vitaki",
+      "category": "ports",
+      "description": "PS5 streaming application for PSVita."
+    },
+    {
+      "id": "vitalbum",
+      "category": "utilities",
+      "description": "Image Viewer for PSVITA/PSTV."
+    },
+    {
+      "id": "vitaman",
+      "category": "games",
+      "description": "Pacman clone for PSVITA."
+    },
+    {
+      "id": "vitamaps",
+      "category": "utilities",
+      "description": "Native GPU-rendered map viewer and 3D cache atlas for PlayStation Vita, built with VitaSDK, vita2d, and vita-http"
+    },
+    {
+      "id": "vitamin",
+      "category": "utilities",
+      "description": "Content decrypting tool."
+    },
+    {
+      "id": "vitamon-go",
+      "category": "games",
+      "description": "Pokemon Go clone for PSVITA."
+    },
+    {
+      "id": "vitanks",
+      "category": "games",
+      "description": "Topside fighter game with tanks."
+    },
+    {
+      "id": "vitaoxipad",
+      "category": "utilities",
+      "description": "App to use your PSVita as a PC controller."
+    },
+    {
+      "id": "vitapad",
+      "category": "utilities",
+      "description": "Use your PSVITA as a PC controller."
+    },
+    {
+      "id": "vitapluginsmanager",
+      "category": "utilities",
+      "description": "Plugins manager for PSVITA."
+    },
+    {
+      "id": "vitarebootshutdown",
+      "category": "utilities",
+      "description": "Shutdown/Reboot utility."
+    },
+    {
+      "id": "vitarps5",
+      "category": "utilities",
+      "description": "PS5 streaming application for PSVita."
+    },
+    {
+      "id": "vitarw",
+      "category": "utilities",
+      "description": "Sets Read-Only partitions to Read-Write"
+    },
+    {
+      "id": "vitascreenflasher",
+      "category": "utilities",
+      "description": "Screen flasher for PSVITA."
+    },
+    {
+      "id": "vitashell-theme-manager",
+      "category": "utilities",
+      "description": "Theme manager for VitaShell."
+    },
+    {
+      "id": "vitashell",
+      "category": "utilities",
+      "description": "Multifunction shell for PSVITA."
+    },
+    {
+      "id": "vitasnake",
+      "category": "games",
+      "description": "An original snake game"
+    },
+    {
+      "id": "vitasph",
+      "category": "utilities",
+      "description": "Fluid simulation for PSVita."
+    },
+    {
+      "id": "vitassh",
+      "category": "utilities",
+      "description": "SSH client for PSVita."
+    },
+    {
+      "id": "vitasudoku",
+      "category": "games",
+      "description": "Sudoku game for PSVITA."
+    },
+    {
+      "id": "vitatester",
+      "category": "utilities",
+      "description": "Test buttons input of your PSVITA."
+    },
+    {
+      "id": "vitatoolbox",
+      "category": "utilities",
+      "description": "Swiss army knife of the Vita. Delete history, swap X/O, etc."
+    },
+    {
+      "id": "vitavault",
+      "category": "utilities",
+      "description": "Remote save manager for PSVita."
+    },
+    {
+      "id": "vitawanted",
+      "category": "games",
+      "description": "Wanted! clone from SM64DS."
+    },
+    {
+      "id": "vitawave",
+      "category": "utilities",
+      "description": "Music player for PSVita."
+    },
+    {
+      "id": "vitetris",
+      "category": "games",
+      "description": "3D Tetris game for PSVITA."
+    },
+    {
+      "id": "vitohlyad",
+      "category": "utilities",
+      "description": "Ukrainian OS localization installer."
+    },
+    {
+      "id": "vitout",
+      "category": "games",
+      "description": "BreakOut clone for PSVITA."
+    },
+    {
+      "id": "voice-recorder-vita",
+      "category": "utilities",
+      "description": "Voice recorder for PSVITA."
+    },
+    {
+      "id": "vopentyrian",
+      "category": "ports",
+      "description": "Port of OpenTyrian for the PS Vita."
+    },
+    {
+      "id": "vpkmirror",
+      "category": "utilities",
+      "description": "Download homebrews directly from your PSVITA."
+    },
+    {
+      "id": "vsoi",
+      "category": "utilities",
+      "description": "Replace Near bubble with VitaShell"
+    },
+    {
+      "id": "vx7-vita-fm-synthesizer",
+      "category": "utilities",
+      "description": "Monophonic 3 synthesizer for PSVita."
+    },
+    {
+      "id": "wargus",
+      "category": "ports",
+      "description": "Port of Warcraft 1/2 for PSVITA."
+    },
+    {
+      "id": "water-closet",
+      "category": "ports",
+      "description": "Puzzle platform game for PSVITA."
+    },
+    {
+      "id": "we-are-broken",
+      "category": "ports",
+      "description": "Port of We Are Broken for PSVITA."
+    },
+    {
+      "id": "wheel-of-the-year",
+      "category": "games",
+      "description": ""
+    },
+    {
+      "id": "where-the-f-ck-did-i-get-these-sunglasses",
+      "category": "games",
+      "description": "Visual puzzle game for PSVITA."
+    },
+    {
+      "id": "whitelister",
+      "category": "utilities",
+      "description": "Whitelister for PSTV."
+    },
+    {
+      "id": "wiiero",
+      "category": "ports",
+      "description": "Wiiero port for PSTV."
+    },
+    {
+      "id": "wild-gunman-remake",
+      "category": "games",
+      "description": "Clone of Wild Gunman."
+    },
+    {
+      "id": "wiliwili",
+      "category": "utilities",
+      "description": "Bilibili client for PSVITA."
+    },
+    {
+      "id": "wipeout-rewrite-vita",
+      "category": "ports",
+      "description": "Port of Wipeout Rewrite for PSVITA."
+    },
+    {
+      "id": "wizard-wizard",
+      "category": "ports",
+      "description": "Platforming game for PSVITA."
+    },
+    {
+      "id": "wolfenstein-rpg-vita",
+      "category": "ports",
+      "description": "Port of Wolfenstein RPG for PSVITA."
+    },
+    {
+      "id": "wonky-adventures",
+      "category": "games",
+      "description": "Simple 2D platformer with wonky physics"
+    },
+    {
+      "id": "woozyllm",
+      "category": "utilities",
+      "description": "AI chat client for PSVITA."
+    },
+    {
+      "id": "wordle-sdl",
+      "category": "ports",
+      "description": "Port of a clone of Wordle for PSVITA."
+    },
+    {
+      "id": "world-of-goo-vita",
+      "category": "ports",
+      "description": "Port of World of Goo for PSVITA."
+    },
+    {
+      "id": "worlds-hardest-game-vita",
+      "category": "games",
+      "description": "Clone of World's Hardest Game for PSVITA."
+    },
+    {
+      "id": "worminator-3",
+      "category": "ports",
+      "description": "Port of Worminator 3 for PSVITA."
+    },
+    {
+      "id": "wrecking-wave",
+      "category": "games",
+      "description": "Action game with physics-based destruction."
+    },
+    {
+      "id": "x-racer-vita",
+      "category": "ports",
+      "description": "Port of X-Racer for PSVITA."
+    },
+    {
+      "id": "x-racer",
+      "category": "ports",
+      "description": "Port of X-Racer for PSVITA."
+    },
+    {
+      "id": "xump",
+      "category": "games",
+      "description": "Multiplatfform puzzler game."
+    },
+    {
+      "id": "yamt",
+      "category": "utilities",
+      "description": "SD2Vita driver installer"
+    },
+    {
+      "id": "yardlings-vita",
+      "category": "ports",
+      "description": "Port of Yardlings for PSVita."
+    },
+    {
+      "id": "yoyo-loader-vita",
+      "category": "emulators",
+      "description": "Game Maker Studio games loader."
+    },
+    {
+      "id": "z2",
+      "category": "games",
+      "description": "A game inspired by Geometry Dash wave gamemode."
+    },
+    {
+      "id": "zato-vita",
+      "category": "ports",
+      "description": "Port of Z.A.T.O for PSVita."
+    },
+    {
+      "id": "zelda-picross-vita",
+      "category": "ports",
+      "description": "Port of Zelda Picross for PSVITA/PSTV."
+    },
+    {
+      "id": "zelda3t",
+      "category": "ports",
+      "description": "Port of Zelda3T for PSVITA."
+    },
+    {
+      "id": "zeldansq",
+      "category": "ports",
+      "description": "Zelda: Navi's Quest port for PSVITA."
+    },
+    {
+      "id": "zeldaolb",
+      "category": "ports",
+      "description": "Port of Zelda: Oni Link Begins for PSVITA."
+    },
+    {
+      "id": "zeldaroth",
+      "category": "ports",
+      "description": "Zelda: Return of the Hylian port."
+    },
+    {
+      "id": "zen-and-the-art-of-transhumanism",
+      "category": "ports",
+      "description": "Port of Zen and the Art of Transhumanism."
+    },
+    {
+      "id": "zenonia-4-vita",
+      "category": "ports",
+      "description": "Port of Zenonia 4 for PSVita."
+    },
+    {
+      "id": "zenonia5-psvita-port",
+      "category": "emulators",
+      "description": "Unofficial iOS-to-PS Vita wrapper port of Zenonia 5: Wheel of Destiny (Mach-O loader)"
+    },
+    {
+      "id": "zgloom-vita",
+      "category": "ports",
+      "description": "Port of ZGloom for PSVITA."
+    },
+    {
+      "id": "zik-zak-vita",
+      "category": "ports",
+      "description": "Port of Zik-Zak for PSVITA."
+    },
+    {
+      "id": "zombie-tsunami-vita",
+      "category": "ports",
+      "description": "Port of Zombie Tsunami for PSVita."
+    },
+    {
+      "id": "zombiebound-reloaded",
+      "category": "games",
+      "description": "Nazi Zombies clone for PSVITA."
+    },
+    {
+      "id": "zxvita",
+      "category": "emulators",
+      "description": "ZX Spectrum 48k emulator."
+    }
+  ]
+}

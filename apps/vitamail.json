@@ -9,6 +9,7 @@
   ],
   "cid": "networking",
   "sids": [
+    "email",
     "client"
   ],
   "req": "- Enable Unsafe Homebrew in Settings -> HENkaku Settings -> Enable Unsafe Homebrew (required for VitaMail to read vs0:/data/external/cert/CA_LIST.cer).\n- Install iTLS-Enso (v3.2.1 or newer) on your PS Vita.\n- Open iTLS-Enso and select \"Install the full iTLS package\" (or \"Install the iTLS CA certs\").",

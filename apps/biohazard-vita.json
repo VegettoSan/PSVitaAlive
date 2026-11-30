@@ -9,7 +9,7 @@
   ],
   "cid": "ports",
   "sids": [
-    "other"
+    "horror"
   ],
   "req": "- No game files are included here or in the release. You need your own copy of the PC\n- Then the game files. Copy the folder of your PC install that has Stage1, Movie, Sound and\n- A mod is a folder in ux0:data/RE1/mods/ holding a copy of the parts of the game tree it changes,",
   "st": "Archive",

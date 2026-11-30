@@ -12,9 +12,9 @@
   ],
   "cid": "ports",
   "sids": [
+    "open-world",
     "action",
-    "simulation",
-    "other"
+    "simulation"
   ],
   "v": "v.1.01",
   "vd": "2026-09-19",

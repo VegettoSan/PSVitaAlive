@@ -9,6 +9,7 @@
   ],
   "cid": "plugins",
   "sids": [
+    "quick-menu",
     "networking"
   ],
   "req": "- Copy both files to ur0:QuickMenuReborn/.",

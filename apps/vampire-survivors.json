@@ -9,6 +9,7 @@
   ],
   "cid": "ports",
   "sids": [
+    "roguelite",
     "rpg",
     "strategy",
     "engine-port"

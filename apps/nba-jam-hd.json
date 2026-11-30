@@ -9,7 +9,7 @@
   ],
   "cid": "ports",
   "sids": [
-    "other"
+    "sports"
   ],
   "req": "- The VPK contains only the loader. You need your own legally obtained, decrypted NBA JAM 1.1.71 IPA: prepare the data folder with tools/prepare_from_ipa.py and copy it to ux0:data/nbajamhd/ (see the README).\n- kubridge, libshacccg.suprx (ShaRKBR33D).\n- This repository does not contain any game files. You need your own legally obtained, decrypted copy of the\n- patches. To play you need your own legal copy of the game; no game files are or will be distributed.\n- PS Vita / PS TV with HENkaku or h-encore + Ensō (firmware 3.60 / 3.65 recommended).\n- kubridge (https://github.com/TheOfficialFloW/kubridge) (ur0:tai/kubridge.skprx under KERNEL).\n- Copy ux0_data/nbajamhd/ to ux0:data/nbajamhd/ on the Vita (VitaShell USB/FTP, or",
   "st": "Archive",

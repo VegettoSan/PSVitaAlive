@@ -9,6 +9,7 @@
   ],
   "cid": "networking",
   "sids": [
+    "wireless-display",
     "streaming"
   ],
   "req": "- By hand: install AirVita.vpk with VitaShell, and replace ur0:tai/vita_ns_controller.skprx. Then restart the Vita.",

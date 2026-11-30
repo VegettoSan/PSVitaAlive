@@ -9,7 +9,7 @@
   ],
   "cid": "utilities",
   "sids": [
-    "other"
+    "ebook-reader"
   ],
   "req": "- Storage for the app, books, and downloads.\n- Wi-Fi for online browsing, chapter downloads, and update checks. Local reading and narration work offline.\n- Select the VPK in VitaShell and install it. The package requests extended filesystem access for reading and saving on user storage.\n- Copy supported books to ux0:data/NovelReader/books/, or another folder on ux0:.\n- Import saves references to files; it does not copy or move the originals. The browser currently exposes ux0: only and does not scan directories recursively.",
   "st": "Archive",

@@ -9,10 +9,10 @@
   ],
   "cid": "ports",
   "sids": [
+    "horror",
     "action",
     "shooter",
-    "source-port",
-    "other"
+    "source-port"
   ],
   "v": "00.00",
   "vd": "2026-10-25",

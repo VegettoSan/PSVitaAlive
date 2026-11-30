@@ -9,10 +9,10 @@
   ],
   "cid": "ports",
   "sids": [
+    "horror",
     "action",
     "shooter",
-    "strategy",
-    "other"
+    "strategy"
   ],
   "v": "v.1.3",
   "vd": "2023-01-13",

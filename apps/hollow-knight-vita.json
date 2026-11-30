@@ -9,11 +9,11 @@
   ],
   "cid": "ports",
   "sids": [
+    "metroidvania",
     "adventure",
     "platformer",
     "strategy",
-    "source-port",
-    "other"
+    "source-port"
   ],
   "v": "1.0",
   "vd": "2026-11-02",

@@ -9,6 +9,7 @@
   ],
   "cid": "ports",
   "sids": [
+    "tower-defense",
     "arcade",
     "puzzle",
     "strategy"

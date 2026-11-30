@@ -9,6 +9,7 @@
   ],
   "cid": "media",
   "sids": [
+    "audiobooks",
     "audio"
   ],
   "req": "- You need a Vita with HENkaku/Ensō and VitaShell (https://github.com/TheOfficialFloW/VitaShell).\n- In VitaShell press SELECT to start the FTP server, and copy the file to ux0: (for",

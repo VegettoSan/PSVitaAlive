@@ -9,6 +9,7 @@
   ],
   "cid": "ports",
   "sids": [
+    "horror",
     "action",
     "shooter",
     "source-port"

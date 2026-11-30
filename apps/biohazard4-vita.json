@@ -11,9 +11,9 @@
   ],
   "cid": "ports",
   "sids": [
+    "horror",
     "fps",
-    "shooter",
-    "other"
+    "shooter"
   ],
   "v": "1.5",
   "vd": "2026-10-26",

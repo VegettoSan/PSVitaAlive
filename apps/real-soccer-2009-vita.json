@@ -9,7 +9,7 @@
   ],
   "cid": "ports",
   "sids": [
-    "other"
+    "sports"
   ],
   "req": "- libshacccg.suprx in ur0:data/ (extract it with ShaRKBR33D).\n- Copy the result to the Vita (ux0:data/realsoccer09/):\n- Game files are never distributed. You always need your own legally obtained copy of the game.",
   "st": "Archive",

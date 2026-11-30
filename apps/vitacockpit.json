@@ -9,6 +9,7 @@
   ],
   "cid": "system",
   "sids": [
+    "hardware-monitoring",
     "system-manager"
   ],
   "req": "- Enable Unsafe Homebrew in HENkaku Settings. The default eboot needs it\n- Copy cockpit-v01.04-b172.vpk to ux0:data.\n- Requires a PS Vita on 3.65 with permanent Enso. PSTV is not supported.\n- Copy it to ux0:data.",

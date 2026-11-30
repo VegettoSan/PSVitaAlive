@@ -9,6 +9,7 @@
   ],
   "cid": "games",
   "sids": [
+    "sandbox",
     "simulation",
     "adventure"
   ],

@@ -51,7 +51,7 @@
     ],
     "cid": "utilities",
     "sids": [
-      "other"
+      "homebrew-store"
     ],
     "v": "2.9",
     "vd": "2026-11-29",
@@ -111,6 +111,7 @@
     ],
     "cid": "networking",
     "sids": [
+      "wireless-display",
       "streaming"
     ],
     "req": "- By hand: install AirVita.vpk with VitaShell, and replace ur0:tai/vita_ns_controller.skprx. Then restart the Vita.",
@@ -403,6 +404,7 @@
     ],
     "cid": "ports",
     "sids": [
+      "fighting",
       "arcade",
       "source-port"
     ],
@@ -598,7 +600,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "sports"
     ],
     "req": "- The VPK contains only the loader. You need your own legally obtained, decrypted NBA JAM 1.1.71 IPA: prepare the data folder with tools/prepare_from_ipa.py and copy it to ux0:data/nbajamhd/ (see the README).\n- kubridge, libshacccg.suprx (ShaRKBR33D).\n- This repository does not contain any game files. You need your own legally obtained, decrypted copy of the\n- patches. To play you need your own legal copy of the game; no game files are or will be distributed.\n- PS Vita / PS TV with HENkaku or h-encore + Ensō (firmware 3.60 / 3.65 recommended).\n- kubridge (https://github.com/TheOfficialFloW/kubridge) (ur0:tai/kubridge.skprx under KERNEL).\n- Copy ux0_data/nbajamhd/ to ux0:data/nbajamhd/ on the Vita (VitaShell USB/FTP, or",
     "st": "Archive",
@@ -1016,10 +1018,10 @@
     ],
     "cid": "ports",
     "sids": [
+      "sports",
       "arcade",
       "strategy",
-      "source-port",
-      "other"
+      "source-port"
     ],
     "v": "2.0.1",
     "vd": "2026-11-28",
@@ -1167,7 +1169,7 @@
     ],
     "cid": "utilities",
     "sids": [
-      "other"
+      "homebrew-store"
     ],
     "req": "- After installing or updating to PS Vita Hub v1.0.0, you MUST reboot your PS Vita once so SceShell loads the updated 64-bit ur0:tai/psvitahub_daemon.suprx daemon (ZIP64 >2 GB extraction, LiveArea C2 error suppression, and SceShell uninstall fallback).",
     "st": "Archive",
@@ -1287,7 +1289,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "horror"
     ],
     "req": "- You need a Vita with HENkaku/Ensō and VitaShell, and a PC with Python 3.8+ and ffmpeg.\n- Prepare the game data. Download FNaF2_Vita_DataTool.zip and extract it.\n- Copy the data to the Vita. Copy the game folder to ux0:data/fnaf2/, so you have ux0:data/fnaf2/game/application.ccn. Watch out for a nested game/game folder.\n- This repository contains no game files. You need your own legally obtained copy of the FNaF 2 Android APK.\n- You need a Vita with HENkaku/Ensō and VitaShell, plus a PC with Python 3.8+ and ffmpeg. Windows, macOS and Linux all work.\n- Copy the data to the Vita. Copy the game folder to ux0:data/fnaf2/, so you end up with ux0:data/fnaf2/game/application.ccn. Watch out for a nested game/game folder.",
     "st": "Archive",
@@ -1368,6 +1370,7 @@
     ],
     "cid": "ports",
     "sids": [
+      "horror",
       "action",
       "shooter",
       "strategy",
@@ -2063,7 +2066,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "sports"
     ],
     "req": "- Enso 3.60/3.65, kubridge in ur0:tai/config.txt (KERNEL section), and libshacccg.suprx in ur0:data/.\n- Game files: a decrypted PES 2011 1.3.0 IPA (cryptid 0). With Python 3 and ffmpeg (music), clone the repo, extract Payload/PES2011.app/, link it as game_app and run:\n- Copy ux0_data/pes2011ios/ to ux0:data/pes2011ios/ on the Vita (game_app/, rebase.bin, binds.bin, nib.txt, nibs/, controls.txt).\n- Copy to the Vita (ux0:data/pes2011ios/):\n- This software does NOT contain original game code, binaries, copyrighted graphics, or game assets. The authors do not promote or condone piracy in any way. To play, you must provide your own legally obtained, decrypted copy of the iOS .ipa.\n- Game files are never distributed. You always need your own legally obtained copy of the game.",
     "st": "Archive",
@@ -2104,7 +2107,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "roguelite"
     ],
     "req": "- No ROMs are included here. You need to supply your own Pokemon Emerald (USA/Europe) .gba ROM to extract the maps and tilesets.\n- To install PSVshell: copy PSVshell.skprx to ur0:tai/ and add ur0:tai/PSVshell.skprx under KERNEL in ur0:tai/config.txt, then reboot (or install it via AutoPlugin II).",
     "st": "Archive",
@@ -2145,10 +2148,10 @@
     ],
     "cid": "ports",
     "sids": [
+      "horror",
       "action",
       "strategy",
-      "source-port",
-      "other"
+      "source-port"
     ],
     "v": "0.3.0",
     "vd": "2026-11-25",
@@ -2285,6 +2288,7 @@
     ],
     "cid": "ports",
     "sids": [
+      "open-world",
       "action",
       "shooter",
       "simulation",
@@ -2803,6 +2807,7 @@
     ],
     "cid": "ports",
     "sids": [
+      "open-world",
       "action",
       "shooter",
       "simulation",
@@ -2905,6 +2910,7 @@
     ],
     "cid": "ports",
     "sids": [
+      "sports",
       "simulation",
       "strategy",
       "source-port"
@@ -3103,6 +3109,7 @@
     ],
     "cid": "ports",
     "sids": [
+      "open-world",
       "action",
       "shooter",
       "simulation",
@@ -3150,6 +3157,7 @@
     ],
     "cid": "ports",
     "sids": [
+      "open-world",
       "action",
       "shooter",
       "simulation",
@@ -3251,6 +3259,7 @@
     ],
     "cid": "ports",
     "sids": [
+      "horror",
       "action",
       "strategy",
       "source-port"
@@ -3300,6 +3309,7 @@
     ],
     "cid": "ports",
     "sids": [
+      "fighting",
       "arcade",
       "strategy",
       "source-port"
@@ -3389,6 +3399,7 @@
     ],
     "cid": "networking",
     "sids": [
+      "email",
       "client"
     ],
     "req": "- Enable Unsafe Homebrew in Settings -> HENkaku Settings -> Enable Unsafe Homebrew (required for VitaMail to read vs0:/data/external/cert/CA_LIST.cer).\n- Install iTLS-Enso (v3.2.1 or newer) on your PS Vita.\n- Open iTLS-Enso and select \"Install the full iTLS package\" (or \"Install the iTLS CA certs\").",
@@ -3430,6 +3441,7 @@
     ],
     "cid": "ports",
     "sids": [
+      "horror",
       "action",
       "adventure",
       "puzzle",
@@ -4139,8 +4151,8 @@
     ],
     "cid": "ports",
     "sids": [
-      "action",
       "fps",
+      "action",
       "shooter"
     ],
     "v": "0.1f",
@@ -4277,6 +4289,7 @@
     ],
     "cid": "media",
     "sids": [
+      "iptv",
       "video-player"
     ],
     "req": "- Copy .m3u / .m3u8 files into ux0:data/VitaIPTV/ - they appear in the list automatically.\n- Copy vita_iptv_proxy.py to the phone, e.g. into Download, then termux-setup-storage and\n- prints on the Vita as above. The phone and the Vita must be in the same Wi-Fi network.",
@@ -4916,6 +4929,7 @@
     ],
     "cid": "ports",
     "sids": [
+      "horror",
       "adventure",
       "simulation",
       "strategy",
@@ -5267,7 +5281,7 @@
     ],
     "cid": "utilities",
     "sids": [
-      "other"
+      "ebook-reader"
     ],
     "req": "- Storage for the app, books, and downloads.\n- Wi-Fi for online browsing, chapter downloads, and update checks. Local reading and narration work offline.\n- Select the VPK in VitaShell and install it. The package requests extended filesystem access for reading and saving on user storage.\n- Copy supported books to ux0:data/NovelReader/books/, or another folder on ux0:.\n- Import saves references to files; it does not copy or move the originals. The browser currently exposes ux0: only and does not scan directories recursively.",
     "st": "Archive",
@@ -5442,9 +5456,9 @@
     ],
     "cid": "ports",
     "sids": [
+      "visual-novel",
       "adventure",
-      "puzzle",
-      "other"
+      "puzzle"
     ],
     "v": "1.0.0",
     "vd": "2026-11-15",
@@ -5528,7 +5542,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "rhythm"
     ],
     "req": "- no data",
     "st": "Archive",
@@ -5898,6 +5912,7 @@
     ],
     "cid": "ports",
     "sids": [
+      "fighting",
       "action",
       "arcade",
       "strategy",
@@ -5951,6 +5966,7 @@
     ],
     "cid": "ports",
     "sids": [
+      "roguelite",
       "rpg",
       "strategy",
       "engine-port"
@@ -6043,7 +6059,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "open-world"
     ],
     "req": "- Needs ur0:data/libshacccg.suprx (install it with ShaRKBR33D if missing).\n- ur0:data/libshacccg.suprx. Most modded Vitas already have it. If yours doesn't, install",
     "st": "Archive",
@@ -6213,6 +6229,7 @@
     ],
     "cid": "ports",
     "sids": [
+      "roguelite",
       "platformer",
       "strategy",
       "source-port"
@@ -6422,9 +6439,9 @@
     ],
     "cid": "ports",
     "sids": [
+      "fighting",
       "arcade",
-      "source-port",
-      "other"
+      "source-port"
     ],
     "v": "1.0.1",
     "vd": "2026-11-12",
@@ -6535,7 +6552,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "fps"
     ],
     "req": "- Solitude-v0.1.0.zip — the game data. Extract its contents into\n- Create ux0:/data/Quakespasm/ and place quakespasm.pak in it.\n- Create ux0:/data/Quakespasm/Solitude/, extract the zip's contents\n- Create the folder ux0:/data/Quakespasm/ and put quakespasm.pak\n- Create ux0:/data/Quakespasm/Solitude/ and extract the contents",
     "st": "Archive",
@@ -6842,7 +6859,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "fighting"
     ],
     "req": "- Install bladesoffury.vpk with VitaShell. Game data setup is unchanged from v1.0.0 (see README).\n- kubridge.skprx (v0.8.1 or higher): Required for user-memory dynamic mapping (kuKernelAllocMemBlock).\n- This software does NOT contain original game code, binaries, copyrighted graphics, or game assets. The authors do not promote or condone piracy in any way. To play, you must provide your own legally obtained, decrypted copy of the iOS .ipa.\n- Game files are never distributed. You always need your own legally obtained copy of the game.",
     "st": "Archive",
@@ -6937,6 +6954,7 @@
     ],
     "cid": "ports",
     "sids": [
+      "roguelike",
       "strategy"
     ],
     "req": "- Copy Dungeon Deathball_Data/ and UnityPlayer.dll from your Steam folder to ux0:data/ddvita/game/.\n- You need ur0:data/libshacccg.suprx (extract it with ShaRKBR33D). No plugins needed.\n- PS Vita o PS TV con HENkaku / h-encore / Enso (firmware modificado) y VitaShell.\n- ur0:data/libshacccg.suprx: el compilador de shaders que necesita vitaGL. Se extrae con ShaRKBR33D (o SharkF00D) en la propia consola. Es el mismo requisito que el de otros homebrew que usan vitaGL.\n- No hace falta ningún plugin de taiHEN.\n- Unos 300 MB libres en ux0:: unos 155 MB de la copia del juego más unos 105 MB de datos generados.\n- A native Dungeon Deathball port for the PlayStation Vita, written from scratch in C++17 (not an emulator or a Unity wrapper). Every screen is rebuilt from the original game's UI data, which is extracted from your own Steam copy on the console itself.\n- A PS Vita or PS TV with HENkaku / h-encore / Enso (custom firmware) and VitaShell.\n- No taiHEN plugins are needed.\n- About 300 MB free on ux0:: roughly 155 MB for the game copy plus 105 MB of generated data.\n- When it's done you can delete ux0:data/ddvita/game/ to free space. A future version of the port that exports more data will need it again.",
@@ -7173,6 +7191,7 @@
     ],
     "cid": "ports",
     "sids": [
+      "fighting",
       "puzzle",
       "strategy",
       "source-port"
@@ -7475,7 +7494,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "sports"
     ],
     "req": "- libshacccg.suprx in ur0:data/ (extract it with ShaRKBR33D).\n- Copy the result to the Vita (ux0:data/realsoccer09/):\n- Game files are never distributed. You always need your own legally obtained copy of the game.",
     "st": "Archive",
@@ -7516,7 +7535,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "sports"
     ],
     "req": "- libshacccg.suprx in ur0:data/ (extract it with ShaRKBR33D).\n- Extract the game files: open the .ipa as a ZIP and extract Payload/RSoccer10.app/.\n- Copy to the Vita (ux0:data/realsoccer10/):\n- Game files are never distributed. You always need your own legally obtained copy of the game.",
     "st": "Archive",
@@ -7598,6 +7617,7 @@
     ],
     "cid": "ports",
     "sids": [
+      "sports",
       "platformer",
       "simulation",
       "source-port"
@@ -7648,6 +7668,7 @@
     ],
     "cid": "system",
     "sids": [
+      "hardware-monitoring",
       "system-manager"
     ],
     "req": "- Enable Unsafe Homebrew in HENkaku Settings. The default eboot needs it\n- Copy cockpit-v01.04-b172.vpk to ux0:data.\n- Requires a PS Vita on 3.65 with permanent Enso. PSTV is not supported.\n- Copy it to ux0:data.",
@@ -7841,7 +7862,7 @@
     ],
     "cid": "networking",
     "sids": [
-      "other"
+      "ai-assistants"
     ],
     "req": "- Prefer to let Hermes do it? scripts/install-plugin.sh also copies the hermes-vita skill, so you can just ask Hermes: \"set up hermes-vita\".",
     "st": "Archive",
@@ -7937,8 +7958,8 @@
     ],
     "cid": "ports",
     "sids": [
-      "arcade",
-      "other"
+      "fighting",
+      "arcade"
     ],
     "v": "v.1.2",
     "vd": "2026-11-08",
@@ -8043,12 +8064,12 @@
     ],
     "cid": "ports",
     "sids": [
+      "sandbox",
       "action",
       "adventure",
       "simulation",
       "strategy",
-      "game-engine",
-      "other"
+      "game-engine"
     ],
     "v": "0.8.8",
     "vd": "2026-11-08",
@@ -8230,6 +8251,7 @@
     ],
     "cid": "networking",
     "sids": [
+      "social-networks",
       "messaging"
     ],
     "req": "- A homebrew-enabled Vita (HENkaku / h-encore / Enso) with VitaShell.",
@@ -8861,6 +8883,7 @@
     ],
     "cid": "ports",
     "sids": [
+      "fighting",
       "arcade",
       "strategy",
       "source-port"
@@ -9050,7 +9073,7 @@
     ],
     "cid": "emulators",
     "sids": [
-      "other"
+      "java-me"
     ],
     "req": "- Extract VitaJ2ME-v1.0.1-data.zip to ux0:data/. You should end up with\n- > Game files are never distributed. You always need your own legally obtained copy of the game.",
     "st": "Archive",
@@ -9227,7 +9250,7 @@
     ],
     "cid": "emulators",
     "sids": [
-      "other"
+      "java-me"
     ],
     "req": "- need a Vita on HENkaku/Ensō and libshacccg.suprx, which most homebrew already needs (install it\n- Copy your .jar files to ux0:data/j2vita/games/. Subfolders work too, and .zip files\n- you need either a PSP with version 1.5 firmware, or a PSP with custom firmware,",
     "st": "Archive",
@@ -9501,7 +9524,7 @@
     ],
     "cid": "utilities",
     "sids": [
-      "other"
+      "homebrew-store"
     ],
     "v": "1.46",
     "vd": "2026-11-02",
@@ -9556,11 +9579,11 @@
     ],
     "cid": "ports",
     "sids": [
+      "metroidvania",
       "adventure",
       "platformer",
       "strategy",
-      "source-port",
-      "other"
+      "source-port"
     ],
     "v": "1.0",
     "vd": "2026-11-02",
@@ -9623,6 +9646,7 @@
     ],
     "cid": "ports",
     "sids": [
+      "survival",
       "simulation",
       "strategy",
       "source-port"
@@ -9959,6 +9983,7 @@
     ],
     "cid": "ports",
     "sids": [
+      "horror",
       "strategy",
       "source-port"
     ],
@@ -10048,6 +10073,7 @@
     ],
     "cid": "ports",
     "sids": [
+      "fighting",
       "arcade",
       "source-port"
     ],
@@ -10266,8 +10292,7 @@
       "fps",
       "shooter",
       "strategy",
-      "engine-port",
-      "other"
+      "engine-port"
     ],
     "v": "0.1.3",
     "vd": "2026-10-31",
@@ -10354,6 +10379,7 @@
     ],
     "cid": "ports",
     "sids": [
+      "visual-novel",
       "source-port"
     ],
     "v": "1.0",
@@ -10444,6 +10470,7 @@
     ],
     "cid": "ports",
     "sids": [
+      "rhythm",
       "simulation",
       "source-port"
     ],
@@ -10492,11 +10519,11 @@
     ],
     "cid": "ports",
     "sids": [
+      "horror",
       "action",
       "puzzle",
       "strategy",
-      "source-port",
-      "other"
+      "source-port"
     ],
     "v": "1.0.1",
     "vd": "2026-10-30",
@@ -10544,6 +10571,7 @@
     ],
     "cid": "ports",
     "sids": [
+      "rhythm",
       "arcade",
       "source-port"
     ],
@@ -10642,7 +10670,7 @@
     ],
     "cid": "utilities",
     "sids": [
-      "other"
+      "activity-tracker"
     ],
     "req": "- Ensure you have BetterTrackPlug active in your taiHEN configuration file (ur0:tai/config.txt under KERNEL).",
     "st": "Archive",
@@ -10915,6 +10943,7 @@
     ],
     "cid": "ports",
     "sids": [
+      "sports",
       "strategy",
       "engine-port"
     ],
@@ -11153,9 +11182,9 @@
     ],
     "cid": "ports",
     "sids": [
+      "horror",
       "fps",
-      "shooter",
-      "other"
+      "shooter"
     ],
     "v": "1.5",
     "vd": "2026-10-26",
@@ -11363,10 +11392,10 @@
     ],
     "cid": "ports",
     "sids": [
+      "horror",
       "action",
       "shooter",
-      "source-port",
-      "other"
+      "source-port"
     ],
     "v": "00.00",
     "vd": "2026-10-25",
@@ -11413,6 +11442,7 @@
     ],
     "cid": "ports",
     "sids": [
+      "horror",
       "action",
       "shooter",
       "source-port"
@@ -11779,6 +11809,7 @@
     ],
     "cid": "ports",
     "sids": [
+      "horror",
       "action",
       "shooter",
       "source-port"
@@ -12026,6 +12057,7 @@
     ],
     "cid": "ports",
     "sids": [
+      "sports",
       "simulation",
       "strategy",
       "source-port"
@@ -12116,10 +12148,10 @@
     ],
     "cid": "ports",
     "sids": [
+      "sports",
       "arcade",
       "simulation",
-      "strategy",
-      "other"
+      "strategy"
     ],
     "v": "1.1.1",
     "vd": "2026-10-22",
@@ -12261,7 +12293,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "sports"
     ],
     "req": "- Make sure your PS Vita has Henkaku / Enso installed with the following plugin active in ur0:tai/config.txt:\n- libshacccg.suprx in ur0:data/ (Extract using ShaRKBR33D (https://github.com/OsirizX/ShaRKBR33D))\n- Copy the contents of ux0_data/skaternation/ to ux0:data/skaternation/ on your PS Vita via FTP or USB.\n- Game files: a decrypted Skater Nation 1.2.1 .ipa (FairPlay cryptid 0). Open it as a ZIP and extract\n- > Game files are never distributed. You always need your own legally obtained copy of the game.",
     "st": "Archive",
@@ -12302,7 +12334,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "horror"
     ],
     "req": "- No game files are included here or in the release. You need your own copy of the PC\n- Then the game files. Copy the folder of your PC install that has Stage1, Movie, Sound and\n- A mod is a folder in ux0:data/RE1/mods/ holding a copy of the parts of the game tree it changes,",
     "st": "Archive",
@@ -12608,9 +12640,9 @@
     ],
     "cid": "ports",
     "sids": [
+      "fighting",
       "arcade",
-      "source-port",
-      "other"
+      "source-port"
     ],
     "v": "1.0 rc3",
     "vd": "2026-10-16",
@@ -13101,6 +13133,7 @@
     ],
     "cid": "media",
     "sids": [
+      "audiobooks",
       "audio"
     ],
     "req": "- You need a Vita with HENkaku/Ensō and VitaShell (https://github.com/TheOfficialFloW/VitaShell).\n- In VitaShell press SELECT to start the FTP server, and copy the file to ux0: (for",
@@ -13370,7 +13403,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "board"
     ],
     "v": "1.5.2",
     "vd": "2026-10-09",
@@ -13588,6 +13621,7 @@
     ],
     "cid": "ports",
     "sids": [
+      "fighting",
       "arcade",
       "platformer",
       "strategy"
@@ -14188,6 +14222,7 @@
     ],
     "cid": "ports",
     "sids": [
+      "tower-defense",
       "arcade",
       "puzzle",
       "strategy"
@@ -14753,6 +14788,7 @@
     ],
     "cid": "ports",
     "sids": [
+      "rhythm",
       "arcade",
       "puzzle",
       "strategy"
@@ -15162,6 +15198,7 @@
     ],
     "cid": "plugins",
     "sids": [
+      "quick-menu",
       "system"
     ],
     "req": "- Copy both files to ur0:QuickMenuReborn/ with VitaShell.",
@@ -15251,6 +15288,7 @@
     ],
     "cid": "plugins",
     "sids": [
+      "quick-menu",
       "networking"
     ],
     "req": "- Copy both files to ur0:QuickMenuReborn/.",
@@ -15294,9 +15332,9 @@
     ],
     "cid": "ports",
     "sids": [
+      "open-world",
       "action",
-      "simulation",
-      "other"
+      "simulation"
     ],
     "v": "v.1.01",
     "vd": "2026-09-19",
@@ -16110,6 +16148,7 @@
     ],
     "cid": "ports",
     "sids": [
+      "horror",
       "action",
       "strategy"
     ],
@@ -16474,8 +16513,8 @@
     ],
     "cid": "ports",
     "sids": [
-      "action",
       "fps",
+      "action",
       "shooter",
       "strategy"
     ],
@@ -16524,8 +16563,8 @@
     ],
     "cid": "ports",
     "sids": [
-      "action",
       "fps",
+      "action",
       "shooter",
       "strategy"
     ],
@@ -16614,6 +16653,7 @@
     ],
     "cid": "ports",
     "sids": [
+      "roguelike",
       "arcade",
       "platformer",
       "strategy"
@@ -17795,6 +17835,7 @@
     ],
     "cid": "utilities",
     "sids": [
+      "homebrew-store",
       "backup",
       "system-information",
       "device-information",
@@ -19337,7 +19378,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "sandbox"
     ],
     "v": "v.1.0.7",
     "vd": "2026-08-05",
@@ -19492,7 +19533,8 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "horror",
+      "survival"
     ],
     "v": "v.1.0",
     "vd": "2026-08-05",
@@ -19538,6 +19580,7 @@
     ],
     "cid": "ports",
     "sids": [
+      "casual",
       "arcade",
       "puzzle"
     ],
@@ -19599,6 +19642,7 @@
     ],
     "cid": "ports",
     "sids": [
+      "casual",
       "arcade",
       "puzzle"
     ],
@@ -19701,7 +19745,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "metroidvania"
     ],
     "v": "v.1.0",
     "vd": "2026-07-30",
@@ -20066,7 +20110,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "tower-defense"
     ],
     "v": "v.1.01",
     "vd": "2026-07-18",
@@ -20116,7 +20160,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "card"
     ],
     "v": "v.5",
     "vd": "2026-07-18",
@@ -20774,9 +20818,9 @@
     ],
     "cid": "games",
     "sids": [
+      "rhythm",
       "casual",
-      "music",
-      "rhythm"
+      "music"
     ],
     "v": "0.1.0",
     "vd": "2026-07-02",
@@ -21729,7 +21773,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "sandbox"
     ],
     "v": "v1.0.7",
     "vd": "2026-05-25",
@@ -21868,7 +21912,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "fps"
     ],
     "v": "v.0.9",
     "vd": "2026-05-17",
@@ -22267,7 +22311,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "card"
     ],
     "v": "v0.1.1",
     "vd": "2026-05-09",
@@ -22428,7 +22472,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "fps"
     ],
     "v": "v.1.3",
     "vd": "2026-05-05",
@@ -22625,7 +22669,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "board"
     ],
     "v": "v.0.9",
     "vd": "2026-04-27",
@@ -23490,7 +23534,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "board"
     ],
     "v": "v.1.0",
     "vd": "2026-03-09",
@@ -23882,7 +23926,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "sports"
     ],
     "v": "v.1.00",
     "vd": "2026-02-02",
@@ -24214,7 +24258,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "horror"
     ],
     "v": "v.1.2",
     "vd": "2026-01-10",
@@ -25484,7 +25528,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "visual-novel"
     ],
     "v": "v.1.0",
     "vd": "2025-10-12",
@@ -25815,7 +25859,7 @@
     ],
     "cid": "utilities",
     "sids": [
-      "other"
+      "document-reader"
     ],
     "v": "v.1.03",
     "vd": "2025-09-29",
@@ -25957,7 +26001,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "card"
     ],
     "v": "alpha.1",
     "vd": "2025-09-19",
@@ -26192,7 +26236,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "horror"
     ],
     "v": "v.1.0",
     "vd": "2025-09-02",
@@ -27518,7 +27562,7 @@
     ],
     "cid": "utilities",
     "sids": [
-      "other"
+      "qr-scanner"
     ],
     "v": "24-07-2025",
     "vd": "2025-07-24",
@@ -27622,7 +27666,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "horror"
     ],
     "v": "v.1.2",
     "vd": "2025-07-21",
@@ -27988,7 +28032,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "visual-novel"
     ],
     "v": "v.1.10",
     "vd": "2025-06-19",
@@ -28028,7 +28072,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "visual-novel"
     ],
     "v": "v.01.15",
     "vd": "2025-06-19",
@@ -28454,7 +28498,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "card"
     ],
     "v": "v.0.13",
     "vd": "2025-05-10",
@@ -28650,7 +28694,7 @@
     ],
     "cid": "utilities",
     "sids": [
-      "other"
+      "qr-scanner"
     ],
     "v": "v.1.0",
     "vd": "2025-04-20",
@@ -28737,7 +28781,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "horror"
     ],
     "v": "v.1.0",
     "vd": "2025-04-08",
@@ -28791,7 +28835,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "visual-novel"
     ],
     "v": "v.0.2",
     "vd": "2025-04-08",
@@ -29647,7 +29691,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "fps"
     ],
     "v": "v.4.2",
     "vd": "2025-01-22",
@@ -31183,7 +31227,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "sports"
     ],
     "v": "v.1.0",
     "vd": "2024-08-15",
@@ -31767,7 +31811,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "visual-novel"
     ],
     "v": "v.0.99",
     "vd": "2024-06-13",
@@ -31853,6 +31897,7 @@
     ],
     "cid": "ports",
     "sids": [
+      "metroidvania",
       "platformer"
     ],
     "v": "beta.1",
@@ -32103,6 +32148,7 @@
     ],
     "cid": "games",
     "sids": [
+      "sandbox",
       "simulation",
       "adventure"
     ],
@@ -32647,7 +32693,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "visual-novel"
     ],
     "v": "v.1.35",
     "vd": "2024-04-01",
@@ -33603,7 +33649,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "sports"
     ],
     "v": "v.1.0",
     "vd": "2024-01-31",
@@ -34024,7 +34070,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "survival"
     ],
     "v": "v.1.1",
     "vd": "2024-01-02",
@@ -34335,7 +34381,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "tower-defense"
     ],
     "v": "v.1.0-r914",
     "vd": "2023-12-23",
@@ -34913,8 +34959,7 @@
     "cid": "ports",
     "sids": [
       "fps",
-      "shooter",
-      "other"
+      "shooter"
     ],
     "v": "v.continuous",
     "vd": "2023-10-07",
@@ -35465,7 +35510,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "rhythm"
     ],
     "v": "v.1.0.1",
     "vd": "2023-09-24",
@@ -35645,7 +35690,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "fighting"
     ],
     "v": "v.1.0",
     "vd": "2023-09-23",
@@ -36245,7 +36290,8 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "horror",
+      "survival"
     ],
     "v": "v.0.2",
     "vd": "2023-09-22",
@@ -37378,7 +37424,7 @@
     ],
     "cid": "utilities",
     "sids": [
-      "other"
+      "ebook-reader"
     ],
     "v": "v.0.911",
     "vd": "2023-07-09",
@@ -38074,7 +38120,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "fighting"
     ],
     "v": "v.1.0",
     "vd": "2023-04-30",
@@ -38762,7 +38808,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "fps"
     ],
     "v": "v.1.0",
     "vd": "2023-03-11",
@@ -39080,7 +39126,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "visual-novel"
     ],
     "v": "v.1.11",
     "vd": "2023-03-03",
@@ -39179,7 +39225,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "visual-novel"
     ],
     "v": "v.1.11",
     "vd": "2023-03-03",
@@ -39568,7 +39614,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "casual"
     ],
     "v": "v.1.0",
     "vd": "2023-02-20",
@@ -40229,7 +40275,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "fps"
     ],
     "v": "v.1.6",
     "vd": "2023-01-15",
@@ -40376,10 +40422,10 @@
     ],
     "cid": "ports",
     "sids": [
+      "horror",
       "action",
       "shooter",
-      "strategy",
-      "other"
+      "strategy"
     ],
     "v": "v.1.3",
     "vd": "2023-01-13",
@@ -40843,7 +40889,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "survival"
     ],
     "v": "ST4",
     "vd": "2022-12-02",
@@ -40895,7 +40941,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "sandbox"
     ],
     "v": "v1.3",
     "vd": "2022-12-01",
@@ -41339,7 +41385,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "fps"
     ],
     "v": "v.1.1",
     "vd": "2022-11-16",
@@ -41546,7 +41592,7 @@
     ],
     "cid": "emulators",
     "sids": [
-      "other"
+      "dreamcast"
     ],
     "v": "v.1.1",
     "vd": "2022-10-25",
@@ -41695,7 +41741,7 @@
     ],
     "cid": "emulators",
     "sids": [
-      "other"
+      "dos"
     ],
     "v": "2022.10.19",
     "vd": "2022-10-19",
@@ -42095,7 +42141,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "fps"
     ],
     "v": "v.1.0.1",
     "vd": "2022-09-17",
@@ -42150,7 +42196,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "horror"
     ],
     "v": "v.1.0",
     "vd": "2022-09-16",
@@ -42190,7 +42236,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "visual-novel"
     ],
     "v": "v.1.0.1",
     "vd": "2022-09-11",
@@ -42231,7 +42277,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "sports"
     ],
     "v": "v.1.0",
     "vd": "2022-09-11",
@@ -42495,7 +42541,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "sports"
     ],
     "v": "v.1.0",
     "vd": "2022-09-01",
@@ -43748,7 +43794,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "board"
     ],
     "v": "v.1.2.2",
     "vd": "2022-05-31",
@@ -44097,7 +44143,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "horror"
     ],
     "v": "1.2",
     "vd": "2022-05-08",
@@ -44197,7 +44243,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "rhythm"
     ],
     "v": "v.1.20",
     "vd": "2022-04-29",
@@ -45498,7 +45544,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "metroidvania"
     ],
     "v": "v1.0.1",
     "vd": "2022-01-20",
@@ -46015,7 +46061,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "horror"
     ],
     "v": "v.7",
     "vd": "2021-12-16",
@@ -47361,7 +47407,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "visual-novel"
     ],
     "v": "v1.2.3",
     "vd": "2021-09-16",
@@ -47413,7 +47459,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "visual-novel"
     ],
     "v": "v1.01",
     "vd": "2021-09-15",
@@ -47464,7 +47510,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "open-world"
     ],
     "v": "v.2.1",
     "vd": "2021-08-28",
@@ -47569,7 +47615,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "fps"
     ],
     "v": "v.1.2",
     "vd": "2021-08-17",
@@ -47620,7 +47666,7 @@
     ],
     "cid": "utilities",
     "sids": [
-      "other"
+      "homebrew-store"
     ],
     "v": "v.2.1.0",
     "vd": "2021-08-15",
@@ -48128,7 +48174,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "fps"
     ],
     "v": "v.1.0",
     "vd": "2021-07-20",
@@ -48775,7 +48821,8 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "horror",
+      "survival"
     ],
     "v": "v.0.08a",
     "vd": "2021-06-07",
@@ -49181,7 +49228,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "fps"
     ],
     "v": "v.1.0",
     "vd": "2021-06-05",
@@ -49273,7 +49320,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "open-world"
     ],
     "v": "v.1.2",
     "vd": "2021-06-04",
@@ -49325,7 +49372,7 @@
     ],
     "cid": "utilities",
     "sids": [
-      "other"
+      "ebook-reader"
     ],
     "v": "v.0.4.0a",
     "vd": "2021-05-30",
@@ -50720,7 +50767,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "roguelike"
     ],
     "v": "v.1.0",
     "vd": "2021-03-17",
@@ -51004,7 +51051,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "horror"
     ],
     "v": "v.1.0",
     "vd": "2021-02-22",
@@ -51507,7 +51554,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "visual-novel"
     ],
     "v": "v.3.0.2",
     "vd": "2021-01-15",
@@ -52225,7 +52272,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "fps"
     ],
     "v": "v.1.7",
     "vd": "2020-11-30",
@@ -52272,7 +52319,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "fps"
     ],
     "v": "v.2.4",
     "vd": "2020-11-29",
@@ -52322,7 +52369,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "fps"
     ],
     "v": "v.1.2",
     "vd": "2020-11-06",
@@ -52424,7 +52471,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "fps"
     ],
     "v": "v.3.1",
     "vd": "2020-10-23",
@@ -53850,7 +53897,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "board"
     ],
     "v": "v.1.0",
     "vd": "2020-06-06",
@@ -53891,7 +53938,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "board"
     ],
     "v": "v.1.0",
     "vd": "2020-06-06",
@@ -54210,7 +54257,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "board"
     ],
     "v": "v.1.0",
     "vd": "2020-05-03",
@@ -54264,7 +54311,7 @@
     ],
     "cid": "utilities",
     "sids": [
-      "other"
+      "homebrew-store"
     ],
     "v": "v.0.92",
     "vd": "2020-04-20",
@@ -54511,7 +54558,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "fps"
     ],
     "v": "v.2.3",
     "vd": "2020-03-26",
@@ -54691,7 +54738,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "fighting"
     ],
     "v": "v.0.94",
     "vd": "2020-02-22",
@@ -55124,7 +55171,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "fps"
     ],
     "v": "v.1.7",
     "vd": "2020-01-01",
@@ -55333,7 +55380,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "fps"
     ],
     "v": "v.1.0.1",
     "vd": "2019-10-17",
@@ -55478,7 +55525,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "fighting"
     ],
     "v": "v.2",
     "vd": "2019-10-05",
@@ -55610,7 +55657,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "fps"
     ],
     "v": "v.1.6",
     "vd": "2019-09-05",
@@ -55858,7 +55905,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "roguelike"
     ],
     "v": "v.1.0",
     "vd": "2019-08-28",
@@ -56367,7 +56414,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "horror"
     ],
     "v": "v.0.5",
     "vd": "2019-06-07",
@@ -56404,7 +56451,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "horror"
     ],
     "v": "v.0.5",
     "vd": "2019-06-07",
@@ -57144,7 +57191,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "fighting"
     ],
     "v": "Demo",
     "vd": "2019-04-23",
@@ -58757,7 +58804,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "roguelike"
     ],
     "v": "v.1.0",
     "vd": "2018-12-06",
@@ -59073,7 +59120,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "fps"
     ],
     "v": "v.4 fix",
     "vd": "2018-08-01",
@@ -60472,7 +60519,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "casual"
     ],
     "v": "v.0.2",
     "vd": "2017-11-19",
@@ -61022,7 +61069,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "survival"
     ],
     "v": "v.0.1.0",
     "vd": "2017-09-30",
@@ -61351,7 +61398,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "metroidvania"
     ],
     "v": "v.1.41",
     "vd": "2017-09-08",
@@ -61714,7 +61761,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "fps"
     ],
     "v": "v.1.1",
     "vd": "2017-07-24",
@@ -61945,7 +61992,7 @@
     ],
     "cid": "utilities",
     "sids": [
-      "other"
+      "ebook-reader"
     ],
     "v": "v.1.0",
     "vd": "2017-06-15",
@@ -63167,7 +63214,7 @@
     ],
     "cid": "utilities",
     "sids": [
-      "other"
+      "qr-scanner"
     ],
     "v": "v.0.2.1",
     "vd": "2017-01-06",
@@ -64322,7 +64369,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "visual-novel"
     ],
     "v": "v.0.11",
     "vd": "2016-10-04",
@@ -64364,7 +64411,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "sports"
     ],
     "v": "v.0.2",
     "vd": "2016-10-04",
@@ -65639,7 +65686,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "board"
     ],
     "v": "v.1.2",
     "vd": "2016-08-17",

@@ -9,7 +9,7 @@
   ],
   "cid": "ports",
   "sids": [
-    "other"
+    "fighting"
   ],
   "req": "- Install bladesoffury.vpk with VitaShell. Game data setup is unchanged from v1.0.0 (see README).\n- kubridge.skprx (v0.8.1 or higher): Required for user-memory dynamic mapping (kuKernelAllocMemBlock).\n- This software does NOT contain original game code, binaries, copyrighted graphics, or game assets. The authors do not promote or condone piracy in any way. To play, you must provide your own legally obtained, decrypted copy of the iOS .ipa.\n- Game files are never distributed. You always need your own legally obtained copy of the game.",
   "st": "Archive",

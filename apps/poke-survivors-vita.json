@@ -9,7 +9,7 @@
   ],
   "cid": "games",
   "sids": [
-    "other"
+    "roguelite"
   ],
   "req": "- No ROMs are included here. You need to supply your own Pokemon Emerald (USA/Europe) .gba ROM to extract the maps and tilesets.\n- To install PSVshell: copy PSVshell.skprx to ur0:tai/ and add ur0:tai/PSVshell.skprx under KERNEL in ur0:tai/config.txt, then reboot (or install it via AutoPlugin II).",
   "st": "Archive",

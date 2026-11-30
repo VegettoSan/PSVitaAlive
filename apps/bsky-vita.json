@@ -9,6 +9,7 @@
   ],
   "cid": "networking",
   "sids": [
+    "social-networks",
     "messaging"
   ],
   "req": "- A homebrew-enabled Vita (HENkaku / h-encore / Enso) with VitaShell.",

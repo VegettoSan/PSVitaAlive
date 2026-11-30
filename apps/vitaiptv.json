@@ -9,6 +9,7 @@
   ],
   "cid": "media",
   "sids": [
+    "iptv",
     "video-player"
   ],
   "req": "- Copy .m3u / .m3u8 files into ux0:data/VitaIPTV/ - they appear in the list automatically.\n- Copy vita_iptv_proxy.py to the phone, e.g. into Download, then termux-setup-storage and\n- prints on the Vita as above. The phone and the Vita must be in the same Wi-Fi network.",

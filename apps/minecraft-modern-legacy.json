@@ -9,12 +9,12 @@
   ],
   "cid": "ports",
   "sids": [
+    "sandbox",
     "action",
     "adventure",
     "simulation",
     "strategy",
-    "game-engine",
-    "other"
+    "game-engine"
   ],
   "v": "0.8.8",
   "vd": "2026-11-08",

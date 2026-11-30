@@ -9,7 +9,7 @@
   ],
   "cid": "ports",
   "sids": [
-    "other"
+    "fps"
   ],
   "req": "- Solitude-v0.1.0.zip — the game data. Extract its contents into\n- Create ux0:/data/Quakespasm/ and place quakespasm.pak in it.\n- Create ux0:/data/Quakespasm/Solitude/, extract the zip's contents\n- Create the folder ux0:/data/Quakespasm/ and put quakespasm.pak\n- Create ux0:/data/Quakespasm/Solitude/ and extract the contents",
   "st": "Archive",

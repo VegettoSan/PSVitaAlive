@@ -9,6 +9,7 @@
   ],
   "cid": "ports",
   "sids": [
+    "survival",
     "simulation",
     "strategy",
     "source-port"

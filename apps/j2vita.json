@@ -9,7 +9,7 @@
   ],
   "cid": "emulators",
   "sids": [
-    "other"
+    "java-me"
   ],
   "req": "- need a Vita on HENkaku/Ensō and libshacccg.suprx, which most homebrew already needs (install it\n- Copy your .jar files to ux0:data/j2vita/games/. Subfolders work too, and .zip files\n- you need either a PSP with version 1.5 firmware, or a PSP with custom firmware,",
   "st": "Archive",

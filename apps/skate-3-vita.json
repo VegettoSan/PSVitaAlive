@@ -9,6 +9,7 @@
   ],
   "cid": "ports",
   "sids": [
+    "sports",
     "platformer",
     "simulation",
     "source-port"

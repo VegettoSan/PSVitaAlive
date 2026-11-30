@@ -9,10 +9,10 @@
   ],
   "cid": "ports",
   "sids": [
+    "sports",
     "arcade",
     "strategy",
-    "source-port",
-    "other"
+    "source-port"
   ],
   "v": "2.0.1",
   "vd": "2026-11-28",

@@ -9,7 +9,7 @@
   ],
   "cid": "ports",
   "sids": [
-    "other"
+    "sports"
   ],
   "req": "- libshacccg.suprx in ur0:data/ (extract it with ShaRKBR33D).\n- Extract the game files: open the .ipa as a ZIP and extract Payload/RSoccer10.app/.\n- Copy to the Vita (ux0:data/realsoccer10/):\n- Game files are never distributed. You always need your own legally obtained copy of the game.",
   "st": "Archive",

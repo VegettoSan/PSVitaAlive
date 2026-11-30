@@ -9,7 +9,7 @@
   ],
   "cid": "games",
   "sids": [
-    "other"
+    "open-world"
   ],
   "req": "- Needs ur0:data/libshacccg.suprx (install it with ShaRKBR33D if missing).\n- ur0:data/libshacccg.suprx. Most modded Vitas already have it. If yours doesn't, install",
   "st": "Archive",

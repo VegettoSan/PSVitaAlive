@@ -9,9 +9,9 @@
   ],
   "cid": "games",
   "sids": [
+    "rhythm",
     "casual",
-    "music",
-    "rhythm"
+    "music"
   ],
   "v": "0.1.0",
   "vd": "2026-07-02",

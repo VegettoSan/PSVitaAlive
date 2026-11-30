@@ -9,9 +9,9 @@
   ],
   "cid": "ports",
   "sids": [
+    "visual-novel",
     "adventure",
-    "puzzle",
-    "other"
+    "puzzle"
   ],
   "v": "1.0.0",
   "vd": "2026-11-15",

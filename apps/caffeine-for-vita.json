@@ -9,6 +9,7 @@
   ],
   "cid": "plugins",
   "sids": [
+    "quick-menu",
     "system"
   ],
   "req": "- Copy both files to ur0:QuickMenuReborn/ with VitaShell.",

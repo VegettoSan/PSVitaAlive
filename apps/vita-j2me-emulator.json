@@ -9,7 +9,7 @@
   ],
   "cid": "emulators",
   "sids": [
-    "other"
+    "java-me"
   ],
   "req": "- Extract VitaJ2ME-v1.0.1-data.zip to ux0:data/. You should end up with\n- > Game files are never distributed. You always need your own legally obtained copy of the game.",
   "st": "Archive",

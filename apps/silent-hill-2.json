@@ -9,10 +9,10 @@
   ],
   "cid": "ports",
   "sids": [
+    "horror",
     "action",
     "strategy",
-    "source-port",
-    "other"
+    "source-port"
   ],
   "v": "0.3.0",
   "vd": "2026-11-25",

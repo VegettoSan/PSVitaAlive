@@ -10,8 +10,8 @@
   ],
   "cid": "ports",
   "sids": [
-    "action",
     "fps",
+    "action",
     "shooter",
     "strategy"
   ],
