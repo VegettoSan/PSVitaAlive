@@ -1968,6 +1968,9 @@
     "MIMP00001": {
       "version": "v.0.91"
     },
+    "MINE00001": {
+      "version": "00.02"
+    },
     "MINESWEEP": {
       "version": "v.1.1"
     },
@@ -2087,6 +2090,9 @@
     },
     "NBAJ00000": {
       "version": "v.1.00"
+    },
+    "NBAJ00171": {
+      "version": "1.0"
     },
     "NBDI56749": {
       "version": "v.1.0.1"
