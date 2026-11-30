@@ -1,0 +1,50 @@
+{
+  "app_id": "pokerogue-vita",
+  "identifier": "psvitaalive-pokerogue-vita",
+  "source_url": "https://github.com/krappaU/pokerogue-vita/releases/download/v1.1/pokerogue-1.1.vpk",
+  "files": {
+    "pokerogue-vita v1.1.vpk": {
+      "size": 3568699,
+      "md5": "e2028d134d2ac148bf24c884453e3394",
+      "sha256": "775d73a27abe36004bca0963661b40dba62bb631d2d158bdaa0447d79eeea532"
+    },
+    "icon0.png": {
+      "size": 655,
+      "md5": "4f604a5d7b4c5ede166165c58cedb253",
+      "sha256": "77115d6aa1353eb2319cd5ad2e9daa39f6d0371dff7e299fc29f43bd4f7ac684"
+    },
+    "shot_01.png": {
+      "size": 2821,
+      "md5": "095e9e4df4ccc20392f09260660772ce",
+      "sha256": "1339b8df0b7b7368f00a1b9ac5a8ac7e0f15c3ba881d9bd074c7adae4030f21b"
+    },
+    "SOURCES.txt": {
+      "size": 649,
+      "md5": "7c670f033817c300271cf0e601b97296",
+      "sha256": "fa86dfe6caaf43634c171cd89c8d71653517713711b14928639c559e5d4fdcdb"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pokerogue-vita/77115d6aa1353eb2319cd5ad2e9daa39f6d0371dff7e299fc29f43bd4f7ac684.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pokerogue-vita/1339b8df0b7b7368f00a1b9ac5a8ac7e0f15c3ba881d9bd074c7adae4030f21b.png": "shot_01.png"
+  },
+  "attempted": [
+    "pokerogue-vita v1.1.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-11-30T19:53:04+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "PKRV00001",
+    "name": "PokeRogue",
+    "search_title": "PokeRogue",
+    "version": "1.1",
+    "repo": "krappaU/pokerogue-vita",
+    "tag": "v1.1",
+    "asset": "pokerogue-1.1.vpk",
+    "url": "https://github.com/krappaU/pokerogue-vita/releases/download/v1.1/pokerogue-1.1.vpk",
+    "size": 3568699,
+    "sha256": "775d73a27abe36004bca0963661b40dba62bb631d2d158bdaa0447d79eeea532",
+    "creator": "Krappa"
+  }
+}
