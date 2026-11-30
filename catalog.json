@@ -388,6 +388,54 @@
     "cl": "1.20: support for the updated higher-quality asset pack; assets must be regenerated. See the release page and preparation guide for the current pipeline."
   },
   {
+    "id": "monster-hunter-4-ultimate",
+    "tid": "AZAHMH4UB",
+    "n": "Azahar MH4U (Monster Hunter 4 Ultimate)",
+    "d": "Azahar 3DS emulator fork for PS Vita, optimized for Monster Hunter 4 Ultimate and Monster Hunter XX.",
+    "ld": "Standalone Azahar MH4U, based on Grarak's beta-1 port, with performance improvements for Monster Hunter 4 Ultimate and Monster Hunter XX. Installs separately from upstream Azahar (AZAHARPSV). This release uses ux0:data/azahar and a separate settings-AZAHMH4UB.txt file. The previous MH4UVITA0 application uses a different Title ID and is not replaced in place. Back up saves and settings before migrating; old MH4U data and plugins must not be installed automatically into the new layout.",
+    "aids": [
+      "sanch0se"
+    ],
+    "cid": "ports",
+    "sids": [
+      "action",
+      "adventure",
+      "rpg",
+      "simulation",
+      "strategy",
+      "source-port"
+    ],
+    "v": "0.4.8-beta",
+    "vd": "2026-11-29",
+    "req": "- PS Vita firmware 3.60, 3.65, 3.68 or 3.73.\n- The VPK includes its kernel plugin; follow the official instructions for previous plugin installations.\n- Your own decrypted MH4U USA game, update 1.3 (v1.1), and Heavenfall mod for the tested optimizations.\n- Place game files in ux0:data/azahar/roms/; see the official release for setup.\n- 500 MHz CPU recommended by the developer.\n- Back up saves before migration from MH4UVITA0.",
+    "sz": 8460888,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/SaNch0sE/azahar-vita-mh4u/releases/download/0.4.8-beta/Azahar-MH4U-0.4.8-beta.vpk",
+        "sz": 8460888,
+        "rec": true
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/SaNch0sE/azahar-vita-mh4u"
+      },
+      {
+        "t": "Official Website",
+        "n": "Release & Installation Guide",
+        "u": "https://github.com/SaNch0sE/azahar-vita-mh4u/releases/tag/0.4.8-beta"
+      }
+    ],
+    "ic": "https://archive.org/download/monster-hunter-4-ultimate-ps-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/monster-hunter-4-ultimate-ps-vita/shot0.png",
+      "https://archive.org/download/monster-hunter-4-ultimate-ps-vita/shot1.png"
+    ]
+  },
+  {
     "id": "nfs-underground-2",
     "tid": "NFSU2VITA",
     "n": "NFS Underground 2",
@@ -3372,7 +3420,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/ScoobyDouche/VitaKotor/releases/download/v0.5.2/KOTOR.vpk",
+        "u": "https://archive.org/download/VitaKotor/kotor%20v0.5.2.vpk",
         "sz": 2759766,
         "rec": true
       },
@@ -4338,79 +4386,6 @@
         "u": "https://archive.org/download/psvitaalive-inotia4-ios-vita/inotia4-ios-vita%20v0.2.vpk",
         "rec": true
       }
-    ]
-  },
-  {
-    "id": "monster-hunter-4-ultimate",
-    "tid": "MH4UVITA0",
-    "n": "Monster Hunter 4 Ultimate",
-    "d": "A port of the Azahar 3DS emulator, built on Grarak's PS Vita port and tuned for one game: Monster Hunter 4 Ultimate.",
-    "ld": "A port of the Azahar 3DS emulator, built on Grarak's PS Vita port and tuned for one game: Monster Hunter 4 Ultimate.",
-    "aids": [
-      "sanch0se"
-    ],
-    "cid": "ports",
-    "sids": [
-      "action",
-      "adventure",
-      "rpg",
-      "simulation",
-      "strategy",
-      "source-port"
-    ],
-    "v": "0.3.2",
-    "vd": "2026-11-18",
-    "req": "- ur0:tai/mh4unative.skprx\n- ur0:tai/CapUnlocker.skprx\n- Monster Hunter 4 Ultimate, USA, decrypted (.3ds, .cci or .cxi)",
-    "sz": 8703181,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/monster-hunter-4-ultimate-ps-vita/MH4U%20v0.3.2a.vpk",
-        "sz": 8703181,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/monster-hunter-4-ultimate-ps-vita/Game%20Files%20for%20PSVA.zip",
-        "sz": 2791728742,
-        "xp": "ux0:data/",
-        "ips": [
-          "mh4u"
-        ]
-      },
-      {
-        "t": "Plugin",
-        "n": "mh4unative.skprx",
-        "u": "https://archive.org/download/monster-hunter-4-ultimate-ps-vita/mh4unative.skprx",
-        "sz": 24678,
-        "xp": "ur0:tai/",
-        "sec": "*KERNEL",
-        "ln": "ur0:tai/mh4unative.skprx",
-        "rq": true
-      },
-      {
-        "t": "Plugin",
-        "n": "CapUnlocker 1.4 (Recommended)",
-        "u": "https://archive.org/download/plugins-ps-vita/CapUnlocker.skprx",
-        "sz": 5222,
-        "xp": "ur0:tai/",
-        "sec": "*KERNEL",
-        "ln": "ur0:tai/CapUnlocker.skprx",
-        "rq": true
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/SaNch0sE/azahar-vita-mh4u"
-      }
-    ],
-    "ic": "https://archive.org/download/monster-hunter-4-ultimate-ps-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/monster-hunter-4-ultimate-ps-vita/shot0.png",
-      "https://archive.org/download/monster-hunter-4-ultimate-ps-vita/shot1.png"
     ]
   },
   {
@@ -15498,14 +15473,14 @@
     "v": "Alpha 0.1.0",
     "vd": "2026-09-06",
     "req": "NoNpDrm",
-    "sz": 2537554,
+    "sz": 2534795,
     "st": "Verified",
     "l": [
       {
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-vagachatvita/vagachatvita%20Alpha%200.1.0--a6bfec2bdf7307f0ac25ac45.vpk",
-        "sz": 2537554,
+        "sz": 2534795,
         "rec": true
       },
       {
@@ -15862,48 +15837,6 @@
       "https://archive.org/download/turbo-fast-psvita/Shot0.png",
       "https://archive.org/download/turbo-fast-psvita/shot1.png",
       "https://archive.org/download/turbo-fast-psvita/shot2.png"
-    ]
-  },
-  {
-    "id": "vitadeck",
-    "tid": "VITADECK1",
-    "n": "VitaDeck",
-    "d": "VitaDeck is a fast, modern game library and store interface for PlayStation Vita",
-    "ld": "VitaDeck is a high-performance game launcher and media library manager built natively for the PlayStation Vita in Rust using vita2d and vitasdk. It delivers a smooth, 60 FPS user experience modeled after the Steam Deck interface, automatically discovering installed titles, downloading high-resolution box art, and allowing custom game organization into playlists.",
-    "aids": [
-      "josephinoo"
-    ],
-    "cid": "utilities",
-    "sids": [
-      "system-information",
-      "installer",
-      "downloader",
-      "updater",
-      "launcher"
-    ],
-    "v": "00.00",
-    "vd": "2026-08-29",
-    "req": "- No Data",
-    "sz": 7654605,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/vita-deck/vita_deck%20v0.0.1.vpk",
-        "sz": 7654605,
-        "rec": true
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/josephinoo/vitaDeck"
-      }
-    ],
-    "ic": "https://archive.org/download/vita-deck/icon0.png",
-    "ss": [
-      "https://archive.org/download/vita-deck/Shot0.png",
-      "https://archive.org/download/vita-deck/Shot1.png"
     ]
   },
   {
@@ -16304,6 +16237,48 @@
     "ss": [
       "https://archive.org/download/soul-knight-psvita/shot0.png",
       "https://archive.org/download/soul-knight-psvita/shot1.png"
+    ]
+  },
+  {
+    "id": "vitadeck",
+    "tid": "VITADECK1",
+    "n": "VitaDeck",
+    "d": "VitaDeck is a fast, modern game library and store interface for PlayStation Vita",
+    "ld": "VitaDeck is a high-performance game launcher and media library manager built natively for the PlayStation Vita in Rust using vita2d and vitasdk. It delivers a smooth, 60 FPS user experience modeled after the Steam Deck interface, automatically discovering installed titles, downloading high-resolution box art, and allowing custom game organization into playlists.",
+    "aids": [
+      "josephinoo"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "system-information",
+      "installer",
+      "downloader",
+      "updater",
+      "launcher"
+    ],
+    "v": "0.0.1",
+    "vd": "2026-08-28",
+    "req": "- No Data",
+    "sz": 7637546,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://archive.org/download/vita-deck/vita_deck%20v0.0.1.vpk",
+        "sz": 7637546,
+        "rec": true
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/josephinoo/vitaDeck"
+      }
+    ],
+    "ic": "https://archive.org/download/vita-deck/icon0.png",
+    "ss": [
+      "https://archive.org/download/vita-deck/Shot0.png",
+      "https://archive.org/download/vita-deck/Shot1.png"
     ]
   },
   {
