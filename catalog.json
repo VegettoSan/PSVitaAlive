@@ -1067,9 +1067,9 @@
     "v": "1.0",
     "vd": "2026-11-28",
     "sz": 1547082,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/jill-ex/0ed85b48f4bb7b11479cd51b53a86593968fdb4d6acb0f59a22da38c665e0e79.png",
+    "ic": "https://archive.org/download/psvitaalive-jill-ex/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/jill-ex/6c7acb2984b16feca3c7faead50d68b40dde693200c469c190feb3a0a35f5b66.png"
+      "https://archive.org/download/psvitaalive-jill-ex/shot_01.png"
     ],
     "sn": "Orbit",
     "si": "gh:1451759736",
@@ -1084,7 +1084,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/JJXB/Jill-EX/releases/download/1.0/jill.vpk",
+        "u": "https://archive.org/download/psvitaalive-jill-ex/jill-ex%20v1.0.vpk",
         "rec": true
       }
     ]
@@ -11291,6 +11291,46 @@
     "ic": "https://archive.org/download/subway-surfers-ps-vita/icon0.png",
     "ss": [
       "https://archive.org/download/subway-surfers-ps-vita/shot0.png"
+    ]
+  },
+  {
+    "id": "ufo-40",
+    "tid": "UFOF00040",
+    "n": "UFO 40",
+    "d": "A UFO 50 tribute for the PS Vita, PC and the web: a pretend 1980s console whose cartridges play like their UFO 50 originals, with our own art, music and levels. C11 + SDL2.",
+    "ld": "for the PlayStation Vita, Windows and the web.",
+    "aids": [
+      "naniiic137"
+    ],
+    "cid": "games",
+    "sids": [
+      "game-collection"
+    ],
+    "req": "- You need a Vita running HENkaku / h-encore / Ensō with VitaShell.\n- USB: in VitaShell press SELECT to start USB mode, then copy the file to ux0:.",
+    "st": "Archive",
+    "v": "1.0.0",
+    "vd": "2026-10-27",
+    "sz": 5267991,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ufo-40/a5d68e233c3ecd2d8a363bef33a8b4e3ae7e2adcf4120c910e57d57d8b16ffe6.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ufo-40/737bedd6ca23fa2ef4c9bc9f4fe2a5808a123dbc19de9659846b488c8a86f935.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1386331563",
+    "su": "https://github.com/naniiic137/ufo-40",
+    "rp": "https://github.com/naniiic137/ufo-40/releases/tag/v1.0.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/naniiic137/ufo-40"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/naniiic137/ufo-40/releases/download/v1.0.0/ufo40.vpk",
+        "rec": true
+      }
     ]
   },
   {
