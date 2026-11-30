@@ -50,6 +50,7 @@ struct LocalInstallInfo {
     std::string installedVersion;
     uint32_t dataRevision = 0; // Last successful Game/Data Files install (0=not recorded)
     const char* installedMount = nullptr; // cached ux0/uma0/imc0/xmc0 for PSP/PS1 only
+    bool dataUpdateAvailable = false; // independent of the VPK version
 };
 
 class FullCatalogScreen {
@@ -596,7 +597,7 @@ private:
     void kickNextEssentialPluginInstall();
     void essentialPluginsTryAdvanceFromProgress(int outcome);
 
-    enum class PrimaryAction { None, InstallAll, Update, UpdateAll, Open, QueueStatus };
+    enum class PrimaryAction { None, InstallAll, Update, UpdateAll, UpdateData, Open, QueueStatus };
     /** Action is derived from the existing installed-release detector. */
     PrimaryAction primaryActionFor(const CatalogItem& item);
     int preferredVpkDownloadIndex(const CatalogItem& item) const;
@@ -887,6 +888,7 @@ private:
     int installAllFocus_ = 0;              // focus inside current wizard list / buttons
     int installAllItemIndex_ = -1;         // index into catalogView() when wizard opened
     bool installAllRevisionUpdate_ = false; // Confirm VPK + new Game/Data Files
+    bool installAllDataOnly_ = false; // No VPK or plugin reinstall
     bool installAllRevisionHasFiles_ = false;
     bool installAllRevisionFilesOk_ = false;
     std::vector<int> installAllOptions_;   // linkDetail indices for current pick phase

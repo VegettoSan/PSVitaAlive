@@ -4,7 +4,16 @@
 using psvitaalive::update::shouldUseInstallAllForUpdate;
 
 int main() {
-    // Version is unchanged: adding/increasing dr never advertises UPDATE.
+    using psvitaalive::update::hasIndependentDataUpdate;
+    assert(hasIndependentDataUpdate(true, 3, true, 2));
+    assert(!hasIndependentDataUpdate(true, 3, true, 0));
+    assert(!hasIndependentDataUpdate(true, 3, true, 3));
+    assert(!hasIndependentDataUpdate(true, 2, true, 3));
+    assert(!hasIndependentDataUpdate(false, 3, true, 2));
+    assert(!hasIndependentDataUpdate(true, 3, false, 2));
+    assert(!hasIndependentDataUpdate(true, 0, true, 2));
+
+    // Version unchanged: the grouped VPK update policy remains false.
     assert(!shouldUseInstallAllForUpdate(false, 1, true, 0));
     assert(!shouldUseInstallAllForUpdate(false, 2, true, 1));
     assert(!shouldUseInstallAllForUpdate(false, 2, true, 2));

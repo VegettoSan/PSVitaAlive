@@ -951,3 +951,6 @@ QUEUE_RESUME_ALL=Retomar tudo
 QUEUE_GLOBAL_PAUSED=Fila em pausa
 QUEUE_NETWORK_NOTE=A aguardar Internet. Retoma automática.
 QUEUE_PAUSE_AFTER_STEP=Pausa após a operação atual.
+DR_UPDATE_DATA_TITLE=ATUALIZAR DADOS
+DR_UPDATE_DATA_SUBTITLE=Instalar apenas os novos ficheiros de dados
+DR_UPDATE_DATA_CONFIRM=Apenas os dados serão atualizados; o VPK será mantido.

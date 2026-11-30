@@ -951,3 +951,6 @@ QUEUE_RESUME_ALL=Alles fortsetzen
 QUEUE_GLOBAL_PAUSED=Warteschlange pausiert
 QUEUE_NETWORK_NOTE=Warte auf Internet. Fortsetzung automatisch.
 QUEUE_PAUSE_AFTER_STEP=Pause nach aktuellem Vorgang.
+DR_UPDATE_DATA_TITLE=DATEN AKTUALISIEREN
+DR_UPDATE_DATA_SUBTITLE=Nur neue Spieldaten installieren
+DR_UPDATE_DATA_CONFIRM=Nur die Daten werden aktualisiert; die VPK bleibt erhalten.

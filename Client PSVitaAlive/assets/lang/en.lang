@@ -994,3 +994,6 @@ QUEUE_RESUME_ALL=Resume all
 QUEUE_GLOBAL_PAUSED=Queue paused
 QUEUE_NETWORK_NOTE=Waiting for Internet. Downloads resume automatically.
 QUEUE_PAUSE_AFTER_STEP=Pause after the current operation.
+DR_UPDATE_DATA_TITLE=UPDATE DATA
+DR_UPDATE_DATA_SUBTITLE=Install new Game/Data Files only
+DR_UPDATE_DATA_CONFIRM=Only the data files will be updated; the VPK is kept.

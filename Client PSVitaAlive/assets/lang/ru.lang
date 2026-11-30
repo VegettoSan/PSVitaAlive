@@ -951,3 +951,6 @@ QUEUE_RESUME_ALL=Продолжить все
 QUEUE_GLOBAL_PAUSED=Очередь на паузе
 QUEUE_NETWORK_NOTE=Ожидание Интернета. Возобновление автоматически.
 QUEUE_PAUSE_AFTER_STEP=Пауза после текущей операции.
+DR_UPDATE_DATA_TITLE=ОБНОВИТЬ ДАННЫЕ
+DR_UPDATE_DATA_SUBTITLE=Установить только новые файлы данных
+DR_UPDATE_DATA_CONFIRM=Обновляются только данные; VPK сохраняется.

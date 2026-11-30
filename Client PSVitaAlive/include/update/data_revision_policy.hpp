@@ -5,10 +5,15 @@
 namespace psvitaalive {
 namespace update {
 
-// A Game/Data Files revision only chooses HOW to apply an already-detected
-// VPK version update. Changing dr alone must never advertise a new update.
-// With an older/missing local dr, use the existing Install All flow to choose
-// one alternative per kind (VPK, Game Files, Data Files).
+// A known installed data revision can independently advertise a data-only update.
+// An absent receipt is not evidence of stale data. A VPK update retains the
+// existing Install All policy for an older or missing data revision.
+inline bool hasIndependentDataUpdate(bool installed, uint32_t catalogRevision,
+                                     bool hasDataLinks, uint32_t installedRevision) {
+    return installed && hasDataLinks && installedRevision > 0 &&
+           catalogRevision > installedRevision;
+}
+
 inline bool shouldUseInstallAllForUpdate(bool vpkUpdateAvailable,
                                          uint32_t catalogRevision,
                                          bool hasDataLinks,

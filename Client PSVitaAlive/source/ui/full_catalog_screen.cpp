@@ -4246,11 +4246,12 @@ bool FullCatalogScreen::itemMatchesCurrentFilter(const CatalogItem& item) {
                    state == LocalInstallState::UpdateAvailable ||
                    state == LocalInstallState::InstalledUnknown;
         }
-        case ContentFilter::Updates:
-            // Only a newer VPK version creates an update. A change to dr alone
-            // must not put an already-current app in the Updates filter.
-            return state_.catalog == CatalogType::Homebrew &&
-                   queryLocalInstall(item).state == LocalInstallState::UpdateAvailable;
+        case ContentFilter::Updates: {
+            if (state_.catalog != CatalogType::Homebrew) return false;
+            const auto local = queryLocalInstall(item);
+            return local.state == LocalInstallState::UpdateAvailable ||
+                   (local.dataUpdateAvailable && itemHasDataOrGameFiles(item));
+        }
         case ContentFilter::Unrecognized:
             return state_.catalog == CatalogType::Homebrew &&
                    queryLocalInstall(item).state == LocalInstallState::InstalledUnknown;
@@ -9052,6 +9053,9 @@ LocalInstallInfo readHomebrewInstallStatus(const std::string& tid,
             // succeeds. Migrate the previous .txt receipt if it exists.
             info.dataRevision = ::psvitaalive::update::InstalledReleaseTracker::
                 readDataRevision(tid, diskReceipt);
+            // The catalog validator requires a Game/Data link for nonzero dr.
+            info.dataUpdateAvailable = ::psvitaalive::update::hasIndependentDataUpdate(
+                info.state == LocalInstallState::Installed, dataRevision, true, info.dataRevision);
         }
     }
 
@@ -9351,7 +9355,7 @@ bool isInstallBadgeState(const LocalInstallInfo& info) {
 
 const char* installBadgeLabel(const LocalInstallInfo& info,
                               char* buffer, size_t size) {
-    const char* label = info.state == LocalInstallState::UpdateAvailable
+    const char* label = (info.state == LocalInstallState::UpdateAvailable || info.dataUpdateAvailable)
         ? ::psvitaalive::L(::psvitaalive::TextId::BadgeUpdate)
         : ::psvitaalive::L(::psvitaalive::TextId::BadgeInstalled);
     if (info.state != LocalInstallState::Installed || !info.installedMount)
@@ -9377,7 +9381,7 @@ void FullCatalogScreen::drawInstallBadge(int x, int y, const LocalInstallInfo& i
                                                int clipLeft, int clipTop, int clipRight, int clipBottom) {
     if (!isInstallBadgeState(info)) return;
 
-    const bool upd = (info.state == LocalInstallState::UpdateAvailable);
+    const bool upd = (info.state == LocalInstallState::UpdateAvailable || info.dataUpdateAvailable);
     const bool unk = (info.state == LocalInstallState::InstalledUnknown);
     char labelBuffer[128];
     const char* label = installBadgeLabel(info, labelBuffer, sizeof(labelBuffer));
@@ -9924,6 +9928,8 @@ void FullCatalogScreen::drawDetailLinks(const CatalogItem& it, int x, int y, int
             ?queueJobLabel(*queuedJobFor(it))
             :action==PrimaryAction::UpdateAll
             ?::psvitaalive::L("DR_UPDATE_ALL_TITLE")
+            :action==PrimaryAction::UpdateData
+            ?::psvitaalive::L("DR_UPDATE_DATA_TITLE")
             :action==PrimaryAction::Update
                 ?::psvitaalive::L(::psvitaalive::TextId::PrimaryUpdate)
             :action==PrimaryAction::Open
@@ -9933,6 +9939,8 @@ void FullCatalogScreen::drawDetailLinks(const CatalogItem& it, int x, int y, int
             ?::psvitaalive::L("QUEUE_VIEW")
             :action==PrimaryAction::UpdateAll
             ?::psvitaalive::L("DR_UPDATE_ALL_SUBTITLE")
+            :action==PrimaryAction::UpdateData
+            ?::psvitaalive::L("DR_UPDATE_DATA_SUBTITLE")
             :action==PrimaryAction::Update
                 ?::psvitaalive::L(::psvitaalive::TextId::PrimaryUpdateSubtitle)
             :action==PrimaryAction::Open
@@ -10152,7 +10160,7 @@ void FullCatalogScreen::drawDetailContent(const CatalogItem& it, int x, int y, i
     {
         const LocalInstallInfo li = queryLocalInstall(it);
         if (li.state == LocalInstallState::Installed || li.state == LocalInstallState::UpdateAvailable || li.state == LocalInstallState::InstalledUnknown) {
-            if (li.state == LocalInstallState::UpdateAvailable)
+            if (li.state == LocalInstallState::UpdateAvailable || li.dataUpdateAvailable)
                 installLine = ::psvitaalive::L(::psvitaalive::TextId::InstallStateUpdateAvailable);
             else if (li.state == LocalInstallState::InstalledUnknown)
                 installLine = ::psvitaalive::L(::psvitaalive::TextId::InstallStateInstalledUnknown);
@@ -10336,16 +10344,15 @@ FullCatalogScreen::PrimaryAction FullCatalogScreen::primaryActionFor(const Catal
     // Only Homebrew has this replacement; game catalogs retain Install All.
     if(state_.catalog==CatalogType::Homebrew&&!item.titleId.empty()){
         const LocalInstallInfo installed=queryLocalInstall(item);
-        // Only a detected VPK update can display UPDATE or UPDATE ALL.
-        // If the catalog added/raised dr on the *same* VPK version, keep OPEN.
-        // Once a later VPK update arrives, an older/missing dr triggers the
-        // existing Install All wizard (one chosen link per source category).
+        // VPK and known data revisions are independent; unknown dr alone
+        // never advertises an update. Keep the existing grouped VPK policy.
         if (installed.state == LocalInstallState::UpdateAvailable) {
             return ::psvitaalive::update::shouldUseInstallAllForUpdate(
                 true, item.dataRevision, itemHasDataOrGameFiles(item),
                 installed.dataRevision) ? PrimaryAction::UpdateAll
                                         : PrimaryAction::Update;
         }
+        if(installed.dataUpdateAvailable && itemHasDataOrGameFiles(item))return PrimaryAction::UpdateData;
         if(installed.state==LocalInstallState::Installed)return PrimaryAction::Open;
         // Never assert that InstalledUnknown is up-to-date.
     }
@@ -10378,7 +10385,8 @@ void FullCatalogScreen::activatePrimaryAction(const CatalogItem& item){
     switch(primaryActionFor(item)){
     case PrimaryAction::QueueStatus: if(const auto* j=queuedJobFor(item)) openQueue(j->id,true); return;
     case PrimaryAction::InstallAll:
-    case PrimaryAction::UpdateAll: openInstallAllWizard();return;
+    case PrimaryAction::UpdateAll:
+    case PrimaryAction::UpdateData: openInstallAllWizard();return;
     case PrimaryAction::Update:{
         const int idx=preferredVpkDownloadIndex(item);
         if(idx<0){
@@ -10464,7 +10472,9 @@ void FullCatalogScreen::openInstallAllWizard() {
         return;
     }
     if (!itemSupportsInstallAll(item)) return;
-    installAllRevisionUpdate_ = primaryActionFor(item) == PrimaryAction::UpdateAll;
+    const auto action = primaryActionFor(item);
+    installAllRevisionUpdate_ = action == PrimaryAction::UpdateAll;
+    installAllDataOnly_ = action == PrimaryAction::UpdateData;
     installAllItemIndex_ = i;
     installAllChosenDownload_ = -1;
     installAllChosenGameFiles_ = -1;
@@ -10539,6 +10549,7 @@ void FullCatalogScreen::closeInstallAllWizard(bool cancel) {
     installAllPluginInstalled_ = false;
     installAllItemIndex_ = -1;
     installAllRevisionUpdate_ = false;
+    installAllDataOnly_ = false;
     installAllRevisionHasFiles_ = false;
     installAllRevisionFilesOk_ = false;
     if (cancel) diagnostics::log("[UI] Install All wizard cancelled");
@@ -10554,7 +10565,7 @@ void FullCatalogScreen::installAllAdvancePick() {
 
     // After Confirm → resolve Download, then Game Files, then Data Files.
     // After a Pick* selection, continue from the next category.
-    bool needDownload = (installAllChosenDownload_ < 0);
+    bool needDownload = !installAllDataOnly_ && (installAllChosenDownload_ < 0);
     bool needGame = (installAllChosenGameFiles_ < 0);
     bool needData = (installAllChosenDataFiles_ < 0);
 
@@ -10611,7 +10622,7 @@ void FullCatalogScreen::installAllAdvancePick() {
     installAllPluginPickIndex_ = 0;
     for (size_t i = 0; i < item.linkDetails.size(); ++i) {
         const CatalogLink& link = item.linkDetails[i];
-        if (!isPluginTypeLink(link) || link.url.empty()) continue;
+        if (installAllDataOnly_ || !isPluginTypeLink(link) || link.url.empty()) continue;
         const bool installed = isPluginAlreadyInstalled(link);
         installAllPluginCandidates_.push_back(static_cast<int>(i));
         installAllPluginCandidateInstalled_.push_back(installed);
@@ -11480,13 +11491,15 @@ void FullCatalogScreen::drawInstallAllOverlay() {
     }
 
     if (installAllPhase_ == InstallAllPhase::Confirm) {
-        const bool dataUpdate = installAllRevisionUpdate_;
-        const char* heading = dataUpdate ? ::psvitaalive::L("DR_UPDATE_ALL_TITLE")
+        const bool dataUpdate = installAllRevisionUpdate_ || installAllDataOnly_;
+        const char* heading = installAllDataOnly_ ? ::psvitaalive::L("DR_UPDATE_DATA_TITLE")
+                            : dataUpdate ? ::psvitaalive::L("DR_UPDATE_ALL_TITLE")
                                          : ::psvitaalive::L(::psvitaalive::TextId::InstallAll);
         ::psvitaalive::ui::uiDrawText(&font_, ox + 28, oy + 42, ACCENT, 1.22f, heading);
         ::psvitaalive::ui::uiDrawText(&font_, ox + 28, oy + 82, WHITE, 0.96f, ellipsize(item.name, 36).c_str());
         const char* lines[] = {
             dataUpdate ? ::psvitaalive::L("DR_UPDATE_CONFIRM1") : ::psvitaalive::L(::psvitaalive::TextId::InstallAllConfirm1),
+            installAllDataOnly_ ? ::psvitaalive::L("DR_UPDATE_DATA_CONFIRM") :
             dataUpdate ? ::psvitaalive::L("DR_UPDATE_CONFIRM2") : ::psvitaalive::L(::psvitaalive::TextId::InstallAllConfirm2),
             dataUpdate ? ::psvitaalive::L("DR_UPDATE_CONFIRM3") : ::psvitaalive::L(::psvitaalive::TextId::InstallAllConfirm3),
             dataUpdate ? ::psvitaalive::L("DR_UPDATE_CONFIRM4") : ::psvitaalive::L(::psvitaalive::TextId::InstallAllConfirm4),
