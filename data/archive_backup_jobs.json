@@ -1,18 +1,6 @@
 {
   "schema_version": 1,
   "inflight": {
-    "zenonia-4-vita": {
-      "version": "1.2.0",
-      "source_url": "https://github.com/MetalSyntax/Zenonia4-psvita-port/releases/download/1.2.0/zenonia_4_pace.vpk",
-      "archive_identifier": "psvitaalive-zenonia-4-vita",
-      "filename": "zenonia-4-vita v1.2.0.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-11-30T01:14:36+00:00",
-      "size_bytes": 1689263,
-      "title_id": "PSVZ00004",
-      "sha256": "ffbf648163e03eb43352e5ba92054bb352fbf3b7117fbe09635d7905c616af41",
-      "md5": "4b9e210c5579f833ee7e7c891c2f806c"
-    },
     "monster-hunter-4-ultimate": {
       "version": "0.4.8-beta",
       "source_url": "https://github.com/SaNch0sE/azahar-vita-mh4u/releases/download/0.4.8-beta/Azahar-MH4U-0.4.8-beta.vpk",
