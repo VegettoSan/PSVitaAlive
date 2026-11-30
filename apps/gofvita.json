@@ -7,12 +7,9 @@
   "aids": [
     "alberwood"
   ],
-  "cid": "plugins",
+  "cid": "ports",
   "sids": [
-    "overclock",
-    "performance",
-    "audio",
-    "input"
+    "other"
   ],
   "req": "- You must provide your own copy of the IPA (ux0:data/gof/GalaxyOnFire.ipa); it is not included.\n- Nothing else is required: no other plugin, no overclocking tool (the game sets\n- the clocks itself) and no patched files. Install kubridge by copying\n- You also need some free space in ux0: (at least 150 MB) for the IPA and the\n- Extra languages: place a <name>.lang file in ux0:data/gof/lang (same format",
   "st": "Archive",

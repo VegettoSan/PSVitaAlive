@@ -7,9 +7,9 @@
   "aids": [
     "orenatobr"
   ],
-  "cid": "system",
+  "cid": "customization",
   "sids": [
-    "firmware"
+    "livearea"
   ],
   "req": "- You need a Vita with custom firmware that allows unsafe homebrew.\n- The release ships the author's lists as defaults (data/order.txt, data/psp-order.txt). To use your own, copy them to ux0:data/HomeTidy/ and edit:\n- To undo a reorder: copy backup/app.db.orig (or .last) over ur0:shell/db/app.db with VitaShell, then restart.\n- Renamed from VitaTidy in 1.0.4. The title id is unchanged, so installing the new VPK updates the old app in place. On first launch the app moves ux0:data/VitaTidy to ux0:data/HomeTidy, keeping your backups and original icons.",
   "st": "Archive",

@@ -9,7 +9,7 @@
   ],
   "cid": "ports",
   "sids": [
-    "other"
+    "rpg"
   ],
   "req": "- Install kubridge.skprx if you don't already have it (checked explicitly\n- original ILLUSIA Android APK and copy it to ux0:data/illusia/assets/.\n- time it opens). It needs the translation pack illusia_vita_traduccion_ES_PT.zip extracted to the root of ux0:; it\n- Extract the assets/ folder from the original APK and copy it to ux0:data/illusia/assets/.\n- Game files are never distributed. You always need your own legally obtained copy of the game.",
   "st": "Archive",

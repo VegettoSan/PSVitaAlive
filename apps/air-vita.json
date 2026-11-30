@@ -7,10 +7,9 @@
   "aids": [
     "hide1983"
   ],
-  "cid": "plugins",
+  "cid": "networking",
   "sids": [
-    "input",
-    "display"
+    "streaming"
   ],
   "req": "- By hand: install AirVita.vpk with VitaShell, and replace ur0:tai/vita_ns_controller.skprx. Then restart the Vita.",
   "st": "Archive",

@@ -9,7 +9,7 @@
   ],
   "cid": "ports",
   "sids": [
-    "other"
+    "rpg"
   ],
   "req": "- inotia4-translation-es-pt.zip — Spanish and Portuguese translation pack (only the translated texts plus their string indices; no original game text). It is turned into memorytext_es.dat / memorytext_pt.dat from your own copy of the game.\n- Enso 3.60/3.65, kubridge in ur0:tai/config.txt (KERNEL section), and libshacccg.suprx in ur0:data/.\n- Game files: a decrypted Inotia 4 1.0.3 IPA. With Python 3 (lzma, capstone), clone the repo, extract Payload/Inotia4_global.app/ and run:\n- Copy ux0_data/inotia4ios/ to ux0:data/inotia4ios/ on the Vita (app bundle, rebase.bin, binds.bin, controls.txt).\n- Game Files: a decrypted Inotia 4 1.0.3 IPA (Inotia4_global, cryptid 0). On a PC with Python 3 (with the lzma module, + capstone), clone this repo, extract Payload/Inotia4_global.app/ and run:\n- Copy to the Vita (ux0:data/inotia4ios/):\n- This software does NOT contain original game code, binaries, copyrighted graphics, or game assets. The authors do not promote or condone piracy in any way. To play, you must provide your own legally obtained, decrypted copy of the iOS .ipa.\n- Game files are never distributed. You always need your own legally obtained copy of the game.",
   "st": "Archive",

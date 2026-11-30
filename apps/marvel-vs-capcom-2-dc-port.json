@@ -10,7 +10,6 @@
   "cid": "ports",
   "sids": [
     "arcade",
-    "strategy",
     "source-port"
   ],
   "v": "1.0.1",

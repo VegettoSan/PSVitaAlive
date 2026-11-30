@@ -19,7 +19,7 @@ QUEUE = "https://raw.githubusercontent.com/VegettoSan/PsVita-Homebrews-New-Relea
 RECEIPTS = Path("data/orbit_imports")
 CURSOR = Path("data/orbit_import_cursor.json")
 # Orbit V8: do not publish a queued classification from an older revision.
-MIN_CLASSIFIER_REVISION = 10
+MIN_CLASSIFIER_REVISION = 11
 
 
 def require(ok, message):

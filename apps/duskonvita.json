@@ -9,7 +9,8 @@
   ],
   "cid": "ports",
   "sids": [
-    "fps"
+    "action",
+    "adventure"
   ],
   "req": "- to the PS Vita, built on Dusklight. No game data is included: you need your own dump of the\n- No game data in here. You bring your own legally obtained copy of the game.\n- Copy your disc image into ux0:data/twilight-vita/ (the game creates the folder the first time",
   "st": "Archive",

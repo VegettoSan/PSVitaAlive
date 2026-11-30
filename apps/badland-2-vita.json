@@ -9,7 +9,7 @@
   ],
   "cid": "ports",
   "sids": [
-    "other"
+    "platformer"
   ],
   "req": "- Ensure you have kubridge.skprx, fd_fix.skprx, and libshacccg.suprx installed on your system.\n- Copy everything to ux0:data/badland2/:\n- Updating from v1.1: just install the new VPK; your ux0:data/badland2/ files stay as they are.\n- Make sure your PS Vita is running HENkaku / Enso on firmware 3.60 or 3.65 and has these plugins:\n- Game files are never distributed. You always need your own legally obtained copy of the game.",
   "st": "Archive",

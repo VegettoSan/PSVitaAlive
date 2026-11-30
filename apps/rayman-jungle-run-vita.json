@@ -9,7 +9,7 @@
   ],
   "cid": "ports",
   "sids": [
-    "other"
+    "platformer"
   ],
   "req": "- Same plugins as before (kubridge, fd_fix, libshacccg).\n- For trophies: NoTrpDrm (https://github.com/Rinnegatamante/NoTrpDrm/releases) under main in ur0:tai/config.txt, then reboot. Without it the game still runs normally, just without trophies.\n- Make sure your PS Vita is running Henkaku / Enso on firmware 3.60 or 3.65 and has the following plugins installed:\n- Copy the extracted files to your PS Vita storage under ux0:data/raymanjunglerun/:\n- This software does NOT contain original game code, binaries, copyrighted graphics, or game assets. The authors do not promote or condone piracy in any way. To play, you must provide your own legally obtained copy of the game in the form of an .apk file.\n- Game files are never distributed. You always need your own legally obtained copy of the game.",
   "st": "Archive",
