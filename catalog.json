@@ -298,9 +298,9 @@
     "v": "00.02",
     "vd": "2026-11-29",
     "sz": 2342617,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/minerdigdeep-vita/1ce21a5ea137786e195a1971e96ed6036e6047b6cc0dda56b64c24c077d7a8c6.png",
+    "ic": "https://archive.org/download/psvitaalive-minerdigdeep-vita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/minerdigdeep-vita/738c2b4f1ea7d4f0c73a4e3e6bf30020d67d8918070d2ce4d0d1435b239cfb1f.png"
+      "https://archive.org/download/psvitaalive-minerdigdeep-vita/shot_01.png"
     ],
     "sn": "Orbit",
     "si": "gh:1475947844",
@@ -315,7 +315,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/vitaslop/MinerDigDeep-Vita/releases/download/v00.02/MinerDigDeepVita-00.02.vpk",
+        "u": "https://archive.org/download/psvitaalive-minerdigdeep-vita/minerdigdeep-vita%20v00.02.vpk",
         "rec": true
       }
     ]
@@ -445,10 +445,10 @@
     "v": "1.0",
     "vd": "2026-11-29",
     "sz": 1940302,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nba-jam-hd/80b3da22b30d23f141106beafbb9feb33ef7560d6886c59e0a6a17c50a997364.png",
+    "ic": "https://archive.org/download/psvitaalive-nba-jam-hd/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nba-jam-hd/345826d6e5e3d89d5e516f0349e3cd11d1afe4f56a9fe52951c0b39b95b55f15.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nba-jam-hd/8c0a8f5d3018252a8d79a9014ae2733f84a9a4ad46a1feebafb26c0eb6429da8.png"
+      "https://archive.org/download/psvitaalive-nba-jam-hd/shot_01.png",
+      "https://archive.org/download/psvitaalive-nba-jam-hd/shot_02.png"
     ],
     "sn": "Orbit",
     "si": "gh:1476418641",
@@ -463,7 +463,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/gmejia11/nba-jam-hd/releases/download/v1.0/NBA-JAM-HD-v1.0.vpk",
+        "u": "https://archive.org/download/psvitaalive-nba-jam-hd/nba-jam-hd%20v1.0.vpk",
         "rec": true
       }
     ]
@@ -583,7 +583,7 @@
     ],
     "req": "- ⚠️ This repository contains no game files. You need your own legal copy\n- On the Vita (HENkaku / Ensō, with VitaShell):\n- kubridge (https://github.com/bythos14/kubridge/releases): kubridge.skprx,\n- added to the KERNEL section of ur0:tai/config.txt\n- firmware, for example with ShaRKBR33D) in ur0:data/libshacccg.suprx\n- (or ur0:data/external/libshacccg.suprx)\n- main.103.com.polarbit.RecklessRacing2.obb, the game data file\n- \"kubridge.skprx is not installed\": install kubridge and restart the Vita.",
     "st": "Archive",
-    "v": "PK",
+    "v": "VPK",
     "vd": "2026-11-29",
     "sz": 2409924,
     "ic": "https://archive.org/download/psvitaalive-reckless-racing-2-android-port-for-psvita/icon0.png",
@@ -1008,7 +1008,7 @@
     ],
     "req": "- Copy the VPK to the memory card and install it with VitaShell (X).\n- Add your own game data: unpack the Clone Home jar and copy RP1, RP2 and RP3 into ux0:data/CloneHome/data/. A .jar is a zip, so any unarchiver can read it.\n- Requires a Vita on 3.60–3.74 with HENkaku/Enso.",
     "st": "Archive",
-    "v": "ita-v1.0.0",
+    "v": "1.0.0",
     "vd": "2026-11-28",
     "sz": 2686211,
     "ic": "https://archive.org/download/psvitaalive-ratchet-clankclonevita/icon0.png",
@@ -9632,6 +9632,57 @@
     ]
   },
   {
+    "id": "scratch-everywhere",
+    "tid": "NTXS00053",
+    "n": "Scratch Everywhere!",
+    "d": "Custom Scratch Runtime made in C++.",
+    "ld": "A work-in-progress runtime made in C++ aimed to bring most Scratch 3 projects over to 6-8th-generation console and handheld platforms (and more).",
+    "aids": [
+      "dogo6647",
+      "natexs"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "other"
+    ],
+    "v": "1.3",
+    "vd": "2026-11-01",
+    "req": "Not specified",
+    "sz": 11553368,
+    "st": "Legacy",
+    "ic": "https://archive.org/download/psvitaalive-scratch-everywhere/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-scratch-everywhere/shot_01.png",
+      "https://archive.org/download/psvitaalive-scratch-everywhere/shot_02.png",
+      "https://archive.org/download/psvitaalive-scratch-everywhere/shot_03.png",
+      "https://archive.org/download/psvitaalive-scratch-everywhere/shot_04.png",
+      "https://archive.org/download/psvitaalive-scratch-everywhere/shot_05.png"
+    ],
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/ScratchEverywhere/ScratchEverywhere/releases/download/1.3/scratch-vita.vpk",
+        "rec": true
+      },
+      {
+        "t": "Official Website",
+        "n": "Release Page",
+        "u": "https://github.com/ScratchEverywhere/ScratchEverywhere/releases"
+      },
+      {
+        "t": "Repository",
+        "n": "Repositorio",
+        "u": "https://github.com/ScratchEverywhere/ScratchEverywhere"
+      }
+    ],
+    "sn": "VitaHomebrewDB",
+    "si": "1320",
+    "su": "https://github.com/ScratchEverywhere/ScratchEverywhere",
+    "rp": "https://github.com/ScratchEverywhere/ScratchEverywhere/releases",
+    "ua": "2026-08-13T15:34:48.353682+00:00"
+  },
+  {
     "id": "vitarps5",
     "tid": "VRPS50001",
     "n": "VitaRPS5",
@@ -12774,6 +12825,58 @@
     ]
   },
   {
+    "id": "scummvm",
+    "tid": "VSCU00001",
+    "n": "ScummVM",
+    "d": "Maniac Mansion Virtual Machine emulator.",
+    "ld": "This download is the latest stable release. ScummVM is a program which allows you to run certain classic graphical point-and-click adventure games, provided you already have their data files.\nScummVM supports many adventure games, including LucasArts SCUMM games (such as Monkey Island 1-3, Day of the Tentacle, Sam & Max, ...), many of Sierra's AGI and SCI games (such as King's Quest 1-6, Space Quest 1-5, ...), Discworld 1 and 2, Simon the Sorcerer 1 and 2, Beneath A Steel Sky, Lure of the Temptress, Broken Sword 1 and 2, Flight of the Amazon Queen, Gobliiins 1-3, The Legend of Kyrandia 1-3, many of Humongous Entertainment's children's SCUMM games (including Freddi Fish and Putt Putt games) and many more.\n\nNote: this download is hosted on an external server, not GitHub, and may stop working if that server goes down or changes without the catalog knowing.",
+    "aids": [
+      "scummvm-team",
+      "cpasjuste",
+      "rsn8887"
+    ],
+    "cid": "emulators",
+    "sids": [
+      "other"
+    ],
+    "v": "2026.4.0",
+    "vd": "2026-10-11",
+    "req": "Not specified",
+    "sz": 156355385,
+    "st": "Legacy",
+    "ic": "https://archive.org/download/psvitaalive-scummvm/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-scummvm/shot_01.png",
+      "https://archive.org/download/psvitaalive-scummvm/shot_02.png",
+      "https://archive.org/download/psvitaalive-scummvm/shot_03.png",
+      "https://archive.org/download/psvitaalive-scummvm/shot_04.png",
+      "https://archive.org/download/psvitaalive-scummvm/shot_05.png"
+    ],
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://downloads.scummvm.org/frs/scummvm/2026.4.0/scummvm-2026.4.0-vita.vpk",
+        "rec": true
+      },
+      {
+        "t": "Official Website",
+        "n": "Official Website",
+        "u": "https://wiki.scummvm.org/index.php?title=PlayStation_Vita"
+      },
+      {
+        "t": "Repository",
+        "n": "Repositorio",
+        "u": "https://github.com/scummvm/scummvm"
+      }
+    ],
+    "sn": "VitaHomebrewDB",
+    "si": "585",
+    "su": "https://github.com/scummvm/scummvm",
+    "rp": "https://wiki.scummvm.org/index.php?title=PlayStation_Vita",
+    "ua": "2026-08-13T15:34:48.336636+00:00"
+  },
+  {
     "id": "retroflow-launcher",
     "tid": "RETROFLOW",
     "n": "RetroFlow Launcher",
@@ -13850,7 +13953,7 @@
     ],
     "req": "- The Vita needs homebrew support, VitaShell, the kubridge kernel plugin and\n- ur0:data/libshacccg.suprx. The data preparation script requires Python 3.9+\n- Copy dist/data/amazingalex/ to ux0:data/amazingalex/ on the Vita. The\n- result must contain ux0:data/amazingalex/libamazingalex.so and",
     "st": "Archive",
-    "v": "pk",
+    "v": "vpk",
     "vd": "2026-10-04",
     "sz": 2319858,
     "ic": "https://archive.org/download/psvitaalive-amazing-alex-vita/icon0.png",
@@ -17250,7 +17353,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Cpasjuste/pemu/releases/download/v7.2/pfbneo.vpk",
+        "u": "https://archive.org/download/psvitaalive-pfbn/pfbn%20v7.2.vpk",
         "rec": true
       },
       {
@@ -17302,7 +17405,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Cpasjuste/pemu/releases/download/v7.2/pnes.vpk",
+        "u": "https://archive.org/download/psvitaalive-pnes/pnes%20v7.2.vpk",
         "rec": true
       },
       {
@@ -17353,7 +17456,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Cpasjuste/pemu/releases/download/v7.2/pgen.vpk",
+        "u": "https://archive.org/download/psvitaalive-pgen/pgen%20v7.2.vpk",
         "rec": true
       },
       {
@@ -17405,7 +17508,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Cpasjuste/pemu/releases/download/v7.2/psnes.vpk",
+        "u": "https://archive.org/download/psvitaalive-psnes/psnes%20v7.2.vpk",
         "rec": true
       },
       {
@@ -20755,58 +20858,6 @@
     "ua": "2026-08-13T15:34:48.335274+00:00"
   },
   {
-    "id": "scummvm",
-    "tid": "VSCU00001",
-    "n": "ScummVM",
-    "d": "Maniac Mansion Virtual Machine emulator.",
-    "ld": "This download is the latest stable release. ScummVM is a program which allows you to run certain classic graphical point-and-click adventure games, provided you already have their data files.\nScummVM supports many adventure games, including LucasArts SCUMM games (such as Monkey Island 1-3, Day of the Tentacle, Sam & Max, ...), many of Sierra's AGI and SCI games (such as King's Quest 1-6, Space Quest 1-5, ...), Discworld 1 and 2, Simon the Sorcerer 1 and 2, Beneath A Steel Sky, Lure of the Temptress, Broken Sword 1 and 2, Flight of the Amazon Queen, Gobliiins 1-3, The Legend of Kyrandia 1-3, many of Humongous Entertainment's children's SCUMM games (including Freddi Fish and Putt Putt games) and many more.\n\nNote: this download is hosted on an external server, not GitHub, and may stop working if that server goes down or changes without the catalog knowing.",
-    "aids": [
-      "scummvm-team",
-      "cpasjuste",
-      "rsn8887"
-    ],
-    "cid": "emulators",
-    "sids": [
-      "other"
-    ],
-    "v": "2026.3.0",
-    "vd": "2026-06-20",
-    "req": "Not specified",
-    "sz": 129889683,
-    "st": "Legacy",
-    "ic": "https://archive.org/download/psvitaalive-scummvm/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-scummvm/shot_01.png",
-      "https://archive.org/download/psvitaalive-scummvm/shot_02.png",
-      "https://archive.org/download/psvitaalive-scummvm/shot_03.png",
-      "https://archive.org/download/psvitaalive-scummvm/shot_04.png",
-      "https://archive.org/download/psvitaalive-scummvm/shot_05.png"
-    ],
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-scummvm/scummvm.vpk",
-        "rec": true
-      },
-      {
-        "t": "Official Website",
-        "n": "Official Website",
-        "u": "https://wiki.scummvm.org/index.php?title=PlayStation_Vita"
-      },
-      {
-        "t": "Repository",
-        "n": "Repositorio",
-        "u": "https://github.com/scummvm/scummvm"
-      }
-    ],
-    "sn": "VitaHomebrewDB",
-    "si": "585",
-    "su": "https://github.com/scummvm/scummvm",
-    "rp": "https://wiki.scummvm.org/index.php?title=PlayStation_Vita",
-    "ua": "2026-08-13T15:34:48.336636+00:00"
-  },
-  {
     "id": "vitaimmich",
     "tid": "VIMM00001",
     "n": "vitaImmich",
@@ -21169,7 +21220,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/blastrock/pkgj/releases/download/v0.61-test0/pkgj.vpk",
+        "u": "https://archive.org/download/psvitaalive-pkgj/pkgj%20v0.61-test0.vpk",
         "rec": true
       },
       {
@@ -22420,57 +22471,6 @@
     "su": "https://github.com/c0nduitra1n/QuantimmumChess",
     "rp": "https://github.com/c0nduitra1n/QuantimmumChess/releases",
     "ua": "2026-08-13T15:34:48.352758+00:00"
-  },
-  {
-    "id": "scratch-everywhere",
-    "tid": "NTXS00053",
-    "n": "Scratch Everywhere!",
-    "d": "Custom Scratch Runtime made in C++.",
-    "ld": "A work-in-progress runtime made in C++ aimed to bring most Scratch 3 projects over to 6-8th-generation console and handheld platforms (and more).",
-    "aids": [
-      "dogo6647",
-      "natexs"
-    ],
-    "cid": "utilities",
-    "sids": [
-      "other"
-    ],
-    "v": "Beta Build 40",
-    "vd": "2026-04-26",
-    "req": "Not specified",
-    "sz": 4188074,
-    "st": "Legacy",
-    "ic": "https://archive.org/download/psvitaalive-scratch-everywhere/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-scratch-everywhere/shot_01.png",
-      "https://archive.org/download/psvitaalive-scratch-everywhere/shot_02.png",
-      "https://archive.org/download/psvitaalive-scratch-everywhere/shot_03.png",
-      "https://archive.org/download/psvitaalive-scratch-everywhere/shot_04.png",
-      "https://archive.org/download/psvitaalive-scratch-everywhere/shot_05.png"
-    ],
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-scratch-everywhere/scratch-everywhere.vpk",
-        "rec": true
-      },
-      {
-        "t": "Official Website",
-        "n": "Release Page",
-        "u": "https://github.com/ScratchEverywhere/ScratchEverywhere/releases"
-      },
-      {
-        "t": "Repository",
-        "n": "Repositorio",
-        "u": "https://github.com/ScratchEverywhere/ScratchEverywhere"
-      }
-    ],
-    "sn": "VitaHomebrewDB",
-    "si": "1320",
-    "su": "https://github.com/ScratchEverywhere/ScratchEverywhere",
-    "rp": "https://github.com/ScratchEverywhere/ScratchEverywhere/releases",
-    "ua": "2026-08-13T15:34:48.353682+00:00"
   },
   {
     "id": "wiliwili",
