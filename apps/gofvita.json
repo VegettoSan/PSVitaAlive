@@ -19,10 +19,10 @@
   "v": "01.00",
   "vd": "2026-11-29",
   "sz": 2595110,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gofvita/026d4d55e5ec4e99be51c86063ac5a03896620b5f5dd9c18523479e1b10be47b.png",
+  "ic": "https://archive.org/download/psvitaalive-gofvita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gofvita/4a3200296fcfe471c04137df38fea123a6f1845e6d5d2f08770a87f36b84b31c.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gofvita/bf6ad4bf75be31ba0a0e354a3b17d5288bcad65efd097b8f83a8ddcbe7a12520.png"
+    "https://archive.org/download/psvitaalive-gofvita/shot_01.png",
+    "https://archive.org/download/psvitaalive-gofvita/shot_02.png"
   ],
   "sn": "Orbit",
   "si": "gh:1431002774",
@@ -37,7 +37,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/Alberwood/gofvita/releases/download/v01.00/Galaxy.on.Fire.vpk",
+      "u": "https://archive.org/download/psvitaalive-gofvita/gofvita%20v01.00.vpk",
       "rec": true
     }
   ]
