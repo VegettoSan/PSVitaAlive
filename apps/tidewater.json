@@ -16,9 +16,9 @@
   "v": "0.12.1",
   "vd": "2026-11-27",
   "sz": 3759112,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/tidewater/cd0fab13980ee429f9244f8f9f61ea66192507772e30e84813175c84cecf6008.png",
+  "ic": "https://archive.org/download/psvitaalive-tidewater/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/tidewater/cd0fab13980ee429f9244f8f9f61ea66192507772e30e84813175c84cecf6008.png"
+    "https://archive.org/download/psvitaalive-tidewater/icon0.png"
   ],
   "sn": "Orbit",
   "si": "gh:1428668251",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/nlwstein/tidewater/releases/download/v0.12.1/tidewater-0.12.1-vita.vpk",
+      "u": "https://archive.org/download/psvitaalive-tidewater/tidewater%20v0.12.1.vpk",
       "rec": true
     }
   ]
