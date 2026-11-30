@@ -2148,7 +2148,7 @@ void FullCatalogScreen::drawDiscordChip() {
     // Geometry matches the existing footer hitbox.
     const int panelX = SCREEN_W - UX0_FOOTER_PANEL_W - 6;
     const int chipW = 100, reportW = 100, chipH = FOOTER_H - 8;
-    const int chipX = panelX - QUEUE_CHIP_RESERVE - (updateCount()?QUEUE_CHIP_RESERVE:0) - reportW - 8 - chipW - 8;
+    const int chipX = panelX - QUEUE_CHIP_RESERVE - (updateChipVisible()?QUEUE_CHIP_RESERVE:0) - reportW - 8 - chipW - 8;
     const int chipY = SCREEN_H - FOOTER_H + 4;
     if (!font_) return;
     // Discord's palette remains fixed regardless of the UI color theme.
@@ -2267,7 +2267,7 @@ void FullCatalogScreen::drawReportChip() {
     const int panelX = SCREEN_W - panelW - 6;
     const int chipW = 100;
     const int chipH = FOOTER_H - 8;
-    const int chipX = panelX - QUEUE_CHIP_RESERVE - (updateCount()?QUEUE_CHIP_RESERVE:0) - chipW - 8;
+    const int chipX = panelX - QUEUE_CHIP_RESERVE - (updateChipVisible()?QUEUE_CHIP_RESERVE:0) - chipW - 8;
     const int chipY = SCREEN_H - FOOTER_H + 4;
     if (!font_) return;
 
@@ -6377,7 +6377,7 @@ void FullCatalogScreen::handleTouch() {
         return; // consume other touches while modal is open
     }
 
-    if (updateCount() && hit(x,y,SCREEN_W-UX0_FOOTER_PANEL_W-6-2*QUEUE_CHIP_RESERVE,SCREEN_H-FOOTER_H+4,QUEUE_CHIP_W,FOOTER_H-8)) { openUpdateCenter(); return; }
+    if (updateChipVisible() && hit(x,y,SCREEN_W-UX0_FOOTER_PANEL_W-6-2*QUEUE_CHIP_RESERVE,SCREEN_H-FOOTER_H+4,QUEUE_CHIP_W,FOOTER_H-8)) { openUpdateCenter(); return; }
     if (hit(x,y,SCREEN_W-UX0_FOOTER_PANEL_W-6-QUEUE_CHIP_RESERVE,SCREEN_H-FOOTER_H+4,QUEUE_CHIP_W,FOOTER_H-8)) { openQueue(); return; }
     // UX0 capacity card is also the Storage Management entry point.
     if (hit(x, y, SCREEN_W - UX0_FOOTER_PANEL_W - 6,
@@ -6393,7 +6393,7 @@ void FullCatalogScreen::handleTouch() {
         const int reportW = 100;
         const int newsW = 100;
         const int chipH = FOOTER_H - 8;
-        const int reportX = panelX - QUEUE_CHIP_RESERVE - (updateCount()?QUEUE_CHIP_RESERVE:0) - reportW - 8;
+        const int reportX = panelX - QUEUE_CHIP_RESERVE - (updateChipVisible()?QUEUE_CHIP_RESERVE:0) - reportW - 8;
         const int newsX = reportX - newsW - 8;
         const int chipY = SCREEN_H - FOOTER_H + 4;
         if (hit(x, y, newsX, chipY, newsW, chipH)) {
@@ -7371,7 +7371,7 @@ void FullCatalogScreen::drawSettings() {
 }
 
 bool FullCatalogScreen::chromeNavigationAvailable() const {
-    return !queueVisible_ && (state_.mode == UiMode::FULL_CATALOG || state_.mode == UiMode::SPLIT_DETAIL)
+    return !queueVisible_ && !updateCenterVisible_ && (state_.mode == UiMode::FULL_CATALOG || state_.mode == UiMode::SPLIT_DETAIL)
         && !startupCatalogInputPending_ && !catalogLoading_ && catalogSplashAlpha_ <= 0.01f
         && !installProgressActive_ && !selfUpdateBusy_.load() && !gProtectionActive
         && !newsVisible_ && !themeSetupVisible_ && !keyboard_.active()
@@ -7412,7 +7412,7 @@ bool FullCatalogScreen::handleChromeNavigation(uint32_t pressed, uint32_t nav,
     const bool clear = !searchQuery_.empty();
     const int tabs = static_cast<int>(CatalogType::Count);
     const int activeTab = static_cast<int>(state_.catalog);
-    navigationFocus_.normalize(clear, filters, tabs, updateCount()>0);
+    navigationFocus_.normalize(clear, filters, tabs, updateChipVisible());
     if (pressed & SCE_CTRL_START) {
         navigationFocus_.controller();
         navigationFocus_.cycle();
@@ -7463,7 +7463,7 @@ bool FullCatalogScreen::handleChromeNavigation(uint32_t pressed, uint32_t nav,
             else if (navigationFocus_.index == 1) openReportConfirm();
             else if (navigationFocus_.index == 2) openQueue();
             else if (navigationFocus_.index == 3) openStorageMenu();
-            else if (navigationFocus_.index == 4 && updateCount()) openUpdateCenter();
+            else if (navigationFocus_.index == 4 && updateChipVisible()) openUpdateCenter();
             break;
         case FocusZone::Catalog: break;
         }
@@ -7473,13 +7473,13 @@ bool FullCatalogScreen::handleChromeNavigation(uint32_t pressed, uint32_t nav,
     }
     // Fresh Up/Down only between zones; left/right can repeat within a row.
     if (nav & SCE_CTRL_LEFT)
-        navigationFocus_.move(FocusDirection::Left, clear, filters, activeTab, tabs, updateCount()>0);
+        navigationFocus_.move(FocusDirection::Left, clear, filters, activeTab, tabs, updateChipVisible());
     else if (nav & SCE_CTRL_RIGHT)
-        navigationFocus_.move(FocusDirection::Right, clear, filters, activeTab, tabs, updateCount()>0);
+        navigationFocus_.move(FocusDirection::Right, clear, filters, activeTab, tabs, updateChipVisible());
     else if (direct & SCE_CTRL_UP)
-        navigationFocus_.move(FocusDirection::Up, clear, filters, activeTab, tabs, updateCount()>0);
+        navigationFocus_.move(FocusDirection::Up, clear, filters, activeTab, tabs, updateChipVisible());
     else if (direct & SCE_CTRL_DOWN)
-        navigationFocus_.move(FocusDirection::Down, clear, filters, activeTab, tabs, updateCount()>0);
+        navigationFocus_.move(FocusDirection::Down, clear, filters, activeTab, tabs, updateChipVisible());
     return true;
 }
 
@@ -8284,9 +8284,26 @@ void FullCatalogScreen::drawHistoryIcon(size_t index,int x,int y,int size) {
     vita2d_draw_rectangle(cx-unit,cy+unit,2*unit,unit,DIM);
     vita2d_draw_rectangle(cx-2*unit,cy+2*unit,4*unit,unit/2+1,DIM);
 }
+void FullCatalogScreen::prepareUpdateIcons() {
+    if(!imageCache_ || updateTouchDown_ || !deferredFreeTextures_.empty() ||
+       sceKernelGetProcessTimeWide()<imageWorkResumeAfterUs_)return;
+    // Identical residency rule to the queue: only three visible app icons,
+    // one existing LRU, one decode/upload per frame. No independent cache.
+    std::unordered_set<std::string> keep;
+    const std::string* icons[kQueueRows]={};
+    int count=0;
+    for(int r=updateScroll_;r<static_cast<int>(updateRows_.size()) && r<updateScroll_+kQueueRows;++r) {
+        const size_t index=updateRows_[r].index;if(index>=allItems_.size())continue;
+        const auto& item=allItems_[index];const auto& url=item.icon.empty()?item.cover:item.icon;
+        if(!url.empty()){icons[count++]=&url;keep.insert(imageCache_->pathFor(url,"app"));}
+    }
+    imageCache_->cancelQueuedExcept(keep);
+    for(int n=0;n<count;++n)if(prepareImageTexture(*icons[n],"app"))break;
+}
 void FullCatalogScreen::prepareVisibleTextures(){
     if(queueProtected_ && gProtectionActive)return;
     if(!imageCache_||catalogLoading_||installProgressActive_||mediaTexturesSuspended_)return;
+    if(updateCenterVisible_ && !queueVisible_) {prepareUpdateIcons();return;}
     if(queueVisible_) {
         // Share the bounded app LRU and single image worker. Only visible
         // queue icons are requested; the worker gates network by install phase.
@@ -12786,7 +12803,7 @@ void FullCatalogScreen::drawPluginRebootOverlay() {
         ::psvitaalive::L(::psvitaalive::TextId::PluginRebootFooter), w - 56);
 }
 
-void FullCatalogScreen::drawFullCatalog(){startSkinFrame();vita2d_set_clear_color(BG);vita2d_clear_screen();drawHeader(SCREEN_W);drawTabs(SCREEN_W);drawCatalogPanel(0,HEADER_H+TABS_H,SCREEN_W,SCREEN_H-HEADER_H-TABS_H-FOOTER_H,false);drawFooterBar(&font_, navigationFocus_.visible && navigationFocus_.zone != FocusZone::Catalog && chromeNavigationAvailable() ? ::psvitaalive::L("NAV_CHROME_HINT") : ::psvitaalive::L(::psvitaalive::TextId::FooterCatalog),updateCount()>0);drawReportChip();drawDiscordChip();drawUpdateChip();drawQueueChip();drawChromeFocus(FocusZone::Footer,3,SCREEN_W-UX0_FOOTER_PANEL_W-6,SCREEN_H-FOOTER_H+2,UX0_FOOTER_PANEL_W,FOOTER_H-4);if(catalogLoading_||installProgressActive_||catalogSplashAlpha_>0.01f)drawLoadingOverlay();if(newsVisible_)drawNewsOverlay();if(themeSetupVisible_)drawThemeSetupOverlay();if(reportConfirmVisible_)drawReportConfirmOverlay();if(dataRequestConfirmVisible_)drawDataRequestConfirmOverlay();if(installAllPhase_!=InstallAllPhase::Hidden&&installAllPhase_!=InstallAllPhase::Running)drawInstallAllOverlay();if(essentialPluginsModal_)drawEssentialPluginsOverlay();if(pspSetupModal_)drawPspSetupOverlay();if(pluginRebootModal_)drawPluginRebootOverlay();if(pluginChoiceModal_||installAllPhase_==InstallAllPhase::PickPlugin)drawPluginChoiceOverlay();if(filterModalOpen_)drawFilterOverlay();if(!catalogError_.empty())::psvitaalive::ui::uiDrawText(&font_,18,HEADER_H+TABS_H+26,ACCENT,.66f,catalogError_.c_str());drawToast();drawWebQrOverlay();if(archiveWarningVisible_)drawArchiveServiceOverlay();finishUiFrame();}void FullCatalogScreen::drawSplitDetail(){startSkinFrame();vita2d_set_clear_color(BG);vita2d_clear_screen();drawHeader(SCREEN_W);drawTabs(SCREEN_W);int top=HEADER_H+TABS_H,hh=SCREEN_H-HEADER_H-TABS_H-FOOTER_H,lw=SCREEN_W/2;drawCatalogPanel(0,top,lw,hh,true);drawDetailPanel(lw,top,SCREEN_W-lw,hh);vita2d_draw_rectangle(lw-1,top,2,hh,BORDER);drawFooterBar(&font_, navigationFocus_.visible && navigationFocus_.zone != FocusZone::Catalog && chromeNavigationAvailable() ? ::psvitaalive::L("NAV_CHROME_HINT") : (state_.activePanel==UiPanel::Catalog ? ::psvitaalive::L(::psvitaalive::TextId::FooterDetailList) : ::psvitaalive::L(::psvitaalive::TextId::FooterDetailPanel)),updateCount()>0);drawReportChip();drawDiscordChip();drawUpdateChip();drawQueueChip();drawChromeFocus(FocusZone::Footer,3,SCREEN_W-UX0_FOOTER_PANEL_W-6,SCREEN_H-FOOTER_H+2,UX0_FOOTER_PANEL_W,FOOTER_H-4);if(catalogLoading_||installProgressActive_||catalogSplashAlpha_>0.01f)drawLoadingOverlay();if(newsVisible_)drawNewsOverlay();if(themeSetupVisible_)drawThemeSetupOverlay();if(reportConfirmVisible_)drawReportConfirmOverlay();if(dataRequestConfirmVisible_)drawDataRequestConfirmOverlay();if(installAllPhase_!=InstallAllPhase::Hidden&&installAllPhase_!=InstallAllPhase::Running)drawInstallAllOverlay();if(essentialPluginsModal_)drawEssentialPluginsOverlay();if(pspSetupModal_)drawPspSetupOverlay();if(pluginRebootModal_)drawPluginRebootOverlay();if(pluginChoiceModal_||installAllPhase_==InstallAllPhase::PickPlugin)drawPluginChoiceOverlay();drawWebQrOverlay();if(savedZipActionVisible_)drawSavedZipActionOverlay();if(archiveWarningVisible_)drawArchiveServiceOverlay();drawToast();finishUiFrame();}void FullCatalogScreen::drawOpeningDetail(){float p=transitionProgress();int lw=SCREEN_W-(int)(SCREEN_W/2*p),rw=SCREEN_W-lw;startSkinFrame();vita2d_set_clear_color(BG);vita2d_clear_screen();drawHeader(SCREEN_W);drawTabs(SCREEN_W);int top=HEADER_H+TABS_H,hh=SCREEN_H-HEADER_H-TABS_H-FOOTER_H;drawCatalogPanel(0,top,lw,hh,true);if(rw>0)drawDetailPanel(lw,top,rw,hh);finishUiFrame();}void FullCatalogScreen::drawClosingDetail(){float p=1.0f-transitionProgress();int lw=SCREEN_W-(int)(SCREEN_W/2*p),rw=SCREEN_W-lw;startSkinFrame();vita2d_set_clear_color(BG);vita2d_clear_screen();drawHeader(SCREEN_W);drawTabs(SCREEN_W);int top=HEADER_H+TABS_H,hh=SCREEN_H-HEADER_H-TABS_H-FOOTER_H;drawCatalogPanel(0,top,lw,hh,true);if(rw>0)drawDetailPanel(lw,top,SCREEN_W-lw,hh);finishUiFrame();}void FullCatalogScreen::finishUiFrame(){
+void FullCatalogScreen::drawFullCatalog(){startSkinFrame();vita2d_set_clear_color(BG);vita2d_clear_screen();drawHeader(SCREEN_W);drawTabs(SCREEN_W);drawCatalogPanel(0,HEADER_H+TABS_H,SCREEN_W,SCREEN_H-HEADER_H-TABS_H-FOOTER_H,false);drawFooterBar(&font_, navigationFocus_.visible && navigationFocus_.zone != FocusZone::Catalog && chromeNavigationAvailable() ? ::psvitaalive::L("NAV_CHROME_HINT") : ::psvitaalive::L(::psvitaalive::TextId::FooterCatalog),updateChipVisible());drawReportChip();drawDiscordChip();drawUpdateChip();drawQueueChip();drawChromeFocus(FocusZone::Footer,3,SCREEN_W-UX0_FOOTER_PANEL_W-6,SCREEN_H-FOOTER_H+2,UX0_FOOTER_PANEL_W,FOOTER_H-4);if(catalogLoading_||installProgressActive_||catalogSplashAlpha_>0.01f)drawLoadingOverlay();if(newsVisible_)drawNewsOverlay();if(themeSetupVisible_)drawThemeSetupOverlay();if(reportConfirmVisible_)drawReportConfirmOverlay();if(dataRequestConfirmVisible_)drawDataRequestConfirmOverlay();if(installAllPhase_!=InstallAllPhase::Hidden&&installAllPhase_!=InstallAllPhase::Running)drawInstallAllOverlay();if(essentialPluginsModal_)drawEssentialPluginsOverlay();if(pspSetupModal_)drawPspSetupOverlay();if(pluginRebootModal_)drawPluginRebootOverlay();if(pluginChoiceModal_||installAllPhase_==InstallAllPhase::PickPlugin)drawPluginChoiceOverlay();if(filterModalOpen_)drawFilterOverlay();if(!catalogError_.empty())::psvitaalive::ui::uiDrawText(&font_,18,HEADER_H+TABS_H+26,ACCENT,.66f,catalogError_.c_str());drawToast();drawWebQrOverlay();if(archiveWarningVisible_)drawArchiveServiceOverlay();finishUiFrame();}void FullCatalogScreen::drawSplitDetail(){startSkinFrame();vita2d_set_clear_color(BG);vita2d_clear_screen();drawHeader(SCREEN_W);drawTabs(SCREEN_W);int top=HEADER_H+TABS_H,hh=SCREEN_H-HEADER_H-TABS_H-FOOTER_H,lw=SCREEN_W/2;drawCatalogPanel(0,top,lw,hh,true);drawDetailPanel(lw,top,SCREEN_W-lw,hh);vita2d_draw_rectangle(lw-1,top,2,hh,BORDER);drawFooterBar(&font_, navigationFocus_.visible && navigationFocus_.zone != FocusZone::Catalog && chromeNavigationAvailable() ? ::psvitaalive::L("NAV_CHROME_HINT") : (state_.activePanel==UiPanel::Catalog ? ::psvitaalive::L(::psvitaalive::TextId::FooterDetailList) : ::psvitaalive::L(::psvitaalive::TextId::FooterDetailPanel)),updateChipVisible());drawReportChip();drawDiscordChip();drawUpdateChip();drawQueueChip();drawChromeFocus(FocusZone::Footer,3,SCREEN_W-UX0_FOOTER_PANEL_W-6,SCREEN_H-FOOTER_H+2,UX0_FOOTER_PANEL_W,FOOTER_H-4);if(catalogLoading_||installProgressActive_||catalogSplashAlpha_>0.01f)drawLoadingOverlay();if(newsVisible_)drawNewsOverlay();if(themeSetupVisible_)drawThemeSetupOverlay();if(reportConfirmVisible_)drawReportConfirmOverlay();if(dataRequestConfirmVisible_)drawDataRequestConfirmOverlay();if(installAllPhase_!=InstallAllPhase::Hidden&&installAllPhase_!=InstallAllPhase::Running)drawInstallAllOverlay();if(essentialPluginsModal_)drawEssentialPluginsOverlay();if(pspSetupModal_)drawPspSetupOverlay();if(pluginRebootModal_)drawPluginRebootOverlay();if(pluginChoiceModal_||installAllPhase_==InstallAllPhase::PickPlugin)drawPluginChoiceOverlay();drawWebQrOverlay();if(savedZipActionVisible_)drawSavedZipActionOverlay();if(archiveWarningVisible_)drawArchiveServiceOverlay();drawToast();finishUiFrame();}void FullCatalogScreen::drawOpeningDetail(){float p=transitionProgress();int lw=SCREEN_W-(int)(SCREEN_W/2*p),rw=SCREEN_W-lw;startSkinFrame();vita2d_set_clear_color(BG);vita2d_clear_screen();drawHeader(SCREEN_W);drawTabs(SCREEN_W);int top=HEADER_H+TABS_H,hh=SCREEN_H-HEADER_H-TABS_H-FOOTER_H;drawCatalogPanel(0,top,lw,hh,true);if(rw>0)drawDetailPanel(lw,top,rw,hh);finishUiFrame();}void FullCatalogScreen::drawClosingDetail(){float p=1.0f-transitionProgress();int lw=SCREEN_W-(int)(SCREEN_W/2*p),rw=SCREEN_W-lw;startSkinFrame();vita2d_set_clear_color(BG);vita2d_clear_screen();drawHeader(SCREEN_W);drawTabs(SCREEN_W);int top=HEADER_H+TABS_H,hh=SCREEN_H-HEADER_H-TABS_H-FOOTER_H;drawCatalogPanel(0,top,lw,hh,true);if(rw>0)drawDetailPanel(lw,top,SCREEN_W-lw,hh);finishUiFrame();}void FullCatalogScreen::finishUiFrame(){
     // The catalog/background, existing modals and keyboard share one frame.
     // Keyboard input owns the controls, so the catalog is drawn without
     // updating input, animations or new image textures underneath.
@@ -13022,6 +13039,10 @@ void FullCatalogScreen::closeQueue() {
         if(reboot) pluginRebootModal_=true;
     }
     queueVisible_=queueDetail_=queueConfirmCancel_=false;
+    if(updateCenterVisible_) {
+        if(pluginRebootModal_)closeUpdateCenter();
+        else {updateTouchAwaitRelease_=true;updateTouchDown_=false;updateNavigation_.reset();}
+    }
     queueVerticalNavigation_.reset();
     verticalNavHeld_=false;
     queueReorderUs_=0;
@@ -13282,6 +13303,20 @@ const char* updateKindLabel(UK k) {
 int FullCatalogScreen::updateCount() const {
     return state_.catalog==CatalogType::Homebrew?static_cast<int>(updateRows_.size()):0;
 }
+bool FullCatalogScreen::updateScanning() const {
+    return updateScanActive_ && updateScanDirty_ && state_.catalog==CatalogType::Homebrew &&
+           !catalogLoading_ && !queueProtected_ && !queueReport_;
+}
+bool FullCatalogScreen::updateChipVisible() const {
+    return updateCount()>0 || updateScanning();
+}
+bool FullCatalogScreen::updateBatchAllowed(bool all) const {
+    if(updateScanning() || updateBatchNext_<updateBatch_.size() || queueReport_ || !queueGroup_)return false;
+    for(const auto& row:updateRows_)
+        if(row.index<allItems_.size() && (all || updateSelected_.count(row.index)) &&
+           !queuedJobFor(allItems_[row.index]))return true;
+    return false;
+}
 UK FullCatalogScreen::classifyUpdate(const CatalogItem& item,const LocalInstallInfo& local) const {
     if(local.state==LocalInstallState::UpdateAvailable)
         return ::psvitaalive::update::shouldUseInstallAllForUpdate(true,item.dataRevision,
@@ -13290,7 +13325,7 @@ UK FullCatalogScreen::classifyUpdate(const CatalogItem& item,const LocalInstallI
 }
 void FullCatalogScreen::resetUpdateScan(bool clearRows) {
     invalidateAsyncInstallProbe();
-    updateScanDirty_=true;updateScanDirReady_=false;updateScanNext_=0;
+    updateScanDirty_=true;updateScanDirReady_=false;updateScanActive_=false;updateScanNext_=0;
     updateScanRows_.clear();updateInstalledIds_.clear();updateScanAfterUs_=0;
     if(clearRows) {
         updateRows_.clear();updateSelected_.clear();updateBatch_.clear();updateBatchNext_=0;
@@ -13312,7 +13347,7 @@ void FullCatalogScreen::advanceUpdateScan() {
                 if(p.directoryOk) {
                     updateInstalledIds_=std::move(p.directoryIds);updateScanDirReady_=true;
                 } else {
-                    updateScanAfterUs_=now+30000000ULL;
+                    updateScanActive_=false;updateScanAfterUs_=now+30000000ULL;
                     diagnostics::log("[Updates] ux0:app scan failed; retaining count");
                 }
             } else if(updateScanNext_<allItems_.size()) {
@@ -13344,13 +13379,17 @@ void FullCatalogScreen::advanceUpdateScan() {
             ++updateScanNext_;
         }
         if(updateScanNext_>=allItems_.size()) {
+            const size_t focusedIndex=updateFocus_>=0 && updateFocus_<static_cast<int>(updateRows_.size())?
+                updateRows_[updateFocus_].index:static_cast<size_t>(-1);
             updateRows_.swap(updateScanRows_);updateScanRows_.clear();updateInstalledIds_.clear();
+            for(size_t r=0;r<updateRows_.size();++r)if(updateRows_[r].index==focusedIndex){updateFocus_=static_cast<int>(r);break;}
+            if(updateTouchDown_){updateTouchDown_=false;updateTouchAwaitRelease_=true;}
             for(auto it=updateSelected_.begin();it!=updateSelected_.end();) {
                 if(std::none_of(updateRows_.begin(),updateRows_.end(),[&](const auto& row){return row.index==*it;}))it=updateSelected_.erase(it);
                 else ++it;
             }
-            updateScanDirty_=false;updateScanAfterUs_=now+60000000ULL;moveUpdateFocus(0);
-            if(!updateCount() && navigationFocus_.zone==FocusZone::Footer && navigationFocus_.index==4)navigationFocus_.index=2;
+            updateScanDirty_=false;updateScanActive_=false;updateScanAfterUs_=now+60000000ULL;moveUpdateFocus(0);
+            if(!updateChipVisible() && navigationFocus_.zone==FocusZone::Footer && navigationFocus_.index==4)navigationFocus_.index=2;
             diagnostics::log("[Updates] confirmed="+std::to_string(updateRows_.size()));
             return;
         }
@@ -13365,28 +13404,29 @@ void FullCatalogScreen::advanceUpdateScan() {
     const int rc=sceKernelSignalSema(p.wake,1);
     if(rc<0) {
         logInstallProbeError("sceKernelSignalSema",rc);
+        updateScanActive_=false;updateScanAfterUs_=now+30000000ULL;
         p.globalScan=false;p.scanDirectory=false;p.slot.store(InstallProbeSlot::Empty,std::memory_order_release);
-    }
+    } else updateScanActive_=true;
 }
 void FullCatalogScreen::drawUpdateChip() {
-    if(!updateCount() || !font_)return;
+    if(!updateChipVisible() || !font_)return;
     const int x=SCREEN_W-UX0_FOOTER_PANEL_W-6-2*QUEUE_CHIP_RESERVE,y=SCREEN_H-FOOTER_H+4,h=FOOTER_H-8;
     skin::surface(skin::ui_atlas::ui_button_secondary,x,y,QUEUE_CHIP_W,h,SURFACE);
-    vita2d_draw_rectangle(x+12,y+10,18,3,ACCENT);
-    vita2d_draw_rectangle(x+12,y+10,3,10,ACCENT);
-    vita2d_draw_rectangle(x+26,y+6,3,11,ACCENT);
-    vita2d_draw_rectangle(x+22,y+13,9,3,ACCENT);
-    vita2d_draw_rectangle(x+12,y+26,18,3,ACCENT);
-    vita2d_draw_rectangle(x+27,y+19,3,10,ACCENT);
-    vita2d_draw_rectangle(x+12,y+23,3,11,ACCENT);
-    vita2d_draw_rectangle(x+11,y+23,9,3,ACCENT);
-    const auto n=updateCount()>99?std::string("99+"):std::to_string(updateCount());
-    skin::hint(&font_,x+33,y+27,31,ACCENT,.77f,n.c_str(),true);
+    const bool scanning=updateScanning();
+    const auto& glyph=skin::icons_atlas::icon_update;
+    const int iconSize=30, ix=x+5, iy=y+(h-iconSize)/2;
+    if(scanning) {
+        const float angle=6.2831853f*static_cast<float>(sceKernelGetProcessTimeWide()%1200000ULL)/1200000.f;
+        if(!skin::rotatedIcon(glyph,ix,iy,iconSize,angle,ACCENT))skin::icon(glyph,ix,iy,iconSize,ACCENT);
+    } else skin::icon(glyph,ix,iy,iconSize,ACCENT);
+    const auto n=scanning?std::string("..."):updateCount()>99?std::string("99+"):std::to_string(updateCount());
+    skin::hint(&font_,x+34,y+28,30,ACCENT,.77f,n.c_str(),true);
     drawChromeFocus(FocusZone::Footer,4,x,y,QUEUE_CHIP_W,h);
 }
 void FullCatalogScreen::openUpdateCenter() {
-    if(!updateCount() || !chromeNavigationAvailable())return;
+    if(!updateChipVisible() || !chromeNavigationAvailable())return;
     updateCenterVisible_=true;updateFocus_=updateScroll_=0;
+    verticalNavHeld_=false;
     updateTouchAwaitRelease_=true;updateTouchDown_=false;touchDown_=false;
     chromeConfirmAwaitRelease_=true;updateNavigation_.reset();
 }
@@ -13396,17 +13436,17 @@ void FullCatalogScreen::closeUpdateCenter() {
     // excluded until all remaining admissions have been attempted.
     updateSelected_.clear();updateTouchDown_=false;touchDown_=false;
     chromeConfirmAwaitRelease_=true;updateNavigation_.reset();
-    if(!updateCount() && navigationFocus_.zone==FocusZone::Footer && navigationFocus_.index==4)navigationFocus_.index=2;
+    if(!updateChipVisible() && navigationFocus_.zone==FocusZone::Footer && navigationFocus_.index==4)navigationFocus_.index=2;
 }
 void FullCatalogScreen::moveUpdateFocus(int delta) {
     const int count=static_cast<int>(updateRows_.size());
     updateFocus_=std::max(0,std::min(updateFocus_+delta,std::max(0,count-1)));
-    updateScroll_=std::max(0,std::min(updateScroll_,std::max(0,count-5)));
+    updateScroll_=std::max(0,std::min(updateScroll_,std::max(0,count-kQueueRows)));
     if(updateFocus_<updateScroll_)updateScroll_=updateFocus_;
-    if(updateFocus_>=updateScroll_+5)updateScroll_=updateFocus_-4;
+    if(updateFocus_>=updateScroll_+kQueueRows)updateScroll_=updateFocus_-kQueueRows+1;
 }
 void FullCatalogScreen::activateUpdateRow() {
-    if(updateFocus_>=static_cast<int>(updateRows_.size()))return;
+    if(updateFocus_<0 || updateFocus_>=static_cast<int>(updateRows_.size()))return;
     const size_t idx=updateRows_[updateFocus_].index;
     if(idx>=allItems_.size())return;
     if(const auto* job=queuedJobFor(allItems_[idx])) {openQueue(job->id,true);return;}
@@ -13414,7 +13454,7 @@ void FullCatalogScreen::activateUpdateRow() {
     else updateSelected_.insert(idx);
 }
 void FullCatalogScreen::openUpdateApp() {
-    if(updateFocus_>=static_cast<int>(updateRows_.size()))return;
+    if(updateFocus_<0 || updateFocus_>=static_cast<int>(updateRows_.size()))return;
     const size_t idx=updateRows_[updateFocus_].index;
     if(idx>=allItems_.size())return;
     if(const auto* job=queuedJobFor(allItems_[idx])) {openQueue(job->id,true);return;}
@@ -13459,7 +13499,7 @@ bool FullCatalogScreen::buildUpdateLinks(const CatalogItem& item,UK kind,std::ve
     return !out.empty();
 }
 void FullCatalogScreen::startUpdateBatch(bool all) {
-    if(updateBatchNext_<updateBatch_.size() || !queueGroup_ || !guardCatalogAction() || queueReport_)return;
+    if(!updateBatchAllowed(all) || !guardCatalogAction())return;
     updateBatch_.clear();updateBatchNext_=0;updateBatchAccepted_=updateBatchSkipped_=0;
     for(const auto& row:updateRows_)
         if(row.index<allItems_.size() && (all || updateSelected_.count(row.index)) && !queuedJobFor(allItems_[row.index]))
@@ -13492,81 +13532,58 @@ void FullCatalogScreen::advanceUpdateBatch() {
 void FullCatalogScreen::handleUpdateInput(uint32_t pressed,uint32_t held) {
     if(pressed&SCE_CTRL_CIRCLE){closeUpdateCenter();return;}
     const int step=updateNavigation_.sample(held&SCE_CTRL_UP,held&SCE_CTRL_DOWN,sceKernelGetProcessTimeWide());
-    if(step)moveUpdateFocus(step);
+    if(step) {
+        moveUpdateFocus(step);imageWorkResumeAfterUs_=sceKernelGetProcessTimeWide()+IMAGE_NAV_RELEASE_GRACE_US;
+    }
     if(pressed&SCE_CTRL_CROSS)activateUpdateRow();
-    else if(pressed&SCE_CTRL_RIGHT)openUpdateApp();
+    else if((pressed&SCE_CTRL_RIGHT) && updateFocus_>=0 && updateFocus_<static_cast<int>(updateRows_.size()) &&
+        updateRows_[updateFocus_].index<allItems_.size() && !queuedJobFor(allItems_[updateRows_[updateFocus_].index]))openUpdateApp();
     else if(pressed&SCE_CTRL_SQUARE)startUpdateBatch(false);
     else if(pressed&SCE_CTRL_TRIANGLE)startUpdateBatch(true);
+}
+// Shared manager list geometry (kQueueRows/RowTop/Pitch/Height); each
+// view owns its own selection and action dispatch. Footer slots are shared
+// by rendering and touch hit testing, including their gaps.
+namespace {
+struct UpdateFooterSlot { int x,w; };
+constexpr UpdateFooterSlot kUpdateFooter[]={{20,156},{188,170},{370,170},{552,188},{752,188}};
+constexpr int kUpdateFooterY=478,kUpdateFooterH=44;
 }
 void FullCatalogScreen::handleUpdateTouch(const SceTouchData& touch) {
     if(updateTouchAwaitRelease_) {if(!touch.reportNum)updateTouchAwaitRelease_=false;return;}
     if(touch.reportNum) {
         const int x=touch.report[0].x*SCREEN_W/1920,y=touch.report[0].y*SCREEN_H/1088;
         if(!updateTouchDown_){updateTouchDown_=true;updateTouchMoved_=false;updateTouchX_=x;updateTouchY_=y;}
-        else if(std::abs(y-updateTouchY_)>48 && updateTouchY_>=66 && updateTouchY_<456) {
+        else if(std::abs(y-updateTouchY_)>=45 && updateTouchY_>=kQueueRowTop && updateTouchY_<kQueueRowTop+kQueueRows*kQueueRowPitch) {
             moveUpdateFocus(y<updateTouchY_?1:-1);updateTouchY_=y;updateTouchMoved_=true;
+            imageWorkResumeAfterUs_=sceKernelGetProcessTimeWide()+IMAGE_NAV_RELEASE_GRACE_US;
         }
         return;
     }
     if(!updateTouchDown_)return;
     updateTouchDown_=false;if(updateTouchMoved_)return;
     const int x=updateTouchX_,y=updateTouchY_;
-    if(y>=66 && y<456) {
-        const int row=updateScroll_+(y-66)/78;
+    if(x>=20 && x<940 && y>=kQueueRowTop && y<kQueueRowTop+kQueueRows*kQueueRowPitch) {
+        if((y-kQueueRowTop)%kQueueRowPitch>=kQueueRowHeight)return;
+        const int row=updateScroll_+(y-kQueueRowTop)/kQueueRowPitch;
         if(row>=0 && row<static_cast<int>(updateRows_.size())) {
-            updateFocus_=row;moveUpdateFocus(0);
-            if(x>=790)openUpdateApp();else activateUpdateRow();
+            updateFocus_=row;moveUpdateFocus(0);activateUpdateRow();
         }
-    } else if(y>=472) {
-        if(x<224)closeUpdateCenter();
-        else if(x<578)startUpdateBatch(false);
-        else startUpdateBatch(true);
+        return;
+    }
+    if(y>=kUpdateFooterY && y<kUpdateFooterY+kUpdateFooterH) {
+        for(int i=0;i<5;++i) {
+            const auto& b=kUpdateFooter[i];if(x<b.x || x>=b.x+b.w)continue;
+            if(i==0)closeUpdateCenter();
+            else if(i==1)activateUpdateRow();
+            else if(i==2 && updateFocus_>=0 && updateFocus_<static_cast<int>(updateRows_.size()) &&
+                updateRows_[updateFocus_].index<allItems_.size() && !queuedJobFor(allItems_[updateRows_[updateFocus_].index]))openUpdateApp();
+            else if(i==3)startUpdateBatch(false);
+            else startUpdateBatch(true);
+            return;
+        }
     }
 }
-void FullCatalogScreen::drawUpdateCenter() {
-    startSkinFrame();vita2d_set_clear_color(BG);vita2d_clear_screen();
-    auto label=[&](int x,int y,int w,unsigned col,float scale,const std::string& str){
-        skin::hint(&font_,x,y,w,col,scale,str.c_str());
-    };
-    label(24,42,760,ACCENT,1.25f,std::string(::psvitaalive::L("UC_TITLE"))+" ("+std::to_string(updateCount())+")");
-    drawBatteryIndicator(&font_,880,27,.82f,true);
-    if(updateRows_.empty())label(24,120,900,DIM,1.0f,::psvitaalive::L("UC_EMPTY"));
-    for(int r=updateScroll_;r<std::min(updateScroll_+5,static_cast<int>(updateRows_.size()));++r) {
-        const auto& row=updateRows_[r];if(row.index>=allItems_.size())continue;
-        const auto& item=allItems_[row.index];const auto* job=queuedJobFor(item);
-        const int y=66+(r-updateScroll_)*78;
-        skin::surface(skin::ui_atlas::ui_card,20,y,920,72,r==updateFocus_?SURFACE2:SURFACE);
-        if(r==updateFocus_)skin::focus(20,y,920,72,ACCENT);
-        skin::focus(32,y+20,28,28,job?DIM:ACCENT);
-        if(updateSelected_.count(row.index)&&!job)vita2d_draw_rectangle(38,y+26,16,16,ACCENT);
-        if(job)vita2d_draw_rectangle(38,y+32,16,3,DIM);
-        label(76,y+28,470,WHITE,.99f,item.name);
-        std::string versions;
-        if(row.kind!=UK::Data)versions=(row.localVersion.empty()?"?":row.localVersion)+" > "+item.version;
-        if(row.kind!=UK::Vpk)versions+=(versions.empty()?"":" | ")+std::string("dr ")+(row.localDr?std::to_string(row.localDr):"?")+" > "+std::to_string(item.dataRevision);
-        label(76,y+55,470,DIM,.76f,versions);
-        label(550,y+27,230,ACCENT,.79f,updateKindLabel(row.kind));
-        if(job) {
-            std::string status=queueJobLabel(*job);
-            if(queueSession_->activeToken().job==job->id && queueStatus_.total && queueStatus_.state==::psvitaalive::InstallStatus::State::Downloading)
-                status+=" "+std::to_string(static_cast<int>(std::min(100.0,100.0*queueStatus_.current/queueStatus_.total)))+"%";
-            label(550,y+54,230,TEXT,.78f,status);
-        }
-        label(796,y+42,136,DIM,.75f,job ? ::psvitaalive::L("QUEUE_VIEW") : ::psvitaalive::L("UC_OPEN_APP"));
-    }
-    if(updateRows_.size()>5) {
-        const int h=std::max(12,390*5/static_cast<int>(updateRows_.size()));
-        const int y=66+(390-h)*updateScroll_/std::max(1,static_cast<int>(updateRows_.size())-5);
-        vita2d_draw_rectangle(946,66,4,390,BORDER);vita2d_draw_rectangle(946,y,4,h,ACCENT);
-    }
-    const auto button=[&](int x,int w,const char* key,const char* prefix) {
-        skin::surface(skin::ui_atlas::ui_button_secondary,x,476,w,50,SURFACE2);
-        label(x+12,507,w-24,ACCENT,.85f,std::string(prefix)+::psvitaalive::L(key));
-    };
-    button(20,198,"QUEUE_BACK","O  ");button(232,336,"UC_SELECTION","[]  ");button(582,358,"UC_ALL","△  ");
-    drawToast();finishFrame();
-}
-
 void FullCatalogScreen::drawQueueChip() {
     if(!font_)return;
     const int x=SCREEN_W-UX0_FOOTER_PANEL_W-6-QUEUE_CHIP_RESERVE,y=SCREEN_H-FOOTER_H+4;
@@ -13593,11 +13610,11 @@ void FullCatalogScreen::drawQueueChip() {
     }
     drawChromeFocus(FocusZone::Footer,2,x,y,QUEUE_CHIP_W,h);
 }
-void FullCatalogScreen::drawQueueScreen() {
+void FullCatalogScreen::drawQueueScreen(bool updateView) {
     using namespace ::psvitaalive::queue;
     using I=::psvitaalive::InstallStatus::State;
     startSkinFrame(); vita2d_set_clear_color(BG); vita2d_clear_screen();
-    if(queueProtected_ && gProtectionActive) {
+    if(!updateView && queueProtected_ && gProtectionActive) {
         vita2d_draw_rectangle(0,0,SCREEN_W,SCREEN_H,RGBA8(0,0,0,255));
         gProtectionMascotManager.render();
         const auto token=queueSession_->activeToken();
@@ -13672,11 +13689,16 @@ void FullCatalogScreen::drawQueueScreen() {
         ::psvitaalive::ui::uiDrawText(&font_,x,y,color,size,s.c_str());
         if(clipped)vita2d_set_clip_rectangle(l,t,r,b);else vita2d_disable_clipping();
     };
-    const auto btn=[&](int x,int y,int w,const char* key,bool focus=false,const skin::Sprite* glyph=nullptr) {
-        skin::surface(focus?skin::ui_atlas::ui_button_primary:skin::ui_atlas::ui_button_secondary,x,y,w,44,focus?ACCENT:SURFACE2);
+    const auto btn=[&](int x,int y,int w,const char* key,bool focus=false,const skin::Sprite* glyph=nullptr,bool enabled=true) {
+        skin::surface(!enabled?skin::ui_atlas::ui_button_disabled:focus?skin::ui_atlas::ui_button_primary:skin::ui_atlas::ui_button_secondary,x,y,w,44,focus&&enabled?ACCENT:SURFACE2);
         const char* text=::psvitaalive::L(key);
-        if(glyph)skin::action(&font_,x,y,w,44,focus?BG:WHITE,.90f,*glyph,text,text);
-        else skin::hint(&font_,x+5,y+28,w-10,focus?BG:WHITE,.88f,text,true);
+        const unsigned color=!enabled?DIM:focus?BG:WHITE;
+        if(glyph)skin::action(&font_,x,y,w,44,color,.90f,*glyph,text,text);
+        else skin::hint(&font_,x+5,y+28,w-10,color,.88f,text,true);
+    };
+    const auto rowCard=[&](int y,bool focus) {
+        skin::surface(skin::ui_atlas::ui_card,20,y,920,kQueueRowHeight,focus?SURFACE2:SURFACE);
+        if(focus)skin::focus(20,y,920,kQueueRowHeight,ACCENT);
     };
     const auto scrollBar=[&](int count,int visible,int first,int y,int height) {
         if(count<=visible || height<=0)return;
@@ -13700,9 +13722,80 @@ void FullCatalogScreen::drawQueueScreen() {
     };
     const auto drawQueueBattery=[&]() {
         vita2d_disable_clipping();
-        drawBatteryIndicator(&font_,queueProtected_ && !queueReport_ && !queueHistoryMode() && !queueRecoveryMode()?624:880,27,.82f,true);
+        drawBatteryIndicator(&font_,!updateView && queueProtected_ && !queueReport_ && !queueHistoryMode() && !queueRecoveryMode()?624:880,27,.82f,true);
     };
     skin::surface(skin::ui_atlas::ui_panel,12,10,936,56,SURFACE);
+    // Updates are another presentation of the manager, not another queue.
+    // Reuse its header, row geometry, card renderer, labels, scrollbar,
+    // controller sprites, palette and frame lifecycle.
+    if(updateView) {
+        label(26,45,760,ACCENT,1.28f,std::string(::psvitaalive::L("UC_TITLE"))+" ("+
+              (updateScanning()?std::string("..."):std::to_string(updateCount()))+")");
+        const CatalogItem* selectedItem=nullptr;
+        const ::psvitaalive::queue::Job* selectedJob=nullptr;
+        if(updateFocus_>=0 && updateFocus_<static_cast<int>(updateRows_.size())) {
+            const auto index=updateRows_[updateFocus_].index;
+            if(index<allItems_.size()) {selectedItem=&allItems_[index];selectedJob=queuedJobFor(*selectedItem);}
+        }
+        if(updateRows_.empty())label(35,146,890,DIM,.92f,::psvitaalive::L(updateScanning()?"UC_SCANNING":"UC_EMPTY"));
+        const int last=std::min(static_cast<int>(updateRows_.size()),updateScroll_+kQueueRows);
+        for(int r=updateScroll_;r<last;++r) {
+            const auto& row=updateRows_[r];if(row.index>=allItems_.size())continue;
+            const auto& item=allItems_[row.index];const auto* job=queuedJobFor(item);
+            const int y=kQueueRowTop+(r-updateScroll_)*kQueueRowPitch;
+            rowCard(y,r==updateFocus_);
+            drawImage(item.icon.empty()?item.cover:item.icon,"app",36,y+12,84,84);
+            label(134,y+32,520,WHITE,1.22f,item.name);
+            label(665,y+32,210,ACCENT,1.0f,updateKindLabel(row.kind));
+            const bool marked=!job && updateSelected_.count(row.index)!=0;
+            if(!job) {
+                // Use the existing filter's true circular radio sprite.
+                if(!skin::icon(marked?skin::ui_atlas::ui_radio_on:skin::ui_atlas::ui_radio_off,892,y+10,32,
+                        marked?ACCENT:DIM,skin::Atlas::Ui))
+                    label(893,y+32,30,marked?ACCENT:DIM,.9f,marked?"●":"○");
+            } else skin::icon(skin::icons_atlas::icon_download,892,y+10,32,ACCENT);
+            std::string versions=item.titleId;
+            if(!versions.empty())versions+="  |  ";
+            if(row.kind!=UK::Data)versions+=(row.localVersion.empty()?"?":row.localVersion)+" > "+item.version;
+            else versions+=item.version;
+            if(row.kind!=UK::Vpk)versions+="  |  dr "+(row.localDr?std::to_string(row.localDr):"?")+" > "+std::to_string(item.dataRevision);
+            label(134,y+61,780,DIM,.98f,versions);
+            std::string status=job ? queueJobLabel(*job) : ::psvitaalive::L("UC_AVAILABLE");
+            if(job && queueSession_ && queueSession_->activeToken().job==job->id) {
+                const bool transfer=queueStatus_.state==I::Downloading || queueStatus_.state==I::Paused;
+                const bool extracting=queueStatus_.state==I::Installing &&
+                    (queueStatus_.stage.find("Extract")!=std::string::npos || queueStatus_.stage.find("Unzip")!=std::string::npos);
+                const auto model=makeQueueProgress(queueStatus_.current,queueStatus_.total,queueStatus_.bytesPerSecond,
+                    transfer || extracting,queueStatus_.state==I::Paused,!queueStatus_.total || queueStatus_.zipRecoveryAvailable);
+                label(134,y+91,360,ACCENT,.92f,status);
+                label(810,y+91,110,WHITE,.94f,model.known?std::to_string(model.percent)+"%":"--%");
+                skin::surface(skin::ui_atlas::ui_progress_track,510,y+78,276,14,BORDER);
+                if(model.known && model.percent)skin::surface(skin::ui_atlas::ui_progress_fill,510,y+78,276*model.percent/100,14,ACCENT);
+            } else label(134,y+91,780,job?ACCENT:TEXT,.92f,status);
+        }
+        scrollBar(static_cast<int>(updateRows_.size()),kQueueRows,updateScroll_,kQueueRowTop,kQueueRows*kQueueRowPitch);
+        // Same physical-control atlas as download history, never Unicode
+        // lookalikes. All actions have a matching touch target.
+        const bool selectedMarked=selectedItem && !selectedJob && updateSelected_.count(updateRows_[updateFocus_].index);
+        const bool canSelect=selectedItem!=nullptr;
+        const bool canOpen=selectedItem && !selectedJob;
+        const bool canBatch=updateBatchAllowed(false),canAll=updateBatchAllowed(true);
+        const auto updateBtn=[&](int slot,const char* key,bool focused,const skin::Sprite& glyph,bool enabled=true) {
+            btn(kUpdateFooter[slot].x,kUpdateFooterY,kUpdateFooter[slot].w,key,focused,&glyph,enabled);
+        };
+        updateBtn(0,"QUEUE_BACK",false,ctrl_circle_classic);
+        updateBtn(1,selectedJob?"QUEUE_VIEW_DETAILS":selectedMarked?"UC_DESELECT":"UC_SELECT",canSelect,ctrl_cross_classic,canSelect);
+        updateBtn(2,"UC_OPEN_APP",false,ctrl_dpad_right,canOpen);
+        updateBtn(3,"UC_SELECTION",false,ctrl_square_classic,canBatch);
+        updateBtn(4,"UC_ALL",false,ctrl_triangle_classic,canAll);
+        if(!updateRows_.empty()) {
+            skin::control(ctrl_dpad_all,25,440,25);
+            label(58,459,240,DIM,.82f,::psvitaalive::L("UC_MOVE"));
+        }
+        if(updateScanning() || updateBatchNext_<updateBatch_.size())
+            label(320,459,610,ACCENT,.82f,::psvitaalive::L(updateScanning()?"UC_SCANNING":"UC_PREPARING"));
+        drawQueueBattery();drawToast();finishFrame();return;
+    }
     if(queueRecoveryMode()) {
         const auto& entries=queueRecovery_->entries();
         label(26,45,760,ACCENT,1.28f,::psvitaalive::L("QUEUE_RECOVERY_TITLE"));
@@ -13711,8 +13804,7 @@ void FullCatalogScreen::drawQueueScreen() {
         for(int i=queueScroll_;i<static_cast<int>(entries.size()) && i<queueScroll_+kQueueRows;++i) {
             const auto& e=entries[static_cast<size_t>(i)]; const int y=kQueueRowTop+(i-queueScroll_)*kQueueRowPitch;
             const bool focus=static_cast<uint64_t>(i+1)==queueSelectedId_;
-            skin::surface(skin::ui_atlas::ui_card,20,y,920,kQueueRowHeight,focus?SURFACE2:SURFACE);
-            if(focus)skin::focus(20,y,920,kQueueRowHeight,ACCENT);
+            rowCard(y,focus);
             label(36,y+35,610,WHITE,1.20f,e.name);
             label(36,y+74,600,DIM,.96f,e.titleId+"  |  "+e.version+"  |  "+std::to_string(e.steps.size()));
             label(650,y+55,270,ACCENT,1.02f,::psvitaalive::L(e.systemDeferred?"QUEUE_SYSTEM_DEFERRED":e.interrupted?"QUEUE_RECOVERY_INTERRUPTED":"QUEUE_WAITING"));
@@ -13785,8 +13877,7 @@ void FullCatalogScreen::drawQueueScreen() {
                 const auto& e=entries[static_cast<size_t>(i)];
                 const int y=kQueueRowTop+(i-queueScroll_)*kQueueRowPitch;
                 const bool focus=static_cast<uint64_t>(i+1)==queueSelectedId_;
-                skin::surface(skin::ui_atlas::ui_card,20,y,920,kQueueRowHeight,focus?SURFACE2:SURFACE);
-                if(focus)skin::focus(20,y,920,kQueueRowHeight,ACCENT);
+                rowCard(y,focus);
                 drawHistoryIcon(static_cast<size_t>(i),36,y+12,84);
                 label(134,y+32,520,WHITE,1.22f,e.name);
                 label(134,y+72,780,DIM,.96f,metadata(e));
@@ -13952,8 +14043,7 @@ void FullCatalogScreen::drawQueueScreen() {
             if(!entry)continue;
             const auto& j=*entry;
             const bool focus=j.id==queueSelectedId_;
-            skin::surface(skin::ui_atlas::ui_card,20,y,920,kQueueRowHeight,focus?SURFACE2:SURFACE);
-            if(focus)skin::focus(20,y,920,kQueueRowHeight,ACCENT);
+            rowCard(y,focus);
             drawImage(j.iconUrl,"app",36,y+12,84,84);
             label(134,y+32,520,WHITE,1.22f,j.name);
             const bool running=queueSession_->activeToken().job==j.id;
@@ -14236,7 +14326,7 @@ void FullCatalogScreen::draw(){
         finishFrame(); return;
     }
     if(queueVisible_ || (queueProtected_ && gProtectionActive)) { drawQueueScreen(); return; }
-    if(updateCenterVisible_) {drawUpdateCenter();return;}
+    if(updateCenterVisible_) {drawQueueScreen(true);return;}
     // Storage dialogs own all input. Draw just the topmost dialog over a
     // theme-colored backdrop, not a live catalog or another hidden dialog.
     // Do not change update/poll/input logic or GPU pool lifetime.
@@ -14425,7 +14515,7 @@ void FullCatalogScreen::draw(){
     advanceUpdateBatch();
     // Settings is image-worker quiet except for its installed-data overlay,
     // which has its own bounded icon residency and no decodes during deletion.
-    if(!updateCenterVisible_ && (state_.mode!=UiMode::SETTINGS || installedDataVisible_)&&catalogSwitchCooldownFrames_==0) {
+    if((state_.mode!=UiMode::SETTINGS || installedDataVisible_)&&catalogSwitchCooldownFrames_==0) {
         queuePassiveRead_=true;
         prepareVisibleTextures();
         queuePassiveRead_=false;
@@ -14443,7 +14533,7 @@ void FullCatalogScreen::queueArchiveServiceWarning(bool fromDownload) {
 }
 
 void FullCatalogScreen::openArchiveServiceWarningIfReady() {
-    if (!archiveWarningPending_ || archiveWarningVisible_) return;
+    if (!archiveWarningPending_ || archiveWarningVisible_ || updateCenterVisible_) return;
     // Never interrupt the theme -> news -> essential plugin sequence, an
     // installation/error result, ZIP recovery, or an existing modal.
     if (catalogLoading_ || catalogSplashAlpha_ > 0.01f || installProgressActive_ ||

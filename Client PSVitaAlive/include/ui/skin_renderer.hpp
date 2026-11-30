@@ -130,6 +130,23 @@ inline bool icon(const Sprite& s, float x, float y, float size, unsigned tint,
                  Atlas atlas = Atlas::Icons) {
     return draw(atlas, s, x, y, size, size, tint);
 }
+// Rotate an existing atlas icon in one textured draw. No new texture,
+// framebuffer, vertex heap allocation or per-frame synchronization.
+inline bool rotatedIcon(const Sprite& s,float x,float y,float size,float radians,unsigned tint) {
+    auto* t=textures[static_cast<int>(Atlas::Icons)];
+    if(!t || size<=0 || vita2d_pool_free_space()<6*sizeof(vita2d_texture_vertex)+64)return false;
+    auto* v=static_cast<vita2d_texture_vertex*>(vita2d_pool_memalign(6*sizeof(vita2d_texture_vertex),16u));
+    if(!v)return false;
+    const float c=std::cos(radians),sn=std::sin(radians),half=size*.5f;
+    const float cx=x+half,cy=y+half,iw=1.f/vita2d_texture_get_width(t),ih=1.f/vita2d_texture_get_height(t);
+    const auto put=[&](int n,float dx,float dy,float u,float vv) {
+        v[n]={cx+dx*c-dy*sn,cy+dx*sn+dy*c,.5f,u*iw,vv*ih};
+    };
+    put(0,-half,-half,s.x,s.y);put(1,half,-half,s.x+s.w,s.y);put(2,-half,half,s.x,s.y+s.h);
+    put(3,half,-half,s.x+s.w,s.y);put(4,half,half,s.x+s.w,s.y+s.h);put(5,-half,half,s.x,s.y+s.h);
+    vita2d_draw_array_textured(t,SCE_GXM_PRIMITIVE_TRIANGLES,v,6,tint);
+    return true;
+}
 inline bool control(const Sprite& s, float x, float y, float size) {
     return draw(Atlas::Controls, s, x, y, size, size);
 }

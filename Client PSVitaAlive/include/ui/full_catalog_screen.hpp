@@ -315,16 +315,20 @@ private:
     unsigned updateBatchAccepted_=0,updateBatchSkipped_=0;
     uint64_t updateScanAfterUs_=0,updateBatchAfterUs_=0;
     bool updateScanDirty_=true,updateScanDirReady_=false,updateCenterVisible_=false;
+    bool updateScanActive_=false; // only while a scan is actually underway
     bool updateTouchDown_=false,updateTouchMoved_=false,updateTouchAwaitRelease_=false;
     int updateTouchX_=0,updateTouchY_=0,updateFocus_=0,updateScroll_=0;
     QueueVerticalNavigation updateNavigation_;
     int updateCount() const;
+    bool updateScanning() const;
+    bool updateChipVisible() const;
+    bool updateBatchAllowed(bool all) const;
+    void prepareUpdateIcons();
     void resetUpdateScan(bool clearRows);
     void advanceUpdateScan();
     void drawUpdateChip();
     void openUpdateCenter();
     void closeUpdateCenter();
-    void drawUpdateCenter();
     void handleUpdateInput(uint32_t pressed,uint32_t held);
     void handleUpdateTouch(const SceTouchData& touch);
     void moveUpdateFocus(int delta);
@@ -334,7 +338,7 @@ private:
     void advanceUpdateBatch();
     ::psvitaalive::queue::UpdateKind classifyUpdate(const CatalogItem&,const LocalInstallInfo&) const;
     bool buildUpdateLinks(const CatalogItem&,::psvitaalive::queue::UpdateKind,std::vector<CatalogLink>&) const;
-    void drawQueueScreen();
+    void drawQueueScreen(bool updateView=false);
     void handleQueueInput(uint32_t pressed, uint32_t heldButtons);
     void handleQueueTouch(const SceTouchData& touch);
     void queueCommand(QueueAction action);
