@@ -98,6 +98,69 @@ def app_repositories(app: dict) -> set[str]:
     return {repo for url in urls if (repo := normalized_repo(url))}
 
 
+# Catalogs of screenshots/assets are discovery sources, not release authorities.
+RESOURCE_ONLY_REPOS = {"drdecki/vitadbtoo-db"}
+# Explicitly reviewed source-specific migration paths; never compare arbitrary
+# beta counters against semantic versions across projects.
+STABLE_TRANSITIONS = {
+    ("scratch-everywhere", "scratcheverywhere/scratcheverywhere", "Beta Build 40"): "1.3",
+}
+DATA_REVIEW_APPS = {
+    ("hill-climb-racing-vita", "memory-hunter/hill-climb-racing-vita"): "Android base changed to 1.41.0; review existing Game Files",
+    ("real-racing-3", "chuta7x/real-racing-3-port-release"): "verify installation variant and existing Game Files",
+}
+SCUMMVM_APPROVED = {
+    "tag": "v2026.4.0",
+    "url": "https://downloads.scummvm.org/frs/scummvm/2026.4.0/scummvm-2026.4.0-vita.vpk",
+    "sha256": "e14b69e1d36d5f864d16a45309ba7dbb7c1d1c850a3a138261b02b886b52148a",
+}
+THEXTECH_VITA_RELEASE = {
+    "platform": "github", "repo": "TheXTech/TheXTech", "tag": "v1.7.4.1",
+    "release_id": "416513684", "published": "2026-10-18T17:26:09Z",
+    "prerelease": False, "assets": [{
+        "name": "thextech-vita-v1.7.4.1.zip", "size": 4771727,
+        "download_url": "https://github.com/TheXTech/TheXTech/releases/download/v1.7.4.1/thextech-vita-v1.7.4.1.zip",
+    }],
+}
+
+
+def approved_external_asset(app, item, repo, url):
+    return (app.get("id") == "scummvm" and repo == "scummvm/scummvm"
+            and item.get("tag") == SCUMMVM_APPROVED["tag"]
+            and url == SCUMMVM_APPROVED["url"])
+
+
+def approved_external_current(app, repo, url):
+    # Permit only the reviewed ScummVM distribution endpoint.
+    return app.get("id") == "scummvm" and repo == "scummvm/scummvm" and url == SCUMMVM_APPROVED["url"]
+
+
+def data_layout_review(app, repo):
+    if any(isinstance(l, dict) and str(l.get("type") or "").casefold() in {"game files", "data files"}
+           for l in app.get("links") or []):
+        return DATA_REVIEW_APPS.get((app.get("id"), repo.lower()))
+    return None
+
+
+def reviewed_snapshot(snapshot):
+    """Only replace the known non-Vita hotfix with the reviewed Vita release.
+    The ZIP pipeline independently refetches the exact GitHub release ID.
+    """
+    if not isinstance(snapshot, dict) or not isinstance(snapshot.get("releases"), list):
+        return snapshot
+    result = dict(snapshot)
+    rows = []
+    for row in snapshot["releases"]:
+        if (isinstance(row, dict) and row.get("platform") == "github"
+                and str(row.get("repo") or "").casefold() == "thextech/thextech"
+                and row.get("tag") == "v1.7.4.2-hotfix"):
+            rows.append(THEXTECH_VITA_RELEASE)
+        else:
+            rows.append(row)
+    result["releases"] = rows
+    return result
+
+
 def numeric_version(value: object) -> tuple[int, ...] | None:
     """Numeric core, then dev/alpha/beta/pre/rc/stable and stage number."""
     if not isinstance(value, str):
@@ -105,6 +168,11 @@ def numeric_version(value: object) -> tuple[int, ...] | None:
     value = value.strip()
     if len(value) > 120:
         return None
+    # A four-component release with a numeric packaging revision (e.g.
+    # TheXTech 1.3.7.3-1). Keep its stable core and ordered revision.
+    revision = re.fullmatch(r"v?\.?(\d+\.\d+\.\d+\.\d+)-(\d+)", value, re.I)
+    if revision:
+        return tuple(int(n) for n in revision.group(1).split(".")) + (5, int(revision.group(2)))
     match = RELEASE_VERSION.fullmatch(value) or SPACED_VERSION.fullmatch(value)
     if match:
         number, stage_name, stage_number = match.groups()
@@ -190,8 +258,26 @@ def effective_release_version(item: dict) -> str | None:
     if (str(item.get("repo") or "").casefold() == "frxn5j/vagachatvita"
             and tag == "0.1.0" and str(item.get("release_id")) == "383486972"):
         return "Alpha 0.1.0"
+    if (str(item.get("repo") or "").casefold() == "sonicmastr/sonic-cd-vita"
+            and tag == "0.2"):
+        return "0.2 Alpha"
     if item.get("release_channel") != "rolling":
-        return str(tag) if version_order(tag) is not None else None
+        if version_order(tag) is not None:
+            return str(tag)
+        # Recognize only explicit wrappers around a complete version token,
+        # never extract random numbers from arbitrary titles or filenames.
+        if isinstance(tag, str):
+            wrapped = re.fullmatch(r"(?:vita[-_.]|release[-_.]|update[-_. ]?)v?\.?(\d+(?:\.\d+){1,3})", tag, re.I)
+            if wrapped:
+                return wrapped.group(1)
+            scoped = {
+                "paxrisen/raptor-vita-port": r"Raptor-Vita-Port-(\d+(?:\.\d+){1,3})",
+                "paxrisen/c2-vita": r"C2-Vita-v\.?(\d+(?:\.\d+){1,3})",
+                "paxrisen/openrct2vita": r"OpenRCT2Vitav\.?(\d+(?:\.\d+){1,3})",
+            }.get(str(item.get("repo") or "").casefold())
+            if scoped and (match := re.fullmatch(scoped, tag, re.I)):
+                return match.group(1)
+        return None
     version = item.get("version")
     if (item.get("platform") != "github"
             or not isinstance(version, str)
@@ -364,6 +450,22 @@ def legacy_mh4u_layout_locked(app: dict) -> bool:
             and app.get("title_id") == "MH4UVITA0")
 
 
+def reviewed_transition(app, item, repo):
+    target = STABLE_TRANSITIONS.get((app.get("id"), repo, app.get("version")))
+    version = effective_release_version(item)
+    return (target is not None and item.get("platform") == "github"
+            and item.get("prerelease") is False and version is not None
+            and not is_prerelease_version(version)
+            and (version_order(target) == version_order(version) or newer_version(target, version))
+            and release_date(item.get("published")) is not None
+            and release_date(app.get("version_date")) is not None
+            and release_date(item["published"]) > release_date(app["version_date"]))
+
+
+def update_candidate_newer(app, item, repo):
+    return newer_version(app.get("version"), effective_release_version(item)) or reviewed_transition(app, item, repo)
+
+
 def release_update(app: dict, item: dict, repo: str, *, auto_prerelease: bool = False,
                    enhanced: bool = False, archive_allowed: bool = False,
                    inspector=None) -> tuple[dict | None, str]:
@@ -372,6 +474,9 @@ def release_update(app: dict, item: dict, repo: str, *, auto_prerelease: bool = 
         return None, "Archive or unsupported status"
     if legacy_mh4u_layout_locked(app):
         return None, "MH4U legacy data layout pinned until manual migration is validated"
+    layout = data_layout_review(app, repo)
+    if layout:
+        return None, "Game Files manual review: " + layout
     if item.get("review_required") is True:
         return None, "developer marks this build as draft/untested: manual review"
     platform = str(item.get("platform") or "").lower()
@@ -385,8 +490,10 @@ def release_update(app: dict, item: dict, repo: str, *, auto_prerelease: bool = 
     # link order, recommendation and date untouched on later monitor scans.
     # Only a strictly newer version may ever replace the current VPK URL.
     new_version = effective_release_version(item)
-    if not newer_version(app.get("version"), new_version):
+    if not update_candidate_newer(app, item, repo):
         return None, "version not newer or cannot be compared safely"
+    if reviewed_transition(app, item, repo) and inspector is None:
+        return None, "reviewed beta-to-stable transition requires binary verification"
     when = release_date(item.get("published"))
     if not when:
         return None, "invalid release publication date"
@@ -404,6 +511,12 @@ def release_update(app: dict, item: dict, repo: str, *, auto_prerelease: bool = 
 
     assets = [asset for asset in (item.get("assets") or [])
               if isinstance(asset, dict) and release_asset_is_vpk(asset)]
+    external = (app.get("id") == "scummvm" and repo == "scummvm/scummvm"
+                and item.get("tag") == SCUMMVM_APPROVED["tag"] and not assets)
+    if external:
+        if inspector is None:
+            return None, "official external VPK requires digest and binary verification"
+        assets = [{"name": "scummvm-2026.4.0-vita.vpk", "download_url": SCUMMVM_APPROVED["url"]}]
     if not assets:
         return None, "no .vpk asset: manual update required"
     if inspector is None and len(assets) > 1:
@@ -415,7 +528,8 @@ def release_update(app: dict, item: dict, repo: str, *, auto_prerelease: bool = 
     if current_link is None:
         return None, reason
     current_url = current_link.get("url")
-    if not (archive_vpk_link(current_url) or normalized_repo(current_url) in app_repositories(app)):
+    if not (archive_vpk_link(current_url) or normalized_repo(current_url) in app_repositories(app)
+            or approved_external_current(app, repo, current_url)):
         return None, "current VPK Download is not a registered source or Archive.org"
     # A GitHub repository may have changed owner/name while its official API
     # still resolves the old catalog URL. The monitor verifies the redirect
@@ -429,14 +543,19 @@ def release_update(app: dict, item: dict, repo: str, *, auto_prerelease: bool = 
                 or type(item.get("repo_id")) is not int or item["repo_id"] <= 0):
             return None, "invalid canonical GitHub repository provenance"
         asset_repo = canonical.lower()
-    if inspector is not None:
+    if external:
+        asset, reason = inspector.select_external(app, item, repo, assets[0])
+        if asset is None:
+            return None, reason
+    elif inspector is not None:
         asset, reason = inspector.select(app, item, asset_repo, assets)
         if asset is None:
             return None, reason
     else:
         asset = assets[0]
     asset_url = asset.get("download_url")
-    if not release_asset_url_matches(asset_url, asset_repo, platform, str(item.get("tag") or "")):
+    if not (release_asset_url_matches(asset_url, asset_repo, platform, str(item.get("tag") or ""))
+            or (external and approved_external_asset(app, item, repo, asset_url))):
         return None, "unique VPK lacks a trusted GitHub/GitLab release link"
     size = asset.get("size")
     size = size if isinstance(size, int) and not isinstance(size, bool) and size > 0 else None
@@ -459,13 +578,12 @@ def release_update(app: dict, item: dict, repo: str, *, auto_prerelease: bool = 
     # Some catalog records list both GitHub and GitLab sources. The existing
     # VPK link may point to either *registered* source. Never trust a random
     # unrelated download domain.
-    if not (current_archive or current_source in app_repositories(app)):
+    if not (current_archive or current_source in app_repositories(app)
+            or approved_external_current(app, repo, current_url)):
         return None, "current VPK Download is not a registered source or Archive.org"
 
     proposal = json.loads(json.dumps(app))
-    proposal["version"] = (str(new_version) if item.get("release_channel") == "rolling"
-                           else str(item["tag"]).lstrip("vV.") if RELEASE_VERSION.fullmatch(str(item["tag"]).strip())
-                           else str(item["tag"]))
+    proposal["version"] = re.sub(r"^[vV]\.?(?=\d)", "", str(new_version))
     proposal["version_date"] = when
     if size is not None:
         proposal["size"] = size
@@ -597,6 +715,7 @@ def plan_changes(root: Path, snapshot: dict, *, now: datetime | None = None, zip
                  enhanced: bool = False, inspector=None) -> tuple[list[tuple[Path, dict, bool]], list[str]]:
     if not isinstance(snapshot, dict) or snapshot.get("schema_version") != 1:
         raise ValueError("Unsupported upstream snapshot")
+    snapshot = reviewed_snapshot(snapshot)
     releases = snapshot.get("releases")
     if not isinstance(releases, list):
         raise ValueError("Malformed release list")
@@ -637,7 +756,7 @@ def plan_changes(root: Path, snapshot: dict, *, now: datetime | None = None, zip
                 or (platform == "github" and repo.count("/") != 1)):
             continue
         key = f"gitlab:{repo}" if platform == "gitlab" else repo
-        if key in seen:
+        if key in seen or key in RESOURCE_ONLY_REPOS:
             continue
         seen.add(key)
         matches = repo_index.get(key, [])
@@ -709,14 +828,25 @@ def plan_changes(root: Path, snapshot: dict, *, now: datetime | None = None, zip
             if proposal is not None:
                 changes.append((path, proposal, compact))
             else:
-                if newer_version(app.get("version"), effective_release_version(candidate)):
+                if update_candidate_newer(app, candidate, repo):
                     skipped.append(f"{repo} [{app.get('id')}]: {reason}")
                     if zip_candidates is not None and reason == "no .vpk asset: manual update required":
                         zip_candidates.append((app, candidate, repo))
+                elif enhanced and data_layout_review(app, repo) and (
+                        release_date(candidate.get("published")) or "") > (release_date(app.get("version_date")) or ""):
+                    skipped.append(f"{repo} [{app.get('id')}]: {reason}")
                 elif enhanced and (version_order(app.get("version")) is None
                                    or effective_release_version(candidate) is None
                                    or version_order(app.get("version"))[0] != version_order(effective_release_version(candidate))[0]):
-                    skipped.append(f"{repo} [{app.get('id')}]: incomparable catalog/release version; manual review")
+                    # A newer release date is a review signal, not proof of
+                    # a newer binary. Old/equal-date unknown labels are not
+                    # counted as pending updates unless a rolling revision
+                    # is explicitly supplied.
+                    when = release_date(candidate.get("published"))
+                    old_when = release_date(app.get("version_date"))
+                    if (not when or not old_when or when > old_when
+                            or candidate.get("release_channel") == "rolling"):
+                        skipped.append(f"{repo} [{app.get('id')}]: incomparable catalog/release version; manual review")
                 # A newer beta may have ambiguous or missing VPKs. Do not let
                 # that prevent a separate trusted stable upgrade from applying.
                 if accept_pre and isinstance(stable, dict):

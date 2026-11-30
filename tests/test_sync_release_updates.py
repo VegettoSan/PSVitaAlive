@@ -69,6 +69,28 @@ class TestReleaseSynchronization(unittest.TestCase):
         self.assertEqual(effective_release_version(release(tag="beta-2")), "beta-2")
         self.assertFalse(newer_version("1.0", "v1.0-stable"))
 
+    def test_explicit_release_wrappers_and_platform_fallback(self):
+        from scripts.sync_release_updates import effective_release_version, reviewed_snapshot
+        for tag, expected in [("Update3.6.3", "3.6.3"), ("vita-v1.02", "1.02"),
+                              ("release-1.1.0", "1.1.0"), ("random-1.2", None)]:
+            self.assertEqual(effective_release_version(release(tag=tag)), expected)
+        self.assertTrue(newer_version("v.1.3.7.3-1", "v1.7.4.1"))
+        source = release(repo="TheXTech/TheXTech", tag="v1.7.4.2-hotfix")
+        self.assertEqual(reviewed_snapshot({"releases": [source]})["releases"][0]["tag"], "v1.7.4.1")
+        self.assertEqual(source["tag"], "v1.7.4.2-hotfix")
+        self.assertEqual(effective_release_version(release(repo="SonicMastr/Sonic-CD-Vita", tag="0.2")), "0.2 Alpha")
+
+    def test_resource_repo_does_not_produce_update_reviews(self):
+        obj = app()
+        obj["source_url"] = "https://github.com/DrDecki/VitaDBtoo-db"
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "apps").mkdir()
+            (root / "apps/vita-app.json").write_text(json.dumps(obj))
+            result = plan_changes(root, {"schema_version": 1, "releases": [
+                release(repo="DrDecki/VitaDBtoo-db", tag="shots-f", assets=[])]}, enhanced=True)
+        self.assertEqual(result, ([], []))
+
     def test_prefix_alpha_can_update_to_stable_same_core(self):
         source = app()
         source["version"] = "Alpha 0.1.0"

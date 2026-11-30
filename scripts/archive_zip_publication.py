@@ -32,7 +32,7 @@ from scripts.catalog_schema_v2 import to_v1
 from scripts.sync_release_updates import (
     app_repositories, load_snapshot, newer_version, version_order, release_date,
     normalized_repo, select_current_download, numeric_version,
-    archive_update_allowed, imported_date_can_be_corrected, legacy_mh4u_layout_locked,
+    archive_update_allowed, imported_date_can_be_corrected, legacy_mh4u_layout_locked, data_layout_review,
 )
 
 STATE = Path("data/archive_zip_publication_jobs.json")
@@ -116,6 +116,8 @@ def proposed_app(app, repo, tag, published, size, url, *, root=None):
     new = newer_version(old_version, tag)
     if new and legacy_mh4u_layout_locked(app):
         raise Deferred("SOURCE_REVIEW", "MH4U legacy data layout pinned until manual migration is validated")
+    if new and data_layout_review(app, repo):
+        raise Deferred("SOURCE_REVIEW", "Game Files manual review: " + data_layout_review(app, repo))
     when = release_date(published)
     if (repo not in app_repositories(app) or normalized_repo(app.get("source_url")) not in (None, repo)
             or not when or app.get("status") not in {"Verified", "Legacy", "Archive"}):

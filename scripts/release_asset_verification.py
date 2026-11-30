@@ -18,7 +18,7 @@ import requests
 
 from scripts.audit_zip_vpks import check_entries, check_inner, MAX_VPK
 from scripts.archive_backup_batch import Deferred, stream_download
-from scripts.sync_release_updates import release_asset_url_matches
+from scripts.sync_release_updates import release_asset_url_matches, approved_external_asset, SCUMMVM_APPROVED
 
 MIB = 1024 * 1024
 MAX_TOTAL = 768 * MIB
@@ -69,14 +69,14 @@ def package_title(path):
     return ids[0]
 
 
-def gitlab_download(url, path, maximum, *, deadline):
-    """GitLab only; refuse any redirect outside its own HTTPS host."""
+def gitlab_download(url, path, maximum, *, deadline, hosts=("gitlab.com", "www.gitlab.com")):
+    """Bounded HTTPS download with strict per-hop host allowlist."""
     size = 0
     digest = hashlib.sha256()
     with requests.Session() as session:
         for _ in range(6):
             u = urlparse(url)
-            if (u.scheme != "https" or u.hostname not in {"gitlab.com", "www.gitlab.com"}
+            if (u.scheme != "https" or u.hostname not in hosts
                     or u.username or u.password or u.port or time.monotonic() >= deadline):
                 raise ValueError("untrusted GitLab redirect or time budget")
             with session.get(url, stream=True, allow_redirects=False, timeout=(15, 30)) as response:
@@ -129,8 +129,16 @@ class ReleaseInspector:
         try:
             with tempfile.TemporaryDirectory() as tmp:
                 path = Path(tmp) / "release.vpk"
-                downloader = stream_download if platform == "github" else gitlab_download
-                size, _, sha = downloader(url, path, maximum, deadline=self.deadline)
+                if platform == "scummvm-official":
+                    if url != SCUMMVM_APPROVED["url"]:
+                        raise ValueError("unapproved official package")
+                    size, _, sha = gitlab_download(url, path, maximum, deadline=self.deadline,
+                                                   hosts=("downloads.scummvm.org",))
+                    if sha != SCUMMVM_APPROVED["sha256"]:
+                        raise ValueError("official package digest mismatch")
+                else:
+                    downloader = stream_download if platform == "github" else gitlab_download
+                    size, _, sha = downloader(url, path, maximum, deadline=self.deadline)
                 if size <= 0 or (declared is not None and size != declared):
                     raise ValueError("asset size mismatch")
                 title = package_title(path)
@@ -142,6 +150,18 @@ class ReleaseInspector:
             result = (None, "direct VPK download/identity/integrity verification failed")
         self.cache[key] = result
         return result
+
+    def select_external(self, app, item, repo, asset):
+        if not approved_external_asset(app, item, repo, asset.get("download_url")):
+            return None, "unapproved external VPK"
+        proof, reason = self.inspect(asset, "scummvm-official")
+        if proof is None:
+            return None, reason
+        if (proof["title_id"] != str(app.get("title_id") or "").upper()
+                or proof["sha256"] != SCUMMVM_APPROVED["sha256"]):
+            return None, "external VPK Title ID or digest mismatch"
+        print("VERIFIED OFFICIAL", app["id"], proof, flush=True)
+        return dict(asset, size=proof["size"]), "verified"
 
     def select(self, app, item, repo, assets):
         platform = item.get("platform")

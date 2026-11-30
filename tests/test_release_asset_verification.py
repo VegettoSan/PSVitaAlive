@@ -140,6 +140,47 @@ class TestEnhancedReleaseVerification(unittest.TestCase):
         self.assertFalse(legacy_mh4u_layout_locked(dict(original, title_id="AZAHMH4UB")))
         self.assertFalse(legacy_mh4u_layout_locked(app()))
 
+    def test_reviewed_scratch_transition_requires_binary(self):
+        from scripts.sync_release_updates import reviewed_transition
+        obj = dict(app(), id="scratch-everywhere", version="Beta Build 40")
+        repo = "scratcheverywhere/scratcheverywhere"
+        obj["source_url"] = "https://github.com/" + repo
+        obj["links"][0]["url"] = "https://archive.org/download/scratch/scratch.vpk"
+        item = release(repo=repo, tag="1.3", assets=[{
+            "name": "scratch-vita.vpk", "size": 400,
+            "download_url": "https://github.com/" + repo + "/releases/download/1.3/scratch-vita.vpk"}])
+        self.assertTrue(reviewed_transition(obj, item, repo))
+        self.assertIsNone(release_update(obj, item, repo, enhanced=True)[0])
+        inspector = ReleaseInspector()
+        with patch.object(inspector, "inspect", return_value=proof()):
+            result, reason = release_update(obj, item, repo, enhanced=True, inspector=inspector)
+        self.assertEqual(reason, "ready")
+        self.assertEqual(result["version"], "1.3")
+        self.assertFalse(reviewed_transition(dict(obj, id="other"), item, repo))
+
+    def test_known_game_files_migrations_hold(self):
+        from scripts.sync_release_updates import data_layout_review
+        obj = dict(app(), id="real-racing-3")
+        obj["links"].append({"type": "Game Files", "name": "Data", "url": "https://archive.org/download/data/data.zip"})
+        repo = "chuta7x/real-racing-3-port-release"
+        self.assertTrue(data_layout_review(obj, repo))
+        self.assertIn("Game Files manual review", release_update(obj, release(), repo, enhanced=True)[1])
+        self.assertIsNone(data_layout_review(dict(obj, id="other"), repo))
+
+    def test_scummvm_requires_official_digest_and_title(self):
+        from scripts.sync_release_updates import SCUMMVM_APPROVED
+        inspector = ReleaseInspector()
+        obj = dict(app(), id="scummvm", title_id="VSCU00001", version="2026.3.0")
+        obj["links"][0]["url"] = "https://archive.org/download/scummvm/old.vpk"
+        repo = "scummvm/scummvm"
+        item = release(repo=repo, tag="v2026.4.0", assets=[])
+        with patch.object(inspector, "inspect", return_value=({"title_id": "VSCU00001", "sha256": SCUMMVM_APPROVED["sha256"], "size": 400}, "verified")):
+            result, reason = release_update(obj, item, repo, enhanced=True, inspector=inspector)
+        self.assertEqual(reason, "ready")
+        self.assertEqual(result["links"][0]["url"], SCUMMVM_APPROVED["url"])
+        with patch.object(inspector, "inspect", return_value=proof("VSCU00001")):
+            self.assertIsNone(release_update(obj, item, repo, enhanced=True, inspector=inspector)[0])
+
     def test_no_trusted_url_never_downloads(self):
         inspector = ReleaseInspector()
         with patch.object(inspector, "inspect", side_effect=AssertionError("must not fetch")):
