@@ -1,6 +1,19 @@
 {
   "schema_version": 1,
-  "inflight": {},
+  "inflight": {
+    "stspsvita": {
+      "version": "1.0.4",
+      "source_url": "https://github.com/mmrmagno/stspsvita/releases/download/v1.0.4/STSPSVITA.vpk",
+      "archive_identifier": "psvitaalive-stspsvita",
+      "filename": "stspsvita v1.0.4.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-11-30T01:10:58+00:00",
+      "size_bytes": 415898,
+      "title_id": "STSV00001",
+      "sha256": "ef350ad7ae50d4ce60c85a5d8f98296cf7f4e7322074785f23c5d9e8a5717004",
+      "md5": "60b231acafca51058457f5d1c1c3110b"
+    }
+  },
   "superseded": {
     "nfs-carbon": {
       "nfs-carbon v0.1.6.vpk": {
