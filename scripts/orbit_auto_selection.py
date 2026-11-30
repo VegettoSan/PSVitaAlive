@@ -18,8 +18,8 @@ from scripts.catalog_schema_v2 import to_v1
 QUEUE = "https://raw.githubusercontent.com/VegettoSan/PsVita-Homebrews-New-Releases/main/data/discovery/enrichment_state.json"
 RECEIPTS = Path("data/orbit_imports")
 CURSOR = Path("data/orbit_import_cursor.json")
-# Orbit V8: do not publish a queued classification from an older revision.
-MIN_CLASSIFIER_REVISION = 11
+# Orbit: do not publish a queued classification from an older revision.
+MIN_CLASSIFIER_REVISION = 12
 
 
 def require(ok, message):
