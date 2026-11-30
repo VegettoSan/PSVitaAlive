@@ -197,17 +197,17 @@
       "strategy",
       "engine-port"
     ],
-    "v": "0.10.8",
+    "v": "0.10.9",
     "vd": "2026-11-29",
     "req": "- The first start compiles nothing if the shipped shaders match; otherwise it needs libshacccg.suprx in ur0:data/ (the same file other homebrew ports use).",
-    "sz": 1891302,
+    "sz": 1891622,
     "st": "Verified",
     "l": [
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://archive.org/download/manhunt-1-2-ps-vita-port/manhunt%20v0.10.8.vpk",
-        "sz": 1891302,
+        "u": "https://github.com/xesf/manhunt-releases/releases/download/v0.10.9/manhunt-v0.10.9-vita.vpk",
+        "sz": 1891622,
         "rec": true
       },
       {
@@ -229,6 +229,55 @@
     "ic": "https://archive.org/download/manhunt-1-2-ps-vita-port/icon0.png",
     "ss": [
       "https://archive.org/download/manhunt-1-2-ps-vita-port/shot.png"
+    ]
+  },
+  {
+    "id": "marvel-vs-capcom-2-dc-port",
+    "tid": "MVC200002",
+    "n": "Marvel vs. Capcom 2 (DC Port)",
+    "d": "A native PS Vita port of Marvel vs. Capcom 2: New Age of Heroes (Dreamcast/NAOMI version).",
+    "ld": "A native PS Vita port of Marvel vs. Capcom 2: New Age of Heroes (Dreamcast/NAOMI version). It is not an emulator: the game's code is natively compiled for the Vita's ARM CPU, and the port supplies what the Dreamcast and Sega's libraries did, with vitaGL drawing on the Vita's GPU.",
+    "aids": [
+      "zsamyman"
+    ],
+    "cid": "ports",
+    "sids": [
+      "arcade",
+      "strategy",
+      "source-port"
+    ],
+    "v": "1.0.1",
+    "vd": "2026-11-29",
+    "req": "- Put the USA image of the disc (.chd, .gdi, .cue, or an .iso of track 3), in ux0:data/mvc_2/disc/.",
+    "sz": 9070606,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/zSamyMan/mvc2-vita/releases/download/v1.0.1/mvc2dc.vpk",
+        "sz": 9070606,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/psvitaalive-marvel-vs.-capcom-2-dc/Game%20Files%20for%20PSVA.zip",
+        "sz": 220096102,
+        "xp": "ux0:data/",
+        "ips": [
+          "mvc_2"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/zSamyMan/mvc2-vita"
+      }
+    ],
+    "ic": "https://archive.org/download/psvitaalive-marvel-vs.-capcom-2-dc/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-marvel-vs.-capcom-2-dc/shot0.png"
     ]
   },
   {
@@ -337,6 +386,66 @@
     "su": "https://github.com/ATSPwang618/mofa-vita",
     "sn": "GitHub",
     "cl": "1.20: support for the updated higher-quality asset pack; assets must be regenerated. See the release page and preparation guide for the current pipeline."
+  },
+  {
+    "id": "nfs-underground-2",
+    "tid": "NFSU2VITA",
+    "n": "NFS Underground 2",
+    "d": "Need for Speed Underground 2 port for the PS VITA",
+    "ld": "A fan project that enables you to play your own PC copy of Need For Speed Underground 2 (Version 1.2) on your PS VITA.",
+    "aids": [
+      "danos-x5"
+    ],
+    "cid": "ports",
+    "sids": [
+      "racing",
+      "simulation",
+      "strategy",
+      "source-port"
+    ],
+    "v": "0.9.2",
+    "vd": "2026-11-29",
+    "req": "- PS Vita with HENkaku / Ensō and VitaShell\n- About 2.5 GB free on the memory card\n- CapUnlocker is recommended: it lets the port use the Vita's fourth CPU core.\n- PSVshell is optional but recommended in this playtest state: overclocking the CPU to 500 MHz with it increases performance.",
+    "sz": 12509550,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/danos-x5/NFSUG2_VITA/releases/download/v0.9.2/NFSU2VITA.vpk",
+        "sz": 12509550,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/NFSUG2_VITA/Game%20Files%20for%20PSVA.zip",
+        "sz": 2899102925,
+        "xp": "ux0:data/",
+        "ips": [
+          "NeedForSpeedUnderground2"
+        ]
+      },
+      {
+        "t": "Plugin",
+        "n": "CapUnlocker 1.4 (Recommended)",
+        "u": "https://archive.org/download/plugins-ps-vita/CapUnlocker.skprx",
+        "sz": 5837,
+        "xp": "ur0:tai/",
+        "sec": "*KERNEL",
+        "ln": "ur0:tai/CapUnlocker.skprx",
+        "rq": false
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/danos-x5/NFSUG2_VITA"
+      }
+    ],
+    "ic": "https://archive.org/download/NFSUG2_VITA/icon0.png",
+    "ss": [
+      "https://archive.org/download/NFSUG2_VITA/shot0.png"
+    ]
   },
   {
     "id": "nfsse",
@@ -922,115 +1031,6 @@
         "u": "https://archive.org/download/psvitaalive-fnaf2-ps-vita/fnaf2-ps-vita%20v1.0.2.vpk",
         "rec": true
       }
-    ]
-  },
-  {
-    "id": "marvel-vs-capcom-2-dc-port",
-    "tid": "MVC200002",
-    "n": "Marvel vs. Capcom 2 (DC Port)",
-    "d": "A native PS Vita port of Marvel vs. Capcom 2: New Age of Heroes (Dreamcast/NAOMI version).",
-    "ld": "A native PS Vita port of Marvel vs. Capcom 2: New Age of Heroes (Dreamcast/NAOMI version). It is not an emulator: the game's code is natively compiled for the Vita's ARM CPU, and the port supplies what the Dreamcast and Sega's libraries did, with vitaGL drawing on the Vita's GPU.",
-    "aids": [
-      "zsamyman"
-    ],
-    "cid": "ports",
-    "sids": [
-      "arcade",
-      "strategy",
-      "source-port"
-    ],
-    "v": "1.0.0",
-    "vd": "2026-11-27",
-    "req": "- Put the USA image of the disc (.chd, .gdi, .cue, or an .iso of track 3), in ux0:data/mvc_2/disc/.",
-    "sz": 5347738,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-marvel-vs.-capcom-2-dc/mvc2dc%20v1.0.0.vpk",
-        "sz": 5347738,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/psvitaalive-marvel-vs.-capcom-2-dc/Game%20Files%20for%20PSVA.zip",
-        "sz": 220096102,
-        "xp": "ux0:data/",
-        "ips": [
-          "mvc_2"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/zSamyMan/mvc2-vita"
-      }
-    ],
-    "ic": "https://archive.org/download/psvitaalive-marvel-vs.-capcom-2-dc/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-marvel-vs.-capcom-2-dc/shot0.png"
-    ]
-  },
-  {
-    "id": "nfs-underground-2",
-    "tid": "NFSU2VITA",
-    "n": "NFS Underground 2",
-    "d": "Need for Speed Underground 2 port for the PS VITA",
-    "ld": "A fan project that enables you to play your own PC copy of Need For Speed Underground 2 (Version 1.2) on your PS VITA.",
-    "aids": [
-      "danos-x5"
-    ],
-    "cid": "ports",
-    "sids": [
-      "racing",
-      "simulation",
-      "strategy",
-      "source-port"
-    ],
-    "v": "0.9.1",
-    "vd": "2026-11-27",
-    "req": "- PS Vita with HENkaku / Ensō and VitaShell\n- About 2.5 GB free on the memory card\n- CapUnlocker is recommended: it lets the port use the Vita's fourth CPU core.\n- PSVshell is optional but recommended in this playtest state: overclocking the CPU to 500 MHz with it increases performance.",
-    "sz": 11776045,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/NFSUG2_VITA/nfs-underground-2%20v0.9.1.vpk",
-        "sz": 11776045,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/NFSUG2_VITA/Game%20Files%20for%20PSVA.zip",
-        "sz": 2899102925,
-        "xp": "ux0:data/",
-        "ips": [
-          "NeedForSpeedUnderground2"
-        ]
-      },
-      {
-        "t": "Plugin",
-        "n": "CapUnlocker 1.4 (Recommended)",
-        "u": "https://archive.org/download/plugins-ps-vita/CapUnlocker.skprx",
-        "sz": 5837,
-        "xp": "ur0:tai/",
-        "sec": "*KERNEL",
-        "ln": "ur0:tai/CapUnlocker.skprx",
-        "rq": false
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/danos-x5/NFSUG2_VITA"
-      }
-    ],
-    "ic": "https://archive.org/download/NFSUG2_VITA/icon0.png",
-    "ss": [
-      "https://archive.org/download/NFSUG2_VITA/shot0.png"
     ]
   },
   {
