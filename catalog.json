@@ -967,9 +967,9 @@
     ],
     "req": "- Copy the contents of out/ to ux0: on the Vita. Over Wi-Fi, press SELECT in VitaShell\n- Install ux0:SlayTheSpire.vpk with VitaShell.\n- Pull the new builder image and do the install again. Your saves in ux0:data/stsvita/ are",
     "st": "Archive",
-    "v": "1.0.3",
+    "v": "1.0.4",
     "vd": "2026-11-28",
-    "sz": 415891,
+    "sz": 415898,
     "ic": "https://archive.org/download/psvitaalive-stspsvita/icon0.png",
     "ss": [
       "https://archive.org/download/psvitaalive-stspsvita/shot_01.png"
@@ -987,7 +987,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-stspsvita/stspsvita%20v1.0.3.vpk",
+        "u": "https://github.com/mmrmagno/stspsvita/releases/download/v1.0.4/STSPSVITA.vpk",
         "rec": true
       }
     ]
@@ -3346,6 +3346,55 @@
         "u": "https://archive.org/download/psvitaalive-hometidy-vita/hometidy-vita%20v1.0.4.vpk",
         "rec": true
       }
+    ]
+  },
+  {
+    "id": "kotor",
+    "tid": "KOTR00001",
+    "n": "KOTOR",
+    "d": "Star Wars: Knights of the Old Republic on the PlayStation Vita.",
+    "ld": "A native Vita port of the Android release of KOTOR, built with the so-loader technique: rather than reimplementing the game, the loader loads Aspyr's own ARM libraries straight from your copy of the Android build, resolves everything they import against Vita equivalents, and hands control to the game's real entry point. Graphics run through vitaGL, with a from-scratch FMOD audio implementation over sceAudiodec and sceAudioOut underneath.\n\n- PsVitaAlive -",
+    "aids": [
+      "scoobydouche"
+    ],
+    "cid": "ports",
+    "sids": [
+      "action",
+      "adventure",
+      "strategy"
+    ],
+    "v": "0.5.2",
+    "vd": "2026-11-20",
+    "req": "- A Vita or PS TV on firmware that can run HENkaku / taiHEN\n- kubridge.skprx installed as a taiHEN plugin\n- libshacccg.suprx in ur0:data/ — the runtime shader compiler. Use this installer if you don't have it. Without it the game hangs on a black screen at the first shader compile, with no error message.\n- Roughly 2.7 GB free on ux0:",
+    "sz": 2759766,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/ScoobyDouche/VitaKotor/releases/download/v0.5.2/KOTOR.vpk",
+        "sz": 2759766,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/VitaKotor/Game%20Files.zip",
+        "sz": 2576980378,
+        "xp": "ux0:data/",
+        "ips": [
+          "kotor"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/ScoobyDouche/VitaKotor"
+      }
+    ],
+    "ic": "https://archive.org/download/VitaKotor/icon0.png",
+    "ss": [
+      "https://archive.org/download/VitaKotor/shot0.png"
     ]
   },
   {
@@ -8020,6 +8069,52 @@
     ]
   },
   {
+    "id": "zenonia-4-vita",
+    "tid": "PSVZ00004",
+    "n": "Zenonia 4 Vita",
+    "d": "Port of Zenonia 4 for PSVita.",
+    "ld": "ZENONIA 4: Return of the Legend is an action RPG developed and published by Gamevil. This is a port of the Android version for PSVita.\n\n- PsVitaAlive -",
+    "aids": [
+      "metalsyntax"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "v": "1.2.0",
+    "vd": "2026-11-06",
+    "req": "- libshacccg.suprx\n- kubridge.skprx\n- Game Data Files: Android",
+    "sz": 1689263,
+    "st": "Legacy",
+    "ic": "https://archive.org/download/psvitaalive-zenonia-4-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-zenonia-4-vita/shot_01.png"
+    ],
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/MetalSyntax/Zenonia4-psvita-port/releases/download/1.2.0/zenonia_4_pace.vpk",
+        "rec": true
+      },
+      {
+        "t": "Official Website",
+        "n": "Release Page",
+        "u": "https://github.com/MetalSyntax/Zenonia4-psvita-port/releases"
+      },
+      {
+        "t": "Repository",
+        "n": "Repositorio",
+        "u": "https://github.com/MetalSyntax/Zenonia4-psvita-port"
+      }
+    ],
+    "sn": "VitaDB",
+    "si": "1463",
+    "su": "https://github.com/MetalSyntax/Zenonia4-psvita-port",
+    "rp": "https://github.com/MetalSyntax/Zenonia4-psvita-port/releases",
+    "ua": "2026-08-15T09:57:03.725442+00:00"
+  },
+  {
     "id": "asphalt-4-elite-racing-vita",
     "tid": "PSVAER004",
     "n": "Asphalt 4 Elite Racing",
@@ -9454,6 +9549,63 @@
     "ss": [
       "https://archive.org/download/gunforce-2-for-the-ps-vita/shot0.png"
     ]
+  },
+  {
+    "id": "vitarps5",
+    "tid": "VRPS50001",
+    "n": "VitaRPS5",
+    "d": "PS5 streaming application for PSVita.",
+    "ld": "This is a fork built on top of ywnico's excellent vitaki-fork, which itself is based on AAGaming00's Vitaki.\nCredit where it's due: ywnico did the vast majority of the hard work, implementing audio, controls, external network support, wakeup functionality, and numerous critical fixes. AAGaming did the foundational work of porting Chiaki to PS Vita. This fork simply adds UI enhancements and quality-of-life improvements on top of their solid foundation.",
+    "aids": [
+      "claude-ai",
+      "ywnico",
+      "aagaming"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "other"
+    ],
+    "v": "4.2.2",
+    "vd": "2026-11-01",
+    "req": "Not specified",
+    "sz": 3557791,
+    "st": "Legacy",
+    "ic": "https://archive.org/download/psvitaalive-vitarps5/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-vitarps5/shot_01.png",
+      "https://archive.org/download/psvitaalive-vitarps5/shot_02.png",
+      "https://archive.org/download/psvitaalive-vitarps5/shot_03.png",
+      "https://archive.org/download/psvitaalive-vitarps5/shot_04.png",
+      "https://archive.org/download/psvitaalive-vitarps5/shot_05.png"
+    ],
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/mauricio-gg/vitaki-vitarps5/releases/download/v4.2.2/VitaRPS5-v4.2.2.vpk",
+        "rec": true
+      },
+      {
+        "t": "Official Website",
+        "n": "Release Page",
+        "u": "https://github.com/mauricio-gg/vitaki-vitarps5/releases/tag/v3.0.3"
+      },
+      {
+        "t": "Repository",
+        "n": "Repositorio",
+        "u": "https://github.com/mauricio-gg/vitaki-vitarps5"
+      },
+      {
+        "t": "Official Website",
+        "n": "Release Page",
+        "u": "https://github.com/mauricio-gg/vitaki-vitarps5/releases"
+      }
+    ],
+    "sn": "NeoVitaDB",
+    "si": "1356",
+    "su": "https://github.com/mauricio-gg/vitaki-vitarps5",
+    "rp": "https://github.com/mauricio-gg/vitaki-vitarps5/releases/tag/v3.0.3",
+    "ua": "2026-08-10T00:00:00+00:00"
   },
   {
     "id": "batman-arkham-origins",
@@ -11271,55 +11423,6 @@
     "ic": "https://archive.org/download/ignition-vita/icon0.png",
     "ss": [
       "https://archive.org/download/ignition-vita/shot0.png"
-    ]
-  },
-  {
-    "id": "kotor",
-    "tid": "KOTR00001",
-    "n": "KOTOR",
-    "d": "Star Wars: Knights of the Old Republic on the PlayStation Vita.",
-    "ld": "A native Vita port of the Android release of KOTOR, built with the so-loader technique: rather than reimplementing the game, the loader loads Aspyr's own ARM libraries straight from your copy of the Android build, resolves everything they import against Vita equivalents, and hands control to the game's real entry point. Graphics run through vitaGL, with a from-scratch FMOD audio implementation over sceAudiodec and sceAudioOut underneath.\n\n- PsVitaAlive -",
-    "aids": [
-      "scoobydouche"
-    ],
-    "cid": "ports",
-    "sids": [
-      "action",
-      "adventure",
-      "strategy"
-    ],
-    "v": "0.5.0",
-    "vd": "2026-10-24",
-    "req": "- A Vita or PS TV on firmware that can run HENkaku / taiHEN\n- kubridge.skprx installed as a taiHEN plugin\n- libshacccg.suprx in ur0:data/ — the runtime shader compiler. Use this installer if you don't have it. Without it the game hangs on a black screen at the first shader compile, with no error message.\n- Roughly 2.7 GB free on ux0:",
-    "sz": 2726298,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/VitaKotor/KOTOR%20v0.5.0.vpk",
-        "sz": 2726298,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/VitaKotor/Game%20Files.zip",
-        "sz": 2576980378,
-        "xp": "ux0:data/",
-        "ips": [
-          "kotor"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/ScoobyDouche/VitaKotor"
-      }
-    ],
-    "ic": "https://archive.org/download/VitaKotor/icon0.png",
-    "ss": [
-      "https://archive.org/download/VitaKotor/shot0.png"
     ]
   },
   {
@@ -16817,57 +16920,6 @@
     "ua": "2026-08-20T09:53:08.634753+00:00"
   },
   {
-    "id": "pkgj",
-    "tid": "PKGJ00000",
-    "n": "PKGj",
-    "d": "PKG downloader/installer that downloads and unpacks PKG files directly on the Vita, together with NoNpDrm/NoPsmDrm fake licenses. Supports PS Vita, PSP and PSX content.",
-    "ld": "NoPayStation Client for PSVita.",
-    "aids": [
-      "blastrock"
-    ],
-    "cid": "utilities",
-    "sids": [
-      "other"
-    ],
-    "v": "v.0.57",
-    "vd": "2026-08-20",
-    "req": "Not specified",
-    "sz": 1479217,
-    "st": "Legacy",
-    "ic": "https://archive.org/download/psvitaalive-pkgj/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-pkgj/shot_01.png"
-    ],
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-pkgj/pkgj.vpk",
-        "rec": true
-      },
-      {
-        "t": "Official Website",
-        "n": "Release Page",
-        "u": "https://github.com/blastrock/pkgj/releases/tag/v0.57"
-      },
-      {
-        "t": "Repository",
-        "n": "Repositorio",
-        "u": "https://github.com/blastrock/pkgj"
-      },
-      {
-        "t": "Official Website",
-        "n": "Release Page",
-        "u": "https://github.com/blastrock/pkgj/releases"
-      }
-    ],
-    "sn": "NeoVitaDB",
-    "si": "1991",
-    "su": "https://github.com/blastrock/pkgj",
-    "rp": "https://github.com/blastrock/pkgj/releases/tag/v0.57",
-    "ua": "2026-08-15T09:57:03.730733+00:00"
-  },
-  {
     "id": "zenonia-1-remastered-vita",
     "tid": "ZNNA00002",
     "n": "Zenonia 1 Remastered Vita",
@@ -17040,6 +17092,264 @@
     "ua": "2026-08-13T15:34:48.603138+00:00"
   },
   {
+    "id": "pgba",
+    "tid": "PGBA00001",
+    "n": "pGBA",
+    "d": "GBA emulator for PSVita.",
+    "ld": "Multiplatfor GBA emulator based on mGBA.",
+    "aids": [
+      "cpasjuste"
+    ],
+    "cid": "emulators",
+    "sids": [
+      "other"
+    ],
+    "v": "7.2",
+    "vd": "2026-08-18",
+    "req": "Not specified",
+    "sz": 3654153,
+    "st": "Legacy",
+    "ic": "https://archive.org/download/psvitaalive-pgba/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-pgba/shot_01.png"
+    ],
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Cpasjuste/pemu/releases/download/v7.2/pgba.vpk",
+        "rec": true
+      },
+      {
+        "t": "Official Website",
+        "n": "Release Page",
+        "u": "https://github.com/Cpasjuste/pemu/releases"
+      },
+      {
+        "t": "Official Website",
+        "n": "Release Page",
+        "u": "https://github.com/Cpasjuste/pemu/releases/tag/v7.1"
+      },
+      {
+        "t": "Repository",
+        "n": "Repositorio",
+        "u": "https://github.com/Cpasjuste/pemu"
+      }
+    ],
+    "sn": "VitaHomebrewDB",
+    "si": "1358",
+    "su": "https://github.com/Cpasjuste/pemu",
+    "rp": "https://github.com/Cpasjuste/pemu/releases",
+    "ua": "2026-08-13T15:34:48.371103+00:00"
+  },
+  {
+    "id": "pfbn",
+    "tid": "PFBN00001",
+    "n": "pFBN",
+    "d": "Arcade emulator for PSVITA.",
+    "ld": "Several Arcades emulator, multiplatform port of FinalBurn Neo emulator.",
+    "aids": [
+      "cpasjuste"
+    ],
+    "cid": "emulators",
+    "sids": [
+      "other"
+    ],
+    "v": "7.2",
+    "vd": "2026-08-18",
+    "req": "Not specified",
+    "sz": 15451845,
+    "st": "Legacy",
+    "ic": "https://archive.org/download/psvitaalive-pfbn/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-pfbn/shot_01.png",
+      "https://archive.org/download/psvitaalive-pfbn/shot_02.png"
+    ],
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Cpasjuste/pemu/releases/download/v7.2/pfbneo.vpk",
+        "rec": true
+      },
+      {
+        "t": "Official Website",
+        "n": "Release Page",
+        "u": "https://github.com/Cpasjuste/pemu/releases"
+      },
+      {
+        "t": "Official Website",
+        "n": "Release Page",
+        "u": "https://github.com/Cpasjuste/pemu/releases/tag/v7.1"
+      },
+      {
+        "t": "Repository",
+        "n": "Repositorio",
+        "u": "https://github.com/Cpasjuste/pemu/tree/master/pfbneo"
+      }
+    ],
+    "sn": "VitaHomebrewDB",
+    "si": "800",
+    "su": "https://github.com/Cpasjuste/pemu/tree/master/pfbneo",
+    "rp": "https://github.com/Cpasjuste/pemu/releases",
+    "ua": "2026-08-13T15:34:48.370984+00:00"
+  },
+  {
+    "id": "pnes",
+    "tid": "PNES00001",
+    "n": "pNES",
+    "d": "NES emulator for PSVITA.",
+    "ld": "NES emulator, multiplatform port of Nestopia emulator.",
+    "aids": [
+      "cpasjuste"
+    ],
+    "cid": "emulators",
+    "sids": [
+      "other"
+    ],
+    "v": "7.2",
+    "vd": "2026-08-18",
+    "req": "Not specified",
+    "sz": 4535618,
+    "st": "Legacy",
+    "ic": "https://archive.org/download/psvitaalive-pnes/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-pnes/shot_01.png",
+      "https://archive.org/download/psvitaalive-pnes/shot_02.png"
+    ],
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Cpasjuste/pemu/releases/download/v7.2/pnes.vpk",
+        "rec": true
+      },
+      {
+        "t": "Official Website",
+        "n": "Release Page",
+        "u": "https://github.com/Cpasjuste/pemu/releases"
+      },
+      {
+        "t": "Official Website",
+        "n": "Release Page",
+        "u": "https://github.com/Cpasjuste/pemu/releases/tag/v7.1"
+      },
+      {
+        "t": "Repository",
+        "n": "Repositorio",
+        "u": "https://github.com/Cpasjuste/pemu/tree/master/pnes"
+      }
+    ],
+    "sn": "VitaHomebrewDB",
+    "si": "799",
+    "su": "https://github.com/Cpasjuste/pemu/tree/master/pnes",
+    "rp": "https://github.com/Cpasjuste/pemu/releases",
+    "ua": "2026-08-13T15:34:48.370866+00:00"
+  },
+  {
+    "id": "pgen",
+    "tid": "PGEN00001",
+    "n": "pGEN",
+    "d": "Sega Genesis emulator for PSVITA.",
+    "ld": "Sega Genesis emulator, multiplatform port of Genesis Plus GX.",
+    "aids": [
+      "cpasjuste"
+    ],
+    "cid": "emulators",
+    "sids": [
+      "other"
+    ],
+    "v": "7.2",
+    "vd": "2026-08-18",
+    "req": "Not specified",
+    "sz": 3871356,
+    "st": "Legacy",
+    "ic": "https://archive.org/download/psvitaalive-pgen/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-pgen/shot_01.png"
+    ],
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Cpasjuste/pemu/releases/download/v7.2/pgen.vpk",
+        "rec": true
+      },
+      {
+        "t": "Official Website",
+        "n": "Release Page",
+        "u": "https://github.com/Cpasjuste/pemu/releases"
+      },
+      {
+        "t": "Official Website",
+        "n": "Release Page",
+        "u": "https://github.com/Cpasjuste/pemu/releases/tag/v7.1"
+      },
+      {
+        "t": "Repository",
+        "n": "Repositorio",
+        "u": "https://github.com/Cpasjuste/pemu/tree/master/pgen"
+      }
+    ],
+    "sn": "VitaHomebrewDB",
+    "si": "820",
+    "su": "https://github.com/Cpasjuste/pemu/tree/master/pgen",
+    "rp": "https://github.com/Cpasjuste/pemu/releases",
+    "ua": "2026-08-13T15:34:48.370750+00:00"
+  },
+  {
+    "id": "psnes",
+    "tid": "PSNE00001",
+    "n": "pSNES",
+    "d": "SNES emulator for PSVITA.",
+    "ld": "SNES emulator, multiplatform port of snes9x emulator.",
+    "aids": [
+      "cpasjuste"
+    ],
+    "cid": "emulators",
+    "sids": [
+      "other"
+    ],
+    "v": "7.2",
+    "vd": "2026-08-18",
+    "req": "Not specified",
+    "sz": 4414449,
+    "st": "Legacy",
+    "ic": "https://archive.org/download/psvitaalive-psnes/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-psnes/shot_01.png",
+      "https://archive.org/download/psvitaalive-psnes/shot_02.png"
+    ],
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Cpasjuste/pemu/releases/download/v7.2/psnes.vpk",
+        "rec": true
+      },
+      {
+        "t": "Official Website",
+        "n": "Official Website",
+        "u": "https://gbatemp.net/threads/psnes-a-snes9x-port-for-the-ps-vita.509360/"
+      },
+      {
+        "t": "Official Website",
+        "n": "Release Page",
+        "u": "https://github.com/Cpasjuste/pemu/releases/tag/v7.1"
+      },
+      {
+        "t": "Repository",
+        "n": "Repositorio",
+        "u": "https://github.com/Cpasjuste/pemu"
+      }
+    ],
+    "sn": "VitaHomebrewDB",
+    "si": "546",
+    "su": "https://github.com/Cpasjuste/pemu",
+    "rp": "https://gbatemp.net/threads/psnes-a-snes9x-port-for-the-ps-vita.509360/",
+    "ua": "2026-08-13T15:34:48.370631+00:00"
+  },
+  {
     "id": "cod-boz-vita",
     "tid": "BOZ000001",
     "n": "COD: BOZ Vita",
@@ -17192,52 +17502,6 @@
     "su": "https://github.com/withLogic/zenonia2-remaster-vita",
     "rp": "https://github.com/withLogic/zenonia2-remaster-vita/releases",
     "ua": "2026-08-15T22:14"
-  },
-  {
-    "id": "zenonia-4-vita",
-    "tid": "PSVZ00004",
-    "n": "Zenonia 4 Vita",
-    "d": "Port of Zenonia 4 for PSVita.",
-    "ld": "ZENONIA 4: Return of the Legend is an action RPG developed and published by Gamevil. This is a port of the Android version for PSVita.\n\n- PsVitaAlive -",
-    "aids": [
-      "metalsyntax"
-    ],
-    "cid": "ports",
-    "sids": [
-      "other"
-    ],
-    "v": "v.1.0.0",
-    "vd": "2026-08-15",
-    "req": "- libshacccg.suprx\n- kubridge.skprx\n- Game Data Files: Android",
-    "sz": 1634680,
-    "st": "Legacy",
-    "ic": "https://archive.org/download/psvitaalive-zenonia-4-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-zenonia-4-vita/shot_01.png"
-    ],
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-zenonia-4-vita/zenonia-4-vita.vpk",
-        "rec": true
-      },
-      {
-        "t": "Official Website",
-        "n": "Release Page",
-        "u": "https://github.com/MetalSyntax/Zenonia4-psvita-port/releases"
-      },
-      {
-        "t": "Repository",
-        "n": "Repositorio",
-        "u": "https://github.com/MetalSyntax/Zenonia4-psvita-port"
-      }
-    ],
-    "sn": "VitaDB",
-    "si": "1463",
-    "su": "https://github.com/MetalSyntax/Zenonia4-psvita-port",
-    "rp": "https://github.com/MetalSyntax/Zenonia4-psvita-port/releases",
-    "ua": "2026-08-15T09:57:03.725442+00:00"
   },
   {
     "id": "red-ball-4",
@@ -20799,6 +21063,57 @@
     "ua": "2026-08-13T15:34:48.340454+00:00"
   },
   {
+    "id": "pkgj",
+    "tid": "PKGJ00000",
+    "n": "PKGj",
+    "d": "PKG downloader/installer that downloads and unpacks PKG files directly on the Vita, together with NoNpDrm/NoPsmDrm fake licenses. Supports PS Vita, PSP and PSX content.",
+    "ld": "NoPayStation Client for PSVita.",
+    "aids": [
+      "blastrock"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "other"
+    ],
+    "v": "0.61-test0",
+    "vd": "2026-06-07",
+    "req": "Not specified",
+    "sz": 2945465,
+    "st": "Legacy",
+    "ic": "https://archive.org/download/psvitaalive-pkgj/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-pkgj/shot_01.png"
+    ],
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/blastrock/pkgj/releases/download/v0.61-test0/pkgj.vpk",
+        "rec": true
+      },
+      {
+        "t": "Official Website",
+        "n": "Release Page",
+        "u": "https://github.com/blastrock/pkgj/releases/tag/v0.57"
+      },
+      {
+        "t": "Repository",
+        "n": "Repositorio",
+        "u": "https://github.com/blastrock/pkgj"
+      },
+      {
+        "t": "Official Website",
+        "n": "Release Page",
+        "u": "https://github.com/blastrock/pkgj/releases"
+      }
+    ],
+    "sn": "NeoVitaDB",
+    "si": "1991",
+    "su": "https://github.com/blastrock/pkgj",
+    "rp": "https://github.com/blastrock/pkgj/releases/tag/v0.57",
+    "ua": "2026-08-15T09:57:03.730733+00:00"
+  },
+  {
     "id": "super-hexagon-vita",
     "tid": "SHXV00001",
     "n": "Super Hexagon Vita",
@@ -22987,63 +23302,6 @@
     "ua": "2020-01-01T00:00:00+00:00"
   },
   {
-    "id": "vitarps5",
-    "tid": "VRPS50001",
-    "n": "VitaRPS5",
-    "d": "PS5 streaming application for PSVita.",
-    "ld": "This is a fork built on top of ywnico's excellent vitaki-fork, which itself is based on AAGaming00's Vitaki.\nCredit where it's due: ywnico did the vast majority of the hard work, implementing audio, controls, external network support, wakeup functionality, and numerous critical fixes. AAGaming did the foundational work of porting Chiaki to PS Vita. This fork simply adds UI enhancements and quality-of-life improvements on top of their solid foundation.",
-    "aids": [
-      "claude-ai",
-      "ywnico",
-      "aagaming"
-    ],
-    "cid": "utilities",
-    "sids": [
-      "other"
-    ],
-    "v": "v.3.1.0",
-    "vd": "2026-03-05",
-    "req": "Not specified",
-    "sz": 4108047,
-    "st": "Legacy",
-    "ic": "https://archive.org/download/psvitaalive-vitarps5/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-vitarps5/shot_01.png",
-      "https://archive.org/download/psvitaalive-vitarps5/shot_02.png",
-      "https://archive.org/download/psvitaalive-vitarps5/shot_03.png",
-      "https://archive.org/download/psvitaalive-vitarps5/shot_04.png",
-      "https://archive.org/download/psvitaalive-vitarps5/shot_05.png"
-    ],
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-vitarps5/VitakiFork-v3.0.3.vpk",
-        "rec": true
-      },
-      {
-        "t": "Official Website",
-        "n": "Release Page",
-        "u": "https://github.com/mauricio-gg/vitaki-vitarps5/releases/tag/v3.0.3"
-      },
-      {
-        "t": "Repository",
-        "n": "Repositorio",
-        "u": "https://github.com/mauricio-gg/vitaki-vitarps5"
-      },
-      {
-        "t": "Official Website",
-        "n": "Release Page",
-        "u": "https://github.com/mauricio-gg/vitaki-vitarps5/releases"
-      }
-    ],
-    "sn": "NeoVitaDB",
-    "si": "1356",
-    "su": "https://github.com/mauricio-gg/vitaki-vitarps5",
-    "rp": "https://github.com/mauricio-gg/vitaki-vitarps5/releases/tag/v3.0.3",
-    "ua": "2026-08-10T00:00:00+00:00"
-  },
-  {
     "id": "baldur-s-gate-dark-alliance-vita",
     "tid": "BGDA00001",
     "n": "Baldur's Gate: Dark Alliance Vita",
@@ -23811,264 +24069,6 @@
     "su": "https://github.com/daniemun/PartyHard-PSVITA-Port",
     "rp": "https://github.com/daniemun/PartyHard-PSVITA-Port",
     "ua": "2026-08-13T15:34:48.371221+00:00"
-  },
-  {
-    "id": "pgba",
-    "tid": "PGBA00001",
-    "n": "pGBA",
-    "d": "GBA emulator for PSVita.",
-    "ld": "Multiplatfor GBA emulator based on mGBA.",
-    "aids": [
-      "cpasjuste"
-    ],
-    "cid": "emulators",
-    "sids": [
-      "other"
-    ],
-    "v": "v.7.1",
-    "vd": "2025-12-30",
-    "req": "Not specified",
-    "sz": 3202992,
-    "st": "Legacy",
-    "ic": "https://archive.org/download/psvitaalive-pgba/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-pgba/shot_01.png"
-    ],
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-pgba/pgba.vpk",
-        "rec": true
-      },
-      {
-        "t": "Official Website",
-        "n": "Release Page",
-        "u": "https://github.com/Cpasjuste/pemu/releases"
-      },
-      {
-        "t": "Official Website",
-        "n": "Release Page",
-        "u": "https://github.com/Cpasjuste/pemu/releases/tag/v7.1"
-      },
-      {
-        "t": "Repository",
-        "n": "Repositorio",
-        "u": "https://github.com/Cpasjuste/pemu"
-      }
-    ],
-    "sn": "VitaHomebrewDB",
-    "si": "1358",
-    "su": "https://github.com/Cpasjuste/pemu",
-    "rp": "https://github.com/Cpasjuste/pemu/releases",
-    "ua": "2026-08-13T15:34:48.371103+00:00"
-  },
-  {
-    "id": "pfbn",
-    "tid": "PFBN00001",
-    "n": "pFBN",
-    "d": "Arcade emulator for PSVITA.",
-    "ld": "Several Arcades emulator, multiplatform port of FinalBurn Neo emulator.",
-    "aids": [
-      "cpasjuste"
-    ],
-    "cid": "emulators",
-    "sids": [
-      "other"
-    ],
-    "v": "v.7.1",
-    "vd": "2025-12-30",
-    "req": "Not specified",
-    "sz": 14675424,
-    "st": "Legacy",
-    "ic": "https://archive.org/download/psvitaalive-pfbn/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-pfbn/shot_01.png",
-      "https://archive.org/download/psvitaalive-pfbn/shot_02.png"
-    ],
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-pfbn/pfbn.vpk",
-        "rec": true
-      },
-      {
-        "t": "Official Website",
-        "n": "Release Page",
-        "u": "https://github.com/Cpasjuste/pemu/releases"
-      },
-      {
-        "t": "Official Website",
-        "n": "Release Page",
-        "u": "https://github.com/Cpasjuste/pemu/releases/tag/v7.1"
-      },
-      {
-        "t": "Repository",
-        "n": "Repositorio",
-        "u": "https://github.com/Cpasjuste/pemu/tree/master/pfbneo"
-      }
-    ],
-    "sn": "VitaHomebrewDB",
-    "si": "800",
-    "su": "https://github.com/Cpasjuste/pemu/tree/master/pfbneo",
-    "rp": "https://github.com/Cpasjuste/pemu/releases",
-    "ua": "2026-08-13T15:34:48.370984+00:00"
-  },
-  {
-    "id": "pnes",
-    "tid": "PNES00001",
-    "n": "pNES",
-    "d": "NES emulator for PSVITA.",
-    "ld": "NES emulator, multiplatform port of Nestopia emulator.",
-    "aids": [
-      "cpasjuste"
-    ],
-    "cid": "emulators",
-    "sids": [
-      "other"
-    ],
-    "v": "v.7.1",
-    "vd": "2025-12-30",
-    "req": "Not specified",
-    "sz": 3966663,
-    "st": "Legacy",
-    "ic": "https://archive.org/download/psvitaalive-pnes/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-pnes/shot_01.png",
-      "https://archive.org/download/psvitaalive-pnes/shot_02.png"
-    ],
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-pnes/pnes.vpk",
-        "rec": true
-      },
-      {
-        "t": "Official Website",
-        "n": "Release Page",
-        "u": "https://github.com/Cpasjuste/pemu/releases"
-      },
-      {
-        "t": "Official Website",
-        "n": "Release Page",
-        "u": "https://github.com/Cpasjuste/pemu/releases/tag/v7.1"
-      },
-      {
-        "t": "Repository",
-        "n": "Repositorio",
-        "u": "https://github.com/Cpasjuste/pemu/tree/master/pnes"
-      }
-    ],
-    "sn": "VitaHomebrewDB",
-    "si": "799",
-    "su": "https://github.com/Cpasjuste/pemu/tree/master/pnes",
-    "rp": "https://github.com/Cpasjuste/pemu/releases",
-    "ua": "2026-08-13T15:34:48.370866+00:00"
-  },
-  {
-    "id": "pgen",
-    "tid": "PGEN00001",
-    "n": "pGEN",
-    "d": "Sega Genesis emulator for PSVITA.",
-    "ld": "Sega Genesis emulator, multiplatform port of Genesis Plus GX.",
-    "aids": [
-      "cpasjuste"
-    ],
-    "cid": "emulators",
-    "sids": [
-      "other"
-    ],
-    "v": "v.7.1",
-    "vd": "2025-12-30",
-    "req": "Not specified",
-    "sz": 3425938,
-    "st": "Legacy",
-    "ic": "https://archive.org/download/psvitaalive-pgen/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-pgen/shot_01.png"
-    ],
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-pgen/pgen.vpk",
-        "rec": true
-      },
-      {
-        "t": "Official Website",
-        "n": "Release Page",
-        "u": "https://github.com/Cpasjuste/pemu/releases"
-      },
-      {
-        "t": "Official Website",
-        "n": "Release Page",
-        "u": "https://github.com/Cpasjuste/pemu/releases/tag/v7.1"
-      },
-      {
-        "t": "Repository",
-        "n": "Repositorio",
-        "u": "https://github.com/Cpasjuste/pemu/tree/master/pgen"
-      }
-    ],
-    "sn": "VitaHomebrewDB",
-    "si": "820",
-    "su": "https://github.com/Cpasjuste/pemu/tree/master/pgen",
-    "rp": "https://github.com/Cpasjuste/pemu/releases",
-    "ua": "2026-08-13T15:34:48.370750+00:00"
-  },
-  {
-    "id": "psnes",
-    "tid": "PSNE00001",
-    "n": "pSNES",
-    "d": "SNES emulator for PSVITA.",
-    "ld": "SNES emulator, multiplatform port of snes9x emulator.",
-    "aids": [
-      "cpasjuste"
-    ],
-    "cid": "emulators",
-    "sids": [
-      "other"
-    ],
-    "v": "v.7.1",
-    "vd": "2025-12-30",
-    "req": "Not specified",
-    "sz": 3887269,
-    "st": "Legacy",
-    "ic": "https://archive.org/download/psvitaalive-psnes/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-psnes/shot_01.png",
-      "https://archive.org/download/psvitaalive-psnes/shot_02.png"
-    ],
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-psnes/psnes.vpk",
-        "rec": true
-      },
-      {
-        "t": "Official Website",
-        "n": "Official Website",
-        "u": "https://gbatemp.net/threads/psnes-a-snes9x-port-for-the-ps-vita.509360/"
-      },
-      {
-        "t": "Official Website",
-        "n": "Release Page",
-        "u": "https://github.com/Cpasjuste/pemu/releases/tag/v7.1"
-      },
-      {
-        "t": "Repository",
-        "n": "Repositorio",
-        "u": "https://github.com/Cpasjuste/pemu"
-      }
-    ],
-    "sn": "VitaHomebrewDB",
-    "si": "546",
-    "su": "https://github.com/Cpasjuste/pemu",
-    "rp": "https://gbatemp.net/threads/psnes-a-snes9x-port-for-the-ps-vita.509360/",
-    "ua": "2026-08-13T15:34:48.370631+00:00"
   },
   {
     "id": "neighbours-from-hell",
