@@ -16,10 +16,10 @@
   "v": "1.0",
   "vd": "2026-11-29",
   "sz": 1940302,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nba-jam-hd/80b3da22b30d23f141106beafbb9feb33ef7560d6886c59e0a6a17c50a997364.png",
+  "ic": "https://archive.org/download/psvitaalive-nba-jam-hd/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nba-jam-hd/345826d6e5e3d89d5e516f0349e3cd11d1afe4f56a9fe52951c0b39b95b55f15.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nba-jam-hd/8c0a8f5d3018252a8d79a9014ae2733f84a9a4ad46a1feebafb26c0eb6429da8.png"
+    "https://archive.org/download/psvitaalive-nba-jam-hd/shot_01.png",
+    "https://archive.org/download/psvitaalive-nba-jam-hd/shot_02.png"
   ],
   "sn": "Orbit",
   "si": "gh:1476418641",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/gmejia11/nba-jam-hd/releases/download/v1.0/NBA-JAM-HD-v1.0.vpk",
+      "u": "https://archive.org/download/psvitaalive-nba-jam-hd/nba-jam-hd%20v1.0.vpk",
       "rec": true
     }
   ]
