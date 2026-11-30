@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "app_id": "subahibi-psvita",
+  "candidate_key": "gh:1335962126",
+  "repo": "haskou/subahibi-psvita",
+  "tag": "v1.1.0",
+  "sha256": "4260ddec00e286c8025598e73001704cc7ca6a50fbeb461134b6e0fbde3862ec"
+}

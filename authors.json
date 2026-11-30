@@ -4278,6 +4278,21 @@
     "ic": "https://github.com/HarommelRabbid.png"
   },
   {
+    "id": "haskou",
+    "n": "Haskō",
+    "b": "Don't mind me, I'm an anon with private repos.",
+    "av": "https://avatars.githubusercontent.com/u/102477627?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/haskou",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "hatoving",
     "n": "hatoving",
     "av": "https://github.com/hatoving.png",
