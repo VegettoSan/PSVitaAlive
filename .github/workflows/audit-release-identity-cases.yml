@@ -1,0 +1,72 @@
+name: Audit four release identity cases
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/audit-release-identity-cases.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install 'requests==2.32.5' 'Pillow==12.1.1'
+      - name: Run regression tests
+        run: |
+          python -m unittest discover -s tests -p 'test_sync_release_updates.py' -v
+          python -m unittest discover -s tests -p 'test_release_asset_verification.py' -v
+      - name: Inspect official and preserved packages without modifying catalog
+        run: |
+          python - <<'PY'
+          import tempfile, time, struct, zipfile, json
+          from pathlib import Path
+          from scripts.archive_backup_batch import stream_download
+          from scripts.release_asset_verification import package_title
+          from scripts.audit_zip_vpks import check_inner, MAX_VPK
+          targets = [
+              ("MH4U official dedicated", "https://github.com/SaNch0sE/azahar-vita-mh4u/releases/download/0.4.8-beta/Azahar-MH4U-0.4.8-beta.vpk", False, "ed1900af488a49e2e0baf7ca8f20e0d0eb6666077430e586d77f356b92313f7b"),
+              ("MH4U official replacement", "https://github.com/SaNch0sE/azahar-vita-mh4u/releases/download/0.4.8-beta/Azahar-0.4.8-beta-replaces-Azahar.vpk", False, "a93880b006fc3a25a15997019b789b9b133307b1c5d6a56403b6c4f3d953d6d3"),
+              ("MH4U archived", "https://archive.org/download/monster-hunter-4-ultimate-ps-vita/MH4U%20v0.3.2a.vpk", True, None),
+              ("VitaDeck official", "https://github.com/josephinoo/vitaDeck/releases/download/v0.0.1/vita_deck.vpk", False, "e5f66e5b89fcca9f37f451ef4f255c4806a632ca317bc63feaf29e6ddb89d055"),
+              ("VitaDeck archived", "https://archive.org/download/vita-deck/vita_deck%20v0.0.1.vpk", True, None),
+              ("VagaChat official", "https://github.com/Frxn5J/VagaChatVITA/releases/download/0.1.0/VagaChatVITA.vpk", False, "63c2b55c74f45002939a243de5e1c6c81a01b8ba334ae586fee164b14b0cecb0"),
+              ("VagaChat archived", "https://archive.org/download/psvitaalive-vagachatvita/vagachatvita%20Alpha%200.1.0--a6bfec2bdf7307f0ac25ac45.vpk", True, None),
+          ]
+          for label, url, archive, expected in targets:
+              try:
+                  with tempfile.TemporaryDirectory() as tmp:
+                      p = Path(tmp) / "package.vpk"
+                      end = time.monotonic() + 75
+                      size, _, sha = stream_download(url, p, MAX_VPK, archive=archive, deadline=end)
+                      if expected and sha != expected:
+                          raise ValueError("upstream digest mismatch")
+                      title = package_title(p)
+                      status = check_inner(p, title, end)
+                      entries = {}
+                      with zipfile.ZipFile(p) as z:
+                          info = z.getinfo("sce_sys/param.sfo")
+                          if info.file_size > 65536:
+                              raise ValueError("SFO too large")
+                          data = z.read(info)
+                          _, _, keys, values, count = struct.unpack_from("<4sIIII", data)
+                          for i in range(count):
+                              ko, fmt, ln, mx, off = struct.unpack_from("<HHIII", data, 20 + i*16)
+                              key = data[keys+ko:data.index(b"\0", keys+ko, values)].decode("ascii")
+                              if key in {"APP_VER", "VERSION", "TITLE"} and fmt == 0x0204:
+                                  entries[key] = data[values+off:values+off+ln].rstrip(b"\0").decode("utf-8", "replace")
+                          # Compare the executable and package file digests without executing.
+                          import hashlib
+                          with z.open("eboot.bin") as stream:
+                              h = hashlib.sha256()
+                              while chunk := stream.read(128*1024):
+                                  h.update(chunk)
+                          entries["eboot_sha256"] = h.hexdigest()
+                      print("IDENTITY", json.dumps({"label": label, "title_id": title, "sha256": sha, "size": size, "status": status, **entries}), flush=True)
+              except Exception as exc:
+                  print("IDENTITY", json.dumps({"label": label, "error": str(exc)}), flush=True)
+          PY

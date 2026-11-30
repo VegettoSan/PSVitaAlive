@@ -100,6 +100,27 @@ class TestEnhancedReleaseVerification(unittest.TestCase):
                                             archive_allowed=True, inspector=inspector)
         self.assertEqual(updated["status"], "Archive")
 
+    def test_older_non_vita_stable_does_not_flag_current_pinned_vita_release(self):
+        original = app()
+        latest = release(tag="v1.0", published="2026-10-01T00:00:00Z", prerelease=True,
+                         assets=[{"name": "vita.vpk", "download_url": original["links"][0]["url"]}],
+                         stable_release=release(tag="v1.1", published="2026-09-01T00:00:00Z",
+                                                assets=[{"name": "windows.zip"}]))
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "apps").mkdir()
+            (root / "apps/vita-app.json").write_text(json.dumps(original))
+            changes, skipped = plan_changes(root, {"schema_version": 1, "releases": [latest]},
+                                            enhanced=True)
+        self.assertEqual((changes, skipped), ([], []))
+
+    def test_vagachat_release_is_alpha_despite_numeric_tag(self):
+        from scripts.sync_release_updates import effective_release_version
+        self.assertEqual(effective_release_version({"repo": "Frxn5J/VagaChatVITA",
+                         "tag": "0.1.0", "release_id": "383486972"}), "Alpha 0.1.0")
+        self.assertEqual(effective_release_version({"repo": "Frxn5J/VagaChatVITA",
+                         "tag": "0.1.0", "release_id": "999"}), "0.1.0")
+
     def test_no_trusted_url_never_downloads(self):
         inspector = ReleaseInspector()
         with patch.object(inspector, "inspect", side_effect=AssertionError("must not fetch")):

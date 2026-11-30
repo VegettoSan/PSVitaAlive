@@ -184,6 +184,12 @@ def effective_release_version(item: dict) -> str | None:
     normalize arbitrary release titles or invent version numbers here.
     """
     tag = item.get("tag")
+    # This exact upstream tag is explicitly titled Alpha 0.1.0 by its
+    # developer, although GitHub's prerelease flag is false. Do not infer
+    # that the already catalogued alpha is a new stable release.
+    if (str(item.get("repo") or "").casefold() == "frxn5j/vagachatvita"
+            and tag == "0.1.0" and str(item.get("release_id")) == "383486972"):
+        return "Alpha 0.1.0"
     if item.get("release_channel") != "rolling":
         return str(tag) if version_order(tag) is not None else None
     version = item.get("version")
@@ -657,6 +663,24 @@ def plan_changes(root: Path, snapshot: dict, *, now: datetime | None = None, zip
                     if not trusted_stable:
                         skipped.append(f"{repo}: untrusted stable fallback: manual review")
                         continue
+                # If the current official VPK is already the latest monitored
+                # Vita release, an older non-Vita stable fallback is not an update.
+                # Restrict this to a pinned current download and the exact tag.
+                current, _ = select_current_download(app.get("links"))
+                if (isinstance(stable, dict) and current
+                        and version_order(app.get("version")) is not None
+                        and version_order(app.get("version")) == version_order(effective_release_version(release))
+                        and release_instant(stable.get("published")) is not None
+                        and release_instant(release.get("published")) is not None
+                        and release_instant(stable.get("published")) < release_instant(release.get("published"))
+                        and not any(isinstance(a, dict) and release_asset_is_vpk(a)
+                                    for a in stable.get("assets", []))
+                        and any(isinstance(a, dict) and release_asset_is_vpk(a)
+                                and a.get("download_url") == current.get("url")
+                                and release_asset_url_matches(a.get("download_url"), repo, platform,
+                                                              str(release.get("tag") or ""))
+                                for a in release.get("assets", []))):
+                    continue
                 accept_pre = automatic_prerelease_allowed(app, release, stable, now=now)
                 if release.get("review_required") is True:
                     skipped.append(f"{repo}: developer draft/untested rolling build requires manual review")
