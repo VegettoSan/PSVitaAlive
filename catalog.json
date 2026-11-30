@@ -1567,9 +1567,9 @@
     "v": "0.12.1",
     "vd": "2026-11-27",
     "sz": 3759112,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/tidewater/cd0fab13980ee429f9244f8f9f61ea66192507772e30e84813175c84cecf6008.png",
+    "ic": "https://archive.org/download/psvitaalive-tidewater/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/tidewater/cd0fab13980ee429f9244f8f9f61ea66192507772e30e84813175c84cecf6008.png"
+      "https://archive.org/download/psvitaalive-tidewater/icon0.png"
     ],
     "sn": "Orbit",
     "si": "gh:1428668251",
@@ -1584,7 +1584,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/nlwstein/tidewater/releases/download/v0.12.1/tidewater-0.12.1-vita.vpk",
+        "u": "https://archive.org/download/psvitaalive-tidewater/tidewater%20v0.12.1.vpk",
         "rec": true
       }
     ]
@@ -31352,10 +31352,10 @@
     "v": "Pre-Final",
     "vd": "2024-09-01",
     "sz": 56444645,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pizzadeliveryvita/c7157c9511274a539451553584d3c6a7c3f25c2bc0a62c26d73451e3999787e7.png",
+    "ic": "https://archive.org/download/psvitaalive-pizzadeliveryvita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pizzadeliveryvita/97c96ea905dcb0235d861743496ca4a3314457d43069f8b60d83cdc2217fb755.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pizzadeliveryvita/f1f08d058ba519e7f455a0b63a46b60c7f8f7a6cc1311b40a0f6aa5d93021747.png"
+      "https://archive.org/download/psvitaalive-pizzadeliveryvita/shot_01.png",
+      "https://archive.org/download/psvitaalive-pizzadeliveryvita/shot_02.png"
     ],
     "sn": "Orbit",
     "si": "gh:850687272",
@@ -31370,7 +31370,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/MaloneCZSD/PizzaDeliveryVita/releases/download/Pre-Final/PDBFinal.vpk",
+        "u": "https://archive.org/download/psvitaalive-pizzadeliveryvita/pizzadeliveryvita%20Pre-Final--39201646d2805beedd4f4c63.vpk",
         "rec": true
       }
     ]
@@ -34933,9 +34933,9 @@
     "v": "1.0",
     "vd": "2023-12-02",
     "sz": 228774,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/goodboy-galaxy-gba-demo-vita/ab781599c414d80f351f128012ff17d7f55cf9107fdc01ed6014f3854f700fb4.png",
+    "ic": "https://archive.org/download/psvitaalive-goodboy-galaxy-gba-demo-vita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/goodboy-galaxy-gba-demo-vita/d6da944b7f34e8becf99cd678404ff9817dde8e836643257fd0f574df64d07d7.png"
+      "https://archive.org/download/psvitaalive-goodboy-galaxy-gba-demo-vita/shot_01.png"
     ],
     "sn": "Orbit",
     "si": "gh:726577653",
@@ -34950,7 +34950,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/DRok17/Goodboy-Galaxy-GBA-Demo-Vita/releases/download/v1.0/GDBOYGXDM.vpk",
+        "u": "https://archive.org/download/psvitaalive-goodboy-galaxy-gba-demo-vita/goodboy-galaxy-gba-demo-vita%20v1.0.vpk",
         "rec": true
       }
     ]
@@ -43741,10 +43741,10 @@
     "v": "3.0",
     "vd": "2022-07-08",
     "sz": 41979,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/push-swap-tester-vita/3dadb19fd7555bf89c2d9e142e06092bef354fc791457a020a89c18c979d334b.png",
+    "ic": "https://archive.org/download/psvitaalive-push-swap-tester-vita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/push-swap-tester-vita/d2b8d5b1a7b99f8de1bde164f46469ae0312585ed36dc559d9180cd228e9558a.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/push-swap-tester-vita/39883a3d41c9b86d90ad628c6c1d310ce9685a28a9ad1d86c0084b76b0f0a9a7.png"
+      "https://archive.org/download/psvitaalive-push-swap-tester-vita/shot_01.png",
+      "https://archive.org/download/psvitaalive-push-swap-tester-vita/shot_02.png"
     ],
     "sn": "Orbit",
     "si": "gh:492996799",
@@ -43759,7 +43759,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/l0wigh/push_swap_tester_vita/releases/download/3.0/push_swap_tester.vpk",
+        "u": "https://archive.org/download/psvitaalive-push-swap-tester-vita/push-swap-tester-vita%20v3.0.vpk",
         "rec": true
       }
     ]
