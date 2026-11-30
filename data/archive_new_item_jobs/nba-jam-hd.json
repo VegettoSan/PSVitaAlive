@@ -1,0 +1,56 @@
+{
+  "app_id": "nba-jam-hd",
+  "identifier": "psvitaalive-nba-jam-hd",
+  "source_url": "https://github.com/gmejia11/nba-jam-hd/releases/download/v1.0/NBA-JAM-HD-v1.0.vpk",
+  "files": {
+    "nba-jam-hd v1.0.vpk": {
+      "size": 1940302,
+      "md5": "30516ad649deed7f1b1268c28a6829b3",
+      "sha256": "0a14c99c41acc4d08e9d7780da38b07d56b87cde55e02d4ee4dcc84be5407105"
+    },
+    "icon0.png": {
+      "size": 10158,
+      "md5": "a0275b32c5675aa4a53a8ae7451d5ece",
+      "sha256": "80b3da22b30d23f141106beafbb9feb33ef7560d6886c59e0a6a17c50a997364"
+    },
+    "shot_01.png": {
+      "size": 146344,
+      "md5": "6a0b647cd722832c059cca806ebd2591",
+      "sha256": "345826d6e5e3d89d5e516f0349e3cd11d1afe4f56a9fe52951c0b39b95b55f15"
+    },
+    "shot_02.png": {
+      "size": 129817,
+      "md5": "9cff267b4673cb54d0e30c5c672816fa",
+      "sha256": "8c0a8f5d3018252a8d79a9014ae2733f84a9a4ad46a1feebafb26c0eb6429da8"
+    },
+    "SOURCES.txt": {
+      "size": 803,
+      "md5": "faf855827def9e42eddb2e31649fe1cf",
+      "sha256": "3d5cf4f7b76fb2d31d57f631c1b6618a977a11a9d5d3016b7b293ff267ab2ed8"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nba-jam-hd/80b3da22b30d23f141106beafbb9feb33ef7560d6886c59e0a6a17c50a997364.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nba-jam-hd/345826d6e5e3d89d5e516f0349e3cd11d1afe4f56a9fe52951c0b39b95b55f15.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nba-jam-hd/8c0a8f5d3018252a8d79a9014ae2733f84a9a4ad46a1feebafb26c0eb6429da8.png": "shot_02.png"
+  },
+  "attempted": [
+    "nba-jam-hd v1.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-11-30T01:34:45+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "NBAJ00171",
+    "name": "NBA JAM HD",
+    "search_title": "NBA JAM HD",
+    "version": "1.0",
+    "repo": "gmejia11/nba-jam-hd",
+    "tag": "v1.0",
+    "asset": "NBA-JAM-HD-v1.0.vpk",
+    "url": "https://github.com/gmejia11/nba-jam-hd/releases/download/v1.0/NBA-JAM-HD-v1.0.vpk",
+    "size": 1940302,
+    "sha256": "0a14c99c41acc4d08e9d7780da38b07d56b87cde55e02d4ee4dcc84be5407105",
+    "creator": "gmejia11"
+  }
+}
