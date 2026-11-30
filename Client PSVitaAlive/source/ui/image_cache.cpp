@@ -40,7 +40,7 @@ bool imageNetworkConnected(){
 constexpr uint64_t RETRY_COOLDOWN_US=3000000ULL;
 constexpr size_t MAX_INTERACTIVE_QUEUE=12;
 constexpr uint64_t IMAGE_PROGRESS_PUBLISH_INTERVAL_US=100000ULL; // UI progress <= 10 Hz
-constexpr unsigned APP_IMAGE_MAX_DIM=128u,SCREENSHOT_IMAGE_MAX_DIM=256u;
+constexpr unsigned APP_IMAGE_MAX_DIM=128u,SCREENSHOT_IMAGE_MAX_DIM=512u;
 constexpr uint64_t STARTUP_IMAGE_CACHE_LIMIT_BYTES=200ULL*1024ULL*1024ULL;
 constexpr uint64_t STARTUP_IMAGE_CACHE_KEEP_BYTES=40ULL*1024ULL*1024ULL;
 constexpr size_t STARTUP_PROGRESS_STRIDE=8;
@@ -283,11 +283,16 @@ std::string ImageCache::makePath(const std::string&url,const std::string&ns)cons
     const TaggedImageUrl tagged=splitCacheTag(url);
     const std::string clean=normalizeUrl(tagged.url);
     const std::string imageNs=ns.empty()?"misc":ns;
+    // Change only screenshot cache identity when normalization resolution changes.
+    // Keep URLs, app/history cache keys and stable resource stems unchanged.
+    // Old low-res captures are replaced lazily, after a successful new download.
+    const std::string contentHash=hex32(fnv1a(imageNs=="shot"?
+        clean+"#psva_normalized_max="+std::to_string(SCREENSHOT_IMAGE_MAX_DIM):clean));
     if(!tagged.resourceKey.empty()){
         const std::string bucket=tagged.resourceKey.substr(0,2);
-        return std::string(IMAGE_ROOT)+"/"+bucket+"/"+imageNs+"_"+tagged.catalogPrefix+"_"+tagged.resourceKey+"_"+hex32(fnv1a(clean))+extensionOf(clean);
+        return std::string(IMAGE_ROOT)+"/"+bucket+"/"+imageNs+"_"+tagged.catalogPrefix+"_"+tagged.resourceKey+"_"+contentHash+extensionOf(clean);
     }
-    return std::string(IMAGE_ROOT)+"/"+imageNs+"_U_"+hex32(fnv1a(clean))+extensionOf(clean);
+    return std::string(IMAGE_ROOT)+"/"+imageNs+"_U_"+contentHash+extensionOf(clean);
 }
 std::string ImageCache::pathFor(const std::string& url, const std::string& namespaceName) const {
     if (url.empty()) return {};
