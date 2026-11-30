@@ -16,9 +16,9 @@
   "v": "0.1.0",
   "vd": "2026-11-12",
   "sz": 1991186,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/quakespasmsolitude/9fdba615aac3c266c866b791f8e549cb1d4b617132c81383a39398841b2338e1.png",
+  "ic": "https://archive.org/download/psvitaalive-quakespasmsolitude/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/quakespasmsolitude/0aa6a3b5c7ee47ca77b1d2f7437ba7f67210900d3e08186c68fa7df4524d505d.png"
+    "https://archive.org/download/psvitaalive-quakespasmsolitude/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:474831974",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/mattthw/QuakespasmSolitude/releases/download/v0.1.0/quakehalo.vpk",
+      "u": "https://archive.org/download/psvitaalive-quakespasmsolitude/quakespasmsolitude%20v0.1.0.vpk",
       "rec": true
     }
   ]
