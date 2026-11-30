@@ -16,9 +16,9 @@
   "v": "1.0.0",
   "vd": "2026-11-04",
   "sz": 711714,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vectorvita/704e0a3a30da4e6d58b1b759062a8b3a287d1ba39e9f1988b4584d7677646855.png",
+  "ic": "https://archive.org/download/psvitaalive-vectorvita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vectorvita/2df074a09f48f54d873bc6cce99e9b17f48a9a7a212b01e4453e434281a1b2a3.png"
+    "https://archive.org/download/psvitaalive-vectorvita/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:1446192143",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/PKpro4/VectorVita/releases/download/v1.0.0/VectorVita.vpk",
+      "u": "https://archive.org/download/psvitaalive-vectorvita/vectorvita%20v1.0.0.vpk",
       "rec": true
     }
   ]
