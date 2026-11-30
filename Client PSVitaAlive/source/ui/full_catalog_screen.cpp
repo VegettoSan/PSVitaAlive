@@ -8165,6 +8165,7 @@ bool FullCatalogScreen::prepareImageTexture(const std::string&url,const std::str
         if(queueProtected_)queueImageDecodeAfterUs_=sceKernelGetProcessTimeWide()+350000ULL;
         if(!pixels.width || !pixels.height ||
            pixels.rgba.size()!=static_cast<size_t>(pixels.width)*pixels.height*4) {
+            diagnostics::log("[UI] texture load failed: invalid decoded pixels ns="+ns+" path="+path);
             failedTextureLoads.insert(path);return true;
         }
         static uint64_t lastUploadLog=0;
