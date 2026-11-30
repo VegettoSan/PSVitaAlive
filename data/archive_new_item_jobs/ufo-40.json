@@ -1,0 +1,50 @@
+{
+  "app_id": "ufo-40",
+  "identifier": "psvitaalive-ufo-40",
+  "source_url": "https://github.com/naniiic137/ufo-40/releases/download/v1.0.0/ufo40.vpk",
+  "files": {
+    "ufo-40 v1.0.0.vpk": {
+      "size": 5267991,
+      "md5": "b52f0867d166831402328ba80888ad85",
+      "sha256": "797113bc6c03488a2f2cf6c437c93db0f17eb46a20570724395a1200f79c1972"
+    },
+    "icon0.png": {
+      "size": 1784,
+      "md5": "c5b14b5b17122dac9584fc72d9569860",
+      "sha256": "a5d68e233c3ecd2d8a363bef33a8b4e3ae7e2adcf4120c910e57d57d8b16ffe6"
+    },
+    "shot_01.png": {
+      "size": 10041,
+      "md5": "6eb0393cc96a12228afebaf806418546",
+      "sha256": "737bedd6ca23fa2ef4c9bc9f4fe2a5808a123dbc19de9659846b488c8a86f935"
+    },
+    "SOURCES.txt": {
+      "size": 623,
+      "md5": "12e54fe7679d2506a905ec690f4e95a5",
+      "sha256": "779bc38514bc2284e3ff92fdac28f2e6dd1f857a7bccb87810f4ee5ff3e3c688"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ufo-40/a5d68e233c3ecd2d8a363bef33a8b4e3ae7e2adcf4120c910e57d57d8b16ffe6.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ufo-40/737bedd6ca23fa2ef4c9bc9f4fe2a5808a123dbc19de9659846b488c8a86f935.png": "shot_01.png"
+  },
+  "attempted": [
+    "ufo-40 v1.0.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-11-30T19:57:41+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "UFOF00040",
+    "name": "UFO 40",
+    "search_title": "UFO 40",
+    "version": "1.0.0",
+    "repo": "naniiic137/ufo-40",
+    "tag": "v1.0.0",
+    "asset": "ufo40.vpk",
+    "url": "https://github.com/naniiic137/ufo-40/releases/download/v1.0.0/ufo40.vpk",
+    "size": 5267991,
+    "sha256": "797113bc6c03488a2f2cf6c437c93db0f17eb46a20570724395a1200f79c1972",
+    "creator": "hamza ben ismail"
+  }
+}
