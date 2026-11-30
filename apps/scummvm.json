@@ -13,10 +13,10 @@
   "sids": [
     "other"
   ],
-  "v": "2026.3.0",
-  "vd": "2026-06-20",
+  "v": "2026.4.0",
+  "vd": "2026-10-11",
   "req": "Not specified",
-  "sz": 129889683,
+  "sz": 156355385,
   "st": "Legacy",
   "ic": "https://archive.org/download/psvitaalive-scummvm/icon0.png",
   "ss": [
@@ -30,7 +30,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-scummvm/scummvm.vpk",
+      "u": "https://downloads.scummvm.org/frs/scummvm/2026.4.0/scummvm-2026.4.0-vita.vpk",
       "rec": true
     },
     {
