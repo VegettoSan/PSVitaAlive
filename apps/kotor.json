@@ -13,17 +13,17 @@
     "adventure",
     "strategy"
   ],
-  "v": "0.5.0",
-  "vd": "2026-10-24",
+  "v": "0.5.2",
+  "vd": "2026-11-20",
   "req": "- A Vita or PS TV on firmware that can run HENkaku / taiHEN\n- kubridge.skprx installed as a taiHEN plugin\n- libshacccg.suprx in ur0:data/ — the runtime shader compiler. Use this installer if you don't have it. Without it the game hangs on a black screen at the first shader compile, with no error message.\n- Roughly 2.7 GB free on ux0:",
-  "sz": 2726298,
+  "sz": 2759766,
   "st": "Verified",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/VitaKotor/KOTOR%20v0.5.0.vpk",
-      "sz": 2726298,
+      "u": "https://github.com/ScoobyDouche/VitaKotor/releases/download/v0.5.2/KOTOR.vpk",
+      "sz": 2759766,
       "rec": true
     },
     {

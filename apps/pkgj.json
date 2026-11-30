@@ -11,10 +11,10 @@
   "sids": [
     "other"
   ],
-  "v": "v.0.57",
-  "vd": "2026-08-20",
+  "v": "0.61-test0",
+  "vd": "2026-06-07",
   "req": "Not specified",
-  "sz": 1479217,
+  "sz": 2945465,
   "st": "Legacy",
   "ic": "https://archive.org/download/psvitaalive-pkgj/icon0.png",
   "ss": [
@@ -24,7 +24,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-pkgj/pkgj.vpk",
+      "u": "https://github.com/blastrock/pkgj/releases/download/v0.61-test0/pkgj.vpk",
       "rec": true
     },
     {

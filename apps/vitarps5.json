@@ -13,10 +13,10 @@
   "sids": [
     "other"
   ],
-  "v": "v.3.1.0",
-  "vd": "2026-03-05",
+  "v": "4.2.2",
+  "vd": "2026-11-01",
   "req": "Not specified",
-  "sz": 4108047,
+  "sz": 3557791,
   "st": "Legacy",
   "ic": "https://archive.org/download/psvitaalive-vitarps5/icon0.png",
   "ss": [
@@ -30,7 +30,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-vitarps5/VitakiFork-v3.0.3.vpk",
+      "u": "https://github.com/mauricio-gg/vitaki-vitarps5/releases/download/v4.2.2/VitaRPS5-v4.2.2.vpk",
       "rec": true
     },
     {

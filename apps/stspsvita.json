@@ -13,9 +13,9 @@
   ],
   "req": "- Copy the contents of out/ to ux0: on the Vita. Over Wi-Fi, press SELECT in VitaShell\n- Install ux0:SlayTheSpire.vpk with VitaShell.\n- Pull the new builder image and do the install again. Your saves in ux0:data/stsvita/ are",
   "st": "Archive",
-  "v": "1.0.3",
+  "v": "1.0.4",
   "vd": "2026-11-28",
-  "sz": 415891,
+  "sz": 415898,
   "ic": "https://archive.org/download/psvitaalive-stspsvita/icon0.png",
   "ss": [
     "https://archive.org/download/psvitaalive-stspsvita/shot_01.png"
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-stspsvita/stspsvita%20v1.0.3.vpk",
+      "u": "https://github.com/mmrmagno/stspsvita/releases/download/v1.0.4/STSPSVITA.vpk",
       "rec": true
     }
   ]

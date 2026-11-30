@@ -11,10 +11,10 @@
   "sids": [
     "other"
   ],
-  "v": "v.7.1",
-  "vd": "2025-12-30",
+  "v": "7.2",
+  "vd": "2026-08-18",
   "req": "Not specified",
-  "sz": 3202992,
+  "sz": 3654153,
   "st": "Legacy",
   "ic": "https://archive.org/download/psvitaalive-pgba/icon0.png",
   "ss": [
@@ -24,7 +24,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-pgba/pgba.vpk",
+      "u": "https://github.com/Cpasjuste/pemu/releases/download/v7.2/pgba.vpk",
       "rec": true
     },
     {

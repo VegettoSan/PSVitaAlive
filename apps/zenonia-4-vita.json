@@ -11,10 +11,10 @@
   "sids": [
     "other"
   ],
-  "v": "v.1.0.0",
-  "vd": "2026-08-15",
+  "v": "1.2.0",
+  "vd": "2026-11-06",
   "req": "- libshacccg.suprx\n- kubridge.skprx\n- Game Data Files: Android",
-  "sz": 1634680,
+  "sz": 1689263,
   "st": "Legacy",
   "ic": "https://archive.org/download/psvitaalive-zenonia-4-vita/icon0.png",
   "ss": [
@@ -24,7 +24,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-zenonia-4-vita/zenonia-4-vita.vpk",
+      "u": "https://github.com/MetalSyntax/Zenonia4-psvita-port/releases/download/1.2.0/zenonia_4_pace.vpk",
       "rec": true
     },
     {
