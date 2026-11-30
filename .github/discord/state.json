@@ -1278,6 +1278,9 @@
     "GCTK10000": {
       "version": "v.1.9"
     },
+    "GDBOYGXDM": {
+      "version": "1.0"
+    },
     "GDOT00001": {
       "version": "3.5-rc5-vita1"
     },
@@ -2535,6 +2538,9 @@
     "PSREGPROF": {
       "version": "v.1.0"
     },
+    "PSTR00000": {
+      "version": "3.0"
+    },
     "PSVAER004": {
       "version": "1.0.0"
     },
@@ -3444,6 +3450,9 @@
     "TCHAT0013": {
       "version": "v.0.1P fix1"
     },
+    "TDWT00001": {
+      "version": "0.12.1"
+    },
     "TEAR00001": {
       "version": "pre-v2"
     },
@@ -4181,6 +4190,9 @@
     },
     "ZXGQ00004": {
       "version": "v.2.1.0"
+    },
+    "ZZAD20249": {
+      "version": "Pre-Final"
     }
   },
   "catalog_initialized": true,
