@@ -35,7 +35,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nba-jam-hd/8c0a8f5d3018252a8d79a9014ae2733f84a9a4ad46a1feebafb26c0eb6429da8.png": "shot_02.png"
   },
   "attempted": [
-    "nba-jam-hd v1.0.vpk"
+    "nba-jam-hd v1.0.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-11-30T01:34:45+00:00",
