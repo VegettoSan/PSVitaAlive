@@ -12,6 +12,18 @@
       "title_id": "AZAHMH4UB",
       "sha256": "ed1900af488a49e2e0baf7ca8f20e0d0eb6666077430e586d77f356b92313f7b",
       "md5": "799b65f1f231ce65bfc69748c8109bfa"
+    },
+    "fnaf2-ps-vita": {
+      "version": "1.0.3",
+      "source_url": "https://github.com/noxgp/fnaf2_ps_vita/releases/download/v1.0.3/FNAF2_Vita_Update3.vpk",
+      "archive_identifier": "psvitaalive-fnaf2-ps-vita",
+      "filename": "fnaf2-ps-vita v1.0.3.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-11-30T22:32:54+00:00",
+      "size_bytes": 1045932,
+      "title_id": "FNAF20002",
+      "sha256": "02beec782b3f5448eaf53af097cd05863e0d82d9ca1687fb5a6a6cea3c558ea3",
+      "md5": "bfa00e5742fd151f8b4231dfcfdb9fe0"
     }
   },
   "superseded": {
