@@ -1,0 +1,50 @@
+{
+  "app_id": "space-shooter-vita",
+  "identifier": "psvitaalive-space-shooter-vita",
+  "source_url": "https://github.com/MetalSyntax/Space-Shooter-Vita/releases/download/v1.1.0/ShooterSpace.vpk",
+  "files": {
+    "space-shooter-vita v1.1.0.vpk": {
+      "size": 1416385,
+      "md5": "83c946a93f8bf47c9a0d8d858a523fce",
+      "sha256": "fc6bcb4c117366c62034ab92aece0cd04cb172425bae474755263e87ed6a753e"
+    },
+    "icon0.png": {
+      "size": 6964,
+      "md5": "7f8316a1d85b1cf91d1bbd1390fa77cf",
+      "sha256": "bfa0515446a9dd53832f9398fe09cdfefd7f85f5ae301480c7eb1ff475f09d30"
+    },
+    "shot_01.png": {
+      "size": 5059,
+      "md5": "97b0e7be3c28a83e1a9d24ff3344dee5",
+      "sha256": "e7cd91771a97f7569dcb5d04408c5c9235d896ed8751ecb857a916a7f29f44f2"
+    },
+    "SOURCES.txt": {
+      "size": 695,
+      "md5": "e452bc7039fa892fdf1f90bc2f79518a",
+      "sha256": "a809f84371dae91dbd007bc38181c83acb8184fd1aa6a342ddec12efa25347c7"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/space-shooter-vita/bfa0515446a9dd53832f9398fe09cdfefd7f85f5ae301480c7eb1ff475f09d30.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/space-shooter-vita/e7cd91771a97f7569dcb5d04408c5c9235d896ed8751ecb857a916a7f29f44f2.png": "shot_01.png"
+  },
+  "attempted": [
+    "space-shooter-vita v1.1.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-11-30T11:33:40+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "SHTR00001",
+    "name": "Shooter Space",
+    "search_title": "Shooter Space",
+    "version": "1.1.0",
+    "repo": "MetalSyntax/Space-Shooter-Vita",
+    "tag": "v1.1.0",
+    "asset": "ShooterSpace.vpk",
+    "url": "https://github.com/MetalSyntax/Space-Shooter-Vita/releases/download/v1.1.0/ShooterSpace.vpk",
+    "size": 1416385,
+    "sha256": "fc6bcb4c117366c62034ab92aece0cd04cb172425bae474755263e87ed6a753e",
+    "creator": "MetalSyntax"
+  }
+}
