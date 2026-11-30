@@ -1,0 +1,56 @@
+{
+  "app_id": "gofvita",
+  "identifier": "psvitaalive-gofvita",
+  "source_url": "https://github.com/Alberwood/gofvita/releases/download/v01.00/Galaxy.on.Fire.vpk",
+  "files": {
+    "gofvita v01.00.vpk": {
+      "size": 2595110,
+      "md5": "ea350553388091570506f5ff52fa280e",
+      "sha256": "bf55d6ccec6c0c852796413c2e2d486eef2a97589253cb41432e7011e5ebfdad"
+    },
+    "icon0.png": {
+      "size": 14558,
+      "md5": "c04134461faaf7ee1438ca78416206fc",
+      "sha256": "026d4d55e5ec4e99be51c86063ac5a03896620b5f5dd9c18523479e1b10be47b"
+    },
+    "shot_01.png": {
+      "size": 194521,
+      "md5": "0bd6ac891b32d1c8648e4127b5d96a58",
+      "sha256": "4a3200296fcfe471c04137df38fea123a6f1845e6d5d2f08770a87f36b84b31c"
+    },
+    "shot_02.png": {
+      "size": 158093,
+      "md5": "d0498fe90ea8cb6d10f0f75db2570eae",
+      "sha256": "bf6ad4bf75be31ba0a0e354a3b17d5288bcad65efd097b8f83a8ddcbe7a12520"
+    },
+    "SOURCES.txt": {
+      "size": 798,
+      "md5": "a2f01e5d9470183d0ea4f5c6f999c15b",
+      "sha256": "5718d2030fc0d1c1d0bef19b0170a04fd7a09398fffde1ffbce7e79f1cffab19"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gofvita/026d4d55e5ec4e99be51c86063ac5a03896620b5f5dd9c18523479e1b10be47b.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gofvita/4a3200296fcfe471c04137df38fea123a6f1845e6d5d2f08770a87f36b84b31c.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gofvita/bf6ad4bf75be31ba0a0e354a3b17d5288bcad65efd097b8f83a8ddcbe7a12520.png": "shot_02.png"
+  },
+  "attempted": [
+    "gofvita v01.00.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-11-30T11:37:37+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "GOFVITA00",
+    "name": "Galaxy on Fire",
+    "search_title": "Galaxy on Fire",
+    "version": "01.00",
+    "repo": "Alberwood/gofvita",
+    "tag": "v01.00",
+    "asset": "Galaxy.on.Fire.vpk",
+    "url": "https://github.com/Alberwood/gofvita/releases/download/v01.00/Galaxy.on.Fire.vpk",
+    "size": 2595110,
+    "sha256": "bf55d6ccec6c0c852796413c2e2d486eef2a97589253cb41432e7011e5ebfdad",
+    "creator": "Alberwood"
+  }
+}
