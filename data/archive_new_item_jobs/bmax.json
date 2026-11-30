@@ -1,0 +1,56 @@
+{
+  "app_id": "bmax",
+  "identifier": "psvitaalive-bmax",
+  "source_url": "https://github.com/Bunkai9448/BMAX/releases/download/bmax-v2/BMAX-v2.vpk",
+  "files": {
+    "bmax bmax-v2--47aac8af69ea81ce17210c2c.vpk": {
+      "size": 527449,
+      "md5": "385ac4f4c1263a54773d1e3b4daef4aa",
+      "sha256": "21ea770bfeb5826a1929047e982f8230802fdd7f72a2070e353c19397f3932b8"
+    },
+    "icon0.png": {
+      "size": 5513,
+      "md5": "572138c017a1be40203569447d82c368",
+      "sha256": "a52c1b25df4b2542f8fb6a113238321086f39d424203602924f3d1997b921a07"
+    },
+    "shot_01.png": {
+      "size": 40165,
+      "md5": "9979d4c851076a4674d698757e54f586",
+      "sha256": "ff490b4ec4bfb72bac9f9cf8d87abb1c048e41115ff4df9ca062e49db5c1a7b5"
+    },
+    "shot_02.png": {
+      "size": 5491,
+      "md5": "07a7bf99baa03c432bf78ec755b26798",
+      "sha256": "c0d977244e7784b2937ae4f1feff7035c06f920e22f5b52cad0a29a9c1f8949e"
+    },
+    "SOURCES.txt": {
+      "size": 766,
+      "md5": "160c8c8de6283f3457153d24688d691b",
+      "sha256": "5a95b83c59f1b8571dc777d479a0920bf3221230daab37cb3b4ebfa2d99b4ff9"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bmax/a52c1b25df4b2542f8fb6a113238321086f39d424203602924f3d1997b921a07.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bmax/ff490b4ec4bfb72bac9f9cf8d87abb1c048e41115ff4df9ca062e49db5c1a7b5.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bmax/c0d977244e7784b2937ae4f1feff7035c06f920e22f5b52cad0a29a9c1f8949e.png": "shot_02.png"
+  },
+  "attempted": [
+    "bmax bmax-v2--47aac8af69ea81ce17210c2c.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-11-30T19:50:34+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "BUNKAI001",
+    "name": "BMAX",
+    "search_title": "BMAX",
+    "version": "bmax-v2",
+    "repo": "Bunkai9448/BMAX",
+    "tag": "bmax-v2",
+    "asset": "BMAX-v2.vpk",
+    "url": "https://github.com/Bunkai9448/BMAX/releases/download/bmax-v2/BMAX-v2.vpk",
+    "size": 527449,
+    "sha256": "21ea770bfeb5826a1929047e982f8230802fdd7f72a2070e353c19397f3932b8",
+    "creator": "Bunkai"
+  }
+}
