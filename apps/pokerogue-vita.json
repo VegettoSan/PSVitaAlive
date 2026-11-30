@@ -17,9 +17,9 @@
   "v": "1.1",
   "vd": "2026-11-07",
   "sz": 3568699,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pokerogue-vita/77115d6aa1353eb2319cd5ad2e9daa39f6d0371dff7e299fc29f43bd4f7ac684.png",
+  "ic": "https://archive.org/download/psvitaalive-pokerogue-vita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pokerogue-vita/1339b8df0b7b7368f00a1b9ac5a8ac7e0f15c3ba881d9bd074c7adae4030f21b.png"
+    "https://archive.org/download/psvitaalive-pokerogue-vita/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:1418706879",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/krappaU/pokerogue-vita/releases/download/v1.1/pokerogue-1.1.vpk",
+      "u": "https://archive.org/download/psvitaalive-pokerogue-vita/pokerogue-vita%20v1.1.vpk",
       "rec": true
     }
   ]
