@@ -1,0 +1,56 @@
+{
+  "app_id": "push-swap-tester-vita",
+  "identifier": "psvitaalive-push-swap-tester-vita",
+  "source_url": "https://github.com/l0wigh/push_swap_tester_vita/releases/download/3.0/push_swap_tester.vpk",
+  "files": {
+    "push-swap-tester-vita v3.0.vpk": {
+      "size": 41979,
+      "md5": "9b76100278d6d32570cf314281d40f17",
+      "sha256": "383f502db64c377fe50f872f649f75a22fe1415a2dd1ac7673c5fa528ff0c66b"
+    },
+    "icon0.png": {
+      "size": 7414,
+      "md5": "bcc8744907730db8fa38af6d7cbfc1ac",
+      "sha256": "3dadb19fd7555bf89c2d9e142e06092bef354fc791457a020a89c18c979d334b"
+    },
+    "shot_01.png": {
+      "size": 1453,
+      "md5": "5588b028db478137aba7a49ce03e7f2c",
+      "sha256": "d2b8d5b1a7b99f8de1bde164f46469ae0312585ed36dc559d9180cd228e9558a"
+    },
+    "shot_02.png": {
+      "size": 7552,
+      "md5": "f3fa62b49ed79d11423be7d298f957c8",
+      "sha256": "39883a3d41c9b86d90ad628c6c1d310ce9685a28a9ad1d86c0084b76b0f0a9a7"
+    },
+    "SOURCES.txt": {
+      "size": 865,
+      "md5": "29e7d51eb99cad0312ea5940a330c901",
+      "sha256": "76144e7363479857e7e80cb767f9b9597b6891f3f1ea7a840aff8d41fa353e42"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/push-swap-tester-vita/3dadb19fd7555bf89c2d9e142e06092bef354fc791457a020a89c18c979d334b.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/push-swap-tester-vita/d2b8d5b1a7b99f8de1bde164f46469ae0312585ed36dc559d9180cd228e9558a.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/push-swap-tester-vita/39883a3d41c9b86d90ad628c6c1d310ce9685a28a9ad1d86c0084b76b0f0a9a7.png": "shot_02.png"
+  },
+  "attempted": [
+    "push-swap-tester-vita v3.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-11-30T20:21:08+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "PSTR00000",
+    "name": "Push Swap Tester",
+    "search_title": "Push Swap Tester",
+    "version": "3.0",
+    "repo": "l0wigh/push_swap_tester_vita",
+    "tag": "3.0",
+    "asset": "push_swap_tester.vpk",
+    "url": "https://github.com/l0wigh/push_swap_tester_vita/releases/download/3.0/push_swap_tester.vpk",
+    "size": 41979,
+    "sha256": "383f502db64c377fe50f872f649f75a22fe1415a2dd1ac7673c5fa528ff0c66b",
+    "creator": "L0Wigh"
+  }
+}
