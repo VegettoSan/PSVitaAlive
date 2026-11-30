@@ -17,9 +17,9 @@
   "v": "1.7",
   "vd": "2026-11-29",
   "sz": 2706073,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/minigore2-vita/4b538cad67c8a41167ebfdb11f04e8be564884e69df60d1a4b7f3ea1e2f6ed67.png",
+  "ic": "https://archive.org/download/psvitaalive-minigore2-vita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/minigore2-vita/33a07da1947e7d6e371ee64e9f665e04ff87a0fbd2c0f3ed48962864a1beff44.png"
+    "https://archive.org/download/psvitaalive-minigore2-vita/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:1475218993",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/storxenon122-cmyk/Minigore2-vita/releases/download/v1.7/minigore2-v1.7.vpk",
+      "u": "https://archive.org/download/psvitaalive-minigore2-vita/minigore2-vita%20v1.7.vpk",
       "rec": true
     }
   ]
