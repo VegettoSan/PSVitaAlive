@@ -1,0 +1,50 @@
+{
+  "app_id": "crb",
+  "identifier": "psvitaalive-crb",
+  "source_url": "https://github.com/enriquesomolinos/crb/releases/download/v1.0.0/crb.vpk",
+  "files": {
+    "crb v1.0.0.vpk": {
+      "size": 1658994,
+      "md5": "6936dd77f2809fbaab9eb1bd91d0a474",
+      "sha256": "422913c010cb280180f8d964a379ef742ec8ca2b3ad7118ad259cfcf1e91c190"
+    },
+    "icon0.png": {
+      "size": 20264,
+      "md5": "fa4f91bff477b7c4266cb6c8189993c9",
+      "sha256": "855507431e60e7cfc6ec133fd27f97860a670d69c5114a4318e6d28529c8e29b"
+    },
+    "shot_01.png": {
+      "size": 328003,
+      "md5": "2d9009de0bc40738d57b47e5a034cb65",
+      "sha256": "92fcd9d51cd2f973bc31f1a5d49e9d01b1a055c5bc127cf75465676a1c2f0a7c"
+    },
+    "SOURCES.txt": {
+      "size": 628,
+      "md5": "c0afe629c935598debc01769e2426967",
+      "sha256": "0bbc4877afe52542154a02f78e62c64e9b718ac05e09d480edb04fd67edb0fdd"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/crb/855507431e60e7cfc6ec133fd27f97860a670d69c5114a4318e6d28529c8e29b.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/crb/92fcd9d51cd2f973bc31f1a5d49e9d01b1a055c5bc127cf75465676a1c2f0a7c.png": "shot_01.png"
+  },
+  "attempted": [
+    "crb v1.0.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-11-30T00:25:58+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "CRB000001",
+    "name": "crb",
+    "search_title": "crb",
+    "version": "1.0.0",
+    "repo": "enriquesomolinos/crb",
+    "tag": "v1.0.0",
+    "asset": "crb.vpk",
+    "url": "https://github.com/enriquesomolinos/crb/releases/download/v1.0.0/crb.vpk",
+    "size": 1658994,
+    "sha256": "422913c010cb280180f8d964a379ef742ec8ca2b3ad7118ad259cfcf1e91c190",
+    "creator": "Enrique Somolinos Perez"
+  }
+}
