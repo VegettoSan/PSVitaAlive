@@ -90,6 +90,34 @@
       "n": "Visual Novel"
     },
     {
+      "id": "survival",
+      "n": "Survival"
+    },
+    {
+      "id": "roguelike",
+      "n": "Roguelike"
+    },
+    {
+      "id": "roguelite",
+      "n": "Roguelite"
+    },
+    {
+      "id": "fps",
+      "n": "FPS"
+    },
+    {
+      "id": "sandbox",
+      "n": "Sandbox"
+    },
+    {
+      "id": "open-world",
+      "n": "Open World"
+    },
+    {
+      "id": "metroidvania",
+      "n": "Metroidvania"
+    },
+    {
       "id": "other",
       "n": "Other"
     }

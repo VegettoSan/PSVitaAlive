@@ -62,6 +62,74 @@
       "n": "Game Engine"
     },
     {
+      "id": "fighting",
+      "n": "Fighting"
+    },
+    {
+      "id": "sports",
+      "n": "Sports"
+    },
+    {
+      "id": "horror",
+      "n": "Horror"
+    },
+    {
+      "id": "rhythm",
+      "n": "Rhythm"
+    },
+    {
+      "id": "visual-novel",
+      "n": "Visual Novel"
+    },
+    {
+      "id": "survival",
+      "n": "Survival"
+    },
+    {
+      "id": "card",
+      "n": "Card"
+    },
+    {
+      "id": "board",
+      "n": "Board"
+    },
+    {
+      "id": "casual",
+      "n": "Casual"
+    },
+    {
+      "id": "tower-defense",
+      "n": "Tower Defense"
+    },
+    {
+      "id": "music",
+      "n": "Music"
+    },
+    {
+      "id": "trivia",
+      "n": "Trivia"
+    },
+    {
+      "id": "roguelike",
+      "n": "Roguelike"
+    },
+    {
+      "id": "roguelite",
+      "n": "Roguelite"
+    },
+    {
+      "id": "sandbox",
+      "n": "Sandbox"
+    },
+    {
+      "id": "open-world",
+      "n": "Open World"
+    },
+    {
+      "id": "metroidvania",
+      "n": "Metroidvania"
+    },
+    {
       "id": "other",
       "n": "Other"
     }

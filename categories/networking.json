@@ -62,6 +62,22 @@
       "n": "Messaging"
     },
     {
+      "id": "social-networks",
+      "n": "Social Networks"
+    },
+    {
+      "id": "email",
+      "n": "Email"
+    },
+    {
+      "id": "ai-assistants",
+      "n": "AI Assistants"
+    },
+    {
+      "id": "wireless-display",
+      "n": "Wireless Display"
+    },
+    {
       "id": "other",
       "n": "Other"
     }

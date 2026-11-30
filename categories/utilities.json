@@ -82,6 +82,26 @@
       "n": "Notes"
     },
     {
+      "id": "document-reader",
+      "n": "Document Reader"
+    },
+    {
+      "id": "ebook-reader",
+      "n": "Ebook Reader"
+    },
+    {
+      "id": "qr-scanner",
+      "n": "QR Scanner"
+    },
+    {
+      "id": "activity-tracker",
+      "n": "Activity Tracker"
+    },
+    {
+      "id": "homebrew-store",
+      "n": "Homebrew Store"
+    },
+    {
       "id": "other",
       "n": "Other"
     }

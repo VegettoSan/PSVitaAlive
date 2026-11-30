@@ -74,6 +74,18 @@
       "n": "Templates"
     },
     {
+      "id": "asset-tools",
+      "n": "Asset Tools"
+    },
+    {
+      "id": "editors",
+      "n": "Editors"
+    },
+    {
+      "id": "build-tools",
+      "n": "Build Tools"
+    },
+    {
       "id": "other",
       "n": "Other"
     }

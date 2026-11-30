@@ -62,6 +62,22 @@
       "n": "Security"
     },
     {
+      "id": "quick-menu",
+      "n": "Quick Menu"
+    },
+    {
+      "id": "notifications",
+      "n": "Notifications"
+    },
+    {
+      "id": "quality-of-life",
+      "n": "Quality of Life"
+    },
+    {
+      "id": "battery",
+      "n": "Battery"
+    },
+    {
       "id": "other",
       "n": "Other"
     }

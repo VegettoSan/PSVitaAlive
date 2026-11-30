@@ -66,6 +66,14 @@
       "n": "Compatibility"
     },
     {
+      "id": "hardware-monitoring",
+      "n": "Hardware Monitoring"
+    },
+    {
+      "id": "power-management",
+      "n": "Power Management"
+    },
+    {
       "id": "other",
       "n": "Other"
     }

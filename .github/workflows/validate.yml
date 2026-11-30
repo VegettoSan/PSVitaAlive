@@ -239,6 +239,13 @@ jobs:
             echo "new_apps=false" >> "$GITHUB_OUTPUT"
           fi
 
+      - name: Test taxonomy migration (offline)
+        run: python -m unittest discover -s tests -p test_taxonomy_expansion_v1.py -v
+
+      - name: Apply one-time reviewed taxonomy migration under catalog lock
+        if: github.repository == 'VegettoSan/PSVitaAlive' && github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        run: python -m scripts.taxonomy_expansion_v1 --apply-once
+
       - name: Generate catalogs from local apps/authors/categories
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

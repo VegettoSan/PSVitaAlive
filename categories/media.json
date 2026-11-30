@@ -50,6 +50,26 @@
       "n": "Converter"
     },
     {
+      "id": "audiobooks",
+      "n": "Audiobooks"
+    },
+    {
+      "id": "podcasts",
+      "n": "Podcasts"
+    },
+    {
+      "id": "radio",
+      "n": "Radio"
+    },
+    {
+      "id": "iptv",
+      "n": "IPTV"
+    },
+    {
+      "id": "camera",
+      "n": "Camera"
+    },
+    {
       "id": "other",
       "n": "Other"
     }

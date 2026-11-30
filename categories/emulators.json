@@ -98,6 +98,26 @@
       "n": "Multi-System"
     },
     {
+      "id": "java-me",
+      "n": "Java ME"
+    },
+    {
+      "id": "psp",
+      "n": "PSP"
+    },
+    {
+      "id": "dreamcast",
+      "n": "Dreamcast"
+    },
+    {
+      "id": "dos",
+      "n": "DOS"
+    },
+    {
+      "id": "android",
+      "n": "Android"
+    },
+    {
       "id": "other",
       "n": "Other"
     }

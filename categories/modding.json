@@ -62,6 +62,18 @@
       "n": "Restoration"
     },
     {
+      "id": "save-editing",
+      "n": "Save Editing"
+    },
+    {
+      "id": "randomizers",
+      "n": "Randomizers"
+    },
+    {
+      "id": "game-editors",
+      "n": "Game Editors"
+    },
+    {
       "id": "other",
       "n": "Other"
     }
