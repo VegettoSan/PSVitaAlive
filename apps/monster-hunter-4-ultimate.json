@@ -1,9 +1,9 @@
 {
   "id": "monster-hunter-4-ultimate",
-  "tid": "AZAHMH4UB",
-  "n": "Azahar MH4U (Monster Hunter 4 Ultimate)",
-  "d": "Azahar 3DS emulator fork for PS Vita, optimized for Monster Hunter 4 Ultimate and Monster Hunter XX.",
-  "ld": "Standalone Azahar MH4U, based on Grarak's beta-1 port, with performance improvements for Monster Hunter 4 Ultimate and Monster Hunter XX. Installs separately from upstream Azahar (AZAHARPSV). This release uses ux0:data/azahar and a separate settings-AZAHMH4UB.txt file. The previous MH4UVITA0 application uses a different Title ID and is not replaced in place. Back up saves and settings before migrating; old MH4U data and plugins must not be installed automatically into the new layout.",
+  "tid": "MH4UVITA0",
+  "n": "Monster Hunter 4 Ultimate",
+  "d": "A port of the Azahar 3DS emulator, built on Grarak's PS Vita port and tuned for one game: Monster Hunter 4 Ultimate.",
+  "ld": "A port of the Azahar 3DS emulator, built on Grarak's PS Vita port and tuned for one game: Monster Hunter 4 Ultimate.",
   "aids": [
     "sanch0se"
   ],
@@ -16,28 +16,53 @@
     "strategy",
     "source-port"
   ],
-  "v": "0.4.8-beta",
-  "vd": "2026-11-29",
-  "req": "- PS Vita firmware 3.60, 3.65, 3.68 or 3.73.\n- The VPK includes its kernel plugin; follow the official instructions for previous plugin installations.\n- Your own decrypted MH4U USA game, update 1.3 (v1.1), and Heavenfall mod for the tested optimizations.\n- Place game files in ux0:data/azahar/roms/; see the official release for setup.\n- 500 MHz CPU recommended by the developer.\n- Back up saves before migration from MH4UVITA0.",
-  "sz": 8460888,
+  "v": "0.3.2",
+  "vd": "2026-11-18",
+  "req": "- ur0:tai/mh4unative.skprx\n- ur0:tai/CapUnlocker.skprx\n- Monster Hunter 4 Ultimate, USA, decrypted (.3ds, .cci or .cxi)",
+  "sz": 8704357,
   "st": "Verified",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/SaNch0sE/azahar-vita-mh4u/releases/download/0.4.8-beta/Azahar-MH4U-0.4.8-beta.vpk",
-      "sz": 8460888,
+      "u": "https://archive.org/download/monster-hunter-4-ultimate-ps-vita/MH4U%20v0.3.2a.vpk",
+      "sz": 8704357,
       "rec": true
+    },
+    {
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/monster-hunter-4-ultimate-ps-vita/Game%20Files%20for%20PSVA.zip",
+      "sz": 2791728742,
+      "xp": "ux0:data/",
+      "ips": [
+        "mh4u"
+      ]
+    },
+    {
+      "t": "Plugin",
+      "n": "mh4unative.skprx",
+      "u": "https://archive.org/download/monster-hunter-4-ultimate-ps-vita/mh4unative.skprx",
+      "sz": 24678,
+      "xp": "ur0:tai/",
+      "sec": "*KERNEL",
+      "ln": "ur0:tai/mh4unative.skprx",
+      "rq": true
+    },
+    {
+      "t": "Plugin",
+      "n": "CapUnlocker 1.4 (Recommended)",
+      "u": "https://archive.org/download/plugins-ps-vita/CapUnlocker.skprx",
+      "sz": 5222,
+      "xp": "ur0:tai/",
+      "sec": "*KERNEL",
+      "ln": "ur0:tai/CapUnlocker.skprx",
+      "rq": true
     },
     {
       "t": "Repository",
       "n": "Github",
       "u": "https://github.com/SaNch0sE/azahar-vita-mh4u"
-    },
-    {
-      "t": "Official Website",
-      "n": "Release & Installation Guide",
-      "u": "https://github.com/SaNch0sE/azahar-vita-mh4u/releases/tag/0.4.8-beta"
     }
   ],
   "ic": "https://archive.org/download/monster-hunter-4-ultimate-ps-vita/icon0.png",

@@ -121,6 +121,25 @@ class TestEnhancedReleaseVerification(unittest.TestCase):
         self.assertEqual(effective_release_version({"repo": "Frxn5J/VagaChatVITA",
                          "tag": "0.1.0", "release_id": "999"}), "0.1.0")
 
+    def test_mh4u_legacy_layout_is_pinned(self):
+        from scripts.archive_zip_publication import proposed_app
+        from scripts.archive_backup_batch import Deferred
+        original = dict(app(), id="monster-hunter-4-ultimate", title_id="MH4UVITA0")
+        inspector = ReleaseInspector()
+        with patch.object(inspector, "inspect", side_effect=AssertionError("must not fetch")):
+            updated, reason = release_update(original, release(), REPO,
+                                            enhanced=True, inspector=inspector)
+        self.assertIsNone(updated)
+        self.assertIn("legacy data layout pinned", reason)
+        with self.assertRaisesRegex(Deferred, "legacy data layout pinned"):
+            proposed_app(original, REPO, "1.1", "2026-11-09", 400,
+                         "https://archive.org/download/example/vita.vpk")
+        # The lock is limited to the restored title ID, not other apps
+        # or an eventual deliberately migrated standalone title.
+        from scripts.sync_release_updates import legacy_mh4u_layout_locked
+        self.assertFalse(legacy_mh4u_layout_locked(dict(original, title_id="AZAHMH4UB")))
+        self.assertFalse(legacy_mh4u_layout_locked(app()))
+
     def test_no_trusted_url_never_downloads(self):
         inspector = ReleaseInspector()
         with patch.object(inspector, "inspect", side_effect=AssertionError("must not fetch")):

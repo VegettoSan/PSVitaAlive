@@ -357,12 +357,21 @@ def archive_update_allowed(root: Path, app: dict, repo: str) -> bool:
         return False
 
 
+def legacy_mh4u_layout_locked(app: dict) -> bool:
+    # This canonical record intentionally retains the tested 0.3.x data
+    # layout and external plugins until a manual migration is validated.
+    return (app.get("id") == "monster-hunter-4-ultimate"
+            and app.get("title_id") == "MH4UVITA0")
+
+
 def release_update(app: dict, item: dict, repo: str, *, auto_prerelease: bool = False,
                    enhanced: bool = False, archive_allowed: bool = False,
                    inspector=None) -> tuple[dict | None, str]:
     if app.get("status") not in {"Verified", "Legacy"} and not (
             enhanced and archive_allowed and app.get("status") == "Archive"):
         return None, "Archive or unsupported status"
+    if legacy_mh4u_layout_locked(app):
+        return None, "MH4U legacy data layout pinned until manual migration is validated"
     if item.get("review_required") is True:
         return None, "developer marks this build as draft/untested: manual review"
     platform = str(item.get("platform") or "").lower()
