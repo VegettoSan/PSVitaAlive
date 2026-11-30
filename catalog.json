@@ -25,7 +25,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/josephinoo/vitaForge/releases/download/v0.1.16/vitaforge.vpk",
+        "u": "https://archive.org/download/psvitaalive-vitaforge/vitaforge%20v0.1.16.vpk",
         "rec": true
       },
       {
@@ -90,7 +90,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/noxgp/fnaf2_ps_vita/releases/download/v1.0.3/FNAF2_Vita_Update3.vpk",
+        "u": "https://archive.org/download/psvitaalive-fnaf2-ps-vita/fnaf2-ps-vita%20v1.0.3.vpk",
         "rec": true
       }
     ]
@@ -130,7 +130,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/devwithzachary/LinuxOnVita/releases/download/v1.7.0/LinuxOnVita.vpk",
+        "u": "https://archive.org/download/psvitaalive-linuxonvita/linuxonvita%20v1.7.0.vpk",
         "rec": true
       }
     ]
@@ -319,7 +319,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Buyukcaglar/NFSSE/releases/download/v1.5.1/NFSSE-v1.5.1-PSVita-nodata.vpk",
+        "u": "https://archive.org/download/psvitaalive-nfsse/nfsse%20v1.5.1.vpk",
         "rec": true
       }
     ]
