@@ -1,18 +1,6 @@
 {
   "schema_version": 1,
   "inflight": {
-    "marvel-vs-capcom-2-dc-port": {
-      "version": "1.0.1",
-      "source_url": "https://github.com/zSamyMan/mvc2-vita/releases/download/v1.0.1/mvc2dc.vpk",
-      "archive_identifier": "psvitaalive-marvel-vs.-capcom-2-dc",
-      "filename": "marvel-vs-capcom-2-dc-port v1.0.1.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-11-30T00:12:52+00:00",
-      "size_bytes": 9070606,
-      "title_id": "MVC200002",
-      "sha256": "33d18056c5bff2fb9a18bc6b4577059ea3178fd1cf2c280b8e66ed81900ca25b",
-      "md5": "3b3a59ea383e485bc2698999ad13c8b5"
-    },
     "nfs-underground-2": {
       "version": "0.9.2",
       "source_url": "https://github.com/danos-x5/NFSUG2_VITA/releases/download/v0.9.2/NFSU2VITA.vpk",
