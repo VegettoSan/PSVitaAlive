@@ -13532,10 +13532,10 @@
     "v": "1.10",
     "vd": "2026-10-06",
     "sz": 20023735,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/yunyin/5494dbd5126250993d946d58ea96bbc8e56023929e49c3c010da39e07385d1d9.png",
+    "ic": "https://archive.org/download/psvitaalive-yunyin/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/yunyin/db1b505fd268105ab850d43ca9212221c4ea34e472465f1a11ebfd0e0b8af12a.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/yunyin/c78fcad75ad931a08ea88cd79a315bd2e66f0d277b1d9756d60dc9754c4d279c.png"
+      "https://archive.org/download/psvitaalive-yunyin/shot_01.png",
+      "https://archive.org/download/psvitaalive-yunyin/shot_02.png"
     ],
     "sn": "Orbit",
     "si": "gh:1357444063",
@@ -13550,7 +13550,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/ATSPwang618/YUNYIN/releases/download/v1.10/yunyin-main.vpk",
+        "u": "https://archive.org/download/psvitaalive-yunyin/yunyin%20v1.10.vpk",
         "rec": true
       }
     ]
