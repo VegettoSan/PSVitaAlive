@@ -1,6 +1,15 @@
 name: Sync Verified Homebrew Releases
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/sync_release_updates.py'
+      - 'scripts/release_asset_verification.py'
+      - 'scripts/audit_zip_vpks.py'
+      - 'scripts/archive_zip_publication.py'
+      - 'tests/test_release_asset_verification.py'
+      - '.github/workflows/sync_homebrew_releases.yml'
   repository_dispatch:
     types: [release_monitor_synced]
   workflow_dispatch:
@@ -23,7 +32,7 @@ jobs:
   update-canonical-apps:
     if: github.event_name != 'repository_dispatch' || github.event.client_payload.monitor_repository == 'VegettoSan/PsVita-Homebrews-New-Releases'
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 40
     steps:
       - name: Checkout canonical PSVitaAlive
         uses: actions/checkout@v4
@@ -39,13 +48,14 @@ jobs:
       - name: Run release synchronization regression tests
         run: python -m unittest discover -s tests -p 'test_sync_release_updates.py' -v
 
-      - name: Install ZIP inspection dependencies
-        if: github.event_name == 'repository_dispatch'
+      - name: Install bounded VPK and ZIP inspection dependencies
         run: python -m pip install 'requests==2.32.5' 'Pillow==12.1.1'
 
-      - name: Test bounded ZIP inspection and persistent results
-        if: github.event_name == 'repository_dispatch'
-        run: python -m unittest discover -s tests -p 'test_audit_zip_vpks.py' -v
+      - name: Test bounded VPK and ZIP inspection and persistent results
+        run: |
+          python -m unittest discover -s tests -p 'test_release_asset_verification.py' -v
+          python -m unittest discover -s tests -p 'test_audit_zip_vpks.py' -v
+          python -m unittest discover -s tests -p 'test_archive_zip_publication.py' -v
 
       - name: Propose safe release metadata updates
         id: propose
@@ -54,13 +64,13 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          # A manual workflow_dispatch is always preview-only.
+          # Manual and push-triggered runs are always preview-only.
           # Only the monitor's trusted repository_dispatch may apply changes.
           if [ "${{ github.event_name }}" = "repository_dispatch" ]; then
-            python scripts/sync_release_updates.py --monitor-ref "$MONITOR_REF" --apply
+            python -m scripts.sync_release_updates --monitor-ref "$MONITOR_REF" --apply
           else
             echo "::notice::Manual preview: no catalog files will be modified."
-            python scripts/sync_release_updates.py --monitor-ref "$MONITOR_REF"
+            python -m scripts.sync_release_updates --monitor-ref "$MONITOR_REF"
           fi
           if git diff --quiet -- apps/; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
@@ -84,7 +94,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -- apps/
-          git commit -m "chore: sync Homebrew version from lone GitHub/GitLab VPK release"
+          git commit -m "chore: sync Homebrew versions from verified release VPKs"
           for attempt in 1 2 3; do
             git fetch origin main
             if git rebase origin/main; then

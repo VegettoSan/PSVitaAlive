@@ -274,7 +274,7 @@ def collect_targets(root, snapshot):
                 and isinstance(app.get("title_id"), str) and TITLE_RE.fullmatch(app["title_id"])
                 and counts[app["title_id"].upper()] == 1 and repo_counts[repo] == 1)
     updates = []
-    plan_changes(root, snapshot, zip_candidates=updates)
+    plan_changes(root, snapshot, zip_candidates=updates, enhanced=True)
     targets = {}
     for app, release, repo in updates:
         canonical = release.get("canonical_repo")

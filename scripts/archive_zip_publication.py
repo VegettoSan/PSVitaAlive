@@ -32,6 +32,7 @@ from scripts.catalog_schema_v2 import to_v1
 from scripts.sync_release_updates import (
     app_repositories, load_snapshot, newer_version, version_order, release_date,
     normalized_repo, select_current_download, numeric_version,
+    archive_update_allowed, imported_date_can_be_corrected,
 )
 
 STATE = Path("data/archive_zip_publication_jobs.json")
@@ -102,7 +103,7 @@ def choose_verified(release, app, cache):
     return selected[0]
 
 
-def proposed_app(app, repo, tag, published, size, url):
+def proposed_app(app, repo, tag, published, size, url, *, root=None):
     """Build only a canonical app proposal, never publish the source ZIP URL."""
     proposed = json.loads(json.dumps(app))
     links = proposed.get("links")
@@ -117,9 +118,11 @@ def proposed_app(app, repo, tag, published, size, url):
     if (repo not in app_repositories(app) or normalized_repo(app.get("source_url")) not in (None, repo)
             or not when or app.get("status") not in {"Verified", "Legacy", "Archive"}):
         raise Deferred("SOURCE_REVIEW", "Source, date or app status not confirmed")
-    if app.get("status") == "Archive" and not same:
+    if app.get("status") == "Archive" and not same and not (
+            root is not None and archive_update_allowed(root, app, repo)):
         raise Deferred("SOURCE_REVIEW", "Archive versions are not automatically advanced")
-    if not (same or new) or (new and release_date(app.get("version_date")) and when < app["version_date"][:10]):
+    if not (same or new) or (new and release_date(app.get("version_date")) and when < app["version_date"][:10]
+                            and not (root is not None and imported_date_can_be_corrected(app, repo))):
         raise Deferred("SOURCE_REVIEW", "Not a matching or newer canonical version")
     if current:
         old_numeric, new_numeric = numeric_version(old_version), numeric_version(tag)
@@ -233,7 +236,7 @@ def run_one(root, state, app, repo, tag, release, proof, creds, *, publish=git_p
     name = stem + "--zip-" + inner["sha256"][:16] + ".vpk"
     sources = stem + "--zip-" + inner["sha256"][:16] + "-SOURCES.txt"
     published = release.get("published")
-    proposed_app(app, repo, tag, published, inner["size"], "https://archive.org/download/placeholder/" + name)
+    proposed_app(app, repo, tag, published, inner["size"], "https://archive.org/download/placeholder/" + name, root=root)
     job = state["jobs"].get(key)
     if job and job.get("status") == FINAL:
         return "ALREADY_PUBLISHED"
@@ -272,7 +275,7 @@ def run_one(root, state, app, repo, tag, release, proof, creds, *, publish=git_p
         raise Deferred("SOURCE_REVIEW", "Source or destination not approved")
     if identifier.casefold() in fresh.reserved_identifiers(root, app_id):
         raise Deferred("SOURCE_REVIEW", "Another application reserved the destination")
-    proposal = proposed_app(app, repo, tag, published, inner["size"], public_url(identifier, name))
+    proposal = proposed_app(app, repo, tag, published, inner["size"], public_url(identifier, name), root=root)
     with tempfile.TemporaryDirectory(prefix="psva_zip_publish_") as td:
         folder = Path(td)
         if job and set(job["attempted"]) == set(job["files"]):

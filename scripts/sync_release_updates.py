@@ -5,16 +5,19 @@ Never writes generated catalog.json. Deliberately conservative:
 - Stable releases by default; confirmed prerelease-only projects update immediately.
 - Newer prereleases qualify after the seven-day grace period, even if no new release arrives.
 - One canonical application explicitly references the upstream repository.
-- Exactly one .vpk asset by metadata; never downloads or inspects files.
+- CLI verifies VPK identity and integrity, selects only proven variants.
+- Metadata-only planning remains available to the separate ZIP inspection pipeline.
 - Replace ONLY the existing Download named VPK (no extra buttons).
 - Extra links (Game Files, Plugin, other Downloads) remain byte-for-byte unchanged.
-- Shared repos and ambiguous VPK choices require manual review.
+- Shared repos require a unique verified Title ID; unresolved variants require review.
 """
 from __future__ import annotations
 
 import argparse
 import json
+import os
 import re
+import sys
 import urllib.request
 from collections import Counter, defaultdict
 from datetime import date, datetime, timedelta, timezone
@@ -306,8 +309,53 @@ def select_current_download(links: list) -> tuple[dict | None, str]:
     return selected[0], "ready"
 
 
-def release_update(app: dict, item: dict, repo: str, *, auto_prerelease: bool = False) -> tuple[dict | None, str]:
-    if app.get("status") not in {"Verified", "Legacy"}:
+def imported_date_can_be_corrected(app: dict, repo: str) -> bool:
+    """Only correct a historical import date with a pinned old upstream version."""
+    if str(app.get("source_name") or "").casefold() not in {"vitadb", "neovitadb", "vitadbtoo"}:
+        return False
+    if normalized_repo(app.get("source_url")) != repo or version_order(app.get("version")) is None:
+        return False
+    refs = [app.get("release_page")]
+    refs += [link.get("url") for link in app.get("links", [])
+             if isinstance(link, dict) and str(link.get("type", "")).lower() in
+             {"official website", "download"}]
+    for ref in refs:
+        if normalized_repo(ref) != repo:
+            continue
+        parts = [unquote(p) for p in urlparse(ref).path.split("/") if p]
+        if len(parts) in {5, 6} and parts[2:4] in (["releases", "tag"], ["releases", "download"]):
+            if version_order(parts[4]) == version_order(app["version"]):
+                return True
+    return False
+
+
+def archive_update_allowed(root: Path, app: dict, repo: str) -> bool:
+    """An automatically registered active project is not a historical archive.
+
+    Keep legacy archival records frozen. Only Orbit's identity receipt can
+    enable updates for an Archive record, without promoting its status.
+    """
+    app_id = app.get("id")
+    if (app.get("status") != "Archive" or app.get("source_name") != "Orbit"
+            or normalized_repo(app.get("source_url")) != repo
+            or not isinstance(app_id, str) or not re.fullmatch(r"[a-z0-9][a-z0-9-]{0,90}", app_id)):
+        return False
+    try:
+        receipt = json.loads((root / "data" / "orbit_imports" / (app_id + ".json")).read_text("utf-8"))
+        return (receipt.get("schema_version") == 1 and receipt.get("app_id") == app_id
+                and str(receipt.get("repo", "")).lower() == repo
+                and receipt.get("candidate_key") == app.get("source_id")
+                and bool(re.fullmatch(r"gh:\d+", str(receipt.get("candidate_key", ""))))
+                and bool(re.fullmatch(r"[a-f0-9]{64}", str(receipt.get("sha256", "")))))
+    except (OSError, ValueError, AttributeError):
+        return False
+
+
+def release_update(app: dict, item: dict, repo: str, *, auto_prerelease: bool = False,
+                   enhanced: bool = False, archive_allowed: bool = False,
+                   inspector=None) -> tuple[dict | None, str]:
+    if app.get("status") not in {"Verified", "Legacy"} and not (
+            enhanced and archive_allowed and app.get("status") == "Archive"):
         return None, "Archive or unsupported status"
     if item.get("review_required") is True:
         return None, "developer marks this build as draft/untested: manual review"
@@ -328,7 +376,8 @@ def release_update(app: dict, item: dict, repo: str, *, auto_prerelease: bool = 
     if not when:
         return None, "invalid release publication date"
     if release_date(app.get("version_date")) and when < str(app["version_date"])[:10]:
-        return None, "upstream release date predates catalog version"
+        if not (enhanced and imported_date_can_be_corrected(app, repo)):
+            return None, "upstream release date predates catalog version"
 
     links = app.get("links")
     if not isinstance(links, list):
@@ -342,10 +391,17 @@ def release_update(app: dict, item: dict, repo: str, *, auto_prerelease: bool = 
               if isinstance(asset, dict) and release_asset_is_vpk(asset)]
     if not assets:
         return None, "no .vpk asset: manual update required"
-    if len(assets) > 1:
+    if inspector is None and len(assets) > 1:
         return None, f"{len(assets)} .vpk assets: manual update required"
-    asset = assets[0]
-    asset_url = asset.get("download_url")
+    if inspector is None and enhanced and (archive_allowed or
+            (release_date(app.get("version_date")) and when < str(app["version_date"])[:10])):
+        return None, "binary verification required"
+    current_link, reason = select_current_download(links)
+    if current_link is None:
+        return None, reason
+    current_url = current_link.get("url")
+    if not (archive_vpk_link(current_url) or normalized_repo(current_url) in app_repositories(app)):
+        return None, "current VPK Download is not a registered source or Archive.org"
     # A GitHub repository may have changed owner/name while its official API
     # still resolves the old catalog URL. The monitor verifies the redirect
     # against the original repository numeric identity, and only then emits
@@ -358,6 +414,13 @@ def release_update(app: dict, item: dict, repo: str, *, auto_prerelease: bool = 
                 or type(item.get("repo_id")) is not int or item["repo_id"] <= 0):
             return None, "invalid canonical GitHub repository provenance"
         asset_repo = canonical.lower()
+    if inspector is not None:
+        asset, reason = inspector.select(app, item, asset_repo, assets)
+        if asset is None:
+            return None, reason
+    else:
+        asset = assets[0]
+    asset_url = asset.get("download_url")
     if not release_asset_url_matches(asset_url, asset_repo, platform, str(item.get("tag") or "")):
         return None, "unique VPK lacks a trusted GitHub/GitLab release link"
     size = asset.get("size")
@@ -515,7 +578,8 @@ def folder_release_update(app: dict, item: dict, repo: str) -> tuple[dict | None
     return proposal, "ready"
 
 
-def plan_changes(root: Path, snapshot: dict, *, now: datetime | None = None, zip_candidates: list | None = None) -> tuple[list[tuple[Path, dict, bool]], list[str]]:
+def plan_changes(root: Path, snapshot: dict, *, now: datetime | None = None, zip_candidates: list | None = None,
+                 enhanced: bool = False, inspector=None) -> tuple[list[tuple[Path, dict, bool]], list[str]]:
     if not isinstance(snapshot, dict) or snapshot.get("schema_version") != 1:
         raise ValueError("Unsupported upstream snapshot")
     releases = snapshot.get("releases")
@@ -543,6 +607,11 @@ def plan_changes(root: Path, snapshot: dict, *, now: datetime | None = None, zip
     changes = []
     skipped = []
     seen = set()
+    # Rotate inspections, not version ordering, so budget-limited projects
+    # have another chance at the next scheduled monitor scan.
+    if inspector is not None and releases:
+        offset = inspector.rotation % len(releases)
+        releases = releases[offset:] + releases[:offset]
     for release in releases:
         if not isinstance(release, dict):
             continue
@@ -557,66 +626,76 @@ def plan_changes(root: Path, snapshot: dict, *, now: datetime | None = None, zip
             continue
         seen.add(key)
         matches = repo_index.get(key, [])
-        if len(matches) != 1:
-            if len(matches) > 1:
-                skipped.append(f"{repo}: shared repository ({len(matches)} apps), manual review required")
+        if not matches:
             continue
-        path, app, compact = matches[0]
-        if title_ids[str(app.get("title_id", "")).upper()] != 1:
-            skipped.append(f"{repo}: duplicate/ambiguous Title ID")
+        if len(matches) > 1 and inspector is None:
+            skipped.append(f"{repo}: shared repository ({len(matches)} apps), manual review required")
             continue
-        # Github's latest may be a prerelease. Prefer the stable fallback
-        # until the previous stable predates it by >7 days, or the
-        # prerelease itself has aged >7 days without a newer stable.
-        # A confirmed prerelease-only repo or explicit opt-in can track sooner.
-        candidate = release
-        accept_pre = False
-        stable = None
-        if release.get("prerelease") or is_prerelease_version(release.get("tag")):
-            stable = release.get("stable_release")
-            if stable is not None:
-                trusted_stable = (
-                    isinstance(stable, dict)
-                    and str(stable.get("repo") or "").lower() == repo
-                    and str(stable.get("platform") or "").lower() == platform
-                    and stable.get("prerelease") is False
-                    and not is_prerelease_version(stable.get("tag"))
-                    and stable.get("canonical_repo") == release.get("canonical_repo")
-                    and stable.get("repo_id") == release.get("repo_id")
-                )
-                if not trusted_stable:
-                    skipped.append(f"{repo}: untrusted stable fallback: manual review")
-                    continue
-            accept_pre = automatic_prerelease_allowed(app, release, stable, now=now)
-            if release.get("review_required") is True:
-                skipped.append(f"{repo}: developer draft/untested rolling build requires manual review")
-                accept_pre = False
-            if not accept_pre:
-                if isinstance(stable, dict):
-                    candidate = stable
-                else:
-                    if newer_version(app.get("version"), effective_release_version(release)):
-                        skipped.append(f"{repo}: prerelease channel not eligible yet")
-                    continue
+        for path, app, compact in matches:
+            if title_ids[str(app.get("title_id", "")).upper()] != 1:
+                skipped.append(f"{repo}: duplicate/ambiguous Title ID")
+                continue
+            # Github's latest may be a prerelease. Prefer the stable fallback
+            # until the previous stable predates it by >7 days, or the
+            # prerelease itself has aged >7 days without a newer stable.
+            # A confirmed prerelease-only repo or explicit opt-in can track sooner.
+            candidate = release
+            accept_pre = False
+            stable = None
+            if release.get("prerelease") or is_prerelease_version(release.get("tag")):
+                stable = release.get("stable_release")
+                if stable is not None:
+                    trusted_stable = (
+                        isinstance(stable, dict)
+                        and str(stable.get("repo") or "").lower() == repo
+                        and str(stable.get("platform") or "").lower() == platform
+                        and stable.get("prerelease") is False
+                        and not is_prerelease_version(stable.get("tag"))
+                        and stable.get("canonical_repo") == release.get("canonical_repo")
+                        and stable.get("repo_id") == release.get("repo_id")
+                    )
+                    if not trusted_stable:
+                        skipped.append(f"{repo}: untrusted stable fallback: manual review")
+                        continue
+                accept_pre = automatic_prerelease_allowed(app, release, stable, now=now)
+                if release.get("review_required") is True:
+                    skipped.append(f"{repo}: developer draft/untested rolling build requires manual review")
+                    accept_pre = False
+                if not accept_pre:
+                    if isinstance(stable, dict):
+                        candidate = stable
+                    else:
+                        if newer_version(app.get("version"), effective_release_version(release)):
+                            skipped.append(f"{repo}: prerelease channel not eligible yet")
+                        continue
 
-        proposal, reason = release_update(app, candidate, repo, auto_prerelease=accept_pre)
-        if proposal is not None:
-            changes.append((path, proposal, compact))
-        else:
-            if newer_version(app.get("version"), effective_release_version(candidate)):
-                skipped.append(f"{repo}: {reason}")
-                if zip_candidates is not None and reason == "no .vpk asset: manual update required":
-                    zip_candidates.append((app, candidate, repo))
-            # A newer beta may have ambiguous or missing VPKs. Do not let
-            # that prevent a separate trusted stable upgrade from applying.
-            if accept_pre and isinstance(stable, dict):
-                fallback, fallback_reason = release_update(app, stable, repo)
-                if fallback is not None:
-                    changes.append((path, fallback, compact))
-                elif newer_version(app.get("version"), effective_release_version(stable)):
-                    skipped.append(f"{repo}: stable fallback: {fallback_reason}")
-                    if zip_candidates is not None and fallback_reason == "no .vpk asset: manual update required":
-                        zip_candidates.append((app, stable, repo))
+            archive_allowed = enhanced and archive_update_allowed(root, app, key)
+            proposal, reason = release_update(app, candidate, repo, auto_prerelease=accept_pre,
+                                              enhanced=enhanced, archive_allowed=archive_allowed,
+                                              inspector=inspector)
+            if proposal is not None:
+                changes.append((path, proposal, compact))
+            else:
+                if newer_version(app.get("version"), effective_release_version(candidate)):
+                    skipped.append(f"{repo} [{app.get('id')}]: {reason}")
+                    if zip_candidates is not None and reason == "no .vpk asset: manual update required":
+                        zip_candidates.append((app, candidate, repo))
+                elif enhanced and (version_order(app.get("version")) is None
+                                   or effective_release_version(candidate) is None
+                                   or version_order(app.get("version"))[0] != version_order(effective_release_version(candidate))[0]):
+                    skipped.append(f"{repo} [{app.get('id')}]: incomparable catalog/release version; manual review")
+                # A newer beta may have ambiguous or missing VPKs. Do not let
+                # that prevent a separate trusted stable upgrade from applying.
+                if accept_pre and isinstance(stable, dict):
+                    fallback, fallback_reason = release_update(app, stable, repo,
+                                                                enhanced=enhanced, archive_allowed=archive_allowed,
+                                                                inspector=inspector)
+                    if fallback is not None:
+                        changes.append((path, fallback, compact))
+                    elif newer_version(app.get("version"), effective_release_version(stable)):
+                        skipped.append(f"{repo}: stable fallback: {fallback_reason}")
+                        if zip_candidates is not None and fallback_reason == "no .vpk asset: manual update required":
+                            zip_candidates.append((app, stable, repo))
     # Folder VPKs are per-app records, not conventional GitHub Releases.
     # Repositories shared by many apps are safe only when folder + Title ID
     # identify one canonical JSON, with no duplicates anywhere in apps/.
@@ -687,7 +766,13 @@ def main() -> int:
                         help="write canonical apps/*.json; default dry run")
     args = parser.parse_args()
 
-    changes, skipped = plan_changes(args.root, load_snapshot(args.monitor_ref))
+    # The workflow installs the inspection dependencies even for preview.
+    # Running this file directly remains supported for local operators.
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+    from scripts.release_asset_verification import ReleaseInspector
+    inspector = ReleaseInspector(rotation=max(0, int(os.environ.get("GITHUB_RUN_NUMBER", "1")) - 1) * 23)
+    changes, skipped = plan_changes(args.root, load_snapshot(args.monitor_ref),
+                                    enhanced=True, inspector=inspector)
     for path, app, compact in changes:
         print(f"{'UPDATE' if args.apply else 'DRY-RUN'} {path.relative_to(args.root)} → {app['version']}")
         if args.apply:
@@ -699,7 +784,7 @@ def main() -> int:
     for message in skipped:
         print("REVIEW", message)
     print(f"Catalog update candidates={len(changes)}, skipped={len(skipped)}, applied={args.apply}; "
-          "VPK selection uses release asset metadata only (no VPK downloads)")
+          "VPK selection uses bounded identity/integrity verification")
     return 0
 
 
