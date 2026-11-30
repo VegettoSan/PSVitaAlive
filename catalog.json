@@ -493,7 +493,8 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "shooter",
+      "action"
     ],
     "req": "- Game data is identical to v1.6 (eboot-only fixes). If you already have v1.6's data installed,\n- Black screen / nothing happens: the game data is not at ux0:data/minigore2/. Re-extract the\n- release data zip into ux0:data/ (see \"Download a ready-to-install release\" above) and make sure the\n- inside it into ux0:data/ (VitaShell USB mode, or copy it over FTP). Afterwards you must see:",
     "st": "Archive",
@@ -1058,6 +1059,7 @@
     ],
     "cid": "ports",
     "sids": [
+      "platformer",
       "engine-port"
     ],
     "req": "- No game data or artwork is shipped on PC (PS4 Icon uses Jill portrait, see DISCLAIMER.txt) - supply your own legally obtained copy of the games (see Legal / trademarks).\n- PS4: download the PKG file and data files zip from Releases, install PKG, put contents of data files into /data/JillEX and put Gamedata folders in there too\n- PSVita: download the vpk and the data zip from Releases, install vpk and put data zip contents into ux0:\\data\\JillEX along with gamedata folders.",
@@ -8373,7 +8375,8 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "roguelite",
+      "rpg"
     ],
     "req": "- Play online: the live game from pokerogue.net, so you always get the current version. You log in with your PokeRogue account and your saves are in the cloud, as in the browser. Needs Wi-Fi.\n- A hacked PS Vita (HENkaku, h-encore or Ensō). Tested on firmware 3.65.\n- Enable Unsafe Homebrew turned on in Settings → HENkaku Settings. The app is marked unsafe so it can raise the CPU clock.\n- Wi-Fi for online mode and for downloading the offline game.\n- For offline mode, about 550 MB free on ux0: (the app checks before downloading).",
     "st": "Archive",
