@@ -16,9 +16,9 @@
   "v": "1.0",
   "vd": "2023-12-02",
   "sz": 228774,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/goodboy-galaxy-gba-demo-vita/ab781599c414d80f351f128012ff17d7f55cf9107fdc01ed6014f3854f700fb4.png",
+  "ic": "https://archive.org/download/psvitaalive-goodboy-galaxy-gba-demo-vita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/goodboy-galaxy-gba-demo-vita/d6da944b7f34e8becf99cd678404ff9817dde8e836643257fd0f574df64d07d7.png"
+    "https://archive.org/download/psvitaalive-goodboy-galaxy-gba-demo-vita/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:726577653",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/DRok17/Goodboy-Galaxy-GBA-Demo-Vita/releases/download/v1.0/GDBOYGXDM.vpk",
+      "u": "https://archive.org/download/psvitaalive-goodboy-galaxy-gba-demo-vita/goodboy-galaxy-gba-demo-vita%20v1.0.vpk",
       "rec": true
     }
   ]
