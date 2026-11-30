@@ -9,6 +9,7 @@
   ],
   "cid": "ports",
   "sids": [
+    "platformer",
     "engine-port"
   ],
   "req": "- No game data or artwork is shipped on PC (PS4 Icon uses Jill portrait, see DISCLAIMER.txt) - supply your own legally obtained copy of the games (see Legal / trademarks).\n- PS4: download the PKG file and data files zip from Releases, install PKG, put contents of data files into /data/JillEX and put Gamedata folders in there too\n- PSVita: download the vpk and the data zip from Releases, install vpk and put data zip contents into ux0:\\data\\JillEX along with gamedata folders.",
