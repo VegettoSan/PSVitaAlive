@@ -5,7 +5,6 @@
   "d": "PS Vita port/loader of the Android release of Zenonia 2, originally published by Gamevil for Android, built on soloader-boilerplate.",
   "ld": "ZENONIA® 2: The Lost Memories has been highly enhanced in every aspect compared to the original. Full character and control customization, four characters following individual epic storylines, three different modes, asynchronous online PvP feature and an extended world of ZENONIA guarantee greater enjoyment!\n\n- PsVitaAlive -",
   "aids": [
-    "claude-ai",
     "metalsyntax"
   ],
   "cid": "ports",

@@ -5,7 +5,6 @@
   "d": "Wireless file server for PSVita.",
   "ld": "VitaDrop transforms your PS Vita into a wireless file server. Browse, upload, download, and manage your entire Vita filesystem from any device with a web browser. No USB cables, no FTP clients, no hassle.",
   "aids": [
-    "claude-ai",
     "ibrahim-dogan"
   ],
   "cid": "utilities",
