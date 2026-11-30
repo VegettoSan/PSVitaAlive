@@ -12,6 +12,18 @@
       "title_id": "AZAHMH4UB",
       "sha256": "ed1900af488a49e2e0baf7ca8f20e0d0eb6666077430e586d77f356b92313f7b",
       "md5": "799b65f1f231ce65bfc69748c8109bfa"
+    },
+    "nfs-most-wanted": {
+      "version": "1.6.3",
+      "source_url": "https://github.com/germanalvarez15/nfsmw-vita/releases/download/1.6.3/nfsmw.vpk",
+      "archive_identifier": "nfsmw-vita",
+      "filename": "nfs-most-wanted v1.6.3.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-11-30T22:34:18+00:00",
+      "size_bytes": 3283880,
+      "title_id": "NFSMWVITA",
+      "sha256": "8bc49a7246a32e31e5d0825ff9813867b72f8abdcfeb8562203be266bc701385",
+      "md5": "cc36559fce567788baed0ccd524c828e"
     }
   },
   "superseded": {
