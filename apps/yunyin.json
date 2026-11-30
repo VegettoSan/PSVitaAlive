@@ -1,0 +1,41 @@
+{
+  "id": "yunyin",
+  "tid": "PF2A47F97",
+  "n": "云音",
+  "d": "一款在psvita上运行的现代风格的网易云播放器",
+  "ld": "1. 用 VitaShell 装 `yunyin-main.vpk`。 2. 把音乐放进 `ux0:/data/yunyin/music/`（可分子文件夹，支持 **mp3 / m4a / ogg / oga / wav / flac / opus**， 内嵌封面与歌词会被读出来）。 3. 想听在线歌：**我的 → 账号**，用网易云 App 扫码登录。 4. 〔可选但强烈建议〕在 `ux0:/data/yunyin/` 建一个**空文件** `debug` —— 打开日志， 出问题时 `yunyin.log` 就是唯一证据（不建不写，不影响性能）。",
+  "aids": [
+    "atspwang618"
+  ],
+  "cid": "media",
+  "sids": [
+    "music-player"
+  ],
+  "req": "- no data",
+  "st": "Archive",
+  "v": "1.10",
+  "vd": "2026-10-06",
+  "sz": 20023735,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/yunyin/5494dbd5126250993d946d58ea96bbc8e56023929e49c3c010da39e07385d1d9.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/yunyin/db1b505fd268105ab850d43ca9212221c4ea34e472465f1a11ebfd0e0b8af12a.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/yunyin/c78fcad75ad931a08ea88cd79a315bd2e66f0d277b1d9756d60dc9754c4d279c.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1357444063",
+  "su": "https://github.com/ATSPwang618/YUNYIN",
+  "rp": "https://github.com/ATSPwang618/YUNYIN/releases/tag/v1.10",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/ATSPwang618/YUNYIN"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/ATSPwang618/YUNYIN/releases/download/v1.10/yunyin-main.vpk",
+      "rec": true
+    }
+  ]
+}
