@@ -16,9 +16,9 @@
   "v": "1.1.0",
   "vd": "2026-10-10",
   "sz": 1416385,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/space-shooter-vita/bfa0515446a9dd53832f9398fe09cdfefd7f85f5ae301480c7eb1ff475f09d30.png",
+  "ic": "https://archive.org/download/psvitaalive-space-shooter-vita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/space-shooter-vita/e7cd91771a97f7569dcb5d04408c5c9235d896ed8751ecb857a916a7f29f44f2.png"
+    "https://archive.org/download/psvitaalive-space-shooter-vita/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:1412683150",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/MetalSyntax/Space-Shooter-Vita/releases/download/v1.1.0/ShooterSpace.vpk",
+      "u": "https://archive.org/download/psvitaalive-space-shooter-vita/space-shooter-vita%20v1.1.0.vpk",
       "rec": true
     }
   ]
