@@ -1,0 +1,50 @@
+{
+  "app_id": "minerdigdeep-vita",
+  "identifier": "psvitaalive-minerdigdeep-vita",
+  "source_url": "https://github.com/vitaslop/MinerDigDeep-Vita/releases/download/v00.02/MinerDigDeepVita-00.02.vpk",
+  "files": {
+    "minerdigdeep-vita v00.02.vpk": {
+      "size": 2342617,
+      "md5": "ae6cc2f52beccafe98010b5c98d1f311",
+      "sha256": "83e49bf087b2228323081c08336520fadb675ed282e37a06561eb727379705c4"
+    },
+    "icon0.png": {
+      "size": 10494,
+      "md5": "d10d50ebec7a3e492e13b6f96fe765c3",
+      "sha256": "1ce21a5ea137786e195a1971e96ed6036e6047b6cc0dda56b64c24c077d7a8c6"
+    },
+    "shot_01.png": {
+      "size": 68356,
+      "md5": "347d361626879c8f8d1211f247f10031",
+      "sha256": "738c2b4f1ea7d4f0c73a4e3e6bf30020d67d8918070d2ce4d0d1435b239cfb1f"
+    },
+    "SOURCES.txt": {
+      "size": 689,
+      "md5": "315d81c2670cfb00edaa2cd15a24d694",
+      "sha256": "06fd6aea98c29a20104b30fb54db0514684f920c09e16cd66d13ed5bf67f065d"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/minerdigdeep-vita/1ce21a5ea137786e195a1971e96ed6036e6047b6cc0dda56b64c24c077d7a8c6.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/minerdigdeep-vita/738c2b4f1ea7d4f0c73a4e3e6bf30020d67d8918070d2ce4d0d1435b239cfb1f.png": "shot_01.png"
+  },
+  "attempted": [
+    "minerdigdeep-vita v00.02.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-11-30T01:32:57+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "MINE00001",
+    "name": "Miner Dig Deep",
+    "search_title": "Miner Dig Deep",
+    "version": "00.02",
+    "repo": "vitaslop/MinerDigDeep-Vita",
+    "tag": "v00.02",
+    "asset": "MinerDigDeepVita-00.02.vpk",
+    "url": "https://github.com/vitaslop/MinerDigDeep-Vita/releases/download/v00.02/MinerDigDeepVita-00.02.vpk",
+    "size": 2342617,
+    "sha256": "83e49bf087b2228323081c08336520fadb675ed282e37a06561eb727379705c4",
+    "creator": "vitaslop"
+  }
+}
