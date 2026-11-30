@@ -1,0 +1,50 @@
+{
+  "app_id": "subahibi-psvita",
+  "identifier": "psvitaalive-subahibi-psvita",
+  "source_url": "https://github.com/haskou/subahibi-psvita/releases/download/v1.1.0/Subahibi.vpk",
+  "files": {
+    "subahibi-psvita v1.1.0.vpk": {
+      "size": 43860330,
+      "md5": "1de53519bde9084bf14a886f2fcae57f",
+      "sha256": "4260ddec00e286c8025598e73001704cc7ca6a50fbeb461134b6e0fbde3862ec"
+    },
+    "icon0.png": {
+      "size": 13809,
+      "md5": "e0cb275fe7c45f7e53c570f91a509eb6",
+      "sha256": "b8b69b4b04d9c2b5bd8fc7e7f321199322d2a13ca7d146365b105f11a9e1ea89"
+    },
+    "shot_01.png": {
+      "size": 196629,
+      "md5": "1d5a6cb8c6c7085df46899b2bcc8a47a",
+      "sha256": "a67fb8eb2a7e9952a924851acace051d2cae5e194584343c5aff5ac59dc30d8f"
+    },
+    "SOURCES.txt": {
+      "size": 651,
+      "md5": "d98b17adfb74593a2289b9b5b83aa928",
+      "sha256": "174f8b3f5bf73a3f880101ef66adf444937f181fea9e1057ed579a56323ab7e1"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/subahibi-psvita/b8b69b4b04d9c2b5bd8fc7e7f321199322d2a13ca7d146365b105f11a9e1ea89.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/subahibi-psvita/a67fb8eb2a7e9952a924851acace051d2cae5e194584343c5aff5ac59dc30d8f.png": "shot_01.png"
+  },
+  "attempted": [
+    "subahibi-psvita v1.1.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-11-30T18:51:02+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "SHBI00001",
+    "name": "Subahibi",
+    "search_title": "Subahibi",
+    "version": "1.1.0",
+    "repo": "haskou/subahibi-psvita",
+    "tag": "v1.1.0",
+    "asset": "Subahibi.vpk",
+    "url": "https://github.com/haskou/subahibi-psvita/releases/download/v1.1.0/Subahibi.vpk",
+    "size": 43860330,
+    "sha256": "4260ddec00e286c8025598e73001704cc7ca6a50fbeb461134b6e0fbde3862ec",
+    "creator": "Haskō"
+  }
+}
