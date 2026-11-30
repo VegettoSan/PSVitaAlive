@@ -16,9 +16,9 @@
   "v": "1.0.1",
   "vd": "2026-11-29",
   "sz": 2158624,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/babel-recomp/b2c12ce9fb78a5f6cc64c6d1d6ca733fd0984686efcd3bbdf7aa83f107752ccb.png",
+  "ic": "https://archive.org/download/psvitaalive-babel-recomp/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/babel-recomp/cc0c25937fec96041812d61d16f6a93617b6600263e6455e1ec90a39912f45e4.png"
+    "https://archive.org/download/psvitaalive-babel-recomp/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:1422604862",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/mrOt4/babel-recomp/releases/download/v1.0.1/babel-recomp-1.0.1-vita.vpk",
+      "u": "https://archive.org/download/psvitaalive-babel-recomp/babel-recomp%20v1.0.1.vpk",
       "rec": true
     }
   ]
