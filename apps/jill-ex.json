@@ -17,9 +17,9 @@
   "v": "1.0",
   "vd": "2026-11-28",
   "sz": 1547082,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/jill-ex/0ed85b48f4bb7b11479cd51b53a86593968fdb4d6acb0f59a22da38c665e0e79.png",
+  "ic": "https://archive.org/download/psvitaalive-jill-ex/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/jill-ex/6c7acb2984b16feca3c7faead50d68b40dde693200c469c190feb3a0a35f5b66.png"
+    "https://archive.org/download/psvitaalive-jill-ex/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:1451759736",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/JJXB/Jill-EX/releases/download/1.0/jill.vpk",
+      "u": "https://archive.org/download/psvitaalive-jill-ex/jill-ex%20v1.0.vpk",
       "rec": true
     }
   ]
