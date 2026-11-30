@@ -1661,21 +1661,6 @@
     "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
   },
   {
-    "id": "chatgpt-ai",
-    "n": "ChatGPT AI",
-    "av": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png",
-    "b": "Asistente de IA de OpenAI usado como apoyo creativo y técnico en algunos homebrews de PS Vita.",
-    "l": [
-      {
-        "t": "Official Website",
-        "n": "ChatGPT",
-        "u": "https://openai.com/chatgpt/",
-        "rec": true
-      }
-    ],
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
-  },
-  {
     "id": "chilly-willy",
     "n": "Chilly Willy",
     "av": "https://github.com/BenMcLean.png",
@@ -1734,36 +1719,6 @@
       }
     ],
     "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
-  },
-  {
-    "id": "claude-ai",
-    "n": "Claude AI",
-    "av": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png",
-    "b": "Asistente de IA de Anthropic usado como apoyo de programación, revisión y escritura.",
-    "l": [
-      {
-        "t": "Official Website",
-        "n": "Claude",
-        "u": "https://www.anthropic.com/claude",
-        "rec": true
-      }
-    ],
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
-  },
-  {
-    "id": "claude-ai-ywnico-aagaming",
-    "n": "Claude AI & ywnico & AAGaming",
-    "av": "https://github.com/mauricio-gg.png",
-    "b": "",
-    "l": [
-      {
-        "t": "GitHub",
-        "n": "GitHub",
-        "u": "https://github.com/mauricio-gg",
-        "rec": true
-      }
-    ],
-    "ic": "https://github.com/mauricio-gg.png"
   },
   {
     "id": "clem",
@@ -2435,21 +2390,6 @@
       }
     ],
     "ic": "https://github.com/Decomius.png"
-  },
-  {
-    "id": "deepseek-ai",
-    "n": "DeepSeek AI",
-    "av": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png",
-    "b": "Asistente de IA de DeepSeek orientado a razonamiento, código y asistencia de desarrollo.",
-    "l": [
-      {
-        "t": "Official Website",
-        "n": "DeepSeek",
-        "u": "https://www.deepseek.com/",
-        "rec": true
-      }
-    ],
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
   },
   {
     "id": "dekiller82",
@@ -3811,21 +3751,6 @@
       }
     ],
     "ic": "https://github.com/libcg.png"
-  },
-  {
-    "id": "gemini-ai",
-    "n": "Gemini AI",
-    "av": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png",
-    "b": "Asistente de IA de Google orientado a ayuda creativa, análisis y productividad.",
-    "l": [
-      {
-        "t": "Official Website",
-        "n": "Gemini",
-        "u": "https://gemini.google.com/",
-        "rec": true
-      }
-    ],
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
   },
   {
     "id": "geoffreymetais",
@@ -5576,21 +5501,6 @@
       }
     ],
     "ic": "https://github.com/KiddRwxSsj.png"
-  },
-  {
-    "id": "kimi-ai",
-    "n": "Kimi AI",
-    "av": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png",
-    "b": "Asistente de IA de Moonshot AI enfocado en lectura larga, análisis y tareas de programación.",
-    "l": [
-      {
-        "t": "Official Website",
-        "n": "Kimi",
-        "u": "https://kimi.moonshot.cn/",
-        "rec": true
-      }
-    ],
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
   },
   {
     "id": "kimsoftstudio",
@@ -9804,6 +9714,21 @@
       }
     ],
     "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
+    "id": "solidem",
+    "n": "solidEm",
+    "av": "https://github.com/mauricio-gg.png",
+    "b": "Developer of VitaRPS5.",
+    "l": [
+      {
+        "t": "GitHub",
+        "n": "GitHub",
+        "u": "https://github.com/mauricio-gg",
+        "rec": true
+      }
+    ],
+    "ic": "https://github.com/mauricio-gg.png"
   },
   {
     "id": "some1",

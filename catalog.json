@@ -6194,7 +6194,7 @@
     "d": "PS Vita port of Zombiewood (Android 1.5.3), Gameloft's top-down zombie shooter, running the original game libraries through a so-loader.",
     "ld": "Zombiewood is a top-down zombie shooter by Gameloft set on the backlots of a zombie-infested Hollywood, where each level is a scene in a B-movie.\n\nThis is a port of the Android version 1.5.3, made by loading the game's original ARMv7 libraries and patching their Android imports with native PS Vita equivalents, with rendering through vitaGL. Menus, the campaign, saves and the in-game shop work offline; online features (leaderboards, social, ads) are disabled. Physical controls are mapped to the analog sticks and face buttons, with on-screen badges for the power-ups, and the touch screen works as on Android.\n\nNo game files are included: the player needs their own Zombiewood 1.5.3 APK and both OBB files, prepared on a PC with prepare_data.py from the release.",
     "aids": [
-      "claude-ai"
+      "krisskash"
     ],
     "cid": "ports",
     "sids": [
@@ -7521,7 +7521,6 @@
     "d": "PS Vita port/loader of the Android release of Zenonia 2, originally published by Gamevil for Android, built on soloader-boilerplate.",
     "ld": "ZENONIA® 2: The Lost Memories has been highly enhanced in every aspect compared to the original. Full character and control customization, four characters following individual epic storylines, three different modes, asynchronous online PvP feature and an extended world of ZENONIA guarantee greater enjoyment!\n\n- PsVitaAlive -",
     "aids": [
-      "claude-ai",
       "metalsyntax"
     ],
     "cid": "ports",
@@ -7567,8 +7566,7 @@
     "d": "Self-hosted manual cloud save sync for PSVita.",
     "ld": "Save Sync backs up PS Vita save data to a zip and uploads it to your own server. Download and restore on another device to keep saves in sync. Works with any number of Vitas and PSTVs sharing one server.\nThe server can be created with the prebuilt docker image.",
     "aids": [
-      "iamcco",
-      "claude-ai"
+      "iamcco"
     ],
     "cid": "utilities",
     "sids": [
@@ -8337,7 +8335,6 @@
     "d": "PS Vita port of the classic ARPG Inotia 3: Children of Carnia, originally published by Com2uS for Android, built on soloader-boilerplate.",
     "ld": "An unofficial, native Android-to-PS Vita wrapper port of Inotia 3: Children of Carnia (originally developed by Com2uS). This port utilizes so-loader technology, FalsoJNI, and vitaGL to load the official ARMv6 shared library (libgame.so) directly in native PS Vita RAM.\n\n- PsVitaAlive -",
     "aids": [
-      "claude-ai",
       "metalsyntax"
     ],
     "cid": "ports",
@@ -8419,7 +8416,6 @@
     "d": "PS Vita wrapper/port of Zenonia 3, originally published by Gamevil for Android, built on soloader-boilerplate.",
     "ld": "This repository contains a loader of the Android release of Zenonia 3, based on the Android SO Loader by TheFloW. The loader provides a tailored, minimalistic Android-like environment to run the official ARMv6 game executable on the PS Vita.\n\n- PsVitaAlive -",
     "aids": [
-      "claude-ai",
       "metalsyntax"
     ],
     "cid": "ports",
@@ -9104,7 +9100,6 @@
     "d": "PS Vita homebrew port/wrapper for Prince of Persia Classic (Android), originally published by Ubisoft for Android,built on soloader-boilerplate.",
     "ld": "Prince of Persia Classic is a 2012 release for Android and iOS devices that recreates the levels of the legendary 1989 classic game with modernized 3D graphics\n\n- PsVitaAlive -",
     "aids": [
-      "claude-ai",
       "metalsyntax"
     ],
     "cid": "ports",
@@ -9689,7 +9684,7 @@
     "d": "PS5 streaming application for PSVita.",
     "ld": "This is a fork built on top of ywnico's excellent vitaki-fork, which itself is based on AAGaming00's Vitaki.\nCredit where it's due: ywnico did the vast majority of the hard work, implementing audio, controls, external network support, wakeup functionality, and numerous critical fixes. AAGaming did the foundational work of porting Chiaki to PS Vita. This fork simply adds UI enhancements and quality-of-life improvements on top of their solid foundation.",
     "aids": [
-      "claude-ai",
+      "solidem",
       "ywnico",
       "aagaming"
     ],
@@ -15620,7 +15615,6 @@
     "d": "Sky-gliding adventure game for PSVita.",
     "ld": "An original sky-gliding pixel-art adventure for PSVita.",
     "aids": [
-      "claude-ai",
       "onur-kuru"
     ],
     "cid": "games",
@@ -17167,7 +17161,6 @@
     "d": "Save backup manager with Google Drive sync.",
     "ld": "Back up your PS Vita and PSP save games and sync them to your own Google Drive. Made for people with more than one Vita (or a PS TV) who want their saves to follow them.",
     "aids": [
-      "claude-ai",
       "falkenhawk"
     ],
     "cid": "utilities",
@@ -19866,7 +19859,6 @@
     "d": "Port of Bloons TD 5 for PSVita.",
     "ld": "An unofficial PlayStation Vita loader for the Android ARMv7 release of Bloons TD 5.\n\n- PsVitaAlive -",
     "aids": [
-      "claude-ai",
       "reallootfury"
     ],
     "cid": "ports",
@@ -20179,7 +20171,6 @@
     "d": "Port of Soda Dungeon for PSVita.",
     "ld": "An unofficial PS Vita loader for the Android release of Soda Dungeon. It runs the original ARMv7 libraries inside a small Android compatibility layer.\n\n- PsVitaAlive -",
     "aids": [
-      "claude-ai",
       "reallootfury"
     ],
     "cid": "ports",
@@ -20808,7 +20799,6 @@
     "d": "Port of Monster Hunter Dynamic Hunting for PSVita.",
     "ld": "This is a wrapper port of the Android version of Monster Hunter Dynamic Hunting a spin-off of the Main MH game series for Android & iOS. It has been released worldwide on June 1, 2011.\n\n- PsVitaAlive -",
     "aids": [
-      "chatgpt-ai",
       "fatlenny"
     ],
     "cid": "ports",
@@ -22178,7 +22168,6 @@
     "d": "Port of Leo's Fortune for PSVita.",
     "ld": "This is a wrapper/port of Leo's Fortune for the PS Vita.\nThe port works by loading the official Android ARMv7 executable in memory, resolving its imports with native functions and patching it in order to properly run. By doing so, it's basically as if we emulate a minimalist Android environment in which we run natively the executable as it is.\n\n- PsVitaAlive -",
     "aids": [
-      "claude-ai",
       "stoicpingu"
     ],
     "cid": "ports",
@@ -22725,7 +22714,6 @@
     "d": "Wireless file server for PSVita.",
     "ld": "VitaDrop transforms your PS Vita into a wireless file server. Browse, upload, download, and manage your entire Vita filesystem from any device with a web browser. No USB cables, no FTP clients, no hassle.",
     "aids": [
-      "claude-ai",
       "ibrahim-dogan"
     ],
     "cid": "utilities",
@@ -23444,7 +23432,6 @@
     "d": "Port of doomgeneric for PSVita.",
     "ld": "Port of doomgeneric for PSVita.\nThe purpose of doomgeneric is to make porting Doom easier. Of course Doom is already portable but with doomgeneric it is possible with just a few functions.\n\nNote: this download is hosted on an external server, not GitHub, and may stop working if that server goes down or changes without the catalog knowing.\n\n- PsVitaAlive -",
     "aids": [
-      "claude-ai",
       "draxtube"
     ],
     "cid": "ports",
