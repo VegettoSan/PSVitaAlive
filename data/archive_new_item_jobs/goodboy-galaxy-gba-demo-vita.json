@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/goodboy-galaxy-gba-demo-vita/d6da944b7f34e8becf99cd678404ff9817dde8e836643257fd0f574df64d07d7.png": "shot_01.png"
   },
   "attempted": [
-    "goodboy-galaxy-gba-demo-vita v1.0.vpk"
+    "goodboy-galaxy-gba-demo-vita v1.0.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-11-30T20:25:02+00:00",
