@@ -1,0 +1,50 @@
+{
+  "app_id": "vectorvita",
+  "identifier": "psvitaalive-vectorvita",
+  "source_url": "https://github.com/PKpro4/VectorVita/releases/download/v1.0.0/VectorVita.vpk",
+  "files": {
+    "vectorvita v1.0.0.vpk": {
+      "size": 711714,
+      "md5": "f582d435f9e0264383a5410931e59840",
+      "sha256": "7726d55ddfb638a3549f4027cf9799be2d8aae3951df2f177a6bc6d817c5cc00"
+    },
+    "icon0.png": {
+      "size": 4655,
+      "md5": "ef9d72350c590cb2ef6ea6b99143933f",
+      "sha256": "704e0a3a30da4e6d58b1b759062a8b3a287d1ba39e9f1988b4584d7677646855"
+    },
+    "shot_01.png": {
+      "size": 29596,
+      "md5": "d23924548450f7816754e4a81924eed6",
+      "sha256": "2df074a09f48f54d873bc6cce99e9b17f48a9a7a212b01e4453e434281a1b2a3"
+    },
+    "SOURCES.txt": {
+      "size": 626,
+      "md5": "f3e24f5724ff3415c0b9e6c603b0f106",
+      "sha256": "522968dac8e977807a96e65d72ed6987f86799d0839d49e7b241db4681e79c7a"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vectorvita/704e0a3a30da4e6d58b1b759062a8b3a287d1ba39e9f1988b4584d7677646855.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vectorvita/2df074a09f48f54d873bc6cce99e9b17f48a9a7a212b01e4453e434281a1b2a3.png": "shot_01.png"
+  },
+  "attempted": [
+    "vectorvita v1.0.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-11-30T00:29:58+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "VCTR00001",
+    "name": "Vector",
+    "search_title": "Vector",
+    "version": "1.0.0",
+    "repo": "PKpro4/VectorVita",
+    "tag": "v1.0.0",
+    "asset": "VectorVita.vpk",
+    "url": "https://github.com/PKpro4/VectorVita/releases/download/v1.0.0/VectorVita.vpk",
+    "size": 711714,
+    "sha256": "7726d55ddfb638a3549f4027cf9799be2d8aae3951df2f177a6bc6d817c5cc00",
+    "creator": "PKpro4"
+  }
+}
