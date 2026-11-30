@@ -72,6 +72,23 @@ class NewItemsBatchTests(unittest.TestCase):
         self.assertEqual(spec["url"], b.source_url(b.APPROVED["tntv"]))
         self.assertNotIn("size", spec)
 
+    def test_automatic_identity_preserves_multilingual_names(self):
+        for name in ("云音", "日本語", "테스트 게임", "Музыкальный плеер", "Música", "العربية", "Descent ディセント"):
+            with self.subTest(name=name):
+                app = self.app("tntv")
+                app["name"] = name
+                spec = b.automatic_identity(app, "tntv", Counter({app["title_id"]: 1}))
+                self.assertEqual(spec["name"], name)
+                self.assertEqual(spec["search_title"], name)
+                self.assertEqual(app["name"], name)
+                with self.assertRaises(Deferred):
+                    b.automatic_identity(app, "tntv", Counter({app["title_id"]: 2}))
+        for name in ("", "!!!", "x\u202e", "x\x00"):
+            app = self.app("tntv")
+            app["name"] = name
+            with self.assertRaises(Deferred):
+                b.automatic_identity(app, "tntv", Counter({app["title_id"]: 1}))
+
     def queue_fixture(self, root, pending_count=5):
         (root / "apps").mkdir()
         (root / b.STATE_DIR).mkdir(parents=True)

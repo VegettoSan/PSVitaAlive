@@ -11,6 +11,7 @@ import os
 import re
 import tempfile
 import time
+import unicodedata
 from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
@@ -95,16 +96,39 @@ def identifier_options(app_id):
     return (base, base + "-psvita", base + "-homebrew", base + "-archive")
 
 
+def safe_search_title(name):
+    """Bounded Unicode title phrase for account-scoped search, not app identity.
+
+    Preserve letters, combining marks and numbers from every script. Strip
+    query syntax and reject control/format/surrogate characters. Never modify
+    the canonical display name or use this phrase as a filesystem identifier.
+    """
+    if not isinstance(name, str) or any(unicodedata.category(c) in {"Cc", "Cf", "Cs"} for c in name):
+        return ""
+    name = unicodedata.normalize("NFC", name)
+    title = "".join(c if unicodedata.category(c)[0] in {"L", "M", "N"} or c in " ._()-" else " "
+                    for c in name)
+    title = title.strip()[:100].strip()
+    return title if any(c.isalnum() for c in title) else ""
+
+
 def search_pilot(owner, app_id=PILOT, title="VitaForge"):
     # Scope search to configured account; check exact identifier occupancy separately.
     owner = owner.strip()
-    if not re.fullmatch(r"[a-z0-9][a-z0-9-]{0,90}", app_id) or not re.fullmatch(r"[A-Za-z0-9 ._()-]{1,100}", title):
+    if not re.fullmatch(r"[a-z0-9][a-z0-9-]{0,90}", app_id) or not title or safe_search_title(title) != title:
         raise Deferred("PENDING_MANUAL", "Unsafe search identity")
     if not re.fullmatch(r"[A-Za-z0-9._%+!-]+@[A-Za-z0-9.-]+", owner):
         raise Deferred("PENDING_MANUAL", "Configured uploader is not a supported email")
+    # Keep the previous ASCII title phrase as an additional search for
+    # mixed-script names, so previously discovered owned items are not lost.
+    phrases = [title]
+    legacy = re.sub(r"[^A-Za-z0-9 ._()-]", " ", title).strip()[:100].strip()
+    if legacy != title and any(c.isalnum() for c in legacy):
+        phrases.append(legacy)
+    terms = " OR ".join([f'title:"{phrase}"' for phrase in phrases] + [f"identifier:*{app_id}*"])
     try:
         r = requests.get("https://archive.org/advancedsearch.php", params={
-            "q": f'uploader:"{owner}" AND (title:"{title}" OR identifier:*{app_id}*)',
+            "q": f'uploader:"{owner}" AND ({terms})',
             "fl[]": "identifier", "rows": 100, "output": "json",
         }, timeout=(15, 30), allow_redirects=False)
         r.raise_for_status()

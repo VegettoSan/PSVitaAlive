@@ -8,6 +8,26 @@ from scripts.archive_backup_batch import Deferred
 
 
 class CreationTests(unittest.TestCase):
+    def test_unicode_account_search_is_scoped_and_safe(self):
+        for title in ("云音", "日本語ゲーム", "테스트 게임", "Музыкальный плеер", "Música", "العربية", "Descent ディセント"):
+            with self.subTest(title=title), patch.object(a.requests, "get") as get:
+                get.return_value.status_code = 200
+                get.return_value.json.return_value = {"response": {"numFound": 0, "docs": []}}
+                self.assertEqual(a.search_pilot("owner@example.org", "demo", title), [])
+                query = get.call_args.kwargs["params"]["q"]
+                self.assertTrue(query.startswith('uploader:"owner@example.org" AND ('))
+                self.assertIn(f'title:"{title}"', query)
+                self.assertIn("identifier:*demo*", query)
+                if title == "Descent ディセント":
+                    self.assertIn('title:"Descent"', query)
+        for title in ('" OR *:*', "a\\b", "x:y", "x\u202e", "x\n", "!!!", "", "a"*101):
+            with self.subTest(title=title), patch.object(a.requests, "get") as get:
+                with self.assertRaises(Deferred):
+                    a.search_pilot("owner@example.org", "demo", title)
+                get.assert_not_called()
+        self.assertEqual(a.safe_search_title('Jeu: "Étoile"'), "Jeu   Étoile")
+        self.assertEqual(a.safe_search_title("Cafe\u0301"), "Café")
+
     def test_missing_metadata_only_empty_object(self):
         with patch.object(a, "fetch_item_metadata", return_value={}):
             self.assertIsNone(a.lookup("psvitaalive-vitaforge"))

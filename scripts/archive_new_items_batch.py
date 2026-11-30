@@ -124,7 +124,7 @@ def automatic_identity(app, app_id, counts):
     name = app.get("name")
     if not isinstance(name, str) or not name.strip():
         raise Deferred("SOURCE_REVIEW", "Missing application name")
-    title = re.sub(r"[^A-Za-z0-9 ._()-]", " ", name).strip()[:100].strip()
+    title = initial.safe_search_title(name)
     if not title:
         raise Deferred("SOURCE_REVIEW", "Title requires safe account-search normalization")
     return {"automatic": True, "title_id": tid, "name": name, "search_title": title,

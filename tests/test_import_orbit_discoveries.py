@@ -148,6 +148,50 @@ class ImportTests(unittest.TestCase):
             with self.assertRaises(Exception):
                 imp.full_package(path,"OTHER0001")
 
+    def test_multilingual_vpk_title_survives_import_and_archive_identity(self):
+        # Use a real synthetic VPK/SFO and execute the full staging path.
+        title = "云音"
+        tid = "PF2A47F97"
+        keys = b"TITLE_ID\0TITLE\0"
+        tv, nv = tid.encode() + b"\0", title.encode("utf-8") + b"\0"
+        raw = struct.pack("<4sIIII", b"\0PSF", 0x101, 52, 52+len(keys), 2)
+        raw += struct.pack("<HHIII", 0, 0x204, len(tv), len(tv), 0)
+        raw += struct.pack("<HHIII", 9, 0x204, len(nv), len(nv), len(tv)) + keys + tv + nv
+        buffer = io.BytesIO()
+        with zipfile.ZipFile(buffer, "w") as z:
+            z.writestr("sce_sys/param.sfo", raw)
+            z.writestr("eboot.bin", b"fixture")
+            z.writestr("sce_sys/icon0.png", png("red"))
+        payload = buffer.getvalue()
+        digest = hashlib.sha256(payload).hexdigest()
+        spec = {**self.spec, "id": "yunyin", "title_id": tid, "name": "YUNYIN",
+                "description": "Music player", "long_description": "Music player",
+                "author_ids": ["dev"], "category_id": "media", "subcategory_ids": ["music-player"],
+                "requirements": "- no data", "automatic": True,
+                "expected_url": self.asset["browser_download_url"], "expected_sha256": digest}
+        entry = {**self.entry, "app_draft": {"links": [{"type": "Download", "url": spec["expected_url"]}]}}
+        release = {**self.release, "assets": [{**self.asset, "size": len(payload)}]}
+        def download(item, target, **kwargs):
+            target.write_bytes(payload)
+            return len(payload), digest
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            for d in ("apps", "registry", "authors", "categories"):
+                (root/d).mkdir()
+            (root/"registry/retired_ids.json").write_text(json.dumps({"apps":{"ids":[],"title_ids":[]},"authors":{"ids":[]}}))
+            (root/"authors/dev.json").write_text(json.dumps({"id":"dev","name":"dev"}))
+            (root/"categories/media.json").write_text(json.dumps({"id":"media","subcategories":[{"id":"music-player"}]}))
+            with patch.object(imp, "api_json", side_effect=[{"id":123,"full_name":"dev/demo"},release]), \
+                 patch.object(imp, "official_asset_metadata", return_value=(len(payload), digest)), \
+                 patch.object(imp, "download_source", side_effect=download):
+                app, media = imp.plan_one(root, spec, entry)
+            self.assertEqual(app["name"], title)
+            self.assertEqual(to_v2(app)["n"], title)
+            self.assertEqual(app["title_id"], tid)
+            self.assertEqual(app["id"], "yunyin")
+            self.assertEqual(app["subcategory_ids"], ["music-player"])
+            self.assertTrue(media)
+
     def test_refuse_duplicate_title_and_never_overwrite(self):
         with tempfile.TemporaryDirectory() as temp:
             root=Path(temp)

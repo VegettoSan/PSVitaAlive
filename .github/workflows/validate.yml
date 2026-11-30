@@ -34,6 +34,10 @@ on:
       - "scripts/external_smoke_test.py"
       - "scripts/import_orbit_discoveries.py"
       - "scripts/orbit_auto_selection.py"
+      - "scripts/archive_item_creation.py"
+      - "scripts/archive_new_items_batch.py"
+      - "tests/test_archive_item_creation.py"
+      - "tests/test_archive_new_items_batch.py"
       - "scripts/sync_release_updates.py"
       - "scripts/discord_notifications.py"
       - "tests/test_compact_game_catalogs_v2.py"
@@ -221,6 +225,8 @@ jobs:
           if python -m pip install 'internetarchive==5.13.0' 'requests==2.32.5' 'Pillow==12.1.1'; then
             python -m unittest discover -s tests -p 'test_import_orbit_discoveries.py' -v
             python -m unittest discover -s tests -p 'test_orbit_auto_selection.py' -v
+            python -m unittest discover -s tests -p 'test_archive_item_creation.py' -v
+            python -m unittest discover -s tests -p 'test_archive_new_items_batch.py' -v
             if ! python -m scripts.import_orbit_discoveries --stage; then
               echo "::warning::Orbit import did not complete; the next scheduled run will retry."
             fi
