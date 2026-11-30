@@ -13000,6 +13000,7 @@ void FullCatalogScreen::queueJobSettled(const ::psvitaalive::queue::Job& job,boo
             }
             break;
         }
+        if(updateTouchDown_){updateTouchDown_=false;updateTouchAwaitRelease_=true;}
         moveUpdateFocus(0);
     }
     savedZipProbeAtUs_=0; detailGameFilesCheckMs_=0;
@@ -13541,14 +13542,8 @@ void FullCatalogScreen::handleUpdateInput(uint32_t pressed,uint32_t held) {
     else if(pressed&SCE_CTRL_SQUARE)startUpdateBatch(false);
     else if(pressed&SCE_CTRL_TRIANGLE)startUpdateBatch(true);
 }
-// Shared manager list geometry (kQueueRows/RowTop/Pitch/Height); each
-// view owns its own selection and action dispatch. Footer slots are shared
-// by rendering and touch hit testing, including their gaps.
-namespace {
-struct UpdateFooterSlot { int x,w; };
-constexpr UpdateFooterSlot kUpdateFooter[]={{20,156},{188,170},{370,170},{552,188},{752,188}};
-constexpr int kUpdateFooterY=478,kUpdateFooterH=44;
-}
+// Shared manager list geometry and tested update footer hitboxes; each
+// view retains its own selection and action dispatch.
 void FullCatalogScreen::handleUpdateTouch(const SceTouchData& touch) {
     if(updateTouchAwaitRelease_) {if(!touch.reportNum)updateTouchAwaitRelease_=false;return;}
     if(touch.reportNum) {
@@ -13571,17 +13566,15 @@ void FullCatalogScreen::handleUpdateTouch(const SceTouchData& touch) {
         }
         return;
     }
-    if(y>=kUpdateFooterY && y<kUpdateFooterY+kUpdateFooterH) {
-        for(int i=0;i<5;++i) {
-            const auto& b=kUpdateFooter[i];if(x<b.x || x>=b.x+b.w)continue;
-            if(i==0)closeUpdateCenter();
-            else if(i==1)activateUpdateRow();
-            else if(i==2 && updateFocus_>=0 && updateFocus_<static_cast<int>(updateRows_.size()) &&
-                updateRows_[updateFocus_].index<allItems_.size() && !queuedJobFor(allItems_[updateRows_[updateFocus_].index]))openUpdateApp();
-            else if(i==3)startUpdateBatch(false);
-            else startUpdateBatch(true);
-            return;
-        }
+    const bool canOpen=updateFocus_>=0 && updateFocus_<static_cast<int>(updateRows_.size()) &&
+        updateRows_[updateFocus_].index<allItems_.size() && !queuedJobFor(allItems_[updateRows_[updateFocus_].index]);
+    switch(updateFooterActionAt(x,y,canOpen,updateBatchAllowed(false),updateBatchAllowed(true))) {
+    case UpdateFooterAction::Back:closeUpdateCenter();break;
+    case UpdateFooterAction::Select:activateUpdateRow();break;
+    case UpdateFooterAction::OpenApp:openUpdateApp();break;
+    case UpdateFooterAction::Selection:startUpdateBatch(false);break;
+    case UpdateFooterAction::All:startUpdateBatch(true);break;
+    case UpdateFooterAction::None:break;
     }
 }
 void FullCatalogScreen::drawQueueChip() {

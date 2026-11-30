@@ -57,6 +57,20 @@ int main() {
     f.move(D::Left,false,false,0,4,true);assert(f.index==1);
     f.footer(4);f.normalize(false,false,4,false);assert(f.index==2);
     f.move(D::Left,false,false,0,4,false);assert(f.index==1);
+    // Five update buttons use the exact rendered rectangles and never
+    // dispatch a destructive action through a disabled neighbor or gap.
+    using A=UpdateFooterAction;
+    assert(updateFooterActionAt(20,478,true,true,true)==A::Back);
+    assert(updateFooterActionAt(188,478,true,true,true)==A::Select);
+    assert(updateFooterActionAt(370,478,true,true,true)==A::OpenApp);
+    assert(updateFooterActionAt(552,478,true,true,true)==A::Selection);
+    assert(updateFooterActionAt(752,478,true,true,true)==A::All);
+    assert(updateFooterActionAt(400,500,false,true,true)==A::None);
+    assert(updateFooterActionAt(600,500,true,false,true)==A::None);
+    assert(updateFooterActionAt(800,500,true,true,false)==A::None);
+    assert(updateFooterActionAt(176,500,true,true,true)==A::None);
+    assert(updateFooterActionAt(800,522,true,true,true)==A::None);
+    assert(updateFooterActionAt(940,500,true,true,true)==A::None);
     // Queue navigation accepts a combined D-pad/stick direction, without
     // double movement, repeated confirmation, or replay after a modal.
     QueueVerticalNavigation q;

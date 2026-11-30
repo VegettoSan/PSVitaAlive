@@ -76,6 +76,28 @@ public:
     }
 };
 
+// Shared update-manager button geometry. Empty gaps and disabled actions
+// are deliberately non-interactive; never fall through to Update All.
+enum class UpdateFooterAction { None, Back, Select, OpenApp, Selection, All };
+struct UpdateFooterSlot { int x,w; };
+inline constexpr UpdateFooterSlot kUpdateFooter[]={{20,156},{188,170},{370,170},{552,188},{752,188}};
+inline constexpr int kUpdateFooterY=478,kUpdateFooterH=44;
+constexpr UpdateFooterAction updateFooterActionAt(int x,int y,bool canOpen,bool canSelection,bool canAll) {
+    if(y<kUpdateFooterY || y>=kUpdateFooterY+kUpdateFooterH)return UpdateFooterAction::None;
+    for(int i=0;i<5;++i) {
+        const auto& b=kUpdateFooter[i];
+        if(x<b.x || x>=b.x+b.w)continue;
+        switch(i) {
+        case 0:return UpdateFooterAction::Back;
+        case 1:return UpdateFooterAction::Select;
+        case 2:return canOpen?UpdateFooterAction::OpenApp:UpdateFooterAction::None;
+        case 3:return canSelection?UpdateFooterAction::Selection:UpdateFooterAction::None;
+        case 4:return canAll?UpdateFooterAction::All:UpdateFooterAction::None;
+        }
+    }
+    return UpdateFooterAction::None;
+}
+
 // Shared vertical navigation for the download manager (D-pad and left
 // stick are merged before sampling). Opposite inputs are neutral. A held
 // direction repeats at a bounded rate; never replay missed repeats.
