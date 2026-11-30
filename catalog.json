@@ -109,10 +109,9 @@
     "aids": [
       "hide1983"
     ],
-    "cid": "plugins",
+    "cid": "networking",
     "sids": [
-      "input",
-      "display"
+      "streaming"
     ],
     "req": "- By hand: install AirVita.vpk with VitaShell, and replace ur0:tai/vita_ns_controller.skprx. Then restart the Vita.",
     "st": "Archive",
@@ -191,9 +190,9 @@
     "aids": [
       "mrot4"
     ],
-    "cid": "utilities",
+    "cid": "ports",
     "sids": [
-      "launcher"
+      "rpg"
     ],
     "req": "- Windows: the game now starts from folders whose names have accented or non-Latin characters (1.0 stopped with \"unable to load rom\"). Needs Windows 10 1903 or later for those folders.\n- Android: the game always runs full screen. If no ROM is found, a message says where to copy it.\n- No game data is included: you need your own Illusion of Gaia (USA) ROM (SHA-256 32adc048…b2bd). See the README (https://github.com/mrOt4/babel-recomp#readme) for installation on every platform · Instrucciones en castellano (https://github.com/mrOt4/babel-recomp/blob/main/README.es.md).\n- ROM, no graphics, no music and no code generated from the game. You need\n- (Or put it beside the executable as rom.sfc.)\n- Requires a Switch running custom firmware with the Homebrew Menu.\n- Put your ROM there as rom.sfc\n- Copy your ROM as rom.sfc to\n- Requires custom firmware (Luma3DS). Every model runs it; a New 3DS / New\n- card, and put your ROM there as rom.sfc\n- Sound needs the console's DSP firmware, as for all 3DS homebrew: run\n- Requires HENkaku/Ensō with VitaShell.",
     "st": "Archive",
@@ -233,7 +232,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "rpg"
     ],
     "req": "- A port of Dragon Quest IV: Chapters of the Chosen (Android) for the PlayStation Vita, based on the original ARMv7 game. Like FF3 Vita (https://github.com/frangarcj/ff3_vita) and FF6 Vita (https://github.com/frangarcj/ff6_vita), it loads the Android game files instead of including them in the download. Everything the Unity engine did is reimplemented natively. You'll need your own copy of the game.\n- Install kubridge (https://github.com/bythos14/kubridge/releases/) and FdFix (https://github.com/TheOfficialFloW/FdFix/releases/) in your Vita's active taiHEN plugins folder. Add them under KERNEL in config.txt, adjusting the paths if necessary:\n- Note: If you already use rePatch, don't install FdFix.\n- Copy the contents of the converted folder to ux0:data/dqiv/ on your Vita. It's about 380 MB in total.",
     "st": "Archive",
@@ -272,12 +271,9 @@
     "aids": [
       "alberwood"
     ],
-    "cid": "plugins",
+    "cid": "ports",
     "sids": [
-      "overclock",
-      "performance",
-      "audio",
-      "input"
+      "other"
     ],
     "req": "- You must provide your own copy of the IPA (ux0:data/gof/GalaxyOnFire.ipa); it is not included.\n- Nothing else is required: no other plugin, no overclocking tool (the game sets\n- the clocks itself) and no patched files. Install kubridge by copying\n- You also need some free space in ux0: (at least 150 MB) for the IPA and the\n- Extra languages: place a <name>.lang file in ux0:data/gof/lang (same format",
     "st": "Archive",
@@ -368,7 +364,6 @@
     "cid": "ports",
     "sids": [
       "arcade",
-      "strategy",
       "source-port"
     ],
     "v": "1.0.1",
@@ -662,9 +657,9 @@
     "aids": [
       "buyukcaglar"
     ],
-    "cid": "games",
+    "cid": "ports",
     "sids": [
-      "other"
+      "racing"
     ],
     "req": "- The downloads contain no game data. You need your own copy of the game\n- The downloads contain no game data: you need your own copy of the game.\n- right way on mirrored tracks, and damaged files of the game copy are named",
     "st": "Archive",
@@ -845,7 +840,8 @@
     ],
     "cid": "ports",
     "sids": [
-      "fps"
+      "action",
+      "adventure"
     ],
     "req": "- to the PS Vita, built on Dusklight. No game data is included: you need your own dump of the\n- No game data in here. You bring your own legally obtained copy of the game.\n- Copy your disc image into ux0:data/twilight-vita/ (the game creates the folder the first time",
     "st": "Archive",
@@ -1508,9 +1504,10 @@
     "aids": [
       "metalsyntax"
     ],
-    "cid": "media",
+    "cid": "ports",
     "sids": [
-      "other"
+      "action",
+      "adventure"
     ],
     "req": "- No game files are included. rebase.bin is still derived from your own copy of the game executable (see v1.0 notes below).\n- Enso 3.60/3.65, ur0:tai/kubridge.skprx under KERNEL, and libshacccg.suprx in ur0:data/.\n- Assets: from your FairPlay-decrypted v1.0.7 .ipa, copy the contents of Payload/<App>.app/ to ux0:data/princeofpersiawarriorwithin/game_app/. Put rebase.bin in ux0:data/princeofpersiawarriorwithin/.\n- Verified on PS Vita console. VPK version 01.11; install over v1.1.0, game data unchanged.\n- No game files are included. rebase.bin is derived from the game executable, so you generate it yourself from your own copy (see below).\n- The port has 13 trophies + platinum, mapped from the game's own achievements. The trophy set installs on the first launch. It needs NoTrpDrm.suprx under main in ur0:tai/config.txt (reboot after\n- libshacccg.suprx in ur0:data/ (extract it with ShaRKBR33D).\n- Copy to the Vita (ux0:data/princeofpersiawarriorwithin/):\n- Game files are never distributed. You always need your own legally obtained copy of the game.",
     "st": "Archive",
@@ -3482,9 +3479,9 @@
     "aids": [
       "orenatobr"
     ],
-    "cid": "system",
+    "cid": "customization",
     "sids": [
-      "firmware"
+      "livearea"
     ],
     "req": "- You need a Vita with custom firmware that allows unsafe homebrew.\n- The release ships the author's lists as defaults (data/order.txt, data/psp-order.txt). To use your own, copy them to ux0:data/HomeTidy/ and edit:\n- To undo a reorder: copy backup/app.db.orig (or .last) over ur0:shell/db/app.db with VitaShell, then restart.\n- Renamed from VitaTidy in 1.0.4. The title id is unchanged, so installing the new VPK updates the old app in place. On first launch the app moves ux0:data/VitaTidy to ux0:data/HomeTidy, keeping your backups and original icons.",
     "st": "Archive",
@@ -4475,7 +4472,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "rpg"
     ],
     "req": "- inotia4-translation-es-pt.zip — Spanish and Portuguese translation pack (only the translated texts plus their string indices; no original game text). It is turned into memorytext_es.dat / memorytext_pt.dat from your own copy of the game.\n- Enso 3.60/3.65, kubridge in ur0:tai/config.txt (KERNEL section), and libshacccg.suprx in ur0:data/.\n- Game files: a decrypted Inotia 4 1.0.3 IPA. With Python 3 (lzma, capstone), clone the repo, extract Payload/Inotia4_global.app/ and run:\n- Copy ux0_data/inotia4ios/ to ux0:data/inotia4ios/ on the Vita (app bundle, rebase.bin, binds.bin, controls.txt).\n- Game Files: a decrypted Inotia 4 1.0.3 IPA (Inotia4_global, cryptid 0). On a PC with Python 3 (with the lzma module, + capstone), clone this repo, extract Payload/Inotia4_global.app/ and run:\n- Copy to the Vita (ux0:data/inotia4ios/):\n- This software does NOT contain original game code, binaries, copyrighted graphics, or game assets. The authors do not promote or condone piracy in any way. To play, you must provide your own legally obtained, decrypted copy of the iOS .ipa.\n- Game files are never distributed. You always need your own legally obtained copy of the game.",
     "st": "Archive",
@@ -8329,7 +8326,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "platformer"
     ],
     "req": "- Ensure you have kubridge.skprx, fd_fix.skprx, and libshacccg.suprx installed on your system.\n- Copy everything to ux0:data/badland2/:\n- Updating from v1.1: just install the new VPK; your ux0:data/badland2/ files stay as they are.\n- Make sure your PS Vita is running HENkaku / Enso on firmware 3.60 or 3.65 and has these plugins:\n- Game files are never distributed. You always need your own legally obtained copy of the game.",
     "st": "Archive",
@@ -8463,7 +8460,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "platformer"
     ],
     "req": "- Same plugins as before (kubridge, fd_fix, libshacccg).\n- For trophies: NoTrpDrm (https://github.com/Rinnegatamante/NoTrpDrm/releases) under main in ur0:tai/config.txt, then reboot. Without it the game still runs normally, just without trophies.\n- Make sure your PS Vita is running Henkaku / Enso on firmware 3.60 or 3.65 and has the following plugins installed:\n- Copy the extracted files to your PS Vita storage under ux0:data/raymanjunglerun/:\n- This software does NOT contain original game code, binaries, copyrighted graphics, or game assets. The authors do not promote or condone piracy in any way. To play, you must provide your own legally obtained copy of the game in the form of an .apk file.\n- Game files are never distributed. You always need your own legally obtained copy of the game.",
     "st": "Archive",
@@ -9332,7 +9329,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "puzzle"
     ],
     "req": "- Copy its contents to ux0:data/blockbreaker3unlimited/game_app/.\n- Copy rebase.bin to ux0:data/blockbreaker3unlimited/rebase.bin.\n- Game Files: a decrypted Block Breaker 3 Unlimited 1.6.0 iOS .ipa (FairPlay cryptid 0). Open it as a ZIP and extract Payload/BBD3.app/.\n- Copy to the Vita (ux0:data/blockbreaker3unlimited/):\n- This software does NOT contain original game code, binaries, copyrighted graphics, or game assets. The authors do not promote or condone piracy in any way. To play, you must provide your own legally obtained, decrypted copy of the iOS .ipa.\n- Game files are never distributed. You always need your own legally obtained copy of the game.",
     "st": "Archive",
@@ -15892,7 +15889,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "rpg"
     ],
     "req": "- Game files are never distributed. You always need your own legally obtained copy of the game.",
     "st": "Archive",
@@ -15933,7 +15930,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "rpg"
     ],
     "req": "- Install kubridge.skprx if you don't already have it (checked explicitly\n- original ILLUSIA Android APK and copy it to ux0:data/illusia/assets/.\n- time it opens). It needs the translation pack illusia_vita_traduccion_ES_PT.zip extracted to the root of ux0:; it\n- Extract the assets/ folder from the original APK and copy it to ux0:data/illusia/assets/.\n- Game files are never distributed. You always need your own legally obtained copy of the game.",
     "st": "Archive",
