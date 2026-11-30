@@ -16,10 +16,10 @@
   "v": "1.0",
   "vd": "2026-11-10",
   "sz": 2041622,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/shrek-kart-vita/59165dc9d05dddcd877b7cd812d31b2a49d731c40e84f3d32e8db76fbc4159fd.png",
+  "ic": "https://archive.org/download/psvitaalive-shrek-kart-vita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/shrek-kart-vita/d14cc0274a1ed1b026cb2b88e84d64cff184b784dc8b0949c6fabef6098d64ae.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/shrek-kart-vita/b46dad688297940a0f9a237a6950afc7b308093d0a537542743583221870df18.png"
+    "https://archive.org/download/psvitaalive-shrek-kart-vita/shot_01.png",
+    "https://archive.org/download/psvitaalive-shrek-kart-vita/shot_02.png"
   ],
   "sn": "Orbit",
   "si": "gh:1451966777",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/MetalSyntax/Shrek-Kart-vita/releases/download/v1.0/shrekkart.vpk",
+      "u": "https://archive.org/download/psvitaalive-shrek-kart-vita/shrek-kart-vita%20v1.0.vpk",
       "rec": true
     }
   ]
