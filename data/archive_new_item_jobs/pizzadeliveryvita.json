@@ -1,0 +1,56 @@
+{
+  "app_id": "pizzadeliveryvita",
+  "identifier": "psvitaalive-pizzadeliveryvita",
+  "source_url": "https://github.com/MaloneCZSD/PizzaDeliveryVita/releases/download/Pre-Final/PDBFinal.vpk",
+  "files": {
+    "pizzadeliveryvita Pre-Final--39201646d2805beedd4f4c63.vpk": {
+      "size": 56444645,
+      "md5": "ac79bcb632a4fdcf8b3527fbcc15121c",
+      "sha256": "5619fdd631efc61c5d95c89992084f2f5d5b50efe2ae6e6efae9076e2cc8b0ae"
+    },
+    "icon0.png": {
+      "size": 11899,
+      "md5": "89af027ace4ac562624c165d6d19f0d3",
+      "sha256": "c7157c9511274a539451553584d3c6a7c3f25c2bc0a62c26d73451e3999787e7"
+    },
+    "shot_01.png": {
+      "size": 169125,
+      "md5": "bf1ede096dec4a8960f481a436e46ae1",
+      "sha256": "97c96ea905dcb0235d861743496ca4a3314457d43069f8b60d83cdc2217fb755"
+    },
+    "shot_02.png": {
+      "size": 190158,
+      "md5": "de07ad1a5c88a5ca2d7e797486577eb2",
+      "sha256": "f1f08d058ba519e7f455a0b63a46b60c7f8f7a6cc1311b40a0f6aa5d93021747"
+    },
+    "SOURCES.txt": {
+      "size": 870,
+      "md5": "fb0dafa4d38a9a7a444cfd3194943446",
+      "sha256": "643ce7d85e7bf6443410383c5fd814ebfe953d5c4e5d0c0ab2558d37e074238c"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pizzadeliveryvita/c7157c9511274a539451553584d3c6a7c3f25c2bc0a62c26d73451e3999787e7.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pizzadeliveryvita/97c96ea905dcb0235d861743496ca4a3314457d43069f8b60d83cdc2217fb755.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pizzadeliveryvita/f1f08d058ba519e7f455a0b63a46b60c7f8f7a6cc1311b40a0f6aa5d93021747.png": "shot_02.png"
+  },
+  "attempted": [
+    "pizzadeliveryvita Pre-Final--39201646d2805beedd4f4c63.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-11-30T20:27:09+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "ZZAD20249",
+    "name": "Pizza Delivery v0.1",
+    "search_title": "Pizza Delivery v0.1",
+    "version": "Pre-Final",
+    "repo": "MaloneCZSD/PizzaDeliveryVita",
+    "tag": "Pre-Final",
+    "asset": "PDBFinal.vpk",
+    "url": "https://github.com/MaloneCZSD/PizzaDeliveryVita/releases/download/Pre-Final/PDBFinal.vpk",
+    "size": 56444645,
+    "sha256": "5619fdd631efc61c5d95c89992084f2f5d5b50efe2ae6e6efae9076e2cc8b0ae",
+    "creator": "MaloneCZSD"
+  }
+}
