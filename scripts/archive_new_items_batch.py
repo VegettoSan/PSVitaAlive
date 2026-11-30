@@ -215,7 +215,14 @@ def auto_spec(root, app, app_id, counts, job=None):
     identity = automatic_identity(app, app_id, counts)
     if job:
         saved = job.get("source_spec")
-        if (not isinstance(saved, dict) or any(saved.get(k) != v for k, v in identity.items())
+        # Earlier checkpoints stored an ASCII-only search phrase. It was
+        # never package identity. Accept exactly that historical derivation
+        # without changing the pinned spec, asset, digest or destination.
+        legacy = re.sub(r"[^A-Za-z0-9 ._()-]", " ", identity["name"]).strip()[:100].strip()
+        compatible = dict(identity)
+        if isinstance(saved, dict) and legacy and saved.get("search_title") == legacy:
+            compatible["search_title"] = legacy
+        if (not isinstance(saved, dict) or any(saved.get(k) != v for k, v in compatible.items())
                 or type(saved.get("size")) is not int or not 0 < saved["size"] <= HARD_MAX_FILE
                 or not isinstance(saved.get("sha256"), str) or not re.fullmatch(r"[0-9a-f]{64}", saved["sha256"])
                 or not isinstance(saved.get("creator"), str) or not saved["creator"].strip()):

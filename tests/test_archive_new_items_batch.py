@@ -253,6 +253,19 @@ class NewItemsBatchTests(unittest.TestCase):
         with self.assertRaises(Deferred):
             b.auto_spec(Path("."), app, "tntv", count, {"source_spec": spec})
 
+    def test_legacy_ascii_checkpoint_preserves_pinned_identity(self):
+        app = self.app("tntv")
+        app["name"] = "Demo 日本語"
+        count = Counter({app["title_id"]: 1})
+        spec = dict(b.automatic_identity(app, "tntv", count),
+                    search_title="Demo", size=123, sha256="a"*64, creator="Author")
+        with patch.object(b, "official_asset_metadata") as api:
+            self.assertEqual(b.auto_spec(Path("."), app, "tntv", count, {"source_spec": spec}), spec)
+            for changed in ({"search_title": "Unrelated"}, {"tag": "changed"}, {"name": "Other"}):
+                with self.assertRaises(Deferred):
+                    b.auto_spec(Path("."), app, "tntv", count, {"source_spec": {**spec, **changed}})
+            api.assert_not_called()
+
     def test_auto_artwork_blob_and_host_restrictions(self):
         app = self.app("tntv")
         spec = b.automatic_identity(app, "tntv", Counter({"NTET00001": 1}))
