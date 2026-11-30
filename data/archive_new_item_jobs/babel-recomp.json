@@ -1,0 +1,50 @@
+{
+  "app_id": "babel-recomp",
+  "identifier": "psvitaalive-babel-recomp",
+  "source_url": "https://github.com/mrOt4/babel-recomp/releases/download/v1.0.1/babel-recomp-1.0.1-vita.vpk",
+  "files": {
+    "babel-recomp v1.0.1.vpk": {
+      "size": 2158624,
+      "md5": "c4af7e34aeaa2107466fb1a444335306",
+      "sha256": "76a646c9c5530a6c81fa88c11f72f6344bb2a89f39de12f7145853fcda2322e8"
+    },
+    "icon0.png": {
+      "size": 6259,
+      "md5": "8d271fa3d21256cd893b6e043a709f03",
+      "sha256": "b2c12ce9fb78a5f6cc64c6d1d6ca733fd0984686efcd3bbdf7aa83f107752ccb"
+    },
+    "shot_01.png": {
+      "size": 17674,
+      "md5": "102d1bbbbef177d3225a4455ae03a808",
+      "sha256": "cc0c25937fec96041812d61d16f6a93617b6600263e6455e1ec90a39912f45e4"
+    },
+    "SOURCES.txt": {
+      "size": 655,
+      "md5": "f9050db4b2b1544c1ef5417de1816010",
+      "sha256": "6044890c7b2e4a9fcae373afa8d810662da4b47579ef2872021bb856dc82060c"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/babel-recomp/b2c12ce9fb78a5f6cc64c6d1d6ca733fd0984686efcd3bbdf7aa83f107752ccb.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/babel-recomp/cc0c25937fec96041812d61d16f6a93617b6600263e6455e1ec90a39912f45e4.png": "shot_01.png"
+  },
+  "attempted": [
+    "babel-recomp v1.0.1.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-11-30T11:35:20+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "BABL00001",
+    "name": "Babel Recomp",
+    "search_title": "Babel Recomp",
+    "version": "1.0.1",
+    "repo": "mrOt4/babel-recomp",
+    "tag": "v1.0.1",
+    "asset": "babel-recomp-1.0.1-vita.vpk",
+    "url": "https://github.com/mrOt4/babel-recomp/releases/download/v1.0.1/babel-recomp-1.0.1-vita.vpk",
+    "size": 2158624,
+    "sha256": "76a646c9c5530a6c81fa88c11f72f6344bb2a89f39de12f7145853fcda2322e8",
+    "creator": "misterota"
+  }
+}
