@@ -15,17 +15,17 @@
     "updater",
     "launcher"
   ],
-  "v": "00.00",
-  "vd": "2026-08-29",
+  "v": "0.0.1",
+  "vd": "2026-08-28",
   "req": "- No Data",
-  "sz": 7654605,
+  "sz": 7637546,
   "st": "Verified",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
       "u": "https://archive.org/download/vita-deck/vita_deck%20v0.0.1.vpk",
-      "sz": 7654605,
+      "sz": 7637546,
       "rec": true
     },
     {
