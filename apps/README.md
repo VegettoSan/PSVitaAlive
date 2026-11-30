@@ -1,16 +1,46 @@
 # `apps/` — Canonical homebrew application records
 
-> **Catalog Schema V2 (feature branch):** JSON records in `apps/` use short
-> field keys, e.g. `title_id → tid`, `name → n`, `author_ids → aids`,
-> `category_id → cid`, `subcategory_ids → sids`, `version → v`,
-> `version_date → vd`, `links → l`, `type → t`, `url → u`.
-> This README's long field names describe the *logical* V1 names, not
-> necessarily the keys stored in V2 files. The complete versioned mapping
-> is in [catalog_schema_v2.py](../scripts/catalog_schema_v2.py).
-> Never change the actual IDs, URLs, names or other values during migration.
->
-> The public generated schema remains V1 until the dual-reading client has
-> been released and the `PSVA_PUBLIC_SCHEMA_V2` cutover flag is enabled.
+> **Catalog Schema V2:** Compact V2 keys are in use on main for canonical sources and generated homebrew catalogs. Logical names in this guide describe V1 meanings. The [complete field dictionary](../scripts/catalog_schema_v2.py) is authoritative; never change the actual IDs, URLs, names or other values merely to convert a schema.
+
+## Start here — submit or update your homebrew
+
+**Use the [App JSON Generator](https://vegettosan.github.io/PSVitaAlive/tools/app-generator/) first.** It is the recommended method and exports compact V2 files without requiring you to write JSON manually.
+
+1. Prepare an official or authorized VPK download, its Title ID, version, file size, description, author information and available media.
+2. Select **Create** for a new application, or **Edit** and import the existing JSON to update one. Keep existing internal IDs and Title IDs stable; discuss identity changes with maintainers.
+3. Reuse existing author profiles and select official categories/subcategories. If a new author is needed, review and export its JSON as well. Multiple authors are supported.
+4. Add the primary **Download** link (name **VPK** for eligible automated updates), repository link where available, and any additional authorized files or references. Add extraction paths only for applicable types.
+5. Review the generator's final checks and export the files. Fork PSVitaAlive, put app files in `apps/` and new author files in `authors/`.
+6. Open a PR against `main` with the official project/release link and a summary of the changes. Address validation feedback and wait for maintainer review; a local export is not approval. Do not edit generated catalogs or unrelated records.
+
+Only submit metadata/media you have rights or permission to contribute. Do not represent another developer's work as your own or assume that a PR or a status label alone proves Verified identity. Automatic Verified approval remains a proposal.
+
+For advanced fields and examples, continue below, or read the [generator manual](../web/tools/app-generator/README.md), [release sync policy](../docs/AUTOMATIC_RELEASE_CATALOG_SYNC.md) and [validation workflow](../.github/workflows/validate.yml).
+
+### Compact V2 example
+
+The generator supplies the full record; this is only an illustrative field subset (not a complete submission):
+
+```json
+{
+  "id": "example-homebrew",
+  "tid": "EXAM00001",
+  "n": "Example Homebrew",
+  "aids": ["example-author"],
+  "cid": "games",
+  "v": "1.0",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://example.org/app.vpk",
+      "rec": true
+    }
+  ]
+}
+```
+
+Use real existing author/category IDs and actual authorized download URLs. See the [schema mapping](../scripts/catalog_schema_v2.py) for the remaining fields.
 
 One JSON file per homebrew application. This is the editable layer before `catalog.json` is generated.
 
@@ -86,7 +116,7 @@ never overwritten.
 **Recommended for automatic VPK updates:** give the main installable `.vpk` link `type: "Download"` and the exact `name: "VPK"` (in compact V2: `t: "Download"`, `n: "VPK"`). The GitHub/GitLab release synchronizer currently identifies only this exact name. Do not put the app title or version in that link name (for example, avoid `My App v1.0 VPK`). This is a recommendation, not a catalog validation requirement: links for alternate builds, data, plugins and mirrors retain their own descriptive names. Other safety requirements for automatic updates still apply; see [release synchronization policy](../docs/AUTOMATIC_RELEASE_CATALOG_SYNC.md).
 
 Common types: `Download`, `Mirror`, `Repository`, `Official Website`, `Documentation`, `Issues`, `Community`.  
-Commercial catalogs additionally use `DLC`, `Update`, and `Mod` (see root README).
+Commercial catalogs additionally use `DLC`, `Update`, and `Mod` (see the [root README](../README.md#link-types)).
 
 Only **one** `recommended: true` download per app is preferred for validation/UX consistency.
 
@@ -112,11 +142,7 @@ Use absolute HTTP(S) URLs for external icons/screenshots. Relative paths only if
 
 ## License
 
-Homebrew **catalog metadata** in this folder is dedicated to the public domain under **CC0 1.0** (see [`CATALOG_LICENSE.md`](../CATALOG_LICENSE.md)).
-
-- You may reuse this data for any purpose **without attribution**.
-- This project **does not own** the homebrew apps themselves; credits belong to each entry’s authors (`author_ids` and author profiles).
-- Binaries, icons, and screenshots remain under their authors’ rights.
+Historical homebrew catalog material remains under CC0 1.0, without retroactive attribution. New original contributions after the licensing transition are CC BY 4.0 only where PSVitaAlive or contributors hold licensable rights; credit is required when that license applies. Third-party content retains its own terms. See [CATALOG_LICENSE.md](../CATALOG_LICENSE.md) for the full policy and transition boundary.
 
 ## Link `type` values (homebrew)
 
@@ -136,4 +162,4 @@ Homebrew **catalog metadata** in this folder is dedicated to the public domain u
 - `extract_path` — auto extract destination for ZIP types (omit to let the client ask)
 - `recommended` — at most one `true` per app
 
-Draft records with [`web/tools/app-generator/`](../web/tools/app-generator/) (Create mode auto-fills Internal ID from Name).
+Draft records with the [live App JSON Generator](https://vegettosan.github.io/PSVitaAlive/tools/app-generator/) (Create mode auto-fills Internal ID from Name).
