@@ -1,0 +1,41 @@
+{
+  "id": "bmax",
+  "tid": "BUNKAI001",
+  "n": "BMAX",
+  "d": "Vita homebrew, mainly in c language",
+  "ld": "Vita homebrew, mainly in c language",
+  "aids": [
+    "bunkai"
+  ],
+  "cid": "utilities",
+  "sids": [
+    "launcher"
+  ],
+  "req": "- To run the program you will need a psvita with henkaku on it, or an emulator (like Vita3K).",
+  "st": "Legacy",
+  "v": "bmax-v2",
+  "vd": "2020-09-22",
+  "sz": 527449,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bmax/a52c1b25df4b2542f8fb6a113238321086f39d424203602924f3d1997b921a07.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bmax/ff490b4ec4bfb72bac9f9cf8d87abb1c048e41115ff4df9ca062e49db5c1a7b5.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bmax/c0d977244e7784b2937ae4f1feff7035c06f920e22f5b52cad0a29a9c1f8949e.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:296150916",
+  "su": "https://github.com/Bunkai9448/BMAX",
+  "rp": "https://github.com/Bunkai9448/BMAX/releases/tag/bmax-v2",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/Bunkai9448/BMAX"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/Bunkai9448/BMAX/releases/download/bmax-v2/BMAX-v2.vpk",
+      "rec": true
+    }
+  ]
+}

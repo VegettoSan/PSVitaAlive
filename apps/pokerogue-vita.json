@@ -1,0 +1,40 @@
+{
+  "id": "pokerogue-vita",
+  "tid": "PKRV00001",
+  "n": "PokeRogue",
+  "d": "Unofficial PS Vita homebrew client for PokeRogue (beta): plays the live game online with cloud saves, or offline, in an embedded QuickJS runtime with native rendering",
+  "ld": "An unofficial PlayStation Vita homebrew client for PokeRogue. It runs the **live pokerogue.net game**, which means automatic updates, online accounts and cloud saves, much like the online mode of Admiral-Billy's PokeRogue App on desktop and Android. It can also play an offline build of the game from the memory card.",
+  "aids": [
+    "krappau"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- Play online: the live game from pokerogue.net, so you always get the current version. You log in with your PokeRogue account and your saves are in the cloud, as in the browser. Needs Wi-Fi.\n- A hacked PS Vita (HENkaku, h-encore or Ensō). Tested on firmware 3.65.\n- Enable Unsafe Homebrew turned on in Settings → HENkaku Settings. The app is marked unsafe so it can raise the CPU clock.\n- Wi-Fi for online mode and for downloading the offline game.\n- For offline mode, about 550 MB free on ux0: (the app checks before downloading).",
+  "st": "Archive",
+  "v": "1.1",
+  "vd": "2026-11-07",
+  "sz": 3568699,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pokerogue-vita/77115d6aa1353eb2319cd5ad2e9daa39f6d0371dff7e299fc29f43bd4f7ac684.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pokerogue-vita/1339b8df0b7b7368f00a1b9ac5a8ac7e0f15c3ba881d9bd074c7adae4030f21b.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1418706879",
+  "su": "https://github.com/krappaU/pokerogue-vita",
+  "rp": "https://github.com/krappaU/pokerogue-vita/releases/tag/v1.1",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/krappaU/pokerogue-vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/krappaU/pokerogue-vita/releases/download/v1.1/pokerogue-1.1.vpk",
+      "rec": true
+    }
+  ]
+}

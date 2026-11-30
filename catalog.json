@@ -483,6 +483,46 @@
     ]
   },
   {
+    "id": "minigore2-vita",
+    "tid": "MINZ00001",
+    "n": "Minigore 2: Zombies",
+    "d": "A Vita port using the same Android engine data bundled in this repository.",
+    "ld": "A Vita port using the same Android engine data bundled in this repository.",
+    "aids": [
+      "storxenon122-cmyk"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- Game data is identical to v1.6 (eboot-only fixes). If you already have v1.6's data installed,\n- Black screen / nothing happens: the game data is not at ux0:data/minigore2/. Re-extract the\n- release data zip into ux0:data/ (see \"Download a ready-to-install release\" above) and make sure the\n- inside it into ux0:data/ (VitaShell USB mode, or copy it over FTP). Afterwards you must see:",
+    "st": "Archive",
+    "v": "1.7",
+    "vd": "2026-11-29",
+    "sz": 2706073,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/minigore2-vita/4b538cad67c8a41167ebfdb11f04e8be564884e69df60d1a4b7f3ea1e2f6ed67.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/minigore2-vita/33a07da1947e7d6e371ee64e9f665e04ff87a0fbd2c0f3ed48962864a1beff44.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1475218993",
+    "su": "https://github.com/storxenon122-cmyk/Minigore2-vita",
+    "rp": "https://github.com/storxenon122-cmyk/Minigore2-vita/releases/tag/v1.7",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/storxenon122-cmyk/Minigore2-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/storxenon122-cmyk/Minigore2-vita/releases/download/v1.7/minigore2-v1.7.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "mmmerge-vita",
     "tid": "MMVITA001",
     "n": "MMMerge Vita",
@@ -1005,6 +1045,46 @@
       "https://archive.org/download/halo-ce-ps-vita-direct3d/shot1.png",
       "https://archive.org/download/halo-ce-ps-vita-direct3d/shot2.png",
       "https://archive.org/download/halo-ce-ps-vita-direct3d/shot3.png"
+    ]
+  },
+  {
+    "id": "jill-ex",
+    "tid": "JILLEX001",
+    "n": "Jill-EX",
+    "d": "Jill of the Jungle \"Jill-EX\" Engine.",
+    "ld": "No game data or artwork is shipped on PC (PS4 Icon uses Jill portrait, see DISCLAIMER.txt) - supply your own legally obtained copy of the games (see Legal / trademarks).",
+    "aids": [
+      "jjxb"
+    ],
+    "cid": "ports",
+    "sids": [
+      "engine-port"
+    ],
+    "req": "- No game data or artwork is shipped on PC (PS4 Icon uses Jill portrait, see DISCLAIMER.txt) - supply your own legally obtained copy of the games (see Legal / trademarks).\n- PS4: download the PKG file and data files zip from Releases, install PKG, put contents of data files into /data/JillEX and put Gamedata folders in there too\n- PSVita: download the vpk and the data zip from Releases, install vpk and put data zip contents into ux0:\\data\\JillEX along with gamedata folders.",
+    "st": "Archive",
+    "v": "1.0",
+    "vd": "2026-11-28",
+    "sz": 1547082,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/jill-ex/0ed85b48f4bb7b11479cd51b53a86593968fdb4d6acb0f59a22da38c665e0e79.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/jill-ex/6c7acb2984b16feca3c7faead50d68b40dde693200c469c190feb3a0a35f5b66.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1451759736",
+    "su": "https://github.com/JJXB/Jill-EX",
+    "rp": "https://github.com/JJXB/Jill-EX/releases/tag/1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/JJXB/Jill-EX"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/JJXB/Jill-EX/releases/download/1.0/jill.vpk",
+        "rec": true
+      }
     ]
   },
   {
@@ -8278,6 +8358,46 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-bsky-vita/bsky-vita%20v1.0.1.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "pokerogue-vita",
+    "tid": "PKRV00001",
+    "n": "PokeRogue",
+    "d": "Unofficial PS Vita homebrew client for PokeRogue (beta): plays the live game online with cloud saves, or offline, in an embedded QuickJS runtime with native rendering",
+    "ld": "An unofficial PlayStation Vita homebrew client for PokeRogue. It runs the **live pokerogue.net game**, which means automatic updates, online accounts and cloud saves, much like the online mode of Admiral-Billy's PokeRogue App on desktop and Android. It can also play an offline build of the game from the memory card.",
+    "aids": [
+      "krappau"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- Play online: the live game from pokerogue.net, so you always get the current version. You log in with your PokeRogue account and your saves are in the cloud, as in the browser. Needs Wi-Fi.\n- A hacked PS Vita (HENkaku, h-encore or Ensō). Tested on firmware 3.65.\n- Enable Unsafe Homebrew turned on in Settings → HENkaku Settings. The app is marked unsafe so it can raise the CPU clock.\n- Wi-Fi for online mode and for downloading the offline game.\n- For offline mode, about 550 MB free on ux0: (the app checks before downloading).",
+    "st": "Archive",
+    "v": "1.1",
+    "vd": "2026-11-07",
+    "sz": 3568699,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pokerogue-vita/77115d6aa1353eb2319cd5ad2e9daa39f6d0371dff7e299fc29f43bd4f7ac684.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pokerogue-vita/1339b8df0b7b7368f00a1b9ac5a8ac7e0f15c3ba881d9bd074c7adae4030f21b.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1418706879",
+    "su": "https://github.com/krappaU/pokerogue-vita",
+    "rp": "https://github.com/krappaU/pokerogue-vita/releases/tag/v1.1",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/krappaU/pokerogue-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/krappaU/pokerogue-vita/releases/download/v1.1/pokerogue-1.1.vpk",
         "rec": true
       }
     ]
@@ -52773,6 +52893,47 @@
     "su": "https://github.com/TheOfficialFloW/Adrenaline",
     "rp": "https://github.com/TheOfficialFloW/Adrenaline/releases",
     "ua": "2026-08-13T15:34:48.610053+00:00"
+  },
+  {
+    "id": "bmax",
+    "tid": "BUNKAI001",
+    "n": "BMAX",
+    "d": "Vita homebrew, mainly in c language",
+    "ld": "Vita homebrew, mainly in c language",
+    "aids": [
+      "bunkai"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "launcher"
+    ],
+    "req": "- To run the program you will need a psvita with henkaku on it, or an emulator (like Vita3K).",
+    "st": "Legacy",
+    "v": "bmax-v2",
+    "vd": "2020-09-22",
+    "sz": 527449,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bmax/a52c1b25df4b2542f8fb6a113238321086f39d424203602924f3d1997b921a07.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bmax/ff490b4ec4bfb72bac9f9cf8d87abb1c048e41115ff4df9ca062e49db5c1a7b5.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bmax/c0d977244e7784b2937ae4f1feff7035c06f920e22f5b52cad0a29a9c1f8949e.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:296150916",
+    "su": "https://github.com/Bunkai9448/BMAX",
+    "rp": "https://github.com/Bunkai9448/BMAX/releases/tag/bmax-v2",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Bunkai9448/BMAX"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Bunkai9448/BMAX/releases/download/bmax-v2/BMAX-v2.vpk",
+        "rec": true
+      }
+    ]
   },
   {
     "id": "x-racer",

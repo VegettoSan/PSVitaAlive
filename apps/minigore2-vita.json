@@ -1,0 +1,40 @@
+{
+  "id": "minigore2-vita",
+  "tid": "MINZ00001",
+  "n": "Minigore 2: Zombies",
+  "d": "A Vita port using the same Android engine data bundled in this repository.",
+  "ld": "A Vita port using the same Android engine data bundled in this repository.",
+  "aids": [
+    "storxenon122-cmyk"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- Game data is identical to v1.6 (eboot-only fixes). If you already have v1.6's data installed,\n- Black screen / nothing happens: the game data is not at ux0:data/minigore2/. Re-extract the\n- release data zip into ux0:data/ (see \"Download a ready-to-install release\" above) and make sure the\n- inside it into ux0:data/ (VitaShell USB mode, or copy it over FTP). Afterwards you must see:",
+  "st": "Archive",
+  "v": "1.7",
+  "vd": "2026-11-29",
+  "sz": 2706073,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/minigore2-vita/4b538cad67c8a41167ebfdb11f04e8be564884e69df60d1a4b7f3ea1e2f6ed67.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/minigore2-vita/33a07da1947e7d6e371ee64e9f665e04ff87a0fbd2c0f3ed48962864a1beff44.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1475218993",
+  "su": "https://github.com/storxenon122-cmyk/Minigore2-vita",
+  "rp": "https://github.com/storxenon122-cmyk/Minigore2-vita/releases/tag/v1.7",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/storxenon122-cmyk/Minigore2-vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/storxenon122-cmyk/Minigore2-vita/releases/download/v1.7/minigore2-v1.7.vpk",
+      "rec": true
+    }
+  ]
+}

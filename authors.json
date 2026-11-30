@@ -5098,6 +5098,21 @@
     "ic": "https://github.com/JJH47E.png"
   },
   {
+    "id": "jjxb",
+    "n": "JJXB",
+    "b": "Developer",
+    "av": "https://avatars.githubusercontent.com/u/25614015?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/JJXB",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "joao-eiras-antunes",
     "n": "Joao Eiras Antunes",
     "av": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png",
@@ -5686,6 +5701,21 @@
       }
     ],
     "ic": "https://github.com/KorigamiK.png"
+  },
+  {
+    "id": "krappau",
+    "n": "Krappa",
+    "b": "Developer",
+    "av": "https://avatars.githubusercontent.com/u/56129498?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/krappaU",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
   },
   {
     "id": "krisskash",
@@ -10050,6 +10080,21 @@
       }
     ],
     "ic": "https://github.com/stoicpingu.png"
+  },
+  {
+    "id": "storxenon122-cmyk",
+    "n": "storxenonn",
+    "b": "Developer",
+    "av": "https://avatars.githubusercontent.com/u/227283928?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/storxenon122-cmyk",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
   },
   {
     "id": "sudovim",

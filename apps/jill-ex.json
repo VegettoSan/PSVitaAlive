@@ -1,0 +1,40 @@
+{
+  "id": "jill-ex",
+  "tid": "JILLEX001",
+  "n": "Jill-EX",
+  "d": "Jill of the Jungle \"Jill-EX\" Engine.",
+  "ld": "No game data or artwork is shipped on PC (PS4 Icon uses Jill portrait, see DISCLAIMER.txt) - supply your own legally obtained copy of the games (see Legal / trademarks).",
+  "aids": [
+    "jjxb"
+  ],
+  "cid": "ports",
+  "sids": [
+    "engine-port"
+  ],
+  "req": "- No game data or artwork is shipped on PC (PS4 Icon uses Jill portrait, see DISCLAIMER.txt) - supply your own legally obtained copy of the games (see Legal / trademarks).\n- PS4: download the PKG file and data files zip from Releases, install PKG, put contents of data files into /data/JillEX and put Gamedata folders in there too\n- PSVita: download the vpk and the data zip from Releases, install vpk and put data zip contents into ux0:\\data\\JillEX along with gamedata folders.",
+  "st": "Archive",
+  "v": "1.0",
+  "vd": "2026-11-28",
+  "sz": 1547082,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/jill-ex/0ed85b48f4bb7b11479cd51b53a86593968fdb4d6acb0f59a22da38c665e0e79.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/jill-ex/6c7acb2984b16feca3c7faead50d68b40dde693200c469c190feb3a0a35f5b66.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1451759736",
+  "su": "https://github.com/JJXB/Jill-EX",
+  "rp": "https://github.com/JJXB/Jill-EX/releases/tag/1.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/JJXB/Jill-EX"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/JJXB/Jill-EX/releases/download/1.0/jill.vpk",
+      "rec": true
+    }
+  ]
+}
