@@ -1,0 +1,40 @@
+{
+  "id": "vectorvita",
+  "tid": "VCTR00001",
+  "n": "Vector",
+  "d": "Native PS Vita loader for Vector (Nekki): runs the game's own Marmalade binary from your APK. Unofficial; no game files included.",
+  "ld": "A native PlayStation Vita loader for Vector by Nekki. It runs the game's own Marmalade binary from your APK on top of a reimplementation of the s3e API.",
+  "aids": [
+    "pkpro4"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- Install VectorVita.vpk with VitaShell. You also need kubridge and libshacccg.suprx.\n- Copy everything inside the assets/ folder of your own Vector APK to ux0:data/vector/.\n- A PS Vita or PS TV with HENkaku/Ensō.\n- kubridge (https://github.com/TheOfficialFloW/kubridge/releases) installed as a kernel plugin.\n- libshacccg.suprx extracted to ur0:data/ with ShaRKBR33D (https://github.com/Rinnegatamante/ShaRKBR33D/releases).\n- Copy everything inside its assets/ folder to ux0:data/vector/ on your Vita.\n- Afterwards the file ux0:data/vector/Vector.s3e must exist.",
+  "st": "Archive",
+  "v": "1.0.0",
+  "vd": "2026-11-04",
+  "sz": 711714,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vectorvita/704e0a3a30da4e6d58b1b759062a8b3a287d1ba39e9f1988b4584d7677646855.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vectorvita/2df074a09f48f54d873bc6cce99e9b17f48a9a7a212b01e4453e434281a1b2a3.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1446192143",
+  "su": "https://github.com/PKpro4/VectorVita",
+  "rp": "https://github.com/PKpro4/VectorVita/releases/tag/v1.0.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/PKpro4/VectorVita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/PKpro4/VectorVita/releases/download/v1.0.0/VectorVita.vpk",
+      "rec": true
+    }
+  ]
+}
