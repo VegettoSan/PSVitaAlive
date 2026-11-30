@@ -5,7 +5,6 @@
   "d": "PS Vita port of the classic ARPG Inotia 3: Children of Carnia, originally published by Com2uS for Android, built on soloader-boilerplate.",
   "ld": "An unofficial, native Android-to-PS Vita wrapper port of Inotia 3: Children of Carnia (originally developed by Com2uS). This port utilizes so-loader technology, FalsoJNI, and vitaGL to load the official ARMv6 shared library (libgame.so) directly in native PS Vita RAM.\n\n- PsVitaAlive -",
   "aids": [
-    "claude-ai",
     "metalsyntax"
   ],
   "cid": "ports",

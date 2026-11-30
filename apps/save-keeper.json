@@ -5,7 +5,6 @@
   "d": "Save backup manager with Google Drive sync.",
   "ld": "Back up your PS Vita and PSP save games and sync them to your own Google Drive. Made for people with more than one Vita (or a PS TV) who want their saves to follow them.",
   "aids": [
-    "claude-ai",
     "falkenhawk"
   ],
   "cid": "utilities",

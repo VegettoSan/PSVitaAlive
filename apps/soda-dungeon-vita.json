@@ -5,7 +5,6 @@
   "d": "Port of Soda Dungeon for PSVita.",
   "ld": "An unofficial PS Vita loader for the Android release of Soda Dungeon. It runs the original ARMv7 libraries inside a small Android compatibility layer.\n\n- PsVitaAlive -",
   "aids": [
-    "claude-ai",
     "reallootfury"
   ],
   "cid": "ports",

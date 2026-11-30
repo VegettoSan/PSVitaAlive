@@ -5,7 +5,6 @@
   "d": "PS Vita homebrew port/wrapper for Prince of Persia Classic (Android), originally published by Ubisoft for Android,built on soloader-boilerplate.",
   "ld": "Prince of Persia Classic is a 2012 release for Android and iOS devices that recreates the levels of the legendary 1989 classic game with modernized 3D graphics\n\n- PsVitaAlive -",
   "aids": [
-    "claude-ai",
     "metalsyntax"
   ],
   "cid": "ports",

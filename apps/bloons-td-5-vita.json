@@ -5,7 +5,6 @@
   "d": "Port of Bloons TD 5 for PSVita.",
   "ld": "An unofficial PlayStation Vita loader for the Android ARMv7 release of Bloons TD 5.\n\n- PsVitaAlive -",
   "aids": [
-    "claude-ai",
     "reallootfury"
   ],
   "cid": "ports",

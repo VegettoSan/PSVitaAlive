@@ -24,7 +24,13 @@
   },
   "authors": {
     "ids": [
-      "suspect-wild"
+      "suspect-wild",
+      "claude-ai",
+      "chatgpt-ai",
+      "gemini-ai",
+      "deepseek-ai",
+      "kimi-ai",
+      "claude-ai-ywnico-aagaming"
     ],
     "restorable": []
   },
