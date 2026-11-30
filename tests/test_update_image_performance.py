@@ -35,11 +35,11 @@ assert "r!=HttpResult::Ok&&!http.lastSourceUnavailable()" in image
 assert '[UiPerf] phase=' in main
 # Keep icons at 128; version only the screenshot cache hash so existing 256px
 # captures are refreshed on demand, without changing app/history icon keys.
-assert "APP_IMAGE_MAX_DIM=128u,SCREENSHOT_IMAGE_MAX_DIM=512u" in image
+assert "APP_IMAGE_MAX_DIM=128u,SCREENSHOT_IMAGE_MAX_DIM=384u" in image
 cache_path = section(image, "std::string ImageCache::makePath(", "std::string ImageCache::pathFor(")
 assert 'fnv1a(imageNs=="shot"?' in cache_path
 assert 'clean+"#psva_normalized_max="+std::to_string(SCREENSHOT_IMAGE_MAX_DIM):clean' in cache_path
 assert cache_path.count("+contentHash+extensionOf(clean)") == 2
 assert 'tagged.resourceKey+"_"+contentHash' in cache_path
 assert "pruneSupersededVersions(job.path)" in image
-print("Event-driven update scan, FIFO/worker image and 512px screenshot cache checks passed.")
+print("Event-driven update scan, FIFO/worker image and 384px screenshot cache checks passed.")
