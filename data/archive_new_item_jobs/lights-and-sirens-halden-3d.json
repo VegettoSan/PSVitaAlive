@@ -1,0 +1,50 @@
+{
+  "app_id": "lights-and-sirens-halden-3d",
+  "identifier": "psvitaalive-lights-and-sirens-halden-3d",
+  "source_url": "https://github.com/erinthegato/Lights-And-Sirens-Halden-3D/releases/download/v0.6/LASH3D.vpk",
+  "files": {
+    "lights-and-sirens-halden-3d v0.6.vpk": {
+      "size": 1798118,
+      "md5": "a80a2f428507ceea5c1a9104cc7697af",
+      "sha256": "e151b6b794c944b33364333ccb17cfaea4d8adef3e4de8174cfafdc47826f2ec"
+    },
+    "icon0.png": {
+      "size": 276,
+      "md5": "396162a223b1c88810dbfa5ea48d54e1",
+      "sha256": "267ff9e3cd320365acd0c224098fd7d4483c8bec2a4fce38fd81e862cc2e5427"
+    },
+    "shot_01.png": {
+      "size": 1989,
+      "md5": "6f8e7d84ec42c90e94c0c86d6196f0d5",
+      "sha256": "105df70d063ed80630147d08dc8358653f7b0d9782561f8f99d83f13024e6087"
+    },
+    "SOURCES.txt": {
+      "size": 742,
+      "md5": "883da81a147f71a8e9293df0bad6ba86",
+      "sha256": "898f2b3edf7bbb6de76b1bcf3d07c36a73a739aac13e34c378d5a0ec2e31d85b"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/lights-and-sirens-halden-3d/267ff9e3cd320365acd0c224098fd7d4483c8bec2a4fce38fd81e862cc2e5427.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/lights-and-sirens-halden-3d/105df70d063ed80630147d08dc8358653f7b0d9782561f8f99d83f13024e6087.png": "shot_01.png"
+  },
+  "attempted": [
+    "lights-and-sirens-halden-3d v0.6.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-11-30T18:34:28+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "LASH00003",
+    "name": "Lights And Sirens Halden 3D",
+    "search_title": "Lights And Sirens Halden 3D",
+    "version": "0.6",
+    "repo": "erinthegato/Lights-And-Sirens-Halden-3D",
+    "tag": "v0.6",
+    "asset": "LASH3D.vpk",
+    "url": "https://github.com/erinthegato/Lights-And-Sirens-Halden-3D/releases/download/v0.6/LASH3D.vpk",
+    "size": 1798118,
+    "sha256": "e151b6b794c944b33364333ccb17cfaea4d8adef3e4de8174cfafdc47826f2ec",
+    "creator": "erinthegato"
+  }
+}
