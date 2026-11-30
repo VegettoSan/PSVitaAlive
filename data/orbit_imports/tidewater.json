@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "app_id": "tidewater",
+  "candidate_key": "gh:1428668251",
+  "repo": "nlwstein/tidewater",
+  "tag": "v0.12.1",
+  "sha256": "6fe1b315cea7764c40eaeb636b7363d56757cb3acf5efcf5b42e3d8c3606c518"
+}

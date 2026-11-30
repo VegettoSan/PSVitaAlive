@@ -1550,6 +1550,46 @@
     ]
   },
   {
+    "id": "tidewater",
+    "tid": "TDWT00001",
+    "n": "Tidewater",
+    "d": "A from-scratch Rust reimplementation of the Warcraft II: Battle.net Edition engine (with Beyond the Dark Portal) that runs on your own copy of the game.",
+    "ld": "Download the file for your system from the latest release. None of them contains game data. Each release also lists `SHA256SUMS` to check the downloads against.",
+    "aids": [
+      "nlwstein"
+    ],
+    "cid": "ports",
+    "sids": [
+      "engine-port"
+    ],
+    "req": "- Tidewater is a from-scratch Rust reimplementation of the Warcraft II: Battle.net Edition engine, including Beyond the Dark Portal, that runs on your own copy of the game. You can play both campaigns in single player, start a custom game on any map, and play early LAN multiplayer. Tidewater contains no game data: it reads the files of your own copy.\n- Your own copy of the game. Tidewater needs Warcraft II: Battle.net Edition (for example the GOG release, or the Battle.net Edition CD). No game data is included. The 1995 DOS edition is not supported.\n- The AppImage is built for the Steam Deck (SteamOS) as well as other desktop Linux systems. On a Steam Deck (SteamOS, Desktop Mode) it starts, imports the game files, and its scripted test scenes draw and sound frame for frame the same as on macOS. Playing it by hand, Game Mode and the Deck's controls are still being tested, so expect rough edges and please report them. It needs glibc 2.35 or newer (Ubuntu 22.04, Debian 12, SteamOS 3).\n- Run it by double-clicking, then [import your game files](#import-your-game-files). Put the file somewhere you can write to (your home folder), as updates replace it.\n- main menu. It is hidden when the game files are read in place with --install.\n- twtool reads game data from a path or --install given at run time and stores none. Run twtool <command> --help for each command's arguments.\n- Warcraft, Warcraft II, Beyond the Dark Portal, Battle.net and Blizzard Entertainment are trademarks or registered trademarks of Blizzard Entertainment, Inc. Tidewater is an independent project, not affiliated with, endorsed or sponsored by Blizzard. It contains no Blizzard code or game data; to play, you need your own copy of the game.\n- Start with the [project README](../README.md) to install, import your game files and play. This page indexes the design documents and the behaviour specifications behind the code.",
+    "st": "Archive",
+    "v": "0.12.1",
+    "vd": "2026-11-27",
+    "sz": 3759112,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/tidewater/cd0fab13980ee429f9244f8f9f61ea66192507772e30e84813175c84cecf6008.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/tidewater/cd0fab13980ee429f9244f8f9f61ea66192507772e30e84813175c84cecf6008.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1428668251",
+    "su": "https://github.com/nlwstein/tidewater",
+    "rp": "https://github.com/nlwstein/tidewater/releases/tag/v0.12.1",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/nlwstein/tidewater"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/nlwstein/tidewater/releases/download/v0.12.1/tidewater-0.12.1-vita.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "opennow-vita",
     "tid": "OPENNOWV0",
     "n": "OpenNow Vita",
@@ -31295,6 +31335,47 @@
     "ua": "2026-08-13T15:34:48.432108+00:00"
   },
   {
+    "id": "pizzadeliveryvita",
+    "tid": "ZZAD20249",
+    "n": "Pizza Delivery v0.1",
+    "d": "Pizza Delivery V0.1 and V0.2 for the Playstation Vita.",
+    "ld": "Pizza Delivery V0.1 and V0.2 for the Playstation Vita.",
+    "aids": [
+      "maloneczsd"
+    ],
+    "cid": "games",
+    "sids": [
+      "other"
+    ],
+    "req": "- no data",
+    "st": "Legacy",
+    "v": "Pre-Final",
+    "vd": "2024-09-01",
+    "sz": 56444645,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pizzadeliveryvita/c7157c9511274a539451553584d3c6a7c3f25c2bc0a62c26d73451e3999787e7.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pizzadeliveryvita/97c96ea905dcb0235d861743496ca4a3314457d43069f8b60d83cdc2217fb755.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pizzadeliveryvita/f1f08d058ba519e7f455a0b63a46b60c7f8f7a6cc1311b40a0f6aa5d93021747.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:850687272",
+    "su": "https://github.com/MaloneCZSD/PizzaDeliveryVita",
+    "rp": "https://github.com/MaloneCZSD/PizzaDeliveryVita/releases/tag/Pre-Final",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/MaloneCZSD/PizzaDeliveryVita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/MaloneCZSD/PizzaDeliveryVita/releases/download/Pre-Final/PDBFinal.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "sonic-vita",
     "tid": "SNCV00001",
     "n": "SONIC VITA",
@@ -34833,6 +34914,46 @@
     "su": "https://github.com/Northfear/OpenXcom-vita",
     "rp": "https://kyuhen.customprotocol.com/en/submissions/xcom/",
     "ua": "2026-08-13T15:34:48.458602+00:00"
+  },
+  {
+    "id": "goodboy-galaxy-gba-demo-vita",
+    "tid": "GDBOYGXDM",
+    "n": "Goodboy Galaxy Demo",
+    "d": "Goodboy Galaxy GBA Demo for the PS Vita",
+    "ld": "Play the highly acclaimed GBA Demo of Goodboy Galaxy on your PS Vita with the power of RetroArch and VBANext core.",
+    "aids": [
+      "drok17"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "launcher"
+    ],
+    "req": "- ROM: Latest Release 1.0.7 (https://goodboygalaxy.itch.io/goodboy-galaxy-demo)\n- File Path: ux0:Roms/GBA/goodboy-demo-en.gba\n- ROM: https://goodboygalaxy.itch.io/goodboy-galaxy-demo",
+    "st": "Legacy",
+    "v": "1.0",
+    "vd": "2023-12-02",
+    "sz": 228774,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/goodboy-galaxy-gba-demo-vita/ab781599c414d80f351f128012ff17d7f55cf9107fdc01ed6014f3854f700fb4.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/goodboy-galaxy-gba-demo-vita/d6da944b7f34e8becf99cd678404ff9817dde8e836643257fd0f574df64d07d7.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:726577653",
+    "su": "https://github.com/DRok17/Goodboy-Galaxy-GBA-Demo-Vita",
+    "rp": "https://github.com/DRok17/Goodboy-Galaxy-GBA-Demo-Vita/releases/tag/v1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/DRok17/Goodboy-Galaxy-GBA-Demo-Vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/DRok17/Goodboy-Galaxy-GBA-Demo-Vita/releases/download/v1.0/GDBOYGXDM.vpk",
+        "rec": true
+      }
+    ]
   },
   {
     "id": "hit-em-balls",
@@ -43601,6 +43722,47 @@
     "su": "https://github.com/SonicMastr/godot-vita",
     "rp": "https://github.com/SonicMastr/godot-vita/releases/tag/3.5-rc5-vita1",
     "ua": "2026-08-13T15:34:48.361837+00:00"
+  },
+  {
+    "id": "push-swap-tester-vita",
+    "tid": "PSTR00000",
+    "n": "Push Swap Tester",
+    "d": "Push Swap Tester for 42 made for the PSVita",
+    "ld": "Useless project made to train myself with Vita Dev Suite and push_swap project for 42 school",
+    "aids": [
+      "l0wigh"
+    ],
+    "cid": "education",
+    "sids": [
+      "programming"
+    ],
+    "req": "- no data",
+    "st": "Legacy",
+    "v": "3.0",
+    "vd": "2022-07-08",
+    "sz": 41979,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/push-swap-tester-vita/3dadb19fd7555bf89c2d9e142e06092bef354fc791457a020a89c18c979d334b.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/push-swap-tester-vita/d2b8d5b1a7b99f8de1bde164f46469ae0312585ed36dc559d9180cd228e9558a.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/push-swap-tester-vita/39883a3d41c9b86d90ad628c6c1d310ce9685a28a9ad1d86c0084b76b0f0a9a7.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:492996799",
+    "su": "https://github.com/l0wigh/push_swap_tester_vita",
+    "rp": "https://github.com/l0wigh/push_swap_tester_vita/releases/tag/3.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/l0wigh/push_swap_tester_vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/l0wigh/push_swap_tester_vita/releases/download/3.0/push_swap_tester.vpk",
+        "rec": true
+      }
+    ]
   },
   {
     "id": "onscripter-vita",

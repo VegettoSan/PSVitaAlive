@@ -1,0 +1,41 @@
+{
+  "id": "push-swap-tester-vita",
+  "tid": "PSTR00000",
+  "n": "Push Swap Tester",
+  "d": "Push Swap Tester for 42 made for the PSVita",
+  "ld": "Useless project made to train myself with Vita Dev Suite and push_swap project for 42 school",
+  "aids": [
+    "l0wigh"
+  ],
+  "cid": "education",
+  "sids": [
+    "programming"
+  ],
+  "req": "- no data",
+  "st": "Legacy",
+  "v": "3.0",
+  "vd": "2022-07-08",
+  "sz": 41979,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/push-swap-tester-vita/3dadb19fd7555bf89c2d9e142e06092bef354fc791457a020a89c18c979d334b.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/push-swap-tester-vita/d2b8d5b1a7b99f8de1bde164f46469ae0312585ed36dc559d9180cd228e9558a.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/push-swap-tester-vita/39883a3d41c9b86d90ad628c6c1d310ce9685a28a9ad1d86c0084b76b0f0a9a7.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:492996799",
+  "su": "https://github.com/l0wigh/push_swap_tester_vita",
+  "rp": "https://github.com/l0wigh/push_swap_tester_vita/releases/tag/3.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/l0wigh/push_swap_tester_vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/l0wigh/push_swap_tester_vita/releases/download/3.0/push_swap_tester.vpk",
+      "rec": true
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "pizzadeliveryvita",
+  "tid": "ZZAD20249",
+  "n": "Pizza Delivery v0.1",
+  "d": "Pizza Delivery V0.1 and V0.2 for the Playstation Vita.",
+  "ld": "Pizza Delivery V0.1 and V0.2 for the Playstation Vita.",
+  "aids": [
+    "maloneczsd"
+  ],
+  "cid": "games",
+  "sids": [
+    "other"
+  ],
+  "req": "- no data",
+  "st": "Legacy",
+  "v": "Pre-Final",
+  "vd": "2024-09-01",
+  "sz": 56444645,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pizzadeliveryvita/c7157c9511274a539451553584d3c6a7c3f25c2bc0a62c26d73451e3999787e7.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pizzadeliveryvita/97c96ea905dcb0235d861743496ca4a3314457d43069f8b60d83cdc2217fb755.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pizzadeliveryvita/f1f08d058ba519e7f455a0b63a46b60c7f8f7a6cc1311b40a0f6aa5d93021747.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:850687272",
+  "su": "https://github.com/MaloneCZSD/PizzaDeliveryVita",
+  "rp": "https://github.com/MaloneCZSD/PizzaDeliveryVita/releases/tag/Pre-Final",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/MaloneCZSD/PizzaDeliveryVita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/MaloneCZSD/PizzaDeliveryVita/releases/download/Pre-Final/PDBFinal.vpk",
+      "rec": true
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "tidewater",
+  "tid": "TDWT00001",
+  "n": "Tidewater",
+  "d": "A from-scratch Rust reimplementation of the Warcraft II: Battle.net Edition engine (with Beyond the Dark Portal) that runs on your own copy of the game.",
+  "ld": "Download the file for your system from the latest release. None of them contains game data. Each release also lists `SHA256SUMS` to check the downloads against.",
+  "aids": [
+    "nlwstein"
+  ],
+  "cid": "ports",
+  "sids": [
+    "engine-port"
+  ],
+  "req": "- Tidewater is a from-scratch Rust reimplementation of the Warcraft II: Battle.net Edition engine, including Beyond the Dark Portal, that runs on your own copy of the game. You can play both campaigns in single player, start a custom game on any map, and play early LAN multiplayer. Tidewater contains no game data: it reads the files of your own copy.\n- Your own copy of the game. Tidewater needs Warcraft II: Battle.net Edition (for example the GOG release, or the Battle.net Edition CD). No game data is included. The 1995 DOS edition is not supported.\n- The AppImage is built for the Steam Deck (SteamOS) as well as other desktop Linux systems. On a Steam Deck (SteamOS, Desktop Mode) it starts, imports the game files, and its scripted test scenes draw and sound frame for frame the same as on macOS. Playing it by hand, Game Mode and the Deck's controls are still being tested, so expect rough edges and please report them. It needs glibc 2.35 or newer (Ubuntu 22.04, Debian 12, SteamOS 3).\n- Run it by double-clicking, then [import your game files](#import-your-game-files). Put the file somewhere you can write to (your home folder), as updates replace it.\n- main menu. It is hidden when the game files are read in place with --install.\n- twtool reads game data from a path or --install given at run time and stores none. Run twtool <command> --help for each command's arguments.\n- Warcraft, Warcraft II, Beyond the Dark Portal, Battle.net and Blizzard Entertainment are trademarks or registered trademarks of Blizzard Entertainment, Inc. Tidewater is an independent project, not affiliated with, endorsed or sponsored by Blizzard. It contains no Blizzard code or game data; to play, you need your own copy of the game.\n- Start with the [project README](../README.md) to install, import your game files and play. This page indexes the design documents and the behaviour specifications behind the code.",
+  "st": "Archive",
+  "v": "0.12.1",
+  "vd": "2026-11-27",
+  "sz": 3759112,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/tidewater/cd0fab13980ee429f9244f8f9f61ea66192507772e30e84813175c84cecf6008.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/tidewater/cd0fab13980ee429f9244f8f9f61ea66192507772e30e84813175c84cecf6008.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1428668251",
+  "su": "https://github.com/nlwstein/tidewater",
+  "rp": "https://github.com/nlwstein/tidewater/releases/tag/v0.12.1",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/nlwstein/tidewater"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/nlwstein/tidewater/releases/download/v0.12.1/tidewater-0.12.1-vita.vpk",
+      "rec": true
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "goodboy-galaxy-gba-demo-vita",
+  "tid": "GDBOYGXDM",
+  "n": "Goodboy Galaxy Demo",
+  "d": "Goodboy Galaxy GBA Demo for the PS Vita",
+  "ld": "Play the highly acclaimed GBA Demo of Goodboy Galaxy on your PS Vita with the power of RetroArch and VBANext core.",
+  "aids": [
+    "drok17"
+  ],
+  "cid": "utilities",
+  "sids": [
+    "launcher"
+  ],
+  "req": "- ROM: Latest Release 1.0.7 (https://goodboygalaxy.itch.io/goodboy-galaxy-demo)\n- File Path: ux0:Roms/GBA/goodboy-demo-en.gba\n- ROM: https://goodboygalaxy.itch.io/goodboy-galaxy-demo",
+  "st": "Legacy",
+  "v": "1.0",
+  "vd": "2023-12-02",
+  "sz": 228774,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/goodboy-galaxy-gba-demo-vita/ab781599c414d80f351f128012ff17d7f55cf9107fdc01ed6014f3854f700fb4.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/goodboy-galaxy-gba-demo-vita/d6da944b7f34e8becf99cd678404ff9817dde8e836643257fd0f574df64d07d7.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:726577653",
+  "su": "https://github.com/DRok17/Goodboy-Galaxy-GBA-Demo-Vita",
+  "rp": "https://github.com/DRok17/Goodboy-Galaxy-GBA-Demo-Vita/releases/tag/v1.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/DRok17/Goodboy-Galaxy-GBA-Demo-Vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/DRok17/Goodboy-Galaxy-GBA-Demo-Vita/releases/download/v1.0/GDBOYGXDM.vpk",
+      "rec": true
+    }
+  ]
+}
