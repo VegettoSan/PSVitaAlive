@@ -1,0 +1,50 @@
+{
+  "app_id": "minigore2-vita",
+  "identifier": "psvitaalive-minigore2-vita",
+  "source_url": "https://github.com/storxenon122-cmyk/Minigore2-vita/releases/download/v1.7/minigore2-v1.7.vpk",
+  "files": {
+    "minigore2-vita v1.7.vpk": {
+      "size": 2706073,
+      "md5": "6f4e893491fa64a7f36c78c1614ba70d",
+      "sha256": "9cdbf0d67737293f4e48e2ed05278c6f90643b2e07ad6ac14c99fb26303a3453"
+    },
+    "icon0.png": {
+      "size": 10805,
+      "md5": "7d4f2c687260cc2f7b35f230fa292f34",
+      "sha256": "4b538cad67c8a41167ebfdb11f04e8be564884e69df60d1a4b7f3ea1e2f6ed67"
+    },
+    "shot_01.png": {
+      "size": 85766,
+      "md5": "c28cec3cdb87a83824d0ab754b734b4a",
+      "sha256": "33a07da1947e7d6e371ee64e9f665e04ff87a0fbd2c0f3ed48962864a1beff44"
+    },
+    "SOURCES.txt": {
+      "size": 694,
+      "md5": "2aa41720774337627849a69408a06927",
+      "sha256": "9d68b8fecc92320a7baf824263ac8bdd61e25960f3c92747d3857581ab640092"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/minigore2-vita/4b538cad67c8a41167ebfdb11f04e8be564884e69df60d1a4b7f3ea1e2f6ed67.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/minigore2-vita/33a07da1947e7d6e371ee64e9f665e04ff87a0fbd2c0f3ed48962864a1beff44.png": "shot_01.png"
+  },
+  "attempted": [
+    "minigore2-vita v1.7.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-11-30T19:45:55+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "MINZ00001",
+    "name": "Minigore 2: Zombies",
+    "search_title": "Minigore 2  Zombies",
+    "version": "1.7",
+    "repo": "storxenon122-cmyk/Minigore2-vita",
+    "tag": "v1.7",
+    "asset": "minigore2-v1.7.vpk",
+    "url": "https://github.com/storxenon122-cmyk/Minigore2-vita/releases/download/v1.7/minigore2-v1.7.vpk",
+    "size": 2706073,
+    "sha256": "9cdbf0d67737293f4e48e2ed05278c6f90643b2e07ad6ac14c99fb26303a3453",
+    "creator": "storxenonn"
+  }
+}
