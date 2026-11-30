@@ -42,4 +42,23 @@ assert 'clean+"#psva_normalized_max="+std::to_string(SCREENSHOT_IMAGE_MAX_DIM):c
 assert cache_path.count("+contentHash+extensionOf(clean)") == 2
 assert 'tagged.resourceKey+"_"+contentHash' in cache_path
 assert "pruneSupersededVersions(job.path)" in image
-print("Event-driven update scan, FIFO/worker image and 384px screenshot cache checks passed.")
+# Register visible demand before Ready and hand off the already-normalized
+# pixels atomically. The GPU upload remains entirely on the UI thread.
+take = section(image, "bool ImageCache::takeDecodedIcon(", "bool ImageCache::serviceDecodedIcon()")
+assert "(!ready && !contains(pending_,path))" in take
+assert "decodeWanted_.push_back(path)" in take
+assert "||!imageCache_->isReady(path)" not in prepare
+publish = section(image, "void ImageCache::markReady(", "void ImageCache::markFailed(")
+assert "decodedPath_.empty()" in publish and "contains(decodeWanted_,p)" in publish
+assert "decodedIcon_=std::move(*pixels)" in publish
+assert publish.index("sceKernelLockMutex") < publish.index("decodedIcon_=std::move(*pixels)") < publish.index("sceKernelUnlockMutex")
+worker = section(image, "int ImageCache::workerMain()", "\\n} // namespace")
+assert worker.index("markReady(job.path,&normalized)") < worker.index("pruneSupersededVersions(job.path);",worker.index("markReady(job.path,&normalized)"))
+assert "decoded.rgba=std::move(outPixels)" in image and "decoded.rgba[n*4+3]=255" in image
+batch = section(ui, "void FullCatalogScreen::advanceUpdateBatch()", "void FullCatalogScreen::handleUpdateInput(")
+assert "queueStorageContended()" not in batch
+assert "!queueExternalReady()" in batch and "queueReport_" in batch
+assert "queueGroup_(allItems_[index],links,it->kind)==1" in batch
+assert "queue.submit(std::move(job),screen.queueExternalReady())" in main
+assert "syncRecovery(queue.session())" in main
+print("Event-driven update scan, FIFO image handoff, immediate update admission and 384px cache checks passed.")

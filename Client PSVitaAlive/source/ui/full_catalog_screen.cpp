@@ -8148,7 +8148,7 @@ bool FullCatalogScreen::prepareImageTexture(const std::string&url,const std::str
     auto it=textures_.find(path);
     if(it!=textures_.end()&&it->second){touchTexture(path);return false;}
     if((!queueProtected_ && !queueVisible_) || ns=="app") imageCache_->request(url,ns);
-    if(imageCache_->isFailed(path)||!imageCache_->isReady(path))return false;
+    if(imageCache_->isFailed(path))return false;
     if(failedTextureLoads.find(path)!=failedTextureLoads.end())return false;
     // Avoid competing with extraction for CPU, memory and storage. Keep resident
     // icons visible, allow only a paced cached icon decode, and defer screenshots.
@@ -8238,7 +8238,7 @@ bool FullCatalogScreen::prepareHistoryIcon(size_t index) {
     const auto it=textures_.find(path);
     if(it!=textures_.end() && it->second){touchTexture(path);return false;}
     imageCache_->requestHistoryIcon(key);
-    if(!imageCache_->isReady(path))return false;
+    if(imageCache_->isFailed(path))return false;
     ImageCache::DecodedIcon pixels;
     if(!imageCache_->takeDecodedIcon(path,pixels))return false;
     if(!pixels.width || !pixels.height ||
@@ -13508,6 +13508,7 @@ void FullCatalogScreen::startUpdateBatch(bool all) {
         if(row.index<allItems_.size() && (all || updateSelected_.count(row.index)) && !queuedJobFor(allItems_[row.index]))
             updateBatch_.push_back(row.index);
     updateBatchAfterUs_=0;
+    diagnostics::log("[Updates] batch requested count="+std::to_string(updateBatch_.size()));
 }
 void FullCatalogScreen::advanceUpdateBatch() {
     if(queueReport_ || updateBatchNext_>=updateBatch_.size() || catalogLoading_ ||
@@ -13515,7 +13516,10 @@ void FullCatalogScreen::advanceUpdateBatch() {
        installAllPhase_!=InstallAllPhase::Hidden || pluginChoiceModal_ || pspSetupModal_ ||
        isTransitioning() || archiveWarningVisible_)return;
     const auto now=sceKernelGetProcessTimeWide();
-    if(now<updateBatchAfterUs_ || queueStorageContended() || !queueExternalReady())return;
+    // Queue admission is independent of execution. The shared submit path
+    // already reserves space, checks duplicates and saves recovery; an active
+    // install must not delay admission of a new waiting update.
+    if(now<updateBatchAfterUs_ || !queueExternalReady())return;
     updateBatchAfterUs_=now+250000ULL;
     const auto index=updateBatch_[updateBatchNext_++];
     const auto it=std::find_if(updateRows_.begin(),updateRows_.end(),[&](const auto& row){return row.index==index;});

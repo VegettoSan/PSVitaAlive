@@ -94,7 +94,7 @@ private:
     bool allowCachedIcons_ = false; // protected by mutex_
     bool workerBusy_ = false; // protected by mutex_; covers entire active job
     std::vector<Job> queue_;
-    // One published result and one worker-local image (each <= 64 KiB).
+    // One published result and one worker-local normalized image (each <= 576 KiB at 384px).
     // All request/result metadata is protected by mutex_.
     std::vector<std::string> decodeWanted_;
     std::string decodedPath_;
@@ -125,7 +125,7 @@ private:
     bool ensureDirectory(const std::string& path) const;
     void enforceStartupDiskLimit(const StartupMaintenanceProgressFn& startupProgress);
     void pruneSupersededVersions(const std::string& currentPath);
-    void markReady(const std::string& path);
+    void markReady(const std::string& path, DecodedIcon* pixels = nullptr);
     void markFailed(const std::string& path, uint64_t cooldownUs = 0);
 };
 
