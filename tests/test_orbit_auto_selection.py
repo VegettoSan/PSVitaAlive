@@ -19,7 +19,7 @@ class AutomaticTests(unittest.TestCase):
         self.result={"state":"inspected","title":{"state":"high","suggestion":"DEMO00001"},
                      "vpk":{"state":"verified","crc_checked":True,"title_id":"DEMO00001","sha256":"a"*64,
                             "bytes_read":100,"artwork":{"icon":{"path":"sce_sys/icon0.png"}}},
-                     "category":{"state":"suggested","category_id":"demos","subcategory_ids":["other"]},
+                     "category":{"state":"suggested","category_id":"demos","subcategory_ids":["other"],"classifier_revision":auto.MIN_CLASSIFIER_REVISION},
                      "author":{"state":"draft"},"requirements":{"state":"no_data","value":"- no data"}}
         self.policy={"excluded_projects":[],"allowed_categories":["demos"],"min_release_age_days":365}
         self.retired={"apps":{"ids":[],"title_ids":[]},"authors":{"ids":[]}}
@@ -31,6 +31,13 @@ class AutomaticTests(unittest.TestCase):
 
     def test_select_without_individual_approval(self):
         self.assertEqual(len(self.rows()),1)
+
+    def test_reject_old_or_unversioned_classification(self):
+        for revision in (None, 9, "10", True):
+            result = copy.deepcopy(self.result)
+            result["category"]["classifier_revision"] = revision
+            self.assertEqual(self.rows(result=result), [])
+        self.assertEqual(len(self.rows()), 1)
 
     def test_reject_stale_evidence_title_and_source_collision(self):
         self.assertEqual(self.rows(fingerprint="stale"),[])

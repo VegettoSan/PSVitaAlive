@@ -7,9 +7,9 @@
   "aids": [
     "m-essa11"
   ],
-  "cid": "utilities",
+  "cid": "plugins",
   "sids": [
-    "installer"
+    "system"
   ],
   "req": "- Copy both files to ur0:QuickMenuReborn/ with VitaShell.",
   "st": "Archive",

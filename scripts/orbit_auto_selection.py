@@ -18,6 +18,8 @@ from scripts.catalog_schema_v2 import to_v1
 QUEUE = "https://raw.githubusercontent.com/VegettoSan/PsVita-Homebrews-New-Releases/main/data/discovery/enrichment_state.json"
 RECEIPTS = Path("data/orbit_imports")
 CURSOR = Path("data/orbit_import_cursor.json")
+# Orbit V8: do not publish a queued classification from an older revision.
+MIN_CLASSIFIER_REVISION = 10
 
 
 def require(ok, message):
@@ -175,6 +177,9 @@ def eligible_rows(inventory, state, policy, existing, retired, diagnostics=None,
             skip("native icon not yet verified"); continue
         if cat.get("state") != "suggested" or cat.get("category_id") not in policy["allowed_categories"]:
             skip("category review"); continue
+        revision = cat.get("classifier_revision")
+        if type(revision) is not int or revision < MIN_CLASSIFIER_REVISION:
+            skip("stale classifier revision"); continue
         if author.get("state") not in ("existing","draft") or req.get("state") == "review":
             skip("author or requirements review"); continue
         # Catalog registration links to the independently verified upstream VPK.

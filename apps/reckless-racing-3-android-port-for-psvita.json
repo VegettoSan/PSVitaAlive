@@ -9,7 +9,6 @@
   ],
   "cid": "ports",
   "sids": [
-    "fps",
     "racing"
   ],
   "req": "- ⚠️ This repository contains no game files. You need your own legal copy\n- On the Vita (HENkaku / Ensō, with VitaShell):\n- kubridge (https://github.com/bythos14/kubridge/releases): kubridge.skprx,\n- added to the KERNEL section of ur0:tai/config.txt\n- firmware, for example with ShaRKBR33D) in ur0:data/libshacccg.suprx\n- (or ur0:data/external/libshacccg.suprx)\n- the two OBB data files: main.101.com.pixelbite.rr3.obb and\n- \"kubridge.skprx is not installed\": install kubridge and restart the Vita.",
