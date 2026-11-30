@@ -9,6 +9,7 @@
   ],
   "cid": "emulators",
   "sids": [
+    "ibm-pc",
     "dos"
   ],
   "v": "2022.10.19",

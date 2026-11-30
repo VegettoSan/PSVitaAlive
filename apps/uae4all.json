@@ -11,6 +11,7 @@
   ],
   "cid": "emulators",
   "sids": [
+    "amiga",
     "commodore"
   ],
   "v": "2.12",

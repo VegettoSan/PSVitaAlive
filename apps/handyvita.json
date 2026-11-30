@@ -9,6 +9,7 @@
   ],
   "cid": "emulators",
   "sids": [
+    "atari-lynx",
     "atari"
   ],
   "v": "v.1.4",

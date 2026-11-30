@@ -9,6 +9,7 @@
   ],
   "cid": "emulators",
   "sids": [
+    "commodore-64",
     "commodore"
   ],
   "v": "v.1.2",

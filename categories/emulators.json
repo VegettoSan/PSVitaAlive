@@ -1,7 +1,7 @@
 {
   "id": "emulators",
   "n": "Emulators",
-  "d": "Emulators for other platforms and systems running on PlayStation Vita.",
+  "d": "Emulators and compatibility runtimes for other platforms and systems running on PlayStation Vita.",
   "ic": "icons/emulators.png",
   "ord": 3,
   "subs": [
@@ -116,6 +116,114 @@
     {
       "id": "android",
       "n": "Android"
+    },
+    {
+      "id": "nintendo-3ds",
+      "n": "Nintendo 3DS"
+    },
+    {
+      "id": "atari-lynx",
+      "n": "Atari Lynx"
+    },
+    {
+      "id": "atari-2600",
+      "n": "Atari 2600"
+    },
+    {
+      "id": "atari-5200",
+      "n": "Atari 5200"
+    },
+    {
+      "id": "atari-7800",
+      "n": "Atari 7800"
+    },
+    {
+      "id": "atari-st",
+      "n": "Atari ST"
+    },
+    {
+      "id": "atari-jaguar",
+      "n": "Atari Jaguar"
+    },
+    {
+      "id": "amiga",
+      "n": "Amiga"
+    },
+    {
+      "id": "commodore-64",
+      "n": "Commodore 64"
+    },
+    {
+      "id": "commodore-128",
+      "n": "Commodore 128"
+    },
+    {
+      "id": "macintosh",
+      "n": "Macintosh"
+    },
+    {
+      "id": "ibm-pc",
+      "n": "IBM PC / x86"
+    },
+    {
+      "id": "zx-spectrum",
+      "n": "ZX Spectrum"
+    },
+    {
+      "id": "msx",
+      "n": "MSX"
+    },
+    {
+      "id": "chip-8",
+      "n": "CHIP-8"
+    },
+    {
+      "id": "pico-8",
+      "n": "PICO-8"
+    },
+    {
+      "id": "tamagotchi",
+      "n": "Tamagotchi"
+    },
+    {
+      "id": "sega-model-1",
+      "n": "Sega Model 1"
+    },
+    {
+      "id": "sega-32x",
+      "n": "Sega 32X"
+    },
+    {
+      "id": "gamecube",
+      "n": "GameCube"
+    },
+    {
+      "id": "playstation-2",
+      "n": "PlayStation 2"
+    },
+    {
+      "id": "wii",
+      "n": "Wii"
+    },
+    {
+      "id": "intellivision",
+      "n": "Intellivision"
+    },
+    {
+      "id": "3do",
+      "n": "3DO"
+    },
+    {
+      "id": "pc-fx",
+      "n": "PC-FX"
+    },
+    {
+      "id": "super-game-boy",
+      "n": "Super Game Boy"
+    },
+    {
+      "id": "game-runtimes",
+      "n": "Game Runtimes & Interpreters"
     },
     {
       "id": "other",

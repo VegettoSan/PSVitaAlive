@@ -9,7 +9,8 @@
   ],
   "cid": "emulators",
   "sids": [
-    "other"
+    "sega-model-1",
+    "arcade"
   ],
   "v": "vita-20260711",
   "vd": "2026-07-11",

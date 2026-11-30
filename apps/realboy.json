@@ -10,7 +10,8 @@
   "cid": "emulators",
   "sids": [
     "game-boy",
-    "game-boy-color"
+    "game-boy-color",
+    "super-game-boy"
   ],
   "v": "v.1.2",
   "vd": "2016-08-01",
