@@ -12,6 +12,12 @@ int main() {
     assert(!hasIndependentDataUpdate(false, 3, true, 2));
     assert(!hasIndependentDataUpdate(true, 3, false, 2));
     assert(!hasIndependentDataUpdate(true, 0, true, 2));
+    assert(hasIndependentDataUpdate(true, 3, true, 0, 3));
+    assert(hasIndependentDataUpdate(true, 4, true, 0, 3));
+    assert(!hasIndependentDataUpdate(true, 2, true, 0, 3));
+    assert(!hasIndependentDataUpdate(true, 3, true, 3, 3));
+    assert(!hasIndependentDataUpdate(false, 3, true, 0, 3));
+    assert(!hasIndependentDataUpdate(true, 3, false, 0, 3));
 
     // Version unchanged: the grouped VPK update policy remains false.
     assert(!shouldUseInstallAllForUpdate(false, 1, true, 0));

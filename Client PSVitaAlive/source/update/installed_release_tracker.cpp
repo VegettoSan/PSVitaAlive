@@ -135,6 +135,9 @@ bool InstalledReleaseTracker::writeReceipt(const InstallReceipt& r) {
     body += ",\n  \"dr\": ";
     sceClibSnprintf(num, sizeof(num), "%u", static_cast<unsigned>(r.dataRevision));
     body += num;
+    body += ",\n  \"pending_dr\": ";
+    sceClibSnprintf(num, sizeof(num), "%u", static_cast<unsigned>(r.pendingDataRevision));
+    body += num;
     body += ",\n  \"verification\": {\n";
     body += "    \"path\": \"";
     jsonEscapeAppend(body, r.verifyPath.empty() ? "eboot.bin" : r.verifyPath);
@@ -191,6 +194,9 @@ bool InstalledReleaseTracker::readReceipt(const std::string& titleId, InstallRec
     if (extractIntField(data, "dr", parsedDataRevision) &&
         parsedDataRevision >= 0 && parsedDataRevision <= 65535)
         out.dataRevision = static_cast<uint32_t>(parsedDataRevision);
+    int parsedPending = 0;
+    if(extractIntField(data, "pending_dr", parsedPending) && parsedPending > 0 && parsedPending <= 65535)
+        out.pendingDataRevision = static_cast<uint32_t>(parsedPending);
     extractStringField(data, "path", out.verifyPath);
     extractStringField(data, "algorithm", out.verifyAlgorithm);
     extractStringField(data, "digest", out.verifyDigest);
@@ -216,6 +222,18 @@ bool InstalledReleaseTracker::writeDataRevision(const std::string& titleId,
     if (r.appId.empty()) r.appId = appId;
     r.schemaVersion = 2;
     r.dataRevision = revision;
+    if(r.pendingDataRevision<=revision)r.pendingDataRevision=0;
+    return writeReceipt(r);
+}
+
+bool InstalledReleaseTracker::writePendingDataRevision(const std::string& titleId,
+        const std::string& appId,const std::string& version,uint32_t revision) {
+    if(revision==0 || revision>65535 || appId.empty() || version.empty())return false;
+    InstallReceipt r;
+    if(!readReceipt(titleId,r) || r.appId!=appId || r.catalogVersion!=version)return false;
+    const auto installed=readDataRevision(titleId,r);
+    if(revision<=installed || revision<=r.pendingDataRevision)return true;
+    r.schemaVersion=2;r.dataRevision=installed;r.pendingDataRevision=revision;
     return writeReceipt(r);
 }
 

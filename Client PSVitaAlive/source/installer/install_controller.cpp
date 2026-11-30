@@ -2846,6 +2846,7 @@ int InstallController::workerMain() {
                 ::psvitaalive::update::InstallReceipt previous;
                 ::psvitaalive::update::InstalledReleaseTracker::readReceipt(tid, previous);
                 rec.dataRevision = ::psvitaalive::update::InstalledReleaseTracker::readDataRevision(tid, previous);
+                if(previous.appId==rec.appId)rec.pendingDataRevision=previous.pendingDataRevision;
                 rec.verifyPath = "eboot.bin";
                 rec.verifyAlgorithm = "sha256";
                 rec.verifyDigest = ""; // fingerprint worker fills later; version receipt still useful

@@ -656,7 +656,7 @@ int main(){
                 if(!makeStep(item,link,step)) return 0;
                 job.steps.push_back(std::move(step));
             }
-            return submitQueue(std::move(job),false);
+            return submitQueue(std::move(job),kind==q::UpdateKind::Vpk);
         },
         [&](QueueAction action,uint64_t id) {
             const auto token=queue.session().activeToken();
@@ -1105,6 +1105,16 @@ while(true){
                             if(step.component==q::Component::GameFiles || step.component==q::Component::DataFiles)
                                 psvitaalive::storage::InstalledDataManager::invalidateCachedTitle(job->titleId);
                         }
+                    }
+                    // After the VPK is promoted, persist an explicit data obligation
+                    // before the next step. Unknown dr alone still never creates one.
+                    if(job->updateKind==q::UpdateKind::All && event.step<job->steps.size() &&
+                       job->steps[event.step].component==q::Component::App &&
+                       job->steps[event.step].state==q::State::Completed &&
+                       job->dataRevision>0 && !q::shouldWriteDataRevision(*job)) {
+                        if(!psvitaalive::update::InstalledReleaseTracker::writePendingDataRevision(
+                           job->titleId,job->appId,job->version,job->dataRevision))
+                            psvitaalive::diagnostics::log("[Queue] pending data revision receipt write failed");
                     }
                     bool dataReceiptOk=true;
                     if(q::shouldWriteDataRevision(*job)) {

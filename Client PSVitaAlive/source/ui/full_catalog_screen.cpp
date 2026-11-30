@@ -8642,7 +8642,7 @@ void FullCatalogScreen::showCatalogSyncToast(const std::string& message) {
 }
 
 bool FullCatalogScreen::catalogWorkExcluded() const {
-    return updateCenterVisible_ || queueProtected_ || queueReport_ || installProgressActive_ || essentialInstallRunning_ ||
+    return updateCenterVisible_ || updateBatchNext_<updateBatch_.size() || queueProtected_ || queueReport_ || installProgressActive_ || essentialInstallRunning_ ||
         installAllPhase_ != InstallAllPhase::Hidden || pluginChoiceModal_ ||
         pspSetupModal_ || savedZipActionVisible_ || selfUpdateBusy_.load();
 }
@@ -9062,7 +9062,8 @@ LocalInstallInfo readHomebrewInstallStatus(const std::string& tid,
                 readDataRevision(tid, diskReceipt);
             // The catalog validator requires a Game/Data link for nonzero dr.
             info.dataUpdateAvailable = ::psvitaalive::update::hasIndependentDataUpdate(
-                info.state == LocalInstallState::Installed, dataRevision, true, info.dataRevision);
+                info.state == LocalInstallState::Installed, dataRevision, true, info.dataRevision,
+                diskReceipt.pendingDataRevision);
         }
     }
 
@@ -10419,7 +10420,10 @@ void FullCatalogScreen::activatePrimaryAction(const CatalogItem& item){
         }
         const CatalogLink& selected=item.linkDetails[idx];
         diagnostics::log("[UI] update VPK "+item.titleId+" recommended="+std::to_string(selected.recommended?1:0));
-        if(queueGroup_) { if(queueGroup_(item,{selected},::psvitaalive::queue::UpdateKind::Vpk)==1)exitLinkNavigation();return; }
+        if(queueGroup_) {
+            const int accepted=queueGroup_(item,{selected},::psvitaalive::queue::UpdateKind::Vpk);
+            if(accepted>=0) {if(accepted==1)exitLinkNavigation();return;}
+        }
         if(linkAction_&&linkAction_(item,selected))exitLinkNavigation();
         else showToast(::psvitaalive::L(::psvitaalive::TextId::ToastCouldNotStartInstall),2200);
         return;
@@ -13340,14 +13344,6 @@ void FullCatalogScreen::advanceUpdateScan() {
             ++updateScanNext_;
         }
         if(updateScanNext_>=allItems_.size()) {
-            for(const auto& old:updateRows_) {
-                if(old.kind!=UK::Data || old.localDr!=0 || old.index>=allItems_.size())continue;
-                const auto tid=InstalledGameIndex::normalize(allItems_[old.index].titleId);
-                if(updateInstalledIds_.count(tid) &&
-                   std::none_of(updateScanRows_.begin(),updateScanRows_.end(),[&](const auto& row){return row.index==old.index;}))
-                    updateScanRows_.push_back(old);
-            }
-            std::sort(updateScanRows_.begin(),updateScanRows_.end(),[](const auto& a,const auto& b){return a.index<b.index;});
             updateRows_.swap(updateScanRows_);updateScanRows_.clear();updateInstalledIds_.clear();
             for(auto it=updateSelected_.begin();it!=updateSelected_.end();) {
                 if(std::none_of(updateRows_.begin(),updateRows_.end(),[&](const auto& row){return row.index==*it;}))it=updateSelected_.erase(it);
@@ -13395,7 +13391,9 @@ void FullCatalogScreen::openUpdateCenter() {
     chromeConfirmAwaitRelease_=true;updateNavigation_.reset();
 }
 void FullCatalogScreen::closeUpdateCenter() {
-    updateCenterVisible_=false;updateBatch_.clear();updateBatchNext_=0;
+    updateCenterVisible_=false;
+    // Accepted batch intent survives closing the center; catalog switching is
+    // excluded until all remaining admissions have been attempted.
     updateSelected_.clear();updateTouchDown_=false;touchDown_=false;
     chromeConfirmAwaitRelease_=true;updateNavigation_.reset();
     if(!updateCount() && navigationFocus_.zone==FocusZone::Footer && navigationFocus_.index==4)navigationFocus_.index=2;
@@ -13469,7 +13467,10 @@ void FullCatalogScreen::startUpdateBatch(bool all) {
     updateBatchAfterUs_=0;
 }
 void FullCatalogScreen::advanceUpdateBatch() {
-    if(!updateCenterVisible_ || queueVisible_ || queueReport_ || updateBatchNext_>=updateBatch_.size())return;
+    if(queueReport_ || updateBatchNext_>=updateBatch_.size() || catalogLoading_ ||
+       keyboard_.active() || gProtectionActive || storageVisible_ || installedDataVisible_ ||
+       installAllPhase_!=InstallAllPhase::Hidden || pluginChoiceModal_ || pspSetupModal_ ||
+       isTransitioning() || archiveWarningVisible_)return;
     const auto now=sceKernelGetProcessTimeWide();
     if(now<updateBatchAfterUs_ || queueStorageContended() || !queueExternalReady())return;
     updateBatchAfterUs_=now+250000ULL;
@@ -13846,7 +13847,7 @@ void FullCatalogScreen::drawQueueScreen() {
         skin::surface(skin::ui_atlas::ui_card,20,79,920,198,SURFACE);
         if(active)skin::focus(20,79,920,198,withAlpha(ACCENT,125));
         drawImage(selected->iconUrl,"app",36,91,92,92);
-        label(144,118,620,WHITE,1.30f,selected->name+(selected->updateKind!=::psvitaalive::queue::UpdateKind::None?std::string("  |  ")+updateKindLabel(selected->updateKind):std::string()));
+        label(144,118,620,WHITE,1.30f,selected->name);
         const auto successful=std::count_if(selected->steps.begin(),selected->steps.end(),[](const auto& step){return step.state==State::Completed;});
         const auto count=active?std::min(selected->nextStep+1,selected->steps.size()):static_cast<size_t>(successful);
         label(780,118,144,DIM,1.02f,std::to_string(count)+" / "+std::to_string(selected->steps.size()));
@@ -13860,7 +13861,7 @@ void FullCatalogScreen::drawQueueScreen() {
         }
         const unsigned phaseColor=selected->state==State::Failed?RGBA8(0xE0,0x32,0x32,255):
             selected->state==State::Partial?RGBA8(0xF5,0x96,0x59,255):ACCENT;
-        label(144,151,780,phaseColor,1.10f,phase);
+        label(144,151,780,phaseColor,1.10f,std::string(phase)+(selected->updateKind!=::psvitaalive::queue::UpdateKind::None?std::string("  |  ")+updateKindLabel(selected->updateKind):std::string()));
         if(active) {
             label(144,180,780,TEXT,.99f,queueStatus_.fileName);
             const bool transfer=queueStatus_.state==I::Downloading || queueStatus_.state==I::Paused;

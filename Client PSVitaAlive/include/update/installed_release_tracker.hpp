@@ -14,6 +14,7 @@ struct InstallReceipt {
     std::string versionDate;
     int releaseRevision = 0;
     uint32_t dataRevision = 0; // dr: independent of the VPK release version
+    uint32_t pendingDataRevision = 0; // explicit incomplete grouped update, never installed evidence
     std::string verifyPath;
     std::string verifyAlgorithm;
     std::string verifyDigest;
@@ -29,6 +30,8 @@ public:
     static uint32_t readDataRevision(const std::string& titleId, const InstallReceipt& receipt);
     /** Update only dr; preserve all VPK version/verification fields. */
     static bool writeDataRevision(const std::string& titleId, const std::string& appId, uint32_t revision);
+    static bool writePendingDataRevision(const std::string& titleId, const std::string& appId,
+                                         const std::string& version,uint32_t revision);
     static void removeReceipt(const std::string& titleId);
     static bool ensureDir();
 };

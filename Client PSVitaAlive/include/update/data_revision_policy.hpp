@@ -9,8 +9,11 @@ namespace update {
 // An absent receipt is not evidence of stale data. A VPK update retains the
 // existing Install All policy for an older or missing data revision.
 inline bool hasIndependentDataUpdate(bool installed, uint32_t catalogRevision,
-                                     bool hasDataLinks, uint32_t installedRevision) {
-    return installed && hasDataLinks && installedRevision > 0 &&
+                                     bool hasDataLinks, uint32_t installedRevision,
+                                     uint32_t pendingRevision=0) {
+    const bool explicitPending = pendingRevision > installedRevision &&
+                                 catalogRevision >= pendingRevision;
+    return installed && hasDataLinks && (installedRevision > 0 || explicitPending) &&
            catalogRevision > installedRevision;
 }
 

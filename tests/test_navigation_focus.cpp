@@ -49,6 +49,14 @@ int main() {
     f.touch(); assert(f.catalogCardFocused(true) && !f.visible);
     f.controller(); assert(f.catalogCardFocused(true));
     f.cycle(); assert(!f.catalogCardFocused(true));
+    // Stable footer positions with the optional update chip between Report and Queue.
+    f.footer(1);
+    f.move(D::Right,false,false,0,4,true);assert(f.index==4);
+    f.move(D::Right,false,false,0,4,true);assert(f.index==2);
+    f.move(D::Left,false,false,0,4,true);assert(f.index==4);
+    f.move(D::Left,false,false,0,4,true);assert(f.index==1);
+    f.footer(4);f.normalize(false,false,4,false);assert(f.index==2);
+    f.move(D::Left,false,false,0,4,false);assert(f.index==1);
     // Queue navigation accepts a combined D-pad/stick direction, without
     // double movement, repeated confirmation, or replay after a modal.
     QueueVerticalNavigation q;
