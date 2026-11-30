@@ -1,0 +1,41 @@
+{
+  "id": "nba-jam-hd",
+  "tid": "NBAJ00171",
+  "n": "NBA JAM HD",
+  "d": "NBA JAM HD - unofficial PS Vita port of NBA JAM (iOS 1.1.71). Loader only, no game files.",
+  "ld": "Unofficial PS Vita port of **NBA JAM by EA SPORTS** (iOS version 1.1.71, 2014-15 rosters). The original ARMv7 iOS executable runs natively on the console through a Mach-O loader that implements the parts of iOS the game uses (Objective-C, UIKit, Foundation, GLKit, OpenGL ES 2 on top of vitaGL, audio, libc++...).",
+  "aids": [
+    "gmejia11"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- The VPK contains only the loader. You need your own legally obtained, decrypted NBA JAM 1.1.71 IPA: prepare the data folder with tools/prepare_from_ipa.py and copy it to ux0:data/nbajamhd/ (see the README).\n- kubridge, libshacccg.suprx (ShaRKBR33D).\n- This repository does not contain any game files. You need your own legally obtained, decrypted copy of the\n- patches. To play you need your own legal copy of the game; no game files are or will be distributed.\n- PS Vita / PS TV with HENkaku or h-encore + Ensō (firmware 3.60 / 3.65 recommended).\n- kubridge (https://github.com/TheOfficialFloW/kubridge) (ur0:tai/kubridge.skprx under KERNEL).\n- Copy ux0_data/nbajamhd/ to ux0:data/nbajamhd/ on the Vita (VitaShell USB/FTP, or",
+  "st": "Archive",
+  "v": "1.0",
+  "vd": "2026-11-29",
+  "sz": 1940302,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nba-jam-hd/80b3da22b30d23f141106beafbb9feb33ef7560d6886c59e0a6a17c50a997364.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nba-jam-hd/345826d6e5e3d89d5e516f0349e3cd11d1afe4f56a9fe52951c0b39b95b55f15.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nba-jam-hd/8c0a8f5d3018252a8d79a9014ae2733f84a9a4ad46a1feebafb26c0eb6429da8.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1476418641",
+  "su": "https://github.com/gmejia11/nba-jam-hd",
+  "rp": "https://github.com/gmejia11/nba-jam-hd/releases/tag/v1.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/gmejia11/nba-jam-hd"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/gmejia11/nba-jam-hd/releases/download/v1.0/NBA-JAM-HD-v1.0.vpk",
+      "rec": true
+    }
+  ]
+}
