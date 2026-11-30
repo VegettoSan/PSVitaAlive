@@ -118,6 +118,10 @@
       "n": "Metroidvania"
     },
     {
+      "id": "game-collection",
+      "n": "Game Collection"
+    },
+    {
       "id": "other",
       "n": "Other"
     }

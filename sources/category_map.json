@@ -297,6 +297,8 @@
     "free roaming": "open-world",
     "roguelite": "roguelite",
     "open-world": "open-world",
-    "survival": "survival"
+    "survival": "survival",
+    "game collection": "game-collection",
+    "game-collection": "game-collection"
   }
 }
