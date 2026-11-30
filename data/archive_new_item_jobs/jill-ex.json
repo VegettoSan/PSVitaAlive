@@ -1,0 +1,50 @@
+{
+  "app_id": "jill-ex",
+  "identifier": "psvitaalive-jill-ex",
+  "source_url": "https://github.com/JJXB/Jill-EX/releases/download/1.0/jill.vpk",
+  "files": {
+    "jill-ex v1.0.vpk": {
+      "size": 1547082,
+      "md5": "59c47584b67fc0e419bccf8cd4668829",
+      "sha256": "79e55cc348d7f3dd8edca25f1d96e1e654a1ed5270b29fdb1097cb353add0927"
+    },
+    "icon0.png": {
+      "size": 7466,
+      "md5": "c54f9826d7a15b898960483162267356",
+      "sha256": "0ed85b48f4bb7b11479cd51b53a86593968fdb4d6acb0f59a22da38c665e0e79"
+    },
+    "shot_01.png": {
+      "size": 48494,
+      "md5": "ac0da2fd18c06fe762b7ad18f28b12e1",
+      "sha256": "6c7acb2984b16feca3c7faead50d68b40dde693200c469c190feb3a0a35f5b66"
+    },
+    "SOURCES.txt": {
+      "size": 589,
+      "md5": "66cfd61fc99f9789e5bc8ce98d98481b",
+      "sha256": "1703e0a5550786a31238c0ea8b382e639987b4cbd942d1911ad25f05b2a1341d"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/jill-ex/0ed85b48f4bb7b11479cd51b53a86593968fdb4d6acb0f59a22da38c665e0e79.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/jill-ex/6c7acb2984b16feca3c7faead50d68b40dde693200c469c190feb3a0a35f5b66.png": "shot_01.png"
+  },
+  "attempted": [
+    "jill-ex v1.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-11-30T19:43:58+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "JILLEX001",
+    "name": "Jill-EX",
+    "search_title": "Jill-EX",
+    "version": "1.0",
+    "repo": "JJXB/Jill-EX",
+    "tag": "1.0",
+    "asset": "jill.vpk",
+    "url": "https://github.com/JJXB/Jill-EX/releases/download/1.0/jill.vpk",
+    "size": 1547082,
+    "sha256": "79e55cc348d7f3dd8edca25f1d96e1e654a1ed5270b29fdb1097cb353add0927",
+    "creator": "JJXB"
+  }
+}
