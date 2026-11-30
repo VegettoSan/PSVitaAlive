@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "app_id": "lights-and-sirens-halden-3d",
+  "candidate_key": "gh:1476483344",
+  "repo": "erinthegato/Lights-And-Sirens-Halden-3D",
+  "tag": "v0.6",
+  "sha256": "e151b6b794c944b33364333ccb17cfaea4d8adef3e4de8174cfafdc47826f2ec"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lights-and-sirens-halden-3d",
+  "tid": "LASH00003",
+  "n": "Lights And Sirens Halden 3D",
+  "d": "An open-world, low-poly police simulator for the **PS Vita**, inspired by LSPDFR.",
+  "ld": "An open-world, low-poly police simulator for the **PS Vita**, inspired by LSPDFR. You are unit 31-14 on patrol in a made-up, Halden-flavoured Norwegian town: stop people and cars, run names over the radio, search, arrest, book suspects at the station and see how the court rules on your cases.",
+  "aids": [
+    "erinthegato"
+  ],
+  "cid": "games",
+  "sids": [
+    "simulation"
+  ],
+  "req": "- Copy LASH3D.vpk to the Vita and install it with VitaShell. Saves go to ux0:data/LASH3D/.",
+  "st": "Archive",
+  "v": "0.6",
+  "vd": "2026-11-29",
+  "sz": 1798118,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/lights-and-sirens-halden-3d/267ff9e3cd320365acd0c224098fd7d4483c8bec2a4fce38fd81e862cc2e5427.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/lights-and-sirens-halden-3d/105df70d063ed80630147d08dc8358653f7b0d9782561f8f99d83f13024e6087.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1476483344",
+  "su": "https://github.com/erinthegato/Lights-And-Sirens-Halden-3D",
+  "rp": "https://github.com/erinthegato/Lights-And-Sirens-Halden-3D/releases/tag/v0.6",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/erinthegato/Lights-And-Sirens-Halden-3D"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/erinthegato/Lights-And-Sirens-Halden-3D/releases/download/v0.6/LASH3D.vpk",
+      "rec": true
+    }
+  ]
+}

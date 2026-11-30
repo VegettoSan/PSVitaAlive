@@ -304,6 +304,46 @@
     ]
   },
   {
+    "id": "lights-and-sirens-halden-3d",
+    "tid": "LASH00003",
+    "n": "Lights And Sirens Halden 3D",
+    "d": "An open-world, low-poly police simulator for the **PS Vita**, inspired by LSPDFR.",
+    "ld": "An open-world, low-poly police simulator for the **PS Vita**, inspired by LSPDFR. You are unit 31-14 on patrol in a made-up, Halden-flavoured Norwegian town: stop people and cars, run names over the radio, search, arrest, book suspects at the station and see how the court rules on your cases.",
+    "aids": [
+      "erinthegato"
+    ],
+    "cid": "games",
+    "sids": [
+      "simulation"
+    ],
+    "req": "- Copy LASH3D.vpk to the Vita and install it with VitaShell. Saves go to ux0:data/LASH3D/.",
+    "st": "Archive",
+    "v": "0.6",
+    "vd": "2026-11-29",
+    "sz": 1798118,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/lights-and-sirens-halden-3d/267ff9e3cd320365acd0c224098fd7d4483c8bec2a4fce38fd81e862cc2e5427.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/lights-and-sirens-halden-3d/105df70d063ed80630147d08dc8358653f7b0d9782561f8f99d83f13024e6087.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1476483344",
+    "su": "https://github.com/erinthegato/Lights-And-Sirens-Halden-3D",
+    "rp": "https://github.com/erinthegato/Lights-And-Sirens-Halden-3D/releases/tag/v0.6",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/erinthegato/Lights-And-Sirens-Halden-3D"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/erinthegato/Lights-And-Sirens-Halden-3D/releases/download/v0.6/LASH3D.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "manhunt",
     "tid": "MHRE00001",
     "n": "Manhunt",
@@ -827,6 +867,48 @@
       "https://archive.org/download/smg-vita/shot0.png",
       "https://archive.org/download/smg-vita/shot.png",
       "https://archive.org/download/smg-vita/shot1.png"
+    ]
+  },
+  {
+    "id": "vitasim",
+    "tid": "SIMS00001",
+    "n": "VitaSim",
+    "d": "The Sims Legacy Collection for PS Vita",
+    "ld": "VitaSim is a new engine, written from scratch for the PS Vita, that plays The Sims (2000) from the files of your own copy of The Sims Legacy Collection. It aims to look and behave as closely as possible to the original PC game.",
+    "aids": [
+      "reyanon"
+    ],
+    "cid": "ports",
+    "sids": [
+      "engine-port",
+      "simulation"
+    ],
+    "req": "- Custom objects, skins, walls and floors (CC) go into ux0:data/vitasim/Downloads/, as on the PC: copy your PC game's\n- bin). To bring a family over, copy its .FAM file into ux0:data/vitasim/UserData/Import/ (or from the PC's\n- You can also install the new VPK with VitaShell. Your saves and settings stay in ux0:data/vitasim/.",
+    "st": "Archive",
+    "v": "0.18.58",
+    "vd": "2026-11-29",
+    "sz": 3570209,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitasim/58fefcc6b966fb48393fa20333f65169ee54654092bb95ec95e56ca6044568e3.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitasim/56e47b55868a073c52a863bab5c3fd86d8a7394202de7efa998b9baad188f77d.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitasim/a197d58d62801344d24f86d570e2e4d7d0223cc7e07515686b83e3efc79c2d77.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1462745727",
+    "su": "https://github.com/Reyanon/VitaSim",
+    "rp": "https://github.com/Reyanon/VitaSim/releases/tag/v0.18.58",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Reyanon/VitaSim"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Reyanon/VitaSim/releases/download/v0.18.58/VitaSim_v0.18.58.vpk",
+        "rec": true
+      }
     ]
   },
   {
