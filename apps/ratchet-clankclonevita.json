@@ -13,7 +13,7 @@
   ],
   "req": "- Copy the VPK to the memory card and install it with VitaShell (X).\n- Add your own game data: unpack the Clone Home jar and copy RP1, RP2 and RP3 into ux0:data/CloneHome/data/. A .jar is a zip, so any unarchiver can read it.\n- Requires a Vita on 3.60–3.74 with HENkaku/Enso.",
   "st": "Archive",
-  "v": "ita-v1.0.0",
+  "v": "1.0.0",
   "vd": "2026-11-28",
   "sz": 2686211,
   "ic": "https://archive.org/download/psvitaalive-ratchet-clankclonevita/icon0.png",

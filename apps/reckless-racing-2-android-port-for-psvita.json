@@ -13,7 +13,7 @@
   ],
   "req": "- ⚠️ This repository contains no game files. You need your own legal copy\n- On the Vita (HENkaku / Ensō, with VitaShell):\n- kubridge (https://github.com/bythos14/kubridge/releases): kubridge.skprx,\n- added to the KERNEL section of ur0:tai/config.txt\n- firmware, for example with ShaRKBR33D) in ur0:data/libshacccg.suprx\n- (or ur0:data/external/libshacccg.suprx)\n- main.103.com.polarbit.RecklessRacing2.obb, the game data file\n- \"kubridge.skprx is not installed\": install kubridge and restart the Vita.",
   "st": "Archive",
-  "v": "PK",
+  "v": "VPK",
   "vd": "2026-11-29",
   "sz": 2409924,
   "ic": "https://archive.org/download/psvitaalive-reckless-racing-2-android-port-for-psvita/icon0.png",
