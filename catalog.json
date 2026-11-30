@@ -183,6 +183,46 @@
     ]
   },
   {
+    "id": "babel-recomp",
+    "tid": "BABL00001",
+    "n": "Babel Recomp",
+    "d": "Illusion of Gaia (SNES) native port: Linux, Windows, macOS, Switch, Android, 3DS and PS Vita. Bring your own ROM.",
+    "ld": "A native PC and console port of **Illusion of Gaia** (SNES, USA) built on a static-recompilation framework, with languages, an MSU-1 soundtrack, HD scaling, New Game+, RetroAchievements and more.",
+    "aids": [
+      "mrot4"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "launcher"
+    ],
+    "req": "- Windows: the game now starts from folders whose names have accented or non-Latin characters (1.0 stopped with \"unable to load rom\"). Needs Windows 10 1903 or later for those folders.\n- Android: the game always runs full screen. If no ROM is found, a message says where to copy it.\n- No game data is included: you need your own Illusion of Gaia (USA) ROM (SHA-256 32adc048…b2bd). See the README (https://github.com/mrOt4/babel-recomp#readme) for installation on every platform · Instrucciones en castellano (https://github.com/mrOt4/babel-recomp/blob/main/README.es.md).\n- ROM, no graphics, no music and no code generated from the game. You need\n- (Or put it beside the executable as rom.sfc.)\n- Requires a Switch running custom firmware with the Homebrew Menu.\n- Put your ROM there as rom.sfc\n- Copy your ROM as rom.sfc to\n- Requires custom firmware (Luma3DS). Every model runs it; a New 3DS / New\n- card, and put your ROM there as rom.sfc\n- Sound needs the console's DSP firmware, as for all 3DS homebrew: run\n- Requires HENkaku/Ensō with VitaShell.",
+    "st": "Archive",
+    "v": "1.0.1",
+    "vd": "2026-11-29",
+    "sz": 2158624,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/babel-recomp/b2c12ce9fb78a5f6cc64c6d1d6ca733fd0984686efcd3bbdf7aa83f107752ccb.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/babel-recomp/cc0c25937fec96041812d61d16f6a93617b6600263e6455e1ec90a39912f45e4.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1422604862",
+    "su": "https://github.com/mrOt4/babel-recomp",
+    "rp": "https://github.com/mrOt4/babel-recomp/releases/tag/v1.0.1",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/mrOt4/babel-recomp"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/mrOt4/babel-recomp/releases/download/v1.0.1/babel-recomp-1.0.1-vita.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "dqiv-vita",
     "tid": "DQIVN0001",
     "n": "Dragon Quest IV",
@@ -219,6 +259,50 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-dqiv-vita/dqiv-vita%20v1.0.0.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "gofvita",
+    "tid": "GOFVITA00",
+    "n": "Galaxy on Fire",
+    "d": "Galaxy on Fire 3D · PS Vita IPA Loader",
+    "ld": "This project is a loader that runs the **iOS binary of Galaxy on Fire 3D (IPA, versions **1.1.5** and **1.1.6**) directly on the PS Vita. It provides compatibility layers for Objective-C, OpenGL ES 1.1, audio and input, so the original ARMv6 executable runs without being rewritten.",
+    "aids": [
+      "alberwood"
+    ],
+    "cid": "plugins",
+    "sids": [
+      "overclock",
+      "performance",
+      "audio",
+      "input"
+    ],
+    "req": "- You must provide your own copy of the IPA (ux0:data/gof/GalaxyOnFire.ipa); it is not included.\n- Nothing else is required: no other plugin, no overclocking tool (the game sets\n- the clocks itself) and no patched files. Install kubridge by copying\n- You also need some free space in ux0: (at least 150 MB) for the IPA and the\n- Extra languages: place a <name>.lang file in ux0:data/gof/lang (same format",
+    "st": "Archive",
+    "v": "01.00",
+    "vd": "2026-11-29",
+    "sz": 2595110,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gofvita/026d4d55e5ec4e99be51c86063ac5a03896620b5f5dd9c18523479e1b10be47b.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gofvita/4a3200296fcfe471c04137df38fea123a6f1845e6d5d2f08770a87f36b84b31c.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gofvita/bf6ad4bf75be31ba0a0e354a3b17d5288bcad65efd097b8f83a8ddcbe7a12520.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1431002774",
+    "su": "https://github.com/Alberwood/gofvita",
+    "rp": "https://github.com/Alberwood/gofvita/releases/tag/v01.00",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Alberwood/gofvita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Alberwood/gofvita/releases/download/v01.00/Galaxy.on.Fire.vpk",
         "rec": true
       }
     ]
@@ -13154,6 +13238,46 @@
     "ss": [
       "https://archive.org/download/predators-psvita-port/shot0.png",
       "https://archive.org/download/predators-psvita-port/shot1.png"
+    ]
+  },
+  {
+    "id": "space-shooter-vita",
+    "tid": "SHTR00001",
+    "n": "Shooter Space",
+    "d": "Pixel-art space shooter for PS Vita in C++ (vitaGL + SDL2)",
+    "ld": "A pixel-art space shooter for PS Vita, written in C++17. It is a native port of **Space Shooter Remastered** (Phaser 3) with the same campaign, ships, enemies and bosses. Every sprite and every sound is generated by code at startup: the game ships with no image or audio files.",
+    "aids": [
+      "metalsyntax"
+    ],
+    "cid": "ports",
+    "sids": [
+      "shooter"
+    ],
+    "req": "- no data",
+    "st": "Archive",
+    "v": "1.1.0",
+    "vd": "2026-10-10",
+    "sz": 1416385,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/space-shooter-vita/bfa0515446a9dd53832f9398fe09cdfefd7f85f5ae301480c7eb1ff475f09d30.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/space-shooter-vita/e7cd91771a97f7569dcb5d04408c5c9235d896ed8751ecb857a916a7f29f44f2.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1412683150",
+    "su": "https://github.com/MetalSyntax/Space-Shooter-Vita",
+    "rp": "https://github.com/MetalSyntax/Space-Shooter-Vita/releases/tag/v1.1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/MetalSyntax/Space-Shooter-Vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/MetalSyntax/Space-Shooter-Vita/releases/download/v1.1.0/ShooterSpace.vpk",
+        "rec": true
+      }
     ]
   },
   {

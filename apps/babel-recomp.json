@@ -1,0 +1,40 @@
+{
+  "id": "babel-recomp",
+  "tid": "BABL00001",
+  "n": "Babel Recomp",
+  "d": "Illusion of Gaia (SNES) native port: Linux, Windows, macOS, Switch, Android, 3DS and PS Vita. Bring your own ROM.",
+  "ld": "A native PC and console port of **Illusion of Gaia** (SNES, USA) built on a static-recompilation framework, with languages, an MSU-1 soundtrack, HD scaling, New Game+, RetroAchievements and more.",
+  "aids": [
+    "mrot4"
+  ],
+  "cid": "utilities",
+  "sids": [
+    "launcher"
+  ],
+  "req": "- Windows: the game now starts from folders whose names have accented or non-Latin characters (1.0 stopped with \"unable to load rom\"). Needs Windows 10 1903 or later for those folders.\n- Android: the game always runs full screen. If no ROM is found, a message says where to copy it.\n- No game data is included: you need your own Illusion of Gaia (USA) ROM (SHA-256 32adc048…b2bd). See the README (https://github.com/mrOt4/babel-recomp#readme) for installation on every platform · Instrucciones en castellano (https://github.com/mrOt4/babel-recomp/blob/main/README.es.md).\n- ROM, no graphics, no music and no code generated from the game. You need\n- (Or put it beside the executable as rom.sfc.)\n- Requires a Switch running custom firmware with the Homebrew Menu.\n- Put your ROM there as rom.sfc\n- Copy your ROM as rom.sfc to\n- Requires custom firmware (Luma3DS). Every model runs it; a New 3DS / New\n- card, and put your ROM there as rom.sfc\n- Sound needs the console's DSP firmware, as for all 3DS homebrew: run\n- Requires HENkaku/Ensō with VitaShell.",
+  "st": "Archive",
+  "v": "1.0.1",
+  "vd": "2026-11-29",
+  "sz": 2158624,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/babel-recomp/b2c12ce9fb78a5f6cc64c6d1d6ca733fd0984686efcd3bbdf7aa83f107752ccb.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/babel-recomp/cc0c25937fec96041812d61d16f6a93617b6600263e6455e1ec90a39912f45e4.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1422604862",
+  "su": "https://github.com/mrOt4/babel-recomp",
+  "rp": "https://github.com/mrOt4/babel-recomp/releases/tag/v1.0.1",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/mrOt4/babel-recomp"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/mrOt4/babel-recomp/releases/download/v1.0.1/babel-recomp-1.0.1-vita.vpk",
+      "rec": true
+    }
+  ]
+}

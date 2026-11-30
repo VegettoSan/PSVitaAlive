@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "app_id": "space-shooter-vita",
+  "candidate_key": "gh:1412683150",
+  "repo": "MetalSyntax/Space-Shooter-Vita",
+  "tag": "v1.1.0",
+  "sha256": "fc6bcb4c117366c62034ab92aece0cd04cb172425bae474755263e87ed6a753e"
+}
