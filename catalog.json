@@ -6249,9 +6249,9 @@
     "v": "0.1.0",
     "vd": "2026-11-12",
     "sz": 1991186,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/quakespasmsolitude/9fdba615aac3c266c866b791f8e549cb1d4b617132c81383a39398841b2338e1.png",
+    "ic": "https://archive.org/download/psvitaalive-quakespasmsolitude/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/quakespasmsolitude/0aa6a3b5c7ee47ca77b1d2f7437ba7f67210900d3e08186c68fa7df4524d505d.png"
+      "https://archive.org/download/psvitaalive-quakespasmsolitude/shot_01.png"
     ],
     "sn": "Orbit",
     "si": "gh:474831974",
@@ -6266,7 +6266,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/mattthw/QuakespasmSolitude/releases/download/v0.1.0/quakehalo.vpk",
+        "u": "https://archive.org/download/psvitaalive-quakespasmsolitude/quakespasmsolitude%20v0.1.0.vpk",
         "rec": true
       }
     ]
@@ -9044,9 +9044,9 @@
     "v": "1.0.0",
     "vd": "2026-11-04",
     "sz": 711714,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vectorvita/704e0a3a30da4e6d58b1b759062a8b3a287d1ba39e9f1988b4584d7677646855.png",
+    "ic": "https://archive.org/download/psvitaalive-vectorvita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vectorvita/2df074a09f48f54d873bc6cce99e9b17f48a9a7a212b01e4453e434281a1b2a3.png"
+      "https://archive.org/download/psvitaalive-vectorvita/shot_01.png"
     ],
     "sn": "Orbit",
     "si": "gh:1446192143",
@@ -9061,7 +9061,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/PKpro4/VectorVita/releases/download/v1.0.0/VectorVita.vpk",
+        "u": "https://archive.org/download/psvitaalive-vectorvita/vectorvita%20v1.0.0.vpk",
         "rec": true
       }
     ]
@@ -14969,9 +14969,9 @@
     "v": "1.0.0",
     "vd": "2026-09-15",
     "sz": 1658994,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/crb/855507431e60e7cfc6ec133fd27f97860a670d69c5114a4318e6d28529c8e29b.png",
+    "ic": "https://archive.org/download/psvitaalive-crb/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/crb/92fcd9d51cd2f973bc31f1a5d49e9d01b1a055c5bc127cf75465676a1c2f0a7c.png"
+      "https://archive.org/download/psvitaalive-crb/shot_01.png"
     ],
     "sn": "Orbit",
     "si": "gh:1371485554",
@@ -14986,7 +14986,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/enriquesomolinos/crb/releases/download/v1.0.0/crb.vpk",
+        "u": "https://archive.org/download/psvitaalive-crb/crb%20v1.0.0.vpk",
         "rec": true
       }
     ]
