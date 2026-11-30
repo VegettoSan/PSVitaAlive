@@ -24,6 +24,18 @@
       "title_id": "PSVZ00004",
       "sha256": "ffbf648163e03eb43352e5ba92054bb352fbf3b7117fbe09635d7905c616af41",
       "md5": "4b9e210c5579f833ee7e7c891c2f806c"
+    },
+    "monster-hunter-4-ultimate": {
+      "version": "0.4.8-beta",
+      "source_url": "https://github.com/SaNch0sE/azahar-vita-mh4u/releases/download/0.4.8-beta/Azahar-MH4U-0.4.8-beta.vpk",
+      "archive_identifier": "monster-hunter-4-ultimate-ps-vita",
+      "filename": "monster-hunter-4-ultimate v0.4.8-beta.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-11-30T01:20:48+00:00",
+      "size_bytes": 8460888,
+      "title_id": "AZAHMH4UB",
+      "sha256": "ed1900af488a49e2e0baf7ca8f20e0d0eb6666077430e586d77f356b92313f7b",
+      "md5": "799b65f1f231ce65bfc69748c8109bfa"
     }
   },
   "superseded": {
