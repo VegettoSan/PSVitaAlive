@@ -3051,7 +3051,7 @@
     ],
     "cid": "emulators",
     "sids": [
-      "other"
+      "nintendo-3ds"
     ],
     "v": "beta-1",
     "vd": "2026-11-22",
@@ -6338,6 +6338,7 @@
     ],
     "cid": "emulators",
     "sids": [
+      "amiga",
       "commodore"
     ],
     "req": "- Copy legally obtained Kickstart ROMs to:\n- Copy Amiga disk images to a folder on ux0: or uma0:.\n- For the CD32 preset, both ROMs are required:\n- Copy the .lha files to any accessible folder on your Vita (ux0: or uma0:).",
@@ -20664,7 +20665,8 @@
     ],
     "cid": "emulators",
     "sids": [
-      "other"
+      "sega-model-1",
+      "arcade"
     ],
     "v": "vita-20260711",
     "vd": "2026-07-11",
@@ -31709,7 +31711,7 @@
     ],
     "cid": "emulators",
     "sids": [
-      "other"
+      "tamagotchi"
     ],
     "v": "v.0.1",
     "vd": "2024-07-10",
@@ -32983,6 +32985,7 @@
     ],
     "cid": "emulators",
     "sids": [
+      "amiga",
       "commodore"
     ],
     "v": "2.12",
@@ -38902,7 +38905,7 @@
     ],
     "cid": "emulators",
     "sids": [
-      "other"
+      "pico-8"
     ],
     "v": "v.0.0.2.20",
     "vd": "2023-03-11",
@@ -41783,6 +41786,7 @@
     ],
     "cid": "emulators",
     "sids": [
+      "ibm-pc",
       "dos"
     ],
     "v": "2022.10.19",
@@ -50613,7 +50617,7 @@
     ],
     "cid": "emulators",
     "sids": [
-      "other"
+      "macintosh"
     ],
     "v": "0.33hgit-rsn8887",
     "vd": "2021-04-06",
@@ -51338,7 +51342,7 @@
     ],
     "cid": "emulators",
     "sids": [
-      "other"
+      "zx-spectrum"
     ],
     "v": "v.1.2.0",
     "vd": "2021-01-26",
@@ -52017,6 +52021,7 @@
     ],
     "cid": "emulators",
     "sids": [
+      "commodore-64",
       "commodore"
     ],
     "v": "v.1.2",
@@ -60864,7 +60869,7 @@
     ],
     "cid": "emulators",
     "sids": [
-      "other"
+      "chip-8"
     ],
     "v": "v.1.0",
     "vd": "2017-10-17",
@@ -66245,7 +66250,8 @@
     "cid": "emulators",
     "sids": [
       "game-boy",
-      "game-boy-color"
+      "game-boy-color",
+      "super-game-boy"
     ],
     "v": "v.1.2",
     "vd": "2016-08-01",
@@ -66875,6 +66881,7 @@
     ],
     "cid": "emulators",
     "sids": [
+      "atari-lynx",
       "atari"
     ],
     "v": "v.1.4",
