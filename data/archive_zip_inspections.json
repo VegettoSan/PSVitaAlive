@@ -1036,6 +1036,354 @@
         "matches": [],
         "outer_sha256": "dcf9ffea7678e230251aebccb26da32412ef9410c2ee391d589d8c90a061de4c"
       }
+    },
+    "547f899b355cd9ed95aba7a0f226ee451e883df63e3d343e38251a714a3716e7": {
+      "app_id": "thextech",
+      "title_id": "THEXTECH0",
+      "asset": {
+        "repo": "thextech/thextech",
+        "tag": "v1.7.4.1",
+        "release_id": 416513684,
+        "asset_id": 653794805,
+        "name": "thextech-vita-v1.7.4.1.zip",
+        "url": "https://github.com/TheXTech/TheXTech/releases/download/v1.7.4.1/thextech-vita-v1.7.4.1.zip",
+        "size": 4771727,
+        "updated_at": "2026-10-18T15:29:15Z",
+        "digest": "sha256:4f4e0dd7138a8bfc5f649e959e97fab577f901a77f8f94adb052cc8226d04375"
+      },
+      "result": {
+        "status": "VPK_FOUND",
+        "matches": [
+          {
+            "entry": "thextech-vita/thextech.vpk",
+            "size": 4708858,
+            "sha256": "dc31a4bb87e14d702fa3cda5b6ead4007ee7b89f71a2fa92b6756e65de800ad4",
+            "title_id": "THEXTECH0"
+          }
+        ],
+        "vpk_entries": 1,
+        "outer_sha256": "4f4e0dd7138a8bfc5f649e959e97fab577f901a77f8f94adb052cc8226d04375"
+      }
+    },
+    "3f8a26547e0e6cb1574a54693311a088c2cdc3189588efc00d2ae3b8c076d790": {
+      "app_id": "thextech",
+      "title_id": "THEXTECH0",
+      "asset": {
+        "repo": "thextech/thextech",
+        "tag": "v1.7.4.1",
+        "release_id": 416513684,
+        "asset_id": 653753536,
+        "name": "moondust-devkit-config-pack-thextech-sdk-v1.7.4.1.zip",
+        "url": "https://github.com/TheXTech/TheXTech/releases/download/v1.7.4.1/moondust-devkit-config-pack-thextech-sdk-v1.7.4.1.zip",
+        "size": 1478839,
+        "updated_at": "2026-10-18T15:08:14Z",
+        "digest": "sha256:fd4c7542a5e5f083186d73533ce0b4e958d48e45be36302ec6912689cc4ccf17"
+      },
+      "result": {
+        "status": "NO_VPK",
+        "matches": [],
+        "outer_sha256": "fd4c7542a5e5f083186d73533ce0b4e958d48e45be36302ec6912689cc4ccf17"
+      }
+    },
+    "89ac2c3d1acdc6e8a829483b238fabf9a64d03c403f700f2c406469c53b4ffab": {
+      "app_id": "thextech",
+      "title_id": "THEXTECH0",
+      "asset": {
+        "repo": "thextech/thextech",
+        "tag": "v1.7.4.1",
+        "release_id": 416513684,
+        "asset_id": 673864162,
+        "name": "thextech-wii-v1.7.4.2.zip",
+        "url": "https://github.com/TheXTech/TheXTech/releases/download/v1.7.4.1/thextech-wii-v1.7.4.2.zip",
+        "size": 3618681,
+        "updated_at": "2026-10-25T02:15:03Z",
+        "digest": "sha256:5f5f6b3f70f5e6846f72de045f1828fff70da5a65ceec5eb35e675dbfe7f6f0a"
+      },
+      "result": {
+        "status": "NO_VPK",
+        "matches": [],
+        "outer_sha256": "5f5f6b3f70f5e6846f72de045f1828fff70da5a65ceec5eb35e675dbfe7f6f0a"
+      }
+    },
+    "ad1c340d426ab53209d517348b422f9d34cacb8e1ba39e77976dabd86d56b31f": {
+      "app_id": "thextech",
+      "title_id": "THEXTECH0",
+      "asset": {
+        "repo": "thextech/thextech",
+        "tag": "v1.7.4.1",
+        "release_id": 416513684,
+        "asset_id": 673864281,
+        "name": "thextech-3ds-v1.7.4.2.zip",
+        "url": "https://github.com/TheXTech/TheXTech/releases/download/v1.7.4.1/thextech-3ds-v1.7.4.2.zip",
+        "size": 4227140,
+        "updated_at": "2026-10-25T02:15:09Z",
+        "digest": "sha256:3f5942b002ffc35466ef9e8fbc3ead25e00fbda437f4c2145bb5174aa0b00188"
+      },
+      "result": {
+        "status": "NO_VPK",
+        "matches": [],
+        "outer_sha256": "3f5942b002ffc35466ef9e8fbc3ead25e00fbda437f4c2145bb5174aa0b00188"
+      }
+    },
+    "6a3ad8684f69fa62e811d2139dc2eb5f2ee7bd3ae6110a158604e72ba961e8cf": {
+      "app_id": "thextech",
+      "title_id": "THEXTECH0",
+      "asset": {
+        "repo": "thextech/thextech",
+        "tag": "v1.7.4.1",
+        "release_id": 416513684,
+        "asset_id": 653792803,
+        "name": "thextech-sdl2-wiiu-v1.7.4.1.zip",
+        "url": "https://github.com/TheXTech/TheXTech/releases/download/v1.7.4.1/thextech-sdl2-wiiu-v1.7.4.1.zip",
+        "size": 4986388,
+        "updated_at": "2026-10-18T15:28:15Z",
+        "digest": "sha256:589063414f608205b0192e61fb08b21673faaf6b686ce4fb0ba291da59f1669b"
+      },
+      "result": {
+        "status": "NO_VPK",
+        "matches": [],
+        "outer_sha256": "589063414f608205b0192e61fb08b21673faaf6b686ce4fb0ba291da59f1669b"
+      }
+    },
+    "38bcb3eb0710f80459b82dd79924aa58549d3d0407e87376022dd0cb07e4bbbb": {
+      "app_id": "thextech",
+      "title_id": "THEXTECH0",
+      "asset": {
+        "repo": "thextech/thextech",
+        "tag": "v1.7.4.1",
+        "release_id": 416513684,
+        "asset_id": 653792628,
+        "name": "thextech-sdl2-src-for-wii-v1.7.4.1.zip",
+        "url": "https://github.com/TheXTech/TheXTech/releases/download/v1.7.4.1/thextech-sdl2-src-for-wii-v1.7.4.1.zip",
+        "size": 5123894,
+        "updated_at": "2026-10-18T15:28:06Z",
+        "digest": "sha256:30b1e8f2353c35484b7ae83d342fc50b8a6b31b4d393e914181c8e7297d2dd8a"
+      },
+      "result": {
+        "status": "NO_VPK",
+        "matches": [],
+        "outer_sha256": "30b1e8f2353c35484b7ae83d342fc50b8a6b31b4d393e914181c8e7297d2dd8a"
+      }
+    },
+    "34253f0c37a062e0db08e393f7c23dda281b805e64a54cd07f35bbf484ef2741": {
+      "app_id": "thextech",
+      "title_id": "THEXTECH0",
+      "asset": {
+        "repo": "thextech/thextech",
+        "tag": "v1.7.4.1",
+        "release_id": 416513684,
+        "asset_id": 653796422,
+        "name": "thextech-wiki-docs-v1.7.4.1.zip",
+        "url": "https://github.com/TheXTech/TheXTech/releases/download/v1.7.4.1/thextech-wiki-docs-v1.7.4.1.zip",
+        "size": 5319045,
+        "updated_at": "2026-10-18T15:30:05Z",
+        "digest": "sha256:15a919def5231284df3bda5b350ea494dc71848c31252724191fec21b1c1644a"
+      },
+      "result": {
+        "status": "NO_VPK",
+        "matches": [],
+        "outer_sha256": "15a919def5231284df3bda5b350ea494dc71848c31252724191fec21b1c1644a"
+      }
+    },
+    "8f55540b637263847cff7e685d80e5bd61708808c0e2b8fc7a58b7bd89531a6b": {
+      "app_id": "thextech",
+      "title_id": "THEXTECH0",
+      "asset": {
+        "repo": "thextech/thextech",
+        "tag": "v1.7.4.1",
+        "release_id": 416513684,
+        "asset_id": 653794595,
+        "name": "thextech-switch-v1.7.4.1.zip",
+        "url": "https://github.com/TheXTech/TheXTech/releases/download/v1.7.4.1/thextech-switch-v1.7.4.1.zip",
+        "size": 6393774,
+        "updated_at": "2026-10-18T15:29:05Z",
+        "digest": "sha256:8ef17ce2b4f14496441aaa6b1251f2b526d7a9fba4bf4f885822d4afabca7786"
+      },
+      "result": {
+        "status": "NO_VPK",
+        "matches": [],
+        "outer_sha256": "8ef17ce2b4f14496441aaa6b1251f2b526d7a9fba4bf4f885822d4afabca7786"
+      }
+    },
+    "e1df5ecd6d3d43921d5ff49f825855ceb32a7f6f24e76854ad927bc278e67491": {
+      "app_id": "thextech",
+      "title_id": "THEXTECH0",
+      "asset": {
+        "repo": "thextech/thextech",
+        "tag": "v1.7.4.1",
+        "release_id": 416513684,
+        "asset_id": 653781216,
+        "name": "thextech-convert-kit-v1.7.4.1.zip",
+        "url": "https://github.com/TheXTech/TheXTech/releases/download/v1.7.4.1/thextech-convert-kit-v1.7.4.1.zip",
+        "size": 7541382,
+        "updated_at": "2026-10-18T15:22:44Z",
+        "digest": "sha256:8eab9164dd901d668fcfca0faeaf500423f747e285ec0d40a7ba27e64b3ff116"
+      },
+      "result": {
+        "status": "NO_VPK",
+        "matches": [],
+        "outer_sha256": "8eab9164dd901d668fcfca0faeaf500423f747e285ec0d40a7ba27e64b3ff116"
+      }
+    },
+    "3f6a249ad3ae094b1ea366d178035d0331373815782a5fc8b4f6f3273bb269cd": {
+      "app_id": "thextech",
+      "title_id": "THEXTECH0",
+      "asset": {
+        "repo": "thextech/thextech",
+        "tag": "v1.7.4.1",
+        "release_id": 416513684,
+        "asset_id": 653796063,
+        "name": "thextech-wiiu-v1.7.4.1.zip",
+        "url": "https://github.com/TheXTech/TheXTech/releases/download/v1.7.4.1/thextech-wiiu-v1.7.4.1.zip",
+        "size": 11464590,
+        "updated_at": "2026-10-18T15:29:55Z",
+        "digest": "sha256:6cdfb894c2ea42fa13d031ad5f707db8a9578a6ad41611d64de02122f4b11b7e"
+      },
+      "result": {
+        "status": "NO_VPK",
+        "matches": [],
+        "outer_sha256": "6cdfb894c2ea42fa13d031ad5f707db8a9578a6ad41611d64de02122f4b11b7e"
+      }
+    },
+    "7be38f08d6bc9e838f2850ee786e916e1a142a01f972c97e00ead5c478b70501": {
+      "app_id": "thextech",
+      "title_id": "THEXTECH0",
+      "asset": {
+        "repo": "thextech/thextech",
+        "tag": "v1.7.4.1",
+        "release_id": 416513684,
+        "asset_id": 653785849,
+        "name": "thextech-game-template-v1.7.4.1-macOS.zip",
+        "url": "https://github.com/TheXTech/TheXTech/releases/download/v1.7.4.1/thextech-game-template-v1.7.4.1-macOS.zip",
+        "size": 11727434,
+        "updated_at": "2026-10-18T15:25:21Z",
+        "digest": "sha256:edbe929098106958d251171c5a83f5b6796c1530b7b2bb196c5a691e2b509454"
+      },
+      "result": {
+        "status": "NO_VPK",
+        "matches": [],
+        "outer_sha256": "edbe929098106958d251171c5a83f5b6796c1530b7b2bb196c5a691e2b509454"
+      }
+    },
+    "396674eec5c7100ef03207842a06056eddda702b2d0fab9f54462fe08e0769e6": {
+      "app_id": "thextech",
+      "title_id": "THEXTECH0",
+      "asset": {
+        "repo": "thextech/thextech",
+        "tag": "v1.7.4.1",
+        "release_id": 416513684,
+        "asset_id": 653795010,
+        "name": "thextech-wii-assets-aod-v1.7.4.1.zip",
+        "url": "https://github.com/TheXTech/TheXTech/releases/download/v1.7.4.1/thextech-wii-assets-aod-v1.7.4.1.zip",
+        "size": 21930995,
+        "updated_at": "2026-10-18T15:29:29Z",
+        "digest": "sha256:7fd11191adacdfe817ef0ac33a6eff496a54bd0811525e59ed8cc1b005487a6d"
+      },
+      "result": {
+        "status": "NO_VPK",
+        "matches": [],
+        "outer_sha256": "7fd11191adacdfe817ef0ac33a6eff496a54bd0811525e59ed8cc1b005487a6d"
+      }
+    },
+    "63acbf93692998e8c50a0bfcfa41d8a6acd0157f5f312844d5952e41ffa3a392": {
+      "app_id": "thextech",
+      "title_id": "THEXTECH0",
+      "asset": {
+        "repo": "thextech/thextech",
+        "tag": "v1.7.4.1",
+        "release_id": 416513684,
+        "asset_id": 653795480,
+        "name": "thextech-wii-assets-smbx13-v1.7.4.1.zip",
+        "url": "https://github.com/TheXTech/TheXTech/releases/download/v1.7.4.1/thextech-wii-assets-smbx13-v1.7.4.1.zip",
+        "size": 29820242,
+        "updated_at": "2026-10-18T15:29:49Z",
+        "digest": "sha256:2ca5d1fa3421d24e94ea43f67b3d33944ec40917c3c3efdcd986d31b19250674"
+      },
+      "result": {
+        "status": "NO_VPK",
+        "matches": [],
+        "outer_sha256": "2ca5d1fa3421d24e94ea43f67b3d33944ec40917c3c3efdcd986d31b19250674"
+      }
+    },
+    "3bb19c70923066f6f8c09d9c29603ae18f02364280a14adedd9afce9a669c9a8": {
+      "app_id": "thextech",
+      "title_id": "THEXTECH0",
+      "asset": {
+        "repo": "thextech/thextech",
+        "tag": "v1.7.4.1",
+        "release_id": 416513684,
+        "asset_id": 653770860,
+        "name": "thextech-3ds-assets-smbx13-v1.7.4.1.zip",
+        "url": "https://github.com/TheXTech/TheXTech/releases/download/v1.7.4.1/thextech-3ds-assets-smbx13-v1.7.4.1.zip",
+        "size": 48054389,
+        "updated_at": "2026-10-18T15:17:13Z",
+        "digest": "sha256:9747becae16b628508a0407aa2322a89a5caa4c2456248d65a0a6346a88b2808"
+      },
+      "result": {
+        "status": "NO_VPK",
+        "matches": [],
+        "outer_sha256": "9747becae16b628508a0407aa2322a89a5caa4c2456248d65a0a6346a88b2808"
+      }
+    },
+    "4c17bbea0a264740c9790a961310ec81c3f6865bbf20b29ef39248dad01c78a3": {
+      "app_id": "thextech",
+      "title_id": "THEXTECH0",
+      "asset": {
+        "repo": "thextech/thextech",
+        "tag": "v1.7.4.1",
+        "release_id": 416513684,
+        "asset_id": 653770039,
+        "name": "thextech-3ds-assets-aod-v1.7.4.1.zip",
+        "url": "https://github.com/TheXTech/TheXTech/releases/download/v1.7.4.1/thextech-3ds-assets-aod-v1.7.4.1.zip",
+        "size": 60789065,
+        "updated_at": "2026-10-18T15:16:51Z",
+        "digest": "sha256:8f933dc53d643d9a8c4490bacaa9aded48e28a9de4b62443bd198653ac1ba4bc"
+      },
+      "result": {
+        "status": "NO_VPK",
+        "matches": [],
+        "outer_sha256": "8f933dc53d643d9a8c4490bacaa9aded48e28a9de4b62443bd198653ac1ba4bc"
+      }
+    },
+    "6c9c45882537d626e6d3b73cc1a1a4248454ae26a0ac993589722cf27e78deaa": {
+      "app_id": "thextech",
+      "title_id": "THEXTECH0",
+      "asset": {
+        "repo": "thextech/thextech",
+        "tag": "v1.7.4.1",
+        "release_id": 416513684,
+        "asset_id": 653782928,
+        "name": "thextech-full-src-v1.7.4.1.zip",
+        "url": "https://github.com/TheXTech/TheXTech/releases/download/v1.7.4.1/thextech-full-src-v1.7.4.1.zip",
+        "size": 62963488,
+        "updated_at": "2026-10-18T15:24:01Z",
+        "digest": "sha256:256915acecf76833d9ecbfc3032f24fe038cac8528645f36f59210dd468cd585"
+      },
+      "result": {
+        "status": "LIMIT_REVIEW",
+        "matches": [],
+        "outer_sha256": "256915acecf76833d9ecbfc3032f24fe038cac8528645f36f59210dd468cd585"
+      }
+    },
+    "99211a9b9d9d11f6dbaa87badf7839bd1174305c7e1ddad0281927622525dccd": {
+      "app_id": "thextech",
+      "title_id": "THEXTECH0",
+      "asset": {
+        "repo": "thextech/thextech",
+        "tag": "v1.7.4.1",
+        "release_id": 416513684,
+        "asset_id": 673881237,
+        "name": "thextech-full-src-v1.7.4.2.zip",
+        "url": "https://github.com/TheXTech/TheXTech/releases/download/v1.7.4.1/thextech-full-src-v1.7.4.2.zip",
+        "size": 62963566,
+        "updated_at": "2026-10-25T02:26:16Z",
+        "digest": "sha256:32b8cf0112b7eb16f3737f649d0b3d3417317ce9046afe3ba04c62ca9f0817a6"
+      },
+      "result": {
+        "status": "LIMIT_REVIEW",
+        "matches": [],
+        "outer_sha256": "32b8cf0112b7eb16f3737f649d0b3d3417317ce9046afe3ba04c62ca9f0817a6"
+      }
     }
   }
 }
