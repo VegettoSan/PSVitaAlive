@@ -246,6 +246,13 @@ jobs:
         if: github.repository == 'VegettoSan/PSVitaAlive' && github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         run: python -m scripts.taxonomy_expansion_v1 --apply-once
 
+      - name: Test reviewed legacy taxonomy migration (offline)
+        run: python -m unittest discover -s tests -p test_taxonomy_expansion_v2.py -v
+
+      - name: Apply reviewed legacy classification plan once
+        if: github.repository == 'VegettoSan/PSVitaAlive' && github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        run: python -m scripts.taxonomy_expansion_v2 --apply-once
+
       - name: Generate catalogs from local apps/authors/categories
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
