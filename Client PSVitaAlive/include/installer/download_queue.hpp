@@ -187,6 +187,7 @@ struct Step {
     std::string result;
     ResultDetails details;
 };
+enum class UpdateKind : uint8_t { None, Vpk, Data, All };
 struct Job {
     std::string appKey; // canonical catalog identity, not a visible row index
     std::string appId, titleId, name, version, versionDate;
@@ -194,6 +195,7 @@ struct Job {
     int dataRevision=0, releaseRevision=0;
     Routing routing;
     bool installAll=false;
+    UpdateKind updateKind=UpdateKind::None; // live UI metadata
     bool provisionalSpace=false;
     bool exclusiveTail=false; // system handoff/unknown output: no dependent reservations
     // Explicit opt-in only for groups whose selected steps are independent.

@@ -28,13 +28,13 @@ public:
     static constexpr bool headerAvailable(int i, bool clear, bool filters) {
         return i == 0 || (i == 1 && clear) || (i == 2 && filters);
     }
-    void normalize(bool clear, bool filters, int tabs) {
+    void normalize(bool clear, bool filters, int tabs, bool updates=false) {
         if (zone == FocusZone::Header && !headerAvailable(index, clear, filters))
             index = 0;
         if (zone == FocusZone::Tabs && (index < 0 || index >= tabs))
             index = 0;
-        if (zone == FocusZone::Footer && (index < 0 || index > 3))
-            index = 0;
+        if (zone == FocusZone::Footer && (index < 0 || index > 4 || (index == 4 && !updates)))
+            index = index == 4 ? 2 : 0;
     }
     void header() { zone = FocusZone::Header; index = 0; }
     void tab(int active) { zone = FocusZone::Tabs; index = active; }
@@ -49,8 +49,8 @@ public:
     }
 
     // Only called for chrome; the catalog's existing movement stays intact.
-    void move(FocusDirection d, bool clear, bool filters, int activeTab, int tabs) {
-        normalize(clear, filters, tabs);
+    void move(FocusDirection d, bool clear, bool filters, int activeTab, int tabs, bool updates=false) {
+        normalize(clear, filters, tabs, updates);
         switch (zone) {
         case FocusZone::Header:
             if (d == FocusDirection::Down) tab(activeTab);
@@ -68,8 +68,8 @@ public:
             break;
         case FocusZone::Footer:
             if (d == FocusDirection::Up) catalog();
-            else if (d == FocusDirection::Left && index > 0) --index;
-            else if (d == FocusDirection::Right && index < 3) ++index;
+            else if (d == FocusDirection::Left && index > 0) index=index==4?1:index==2&&updates?4:index-1;
+            else if (d == FocusDirection::Right && index!=3) index=index==4?2:index==1&&updates?4:index+1;
             break;
         case FocusZone::Catalog: break;
         }

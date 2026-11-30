@@ -647,8 +647,9 @@ int main(){
         return false;
     };
     screen.setQueueCallbacks(&queue.session(),
-        [&](const psvitaalive::ui::CatalogItem& item,const std::vector<psvitaalive::ui::CatalogLink>& links){
-            auto job=newJob(item,true);
+        [&](const psvitaalive::ui::CatalogItem& item,const std::vector<psvitaalive::ui::CatalogLink>& links,q::UpdateKind kind){
+            auto job=newJob(item,kind!=q::UpdateKind::Vpk);
+            job.updateKind=kind;
             // Resolve every selected destination once, before admission.
             for(const auto& link:links) {
                 q::Step step;
@@ -1105,11 +1106,12 @@ while(true){
                                 psvitaalive::storage::InstalledDataManager::invalidateCachedTitle(job->titleId);
                         }
                     }
-                    if(q::shouldWriteDataRevision(*job) &&
-                       !psvitaalive::update::InstalledReleaseTracker::writeDataRevision(
-                           job->titleId,job->appId,job->dataRevision))
-                        psvitaalive::diagnostics::log("[Queue] data revision receipt write failed");
-                    screen.queueJobSettled(*job);
+                    bool dataReceiptOk=true;
+                    if(q::shouldWriteDataRevision(*job)) {
+                        dataReceiptOk=psvitaalive::update::InstalledReleaseTracker::writeDataRevision(job->titleId,job->appId,job->dataRevision);
+                        if(!dataReceiptOk) psvitaalive::diagnostics::log("[Queue] data revision receipt write failed");
+                    }
+                    screen.queueJobSettled(*job,dataReceiptOk);
                 }
                 screen.requestUx0SpaceRefresh();
             }

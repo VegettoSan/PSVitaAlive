@@ -117,7 +117,7 @@ public:
                             std::string& output);
     void setLinkActionCallback(LinkActionFn callback);
     // Experimental queue integration. Session and status are main-thread-owned.
-    using QueueGroupFn = std::function<int(const CatalogItem&,const std::vector<CatalogLink>&)>;
+    using QueueGroupFn = std::function<int(const CatalogItem&,const std::vector<CatalogLink>&,::psvitaalive::queue::UpdateKind)>;
     enum class QueueAction { Cancel, Pause, Resume, KeepZip, DeleteZip, RetrySpace, CloseReport, RestoreRecovery, DiscardRecovery, ToggleGlobalPause };
     using QueueActionFn = std::function<bool(QueueAction,uint64_t)>;
     void setQueueCallbacks(const ::psvitaalive::queue::Session* session, QueueGroupFn group, QueueActionFn action);
@@ -128,7 +128,7 @@ public:
                        bool waitingSpace,bool invariantBlocked,bool waitingNetwork=false,
                        bool globalPaused=false,bool pauseTransition=false);
     void queueAccepted(uint64_t id,bool first);
-    void queueJobSettled(const ::psvitaalive::queue::Job& job);
+    void queueJobSettled(const ::psvitaalive::queue::Job& job,bool dataReceiptOk=true);
     bool queueExternalReady() const;
     bool queueActive() const { return queueProtected_; }
     /** True only after the Install All queue passed its ONE combined ux0 preflight. */
@@ -301,6 +301,39 @@ private:
     void openQueue(uint64_t id=0,bool detail=false);
     void closeQueue();
     void drawQueueChip();
+    struct UpdateRow {
+        size_t index=0;
+        ::psvitaalive::queue::UpdateKind kind=::psvitaalive::queue::UpdateKind::None;
+        std::string localVersion;
+        uint32_t localDr=0;
+    };
+    std::vector<UpdateRow> updateRows_, updateScanRows_;
+    std::unordered_set<std::string> updateInstalledIds_;
+    std::unordered_set<size_t> updateSelected_;
+    std::vector<size_t> updateBatch_;
+    size_t updateBatchNext_=0, updateScanNext_=0;
+    unsigned updateBatchAccepted_=0,updateBatchSkipped_=0;
+    uint64_t updateScanAfterUs_=0,updateBatchAfterUs_=0;
+    bool updateScanDirty_=true,updateScanDirReady_=false,updateCenterVisible_=false;
+    bool updateTouchDown_=false,updateTouchMoved_=false,updateTouchAwaitRelease_=false;
+    int updateTouchX_=0,updateTouchY_=0,updateFocus_=0,updateScroll_=0;
+    QueueVerticalNavigation updateNavigation_;
+    int updateCount() const;
+    void resetUpdateScan(bool clearRows);
+    void advanceUpdateScan();
+    void drawUpdateChip();
+    void openUpdateCenter();
+    void closeUpdateCenter();
+    void drawUpdateCenter();
+    void handleUpdateInput(uint32_t pressed,uint32_t held);
+    void handleUpdateTouch(const SceTouchData& touch);
+    void moveUpdateFocus(int delta);
+    void activateUpdateRow();
+    void openUpdateApp();
+    void startUpdateBatch(bool all);
+    void advanceUpdateBatch();
+    ::psvitaalive::queue::UpdateKind classifyUpdate(const CatalogItem&,const LocalInstallInfo&) const;
+    bool buildUpdateLinks(const CatalogItem&,::psvitaalive::queue::UpdateKind,std::vector<CatalogLink>&) const;
     void drawQueueScreen();
     void handleQueueInput(uint32_t pressed, uint32_t heldButtons);
     void handleQueueTouch(const SceTouchData& touch);
