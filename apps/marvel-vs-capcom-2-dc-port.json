@@ -13,17 +13,17 @@
     "strategy",
     "source-port"
   ],
-  "v": "1.0.0",
-  "vd": "2026-11-27",
+  "v": "1.0.1",
+  "vd": "2026-11-29",
   "req": "- Put the USA image of the disc (.chd, .gdi, .cue, or an .iso of track 3), in ux0:data/mvc_2/disc/.",
-  "sz": 5347738,
+  "sz": 9070606,
   "st": "Verified",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-marvel-vs.-capcom-2-dc/mvc2dc%20v1.0.0.vpk",
-      "sz": 5347738,
+      "u": "https://github.com/zSamyMan/mvc2-vita/releases/download/v1.0.1/mvc2dc.vpk",
+      "sz": 9070606,
       "rec": true
     },
     {
