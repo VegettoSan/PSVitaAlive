@@ -714,6 +714,9 @@
     "CRAZYTAXI": {
       "version": "v.1.2"
     },
+    "CRB000001": {
+      "version": "1.0.0"
+    },
     "CRDL00001": {
       "version": "v.1.0.0"
     },
@@ -3174,6 +3177,9 @@
     "SODA00001": {
       "version": "v.1.0.0"
     },
+    "SOLITUDE0": {
+      "version": "0.1.0"
+    },
     "SOMO00001": {
       "version": "v.0.4.2"
     },
@@ -3608,6 +3614,9 @@
     },
     "VCTD00001": {
       "version": "v.1.0-r914"
+    },
+    "VCTR00001": {
+      "version": "1.0.0"
     },
     "VDRP00001": {
       "version": "v.1.0.0"
