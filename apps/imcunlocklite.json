@@ -7,9 +7,9 @@
   "aids": [
     "skgleba"
   ],
-  "cid": "utilities",
+  "cid": "system",
   "sids": [
-    "other"
+    "storage"
   ],
   "v": "v.4",
   "vd": "2019-01-27",

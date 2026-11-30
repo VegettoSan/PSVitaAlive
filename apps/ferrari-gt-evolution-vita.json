@@ -9,7 +9,7 @@
   ],
   "cid": "ports",
   "sids": [
-    "other"
+    "racing"
   ],
   "req": "- libshacccg.suprx in ur0:data/ (extract it with ShaRKBR33D (https://github.com/OsirizX/ShaRKBR33D)).\n- Copy the staged data to ux0:data/ferrarigt/, for example with python3 -I tools/deploy_data.py (FTP to VitaShell).\n- This software does NOT contain original game code, binaries, copyrighted graphics, or game assets. The authors do not promote or condone piracy in any way. To play, you must provide your own legally obtained, decrypted copy of the iOS .ipa.\n- > Game files are never distributed. You always need your own legally obtained copy of the game.",
   "st": "Archive",

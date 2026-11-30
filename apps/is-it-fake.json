@@ -7,9 +7,9 @@
   "aids": [
     "anthj"
   ],
-  "cid": "utilities",
+  "cid": "system",
   "sids": [
-    "other"
+    "diagnostics"
   ],
   "v": "v.2b",
   "vd": "2024-05-02",

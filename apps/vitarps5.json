@@ -9,9 +9,9 @@
     "ywnico",
     "aagaming"
   ],
-  "cid": "utilities",
+  "cid": "networking",
   "sids": [
-    "other"
+    "game-streaming"
   ],
   "v": "4.2.2",
   "vd": "2026-11-01",

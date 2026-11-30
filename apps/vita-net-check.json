@@ -7,9 +7,9 @@
   "aids": [
     "joel16"
   ],
-  "cid": "utilities",
+  "cid": "networking",
   "sids": [
-    "other"
+    "network-tools"
   ],
   "v": "v.0.1",
   "vd": "2017-03-17",

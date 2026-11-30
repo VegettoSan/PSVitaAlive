@@ -7,9 +7,9 @@
   "aids": [
     "red7s"
   ],
-  "cid": "utilities",
+  "cid": "networking",
   "sids": [
-    "other"
+    "ftp"
   ],
   "v": "v.0.1",
   "vd": "2016-10-24",

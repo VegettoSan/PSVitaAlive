@@ -7,9 +7,9 @@
   "aids": [
     "dayos"
   ],
-  "cid": "utilities",
+  "cid": "networking",
   "sids": [
-    "other"
+    "game-streaming"
   ],
   "v": "v.0.1.8",
   "vd": "2026-07-22",

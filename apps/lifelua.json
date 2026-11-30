@@ -7,9 +7,9 @@
   "aids": [
     "harommel-rabbid"
   ],
-  "cid": "utilities",
+  "cid": "development",
   "sids": [
-    "other"
+    "interpreter"
   ],
   "v": "08-06-2025",
   "vd": "2025-06-09",

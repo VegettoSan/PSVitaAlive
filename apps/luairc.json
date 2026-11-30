@@ -7,9 +7,9 @@
   "aids": [
     "rinnegatamante"
   ],
-  "cid": "utilities",
+  "cid": "networking",
   "sids": [
-    "other"
+    "messaging"
   ],
   "v": "v.1.1",
   "vd": "2016-09-15",

@@ -7,9 +7,9 @@
   "aids": [
     "devnoname120"
   ],
-  "cid": "utilities",
+  "cid": "system",
   "sids": [
-    "other"
+    "boot"
   ],
   "v": "v.0.10",
   "vd": "2017-04-18",

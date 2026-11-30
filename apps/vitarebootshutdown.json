@@ -7,9 +7,9 @@
   "aids": [
     "mccallum99"
   ],
-  "cid": "utilities",
+  "cid": "system",
   "sids": [
-    "other"
+    "boot"
   ],
   "v": "v.1.08",
   "vd": "2019-05-18",

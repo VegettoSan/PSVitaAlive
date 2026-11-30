@@ -8,9 +8,9 @@
     "luck",
     "kylon"
   ],
-  "cid": "utilities",
+  "cid": "system",
   "sids": [
-    "other"
+    "system-manager"
   ],
   "v": "v.6.0",
   "vd": "2019-01-06",

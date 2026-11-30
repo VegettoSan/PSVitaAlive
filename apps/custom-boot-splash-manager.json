@@ -7,9 +7,9 @@
   "aids": [
     "skgleba"
   ],
-  "cid": "utilities",
+  "cid": "customization",
   "sids": [
-    "other"
+    "boot-animation"
   ],
   "v": "v.3.1",
   "vd": "2019-10-14",

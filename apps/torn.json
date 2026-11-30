@@ -9,7 +9,8 @@
   ],
   "cid": "games",
   "sids": [
-    "other"
+    "platformer",
+    "puzzle"
   ],
   "v": "v.1.0",
   "vd": "2021-03-10",

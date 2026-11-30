@@ -8,9 +8,9 @@
     "li",
     "lienby"
   ],
-  "cid": "utilities",
+  "cid": "system",
   "sids": [
-    "other"
+    "firmware-tools"
   ],
   "v": "v.2.0.1",
   "vd": "2026-08-13",

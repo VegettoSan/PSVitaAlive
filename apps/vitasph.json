@@ -7,9 +7,9 @@
   "aids": [
     "sjoerdwouters"
   ],
-  "cid": "utilities",
+  "cid": "demos",
   "sids": [
-    "other"
+    "physics-demo"
   ],
   "v": "v.1.0",
   "vd": "2025-08-30",

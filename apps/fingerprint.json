@@ -7,9 +7,9 @@
   "aids": [
     "freakler"
   ],
-  "cid": "utilities",
+  "cid": "system",
   "sids": [
-    "other"
+    "system-information"
   ],
   "v": "v.0.02",
   "vd": "2020-04-01",

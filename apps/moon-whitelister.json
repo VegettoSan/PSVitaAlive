@@ -7,9 +7,9 @@
   "aids": [
     "gnmmarechal"
   ],
-  "cid": "utilities",
+  "cid": "system",
   "sids": [
-    "other"
+    "compatibility"
   ],
   "v": "v.1.0c",
   "vd": "2016-08-06",

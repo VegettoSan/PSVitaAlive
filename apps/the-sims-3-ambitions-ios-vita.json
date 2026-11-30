@@ -9,7 +9,7 @@
   ],
   "cid": "ports",
   "sids": [
-    "other"
+    "simulation"
   ],
   "req": "- Extract the required game data files into ux0:data/sims3ambitions/ as detailed in the README.\n- Copy the game files to ux0:data/sims3ambitions/, for example with tools/deploy_data.py over FTP (VitaShell):\n- The original IPA and any extracted game files stay local. They are git-ignored (.ipa, .app/, game_app, ux0_data/, rebase.bin).\n- This software does NOT contain original game code, binaries, copyrighted graphics, or game assets. The authors do not promote or condone piracy in any way. To play, you must provide your own legally obtained copy of the game, as a decrypted iOS IPA (cryptid 0).\n- > Game files are never distributed. You always need your own legally obtained copy of the game.",
   "st": "Archive",

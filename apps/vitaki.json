@@ -8,9 +8,9 @@
     "ywnico",
     "aagaming"
   ],
-  "cid": "ports",
+  "cid": "networking",
   "sids": [
-    "other"
+    "game-streaming"
   ],
   "v": "v.0.06c",
   "vd": "2025-02-24",

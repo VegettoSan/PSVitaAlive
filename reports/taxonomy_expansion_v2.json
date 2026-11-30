@@ -1,0 +1,8588 @@
+{
+  "schema_version": 1,
+  "scanned": 1389,
+  "changed": 575,
+  "category_moves": 96,
+  "changed_by_category": {
+    "ports": 283,
+    "games": 137,
+    "system": 28,
+    "utilities": 37,
+    "customization": 15,
+    "emulators": 25,
+    "education": 2,
+    "networking": 18,
+    "media": 21,
+    "modding": 4,
+    "development": 4,
+    "demos": 1
+  },
+  "remaining_other": 331,
+  "skipped_changed_or_missing": [],
+  "changes": [
+    {
+      "id": "2048-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "puzzle"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "2playerspong",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "arcade"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "32-secs-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "racing"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "4rows",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "board"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "7-billion-humans-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "puzzle"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "8bitbayonetta",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "action"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "a-bite-at-freddy-s-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "horror"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "abbaye-des-morts-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "platformer"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "abbey-of-crime",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "adventure"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "abuse-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "platformer"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "abyss",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "shooter"
+      ],
+      "evidence": "explicit game description"
+    },
+    {
+      "id": "accountswitcher",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "system",
+      "after": [
+        "account"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "adrbubblebooterinstaller",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "utilities",
+      "after": [
+        "installer"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "adrenalineeasyinstaller",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "utilities",
+      "after": [
+        "installer"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "advremap",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "customization",
+      "after": [
+        "controller-layout"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "aerofoil-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "simulation"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "age-of-war-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "strategy"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "agwoan",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "platformer"
+      ],
+      "evidence": "explicit game description"
+    },
+    {
+      "id": "air-pressure",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "visual-novel"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "an-untitled-story",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "platformer"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "anarch-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "fps"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "angel-collide",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "shooter"
+      ],
+      "evidence": "explicit game description"
+    },
+    {
+      "id": "animal-crossing-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "simulation"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "animal-vitas",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "simulation"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "anomaly-2-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "strategy"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "anomaly-defenders-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "strategy"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "anomaly-korea-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "strategy"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "anomaly-we-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "strategy"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "another-world-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "platformer"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "antiblacklist",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "system",
+      "after": [
+        "compatibility"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "aperture-reconstructed",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "puzzle"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "app-db-tool",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "system",
+      "after": [
+        "system-manager"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "application-storage-manager",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "system",
+      "after": [
+        "storage"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "ars-poetica",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "puzzle"
+      ],
+      "evidence": "explicit game description"
+    },
+    {
+      "id": "arx-libertatis",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "rpg"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "assessment-examination-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "horror"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "astro-rush",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "casual"
+      ],
+      "evidence": "explicit game description"
+    },
+    {
+      "id": "atlantis",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "shooter"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "atomiks-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "puzzle"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "attack-of-the-lettuce-munching-caterpillars",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "shooter"
+      ],
+      "evidence": "explicit game description"
+    },
+    {
+      "id": "augustus",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "strategy"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "avp-gold",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "fps"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "baba-is-you-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "puzzle"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "babel-rising-3d-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "action"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "backrooms",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "horror"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "bad-piggies",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "puzzle"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "baldi-s-basics-classic",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "horror"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "baldur-s-gate-dark-alliance-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "rpg"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "batman-doom",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "fps"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "battery-indicator",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "utilities",
+      "after": [
+        "battery"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "bc2-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "fps"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "beach-buggy-racing-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "racing"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "beat-banger",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "rhythm"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "beat-hazard-2-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "shooter"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "beat-master",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "puzzle"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "beginning-of-the-end",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "adventure",
+        "action"
+      ],
+      "evidence": "explicit game description"
+    },
+    {
+      "id": "bermuda-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "platformer"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "bernard-chronicles",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "puzzle"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "better-browser-downloader",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "utilities",
+      "after": [
+        "homebrew-store"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "bewilder-house-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "horror"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "bg2v",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "rpg"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "bigboyboxing-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "sports"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "billy-frontier-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "shooter"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "bit-clicker",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "casual"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "blakestone-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "fps"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "blockout-ii",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "puzzle"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "bogglevita-bogglestg",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "trivia"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "bogglevita",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "trivia"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "bounce-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "platformer"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "boxing-girl",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "platformer"
+      ],
+      "evidence": "explicit game description"
+    },
+    {
+      "id": "brain-splitter",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "shooter"
+      ],
+      "evidence": "explicit game description"
+    },
+    {
+      "id": "breakveetout",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "arcade"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "bubble-recall",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "utilities",
+      "after": [
+        "backup"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "bugdom-2-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "adventure"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "bugdom",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "adventure"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "button-swapper",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "customization",
+      "after": [
+        "controller-layout"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "call-of-vita-hackzone",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "fps"
+      ],
+      "evidence": "explicit game description"
+    },
+    {
+      "id": "candy-crisis-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "puzzle"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "cannonball",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "racing"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "car-crossing",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "arcade"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "cars-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "racing"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "cat-quest-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "rpg"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "catsfc-libretro-vita",
+      "before_category": "emulators",
+      "before": [
+        "other"
+      ],
+      "category": "emulators",
+      "after": [
+        "snes"
+      ],
+      "evidence": "emulated platform"
+    },
+    {
+      "id": "ccleste-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "platformer"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "cex-2-rex-2-0",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "system",
+      "after": [
+        "firmware-tools"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "chasing-dawn",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "platformer"
+      ],
+      "evidence": "explicit game description"
+    },
+    {
+      "id": "chex-quest-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "fps"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "chimerasnes",
+      "before_category": "emulators",
+      "before": [
+        "other"
+      ],
+      "category": "emulators",
+      "after": [
+        "snes"
+      ],
+      "evidence": "emulated platform"
+    },
+    {
+      "id": "circuit-dude",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "puzzle"
+      ],
+      "evidence": "explicit game description"
+    },
+    {
+      "id": "clonage-bulle-epsp",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "customization",
+      "after": [
+        "livearea"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "cod-boz-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "fps"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "commander-genius",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "platformer"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "consoleid",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "system",
+      "after": [
+        "system-information"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "consolepedia-3d",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "education",
+      "after": [
+        "encyclopedia"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "contract-demon-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "visual-novel"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "contrast",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "puzzle"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "cook-serve-delicious-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "simulation"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "coordinated-motion",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "puzzle"
+      ],
+      "evidence": "explicit game description"
+    },
+    {
+      "id": "copyicons",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "customization",
+      "after": [
+        "livearea"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "cordless",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "networking",
+      "after": [
+        "messaging"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "crab-island",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "rpg"
+      ],
+      "evidence": "explicit game description"
+    },
+    {
+      "id": "crashlands",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "survival"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "crazy-traffic-jam-3d",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "arcade"
+      ],
+      "evidence": "explicit game description"
+    },
+    {
+      "id": "crystal-psm",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "utilities",
+      "after": [
+        "installer"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "csd2vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "simulation"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "cspot_vita",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "media",
+      "after": [
+        "music-player"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "cubic-conundrum",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "puzzle"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "cubik-adventure",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "platformer"
+      ],
+      "evidence": "explicit game description"
+    },
+    {
+      "id": "custom-boot-splash-manager",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "customization",
+      "after": [
+        "boot-animation"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "custom-livearea",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "customization",
+      "after": [
+        "livearea"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "custom-themes-manager",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "customization",
+      "after": [
+        "themes"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "cybershot",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "shooter"
+      ],
+      "evidence": "explicit game description"
+    },
+    {
+      "id": "daedalus-x64",
+      "before_category": "emulators",
+      "before": [
+        "other"
+      ],
+      "category": "emulators",
+      "after": [
+        "nintendo-64"
+      ],
+      "evidence": "emulated platform"
+    },
+    {
+      "id": "dariusburst-sp-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "shooter"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "database-updater-kana99999",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "system",
+      "after": [
+        "system-manager"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "database-updater",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "system",
+      "after": [
+        "system-manager"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "death-road-to-canada-lite",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "survival"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "deathrun-to-vita",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "platformer"
+      ],
+      "evidence": "explicit game description"
+    },
+    {
+      "id": "defendguin",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "shooter"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "deltarune-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "rpg"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "descent-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "fps"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "desmume-vita",
+      "before_category": "emulators",
+      "before": [
+        "other"
+      ],
+      "category": "emulators",
+      "after": [
+        "nintendo-ds"
+      ],
+      "evidence": "emulated platform"
+    },
+    {
+      "id": "destinia-vita-destinia1",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "rpg"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "destinia-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "rpg"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "dethkarz-remake",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "racing"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "dethrace-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "racing"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "devilutionx",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "rpg"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "dinosaur-2d",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "casual"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "dj-escher",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "music"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "doggytwicevt",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "puzzle"
+      ],
+      "evidence": "explicit game description"
+    },
+    {
+      "id": "dome-romantik-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "survival"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "don-t-open-your-eyes",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "horror"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "doom-ii-rpg-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "rpg"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "doom-rpg-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "rpg"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "door-kickers-action-squad-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "action"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "drally-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "racing"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "dream-punk",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "platformer"
+      ],
+      "evidence": "explicit game description"
+    },
+    {
+      "id": "drone-sim-vita",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "simulation"
+      ],
+      "evidence": "explicit game description"
+    },
+    {
+      "id": "dropsy-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "adventure"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "ds8-drumstream",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "media",
+      "after": [
+        "audio"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "dsvita",
+      "before_category": "emulators",
+      "before": [
+        "other"
+      ],
+      "category": "emulators",
+      "after": [
+        "nintendo-ds"
+      ],
+      "evidence": "emulated platform"
+    },
+    {
+      "id": "duck-hunt-remake",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "arcade"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "dune-legacy",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "strategy"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "dzzee",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "arcade"
+      ],
+      "evidence": "explicit game description"
+    },
+    {
+      "id": "earn-to-die-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "racing"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "eldritch-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "roguelite"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "elevenmpv",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "media",
+      "after": [
+        "music-player"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "emu4vita-arch",
+      "before_category": "emulators",
+      "before": [
+        "other"
+      ],
+      "category": "emulators",
+      "after": [
+        "multi-system"
+      ],
+      "evidence": "emulated platform"
+    },
+    {
+      "id": "emu4vita",
+      "before_category": "emulators",
+      "before": [
+        "other"
+      ],
+      "category": "emulators",
+      "after": [
+        "multi-system"
+      ],
+      "evidence": "emulated platform"
+    },
+    {
+      "id": "enigma",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "puzzle"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "epicki-tw-j-stary",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "casual"
+      ],
+      "evidence": "explicit game description"
+    },
+    {
+      "id": "epsp-bubble-installer",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "customization",
+      "after": [
+        "livearea"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "eucliod",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "shooter"
+      ],
+      "evidence": "explicit game description"
+    },
+    {
+      "id": "eugene-onegin-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "visual-novel"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "evie",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "adventure"
+      ],
+      "evidence": "explicit game description"
+    },
+    {
+      "id": "exult-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "rpg"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "fahrenheit-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "adventure"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "fakename-changer",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "customization",
+      "after": [
+        "livearea"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "feline-future",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "action"
+      ],
+      "evidence": "explicit game description"
+    },
+    {
+      "id": "ferrari-gt-evolution-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "racing"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "ff4-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "rpg"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "fingerprint",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "system",
+      "after": [
+        "system-information"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "fishpod",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "platformer"
+      ],
+      "evidence": "explicit game description"
+    },
+    {
+      "id": "five-beats-at-freddy-s",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "rhythm"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "five-night-at-freddy-s-2-lite",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "horror"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "five-night-at-freddy-s-4-lite",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "horror"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "flappy-nyan-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "casual"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "flappybird-classic",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "casual"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "flare-rpg",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "rpg"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "flppy-bird",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "casual"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "fmvita",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "utilities",
+      "after": [
+        "file-manager"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "fnaf-world-psvita-demake-gdot00083",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "rpg"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "fnaf-world-psvita-demake",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "rpg"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "fran-bow---chapter-one",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "horror"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "fran-bow---chapter-three",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "horror"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "fran-bow---chapter-two",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "horror"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "freegemas",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "puzzle"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "freespace-collection",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "simulation"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "freeway-mutant",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "platformer"
+      ],
+      "evidence": "explicit game description"
+    },
+    {
+      "id": "freeways-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "puzzle"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "frozenengine",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "sandbox"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "fruity",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "puzzle"
+      ],
+      "evidence": "explicit game description"
+    },
+    {
+      "id": "ftplaystation",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "networking",
+      "after": [
+        "ftp"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "g-w-octopus",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "arcade"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "galaxy-on-fire-2-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "simulation"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "gbvitaex",
+      "before_category": "emulators",
+      "before": [
+        "other"
+      ],
+      "category": "emulators",
+      "after": [
+        "game-boy-advance",
+        "game-boy",
+        "game-boy-color"
+      ],
+      "evidence": "emulated platform"
+    },
+    {
+      "id": "gctoolkit",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "utilities",
+      "after": [
+        "backup"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "gemrb",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "rpg"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "genesisplusgx",
+      "before_category": "emulators",
+      "before": [
+        "other"
+      ],
+      "category": "emulators",
+      "after": [
+        "genesis"
+      ],
+      "evidence": "emulated platform"
+    },
+    {
+      "id": "genki-vocab",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "education",
+      "after": [
+        "language"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "geometry-dash-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "rhythm"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "gmca",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "media",
+      "after": [
+        "streaming"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "gnu-robbo",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "puzzle"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "gohan-parallel",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "modding",
+      "after": [
+        "save-editing"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "gohan",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "modding",
+      "after": [
+        "save-editing"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "goldenidol-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "puzzle"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "gone-home",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "adventure"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "greenvita",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "networking",
+      "after": [
+        "game-streaming"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "guess-it",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "trivia"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "gun-godz",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "fps"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "gunman-clive",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "platformer"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "handyvita",
+      "before_category": "emulators",
+      "before": [
+        "other"
+      ],
+      "category": "emulators",
+      "after": [
+        "atari"
+      ],
+      "evidence": "emulated platform"
+    },
+    {
+      "id": "happy-blocks",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "puzzle"
+      ],
+      "evidence": "explicit game description"
+    },
+    {
+      "id": "harvester-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "horror"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "have-a-good-one",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "puzzle"
+      ],
+      "evidence": "explicit game description"
+    },
+    {
+      "id": "hcl-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "metroidvania"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "heboris-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "puzzle"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "helltaker",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "puzzle"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "hendoku",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "puzzle"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "hermes",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "platformer"
+      ],
+      "evidence": "explicit game description"
+    },
+    {
+      "id": "hex-a-hop-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "puzzle"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "hexagon-jumper",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "platformer"
+      ],
+      "evidence": "explicit game description"
+    },
+    {
+      "id": "hexflow-launcher-custom",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "utilities",
+      "after": [
+        "launcher"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "hill-climb-racing-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "racing"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "hit-em-balls",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "sports"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "hode",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "platformer"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "homebrew-downloader",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "utilities",
+      "after": [
+        "homebrew-store"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "homm3hd-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "strategy"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "how-to-rob-a-gas-station",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "fps"
+      ],
+      "evidence": "explicit game description"
+    },
+    {
+      "id": "howard",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "shooter"
+      ],
+      "evidence": "explicit game description"
+    },
+    {
+      "id": "human-resource-machine-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "puzzle"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "hyper-princess-pitch-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "shooter"
+      ],
+      "evidence": "explicit game description"
+    },
+    {
+      "id": "i-was-rebuilt",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "platformer"
+      ],
+      "evidence": "explicit game description"
+    },
+    {
+      "id": "i-will-be-there",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "survival"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "imcunlocklite",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "system",
+      "after": [
+        "storage"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "immortal-dusk-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "rpg"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "ink",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "platformer"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "innyume",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "horror"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "into-the-breach",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "strategy"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "is-it-fake",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "system",
+      "after": [
+        "diagnostics"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "isabelle-dance-studio",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "rhythm"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "isotope-244-collection",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "strategy"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "jet-car-stunts-2-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "racing"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "jftekwar-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "fps"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "jinyong-legend",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "rpg"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "julius-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "strategy"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "jump-king-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "platformer"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "jumpjumpjumpstart",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "platformer"
+      ],
+      "evidence": "explicit game description"
+    },
+    {
+      "id": "k-e-t-m-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "shooter"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "kare-wa-kanojo-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "visual-novel"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "kero-blaster-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "platformer"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "kill-em-all",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "shooter"
+      ],
+      "evidence": "explicit game description"
+    },
+    {
+      "id": "lantern-mouse",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "adventure"
+      ],
+      "evidence": "explicit game description"
+    },
+    {
+      "id": "lego-island",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "adventure"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "leo-s-fortune-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "platformer"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "lifelua",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "development",
+      "after": [
+        "interpreter"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "loonies-8192",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "puzzle"
+      ],
+      "evidence": "explicit game description"
+    },
+    {
+      "id": "lost-on-island",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "survival"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "love",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "platformer"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "lsdrevamped-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "adventure"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "lua-player-plus-vita",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "development",
+      "after": [
+        "interpreter"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "luairc",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "networking",
+      "after": [
+        "messaging"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "luavitaseccy",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "utilities",
+      "after": [
+        "calculator"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "lugaru-hd",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "action"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "lynne",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "visual-novel"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "mad-bomber-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "arcade"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "mad-bullets-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "shooter"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "madn",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "puzzle"
+      ],
+      "evidence": "explicit game description"
+    },
+    {
+      "id": "manga-downloader",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "utilities",
+      "after": [
+        "downloader"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "mass-effect-infiltrator-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "action"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "memcardswap",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "system",
+      "after": [
+        "storage"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "mgba",
+      "before_category": "emulators",
+      "before": [
+        "other"
+      ],
+      "category": "emulators",
+      "after": [
+        "game-boy-advance"
+      ],
+      "evidence": "emulated platform"
+    },
+    {
+      "id": "milietetris",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "puzzle"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "milkytracker-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "media",
+      "after": [
+        "audio"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "minecraft-story-mode",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "adventure"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "minesweeper",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "puzzle"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "minicraft-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "sandbox"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "minit-fun-racer",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "racing"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "minit",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "adventure"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "mirrormagic",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "puzzle"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "mkmayhem",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "simulation"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "modoru",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "system",
+      "after": [
+        "downgrade"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "mog-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "metroidvania"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "monument-valley",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "puzzle"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "moodiwalkisim",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "simulation"
+      ],
+      "evidence": "explicit game description"
+    },
+    {
+      "id": "moon-whitelister",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "system",
+      "after": [
+        "compatibility"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "mother-encore-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "rpg"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "msweep",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "puzzle"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "mvplayer",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "media",
+      "after": [
+        "video-player"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "my-bakku-pakku",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "platformer",
+        "puzzle",
+        "action"
+      ],
+      "evidence": "explicit game description"
+    },
+    {
+      "id": "nazi-zombies-portable",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "fps"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "neet-girl-date-night-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "visual-novel"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "neighbours-from-hell",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "puzzle"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "nekodrome",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "media",
+      "after": [
+        "music-player"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "neopopvita",
+      "before_category": "emulators",
+      "before": [
+        "other"
+      ],
+      "category": "emulators",
+      "after": [
+        "neo-geo-pocket"
+      ],
+      "evidence": "emulated platform"
+    },
+    {
+      "id": "night-in-the-woods",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "adventure"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "nkaruga",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "shooter"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "non-competitive-singing-potatoes",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "music"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "noods",
+      "before_category": "emulators",
+      "before": [
+        "other"
+      ],
+      "category": "emulators",
+      "after": [
+        "nintendo-ds"
+      ],
+      "evidence": "emulated platform"
+    },
+    {
+      "id": "notepad-vita-note00001",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "utilities",
+      "after": [
+        "notes"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "notepad-vita",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "utilities",
+      "after": [
+        "notes"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "nredneck-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "fps"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "numpty-physics",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "puzzle"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "nxengine-evo",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "platformer"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "nyan-cat-lost-in-space-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "casual"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "oceanpop",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "puzzle"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "omega-strike-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "platformer"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "openhcl",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "metroidvania"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "openjazz",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "platformer"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "openmrac-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "racing"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "openmw-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "rpg"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "opennow-vita",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "networking",
+      "after": [
+        "game-streaming"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "openrct2-ce-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "simulation"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "openseason",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "card"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "opensonic-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "platformer"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "opensupaplex",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "puzzle"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "opensyobon",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "platformer"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "openttd",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "simulation"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "opentyrian2000-optiryan2",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "shooter"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "opentyrian2000",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "shooter"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "openxcom-extended",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "strategy"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "openxcom",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "strategy"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "pako-forever",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "racing"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "panelpop",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "puzzle"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "partia-the-granian-trilogy",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "rpg"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "party-hard-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "strategy"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "pause",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "puzzle"
+      ],
+      "evidence": "explicit game description"
+    },
+    {
+      "id": "pc-link",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "networking",
+      "after": [
+        "remote-desktop"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "pekka-kana-2-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "platformer"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "pfba",
+      "before_category": "emulators",
+      "before": [
+        "other"
+      ],
+      "category": "emulators",
+      "after": [
+        "arcade"
+      ],
+      "evidence": "emulated platform"
+    },
+    {
+      "id": "pfbn",
+      "before_category": "emulators",
+      "before": [
+        "other"
+      ],
+      "category": "emulators",
+      "after": [
+        "arcade"
+      ],
+      "evidence": "emulated platform"
+    },
+    {
+      "id": "pgba",
+      "before_category": "emulators",
+      "before": [
+        "other"
+      ],
+      "category": "emulators",
+      "after": [
+        "game-boy-advance"
+      ],
+      "evidence": "emulated platform"
+    },
+    {
+      "id": "pgen",
+      "before_category": "emulators",
+      "before": [
+        "other"
+      ],
+      "category": "emulators",
+      "after": [
+        "genesis"
+      ],
+      "evidence": "emulated platform"
+    },
+    {
+      "id": "picoloop",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "media",
+      "after": [
+        "audio"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "picrest",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "puzzle"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "picture-poker",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "card"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "pikuniku-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "platformer"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "pingo",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "puzzle"
+      ],
+      "evidence": "explicit game description"
+    },
+    {
+      "id": "pinkshake",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "platformer"
+      ],
+      "evidence": "explicit game description"
+    },
+    {
+      "id": "please-don-t-touch-anything",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "puzzle"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "pnes",
+      "before_category": "emulators",
+      "before": [
+        "other"
+      ],
+      "category": "emulators",
+      "after": [
+        "nes"
+      ],
+      "evidence": "emulated platform"
+    },
+    {
+      "id": "pocket-mortys-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "rpg"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "pocket-wonder-sport",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "sports"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "pong",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "arcade"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "poppy-kart-collection",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "racing"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "postal-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "action"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "prehistorik-2",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "platformer"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "prince-of-persia-2-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "platformer"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "prince-of-persia",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "platformer"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "pro-camera-vita",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "media",
+      "after": [
+        "camera"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "professor-layton-curious-village-hd-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "puzzle"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "professor-layton-lost-future-hd-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "puzzle"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "professor-layton-pandora-s-box-hd-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "puzzle"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "project-void",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "shooter"
+      ],
+      "evidence": "explicit game description"
+    },
+    {
+      "id": "protect-the-earth",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "shooter"
+      ],
+      "evidence": "explicit game description"
+    },
+    {
+      "id": "prototype-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "action"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "ps-scene-quiz",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "trivia"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "ps-vita-sync",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "utilities",
+      "after": [
+        "save-manager"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "psnes",
+      "before_category": "emulators",
+      "before": [
+        "other"
+      ],
+      "category": "emulators",
+      "after": [
+        "snes"
+      ],
+      "evidence": "emulated platform"
+    },
+    {
+      "id": "psv-midi-player",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "media",
+      "after": [
+        "music-player"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "psvident",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "system",
+      "after": [
+        "system-information"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "quake-1-model-viewer",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "development",
+      "after": [
+        "asset-tools"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "quick-remounter",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "system",
+      "after": [
+        "storage"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "random-vita-game-launcher",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "utilities",
+      "after": [
+        "launcher"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "rct-classic-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "simulation"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "realboy",
+      "before_category": "emulators",
+      "before": [
+        "other"
+      ],
+      "category": "emulators",
+      "after": [
+        "game-boy",
+        "game-boy-color"
+      ],
+      "evidence": "emulated platform"
+    },
+    {
+      "id": "realpackage-installer",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "utilities",
+      "after": [
+        "installer"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "reboot-shortcut",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "system",
+      "after": [
+        "boot"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "redeg-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "horror"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "regular-show-best-park-in-the-universe-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "action"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "rejuvesnake",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "arcade"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "reminiscence-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "platformer"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "repatch-manager",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "modding",
+      "after": [
+        "mods"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "retroarch-bubble-builder",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "customization",
+      "after": [
+        "livearea"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "retroarch",
+      "before_category": "emulators",
+      "before": [
+        "other"
+      ],
+      "category": "emulators",
+      "after": [
+        "multi-system"
+      ],
+      "evidence": "emulated platform"
+    },
+    {
+      "id": "retroflow-launcher",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "utilities",
+      "after": [
+        "launcher"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "retrolivearea",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "customization",
+      "after": [
+        "livearea"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "reversme",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "board"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "rigelengine-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "platformer"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "rincheat-se",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "modding",
+      "after": [
+        "save-editing"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "river-raid",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "arcade"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "rock-recker",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "arcade"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "rocksndiamonds",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "puzzle"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "rottexpr-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "fps"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "rpphs",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "shooter"
+      ],
+      "evidence": "explicit game description"
+    },
+    {
+      "id": "rtdink",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "rpg"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "rua-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "platformer"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "rukavychka",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "puzzle"
+      ],
+      "evidence": "explicit game description"
+    },
+    {
+      "id": "rvgl-loader",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "racing"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "sakura-pass",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "racing"
+      ],
+      "evidence": "explicit game description"
+    },
+    {
+      "id": "sakura-succubus-ii-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "visual-novel"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "sakura-succubus-iii-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "visual-novel"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "sakura-succubus-iv-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "visual-novel"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "sakura-succubus-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "visual-novel"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "sanicball-psvita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "racing"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "save-cloud-vita",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "utilities",
+      "after": [
+        "save-manager"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "save-keeper",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "utilities",
+      "after": [
+        "save-manager"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "save-sync",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "utilities",
+      "after": [
+        "save-manager"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "scratch-everywhere",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "development",
+      "after": [
+        "interpreter"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "sdl-prince-of-persia-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "platformer"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "sdl2sand",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "sandbox"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "sdllopan",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "board"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "sdlpal",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "rpg"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "serious-sam-tfe-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "fps"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "serious-sam-tse-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "fps"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "sharkbr33d",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "utilities",
+      "after": [
+        "installer"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "shiromino",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "puzzle"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "shutdown-shortcut",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "system",
+      "after": [
+        "boot"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "simple-account-switcher",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "system",
+      "after": [
+        "account"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "simple-fps-platformer",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "platformer"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "simple-text-editor",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "utilities",
+      "after": [
+        "text-editor"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "siren-head-dating-sim",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "visual-novel"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "skyrift",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "adventure"
+      ],
+      "evidence": "explicit game description"
+    },
+    {
+      "id": "sleepwalker-s-journey-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "puzzle"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "slime-vball",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "sports"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "slither-io-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "casual"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "smash-tv-hd-2d",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "action"
+      ],
+      "evidence": "explicit game description"
+    },
+    {
+      "id": "smsplusvita",
+      "before_category": "emulators",
+      "before": [
+        "other"
+      ],
+      "category": "emulators",
+      "after": [
+        "master-system"
+      ],
+      "evidence": "emulated platform"
+    },
+    {
+      "id": "snake-snako0002",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "arcade"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "snake",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "arcade"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "snes9xvita",
+      "before_category": "emulators",
+      "before": [
+        "other"
+      ],
+      "category": "emulators",
+      "after": [
+        "snes"
+      ],
+      "evidence": "emulated platform"
+    },
+    {
+      "id": "snowball-fight",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "arcade"
+      ],
+      "evidence": "explicit game description"
+    },
+    {
+      "id": "soda-dungeon-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "rpg"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "sonic-1-sms-remake-s1smsr001",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "platformer"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "sonic-1-sms-remake",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "platformer"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "sonic-1-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "platformer"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "sonic-1",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "platformer"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "sonic-2-sms-remake-s2smsr001",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "platformer"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "sonic-2-sms-remake",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "platformer"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "sonic-2-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "platformer"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "sonic-2",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "platformer"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "sonic-cd-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "platformer"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "sonic-cd",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "platformer"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "sonic-sms-3-timelines",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "platformer"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "sonic-time-twisted",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "platformer"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "sort-the-court-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "simulation"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "space-cadet-pinball-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "arcade"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "speedrun-vita",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "platformer"
+      ],
+      "evidence": "explicit game description"
+    },
+    {
+      "id": "spelunky-classic-hd-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "platformer"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "spidervita",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "card"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "sqrxz-3",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "platformer"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "sqrxz-4",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "platformer"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "stacker-for-vita",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "arcade"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "starkiller-2d",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "puzzle"
+      ],
+      "evidence": "explicit game description"
+    },
+    {
+      "id": "sunshine-cat",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "platformer"
+      ],
+      "evidence": "explicit game description"
+    },
+    {
+      "id": "super-console-wars",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "shooter"
+      ],
+      "evidence": "explicit game description"
+    },
+    {
+      "id": "super-crate-mod",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "platformer"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "super-drone-racer-ultra",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "racing"
+      ],
+      "evidence": "explicit game description"
+    },
+    {
+      "id": "super-hero-chronicles",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "shooter"
+      ],
+      "evidence": "explicit game description"
+    },
+    {
+      "id": "super-mario-all-stars-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "platformer"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "super-mario-boom",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "platformer"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "super-mario-unimaker",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "platformer"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "super-pixel-run",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "platformer"
+      ],
+      "evidence": "explicit game description"
+    },
+    {
+      "id": "supermariobros-c-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "platformer"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "supertux-classic",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "platformer"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "supra-mayro-kratt",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "racing"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "switchfin",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "media",
+      "after": [
+        "streaming"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "switchview-ui",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "utilities",
+      "after": [
+        "launcher"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "sword-journey",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "action"
+      ],
+      "evidence": "explicit game description"
+    },
+    {
+      "id": "swordigo-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "platformer"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "t-rex",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "casual"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "tactic-miner",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "shooter"
+      ],
+      "evidence": "explicit game description"
+    },
+    {
+      "id": "tema",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "customization",
+      "after": [
+        "themes"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "temporary-space-expanse",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "arcade"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "temporary-space",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "arcade"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "terri-fried",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "casual"
+      ],
+      "evidence": "explicit game description"
+    },
+    {
+      "id": "tetromino-touhou-edition",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "puzzle"
+      ],
+      "evidence": "explicit game description"
+    },
+    {
+      "id": "textquest",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "adventure"
+      ],
+      "evidence": "explicit game description"
+    },
+    {
+      "id": "the-blues-brothers-jukebox-adventure",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "platformer"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "the-blues-brothers",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "platformer"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "the-curse-of-issyos",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "platformer"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "the-great-adventures-of-nedmapagmahal",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "platformer"
+      ],
+      "evidence": "explicit game description"
+    },
+    {
+      "id": "the-hallway",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "horror"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "the-sims-3-ambitions-ios-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "simulation"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "the-world-ends-with-you-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "rpg"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "theme-manager-ex",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "customization",
+      "after": [
+        "themes"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "thextech",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "platformer"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "thimbleweed-park-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "adventure"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "thrust-shot",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "shooter"
+      ],
+      "evidence": "explicit game description"
+    },
+    {
+      "id": "tile-world-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "puzzle"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "to-pieces",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "shooter"
+      ],
+      "evidence": "explicit game description"
+    },
+    {
+      "id": "toon-rescue-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "puzzle"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "torn",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "platformer",
+        "puzzle"
+      ],
+      "evidence": "explicit game description"
+    },
+    {
+      "id": "touhou-6-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "shooter"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "toziuha-night-dracula-s-revenge-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "metroidvania"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "tricky-towers-endless-race",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "puzzle"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "tropical-zone",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "fps"
+      ],
+      "evidence": "explicit game description"
+    },
+    {
+      "id": "twom-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "survival"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "uae4all",
+      "before_category": "emulators",
+      "before": [
+        "other"
+      ],
+      "category": "emulators",
+      "after": [
+        "commodore"
+      ],
+      "evidence": "emulated platform"
+    },
+    {
+      "id": "ufoai-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "strategy"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "undead-slayer",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "action"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "unreal-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "fps"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "unsighted-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "action"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "ux0-to-sd-clonetool",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "system",
+      "after": [
+        "storage"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "vagachatvita",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "networking",
+      "after": [
+        "ai-assistants"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "valiant-hearts-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "adventure"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "vanillara",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "strategy"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "vanish-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "horror"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "vectorvita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "platformer"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "vicevita",
+      "before_category": "emulators",
+      "before": [
+        "other"
+      ],
+      "category": "emulators",
+      "after": [
+        "commodore"
+      ],
+      "evidence": "emulated platform"
+    },
+    {
+      "id": "vita-account-manager",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "system",
+      "after": [
+        "account"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "vita-backup",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "utilities",
+      "after": [
+        "backup"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "vita-bootanim",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "customization",
+      "after": [
+        "boot-animation"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "vita-calculator",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "utilities",
+      "after": [
+        "calculator"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "vita-drop",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "networking",
+      "after": [
+        "file-sharing"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "vita-first-sight",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "visual-novel"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "vita-flappy-bird",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "casual"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "vita-ftp-client",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "networking",
+      "after": [
+        "ftp"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "vita-hangman---touhou-edition-thhm00001",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "trivia"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "vita-hangman---touhou-edition",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "trivia"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "vita-launcher",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "utilities",
+      "after": [
+        "launcher"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "vita-media-center",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "media",
+      "after": [
+        "video-player"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "vita-media-player-psv",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "media",
+      "after": [
+        "video-player"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "vita-milk",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "visual-novel"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "vita-moonlight",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "networking",
+      "after": [
+        "game-streaming"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "vita-net-check",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "networking",
+      "after": [
+        "network-tools"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "vita-pong",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "arcade"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "vita-ports-scanner",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "networking",
+      "after": [
+        "network-tools"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "vita-reckoning",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "roguelite"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "vita-restart",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "system",
+      "after": [
+        "boot"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "vita-sample-avplayer",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "media",
+      "after": [
+        "video-player"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "vita-savemgr",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "utilities",
+      "after": [
+        "save-manager"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "vita-screen-test",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "system",
+      "after": [
+        "diagnostics"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "vita-smb-client",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "networking",
+      "after": [
+        "file-sharing"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "vita-sokoban",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "puzzle"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "vita-tetromino",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "puzzle"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "vita-timer-vitatimer",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "utilities",
+      "after": [
+        "clock"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "vita-timer",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "utilities",
+      "after": [
+        "clock"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "vita-webdav-client",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "networking",
+      "after": [
+        "file-sharing"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "vitabatteryalarm",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "utilities",
+      "after": [
+        "battery"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "vitacord",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "networking",
+      "after": [
+        "messaging"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "vitadl",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "utilities",
+      "after": [
+        "downloader"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "vitaexhumed",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "fps"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "vitafft-mfft00001",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "media",
+      "after": [
+        "audio"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "vitafft",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "media",
+      "after": [
+        "audio"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "vitaforge",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "utilities",
+      "after": [
+        "homebrew-store"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "vitagraphs",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "utilities",
+      "after": [
+        "calculator"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "vitaident-gui",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "system",
+      "after": [
+        "system-information"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "vitaident",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "system",
+      "after": [
+        "system-information"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "vitaki",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "networking",
+      "after": [
+        "game-streaming"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "vitalbum",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "media",
+      "after": [
+        "image-viewer"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "vitaman",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "arcade"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "vitarebootshutdown",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "system",
+      "after": [
+        "boot"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "vitarps5",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "networking",
+      "after": [
+        "game-streaming"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "vitashell-theme-manager",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "customization",
+      "after": [
+        "themes"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "vitashell",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "utilities",
+      "after": [
+        "file-manager"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "vitasnake",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "arcade"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "vitasph",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "demos",
+      "after": [
+        "physics-demo"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "vitasudoku",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "puzzle"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "vitatester",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "system",
+      "after": [
+        "diagnostics"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "vitavault",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "utilities",
+      "after": [
+        "save-manager"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "vitawave",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "media",
+      "after": [
+        "music-player"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "vitetris",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "puzzle"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "vitout",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "arcade"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "voice-recorder-vita",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "media",
+      "after": [
+        "recorder"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "vopentyrian",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "shooter"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "vpkmirror",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "utilities",
+      "after": [
+        "homebrew-store"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "vx7-vita-fm-synthesizer",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "media",
+      "after": [
+        "audio"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "wargus",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "strategy"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "water-closet",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "puzzle"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "we-are-broken",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "visual-novel"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "where-the-f-ck-did-i-get-these-sunglasses",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "puzzle"
+      ],
+      "evidence": "explicit game description"
+    },
+    {
+      "id": "whitelister",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "system",
+      "after": [
+        "compatibility"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "wild-gunman-remake",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "arcade"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "wiliwili",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "media",
+      "after": [
+        "video-player"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "wipeout-rewrite-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "racing"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "wizard-wizard",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "platformer"
+      ],
+      "evidence": "explicit game description"
+    },
+    {
+      "id": "wolfenstein-rpg-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "rpg"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "wonky-adventures",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "platformer"
+      ],
+      "evidence": "explicit game description"
+    },
+    {
+      "id": "woozyllm",
+      "before_category": "utilities",
+      "before": [
+        "other"
+      ],
+      "category": "networking",
+      "after": [
+        "ai-assistants"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "wordle-sdl",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "puzzle"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "world-of-goo-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "puzzle"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "worminator-3",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "platformer"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "wrecking-wave",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "action"
+      ],
+      "evidence": "explicit game description"
+    },
+    {
+      "id": "x-racer-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "racing"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "x-racer",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "racing"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "zelda-picross-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "puzzle"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "zeldansq",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "adventure"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "zeldaolb",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "adventure"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "zeldaroth",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "adventure"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "zenonia-4-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "rpg"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "zenonia5-psvita-port",
+      "before_category": "emulators",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "rpg"
+      ],
+      "evidence": "explicit application function"
+    },
+    {
+      "id": "zgloom-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "fps"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "zombie-tsunami-vita",
+      "before_category": "ports",
+      "before": [
+        "other"
+      ],
+      "category": "ports",
+      "after": [
+        "casual"
+      ],
+      "evidence": "recognizable title and catalog description"
+    },
+    {
+      "id": "zombiebound-reloaded",
+      "before_category": "games",
+      "before": [
+        "other"
+      ],
+      "category": "games",
+      "after": [
+        "fps"
+      ],
+      "evidence": "recognizable title and catalog description"
+    }
+  ],
+  "manual_review": [
+    {
+      "id": "2ship2harkinian-vita",
+      "category": "ports",
+      "description": "Port of 2ship2harkinian for PSVita."
+    },
+    {
+      "id": "a-maze-planet",
+      "category": "games",
+      "description": "Procedurally generated dungeon crawler for PSVITA."
+    },
+    {
+      "id": "a-super-small-shmup",
+      "category": "games",
+      "description": "Small Galaga type game for PSVITA."
+    },
+    {
+      "id": "activate-vpk",
+      "category": "games",
+      "description": ""
+    },
+    {
+      "id": "adrenaline-bubbles-manager",
+      "category": "games",
+      "description": ""
+    },
+    {
+      "id": "adrenaline",
+      "category": "utilities",
+      "description": "Native ePSP CFW with enhanced features."
+    },
+    {
+      "id": "after-burner-climax-vita",
+      "category": "ports",
+      "description": "Port of After Burner Climax for PSVita."
+    },
+    {
+      "id": "animancer",
+      "category": "ports",
+      "description": "Port of Animancer for PSVITA."
+    },
+    {
+      "id": "applocker",
+      "category": "utilities",
+      "description": "Lock and Unlock your apps quickly and easily"
+    },
+    {
+      "id": "autoplugin-2",
+      "category": "games",
+      "description": ""
+    },
+    {
+      "id": "azahar-emulator-alpha",
+      "category": "emulators",
+      "description": "3DS Emulator from Ps Vita"
+    },
+    {
+      "id": "bad-apple-vita",
+      "category": "utilities",
+      "description": "Bad Apple with monoRLE graphical engine."
+    },
+    {
+      "id": "bartender",
+      "category": "utilities",
+      "description": "Trophy app for homebrews."
+    },
+    {
+      "id": "basilisk-ii",
+      "category": "emulators",
+      "description": "68k Macintosh emulator for PSVITA."
+    },
+    {
+      "id": "behind-every-great-one",
+      "category": "ports",
+      "description": "Port of Behind Every Great One for PSVITA."
+    },
+    {
+      "id": "bikerace-vita",
+      "category": "ports",
+      "description": "A from-scratch C port of Bike Race Pro (Android, 2014) to the PS Vita and PlayStation TV. Contains no game assets."
+    },
+    {
+      "id": "biplanes-revival",
+      "category": "ports",
+      "description": "Port of Biplanes Revival for PSVita."
+    },
+    {
+      "id": "bitbot-runners",
+      "category": "ports",
+      "description": "Runner game for PSVITA."
+    },
+    {
+      "id": "black-sails-curse-of-the-deep",
+      "category": "games",
+      "description": "Swashbuckling arcade pirate combat game."
+    },
+    {
+      "id": "blockamok-remix",
+      "category": "ports",
+      "description": "Enhanced port of Blockamok for PSVita."
+    },
+    {
+      "id": "blue-bayou",
+      "category": "games",
+      "description": "Gameboy styled boss-rush made with GMS2."
+    },
+    {
+      "id": "boiled-corn",
+      "category": "ports",
+      "description": "Short game for PSVita."
+    },
+    {
+      "id": "book-of-the-dead-vita",
+      "category": "ports",
+      "description": "Port of Book of the Dead: Lost Souls for PSVita."
+    },
+    {
+      "id": "bopit",
+      "category": "games",
+      "description": "A simple game of Bop It!"
+    },
+    {
+      "id": "boris-and-the-dark-survival",
+      "category": "games",
+      "description": "Demake of Boris and the Dark Survival."
+    },
+    {
+      "id": "breakveetout-bvo000001",
+      "category": "games",
+      "description": ""
+    },
+    {
+      "id": "brickrace-1990",
+      "category": "games",
+      "description": "Clone of BRICK RACE for PSVITA."
+    },
+    {
+      "id": "brothers-in-arms-hour-of-heroes-vita",
+      "category": "ports",
+      "description": "Brothers In Arms: Hour of Heroes (iOS) port for PS Vita — native Mach-O loader"
+    },
+    {
+      "id": "brucelee-vita",
+      "category": "ports",
+      "description": "Unofficial PS Vita port of Bruce Lee: Dragon Warrior (Android). Loader-only; game data not included."
+    },
+    {
+      "id": "c2-vita",
+      "category": "ports",
+      "description": "C2-Vita runs the original Windows version of the game on a PS Vita. It ships"
+    },
+    {
+      "id": "candy-wrapper-vita",
+      "category": "ports",
+      "description": "Port of Candy Wrapper for PSVITA."
+    },
+    {
+      "id": "cardunlock",
+      "category": "utilities",
+      "description": "MMC swapper utility for PSV Slim/PSTV."
+    },
+    {
+      "id": "cartoon-combatt-flying-circus",
+      "category": "games",
+      "description": "Tight dogfights and strategy map domination for PSVita."
+    },
+    {
+      "id": "catacomb-vita",
+      "category": "ports",
+      "description": "Port of Catacomb II for PSVita."
+    },
+    {
+      "id": "chicken-launcher",
+      "category": "games",
+      "description": "Kitten Cannon clone."
+    },
+    {
+      "id": "chinese-social-credit-test",
+      "category": "games",
+      "description": "Parody game for PSVita."
+    },
+    {
+      "id": "chro-mono-2",
+      "category": "ports",
+      "description": "Port of chro.mono 2 for PSVITA."
+    },
+    {
+      "id": "covid-19-apocalypse",
+      "category": "games",
+      "description": "8 bit style point-and-shoot game."
+    },
+    {
+      "id": "cradle-song-vita",
+      "category": "ports",
+      "description": "Port of Cradle Song for PSVITA."
+    },
+    {
+      "id": "crash-dump-delete",
+      "category": "utilities",
+      "description": "Crashdumps deleter"
+    },
+    {
+      "id": "crazy-cattle-vita",
+      "category": "ports",
+      "description": "Port of the Unity remake of Welcome to Crazy Cattle 3D."
+    },
+    {
+      "id": "crb",
+      "category": "ports",
+      "description": "Cuerpo Rompe Bolas port"
+    },
+    {
+      "id": "creeperdiver",
+      "category": "games",
+      "description": "Navigate a creeper through a cave."
+    },
+    {
+      "id": "crystal-archiver",
+      "category": "utilities",
+      "description": "One click mass archiver for PSM licenses."
+    },
+    {
+      "id": "cspsv",
+      "category": "ports",
+      "description": "Port of CSPSP for PSVita."
+    },
+    {
+      "id": "cup-critters",
+      "category": "games",
+      "description": "Clone of Cup Critters."
+    },
+    {
+      "id": "dark-lands-vita",
+      "category": "ports",
+      "description": "Port of Dark Lands for PSVita."
+    },
+    {
+      "id": "de-shinde",
+      "category": "ports",
+      "description": "Small, linear, slightly creepy horro game."
+    },
+    {
+      "id": "dead-knight",
+      "category": "ports",
+      "description": "Port of Dead Knight: Pocket Edition for PSVITA."
+    },
+    {
+      "id": "defender-ii-vita",
+      "category": "ports",
+      "description": "Port of Defender II for PSVita."
+    },
+    {
+      "id": "destroy-the-dot",
+      "category": "ports",
+      "description": "Port of Destroy The Dot for PSVita."
+    },
+    {
+      "id": "digital-clock-vita",
+      "category": "games",
+      "description": ""
+    },
+    {
+      "id": "diver-down-vita",
+      "category": "ports",
+      "description": "Port of Diver Down for PSVITA."
+    },
+    {
+      "id": "dolmexica-infinite",
+      "category": "emulators",
+      "description": "Multiplatform MUGEN interpreter."
+    },
+    {
+      "id": "dstroy-vita",
+      "category": "ports",
+      "description": "Port of Dstroy for PSVITA."
+    },
+    {
+      "id": "dungeonrush",
+      "category": "ports",
+      "description": "Port of Dungeon Rush for PSVita."
+    },
+    {
+      "id": "dvd-screensaver",
+      "category": "utilities",
+      "description": "DVD logo screensaver app."
+    },
+    {
+      "id": "easy-plugin",
+      "category": "utilities",
+      "description": "Plugins downloader linked to VitaDB."
+    },
+    {
+      "id": "easyrpg-player",
+      "category": "emulators",
+      "description": "RPG Maker 2k/2k3 player."
+    },
+    {
+      "id": "easyswitchvita",
+      "category": "utilities",
+      "description": "Easy config/installer for some plugins"
+    },
+    {
+      "id": "echo-moth",
+      "category": "ports",
+      "description": "Port of Echo Moth for PSVITA."
+    },
+    {
+      "id": "el-enviado",
+      "category": "games",
+      "description": "FMV game for PSVita."
+    },
+    {
+      "id": "el-pollo",
+      "category": "games",
+      "description": "Helicopter clone for PSVITA."
+    },
+    {
+      "id": "electrobench",
+      "category": "demos",
+      "description": "A OpenGL 2.1/3.3 benchmark designed specifically to benchmark old and new PCs."
+    },
+    {
+      "id": "elma-vita",
+      "category": "ports",
+      "description": "A native PlayStation Vita unofficial port of Elasto Mania (2000), built from the source code released by the Elasto Mania Team."
+    },
+    {
+      "id": "enbornx-vita",
+      "category": "ports",
+      "description": "Port of EnbornX for PSVITA."
+    },
+    {
+      "id": "enso-ex-installer",
+      "category": "utilities",
+      "description": "Untethered jailbreak and CFW loader for PlayStation Vita/TV units on firmware 3.65"
+    },
+    {
+      "id": "eqvita",
+      "category": "utilities",
+      "description": "System wide equalizer for PSVita."
+    },
+    {
+      "id": "erre",
+      "category": "ports",
+      "description": "Port of ERRE for PSVITA."
+    },
+    {
+      "id": "everybody-s-bubbles",
+      "category": "ports",
+      "description": "Port of UnityBubbleGame for PSVITA."
+    },
+    {
+      "id": "fadetoblack",
+      "category": "ports",
+      "description": "Fade to Black port for PSVITA."
+    },
+    {
+      "id": "fake-08",
+      "category": "emulators",
+      "description": "Multiplatform Pico 8 player."
+    },
+    {
+      "id": "fallen-knights",
+      "category": "games",
+      "description": "Soulslike game for PSVITA."
+    },
+    {
+      "id": "family-fisticuffs-vita",
+      "category": "ports",
+      "description": "Port of Family Fisticuffs for PSVITA."
+    },
+    {
+      "id": "faraway-space",
+      "category": "ports",
+      "description": "Port of Faraway Space for PSVITA."
+    },
+    {
+      "id": "fast-areas-neon",
+      "category": "ports",
+      "description": "Port of fast-areas NEON for PSVITA."
+    },
+    {
+      "id": "feather-park-vita",
+      "category": "ports",
+      "description": "Port of Feather Park for PSVITA."
+    },
+    {
+      "id": "fire-and-fondness---enhanced-edition",
+      "category": "ports",
+      "description": "Port of Fire and Fondness: Enhanced Edition for PSVITA."
+    },
+    {
+      "id": "fire-and-fondness-2",
+      "category": "ports",
+      "description": "Port of Fire and Fondness 2 for PSVITA."
+    },
+    {
+      "id": "flash-light",
+      "category": "utilities",
+      "description": "Flashlight app for PSVITA."
+    },
+    {
+      "id": "flipper-volcano-vita",
+      "category": "ports",
+      "description": "Port of Flipper Volcano for PSVita."
+    },
+    {
+      "id": "flood-it",
+      "category": "games",
+      "description": "Small game powered by NotEngine."
+    },
+    {
+      "id": "flop-rocket",
+      "category": "ports",
+      "description": "Port of Flop Rocket for PSVITA."
+    },
+    {
+      "id": "fontinstaller",
+      "category": "utilities",
+      "description": "fontRedirect plugin manager."
+    },
+    {
+      "id": "fran-bow---chapter-one-fbch42117",
+      "category": "ports",
+      "description": ""
+    },
+    {
+      "id": "froggy-s-battle-vita",
+      "category": "ports",
+      "description": "Port of Froggy's Battle for PSVita."
+    },
+    {
+      "id": "fryingmaster-frym12345",
+      "category": "games",
+      "description": "Frying game for PSVITA."
+    },
+    {
+      "id": "fryingmaster",
+      "category": "games",
+      "description": "Frying game for PSVITA."
+    },
+    {
+      "id": "funky-smugglers-vita",
+      "category": "ports",
+      "description": "Port of Funky Smugglers for PSVITA."
+    },
+    {
+      "id": "galactic-federation",
+      "category": "games",
+      "description": "Topdown action science fiction RPG."
+    },
+    {
+      "id": "galactic-missile-defense",
+      "category": "ports",
+      "description": "Port of Galactic Missile Defense for PSVITA."
+    },
+    {
+      "id": "game-of-life",
+      "category": "games",
+      "description": "Game of Life clone."
+    },
+    {
+      "id": "game-shrinker",
+      "category": "utilities",
+      "description": "Rip your games to save SD space."
+    },
+    {
+      "id": "garfield-s-wild-ride-vita",
+      "category": "ports",
+      "description": "Port of Garfield's Wild Ride for PSVita."
+    },
+    {
+      "id": "geometrizer",
+      "category": "emulators",
+      "description": "Sega Model 1 emulator for PSVita."
+    },
+    {
+      "id": "get-the-f-off-my-lawn",
+      "category": "ports",
+      "description": "Port of Get the F off my lawn"
+    },
+    {
+      "id": "ghost-of-tsushima-mini-games",
+      "category": "games",
+      "description": "Collection of minigames for PSVITA."
+    },
+    {
+      "id": "girls-are-weird-plus",
+      "category": "games",
+      "description": "Remaster of Girls are Weird for PSVITA."
+    },
+    {
+      "id": "girls-are-weird",
+      "category": "ports",
+      "description": "Remaster of Girls are Weird for PSVITA."
+    },
+    {
+      "id": "gofvita",
+      "category": "ports",
+      "description": "Galaxy on Fire 3D · PS Vita IPA Loader"
+    },
+    {
+      "id": "going-nowhere",
+      "category": "ports",
+      "description": "Port of Going Nowhere for PSVITA."
+    },
+    {
+      "id": "golfing-over-it-with-alva-majo",
+      "category": "ports",
+      "description": "Port of Golfing Over it With Alva Majo for PSVITA."
+    },
+    {
+      "id": "grave",
+      "category": "ports",
+      "description": "Port of Grave for PSVITA/PSTV."
+    },
+    {
+      "id": "gravity-hunters",
+      "category": "games",
+      "description": "Physics-driven artillery space shooter."
+    },
+    {
+      "id": "gridlocke",
+      "category": "ports",
+      "description": "Port of Gridlocke for PSVITA."
+    },
+    {
+      "id": "guardener-vita",
+      "category": "ports",
+      "description": "Port of Guardener for PSVITA."
+    },
+    {
+      "id": "hack-ez-i",
+      "category": "ports",
+      "description": ".hack//ez-i port for PSVita."
+    },
+    {
+      "id": "hackinformer-app",
+      "category": "utilities",
+      "description": "HackInformer redirecter for PSVITA."
+    },
+    {
+      "id": "happy-land",
+      "category": "games",
+      "description": "A game where you must find potatoes."
+    },
+    {
+      "id": "hassey-collection",
+      "category": "ports",
+      "description": "Port of Galcon 2/BREAKFINITY for PSVITA."
+    },
+    {
+      "id": "hbinjector",
+      "category": "utilities",
+      "description": "Inject VitaShell to a system bubble"
+    },
+    {
+      "id": "heart-potato",
+      "category": "games",
+      "description": "Original Game made in 48 hours for Chillenium Game Jam."
+    },
+    {
+      "id": "henkaku-offline-installer",
+      "category": "utilities",
+      "description": "Offline installer for Henkaku."
+    },
+    {
+      "id": "hideko-vita",
+      "category": "ports",
+      "description": "Port of Hideko for PSVita."
+    },
+    {
+      "id": "hike-back-vita",
+      "category": "ports",
+      "description": "Port of HIKE BACK for PSVITA."
+    },
+    {
+      "id": "history-deleter-kana00001",
+      "category": "utilities",
+      "description": "Purge game logs and errors."
+    },
+    {
+      "id": "history-deleter",
+      "category": "utilities",
+      "description": "Purge game logs and errors."
+    },
+    {
+      "id": "hota",
+      "category": "ports",
+      "description": "Heart of the Alien port"
+    },
+    {
+      "id": "hurrican",
+      "category": "ports",
+      "description": "Port of Hurrican for PSVITA."
+    },
+    {
+      "id": "i-am-not-a-murderer",
+      "category": "games",
+      "description": "A short game for PSVITA."
+    },
+    {
+      "id": "i-wanna-reach-the-unity",
+      "category": "ports",
+      "description": "Port of I Wanna Reach The Unity for PSVITA."
+    },
+    {
+      "id": "idu-mode",
+      "category": "utilities",
+      "description": "Enables or disables IDU (Demo) mode"
+    },
+    {
+      "id": "imango",
+      "category": "utilities",
+      "description": "Media player for PSVita."
+    },
+    {
+      "id": "immultiple",
+      "category": "utilities",
+      "description": "Front time tracker for plural systems."
+    },
+    {
+      "id": "italian-plumber-adventures",
+      "category": "ports",
+      "description": "Port of Italian Plumber Adventures for PSVITA."
+    },
+    {
+      "id": "itls-enso",
+      "category": "utilities",
+      "description": "Adds TLS 1.2 to enso enabled devices."
+    },
+    {
+      "id": "jailbreaker-vita",
+      "category": "ports",
+      "description": "Port of the demo of Jailbreaker for PSVITA."
+    },
+    {
+      "id": "javitascript-snake",
+      "category": "ports",
+      "description": "Port of patorjk's JavaScript Snake for PSVITA."
+    },
+    {
+      "id": "jellycar",
+      "category": "games",
+      "description": "2D game with soft body physics."
+    },
+    {
+      "id": "jetman-3d",
+      "category": "games",
+      "description": "Game based on the ZX Spectrum classic Jetpac."
+    },
+    {
+      "id": "jump-jump",
+      "category": "ports",
+      "description": "Jump Jump port for PSVITA."
+    },
+    {
+      "id": "jumpnbump",
+      "category": "ports",
+      "description": "Port of JumpNBump for PSVITA."
+    },
+    {
+      "id": "katzenklein-redux-vita",
+      "category": "ports",
+      "description": "Port of KatzenKlein Redux for PSVita."
+    },
+    {
+      "id": "king-of-machines",
+      "category": "ports",
+      "description": "King of Machines port for PS Vita"
+    },
+    {
+      "id": "la-deuda",
+      "category": "games",
+      "description": "Interactive movie for PSVita."
+    },
+    {
+      "id": "labyrinth-3d",
+      "category": "games",
+      "description": "A first person maze solving game in 3D."
+    },
+    {
+      "id": "lango-vita",
+      "category": "ports",
+      "description": "Port of Lango for PSVITA."
+    },
+    {
+      "id": "lapy-games-collection",
+      "category": "games",
+      "description": "Collection of games made by Lapy."
+    },
+    {
+      "id": "late-shift-vita-lateshift",
+      "category": "ports",
+      "description": "Port of Late Shift for PSVITA."
+    },
+    {
+      "id": "late-shift-vita",
+      "category": "ports",
+      "description": "Port of Late Shift for PSVITA."
+    },
+    {
+      "id": "lcd-color-saturation",
+      "category": "utilities",
+      "description": "Color saturation enhancer for PSV Slim."
+    },
+    {
+      "id": "leap-of-faith",
+      "category": "ports",
+      "description": "Port of Leap of Faith for PSVITA."
+    },
+    {
+      "id": "left-4-dead-2d",
+      "category": "games",
+      "description": "2D demake of Left 4 Dead."
+    },
+    {
+      "id": "let-me-sleep",
+      "category": "ports",
+      "description": "Port of Let me Sleep for PSVITA."
+    },
+    {
+      "id": "log-reset-for-yoyo-loader",
+      "category": "utilities",
+      "description": "Logs purger and launcher for YoYo Loader."
+    },
+    {
+      "id": "lua-game-of-life",
+      "category": "games",
+      "description": "Game of Life clone."
+    },
+    {
+      "id": "maidumptool",
+      "category": "utilities",
+      "description": "Decrypts content and installs decrypted content to the system."
+    },
+    {
+      "id": "marmaladeboy_lcd",
+      "category": "ports",
+      "description": "Clone of MarmeladeBoy LCD console for PSVITA."
+    },
+    {
+      "id": "maximilien-adventure",
+      "category": "ports",
+      "description": "Port of Parkour Labs for PSVITA."
+    },
+    {
+      "id": "mcdonalds-ecdp-keygen",
+      "category": "games",
+      "description": ""
+    },
+    {
+      "id": "mcpixel-3-vita",
+      "category": "ports",
+      "description": "Port of McPixel 3 for PSVITA."
+    },
+    {
+      "id": "media-importer",
+      "category": "utilities",
+      "description": "Import multimedia contents to official apps."
+    },
+    {
+      "id": "memorygame",
+      "category": "games",
+      "description": "Brain training game for PSVITA."
+    },
+    {
+      "id": "meritous",
+      "category": "ports",
+      "description": "Port of meritous for PSVITA."
+    },
+    {
+      "id": "methane",
+      "category": "ports",
+      "description": "Super Methane Brothers for the Vita."
+    },
+    {
+      "id": "microchip",
+      "category": "emulators",
+      "description": "CHIP-8/SCHIP-8 Emulator."
+    },
+    {
+      "id": "mighty-mike-vita",
+      "category": "ports",
+      "description": "Port of Mighty Mike for PSVITA."
+    },
+    {
+      "id": "miku-vu",
+      "category": "utilities",
+      "description": "Hatsune Miku random image viewer."
+    },
+    {
+      "id": "minerdigdeep-vita",
+      "category": "ports",
+      "description": "Unofficial PS Vita port of Miner Dig Deep (XBLIG). Bring your own game file."
+    },
+    {
+      "id": "miniretroxmb",
+      "category": "utilities",
+      "description": "RetroArch theme editor for PSVita."
+    },
+    {
+      "id": "minotaur",
+      "category": "games",
+      "description": "Tense game of Cat and Mouse."
+    },
+    {
+      "id": "mirror",
+      "category": "games",
+      "description": "Abstract game for PSVITA."
+    },
+    {
+      "id": "mkrandom",
+      "category": "utilities",
+      "description": "Mario Kart races generator."
+    },
+    {
+      "id": "mltactivator",
+      "category": "utilities",
+      "description": "Offline Vita activator."
+    },
+    {
+      "id": "mobility",
+      "category": "ports",
+      "description": "Port of Mobility! for PSVITA."
+    },
+    {
+      "id": "my-shut-in-demon-port",
+      "category": "ports",
+      "description": ""
+    },
+    {
+      "id": "nanosaur-2-vita",
+      "category": "ports",
+      "description": "Port of Nanosaur 2 for PSVITA."
+    },
+    {
+      "id": "nanosaur-vita",
+      "category": "ports",
+      "description": "Port of Nanosaur for PSVITA."
+    },
+    {
+      "id": "nanospeed-gamer",
+      "category": "games",
+      "description": "Endless running game for PSVITA."
+    },
+    {
+      "id": "naught-2-vita",
+      "category": "ports",
+      "description": "Port of Naught 2 for PSVita."
+    },
+    {
+      "id": "naught-vita",
+      "category": "ports",
+      "description": "Port of Naught for PSVita."
+    },
+    {
+      "id": "neverball-vita",
+      "category": "ports",
+      "description": "Port of Neverball for PSVITA/PSTV."
+    },
+    {
+      "id": "nextbot-for-psvita",
+      "category": "games",
+      "description": "Clone of Garrys Mod's Nextbot for PSVITA."
+    },
+    {
+      "id": "no-more-dungeons",
+      "category": "games",
+      "description": "Dungeon crawler for PSVITA."
+    },
+    {
+      "id": "nosleep",
+      "category": "plugins",
+      "description": "Disable automatic standby."
+    },
+    {
+      "id": "onscripter-jh-psvita",
+      "category": "emulators",
+      "description": "Port of ONScripter-jh for PSVITA."
+    },
+    {
+      "id": "onscripter-vita",
+      "category": "emulators",
+      "description": "Port of ONScripter for PSVITA."
+    },
+    {
+      "id": "onslaught-arena",
+      "category": "ports",
+      "description": "Port of Onslaught Arena for PSVITA."
+    },
+    {
+      "id": "openbor",
+      "category": "emulators",
+      "description": "Fighting game engine."
+    },
+    {
+      "id": "opentitus",
+      "category": "ports",
+      "description": "Titus port for PSVITA."
+    },
+    {
+      "id": "openvitaliero",
+      "category": "ports",
+      "description": "Port of OpenLiero for PSVita."
+    },
+    {
+      "id": "ottomatic-vita",
+      "category": "ports",
+      "description": "Port of Otto Matic for PSVita."
+    },
+    {
+      "id": "overcome-lapy10004",
+      "category": "games",
+      "description": "Snake-like 3D game."
+    },
+    {
+      "id": "overcome",
+      "category": "games",
+      "description": "Snake-like 3D game."
+    },
+    {
+      "id": "pancomos",
+      "category": "ports",
+      "description": "Port of PanComOS for PSVITA."
+    },
+    {
+      "id": "paper-train-reloaded-vita",
+      "category": "ports",
+      "description": "Port of Paper Train Reloaded for PSVita."
+    },
+    {
+      "id": "paper-train-rush-vita",
+      "category": "ports",
+      "description": "Port of Paper Train: Rush for PSVita."
+    },
+    {
+      "id": "parental-control-bypass",
+      "category": "utilities",
+      "description": "Reset a forgotten parental control password."
+    },
+    {
+      "id": "parkour-labs",
+      "category": "ports",
+      "description": "Port of Parkour Labs for PSVITA."
+    },
+    {
+      "id": "pickr-vita",
+      "category": "ports",
+      "description": "Port of Pickr3ds for PSVITA."
+    },
+    {
+      "id": "pkgi",
+      "category": "utilities",
+      "description": "Download and install .pkg files."
+    },
+    {
+      "id": "pkginstaller-launcher",
+      "category": "utilities",
+      "description": "Package Installer partition changer."
+    },
+    {
+      "id": "pkgj",
+      "category": "utilities",
+      "description": "PKG downloader/installer that downloads and unpacks PKG files directly on the Vita, together with NoNpDrm/NoPsmDrm fake licenses. Supports PS Vita, PSP and PSX content."
+    },
+    {
+      "id": "plugins-manager",
+      "category": "utilities",
+      "description": "Plugin manager for PSVITA."
+    },
+    {
+      "id": "plumbersdontwearties-sdl-vita",
+      "category": "ports",
+      "description": "Port of Plumbers Don't Wear Ties for PSVITA."
+    },
+    {
+      "id": "pnglive",
+      "category": "utilities",
+      "description": "Turn your PSVita into a PNGtuber."
+    },
+    {
+      "id": "pony-island",
+      "category": "ports",
+      "description": "Port of Pony Island for PSVITA."
+    },
+    {
+      "id": "procedural-planets",
+      "category": "games",
+      "description": "Procedural planets generator."
+    },
+    {
+      "id": "ps4linkcontrols-gui",
+      "category": "utilities",
+      "description": "GUI for ps4linkcontrols plugin."
+    },
+    {
+      "id": "psee-demo",
+      "category": "games",
+      "description": "Solve physics puzzles and help a mystical creature escape in world of Psee."
+    },
+    {
+      "id": "psm-manager",
+      "category": "utilities",
+      "description": "Bypass PSN for PSM titles."
+    },
+    {
+      "id": "psp-homebrew-browser",
+      "category": "utilities",
+      "description": "PSP homebrews downloader."
+    },
+    {
+      "id": "psp2-batteryfixer",
+      "category": "utilities",
+      "description": "Battery issues fixer for PSVITA."
+    },
+    {
+      "id": "psv-cleaner",
+      "category": "games",
+      "description": ""
+    },
+    {
+      "id": "psv-idps-dumper",
+      "category": "utilities",
+      "description": "IDPS Dumper for PSVITA."
+    },
+    {
+      "id": "psvibe",
+      "category": "utilities",
+      "description": "Controller vibrator for PSTV."
+    },
+    {
+      "id": "punch-club-vita",
+      "category": "ports",
+      "description": "Port of Punch Club for PSVita."
+    },
+    {
+      "id": "pup-extractor",
+      "category": "utilities",
+      "description": "Extract PSVITA .PUP firmware updates."
+    },
+    {
+      "id": "quicklaunch-installer",
+      "category": "utilities",
+      "description": "Customizer for Quick Menu shortcuts."
+    },
+    {
+      "id": "ratchet-clankclonevita",
+      "category": "ports",
+      "description": "Native PS Vita port of Ratchet & Clank: Clone Home (unreleased J2ME prototype): vita2d, SceCtrl, SDL2_mixer. Not an emulator; bring your own RP1-RP3 game data."
+    },
+    {
+      "id": "reaction-station",
+      "category": "games",
+      "description": "Generator and player for QTE games."
+    },
+    {
+      "id": "real-time-racing-manager-vita",
+      "category": "ports",
+      "description": "Port of Real-Time Racing Manager for PSVITA."
+    },
+    {
+      "id": "real-waiting-simulator",
+      "category": "games",
+      "description": "Simple graphics, realistic simulation!"
+    },
+    {
+      "id": "red-runner",
+      "category": "ports",
+      "description": "Port of Red Runner for PSVITA."
+    },
+    {
+      "id": "red-space-vita",
+      "category": "ports",
+      "description": "Port of Red Space Remastered for PSVita."
+    },
+    {
+      "id": "redriver2",
+      "category": "ports",
+      "description": "Port of REDRIVER2 for PSVITA."
+    },
+    {
+      "id": "registry-profiler",
+      "category": "utilities",
+      "description": "Registry editor for PSVITA."
+    },
+    {
+      "id": "registryeditor-mod",
+      "category": "utilities",
+      "description": "Modified version of Registry Editor."
+    },
+    {
+      "id": "relic-looter-vita",
+      "category": "ports",
+      "description": "Port of Relic Looter for PSVita."
+    },
+    {
+      "id": "relink",
+      "category": "utilities",
+      "description": "Online ID changer for PSVITA."
+    },
+    {
+      "id": "resolutiion-vita",
+      "category": "ports",
+      "description": "Port of RESOLUTIION for PSVita."
+    },
+    {
+      "id": "resurgent-resurgent",
+      "category": "ports",
+      "description": "Resurgent port for PSVITA."
+    },
+    {
+      "id": "resurgent",
+      "category": "ports",
+      "description": "Port of Resurgent for PSVITA."
+    },
+    {
+      "id": "road-of-mailhem",
+      "category": "games",
+      "description": "PSX style parkour runner through a zombie wasteland."
+    },
+    {
+      "id": "rocket-cars-vita",
+      "category": "games",
+      "description": "Clone of Rocket League for PSVITA."
+    },
+    {
+      "id": "rocky-castle-2-vita",
+      "category": "ports",
+      "description": "Port of Rocky Castle 2 for PSVita."
+    },
+    {
+      "id": "rocky-castle-vita",
+      "category": "ports",
+      "description": "Port of Rocky Castle for PSVita."
+    },
+    {
+      "id": "rolling-down-vita",
+      "category": "ports",
+      "description": "Port of Rolling Down: Emoji Adventure for PSVita."
+    },
+    {
+      "id": "rollypoly",
+      "category": "games",
+      "description": "Marble Madness like game for PSVITA."
+    },
+    {
+      "id": "roulette-strategy-simulator-vita",
+      "category": "utilities",
+      "description": "Roulette simulator for PSVITA."
+    },
+    {
+      "id": "rubik-s-cube-solver",
+      "category": "utilities",
+      "description": "App that solves Rubik's cubes."
+    },
+    {
+      "id": "runfromreality",
+      "category": "ports",
+      "description": "Port of Run From Reality."
+    },
+    {
+      "id": "save-the-scene",
+      "category": "games",
+      "description": "Missile command style game."
+    },
+    {
+      "id": "sculptor-vita",
+      "category": "ports",
+      "description": "Port of Sculptor for PSVITA."
+    },
+    {
+      "id": "scummvm",
+      "category": "emulators",
+      "description": "Maniac Mansion Virtual Machine emulator."
+    },
+    {
+      "id": "sdl-sopwith-vita",
+      "category": "ports",
+      "description": "Port of Sopwith for PSVita."
+    },
+    {
+      "id": "server-room-simulator",
+      "category": "games",
+      "description": "Put out fires in a server room."
+    },
+    {
+      "id": "sf1mr-vita",
+      "category": "ports",
+      "description": "Port of SF1MR for PSVITA."
+    },
+    {
+      "id": "shark-shark",
+      "category": "games",
+      "description": "Re-creation of Shark! Shark! for PSVITA."
+    },
+    {
+      "id": "sharkf00d",
+      "category": "utilities",
+      "description": "SceShaccCg extractor and decrypter."
+    },
+    {
+      "id": "silly-tower",
+      "category": "games",
+      "description": "Physics based tower builder game."
+    },
+    {
+      "id": "smash-rush-vita",
+      "category": "ports",
+      "description": "Port of Smash Rush for PSVITA."
+    },
+    {
+      "id": "smb2se-vita",
+      "category": "ports",
+      "description": "Port of Super Monkey Ball 2: Sakura Edition for PSVITA."
+    },
+    {
+      "id": "solstice",
+      "category": "ports",
+      "description": "Port of Solstice for PSVITA."
+    },
+    {
+      "id": "sonic-the-hedgehog-run",
+      "category": "games",
+      "description": "Fanmade Sonic game for PSVITA."
+    },
+    {
+      "id": "sonic-vitality",
+      "category": "games",
+      "description": "Sonic fanmade game."
+    },
+    {
+      "id": "sorcerer-s-job-vita",
+      "category": "ports",
+      "description": "Port of This is not a sorcerer's job for PSVITA."
+    },
+    {
+      "id": "squid-game",
+      "category": "games",
+      "description": "A challenge based game inspired by the hit Netflix show."
+    },
+    {
+      "id": "starcatcher",
+      "category": "ports",
+      "description": "Port of Starcatcher for PSVITA."
+    },
+    {
+      "id": "starfield-vita",
+      "category": "games",
+      "description": "Simple endless game for the PS Vita. Runs on Lua Player Plus Vita"
+    },
+    {
+      "id": "stemloader",
+      "category": "utilities",
+      "description": "Load SELF files from MMC."
+    },
+    {
+      "id": "stock-app-remover",
+      "category": "utilities",
+      "description": "Quick and easy way to remove/hide stock apps."
+    },
+    {
+      "id": "super-dungeon-delta",
+      "category": "ports",
+      "description": "Super Dungeon Delta port for PSVITA."
+    },
+    {
+      "id": "super-hexagon-vita",
+      "category": "ports",
+      "description": "Port of Super Hexagon for PSVita."
+    },
+    {
+      "id": "super-mega-runners-vita",
+      "category": "ports",
+      "description": "Port of Super Mega Runners for PSVita."
+    },
+    {
+      "id": "superfluous-returnz-vita",
+      "category": "ports",
+      "description": "Port of Superfluous Returnz for PSVITA."
+    },
+    {
+      "id": "supermariowar",
+      "category": "ports",
+      "description": "Port of Super Mario War for PSVITA."
+    },
+    {
+      "id": "switch-sd2vita",
+      "category": "utilities",
+      "description": "SD2Vita drivers manager."
+    },
+    {
+      "id": "switch-to-pstv",
+      "category": "utilities",
+      "description": "Helper for MiniVitaTV plugin."
+    },
+    {
+      "id": "switchkaku",
+      "category": "utilities",
+      "description": "Updated version of SwitchKaKu."
+    },
+    {
+      "id": "systemcheckenabled-actpsvita",
+      "category": "utilities",
+      "description": "Check if the console is enabled."
+    },
+    {
+      "id": "systemcheckenabled",
+      "category": "ports",
+      "description": "Port of System Shock for PSVITA."
+    },
+    {
+      "id": "tamatool-vita",
+      "category": "emulators",
+      "description": "Vita port of Tamatool, a Tamagotchi emulator."
+    },
+    {
+      "id": "techmaniac-thpg",
+      "category": "ports",
+      "description": "Port of Techmaniac for PSVITA."
+    },
+    {
+      "id": "the-call",
+      "category": "ports",
+      "description": "Port of The Call for PSVITA."
+    },
+    {
+      "id": "the-legend-of-edgar",
+      "category": "ports",
+      "description": "Port of The Legend of Edgar for PSVITA."
+    },
+    {
+      "id": "the-legend-of-lumina-vita",
+      "category": "ports",
+      "description": "Port of The Legend of Lumina for PSVITA."
+    },
+    {
+      "id": "the-orange-sunflower",
+      "category": "games",
+      "description": "Avoid to be hit game."
+    },
+    {
+      "id": "tie-vita",
+      "category": "ports",
+      "description": "Port of TIE for PSVita."
+    },
+    {
+      "id": "top-classic-plaigarized",
+      "category": "games",
+      "description": "Labyrinth game for PSVITA."
+    },
+    {
+      "id": "trainslive---london",
+      "category": "utilities",
+      "description": "Realtime London trains tracker app."
+    },
+    {
+      "id": "treasure-chasers",
+      "category": "games",
+      "description": "Pirate-themed precodural game."
+    },
+    {
+      "id": "trifle-psychotic",
+      "category": "ports",
+      "description": "Port of Trifle Psychotic for PSVITA."
+    },
+    {
+      "id": "trophaxse",
+      "category": "utilities",
+      "description": "Unlock trophies from the PSVITA itself."
+    },
+    {
+      "id": "trophy-dumper",
+      "category": "utilities",
+      "description": "Decrypt and encrypt trophy data files."
+    },
+    {
+      "id": "umario-vita",
+      "category": "ports",
+      "description": "Port of uMario for PSVITA."
+    },
+    {
+      "id": "umario",
+      "category": "ports",
+      "description": "Port of uMario for PSVITA."
+    },
+    {
+      "id": "untitled50-vita",
+      "category": "ports",
+      "description": "Port of UNTITLED50 for PSVita."
+    },
+    {
+      "id": "uqm-vita",
+      "category": "ports",
+      "description": "Port of Ur-Quan Masters for PSVITA."
+    },
+    {
+      "id": "uricaller",
+      "category": "utilities",
+      "description": "Utility to call URIs."
+    },
+    {
+      "id": "very-obscure-souls",
+      "category": "games",
+      "description": "Dungeon crawler game for PSVITA."
+    },
+    {
+      "id": "virtual-gc",
+      "category": "utilities",
+      "description": "Gamecard dumper/emulator for PSVITA."
+    },
+    {
+      "id": "vita-activator",
+      "category": "utilities",
+      "description": "Activate your PSVITA."
+    },
+    {
+      "id": "vita-chain",
+      "category": "games",
+      "description": "Chain reaction game for PSVITA."
+    },
+    {
+      "id": "vita-deck",
+      "category": "utilities",
+      "description": "Stream Deck client for PSVita."
+    },
+    {
+      "id": "vita-hardware-test",
+      "category": "utilities",
+      "description": "Hardware tester for PSVITA."
+    },
+    {
+      "id": "vita-kohana",
+      "category": "ports",
+      "description": "Port of Kohana for PSVITA."
+    },
+    {
+      "id": "vita-mhdh",
+      "category": "ports",
+      "description": "Port of Monster Hunter Dynamic Hunting for PSVita."
+    },
+    {
+      "id": "vita-noautoavls",
+      "category": "utilities",
+      "description": "Disable Auto AVLS feature."
+    },
+    {
+      "id": "vita-object-loader",
+      "category": "utilities",
+      "description": "3D Model Viewer for PSVITA."
+    },
+    {
+      "id": "vita-sketch",
+      "category": "utilities",
+      "description": "Etch a Sketch recreation for PSVita."
+    },
+    {
+      "id": "vita-stacks",
+      "category": "games",
+      "description": "Tower building game for PSVITA."
+    },
+    {
+      "id": "vita-turbo-vpn",
+      "category": "plugins",
+      "description": "A VPN client for the whole PS Vita: every app and game through your own tunnel server (taiHEN plugin and app, firmware 3.60-3.74)"
+    },
+    {
+      "id": "vita-virtualkeyboard",
+      "category": "utilities",
+      "description": "Turn your PSVita into a USB keyboard."
+    },
+    {
+      "id": "vita-webradios",
+      "category": "utilities",
+      "description": "Internet radio player for PSVita."
+    },
+    {
+      "id": "vitabright-lut-editor",
+      "category": "utilities",
+      "description": "Companion app for vitabright plugin."
+    },
+    {
+      "id": "vitabrot",
+      "category": "utilities",
+      "description": "Mandelbrot/Julia set explorer."
+    },
+    {
+      "id": "vitacam",
+      "category": "networking",
+      "description": "VitaCam turns your PlayStation Vita into a wireless webcam for your PC (OBS Studio, Discord, web browsers)."
+    },
+    {
+      "id": "vitacid",
+      "category": "utilities",
+      "description": "Gets your Vita's CID."
+    },
+    {
+      "id": "vitadeploy",
+      "category": "utilities",
+      "description": "Toolbox that makes homebrewing the PSVITA easier."
+    },
+    {
+      "id": "vitaforecast",
+      "category": "utilities",
+      "description": "Weather application for PSVITA."
+    },
+    {
+      "id": "vitagrafix-configurator",
+      "category": "utilities",
+      "description": "GUI for VitaGrafix configuration."
+    },
+    {
+      "id": "vitahot",
+      "category": "games",
+      "description": "Clone of SUPERHOT for PSVITA."
+    },
+    {
+      "id": "vitaimmich",
+      "category": "utilities",
+      "description": "Immich client for PSVita."
+    },
+    {
+      "id": "vitamaps",
+      "category": "utilities",
+      "description": "Native GPU-rendered map viewer and 3D cache atlas for PlayStation Vita, built with VitaSDK, vita2d, and vita-http"
+    },
+    {
+      "id": "vitamin",
+      "category": "utilities",
+      "description": "Content decrypting tool."
+    },
+    {
+      "id": "vitamon-go",
+      "category": "games",
+      "description": "Pokemon Go clone for PSVITA."
+    },
+    {
+      "id": "vitanks",
+      "category": "games",
+      "description": "Topside fighter game with tanks."
+    },
+    {
+      "id": "vitaoxipad",
+      "category": "utilities",
+      "description": "App to use your PSVita as a PC controller."
+    },
+    {
+      "id": "vitapad",
+      "category": "utilities",
+      "description": "Use your PSVITA as a PC controller."
+    },
+    {
+      "id": "vitapluginsmanager",
+      "category": "utilities",
+      "description": "Plugins manager for PSVITA."
+    },
+    {
+      "id": "vitarw",
+      "category": "utilities",
+      "description": "Sets Read-Only partitions to Read-Write"
+    },
+    {
+      "id": "vitascreenflasher",
+      "category": "utilities",
+      "description": "Screen flasher for PSVITA."
+    },
+    {
+      "id": "vitassh",
+      "category": "utilities",
+      "description": "SSH client for PSVita."
+    },
+    {
+      "id": "vitatoolbox",
+      "category": "utilities",
+      "description": "Swiss army knife of the Vita. Delete history, swap X/O, etc."
+    },
+    {
+      "id": "vitawanted",
+      "category": "games",
+      "description": "Wanted! clone from SM64DS."
+    },
+    {
+      "id": "vitohlyad",
+      "category": "utilities",
+      "description": "Ukrainian OS localization installer."
+    },
+    {
+      "id": "vsoi",
+      "category": "utilities",
+      "description": "Replace Near bubble with VitaShell"
+    },
+    {
+      "id": "wheel-of-the-year",
+      "category": "games",
+      "description": ""
+    },
+    {
+      "id": "wiiero",
+      "category": "ports",
+      "description": "Wiiero port for PSTV."
+    },
+    {
+      "id": "worlds-hardest-game-vita",
+      "category": "games",
+      "description": "Clone of World's Hardest Game for PSVITA."
+    },
+    {
+      "id": "xump",
+      "category": "games",
+      "description": "Multiplatfform puzzler game."
+    },
+    {
+      "id": "yamt",
+      "category": "utilities",
+      "description": "SD2Vita driver installer"
+    },
+    {
+      "id": "yardlings-vita",
+      "category": "ports",
+      "description": "Port of Yardlings for PSVita."
+    },
+    {
+      "id": "yoyo-loader-vita",
+      "category": "emulators",
+      "description": "Game Maker Studio games loader."
+    },
+    {
+      "id": "z2",
+      "category": "games",
+      "description": "A game inspired by Geometry Dash wave gamemode."
+    },
+    {
+      "id": "zato-vita",
+      "category": "ports",
+      "description": "Port of Z.A.T.O for PSVita."
+    },
+    {
+      "id": "zelda3t",
+      "category": "ports",
+      "description": "Port of Zelda3T for PSVITA."
+    },
+    {
+      "id": "zen-and-the-art-of-transhumanism",
+      "category": "ports",
+      "description": "Port of Zen and the Art of Transhumanism."
+    },
+    {
+      "id": "zik-zak-vita",
+      "category": "ports",
+      "description": "Port of Zik-Zak for PSVITA."
+    },
+    {
+      "id": "zxvita",
+      "category": "emulators",
+      "description": "ZX Spectrum 48k emulator."
+    }
+  ]
+}

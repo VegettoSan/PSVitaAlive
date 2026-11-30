@@ -8,9 +8,9 @@
     "deltaclock",
     "kanadeengel"
   ],
-  "cid": "utilities",
+  "cid": "system",
   "sids": [
-    "other"
+    "system-manager"
   ],
   "v": "v2.0",
   "vd": "2016-12-31",

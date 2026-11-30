@@ -7,9 +7,9 @@
   "aids": [
     "lupo511"
   ],
-  "cid": "utilities",
+  "cid": "system",
   "sids": [
-    "other"
+    "storage"
   ],
   "v": "v.0.02",
   "vd": "2016-10-26",

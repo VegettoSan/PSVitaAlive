@@ -7,9 +7,9 @@
   "aids": [
     "arkanite"
   ],
-  "cid": "utilities",
+  "cid": "media",
   "sids": [
-    "other"
+    "video-player"
   ],
   "v": "v.0.01a",
   "vd": "2018-02-27",

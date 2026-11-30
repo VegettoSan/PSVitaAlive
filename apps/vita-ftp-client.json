@@ -7,9 +7,9 @@
   "aids": [
     "cy33hc"
   ],
-  "cid": "utilities",
+  "cid": "networking",
   "sids": [
-    "other"
+    "ftp"
   ],
   "v": "v.1.52",
   "vd": "2022-12-15",

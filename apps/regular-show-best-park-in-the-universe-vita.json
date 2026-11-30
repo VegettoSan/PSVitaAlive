@@ -9,7 +9,7 @@
   ],
   "cid": "ports",
   "sids": [
-    "other"
+    "action"
   ],
   "req": "- Install kubridge (https://github.com/TheOfficialFloW/kubridge) and libshacccg.suprx (ShaRKBR33D (https://github.com/Rinnegatamante/ShaRKBR33D) can install it).\n- Obtain your own Android 1.2.1 / versionCode 16 game files. Download this repository, create a data folder inside it, and place these files there:\n- Copy all four files into ux0:data/bestpark/ on your Vita and launch the game.",
   "st": "Archive",

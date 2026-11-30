@@ -9,7 +9,9 @@
   ],
   "cid": "emulators",
   "sids": [
-    "other"
+    "game-boy-advance",
+    "game-boy",
+    "game-boy-color"
   ],
   "v": "2.1.6",
   "vd": "2026-08-21",

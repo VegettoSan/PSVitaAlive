@@ -7,9 +7,9 @@
   "aids": [
     "luck"
   ],
-  "cid": "utilities",
+  "cid": "system",
   "sids": [
-    "other"
+    "boot"
   ],
   "v": "v.1.1",
   "vd": "2016-11-03",

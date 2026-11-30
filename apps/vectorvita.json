@@ -9,7 +9,7 @@
   ],
   "cid": "ports",
   "sids": [
-    "other"
+    "platformer"
   ],
   "req": "- Install VectorVita.vpk with VitaShell. You also need kubridge and libshacccg.suprx.\n- Copy everything inside the assets/ folder of your own Vector APK to ux0:data/vector/.\n- A PS Vita or PS TV with HENkaku/Ensō.\n- kubridge (https://github.com/TheOfficialFloW/kubridge/releases) installed as a kernel plugin.\n- libshacccg.suprx extracted to ur0:data/ with ShaRKBR33D (https://github.com/Rinnegatamante/ShaRKBR33D/releases).\n- Copy everything inside its assets/ folder to ux0:data/vector/ on your Vita.\n- Afterwards the file ux0:data/vector/Vector.s3e must exist.",
   "st": "Archive",

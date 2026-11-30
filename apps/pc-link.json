@@ -7,9 +7,9 @@
   "aids": [
     "arkanite"
   ],
-  "cid": "utilities",
+  "cid": "networking",
   "sids": [
-    "other"
+    "remote-desktop"
   ],
   "v": "v.0.8b",
   "vd": "2017-12-24",

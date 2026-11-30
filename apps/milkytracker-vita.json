@@ -7,9 +7,9 @@
   "aids": [
     "morc"
   ],
-  "cid": "ports",
+  "cid": "media",
   "sids": [
-    "other"
+    "audio"
   ],
   "v": "v.1.03",
   "vd": "2023-06-19",

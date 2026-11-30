@@ -7,9 +7,9 @@
   "aids": [
     "sonicmastr"
   ],
-  "cid": "utilities",
+  "cid": "media",
   "sids": [
-    "other"
+    "video-player"
   ],
   "v": "v.1.01",
   "vd": "2021-04-09",

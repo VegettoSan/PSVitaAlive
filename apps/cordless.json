@@ -8,9 +8,9 @@
     "bren",
     "harommel-rabbid"
   ],
-  "cid": "utilities",
+  "cid": "networking",
   "sids": [
-    "other"
+    "messaging"
   ],
   "v": "v.1.0.0",
   "vd": "2026-08-20",

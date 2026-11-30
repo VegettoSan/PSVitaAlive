@@ -7,9 +7,9 @@
   "aids": [
     "kankertje"
   ],
-  "cid": "utilities",
+  "cid": "system",
   "sids": [
-    "other"
+    "compatibility"
   ],
   "v": "v.1.1",
   "vd": "2016-07-30",

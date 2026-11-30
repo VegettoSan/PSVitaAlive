@@ -7,9 +7,9 @@
   "aids": [
     "joel16"
   ],
-  "cid": "utilities",
+  "cid": "system",
   "sids": [
-    "other"
+    "system-information"
   ],
   "v": "v.0.7.4",
   "vd": "2017-10-17",

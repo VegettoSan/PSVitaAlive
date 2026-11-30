@@ -7,9 +7,9 @@
   "aids": [
     "pendor"
   ],
-  "cid": "utilities",
+  "cid": "system",
   "sids": [
-    "other"
+    "account"
   ],
   "v": "v.2.4",
   "vd": "2016-09-18",

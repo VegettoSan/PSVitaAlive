@@ -1476,9 +1476,9 @@
     "aids": [
       "josephinoo"
     ],
-    "cid": "utilities",
+    "cid": "networking",
     "sids": [
-      "other"
+      "game-streaming"
     ],
     "v": "0.3.5",
     "vd": "2026-11-26",
@@ -1633,7 +1633,7 @@
     ],
     "cid": "utilities",
     "sids": [
-      "other"
+      "homebrew-store"
     ],
     "v": "0.1.15",
     "vd": "2026-11-25",
@@ -3202,9 +3202,9 @@
     "aids": [
       "dragonflylee"
     ],
-    "cid": "utilities",
+    "cid": "media",
     "sids": [
-      "other"
+      "streaming"
     ],
     "v": "0.9.6",
     "vd": "2026-11-21",
@@ -3705,7 +3705,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "simulation"
     ],
     "req": "- Extract the required game data files into ux0:data/sims3ambitions/ as detailed in the README.\n- Copy the game files to ux0:data/sims3ambitions/, for example with tools/deploy_data.py over FTP (VitaShell):\n- The original IPA and any extracted game files stay local. They are git-ignored (.ipa, .app/, game_app, ux0_data/, rebase.bin).\n- This software does NOT contain original game code, binaries, copyrighted graphics, or game assets. The authors do not promote or condone piracy in any way. To play, you must provide your own legally obtained copy of the game, as a decrypted iOS IPA (cryptid 0).\n- > Game files are never distributed. You always need your own legally obtained copy of the game.",
     "st": "Archive",
@@ -3866,9 +3866,9 @@
     "aids": [
       "thcolin"
     ],
-    "cid": "utilities",
+    "cid": "media",
     "sids": [
-      "other"
+      "streaming"
     ],
     "v": "1.5.0",
     "vd": "2026-11-19",
@@ -4383,7 +4383,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "puzzle"
     ],
     "v": "26.11",
     "vd": "2026-11-18",
@@ -4732,9 +4732,9 @@
     "aids": [
       "metalsyntax"
     ],
-    "cid": "emulators",
+    "cid": "ports",
     "sids": [
-      "other"
+      "rpg"
     ],
     "req": "- Enso 3.60/3.65, kubridge.skprx in ur0:tai/config.txt (KERNEL), libshacccg.suprx in ur0:data/ (ShaRKBR33D).\n- Game Files: a decrypted Zenonia 5 1.1.3 IPA (cryptid 0). On a PC with Python 3 (+ capstone) and ffmpeg, clone this repo, extract Payload/Zenonia5.app/ and run:\n- Copy to the Vita (ux0:data/zenonia5ios/), plus extras/controls.txt:\n- This software does NOT contain original game code, binaries, copyrighted graphics, or game assets. The authors do not promote or condone piracy in any way. To play, you must provide your own legally obtained, decrypted copy of the iOS .ipa.\n- > Game files are never distributed. You always need your own legally obtained copy of the game.",
     "st": "Archive",
@@ -4827,9 +4827,9 @@
       "d3m3vilurr",
       "shadowprince"
     ],
-    "cid": "utilities",
+    "cid": "networking",
     "sids": [
-      "other"
+      "game-streaming"
     ],
     "v": "1.0.0",
     "vd": "2026-11-17",
@@ -6805,7 +6805,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "rpg"
     ],
     "v": "0.84",
     "vd": "2026-11-11",
@@ -7371,7 +7371,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "racing"
     ],
     "req": "- libshacccg.suprx in ur0:data/ (extract it with ShaRKBR33D (https://github.com/OsirizX/ShaRKBR33D)).\n- Copy the staged data to ux0:data/ferrarigt/, for example with python3 -I tools/deploy_data.py (FTP to VitaShell).\n- This software does NOT contain original game code, binaries, copyrighted graphics, or game assets. The authors do not promote or condone piracy in any way. To play, you must provide your own legally obtained, decrypted copy of the iOS .ipa.\n- > Game files are never distributed. You always need your own legally obtained copy of the game.",
     "st": "Archive",
@@ -7754,7 +7754,7 @@
     ],
     "cid": "utilities",
     "sids": [
-      "other"
+      "save-manager"
     ],
     "v": "0.1.11",
     "vd": "2026-11-09",
@@ -8343,7 +8343,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "rpg"
     ],
     "v": "1.2.0",
     "vd": "2026-11-06",
@@ -9112,9 +9112,9 @@
     "aids": [
       "nekomimi"
     ],
-    "cid": "utilities",
+    "cid": "media",
     "sids": [
-      "other"
+      "music-player"
     ],
     "v": "2.0.0",
     "vd": "2026-11-04",
@@ -9353,7 +9353,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "horror"
     ],
     "req": "- Loader-only VPK; game data must be supplied by the user.\n- The LiveArea artwork is derived from the original game and remains the property of its rights holders. Game data is not included; use your own legally acquired, decrypted copy of the iOS game.\n- > or any other game data. You must provide a legally obtained, decrypted\n- PS Vita / PSTV with CFW (HENkaku/Enso).\n- kubridge (https://github.com/TheOfficialFloW/kubridge/releases) kernel\n- plugin.\n- FdFix (https://github.com/TheOfficialFloW/FdFix/releases) (recommended;\n- do not use together with rePatch).\n- libshacccg.suprx in ur0:data/ — install via\n- About 50 MB free in ux0: for the game data, saves, logs and the VPK.\n- Copy kubridge.skprx and fd_fix.skprx to ux0:tai/ and add them to\n- > If you use rePatch, do not install fd_fix.skprx.",
     "st": "Archive",
@@ -9394,7 +9394,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "platformer"
     ],
     "req": "- Install VectorVita.vpk with VitaShell. You also need kubridge and libshacccg.suprx.\n- Copy everything inside the assets/ folder of your own Vector APK to ux0:data/vector/.\n- A PS Vita or PS TV with HENkaku/Ensō.\n- kubridge (https://github.com/TheOfficialFloW/kubridge/releases) installed as a kernel plugin.\n- libshacccg.suprx extracted to ur0:data/ with ShaRKBR33D (https://github.com/Rinnegatamante/ShaRKBR33D/releases).\n- Copy everything inside its assets/ folder to ux0:data/vector/ on your Vita.\n- Afterwards the file ux0:data/vector/Vector.s3e must exist.",
     "st": "Archive",
@@ -9734,7 +9734,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "fps"
     ],
     "req": "- This port does not include the original game data. You'll need to obtain the files from a compatible Descent release and copy them to ux0:data/descent/.\n- Copy it to ux0:data/descent/.\n- Option 2: a recorded soundtrack (.dxa). The DXX-Rebirth soundtrack packs also work. They're recordings of the music played on real hardware, like the Roland SC-55 or the Sound Blaster AWE32. Download one of the Descent 1 packs (the ones starting with d1, or D1X-ARACHNO.DXA) from https://github.com/pudlez/dxx-addons/releases and copy the .dxa file as it is to ux0:data/descent/. Don't extract it, and only put one pack in the folder. A good one to start with is d1xr-sc55-music.dxa.\n- Install Descent ディセント.vpk using VitaShell, then copy the required game files to ux0:data/descent/.\n- You can also put additional command-line arguments in ux0:data/descent/args.txt. If the game encounters a fatal error, it writes the details to ux0:data/descent/error.log.",
     "st": "Archive",
@@ -9823,9 +9823,9 @@
       "dogo6647",
       "natexs"
     ],
-    "cid": "utilities",
+    "cid": "development",
     "sids": [
-      "other"
+      "interpreter"
     ],
     "v": "1.3",
     "vd": "2026-11-01",
@@ -9875,9 +9875,9 @@
       "ywnico",
       "aagaming"
     ],
-    "cid": "utilities",
+    "cid": "networking",
     "sids": [
-      "other"
+      "game-streaming"
     ],
     "v": "4.2.2",
     "vd": "2026-11-01",
@@ -11337,7 +11337,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "rpg"
     ],
     "v": "2.0",
     "vd": "2026-10-25",
@@ -11552,7 +11552,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "rpg"
     ],
     "v": "2.4.1",
     "vd": "2026-10-24",
@@ -12505,7 +12505,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "adventure"
     ],
     "req": "- libshacccg.suprx must be extracted to ur0:data/. No plugins are needed.\n- A PS Vita or PS TV running HENkaku/Ensō\n- libshacccg.suprx extracted to ur0:data/\n- About 350 MB free on ux0:\n- ux0:data/lsdr/dreams.pak.\n- No plugins are needed.\n- It downloads about 450 MB, needs about 1.5 GB of free space and takes 10 to 30 minutes on a typical PC. The\n- result is in lsdr-data/lsdr/ (around 330 MB): copy that folder to ux0:data/ over USB or FTP with VitaShell.",
     "st": "Archive",
@@ -13118,7 +13118,7 @@
     ],
     "cid": "utilities",
     "sids": [
-      "other"
+      "launcher"
     ],
     "v": "8.5.0",
     "vd": "2026-10-11",
@@ -13302,9 +13302,9 @@
     "aids": [
       "freakler"
     ],
-    "cid": "utilities",
+    "cid": "system",
     "sids": [
-      "other"
+      "system-information"
     ],
     "v": "1.01",
     "vd": "2026-10-10",
@@ -13621,7 +13621,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "platformer"
     ],
     "req": "- no data",
     "st": "Archive",
@@ -13854,7 +13854,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "action"
     ],
     "req": "- Install kubridge (https://github.com/TheOfficialFloW/kubridge) and libshacccg.suprx (ShaRKBR33D (https://github.com/Rinnegatamante/ShaRKBR33D) can install it).\n- Obtain your own Android 1.2.1 / versionCode 16 game files. Download this repository, create a data folder inside it, and place these files there:\n- Copy all four files into ux0:data/bestpark/ on your Vita and launch the game.",
     "st": "Archive",
@@ -14125,7 +14125,7 @@
     ],
     "cid": "emulators",
     "sids": [
-      "other"
+      "multi-system"
     ],
     "v": "0.81",
     "vd": "2026-10-05",
@@ -14636,7 +14636,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "simulation"
     ],
     "v": "v.0.5.0",
     "vd": "2026-09-27",
@@ -15184,9 +15184,9 @@
     "aids": [
       "freakler"
     ],
-    "cid": "utilities",
+    "cid": "system",
     "sids": [
-      "other"
+      "system-information"
     ],
     "v": "1.01",
     "vd": "2026-09-20",
@@ -15900,7 +15900,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "adventure"
     ],
     "v": "1.3.0",
     "vd": "2026-09-06",
@@ -15950,9 +15950,9 @@
     "aids": [
       "frxn5j"
     ],
-    "cid": "utilities",
+    "cid": "networking",
     "sids": [
-      "other"
+      "ai-assistants"
     ],
     "v": "Alpha 0.1.0",
     "vd": "2026-09-06",
@@ -16499,7 +16499,7 @@
     ],
     "cid": "utilities",
     "sids": [
-      "other"
+      "file-manager"
     ],
     "v": "0.6.2",
     "vd": "2026-08-28",
@@ -16910,7 +16910,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "platformer"
     ],
     "v": "v.0.1.0",
     "vd": "2026-08-24",
@@ -16958,7 +16958,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "racing"
     ],
     "v": "0.3",
     "vd": "2026-08-24",
@@ -17046,7 +17046,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "rpg"
     ],
     "v": "v.0.9",
     "vd": "2026-08-22",
@@ -17157,7 +17157,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "rpg"
     ],
     "v": "v.1.0",
     "vd": "2026-08-21",
@@ -17203,7 +17203,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "rpg"
     ],
     "v": "v.1.0",
     "vd": "2026-08-21",
@@ -17249,7 +17249,9 @@
     ],
     "cid": "emulators",
     "sids": [
-      "other"
+      "game-boy-advance",
+      "game-boy",
+      "game-boy-color"
     ],
     "v": "2.1.6",
     "vd": "2026-08-21",
@@ -17295,7 +17297,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "rpg"
     ],
     "v": "v.1.0",
     "vd": "2026-08-20",
@@ -17342,9 +17344,9 @@
       "bren",
       "harommel-rabbid"
     ],
-    "cid": "utilities",
+    "cid": "networking",
     "sids": [
-      "other"
+      "messaging"
     ],
     "v": "v.1.0.0",
     "vd": "2026-08-20",
@@ -17448,7 +17450,7 @@
     ],
     "cid": "utilities",
     "sids": [
-      "other"
+      "save-manager"
     ],
     "v": "1.4.0-test2",
     "vd": "2026-08-19",
@@ -17562,7 +17564,7 @@
     ],
     "cid": "emulators",
     "sids": [
-      "other"
+      "game-boy-advance"
     ],
     "v": "7.2",
     "vd": "2026-08-18",
@@ -17613,7 +17615,7 @@
     ],
     "cid": "emulators",
     "sids": [
-      "other"
+      "arcade"
     ],
     "v": "7.2",
     "vd": "2026-08-18",
@@ -17665,7 +17667,7 @@
     ],
     "cid": "emulators",
     "sids": [
-      "other"
+      "nes"
     ],
     "v": "7.2",
     "vd": "2026-08-18",
@@ -17717,7 +17719,7 @@
     ],
     "cid": "emulators",
     "sids": [
-      "other"
+      "genesis"
     ],
     "v": "7.2",
     "vd": "2026-08-18",
@@ -17768,7 +17770,7 @@
     ],
     "cid": "emulators",
     "sids": [
-      "other"
+      "snes"
     ],
     "v": "7.2",
     "vd": "2026-08-18",
@@ -17820,7 +17822,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "fps"
     ],
     "v": "v.2.02",
     "vd": "2026-08-17",
@@ -18037,7 +18039,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "rpg"
     ],
     "v": "v.0 Beta",
     "vd": "2026-08-14",
@@ -18133,7 +18135,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "puzzle"
     ],
     "v": "v.1.0",
     "vd": "2026-08-14",
@@ -18177,9 +18179,9 @@
     "aids": [
       "luckyi13i"
     ],
-    "cid": "utilities",
+    "cid": "networking",
     "sids": [
-      "other"
+      "ai-assistants"
     ],
     "v": "v.0.1P fix1",
     "vd": "2026-08-14",
@@ -18332,9 +18334,9 @@
       "li",
       "lienby"
     ],
-    "cid": "utilities",
+    "cid": "system",
     "sids": [
-      "other"
+      "firmware-tools"
     ],
     "v": "v.2.0.1",
     "vd": "2026-08-13",
@@ -18644,9 +18646,9 @@
       "li",
       "lienby"
     ],
-    "cid": "utilities",
+    "cid": "system",
     "sids": [
-      "other"
+      "account"
     ],
     "v": "v.1.2",
     "vd": "2026-08-13",
@@ -18801,7 +18803,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "shooter"
     ],
     "v": "v.0.1",
     "vd": "2026-08-12",
@@ -18898,7 +18900,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "adventure"
     ],
     "v": "v.1.11",
     "vd": "2026-08-12",
@@ -18953,7 +18955,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "platformer"
     ],
     "v": "v.1.04",
     "vd": "2026-08-09",
@@ -19004,7 +19006,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "casual"
     ],
     "v": "v.1.0",
     "vd": "2026-08-09",
@@ -19147,7 +19149,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "fps"
     ],
     "v": "v.1.0",
     "vd": "2026-08-07",
@@ -19224,7 +19226,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "platformer"
     ],
     "v": "v.2.6.5",
     "vd": "2026-08-06",
@@ -19372,7 +19374,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "adventure"
     ],
     "v": "v.0.1",
     "vd": "2026-08-05",
@@ -19470,7 +19472,7 @@
     ],
     "cid": "utilities",
     "sids": [
-      "other"
+      "installer"
     ],
     "v": "v.1.4",
     "vd": "2026-08-05",
@@ -19522,7 +19524,7 @@
     ],
     "cid": "utilities",
     "sids": [
-      "other"
+      "backup"
     ],
     "v": "v.1.9",
     "vd": "2026-08-05",
@@ -19744,7 +19746,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "racing"
     ],
     "v": "v.1.0",
     "vd": "2026-07-30",
@@ -19834,7 +19836,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "platformer"
     ],
     "v": "v.1.0.7",
     "vd": "2026-07-29",
@@ -19983,9 +19985,9 @@
     "aids": [
       "dayos"
     ],
-    "cid": "utilities",
+    "cid": "networking",
     "sids": [
-      "other"
+      "game-streaming"
     ],
     "v": "v.0.1.8",
     "vd": "2026-07-22",
@@ -20037,7 +20039,7 @@
     ],
     "cid": "emulators",
     "sids": [
-      "other"
+      "nintendo-ds"
     ],
     "v": "v.0.9.4",
     "vd": "2026-07-22",
@@ -20254,7 +20256,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "racing"
     ],
     "v": "v.1.0",
     "vd": "2026-07-15",
@@ -20333,7 +20335,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "casual"
     ],
     "v": "v.1.0",
     "vd": "2026-07-14",
@@ -20462,7 +20464,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "rpg"
     ],
     "v": "v.1.0.0",
     "vd": "2026-07-13",
@@ -20562,7 +20564,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "fps"
     ],
     "v": "psvita-r7",
     "vd": "2026-07-13",
@@ -20712,7 +20714,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "rpg"
     ],
     "v": "v.0.2b",
     "vd": "2026-07-09",
@@ -20817,7 +20819,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "card"
     ],
     "v": "v.1.0",
     "vd": "2026-07-06",
@@ -20953,7 +20955,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "puzzle"
     ],
     "v": "v.0.8.7",
     "vd": "2026-06-25",
@@ -21008,7 +21010,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "visual-novel"
     ],
     "v": "v.1.0",
     "vd": "2026-06-25",
@@ -21193,9 +21195,9 @@
     "aids": [
       "gremlin-software"
     ],
-    "cid": "utilities",
+    "cid": "development",
     "sids": [
-      "other"
+      "asset-tools"
     ],
     "v": "v.1.0",
     "vd": "2026-06-17",
@@ -21241,7 +21243,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "shooter"
     ],
     "v": "v.1.1",
     "vd": "2026-06-16",
@@ -21291,7 +21293,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "horror"
     ],
     "v": "v.1.01",
     "vd": "2026-06-15",
@@ -21341,7 +21343,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "metroidvania"
     ],
     "v": "v.1.0",
     "vd": "2026-06-14",
@@ -21437,7 +21439,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "action"
     ],
     "v": "v.1.0",
     "vd": "2026-06-12",
@@ -21581,9 +21583,9 @@
     "aids": [
       "intermynd-instruments"
     ],
-    "cid": "utilities",
+    "cid": "media",
     "sids": [
-      "other"
+      "audio"
     ],
     "v": "v.0.6.3",
     "vd": "2026-06-06",
@@ -21721,7 +21723,7 @@
     ],
     "cid": "utilities",
     "sids": [
-      "other"
+      "save-manager"
     ],
     "v": "v.1.01",
     "vd": "2026-06-04",
@@ -22056,7 +22058,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "fps"
     ],
     "v": "v.08.2026",
     "vd": "2026-05-16",
@@ -22111,7 +22113,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "visual-novel"
     ],
     "v": "1.00",
     "vd": "2026-05-15",
@@ -22159,7 +22161,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "arcade"
     ],
     "v": "v.0.1",
     "vd": "2026-05-11",
@@ -22197,7 +22199,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "shooter"
     ],
     "v": "v.1.1",
     "vd": "2026-05-11",
@@ -22459,7 +22461,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "platformer"
     ],
     "v": "v.1.0",
     "vd": "2026-05-06",
@@ -22562,7 +22564,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "platformer"
     ],
     "v": "v.0.1",
     "vd": "2026-05-05",
@@ -22611,9 +22613,9 @@
     "aids": [
       "eywa186"
     ],
-    "cid": "utilities",
+    "cid": "customization",
     "sids": [
-      "other"
+      "livearea"
     ],
     "v": "v.2.1",
     "vd": "2026-05-01",
@@ -22664,7 +22666,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "puzzle"
     ],
     "v": "v.0.4.00",
     "vd": "2026-04-29",
@@ -22757,9 +22759,9 @@
     "aids": [
       "xfangfang"
     ],
-    "cid": "utilities",
+    "cid": "media",
     "sids": [
-      "other"
+      "video-player"
     ],
     "v": "v.1.6.0",
     "vd": "2026-04-25",
@@ -23003,9 +23005,9 @@
     "aids": [
       "ibrahim-dogan"
     ],
-    "cid": "utilities",
+    "cid": "networking",
     "sids": [
-      "other"
+      "file-sharing"
     ],
     "v": "v.1.0.0",
     "vd": "2026-04-12",
@@ -23168,9 +23170,9 @@
     "aids": [
       "stalgix"
     ],
-    "cid": "utilities",
+    "cid": "media",
     "sids": [
-      "other"
+      "music-player"
     ],
     "v": "v1.0.0-stable",
     "vd": "2026-03-29",
@@ -23223,9 +23225,9 @@
     "aids": [
       "snkilc"
     ],
-    "cid": "utilities",
+    "cid": "media",
     "sids": [
-      "other"
+      "music-player"
     ],
     "v": "v.1.0",
     "vd": "2026-03-27",
@@ -23364,7 +23366,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "puzzle"
     ],
     "v": "v.1.1.0",
     "vd": "2026-03-19",
@@ -23419,7 +23421,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "racing"
     ],
     "v": "v.0.2.3.1 alpha",
     "vd": "2026-03-16",
@@ -23519,7 +23521,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "puzzle"
     ],
     "v": "v.1.0.0",
     "vd": "2026-03-14",
@@ -23668,7 +23670,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "rpg"
     ],
     "v": "v.1.06",
     "vd": "2026-02-28",
@@ -23723,7 +23725,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "fps"
     ],
     "v": "v.1.0",
     "vd": "2026-02-24",
@@ -23819,7 +23821,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "metroidvania"
     ],
     "v": "v.1.0",
     "vd": "2026-02-14",
@@ -23916,7 +23918,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "action"
     ],
     "v": "v.1.2",
     "vd": "2026-02-04",
@@ -24020,7 +24022,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "action"
     ],
     "v": "v.1.01",
     "vd": "2026-01-25",
@@ -24080,7 +24082,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "platformer"
     ],
     "v": "v.1.0",
     "vd": "2026-01-11",
@@ -24133,9 +24135,9 @@
     "aids": [
       "ibrahim-dogan"
     ],
-    "cid": "utilities",
+    "cid": "system",
     "sids": [
-      "other"
+      "diagnostics"
     ],
     "v": "v.1.0.0",
     "vd": "2026-01-11",
@@ -24344,7 +24346,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "shooter"
     ],
     "v": "v.2.1",
     "vd": "2026-01-06",
@@ -24389,7 +24391,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "strategy"
     ],
     "v": "v.0.01",
     "vd": "2025-12-30",
@@ -24436,7 +24438,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "puzzle"
     ],
     "v": "v.1.0",
     "vd": "2025-12-27",
@@ -24490,7 +24492,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "fps"
     ],
     "v": "psvita2",
     "vd": "2025-12-17",
@@ -24545,7 +24547,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "fps"
     ],
     "v": "psvita2",
     "vd": "2025-12-17",
@@ -24600,7 +24602,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "platformer"
     ],
     "v": "v.1.3",
     "vd": "2025-12-05",
@@ -24759,7 +24761,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "racing"
     ],
     "v": "v.075",
     "vd": "2025-11-25",
@@ -24999,7 +25001,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "puzzle"
     ],
     "v": "02-11-25",
     "vd": "2025-11-02",
@@ -25051,7 +25053,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "shooter"
     ],
     "v": "0.1a",
     "vd": "2025-10-31",
@@ -25105,7 +25107,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "racing"
     ],
     "v": "beta2",
     "vd": "2025-10-31",
@@ -25160,7 +25162,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "rpg"
     ],
     "v": "v.1.5.5",
     "vd": "2025-10-30",
@@ -25215,7 +25217,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "roguelite"
     ],
     "v": "v.1.2",
     "vd": "2025-10-29",
@@ -25362,7 +25364,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "adventure"
     ],
     "v": "v.1.2",
     "vd": "2025-10-21",
@@ -25473,7 +25475,7 @@
     ],
     "cid": "utilities",
     "sids": [
-      "other"
+      "launcher"
     ],
     "v": "v.2.9.1",
     "vd": "2025-10-19",
@@ -25613,7 +25615,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "adventure"
     ],
     "v": "v.1.0",
     "vd": "2025-10-07",
@@ -25808,7 +25810,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "rhythm"
     ],
     "v": "v.0.99",
     "vd": "2025-10-07",
@@ -25856,9 +25858,9 @@
     "aids": [
       "clickbatedubs"
     ],
-    "cid": "utilities",
+    "cid": "media",
     "sids": [
-      "other"
+      "audio"
     ],
     "v": "v.1.0",
     "vd": "2025-10-01",
@@ -26141,7 +26143,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "arcade"
     ],
     "v": "v.1.0",
     "vd": "2025-09-14",
@@ -26235,7 +26237,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "simulation"
     ],
     "v": "v.1.1.0",
     "vd": "2025-09-08",
@@ -26319,9 +26321,9 @@
     "aids": [
       "sjoerdwouters"
     ],
-    "cid": "utilities",
+    "cid": "demos",
     "sids": [
-      "other"
+      "physics-demo"
     ],
     "v": "v.1.0",
     "vd": "2025-08-30",
@@ -26556,7 +26558,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "puzzle"
     ],
     "v": "v.0.8",
     "vd": "2025-08-18",
@@ -26666,7 +26668,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "shooter"
     ],
     "v": "v.1.1",
     "vd": "2025-08-17",
@@ -26931,7 +26933,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "rpg"
     ],
     "v": "v.1.0",
     "vd": "2025-08-15",
@@ -26981,7 +26983,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "horror"
     ],
     "v": "v.1.0",
     "vd": "2025-08-14",
@@ -27080,7 +27082,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "rhythm"
     ],
     "v": "v.1.0",
     "vd": "2025-08-12",
@@ -27121,7 +27123,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "racing"
     ],
     "v": "v.0.8",
     "vd": "2025-08-11",
@@ -27231,7 +27233,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "casual"
     ],
     "v": "v.1.0",
     "vd": "2025-08-09",
@@ -27286,7 +27288,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "casual"
     ],
     "v": "v.1.0",
     "vd": "2025-08-08",
@@ -27341,7 +27343,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "action"
     ],
     "v": "v.1.0",
     "vd": "2025-08-03",
@@ -27396,7 +27398,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "adventure"
     ],
     "v": "v.1.1.1",
     "vd": "2025-08-03",
@@ -27452,7 +27454,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "strategy"
     ],
     "v": "v.1.8.0",
     "vd": "2025-07-31",
@@ -27507,7 +27509,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "adventure"
     ],
     "v": "v.1.02",
     "vd": "2025-07-26",
@@ -27651,7 +27653,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "strategy"
     ],
     "v": "v.1.0-vita",
     "vd": "2025-07-23",
@@ -27813,7 +27815,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "platformer"
     ],
     "v": "v.1.0",
     "vd": "2025-07-15",
@@ -27982,7 +27984,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "platformer"
     ],
     "v": "v.1.00",
     "vd": "2025-07-02",
@@ -28032,7 +28034,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "survival"
     ],
     "v": "v.1.0.0a",
     "vd": "2025-06-24",
@@ -28157,7 +28159,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "platformer"
     ],
     "v": "v.1.3.7.3-1",
     "vd": "2025-06-14",
@@ -28204,9 +28206,9 @@
     "aids": [
       "harommel-rabbid"
     ],
-    "cid": "utilities",
+    "cid": "development",
     "sids": [
-      "other"
+      "interpreter"
     ],
     "v": "08-06-2025",
     "vd": "2025-06-09",
@@ -28304,7 +28306,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "rpg"
     ],
     "v": "v.1.0",
     "vd": "2025-05-29",
@@ -28349,7 +28351,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "rpg"
     ],
     "v": "v.1.0",
     "vd": "2025-05-29",
@@ -28588,7 +28590,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "simulation"
     ],
     "v": "v.1",
     "vd": "2025-04-23",
@@ -28639,7 +28641,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "rpg"
     ],
     "v": "v.1.0",
     "vd": "2025-04-21",
@@ -28689,7 +28691,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "racing"
     ],
     "v": "v.1.3",
     "vd": "2025-04-21",
@@ -28776,7 +28778,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "sports"
     ],
     "v": "v.1.3.0",
     "vd": "2025-04-10",
@@ -28920,7 +28922,7 @@
     ],
     "cid": "utilities",
     "sids": [
-      "other"
+      "installer"
     ],
     "v": "v2",
     "vd": "2025-03-21",
@@ -28973,7 +28975,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "platformer"
     ],
     "v": "v.1.01",
     "vd": "2025-03-16",
@@ -29028,7 +29030,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "action"
     ],
     "v": "v.0.3",
     "vd": "2025-03-09",
@@ -29074,7 +29076,7 @@
     ],
     "cid": "emulators",
     "sids": [
-      "other"
+      "game-boy-advance"
     ],
     "v": "v.0.10.5",
     "vd": "2025-03-08",
@@ -29181,7 +29183,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "adventure"
     ],
     "v": "v.1.3.4-vita.1",
     "vd": "2025-02-28",
@@ -29232,9 +29234,9 @@
       "ywnico",
       "aagaming"
     ],
-    "cid": "ports",
+    "cid": "networking",
     "sids": [
-      "other"
+      "game-streaming"
     ],
     "v": "v.0.06c",
     "vd": "2025-02-24",
@@ -29285,7 +29287,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "fps"
     ],
     "v": "v.2.3.2",
     "vd": "2025-02-06",
@@ -29376,7 +29378,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "shooter"
     ],
     "v": "v.3.0.0-SDL3",
     "vd": "2025-01-28",
@@ -29427,7 +29429,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "shooter"
     ],
     "v": "v.3.0.0-SDL3",
     "vd": "2025-01-28",
@@ -29560,7 +29562,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "adventure"
     ],
     "v": "v.1.0",
     "vd": "2025-01-25",
@@ -29611,7 +29613,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "platformer"
     ],
     "v": "Beta",
     "vd": "2025-01-24",
@@ -29781,7 +29783,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "rpg"
     ],
     "v": "v.1.0",
     "vd": "2025-01-19",
@@ -29829,9 +29831,9 @@
     "aids": [
       "lp1"
     ],
-    "cid": "utilities",
+    "cid": "networking",
     "sids": [
-      "other"
+      "network-tools"
     ],
     "v": "v.0.10.0",
     "vd": "2025-01-10",
@@ -29927,7 +29929,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "racing"
     ],
     "v": "v.1.0",
     "vd": "2024-12-30",
@@ -30023,7 +30025,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "puzzle"
     ],
     "v": "v.2.0",
     "vd": "2024-12-20",
@@ -30235,7 +30237,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "platformer"
     ],
     "v": "v.1.1",
     "vd": "2024-12-07",
@@ -30341,7 +30343,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "shooter"
     ],
     "v": "v.1.1",
     "vd": "2024-12-02",
@@ -30492,7 +30494,7 @@
     ],
     "cid": "utilities",
     "sids": [
-      "other"
+      "installer"
     ],
     "v": "v.1.2",
     "vd": "2024-11-14",
@@ -31322,7 +31324,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "visual-novel"
     ],
     "v": "v.01.00",
     "vd": "2024-08-14",
@@ -31473,7 +31475,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "horror"
     ],
     "v": "Beta",
     "vd": "2024-07-30",
@@ -31585,7 +31587,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "horror"
     ],
     "v": "PreFinal",
     "vd": "2024-07-22",
@@ -31761,7 +31763,7 @@
     ],
     "cid": "emulators",
     "sids": [
-      "other"
+      "multi-system"
     ],
     "v": "v.1.10",
     "vd": "2024-06-17",
@@ -32328,9 +32330,9 @@
     "aids": [
       "red-squirrel"
     ],
-    "cid": "utilities",
+    "cid": "customization",
     "sids": [
-      "other"
+      "themes"
     ],
     "v": "v.4.02",
     "vd": "2024-05-08",
@@ -32432,9 +32434,9 @@
     "aids": [
       "anthj"
     ],
-    "cid": "utilities",
+    "cid": "system",
     "sids": [
-      "other"
+      "diagnostics"
     ],
     "v": "v.2b",
     "vd": "2024-05-02",
@@ -32487,9 +32489,9 @@
     "aids": [
       "anthj"
     ],
-    "cid": "utilities",
+    "cid": "system",
     "sids": [
-      "other"
+      "storage"
     ],
     "v": "v.2.3",
     "vd": "2024-05-02",
@@ -32687,7 +32689,7 @@
     ],
     "cid": "utilities",
     "sids": [
-      "other"
+      "save-manager"
     ],
     "v": "v.2026.04.06",
     "vd": "2024-04-06",
@@ -32981,7 +32983,7 @@
     ],
     "cid": "emulators",
     "sids": [
-      "other"
+      "commodore"
     ],
     "v": "2.12",
     "vd": "2024-03-23",
@@ -33114,7 +33116,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "action"
     ],
     "v": "v.1.0",
     "vd": "2024-03-11",
@@ -33159,7 +33161,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "rpg"
     ],
     "v": "v.1.1.0",
     "vd": "2024-03-08",
@@ -33260,7 +33262,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "music"
     ],
     "v": "v.1.0",
     "vd": "2024-03-04",
@@ -33302,7 +33304,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "arcade"
     ],
     "v": "v.1.00",
     "vd": "2024-02-27",
@@ -33353,7 +33355,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "strategy"
     ],
     "v": "v.1.2.3",
     "vd": "2024-02-23",
@@ -33468,7 +33470,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "puzzle"
     ],
     "v": "v.1.0",
     "vd": "2024-02-12",
@@ -33578,7 +33580,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "simulation"
     ],
     "v": "v.1.0",
     "vd": "2024-02-06",
@@ -33634,7 +33636,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "fps"
     ],
     "v": "Nightly",
     "vd": "2024-02-05",
@@ -33744,7 +33746,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "adventure"
     ],
     "v": "v.0.5",
     "vd": "2024-01-26",
@@ -33834,7 +33836,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "rhythm"
     ],
     "v": "v.1.02",
     "vd": "2024-01-25",
@@ -33944,7 +33946,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "racing"
     ],
     "v": "v.1.0",
     "vd": "2024-01-12",
@@ -34165,7 +34167,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "strategy"
     ],
     "v": "v.7.10-vita.1",
     "vd": "2023-12-30",
@@ -34215,7 +34217,7 @@
     ],
     "cid": "utilities",
     "sids": [
-      "other"
+      "launcher"
     ],
     "v": "v.1.0",
     "vd": "2023-12-30",
@@ -34324,7 +34326,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "strategy"
     ],
     "v": "v.4.0.0",
     "vd": "2023-12-28",
@@ -34375,7 +34377,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "trivia"
     ],
     "v": "v.1.0",
     "vd": "2023-12-23",
@@ -34476,7 +34478,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "strategy"
     ],
     "v": "v.1.0-r914",
     "vd": "2023-12-23",
@@ -34531,7 +34533,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "trivia"
     ],
     "v": "v.ita",
     "vd": "2023-12-23",
@@ -34572,7 +34574,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "strategy"
     ],
     "v": "v.0.97.02-vita.1",
     "vd": "2023-12-15",
@@ -34627,7 +34629,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "strategy"
     ],
     "v": "v.1.0-vita.6",
     "vd": "2023-12-15",
@@ -34677,7 +34679,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "sports"
     ],
     "v": "v.0.92",
     "vd": "2023-11-20",
@@ -34722,7 +34724,7 @@
     ],
     "cid": "utilities",
     "sids": [
-      "other"
+      "save-manager"
     ],
     "v": "v.0.01",
     "vd": "2023-11-05",
@@ -34825,7 +34827,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "casual"
     ],
     "v": "v.1.0.0",
     "vd": "2023-10-23",
@@ -34862,7 +34864,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "rpg"
     ],
     "v": "v.0.8",
     "vd": "2023-10-08",
@@ -34907,7 +34909,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "adventure"
     ],
     "v": "v.1.0.1",
     "vd": "2023-10-08",
@@ -35051,7 +35053,7 @@
     ],
     "cid": "emulators",
     "sids": [
-      "other"
+      "snes"
     ],
     "v": "deb8a92_20231001",
     "vd": "2023-10-01",
@@ -35102,7 +35104,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "platformer"
     ],
     "v": "v.1.1",
     "vd": "2023-09-28",
@@ -35147,7 +35149,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "puzzle"
     ],
     "v": "v.1.0",
     "vd": "2023-09-26",
@@ -35251,7 +35253,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "puzzle"
     ],
     "v": "v.1.0",
     "vd": "2023-09-24",
@@ -35301,7 +35303,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "simulation"
     ],
     "v": "v.1.62",
     "vd": "2023-09-24",
@@ -35346,7 +35348,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "puzzle"
     ],
     "v": "v.1.1",
     "vd": "2023-09-24",
@@ -35505,7 +35507,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "simulation"
     ],
     "v": "v.1.0.1",
     "vd": "2023-09-24",
@@ -35595,7 +35597,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "racing"
     ],
     "v": "v.1.0.1",
     "vd": "2023-09-24",
@@ -35640,7 +35642,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "platformer"
     ],
     "v": "v.1",
     "vd": "2023-09-23",
@@ -35685,7 +35687,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "action"
     ],
     "v": "v.1.0",
     "vd": "2023-09-23",
@@ -35875,7 +35877,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "puzzle"
     ],
     "v": "v.1.0",
     "vd": "2023-09-22",
@@ -35965,7 +35967,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "visual-novel"
     ],
     "v": "v.1.01",
     "vd": "2023-09-22",
@@ -36008,9 +36010,9 @@
     "aids": [
       "bk"
     ],
-    "cid": "utilities",
+    "cid": "education",
     "sids": [
-      "other"
+      "language"
     ],
     "v": "v.1.0",
     "vd": "2023-09-22",
@@ -36145,7 +36147,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "puzzle"
     ],
     "v": "v.1.0",
     "vd": "2023-09-22",
@@ -36240,7 +36242,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "roguelite"
     ],
     "v": "v.1.0",
     "vd": "2023-09-22",
@@ -36285,7 +36287,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "simulation"
     ],
     "v": "v.2.0",
     "vd": "2023-09-22",
@@ -36376,7 +36378,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "puzzle"
     ],
     "v": "1.0.0",
     "vd": "2023-09-20",
@@ -36527,7 +36529,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "fps"
     ],
     "v": "v.1.1",
     "vd": "2023-09-08",
@@ -36571,9 +36573,9 @@
       "megagameboy",
       "jakibaki"
     ],
-    "cid": "utilities",
+    "cid": "games",
     "sids": [
-      "other"
+      "platformer"
     ],
     "v": "v.1.6",
     "vd": "2023-09-06",
@@ -36673,7 +36675,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "puzzle"
     ],
     "v": "v.1.3.1",
     "vd": "2023-09-05",
@@ -36730,7 +36732,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "adventure"
     ],
     "v": "v.0.9.1",
     "vd": "2023-09-05",
@@ -36785,7 +36787,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "puzzle"
     ],
     "v": "v.1.2.1",
     "vd": "2023-09-05",
@@ -36843,7 +36845,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "rpg"
     ],
     "v": "v.1.3.1",
     "vd": "2023-09-05",
@@ -37012,7 +37014,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "platformer"
     ],
     "v": "v.1.4",
     "vd": "2023-08-22",
@@ -37051,7 +37053,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "rpg"
     ],
     "v": "v.1.1",
     "vd": "2023-08-16",
@@ -37106,7 +37108,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "simulation"
     ],
     "v": "v.1.0",
     "vd": "2023-08-14",
@@ -37324,7 +37326,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "platformer"
     ],
     "v": "v.1.0",
     "vd": "2023-07-30",
@@ -37369,7 +37371,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "fps"
     ],
     "v": "v.0.8",
     "vd": "2023-07-15",
@@ -37419,7 +37421,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "action"
     ],
     "v": "v.1.0",
     "vd": "2023-07-11",
@@ -37728,7 +37730,7 @@
     ],
     "cid": "emulators",
     "sids": [
-      "other"
+      "nintendo-ds"
     ],
     "v": "Nightly",
     "vd": "2023-06-28",
@@ -37777,9 +37779,9 @@
     "aids": [
       "morc"
     ],
-    "cid": "ports",
+    "cid": "media",
     "sids": [
-      "other"
+      "audio"
     ],
     "v": "v.1.03",
     "vd": "2023-06-19",
@@ -38106,7 +38108,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "adventure"
     ],
     "v": "v.0.4.0.1",
     "vd": "2023-05-03",
@@ -38210,7 +38212,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "survival"
     ],
     "v": "v.1.0",
     "vd": "2023-04-29",
@@ -38250,7 +38252,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "rpg"
     ],
     "v": "v.1.3.1",
     "vd": "2023-04-26",
@@ -38341,7 +38343,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "strategy"
     ],
     "v": "v.0.5",
     "vd": "2023-04-13",
@@ -38391,7 +38393,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "fps"
     ],
     "v": "v.0.1.30a",
     "vd": "2023-04-11",
@@ -38478,7 +38480,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "platformer"
     ],
     "v": "v.1.0",
     "vd": "2023-04-01",
@@ -38588,7 +38590,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "casual"
     ],
     "v": "v.1.0",
     "vd": "2023-03-23",
@@ -38634,7 +38636,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "rhythm"
     ],
     "v": "v.1.02-PSP2",
     "vd": "2023-03-19",
@@ -38734,7 +38736,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "puzzle"
     ],
     "v": "v.1.1",
     "vd": "2023-03-17",
@@ -38791,7 +38793,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "simulation"
     ],
     "v": "v.1.0",
     "vd": "2023-03-12",
@@ -38946,7 +38948,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "strategy"
     ],
     "v": "v.1.2",
     "vd": "2023-03-08",
@@ -39001,7 +39003,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "strategy"
     ],
     "v": "v.1.1",
     "vd": "2023-03-07",
@@ -39056,7 +39058,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "strategy"
     ],
     "v": "v.1.2",
     "vd": "2023-03-05",
@@ -39111,7 +39113,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "puzzle"
     ],
     "v": "v.1.2",
     "vd": "2023-03-04",
@@ -39210,7 +39212,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "strategy"
     ],
     "v": "v.1.2",
     "vd": "2023-03-03",
@@ -39364,7 +39366,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "arcade"
     ],
     "v": "v.0.2",
     "vd": "2023-02-28",
@@ -39508,7 +39510,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "puzzle"
     ],
     "v": "v.1.0",
     "vd": "2023-02-24",
@@ -39599,7 +39601,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "simulation"
     ],
     "v": "v.1.0",
     "vd": "2023-02-21",
@@ -39808,7 +39810,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "strategy"
     ],
     "v": "v.1.1",
     "vd": "2023-02-13",
@@ -40006,9 +40008,9 @@
       "mithrenes",
       "xamthor"
     ],
-    "cid": "utilities",
+    "cid": "customization",
     "sids": [
-      "other"
+      "themes"
     ],
     "v": "v.2.1",
     "vd": "2023-02-06",
@@ -40056,7 +40058,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "platformer"
     ],
     "v": "v.1.2.3.4",
     "vd": "2023-02-05",
@@ -40111,7 +40113,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "horror"
     ],
     "v": "v.0.10",
     "vd": "2023-02-04",
@@ -40155,9 +40157,9 @@
     "aids": [
       "anthj"
     ],
-    "cid": "utilities",
+    "cid": "system",
     "sids": [
-      "other"
+      "storage"
     ],
     "v": "v.1.0",
     "vd": "2023-01-19",
@@ -40209,7 +40211,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "racing"
     ],
     "v": "v.1.0",
     "vd": "2023-01-18",
@@ -40365,7 +40367,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "racing"
     ],
     "v": "v.3",
     "vd": "2023-01-13",
@@ -40408,9 +40410,9 @@
     "aids": [
       "cy33hc"
     ],
-    "cid": "utilities",
+    "cid": "networking",
     "sids": [
-      "other"
+      "file-sharing"
     ],
     "v": "v.1.02",
     "vd": "2023-01-13",
@@ -40573,7 +40575,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "platformer"
     ],
     "v": "v.2",
     "vd": "2023-01-05",
@@ -40612,9 +40614,9 @@
     "aids": [
       "michal4132"
     ],
-    "cid": "utilities",
+    "cid": "media",
     "sids": [
-      "other"
+      "music-player"
     ],
     "v": "v0.2.9",
     "vd": "2023-01-04",
@@ -40663,9 +40665,9 @@
     "aids": [
       "cy33hc"
     ],
-    "cid": "utilities",
+    "cid": "networking",
     "sids": [
-      "other"
+      "file-sharing"
     ],
     "v": "v.1.00",
     "vd": "2023-01-02",
@@ -40717,7 +40719,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "puzzle"
     ],
     "v": "v.1.0.1",
     "vd": "2022-12-16",
@@ -40770,9 +40772,9 @@
     "aids": [
       "cy33hc"
     ],
-    "cid": "utilities",
+    "cid": "networking",
     "sids": [
-      "other"
+      "ftp"
     ],
     "v": "v.1.52",
     "vd": "2022-12-15",
@@ -40822,9 +40824,9 @@
     "aids": [
       "yizhigai"
     ],
-    "cid": "utilities",
+    "cid": "media",
     "sids": [
-      "other"
+      "video-player"
     ],
     "v": "v.1.03",
     "vd": "2022-12-10",
@@ -41034,7 +41036,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "platformer"
     ],
     "v": "v.2.9.2",
     "vd": "2022-12-01",
@@ -41079,7 +41081,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "platformer"
     ],
     "v": "v.1.9.2",
     "vd": "2022-12-01",
@@ -41124,7 +41126,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "platformer"
     ],
     "v": "v.2.9.2",
     "vd": "2022-12-01",
@@ -41175,7 +41177,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "platformer"
     ],
     "v": "v.1.9.2",
     "vd": "2022-12-01",
@@ -41225,7 +41227,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "visual-novel"
     ],
     "v": "v.1.0.0",
     "vd": "2022-11-28",
@@ -41277,7 +41279,7 @@
     ],
     "cid": "utilities",
     "sids": [
-      "other"
+      "launcher"
     ],
     "v": "v.3.9.6",
     "vd": "2022-11-23",
@@ -41329,7 +41331,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "action"
     ],
     "v": "v.1.0",
     "vd": "2022-11-21",
@@ -41476,7 +41478,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "puzzle"
     ],
     "v": "v.1.0",
     "vd": "2022-11-13",
@@ -41830,7 +41832,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "platformer"
     ],
     "v": "v.1.0",
     "vd": "2022-10-19",
@@ -42021,7 +42023,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "platformer"
     ],
     "v": "v.1.0",
     "vd": "2022-10-05",
@@ -42071,7 +42073,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "strategy"
     ],
     "v": "v.1.0",
     "vd": "2022-10-02",
@@ -42126,7 +42128,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "racing"
     ],
     "v": "v.1.2",
     "vd": "2022-09-29",
@@ -42372,7 +42374,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "puzzle"
     ],
     "v": "v.1.4",
     "vd": "2022-09-09",
@@ -42427,7 +42429,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "horror"
     ],
     "v": "v.1.5.2",
     "vd": "2022-09-09",
@@ -42471,7 +42473,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "shooter"
     ],
     "v": "v.1.0",
     "vd": "2022-09-04",
@@ -42526,7 +42528,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "sports"
     ],
     "v": "v.1.0.0",
     "vd": "2022-09-04",
@@ -42631,7 +42633,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "puzzle"
     ],
     "v": "v.1.1",
     "vd": "2022-08-31",
@@ -42686,7 +42688,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "visual-novel"
     ],
     "v": "v.1.01",
     "vd": "2022-08-29",
@@ -42731,7 +42733,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "horror"
     ],
     "v": "v.0.1.0",
     "vd": "2022-08-27",
@@ -42776,7 +42778,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "puzzle"
     ],
     "v": "v.1.0",
     "vd": "2022-08-21",
@@ -42826,7 +42828,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "action"
     ],
     "v": "beta 1",
     "vd": "2022-08-20",
@@ -42926,7 +42928,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "strategy"
     ],
     "v": "v.3.3.2-vita.3",
     "vd": "2022-08-15",
@@ -42981,7 +42983,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "survival"
     ],
     "v": "Demo",
     "vd": "2022-08-05",
@@ -43026,7 +43028,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "racing"
     ],
     "v": "v.1.2",
     "vd": "2022-07-30",
@@ -43081,7 +43083,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "racing"
     ],
     "v": "v.1.0.8",
     "vd": "2022-07-30",
@@ -43119,7 +43121,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "survival"
     ],
     "v": "v.1.0",
     "vd": "2022-07-29",
@@ -43174,7 +43176,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "platformer"
     ],
     "v": "v.1.0",
     "vd": "2022-07-28",
@@ -43230,7 +43232,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "rpg"
     ],
     "v": "v.1.0",
     "vd": "2022-07-22",
@@ -43285,7 +43287,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "platformer"
     ],
     "v": "v.1.2",
     "vd": "2022-07-19",
@@ -43338,7 +43340,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "platformer"
     ],
     "v": "v.1.1.2.1",
     "vd": "2022-07-14",
@@ -43490,7 +43492,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "visual-novel"
     ],
     "v": "v.1.00",
     "vd": "2022-06-30",
@@ -43630,7 +43632,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "rpg"
     ],
     "v": "v.1.9.vita.2",
     "vd": "2022-06-22",
@@ -43874,7 +43876,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "platformer"
     ],
     "v": "v.1.0",
     "vd": "2022-05-26",
@@ -43975,7 +43977,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "simulation"
     ],
     "v": "v.1.0",
     "vd": "2022-05-23",
@@ -44024,9 +44026,9 @@
     "aids": [
       "eyeman"
     ],
-    "cid": "utilities",
+    "cid": "modding",
     "sids": [
-      "other"
+      "mods"
     ],
     "v": "v.1.10",
     "vd": "2022-05-14",
@@ -44079,9 +44081,9 @@
     "aids": [
       "theflow"
     ],
-    "cid": "utilities",
+    "cid": "system",
     "sids": [
-      "other"
+      "downgrade"
     ],
     "v": "v2.3",
     "vd": "2022-05-11",
@@ -44393,7 +44395,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "visual-novel"
     ],
     "v": "v.1.1",
     "vd": "2022-04-07",
@@ -44439,7 +44441,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "visual-novel"
     ],
     "v": "v.1.1",
     "vd": "2022-04-07",
@@ -44485,7 +44487,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "visual-novel"
     ],
     "v": "v.1.10",
     "vd": "2022-04-07",
@@ -44526,7 +44528,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "visual-novel"
     ],
     "v": "v.1.10",
     "vd": "2022-04-07",
@@ -44613,7 +44615,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "horror"
     ],
     "v": "v.1.11",
     "vd": "2022-04-03",
@@ -44664,7 +44666,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "racing"
     ],
     "v": "v.1.1",
     "vd": "2022-04-03",
@@ -44704,7 +44706,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "fps"
     ],
     "v": "v1.0-vita.1",
     "vd": "2022-04-02",
@@ -44804,7 +44806,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "action"
     ],
     "v": "v.1.0",
     "vd": "2022-03-31",
@@ -44842,7 +44844,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "survival"
     ],
     "v": "v.1.0",
     "vd": "2022-03-30",
@@ -44943,7 +44945,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "action"
     ],
     "v": "v.1.0",
     "vd": "2022-03-18",
@@ -44977,9 +44979,9 @@
     "aids": [
       "anthj"
     ],
-    "cid": "utilities",
+    "cid": "media",
     "sids": [
-      "other"
+      "video-player"
     ],
     "v": "v.1.4",
     "vd": "2022-03-18",
@@ -45077,7 +45079,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "puzzle"
     ],
     "v": "v.1.15",
     "vd": "2022-03-08",
@@ -45132,7 +45134,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "visual-novel"
     ],
     "v": "v.1.03",
     "vd": "2022-03-04",
@@ -45229,7 +45231,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "horror"
     ],
     "v": "v.0.3.5",
     "vd": "2022-03-02",
@@ -45274,7 +45276,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "shooter"
     ],
     "v": "v.1.0",
     "vd": "2022-02-25",
@@ -45324,7 +45326,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "puzzle"
     ],
     "v": "v.1.0",
     "vd": "2022-02-20",
@@ -45401,7 +45403,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "platformer"
     ],
     "v": "v.1.0",
     "vd": "2022-02-14",
@@ -45442,7 +45444,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "shooter"
     ],
     "v": "v.1.0",
     "vd": "2022-02-02",
@@ -45533,7 +45535,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "puzzle"
     ],
     "v": "v.1.0.0-Vita",
     "vd": "2022-01-20",
@@ -45633,7 +45635,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "sandbox"
     ],
     "v": "v.1.0",
     "vd": "2022-01-20",
@@ -45687,7 +45689,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "platformer"
     ],
     "v": "v.1.0",
     "vd": "2022-01-17",
@@ -45741,7 +45743,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "platformer"
     ],
     "v": "v.1.0",
     "vd": "2022-01-17",
@@ -45795,7 +45797,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "platformer"
     ],
     "v": "v.1.0",
     "vd": "2022-01-17",
@@ -45904,7 +45906,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "puzzle"
     ],
     "v": "v.1.0",
     "vd": "2022-01-09",
@@ -45956,7 +45958,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "horror"
     ],
     "v": "v.1.8",
     "vd": "2022-01-02",
@@ -46046,7 +46048,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "platformer"
     ],
     "v": "v.3.0.9-vita.2",
     "vd": "2021-12-17",
@@ -46241,7 +46243,7 @@
     ],
     "cid": "utilities",
     "sids": [
-      "other"
+      "backup"
     ],
     "v": "v.1.0",
     "vd": "2021-12-12",
@@ -46291,9 +46293,9 @@
     "aids": [
       "anthj"
     ],
-    "cid": "utilities",
+    "cid": "customization",
     "sids": [
-      "other"
+      "livearea"
     ],
     "v": "v.1.0",
     "vd": "2021-12-12",
@@ -46402,7 +46404,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "rpg"
     ],
     "v": "v.1.02",
     "vd": "2021-11-26",
@@ -46538,9 +46540,9 @@
     "aids": [
       "anthj"
     ],
-    "cid": "utilities",
+    "cid": "customization",
     "sids": [
-      "other"
+      "livearea"
     ],
     "v": "v.1.0",
     "vd": "2021-11-19",
@@ -46595,7 +46597,8 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "adventure",
+      "action"
     ],
     "v": "Demo",
     "vd": "2021-11-17",
@@ -46631,7 +46634,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "shooter"
     ],
     "v": "v.0.8",
     "vd": "2021-11-10",
@@ -46726,7 +46729,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "arcade"
     ],
     "v": "v.0.52",
     "vd": "2021-11-10",
@@ -46771,7 +46774,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "arcade"
     ],
     "v": "v.1.5.1",
     "vd": "2021-11-10",
@@ -46811,7 +46814,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "metroidvania"
     ],
     "v": "v2021.11.08",
     "vd": "2021-11-08",
@@ -46957,7 +46960,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "rpg"
     ],
     "v": "v.0.8.8-vita.7",
     "vd": "2021-10-31",
@@ -47064,7 +47067,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "arcade"
     ],
     "v": "v.1",
     "vd": "2021-10-23",
@@ -47154,7 +47157,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "arcade"
     ],
     "v": "v.1.2.0",
     "vd": "2021-10-16",
@@ -47196,7 +47199,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "simulation"
     ],
     "v": "v.1.0.0",
     "vd": "2021-10-11",
@@ -47301,7 +47304,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "platformer"
     ],
     "v": "v.1.4.1",
     "vd": "2021-10-09",
@@ -47343,7 +47346,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "arcade"
     ],
     "v": "v.1.1.1-VB2",
     "vd": "2021-09-29",
@@ -47397,7 +47400,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "visual-novel"
     ],
     "v": "v.1.00",
     "vd": "2021-09-17",
@@ -47605,7 +47608,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "shooter"
     ],
     "v": "v.0.1",
     "vd": "2021-08-27",
@@ -48016,7 +48019,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "music"
     ],
     "v": "v.1.0",
     "vd": "2021-08-09",
@@ -48065,7 +48068,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "puzzle"
     ],
     "v": "v.1.4",
     "vd": "2021-08-02",
@@ -48118,7 +48121,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "fps"
     ],
     "v": "v.1.0",
     "vd": "2021-08-01",
@@ -48173,7 +48176,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "casual"
     ],
     "v": "v.1.0",
     "vd": "2021-07-26",
@@ -48308,9 +48311,9 @@
     "aids": [
       "skgleba"
     ],
-    "cid": "utilities",
+    "cid": "customization",
     "sids": [
-      "other"
+      "boot-animation"
     ],
     "v": "v.1.1",
     "vd": "2021-07-11",
@@ -48399,7 +48402,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "puzzle"
     ],
     "v": "r66",
     "vd": "2021-07-09",
@@ -48498,7 +48501,7 @@
     ],
     "cid": "utilities",
     "sids": [
-      "other"
+      "battery"
     ],
     "v": "v.1.0",
     "vd": "2021-06-26",
@@ -48544,7 +48547,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "arcade"
     ],
     "v": "v.1.0",
     "vd": "2021-06-07",
@@ -48586,7 +48589,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "rpg"
     ],
     "v": "v.1.0",
     "vd": "2021-06-07",
@@ -48631,7 +48634,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "fps"
     ],
     "v": "v.1.0",
     "vd": "2021-06-07",
@@ -48681,7 +48684,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "platformer"
     ],
     "v": "v.1.0",
     "vd": "2021-06-07",
@@ -48726,7 +48729,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "puzzle"
     ],
     "v": "v.1.0",
     "vd": "2021-06-07",
@@ -48771,7 +48774,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "platformer"
     ],
     "v": "v.1.0",
     "vd": "2021-06-07",
@@ -48907,7 +48910,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "trivia"
     ],
     "v": "v.1.0",
     "vd": "2021-06-06",
@@ -48952,7 +48955,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "casual"
     ],
     "v": "v.1.0",
     "vd": "2021-06-05",
@@ -48997,7 +49000,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "puzzle"
     ],
     "v": "v.1.0",
     "vd": "2021-06-05",
@@ -49132,7 +49135,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "platformer"
     ],
     "v": "v.1.0",
     "vd": "2021-06-05",
@@ -49178,7 +49181,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "puzzle"
     ],
     "v": "v.1.0",
     "vd": "2021-06-05",
@@ -49223,7 +49226,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "puzzle"
     ],
     "v": "v.1.0",
     "vd": "2021-06-05",
@@ -49461,7 +49464,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "shooter"
     ],
     "v": "v.0.2",
     "vd": "2021-05-29",
@@ -49506,7 +49509,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "platformer"
     ],
     "v": "v.1.0.0",
     "vd": "2021-05-27",
@@ -49551,7 +49554,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "shooter"
     ],
     "v": "v.1",
     "vd": "2021-05-26",
@@ -49596,7 +49599,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "puzzle"
     ],
     "v": "1.16",
     "vd": "2021-05-23",
@@ -49706,7 +49709,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "racing"
     ],
     "v": "1.08switchgit-vita/switch-rsn8887",
     "vd": "2021-05-22",
@@ -49761,7 +49764,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "puzzle"
     ],
     "v": "1.15",
     "vd": "2021-05-22",
@@ -49816,7 +49819,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "puzzle"
     ],
     "v": "1.15",
     "vd": "2021-05-22",
@@ -49871,7 +49874,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "survival"
     ],
     "v": "v.1.0.0",
     "vd": "2021-05-20",
@@ -49916,7 +49919,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "shooter"
     ],
     "v": "v.1.0",
     "vd": "2021-05-15",
@@ -50002,7 +50005,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "platformer"
     ],
     "v": "v.1.0",
     "vd": "2021-05-08",
@@ -50057,7 +50060,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "platformer"
     ],
     "v": "v.2.0.0.1",
     "vd": "2021-04-23",
@@ -50102,7 +50105,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "horror"
     ],
     "v": "v.2.02",
     "vd": "2021-04-19",
@@ -50147,7 +50150,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "racing"
     ],
     "v": "v.1.0.0",
     "vd": "2021-04-14",
@@ -50192,7 +50195,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "platformer"
     ],
     "v": "v.0.8",
     "vd": "2021-04-13",
@@ -50242,7 +50245,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "sports"
     ],
     "v": "v.1.0",
     "vd": "2021-04-13",
@@ -50287,7 +50290,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "adventure"
     ],
     "v": "v.1.1",
     "vd": "2021-04-10",
@@ -50334,9 +50337,9 @@
     "aids": [
       "sonicmastr"
     ],
-    "cid": "utilities",
+    "cid": "media",
     "sids": [
-      "other"
+      "video-player"
     ],
     "v": "v.1.01",
     "vd": "2021-04-09",
@@ -50391,7 +50394,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "horror"
     ],
     "v": "v.2.02",
     "vd": "2021-04-09",
@@ -50436,7 +50439,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "puzzle"
     ],
     "v": "v.1.07",
     "vd": "2021-04-08",
@@ -50481,7 +50484,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "horror"
     ],
     "v": "v.2.07",
     "vd": "2021-04-08",
@@ -50565,7 +50568,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "visual-novel"
     ],
     "v": "v.1.0.1",
     "vd": "2021-04-06",
@@ -50852,7 +50855,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "puzzle"
     ],
     "v": "v.2.6.6",
     "vd": "2021-03-17",
@@ -50942,7 +50945,8 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "platformer",
+      "puzzle"
     ],
     "v": "v.1.0",
     "vd": "2021-03-10",
@@ -50983,7 +50987,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "adventure"
     ],
     "v": "v.1.0",
     "vd": "2021-03-07",
@@ -51035,7 +51039,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "platformer"
     ],
     "v": "v1.0",
     "vd": "2021-03-06",
@@ -51374,7 +51378,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "platformer"
     ],
     "v": "v.1.1.0",
     "vd": "2021-01-23",
@@ -51429,7 +51433,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "platformer"
     ],
     "v": "v.1.1.0",
     "vd": "2021-01-23",
@@ -51484,7 +51488,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "platformer"
     ],
     "v": "v.1.1.0",
     "vd": "2021-01-20",
@@ -51539,7 +51543,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "platformer"
     ],
     "v": "v.1.1.0",
     "vd": "2021-01-20",
@@ -51676,7 +51680,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "platformer"
     ],
     "v": "v.0.2 Alpha",
     "vd": "2021-01-05",
@@ -51731,7 +51735,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "platformer"
     ],
     "v": "v.2",
     "vd": "2021-01-05",
@@ -51786,7 +51790,7 @@
     ],
     "cid": "emulators",
     "sids": [
-      "other"
+      "multi-system"
     ],
     "v": "Nightly",
     "vd": "2021-01-04",
@@ -51831,9 +51835,9 @@
     "aids": [
       "joel16"
     ],
-    "cid": "utilities",
+    "cid": "media",
     "sids": [
-      "other"
+      "image-viewer"
     ],
     "v": "v.1.40",
     "vd": "2020-12-31",
@@ -51887,7 +51891,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "shooter"
     ],
     "v": "v.1.05",
     "vd": "2020-12-31",
@@ -51928,7 +51932,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "fps"
     ],
     "v": "v.0.1",
     "vd": "2020-12-21",
@@ -52013,7 +52017,7 @@
     ],
     "cid": "emulators",
     "sids": [
-      "other"
+      "commodore"
     ],
     "v": "v.1.2",
     "vd": "2020-12-19",
@@ -52068,7 +52072,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "puzzle"
     ],
     "v": "v.0.0.3",
     "vd": "2020-12-12",
@@ -52456,7 +52460,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "puzzle"
     ],
     "v": "v.1.2.1",
     "vd": "2020-10-29",
@@ -52559,9 +52563,9 @@
     "aids": [
       "vitahex-games"
     ],
-    "cid": "utilities",
+    "cid": "education",
     "sids": [
-      "other"
+      "encyclopedia"
     ],
     "v": "v.0.3",
     "vd": "2020-10-05",
@@ -52671,9 +52675,9 @@
     "aids": [
       "cy33hc"
     ],
-    "cid": "utilities",
+    "cid": "customization",
     "sids": [
-      "other"
+      "livearea"
     ],
     "v": "v.1.01",
     "vd": "2020-09-30",
@@ -52776,7 +52780,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "racing"
     ],
     "v": "v.1.0",
     "vd": "2020-09-19",
@@ -52816,7 +52820,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "platformer"
     ],
     "v": "v.1.1",
     "vd": "2020-09-15",
@@ -52965,7 +52969,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "puzzle"
     ],
     "v": "v.1.1.0",
     "vd": "2020-09-07",
@@ -53009,7 +53013,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "arcade"
     ],
     "v": "v.0.9",
     "vd": "2020-09-05",
@@ -53060,7 +53064,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "horror"
     ],
     "v": "v.1.0.1",
     "vd": "2020-09-05",
@@ -53104,7 +53108,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "platformer"
     ],
     "v": "v.1.0.0",
     "vd": "2020-08-30",
@@ -53295,7 +53299,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "horror"
     ],
     "v": "v.1.4.3",
     "vd": "2020-08-12",
@@ -53432,7 +53436,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "fps"
     ],
     "v": "v.0.8",
     "vd": "2020-07-22",
@@ -53579,7 +53583,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "puzzle"
     ],
     "v": "v.7.2.2",
     "vd": "2020-07-05",
@@ -53634,7 +53638,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "puzzle"
     ],
     "v": "v.1.0",
     "vd": "2020-06-27",
@@ -53689,7 +53693,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "shooter"
     ],
     "v": "v.1.0",
     "vd": "2020-06-27",
@@ -53786,7 +53790,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "casual"
     ],
     "v": "v.1.0",
     "vd": "2020-06-10",
@@ -53886,7 +53890,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "arcade"
     ],
     "v": "v.1.0.0",
     "vd": "2020-06-07",
@@ -54059,7 +54063,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "arcade"
     ],
     "v": "v.2.0",
     "vd": "2020-05-30",
@@ -54100,7 +54104,7 @@
     ],
     "cid": "emulators",
     "sids": [
-      "other"
+      "nintendo-64"
     ],
     "v": "v.Nightly",
     "vd": "2020-05-29",
@@ -54151,7 +54155,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "casual"
     ],
     "v": "v.1.0",
     "vd": "2020-05-28",
@@ -54192,7 +54196,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "arcade"
     ],
     "v": "v.2.0",
     "vd": "2020-05-25",
@@ -54246,7 +54250,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "platformer"
     ],
     "v": "v.0.2.9",
     "vd": "2020-05-04",
@@ -54406,7 +54410,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "arcade"
     ],
     "v": "v.1.0",
     "vd": "2020-04-13",
@@ -54443,7 +54447,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "casual"
     ],
     "v": "v1.21",
     "vd": "2020-04-08",
@@ -54496,9 +54500,9 @@
     "aids": [
       "freakler"
     ],
-    "cid": "utilities",
+    "cid": "system",
     "sids": [
-      "other"
+      "system-information"
     ],
     "v": "v.0.02",
     "vd": "2020-04-01",
@@ -54703,7 +54707,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "sandbox"
     ],
     "v": "v.0.2",
     "vd": "2020-03-16",
@@ -54818,7 +54822,7 @@
     ],
     "cid": "utilities",
     "sids": [
-      "other"
+      "clock"
     ],
     "v": "v.1.03",
     "vd": "2020-02-11",
@@ -54873,7 +54877,7 @@
     ],
     "cid": "utilities",
     "sids": [
-      "other"
+      "clock"
     ],
     "v": "v.1.0",
     "vd": "2020-02-11",
@@ -54909,7 +54913,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "fps"
     ],
     "v": "v.1.0",
     "vd": "2020-01-28",
@@ -54959,7 +54963,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "fps"
     ],
     "v": "v.1.1",
     "vd": "2020-01-23",
@@ -55009,7 +55013,7 @@
     ],
     "cid": "utilities",
     "sids": [
-      "other"
+      "file-manager"
     ],
     "v": "v.2.02",
     "vd": "2020-01-19",
@@ -55064,7 +55068,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "arcade"
     ],
     "v": "v.1.0",
     "vd": "2020-01-14",
@@ -55248,7 +55252,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "shooter"
     ],
     "v": "v.1.0",
     "vd": "2019-12-13",
@@ -55327,7 +55331,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "platformer"
     ],
     "v": "v.1.1",
     "vd": "2019-11-20",
@@ -55458,9 +55462,9 @@
     "aids": [
       "skgleba"
     ],
-    "cid": "utilities",
+    "cid": "customization",
     "sids": [
-      "other"
+      "boot-animation"
     ],
     "v": "v.3.1",
     "vd": "2019-10-14",
@@ -55512,7 +55516,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "platformer"
     ],
     "v": "v.1.7",
     "vd": "2019-10-13",
@@ -55605,7 +55609,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "rpg"
     ],
     "v": "v.1.3",
     "vd": "2019-09-09",
@@ -55660,7 +55664,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "puzzle"
     ],
     "v": "v.1",
     "vd": "2019-09-08",
@@ -55747,7 +55751,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "puzzle"
     ],
     "v": "v.2.1",
     "vd": "2019-09-03",
@@ -55800,9 +55804,9 @@
     "aids": [
       "windsurfer1122"
     ],
-    "cid": "utilities",
+    "cid": "system",
     "sids": [
-      "other"
+      "account"
     ],
     "v": "v.0.91",
     "vd": "2019-09-01",
@@ -55982,7 +55986,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "racing"
     ],
     "v": "v.1.0",
     "vd": "2019-08-26",
@@ -56056,7 +56060,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "fps"
     ],
     "v": "v0.5.1",
     "vd": "2019-08-22",
@@ -56195,7 +56199,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "arcade"
     ],
     "v": "v.1.0",
     "vd": "2019-08-03",
@@ -56240,7 +56244,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "platformer"
     ],
     "v": "v.1.05r",
     "vd": "2019-07-23",
@@ -56279,9 +56283,9 @@
     "aids": [
       "joel16"
     ],
-    "cid": "utilities",
+    "cid": "media",
     "sids": [
-      "other"
+      "music-player"
     ],
     "v": "v.2.10",
     "vd": "2019-07-17",
@@ -56333,7 +56337,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "trivia"
     ],
     "v": "v.1.0",
     "vd": "2019-07-01",
@@ -56372,7 +56376,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "racing"
     ],
     "v": "v.1.0",
     "vd": "2019-06-29",
@@ -56417,7 +56421,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "arcade"
     ],
     "v": "v.1.02",
     "vd": "2019-06-22",
@@ -56527,7 +56531,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "puzzle"
     ],
     "v": "v.0.5",
     "vd": "2019-06-03",
@@ -56567,7 +56571,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "arcade"
     ],
     "v": "v.1.0",
     "vd": "2019-05-30",
@@ -56604,7 +56608,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "puzzle"
     ],
     "v": "v.1.0",
     "vd": "2019-05-24",
@@ -56643,9 +56647,9 @@
     "aids": [
       "mccallum99"
     ],
-    "cid": "utilities",
+    "cid": "system",
     "sids": [
-      "other"
+      "boot"
     ],
     "v": "v.1.08",
     "vd": "2019-05-18",
@@ -56697,7 +56701,9 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "platformer",
+      "puzzle",
+      "action"
     ],
     "v": "v.2.5",
     "vd": "2019-05-10",
@@ -56878,7 +56884,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "action"
     ],
     "v": "v.0.26",
     "vd": "2019-05-02",
@@ -56915,7 +56921,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "platformer"
     ],
     "v": "Demo v.2",
     "vd": "2019-05-01",
@@ -56954,7 +56960,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "platformer"
     ],
     "v": "v.1.10",
     "vd": "2019-04-29",
@@ -56995,7 +57001,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "arcade"
     ],
     "v": "v.1.5",
     "vd": "2019-04-28",
@@ -57050,7 +57056,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "shooter"
     ],
     "v": "v.0.92",
     "vd": "2019-04-27",
@@ -57095,7 +57101,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "shooter"
     ],
     "v": "v.0.62",
     "vd": "2019-04-27",
@@ -57140,7 +57146,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "platformer"
     ],
     "v": "v.1.0",
     "vd": "2019-04-26",
@@ -57273,7 +57279,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "card"
     ],
     "v": "v.1.0",
     "vd": "2019-04-23",
@@ -57315,7 +57321,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "platformer"
     ],
     "v": "v.1.1",
     "vd": "2019-04-23",
@@ -57472,7 +57478,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "platformer"
     ],
     "v": "Demo",
     "vd": "2019-04-16",
@@ -57517,7 +57523,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "platformer"
     ],
     "v": "v.1.02",
     "vd": "2019-04-15",
@@ -57870,7 +57876,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "simulation"
     ],
     "v": "v.0.2",
     "vd": "2019-03-25",
@@ -57951,7 +57957,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "puzzle"
     ],
     "v": "v.0.5",
     "vd": "2019-03-13",
@@ -58000,7 +58006,7 @@
     ],
     "cid": "utilities",
     "sids": [
-      "other"
+      "downloader"
     ],
     "v": "v.2.5",
     "vd": "2019-03-07",
@@ -58046,7 +58052,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "simulation"
     ],
     "v": "v.0.3",
     "vd": "2019-03-07",
@@ -58137,7 +58143,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "fps"
     ],
     "v": "v.0.21",
     "vd": "2019-02-15",
@@ -58385,7 +58391,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "shooter"
     ],
     "v": "v.1.2",
     "vd": "2019-01-28",
@@ -58438,9 +58444,9 @@
     "aids": [
       "skgleba"
     ],
-    "cid": "utilities",
+    "cid": "system",
     "sids": [
-      "other"
+      "storage"
     ],
     "v": "v.4",
     "vd": "2019-01-27",
@@ -58542,9 +58548,9 @@
       "luck",
       "kylon"
     ],
-    "cid": "utilities",
+    "cid": "system",
     "sids": [
-      "other"
+      "system-manager"
     ],
     "v": "v.6.0",
     "vd": "2019-01-06",
@@ -58584,9 +58590,9 @@
     "aids": [
       "kylon"
     ],
-    "cid": "utilities",
+    "cid": "customization",
     "sids": [
-      "other"
+      "themes"
     ],
     "v": "v.2.1",
     "vd": "2019-01-06",
@@ -58632,7 +58638,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "platformer"
     ],
     "v": "v.1.0",
     "vd": "2019-01-03",
@@ -58684,7 +58690,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "platformer"
     ],
     "v": "v.1.0",
     "vd": "2019-01-03",
@@ -58788,7 +58794,7 @@
     ],
     "cid": "utilities",
     "sids": [
-      "other"
+      "backup"
     ],
     "v": "v.2.00",
     "vd": "2018-12-31",
@@ -58882,7 +58888,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "puzzle"
     ],
     "v": "v.1.0",
     "vd": "2018-12-06",
@@ -58919,7 +58925,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "puzzle"
     ],
     "v": "pre-v2",
     "vd": "2018-12-02",
@@ -58969,7 +58975,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "platformer"
     ],
     "v": "v.1.0",
     "vd": "2018-10-24",
@@ -59207,7 +59213,7 @@
     ],
     "cid": "utilities",
     "sids": [
-      "other"
+      "installer"
     ],
     "v": "v.0.6",
     "vd": "2018-07-02",
@@ -59249,7 +59255,7 @@
     ],
     "cid": "emulators",
     "sids": [
-      "other"
+      "arcade"
     ],
     "v": "v.1.57",
     "vd": "2018-06-28",
@@ -59299,7 +59305,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "adventure"
     ],
     "v": "v.1.3",
     "vd": "2018-05-09",
@@ -59394,7 +59400,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "adventure"
     ],
     "v": "v.1.1.1",
     "vd": "2018-05-04",
@@ -59444,7 +59450,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "adventure"
     ],
     "v": "v.1.5",
     "vd": "2018-05-02",
@@ -59549,7 +59555,7 @@
     ],
     "cid": "utilities",
     "sids": [
-      "other"
+      "save-manager"
     ],
     "v": "v.2.0.0",
     "vd": "2018-04-14",
@@ -59597,7 +59603,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "platformer"
     ],
     "v": "v.1.1",
     "vd": "2018-04-13",
@@ -59647,9 +59653,9 @@
     "aids": [
       "rinnegatamante"
     ],
-    "cid": "utilities",
+    "cid": "customization",
     "sids": [
-      "other"
+      "livearea"
     ],
     "v": "v.1.0",
     "vd": "2018-04-08",
@@ -59749,7 +59755,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "trivia"
     ],
     "v": "v.1.1A-TH1",
     "vd": "2018-04-06",
@@ -59792,9 +59798,9 @@
       "rinnegatamante",
       "ifrit05"
     ],
-    "cid": "utilities",
+    "cid": "games",
     "sids": [
-      "other"
+      "trivia"
     ],
     "v": "v.1.1A-TH1",
     "vd": "2018-04-06",
@@ -59844,7 +59850,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "puzzle"
     ],
     "v": "v.0.8",
     "vd": "2018-04-02",
@@ -59892,7 +59898,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "puzzle"
     ],
     "v": "v.0.7A-TH1",
     "vd": "2018-03-29",
@@ -59987,7 +59993,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "metroidvania"
     ],
     "v": "v.1.1.1",
     "vd": "2018-03-09",
@@ -60085,9 +60091,9 @@
     "aids": [
       "arkanite"
     ],
-    "cid": "utilities",
+    "cid": "media",
     "sids": [
-      "other"
+      "video-player"
     ],
     "v": "v.0.01a",
     "vd": "2018-02-27",
@@ -60223,7 +60229,7 @@
     ],
     "cid": "utilities",
     "sids": [
-      "other"
+      "calculator"
     ],
     "v": "v.0010",
     "vd": "2018-02-06",
@@ -60277,7 +60283,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "platformer"
     ],
     "v": "v.1.4",
     "vd": "2018-01-12",
@@ -60330,7 +60336,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "platformer"
     ],
     "v": "v.1.0",
     "vd": "2017-12-30",
@@ -60380,7 +60386,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "shooter"
     ],
     "v": "v.1.0",
     "vd": "2017-12-29",
@@ -60428,9 +60434,9 @@
     "aids": [
       "arkanite"
     ],
-    "cid": "utilities",
+    "cid": "networking",
     "sids": [
-      "other"
+      "remote-desktop"
     ],
     "v": "v.0.8b",
     "vd": "2017-12-24",
@@ -60606,9 +60612,9 @@
     "aids": [
       "devingdev"
     ],
-    "cid": "utilities",
+    "cid": "networking",
     "sids": [
-      "other"
+      "messaging"
     ],
     "v": "v.1.5fix1",
     "vd": "2017-11-07",
@@ -60663,7 +60669,7 @@
     ],
     "cid": "utilities",
     "sids": [
-      "other"
+      "launcher"
     ],
     "v": "v.0.1.2",
     "vd": "2017-10-29",
@@ -60902,9 +60908,9 @@
     "aids": [
       "joel16"
     ],
-    "cid": "utilities",
+    "cid": "system",
     "sids": [
-      "other"
+      "system-information"
     ],
     "v": "v.0.7.4",
     "vd": "2017-10-17",
@@ -60953,9 +60959,9 @@
     "aids": [
       "joel16"
     ],
-    "cid": "utilities",
+    "cid": "system",
     "sids": [
-      "other"
+      "system-information"
     ],
     "v": "v.0.7.4",
     "vd": "2017-10-17",
@@ -61006,9 +61012,9 @@
     "aids": [
       "rinnegatamante"
     ],
-    "cid": "utilities",
+    "cid": "modding",
     "sids": [
-      "other"
+      "save-editing"
     ],
     "v": "v.1.1",
     "vd": "2017-10-09",
@@ -61057,7 +61063,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "board"
     ],
     "v": "v.1.0",
     "vd": "2017-10-04",
@@ -61205,7 +61211,7 @@
     ],
     "cid": "utilities",
     "sids": [
-      "other"
+      "calculator"
     ],
     "v": "v.0.3",
     "vd": "2017-09-28",
@@ -61255,7 +61261,7 @@
     ],
     "cid": "utilities",
     "sids": [
-      "other"
+      "notes"
     ],
     "v": "v.1.0",
     "vd": "2017-09-15",
@@ -61297,7 +61303,7 @@
     ],
     "cid": "utilities",
     "sids": [
-      "other"
+      "notes"
     ],
     "v": "v.1.0",
     "vd": "2017-09-15",
@@ -61339,9 +61345,9 @@
     "aids": [
       "pyroesp"
     ],
-    "cid": "utilities",
+    "cid": "media",
     "sids": [
-      "other"
+      "audio"
     ],
     "v": "v.0.1.6",
     "vd": "2017-09-08",
@@ -61385,9 +61391,9 @@
     "aids": [
       "pyroesp"
     ],
-    "cid": "utilities",
+    "cid": "media",
     "sids": [
-      "other"
+      "audio"
     ],
     "v": "v.0.1.6",
     "vd": "2017-09-08",
@@ -61477,7 +61483,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "arcade"
     ],
     "v": "v.1.10",
     "vd": "2017-09-06",
@@ -61527,7 +61533,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "shooter"
     ],
     "v": "v.0.1.0",
     "vd": "2017-09-04",
@@ -61570,9 +61576,9 @@
     "aids": [
       "vitahex-games"
     ],
-    "cid": "utilities",
+    "cid": "media",
     "sids": [
-      "other"
+      "recorder"
     ],
     "v": "v.1.0",
     "vd": "2017-08-31",
@@ -61612,9 +61618,9 @@
     "aids": [
       "vitahex-games"
     ],
-    "cid": "utilities",
+    "cid": "media",
     "sids": [
-      "other"
+      "camera"
     ],
     "v": "v.1.1",
     "vd": "2017-08-16",
@@ -61701,7 +61707,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "arcade"
     ],
     "v": "v.1.0",
     "vd": "2017-08-06",
@@ -61743,9 +61749,9 @@
     "aids": [
       "rinnegatamante"
     ],
-    "cid": "utilities",
+    "cid": "development",
     "sids": [
-      "other"
+      "interpreter"
     ],
     "v": "r6",
     "vd": "2017-07-31",
@@ -61982,7 +61988,7 @@
     ],
     "cid": "utilities",
     "sids": [
-      "other"
+      "installer"
     ],
     "v": "v.1.15",
     "vd": "2017-06-22",
@@ -62110,7 +62116,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "shooter"
     ],
     "v": "r8",
     "vd": "2017-05-25",
@@ -62249,9 +62255,9 @@
     "aids": [
       "rinnegatamante"
     ],
-    "cid": "utilities",
+    "cid": "system",
     "sids": [
-      "other"
+      "compatibility"
     ],
     "v": "v.1.2",
     "vd": "2017-04-29",
@@ -62299,9 +62305,9 @@
     "aids": [
       "devnoname120"
     ],
-    "cid": "utilities",
+    "cid": "system",
     "sids": [
-      "other"
+      "boot"
     ],
     "v": "v.0.10",
     "vd": "2017-04-18",
@@ -62402,9 +62408,9 @@
     "aids": [
       "yoyz"
     ],
-    "cid": "utilities",
+    "cid": "media",
     "sids": [
-      "other"
+      "audio"
     ],
     "v": "v.0.77a",
     "vd": "2017-04-17",
@@ -62530,9 +62536,9 @@
     "aids": [
       "celesteblue"
     ],
-    "cid": "utilities",
+    "cid": "customization",
     "sids": [
-      "other"
+      "livearea"
     ],
     "v": "v.3.1",
     "vd": "2017-03-20",
@@ -62713,9 +62719,9 @@
     "aids": [
       "joel16"
     ],
-    "cid": "utilities",
+    "cid": "networking",
     "sids": [
-      "other"
+      "network-tools"
     ],
     "v": "v.0.1",
     "vd": "2017-03-17",
@@ -62751,7 +62757,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "platformer"
     ],
     "v": "v.1.0",
     "vd": "2017-03-14",
@@ -62800,7 +62806,7 @@
     ],
     "cid": "utilities",
     "sids": [
-      "other"
+      "homebrew-store"
     ],
     "v": "v.0.95",
     "vd": "2017-03-05",
@@ -62930,7 +62936,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "puzzle"
     ],
     "v": "v.GNU_Robbo_0.68_PSVITA",
     "vd": "2017-02-20",
@@ -62984,7 +62990,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "puzzle"
     ],
     "v": "v.BlockOut_II_PSVITA_2.5",
     "vd": "2017-02-20",
@@ -63036,9 +63042,9 @@
     "aids": [
       "markus95"
     ],
-    "cid": "utilities",
+    "cid": "customization",
     "sids": [
-      "other"
+      "livearea"
     ],
     "v": "v.1.1",
     "vd": "2017-02-12",
@@ -63113,9 +63119,9 @@
     "aids": [
       "shadowprince"
     ],
-    "cid": "utilities",
+    "cid": "customization",
     "sids": [
-      "other"
+      "controller-layout"
     ],
     "v": "Alpha 1",
     "vd": "2017-01-28",
@@ -63157,7 +63163,7 @@
     ],
     "cid": "emulators",
     "sids": [
-      "other"
+      "snes"
     ],
     "v": "v.1.3.0",
     "vd": "2017-01-15",
@@ -63305,7 +63311,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "puzzle"
     ],
     "v": "v.1.00",
     "vd": "2017-01-05",
@@ -63389,9 +63395,9 @@
     "aids": [
       "kanadeengel"
     ],
-    "cid": "utilities",
+    "cid": "system",
     "sids": [
-      "other"
+      "system-manager"
     ],
     "v": "v2.0",
     "vd": "2016-12-31",
@@ -63498,9 +63504,9 @@
       "deltaclock",
       "kanadeengel"
     ],
-    "cid": "utilities",
+    "cid": "system",
     "sids": [
-      "other"
+      "system-manager"
     ],
     "v": "v2.0",
     "vd": "2016-12-31",
@@ -63551,7 +63557,7 @@
     ],
     "cid": "utilities",
     "sids": [
-      "other"
+      "downloader"
     ],
     "v": "v.0.1",
     "vd": "2016-12-06",
@@ -63687,7 +63693,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "puzzle"
     ],
     "v": "1.0",
     "rd": "2016-11-14",
@@ -63736,7 +63742,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "sandbox"
     ],
     "v": "v.1.0",
     "vd": "2016-11-07",
@@ -63783,9 +63789,9 @@
     "aids": [
       "luck"
     ],
-    "cid": "utilities",
+    "cid": "system",
     "sids": [
-      "other"
+      "boot"
     ],
     "v": "v.1.1",
     "vd": "2016-11-03",
@@ -63819,9 +63825,9 @@
     "aids": [
       "luck"
     ],
-    "cid": "utilities",
+    "cid": "system",
     "sids": [
-      "other"
+      "boot"
     ],
     "v": "v.1.0",
     "vd": "2016-11-03",
@@ -63857,7 +63863,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "shooter"
     ],
     "v": "v.1.0",
     "vd": "2016-10-29",
@@ -63897,9 +63903,9 @@
     "aids": [
       "onerice07"
     ],
-    "cid": "utilities",
+    "cid": "modding",
     "sids": [
-      "other"
+      "save-editing"
     ],
     "v": "v.2.1.0",
     "vd": "2016-10-26",
@@ -63933,9 +63939,9 @@
     "aids": [
       "lupo511"
     ],
-    "cid": "utilities",
+    "cid": "system",
     "sids": [
-      "other"
+      "storage"
     ],
     "v": "v.0.02",
     "vd": "2016-10-26",
@@ -63981,9 +63987,9 @@
     "aids": [
       "red7s"
     ],
-    "cid": "utilities",
+    "cid": "networking",
     "sids": [
-      "other"
+      "ftp"
     ],
     "v": "v.0.1",
     "vd": "2016-10-24",
@@ -64029,7 +64035,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "platformer"
     ],
     "v": "v.0.4.2",
     "vd": "2016-10-24",
@@ -64186,7 +64192,7 @@
     ],
     "cid": "utilities",
     "sids": [
-      "other"
+      "homebrew-store"
     ],
     "v": "v.0.3",
     "vd": "2016-10-21",
@@ -64280,9 +64286,9 @@
     "aids": [
       "onerice07"
     ],
-    "cid": "utilities",
+    "cid": "modding",
     "sids": [
-      "other"
+      "save-editing"
     ],
     "v": "v.2.1.0",
     "vd": "2016-10-15",
@@ -64318,7 +64324,7 @@
     ],
     "cid": "utilities",
     "sids": [
-      "other"
+      "calculator"
     ],
     "v": "v.1.0",
     "vd": "2016-10-09",
@@ -64492,7 +64498,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "puzzle"
     ],
     "v": "v.0.01",
     "vd": "2016-10-02",
@@ -64534,7 +64540,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "platformer"
     ],
     "v": "v.1.0",
     "vd": "2016-09-27",
@@ -64581,7 +64587,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "platformer"
     ],
     "v": "v.1.12",
     "vd": "2016-09-26",
@@ -64629,7 +64635,7 @@
     ],
     "cid": "utilities",
     "sids": [
-      "other"
+      "homebrew-store"
     ],
     "v": "v.1.1",
     "vd": "2016-09-22",
@@ -64665,7 +64671,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "shooter"
     ],
     "v": "16-09-19",
     "vd": "2016-09-20",
@@ -64715,9 +64721,9 @@
     "aids": [
       "pendor"
     ],
-    "cid": "utilities",
+    "cid": "system",
     "sids": [
-      "other"
+      "account"
     ],
     "v": "v.2.4",
     "vd": "2016-09-18",
@@ -64756,9 +64762,9 @@
     "aids": [
       "rinnegatamante"
     ],
-    "cid": "utilities",
+    "cid": "networking",
     "sids": [
-      "other"
+      "messaging"
     ],
     "v": "v.1.1",
     "vd": "2016-09-15",
@@ -64884,7 +64890,7 @@
     ],
     "cid": "utilities",
     "sids": [
-      "other"
+      "text-editor"
     ],
     "v": "v.1.1.1",
     "vd": "2016-09-06",
@@ -64928,7 +64934,7 @@
     ],
     "cid": "utilities",
     "sids": [
-      "other"
+      "battery"
     ],
     "v": "v.1.0",
     "vd": "2016-09-04",
@@ -64969,9 +64975,9 @@
     "aids": [
       "namelessghoul0"
     ],
-    "cid": "utilities",
+    "cid": "system",
     "sids": [
-      "other"
+      "storage"
     ],
     "v": "v.1.2",
     "vd": "2016-09-02",
@@ -65005,9 +65011,9 @@
     "aids": [
       "ruben-wolfe"
     ],
-    "cid": "utilities",
+    "cid": "customization",
     "sids": [
-      "other"
+      "themes"
     ],
     "v": "v.1.0",
     "vd": "2016-09-02",
@@ -65143,9 +65149,9 @@
       "namelessghoul0",
       "pookette"
     ],
-    "cid": "utilities",
+    "cid": "system",
     "sids": [
-      "other"
+      "diagnostics"
     ],
     "v": "v.1.3",
     "vd": "2016-08-29",
@@ -65242,7 +65248,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "adventure"
     ],
     "v": "v.1.0",
     "vd": "2016-08-23",
@@ -65373,7 +65379,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "card"
     ],
     "v": "v.1.2",
     "vd": "2016-08-22",
@@ -65416,7 +65422,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "puzzle"
     ],
     "v": "v.1.1",
     "vd": "2016-08-22",
@@ -65453,7 +65459,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "puzzle"
     ],
     "v": "v.0.2",
     "vd": "2016-08-22",
@@ -65495,7 +65501,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "shooter"
     ],
     "v": "v.1.0",
     "vd": "2016-08-20",
@@ -65540,7 +65546,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "casual"
     ],
     "v": "v.1.3",
     "vd": "2016-08-19",
@@ -65582,7 +65588,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "platformer"
     ],
     "v": "Build 531",
     "vd": "2016-08-18",
@@ -65807,9 +65813,9 @@
     "aids": [
       "xyzz"
     ],
-    "cid": "utilities",
+    "cid": "customization",
     "sids": [
-      "other"
+      "controller-layout"
     ],
     "v": "v.1.0",
     "vd": "2016-08-11",
@@ -65911,7 +65917,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "puzzle"
     ],
     "v": "v.0.1",
     "vd": "2016-08-09",
@@ -65960,7 +65966,7 @@
     ],
     "cid": "emulators",
     "sids": [
-      "other"
+      "nintendo-ds"
     ],
     "v": "v.0.2",
     "vd": "2016-08-09",
@@ -66006,7 +66012,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "casual"
     ],
     "v": "v.1.0",
     "vd": "2016-08-09",
@@ -66048,7 +66054,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "puzzle"
     ],
     "v": "v.1.3",
     "vd": "2016-08-08",
@@ -66088,9 +66094,9 @@
     "aids": [
       "gnmmarechal"
     ],
-    "cid": "utilities",
+    "cid": "system",
     "sids": [
-      "other"
+      "compatibility"
     ],
     "v": "v.1.0c",
     "vd": "2016-08-06",
@@ -66142,7 +66148,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "puzzle"
     ],
     "v": "v.1.0",
     "vd": "2016-08-04",
@@ -66238,7 +66244,8 @@
     ],
     "cid": "emulators",
     "sids": [
-      "other"
+      "game-boy",
+      "game-boy-color"
     ],
     "v": "v.1.2",
     "vd": "2016-08-01",
@@ -66290,7 +66297,7 @@
     ],
     "cid": "ports",
     "sids": [
-      "other"
+      "board"
     ],
     "v": "v.1.1",
     "vd": "2016-08-01",
@@ -66381,7 +66388,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "arcade"
     ],
     "v": "v.1.0",
     "vd": "2016-07-31",
@@ -66428,7 +66435,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "board"
     ],
     "v": "v.1.1",
     "vd": "2016-07-30",
@@ -66474,9 +66481,9 @@
     "aids": [
       "kankertje"
     ],
-    "cid": "utilities",
+    "cid": "system",
     "sids": [
-      "other"
+      "compatibility"
     ],
     "v": "v.1.1",
     "vd": "2016-07-30",
@@ -66517,7 +66524,7 @@
     ],
     "cid": "games",
     "sids": [
-      "other"
+      "arcade"
     ],
     "v": "v.1.0",
     "vd": "2016-07-30",
@@ -66648,7 +66655,7 @@
     ],
     "cid": "emulators",
     "sids": [
-      "other"
+      "snes"
     ],
     "v": "v.1.1-HENkaku",
     "vd": "2016-07-29",
@@ -66703,7 +66710,7 @@
     ],
     "cid": "emulators",
     "sids": [
-      "other"
+      "master-system"
     ],
     "v": "v.1.3.1",
     "vd": "2016-07-29",
@@ -66758,7 +66765,7 @@
     ],
     "cid": "emulators",
     "sids": [
-      "other"
+      "neo-geo-pocket"
     ],
     "v": "v.0.71.15",
     "vd": "2016-07-29",
@@ -66813,7 +66820,7 @@
     ],
     "cid": "emulators",
     "sids": [
-      "other"
+      "genesis"
     ],
     "v": "v.1.7.5-RC",
     "vd": "2016-07-29",
@@ -66868,7 +66875,7 @@
     ],
     "cid": "emulators",
     "sids": [
-      "other"
+      "atari"
     ],
     "v": "v.1.4",
     "vd": "2016-07-29",

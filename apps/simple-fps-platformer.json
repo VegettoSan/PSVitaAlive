@@ -8,9 +8,9 @@
     "megagameboy",
     "jakibaki"
   ],
-  "cid": "utilities",
+  "cid": "games",
   "sids": [
-    "other"
+    "platformer"
   ],
   "v": "v.1.6",
   "vd": "2023-09-06",

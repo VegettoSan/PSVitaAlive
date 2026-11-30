@@ -7,9 +7,9 @@
   "aids": [
     "namelessghoul0"
   ],
-  "cid": "utilities",
+  "cid": "system",
   "sids": [
-    "other"
+    "storage"
   ],
   "v": "v.1.2",
   "vd": "2016-09-02",

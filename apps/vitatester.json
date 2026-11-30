@@ -9,9 +9,9 @@
     "namelessghoul0",
     "pookette"
   ],
-  "cid": "utilities",
+  "cid": "system",
   "sids": [
-    "other"
+    "diagnostics"
   ],
   "v": "v.1.3",
   "vd": "2016-08-29",

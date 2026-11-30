@@ -7,9 +7,9 @@
   "aids": [
     "lp1"
   ],
-  "cid": "utilities",
+  "cid": "networking",
   "sids": [
-    "other"
+    "network-tools"
   ],
   "v": "v.0.10.0",
   "vd": "2025-01-10",

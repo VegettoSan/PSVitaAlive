@@ -9,7 +9,7 @@
   ],
   "cid": "ports",
   "sids": [
-    "other"
+    "fps"
   ],
   "req": "- This port does not include the original game data. You'll need to obtain the files from a compatible Descent release and copy them to ux0:data/descent/.\n- Copy it to ux0:data/descent/.\n- Option 2: a recorded soundtrack (.dxa). The DXX-Rebirth soundtrack packs also work. They're recordings of the music played on real hardware, like the Roland SC-55 or the Sound Blaster AWE32. Download one of the Descent 1 packs (the ones starting with d1, or D1X-ARACHNO.DXA) from https://github.com/pudlez/dxx-addons/releases and copy the .dxa file as it is to ux0:data/descent/. Don't extract it, and only put one pack in the folder. A good one to start with is d1xr-sc55-music.dxa.\n- Install Descent ディセント.vpk using VitaShell, then copy the required game files to ux0:data/descent/.\n- You can also put additional command-line arguments in ux0:data/descent/args.txt. If the game encounters a fatal error, it writes the details to ux0:data/descent/error.log.",
   "st": "Archive",

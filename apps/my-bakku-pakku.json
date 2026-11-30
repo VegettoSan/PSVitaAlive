@@ -9,7 +9,9 @@
   ],
   "cid": "games",
   "sids": [
-    "other"
+    "platformer",
+    "puzzle",
+    "action"
   ],
   "v": "v.2.5",
   "vd": "2019-05-10",
