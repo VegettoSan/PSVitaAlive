@@ -200,9 +200,9 @@
     "v": "1.0.1",
     "vd": "2026-11-29",
     "sz": 2158624,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/babel-recomp/b2c12ce9fb78a5f6cc64c6d1d6ca733fd0984686efcd3bbdf7aa83f107752ccb.png",
+    "ic": "https://archive.org/download/psvitaalive-babel-recomp/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/babel-recomp/cc0c25937fec96041812d61d16f6a93617b6600263e6455e1ec90a39912f45e4.png"
+      "https://archive.org/download/psvitaalive-babel-recomp/shot_01.png"
     ],
     "sn": "Orbit",
     "si": "gh:1422604862",
@@ -217,7 +217,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/mrOt4/babel-recomp/releases/download/v1.0.1/babel-recomp-1.0.1-vita.vpk",
+        "u": "https://archive.org/download/psvitaalive-babel-recomp/babel-recomp%20v1.0.1.vpk",
         "rec": true
       }
     ]
@@ -284,10 +284,10 @@
     "v": "01.00",
     "vd": "2026-11-29",
     "sz": 2595110,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gofvita/026d4d55e5ec4e99be51c86063ac5a03896620b5f5dd9c18523479e1b10be47b.png",
+    "ic": "https://archive.org/download/psvitaalive-gofvita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gofvita/4a3200296fcfe471c04137df38fea123a6f1845e6d5d2f08770a87f36b84b31c.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gofvita/bf6ad4bf75be31ba0a0e354a3b17d5288bcad65efd097b8f83a8ddcbe7a12520.png"
+      "https://archive.org/download/psvitaalive-gofvita/shot_01.png",
+      "https://archive.org/download/psvitaalive-gofvita/shot_02.png"
     ],
     "sn": "Orbit",
     "si": "gh:1431002774",
@@ -302,7 +302,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Alberwood/gofvita/releases/download/v01.00/Galaxy.on.Fire.vpk",
+        "u": "https://archive.org/download/psvitaalive-gofvita/gofvita%20v01.00.vpk",
         "rec": true
       }
     ]
@@ -13258,9 +13258,9 @@
     "v": "1.1.0",
     "vd": "2026-10-10",
     "sz": 1416385,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/space-shooter-vita/bfa0515446a9dd53832f9398fe09cdfefd7f85f5ae301480c7eb1ff475f09d30.png",
+    "ic": "https://archive.org/download/psvitaalive-space-shooter-vita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/space-shooter-vita/e7cd91771a97f7569dcb5d04408c5c9235d896ed8751ecb857a916a7f29f44f2.png"
+      "https://archive.org/download/psvitaalive-space-shooter-vita/shot_01.png"
     ],
     "sn": "Orbit",
     "si": "gh:1412683150",
@@ -13275,7 +13275,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/MetalSyntax/Space-Shooter-Vita/releases/download/v1.1.0/ShooterSpace.vpk",
+        "u": "https://archive.org/download/psvitaalive-space-shooter-vita/space-shooter-vita%20v1.1.0.vpk",
         "rec": true
       }
     ]
