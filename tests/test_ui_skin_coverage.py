@@ -162,7 +162,17 @@ assert "((nav&SCE_CTRL_RIGHT)||(pressed&SCE_CTRL_CROSS))&&selectedIndex()>=0" in
 split_tap = body("// --- Left list ---", "// --- Right detail panel ---")
 assert "state_.activePanel = UiPanel::Detail;" in split_tap
 assert "releaseScreenshotTextures();" in split_tap and "state_.linkNavigation=false;" in split_tap
-assert source.count("if (touchStartX_ >= SCREEN_W / 2)") == 2
+# Both directions use the same 25/75 boundary as the renderer and tap handling.
+assert source.count("if (touchStartX_ >= CATALOG_PANEL_W)") == 2
+assert "const int mid = CATALOG_PANEL_W;" in source
+assert "lw=CATALOG_PANEL_W;drawCatalogPanel" in source
+assert "CATALOG_PANEL_W=DetailExpandedLayout::catalogWidth" in source
+assert "DETAIL_PANEL_W=DetailExpandedLayout::detailWidth" in source
+assert "SCREEN_W / 2" not in split_tap
+assert "drawCompactCatalogCard(catalogView()[i]" in catalog
+assert "DetailExpandedLayout::action(dx,dy,dw)" in source
+assert "DetailExpandedLayout::action(x,y,w)" in source
+assert "gallery_.resident(count,queueProtected_,imageNowUs)" in source
 scan_loading = inspector.split("if (installedDataWorker_ >= 0 && installedDataAction_ != -3)",1)[1].split("if (installedDataResultVisible_)",1)[0]
 for marker in ("ui_panel_inset","icon_storage","ui_progress_track","ui_progress_fill","StorageLayout::loadingSegmentOffset","knownTotal","ID_APPS_PROGRESS","ID_FOLDERS_READ","ID_FILES_READ","ID_CANCEL_SCAN"):
     assert marker in scan_loading, marker

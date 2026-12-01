@@ -1260,8 +1260,13 @@ void drawMarqueeText(const ::psvitaalive::ui::UiFont* font, int x, int y, int ma
         std::string s = text;
         const char* dots = "...";
         const int dotsW = ::psvitaalive::ui::uiTextWidth(font, scale, dots);
-        while (s.size() > 1 && ::psvitaalive::ui::uiTextWidth(font, scale, s.c_str()) + dotsW > maxW)
-            s.pop_back();
+        // Truncate at a complete UTF-8 glyph; never feed a partial glyph to PGF/FT.
+        while (!s.empty() && ::psvitaalive::ui::uiTextWidth(font, scale, s.c_str()) + dotsW > maxW) {
+            size_t cut=s.size()-1;
+            while(cut>0&&(static_cast<unsigned char>(s[cut])&0xC0)==0x80)--cut;
+            s.resize(cut);
+        }
+        if(dotsW>maxW)return;
         while (!s.empty() && (unsigned char)s.back() < 0x80 && (s.back() == ' ' || s.back() == '.'))
             s.pop_back();
         s += dots;
@@ -1278,7 +1283,7 @@ void drawMarqueeText(const ::psvitaalive::ui::UiFont* font, int x, int y, int ma
     if (t > 1200ULL) offset = static_cast<int>((t - 1200ULL) / 28ULL);
     if (offset > cycle) offset = cycle;
     int x0 = x;
-    int y0 = y - 20;
+    int y0 = y - std::max(20,static_cast<int>(13.f*scale*getUiFontScalePercent()/100.f)+12);
     int x1 = x + maxW;
     int y1 = y + 6;
     if (x0 < parentClipL) x0 = parentClipL;
@@ -5136,7 +5141,7 @@ void FullCatalogScreen::refreshDetailPluginStatus() {
             detailPluginInstalled_[n] = isPluginAlreadyInstalled(links[n]);
     }
 }
-void FullCatalogScreen::startOpeningDetail(){if(state_.mode!=UiMode::FULL_CATALOG||catalogLoading_||installProgressActive_||selectedIndex()<0)return;refreshDetailPluginStatus();state_.detailScroll=0;detailScrollBeforeLinkMode_=0;state_.linkFocus=-1;state_.linkNavigation=false;state_.transitionStart=sceKernelGetProcessTimeWide();gallery_.reset();galleryItemId_.clear();state_.mode=UiMode::OPENING_DETAIL;}void FullCatalogScreen::startClosingDetail(){
+void FullCatalogScreen::startOpeningDetail(){if(state_.mode!=UiMode::FULL_CATALOG||catalogLoading_||installProgressActive_||selectedIndex()<0)return;refreshDetailPluginStatus();state_.detailScroll=0;detailScrollBeforeLinkMode_=0;state_.linkFocus=-1;state_.linkNavigation=false;state_.transitionStart=sceKernelGetProcessTimeWide();gallery_.reset();galleryItemId_.clear();state_.mode=UiMode::OPENING_DETAIL;state_.catalogScrollRow=std::max(0,std::min(state_.focusIndex,static_cast<int>(catalogView().size())-visibleRowsSplit()));visualCatalogScroll_=static_cast<float>(state_.catalogScrollRow);}void FullCatalogScreen::startClosingDetail(){
     if(state_.mode!=UiMode::SPLIT_DETAIL)return;
     exitLinkNavigation();
     gallery_.reset();galleryItemId_.clear();
@@ -8340,13 +8345,18 @@ void FullCatalogScreen::drawGalleryViewer(){
     const auto a=gallery_.origin;
     DetailGalleryRect image{lerp(a.x,target.x),lerp(a.y,target.y),lerp(a.w,target.w),lerp(a.h,target.h)};
     vita2d_disable_clipping();vita2d_draw_rectangle(0,0,SCREEN_W,SCREEN_H,RGBA8(0,0,0,static_cast<unsigned>(190*p)));
+    if(p>0.f){
+        const DetailGalleryRect frame{lerp(a.x-8,m.x),lerp(a.y-8,m.y),lerp(a.w+16,m.w),lerp(a.h+16,m.h)};
+        skin::surface(skin::ui_atlas::ui_dialog,frame.x,frame.y,frame.w,frame.h,withAlpha(PANEL,static_cast<unsigned>(255*p)));
+    }
     if(p>=.98f){
-        skin::surface(skin::ui_atlas::ui_dialog,m.x,m.y,m.w,m.h,PANEL);
         const auto page=std::to_string(gallery_.index+1)+" / "+std::to_string(count);
         drawMarqueeText(&font_,m.x+20,m.y+26,m.w-150,WHITE,1.00f,item.name,false,m.x,m.y,m.x+m.w,m.y+m.h);
         skin::hint(&font_,m.x+m.w-110,m.y+26,90,ACCENT,.95f,page.c_str(),true);
     }
-    drawGalleryImages(item,image,0,SCREEN_H,gallery_.viewer==DetailGalleryState::Viewer::Open);
+    const int clipTop=lerp(HEADER_H+TABS_H+DETAIL_HEADER_H+10,0);
+    const int clipBottom=lerp(SCREEN_H-FOOTER_H-10,SCREEN_H);
+    drawGalleryImages(item,image,clipTop,clipBottom,gallery_.viewer==DetailGalleryState::Viewer::Open);
     vita2d_disable_clipping();
     if(p>=.98f){
         skin::hint(&font_,m.x+20,m.y+m.h-13,200,WHITE,.9f,::psvitaalive::L("BTN_O_CLOSE"));
@@ -10200,7 +10210,7 @@ void FullCatalogScreen::drawDetailLinks(const CatalogItem& it, int x, int y, int
                 chromeFocusVisible(FocusZone::Catalog) && state_.linkFocus == (showAll ? 1 : 0) + z;
             skin::surface(focused?skin::ui_atlas::ui_button_primary:skin::ui_atlas::ui_button_secondary,x,btnY,w,LINK_ROW_H,focused?ACCENT:SURFACE2);
             const std::string& name = savedZipOptions[z].fileName;
-            skin::hint(&font_,x+10,btnY+23,w-20,focused?BG:WHITE,1.00f,name.c_str());
+            drawMarqueeText(&font_,x+10,btnY+23,w-20,focused?BG:WHITE,1.00f,name,false,x,viewportTop,x+w,viewportBottom);
             const std::string meta = savedZipOptions[z].partCount > 1
                 ? std::string(::psvitaalive::L("ZIP_SAVED_PARTS_META")) +
                   " (" + std::to_string(savedZipOptions[z].partCount) + ")"
@@ -10269,12 +10279,10 @@ void FullCatalogScreen::drawDetailLinks(const CatalogItem& it, int x, int y, int
             meta.c_str());
         if (pluginDone) {
             const int bx = x + w - badgeW - 8;
-            ::psvitaalive::ui::uiDrawText(&font_, bx, ry + 18, f ? BG : ACCENT, 0.86f,
-                                 ::psvitaalive::L(::psvitaalive::TextId::BadgeInstalled));
+            drawMarqueeText(&font_,bx,ry+23,badgeW-4,f?BG:ACCENT,.86f,::psvitaalive::L(::psvitaalive::TextId::BadgeInstalled),false,x,viewportTop,x+w,viewportBottom);
         } else if (l.recommended) {
             const int bx = x + w - badgeW - 8;
-            ::psvitaalive::ui::uiDrawText(&font_, bx, ry + 18, f ? BG : ACCENT, 0.86f,
-                                 ::psvitaalive::L(::psvitaalive::TextId::BadgeRecommended));
+            drawMarqueeText(&font_,bx,ry+23,badgeW-4,f?BG:ACCENT,.86f,::psvitaalive::L(::psvitaalive::TextId::BadgeRecommended),false,x,viewportTop,x+w,viewportBottom);
         }
     }
     heightOut = linkLayoutTotalHeight(rows) + yOff;
@@ -10314,9 +10322,9 @@ void FullCatalogScreen::drawDetailContent(const CatalogItem& it, int x, int y, i
     auto drawMetaRow = [&](int sx, int sy, int rowW, const char* label, const std::string& value) {
         if (value.empty()) return sy;
         if (sy >= top - detailMetaHeight() && sy <= bottom + detailMetaHeight()) {
-            ::psvitaalive::ui::uiDrawText(&font_, sx + 10, sy + detailMetaHeight()-9, DIM, .85f, label);
             const int lw = ::psvitaalive::ui::uiTextWidth(&font_, .85f, label);
             const int vx = sx + std::min(rowW/2,std::max(180,lw+20));
+            drawMarqueeText(&font_,sx+10,sy+detailMetaHeight()-9,vx-sx-20,TEXT,.85f,label,false,sx,top,sx+rowW,bottom);
             const int pixelWidth = std::max(24, rowW - (vx - sx) - 12);
             drawMarqueeText(&font_, vx, sy + detailMetaHeight()-9, pixelWidth,
                             WHITE, .90f, value, false,
@@ -10446,7 +10454,7 @@ skin::surface(skin::ui_atlas::ui_panel,x,y,w,h,PANEL);
     const bool active = (state_.mode == UiMode::SPLIT_DETAIL && state_.activePanel == UiPanel::Detail);
     skin::surface(skin::ui_atlas::ui_panel,x,y,w,DETAIL_HEADER_H,SURFACE);
     // A narrow opening strip is only chrome; avoid recalculating text for every transition pixel.
-    if(w<420 || isTransitioning()){vita2d_disable_clipping();return;}
+    if(w<420){vita2d_disable_clipping();return;}
     const auto li=queryLocalInstall(it);
     const bool installed=isInstallBadgeState(li);
     const auto* job=queuedJobFor(it);
@@ -10507,6 +10515,8 @@ skin::surface(skin::ui_atlas::ui_badge,nx,ny,nw,nh,warningBg);
         vita2d_enable_clipping();
         vita2d_set_clip_rectangle(x, y, x + w, y + h);
     }
+    // Do not rewrap paragraphs for every intermediate animated width.
+    if(isTransitioning()){vita2d_disable_clipping();return;}
     drawDetailContent(it, x, y, w, h);
     // Fade over scrollable body (below header)
     drawScrollFades(x, y + DETAIL_HEADER_H, w, std::max(1, h - DETAIL_HEADER_H));
