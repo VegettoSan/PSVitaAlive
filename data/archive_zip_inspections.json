@@ -1404,6 +1404,46 @@
         "matches": [],
         "outer_sha256": "5568a282a8213eba68bd153e3235356d93245d644a0b700f5eafb1c2fbb11a92"
       }
+    },
+    "97db67cdfbc84e985c1a0a5d2a88f83be1e27265ab1be4f5cc7ade091f6276fe": {
+      "app_id": "electrobench",
+      "title_id": "ELEB00002",
+      "asset": {
+        "repo": "deadbeef7/electrobench",
+        "tag": "v0.7",
+        "release_id": 464987282,
+        "asset_id": 818037074,
+        "name": "electrobench-0.7.zip",
+        "url": "https://github.com/deadbeef7/ElectroBench/releases/download/v0.7/electrobench-0.7.zip",
+        "size": 20946948,
+        "updated_at": "2026-12-01T15:34:27Z",
+        "digest": "sha256:e4e8b50d5ea3e5f4cc2f6136b2cee3a57667069b241c78c4b2626c37ffea4c7f"
+      },
+      "result": {
+        "status": "NO_VPK",
+        "matches": [],
+        "outer_sha256": "e4e8b50d5ea3e5f4cc2f6136b2cee3a57667069b241c78c4b2626c37ffea4c7f"
+      }
+    },
+    "2b8e21eba4bd359f1377a17dd40976192c23b419be5a79d8e80d7bbf7ae80a06": {
+      "app_id": "electrobench",
+      "title_id": "ELEB00002",
+      "asset": {
+        "repo": "deadbeef7/electrobench",
+        "tag": "v0.7",
+        "release_id": 464987282,
+        "asset_id": 818037749,
+        "name": "electrobench-0.7-x86.zip",
+        "url": "https://github.com/deadbeef7/ElectroBench/releases/download/v0.7/electrobench-0.7-x86.zip",
+        "size": 23383207,
+        "updated_at": "2026-12-01T15:35:00Z",
+        "digest": "sha256:4c8ee3d7341111f254de681b182b0fbbf5fddd72fd204fe14fad3a6f0f3c519d"
+      },
+      "result": {
+        "status": "NO_VPK",
+        "matches": [],
+        "outer_sha256": "4c8ee3d7341111f254de681b182b0fbbf5fddd72fd204fe14fad3a6f0f3c519d"
+      }
     }
   }
 }
