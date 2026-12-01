@@ -1,0 +1,50 @@
+{
+  "app_id": "spymouse-vita",
+  "identifier": "psvitaalive-spymouse-vita",
+  "source_url": "https://github.com/myname24/spymouse-vita/releases/download/V1.1/spymouse.vpk",
+  "files": {
+    "spymouse-vita v1.1.vpk": {
+      "size": 721117,
+      "md5": "5374ebe292ae166d3121364c3545ba4e",
+      "sha256": "01b20838af604db7d9478a391af17f80bc0b6a409b71c33625d82a369b78b0b6"
+    },
+    "icon0.png": {
+      "size": 11768,
+      "md5": "8423ca803afafacefeb8a872a18abeee",
+      "sha256": "4fff65f176bd061515239af5bfed51507bd8d86b0ef6e6486248e3fb721564bf"
+    },
+    "shot_01.png": {
+      "size": 174454,
+      "md5": "e2392bccce5982943a126230be9b15d0",
+      "sha256": "1864baa3b1e4a2b64eee77746c8e353830450d32597acbbd8e803cc778b7f248"
+    },
+    "SOURCES.txt": {
+      "size": 647,
+      "md5": "c58ea31516a405b87be32dc832fa8fff",
+      "sha256": "0bc68a5fa870da90919f4242e0f10b785b0fa986c89c62116c736145369e26d1"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/spymouse-vita/4fff65f176bd061515239af5bfed51507bd8d86b0ef6e6486248e3fb721564bf.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/spymouse-vita/1864baa3b1e4a2b64eee77746c8e353830450d32597acbbd8e803cc778b7f248.png": "shot_01.png"
+  },
+  "attempted": [
+    "spymouse-vita v1.1.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-01T19:16:09+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "SPYM00001",
+    "name": "Spy Mouse HD",
+    "search_title": "Spy Mouse HD",
+    "version": "1.1",
+    "repo": "myname24/spymouse-vita",
+    "tag": "V1.1",
+    "asset": "spymouse.vpk",
+    "url": "https://github.com/myname24/spymouse-vita/releases/download/V1.1/spymouse.vpk",
+    "size": 721117,
+    "sha256": "01b20838af604db7d9478a391af17f80bc0b6a409b71c33625d82a369b78b0b6",
+    "creator": "myname24"
+  }
+}
