@@ -154,10 +154,10 @@
     "v": "0.1",
     "vd": "2026-11-30",
     "sz": 2502653,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/guitar-rock-tour-2-ios-vita/42b2b2aece023ce0cfa9a072fbde3e07143a5426efe0e3536a4505d842834601.png",
+    "ic": "https://archive.org/download/psvitaalive-guitar-rock-tour-2-ios-vita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/guitar-rock-tour-2-ios-vita/f4e44b79eb3e1bd919af9f63f1956a261c758fb0654f3e8d4b56cc2d45090d9d.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/guitar-rock-tour-2-ios-vita/da3592c8aeb94d3253ef8536425857e560e13aaa22a1183190617dcbf48f21e1.png"
+      "https://archive.org/download/psvitaalive-guitar-rock-tour-2-ios-vita/shot_01.png",
+      "https://archive.org/download/psvitaalive-guitar-rock-tour-2-ios-vita/shot_02.png"
     ],
     "sn": "Orbit",
     "si": "gh:1478158015",
@@ -172,7 +172,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/MetalSyntax/Guitar-Rock-Tour-2-iOS-vita/releases/download/v0.1/guitarrocktour2.vpk",
+        "u": "https://archive.org/download/psvitaalive-guitar-rock-tour-2-ios-vita/guitar-rock-tour-2-ios-vita%20v0.1.vpk",
         "rec": true
       }
     ]
@@ -12542,9 +12542,9 @@
     "v": "1.1.0",
     "vd": "2026-10-22",
     "sz": 43860330,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/subahibi-psvita/b8b69b4b04d9c2b5bd8fc7e7f321199322d2a13ca7d146365b105f11a9e1ea89.png",
+    "ic": "https://archive.org/download/psvitaalive-subahibi-psvita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/subahibi-psvita/a67fb8eb2a7e9952a924851acace051d2cae5e194584343c5aff5ac59dc30d8f.png"
+      "https://archive.org/download/psvitaalive-subahibi-psvita/shot_01.png"
     ],
     "sn": "Orbit",
     "si": "gh:1335962126",
@@ -12559,7 +12559,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/haskou/subahibi-psvita/releases/download/v1.1.0/Subahibi.vpk",
+        "u": "https://archive.org/download/psvitaalive-subahibi-psvita/subahibi-psvita%20v1.1.0.vpk",
         "rec": true
       }
     ]
