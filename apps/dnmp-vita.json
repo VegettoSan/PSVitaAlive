@@ -1,0 +1,40 @@
+{
+  "id": "dnmp-vita",
+  "tid": "DNMPIOS01",
+  "n": "Duke Nukem: Manhattan Project",
+  "d": "A loader that runs the original iOS (ARMv7) version of Duke Nukem: Manhattan Project natively on the PS Vita.",
+  "ld": "A loader that runs the original iOS (ARMv7) version of Duke Nukem: Manhattan Project natively on the PS Vita. This repository contains the instructions and the game-image preparation scripts. **No original game data is included.",
+  "aids": [
+    "myname24"
+  ],
+  "cid": "games",
+  "sids": [
+    "other"
+  ],
+  "req": "- Install the new VPK only. Keep ux0:data/dnmp_ios/ as it is: your saves, sndwarm.txt and your existing\n- HENkaku/Ensō, kubridge v0.3.1+, libshacccg.suprx, and your own iOS v1.0.11 copy of the game.\n- A homebrew-enabled PS Vita (HENkaku/Ensō; tested on firmware 3.65) and VitaShell.\n- kubridge (https://github.com/bythos14/kubridge/releases) v0.3.1 or newer under KERNEL in ur0:tai/config.txt.",
+  "st": "Archive",
+  "v": "0.1",
+  "vd": "2026-11-06",
+  "sz": 1134137,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dnmp-vita/fa622577e2ca12df375eb4b860827479e1615b59a76f98b43483cf6579d4363d.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dnmp-vita/5c5b697e516f052d98718ae46eef22f492515a2a68d257bade727b5c9290a070.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1423198246",
+  "su": "https://github.com/myname24/dnmp-vita",
+  "rp": "https://github.com/myname24/dnmp-vita/releases/tag/V0.1",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/myname24/dnmp-vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/myname24/dnmp-vita/releases/download/V0.1/dnmp-vita-1.0-beta.vpk",
+      "rec": true
+    }
+  ]
+}

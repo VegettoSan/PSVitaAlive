@@ -8801,6 +8801,46 @@
     ]
   },
   {
+    "id": "dnmp-vita",
+    "tid": "DNMPIOS01",
+    "n": "Duke Nukem: Manhattan Project",
+    "d": "A loader that runs the original iOS (ARMv7) version of Duke Nukem: Manhattan Project natively on the PS Vita.",
+    "ld": "A loader that runs the original iOS (ARMv7) version of Duke Nukem: Manhattan Project natively on the PS Vita. This repository contains the instructions and the game-image preparation scripts. **No original game data is included.",
+    "aids": [
+      "myname24"
+    ],
+    "cid": "games",
+    "sids": [
+      "other"
+    ],
+    "req": "- Install the new VPK only. Keep ux0:data/dnmp_ios/ as it is: your saves, sndwarm.txt and your existing\n- HENkaku/Ensō, kubridge v0.3.1+, libshacccg.suprx, and your own iOS v1.0.11 copy of the game.\n- A homebrew-enabled PS Vita (HENkaku/Ensō; tested on firmware 3.65) and VitaShell.\n- kubridge (https://github.com/bythos14/kubridge/releases) v0.3.1 or newer under KERNEL in ur0:tai/config.txt.",
+    "st": "Archive",
+    "v": "0.1",
+    "vd": "2026-11-06",
+    "sz": 1134137,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dnmp-vita/fa622577e2ca12df375eb4b860827479e1615b59a76f98b43483cf6579d4363d.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dnmp-vita/5c5b697e516f052d98718ae46eef22f492515a2a68d257bade727b5c9290a070.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1423198246",
+    "su": "https://github.com/myname24/dnmp-vita",
+    "rp": "https://github.com/myname24/dnmp-vita/releases/tag/V0.1",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/myname24/dnmp-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/myname24/dnmp-vita/releases/download/V0.1/dnmp-vita-1.0-beta.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "inotia-3-children-of-carnia",
     "tid": "INOTIA3PV",
     "n": "Inotia 3: Children of Carnia",
@@ -11597,6 +11637,46 @@
     ]
   },
   {
+    "id": "spymouse-vita",
+    "tid": "SPYM00001",
+    "n": "Spy Mouse HD",
+    "d": "A PS Vita port of **Spy Mouse HD** (Firemint / EA, 2010-2011).",
+    "ld": "A PS Vita port of **Spy Mouse HD** (Firemint / EA, 2010-2011). It does not contain any game code or data: it loads the game's own Android library (`libSpyMouse.so`) from **your** copy of the game and emulates the small part of Android it needs (JNI, libc, OpenGL ES 1.1 on top of vitaGL, touch input, audio). It is the same idea as the other \"so loader\" ports (GTA SA, Mass Effect, Dead Space ...).",
+    "aids": [
+      "myname24"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- The kubridge kernel plugin (tested with v0.3.1; the same plugin every other so-loader port needs): put kubridge.skprx in",
+    "st": "Archive",
+    "v": "1.1",
+    "vd": "2026-10-26",
+    "sz": 721117,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/spymouse-vita/4fff65f176bd061515239af5bfed51507bd8d86b0ef6e6486248e3fb721564bf.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/spymouse-vita/1864baa3b1e4a2b64eee77746c8e353830450d32597acbbd8e803cc778b7f248.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1423213219",
+    "su": "https://github.com/myname24/spymouse-vita",
+    "rp": "https://github.com/myname24/spymouse-vita/releases/tag/V1.1",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/myname24/spymouse-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/myname24/spymouse-vita/releases/download/V1.1/spymouse.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "javita",
     "tid": "JAVITA001",
     "n": "JAVITA",
@@ -13935,6 +14015,47 @@
       "https://archive.org/download/dragon-ball-tap-battle-ps-vita/shot1.png",
       "https://archive.org/download/dragon-ball-tap-battle-ps-vita/shot2.png",
       "https://archive.org/download/dragon-ball-tap-battle-ps-vita/shot3.png"
+    ]
+  },
+  {
+    "id": "rebounce-vita",
+    "tid": "BNCE00001",
+    "n": "Bounce Evolution",
+    "d": "PS Vita port of Bounce Evolution from Nokia N900",
+    "ld": "Native PS Vita port of **Bounce Evolution** (Rovio, Nokia N900, 2009). The original ARM32 N900 binary is rebased and statically linked into the Vita eboot; libc, GL, X11, EGL, PulseAudio and dbus calls are replaced by shims. 60 fps, audio, accelerometer-style tilt.",
+    "aids": [
+      "myname24"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- A Vita with HENkaku/Enso, unsafe homebrew enabled, and libshacccg.suprx installed.\n- Copy the contents of the deb's opt/bounce/data/ (bundles/, resources/, shaders/) into ux0:data/BounceEvolution/.",
+    "st": "Archive",
+    "v": "Main",
+    "vd": "2026-10-09",
+    "sz": 1850657,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rebounce-vita/3d5ca6395f391e749d207fbf4c8e5b6970d64d69c7e21c85167c2fdec1649176.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rebounce-vita/63d5a2f3fd26207b906bf6539e9f936448b2d37891a5e41c7b1a0b347f8d08cf.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rebounce-vita/c3ca3fdbae2858b6db5bf659fb476abf5209e769560afc4b5f40a8dc885896d0.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1411823378",
+    "su": "https://github.com/myname24/rebounce-vita",
+    "rp": "https://github.com/myname24/rebounce-vita/releases/tag/Main",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/myname24/rebounce-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/myname24/rebounce-vita/releases/download/Main/BounceEvolution.vpk",
+        "rec": true
+      }
     ]
   },
   {
