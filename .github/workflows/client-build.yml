@@ -164,6 +164,10 @@ jobs:
         run: |
           python3 tests/test_installed_storage_readability.py
 
+      - name: Test expanded detail geometry and gallery state
+        run: |
+          c++ -std=c++17 -Wall -Wextra -Werror -I"Client PSVitaAlive/include" tests/test_detail_expanded_layout.cpp -o /tmp/psvitaalive-detail-expanded
+          /tmp/psvitaalive-detail-expanded
       - name: Test screenshot viewport residency policy
         run: |
           c++ -std=c++17 -Wall -Wextra -Werror -I"Client PSVitaAlive/include" \

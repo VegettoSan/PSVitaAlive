@@ -1,0 +1,69 @@
+#pragma once
+#include <algorithm>
+#include <array>
+#include <cstdint>
+namespace psvitaalive::ui {
+struct DetailGalleryRect {
+    int x=0,y=0,w=0,h=0;
+    bool contains(int px,int py)const{return w>0&&h>0&&px>=x&&px<x+w&&py>=y&&py<y+h;}
+    bool intersects(int top,int bottom)const{return w>0&&h>0&&y<bottom&&y+h>top;}
+};
+struct DetailExpandedLayout {
+    static constexpr int catalogWidth=240,detailWidth=720,compactRow=64,header=124;
+    static constexpr int bodyLine=29,section=36,meta=34,gap=20,previewHeight=216,galleryBlock=250;
+    static constexpr int actionWidth=186,actionHeight=38,actionY=62,actionRight=14;
+    static constexpr DetailGalleryRect modal{70,24,820,496},modalImage{108,60,744,418};
+    static DetailGalleryRect preview(int x,int w,int y){
+        const int width=std::max(0,std::min(384,w-100));
+        return {x+(w-width)/2,y,width,previewHeight};
+    }
+    static DetailGalleryRect action(int x,int y,int w){return {x+w-actionRight-actionWidth,y+actionY,actionWidth,actionHeight};}
+    static int detailWidthAt(float p){return static_cast<int>(detailWidth*std::max(0.f,std::min(1.f,p)));}
+};
+struct DetailGalleryState {
+    enum class Viewer{Closed,Opening,Open,Closing};
+    static constexpr uint64_t slideDuration=230000,openingDuration=280000,closingDuration=250000;
+    int index=0,previous=-1,direction=1;
+    bool focused=false;
+    uint64_t slideStart=0,viewerStart=0;
+    Viewer viewer=Viewer::Closed;
+    DetailGalleryRect origin{};
+    void reset(){*this=DetailGalleryState{};}
+    bool modalActive()const{return viewer!=Viewer::Closed;}
+    bool sliding(uint64_t now)const{return previous>=0&&now-slideStart<slideDuration;}
+    void tick(uint64_t now){
+        if(previous>=0&&!sliding(now))previous=-1;
+        if(viewer==Viewer::Opening&&now-viewerStart>=openingDuration)viewer=Viewer::Open;
+        if(viewer==Viewer::Closing&&now-viewerStart>=closingDuration)viewer=Viewer::Closed;
+    }
+    void normalize(int count){
+        if(count<=0){reset();return;}
+        if(index<0||index>=count){index=0;previous=-1;}
+        if(previous>=count)previous=-1;
+    }
+    bool select(int target,int count,uint64_t now){
+        normalize(count);
+        if(count<=0||target<0||target>=count||target==index||sliding(now)||
+           viewer==Viewer::Opening||viewer==Viewer::Closing)return false;
+        previous=index;direction=target>index?1:-1;index=target;slideStart=now;return true;
+    }
+    void open(DetailGalleryRect rect,uint64_t now){
+        if(modalActive()||rect.w<=0||rect.h<=0)return;
+        origin=rect;previous=-1;viewer=Viewer::Opening;viewerStart=now;
+    }
+    void close(uint64_t now){
+        if(viewer!=Viewer::Open)return;
+        previous=-1;viewer=Viewer::Closing;viewerStart=now;
+    }
+    std::array<int,3> resident(int count,bool protectedQueue,uint64_t now)const{
+        std::array<int,3> result{{-1,-1,-1}};
+        if(count<=0||index<0||index>=count)return result;
+        int used=0;const int cap=protectedQueue?2:3;
+        auto add=[&](int i){if(i<0||i>=count||used>=cap)return;
+            for(int k=0;k<used;++k)if(result[k]==i)return;
+            result[used++]=i;};
+        add(index);if(sliding(now))add(previous);
+        add(index+direction);add(index-direction);return result;
+    }
+};
+} // namespace psvitaalive::ui

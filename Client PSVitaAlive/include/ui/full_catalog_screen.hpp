@@ -20,6 +20,7 @@
 #include <vita2d.h>
 #include "ui/ui_font.hpp"
 #include "ui/detail_wrap_cache.hpp"
+#include "ui/detail_expanded_layout.hpp"
 #include <psp2/io/stat.h>
 #include <psp2/touch.h>
 #include <psp2/kernel/threadmgr.h>
@@ -369,6 +370,20 @@ private:
     ImageCache* imageCache_ = nullptr;
     ::psvitaalive::ui::UiFont font_;
     mutable DetailWrapCache detailWrapCache_;
+    DetailGalleryState gallery_{};
+    std::string galleryItemId_;
+    bool galleryGesture_=false,galleryGestureBlocked_=false,galleryModalTouch_=false;
+    int galleryGestureAxis_=0,galleryTouchX_=0,galleryTouchY_=0,galleryTouchLastX_=0;
+    void updateGalleryFocus();
+    DetailGalleryRect galleryPreview(const CatalogItem& item,int scroll);
+    void changeGallery(int target);
+    void openGalleryViewer();
+    bool handleGalleryTap(int x,int y);
+    void drawGallery(const CatalogItem& item,DetailGalleryRect rect,int clipTop,int clipBottom);
+    void drawGalleryImages(const CatalogItem& item,DetailGalleryRect rect,int clipTop,int clipBottom,bool slide);
+    void drawGalleryViewer();
+    void drawCompactCatalogCard(const CatalogItem& item,int index,int x,int y,int w,int h,bool focus,int clipL,int clipT,int clipR,int clipB);
+
     /** Full-screen splash while catalogs download/load at startup (app0:ui/catalog_loading.png). */
     vita2d_texture* catalogLoadingTex_ = nullptr;
     /** Monochrome splash for non-brand theme tinting. */
