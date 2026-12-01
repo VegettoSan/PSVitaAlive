@@ -1,5 +1,105 @@
 [
   {
+    "id": "air-vita",
+    "tid": "AIRV00001",
+    "n": "AirVita",
+    "d": "Homebrew to connect PS vita to a mac using air play",
+    "ld": "PS Vita homebrew that turns the console into an **AirPlay display for the Mac** (screen mirroring with sound) and a **controller** for the Mac's games.",
+    "aids": [
+      "hide1983"
+    ],
+    "cid": "networking",
+    "sids": [
+      "wireless-display",
+      "streaming"
+    ],
+    "req": "- By hand: install AirVita.vpk with VitaShell, and replace ur0:tai/vita_ns_controller.skprx. Then restart the Vita.",
+    "st": "Archive",
+    "v": "1.02",
+    "vd": "2026-12-01",
+    "sz": 3550835,
+    "ic": "https://archive.org/download/psvitaalive-air-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-air-vita/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1475495384",
+    "su": "https://github.com/hide1983/air-vita",
+    "rp": "https://github.com/hide1983/air-vita/releases/tag/v1.01",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/hide1983/air-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/hide1983/air-vita/releases/download/v1.02/AirVita.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "nfs-carbon",
+    "tid": "NFSCVITA0",
+    "n": "NFS Carbon",
+    "d": "Need for Speed Carbon, on the PS Vita",
+    "ld": "Need for Speed Carbon (PC v1.4) on the PS Vita: static recompilation of your own NFSC.exe with a sceGxm renderer. Unofficial fan port.",
+    "aids": [
+      "swisha33"
+    ],
+    "cid": "ports",
+    "sids": [
+      "racing",
+      "simulation",
+      "source-port"
+    ],
+    "v": "0.1.9",
+    "vd": "2026-12-01",
+    "req": "- PS Vita with HENkaku / Ensō and VitaShell\n- About 5.5 GB free on the memory card\n- CapUnlocker is strongly recommended: it lets the port use the Vita's fourth CPU core.",
+    "sz": 15304319,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Swisha33/NFSCVita/releases/download/v0.1.9/NFSCVita.vpk",
+        "sz": 15304319,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/NFSCVita/Game%20Files%20for%20PSVA.zip",
+        "sz": 4187593114,
+        "xp": "ux0:data/",
+        "ips": [
+          "NFSCVITA"
+        ]
+      },
+      {
+        "t": "Plugin",
+        "n": "CapUnlocker 1.4 (Recommended)",
+        "u": "https://archive.org/download/plugins-ps-vita/CapUnlocker.skprx",
+        "sz": 5222,
+        "xp": "ur0:tai/",
+        "sec": "*KERNEL",
+        "ln": "ur0:tai/CapUnlocker.skprx",
+        "rq": false
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/Swisha33/NFSCVita"
+      }
+    ],
+    "ic": "https://archive.org/download/NFSCVita/icon0.png",
+    "ss": [
+      "https://archive.org/download/NFSCVita/shot0.png"
+    ]
+  },
+  {
     "id": "vitaforge",
     "tid": "VITAFORGE",
     "n": "VitaForge",
@@ -448,6 +548,56 @@
     ]
   },
   {
+    "id": "valdis-story-psvita",
+    "tid": "VALDIS001",
+    "n": "Valdis Story PSVITA",
+    "d": "Native port of Valdis Story: Abyssal City to PlayStation Vita",
+    "ld": "ULTRA AI VIBECODED! Native port of Valdis Story: Abyssal City to PlayStation Vita: a custom GameMaker Studio 1.x runner written from scratch in C++17 (VM, events, rooms, rendering, particles, audio). It is not an emulator and does not use YoYo Loader.",
+    "aids": [
+      "botarguirix"
+    ],
+    "cid": "ports",
+    "sids": [
+      "adventure",
+      "platformer",
+      "strategy",
+      "source-port"
+    ],
+    "v": "1.0.0",
+    "vd": "2026-11-30",
+    "req": "- libshacccg.suprx\n- Launch the game. The first boot converts the data (a few minutes, with a progress bar).\n-",
+    "sz": 2177203,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Botarguirix/ValdisStoryVita/releases/download/v1.0.0/vsvita.vpk",
+        "sz": 2177203,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/valdis-story-psvita/Game%20Files%20for%20PSVA.zip",
+        "sz": 796183757,
+        "xp": "ux0:data/",
+        "ips": [
+          "valdis"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/Botarguirix/ValdisStoryVita"
+      }
+    ],
+    "ic": "https://archive.org/download/valdis-story-psvita/icon0.png",
+    "ss": [
+      "https://archive.org/download/valdis-story-psvita/shot0.png"
+    ]
+  },
+  {
     "id": "vitadb-downloader",
     "tid": "VITADBDLD",
     "n": "VitaDB Downloader",
@@ -506,47 +656,6 @@
     "su": "https://github.com/Rinnegatamante/VitaDB-Downloader",
     "rp": "https://github.com/Rinnegatamante/VitaDB-Downloader/releases",
     "ua": "2026-08-13T15:34:48.346042+00:00"
-  },
-  {
-    "id": "air-vita",
-    "tid": "AIRV00001",
-    "n": "AirVita",
-    "d": "Homebrew to connect PS vita to a mac using air play",
-    "ld": "PS Vita homebrew that turns the console into an **AirPlay display for the Mac** (screen mirroring with sound) and a **controller** for the Mac's games.",
-    "aids": [
-      "hide1983"
-    ],
-    "cid": "networking",
-    "sids": [
-      "wireless-display",
-      "streaming"
-    ],
-    "req": "- By hand: install AirVita.vpk with VitaShell, and replace ur0:tai/vita_ns_controller.skprx. Then restart the Vita.",
-    "st": "Archive",
-    "v": "1.01",
-    "vd": "2026-11-29",
-    "sz": 3550836,
-    "ic": "https://archive.org/download/psvitaalive-air-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-air-vita/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1475495384",
-    "su": "https://github.com/hide1983/air-vita",
-    "rp": "https://github.com/hide1983/air-vita/releases/tag/v1.01",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/hide1983/air-vita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-air-vita/air-vita%20v1.01.vpk",
-        "rec": true
-      }
-    ]
   },
   {
     "id": "asphalt7-android-port-for-psvita",
@@ -2521,56 +2630,6 @@
     ]
   },
   {
-    "id": "valdis-story-psvita",
-    "tid": "VALDIS001",
-    "n": "Valdis Story PSVITA",
-    "d": "Native port of Valdis Story: Abyssal City to PlayStation Vita",
-    "ld": "ULTRA AI VIBECODED! Native port of Valdis Story: Abyssal City to PlayStation Vita: a custom GameMaker Studio 1.x runner written from scratch in C++17 (VM, events, rooms, rendering, particles, audio). It is not an emulator and does not use YoYo Loader.",
-    "aids": [
-      "botarguirix"
-    ],
-    "cid": "ports",
-    "sids": [
-      "adventure",
-      "platformer",
-      "strategy",
-      "source-port"
-    ],
-    "v": "0.9.3",
-    "vd": "2026-11-25",
-    "req": "- libshacccg.suprx\n- Launch the game. The first boot converts the data (a few minutes, with a progress bar).\n-",
-    "sz": 2173535,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/valdis-story-psvita/valdis-story-psvita%20v0.9.3.vpk",
-        "sz": 2173535,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/valdis-story-psvita/Game%20Files%20for%20PSVA.zip",
-        "sz": 796183757,
-        "xp": "ux0:data/",
-        "ips": [
-          "valdis"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/Botarguirix/ValdisStoryVita"
-      }
-    ],
-    "ic": "https://archive.org/download/valdis-story-psvita/icon0.png",
-    "ss": [
-      "https://archive.org/download/valdis-story-psvita/shot0.png"
-    ]
-  },
-  {
     "id": "electrobench",
     "tid": "ELEB00002",
     "n": "ElectroBench",
@@ -2711,65 +2770,6 @@
     "ic": "https://archive.org/download/guitar-hero-ps2-ps-vita/icon0.png",
     "ss": [
       "https://archive.org/download/guitar-hero-ps2-ps-vita/shot0.png"
-    ]
-  },
-  {
-    "id": "nfs-carbon",
-    "tid": "NFSCVITA0",
-    "n": "NFS Carbon",
-    "d": "Need for Speed Carbon, on the PS Vita",
-    "ld": "Need for Speed Carbon (PC v1.4) on the PS Vita: static recompilation of your own NFSC.exe with a sceGxm renderer. Unofficial fan port.",
-    "aids": [
-      "swisha33"
-    ],
-    "cid": "ports",
-    "sids": [
-      "racing",
-      "simulation",
-      "source-port"
-    ],
-    "v": "0.1.8",
-    "vd": "2026-11-24",
-    "req": "- PS Vita with HENkaku / Ensō and VitaShell\n- About 5.5 GB free on the memory card\n- CapUnlocker is strongly recommended: it lets the port use the Vita's fourth CPU core.",
-    "sz": 15297426,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/NFSCVita/nfs-carbon%20v0.1.8.vpk",
-        "sz": 15297426,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/NFSCVita/Game%20Files%20for%20PSVA.zip",
-        "sz": 4187593114,
-        "xp": "ux0:data/",
-        "ips": [
-          "NFSCVITA"
-        ]
-      },
-      {
-        "t": "Plugin",
-        "n": "CapUnlocker 1.4 (Recommended)",
-        "u": "https://archive.org/download/plugins-ps-vita/CapUnlocker.skprx",
-        "sz": 5222,
-        "xp": "ur0:tai/",
-        "sec": "*KERNEL",
-        "ln": "ur0:tai/CapUnlocker.skprx",
-        "rq": false
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/Swisha33/NFSCVita"
-      }
-    ],
-    "ic": "https://archive.org/download/NFSCVita/icon0.png",
-    "ss": [
-      "https://archive.org/download/NFSCVita/shot0.png"
     ]
   },
   {
