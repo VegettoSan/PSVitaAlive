@@ -1,0 +1,56 @@
+{
+  "app_id": "guitar-rock-tour-ios-vita",
+  "identifier": "psvitaalive-guitar-rock-tour-ios-vita",
+  "source_url": "https://github.com/MetalSyntax/Guitar-Rock-Tour-iOS-vita/releases/download/v0.1/guitarrocktour.vpk",
+  "files": {
+    "guitar-rock-tour-ios-vita v0.1.vpk": {
+      "size": 2551399,
+      "md5": "9757a2d2ee82edbd1e69a365109ce448",
+      "sha256": "5d205eb73ec5adea2a006057da47ef7c8599d37f31eaee9d890d527ce33ea0a7"
+    },
+    "icon0.png": {
+      "size": 10620,
+      "md5": "ab05421c9c01df9fb21ec3f5b3a8d1c8",
+      "sha256": "e19e5175e194733c150e236263a48c3c9031eac4966b59a7d8c7faa629d15585"
+    },
+    "shot_01.png": {
+      "size": 251064,
+      "md5": "8ba7778bd5b99c52c817e864fd6583a2",
+      "sha256": "091d966b21238ab290399b89aa27235568da08add82e44abc8ff44dd35cb6015"
+    },
+    "shot_02.png": {
+      "size": 211336,
+      "md5": "83169ddb2120ee4826c52c2f4d3dfaf7",
+      "sha256": "dd3a651bf3addcab550cc067068f5e613672e3c442f316a8510001cb1c160833"
+    },
+    "SOURCES.txt": {
+      "size": 910,
+      "md5": "bda9c15f396bd0ffe474df142c729dac",
+      "sha256": "f47d7bf812c29ad4a84cf224194d35b6f61caace0eaf278e661ebd09dd2a7414"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/guitar-rock-tour-ios-vita/e19e5175e194733c150e236263a48c3c9031eac4966b59a7d8c7faa629d15585.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/guitar-rock-tour-ios-vita/091d966b21238ab290399b89aa27235568da08add82e44abc8ff44dd35cb6015.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/guitar-rock-tour-ios-vita/dd3a651bf3addcab550cc067068f5e613672e3c442f316a8510001cb1c160833.png": "shot_02.png"
+  },
+  "attempted": [
+    "guitar-rock-tour-ios-vita v0.1.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-01T02:01:00+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "PSVGRT001",
+    "name": "Guitar Rock Tour",
+    "search_title": "Guitar Rock Tour",
+    "version": "0.1",
+    "repo": "MetalSyntax/Guitar-Rock-Tour-iOS-vita",
+    "tag": "v0.1",
+    "asset": "guitarrocktour.vpk",
+    "url": "https://github.com/MetalSyntax/Guitar-Rock-Tour-iOS-vita/releases/download/v0.1/guitarrocktour.vpk",
+    "size": 2551399,
+    "sha256": "5d205eb73ec5adea2a006057da47ef7c8599d37f31eaee9d890d527ce33ea0a7",
+    "creator": "MetalSyntax"
+  }
+}
