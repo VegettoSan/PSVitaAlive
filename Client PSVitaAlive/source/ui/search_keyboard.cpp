@@ -384,7 +384,11 @@ void SearchKeyboard::drawOverlay(const UiFont* font, const KeyboardPalette& colo
     const bool placeholder=visible.empty();
     if(placeholder)visible=::psvitaalive::L("KEYBOARD_PLACEHOLDER");
     const unsigned ink=placeholder?colors.dim:colors.text;
-    skin::hint(font,inputX+15,inputY+39,inputW-30,ink,1.10f,visible.c_str());
+    // User-entered text is literal: X/O are characters, never controller sprites.
+    vita2d_enable_clipping();
+    vita2d_set_clip_rectangle(inputX+12,inputY+4,inputX+inputW-12,inputY+55);
+    uiDrawText(font,inputX+15,inputY+39,ink,1.10f,visible.c_str());
+    vita2d_disable_clipping();
     if(!closing_&&((now/500000ULL)&1)==0){
         const int cursorX=inputX+15+(placeholder?0:uiTextWidth(font,1.10f,visible.c_str()));
         vita2d_draw_rectangle(cursorX,inputY+14,2,31,colors.accent);
@@ -446,9 +450,13 @@ void SearchKeyboard::drawOverlay(const UiFont* font, const KeyboardPalette& colo
         // make their purpose clear without changing the keyboard mapping.
         if(glyph&&k.action!=Action::Space&&k.action!=Action::More&&
            skin::icon(*glyph,k.x+(k.width-25)/2,y+5,25,color,atlas)){
-            skin::hint(font,k.x+4,y+k.height-9,k.width-8,color,.65f,caption.c_str(),true);
+            float captionScale=.65f;
+            while(captionScale>.40f&&uiTextWidth(font,captionScale,caption.c_str())>k.width-8)captionScale-=.04f;
+            const int width=uiTextWidth(font,captionScale,caption.c_str());
+            uiDrawText(font,k.x+(k.width-width)/2,y+k.height-9,color,captionScale,caption.c_str());
         }else{
-            skin::hint(font,k.x+4,y+39,k.width-8,color,scale,caption.c_str(),true);
+            const int width=uiTextWidth(font,scale,caption.c_str());
+            uiDrawText(font,k.x+(k.width-width)/2,y+39,color,scale,caption.c_str());
         }
         if (k.action == Action::Shift && shift_)
             vita2d_draw_rectangle(k.x + 9, y + k.height - 7, k.width - 18, 3,

@@ -217,3 +217,14 @@ assert "drawMarqueeText(&font_,tx,y+21" in settings and "drawMarqueeText(&font_,
 assert "if(y+rowH>contentTop && y<listClipBottom)" in settings
 assert "settingsInfoScrollY_-dy" in source and "if(touchMoved_){touchMoved_=false;touchAccumY_=0.f;return;}" in source
 print("Theme picker geometry, save semantics and settings readability checks OK")
+
+# Visual polish: hit boxes shared with rendering; literal typing must not use the controller token parser.
+keyboard=(Path("Client PSVitaAlive/source/ui/search_keyboard.cpp")).read_text(encoding="utf-8")
+assert "uiDrawText(font,inputX+15,inputY+39,ink,1.10f,visible.c_str())" in keyboard
+assert "skin::hint(font,inputX+15,inputY+39" not in keyboard
+assert "skin::ui_atlas::ui_card,k.x,y,k.width,k.height,fill" in keyboard
+assert "DetailConfirmationLayout::requestCancel.contains(x,y)" in source
+assert "DetailConfirmationLayout::requestSend.contains(x,y)" in source
+assert "DetailConfirmationLayout::installContinue.contains(x,y)" in source
+assert "DetailConfirmationLayout::installCancel.contains(x,y)" in source
+print("Polished confirmation geometry and literal keyboard labels OK")

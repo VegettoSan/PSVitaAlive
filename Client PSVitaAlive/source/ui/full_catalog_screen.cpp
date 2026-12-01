@@ -2624,8 +2624,10 @@ void FullCatalogScreen::drawDataRequestConfirmOverlay() {
         ::psvitaalive::L(T::DataRequestBody2)+"\n"+::psvitaalive::L(T::DataRequestBody3)+" "+
         ::psvitaalive::L(T::DataRequestBody4);
     const auto& lines=wrapDetailLines(body,m.w-64,false);
-    const int lineH=detailLineHeight();
-    int ty=m.y+98;
+    const int first=m.y+98;
+    const int available=cancel.y-18-first;
+    const int lineH=std::min(detailLineHeight(),available/std::max(1,static_cast<int>(lines.size())-1));
+    int ty=first;
     for(const auto& line:lines){
         ::psvitaalive::ui::uiDrawText(&font_,m.x+32,ty,WHITE,DETAIL_BODY_SCALE,line.c_str());
         ty+=lineH;
@@ -11675,12 +11677,14 @@ void FullCatalogScreen::drawInstallAllOverlay() {
         for(const char* ln:lines){if(!body.empty())body+="\n";body+=ln;}
         if(item.dataRevision>0&&!dataUpdate){body+="\n";body+=::psvitaalive::L("DR_FIRST_INSTALL_HINT");}
         const auto& wrapped=wrapDetailLines(body,ow-64,false);
-        int ty=oy+148;
+        const auto ok=DetailConfirmationLayout::installContinue,cancel=DetailConfirmationLayout::installCancel;
+        const int first=oy+148;
+        const int lineH=std::min(detailLineHeight(),(ok.y-50-first)/std::max(1,static_cast<int>(wrapped.size())-1));
+        int ty=first;
         for(const auto& line:wrapped){
             ::psvitaalive::ui::uiDrawText(&font_,ox+32,ty,WHITE,DETAIL_BODY_SCALE,line.c_str());
-            ty+=detailLineHeight();
+            ty+=lineH;
         }
-        const auto ok=DetailConfirmationLayout::installContinue,cancel=DetailConfirmationLayout::installCancel;
         const bool fOk=installAllFocus_==0,fCancel=installAllFocus_==1;
         skin::surface(skin::ui_atlas::ui_button_secondary,ok.x,ok.y,ok.w,ok.h,SURFACE2);
         skin::focus(ok.x,ok.y,ok.w,ok.h,fOk?ACCENT:BORDER);
