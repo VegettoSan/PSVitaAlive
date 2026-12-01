@@ -35,7 +35,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/guitar-rock-tour-2-ios-vita/da3592c8aeb94d3253ef8536425857e560e13aaa22a1183190617dcbf48f21e1.png": "shot_02.png"
   },
   "attempted": [
-    "guitar-rock-tour-2-ios-vita v0.1.vpk"
+    "guitar-rock-tour-2-ios-vita v0.1.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-01T01:59:03+00:00",
