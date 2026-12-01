@@ -1,0 +1,56 @@
+{
+  "app_id": "rebounce-vita",
+  "identifier": "psvitaalive-rebounce-vita",
+  "source_url": "https://github.com/myname24/rebounce-vita/releases/download/Main/BounceEvolution.vpk",
+  "files": {
+    "rebounce-vita Main--eb814be3ca3b78c0734c5605.vpk": {
+      "size": 1850657,
+      "md5": "090d0139939ab4bb82b0db393108b194",
+      "sha256": "a3779f55887acc84fc202af251c829ab608208bd268efd66fdecb008c31085e5"
+    },
+    "icon0.png": {
+      "size": 9445,
+      "md5": "157f4013c0f27950c5115ba0aa91dd9e",
+      "sha256": "3d5ca6395f391e749d207fbf4c8e5b6970d64d69c7e21c85167c2fdec1649176"
+    },
+    "shot_01.png": {
+      "size": 152089,
+      "md5": "3e31b72e7d5254e269d178daa01cb793",
+      "sha256": "63d5a2f3fd26207b906bf6539e9f936448b2d37891a5e41c7b1a0b347f8d08cf"
+    },
+    "shot_02.png": {
+      "size": 125676,
+      "md5": "59caa0588c0dd82def47ad05d1c2d03f",
+      "sha256": "c3ca3fdbae2858b6db5bf659fb476abf5209e769560afc4b5f40a8dc885896d0"
+    },
+    "SOURCES.txt": {
+      "size": 827,
+      "md5": "f6e3d8684763bca4de0fe274c9c63654",
+      "sha256": "d3a2b43d05cd8053c9cae358a30e2c3b89cc2cd81634c246b8c9f91d3728328e"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rebounce-vita/3d5ca6395f391e749d207fbf4c8e5b6970d64d69c7e21c85167c2fdec1649176.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rebounce-vita/63d5a2f3fd26207b906bf6539e9f936448b2d37891a5e41c7b1a0b347f8d08cf.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rebounce-vita/c3ca3fdbae2858b6db5bf659fb476abf5209e769560afc4b5f40a8dc885896d0.png": "shot_02.png"
+  },
+  "attempted": [
+    "rebounce-vita Main--eb814be3ca3b78c0734c5605.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-01T19:13:52+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "BNCE00001",
+    "name": "Bounce Evolution",
+    "search_title": "Bounce Evolution",
+    "version": "Main",
+    "repo": "myname24/rebounce-vita",
+    "tag": "Main",
+    "asset": "BounceEvolution.vpk",
+    "url": "https://github.com/myname24/rebounce-vita/releases/download/Main/BounceEvolution.vpk",
+    "size": 1850657,
+    "sha256": "a3779f55887acc84fc202af251c829ab608208bd268efd66fdecb008c31085e5",
+    "creator": "myname24"
+  }
+}
