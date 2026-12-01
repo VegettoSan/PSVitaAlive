@@ -6335,7 +6335,7 @@ void FullCatalogScreen::handleTouch() {
             const int si=selectedIndex();
             if(state_.mode==UiMode::SPLIT_DETAIL&&!state_.linkNavigation&&si>=0&&!catalogView()[si].screenshots.empty()&&
                y>=HEADER_H+TABS_H+DETAIL_HEADER_H+10&&y<SCREEN_H-FOOTER_H-10)
-                galleryGesture_=galleryPreview(catalogView()[si],static_cast<int>(visualDetailScroll_)).contains(x,y);
+                galleryGesture_=DetailExpandedLayout::galleryTouch(galleryPreview(catalogView()[si],static_cast<int>(visualDetailScroll_)),std::min(5,static_cast<int>(catalogView()[si].screenshots.size()))).contains(x,y);
         } else {
             const int dy = y - touchLastY_;
             touchLastY_ = y;
@@ -8267,8 +8267,8 @@ bool FullCatalogScreen::handleGalleryTap(int x,int y){
     const int count=std::min(5,static_cast<int>(catalogView()[i].screenshots.size()));
     if(rect.contains(x,y)){gallery_.focused=true;openGalleryViewer();return true;}
     if(count>1&&y>=rect.y&&y<rect.y+rect.h){
-        if(x>=rect.x-60&&x<rect.x){gallery_.focused=true;changeGallery(gallery_.index-1);return true;}
-        if(x>=rect.x+rect.w&&x<rect.x+rect.w+60){gallery_.focused=true;changeGallery(gallery_.index+1);return true;}
+        if(x>=rect.x-DetailExpandedLayout::gallerySideReach&&x<rect.x){gallery_.focused=true;changeGallery(gallery_.index-1);return true;}
+        if(x>=rect.x+rect.w&&x<rect.x+rect.w+DetailExpandedLayout::gallerySideReach){gallery_.focused=true;changeGallery(gallery_.index+1);return true;}
     }
     if(count>1&&y>=rect.y+rect.h&&y<rect.y+rect.h+30){
         const int first=rect.x+rect.w/2-(count-1)*10;
@@ -8293,14 +8293,52 @@ void FullCatalogScreen::drawGalleryImages(const CatalogItem& item,DetailGalleryR
 }
 void FullCatalogScreen::drawGallery(const CatalogItem& item,DetailGalleryRect r,int top,int bottom){
     const int count=std::min(5,static_cast<int>(item.screenshots.size()));
-    drawGalleryImages(item,r,top,bottom,!gallery_.modalActive());
+    if(count<=0||r.w<=0||r.h<=0)return;
+    const int current=std::max(0,std::min(count-1,gallery_.index));
+    const uint64_t now=sceKernelGetProcessTimeWide();
+    DetailGalleryRect focusRect=r;
+    // Keep the opening/closing panel and the expanded modal free of side cards.
+    // The regular 25/75 panel owns the wider clipped drawing area.
+    if(count==1||state_.mode!=UiMode::SPLIT_DETAIL||gallery_.modalActive()){
+        drawGalleryImages(item,r,top,bottom,false);
+    }else{
+        const int left=CATALOG_PANEL_W+2,right=SCREEN_W-18;
+        vita2d_enable_clipping();vita2d_set_clip_rectangle(left,top,right,bottom);
+        const auto resident=gallery_.resident(count,queueProtected_,now);
+        auto allowed=[&](int i){return i>=0&&i<count&&std::find(resident.begin(),resident.end(),i)!=resident.end();};
+        auto card=[&](int i,float slot){
+            if(!allowed(i))return;
+            const auto a=DetailExpandedLayout::galleryCard(r,slot);
+            if(!a.intersects(top,bottom))return;
+            vita2d_draw_rectangle(a.x-1,a.y-1,a.w+2,a.h+2,BORDER);
+            drawImage(item.screenshots[i],"shot",a.x,a.y,a.w,a.h);
+            const float distance=slot<0.f?-slot:slot;
+            if(distance>0.f)vita2d_draw_rectangle(a.x,a.y,a.w,a.h,RGBA8(0,0,0,static_cast<unsigned>(100.f*distance)));
+        };
+        if(gallery_.sliding(now)&&gallery_.previous>=0&&gallery_.previous<count){
+            const float p=easeInOut(static_cast<float>(now-gallery_.slideStart)/DetailGalleryState::slideDuration);
+            const float dir=static_cast<float>(gallery_.direction);
+            const float outgoing=-dir*p,incoming=dir*(1.f-p);
+            // The third (new forward) card emerges from beneath the stack.
+            card(current+gallery_.direction,dir*p);
+            if(p<.5f){
+                card(current,incoming);card(gallery_.previous,outgoing);
+                focusRect=DetailExpandedLayout::galleryCard(r,outgoing);
+            }else{
+                card(gallery_.previous,outgoing);card(current,incoming);
+                focusRect=DetailExpandedLayout::galleryCard(r,incoming);
+            }
+        }else{
+            card(current-1,-1.f);card(current+1,1.f);card(current,0.f);
+        }
+    }
     vita2d_enable_clipping();vita2d_set_clip_rectangle(CATALOG_PANEL_W+2,top,SCREEN_W-18,bottom);
     if(gallery_.focused&&state_.activePanel==UiPanel::Detail&&chromeFocusVisible(FocusZone::Catalog))
-        skin::focus(r.x-2,r.y-2,r.w+4,r.h+4,ACCENT);
-    const int current=std::max(0,std::min(count-1,gallery_.index));
+        skin::focus(focusRect.x-2,focusRect.y-2,focusRect.w+4,focusRect.h+4,ACCENT);
     if(count>1){
-        skin::hint(&font_,r.x-52,r.y+r.h/2+9,44,current>0?WHITE:DIM,1.20f,"‹",true);
-        skin::hint(&font_,r.x+r.w+8,r.y+r.h/2+9,44,current+1<count?WHITE:DIM,1.20f,"›",true);
+        // Outer arrows stay outside the exposed parts of the stacked cards.
+        skin::hint(&font_,r.x-DetailExpandedLayout::gallerySideReach,r.y+r.h/2+9,40,current>0?WHITE:DIM,1.20f,"‹",true);
+        skin::hint(&font_,r.x+r.w+DetailExpandedLayout::gallerySideReach-40,r.y+r.h/2+9,40,current+1<count?WHITE:DIM,1.20f,"›",true);
         for(int j=0;j<count;++j)skin::surface(skin::ui_atlas::ui_badge,r.x+r.w/2-(count-1)*10+j*20-4,r.y+r.h+11,8,8,j==current?ACCENT:DIM);
     }
     const std::string page=std::to_string(current+1)+" / "+std::to_string(count);
@@ -8331,7 +8369,7 @@ void FullCatalogScreen::drawGalleryViewer(){
     }
     const int clipTop=lerp(HEADER_H+TABS_H+DETAIL_HEADER_H+10,0);
     const int clipBottom=lerp(SCREEN_H-FOOTER_H-10,SCREEN_H);
-    drawGalleryImages(item,image,clipTop,clipBottom,gallery_.viewer==DetailGalleryState::Viewer::Open);
+    drawGalleryImages(item,image,clipTop,clipBottom,false);
     vita2d_disable_clipping();
     if(p>=.98f){
         skin::hint(&font_,m.x+20,m.y+m.h-13,200,WHITE,.9f,::psvitaalive::L("BTN_O_CLOSE"));

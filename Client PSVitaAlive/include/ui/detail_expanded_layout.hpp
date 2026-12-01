@@ -17,6 +17,21 @@ struct DetailExpandedLayout {
         const int width=std::max(0,std::min(384,w-100));
         return {x+(w-width)/2,y,width,previewHeight};
     }
+    // A signed slot of -1/+1 is a card behind the front card (slot 0).
+    // Interpolating the slot gives position and scale without extra textures.
+    static constexpr int gallerySideReach=152;
+    static DetailGalleryRect galleryCard(DetailGalleryRect r,float slot){
+        slot=std::max(-1.f,std::min(1.f,slot));
+        const float distance=slot<0.f?-slot:slot;
+        const float scale=1.f-.16f*distance;
+        const int w=static_cast<int>(r.w*scale+.5f),h=static_cast<int>(r.h*scale+.5f);
+        const int shift=static_cast<int>(slot*132.f);
+        return {r.x+(r.w-w)/2+shift,r.y+(r.h-h)/2,w,h};
+    }
+    static DetailGalleryRect galleryTouch(DetailGalleryRect r,int count){
+        if(count>1){r.x-=gallerySideReach;r.w+=2*gallerySideReach;}
+        return r;
+    }
     static DetailGalleryRect action(int x,int y,int w){return {x+w-actionRight-actionWidth,y+actionY,actionWidth,actionHeight};}
     static int detailWidthAt(float p){return static_cast<int>(detailWidth*std::max(0.f,std::min(1.f,p)));}
 };
@@ -52,7 +67,10 @@ struct DetailGalleryState {
         normalize(count);
         if(count<=0||target<0||target>=count||target==index||sliding(now)||
            viewer==Viewer::Opening||viewer==Viewer::Closing)return false;
-        previous=index;direction=target>index?1:-1;index=target;slideStart=now;return true;
+        // Only adjacent inline changes need the stacked transition. A dot jump
+        // and the enlarged viewer switch directly, without borrowing extra cards.
+        previous=viewer==Viewer::Closed&&(target==index+1||target==index-1)?index:-1;
+        direction=target>index?1:-1;index=target;slideStart=now;return true;
     }
     void open(DetailGalleryRect rect,uint64_t now){
         if(modalActive()||rect.w<=0||rect.h<=0)return;

@@ -9,6 +9,18 @@ int main(){
     assert(r.x==408&&r.w==384&&r.h==216);
     assert(r.intersects(222,480)&&!r.intersects(436,480));
     assert(r.contains(408,220)&&!r.contains(792,220));
+    const auto left=DetailExpandedLayout::galleryCard(r,-1.f);
+    const auto right=DetailExpandedLayout::galleryCard(r,1.f);
+    const auto front=DetailExpandedLayout::galleryCard(r,0.f);
+    const auto mid=DetailExpandedLayout::galleryCard(r,.5f);
+    assert(front.x==r.x&&front.y==r.y&&front.w==r.w&&front.h==r.h);
+    assert(left.x<r.x&&left.x+left.w>r.x&&left.x>=242);
+    assert(right.x<r.x+r.w&&right.x+right.w>r.x+r.w&&right.x+right.w<=942);
+    assert(left.w==right.w&&left.h==right.h&&left.h<r.h);
+    assert(mid.w>right.w&&mid.w<r.w);
+    assert(DetailExpandedLayout::galleryTouch(r,1).w==r.w);
+    assert(DetailExpandedLayout::galleryTouch(r,5).contains(left.x,left.y));
+    assert(DetailExpandedLayout::galleryTouch(r,5).contains(right.x+right.w-1,right.y));
     const auto action=DetailExpandedLayout::action(240,88,720);
     assert(action.w==210&&action.h==42&&action.y+action.h<88+103);
     for(const auto pair: {std::array<DetailGalleryRect,3>{DetailConfirmationLayout::request,DetailConfirmationLayout::requestCancel,DetailConfirmationLayout::requestSend},
@@ -34,5 +46,16 @@ int main(){
     s.close(800000);s.tick(1100000);
     assert(!s.modalActive()&&s.index==2);
     s.reset();assert(s.index==0&&!s.focused);
+    assert(!s.select(-1,1,1)&&!s.select(1,1,1));
+    assert(s.resident(1,false,1)[1]==-1);
+    assert(s.select(1,2,100));
+    assert(s.resident(2,false,101)[2]==-1);
+    s.tick(300000);assert(!s.select(2,2,300001));
+    assert(s.select(0,2,300002)&&s.direction==-1);
+    s.tick(600000);assert(s.select(4,5,600001)&&!s.sliding(600001));
+    assert(s.resident(5,false,600002)[1]==3);
+    s.open(r,700000);s.tick(1000000);
+    assert(s.select(3,5,1000001)&&!s.sliding(1000001));
+    s.close(1100000);s.tick(1400000);assert(s.index==3&&!s.modalActive());
     return 0;
 }
