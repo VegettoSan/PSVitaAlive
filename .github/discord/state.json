@@ -447,6 +447,9 @@
     "BLUES0002": {
       "version": "v.1.0"
     },
+    "BNCE00001": {
+      "version": "Main"
+    },
     "BOGGLESTG": {
       "version": "v.1.0"
     },
@@ -887,6 +890,9 @@
     },
     "DMC300001": {
       "version": "2.0"
+    },
+    "DNMPIOS01": {
+      "version": "0.1"
     },
     "DOGGYTEST": {
       "version": "v.0.2"
@@ -3311,6 +3317,9 @@
     },
     "SPRMRWRLD": {
       "version": "v.1.1.1"
+    },
+    "SPYM00001": {
+      "version": "1.1"
     },
     "SQRXZ0003": {
       "version": "v.1.05r"
