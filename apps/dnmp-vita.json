@@ -16,9 +16,9 @@
   "v": "0.1",
   "vd": "2026-11-06",
   "sz": 1134137,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dnmp-vita/fa622577e2ca12df375eb4b860827479e1615b59a76f98b43483cf6579d4363d.png",
+  "ic": "https://archive.org/download/psvitaalive-dnmp-vita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dnmp-vita/5c5b697e516f052d98718ae46eef22f492515a2a68d257bade727b5c9290a070.png"
+    "https://archive.org/download/psvitaalive-dnmp-vita/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:1423198246",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/myname24/dnmp-vita/releases/download/V0.1/dnmp-vita-1.0-beta.vpk",
+      "u": "https://archive.org/download/psvitaalive-dnmp-vita/dnmp-vita%20v0.1.vpk",
       "rec": true
     }
   ]
