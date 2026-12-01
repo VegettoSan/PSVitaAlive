@@ -2547,6 +2547,9 @@
     "PSVBB3U00": {
       "version": "1.0"
     },
+    "PSVBBD002": {
+      "version": "0.1"
+    },
     "PSVBIA002": {
       "version": "1.0"
     },
@@ -2591,6 +2594,12 @@
     },
     "PSVGMV002": {
       "version": "0.4.0"
+    },
+    "PSVGRT001": {
+      "version": "0.1"
+    },
+    "PSVGRT002": {
+      "version": "0.1"
     },
     "PSVGTRHE1": {
       "version": "1.0.0"
