@@ -13,7 +13,7 @@ Supplementary documentation for architecture, pipelines and client behaviour.
 
 | Location | Topic |
 |----------|--------|
-| [`docs/EXPANDED_APP_DETAIL_DESIGN_20261130.md`](EXPANDED_APP_DETAIL_DESIGN_20261130.md) | **Implementación inicial en main; validación física pendiente:** línea base 50/50, ficha 25/75, tipografía, carrusel, visor modal, controles, memoria y evidencia de CI |
+| [`docs/EXPANDED_APP_DETAIL_DESIGN_20261130.md`](EXPANDED_APP_DETAIL_DESIGN_20261130.md) | **Referencia técnica vigente; aceptada en PS Vita, build #1043:** ficha 25/75, carrusel apilado, visor, carga de capturas durante descargas, controles, memoria y evidencia de CI |
 | [`docs/NATIVE_NOTIFICATIONS_PROPOSAL_20261128.md`](NATIVE_NOTIFICATIONS_PROPOSAL_20261128.md) | **Propuesta pendiente de evaluación (no implementada):** notificaciones nativas de instalación/error, iconos, apertura desde LiveArea, alternativas VitaSDK/SceShell y validación futura |
 | [`docs/SMART_DOWNLOAD_QUEUE_PENDING_20261128.md`](SMART_DOWNLOAD_QUEUE_PENDING_20261128.md) | **Continuidad vigente — cliente #1017:** cola inteligente, almacenamiento, historial, borrado, protector OLED y energía; implementación integrada, validación física pendiente |
 | [`docs/AUTOMATIC_CATALOG_PUBLICATION_20261128.md`](AUTOMATIC_CATALOG_PUBLICATION_20261128.md) | **Continuidad vigente (28/11):** encadenamiento Orbit, snapshot por SHA, clasificación, Discord independiente, preservación Descent y guía de reproducción | 
@@ -39,7 +39,7 @@ Supplementary documentation for architecture, pipelines and client behaviour.
 | `docs/INSTALL_ALL_WORKER_CRASH_FIX_20261018.md` | **Install All SIGABRT regression:** dump evidence, worker-lifecycle synchronization, VPK→ZIP transition and extraction render-yield mitigation |
 | `docs/GAME_DATA_ZIP_INSTALL_FIX_20261019.md` | **Game/Data Files ZIP dispatch fix**: type-aware extraction over VPK-looking magic, missing-destination guard, ZIP recovery and regression test |
 | `docs/DOWNLOAD_RESILIENCE.md` | **In-app download + archive hardening**: HTTP response isolation, retries, safe Range resume, MediaFire re-resolution, Archive.org failover, runtime free-space guard, metadata throttling, large ZIP / ZIP64 extraction and diagnostics |
-| `docs/IMAGE_CACHE.md` | **Image cache v3**: per-resource identity, H/PV/PSP/PS1 scopes, 256 buckets, URL-change replacement, startup 200 MiB → ~40 MiB trim, loading-bar progress, localization and validation |
+| `docs/IMAGE_CACHE.md` | **Image cache v3**: per-resource identity, H/PV/PSP/PS1 scopes, 256 buckets, startup disk cap, asynchronous RGBA handoff, 128/384 px normalization, protected-transfer screenshots and hardware acceptance #1043 |
 | `docs/MULTILANGUAGE.md` | Current UI localization architecture, packaged languages, system/manual selection, English fallback, startup ordering and keyboard UI labels |
 | `docs/KEYBOARD_NATIVE_IME_REPLACEMENT_20261020.md` | **Accepted architecture decision:** hardware IME/PAF failure history; rationale for replacing Sony IME; built-in QWERTY/touch/gamepad controls, themed modal, ZIP input, localization, system-library distinction and tests |
 | `docs/NETWORK_TLS.md` | libcurl / OpenSSL / Archive.org TLS failover / optional mbedTLS; TLS-specific companion to `DOWNLOAD_RESILIENCE.md` |

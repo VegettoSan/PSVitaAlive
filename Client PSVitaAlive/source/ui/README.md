@@ -8,7 +8,7 @@ Rendered with **vita2d** (960×544). Default accent is the store green (`#3BFF00
 
 `FullCatalogScreen` covers:
 
-- Full catalog grid and split detail view
+- Full catalog grid and 25/75 split detail view (240/720 px), stacked screenshot carousel (230 ms), modal viewer; [technical reference and build #1043 physical acceptance](../../../docs/EXPANDED_APP_DETAIL_DESIGN_20261130.md)
 - Catalog/startup loading overlays (splash art when configured)
 - Settings (install method, PSP/PS1 target, PSP media, **language**, **UI font**, **color theme**, plugin warnings, image warmup, self-update)
 - Download / install progress and result overlays (success, failure, **Download cancelled**, ZIP complete)
@@ -65,12 +65,12 @@ Current behaviour:
 - Catalog-aware scopes are `H` (Homebrew), `PV` (PS Vita), `PSP`, and `PS1`.
 - Each icon/cover/screenshot has a **stable resource identity** independent of its current URL.
 - Cache files include both the stable resource identity and the current URL hash.
-- App/icon/cover images are normalized with a maximum dimension of **128 px**; screenshots are normalized with a maximum dimension of **256 px**, preserving aspect ratio.
+- App/icon/cover images are normalized with a maximum dimension of **128 px**; screenshots are normalized with a maximum dimension of **384 px**, preserving aspect ratio.
 - If an image URL changes, the new version downloads first; after successful validation, only older versions of that **same resource** are removed.
 - A changed icon cannot remove a cover or screenshot, and one catalog cannot remove another catalog's images.
 - Resource files are spread over **256 buckets** under `ux0:data/psvitaalive/cache/images/v3/` so per-image replacement does not scan the whole cache.
 - Existing `/app_` and `/shot_` path classification remains compatible with the texture-management logic in `FullCatalogScreen`.
-- UI-first scheduling defers new network image requests while catalog/detail scrolling is still animated, while allowing already-ready cached textures to continue loading under the one-texture-per-frame budget. Off-screen active image transfers are cancelled through the existing libcurl cancellation callback, and worker progress publication is limited to 10 Hz to reduce mutex pressure during navigation.
+- UI-first scheduling defers new requests and texture preparation (including cached images) while navigation/scroll/panel animation is busy; resident textures remain drawable. When settled, a single worker supplies RGBA for at most one GPU upload per frame. Off-screen active image transfers are cancelled through the existing libcurl cancellation callback, and worker progress publication is limited to 10 Hz to reduce mutex pressure during navigation.
 
 ### Startup disk cap
 
@@ -226,7 +226,7 @@ Settings is deliberately **render-only after entry**. Opening Settings cancels q
 
 ### D-pad navigation-aware image scheduler
 
-`FullCatalogScreen` treats held UP/DOWN as continuous navigation even during the controller repeat delay. While navigation is busy it cancels image work once, starts no new network request or GPU decode, and keeps resident textures drawable. App textures that leave the viewport remain in the existing 18-entry LRU; off-screen screenshots are still released immediately.
+`FullCatalogScreen` treats held UP/DOWN as continuous navigation even during the controller repeat delay. While navigation is busy it cancels image work once, starts no new network request or GPU decode, and keeps resident textures drawable. App textures that leave the viewport remain in the existing 18-entry LRU; off-screen screenshots are released outside the gallery keep set. Gallery residency is at most three normally and two in protected queue sessions (nine app textures). During ordinary queued payload transfers visible shots use the shared worker and independent 350 ms GPU upload pacing; during extraction, verification, recovery, pause or keyboard no new shot work is admitted. Physical acceptance: build #1043; see the technical reference and image-cache document for evidence and remaining regression cases.
 
 ## Multiple recovered ZIP buttons in the app detail (October 2026)
 

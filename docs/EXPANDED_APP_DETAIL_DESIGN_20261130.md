@@ -1,7 +1,8 @@
 # PSVitaAlive — Rediseño de la ficha de aplicación (25/75)
 
 **Fecha:** 2026-11-30  
-**Estado:** diseño acordado e implementación inicial integrada en `main`; consultar §11 para evidencia de compilación y pruebas pendientes.  
+**Estado:** referencia técnica vigente; implementación integrada en `main` y aceptada por el mantenedor tras prueba en PS Vita física del [build #1043](https://github.com/VegettoSan/PSVitaAlive/actions/runs/46587571343) (2026-12-01).  
+**Última actualización:** 2026-12-01. Consultar §15 para la especificación vigente y evidencia; §2–13 conservan el diseño y las validaciones históricas, no sustituyen la política actual.  
 **Destino:** `main` directamente, sin crear ramas ni PR para esta mejora, según indicación del mantenedor. La línea base de este documento se guardó antes de modificar el cliente.
 
 ## 1. Objetivo y alcance
@@ -346,8 +347,38 @@ El mantenedor confirma que el diseño 25/75 y los cambios anteriores probados le
 - Principal al 100 %, laterales al 84 %, centros desplazados ±132 px, oscurecimiento máximo 100/255, borde neutro y foco del tema en la carta delantera. Render de atrás hacia delante, clipping del panel y área táctil ampliada ±152 px; contador, puntos, ampliación y navegación existentes. El viewport, altura del bloque y cálculo de residencia no cambian.
 - Transición manual adyacente de 230 ms con easing existente: la carta saliente se desplaza y reduce; la entrante avanza y crece; se cambia orden de dibujo a mitad del movimiento. El nuevo vecino aparece desde detrás. Saltos no adyacentes por puntos e imágenes dentro del visor ampliado cambian directamente; apertura/cierre modal conservan sus animaciones y el índice. No hay rotación automática.
 - Se reutiliza `DetailGalleryState::resident()`: máximo tres capturas y dos con cola protegida; se omite la carta no residente en ese modo, sin elevar el presupuesto. Sin copias, descargas síncronas, texturas extra, shaders, dependencias, modificaciones de catálogos ni publicación de Release. Las capturas aún no cargadas usan el placeholder existente. Se conservan límites globales y preparación de texturas por frame.
-- Pruebas de geometría, solapamiento, límites, toque, una/dos capturas, saltos y modal ampliado en `tests/test_detail_expanded_layout.cpp`. Validación física pendiente: 0/1/2/3/5 imágenes, extremos, cambio rápido, gesto horizontal y scroll vertical, toque lateral, cambio de aplicación, ampliar/cerrar, tema/fuente, cola activa y texturas lentas. No se afirma rendimiento medido ni compilación exitosa hasta obtener evidencia de CI.
+- Pruebas de geometría, solapamiento, límites, toque, una/dos capturas, saltos y modal ampliado en `tests/test_detail_expanded_layout.cpp`. Validación funcional general aceptada por el mantenedor en el build #1043; los casos individuales (0/1/2/3/5 imágenes, extremos, cambio rápido, gesto horizontal y scroll vertical, toque lateral, cambio de aplicación, ampliar/cerrar, tema/fuente, cola activa y texturas lentas) permanecen como matriz de regresión, sin atribuir resultados individuales no comunicados. Véase §15.
 
 ### 14.1. Carga durante descargas
 
-Tras la prueba del carrusel, el mantenedor reportó que las capturas no aparecían con la cola activa. La causa era la política previa de solo iconos, no la geometría del carrusel. Se amplía la admisión de capturas visibles exclusivamente durante la transferencia ordinaria de la cola, reutilizando ImageCache, sin ampliar el límite protegido de dos capturas ni el de nueve iconos. La carga queda diferida durante navegación rápida y no se inicia durante instalación, extracción, verificación, recuperación, pausa o teclado abierto. Las texturas residentes se conservan según las reglas existentes. Nuevo upload de captura espaciado 350 ms durante cola activa. Ver [IMAGE_CACHE.md](IMAGE_CACHE.md) para detalles y validación física pendiente. No se cambia la versión ni se solicita una nueva Release.
+Tras la prueba del carrusel, el mantenedor reportó que las capturas no aparecían con la cola activa. La causa era la política previa de solo iconos, no la geometría del carrusel. Se amplía la admisión de capturas visibles exclusivamente durante la transferencia ordinaria de la cola, reutilizando ImageCache, sin ampliar el límite protegido de dos capturas ni el de nueve iconos. La carga queda diferida durante navegación rápida y no se inicia durante instalación, extracción, verificación, recuperación, pausa o teclado abierto. Las texturas residentes se conservan según las reglas existentes. Nuevo upload de captura espaciado 350 ms durante cola activa. Ver [IMAGE_CACHE.md](IMAGE_CACHE.md) para detalles y §15 para la aceptación funcional y límites de evidencia. No se cambia la versión ni se solicita una nueva Release.
+
+## 15. Referencia técnica vigente y cierre de validación (2026-12-01)
+
+**Estado:** implementación estable aceptada para el flujo probado por el mantenedor; no es una nueva Release ni certificación exhaustiva. Tras recibir `PSVitaAlive-build-1043.vpk`, el mantenedor confirmó «Super, quedó genial» y solicitó consolidar la documentación técnica. Es una aceptación cualitativa en consola física, sin logs, FPS, RAM, tasas HTTP ni matriz de casos individuales aportados en esta prueba.
+
+### 15.1. Contrato de comportamiento
+
+| Elemento | Implementación vigente |
+| --- | --- |
+| Ficha | Catálogo compacto 240 px, detalle 720 px; pantalla 960 × 544, scroll independiente, cabecera 124 px |
+| Galería | 0 omite sección; 1 imagen centrada; 2 una vecina real; 3–5 anterior/actual/siguiente disponibles; extremos sin wrap ni duplicados |
+| Geometría | Frente hasta 384 × 216 px, vecinos 84 %, desplazamiento ±132 px, área táctil ±152 px, oscuridad máxima 100/255 |
+| Animación | 230 ms, easing y orden de capas; salto no adyacente directo; modal sin cartas, cambio directo y apertura/cierre 280/250 ms |
+| Entrada | Cruceta y toque/swipe, puntos, foco contextual, X amplía, Círculo cierra modal; conservar índice/scroll; cambio de app resetea galería |
+| Residencia | Hasta 3 capturas de galería normalmente / 2 en cola protegida; LRU app 18/9; techo global de capturas 6/2; liberar fuera del keep set |
+| Imágenes | 128 px iconos, 384 px capturas (lado máximo); aspect ratio, cache v3, worker compartido y handoff RGBA; GPU solo en UI |
+| Cola | Solo nueva captura visible durante transferencia ordinaria Downloading, sin recuperación/pausa/teclado; fases pesadas conservan residentes y política anterior de iconos locales |
+| Presupuesto | Una subida GPU por frame; cooldown independiente de capturas 350 ms durante cola protegida; navegación/scroll/transición difieren carga; sin worker, buffer o dependencia extra |
+
+### 15.2. Fuentes y trazabilidad
+
+- `include/ui/detail_expanded_layout.hpp`: geometría, estado, selección, residencia, tiempos; `source/ui/full_catalog_screen.cpp`: dibujo, foco, gesto, preparación y subida GPU; `include/ui/queue_image_policy.hpp`: predicado compartido; `source/ui/image_cache.cpp` y `source/main.cpp`: worker y política por fase. Rutas relativas a `Client PSVitaAlive/`.
+- [2d56088](https://github.com/VegettoSan/PSVitaAlive/commit/2d5608871c1f296b14621e054e8254e1f11fcf2d): carrusel apilado; [build #1041](https://github.com/VegettoSan/PSVitaAlive/actions/runs/46584194524), 51 pasos exitosos. La prueba posterior detectó la restricción de capturas durante cola.
+- [bdcc275](https://github.com/VegettoSan/PSVitaAlive/commit/bdcc275aa82270be8f9cdf210bd589cf53e05f18): capturas durante transferencia. [Build #1042](https://github.com/VegettoSan/PSVitaAlive/actions/runs/46587470457) falló por una aserción textual antigua de `test_ui_skin_coverage.py`; las pruebas nuevas de galería y worker pasaron. Sin VPK de ese build.
+- [87c4332](https://github.com/VegettoSan/PSVitaAlive/commit/87c4332f08028bc2ff2ea08dcbabcbac517bb8ac): actualización de la aserción para ambos temporizadores, sin alterar implementación. [build #1043](https://github.com/VegettoSan/PSVitaAlive/actions/runs/46587571343): 51/51 pasos exitosos, VitaSDK y VPK; [artefacto CI 15458311459](https://github.com/VegettoSan/PSVitaAlive/actions/runs/46587571343/artifacts/15458311459) (ZIP 10 374 003 bytes, temporal). VPK de prueba entregado como `PSVitaAlive-build-1043.vpk` y aprobado por el mantenedor.
+- Pruebas: `tests/test_detail_expanded_layout.cpp` (geometría, estado, 32 combinaciones de política); `tests/test_detail_screenshot_visibility.cpp` (viewport); `tests/test_update_image_performance.py` (admisión, poda, handoff y FIFO); `tests/test_ui_skin_coverage.py` (presupuesto GPU y pacing). No equivalen a pruebas físicas exhaustivas.
+
+### 15.3. Mantenimiento y regresión
+
+Conservar las protecciones de fases pesadas, el presupuesto de texturas, cancelación de trabajo obsoleto y prioridad de navegación. No habilitar indiscriminadamente capturas en extracción/verificación ni subir a tres en cola protegida sin una prueba específica de rendimiento. Comprobar en futuras revisiones los casos enumerados en §14, la caché fría/caliente, teclado, pausa/reanudación, recuperación, cambio a instalación y temas/idiomas; ante tirones recoger logs `[QueueUiPerf]` (icon_upload/screenshot_upload), tiempos de frame y datos de descarga. No marcar cada caso como ensayado sin evidencia. No cambiar versión, fuentes ni catálogos por este cierre documental.

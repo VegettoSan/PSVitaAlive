@@ -24,7 +24,8 @@ Native catalog client for PlayStation Vita / PSTV (and Vita3K for testing).
 - **Full Catalog filter panel (□)**: localized, fixed-option menu; Homebrew **8 categories + Game Files or Data Files**, PS Vita **15 genres + DLC**, PSP **14 genres + DLC**, PS1 **12 genres**; combines with text search, resets on catalog change, and is unavailable in details/dialogs. Options use `static constexpr` tables to avoid dynamic menu allocations; the existing filtered `items_` vector remains unchanged. See [filter panel guide](docs/FILTER_PANEL_20261020.md) ([merged PR #40](https://github.com/VegettoSan/PSVitaAlive/pull/40)).
 - **Multilanguage UI** (`app0:lang/*.lang`): currently packaged **EN / ES / FR / DE / IT / PT-PT / PT-BR / RU**; missing keys fall back to English; catalog content stays original language
 - **News** from repo `news.txt` still displays automatically when a new announcement is available; the former footer News button is now a **Discord** button, with a QR invitation to [https://discord.gg/byn8FDuDrw](https://discord.gg/byn8FDuDrw). The button and dialog accents always use Discord purple. Optional Discord **Report** on real errors (and dedicated data-request webhook path) remain separate. See [Discord guide](../docs/DISCORD_COMMUNITY_QR_20261027.md).
-- **Image cache v3** with UI-first on-demand loading, catalog/resource-aware replacement and startup disk cap: app/icon/cover images are normalized to max **128 px**, screenshots to max **256 px**; rapid catalog/detail scrolling suppresses new network image requests, off-screen active image transfers are cancellable, and shared download progress is throttled to 10 Hz; if cache exceeds **200 MiB**, startup trims oldest complete images to about **40 MiB**; see [`../docs/IMAGE_CACHE.md`](../docs/IMAGE_CACHE.md)
+- **Expanded 25/75 application detail** with compact catalog, stacked animated screenshot gallery and modal viewer; visible screenshots also load during ordinary queued downloads. Accepted on physical PS Vita in build #1043; [technical reference](../docs/EXPANDED_APP_DETAIL_DESIGN_20261130.md).
+- **Image cache v3** with UI-first on-demand loading, catalog/resource-aware replacement and startup disk cap: app/icon/cover images are normalized to max **128 px**, screenshots to max **384 px**; rapid catalog/detail scrolling suppresses new network image requests, off-screen active image transfers are cancellable, and shared download progress is throttled to 10 Hz; if cache exceeds **200 MiB**, startup trims oldest complete images to about **40 MiB**; see [`../docs/IMAGE_CACHE.md`](../docs/IMAGE_CACHE.md)
 - **Data Files / Game Files** indicators on app cards
 - Downloads via libcurl (MediaFire CDN/size resolution, **Archive.org edge failover**, GitHub, …) with retry behaviour on slow links and SSL connect errors, plus **adaptive two/four-range downloading by remote size, buffered serial I/O and checksum/validator safeguards** ([design and tests](../docs/ADAPTIVE_DOWNLOAD_PIPELINE_20261018.md))
 - Install pipeline:
@@ -148,12 +149,12 @@ Image normalization preserves aspect ratio and never enlarges images that are al
 
 ```text
 app / icon / cover: 128 px maximum side
-screenshots:         256 px maximum side
+screenshots:         384 px maximum side
 ```
 
-The remote image is downloaded first and then normalized locally, so the 256 px screenshot limit reduces cached disk usage and subsequent decode/texture workload, not the original network transfer size.
+The remote image is downloaded first and then normalized locally, so the 384 px screenshot limit reduces cached disk usage and subsequent decode/texture workload, not the original network transfer size.
 
-Because this finalized v3 design had not yet been released when screenshots were reduced from 512 px to 256 px, no extra cache version or migration was added. A larger development-cache screenshot is rejected by the request-time dimension validation and is regenerated on demand at the current limit.
+Historical development screenshot limits were 512 and 256 px. The current 384 px screenshot hash incorporates the normalization limit, refreshing images on demand without changing icon/history keys or globally migrating v3. Disk validation and decoding are performed by the image worker.
 
 ### Startup disk cap
 
@@ -514,7 +515,7 @@ PSP **DLC** link buttons require **LiveArea** install target **or** Adrenaline *
 
 ### Navigation-aware image scheduling
 
-Catalog image work is paused while vertical navigation is physically held, while scroll animation is moving, and for a short post-navigation grace period. App/icon GPU textures use a bounded 18-entry LRU so reversing direction can reuse recent 128 px textures instead of immediately freeing and decoding them again; screenshots remain aggressively released with their existing 6-texture limit. See `../docs/IMAGE_CACHE.md` for the full policy.
+Catalog image work is paused while vertical navigation is physically held, while scroll animation is moving, and for a short post-navigation grace period. App/icon GPU textures use a bounded 18-entry LRU so reversing direction can reuse recent 128 px textures instead of immediately freeing and decoding them again; screenshots are released outside the gallery keep set (global ceiling 6, gallery residency 3; protected queue 9 app textures and 2 shots). Ordinary protected payload downloads allow visible screenshots using the same asynchronous worker, independent 350 ms screenshot upload pacing and one-upload-per-frame budget. Heavy phases retain local-icon-only work and resident shots. See `../docs/IMAGE_CACHE.md` for the full policy.
 
 
 ## Deep ZIP folder extraction and multiple saved ZIPs

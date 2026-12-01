@@ -1,6 +1,6 @@
 # PSVitaAlive — Image cache v3
 
-> **Status:** implemented in the native PS Vita client.
+> **Status:** implemented in the native PS Vita client; stacked gallery and protected-transfer screenshot loading accepted by the maintainer on physical PS Vita (build #1043, 2026-12-01). See the final section for scope and evidence.
 > **Scope:** icons, covers and screenshots used by the client UI. Catalog JSON files and remote image URLs are not rewritten on disk.
 > **Primary code:** `Client PSVitaAlive/source/ui/image_cache.cpp`, `Client PSVitaAlive/include/ui/image_cache.hpp`, `Client PSVitaAlive/source/catalog/catalog_parser.cpp`, and startup integration in `Client PSVitaAlive/source/main.cpp`.
 
@@ -188,13 +188,11 @@ If an older queued request for the same resource is still pending when a newer U
 
 ## UI-first scheduling while browsing
 
-Image network work is intentionally subordinate to catalog navigation on real PS Vita hardware. `FullCatalogScreen` still defines the exact viewport set first (9 app images in Full Catalog and 3 app images in the split Detail list, plus only screenshots intersecting the visible Detail body), releases/cancels work outside that set, and then decides whether new image work may start.
+Image network work is intentionally subordinate to catalog navigation on real PS Vita hardware. `FullCatalogScreen` still defines the exact viewport set first (visible app rows and the bounded selected-gallery residency set when its preview intersects the detail viewport or its modal is active), releases/cancels work outside that set, and then decides whether new image work may start.
 
-While the animated catalog scroll has not settled near `catalogScrollRow`, missing app images are **not newly queued for network download**. Images already marked ready in the local cache may still be decoded into a GPU texture, limited to the existing one-new-texture-per-frame budget. This keeps already-cached browsing responsive without allowing rapid Up/Down navigation to create a download/cancel storm for intermediate rows.
+While navigation is busy (held vertical input, grace period, animated catalog/detail scroll or panel transition), new image requests and texture preparation are deferred, including cached images. Resident textures remain drawable. Once navigation settles, the existing one-new-texture-per-frame budget resumes for the final viewport, avoiding a download/cancel storm.
 
-The same policy applies to screenshots while the Detail body itself is still scrolling: a missing screenshot waits until the Detail scroll settles, while an already-ready cached screenshot may be prepared normally.
-
-`cancelQueuedExcept()` also covers the currently active image transfer. If `currentPath_` leaves the viewport keep-set, `cancelRequested_` is raised and the existing libcurl cancellation callback stops the transfer. The worker keeps the active identity through normalization and checks cancellation again before publishing the result, so work that became obsolete at the transfer/normalize boundary is discarded instead of being marked ready.
+`cancelQueuedExcept()` also covers the currently active image transfer. If `currentPath_` stays outside the viewport keep-set for 1.5 seconds, `cancelRequested_` is raised and the existing libcurl cancellation callback stops the transfer. The worker keeps the active identity through normalization and checks cancellation again before publishing the result, so work that became obsolete at the transfer/normalize boundary is discarded instead of being marked ready.
 
 Image download progress is published to shared UI state at most every **100 ms (10 Hz)**, with a final known-total update allowed immediately. The worker still tracks the latest byte counters locally for accounting; throttling only reduces cross-thread mutex traffic and does not limit network throughput.
 
@@ -238,14 +236,12 @@ Downloaded PNG/JPEG images are normalized locally before they are marked ready f
 
 ```text
 app / icon / cover: 128 px maximum side
-screenshots:         256 px maximum side
+screenshots:         384 px maximum side
 ```
 
 Aspect ratio is preserved. Images smaller than the applicable limit are not enlarged; images above the limit are downscaled so neither width nor height exceeds the configured maximum.
 
-The normalized cache output is PNG. Reducing screenshots from the earlier development value of 512 px to **256 px** lowers cached disk usage and the amount of image data the Vita must decode/use for the relatively small screenshot viewport, while keeping substantially more detail than the UI can normally display at once.
-
-The finalized `v3` layout was still unpublished when this limit changed, so no additional cache-layout revision or public migration was introduced. Development caches that contain a larger normalized screenshot are rejected by `request()`'s dimension validation when that resource is requested; the stale file is removed and the resource is downloaded/normalized again at the current 256 px limit.
+The normalized cache output is PNG. Historical development limits were 512 px and then 256 px; the current 384 px maximum improves gallery detail. Only screenshot cache hashes include `#psva_normalized_max=384`, so older screenshot versions are refreshed on demand under the existing per-resource replacement policy without changing app/history icon keys or requiring a global cache migration. Disk validation and normalization run on the image worker.
 
 This normalization limit does **not** reduce the first network transfer size: the original remote image is downloaded first and then normalized on-device for subsequent cache use.
 
@@ -537,7 +533,7 @@ When changing this subsystem, test at least:
 12. Loading overlay remains responsive during scan/cleanup.
 13. Startup maintenance text resolves in every currently packaged language.
 14. `app_` / `shot_` path classification still works in `FullCatalogScreen`.
-15. Screenshot normalization produces a maximum side of 256 px while app/icon/cover images remain capped at 128 px.
+15. Screenshot normalization produces a maximum side of 384 px while app/icon/cover images remain capped at 128 px.
 16. Build and run on Vita3K; validate on real PS Vita before release when possible.
 
 ## Files to review when modifying the cache
@@ -570,7 +566,7 @@ Once navigation settles, the final viewport resumes on-demand image preparation 
 
 Application/icon textures now use the existing bounded GPU LRU as intended. Leaving the viewport no longer immediately frees an `app_` texture. Up to `MAX_APP_TEXTURES = 18` recent app textures may remain resident; loading the next app texture evicts the least-recently-used app texture only when that bound is reached. With normalized app images capped at 128 px, a 128x128 RGBA surface is about 64 KiB, so 18 raw surfaces are roughly 1.1 MiB before vita2d/GXM overhead.
 
-Screenshots keep the previous aggressive policy: off-screen `shot_` textures are released and `MAX_SCREENSHOT_TEXTURES = 6` remains unchanged. Catalog switches still call the full texture release path, so textures never leak across catalogs.
+Screenshots keep aggressive viewport release: `MAX_SCREENSHOT_TEXTURES = 6` is the global normal ceiling, but the stacked gallery requests at most three resident shots normally and two during protected queue sessions. The protected app LRU ceiling is nine. Catalog switches still call the full texture release path, so textures never leak across catalogs.
 
 ## Estado de rendimiento tras la prueba del índice binario (12-10-2026)
 
@@ -585,3 +581,10 @@ En dos sesiones de PS Vita real del VPK **experimental de índice `.fastidx` (no
 The 384px screenshot normalizer and asynchronous RGBA handoff are shared with app icons (128px). Previously protected queue mode rejected shots at request, decode, worker selection and publication. Ordinary `Downloading` / `stage == "Downloading"` now admits visible screenshots through that same worker; recovery, pause transition, global pause, keyboard and non-transfer phases do not. The existing icon policy is unchanged, including cache-only work during extraction, verification and promotion. Already resident screenshot textures may remain visible subject to existing viewport and eviction rules. Tightening the policy prunes disallowed queued requests, pending decode demand and the single published result, cancels newly forbidden active work and preserves valid cached files. No additional worker, HTTP handle, resolution, cache migration, or image buffer is added.
 
 The existing viewport keep set, FIFO, off-screen cancellation grace, navigation defer, single result slot and one GPU upload per frame remain. Protected queue residency remains nine app textures and two screenshots; the selected shot is prepared before other visible media. New shot uploads use their own 350 ms cooldown during protected transfer, so icon uploads cannot starve them. Install phases retain the original cached-icon pacing. Test the cold/warm cache, rapid navigation, keyboard, pause/resume, recovery and transitions to extraction/promotion on real hardware; bandwidth and frame-time impact are not measured by CI. Host policy and source regression checks are integrated in existing client build tests.
+
+### Validation and maintenance (accepted 2026-12-01)
+
+- Implementation: [bdcc275](https://github.com/VegettoSan/PSVitaAlive/commit/bdcc275aa82270be8f9cdf210bd589cf53e05f18); regression-test update [87c4332](https://github.com/VegettoSan/PSVitaAlive/commit/87c4332f08028bc2ff2ea08dcbabcbac517bb8ac). [build #1043](https://github.com/VegettoSan/PSVitaAlive/actions/runs/46587571343) passed all 51 steps and produced [artefacto CI 15458311459](https://github.com/VegettoSan/PSVitaAlive/actions/runs/46587571343/artifacts/15458311459).
+- The maintainer accepted the delivered VPK following the physical PS Vita test. No separate quantitative FPS, RAM, bandwidth measurements or individually enumerated cold/warm-cache, pause/recovery or installation-phase results were supplied. Preserve these as regression scenarios rather than claiming each passed on device.
+- `queue_image_policy.hpp` shares the transfer predicate and namespace gate across UI and cache; protected screenshots require ordinary transfer, no recovery, pause or keyboard. Tightening drops disallowed work and published pixels, not already valid disk cache. The existing single worker publishes a bounded RGBA result; per normalized image the pixel maximum is 576 KiB (384×384×4), compared with 64 KiB for a 128×128 icon, excluding alignment, GPU and temporary decoding memory. Two bounded handoff/worker-local buffers are not a total process-memory guarantee.
+- Do not remove phase protection or increase protected residency without hardware profiling. See [detail UI technical reference](EXPANDED_APP_DETAIL_DESIGN_20261130.md#15-referencia-técnica-vigente-y-cierre-de-validación-2026-12-01) and [queue integration](DOWNLOAD_QUEUE_INTEGRATION_20261126.md).
