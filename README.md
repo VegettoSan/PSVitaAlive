@@ -44,7 +44,7 @@ The project is free to use and runs on GitHub, GitHub Actions and GitHub Pages, 
 2. Transfer it to your homebrew-enabled PS Vita / PSTV and install it with VitaShell.
 3. Open PS Vita Alive Store (Title ID: `PSVAS1178`).
 
-Already installed? With automatic updates enabled, the client checks GitHub Releases and can install a newer version using its dedicated updater. You can also install the latest VPK over the existing app. See [release notes for 02.20](docs/releases/02.20.md), the [client README](Client%20PSVitaAlive/README.md) and the [versioning contract](docs/self-update-versioning.md).
+Already installed? With automatic updates enabled, the client checks GitHub Releases and can install a newer version using its dedicated updater. You can also install the latest VPK over the existing app. See [release notes for 02.21](docs/releases/02.21.md), the [client README](Client%20PSVitaAlive/README.md) and the [versioning contract](docs/self-update-versioning.md).
 
 ## Clients
 
@@ -57,7 +57,7 @@ Already installed? With automatic updates enabled, the client checks GitHub Rele
 | Installed-content detection, storage checks and management | Public catalog data for other tools |
 | Themes, UI fonts, touch/controller input and eight interface languages | Static GitHub Pages frontend |
 
-The native download queue, protected installation session, progress details, OLED protection and recovery behavior are described in the [02.20 release notes](docs/releases/02.20.md) and [download manager guide](docs/DOWNLOAD_QUEUE_INTEGRATION_20261126.md). Recovery after restarting is explicit; automatic byte-level continuation across restarts is not guaranteed.
+The native download queue, protected installation session, progress details, OLED protection and recovery behavior are described in the [02.21 release notes](docs/releases/02.21.md) and [download manager guide](docs/DOWNLOAD_QUEUE_INTEGRATION_20261126.md). Recovery after restarting is explicit; automatic byte-level continuation across restarts is not guaranteed.
 
 ## Catalogs
 

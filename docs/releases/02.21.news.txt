@@ -1,0 +1,32 @@
+id: 2026-12-01-0221-final
+title: PSVitaAlive 02.21 - Smart Management & Interface
+enabled: true
+
+---
+
+# PSVitaAlive 02.21 is available!
+
+Smarter downloads, a new Homebrew Update Center and a more readable store.
+
+## Smart downloads
+- Pause or resume individual jobs or the entire queue.
+- Recover eligible transfers after connection problems and recheck available storage.
+- Improved history, active time and installation reports.
+
+## Update Center & Storage
+- Update Homebrew individually or in batches.
+- Detect independent Game Files and Data Files updates.
+- Contextual storage manager for Homebrew, PS Vita, PSP and PS1.
+- Improved deletion progress and OLED protection.
+
+## New interface & performance
+- Expanded application details and animated screenshot carousel.
+- View screenshots during ordinary downloads.
+- Improved dialogs, keyboard, controls, image loading and memory management.
+
+## Get Version 02.21
+Open PSVitaAlive with automatic updates enabled, or install the official PSVitaAlive.vpk over your existing app.
+
+https://github.com/VegettoSan/PSVitaAlive/releases/tag/02.21
+
+Thank you for testing and supporting PSVitaAlive!

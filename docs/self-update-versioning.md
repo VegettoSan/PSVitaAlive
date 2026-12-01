@@ -32,3 +32,7 @@ The publisher's `NN.NN` format restriction is stricter than the **runtime update
 ## 02.20 release preparation (2026-11-26)
 
 The version bump and matching notes are staged on `release/02.20`. Do not merge until the maintainer approves the physical-device navigation test. On a successful push build of main, the existing publisher will release the exact versioned artifact and then publish the prepared news/Discord notification. The announcement replaces only the expected 02.19 news (or does nothing if already published); unrelated news must be reviewed manually. The release branch and PR builds never authorize publication. Check the actual latest release, uploaded VPK and checksum before announcing availability. No catalog schema or generated JSON changes are required.
+
+## 02.21 release approval (2026-12-01)
+
+The maintainer confirmed the physical validation of the remaining release checks and explicitly approved publication. Build #1043 passed 51/51 steps and the expanded detail/gallery was accepted on physical Vita. The final versioned build must independently pass CI. The publisher creates the stable tag 02.21 with PSVitaAlive.vpk and its SHA-256, then dispatches the Discord announcement and replaces only the expected 02.20 news. The existing updater uses GitHub Releases/latest; keep Title ID PSVAS1178 and the asset filename unchanged. No generated catalog changes.

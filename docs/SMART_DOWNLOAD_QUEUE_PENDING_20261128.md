@@ -1,9 +1,9 @@
-# Smart Download Queue — implementación pendiente (2026-11-28)
+# Smart Download Queue — referencia técnica y registro de implementación (2026-11-28)
 
-**Estado vigente: IMPLEMENTACIÓN INTEGRADA EN MAIN — PENDIENTE DE VALIDACIÓN FÍSICA Y AJUSTES.** No publicar Release ni cambiar APP_VER hasta aprobación del mantenedor. Este documento es el punto de continuidad, no la documentación técnica definitiva. No modificar catálogos, esquema ni servidor como parte de este trabajo.
+**Estado vigente (2026-12-01): IMPLEMENTACIÓN INTEGRADA Y APROBADA PARA LA RELEASE 02.21.** El mantenedor confirmó que las validaciones físicas pendientes de cola, recuperación, almacenamiento, energía y actualizaciones están realizadas y autorizó publicar. No se recibieron logs, métricas ni resultados desglosados por caso; no se atribuyen mediciones específicas. El registro de #1017 y las fases inferiores se conservan como historial y matriz de regresión; sus estados pendientes históricos no bloquean la aprobación actual. El build final versionado debe pasar CI. No modificar catálogos, esquema ni servidor.
 
-## Punto de continuidad vigente — candidato #1017 (2026-11-28)
-El mantenedor recibió el VPK y va a probarlo en su PS Vita. No hay resultados físicos confirmados aún. Esta sección prevalece sobre las notas históricas y los estados anteriores de CI que se conservan más abajo.
+## Punto de continuidad histórico — candidato #1017 (2026-11-28)
+El mantenedor recibió el VPK y va a probarlo en su PS Vita. No hay resultados físicos confirmados aún. Esta sección describe el estado del 28 de noviembre, anterior a la aprobación del 1 de diciembre.
 
 - Código del VPK: [09d497f](https://github.com/VegettoSan/PSVitaAlive/commit/09d497f1a6a28cb3eed0017a2346d9af308e7e95), rama main.
 - [Build PS Vita Client #1017](https://github.com/VegettoSan/PSVitaAlive/actions/runs/46194339213): completed/success. [Artefacto ZIP](https://github.com/VegettoSan/PSVitaAlive/actions/runs/46194339213/artifacts/15283195984), ID 15283195984, retención hasta 2026-12-12. Contiene PSVitaAlive.vpk, entregado como PSVitaAlive-1017.vpk.
@@ -31,7 +31,7 @@ El mantenedor recibió el VPK y va a probarlo en su PS Vita. No hay resultados f
 ### Borrado, protector OLED y pruebas de energía
 La UI usa `DeletionEta` (muestreo de entradas eliminadas cada 2 s, suavizado, descarta velocidad tras 8 s sin avance, no inventa ETA sin total). Los porcentajes de Installed Data no llegan a 100% antes de verificar éxito. `updateAndDraw()` sigue consultando los workers destructivos aunque el protector OLED esté activo, para no dejar la interfaz bloqueada al finalizar. El protector aparece tras 60 s de inactividad y desplaza su bloque cada 2 min; durante borrado presenta fase, ruta o nombre, contadores y tiempo. El control de energía es independiente de la pantalla visible. Referencias: `include/ui/deletion_eta.hpp`, `include/storage/installed_data_manager.hpp`, `source/storage/storage_maintenance.cpp`, `source/ui/full_catalog_screen.cpp`, `source/installer/install_controller.cpp` (todos dentro de Client PSVitaAlive). Ver también [Storage contextual](STORAGE_ACTIVE_CATALOG_20261126.md).
 
-### Registro de validación física (rellenar con resultados reales)
+### Matriz histórica de validación física (sin resultados individuales registrados)
 | Prueba | Resultado |
 | --- | --- |
 | 3–5 descargas pequeñas: pausa individual, Play, transición rápida, siguiente trabajo | Pendiente |
@@ -46,7 +46,7 @@ La UI usa `DeletionEta` (muestreo de entradas eliminadas cada 2 s, suavizado, de
 | Historial duración, límite de 40, lectura de formato previo y recuperación independiente | Pendiente |
 | RAM, FPS, estabilidad en Vita real, logs de sesión | Pendiente |
 
-Si se detecta error, registrar versión/commit, operación, Title ID, tipo de conexión, unidad y espacio, pasos de reproducción y extracto de `ux0:data/psvitaalive/logs/session.log` (o session_previous.log después de reiniciar; no publicar URLs privadas ni credenciales). Para energía buscar mensajes [Power] lock rc, default tick failed, unlock failed o idle timers unlocked. Para rendimiento de borrado anotar tipo, cantidad de entradas, tamaño aproximado y tiempo. Mantener este documento pendiente hasta la aprobación, sin lanzar Release ni marcar todas las fases como validadas.
+Si se detecta error, registrar versión/commit, operación, Title ID, tipo de conexión, unidad y espacio, pasos de reproducción y extracto de `ux0:data/psvitaalive/logs/session.log` (o session_previous.log después de reiniciar; no publicar URLs privadas ni credenciales). Para energía buscar mensajes [Power] lock rc, default tick failed, unlock failed o idle timers unlocked. Para rendimiento de borrado anotar tipo, cantidad de entradas, tamaño aproximado y tiempo. La aprobación general del mantenedor del 1 de diciembre autoriza la release; conservar esta matriz para futuras regresiones sin inventar resultados individuales.
 
 ---
 
