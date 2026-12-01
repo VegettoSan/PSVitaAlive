@@ -11,7 +11,7 @@ struct DetailGalleryRect {
 struct DetailExpandedLayout {
     static constexpr int catalogWidth=240,detailWidth=720,compactRow=64,header=124;
     static constexpr int bodyLine=29,section=36,meta=34,gap=20,previewHeight=216,galleryBlock=250;
-    static constexpr int actionWidth=186,actionHeight=38,actionY=62,actionRight=14;
+    static constexpr int actionWidth=210,actionHeight=42,actionY=59,actionRight=14;
     static constexpr DetailGalleryRect modal{70,24,820,496},modalImage{108,60,744,418};
     static DetailGalleryRect preview(int x,int w,int y){
         const int width=std::max(0,std::min(384,w-100));
@@ -19,6 +19,13 @@ struct DetailExpandedLayout {
     }
     static DetailGalleryRect action(int x,int y,int w){return {x+w-actionRight-actionWidth,y+actionY,actionWidth,actionHeight};}
     static int detailWidthAt(float p){return static_cast<int>(detailWidth*std::max(0.f,std::min(1.f,p)));}
+};
+// Confirmation rectangles are shared by drawing and touch; other wizard phases retain their layout.
+struct DetailConfirmationLayout {
+    static constexpr DetailGalleryRect request{70,66,820,412};
+    static constexpr DetailGalleryRect install{40,24,880,496};
+    static constexpr DetailGalleryRect requestCancel{174,400,288,54},requestSend{498,400,288,54};
+    static constexpr DetailGalleryRect installContinue{68,444,280,56},installCancel{612,444,280,56};
 };
 struct DetailGalleryState {
     enum class Viewer{Closed,Opening,Open,Closing};

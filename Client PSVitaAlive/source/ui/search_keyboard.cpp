@@ -58,11 +58,6 @@ float smooth(float t) {
     t = std::max(0.0f, std::min(1.0f, t));
     return t * t * (3.f - 2.f*t);
 }
-void centered(const UiFont* font, int x, int y, int w, unsigned color,
-              float scale, const char* label) {
-    const int tw = uiTextWidth(font, scale, label);
-    uiDrawText(font, x + (w - tw) / 2, y, color, scale, label);
-}
 } // namespace
 
 bool SearchKeyboard::open(const std::string& initial, const std::string& title,
@@ -354,24 +349,24 @@ void SearchKeyboard::drawOverlay(const UiFont* font, const KeyboardPalette& colo
 
     // Same catalog frame, no black clear or second swap. Gentle modal dim.
     vita2d_draw_rectangle(0, 0, kScreenW, kScreenH,
-                          RGBA8(0,0,0,(unsigned)(145.f * visibility)));
+                          RGBA8(0,0,0,(unsigned)(190.f * visibility)));
     if (skin::ready()) {
-        skin::surface(skin::ui_atlas::ui_dialog,kPanelX,panelY,kPanelW,kPanelH,colors.surface);
-        skin::focus(kPanelX,panelY,kPanelW,kPanelH,colors.border);
+        skin::surface(skin::ui_atlas::ui_dialog,kPanelX,panelY,kPanelW,kPanelH,colors.bg);
+        skin::focus(kPanelX,panelY,kPanelW,kPanelH,colors.accent);
     } else {
         vita2d_draw_rectangle(kPanelX,panelY,kPanelW,kPanelH,colors.border);
         vita2d_draw_rectangle(kPanelX+2,panelY+2,kPanelW-4,kPanelH-4,colors.surface);
         vita2d_draw_rectangle(kPanelX+2,panelY+2,kPanelW-4,5,colors.accent);
     }
 
-    uiDrawText(font, kPanelX + 24, panelY + 32, colors.text, 1.0f, title_.c_str());
+    skin::hint(font,kPanelX+24,panelY+34,kPanelW-48,colors.accent,1.20f,title_.c_str());
 
     const int inputX = kPanelX + 22;
     const int inputW = kPanelW - 44;
     const int inputY = panelY + 48;
     if (skin::ready()) {
         skin::surface(skin::ui_atlas::ui_input,inputX,inputY,inputW,59,colors.surface2);
-        skin::focus(inputX,inputY,inputW,59,colors.border);
+        skin::focus(inputX,inputY,inputW,59,colors.accent);
     } else {
         vita2d_draw_rectangle(inputX,inputY,inputW,59,colors.border);
         vita2d_draw_rectangle(inputX+2,inputY+2,inputW-4,55,colors.surface2);
@@ -381,30 +376,25 @@ void SearchKeyboard::drawOverlay(const UiFont* font, const KeyboardPalette& colo
     std::string visible=input_.substr(tailStart);
     while (!visible.empty() && ((unsigned char)visible[0]&0xC0)==0x80)
         visible.erase(visible.begin());
-    while (!visible.empty() && uiTextWidth(font, .89f, visible.c_str()) > inputW - 55) {
+    while (!visible.empty() && uiTextWidth(font, 1.10f, visible.c_str()) > inputW - 55) {
         visible.erase(visible.begin());
         while (!visible.empty() && ((unsigned char)visible[0]&0xC0)==0x80)
             visible.erase(visible.begin());
     }
-    if (visible.empty()) visible = ::psvitaalive::L("KEYBOARD_PLACEHOLDER");
-    else if (!closing_ && ((now / 500000ULL) & 1) == 0) visible.push_back('|');
-    uiDrawText(font, inputX + 15, inputY + 37, colors.text, .89f, visible.c_str());
-    const int progressY = panelY + 127;
-    const char* navHint = ::psvitaalive::L("KEYBOARD_NAV_HINT");
-    float hintScale = .63f;
-    while(hintScale > .42f && uiTextWidth(font,hintScale,navHint) > inputW)
-        hintScale -= .03f;
+    const bool placeholder=visible.empty();
+    if(placeholder)visible=::psvitaalive::L("KEYBOARD_PLACEHOLDER");
+    const unsigned ink=placeholder?colors.dim:colors.text;
+    skin::hint(font,inputX+15,inputY+39,inputW-30,ink,1.10f,visible.c_str());
+    if(!closing_&&((now/500000ULL)&1)==0){
+        const int cursorX=inputX+15+(placeholder?0:uiTextWidth(font,1.10f,visible.c_str()));
+        vita2d_draw_rectangle(cursorX,inputY+14,2,31,colors.accent);
+    }
+    const int progressY=panelY+132;
     char counter[36];
-    sceClibSnprintf(counter,sizeof(counter),"%u/%u",
-                    (unsigned)utf8Chars(input_),(unsigned)maxCharacters_);
-    const int countW=uiTextWidth(font,.74f,counter);
-    while(hintScale>.40f &&
-          uiTextWidth(font,hintScale,navHint)>inputW-countW-20)
-        hintScale-=.02f;
-    skin::hint(font,inputX,progressY,inputW-countW-20,colors.dim,hintScale,navHint);
-    uiDrawText(font, inputX+inputW-countW,progressY,
-               utf8Chars(input_)>=maxCharacters_?colors.accent:colors.text,
-               .74f,counter);
+    sceClibSnprintf(counter,sizeof(counter),"%u/%u",(unsigned)utf8Chars(input_),(unsigned)maxCharacters_);
+    const int countW=uiTextWidth(font,.85f,counter);
+    skin::hint(font,inputX,progressY,inputW-countW-24,colors.text,.82f,::psvitaalive::L("KEYBOARD_NAV_HINT"),false,23);
+    uiDrawText(font,inputX+inputW-countW,progressY,utf8Chars(input_)>=maxCharacters_?colors.accent:colors.text,.85f,counter);
 
     for (int i = 0; i < (int)keys_.size(); ++i) {
         const Key& k = keys_[i];
@@ -412,19 +402,21 @@ void SearchKeyboard::drawOverlay(const UiFont* font, const KeyboardPalette& colo
         const bool focused = focused_ == i;
         const bool special = k.action != Action::Character;
         const bool affirmative = k.action == Action::Confirm;
-        const unsigned border = focused ? colors.accent : colors.border;
-        const unsigned fill = focused ? colors.accent :
-            affirmative ? colors.surface2 : (special ? colors.surface2 : colors.surface);
-        if (skin::ready()) {
-            skin::surface(focused?skin::ui_atlas::ui_keyboard_active:skin::ui_atlas::ui_keyboard_key,
-                          k.x,y,k.width,k.height,fill);
-            if (focused) skin::focus(k.x,y,k.width,k.height,border);
-        } else {
+        const bool toggled=(k.action==Action::Shift&&shift_)||(k.action==Action::More&&more_);
+        const unsigned border=(focused||affirmative||toggled)?colors.accent:colors.border;
+        const unsigned fill=focused?colors.surface2:(special?colors.surface2:colors.surface);
+        // Use the same rounded card/focus skin as the catalog, with a
+        // separate dark interior so the selected glyph is never white-on-white.
+        if(skin::ready()){
+            skin::surface(skin::ui_atlas::ui_card,k.x,y,k.width,k.height,fill);
+            if(focused||special)skin::focus(k.x,y,k.width,k.height,border);
+            else vita2d_draw_rectangle(k.x+8,y+k.height-4,k.width-16,2,colors.border);
+        }else{
             vita2d_draw_rectangle(k.x,y,k.width,k.height,border);
             vita2d_draw_rectangle(k.x+2,y+2,k.width-4,k.height-4,fill);
         }
-        const unsigned color = focused ? colors.bg :
-            affirmative ? colors.accent : colors.text;
+        if(focused)vita2d_draw_rectangle(k.x+8,y+3,k.width-16,3,colors.accent);
+        const unsigned color=(focused||affirmative||toggled)?colors.accent:colors.text;
         // Draw the case that will actually be inserted by the next keystroke.
         std::string caption = k.label;
         if(k.action == Action::Character && k.character >= 'a' && k.character <= 'z')
@@ -435,7 +427,7 @@ void SearchKeyboard::drawOverlay(const UiFont* font, const KeyboardPalette& colo
         else if(k.action == Action::Confirm) caption = ::psvitaalive::L("KEYBOARD_CONFIRM");
         else if(k.action == Action::Space) caption = ::psvitaalive::L("KEYBOARD_SPACE");
         else if(k.action == Action::More) caption = ::psvitaalive::L("KEYBOARD_MORE");
-        float scale = special ? .75f : .89f;
+        float scale = special ? .90f : 1.12f;
         while(scale > .40f && uiTextWidth(font,scale,caption.c_str()) > k.width-8)
             scale -= .04f;
         // Use the action glyphs only; character and ABC/123 labels remain live text.
@@ -450,17 +442,19 @@ void SearchKeyboard::drawOverlay(const UiFont* font, const KeyboardPalette& colo
             case Action::Cancel: glyph=&skin::icons_atlas::icon_close; atlas=skin::Atlas::Icons; break;
             default: break;
         }
-        if (!glyph || !skin::icon(*glyph,k.x+(k.width-32)/2,y+(k.height-32)/2,32,color,atlas))
-            centered(font,k.x,y+37,k.width,color,scale,caption.c_str());
+        // Keep glyphs for the existing action rail; captions beneath them
+        // make their purpose clear without changing the keyboard mapping.
+        if(glyph&&k.action!=Action::Space&&k.action!=Action::More&&
+           skin::icon(*glyph,k.x+(k.width-25)/2,y+5,25,color,atlas)){
+            skin::hint(font,k.x+4,y+k.height-9,k.width-8,color,.65f,caption.c_str(),true);
+        }else{
+            skin::hint(font,k.x+4,y+39,k.width-8,color,scale,caption.c_str(),true);
+        }
         if (k.action == Action::Shift && shift_)
             vita2d_draw_rectangle(k.x + 9, y + k.height - 7, k.width - 18, 3,
-                                  focused ? colors.bg : colors.accent);
+                                  colors.accent);
     }
-    const char* bottomHint = ::psvitaalive::L("KEYBOARD_TOUCH_HINT");
-    float bottomScale = .65f;
-    while(bottomScale > .40f && uiTextWidth(font,bottomScale,bottomHint) > kPanelW-32)
-        bottomScale -= .03f;
-    skin::hint(font,kPanelX+16,panelY+463,kPanelW-32,colors.dim,bottomScale,bottomHint,true);
+    skin::hint(font,kPanelX+16,panelY+463,kPanelW-32,colors.text,.85f,::psvitaalive::L("KEYBOARD_TOUCH_HINT"),true,23);
 }
 
 } // namespace psvitaalive::ui

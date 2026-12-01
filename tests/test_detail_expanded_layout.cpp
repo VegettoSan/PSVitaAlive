@@ -9,6 +9,14 @@ int main(){
     assert(r.x==408&&r.w==384&&r.h==216);
     assert(r.intersects(222,480)&&!r.intersects(436,480));
     assert(r.contains(408,220)&&!r.contains(792,220));
+    const auto action=DetailExpandedLayout::action(240,88,720);
+    assert(action.w==210&&action.h==42&&action.y+action.h<88+103);
+    for(const auto pair: {std::array<DetailGalleryRect,3>{DetailConfirmationLayout::request,DetailConfirmationLayout::requestCancel,DetailConfirmationLayout::requestSend},
+                          std::array<DetailGalleryRect,3>{DetailConfirmationLayout::install,DetailConfirmationLayout::installContinue,DetailConfirmationLayout::installCancel}}){
+        assert(pair[0].contains(pair[1].x,pair[1].y));
+        assert(pair[0].contains(pair[2].x+pair[2].w-1,pair[2].y+pair[2].h-1));
+        assert(pair[1].x+pair[1].w<pair[2].x);
+    }
     DetailGalleryState s;
     assert(s.resident(0,false,1)[0]==-1);
     assert(!s.select(1,1,1));

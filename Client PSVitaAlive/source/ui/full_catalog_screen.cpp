@@ -2610,47 +2610,32 @@ void FullCatalogScreen::closeDataRequestConfirm() {
 
 void FullCatalogScreen::drawDataRequestConfirmOverlay() {
     if (!dataRequestConfirmVisible_ || !font_) return;
-    const unsigned ACC = ACCENT;
-    const int w = 560, h = 280;
-    const int x = (SCREEN_W - w) / 2, y = (SCREEN_H - h) / 2;
-    vita2d_draw_rectangle(0, 0, SCREEN_W, SCREEN_H, RGBA8(0, 0, 0, 160));
-    if (skin::ready()) {
-        skin::surface(skin::ui_atlas::ui_dialog,x,y,w,h,PANEL);
-        skin::focus(x,y,w,h,withAlpha(ACC,125));
-    } else {
-        vita2d_draw_rectangle(x, y, w, h, PANEL);
-        vita2d_draw_rectangle(x, y, w, 3, ACC);
-        vita2d_draw_rectangle(x, y + 3, 3, h - 6, ACC);
-        vita2d_draw_rectangle(x + w - 3, y + 3, 3, h - 6, BORDER);
-        vita2d_draw_rectangle(x, y + h - 3, w, 3, BORDER);
+    const auto m=DetailConfirmationLayout::request;
+    const auto cancel=DetailConfirmationLayout::requestCancel,send=DetailConfirmationLayout::requestSend;
+    vita2d_disable_clipping();
+    vita2d_draw_rectangle(0,0,SCREEN_W,SCREEN_H,RGBA8(0,0,0,180));
+    skin::surface(skin::ui_atlas::ui_dialog,m.x,m.y,m.w,m.h,PANEL);
+    skin::focus(m.x,m.y,m.w,m.h,withAlpha(ACCENT,165));
+    skin::hint(&font_,m.x+28,m.y+44,m.w-56,ACCENT,1.20f,::psvitaalive::L(::psvitaalive::TextId::DataRequestTitle));
+    vita2d_draw_rectangle(m.x+28,m.y+61,m.w-56,1,BORDER);
+    // One cached layout for the entire message, preserving the localized lines.
+    using T=::psvitaalive::TextId;
+    const std::string body=std::string(::psvitaalive::L(T::DataRequestBody1))+"\n"+
+        ::psvitaalive::L(T::DataRequestBody2)+"\n"+::psvitaalive::L(T::DataRequestBody3)+" "+
+        ::psvitaalive::L(T::DataRequestBody4);
+    const auto& lines=wrapDetailLines(body,m.w-64,false);
+    const int lineH=detailLineHeight();
+    int ty=m.y+98;
+    for(const auto& line:lines){
+        ::psvitaalive::ui::uiDrawText(&font_,m.x+32,ty,WHITE,DETAIL_BODY_SCALE,line.c_str());
+        ty+=lineH;
     }
-
-    ::psvitaalive::ui::uiDrawText(&font_, x + 24, y + 40, ACC, 0.86f, ::psvitaalive::L(::psvitaalive::TextId::DataRequestTitle));
-    ::psvitaalive::ui::uiDrawText(&font_, x + 24, y + 78, WHITE, 0.78f, ::psvitaalive::L(::psvitaalive::TextId::DataRequestBody1));
-    ::psvitaalive::ui::uiDrawText(&font_, x + 24, y + 110, TEXT, 0.72f, ::psvitaalive::L(::psvitaalive::TextId::DataRequestBody2));
-    ::psvitaalive::ui::uiDrawText(&font_, x + 24, y + 136, TEXT, 0.72f, ::psvitaalive::L(::psvitaalive::TextId::DataRequestBody3));
-    ::psvitaalive::ui::uiDrawText(&font_, x + 24, y + 162, TEXT, 0.72f, ::psvitaalive::L(::psvitaalive::TextId::DataRequestBody4));
-
-    const int by = y + h - 56, bh = 40, bw = 180, gap = 24;
-    const int bxCancel = x + (w - (bw * 2 + gap)) / 2;
-    const int bxSend = bxCancel + bw + gap;
-
-    skin::surface(skin::ui_atlas::ui_button_secondary,bxCancel, by, bw, bh, SURFACE2);
-    
-    
-    {
-        const char* lab = ::psvitaalive::L(::psvitaalive::TextId::BtnOCancel);
-        const float sc = 0.74f;
-        const int tw = ::psvitaalive::ui::uiTextWidth(&font_, sc, lab);
-        ::psvitaalive::ui::uiDrawText(&font_, bxCancel + (bw - tw) / 2, by + 27, WHITE, sc, lab);
-    }
-    skin::surface(skin::ui_atlas::ui_button_secondary,bxSend, by, bw, bh, ACC);
-    {
-        const char* lab = ::psvitaalive::L(::psvitaalive::TextId::DataRequestSend);
-        const float sc = 0.74f;
-        const int tw = ::psvitaalive::ui::uiTextWidth(&font_, sc, lab);
-        ::psvitaalive::ui::uiDrawText(&font_, bxSend + (bw - tw) / 2, by + 27, BG, sc, lab);
-    }
+    skin::surface(skin::ui_atlas::ui_button_secondary,cancel.x,cancel.y,cancel.w,cancel.h,SURFACE2);
+    skin::focus(cancel.x,cancel.y,cancel.w,cancel.h,BORDER);
+    skin::hint(&font_,cancel.x+10,cancel.y+35,cancel.w-20,WHITE,1.0f,::psvitaalive::L(T::BtnOCancel),true,28);
+    skin::surface(skin::ui_atlas::ui_button_secondary,send.x,send.y,send.w,send.h,SURFACE2);
+    skin::focus(send.x,send.y,send.w,send.h,ACCENT);
+    skin::hint(&font_,send.x+10,send.y+35,send.w-20,ACCENT,1.0f,::psvitaalive::L(T::DataRequestSend),true,28);
 }
 
 namespace {
@@ -6065,12 +6050,8 @@ void FullCatalogScreen::handleTouch() {
                 return;
             }
             if (installAllPhase_ == InstallAllPhase::Confirm) {
-                const int bw = 240, bh = 50;
-                const int by = oy + oh - 68;
-                const int bxOk = ox + 28;
-                const int bxCancel = ox + ow - 28 - bw;
-                if (hit(x, y, bxOk - 12, by - 12, bw + 24, bh + 24)) { installAllFocus_ = 0; installAllAdvancePick(); return; }
-                if (hit(x, y, bxCancel - 12, by - 12, bw + 24, bh + 24)) { closeInstallAllWizard(true); return; }
+                if(DetailConfirmationLayout::installContinue.contains(x,y)){installAllFocus_=0;installAllAdvancePick();return;}
+                if(DetailConfirmationLayout::installCancel.contains(x,y)){closeInstallAllWizard(true);return;}
                 return;
             }
             if (installAllPhase_ == InstallAllPhase::PickPlugin) {
@@ -6417,22 +6398,14 @@ void FullCatalogScreen::handleTouch() {
     if (wasDrag) return;
 
     // Data/Game Files request confirmation modal touch
-    if (dataRequestConfirmVisible_) {
-        const int mw = 560, mh = 280;
-        const int mx = (SCREEN_W - mw) / 2, my = (SCREEN_H - mh) / 2;
-        const int by = my + mh - 56, bh = 40, bw = 180, gap = 24;
-        const int bxCancel = mx + (mw - (bw * 2 + gap)) / 2;
-        const int bxSend = bxCancel + bw + gap;
-        if (hit(x, y, bxCancel - 12, by - 12, bw + 24, bh + 24)) {
-            closeDataRequestConfirm();
-            return;
+    if(dataRequestConfirmVisible_){
+        if(DetailConfirmationLayout::requestCancel.contains(x,y)){
+            closeDataRequestConfirm();return;
         }
-        if (hit(x, y, bxSend - 12, by - 12, bw + 24, bh + 24)) {
-            closeDataRequestConfirm();
-            trySendDataRequest();
-            return;
+        if(DetailConfirmationLayout::requestSend.contains(x,y)){
+            closeDataRequestConfirm();trySendDataRequest();return;
         }
-        return; // consume other touches while modal is open
+        return;
     }
 
     if (updateChipVisible() && hit(x,y,SCREEN_W-UX0_FOOTER_PANEL_W-6-2*QUEUE_CHIP_RESERVE,SCREEN_H-FOOTER_H+4,QUEUE_CHIP_W,FOOTER_H-8)) { openUpdateCenter(); return; }
@@ -10493,9 +10466,11 @@ skin::surface(skin::ui_atlas::ui_panel,x,y,w,h,PANEL);
         const unsigned tint=canUninstall?RGBA8(0xF0,0xA0,0xA0,255):RGBA8(0xFF,0xB0,0x20,255);
         skin::surface(skin::ui_atlas::ui_button_secondary,action.x,action.y,action.w,action.h,SURFACE2);
         skin::focus(action.x,action.y,action.w,action.h,tint);
-        drawMarqueeText(&font_,action.x+9,action.y+26,action.w-18,tint,.95f,
-            canUninstall?std::string("△ ")+::psvitaalive::L("ID_UNINSTALL_BUTTON"):std::string(::psvitaalive::L(::psvitaalive::TextId::RequestData)),
-            true,action.x+4,action.y,action.x+action.w-4,action.y+action.h);
+        // The request translation already contains its square token. Render
+        // both shortcuts with the control atlas rather than a font glyph.
+        const std::string label=canUninstall?std::string("△ ")+::psvitaalive::L("ID_UNINSTALL_BUTTON"):
+            std::string(::psvitaalive::L(::psvitaalive::TextId::RequestData));
+        skin::hint(&font_,action.x+8,action.y+28,action.w-16,tint,.95f,label.c_str(),true,27);
     }
     // Secondary action labels can also marquee and leave a tight scissor.
     // Reassert the enclosing detail panel so the missing-Game-Files notice
@@ -11639,7 +11614,8 @@ void FullCatalogScreen::drawInstallAllOverlay() {
     // Dim full screen
     vita2d_draw_rectangle(0, 0, SCREEN_W, SCREEN_H, RGBA8(0, 0, 0, 180));
 
-    const int ow = 820, oh = 460;
+    const bool confirm=installAllPhase_==InstallAllPhase::Confirm;
+    const int ow = confirm?DetailConfirmationLayout::install.w:820, oh = confirm?DetailConfirmationLayout::install.h:460;
     const int ox = (SCREEN_W - ow) / 2, oy = (SCREEN_H - oh) / 2;
     if (skin::ready()) {
         skin::surface(skin::ui_atlas::ui_dialog,ox,oy,ow,oh,SURFACE2);
@@ -11684,8 +11660,10 @@ void FullCatalogScreen::drawInstallAllOverlay() {
         const char* heading = installAllDataOnly_ ? ::psvitaalive::L("DR_UPDATE_DATA_TITLE")
                             : dataUpdate ? ::psvitaalive::L("DR_UPDATE_ALL_TITLE")
                                          : ::psvitaalive::L(::psvitaalive::TextId::InstallAll);
-        ::psvitaalive::ui::uiDrawText(&font_, ox + 28, oy + 42, ACCENT, 1.22f, heading);
-        ::psvitaalive::ui::uiDrawText(&font_, ox + 28, oy + 82, WHITE, 0.96f, ellipsize(item.name, 36).c_str());
+        skin::hint(&font_,ox+28,oy+44,ow-56,ACCENT,1.30f,heading);
+        drawMarqueeText(&font_,ox+28,oy+92,ow-56,WHITE,1.15f,item.name,true,ox+12,oy+50,ox+ow-12,oy+104);
+        vita2d_disable_clipping();
+        vita2d_draw_rectangle(ox+28,oy+110,ow-56,1,BORDER);
         const char* lines[] = {
             dataUpdate ? ::psvitaalive::L("DR_UPDATE_CONFIRM1") : ::psvitaalive::L(::psvitaalive::TextId::InstallAllConfirm1),
             installAllDataOnly_ ? ::psvitaalive::L("DR_UPDATE_DATA_CONFIRM") :
@@ -11693,36 +11671,26 @@ void FullCatalogScreen::drawInstallAllOverlay() {
             dataUpdate ? ::psvitaalive::L("DR_UPDATE_CONFIRM3") : ::psvitaalive::L(::psvitaalive::TextId::InstallAllConfirm3),
             dataUpdate ? ::psvitaalive::L("DR_UPDATE_CONFIRM4") : ::psvitaalive::L(::psvitaalive::TextId::InstallAllConfirm4),
         };
-        int ty = oy + 124;
-        for (const char* ln : lines) {
-            ::psvitaalive::ui::uiDrawText(&font_, ox + 28, ty, TEXT, 0.86f, ln);
-            ty += 34;
+        std::string body;
+        for(const char* ln:lines){if(!body.empty())body+="\n";body+=ln;}
+        if(item.dataRevision>0&&!dataUpdate){body+="\n";body+=::psvitaalive::L("DR_FIRST_INSTALL_HINT");}
+        const auto& wrapped=wrapDetailLines(body,ow-64,false);
+        int ty=oy+148;
+        for(const auto& line:wrapped){
+            ::psvitaalive::ui::uiDrawText(&font_,ox+32,ty,WHITE,DETAIL_BODY_SCALE,line.c_str());
+            ty+=detailLineHeight();
         }
-        if (item.dataRevision > 0 && !dataUpdate) {
-            ::psvitaalive::ui::uiDrawText(&font_, ox + 28, oy + 298, ACCENT,
-                0.74f, ::psvitaalive::L("DR_FIRST_INSTALL_HINT"));
-        }
-        const int bw = 240, bh = 50;
-        const int by = oy + oh - 68;
-        const int bxOk = ox + 28;
-        const int bxCancel = ox + ow - 28 - bw;
-        const bool fOk = installAllFocus_ == 0;
-        const bool fCancel = installAllFocus_ == 1;
-        skin::surface(skin::ui_atlas::ui_button_secondary,bxOk, by, bw, bh, fOk ? ACCENT : SURFACE2);
-        {
-            const char* lab = ::psvitaalive::L(::psvitaalive::TextId::BtnContinue);
-            const float sc = 0.90f;
-            const int tw = ::psvitaalive::ui::uiTextWidth(&font_, sc, lab);
-            ::psvitaalive::ui::uiDrawText(&font_, bxOk + (bw - tw) / 2, by + 34, fOk ? BG : WHITE, sc, lab);
-        }
-        skin::surface(skin::ui_atlas::ui_button_secondary,bxCancel, by, bw, bh, fCancel ? ACCENT : SURFACE2);
-        {
-            const char* lab = ::psvitaalive::L(::psvitaalive::TextId::BtnCancel);
-            const float sc = 0.90f;
-            const int tw = ::psvitaalive::ui::uiTextWidth(&font_, sc, lab);
-            ::psvitaalive::ui::uiDrawText(&font_, bxCancel + (bw - tw) / 2, by + 30, fCancel ? BG : WHITE, sc, lab);
-        }
-        skin::hint(&font_,ox+28,oy+oh-92,ow-56,DIM,.74f,::psvitaalive::L(::psvitaalive::TextId::InstallAllNavHint));
+        const auto ok=DetailConfirmationLayout::installContinue,cancel=DetailConfirmationLayout::installCancel;
+        const bool fOk=installAllFocus_==0,fCancel=installAllFocus_==1;
+        skin::surface(skin::ui_atlas::ui_button_secondary,ok.x,ok.y,ok.w,ok.h,SURFACE2);
+        skin::focus(ok.x,ok.y,ok.w,ok.h,fOk?ACCENT:BORDER);
+        skin::action(&font_,ok.x,ok.y,ok.w,ok.h,fOk?ACCENT:WHITE,1.04f,skin::controls_atlas::ctrl_cross_classic,
+            ::psvitaalive::L(::psvitaalive::TextId::BtnContinue),::psvitaalive::L(::psvitaalive::TextId::BtnContinue));
+        skin::surface(skin::ui_atlas::ui_button_secondary,cancel.x,cancel.y,cancel.w,cancel.h,SURFACE2);
+        skin::focus(cancel.x,cancel.y,cancel.w,cancel.h,fCancel?ACCENT:BORDER);
+        skin::action(&font_,cancel.x,cancel.y,cancel.w,cancel.h,fCancel?ACCENT:WHITE,1.04f,skin::controls_atlas::ctrl_circle_classic,
+            ::psvitaalive::L(::psvitaalive::TextId::BtnCancel),::psvitaalive::L(::psvitaalive::TextId::BtnOCancel));
+        skin::hint(&font_,ox+28,ok.y-20,ow-56,WHITE,.92f,::psvitaalive::L(::psvitaalive::TextId::InstallAllNavHint),true,26);
         return;
     }
 
