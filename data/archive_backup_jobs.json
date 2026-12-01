@@ -13,18 +13,6 @@
       "sha256": "ed1900af488a49e2e0baf7ca8f20e0d0eb6666077430e586d77f356b92313f7b",
       "md5": "799b65f1f231ce65bfc69748c8109bfa"
     },
-    "nfs-carbon": {
-      "version": "0.1.9",
-      "source_url": "https://github.com/Swisha33/NFSCVita/releases/download/v0.1.9/NFSCVita.vpk",
-      "archive_identifier": "NFSCVita",
-      "filename": "nfs-carbon v0.1.9.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-01T12:24:03+00:00",
-      "size_bytes": 15304319,
-      "title_id": "NFSCVITA0",
-      "sha256": "69685b8de4065e6d6d06acd633cc56f87842822dad5465c1db6157637c8a8f40",
-      "md5": "1dfd290f618c9420432f594b4df8fda0"
-    },
     "valdis-story-psvita": {
       "version": "1.0.0",
       "source_url": "https://github.com/Botarguirix/ValdisStoryVita/releases/download/v1.0.0/vsvita.vpk",
