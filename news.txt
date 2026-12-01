@@ -1,29 +1,32 @@
-id: 2026-11-26-0220-final
-title: PSVitaAlive 02.20 - Download Manager
+id: 2026-12-01-0221-final
+title: PSVitaAlive 02.21 - Smart Management & Interface
 enabled: true
 
 ---
 
-# PSVitaAlive 02.20 is available!
+# PSVitaAlive 02.21 is available!
 
-Manage multiple downloads and keep browsing while PSVitaAlive installs your applications.
+Smarter downloads, a new Homebrew Update Center and a more readable store.
 
-## Download Manager
-- Queue multiple apps and Install All groups.
-- See icons, current progress, pending jobs and persistent history.
-- Pause, resume or cancel supported operations.
-- Explicit recovery of eligible pending jobs after restarting.
+## Smart downloads
+- Pause or resume individual jobs or the entire queue.
+- Recover eligible transfers after connection problems and recheck available storage.
+- Improved history, active time and installation reports.
 
-## Interface & Performance
-- Animated queue feedback and reordering.
-- D-pad and left-stick navigation in the download manager.
-- START cycles cards, footer and header.
-- Improved OLED protector with battery and queue information.
-- Background icon decoding and fewer storage probes for smoother browsing during extraction.
+## Update Center & Storage
+- Update Homebrew individually or in batches.
+- Detect independent Game Files and Data Files updates.
+- Contextual storage manager for Homebrew, PS Vita, PSP and PS1.
+- Improved deletion progress and OLED protection.
 
-## Get Version 02.20
+## New interface & performance
+- Expanded application details and animated screenshot carousel.
+- View screenshots during ordinary downloads.
+- Improved dialogs, keyboard, controls, image loading and memory management.
+
+## Get Version 02.21
 Open PSVitaAlive with automatic updates enabled, or install the official PSVitaAlive.vpk over your existing app.
 
-https://github.com/VegettoSan/PSVitaAlive/releases/tag/02.20
+https://github.com/VegettoSan/PSVitaAlive/releases/tag/02.21
 
 Thank you for testing and supporting PSVitaAlive!
