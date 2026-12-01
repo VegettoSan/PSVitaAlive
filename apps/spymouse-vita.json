@@ -16,9 +16,9 @@
   "v": "1.1",
   "vd": "2026-10-26",
   "sz": 721117,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/spymouse-vita/4fff65f176bd061515239af5bfed51507bd8d86b0ef6e6486248e3fb721564bf.png",
+  "ic": "https://archive.org/download/psvitaalive-spymouse-vita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/spymouse-vita/1864baa3b1e4a2b64eee77746c8e353830450d32597acbbd8e803cc778b7f248.png"
+    "https://archive.org/download/psvitaalive-spymouse-vita/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:1423213219",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/myname24/spymouse-vita/releases/download/V1.1/spymouse.vpk",
+      "u": "https://archive.org/download/psvitaalive-spymouse-vita/spymouse-vita%20v1.1.vpk",
       "rec": true
     }
   ]
