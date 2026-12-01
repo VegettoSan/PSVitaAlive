@@ -16,10 +16,10 @@
   "v": "0.1",
   "vd": "2026-11-30",
   "sz": 2396449,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/block-breaker-deluxe-2-ios-vita/434e68fd29e921c294684f68e9fb850ea1f1de52ef085d383127db612c6de373.png",
+  "ic": "https://archive.org/download/psvitaalive-block-breaker-deluxe-2-ios-vita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/block-breaker-deluxe-2-ios-vita/8340568ff2d65649fcc8342797f9b4bd7fa3ccce984c0d1fd205e3bbe3a919f2.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/block-breaker-deluxe-2-ios-vita/9c673f8513c7934257d4820178053f27dcbc8ab7f835f95a22cf7d0a78106977.png"
+    "https://archive.org/download/psvitaalive-block-breaker-deluxe-2-ios-vita/shot_01.png",
+    "https://archive.org/download/psvitaalive-block-breaker-deluxe-2-ios-vita/shot_02.png"
   ],
   "sn": "Orbit",
   "si": "gh:1478157019",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/MetalSyntax/Block-Breaker-Deluxe-2-iOS-vita/releases/download/v0.1/bbdeluxe2.vpk",
+      "u": "https://archive.org/download/psvitaalive-block-breaker-deluxe-2-ios-vita/block-breaker-deluxe-2-ios-vita%20v0.1.vpk",
       "rec": true
     }
   ]
