@@ -41,6 +41,47 @@
     ]
   },
   {
+    "id": "lotr-two-towers-vita",
+    "tid": "TTWR00001",
+    "n": "The Two Towers",
+    "d": "lotr-two-towers-vita",
+    "ld": "A PS Vita port of *The Lord of the Rings: The Two Towers* (Xbox, USA, 2002), built on The Two Towers Recompiled (static recompilation of the Xbox game) and xboxrecomp. The Xbox code runs natively on the Vita's ARM CPU; the Xbox GPU commands are translated to the Vita's GPU through vitaGL.",
+    "aids": [
+      "federicopellegrino994"
+    ],
+    "cid": "ports",
+    "sids": [
+      "action",
+      "adventure"
+    ],
+    "req": "- ⚠️ No game files are included. You need your own copy of the Xbox game (USA version). Please don't ask for ISOs.\n- 3. Copy the game files to the Vita\n- When you're done, this file must exist: ux0:data/twotowers/game_files/default.xbe.\n- Download PSVshell (https://github.com/Electry/PSVshell) and install it as its readme explains (a plugin in ur0:tai/ plus a line in config.txt).\n- A native PC port of The Lord of the Rings: The Two Towers (Xbox, USA, 2002), made by static recompilation. It needs your own copy of the game, either the disc image (ISO) or an extracted folder. No game data is included.\n- No game data is included. You need your own copy of the game (Xbox, USA disc image).\n- A PS Vita / PS TV with HENkaku/Ensō (any recent setup with VitaShell).\n- About 4–5 GB free on ux0: for the game files.\n- so that you have, for example, ux0:data/twotowers/game_files/default.xbe and",
+    "st": "Archive",
+    "v": "0.4",
+    "vd": "2026-12-01",
+    "sz": 9852624,
+    "ic": "https://archive.org/download/psvitaalive-lotr-two-towers-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-lotr-two-towers-vita/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1460036012",
+    "su": "https://github.com/federicopellegrino994/lotr-two-towers-vita",
+    "rp": "https://github.com/federicopellegrino994/lotr-two-towers-vita/releases/tag/v0.3",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/federicopellegrino994/lotr-two-towers-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/federicopellegrino994/lotr-two-towers-vita/releases/download/v0.4/TwoTowers.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "nfs-carbon",
     "tid": "NFSCVITA0",
     "n": "NFS Carbon",
@@ -97,6 +138,55 @@
     "ic": "https://archive.org/download/NFSCVita/icon0.png",
     "ss": [
       "https://archive.org/download/NFSCVita/shot0.png"
+    ]
+  },
+  {
+    "id": "nfs-hot-pursuit-2",
+    "tid": "NFSHP2002",
+    "n": "NFS Hot Pursuit 2",
+    "d": "A native port of Need for Speed: Hot Pursuit 2 (PS2) for the PlayStation Vita.",
+    "ld": "A native PlayStation Vita port of Need for Speed: Hot Pursuit 2, built on a C++ reimplementation of the PS2 game's engine and running the PS2 disc's own data on the console. That covers the front end, cars, tracks, cops, HUD, movies, speech, sound effects and music.\n\nThe goal is to play like the PS2 original. Gameplay, physics, AI and handling keep the retail behaviour; every Vita optimisation is checked against the reference code for identical results. There is no emulation and no recompiler: the game runs as native ARM code.",
+    "aids": [
+      "elmnt22"
+    ],
+    "cid": "ports",
+    "sids": [
+      "racing",
+      "simulation",
+      "source-port"
+    ],
+    "v": "0.1.3-alpha",
+    "vd": "2026-12-01",
+    "req": "- Need for Speed: Hot Pursuit 2 for PS2, PAL version 1.00 (SLES-50731). Other regions and versions are not supported.\n- libshacccg.suprx extracted to ur0:data/libshacccg.suprx. The renderer compiles some shaders on the console and needs it.\n- About 3.2 GB free on the memory card for the game data.",
+    "sz": 4272956,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/elmnt22/vita-nfshp2/releases/download/v0.1.3-alpha/NFSHP2.vpk",
+        "sz": 4272956,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/psva-need-for-speed-hot-pursuit-2-ps-vita/Game%20Files%20for%20PSVA.zip",
+        "sz": 3113851290,
+        "xp": "ux0:data/",
+        "ips": [
+          "NFSHP2"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/elmnt22/vita-nfshp2"
+      }
+    ],
+    "ic": "https://archive.org/download/psva-need-for-speed-hot-pursuit-2-ps-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/psva-need-for-speed-hot-pursuit-2-ps-vita/shot0.png"
     ]
   },
   {
@@ -2318,47 +2408,6 @@
     ]
   },
   {
-    "id": "lotr-two-towers-vita",
-    "tid": "TTWR00001",
-    "n": "The Two Towers",
-    "d": "lotr-two-towers-vita",
-    "ld": "A PS Vita port of *The Lord of the Rings: The Two Towers* (Xbox, USA, 2002), built on The Two Towers Recompiled (static recompilation of the Xbox game) and xboxrecomp. The Xbox code runs natively on the Vita's ARM CPU; the Xbox GPU commands are translated to the Vita's GPU through vitaGL.",
-    "aids": [
-      "federicopellegrino994"
-    ],
-    "cid": "ports",
-    "sids": [
-      "action",
-      "adventure"
-    ],
-    "req": "- ⚠️ No game files are included. You need your own copy of the Xbox game (USA version). Please don't ask for ISOs.\n- 3. Copy the game files to the Vita\n- When you're done, this file must exist: ux0:data/twotowers/game_files/default.xbe.\n- Download PSVshell (https://github.com/Electry/PSVshell) and install it as its readme explains (a plugin in ur0:tai/ plus a line in config.txt).\n- A native PC port of The Lord of the Rings: The Two Towers (Xbox, USA, 2002), made by static recompilation. It needs your own copy of the game, either the disc image (ISO) or an extracted folder. No game data is included.\n- No game data is included. You need your own copy of the game (Xbox, USA disc image).\n- A PS Vita / PS TV with HENkaku/Ensō (any recent setup with VitaShell).\n- About 4–5 GB free on ux0: for the game files.\n- so that you have, for example, ux0:data/twotowers/game_files/default.xbe and",
-    "st": "Archive",
-    "v": "0.3",
-    "vd": "2026-11-25",
-    "sz": 9851622,
-    "ic": "https://archive.org/download/psvitaalive-lotr-two-towers-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-lotr-two-towers-vita/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1460036012",
-    "su": "https://github.com/federicopellegrino994/lotr-two-towers-vita",
-    "rp": "https://github.com/federicopellegrino994/lotr-two-towers-vita/releases/tag/v0.3",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/federicopellegrino994/lotr-two-towers-vita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-lotr-two-towers-vita/lotr-two-towers-vita%20v0.3.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
     "id": "mario-kart-ds",
     "tid": "MKDS00001",
     "n": "Mario Kart DS",
@@ -2405,55 +2454,6 @@
     "ic": "https://archive.org/download/mario-kart-ds-vita/icon0.png",
     "ss": [
       "https://archive.org/download/mario-kart-ds-vita/shot0.png"
-    ]
-  },
-  {
-    "id": "nfs-hot-pursuit-2",
-    "tid": "NFSHP2002",
-    "n": "NFS Hot Pursuit 2",
-    "d": "A native port of Need for Speed: Hot Pursuit 2 (PS2) for the PlayStation Vita.",
-    "ld": "A native PlayStation Vita port of Need for Speed: Hot Pursuit 2, built on a C++ reimplementation of the PS2 game's engine and running the PS2 disc's own data on the console. That covers the front end, cars, tracks, cops, HUD, movies, speech, sound effects and music.\n\nThe goal is to play like the PS2 original. Gameplay, physics, AI and handling keep the retail behaviour; every Vita optimisation is checked against the reference code for identical results. There is no emulation and no recompiler: the game runs as native ARM code.",
-    "aids": [
-      "elmnt22"
-    ],
-    "cid": "ports",
-    "sids": [
-      "racing",
-      "simulation",
-      "source-port"
-    ],
-    "v": "0.1.2",
-    "vd": "2026-11-25",
-    "req": "- Need for Speed: Hot Pursuit 2 for PS2, PAL version 1.00 (SLES-50731). Other regions and versions are not supported.\n- libshacccg.suprx extracted to ur0:data/libshacccg.suprx. The renderer compiles some shaders on the console and needs it.\n- About 3.2 GB free on the memory card for the game data.",
-    "sz": 4299162,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psva-need-for-speed-hot-pursuit-2-ps-vita/NFSHP2%20v0.1.2.vpk",
-        "sz": 4299162,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/psva-need-for-speed-hot-pursuit-2-ps-vita/Game%20Files%20for%20PSVA.zip",
-        "sz": 3113851290,
-        "xp": "ux0:data/",
-        "ips": [
-          "NFSHP2"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/elmnt22/vita-nfshp2"
-      }
-    ],
-    "ic": "https://archive.org/download/psva-need-for-speed-hot-pursuit-2-ps-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/psva-need-for-speed-hot-pursuit-2-ps-vita/shot0.png"
     ]
   },
   {
