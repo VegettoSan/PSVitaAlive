@@ -113,7 +113,12 @@ assert load.index("textures_.find(path)") < load.index("imageCache_->request(url
 assert load.index("takeDecodedIcon") < load.index("vita2d_create_empty_texture") < load.index("evictTextureIfNeeded(ns)")
 assert load.index("if(!texture)") < load.index("evictTextureIfNeeded(ns)")
 assert "vita2d_load_PNG_file" not in load and "vita2d_load_JPEG_file" not in load and "sceIoGetstat" not in load
-assert "if(queueProtected_)queueImageDecodeAfterUs_" in load
+assert "if(queueProtected_){" in load
+assert "const auto nextUpload=sceKernelGetProcessTimeWide()+350000ULL;" in load
+assert "if(shot)queueScreenshotUploadAfterUs_=nextUpload;" in load
+assert "else queueImageDecodeAfterUs_=nextUpload;" in load
+assert "now<queueImageDecodeAfterUs_" in load
+assert "sceKernelGetProcessTimeWide()<queueScreenshotUploadAfterUs_" in load
 decode = image.split("bool ImageCache::serviceDecodedIcon()",1)[1].split("bool ImageCache::isReady",1)[0]
 assert decode.index("sceKernelUnlockMutex") < decode.index("png_image_begin_read_from_file")
 assert "png_image_finish_read" in decode and "serviceDecodedIcon()" in worker
