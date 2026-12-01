@@ -1,8 +1,8 @@
 # PSVitaAlive — Rediseño de la ficha de aplicación (25/75)
 
 **Fecha:** 2026-11-30  
-**Estado:** diseño acordado con el mantenedor; implementación, compilación y validación física pendientes.  
-**Destino:** `main` directamente, sin crear ramas ni PR para esta mejora, según indicación del mantenedor. Este primer cambio es exclusivamente documental.
+**Estado:** diseño acordado e implementación inicial integrada en `main`; consultar §11 para evidencia de compilación y pruebas pendientes.  
+**Destino:** `main` directamente, sin crear ramas ni PR para esta mejora, según indicación del mantenedor. La línea base de este documento se guardó antes de modificar el cliente.
 
 ## 1. Objetivo y alcance
 
@@ -231,3 +231,16 @@ Archivos previsibles: `Client PSVitaAlive/source/ui/full_catalog_screen.cpp`, `i
 Aprobado: 25/75 con detalle derecho, tarjetas compactas, tipografía basada en gestor de descargas, eliminar Select links, Desinstalar contextual, carrusel manual, ampliación modal redondeada con animaciones y reutilización de la caché. No se aprueba un visor que cubra literalmente toda la pantalla. Los valores numéricos de tipografía, márgenes, tamaño modal, tiempos, umbrales de foco y precarga son puntos iniciales propuestos; quedan sujetos a pruebas físicas. Bocetos de este documento son diagramas estructurales, no capturas ni evidencia de implementación.
 
 Referencias complementarias: [UI redesign integration](UI_REDESIGN_INTEGRATION_20261124.md), [Controller input policy](CONTROLLER_INPUT_POLICY_20261126.md), [Image cache](IMAGE_CACHE.md), [Multilanguage](MULTILANGUAGE.md), [Download queue](DOWNLOAD_QUEUE_INTEGRATION_20261126.md), [Installed data manager](INSTALLED_DATA_MANAGER_IMPLEMENTATION_20261105.md). El código de la línea base prevalece sobre documentos históricos si hay discrepancias.
+
+## 11. Implementación inicial — 2026-11-30 (Colombia)
+
+- Commit [e662818](https://github.com/VegettoSan/PSVitaAlive/commit/e662818f2e9c8e378b1af71579461af918033f63): geometría 25/75, renderer compacto, encabezado y tipografía, carrusel y visor, input contextual, residencia de capturas y ocho idiomas; helper puro `include/ui/detail_expanded_layout.hpp` y prueba C++17 incorporada a CI.
+- Commit [746cac7](https://github.com/VegettoSan/PSVitaAlive/commit/746cac78442bbb25aa62ddb2d61703740cdd7902): actualiza la regresión de gestos que exigía literalmente 480/480 y añade comprobaciones de geometría compartida, selección visible al abrir, truncado UTF-8 seguro, clipping de texto y transición del visor.
+- Se han cambiado únicamente archivos de UI, localización, pruebas y workflow. No se cambian motores de descarga/instalación, datos del catálogo, versiones ni releases. Sin ramas nuevas.
+- Geometría inicial del visor: 820 × 496, imagen máxima 744 × 418, margen superior/inferior 24 px. La captura se amplía con la misma textura y el marco se anima junto con el oscurecimiento. No se crea un framebuffer ni una copia de la textura.
+- La caché existente normaliza capturas hasta 384 px de dimensión máxima (`SCREENSHOT_IMAGE_MAX_DIM`); se conserva de forma deliberada para no invalidar la caché ni incrementar memoria o trabajo del decodificador. El visor puede verse suave por la ampliación. Evaluar calidad en hardware antes de considerar un recurso de mayor resolución bajo demanda.
+- El cuerpo usa escalas propuestas, alturas de línea/metadatos que crecen con el ajuste de fuente y cache de wrapping existente. Durante el slide del panel se evita rewrap de todo el cuerpo a cada ancho intermedio. La ficha se muestra completa al concluir la transición.
+- [Build #1035](https://github.com/VegettoSan/PSVitaAlive/actions/runs/46571543021): falló una aserción de cobertura UI que comparaba con `SCREEN_W / 2`; la nueva prueba de geometría/carrusel y las comprobaciones previas pasaron. El VPK no se generó en ese run.
+- [Build #1036](https://github.com/VegettoSan/PSVitaAlive/actions/runs/46571837850): las comprobaciones previas a VitaSDK, incluida la cobertura de skin corregida y preparación de skin, pasaron; compilación/artefacto sujetos al resultado del run enlazado. No marcar como aprobada la experiencia en consola hasta comprobar el VPK.
+
+Pendiente de hardware: probar fuentes de 50–150 %, contraste de temas, nombres largos, scroll/foco del carrusel, toque/gestos, modal y navegación con cola activa; comparar fluidez y RAM/GPU con el VPK anterior. Si se detecta una regresión, corregir antes de publicar una release. El checklist de §9 sigue siendo el criterio de aceptación.
