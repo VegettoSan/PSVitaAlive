@@ -13,17 +13,17 @@
     "simulation",
     "source-port"
   ],
-  "v": "0.1.2",
-  "vd": "2026-11-25",
+  "v": "0.1.3-alpha",
+  "vd": "2026-12-01",
   "req": "- Need for Speed: Hot Pursuit 2 for PS2, PAL version 1.00 (SLES-50731). Other regions and versions are not supported.\n- libshacccg.suprx extracted to ur0:data/libshacccg.suprx. The renderer compiles some shaders on the console and needs it.\n- About 3.2 GB free on the memory card for the game data.",
-  "sz": 4299162,
+  "sz": 4272956,
   "st": "Verified",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psva-need-for-speed-hot-pursuit-2-ps-vita/NFSHP2%20v0.1.2.vpk",
-      "sz": 4299162,
+      "u": "https://github.com/elmnt22/vita-nfshp2/releases/download/v0.1.3-alpha/NFSHP2.vpk",
+      "sz": 4272956,
       "rec": true
     },
     {
