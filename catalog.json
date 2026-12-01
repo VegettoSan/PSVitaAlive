@@ -56,6 +56,47 @@
     "ua": "2026-08-13T15:34:48.323857+00:00"
   },
   {
+    "id": "block-breaker-deluxe-2-ios-vita",
+    "tid": "PSVBBD002",
+    "n": "Block Breaker Deluxe 2",
+    "d": "iOS to PSVita port of Block Breaker Deluxe 2",
+    "ld": "Block Breaker Deluxe 2 · PS Vita Port",
+    "aids": [
+      "metalsyntax"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- PS Vita on Enso 3.60/3.65 (or HENkaku), kubridge.skprx under KERNEL in ur0:tai/config.txt, and libshacccg.suprx in ur0:data/.\n- Game files: a decrypted Block Breaker Deluxe 2 v1.1.7 IPA (cryptid 0). With Python 3 and ffmpeg (for .m4a → .ogg conversion), clone the repo, extract Payload/BBD2.app/, link it as game_app, and run:\n- Copy ux0_data/bbdeluxe2/ to ux0:data/bbdeluxe2/ on your PS Vita.\n- This software does NOT contain original game code, binaries, copyrighted graphics, or game assets. The authors do not promote or condone piracy in any way. To play, you must provide your own legally obtained, decrypted copy of the iOS .ipa.\n- Copy to the Vita (ux0:data/bbdeluxe2/):\n- Game files are never distributed. You always need your own legally obtained copy of the game.",
+    "st": "Archive",
+    "v": "0.1",
+    "vd": "2026-11-30",
+    "sz": 2396449,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/block-breaker-deluxe-2-ios-vita/434e68fd29e921c294684f68e9fb850ea1f1de52ef085d383127db612c6de373.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/block-breaker-deluxe-2-ios-vita/8340568ff2d65649fcc8342797f9b4bd7fa3ccce984c0d1fd205e3bbe3a919f2.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/block-breaker-deluxe-2-ios-vita/9c673f8513c7934257d4820178053f27dcbc8ab7f835f95a22cf7d0a78106977.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1478157019",
+    "su": "https://github.com/MetalSyntax/Block-Breaker-Deluxe-2-iOS-vita",
+    "rp": "https://github.com/MetalSyntax/Block-Breaker-Deluxe-2-iOS-vita/releases/tag/v0.1",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/MetalSyntax/Block-Breaker-Deluxe-2-iOS-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/MetalSyntax/Block-Breaker-Deluxe-2-iOS-vita/releases/download/v0.1/bbdeluxe2.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "fnaf2-ps-vita",
     "tid": "FNAF20002",
     "n": "Five Nights at Freddy's 2",
@@ -91,6 +132,88 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-fnaf2-ps-vita/fnaf2-ps-vita%20v1.0.3.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "guitar-rock-tour-2-ios-vita",
+    "tid": "PSVGRT002",
+    "n": "Guitar Rock Tour 2",
+    "d": "iOS to PSVita port of Guitar Rock Tour 2",
+    "ld": "Guitar Rock Tour 2 · PS Vita Port",
+    "aids": [
+      "metalsyntax"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- PS Vita / PS TV on Enso 3.60 or 3.65 with kubridge (ur0:tai/kubridge.skprx) under KERNEL in ur0:tai/config.txt, and libshacccg.suprx in ur0:data/.\n- Game files: a decrypted Guitar Rock Tour 2 v2.0.7 IPA (cryptid 0). With Python 3 and ffmpeg, clone the repository, extract Payload/GuitarRockTour2.app/, link it as game_app, and run:\n- Copy ux0_data/guitarrocktour2/ to ux0:data/guitarrocktour2/ on the PS Vita (game_app/, rebase.bin, binds.bin, controls.txt).\n- Stage & copy data to ux0:data/guitarrocktour2/ on the Vita (tools/stage_data.sh followed by python3 -I tools/deploy_data.py or manual FTP copy):\n- This software does NOT contain original game code, binaries, copyrighted graphics, or game assets. The authors do not promote or condone piracy in any way. To play, you must provide your own legally obtained, decrypted copy of the iOS .ipa.\n- Game files are never distributed. You always need your own legally obtained copy of the game.",
+    "st": "Archive",
+    "v": "0.1",
+    "vd": "2026-11-30",
+    "sz": 2502653,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/guitar-rock-tour-2-ios-vita/42b2b2aece023ce0cfa9a072fbde3e07143a5426efe0e3536a4505d842834601.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/guitar-rock-tour-2-ios-vita/f4e44b79eb3e1bd919af9f63f1956a261c758fb0654f3e8d4b56cc2d45090d9d.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/guitar-rock-tour-2-ios-vita/da3592c8aeb94d3253ef8536425857e560e13aaa22a1183190617dcbf48f21e1.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1478158015",
+    "su": "https://github.com/MetalSyntax/Guitar-Rock-Tour-2-iOS-vita",
+    "rp": "https://github.com/MetalSyntax/Guitar-Rock-Tour-2-iOS-vita/releases/tag/v0.1",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/MetalSyntax/Guitar-Rock-Tour-2-iOS-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/MetalSyntax/Guitar-Rock-Tour-2-iOS-vita/releases/download/v0.1/guitarrocktour2.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "guitar-rock-tour-ios-vita",
+    "tid": "PSVGRT001",
+    "n": "Guitar Rock Tour",
+    "d": "iOS to PSVita port of Guitar Rock Tour",
+    "ld": "Guitar Rock Tour · PS Vita Port",
+    "aids": [
+      "metalsyntax"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- Custom Firmware (Enso 3.60 / 3.65 recommended), kubridge.skprx under KERNEL in ur0:tai/config.txt, and libshacccg.suprx in ur0:data/.\n- Game files: a legally obtained, decrypted (cryptid 0) Guitar Rock Tour v1.3.7 IPA. Extract Payload/GuitarRockTour.app/ and place its contents into ux0:data/guitarrocktour/game_app/ (or run tools/stage_data.sh path/to/GuitarRockTour.app on a PC with Python 3 to generate ux0_data/guitarrocktour/ automatically).\n- Copy the prepared data (game_app/, rebase.bin, binds.bin, controls.txt, plus nib.txt/nibs/ if generated) to ux0:data/guitarrocktour/ on the PS Vita.\n- Stage and copy the data to ux0:data/guitarrocktour/ (over USB or VitaShell FTP via python3 -I tools/deploy_data.py):\n- This software does NOT contain original game code, binaries, copyrighted graphics, or game assets. The authors do not promote or condone piracy in any way. To play, you must provide your own legally obtained, decrypted copy of the iOS .ipa.\n- Game files are never distributed. You always need your own legally obtained copy of the game.",
+    "st": "Archive",
+    "v": "0.1",
+    "vd": "2026-11-30",
+    "sz": 2551399,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/guitar-rock-tour-ios-vita/e19e5175e194733c150e236263a48c3c9031eac4966b59a7d8c7faa629d15585.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/guitar-rock-tour-ios-vita/091d966b21238ab290399b89aa27235568da08add82e44abc8ff44dd35cb6015.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/guitar-rock-tour-ios-vita/dd3a651bf3addcab550cc067068f5e613672e3c442f316a8510001cb1c160833.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1478157769",
+    "su": "https://github.com/MetalSyntax/Guitar-Rock-Tour-iOS-vita",
+    "rp": "https://github.com/MetalSyntax/Guitar-Rock-Tour-iOS-vita/releases/tag/v0.1",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/MetalSyntax/Guitar-Rock-Tour-iOS-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/MetalSyntax/Guitar-Rock-Tour-iOS-vita/releases/download/v0.1/guitarrocktour.vpk",
         "rec": true
       }
     ]

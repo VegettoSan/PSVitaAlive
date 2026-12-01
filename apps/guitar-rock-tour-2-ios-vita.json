@@ -1,0 +1,41 @@
+{
+  "id": "guitar-rock-tour-2-ios-vita",
+  "tid": "PSVGRT002",
+  "n": "Guitar Rock Tour 2",
+  "d": "iOS to PSVita port of Guitar Rock Tour 2",
+  "ld": "Guitar Rock Tour 2 · PS Vita Port",
+  "aids": [
+    "metalsyntax"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- PS Vita / PS TV on Enso 3.60 or 3.65 with kubridge (ur0:tai/kubridge.skprx) under KERNEL in ur0:tai/config.txt, and libshacccg.suprx in ur0:data/.\n- Game files: a decrypted Guitar Rock Tour 2 v2.0.7 IPA (cryptid 0). With Python 3 and ffmpeg, clone the repository, extract Payload/GuitarRockTour2.app/, link it as game_app, and run:\n- Copy ux0_data/guitarrocktour2/ to ux0:data/guitarrocktour2/ on the PS Vita (game_app/, rebase.bin, binds.bin, controls.txt).\n- Stage & copy data to ux0:data/guitarrocktour2/ on the Vita (tools/stage_data.sh followed by python3 -I tools/deploy_data.py or manual FTP copy):\n- This software does NOT contain original game code, binaries, copyrighted graphics, or game assets. The authors do not promote or condone piracy in any way. To play, you must provide your own legally obtained, decrypted copy of the iOS .ipa.\n- Game files are never distributed. You always need your own legally obtained copy of the game.",
+  "st": "Archive",
+  "v": "0.1",
+  "vd": "2026-11-30",
+  "sz": 2502653,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/guitar-rock-tour-2-ios-vita/42b2b2aece023ce0cfa9a072fbde3e07143a5426efe0e3536a4505d842834601.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/guitar-rock-tour-2-ios-vita/f4e44b79eb3e1bd919af9f63f1956a261c758fb0654f3e8d4b56cc2d45090d9d.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/guitar-rock-tour-2-ios-vita/da3592c8aeb94d3253ef8536425857e560e13aaa22a1183190617dcbf48f21e1.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1478158015",
+  "su": "https://github.com/MetalSyntax/Guitar-Rock-Tour-2-iOS-vita",
+  "rp": "https://github.com/MetalSyntax/Guitar-Rock-Tour-2-iOS-vita/releases/tag/v0.1",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/MetalSyntax/Guitar-Rock-Tour-2-iOS-vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/MetalSyntax/Guitar-Rock-Tour-2-iOS-vita/releases/download/v0.1/guitarrocktour2.vpk",
+      "rec": true
+    }
+  ]
+}
