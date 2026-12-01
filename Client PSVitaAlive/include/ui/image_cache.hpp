@@ -72,9 +72,9 @@ public:
 
     /** Pause background image downloads so install/VPK bandwidth is not shared. */
     void setNetworkPaused(bool paused);
-    // Queue mode permits only app icons; cache validation can continue while
-    // remote transfers are paused during extraction/promotion.
-    void setQueueImagePolicy(bool pauseNetwork, bool allowCachedIcons);
+    // In ordinary transfers allow visible screenshots too. Heavy phases retain
+    // the existing local-icon-only policy.
+    void setQueueImagePolicy(bool pauseNetwork, bool allowCachedIcons, bool allowScreenshots=false);
     bool networkPaused() const { return networkPaused_; }
 
 private:
@@ -90,7 +90,9 @@ private:
     volatile bool stopping_ = false;
     volatile bool cancelRequested_ = false;
     volatile bool networkPaused_ = false;
-    bool queueIconsOnly_ = false; // protected by mutex_
+    bool queueMode_ = false; // protected by mutex_
+    bool allowQueueScreenshots_ = false; // protected by mutex_
+    bool queuePathAllowed(const std::string& path) const; // caller holds mutex_
     bool allowCachedIcons_ = false; // protected by mutex_
     bool workerBusy_ = false; // protected by mutex_; covers entire active job
     std::vector<Job> queue_;

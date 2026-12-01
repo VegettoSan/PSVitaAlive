@@ -62,3 +62,21 @@ assert "queueGroup_(allItems_[index],links,it->kind)==1" in batch
 assert "queue.submit(std::move(job),screen.queueExternalReady())" in main
 assert "syncRecovery(queue.session())" in main
 print("Event-driven update scan, FIFO image handoff, immediate update admission and 384px cache checks passed.")
+
+# Protected transfer screenshots: every admission/decoding/publication boundary
+# uses the shared namespace gate, and policy tightening clears pending results.
+assert "if(!queuePathAllowed(path))" in request
+assert "queuePathAllowed(path)" in take
+assert "queuePathAllowed(p)" in publish
+assert "queuePathAllowed(p)" in section(image, "bool ImageCache::serviceDecodedIcon()", "bool ImageCache::isReady(")
+policy = section(image, "void ImageCache::setQueueImagePolicy(", "int ImageCache::workerMain()")
+assert "allowScreenshots=allowScreenshots&&!pauseNetwork" in policy
+assert "allowQueueScreenshots_&&!allowScreenshots" in policy
+assert "decodedPath_.clear();decodedIcon_={};" in policy
+assert "cancelRequested_=true" in policy
+assert "queuePathAllowed(candidate.path)" in worker and "!queuePathAllowed(job.path)" in worker
+assert "queueScreenshotTransferAllowed" in main and "queueScreenshotTransferAllowed" in prepare
+assert "queueScreenshotUploadAfterUs_" in prepare and "350000ULL" in prepare
+assert "queue_.push_back({full,path,0})" in request
+assert "gallery_.resident(count,queueProtected_,imageNowUs)" in ui
+print("Queue transfer screenshot admission and heavy-phase protection checks passed.")

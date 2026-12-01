@@ -1,5 +1,6 @@
 #include "installer/queue_history.hpp"
 #include "ui/image_cache.hpp"
+#include "ui/queue_image_policy.hpp"
 #include "diagnostic_logger.hpp"
 #include "network/http_client.hpp"
 #include "storage/storage_manager.hpp"
@@ -378,7 +379,7 @@ std::string ImageCache::request(const std::string&url,const std::string&ns){
 
     size_t supersededQueued=0;bool cancelledSupersededActive=false;
     sceKernelLockMutex(mutex_,1,nullptr);
-    if(queueIconsOnly_ && ns!="app"){sceKernelUnlockMutex(mutex_,1);return path;}
+    if(!queuePathAllowed(path)){sceKernelUnlockMutex(mutex_,1);return path;}
     if(!identityStem.empty()){
         for(size_t i=0;i<queue_.size();){
             if(queue_[i].path!=path&&pathMatchesIdentity(queue_[i].path,identityStem)){
@@ -393,7 +394,7 @@ std::string ImageCache::request(const std::string&url,const std::string&ns){
 
     if(contains(ready_,path)){sceKernelUnlockMutex(mutex_,1);return path;}
     if(contains(pending_,path)){sceKernelUnlockMutex(mutex_,1);return path;}
-    if(networkPaused_ && !(queueIconsOnly_ && allowCachedIcons_ && ns=="app")){sceKernelUnlockMutex(mutex_,1);return path;}
+    if(networkPaused_ && !(queueMode_ && allowCachedIcons_ && ns=="app")){sceKernelUnlockMutex(mutex_,1);return path;}
     if(contains(failed_,path)){
         auto it=retryAfter_.find(path);
         if(it!=retryAfter_.end()&&now<it->second){sceKernelUnlockMutex(mutex_,1);return path;}
@@ -437,9 +438,10 @@ bool ImageCache::takeDecodedIcon(const std::string& path,DecodedIcon& out) {
     sceKernelLockMutex(mutex_,1,nullptr);
     // Register visible demand while the image is still pending, so its
     // normalizer can publish pixels before the next network transfer.
-    // Never admit an arbitrary path or decode screenshots in queue mode.
+    // Reject off-policy media even if a ready file/result already exists.
     const bool ready=contains(ready_,path);
-    if((!ready && !contains(pending_,path)) || (queueIconsOnly_ && path.find("/app_")==std::string::npos)){
+    if((!ready && !contains(pending_,path)) || !queuePathAllowed(path) ||
+       (networkPaused_ && !allowCachedIcons_)){
         sceKernelUnlockMutex(mutex_,1);return false;
     }
     if(decodedPath_==path) {
@@ -457,7 +459,7 @@ bool ImageCache::serviceDecodedIcon() {
         // Earlier visible requests may still be downloading. Only ready files
         // can be decoded; never block cached images behind a pending request.
         const auto next=std::find_if(decodeWanted_.begin(),decodeWanted_.end(),[&](const std::string& p){
-            return contains(ready_,p) && (!queueIconsOnly_ || p.find("/app_")!=std::string::npos);
+            return contains(ready_,p) && queuePathAllowed(p);
         });
         if(next!=decodeWanted_.end())path=*next;
     }
@@ -481,7 +483,7 @@ bool ImageCache::serviceDecodedIcon() {
     const bool wanted=contains(decodeWanted_,path);
     decodeWanted_.erase(std::remove(decodeWanted_.begin(),decodeWanted_.end(),path),decodeWanted_.end());
     if(wanted && !stopping_ && decodedPath_.empty() && (!networkPaused_ || allowCachedIcons_) &&
-       (!queueIconsOnly_ || path.find("/app_")!=std::string::npos)) {
+       queuePathAllowed(path)) {
         decodedPath_=path;decodedIcon_=std::move(result);
     }
     sceKernelUnlockMutex(mutex_,1);
@@ -527,7 +529,7 @@ void ImageCache::markReady(const std::string&p,DecodedIcon* pixels){
     // the same critical section. The single slot remains strictly bounded.
     if(pixels && pixels->width && pixels->height && decodedPath_.empty() &&
        contains(decodeWanted_,p) && !stopping_ && (!networkPaused_ || allowCachedIcons_) &&
-       (!queueIconsOnly_ || p.find("/app_")!=std::string::npos)) {
+       queuePathAllowed(p)) {
         decodedPath_=p;decodedIcon_=std::move(*pixels);
         decodeWanted_.erase(std::remove(decodeWanted_.begin(),decodeWanted_.end(),p),decodeWanted_.end());
     }
@@ -538,38 +540,49 @@ int ImageCache::workerEntry(SceSize a,void*arg){(void)a;ImageCache*self=nullptr;
 void ImageCache::setNetworkPaused(bool paused){
     if(mutex_>=0)sceKernelLockMutex(mutex_,1,nullptr);
     const bool changed=(networkPaused_!=paused);
-    networkPaused_=paused; queueIconsOnly_=false; allowCachedIcons_=false;
+    networkPaused_=paused; queueMode_=false; allowCachedIcons_=false; allowQueueScreenshots_=false;
     if(mutex_>=0)sceKernelUnlockMutex(mutex_,1);
     if(changed)diagnostics::log(paused?"[ImageCache] network paused (install/download active)":"[ImageCache] network resumed");
 }
-void ImageCache::setQueueImagePolicy(bool pauseNetwork,bool allowCachedIcons) {
+bool ImageCache::queuePathAllowed(const std::string& path) const {
+    return queueImagePathAllowed(path,queueMode_,allowQueueScreenshots_);
+}
+void ImageCache::setQueueImagePolicy(bool pauseNetwork,bool allowCachedIcons,bool allowScreenshots) {
     if(mutex_<0)return;
     sceKernelLockMutex(mutex_,1,nullptr);
-    const bool entering=!queueIconsOnly_;
-    const bool changed=entering || networkPaused_!=pauseNetwork || allowCachedIcons_!=allowCachedIcons;
-    if(entering) {
+    allowScreenshots=allowScreenshots&&!pauseNetwork;
+    const bool entering=!queueMode_;
+    const bool changed=entering || networkPaused_!=pauseNetwork ||
+        allowCachedIcons_!=allowCachedIcons || allowQueueScreenshots_!=allowScreenshots;
+    const bool tighten=entering || (allowQueueScreenshots_&&!allowScreenshots);
+    const bool pauseStarted=pauseNetwork&&!networkPaused_;
+    queueMode_=true; allowCachedIcons_=allowCachedIcons;
+    allowQueueScreenshots_=allowScreenshots; networkPaused_=pauseNetwork;
+    if(tighten) {
+        // Drop newly forbidden work/results, not valid normalized disk files
+        // or GPU textures that are already resident in the visible gallery.
         decodeWanted_.erase(std::remove_if(decodeWanted_.begin(),decodeWanted_.end(),
-            [](const std::string& p){return p.find("/app_")==std::string::npos;}),decodeWanted_.end());
-        if(!decodedPath_.empty() && decodedPath_.find("/app_")==std::string::npos){
+            [&](const std::string& p){return !queuePathAllowed(p);}),decodeWanted_.end());
+        if(!decodedPath_.empty() && !queuePathAllowed(decodedPath_)){
             decodedPath_.clear();decodedIcon_={};
         }
         for(auto it=queue_.begin();it!=queue_.end();) {
-            if(it->path.find("/app_")==std::string::npos) {
+            if(!queuePathAllowed(it->path)) {
                 pending_.erase(std::remove(pending_.begin(),pending_.end(),it->path),pending_.end());
                 it=queue_.erase(it);
             } else ++it;
         }
     }
-    if(workerBusy_ && ((pauseNetwork && !networkPaused_) ||
-       (entering && currentPath_.find("/app_")==std::string::npos)))cancelRequested_=true;
-    queueIconsOnly_=true; allowCachedIcons_=allowCachedIcons; networkPaused_=pauseNetwork;
+    if(workerBusy_ && (pauseStarted || (tighten && !queuePathAllowed(currentPath_))))
+        cancelRequested_=true;
     sceKernelUnlockMutex(mutex_,1);
-    if(changed)diagnostics::log(pauseNetwork?"[ImageCache] queue icons: local cache only":"[ImageCache] queue icons: network enabled");
+    if(changed)diagnostics::log(allowScreenshots?"[ImageCache] queue media: visible icons and screenshots":
+        (pauseNetwork?"[ImageCache] queue icons: local cache only":"[ImageCache] queue icons: network enabled"));
 }
 int ImageCache::workerMain(){HttpClient http;if(http.init()!=HttpResult::Ok){diagnostics::log("[ImageCache] HTTP initialization failed");return-1;}while(!stopping_){
     if(serviceDecodedIcon())continue;
     bool paused=false,cacheOnly=false;
-    if(mutex_>=0){sceKernelLockMutex(mutex_,1,nullptr);paused=networkPaused_;cacheOnly=queueIconsOnly_&&allowCachedIcons_;sceKernelUnlockMutex(mutex_,1);}
+    if(mutex_>=0){sceKernelLockMutex(mutex_,1,nullptr);paused=networkPaused_;cacheOnly=queueMode_&&allowCachedIcons_;sceKernelUnlockMutex(mutex_,1);}
     if(paused&&!cacheOnly){sceKernelDelayThread(100*1000);continue;}
     // Offline: process unexamined cache files before waiting for connectivity.
     // A cache miss is parked, not retried against disk on every worker tick.
@@ -581,9 +594,9 @@ int ImageCache::workerMain(){HttpClient http;if(http.init()!=HttpResult::Ok){dia
     Job job;
     bool have=false;
     sceKernelLockMutex(mutex_,1,nullptr);
-    if((!networkPaused_ || (queueIconsOnly_ && allowCachedIcons_)) && !queue_.empty()){
+    if((!networkPaused_ || (queueMode_ && allowCachedIcons_)) && !queue_.empty()){
         auto next=std::find_if(queue_.begin(),queue_.end(),[&](const Job& candidate){
-            if(queueIconsOnly_ && candidate.path.find("/app_")==std::string::npos)return false;
+            if(!queuePathAllowed(candidate.path))return false;
             if(!networkPaused_ && connected)return true;
             return !candidate.diskChecked;
         });
@@ -630,8 +643,8 @@ int ImageCache::workerMain(){HttpClient http;if(http.init()!=HttpResult::Ok){dia
     // Recheck pause/cancellation after disk I/O, before opening a connection.
     sceKernelLockMutex(mutex_,1,nullptr);
     if(cancelRequested_||stopping_||networkPaused_||!connected||
-       (queueIconsOnly_ && job.path.find("/app_")==std::string::npos)){
-        if(cancelRequested_||stopping_||(queueIconsOnly_ && job.path.find("/app_")==std::string::npos)){
+       !queuePathAllowed(job.path)){
+        if(cancelRequested_||stopping_||!queuePathAllowed(job.path)){
             pending_.erase(std::remove(pending_.begin(),pending_.end(),job.path),pending_.end());
         }else if(bulkPreload_||queue_.size()<MAX_INTERACTIVE_QUEUE){
             queue_.push_back(job);

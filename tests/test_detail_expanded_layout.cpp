@@ -1,4 +1,5 @@
 #include "ui/detail_expanded_layout.hpp"
+#include "ui/queue_image_policy.hpp"
 #include <cassert>
 using namespace psvitaalive::ui;
 int main(){
@@ -57,5 +58,15 @@ int main(){
     s.open(r,700000);s.tick(1000000);
     assert(s.select(3,5,1000001)&&!s.sliding(1000001));
     s.close(1100000);s.tick(1400000);assert(s.index==3&&!s.modalActive());
+    assert(queueScreenshotTransferAllowed(true,true,false,false,false));
+    for(int mask=0;mask<32;++mask){
+        const bool downloading=mask&1,stage=mask&2,recovery=mask&4,pausing=mask&8,keyboard=mask&16;
+        assert(queueScreenshotTransferAllowed(downloading,stage,recovery,pausing,keyboard)==(mask==3));
+    }
+    assert(queueImagePathAllowed("/cache/app_x.png",true,false));
+    assert(!queueImagePathAllowed("/cache/shot_x.png",true,false));
+    assert(queueImagePathAllowed("/cache/shot_x.png",true,true));
+    assert(!queueImagePathAllowed("/cache/other_x.png",true,true));
+    assert(queueImagePathAllowed("/cache/shot_x.png",false,false));
     return 0;
 }

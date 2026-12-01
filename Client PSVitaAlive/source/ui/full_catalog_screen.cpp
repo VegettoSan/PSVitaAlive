@@ -2,6 +2,7 @@
 #include "ui/skin_hints.hpp"
 #include "ui/full_catalog_screen.hpp"
 #include "ui/queue_progress_policy.hpp"
+#include "ui/queue_image_policy.hpp"
 #include <ctime>
 #include "ui/catalog_grid_navigation.hpp"
 #include "ui/feedback_scroll_math.hpp"
@@ -8172,13 +8173,19 @@ bool FullCatalogScreen::prepareImageTexture(const std::string&url,const std::str
     const std::string path=imageCache_->pathFor(url,ns);
     auto it=textures_.find(path);
     if(it!=textures_.end()&&it->second){touchTexture(path);return false;}
-    if((!queueProtected_ && !queueVisible_) || ns=="app") imageCache_->request(url,ns);
+    const bool shot=ns=="shot";
+    if(queueProtected_ && shot &&
+       !queueScreenshotTransferAllowed(queueStatus_.state==::psvitaalive::InstallStatus::State::Downloading,
+           queueStatus_.stage=="Downloading",queueStatus_.zipRecoveryAvailable,
+           queuePauseTransition_||queueGlobalPaused_,keyboardVisible()))return false;
+    if((!queueProtected_ && !queueVisible_) || ns=="app" || (queueProtected_&&shot&&!queueVisible_))
+        imageCache_->request(url,ns);
     if(imageCache_->isFailed(path))return false;
     if(failedTextureLoads.find(path)!=failedTextureLoads.end())return false;
-    // Avoid competing with extraction for CPU, memory and storage. Keep resident
-    // icons visible, allow only a paced cached icon decode, and defer screenshots.
+    // Pace only new screenshot uploads during ordinary transfer, independently
+    // of icons so a busy icon list cannot starve the selected screenshot.
+    if(queueProtected_ && shot && sceKernelGetProcessTimeWide()<queueScreenshotUploadAfterUs_)return false;
     if(queueProtected_ && queueStatus_.state==::psvitaalive::InstallStatus::State::Installing) {
-        if(ns=="shot")return false;
         const auto now=sceKernelGetProcessTimeWide();
         if(now<queueImageDecodeAfterUs_)return false;
     }
@@ -8187,14 +8194,18 @@ bool FullCatalogScreen::prepareImageTexture(const std::string&url,const std::str
     {
         ImageCache::DecodedIcon pixels;
         if(!imageCache_->takeDecodedIcon(path,pixels))return false;
-        if(queueProtected_)queueImageDecodeAfterUs_=sceKernelGetProcessTimeWide()+350000ULL;
+        if(queueProtected_){
+            const auto nextUpload=sceKernelGetProcessTimeWide()+350000ULL;
+            if(shot)queueScreenshotUploadAfterUs_=nextUpload;
+            else queueImageDecodeAfterUs_=nextUpload;
+        }
         if(!pixels.width || !pixels.height ||
            pixels.rgba.size()!=static_cast<size_t>(pixels.width)*pixels.height*4) {
             diagnostics::log("[UI] texture load failed: invalid decoded pixels ns="+ns+" path="+path);
             failedTextureLoads.insert(path);return true;
         }
         static uint64_t lastUploadLog=0;
-        QueueUiSpan perf("icon_upload",lastUploadLog);
+        QueueUiSpan perf(shot?"screenshot_upload":"icon_upload",lastUploadLog);
         auto* texture=vita2d_create_empty_texture(pixels.width,pixels.height);
         if(!texture){failedTextureLoads.insert(path);return true;}
         auto* dst=static_cast<unsigned char*>(vita2d_texture_get_datap(texture));

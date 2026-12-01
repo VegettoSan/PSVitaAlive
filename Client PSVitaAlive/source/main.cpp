@@ -32,6 +32,7 @@ namespace skin = psvitaalive::skin;
 #include "ui/ui_font.hpp"
 #include "ui/full_catalog_screen.hpp"
 #include "ui/image_cache.hpp"
+#include "ui/queue_image_policy.hpp"
 #include "catalog/catalog_manager.hpp"
 #include "catalog/catalog_trace.hpp"
 #include "update/startup_update_manager.hpp"
@@ -1149,9 +1150,14 @@ while(true){
             const bool imageTransfer=imageStatus.state==psvitaalive::InstallStatus::State::Downloading &&
                 imageStatus.stage=="Downloading" && !imageStatus.zipRecoveryAvailable;
             const bool imageKeyboard=screen.keyboardVisible();
-            // One existing low-priority worker, only app icons. No remote
-            // image work during extraction, verification or promotion.
-            images.setQueueImagePolicy(imageKeyboard || (queue.protectedSession() && !imageTransfer),!imageKeyboard);
+            // Only the ordinary payload transfer admits visible screenshots.
+            // Preserve the existing cached-icon exception in heavy phases.
+            const bool imageShots=queue.protectedSession() &&
+                psvitaalive::ui::queueScreenshotTransferAllowed(
+                    imageStatus.state==psvitaalive::InstallStatus::State::Downloading,
+                    imageStatus.stage=="Downloading",imageStatus.zipRecoveryAvailable,
+                    queue.pauseTransition()||queue.globalPaused(),imageKeyboard);
+            images.setQueueImagePolicy(imageKeyboard || (queue.protectedSession() && !imageTransfer),!imageKeyboard,imageShots);
             continue;
         }
         // Clear the report/view after an explicit acknowledgement in input.
