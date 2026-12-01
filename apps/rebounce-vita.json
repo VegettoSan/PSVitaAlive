@@ -16,10 +16,10 @@
   "v": "Main",
   "vd": "2026-10-09",
   "sz": 1850657,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rebounce-vita/3d5ca6395f391e749d207fbf4c8e5b6970d64d69c7e21c85167c2fdec1649176.png",
+  "ic": "https://archive.org/download/psvitaalive-rebounce-vita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rebounce-vita/63d5a2f3fd26207b906bf6539e9f936448b2d37891a5e41c7b1a0b347f8d08cf.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rebounce-vita/c3ca3fdbae2858b6db5bf659fb476abf5209e769560afc4b5f40a8dc885896d0.png"
+    "https://archive.org/download/psvitaalive-rebounce-vita/shot_01.png",
+    "https://archive.org/download/psvitaalive-rebounce-vita/shot_02.png"
   ],
   "sn": "Orbit",
   "si": "gh:1411823378",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/myname24/rebounce-vita/releases/download/Main/BounceEvolution.vpk",
+      "u": "https://archive.org/download/psvitaalive-rebounce-vita/rebounce-vita%20Main--eb814be3ca3b78c0734c5605.vpk",
       "rec": true
     }
   ]
