@@ -1,0 +1,233 @@
+# PSVitaAlive — Rediseño de la ficha de aplicación (25/75)
+
+**Fecha:** 2026-11-30  
+**Estado:** diseño acordado con el mantenedor; implementación, compilación y validación física pendientes.  
+**Destino:** `main` directamente, sin crear ramas ni PR para esta mejora, según indicación del mantenedor. Este primer cambio es exclusivamente documental.
+
+## 1. Objetivo y alcance
+
+Mejorar la legibilidad de la ficha en la pantalla de 960 × 544 de PS Vita, manteniendo el catálogo visible, la identidad visual y las funcionalidades existentes. La ficha permanece **a la derecha** y se amplía hacia la izquierda; no se intercambian los paneles. El catálogo se reduce a una lista compacta a la izquierda. Sustituir las capturas verticales por un carrusel manual y un visor modal ampliado, no una pantalla completa.
+
+Se conserva la lógica de descarga, instalación, actualización, cola, recuperación, ZIP guardados, plugins, solicitudes de datos, administrador de almacenamiento, QR, favoritos, búsqueda y filtros. No se cambia la arquitectura de catálogos, las fuentes de datos ni los JSON generados. No se añade una dependencia ni se publica una versión por este documento.
+
+## 2. Línea base: interfaz anterior comprobada en main
+
+Fuente principal: [full_catalog_screen.cpp](../Client%20PSVitaAlive/source/ui/full_catalog_screen.cpp), blob Git `50f4a6f832a93bb042f783584b57d46704d3572b` leído el 2026-11-30 (identificador de contenido, no SHA de commit). Dimensiones globales: [ui_types.hpp](../Client%20PSVitaAlive/include/ui/ui_types.hpp). Las referencias de línea siguientes corresponden a ese blob y pueden desplazarse posteriormente.
+
+### 2.1 Distribución y navegación
+
+- Pantalla 960 × 544; header global 52 px; tabs 36 px; footer 54 px. El área central nominal es 402 px de alto (544 − 52 − 36 − 54).
+- Catálogo completo: cuadrícula de tres columnas, tarjetas de 136 px de alto. No se rediseña esta pantalla.
+- Detalle dividido: catálogo izquierdo 480 px, ficha derecha 480 px. `drawSplitDetail()` usa `SCREEN_W/2`; `drawOpeningDetail()` y `drawClosingDetail()` interpolan hasta ese ancho con duración de 340 ms. Véase línea 12803.
+- Lista dividida: una columna de tarjetas de 118 px, con icono de 64 px; comparte `drawCatalogCard()` con el catálogo completo (9499 ss.). Muestra nombre, autor, estado, versión/fecha, tamaño e indicadores contextuales según datos disponibles.
+- Encabezado fijo de 108 px, icono de 72 px, nombre, autor, versión/fecha o estado, badge de instalación y versión local, botones Select links/Exit link mode y Desinstalar o Solicitar datos cuando proceda. Aviso contextual de Game Files faltantes. Algunas posiciones de badge y botón coinciden en el sector superior derecho (10264–10372); esto constituye un riesgo geométrico, no una incidencia de hardware medida.
+- Cuerpo con scroll independiente: acciones primarias, ZIP guardados, QR web y grupos de enlaces; descripción breve, descripción larga, capturas, requisitos, información adicional (Title ID, versión, instalación, fecha, categoría, subcategoría, tamaño, estado), changelog. Las secciones vacías de texto no se dibujan. Véanse 9949–10261.
+- X sobre el detalle sin modo de enlaces llama a `enterLinkNavigation()`; X en dicho modo confirma el enlace enfocado. Círculo sale del modo y restaura el scroll anterior; fuera de ese modo cierra la ficha. Izquierda retorna al catálogo; derecha/X desde la lista activa el detalle; arriba/abajo navegan o desplazan según contexto. Triángulo ya abre el administrador de desinstalación para Homebrew elegible instalado, y NO es necesario para seleccionar enlaces en el código actual (7943–7959). En el catálogo completo Triángulo sigue siendo búsqueda.
+- Toque: el botón Select links entra/sale del modo; tocar una fila de enlace selecciona/activa conforme al modo actual. El gesto vertical se asigna por `touchStartX_ >= SCREEN_W/2`. El área de toque del icono superior puede cerrar el detalle. Los botones de desinstalación y solicitud reutilizan los flujos existentes. Véanse 6310–6346 y 6488–6640.
+
+Boceto estructural anterior (no captura real):
+
+```text
+┌──────────────────────────────────────────────────────────────┐
+│ Header, búsqueda, filtros, pestañas                          │
+├──────────────────────────────┬───────────────────────────────┤
+│ CATÁLOGO (480 px)            │ DETALLE (480 px)              │
+│ [Icono] Nombre / autor       │ Icono / nombre / versión      │
+│         Estado / metadatos   │ Select links / acción         │
+│ [Icono] Otra aplicación      ├───────────────────────────────┤
+│ [Icono] Otra aplicación      │ Acciones / enlaces / QR       │
+│                              │ Descripciones                 │
+│ Scroll independiente         │ Captura 1                     │
+│                              │ Captura 2 ... (scroll)        │
+├──────────────────────────────┴───────────────────────────────┤
+│ Footer / controles / UX0                                     │
+└──────────────────────────────────────────────────────────────┘
+```
+
+### 2.2 Capturas y rendimiento actuales
+
+- Hasta cinco capturas, una debajo de otra. Cada fila reserva 250 px (`SCREENSHOT_ROW_H`); el rectángulo de imagen tiene 232 px de alto y ancho interior `panelWidth - 36`. La altura de la sección crece linealmente con el número de capturas.
+- `detailScreenshotContentOffset()` (8188–8208) comparte con el dibujo la posición de la primera captura, derivada del layout de acciones, enlaces, ZIP guardados, QR y descripciones ajustadas al ancho. Se corrigió anteriormente una discrepancia que expulsaba capturas todavía visibles; no reintroducir estimaciones duplicadas.
+- `prepareVisibleTextures()` (8303 ss., especialmente 8495–8548) calcula qué capturas intersectan el área visible, incluidas las parcialmente visibles, sincroniza solicitudes y residencia y prepara las texturas con la misma lista. `releaseScreenshotTextures()` y `releaseTexturesNotIn()` liberan capturas mediante el mecanismo diferido de texturas; los iconos conservan su LRU.
+- Límites actuales: 18 texturas de iconos y 6 de capturas; modo protegido de cola: 9 y 2 respectivamente (1229–1230, 3652). `kLoadsPerFrame = 1`; `navigationBusy` impide preparar texturas durante navegación/desplazamiento o transiciones. Mantener estos presupuestos y la caché en almacenamiento, diferenciándola de la residencia en RAM/GPU.
+- No se identificó un visor ampliado de capturas en el flujo actual revisado.
+
+### 2.3 Tipografía actual y referencia real
+
+Escalas relativas del renderizador, no tamaños absolutos en píxeles. `drawDetailPanel()`, `drawDetailLinks()`, `drawDetailContent()`, `wrapDetailLines()` (4661–4692) y `drawQueueScreen()` (13612 ss.).
+
+| Elemento | Ficha actual | Ficha propuesta |
+| --- | ---: | ---: |
+| Nombre de aplicación | 1.00 | 1.25 |
+| Autor | 0.80 | 0.95 |
+| Versión / fecha | 0.70 | 0.90 |
+| Títulos de sección | 0.72 (enlaces 0.76) | 1.00 |
+| Descripción / requisitos / changelog | 0.68 | 0.92 |
+| Título de enlace | 0.80 | 1.00 |
+| Etiqueta de metadato | 0.64 | 0.85–0.90 |
+| Valor de metadato | 0.68 | 0.90 |
+| Versión local en header | 0.48 | 0.85 |
+| Desinstalar | 0.65 | 0.95 |
+
+El gestor de descargas es la referencia aprobada de legibilidad: nombres 1.22 en filas y 1.30 en detalle, información secundaria habitual 0.92–1.00; no copiar literalmente sus tamaños de títulos, métricas ni su distribución de pantalla completa. El incremento de descripción de 0.68 a 0.92 equivale a ~35 % de escala, no una medición física de legibilidad.
+
+## 3. Diseño nuevo acordado
+
+### 3.1 Layout 25/75
+
+| Elemento | Anterior | Objetivo inicial |
+| --- | ---: | ---: |
+| Catálogo izquierdo | 480 px | 240 px |
+| Detalle derecho | 480 px | 720 px |
+| Tarjeta del catálogo completo | 136 px | 136 px (sin cambios) |
+| Tarjeta del catálogo dividido | 118 px | 58–64 px |
+| Encabezado fijo de ficha | 108 px | 124 px |
+| Separación vertical de líneas | 24 px | 29 px |
+| Encabezado de sección | 30 px | 36 px |
+| Fila de enlace | 46 px | 56 px |
+| Fila de metadatos | 28 px | 34 px |
+| Separación de secciones | 16 px | 20 px |
+
+El panel derecho gana 240 px (+50 % de ancho nominal). Mantener cabecera global, pestañas, footer y estilos aprobados. El catálogo de la izquierda debe tener un renderer compacto propio (nombre sugerido: `drawCompactCatalogCard`), con icono de alrededor de 40–48 px, nombre legible y estados prioritarios: instalado/actualización, cola, Game/Data Files según correspondan. Evitar recargarlo con autor, tamaño, fecha y descripción: permanecen disponibles en la ficha. Diferenciar aplicación seleccionada de panel con foco; no mostrar un foco falso en el catálogo cuando el detalle recibe las acciones. Evitar que badges largos tapen el nombre; usar iconos existentes y truncado por ancho real.
+
+```text
+┌──────────────────────────────────────────────────────────────┐
+│ Header, búsqueda, filtros, pestañas (sin cambios funcionales)│
+├──────────────┬───────────────────────────────────────────────┤
+│ CATÁLOGO 25% │ DETALLE 75%                                    │
+│ 240 px       │ 720 px                                        │
+│ [i] App A    │ [Icono] Nombre grande         [INSTALADO]      │
+│ [i] App B ✓  │ Autor / versión / fecha       [△ Desinstalar]  │
+│ [i] App C    ├───────────────────────────────────────────────┤
+│ [i] App D    │ ACCIONES / DESCARGAS                           │
+│ [i] App E    │ Enlaces legibles, estados, tamaños y acciones  │
+│ [i] App F    │ DESCRIPCIÓN / CAPTURAS / REQUISITOS / INFO ... │
+│ Scroll       │ Scroll independiente                          │
+├──────────────┴───────────────────────────────────────────────┤
+│ Footer / ayuda contextual / UX0                              │
+└──────────────────────────────────────────────────────────────┘
+```
+
+### 3.2 Encabezado y contenido
+
+- Icono inicial 80–88 px (ajustable). Nombre destacado, autor(es), versión y fecha de publicación legibles, estado de instalación diferenciado del estado del catálogo. Versión local cuando se conoce; no inventarla. Reservar columna de acción separada de los badges. Mantener el aviso contextual de Game Files faltantes.
+- **Eliminar el botón Select links / Exit link mode** del encabezado, su hitbox y las indicaciones obsoletas de selección mediante Triángulo. No eliminar `linkNavigation`, `linkFocus`, ni los handlers de selección/confirmación mediante X y toque.
+- Acción contextual Desinstalar donde corresponde, usando `openInstalledDataMenu(false, titleId)`; mantener protecciones del administrador, opciones reales de APP/datos, confirmaciones, estados de instalación desconocida y actualización. No ofrecer autodesinstalación de PSVitaAlive (`PSVAS1178`), ni extender sin revisión a otros catálogos. Conservar las reglas de seguridad y cola.
+- Solicitar datos cuando `itemEligibleForDataRequest()` lo permita; mantener el flujo y su atajo existentes. Respetar prioridad actual de acciones (desinstalación elegible antes de solicitud en header); si no hay una acción aplicable, dejar espacio limpio. No introducir un botón decorativo ni un nuevo instalador.
+- Orden propuesto: instalación/descargas y acciones existentes (Install All, ZIP guardados, QR, enlaces por grupos, incluidos Game/Data Files), descripción breve y larga, capturas, requisitos, metadatos y changelog. Se mantiene inicialmente el orden del código para reducir regresiones; la posibilidad de colocar changelog antes de metadatos es un ajuste visual no decidido. Mantener TODOS los datos y acciones que ya se muestran. Dos columnas de metadatos solo si caben con fuentes/idiomas largos; volver a una columna cuando sea necesario.
+- Mayor contraste usando tokens del tema actual, sin fijar el verde para todos los temas. Reutilizar sprites, nine-slice, botones, paneles, focus, iconos y fuentes existentes. No añadir desenfoques, atlas duplicados ni efectos costosos.
+
+### 3.3 Tipografía y accesibilidad
+
+Usar la columna propuesta de §2.3 y alturas de §3.1 como base de implementación, no como medidas finales. Priorizar textos informativos con escalas ~0.85–1.00 y título 1.25; no aplicar una subida global a otras pantallas. Respetar la escala de fuente configurable, fuente personalizada, idiomas empaquetados y fallback actual. Medir con `uiTextWidth` y las funciones de texto vigentes; no cortar por cantidad fija de caracteres en párrafos. Ajustar saltos de línea reales, interlineado y baseline; permitir varias líneas antes que reducir la fuente del cuerpo. Marquee solo en campos de una línea cuando sea necesario. Verificar contraste, nombres largos, varios autores, caracteres acentuados y traducciones largas. Nunca confundir el tamaño del texto con el del icono.
+
+## 4. Carrusel horizontal (sustituye la galería vertical)
+
+**Requisito aprobado:** una sola captura visible a la vez, sin rotación automática. Flechas, puntos indicadores y contador actual/total; cambio manual en ambos sentidos mediante mando y toque. Conservar el orden original y máximo de cinco capturas.
+
+```text
+  CAPTURAS                                         2 / 5
+  ┌────────────────────────────────────────────────────┐
+  │        ┌─────────────────────────────────┐         │
+  │   ‹    │          Captura actual         │    ›    │
+  │        └─────────────────────────────────┘         │
+  │                  ○ ● ○ ○ ○                         │
+  │                 X Ampliar                          │
+  └────────────────────────────────────────────────────┘
+```
+
+- Sin imágenes: omitir sección. Una imagen: mostrar imagen y acción de ampliación, sin flechas ni navegación innecesaria. Dos a cinco: mostrar indicadores; en extremos, detenerse (sin wrap-around inicialmente). No cambiar orden ni índice por un temporizador.
+- Área estable inicial 384 × 216 px para la imagen, centrada en panel, con altura calculada del bloque incluyendo título, puntos y márgenes. Ajustar al viewport real, no exigir que todas las indicaciones quepan en una sola posición de scroll. Conservar relación de aspecto mediante contain; si imagen vertical/cuadrada, bandas neutras. Placeholder de idénticas dimensiones; una carga o error no cambia altura de ficha.
+- Al avanzar, imagen actual sale a izquierda y siguiente entra desde derecha; al retroceder, inverso. 200–250 ms iniciales, clipping dentro del carrusel. Dos texturas como máximo durante la transición, sin copias. Si imagen destino no está preparada, conservar imagen actual o placeholder y resolver sin bloquear; no animar contra una textura liberada.
+- Al cambiar de aplicación, cerrar/resetear estado de visor, índice a cero, animación y gestos cancelados; liberar capturas anteriores siguiendo la política actual. Al salir del carrusel conservando la misma app, mantener índice. No cargar capturas fuera del área visible salvo las estrictamente necesarias para una transición/visor activo.
+
+## 5. Visor ampliado modal (no pantalla completa)
+
+- X sobre el carrusel enfocado o toque de la imagen abre el visor. Ventana flotante centrada, marco redondeado, fondo de la ficha y catálogo visible pero oscurecido, sin desenfoque.
+- Referencia aprobada: modal 820 × 520 px, área máxima de imagen 780 × 438 px, radio visual 12–15 px, fondo oscurecido ~70–75 %. Los 12 px de margen vertical de esa referencia son estrechos: validar en hardware y reducir altura si hace falta para preservar separación visible y controles. No ocupar los 960 × 544 completos.
+- Encabezado con nombre de aplicación y contador, imagen sin deformar/recortar, pie con Círculo cerrar, izquierda/derecha cambiar e indicadores. Reutilizar sprites y colores actuales. El marco debe ser redondeado; clipping seguro de imagen dentro del área, sin máscaras costosas si el renderer actual no las soporta.
+- Animación: la misma textura aumenta desde el rectángulo visible de la captura hacia su rectángulo final; marco y oscurecimiento aparecen progresivamente. Apertura ~280 ms; cierre inverso ~250 ms. Si la captura está parcialmente visible, primero asegurar un origen de animación coherente (rectángulo visible o scroll ajustado); no dibujar fuera del panel. Conservar índice y scroll al cerrar, incluso si se cambió de imagen dentro del visor.
+- Visor posee el foco y la entrada de forma exclusiva: no activar enlaces, selección de catálogo, desinstalación o scroll inferior mientras está abierto/animándose. Izquierda/derecha y swipe cambian captura sin cerrar; Círculo cierra solo el visor. Los toques sobre controles no se propagan a la ficha. Toque fuera no ejecuta ninguna acción destructiva. No forzar una carga síncrona de resolución original: verificar primero la calidad y dimensiones que ya entrega ImageCache; usar la misma textura y conservar los límites de recursos.
+
+```text
+        Fondo: ficha y catálogo oscurecidos
+       ╭──────────────────────────────────────╮
+       │ Nombre · Capturas               2/5  │
+       │  ┌────────────────────────────────┐  │
+       │  │        Imagen ampliada         │  │
+       │  │        sin deformación         │  │
+       │  └────────────────────────────────┘  │
+       │ ○ Cerrar      ○ ● ○ ○ ○     ← →      │
+       ╰──────────────────────────────────────╯
+```
+
+## 6. Navegación y propiedad de foco
+
+Mantener el sistema global de entrada por flancos y la política documentada en [CONTROLLER_INPUT_POLICY_20261126.md](CONTROLLER_INPUT_POLICY_20261126.md). No crear historial independiente de botones para el visor ni repetir X/Círculo/Triángulo al mantenerlos o al cambiar de pantalla.
+
+| Contexto | X | Círculo | Izq./der. | Arriba/abajo |
+| --- | --- | --- | --- | --- |
+| Catálogo completo | Abrir ficha | Comportamiento actual | Cuadrícula | Cuadrícula |
+| Catálogo compacto | Activar detalle | Cerrar ficha | Derecha activa ficha | Selección de app |
+| Detalle normal | Entrar en enlaces (actual) | Cerrar ficha | Izquierda vuelve al catálogo | Scroll |
+| Modo enlaces | Confirmar acción | Salir y restaurar scroll | Mantener reglas existentes | Elegir enlace |
+| Carrusel enfocado | Ampliar | Salir del foco del carrusel | Cambiar imagen | Continuar scroll |
+| Visor ampliado | Sin acción adicional | Cerrar visor | Cambiar imagen | Sin acción |
+ 
+Triángulo en detalle normal: desinstalación elegible (actual); en catálogo completo: búsqueda (actual). Cuadrado: conservar filtros y solicitud contextual de datos. Mantener demás atajos y focus de header/footer. Durante el visor no procesar acciones de fondo. Cuando se alcance la sección de capturas mediante scroll vertical, permitir foco contextual con borde visible; al continuar arriba/abajo liberar ese foco. No activar foco solo porque una pequeña parte del carrusel aparece en el borde: definir umbral consistente y testear. Círculo o desplazamiento vertical permiten salir del carrusel para volver al catálogo con izquierda. Esta política de foco es una propuesta técnica que requiere prueba física; no secuestrar el control horizontal fuera del carrusel. Para touch, fijar eje dominante tras umbral de gesto: horizontal dentro de la galería cambia imagen, vertical conserva scroll de ficha; tap abre imagen o activa flecha/punto, nunca tap después de swipe.
+
+## 7. Carga y residencia de imágenes
+
+Reutilizar `ImageCache`, `prepareImageTexture`, sincronización de red, LRU, placeholders y liberación diferida. No decodificar PNG/JPEG ni efectuar I/O de red/disco pesado en el camino de dibujo. No invalidar el cache de iconos ni alterar la protección de la cola. Distinguir textura preparada de archivo cacheado en disco.
+
+| Situación | Objetivo de residencia de capturas |
+| --- | --- |
+| Sección fuera del viewport, sin visor/transición | 0 |
+| Visible y estable | Actual y hasta dos vecinas (1–3) |
+| Slide | Actual y destino; vecinos solo dentro del presupuesto |
+| Visor | Actual y hasta dos vecinas, mismo conjunto compartido |
+| Cola protegida | Máximo 2, actual y destino/vecina prioritaria |
+| Cambio de app o cierre de ficha | Liberar las anteriores de forma segura |
+
+Los límites actuales globales no se elevan. Si hay presión de memoria, priorizar visible y destino, degradar precarga; no expulsar textura que todavía se dibuja o utiliza una transición. Priorizar imagen seleccionada ante iconos laterales cuando el visor está abierto; sin superar el presupuesto de preparación vigente de una por frame ni saltar `navigationBusy` para cargas pesadas. Preparar destino antes del slide o al asentarse la navegación, evitando que una pausa durante animaciones produzca bloqueo circular. Mientras una captura no exista, mostrar placeholder/error recuperable; no reintentar red cada frame. El estado de red/cola actual sigue siendo autoridad. No afirmar RAM/FPS mejorados sin mediciones.
+
+## 8. Plan técnico de implementación, directamente en main
+
+1. Guardar esta línea base documental antes del código. Revisar nuevamente HEAD y cambios concurrentes antes de cada commit; preservar cambios ajenos y nunca hacer force push.
+2. Centralizar geometría: helper compartido para paneles (240/720 estable; ancho interpolado al abrir/cerrar), márgenes, viewport, header, footer, tarjetas y hitboxes. Sustituir usos de `SCREEN_W/2` que representen split, no los de modales centrados no relacionados. Revisar `drawSplitDetail`, `drawOpeningDetail`, `drawClosingDetail`, `visibleRowsSplit`, `clampCatalogScroll`, `clampDetailScroll`, `detailLinkScrollLimit`, `moveLinkFocus`, `handleTouch`, `prepareVisibleTextures`.
+3. Renderer de tarjeta compacta separado de `drawCatalogCard`; mantener geometría de filas, scroll visual y detección táctil coherentes, incluido borde/gap y filas parciales. Preservar índice seleccionado al abrir/cerrar y selección con filtros.
+4. Centralizar tokens tipográficos y alturas. `wrapDetailLines` debe usar exactamente la escala del cuerpo dibujado (0.92 inicialmente), ancho interior y font scale efectivo; preservar caché acotada y invalidación cuando cambian fuente, escala, idioma o ancho. Evitar reconstruir layouts completos por frame; calcular durante transición de manera acotada y mantener medidas coherentes con el ancho real. Revisar baseline, clipping y alturas de links/QR/ZIP/metadata. Usar una única geometría de secciones para altura total, scroll, foco, dibujo, hit-testing y offset de capturas. No dejar cálculos de capturas como `count * SCREENSHOT_ROW_H`.
+5. Reorganizar header con geometría compartida por dibujo/toque; retirar Select links y sus etiquetas obsoletas exclusivamente en este flujo. No eliminar cadenas compartidas que otros contextos necesiten. Añadir/actualizar traducciones de ayuda, carrusel y visor para idiomas actuales usando infraestructura i18n.
+6. Crear estado pequeño de carrusel/visor: índice, índice anterior/destino, progreso/dirección de transición, foco, estado modal (cerrado/abriendo/abierto/cerrando), rectángulo origen y scroll a restaurar. Nombres exactos y módulo quedan a criterio de implementación; separar helpers de geometría/estado testeables del renderer.
+7. Implementar dibujo, entrada modal prioritaria, swipe, preparación y liberación de capturas con los mismos rectángulos. Mantener scissor al terminar marquee/carrusel y restituir el viewport correcto; no liberar antes del consumo GPU. Reutilizar skin y no añadir framebuffer.
+8. Compilar y ejecutar regresiones por fase en `.github/workflows/client-build.yml`. Integrar solo cambios coherentes y comprobados; si una fase falla, corregir antes de avanzar. Generar VPK de prueba tras la compilación válida; no subir release ni incrementar versión sin decisión separada del mantenedor.
+
+Archivos previsibles: `Client PSVitaAlive/source/ui/full_catalog_screen.cpp`, `include/ui/full_catalog_screen.hpp`, `include/ui/ui_types.hpp`, helpers de layout/focus/cache bajo `include/ui/`, recursos de localización en `assets/lang/`, tests de UI/control y README de UI cuando exista implementación. No presupone que todos deban cambiar. Mantener `skin_renderer.hpp` y `image_cache.cpp` salvo ajustes estrictamente necesarios.
+
+## 9. Validación y criterios de aceptación
+
+### Automatizada / estática
+
+- [ ] Geometría 240/720, anchos no negativos durante transiciones, catálogo completo intacto; hitboxes y clipping coinciden con dibujo.
+- [ ] Scroll llega al último elemento en ficha y lista, incluidos filtros, textos largos, ZIP guardados, enlaces agrupados y cero capturas.
+- [ ] Ajuste por ancho real y escala configurada; altura de texto, links, metadatos y carrusel calculada con mismos tokens que el renderer.
+- [ ] Estados de galería con 0/1/2/5 imágenes, extremos, cambios rápidos, descarga/error de imagen, cambio de aplicación, visor y cierre.
+- [ ] Propiedad exclusiva del input modal, una acción por pulsación física y no propagación de X/Círculo, preservando navegación continua de cruceta/stick y touch.
+- [ ] Presupuesto de texturas normal/protegido, residencia de origen/destino, expulsión diferida y ausencia de requests de capturas invisibles.
+- [ ] Regresiones de UI skin, detail wrap cache, navigation focus, controller button edges, storage layout y build VitaSDK; añadir pruebas de layout/carrusel donde proceda.
+
+### Pruebas físicas antes de dar por aprobada la implementación
+
+- [ ] Verificar legibilidad de nombre, descripción, requisitos, changelog, fecha, estados y enlaces a distancia de uso normal; comparar con gestor de descargas.
+- [ ] Probar fuentes y escalas configurables, idiomas largos, temas claros/oscuros y acentos personalizados, textos extensos.
+- [ ] Abrir/cerrar ficha, recorrer lista compacta y cambiar foco; mantener X y Círculo no debe abrir/cerrar varias pantallas. Probar botones físicos, stick, toque y scroll independientes.
+- [ ] Probar Install All, descarga individual, Mirror/otros enlaces aplicables, QR, ZIP guardado, plugins, estados de cola, actualización, desinstalación con/sin datos, solicitud de datos y protección de la propia app. No ejecutar borrados involuntarios.
+- [ ] Carrusel sin imágenes, una y varias; swipe ambos sentidos; apertura/cierre repetido del modal; cambiar imagen en modal y regresar al mismo índice/scroll; imágenes anchas, verticales, cuadradas, lentas o fallidas.
+- [ ] Probar con cola descargando, instalando y modo protegido/espera, recuperación de cola, salida de protector OLED; observar fluidez, logs, RAM/GPU y latencia frente al cliente de referencia. No afirmar ausencia de tirones ni beneficios cuantitativos sin resultado.
+- [ ] Confirmar no regresiones de otras pantallas ni del catálogo completo y validar build/VPK. Actualizar este documento con SHA, run, resultado de pruebas y ajustes reales cuando se implementen.
+
+## 10. Decisiones y límites
+
+Aprobado: 25/75 con detalle derecho, tarjetas compactas, tipografía basada en gestor de descargas, eliminar Select links, Desinstalar contextual, carrusel manual, ampliación modal redondeada con animaciones y reutilización de la caché. No se aprueba un visor que cubra literalmente toda la pantalla. Los valores numéricos de tipografía, márgenes, tamaño modal, tiempos, umbrales de foco y precarga son puntos iniciales propuestos; quedan sujetos a pruebas físicas. Bocetos de este documento son diagramas estructurales, no capturas ni evidencia de implementación.
+
+Referencias complementarias: [UI redesign integration](UI_REDESIGN_INTEGRATION_20261124.md), [Controller input policy](CONTROLLER_INPUT_POLICY_20261126.md), [Image cache](IMAGE_CACHE.md), [Multilanguage](MULTILANGUAGE.md), [Download queue](DOWNLOAD_QUEUE_INTEGRATION_20261126.md), [Installed data manager](INSTALLED_DATA_MANAGER_IMPLEMENTATION_20261105.md). El código de la línea base prevalece sobre documentos históricos si hay discrepancias.
