@@ -35,7 +35,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/block-breaker-deluxe-2-ios-vita/9c673f8513c7934257d4820178053f27dcbc8ab7f835f95a22cf7d0a78106977.png": "shot_02.png"
   },
   "attempted": [
-    "block-breaker-deluxe-2-ios-vita v0.1.vpk"
+    "block-breaker-deluxe-2-ios-vita v0.1.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-01T01:57:16+00:00",
