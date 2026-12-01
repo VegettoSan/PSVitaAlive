@@ -99,23 +99,19 @@
         return Math.round(n * found.mul);
     }
 
-    /** Convert integer bytes to a friendly value + unit for the form. */
+    /** Display imported bytes in a readable unit without losing a single byte. */
     function bytesToValueUnit(bytes) {
         const n = Number(bytes);
-        if (!Number.isFinite(n) || n < 0) return { value: "", unit: "MB" };
-        if (n === 0) return { value: "0", unit: "B" };
-        if (n >= 1024 * 1024 * 1024) {
-            const v = n / (1024 * 1024 * 1024);
-            return { value: String(Math.round(v * 1000) / 1000), unit: "GB" };
+        if (!Number.isSafeInteger(n) || n < 0) return { value: "", unit: "MB" };
+        const unit = [...SIZE_UNITS].reverse().find(u => n >= u.mul) || SIZE_UNITS[0];
+        const scaled = n / unit.mul;
+        // Keep the familiar short display whenever it round-trips exactly.
+        // GB needs at most 10 decimal places to distinguish adjacent bytes.
+        for (let precision = 0; precision <= 10; precision++) {
+            const value = String(Number(scaled.toFixed(precision)));
+            if (parseSizeToBytes(value, unit.id) === n) return { value, unit: unit.id };
         }
-        if (n >= 1024 * 1024) {
-            const v = n / (1024 * 1024);
-            return { value: String(Math.round(v * 1000) / 1000), unit: "MB" };
-        }
-        if (n >= 1024) {
-            const v = n / 1024;
-            return { value: String(Math.round(v * 1000) / 1000), unit: "KB" };
-        }
+        // Exact bytes remain an unambiguous fallback.
         return { value: String(n), unit: "B" };
     }
 

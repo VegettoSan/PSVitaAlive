@@ -33,6 +33,7 @@ function section(start, end) {
 // The real IIFE's startup loads remote catalogs, so isolate its pure parts.
 const executable = [
     section("    const EXTRACT_PATH_TYPES = new Set([", "    const PLUGIN_SECTIONS = ["),
+    section("    const SIZE_UNITS = [", "    function linkNeedsExtractPath(type) {"),
     section("    function linkNeedsExtractPath(type) {", "    /** Build Internal ID"),
     section("    function syncLinkExtractPathVisibility(row) {", "    async function loadJson(path) {"),
     section("    function collectLinks() {", "    function collectApp() {"),
@@ -49,7 +50,6 @@ const state = {
 const context = {
     state, URL,
     window: { isCreatedAuthor: () => false },
-    parseSizeToBytes: value => value ? Math.round(Number(value) * 1048576) : null,
     validUrl: value => {
         try { return ["http:", "https:"].includes(new URL(value).protocol); }
         catch { return false; }
@@ -61,7 +61,7 @@ const context = {
     }
 };
 const api = vm.runInNewContext(executable +
-    "\n({ linkNeedsExtractPath, linkSupportsSize, syncLinkExtractPathVisibility, collectLinks, validateApp })", context);
+    "\n({ parseSizeToBytes, bytesToValueUnit, parseLegacySizeField, linkNeedsExtractPath, linkSupportsSize, syncLinkExtractPathVisibility, collectLinks, validateApp })", context);
 
 function visibilityRow(type) {
     const typeEl = { value: type };
@@ -155,11 +155,11 @@ test("ZIP and Plugin destinations survive type changes independently", () => {
     assert.equal(row.wrap.hidden, true);
 });
 
-function outputRow(type, url = "https://example.org/file.zip", extractPath = "ux0:data/", size = "", installedPaths = "") {
+function outputRow(type, url = "https://example.org/file.zip", extractPath = "ux0:data/", size = "", installedPaths = "", sizeUnit = "MB") {
     const elements = {
         ".link-type": { value: type }, ".link-name": { value: "Link" },
         ".link-url": { value: url }, ".link-size-value": { value: size },
-        ".link-size-unit": { value: "MB" },
+        ".link-size-unit": { value: sizeUnit },
         ".link-extract-path": { value: extractPath },
         ".link-installed-paths": { value: installedPaths },
         ".link-plugin-section": { value: "*KERNEL" },
@@ -295,4 +295,46 @@ test("installed paths validation requires safe external Game Files on new apps",
     assert.equal(api.validateApp({...base, links: [{
         type: "Data Files", name: "Data Files", url: "https://example.org/extra.zip", extract_path: "ux0:data/"
     }]}).length, 0);
+});
+
+test("real size converter handles all four units and decimal inputs", () => {
+    for (const [value, unit, bytes] of [
+        ["52196822", "B", 52196822], ["1.5", "KB", 1536],
+        ["2.4", "MB", 2516582], ["2.4", "GB", 2576980378],
+        ["1.4", "GB", 1503238554], ["2,4", "GB", 2576980378]
+    ]) assert.equal(api.parseSizeToBytes(value, unit), bytes);
+    assert.equal(api.parseSizeToBytes("", "GB"), null);
+    assert.equal(api.parseSizeToBytes("-1", "MB"), null);
+});
+
+test("imported integer sizes survive repeated imports and exports exactly", () => {
+    for (const bytes of [
+        0, 1, 1023, 1024, 1025, 1048575, 1048576, 1048577,
+        52196822, 8719901, 1073741823, 1073741824, 1073741825,
+        1503238554, 2576980378, 5905580032, Number.MAX_SAFE_INTEGER
+    ]) {
+        for (const original of [bytes, String(bytes)]) {
+            let current = original;
+            for (let cycle = 0; cycle < 20; cycle++) {
+                const parts = api.parseLegacySizeField(current);
+                current = api.parseSizeToBytes(parts.value, parts.unit);
+                assert.equal(current, bytes, String(bytes));
+            }
+        }
+    }
+});
+
+test("imported link sizes are exported exactly and manual edits still work", () => {
+    const samples = [["Download", 52196822], ["Game Files", 1503238554],
+        ["Data Files", 8719901], ["Mirror", 2576980378]];
+    currentRows = samples.map(([type, bytes]) => {
+        const parts = api.parseLegacySizeField(bytes);
+        return outputRow(type, "https://example.org/file.zip", "ux0:data/",
+            parts.value, "game", parts.unit);
+    });
+    const links = api.collectLinks();
+    samples.forEach(([, bytes], i) => assert.equal(links[i].size, bytes));
+    currentRows[1].querySelector(".link-size-value").value = "2.4";
+    currentRows[1].querySelector(".link-size-unit").value = "GB";
+    assert.equal(api.collectLinks()[1].size, 2576980378);
 });
