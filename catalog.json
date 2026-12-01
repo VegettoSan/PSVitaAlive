@@ -73,10 +73,10 @@
     "v": "0.1",
     "vd": "2026-11-30",
     "sz": 2396449,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/block-breaker-deluxe-2-ios-vita/434e68fd29e921c294684f68e9fb850ea1f1de52ef085d383127db612c6de373.png",
+    "ic": "https://archive.org/download/psvitaalive-block-breaker-deluxe-2-ios-vita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/block-breaker-deluxe-2-ios-vita/8340568ff2d65649fcc8342797f9b4bd7fa3ccce984c0d1fd205e3bbe3a919f2.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/block-breaker-deluxe-2-ios-vita/9c673f8513c7934257d4820178053f27dcbc8ab7f835f95a22cf7d0a78106977.png"
+      "https://archive.org/download/psvitaalive-block-breaker-deluxe-2-ios-vita/shot_01.png",
+      "https://archive.org/download/psvitaalive-block-breaker-deluxe-2-ios-vita/shot_02.png"
     ],
     "sn": "Orbit",
     "si": "gh:1478157019",
@@ -91,7 +91,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/MetalSyntax/Block-Breaker-Deluxe-2-iOS-vita/releases/download/v0.1/bbdeluxe2.vpk",
+        "u": "https://archive.org/download/psvitaalive-block-breaker-deluxe-2-ios-vita/block-breaker-deluxe-2-ios-vita%20v0.1.vpk",
         "rec": true
       }
     ]
@@ -195,10 +195,10 @@
     "v": "0.1",
     "vd": "2026-11-30",
     "sz": 2551399,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/guitar-rock-tour-ios-vita/e19e5175e194733c150e236263a48c3c9031eac4966b59a7d8c7faa629d15585.png",
+    "ic": "https://archive.org/download/psvitaalive-guitar-rock-tour-ios-vita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/guitar-rock-tour-ios-vita/091d966b21238ab290399b89aa27235568da08add82e44abc8ff44dd35cb6015.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/guitar-rock-tour-ios-vita/dd3a651bf3addcab550cc067068f5e613672e3c442f316a8510001cb1c160833.png"
+      "https://archive.org/download/psvitaalive-guitar-rock-tour-ios-vita/shot_01.png",
+      "https://archive.org/download/psvitaalive-guitar-rock-tour-ios-vita/shot_02.png"
     ],
     "sn": "Orbit",
     "si": "gh:1478157769",
@@ -213,7 +213,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/MetalSyntax/Guitar-Rock-Tour-iOS-vita/releases/download/v0.1/guitarrocktour.vpk",
+        "u": "https://archive.org/download/psvitaalive-guitar-rock-tour-ios-vita/guitar-rock-tour-ios-vita%20v0.1.vpk",
         "rec": true
       }
     ]
@@ -322,7 +322,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/germanalvarez15/nfsmw-vita/releases/download/1.6.3/nfsmw.vpk",
+        "u": "https://archive.org/download/nfsmw-vita/nfs-most-wanted%20v1.6.3.vpk",
         "sz": 3283880,
         "rec": true
       },
