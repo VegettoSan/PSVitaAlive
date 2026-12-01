@@ -16,9 +16,9 @@
   "v": "1.1.0",
   "vd": "2026-10-22",
   "sz": 43860330,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/subahibi-psvita/b8b69b4b04d9c2b5bd8fc7e7f321199322d2a13ca7d146365b105f11a9e1ea89.png",
+  "ic": "https://archive.org/download/psvitaalive-subahibi-psvita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/subahibi-psvita/a67fb8eb2a7e9952a924851acace051d2cae5e194584343c5aff5ac59dc30d8f.png"
+    "https://archive.org/download/psvitaalive-subahibi-psvita/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:1335962126",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/haskou/subahibi-psvita/releases/download/v1.1.0/Subahibi.vpk",
+      "u": "https://archive.org/download/psvitaalive-subahibi-psvita/subahibi-psvita%20v1.1.0.vpk",
       "rec": true
     }
   ]
