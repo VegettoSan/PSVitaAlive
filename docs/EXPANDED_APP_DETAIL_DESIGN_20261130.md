@@ -241,7 +241,7 @@ Referencias complementarias: [UI redesign integration](UI_REDESIGN_INTEGRATION_2
 - La caché existente normaliza capturas hasta 384 px de dimensión máxima (`SCREENSHOT_IMAGE_MAX_DIM`); se conserva de forma deliberada para no invalidar la caché ni incrementar memoria o trabajo del decodificador. El visor puede verse suave por la ampliación. Evaluar calidad en hardware antes de considerar un recurso de mayor resolución bajo demanda.
 - El cuerpo usa escalas propuestas, alturas de línea/metadatos que crecen con el ajuste de fuente y cache de wrapping existente. Durante el slide del panel se evita rewrap de todo el cuerpo a cada ancho intermedio. La ficha se muestra completa al concluir la transición.
 - [Build #1035](https://github.com/VegettoSan/PSVitaAlive/actions/runs/46571543021): falló una aserción de cobertura UI que comparaba con `SCREEN_W / 2`; la nueva prueba de geometría/carrusel y las comprobaciones previas pasaron. El VPK no se generó en ese run.
-- [Build #1036](https://github.com/VegettoSan/PSVitaAlive/actions/runs/46571837850): las comprobaciones previas a VitaSDK, incluida la cobertura de skin corregida y preparación de skin, pasaron; compilación/artefacto sujetos al resultado del run enlazado. No marcar como aprobada la experiencia en consola hasta comprobar el VPK.
+- [Build #1036](https://github.com/VegettoSan/PSVitaAlive/actions/runs/46571837850): completado correctamente (51 pasos); artefacto VPK generado. El mantenedor probó esta compilación en consola y reportó buena fluidez y aprobación del diseño principal, con observaciones visuales registradas en §12.
 
 Pendiente de hardware: probar fuentes de 50–150 %, contraste de temas, nombres largos, scroll/foco del carrusel, toque/gestos, modal y navegación con cola activa; comparar fluidez y RAM/GPU con el VPK anterior. Si se detecta una regresión, corregir antes de publicar una release. El checklist de §9 sigue siendo el criterio de aceptación.
 
@@ -251,5 +251,77 @@ El mantenedor confirmó que la interfaz 25/75 funciona con fluidez en la consola
 
 - [eb59ec1](https://github.com/VegettoSan/PSVitaAlive/commit/eb59ec133693748d00ba5b7d56c2fd9b0074873a): confirmación Pedir datos de 820 × 412 px, confirmación Instalar todo de 880 × 496 px, acciones de ficha de 210 × 42 px, uso de sprites de controles y pulido visual del teclado con la misma geometría de teclas y mapeo. Las zonas táctiles de confirmación se comparten mediante DetailConfirmationLayout; otras fases del asistente conservan su layout. Triángulo desinstala y Cuadrado solicita datos; X confirma y Círculo cancela. Ajuste de ayudas del teclado en ocho idiomas (borrado físico por flanco; repetición únicamente con toque en Borrar).
 - [3df6b7f](https://github.com/VegettoSan/PSVitaAlive/commit/3df6b7fec702d1ec3b4aa7745d1bce3fc9d83ea2): dibujo literal de texto de usuario y teclas X/O, ajuste de espacio de texto en modales y cobertura de regresión. No se agregan texturas ni dependencias; se reutilizan atlas, skin y caché de ajuste de textos.
-- [Build #1038](https://github.com/VegettoSan/PSVitaAlive/actions/runs/46577158457): ejecución correspondiente a la revisión final de código; consultar su estado y artefacto VPK.
+- [Build #1037](https://github.com/VegettoSan/PSVitaAlive/actions/runs/46577061475): cancelado; no es la compilación que debe usarse para validar el pulido final.
+- [Build #1038](https://github.com/VegettoSan/PSVitaAlive/actions/runs/46577158457): éxito, 51 pasos correctos, VPK generado en el commit `3df6b7fec702d1ec3b4aa7745d1bce3fc9d83ea2`. El mantenedor recibió el VPK y reportó que está instalándolo; aún no hay resultados de prueba física de esta compilación.
 - Validación física pendiente: comprobar letras y contraste en ambos modales, indicadores reales, foco de teclas, símbolos/mayúsculas, entrada literal, toque, escalas de fuente, y fluidez de la cola. No se publica una release en esta fase.
+
+### 12.1. Alcance y geometría implementada (referencia exacta del build #1038)
+
+Fuente de verdad de esta revisión: commit `3df6b7fec702d1ec3b4aa7745d1bce3fc9d83ea2`, posterior al build #1036. Todas las coordenadas son píxeles lógicos en pantalla de 960 × 544; las escalas de fuente son factores del renderer, no tamaños absolutos.
+
+| Componente | Build #1036 | Build #1038 |
+| --- | --- | --- |
+| Pedir datos | 560 × 280 | 820 × 412; origen (70, 66) |
+| Cancelar / Enviar (Pedir datos) | 180 × 40 | 288 × 54 cada uno |
+| Confirmación Instalar todo | 820 × 460 | 880 × 496; origen (40, 24) |
+| Continuar / Cancelar (Instalar todo) | 240 × 50 | 280 × 56 cada uno |
+| Acción contextual de ficha | 186 × 38 | 210 × 42 |
+| Modal de teclado | 868 × 482 | 868 × 482 (geometría conservada) |
+| Alto de tecla | 57 | 57 (sin cambio de hitbox) |
+
+En `include/ui/detail_expanded_layout.hpp`, `DetailConfirmationLayout` declara rectángulos absolutos `{x,y,w,h}`:
+- `requestCancel={174,400,288,54}`; `requestSend={498,400,288,54}`.
+- `installContinue={68,444,280,56}`; `installCancel={612,444,280,56}`.
+- `DetailExpandedLayout::action()`: ancho 210, alto 42, desplazamiento vertical 59 y margen derecho 14. El área termina antes de la franja de aviso Game Files.
+- `DetailGalleryRect::contains()` comparte los límites semiabiertos de los rectángulos para los toques. Dibujar y detectar toque a partir de estas constantes, sin repetir coordenadas independientes.
+
+### 12.2. Confirmaciones y controles
+
+En `source/ui/full_catalog_screen.cpp`:
+- `drawDataRequestConfirmOverlay()` usa `ui_dialog` con el fondo del tema, borde de foco y oscurecimiento alpha 180. Título escala inicial 1.20, cuerpo 0.92 y acciones 1.00 con sprites de 28 px. Línea divisoria bajo el título. Se preservan los textos localizados y el flujo de envío existente.
+- `drawInstallAllOverlay()` cambia exclusivamente la geometría de la fase `InstallAllPhase::Confirm`. Título 1.30, nombre de app 1.15 con marquee y clipping, cuerpo 0.92, botones 1.04, ayuda 0.92 con sprites de 26 px. Se conservan variantes de confirmación para actualización de datos, actualización conjunta y aviso de primera instalación. Fases de selección de mirror, plugins, espacio insuficiente y resumen no se rediseñan en esta revisión.
+- Ambas confirmaciones reutilizan `wrapDetailLines()` y su caché, con ancho de cuerpo igual al ancho de modal menos 64 px. El interlineado se limita mediante el número de líneas y el espacio disponible antes de acciones/ayudas. A escalas altas y traducciones largas esta compresión puede requerir ajustes físicos; no hay validación de solapamiento de glifos en consola aún.
+- `drawDetailPanel()` utiliza `skin::hint()` con sprite de 27 px y escala inicial .95 para la acción contextual. Respeta los predicados existentes de disponibilidad, no añade otra vía de instalación/desinstalación. El texto de Solicitar datos contiene el token Cuadrado en su traducción; Desinstalar añade Triángulo.
+- Pedir datos: X envía, Círculo cancela; toque solo en rectángulos correspondientes. Instalar todo: cruceta cambia foco, X activa la opción enfocada (incluido Cancelar), Círculo cancela. No cambiar la máquina de estados del asistente ni los handlers de confirmación física.
+- Se reutilizan `skin::hint()`, `skin::action()`, `skin::controls_atlas`, `skin::surface()` y `skin::focus()`; no depender de que una PGF/TTF tenga los símbolos de PlayStation.
+
+### 12.3. Teclado integrado: diseño y funcionamiento conservado
+
+En `source/ui/search_keyboard.cpp`, solo se modifica la presentación de `SearchKeyboard::drawOverlay()` y se elimina el helper de centrado ya innecesario. No cambian `open()`, `rebuild()`, `addRow()`, `navigate()`, `activate()`, `update()`, `hitTest()` ni `takeResult()`.
+
+- Panel: origen (46,34), 868 × 482; margen interior 22, separación horizontal 7, columna especial 91. Primera fila y=178, altura 57, separación vertical 9. Las mismas posiciones sirven para navegación y toque. Animación existente de 230 ms con desplazamiento vertical y compensación del hit-test, sin segundo swap.
+- Fondo oscurecido con alpha máximo 190 (antes 145), ventana con `ui_dialog` y borde de acento del tema. Campo de texto de 59 px de alto, título 1.20, entrada 1.10, contador .85. Cursor dibujado como rectángulo de 2 × 31 px con parpadeo cada 500 ms; placeholder diferenciado mediante color dim.
+- Teclas: sprite `ui_card` del catálogo, rellenos surface/surface2, línea inferior para normales, foco destacado con anillo y marca superior. Letras 1.12 (antes .89), especiales .90 (antes .75); ajuste por ancho. Shift activo y acción de confirmación usan el acento. Los glifos existentes de shift/borrar/cancelar/confirmar se dibujan a 25 px con etiqueta localizada debajo (.65 inicial). Espacio y Más conservan sus acciones y muestran texto.
+- **Separación entre texto literal y ayudas de controles:** la entrada y las letras (incluidas X/O) se dibujan con `uiDrawText()`, nunca con el analizador de tokens de `skin::hint()`. El campo usa clipping y la vista previa se limita a los últimos 120 bytes respetando límites UTF-8; no cambia el límite de caracteres de la entrada completa.
+- Ayudas superior e inferior con sprites de 23 px y escalas .82/.85; `KEYBOARD_TOUCH_HINT` se actualiza en los ocho archivos `assets/lang/*.lang` para reflejar el mapeo existente. No se añaden idiomas ni se cambia la distribución QWERTY, la página de símbolos o el texto introducido.
+- Mando: cruceta/stick navega; X activa tecla; Cuadrado borra una vez por pulsación; Start confirma; Círculo cancela; Triángulo alterna números/símbolos; L alterna mayúsculas. Borrar mantenido repite únicamente en la tecla táctil. No reintroducir repetición física de X/Círculo/Cuadrado.
+- Teclado compartido por búsqueda y otras entradas: comprobar también formularios y rutas ZIP. No alterar la lógica de almacenamiento, validación ni envío de los textos.
+
+### 12.4. Rendimiento y límites del cambio
+
+La revisión no modifica el carrusel, visor, residencia de imágenes, ImageCache, cola de descargas ni instalador. Mantiene el límite de texturas del build #1036 y reutiliza los atlas existentes; no incorpora recursos de imagen, dependencias, framebuffers, desenfoque o decodificación adicional. Sí añade operaciones de dibujo y medición de texto para mejorar el teclado y los modales; su coste real en hardware debe medirse/observarse, no se garantiza un FPS concreto. El buen rendimiento reportado corresponde al build #1036.
+
+Archivos modificados en el pulido: dos fuentes UI (`full_catalog_screen.cpp`, `search_keyboard.cpp`), helper de geometría, ocho paquetes de idioma y dos pruebas. Sin cambios a JSON del catálogo, versión del cliente o Release.
+
+### 12.5. Evidencia de CI y trazabilidad del VPK
+
+| Build | Commit de código | Resultado |
+| --- | --- | --- |
+| [#1036](https://github.com/VegettoSan/PSVitaAlive/actions/runs/46571837850) | `746cac7` | Éxito; prueba física inicial favorable |
+| [#1037](https://github.com/VegettoSan/PSVitaAlive/actions/runs/46577061475) | `eb59ec1` | Cancelado; sustituido por la revisión final |
+| [#1038](https://github.com/VegettoSan/PSVitaAlive/actions/runs/46577158457) | `3df6b7f` | Éxito; 51/51 pasos |
+
+Artefacto final: [PSVitaAlive-ui-redesign-3df6b7fec702d1ec3b4aa7745d1bce3fc9d83ea2](https://github.com/VegettoSan/PSVitaAlive/actions/runs/46577158457/artifacts/15453845355), ID 15453845355; ZIP de 10373766 bytes. Contiene el VPK de prueba, entregado como `PSVitaAlive-build-1038.vpk`. No confundir el artefacto CI (temporal) con una Release pública. La compilación usa el workflow existente con VitaSDK, no un APK.
+
+Cobertura añadida: `tests/test_detail_expanded_layout.cpp` comprueba dimensiones de acción, posición antes del aviso, contención de botones en modales y separación horizontal; mantiene pruebas de 25/75 y estado del carrusel. `tests/test_ui_skin_coverage.py` verifica el uso de rectángulos compartidos, renderer de teclas y que el campo literal no utilice el parser de controles. Son pruebas geométricas y comprobaciones de fuente, no pruebas visuales ni medición de FPS.
+
+### 12.6. Checklist físico del VPK #1038
+
+- [ ] Pedir datos: texto legible, ventana y botones proporcionados, sprites X/Círculo visibles, cancelar sin enviar, toque dentro de cada botón y sin propagación al catálogo.
+- [ ] Instalar todo: título, nombre largo, instrucciones, revisión de datos y ayuda legibles; foco, X/Círculo y toque correctos. Confirmar que las fases siguientes y la advertencia de espacio siguen intactas.
+- [ ] Ficha: Triángulo Desinstalar y Cuadrado Pedir datos visibles y coherentes con estado/eligibilidad; comprobar acciones sin ejecutar borrados o solicitudes involuntarias.
+- [ ] Teclado: contraste de teclas, foco, cursor, contador, letras X/O en ambos casos, Shift, números, Más, espacio, borrar, cancelar, confirmar; mando, stick, toque y repetición de borrado táctil.
+- [ ] Probar el teclado fuera de búsqueda (formularios, rutas ZIP), texto largo, idiomas, fuentes personalizadas y escalas 50/100/150 %; comprobar que las ayudas no resulten ilegibles ni se recorten.
+- [ ] Repetir scroll, carrusel y visor del build #1036 con cola activa; comparar fluidez y, si aparecen tirones, revisar logs de UI, RAM/GPU y descargas. No publicar Release hasta aprobación física.
+
+**Estado actual:** el mantenedor está instalando el build #1038. No se han recibido todavía observaciones de esta prueba. Esta actualización es exclusivamente documental; no modifica código ni vuelve a compilar.
