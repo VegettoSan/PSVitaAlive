@@ -24,6 +24,18 @@
       "title_id": "NFSHP2002",
       "sha256": "0d86a1d4cd4c8c3b07475f699e8177e857ca221ddd3aae9353d99b364aa7e81d",
       "md5": "598d48b7a47b4a49dfe3fe87dece6f77"
+    },
+    "lotr-two-towers-vita": {
+      "version": "0.4",
+      "source_url": "https://github.com/federicopellegrino994/lotr-two-towers-vita/releases/download/v0.4/TwoTowers.vpk",
+      "archive_identifier": "psvitaalive-lotr-two-towers-vita",
+      "filename": "lotr-two-towers-vita v0.4.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-01T16:06:12+00:00",
+      "size_bytes": 9852624,
+      "title_id": "TTWR00001",
+      "sha256": "df1e43b912d711fec8c11cadedac16ea3223317ece76144217a19c3baddf45aa",
+      "md5": "fc0e5078c874f849479b556b3a5fecf5"
     }
   },
   "superseded": {
