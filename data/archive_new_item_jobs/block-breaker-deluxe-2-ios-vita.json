@@ -1,0 +1,56 @@
+{
+  "app_id": "block-breaker-deluxe-2-ios-vita",
+  "identifier": "psvitaalive-block-breaker-deluxe-2-ios-vita",
+  "source_url": "https://github.com/MetalSyntax/Block-Breaker-Deluxe-2-iOS-vita/releases/download/v0.1/bbdeluxe2.vpk",
+  "files": {
+    "block-breaker-deluxe-2-ios-vita v0.1.vpk": {
+      "size": 2396449,
+      "md5": "23b7f681b93621999737e1568e2a1e09",
+      "sha256": "447384b328cd01b05f3f2c98a685798c840b80ac8b4491d082aa69a242255062"
+    },
+    "icon0.png": {
+      "size": 9159,
+      "md5": "036482e213ff5bab8bded38a2e5e8fdd",
+      "sha256": "434e68fd29e921c294684f68e9fb850ea1f1de52ef085d383127db612c6de373"
+    },
+    "shot_01.png": {
+      "size": 161139,
+      "md5": "9e03345feff68dc2d1a369ec6699b7d3",
+      "sha256": "8340568ff2d65649fcc8342797f9b4bd7fa3ccce984c0d1fd205e3bbe3a919f2"
+    },
+    "shot_02.png": {
+      "size": 138767,
+      "md5": "655951ea0fc1dc686e85495f133970f6",
+      "sha256": "9c673f8513c7934257d4820178053f27dcbc8ab7f835f95a22cf7d0a78106977"
+    },
+    "SOURCES.txt": {
+      "size": 947,
+      "md5": "f6f6d6acc8f3c65e840fe3f266c7e04e",
+      "sha256": "bc9c4cf45912fc64cc9d89481399e722e528efc1b3ed4483582c2a932619ef36"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/block-breaker-deluxe-2-ios-vita/434e68fd29e921c294684f68e9fb850ea1f1de52ef085d383127db612c6de373.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/block-breaker-deluxe-2-ios-vita/8340568ff2d65649fcc8342797f9b4bd7fa3ccce984c0d1fd205e3bbe3a919f2.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/block-breaker-deluxe-2-ios-vita/9c673f8513c7934257d4820178053f27dcbc8ab7f835f95a22cf7d0a78106977.png": "shot_02.png"
+  },
+  "attempted": [
+    "block-breaker-deluxe-2-ios-vita v0.1.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-01T01:57:16+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "PSVBBD002",
+    "name": "Block Breaker Deluxe 2",
+    "search_title": "Block Breaker Deluxe 2",
+    "version": "0.1",
+    "repo": "MetalSyntax/Block-Breaker-Deluxe-2-iOS-vita",
+    "tag": "v0.1",
+    "asset": "bbdeluxe2.vpk",
+    "url": "https://github.com/MetalSyntax/Block-Breaker-Deluxe-2-iOS-vita/releases/download/v0.1/bbdeluxe2.vpk",
+    "size": 2396449,
+    "sha256": "447384b328cd01b05f3f2c98a685798c840b80ac8b4491d082aa69a242255062",
+    "creator": "MetalSyntax"
+  }
+}
