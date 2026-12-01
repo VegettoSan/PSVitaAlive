@@ -12,6 +12,18 @@
       "title_id": "AZAHMH4UB",
       "sha256": "ed1900af488a49e2e0baf7ca8f20e0d0eb6666077430e586d77f356b92313f7b",
       "md5": "799b65f1f231ce65bfc69748c8109bfa"
+    },
+    "air-vita": {
+      "version": "1.02",
+      "source_url": "https://github.com/hide1983/air-vita/releases/download/v1.02/AirVita.vpk",
+      "archive_identifier": "psvitaalive-air-vita",
+      "filename": "air-vita v1.02.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-01T12:22:36+00:00",
+      "size_bytes": 3550835,
+      "title_id": "AIRV00001",
+      "sha256": "ff32b0965c3491cb37dca0ddd76ee87c91ec648238e8c5888841b79dc642ac70",
+      "md5": "102a8b2dd774c58d45860d3e3cc25b6f"
     }
   },
   "superseded": {
