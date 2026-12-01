@@ -1384,6 +1384,26 @@
         "matches": [],
         "outer_sha256": "32b8cf0112b7eb16f3737f649d0b3d3417317ce9046afe3ba04c62ca9f0817a6"
       }
+    },
+    "13fc1397e664a7a6f281205a8f427cdc4a317fadbbbcc1a8731af3f05a99e5f3": {
+      "app_id": "the-drifter",
+      "title_id": "DRFT00001",
+      "asset": {
+        "repo": "xob0t/the-drifter-vita",
+        "tag": "v1.4.4",
+        "release_id": 464238939,
+        "asset_id": 815587784,
+        "name": "the-drifter-vita.zip",
+        "url": "https://github.com/xob0t/the-drifter-vita/releases/download/v1.4.4/the-drifter-vita.zip",
+        "size": 739698,
+        "updated_at": "2026-12-01T03:25:56Z",
+        "digest": "sha256:5568a282a8213eba68bd153e3235356d93245d644a0b700f5eafb1c2fbb11a92"
+      },
+      "result": {
+        "status": "NO_VPK",
+        "matches": [],
+        "outer_sha256": "5568a282a8213eba68bd153e3235356d93245d644a0b700f5eafb1c2fbb11a92"
+      }
     }
   }
 }
