@@ -10449,12 +10449,23 @@ skin::surface(skin::ui_atlas::ui_panel,x,y,w,h,PANEL);
     std::string status;
     char label[128]{};
     unsigned statusColor=TEXT;
+    const bool updateAvailable=li.state==LocalInstallState::UpdateAvailable||li.dataUpdateAvailable;
     if(job){status=queueJobLabel(*job);statusColor=ACCENT;}
     else if(installed){
-        status=li.state==LocalInstallState::InstalledUnknown
-            ?::psvitaalive::L(::psvitaalive::TextId::InstallStateInstalledUnknown)
-            :installBadgeLabel(li,label,sizeof(label));
-        statusColor=(li.state==LocalInstallState::UpdateAvailable||li.dataUpdateAvailable)?RGBA8(0xFF,0xB0,0x20,255):ACCENT;
+        // Keep the existing queue and update statuses ahead of the warning.
+        // The original cached, read-only predicate remains the sole authority.
+        if(updateAvailable){
+            status=installBadgeLabel(li,label,sizeof(label));
+            statusColor=RGBA8(0xFF,0xB0,0x20,255);
+        }else if(detailNeedsGameFilesNotice(it,installed)){
+            status=::psvitaalive::L("GAME_FILES_MISSING_NOTICE");
+            statusColor=RGBA8(0xFF,0xC1,0x55,255);
+        }else{
+            status=li.state==LocalInstallState::InstalledUnknown
+                ?::psvitaalive::L(::psvitaalive::TextId::InstallStateInstalledUnknown)
+                :installBadgeLabel(li,label,sizeof(label));
+            statusColor=ACCENT;
+        }
     }else if(!it.titleId.empty())status=::psvitaalive::L(::psvitaalive::TextId::InstallStateNotInstalled);
     if(!status.empty()){
         skin::surface(skin::ui_atlas::ui_badge,action.x,y+8,action.w,27,SURFACE2);
@@ -10474,24 +10485,9 @@ skin::surface(skin::ui_atlas::ui_panel,x,y,w,h,PANEL);
             std::string(::psvitaalive::L(::psvitaalive::TextId::RequestData));
         skin::hint(&font_,action.x+8,action.y+28,action.w-16,tint,.95f,label.c_str(),true,27);
     }
-    // Secondary action labels can also marquee and leave a tight scissor.
-    // Reassert the enclosing detail panel so the missing-Game-Files notice
-    // can never be clipped away by an unrelated header button.
+    // Restore the enclosing panel after drawing the contextual action.
     vita2d_enable_clipping();
     vita2d_set_clip_rectangle(x, y, x + w, y + h);
-    if (detailNeedsGameFilesNotice(it, installed)) {
-        // Subtle bottom strip: keeps name, author, version and buttons free.
-        const int nx = x + 12, ny = y + 103, nw = w - 24, nh = 20;
-        const unsigned warningBg = RGBA8(0x3A, 0x2A, 0x10, 255);
-        const unsigned warningFg = RGBA8(0xFF, 0xC1, 0x55, 255);
-skin::surface(skin::ui_atlas::ui_badge,nx,ny,nw,nh,warningBg);
-        drawMarqueeText(&font_, nx + 10, ny + 16, nw - 20,
-                        warningFg, 0.72f,
-                        ::psvitaalive::L("GAME_FILES_MISSING_NOTICE"), true,
-                        nx + 7, ny + 1, nx + nw - 8, ny + nh - 1);
-        vita2d_enable_clipping();
-        vita2d_set_clip_rectangle(x, y, x + w, y + h);
-    }
     // Do not rewrap paragraphs for every intermediate animated width.
     if(isTransitioning()){vita2d_disable_clipping();return;}
     drawDetailContent(it, x, y, w, h);

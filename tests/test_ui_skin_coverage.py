@@ -228,3 +228,16 @@ assert "DetailConfirmationLayout::requestSend.contains(x,y)" in source
 assert "DetailConfirmationLayout::installContinue.contains(x,y)" in source
 assert "DetailConfirmationLayout::installCancel.contains(x,y)" in source
 print("Polished confirmation geometry and literal keyboard labels OK")
+
+# Missing installed Game Files use only the existing header status; active queue and updates win.
+header=body("void FullCatalogScreen::drawDetailPanel(", "FullCatalogScreen::PrimaryAction FullCatalogScreen::primaryActionFor")
+assert header.index("if(job){status=queueJobLabel") < header.index("if(updateAvailable)") < header.index("else if(detailNeedsGameFilesNotice(it,installed))")
+assert header.count('L("GAME_FILES_MISSING_NOTICE")') == 1
+assert header.count("detailNeedsGameFilesNotice(it,installed)") == 1
+assert "li.state==LocalInstallState::UpdateAvailable||li.dataUpdateAvailable" in header
+assert "warningBg" not in header and "ny = y + 103" not in header
+assert "action.w-16,statusColor,.85f,status,true" in header
+for language in ("en","es","de","fr","it","pt-BR","pt-PT","ru"):
+    lang=(root / "assets/lang" / (language+".lang")).read_text(encoding="utf-8")
+    assert len(re.findall(r"^GAME_FILES_MISSING_NOTICE=.+$",lang,re.M)) == 1, language
+print("Game Files header status precedence and localization OK")
