@@ -36,7 +36,8 @@
   },
   "attempted": [
     "rebounce-vita Main--eb814be3ca3b78c0734c5605.vpk",
-    "icon0.png"
+    "icon0.png",
+    "shot_01.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-01T19:13:52+00:00",
