@@ -1,0 +1,50 @@
+{
+  "app_id": "dnmp-vita",
+  "identifier": "psvitaalive-dnmp-vita",
+  "source_url": "https://github.com/myname24/dnmp-vita/releases/download/V0.1/dnmp-vita-1.0-beta.vpk",
+  "files": {
+    "dnmp-vita v0.1.vpk": {
+      "size": 1134137,
+      "md5": "609f147fed058f7efecf10b3b3ce0f64",
+      "sha256": "8c7006b3105da84dd2c54a824c9f6f8735ed540a8b6163bd206556d5bd9640d1"
+    },
+    "icon0.png": {
+      "size": 12175,
+      "md5": "a8e6b8937a9e4ee30093496bec8343fd",
+      "sha256": "fa622577e2ca12df375eb4b860827479e1615b59a76f98b43483cf6579d4363d"
+    },
+    "shot_01.png": {
+      "size": 216120,
+      "md5": "d9c112ce04cc4ddafe849bdb402fe83a",
+      "sha256": "5c5b697e516f052d98718ae46eef22f492515a2a68d257bade727b5c9290a070"
+    },
+    "SOURCES.txt": {
+      "size": 654,
+      "md5": "9e6364969e94af35d90453d9f7625200",
+      "sha256": "14d6ff00b84b1f0ddcfef7e81e0dc1f08cbf22ee63bc981c9f69d14c1e066467"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dnmp-vita/fa622577e2ca12df375eb4b860827479e1615b59a76f98b43483cf6579d4363d.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dnmp-vita/5c5b697e516f052d98718ae46eef22f492515a2a68d257bade727b5c9290a070.png": "shot_01.png"
+  },
+  "attempted": [
+    "dnmp-vita v0.1.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-01T19:18:31+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "DNMPIOS01",
+    "name": "Duke Nukem: Manhattan Project",
+    "search_title": "Duke Nukem  Manhattan Project",
+    "version": "0.1",
+    "repo": "myname24/dnmp-vita",
+    "tag": "V0.1",
+    "asset": "dnmp-vita-1.0-beta.vpk",
+    "url": "https://github.com/myname24/dnmp-vita/releases/download/V0.1/dnmp-vita-1.0-beta.vpk",
+    "size": 1134137,
+    "sha256": "8c7006b3105da84dd2c54a824c9f6f8735ed540a8b6163bd206556d5bd9640d1",
+    "creator": "myname24"
+  }
+}
