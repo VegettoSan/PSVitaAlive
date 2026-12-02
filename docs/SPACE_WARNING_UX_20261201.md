@@ -12,4 +12,4 @@ Validation: build client and run existing queue/space-policy tests. On Vita: rej
 
 ## Queue rejection toast
 
-When pending downloads already reserve capacity, `QUEUE_NO_SPACE` explains that extraction needs additional space and pending downloads have space reserved. Only the localized text changes (all eight languages); the existing 5.6-second toast, font, positioning, queue admission and protections remain unchanged.
+When pending downloads already reserve capacity, `QUEUE_NO_SPACE` explains that space is needed for extraction and installation, pending downloads have space reserved, and the user can wait for them to finish or cancel one and retry. Only the localized text changes (all eight languages); the existing 5.6-second toast, font, positioning, queue admission and protections remain unchanged.
