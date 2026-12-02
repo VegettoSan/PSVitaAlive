@@ -1,0 +1,56 @@
+{
+  "app_id": "dementoforvita",
+  "identifier": "psvitaalive-dementoforvita",
+  "source_url": "https://github.com/fenixfelix/DEMENTOforVITA/releases/download/v0.1.0-beta/HauntingGround_Vita.vpk",
+  "files": {
+    "dementoforvita v0.1.0-beta.vpk": {
+      "size": 2542962,
+      "md5": "512426f45754a374902b17e1e1d7371e",
+      "sha256": "d10dc180c9c3e4c9a9791f4d3c8edc49bfc82b681263100bc9eaa7b09b3440f5"
+    },
+    "icon0.png": {
+      "size": 15673,
+      "md5": "8d80d6cfb340531c67d709b09da5ba57",
+      "sha256": "acabf1c3428298468347eabf547899d5e3c986b1c2d3f667d963554ebf4a7ac8"
+    },
+    "shot_01.png": {
+      "size": 342698,
+      "md5": "3a44cc3335be7ca5a0656e466f06b1f6",
+      "sha256": "95826366ac59a30a8261036691e31e377c3cd0c933dcfde35cc5f96dca184ae3"
+    },
+    "shot_02.png": {
+      "size": 122837,
+      "md5": "550954affaf1d088407e1dedd0c84fe8",
+      "sha256": "5a35ddf8fd8fadef2d36b115d27efeb99f311584e9fe43832c661832a1fd742d"
+    },
+    "SOURCES.txt": {
+      "size": 860,
+      "md5": "8040e924757cb4c9d206e2dfa78c0940",
+      "sha256": "b3125a54bde4cd32f84b7af7560d5efd7c3d2468f9fec16a6f7db05666dde30b"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dementoforvita/acabf1c3428298468347eabf547899d5e3c986b1c2d3f667d963554ebf4a7ac8.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dementoforvita/95826366ac59a30a8261036691e31e377c3cd0c933dcfde35cc5f96dca184ae3.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dementoforvita/5a35ddf8fd8fadef2d36b115d27efeb99f311584e9fe43832c661832a1fd742d.png": "shot_02.png"
+  },
+  "attempted": [
+    "dementoforvita v0.1.0-beta.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-02T20:31:41+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "HGRD00001",
+    "name": "Haunting Ground",
+    "search_title": "Haunting Ground",
+    "version": "0.1.0-beta",
+    "repo": "fenixfelix/DEMENTOforVITA",
+    "tag": "v0.1.0-beta",
+    "asset": "HauntingGround_Vita.vpk",
+    "url": "https://github.com/fenixfelix/DEMENTOforVITA/releases/download/v0.1.0-beta/HauntingGround_Vita.vpk",
+    "size": 2542962,
+    "sha256": "d10dc180c9c3e4c9a9791f4d3c8edc49bfc82b681263100bc9eaa7b09b3440f5",
+    "creator": "fenix"
+  }
+}
