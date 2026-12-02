@@ -16,9 +16,9 @@
   "v": "2.00",
   "vd": "2017-01-29",
   "sz": 5862988,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/blindness/19263216f7dd669e7089f107df5fea9b12ce765755894a32a4eb37e34f210287.png",
+  "ic": "https://archive.org/download/psvitaalive-blindness/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/blindness/b2b580ae328a577044ac014673c525e4fcd330c012fac7021f5aabb3eca190a5.png"
+    "https://archive.org/download/psvitaalive-blindness/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:57596879",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/Applelo/Blindness/releases/download/2.00/Blindness-Vita.vpk",
+      "u": "https://archive.org/download/psvitaalive-blindness/blindness%20v2.00.vpk",
       "rec": true
     }
   ]
