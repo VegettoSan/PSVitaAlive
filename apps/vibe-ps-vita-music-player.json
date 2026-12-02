@@ -16,9 +16,9 @@
   "v": "1.1.0",
   "vd": "2026-11-26",
   "sz": 2161064,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vibe-ps-vita-music-player/6cf582f595d6c9245b0c1d7911630b12e4a24b616cfb8cf514acb5a1e34abd72.png",
+  "ic": "https://archive.org/download/psvitaalive-vibe-ps-vita-music-player/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vibe-ps-vita-music-player/a3df04e2dfa370274a6b13e1cfc73d418ee004acc2db8089e2e671d8be5758ca.png"
+    "https://archive.org/download/psvitaalive-vibe-ps-vita-music-player/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:1462890324",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/disp06/vibe-ps-vita-music-player/releases/download/v1.1.0/vibe.vpk",
+      "u": "https://archive.org/download/psvitaalive-vibe-ps-vita-music-player/vibe-ps-vita-music-player%20v1.1.0.vpk",
       "rec": true
     }
   ]
