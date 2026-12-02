@@ -9,3 +9,7 @@ The existing installation capacity warning now explains that extraction/installa
 - No catalog, schema, download, extraction, deletion or installation policy changes.
 
 Validation: build client and run existing queue/space-policy tests. On Vita: reject first VPK/ZIP, Install All, plugin and saved ZIP; confirm missing amount; verify long translations and 50–150% font setting, controller/touch, close/open Storage, normal deletion only after confirmation, return to catalog and manual retry; ensure pending queue never exposes the new unrestricted Storage button. Runtime unknown size and ZIP recovery retain protections. Physical validation required.
+
+## Queue rejection toast
+
+When pending downloads already reserve capacity, `QUEUE_NO_SPACE` explains that extraction needs additional space and pending downloads have space reserved. Only the localized text changes (all eight languages); the existing 5.6-second toast, font, positioning, queue admission and protections remain unchanged.
