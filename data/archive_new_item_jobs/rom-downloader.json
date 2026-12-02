@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rom-downloader/9e4482ea8900b8b2c22cc4c5fcb17bd7f6ff7cf3530ca47171692b563e0a3893.png": "shot_01.png"
   },
   "attempted": [
-    "rom-downloader v1.vpk"
+    "rom-downloader v1.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-02T05:50:11+00:00",
