@@ -16,10 +16,10 @@
   "v": "0.1",
   "vd": "2026-11-30",
   "sz": 2489260,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/brain-challenge-2-ios-vita/721a435472b406be6d3022fe6989373ddc0d2beafac7cab97efd4582b8e3bcf9.png",
+  "ic": "https://archive.org/download/psvitaalive-brain-challenge-2-ios-vita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/brain-challenge-2-ios-vita/43c6ffb0e4c3e4154b372c905d8d439eee361a56f0be8e7b5069b05701599f13.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/brain-challenge-2-ios-vita/63770cb5f806f3b67f184a546ca2be01c651a09d8c9903fd24422a636f488090.png"
+    "https://archive.org/download/psvitaalive-brain-challenge-2-ios-vita/shot_01.png",
+    "https://archive.org/download/psvitaalive-brain-challenge-2-ios-vita/shot_02.png"
   ],
   "sn": "Orbit",
   "si": "gh:1478157539",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/MetalSyntax/Brain-Challenge-2-iOS-vita/releases/download/v0.1/brainchallenge2.vpk",
+      "u": "https://archive.org/download/psvitaalive-brain-challenge-2-ios-vita/brain-challenge-2-ios-vita%20v0.1.vpk",
       "rec": true
     }
   ]
