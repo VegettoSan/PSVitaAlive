@@ -16,16 +16,16 @@
   "req": "CFW (HENkaku) with taiHEN - kernel plugin self-installs on first run, reboot required",
   "sz": 177660,
   "st": "Legacy",
-  "ic": "https://github.com/Shimakaze909/lumivita/releases/download/v1/icon0.png",
+  "ic": "https://archive.org/download/psvitaalive-lumivita/icon0.png",
   "ss": [
-    "https://github.com/Shimakaze909/lumivita/releases/download/v1/shot_01.png",
-    "https://github.com/Shimakaze909/lumivita/releases/download/v1/shot_02.png"
+    "https://archive.org/download/psvitaalive-lumivita/shot_01.png",
+    "https://archive.org/download/psvitaalive-lumivita/shot_02.png"
   ],
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/Shimakaze909/lumivita/releases/download/v1/LumiVita.vpk",
+      "u": "https://archive.org/download/psvitaalive-lumivita/lumivita%20v01.01.vpk",
       "rec": true
     },
     {
