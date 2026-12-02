@@ -30,7 +30,7 @@ from scripts.archive_backup_batch import (
     git_publish, load_policy, policy_entry, now_utc, public_url, save_canonical,
 )
 from scripts.archive_backup_batch_preview import catalog_current_asset, upload_map
-from scripts.archive_media_backup import fetch_image, safe_media_url, catalog_artwork_provider
+from scripts.archive_media_backup import fetch_image, safe_media_url, catalog_artwork_provider, category_fallback_artwork
 from scripts.catalog_schema_v2 import to_v1
 from scripts.sync_release_updates import select_current_download, normalized_repo, app_repositories
 
@@ -289,7 +289,7 @@ def stage(app, item, folder, spec):
     if len(entries) > 6:
         raise Deferred("PENDING_MANUAL", "Too many screenshots")
     for prefix, url in entries:
-        if not url or url in media:
+        if not url or url in media or category_fallback_artwork(url):
             continue
         download_url = artwork_download_url(url, spec)
         if download_url is None:
@@ -365,7 +365,7 @@ def publish(root, path, raw, app, item, files, media, job):
     if not link or link["url"] != item["source_url"]:
         raise Deferred("PENDING_MANUAL", "Primary source changed")
     link["url"] = public_url(identifier, expected_filename(item))
-    if app.get("icon") in media:
+    if app.get("icon") in media and not category_fallback_artwork(app.get("icon")):
         app["icon"] = public_url(identifier, media[app["icon"]])
     app["screenshots"] = [public_url(identifier, media[u]) if u in media else u
                           for u in app.get("screenshots", [])]

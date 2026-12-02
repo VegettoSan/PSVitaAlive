@@ -79,6 +79,13 @@ def media_urls(app):
     return list(dict.fromkeys(u for u in values if isinstance(u, str) and u))
 
 
+def category_fallback_artwork(url):
+    """Canonical shared category icon; keep its RAW URL, not an Archive copy."""
+    return isinstance(url, str) and bool(re.fullmatch(
+        r"https://raw\.githubusercontent\.com/VegettoSan/PSVitaAlive/main/categories/icons/[a-z0-9-]+\.png",
+        url, re.I))
+
+
 def external_urls(app):
     result = []
     for url in media_urls(app):
@@ -90,6 +97,8 @@ def external_urls(app):
         if u.scheme not in {"http", "https"}:
             continue
         if host == "archive.org" or host.endswith(".archive.org"):
+            continue
+        if category_fallback_artwork(url):
             continue
         # Do not mirror generic PSVitaAlive fallback artwork into each item.
         if host == "raw.githubusercontent.com" and "/vegettosan/psvitaalive/" in u.path.lower():

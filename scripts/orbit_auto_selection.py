@@ -173,8 +173,6 @@ def eligible_rows(inventory, state, policy, existing, retired, diagnostics=None,
         desc = draft.get("description")
         if not isinstance(desc, str) or not desc.strip() or len(desc) > 2000:
             skip("description review"); continue
-        if not (vpk.get("artwork") or {}).get("icon"):
-            skip("native icon not yet verified"); continue
         if cat.get("state") != "suggested" or cat.get("category_id") not in policy["allowed_categories"]:
             skip("category review"); continue
         revision = cat.get("classifier_revision")
@@ -239,6 +237,14 @@ def owner_author(root, entry, result, metadata, public_bytes, retired, notice=No
     # owner and canonical profiles; it does not depend on license text.
     authors = canonical_records(root,"authors")
     matches = [a for a in authors if any(isinstance(l,dict) and str(l.get("url","")).rstrip("/").casefold()==url.casefold() for l in a.get("links",[]))]
+    # Prefer the independently verified account's own canonical profile over
+    # collaborator profiles carrying the same historical repository link.
+    if len(matches) > 1:
+        preferred = {"applelo": "appleio"}.get(handle.casefold(), slug(handle))
+        exact = [a for a in matches if a.get("id") == preferred
+                 or slug(a.get("name")) == slug(handle)]
+        require(len(exact) == 1, "Multiple author profiles for owner")
+        matches = exact
     require(len(matches)<=1, "Multiple author profiles for owner")
     retired_ids = set(retired["authors"]["ids"])
     if matches:

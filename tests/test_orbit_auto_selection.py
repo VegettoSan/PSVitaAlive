@@ -50,6 +50,13 @@ class AutomaticTests(unittest.TestCase):
             r={**self.result,field:value}
             self.assertEqual(self.rows(result=r),[])
 
+    def test_missing_native_icon_is_not_a_publication_gate(self):
+        result = copy.deepcopy(self.result)
+        result["vpk"]["artwork"] = {"icon": None}
+        self.assertEqual(len(self.rows(result=result)), 1)
+        result["vpk"]["crc_checked"] = False
+        self.assertEqual(self.rows(result=result), [])
+
     def test_recent_release_can_be_registered_for_preservation(self):
         from datetime import date
         self.assertEqual(len(self.rows(entry={**self.entry,"app_draft":{**self.entry["app_draft"],"version_date":date.today().isoformat()}})),1)
@@ -168,6 +175,23 @@ class AutomaticTests(unittest.TestCase):
             self.assertEqual(auto.owner_author(root,self.entry,self.result,meta,reader,self.retired,None),(["dev"],None))
             with self.assertRaises(ValueError):
                 auto.owner_author(root,{**self.entry,"author_profile":"https://github.com/other"},self.result,meta,reader,self.retired)
+
+    def test_prefer_verified_account_profile_without_merging_credits(self):
+        meta = {"fork": False, "owner": {"login": "dev", "id": 123, "type": "User"}}
+        profile = {"id": 123, "login": "dev", "type": "User", "html_url": "https://github.com/dev"}
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            (root/"authors").mkdir()
+            for aid, name in (("dev", "Dev"), ("collaborator", "Collaborator")):
+                (root/"authors"/(aid+".json")).write_text(json.dumps(
+                    {"id": aid, "name": name, "links": [{"url": profile["html_url"]}]}))
+            reader = lambda *a, **k: json.dumps(profile).encode()
+            self.assertEqual(auto.owner_author(root,self.entry,self.result,meta,reader,self.retired),(["dev"],None))
+            (root/"authors/dev.json").unlink()
+            (root/"authors/another.json").write_text(json.dumps(
+                {"id":"another","name":"Another","links":[{"url":profile["html_url"]}]}))
+            with self.assertRaises(ValueError):
+                auto.owner_author(root,self.entry,self.result,meta,reader,self.retired)
 
 if __name__=="__main__":
     unittest.main()
