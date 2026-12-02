@@ -9,14 +9,37 @@
   ],
   "cid": "ports",
   "sids": [
-    "racing",
-    "arcade"
+    "arcade",
+    "racing"
   ],
-  "req": "- > Disclaimer: this project contains no game assets. You must provide your own legally obtained copy of the game\n- > Game files are never distributed. You always need your own legally obtained copy of the game.",
-  "st": "Archive",
   "v": "1.1.2",
   "vd": "2026-11-13",
+  "req": "- > Disclaimer: this project contains no game assets. You must provide your own legally obtained copy of the game\n- > Game files are never distributed. You always need your own legally obtained copy of the game.",
   "sz": 1169550,
+  "st": "Archive",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/psvitaalive-raging-thunder-2-vita/raging-thunder-2-vita%20v1.1.2.vpk",
+      "rec": true
+    },
+    {
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/psvitaalive-raging-thunder-2-vita/Game%20Files%20for%20PSVA.zip",
+      "sz": 19188941,
+      "xp": "ux0:data/",
+      "ips": [
+        "ragingthunder2"
+      ]
+    },
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/MetalSyntax/Raging-Thunder-2-vita"
+    }
+  ],
   "ic": "https://archive.org/download/psvitaalive-raging-thunder-2-vita/icon0.png",
   "ss": [
     "https://archive.org/download/psvitaalive-raging-thunder-2-vita/shot_01.png",
@@ -25,18 +48,5 @@
   "sn": "Orbit",
   "si": "gh:1399248536",
   "su": "https://github.com/MetalSyntax/Raging-Thunder-2-vita",
-  "rp": "https://github.com/MetalSyntax/Raging-Thunder-2-vita/releases/tag/v1.1.2",
-  "l": [
-    {
-      "t": "Repository",
-      "n": "GitHub",
-      "u": "https://github.com/MetalSyntax/Raging-Thunder-2-vita"
-    },
-    {
-      "t": "Download",
-      "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-raging-thunder-2-vita/raging-thunder-2-vita%20v1.1.2.vpk",
-      "rec": true
-    }
-  ]
+  "rp": "https://github.com/MetalSyntax/Raging-Thunder-2-vita/releases/tag/v1.1.2"
 }

@@ -11,11 +11,34 @@
   "sids": [
     "racing"
   ],
-  "req": "- Copy libGTRacing.so to ux0:data/gtracingmotoracademyhd/.\n- Copy the entire GTRacing/ data folder (with audio, .ba4/.ba5 archives, gtracing.mp4) into ux0:data/gtracingmotoracademyhd/.\n- Copy libGTRacing.so to ux0:data/gtracingmotoracademyhd/ on your Vita.\n- This repository does not contain any copyrighted game assets, proprietary binaries, or media files. Users must provide their own\n- Game files are never distributed. You always need your own legally obtained copy of the game.",
-  "st": "Archive",
   "v": "1.1.0",
   "vd": "2026-10-18",
+  "req": "- Copy libGTRacing.so to ux0:data/gtracingmotoracademyhd/.\n- Copy the entire GTRacing/ data folder (with audio, .ba4/.ba5 archives, gtracing.mp4) into ux0:data/gtracingmotoracademyhd/.\n- Copy libGTRacing.so to ux0:data/gtracingmotoracademyhd/ on your Vita.\n- This repository does not contain any copyrighted game assets, proprietary binaries, or media files. Users must provide their own\n- Game files are never distributed. You always need your own legally obtained copy of the game.",
   "sz": 1924475,
+  "st": "Archive",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/psvitaalive-gt-racing-motor-academy-hd-vita/gt-racing-motor-academy-hd-vita%20v1.1.0.vpk",
+      "rec": true
+    },
+    {
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/psvitaalive-gt-racing-motor-academy-hd-vita/Game%20Files%20for%20PSVA.zip",
+      "sz": 257320550,
+      "xp": "ux0:data/",
+      "ips": [
+        "gtracingmotoracademyhd"
+      ]
+    },
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/MetalSyntax/GT-Racing-Motor-Academy-HD-vita"
+    }
+  ],
   "ic": "https://archive.org/download/psvitaalive-gt-racing-motor-academy-hd-vita/icon0.png",
   "ss": [
     "https://archive.org/download/psvitaalive-gt-racing-motor-academy-hd-vita/shot_01.png",
@@ -24,18 +47,5 @@
   "sn": "Orbit",
   "si": "gh:1384534027",
   "su": "https://github.com/MetalSyntax/GT-Racing-Motor-Academy-HD-vita",
-  "rp": "https://github.com/MetalSyntax/GT-Racing-Motor-Academy-HD-vita/releases/tag/v1.1.0",
-  "l": [
-    {
-      "t": "Repository",
-      "n": "GitHub",
-      "u": "https://github.com/MetalSyntax/GT-Racing-Motor-Academy-HD-vita"
-    },
-    {
-      "t": "Download",
-      "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-gt-racing-motor-academy-hd-vita/gt-racing-motor-academy-hd-vita%20v1.1.0.vpk",
-      "rec": true
-    }
-  ]
+  "rp": "https://github.com/MetalSyntax/GT-Racing-Motor-Academy-HD-vita/releases/tag/v1.1.0"
 }

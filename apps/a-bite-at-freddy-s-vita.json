@@ -14,8 +14,22 @@
   "v": "v.1.01",
   "vd": "2026-06-15",
   "req": "- Game Data Files: PC",
-  "sz": 15656987,
+  "sz": 98356429,
   "st": "Legacy",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK + Game Files",
+      "u": "https://archive.org/download/psvitaalive-a-bite-at-freddy-s-vita/ABiteAtFreddysV1.01%20%2B%20Game%20Files.vpk",
+      "sz": 98356429,
+      "rec": true
+    },
+    {
+      "t": "Repository",
+      "n": "Repository",
+      "u": "https://github.com/Rocroverss/A-Bite-at-Freddy-s-psvita"
+    }
+  ],
   "ic": "https://archive.org/download/psvitaalive-a-bite-at-freddy-s-vita/icon0.png",
   "ss": [
     "https://archive.org/download/psvitaalive-a-bite-at-freddy-s-vita/shot_01.png",
@@ -24,27 +38,9 @@
     "https://archive.org/download/psvitaalive-a-bite-at-freddy-s-vita/shot_04.png",
     "https://archive.org/download/psvitaalive-a-bite-at-freddy-s-vita/shot_05.png"
   ],
-  "l": [
-    {
-      "t": "Download",
-      "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-a-bite-at-freddy-s-vita/a-bite-at-freddy-s-vita.vpk",
-      "rec": true
-    },
-    {
-      "t": "Official Website",
-      "n": "Repository",
-      "u": "https://github.com/Rocroverss/A-Bite-at-Freddy-s-psvita"
-    },
-    {
-      "t": "Official Website",
-      "n": "Release Page",
-      "u": "https://github.com/Rocroverss/A-Bite-at-Freddy-s-psvita/releases/tag/V1.01"
-    }
-  ],
   "sn": "VitaHomebrewDB",
   "si": "1413",
   "su": "https://github.com/Rocroverss/A-Bite-at-Freddy-s-psvita",
   "rp": "https://github.com/Rocroverss/A-Bite-at-Freddy-s-psvita",
-  "ua": "2026-08-13T15:34:48.339678+00:00"
+  "ua": "2026-08-13T15:34"
 }

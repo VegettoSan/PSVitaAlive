@@ -11,11 +11,34 @@
   "sids": [
     "other"
   ],
-  "req": "- Copy the VPK to the memory card and install it with VitaShell (X).\n- Add your own game data: unpack the Clone Home jar and copy RP1, RP2 and RP3 into ux0:data/CloneHome/data/. A .jar is a zip, so any unarchiver can read it.\n- Requires a Vita on 3.60–3.74 with HENkaku/Enso.",
-  "st": "Archive",
   "v": "1.0.0",
   "vd": "2026-11-28",
+  "req": "- Copy the VPK to the memory card and install it with VitaShell (X).\n- Add your own game data: unpack the Clone Home jar and copy RP1, RP2 and RP3 into ux0:data/CloneHome/data/. A .jar is a zip, so any unarchiver can read it.\n- Requires a Vita on 3.60–3.74 with HENkaku/Enso.",
   "sz": 2686211,
+  "st": "Archive",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/psvitaalive-ratchet-clankclonevita/ratchet-clankclonevita%20ita-v1.0.0--6f4027d93a5c81f4fa31884c.vpk",
+      "rec": true
+    },
+    {
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/psvitaalive-ratchet-clankclonevita/Game%20Files%20for%20PSVA.zip",
+      "sz": 289178,
+      "xp": "ux0:data/",
+      "ips": [
+        "CloneHome"
+      ]
+    },
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/LokiDSx/Ratchet-ClankCloneVITA"
+    }
+  ],
   "ic": "https://archive.org/download/psvitaalive-ratchet-clankclonevita/icon0.png",
   "ss": [
     "https://archive.org/download/psvitaalive-ratchet-clankclonevita/shot_01.png"
@@ -23,18 +46,5 @@
   "sn": "Orbit",
   "si": "gh:1475967422",
   "su": "https://github.com/LokiDSx/Ratchet-ClankCloneVITA",
-  "rp": "https://github.com/LokiDSx/Ratchet-ClankCloneVITA/releases/tag/vita-v1.0.0",
-  "l": [
-    {
-      "t": "Repository",
-      "n": "GitHub",
-      "u": "https://github.com/LokiDSx/Ratchet-ClankCloneVITA"
-    },
-    {
-      "t": "Download",
-      "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-ratchet-clankclonevita/ratchet-clankclonevita%20ita-v1.0.0--6f4027d93a5c81f4fa31884c.vpk",
-      "rec": true
-    }
-  ]
+  "rp": "https://github.com/LokiDSx/Ratchet-ClankCloneVITA/releases/tag/vita-v1.0.0"
 }

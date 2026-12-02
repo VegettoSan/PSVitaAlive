@@ -11,11 +11,34 @@
   "sids": [
     "racing"
   ],
-  "req": "- ⚠️ This repository contains no game files. You need your own legal copy\n- On the Vita (HENkaku / Ensō, with VitaShell):\n- kubridge (https://github.com/bythos14/kubridge/releases): kubridge.skprx,\n- added to the KERNEL section of ur0:tai/config.txt\n- firmware, for example with ShaRKBR33D) in ur0:data/libshacccg.suprx\n- (or ur0:data/external/libshacccg.suprx)\n- Saves go to ux0:data/asphalt7/files/. Copy this folder to keep your\n- \"kubridge.skprx is not installed\": install kubridge and restart the Vita.",
-  "st": "Archive",
   "v": "VPK",
   "vd": "2026-11-29",
+  "req": "- ⚠️ This repository contains no game files. You need your own legal copy\n- On the Vita (HENkaku / Ensō, with VitaShell):\n- kubridge (https://github.com/bythos14/kubridge/releases): kubridge.skprx,\n- added to the KERNEL section of ur0:tai/config.txt\n- firmware, for example with ShaRKBR33D) in ur0:data/libshacccg.suprx\n- (or ur0:data/external/libshacccg.suprx)\n- Saves go to ux0:data/asphalt7/files/. Copy this folder to keep your\n- \"kubridge.skprx is not installed\": install kubridge and restart the Vita.",
   "sz": 2316335,
+  "st": "Archive",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/psvitaalive-asphalt7-android-port-for-psvita/asphalt7-android-port-for-psvita%20VPK--4f23b8dafecf9a8191049c12.vpk",
+      "rec": true
+    },
+    {
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/psvitaalive-asphalt7-android-port-for-psvita/Game%20Files%20for%20PSVA.zip",
+      "sz": 1181116006,
+      "xp": "ux0:data/",
+      "ips": [
+        "asphalt7"
+      ]
+    },
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/Giancaldo/Asphalt7---Android-Port-for-PSVita"
+    }
+  ],
   "ic": "https://archive.org/download/psvitaalive-asphalt7-android-port-for-psvita/icon0.png",
   "ss": [
     "https://archive.org/download/psvitaalive-asphalt7-android-port-for-psvita/shot_01.png",
@@ -24,18 +47,5 @@
   "sn": "Orbit",
   "si": "gh:1477076119",
   "su": "https://github.com/Giancaldo/Asphalt7---Android-Port-for-PSVita",
-  "rp": "https://github.com/Giancaldo/Asphalt7---Android-Port-for-PSVita/releases/tag/VPK",
-  "l": [
-    {
-      "t": "Repository",
-      "n": "GitHub",
-      "u": "https://github.com/Giancaldo/Asphalt7---Android-Port-for-PSVita"
-    },
-    {
-      "t": "Download",
-      "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-asphalt7-android-port-for-psvita/asphalt7-android-port-for-psvita%20VPK--4f23b8dafecf9a8191049c12.vpk",
-      "rec": true
-    }
-  ]
+  "rp": "https://github.com/Giancaldo/Asphalt7---Android-Port-for-PSVita/releases/tag/VPK"
 }

@@ -11,11 +11,34 @@
   "sids": [
     "shooter"
   ],
-  "req": "- Copy FILE0000.GLB … FILE0004.GLB from your own copy of the game (e.g. GOG) to ux0:data/Raptor/. No game files are included; you need your own copy.\n- Updating from an older version: just install the VPK. Your saves stay in ux0:data/Raptor/.\n- No game data is included. You need your own copy of Raptor (e.g. the GoG version, v1.2 or the old steam version)\n- and copy its data files to your Vita.\n- Fix: open ux0:data/Raptor/SETUP.INI and make sure the [Music] section contains this line:\n- No plugins are required. If you use many plugins, disable the ones listed under ALL in your\n- kubridge 0.3.1 or newer in ur0:tai/config.txt under KERNEL (required)\n- You need the original assets (GLB files) from Raptor Call Of The Shadows shareware or full version 1.2 or higher.",
-  "st": "Archive",
   "v": "Raptor-Vita-Port-1.5",
   "vd": "2026-11-27",
+  "req": "- Copy FILE0000.GLB … FILE0004.GLB from your own copy of the game (e.g. GOG) to ux0:data/Raptor/. No game files are included; you need your own copy.\n- Updating from an older version: just install the VPK. Your saves stay in ux0:data/Raptor/.\n- No game data is included. You need your own copy of Raptor (e.g. the GoG version, v1.2 or the old steam version)\n- and copy its data files to your Vita.\n- Fix: open ux0:data/Raptor/SETUP.INI and make sure the [Music] section contains this line:\n- No plugins are required. If you use many plugins, disable the ones listed under ALL in your\n- kubridge 0.3.1 or newer in ur0:tai/config.txt under KERNEL (required)\n- You need the original assets (GLB files) from Raptor Call Of The Shadows shareware or full version 1.2 or higher.",
   "sz": 1919053,
+  "st": "Archive",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/psvitaalive-raptor-vita-port/raptor-vita-port%20Raptor-Vita-Port-1.5--caf80c71c1eca42d4e56616a.vpk",
+      "rec": true
+    },
+    {
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/psvitaalive-raptor-vita-port/Game%20Files%20for%20PSVA.zip",
+      "sz": 11429478,
+      "xp": "ux0:data/",
+      "ips": [
+        "Raptor"
+      ]
+    },
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/Paxrisen/Raptor-Vita-Port"
+    }
+  ],
   "ic": "https://archive.org/download/psvitaalive-raptor-vita-port/icon0.png",
   "ss": [
     "https://archive.org/download/psvitaalive-raptor-vita-port/shot_01.png",
@@ -24,18 +47,5 @@
   "sn": "Orbit",
   "si": "gh:1455772587",
   "su": "https://github.com/Paxrisen/Raptor-Vita-Port",
-  "rp": "https://github.com/Paxrisen/Raptor-Vita-Port/releases/tag/Raptor-Vita-Port-1.5",
-  "l": [
-    {
-      "t": "Repository",
-      "n": "GitHub",
-      "u": "https://github.com/Paxrisen/Raptor-Vita-Port"
-    },
-    {
-      "t": "Download",
-      "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-raptor-vita-port/raptor-vita-port%20Raptor-Vita-Port-1.5--caf80c71c1eca42d4e56616a.vpk",
-      "rec": true
-    }
-  ]
+  "rp": "https://github.com/Paxrisen/Raptor-Vita-Port/releases/tag/Raptor-Vita-Port-1.5"
 }
