@@ -1,0 +1,37 @@
+{
+  "app_id": "naruto-storm2-vita",
+  "identifier": "psvitaalive-naruto-storm2-vita",
+  "source_url": "https://github.com/Kruvyy/naruto-storm2-vita/releases/download/storm2vita/storm2_vita.vpk",
+  "files": {
+    "naruto-storm2-vita storm2vita--aaad3772b2c489d3a88777ed.vpk": {
+      "size": 18867969,
+      "md5": "d1a982afe5a1a8c39799143e61d5c903",
+      "sha256": "dd9ef64fadadf1e4a4c6982455039ab7dadf101c21002ac53c60708170a32a4f"
+    },
+    "SOURCES.txt": {
+      "size": 345,
+      "md5": "c43e72deeff30c9f7ecb932af180c3a8",
+      "sha256": "a9711c669e53897c44b0dca8628737c29b511acfaf0cae2dc88869c541d730ec"
+    }
+  },
+  "media": {},
+  "attempted": [
+    "naruto-storm2-vita storm2vita--aaad3772b2c489d3a88777ed.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-02T06:09:01+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "RXGT00006",
+    "name": "Storm 2 (headless)",
+    "search_title": "Storm 2 (headless)",
+    "version": "storm2vita",
+    "repo": "Kruvyy/naruto-storm2-vita",
+    "tag": "storm2vita",
+    "asset": "storm2_vita.vpk",
+    "url": "https://github.com/Kruvyy/naruto-storm2-vita/releases/download/storm2vita/storm2_vita.vpk",
+    "size": 18867969,
+    "sha256": "dd9ef64fadadf1e4a4c6982455039ab7dadf101c21002ac53c60708170a32a4f",
+    "creator": "Kruvyy"
+  }
+}
