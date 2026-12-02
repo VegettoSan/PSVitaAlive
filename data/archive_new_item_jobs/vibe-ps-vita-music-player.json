@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vibe-ps-vita-music-player/a3df04e2dfa370274a6b13e1cfc73d418ee004acc2db8089e2e671d8be5758ca.png": "shot_01.png"
   },
   "attempted": [
-    "vibe-ps-vita-music-player v1.1.0.vpk"
+    "vibe-ps-vita-music-player v1.1.0.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-02T20:41:30+00:00",
