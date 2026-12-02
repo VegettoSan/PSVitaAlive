@@ -24,6 +24,18 @@
       "title_id": "MHRE00001",
       "sha256": "14b0421bd30d34a32af889e0aa47c77ba6b0da4fe24e2bfb815c2cea9acb1c2d",
       "md5": "d7f4b2c040723b66c35bec7983a4fe8e"
+    },
+    "mario-strikers-charged": {
+      "version": "2.0.2",
+      "source_url": "https://github.com/CBOC-Vita-Lab/strikers-charged-vita/releases/download/v2.0.2/Strikers-Charged-Vita.vpk",
+      "archive_identifier": "mario-strikers-charged-ps-vita",
+      "filename": "mario-strikers-charged v2.0.2.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-02T11:35:45+00:00",
+      "size_bytes": 7413563,
+      "title_id": "MSCN00003",
+      "sha256": "7007a0133ddd89532a5457a75560568c1873378f4ae12c8a6c560f73a36683d5",
+      "md5": "b62c43c31d4eebb0eebb7ddcb15036fd"
     }
   },
   "superseded": {
