@@ -1,0 +1,40 @@
+{
+  "id": "srb2-vita",
+  "tid": "SRBV00001",
+  "n": "Sonic Robo Blast 2",
+  "d": "PlayStation Vita port of Sonic Robo Blast 2 (v2.2.15) with hardware rendering via vitaGL",
+  "ld": "This is a port of Sonic Robo Blast 2 v2.2.15 to the PlayStation Vita. It uses SRB2's own OpenGL renderer running on top of vitaGL. Menus, levels, saves, music and sound all work on real hardware, and most of the effort went into getting it to run at a playable frame rate.",
+  "aids": [
+    "kiddrwxssj"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- Built-in benchmark: put a benchmark.txt in ux0:data/srb2 and the game tours the levels and writes the results. See the README.\n- Install srb2.vpk with VitaShell over the previous version. Game data and saves in ux0:data/srb2 stay as they are. You still need libshacccg.suprx in ur0:data/.",
+  "st": "Archive",
+  "v": "0.5.1-preview",
+  "vd": "2026-11-16",
+  "sz": 7508011,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/srb2-vita/47f0501b08fd2a91a54a8be03ecf312701bbde1d4d34d653deb906c074c8e31d.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/srb2-vita/35b7419ee15db3520a636a6eab81dc11e13b0ea130b8e12e589c320861544d6c.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1414759889",
+  "su": "https://github.com/KiddRwxSsj/srb2-vita",
+  "rp": "https://github.com/KiddRwxSsj/srb2-vita/releases/tag/0.5.1",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/KiddRwxSsj/srb2-vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/KiddRwxSsj/srb2-vita/releases/download/0.5.1/srb2.vpk",
+      "rec": true
+    }
+  ]
+}

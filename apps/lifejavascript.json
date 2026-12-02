@@ -1,0 +1,41 @@
+{
+  "id": "lifejavascript",
+  "tid": "LIFEDUKJS",
+  "n": "Duktape LifeJS",
+  "d": "JavaScript interpreter for the PS Vita with Duktape",
+  "ld": "A native JavaScript interpreter for the PS Vita running with Duktape.",
+  "aids": [
+    "harommel-rabbid"
+  ],
+  "cid": "development",
+  "sids": [
+    "interpreter",
+    "lua"
+  ],
+  "req": "- no data",
+  "st": "Legacy",
+  "v": "08-06-2025 (pre-release)",
+  "vd": "2025-06-08",
+  "sz": 248997,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/development.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/development.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:998434280",
+  "su": "https://github.com/HarommelRabbid/LifeJavaScript",
+  "rp": "https://github.com/HarommelRabbid/LifeJavaScript/releases/tag/08-06-2025",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/HarommelRabbid/LifeJavaScript"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/HarommelRabbid/LifeJavaScript/releases/download/08-06-2025/lifejs.vpk",
+      "rec": true
+    }
+  ]
+}
