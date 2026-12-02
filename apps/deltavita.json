@@ -16,10 +16,10 @@
   "v": "0.1.0-beta",
   "vd": "2026-11-25",
   "sz": 12528166,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/deltavita/216cf6fd675167bd1406411152b4e3c119d7cb911923a4da6d5c50706095a9c5.png",
+  "ic": "https://archive.org/download/psvitaalive-deltavita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/deltavita/e0e08482a2bf970da9bcf84fca284d393b559aabe150dfc3648ac001fb7ac6cf.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/deltavita/bf6d5850c63efc952bec10cbc02f54d22519550e82cc7ca80d5947db447fd9d9.png"
+    "https://archive.org/download/psvitaalive-deltavita/shot_01.png",
+    "https://archive.org/download/psvitaalive-deltavita/shot_02.png"
   ],
   "sn": "Orbit",
   "si": "gh:1472233608",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/MetalSyntax/DeltaVita/releases/download/v0.1.0-beta/DeltaVita-0.1.0-beta.vpk",
+      "u": "https://archive.org/download/psvitaalive-deltavita/deltavita%20v0.1.0-beta.vpk",
       "rec": true
     }
   ]
