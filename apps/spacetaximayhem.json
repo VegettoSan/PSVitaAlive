@@ -16,9 +16,9 @@
   "v": "1.6.0",
   "vd": "2026-11-21",
   "sz": 3344659,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/spacetaximayhem/471b841fb467e3191abc5b6bfe0e526134c882e11d0d481a4c9eca248a642ca1.png",
+  "ic": "https://archive.org/download/psvitaalive-spacetaximayhem/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/spacetaximayhem/1094b7aaecc5850315e153decd09374f4500e5e499aa9861a9e18be9a3c7bb22.png"
+    "https://archive.org/download/psvitaalive-spacetaximayhem/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:1440212451",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/rsn8887/SpaceTaxiMayhem/releases/download/v1.6.0/SpaceTaxiMayhem-1.6.0-Vita.vpk",
+      "u": "https://archive.org/download/psvitaalive-spacetaximayhem/spacetaximayhem%20v1.6.0.vpk",
       "rec": true
     }
   ]
