@@ -1,0 +1,56 @@
+{
+  "app_id": "deathsmiles-vita",
+  "identifier": "psvitaalive-deathsmiles-vita",
+  "source_url": "https://github.com/nahucirujano/deathsmiles-vita/releases/download/v1.0/Deathsmiles_1.0.vpk",
+  "files": {
+    "deathsmiles-vita v1.0.vpk": {
+      "size": 10408317,
+      "md5": "b872876146c2ee1749dbd9758c0d7171",
+      "sha256": "bf331dcb627679585a0c046b6915900557bd7d2ff394d37a03d06fbffbce1784"
+    },
+    "icon0.png": {
+      "size": 12759,
+      "md5": "3ae060e329419029a546103d4b1633de",
+      "sha256": "bd7db2ef1477f756dba5bf0e05b31025c597b034816373923eb402184986f1d8"
+    },
+    "shot_01.png": {
+      "size": 284640,
+      "md5": "99582df4127c406e9525a0a66fe8610d",
+      "sha256": "a65097860b6be74186c0c9fdcbc34e77f849cac4cfecd0b8d9d0f234b92e2873"
+    },
+    "shot_02.png": {
+      "size": 221171,
+      "md5": "c5abf04782642870aaca6d25fd2c20b1",
+      "sha256": "b8c08d4c9725a31d92832b861c3a2ea826776185fd596d8a88a5ab4c05c980bd"
+    },
+    "SOURCES.txt": {
+      "size": 856,
+      "md5": "78831c9e95ab2730167932eb291d4ff1",
+      "sha256": "81bb027bb7dc2e7abc02e5b4d75ca7d3449123d0c366d0dd9f3ad8c90908abde"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/deathsmiles-vita/bd7db2ef1477f756dba5bf0e05b31025c597b034816373923eb402184986f1d8.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/deathsmiles-vita/a65097860b6be74186c0c9fdcbc34e77f849cac4cfecd0b8d9d0f234b92e2873.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/deathsmiles-vita/b8c08d4c9725a31d92832b861c3a2ea826776185fd596d8a88a5ab4c05c980bd.png": "shot_02.png"
+  },
+  "attempted": [
+    "deathsmiles-vita v1.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-02T06:04:22+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "DSMS00001",
+    "name": "Deathsmiles",
+    "search_title": "Deathsmiles",
+    "version": "1.0",
+    "repo": "nahucirujano/deathsmiles-vita",
+    "tag": "v1.0",
+    "asset": "Deathsmiles_1.0.vpk",
+    "url": "https://github.com/nahucirujano/deathsmiles-vita/releases/download/v1.0/Deathsmiles_1.0.vpk",
+    "size": 10408317,
+    "sha256": "bf331dcb627679585a0c046b6915900557bd7d2ff394d37a03d06fbffbce1784",
+    "creator": "nahucirujano"
+  }
+}
