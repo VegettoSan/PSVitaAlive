@@ -43,8 +43,12 @@
       "u": "https://github.com/Botarguirix/ValdisStoryVita"
     }
   ],
-  "ic": "https://archive.org/download/valdis-story-psvita/icon0.png",
+  "ic": "https://raw.githubusercontent.com/Botarguirix/ValdisStoryVita/main/docs/arte/icon0.png",
   "ss": [
-    "https://archive.org/download/valdis-story-psvita/shot0.png"
+    "https://raw.githubusercontent.com/Botarguirix/ValdisStoryVita/main/docs/arte/image-1796183200178.jpg",
+    "https://raw.githubusercontent.com/Botarguirix/ValdisStoryVita/main/docs/arte/image-1796183133216.jpg",
+    "https://raw.githubusercontent.com/Botarguirix/ValdisStoryVita/main/docs/arte/bg.png",
+    "https://raw.githubusercontent.com/Botarguirix/ValdisStoryVita/main/docs/arte/image-1796183147896.jpg",
+    "https://raw.githubusercontent.com/Botarguirix/ValdisStoryVita/main/docs/arte/image-1796183192023.jpg"
   ]
 }
