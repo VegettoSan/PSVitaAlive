@@ -1,0 +1,37 @@
+{
+  "app_id": "aniwatch-vita",
+  "identifier": "psvitaalive-aniwatch-vita",
+  "source_url": "https://github.com/sadports102/aniwatch-vita/releases/download/V0.1.0/aniwatch.vpk",
+  "files": {
+    "aniwatch-vita v0.1.0.vpk": {
+      "size": 3503231,
+      "md5": "47f22637af67cafe7d9c803ab36c65fc",
+      "sha256": "1809c62b2ca36a76c111a540593f0aee0f499b64a4905a9034911cf017e2b724"
+    },
+    "SOURCES.txt": {
+      "size": 325,
+      "md5": "6887b15d215b8c14652c88ee1d0bbac3",
+      "sha256": "c8db30f1c04b540f46042bab93618fa59c02025322911166ec1985ee1bf2660a"
+    }
+  },
+  "media": {},
+  "attempted": [
+    "aniwatch-vita v0.1.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-02T04:50:49+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "AVWA00001",
+    "name": "aniwatch",
+    "search_title": "aniwatch",
+    "version": "0.1.0",
+    "repo": "sadports102/aniwatch-vita",
+    "tag": "V0.1.0",
+    "asset": "aniwatch.vpk",
+    "url": "https://github.com/sadports102/aniwatch-vita/releases/download/V0.1.0/aniwatch.vpk",
+    "size": 3503231,
+    "sha256": "1809c62b2ca36a76c111a540593f0aee0f499b64a4905a9034911cf017e2b724",
+    "creator": "sadports102"
+  }
+}
