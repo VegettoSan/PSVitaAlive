@@ -16,7 +16,8 @@
   },
   "media": {},
   "attempted": [
-    "baltrogue-engine v1.0.0.vpk"
+    "baltrogue-engine v1.0.0.vpk",
+    "SOURCES.txt"
   ],
   "status": "CREATING",
   "created_at": "2026-12-02T04:51:57+00:00",
