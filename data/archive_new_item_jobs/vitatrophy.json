@@ -1,0 +1,44 @@
+{
+  "app_id": "vitatrophy",
+  "identifier": "psvitaalive-vitatrophy",
+  "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.2.0/VitaTrophy.vpk",
+  "files": {
+    "vitatrophy v0.2.0.vpk": {
+      "size": 2221896,
+      "md5": "fe240b2b79f70ee4c78ee808118d4780",
+      "sha256": "c8a3f7d070d099edf410f0a0fdde3d61accaeb3507d0481565a90bf240892a77"
+    },
+    "icon0.png": {
+      "size": 1448,
+      "md5": "0f219439544e87ac2fbc519d24fcf749",
+      "sha256": "c5ffa583f3d74ca53dd79f68b6544e78fc170169607bd6d6d0b64f87a6a61b61"
+    },
+    "SOURCES.txt": {
+      "size": 493,
+      "md5": "5d023558f351c4a8c1b20d129d77caa0",
+      "sha256": "745f410861e9ac11b955510eada3e6f0a30281ec92d4bdd6a70b54d46cff63e0"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitatrophy/c5ffa583f3d74ca53dd79f68b6544e78fc170169607bd6d6d0b64f87a6a61b61.png": "icon0.png"
+  },
+  "attempted": [
+    "vitatrophy v0.2.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-02T20:11:05+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "VTRP00001",
+    "name": "VitaTrophy",
+    "search_title": "VitaTrophy",
+    "version": "0.2.0",
+    "repo": "mgdldev-droid/VitaTrophy",
+    "tag": "v0.2.0",
+    "asset": "VitaTrophy.vpk",
+    "url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.2.0/VitaTrophy.vpk",
+    "size": 2221896,
+    "sha256": "c8a3f7d070d099edf410f0a0fdde3d61accaeb3507d0481565a90bf240892a77",
+    "creator": "Catchuru Preto"
+  }
+}
