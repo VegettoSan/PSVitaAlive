@@ -1,0 +1,50 @@
+{
+  "app_id": "brewstorevita",
+  "identifier": "psvitaalive-brewstorevita",
+  "source_url": "https://github.com/theheroGAC/BrewStoreVita/releases/download/1.02/BrewStoreVita.vpk",
+  "files": {
+    "brewstorevita v1.02.vpk": {
+      "size": 3762684,
+      "md5": "fc27a87e217796901f5c26e3af7c4342",
+      "sha256": "837e8945018b7a66cd2fc93a5298d5b41fc980dcba4cf234cea7feb636632247"
+    },
+    "icon0.png": {
+      "size": 3539,
+      "md5": "15ecd3ba8ecde39563e6d6b1d8ddbc26",
+      "sha256": "5937d1de08d7dc9194c9383a0c6eadfdfd3098ed371febf1a636df1a0f3ef245"
+    },
+    "shot_01.png": {
+      "size": 28662,
+      "md5": "ce14577d37fa23411f869301c0c95dd3",
+      "sha256": "528b2f78a50f41f09098c2802f7f401646d0375fcb5a4f5fd29e916019fe8913"
+    },
+    "SOURCES.txt": {
+      "size": 657,
+      "md5": "a0be67997e379e5e1a2269b072eb895f",
+      "sha256": "b7f10fdb9ef64cf9aeeeca750f346c9bbfbd4209eaf3803b5928853a9297e20f"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/brewstorevita/5937d1de08d7dc9194c9383a0c6eadfdfd3098ed371febf1a636df1a0f3ef245.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/brewstorevita/528b2f78a50f41f09098c2802f7f401646d0375fcb5a4f5fd29e916019fe8913.png": "shot_01.png"
+  },
+  "attempted": [
+    "brewstorevita v1.02.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-02T20:12:50+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "BREWSVITA",
+    "name": "BrewStore",
+    "search_title": "BrewStore",
+    "version": "1.02",
+    "repo": "theheroGAC/BrewStoreVita",
+    "tag": "1.02",
+    "asset": "BrewStoreVita.vpk",
+    "url": "https://github.com/theheroGAC/BrewStoreVita/releases/download/1.02/BrewStoreVita.vpk",
+    "size": 3762684,
+    "sha256": "837e8945018b7a66cd2fc93a5298d5b41fc980dcba4cf234cea7feb636632247",
+    "creator": "theheroGAC"
+  }
+}
