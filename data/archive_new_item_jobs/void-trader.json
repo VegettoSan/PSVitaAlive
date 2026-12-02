@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/void-trader/c81a7989e2422103e491a219907bed20f823dec2aa331f4ddf0b1aecf2237eb7.png": "shot_01.png"
   },
   "attempted": [
-    "void-trader v1.8.1.vpk"
+    "void-trader v1.8.1.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-02T20:46:31+00:00",
