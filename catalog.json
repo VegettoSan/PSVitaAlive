@@ -329,6 +329,88 @@
     ]
   },
   {
+    "id": "brain-challenge-2-ios-vita",
+    "tid": "PSVBRC002",
+    "n": "Brain Challenge 2",
+    "d": "iOS to PSVita port of Brain Challenge 2",
+    "ld": "Brain Challenge 2 · PS Vita Port",
+    "aids": [
+      "metalsyntax"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- PS Vita on Custom Firmware (Enso 3.60 / 3.65 recommended), kubridge.skprx enabled under KERNEL in ur0:tai/config.txt, and libshacccg.suprx in ur0:data/ (extracted with ShaRKBR33D).\n- Game files: a legally obtained, decrypted Brain Challenge 2: Think Again! v1.0.7 iOS .ipa (cryptid 0). With Python 3 and ffmpeg, clone the repository, extract Payload/BrainChallenge2.app/, link it as game_app in the repo root, and run:\n- Copy ux0_data/brainchallenge2/ to ux0:data/brainchallenge2/ on your PS Vita (or run python3 -I tools/deploy_data.py over VitaShell FTP).\n- Copy to the Vita (ux0:data/brainchallenge2/):\n- This software does NOT contain original game code, binaries, copyrighted graphics, or game assets. The authors do not promote or condone piracy in any way. To play, you must provide your own legally obtained, decrypted copy of the iOS .ipa.\n- Game files are never distributed. You always need your own legally obtained copy of the game.",
+    "st": "Archive",
+    "v": "0.1",
+    "vd": "2026-11-30",
+    "sz": 2489260,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/brain-challenge-2-ios-vita/721a435472b406be6d3022fe6989373ddc0d2beafac7cab97efd4582b8e3bcf9.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/brain-challenge-2-ios-vita/43c6ffb0e4c3e4154b372c905d8d439eee361a56f0be8e7b5069b05701599f13.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/brain-challenge-2-ios-vita/63770cb5f806f3b67f184a546ca2be01c651a09d8c9903fd24422a636f488090.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1478157539",
+    "su": "https://github.com/MetalSyntax/Brain-Challenge-2-iOS-vita",
+    "rp": "https://github.com/MetalSyntax/Brain-Challenge-2-iOS-vita/releases/tag/v0.1",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/MetalSyntax/Brain-Challenge-2-iOS-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/MetalSyntax/Brain-Challenge-2-iOS-vita/releases/download/v0.1/brainchallenge2.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "brain-challenge-ios-vita",
+    "tid": "PSVBRC001",
+    "n": "Brain Challenge",
+    "d": "iOS to PSVita port of Brain Challenge",
+    "ld": "Brain Challenge · PS Vita Port",
+    "aids": [
+      "metalsyntax"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- Enso 3.60 / 3.65, kubridge (ur0:tai/kubridge.skprx under KERNEL in ur0:tai/config.txt), and libshacccg.suprx in ur0:data/.\n- Game files: a decrypted Brain Challenge 1.6.1 IPA (cryptid 0). With Python 3 and ffmpeg (for music), clone the repository, extract Payload/BrainChallenge.app/, link it as game_app, and run:\n- Copy ux0_data/brainchallenge/ to ux0:data/brainchallenge/ on the Vita (game_app/, rebase.bin, binds.bin, nib.txt, nibs/, controls.txt).\n- Copy to the Vita (ux0:data/brainchallenge/):\n- This software does NOT contain original game code, binaries, copyrighted graphics, or game assets. The authors do not promote or condone piracy in any way. To play, you must provide your own legally obtained, decrypted copy of the iOS .ipa.\n- Game files are never distributed. You always need your own legally obtained copy of the game.",
+    "st": "Archive",
+    "v": "0.1",
+    "vd": "2026-11-30",
+    "sz": 2345901,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/brain-challenge-ios-vita/d894ee73466cde63346755823e6b47f72e60155008c9bd816ca9f13f7fcecb97.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/brain-challenge-ios-vita/1307c712e86bc21a2bb01d3c5adf960fcc4daaf434fb4b224d073296b493ef0d.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/brain-challenge-ios-vita/d5a29fd85e14b62b8a54a55127649b8525dbcaff0da6a9b37b0106aeb1defbe8.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1478157279",
+    "su": "https://github.com/MetalSyntax/Brain-Challenge-iOS-vita",
+    "rp": "https://github.com/MetalSyntax/Brain-Challenge-iOS-vita/releases/tag/v0.1",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/MetalSyntax/Brain-Challenge-iOS-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/MetalSyntax/Brain-Challenge-iOS-vita/releases/download/v0.1/brainchallenge.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "fnaf2-ps-vita",
     "tid": "FNAF20002",
     "n": "Five Nights at Freddy's 2",
@@ -680,6 +762,47 @@
     ]
   },
   {
+    "id": "soundshaper",
+    "tid": "SSHP00001",
+    "n": "SoundShaper",
+    "d": "Mod engine for the VITA and PS3 versions of Sound Shapes!",
+    "ld": "Mods for Sound Shapes on the PS Vita and the PS3, installed with rePatch on the Vita and r3patch on the PS3.",
+    "aids": [
+      "nyirsh"
+    ],
+    "cid": "modding",
+    "sids": [
+      "mods"
+    ],
+    "req": "- A downloaded mod goes into ux0:data/soundshaper/, in the folder of the mod that has its id already (which it replaces), or else in a folder named after its id. Each download is checked against the size and SHA-256 the server gives it, and replaces the old folder only once it is unpacked whole. The mod is then chosen in your list, with what it needs, so START installs it.",
+    "st": "Archive",
+    "v": "1.60",
+    "vd": "2026-11-30",
+    "sz": 546964,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/soundshaper/1f99a46f4d227c8c0898b1e32b7338a20e5c20845cc8287e20e91d2cf1c27e93.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/soundshaper/9190bba437b3d8d20ba083976af6415052e88a7343c704a86fc7184fe1629458.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/soundshaper/59dc27eee687afe6d25a030ccccb9df46d395c5b3f35b629932e964afc5dd150.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1478544341",
+    "su": "https://github.com/nyirsh/soundshaper",
+    "rp": "https://github.com/nyirsh/soundshaper/releases/tag/1.60",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/nyirsh/soundshaper"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/nyirsh/soundshaper/releases/download/1.60/soundshaper.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "valdis-story-psvita",
     "tid": "VALDIS001",
     "n": "Valdis Story PSVITA",
@@ -916,6 +1039,46 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://github.com/joyrider3774/blips_embedded/releases/download/v1.0/Vita_Blips.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "blockdude-embedded",
+    "tid": "JOYR00003",
+    "n": "Blockdude",
+    "d": "Blokdude is a remake of the well known TI Caluculator game from Brandon Sterner as well as the blockman game from Soleau Software for embedded systems, consoles and handhelds",
+    "ld": "Blokdude is a remake of the well known TI Caluculator game from Brandon Sterner as well as the blockman game from Soleau Software. This version of the game is based on the GP2X port of blockdude i made over a decade ago.",
+    "aids": [
+      "joyrider3774"
+    ],
+    "cid": "games",
+    "sids": [
+      "puzzle"
+    ],
+    "req": "- no data",
+    "st": "Archive",
+    "v": "1.0",
+    "vd": "2026-11-29",
+    "sz": 136043,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/games.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/games.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1372456387",
+    "su": "https://github.com/joyrider3774/blockdude_embedded",
+    "rp": "https://github.com/joyrider3774/blockdude_embedded/releases/tag/v1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/joyrider3774/blockdude_embedded"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/joyrider3774/blockdude_embedded/releases/download/v1.0/Vita_Blockdude.vpk",
         "rec": true
       }
     ]
@@ -2536,6 +2699,47 @@
     ]
   },
   {
+    "id": "deathsmiles-vita",
+    "tid": "DSMS00001",
+    "n": "Deathsmiles",
+    "d": "An unofficial PlayStation Vita port of iOS \"Deathsmiles\" (CAVE).",
+    "ld": "An unofficial PlayStation Vita port of iOS **Deathsmiles** (CAVE, version 1.0.9).",
+    "aids": [
+      "nahucirujano"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- Plugins: kubridge.skprx and libshacccg.suprx must be installed.\n- Game files: No copyrighted game assets are included. You must provide the decrypted contents of deathsmiles.app/ from your own copy of Deathsmiles 1.0.9 for iOS (.ipa) and place them in ux0:data/deathsmiles/app/.\n- The port runs the original iOS game code on the Vita through a custom loader that recreates the parts of iOS the game needs. It runs at a locked 60 FPS on a stock Vita, without overclocking or plugins. You get physical button controls with three control layouts, custom side bezels and a full LiveArea manual.\n- This project contains no game files. You need your own copy of the iOS game.\n- A PlayStation Vita or PlayStation TV with HENkaku / h-encore / Ensō. Tested on PCH-2000 and PCH-1000, both on firmware 3.60 with Ensō.\n- kubridge installed (ur0:tai/kubridge.skprx listed under KERNEL in ur0:tai/config.txt).\n- libshacccg.suprx extracted to ur0:data/ (required by vitaGL).\n- Copy the game data. Copy the whole contents of deathsmiles.app/ to ux0:data/deathsmiles/app/ on your Vita (for example with VitaShell over USB or FTP).\n- The bezels are included in the VPK. To use your own artwork, place a PNG with the same name in ux0:data/deathsmiles/; it takes priority over the built-in one.\n- Save data. Saves are written atomically, with a backup copy, to ux0:data/deathsmiles/Documents/.",
+    "st": "Archive",
+    "v": "1.0",
+    "vd": "2026-11-25",
+    "sz": 10408317,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/deathsmiles-vita/bd7db2ef1477f756dba5bf0e05b31025c597b034816373923eb402184986f1d8.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/deathsmiles-vita/a65097860b6be74186c0c9fdcbc34e77f849cac4cfecd0b8d9d0f234b92e2873.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/deathsmiles-vita/b8c08d4c9725a31d92832b861c3a2ea826776185fd596d8a88a5ab4c05c980bd.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1469647879",
+    "su": "https://github.com/nahucirujano/deathsmiles-vita",
+    "rp": "https://github.com/nahucirujano/deathsmiles-vita/releases/tag/v1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/nahucirujano/deathsmiles-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/nahucirujano/deathsmiles-vita/releases/download/v1.0/Deathsmiles_1.0.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "gits-sac-first-assault",
     "tid": "GITS00001",
     "n": "GITS: SAC First Assault",
@@ -3900,6 +4104,46 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://github.com/sadports102/aniwatch-vita/releases/download/V0.1.0/aniwatch.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "rise-of-the-half-moon-vita",
+    "tid": "RHMOON001",
+    "n": "Rise of the Half Moon",
+    "d": "Port of the Google Doodles \"Rise of the Half Moon\" to the PSVita & PC",
+    "ld": "original source code; the graphics, sounds, video, and text are the original assets, downloaded by the app itself.",
+    "aids": [
+      "mdashk"
+    ],
+    "cid": "ports",
+    "sids": [
+      "game-collection"
+    ],
+    "req": "- On first launch, click Download / update games (an internet connection is only required this once).\n- Create a ux0:/data/rise_half_moon/debug.txt file containing any of the following keywords to enable the corresponding options:",
+    "st": "Archive",
+    "v": "1.10",
+    "vd": "2026-11-21",
+    "sz": 3238987,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rise-of-the-half-moon-vita/905319f6950c62a90056f81285bad1351cd553774c827b870ea556a7e88101ae.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rise-of-the-half-moon-vita/bfba352e9a4a96e3857a67d9ee57f509e9327430670afa4b4d32a9e587c3c4e5.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1466688444",
+    "su": "https://github.com/MDashK/Rise-of-the-half-moon-vita",
+    "rp": "https://github.com/MDashK/Rise-of-the-half-moon-vita/releases/tag/v1.10",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/MDashK/Rise-of-the-half-moon-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/MDashK/Rise-of-the-half-moon-vita/releases/download/v1.10/RiseHalfMoon-PSVita-v1.10.vpk",
         "rec": true
       }
     ]
@@ -6705,6 +6949,46 @@
       "https://archive.org/download/vampire-survivors-ps-vita-port/shot1.png",
       "https://archive.org/download/vampire-survivors-ps-vita-port/shot2.png",
       "https://archive.org/download/vampire-survivors-ps-vita-port/shot3.png"
+    ]
+  },
+  {
+    "id": "naruto-storm2-vita",
+    "tid": "RXGT00006",
+    "n": "Storm 2 (headless)",
+    "d": "Port of **Naruto Shippuden: Ultimate Ninja Storm 2** (Xbox 360 version) to **PlayStation Vita** / **PS TV** via **HENkaku** / **Vita3K**.",
+    "ld": "Port of **Naruto Shippuden: Ultimate Ninja Storm 2** (Xbox 360 version) to **PlayStation Vita** / **PS TV** via **HENkaku** / **Vita3K**.",
+    "aids": [
+      "kruvyy"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- The original game assets are not included — you must own a legal copy of the game.\n- Original game assets (extracted from Xbox 360 version)",
+    "st": "Archive",
+    "v": "storm2vita",
+    "vd": "2026-11-13",
+    "sz": 18867969,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/ports.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/ports.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1457003273",
+    "su": "https://github.com/Kruvyy/naruto-storm2-vita",
+    "rp": "https://github.com/Kruvyy/naruto-storm2-vita/releases/tag/storm2vita",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Kruvyy/naruto-storm2-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Kruvyy/naruto-storm2-vita/releases/download/storm2vita/storm2_vita.vpk",
+        "rec": true
+      }
     ]
   },
   {
@@ -29875,6 +30159,46 @@
     "ua": "2026-08-13T15:34:48.410477+00:00"
   },
   {
+    "id": "rom-downloader",
+    "tid": "ROMDLOADR",
+    "n": "Rom Downloader",
+    "d": "This homebrew application does not contain any roms or emulators but does allow you to download roms directly on the vita.",
+    "ld": "This homebrew application does not contain any roms or emulators but does allow you to download roms directly on the vita. all downloads are from the 'myrient.erista.me' website but has no association with the site.",
+    "aids": [
+      "anthj"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "downloader"
+    ],
+    "req": "- no data",
+    "st": "Legacy",
+    "v": "1",
+    "vd": "2025-04-14",
+    "sz": 3649998,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rom-downloader/36c04aeae4c085876b2e7aacf586e03676f0493016c725e3b60d558900fa21bd.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rom-downloader/9e4482ea8900b8b2c22cc4c5fcb17bd7f6ff7cf3530ca47171692b563e0a3893.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:966415701",
+    "su": "https://github.com/AntHJ/Rom-Downloader",
+    "rp": "https://github.com/AntHJ/Rom-Downloader/releases/tag/v1",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/AntHJ/Rom-Downloader"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/AntHJ/Rom-Downloader/releases/download/v1/Rom.Downloader.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "bigboyboxing-vita",
     "tid": "BBBV04040",
     "n": "BigBoyBoxing Vita",
@@ -47626,6 +47950,47 @@
     "ua": "2026-08-13T15:34:48.561993+00:00"
   },
   {
+    "id": "ruby-vita",
+    "tid": "RUBY00001",
+    "n": "Ruby Interpreter",
+    "d": "Somewhat functional Port of ruby 1.8 to PlayStation Vita",
+    "ld": "TO build for PS Vita: autoconf ./configure --prefix=\"$VITASDK/arm-vita-eabi\" --host=arm-vita-eabi CFLAGS=\"-O3 -Wl,-q\" --enable-pthread=yes make make install",
+    "aids": [
+      "lienby"
+    ],
+    "cid": "development",
+    "sids": [
+      "interpreter",
+      "scripting"
+    ],
+    "req": "- no data",
+    "st": "Legacy",
+    "v": "0.1",
+    "vd": "2021-12-01",
+    "sz": 2270492,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/development.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/development.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:433744043",
+    "su": "https://github.com/LiEnby/ruby-vita",
+    "rp": "https://github.com/LiEnby/ruby-vita/releases/tag/0.1",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/LiEnby/ruby-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/LiEnby/ruby-vita/releases/download/0.1/ruby.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "jinyong-legend",
     "tid": "JYSDLLUA1",
     "n": "Jinyong Legend",
@@ -64504,6 +64869,46 @@
     "su": "https://github.com/theorywrong/ps4relink",
     "rp": "",
     "ua": "2026-08-13T15:34:48.687024+00:00"
+  },
+  {
+    "id": "blindness",
+    "tid": "GXMFUN000",
+    "n": "Blindness",
+    "d": "Blindness - PSP / PS Vita / PS TV Game",
+    "ld": "Originally developed on PSP and ported to PSVita, Blindness is little addictive game where the rapidity and the memory are very useful.",
+    "aids": [
+      "appleio"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- no data",
+    "st": "Legacy",
+    "v": "2.00",
+    "vd": "2017-01-29",
+    "sz": 5862988,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/blindness/19263216f7dd669e7089f107df5fea9b12ce765755894a32a4eb37e34f210287.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/blindness/b2b580ae328a577044ac014673c525e4fcd330c012fac7021f5aabb3eca190a5.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:57596879",
+    "su": "https://github.com/Applelo/Blindness",
+    "rp": "https://github.com/Applelo/Blindness/releases/tag/2.00",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Applelo/Blindness"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Applelo/Blindness/releases/download/2.00/Blindness-Vita.vpk",
+        "rec": true
+      }
+    ]
   },
   {
     "id": "advremap",

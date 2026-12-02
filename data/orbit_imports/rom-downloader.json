@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "app_id": "rom-downloader",
+  "candidate_key": "gh:966415701",
+  "repo": "AntHJ/Rom-Downloader",
+  "tag": "v1",
+  "sha256": "56ce1eec7c0cbaa6c8d5c28249b3ec0dd246f87372144b67463c9e280af4a0b3"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "ruby-vita",
+  "tid": "RUBY00001",
+  "n": "Ruby Interpreter",
+  "d": "Somewhat functional Port of ruby 1.8 to PlayStation Vita",
+  "ld": "TO build for PS Vita: autoconf ./configure --prefix=\"$VITASDK/arm-vita-eabi\" --host=arm-vita-eabi CFLAGS=\"-O3 -Wl,-q\" --enable-pthread=yes make make install",
+  "aids": [
+    "lienby"
+  ],
+  "cid": "development",
+  "sids": [
+    "interpreter",
+    "scripting"
+  ],
+  "req": "- no data",
+  "st": "Legacy",
+  "v": "0.1",
+  "vd": "2021-12-01",
+  "sz": 2270492,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/development.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/development.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:433744043",
+  "su": "https://github.com/LiEnby/ruby-vita",
+  "rp": "https://github.com/LiEnby/ruby-vita/releases/tag/0.1",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/LiEnby/ruby-vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/LiEnby/ruby-vita/releases/download/0.1/ruby.vpk",
+      "rec": true
+    }
+  ]
+}

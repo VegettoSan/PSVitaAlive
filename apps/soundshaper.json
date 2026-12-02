@@ -1,0 +1,41 @@
+{
+  "id": "soundshaper",
+  "tid": "SSHP00001",
+  "n": "SoundShaper",
+  "d": "Mod engine for the VITA and PS3 versions of Sound Shapes!",
+  "ld": "Mods for Sound Shapes on the PS Vita and the PS3, installed with rePatch on the Vita and r3patch on the PS3.",
+  "aids": [
+    "nyirsh"
+  ],
+  "cid": "modding",
+  "sids": [
+    "mods"
+  ],
+  "req": "- A downloaded mod goes into ux0:data/soundshaper/, in the folder of the mod that has its id already (which it replaces), or else in a folder named after its id. Each download is checked against the size and SHA-256 the server gives it, and replaces the old folder only once it is unpacked whole. The mod is then chosen in your list, with what it needs, so START installs it.",
+  "st": "Archive",
+  "v": "1.60",
+  "vd": "2026-11-30",
+  "sz": 546964,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/soundshaper/1f99a46f4d227c8c0898b1e32b7338a20e5c20845cc8287e20e91d2cf1c27e93.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/soundshaper/9190bba437b3d8d20ba083976af6415052e88a7343c704a86fc7184fe1629458.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/soundshaper/59dc27eee687afe6d25a030ccccb9df46d395c5b3f35b629932e964afc5dd150.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1478544341",
+  "su": "https://github.com/nyirsh/soundshaper",
+  "rp": "https://github.com/nyirsh/soundshaper/releases/tag/1.60",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/nyirsh/soundshaper"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/nyirsh/soundshaper/releases/download/1.60/soundshaper.vpk",
+      "rec": true
+    }
+  ]
+}

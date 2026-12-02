@@ -2356,6 +2356,21 @@
     "ic": "https://github.com/davidcralph.png"
   },
   {
+    "id": "nyirsh",
+    "n": "Davide Villa",
+    "b": "Just making some fun stuff!",
+    "av": "https://avatars.githubusercontent.com/u/20660951?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/nyirsh",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "dayos",
     "n": "DayOS",
     "av": "https://github.com/Day-OS.png",
@@ -5761,6 +5776,21 @@
       }
     ],
     "ic": "https://github.com/krisskash.png"
+  },
+  {
+    "id": "kruvyy",
+    "n": "Kruvyy",
+    "b": "Ports Ps vita",
+    "av": "https://avatars.githubusercontent.com/u/356371668?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Kruvyy",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
   },
   {
     "id": "kuni59",

@@ -1,0 +1,40 @@
+{
+  "id": "naruto-storm2-vita",
+  "tid": "RXGT00006",
+  "n": "Storm 2 (headless)",
+  "d": "Port of **Naruto Shippuden: Ultimate Ninja Storm 2** (Xbox 360 version) to **PlayStation Vita** / **PS TV** via **HENkaku** / **Vita3K**.",
+  "ld": "Port of **Naruto Shippuden: Ultimate Ninja Storm 2** (Xbox 360 version) to **PlayStation Vita** / **PS TV** via **HENkaku** / **Vita3K**.",
+  "aids": [
+    "kruvyy"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- The original game assets are not included — you must own a legal copy of the game.\n- Original game assets (extracted from Xbox 360 version)",
+  "st": "Archive",
+  "v": "storm2vita",
+  "vd": "2026-11-13",
+  "sz": 18867969,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/ports.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/ports.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1457003273",
+  "su": "https://github.com/Kruvyy/naruto-storm2-vita",
+  "rp": "https://github.com/Kruvyy/naruto-storm2-vita/releases/tag/storm2vita",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/Kruvyy/naruto-storm2-vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/Kruvyy/naruto-storm2-vita/releases/download/storm2vita/storm2_vita.vpk",
+      "rec": true
+    }
+  ]
+}
