@@ -12,10 +12,10 @@
   "sids": [
     "game-streaming"
   ],
-  "v": "v.0.06c",
-  "vd": "2025-02-24",
+  "v": "0.06d",
+  "vd": "2026-02-07",
   "req": "Not specified",
-  "sz": 1715588,
+  "sz": 1718774,
   "st": "Legacy",
   "ic": "https://archive.org/download/psvitaalive-vitaki/icon0.png",
   "ss": [
@@ -25,7 +25,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-vitaki/vitaki.vpk",
+      "u": "https://github.com/ywnico/vitaki-fork/releases/download/v0.06d/Vitaki.vpk",
       "rec": true
     },
     {
