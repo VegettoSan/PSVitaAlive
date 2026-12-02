@@ -1,0 +1,44 @@
+{
+  "app_id": "8bitvita",
+  "identifier": "psvitaalive-8bitvita",
+  "source_url": "https://github.com/Ibrahim778/8BitVita/releases/download/V1.2/8BitVitaCompanion.vpk",
+  "files": {
+    "8bitvita v1.2.vpk": {
+      "size": 53153,
+      "md5": "bd35869a46712e0e37b24e65c48ac598",
+      "sha256": "dff2b08131f294d072581f2c4a69947ed331285bd08f2b17731103fdf43452b3"
+    },
+    "icon0.png": {
+      "size": 792,
+      "md5": "766e89ed18a767dfab3d19ab0c3aee0e",
+      "sha256": "0e45b1b7e06123d93686afb305a9002ca0cecdfe57e4abc9713f0f6a4012bead"
+    },
+    "SOURCES.txt": {
+      "size": 480,
+      "md5": "3338823def2bbb3f3b2495555eb989c7",
+      "sha256": "9667082ad96a4c8025327f0ed1393d12cf069a0d61065ec1b15db1b457d2d02d"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/8bitvita/0e45b1b7e06123d93686afb305a9002ca0cecdfe57e4abc9713f0f6a4012bead.png": "icon0.png"
+  },
+  "attempted": [
+    "8bitvita v1.2.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-02T20:26:54+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "DEBG00002",
+    "name": "8BitVita Companion",
+    "search_title": "8BitVita Companion",
+    "version": "1.2",
+    "repo": "Ibrahim778/8BitVita",
+    "tag": "V1.2",
+    "asset": "8BitVitaCompanion.vpk",
+    "url": "https://github.com/Ibrahim778/8BitVita/releases/download/V1.2/8BitVitaCompanion.vpk",
+    "size": 53153,
+    "sha256": "dff2b08131f294d072581f2c4a69947ed331285bd08f2b17731103fdf43452b3",
+    "creator": "M Ibrahim"
+  }
+}
