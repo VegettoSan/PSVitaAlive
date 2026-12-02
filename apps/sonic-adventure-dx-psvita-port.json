@@ -16,9 +16,9 @@
   "v": "pre_alpha",
   "vd": "2026-11-30",
   "sz": 3645476,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/sonic-adventure-dx-psvita-port/1baa042193e04d9191cdb5bf3cd093800174b230cc6b2a25b7c32faeb0280d23.png",
+  "ic": "https://archive.org/download/psvitaalive-sonic-adventure-dx-psvita-port/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/sonic-adventure-dx-psvita-port/5fee164fe62820ecc77d59cb669ef0d62a2244885ebb4b99c7dfd08fcd3c6539.png"
+    "https://archive.org/download/psvitaalive-sonic-adventure-dx-psvita-port/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:1477264077",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/Acer-2006/Sonic-Adventure-DX-PSVita-port/releases/download/pre_alpha/sadx_vita.vpk",
+      "u": "https://archive.org/download/psvitaalive-sonic-adventure-dx-psvita-port/sonic-adventure-dx-psvita-port%20pre_alpha--c9089e224235931dc1596b06.vpk",
       "rec": true
     }
   ]

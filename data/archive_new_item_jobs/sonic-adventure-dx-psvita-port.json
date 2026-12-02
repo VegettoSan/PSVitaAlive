@@ -34,7 +34,7 @@
     "shot_01.png",
     "SOURCES.txt"
   ],
-  "status": "CREATING",
+  "status": "PUBLISHED_VERIFIED",
   "created_at": "2026-12-02T20:39:36+00:00",
   "source_spec": {
     "automatic": true,
@@ -49,5 +49,6 @@
     "size": 3645476,
     "sha256": "c930c0f12cbfa8b8b2c836206843d401cc72d39102074078baf3658b33b1b8f9",
     "creator": "Acer_man"
-  }
+  },
+  "completed_at": "2026-12-02T21:03:10+00:00"
 }
