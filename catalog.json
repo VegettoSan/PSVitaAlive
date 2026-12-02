@@ -1,5 +1,256 @@
 [
   {
+    "id": "registryeditor-mod",
+    "tid": "REGEDIT01",
+    "n": "RegistryEditor MOD",
+    "d": "Modified version of Registry Editor.",
+    "ld": "Simple app that allows you to read and edit all registry settings in an organized manner. UI heavily based on TheFloW's VitaShell.",
+    "aids": [
+      "devnoname120",
+      "some1"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "other"
+    ],
+    "v": "1.4",
+    "vd": "2026-12-02",
+    "req": "Not specified",
+    "sz": 119658,
+    "st": "Legacy",
+    "ic": "https://archive.org/download/psvitaalive-registryeditor-mod/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-registryeditor-mod/shot_01.png"
+    ],
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/devnoname120/RegistryEditorMOD/releases/download/1.4/RegistryEditor.vpk",
+        "rec": true
+      },
+      {
+        "t": "Official Website",
+        "n": "Release Page",
+        "u": "https://github.com/devnoname120/RegistryEditorMOD/releases"
+      },
+      {
+        "t": "Official Website",
+        "n": "Release Page",
+        "u": "https://github.com/devnoname120/RegistryEditorMOD/releases/tag/1.3"
+      },
+      {
+        "t": "Repository",
+        "n": "Repositorio",
+        "u": "https://github.com/devnoname120/RegistryEditorMOD"
+      }
+    ],
+    "sn": "VitaHomebrewDB",
+    "si": "209",
+    "su": "https://github.com/devnoname120/RegistryEditorMOD",
+    "rp": "https://github.com/devnoname120/RegistryEditorMOD/releases",
+    "ua": "2026-08-13T15:34:48.630990+00:00"
+  },
+  {
+    "id": "kingdom-hearts-358-2-days",
+    "tid": "KHDD00358",
+    "n": "Kingdom Hearts 358/2 Days",
+    "d": "Port of Decompilation of Kingdom Hearts: 358/2 Days to PS VITA",
+    "ld": "A native PS Vita port of Kingdom Hearts 358/2 Days (Nintendo DS), built from the khdays-decomp decompilation.\n\nThe game code is recompiled for the Vita, not emulated. The DS hardware it expects (2D and 3D engines, sound, card, touch screen) is reimplemented on top of VitaSDK and vitaGL.\n\n- PsVitaAlive -",
+    "aids": [
+      "ggdrn"
+    ],
+    "cid": "ports",
+    "sids": [
+      "adventure",
+      "rpg",
+      "source-port",
+      "game-engine"
+    ],
+    "v": "1.3.0",
+    "vd": "2026-12-02",
+    "req": "- libshacccg.suprx in ur0:data/, extracted from your own console (see the vitaGL README).\n- Optional: kubridge in ur0:tai/ (*KERNEL in config.txt), for crash reports in the log. The port runs without it.\n- Your own dump of the European cartridge. No game data is included here.",
+    "sz": 4401496,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/ggdrn/KH-DAYS-VITA/releases/download/1.3.0/khdays-vita-1.3.0.vpk",
+        "sz": 4401496,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/kh-days-vita/Game%20Files.zip",
+        "sz": 268435456,
+        "xp": "ux0:data/",
+        "ips": [
+          "khdays"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/ggdrn/KH-DAYS-VITA"
+      }
+    ],
+    "ic": "https://archive.org/download/kh-days-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/kh-days-vita/shot0.png"
+    ]
+  },
+  {
+    "id": "nba-2k16",
+    "tid": "NBA2K1600",
+    "n": "NBA 2K16",
+    "d": "NBA 2K16 Android port for PlayStation Vita.",
+    "ld": "NBA 2K16 Android port for PlayStation Vita.",
+    "aids": [
+      "spliffcurrybeats"
+    ],
+    "cid": "ports",
+    "sids": [
+      "sports",
+      "simulation",
+      "strategy",
+      "source-port"
+    ],
+    "v": "0.3",
+    "vd": "2026-12-02",
+    "req": "- Homebrew enabled, with VitaShell installed.\n- kubridge.skprx enabled and libshacccg.suprx installed.\n- At least 3 GB free on the PC for preparation, in addition to your original files, and 3 GB free on ux0: for installation. Leave additional room for saves and growing caches.",
+    "sz": 2881891,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://gitlab.com/sexcurrybeats/nba2k16-vita/-/releases/v0.3/downloads/NBA2K16Vita_v0.3.vpk",
+        "sz": 2881891,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/nba-2k16-android-port-for-playstation-vita/Game%20Files%20for%20PSVA.zip",
+        "sz": 2469606195,
+        "xp": "ux0:data/",
+        "ips": [
+          "nba2k16"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "Gitlab",
+        "u": "https://gitlab.com/sexcurrybeats/nba2k16-vita"
+      }
+    ],
+    "ic": "https://archive.org/download/nba-2k16-android-port-for-playstation-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/nba-2k16-android-port-for-playstation-vita/shot0.png"
+    ]
+  },
+  {
+    "id": "psvitahub",
+    "tid": "PSVITAHUB",
+    "n": "PS Vita Hub",
+    "d": "PS Vita Hub — Modern PS5-inspired Homebrew & Store Client for PlayStation Vita",
+    "ld": "Cliente homebrew moderno de nueva generación para **PlayStation Vita** basado en los catálogos de **PSVitaAlive**, renderizado de forma nativa a **960×544 / 60 FPS** con aceleración por hardware (**VitaGL**).",
+    "aids": [
+      "gt5juanpiquer-star"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "homebrew-store"
+    ],
+    "req": "- After installing or updating to PS Vita Hub v1.0.0, you MUST reboot your PS Vita once so SceShell loads the updated 64-bit ur0:tai/psvitahub_daemon.suprx daemon (ZIP64 >2 GB extraction, LiveArea C2 error suppression, and SceShell uninstall fallback).",
+    "st": "Archive",
+    "v": "1.3.3",
+    "vd": "2026-12-02",
+    "sz": 3537436,
+    "ic": "https://archive.org/download/psvitaalive-psvitahub/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-psvitahub/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1475355096",
+    "su": "https://github.com/gt5juanpiquer-star/PSVitaHub",
+    "rp": "https://github.com/gt5juanpiquer-star/PSVitaHub/releases/tag/v1.0.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/gt5juanpiquer-star/PSVitaHub"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/gt5juanpiquer-star/PSVitaHub/releases/download/v1.3.3/PSVitaHub.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "super-mario-galaxy",
+    "tid": "SMGV00001",
+    "n": "Super Mario Galaxy",
+    "d": "Super Mario Galaxy, running natively on PS Vita. Rear touch Star Bit aiming, touch and tilt controls.",
+    "ld": "This is Super Mario Galaxy running natively on a PS Vita. There's no emulator and no streaming involved: the game itself was rebuilt to run on the Vita's own processor and graphics chip.",
+    "aids": [
+      "cboc-vita-lab"
+    ],
+    "cid": "ports",
+    "sids": [
+      "adventure",
+      "platformer",
+      "puzzle",
+      "source-port"
+    ],
+    "v": "3.0.4",
+    "vd": "2026-12-02",
+    "req": "- ur0:data/libshacccg.suprx\n- You'll need your own copy of the game (Wii, USA, RMGE01).",
+    "sz": 13347338,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/CBOC-Vita-Lab/galaxy-vita/releases/download/v3.0.4/Galaxy-Vita.vpk",
+        "sz": 13347338,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files USA",
+        "u": "https://archive.org/download/smg-vita/Game%20Files%20for%20PSVA.zip",
+        "sz": 2469606195,
+        "xp": "ux0:data/",
+        "ips": [
+          "smg"
+        ]
+      },
+      {
+        "t": "Mod",
+        "n": "HD Textures",
+        "u": "https://archive.org/download/smg-vita/hdtex.pack",
+        "sz": 4718592,
+        "xp": "ux0:data/smg/"
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/CBOC-Vita-Lab/galaxy-vita"
+      }
+    ],
+    "ic": "https://archive.org/download/smg-vita/New%20icon0.png",
+    "ss": [
+      "https://archive.org/download/smg-vita/shot0.png",
+      "https://archive.org/download/smg-vita/shot.png",
+      "https://archive.org/download/smg-vita/shot1.png"
+    ]
+  },
+  {
     "id": "lumivita",
     "tid": "LUMIVITA1",
     "n": "LumiVita",
@@ -78,6 +329,46 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-air-vita/air-vita%20v1.02.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "electrobench",
+    "tid": "ELEB00002",
+    "n": "ElectroBench",
+    "d": "A OpenGL 2.1/3.3 benchmark designed specifically to benchmark old and new PCs.",
+    "ld": "Pass `STATIC=1` to link everything statically (`-static -static-libgcc -static-libstdc++` + static dependency archives) (the app won't run outside of MSYS unless you build it statically):",
+    "aids": [
+      "deadbeef7"
+    ],
+    "cid": "demos",
+    "sids": [
+      "other"
+    ],
+    "req": "- no data",
+    "st": "Archive",
+    "v": "0.7",
+    "vd": "2026-12-01",
+    "sz": 956098,
+    "ic": "https://archive.org/download/psvitaalive-electrobench/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-electrobench/icon0.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:791907698",
+    "su": "https://github.com/deadbeef7/ElectroBench",
+    "rp": "https://github.com/deadbeef7/ElectroBench/releases/tag/v0.6",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/deadbeef7/ElectroBench"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/deadbeef7/ElectroBench/releases/download/v0.7/ElectroBench-vita.vpk",
         "rec": true
       }
     ]
@@ -171,6 +462,106 @@
         "u": "https://archive.org/download/psvitaalive-lotr-two-towers-vita/lotr-two-towers-vita%20v0.4.vpk",
         "rec": true
       }
+    ]
+  },
+  {
+    "id": "manhunt",
+    "tid": "MHRE00001",
+    "n": "Manhunt",
+    "d": "Builds of an unofficial, from-scratch reimplementation of the engine of Manhunt (2003) for macOS and the PS Vita.",
+    "ld": "Builds of an unofficial, from-scratch reimplementation of the engine of Manhunt (2003) for macOS and the PS Vita.",
+    "aids": [
+      "xesf"
+    ],
+    "cid": "ports",
+    "sids": [
+      "action",
+      "strategy",
+      "engine-port"
+    ],
+    "v": "0.10.11",
+    "vd": "2026-12-01",
+    "req": "- The first start compiles nothing if the shipped shaders match; otherwise it needs libshacccg.suprx in ur0:data/ (the same file other homebrew ports use).",
+    "sz": 1892465,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/xesf/manhunt-releases/releases/download/v0.10.11/manhunt-v0.10.11-vita.vpk",
+        "sz": 1892465,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/manhunt-1-2-ps-vita-port/Game%20Files%20for%20PSVA.zip",
+        "sz": 2040109466,
+        "xp": "ux0:data/",
+        "ips": [
+          "manhunt"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/xesf/manhunt-releases"
+      }
+    ],
+    "ic": "https://archive.org/download/manhunt-1-2-ps-vita-port/icon0.png",
+    "ss": [
+      "https://archive.org/download/manhunt-1-2-ps-vita-port/shot.png"
+    ]
+  },
+  {
+    "id": "mario-strikers-charged",
+    "tid": "MSCN00003",
+    "n": "Mario Strikers Charged",
+    "d": "Mario Strikers Charged for PS Vita.",
+    "ld": "A native PS Vita port of Mario Strikers Charged, with Vita controls, audio and graphics support.\n\n- PsVitaAlive -",
+    "aids": [
+      "cboc-vita-lab"
+    ],
+    "cid": "ports",
+    "sids": [
+      "sports",
+      "arcade",
+      "strategy",
+      "source-port"
+    ],
+    "v": "2.0.2",
+    "vd": "2026-12-01",
+    "req": "You need a homebrew-enabled Vita, VitaShell, about 3 GB free, your own Wii USA Rev 1 (R4QE01) game dump and a legitimately obtained libshacccg.suprx.",
+    "sz": 7413563,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/CBOC-Vita-Lab/strikers-charged-vita/releases/download/v2.0.2/Strikers-Charged-Vita.vpk",
+        "sz": 7413563,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/mario-strikers-charged-ps-vita/Game%20Files%20for%20PSVA.zip",
+        "sz": 1932735283,
+        "xp": "ux0:data/",
+        "ips": [
+          "mscharged"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/CBOC-Vita-Lab/strikers-charged-vita"
+      }
+    ],
+    "ic": "https://archive.org/download/mario-strikers-charged-ps-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/mario-strikers-charged-ps-vita/shot0.png",
+      "https://archive.org/download/mario-strikers-charged-ps-vita/shot1.jpg"
     ]
   },
   {
@@ -279,6 +670,86 @@
     "ic": "https://archive.org/download/psva-need-for-speed-hot-pursuit-2-ps-vita/icon0.png",
     "ss": [
       "https://archive.org/download/psva-need-for-speed-hot-pursuit-2-ps-vita/shot0.png"
+    ]
+  },
+  {
+    "id": "nfsse",
+    "tid": "NFSSE0001",
+    "n": "The Need for Speed: Special Edition",
+    "d": "Native ports of The Need for Speed: Special Edition for Windows (64-bit), macOS, PlayStation 3 and PlayStation Vita, made by static recompilation of the original game program.",
+    "ld": "program by static recompilation and run natively, with no emulator or compatibility layer: Enhanced 3D at the display's resolution, a widescreen race, a longer draw distance, controllers with analog steering, force feedback, and network races between all of them on a local network. The downloads contain no game data: you need your own copy of the game.",
+    "aids": [
+      "buyukcaglar"
+    ],
+    "cid": "ports",
+    "sids": [
+      "racing"
+    ],
+    "req": "- The downloads contain no game data. You need your own copy of the game\n- The downloads contain no game data: you need your own copy of the game.\n- right way on mirrored tracks, and damaged files of the game copy are named",
+    "st": "Archive",
+    "v": "1.5.2",
+    "vd": "2026-12-01",
+    "sz": 3928924,
+    "ic": "https://archive.org/download/psvitaalive-nfsse/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-nfsse/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1406368112",
+    "su": "https://github.com/Buyukcaglar/NFSSE",
+    "rp": "https://github.com/Buyukcaglar/NFSSE/releases/tag/v1.5.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Buyukcaglar/NFSSE"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Buyukcaglar/NFSSE/releases/download/v1.5.2/NFSSE-v1.5.2-PSVita-nodata.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "umd-player",
+    "tid": "UMDP00001",
+    "n": "UMD Player",
+    "d": "A PS Vita UMD Player",
+    "ld": "A UMD Video player for the PS Vita, Windows, Linux (Steam Deck and Steam Machine included) and macOS. It plays the movies, TV episodes and concerts that Sony sold on UMD for the PSP, from `.iso`, `.cso` or `.zso` disc images. On the Vita it runs natively: no Adrenaline, no PSP firmware. It can also play a disc through its own menus, as a PSP does.",
+    "aids": [
+      "xesf"
+    ],
+    "cid": "media",
+    "sids": [
+      "video-player"
+    ],
+    "req": "- Turn on \"Enable unsafe homebrew\" in the HENkaku settings (Adrenaline needs it too).\n- Copy UMD Video disc images (and DVD images, if you like) to ux0:umd/ or ux0:pspemu/ISO/VIDEO/.",
+    "st": "Archive",
+    "v": "1.0.0",
+    "vd": "2026-12-01",
+    "sz": 1155353,
+    "ic": "https://archive.org/download/psvitaalive-umd-player/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-umd-player/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1420539122",
+    "su": "https://github.com/xesf/umd-player",
+    "rp": "https://github.com/xesf/umd-player/releases/tag/v0.9.15",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/xesf/umd-player"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/xesf/umd-player/releases/download/v1.0.0/umdplayer-v1.0.0.vpk",
+        "rec": true
+      }
     ]
   },
   {
@@ -769,46 +1240,6 @@
     "ic": "https://archive.org/download/NFSUG2_VITA/icon0.png",
     "ss": [
       "https://archive.org/download/NFSUG2_VITA/shot0.png"
-    ]
-  },
-  {
-    "id": "nfsse",
-    "tid": "NFSSE0001",
-    "n": "The Need for Speed: Special Edition",
-    "d": "Native ports of The Need for Speed: Special Edition for Windows (64-bit), macOS, PlayStation 3 and PlayStation Vita, made by static recompilation of the original game program.",
-    "ld": "program by static recompilation and run natively, with no emulator or compatibility layer: Enhanced 3D at the display's resolution, a widescreen race, a longer draw distance, controllers with analog steering, force feedback, and network races between all of them on a local network. The downloads contain no game data: you need your own copy of the game.",
-    "aids": [
-      "buyukcaglar"
-    ],
-    "cid": "ports",
-    "sids": [
-      "racing"
-    ],
-    "req": "- The downloads contain no game data. You need your own copy of the game\n- The downloads contain no game data: you need your own copy of the game.\n- right way on mirrored tracks, and damaged files of the game copy are named",
-    "st": "Archive",
-    "v": "1.5.1",
-    "vd": "2026-11-30",
-    "sz": 3911049,
-    "ic": "https://archive.org/download/psvitaalive-nfsse/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-nfsse/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1406368112",
-    "su": "https://github.com/Buyukcaglar/NFSSE",
-    "rp": "https://github.com/Buyukcaglar/NFSSE/releases/tag/v1.5.0",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/Buyukcaglar/NFSSE"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-nfsse/nfsse%20v1.5.1.vpk",
-        "rec": true
-      }
     ]
   },
   {
@@ -1437,55 +1868,6 @@
     ]
   },
   {
-    "id": "manhunt",
-    "tid": "MHRE00001",
-    "n": "Manhunt",
-    "d": "Builds of an unofficial, from-scratch reimplementation of the engine of Manhunt (2003) for macOS and the PS Vita.",
-    "ld": "Builds of an unofficial, from-scratch reimplementation of the engine of Manhunt (2003) for macOS and the PS Vita.",
-    "aids": [
-      "xesf"
-    ],
-    "cid": "ports",
-    "sids": [
-      "action",
-      "strategy",
-      "engine-port"
-    ],
-    "v": "0.10.9",
-    "vd": "2026-11-29",
-    "req": "- The first start compiles nothing if the shipped shaders match; otherwise it needs libshacccg.suprx in ur0:data/ (the same file other homebrew ports use).",
-    "sz": 1891622,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/manhunt-1-2-ps-vita-port/manhunt%20v0.10.9.vpk",
-        "sz": 1891622,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/manhunt-1-2-ps-vita-port/Game%20Files%20for%20PSVA.zip",
-        "sz": 2040109466,
-        "xp": "ux0:data/",
-        "ips": [
-          "manhunt"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/xesf/manhunt-releases"
-      }
-    ],
-    "ic": "https://archive.org/download/manhunt-1-2-ps-vita-port/icon0.png",
-    "ss": [
-      "https://archive.org/download/manhunt-1-2-ps-vita-port/shot.png"
-    ]
-  },
-  {
     "id": "marvel-vs-capcom-2-dc-port",
     "tid": "MVC200002",
     "n": "Marvel vs. Capcom 2 (DC Port)",
@@ -2006,65 +2388,6 @@
     ]
   },
   {
-    "id": "super-mario-galaxy",
-    "tid": "SMGV00001",
-    "n": "Super Mario Galaxy",
-    "d": "Super Mario Galaxy, running natively on PS Vita. Rear touch Star Bit aiming, touch and tilt controls.",
-    "ld": "This is Super Mario Galaxy running natively on a PS Vita. There's no emulator and no streaming involved: the game itself was rebuilt to run on the Vita's own processor and graphics chip.",
-    "aids": [
-      "cboc-vita-lab"
-    ],
-    "cid": "ports",
-    "sids": [
-      "adventure",
-      "platformer",
-      "puzzle",
-      "source-port"
-    ],
-    "v": "3.0.2",
-    "vd": "2026-11-29",
-    "req": "- ur0:data/libshacccg.suprx\n- You'll need your own copy of the game (Wii, USA, RMGE01).",
-    "sz": 13659468,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/smg-vita/super-mario-galaxy%20v3.0.2.vpk",
-        "sz": 13659468,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files USA",
-        "u": "https://archive.org/download/smg-vita/Game%20Files%20for%20PSVA.zip",
-        "sz": 2469606195,
-        "xp": "ux0:data/",
-        "ips": [
-          "smg"
-        ]
-      },
-      {
-        "t": "Mod",
-        "n": "HD Textures",
-        "u": "https://archive.org/download/smg-vita/hdtex.pack",
-        "sz": 4718592,
-        "xp": "ux0:data/smg/"
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/CBOC-Vita-Lab/galaxy-vita"
-      }
-    ],
-    "ic": "https://archive.org/download/smg-vita/New%20icon0.png",
-    "ss": [
-      "https://archive.org/download/smg-vita/shot0.png",
-      "https://archive.org/download/smg-vita/shot.png",
-      "https://archive.org/download/smg-vita/shot1.png"
-    ]
-  },
-  {
     "id": "vitasim",
     "tid": "SIMS00001",
     "n": "VitaSim",
@@ -2322,57 +2645,6 @@
     ]
   },
   {
-    "id": "mario-strikers-charged",
-    "tid": "MSCN00003",
-    "n": "Mario Strikers Charged",
-    "d": "Mario Strikers Charged for PS Vita.",
-    "ld": "A native PS Vita port of Mario Strikers Charged, with Vita controls, audio and graphics support.\n\n- PsVitaAlive -",
-    "aids": [
-      "cboc-vita-lab"
-    ],
-    "cid": "ports",
-    "sids": [
-      "sports",
-      "arcade",
-      "strategy",
-      "source-port"
-    ],
-    "v": "2.0.1",
-    "vd": "2026-11-28",
-    "req": "You need a homebrew-enabled Vita, VitaShell, about 3 GB free, your own Wii USA Rev 1 (R4QE01) game dump and a legitimately obtained libshacccg.suprx.",
-    "sz": 11769156,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/mario-strikers-charged-ps-vita/mario-strikers-charged%20v2.0.1.vpk",
-        "sz": 11769156,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/mario-strikers-charged-ps-vita/Game%20Files%20for%20PSVA.zip",
-        "sz": 1932735283,
-        "xp": "ux0:data/",
-        "ips": [
-          "mscharged"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/CBOC-Vita-Lab/strikers-charged-vita"
-      }
-    ],
-    "ic": "https://archive.org/download/mario-strikers-charged-ps-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/mario-strikers-charged-ps-vita/shot0.png",
-      "https://archive.org/download/mario-strikers-charged-ps-vita/shot1.jpg"
-    ]
-  },
-  {
     "id": "mushihimesama-vita",
     "tid": "BUGP00001",
     "n": "Mushihimesama",
@@ -2470,46 +2742,6 @@
     "ic": "https://archive.org/download/NFSUG1VITA/icon0.png",
     "ss": [
       "https://archive.org/download/NFSUG1VITA/shot0.png"
-    ]
-  },
-  {
-    "id": "psvitahub",
-    "tid": "PSVITAHUB",
-    "n": "PS Vita Hub",
-    "d": "PS Vita Hub — Modern PS5-inspired Homebrew & Store Client for PlayStation Vita",
-    "ld": "Cliente homebrew moderno de nueva generación para **PlayStation Vita** basado en los catálogos de **PSVitaAlive**, renderizado de forma nativa a **960×544 / 60 FPS** con aceleración por hardware (**VitaGL**).",
-    "aids": [
-      "gt5juanpiquer-star"
-    ],
-    "cid": "utilities",
-    "sids": [
-      "homebrew-store"
-    ],
-    "req": "- After installing or updating to PS Vita Hub v1.0.0, you MUST reboot your PS Vita once so SceShell loads the updated 64-bit ur0:tai/psvitahub_daemon.suprx daemon (ZIP64 >2 GB extraction, LiveArea C2 error suppression, and SceShell uninstall fallback).",
-    "st": "Archive",
-    "v": "1.0.0",
-    "vd": "2026-11-28",
-    "sz": 3376002,
-    "ic": "https://archive.org/download/psvitaalive-psvitahub/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-psvitahub/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1475355096",
-    "su": "https://github.com/gt5juanpiquer-star/PSVitaHub",
-    "rp": "https://github.com/gt5juanpiquer-star/PSVitaHub/releases/tag/v1.0.0",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/gt5juanpiquer-star/PSVitaHub"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-psvitahub/psvitahub%20v1.0.0.vpk",
-        "rec": true
-      }
     ]
   },
   {
@@ -3145,56 +3377,6 @@
     ]
   },
   {
-    "id": "kingdom-hearts-358-2-days",
-    "tid": "KHDD00358",
-    "n": "Kingdom Hearts 358/2 Days",
-    "d": "Port of Decompilation of Kingdom Hearts: 358/2 Days to PS VITA",
-    "ld": "A native PS Vita port of Kingdom Hearts 358/2 Days (Nintendo DS), built from the khdays-decomp decompilation.\n\nThe game code is recompiled for the Vita, not emulated. The DS hardware it expects (2D and 3D engines, sound, card, touch screen) is reimplemented on top of VitaSDK and vitaGL.\n\n- PsVitaAlive -",
-    "aids": [
-      "ggdrn"
-    ],
-    "cid": "ports",
-    "sids": [
-      "adventure",
-      "rpg",
-      "source-port",
-      "game-engine"
-    ],
-    "v": "1.2.1",
-    "vd": "2026-11-25",
-    "req": "- libshacccg.suprx in ur0:data/, extracted from your own console (see the vitaGL README).\n- Optional: kubridge in ur0:tai/ (*KERNEL in config.txt), for crash reports in the log. The port runs without it.\n- Your own dump of the European cartridge. No game data is included here.",
-    "sz": 3979385,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/kh-days-vita/kingdom-hearts-358-2-days%20v1.2.1.vpk",
-        "sz": 3979385,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/kh-days-vita/Game%20Files.zip",
-        "sz": 268435456,
-        "xp": "ux0:data/",
-        "ips": [
-          "khdays"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/ggdrn/KH-DAYS-VITA"
-      }
-    ],
-    "ic": "https://archive.org/download/kh-days-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/kh-days-vita/shot0.png"
-    ]
-  },
-  {
     "id": "mario-kart-ds",
     "tid": "MKDS00001",
     "n": "Mario Kart DS",
@@ -3424,46 +3606,6 @@
     "ic": "https://archive.org/download/sh2-vita/icon0.png",
     "ss": [
       "https://archive.org/download/sh2-vita/icon0.png"
-    ]
-  },
-  {
-    "id": "electrobench",
-    "tid": "ELEB00002",
-    "n": "ElectroBench",
-    "d": "A OpenGL 2.1/3.3 benchmark designed specifically to benchmark old and new PCs.",
-    "ld": "Pass `STATIC=1` to link everything statically (`-static -static-libgcc -static-libstdc++` + static dependency archives) (the app won't run outside of MSYS unless you build it statically):",
-    "aids": [
-      "deadbeef7"
-    ],
-    "cid": "demos",
-    "sids": [
-      "other"
-    ],
-    "req": "- no data",
-    "st": "Archive",
-    "v": "0.6",
-    "vd": "2026-11-24",
-    "sz": 931095,
-    "ic": "https://archive.org/download/psvitaalive-electrobench/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-electrobench/icon0.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:791907698",
-    "su": "https://github.com/deadbeef7/ElectroBench",
-    "rp": "https://github.com/deadbeef7/ElectroBench/releases/tag/v0.6",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/deadbeef7/ElectroBench"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-electrobench/electrobench%20v0.6.vpk",
-        "rec": true
-      }
     ]
   },
   {
@@ -7976,46 +8118,6 @@
       "https://archive.org/download/teenage-mutant-ninja-turtles-2003-ps-vita/shot0.png",
       "https://archive.org/download/teenage-mutant-ninja-turtles-2003-ps-vita/shot1.png",
       "https://archive.org/download/teenage-mutant-ninja-turtles-2003-ps-vita/shot2.png"
-    ]
-  },
-  {
-    "id": "umd-player",
-    "tid": "UMDP00001",
-    "n": "UMD Player",
-    "d": "A PS Vita UMD Player",
-    "ld": "A UMD Video player for the PS Vita, Windows, Linux (Steam Deck and Steam Machine included) and macOS. It plays the movies, TV episodes and concerts that Sony sold on UMD for the PSP, from `.iso`, `.cso` or `.zso` disc images. On the Vita it runs natively: no Adrenaline, no PSP firmware. It can also play a disc through its own menus, as a PSP does.",
-    "aids": [
-      "xesf"
-    ],
-    "cid": "media",
-    "sids": [
-      "video-player"
-    ],
-    "req": "- Turn on \"Enable unsafe homebrew\" in the HENkaku settings (Adrenaline needs it too).\n- Copy UMD Video disc images (and DVD images, if you like) to ux0:umd/ or ux0:pspemu/ISO/VIDEO/.",
-    "st": "Archive",
-    "v": "0.9.15",
-    "vd": "2026-11-12",
-    "sz": 1001488,
-    "ic": "https://archive.org/download/psvitaalive-umd-player/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-umd-player/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1420539122",
-    "su": "https://github.com/xesf/umd-player",
-    "rp": "https://github.com/xesf/umd-player/releases/tag/v0.9.15",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/xesf/umd-player"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-umd-player/umd-player%20v0.9.15.vpk",
-        "rec": true
-      }
     ]
   },
   {
@@ -13600,56 +13702,6 @@
     "ss": [
       "https://archive.org/download/duskligth-ps-vita/bg.png",
       "https://archive.org/download/duskligth-ps-vita/0.jpg"
-    ]
-  },
-  {
-    "id": "nba-2k16",
-    "tid": "NBA2K1600",
-    "n": "NBA 2K16",
-    "d": "NBA 2K16 Android port for PlayStation Vita.",
-    "ld": "NBA 2K16 Android port for PlayStation Vita.",
-    "aids": [
-      "spliffcurrybeats"
-    ],
-    "cid": "ports",
-    "sids": [
-      "sports",
-      "simulation",
-      "strategy",
-      "source-port"
-    ],
-    "v": "0.2",
-    "vd": "2026-10-22",
-    "req": "- Homebrew enabled, with VitaShell installed.\n- kubridge.skprx enabled and libshacccg.suprx installed.\n- At least 3 GB free on the PC for preparation, in addition to your original files, and 3 GB free on ux0: for installation. Leave additional room for saves and growing caches.",
-    "sz": 2831155,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/nba-2k16-android-port-for-playstation-vita/NBA2K16Vita_v0.2.vpk",
-        "sz": 2831155,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/nba-2k16-android-port-for-playstation-vita/Game%20Files%20for%20PSVA.zip",
-        "sz": 2469606195,
-        "xp": "ux0:data/",
-        "ips": [
-          "nba2k16"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "Gitlab",
-        "u": "https://gitlab.com/sexcurrybeats/nba2k16-vita"
-      }
-    ],
-    "ic": "https://archive.org/download/nba-2k16-android-port-for-playstation-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/nba-2k16-android-port-for-playstation-vita/shot0.png"
     ]
   },
   {
@@ -57874,58 +57926,6 @@
     "su": "https://github.com/windsurfer1122/Vita-Account-Manager",
     "rp": "https://github.com/windsurfer1122/Vita-Account-Manager/releases",
     "ua": "2026-08-13T15:34:48.631114+00:00"
-  },
-  {
-    "id": "registryeditor-mod",
-    "tid": "REGEDIT01",
-    "n": "RegistryEditor MOD",
-    "d": "Modified version of Registry Editor.",
-    "ld": "Simple app that allows you to read and edit all registry settings in an organized manner. UI heavily based on TheFloW's VitaShell.",
-    "aids": [
-      "devnoname120",
-      "some1"
-    ],
-    "cid": "utilities",
-    "sids": [
-      "other"
-    ],
-    "v": "v.1.3",
-    "vd": "2019-09-01",
-    "req": "Not specified",
-    "sz": 121209,
-    "st": "Legacy",
-    "ic": "https://archive.org/download/psvitaalive-registryeditor-mod/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-registryeditor-mod/shot_01.png"
-    ],
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-registryeditor-mod/registryeditor-mod.vpk",
-        "rec": true
-      },
-      {
-        "t": "Official Website",
-        "n": "Release Page",
-        "u": "https://github.com/devnoname120/RegistryEditorMOD/releases"
-      },
-      {
-        "t": "Official Website",
-        "n": "Release Page",
-        "u": "https://github.com/devnoname120/RegistryEditorMOD/releases/tag/1.3"
-      },
-      {
-        "t": "Repository",
-        "n": "Repositorio",
-        "u": "https://github.com/devnoname120/RegistryEditorMOD"
-      }
-    ],
-    "sn": "VitaHomebrewDB",
-    "si": "209",
-    "su": "https://github.com/devnoname120/RegistryEditorMOD",
-    "rp": "https://github.com/devnoname120/RegistryEditorMOD/releases",
-    "ua": "2026-08-13T15:34:48.630990+00:00"
   },
   {
     "id": "brickrace-1990",
