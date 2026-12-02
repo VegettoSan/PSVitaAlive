@@ -125,7 +125,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/xesf/manhunt-releases/releases/download/v0.10.12/manhunt-v0.10.12-vita.vpk",
+        "u": "https://archive.org/download/manhunt-1-2-ps-vita-port/manhunt%20v0.10.12.vpk",
         "sz": 1892630,
         "rec": true
       },
@@ -235,7 +235,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Buyukcaglar/NFSSE/releases/download/v1.6.0/NFSSE-v1.6.0-PSVita-nodata.vpk",
+        "u": "https://archive.org/download/psvitaalive-nfsse/nfsse%20v1.6.0.vpk",
         "rec": true
       }
     ]
@@ -275,7 +275,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/gt5juanpiquer-star/PSVitaHub/releases/download/v1.3.4/PSVitaHub.vpk",
+        "u": "https://archive.org/download/psvitaalive-psvitahub/psvitahub%20v1.3.4.vpk",
         "rec": true
       }
     ]
