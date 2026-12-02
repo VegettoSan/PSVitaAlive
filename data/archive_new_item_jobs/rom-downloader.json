@@ -31,7 +31,8 @@
   "attempted": [
     "rom-downloader v1.vpk",
     "icon0.png",
-    "shot_01.png"
+    "shot_01.png",
+    "SOURCES.txt"
   ],
   "status": "CREATING",
   "created_at": "2026-12-02T05:50:11+00:00",
