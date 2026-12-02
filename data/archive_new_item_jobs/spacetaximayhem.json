@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/spacetaximayhem/1094b7aaecc5850315e153decd09374f4500e5e499aa9861a9e18be9a3c7bb22.png": "shot_01.png"
   },
   "attempted": [
-    "spacetaximayhem v1.6.0.vpk"
+    "spacetaximayhem v1.6.0.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-02T05:05:35+00:00",
