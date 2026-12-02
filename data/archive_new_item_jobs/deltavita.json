@@ -1,0 +1,56 @@
+{
+  "app_id": "deltavita",
+  "identifier": "psvitaalive-deltavita",
+  "source_url": "https://github.com/MetalSyntax/DeltaVita/releases/download/v0.1.0-beta/DeltaVita-0.1.0-beta.vpk",
+  "files": {
+    "deltavita v0.1.0-beta.vpk": {
+      "size": 12528166,
+      "md5": "427bad102db46c93f69f51ba708355fc",
+      "sha256": "c04fa188c25c908d739c03054a23f2cf07847eb473e8aa514074156f1a476573"
+    },
+    "icon0.png": {
+      "size": 3656,
+      "md5": "c109b60f432ba56c8222456c63abc8ea",
+      "sha256": "216cf6fd675167bd1406411152b4e3c119d7cb911923a4da6d5c50706095a9c5"
+    },
+    "shot_01.png": {
+      "size": 105542,
+      "md5": "c5db9549f32c795b0e51aeff709acc03",
+      "sha256": "e0e08482a2bf970da9bcf84fca284d393b559aabe150dfc3648ac001fb7ac6cf"
+    },
+    "shot_02.png": {
+      "size": 95545,
+      "md5": "f55c6d8910c0c4650dd7451098a9dafc",
+      "sha256": "bf6d5850c63efc952bec10cbc02f54d22519550e82cc7ca80d5947db447fd9d9"
+    },
+    "SOURCES.txt": {
+      "size": 834,
+      "md5": "4531ae7b64bf5f712ab039023eef0ba8",
+      "sha256": "e81306fd11010772ce46f3d2eb33d6677e4f613663a558940a644b223938becb"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/deltavita/216cf6fd675167bd1406411152b4e3c119d7cb911923a4da6d5c50706095a9c5.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/deltavita/e0e08482a2bf970da9bcf84fca284d393b559aabe150dfc3648ac001fb7ac6cf.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/deltavita/bf6d5850c63efc952bec10cbc02f54d22519550e82cc7ca80d5947db447fd9d9.png": "shot_02.png"
+  },
+  "attempted": [
+    "deltavita v0.1.0-beta.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-02T20:29:27+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "DLTV00001",
+    "name": "DeltaVita",
+    "search_title": "DeltaVita",
+    "version": "0.1.0-beta",
+    "repo": "MetalSyntax/DeltaVita",
+    "tag": "v0.1.0-beta",
+    "asset": "DeltaVita-0.1.0-beta.vpk",
+    "url": "https://github.com/MetalSyntax/DeltaVita/releases/download/v0.1.0-beta/DeltaVita-0.1.0-beta.vpk",
+    "size": 12528166,
+    "sha256": "c04fa188c25c908d739c03054a23f2cf07847eb473e8aa514074156f1a476573",
+    "creator": "MetalSyntax"
+  }
+}
