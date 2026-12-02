@@ -35,7 +35,8 @@
     "https://github.com/Shimakaze909/lumivita/releases/download/v1/shot_02.png": "shot_02.png"
   },
   "attempted": [
-    "lumivita v01.01.vpk"
+    "lumivita v01.01.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-02T00:42:57+00:00",
