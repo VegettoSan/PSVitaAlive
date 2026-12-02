@@ -1,0 +1,37 @@
+{
+  "app_id": "surf-vita",
+  "identifier": "psvitaalive-surf-vita",
+  "source_url": "https://github.com/jmverges/surf-vita/releases/download/v0.1.0/SurfVita-0.1.0.vpk",
+  "files": {
+    "surf-vita v0.1.0.vpk": {
+      "size": 503985,
+      "md5": "9e1621a08105d29e33c80ef8d0e1b071",
+      "sha256": "f39975906da8a1ea50fc82831e3c9439a5d33c01fd292e94fccfa5ad871c753d"
+    },
+    "SOURCES.txt": {
+      "size": 315,
+      "md5": "209a8622293ff493c9df20c2ffd91648",
+      "sha256": "3fc94ac301b988e9c2a1fedd2c837f6bdd0f74d0b6023218f989a36ce26b7a07"
+    }
+  },
+  "media": {},
+  "attempted": [
+    "surf-vita v0.1.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-02T05:07:02+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "SURF00001",
+    "name": "Surf for Vita",
+    "search_title": "Surf for Vita",
+    "version": "0.1.0",
+    "repo": "jmverges/surf-vita",
+    "tag": "v0.1.0",
+    "asset": "SurfVita-0.1.0.vpk",
+    "url": "https://github.com/jmverges/surf-vita/releases/download/v0.1.0/SurfVita-0.1.0.vpk",
+    "size": 503985,
+    "sha256": "f39975906da8a1ea50fc82831e3c9439a5d33c01fd292e94fccfa5ad871c753d",
+    "creator": "Juan Manuel"
+  }
+}
