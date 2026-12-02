@@ -16,9 +16,9 @@
   "v": "3.0",
   "vd": "2026-11-04",
   "sz": 31514507,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/trance-pinball-collection/0be96e6693643703bf27e8a0a7a9d69b40c40213809cb25ad4e697b30f226b81.png",
+  "ic": "https://archive.org/download/psvitaalive-trance-pinball-collection/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/trance-pinball-collection/08716829c254144cc1630f1115356ca215e57c2065d6611fe8128a451e271cd9.png"
+    "https://archive.org/download/psvitaalive-trance-pinball-collection/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:1445106973",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/MDashK/Trance-Pinball-Collection/releases/download/v3.0/trancepinball.vpk",
+      "u": "https://archive.org/download/psvitaalive-trance-pinball-collection/trance-pinball-collection%20v3.0.vpk",
       "rec": true
     }
   ]
