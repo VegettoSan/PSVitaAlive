@@ -16,10 +16,10 @@
   "v": "1.0.0",
   "vd": "2026-10-11",
   "sz": 1238088,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitastoragehealth/7cab5d883b727848115fc19499fed5071db34f18472742b6ff587c9611efeda9.png",
+  "ic": "https://archive.org/download/psvitaalive-vitastoragehealth/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitastoragehealth/90d0ca4a2f1d8a57dd6d515c0ef5e8c164dda2aa1f1c3c8b46e0dc4202be059e.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitastoragehealth/27646c8090c2de2b7dffafe452a0413d89086f2bfd9dc78ecc34454ad9fdfb3a.png"
+    "https://archive.org/download/psvitaalive-vitastoragehealth/shot_01.png",
+    "https://archive.org/download/psvitaalive-vitastoragehealth/shot_02.png"
   ],
   "sn": "Orbit",
   "si": "gh:1413928793",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/HoloFlix/VitaStorageHealth/releases/download/v1.0.0/VitaStorageHealth.vpk",
+      "u": "https://archive.org/download/psvitaalive-vitastoragehealth/vitastoragehealth%20v1.0.0.vpk",
       "rec": true
     }
   ]
