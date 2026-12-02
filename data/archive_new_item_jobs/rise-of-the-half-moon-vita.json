@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rise-of-the-half-moon-vita/bfba352e9a4a96e3857a67d9ee57f509e9327430670afa4b4d32a9e587c3c4e5.png": "shot_01.png"
   },
   "attempted": [
-    "rise-of-the-half-moon-vita v1.10.vpk"
+    "rise-of-the-half-moon-vita v1.10.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-02T05:52:35+00:00",
