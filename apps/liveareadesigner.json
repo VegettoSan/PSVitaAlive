@@ -17,9 +17,9 @@
   "v": "1.31",
   "vd": "2026-10-18",
   "sz": 2167041,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/liveareadesigner/7005151c30d8c1a05354d12ae6195215eb3653e36f4ca8aefe8d79f4596821a6.png",
+  "ic": "https://archive.org/download/psvitaalive-liveareadesigner/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/liveareadesigner/7005151c30d8c1a05354d12ae6195215eb3653e36f4ca8aefe8d79f4596821a6.png"
+    "https://archive.org/download/psvitaalive-liveareadesigner/icon0.png"
   ],
   "sn": "Orbit",
   "si": "gh:1421284415",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/robin994/LiveAreaDesigner/releases/download/v1.31/LIVAREA01.vpk",
+      "u": "https://archive.org/download/psvitaalive-liveareadesigner/liveareadesigner%20v1.31.vpk",
       "rec": true
     }
   ]
