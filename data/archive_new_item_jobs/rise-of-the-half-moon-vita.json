@@ -1,0 +1,50 @@
+{
+  "app_id": "rise-of-the-half-moon-vita",
+  "identifier": "psvitaalive-rise-of-the-half-moon-vita",
+  "source_url": "https://github.com/MDashK/Rise-of-the-half-moon-vita/releases/download/v1.10/RiseHalfMoon-PSVita-v1.10.vpk",
+  "files": {
+    "rise-of-the-half-moon-vita v1.10.vpk": {
+      "size": 3238987,
+      "md5": "36e90b505eb47911a724a5a8231e57a3",
+      "sha256": "4924172a37a22267e0ee23112a25ece7492acd423c27beaa5de143f739d1b1bc"
+    },
+    "icon0.png": {
+      "size": 11247,
+      "md5": "50d519d03b68ca5928bb60db3be9fbcf",
+      "sha256": "905319f6950c62a90056f81285bad1351cd553774c827b870ea556a7e88101ae"
+    },
+    "shot_01.png": {
+      "size": 382901,
+      "md5": "92141980f782afd89d71d9ce26951ac5",
+      "sha256": "bfba352e9a4a96e3857a67d9ee57f509e9327430670afa4b4d32a9e587c3c4e5"
+    },
+    "SOURCES.txt": {
+      "size": 733,
+      "md5": "de888bc50f2b3a51557ac4d2585e3ce7",
+      "sha256": "5fc11276c17714c6c8710371d94141449c57dce9768d60586e2cf7940f30d230"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rise-of-the-half-moon-vita/905319f6950c62a90056f81285bad1351cd553774c827b870ea556a7e88101ae.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rise-of-the-half-moon-vita/bfba352e9a4a96e3857a67d9ee57f509e9327430670afa4b4d32a9e587c3c4e5.png": "shot_01.png"
+  },
+  "attempted": [
+    "rise-of-the-half-moon-vita v1.10.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-02T05:52:35+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "RHMOON001",
+    "name": "Rise of the Half Moon",
+    "search_title": "Rise of the Half Moon",
+    "version": "1.10",
+    "repo": "MDashK/Rise-of-the-half-moon-vita",
+    "tag": "v1.10",
+    "asset": "RiseHalfMoon-PSVita-v1.10.vpk",
+    "url": "https://github.com/MDashK/Rise-of-the-half-moon-vita/releases/download/v1.10/RiseHalfMoon-PSVita-v1.10.vpk",
+    "size": 3238987,
+    "sha256": "4924172a37a22267e0ee23112a25ece7492acd423c27beaa5de143f739d1b1bc",
+    "creator": "MDashK"
+  }
+}
