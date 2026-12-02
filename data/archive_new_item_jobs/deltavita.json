@@ -36,7 +36,8 @@
   },
   "attempted": [
     "deltavita v0.1.0-beta.vpk",
-    "icon0.png"
+    "icon0.png",
+    "shot_01.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-02T20:29:27+00:00",
