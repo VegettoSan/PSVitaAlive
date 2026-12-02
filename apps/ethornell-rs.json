@@ -1,0 +1,40 @@
+{
+  "id": "ethornell-rs",
+  "tid": "ETHORNELL",
+  "n": "Ethornell",
+  "d": "ethornell-rs is a reimplementation of the Ethornell / BURIKO General Interpreter (a.k.a. \"BGI\") visual novel engine.",
+  "ld": "The runtime detects the native game identifier from the comparison in `system.arc:ipl._bp`. If detection is unavailable, the identifier falls back to `Tayutama2TV`. For example:",
+  "aids": [
+    "xmoezzz"
+  ],
+  "cid": "games",
+  "sids": [
+    "visual-novel"
+  ],
+  "req": "- no data",
+  "st": "Archive",
+  "v": "pre-release",
+  "vd": "2026-12-02",
+  "sz": 7182445,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/games.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/games.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1286170710",
+  "su": "https://github.com/xmoezzz/ethornell-rs",
+  "rp": "https://github.com/xmoezzz/ethornell-rs/releases/tag/pre-release",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/xmoezzz/ethornell-rs"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/xmoezzz/ethornell-rs/releases/download/pre-release/ethornell-psvita.vpk",
+      "rec": true
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "app_id": "deltavita",
+  "candidate_key": "gh:1472233608",
+  "repo": "MetalSyntax/DeltaVita",
+  "tag": "v0.1.0-beta",
+  "sha256": "c04fa188c25c908d739c03054a23f2cf07847eb473e8aa514074156f1a476573"
+}

@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "app_id": "void-trader",
+  "candidate_key": "gh:1453098380",
+  "repo": "Syncriel/void-trader",
+  "tag": "v1.8.1",
+  "sha256": "1cafe79edbfc244cd42a3e68fec2cc5286146e293846ab296b6c3985acbc46f4"
+}

@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "app_id": "vibe-ps-vita-music-player",
+  "candidate_key": "gh:1462890324",
+  "repo": "disp06/vibe-ps-vita-music-player",
+  "tag": "v1.1.0",
+  "sha256": "3743b6a7950a7729b3e056b0dcdd7dce6fefdec1cb6e760c3fa8f0b961f66851"
+}

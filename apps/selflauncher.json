@@ -1,0 +1,41 @@
+{
+  "id": "selflauncher",
+  "tid": "SELF00001",
+  "n": "Self Launcher",
+  "d": "PAF application to browse the vita and launch self files directly with optional arguments",
+  "ld": "PAF application to browse the vita and launch self files directly with optional arguments",
+  "aids": [
+    "m-ibrahim"
+  ],
+  "cid": "utilities",
+  "sids": [
+    "other"
+  ],
+  "req": "- no data",
+  "st": "Legacy",
+  "v": "1.1",
+  "vd": "2023-03-30",
+  "sz": 59001,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/selflauncher/3dadb19fd7555bf89c2d9e142e06092bef354fc791457a020a89c18c979d334b.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/selflauncher/d2b8d5b1a7b99f8de1bde164f46469ae0312585ed36dc559d9180cd228e9558a.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/selflauncher/39883a3d41c9b86d90ad628c6c1d310ce9685a28a9ad1d86c0084b76b0f0a9a7.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:596527006",
+  "su": "https://github.com/Ibrahim778/SelfLauncher",
+  "rp": "https://github.com/Ibrahim778/SelfLauncher/releases/tag/V1.1",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/Ibrahim778/SelfLauncher"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/Ibrahim778/SelfLauncher/releases/download/V1.1/SelfLauncher.vpk",
+      "rec": true
+    }
+  ]
+}

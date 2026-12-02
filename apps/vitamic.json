@@ -1,0 +1,40 @@
+{
+  "id": "vitamic",
+  "tid": "VMIC00001",
+  "n": "Vita Mic",
+  "d": "1. Connect Vita's audio out to PC's audio in with audio cable. 2. Launch App 3. Done (?)",
+  "ld": "1. Connect Vita's audio out to PC's audio in with audio cable. 2. Launch App 3. Done (?)",
+  "aids": [
+    "m-ibrahim"
+  ],
+  "cid": "media",
+  "sids": [
+    "audio"
+  ],
+  "req": "- no data",
+  "st": "Legacy",
+  "v": "1.1",
+  "vd": "2021-09-25",
+  "sz": 9990,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/media.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/media.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:410181604",
+  "su": "https://github.com/Ibrahim778/VitaMic",
+  "rp": "https://github.com/Ibrahim778/VitaMic/releases/tag/V1.1",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/Ibrahim778/VitaMic"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/Ibrahim778/VitaMic/releases/download/V1.1/VitaMic.vpk",
+      "rec": true
+    }
+  ]
+}

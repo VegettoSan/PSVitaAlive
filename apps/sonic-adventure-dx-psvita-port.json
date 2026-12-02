@@ -1,0 +1,40 @@
+{
+  "id": "sonic-adventure-dx-psvita-port",
+  "tid": "SADX00001",
+  "n": "SADX Vita",
+  "d": "Sonic Adventure DX PSVita port, a fan port that allows you to play the Steam version on your psvita!",
+  "ld": "Sonic Adventure DX PSVita port, a fan port that allows you to play the Steam version on your psvita! Warning! This is an ai assisted port (if this is an issue, do not use this port) At the time of writing, consider anything in the test branch to be a w.i.p and heavily subject to bugs, glitches and perhaps performance issues.",
+  "aids": [
+    "acer-2006"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- Just a pre release alpha, don't expect perfection in any way. As such if you do run into any bugs or glitches, please do let me know, as it would be most helpful. A reminder, this does not contain any game files and you will need to source them yourself from your own legitimate PC copy",
+  "st": "Archive",
+  "v": "pre_alpha",
+  "vd": "2026-11-30",
+  "sz": 3645476,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/sonic-adventure-dx-psvita-port/1baa042193e04d9191cdb5bf3cd093800174b230cc6b2a25b7c32faeb0280d23.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/sonic-adventure-dx-psvita-port/5fee164fe62820ecc77d59cb669ef0d62a2244885ebb4b99c7dfd08fcd3c6539.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1477264077",
+  "su": "https://github.com/Acer-2006/Sonic-Adventure-DX-PSVita-port",
+  "rp": "https://github.com/Acer-2006/Sonic-Adventure-DX-PSVita-port/releases/tag/pre_alpha",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/Acer-2006/Sonic-Adventure-DX-PSVita-port"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/Acer-2006/Sonic-Adventure-DX-PSVita-port/releases/download/pre_alpha/sadx_vita.vpk",
+      "rec": true
+    }
+  ]
+}

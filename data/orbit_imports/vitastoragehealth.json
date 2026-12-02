@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "app_id": "vitastoragehealth",
+  "candidate_key": "gh:1413928793",
+  "repo": "HoloFlix/VitaStorageHealth",
+  "tag": "v1.0.0",
+  "sha256": "a87deb94b72ac35da7e32b0c56677c50bf2e6bd88daa89ab837732395191dcb2"
+}

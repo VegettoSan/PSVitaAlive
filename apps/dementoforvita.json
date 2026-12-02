@@ -1,0 +1,41 @@
+{
+  "id": "dementoforvita",
+  "tid": "HGRD00001",
+  "n": "Haunting Ground",
+  "d": "Unofficial PS Vita port of Haunting Ground (PS2), built on OpenHuey. No game data included: requires your own USA copy (DATA.CVM + SLUS_210.75). Beta.",
+  "ld": "Port experimental (beta) de Haunting Ground (PS2) para o PS Vita, feito sobre o OpenHuey (GPL-3). **Nenhum dado do jogo vem junto**: você precisa da sua própria cópia do jogo (versão americana, SLUS-21075).",
+  "aids": [
+    "fenixfelix"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- ⚠️ No game data included. You need your own copy of the game (USA, SLUS-21075).\n- From your own game ISO, copy to ux0:data/hg/:\n- No game data included. Put your own DATA.CVM and SLUS_210.75 (USA disc) in ux0:data/hg/,",
+  "st": "Archive",
+  "v": "0.1.0-beta",
+  "vd": "2026-11-29",
+  "sz": 2542962,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dementoforvita/acabf1c3428298468347eabf547899d5e3c986b1c2d3f667d963554ebf4a7ac8.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dementoforvita/95826366ac59a30a8261036691e31e377c3cd0c933dcfde35cc5f96dca184ae3.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dementoforvita/5a35ddf8fd8fadef2d36b115d27efeb99f311584e9fe43832c661832a1fd742d.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1476210074",
+  "su": "https://github.com/fenixfelix/DEMENTOforVITA",
+  "rp": "https://github.com/fenixfelix/DEMENTOforVITA/releases/tag/v0.1.0-beta",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/fenixfelix/DEMENTOforVITA"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/fenixfelix/DEMENTOforVITA/releases/download/v0.1.0-beta/HauntingGround_Vita.vpk",
+      "rec": true
+    }
+  ]
+}

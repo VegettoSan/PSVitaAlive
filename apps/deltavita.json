@@ -1,0 +1,41 @@
+{
+  "id": "deltavita",
+  "tid": "DLTV00001",
+  "n": "DeltaVita",
+  "d": "Unofficial native PS Vita port inspired by Delta: libretro cores, .deltaskin skins in portrait and landscape, PlayStation-style UI",
+  "ld": "An unofficial, native **PS Vita take on Delta**, Riley Testut's multi-system iOS emulator. DeltaVita is not affiliated with Delta or Riley Testut. It is a native launcher (vita2d) plus one libretro core per console, each statically linked into its own app and started with `sceAppMgrLoadExec`. Its sister project is DeltaDroid (Android).",
+  "aids": [
+    "metalsyntax"
+  ],
+  "cid": "emulators",
+  "sids": [
+    "multi-system"
+  ],
+  "req": "- Copy your ROMs to ux0:data/DeltaVita/roms/.\n- Copy your ROMs to ux0:data/DeltaVita/roms/ (subfolders are read up to 2 levels deep).\n- Copy the result to ux0:data/DeltaVita/skins/<console>/.\n- Games, BIOS files and Delta's skins are never distributed. You always need your own legally obtained copies.",
+  "st": "Archive",
+  "v": "0.1.0-beta",
+  "vd": "2026-11-25",
+  "sz": 12528166,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/deltavita/216cf6fd675167bd1406411152b4e3c119d7cb911923a4da6d5c50706095a9c5.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/deltavita/e0e08482a2bf970da9bcf84fca284d393b559aabe150dfc3648ac001fb7ac6cf.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/deltavita/bf6d5850c63efc952bec10cbc02f54d22519550e82cc7ca80d5947db447fd9d9.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1472233608",
+  "su": "https://github.com/MetalSyntax/DeltaVita",
+  "rp": "https://github.com/MetalSyntax/DeltaVita/releases/tag/v0.1.0-beta",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/MetalSyntax/DeltaVita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/MetalSyntax/DeltaVita/releases/download/v0.1.0-beta/DeltaVita-0.1.0-beta.vpk",
+      "rec": true
+    }
+  ]
+}

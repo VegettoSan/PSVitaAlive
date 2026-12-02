@@ -1,0 +1,40 @@
+{
+  "id": "vibe-ps-vita-music-player",
+  "tid": "VIBE00001",
+  "n": "Vibe",
+  "d": "A lightweight native homebrew music player for the PlayStation Vita (tuned for the PCH-1000 OLED), with three animated skins, portrait and landscape layouts, background playback and an aggressive battery policy.",
+  "ld": "A lightweight native homebrew music player for the PlayStation Vita (tuned for the PCH-1000 OLED), with three animated skins, portrait and landscape layouts, background playback and an aggressive battery policy.",
+  "aids": [
+    "disp06"
+  ],
+  "cid": "media",
+  "sids": [
+    "music-player"
+  ],
+  "req": "- Grab vibe.vpk from Releases (https://github.com/disp06/vibe-ps-vita-music-player/releases/latest), copy it to the Vita and install it with VitaShell (HENkaku/Enso).\n- Put music anywhere on ux0: or uma0: — ux0:music opens first.",
+  "st": "Archive",
+  "v": "1.1.0",
+  "vd": "2026-11-26",
+  "sz": 2161064,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vibe-ps-vita-music-player/6cf582f595d6c9245b0c1d7911630b12e4a24b616cfb8cf514acb5a1e34abd72.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vibe-ps-vita-music-player/a3df04e2dfa370274a6b13e1cfc73d418ee004acc2db8089e2e671d8be5758ca.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1462890324",
+  "su": "https://github.com/disp06/vibe-ps-vita-music-player",
+  "rp": "https://github.com/disp06/vibe-ps-vita-music-player/releases/tag/v1.1.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/disp06/vibe-ps-vita-music-player"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/disp06/vibe-ps-vita-music-player/releases/download/v1.1.0/vibe.vpk",
+      "rec": true
+    }
+  ]
+}

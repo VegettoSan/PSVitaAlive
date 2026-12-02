@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "app_id": "sonic-adventure-dx-psvita-port",
+  "candidate_key": "gh:1477264077",
+  "repo": "Acer-2006/Sonic-Adventure-DX-PSVita-port",
+  "tag": "pre_alpha",
+  "sha256": "c930c0f12cbfa8b8b2c836206843d401cc72d39102074078baf3658b33b1b8f9"
+}

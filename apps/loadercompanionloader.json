@@ -1,0 +1,40 @@
+{
+  "id": "loadercompanionloader",
+  "tid": "LOADCOMP0",
+  "n": "Loader Companion Loader",
+  "d": "App that will load my 2 plugins loaderCompanion and loaderCompanionKernel for use with VitaFTPI-Core.",
+  "ld": "App that will load my 2 plugins loaderCompanion and loaderCompanionKernel for use with VitaFTPI-Core. Use if you don't know how to install plugins or are scared and want to prevent bricks.",
+  "aids": [
+    "m-ibrahim"
+  ],
+  "cid": "utilities",
+  "sids": [
+    "installer"
+  ],
+  "req": "- App that will load my 2 plugins loaderCompanion and loaderCompanionKernel for use with VitaFTPI-Core. Use if you don't know how to install plugins or are scared and want to prevent bricks.",
+  "st": "Legacy",
+  "v": "1.0",
+  "vd": "2021-05-09",
+  "sz": 112476,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/loadercompanionloader/87e44e514485962af63559513afa2d45ed3a62e1b454834fc7e0178f2c3c179a.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/loadercompanionloader/08def2d0ce08e004fc4d8732ff0c79bcd03af041357f7801413b41593aa0f6c7.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:365707105",
+  "su": "https://github.com/Ibrahim778/LoaderCompanionLoader",
+  "rp": "https://github.com/Ibrahim778/LoaderCompanionLoader/releases/tag/V1.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/Ibrahim778/LoaderCompanionLoader"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/Ibrahim778/LoaderCompanionLoader/releases/download/V1.0/LoaderCompanionLoader.vpk",
+      "rec": true
+    }
+  ]
+}

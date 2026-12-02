@@ -1,0 +1,40 @@
+{
+  "id": "void-trader",
+  "tid": "VTRD00001",
+  "n": "Void Trader",
+  "d": "A space trading game for the PS Vita: trade between real nearby stars, fight pirates, mine asteroids, take missions for the powers and factions of a living galaxy, and dock by hand with spinning stations.",
+  "ld": "A space trading game for the PS Vita: trade between real nearby stars, fight pirates, mine asteroids, take missions for the powers and factions of a living galaxy, and dock by hand with spinning stations. An unofficial fan homage to Elite and Frontier.",
+  "aids": [
+    "syncriel"
+  ],
+  "cid": "games",
+  "sids": [
+    "other"
+  ],
+  "req": "- Your PS Vita needs homebrew enabled (HENkaku or Ensō) and VitaShell.",
+  "st": "Archive",
+  "v": "1.8.1",
+  "vd": "2026-11-28",
+  "sz": 3766984,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/void-trader/5f4f8003ee5c956c0af25477622c521eac8fafdf45fe0b507e464ca01f2afb97.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/void-trader/c81a7989e2422103e491a219907bed20f823dec2aa331f4ddf0b1aecf2237eb7.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1453098380",
+  "su": "https://github.com/Syncriel/void-trader",
+  "rp": "https://github.com/Syncriel/void-trader/releases/tag/v1.8.1",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/Syncriel/void-trader"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/Syncriel/void-trader/releases/download/v1.8.1/voidtrader-v1.8.1.vpk",
+      "rec": true
+    }
+  ]
+}

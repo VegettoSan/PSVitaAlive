@@ -52,6 +52,46 @@
     "ua": "2026-08-13T15:34:48.630990+00:00"
   },
   {
+    "id": "ethornell-rs",
+    "tid": "ETHORNELL",
+    "n": "Ethornell",
+    "d": "ethornell-rs is a reimplementation of the Ethornell / BURIKO General Interpreter (a.k.a. \"BGI\") visual novel engine.",
+    "ld": "The runtime detects the native game identifier from the comparison in `system.arc:ipl._bp`. If detection is unavailable, the identifier falls back to `Tayutama2TV`. For example:",
+    "aids": [
+      "xmoezzz"
+    ],
+    "cid": "games",
+    "sids": [
+      "visual-novel"
+    ],
+    "req": "- no data",
+    "st": "Archive",
+    "v": "pre-release",
+    "vd": "2026-12-02",
+    "sz": 7182445,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/games.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/games.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1286170710",
+    "su": "https://github.com/xmoezzz/ethornell-rs",
+    "rp": "https://github.com/xmoezzz/ethornell-rs/releases/tag/pre-release",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/xmoezzz/ethornell-rs"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/xmoezzz/ethornell-rs/releases/download/pre-release/ethornell-psvita.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "kingdom-hearts-358-2-days",
     "tid": "KHDD00358",
     "n": "Kingdom Hearts 358/2 Days",
@@ -1283,6 +1323,46 @@
     ]
   },
   {
+    "id": "sonic-adventure-dx-psvita-port",
+    "tid": "SADX00001",
+    "n": "SADX Vita",
+    "d": "Sonic Adventure DX PSVita port, a fan port that allows you to play the Steam version on your psvita!",
+    "ld": "Sonic Adventure DX PSVita port, a fan port that allows you to play the Steam version on your psvita! Warning! This is an ai assisted port (if this is an issue, do not use this port) At the time of writing, consider anything in the test branch to be a w.i.p and heavily subject to bugs, glitches and perhaps performance issues.",
+    "aids": [
+      "acer-2006"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- Just a pre release alpha, don't expect perfection in any way. As such if you do run into any bugs or glitches, please do let me know, as it would be most helpful. A reminder, this does not contain any game files and you will need to source them yourself from your own legitimate PC copy",
+    "st": "Archive",
+    "v": "pre_alpha",
+    "vd": "2026-11-30",
+    "sz": 3645476,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/sonic-adventure-dx-psvita-port/1baa042193e04d9191cdb5bf3cd093800174b230cc6b2a25b7c32faeb0280d23.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/sonic-adventure-dx-psvita-port/5fee164fe62820ecc77d59cb669ef0d62a2244885ebb4b99c7dfd08fcd3c6539.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1477264077",
+    "su": "https://github.com/Acer-2006/Sonic-Adventure-DX-PSVita-port",
+    "rp": "https://github.com/Acer-2006/Sonic-Adventure-DX-PSVita-port/releases/tag/pre_alpha",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Acer-2006/Sonic-Adventure-DX-PSVita-port"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Acer-2006/Sonic-Adventure-DX-PSVita-port/releases/download/pre_alpha/sadx_vita.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "soundshaper",
     "tid": "SSHP00001",
     "n": "SoundShaper",
@@ -1604,6 +1684,47 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://github.com/joyrider3774/blockdude_embedded/releases/download/v1.0/Vita_Blockdude.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "dementoforvita",
+    "tid": "HGRD00001",
+    "n": "Haunting Ground",
+    "d": "Unofficial PS Vita port of Haunting Ground (PS2), built on OpenHuey. No game data included: requires your own USA copy (DATA.CVM + SLUS_210.75). Beta.",
+    "ld": "Port experimental (beta) de Haunting Ground (PS2) para o PS Vita, feito sobre o OpenHuey (GPL-3). **Nenhum dado do jogo vem junto**: você precisa da sua própria cópia do jogo (versão americana, SLUS-21075).",
+    "aids": [
+      "fenixfelix"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- ⚠️ No game data included. You need your own copy of the game (USA, SLUS-21075).\n- From your own game ISO, copy to ux0:data/hg/:\n- No game data included. Put your own DATA.CVM and SLUS_210.75 (USA disc) in ux0:data/hg/,",
+    "st": "Archive",
+    "v": "0.1.0-beta",
+    "vd": "2026-11-29",
+    "sz": 2542962,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dementoforvita/acabf1c3428298468347eabf547899d5e3c986b1c2d3f667d963554ebf4a7ac8.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dementoforvita/95826366ac59a30a8261036691e31e377c3cd0c933dcfde35cc5f96dca184ae3.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dementoforvita/5a35ddf8fd8fadef2d36b115d27efeb99f311584e9fe43832c661832a1fd742d.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1476210074",
+    "su": "https://github.com/fenixfelix/DEMENTOforVITA",
+    "rp": "https://github.com/fenixfelix/DEMENTOforVITA/releases/tag/v0.1.0-beta",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/fenixfelix/DEMENTOforVITA"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/fenixfelix/DEMENTOforVITA/releases/download/v0.1.0-beta/HauntingGround_Vita.vpk",
         "rec": true
       }
     ]
@@ -2915,6 +3036,46 @@
     ]
   },
   {
+    "id": "void-trader",
+    "tid": "VTRD00001",
+    "n": "Void Trader",
+    "d": "A space trading game for the PS Vita: trade between real nearby stars, fight pirates, mine asteroids, take missions for the powers and factions of a living galaxy, and dock by hand with spinning stations.",
+    "ld": "A space trading game for the PS Vita: trade between real nearby stars, fight pirates, mine asteroids, take missions for the powers and factions of a living galaxy, and dock by hand with spinning stations. An unofficial fan homage to Elite and Frontier.",
+    "aids": [
+      "syncriel"
+    ],
+    "cid": "games",
+    "sids": [
+      "other"
+    ],
+    "req": "- Your PS Vita needs homebrew enabled (HENkaku or Ensō) and VitaShell.",
+    "st": "Archive",
+    "v": "1.8.1",
+    "vd": "2026-11-28",
+    "sz": 3766984,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/void-trader/5f4f8003ee5c956c0af25477622c521eac8fafdf45fe0b507e464ca01f2afb97.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/void-trader/c81a7989e2422103e491a219907bed20f823dec2aa331f4ddf0b1aecf2237eb7.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1453098380",
+    "su": "https://github.com/Syncriel/void-trader",
+    "rp": "https://github.com/Syncriel/void-trader/releases/tag/v1.8.1",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Syncriel/void-trader"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Syncriel/void-trader/releases/download/v1.8.1/voidtrader-v1.8.1.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "raptor-vita-port",
     "tid": "RAPT00001",
     "n": "Raptor Vita Port",
@@ -3269,6 +3430,46 @@
     ]
   },
   {
+    "id": "vibe-ps-vita-music-player",
+    "tid": "VIBE00001",
+    "n": "Vibe",
+    "d": "A lightweight native homebrew music player for the PlayStation Vita (tuned for the PCH-1000 OLED), with three animated skins, portrait and landscape layouts, background playback and an aggressive battery policy.",
+    "ld": "A lightweight native homebrew music player for the PlayStation Vita (tuned for the PCH-1000 OLED), with three animated skins, portrait and landscape layouts, background playback and an aggressive battery policy.",
+    "aids": [
+      "disp06"
+    ],
+    "cid": "media",
+    "sids": [
+      "music-player"
+    ],
+    "req": "- Grab vibe.vpk from Releases (https://github.com/disp06/vibe-ps-vita-music-player/releases/latest), copy it to the Vita and install it with VitaShell (HENkaku/Enso).\n- Put music anywhere on ux0: or uma0: — ux0:music opens first.",
+    "st": "Archive",
+    "v": "1.1.0",
+    "vd": "2026-11-26",
+    "sz": 2161064,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vibe-ps-vita-music-player/6cf582f595d6c9245b0c1d7911630b12e4a24b616cfb8cf514acb5a1e34abd72.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vibe-ps-vita-music-player/a3df04e2dfa370274a6b13e1cfc73d418ee004acc2db8089e2e671d8be5758ca.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1462890324",
+    "su": "https://github.com/disp06/vibe-ps-vita-music-player",
+    "rp": "https://github.com/disp06/vibe-ps-vita-music-player/releases/tag/v1.1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/disp06/vibe-ps-vita-music-player"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/disp06/vibe-ps-vita-music-player/releases/download/v1.1.0/vibe.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "bo1-zombies",
     "tid": "BOZM00001",
     "n": "BO1 Zombies",
@@ -3397,6 +3598,47 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-deathsmiles-vita/deathsmiles-vita%20v1.0.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "deltavita",
+    "tid": "DLTV00001",
+    "n": "DeltaVita",
+    "d": "Unofficial native PS Vita port inspired by Delta: libretro cores, .deltaskin skins in portrait and landscape, PlayStation-style UI",
+    "ld": "An unofficial, native **PS Vita take on Delta**, Riley Testut's multi-system iOS emulator. DeltaVita is not affiliated with Delta or Riley Testut. It is a native launcher (vita2d) plus one libretro core per console, each statically linked into its own app and started with `sceAppMgrLoadExec`. Its sister project is DeltaDroid (Android).",
+    "aids": [
+      "metalsyntax"
+    ],
+    "cid": "emulators",
+    "sids": [
+      "multi-system"
+    ],
+    "req": "- Copy your ROMs to ux0:data/DeltaVita/roms/.\n- Copy your ROMs to ux0:data/DeltaVita/roms/ (subfolders are read up to 2 levels deep).\n- Copy the result to ux0:data/DeltaVita/skins/<console>/.\n- Games, BIOS files and Delta's skins are never distributed. You always need your own legally obtained copies.",
+    "st": "Archive",
+    "v": "0.1.0-beta",
+    "vd": "2026-11-25",
+    "sz": 12528166,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/deltavita/216cf6fd675167bd1406411152b4e3c119d7cb911923a4da6d5c50706095a9c5.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/deltavita/e0e08482a2bf970da9bcf84fca284d393b559aabe150dfc3648ac001fb7ac6cf.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/deltavita/bf6d5850c63efc952bec10cbc02f54d22519550e82cc7ca80d5947db447fd9d9.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1472233608",
+    "su": "https://github.com/MetalSyntax/DeltaVita",
+    "rp": "https://github.com/MetalSyntax/DeltaVita/releases/tag/v0.1.0-beta",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/MetalSyntax/DeltaVita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/MetalSyntax/DeltaVita/releases/download/v0.1.0-beta/DeltaVita-0.1.0-beta.vpk",
         "rec": true
       }
     ]
@@ -15070,6 +15312,47 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-vitairc/vitairc%20v1.5.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "vitastoragehealth",
+    "tid": "VSHL00001",
+    "n": "Vita Storage Health",
+    "d": "Vita Storage Health is an all-in-one storage diagnostic, benchmarking, maintenance, and TaiHEN plugin management suite for the PlayStation Vita (PCH-1000 / PCH-2000 / PS TV).",
+    "ld": "Developed in native C using Vita2D, it provides deep hardware inspection, real-time read/write throughput benchmarks, sector surface health scanning, fake MicroSD card capacity detection, system maintenance tools, and a protected TaiHEN plugin manager.",
+    "aids": [
+      "holoflix"
+    ],
+    "cid": "plugins",
+    "sids": [
+      "storage"
+    ],
+    "req": "- no data",
+    "st": "Archive",
+    "v": "1.0.0",
+    "vd": "2026-10-11",
+    "sz": 1238088,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitastoragehealth/7cab5d883b727848115fc19499fed5071db34f18472742b6ff587c9611efeda9.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitastoragehealth/90d0ca4a2f1d8a57dd6d515c0ef5e8c164dda2aa1f1c3c8b46e0dc4202be059e.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitastoragehealth/27646c8090c2de2b7dffafe452a0413d89086f2bfd9dc78ecc34454ad9fdfb3a.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1413928793",
+    "su": "https://github.com/HoloFlix/VitaStorageHealth",
+    "rp": "https://github.com/HoloFlix/VitaStorageHealth/releases/tag/v1.0.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/HoloFlix/VitaStorageHealth"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/HoloFlix/VitaStorageHealth/releases/download/v1.0.0/VitaStorageHealth.vpk",
         "rec": true
       }
     ]
@@ -40521,6 +40804,47 @@
     "ua": "2026-08-13T15:34:48.500037+00:00"
   },
   {
+    "id": "selflauncher",
+    "tid": "SELF00001",
+    "n": "Self Launcher",
+    "d": "PAF application to browse the vita and launch self files directly with optional arguments",
+    "ld": "PAF application to browse the vita and launch self files directly with optional arguments",
+    "aids": [
+      "m-ibrahim"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "other"
+    ],
+    "req": "- no data",
+    "st": "Legacy",
+    "v": "1.1",
+    "vd": "2023-03-30",
+    "sz": 59001,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/selflauncher/3dadb19fd7555bf89c2d9e142e06092bef354fc791457a020a89c18c979d334b.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/selflauncher/d2b8d5b1a7b99f8de1bde164f46469ae0312585ed36dc559d9180cd228e9558a.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/selflauncher/39883a3d41c9b86d90ad628c6c1d310ce9685a28a9ad1d86c0084b76b0f0a9a7.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:596527006",
+    "su": "https://github.com/Ibrahim778/SelfLauncher",
+    "rp": "https://github.com/Ibrahim778/SelfLauncher/releases/tag/V1.1",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Ibrahim778/SelfLauncher"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Ibrahim778/SelfLauncher/releases/download/V1.1/SelfLauncher.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "real-time-racing-manager-vita",
     "tid": "MANAGERF1",
     "n": "Real-Time Racing Manager Vita",
@@ -49469,6 +49793,46 @@
     "ua": "2026-08-13T15:34:48.569659+00:00"
   },
   {
+    "id": "vitamic",
+    "tid": "VMIC00001",
+    "n": "Vita Mic",
+    "d": "1. Connect Vita's audio out to PC's audio in with audio cable. 2. Launch App 3. Done (?)",
+    "ld": "1. Connect Vita's audio out to PC's audio in with audio cable. 2. Launch App 3. Done (?)",
+    "aids": [
+      "m-ibrahim"
+    ],
+    "cid": "media",
+    "sids": [
+      "audio"
+    ],
+    "req": "- no data",
+    "st": "Legacy",
+    "v": "1.1",
+    "vd": "2021-09-25",
+    "sz": 9990,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/media.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/media.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:410181604",
+    "su": "https://github.com/Ibrahim778/VitaMic",
+    "rp": "https://github.com/Ibrahim778/VitaMic/releases/tag/V1.1",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Ibrahim778/VitaMic"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Ibrahim778/VitaMic/releases/download/V1.1/VitaMic.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "contract-demon-vita",
     "tid": "RNPYDEMON",
     "n": "Contract Demon Vita",
@@ -50334,6 +50698,46 @@
     "su": "https://github.com/Rinnegatamante/jfduke3d-vita",
     "rp": "https://www.psx-place.com/threads/release-jfduke3d-vita-port-of-duke-nukem-3d-nam-with-hardware-acceleration-support.34643/",
     "ua": "2026-08-13T15:34:48.576947+00:00"
+  },
+  {
+    "id": "8bitvita",
+    "tid": "DEBG00002",
+    "n": "8BitVita Companion",
+    "d": "Connect 8Bitdo controllers to the PSVita",
+    "ld": "1. Just turn on the controller in x-input mode and it will connect to the Vita.",
+    "aids": [
+      "m-ibrahim"
+    ],
+    "cid": "plugins",
+    "sids": [
+      "input"
+    ],
+    "req": "- Enable the plugin:",
+    "st": "Legacy",
+    "v": "1.2",
+    "vd": "2021-07-20",
+    "sz": 53153,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/8bitvita/0e45b1b7e06123d93686afb305a9002ca0cecdfe57e4abc9713f0f6a4012bead.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/8bitvita/0e45b1b7e06123d93686afb305a9002ca0cecdfe57e4abc9713f0f6a4012bead.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:385528833",
+    "su": "https://github.com/Ibrahim778/8BitVita",
+    "rp": "https://github.com/Ibrahim778/8BitVita/releases/tag/V1.2",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Ibrahim778/8BitVita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Ibrahim778/8BitVita/releases/download/V1.2/8BitVitaCompanion.vpk",
+        "rec": true
+      }
+    ]
   },
   {
     "id": "fran-bow---chapter-one-fbch42117",
@@ -52072,6 +52476,46 @@
     "su": "https://drive.google.com/drive/mobile/folders/1vjaooZG7vKAfzxjRm98AVzNkygjUBiY9?usp=sharing",
     "rp": "",
     "ua": "2026-08-13T15:34:48.588136+00:00"
+  },
+  {
+    "id": "loadercompanionloader",
+    "tid": "LOADCOMP0",
+    "n": "Loader Companion Loader",
+    "d": "App that will load my 2 plugins loaderCompanion and loaderCompanionKernel for use with VitaFTPI-Core.",
+    "ld": "App that will load my 2 plugins loaderCompanion and loaderCompanionKernel for use with VitaFTPI-Core. Use if you don't know how to install plugins or are scared and want to prevent bricks.",
+    "aids": [
+      "m-ibrahim"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "installer"
+    ],
+    "req": "- App that will load my 2 plugins loaderCompanion and loaderCompanionKernel for use with VitaFTPI-Core. Use if you don't know how to install plugins or are scared and want to prevent bricks.",
+    "st": "Legacy",
+    "v": "1.0",
+    "vd": "2021-05-09",
+    "sz": 112476,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/loadercompanionloader/87e44e514485962af63559513afa2d45ed3a62e1b454834fc7e0178f2c3c179a.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/loadercompanionloader/08def2d0ce08e004fc4d8732ff0c79bcd03af041357f7801413b41593aa0f6c7.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:365707105",
+    "su": "https://github.com/Ibrahim778/LoaderCompanionLoader",
+    "rp": "https://github.com/Ibrahim778/LoaderCompanionLoader/releases/tag/V1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Ibrahim778/LoaderCompanionLoader"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Ibrahim778/LoaderCompanionLoader/releases/download/V1.0/LoaderCompanionLoader.vpk",
+        "rec": true
+      }
+    ]
   },
   {
     "id": "worminator-3",

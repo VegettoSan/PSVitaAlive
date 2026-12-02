@@ -1,0 +1,40 @@
+{
+  "id": "8bitvita",
+  "tid": "DEBG00002",
+  "n": "8BitVita Companion",
+  "d": "Connect 8Bitdo controllers to the PSVita",
+  "ld": "1. Just turn on the controller in x-input mode and it will connect to the Vita.",
+  "aids": [
+    "m-ibrahim"
+  ],
+  "cid": "plugins",
+  "sids": [
+    "input"
+  ],
+  "req": "- Enable the plugin:",
+  "st": "Legacy",
+  "v": "1.2",
+  "vd": "2021-07-20",
+  "sz": 53153,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/8bitvita/0e45b1b7e06123d93686afb305a9002ca0cecdfe57e4abc9713f0f6a4012bead.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/8bitvita/0e45b1b7e06123d93686afb305a9002ca0cecdfe57e4abc9713f0f6a4012bead.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:385528833",
+  "su": "https://github.com/Ibrahim778/8BitVita",
+  "rp": "https://github.com/Ibrahim778/8BitVita/releases/tag/V1.2",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/Ibrahim778/8BitVita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/Ibrahim778/8BitVita/releases/download/V1.2/8BitVitaCompanion.vpk",
+      "rec": true
+    }
+  ]
+}

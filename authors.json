@@ -210,6 +210,21 @@
     "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
   },
   {
+    "id": "acer-2006",
+    "n": "Acer_man",
+    "b": "Developer",
+    "av": "https://avatars.githubusercontent.com/u/65669999?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Acer-2006",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "adecon-production",
     "n": "aDeCon Production",
     "av": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png",
@@ -3472,6 +3487,21 @@
     "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
   },
   {
+    "id": "fenixfelix",
+    "n": "fenix",
+    "b": "I just want to play games",
+    "av": "https://avatars.githubusercontent.com/u/346436510?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/fenixfelix",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "festi",
     "n": "festi",
     "av": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png",
@@ -4462,6 +4492,21 @@
         "t": "Other",
         "n": "Buscar autor",
         "u": "https://github.com/search?q=HisArmMan&type=users",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
+    "id": "holoflix",
+    "n": "HoloFlix",
+    "b": "Developer",
+    "av": "https://avatars.githubusercontent.com/u/192564396?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/HoloFlix",
         "rec": true
       }
     ],
@@ -10337,6 +10382,21 @@
     "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
   },
   {
+    "id": "syncriel",
+    "n": "Syncriel",
+    "b": "Developer",
+    "av": "https://avatars.githubusercontent.com/u/48750756?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Syncriel",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "t64ncollection",
     "n": "T64NCollection",
     "av": "https://github.com/T64NCollection.png",
@@ -11696,6 +11756,21 @@
       }
     ],
     "ic": "https://github.com/TheMrIron2.png"
+  },
+  {
+    "id": "xmoezzz",
+    "n": "xmoe",
+    "b": "It is now safe to turn off your computer",
+    "av": "https://avatars.githubusercontent.com/u/10909416?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/xmoezzz",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
   },
   {
     "id": "xob0t",
