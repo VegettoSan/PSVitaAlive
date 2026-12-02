@@ -1,0 +1,56 @@
+{
+  "app_id": "soundshaper",
+  "identifier": "psvitaalive-soundshaper",
+  "source_url": "https://github.com/nyirsh/soundshaper/releases/download/1.60/soundshaper.vpk",
+  "files": {
+    "soundshaper v1.60.vpk": {
+      "size": 546964,
+      "md5": "03ced8f8985cbf7f787f992564c1937c",
+      "sha256": "b16739417c462d11f6f3f6b648aacfc47180b4d8e2467cf01b4b24d19526c58e"
+    },
+    "icon0.png": {
+      "size": 8759,
+      "md5": "79791b28dda162d95fd771fe646bb529",
+      "sha256": "1f99a46f4d227c8c0898b1e32b7338a20e5c20845cc8287e20e91d2cf1c27e93"
+    },
+    "shot_01.png": {
+      "size": 22712,
+      "md5": "382c17c2df34607f5606486dda9e0523",
+      "sha256": "9190bba437b3d8d20ba083976af6415052e88a7343c704a86fc7184fe1629458"
+    },
+    "shot_02.png": {
+      "size": 14171,
+      "md5": "ea104b40bce5a94565a6e6f288fa882a",
+      "sha256": "59dc27eee687afe6d25a030ccccb9df46d395c5b3f35b629932e964afc5dd150"
+    },
+    "SOURCES.txt": {
+      "size": 804,
+      "md5": "30d13ebb2485bb20887399d40ab9a649",
+      "sha256": "b48a6737ad3f529339f16deeafa3cfb762499280e036260222210057f590e0c5"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/soundshaper/1f99a46f4d227c8c0898b1e32b7338a20e5c20845cc8287e20e91d2cf1c27e93.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/soundshaper/9190bba437b3d8d20ba083976af6415052e88a7343c704a86fc7184fe1629458.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/soundshaper/59dc27eee687afe6d25a030ccccb9df46d395c5b3f35b629932e964afc5dd150.png": "shot_02.png"
+  },
+  "attempted": [
+    "soundshaper v1.60.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-02T05:55:13+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "SSHP00001",
+    "name": "SoundShaper",
+    "search_title": "SoundShaper",
+    "version": "1.60",
+    "repo": "nyirsh/soundshaper",
+    "tag": "1.60",
+    "asset": "soundshaper.vpk",
+    "url": "https://github.com/nyirsh/soundshaper/releases/download/1.60/soundshaper.vpk",
+    "size": 546964,
+    "sha256": "b16739417c462d11f6f3f6b648aacfc47180b4d8e2467cf01b4b24d19526c58e",
+    "creator": "Davide Villa"
+  }
+}
