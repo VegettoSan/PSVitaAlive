@@ -23,7 +23,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/liveareadesigner/7005151c30d8c1a05354d12ae6195215eb3653e36f4ca8aefe8d79f4596821a6.png": "icon0.png"
   },
   "attempted": [
-    "liveareadesigner v1.31.vpk"
+    "liveareadesigner v1.31.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-02T04:56:25+00:00",
