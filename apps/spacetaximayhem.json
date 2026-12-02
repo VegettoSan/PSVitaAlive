@@ -1,0 +1,40 @@
+{
+  "id": "spacetaximayhem",
+  "tid": "STXM00001",
+  "n": "Space Taxi Mayhem",
+  "d": "A multiplayer game inspired by the classic Amiga game Space Taxi 3.",
+  "ld": "A multiplayer Space Taxi game with 1-5 local players, inspired by the Amiga PD classic Space Taxi 3.",
+  "aids": [
+    "rsn8887"
+  ],
+  "cid": "games",
+  "sids": [
+    "other"
+  ],
+  "req": "- no data",
+  "st": "Archive",
+  "v": "1.6.0",
+  "vd": "2026-11-21",
+  "sz": 3344659,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/spacetaximayhem/471b841fb467e3191abc5b6bfe0e526134c882e11d0d481a4c9eca248a642ca1.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/spacetaximayhem/1094b7aaecc5850315e153decd09374f4500e5e499aa9861a9e18be9a3c7bb22.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1440212451",
+  "su": "https://github.com/rsn8887/SpaceTaxiMayhem",
+  "rp": "https://github.com/rsn8887/SpaceTaxiMayhem/releases/tag/v1.6.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/rsn8887/SpaceTaxiMayhem"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/rsn8887/SpaceTaxiMayhem/releases/download/v1.6.0/SpaceTaxiMayhem-1.6.0-Vita.vpk",
+      "rec": true
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "rof-vita",
+  "tid": "RHYTHMROF",
+  "n": "THE RHYTHM OF FIGHTERS",
+  "d": "THE RHYTHM OF FIGHTERS PSVita Port",
+  "ld": "A PS Vita port of the Android version (1.4.1) of SNK PLAYMORE's rhythm game THE RHYTHM OF FIGHTERS**.",
+  "aids": [
+    "mdashk"
+  ],
+  "cid": "ports",
+  "sids": [
+    "rhythm"
+  ],
+  "req": "- This repository contains no game files. You need your own copy of the\n- A PS Vita with HENkaku / Enso and VitaShell.\n- kubridge.skprx: Recommended version: v0.3.1_hotfix (https://github.com/bythos14/kubridge/releases)\n- YOUR OWN GAME FILES: APK file (to extract libAppMain.so file and assets folder from) and game data files (com.snkplaymore.android009 folder)\n- Copy the game files to ux0:data/rof/: libAppMain.so file, com.snkplaymore.android009 folder with all the contents and assets folder with all the contents.",
+  "st": "Archive",
+  "v": "1.0",
+  "vd": "2026-10-31",
+  "sz": 2862837,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rof-vita/577d4104cdc0d51e7cbbd6ff37a81cc6a2ed0a804a9548145890868ea7e7f21a.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rof-vita/1e94d30e321e0c80ef82c4cb8a9c54018ee25a7176f303f53be13cb8cb1af02d.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rof-vita/fbfc51126afef51cc2a416a0f027a6cc30a3c4ad79dfdf8b0e7370ae7c2d8b22.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1440456443",
+  "su": "https://github.com/MDashK/rof-vita",
+  "rp": "https://github.com/MDashK/rof-vita/releases/tag/v1.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/MDashK/rof-vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/MDashK/rof-vita/releases/download/v1.0/rof.vpk",
+      "rec": true
+    }
+  ]
+}

@@ -912,6 +912,47 @@
     ]
   },
   {
+    "id": "fluxvita",
+    "tid": "FLUX00001",
+    "n": "FluxVita",
+    "d": "Custom Fluxer client for the PlayStation Vita",
+    "ld": "A small text-only Fluxer client for a homebrew-enabled PS Vita or PS TV.",
+    "aids": [
+      "mattyelele"
+    ],
+    "cid": "networking",
+    "sids": [
+      "messaging",
+      "client"
+    ],
+    "req": "- Copy fluxvita.vpk to ux0:.",
+    "st": "Archive",
+    "v": "Main",
+    "vd": "2026-11-29",
+    "sz": 1606606,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/networking.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/networking.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1476988809",
+    "su": "https://github.com/Mattyelele/FluxVita",
+    "rp": "https://github.com/Mattyelele/FluxVita/releases/tag/Main",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Mattyelele/FluxVita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Mattyelele/FluxVita/releases/download/Main/fluxvita-1.0.1.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "gofvita",
     "tid": "GOFVITA00",
     "n": "Galaxy on Fire",
@@ -3624,6 +3665,86 @@
     "ua": "2026-08-13T15:34:48.366005+00:00"
   },
   {
+    "id": "anirread-vita",
+    "tid": "ANIR00001",
+    "n": "aniread",
+    "d": "manga/novel reader",
+    "ld": "A manga and novel reader for the PS Vita, made to match the look of aniwatch.",
+    "aids": [
+      "sadports102"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "ebook-reader"
+    ],
+    "req": "- Put your books in ux0:data/aniread/manga/ and ux0:data/aniread/novels/ (see the README for the folder layout).\n- Needs a hacked Vita (HENkaku / Ensō).\n- Version 0.1.0 · Homebrew for PS Vita (needs HENkaku / Ensō)",
+    "st": "Archive",
+    "v": "0.1.0",
+    "vd": "2026-11-21",
+    "sz": 3543697,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/utilities.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/utilities.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1466248087",
+    "su": "https://github.com/sadports102/anirread-vita",
+    "rp": "https://github.com/sadports102/anirread-vita/releases/tag/V0.1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/sadports102/anirread-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/sadports102/anirread-vita/releases/download/V0.1.0/aniread.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "aniwatch-vita",
+    "tid": "AVWA00001",
+    "n": "aniwatch",
+    "d": "anime/tv/movie player",
+    "ld": "A video player for the PS Vita, made for watching anime and movies. It has **intro/outro skip**, **auto next episode** (also across seasons),",
+    "aids": [
+      "sadports102"
+    ],
+    "cid": "media",
+    "sids": [
+      "video-player"
+    ],
+    "req": "- Put your videos in ux0:data/aniwatch/anime/ and ux0:data/aniwatch/movies/\n- Online metadata needs Wi-Fi and depends on the metadata server being up\n- Copy your videos to ux0:data/aniwatch/ (see below).",
+    "st": "Archive",
+    "v": "0.1.0",
+    "vd": "2026-11-21",
+    "sz": 3503231,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/media.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/media.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1466243025",
+    "su": "https://github.com/sadports102/aniwatch-vita",
+    "rp": "https://github.com/sadports102/aniwatch-vita/releases/tag/V0.1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/sadports102/aniwatch-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/sadports102/aniwatch-vita/releases/download/V0.1.0/aniwatch.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "silent-hill-3-2003",
     "tid": "SILHIL003",
     "n": "Silent Hill 3 2003",
@@ -3671,6 +3792,46 @@
     "ic": "https://archive.org/download/silent-hill-3-2003-ps-vita/icon0.png",
     "ss": [
       "https://archive.org/download/silent-hill-3-2003-ps-vita/shot0.png"
+    ]
+  },
+  {
+    "id": "spacetaximayhem",
+    "tid": "STXM00001",
+    "n": "Space Taxi Mayhem",
+    "d": "A multiplayer game inspired by the classic Amiga game Space Taxi 3.",
+    "ld": "A multiplayer Space Taxi game with 1-5 local players, inspired by the Amiga PD classic Space Taxi 3.",
+    "aids": [
+      "rsn8887"
+    ],
+    "cid": "games",
+    "sids": [
+      "other"
+    ],
+    "req": "- no data",
+    "st": "Archive",
+    "v": "1.6.0",
+    "vd": "2026-11-21",
+    "sz": 3344659,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/spacetaximayhem/471b841fb467e3191abc5b6bfe0e526134c882e11d0d481a4c9eca248a642ca1.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/spacetaximayhem/1094b7aaecc5850315e153decd09374f4500e5e499aa9861a9e18be9a3c7bb22.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1440212451",
+    "su": "https://github.com/rsn8887/SpaceTaxiMayhem",
+    "rp": "https://github.com/rsn8887/SpaceTaxiMayhem/releases/tag/v1.6.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/rsn8887/SpaceTaxiMayhem"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/rsn8887/SpaceTaxiMayhem/releases/download/v1.6.0/SpaceTaxiMayhem-1.6.0-Vita.vpk",
+        "rec": true
+      }
     ]
   },
   {
@@ -4562,6 +4723,47 @@
     "ic": "https://archive.org/download/n.o.v.a.-3-vita/icon0.png",
     "ss": [
       "https://archive.org/download/n.o.v.a.-3-vita/shot0.png"
+    ]
+  },
+  {
+    "id": "pizzatowersage2019vita",
+    "tid": "PTSAGE001",
+    "n": "Pizza Tower SAGE 2019",
+    "d": "Pizza Tower (SAGE 2019 Demo) port to PS Vita.",
+    "ld": "An unofficial port of Pizza Tower SAGE 2019 Demo (v14) for the PlayStation Vita.",
+    "aids": [
+      "wolff"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- This repository and its releases do not include Pizza Tower's proprietary game data. You must obtain the free demo from the official Pizza Tower Demo by PizzaTowerGuy (https://pizzatowerguy.itch.io/pizza-tower-demo). The VPK cannot run by itself: the user's data.win must be copied to the Vita.\n- A PlayStation Vita running HENkaku / Enso on firmware 3.60 or 3.65;\n- kubridge (https://github.com/bythos14/kubridge) plugin installed;\n- FdFix (https://github.com/TheOfficialFloW/FdFix) plugin installed (or equivalent rePatch file-descriptor handling);\n- You will need both the Vita port VPK and the original PC demo game files:",
+    "st": "Archive",
+    "v": "0.64",
+    "vd": "2026-11-19",
+    "sz": 7941241,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pizzatowersage2019vita/d49a9815df1931a3dbb11c535fe0bd478c01ede67ad6f92f00d08d11794aca46.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pizzatowersage2019vita/0473264c3b020f14d7b6d609ee78fee9b1eb404840c7e1a563956e06d5dc60c9.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pizzatowersage2019vita/2a59117f464d46cd8d76be96b573e8b14ffa5836fe71edff8259e3b627d23408.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1455959563",
+    "su": "https://github.com/WolffsRoom/PizzaTowerSage2019Vita",
+    "rp": "https://github.com/WolffsRoom/PizzaTowerSage2019Vita/releases/tag/v0.64",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/WolffsRoom/PizzaTowerSage2019Vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/WolffsRoom/PizzaTowerSage2019Vita/releases/download/v0.64/PizzaTowerSAGE-v0.64.vpk",
+        "rec": true
+      }
     ]
   },
   {
@@ -9753,6 +9955,46 @@
     ]
   },
   {
+    "id": "trance-pinball-collection",
+    "tid": "TRPB00001",
+    "n": "Trance Pinball Collection",
+    "d": "Trance Pinball Collection for PC and PSVita",
+    "ld": "Runs the original JARs without Java: it includes a small JVM written in C and reimplements the mobile phone APIs. Each game's profile (screen, font, encoding, patches) is selected automatically from the JAR's MIDlet class (or, for i‑mode games, from the `AppClass` in the `.jam` file alongside the `.jar`).",
+    "aids": [
+      "mdashk"
+    ],
+    "cid": "emulators",
+    "sids": [
+      "other"
+    ],
+    "req": "- no data",
+    "st": "Archive",
+    "v": "3.0",
+    "vd": "2026-11-04",
+    "sz": 31514507,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/trance-pinball-collection/0be96e6693643703bf27e8a0a7a9d69b40c40213809cb25ad4e697b30f226b81.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/trance-pinball-collection/08716829c254144cc1630f1115356ca215e57c2065d6611fe8128a451e271cd9.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1445106973",
+    "su": "https://github.com/MDashK/Trance-Pinball-Collection",
+    "rp": "https://github.com/MDashK/Trance-Pinball-Collection/releases/tag/v3.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/MDashK/Trance-Pinball-Collection"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/MDashK/Trance-Pinball-Collection/releases/download/v3.0/trancepinball.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "vectorvita",
     "tid": "VCTR00001",
     "n": "Vector",
@@ -10733,6 +10975,47 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-leftseat/leftseat%20v2.2.1.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "rof-vita",
+    "tid": "RHYTHMROF",
+    "n": "THE RHYTHM OF FIGHTERS",
+    "d": "THE RHYTHM OF FIGHTERS PSVita Port",
+    "ld": "A PS Vita port of the Android version (1.4.1) of SNK PLAYMORE's rhythm game THE RHYTHM OF FIGHTERS**.",
+    "aids": [
+      "mdashk"
+    ],
+    "cid": "ports",
+    "sids": [
+      "rhythm"
+    ],
+    "req": "- This repository contains no game files. You need your own copy of the\n- A PS Vita with HENkaku / Enso and VitaShell.\n- kubridge.skprx: Recommended version: v0.3.1_hotfix (https://github.com/bythos14/kubridge/releases)\n- YOUR OWN GAME FILES: APK file (to extract libAppMain.so file and assets folder from) and game data files (com.snkplaymore.android009 folder)\n- Copy the game files to ux0:data/rof/: libAppMain.so file, com.snkplaymore.android009 folder with all the contents and assets folder with all the contents.",
+    "st": "Archive",
+    "v": "1.0",
+    "vd": "2026-10-31",
+    "sz": 2862837,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rof-vita/577d4104cdc0d51e7cbbd6ff37a81cc6a2ed0a804a9548145890868ea7e7f21a.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rof-vita/1e94d30e321e0c80ef82c4cb8a9c54018ee25a7176f303f53be13cb8cb1af02d.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rof-vita/fbfc51126afef51cc2a416a0f027a6cc30a3c4ad79dfdf8b0e7370ae7c2d8b22.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1440456443",
+    "su": "https://github.com/MDashK/rof-vita",
+    "rp": "https://github.com/MDashK/rof-vita/releases/tag/v1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/MDashK/rof-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/MDashK/rof-vita/releases/download/v1.0/rof.vpk",
         "rec": true
       }
     ]
@@ -24204,6 +24487,46 @@
     "su": "https://github.com/Nevak/bgda-vita",
     "rp": "https://github.com/Nevak/bgda-vita/releases",
     "ua": "2026-08-13T15:34:48.362977+00:00"
+  },
+  {
+    "id": "baltrogue-engine",
+    "tid": "VSDK00420",
+    "n": "first_game_demo",
+    "d": "small psvita game engine",
+    "ld": "Cross-platform game engine for **PS Vita** and **Linux**, with a visual editor on Linux.",
+    "aids": [
+      "irolup"
+    ],
+    "cid": "development",
+    "sids": [
+      "other"
+    ],
+    "req": "- no data",
+    "st": "Archive",
+    "v": "1.0.0",
+    "vd": "2026-02-28",
+    "sz": 50585105,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/development.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/development.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1044583036",
+    "su": "https://github.com/irolup/baltrogue_engine",
+    "rp": "https://github.com/irolup/baltrogue_engine/releases/tag/v1.0.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/irolup/baltrogue_engine"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/irolup/baltrogue_engine/releases/download/v1.0.0/first_game_demo.vpk",
+        "rec": true
+      }
+    ]
   },
   {
     "id": "chex-quest-vita",
@@ -53019,6 +53342,46 @@
     "ua": "2026-08-13T15:34:48.606559+00:00"
   },
   {
+    "id": "psvitagif",
+    "tid": "GIFTEST01",
+    "n": "Vita Gif Test",
+    "d": "old project where i make gif play on psvita homebrew",
+    "ld": "old project where i make gif play on psvita homebrew",
+    "aids": [
+      "devingdev"
+    ],
+    "cid": "media",
+    "sids": [
+      "other"
+    ],
+    "req": "- no data",
+    "st": "Legacy",
+    "v": "og1.0",
+    "vd": "2020-11-21",
+    "sz": 119513,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/media.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/media.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:314912267",
+    "su": "https://github.com/devingDev/psvitaGif",
+    "rp": "https://github.com/devingDev/psvitaGif/releases/tag/og1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/devingDev/psvitaGif"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/devingDev/psvitaGif/releases/download/og1.0/vitagiftest.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "prboom-plus",
     "tid": "FGS000667",
     "n": "PrBoom Plus",
@@ -62352,6 +62715,46 @@
     "su": "http://wololo.net/2017/08/14/mltactivator-activate-ps-vita-offline/",
     "rp": "http://wololo.net/2017/08/14/mltactivator-activate-ps-vita-offline/",
     "ua": "2026-08-13T15:34:48.679107+00:00"
+  },
+  {
+    "id": "qrdemo",
+    "tid": "CXZV00003",
+    "n": "QR Demo",
+    "d": "QR Code Scanner for the PS Vita (PoC)",
+    "ld": "Decode QR codes from the camera, in realtime. Uses the QUIRC library, which I ported to Vita here, and uses code from LuaPlayer Plus to init camera. This is a PoC. Hopefully people can make some cool stuff using this library.",
+    "aids": [
+      "cxziaho"
+    ],
+    "cid": "demos",
+    "sids": [
+      "proof-of-concept"
+    ],
+    "req": "- no data",
+    "st": "Legacy",
+    "v": "1.0",
+    "vd": "2017-08-12",
+    "sz": 111900,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/demos.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/demos.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:100107590",
+    "su": "https://github.com/cxziaho/qrdemo",
+    "rp": "https://github.com/cxziaho/qrdemo/releases/tag/v1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/cxziaho/qrdemo"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/cxziaho/qrdemo/releases/download/v1.0/qrdemo.vpk",
+        "rec": true
+      }
+    ]
   },
   {
     "id": "crazy-traffic-jam-3d",

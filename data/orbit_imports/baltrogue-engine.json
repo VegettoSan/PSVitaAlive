@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "app_id": "baltrogue-engine",
+  "candidate_key": "gh:1044583036",
+  "repo": "irolup/baltrogue_engine",
+  "tag": "v1.0.0",
+  "sha256": "ddb5ae82072d1cb45104e7cc7a1a92d0b260f1696f6d8ee57e00846c5d91dcd0"
+}

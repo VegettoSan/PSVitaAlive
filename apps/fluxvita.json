@@ -1,0 +1,41 @@
+{
+  "id": "fluxvita",
+  "tid": "FLUX00001",
+  "n": "FluxVita",
+  "d": "Custom Fluxer client for the PlayStation Vita",
+  "ld": "A small text-only Fluxer client for a homebrew-enabled PS Vita or PS TV.",
+  "aids": [
+    "mattyelele"
+  ],
+  "cid": "networking",
+  "sids": [
+    "messaging",
+    "client"
+  ],
+  "req": "- Copy fluxvita.vpk to ux0:.",
+  "st": "Archive",
+  "v": "Main",
+  "vd": "2026-11-29",
+  "sz": 1606606,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/networking.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/networking.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1476988809",
+  "su": "https://github.com/Mattyelele/FluxVita",
+  "rp": "https://github.com/Mattyelele/FluxVita/releases/tag/Main",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/Mattyelele/FluxVita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/Mattyelele/FluxVita/releases/download/Main/fluxvita-1.0.1.vpk",
+      "rec": true
+    }
+  ]
+}

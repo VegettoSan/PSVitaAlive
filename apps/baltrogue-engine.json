@@ -1,0 +1,40 @@
+{
+  "id": "baltrogue-engine",
+  "tid": "VSDK00420",
+  "n": "first_game_demo",
+  "d": "small psvita game engine",
+  "ld": "Cross-platform game engine for **PS Vita** and **Linux**, with a visual editor on Linux.",
+  "aids": [
+    "irolup"
+  ],
+  "cid": "development",
+  "sids": [
+    "other"
+  ],
+  "req": "- no data",
+  "st": "Archive",
+  "v": "1.0.0",
+  "vd": "2026-02-28",
+  "sz": 50585105,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/development.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/development.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1044583036",
+  "su": "https://github.com/irolup/baltrogue_engine",
+  "rp": "https://github.com/irolup/baltrogue_engine/releases/tag/v1.0.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/irolup/baltrogue_engine"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/irolup/baltrogue_engine/releases/download/v1.0.0/first_game_demo.vpk",
+      "rec": true
+    }
+  ]
+}

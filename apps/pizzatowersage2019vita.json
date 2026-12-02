@@ -1,0 +1,41 @@
+{
+  "id": "pizzatowersage2019vita",
+  "tid": "PTSAGE001",
+  "n": "Pizza Tower SAGE 2019",
+  "d": "Pizza Tower (SAGE 2019 Demo) port to PS Vita.",
+  "ld": "An unofficial port of Pizza Tower SAGE 2019 Demo (v14) for the PlayStation Vita.",
+  "aids": [
+    "wolff"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- This repository and its releases do not include Pizza Tower's proprietary game data. You must obtain the free demo from the official Pizza Tower Demo by PizzaTowerGuy (https://pizzatowerguy.itch.io/pizza-tower-demo). The VPK cannot run by itself: the user's data.win must be copied to the Vita.\n- A PlayStation Vita running HENkaku / Enso on firmware 3.60 or 3.65;\n- kubridge (https://github.com/bythos14/kubridge) plugin installed;\n- FdFix (https://github.com/TheOfficialFloW/FdFix) plugin installed (or equivalent rePatch file-descriptor handling);\n- You will need both the Vita port VPK and the original PC demo game files:",
+  "st": "Archive",
+  "v": "0.64",
+  "vd": "2026-11-19",
+  "sz": 7941241,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pizzatowersage2019vita/d49a9815df1931a3dbb11c535fe0bd478c01ede67ad6f92f00d08d11794aca46.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pizzatowersage2019vita/0473264c3b020f14d7b6d609ee78fee9b1eb404840c7e1a563956e06d5dc60c9.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pizzatowersage2019vita/2a59117f464d46cd8d76be96b573e8b14ffa5836fe71edff8259e3b627d23408.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1455959563",
+  "su": "https://github.com/WolffsRoom/PizzaTowerSage2019Vita",
+  "rp": "https://github.com/WolffsRoom/PizzaTowerSage2019Vita/releases/tag/v0.64",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/WolffsRoom/PizzaTowerSage2019Vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/WolffsRoom/PizzaTowerSage2019Vita/releases/download/v0.64/PizzaTowerSAGE-v0.64.vpk",
+      "rec": true
+    }
+  ]
+}

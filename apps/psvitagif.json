@@ -1,0 +1,40 @@
+{
+  "id": "psvitagif",
+  "tid": "GIFTEST01",
+  "n": "Vita Gif Test",
+  "d": "old project where i make gif play on psvita homebrew",
+  "ld": "old project where i make gif play on psvita homebrew",
+  "aids": [
+    "devingdev"
+  ],
+  "cid": "media",
+  "sids": [
+    "other"
+  ],
+  "req": "- no data",
+  "st": "Legacy",
+  "v": "og1.0",
+  "vd": "2020-11-21",
+  "sz": 119513,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/media.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/media.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:314912267",
+  "su": "https://github.com/devingDev/psvitaGif",
+  "rp": "https://github.com/devingDev/psvitaGif/releases/tag/og1.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/devingDev/psvitaGif"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/devingDev/psvitaGif/releases/download/og1.0/vitagiftest.vpk",
+      "rec": true
+    }
+  ]
+}

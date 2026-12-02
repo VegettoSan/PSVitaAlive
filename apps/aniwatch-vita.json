@@ -1,0 +1,40 @@
+{
+  "id": "aniwatch-vita",
+  "tid": "AVWA00001",
+  "n": "aniwatch",
+  "d": "anime/tv/movie player",
+  "ld": "A video player for the PS Vita, made for watching anime and movies. It has **intro/outro skip**, **auto next episode** (also across seasons),",
+  "aids": [
+    "sadports102"
+  ],
+  "cid": "media",
+  "sids": [
+    "video-player"
+  ],
+  "req": "- Put your videos in ux0:data/aniwatch/anime/ and ux0:data/aniwatch/movies/\n- Online metadata needs Wi-Fi and depends on the metadata server being up\n- Copy your videos to ux0:data/aniwatch/ (see below).",
+  "st": "Archive",
+  "v": "0.1.0",
+  "vd": "2026-11-21",
+  "sz": 3503231,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/media.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/media.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1466243025",
+  "su": "https://github.com/sadports102/aniwatch-vita",
+  "rp": "https://github.com/sadports102/aniwatch-vita/releases/tag/V0.1.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/sadports102/aniwatch-vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/sadports102/aniwatch-vita/releases/download/V0.1.0/aniwatch.vpk",
+      "rec": true
+    }
+  ]
+}
