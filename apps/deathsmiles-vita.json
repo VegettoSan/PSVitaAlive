@@ -16,10 +16,10 @@
   "v": "1.0",
   "vd": "2026-11-25",
   "sz": 10408317,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/deathsmiles-vita/bd7db2ef1477f756dba5bf0e05b31025c597b034816373923eb402184986f1d8.png",
+  "ic": "https://archive.org/download/psvitaalive-deathsmiles-vita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/deathsmiles-vita/a65097860b6be74186c0c9fdcbc34e77f849cac4cfecd0b8d9d0f234b92e2873.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/deathsmiles-vita/b8c08d4c9725a31d92832b861c3a2ea826776185fd596d8a88a5ab4c05c980bd.png"
+    "https://archive.org/download/psvitaalive-deathsmiles-vita/shot_01.png",
+    "https://archive.org/download/psvitaalive-deathsmiles-vita/shot_02.png"
   ],
   "sn": "Orbit",
   "si": "gh:1469647879",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/nahucirujano/deathsmiles-vita/releases/download/v1.0/Deathsmiles_1.0.vpk",
+      "u": "https://archive.org/download/psvitaalive-deathsmiles-vita/deathsmiles-vita%20v1.0.vpk",
       "rec": true
     }
   ]
