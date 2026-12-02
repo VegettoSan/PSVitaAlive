@@ -1,0 +1,37 @@
+{
+  "app_id": "psvitagif",
+  "identifier": "psvitaalive-psvitagif",
+  "source_url": "https://github.com/devingDev/psvitaGif/releases/download/og1.0/vitagiftest.vpk",
+  "files": {
+    "psvitagif og1.0--5c3b4457868ed3fbd77e3be8.vpk": {
+      "size": 119513,
+      "md5": "a9ed43c40f90b03576a36863f017418e",
+      "sha256": "1e63c1c4f45fa898dd521d3d669cb98f74ed501b9112c9439b2d009437ca85af"
+    },
+    "SOURCES.txt": {
+      "size": 310,
+      "md5": "60161dfd26d1c78cce96c5695837f9b5",
+      "sha256": "49553a6e261b377ce80ba11e98ec427d1a9210e35fab91cc509aea1815d5b958"
+    }
+  },
+  "media": {},
+  "attempted": [
+    "psvitagif og1.0--5c3b4457868ed3fbd77e3be8.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-02T04:58:55+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "GIFTEST01",
+    "name": "Vita Gif Test",
+    "search_title": "Vita Gif Test",
+    "version": "og1.0",
+    "repo": "devingDev/psvitaGif",
+    "tag": "og1.0",
+    "asset": "vitagiftest.vpk",
+    "url": "https://github.com/devingDev/psvitaGif/releases/download/og1.0/vitagiftest.vpk",
+    "size": 119513,
+    "sha256": "1e63c1c4f45fa898dd521d3d669cb98f74ed501b9112c9439b2d009437ca85af",
+    "creator": "devingDev"
+  }
+}
