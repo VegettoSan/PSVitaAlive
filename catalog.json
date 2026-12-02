@@ -802,11 +802,34 @@
     "sids": [
       "racing"
     ],
-    "req": "- ⚠️ This repository contains no game files. You need your own legal copy\n- On the Vita (HENkaku / Ensō, with VitaShell):\n- kubridge (https://github.com/bythos14/kubridge/releases): kubridge.skprx,\n- added to the KERNEL section of ur0:tai/config.txt\n- firmware, for example with ShaRKBR33D) in ur0:data/libshacccg.suprx\n- (or ur0:data/external/libshacccg.suprx)\n- Saves go to ux0:data/asphalt7/files/. Copy this folder to keep your\n- \"kubridge.skprx is not installed\": install kubridge and restart the Vita.",
-    "st": "Archive",
     "v": "VPK",
     "vd": "2026-11-29",
+    "req": "- ⚠️ This repository contains no game files. You need your own legal copy\n- On the Vita (HENkaku / Ensō, with VitaShell):\n- kubridge (https://github.com/bythos14/kubridge/releases): kubridge.skprx,\n- added to the KERNEL section of ur0:tai/config.txt\n- firmware, for example with ShaRKBR33D) in ur0:data/libshacccg.suprx\n- (or ur0:data/external/libshacccg.suprx)\n- Saves go to ux0:data/asphalt7/files/. Copy this folder to keep your\n- \"kubridge.skprx is not installed\": install kubridge and restart the Vita.",
     "sz": 2316335,
+    "st": "Archive",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://archive.org/download/psvitaalive-asphalt7-android-port-for-psvita/asphalt7-android-port-for-psvita%20VPK--4f23b8dafecf9a8191049c12.vpk",
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/psvitaalive-asphalt7-android-port-for-psvita/Game%20Files%20for%20PSVA.zip",
+        "sz": 1181116006,
+        "xp": "ux0:data/",
+        "ips": [
+          "asphalt7"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Giancaldo/Asphalt7---Android-Port-for-PSVita"
+      }
+    ],
     "ic": "https://archive.org/download/psvitaalive-asphalt7-android-port-for-psvita/icon0.png",
     "ss": [
       "https://archive.org/download/psvitaalive-asphalt7-android-port-for-psvita/shot_01.png",
@@ -815,20 +838,7 @@
     "sn": "Orbit",
     "si": "gh:1477076119",
     "su": "https://github.com/Giancaldo/Asphalt7---Android-Port-for-PSVita",
-    "rp": "https://github.com/Giancaldo/Asphalt7---Android-Port-for-PSVita/releases/tag/VPK",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/Giancaldo/Asphalt7---Android-Port-for-PSVita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-asphalt7-android-port-for-psvita/asphalt7-android-port-for-psvita%20VPK--4f23b8dafecf9a8191049c12.vpk",
-        "rec": true
-      }
-    ]
+    "rp": "https://github.com/Giancaldo/Asphalt7---Android-Port-for-PSVita/releases/tag/VPK"
   },
   {
     "id": "babel-recomp",
@@ -2002,11 +2012,34 @@
     "sids": [
       "other"
     ],
-    "req": "- Copy the VPK to the memory card and install it with VitaShell (X).\n- Add your own game data: unpack the Clone Home jar and copy RP1, RP2 and RP3 into ux0:data/CloneHome/data/. A .jar is a zip, so any unarchiver can read it.\n- Requires a Vita on 3.60–3.74 with HENkaku/Enso.",
-    "st": "Archive",
     "v": "1.0.0",
     "vd": "2026-11-28",
+    "req": "- Copy the VPK to the memory card and install it with VitaShell (X).\n- Add your own game data: unpack the Clone Home jar and copy RP1, RP2 and RP3 into ux0:data/CloneHome/data/. A .jar is a zip, so any unarchiver can read it.\n- Requires a Vita on 3.60–3.74 with HENkaku/Enso.",
     "sz": 2686211,
+    "st": "Archive",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://archive.org/download/psvitaalive-ratchet-clankclonevita/ratchet-clankclonevita%20ita-v1.0.0--6f4027d93a5c81f4fa31884c.vpk",
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/psvitaalive-ratchet-clankclonevita/Game%20Files%20for%20PSVA.zip",
+        "sz": 289178,
+        "xp": "ux0:data/",
+        "ips": [
+          "CloneHome"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/LokiDSx/Ratchet-ClankCloneVITA"
+      }
+    ],
     "ic": "https://archive.org/download/psvitaalive-ratchet-clankclonevita/icon0.png",
     "ss": [
       "https://archive.org/download/psvitaalive-ratchet-clankclonevita/shot_01.png"
@@ -2014,20 +2047,7 @@
     "sn": "Orbit",
     "si": "gh:1475967422",
     "su": "https://github.com/LokiDSx/Ratchet-ClankCloneVITA",
-    "rp": "https://github.com/LokiDSx/Ratchet-ClankCloneVITA/releases/tag/vita-v1.0.0",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/LokiDSx/Ratchet-ClankCloneVITA"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-ratchet-clankclonevita/ratchet-clankclonevita%20ita-v1.0.0--6f4027d93a5c81f4fa31884c.vpk",
-        "rec": true
-      }
-    ]
+    "rp": "https://github.com/LokiDSx/Ratchet-ClankCloneVITA/releases/tag/vita-v1.0.0"
   },
   {
     "id": "stspsvita",
@@ -2082,11 +2102,34 @@
     "sids": [
       "shooter"
     ],
-    "req": "- Copy FILE0000.GLB … FILE0004.GLB from your own copy of the game (e.g. GOG) to ux0:data/Raptor/. No game files are included; you need your own copy.\n- Updating from an older version: just install the VPK. Your saves stay in ux0:data/Raptor/.\n- No game data is included. You need your own copy of Raptor (e.g. the GoG version, v1.2 or the old steam version)\n- and copy its data files to your Vita.\n- Fix: open ux0:data/Raptor/SETUP.INI and make sure the [Music] section contains this line:\n- No plugins are required. If you use many plugins, disable the ones listed under ALL in your\n- kubridge 0.3.1 or newer in ur0:tai/config.txt under KERNEL (required)\n- You need the original assets (GLB files) from Raptor Call Of The Shadows shareware or full version 1.2 or higher.",
-    "st": "Archive",
     "v": "Raptor-Vita-Port-1.5",
     "vd": "2026-11-27",
+    "req": "- Copy FILE0000.GLB … FILE0004.GLB from your own copy of the game (e.g. GOG) to ux0:data/Raptor/. No game files are included; you need your own copy.\n- Updating from an older version: just install the VPK. Your saves stay in ux0:data/Raptor/.\n- No game data is included. You need your own copy of Raptor (e.g. the GoG version, v1.2 or the old steam version)\n- and copy its data files to your Vita.\n- Fix: open ux0:data/Raptor/SETUP.INI and make sure the [Music] section contains this line:\n- No plugins are required. If you use many plugins, disable the ones listed under ALL in your\n- kubridge 0.3.1 or newer in ur0:tai/config.txt under KERNEL (required)\n- You need the original assets (GLB files) from Raptor Call Of The Shadows shareware or full version 1.2 or higher.",
     "sz": 1919053,
+    "st": "Archive",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://archive.org/download/psvitaalive-raptor-vita-port/raptor-vita-port%20Raptor-Vita-Port-1.5--caf80c71c1eca42d4e56616a.vpk",
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/psvitaalive-raptor-vita-port/Game%20Files%20for%20PSVA.zip",
+        "sz": 11429478,
+        "xp": "ux0:data/",
+        "ips": [
+          "Raptor"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Paxrisen/Raptor-Vita-Port"
+      }
+    ],
     "ic": "https://archive.org/download/psvitaalive-raptor-vita-port/icon0.png",
     "ss": [
       "https://archive.org/download/psvitaalive-raptor-vita-port/shot_01.png",
@@ -2095,20 +2138,7 @@
     "sn": "Orbit",
     "si": "gh:1455772587",
     "su": "https://github.com/Paxrisen/Raptor-Vita-Port",
-    "rp": "https://github.com/Paxrisen/Raptor-Vita-Port/releases/tag/Raptor-Vita-Port-1.5",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/Paxrisen/Raptor-Vita-Port"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-raptor-vita-port/raptor-vita-port%20Raptor-Vita-Port-1.5--caf80c71c1eca42d4e56616a.vpk",
-        "rec": true
-      }
-    ]
+    "rp": "https://github.com/Paxrisen/Raptor-Vita-Port/releases/tag/Raptor-Vita-Port-1.5"
   },
   {
     "id": "resident-evil-code-veronica-x",
@@ -2713,11 +2743,34 @@
     "sids": [
       "sports"
     ],
-    "req": "- Enso 3.60/3.65, kubridge in ur0:tai/config.txt (KERNEL section), and libshacccg.suprx in ur0:data/.\n- Game files: a decrypted PES 2011 1.3.0 IPA (cryptid 0). With Python 3 and ffmpeg (music), clone the repo, extract Payload/PES2011.app/, link it as game_app and run:\n- Copy ux0_data/pes2011ios/ to ux0:data/pes2011ios/ on the Vita (game_app/, rebase.bin, binds.bin, nib.txt, nibs/, controls.txt).\n- Copy to the Vita (ux0:data/pes2011ios/):\n- This software does NOT contain original game code, binaries, copyrighted graphics, or game assets. The authors do not promote or condone piracy in any way. To play, you must provide your own legally obtained, decrypted copy of the iOS .ipa.\n- Game files are never distributed. You always need your own legally obtained copy of the game.",
-    "st": "Archive",
     "v": "0.1",
     "vd": "2026-11-25",
+    "req": "- Enso 3.60/3.65, kubridge in ur0:tai/config.txt (KERNEL section), and libshacccg.suprx in ur0:data/.\n- Game files: a decrypted PES 2011 1.3.0 IPA (cryptid 0). With Python 3 and ffmpeg (music), clone the repo, extract Payload/PES2011.app/, link it as game_app and run:\n- Copy ux0_data/pes2011ios/ to ux0:data/pes2011ios/ on the Vita (game_app/, rebase.bin, binds.bin, nib.txt, nibs/, controls.txt).\n- Copy to the Vita (ux0:data/pes2011ios/):\n- This software does NOT contain original game code, binaries, copyrighted graphics, or game assets. The authors do not promote or condone piracy in any way. To play, you must provide your own legally obtained, decrypted copy of the iOS .ipa.\n- Game files are never distributed. You always need your own legally obtained copy of the game.",
     "sz": 1938907,
+    "st": "Archive",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://archive.org/download/psvitaalive-pes-2011-ios-vita/pes-2011-ios-vita%20v0.1.vpk",
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/psvitaalive-pes-2011-ios-vita/Game%20Files%20for%20PSVA.zip",
+        "sz": 95000986,
+        "xp": "ux0:data/",
+        "ips": [
+          "pes2011ios"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/MetalSyntax/PES-2011-iOS-vita"
+      }
+    ],
     "ic": "https://archive.org/download/psvitaalive-pes-2011-ios-vita/icon0.png",
     "ss": [
       "https://archive.org/download/psvitaalive-pes-2011-ios-vita/shot_01.png",
@@ -2726,20 +2779,7 @@
     "sn": "Orbit",
     "si": "gh:1463672537",
     "su": "https://github.com/MetalSyntax/PES-2011-iOS-vita",
-    "rp": "https://github.com/MetalSyntax/PES-2011-iOS-vita/releases/tag/v0.1",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/MetalSyntax/PES-2011-iOS-vita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-pes-2011-ios-vita/pes-2011-ios-vita%20v0.1.vpk",
-        "rec": true
-      }
-    ]
+    "rp": "https://github.com/MetalSyntax/PES-2011-iOS-vita/releases/tag/v0.1"
   },
   {
     "id": "poke-survivors-vita",
@@ -3932,9 +3972,9 @@
     "v": "1.6.0",
     "vd": "2026-11-21",
     "sz": 3344659,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/spacetaximayhem/471b841fb467e3191abc5b6bfe0e526134c882e11d0d481a4c9eca248a642ca1.png",
+    "ic": "https://archive.org/download/psvitaalive-spacetaximayhem/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/spacetaximayhem/1094b7aaecc5850315e153decd09374f4500e5e499aa9861a9e18be9a3c7bb22.png"
+      "https://archive.org/download/psvitaalive-spacetaximayhem/shot_01.png"
     ],
     "sn": "Orbit",
     "si": "gh:1440212451",
@@ -3949,7 +3989,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/rsn8887/SpaceTaxiMayhem/releases/download/v1.6.0/SpaceTaxiMayhem-1.6.0-Vita.vpk",
+        "u": "https://archive.org/download/psvitaalive-spacetaximayhem/spacetaximayhem%20v1.6.0.vpk",
         "rec": true
       }
     ]
@@ -4322,11 +4362,34 @@
     "sids": [
       "platformer"
     ],
-    "req": "- Extract the required game data files into ux0:data/templerun/ as detailed in the README.\n- Copy the staged data to ux0:data/templerun/ on the Vita.\n- This software does NOT contain original game code, binaries, copyrighted graphics, or game assets. The authors do not promote or condone piracy in any way. To play, you must provide your own legally obtained, decrypted copy of the iOS .ipa (Temple Run v1.5, iOS 3.0+, cryptid 0).\n- Game files are never distributed. You always need your own legally obtained copy of the game.",
-    "st": "Archive",
     "v": "0.1",
     "vd": "2026-11-20",
+    "req": "- Extract the required game data files into ux0:data/templerun/ as detailed in the README.\n- Copy the staged data to ux0:data/templerun/ on the Vita.\n- This software does NOT contain original game code, binaries, copyrighted graphics, or game assets. The authors do not promote or condone piracy in any way. To play, you must provide your own legally obtained, decrypted copy of the iOS .ipa (Temple Run v1.5, iOS 3.0+, cryptid 0).\n- Game files are never distributed. You always need your own legally obtained copy of the game.",
     "sz": 2931781,
+    "st": "Archive",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://archive.org/download/psvitaalive-temple-run-ios-vita/temple-run-ios-vita%20v0.1.vpk",
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/psvitaalive-temple-run-ios-vita/Game%20Files%20for%20PSVA.zip",
+        "sz": 35022438,
+        "xp": "ux0:data/",
+        "ips": [
+          "templerun"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/MetalSyntax/Temple-Run-iOS-vita"
+      }
+    ],
     "ic": "https://archive.org/download/psvitaalive-temple-run-ios-vita/icon0.png",
     "ss": [
       "https://archive.org/download/psvitaalive-temple-run-ios-vita/shot_01.png",
@@ -4335,20 +4398,7 @@
     "sn": "Orbit",
     "si": "gh:1463671389",
     "su": "https://github.com/MetalSyntax/Temple-Run-iOS-vita",
-    "rp": "https://github.com/MetalSyntax/Temple-Run-iOS-vita/releases/tag/v0.1",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/MetalSyntax/Temple-Run-iOS-vita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-temple-run-ios-vita/temple-run-ios-vita%20v0.1.vpk",
-        "rec": true
-      }
-    ]
+    "rp": "https://github.com/MetalSyntax/Temple-Run-iOS-vita/releases/tag/v0.1"
   },
   {
     "id": "the-sims-3-ambitions-ios-vita",
@@ -4863,10 +4913,10 @@
     "v": "0.64",
     "vd": "2026-11-19",
     "sz": 7941241,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pizzatowersage2019vita/d49a9815df1931a3dbb11c535fe0bd478c01ede67ad6f92f00d08d11794aca46.png",
+    "ic": "https://archive.org/download/psvitaalive-pizzatowersage2019vita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pizzatowersage2019vita/0473264c3b020f14d7b6d609ee78fee9b1eb404840c7e1a563956e06d5dc60c9.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pizzatowersage2019vita/2a59117f464d46cd8d76be96b573e8b14ffa5836fe71edff8259e3b627d23408.png"
+      "https://archive.org/download/psvitaalive-pizzatowersage2019vita/shot_01.png",
+      "https://archive.org/download/psvitaalive-pizzatowersage2019vita/shot_02.png"
     ],
     "sn": "Orbit",
     "si": "gh:1455959563",
@@ -4881,7 +4931,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/WolffsRoom/PizzaTowerSage2019Vita/releases/download/v0.64/PizzaTowerSAGE-v0.64.vpk",
+        "u": "https://archive.org/download/psvitaalive-pizzatowersage2019vita/pizzatowersage2019vita%20v0.64.vpk",
         "rec": true
       }
     ]
@@ -6708,14 +6758,37 @@
     ],
     "cid": "ports",
     "sids": [
-      "racing",
-      "arcade"
+      "arcade",
+      "racing"
     ],
-    "req": "- > Disclaimer: this project contains no game assets. You must provide your own legally obtained copy of the game\n- > Game files are never distributed. You always need your own legally obtained copy of the game.",
-    "st": "Archive",
     "v": "1.1.2",
     "vd": "2026-11-13",
+    "req": "- > Disclaimer: this project contains no game assets. You must provide your own legally obtained copy of the game\n- > Game files are never distributed. You always need your own legally obtained copy of the game.",
     "sz": 1169550,
+    "st": "Archive",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://archive.org/download/psvitaalive-raging-thunder-2-vita/raging-thunder-2-vita%20v1.1.2.vpk",
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/psvitaalive-raging-thunder-2-vita/Game%20Files%20for%20PSVA.zip",
+        "sz": 19188941,
+        "xp": "ux0:data/",
+        "ips": [
+          "ragingthunder2"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/MetalSyntax/Raging-Thunder-2-vita"
+      }
+    ],
     "ic": "https://archive.org/download/psvitaalive-raging-thunder-2-vita/icon0.png",
     "ss": [
       "https://archive.org/download/psvitaalive-raging-thunder-2-vita/shot_01.png",
@@ -6724,20 +6797,7 @@
     "sn": "Orbit",
     "si": "gh:1399248536",
     "su": "https://github.com/MetalSyntax/Raging-Thunder-2-vita",
-    "rp": "https://github.com/MetalSyntax/Raging-Thunder-2-vita/releases/tag/v1.1.2",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/MetalSyntax/Raging-Thunder-2-vita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-raging-thunder-2-vita/raging-thunder-2-vita%20v1.1.2.vpk",
-        "rec": true
-      }
-    ]
+    "rp": "https://github.com/MetalSyntax/Raging-Thunder-2-vita/releases/tag/v1.1.2"
   },
   {
     "id": "raging-thunder",
@@ -9042,11 +9102,34 @@
     "sids": [
       "racing"
     ],
-    "req": "- libshacccg.suprx in ur0:data/ (extract it with ShaRKBR33D).\n- Copy the contents of the extracted ASPHALT4.app folder there, as ux0:data/asphalt4eliteracing/ASPHALT4.app/.\n- Copy the rebase.bin generated by tools/stage_data.sh to ux0:data/asphalt4eliteracing/. tools/stage_data.sh builds the whole layout from the .app folder.\n- This software does NOT contain original game code, binaries, copyrighted graphics, or game assets. The authors do not promote or condone piracy in any way. To play, you must provide your own legally obtained, decrypted copy of the iOS .ipa.\n- Game files are never distributed. You always need your own legally obtained copy of the game.",
-    "st": "Archive",
     "v": "1.0.0",
     "vd": "2026-11-06",
+    "req": "- libshacccg.suprx in ur0:data/ (extract it with ShaRKBR33D).\n- Copy the contents of the extracted ASPHALT4.app folder there, as ux0:data/asphalt4eliteracing/ASPHALT4.app/.\n- Copy the rebase.bin generated by tools/stage_data.sh to ux0:data/asphalt4eliteracing/. tools/stage_data.sh builds the whole layout from the .app folder.\n- This software does NOT contain original game code, binaries, copyrighted graphics, or game assets. The authors do not promote or condone piracy in any way. To play, you must provide your own legally obtained, decrypted copy of the iOS .ipa.\n- Game files are never distributed. You always need your own legally obtained copy of the game.",
     "sz": 3153327,
+    "st": "Archive",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://archive.org/download/psvitaalive-asphalt-4-elite-racing-vita/asphalt-4-elite-racing-vita%20v1.0.0.vpk",
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/psvitaalive-asphalt-4-elite-racing-vita/Game%20Files%20for%20PSVA.zip",
+        "sz": 112617062,
+        "xp": "ux0:data/",
+        "ips": [
+          "asphalt4eliteracing"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/MetalSyntax/Asphalt-4-Elite-Racing-vita"
+      }
+    ],
     "ic": "https://archive.org/download/psvitaalive-asphalt-4-elite-racing-vita/icon0.png",
     "ss": [
       "https://archive.org/download/psvitaalive-asphalt-4-elite-racing-vita/shot_01.png",
@@ -9055,20 +9138,7 @@
     "sn": "Orbit",
     "si": "gh:1448804034",
     "su": "https://github.com/MetalSyntax/Asphalt-4-Elite-Racing-vita",
-    "rp": "https://github.com/MetalSyntax/Asphalt-4-Elite-Racing-vita/releases/tag/v1.0.0",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/MetalSyntax/Asphalt-4-Elite-Racing-vita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-asphalt-4-elite-racing-vita/asphalt-4-elite-racing-vita%20v1.0.0.vpk",
-        "rec": true
-      }
-    ]
+    "rp": "https://github.com/MetalSyntax/Asphalt-4-Elite-Racing-vita/releases/tag/v1.0.0"
   },
   {
     "id": "badland-2-vita",
@@ -11117,10 +11187,10 @@
     "v": "1.0",
     "vd": "2026-10-31",
     "sz": 2862837,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rof-vita/577d4104cdc0d51e7cbbd6ff37a81cc6a2ed0a804a9548145890868ea7e7f21a.png",
+    "ic": "https://archive.org/download/psvitaalive-rof-vita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rof-vita/1e94d30e321e0c80ef82c4cb8a9c54018ee25a7176f303f53be13cb8cb1af02d.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rof-vita/fbfc51126afef51cc2a416a0f027a6cc30a3c4ad79dfdf8b0e7370ae7c2d8b22.png"
+      "https://archive.org/download/psvitaalive-rof-vita/shot_01.png",
+      "https://archive.org/download/psvitaalive-rof-vita/shot_02.png"
     ],
     "sn": "Orbit",
     "si": "gh:1440456443",
@@ -11135,7 +11205,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/MDashK/rof-vita/releases/download/v1.0/rof.vpk",
+        "u": "https://archive.org/download/psvitaalive-rof-vita/rof-vita%20v1.0.vpk",
         "rec": true
       }
     ]
@@ -13318,11 +13388,34 @@
     "sids": [
       "racing"
     ],
-    "req": "- Copy libGTRacing.so to ux0:data/gtracingmotoracademyhd/.\n- Copy the entire GTRacing/ data folder (with audio, .ba4/.ba5 archives, gtracing.mp4) into ux0:data/gtracingmotoracademyhd/.\n- Copy libGTRacing.so to ux0:data/gtracingmotoracademyhd/ on your Vita.\n- This repository does not contain any copyrighted game assets, proprietary binaries, or media files. Users must provide their own\n- Game files are never distributed. You always need your own legally obtained copy of the game.",
-    "st": "Archive",
     "v": "1.1.0",
     "vd": "2026-10-18",
+    "req": "- Copy libGTRacing.so to ux0:data/gtracingmotoracademyhd/.\n- Copy the entire GTRacing/ data folder (with audio, .ba4/.ba5 archives, gtracing.mp4) into ux0:data/gtracingmotoracademyhd/.\n- Copy libGTRacing.so to ux0:data/gtracingmotoracademyhd/ on your Vita.\n- This repository does not contain any copyrighted game assets, proprietary binaries, or media files. Users must provide their own\n- Game files are never distributed. You always need your own legally obtained copy of the game.",
     "sz": 1924475,
+    "st": "Archive",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://archive.org/download/psvitaalive-gt-racing-motor-academy-hd-vita/gt-racing-motor-academy-hd-vita%20v1.1.0.vpk",
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/psvitaalive-gt-racing-motor-academy-hd-vita/Game%20Files%20for%20PSVA.zip",
+        "sz": 257320550,
+        "xp": "ux0:data/",
+        "ips": [
+          "gtracingmotoracademyhd"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/MetalSyntax/GT-Racing-Motor-Academy-HD-vita"
+      }
+    ],
     "ic": "https://archive.org/download/psvitaalive-gt-racing-motor-academy-hd-vita/icon0.png",
     "ss": [
       "https://archive.org/download/psvitaalive-gt-racing-motor-academy-hd-vita/shot_01.png",
@@ -13331,20 +13424,7 @@
     "sn": "Orbit",
     "si": "gh:1384534027",
     "su": "https://github.com/MetalSyntax/GT-Racing-Motor-Academy-HD-vita",
-    "rp": "https://github.com/MetalSyntax/GT-Racing-Motor-Academy-HD-vita/releases/tag/v1.1.0",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/MetalSyntax/GT-Racing-Motor-Academy-HD-vita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-gt-racing-motor-academy-hd-vita/gt-racing-motor-academy-hd-vita%20v1.1.0.vpk",
-        "rec": true
-      }
-    ]
+    "rp": "https://github.com/MetalSyntax/GT-Racing-Motor-Academy-HD-vita/releases/tag/v1.1.0"
   },
   {
     "id": "liveareadesigner",
@@ -13365,9 +13445,9 @@
     "v": "1.31",
     "vd": "2026-10-18",
     "sz": 2167041,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/liveareadesigner/7005151c30d8c1a05354d12ae6195215eb3653e36f4ca8aefe8d79f4596821a6.png",
+    "ic": "https://archive.org/download/psvitaalive-liveareadesigner/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/liveareadesigner/7005151c30d8c1a05354d12ae6195215eb3653e36f4ca8aefe8d79f4596821a6.png"
+      "https://archive.org/download/psvitaalive-liveareadesigner/icon0.png"
     ],
     "sn": "Orbit",
     "si": "gh:1421284415",
@@ -13382,7 +13462,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/robin994/LiveAreaDesigner/releases/download/v1.31/LIVAREA01.vpk",
+        "u": "https://archive.org/download/psvitaalive-liveareadesigner/liveareadesigner%20v1.31.vpk",
         "rec": true
       }
     ]
@@ -14978,14 +15058,37 @@
     ],
     "cid": "ports",
     "sids": [
-      "rpg",
-      "action"
+      "action",
+      "rpg"
     ],
-    "req": "- Install kubridge.skprx and ur0:data/libshacccg.suprx if you don't have them already.\n- Copy your own game data to ux0:data/dungeonhunter3/ (layout in the README).\n- [Getting the game data](#-installation) for what you need to supply yourself.\n- Copy the files above to ux0:data/dungeonhunter3/.\n- On the Vita: kubridge (https://github.com/bythos14/kubridge) and libshacccg.suprx (see [Prerequisites](#-prerequisites)).\n- > Game files are never distributed. You always need your own legally obtained copy of the game.",
-    "st": "Archive",
     "v": "1.0.0",
     "vd": "2026-10-06",
+    "req": "- Install kubridge.skprx and ur0:data/libshacccg.suprx if you don't have them already.\n- Copy your own game data to ux0:data/dungeonhunter3/ (layout in the README).\n- [Getting the game data](#-installation) for what you need to supply yourself.\n- Copy the files above to ux0:data/dungeonhunter3/.\n- On the Vita: kubridge (https://github.com/bythos14/kubridge) and libshacccg.suprx (see [Prerequisites](#-prerequisites)).\n- > Game files are never distributed. You always need your own legally obtained copy of the game.",
     "sz": 1121900,
+    "st": "Archive",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://archive.org/download/psvitaalive-dungeon-hunter-3-vita/dungeon-hunter-3-vita%20v1.0.0.vpk",
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/psvitaalive-dungeon-hunter-3-vita/Game%20Files%20for%20PSVA.zip",
+        "sz": 1073741824,
+        "xp": "ux0:data/",
+        "ips": [
+          "dungeonhunter3"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/MetalSyntax/Dungeon-Hunter-3-Vita"
+      }
+    ],
     "ic": "https://archive.org/download/psvitaalive-dungeon-hunter-3-vita/icon0.png",
     "ss": [
       "https://archive.org/download/psvitaalive-dungeon-hunter-3-vita/shot_01.png",
@@ -14994,20 +15097,7 @@
     "sn": "Orbit",
     "si": "gh:1406607400",
     "su": "https://github.com/MetalSyntax/Dungeon-Hunter-3-Vita",
-    "rp": "https://github.com/MetalSyntax/Dungeon-Hunter-3-Vita/releases/tag/v1.0.0",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/MetalSyntax/Dungeon-Hunter-3-Vita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-dungeon-hunter-3-vita/dungeon-hunter-3-vita%20v1.0.0.vpk",
-        "rec": true
-      }
-    ]
+    "rp": "https://github.com/MetalSyntax/Dungeon-Hunter-3-Vita/releases/tag/v1.0.0"
   },
   {
     "id": "insaniquarium",
@@ -22076,14 +22166,6 @@
     "req": "- libshacccg.suprx\n- kubridge.skprx\n- Game Data Files: Android",
     "sz": 1732001,
     "st": "Legacy",
-    "ic": "https://archive.org/download/psvitaalive-vita-mhdh/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-vita-mhdh/shot_01.png",
-      "https://archive.org/download/psvitaalive-vita-mhdh/shot_02.png",
-      "https://archive.org/download/psvitaalive-vita-mhdh/shot_03.png",
-      "https://archive.org/download/psvitaalive-vita-mhdh/shot_04.png",
-      "https://archive.org/download/psvitaalive-vita-mhdh/shot_05.png"
-    ],
     "l": [
       {
         "t": "Download",
@@ -22092,14 +22174,14 @@
         "rec": true
       },
       {
-        "t": "Official Website",
-        "n": "Release Page",
-        "u": "https://github.com/MuukalainenPuhuu/Vita-MH-DH/releases"
-      },
-      {
-        "t": "Official Website",
-        "n": "Release Page",
-        "u": "https://github.com/MuukalainenPuhuu/Vita-MH-DH/releases/tag/1.1"
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/psvitaalive-vita-mhdh/Game%20Files%20for%20PSVA.zip",
+        "sz": 264346010,
+        "xp": "ux0:data/",
+        "ips": [
+          "dynhunt"
+        ]
       },
       {
         "t": "Repository",
@@ -22107,11 +22189,19 @@
         "u": "https://github.com/MuukalainenPuhuu/Vita-MH-DH"
       }
     ],
+    "ic": "https://archive.org/download/psvitaalive-vita-mhdh/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-vita-mhdh/shot_01.png",
+      "https://archive.org/download/psvitaalive-vita-mhdh/shot_02.png",
+      "https://archive.org/download/psvitaalive-vita-mhdh/shot_03.png",
+      "https://archive.org/download/psvitaalive-vita-mhdh/shot_04.png",
+      "https://archive.org/download/psvitaalive-vita-mhdh/shot_05.png"
+    ],
     "sn": "VitaHomebrewDB",
     "si": "1420",
     "su": "https://github.com/MuukalainenPuhuu/Vita-MH-DH",
     "rp": "https://github.com/MuukalainenPuhuu/Vita-MH-DH/releases",
-    "ua": "2026-08-13T15:34:48.335274+00:00"
+    "ua": "2026-08-13T15:34"
   },
   {
     "id": "vitaimmich",
@@ -22275,8 +22365,22 @@
     "v": "v.1.01",
     "vd": "2026-06-15",
     "req": "- Game Data Files: PC",
-    "sz": 15656987,
+    "sz": 98356429,
     "st": "Legacy",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK + Game Files",
+        "u": "https://archive.org/download/psvitaalive-a-bite-at-freddy-s-vita/ABiteAtFreddysV1.01%20%2B%20Game%20Files.vpk",
+        "sz": 98356429,
+        "rec": true
+      },
+      {
+        "t": "Repository",
+        "n": "Repository",
+        "u": "https://github.com/Rocroverss/A-Bite-at-Freddy-s-psvita"
+      }
+    ],
     "ic": "https://archive.org/download/psvitaalive-a-bite-at-freddy-s-vita/icon0.png",
     "ss": [
       "https://archive.org/download/psvitaalive-a-bite-at-freddy-s-vita/shot_01.png",
@@ -22285,29 +22389,11 @@
       "https://archive.org/download/psvitaalive-a-bite-at-freddy-s-vita/shot_04.png",
       "https://archive.org/download/psvitaalive-a-bite-at-freddy-s-vita/shot_05.png"
     ],
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-a-bite-at-freddy-s-vita/a-bite-at-freddy-s-vita.vpk",
-        "rec": true
-      },
-      {
-        "t": "Official Website",
-        "n": "Repository",
-        "u": "https://github.com/Rocroverss/A-Bite-at-Freddy-s-psvita"
-      },
-      {
-        "t": "Official Website",
-        "n": "Release Page",
-        "u": "https://github.com/Rocroverss/A-Bite-at-Freddy-s-psvita/releases/tag/V1.01"
-      }
-    ],
     "sn": "VitaHomebrewDB",
     "si": "1413",
     "su": "https://github.com/Rocroverss/A-Bite-at-Freddy-s-psvita",
     "rp": "https://github.com/Rocroverss/A-Bite-at-Freddy-s-psvita",
-    "ua": "2026-08-13T15:34:48.339678+00:00"
+    "ua": "2026-08-13T15:34"
   },
   {
     "id": "mog-vita",
@@ -23479,58 +23565,6 @@
     "ua": "2026-08-13T15:34:48.350678+00:00"
   },
   {
-    "id": "perfect-dark-vita",
-    "tid": "PRFCTDARK",
-    "n": "Perfect Dark Vita",
-    "d": "Port of Perfect Dark for PSVITA.",
-    "ld": "This is a port of the Prefect Dark sourceport by fgsfds based on the Perfect Dark decompilation efforts.\nPerfect Dark is a 2000 first-person shooter developed and published by Rare for the Nintendo 64. The first game of the Perfect Dark series, it follows Joanna Dark, an agent of the Carrington Institute research centre, as she attempts to stop an extraterrestrial conspiracy by rival corporation dataDyne. The game features a campaign mode where the player must complete a series of levels to progress through the story, as well as a range of multiplayer options, including a co-operative mode and traditional deathmatch settings with computer-controlled bots.\n\nNote: this download is hosted on an external server, not GitHub, and may stop working if that server goes down or changes without the catalog knowing.\n\n- PsVitaAlive -",
-    "aids": [
-      "bythos",
-      "rinnegatamante",
-      "fgsfds"
-    ],
-    "cid": "ports",
-    "sids": [
-      "fps"
-    ],
-    "v": "v.1.3",
-    "vd": "2026-05-05",
-    "req": "- libshacccg.suprx\n- Game Data Files: N64",
-    "sz": 12938012,
-    "st": "Legacy",
-    "ic": "https://archive.org/download/psvitaalive-perfect-dark-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-perfect-dark-vita/shot_01.png",
-      "https://archive.org/download/psvitaalive-perfect-dark-vita/shot_02.png",
-      "https://archive.org/download/psvitaalive-perfect-dark-vita/shot_03.png",
-      "https://archive.org/download/psvitaalive-perfect-dark-vita/shot_04.png",
-      "https://archive.org/download/psvitaalive-perfect-dark-vita/shot_05.png"
-    ],
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-perfect-dark-vita/perfect-dark-vita.vpk",
-        "rec": true
-      },
-      {
-        "t": "Official Website",
-        "n": "Official Website",
-        "u": "https://www.psx-place.com/threads/release-perfect-dark-vita.47561/"
-      },
-      {
-        "t": "Repository",
-        "n": "Repositorio",
-        "u": "https://github.com/Rinnegatamante/perfect_dark"
-      }
-    ],
-    "sn": "VitaHomebrewDB",
-    "si": "1273",
-    "su": "https://github.com/Rinnegatamante/perfect_dark",
-    "rp": "https://www.psx-place.com/threads/release-perfect-dark-vita.47561/",
-    "ua": "2026-08-13T15:34:48.351872+00:00"
-  },
-  {
     "id": "supermariobros-c-vita",
     "tid": "SMBV00001",
     "n": "SuperMarioBros C Vita",
@@ -23580,6 +23614,63 @@
     "su": "https://github.com/Gustavo3211/SuperMarioBros-C-Vita",
     "rp": "https://github.com/Gustavo3211/SuperMarioBros-C-Vita/releases",
     "ua": "2026-08-13T15:34:48.351119+00:00"
+  },
+  {
+    "id": "perfect-dark-vita",
+    "tid": "PRFCTDARK",
+    "n": "Perfect Dark Vita",
+    "d": "Port of Perfect Dark for PSVITA.",
+    "ld": "This is a port of the Prefect Dark sourceport by fgsfds based on the Perfect Dark decompilation efforts.\nPerfect Dark is a 2000 first-person shooter developed and published by Rare for the Nintendo 64. The first game of the Perfect Dark series, it follows Joanna Dark, an agent of the Carrington Institute research centre, as she attempts to stop an extraterrestrial conspiracy by rival corporation dataDyne. The game features a campaign mode where the player must complete a series of levels to progress through the story, as well as a range of multiplayer options, including a co-operative mode and traditional deathmatch settings with computer-controlled bots.\n\nNote: this download is hosted on an external server, not GitHub, and may stop working if that server goes down or changes without the catalog knowing.\n\n- PsVitaAlive -",
+    "aids": [
+      "bythos",
+      "fgsfds",
+      "rinnegatamante"
+    ],
+    "cid": "ports",
+    "sids": [
+      "fps"
+    ],
+    "v": "v.1.3",
+    "vd": "2026-05-05",
+    "req": "- libshacccg.suprx\n- Game Data Files: N64",
+    "sz": 12938012,
+    "st": "Legacy",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://archive.org/download/psvitaalive-perfect-dark-vita/perfect-dark-vita.vpk",
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/psvitaalive-perfect-dark-vita/Game%20Files%20for%20PSVA.zip",
+        "sz": 33554432,
+        "xp": "ux0:data/",
+        "ips": [
+          "pd"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "Repositorio",
+        "u": "https://github.com/Rinnegatamante/perfect_dark"
+      }
+    ],
+    "ic": "https://archive.org/download/psvitaalive-perfect-dark-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-perfect-dark-vita/shot_01.png",
+      "https://archive.org/download/psvitaalive-perfect-dark-vita/shot_02.png",
+      "https://archive.org/download/psvitaalive-perfect-dark-vita/shot_03.png",
+      "https://archive.org/download/psvitaalive-perfect-dark-vita/shot_04.png",
+      "https://archive.org/download/psvitaalive-perfect-dark-vita/shot_05.png"
+    ],
+    "sn": "VitaHomebrewDB",
+    "si": "1273",
+    "su": "https://github.com/Rinnegatamante/perfect_dark",
+    "rp": "https://www.psx-place.com/threads/release-perfect-dark-vita.47561/",
+    "ua": "2026-08-13T15:34"
   },
   {
     "id": "fakename-changer",
