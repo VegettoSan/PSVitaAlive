@@ -1,0 +1,37 @@
+{
+  "app_id": "ruby-vita",
+  "identifier": "psvitaalive-ruby-vita",
+  "source_url": "https://github.com/LiEnby/ruby-vita/releases/download/0.1/ruby.vpk",
+  "files": {
+    "ruby-vita v0.1.vpk": {
+      "size": 2270492,
+      "md5": "f7f8ea5f5ac8530ad24b8414cd48c8f4",
+      "sha256": "64488d61ed09b812c3c00a2b1fc3a85a4c95685ebf167bdd630587e8caa21cad"
+    },
+    "SOURCES.txt": {
+      "size": 288,
+      "md5": "4681599bfb1f7be8e4ddf115e890d885",
+      "sha256": "87c91e0d6c4c7763fd70a7b82d6e1915050e88aa0f21097c4a4bddb1a08f97b9"
+    }
+  },
+  "media": {},
+  "attempted": [
+    "ruby-vita v0.1.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-02T05:53:46+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "RUBY00001",
+    "name": "Ruby Interpreter",
+    "search_title": "Ruby Interpreter",
+    "version": "0.1",
+    "repo": "LiEnby/ruby-vita",
+    "tag": "0.1",
+    "asset": "ruby.vpk",
+    "url": "https://github.com/LiEnby/ruby-vita/releases/download/0.1/ruby.vpk",
+    "size": 2270492,
+    "sha256": "64488d61ed09b812c3c00a2b1fc3a85a4c95685ebf167bdd630587e8caa21cad",
+    "creator": "LiEnby"
+  }
+}
