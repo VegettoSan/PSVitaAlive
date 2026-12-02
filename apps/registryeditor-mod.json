@@ -12,10 +12,10 @@
   "sids": [
     "other"
   ],
-  "v": "v.1.3",
-  "vd": "2019-09-01",
+  "v": "1.4",
+  "vd": "2026-12-02",
   "req": "Not specified",
-  "sz": 121209,
+  "sz": 119658,
   "st": "Legacy",
   "ic": "https://archive.org/download/psvitaalive-registryeditor-mod/icon0.png",
   "ss": [
@@ -25,7 +25,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-registryeditor-mod/registryeditor-mod.vpk",
+      "u": "https://github.com/devnoname120/RegistryEditorMOD/releases/download/1.4/RegistryEditor.vpk",
       "rec": true
     },
     {

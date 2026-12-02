@@ -14,17 +14,17 @@
     "puzzle",
     "source-port"
   ],
-  "v": "3.0.2",
-  "vd": "2026-11-29",
+  "v": "3.0.4",
+  "vd": "2026-12-02",
   "req": "- ur0:data/libshacccg.suprx\n- You'll need your own copy of the game (Wii, USA, RMGE01).",
-  "sz": 13659468,
+  "sz": 13347338,
   "st": "Verified",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/smg-vita/super-mario-galaxy%20v3.0.2.vpk",
-      "sz": 13659468,
+      "u": "https://github.com/CBOC-Vita-Lab/galaxy-vita/releases/download/v3.0.4/Galaxy-Vita.vpk",
+      "sz": 13347338,
       "rec": true
     },
     {

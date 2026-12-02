@@ -13,9 +13,9 @@
   ],
   "req": "- no data",
   "st": "Archive",
-  "v": "0.6",
-  "vd": "2026-11-24",
-  "sz": 931095,
+  "v": "0.7",
+  "vd": "2026-12-01",
+  "sz": 956098,
   "ic": "https://archive.org/download/psvitaalive-electrobench/icon0.png",
   "ss": [
     "https://archive.org/download/psvitaalive-electrobench/icon0.png"
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-electrobench/electrobench%20v0.6.vpk",
+      "u": "https://github.com/deadbeef7/ElectroBench/releases/download/v0.7/ElectroBench-vita.vpk",
       "rec": true
     }
   ]

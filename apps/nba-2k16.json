@@ -14,17 +14,17 @@
     "strategy",
     "source-port"
   ],
-  "v": "0.2",
-  "vd": "2026-10-22",
+  "v": "0.3",
+  "vd": "2026-12-02",
   "req": "- Homebrew enabled, with VitaShell installed.\n- kubridge.skprx enabled and libshacccg.suprx installed.\n- At least 3 GB free on the PC for preparation, in addition to your original files, and 3 GB free on ux0: for installation. Leave additional room for saves and growing caches.",
-  "sz": 2831155,
+  "sz": 2881891,
   "st": "Verified",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/nba-2k16-android-port-for-playstation-vita/NBA2K16Vita_v0.2.vpk",
-      "sz": 2831155,
+      "u": "https://gitlab.com/sexcurrybeats/nba2k16-vita/-/releases/v0.3/downloads/NBA2K16Vita_v0.3.vpk",
+      "sz": 2881891,
       "rec": true
     },
     {
