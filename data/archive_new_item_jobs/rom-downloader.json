@@ -1,0 +1,50 @@
+{
+  "app_id": "rom-downloader",
+  "identifier": "psvitaalive-rom-downloader",
+  "source_url": "https://github.com/AntHJ/Rom-Downloader/releases/download/v1/Rom.Downloader.vpk",
+  "files": {
+    "rom-downloader v1.vpk": {
+      "size": 3649998,
+      "md5": "20dc8a17333c64dd69e3da0633074f47",
+      "sha256": "56ce1eec7c0cbaa6c8d5c28249b3ec0dd246f87372144b67463c9e280af4a0b3"
+    },
+    "icon0.png": {
+      "size": 6111,
+      "md5": "ebc4a163cfaaf708c107dfe9a544a3c2",
+      "sha256": "36c04aeae4c085876b2e7aacf586e03676f0493016c725e3b60d558900fa21bd"
+    },
+    "shot_01.png": {
+      "size": 87533,
+      "md5": "db21bd332615b96e6984b813e7f364eb",
+      "sha256": "9e4482ea8900b8b2c22cc4c5fcb17bd7f6ff7cf3530ca47171692b563e0a3893"
+    },
+    "SOURCES.txt": {
+      "size": 642,
+      "md5": "410f9c95f3f98019644c75a231322b1b",
+      "sha256": "025da119ad2825f60637f0dd5c8954d879a7838a32df2550c8d8bce86c6dc153"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rom-downloader/36c04aeae4c085876b2e7aacf586e03676f0493016c725e3b60d558900fa21bd.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rom-downloader/9e4482ea8900b8b2c22cc4c5fcb17bd7f6ff7cf3530ca47171692b563e0a3893.png": "shot_01.png"
+  },
+  "attempted": [
+    "rom-downloader v1.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-02T05:50:11+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "ROMDLOADR",
+    "name": "Rom Downloader",
+    "search_title": "Rom Downloader",
+    "version": "1",
+    "repo": "AntHJ/Rom-Downloader",
+    "tag": "v1",
+    "asset": "Rom.Downloader.vpk",
+    "url": "https://github.com/AntHJ/Rom-Downloader/releases/download/v1/Rom.Downloader.vpk",
+    "size": 3649998,
+    "sha256": "56ce1eec7c0cbaa6c8d5c28249b3ec0dd246f87372144b67463c9e280af4a0b3",
+    "creator": "AntHJ"
+  }
+}
