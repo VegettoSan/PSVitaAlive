@@ -1,0 +1,50 @@
+{
+  "app_id": "void-trader",
+  "identifier": "psvitaalive-void-trader",
+  "source_url": "https://github.com/Syncriel/void-trader/releases/download/v1.8.1/voidtrader-v1.8.1.vpk",
+  "files": {
+    "void-trader v1.8.1.vpk": {
+      "size": 3766984,
+      "md5": "cd3e1859720a333636e5ad84b68d2f85",
+      "sha256": "1cafe79edbfc244cd42a3e68fec2cc5286146e293846ab296b6c3985acbc46f4"
+    },
+    "icon0.png": {
+      "size": 1711,
+      "md5": "c969d8c6064aaef401de393b9eb9ee52",
+      "sha256": "5f4f8003ee5c956c0af25477622c521eac8fafdf45fe0b507e464ca01f2afb97"
+    },
+    "shot_01.png": {
+      "size": 11353,
+      "md5": "e8a3328ba362b76e347fb03f0054ef4d",
+      "sha256": "c81a7989e2422103e491a219907bed20f823dec2aa331f4ddf0b1aecf2237eb7"
+    },
+    "SOURCES.txt": {
+      "size": 651,
+      "md5": "bdf360585b71f39dc3e61f44563e402a",
+      "sha256": "1e8771829b4889ab80d8f92b64367332375fe5d9b67dc9df4d52e01232b8fed9"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/void-trader/5f4f8003ee5c956c0af25477622c521eac8fafdf45fe0b507e464ca01f2afb97.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/void-trader/c81a7989e2422103e491a219907bed20f823dec2aa331f4ddf0b1aecf2237eb7.png": "shot_01.png"
+  },
+  "attempted": [
+    "void-trader v1.8.1.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-02T20:46:31+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "VTRD00001",
+    "name": "Void Trader",
+    "search_title": "Void Trader",
+    "version": "1.8.1",
+    "repo": "Syncriel/void-trader",
+    "tag": "v1.8.1",
+    "asset": "voidtrader-v1.8.1.vpk",
+    "url": "https://github.com/Syncriel/void-trader/releases/download/v1.8.1/voidtrader-v1.8.1.vpk",
+    "size": 3766984,
+    "sha256": "1cafe79edbfc244cd42a3e68fec2cc5286146e293846ab296b6c3985acbc46f4",
+    "creator": "Syncriel"
+  }
+}
