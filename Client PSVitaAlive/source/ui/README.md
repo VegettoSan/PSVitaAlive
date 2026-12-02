@@ -239,10 +239,7 @@ See [ZIP recovery and folder relocation](../../../docs/ZIP_RECOVERY_AND_RANGE_AS
 ## Install All and Saved ZIP actions (current)
 
 `Install All` builds its queue from **chosen** links, not the largest
-alternative in the catalog. When any selected link has no size, the queue
-switches to per-download storage checks; when all sizes exist, it first
-checks the combined budget. Insufficient space appears as a dedicated
-localized overlay. [Technical contract](../../../docs/INSTALL_ALL_SPACE_PREFLIGHT_20261025.md).
+alternative in the catalog. Known-size budgets are retained and unknown links receive type-specific minimum reserves; HTTP and extraction guards remain. The first rejected admission can display the localized capacity dialog with existing X/Circle sprites and a safe Storage shortcut. With pending downloads the localized toast remains nonmodal. [Current capacity policy](../../../docs/PREDOWNLOAD_SPACE_RESERVATION_20261122.md) · [Warning UI and regression matrix](../../../docs/SPACE_WARNING_UX_20261201.md).
 
 Saved ZIP rows may represent a complete ZIP or 2/4 raw byte-range files.
 Selecting one shows **Retry extraction / Delete / Cancel**; deletion needs a

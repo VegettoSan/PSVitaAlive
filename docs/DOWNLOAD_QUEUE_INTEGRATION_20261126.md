@@ -89,3 +89,7 @@ Referencias: [fases 1](DOWNLOAD_QUEUE_PHASE1_20261125.md), [coordinador y rutas]
 ## Actualización técnica — 2026-12-01: capturas durante transferencias
 
 La restricción histórica de solo iconos se amplió en [bdcc275](https://github.com/VegettoSan/PSVitaAlive/commit/bdcc275aa82270be8f9cdf210bd589cf53e05f18) y se validó en [build #1043](https://github.com/VegettoSan/PSVitaAlive/actions/runs/46587571343) (51/51 pasos, revisión de pruebas `87c4332`). El mantenedor aceptó el VPK #1043 después de probarlo en PS Vita física. No se aportaron nuevas mediciones cuantitativas ni resultados por cada fase; las cifras del build #845 conservan su carácter histórico. No se cambia la lógica FIFO, descarga, instalador, checkpoint ni recuperación. Ver [caché de imágenes](IMAGE_CACHE.md) y [referencia técnica de la ficha](EXPANDED_APP_DETAIL_DESIGN_20261130.md) para la política y matriz de regresión vigente.
+
+## Actualización técnica — 2026-12-01: rechazo por capacidad
+
+El primer rechazo sin sesión protegida puede mostrar el aviso completo y acceso al administrador normal; el rechazo con descargas pendientes conserva el toast de 5,6 s: «Falta espacio para extraer e instalar. Las descargas pendientes tienen espacio reservado. Espera a que finalicen o cancela alguna e inténtalo de nuevo.» Sin cambio de admisión, reservas ni protección. Ver [referencia técnica, CI y matriz física](SPACE_WARNING_UX_20261201.md).

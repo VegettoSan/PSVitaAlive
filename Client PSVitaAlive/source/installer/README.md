@@ -337,15 +337,13 @@ Full procedure and diagnostics: [ZIP recovery technical record](../../../docs/ZI
 ## Install All space policy (current)
 
 The wizard adds only selected VPK, Game Files, Data Files and approved plugins
-to its queue. When all queued links supply sizes, it preflights the combined
-download budget and safety reserve. If any queued size is unknown, it
-preflights **individually** before each download; the HTTP response's final
+to its queue. It preflights the combined known-size budget and type-specific minimum reserves for unknown links; the HTTP response's final
 200/206 headers provide the total, if present, before data is written. The
 established VPK staging multiplier, ZIP space policies and the extractor's
 uncompressed-growth check still apply. This does **not** guarantee the
 uncompressed size from the remote ZIP Content-Length.
 
-See [current detailed space guide](../../../docs/INSTALL_ALL_SPACE_PREFLIGHT_20261025.md)
+See [current detailed space guide](../../../docs/PREDOWNLOAD_SPACE_RESERVATION_20261122.md), [capacity warning metadata and UI](../../../docs/SPACE_WARNING_UX_20261201.md)
 and [safe ZIP overwrite](../../../docs/ZIP_SOBREESCRITURA_SEGURA_20261025.md).
 
 

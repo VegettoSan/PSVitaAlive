@@ -40,9 +40,8 @@ Native catalog client for PlayStation Vita / PSTV (and Vita3K for testing).
 - **Essential plugins** (kubridge, fd_fix, libshacccg) checked after theme setup + News; install queue + reboot modal
 - Free-space protection by content type: 2.1× for VPK/direct packages,
   individual HTTP-header preflight for each transfer, and real uncompressed
-  ZIP-growth preflight. `Install All` checks the **selected queue** jointly
-  if all link sizes are known, otherwise switches to individual checks.
-  See [current storage policy](../docs/INSTALL_ALL_SPACE_PREFLIGHT_20261025.md).
+  ZIP-growth preflight. `Install All` checks the selected queue, preserving known-size budgets and type-specific minimums for unknown links. See [current storage policy](../docs/PREDOWNLOAD_SPACE_RESERVATION_20261122.md).
+- Low-space warning: the first rejected download can open the full capacity dialog and normal Storage manager when idle. With pending downloads the existing toast explains reservations and retry options. See [storage warning UX](../docs/SPACE_WARNING_UX_20261201.md).
 - **Job safety (Downloading / Installing):**
   - Keep-awake thread: `sceKernelPowerTick` — disable auto-suspend **and** keep OLED on (no dim / no off)
   - `sceShellUtilLock(PS_BTN)` + `POWEROFF_MENU` so the user cannot leave to LiveArea or open the soft power-off menu mid-job

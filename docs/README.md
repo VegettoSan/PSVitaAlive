@@ -16,6 +16,7 @@ Supplementary documentation for architecture, pipelines and client behaviour.
 
 | Location | Topic |
 |----------|--------|
+| [`docs/SPACE_WARNING_UX_20261201.md`](SPACE_WARNING_UX_20261201.md) | **Avisos de almacenamiento vigentes:** modal individual, toast de cola, controles, traducciones, CI #1047 y matriz física pendiente |
 | [`docs/EXPANDED_APP_DETAIL_DESIGN_20261130.md`](EXPANDED_APP_DETAIL_DESIGN_20261130.md) | **Referencia técnica vigente; aceptada en PS Vita, build #1043:** ficha 25/75, carrusel apilado, visor, carga de capturas durante descargas, controles, memoria y evidencia de CI |
 | [`docs/NATIVE_NOTIFICATIONS_PROPOSAL_20261128.md`](NATIVE_NOTIFICATIONS_PROPOSAL_20261128.md) | **Propuesta pendiente de evaluación (no implementada):** notificaciones nativas de instalación/error, iconos, apertura desde LiveArea, alternativas VitaSDK/SceShell y validación futura |
 | [`docs/SMART_DOWNLOAD_QUEUE_PENDING_20261128.md`](SMART_DOWNLOAD_QUEUE_PENDING_20261128.md) | **Referencia técnica — aprobada para 02.21:** cola inteligente, almacenamiento, historial, borrado, protector OLED y energía; registro histórico de #1017 y matriz de regresión |
@@ -95,16 +96,15 @@ Do not add cache-only fields to the public catalog JSON schema. The cache metada
 
 - Para `Install All`, el cálculo conjunto suma **solo los enlaces añadidos a
   la cola**, incluidos ambos Game Files/Data Files si están seleccionados.
-- Si falta el tamaño de cualquiera de ellos, la cola cambia a revisión
-  **individual**. El descargador reutiliza las cabeceras HTTP antes de
-  escribir y conserva el guardia de espacio durante la descarga.
+- Si falta el tamaño de un enlace, se conserva el presupuesto conocido y se añade una reserva mínima según el tipo. El descargador conserva la revisión HTTP y los guardas durante la transferencia. Ver [política vigente](PREDOWNLOAD_SPACE_RESERVATION_20261122.md).
 - El tamaño del ZIP descargado **no** sustituye su espacio descomprimido: el
   extractor comprueba el crecimiento real al abrir el archivo.
 - El flujo de recuperación de ZIP puede conservar un ZIP completo o 2/4 rangos
   crudos y presenta reextraer/eliminar/cancelar; no debe perder compatibilidad
   con formatos guardados por versiones anteriores.
 - Mantener sincronizados
-  [espacio](INSTALL_ALL_SPACE_PREFLIGHT_20261025.md),
+  [espacio](PREDOWNLOAD_SPACE_RESERVATION_20261122.md),
+  [avisos de capacidad](SPACE_WARNING_UX_20261201.md),
   [recuperación](SAVED_ZIP_SEGMENTS_20261025.md),
   [sobrescritura](ZIP_SOBREESCRITURA_SEGURA_20261025.md),
   [cliente](../Client%20PSVitaAlive/README.md),

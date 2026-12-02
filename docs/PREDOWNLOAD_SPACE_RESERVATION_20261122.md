@@ -48,3 +48,7 @@ No es seguro suprimir por completo las comprobaciones durante la escritura: otra
 ## Límites y compatibilidad
 
 Una estimación a partir del tamaño descargado no puede garantizar un archivo comprimido arbitrario. Sin `Content-Length` ni tamaño en el catálogo tampoco puede conocerse de antemano cuánto ocupará una fuente externa; se mantiene una reserva mínima y la comprobación en tiempo de ejecución. Los archivos en `apps/` y catálogos generados siguen intactos. Los paquetes ZIP STORE del proyecto cuentan con el presupuesto conservador apropiado. No se requiere un servicio ni biblioteca adicional.
+
+## Actualización de presentación — 2026-12-01
+
+La política de reservas permanece intacta. La [referencia de avisos de espacio](SPACE_WARNING_UX_20261201.md) documenta la ventana del primer rechazo, las cifras del snapshot, el acceso seguro al administrador normal, el toast definitivo cuando hay descargas pendientes y sus pruebas. Las rutas modernas pasan por el coordinador de cola y conservan su presupuesto por unidad; no aplicar un único multiplicador a todas las rutas.
