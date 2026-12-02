@@ -183,6 +183,9 @@
     "ANIM41356": {
       "version": "v.2.0"
     },
+    "ANIR00001": {
+      "version": "0.1.0"
+    },
     "ANOMALY01": {
       "version": "v.1.2"
     },
@@ -284,6 +287,9 @@
     },
     "AVPLAYER1": {
       "version": "v.1.03"
+    },
+    "AVWA00001": {
+      "version": "0.1.0"
     },
     "AZAHARPSV": {
       "version": "beta-1"
@@ -792,6 +798,9 @@
     "CXZV00001": {
       "version": "v.1.0"
     },
+    "CXZV00003": {
+      "version": "1.0"
+    },
     "Crow Country": {
       "version": "1.0"
     },
@@ -1179,6 +1188,9 @@
     "FLRP12345": {
       "version": "v.1.0.3"
     },
+    "FLUX00001": {
+      "version": "Main"
+    },
     "FLWT02021": {
       "version": "v1.03"
     },
@@ -1343,6 +1355,9 @@
     },
     "GHVT00001": {
       "version": "0.2.4"
+    },
+    "GIFTEST01": {
+      "version": "og1.0"
     },
     "GITS00001": {
       "version": "1.0"
@@ -2724,6 +2739,9 @@
     "PSVZI0001": {
       "version": "1.1"
     },
+    "PTSAGE001": {
+      "version": "0.64"
+    },
     "PTVT44218": {
       "version": "v.1.0"
     },
@@ -2861,6 +2879,9 @@
     },
     "RFLM32541": {
       "version": "v.1.0"
+    },
+    "RHYTHMROF": {
+      "version": "1.0"
     },
     "RKYCASTLE": {
       "version": "v.1.1"
@@ -3405,6 +3426,9 @@
     "STWF00001": {
       "version": "v.0.9-hotfix.0"
     },
+    "STXM00001": {
+      "version": "1.6.0"
+    },
     "SUDO00001": {
       "version": "v.1.3"
     },
@@ -3578,6 +3602,9 @@
     },
     "TROPTOOLS": {
       "version": "v.1.1"
+    },
+    "TRPB00001": {
+      "version": "3.0"
     },
     "TSVITA001": {
       "version": "1.2.1"
@@ -3905,6 +3932,9 @@
     },
     "VSDK00017": {
       "version": "v.1.0"
+    },
+    "VSDK00420": {
+      "version": "1.0.0"
     },
     "VSLK00001": {
       "version": "1.0.0"
