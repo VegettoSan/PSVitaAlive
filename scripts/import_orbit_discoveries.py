@@ -26,6 +26,7 @@ from PIL import Image
 from scripts.catalog_schema_v2 import to_v1, to_v2
 from scripts.vpk_display_name import vpk_display_name
 from scripts import orbit_auto_selection as auto
+from scripts.initial_release_channel import initial_prerelease, PRERELEASE_QUERY, prerelease_label
 from scripts.archive_backup_batch import Deferred, download_source, official_asset_metadata
 from scripts.archive_new_items_batch import automatic_identity, validate_vpk_title
 from scripts.sync_release_updates import normalized_repo, release_asset_url_matches
@@ -64,6 +65,10 @@ def read_json(path):
     return to_v1(json.loads(path.read_text("utf-8")))
 
 
+class GitHubResourceNotFound(ValueError):
+    pass
+
+
 def public_bytes(url, limit, api=False):
     headers = {"User-Agent": "PSVitaAlive-Orbit-Publisher", "Accept-Encoding": "identity"}
     if api:
@@ -76,6 +81,8 @@ def public_bytes(url, limit, api=False):
     with requests.Session() as session:
         session.trust_env = False
         with session.get(url, headers=headers, stream=True, allow_redirects=False, timeout=(5, 15)) as response:
+            if api and response.status_code == 404:
+                raise GitHubResourceNotFound("Upstream HTTP 404")
             require(response.status_code == 200, "Upstream HTTP " + str(response.status_code))
             result = bytearray()
             for chunk in response.iter_content(65536):
@@ -157,10 +164,21 @@ def validate_approval(spec, entry):
             and entry.get("platform") == "github", "Orbit candidate identity changed")
 
 
+def current_release(spec):
+    repo = spec["project"]
+    try:
+        return api_json(repo, "releases/latest")
+    except GitHubResourceNotFound:
+        if not (spec.get("automatic") and spec.get("release_channel") == "prerelease_only"):
+            raise
+    return initial_prerelease(api_json(repo, PRERELEASE_QUERY))
+
+
 def select_release(spec, release):
+    prerelease = bool(spec.get("automatic") and spec.get("release_channel") == "prerelease_only")
     require(isinstance(release, dict) and release.get("draft") is False
-            and release.get("prerelease") is False and release.get("tag_name") == spec["tag"],
-            "Latest stable release differs from reviewed tag")
+            and release.get("prerelease") is prerelease and release.get("tag_name") == spec["tag"],
+            "Latest eligible release differs from reviewed tag")
     published = date.fromisoformat(str(release.get("published_at", ""))[:10])
     require(published <= date.today(), "Future release date")
     if not spec.get("automatic"):
@@ -310,13 +328,15 @@ def plan_one(root, spec, entry, new_author=None):
     metadata = api_json(repo, "")
     require("gh:" + str(metadata["id"]) == spec["candidate_key"] and
             metadata["full_name"].casefold() == repo.casefold(), "Upstream repository identity changed")
-    asset, published = select_release(spec, api_json(repo, "releases/latest"))
+    release = current_release(spec)
+    asset, published = select_release(spec, release)
     url = asset["browser_download_url"]
     require(any(l.get("type") == "Download" and l.get("url") == url
                 for l in entry.get("app_draft", {}).get("links", []) if isinstance(l, dict)),
             "Orbit and latest release disagree")
     if spec.get("automatic"):
-        require(url == spec["expected_url"] and asset["size"] == spec["expected_bytes"],
+        require(url == spec["expected_url"] and asset["size"] == spec["expected_bytes"]
+                and ("expected_asset_id" not in spec or asset.get("id") == spec["expected_asset_id"]),
                 "Enrichment and current release differ")
         # Registration links to the original public release; license is not a catalog gate.
     else:
@@ -346,7 +366,10 @@ def plan_one(root, spec, entry, new_author=None):
         app["status"] = "Legacy" if date.fromisoformat(published) <= date.today() - timedelta(days=365) else "Archive"
     app["name"] = native_name or spec["name"]
     print("Display name:", app_id, repr(app["name"]), "source:", name_field or "reviewed repository fallback", flush=True)
-    app.update(version=release_version_label(spec["tag"]), version_date=published, size=size,
+    version = release_version_label(spec["tag"])
+    if release["prerelease"] is True:
+        version = prerelease_label(version)
+    app.update(version=version, version_date=published, size=size,
                icon=icon, screenshots=shots, source_name="Orbit", source_id=spec["candidate_key"],
                source_url="https://github.com/" + repo,
                release_page="https://github.com/" + repo + "/releases/tag/" + quote(spec["tag"], safe=""),

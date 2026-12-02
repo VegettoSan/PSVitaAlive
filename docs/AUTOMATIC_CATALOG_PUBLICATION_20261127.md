@@ -44,14 +44,14 @@ Hay tres operaciones distintas:
 
 ### 2.1 Cola y evidencia
 
-Orbit pasó de inspección de candidatos a una cola preparada con prefiltrado barato de todo el inventario, prioridad de candidatos prometedores (80%) y exploración equitativa (20%). Guarda la cola en su checkpoint persistente y actualiza conjuntamente inventario/checkpoint. La evidencia de readiness v2 comprueba repositorio/autor, release estable actual, asset VPK único publicado, URL, tamaño y asset ID. PSVitaAlive exige `READY_TO_PUBLISH`, fingerprint y SHA-256 coincidentes, prueba de fuente de hasta 24 horas, tag/URL/asset ID/tamaño coincidentes y digest coincidente si está disponible. Un productor v1 sigue siendo compatible durante el despliegue; nunca se omiten las verificaciones independientes.
+Orbit pasó de inspección de candidatos a una cola preparada con prefiltrado barato de todo el inventario, prioridad de candidatos prometedores (80%) y exploración equitativa (20%). Guarda la cola en su checkpoint persistente y actualiza conjuntamente inventario/checkpoint. La evidencia de readiness v2 comprueba repositorio/autor, release estable actual o pre-release oficial si la API confirma que no hay estable, asset VPK único publicado, URL, tamaño y asset ID. PSVitaAlive exige `READY_TO_PUBLISH`, fingerprint y SHA-256 coincidentes, prueba de fuente de hasta 24 horas, tag/URL/asset ID/tamaño coincidentes y digest coincidente si está disponible. Un productor v1 sigue siendo compatible durante el despliegue; nunca se omiten las verificaciones independientes.
 
 El feedback evita gastar el presupuesto continuamente en los mismos casos: upstream 404, 7 días; release modificada, 12 horas; revisión de metadatos, 3 días; otros fallos, 1 hora. Un cambio significativo de evidencia invalida la espera. Descripciones ausentes, IDs conocidos/retirados, duplicados y demás candidatos inelegibles se filtran antes de gastar recursos en descargas.
 
 ### 2.2 Comprobaciones canónicas
 
 1. Validar identidad numérica del repositorio GitHub, linaje, cuenta individual propietaria y coincidencia del perfil. Reutilizar autor existente por identidad comprobada; evitar colisiones y autores retirados. Los forks/organizaciones ambiguos quedan para revisión.
-2. Exigir la release estable actual, exactamente un VPK subido, fecha no futura, origen/URL y tamaño oficiales; verificar el digest del asset cuando exista y el SHA-256 calculado contra la evidencia.
+2. Preferir la release estable actual. Si GitHub responde 404 para la estable, aceptar solo la pre-release pública más reciente en la página de 30 resultados si toda la página es coherente. Exigir exactamente un VPK subido, fecha no futura, origen/URL y tamaño oficiales; verificar el digest del asset cuando exista y el SHA-256 calculado contra la evidencia.
 3. Leer el SFO sin ejecutar ni extraer arbitrariamente entradas. Title ID nativo de nueve caracteres alfanuméricos para esta selección, único contra catálogo, candidatos y registro de retirados. Comprobar ZIP, CRC, eboot no vacío, límites de expansión/entradas y rechazar rutas inseguras, symlinks y entradas cifradas. El filtro de selección limita el VPK a 64 MiB.
 4. Preferir nombre de presentación nativo del VPK; no usar el nombre del repositorio como nombre de la app cuando existe título verificable.
 5. Extraer icono real y otros recursos nativos válidos desde rutas conocidas (icon0, pic0 y fondos LiveArea), validar PNG, dimensiones y tamaño, deduplicar por hash. Los fondos de presentación no son necesariamente capturas de gameplay.
@@ -169,3 +169,15 @@ tamaño del VPK desde la inspección, se rechaza antes de descargarlo.
 La sincronización de versiones existentes y la preservación en Archive.org
 mantienen sus presupuestos independientes. Ningún control de identidad,
 integridad, categorías o validación canónica cambia.
+
+
+### Proyectos que solo publican alfas o betas
+
+La ficha inicial puede enlazar una pre-release oficial aunque no haya versión
+estable. Orbit y el importador consultan GitHub por separado y no hacen
+fallback por un error de red, cuota, permisos o metadatos incoherentes.
+Al aparecer una estable o cambiar el tag/asset, se espera un nuevo checkpoint.
+La versión visible conserva la etiqueta de pre-release o añade `-preview`
+a una versión numérica que no trae etiqueta. La identidad, CRC, SHA-256,
+tamaño, autor y taxonomía siguen verificándose. El máximo por VPK sigue en
+64 MiB, independiente del presupuesto de cada lote.

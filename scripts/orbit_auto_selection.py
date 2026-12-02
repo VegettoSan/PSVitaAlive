@@ -109,7 +109,8 @@ def source_preflight_ready(row, state, now=None):
         age = (now or datetime.now(timezone.utc)) - datetime.fromisoformat(proof["checked_at"])
     except (TypeError, ValueError, KeyError):
         return False
-    return (proof.get("state") == "verified" and timedelta(0) <= age <= timedelta(hours=24)
+    return (proof.get("state") == "verified" and proof.get("channel", "stable") in ("stable", "prerelease_only")
+            and timedelta(0) <= age <= timedelta(hours=24)
             and asset.get("state") == "selected"
             and isinstance(asset.get("tag"), str) and bool(asset["tag"])
             and isinstance(asset.get("url"), str) and bool(asset["url"])
@@ -291,6 +292,12 @@ def automatic_spec(root, row, policy, retired, api_json, public_bytes):
           "name":str(draft.get("name") or project.split("/")[-1])[:128],"description":desc,"long_description":long_desc,
           "requirements":req,
           "expected_sha256":vpk["sha256"],"expected_url":vpk["url"],"expected_bytes":vpk["bytes_read"]}
+    proof = result.get("publication_preflight") or {}
+    if proof.get("channel") == "prerelease_only":
+        asset_id = (proof.get("asset") or {}).get("asset_id")
+        require(type(asset_id) is int and asset_id > 0 and asset_id == vpk.get("asset_id"),
+                "Prerelease publication evidence missing")
+        spec.update(release_channel="prerelease_only", expected_asset_id=asset_id)
     return spec,author
 
 

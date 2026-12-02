@@ -1,3 +1,4 @@
+from datetime import date
 import copy
 import hashlib
 import io
@@ -280,6 +281,34 @@ class ImportTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 imp.reviewed_license(root,"demo","dev/demo","v2.0")
 
+
+
+class InitialReleaseChecks(unittest.TestCase):
+    def setUp(self):
+        self.pre = {"automatic": True, "project": "dev/demo", "tag": "v0.2", "release_channel": "prerelease_only"}
+        self.stable = {**self.pre, "release_channel": "stable"}
+        self.asset = {"id": 43, "size": 120, "name": "demo.vpk", "state": "uploaded",
+                      "browser_download_url": "https://github.com/dev/demo/releases/download/v0.2/demo.vpk"}
+        self.release = {"draft": False, "prerelease": True, "tag_name": "v0.2",
+                        "published_at": f"{date.today().isoformat()}T00:00:00Z", "assets": [self.asset]}
+
+    def test_independent_check_only_falls_back_on_verified_missing_stable(self):
+        with patch.object(imp, "api_json", side_effect=[imp.GitHubResourceNotFound("404"), [self.release]]) as api:
+            selected = imp.current_release(self.pre)
+            self.assertEqual(imp.select_release(self.pre, selected)[0], self.asset)
+            self.assertEqual([c.args[1] for c in api.call_args_list], ["releases/latest", imp.PRERELEASE_QUERY])
+        for spec, error in ((self.stable, imp.GitHubResourceNotFound("404")), (self.pre, ValueError("403"))):
+            with patch.object(imp, "api_json", side_effect=error) as api, self.assertRaises(type(error)):
+                imp.current_release(spec)
+            self.assertEqual(api.call_count, 1)
+
+    def test_reject_stable_appearing_or_beta_replaced_or_multiple_vpks(self):
+        for metadata in ({**self.release, "prerelease": False}, {**self.release, "tag_name": "v0.3"},
+                         {**self.release, "assets": [self.asset, self.asset]}):
+            with self.subTest(metadata=metadata), self.assertRaises(ValueError):
+                imp.select_release(self.pre, metadata)
+        with self.assertRaises(ValueError):
+            imp.select_release(self.stable, self.release)
 
 if __name__=="__main__":
     unittest.main()
