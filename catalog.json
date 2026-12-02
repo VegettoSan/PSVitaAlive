@@ -26,7 +26,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/devnoname120/RegistryEditorMOD/releases/download/1.4/RegistryEditor.vpk",
+        "u": "https://archive.org/download/psvitaalive-registryeditor-mod/registryeditor-mod%20v1.4.vpk",
         "rec": true
       },
       {
@@ -76,7 +76,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/ggdrn/KH-DAYS-VITA/releases/download/1.3.0/khdays-vita-1.3.0.vpk",
+        "u": "https://archive.org/download/kh-days-vita/kingdom-hearts-358-2-days%20v1.3.0.vpk",
         "sz": 4401496,
         "rec": true
       },
@@ -186,7 +186,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/gt5juanpiquer-star/PSVitaHub/releases/download/v1.3.3/PSVitaHub.vpk",
+        "u": "https://archive.org/download/psvitaalive-psvitahub/psvitahub%20v1.3.3.vpk",
         "rec": true
       }
     ]
@@ -216,7 +216,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/CBOC-Vita-Lab/galaxy-vita/releases/download/v3.0.4/Galaxy-Vita.vpk",
+        "u": "https://archive.org/download/smg-vita/super-mario-galaxy%20v3.0.4.vpk",
         "sz": 13347338,
         "rec": true
       },
@@ -368,7 +368,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/deadbeef7/ElectroBench/releases/download/v0.7/ElectroBench-vita.vpk",
+        "u": "https://archive.org/download/psvitaalive-electrobench/electrobench%20v0.7.vpk",
         "rec": true
       }
     ]
@@ -707,7 +707,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Buyukcaglar/NFSSE/releases/download/v1.5.2/NFSSE-v1.5.2-PSVita-nodata.vpk",
+        "u": "https://archive.org/download/psvitaalive-nfsse/nfsse%20v1.5.2.vpk",
         "rec": true
       }
     ]
@@ -747,7 +747,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/xesf/umd-player/releases/download/v1.0.0/umdplayer-v1.0.0.vpk",
+        "u": "https://archive.org/download/psvitaalive-umd-player/umd-player%20v1.0.0.vpk",
         "rec": true
       }
     ]
@@ -867,10 +867,10 @@
     "v": "0.1",
     "vd": "2026-11-30",
     "sz": 2489260,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/brain-challenge-2-ios-vita/721a435472b406be6d3022fe6989373ddc0d2beafac7cab97efd4582b8e3bcf9.png",
+    "ic": "https://archive.org/download/psvitaalive-brain-challenge-2-ios-vita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/brain-challenge-2-ios-vita/43c6ffb0e4c3e4154b372c905d8d439eee361a56f0be8e7b5069b05701599f13.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/brain-challenge-2-ios-vita/63770cb5f806f3b67f184a546ca2be01c651a09d8c9903fd24422a636f488090.png"
+      "https://archive.org/download/psvitaalive-brain-challenge-2-ios-vita/shot_01.png",
+      "https://archive.org/download/psvitaalive-brain-challenge-2-ios-vita/shot_02.png"
     ],
     "sn": "Orbit",
     "si": "gh:1478157539",
@@ -885,7 +885,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/MetalSyntax/Brain-Challenge-2-iOS-vita/releases/download/v0.1/brainchallenge2.vpk",
+        "u": "https://archive.org/download/psvitaalive-brain-challenge-2-ios-vita/brain-challenge-2-ios-vita%20v0.1.vpk",
         "rec": true
       }
     ]
@@ -65238,9 +65238,9 @@
     "v": "2.00",
     "vd": "2017-01-29",
     "sz": 5862988,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/blindness/19263216f7dd669e7089f107df5fea9b12ce765755894a32a4eb37e34f210287.png",
+    "ic": "https://archive.org/download/psvitaalive-blindness/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/blindness/b2b580ae328a577044ac014673c525e4fcd330c012fac7021f5aabb3eca190a5.png"
+      "https://archive.org/download/psvitaalive-blindness/shot_01.png"
     ],
     "sn": "Orbit",
     "si": "gh:57596879",
@@ -65255,7 +65255,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Applelo/Blindness/releases/download/2.00/Blindness-Vita.vpk",
+        "u": "https://archive.org/download/psvitaalive-blindness/blindness%20v2.00.vpk",
         "rec": true
       }
     ]
