@@ -12,6 +12,18 @@
       "title_id": "AZAHMH4UB",
       "sha256": "ed1900af488a49e2e0baf7ca8f20e0d0eb6666077430e586d77f356b92313f7b",
       "md5": "799b65f1f231ce65bfc69748c8109bfa"
+    },
+    "vitaki": {
+      "version": "0.06d",
+      "source_url": "https://github.com/ywnico/vitaki-fork/releases/download/v0.06d/Vitaki.vpk",
+      "archive_identifier": "psvitaalive-vitaki",
+      "filename": "vitaki 0.06d--6718a2ac3850c506d6442f73.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-02T20:04:55+00:00",
+      "size_bytes": 1718774,
+      "title_id": "CHIAKI001",
+      "sha256": "88609eb832864496b3a901b68fc4490d499e6878394cc768f2e91fb5013d1c07",
+      "md5": "7692be09ce4dab0d7063e38739a3f7f3"
     }
   },
   "superseded": {
