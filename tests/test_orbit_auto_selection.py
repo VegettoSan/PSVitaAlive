@@ -33,7 +33,7 @@ class AutomaticTests(unittest.TestCase):
         self.assertEqual(len(self.rows()),1)
 
     def test_reject_old_or_unversioned_classification(self):
-        for revision in (None, 9, "10", True):
+        for revision in (None, 9, auto.MIN_CLASSIFIER_REVISION - 1, "10", True):
             result = copy.deepcopy(self.result)
             result["category"]["classifier_revision"] = revision
             self.assertEqual(self.rows(result=result), [])
