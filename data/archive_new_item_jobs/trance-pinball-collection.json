@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/trance-pinball-collection/08716829c254144cc1630f1115356ca215e57c2065d6611fe8128a451e271cd9.png": "shot_01.png"
   },
   "attempted": [
-    "trance-pinball-collection v3.0.vpk"
+    "trance-pinball-collection v3.0.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-02T05:11:33+00:00",
