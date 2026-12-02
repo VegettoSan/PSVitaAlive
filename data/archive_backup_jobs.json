@@ -12,6 +12,18 @@
       "title_id": "AZAHMH4UB",
       "sha256": "ed1900af488a49e2e0baf7ca8f20e0d0eb6666077430e586d77f356b92313f7b",
       "md5": "799b65f1f231ce65bfc69748c8109bfa"
+    },
+    "psvitahub": {
+      "version": "1.3.4",
+      "source_url": "https://github.com/gt5juanpiquer-star/PSVitaHub/releases/download/v1.3.4/PSVitaHub.vpk",
+      "archive_identifier": "psvitaalive-psvitahub",
+      "filename": "psvitahub v1.3.4.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-02T15:10:27+00:00",
+      "size_bytes": 3564741,
+      "title_id": "PSVITAHUB",
+      "sha256": "5a49eae52a46125435a13aa03d80101fb412b201916e766fbeb6aa7602b5bd4f",
+      "md5": "538218ade216e596f66a8869e900579e"
     }
   },
   "superseded": {
