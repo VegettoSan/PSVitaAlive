@@ -1,0 +1,37 @@
+{
+  "app_id": "ethornell-rs",
+  "identifier": "psvitaalive-ethornell-rs",
+  "source_url": "https://github.com/xmoezzz/ethornell-rs/releases/download/pre-release/ethornell-psvita.vpk",
+  "files": {
+    "ethornell-rs pre-release--edb240e72ac9293bdfd0459a.vpk": {
+      "size": 7182445,
+      "md5": "bf710f976a9b9686c7e028e57e4e8cad",
+      "sha256": "4190cf21ecd98f56784cb1da25561e9692f6427f5a75789c69c3dd5c14559200"
+    },
+    "SOURCES.txt": {
+      "size": 327,
+      "md5": "17d26e393cf84b90aaff9ceb19cbfb73",
+      "sha256": "2bcdad99808e34fa7f97a533f0c9effe2d7e72927a0acd7cfda85c02c3e9dfda"
+    }
+  },
+  "media": {},
+  "attempted": [
+    "ethornell-rs pre-release--edb240e72ac9293bdfd0459a.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-02T20:33:16+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "ETHORNELL",
+    "name": "Ethornell",
+    "search_title": "Ethornell",
+    "version": "pre-release",
+    "repo": "xmoezzz/ethornell-rs",
+    "tag": "pre-release",
+    "asset": "ethornell-psvita.vpk",
+    "url": "https://github.com/xmoezzz/ethornell-rs/releases/download/pre-release/ethornell-psvita.vpk",
+    "size": 7182445,
+    "sha256": "4190cf21ecd98f56784cb1da25561e9692f6427f5a75789c69c3dd5c14559200",
+    "creator": "xmoe"
+  }
+}
