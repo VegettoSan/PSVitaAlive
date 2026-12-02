@@ -16,10 +16,10 @@
   "v": "1.0",
   "vd": "2026-10-31",
   "sz": 2862837,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rof-vita/577d4104cdc0d51e7cbbd6ff37a81cc6a2ed0a804a9548145890868ea7e7f21a.png",
+  "ic": "https://archive.org/download/psvitaalive-rof-vita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rof-vita/1e94d30e321e0c80ef82c4cb8a9c54018ee25a7176f303f53be13cb8cb1af02d.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rof-vita/fbfc51126afef51cc2a416a0f027a6cc30a3c4ad79dfdf8b0e7370ae7c2d8b22.png"
+    "https://archive.org/download/psvitaalive-rof-vita/shot_01.png",
+    "https://archive.org/download/psvitaalive-rof-vita/shot_02.png"
   ],
   "sn": "Orbit",
   "si": "gh:1440456443",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/MDashK/rof-vita/releases/download/v1.0/rof.vpk",
+      "u": "https://archive.org/download/psvitaalive-rof-vita/rof-vita%20v1.0.vpk",
       "rec": true
     }
   ]
