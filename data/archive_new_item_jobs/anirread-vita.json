@@ -1,0 +1,37 @@
+{
+  "app_id": "anirread-vita",
+  "identifier": "psvitaalive-anirread-vita",
+  "source_url": "https://github.com/sadports102/anirread-vita/releases/download/V0.1.0/aniread.vpk",
+  "files": {
+    "anirread-vita v0.1.0.vpk": {
+      "size": 3543697,
+      "md5": "35474ec95f8e9c8615a0ea62fe1e09a3",
+      "sha256": "4afc2e177d6ca5d9402eaa00cba919e60f5b51d42adcea841a7a0e2ec89c8bfd"
+    },
+    "SOURCES.txt": {
+      "size": 323,
+      "md5": "e41c0aedd7c1e76ca37a0132c5376dd9",
+      "sha256": "24806ddea7bc2b5c83fc11648aa5767bfbb8446d6d50c8f4a0691f75beb40538"
+    }
+  },
+  "media": {},
+  "attempted": [
+    "anirread-vita v0.1.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-02T04:49:38+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "ANIR00001",
+    "name": "aniread",
+    "search_title": "aniread",
+    "version": "0.1.0",
+    "repo": "sadports102/anirread-vita",
+    "tag": "V0.1.0",
+    "asset": "aniread.vpk",
+    "url": "https://github.com/sadports102/anirread-vita/releases/download/V0.1.0/aniread.vpk",
+    "size": 3543697,
+    "sha256": "4afc2e177d6ca5d9402eaa00cba919e60f5b51d42adcea841a7a0e2ec89c8bfd",
+    "creator": "sadports102"
+  }
+}
