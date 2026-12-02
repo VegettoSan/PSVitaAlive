@@ -1,0 +1,42 @@
+{
+  "id": "lumivita",
+  "tid": "LUMIVITA1",
+  "n": "LumiVita",
+  "d": "PS button & game-card LED controller: 12 presets, audio-reactive glow and a real 6-band EQ.",
+  "ld": "LumiVita controls the PS Vita's PS button LED and game-card LED.\n\n- 12 presets: stock, off, solid, blink, fast, strobe, heartbeat, double, SOS, audio-reactive, bass-only and a 6-band equalizer.\n- Audio-reactive mode drives the LED brightness from live PCM (full mix, bass band, or dominant EQ band).\n- The EQ actually processes your sound: 6 adjustable bands (<150 Hz to 6 kHz+) with live sliders in the app.\n- The kernel driver self-installs on first run - just reboot afterwards.\n\nRequires CFW (HENkaku) with taiHEN. The app installs its kernel plugin automatically; no manual file copying needed.",
+  "aids": [
+    "shimakaze909"
+  ],
+  "cid": "customization",
+  "sids": [
+    "other"
+  ],
+  "v": "01.01",
+  "vd": "2026-12-01",
+  "req": "CFW (HENkaku) with taiHEN - kernel plugin self-installs on first run, reboot required",
+  "sz": 177660,
+  "st": "Legacy",
+  "ic": "https://github.com/Shimakaze909/lumivita/releases/download/v1/icon0.png",
+  "ss": [
+    "https://github.com/Shimakaze909/lumivita/releases/download/v1/shot_01.png",
+    "https://github.com/Shimakaze909/lumivita/releases/download/v1/shot_02.png"
+  ],
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/Shimakaze909/lumivita/releases/download/v1/LumiVita.vpk",
+      "rec": true
+    },
+    {
+      "t": "Repository",
+      "n": "Repository",
+      "u": "https://github.com/Shimakaze909/lumivita"
+    }
+  ],
+  "sn": "manual",
+  "si": "1",
+  "su": "https://github.com/Shimakaze909/lumivita",
+  "rp": "https://github.com/Shimakaze909/lumivita/releases",
+  "ua": "2026-12-01T00:00:00+00:00"
+}
