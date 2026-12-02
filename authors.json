@@ -6823,6 +6823,21 @@
     "ic": "https://github.com/masteroga101.png"
   },
   {
+    "id": "masturbeto",
+    "n": "Masturbeto",
+    "av": "https://github.com/Masturbeto.png",
+    "b": "PS Vita homebrew porter. Angry Birds Go! Vita.",
+    "l": [
+      {
+        "t": "GitHub",
+        "n": "GitHub",
+        "u": "https://github.com/Masturbeto",
+        "rec": true
+      }
+    ],
+    "ic": "https://github.com/Masturbeto.png"
+  },
+  {
     "id": "matfsouza",
     "n": "matfsouza",
     "av": "https://avatars.githubusercontent.com/u/159208767?v=4",

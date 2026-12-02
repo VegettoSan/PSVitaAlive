@@ -31,5 +31,8 @@
     }
   ],
   "ic": "https://raw.githubusercontent.com/Masturbeto/Angry-Birds-Go-Psvita/main/presentacion/sce_sys/icon0.png",
-  "rp": "https://github.com/Masturbeto/Angry-Birds-Go-Psvita/releases"
+  "rp": "https://github.com/Masturbeto/Angry-Birds-Go-Psvita/releases",
+  "ss": [
+    "https://raw.githubusercontent.com/Masturbeto/Angry-Birds-Go-Psvita/main/presentacion/sce_sys/icon0.png"
+  ]
 }
