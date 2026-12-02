@@ -1,0 +1,37 @@
+{
+  "app_id": "formula1-embedded",
+  "identifier": "psvitaalive-formula1-embedded",
+  "source_url": "https://github.com/joyrider3774/formula1_embedded/releases/download/v1.0/Vita_Formula1.vpk",
+  "files": {
+    "formula1-embedded v1.0.vpk": {
+      "size": 53014,
+      "md5": "894f468b21aba4f4acf23c943d06503b",
+      "sha256": "5d39762bc7cfd727269126429954cbe1acf5f3fc0a34774b8892d43064114b46"
+    },
+    "SOURCES.txt": {
+      "size": 340,
+      "md5": "0c58d390eabd9a63c2a7813bba69396a",
+      "sha256": "43792baaec751a4670527b13a6b0dbd277bdfe5f9d74f403ef0844b05abcc60f"
+    }
+  },
+  "media": {},
+  "attempted": [
+    "formula1-embedded v1.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-02T06:05:47+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "JOYR00004",
+    "name": "Formula1",
+    "search_title": "Formula1",
+    "version": "1.0",
+    "repo": "joyrider3774/formula1_embedded",
+    "tag": "v1.0",
+    "asset": "Vita_Formula1.vpk",
+    "url": "https://github.com/joyrider3774/formula1_embedded/releases/download/v1.0/Vita_Formula1.vpk",
+    "size": 53014,
+    "sha256": "5d39762bc7cfd727269126429954cbe1acf5f3fc0a34774b8892d43064114b46",
+    "creator": "Willems Davy"
+  }
+}
