@@ -1,0 +1,37 @@
+{
+  "app_id": "lifejavascript",
+  "identifier": "psvitaalive-lifejavascript",
+  "source_url": "https://github.com/HarommelRabbid/LifeJavaScript/releases/download/08-06-2025/lifejs.vpk",
+  "files": {
+    "lifejavascript 08-06-2025 -pre-release--a3a320e1c897cf461a936dda.vpk": {
+      "size": 248997,
+      "md5": "2c32b161b627401324d1a82babf42afc",
+      "sha256": "89c04ba990bb9a0738cc8c7a9aad388b93b67bcc59041d7116cefe64c7f29cb3"
+    },
+    "SOURCES.txt": {
+      "size": 357,
+      "md5": "f310f256ea7468617c6cd617770f347f",
+      "sha256": "08f684f7fa67d48af82e676518d77805cd14946f499d5f77e05902e7672ab734"
+    }
+  },
+  "media": {},
+  "attempted": [
+    "lifejavascript 08-06-2025 -pre-release--a3a320e1c897cf461a936dda.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-02T20:49:19+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "LIFEDUKJS",
+    "name": "Duktape LifeJS",
+    "search_title": "Duktape LifeJS",
+    "version": "08-06-2025 (pre-release)",
+    "repo": "HarommelRabbid/LifeJavaScript",
+    "tag": "08-06-2025",
+    "asset": "lifejs.vpk",
+    "url": "https://github.com/HarommelRabbid/LifeJavaScript/releases/download/08-06-2025/lifejs.vpk",
+    "size": 248997,
+    "sha256": "89c04ba990bb9a0738cc8c7a9aad388b93b67bcc59041d7116cefe64c7f29cb3",
+    "creator": "Harommel Rabbid"
+  }
+}
