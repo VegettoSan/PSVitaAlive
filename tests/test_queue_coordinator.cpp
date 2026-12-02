@@ -99,14 +99,29 @@ static Job makeJob(const char* key,unsigned count=1) {
 }
 int main() {
     {
+        // A later refusal must not present physical free as if pending jobs
+        // had made no reservations, and must keep the existing protected queue.
+        FakeBackend b; FakeCatalog c; TestQueue q(b,c);
+        b.free=3*GiB;
+        assert(q.submit(makeJob("first"),true).code==SubmitCode::Accepted);
+        const auto rejected=q.submit(makeJob("second"),true);
+        assert(rejected.admission==Admission::NoSpace);
+        assert(rejected.required[0]==0 && rejected.free[0]==0);
+        assert(q.protectedSession() && q.session().jobs().size()==1);
+    }
+    {
         FakeBackend b; FakeCatalog c; TestQueue q(b,c);
         assert(q.submit(makeJob("A"),false).code==SubmitCode::ExternalBusy);
         b.failAcquire=true;
         assert(q.submit(makeJob("A"),true).code==SubmitCode::ProtectionUnavailable);
         assert(!b.locked && !c.gate && !q.protectedSession());
         b.failAcquire=false; b.free=0;
-        assert(q.submit(makeJob("A"),true).admission==Admission::NoSpace);
+        const auto rejected=q.submit(makeJob("A"),true);
+        assert(rejected.admission==Admission::NoSpace);
+        assert(rejected.required[0]==makeJob("A").admissionSpace.peak[0]);
+        assert(rejected.free[0]==0);
         assert(!b.locked && !c.gate && !q.reportReady());
+        assert(q.session().jobs().empty());
         b.free=20*GiB; c.drained=false;
         assert(q.submit(makeJob("A"),true).code==SubmitCode::CatalogBusy);
         assert(!b.locked && !c.gate && !q.protectedSession());

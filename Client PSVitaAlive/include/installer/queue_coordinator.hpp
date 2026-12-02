@@ -12,6 +12,8 @@ enum class SubmitCode { Accepted, Rejected, ExternalBusy, CatalogBusy, Protectio
 struct SubmitResult {
     SubmitCode code=SubmitCode::Rejected;
     Admission admission=Admission::Invalid;
+    // Presentation-only snapshot of the first rejected admission.
+    Bytes required{}, free{};
 };
 enum class TickState { Idle, WaitingBarrier, WaitingSpace, Running, ZipDecision,
                        Settled, StartFailed, Finished, InvariantBlocked, Suspended, WaitingPause, WaitingNetwork };
@@ -95,9 +97,12 @@ public:
             engaged_=true;
         }
         const auto snapshot=backend_.captureQueueSnapshot(session_);
+        const auto required=job.admissionSpace.peak;
         const auto result=session_.admit(std::move(job),snapshot);
         if(result!=Admission::Accepted) {
             if(first) releaseEmpty();
+            if(first && result==Admission::NoSpace)
+                return {SubmitCode::Rejected,result,required,snapshot.free};
             return {SubmitCode::Rejected,result};
         }
         hadJobs_=true; clearCapacityBlock();

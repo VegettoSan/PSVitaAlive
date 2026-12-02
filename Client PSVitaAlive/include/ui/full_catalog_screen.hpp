@@ -81,6 +81,12 @@ public:
     void shutdown();
     /** Nonblocking: request a one-off refresh after a user download/install completes. */
     void requestUx0SpaceRefresh();
+    bool showAdmissionSpaceWarning(const std::string& name,const std::string& file,
+        const std::string& mount,uint64_t required,uint64_t free,uint64_t finalEstimate,bool temporary);
+    void setInstallSpaceNotice(const ::psvitaalive::InstallStatus& status) {
+        installSpaceRequired_=status.spaceRequired; installSpaceFree_=status.spaceFree;
+        installSpaceEstimate_=status.spaceFinalEstimate; installSpaceTemporary_=status.spaceTemporary;
+    }
     bool updateAndDraw();
     void finishInitialCatalogInput() { startupCatalogInputPending_ = false; }
 
@@ -499,6 +505,22 @@ private:
     std::string installDisplayName_, installDisplayId_, installDisplayUrl_;
     vita2d_texture* installDisplayTexture_ = nullptr;
     std::string installProgressMessage_;
+    struct AdmissionSpaceNotice {
+        std::string name,file,mount;
+        uint64_t required=0,free=0,estimate=0;
+        bool temporary=false,visible=false;
+    } admissionSpaceNotice_;
+    uint64_t installSpaceRequired_=0,installSpaceFree_=0,installSpaceEstimate_=0;
+    uint64_t installAllSpaceEstimate_=0;
+    bool installSpaceTemporary_=false,installAllSpaceTemporary_=false;
+    bool spaceWarningTouchAwaitRelease_=false;
+    int spaceWarningMode() const;
+    bool spaceWarningStorageAvailable() const;
+    void closeSpaceWarning(bool storage);
+    void drawAdmissionSpaceWarning();
+    void drawSpaceWarningBody(int x,int y,int w,int h,int start,
+        uint64_t required,uint64_t free,uint64_t estimate,bool temporary,bool unreadable,
+        const std::string& mount,unsigned emphasis);
     int installOutcome_ = 0;
     uint64_t installResultAutoCloseMs_ = 0; // 0 progress, 1 success, 2 error
     bool installLiveAreaOk_ = false;

@@ -970,3 +970,13 @@ UC_PREPARING=Preparando atualizações…
 GALLERY_EXPAND=X: Ampliar
 GALLERY_FOCUS_HINT=← → Imagens   X: Ampliar   ↑↓ Rolagem   O: Voltar
 GALLERY_VIEW_HINT=← → Trocar imagem
+
+# Capacity notice (existing installer dialog)
+SPACE_WARN_TITLE=Espaço insuficiente
+SPACE_WARN_EXPLAIN=É necessário cerca do dobro do tamanho do download para extrair e instalar corretamente.
+SPACE_WARN_TEMPORARY=O espaço adicional só é necessário durante a instalação.
+SPACE_WARN_REQUIRED=Espaço necessário
+SPACE_WARN_AVAILABLE=Espaço disponível
+SPACE_WARN_MISSING=Espaço a liberar
+SPACE_WARN_FINAL=Espaço final estimado
+SPACE_WARN_SHORT=Espaço insuficiente. A instalação precisa de cerca do dobro do tamanho do download.

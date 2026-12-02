@@ -45,6 +45,9 @@ struct InstallStatus {
     bool zipRecoveryMayBeCorrupt = false;
     std::string zipRecoveryPath;
     std::string zipRecoveryExtractPath;
+    // Populated only for a rejected initial space check.
+    uint64_t spaceRequired=0, spaceFree=0, spaceFinalEstimate=0;
+    bool spaceTemporary=false;
 };
 
 /**
@@ -272,6 +275,9 @@ private:
     std::atomic<int> state_{static_cast<int>(InstallStatus::State::Idle)};
     std::atomic<uint64_t> current_{0};
     std::atomic<uint64_t> total_{0};
+    // Main-thread preflight/result metadata; no worker writes it.
+    uint64_t preflightRequired_=0, preflightFree_=0, preflightFinalEstimate_=0;
+    bool preflightTemporary_=false;
     std::atomic<uint64_t> speed_{0};
     std::atomic<bool> workerDone_{true};
     uint64_t nextRecoveryPollUs_ = 0; // main-thread only

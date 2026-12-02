@@ -87,6 +87,13 @@ constexpr int DOWNLOAD_TOUCH_PAUSE_W = 250;
 constexpr int DOWNLOAD_TOUCH_GAP = 20;
 constexpr int DOWNLOAD_TOUCH_BUTTON_H = 50;
 constexpr int DOWNLOAD_TOUCH_Y = 410;
+// Shared geometry for rendering and touch in the existing space warning.
+struct SpaceWarningButtons {
+    int y,h=54,storageX,storageW,closeX,closeW;
+    SpaceWarningButtons(int x,int top,int w,int hgt,bool storage):
+        y(top+hgt-88),storageX(x+28),storageW((w-78)/2),
+        closeX(storage?x+28+(w-78)/2+22:x+(w-280)/2),closeW(storage?(w-78)/2:280) {}
+};
 constexpr int FILTER_MODAL_LIST_TOP = FILTER_MODAL_Y + 72;
 
 // Only active queue frames, and only genuinely slow calls. Each call site
@@ -3701,6 +3708,48 @@ static void applyInstalledStorageSummary(
     }
 }
 
+int FullCatalogScreen::spaceWarningMode() const {
+    if(admissionSpaceNotice_.visible) return 1;
+    if(installAllPhase_==InstallAllPhase::SpaceWarning) return 2;
+    if(installProgressActive_ && installOutcome_==2 &&
+       installFailureKind_==InstallFailureKind::Space && !installZipRecoveryAvailable_ &&
+       !installArchiveSourceUnavailable_ && installAllPhase_==InstallAllPhase::Hidden &&
+       !essentialInstallRunning_ && !essentialPluginsModal_) return 3;
+    return 0;
+}
+bool FullCatalogScreen::spaceWarningStorageAvailable() const {
+    const int mode=spaceWarningMode();
+    return mode && !(mode==2 && installAllSpaceProbeFailed_) &&
+        !queueProtected_ && !queueReport_ && !(queueSession_ && queueSession_->protectedSession()) &&
+        !selfUpdateBusy_.load() && !storageVisible_ && !installedDataVisible_ &&
+        storageWorker_<0 && installedDataWorker_<0 && storageInstallerBusy_ && !storageInstallerBusy_();
+}
+bool FullCatalogScreen::showAdmissionSpaceWarning(const std::string& name,const std::string& file,
+    const std::string& mount,uint64_t required,uint64_t free,uint64_t finalEstimate,bool temporary) {
+    if(required<=free || queueProtected_ || queueReport_ || queueVisible_ || updateCenterVisible_ ||
+       storageVisible_ || installedDataVisible_ || keyboard_.active() || installProgressActive_ ||
+       (state_.mode!=UiMode::FULL_CATALOG && state_.mode!=UiMode::SPLIT_DETAIL))return false;
+    admissionSpaceNotice_={name,file,mount,required,free,finalEstimate,temporary,true};
+    touchDown_=touchMoved_=false;
+    spaceWarningTouchAwaitRelease_=true;
+    chromeConfirmAwaitRelease_=true;
+    return true;
+}
+void FullCatalogScreen::closeSpaceWarning(bool storage) {
+    const int mode=spaceWarningMode();
+    if(!mode || (storage && !spaceWarningStorageAvailable()))return;
+    if(mode==1) admissionSpaceNotice_={};
+    else if(mode==2) closeInstallAllWizard(true);
+    else {
+        if(installAcknowledge_)installAcknowledge_();
+        reportUiState_=0;
+    }
+    touchDown_=touchMoved_=false;
+    spaceWarningTouchAwaitRelease_=true;
+    chromeConfirmAwaitRelease_=true;
+    // Use the normal administrator, not a nested modal or automatic retry.
+    if(storage)openStorageMenu();
+}
 void FullCatalogScreen::openStorageMenu() {
     if(queueReport_ || (queueProtected_ && (!storageInstallerBusy_ || storageInstallerBusy_()))) {
         showToast(::psvitaalive::L("QUEUE_BUSY"),4500); return;
@@ -5161,6 +5210,10 @@ void FullCatalogScreen::handleTouch() {
 
     SceTouchData td{};
     const int touchRet = sceTouchPeek(SCE_TOUCH_PORT_FRONT, &td, 1);
+    if(spaceWarningTouchAwaitRelease_) {
+        if(touchRet>0 && td.reportNum==0)spaceWarningTouchAwaitRelease_=false;
+        return;
+    }
     if (queueVisible_) { if(touchRet>0) handleQueueTouch(td); return; }
     if(updateCenterVisible_) { if(touchRet>0)handleUpdateTouch(td);return; }
     if (touchRet > 0 && td.reportNum > 0) navigationFocus_.touch();
@@ -5204,6 +5257,23 @@ void FullCatalogScreen::handleTouch() {
         return x >= rx && x < rx + rw && y >= ry && y < ry + rh;
     };
 
+    if(const int mode=spaceWarningMode()) {
+        if(td.reportNum>0) {
+            const int x=mapX(td.report[0].x),y=mapY(td.report[0].y);
+            if(!touchDown_){touchDown_=true;touchStartX_=x;touchStartY_=y;touchMoved_=false;}
+            else if(std::abs(x-touchStartX_)>16 || std::abs(y-touchStartY_)>16)touchMoved_=true;
+        } else if(touchDown_) {
+            const bool moved=touchMoved_;touchDown_=touchMoved_=false;
+            if(!moved) {
+                const int w=mode==2?820:900,h=mode==2?460:508;
+                const bool storage=spaceWarningStorageAvailable();
+                const SpaceWarningButtons b((SCREEN_W-w)/2,(SCREEN_H-h)/2,w,h,storage);
+                if(storage && hit(touchStartX_,touchStartY_,b.storageX,b.y,b.storageW,b.h))closeSpaceWarning(true);
+                else if(hit(touchStartX_,touchStartY_,b.closeX,b.y,b.closeW,b.h))closeSpaceWarning(false);
+            }
+        }
+        return;
+    }
     if(galleryGestureBlocked_){
         if(td.reportNum==0){galleryGestureBlocked_=false;touchDown_=false;galleryModalTouch_=false;}
         return;
@@ -7511,6 +7581,11 @@ void FullCatalogScreen::handleInput(){
         if (controllerPad.buttons & (SCE_CTRL_CROSS | SCE_CTRL_CIRCLE | SCE_CTRL_START))
             return;
         chromeConfirmAwaitRelease_ = false;
+    }
+    if(spaceWarningMode() && !storageVisible_ && !installedDataVisible_) {
+        if(framePressed&SCE_CTRL_CIRCLE)closeSpaceWarning(false);
+        else if(framePressed&SCE_CTRL_CROSS && spaceWarningStorageAvailable())closeSpaceWarning(true);
+        return;
     }
     if(updateCenterVisible_) {handleUpdateInput(framePressed,controllerPad.buttons|leftStickNavMask(controllerPad));return;}
     if (installedDataVisible_) {
@@ -10709,6 +10784,7 @@ void FullCatalogScreen::openInstallAllWizard() {
     installAllSummaryDeleteConfirm_ = false;
     installAllSummaryDeleteFocus_ = 1;
     installAllRequiredBytes_ = 0;
+    installAllSpaceEstimate_=0; installAllSpaceTemporary_=false;
     installAllFreeBytes_ = 0;
     installAllSpaceProbeFailed_ = false;
     installAllRecoveryStartUs_ = 0;
@@ -10749,6 +10825,7 @@ void FullCatalogScreen::closeInstallAllWizard(bool cancel) {
     installAllReportAppVersion_.clear();
     installAllSummaryDeleteConfirm_ = false;
     installAllRequiredBytes_ = 0;
+    installAllSpaceEstimate_=0; installAllSpaceTemporary_=false;
     installAllFreeBytes_ = 0;
     installAllSpaceProbeFailed_ = false;
     installAllRecoveryStartUs_ = 0;
@@ -10993,6 +11070,11 @@ void FullCatalogScreen::installAllStartQueue() {
     // the downloader writes the first payload byte.
     installAllRequiredBytes_ =
         ::psvitaalive::installAllQueueRequiredSpaceBytes(spaceBudget);
+    installAllSpaceTemporary_=spaceBudget.appBytes || spaceBudget.extraBytes ||
+        spaceBudget.unknownAppCount || spaceBudget.unknownExtraCount;
+    installAllSpaceEstimate_=!spaceBudget.unknownSizeCount && !spaceBudget.pluginBytes ?
+        ::psvitaalive::saturatingSpaceAdd(spaceBudget.appBytes,spaceBudget.extraBytes):0;
+    if(installAllSpaceEstimate_==UINT64_MAX)installAllSpaceEstimate_=0;
     if (spaceBudget.unknownSizeCount)
         diagnostics::log("[UI] Install All preflight includes minimum reserve for " +
             std::to_string(spaceBudget.unknownSizeCount) +
@@ -11647,6 +11729,69 @@ void FullCatalogScreen::drawInstallAllSummary() {
 
 }
 
+void FullCatalogScreen::drawSpaceWarningBody(int x,int y,int w,int h,int start,
+    uint64_t required,uint64_t free,uint64_t estimate,bool temporary,bool unreadable,
+    const std::string& mount,unsigned emphasis) {
+    const bool storage=spaceWarningStorageAvailable();
+    const SpaceWarningButtons b(x,y,w,h,storage);
+    const int inner=w-56;
+    std::vector<std::pair<std::string,unsigned>> rows;
+    rows.emplace_back(::psvitaalive::L(unreadable?"ALL_SPACE_READ_FAILED":
+        temporary?"SPACE_WARN_EXPLAIN":"INSTALL_ERR_SPACE_WHY"),TEXT);
+    if(temporary && !unreadable)rows.emplace_back(::psvitaalive::L("SPACE_WARN_TEMPORARY"),WHITE);
+    if(required>free && !unreadable) {
+        rows.emplace_back(std::string(::psvitaalive::L("SPACE_WARN_REQUIRED"))+": "+formatBytesShort(required),WHITE);
+        rows.emplace_back(std::string(::psvitaalive::L("SPACE_WARN_AVAILABLE"))+
+            (mount.empty()?"":" ("+mount+")")+": "+formatBytesShort(free),WHITE);
+        rows.emplace_back(std::string(::psvitaalive::L("SPACE_WARN_MISSING"))+": "+formatBytesShort(required-free),emphasis);
+        if(estimate)rows.emplace_back(std::string(::psvitaalive::L("SPACE_WARN_FINAL"))+": ~"+formatBytesShort(estimate),WHITE);
+    } else if(!unreadable) rows.emplace_back(::psvitaalive::L("INSTALL_ERR_SPACE_ACTION"),WHITE);
+    // Fit the existing dialog using the active typeface and user font scale.
+    float scale=1.05f;
+    int lineH=29;
+    std::vector<std::vector<std::string>> lines;
+    for(int attempt=0;attempt<30;++attempt) {
+        lines.clear();
+        lineH=std::max(22,static_cast<int>(29.f*scale*getUiFontScalePercent()/100.f));
+        int count=0;
+        for(const auto& row:rows) {
+            lines.push_back(wrapTextToWidth(&font_,scale,row.first,inner));
+            count+=static_cast<int>(lines.back().size());
+        }
+        if(count*lineH+8<=b.y-start-8 || scale<=.72f)break;
+        scale-=.025f;
+    }
+    int baseline=start+lineH-5;
+    for(size_t i=0;i<rows.size();++i)
+        for(const auto& line:lines[i]) {
+            ::psvitaalive::ui::uiDrawText(&font_,x+28,baseline,rows[i].second,scale,line.c_str());
+            baseline+=lineH;
+        }
+    if(storage) {
+        skin::surface(skin::ui_atlas::ui_button_primary,b.storageX,b.y,b.storageW,b.h,ACCENT);
+        skin::action(&font_,b.storageX,b.y,b.storageW,b.h,BG,1.02f,skin::controls_atlas::ctrl_cross_classic,
+            ::psvitaalive::L("STORAGE_OPEN_HINT"),::psvitaalive::L("STORAGE_OPEN_HINT"));
+    }
+    skin::surface(skin::ui_atlas::ui_button_secondary,b.closeX,b.y,b.closeW,b.h,SURFACE2);
+    skin::focus(b.closeX,b.y,b.closeW,b.h,BORDER);
+    skin::action(&font_,b.closeX,b.y,b.closeW,b.h,WHITE,1.02f,skin::controls_atlas::ctrl_circle_classic,
+        ::psvitaalive::L("ALL_SPACE_CLOSE"),::psvitaalive::L(::psvitaalive::TextId::BtnOClose));
+}
+void FullCatalogScreen::drawAdmissionSpaceWarning() {
+    const int w=900,h=508,x=(SCREEN_W-w)/2,y=(SCREEN_H-h)/2;
+    const unsigned red=RGBA8(0xE0,0x32,0x32,255);
+    vita2d_disable_clipping();
+    vita2d_draw_rectangle(0,0,SCREEN_W,SCREEN_H,RGBA8(0,0,0,180));
+    skin::surface(skin::ui_atlas::ui_dialog,x,y,w,h,PANEL);
+    skin::focus(x,y,w,h,withAlpha(red,180));
+    drawMarqueeText(&font_,x+28,y+42,w-56,red,.98f,admissionSpaceNotice_.name,false);
+    drawMarqueeText(&font_,x+28,y+83,w-56,red,1.28f,::psvitaalive::L("SPACE_WARN_TITLE"),false);
+    if(!admissionSpaceNotice_.file.empty())
+        drawMarqueeText(&font_,x+28,y+120,w-56,WHITE,.98f,
+            std::string(::psvitaalive::L(::psvitaalive::TextId::LabelFile))+": "+admissionSpaceNotice_.file,false);
+    drawSpaceWarningBody(x,y,w,h,y+143,admissionSpaceNotice_.required,admissionSpaceNotice_.free,
+        admissionSpaceNotice_.estimate,admissionSpaceNotice_.temporary,false,admissionSpaceNotice_.mount,red);
+}
 void FullCatalogScreen::drawInstallAllOverlay() {
     if (installAllPhase_ == InstallAllPhase::Summary) {
         drawInstallAllSummary();
@@ -11676,29 +11821,10 @@ void FullCatalogScreen::drawInstallAllOverlay() {
     }
 
     if (installAllPhase_ == InstallAllPhase::SpaceWarning) {
-        const char* title = ::psvitaalive::L("ALL_SPACE_TITLE");
-        ::psvitaalive::ui::uiDrawText(&font_, ox + 28, oy + 44, ACCENT, 1.15f, title);
-        ::psvitaalive::ui::uiDrawText(&font_, ox + 28, oy + 90, WHITE, 0.86f,
-            ellipsize(item.name, 42).c_str());
-        const char* explain = ::psvitaalive::L(installAllSpaceProbeFailed_
-            ? "ALL_SPACE_READ_FAILED" : "ALL_SPACE_EXPLANATION");
-        ::psvitaalive::ui::uiDrawText(&font_, ox + 28, oy + 143, TEXT, 0.78f, explain);
-        if (!installAllSpaceProbeFailed_) {
-            const std::string needed = std::string(::psvitaalive::L("ALL_SPACE_REQUIRED")) +
-                ": " + formatBytesShort(installAllRequiredBytes_);
-            const std::string free = std::string(::psvitaalive::L("ALL_SPACE_AVAILABLE")) +
-                ": " + formatBytesShort(installAllFreeBytes_);
-            const std::string shortBy = std::string(::psvitaalive::L("ALL_SPACE_MISSING")) +
-                ": " + formatBytesShort(installAllRequiredBytes_ - installAllFreeBytes_);
-            ::psvitaalive::ui::uiDrawText(&font_, ox + 28, oy + 205, WHITE, 0.90f, needed.c_str());
-            ::psvitaalive::ui::uiDrawText(&font_, ox + 28, oy + 250, WHITE, 0.90f, free.c_str());
-            ::psvitaalive::ui::uiDrawText(&font_, ox + 28, oy + 295, ACCENT, 0.90f, shortBy.c_str());
-        }
-        const int bw = 310, bh = 54, bx = ox + (ow - bw)/2, by = oy + oh - 80;
-        skin::surface(skin::ui_atlas::ui_button_secondary,bx, by, bw, bh, ACCENT);
-        const char* label = ::psvitaalive::L("ALL_SPACE_CLOSE");
-        const int tw = ::psvitaalive::ui::uiTextWidth(&font_, 0.89f, label);
-        ::psvitaalive::ui::uiDrawText(&font_, bx+(bw-tw)/2, by+36, BG, 0.89f, label);
+        drawMarqueeText(&font_,ox+28,oy+44,ow-56,ACCENT,1.20f,::psvitaalive::L("ALL_SPACE_TITLE"),false);
+        drawMarqueeText(&font_,ox+28,oy+90,ow-56,WHITE,.98f,item.name,false);
+        drawSpaceWarningBody(ox,oy,ow,oh,oy+113,installAllRequiredBytes_,installAllFreeBytes_,
+            installAllSpaceEstimate_,installAllSpaceTemporary_,installAllSpaceProbeFailed_,"ux0:",ACCENT);
         return;
     }
 
@@ -12213,6 +12339,15 @@ if(installOutcome_==2){
   // while the original technical message remains available to Report/logs.
   using FK = InstallFailureKind;
   const FK kind = installFailureKind_;
+  if(spaceWarningMode()==3) {
+      drawMarqueeText(&font_,headerTextX,y+72,w-(headerTextX-x)-28,RED,1.28f,
+          ::psvitaalive::L("SPACE_WARN_TITLE"),false);
+      drawMarqueeText(&font_,x+28,y+116,w-56,WHITE,.98f,
+          std::string(::psvitaalive::L(TID::LabelFile))+": "+installProgressFile_,false);
+      drawSpaceWarningBody(x,y,w,h,y+143,installSpaceRequired_,installSpaceFree_,
+          installSpaceEstimate_,installSpaceTemporary_,false,"ux0:",RED);
+      return;
+  }
   const char* titleKey = isDownloadFacingFailure(kind)
       ? "INSTALL_ERR_TITLE_DOWNLOAD"
       : ((kind == FK::ArchiveCorrupt || kind == FK::ArchiveUnsafe)
@@ -12970,6 +13105,7 @@ void FullCatalogScreen::drawFullCatalog(){startSkinFrame();vita2d_set_clear_colo
     // Keyboard input owns the controls, so the catalog is drawn without
     // updating input, animations or new image textures underneath.
     drawQueueArrival();
+    if(admissionSpaceNotice_.visible)drawAdmissionSpaceWarning();
     if(keyboard_.active())
         keyboard_.drawOverlay(&font_, {BG,SURFACE,SURFACE2,BORDER,TEXT,DIM,ACCENT});
     if(queueExitFadeUs_) {
@@ -12997,7 +13133,7 @@ bool FullCatalogScreen::queueRecoveryItem(const ::psvitaalive::queue::RecoveryEn
     out=*match; return true;
 }
 bool FullCatalogScreen::queueExternalReady() const {
-    return !installProgressActive_ && !selfUpdateBusy_.load() && !essentialInstallRunning_ &&
+    return !installProgressActive_ && !admissionSpaceNotice_.visible && !selfUpdateBusy_.load() && !essentialInstallRunning_ &&
            !pluginRebootModal_ && !storageVisible_ && !installedDataVisible_ &&
            storageWorker_<0 && installedDataWorker_<0;
 }
@@ -14546,7 +14682,7 @@ void FullCatalogScreen::draw(){
     const auto refreshLoadingInputGate = [&]() {
         const bool interactiveOverlay = themeSetupVisible_ || newsVisible_ ||
         essentialPluginsModal_ || pluginRebootModal_ || pluginChoiceModal_ ||
-        pspSetupModal_ || installProgressActive_ || keyboard_.active() ||
+        pspSetupModal_ || installProgressActive_ || admissionSpaceNotice_.visible || keyboard_.active() ||
         queueVisible_ || updateCenterVisible_ || storageVisible_ || installedDataVisible_ || reportConfirmVisible_ ||
         dataRequestConfirmVisible_ || filterModalOpen_ || webQrVisible_ ||
         savedZipActionVisible_ || archiveWarningVisible_ ||

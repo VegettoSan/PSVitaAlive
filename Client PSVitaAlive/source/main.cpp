@@ -375,6 +375,17 @@ int main(){
         const bool first=!queue.protectedSession();
         psvitaalive::diagnostics::log("[Queue] admission request steps="+std::to_string(job.steps.size())+
             " provisional="+std::to_string(job.provisionalSpace)+" exclusiveTail="+std::to_string(job.exclusiveTail));
+        const std::string warningName=job.name;
+        const std::string warningFile=job.steps.size()==1?job.steps.front().fileName:std::string();
+        bool temporary=false, finalKnown=!job.steps.empty();
+        uint64_t finalEstimate=0;
+        for(const auto& step:job.steps) {
+            const bool unpack=step.component==q::Component::App || step.component==q::Component::GameFiles || step.component==q::Component::DataFiles;
+            temporary=temporary || unpack;
+            if(!unpack || !step.expectedBytes) finalKnown=false;
+            finalEstimate=psvitaalive::saturatingSpaceAdd(finalEstimate,step.expectedBytes);
+        }
+        if(!finalKnown || finalEstimate==UINT64_MAX) finalEstimate=0;
         const auto result=queue.submit(std::move(job),screen.queueExternalReady());
         if(result.code!=q::SubmitCode::Accepted) {
             psvitaalive::diagnostics::log("[Queue] admission rejected code="+std::to_string(static_cast<int>(result.code))+
@@ -386,6 +397,17 @@ int main(){
                         " provisional="+std::to_string(pending.provisionalSpace)+
                         " exclusiveTail="+std::to_string(pending.exclusiveTail));
                 }
+            }
+            if(first && result.admission==q::Admission::NoSpace && !queue.protectedSession() && !queue.reportReady()) {
+                static const char* mounts[]={"ux0:","uma0:","ur0:","imc0:","xmc0:"};
+                for(size_t i=0;i<result.required.size();++i) {
+                    if(result.required[i]<=result.free[i])continue;
+                    if(screen.showAdmissionSpaceWarning(warningName,warningFile,mounts[i],result.required[i],result.free[i],
+                        finalEstimate,temporary))return 0;
+                    break;
+                }
+                screen.showToast(psvitaalive::L(temporary?"SPACE_WARN_SHORT":"SPACE_WARN_TITLE"),5600);
+                return 0;
             }
             const char* key=result.code==q::SubmitCode::CatalogBusy?"CATALOG_ACTION_WAIT":
                 result.admission==q::Admission::Duplicate?"QUEUE_DUPLICATE":
@@ -1196,7 +1218,7 @@ const psvitaalive::InstallStatus cur=installer.status();using InstallState=psvit
             }
             previousStorageInstallState = cur.state;
         }
-        images.setNetworkPaused(screen.keyboardVisible()||cur.state==InstallState::Downloading||cur.state==InstallState::Paused||cur.state==InstallState::Installing);const bool active=cur.state==InstallState::Downloading||cur.state==InstallState::Paused||cur.state==InstallState::Installing||cur.state==InstallState::Completed||cur.state==InstallState::Failed||cur.state==InstallState::Cancelled;int outcome=0;if(cur.state==InstallState::Completed)outcome=1;else if(cur.state==InstallState::Cancelled)outcome=3;else if(cur.state==InstallState::Failed)outcome=2;screen.setInstallProgress(active,cur.current,cur.total,cur.bytesPerSecond,cur.stage,cur.fileName,cur.message,outcome,cur.liveAreaOk,cur.installPath,cur.titleId,cur.resultAutoCloseRemainingMs,cur.needsReboot,cur.zipRecoveryAvailable,cur.zipRecoveryPath,cur.zipRecoveryExtractPath,cur.zipRecoveryMayBeCorrupt,cur.archiveSourceUnavailable,
+        images.setNetworkPaused(screen.keyboardVisible()||cur.state==InstallState::Downloading||cur.state==InstallState::Paused||cur.state==InstallState::Installing);const bool active=cur.state==InstallState::Downloading||cur.state==InstallState::Paused||cur.state==InstallState::Installing||cur.state==InstallState::Completed||cur.state==InstallState::Failed||cur.state==InstallState::Cancelled;int outcome=0;if(cur.state==InstallState::Completed)outcome=1;else if(cur.state==InstallState::Cancelled)outcome=3;else if(cur.state==InstallState::Failed)outcome=2;screen.setInstallSpaceNotice(cur);screen.setInstallProgress(active,cur.current,cur.total,cur.bytesPerSecond,cur.stage,cur.fileName,cur.message,outcome,cur.liveAreaOk,cur.installPath,cur.titleId,cur.resultAutoCloseRemainingMs,cur.needsReboot,cur.zipRecoveryAvailable,cur.zipRecoveryPath,cur.zipRecoveryExtractPath,cur.zipRecoveryMayBeCorrupt,cur.archiveSourceUnavailable,
             (cur.state==InstallState::Downloading && cur.stage=="Downloading") ||
             cur.state==InstallState::Paused);
         // A ready or failed initial request has reached its terminal state.

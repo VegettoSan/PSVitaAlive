@@ -643,6 +643,7 @@ void InstallController::acknowledgeResult() {
     zipRecoveryInfoPath_.clear();
     zipRecoveryExtractPath_.clear();
     zipRecoveryJobId_.clear();
+    preflightRequired_=preflightFree_=preflightFinalEstimate_=0; preflightTemporary_=false;
     setStage("Idle");
     setState(InstallStatus::State::Idle, ::psvitaalive::L(::psvitaalive::TextId::InstMsgReady));
 }
@@ -1035,6 +1036,8 @@ bool InstallController::requestInstall(
         diagnostics::log("[Installer] previous worker reaped before next request");
     }
 
+    preflightRequired_=preflightFree_=preflightFinalEstimate_=0;
+    preflightTemporary_=false;
     // Downloads need network; extraction/install of an already-downloaded file does not.
     if (const char* offline = downloadPreflightStatusKey(queryLinkConnectivity())) {
         setFileName(fileName.c_str());
@@ -1104,6 +1107,9 @@ bool InstallController::requestInstall(
             const uint64_t needExact = requiredSpace;
             if (freeB < needExact) {
                 const uint64_t missing = needExact - freeB;
+                preflightRequired_=needExact; preflightFree_=freeB;
+                preflightTemporary_=budgetMode==InstallSpaceMode::ZipArchive || budgetMode==InstallSpaceMode::DirectPackage;
+                preflightFinalEstimate_=preflightTemporary_ ? expectedBytes : 0;
                 char msg[320];
                 sceClibSnprintf(
                     msg, sizeof(msg),
@@ -1962,6 +1968,10 @@ InstallStatus InstallController::status() const {
     result.fileName = fileName_;
     result.stage = stage_;
     result.message = message_;
+    if(result.state==InstallStatus::State::Failed && result.stage=="Space") {
+        result.spaceRequired=preflightRequired_; result.spaceFree=preflightFree_;
+        result.spaceFinalEstimate=preflightFinalEstimate_; result.spaceTemporary=preflightTemporary_;
+    }
     result.installPath = installPath_;
     result.titleId = titleId_;
     result.liveAreaOk = liveAreaOk_.load();
