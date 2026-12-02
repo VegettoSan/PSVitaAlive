@@ -488,7 +488,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/xesf/manhunt-releases/releases/download/v0.10.11/manhunt-v0.10.11-vita.vpk",
+        "u": "https://archive.org/download/manhunt-1-2-ps-vita-port/manhunt%20v0.10.11.vpk",
         "sz": 1892465,
         "rec": true
       },
@@ -538,7 +538,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/CBOC-Vita-Lab/strikers-charged-vita/releases/download/v2.0.2/Strikers-Charged-Vita.vpk",
+        "u": "https://archive.org/download/mario-strikers-charged-ps-vita/mario-strikers-charged%20v2.0.2.vpk",
         "sz": 7413563,
         "rec": true
       },
