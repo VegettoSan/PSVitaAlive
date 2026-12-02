@@ -1,0 +1,56 @@
+{
+  "app_id": "vitastoragehealth",
+  "identifier": "psvitaalive-vitastoragehealth",
+  "source_url": "https://github.com/HoloFlix/VitaStorageHealth/releases/download/v1.0.0/VitaStorageHealth.vpk",
+  "files": {
+    "vitastoragehealth v1.0.0.vpk": {
+      "size": 1238088,
+      "md5": "530cc113768e6eed4a18ee63eacd2876",
+      "sha256": "a87deb94b72ac35da7e32b0c56677c50bf2e6bd88daa89ab837732395191dcb2"
+    },
+    "icon0.png": {
+      "size": 11424,
+      "md5": "8c9d73730d8a8294c663c5c3f6326e6f",
+      "sha256": "7cab5d883b727848115fc19499fed5071db34f18472742b6ff587c9611efeda9"
+    },
+    "shot_01.png": {
+      "size": 241717,
+      "md5": "bb28613cf71ca85553fccb9feb8f0b3c",
+      "sha256": "90d0ca4a2f1d8a57dd6d515c0ef5e8c164dda2aa1f1c3c8b46e0dc4202be059e"
+    },
+    "shot_02.png": {
+      "size": 194935,
+      "md5": "224adae1eb2fda0471e52e49f2afce50",
+      "sha256": "27646c8090c2de2b7dffafe452a0413d89086f2bfd9dc78ecc34454ad9fdfb3a"
+    },
+    "SOURCES.txt": {
+      "size": 862,
+      "md5": "33524629af5b7c46279db4ccccd17877",
+      "sha256": "e752f67ec51ff4dfff5b5d81ddb8020b6d09cddbd95f51248d1015705c937938"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitastoragehealth/7cab5d883b727848115fc19499fed5071db34f18472742b6ff587c9611efeda9.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitastoragehealth/90d0ca4a2f1d8a57dd6d515c0ef5e8c164dda2aa1f1c3c8b46e0dc4202be059e.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitastoragehealth/27646c8090c2de2b7dffafe452a0413d89086f2bfd9dc78ecc34454ad9fdfb3a.png": "shot_02.png"
+  },
+  "attempted": [
+    "vitastoragehealth v1.0.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-02T20:45:26+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "VSHL00001",
+    "name": "Vita Storage Health",
+    "search_title": "Vita Storage Health",
+    "version": "1.0.0",
+    "repo": "HoloFlix/VitaStorageHealth",
+    "tag": "v1.0.0",
+    "asset": "VitaStorageHealth.vpk",
+    "url": "https://github.com/HoloFlix/VitaStorageHealth/releases/download/v1.0.0/VitaStorageHealth.vpk",
+    "size": 1238088,
+    "sha256": "a87deb94b72ac35da7e32b0c56677c50bf2e6bd88daa89ab837732395191dcb2",
+    "creator": "HoloFlix"
+  }
+}
