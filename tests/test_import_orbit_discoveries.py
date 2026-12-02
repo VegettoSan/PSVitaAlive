@@ -148,6 +148,38 @@ class ImportTests(unittest.TestCase):
             with self.assertRaises(Exception):
                 imp.full_package(path,"OTHER0001")
 
+    def test_missing_icon_and_category_raw_fallback(self):
+        from scripts.archive_media_backup import category_fallback_artwork, external_urls
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            package = root/"demo.vpk"
+            with zipfile.ZipFile(package, "w") as z:
+                z.writestr("sce_sys/param.sfo", sfo("DEMO00001"))
+                z.writestr("eboot.bin", b"fixture")
+            imp.full_package(package, "DEMO00001")
+            self.assertEqual(imp.native_media(package, "demo", allow_missing_icon=True), (None, [], {}))
+            with self.assertRaises(ValueError):
+                imp.native_media(package, "demo")
+            with patch.object(imp, "api_json", return_value={"tree": []}), \
+                 patch.object(imp, "public_bytes", side_effect=ValueError("404")):
+                self.assertEqual(imp.repository_icon("dev/demo", "v1", "demo"), (None, {}))
+            (root/"categories/icons").mkdir(parents=True)
+            (root/"categories/icons/games.png").write_bytes(png("red"))
+            url = imp.category_icon(root, {"icon":"icons/games.png"})
+            self.assertEqual(url, imp.CANONICAL+"categories/icons/games.png")
+            self.assertTrue(category_fallback_artwork(url))
+            self.assertEqual(external_urls({"icon":url}), [])
+            with self.assertRaises(ValueError):
+                imp.category_icon(root, {"icon":"https://example.com/icon.png"})
+
+    def test_repository_icon_uses_validated_raw_image(self):
+        with patch.object(imp, "api_json", return_value={"tree": []}), \
+             patch.object(imp, "public_bytes", return_value=png("red")) as reader:
+            icon, media = imp.repository_icon("dev/demo", "v1", "demo")
+        self.assertTrue(icon.startswith(imp.CANONICAL+"apps/media/demo/"))
+        self.assertEqual(len(media), 1)
+        self.assertTrue(reader.call_args.args[0].startswith("https://raw.githubusercontent.com/dev/demo/v1/"))
+
     def test_multilingual_vpk_title_survives_import_and_archive_identity(self):
         # Use a real synthetic VPK/SFO and execute the full staging path.
         title = "云音"

@@ -203,7 +203,7 @@ def png_bytes(raw):
         return False
 
 
-def native_media(path, app_id):
+def native_media(path, app_id, *, allow_missing_icon=False):
     """First pilot uses real VPK artwork, not guessed external URLs."""
     result, seen = {}, set()
     icon = None
@@ -233,8 +233,52 @@ def native_media(path, app_id):
                 icon = url
             else:
                 shots.append(url)
-    require(icon is not None, "No valid VPK icon")
+    require(icon is not None or allow_missing_icon, "No valid VPK icon")
     return icon, shots[:5], result
+
+
+def category_icon(root, category):
+    """Use the existing category asset, never a GitHub HTML/blob URL."""
+    relative = category.get("icon")
+    require(isinstance(relative, str) and re.fullmatch(r"icons/[a-z0-9-]+\.png", relative),
+            "Invalid canonical category fallback")
+    path = root / "categories" / relative
+    require(path.is_file() and png_bytes(path.read_bytes()), "Missing or invalid category fallback")
+    return CANONICAL + "categories/" + relative
+
+
+def repository_icon(repo, tag, app_id, default_branch=""):
+    """Bounded same-repository search; only decoded, non-animated PNG assets."""
+    common = ("sce_sys/icon0.png", "icon0.png", "icon.png",
+              "assets/icon0.png", "assets/icon.png", "resources/icon.png",
+              "vita/sce_sys/icon0.png", "src/sce_sys/icon0.png")
+    refs = list(dict.fromkeys(ref for ref in (tag, default_branch)
+                              if isinstance(ref, str) and ref and len(ref) <= 100))
+    for ref in refs:
+        candidates = list(common)
+        try:
+            tree = api_json(repo, "git/trees/" + quote(ref, safe="") + "?recursive=1")
+            extra = sorted(t["path"] for t in tree.get("tree", [])
+                           if isinstance(t, dict) and t.get("type") == "blob"
+                           and isinstance(t.get("path"), str)
+                           and re.fullmatch(r"(?:[A-Za-z0-9_.-]+/){0,4}(?:icon0|icon|appicon)\.png", t["path"], re.I)
+                           and not any(x.casefold() in {"..", ".", "vendor", "third_party", "node_modules", "tests", "test"}
+                                       for x in t["path"].split("/")))
+            candidates.extend(x for x in extra if x not in candidates)
+        except (ValueError, TypeError, KeyError, requests.RequestException):
+            pass
+        for relative in candidates[:12]:
+            url = ("https://raw.githubusercontent.com/" + repo + "/" +
+                   quote(ref, safe="") + "/" + quote(relative, safe="/"))
+            try:
+                raw = public_bytes(url, MAX_MEDIA)
+                if not png_bytes(raw):
+                    continue
+            except (ValueError, OSError, requests.RequestException):
+                continue
+            dest = Path("apps/media") / app_id / (hashlib.sha256(raw).hexdigest() + ".png")
+            return CANONICAL + dest.as_posix(), {dest: raw}
+    return None, {}
 
 
 def plan_one(root, spec, entry, new_author=None):
@@ -284,7 +328,13 @@ def plan_one(root, spec, entry, new_author=None):
             require(measured == spec["expected_sha256"], "VPK changed since enrichment")
         full_package(target, tid)
         native_name, name_field = vpk_display_name(target)
-        icon, shots, media = native_media(target, app_id)
+        icon, shots, media = native_media(target, app_id, allow_missing_icon=bool(spec.get("automatic")))
+        if icon is None:
+            icon, repo_media = repository_icon(repo, spec["tag"], app_id, metadata.get("default_branch", ""))
+            media.update(repo_media)
+        if icon is None:
+            icon = category_icon(root, category)
+            print("Category fallback icon:", app_id, icon, flush=True)
     app = {k: spec[k] for k in ("id", "title_id", "name", "description", "long_description",
                                 "author_ids", "category_id", "subcategory_ids", "requirements", "status")}
     if spec.get("license"):
