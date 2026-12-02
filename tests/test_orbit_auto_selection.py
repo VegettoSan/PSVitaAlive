@@ -32,6 +32,16 @@ class AutomaticTests(unittest.TestCase):
     def test_select_without_individual_approval(self):
         self.assertEqual(len(self.rows()),1)
 
+    def test_vpk_limit_matches_importer(self):
+        from scripts import import_orbit_discoveries as imp
+        self.assertEqual(auto.MAX_VPK_BYTES, imp.MAX_VPK)
+        result = copy.deepcopy(self.result)
+        for size in (64 * 1024 * 1024 + 1, 96 * 1024 * 1024):
+            result["vpk"]["bytes_read"] = size
+            self.assertEqual(len(self.rows(result=result)), 1)
+        result["vpk"]["bytes_read"] += 1
+        self.assertEqual(self.rows(result=result), [])
+
     def test_reject_old_or_unversioned_classification(self):
         for revision in (None, 9, auto.MIN_CLASSIFIER_REVISION - 1, "10", True):
             result = copy.deepcopy(self.result)

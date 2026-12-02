@@ -20,6 +20,7 @@ RECEIPTS = Path("data/orbit_imports")
 CURSOR = Path("data/orbit_import_cursor.json")
 # Orbit: do not publish a queued classification from an older revision.
 MIN_CLASSIFIER_REVISION = 18
+MAX_VPK_BYTES = 96 * 1024 * 1024
 
 
 def require(ok, message):
@@ -169,7 +170,7 @@ def eligible_rows(inventory, state, policy, existing, retired, diagnostics=None,
                 or not isinstance(tid,str) or not re.fullmatch(r"[A-Z0-9]{9}",tid) or tid in tids
                 or vpk.get("state") != "verified" or vpk.get("crc_checked") is not True
                 or not re.fullmatch(r"[a-f0-9]{64}",str(vpk.get("sha256","")))
-                or type(vpk.get("bytes_read")) is not int or not 0 < vpk["bytes_read"] <= 64*1024*1024):
+                or type(vpk.get("bytes_read")) is not int or not 0 < vpk["bytes_read"] <= MAX_VPK_BYTES):
             skip("package or identity incomplete"); continue
         desc = draft.get("description")
         if not isinstance(desc, str) or not desc.strip() or len(desc) > 2000:

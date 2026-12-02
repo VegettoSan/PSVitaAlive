@@ -100,11 +100,21 @@ class ImportTests(unittest.TestCase):
 
     def test_byte_budget_tries_smaller_candidates_and_retries_larger_next_run(self):
         m = 1024 * 1024
-        self.assertEqual(self.run_batch([40*m, 50*m, 24*m], [2, 3], capacity=64*m),
+        self.assertEqual(self.run_batch([64*m, 70*m, 32*m], [2, 3], capacity=96*m),
                          ["gh:100", "gh:102", "gh:101"])
 
     def test_time_budget_resumes_unattempted_candidates(self):
         self.run_batch([100]*23, [12, 23], seconds=12, stage_seconds=1)
+
+    def test_select_release_accepts_96_mib_but_not_one_extra_byte(self):
+        limit = 96 * 1024 * 1024
+        self.assertEqual(imp.MAX_VPK, limit)
+        self.assertEqual(imp.MAX_UNPACKED, 256 * 1024 * 1024)
+        for size in (64 * 1024 * 1024 + 1, limit):
+            asset = {**self.asset, "size": size}
+            self.assertEqual(imp.select_release(self.spec, {**self.release, "assets": [asset]})[0], asset)
+        with self.assertRaisesRegex(ValueError, "VPK size"):
+            imp.select_release(self.spec, {**self.release, "assets": [{**self.asset, "size": limit+1}]})
 
     def test_orbit_snapshot_pins_both_files(self):
         sha = "a"*40
