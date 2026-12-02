@@ -31,7 +31,8 @@
   "attempted": [
     "rise-of-the-half-moon-vita v1.10.vpk",
     "icon0.png",
-    "shot_01.png"
+    "shot_01.png",
+    "SOURCES.txt"
   ],
   "status": "CREATING",
   "created_at": "2026-12-02T05:52:35+00:00",
