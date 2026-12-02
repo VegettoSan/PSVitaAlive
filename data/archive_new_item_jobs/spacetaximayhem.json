@@ -1,0 +1,50 @@
+{
+  "app_id": "spacetaximayhem",
+  "identifier": "psvitaalive-spacetaximayhem",
+  "source_url": "https://github.com/rsn8887/SpaceTaxiMayhem/releases/download/v1.6.0/SpaceTaxiMayhem-1.6.0-Vita.vpk",
+  "files": {
+    "spacetaximayhem v1.6.0.vpk": {
+      "size": 3344659,
+      "md5": "4ddbe7244ab5d4330015c7cc0315185a",
+      "sha256": "efa34796f6e901f80d0b3962ff5ba7d65ad3e0daee5cb6e1c782b36c5b136e0a"
+    },
+    "icon0.png": {
+      "size": 2569,
+      "md5": "ff5a38bacde97f2b4a5913838eea345d",
+      "sha256": "471b841fb467e3191abc5b6bfe0e526134c882e11d0d481a4c9eca248a642ca1"
+    },
+    "shot_01.png": {
+      "size": 8729,
+      "md5": "b76793b27af1532baf4fa9396fe80e79",
+      "sha256": "1094b7aaecc5850315e153decd09374f4500e5e499aa9861a9e18be9a3c7bb22"
+    },
+    "SOURCES.txt": {
+      "size": 682,
+      "md5": "6590948874b52a99f66df32b7b3b15de",
+      "sha256": "835f8f23ef2779d64818e50a565222ce0cf5e3dce8936bc4c3383ad79c003c8b"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/spacetaximayhem/471b841fb467e3191abc5b6bfe0e526134c882e11d0d481a4c9eca248a642ca1.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/spacetaximayhem/1094b7aaecc5850315e153decd09374f4500e5e499aa9861a9e18be9a3c7bb22.png": "shot_01.png"
+  },
+  "attempted": [
+    "spacetaximayhem v1.6.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-02T05:05:35+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "STXM00001",
+    "name": "Space Taxi Mayhem",
+    "search_title": "Space Taxi Mayhem",
+    "version": "1.6.0",
+    "repo": "rsn8887/SpaceTaxiMayhem",
+    "tag": "v1.6.0",
+    "asset": "SpaceTaxiMayhem-1.6.0-Vita.vpk",
+    "url": "https://github.com/rsn8887/SpaceTaxiMayhem/releases/download/v1.6.0/SpaceTaxiMayhem-1.6.0-Vita.vpk",
+    "size": 3344659,
+    "sha256": "efa34796f6e901f80d0b3962ff5ba7d65ad3e0daee5cb6e1c782b36c5b136e0a",
+    "creator": "rsn8887"
+  }
+}
