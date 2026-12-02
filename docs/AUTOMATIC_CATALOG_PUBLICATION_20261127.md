@@ -156,3 +156,16 @@ python -m unittest discover -s tests -p 'test_discord_notifications.py' -v
 5. No publicar secretos ni utilizar credenciales de Archive.org en PR externos. No hacer force push; revalidar cualquier propuesta contra el main actual. Consultar logs y artefactos antes de declarar un caso resuelto.
 
 Referencias históricas: [plan original de preservación](AUTOMATIC_ARCHIVE_ORG_PRESERVATION_PLAN.md), [pilotos de creación inicial](ARCHIVE_NEW_ITEMS_BATCH.md), [respaldo por lotes](ARCHIVE_BACKUP_BATCH.md), [medios](ARCHIVE_MEDIA_BACKUP.md) y [sincronización](AUTOMATIC_RELEASE_CATALOG_SYNC.md). Los planes antiguos describen sus fases históricas, no deben sustituir este estado fechado ni el código vigente.
+
+### Capacidad del importador de descubrimientos
+
+El importador automático ya no corta en diez fichas ni en veinte candidatos
+comprobados. Admite candidatos elegibles durante 480 segundos y reserva hasta
+768 MiB del tamaño oficial de sus VPK ya inspeccionados. El tiempo de admisión
+deja margen para finalizar la comprobación en curso y validar/publicar el
+catálogo. Los que no quepan conservan su estado para una ejecución posterior;
+un candidato que no cabe no impide probar otros más pequeños. Si cambia el
+tamaño del VPK desde la inspección, se rechaza antes de descargarlo.
+La sincronización de versiones existentes y la preservación en Archive.org
+mantienen sus presupuestos independientes. Ningún control de identidad,
+integridad, categorías o validación canónica cambia.

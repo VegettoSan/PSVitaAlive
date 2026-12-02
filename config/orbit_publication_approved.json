@@ -29,8 +29,8 @@
   ],
   "automatic": {
     "enabled": true,
-    "max_new": 10,
-    "max_checks": 20,
+    "time_budget_seconds": 480,
+    "vpk_budget_bytes": 805306368,
     "allowed_categories": [
       "demos",
       "utilities",

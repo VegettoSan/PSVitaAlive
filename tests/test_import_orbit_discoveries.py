@@ -41,34 +41,39 @@ class ImportTests(unittest.TestCase):
                               ("Vita", "Vita"), ("Final", "Final"), ("v0.1.49", "0.1.49")):
             self.assertEqual(imp.release_version_label(tag), expected)
 
-    def test_automatic_policy_allows_ten_but_keeps_hard_bounds(self):
-        for new, checks in ((1, 1), (5, 20), (10, 20), (10, 30)):
-            imp.validate_automatic_limits({"max_new": new, "max_checks": checks})
-        for new, checks in ((0, 20), (11, 20), (10, 9), (10, 31),
-                            (True, 20), (10, True), ("10", 20), (10, None)):
-            with self.subTest(new=new, checks=checks):
-                with self.assertRaises(ValueError):
-                    imp.validate_automatic_limits({"max_new": new, "max_checks": checks})
+    def test_automatic_policy_requires_bounded_time_and_vpk_bytes(self):
+        maximum = imp.MAX_AUTOMATIC_VPK_BYTES
+        for seconds, size in ((1, imp.MAX_VPK), (480, maximum)):
+            imp.validate_automatic_limits({"time_budget_seconds": seconds, "vpk_budget_bytes": size})
+        for seconds, size in ((0, maximum), (481, maximum), (480, imp.MAX_VPK-1),
+                              (480, maximum+1), (True, maximum), (480, True),
+                              ("480", maximum), (480, None)):
+            with self.subTest(seconds=seconds, size=size), self.assertRaises(ValueError):
+                imp.validate_automatic_limits({"time_budget_seconds": seconds, "vpk_budget_bytes": size})
 
-    def test_automatic_batch_leaves_unprocessed_candidates_for_next_run(self):
-        # Exercise the real import loop, not just its policy validator.
+    def run_batch(self, sizes, expected_counts, *, capacity=None, seconds=480, stage_seconds=0):
+        # Exercise the production import loop and new-run retry behavior.
         with tempfile.TemporaryDirectory() as td:
             root = Path(td)
             policy_path = root / imp.POLICY
             policy_path.parent.mkdir(parents=True)
             policy_path.write_text(json.dumps({"schema_version": 1, "approved": [],
-                "automatic": {"enabled": True, "max_new": 10, "max_checks": 20}}))
+                "automatic": {"enabled": True, "time_budget_seconds": seconds,
+                              "vpk_budget_bytes": capacity or imp.MAX_AUTOMATIC_VPK_BYTES}}))
             (root / "registry").mkdir()
             (root / "registry/retired_ids.json").write_text("{}")
-            keys = [f"gh:{100+i}" for i in range(21)]
-            inventory = {key: {} for key in keys}
-            published = set()
+            inventory = {f"gh:{100+i}": {} for i in range(len(sizes))}
+            published = []
+            elapsed = 0
             def eligible(*args, **kwargs):
-                return [(key, {}, {}) for key in keys if key not in published]
+                return [(key, {}, {"vpk": {"bytes_read": size}})
+                        for key, size in zip(inventory, sizes) if key not in published]
             def spec(root, row, *args):
                 return {"key": row[0]}, None
             def stage(root, spec, *args):
-                published.add(spec["key"])
+                nonlocal elapsed
+                elapsed += stage_seconds
+                published.append(spec["key"])
                 return True
             with patch.object(imp, "ROOT", root), \
                  patch("sys.argv", ["import_orbit_discoveries", "--stage"]), \
@@ -80,10 +85,25 @@ class ImportTests(unittest.TestCase):
                  patch.object(imp.auto, "prepared_priority", return_value=True), \
                  patch.object(imp.auto, "is_deferred", return_value=False), \
                  patch.object(imp.auto, "automatic_spec", side_effect=spec), \
-                 patch.object(imp, "stage_one", side_effect=stage):
-                for count in (10, 20, 21, 21):
+                 patch.object(imp, "stage_one", side_effect=stage), \
+                 patch.object(imp.time, "monotonic", side_effect=lambda: elapsed):
+                for count in expected_counts:
                     self.assertEqual(imp.main(), 0)
                     self.assertEqual(len(published), count)
+                cursor = json.loads((root / imp.auto.CURSOR).read_text())
+                self.assertEqual(cursor["feedback"], {})
+            return published
+
+    def test_batch_can_stage_more_than_ten_verified_candidates(self):
+        self.run_batch([100]*37, [37, 37])
+
+    def test_byte_budget_tries_smaller_candidates_and_retries_larger_next_run(self):
+        m = 1024 * 1024
+        self.assertEqual(self.run_batch([40*m, 50*m, 24*m], [2, 3], capacity=64*m),
+                         ["gh:100", "gh:102", "gh:101"])
+
+    def test_time_budget_resumes_unattempted_candidates(self):
+        self.run_batch([100]*23, [12, 23], seconds=12, stage_seconds=1)
 
     def test_orbit_snapshot_pins_both_files(self):
         sha = "a"*40
@@ -200,7 +220,8 @@ class ImportTests(unittest.TestCase):
                 "description": "Music player", "long_description": "Music player",
                 "author_ids": ["dev"], "category_id": "media", "subcategory_ids": ["music-player"],
                 "requirements": "- no data", "automatic": True,
-                "expected_url": self.asset["browser_download_url"], "expected_sha256": digest}
+                "expected_url": self.asset["browser_download_url"], "expected_sha256": digest,
+                "expected_bytes": len(payload)}
         entry = {**self.entry, "app_draft": {"links": [{"type": "Download", "url": spec["expected_url"]}]}}
         release = {**self.release, "assets": [{**self.asset, "size": len(payload)}]}
         def download(item, target, **kwargs):
@@ -217,6 +238,11 @@ class ImportTests(unittest.TestCase):
                  patch.object(imp, "official_asset_metadata", return_value=(len(payload), digest)), \
                  patch.object(imp, "download_source", side_effect=download):
                 app, media = imp.plan_one(root, spec, entry)
+            with patch.object(imp, "api_json", side_effect=[{"id":123,"full_name":"dev/demo"},release]), \
+                 patch.object(imp, "download_source") as forbidden_download:
+                with self.assertRaisesRegex(ValueError, "Enrichment and current release differ"):
+                    imp.plan_one(root, {**spec, "expected_bytes": len(payload)-1}, entry)
+                forbidden_download.assert_not_called()
             self.assertEqual(app["name"], title)
             self.assertEqual(to_v2(app)["n"], title)
             self.assertEqual(app["title_id"], tid)

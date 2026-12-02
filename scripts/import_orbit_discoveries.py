@@ -12,7 +12,9 @@ import json
 import os
 import re
 import stat
+import subprocess
 import tempfile
+import time
 import zipfile
 from collections import Counter
 from datetime import date, datetime, timedelta, timezone
@@ -36,8 +38,8 @@ CANONICAL = "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/"
 MAX_VPK = 64 * 1024 * 1024
 MAX_MEDIA = 2 * 1024 * 1024
 MAX_UNPACKED = 256 * 1024 * 1024
-MAX_AUTOMATIC_NEW = 10
-MAX_AUTOMATIC_CHECKS = 30
+MAX_AUTOMATIC_SECONDS = 480
+MAX_AUTOMATIC_VPK_BYTES = 768 * 1024 * 1024
 
 
 def release_version_label(tag: str) -> str:
@@ -51,10 +53,10 @@ def require(ok, message):
 
 
 def validate_automatic_limits(config):
-    new, checks = config.get("max_new"), config.get("max_checks")
-    require(type(new) is int and type(checks) is int
-            and 1 <= new <= MAX_AUTOMATIC_NEW
-            and new <= checks <= MAX_AUTOMATIC_CHECKS,
+    seconds, vpk_bytes = config.get("time_budget_seconds"), config.get("vpk_budget_bytes")
+    require(type(seconds) is int and type(vpk_bytes) is int
+            and 1 <= seconds <= MAX_AUTOMATIC_SECONDS
+            and MAX_VPK <= vpk_bytes <= MAX_AUTOMATIC_VPK_BYTES,
             "Unsafe automatic policy")
 
 
@@ -314,7 +316,8 @@ def plan_one(root, spec, entry, new_author=None):
                 for l in entry.get("app_draft", {}).get("links", []) if isinstance(l, dict)),
             "Orbit and latest release disagree")
     if spec.get("automatic"):
-        require(url == spec["expected_url"], "Enrichment and current release differ")
+        require(url == spec["expected_url"] and asset["size"] == spec["expected_bytes"],
+                "Enrichment and current release differ")
         # Registration links to the original public release; license is not a catalog gate.
     else:
         reviewed_license(root, app_id, repo, spec["tag"])
@@ -381,7 +384,6 @@ def stage_one(root, spec, entry, author=None):
                     created.append(dest)
                     out.write(raw)
         # Isolate invalid candidates instead of poisoning the entire batch.
-        import subprocess
         check = subprocess.run(["python", "scripts/validate_catalog_ci.py"], cwd=root,
                                env={**os.environ, "VITAHUB_SKIP_REMOTE_CHECKS":"true"},
                                capture_output=True, text=True, timeout=120)
@@ -407,7 +409,7 @@ def main():
     for spec in policy["approved"]:
         try:
             stage_one(ROOT, spec, inventory.get(spec["candidate_key"], {}))
-        except (ValueError, KeyError, OSError, requests.RequestException, Deferred, zipfile.BadZipFile) as exc:
+        except (ValueError, KeyError, OSError, requests.RequestException, Deferred, zipfile.BadZipFile, subprocess.TimeoutExpired) as exc:
             print(f"::warning::Reviewed candidate {spec.get('id')} deferred: {type(exc).__name__}: {exc}", flush=True)
     config = policy.get("automatic") or {}
     if not config.get("enabled"):
@@ -440,12 +442,22 @@ def main():
     rows.sort(key=lambda row: (not auto.prepared_priority(row,state), row[0] <= last,row[0]))
     print("Automatic preflight eligible:",before, "of",len(inventory), flush=True)
     print("Publication cooldown:",before-len(rows), "ready hints:",sum(auto.prepared_priority(row,state) for row in rows), "due:",len(rows),flush=True)
-    created=0
-    checked=0
-    for row in rows[:config["max_checks"]]:
-        if created >= config["max_new"]:
+    # Admit work while there is time and transfer capacity, regardless of app
+    # count. Reserve the full inspected size even if a check fails. A skipped
+    # item is not a failure and receives no cooldown; it can use a later run.
+    deadline = time.monotonic() + config["time_budget_seconds"]
+    remaining_bytes = config["vpk_budget_bytes"]
+    created = checked = byte_deferred = time_deferred = 0
+    for index, row in enumerate(rows):
+        if time.monotonic() >= deadline:
+            time_deferred = len(rows) - index
             break
         key,entry,result=row
+        size = result["vpk"]["bytes_read"]  # eligible_rows enforces 1..MAX_VPK
+        if size > remaining_bytes:
+            byte_deferred += 1
+            continue
+        remaining_bytes -= size
         checked+=1
         last=key
         try:
@@ -453,13 +465,15 @@ def main():
             if stage_one(ROOT,spec,entry,author):
                 created+=1
                 feedback.pop(key, None)
-        except (ValueError, KeyError, TypeError, OSError, requests.RequestException, Deferred, zipfile.BadZipFile) as exc:
+        except (ValueError, KeyError, TypeError, OSError, requests.RequestException, Deferred, zipfile.BadZipFile, subprocess.TimeoutExpired) as exc:
             auto.defer_candidate(feedback, row, exc, now)
             print(f"::warning::Automatic candidate {key} deferred: {type(exc).__name__}: {exc}", flush=True)
     if checked or feedback != prior:
         cursor_path.parent.mkdir(parents=True,exist_ok=True)
         cursor_path.write_text(json.dumps({"last_key":last,"feedback":feedback},indent=2,sort_keys=True)+"\n","utf-8")
-    print(f"Automatic publication staged: {created}; checked: {checked}; preflight eligible: {len(rows)}", flush=True)
+    print(f"Automatic publication staged: {created}; checked: {checked}; preflight eligible: {len(rows)}; "
+          f"VPK bytes reserved: {config['vpk_budget_bytes'] - remaining_bytes}; "
+          f"deferred by VPK bytes: {byte_deferred}; deferred by time: {time_deferred}", flush=True)
     return 0
 
 

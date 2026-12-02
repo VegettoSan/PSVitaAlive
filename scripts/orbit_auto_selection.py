@@ -290,7 +290,7 @@ def automatic_spec(root, row, policy, retired, api_json, public_bytes):
           "tag":tag,"status":"Legacy" if date.fromisoformat(draft["version_date"]) <= date.today()-timedelta(days=365) else "Archive","author_ids":aids,"category_id":cat["category_id"],"subcategory_ids":subs,
           "name":str(draft.get("name") or project.split("/")[-1])[:128],"description":desc,"long_description":long_desc,
           "requirements":req,
-          "expected_sha256":vpk["sha256"],"expected_url":vpk["url"]}
+          "expected_sha256":vpk["sha256"],"expected_url":vpk["url"],"expected_bytes":vpk["bytes_read"]}
     return spec,author
 
 
