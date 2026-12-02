@@ -1,0 +1,37 @@
+{
+  "app_id": "vitamic",
+  "identifier": "psvitaalive-vitamic",
+  "source_url": "https://github.com/Ibrahim778/VitaMic/releases/download/V1.1/VitaMic.vpk",
+  "files": {
+    "vitamic v1.1.vpk": {
+      "size": 9990,
+      "md5": "e8dfb8952684449aacfdb33d09a21388",
+      "sha256": "d80ce2f2b3be699cd79d62ec5c743fa74233f9ee4c6a0adb3eacb89579fa40c3"
+    },
+    "SOURCES.txt": {
+      "size": 295,
+      "md5": "d05f41243a3dca91d58dd5544e7e6847",
+      "sha256": "21ef5dadc27595efdc8c8dd29d64cb5bbbe772381eb6670c9d15dd4457b6933a"
+    }
+  },
+  "media": {},
+  "attempted": [
+    "vitamic v1.1.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-02T20:43:56+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "VMIC00001",
+    "name": "Vita Mic",
+    "search_title": "Vita Mic",
+    "version": "1.1",
+    "repo": "Ibrahim778/VitaMic",
+    "tag": "V1.1",
+    "asset": "VitaMic.vpk",
+    "url": "https://github.com/Ibrahim778/VitaMic/releases/download/V1.1/VitaMic.vpk",
+    "size": 9990,
+    "sha256": "d80ce2f2b3be699cd79d62ec5c743fa74233f9ee4c6a0adb3eacb89579fa40c3",
+    "creator": "M Ibrahim"
+  }
+}
