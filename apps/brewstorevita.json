@@ -16,9 +16,9 @@
   "v": "1.02",
   "vd": "2026-12-01",
   "sz": 3762684,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/brewstorevita/5937d1de08d7dc9194c9383a0c6eadfdfd3098ed371febf1a636df1a0f3ef245.png",
+  "ic": "https://archive.org/download/psvitaalive-brewstorevita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/brewstorevita/528b2f78a50f41f09098c2802f7f401646d0375fcb5a4f5fd29e916019fe8913.png"
+    "https://archive.org/download/psvitaalive-brewstorevita/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:1478153895",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/theheroGAC/BrewStoreVita/releases/download/1.02/BrewStoreVita.vpk",
+      "u": "https://archive.org/download/psvitaalive-brewstorevita/brewstorevita%20v1.02.vpk",
       "rec": true
     }
   ]
