@@ -16,9 +16,9 @@
   "v": "1",
   "vd": "2025-04-14",
   "sz": 3649998,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rom-downloader/36c04aeae4c085876b2e7aacf586e03676f0493016c725e3b60d558900fa21bd.png",
+  "ic": "https://archive.org/download/psvitaalive-rom-downloader/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rom-downloader/9e4482ea8900b8b2c22cc4c5fcb17bd7f6ff7cf3530ca47171692b563e0a3893.png"
+    "https://archive.org/download/psvitaalive-rom-downloader/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:966415701",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/AntHJ/Rom-Downloader/releases/download/v1/Rom.Downloader.vpk",
+      "u": "https://archive.org/download/psvitaalive-rom-downloader/rom-downloader%20v1.vpk",
       "rec": true
     }
   ]
