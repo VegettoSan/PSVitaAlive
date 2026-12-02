@@ -1,0 +1,37 @@
+{
+  "app_id": "rubido-embedded",
+  "identifier": "psvitaalive-rubido-embedded",
+  "source_url": "https://github.com/joyrider3774/rubido_embedded/releases/download/v1.0/Vita_Rubido.vpk",
+  "files": {
+    "rubido-embedded v1.0.vpk": {
+      "size": 104560,
+      "md5": "617253bf740bba83d47031c6e3e4f073",
+      "sha256": "7c1174ec73afaf9d358f235d2190834dda6cfdb1928b315634493ffc2525f99f"
+    },
+    "SOURCES.txt": {
+      "size": 330,
+      "md5": "ac1d648837810dbb8c42f8f78b1406ed",
+      "sha256": "2cb9e64a65269386ddaa61c14a497ba56a58488c9383989e91132c73ab17c3ea"
+    }
+  },
+  "media": {},
+  "attempted": [
+    "rubido-embedded v1.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-02T05:04:04+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "JOYR00005",
+    "name": "Rubido",
+    "search_title": "Rubido",
+    "version": "1.0",
+    "repo": "joyrider3774/rubido_embedded",
+    "tag": "v1.0",
+    "asset": "Vita_Rubido.vpk",
+    "url": "https://github.com/joyrider3774/rubido_embedded/releases/download/v1.0/Vita_Rubido.vpk",
+    "size": 104560,
+    "sha256": "7c1174ec73afaf9d358f235d2190834dda6cfdb1928b315634493ffc2525f99f",
+    "creator": "Willems Davy"
+  }
+}
