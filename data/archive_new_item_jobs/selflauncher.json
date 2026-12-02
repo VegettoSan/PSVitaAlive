@@ -1,0 +1,56 @@
+{
+  "app_id": "selflauncher",
+  "identifier": "psvitaalive-selflauncher",
+  "source_url": "https://github.com/Ibrahim778/SelfLauncher/releases/download/V1.1/SelfLauncher.vpk",
+  "files": {
+    "selflauncher v1.1.vpk": {
+      "size": 59001,
+      "md5": "48b5d394d7f96b42198bb7c1188c4b9a",
+      "sha256": "54b3dbe02c7db9e0b1b92d64ae82a6ff79225d766fe543773fcae28fb97f860f"
+    },
+    "icon0.png": {
+      "size": 7414,
+      "md5": "bcc8744907730db8fa38af6d7cbfc1ac",
+      "sha256": "3dadb19fd7555bf89c2d9e142e06092bef354fc791457a020a89c18c979d334b"
+    },
+    "shot_01.png": {
+      "size": 1453,
+      "md5": "5588b028db478137aba7a49ce03e7f2c",
+      "sha256": "d2b8d5b1a7b99f8de1bde164f46469ae0312585ed36dc559d9180cd228e9558a"
+    },
+    "shot_02.png": {
+      "size": 7552,
+      "md5": "f3fa62b49ed79d11423be7d298f957c8",
+      "sha256": "39883a3d41c9b86d90ad628c6c1d310ce9685a28a9ad1d86c0084b76b0f0a9a7"
+    },
+    "SOURCES.txt": {
+      "size": 822,
+      "md5": "b4ee3d957e5dc99ee374a13865ba929e",
+      "sha256": "3dfa5d54e05eb8e595746d95717c60aecf0d8fb92710a579267fe2b2883ca930"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/selflauncher/3dadb19fd7555bf89c2d9e142e06092bef354fc791457a020a89c18c979d334b.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/selflauncher/d2b8d5b1a7b99f8de1bde164f46469ae0312585ed36dc559d9180cd228e9558a.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/selflauncher/39883a3d41c9b86d90ad628c6c1d310ce9685a28a9ad1d86c0084b76b0f0a9a7.png": "shot_02.png"
+  },
+  "attempted": [
+    "selflauncher v1.1.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-02T20:37:47+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "SELF00001",
+    "name": "Self Launcher",
+    "search_title": "Self Launcher",
+    "version": "1.1",
+    "repo": "Ibrahim778/SelfLauncher",
+    "tag": "V1.1",
+    "asset": "SelfLauncher.vpk",
+    "url": "https://github.com/Ibrahim778/SelfLauncher/releases/download/V1.1/SelfLauncher.vpk",
+    "size": 59001,
+    "sha256": "54b3dbe02c7db9e0b1b92d64ae82a6ff79225d766fe543773fcae28fb97f860f",
+    "creator": "M Ibrahim"
+  }
+}
