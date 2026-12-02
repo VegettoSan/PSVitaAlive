@@ -492,6 +492,9 @@
     "BREW00001": {
       "version": "v.1.1"
     },
+    "BREWSVITA": {
+      "version": "1.02"
+    },
     "BREWW0001": {
       "version": "v.1.0"
     },
@@ -4058,6 +4061,9 @@
     },
     "VTMN00002": {
       "version": "0.1.0"
+    },
+    "VTRP00001": {
+      "version": "0.2.0"
     },
     "VTSOKOBAN": {
       "version": "02-11-25"
