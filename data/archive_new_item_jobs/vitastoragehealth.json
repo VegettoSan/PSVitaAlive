@@ -35,7 +35,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitastoragehealth/27646c8090c2de2b7dffafe452a0413d89086f2bfd9dc78ecc34454ad9fdfb3a.png": "shot_02.png"
   },
   "attempted": [
-    "vitastoragehealth v1.0.0.vpk"
+    "vitastoragehealth v1.0.0.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-02T20:45:26+00:00",
