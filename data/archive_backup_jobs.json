@@ -13,18 +13,6 @@
       "sha256": "ed1900af488a49e2e0baf7ca8f20e0d0eb6666077430e586d77f356b92313f7b",
       "md5": "799b65f1f231ce65bfc69748c8109bfa"
     },
-    "manhunt": {
-      "version": "0.10.11",
-      "source_url": "https://github.com/xesf/manhunt-releases/releases/download/v0.10.11/manhunt-v0.10.11-vita.vpk",
-      "archive_identifier": "manhunt-1-2-ps-vita-port",
-      "filename": "manhunt v0.10.11.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-02T11:32:55+00:00",
-      "size_bytes": 1892465,
-      "title_id": "MHRE00001",
-      "sha256": "14b0421bd30d34a32af889e0aa47c77ba6b0da4fe24e2bfb815c2cea9acb1c2d",
-      "md5": "d7f4b2c040723b66c35bec7983a4fe8e"
-    },
     "mario-strikers-charged": {
       "version": "2.0.2",
       "source_url": "https://github.com/CBOC-Vita-Lab/strikers-charged-vita/releases/download/v2.0.2/Strikers-Charged-Vita.vpk",
