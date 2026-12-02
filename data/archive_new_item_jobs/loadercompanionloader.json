@@ -1,0 +1,50 @@
+{
+  "app_id": "loadercompanionloader",
+  "identifier": "psvitaalive-loadercompanionloader",
+  "source_url": "https://github.com/Ibrahim778/LoaderCompanionLoader/releases/download/V1.0/LoaderCompanionLoader.vpk",
+  "files": {
+    "loadercompanionloader v1.0.vpk": {
+      "size": 112476,
+      "md5": "bed1d6cb21ed61686aae784b4b4b8be8",
+      "sha256": "3d531d8c69bd8b955288e614921c7c0a605bf2c7ba21882c415bd028bb912c4d"
+    },
+    "icon0.png": {
+      "size": 13489,
+      "md5": "7bef1dae70529e72b2b5c46a95a2f0b8",
+      "sha256": "87e44e514485962af63559513afa2d45ed3a62e1b454834fc7e0178f2c3c179a"
+    },
+    "shot_01.png": {
+      "size": 5503,
+      "md5": "a05b93f9514b3509f4cce085561a6208",
+      "sha256": "08def2d0ce08e004fc4d8732ff0c79bcd03af041357f7801413b41593aa0f6c7"
+    },
+    "SOURCES.txt": {
+      "size": 718,
+      "md5": "f84400867d60420ec4f2f00d6cf52b4e",
+      "sha256": "3bfb703e283632e2fa358cef9923ecfe85be8717da452f8d77f3579da74f4af0"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/loadercompanionloader/87e44e514485962af63559513afa2d45ed3a62e1b454834fc7e0178f2c3c179a.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/loadercompanionloader/08def2d0ce08e004fc4d8732ff0c79bcd03af041357f7801413b41593aa0f6c7.png": "shot_01.png"
+  },
+  "attempted": [
+    "loadercompanionloader v1.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-02T20:50:28+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "LOADCOMP0",
+    "name": "Loader Companion Loader",
+    "search_title": "Loader Companion Loader",
+    "version": "1.0",
+    "repo": "Ibrahim778/LoaderCompanionLoader",
+    "tag": "V1.0",
+    "asset": "LoaderCompanionLoader.vpk",
+    "url": "https://github.com/Ibrahim778/LoaderCompanionLoader/releases/download/V1.0/LoaderCompanionLoader.vpk",
+    "size": 112476,
+    "sha256": "3d531d8c69bd8b955288e614921c7c0a605bf2c7ba21882c415bd028bb912c4d",
+    "creator": "M Ibrahim"
+  }
+}
