@@ -1,0 +1,37 @@
+{
+  "app_id": "znax-embedded",
+  "identifier": "psvitaalive-znax-embedded",
+  "source_url": "https://github.com/joyrider3774/znax_embedded/releases/download/v1.0/Vita_Znax.vpk",
+  "files": {
+    "znax-embedded v1.0.vpk": {
+      "size": 102995,
+      "md5": "cedf1901314011fc2de381efc5bd90bd",
+      "sha256": "c489140a94bc5d9bf2f8a391bcd552aa310f793101be0a76e6d1bf609d9c896a"
+    },
+    "SOURCES.txt": {
+      "size": 320,
+      "md5": "8248b652b83361cc9dc52f7928b880a6",
+      "sha256": "c6883003527ffc6efc87200cbfcdf6452cd57ea819beade2ebccb18855023471"
+    }
+  },
+  "media": {},
+  "attempted": [
+    "znax-embedded v1.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-02T06:14:18+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "JOYR00001",
+    "name": "Znax",
+    "search_title": "Znax",
+    "version": "1.0",
+    "repo": "joyrider3774/znax_embedded",
+    "tag": "v1.0",
+    "asset": "Vita_Znax.vpk",
+    "url": "https://github.com/joyrider3774/znax_embedded/releases/download/v1.0/Vita_Znax.vpk",
+    "size": 102995,
+    "sha256": "c489140a94bc5d9bf2f8a391bcd552aa310f793101be0a76e6d1bf609d9c896a",
+    "creator": "Willems Davy"
+  }
+}
