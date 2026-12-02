@@ -27,6 +27,15 @@
       "rec": true
     },
     {
+      "t": "Game Files",
+      "n": "Game Files (Multilingual + All Cars)",
+      "u": "https://archive.org/download/nfsu2-pc-game-data-for-pacmanics-vita-port-speed2.exe/NFSU2_Data_for_PacmanicS_Vita_Port.zip",
+      "xp": "ux0:data/",
+      "ips": [
+        "NFSU2"
+      ]
+    },
+    {
       "t": "Official Website",
       "n": "Official PacmanicS Website",
       "u": "https://pacmanics.com/ps-vita/nfs-underground-2/"
