@@ -35,7 +35,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rof-vita/fbfc51126afef51cc2a416a0f027a6cc30a3c4ad79dfdf8b0e7370ae7c2d8b22.png": "shot_02.png"
   },
   "attempted": [
-    "rof-vita v1.0.vpk"
+    "rof-vita v1.0.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-02T05:02:06+00:00",
