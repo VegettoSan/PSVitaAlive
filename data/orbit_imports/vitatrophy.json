@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "app_id": "vitatrophy",
+  "candidate_key": "gh:1475863814",
+  "repo": "mgdldev-droid/VitaTrophy",
+  "tag": "v0.2.0",
+  "sha256": "c8a3f7d070d099edf410f0a0fdde3d61accaeb3507d0481565a90bf240892a77"
+}

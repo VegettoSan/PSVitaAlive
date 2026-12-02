@@ -423,6 +423,46 @@
     ]
   },
   {
+    "id": "brewstorevita",
+    "tid": "BREWSVITA",
+    "n": "BrewStore",
+    "d": "A homebrew store front-end for the PlayStation Vita that browses the Brewology catalog directly on the console.",
+    "ld": "A homebrew store front-end for the PlayStation Vita that browses the Brewology catalog directly on the console.",
+    "aids": [
+      "theherogac"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "homebrew-store"
+    ],
+    "req": "- no data",
+    "st": "Archive",
+    "v": "1.02",
+    "vd": "2026-12-01",
+    "sz": 3762684,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/brewstorevita/5937d1de08d7dc9194c9383a0c6eadfdfd3098ed371febf1a636df1a0f3ef245.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/brewstorevita/528b2f78a50f41f09098c2802f7f401646d0375fcb5a4f5fd29e916019fe8913.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1478153895",
+    "su": "https://github.com/theheroGAC/BrewStoreVita",
+    "rp": "https://github.com/theheroGAC/BrewStoreVita/releases/tag/1.02",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/theheroGAC/BrewStoreVita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/theheroGAC/BrewStoreVita/releases/download/1.02/BrewStoreVita.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "electrobench",
     "tid": "ELEB00002",
     "n": "ElectroBench",
@@ -2830,6 +2870,46 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-stspsvita/stspsvita%20v1.0.4.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "vitatrophy",
+    "tid": "VTRP00001",
+    "n": "VitaTrophy",
+    "d": "Plugin VitaTrophy",
+    "ld": "Transforme sua experiência no PSVita com um sistema de conquistas que vai muito além dos jogos tradicionais!",
+    "aids": [
+      "mgdldev-droid"
+    ],
+    "cid": "plugins",
+    "sids": [
+      "other"
+    ],
+    "req": "- no data",
+    "st": "Archive",
+    "v": "0.2.0",
+    "vd": "2026-11-28",
+    "sz": 2221896,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitatrophy/c5ffa583f3d74ca53dd79f68b6544e78fc170169607bd6d6d0b64f87a6a61b61.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitatrophy/c5ffa583f3d74ca53dd79f68b6544e78fc170169607bd6d6d0b64f87a6a61b61.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1475863814",
+    "su": "https://github.com/mgdldev-droid/VitaTrophy",
+    "rp": "https://github.com/mgdldev-droid/VitaTrophy/releases/tag/v0.2.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/mgdldev-droid/VitaTrophy"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.2.0/VitaTrophy.vpk",
         "rec": true
       }
     ]
@@ -25728,7 +25808,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/ywnico/vitaki-fork/releases/download/v0.06d/Vitaki.vpk",
+        "u": "https://archive.org/download/psvitaalive-vitaki/vitaki%200.06d--6718a2ac3850c506d6442f73.vpk",
         "rec": true
       },
       {
