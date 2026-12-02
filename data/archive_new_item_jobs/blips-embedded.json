@@ -1,0 +1,37 @@
+{
+  "app_id": "blips-embedded",
+  "identifier": "psvitaalive-blips-embedded",
+  "source_url": "https://github.com/joyrider3774/blips_embedded/releases/download/v1.0/Vita_Blips.vpk",
+  "files": {
+    "blips-embedded v1.0.vpk": {
+      "size": 90949,
+      "md5": "5eb385c7be17814efe5659c81aef03bb",
+      "sha256": "bda709d7ff2b937218c44434cda591f54eec820ff5c3362b8f90b012b9dd2373"
+    },
+    "SOURCES.txt": {
+      "size": 325,
+      "md5": "eb3779dfea766536b08d02b9a2a2f617",
+      "sha256": "0894c5359e58f51dea7bdf7ac1753528f85e9c4e45ddf00e3a933ca744c56bae"
+    }
+  },
+  "media": {},
+  "attempted": [
+    "blips-embedded v1.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-02T04:53:15+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "JOYR00002",
+    "name": "Blips",
+    "search_title": "Blips",
+    "version": "1.0",
+    "repo": "joyrider3774/blips_embedded",
+    "tag": "v1.0",
+    "asset": "Vita_Blips.vpk",
+    "url": "https://github.com/joyrider3774/blips_embedded/releases/download/v1.0/Vita_Blips.vpk",
+    "size": 90949,
+    "sha256": "bda709d7ff2b937218c44434cda591f54eec820ff5c3362b8f90b012b9dd2373",
+    "creator": "Willems Davy"
+  }
+}
