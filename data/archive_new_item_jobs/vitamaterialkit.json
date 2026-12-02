@@ -41,7 +41,7 @@
     "shot_02.png",
     "SOURCES.txt"
   ],
-  "status": "CREATING",
+  "status": "PUBLISHED_VERIFIED",
   "created_at": "2026-12-02T05:13:10+00:00",
   "source_spec": {
     "automatic": true,
@@ -56,5 +56,6 @@
     "size": 2356054,
     "sha256": "3ab6c318b5f5bda94e7cb76ad03bbf50d57d1e1e2d2d2e3c028f8e9a06c0a60e",
     "creator": "AppleIo"
-  }
+  },
+  "completed_at": "2026-12-02T05:21:42+00:00"
 }

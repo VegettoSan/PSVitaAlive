@@ -16,10 +16,10 @@
   "v": "0.7",
   "vd": "2019-06-24",
   "sz": 2356054,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitamaterialkit/7fc3bef930f268c6c4a0bd722d7ff6f9cf0fa92388439b0dcbe4d5edea668240.png",
+  "ic": "https://archive.org/download/psvitaalive-vitamaterialkit/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitamaterialkit/56b8e29f7830bd073ba583f5320817f6de4a182789a591729e6e5be7262a2024.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitamaterialkit/594260c122e3bff15f55fc1c11e34786ad308e0948d87f74832246c019e56ba7.png"
+    "https://archive.org/download/psvitaalive-vitamaterialkit/shot_01.png",
+    "https://archive.org/download/psvitaalive-vitamaterialkit/shot_02.png"
   ],
   "sn": "Orbit",
   "si": "gh:142143650",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/Applelo/VitaMaterialKit/releases/download/0.7/VitaMaterialKit.vpk",
+      "u": "https://archive.org/download/psvitaalive-vitamaterialkit/vitamaterialkit%20v0.7.vpk",
       "rec": true
     }
   ]
