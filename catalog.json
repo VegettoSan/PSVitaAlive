@@ -480,9 +480,9 @@
     "v": "1.02",
     "vd": "2026-12-01",
     "sz": 3762684,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/brewstorevita/5937d1de08d7dc9194c9383a0c6eadfdfd3098ed371febf1a636df1a0f3ef245.png",
+    "ic": "https://archive.org/download/psvitaalive-brewstorevita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/brewstorevita/528b2f78a50f41f09098c2802f7f401646d0375fcb5a4f5fd29e916019fe8913.png"
+      "https://archive.org/download/psvitaalive-brewstorevita/shot_01.png"
     ],
     "sn": "Orbit",
     "si": "gh:1478153895",
@@ -497,7 +497,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/theheroGAC/BrewStoreVita/releases/download/1.02/BrewStoreVita.vpk",
+        "u": "https://archive.org/download/psvitaalive-brewstorevita/brewstorevita%20v1.02.vpk",
         "rec": true
       }
     ]
@@ -1706,10 +1706,10 @@
     "v": "0.1.0-beta",
     "vd": "2026-11-29",
     "sz": 2542962,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dementoforvita/acabf1c3428298468347eabf547899d5e3c986b1c2d3f667d963554ebf4a7ac8.png",
+    "ic": "https://archive.org/download/psvitaalive-dementoforvita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dementoforvita/95826366ac59a30a8261036691e31e377c3cd0c933dcfde35cc5f96dca184ae3.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dementoforvita/5a35ddf8fd8fadef2d36b115d27efeb99f311584e9fe43832c661832a1fd742d.png"
+      "https://archive.org/download/psvitaalive-dementoforvita/shot_01.png",
+      "https://archive.org/download/psvitaalive-dementoforvita/shot_02.png"
     ],
     "sn": "Orbit",
     "si": "gh:1476210074",
@@ -1724,7 +1724,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/fenixfelix/DEMENTOforVITA/releases/download/v0.1.0-beta/HauntingGround_Vita.vpk",
+        "u": "https://archive.org/download/psvitaalive-dementoforvita/dementoforvita%20v0.1.0-beta.vpk",
         "rec": true
       }
     ]
@@ -3013,9 +3013,9 @@
     "v": "0.2.0",
     "vd": "2026-11-28",
     "sz": 2221896,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitatrophy/c5ffa583f3d74ca53dd79f68b6544e78fc170169607bd6d6d0b64f87a6a61b61.png",
+    "ic": "https://archive.org/download/psvitaalive-vitatrophy/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitatrophy/c5ffa583f3d74ca53dd79f68b6544e78fc170169607bd6d6d0b64f87a6a61b61.png"
+      "https://archive.org/download/psvitaalive-vitatrophy/icon0.png"
     ],
     "sn": "Orbit",
     "si": "gh:1475863814",
@@ -3030,7 +3030,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.2.0/VitaTrophy.vpk",
+        "u": "https://archive.org/download/psvitaalive-vitatrophy/vitatrophy%20v0.2.0.vpk",
         "rec": true
       }
     ]
@@ -3620,10 +3620,10 @@
     "v": "0.1.0-beta",
     "vd": "2026-11-25",
     "sz": 12528166,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/deltavita/216cf6fd675167bd1406411152b4e3c119d7cb911923a4da6d5c50706095a9c5.png",
+    "ic": "https://archive.org/download/psvitaalive-deltavita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/deltavita/e0e08482a2bf970da9bcf84fca284d393b559aabe150dfc3648ac001fb7ac6cf.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/deltavita/bf6d5850c63efc952bec10cbc02f54d22519550e82cc7ca80d5947db447fd9d9.png"
+      "https://archive.org/download/psvitaalive-deltavita/shot_01.png",
+      "https://archive.org/download/psvitaalive-deltavita/shot_02.png"
     ],
     "sn": "Orbit",
     "si": "gh:1472233608",
@@ -3638,7 +3638,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/MetalSyntax/DeltaVita/releases/download/v0.1.0-beta/DeltaVita-0.1.0-beta.vpk",
+        "u": "https://archive.org/download/psvitaalive-deltavita/deltavita%20v0.1.0-beta.vpk",
         "rec": true
       }
     ]
