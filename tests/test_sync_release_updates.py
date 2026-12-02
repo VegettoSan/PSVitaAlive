@@ -69,6 +69,32 @@ class TestReleaseSynchronization(unittest.TestCase):
         self.assertEqual(effective_release_version(release(tag="beta-2")), "beta-2")
         self.assertFalse(newer_version("1.0", "v1.0-stable"))
 
+    def test_only_same_core_letter_revisions_with_binary_verification(self):
+        from scripts.sync_release_updates import is_prerelease_version
+        self.assertTrue(newer_version("v.0.06c", "v0.06d"))
+        self.assertFalse(newer_version("v0.06d", "v.0.06c"))
+        self.assertFalse(is_prerelease_version("v0.06d"))
+        self.assertTrue(is_prerelease_version("v0.06b"))
+        for other in ("0.06", "0.06b", "0.07d", "0.06-d", "0.06d2", "0.6d"):
+            self.assertFalse(newer_version("v.0.06c", other), other)
+            self.assertFalse(newer_version(other, "v.0.06c"), other)
+        existing = app()
+        existing["version"] = "v.0.06c"
+        url = "https://github.com/example/vita-app/releases/download/v0.06d/vita.vpk"
+        asset = {"name": "vita.vpk", "download_url": url, "size": 400}
+        candidate = release(tag="v0.06d", assets=[asset])
+        self.assertEqual(release_update(existing, candidate, REPO)[1],
+                         "letter revision requires binary verification")
+        from unittest.mock import Mock
+        inspector = Mock()
+        inspector.select.return_value = (None, "Title ID mismatch")
+        self.assertEqual(release_update(existing, candidate, REPO, inspector=inspector),
+                         (None, "Title ID mismatch"))
+        inspector.select.return_value = (asset, "verified")
+        proposal, reason = release_update(existing, candidate, REPO, inspector=inspector)
+        self.assertEqual((proposal["version"], reason), ("0.06d", "ready"))
+        self.assertEqual(proposal["links"][0]["url"], url)
+
     def test_explicit_release_wrappers_and_platform_fallback(self):
         from scripts.sync_release_updates import effective_release_version, reviewed_snapshot
         for tag, expected in [("Update3.6.3", "3.6.3"), ("vita-v1.02", "1.02"),

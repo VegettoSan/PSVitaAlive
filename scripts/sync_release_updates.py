@@ -190,6 +190,14 @@ def numeric_version(value: object) -> tuple[int, ...] | None:
     return core + (stage, int(stage_number or 0))
 
 
+def letter_revision(value: object):
+    """A same-core, single-letter patch convention; a/b keep alpha/beta."""
+    if not isinstance(value, str) or len(value) > 120:
+        return None
+    match = re.fullmatch(r"v?\.?(\d+(?:\.\d+){1,3})([c-z])", value.strip(), re.I)
+    return (match[1], ord(match[2].lower())) if match else None
+
+
 def version_order(value: object):
     """Comparable family and key; unrelated families are never ordered."""
     parsed = numeric_version(value)
@@ -198,6 +206,9 @@ def version_order(value: object):
     if not isinstance(value, str) or len(value) > 120:
         return None
     value = value.strip()
+    if (revision := letter_revision(value)) is not None:
+        core, patch = revision
+        return "letter-revision:" + core, (patch,)
     match = COUNTER_VERSION.fullmatch(value)
     if match:
         family = re.sub(r"[ ._-]+", " ", match.group(1).lower())
@@ -492,6 +503,8 @@ def release_update(app: dict, item: dict, repo: str, *, auto_prerelease: bool = 
     new_version = effective_release_version(item)
     if not update_candidate_newer(app, item, repo):
         return None, "version not newer or cannot be compared safely"
+    if letter_revision(new_version) is not None and inspector is None:
+        return None, "letter revision requires binary verification"
     if reviewed_transition(app, item, repo) and inspector is None:
         return None, "reviewed beta-to-stable transition requires binary verification"
     when = release_date(item.get("published"))
