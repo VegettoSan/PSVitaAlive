@@ -16,7 +16,8 @@
   },
   "media": {},
   "attempted": [
-    "sokoban-embedded v1.0.vpk"
+    "sokoban-embedded v1.0.vpk",
+    "SOURCES.txt"
   ],
   "status": "CREATING",
   "created_at": "2026-12-02T06:12:51+00:00",
