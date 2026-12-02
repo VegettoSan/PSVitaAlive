@@ -829,10 +829,10 @@
     "v": "1.60",
     "vd": "2026-11-30",
     "sz": 546964,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/soundshaper/1f99a46f4d227c8c0898b1e32b7338a20e5c20845cc8287e20e91d2cf1c27e93.png",
+    "ic": "https://archive.org/download/psvitaalive-soundshaper/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/soundshaper/9190bba437b3d8d20ba083976af6415052e88a7343c704a86fc7184fe1629458.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/soundshaper/59dc27eee687afe6d25a030ccccb9df46d395c5b3f35b629932e964afc5dd150.png"
+      "https://archive.org/download/psvitaalive-soundshaper/shot_01.png",
+      "https://archive.org/download/psvitaalive-soundshaper/shot_02.png"
     ],
     "sn": "Orbit",
     "si": "gh:1478544341",
@@ -847,7 +847,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/nyirsh/soundshaper/releases/download/1.60/soundshaper.vpk",
+        "u": "https://archive.org/download/psvitaalive-soundshaper/soundshaper%20v1.60.vpk",
         "rec": true
       }
     ]
@@ -4476,9 +4476,9 @@
     "v": "1.10",
     "vd": "2026-11-21",
     "sz": 3238987,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rise-of-the-half-moon-vita/905319f6950c62a90056f81285bad1351cd553774c827b870ea556a7e88101ae.png",
+    "ic": "https://archive.org/download/psvitaalive-rise-of-the-half-moon-vita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rise-of-the-half-moon-vita/bfba352e9a4a96e3857a67d9ee57f509e9327430670afa4b4d32a9e587c3c4e5.png"
+      "https://archive.org/download/psvitaalive-rise-of-the-half-moon-vita/shot_01.png"
     ],
     "sn": "Orbit",
     "si": "gh:1466688444",
@@ -4493,7 +4493,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/MDashK/Rise-of-the-half-moon-vita/releases/download/v1.10/RiseHalfMoon-PSVita-v1.10.vpk",
+        "u": "https://archive.org/download/psvitaalive-rise-of-the-half-moon-vita/rise-of-the-half-moon-vita%20v1.10.vpk",
         "rec": true
       }
     ]
