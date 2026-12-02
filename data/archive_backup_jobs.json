@@ -12,18 +12,6 @@
       "title_id": "AZAHMH4UB",
       "sha256": "ed1900af488a49e2e0baf7ca8f20e0d0eb6666077430e586d77f356b92313f7b",
       "md5": "799b65f1f231ce65bfc69748c8109bfa"
-    },
-    "electrobench": {
-      "version": "0.7",
-      "source_url": "https://github.com/deadbeef7/ElectroBench/releases/download/v0.7/ElectroBench-vita.vpk",
-      "archive_identifier": "psvitaalive-electrobench",
-      "filename": "electrobench v0.7.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-02T11:30:07+00:00",
-      "size_bytes": 956098,
-      "title_id": "ELEB00002",
-      "sha256": "f6e02cf0e25cc8a126c3918be47ad1581b81814316e5c44a5ba346531dad321a",
-      "md5": "6a3ba2786def7dd497f4ea81db86d528"
     }
   },
   "superseded": {
