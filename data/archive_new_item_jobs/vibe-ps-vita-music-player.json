@@ -1,0 +1,50 @@
+{
+  "app_id": "vibe-ps-vita-music-player",
+  "identifier": "psvitaalive-vibe-ps-vita-music-player",
+  "source_url": "https://github.com/disp06/vibe-ps-vita-music-player/releases/download/v1.1.0/vibe.vpk",
+  "files": {
+    "vibe-ps-vita-music-player v1.1.0.vpk": {
+      "size": 2161064,
+      "md5": "38f6dda0870f1803ee3ef00871efb918",
+      "sha256": "3743b6a7950a7729b3e056b0dcdd7dce6fefdec1cb6e760c3fa8f0b961f66851"
+    },
+    "icon0.png": {
+      "size": 1755,
+      "md5": "976e77fef79dbda35a636235afca7181",
+      "sha256": "6cf582f595d6c9245b0c1d7911630b12e4a24b616cfb8cf514acb5a1e34abd72"
+    },
+    "shot_01.png": {
+      "size": 10992,
+      "md5": "f8b88b0c25b36dca233567f99ddc3630",
+      "sha256": "a3df04e2dfa370274a6b13e1cfc73d418ee004acc2db8089e2e671d8be5758ca"
+    },
+    "SOURCES.txt": {
+      "size": 693,
+      "md5": "6ce89d86892a76b6edfd6913b0d4a0bc",
+      "sha256": "f161a512d50252af358c923a0cadf8c09899877b132221ef2969c0029578da2d"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vibe-ps-vita-music-player/6cf582f595d6c9245b0c1d7911630b12e4a24b616cfb8cf514acb5a1e34abd72.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vibe-ps-vita-music-player/a3df04e2dfa370274a6b13e1cfc73d418ee004acc2db8089e2e671d8be5758ca.png": "shot_01.png"
+  },
+  "attempted": [
+    "vibe-ps-vita-music-player v1.1.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-02T20:41:30+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "VIBE00001",
+    "name": "Vibe",
+    "search_title": "Vibe",
+    "version": "1.1.0",
+    "repo": "disp06/vibe-ps-vita-music-player",
+    "tag": "v1.1.0",
+    "asset": "vibe.vpk",
+    "url": "https://github.com/disp06/vibe-ps-vita-music-player/releases/download/v1.1.0/vibe.vpk",
+    "size": 2161064,
+    "sha256": "3743b6a7950a7729b3e056b0dcdd7dce6fefdec1cb6e760c3fa8f0b961f66851",
+    "creator": "disp06"
+  }
+}
