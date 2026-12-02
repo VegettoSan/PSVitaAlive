@@ -1,0 +1,56 @@
+{
+  "app_id": "lumivita",
+  "identifier": "psvitaalive-lumivita",
+  "source_url": "https://github.com/Shimakaze909/lumivita/releases/download/v1/LumiVita.vpk",
+  "files": {
+    "lumivita v01.01.vpk": {
+      "size": 177660,
+      "md5": "333cc64402c6ff23fb446212be60bee0",
+      "sha256": "af820f985ddd0e04b5653c3e6e9df10983724f6612abfae5b362041f09f14eb2"
+    },
+    "icon0.png": {
+      "size": 1917,
+      "md5": "f3c8b033bb8f389bb761df74d596c580",
+      "sha256": "366ee4cef897859b79901e6beaad4a60368427187ec3e7b42cf0ec71667e7150"
+    },
+    "shot_01.png": {
+      "size": 58305,
+      "md5": "afcf8a6f34598bcf9b93b0e5411e5e8b",
+      "sha256": "d071ee8c669b5c303dd2b4d8abf114096499d0e611cd6e0034ea1f5615e5e7d8"
+    },
+    "shot_02.png": {
+      "size": 31207,
+      "md5": "22a4e047e944dd08c50b192ebdeedf25",
+      "sha256": "690b1ee44b2443772e55a04f219cb4c7700ad2270913062c88c02f7a4200e504"
+    },
+    "SOURCES.txt": {
+      "size": 559,
+      "md5": "a58cb1aec85061323d4273a5265d8f05",
+      "sha256": "5e78b081d839d630be551c45c2a98cd0f6879863a5d2fcabd3087399f16413a9"
+    }
+  },
+  "media": {
+    "https://github.com/Shimakaze909/lumivita/releases/download/v1/icon0.png": "icon0.png",
+    "https://github.com/Shimakaze909/lumivita/releases/download/v1/shot_01.png": "shot_01.png",
+    "https://github.com/Shimakaze909/lumivita/releases/download/v1/shot_02.png": "shot_02.png"
+  },
+  "attempted": [
+    "lumivita v01.01.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-02T00:42:57+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "LUMIVITA1",
+    "name": "LumiVita",
+    "search_title": "LumiVita",
+    "version": "01.01",
+    "repo": "Shimakaze909/lumivita",
+    "tag": "v1",
+    "asset": "LumiVita.vpk",
+    "url": "https://github.com/Shimakaze909/lumivita/releases/download/v1/LumiVita.vpk",
+    "size": 177660,
+    "sha256": "af820f985ddd0e04b5653c3e6e9df10983724f6612abfae5b362041f09f14eb2",
+    "creator": "Shimakaze909"
+  }
+}
