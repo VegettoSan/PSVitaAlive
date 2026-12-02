@@ -41,7 +41,7 @@
     "shot_02.png",
     "SOURCES.txt"
   ],
-  "status": "CREATING",
+  "status": "PUBLISHED_VERIFIED",
   "created_at": "2026-12-02T20:37:47+00:00",
   "source_spec": {
     "automatic": true,
@@ -56,5 +56,6 @@
     "size": 59001,
     "sha256": "54b3dbe02c7db9e0b1b92d64ae82a6ff79225d766fe543773fcae28fb97f860f",
     "creator": "M Ibrahim"
-  }
+  },
+  "completed_at": "2026-12-02T21:03:03+00:00"
 }
