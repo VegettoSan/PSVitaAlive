@@ -16,9 +16,9 @@
   "v": "0.2.0",
   "vd": "2026-11-28",
   "sz": 2221896,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitatrophy/c5ffa583f3d74ca53dd79f68b6544e78fc170169607bd6d6d0b64f87a6a61b61.png",
+  "ic": "https://archive.org/download/psvitaalive-vitatrophy/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitatrophy/c5ffa583f3d74ca53dd79f68b6544e78fc170169607bd6d6d0b64f87a6a61b61.png"
+    "https://archive.org/download/psvitaalive-vitatrophy/icon0.png"
   ],
   "sn": "Orbit",
   "si": "gh:1475863814",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.2.0/VitaTrophy.vpk",
+      "u": "https://archive.org/download/psvitaalive-vitatrophy/vitatrophy%20v0.2.0.vpk",
       "rec": true
     }
   ]
