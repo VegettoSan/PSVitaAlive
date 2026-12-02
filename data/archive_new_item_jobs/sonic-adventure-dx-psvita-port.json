@@ -1,0 +1,50 @@
+{
+  "app_id": "sonic-adventure-dx-psvita-port",
+  "identifier": "psvitaalive-sonic-adventure-dx-psvita-port",
+  "source_url": "https://github.com/Acer-2006/Sonic-Adventure-DX-PSVita-port/releases/download/pre_alpha/sadx_vita.vpk",
+  "files": {
+    "sonic-adventure-dx-psvita-port pre_alpha--c9089e224235931dc1596b06.vpk": {
+      "size": 3645476,
+      "md5": "92ecf8eec674bda481f5f64c1a0ec1d4",
+      "sha256": "c930c0f12cbfa8b8b2c836206843d401cc72d39102074078baf3658b33b1b8f9"
+    },
+    "icon0.png": {
+      "size": 11388,
+      "md5": "21d2360471cdec480655be78b0fdee85",
+      "sha256": "1baa042193e04d9191cdb5bf3cd093800174b230cc6b2a25b7c32faeb0280d23"
+    },
+    "shot_01.png": {
+      "size": 169364,
+      "md5": "f1a3edf78b22a0eb18a97e1aa300ef64",
+      "sha256": "5fee164fe62820ecc77d59cb669ef0d62a2244885ebb4b99c7dfd08fcd3c6539"
+    },
+    "SOURCES.txt": {
+      "size": 748,
+      "md5": "a83a0a8176fe228cd3468aac4129280e",
+      "sha256": "3eec6ba696519f074b7a238cbf21c9eec0cfadf07eb665cd5032b20e0c4e5d77"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/sonic-adventure-dx-psvita-port/1baa042193e04d9191cdb5bf3cd093800174b230cc6b2a25b7c32faeb0280d23.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/sonic-adventure-dx-psvita-port/5fee164fe62820ecc77d59cb669ef0d62a2244885ebb4b99c7dfd08fcd3c6539.png": "shot_01.png"
+  },
+  "attempted": [
+    "sonic-adventure-dx-psvita-port pre_alpha--c9089e224235931dc1596b06.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-02T20:39:36+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "SADX00001",
+    "name": "SADX Vita",
+    "search_title": "SADX Vita",
+    "version": "pre_alpha",
+    "repo": "Acer-2006/Sonic-Adventure-DX-PSVita-port",
+    "tag": "pre_alpha",
+    "asset": "sadx_vita.vpk",
+    "url": "https://github.com/Acer-2006/Sonic-Adventure-DX-PSVita-port/releases/download/pre_alpha/sadx_vita.vpk",
+    "size": 3645476,
+    "sha256": "c930c0f12cbfa8b8b2c836206843d401cc72d39102074078baf3658b33b1b8f9",
+    "creator": "Acer_man"
+  }
+}
