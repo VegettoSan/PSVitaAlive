@@ -1,0 +1,41 @@
+{
+  "id": "vitamaterialkit",
+  "tid": "MKIT00001",
+  "n": "VitaMaterialKit",
+  "d": "C++ framework/boilerplate to create beautiful MaterialDesign app quickly and easily for PSVita",
+  "ld": "Wiki will be available soon to explain how to create an app, the view system and details each functions in each class.",
+  "aids": [
+    "appleio"
+  ],
+  "cid": "development",
+  "sids": [
+    "other"
+  ],
+  "req": "- no data",
+  "st": "Legacy",
+  "v": "0.7",
+  "vd": "2019-06-24",
+  "sz": 2356054,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitamaterialkit/7fc3bef930f268c6c4a0bd722d7ff6f9cf0fa92388439b0dcbe4d5edea668240.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitamaterialkit/56b8e29f7830bd073ba583f5320817f6de4a182789a591729e6e5be7262a2024.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitamaterialkit/594260c122e3bff15f55fc1c11e34786ad308e0948d87f74832246c019e56ba7.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:142143650",
+  "su": "https://github.com/Applelo/VitaMaterialKit",
+  "rp": "https://github.com/Applelo/VitaMaterialKit/releases/tag/0.7",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/Applelo/VitaMaterialKit"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/Applelo/VitaMaterialKit/releases/download/0.7/VitaMaterialKit.vpk",
+      "rec": true
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "rubido-embedded",
+  "tid": "JOYR00005",
+  "n": "Rubido",
+  "d": "A little chinese checkers or solitaire game with four difficulties for embedded systems, consoles and handhelds",
+  "ld": "Rubido is a little chinese checkers or solitaire game with four difficulties.",
+  "aids": [
+    "joyrider3774"
+  ],
+  "cid": "games",
+  "sids": [
+    "card"
+  ],
+  "req": "- no data",
+  "st": "Archive",
+  "v": "1.0",
+  "vd": "2026-11-29",
+  "sz": 104560,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/games.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/games.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1372460531",
+  "su": "https://github.com/joyrider3774/rubido_embedded",
+  "rp": "https://github.com/joyrider3774/rubido_embedded/releases/tag/v1.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/joyrider3774/rubido_embedded"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/joyrider3774/rubido_embedded/releases/download/v1.0/Vita_Rubido.vpk",
+      "rec": true
+    }
+  ]
+}

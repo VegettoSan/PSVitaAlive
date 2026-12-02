@@ -1,0 +1,42 @@
+{
+  "id": "surf-vita",
+  "tid": "SURF00001",
+  "n": "Surf for Vita",
+  "d": "PS Vita client for the Surf remote browser: Chromium on your computer, streamed to the Vita",
+  "ld": "A PS Vita client for Surf: Chromium runs on a computer and streams to the Vita as H.264, with touch, buttons, text input, tabs and audio. Personal project, tested on a Vita 1000 (Ensō, HENkaku). Clone with `--recursive` (Surf v0.17.0 is the `upstream` submodule).",
+  "aids": [
+    "jmverges"
+  ],
+  "cid": "networking",
+  "sids": [
+    "ftp",
+    "client",
+    "server"
+  ],
+  "req": "- SurfVita-0.1.0.vpk: the Vita app. Install it with VitaShell (HENkaku or Ensō).\n- Install the VPK on the Vita with VitaShell (HENkaku or Ensō needed).",
+  "st": "Archive",
+  "v": "0.1.0",
+  "vd": "2026-10-13",
+  "sz": 503985,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/networking.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/networking.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1416512211",
+  "su": "https://github.com/jmverges/surf-vita",
+  "rp": "https://github.com/jmverges/surf-vita/releases/tag/v0.1.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/jmverges/surf-vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/jmverges/surf-vita/releases/download/v0.1.0/SurfVita-0.1.0.vpk",
+      "rec": true
+    }
+  ]
+}

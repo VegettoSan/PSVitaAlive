@@ -1,0 +1,40 @@
+{
+  "id": "blips-embedded",
+  "tid": "JOYR00002",
+  "n": "Blips",
+  "d": "A Remake of the dos Bips, Bips Gold and Bips Platinum game from Bryant Brownell. It is a Puzzle game which is a variation of sokoban for embedded systems, consoles and handhelds",
+  "ld": "Blips is a remake of the dos bips game made by Bryant Brownell, its a sokoban style puzzle game but with exploding dynamite and collecting coins",
+  "aids": [
+    "joyrider3774"
+  ],
+  "cid": "games",
+  "sids": [
+    "puzzle"
+  ],
+  "req": "- no data",
+  "st": "Archive",
+  "v": "1.0",
+  "vd": "2026-11-29",
+  "sz": 90949,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/games.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/games.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1372431936",
+  "su": "https://github.com/joyrider3774/blips_embedded",
+  "rp": "https://github.com/joyrider3774/blips_embedded/releases/tag/v1.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/joyrider3774/blips_embedded"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/joyrider3774/blips_embedded/releases/download/v1.0/Vita_Blips.vpk",
+      "rec": true
+    }
+  ]
+}

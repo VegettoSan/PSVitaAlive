@@ -871,6 +871,46 @@
     ]
   },
   {
+    "id": "blips-embedded",
+    "tid": "JOYR00002",
+    "n": "Blips",
+    "d": "A Remake of the dos Bips, Bips Gold and Bips Platinum game from Bryant Brownell. It is a Puzzle game which is a variation of sokoban for embedded systems, consoles and handhelds",
+    "ld": "Blips is a remake of the dos bips game made by Bryant Brownell, its a sokoban style puzzle game but with exploding dynamite and collecting coins",
+    "aids": [
+      "joyrider3774"
+    ],
+    "cid": "games",
+    "sids": [
+      "puzzle"
+    ],
+    "req": "- no data",
+    "st": "Archive",
+    "v": "1.0",
+    "vd": "2026-11-29",
+    "sz": 90949,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/games.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/games.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1372431936",
+    "su": "https://github.com/joyrider3774/blips_embedded",
+    "rp": "https://github.com/joyrider3774/blips_embedded/releases/tag/v1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/joyrider3774/blips_embedded"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/joyrider3774/blips_embedded/releases/download/v1.0/Vita_Blips.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "dqiv-vita",
     "tid": "DQIVN0001",
     "n": "Dragon Quest IV",
@@ -1443,6 +1483,46 @@
     ]
   },
   {
+    "id": "rubido-embedded",
+    "tid": "JOYR00005",
+    "n": "Rubido",
+    "d": "A little chinese checkers or solitaire game with four difficulties for embedded systems, consoles and handhelds",
+    "ld": "Rubido is a little chinese checkers or solitaire game with four difficulties.",
+    "aids": [
+      "joyrider3774"
+    ],
+    "cid": "games",
+    "sids": [
+      "card"
+    ],
+    "req": "- no data",
+    "st": "Archive",
+    "v": "1.0",
+    "vd": "2026-11-29",
+    "sz": 104560,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/games.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/games.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1372460531",
+    "su": "https://github.com/joyrider3774/rubido_embedded",
+    "rp": "https://github.com/joyrider3774/rubido_embedded/releases/tag/v1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/joyrider3774/rubido_embedded"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/joyrider3774/rubido_embedded/releases/download/v1.0/Vita_Rubido.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "super-mario-galaxy",
     "tid": "SMGV00001",
     "n": "Super Mario Galaxy",
@@ -1539,6 +1619,46 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-vitasim/vitasim%20v0.18.58.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "waternet-embedded",
+    "tid": "JOYR00007",
+    "n": "Waternet",
+    "d": "A Port of my waternet game to embedded systems, consoles and handhelds",
+    "ld": "Waternet is a multiplatform puzzle game written for old consoles and handhelds like Game Boy (Color), Game Gear, Master System, Analogue Pocket and Mega Duck. This version runs on the small handhelds listed below and on Windows.",
+    "aids": [
+      "joyrider3774"
+    ],
+    "cid": "ports",
+    "sids": [
+      "puzzle"
+    ],
+    "req": "- no data",
+    "st": "Archive",
+    "v": "1.0",
+    "vd": "2026-11-29",
+    "sz": 95663,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/ports.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/ports.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1372463686",
+    "su": "https://github.com/joyrider3774/waternet_embedded",
+    "rp": "https://github.com/joyrider3774/waternet_embedded/releases/tag/v1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/joyrider3774/waternet_embedded"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/joyrider3774/waternet_embedded/releases/download/v1.0/Vita_Waternet.vpk",
         "rec": true
       }
     ]
@@ -13227,6 +13347,47 @@
     ]
   },
   {
+    "id": "liveareadesigner",
+    "tid": "LIVAREA01",
+    "n": "LiveArea Designer",
+    "d": "A PS Vita homebrew editor for prototyping LiveArea cards and buttons in pixel coordinates",
+    "ld": "LiveArea Designer helps homebrew authors prototype the images and layout of a PS Vita LiveArea page. The simulator has a **960 × 544** screen and a **840 × 500** card whose top 44 pixels are reserved for system controls. The editable **frame image/button** stays out of that area.",
+    "aids": [
+      "robin994"
+    ],
+    "cid": "development",
+    "sids": [
+      "editors",
+      "development-tools"
+    ],
+    "req": "- Install the LIVAREA01.vpk from Releases (https://github.com/robin994/LiveAreaDesigner/releases). Title ID: LIVAREA01. A local config is saved to ux0:data/LiveAreaDesigner/settings.ini. Only the front touchscreen is accepted; the rear panel is ignored.",
+    "st": "Archive",
+    "v": "1.31",
+    "vd": "2026-10-18",
+    "sz": 2167041,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/liveareadesigner/7005151c30d8c1a05354d12ae6195215eb3653e36f4ca8aefe8d79f4596821a6.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/liveareadesigner/7005151c30d8c1a05354d12ae6195215eb3653e36f4ca8aefe8d79f4596821a6.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1421284415",
+    "su": "https://github.com/robin994/LiveAreaDesigner",
+    "rp": "https://github.com/robin994/LiveAreaDesigner/releases/tag/v1.31",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/robin994/LiveAreaDesigner"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/robin994/LiveAreaDesigner/releases/download/v1.31/LIVAREA01.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "lsdrevamped-vita",
     "tid": "LSDR00001",
     "n": "LSD Revamped",
@@ -13538,6 +13699,48 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-igi-vita/igi-vita%20v0.5.0.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "surf-vita",
+    "tid": "SURF00001",
+    "n": "Surf for Vita",
+    "d": "PS Vita client for the Surf remote browser: Chromium on your computer, streamed to the Vita",
+    "ld": "A PS Vita client for Surf: Chromium runs on a computer and streams to the Vita as H.264, with touch, buttons, text input, tabs and audio. Personal project, tested on a Vita 1000 (Ensō, HENkaku). Clone with `--recursive` (Surf v0.17.0 is the `upstream` submodule).",
+    "aids": [
+      "jmverges"
+    ],
+    "cid": "networking",
+    "sids": [
+      "ftp",
+      "client",
+      "server"
+    ],
+    "req": "- SurfVita-0.1.0.vpk: the Vita app. Install it with VitaShell (HENkaku or Ensō).\n- Install the VPK on the Vita with VitaShell (HENkaku or Ensō needed).",
+    "st": "Archive",
+    "v": "0.1.0",
+    "vd": "2026-10-13",
+    "sz": 503985,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/networking.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/networking.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1416512211",
+    "su": "https://github.com/jmverges/surf-vita",
+    "rp": "https://github.com/jmverges/surf-vita/releases/tag/v0.1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/jmverges/surf-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/jmverges/surf-vita/releases/download/v0.1.0/SurfVita-0.1.0.vpk",
         "rec": true
       }
     ]
@@ -57429,6 +57632,47 @@
     "su": "https://gbatemp.net/threads/release-super-drone-racer-ultra.542525/",
     "rp": "https://gbatemp.net/threads/release-super-drone-racer-ultra.542525/",
     "ua": "2026-08-13T15:34:48.636764+00:00"
+  },
+  {
+    "id": "vitamaterialkit",
+    "tid": "MKIT00001",
+    "n": "VitaMaterialKit",
+    "d": "C++ framework/boilerplate to create beautiful MaterialDesign app quickly and easily for PSVita",
+    "ld": "Wiki will be available soon to explain how to create an app, the view system and details each functions in each class.",
+    "aids": [
+      "appleio"
+    ],
+    "cid": "development",
+    "sids": [
+      "other"
+    ],
+    "req": "- no data",
+    "st": "Legacy",
+    "v": "0.7",
+    "vd": "2019-06-24",
+    "sz": 2356054,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitamaterialkit/7fc3bef930f268c6c4a0bd722d7ff6f9cf0fa92388439b0dcbe4d5edea668240.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitamaterialkit/56b8e29f7830bd073ba583f5320817f6de4a182789a591729e6e5be7262a2024.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitamaterialkit/594260c122e3bff15f55fc1c11e34786ad308e0948d87f74832246c019e56ba7.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:142143650",
+    "su": "https://github.com/Applelo/VitaMaterialKit",
+    "rp": "https://github.com/Applelo/VitaMaterialKit/releases/tag/0.7",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Applelo/VitaMaterialKit"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Applelo/VitaMaterialKit/releases/download/0.7/VitaMaterialKit.vpk",
+        "rec": true
+      }
+    ]
   },
   {
     "id": "wild-gunman-remake",

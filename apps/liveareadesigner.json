@@ -1,0 +1,41 @@
+{
+  "id": "liveareadesigner",
+  "tid": "LIVAREA01",
+  "n": "LiveArea Designer",
+  "d": "A PS Vita homebrew editor for prototyping LiveArea cards and buttons in pixel coordinates",
+  "ld": "LiveArea Designer helps homebrew authors prototype the images and layout of a PS Vita LiveArea page. The simulator has a **960 × 544** screen and a **840 × 500** card whose top 44 pixels are reserved for system controls. The editable **frame image/button** stays out of that area.",
+  "aids": [
+    "robin994"
+  ],
+  "cid": "development",
+  "sids": [
+    "editors",
+    "development-tools"
+  ],
+  "req": "- Install the LIVAREA01.vpk from Releases (https://github.com/robin994/LiveAreaDesigner/releases). Title ID: LIVAREA01. A local config is saved to ux0:data/LiveAreaDesigner/settings.ini. Only the front touchscreen is accepted; the rear panel is ignored.",
+  "st": "Archive",
+  "v": "1.31",
+  "vd": "2026-10-18",
+  "sz": 2167041,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/liveareadesigner/7005151c30d8c1a05354d12ae6195215eb3653e36f4ca8aefe8d79f4596821a6.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/liveareadesigner/7005151c30d8c1a05354d12ae6195215eb3653e36f4ca8aefe8d79f4596821a6.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1421284415",
+  "su": "https://github.com/robin994/LiveAreaDesigner",
+  "rp": "https://github.com/robin994/LiveAreaDesigner/releases/tag/v1.31",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/robin994/LiveAreaDesigner"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/robin994/LiveAreaDesigner/releases/download/v1.31/LIVAREA01.vpk",
+      "rec": true
+    }
+  ]
+}

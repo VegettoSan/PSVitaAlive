@@ -1,0 +1,40 @@
+{
+  "id": "waternet-embedded",
+  "tid": "JOYR00007",
+  "n": "Waternet",
+  "d": "A Port of my waternet game to embedded systems, consoles and handhelds",
+  "ld": "Waternet is a multiplatform puzzle game written for old consoles and handhelds like Game Boy (Color), Game Gear, Master System, Analogue Pocket and Mega Duck. This version runs on the small handhelds listed below and on Windows.",
+  "aids": [
+    "joyrider3774"
+  ],
+  "cid": "ports",
+  "sids": [
+    "puzzle"
+  ],
+  "req": "- no data",
+  "st": "Archive",
+  "v": "1.0",
+  "vd": "2026-11-29",
+  "sz": 95663,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/ports.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/ports.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1372463686",
+  "su": "https://github.com/joyrider3774/waternet_embedded",
+  "rp": "https://github.com/joyrider3774/waternet_embedded/releases/tag/v1.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/joyrider3774/waternet_embedded"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/joyrider3774/waternet_embedded/releases/download/v1.0/Vita_Waternet.vpk",
+      "rec": true
+    }
+  ]
+}
