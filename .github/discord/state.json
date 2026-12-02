@@ -1917,6 +1917,9 @@
     "LIER01337": {
       "version": "v.0.3"
     },
+    "LIFEDUKJS": {
+      "version": "08-06-2025 (pre-release)"
+    },
     "LIFELUAJT": {
       "version": "08-06-2025"
     },
@@ -3446,6 +3449,9 @@
     },
     "SRB2KART0": {
       "version": "2.1"
+    },
+    "SRBV00001": {
+      "version": "0.5.1-preview"
     },
     "SRCV00001": {
       "version": "0.1.3"
