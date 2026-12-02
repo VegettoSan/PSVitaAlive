@@ -846,6 +846,9 @@
     "DEADSPACE": {
       "version": "v.1.3"
     },
+    "DEBG00002": {
+      "version": "1.2"
+    },
     "DEDALOX64": {
       "version": "v.Nightly"
     },
@@ -896,6 +899,9 @@
     },
     "DLTA00001": {
       "version": "1.0"
+    },
+    "DLTV00001": {
+      "version": "0.1.0-beta"
     },
     "DLTVITA01": {
       "version": "0.84"
@@ -1088,6 +1094,9 @@
     },
     "ESVPK0009": {
       "version": "v.2.1.0"
+    },
+    "ETHORNELL": {
+      "version": "pre-release"
     },
     "EUCLIOD01": {
       "version": "r8"
@@ -1515,6 +1524,9 @@
     "HERMES001": {
       "version": "v.1.10"
     },
+    "HGRD00001": {
+      "version": "0.1.0-beta"
+    },
     "HGSKE1178": {
       "version": "01.00"
     },
@@ -1919,6 +1931,9 @@
     },
     "LNXONVITA": {
       "version": "1.7.0"
+    },
+    "LOADCOMP0": {
+      "version": "1.0"
     },
     "LOON8VITA": {
       "version": "r66"
@@ -3102,6 +3117,9 @@
     "S2SMSR001": {
       "version": "v.2.9.2"
     },
+    "SADX00001": {
+      "version": "pre_alpha"
+    },
     "SAIR30000": {
       "version": "beta-2"
     },
@@ -3143,6 +3161,9 @@
     },
     "SEGA12345": {
       "version": "v.1.0"
+    },
+    "SELF00001": {
+      "version": "1.1"
     },
     "SF4CE0000": {
       "version": "1.0 rc3"
@@ -3834,6 +3855,9 @@
     "VHZR12345": {
       "version": "Beta"
     },
+    "VIBE00001": {
+      "version": "1.1.0"
+    },
     "VID000016": {
       "version": "v.0.7.4"
     },
@@ -3963,6 +3987,9 @@
     "VMDK00001": {
       "version": "1.4.4"
     },
+    "VMIC00001": {
+      "version": "1.1"
+    },
     "VOID00001": {
       "version": "v.0.1.0"
     },
@@ -4009,6 +4036,9 @@
       "version": "v.1.0"
     },
     "VSDK00420": {
+      "version": "1.0.0"
+    },
+    "VSHL00001": {
       "version": "1.0.0"
     },
     "VSLK00001": {
@@ -4061,6 +4091,9 @@
     },
     "VTMN00002": {
       "version": "0.1.0"
+    },
+    "VTRD00001": {
+      "version": "1.8.1"
     },
     "VTRP00001": {
       "version": "0.2.0"
