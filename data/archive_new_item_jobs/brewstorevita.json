@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/brewstorevita/528b2f78a50f41f09098c2802f7f401646d0375fcb5a4f5fd29e916019fe8913.png": "shot_01.png"
   },
   "attempted": [
-    "brewstorevita v1.02.vpk"
+    "brewstorevita v1.02.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-02T20:12:50+00:00",
