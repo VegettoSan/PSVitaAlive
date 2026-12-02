@@ -1,0 +1,40 @@
+{
+  "id": "puzzleland-embedded",
+  "tid": "JOYR00008",
+  "n": "Puzzleland",
+  "d": "Puzzle Land is a remake of the gameboy game Daedalian opus also known as puzzle road in japan for embedded systems, consoles and handhelds",
+  "ld": "Puzzle Land is a remake of the Game Boy game Daedalian Opus, known as Puzzle Road in Japan. The gameplay and the levels are the same, the graphics and the sounds are not. It is a tribute to a game I spent endless hours playing as a child. This version runs on the small handhelds and consoles listed below, and on Windows.",
+  "aids": [
+    "joyrider3774"
+  ],
+  "cid": "games",
+  "sids": [
+    "puzzle"
+  ],
+  "req": "- no data",
+  "st": "Archive",
+  "v": "1.0",
+  "vd": "2026-11-29",
+  "sz": 133350,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/games.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/games.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1396817142",
+  "su": "https://github.com/joyrider3774/puzzleland_embedded",
+  "rp": "https://github.com/joyrider3774/puzzleland_embedded/releases/tag/v1.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/joyrider3774/puzzleland_embedded"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/joyrider3774/puzzleland_embedded/releases/download/v1.0/Vita_Puzzleland.vpk",
+      "rec": true
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "znax-embedded",
+  "tid": "JOYR00001",
+  "n": "Znax",
+  "d": "A Remake of the Znax flash game by Nick Kouvaris for embedded systems, consoles and handhelds",
+  "ld": "Znax is a remake of a game by Nick Kouvaris. It is a sort of puzzle / arcade game where you as the player need to select 4 blocks of the same color as the corners of rectangles as big as you can.",
+  "aids": [
+    "joyrider3774"
+  ],
+  "cid": "games",
+  "sids": [
+    "puzzle"
+  ],
+  "req": "- no data",
+  "st": "Archive",
+  "v": "1.0",
+  "vd": "2026-11-29",
+  "sz": 102995,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/games.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/games.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1372466293",
+  "su": "https://github.com/joyrider3774/znax_embedded",
+  "rp": "https://github.com/joyrider3774/znax_embedded/releases/tag/v1.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/joyrider3774/znax_embedded"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/joyrider3774/znax_embedded/releases/download/v1.0/Vita_Znax.vpk",
+      "rec": true
+    }
+  ]
+}

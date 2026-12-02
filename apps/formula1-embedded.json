@@ -1,0 +1,40 @@
+{
+  "id": "formula1-embedded",
+  "tid": "JOYR00004",
+  "n": "Formula1",
+  "d": "Formula 1 Game & Watch is a small, fictive game & watch style lcd game with high score keeping for embedded systems, consoles and handhelds",
+  "ld": "Formula 1 Game & Watch is a small, fictive formula 1 game & watch style lcd game with high score keeping. The Game was initially created over a decade ago for a small retrogame competition, after which it got ported to the gp2x. This version is based on the gp2x version but with added high scoring.",
+  "aids": [
+    "joyrider3774"
+  ],
+  "cid": "games",
+  "sids": [
+    "racing"
+  ],
+  "req": "- no data",
+  "st": "Archive",
+  "v": "1.0",
+  "vd": "2026-11-29",
+  "sz": 53014,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/games.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/games.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1372459072",
+  "su": "https://github.com/joyrider3774/formula1_embedded",
+  "rp": "https://github.com/joyrider3774/formula1_embedded/releases/tag/v1.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/joyrider3774/formula1_embedded"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/joyrider3774/formula1_embedded/releases/download/v1.0/Vita_Formula1.vpk",
+      "rec": true
+    }
+  ]
+}

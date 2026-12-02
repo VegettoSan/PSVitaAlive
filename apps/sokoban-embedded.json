@@ -1,0 +1,40 @@
+{
+  "id": "sokoban-embedded",
+  "tid": "JOYR00006",
+  "n": "Sokoban",
+  "d": "A Sokoban engine for embedded systems, consoles and handhelds",
+  "ld": "Sokoban is a remake of the classic sokoban game.",
+  "aids": [
+    "joyrider3774"
+  ],
+  "cid": "games",
+  "sids": [
+    "puzzle"
+  ],
+  "req": "- no data",
+  "st": "Archive",
+  "v": "1.0",
+  "vd": "2026-11-29",
+  "sz": 140973,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/games.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/games.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1372462127",
+  "su": "https://github.com/joyrider3774/sokoban_embedded",
+  "rp": "https://github.com/joyrider3774/sokoban_embedded/releases/tag/v1.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/joyrider3774/sokoban_embedded"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/joyrider3774/sokoban_embedded/releases/download/v1.0/Vita_Sokoban.vpk",
+      "rec": true
+    }
+  ]
+}

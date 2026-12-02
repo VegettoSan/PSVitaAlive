@@ -1,0 +1,40 @@
+{
+  "id": "mazethingie-embedded",
+  "tid": "JOYR00009",
+  "n": "Mazethingie",
+  "d": "A maze generator and player for embedded systems, consoles and handhelds",
+  "ld": "Mazethingie is a maze generator / game. I initially developed it to learn how to generate mazes for the levels in Waternet.",
+  "aids": [
+    "joyrider3774"
+  ],
+  "cid": "games",
+  "sids": [
+    "puzzle"
+  ],
+  "req": "- no data",
+  "st": "Archive",
+  "v": "1.0",
+  "vd": "2026-11-29",
+  "sz": 47407,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/games.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/games.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1418563723",
+  "su": "https://github.com/joyrider3774/mazethingie_embedded",
+  "rp": "https://github.com/joyrider3774/mazethingie_embedded/releases/tag/v1.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/joyrider3774/mazethingie_embedded"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/joyrider3774/mazethingie_embedded/releases/download/v1.0/Vita_Mazethingie.vpk",
+      "rec": true
+    }
+  ]
+}

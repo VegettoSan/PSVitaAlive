@@ -83,6 +83,56 @@
     ]
   },
   {
+    "id": "kingdom-hearts-re-coded",
+    "tid": "KHRC00001",
+    "n": "Kingdom Hearts RE:CODED",
+    "d": "Port of Decompilation of Kingdom Hearts - RE:CODED to PS VITA",
+    "ld": "An experimental native PS Vita port of the European Nintendo DS release. It recompiles the ARM9 game code from the Re:coded decompilation for Vita and provides a compatibility layer for DS graphics, audio, input, and cartridge access. vitaGL drives rendering on the Vita GPU. The port reads game data from your own cartridge dump at runtime.",
+    "aids": [
+      "ggdrn"
+    ],
+    "cid": "ports",
+    "sids": [
+      "adventure",
+      "strategy",
+      "source-port"
+    ],
+    "v": "0.7.0",
+    "vd": "2026-12-01",
+    "req": "- libshacccg.suprx\n- Create ux0:data/khrecoded/ and copy your own European Nintendo DS ROM dump into it as coded.nds\n- Launch Kingdom Hearts RE:CODED - VITA REMIX from the LiveArea bubble. Press L + R + Select to open the Port Menu.",
+    "sz": 2831155,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://archive.org/download/kingdom-hearts-recoded-khrc00001/recoded_v0.7.0.vpk",
+        "sz": 2831155,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/kingdom-hearts-recoded-khrc00001/Game%20Files%20for%20PSVA.zip",
+        "sz": 236453888,
+        "xp": "ux0:data/",
+        "ips": [
+          "khrecoded"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/ggdrn/kh-re-coded-vita"
+      }
+    ],
+    "ic": "https://archive.org/download/kingdom-hearts-recoded-khrc00001/icon0.png",
+    "ss": [
+      "https://archive.org/download/kingdom-hearts-recoded-khrc00001/shot0.png",
+      "https://archive.org/download/kingdom-hearts-recoded-khrc00001/shot1.png"
+    ]
+  },
+  {
     "id": "lotr-two-towers-vita",
     "tid": "TTWR00001",
     "n": "The Two Towers",
@@ -847,9 +897,13 @@
         "u": "https://github.com/Botarguirix/ValdisStoryVita"
       }
     ],
-    "ic": "https://archive.org/download/valdis-story-psvita/icon0.png",
+    "ic": "https://raw.githubusercontent.com/Botarguirix/ValdisStoryVita/main/docs/arte/icon0.png",
     "ss": [
-      "https://archive.org/download/valdis-story-psvita/shot0.png"
+      "https://raw.githubusercontent.com/Botarguirix/ValdisStoryVita/main/docs/arte/image-1796183200178.jpg",
+      "https://raw.githubusercontent.com/Botarguirix/ValdisStoryVita/main/docs/arte/image-1796183133216.jpg",
+      "https://raw.githubusercontent.com/Botarguirix/ValdisStoryVita/main/docs/arte/bg.png",
+      "https://raw.githubusercontent.com/Botarguirix/ValdisStoryVita/main/docs/arte/image-1796183147896.jpg",
+      "https://raw.githubusercontent.com/Botarguirix/ValdisStoryVita/main/docs/arte/image-1796183192023.jpg"
     ]
   },
   {
@@ -1166,6 +1220,93 @@
     ]
   },
   {
+    "id": "formula1-embedded",
+    "tid": "JOYR00004",
+    "n": "Formula1",
+    "d": "Formula 1 Game & Watch is a small, fictive game & watch style lcd game with high score keeping for embedded systems, consoles and handhelds",
+    "ld": "Formula 1 Game & Watch is a small, fictive formula 1 game & watch style lcd game with high score keeping. The Game was initially created over a decade ago for a small retrogame competition, after which it got ported to the gp2x. This version is based on the gp2x version but with added high scoring.",
+    "aids": [
+      "joyrider3774"
+    ],
+    "cid": "games",
+    "sids": [
+      "racing"
+    ],
+    "req": "- no data",
+    "st": "Archive",
+    "v": "1.0",
+    "vd": "2026-11-29",
+    "sz": 53014,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/games.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/games.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1372459072",
+    "su": "https://github.com/joyrider3774/formula1_embedded",
+    "rp": "https://github.com/joyrider3774/formula1_embedded/releases/tag/v1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/joyrider3774/formula1_embedded"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/joyrider3774/formula1_embedded/releases/download/v1.0/Vita_Formula1.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "ghost-trick-vita",
+    "tid": "GHTR00001",
+    "n": "Ghost Trick Vita",
+    "d": "Unofficial decompilation and port of Ghost Trick: Phantom Detective",
+    "ld": "A PS Vita port of Ghost Trick that runs the original DS game logic with a single-screen interface, drawn with either the 2023 remaster's art or the DS cartridge's own.",
+    "aids": [
+      "liambsulliva"
+    ],
+    "cid": "ports",
+    "sids": [
+      "source-port"
+    ],
+    "v": "0.9.2-beta",
+    "vd": "2026-11-29",
+    "req": "- ur0:data/libshacccg.suprx.",
+    "sz": 1036698,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://archive.org/download/ghost-trick-vita-ghtr00001/ghosttrick-v0.9.2-beta.vpk",
+        "sz": 1036698,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/ghost-trick-vita-ghtr00001/Game%20Files%20for%20PSVA.zip",
+        "sz": 1023934464,
+        "xp": "ux0:data/",
+        "ips": [
+          "ghosttrick"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/liambsulliva/ghost-trick-vita"
+      }
+    ],
+    "ic": "https://archive.org/download/ghost-trick-vita-ghtr00001/icon0.png",
+    "ss": [
+      "https://archive.org/download/ghost-trick-vita-ghtr00001/shot0.png"
+    ]
+  },
+  {
     "id": "gofvita",
     "tid": "GOFVITA00",
     "n": "Galaxy on Fire",
@@ -1204,6 +1345,55 @@
         "u": "https://archive.org/download/psvitaalive-gofvita/gofvita%20v01.00.vpk",
         "rec": true
       }
+    ]
+  },
+  {
+    "id": "katana-zero",
+    "tid": "KTNZ00001",
+    "n": "Katana ZERO",
+    "d": "Unofficial PS Vita port of the Android (Netflix) version of Katana ZERO (Askiisoft / Devolver Digital).",
+    "ld": "The port is a dedicated fork of YoYo Loader that runs the game's Android ARM GameMaker YYC binary (libyoyo.so) natively on the PS Vita, with local Netflix SDK / cloud-save emulation, PlayStation button prompts, native PS Vita trophies, and extensive native C / vitaGL optimizations. No game files are included.",
+    "aids": [
+      "papileno"
+    ],
+    "cid": "ports",
+    "sids": [
+      "strategy",
+      "source-port",
+      "fighting"
+    ],
+    "v": "1.0",
+    "vd": "2026-11-29",
+    "req": "- kubridge.skprx to ur0:tai/.\n- libshacccg.suprx\n- About 460 MB free on ux0: for the APK, unpacked assets, texture cache, and compiled shaders.",
+    "sz": 4299162,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://archive.org/download/katana-zero-ktnz00001/katanazero%20v1.0.vpk",
+        "sz": 4299162,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game files",
+        "u": "https://archive.org/download/katana-zero-ktnz00001/Game%20Files%20for%20PSVA.zip",
+        "sz": 607649792,
+        "xp": "ux0:data/",
+        "ips": [
+          "katanazero"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/papilenote/vita-ports/tree/main/Katana%20Zero"
+      }
+    ],
+    "ic": "https://archive.org/download/katana-zero-ktnz00001/icon0.png",
+    "ss": [
+      "https://archive.org/download/katana-zero-ktnz00001/shot0.png"
     ]
   },
   {
@@ -1342,6 +1532,46 @@
     "ic": "https://archive.org/download/psvitaalive-marvel-vs.-capcom-2-dc/icon0.png",
     "ss": [
       "https://archive.org/download/psvitaalive-marvel-vs.-capcom-2-dc/shot0.png"
+    ]
+  },
+  {
+    "id": "mazethingie-embedded",
+    "tid": "JOYR00009",
+    "n": "Mazethingie",
+    "d": "A maze generator and player for embedded systems, consoles and handhelds",
+    "ld": "Mazethingie is a maze generator / game. I initially developed it to learn how to generate mazes for the levels in Waternet.",
+    "aids": [
+      "joyrider3774"
+    ],
+    "cid": "games",
+    "sids": [
+      "puzzle"
+    ],
+    "req": "- no data",
+    "st": "Archive",
+    "v": "1.0",
+    "vd": "2026-11-29",
+    "sz": 47407,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/games.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/games.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1418563723",
+    "su": "https://github.com/joyrider3774/mazethingie_embedded",
+    "rp": "https://github.com/joyrider3774/mazethingie_embedded/releases/tag/v1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/joyrider3774/mazethingie_embedded"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/joyrider3774/mazethingie_embedded/releases/download/v1.0/Vita_Mazethingie.vpk",
+        "rec": true
+      }
     ]
   },
   {
@@ -1574,6 +1804,46 @@
     ]
   },
   {
+    "id": "puzzleland-embedded",
+    "tid": "JOYR00008",
+    "n": "Puzzleland",
+    "d": "Puzzle Land is a remake of the gameboy game Daedalian opus also known as puzzle road in japan for embedded systems, consoles and handhelds",
+    "ld": "Puzzle Land is a remake of the Game Boy game Daedalian Opus, known as Puzzle Road in Japan. The gameplay and the levels are the same, the graphics and the sounds are not. It is a tribute to a game I spent endless hours playing as a child. This version runs on the small handhelds and consoles listed below, and on Windows.",
+    "aids": [
+      "joyrider3774"
+    ],
+    "cid": "games",
+    "sids": [
+      "puzzle"
+    ],
+    "req": "- no data",
+    "st": "Archive",
+    "v": "1.0",
+    "vd": "2026-11-29",
+    "sz": 133350,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/games.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/games.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1396817142",
+    "su": "https://github.com/joyrider3774/puzzleland_embedded",
+    "rp": "https://github.com/joyrider3774/puzzleland_embedded/releases/tag/v1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/joyrider3774/puzzleland_embedded"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/joyrider3774/puzzleland_embedded/releases/download/v1.0/Vita_Puzzleland.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "reckless-racing-2-android-port-for-psvita",
     "tid": "RRCK20001",
     "n": "Reckless Racing 2",
@@ -1691,6 +1961,46 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://github.com/joyrider3774/rubido_embedded/releases/download/v1.0/Vita_Rubido.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "sokoban-embedded",
+    "tid": "JOYR00006",
+    "n": "Sokoban",
+    "d": "A Sokoban engine for embedded systems, consoles and handhelds",
+    "ld": "Sokoban is a remake of the classic sokoban game.",
+    "aids": [
+      "joyrider3774"
+    ],
+    "cid": "games",
+    "sids": [
+      "puzzle"
+    ],
+    "req": "- no data",
+    "st": "Archive",
+    "v": "1.0",
+    "vd": "2026-11-29",
+    "sz": 140973,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/games.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/games.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1372462127",
+    "su": "https://github.com/joyrider3774/sokoban_embedded",
+    "rp": "https://github.com/joyrider3774/sokoban_embedded/releases/tag/v1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/joyrider3774/sokoban_embedded"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/joyrider3774/sokoban_embedded/releases/download/v1.0/Vita_Sokoban.vpk",
         "rec": true
       }
     ]
@@ -1832,6 +2142,46 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://github.com/joyrider3774/waternet_embedded/releases/download/v1.0/Vita_Waternet.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "znax-embedded",
+    "tid": "JOYR00001",
+    "n": "Znax",
+    "d": "A Remake of the Znax flash game by Nick Kouvaris for embedded systems, consoles and handhelds",
+    "ld": "Znax is a remake of a game by Nick Kouvaris. It is a sort of puzzle / arcade game where you as the player need to select 4 blocks of the same color as the corners of rectangles as big as you can.",
+    "aids": [
+      "joyrider3774"
+    ],
+    "cid": "games",
+    "sids": [
+      "puzzle"
+    ],
+    "req": "- no data",
+    "st": "Archive",
+    "v": "1.0",
+    "vd": "2026-11-29",
+    "sz": 102995,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/games.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/games.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1372466293",
+    "su": "https://github.com/joyrider3774/znax_embedded",
+    "rp": "https://github.com/joyrider3774/znax_embedded/releases/tag/v1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/joyrider3774/znax_embedded"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/joyrider3774/znax_embedded/releases/download/v1.0/Vita_Znax.vpk",
         "rec": true
       }
     ]
@@ -30176,9 +30526,9 @@
     "v": "1",
     "vd": "2025-04-14",
     "sz": 3649998,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rom-downloader/36c04aeae4c085876b2e7aacf586e03676f0493016c725e3b60d558900fa21bd.png",
+    "ic": "https://archive.org/download/psvitaalive-rom-downloader/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rom-downloader/9e4482ea8900b8b2c22cc4c5fcb17bd7f6ff7cf3530ca47171692b563e0a3893.png"
+      "https://archive.org/download/psvitaalive-rom-downloader/shot_01.png"
     ],
     "sn": "Orbit",
     "si": "gh:966415701",
@@ -30193,7 +30543,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/AntHJ/Rom-Downloader/releases/download/v1/Rom.Downloader.vpk",
+        "u": "https://archive.org/download/psvitaalive-rom-downloader/rom-downloader%20v1.vpk",
         "rec": true
       }
     ]

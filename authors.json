@@ -6103,6 +6103,21 @@
     "ic": "https://github.com/LiEnby.png"
   },
   {
+    "id": "liambsulliva",
+    "n": "Liam Sullivan",
+    "av": "https://avatars.githubusercontent.com/u/75332524?v=4",
+    "b": "Developer",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/liambsulliva",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "libretro-team",
     "n": "Libretro Team",
     "av": "https://github.com/libretro.png",
