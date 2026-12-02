@@ -1,0 +1,56 @@
+{
+  "app_id": "rof-vita",
+  "identifier": "psvitaalive-rof-vita",
+  "source_url": "https://github.com/MDashK/rof-vita/releases/download/v1.0/rof.vpk",
+  "files": {
+    "rof-vita v1.0.vpk": {
+      "size": 2862837,
+      "md5": "5dd4df9338ce7a757eca1660c915ff77",
+      "sha256": "a1e9484836e39df02edf55e7c6606e377378281669019723c155a2504ed71713"
+    },
+    "icon0.png": {
+      "size": 17388,
+      "md5": "da7cedb0b49506d309bb53c4444e3afd",
+      "sha256": "577d4104cdc0d51e7cbbd6ff37a81cc6a2ed0a804a9548145890868ea7e7f21a"
+    },
+    "shot_01.png": {
+      "size": 179820,
+      "md5": "c10ab6e1bc734ed2a72e30065f107e62",
+      "sha256": "1e94d30e321e0c80ef82c4cb8a9c54018ee25a7176f303f53be13cb8cb1af02d"
+    },
+    "shot_02.png": {
+      "size": 142546,
+      "md5": "ce25cde2b49f0245d3b48e2b5c178b35",
+      "sha256": "fbfc51126afef51cc2a416a0f027a6cc30a3c4ad79dfdf8b0e7370ae7c2d8b22"
+    },
+    "SOURCES.txt": {
+      "size": 783,
+      "md5": "359cde1eeba705df39cc7966b8c1b48d",
+      "sha256": "ebe0182fc11de11cc66b6002f5eeb4c1d359ab6bf61a1ecd6ad21d8b72a94bb0"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rof-vita/577d4104cdc0d51e7cbbd6ff37a81cc6a2ed0a804a9548145890868ea7e7f21a.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rof-vita/1e94d30e321e0c80ef82c4cb8a9c54018ee25a7176f303f53be13cb8cb1af02d.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rof-vita/fbfc51126afef51cc2a416a0f027a6cc30a3c4ad79dfdf8b0e7370ae7c2d8b22.png": "shot_02.png"
+  },
+  "attempted": [
+    "rof-vita v1.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-02T05:02:06+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "RHYTHMROF",
+    "name": "THE RHYTHM OF FIGHTERS",
+    "search_title": "THE RHYTHM OF FIGHTERS",
+    "version": "1.0",
+    "repo": "MDashK/rof-vita",
+    "tag": "v1.0",
+    "asset": "rof.vpk",
+    "url": "https://github.com/MDashK/rof-vita/releases/download/v1.0/rof.vpk",
+    "size": 2862837,
+    "sha256": "a1e9484836e39df02edf55e7c6606e377378281669019723c155a2504ed71713",
+    "creator": "MDashK"
+  }
+}
