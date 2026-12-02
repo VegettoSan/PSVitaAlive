@@ -16,10 +16,10 @@
   "v": "0.64",
   "vd": "2026-11-19",
   "sz": 7941241,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pizzatowersage2019vita/d49a9815df1931a3dbb11c535fe0bd478c01ede67ad6f92f00d08d11794aca46.png",
+  "ic": "https://archive.org/download/psvitaalive-pizzatowersage2019vita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pizzatowersage2019vita/0473264c3b020f14d7b6d609ee78fee9b1eb404840c7e1a563956e06d5dc60c9.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pizzatowersage2019vita/2a59117f464d46cd8d76be96b573e8b14ffa5836fe71edff8259e3b627d23408.png"
+    "https://archive.org/download/psvitaalive-pizzatowersage2019vita/shot_01.png",
+    "https://archive.org/download/psvitaalive-pizzatowersage2019vita/shot_02.png"
   ],
   "sn": "Orbit",
   "si": "gh:1455959563",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/WolffsRoom/PizzaTowerSage2019Vita/releases/download/v0.64/PizzaTowerSAGE-v0.64.vpk",
+      "u": "https://archive.org/download/psvitaalive-pizzatowersage2019vita/pizzatowersage2019vita%20v0.64.vpk",
       "rec": true
     }
   ]
