@@ -36,7 +36,8 @@
   },
   "attempted": [
     "selflauncher v1.1.vpk",
-    "icon0.png"
+    "icon0.png",
+    "shot_01.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-02T20:37:47+00:00",
