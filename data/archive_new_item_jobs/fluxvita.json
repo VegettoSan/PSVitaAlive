@@ -1,0 +1,37 @@
+{
+  "app_id": "fluxvita",
+  "identifier": "psvitaalive-fluxvita",
+  "source_url": "https://github.com/Mattyelele/FluxVita/releases/download/Main/fluxvita-1.0.1.vpk",
+  "files": {
+    "fluxvita Main--eb814be3ca3b78c0734c5605.vpk": {
+      "size": 1606606,
+      "md5": "4630050b76b4072709c6c46216a839bb",
+      "sha256": "ee1db769e6fd205cd6dc7230ec024607f0a4bc3b04a3307f3a4492edc77a46b2"
+    },
+    "SOURCES.txt": {
+      "size": 301,
+      "md5": "504c5ec0733a1a58e211a86dc563f47d",
+      "sha256": "08c2f17542f2e4517f5a08782c622c613748145171160f8d339109b38353e117"
+    }
+  },
+  "media": {},
+  "attempted": [
+    "fluxvita Main--eb814be3ca3b78c0734c5605.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-02T04:54:32+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "FLUX00001",
+    "name": "FluxVita",
+    "search_title": "FluxVita",
+    "version": "Main",
+    "repo": "Mattyelele/FluxVita",
+    "tag": "Main",
+    "asset": "fluxvita-1.0.1.vpk",
+    "url": "https://github.com/Mattyelele/FluxVita/releases/download/Main/fluxvita-1.0.1.vpk",
+    "size": 1606606,
+    "sha256": "ee1db769e6fd205cd6dc7230ec024607f0a4bc3b04a3307f3a4492edc77a46b2",
+    "creator": "Matty"
+  }
+}
