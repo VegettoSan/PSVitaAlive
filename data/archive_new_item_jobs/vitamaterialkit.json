@@ -1,0 +1,56 @@
+{
+  "app_id": "vitamaterialkit",
+  "identifier": "psvitaalive-vitamaterialkit",
+  "source_url": "https://github.com/Applelo/VitaMaterialKit/releases/download/0.7/VitaMaterialKit.vpk",
+  "files": {
+    "vitamaterialkit v0.7.vpk": {
+      "size": 2356054,
+      "md5": "67988fa498d9bb2cea913f436fef31af",
+      "sha256": "3ab6c318b5f5bda94e7cb76ad03bbf50d57d1e1e2d2d2e3c028f8e9a06c0a60e"
+    },
+    "icon0.png": {
+      "size": 1928,
+      "md5": "db63bf3e0db7fa0960e9ea89c2778e36",
+      "sha256": "7fc3bef930f268c6c4a0bd722d7ff6f9cf0fa92388439b0dcbe4d5edea668240"
+    },
+    "shot_01.png": {
+      "size": 33646,
+      "md5": "fced5afa4fd12d7be16b863baa102985",
+      "sha256": "56b8e29f7830bd073ba583f5320817f6de4a182789a591729e6e5be7262a2024"
+    },
+    "shot_02.png": {
+      "size": 42404,
+      "md5": "7e03986a30691f3fe0443814df3f85ba",
+      "sha256": "594260c122e3bff15f55fc1c11e34786ad308e0948d87f74832246c019e56ba7"
+    },
+    "SOURCES.txt": {
+      "size": 831,
+      "md5": "be79e038aacd075384d7f6cda69b27a6",
+      "sha256": "68ab3b2a67004ae335aca99b2c2f3d83a877d28425641c1055a8d0d63fd367ac"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitamaterialkit/7fc3bef930f268c6c4a0bd722d7ff6f9cf0fa92388439b0dcbe4d5edea668240.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitamaterialkit/56b8e29f7830bd073ba583f5320817f6de4a182789a591729e6e5be7262a2024.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitamaterialkit/594260c122e3bff15f55fc1c11e34786ad308e0948d87f74832246c019e56ba7.png": "shot_02.png"
+  },
+  "attempted": [
+    "vitamaterialkit v0.7.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-02T05:13:10+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "MKIT00001",
+    "name": "VitaMaterialKit",
+    "search_title": "VitaMaterialKit",
+    "version": "0.7",
+    "repo": "Applelo/VitaMaterialKit",
+    "tag": "0.7",
+    "asset": "VitaMaterialKit.vpk",
+    "url": "https://github.com/Applelo/VitaMaterialKit/releases/download/0.7/VitaMaterialKit.vpk",
+    "size": 2356054,
+    "sha256": "3ab6c318b5f5bda94e7cb76ad03bbf50d57d1e1e2d2d2e3c028f8e9a06c0a60e",
+    "creator": "AppleIo"
+  }
+}
