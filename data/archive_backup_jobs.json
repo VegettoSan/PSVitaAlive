@@ -12,6 +12,18 @@
       "title_id": "AZAHMH4UB",
       "sha256": "ed1900af488a49e2e0baf7ca8f20e0d0eb6666077430e586d77f356b92313f7b",
       "md5": "799b65f1f231ce65bfc69748c8109bfa"
+    },
+    "manhunt": {
+      "version": "0.10.12",
+      "source_url": "https://github.com/xesf/manhunt-releases/releases/download/v0.10.12/manhunt-v0.10.12-vita.vpk",
+      "archive_identifier": "manhunt-1-2-ps-vita-port",
+      "filename": "manhunt v0.10.12.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-02T15:08:55+00:00",
+      "size_bytes": 1892630,
+      "title_id": "MHRE00001",
+      "sha256": "5688a7140bb6e46539b6d7e075e3a46aea2960d2c4888eb438dac4dae7e6e762",
+      "md5": "76709c8fdca634a57e5622216fd21374"
     }
   },
   "superseded": {
