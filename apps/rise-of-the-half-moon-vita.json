@@ -16,9 +16,9 @@
   "v": "1.10",
   "vd": "2026-11-21",
   "sz": 3238987,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rise-of-the-half-moon-vita/905319f6950c62a90056f81285bad1351cd553774c827b870ea556a7e88101ae.png",
+  "ic": "https://archive.org/download/psvitaalive-rise-of-the-half-moon-vita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rise-of-the-half-moon-vita/bfba352e9a4a96e3857a67d9ee57f509e9327430670afa4b4d32a9e587c3c4e5.png"
+    "https://archive.org/download/psvitaalive-rise-of-the-half-moon-vita/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:1466688444",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/MDashK/Rise-of-the-half-moon-vita/releases/download/v1.10/RiseHalfMoon-PSVita-v1.10.vpk",
+      "u": "https://archive.org/download/psvitaalive-rise-of-the-half-moon-vita/rise-of-the-half-moon-vita%20v1.10.vpk",
       "rec": true
     }
   ]
