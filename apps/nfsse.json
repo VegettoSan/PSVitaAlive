@@ -13,9 +13,9 @@
   ],
   "req": "- The downloads contain no game data. You need your own copy of the game\n- The downloads contain no game data: you need your own copy of the game.\n- right way on mirrored tracks, and damaged files of the game copy are named",
   "st": "Archive",
-  "v": "1.5.2",
-  "vd": "2026-12-01",
-  "sz": 3928924,
+  "v": "1.6.0",
+  "vd": "2026-12-02",
+  "sz": 3932478,
   "ic": "https://archive.org/download/psvitaalive-nfsse/icon0.png",
   "ss": [
     "https://archive.org/download/psvitaalive-nfsse/shot_01.png"
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-nfsse/nfsse%20v1.5.2.vpk",
+      "u": "https://github.com/Buyukcaglar/NFSSE/releases/download/v1.6.0/NFSSE-v1.6.0-PSVita-nodata.vpk",
       "rec": true
     }
   ]
