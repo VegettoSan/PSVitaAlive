@@ -10162,9 +10162,9 @@
     "v": "3.0",
     "vd": "2026-11-04",
     "sz": 31514507,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/trance-pinball-collection/0be96e6693643703bf27e8a0a7a9d69b40c40213809cb25ad4e697b30f226b81.png",
+    "ic": "https://archive.org/download/psvitaalive-trance-pinball-collection/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/trance-pinball-collection/08716829c254144cc1630f1115356ca215e57c2065d6611fe8128a451e271cd9.png"
+      "https://archive.org/download/psvitaalive-trance-pinball-collection/shot_01.png"
     ],
     "sn": "Orbit",
     "si": "gh:1445106973",
@@ -10179,7 +10179,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/MDashK/Trance-Pinball-Collection/releases/download/v3.0/trancepinball.vpk",
+        "u": "https://archive.org/download/psvitaalive-trance-pinball-collection/trance-pinball-collection%20v3.0.vpk",
         "rec": true
       }
     ]
@@ -57742,10 +57742,10 @@
     "v": "0.7",
     "vd": "2019-06-24",
     "sz": 2356054,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitamaterialkit/7fc3bef930f268c6c4a0bd722d7ff6f9cf0fa92388439b0dcbe4d5edea668240.png",
+    "ic": "https://archive.org/download/psvitaalive-vitamaterialkit/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitamaterialkit/56b8e29f7830bd073ba583f5320817f6de4a182789a591729e6e5be7262a2024.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitamaterialkit/594260c122e3bff15f55fc1c11e34786ad308e0948d87f74832246c019e56ba7.png"
+      "https://archive.org/download/psvitaalive-vitamaterialkit/shot_01.png",
+      "https://archive.org/download/psvitaalive-vitamaterialkit/shot_02.png"
     ],
     "sn": "Orbit",
     "si": "gh:142143650",
@@ -57760,7 +57760,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Applelo/VitaMaterialKit/releases/download/0.7/VitaMaterialKit.vpk",
+        "u": "https://archive.org/download/psvitaalive-vitamaterialkit/vitamaterialkit%20v0.7.vpk",
         "rec": true
       }
     ]
