@@ -35,7 +35,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/brain-challenge-2-ios-vita/63770cb5f806f3b67f184a546ca2be01c651a09d8c9903fd24422a636f488090.png": "shot_02.png"
   },
   "attempted": [
-    "brain-challenge-2-ios-vita v0.1.vpk"
+    "brain-challenge-2-ios-vita v0.1.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-02T06:16:24+00:00",
