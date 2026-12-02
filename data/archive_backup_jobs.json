@@ -12,18 +12,6 @@
       "title_id": "AZAHMH4UB",
       "sha256": "ed1900af488a49e2e0baf7ca8f20e0d0eb6666077430e586d77f356b92313f7b",
       "md5": "799b65f1f231ce65bfc69748c8109bfa"
-    },
-    "registryeditor-mod": {
-      "version": "1.4",
-      "source_url": "https://github.com/devnoname120/RegistryEditorMOD/releases/download/1.4/RegistryEditor.vpk",
-      "archive_identifier": "psvitaalive-registryeditor-mod",
-      "filename": "registryeditor-mod v1.4.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-02T11:23:27+00:00",
-      "size_bytes": 119658,
-      "title_id": "REGEDIT01",
-      "sha256": "4a78f9a5790dfa5c9dc7f7e656cf9f29137bdf55190f53106dac7272f335bd3c",
-      "md5": "e18e1cfe9e0a85ff06c1e8142e65e24a"
     }
   },
   "superseded": {
