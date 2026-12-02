@@ -12,18 +12,6 @@
       "title_id": "AZAHMH4UB",
       "sha256": "ed1900af488a49e2e0baf7ca8f20e0d0eb6666077430e586d77f356b92313f7b",
       "md5": "799b65f1f231ce65bfc69748c8109bfa"
-    },
-    "umd-player": {
-      "version": "1.0.0",
-      "source_url": "https://github.com/xesf/umd-player/releases/download/v1.0.0/umdplayer-v1.0.0.vpk",
-      "archive_identifier": "psvitaalive-umd-player",
-      "filename": "umd-player v1.0.0.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-02T11:31:32+00:00",
-      "size_bytes": 1155353,
-      "title_id": "UMDP00001",
-      "sha256": "9219d7e34a2add94cea2df3a2478052a666c4e93811f2b9b83447a6e08e54596",
-      "md5": "d33c51c898fc19acc92b8083ae9fe8f1"
     }
   },
   "superseded": {
