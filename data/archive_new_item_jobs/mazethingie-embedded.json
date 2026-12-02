@@ -1,0 +1,37 @@
+{
+  "app_id": "mazethingie-embedded",
+  "identifier": "psvitaalive-mazethingie-embedded",
+  "source_url": "https://github.com/joyrider3774/mazethingie_embedded/releases/download/v1.0/Vita_Mazethingie.vpk",
+  "files": {
+    "mazethingie-embedded v1.0.vpk": {
+      "size": 47407,
+      "md5": "255b8cb2aa12052b983e9fbabb62c3b4",
+      "sha256": "4206e177670bf67ab82f581df10120df55a280baf7818688d846a4c8a474ae69"
+    },
+    "SOURCES.txt": {
+      "size": 355,
+      "md5": "5a31c0d45becc814f4bf7dd0b4460223",
+      "sha256": "35eb97435f1afbfd36430be5c17e2268d4a5f74902b5e9457baf107db60e460f"
+    }
+  },
+  "media": {},
+  "attempted": [
+    "mazethingie-embedded v1.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-02T06:07:39+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "JOYR00009",
+    "name": "Mazethingie",
+    "search_title": "Mazethingie",
+    "version": "1.0",
+    "repo": "joyrider3774/mazethingie_embedded",
+    "tag": "v1.0",
+    "asset": "Vita_Mazethingie.vpk",
+    "url": "https://github.com/joyrider3774/mazethingie_embedded/releases/download/v1.0/Vita_Mazethingie.vpk",
+    "size": 47407,
+    "sha256": "4206e177670bf67ab82f581df10120df55a280baf7818688d846a4c8a474ae69",
+    "creator": "Willems Davy"
+  }
+}
