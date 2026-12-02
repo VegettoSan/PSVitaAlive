@@ -1,0 +1,47 @@
+{
+  "id": "ghost-trick-vita",
+  "tid": "GHTR00001",
+  "n": "Ghost Trick Vita",
+  "d": "Unofficial decompilation and port of Ghost Trick: Phantom Detective",
+  "ld": "A PS Vita port of Ghost Trick that runs the original DS game logic with a single-screen interface, drawn with either the 2023 remaster's art or the DS cartridge's own.",
+  "aids": [
+    "liambsulliva"
+  ],
+  "cid": "ports",
+  "sids": [
+    "source-port"
+  ],
+  "v": "0.9.2-beta",
+  "vd": "2026-11-29",
+  "req": "- ur0:data/libshacccg.suprx.",
+  "sz": 1036698,
+  "st": "Verified",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/ghost-trick-vita-ghtr00001/ghosttrick-v0.9.2-beta.vpk",
+      "sz": 1036698,
+      "rec": true
+    },
+    {
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/ghost-trick-vita-ghtr00001/Game%20Files%20for%20PSVA.zip",
+      "sz": 1023934464,
+      "xp": "ux0:data/",
+      "ips": [
+        "ghosttrick"
+      ]
+    },
+    {
+      "t": "Repository",
+      "n": "Github",
+      "u": "https://github.com/liambsulliva/ghost-trick-vita"
+    }
+  ],
+  "ic": "https://archive.org/download/ghost-trick-vita-ghtr00001/icon0.png",
+  "ss": [
+    "https://archive.org/download/ghost-trick-vita-ghtr00001/shot0.png"
+  ]
+}

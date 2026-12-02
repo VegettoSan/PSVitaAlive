@@ -1,0 +1,49 @@
+{
+  "id": "katana-zero",
+  "tid": "KTNZ00001",
+  "n": "Katana ZERO",
+  "d": "Unofficial PS Vita port of the Android (Netflix) version of Katana ZERO (Askiisoft / Devolver Digital).",
+  "ld": "The port is a dedicated fork of YoYo Loader that runs the game's Android ARM GameMaker YYC binary (libyoyo.so) natively on the PS Vita, with local Netflix SDK / cloud-save emulation, PlayStation button prompts, native PS Vita trophies, and extensive native C / vitaGL optimizations. No game files are included.",
+  "aids": [
+    "papileno"
+  ],
+  "cid": "ports",
+  "sids": [
+    "strategy",
+    "source-port",
+    "fighting"
+  ],
+  "v": "1.0",
+  "vd": "2026-11-29",
+  "req": "- kubridge.skprx to ur0:tai/.\n- libshacccg.suprx\n- About 460 MB free on ux0: for the APK, unpacked assets, texture cache, and compiled shaders.",
+  "sz": 4299162,
+  "st": "Verified",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/katana-zero-ktnz00001/katanazero%20v1.0.vpk",
+      "sz": 4299162,
+      "rec": true
+    },
+    {
+      "t": "Game Files",
+      "n": "Game files",
+      "u": "https://archive.org/download/katana-zero-ktnz00001/Game%20Files%20for%20PSVA.zip",
+      "sz": 607649792,
+      "xp": "ux0:data/",
+      "ips": [
+        "katanazero"
+      ]
+    },
+    {
+      "t": "Repository",
+      "n": "Github",
+      "u": "https://github.com/papilenote/vita-ports/tree/main/Katana%20Zero"
+    }
+  ],
+  "ic": "https://archive.org/download/katana-zero-ktnz00001/icon0.png",
+  "ss": [
+    "https://archive.org/download/katana-zero-ktnz00001/shot0.png"
+  ]
+}

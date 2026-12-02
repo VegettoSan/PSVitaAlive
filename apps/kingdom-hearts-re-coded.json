@@ -1,0 +1,50 @@
+{
+  "id": "kingdom-hearts-re-coded",
+  "tid": "KHRC00001",
+  "n": "Kingdom Hearts RE:CODED",
+  "d": "Port of Decompilation of Kingdom Hearts - RE:CODED to PS VITA",
+  "ld": "An experimental native PS Vita port of the European Nintendo DS release. It recompiles the ARM9 game code from the Re:coded decompilation for Vita and provides a compatibility layer for DS graphics, audio, input, and cartridge access. vitaGL drives rendering on the Vita GPU. The port reads game data from your own cartridge dump at runtime.",
+  "aids": [
+    "ggdrn"
+  ],
+  "cid": "ports",
+  "sids": [
+    "adventure",
+    "strategy",
+    "source-port"
+  ],
+  "v": "0.7.0",
+  "vd": "2026-12-01",
+  "req": "- libshacccg.suprx\n- Create ux0:data/khrecoded/ and copy your own European Nintendo DS ROM dump into it as coded.nds\n- Launch Kingdom Hearts RE:CODED - VITA REMIX from the LiveArea bubble. Press L + R + Select to open the Port Menu.",
+  "sz": 2831155,
+  "st": "Verified",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/kingdom-hearts-recoded-khrc00001/recoded_v0.7.0.vpk",
+      "sz": 2831155,
+      "rec": true
+    },
+    {
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/kingdom-hearts-recoded-khrc00001/Game%20Files%20for%20PSVA.zip",
+      "sz": 236453888,
+      "xp": "ux0:data/",
+      "ips": [
+        "khrecoded"
+      ]
+    },
+    {
+      "t": "Repository",
+      "n": "Github",
+      "u": "https://github.com/ggdrn/kh-re-coded-vita"
+    }
+  ],
+  "ic": "https://archive.org/download/kingdom-hearts-recoded-khrc00001/icon0.png",
+  "ss": [
+    "https://archive.org/download/kingdom-hearts-recoded-khrc00001/shot0.png",
+    "https://archive.org/download/kingdom-hearts-recoded-khrc00001/shot1.png"
+  ]
+}
