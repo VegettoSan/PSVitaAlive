@@ -13,7 +13,7 @@
         "md5": "c69448cea3375cb5cb01606149e78199",
         "sha256": "d353d022c96792857527ac03c204fd6178d65d8cbcbd14dc6e6b975232b95125"
       },
-      "verified": false
+      "verified": true
     }
   },
   "status": "CREATING"
