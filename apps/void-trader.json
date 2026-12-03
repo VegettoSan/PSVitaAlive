@@ -16,9 +16,9 @@
   "v": "1.8.1",
   "vd": "2026-11-28",
   "sz": 3766984,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/void-trader/5f4f8003ee5c956c0af25477622c521eac8fafdf45fe0b507e464ca01f2afb97.png",
+  "ic": "https://archive.org/download/psvitaalive-void-trader/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/void-trader/c81a7989e2422103e491a219907bed20f823dec2aa331f4ddf0b1aecf2237eb7.png"
+    "https://archive.org/download/psvitaalive-void-trader/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:1453098380",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/Syncriel/void-trader/releases/download/v1.8.1/voidtrader-v1.8.1.vpk",
+      "u": "https://archive.org/download/psvitaalive-void-trader/void-trader%20v1.8.1.vpk",
       "rec": true
     }
   ]
