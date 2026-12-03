@@ -1077,7 +1077,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/NexArea-Official/AreaPlay/releases/download/V1.2/AreaPlay.vpk",
+        "u": "https://archive.org/download/psvitaalive-area-play/area-play%20v1.2.vpk",
         "sz": 5103907,
         "rec": true
       },
@@ -1092,12 +1092,12 @@
         "u": "https://github.com/NexArea-Official/AreaPlay/issues"
       }
     ],
-    "ic": "https://raw.githubusercontent.com/NexArea-Official/AreaPlay/main/vita/sce_sys/icon0.png",
+    "ic": "https://archive.org/download/psvitaalive-area-play/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/NexArea-Official/AreaPlay/main/docs/screenshots/02_accueil.png",
-      "https://raw.githubusercontent.com/NexArea-Official/AreaPlay/main/docs/screenshots/04_carrousel.png",
-      "https://raw.githubusercontent.com/NexArea-Official/AreaPlay/main/docs/screenshots/03_systemes.png",
-      "https://raw.githubusercontent.com/NexArea-Official/AreaPlay/main/docs/screenshots/05_fiche.png"
+      "https://archive.org/download/psvitaalive-area-play/shot_01.png",
+      "https://archive.org/download/psvitaalive-area-play/shot_02.png",
+      "https://archive.org/download/psvitaalive-area-play/shot_03.png",
+      "https://archive.org/download/psvitaalive-area-play/shot_04.png"
     ],
     "rp": "https://github.com/NexArea-Official/AreaPlay/releases/tag/V1.2"
   },
@@ -3597,10 +3597,10 @@
     "v": "Beta-1.4.2",
     "vd": "2026-11-28",
     "sz": 14821449,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-plex/664eec49ce7c8107c2362b61d9e011e168a162b79912fac97221110c220d413d.png",
+    "ic": "https://archive.org/download/psvitaalive-vita-plex/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-plex/d35de090d37647275daadcfca9d9db4e5d24d31e0d8702902429101099376248.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-plex/a23ee67e4cd94eed2f3a60d9fcc8f1def4a3f915e81bdd63016f572ae5367256.png"
+      "https://archive.org/download/psvitaalive-vita-plex/shot_01.png",
+      "https://archive.org/download/psvitaalive-vita-plex/shot_02.png"
     ],
     "sn": "Orbit",
     "si": "gh:1128711671",
@@ -3615,7 +3615,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Breezyslasher/Vita_plex/releases/download/Beta-1.4.2/VitaPlex.Beta-1.4.2.vpk",
+        "u": "https://archive.org/download/psvitaalive-vita-plex/vita-plex%20Beta-1.4.2--6771d8a990dcad1fc66aea3b.vpk",
         "rec": true
       }
     ]
@@ -11665,10 +11665,10 @@
     "v": "1.0.0-preview",
     "vd": "2026-11-05",
     "sz": 2266930,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitafin/3dbd5f2365c8410231f0e164eae2766da80d885e306a092177aa191876f4968a.png",
+    "ic": "https://archive.org/download/psvitaalive-vitafin/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitafin/3e741fc10c56e9dac3fd461decd55eeac85370c48e149baa36e16d67c0438b31.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitafin/6e37f6776e16502905145a199b89d7749493a409787469984c044bad93e05d12.png"
+      "https://archive.org/download/psvitaalive-vitafin/shot_01.png",
+      "https://archive.org/download/psvitaalive-vitafin/shot_02.png"
     ],
     "sn": "Orbit",
     "si": "gh:1446369479",
@@ -11683,7 +11683,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/watchmakerers/VitaFin/releases/download/v1.0.0/VitaFin.vpk",
+        "u": "https://archive.org/download/psvitaalive-vitafin/vitafin%20v1.0.0-preview.vpk",
         "rec": true
       }
     ]
@@ -36865,10 +36865,10 @@
     "v": "RenPy_Vita (pre-release)",
     "vd": "2024-02-22",
     "sz": 18023160,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/conociendohokkaido-renpyvita/c2ac0419dfbb9750f5cd16cb3e4bdf7ca43a7b0eb9fb3482aad04a9ace0bb604.png",
+    "ic": "https://archive.org/download/psvitaalive-conociendohokkaido-renpyvita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/conociendohokkaido-renpyvita/4095e8dd7fee2f6239037c75cb685f0a624bc2fa808a65a70b43747b6a7ae76c.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/conociendohokkaido-renpyvita/77f3c330f5dfcb4efc76bb6f07b09048a7edf3a462a24f9cadf54969a65cccd2.png"
+      "https://archive.org/download/psvitaalive-conociendohokkaido-renpyvita/shot_01.png",
+      "https://archive.org/download/psvitaalive-conociendohokkaido-renpyvita/shot_02.png"
     ],
     "sn": "Orbit",
     "si": "gh:761782200",
@@ -36883,7 +36883,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Bunkai9448/ConociendoHokkaido_renpyVita/releases/download/RenPy_Vita/Conociendo.Hokkaido-00.00.vpk",
+        "u": "https://archive.org/download/psvitaalive-conociendohokkaido-renpyvita/conociendohokkaido-renpyvita%20RenPy_Vita%20-pre-release--690a8253e61a79531936537b.vpk",
         "rec": true
       }
     ]
