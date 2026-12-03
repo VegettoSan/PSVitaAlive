@@ -39481,6 +39481,27 @@
         "rec": true
       },
       {
+        "t": "Data Files",
+        "n": "Data Files (Shaders)",
+        "u": "https://github.com/Rinnegatamante/hrm-vita/releases/download/v.1.3.1/datafiles.zip",
+        "sz": 5295,
+        "xp": "ux0:data/",
+        "ips": [
+          "hrm/assets/aarect.ps",
+          "hrm/assets/aastrip.ps",
+          "hrm/assets/common.vs",
+          "hrm/assets/coverage.ps",
+          "hrm/assets/df.ps",
+          "hrm/assets/df_border.ps",
+          "hrm/assets/doodleseg.ps",
+          "hrm/assets/gauss.vs",
+          "hrm/assets/gaussblur.ps",
+          "hrm/assets/simple.ps",
+          "hrm/assets/sprite.ps",
+          "hrm/assets/sprite_bcsh.ps"
+        ]
+      },
+      {
         "t": "Official Website",
         "n": "Release Page",
         "u": "https://github.com/Rinnegatamante/hrm-vita/releases"
@@ -41615,6 +41636,27 @@
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-7-billion-humans-vita/7-billion-humans-vita.vpk",
         "rec": true
+      },
+      {
+        "t": "Data Files",
+        "n": "Data Files (Shaders)",
+        "u": "https://github.com/Rinnegatamante/seven-vita/releases/download/v.1.1/datafiles.zip",
+        "sz": 5435,
+        "xp": "ux0:data/",
+        "ips": [
+          "7billion/assets/aarect.ps",
+          "7billion/assets/aastrip.ps",
+          "7billion/assets/common.vs",
+          "7billion/assets/coverage.ps",
+          "7billion/assets/df.ps",
+          "7billion/assets/df_border.ps",
+          "7billion/assets/doodleseg.ps",
+          "7billion/assets/gauss.vs",
+          "7billion/assets/gaussblur.ps",
+          "7billion/assets/simple.ps",
+          "7billion/assets/sprite.ps",
+          "7billion/assets/sprite_bcsh.ps"
+        ]
       },
       {
         "t": "Official Website",
