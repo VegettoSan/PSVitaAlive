@@ -2597,6 +2597,47 @@
     ]
   },
   {
+    "id": "vita-flash-emulator",
+    "tid": "RUFFLEVIT",
+    "n": "RuffleVita",
+    "d": "A Flash player for PS Vita, built on Ruffle. One VPK: launch it, pick a game from your library, play — with touch, button mapping and a pause menu.",
+    "ld": "A native Flash player for the PS Vita built on Ruffle — one VPK with a game library, an Explore tab to find and download games over Wi-Fi, touch controls, per-game button mapping and a pause menu.",
+    "aids": [
+      "ibrahim-dogan"
+    ],
+    "cid": "emulators",
+    "sids": [
+      "game-runtimes"
+    ],
+    "req": "- Put your .swf files in ux0:data/FlashGames/ (subfolders work), or find some in Explore (R in the library).\n- Requires a Vita with HENkaku / Ensō; Explore also needs Wi-Fi. Saves, settings and log.txt live in ux0:data/rufflevita/. Please attach log.txt to bug reports.\n- You need a PS Vita (or PS TV) running HENkaku / Ensō and VitaShell (https://github.com/TheOfficialFloW/VitaShell).\n- Create the folder ux0:data/FlashGames/ and put your .swf files in it.\n- Press R in the library to open Explore: about 6,500 Flash games from the Internet Archive (https://archive.org/details/softwarelibrary_flash_games)'s Flash games collection. It needs Wi-Fi.\n- ✕ downloads the game into ux0:data/FlashGames/, where it shows up in the library. ✕ again cancels the download, and on a game you already have it starts playing.",
+    "st": "Archive",
+    "v": "1.4.0",
+    "vd": "2026-11-29",
+    "sz": 9722231,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-flash-emulator/b219a8c41ac1dfc2d7752d20ab39c9bd448fdefe988dbb9c22bff0dad70dbfbc.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-flash-emulator/bbd3d486de59a78aee00db09bd4aa0858631807f4dfe170e98ab8d90d6033422.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-flash-emulator/1af966ffa446ecec47966e4ca36b927d809fc1f58d6e2aaacb10c7d2d3b107cd.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1393744955",
+    "su": "https://github.com/ibrahim-dogan/vita-flash-emulator",
+    "rp": "https://github.com/ibrahim-dogan/vita-flash-emulator/releases/tag/v1.4.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/ibrahim-dogan/vita-flash-emulator"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/ibrahim-dogan/vita-flash-emulator/releases/download/v1.4.0/rufflevita.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "vitasim",
     "tid": "SIMS00001",
     "n": "VitaSim",
