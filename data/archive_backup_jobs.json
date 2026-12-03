@@ -24,18 +24,6 @@
       "title_id": "VTRP00001",
       "sha256": "fad470c9d06a52f0efbec1bc0f463b099cdc30b871d08a14db5b09ab1369360c",
       "md5": "05543cd109e15263499130f76006fbc0"
-    },
-    "vitaforge": {
-      "version": "0.1.17",
-      "source_url": "https://github.com/josephinoo/vitaForge/releases/download/v0.1.17/vitaforge.vpk",
-      "archive_identifier": "psvitaalive-vitaforge",
-      "filename": "vitaforge v0.1.17.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-03T23:17:15+00:00",
-      "size_bytes": 7170772,
-      "title_id": "VITAFORGE",
-      "sha256": "34dd83eb38617c8a5660bf58376b1469512e230bb94a9565ba4e985b380d5efc",
-      "md5": "349bd508ce41b27fac06597d0e34b94c"
     }
   },
   "superseded": {
