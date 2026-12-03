@@ -1,0 +1,40 @@
+{
+  "id": "vitapcmonitor",
+  "tid": "VMON00001",
+  "n": "VitaMon",
+  "d": "Turn your PS Vita into a wireless hardware monitor for your Windows PC: CPU/GPU load and temps, game FPS, RAM, network and disk.",
+  "ld": "CPU, GPU, temperatures, RAM, network and disk on the Vita's screen, updated every second over WiFi.",
+  "aids": [
+    "mrwhite2312-is"
+  ],
+  "cid": "system",
+  "sids": [
+    "hardware-monitoring"
+  ],
+  "req": "- A PS Vita (or PS TV) with HENkaku / Ensō and VitaShell.\n- A Windows 10/11 PC on the same network as the Vita (WiFi or Ethernet).\n- WiFi (FTP): press SELECT in VitaShell, then open the ftp://IP:1337 address it shows in your PC's file explorer and copy the VPK to ux0:data/.",
+  "st": "Archive",
+  "v": "1.3.0-beta.1",
+  "vd": "2026-11-10",
+  "sz": 98610,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitapcmonitor/3d0f65810ff54eb51d12e90d1fc5c60bdbbb816b2bf22cf6d11ec39d5be9de7b.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitapcmonitor/6210b7d93bf37dfc1f367bb259ea9f09219c269a18e3b51e546f153ecfb9f3e0.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1453164701",
+  "su": "https://github.com/MrWhite2312-IS/VitaPCMonitor",
+  "rp": "https://github.com/MrWhite2312-IS/VitaPCMonitor/releases/tag/v1.3.0-beta.1",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/MrWhite2312-IS/VitaPCMonitor"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/MrWhite2312-IS/VitaPCMonitor/releases/download/v1.3.0-beta.1/VitaMon.vpk",
+      "rec": true
+    }
+  ]
+}

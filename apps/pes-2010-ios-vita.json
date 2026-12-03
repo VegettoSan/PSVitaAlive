@@ -1,0 +1,41 @@
+{
+  "id": "pes-2010-ios-vita",
+  "tid": "PSVPES10I",
+  "n": "PES 2010",
+  "d": "iOS to PSVita Port of PES 2010",
+  "ld": "Native port of PES 2010 (Konami) for PlayStation Vita and PlayStation TV.",
+  "aids": [
+    "metalsyntax"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- Requires setting up ux0:data/pes2010ios/ with decrypted game assets, plus rebase.bin, binds.bin, and controls.txt, then installing pes2010ios.vpk.\n- libshacccg.suprx in ur0:data/ (extract it with ShaRKBR33D (https://github.com/OsirizX/ShaRKBR33D)).\n- Copy the staged data to ux0:data/pes2010ios/, for example with python3 -I tools/deploy_data.py (FTP to VitaShell).\n- This software does NOT contain original game code, binaries, copyrighted graphics, or game assets. The authors do not promote or condone piracy in any way. To play, you must provide your own legally obtained, decrypted copy of the iOS .ipa.\n- Game files are never distributed. You always need your own legally obtained copy of the game.",
+  "st": "Archive",
+  "v": "0.1-preview",
+  "vd": "2026-12-03",
+  "sz": 1968812,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pes-2010-ios-vita/24692e7a3c30c4d988a1815b78c838a01d1c433f6365351cb7196cdadc33b7ad.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pes-2010-ios-vita/2412b9aee40a22b594ac81e2bd6fe976ed8b094638c0a5b3906d7c96c1ec023a.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pes-2010-ios-vita/15c91fa379948f199f7d02c0303354d2430ea9ece41e8047e63a9d25d51ce895.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1481605621",
+  "su": "https://github.com/MetalSyntax/PES-2010-iOS-vita",
+  "rp": "https://github.com/MetalSyntax/PES-2010-iOS-vita/releases/tag/v0.1",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/MetalSyntax/PES-2010-iOS-vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/MetalSyntax/PES-2010-iOS-vita/releases/download/v0.1/pes2010ios.vpk",
+      "rec": true
+    }
+  ]
+}

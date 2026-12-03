@@ -1,0 +1,41 @@
+{
+  "id": "vita-plex",
+  "tid": "VPLEX0001",
+  "n": "VitaPlex",
+  "d": "A native Plex client for PlayStation Vita and beyond.",
+  "ld": "A native Plex client for PlayStation Vita and beyond. Stream movies, TV, music, and live TV from your Plex Media Server directly on your device with full controller and touch support.",
+  "aids": [
+    "breezyslasher"
+  ],
+  "cid": "media",
+  "sids": [
+    "video-player"
+  ],
+  "req": "- PS Vita: Requires HENkaku/Enso",
+  "st": "Archive",
+  "v": "Beta-1.4.2",
+  "vd": "2026-11-28",
+  "sz": 14821449,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-plex/664eec49ce7c8107c2362b61d9e011e168a162b79912fac97221110c220d413d.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-plex/d35de090d37647275daadcfca9d9db4e5d24d31e0d8702902429101099376248.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-plex/a23ee67e4cd94eed2f3a60d9fcc8f1def4a3f915e81bdd63016f572ae5367256.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1128711671",
+  "su": "https://github.com/Breezyslasher/Vita_plex",
+  "rp": "https://github.com/Breezyslasher/Vita_plex/releases/tag/Beta-1.4.2",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/Breezyslasher/Vita_plex"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/Breezyslasher/Vita_plex/releases/download/Beta-1.4.2/VitaPlex.Beta-1.4.2.vpk",
+      "rec": true
+    }
+  ]
+}

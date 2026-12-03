@@ -1,0 +1,42 @@
+{
+  "id": "battleships",
+  "tid": "BTLSHP001",
+  "n": "Battleship",
+  "d": "A dark naval-radar Battleship made for the PCH-1000 OLED (960×544, 60 FPS).",
+  "ld": "A dark naval-radar Battleship made for the PCH-1000 OLED (960×544, 60 FPS). You can play against a Hunt & Target CPU, or against another Vita over Ad-Hoc with no router. Every sound is synthesised in code, so the game needs no audio files.",
+  "aids": [
+    "disp06"
+  ],
+  "cid": "networking",
+  "sids": [
+    "ftp",
+    "server"
+  ],
+  "req": "- no data",
+  "st": "Archive",
+  "v": "v.1.0.0 (pre-release)",
+  "vd": "2026-11-19",
+  "sz": 289687,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/battleships/199dfc106832cef6c57152897698efd409b1ff4cbe1d18a0d1166939b37a56fb.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/battleships/8c05c76b53ce6f4a8abdb8d1821e68f18177ef6a93ec43da979d5bdbf2398a4a.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/battleships/56ffa713736af88d310a35fa129f6982a08616e688d4eb860b6e6d8605b167af.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1463249276",
+  "su": "https://github.com/disp06/battleships",
+  "rp": "https://github.com/disp06/battleships/releases/tag/v.1.0.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/disp06/battleships"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/disp06/battleships/releases/download/v.1.0.0/Battleship.vpk",
+      "rec": true
+    }
+  ]
+}

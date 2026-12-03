@@ -1336,6 +1336,21 @@
     "ic": "https://avatars.githubusercontent.com/u/332337963?v=4"
   },
   {
+    "id": "breezyslasher",
+    "n": "Breezyslasher",
+    "b": "Developer",
+    "av": "https://avatars.githubusercontent.com/u/167659924?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Breezyslasher",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "bren",
     "n": "bren",
     "av": "https://github.com/Brendonm17.png",
@@ -7691,6 +7706,21 @@
     "ic": "https://github.com/aagallag.png"
   },
   {
+    "id": "mrwhite2312-is",
+    "n": "MrWhite2312-IS",
+    "b": "Developer",
+    "av": "https://avatars.githubusercontent.com/u/203027504?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/MrWhite2312-IS",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "mwpenny",
     "n": "mwpenny",
     "av": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png",
@@ -8229,6 +8259,21 @@
       }
     ],
     "ic": "https://github.com/nzp-team.png"
+  },
+  {
+    "id": "ocelot-oss",
+    "n": "ocelot-oss",
+    "b": "Developer",
+    "av": "https://avatars.githubusercontent.com/u/251364763?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/ocelot-oss",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
   },
   {
     "id": "oestriot",
@@ -11024,6 +11069,21 @@
     "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
   },
   {
+    "id": "tutuifc",
+    "n": "TutuiFC",
+    "b": "Developer",
+    "av": "https://avatars.githubusercontent.com/u/106887738?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/TutuiFC",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "twilight-games-studio",
     "n": "Twilight Games Studio",
     "av": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png",
@@ -11441,6 +11501,21 @@
       }
     ],
     "ic": "https://github.com/TheMrIron2.png"
+  },
+  {
+    "id": "watchmakerers",
+    "n": "watchmakerer",
+    "b": "i make ai make stupid shit that comes to my head, \r\nactual programmer from time to time",
+    "av": "https://avatars.githubusercontent.com/u/71794379?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/watchmakerers",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
   },
   {
     "id": "wavy667",

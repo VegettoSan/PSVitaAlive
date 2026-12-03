@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "app_id": "battleships",
+  "candidate_key": "gh:1463249276",
+  "repo": "disp06/battleships",
+  "tag": "v.1.0.0",
+  "sha256": "a17fbeb3968aaf1d8b0ec49fde6f340cc563d9613b432dd399a17095c35b55b9"
+}

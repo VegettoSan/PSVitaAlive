@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "app_id": "tuizavita-3ds-emu",
+  "candidate_key": "gh:1372356361",
+  "repo": "TutuiFC/TuizaVita-3ds-emu",
+  "tag": "v0.3",
+  "sha256": "d66d7e4caabb7459b500323626d929f876b747e27b01bfa432266584bf3856dd"
+}
