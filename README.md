@@ -88,6 +88,8 @@ You do not need to write JSON from scratch. The web tool supports creating an ap
 4. Fork this repository, place the app JSON in `apps/` and any new author JSON in `authors/`. Keep existing IDs stable.
 5. Open a pull request against `main`, explaining what is new or changed and linking the official project/release. GitHub Actions checks eligible changes; maintainer review and approval are still required.
 
+For every Homebrew submission with an installable `.vpk`, mark exactly one primary VPK link as **Recommended** (`recommended: true`, or `rec: true` in compact V2), with type **Download**. Leave all other links unmarked, including alternate language/build VPKs, mirrors, Game Files, Data Files and plugins. Keep all alternatives available for user selection; the recommended flag identifies the default, not the only download. This is submission guidance, not a new validation requirement. For projects without a VPK, no recommended VPK is required.
+
 For the primary VPK link, select **Download** and name it exactly **VPK** if you want the automatic release synchronizer to recognize it. This is recommended, not a validation requirement; other synchronization safeguards still apply.
 
 **[Read the full submission and JSON guide →](apps/README.md)** · [Generator documentation](web/tools/app-generator/README.md) · [Release synchronization rules](docs/AUTOMATIC_RELEASE_CATALOG_SYNC.md)
@@ -153,7 +155,7 @@ External sources are inputs for discovery, enrichment and preservation only; the
 
 Links are grouped according to their purpose: **Download**, **Data Files**, **Game Files**, **Plugin**, **PKG**, **DLC**, **Update**, **Patch**, **Mod**, **Mod Pack**, **Mirror** and informational links such as **Repository**, **Official Website**, **Documentation**, **Issues**, **Community** and **Other**.
 
-Use the generator to enter byte sizes, ZIP extraction paths, optional recommendation flags and plugin-specific fields as appropriate. At most one link should be recommended. For the complete type table and optional fields, see the [technical reference](docs/README_REFERENCE_20261130.md#link-types-website-app-json--client) and [application guide](apps/README.md).
+Use the generator to enter byte sizes, ZIP extraction paths, optional recommendation flags and plugin-specific fields as appropriate. For Homebrew with a VPK, mark only the primary `Download` VPK as recommended; leave other links unmarked. At most one link may be recommended. For the complete type table and optional fields, see the [technical reference](docs/README_REFERENCE_20261130.md#link-types-website-app-json--client) and [application guide](apps/README.md).
 
 ## Recommended setup (real PS Vita)
 

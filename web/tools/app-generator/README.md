@@ -30,7 +30,7 @@ Open [`index.html`](index.html) (GitHub Pages or local). Choose **Create** or **
 - **Plugin** links: `extract_path` (default `ur0:tai/`), `section` (`*main` / `*KERNEL` / `*ALL` / custom / `none`), and `line` (exact config.txt entry to append).
 - **`extract_path`** is shown only for Data Files, Game Files, Mod, Mod Pack, Patch (default `ux0:data/`).
 - **Size:** enter a number + unit (B / KB / MB / GB); JSON stores **integer bytes**.
-- At most one link may be **Recommended**.
+- **Recommended checkbox:** for every Homebrew with an installable `.vpk`, check it on exactly one primary `Download` VPK (the developer's intended default). Leave alternate language/build VPKs, Game Files, Data Files, mirrors, plugins and reference links unchecked; keep those alternatives in the JSON. Compact V2 exports `rec: true` for the selected link (`recommended: true` in the expanded format). This is submission guidance, not a new validation requirement. If the project has no VPK, a recommended VPK is not required. At most one link may be **Recommended**.
 - **Optional pre-release channel:** under Release, check **Follow beta/RC updates immediately** only for projects that intentionally ship beta/RC builds. The generated app JSON contains `"apr": true` in compact V2 (logical `allow_prereleases: true`). Unchecked retains the automatic seven-day/no-stable policy; checked accepts newer beta/RC builds sooner. This does not relax VPK identity, version comparison or backup safety rules.
 
 ## Media

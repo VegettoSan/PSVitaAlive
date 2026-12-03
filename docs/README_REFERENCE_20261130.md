@@ -150,7 +150,7 @@ Every installable or reference URL lives in `links[]` with a `type`. The **websi
 |-------|---------|
 | `size` | Integer **bytes** (app generator can enter B/KB/MB/GB and converts) |
 | `extract_path` | Where the client extracts a ZIP **without** asking (e.g. `ux0:data/`). Used for **Data Files**, **Game Files**, **Mod**, **Mod Pack**, **Patch**. If empty, the client shows the quick-path picker. |
-| `recommended` | At most **one** link per app may be `true` (primary install action). |
+| `recommended` (`rec` in compact V2) | At most **one** link per app may be `true`. For Homebrew submissions with a VPK, mark only the primary `Download` VPK; keep alternate VPKs and Game/Data Files unmarked. This is submission guidance, not a new validation requirement. |
 | `content_id` | Preferred key for commercial PKG license lookup in `catalog_psvita_games.zrifidx`. |
 
 PS Vita commercial entries may include per-SKU language notes and update PKG links from NoPayStation-style data. Homebrew records live under `apps/*.json` (see [`apps/README.md`](../apps/README.md)).
