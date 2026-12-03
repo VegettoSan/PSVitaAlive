@@ -345,6 +345,12 @@ class NewItemsBatchTests(unittest.TestCase):
             with self.assertRaises(Deferred):
                 b.job_path(app_id)
 
+    def test_imgur_direct_artwork_in_automatic_creation(self):
+        spec = {"automatic": True, "repo": "owner/project"}
+        url = "https://i.imgur.com/C6yFEvb.jpeg"
+        self.assertEqual(b.artwork_download_url(url, spec), url)
+        self.assertIsNone(b.artwork_download_url("https://imgur.com/a/C6yFEvb", spec))
+
 
 if __name__ == "__main__":
     unittest.main()
