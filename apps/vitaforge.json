@@ -11,10 +11,10 @@
   "sids": [
     "homebrew-store"
   ],
-  "v": "0.1.16",
-  "vd": "2026-11-30",
+  "v": "0.1.17",
+  "vd": "2026-12-03",
   "req": "Homebrew-enabled PS Vita. No libshacccg.suprx required (precompiled shaders).",
-  "sz": 6948453,
+  "sz": 7170772,
   "st": "Legacy",
   "ic": "https://archive.org/download/psvitaalive-vitaforge/icon0.png",
   "ss": [
@@ -24,7 +24,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-vitaforge/vitaforge%20v0.1.16.vpk",
+      "u": "https://github.com/josephinoo/vitaForge/releases/download/v0.1.17/vitaforge.vpk",
       "rec": true
     },
     {
