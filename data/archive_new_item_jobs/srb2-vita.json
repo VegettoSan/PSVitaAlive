@@ -1,0 +1,50 @@
+{
+  "app_id": "srb2-vita",
+  "identifier": "psvitaalive-srb2-vita",
+  "source_url": "https://github.com/KiddRwxSsj/srb2-vita/releases/download/0.5.1/srb2.vpk",
+  "files": {
+    "srb2-vita v0.5.1-preview.vpk": {
+      "size": 7508011,
+      "md5": "841afbe9e459ea9040cdeb40378402ee",
+      "sha256": "b7de31a8b6a3693cdda141307ddbce302cabbb41d372fd55eb6ec9c590610942"
+    },
+    "icon0.png": {
+      "size": 5461,
+      "md5": "b5491a5bab8f52c56b05505d8028fce9",
+      "sha256": "47f0501b08fd2a91a54a8be03ecf312701bbde1d4d34d653deb906c074c8e31d"
+    },
+    "shot_01.png": {
+      "size": 131877,
+      "md5": "3f94c791ad55209e1695057752aa90c1",
+      "sha256": "35b7419ee15db3520a636a6eab81dc11e13b0ea130b8e12e589c320861544d6c"
+    },
+    "SOURCES.txt": {
+      "size": 640,
+      "md5": "3b9fc1158bb06b3b37479cc1bb606cb7",
+      "sha256": "6f0575bb831f458cc033a5b16cb7ad019f599ae334cddde5188f70364c14de76"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/srb2-vita/47f0501b08fd2a91a54a8be03ecf312701bbde1d4d34d653deb906c074c8e31d.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/srb2-vita/35b7419ee15db3520a636a6eab81dc11e13b0ea130b8e12e589c320861544d6c.png": "shot_01.png"
+  },
+  "attempted": [
+    "srb2-vita v0.5.1-preview.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-03T22:41:05+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "SRBV00001",
+    "name": "Sonic Robo Blast 2",
+    "search_title": "Sonic Robo Blast 2",
+    "version": "0.5.1-preview",
+    "repo": "KiddRwxSsj/srb2-vita",
+    "tag": "0.5.1",
+    "asset": "srb2.vpk",
+    "url": "https://github.com/KiddRwxSsj/srb2-vita/releases/download/0.5.1/srb2.vpk",
+    "size": 7508011,
+    "sha256": "b7de31a8b6a3693cdda141307ddbce302cabbb41d372fd55eb6ec9c590610942",
+    "creator": "KiddRwxSsj"
+  }
+}
