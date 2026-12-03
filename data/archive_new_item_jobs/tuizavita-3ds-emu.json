@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/tuizavita-3ds-emu/32bf1fc7b8265406aa8793e6065e0b333ec6c8bbc61bea48abb9384ea1fceb11.png": "shot_01.png"
   },
   "attempted": [
-    "tuizavita-3ds-emu v0.3-preview.vpk"
+    "tuizavita-3ds-emu v0.3-preview.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-03T20:25:08+00:00",
