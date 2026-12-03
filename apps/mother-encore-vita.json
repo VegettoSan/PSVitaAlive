@@ -32,6 +32,13 @@
       "rec": true
     },
     {
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/psvitaalive-mother-encore-vita/Game%20Files%20for%20PSVA.zip",
+      "sz": 251155491,
+      "xp": "ux0:app/"
+    },
+    {
       "t": "Official Website",
       "n": "Repository",
       "u": "https://github.com/WolffsRoom/MotherEncore-PSVita"
