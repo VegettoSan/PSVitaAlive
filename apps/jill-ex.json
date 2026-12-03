@@ -12,7 +12,7 @@
     "platformer",
     "engine-port"
   ],
-  "req": "- No game data or artwork is shipped on PC (PS4 Icon uses Jill portrait, see DISCLAIMER.txt) - supply your own legally obtained copy of the games (see Legal / trademarks).\n- PS4: download the PKG file and data files zip from Releases, install PKG, put contents of data files into /data/JillEX and put Gamedata folders in there too\n- PSVita: download the vpk and the data zip from Releases, install vpk and put data zip contents into ux0:\\data\\JillEX along with gamedata folders.",
+  "req": "- Install the VPK and the Data Files. This companion ZIP contains the PS Vita settings and profiles for the Jill trilogy only.\n- Copy your own Jill DOS game data to ux0:data/JillEX/jillt/. No original game data is included.\n- For Onesimus, follow the upstream release instructions and provide your own game data.",
   "st": "Archive",
   "v": "1.0",
   "vd": "2026-11-28",
@@ -36,6 +36,16 @@
       "n": "VPK",
       "u": "https://archive.org/download/psvitaalive-jill-ex/jill-ex%20v1.0.vpk",
       "rec": true
+    },
+    {
+      "t": "Data Files",
+      "n": "Data Files",
+      "u": "https://archive.org/download/psvitaalive-jill-ex/Data%20Files%20for%20PSVA.zip",
+      "sz": 27239,
+      "xp": "ux0:data/",
+      "ips": [
+        "JillEX"
+      ]
     }
   ]
 }
