@@ -47736,7 +47736,7 @@
         "sz": 11622749,
         "xp": "ux0:data/",
         "ips": [
-          "uqm/content/packages"
+          "uqm"
         ]
       },
       {
@@ -47746,7 +47746,7 @@
         "sz": 134196332,
         "xp": "ux0:data/",
         "ips": [
-          "uqm/content/addons"
+          "uqm"
         ]
       },
       {
@@ -60904,7 +60904,7 @@
         "sz": 16431971,
         "xp": "ux0:data/",
         "ips": [
-          "openttd/baseset/opengfx"
+          "openttd"
         ]
       },
       {
@@ -60914,7 +60914,7 @@
         "sz": 13164354,
         "xp": "ux0:data/",
         "ips": [
-          "openttd/baseset/opensfx"
+          "openttd"
         ]
       },
       {
