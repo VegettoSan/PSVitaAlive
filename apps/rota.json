@@ -16,9 +16,9 @@
   "v": "dev",
   "vd": "2026-12-02",
   "sz": 1168611,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rota/10891a63a303e3583e4c1c22ee2a44bc260fefa4b37bb271d67c9600624158df.png",
+  "ic": "https://archive.org/download/psvitaalive-rota/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rota/370984120e4759425f8693ef7e55281ffbd440cf2580a637be095dc4cdcf6e53.png"
+    "https://archive.org/download/psvitaalive-rota/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:1481019100",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/ergot-lef/rota/releases/download/dev/rota.vpk",
+      "u": "https://archive.org/download/psvitaalive-rota/rota%20dev--ef260e9aa3c673af240d17a2.vpk",
       "rec": true
     }
   ]
