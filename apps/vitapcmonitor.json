@@ -16,9 +16,9 @@
   "v": "1.3.0-beta.1",
   "vd": "2026-11-10",
   "sz": 98610,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitapcmonitor/3d0f65810ff54eb51d12e90d1fc5c60bdbbb816b2bf22cf6d11ec39d5be9de7b.png",
+  "ic": "https://archive.org/download/psvitaalive-vitapcmonitor/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitapcmonitor/6210b7d93bf37dfc1f367bb259ea9f09219c269a18e3b51e546f153ecfb9f3e0.png"
+    "https://archive.org/download/psvitaalive-vitapcmonitor/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:1453164701",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/MrWhite2312-IS/VitaPCMonitor/releases/download/v1.3.0-beta.1/VitaMon.vpk",
+      "u": "https://archive.org/download/psvitaalive-vitapcmonitor/vitapcmonitor%20v1.3.0-beta.1.vpk",
       "rec": true
     }
   ]
