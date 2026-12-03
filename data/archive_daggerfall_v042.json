@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "app_id": "daggerfall-unity-vita",
+  "version": "0.4.2",
+  "title_id": "DFUV00001",
+  "identifier": "psvitaalive-daggerfall-unity-vita",
+  "created_at": "2026-12-03T18:36:28+00:00",
+  "files": {
+    "https://raw.githubusercontent.com/GalvarinoDev/daggerfall-unity-vita/master/Assets/Resources/DFUIcon.png": {
+      "filename": "media_d353d022c96792857527ac03c204fd6178d65d8cbcbd14dc6e6b975232b95125.png",
+      "info": {
+        "size": 70086,
+        "md5": "c69448cea3375cb5cb01606149e78199",
+        "sha256": "d353d022c96792857527ac03c204fd6178d65d8cbcbd14dc6e6b975232b95125"
+      },
+      "verified": false
+    }
+  },
+  "status": "CREATING"
+}
