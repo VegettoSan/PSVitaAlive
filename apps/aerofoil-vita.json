@@ -32,6 +32,16 @@
       "rec": true
     },
     {
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/psvitaalive-aerofoil-vita/Game%20Files%20for%20PSVA.zip",
+      "sz": 10681691,
+      "xp": "ux0:data/",
+      "ips": [
+        "aerofoil"
+      ]
+    },
+    {
       "t": "Official Website",
       "n": "Release Page",
       "u": "https://github.com/Rinnegatamante/Aerofoil-Vita/releases"

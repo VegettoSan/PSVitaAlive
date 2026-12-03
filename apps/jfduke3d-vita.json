@@ -32,6 +32,20 @@
       "rec": true
     },
     {
+      "t": "Game Files",
+      "n": "Game Files (Duke Nukem 3D Shareware Episode 1)",
+      "u": "https://archive.org/download/psvitaalive-jfduke3d-vita/Game%20Files%20for%20PSVA.zip",
+      "sz": 12836405,
+      "xp": "ux0:data/",
+      "ips": [
+        "jfduke3d/duke/DUKE3D.GRP",
+        "jfduke3d/duke/DUKE.RTS",
+        "jfduke3d/duke/GAME.CON",
+        "jfduke3d/duke/LICENSE.TXT",
+        "jfduke3d/psvitaalive"
+      ]
+    },
+    {
       "t": "Official Website",
       "n": "Official Website",
       "u": "https://www.psx-place.com/threads/release-jfduke3d-vita-port-of-duke-nukem-3d-nam-with-hardware-acceleration-support.34643/"
