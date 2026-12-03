@@ -35,7 +35,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/conociendohokkaido-renpyvita/77f3c330f5dfcb4efc76bb6f07b09048a7edf3a462a24f9cadf54969a65cccd2.png": "shot_02.png"
   },
   "attempted": [
-    "conociendohokkaido-renpyvita RenPy_Vita -pre-release--690a8253e61a79531936537b.vpk"
+    "conociendohokkaido-renpyvita RenPy_Vita -pre-release--690a8253e61a79531936537b.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-03T18:20:01+00:00",
