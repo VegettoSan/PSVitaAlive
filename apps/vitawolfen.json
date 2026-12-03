@@ -29,6 +29,28 @@
       "rec": true
     },
     {
+      "t": "Game Files",
+      "n": "Game Files (Apogee Shareware: Episode 1)",
+      "u": "https://archive.org/download/psvitaalive-vitawolfen/Game%20Files%20for%20PSVA.zip",
+      "sz": 1391229,
+      "xp": "ux0:data/",
+      "ips": [
+        "Wolfenstein 3D/W3DHELP.EXE",
+        "Wolfenstein 3D/WOLF3D.EXE",
+        "Wolfenstein 3D/AUDIOHED.WL1",
+        "Wolfenstein 3D/AUDIOT.WL1",
+        "Wolfenstein 3D/GAMEMAPS.WL1",
+        "Wolfenstein 3D/MAPHEAD.WL1",
+        "Wolfenstein 3D/VGADICT.WL1",
+        "Wolfenstein 3D/VGAGRAPH.WL1",
+        "Wolfenstein 3D/VGAHEAD.WL1",
+        "Wolfenstein 3D/VSWAP.WL1",
+        "Wolfenstein 3D/VENDOR.DOC",
+        "Wolfenstein 3D/ORDER.FRM",
+        "Wolfenstein 3D/psvitaalive"
+      ]
+    },
+    {
       "t": "Official Website",
       "n": "Official Website",
       "u": "https://www.psx-place.com/threads/vitawolfen.31918/"
