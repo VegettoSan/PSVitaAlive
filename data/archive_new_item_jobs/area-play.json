@@ -55,7 +55,7 @@
     "shot_04.png",
     "SOURCES.txt"
   ],
-  "status": "CREATING",
+  "status": "PUBLISHED_VERIFIED",
   "created_at": "2026-12-03T18:04:29+00:00",
   "source_spec": {
     "automatic": true,
@@ -70,5 +70,6 @@
     "size": 5103907,
     "sha256": "be27049314bd6c0e1db219c2386cb3f1821d97adf1d2d3fb08cecf5da1374638",
     "creator": "NexArea"
-  }
+  },
+  "completed_at": "2026-12-03T18:34:21+00:00"
 }

@@ -20,7 +20,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/NexArea-Official/AreaPlay/releases/download/V1.2/AreaPlay.vpk",
+      "u": "https://archive.org/download/psvitaalive-area-play/area-play%20v1.2.vpk",
       "sz": 5103907,
       "rec": true
     },
@@ -35,12 +35,12 @@
       "u": "https://github.com/NexArea-Official/AreaPlay/issues"
     }
   ],
-  "ic": "https://raw.githubusercontent.com/NexArea-Official/AreaPlay/main/vita/sce_sys/icon0.png",
+  "ic": "https://archive.org/download/psvitaalive-area-play/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/NexArea-Official/AreaPlay/main/docs/screenshots/02_accueil.png",
-    "https://raw.githubusercontent.com/NexArea-Official/AreaPlay/main/docs/screenshots/04_carrousel.png",
-    "https://raw.githubusercontent.com/NexArea-Official/AreaPlay/main/docs/screenshots/03_systemes.png",
-    "https://raw.githubusercontent.com/NexArea-Official/AreaPlay/main/docs/screenshots/05_fiche.png"
+    "https://archive.org/download/psvitaalive-area-play/shot_01.png",
+    "https://archive.org/download/psvitaalive-area-play/shot_02.png",
+    "https://archive.org/download/psvitaalive-area-play/shot_03.png",
+    "https://archive.org/download/psvitaalive-area-play/shot_04.png"
   ],
   "rp": "https://github.com/NexArea-Official/AreaPlay/releases/tag/V1.2"
 }
