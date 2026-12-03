@@ -47,7 +47,8 @@
     "https://raw.githubusercontent.com/NexArea-Official/AreaPlay/main/docs/screenshots/05_fiche.png": "shot_04.png"
   },
   "attempted": [
-    "area-play v1.2.vpk"
+    "area-play v1.2.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-03T18:04:29+00:00",
