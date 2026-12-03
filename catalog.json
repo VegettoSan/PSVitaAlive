@@ -391,7 +391,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/MetalSyntax/The-Impossible-Game-vita/releases/download/v1.4.1/theimpossiblegame.vpk",
+        "u": "https://archive.org/download/the-impossible-game-ps-vita-port/the-impossible-game%20v1.4.1.vpk",
         "sz": 1385427,
         "rec": true
       },
@@ -7787,9 +7787,9 @@
     "v": "0.5.1-preview",
     "vd": "2026-11-16",
     "sz": 7508011,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/srb2-vita/47f0501b08fd2a91a54a8be03ecf312701bbde1d4d34d653deb906c074c8e31d.png",
+    "ic": "https://archive.org/download/psvitaalive-srb2-vita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/srb2-vita/35b7419ee15db3520a636a6eab81dc11e13b0ea130b8e12e589c320861544d6c.png"
+      "https://archive.org/download/psvitaalive-srb2-vita/shot_01.png"
     ],
     "sn": "Orbit",
     "si": "gh:1414759889",
@@ -7804,7 +7804,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/KiddRwxSsj/srb2-vita/releases/download/0.5.1/srb2.vpk",
+        "u": "https://archive.org/download/psvitaalive-srb2-vita/srb2-vita%20v0.5.1-preview.vpk",
         "rec": true
       }
     ]
