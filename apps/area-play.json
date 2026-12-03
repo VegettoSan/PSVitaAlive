@@ -1,0 +1,46 @@
+{
+  "id": "area-play",
+  "tid": "ARPL00001",
+  "n": "Area Play",
+  "d": "A new, modern interface for your Vita: PS Vita, PSP, PS1, homebrews, ports and many more systems in one launcher, customized your way.",
+  "ld": "A new, modern interface for your PS Vita. Area Play brings every system together in one launcher: PS Vita, PSP, PS1, homebrews, ports and many more, whichever ones you choose. Covers and backgrounds are downloaded for you.\n\nMake it yours: pick how your library looks (carousel, grid, list or catalogue), and customize themes, colours, wallpapers and your systems to your taste.\n\nArea Play is an app you launch from its bubble, not a LiveArea replacement.\n\n- Retro games launched directly with RetroArch, Emu4Vita++ or standalone emulators (DaedalusX64, Flycast, DSVita, Azahar, EasyRPG).\n- Automatic covers and backgrounds, preferred region, other versions to choose from.\n- Favourites, collections, recently played, instant search, rename games.\n- Saves: copies of PSP, PS1, PS Vita and RetroArch saves, one-press restore, automatic copy after each game.\n- Storage view, quick menu, Wi-Fi transfer from a PC, updates from inside the app.\n- Touch screen and buttons; English and French.\n\nNo games, BIOS or emulators are included.\nDesigned, drawn and tested by its author on a real PS Vita, developed with the help of an AI. Free, noncommercial licence (PolyForm Noncommercial 1.0.0).",
+  "aids": [
+    "nexarea"
+  ],
+  "cid": "utilities",
+  "sids": [
+    "launcher"
+  ],
+  "v": "1.2",
+  "vd": "2026-12-01",
+  "req": "- HENkaku / Enso\n- Wi-Fi for covers and updates (no iTLS-Enso needed: Area Play has its own secure connection)\n- Optional: RetroArch, Emu4Vita++, Adrenaline and the standalone emulators you want to use",
+  "sz": 5103907,
+  "st": "Verified",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/NexArea-Official/AreaPlay/releases/download/V1.2/AreaPlay.vpk",
+      "sz": 5103907,
+      "rec": true
+    },
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/NexArea-Official/AreaPlay"
+    },
+    {
+      "t": "Issues",
+      "n": "Bug reports",
+      "u": "https://github.com/NexArea-Official/AreaPlay/issues"
+    }
+  ],
+  "ic": "https://raw.githubusercontent.com/NexArea-Official/AreaPlay/main/vita/sce_sys/icon0.png",
+  "ss": [
+    "https://raw.githubusercontent.com/NexArea-Official/AreaPlay/main/docs/screenshots/02_accueil.png",
+    "https://raw.githubusercontent.com/NexArea-Official/AreaPlay/main/docs/screenshots/04_carrousel.png",
+    "https://raw.githubusercontent.com/NexArea-Official/AreaPlay/main/docs/screenshots/03_systemes.png",
+    "https://raw.githubusercontent.com/NexArea-Official/AreaPlay/main/docs/screenshots/05_fiche.png"
+  ],
+  "rp": "https://github.com/NexArea-Official/AreaPlay/releases/tag/V1.2"
+}
