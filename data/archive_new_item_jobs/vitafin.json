@@ -35,7 +35,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitafin/6e37f6776e16502905145a199b89d7749493a409787469984c044bad93e05d12.png": "shot_02.png"
   },
   "attempted": [
-    "vitafin v1.0.0-preview.vpk"
+    "vitafin v1.0.0-preview.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-03T18:13:09+00:00",
