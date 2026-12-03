@@ -1,0 +1,56 @@
+{
+  "app_id": "vitafin",
+  "identifier": "psvitaalive-vitafin",
+  "source_url": "https://github.com/watchmakerers/VitaFin/releases/download/v1.0.0/VitaFin.vpk",
+  "files": {
+    "vitafin v1.0.0-preview.vpk": {
+      "size": 2266930,
+      "md5": "3c48d714e50b8802cf31f64a92098bda",
+      "sha256": "76f066c79ab562faa149a58faccdc5e0e652b01016310c27b8b1f49474ae71fc"
+    },
+    "icon0.png": {
+      "size": 2034,
+      "md5": "c4d7aedff7f473aada198f1273363d14",
+      "sha256": "3dbd5f2365c8410231f0e164eae2766da80d885e306a092177aa191876f4968a"
+    },
+    "shot_01.png": {
+      "size": 27805,
+      "md5": "58806dea3f4f74a131d84503cd615e15",
+      "sha256": "3e741fc10c56e9dac3fd461decd55eeac85370c48e149baa36e16d67c0438b31"
+    },
+    "shot_02.png": {
+      "size": 17322,
+      "md5": "25bfa5d41c153fa81ce5311861ac6dda",
+      "sha256": "6e37f6776e16502905145a199b89d7749493a409787469984c044bad93e05d12"
+    },
+    "SOURCES.txt": {
+      "size": 799,
+      "md5": "39c97ea02e8b77b37f29c48f981ae7a4",
+      "sha256": "b40eb676e6dbbf29059c2e6c15bc9d957128ed3ade3129e8fa4b59107483b7e4"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitafin/3dbd5f2365c8410231f0e164eae2766da80d885e306a092177aa191876f4968a.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitafin/3e741fc10c56e9dac3fd461decd55eeac85370c48e149baa36e16d67c0438b31.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitafin/6e37f6776e16502905145a199b89d7749493a409787469984c044bad93e05d12.png": "shot_02.png"
+  },
+  "attempted": [
+    "vitafin v1.0.0-preview.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-03T18:13:09+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "VFIN00001",
+    "name": "VitaFin",
+    "search_title": "VitaFin",
+    "version": "1.0.0-preview",
+    "repo": "watchmakerers/VitaFin",
+    "tag": "v1.0.0",
+    "asset": "VitaFin.vpk",
+    "url": "https://github.com/watchmakerers/VitaFin/releases/download/v1.0.0/VitaFin.vpk",
+    "size": 2266930,
+    "sha256": "76f066c79ab562faa149a58faccdc5e0e652b01016310c27b8b1f49474ae71fc",
+    "creator": "watchmakerer"
+  }
+}
