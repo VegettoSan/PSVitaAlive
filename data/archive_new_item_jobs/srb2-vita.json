@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/srb2-vita/35b7419ee15db3520a636a6eab81dc11e13b0ea130b8e12e589c320861544d6c.png": "shot_01.png"
   },
   "attempted": [
-    "srb2-vita v0.5.1-preview.vpk"
+    "srb2-vita v0.5.1-preview.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-03T22:41:05+00:00",
