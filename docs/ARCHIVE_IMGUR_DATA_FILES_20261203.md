@@ -20,8 +20,12 @@ A separate bounded lane runs after artwork in the existing
 archive-backup-batch workflow, under its shared catalog publisher lock.
 It discovers canonical Data Files links (both schemas), and supports exact
 official GitHub release ZIP assets in existing corroborated owned items.
-It requires the existing preservation policy to permit the app, plus an
-exact asset approval in config/archive_data_files_approved.json:
+It automatically selects external official release ZIP links when the existing
+preservation policy permits the app and the destination is corroborated.
+GitHub release metadata supplies the exact size and SHA-256 when present;
+otherwise the validated download's SHA-256 is pinned before PUT.
+An optional exact asset override in config/archive_data_files_approved.json
+can impose a stricter size and SHA-256:
 
     {
       "schema_version": 1,
@@ -36,10 +40,11 @@ exact asset approval in config/archive_data_files_approved.json:
       }
     }
 
-The file begins empty. Public availability, a Verified badge, or an
-open-source port does not establish redistribution rights over its assets.
-Review each approved source version and bytes; do not include commercial
-game assets without authorization. Game Files, mods, patches, alternate
+An empty override inventory allows automatic selection under the existing
+opt-out policy, as requested by the maintainer. Public availability, a Verified
+badge, or an open-source port does not establish redistribution rights over its
+assets. Explicit exclusions remain authoritative; commercial game assets are
+not authorized merely by a catalog entry. Game Files, mods, patches, alternate
 providers, and legacy top-level data URLs are outside this first phase.
 No changes to current application metadata beyond the verified link URL.
 
@@ -62,11 +67,12 @@ Offline tests:
     python -m unittest discover -s tests -p 'test_archive_data_files.py' -v
 
 Execution is limited to official main with configured Archive.org secrets.
-Use the workflow report data-files.json to review APPROVAL_REQUIRED,
-SOURCE_REVIEW, ITEM_REVIEW, VERIFYING and PUBLISHED_VERIFIED. An empty
-approval inventory means no Data Files uploads or URL replacements.
+Use the workflow report data-files.json to review ALREADY_HOSTED,
+SOURCE_REVIEW, ITEM_REVIEW, VERIFYING and PUBLISHED_VERIFIED.
+Already hosted direct Archive.org links are skipped, not reuploaded;
+ALREADY_HOSTED describes the URL, not a new public checksum verification.
 No production transfer is authorized by a PR; validate the branch first.
 
 ## Explicit Daggerfall v0.4.2 exception
 
-Maintainer requested all seven official language VPKs and the six canonical artwork URLs. `scripts/archive_daggerfall_multilingual.py` now handles only that exact application, Title ID and release. It retains the canonical link names and all other metadata, including the existing third-party Game Files URL. Maximum 600 MiB per VPK; official asset size/digest (when present), bounded ZIP CRC and real SFO Title ID checks precede each upload. All thirteen files must be independently verified before any canonical link is replaced. Checkpoint: `data/archive_daggerfall_v042.json`; an uncertain transfer is not repeated. The existing publisher lock and scheduled preservation workflow resume this work. Future versions require a new review; this does not relax the general unique-VPK rule. The maintainer's request is not a legal determination of rights in third-party assets. The two non-Archive Data Files links in the catalog at this review were official shader ZIPs for Human Resource Machine Vita and 7 Billion Humans Vita; their upstream README distinguishes the ZIP from the separately obtained commercial game, but no explicit redistribution license was established, so the approval inventory remains empty pending review.
+Maintainer requested all seven official language VPKs and the six canonical artwork URLs. `scripts/archive_daggerfall_multilingual.py` now handles only that exact application, Title ID and release. It retains the canonical link names and all other metadata, including the existing third-party Game Files URL. Maximum 600 MiB per VPK; official asset size/digest (when present), bounded ZIP CRC and real SFO Title ID checks precede each upload. All thirteen files must be independently verified before any canonical link is replaced. Checkpoint: `data/archive_daggerfall_v042.json`; an uncertain transfer is not repeated. The existing publisher lock and scheduled preservation workflow resume this work. Future versions require a new review; this does not relax the general unique-VPK rule. The maintainer's request is not a legal determination of rights in third-party assets. The two non-Archive Data Files links in the catalog at this review were official shader ZIPs for Human Resource Machine Vita and 7 Billion Humans Vita; their upstream README distinguishes the ZIP from the separately obtained commercial game, but no explicit redistribution license was established, so no explicit license is asserted. The automatic lane follows the maintainer's existing preservation policy; the ZIPs remain separate from commercial game files and their original links are kept until verification succeeds.
