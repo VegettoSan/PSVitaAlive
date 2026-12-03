@@ -46059,6 +46059,16 @@
         "rec": true
       },
       {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/psvitaalive-pekka-kana-2-vita/Game%20Files%20for%20PSVA.zip",
+        "sz": 33434804,
+        "xp": "ux0:data/",
+        "ips": [
+          "pekka2"
+        ]
+      },
+      {
         "t": "Official Website",
         "n": "Release Page",
         "u": "https://github.com/Rinnegatamante/Pekka-Kana-2-Vita/releases"
