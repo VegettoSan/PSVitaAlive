@@ -16,9 +16,9 @@
   "v": "0.3-preview",
   "vd": "2026-11-21",
   "sz": 10031617,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/tuizavita-3ds-emu/de1a74d84fbcc0eda308006a3dd3b1fe0a17cb8e2e862aac915b507ebe8cef85.png",
+  "ic": "https://archive.org/download/psvitaalive-tuizavita-3ds-emu/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/tuizavita-3ds-emu/32bf1fc7b8265406aa8793e6065e0b333ec6c8bbc61bea48abb9384ea1fceb11.png"
+    "https://archive.org/download/psvitaalive-tuizavita-3ds-emu/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:1372356361",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/TutuiFC/TuizaVita-3ds-emu/releases/download/v0.3/TuizaVita-0.3.vpk",
+      "u": "https://archive.org/download/psvitaalive-tuizavita-3ds-emu/tuizavita-3ds-emu%20v0.3-preview.vpk",
       "rec": true
     }
   ]
