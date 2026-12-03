@@ -2998,7 +2998,7 @@
       },
       {
         "t": "Data Files",
-        "n": "Data Files",
+        "n": "Settings & Profiles",
         "u": "https://archive.org/download/psvitaalive-jill-ex/Data%20Files%20for%20PSVA.zip",
         "sz": 27239,
         "xp": "ux0:data/",
@@ -8508,7 +8508,7 @@
       },
       {
         "t": "Data Files",
-        "n": "Data Files (QuakeSpasm Engine Defaults)",
+        "n": "QuakeSpasm Engine Data",
         "u": "https://archive.org/download/psvitaalive-quakespasmsolitude/Data%20Files%20for%20PSVA.zip",
         "sz": 1150561,
         "xp": "ux0:data/",
@@ -11803,7 +11803,7 @@
       },
       {
         "t": "Data Files",
-        "n": "Data Files (GeneralUser GS Music)",
+        "n": "GeneralUser GS SoundFont",
         "u": "https://archive.org/download/psvitaalive-descent-vita/Data%20Files%20for%20PSVA.zip",
         "sz": 32390945,
         "xp": "ux0:data/",
@@ -24080,7 +24080,7 @@
       },
       {
         "t": "Data Files",
-        "n": "Data Files",
+        "n": "Sample Missions",
         "u": "https://archive.org/download/psvitaalive-sdl-sopwith-vita/Data%20Files%20for%20PSVA.zip",
         "sz": 174064,
         "xp": "ux0:data/",
@@ -27041,7 +27041,7 @@
       },
       {
         "t": "Data Files",
-        "n": "Data Files (Engine Support)",
+        "n": "Engine Support",
         "u": "https://archive.org/download/psvitaalive-serious-sam-tse-vita/Data%20Files%20for%20PSVA.zip",
         "sz": 86615992,
         "xp": "ux0:data/",
@@ -27110,7 +27110,7 @@
       },
       {
         "t": "Data Files",
-        "n": "Data Files (Engine Support)",
+        "n": "Engine Support",
         "u": "https://archive.org/download/psvitaalive-serious-sam-tfe-vita/Data%20Files%20for%20PSVA.zip",
         "sz": 86615001,
         "xp": "ux0:data/",
@@ -33151,7 +33151,7 @@
       },
       {
         "t": "Data Files",
-        "n": "Data Files (OpenArena Vita Modules)",
+        "n": "OpenArena Vita Modules",
         "u": "https://archive.org/download/psvitaalive-vitaquakeiii/Data%20Files%20for%20PSVA.zip",
         "sz": 6381962,
         "xp": "ux0:data/",
@@ -39510,7 +39510,7 @@
       },
       {
         "t": "Data Files",
-        "n": "Data Files (Shaders)",
+        "n": "Shaders",
         "u": "https://github.com/Rinnegatamante/hrm-vita/releases/download/v.1.3.1/datafiles.zip",
         "sz": 5295,
         "xp": "ux0:data/",
@@ -41667,7 +41667,7 @@
       },
       {
         "t": "Data Files",
-        "n": "Data Files (Shaders)",
+        "n": "Shaders",
         "u": "https://github.com/Rinnegatamante/seven-vita/releases/download/v.1.1/datafiles.zip",
         "sz": 5435,
         "xp": "ux0:data/",
@@ -48280,7 +48280,7 @@
       },
       {
         "t": "Data Files",
-        "n": "Data Files",
+        "n": "3DO Voice & Soundtrack",
         "u": "https://archive.org/download/psvitaalive-uqm-vita/Data%20Files%20for%20PSVA.zip",
         "sz": 134196332,
         "xp": "ux0:data/",
@@ -52987,7 +52987,7 @@
       },
       {
         "t": "Data Files",
-        "n": "Data Files",
+        "n": "Configuration",
         "u": "https://archive.org/download/psvitaalive-cannonball/Data%20Files%20for%20PSVA.zip",
         "sz": 13819,
         "xp": "ux0:data/",
@@ -55887,7 +55887,7 @@
       },
       {
         "t": "Data Files",
-        "n": "Data Files (PrBoom+ Runtime)",
+        "n": "PrBoom+ Runtime",
         "u": "https://archive.org/download/psvitaalive-prboom-plus/Data%20Files%20for%20PSVA.zip",
         "sz": 10596332,
         "xp": "ux0:data/",
@@ -56016,7 +56016,7 @@
       },
       {
         "t": "Data Files",
-        "n": "Data Files",
+        "n": "Vita Launcher Resources",
         "u": "https://archive.org/download/psvitaalive-chocolate-doom/Data%20Files%20for%20PSVA.zip",
         "sz": 48823,
         "xp": "ux0:data/",
@@ -61635,7 +61635,7 @@
       },
       {
         "t": "Data Files",
-        "n": "Data Files",
+        "n": "OpenSFX Sound Effects",
         "u": "https://archive.org/download/psvitaalive-openttd/Data%20Files%20for%20PSVA.zip",
         "sz": 13164354,
         "xp": "ux0:data/",
