@@ -44854,6 +44854,27 @@
         "rec": true
       },
       {
+        "t": "Game Files",
+        "n": "Game Files (Apogee Duke Nukem II Shareware)",
+        "u": "https://archive.org/download/psvitaalive-rigelengine-vita/Game%20Files%20for%20PSVA.zip",
+        "sz": 4771324,
+        "xp": "ux0:data/",
+        "ips": [
+          "rigel/NUKEM2.EXE",
+          "rigel/DN2HELP.EXE",
+          "rigel/NUKEM2.CMP",
+          "rigel/NUKEM2.F1",
+          "rigel/NUKEM2.F2",
+          "rigel/NUKEM2.F3",
+          "rigel/NUKEM2.F4",
+          "rigel/NUKEM2.F5",
+          "rigel/VENDOR.DOC",
+          "rigel/ORDER.FRM",
+          "rigel/psvitaalive",
+          "rigel/Original Distribution"
+        ]
+      },
+      {
         "t": "Official Website",
         "n": "Official Website",
         "u": "https://www.psx-place.com/threads/release-rigelengine-vita-enhanced-port-of-duke-nukem-ii-with-mods-support.38444/"
@@ -47606,6 +47627,25 @@
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-rottexpr-vita/rottexpr-vita.vpk",
         "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files (Apogee Shareware: The HUNT Begins)",
+        "u": "https://archive.org/download/psvitaalive-rottexpr-vita/Game%20Files%20for%20PSVA.zip",
+        "sz": 8130427,
+        "xp": "ux0:data/",
+        "ips": [
+          "rottexpr/shareware/DEMO1_3.DMO",
+          "rottexpr/shareware/DEMO2_3.DMO",
+          "rottexpr/shareware/DEMO3_3.DMO",
+          "rottexpr/shareware/DEMO4_3.DMO",
+          "rottexpr/shareware/HUNTBGIN.RTC",
+          "rottexpr/shareware/HUNTBGIN.RTL",
+          "rottexpr/shareware/HUNTBGIN.WAD",
+          "rottexpr/shareware/REMOTE1.RTS",
+          "rottexpr/shareware/VENDOR.DOC",
+          "rottexpr/psvitaalive"
+        ]
       },
       {
         "t": "Official Website",
@@ -59310,6 +59350,28 @@
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-blakestone-vita/BlakeStone.0.5.1.vpk",
         "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files (Apogee: Aliens of Gold Shareware)",
+        "u": "https://archive.org/download/psvitaalive-blakestone-vita/Game%20Files%20for%20PSVA.zip",
+        "sz": 5148911,
+        "xp": "ux0:data/",
+        "ips": [
+          "bstone/AUDIOHED.BS1",
+          "bstone/AUDIOT.BS1",
+          "bstone/VENDOR.DOC",
+          "bstone/IANIM.BS1",
+          "bstone/MAPHEAD.BS1",
+          "bstone/MAPTEMP.BS1",
+          "bstone/SANIM.BS1",
+          "bstone/VGADICT.BS1",
+          "bstone/VGAGRAPH.BS1",
+          "bstone/VGAHEAD.BS1",
+          "bstone/VSWAP.BS1",
+          "bstone/psvitaalive",
+          "bstone/Original Distribution"
+        ]
       },
       {
         "t": "Official Website",
