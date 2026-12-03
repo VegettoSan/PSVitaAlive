@@ -24,6 +24,18 @@
       "title_id": "VTRP00001",
       "sha256": "fad470c9d06a52f0efbec1bc0f463b099cdc30b871d08a14db5b09ab1369360c",
       "md5": "05543cd109e15263499130f76006fbc0"
+    },
+    "brewstorevita": {
+      "version": "1.03",
+      "source_url": "https://github.com/theheroGAC/BrewStoreVita/releases/download/1.03/BrewStoreVita.vpk",
+      "archive_identifier": "psvitaalive-brewstorevita",
+      "filename": "brewstorevita v1.03.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-03T23:15:51+00:00",
+      "size_bytes": 3813368,
+      "title_id": "BREWSVITA",
+      "sha256": "70afe6935e0dba6eb5d024014fd0b00c02d88916fd61db97689905ffd34eb1a0",
+      "md5": "300316c3f55a3a36ab234f88009835f3"
     }
   },
   "superseded": {
