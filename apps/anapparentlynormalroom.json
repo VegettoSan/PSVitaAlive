@@ -16,10 +16,10 @@
   "v": "Beta",
   "vd": "2024-08-13",
   "sz": 81390095,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/anapparentlynormalroom/bb21a06c145afd6a3ee624d0263a30aad989a0fe9a7b42693f8cd806a850bf69.png",
+  "ic": "https://archive.org/download/psvitaalive-anapparentlynormalroom/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/anapparentlynormalroom/2b864b0a69dfe8ef20982d896fb049f08f82dce8fc2ff15a85c1a9a476043a7a.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/anapparentlynormalroom/a3f3714ba9546ca122acbff1f729b69836cafa9352ae38320b99c1636275e07e.png"
+    "https://archive.org/download/psvitaalive-anapparentlynormalroom/shot_01.png",
+    "https://archive.org/download/psvitaalive-anapparentlynormalroom/shot_02.png"
   ],
   "sn": "Orbit",
   "si": "gh:841919290",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/MaloneCZSD/AnApparentlyNormalRoom/releases/download/Beta/AARNB5.vpk",
+      "u": "https://archive.org/download/psvitaalive-anapparentlynormalroom/anapparentlynormalroom%20Beta--703390318bd55aef50b7823d.vpk",
       "rec": true
     }
   ]

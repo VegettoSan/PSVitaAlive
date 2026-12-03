@@ -41,7 +41,7 @@
     "shot_02.png",
     "SOURCES.txt"
   ],
-  "status": "CREATING",
+  "status": "PUBLISHED_VERIFIED",
   "created_at": "2026-12-03T17:12:15+00:00",
   "source_spec": {
     "automatic": true,
@@ -56,5 +56,6 @@
     "size": 81390095,
     "sha256": "d3405d8f94577ae77c503efbe904237ce8e63c928d788cd5d8aaa3549c69b299",
     "creator": "MaloneCZSD"
-  }
+  },
+  "completed_at": "2026-12-03T17:32:55+00:00"
 }
