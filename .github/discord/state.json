@@ -303,6 +303,9 @@
     "AZAHARPSV": {
       "version": "beta-1"
     },
+    "AZHR00001": {
+      "version": "0.3-preview"
+    },
     "BABAISYOU": {
       "version": "v.1.4"
     },
@@ -534,6 +537,9 @@
     "BTHAZARD2": {
       "version": "v.1.1"
     },
+    "BTLSHP001": {
+      "version": "v.1.0.0 (pre-release)"
+    },
     "BTLSHPARN": {
       "version": "v.1.2"
     },
@@ -575,6 +581,9 @@
     },
     "BUNKAI007": {
       "version": "v.1.0"
+    },
+    "BUNKAI008": {
+      "version": "RenPy_Vita (pre-release)"
     },
     "BUNKAI010": {
       "version": "0.05-alpha"
@@ -2493,6 +2502,9 @@
     "PEND00000": {
       "version": "v.2.4"
     },
+    "PES201201": {
+      "version": "0.2.0-preview"
+    },
     "PESV00006": {
       "version": "0.0.6-beta"
     },
@@ -2744,6 +2756,9 @@
     },
     "PSVNOVA02": {
       "version": "1.1"
+    },
+    "PSVPES10I": {
+      "version": "0.1-preview"
     },
     "PSVPES11I": {
       "version": "0.2"
@@ -3849,6 +3864,9 @@
     "VDRP00001": {
       "version": "v.1.0.0"
     },
+    "VFIN00001": {
+      "version": "1.0.0-preview"
+    },
     "VFMF00001": {
       "version": "v.1.0"
     },
@@ -3987,6 +4005,9 @@
     "VITAPONG0": {
       "version": "v.1.10"
     },
+    "VITARD001": {
+      "version": "0.10.0-beta.1"
+    },
     "VITASHELL": {
       "version": "v.2.02"
     },
@@ -4026,6 +4047,9 @@
     "VMIC00001": {
       "version": "1.1"
     },
+    "VMON00001": {
+      "version": "1.3.0-beta.1"
+    },
     "VOID00001": {
       "version": "v.0.1.0"
     },
@@ -4049,6 +4073,9 @@
     },
     "VPKSOURCE": {
       "version": "v.0.95"
+    },
+    "VPLEX0001": {
+      "version": "Beta-1.4.2"
     },
     "VPNT00001": {
       "version": "0.1.0"
