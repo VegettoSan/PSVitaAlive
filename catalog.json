@@ -14,17 +14,17 @@
       "simulation",
       "source-port"
     ],
-    "v": "0.2.0",
+    "v": "0.3.0",
     "vd": "2026-12-03",
     "req": "- PS Vita with HENkaku / Ensō and VitaShell\n- About 5.5 GB free on the memory card\n- CapUnlocker is strongly recommended: it lets the port use the Vita's fourth CPU core.",
-    "sz": 15621827,
+    "sz": 15561208,
     "st": "Verified",
     "l": [
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://archive.org/download/NFSCVita/nfs-carbon%20v0.2.0.vpk",
-        "sz": 15621827,
+        "u": "https://archive.org/download/NFSCVita/nfs-carbon%20v0.3.0.vpk",
+        "sz": 15561208,
         "rec": true
       },
       {
@@ -145,6 +145,46 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-psvitahub/psvitahub%20v1.3.5.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "subahibi-psvita",
+    "tid": "SHBI00001",
+    "n": "Subahibi",
+    "d": "Wonderful Everyday PS Vita fan port",
+    "ld": "PS Vita port of *Wonderful Everyday Down the Rabbit-Hole* using the prebuilt RenPy-Vita 7 runtime. The port includes editable English compatibility sources, Vita UI, controller mappings and LiveArea files.",
+    "aids": [
+      "haskou"
+    ],
+    "cid": "ports",
+    "sids": [
+      "visual-novel"
+    ],
+    "req": "- Create ux0:data/Subahibi/ and copy these files into it:\n- Copy Subahibi.vpk to ux0:data/.\n- Do not place the RPA files inside ux0:app/SHBI00001/; reinstalling the VPK\n- Then copy the approximately 44 MB VPK to ux0:data/ and install it with\n- Copy all three RPA files into ux0:data/Subahibi/ by USB or FTP.\n- Copy Subahibi.vpk to ux0:data/. Do not install it directly from\n- uma0:; first copy it onto ux0: so VitaShell reads and extracts it from\n- Do not copy the RPA files into ux0:app/SHBI00001/game/. That application\n- from ux0:data/Subahibi/, so an update requires installing only the new VPK\n- plus any RPA file whose hash in SHA256SUMS differs from the copy on ux0:.",
+    "st": "Archive",
+    "v": "1.2.0",
+    "vd": "2026-12-03",
+    "sz": 44272547,
+    "ic": "https://archive.org/download/psvitaalive-subahibi-psvita/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-subahibi-psvita/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1335962126",
+    "su": "https://github.com/haskou/subahibi-psvita",
+    "rp": "https://github.com/haskou/subahibi-psvita/releases/tag/v1.1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/haskou/subahibi-psvita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://archive.org/download/psvitaalive-subahibi-psvita/subahibi-psvita%20v1.2.0.vpk",
         "rec": true
       }
     ]
@@ -4488,8 +4528,8 @@
       {
         "t": "Game Files",
         "n": "Game Files",
-        "u": "https://github.com/edgarlugo/stk-code/releases/download/vita-1.0/supertuxkart-data.zip",
-        "sz": 135873387,
+        "u": "https://archive.org/download/psvitaalive-supertuxkart-vita/Game%20Files%20for%20PSVA.zip",
+        "sz": 212571768,
         "xp": "ux0:data/",
         "ips": [
           "supertuxkart"
@@ -14437,46 +14477,6 @@
     "ic": "https://archive.org/download/ssx-2012-ps-vita/icon0.png",
     "ss": [
       "https://archive.org/download/ssx-2012-ps-vita/Shot0.png"
-    ]
-  },
-  {
-    "id": "subahibi-psvita",
-    "tid": "SHBI00001",
-    "n": "Subahibi",
-    "d": "Wonderful Everyday PS Vita fan port",
-    "ld": "PS Vita port of *Wonderful Everyday Down the Rabbit-Hole* using the prebuilt RenPy-Vita 7 runtime. The port includes editable English compatibility sources, Vita UI, controller mappings and LiveArea files.",
-    "aids": [
-      "haskou"
-    ],
-    "cid": "ports",
-    "sids": [
-      "visual-novel"
-    ],
-    "req": "- Create ux0:data/Subahibi/ and copy these files into it:\n- Copy Subahibi.vpk to ux0:data/.\n- Do not place the RPA files inside ux0:app/SHBI00001/; reinstalling the VPK\n- Then copy the approximately 44 MB VPK to ux0:data/ and install it with\n- Copy all three RPA files into ux0:data/Subahibi/ by USB or FTP.\n- Copy Subahibi.vpk to ux0:data/. Do not install it directly from\n- uma0:; first copy it onto ux0: so VitaShell reads and extracts it from\n- Do not copy the RPA files into ux0:app/SHBI00001/game/. That application\n- from ux0:data/Subahibi/, so an update requires installing only the new VPK\n- plus any RPA file whose hash in SHA256SUMS differs from the copy on ux0:.",
-    "st": "Archive",
-    "v": "1.1.0",
-    "vd": "2026-10-22",
-    "sz": 43860330,
-    "ic": "https://archive.org/download/psvitaalive-subahibi-psvita/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-subahibi-psvita/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1335962126",
-    "su": "https://github.com/haskou/subahibi-psvita",
-    "rp": "https://github.com/haskou/subahibi-psvita/releases/tag/v1.1.0",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/haskou/subahibi-psvita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-subahibi-psvita/subahibi-psvita%20v1.1.0.vpk",
-        "rec": true
-      }
     ]
   },
   {
@@ -34046,10 +34046,10 @@
     "v": "Final",
     "vd": "2024-09-01",
     "sz": 47696812,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/scp087bvita/37f266368fbfe4fe72a43c8a5b62cc4adb14e7c6e091218e33c6ba63d91d6962.png",
+    "ic": "https://archive.org/download/psvitaalive-scp087bvita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/scp087bvita/20baa575195384c790535cc133376d3807ce21f668c47db400e0827c3aec1db3.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/scp087bvita/391f68658be2ed6eec140c18dce2808af7e26dee0e5d6dbbf6738ba00260d960.png"
+      "https://archive.org/download/psvitaalive-scp087bvita/shot_01.png",
+      "https://archive.org/download/psvitaalive-scp087bvita/shot_02.png"
     ],
     "sn": "Orbit",
     "si": "gh:850736556",
@@ -34064,7 +34064,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/MaloneCZSD/SCP087BVita/releases/download/Final/SCPBFinal.vpk",
+        "u": "https://archive.org/download/psvitaalive-scp087bvita/scp087bvita%20Final--f4ed8fa656b74c5ddf5a54ec.vpk",
         "rec": true
       }
     ]
