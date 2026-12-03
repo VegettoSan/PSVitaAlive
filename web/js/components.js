@@ -122,6 +122,51 @@ function getCategoryIconFallback(categoryId) {
     );
 }
 
+/**
+ * Additional content available in the catalog, not an installation status.
+ * Match link types (never link names or requirements) and group aliases/mirrors.
+ */
+function getCardContentTypes(item) {
+    const labels = [
+        ["Game Files", ["gamefiles", "gamefile"]],
+        ["Data Files", ["datafiles", "datafile", "data"]],
+        ["DLC", ["dlc", "dlcs"]],
+        ["Updates", ["update", "updates", "patch", "patches"]],
+        ["Mods", ["mod", "mods", "modding", "modpack", "modpacks"]],
+        ["Plugins", ["plugin", "plugins"]]
+    ];
+    const links = item && (item.links ?? item.l);
+    const types = new Set();
+    if (Array.isArray(links)) {
+        for (const link of links) {
+            if (!link || typeof link !== "object") continue;
+            const url = link.url ?? link.u;
+            const type = link.type ?? link.t;
+            if (typeof url !== "string" || !url.trim() || typeof type !== "string") continue;
+            types.add(type.trim().toLowerCase().replace(/[\s_-]+/g, ""));
+        }
+    }
+    return labels.filter(([, aliases]) => aliases.some(alias => types.has(alias)))
+        .map(([label]) => label);
+}
+
+function renderCardContentBadges(item) {
+    const labels = getCardContentTypes(item);
+    if (!labels.length) return null;
+
+    const row = document.createElement("div");
+    row.className = "app-card-content-badges";
+    row.setAttribute("role", "group");
+    row.setAttribute("aria-label", "Additional content available");
+    for (const label of labels) {
+        const badge = document.createElement("span");
+        badge.className = "app-card-content-badge";
+        badge.textContent = label;
+        row.appendChild(badge);
+    }
+    return row;
+}
+
 function renderAppCard(app) {
     const article = document.createElement("article");
     article.className = "app-card";
@@ -283,6 +328,8 @@ function renderAppCard(app) {
     content.appendChild(title);
     content.appendChild(authorsContainer);
     content.appendChild(description);
+    const contentBadges = renderCardContentBadges(app);
+    if (contentBadges) content.appendChild(contentBadges);
     content.appendChild(meta);
 
     article.appendChild(iconContainer);
@@ -410,6 +457,8 @@ function renderOfficialGameCard(game) {
     content.appendChild(top);
     content.appendChild(title);
     content.appendChild(description);
+    const contentBadges = renderCardContentBadges(game);
+    if (contentBadges) content.appendChild(contentBadges);
     content.appendChild(meta);
 
     article.appendChild(coverContainer);

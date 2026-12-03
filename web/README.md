@@ -80,3 +80,19 @@ from GitHub's upstream. To test locally, run:
 ```bash
 node web/tests/catalog-freshness.test.cjs
 ```
+
+## Card content indicators
+
+The shared `renderAppCard` and `renderOfficialGameCard` components in
+`js/components.js` show Game Files, Data Files, DLC, Updates, Mods and Plugins
+only when a corresponding typed link with a nonempty URL exists. The helper
+normalizes case and separators, groups aliases and deduplicates mirrors of
+the same type. The normal V2 decoder expands the compact catalog before
+rendering; the helper also tolerates compact `l/t/u` fields.
+These labels describe catalog availability, not installation state or whether
+a download is required. Ordinary downloads, repositories and untyped links do
+not add a badge. Cards without extra content keep their existing layout.
+The badges wrap on narrow cards and share the existing dark/green palette.
+No generated JSON, client or catalog workflow changes are needed.
+
+Regression test: `node web/tests/card-content-badges.test.cjs`.
