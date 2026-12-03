@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vreed/c7c90e254015e225ab8db5ccd9196a63259c059683889bb9441486ce561c8451.png": "shot_01.png"
   },
   "attempted": [
-    "vreed v0.10.0-beta.1.vpk"
+    "vreed v0.10.0-beta.1.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-03T18:17:03+00:00",
