@@ -1,0 +1,56 @@
+{
+  "app_id": "anapparentlynormalroom",
+  "identifier": "psvitaalive-anapparentlynormalroom",
+  "source_url": "https://github.com/MaloneCZSD/AnApparentlyNormalRoom/releases/download/Beta/AARNB5.vpk",
+  "files": {
+    "anapparentlynormalroom Beta--703390318bd55aef50b7823d.vpk": {
+      "size": 81390095,
+      "md5": "99b72429278d22945fb68876815b5a92",
+      "sha256": "d3405d8f94577ae77c503efbe904237ce8e63c928d788cd5d8aaa3549c69b299"
+    },
+    "icon0.png": {
+      "size": 1463,
+      "md5": "96ec8b79b1744f58437bc4c35eb05633",
+      "sha256": "bb21a06c145afd6a3ee624d0263a30aad989a0fe9a7b42693f8cd806a850bf69"
+    },
+    "shot_01.png": {
+      "size": 37221,
+      "md5": "441d233611d66896e7088e29f33776ff",
+      "sha256": "2b864b0a69dfe8ef20982d896fb049f08f82dce8fc2ff15a85c1a9a476043a7a"
+    },
+    "shot_02.png": {
+      "size": 6173,
+      "md5": "d61def12e72f7e4c42f09417883a4e29",
+      "sha256": "a3f3714ba9546ca122acbff1f729b69836cafa9352ae38320b99c1636275e07e"
+    },
+    "SOURCES.txt": {
+      "size": 889,
+      "md5": "db16183e4792b94f74668388731f74dd",
+      "sha256": "2aee131e62ca1bc414a6b5d277c963bcaad408d7c94038c66187ca1e578cd825"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/anapparentlynormalroom/bb21a06c145afd6a3ee624d0263a30aad989a0fe9a7b42693f8cd806a850bf69.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/anapparentlynormalroom/2b864b0a69dfe8ef20982d896fb049f08f82dce8fc2ff15a85c1a9a476043a7a.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/anapparentlynormalroom/a3f3714ba9546ca122acbff1f729b69836cafa9352ae38320b99c1636275e07e.png": "shot_02.png"
+  },
+  "attempted": [
+    "anapparentlynormalroom Beta--703390318bd55aef50b7823d.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-03T17:12:15+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "AANR54383",
+    "name": "An Apparently Normal Room",
+    "search_title": "An Apparently Normal Room",
+    "version": "Beta",
+    "repo": "MaloneCZSD/AnApparentlyNormalRoom",
+    "tag": "Beta",
+    "asset": "AARNB5.vpk",
+    "url": "https://github.com/MaloneCZSD/AnApparentlyNormalRoom/releases/download/Beta/AARNB5.vpk",
+    "size": 81390095,
+    "sha256": "d3405d8f94577ae77c503efbe904237ce8e63c928d788cd5d8aaa3549c69b299",
+    "creator": "MaloneCZSD"
+  }
+}
