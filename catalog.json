@@ -60789,7 +60789,7 @@
     ],
     "v": "v.0.3",
     "vd": "2019-03-07",
-    "req": "Not specified",
+    "req": "- Required: Install Game Files (OpenGFX and base port data) to ux0:data/openttd/.\n- Optional: Install Data Files for OpenSFX sound effects. No original Transport Tycoon Deluxe files are required.",
     "sz": 3727798,
     "st": "Legacy",
     "ic": "https://archive.org/download/psvitaalive-openttd/icon0.png",
@@ -60806,6 +60806,26 @@
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-openttd/openttd.vpk",
         "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/psvitaalive-openttd/Game%20Files%20for%20PSVA.zip",
+        "sz": 16431971,
+        "xp": "ux0:data/",
+        "ips": [
+          "openttd/baseset/opengfx"
+        ]
+      },
+      {
+        "t": "Data Files",
+        "n": "Data Files",
+        "u": "https://archive.org/download/psvitaalive-openttd/Data%20Files%20for%20PSVA.zip",
+        "sz": 13164354,
+        "xp": "ux0:data/",
+        "ips": [
+          "openttd/baseset/opensfx"
+        ]
       },
       {
         "t": "Official Website",
