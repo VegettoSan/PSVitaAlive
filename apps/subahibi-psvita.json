@@ -13,9 +13,9 @@
   ],
   "req": "- Create ux0:data/Subahibi/ and copy these files into it:\n- Copy Subahibi.vpk to ux0:data/.\n- Do not place the RPA files inside ux0:app/SHBI00001/; reinstalling the VPK\n- Then copy the approximately 44 MB VPK to ux0:data/ and install it with\n- Copy all three RPA files into ux0:data/Subahibi/ by USB or FTP.\n- Copy Subahibi.vpk to ux0:data/. Do not install it directly from\n- uma0:; first copy it onto ux0: so VitaShell reads and extracts it from\n- Do not copy the RPA files into ux0:app/SHBI00001/game/. That application\n- from ux0:data/Subahibi/, so an update requires installing only the new VPK\n- plus any RPA file whose hash in SHA256SUMS differs from the copy on ux0:.",
   "st": "Archive",
-  "v": "1.1.0",
-  "vd": "2026-10-22",
-  "sz": 43860330,
+  "v": "1.2.0",
+  "vd": "2026-12-03",
+  "sz": 44272547,
   "ic": "https://archive.org/download/psvitaalive-subahibi-psvita/icon0.png",
   "ss": [
     "https://archive.org/download/psvitaalive-subahibi-psvita/shot_01.png"
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-subahibi-psvita/subahibi-psvita%20v1.1.0.vpk",
+      "u": "https://github.com/haskou/subahibi-psvita/releases/download/v1.2.0/Subahibi.vpk",
       "rec": true
     }
   ]
