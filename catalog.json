@@ -5168,7 +5168,7 @@
   {
     "id": "azahar-emulator-alpha",
     "tid": "AZAHARPSV",
-    "n": "Azahar Emulator (ALPHA)",
+    "n": "Azahar Vita (Grarak)",
     "d": "3DS Emulator from Ps Vita",
     "ld": "3DS Emulator from Ps Vita",
     "aids": [
@@ -5636,7 +5636,7 @@
   {
     "id": "tuizavita-3ds-emu",
     "tid": "AZHR00001",
-    "n": "Azahar",
+    "n": "TuizaVita 3DS (TutuiFC)",
     "d": "Port de Azahar (emulador 3DS) a PS Vita real",
     "ld": "Port del emulador de Nintendo 3DS Azahar a PS Vita real (ARMv7, Cortex-A9).",
     "aids": [
