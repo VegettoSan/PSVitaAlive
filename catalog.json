@@ -3843,6 +3843,16 @@
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-openrct2vita/openrct2vita%20OpenRCT2Vitav.1.0.3--3f87ce9fd2ac37f6f5283511.vpk",
         "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files (OpenScenarios; Requires RCT2)",
+        "u": "https://archive.org/download/psvitaalive-openrct2vita/Game%20Files%20for%20PSVA.zip",
+        "sz": 787582,
+        "xp": "ux0:data/",
+        "ips": [
+          "OpenRCT2/rct2/Scenarios/PSVitaAlive - OpenScenarios"
+        ]
       }
     ]
   },
@@ -8454,6 +8464,17 @@
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-quakespasmsolitude/quakespasmsolitude%20v0.1.0.vpk",
         "rec": true
+      },
+      {
+        "t": "Data Files",
+        "n": "Data Files (QuakeSpasm Engine Defaults)",
+        "u": "https://archive.org/download/psvitaalive-quakespasmsolitude/Data%20Files%20for%20PSVA.zip",
+        "sz": 1150561,
+        "xp": "ux0:data/",
+        "ips": [
+          "Quakespasm/quakespasm.pak",
+          "Quakespasm/psvitaalive-solitude"
+        ]
       }
     ]
   },
@@ -9775,6 +9796,16 @@
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-fheroes2/fheroes2%20v1.1.18--zip-c5d1669f048e1ac3.vpk",
         "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files English Demo",
+        "u": "https://archive.org/download/psvitaalive-fheroes2/Game%20Files%20for%20PSVA.zip",
+        "sz": 45620097,
+        "xp": "ux0:data/",
+        "ips": [
+          "fheroes2"
+        ]
       }
     ],
     "sn": "NeoVitaDB",
@@ -11728,6 +11759,18 @@
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-descent-vita/descent-vita%20v1.0.3.vpk",
         "rec": true
+      },
+      {
+        "t": "Data Files",
+        "n": "Data Files (GeneralUser GS Music)",
+        "u": "https://archive.org/download/psvitaalive-descent-vita/Data%20Files%20for%20PSVA.zip",
+        "sz": 32390945,
+        "xp": "ux0:data/",
+        "ips": [
+          "descent/music.sf2",
+          "descent/psvitaalive",
+          "descent/psvitaalive-soundfont"
+        ]
       }
     ]
   },
@@ -15219,6 +15262,16 @@
         "n": "VPK",
         "u": "https://downloads.scummvm.org/frs/scummvm/2026.4.0/scummvm-2026.4.0-vita.vpk",
         "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files (Beneath a Steel Sky)",
+        "u": "https://archive.org/download/psvitaalive-scummvm/Game%20Files%20for%20PSVA.zip",
+        "sz": 8849245,
+        "xp": "ux0:data/",
+        "ips": [
+          "scummvm-games/beneath-a-steel-sky"
+        ]
       },
       {
         "t": "Official Website",
@@ -21197,6 +21250,16 @@
         "rec": true
       },
       {
+        "t": "Game Files",
+        "n": "Game Files (Bonus Levels)",
+        "u": "https://archive.org/download/psvitaalive-supertux-classic/Game%20Files%20for%20PSVA.zip",
+        "sz": 130079,
+        "xp": "ux0:data/",
+        "ips": [
+          "supertux/levels/Arvid&Sylvia"
+        ]
+      },
+      {
         "t": "Official Website",
         "n": "Release Page",
         "u": "https://github.com/theheroGAC/SuperTux-PSVITA/releases"
@@ -24254,6 +24317,16 @@
         "rec": true
       },
       {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/psvitaalive-openvitaliero/Game%20Files%20for%20PSVA.zip",
+        "sz": 634957,
+        "xp": "ux0:data/",
+        "ips": [
+          "openliero/TC/openliero"
+        ]
+      },
+      {
         "t": "Official Website",
         "n": "Release Page",
         "u": "https://github.com/Ak1M1223/vitaliero/releases"
@@ -24309,6 +24382,16 @@
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-zgloom-vita/ZGloomCollection.08.2026.vpk",
         "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files (Gloom 3)",
+        "u": "https://archive.org/download/psvitaalive-zgloom-vita/Game%20Files%20for%20PSVA.zip",
+        "sz": 6128713,
+        "xp": "ux0:data/",
+        "ips": [
+          "ZGloom/gloom3"
+        ]
       },
       {
         "t": "Official Website",
@@ -25622,6 +25705,16 @@
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-hex-a-hop-vita/hex-a-hop-vita.vpk",
         "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/psvitaalive-hex-a-hop-vita/Game%20Files%20for%20PSVA.zip",
+        "sz": 10356534,
+        "xp": "ux0:data/",
+        "ips": [
+          "hex-a-hop"
+        ]
       },
       {
         "t": "Official Website",
@@ -32871,6 +32964,42 @@
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-vitaquakeiii/vitaquakeiii.vpk",
         "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files (OpenArena 0.8.8)",
+        "u": "https://archive.org/download/psvitaalive-vitaquakeiii/Game%20Files%20for%20PSVA.zip",
+        "sz": 421665455,
+        "xp": "ux0:data/",
+        "ips": [
+          "openarena/baseoa/pak0.pk3",
+          "openarena/baseoa/pak1-maps.pk3",
+          "openarena/baseoa/pak2-players-mature.pk3",
+          "openarena/baseoa/pak2-players.pk3",
+          "openarena/baseoa/pak4-textures.pk3",
+          "openarena/baseoa/pak5-TA.pk3",
+          "openarena/baseoa/pak6-misc.pk3",
+          "openarena/baseoa/pak6-patch085.pk3",
+          "openarena/baseoa/pak6-patch088.pk3",
+          "openarena/missionpack",
+          "openarena/psvitaalive-notices",
+          "openarena/psvitaalive"
+        ]
+      },
+      {
+        "t": "Data Files",
+        "n": "Data Files (OpenArena Vita Modules)",
+        "u": "https://archive.org/download/psvitaalive-vitaquakeiii/Data%20Files%20for%20PSVA.zip",
+        "sz": 6381962,
+        "xp": "ux0:data/",
+        "ips": [
+          "openarena/baseoa/cgamearm.suprx",
+          "openarena/baseoa/qagamearm.suprx",
+          "openarena/baseoa/uiarm.suprx",
+          "openarena/baseoa/q3config.cfg",
+          "openarena/baseoa/psvitaalive",
+          "openarena/psvitaalive-port-notices"
+        ]
       },
       {
         "t": "Official Website",
