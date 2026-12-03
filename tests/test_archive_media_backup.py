@@ -67,6 +67,21 @@ class MediaBackupTests(unittest.TestCase):
                           "url": "https://archive.org/download/item/game.zip"}]}
         self.assertIsNone(a.resolve_target(app, {})[0])
 
+    def test_imgur_direct_images_only(self):
+        for ext in ("png", "jpg", "jpeg", "webp"):
+            url = "https://i.imgur.com/C6yFEvb." + ext
+            self.assertTrue(a.safe_media_url(url))
+            self.assertEqual(a.catalog_artwork_provider(url), "Imgur")
+        for url in ("https://imgur.com/a/C6yFEvb",
+                    "https://i.imgur.com/C6yFEvb.gif",
+                    "https://i.imgur.com/C6yFEvb.jpeg?x=1",
+                    "https://i.imgur.com.evil.test/C6yFEvb.jpeg",
+                    "https://i.imgur.com:443/C6yFEvb.jpeg",
+                    "https://i.imgur.com@127.0.0.1/C6yFEvb.jpeg",
+                    "https://i.imgur.com/a/C6yFEvb.jpeg",
+                    "http://i.imgur.com/C6yFEvb.jpeg"):
+            self.assertFalse(a.safe_media_url(url))
+
 
 if __name__ == "__main__":
     unittest.main()
