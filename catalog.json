@@ -31912,7 +31912,7 @@
     ],
     "v": "v.1.0",
     "vd": "2025-01-25",
-    "req": "- libshacccg.suprx",
+    "req": "- libshacccg.suprx\n- Install the Game Files before launching; extract the ZIP to ux0:data/ (folder: Bugdom2).",
     "sz": 1754000,
     "st": "Legacy",
     "ic": "https://archive.org/download/psvitaalive-bugdom-2-vita/icon0.png",
@@ -31929,6 +31929,16 @@
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-bugdom-2-vita/bugdom-2-vita.vpk",
         "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/psvitaalive-bugdom-2-vita/Game%20Files%20for%20PSVA.zip",
+        "sz": 187306445,
+        "xp": "ux0:data/",
+        "ips": [
+          "Bugdom2"
+        ]
       },
       {
         "t": "Official Website",
@@ -32537,7 +32547,7 @@
     ],
     "v": "v.1.0",
     "vd": "2024-12-08",
-    "req": "- libshacccg.suprx",
+    "req": "- libshacccg.suprx\n- Install the Game Files before launching; extract the ZIP to ux0:data/ (folder: Nanosaur2).",
     "sz": 1872464,
     "st": "Legacy",
     "ic": "https://archive.org/download/psvitaalive-nanosaur-2-vita/icon0.png",
@@ -32554,6 +32564,16 @@
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-nanosaur-2-vita/nanosaur-2-vita.vpk",
         "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/psvitaalive-nanosaur-2-vita/Game%20Files%20for%20PSVA.zip",
+        "sz": 117345344,
+        "xp": "ux0:data/",
+        "ips": [
+          "Nanosaur2"
+        ]
       },
       {
         "t": "Official Website",
@@ -32693,7 +32713,7 @@
     ],
     "v": "v.1.1",
     "vd": "2024-12-02",
-    "req": "- libshacccg.suprx",
+    "req": "- libshacccg.suprx\n- Install the Game Files before launching; extract the ZIP to ux0:data/ (folder: BillyFrontier).",
     "sz": 1858496,
     "st": "Legacy",
     "ic": "https://archive.org/download/psvitaalive-billy-frontier-vita/icon0.png",
@@ -32710,6 +32730,16 @@
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-billy-frontier-vita/billy-frontier-vita.vpk",
         "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/psvitaalive-billy-frontier-vita/Game%20Files%20for%20PSVA.zip",
+        "sz": 100015429,
+        "xp": "ux0:data/",
+        "ips": [
+          "BillyFrontier"
+        ]
       },
       {
         "t": "Official Website",
@@ -32743,7 +32773,7 @@
     ],
     "v": "v.1.1",
     "vd": "2024-12-01",
-    "req": "- libshacccg.suprx",
+    "req": "- libshacccg.suprx\n- Install the Game Files before launching; extract the ZIP to ux0:data/ (folder: CroMagRally).",
     "sz": 1934958,
     "st": "Legacy",
     "ic": "https://archive.org/download/psvitaalive-cro-mag-rally-vita/icon0.png",
@@ -32760,6 +32790,16 @@
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-cro-mag-rally-vita/cro-mag-rally-vita.vpk",
         "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/psvitaalive-cro-mag-rally-vita/Game%20Files%20for%20PSVA.zip",
+        "sz": 162670856,
+        "xp": "ux0:data/",
+        "ips": [
+          "CroMagRally"
+        ]
       },
       {
         "t": "Official Website",
@@ -41169,7 +41209,7 @@
     ],
     "v": "v.1.0",
     "vd": "2023-03-19",
-    "req": "- libshacccg.suprx",
+    "req": "- libshacccg.suprx\n- Install the Game Files before launching; extract the ZIP to ux0:data/ (folder: Neverball-dev).",
     "sz": 1558495,
     "st": "Legacy",
     "ic": "https://archive.org/download/psvitaalive-neverball-vita/icon0.png",
@@ -41186,6 +41226,16 @@
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-neverball-vita/neverball-vita.vpk",
         "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/psvitaalive-neverball-vita/Game%20Files%20for%20PSVA.zip",
+        "sz": 139659410,
+        "xp": "ux0:data/",
+        "ips": [
+          "Neverball-dev"
+        ]
       },
       {
         "t": "Official Website",
@@ -45077,7 +45127,7 @@
     ],
     "v": "v.1.0",
     "vd": "2022-09-01",
-    "req": "- libshacccg.suprx",
+    "req": "- libshacccg.suprx\n- Install the Game Files before launching; extract the ZIP to ux0:data/ (folder: Neverputt-dev).",
     "sz": 1493107,
     "st": "Legacy",
     "ic": "https://archive.org/download/psvitaalive-neverputt-vita/icon0.png",
@@ -45094,6 +45144,16 @@
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-neverputt-vita/neverputt-vita.vpk",
         "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/psvitaalive-neverputt-vita/Game%20Files%20for%20PSVA.zip",
+        "sz": 43759108,
+        "xp": "ux0:data/",
+        "ips": [
+          "Neverputt-dev"
+        ]
       },
       {
         "t": "Official Website",
@@ -45372,7 +45432,7 @@
     ],
     "v": "v.1.0",
     "vd": "2022-08-17",
-    "req": "- libshacccg.suprx",
+    "req": "- libshacccg.suprx\n- Install the Game Files before launching; extract the ZIP to ux0:data/ (folder: Nanosaur).",
     "sz": 1698368,
     "st": "Legacy",
     "ic": "https://archive.org/download/psvitaalive-nanosaur-vita/icon0.png",
@@ -45389,6 +45449,16 @@
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-nanosaur-vita/nanosaur-vita.vpk",
         "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/psvitaalive-nanosaur-vita/Game%20Files%20for%20PSVA.zip",
+        "sz": 18902979,
+        "xp": "ux0:data/",
+        "ips": [
+          "Nanosaur"
+        ]
       },
       {
         "t": "Official Website",
@@ -52450,7 +52520,7 @@
     ],
     "v": "1.15",
     "vd": "2021-05-22",
-    "req": "- Game Data Files: PC",
+    "req": "- Install the Game Files before launching; extract the ZIP to ux0:data/ (folder: rocksndiamonds).",
     "sz": 2814410,
     "st": "Legacy",
     "ic": "https://archive.org/download/psvitaalive-rocksndiamonds/icon0.png",
@@ -52467,6 +52537,16 @@
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-rocksndiamonds/rocksndiamonds_vita_1.12.vpk",
         "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/psvitaalive-rocksndiamonds/Game%20Files%20for%20PSVA.zip",
+        "sz": 2155017,
+        "xp": "ux0:data/",
+        "ips": [
+          "rocksndiamonds"
+        ]
       },
       {
         "t": "Official Website",
@@ -52505,7 +52585,7 @@
     ],
     "v": "1.15",
     "vd": "2021-05-22",
-    "req": "- Game Data Files: PC",
+    "req": "- Install the Game Files before launching; extract the ZIP to ux0:data/ (folder: mirrormagic).",
     "sz": 2742965,
     "st": "Legacy",
     "ic": "https://archive.org/download/psvitaalive-mirrormagic/icon0.png",
@@ -52522,6 +52602,16 @@
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-mirrormagic/mirrormagic_vita_1.12.vpk",
         "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/psvitaalive-mirrormagic/Game%20Files%20for%20PSVA.zip",
+        "sz": 2227072,
+        "xp": "ux0:data/",
+        "ips": [
+          "mirrormagic"
+        ]
       },
       {
         "t": "Official Website",
@@ -53972,7 +54062,7 @@
     ],
     "v": "v.0.9",
     "vd": "2021-02-15",
-    "req": "- libshacccg.suprx",
+    "req": "- libshacccg.suprx\n- Install the Game Files before launching; extract the ZIP to ux0:data/ (folder: hurrican).",
     "sz": 1999158,
     "st": "Legacy",
     "ic": "https://archive.org/download/psvitaalive-hurrican/icon0.png",
@@ -53989,6 +54079,16 @@
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-hurrican/hurrican.vpk",
         "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/psvitaalive-hurrican/Game%20Files%20for%20PSVA.zip",
+        "sz": 58148680,
+        "xp": "ux0:data/",
+        "ips": [
+          "hurrican"
+        ]
       },
       {
         "t": "Official Website",
