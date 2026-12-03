@@ -18,6 +18,9 @@
     "A3A400001": {
       "version": "v.0.2"
     },
+    "AANR54383": {
+      "version": "Beta"
+    },
     "ABAF00011": {
       "version": "v.1.01"
     },
@@ -1301,6 +1304,9 @@
     },
     "GAUT16912": {
       "version": "v.0.2.1"
+    },
+    "GBAL00001": {
+      "version": "1.9.0"
     },
     "GBLN00001": {
       "version": "1.7.2"
@@ -3042,6 +3048,9 @@
     "ROMM00001": {
       "version": "0.8.1"
     },
+    "ROTA00001": {
+      "version": "dev"
+    },
     "ROTT00001": {
       "version": "v1.0-vita.1"
     },
@@ -3146,6 +3155,9 @@
     },
     "SBFH12345": {
       "version": "v.1.0"
+    },
+    "SCPG12345": {
+      "version": "Final"
     },
     "SCRATEBOX": {
       "version": "v.1.1"
@@ -3893,6 +3905,9 @@
     },
     "VIRC00001": {
       "version": "1.5"
+    },
+    "VISN00001": {
+      "version": "build-13"
     },
     "VITABOOKS": {
       "version": "v.1.0"
