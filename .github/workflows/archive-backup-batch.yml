@@ -19,6 +19,10 @@ on:
       - tests/test_archive_item_creation.py
       - scripts/archive_media_backup.py
       - tests/test_archive_media_backup.py
+      - scripts/archive_data_files.py
+      - tests/test_archive_data_files.py
+      - config/archive_data_files_approved.json
+      - .github/workflows/archive-backup-batch.yml
   # Follow Orbit's normal release-monitor dispatch, but do not write at
   # the same moment as the catalog synchronization: shared lock serializes.
   workflow_run:
@@ -59,7 +63,7 @@ jobs:
       cancel-in-progress: false
       queue: max
     runs-on: ubuntu-latest
-    timeout-minutes: 160
+    timeout-minutes: 180
     steps:
       - name: Checkout canonical sources
         uses: actions/checkout@v4
@@ -75,6 +79,7 @@ jobs:
       - name: Run offline safety tests before any transfer
         run: |
           python -m unittest discover -s tests -p 'test_archive_media_backup.py' -v
+          python -m unittest discover -s tests -p 'test_archive_data_files.py' -v
           python -m unittest discover -s tests -p 'test_archive_item_creation.py' -v
           python -m unittest discover -s tests -p 'test_archive_new_items_batch.py' -v
           python -m unittest discover -s tests -p 'test_archive_backup_batch.py' -v
@@ -134,6 +139,13 @@ jobs:
           IA_SECRET_KEY: ${{ secrets.IA_SECRET_KEY }}
           IA_EXPECTED_UPLOADER: ${{ secrets.IA_EXPECTED_UPLOADER }}
         run: python -m scripts.archive_media_backup --execute --max-images 3
+      - name: Preserve approved Data Files in existing owned items
+        timeout-minutes: 12
+        env:
+          IA_ACCESS_KEY: ${{ secrets.IA_ACCESS_KEY }}
+          IA_SECRET_KEY: ${{ secrets.IA_SECRET_KEY }}
+          IA_EXPECTED_UPLOADER: ${{ secrets.IA_EXPECTED_UPLOADER }}
+        run: python -m scripts.archive_data_files --execute
       - name: Store diagnostic report
         if: always()
         uses: actions/upload-artifact@v4

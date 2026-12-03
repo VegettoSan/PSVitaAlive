@@ -519,6 +519,9 @@ jobs:
           python -m unittest discover -s tests -p 'test_archive_backup_batch.py' -v
           python -m unittest discover -s tests -p 'test_audit_zip_vpks.py' -v
           python -m unittest discover -s tests -p 'test_archive_zip_publication.py' -v
+          python -m unittest discover -s tests -p 'test_archive_media_backup.py' -v
+          python -m unittest discover -s tests -p 'test_archive_data_files.py' -v
+          python -m scripts.archive_data_files
 
       - name: Test safe Archive.org checkpoint recovery (offline)
         if: github.event_name == 'pull_request'

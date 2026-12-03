@@ -1,0 +1,68 @@
+# Imgur and Data Files preservation (2026-12-03)
+
+## Artwork
+The existing media adapter and automatic initial-item artwork resolver now
+recognize exact HTTPS direct images on i.imgur.com: PNG, JPEG/JPG and WebP.
+Album/gallery pages, GIF/video, query strings, ports, other hosts and
+untrusted redirects are rejected. Existing 8 MiB/4096 pixel, real image
+decoder, ownership, checkpoint and public SHA-256 gates remain unchanged.
+This does not authorize redistribution by itself.
+
+Daggerfall Unity Vita has five such JPEG links, but seven language VPKs and
+no unambiguous primary VPK in its current canonical record. The adapter
+alone cannot create an owned destination for that app. Do not choose an
+arbitrary language, infer ownership from its Game Files link, or weaken
+VPK identity rules. Review destination and multilingual preservation
+separately.
+
+## Data Files
+A separate bounded lane runs after artwork in the existing
+archive-backup-batch workflow, under its shared catalog publisher lock.
+It discovers canonical Data Files links (both schemas), and supports exact
+official GitHub release ZIP assets in existing corroborated owned items.
+It requires the existing preservation policy to permit the app, plus an
+exact asset approval in config/archive_data_files_approved.json:
+
+    {
+      "schema_version": 1,
+      "apps": {
+        "app-id": {
+          "https://github.com/owner/repo/releases/download/v1/data.zip": {
+            "size": 123456,
+            "sha256": "<actual 64 lowercase hex characters>",
+            "redistribution_evidence": "<documented license or author permission covering the data>"
+          }
+        }
+      }
+    }
+
+The file begins empty. Public availability, a Verified badge, or an
+open-source port does not establish redistribution rights over its assets.
+Review each approved source version and bytes; do not include commercial
+game assets without authorization. Game Files, mods, patches, alternate
+providers, and legacy top-level data URLs are outside this first phase.
+No changes to current application metadata beyond the verified link URL.
+
+Per run: at most one Data Files transfer/reconciliation; 200 MiB per ZIP,
+2 GiB expanded size, 50,000 entries, CRC check, no extraction or execution.
+Transfer exact bytes, use a content-addressed filename, checkpoint in Git
+before PUT, never repeat uncertain PUT, verify owned manifest MD5/size and
+public SHA-256/size before publication. Keep historical source and hashes in
+data/archive_data_files_jobs.json. Preserve type/name/size, destination
+(xp/extract_path), installed paths (ips/installed_paths), recommended flag,
+version, and other links exactly. Only apps/ is updated; normal validation
+and catalog generation follow.
+
+Preview (read-only apart from local report; no network upload):
+    python -m scripts.archive_data_files
+
+Offline tests:
+    python -m unittest discover -s tests -p 'test_archive_media_backup.py' -v
+    python -m unittest discover -s tests -p 'test_archive_new_items_batch.py' -v
+    python -m unittest discover -s tests -p 'test_archive_data_files.py' -v
+
+Execution is limited to official main with configured Archive.org secrets.
+Use the workflow report data-files.json to review APPROVAL_REQUIRED,
+SOURCE_REVIEW, ITEM_REVIEW, VERIFYING and PUBLISHED_VERIFIED. An empty
+approval inventory means no Data Files uploads or URL replacements.
+No production transfer is authorized by a PR; validate the branch first.
