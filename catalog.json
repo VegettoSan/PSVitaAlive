@@ -80,7 +80,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/MetalSyntax/PES-2011-iOS-vita/releases/download/v0.2/pes2011ios.vpk",
+        "u": "https://archive.org/download/psvitaalive-pes-2011-ios-vita/pes-2011-ios-vita%20v0.2.vpk",
         "rec": true
       },
       {
@@ -144,7 +144,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/gt5juanpiquer-star/PSVitaHub/releases/download/v1.3.5/PSVitaHub.vpk",
+        "u": "https://archive.org/download/psvitaalive-psvitahub/psvitahub%20v1.3.5.vpk",
         "rec": true
       }
     ]
@@ -173,7 +173,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/marcocatena/TheSimsVita-release/releases/download/v1.3/TheSimsVita-v1.3.vpk",
+        "u": "https://archive.org/download/the-sims-ps-vita/the-sims%20v1.3.vpk",
         "sz": 5623324,
         "rec": true
       },
@@ -367,7 +367,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/noxgp/fnaf2_ps_vita/releases/download/v1.0.4/FNaF2_Vita_v1.0.4.vpk",
+        "u": "https://archive.org/download/psvitaalive-fnaf2-ps-vita/fnaf2-ps-vita%20v1.0.4.vpk",
         "rec": true
       }
     ]
@@ -446,7 +446,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/ggdrn/kh-re-coded-vita/releases/download/0.7.1/recoded_v0.7.1.vpk",
+        "u": "https://archive.org/download/kingdom-hearts-recoded-khrc00001/kingdom-hearts-re-coded%20v0.7.1.vpk",
         "sz": 2800074,
         "rec": true
       },
@@ -596,7 +596,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/danos-x5/NFSUG2_VITA/releases/download/v0.9.4/NFSU2VITA.vpk",
+        "u": "https://archive.org/download/NFSUG2_VITA/nfs-underground-2%20v0.9.4.vpk",
         "sz": 12727234,
         "rec": true
       },
@@ -2718,10 +2718,10 @@
     "v": "1.4.0",
     "vd": "2026-11-29",
     "sz": 9722231,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-flash-emulator/b219a8c41ac1dfc2d7752d20ab39c9bd448fdefe988dbb9c22bff0dad70dbfbc.png",
+    "ic": "https://archive.org/download/psvitaalive-vita-flash-emulator/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-flash-emulator/bbd3d486de59a78aee00db09bd4aa0858631807f4dfe170e98ab8d90d6033422.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-flash-emulator/1af966ffa446ecec47966e4ca36b927d809fc1f58d6e2aaacb10c7d2d3b107cd.png"
+      "https://archive.org/download/psvitaalive-vita-flash-emulator/shot_01.png",
+      "https://archive.org/download/psvitaalive-vita-flash-emulator/shot_02.png"
     ],
     "sn": "Orbit",
     "si": "gh:1393744955",
@@ -2736,7 +2736,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/ibrahim-dogan/vita-flash-emulator/releases/download/v1.4.0/rufflevita.vpk",
+        "u": "https://archive.org/download/psvitaalive-vita-flash-emulator/vita-flash-emulator%20v1.4.0.vpk",
         "rec": true
       }
     ]
