@@ -36,6 +36,18 @@
       "title_id": "REGEDIT01",
       "sha256": "8c9b018b4df5f23844025938a0f9de4a4ba28e1de777acdf327cf0aa83d1989f",
       "md5": "7e864e154b263221b798461125b4d8ca"
+    },
+    "kingdom-hearts-re-coded": {
+      "version": "0.7.1",
+      "source_url": "https://github.com/ggdrn/kh-re-coded-vita/releases/download/0.7.1/recoded_v0.7.1.vpk",
+      "archive_identifier": "kingdom-hearts-recoded-khrc00001",
+      "filename": "kingdom-hearts-re-coded v0.7.1.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-03T14:04:07+00:00",
+      "size_bytes": 2800074,
+      "title_id": "KHRC00001",
+      "sha256": "add09b85faa58b35bce64f2aab23c13a4b49b646487deef8caed772a63a83a4c",
+      "md5": "2779e55656ca3e3b4cb00b26e6a289b6"
     }
   },
   "superseded": {
