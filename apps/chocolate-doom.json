@@ -13,7 +13,7 @@
   ],
   "v": "v.3.1",
   "vd": "2020-10-23",
-  "req": "Not specified",
+  "req": "- Game Files contains the free Freedoom Phase 1 and Phase 2 IWADs. Use Data Files for the Vita launcher resources, or provide compatible IWADs separately.",
   "sz": 7221728,
   "st": "Legacy",
   "ic": "https://archive.org/download/psvitaalive-chocolate-doom/icon0.png",
@@ -30,6 +30,26 @@
       "n": "VPK",
       "u": "https://archive.org/download/psvitaalive-chocolate-doom/chocolate-doom.vpk",
       "rec": true
+    },
+    {
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/psvitaalive-chocolate-doom/Game%20Files%20for%20PSVA.zip",
+      "sz": 55844440,
+      "xp": "ux0:data/",
+      "ips": [
+        "chocolate/iwads"
+      ]
+    },
+    {
+      "t": "Data Files",
+      "n": "Data Files",
+      "u": "https://archive.org/download/psvitaalive-chocolate-doom/Data%20Files%20for%20PSVA.zip",
+      "sz": 48823,
+      "xp": "ux0:data/",
+      "ips": [
+        "chocolate/launcher"
+      ]
     },
     {
       "t": "Official Website",
