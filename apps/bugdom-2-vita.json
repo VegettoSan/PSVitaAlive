@@ -13,7 +13,7 @@
   ],
   "v": "v.1.0",
   "vd": "2025-01-25",
-  "req": "- libshacccg.suprx",
+  "req": "- libshacccg.suprx\n- Install the Game Files before launching; extract the ZIP to ux0:data/ (folder: Bugdom2).",
   "sz": 1754000,
   "st": "Legacy",
   "ic": "https://archive.org/download/psvitaalive-bugdom-2-vita/icon0.png",
@@ -30,6 +30,16 @@
       "n": "VPK",
       "u": "https://archive.org/download/psvitaalive-bugdom-2-vita/bugdom-2-vita.vpk",
       "rec": true
+    },
+    {
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/psvitaalive-bugdom-2-vita/Game%20Files%20for%20PSVA.zip",
+      "sz": 187306445,
+      "xp": "ux0:data/",
+      "ips": [
+        "Bugdom2"
+      ]
     },
     {
       "t": "Official Website",

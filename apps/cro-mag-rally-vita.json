@@ -13,7 +13,7 @@
   ],
   "v": "v.1.1",
   "vd": "2024-12-01",
-  "req": "- libshacccg.suprx",
+  "req": "- libshacccg.suprx\n- Install the Game Files before launching; extract the ZIP to ux0:data/ (folder: CroMagRally).",
   "sz": 1934958,
   "st": "Legacy",
   "ic": "https://archive.org/download/psvitaalive-cro-mag-rally-vita/icon0.png",
@@ -30,6 +30,16 @@
       "n": "VPK",
       "u": "https://archive.org/download/psvitaalive-cro-mag-rally-vita/cro-mag-rally-vita.vpk",
       "rec": true
+    },
+    {
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/psvitaalive-cro-mag-rally-vita/Game%20Files%20for%20PSVA.zip",
+      "sz": 162670856,
+      "xp": "ux0:data/",
+      "ips": [
+        "CroMagRally"
+      ]
     },
     {
       "t": "Official Website",

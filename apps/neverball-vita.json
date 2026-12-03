@@ -13,7 +13,7 @@
   ],
   "v": "v.1.0",
   "vd": "2023-03-19",
-  "req": "- libshacccg.suprx",
+  "req": "- libshacccg.suprx\n- Install the Game Files before launching; extract the ZIP to ux0:data/ (folder: Neverball-dev).",
   "sz": 1558495,
   "st": "Legacy",
   "ic": "https://archive.org/download/psvitaalive-neverball-vita/icon0.png",
@@ -30,6 +30,16 @@
       "n": "VPK",
       "u": "https://archive.org/download/psvitaalive-neverball-vita/neverball-vita.vpk",
       "rec": true
+    },
+    {
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/psvitaalive-neverball-vita/Game%20Files%20for%20PSVA.zip",
+      "sz": 139659410,
+      "xp": "ux0:data/",
+      "ips": [
+        "Neverball-dev"
+      ]
     },
     {
       "t": "Official Website",
