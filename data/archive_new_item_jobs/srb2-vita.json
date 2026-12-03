@@ -30,7 +30,8 @@
   },
   "attempted": [
     "srb2-vita v0.5.1-preview.vpk",
-    "icon0.png"
+    "icon0.png",
+    "shot_01.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-03T22:41:05+00:00",
