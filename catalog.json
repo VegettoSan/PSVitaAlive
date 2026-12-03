@@ -14400,6 +14400,29 @@
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-elma-vita/elma-vita%20v1.1.vpk",
         "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files (Shareware 1.11a)",
+        "u": "https://archive.org/download/psvitaalive-elma-vita/Game%20Files%20for%20PSVA.zip",
+        "sz": 3282262,
+        "xp": "ux0:data/",
+        "ips": [
+          "elma/Elma.exe",
+          "elma/Elma.res",
+          "elma/Fax.txt",
+          "elma/File_id.diz",
+          "elma/Lev/Tutor1.lev",
+          "elma/Lev/Tutor2.lev",
+          "elma/Lgr/Default.lgr",
+          "elma/Phone.txt",
+          "elma/Postal.txt",
+          "elma/Readme.txt",
+          "elma/Uninstall.txt",
+          "elma/Vendor.doc",
+          "elma/original-installer/elma111a_share.exe",
+          "elma/psvitaalive"
+        ]
       }
     ]
   },
