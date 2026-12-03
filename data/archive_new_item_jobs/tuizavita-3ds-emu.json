@@ -30,7 +30,8 @@
   },
   "attempted": [
     "tuizavita-3ds-emu v0.3-preview.vpk",
-    "icon0.png"
+    "icon0.png",
+    "shot_01.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-03T20:25:08+00:00",
