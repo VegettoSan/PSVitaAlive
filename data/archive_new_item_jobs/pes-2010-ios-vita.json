@@ -1,0 +1,56 @@
+{
+  "app_id": "pes-2010-ios-vita",
+  "identifier": "psvitaalive-pes-2010-ios-vita",
+  "source_url": "https://github.com/MetalSyntax/PES-2010-iOS-vita/releases/download/v0.1/pes2010ios.vpk",
+  "files": {
+    "pes-2010-ios-vita v0.1-preview.vpk": {
+      "size": 1968812,
+      "md5": "d87cd5b581e34c9637621561454cf2cf",
+      "sha256": "197df507d4860244e6dc5d3aeb5401e4e446015ecd702cbdae6ea2b9e613bdbe"
+    },
+    "icon0.png": {
+      "size": 10397,
+      "md5": "0e55e2c36a0dc4d91b3146d476f5683d",
+      "sha256": "24692e7a3c30c4d988a1815b78c838a01d1c433f6365351cb7196cdadc33b7ad"
+    },
+    "shot_01.png": {
+      "size": 218335,
+      "md5": "adc10f9c938a5b5ae4883b3cd6baeefb",
+      "sha256": "2412b9aee40a22b594ac81e2bd6fe976ed8b094638c0a5b3906d7c96c1ec023a"
+    },
+    "shot_02.png": {
+      "size": 187449,
+      "md5": "ffbcf3f54860d8f5146c6e625cdb2335",
+      "sha256": "15c91fa379948f199f7d02c0303354d2430ea9ece41e8047e63a9d25d51ce895"
+    },
+    "SOURCES.txt": {
+      "size": 850,
+      "md5": "760a567b64d01851a12833385d37fad1",
+      "sha256": "33333ae8ab6fb15f2ea7c3b26f8dd0fb46618690d207f4a5115dba217404b04c"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pes-2010-ios-vita/24692e7a3c30c4d988a1815b78c838a01d1c433f6365351cb7196cdadc33b7ad.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pes-2010-ios-vita/2412b9aee40a22b594ac81e2bd6fe976ed8b094638c0a5b3906d7c96c1ec023a.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pes-2010-ios-vita/15c91fa379948f199f7d02c0303354d2430ea9ece41e8047e63a9d25d51ce895.png": "shot_02.png"
+  },
+  "attempted": [
+    "pes-2010-ios-vita v0.1-preview.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-03T18:22:47+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "PSVPES10I",
+    "name": "PES 2010",
+    "search_title": "PES 2010",
+    "version": "0.1-preview",
+    "repo": "MetalSyntax/PES-2010-iOS-vita",
+    "tag": "v0.1",
+    "asset": "pes2010ios.vpk",
+    "url": "https://github.com/MetalSyntax/PES-2010-iOS-vita/releases/download/v0.1/pes2010ios.vpk",
+    "size": 1968812,
+    "sha256": "197df507d4860244e6dc5d3aeb5401e4e446015ecd702cbdae6ea2b9e613bdbe",
+    "creator": "MetalSyntax"
+  }
+}
