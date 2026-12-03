@@ -28,6 +28,18 @@
       "rec": true
     },
     {
+      "t": "Game Files",
+      "n": "Game Files (Spider Cave)",
+      "u": "https://archive.org/download/psvitaalive-pgba/Game%20Files%20for%20PSVA.zip",
+      "sz": 1051076,
+      "xp": "ux0:data/",
+      "ips": [
+        "pgba/gb/Readme.txt",
+        "pgba/gb/Spider Cave.gb",
+        "pgba/gb/psvitaalive"
+      ]
+    },
+    {
       "t": "Official Website",
       "n": "Release Page",
       "u": "https://github.com/Cpasjuste/pemu/releases"

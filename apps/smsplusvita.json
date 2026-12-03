@@ -32,6 +32,16 @@
       "rec": true
     },
     {
+      "t": "Game Files",
+      "n": "Game Files (Raposa do Sol v0.20)",
+      "u": "https://archive.org/download/psvitaalive-smsplusvita/Game%20Files%20for%20PSVA.zip",
+      "sz": 138514,
+      "xp": "ux0:data/",
+      "ips": [
+        "SMSPlusVITA/PSVA-Raposa-do-Sol"
+      ]
+    },
+    {
       "t": "Official Website",
       "n": "Release Page",
       "u": "https://github.com/frangarcj/SMSplusVITA/releases"

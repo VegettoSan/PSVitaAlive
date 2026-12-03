@@ -33,6 +33,16 @@
       "rec": true
     },
     {
+      "t": "Game Files",
+      "n": "Game Files (Pothole Rush)",
+      "u": "https://archive.org/download/psvitaalive-vicevita/Game%20Files%20for%20PSVA.zip",
+      "sz": 1861248,
+      "xp": "ux0:data/",
+      "ips": [
+        "vicevita/homebrew/PotholeRush-C64-1.0.1"
+      ]
+    },
+    {
       "t": "Official Website",
       "n": "Release Page",
       "u": "https://github.com/ammeir/vicevita/releases"
