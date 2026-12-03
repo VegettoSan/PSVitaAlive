@@ -1,0 +1,56 @@
+{
+  "app_id": "pes-2012-ios-vita",
+  "identifier": "psvitaalive-pes-2012-ios-vita",
+  "source_url": "https://github.com/MetalSyntax/PES-2012-iOS-vita/releases/download/v0.2.0/pes2012ios.vpk",
+  "files": {
+    "pes-2012-ios-vita v0.2.0-preview.vpk": {
+      "size": 1831107,
+      "md5": "199cf9bfa50a25c57061a840084313b6",
+      "sha256": "938527ba415e874ac3fe4919e181a265f39fe72bbf19b1947c421ca883dd4abb"
+    },
+    "icon0.png": {
+      "size": 10364,
+      "md5": "36368b4f8018a6bff3b0687455f99d79",
+      "sha256": "f239f9fc1d7591f41c05e7baf3c3f7b4495a9a97ead3146e47d830bb32dd442b"
+    },
+    "shot_01.png": {
+      "size": 223262,
+      "md5": "14a278300802f9b03b909d557829d2b3",
+      "sha256": "81a08f3d3c5b2ec33dc0edd44cc932c6b96a0efc2dd7c9bd8cb3d28882ca610a"
+    },
+    "shot_02.png": {
+      "size": 190897,
+      "md5": "ea2581abcfe1647a586c1b5bddd685e2",
+      "sha256": "38633ce975493f8c44abaddd87c0638eafe0a5ca2e031cc968f5202d65bdfcd8"
+    },
+    "SOURCES.txt": {
+      "size": 856,
+      "md5": "c92f9cb46a845e2d5c7ca44ef2711d6d",
+      "sha256": "4201e51311274e5f1415fbb1d4252938901e4fa302ddc7a14351ee29e9c8b1e5"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pes-2012-ios-vita/f239f9fc1d7591f41c05e7baf3c3f7b4495a9a97ead3146e47d830bb32dd442b.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pes-2012-ios-vita/81a08f3d3c5b2ec33dc0edd44cc932c6b96a0efc2dd7c9bd8cb3d28882ca610a.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pes-2012-ios-vita/38633ce975493f8c44abaddd87c0638eafe0a5ca2e031cc968f5202d65bdfcd8.png": "shot_02.png"
+  },
+  "attempted": [
+    "pes-2012-ios-vita v0.2.0-preview.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-03T18:25:42+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "PES201201",
+    "name": "PES 2012",
+    "search_title": "PES 2012",
+    "version": "0.2.0-preview",
+    "repo": "MetalSyntax/PES-2012-iOS-vita",
+    "tag": "v0.2.0",
+    "asset": "pes2012ios.vpk",
+    "url": "https://github.com/MetalSyntax/PES-2012-iOS-vita/releases/download/v0.2.0/pes2012ios.vpk",
+    "size": 1831107,
+    "sha256": "938527ba415e874ac3fe4919e181a265f39fe72bbf19b1947c421ca883dd4abb",
+    "creator": "MetalSyntax"
+  }
+}
