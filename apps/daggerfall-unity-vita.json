@@ -27,14 +27,14 @@
       "xp": "ux0:data/",
       "ips": [
         "DaggerfallUnity/ARENA2"
-      ],
-      "rec": true
+      ]
     },
     {
       "t": "Download",
       "n": "Daggerfall Unity - English",
       "u": "https://github.com/GalvarinoDev/daggerfall-unity-vita/releases/download/v0.4.2/DFU-en.vpk",
-      "sz": 516947968
+      "sz": 516947968,
+      "rec": true
     },
     {
       "t": "Download",
