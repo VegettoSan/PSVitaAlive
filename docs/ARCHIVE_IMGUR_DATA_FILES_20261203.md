@@ -81,3 +81,39 @@ Maintainer requested all seven official language VPKs and the six canonical artw
 ### Independent transfer recovery (Imgur HTTP 429)
 
 The Daggerfall worker now treats source-specific download failures and temporarily invisible verified-transfer candidates independently. An Imgur 429 records `imgur_not_before` in the durable job, respects `Retry-After` (seconds or HTTP date) with a minimum 30-minute cooldown, and skips fresh screenshot downloads until that time. Previously attempted images may still be verified against Archive.org. The VPK lane continues during the cooldown, without repeating a checkpointed PUT. Ownership failures, remote checksum conflicts, uncertain PUT results and blocked Git checkpoints still halt the worker. All 13 assets must remain verified before the final atomic canonical publication; no original link is replaced prematurely. The scheduler resumes work on later runs. No proxy or rate-limit bypass is used.
+
+### Modular artwork resolver
+
+Existing-item, initial automatic creation and Daggerfall lanes share resolve_image.
+The default remains the bounded direct download. For an exact app/source URL,
+a reviewed mapping may provide either an immutable GitHub raw image (40-hex
+commit) or a locally supplied original file in preservation/media/<app-id>/.
+The SHA-256 and evidence of identity/authorization are mandatory. Do not map
+unrelated README images to missing original screenshots. An invalid override
+or digest mismatch is a hard source review, not an automatic replacement.
+
+Example config/archive_artwork_sources.json record (illustrative only):
+
+    {
+      "schema_version": 1,
+      "apps": {
+        "app-id": {
+          "https://i.imgur.com/Example.jpeg": {
+            "local": "shot-01.jpg",
+            "sha256": "<actual 64 lowercase hex characters>",
+            "evidence": "<author supplied original or documented identical copy>"
+          }
+        }
+      }
+    }
+
+Use "url" instead of "local" for an immutable reviewed raw GitHub copy.
+Commit the image and mapping together. The existing ownership, real image
+decode, checkpoint and public verification rules still apply. A reviewed
+copy can be used during Imgur cooldown because no request is sent to Imgur.
+The optional repository Actions secret IMGUR_CLIENT_ID enables official
+read-only API metadata resolution for 404/410 only, and only for the same
+image ID and a different direct image URL. It is never forwarded to the
+CDN; 429 is not retried or bypassed. No API credential is required for
+direct or reviewed-source operation. The initial mapping is empty: no
+Daggerfall originals have been recovered or substituted by this change.

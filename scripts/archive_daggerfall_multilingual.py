@@ -24,7 +24,7 @@ from scripts.archive_backup_batch import (
     git_publish, public_url, now_utc,
 )
 from scripts.archive_backup_batch_preview import upload_map
-from scripts.archive_media_backup import LOG, fetch_image, rewrite_media
+from scripts.archive_media_backup import LOG, resolve_image, reviewed_artwork, rewrite_media
 from scripts.catalog_schema_v2 import to_v1
 
 APP = "daggerfall-unity-vita"
@@ -111,7 +111,7 @@ def validate_package(path):
         raise Deferred("SOURCE_REVIEW", "VPK ZIP validation failed") from None
 
 
-def stage(source, folder, app, identifier, policy):
+def stage(source, folder, app, identifier, policy, *, root=ROOT):
     local = folder / "source.tmp"
     if source in VPKS:
         if not source_matches_approved({"app_id": APP, "source_url": source,
@@ -126,7 +126,7 @@ def stage(source, folder, app, identifier, policy):
         validate_package(local)
         info, name = {"size": actual, "md5": md5, "sha256": sha}, VPKS[source]
     else:
-        info, ext = fetch_image(source, local)
+        info, ext = resolve_image(root, APP, source, local)
         name = "media_" + info["sha256"] + ext
     local.rename(folder / name)
     return name, info
@@ -159,7 +159,7 @@ def process_asset(root, path, raw, app, identifier, policy, job, creds, metadata
                 return None
         else:
             try:
-                name, info = stage(source, folder, app, identifier, policy)
+                name, info = stage(source, folder, app, identifier, policy, root=root)
             except Deferred as exc:
                 if exc.status in {"WAITING_SOURCE", "SOURCE_REVIEW", "TOO_LARGE_PENDING"}:
                     return exc
@@ -214,7 +214,7 @@ def rate_limit_deadline(exc, now):
 
 
 def run_assets(job, attempt, checkpoint, *, now=time.time, clock=time.monotonic,
-               budget_seconds=52 * 60):
+               budget_seconds=52 * 60, has_alternative=lambda source: False):
     """A source-specific deferral cannot block other assets or trigger repeat PUT."""
     deadline = clock() + budget_seconds
     files = job["files"]
@@ -226,7 +226,8 @@ def run_assets(job, attempt, checkpoint, *, now=time.time, clock=time.monotonic,
             print("Daggerfall: time budget reached; checkpoint retained", flush=True)
             break
         if (source in SHOTS and source not in files
-                and now() < job.get("imgur_not_before", 0)):
+                and now() < job.get("imgur_not_before", 0)
+                and not has_alternative(source)):
             print("Daggerfall: Imgur cooldown; screenshot deferred", flush=True)
             continue
         exc = attempt(source)
@@ -283,7 +284,8 @@ def main():
     metadata = fresh.metadata(app, {"creator": fresh.author_credit(root, app),
                                     "search_title": app["name"], "repo": REPO})
     run_assets(job, lambda source: process_asset(root, path, raw, app, identifier,
-                   policy, job, creds, metadata, source), lambda: persist(root, job))
+                   policy, job, creds, metadata, source), lambda: persist(root, job),
+               has_alternative=lambda source: reviewed_artwork(root, APP, source) is not None)
     if set(files) != set(ART) | set(VPKS) or not all(r.get("verified") is True for r in files.values()):
         raise Deferred("VERIFYING", "All thirteen files must be verified before publishing")
     if read(path) != raw:

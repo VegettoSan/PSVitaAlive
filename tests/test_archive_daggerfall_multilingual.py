@@ -101,5 +101,14 @@ class DaggerfallMultilingualTests(unittest.TestCase):
             attempt.assert_called_once_with(d.ICON)
 
 
+    def test_reviewed_copy_can_be_used_during_imgur_cooldown(self):
+        job = {"files": {}, "imgur_not_before": 5000}
+        attempt = Mock(return_value=None)
+        d.run_assets(job, attempt, Mock(), now=lambda: 2000, clock=lambda: 0,
+                     has_alternative=lambda source: source == d.SHOTS[1])
+        self.assertEqual([call.args[0] for call in attempt.call_args_list],
+                         [d.ICON, d.SHOTS[1], *d.VPKS])
+
+
 if __name__ == "__main__":
     unittest.main()

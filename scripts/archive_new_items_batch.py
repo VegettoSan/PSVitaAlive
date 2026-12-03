@@ -30,7 +30,7 @@ from scripts.archive_backup_batch import (
     git_publish, load_policy, policy_entry, now_utc, public_url, save_canonical,
 )
 from scripts.archive_backup_batch_preview import catalog_current_asset, upload_map
-from scripts.archive_media_backup import fetch_image, safe_media_url, catalog_artwork_provider, category_fallback_artwork
+from scripts.archive_media_backup import resolve_image, safe_media_url, catalog_artwork_provider, category_fallback_artwork
 from scripts.catalog_schema_v2 import to_v1
 from scripts.sync_release_updates import select_current_download, normalized_repo, app_repositories
 
@@ -265,7 +265,7 @@ def auto_spec(root, app, app_id, counts, job=None):
     return spec
 
 
-def stage(app, item, folder, spec):
+def stage(app, item, folder, spec, *, root=ROOT):
     name = expected_filename(item)
     target = folder / name
     md5, sha = download_source(item, target, max_file=HARD_MAX_FILE)
@@ -295,7 +295,7 @@ def stage(app, item, folder, spec):
         if download_url is None:
             raise Deferred("SOURCE_REVIEW", "Artwork not in reviewed upstream repository")
         local = folder / "artwork.tmp"
-        info, ext = fetch_image(download_url, local)
+        info, ext = resolve_image(root, app['id'], url, local, download_url=download_url)
         if info["sha256"] in by_hash:
             media[url] = by_hash[info["sha256"]]
             local.unlink()
@@ -452,7 +452,7 @@ def run_one(root, app_id, spec, creds, counts):
             initial.resume_owned_item(identifier, creds[2], job)
     with tempfile.TemporaryDirectory(prefix="psva_new_") as td:
         folder = Path(td)
-        staged_files, staged_media = stage(app, item, folder, spec)
+        staged_files, staged_media = stage(app, item, folder, spec, root=root)
         if job:
             if files != staged_files or media != staged_media:
                 raise Deferred("PENDING_MANUAL", "Source bytes changed since checkpoint")
