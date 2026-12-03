@@ -16,10 +16,10 @@
   "v": "RenPy_Vita (pre-release)",
   "vd": "2024-02-22",
   "sz": 18023160,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/conociendohokkaido-renpyvita/c2ac0419dfbb9750f5cd16cb3e4bdf7ca43a7b0eb9fb3482aad04a9ace0bb604.png",
+  "ic": "https://archive.org/download/psvitaalive-conociendohokkaido-renpyvita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/conociendohokkaido-renpyvita/4095e8dd7fee2f6239037c75cb685f0a624bc2fa808a65a70b43747b6a7ae76c.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/conociendohokkaido-renpyvita/77f3c330f5dfcb4efc76bb6f07b09048a7edf3a462a24f9cadf54969a65cccd2.png"
+    "https://archive.org/download/psvitaalive-conociendohokkaido-renpyvita/shot_01.png",
+    "https://archive.org/download/psvitaalive-conociendohokkaido-renpyvita/shot_02.png"
   ],
   "sn": "Orbit",
   "si": "gh:761782200",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/Bunkai9448/ConociendoHokkaido_renpyVita/releases/download/RenPy_Vita/Conociendo.Hokkaido-00.00.vpk",
+      "u": "https://archive.org/download/psvitaalive-conociendohokkaido-renpyvita/conociendohokkaido-renpyvita%20RenPy_Vita%20-pre-release--690a8253e61a79531936537b.vpk",
       "rec": true
     }
   ]
