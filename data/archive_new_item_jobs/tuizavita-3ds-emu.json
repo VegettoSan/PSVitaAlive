@@ -1,0 +1,50 @@
+{
+  "app_id": "tuizavita-3ds-emu",
+  "identifier": "psvitaalive-tuizavita-3ds-emu",
+  "source_url": "https://github.com/TutuiFC/TuizaVita-3ds-emu/releases/download/v0.3/TuizaVita-0.3.vpk",
+  "files": {
+    "tuizavita-3ds-emu v0.3-preview.vpk": {
+      "size": 10031617,
+      "md5": "08ef5c37f278e1690982b4a91fa6bba7",
+      "sha256": "d66d7e4caabb7459b500323626d929f876b747e27b01bfa432266584bf3856dd"
+    },
+    "icon0.png": {
+      "size": 4995,
+      "md5": "1cf4beade85b166ff143dcd6acd528eb",
+      "sha256": "de1a74d84fbcc0eda308006a3dd3b1fe0a17cb8e2e862aac915b507ebe8cef85"
+    },
+    "shot_01.png": {
+      "size": 24314,
+      "md5": "0a10a33814abc7e7cf17677c3c0c53ba",
+      "sha256": "32bf1fc7b8265406aa8793e6065e0b333ec6c8bbc61bea48abb9384ea1fceb11"
+    },
+    "SOURCES.txt": {
+      "size": 679,
+      "md5": "810f472f76ad8efb7379e8695c1d938c",
+      "sha256": "5f7b45d84932e1cc6db4e710dd775f98cb9c9890fba5c14878092d61b57beb9a"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/tuizavita-3ds-emu/de1a74d84fbcc0eda308006a3dd3b1fe0a17cb8e2e862aac915b507ebe8cef85.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/tuizavita-3ds-emu/32bf1fc7b8265406aa8793e6065e0b333ec6c8bbc61bea48abb9384ea1fceb11.png": "shot_01.png"
+  },
+  "attempted": [
+    "tuizavita-3ds-emu v0.3-preview.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-03T20:25:08+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "AZHR00001",
+    "name": "TuizaVita 3DS (TutuiFC)",
+    "search_title": "TuizaVita 3DS (TutuiFC)",
+    "version": "0.3-preview",
+    "repo": "TutuiFC/TuizaVita-3ds-emu",
+    "tag": "v0.3",
+    "asset": "TuizaVita-0.3.vpk",
+    "url": "https://github.com/TutuiFC/TuizaVita-3ds-emu/releases/download/v0.3/TuizaVita-0.3.vpk",
+    "size": 10031617,
+    "sha256": "d66d7e4caabb7459b500323626d929f876b747e27b01bfa432266584bf3856dd",
+    "creator": "TutuiFC"
+  }
+}
