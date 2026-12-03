@@ -1,0 +1,56 @@
+{
+  "app_id": "battleships",
+  "identifier": "psvitaalive-battleships",
+  "source_url": "https://github.com/disp06/battleships/releases/download/v.1.0.0/Battleship.vpk",
+  "files": {
+    "battleships v.1.0.0 -pre-release--45faa52339cbaa3d937fd3c5.vpk": {
+      "size": 289687,
+      "md5": "bc246d8b2b457c742711138df69c6d06",
+      "sha256": "a17fbeb3968aaf1d8b0ec49fde6f340cc563d9613b432dd399a17095c35b55b9"
+    },
+    "icon0.png": {
+      "size": 7486,
+      "md5": "6556d46a6141479fb4eae179d8d23d25",
+      "sha256": "199dfc106832cef6c57152897698efd409b1ff4cbe1d18a0d1166939b37a56fb"
+    },
+    "shot_01.png": {
+      "size": 78795,
+      "md5": "5f55700aa74b71cc73bc5136b3e535b5",
+      "sha256": "8c05c76b53ce6f4a8abdb8d1821e68f18177ef6a93ec43da979d5bdbf2398a4a"
+    },
+    "shot_02.png": {
+      "size": 70719,
+      "md5": "98dfb613f00ee2071d759b1dd977c95b",
+      "sha256": "56ffa713736af88d310a35fa129f6982a08616e688d4eb860b6e6d8605b167af"
+    },
+    "SOURCES.txt": {
+      "size": 805,
+      "md5": "b1818f22cb921e79834baccc9a25ace8",
+      "sha256": "7b241f003029c77eb33dfcf5d812a536d645e689ba90c69559c9452cb9353ed2"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/battleships/199dfc106832cef6c57152897698efd409b1ff4cbe1d18a0d1166939b37a56fb.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/battleships/8c05c76b53ce6f4a8abdb8d1821e68f18177ef6a93ec43da979d5bdbf2398a4a.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/battleships/56ffa713736af88d310a35fa129f6982a08616e688d4eb860b6e6d8605b167af.png": "shot_02.png"
+  },
+  "attempted": [
+    "battleships v.1.0.0 -pre-release--45faa52339cbaa3d937fd3c5.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-03T22:43:00+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "BTLSHP001",
+    "name": "Battleship",
+    "search_title": "Battleship",
+    "version": "v.1.0.0 (pre-release)",
+    "repo": "disp06/battleships",
+    "tag": "v.1.0.0",
+    "asset": "Battleship.vpk",
+    "url": "https://github.com/disp06/battleships/releases/download/v.1.0.0/Battleship.vpk",
+    "size": 289687,
+    "sha256": "a17fbeb3968aaf1d8b0ec49fde6f340cc563d9613b432dd399a17095c35b55b9",
+    "creator": "disp06"
+  }
+}
