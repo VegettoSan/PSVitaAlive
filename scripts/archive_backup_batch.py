@@ -329,7 +329,7 @@ def stream_download(url: str, filename: Path, maximum: int, *, archive: bool = F
             sess.close()
 
 
-def official_asset_metadata(item, *, get=None):
+def official_asset_metadata(item, *, get=None, extension=".vpk"):
     """Resolve the exact canonical release URL to authoritative GitHub bytes.
 
     Catalog size is only an estimate. API errors never authorize a blind PUT.
@@ -341,7 +341,8 @@ def official_asset_metadata(item, *, get=None):
     parts = [unquote(p) for p in u.path.split("/") if p]
     if (not repo or not REPO_PATH.fullmatch(repo) or u.scheme != "https"
             or u.netloc.lower() != "github.com" or len(parts) != 6
-            or parts[2:4] != ["releases", "download"] or not parts[-1].lower().endswith(".vpk")):
+            or extension not in {".vpk", ".zip"}
+            or parts[2:4] != ["releases", "download"] or not parts[-1].lower().endswith(extension)):
         raise Deferred("SOURCE_REVIEW", "No trusted release metadata endpoint")
     headers = {"Accept": "application/vnd.github+json", "User-Agent": "PSVitaAlive-Archive-Batch"}
     token = os.environ.get("GH_TOKEN")
