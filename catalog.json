@@ -5193,16 +5193,6 @@
       },
       {
         "t": "Plugin",
-        "n": "azaharnative.skprx",
-        "u": "https://archive.org/download/azahar-vita-/azaharnative.skprx",
-        "sz": 24269,
-        "xp": "ur0:tai/",
-        "sec": "*KERNEL",
-        "ln": "ur0:tai/azaharnative.skprx",
-        "rq": true
-      },
-      {
-        "t": "Plugin",
         "n": "CapUnlocker 1.4",
         "u": "https://archive.org/download/azahar-vita-/CapUnlocker.skprx",
         "sz": 5222,
