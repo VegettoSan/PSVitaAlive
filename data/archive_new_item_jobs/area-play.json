@@ -1,0 +1,68 @@
+{
+  "app_id": "area-play",
+  "identifier": "psvitaalive-area-play",
+  "source_url": "https://github.com/NexArea-Official/AreaPlay/releases/download/V1.2/AreaPlay.vpk",
+  "files": {
+    "area-play v1.2.vpk": {
+      "size": 5103907,
+      "md5": "ae8f8056790f6c6b71fc204bb1cd039c",
+      "sha256": "be27049314bd6c0e1db219c2386cb3f1821d97adf1d2d3fb08cecf5da1374638"
+    },
+    "icon0.png": {
+      "size": 1638,
+      "md5": "6db17b86a3be9b9a47097d4581d607a6",
+      "sha256": "32abf7bbabff0094575ad9397e0f304c4cf6557ab14d80635ce95f7ecc406d09"
+    },
+    "shot_01.png": {
+      "size": 427124,
+      "md5": "0c963eb0402a95b26568dbbb3675c9e1",
+      "sha256": "a5c06e05bf0c70707d839c6ccdd3a0b588aa8ca2d51ac633d999279b5f963398"
+    },
+    "shot_02.png": {
+      "size": 349355,
+      "md5": "9f7f8ec6851b00201410d36306728bf9",
+      "sha256": "20dda322c436c7a8cf9fff4d53f2fd972456c376a9530f29e11d01f52d51af57"
+    },
+    "shot_03.png": {
+      "size": 307309,
+      "md5": "2963544d59706126d04a4a6ab55f15e8",
+      "sha256": "12338888841cf2905b6bb4a9db9a61b5b89993b1211014ce41a2158ac9c5f137"
+    },
+    "shot_04.png": {
+      "size": 200671,
+      "md5": "ec2793315b6209c8a44fadd14983826c",
+      "sha256": "bfb18bdc74fa1c86b4021b3f68b717cba759607947341ec2a48c7f05ec31c924"
+    },
+    "SOURCES.txt": {
+      "size": 856,
+      "md5": "b961dcb8551f959c9a6a3fbe97673550",
+      "sha256": "fa4f47c9979f69474056ea1fe850fdfe6b51511f4ccb266a58afba7f8a57ba84"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/NexArea-Official/AreaPlay/main/vita/sce_sys/icon0.png": "icon0.png",
+    "https://raw.githubusercontent.com/NexArea-Official/AreaPlay/main/docs/screenshots/02_accueil.png": "shot_01.png",
+    "https://raw.githubusercontent.com/NexArea-Official/AreaPlay/main/docs/screenshots/04_carrousel.png": "shot_02.png",
+    "https://raw.githubusercontent.com/NexArea-Official/AreaPlay/main/docs/screenshots/03_systemes.png": "shot_03.png",
+    "https://raw.githubusercontent.com/NexArea-Official/AreaPlay/main/docs/screenshots/05_fiche.png": "shot_04.png"
+  },
+  "attempted": [
+    "area-play v1.2.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-03T18:04:29+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "ARPL00001",
+    "name": "Area Play",
+    "search_title": "Area Play",
+    "version": "1.2",
+    "repo": "NexArea-Official/AreaPlay",
+    "tag": "V1.2",
+    "asset": "AreaPlay.vpk",
+    "url": "https://github.com/NexArea-Official/AreaPlay/releases/download/V1.2/AreaPlay.vpk",
+    "size": 5103907,
+    "sha256": "be27049314bd6c0e1db219c2386cb3f1821d97adf1d2d3fb08cecf5da1374638",
+    "creator": "NexArea"
+  }
+}
