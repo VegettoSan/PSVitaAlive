@@ -90,7 +90,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/theheroGAC/BrewStoreVita/releases/download/1.03/BrewStoreVita.vpk",
+        "u": "https://archive.org/download/psvitaalive-brewstorevita/brewstorevita%20v1.03.vpk",
         "rec": true
       }
     ]
@@ -29614,6 +29614,16 @@
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-biplanes-revival/biplanes-revival.vpk",
         "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/psvitaalive-biplanes-revival/Game%20Files%20for%20PSVA.zip",
+        "sz": 239256,
+        "xp": "ux0:data/",
+        "ips": [
+          "biplanes_revival"
+        ]
       },
       {
         "t": "Official Website",
