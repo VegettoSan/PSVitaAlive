@@ -1,5 +1,101 @@
 [
   {
+    "id": "vitaforge",
+    "tid": "VITAFORGE",
+    "n": "VitaForge",
+    "d": "Homebrew catalog browser, installer and plugin manager for PS Vita.",
+    "ld": "VitaForge is a native PS Vita application written in Rust with egui, SDL2 and vitaGL. It lets users discover and install homebrew, manage installed applications and updates, and manage taiHEN plugins. It includes search and filters, cached artwork, requirement alerts, installation progress, themes, multilingual navigation, and self-updates. The project is open source under GPL-3.0.",
+    "aids": [
+      "josephinoo"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "homebrew-store"
+    ],
+    "v": "0.1.17",
+    "vd": "2026-12-03",
+    "req": "Homebrew-enabled PS Vita. No libshacccg.suprx required (precompiled shaders).",
+    "sz": 7170772,
+    "st": "Legacy",
+    "ic": "https://archive.org/download/psvitaalive-vitaforge/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-vitaforge/icon0.png"
+    ],
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/josephinoo/vitaForge/releases/download/v0.1.17/vitaforge.vpk",
+        "rec": true
+      },
+      {
+        "t": "Official Website",
+        "n": "Release Page",
+        "u": "https://github.com/josephinoo/vitaForge/releases"
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub Repository",
+        "u": "https://github.com/josephinoo/vitaForge"
+      },
+      {
+        "t": "Official Website",
+        "n": "Official Website",
+        "u": "https://vitaforge.josephinoo.dev"
+      },
+      {
+        "t": "Issues",
+        "n": "Report an Issue",
+        "u": "https://github.com/josephinoo/vitaForge/issues"
+      }
+    ],
+    "sn": "VitaHomebrewDB",
+    "si": "1451",
+    "su": "https://github.com/josephinoo/vitaForge",
+    "rp": "https://github.com/josephinoo/vitaForge/releases",
+    "ua": "2026-08-13T15:34:48.323857+00:00"
+  },
+  {
+    "id": "brewstorevita",
+    "tid": "BREWSVITA",
+    "n": "BrewStore",
+    "d": "A homebrew store front-end for the PlayStation Vita that browses the Brewology catalog directly on the console.",
+    "ld": "A homebrew store front-end for the PlayStation Vita that browses the Brewology catalog directly on the console.",
+    "aids": [
+      "theherogac"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "homebrew-store"
+    ],
+    "req": "- no data",
+    "st": "Archive",
+    "v": "1.03",
+    "vd": "2026-12-03",
+    "sz": 3813368,
+    "ic": "https://archive.org/download/psvitaalive-brewstorevita/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-brewstorevita/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1478153895",
+    "su": "https://github.com/theheroGAC/BrewStoreVita",
+    "rp": "https://github.com/theheroGAC/BrewStoreVita/releases/tag/1.02",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/theheroGAC/BrewStoreVita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/theheroGAC/BrewStoreVita/releases/download/1.03/BrewStoreVita.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "nfs-carbon",
     "tid": "NFSCVITA0",
     "n": "NFS Carbon",
@@ -272,6 +368,55 @@
     ]
   },
   {
+    "id": "the-impossible-game",
+    "tid": "PSVTIG001",
+    "n": "The Impossible Game",
+    "d": "Android to PS Vita port of The Impossible Game originally published by Fluke Games (FlukeDude)",
+    "ld": "The Impossible Game is FlukeDude's rhythm-platformer, originally released for Android as 05133-the-impossible-1.5.2.apk (package com.flukedude.impossiblegame). This port runs the compiled native library (libimpossible.so — a small, self-contained proprietary engine that handles cube physics, collisions, procedural level generation, and rendering) directly on the PS Vita's ARM Cortex-A9 processor, using a dynamic loader (soloader) and an Android environment emulation layer (FalsoJNI). The UI and audio layers, which were Java on Android, have been fully reimplemented natively in C (menu.c, audio.c, texture.c, save.c) for zero-latency input and native performance.\n\n- PsVitaAlive -",
+    "aids": [
+      "metalsyntax"
+    ],
+    "cid": "ports",
+    "sids": [
+      "platformer",
+      "puzzle",
+      "strategy"
+    ],
+    "v": "1.4.1",
+    "vd": "2026-12-03",
+    "req": "- kubridge installed as a kernel plugin (ur0:tai/config.txt under *KERNEL).\n- libshacccg.suprx installed in ur0:data/ (required by vitaGL's fixed-function shader compiler).",
+    "sz": 1385427,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/MetalSyntax/The-Impossible-Game-vita/releases/download/v1.4.1/theimpossiblegame.vpk",
+        "sz": 1385427,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/the-impossible-game-ps-vita-port/Game%20Files.zip",
+        "sz": 1992294,
+        "xp": "ux0:data/",
+        "ips": [
+          "theimpossiblegame"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/MetalSyntax/The-Impossible-Game-vita"
+      }
+    ],
+    "ic": "https://archive.org/download/the-impossible-game-ps-vita-port/icon0.png",
+    "ss": [
+      "https://archive.org/download/the-impossible-game-ps-vita-port/shot0.png"
+    ]
+  },
+  {
     "id": "the-sims",
     "tid": "TSVITA001",
     "n": "The Sims",
@@ -322,6 +467,46 @@
       "https://archive.org/download/the-sims-ps-vita/shot1.jpg",
       "https://archive.org/download/the-sims-ps-vita/shot2.jpg",
       "https://archive.org/download/the-sims-ps-vita/shot3.jpg"
+    ]
+  },
+  {
+    "id": "vitatrophy",
+    "tid": "VTRP00001",
+    "n": "VitaTrophy",
+    "d": "Plugin VitaTrophy",
+    "ld": "Transforme sua experiência no PSVita com um sistema de conquistas que vai muito além dos jogos tradicionais!",
+    "aids": [
+      "mgdldev-droid"
+    ],
+    "cid": "plugins",
+    "sids": [
+      "other"
+    ],
+    "req": "- no data",
+    "st": "Archive",
+    "v": "0.3.0",
+    "vd": "2026-12-03",
+    "sz": 2445339,
+    "ic": "https://archive.org/download/psvitaalive-vitatrophy/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-vitatrophy/icon0.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1475863814",
+    "su": "https://github.com/mgdldev-droid/VitaTrophy",
+    "rp": "https://github.com/mgdldev-droid/VitaTrophy/releases/tag/v0.2.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/mgdldev-droid/VitaTrophy"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
+        "rec": true
+      }
     ]
   },
   {
@@ -1102,46 +1287,6 @@
     "rp": "https://github.com/NexArea-Official/AreaPlay/releases/tag/V1.2"
   },
   {
-    "id": "brewstorevita",
-    "tid": "BREWSVITA",
-    "n": "BrewStore",
-    "d": "A homebrew store front-end for the PlayStation Vita that browses the Brewology catalog directly on the console.",
-    "ld": "A homebrew store front-end for the PlayStation Vita that browses the Brewology catalog directly on the console.",
-    "aids": [
-      "theherogac"
-    ],
-    "cid": "utilities",
-    "sids": [
-      "homebrew-store"
-    ],
-    "req": "- no data",
-    "st": "Archive",
-    "v": "1.02",
-    "vd": "2026-12-01",
-    "sz": 3762684,
-    "ic": "https://archive.org/download/psvitaalive-brewstorevita/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-brewstorevita/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1478153895",
-    "su": "https://github.com/theheroGAC/BrewStoreVita",
-    "rp": "https://github.com/theheroGAC/BrewStoreVita/releases/tag/1.02",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/theheroGAC/BrewStoreVita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-brewstorevita/brewstorevita%20v1.02.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
     "id": "electrobench",
     "tid": "ELEB00002",
     "n": "ElectroBench",
@@ -1361,62 +1506,6 @@
         "rec": true
       }
     ]
-  },
-  {
-    "id": "vitaforge",
-    "tid": "VITAFORGE",
-    "n": "VitaForge",
-    "d": "Homebrew catalog browser, installer and plugin manager for PS Vita.",
-    "ld": "VitaForge is a native PS Vita application written in Rust with egui, SDL2 and vitaGL. It lets users discover and install homebrew, manage installed applications and updates, and manage taiHEN plugins. It includes search and filters, cached artwork, requirement alerts, installation progress, themes, multilingual navigation, and self-updates. The project is open source under GPL-3.0.",
-    "aids": [
-      "josephinoo"
-    ],
-    "cid": "utilities",
-    "sids": [
-      "homebrew-store"
-    ],
-    "v": "0.1.16",
-    "vd": "2026-11-30",
-    "req": "Homebrew-enabled PS Vita. No libshacccg.suprx required (precompiled shaders).",
-    "sz": 6948453,
-    "st": "Legacy",
-    "ic": "https://archive.org/download/psvitaalive-vitaforge/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-vitaforge/icon0.png"
-    ],
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-vitaforge/vitaforge%20v0.1.16.vpk",
-        "rec": true
-      },
-      {
-        "t": "Official Website",
-        "n": "Release Page",
-        "u": "https://github.com/josephinoo/vitaForge/releases"
-      },
-      {
-        "t": "Repository",
-        "n": "GitHub Repository",
-        "u": "https://github.com/josephinoo/vitaForge"
-      },
-      {
-        "t": "Official Website",
-        "n": "Official Website",
-        "u": "https://vitaforge.josephinoo.dev"
-      },
-      {
-        "t": "Issues",
-        "n": "Report an Issue",
-        "u": "https://github.com/josephinoo/vitaForge/issues"
-      }
-    ],
-    "sn": "VitaHomebrewDB",
-    "si": "1451",
-    "su": "https://github.com/josephinoo/vitaForge",
-    "rp": "https://github.com/josephinoo/vitaForge/releases",
-    "ua": "2026-08-13T15:34:48.323857+00:00"
   },
   {
     "id": "block-breaker-deluxe-2-ios-vita",
@@ -3622,46 +3711,6 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-vita-plex/vita-plex%20Beta-1.4.2--6771d8a990dcad1fc66aea3b.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
-    "id": "vitatrophy",
-    "tid": "VTRP00001",
-    "n": "VitaTrophy",
-    "d": "Plugin VitaTrophy",
-    "ld": "Transforme sua experiência no PSVita com um sistema de conquistas que vai muito além dos jogos tradicionais!",
-    "aids": [
-      "mgdldev-droid"
-    ],
-    "cid": "plugins",
-    "sids": [
-      "other"
-    ],
-    "req": "- no data",
-    "st": "Archive",
-    "v": "0.2.0",
-    "vd": "2026-11-28",
-    "sz": 2221896,
-    "ic": "https://archive.org/download/psvitaalive-vitatrophy/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-vitatrophy/icon0.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1475863814",
-    "su": "https://github.com/mgdldev-droid/VitaTrophy",
-    "rp": "https://github.com/mgdldev-droid/VitaTrophy/releases/tag/v0.2.0",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/mgdldev-droid/VitaTrophy"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-vitatrophy/vitatrophy%20v0.2.0.vpk",
         "rec": true
       }
     ]
@@ -11500,55 +11549,6 @@
         "u": "https://archive.org/download/psvitaalive-riptide-gp-vita/riptide-gp-vita%20v1.0.3.vpk",
         "rec": true
       }
-    ]
-  },
-  {
-    "id": "the-impossible-game",
-    "tid": "PSVTIG001",
-    "n": "The Impossible Game",
-    "d": "Android to PS Vita port of The Impossible Game originally published by Fluke Games (FlukeDude)",
-    "ld": "The Impossible Game is FlukeDude's rhythm-platformer, originally released for Android as 05133-the-impossible-1.5.2.apk (package com.flukedude.impossiblegame). This port runs the compiled native library (libimpossible.so — a small, self-contained proprietary engine that handles cube physics, collisions, procedural level generation, and rendering) directly on the PS Vita's ARM Cortex-A9 processor, using a dynamic loader (soloader) and an Android environment emulation layer (FalsoJNI). The UI and audio layers, which were Java on Android, have been fully reimplemented natively in C (menu.c, audio.c, texture.c, save.c) for zero-latency input and native performance.\n\n- PsVitaAlive -",
-    "aids": [
-      "metalsyntax"
-    ],
-    "cid": "ports",
-    "sids": [
-      "platformer",
-      "puzzle",
-      "strategy"
-    ],
-    "v": "1.3.1",
-    "vd": "2026-11-05",
-    "req": "- kubridge installed as a kernel plugin (ur0:tai/config.txt under *KERNEL).\n- libshacccg.suprx installed in ur0:data/ (required by vitaGL's fixed-function shader compiler).",
-    "sz": 954266,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/the-impossible-game-ps-vita-port/theimpossiblegame%20v1.3.1.vpk",
-        "sz": 954266,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/the-impossible-game-ps-vita-port/Game%20Files.zip",
-        "sz": 1992294,
-        "xp": "ux0:data/",
-        "ips": [
-          "theimpossiblegame"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/MetalSyntax/The-Impossible-Game-vita"
-      }
-    ],
-    "ic": "https://archive.org/download/the-impossible-game-ps-vita-port/icon0.png",
-    "ss": [
-      "https://archive.org/download/the-impossible-game-ps-vita-port/shot0.png"
     ]
   },
   {
