@@ -31600,6 +31600,16 @@
         "rec": true
       },
       {
+        "t": "Game Files",
+        "n": "Game Files (µCity, Game Boy Color)",
+        "u": "https://archive.org/download/psvitaalive-mgba/Game%20Files%20for%20PSVA.zip",
+        "sz": 1201647,
+        "xp": "ux0:data/",
+        "ips": [
+          "mgba-homebrew/ucity"
+        ]
+      },
+      {
         "t": "Official Website",
         "n": "Official Website",
         "u": "https://mgba.io/"
@@ -32223,6 +32233,16 @@
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-vitaquake/vitaquake.vpk",
         "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files (LibreQuake freepak)",
+        "u": "https://archive.org/download/psvitaalive-vitaquake/Game%20Files%20for%20PSVA.zip",
+        "sz": 37610263,
+        "xp": "ux0:data/",
+        "ips": [
+          "Quake/id1"
+        ]
       },
       {
         "t": "Official Website",
@@ -39024,6 +39044,13 @@
         "rec": true
       },
       {
+        "t": "Game Files",
+        "n": "Game Files (CCLP5)",
+        "u": "https://archive.org/download/psvitaalive-tile-world-vita/Game%20Files%20for%20PSVA.zip",
+        "sz": 262573,
+        "xp": "ux0:app/"
+      },
+      {
         "t": "Official Website",
         "n": "Release Page",
         "u": "https://github.com/koolaidxk1d/tworld-vita/releases/tag/1.0.0"
@@ -40991,6 +41018,30 @@
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-ufoai-vita/ufoai-vita.vpk",
         "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/psvitaalive-ufoai-vita/Game%20Files%20for%20PSVA.zip",
+        "sz": 1324032461,
+        "xp": "ux0:data/",
+        "ips": [
+          "ufoai/base/0base.pk3",
+          "ufoai/base/0maps.pk3",
+          "ufoai/base/0materials.pk3",
+          "ufoai/base/0media.pk3",
+          "ufoai/base/0models.pk3",
+          "ufoai/base/0music.pk3",
+          "ufoai/base/0pics.pk3",
+          "ufoai/base/0shaders.pk3",
+          "ufoai/base/0snd.pk3",
+          "ufoai/base/0textures.pk3",
+          "ufoai/base/0ufos.pk3",
+          "ufoai/base/0videos.pk3",
+          "ufoai/base/i18n",
+          "ufoai/psvitaalive-licenses",
+          "ufoai/psvitaalive"
+        ]
       },
       {
         "t": "Official Website",
@@ -45658,6 +45709,16 @@
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-wargus/wargus.vpk",
         "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files (Front Lines Scenarios)",
+        "u": "https://archive.org/download/psvitaalive-wargus/Game%20Files%20for%20PSVA.zip",
+        "sz": 748416,
+        "xp": "ux0:data/",
+        "ips": [
+          "Wargus/maps/fl"
+        ]
       },
       {
         "t": "Official Website",
@@ -52513,6 +52574,18 @@
         "rec": true
       },
       {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/psvitaalive-enigma/Game%20Files%20for%20PSVA.zip",
+        "sz": 72487433,
+        "xp": "ux0:data/",
+        "ips": [
+          "enigma/data",
+          "enigma/doc",
+          "enigma/locale"
+        ]
+      },
+      {
         "t": "Official Website",
         "n": "Release Page",
         "u": "https://github.com/rsn8887/Enigma/releases/tag/1.16"
@@ -52987,6 +53060,16 @@
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-worminator-3/worminator-3.vpk",
         "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/psvitaalive-worminator-3/Game%20Files%20for%20PSVA.zip",
+        "sz": 14823715,
+        "xp": "ux0:data/",
+        "ips": [
+          "worminator/data"
+        ]
       },
       {
         "t": "Official Website",
@@ -55211,6 +55294,16 @@
         "rec": true
       },
       {
+        "t": "Game Files",
+        "n": "Game Files (No Music)",
+        "u": "https://archive.org/download/psvitaalive-meritous/Game%20Files%20for%20PSVA.zip",
+        "sz": 1103185,
+        "xp": "ux0:data/",
+        "ips": [
+          "meritous"
+        ]
+      },
+      {
         "t": "Official Website",
         "n": "Official Website",
         "u": "https://www.psx-place.com/threads/meritous.31996/"
@@ -55443,6 +55536,29 @@
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-prboom-plus/prboom-plus.vpk",
         "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files (Freedoom and FreeDM)",
+        "u": "https://archive.org/download/psvitaalive-prboom-plus/Game%20Files%20for%20PSVA.zip",
+        "sz": 77683408,
+        "xp": "ux0:data/",
+        "ips": [
+          "prboom/iwads"
+        ]
+      },
+      {
+        "t": "Data Files",
+        "n": "Data Files (PrBoom+ Runtime)",
+        "u": "https://archive.org/download/psvitaalive-prboom-plus/Data%20Files%20for%20PSVA.zip",
+        "sz": 6366842,
+        "xp": "ux0:data/",
+        "ips": [
+          "prboom/prboom-plus.cfg",
+          "prboom/prboom-plus.wad",
+          "prboom/TimGM6mb.sf2",
+          "prboom/psvitaalive-prboom-data"
+        ]
       },
       {
         "t": "Official Website",
