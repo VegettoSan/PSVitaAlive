@@ -36,6 +36,18 @@
       "title_id": "REGEDIT01",
       "sha256": "8c9b018b4df5f23844025938a0f9de4a4ba28e1de777acdf327cf0aa83d1989f",
       "md5": "7e864e154b263221b798461125b4d8ca"
+    },
+    "kingdom-hearts-358-2-days": {
+      "version": "1.3.1",
+      "source_url": "https://github.com/ggdrn/KH-DAYS-VITA/releases/download/1.3.1/khdays-vita-1.3.1.vpk",
+      "archive_identifier": "kh-days-vita",
+      "filename": "kingdom-hearts-358-2-days v1.3.1.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-03T14:05:31+00:00",
+      "size_bytes": 4405379,
+      "title_id": "KHDD00358",
+      "sha256": "0d68b971a7249a8f30edcc07f9c827de53f7ad75a5c3c7505037737e8977a19d",
+      "md5": "eaef3a27ca58c63035a5f69bca947c50"
     }
   },
   "superseded": {
