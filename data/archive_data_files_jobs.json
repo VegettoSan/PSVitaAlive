@@ -1,21 +1,6 @@
 {
   "schema_version": 1,
-  "pending": {
-    "ee4acffc58061337175b7860a7e506d422ac24dca7d463bf6e82684d0f7b216f": {
-      "app_id": "human-resource-machine-vita",
-      "source_url": "https://github.com/Rinnegatamante/hrm-vita/releases/download/v.1.3.1/datafiles.zip",
-      "identifier": "psvitaalive-human-resource-machine-vita",
-      "filename": "data_c9040f71228ca90b39764fed4f9aec858696471bf96cd1265f7e2f7f03454933.zip",
-      "size": 5295,
-      "sha256": "c9040f71228ca90b39764fed4f9aec858696471bf96cd1265f7e2f7f03454933",
-      "info": {
-        "size": 5295,
-        "md5": "20a1c4909b9ba701edd902dcf408ae0a",
-        "sha256": "c9040f71228ca90b39764fed4f9aec858696471bf96cd1265f7e2f7f03454933"
-      },
-      "created_at": "2026-12-03T19:29:28+00:00"
-    }
-  },
+  "pending": {},
   "completed": {
     "f1b0bd71e3ea69292e9d577773a1b280312b5ba4c65a4910520c731a207ff601": {
       "app_id": "7-billion-humans-vita",
@@ -30,6 +15,20 @@
         "sha256": "c922481a1b7294340c87b331d23089588b978be23b3dfda8d57d2a285dfe02d7"
       },
       "completed_at": "2026-12-03T19:18:12+00:00"
+    },
+    "ee4acffc58061337175b7860a7e506d422ac24dca7d463bf6e82684d0f7b216f": {
+      "app_id": "human-resource-machine-vita",
+      "source_url": "https://github.com/Rinnegatamante/hrm-vita/releases/download/v.1.3.1/datafiles.zip",
+      "identifier": "psvitaalive-human-resource-machine-vita",
+      "filename": "data_c9040f71228ca90b39764fed4f9aec858696471bf96cd1265f7e2f7f03454933.zip",
+      "size": 5295,
+      "sha256": "c9040f71228ca90b39764fed4f9aec858696471bf96cd1265f7e2f7f03454933",
+      "info": {
+        "size": 5295,
+        "md5": "20a1c4909b9ba701edd902dcf408ae0a",
+        "sha256": "c9040f71228ca90b39764fed4f9aec858696471bf96cd1265f7e2f7f03454933"
+      },
+      "completed_at": "2026-12-03T19:38:52+00:00"
     }
   }
 }
