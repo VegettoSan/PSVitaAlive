@@ -689,9 +689,9 @@
     "v": "1.10-preview",
     "vd": "2026-12-02",
     "sz": 68218032,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/retrovault-vita/4c8e687d2487bc97115f791321bf2a94901894802e90fcb04a570361ca25fa33.png",
+    "ic": "https://archive.org/download/psvitaalive-retrovault-vita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/retrovault-vita/351b8d36d4665eecbe34a4ce1f256e13f0b6ad4d30d71e3e1fac6d3cdc538696.png"
+      "https://archive.org/download/psvitaalive-retrovault-vita/shot_01.png"
     ],
     "sn": "Orbit",
     "si": "gh:1480403266",
@@ -706,7 +706,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Humpelfunftel/RetroVault-Vita/releases/download/v1.10/RetroVaultBeta-1.10.vpk",
+        "u": "https://archive.org/download/psvitaalive-retrovault-vita/retrovault-vita%20v1.10-preview.vpk",
         "rec": true
       }
     ]
