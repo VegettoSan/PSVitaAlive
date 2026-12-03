@@ -1,5 +1,208 @@
 [
   {
+    "id": "nfs-carbon",
+    "tid": "NFSCVITA0",
+    "n": "NFS Carbon",
+    "d": "Need for Speed Carbon, on the PS Vita",
+    "ld": "Need for Speed Carbon (PC v1.4) on the PS Vita: static recompilation of your own NFSC.exe with a sceGxm renderer. Unofficial fan port.",
+    "aids": [
+      "swisha33"
+    ],
+    "cid": "ports",
+    "sids": [
+      "racing",
+      "simulation",
+      "source-port"
+    ],
+    "v": "0.2.0",
+    "vd": "2026-12-03",
+    "req": "- PS Vita with HENkaku / Ensō and VitaShell\n- About 5.5 GB free on the memory card\n- CapUnlocker is strongly recommended: it lets the port use the Vita's fourth CPU core.",
+    "sz": 15621827,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Swisha33/NFSCVita/releases/download/v0.2.0/NFSCVita.vpk",
+        "sz": 15621827,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/NFSCVita/Game%20Files%20for%20PSVA.zip",
+        "sz": 4187593114,
+        "xp": "ux0:data/",
+        "ips": [
+          "NFSCVITA"
+        ]
+      },
+      {
+        "t": "Plugin",
+        "n": "CapUnlocker 1.4 (Recommended)",
+        "u": "https://archive.org/download/plugins-ps-vita/CapUnlocker.skprx",
+        "sz": 5222,
+        "xp": "ur0:tai/",
+        "sec": "*KERNEL",
+        "ln": "ur0:tai/CapUnlocker.skprx",
+        "rq": false
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/Swisha33/NFSCVita"
+      }
+    ],
+    "ic": "https://archive.org/download/NFSCVita/icon0.png",
+    "ss": [
+      "https://archive.org/download/NFSCVita/shot0.png"
+    ]
+  },
+  {
+    "id": "pes-2011-ios-vita",
+    "tid": "PSVPES11I",
+    "n": "PES 2011",
+    "d": "iOS to PSVita Port of PES 2011",
+    "ld": "Pro Evolution Soccer 2011 · PS Vita Port",
+    "aids": [
+      "metalsyntax"
+    ],
+    "cid": "ports",
+    "sids": [
+      "sports"
+    ],
+    "v": "0.2",
+    "vd": "2026-12-03",
+    "req": "- Enso 3.60/3.65, kubridge in ur0:tai/config.txt (KERNEL section), and libshacccg.suprx in ur0:data/.\n- Game files: a decrypted PES 2011 1.3.0 IPA (cryptid 0). With Python 3 and ffmpeg (music), clone the repo, extract Payload/PES2011.app/, link it as game_app and run:\n- Copy ux0_data/pes2011ios/ to ux0:data/pes2011ios/ on the Vita (game_app/, rebase.bin, binds.bin, nib.txt, nibs/, controls.txt).\n- Copy to the Vita (ux0:data/pes2011ios/):\n- This software does NOT contain original game code, binaries, copyrighted graphics, or game assets. The authors do not promote or condone piracy in any way. To play, you must provide your own legally obtained, decrypted copy of the iOS .ipa.\n- Game files are never distributed. You always need your own legally obtained copy of the game.",
+    "sz": 1940260,
+    "st": "Archive",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/MetalSyntax/PES-2011-iOS-vita/releases/download/v0.2/pes2011ios.vpk",
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/psvitaalive-pes-2011-ios-vita/Game%20Files%20for%20PSVA.zip",
+        "sz": 95000986,
+        "xp": "ux0:data/",
+        "ips": [
+          "pes2011ios"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/MetalSyntax/PES-2011-iOS-vita"
+      }
+    ],
+    "ic": "https://archive.org/download/psvitaalive-pes-2011-ios-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-pes-2011-ios-vita/shot_01.png",
+      "https://archive.org/download/psvitaalive-pes-2011-ios-vita/shot_02.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1463672537",
+    "su": "https://github.com/MetalSyntax/PES-2011-iOS-vita",
+    "rp": "https://github.com/MetalSyntax/PES-2011-iOS-vita/releases/tag/v0.1"
+  },
+  {
+    "id": "psvitahub",
+    "tid": "PSVITAHUB",
+    "n": "PS Vita Hub",
+    "d": "PS Vita Hub — Modern PS5-inspired Homebrew & Store Client for PlayStation Vita",
+    "ld": "Cliente homebrew moderno de nueva generación para **PlayStation Vita** basado en los catálogos de **PSVitaAlive**, renderizado de forma nativa a **960×544 / 60 FPS** con aceleración por hardware (**VitaGL**).",
+    "aids": [
+      "gt5juanpiquer-star"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "homebrew-store"
+    ],
+    "req": "- After installing or updating to PS Vita Hub v1.0.0, you MUST reboot your PS Vita once so SceShell loads the updated 64-bit ur0:tai/psvitahub_daemon.suprx daemon (ZIP64 >2 GB extraction, LiveArea C2 error suppression, and SceShell uninstall fallback).",
+    "st": "Archive",
+    "v": "1.3.5",
+    "vd": "2026-12-03",
+    "sz": 3576686,
+    "ic": "https://archive.org/download/psvitaalive-psvitahub/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-psvitahub/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1475355096",
+    "su": "https://github.com/gt5juanpiquer-star/PSVitaHub",
+    "rp": "https://github.com/gt5juanpiquer-star/PSVitaHub/releases/tag/v1.0.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/gt5juanpiquer-star/PSVitaHub"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/gt5juanpiquer-star/PSVitaHub/releases/download/v1.3.5/PSVitaHub.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "the-sims",
+    "tid": "TSVITA001",
+    "n": "The Sims",
+    "d": "The Sims (2000) on PS Vita: an unofficial native port that plays from your own Legacy Collection files",
+    "ld": "A native PS Vita engine that plays The Sims (2000), with all seven expansion packs, from your own copy of the game's files. It isn't an emulator and not a PC port: a new engine, written for the Vita, that reads the original game's data and runs the game's own code for the Sims and their objects.",
+    "aids": [
+      "marcocatena"
+    ],
+    "cid": "ports",
+    "sids": [
+      "simulation",
+      "strategy",
+      "source-port"
+    ],
+    "v": "1.3",
+    "vd": "2026-12-03",
+    "req": "- libshacccg.suprx\n- About 3 GB free on the Vita's memory card (ux0:).",
+    "sz": 5623324,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/marcocatena/TheSimsVita-release/releases/download/v1.3/TheSimsVita-v1.3.vpk",
+        "sz": 5623324,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/the-sims-ps-vita/Game%20Files%20for%20PSVA.zip",
+        "sz": 3650722202,
+        "xp": "ux0:data/",
+        "ips": [
+          "TheSims"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/marcocatena/TheSimsVita-release"
+      }
+    ],
+    "ic": "https://archive.org/download/the-sims-ps-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/the-sims-ps-vita/shot.png",
+      "https://archive.org/download/the-sims-ps-vita/shot0.jpg",
+      "https://archive.org/download/the-sims-ps-vita/shot1.jpg",
+      "https://archive.org/download/the-sims-ps-vita/shot2.jpg",
+      "https://archive.org/download/the-sims-ps-vita/shot3.jpg"
+    ]
+  },
+  {
     "id": "registryeditor-mod",
     "tid": "REGEDIT01",
     "n": "RegistryEditor MOD",
@@ -13,10 +216,10 @@
     "sids": [
       "other"
     ],
-    "v": "1.4",
+    "v": "2.0",
     "vd": "2026-12-02",
     "req": "Not specified",
-    "sz": 119658,
+    "sz": 277968,
     "st": "Legacy",
     "ic": "https://archive.org/download/psvitaalive-registryeditor-mod/icon0.png",
     "ss": [
@@ -26,7 +229,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-registryeditor-mod/registryeditor-mod%20v1.4.vpk",
+        "u": "https://github.com/devnoname120/RegistryEditorMOD/releases/download/2.0/RegistryEditor.vpk",
         "rec": true
       },
       {
@@ -130,6 +333,46 @@
     ]
   },
   {
+    "id": "fnaf2-ps-vita",
+    "tid": "FNAF20002",
+    "n": "Five Nights at Freddy's 2",
+    "d": "Unofficial PS Vita port of FNaF 2 (Android 2.0.6)",
+    "ld": "An unofficial PS Vita port of **Five Nights at Freddy's 2** (Android version 2.0.7, also works with 2.0.6).",
+    "aids": [
+      "noxgp"
+    ],
+    "cid": "ports",
+    "sids": [
+      "horror"
+    ],
+    "req": "- You need a Vita with HENkaku/Ensō and VitaShell, and a PC with Python 3.8+ and ffmpeg.\n- Prepare the game data. Download FNaF2_Vita_DataTool.zip and extract it.\n- Copy the data to the Vita. Copy the game folder to ux0:data/fnaf2/, so you have ux0:data/fnaf2/game/application.ccn. Watch out for a nested game/game folder.\n- This repository contains no game files. You need your own legally obtained copy of the FNaF 2 Android APK.\n- You need a Vita with HENkaku/Ensō and VitaShell, plus a PC with Python 3.8+ and ffmpeg. Windows, macOS and Linux all work.\n- Copy the data to the Vita. Copy the game folder to ux0:data/fnaf2/, so you end up with ux0:data/fnaf2/game/application.ccn. Watch out for a nested game/game folder.",
+    "st": "Archive",
+    "v": "1.0.4",
+    "vd": "2026-12-02",
+    "sz": 1045946,
+    "ic": "https://archive.org/download/psvitaalive-fnaf2-ps-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-fnaf2-ps-vita/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1467940122",
+    "su": "https://github.com/noxgp/fnaf2_ps_vita",
+    "rp": "https://github.com/noxgp/fnaf2_ps_vita/releases/tag/v1.0.2",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/noxgp/fnaf2_ps_vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/noxgp/fnaf2_ps_vita/releases/download/v1.0.4/FNaF2_Vita_v1.0.4.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "kingdom-hearts-358-2-days",
     "tid": "KHDD00358",
     "n": "Kingdom Hearts 358/2 Days",
@@ -145,17 +388,17 @@
       "source-port",
       "game-engine"
     ],
-    "v": "1.3.0",
+    "v": "1.3.1",
     "vd": "2026-12-02",
     "req": "- libshacccg.suprx in ur0:data/, extracted from your own console (see the vitaGL README).\n- Optional: kubridge in ur0:tai/ (*KERNEL in config.txt), for crash reports in the log. The port runs without it.\n- Your own dump of the European cartridge. No game data is included here.",
-    "sz": 4401496,
+    "sz": 4405379,
     "st": "Verified",
     "l": [
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://archive.org/download/kh-days-vita/kingdom-hearts-358-2-days%20v1.3.0.vpk",
-        "sz": 4401496,
+        "u": "https://github.com/ggdrn/KH-DAYS-VITA/releases/download/1.3.1/khdays-vita-1.3.1.vpk",
+        "sz": 4405379,
         "rec": true
       },
       {
@@ -177,6 +420,56 @@
     "ic": "https://archive.org/download/kh-days-vita/icon0.png",
     "ss": [
       "https://archive.org/download/kh-days-vita/shot0.png"
+    ]
+  },
+  {
+    "id": "kingdom-hearts-re-coded",
+    "tid": "KHRC00001",
+    "n": "Kingdom Hearts RE:CODED",
+    "d": "Port of Decompilation of Kingdom Hearts - RE:CODED to PS VITA",
+    "ld": "An experimental native PS Vita port of the European Nintendo DS release. It recompiles the ARM9 game code from the Re:coded decompilation for Vita and provides a compatibility layer for DS graphics, audio, input, and cartridge access. vitaGL drives rendering on the Vita GPU. The port reads game data from your own cartridge dump at runtime.",
+    "aids": [
+      "ggdrn"
+    ],
+    "cid": "ports",
+    "sids": [
+      "adventure",
+      "strategy",
+      "source-port"
+    ],
+    "v": "0.7.1",
+    "vd": "2026-12-02",
+    "req": "- libshacccg.suprx\n- Create ux0:data/khrecoded/ and copy your own European Nintendo DS ROM dump into it as coded.nds\n- Launch Kingdom Hearts RE:CODED - VITA REMIX from the LiveArea bubble. Press L + R + Select to open the Port Menu.",
+    "sz": 2800074,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/ggdrn/kh-re-coded-vita/releases/download/0.7.1/recoded_v0.7.1.vpk",
+        "sz": 2800074,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/kingdom-hearts-recoded-khrc00001/Game%20Files%20for%20PSVA.zip",
+        "sz": 236453888,
+        "xp": "ux0:data/",
+        "ips": [
+          "khrecoded"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/ggdrn/kh-re-coded-vita"
+      }
+    ],
+    "ic": "https://archive.org/download/kingdom-hearts-recoded-khrc00001/icon0.png",
+    "ss": [
+      "https://archive.org/download/kingdom-hearts-recoded-khrc00001/shot0.png",
+      "https://archive.org/download/kingdom-hearts-recoded-khrc00001/shot1.png"
     ]
   },
   {
@@ -279,6 +572,66 @@
     ]
   },
   {
+    "id": "nfs-underground-2",
+    "tid": "NFSU2VITA",
+    "n": "NFS Underground 2",
+    "d": "Need for Speed Underground 2 port for the PS VITA",
+    "ld": "A fan project that enables you to play your own PC copy of Need For Speed Underground 2 (Version 1.2) on your PS VITA.",
+    "aids": [
+      "danos-x5"
+    ],
+    "cid": "ports",
+    "sids": [
+      "racing",
+      "simulation",
+      "strategy",
+      "source-port"
+    ],
+    "v": "0.9.4",
+    "vd": "2026-12-02",
+    "req": "- PS Vita with HENkaku / Ensō and VitaShell\n- About 2.5 GB free on the memory card\n- CapUnlocker is recommended: it lets the port use the Vita's fourth CPU core.\n- PSVshell is optional but recommended in this playtest state: overclocking the CPU to 500 MHz with it increases performance.",
+    "sz": 12727234,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/danos-x5/NFSUG2_VITA/releases/download/v0.9.4/NFSU2VITA.vpk",
+        "sz": 12727234,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/NFSUG2_VITA/Game%20Files%20for%20PSVA.zip",
+        "sz": 2899102925,
+        "xp": "ux0:data/",
+        "ips": [
+          "NeedForSpeedUnderground2"
+        ]
+      },
+      {
+        "t": "Plugin",
+        "n": "CapUnlocker 1.4 (Recommended)",
+        "u": "https://archive.org/download/plugins-ps-vita/CapUnlocker.skprx",
+        "sz": 5837,
+        "xp": "ur0:tai/",
+        "sec": "*KERNEL",
+        "ln": "ur0:tai/CapUnlocker.skprx",
+        "rq": false
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/danos-x5/NFSUG2_VITA"
+      }
+    ],
+    "ic": "https://archive.org/download/NFSUG2_VITA/icon0.png",
+    "ss": [
+      "https://archive.org/download/NFSUG2_VITA/shot0.png"
+    ]
+  },
+  {
     "id": "nfsse",
     "tid": "NFSSE0001",
     "n": "The Need for Speed: Special Edition",
@@ -314,46 +667,6 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-nfsse/nfsse%20v1.6.0.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
-    "id": "psvitahub",
-    "tid": "PSVITAHUB",
-    "n": "PS Vita Hub",
-    "d": "PS Vita Hub — Modern PS5-inspired Homebrew & Store Client for PlayStation Vita",
-    "ld": "Cliente homebrew moderno de nueva generación para **PlayStation Vita** basado en los catálogos de **PSVitaAlive**, renderizado de forma nativa a **960×544 / 60 FPS** con aceleración por hardware (**VitaGL**).",
-    "aids": [
-      "gt5juanpiquer-star"
-    ],
-    "cid": "utilities",
-    "sids": [
-      "homebrew-store"
-    ],
-    "req": "- After installing or updating to PS Vita Hub v1.0.0, you MUST reboot your PS Vita once so SceShell loads the updated 64-bit ur0:tai/psvitahub_daemon.suprx daemon (ZIP64 >2 GB extraction, LiveArea C2 error suppression, and SceShell uninstall fallback).",
-    "st": "Archive",
-    "v": "1.3.4",
-    "vd": "2026-12-02",
-    "sz": 3564741,
-    "ic": "https://archive.org/download/psvitaalive-psvitahub/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-psvitahub/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1475355096",
-    "su": "https://github.com/gt5juanpiquer-star/PSVitaHub",
-    "rp": "https://github.com/gt5juanpiquer-star/PSVitaHub/releases/tag/v1.0.0",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/gt5juanpiquer-star/PSVitaHub"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-psvitahub/psvitahub%20v1.3.4.vpk",
         "rec": true
       }
     ]
@@ -581,56 +894,6 @@
     ]
   },
   {
-    "id": "kingdom-hearts-re-coded",
-    "tid": "KHRC00001",
-    "n": "Kingdom Hearts RE:CODED",
-    "d": "Port of Decompilation of Kingdom Hearts - RE:CODED to PS VITA",
-    "ld": "An experimental native PS Vita port of the European Nintendo DS release. It recompiles the ARM9 game code from the Re:coded decompilation for Vita and provides a compatibility layer for DS graphics, audio, input, and cartridge access. vitaGL drives rendering on the Vita GPU. The port reads game data from your own cartridge dump at runtime.",
-    "aids": [
-      "ggdrn"
-    ],
-    "cid": "ports",
-    "sids": [
-      "adventure",
-      "strategy",
-      "source-port"
-    ],
-    "v": "0.7.0",
-    "vd": "2026-12-01",
-    "req": "- libshacccg.suprx\n- Create ux0:data/khrecoded/ and copy your own European Nintendo DS ROM dump into it as coded.nds\n- Launch Kingdom Hearts RE:CODED - VITA REMIX from the LiveArea bubble. Press L + R + Select to open the Port Menu.",
-    "sz": 2831155,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/kingdom-hearts-recoded-khrc00001/recoded_v0.7.0.vpk",
-        "sz": 2831155,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/kingdom-hearts-recoded-khrc00001/Game%20Files%20for%20PSVA.zip",
-        "sz": 236453888,
-        "xp": "ux0:data/",
-        "ips": [
-          "khrecoded"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/ggdrn/kh-re-coded-vita"
-      }
-    ],
-    "ic": "https://archive.org/download/kingdom-hearts-recoded-khrc00001/icon0.png",
-    "ss": [
-      "https://archive.org/download/kingdom-hearts-recoded-khrc00001/shot0.png",
-      "https://archive.org/download/kingdom-hearts-recoded-khrc00001/shot1.png"
-    ]
-  },
-  {
     "id": "lotr-two-towers-vita",
     "tid": "TTWR00001",
     "n": "The Two Towers",
@@ -720,65 +983,6 @@
     "ss": [
       "https://archive.org/download/mario-strikers-charged-ps-vita/shot0.png",
       "https://archive.org/download/mario-strikers-charged-ps-vita/shot1.jpg"
-    ]
-  },
-  {
-    "id": "nfs-carbon",
-    "tid": "NFSCVITA0",
-    "n": "NFS Carbon",
-    "d": "Need for Speed Carbon, on the PS Vita",
-    "ld": "Need for Speed Carbon (PC v1.4) on the PS Vita: static recompilation of your own NFSC.exe with a sceGxm renderer. Unofficial fan port.",
-    "aids": [
-      "swisha33"
-    ],
-    "cid": "ports",
-    "sids": [
-      "racing",
-      "simulation",
-      "source-port"
-    ],
-    "v": "0.1.9",
-    "vd": "2026-12-01",
-    "req": "- PS Vita with HENkaku / Ensō and VitaShell\n- About 5.5 GB free on the memory card\n- CapUnlocker is strongly recommended: it lets the port use the Vita's fourth CPU core.",
-    "sz": 15304319,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/NFSCVita/nfs-carbon%20v0.1.9.vpk",
-        "sz": 15304319,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/NFSCVita/Game%20Files%20for%20PSVA.zip",
-        "sz": 4187593114,
-        "xp": "ux0:data/",
-        "ips": [
-          "NFSCVITA"
-        ]
-      },
-      {
-        "t": "Plugin",
-        "n": "CapUnlocker 1.4 (Recommended)",
-        "u": "https://archive.org/download/plugins-ps-vita/CapUnlocker.skprx",
-        "sz": 5222,
-        "xp": "ur0:tai/",
-        "sec": "*KERNEL",
-        "ln": "ur0:tai/CapUnlocker.skprx",
-        "rq": false
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/Swisha33/NFSCVita"
-      }
-    ],
-    "ic": "https://archive.org/download/NFSCVita/icon0.png",
-    "ss": [
-      "https://archive.org/download/NFSCVita/shot0.png"
     ]
   },
   {
@@ -1050,46 +1254,6 @@
     ]
   },
   {
-    "id": "fnaf2-ps-vita",
-    "tid": "FNAF20002",
-    "n": "Five Nights at Freddy's 2",
-    "d": "Unofficial PS Vita port of FNaF 2 (Android 2.0.6)",
-    "ld": "An unofficial PS Vita port of **Five Nights at Freddy's 2** (Android version 2.0.7, also works with 2.0.6).",
-    "aids": [
-      "noxgp"
-    ],
-    "cid": "ports",
-    "sids": [
-      "horror"
-    ],
-    "req": "- You need a Vita with HENkaku/Ensō and VitaShell, and a PC with Python 3.8+ and ffmpeg.\n- Prepare the game data. Download FNaF2_Vita_DataTool.zip and extract it.\n- Copy the data to the Vita. Copy the game folder to ux0:data/fnaf2/, so you have ux0:data/fnaf2/game/application.ccn. Watch out for a nested game/game folder.\n- This repository contains no game files. You need your own legally obtained copy of the FNaF 2 Android APK.\n- You need a Vita with HENkaku/Ensō and VitaShell, plus a PC with Python 3.8+ and ffmpeg. Windows, macOS and Linux all work.\n- Copy the data to the Vita. Copy the game folder to ux0:data/fnaf2/, so you end up with ux0:data/fnaf2/game/application.ccn. Watch out for a nested game/game folder.",
-    "st": "Archive",
-    "v": "1.0.3",
-    "vd": "2026-11-30",
-    "sz": 1045932,
-    "ic": "https://archive.org/download/psvitaalive-fnaf2-ps-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-fnaf2-ps-vita/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1467940122",
-    "su": "https://github.com/noxgp/fnaf2_ps_vita",
-    "rp": "https://github.com/noxgp/fnaf2_ps_vita/releases/tag/v1.0.2",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/noxgp/fnaf2_ps_vita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-fnaf2-ps-vita/fnaf2-ps-vita%20v1.0.3.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
     "id": "guitar-rock-tour-2-ios-vita",
     "tid": "PSVGRT002",
     "n": "Guitar Rock Tour 2",
@@ -1308,66 +1472,6 @@
     "ic": "https://archive.org/download/nfsmw-vita/icon0.png",
     "ss": [
       "https://archive.org/download/nfsmw-vita/shot0.png"
-    ]
-  },
-  {
-    "id": "nfs-underground-2",
-    "tid": "NFSU2VITA",
-    "n": "NFS Underground 2",
-    "d": "Need for Speed Underground 2 port for the PS VITA",
-    "ld": "A fan project that enables you to play your own PC copy of Need For Speed Underground 2 (Version 1.2) on your PS VITA.",
-    "aids": [
-      "danos-x5"
-    ],
-    "cid": "ports",
-    "sids": [
-      "racing",
-      "simulation",
-      "strategy",
-      "source-port"
-    ],
-    "v": "0.9.3",
-    "vd": "2026-11-30",
-    "req": "- PS Vita with HENkaku / Ensō and VitaShell\n- About 2.5 GB free on the memory card\n- CapUnlocker is recommended: it lets the port use the Vita's fourth CPU core.\n- PSVshell is optional but recommended in this playtest state: overclocking the CPU to 500 MHz with it increases performance.",
-    "sz": 12509680,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/NFSUG2_VITA/nfs-underground-2%20v0.9.3.vpk",
-        "sz": 12509680,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/NFSUG2_VITA/Game%20Files%20for%20PSVA.zip",
-        "sz": 2899102925,
-        "xp": "ux0:data/",
-        "ips": [
-          "NeedForSpeedUnderground2"
-        ]
-      },
-      {
-        "t": "Plugin",
-        "n": "CapUnlocker 1.4 (Recommended)",
-        "u": "https://archive.org/download/plugins-ps-vita/CapUnlocker.skprx",
-        "sz": 5837,
-        "xp": "ur0:tai/",
-        "sec": "*KERNEL",
-        "ln": "ur0:tai/CapUnlocker.skprx",
-        "rq": false
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/danos-x5/NFSUG2_VITA"
-      }
-    ],
-    "ic": "https://archive.org/download/NFSUG2_VITA/icon0.png",
-    "ss": [
-      "https://archive.org/download/NFSUG2_VITA/shot0.png"
     ]
   },
   {
@@ -3898,57 +4002,6 @@
     ]
   },
   {
-    "id": "pes-2011-ios-vita",
-    "tid": "PSVPES11I",
-    "n": "PES 2011",
-    "d": "iOS to PSVita Port of PES 2011",
-    "ld": "Pro Evolution Soccer 2011 · PS Vita Port",
-    "aids": [
-      "metalsyntax"
-    ],
-    "cid": "ports",
-    "sids": [
-      "sports"
-    ],
-    "v": "0.1",
-    "vd": "2026-11-25",
-    "req": "- Enso 3.60/3.65, kubridge in ur0:tai/config.txt (KERNEL section), and libshacccg.suprx in ur0:data/.\n- Game files: a decrypted PES 2011 1.3.0 IPA (cryptid 0). With Python 3 and ffmpeg (music), clone the repo, extract Payload/PES2011.app/, link it as game_app and run:\n- Copy ux0_data/pes2011ios/ to ux0:data/pes2011ios/ on the Vita (game_app/, rebase.bin, binds.bin, nib.txt, nibs/, controls.txt).\n- Copy to the Vita (ux0:data/pes2011ios/):\n- This software does NOT contain original game code, binaries, copyrighted graphics, or game assets. The authors do not promote or condone piracy in any way. To play, you must provide your own legally obtained, decrypted copy of the iOS .ipa.\n- Game files are never distributed. You always need your own legally obtained copy of the game.",
-    "sz": 1938907,
-    "st": "Archive",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-pes-2011-ios-vita/pes-2011-ios-vita%20v0.1.vpk",
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/psvitaalive-pes-2011-ios-vita/Game%20Files%20for%20PSVA.zip",
-        "sz": 95000986,
-        "xp": "ux0:data/",
-        "ips": [
-          "pes2011ios"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/MetalSyntax/PES-2011-iOS-vita"
-      }
-    ],
-    "ic": "https://archive.org/download/psvitaalive-pes-2011-ios-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-pes-2011-ios-vita/shot_01.png",
-      "https://archive.org/download/psvitaalive-pes-2011-ios-vita/shot_02.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1463672537",
-    "su": "https://github.com/MetalSyntax/PES-2011-iOS-vita",
-    "rp": "https://github.com/MetalSyntax/PES-2011-iOS-vita/releases/tag/v0.1"
-  },
-  {
     "id": "poke-survivors-vita",
     "tid": "POKE30001",
     "n": "poke-survivors vita",
@@ -4380,59 +4433,6 @@
         "u": "https://archive.org/download/psvitaalive-syncthing-vita/syncthing-vita%20v0.2.0.vpk",
         "rec": true
       }
-    ]
-  },
-  {
-    "id": "the-sims",
-    "tid": "TSVITA001",
-    "n": "The Sims",
-    "d": "The Sims (2000) on PS Vita: an unofficial native port that plays from your own Legacy Collection files",
-    "ld": "A native PS Vita engine that plays The Sims (2000), with all seven expansion packs, from your own copy of the game's files. It isn't an emulator and not a PC port: a new engine, written for the Vita, that reads the original game's data and runs the game's own code for the Sims and their objects.",
-    "aids": [
-      "marcocatena"
-    ],
-    "cid": "ports",
-    "sids": [
-      "simulation",
-      "strategy",
-      "source-port"
-    ],
-    "v": "1.2.1",
-    "vd": "2026-11-24",
-    "req": "- libshacccg.suprx\n- About 3 GB free on the Vita's memory card (ux0:).",
-    "sz": 5041417,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/the-sims-ps-vita/the-sims%20v1.2.1.vpk",
-        "sz": 5041417,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/the-sims-ps-vita/Game%20Files%20for%20PSVA.zip",
-        "sz": 3650722202,
-        "xp": "ux0:data/",
-        "ips": [
-          "TheSims"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/marcocatena/TheSimsVita-release"
-      }
-    ],
-    "ic": "https://archive.org/download/the-sims-ps-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/the-sims-ps-vita/shot.png",
-      "https://archive.org/download/the-sims-ps-vita/shot0.jpg",
-      "https://archive.org/download/the-sims-ps-vita/shot1.jpg",
-      "https://archive.org/download/the-sims-ps-vita/shot2.jpg",
-      "https://archive.org/download/the-sims-ps-vita/shot3.jpg"
     ]
   },
   {
