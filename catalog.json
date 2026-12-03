@@ -6307,10 +6307,10 @@
     "v": "v.1.0.0 (pre-release)",
     "vd": "2026-11-19",
     "sz": 289687,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/battleships/199dfc106832cef6c57152897698efd409b1ff4cbe1d18a0d1166939b37a56fb.png",
+    "ic": "https://archive.org/download/psvitaalive-battleships/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/battleships/8c05c76b53ce6f4a8abdb8d1821e68f18177ef6a93ec43da979d5bdbf2398a4a.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/battleships/56ffa713736af88d310a35fa129f6982a08616e688d4eb860b6e6d8605b167af.png"
+      "https://archive.org/download/psvitaalive-battleships/shot_01.png",
+      "https://archive.org/download/psvitaalive-battleships/shot_02.png"
     ],
     "sn": "Orbit",
     "si": "gh:1463249276",
@@ -6325,7 +6325,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/disp06/battleships/releases/download/v.1.0.0/Battleship.vpk",
+        "u": "https://archive.org/download/psvitaalive-battleships/battleships%20v.1.0.0%20-pre-release--45faa52339cbaa3d937fd3c5.vpk",
         "rec": true
       }
     ]
