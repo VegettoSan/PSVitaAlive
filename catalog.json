@@ -19859,6 +19859,18 @@
         "rec": true
       },
       {
+        "t": "Game Files",
+        "n": "Game Files (Spider Cave)",
+        "u": "https://archive.org/download/psvitaalive-pgba/Game%20Files%20for%20PSVA.zip",
+        "sz": 1051076,
+        "xp": "ux0:data/",
+        "ips": [
+          "pgba/gb/Readme.txt",
+          "pgba/gb/Spider Cave.gb",
+          "pgba/gb/psvitaalive"
+        ]
+      },
+      {
         "t": "Official Website",
         "n": "Release Page",
         "u": "https://github.com/Cpasjuste/pemu/releases"
@@ -19961,6 +19973,17 @@
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-pnes/pnes%20v7.2.vpk",
         "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files (Zooming Secretary)",
+        "u": "https://archive.org/download/psvitaalive-pnes/Game%20Files%20for%20PSVA.zip",
+        "sz": 843946,
+        "xp": "ux0:data/",
+        "ips": [
+          "pnes/roms/Zooming_Secretary.nes",
+          "pnes/roms/zooming_secretary"
+        ]
       },
       {
         "t": "Official Website",
@@ -55109,6 +55132,16 @@
         "rec": true
       },
       {
+        "t": "Game Files",
+        "n": "Game Files (Pothole Rush)",
+        "u": "https://archive.org/download/psvitaalive-vicevita/Game%20Files%20for%20PSVA.zip",
+        "sz": 1861248,
+        "xp": "ux0:data/",
+        "ips": [
+          "vicevita/homebrew/PotholeRush-C64-1.0.1"
+        ]
+      },
+      {
         "t": "Official Website",
         "n": "Release Page",
         "u": "https://github.com/ammeir/vicevita/releases"
@@ -70038,6 +70071,16 @@
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-smsplusvita/smsplusvita.vpk",
         "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files (Raposa do Sol v0.20)",
+        "u": "https://archive.org/download/psvitaalive-smsplusvita/Game%20Files%20for%20PSVA.zip",
+        "sz": 138514,
+        "xp": "ux0:data/",
+        "ips": [
+          "SMSPlusVITA/PSVA-Raposa-do-Sol"
+        ]
       },
       {
         "t": "Official Website",
