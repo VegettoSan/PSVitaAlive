@@ -35,7 +35,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-plex/a23ee67e4cd94eed2f3a60d9fcc8f1def4a3f915e81bdd63016f572ae5367256.png": "shot_02.png"
   },
   "attempted": [
-    "vita-plex Beta-1.4.2--6771d8a990dcad1fc66aea3b.vpk"
+    "vita-plex Beta-1.4.2--6771d8a990dcad1fc66aea3b.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-03T18:11:29+00:00",
