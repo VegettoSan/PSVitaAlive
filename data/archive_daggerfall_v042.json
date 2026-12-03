@@ -22,7 +22,7 @@
         "md5": "86486ba55a278ca1d2073001c38e5ed0",
         "sha256": "8af930cf0f6a3fcfea246b965476da4cee084a90538c5c054a10701ac22eaee2"
       },
-      "verified": false
+      "verified": true
     },
     "https://github.com/GalvarinoDev/daggerfall-unity-vita/releases/download/v0.4.2/DFU-es.vpk": {
       "filename": "DFU-es-v0.4.2.vpk",
