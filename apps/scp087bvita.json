@@ -16,10 +16,10 @@
   "v": "Final",
   "vd": "2024-09-01",
   "sz": 47696812,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/scp087bvita/37f266368fbfe4fe72a43c8a5b62cc4adb14e7c6e091218e33c6ba63d91d6962.png",
+  "ic": "https://archive.org/download/psvitaalive-scp087bvita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/scp087bvita/20baa575195384c790535cc133376d3807ce21f668c47db400e0827c3aec1db3.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/scp087bvita/391f68658be2ed6eec140c18dce2808af7e26dee0e5d6dbbf6738ba00260d960.png"
+    "https://archive.org/download/psvitaalive-scp087bvita/shot_01.png",
+    "https://archive.org/download/psvitaalive-scp087bvita/shot_02.png"
   ],
   "sn": "Orbit",
   "si": "gh:850736556",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/MaloneCZSD/SCP087BVita/releases/download/Final/SCPBFinal.vpk",
+      "u": "https://archive.org/download/psvitaalive-scp087bvita/scp087bvita%20Final--f4ed8fa656b74c5ddf5a54ec.vpk",
       "rec": true
     }
   ]
