@@ -12,6 +12,18 @@
       "title_id": "AZAHMH4UB",
       "sha256": "ed1900af488a49e2e0baf7ca8f20e0d0eb6666077430e586d77f356b92313f7b",
       "md5": "799b65f1f231ce65bfc69748c8109bfa"
+    },
+    "the-impossible-game": {
+      "version": "1.4.1",
+      "source_url": "https://github.com/MetalSyntax/The-Impossible-Game-vita/releases/download/v1.4.1/theimpossiblegame.vpk",
+      "archive_identifier": "the-impossible-game-ps-vita-port",
+      "filename": "the-impossible-game v1.4.1.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-03T23:10:57+00:00",
+      "size_bytes": 1385427,
+      "title_id": "PSVTIG001",
+      "sha256": "034b835fb4e961fa718d39bedb8a401a179002f85d1709fe0d6b0a567705b0a8",
+      "md5": "95cf8b980a0106fb4733f3e63f8fa04a"
     }
   },
   "superseded": {
