@@ -16,5 +16,6 @@
       "verified": true
     }
   },
-  "status": "CREATING"
+  "status": "CREATING",
+  "imgur_not_before": 1796327974
 }
