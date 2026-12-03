@@ -7946,6 +7946,21 @@
     "ic": "https://github.com/Nevak.png"
   },
   {
+    "id": "nexarea",
+    "n": "NexArea",
+    "av": "https://github.com/NexArea-Official.png",
+    "b": "Developer of Area Play, a game hub for PS Vita.",
+    "l": [
+      {
+        "t": "GitHub",
+        "n": "GitHub",
+        "u": "https://github.com/NexArea-Official",
+        "rec": true
+      }
+    ],
+    "ic": "https://github.com/NexArea-Official.png"
+  },
+  {
     "id": "nguyen-chi-tam",
     "n": "Nguyen Chi Tam",
     "av": "https://github.com/gtzampanakis.png",
