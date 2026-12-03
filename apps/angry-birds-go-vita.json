@@ -20,7 +20,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/Masturbeto/Angry-Birds-Go-Psvita/releases/download/v1.0/AngryBirdsGo_Vita_v1.0.vpk",
+      "u": "https://archive.org/download/psvitaalive-angry-birds-go-vita/angry-birds-go-vita%20v1.0.vpk",
       "sz": 3434421,
       "rec": true
     },
@@ -30,9 +30,9 @@
       "u": "https://github.com/Masturbeto/Angry-Birds-Go-Psvita"
     }
   ],
-  "ic": "https://raw.githubusercontent.com/Masturbeto/Angry-Birds-Go-Psvita/main/presentacion/sce_sys/icon0.png",
+  "ic": "https://archive.org/download/psvitaalive-angry-birds-go-vita/icon0.png",
   "rp": "https://github.com/Masturbeto/Angry-Birds-Go-Psvita/releases",
   "ss": [
-    "https://raw.githubusercontent.com/Masturbeto/Angry-Birds-Go-Psvita/main/presentacion/sce_sys/icon0.png"
+    "https://archive.org/download/psvitaalive-angry-birds-go-vita/icon0.png"
   ]
 }

@@ -27,7 +27,7 @@
     "icon0.png",
     "SOURCES.txt"
   ],
-  "status": "CREATING",
+  "status": "PUBLISHED_VERIFIED",
   "created_at": "2026-12-02T22:59:42+00:00",
   "source_spec": {
     "automatic": true,
@@ -42,5 +42,6 @@
     "size": 3434421,
     "sha256": "e92f166e9bf1be9dea5980b98159cb651e5df87111bb7efa27872907fad1fcdd",
     "creator": "Masturbeto"
-  }
+  },
+  "completed_at": "2026-12-03T02:24:17+00:00"
 }
