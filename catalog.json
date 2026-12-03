@@ -47665,7 +47665,7 @@
     ],
     "v": "rev1",
     "vd": "2022-03-03",
-    "req": "Not specified",
+    "req": "- Install the required Game Files to ux0:data/uqm/.\n- Optional: install the Data Files for voice dialogue and the 3DO soundtrack. Enable the add-ons in Setup and restart the port.\n- FdFix or rePatch is recommended for correct suspend and resume behavior.",
     "sz": 1432712,
     "st": "Legacy",
     "ic": "https://archive.org/download/psvitaalive-uqm-vita/icon0.png",
@@ -47678,6 +47678,26 @@
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-uqm-vita/uqm.vpk",
         "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/psvitaalive-uqm-vita/Game%20Files%20for%20PSVA.zip",
+        "sz": 11622749,
+        "xp": "ux0:data/",
+        "ips": [
+          "uqm/content/packages"
+        ]
+      },
+      {
+        "t": "Data Files",
+        "n": "Data Files",
+        "u": "https://archive.org/download/psvitaalive-uqm-vita/Data%20Files%20for%20PSVA.zip",
+        "sz": 134196332,
+        "xp": "ux0:data/",
+        "ips": [
+          "uqm/content/addons"
+        ]
       },
       {
         "t": "Official Website",
