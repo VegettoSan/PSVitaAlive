@@ -1570,50 +1570,56 @@
         "xp": "ux0:data/",
         "ips": [
           "DaggerfallUnity/ARENA2"
-        ],
-        "rec": true
+        ]
       },
       {
         "t": "Download",
         "n": "Daggerfall Unity - English",
         "u": "https://github.com/GalvarinoDev/daggerfall-unity-vita/releases/download/v0.4.2/DFU-en.vpk",
-        "sz": 516947968
+        "sz": 516947968,
+        "rec": true
       },
       {
         "t": "Download",
         "n": "Daggerfall Unity - Spanish",
         "u": "https://github.com/GalvarinoDev/daggerfall-unity-vita/releases/download/v0.4.2/DFU-es.vpk",
-        "sz": 517996544
+        "sz": 517996544,
+        "rec": false
       },
       {
         "t": "Download",
         "n": "Daggerfall Unity - Portuguese",
         "u": "https://github.com/GalvarinoDev/daggerfall-unity-vita/releases/download/v0.4.2/DFU-pt.vpk",
-        "sz": 517996544
+        "sz": 517996544,
+        "rec": false
       },
       {
         "t": "Download",
         "n": "Daggerfall Unity - Italian",
         "u": "https://github.com/GalvarinoDev/daggerfall-unity-vita/releases/download/v0.4.2/DFU-it.vpk",
-        "sz": 541065216
+        "sz": 541065216,
+        "rec": false
       },
       {
         "t": "Download",
         "n": "Daggerfall Unity - French",
         "u": "https://github.com/GalvarinoDev/daggerfall-unity-vita/releases/download/v0.4.2/DFU-fr.vpk",
-        "sz": 517996544
+        "sz": 517996544,
+        "rec": false
       },
       {
         "t": "Download",
         "n": "Daggerfall Unity - German",
         "u": "https://github.com/GalvarinoDev/daggerfall-unity-vita/releases/download/v0.4.2/DFU-de.vpk",
-        "sz": 517996544
+        "sz": 517996544,
+        "rec": false
       },
       {
         "t": "Download",
         "n": "Daggerfall Unity - Chinese",
         "u": "https://github.com/GalvarinoDev/daggerfall-unity-vita/releases/download/v0.4.2/DFU-zh.vpk",
-        "sz": 517996544
+        "sz": 517996544,
+        "rec": false
       },
       {
         "t": "Repository",
