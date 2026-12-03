@@ -41,7 +41,7 @@
     "shot_02.png",
     "SOURCES.txt"
   ],
-  "status": "CREATING",
+  "status": "PUBLISHED_VERIFIED",
   "created_at": "2026-12-03T18:13:09+00:00",
   "source_spec": {
     "automatic": true,
@@ -56,5 +56,6 @@
     "size": 2266930,
     "sha256": "76f066c79ab562faa149a58faccdc5e0e652b01016310c27b8b1f49474ae71fc",
     "creator": "watchmakerer"
-  }
+  },
+  "completed_at": "2026-12-03T18:31:57+00:00"
 }

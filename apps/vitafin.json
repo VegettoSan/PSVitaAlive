@@ -17,10 +17,10 @@
   "v": "1.0.0-preview",
   "vd": "2026-11-05",
   "sz": 2266930,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitafin/3dbd5f2365c8410231f0e164eae2766da80d885e306a092177aa191876f4968a.png",
+  "ic": "https://archive.org/download/psvitaalive-vitafin/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitafin/3e741fc10c56e9dac3fd461decd55eeac85370c48e149baa36e16d67c0438b31.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitafin/6e37f6776e16502905145a199b89d7749493a409787469984c044bad93e05d12.png"
+    "https://archive.org/download/psvitaalive-vitafin/shot_01.png",
+    "https://archive.org/download/psvitaalive-vitafin/shot_02.png"
   ],
   "sn": "Orbit",
   "si": "gh:1446369479",
@@ -35,7 +35,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/watchmakerers/VitaFin/releases/download/v1.0.0/VitaFin.vpk",
+      "u": "https://archive.org/download/psvitaalive-vitafin/vitafin%20v1.0.0-preview.vpk",
       "rec": true
     }
   ]
