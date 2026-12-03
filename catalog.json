@@ -36942,6 +36942,20 @@
         "rec": true
       },
       {
+        "t": "Game Files",
+        "n": "Game Files (Free Community Campaign)",
+        "u": "https://archive.org/download/psvitaalive-augustus/Game%20Files%20for%20PSVA.zip",
+        "sz": 110608156,
+        "xp": "ux0:data/",
+        "ips": [
+          "julius/Desert Oasis.map",
+          "julius/Open Fields.map",
+          "julius/Northern Frontier.map",
+          "julius/Tiber Valley.map",
+          "julius/psvitaalive-community-campaign"
+        ]
+      },
+      {
         "t": "Official Website",
         "n": "Release Page",
         "u": "https://github.com/Keriew/augustus/releases"
@@ -45349,7 +45363,7 @@
         "t": "Game Files",
         "n": "Game Files",
         "u": "https://archive.org/download/psvitaalive-neverputt-vita/Game%20Files%20for%20PSVA.zip",
-        "sz": 43759108,
+        "sz": 43760183,
         "xp": "ux0:data/",
         "ips": [
           "Neverputt-dev"
@@ -55541,22 +55555,26 @@
         "t": "Game Files",
         "n": "Game Files (Freedoom and FreeDM)",
         "u": "https://archive.org/download/psvitaalive-prboom-plus/Game%20Files%20for%20PSVA.zip",
-        "sz": 77683408,
+        "sz": 81311482,
         "xp": "ux0:data/",
         "ips": [
-          "prboom/iwads"
+          "prboom/iwads/freedoom1.wad",
+          "prboom/iwads/freedoom2.wad",
+          "prboom/iwads/freedm.wad",
+          "prboom/psvitaalive-prboom-game"
         ]
       },
       {
         "t": "Data Files",
         "n": "Data Files (PrBoom+ Runtime)",
         "u": "https://archive.org/download/psvitaalive-prboom-plus/Data%20Files%20for%20PSVA.zip",
-        "sz": 6366842,
+        "sz": 10596332,
         "xp": "ux0:data/",
         "ips": [
           "prboom/prboom-plus.cfg",
           "prboom/prboom-plus.wad",
           "prboom/TimGM6mb.sf2",
+          "prboom/iwads/doom1.wad",
           "prboom/psvitaalive-prboom-data"
         ]
       },
@@ -55669,7 +55687,7 @@
         "t": "Game Files",
         "n": "Game Files",
         "u": "https://archive.org/download/psvitaalive-chocolate-doom/Game%20Files%20for%20PSVA.zip",
-        "sz": 55844440,
+        "sz": 57658376,
         "xp": "ux0:data/",
         "ips": [
           "chocolate"
