@@ -31,7 +31,8 @@
   "attempted": [
     "visincy build-13--dae11f20a0aa4b5537b03af4.vpk",
     "icon0.png",
-    "shot_01.png"
+    "shot_01.png",
+    "SOURCES.txt"
   ],
   "status": "CREATING",
   "created_at": "2026-12-03T17:11:16+00:00",
