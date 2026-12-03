@@ -36,7 +36,8 @@
   },
   "attempted": [
     "scp087bvita Final--f4ed8fa656b74c5ddf5a54ec.vpk",
-    "icon0.png"
+    "icon0.png",
+    "shot_01.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-03T17:18:35+00:00",
