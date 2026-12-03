@@ -76,7 +76,7 @@
         "md5": "80c42e695d6ea5086284260cc94a5714",
         "sha256": "cc04f92ce6703f4483552170bcc04c46b044d364852dbd760e2414a796e0ff6d"
       },
-      "verified": false
+      "verified": true
     }
   },
   "status": "CREATING",
