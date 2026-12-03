@@ -51,6 +51,9 @@ def catalog_artwork_provider(url):
                 or u.query or u.fragment):
             return None
         host = u.netloc.lower()
+        if host == "i.imgur.com" and re.fullmatch(
+                r"/[A-Za-z0-9]{5,12}\.(?:png|jpe?g|webp)", u.path, re.I):
+            return "Imgur"
         if host == "raw.githubusercontent.com":
             if re.fullmatch(r"/DrDecki/VitaDBtoo-db/main/(?:icons|screenshots)/[0-9a-f]{64}\.png", u.path, re.I):
                 return "VitaDBtoo"
@@ -67,7 +70,7 @@ def catalog_artwork_provider(url):
 def safe_media_url(url):
     try:
         u = urlparse(url)
-        return (u.scheme == "https" and (u.netloc.lower() in HOSTS or catalog_artwork_provider(url) == "VitaDB")
+        return (u.scheme == "https" and (u.netloc.lower() in HOSTS or catalog_artwork_provider(url) in {"VitaDB", "Imgur"})
                 and not u.username and not u.password and not u.fragment
                 and bool(u.path))
     except (ValueError, TypeError, AttributeError):
