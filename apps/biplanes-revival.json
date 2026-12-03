@@ -32,6 +32,16 @@
       "rec": true
     },
     {
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/psvitaalive-biplanes-revival/Game%20Files%20for%20PSVA.zip",
+      "sz": 239256,
+      "xp": "ux0:data/",
+      "ips": [
+        "biplanes_revival"
+      ]
+    },
+    {
       "t": "Official Website",
       "n": "Release Page",
       "u": "https://github.com/DvaMishkiLapa/biplanes-revival-vita/releases"
