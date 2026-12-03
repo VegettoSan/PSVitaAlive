@@ -38,8 +38,8 @@
       "rec": true
     },
     {
-      "t": "Game Files",
-      "n": "Game Files (OpenScenarios; Requires RCT2)",
+      "t": "Data Files",
+      "n": "OpenScenarios",
       "u": "https://archive.org/download/psvitaalive-openrct2vita/Game%20Files%20for%20PSVA.zip",
       "sz": 787582,
       "xp": "ux0:data/",

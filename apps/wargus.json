@@ -32,8 +32,8 @@
       "rec": true
     },
     {
-      "t": "Game Files",
-      "n": "Game Files (Front Lines Scenarios)",
+      "t": "Data Files",
+      "n": "Front Lines Scenarios",
       "u": "https://archive.org/download/psvitaalive-wargus/Game%20Files%20for%20PSVA.zip",
       "sz": 748416,
       "xp": "ux0:data/",

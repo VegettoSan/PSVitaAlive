@@ -28,8 +28,8 @@
       "rec": true
     },
     {
-      "t": "Game Files",
-      "n": "Game Files (Bonus Levels)",
+      "t": "Data Files",
+      "n": "Bonus Levels",
       "u": "https://archive.org/download/psvitaalive-supertux-classic/Game%20Files%20for%20PSVA.zip",
       "sz": 130594,
       "xp": "ux0:data/",
