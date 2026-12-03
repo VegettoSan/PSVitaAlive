@@ -32,6 +32,25 @@
       "rec": true
     },
     {
+      "t": "Game Files",
+      "n": "Game Files (Apogee Shareware: The HUNT Begins)",
+      "u": "https://archive.org/download/psvitaalive-rottexpr-vita/Game%20Files%20for%20PSVA.zip",
+      "sz": 8130427,
+      "xp": "ux0:data/",
+      "ips": [
+        "rottexpr/shareware/DEMO1_3.DMO",
+        "rottexpr/shareware/DEMO2_3.DMO",
+        "rottexpr/shareware/DEMO3_3.DMO",
+        "rottexpr/shareware/DEMO4_3.DMO",
+        "rottexpr/shareware/HUNTBGIN.RTC",
+        "rottexpr/shareware/HUNTBGIN.RTL",
+        "rottexpr/shareware/HUNTBGIN.WAD",
+        "rottexpr/shareware/REMOTE1.RTS",
+        "rottexpr/shareware/VENDOR.DOC",
+        "rottexpr/psvitaalive"
+      ]
+    },
+    {
       "t": "Official Website",
       "n": "Release Page",
       "u": "https://github.com/Northfear/rottexpr-vita/releases"

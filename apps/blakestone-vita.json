@@ -29,6 +29,28 @@
       "rec": true
     },
     {
+      "t": "Game Files",
+      "n": "Game Files (Apogee: Aliens of Gold Shareware)",
+      "u": "https://archive.org/download/psvitaalive-blakestone-vita/Game%20Files%20for%20PSVA.zip",
+      "sz": 5148911,
+      "xp": "ux0:data/",
+      "ips": [
+        "bstone/AUDIOHED.BS1",
+        "bstone/AUDIOT.BS1",
+        "bstone/VENDOR.DOC",
+        "bstone/IANIM.BS1",
+        "bstone/MAPHEAD.BS1",
+        "bstone/MAPTEMP.BS1",
+        "bstone/SANIM.BS1",
+        "bstone/VGADICT.BS1",
+        "bstone/VGAGRAPH.BS1",
+        "bstone/VGAHEAD.BS1",
+        "bstone/VSWAP.BS1",
+        "bstone/psvitaalive",
+        "bstone/Original Distribution"
+      ]
+    },
+    {
       "t": "Official Website",
       "n": "Release Page",
       "u": "https://github.com/Andiweli/BlakeStone-Vita/releases/tag/v0.5.1"
