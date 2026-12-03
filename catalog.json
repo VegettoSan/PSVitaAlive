@@ -23897,7 +23897,7 @@
         "sz": 174064,
         "xp": "ux0:data/",
         "ips": [
-          "sopwith/maps"
+          "sopwith"
         ]
       },
       {
@@ -31693,7 +31693,7 @@
         "sz": 14651352,
         "xp": "ux0:data/",
         "ips": [
-          "MightyMike/Data"
+          "MightyMike"
         ]
       },
       {
@@ -42825,7 +42825,7 @@
         "sz": 83275064,
         "xp": "ux0:data/",
         "ips": [
-          "Quakespasm/id1"
+          "Quakespasm"
         ]
       },
       {
@@ -55307,7 +55307,7 @@
         "sz": 55844440,
         "xp": "ux0:data/",
         "ips": [
-          "chocolate/iwads"
+          "chocolate"
         ]
       },
       {
@@ -55317,7 +55317,7 @@
         "sz": 48823,
         "xp": "ux0:data/",
         "ips": [
-          "chocolate/launcher"
+          "chocolate"
         ]
       },
       {
