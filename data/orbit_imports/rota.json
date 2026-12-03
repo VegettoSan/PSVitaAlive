@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "app_id": "rota",
+  "candidate_key": "gh:1481019100",
+  "repo": "ergot-lef/rota",
+  "tag": "dev",
+  "sha256": "e723bcd42b6487eab3778f7680bf5ca044a8ed0aabff80886e067a0d0003af8d"
+}

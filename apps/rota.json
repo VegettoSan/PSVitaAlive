@@ -1,0 +1,40 @@
+{
+  "id": "rota",
+  "tid": "ROTA00001",
+  "n": "Rota",
+  "d": "A 2026-style *Plague Inc.*-like for the **PS Vita** (homebrew, vita2d).",
+  "ld": "A 2026-style *Plague Inc.*-like for the **PS Vita** (homebrew, vita2d). You are the chaos: a randomly drawn strain (virus, rogue AI, crazy crypto, rumour, bank run) spreads across the real world map while the world tries to stop you. On top of that sits an *AdVenture Capitalist*-style idle layer: chaos generators with racing progress bars, milestones, managers and prestige between runs.",
+  "aids": [
+    "ergot-lef"
+  ],
+  "cid": "games",
+  "sids": [
+    "simulation"
+  ],
+  "req": "- no data",
+  "st": "Archive",
+  "v": "dev",
+  "vd": "2026-12-02",
+  "sz": 1168611,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rota/10891a63a303e3583e4c1c22ee2a44bc260fefa4b37bb271d67c9600624158df.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rota/370984120e4759425f8693ef7e55281ffbd440cf2580a637be095dc4cdcf6e53.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1481019100",
+  "su": "https://github.com/ergot-lef/rota",
+  "rp": "https://github.com/ergot-lef/rota/releases/tag/dev",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/ergot-lef/rota"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/ergot-lef/rota/releases/download/dev/rota.vpk",
+      "rec": true
+    }
+  ]
+}

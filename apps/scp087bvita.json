@@ -1,0 +1,41 @@
+{
+  "id": "scp087bvita",
+  "tid": "SCPG12345",
+  "n": "SCP-087-B",
+  "d": "SCP-087-B Unity Remake for the Playstation Vita. Based on LLFredbear0345LL version.",
+  "ld": "SCP-087-B Unity Remake for the Playstation Vita. Based on LLFredbear0345LL version.",
+  "aids": [
+    "maloneczsd"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- no data",
+  "st": "Legacy",
+  "v": "Final",
+  "vd": "2024-09-01",
+  "sz": 47696812,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/scp087bvita/37f266368fbfe4fe72a43c8a5b62cc4adb14e7c6e091218e33c6ba63d91d6962.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/scp087bvita/20baa575195384c790535cc133376d3807ce21f668c47db400e0827c3aec1db3.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/scp087bvita/391f68658be2ed6eec140c18dce2808af7e26dee0e5d6dbbf6738ba00260d960.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:850736556",
+  "su": "https://github.com/MaloneCZSD/SCP087BVita",
+  "rp": "https://github.com/MaloneCZSD/SCP087BVita/releases/tag/Final",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/MaloneCZSD/SCP087BVita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/MaloneCZSD/SCP087BVita/releases/download/Final/SCPBFinal.vpk",
+      "rec": true
+    }
+  ]
+}

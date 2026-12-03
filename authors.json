@@ -255,6 +255,21 @@
     "ic": "https://github.com/aggressivepixels.png"
   },
   {
+    "id": "ai7en",
+    "n": "ai7en",
+    "b": "Developer",
+    "av": "https://avatars.githubusercontent.com/u/42236452?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/ai7en",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "aionmagan",
     "n": "aionmagan",
     "av": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png",
@@ -3205,6 +3220,21 @@
       }
     ],
     "ic": "https://github.com/enriquesomolinos.png"
+  },
+  {
+    "id": "ergot-lef",
+    "n": "ergot-lef",
+    "b": "Developer",
+    "av": "https://avatars.githubusercontent.com/u/18703657?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/ergot-lef",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
   },
   {
     "id": "linuxmint-user",
@@ -11411,6 +11441,21 @@
       }
     ],
     "ic": "https://github.com/WeegeeDEVELOPER.png"
+  },
+  {
+    "id": "weeniemount",
+    "n": "weenie",
+    "b": "making random softwer's frfr",
+    "av": "https://avatars.githubusercontent.com/u/59868100?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/weeniemount",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
   },
   {
     "id": "weetabix",

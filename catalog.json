@@ -712,6 +712,46 @@
     ]
   },
   {
+    "id": "rota",
+    "tid": "ROTA00001",
+    "n": "Rota",
+    "d": "A 2026-style *Plague Inc.*-like for the **PS Vita** (homebrew, vita2d).",
+    "ld": "A 2026-style *Plague Inc.*-like for the **PS Vita** (homebrew, vita2d). You are the chaos: a randomly drawn strain (virus, rogue AI, crazy crypto, rumour, bank run) spreads across the real world map while the world tries to stop you. On top of that sits an *AdVenture Capitalist*-style idle layer: chaos generators with racing progress bars, milestones, managers and prestige between runs.",
+    "aids": [
+      "ergot-lef"
+    ],
+    "cid": "games",
+    "sids": [
+      "simulation"
+    ],
+    "req": "- no data",
+    "st": "Archive",
+    "v": "dev",
+    "vd": "2026-12-02",
+    "sz": 1168611,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rota/10891a63a303e3583e4c1c22ee2a44bc260fefa4b37bb271d67c9600624158df.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rota/370984120e4759425f8693ef7e55281ffbd440cf2580a637be095dc4cdcf6e53.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1481019100",
+    "su": "https://github.com/ergot-lef/rota",
+    "rp": "https://github.com/ergot-lef/rota/releases/tag/dev",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/ergot-lef/rota"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/ergot-lef/rota/releases/download/dev/rota.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "super-mario-galaxy",
     "tid": "SMGV00001",
     "n": "Super Mario Galaxy",
@@ -768,6 +808,46 @@
       "https://archive.org/download/smg-vita/shot0.png",
       "https://archive.org/download/smg-vita/shot.png",
       "https://archive.org/download/smg-vita/shot1.png"
+    ]
+  },
+  {
+    "id": "visincy",
+    "tid": "VISN00001",
+    "n": "Visincy",
+    "d": "Ручная синхронизация ROM'ов между облаком и PS Vita (по мотивам ai7en/Synchronality).",
+    "ld": "Ручная синхронизация ROM'ов между облаком и PS Vita (по мотивам ai7en/Synchronality).",
+    "aids": [
+      "ai7en"
+    ],
+    "cid": "networking",
+    "sids": [
+      "file-sharing"
+    ],
+    "req": "- no data",
+    "st": "Archive",
+    "v": "build-13",
+    "vd": "2026-12-02",
+    "sz": 1958123,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/visincy/a48830c7df0db55b9c82f9da0e60c2fd8ee4de6779f871a4b5e69100147df950.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/visincy/e22d43e838db81c03c39a502f2fddb9857feb80cc806175146faea2313cab6e3.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1480567092",
+    "su": "https://github.com/ai7en/Visincy",
+    "rp": "https://github.com/ai7en/Visincy/releases/tag/build-13",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/ai7en/Visincy"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/ai7en/Visincy/releases/download/build-13/Visincy.vpk",
+        "rec": true
+      }
     ]
   },
   {
@@ -21552,6 +21632,46 @@
     "ua": "2026-08-13T15:34:48.727072+00:00"
   },
   {
+    "id": "googleballs-app",
+    "tid": "GBAL00001",
+    "n": "Google Balls",
+    "d": "port of the remake of the 2010 google doodle for desktop, mobile, PS Vita, 3DS, Tizen, and others, too.",
+    "ld": "google balls!! that one doodle from 2010! yeah its an app now",
+    "aids": [
+      "weeniemount"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- no data",
+    "st": "Archive",
+    "v": "1.9.0",
+    "vd": "2026-08-08",
+    "sz": 625564,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/googleballs-app/5f2b858994a6d7db8e99d2ed16a38ee4c5e5d6e076f24ef271f5e4fadc6b0ef7.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/googleballs-app/46b5373da1254d44af0983a69cee742a5f08becf5288283582c82244d92f63c8.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1048681170",
+    "su": "https://github.com/weeniemount/googleballs-app",
+    "rp": "https://github.com/weeniemount/googleballs-app/releases/tag/1.9.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/weeniemount/googleballs-app"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/weeniemount/googleballs-app/releases/download/1.9.0/google_balls-psvita.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "batman-doom",
     "tid": "BATM00001",
     "n": "Batman Doom",
@@ -33909,6 +34029,47 @@
     ]
   },
   {
+    "id": "scp087bvita",
+    "tid": "SCPG12345",
+    "n": "SCP-087-B",
+    "d": "SCP-087-B Unity Remake for the Playstation Vita. Based on LLFredbear0345LL version.",
+    "ld": "SCP-087-B Unity Remake for the Playstation Vita. Based on LLFredbear0345LL version.",
+    "aids": [
+      "maloneczsd"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- no data",
+    "st": "Legacy",
+    "v": "Final",
+    "vd": "2024-09-01",
+    "sz": 47696812,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/scp087bvita/37f266368fbfe4fe72a43c8a5b62cc4adb14e7c6e091218e33c6ba63d91d6962.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/scp087bvita/20baa575195384c790535cc133376d3807ce21f668c47db400e0827c3aec1db3.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/scp087bvita/391f68658be2ed6eec140c18dce2808af7e26dee0e5d6dbbf6738ba00260d960.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:850736556",
+    "su": "https://github.com/MaloneCZSD/SCP087BVita",
+    "rp": "https://github.com/MaloneCZSD/SCP087BVita/releases/tag/Final",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/MaloneCZSD/SCP087BVita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/MaloneCZSD/SCP087BVita/releases/download/Final/SCPBFinal.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "sonic-vita",
     "tid": "SNCV00001",
     "n": "SONIC VITA",
@@ -34188,6 +34349,47 @@
     "su": "https://github.com/v-atamanenko/vitohlyad",
     "rp": "https://github.com/v-atamanenko/vitohlyad/releases",
     "ua": "2026-08-13T15:34:48.434732+00:00"
+  },
+  {
+    "id": "anapparentlynormalroom",
+    "tid": "AANR54383",
+    "n": "An Apparently Normal Room",
+    "d": "An Apparently Normal Room for Playstation Vita.",
+    "ld": "An Apparently Normal Room for Playstation Vita.",
+    "aids": [
+      "maloneczsd"
+    ],
+    "cid": "games",
+    "sids": [
+      "adventure"
+    ],
+    "req": "- no data",
+    "st": "Legacy",
+    "v": "Beta",
+    "vd": "2024-08-13",
+    "sz": 81390095,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/anapparentlynormalroom/bb21a06c145afd6a3ee624d0263a30aad989a0fe9a7b42693f8cd806a850bf69.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/anapparentlynormalroom/2b864b0a69dfe8ef20982d896fb049f08f82dce8fc2ff15a85c1a9a476043a7a.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/anapparentlynormalroom/a3f3714ba9546ca122acbff1f729b69836cafa9352ae38320b99c1636275e07e.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:841919290",
+    "su": "https://github.com/MaloneCZSD/AnApparentlyNormalRoom",
+    "rp": "https://github.com/MaloneCZSD/AnApparentlyNormalRoom/releases/tag/Beta",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/MaloneCZSD/AnApparentlyNormalRoom"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/MaloneCZSD/AnApparentlyNormalRoom/releases/download/Beta/AARNB5.vpk",
+        "rec": true
+      }
+    ]
   },
   {
     "id": "crystal-archiver",

@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "app_id": "googleballs-app",
+  "candidate_key": "gh:1048681170",
+  "repo": "weeniemount/googleballs-app",
+  "tag": "1.9.0",
+  "sha256": "8c89f1116c82cb1a6206e4e9853ada4bf66d768736fa024b64855297a4981638"
+}
