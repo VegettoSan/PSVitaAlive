@@ -33,7 +33,7 @@
     },
     {
       "t": "Data Files",
-      "n": "Data Files (Shaders)",
+      "n": "Shaders",
       "u": "https://github.com/Rinnegatamante/hrm-vita/releases/download/v.1.3.1/datafiles.zip",
       "sz": 5295,
       "xp": "ux0:data/",

@@ -33,7 +33,7 @@
     },
     {
       "t": "Data Files",
-      "n": "Data Files",
+      "n": "Configuration",
       "u": "https://archive.org/download/psvitaalive-cannonball/Data%20Files%20for%20PSVA.zip",
       "sz": 13819,
       "xp": "ux0:data/",

@@ -43,7 +43,7 @@
     },
     {
       "t": "Data Files",
-      "n": "Data Files (PrBoom+ Runtime)",
+      "n": "PrBoom+ Runtime",
       "u": "https://archive.org/download/psvitaalive-prboom-plus/Data%20Files%20for%20PSVA.zip",
       "sz": 10596332,
       "xp": "ux0:data/",

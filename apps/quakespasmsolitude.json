@@ -38,7 +38,7 @@
     },
     {
       "t": "Data Files",
-      "n": "Data Files (QuakeSpasm Engine Defaults)",
+      "n": "QuakeSpasm Engine Data",
       "u": "https://archive.org/download/psvitaalive-quakespasmsolitude/Data%20Files%20for%20PSVA.zip",
       "sz": 1150561,
       "xp": "ux0:data/",
