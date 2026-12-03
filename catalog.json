@@ -23872,7 +23872,7 @@
     ],
     "v": "v.1.0.0",
     "vd": "2026-06-05",
-    "req": "Not specified",
+    "req": "- Optional: Install Data Files and select Options > Custom Maps to play the sample missions.",
     "sz": 595151,
     "st": "Legacy",
     "ic": "https://archive.org/download/psvitaalive-sdl-sopwith-vita/icon0.png",
@@ -23889,6 +23889,16 @@
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-sdl-sopwith-vita/sdl-sopwith-vita.vpk",
         "rec": true
+      },
+      {
+        "t": "Data Files",
+        "n": "Data Files",
+        "u": "https://archive.org/download/psvitaalive-sdl-sopwith-vita/Data%20Files%20for%20PSVA.zip",
+        "sz": 174064,
+        "xp": "ux0:data/",
+        "ips": [
+          "sopwith/maps"
+        ]
       },
       {
         "t": "Official Website",
@@ -31658,7 +31668,7 @@
     ],
     "v": "v.1.0",
     "vd": "2025-02-01",
-    "req": "- libshacccg.suprx",
+    "req": "- libshacccg.suprx\n- Install the Game Files into ux0:data/MightyMike/Data/ before launching.",
     "sz": 1564753,
     "st": "Legacy",
     "ic": "https://archive.org/download/psvitaalive-mighty-mike-vita/icon0.png",
@@ -31675,6 +31685,16 @@
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-mighty-mike-vita/mighty-mike-vita.vpk",
         "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/psvitaalive-mighty-mike-vita/Game%20Files%20for%20PSVA.zip",
+        "sz": 14651352,
+        "xp": "ux0:data/",
+        "ips": [
+          "MightyMike/Data"
+        ]
       },
       {
         "t": "Official Website",
@@ -37276,7 +37296,7 @@
     ],
     "v": "v.0.8",
     "vd": "2023-10-08",
-    "req": "- libshacccg.suprx",
+    "req": "- libshacccg.suprx\n- Install Game Files (Fantasycore and the Empyrean Campaign) before launching.",
     "sz": 3515158,
     "st": "Legacy",
     "ic": "https://archive.org/download/psvitaalive-flare-rpg/icon0.png",
@@ -37293,6 +37313,16 @@
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-flare-rpg/flare-rpg.vpk",
         "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/psvitaalive-flare-rpg/Game%20Files%20for%20PSVA.zip",
+        "sz": 148543110,
+        "xp": "ux0:data/",
+        "ips": [
+          "flare"
+        ]
       },
       {
         "t": "Repository",
@@ -42770,7 +42800,7 @@
     ],
     "v": "v.1.6",
     "vd": "2023-01-15",
-    "req": "- libshacccg.suprx",
+    "req": "- libshacccg.suprx\n- Optional free alternative: LibreQuake Lite. Back up and remove any existing id1 folder before installing this alternative; it uses the same PAK filenames.",
     "sz": 2143782,
     "st": "Legacy",
     "ic": "https://archive.org/download/psvitaalive-quakespasm-spiked/icon0.png",
@@ -42787,6 +42817,16 @@
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-quakespasm-spiked/quakespasm-spiked.vpk",
         "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files (LibreQuake Lite)",
+        "u": "https://archive.org/download/psvitaalive-quakespasm-spiked/Game%20Files%20for%20PSVA.zip",
+        "sz": 83275064,
+        "xp": "ux0:data/",
+        "ips": [
+          "Quakespasm/id1"
+        ]
       },
       {
         "t": "Official Website",
@@ -55242,7 +55282,7 @@
     ],
     "v": "v.3.1",
     "vd": "2020-10-23",
-    "req": "Not specified",
+    "req": "- Game Files contains the free Freedoom Phase 1 and Phase 2 IWADs. Use Data Files for the Vita launcher resources, or provide compatible IWADs separately.",
     "sz": 7221728,
     "st": "Legacy",
     "ic": "https://archive.org/download/psvitaalive-chocolate-doom/icon0.png",
@@ -55259,6 +55299,26 @@
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-chocolate-doom/chocolate-doom.vpk",
         "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/psvitaalive-chocolate-doom/Game%20Files%20for%20PSVA.zip",
+        "sz": 55844440,
+        "xp": "ux0:data/",
+        "ips": [
+          "chocolate/iwads"
+        ]
+      },
+      {
+        "t": "Data Files",
+        "n": "Data Files",
+        "u": "https://archive.org/download/psvitaalive-chocolate-doom/Data%20Files%20for%20PSVA.zip",
+        "sz": 48823,
+        "xp": "ux0:data/",
+        "ips": [
+          "chocolate/launcher"
+        ]
       },
       {
         "t": "Official Website",
