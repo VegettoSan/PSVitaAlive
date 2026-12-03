@@ -30,7 +30,8 @@
   },
   "attempted": [
     "retrovault-vita v1.10-preview.vpk",
-    "icon0.png"
+    "icon0.png",
+    "shot_01.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-03T16:53:19+00:00",
