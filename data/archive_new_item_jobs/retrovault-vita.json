@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/retrovault-vita/351b8d36d4665eecbe34a4ce1f256e13f0b6ad4d30d71e3e1fac6d3cdc538696.png": "shot_01.png"
   },
   "attempted": [
-    "retrovault-vita v1.10-preview.vpk"
+    "retrovault-vita v1.10-preview.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-03T16:53:19+00:00",
