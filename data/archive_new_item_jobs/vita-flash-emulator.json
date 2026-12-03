@@ -35,7 +35,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-flash-emulator/1af966ffa446ecec47966e4ca36b927d809fc1f58d6e2aaacb10c7d2d3b107cd.png": "shot_02.png"
   },
   "attempted": [
-    "vita-flash-emulator v1.4.0.vpk"
+    "vita-flash-emulator v1.4.0.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-03T10:40:26+00:00",
