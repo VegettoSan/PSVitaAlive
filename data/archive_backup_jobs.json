@@ -12,6 +12,18 @@
       "title_id": "AZAHMH4UB",
       "sha256": "ed1900af488a49e2e0baf7ca8f20e0d0eb6666077430e586d77f356b92313f7b",
       "md5": "799b65f1f231ce65bfc69748c8109bfa"
+    },
+    "vitatrophy": {
+      "version": "0.3.0",
+      "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
+      "archive_identifier": "psvitaalive-vitatrophy",
+      "filename": "vitatrophy v0.3.0.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-03T23:12:21+00:00",
+      "size_bytes": 2445339,
+      "title_id": "VTRP00001",
+      "sha256": "fad470c9d06a52f0efbec1bc0f463b099cdc30b871d08a14db5b09ab1369360c",
+      "md5": "05543cd109e15263499130f76006fbc0"
     }
   },
   "superseded": {
