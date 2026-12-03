@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "pending": {
+    "f1b0bd71e3ea69292e9d577773a1b280312b5ba4c65a4910520c731a207ff601": {
+      "app_id": "7-billion-humans-vita",
+      "source_url": "https://github.com/Rinnegatamante/seven-vita/releases/download/v.1.1/datafiles.zip",
+      "identifier": "psvitaalive-7-billion-humans-vita",
+      "filename": "data_c922481a1b7294340c87b331d23089588b978be23b3dfda8d57d2a285dfe02d7.zip",
+      "size": 5435,
+      "sha256": "c922481a1b7294340c87b331d23089588b978be23b3dfda8d57d2a285dfe02d7",
+      "info": {
+        "size": 5435,
+        "md5": "32faaf60134ecc91c41769d4a2e37230",
+        "sha256": "c922481a1b7294340c87b331d23089588b978be23b3dfda8d57d2a285dfe02d7"
+      },
+      "created_at": "2026-12-03T19:13:55+00:00"
+    }
+  },
+  "completed": {}
+}
