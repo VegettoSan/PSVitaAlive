@@ -4467,8 +4467,8 @@
         "rec": true
       },
       {
-        "t": "Game Files",
-        "n": "Game Files (OpenScenarios; Requires RCT2)",
+        "t": "Data Files",
+        "n": "OpenScenarios",
         "u": "https://archive.org/download/psvitaalive-openrct2vita/Game%20Files%20for%20PSVA.zip",
         "sz": 787582,
         "xp": "ux0:data/",
@@ -21919,8 +21919,8 @@
         "rec": true
       },
       {
-        "t": "Game Files",
-        "n": "Game Files (Bonus Levels)",
+        "t": "Data Files",
+        "n": "Bonus Levels",
         "u": "https://archive.org/download/psvitaalive-supertux-classic/Game%20Files%20for%20PSVA.zip",
         "sz": 130594,
         "xp": "ux0:data/",
@@ -46696,8 +46696,8 @@
         "rec": true
       },
       {
-        "t": "Game Files",
-        "n": "Game Files (Front Lines Scenarios)",
+        "t": "Data Files",
+        "n": "Front Lines Scenarios",
         "u": "https://archive.org/download/psvitaalive-wargus/Game%20Files%20for%20PSVA.zip",
         "sz": 748416,
         "xp": "ux0:data/",
