@@ -13,6 +13,7 @@ import tempfile
 import time
 import zipfile
 from collections import Counter
+from email.utils import parsedate_to_datetime
 from pathlib import Path
 
 from scripts import archive_item_creation as initial
@@ -131,6 +132,114 @@ def stage(source, folder, app, identifier, policy):
     return name, info
 
 
+
+def process_asset(root, path, raw, app, identifier, policy, job, creds, metadata, source):
+    """Return only source/verification deferrals; ownership, PUT uncertainty
+    and checkpoint conflicts remain global hard stops."""
+    files = job["files"]
+    with tempfile.TemporaryDirectory(prefix="psva_dfu_") as td:
+        folder = Path(td)
+        saved = files.get(source)
+        if saved:
+            name, info = saved["filename"], saved["info"]
+            ext_ok = bool(re.fullmatch(r"media_[a-f0-9]{64}\.(png|jpg|webp)", name))
+            if (source in VPKS and name != VPKS[source]) or (source in ART and not ext_ok):
+                raise Deferred("PENDING_MANUAL", "Unexpected checkpoint filename")
+            if (not re.fullmatch(r"[a-f0-9]{64}", str(info.get("sha256", "")))
+                    or not re.fullmatch(r"[a-f0-9]{32}", str(info.get("md5", "")))
+                    or type(info.get("size")) is not int or not 0 < info["size"] <= MAX_VPK):
+                raise Deferred("PENDING_MANUAL", "Invalid checkpoint hashes")
+            if saved.get("verified") is True:
+                # Already verified exact public bytes on a prior run.
+                md = owned_metadata(identifier, creds[2])
+                remote = existing_file(md, name)
+                if (remote is None or str(remote.get("size")) != str(info["size"])
+                        or str(remote.get("md5", "")).lower() != info["md5"]):
+                    raise Deferred("PENDING_MANUAL", "Verified remote file changed")
+                return None
+        else:
+            try:
+                name, info = stage(source, folder, app, identifier, policy)
+            except Deferred as exc:
+                if exc.status in {"WAITING_SOURCE", "SOURCE_REVIEW", "TOO_LARGE_PENDING"}:
+                    return exc
+                raise
+            create = not files
+            if create:
+                if initial.lookup(identifier) is not None:
+                    raise Deferred("PENDING_MANUAL", "Identifier became occupied")
+            else:
+                md = owned_metadata(identifier, creds[2])
+                if existing_file(md, name) is not None:
+                    # Content-identical artwork may use an existing filename.
+                    same = [r for r in files.values() if r.get("filename") == name
+                            and r.get("info") == info and r.get("verified") is True]
+                    if not same:
+                        raise Deferred("PENDING_MANUAL", "Unplanned existing remote filename")
+                    initial.verify_remote(identifier, name, info, md, folder)
+                    files[source] = {"filename": name, "info": info, "verified": True}
+                    persist(root, job)
+                    return None
+            if read(path) != raw:
+                raise Deferred("PENDING_MANUAL", "Catalog changed")
+            files[source] = {"filename": name, "info": info, "verified": False}
+            persist(root, job)
+            initial.put_file(identifier, name, folder, creds, metadata if create else None)
+            if create:
+                initial.wait_owned_item(identifier, creds[2])
+        md = owned_metadata(identifier, creds[2])
+        try:
+            initial.verify_remote(identifier, name, info, md, folder)
+        except Deferred as exc:
+            if exc.status in {"VERIFYING", "WAITING_ARCHIVE", "WAITING_SOURCE"}:
+                return exc
+            raise
+        files[source]["verified"] = True
+        persist(root, job)
+        print(f"Daggerfall: verified {name} ({len([r for r in files.values() if r['verified']])}/13)", flush=True)
+        return None
+
+
+def rate_limit_deadline(exc, now):
+    """Respect Retry-After seconds or HTTP-date, with a 30-minute minimum."""
+    value = getattr(exc, "retry_after", None)
+    try:
+        if isinstance(value, str) and value.strip().isdigit():
+            return max(now + 1800, now + int(value.strip()))
+        if value:
+            return max(now + 1800, int(parsedate_to_datetime(value).timestamp()))
+    except (ValueError, TypeError, OverflowError, OSError):
+        pass
+    return now + 1800
+
+
+def run_assets(job, attempt, checkpoint, *, now=time.time, clock=time.monotonic,
+               budget_seconds=52 * 60):
+    """A source-specific deferral cannot block other assets or trigger repeat PUT."""
+    deadline = clock() + budget_seconds
+    files = job["files"]
+    # Reconcile the icon first. Try Imgur once per cooldown, then proceed
+    # to VPKs regardless of image-source failures. Pending files can be
+    # checked during cooldown because verification reads Archive.org only.
+    for source in [*ART, *VPKS]:
+        if clock() + (660 if source in VPKS else 120) > deadline:
+            print("Daggerfall: time budget reached; checkpoint retained", flush=True)
+            break
+        if (source in SHOTS and source not in files
+                and now() < job.get("imgur_not_before", 0)):
+            print("Daggerfall: Imgur cooldown; screenshot deferred", flush=True)
+            continue
+        exc = attempt(source)
+        if exc is None:
+            continue
+        print(f"Daggerfall: {source.rsplit('/', 1)[-1]}: {exc.status}: {exc.reason}", flush=True)
+        if (source in SHOTS and source not in files and exc.status == "WAITING_SOURCE"
+                and "HTTP 429" in exc.reason):
+            job["imgur_not_before"] = rate_limit_deadline(exc, int(now()))
+            checkpoint()
+            print("Daggerfall: Imgur rate-limited; continuing independent VPK lane", flush=True)
+
+
 def main():
     if (os.environ.get("GITHUB_REPOSITORY") != "VegettoSan/PSVitaAlive"
             or os.environ.get("GITHUB_REF") != "refs/heads/main"):
@@ -173,63 +282,8 @@ def main():
             raise Deferred("PENDING_MANUAL", "Selected destination became occupied")
     metadata = fresh.metadata(app, {"creator": fresh.author_credit(root, app),
                                     "search_title": app["name"], "repo": REPO})
-    # Artwork first gives the new item a small initial PUT. Each asset is
-    # independently checkpointed and verified; restart never reuploads.
-    deadline = time.monotonic() + 52 * 60
-    for source in [*ART, *VPKS]:
-        if time.monotonic() + 660 > deadline:
-            print("Daggerfall: time budget reached; checkpoint retained")
-            return 0
-        with tempfile.TemporaryDirectory(prefix="psva_dfu_") as td:
-            folder = Path(td)
-            saved = files.get(source)
-            if saved:
-                name, info = saved["filename"], saved["info"]
-                ext_ok = bool(re.fullmatch(r"media_[a-f0-9]{64}\.(png|jpg|webp)", name))
-                if (source in VPKS and name != VPKS[source]) or (source in ART and not ext_ok):
-                    raise Deferred("PENDING_MANUAL", "Unexpected checkpoint filename")
-                if (not re.fullmatch(r"[a-f0-9]{64}", str(info.get("sha256", "")))
-                        or not re.fullmatch(r"[a-f0-9]{32}", str(info.get("md5", "")))
-                        or type(info.get("size")) is not int or not 0 < info["size"] <= MAX_VPK):
-                    raise Deferred("PENDING_MANUAL", "Invalid checkpoint hashes")
-                if saved.get("verified") is True:
-                    # Already verified exact public bytes on a prior run.
-                    md = owned_metadata(identifier, creds[2])
-                    remote = existing_file(md, name)
-                    if (remote is None or str(remote.get("size")) != str(info["size"])
-                            or str(remote.get("md5", "")).lower() != info["md5"]):
-                        raise Deferred("PENDING_MANUAL", "Verified remote file changed")
-                    continue
-            else:
-                name, info = stage(source, folder, app, identifier, policy)
-                create = not files
-                if create:
-                    if initial.lookup(identifier) is not None:
-                        raise Deferred("PENDING_MANUAL", "Identifier became occupied")
-                else:
-                    md = owned_metadata(identifier, creds[2])
-                    if existing_file(md, name) is not None:
-                        # Content-identical artwork may use an existing filename.
-                        same = [r for r in files.values() if r.get("filename") == name
-                                and r.get("info") == info and r.get("verified") is True]
-                        if not same:
-                            raise Deferred("PENDING_MANUAL", "Unplanned existing remote filename")
-                        initial.verify_remote(identifier, name, info, md, folder)
-                        files[source] = {"filename": name, "info": info, "verified": True}
-                        persist(root, job)
-                        continue
-                if read(path) != raw:
-                    raise Deferred("PENDING_MANUAL", "Catalog changed")
-                files[source] = {"filename": name, "info": info, "verified": False}
-                persist(root, job)
-                initial.put_file(identifier, name, folder, creds, metadata if create else None)
-                if create:
-                    initial.wait_owned_item(identifier, creds[2])
-            md = owned_metadata(identifier, creds[2])
-            initial.verify_remote(identifier, name, info, md, folder)
-            files[source]["verified"] = True
-            persist(root, job)
-            print(f"Daggerfall: verified {name} ({len([r for r in files.values() if r['verified']])}/13)", flush=True)
+    run_assets(job, lambda source: process_asset(root, path, raw, app, identifier,
+                   policy, job, creds, metadata, source), lambda: persist(root, job))
     if set(files) != set(ART) | set(VPKS) or not all(r.get("verified") is True for r in files.values()):
         raise Deferred("VERIFYING", "All thirteen files must be verified before publishing")
     if read(path) != raw:
