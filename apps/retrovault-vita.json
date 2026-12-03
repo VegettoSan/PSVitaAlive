@@ -1,0 +1,40 @@
+{
+  "id": "retrovault-vita",
+  "tid": "RETROVLT1",
+  "n": "RetroVault Vita",
+  "d": "Native PS Vita game library with integrated emulation, offline metadata, online cover/details lookup, screenshots and Wi-Fi imports. Bring your own lawful ROMs. Public beta.",
+  "ld": "A native PS Vita game library with integrated emulation, offline game information, online cover/details lookup, and manual customization. Browse your collection, open a game's details, and play from the same RetroVault installation.",
+  "aids": [
+    "humpelfunftel"
+  ],
+  "cid": "emulators",
+  "sids": [
+    "multi-system"
+  ],
+  "req": "- This public beta supports NES, SNES, GB, GBC, GBA, Nintendo DS, Sega Master System, Game Gear, and Mega Drive / Genesis. Users must supply their own lawful games. No ROMs, dumped BIOS, commercial box art, or DS device plugins are included.\n- Use a homebrew-enabled Vita with VitaShell. Close RetroVault and back up ux0:/data/RetroVault/ before updating. Install the VPK over the existing bubble; do not uninstall or delete your data first. Launch it once, put extracted ROM files directly in ux0:/data/RetroVault/roms/<console>/, and use START → Rescan ROMs. The VPK already includes offline metadata.\n- Nintendo DS additionally requires kubridge ≥0.3.1 and libshacccg.suprx, installed separately. DS remains experimental; compatibility and speed vary. Do not assume the common non-DS quick-menu controls apply to DS.\n- Public beta: feedback is welcome. Users must supply their own lawful game files. No game ROMs, dumped BIOS, commercial box art, or DS device plugins are included in the installer or application source.\n- Use an already homebrew-enabled PS Vita with VitaShell. RetroVault does not install firmware modifications or device plugins. Have sufficient free storage for installation and your data: the two bundled metadata databases alone occupy about 418 MiB uncompressed.\n- Put your extracted game files directly inside the relevant console folder below. The scan is not recursive; do not leave games in ZIP archives or nested game folders for playback.\n- Nintendo DS: separately installed kubridge 0.3.1 or newer and libshacccg.suprx are required. RetroVault does not include or install them. DS uses its own PS-button pause menu rather than the common quick-menu shortcut. See the full user guide before using DS.\n- Online lookup needs Wi-Fi, a correct Vita date/time, and the temporary LAN transfer session closed. It uses approved indexed libretro-thumbnails artwork and accepted DS GameTDB routes; descriptions use verified Wikipedia/Wikidata identities. It is not an unrestricted internet image search and does not upload ROM contents.\n- Missing information does not necessarily mean a bad ROM. Playable revisions, alternate dumps, patches, filenames, and unavailable source mappings can affect identification or coverage. Some ordinary revision and alternate-title entries also have known artwork-mapping gaps in 1.10, even when a suitable image exists upstream. Metadata and artwork can succeed independently. Automatic lookup preserves existing/manual covers and manual metadata.",
+  "st": "Archive",
+  "v": "1.10-preview",
+  "vd": "2026-12-02",
+  "sz": 68218032,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/retrovault-vita/4c8e687d2487bc97115f791321bf2a94901894802e90fcb04a570361ca25fa33.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/retrovault-vita/351b8d36d4665eecbe34a4ce1f256e13f0b6ad4d30d71e3e1fac6d3cdc538696.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1480403266",
+  "su": "https://github.com/Humpelfunftel/RetroVault-Vita",
+  "rp": "https://github.com/Humpelfunftel/RetroVault-Vita/releases/tag/v1.10",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/Humpelfunftel/RetroVault-Vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/Humpelfunftel/RetroVault-Vita/releases/download/v1.10/RetroVaultBeta-1.10.vpk",
+      "rec": true
+    }
+  ]
+}
