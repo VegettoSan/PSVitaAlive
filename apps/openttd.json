@@ -38,7 +38,7 @@
       "sz": 16431971,
       "xp": "ux0:data/",
       "ips": [
-        "openttd/baseset/opengfx"
+        "openttd"
       ]
     },
     {
@@ -48,7 +48,7 @@
       "sz": 13164354,
       "xp": "ux0:data/",
       "ips": [
-        "openttd/baseset/opensfx"
+        "openttd"
       ]
     },
     {
