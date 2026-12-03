@@ -32,6 +32,23 @@
       "rec": true
     },
     {
+      "t": "Game Files",
+      "n": "Game Files (Apogee Shareware: Keen 4)",
+      "u": "https://archive.org/download/psvitaalive-commander-genius/Game%20Files%20for%20PSVA.zip",
+      "sz": 778387,
+      "xp": "ux0:data/",
+      "ips": [
+        "CommanderGenius/games/KEEN4/KEEN4E.EXE",
+        "CommanderGenius/games/KEEN4/VENDOR.DOC",
+        "CommanderGenius/games/KEEN4/GAMEMAPS.CK4",
+        "CommanderGenius/games/KEEN4/AUDIO.CK4",
+        "CommanderGenius/games/KEEN4/EGAGRAPH.CK4",
+        "CommanderGenius/games/KEEN4/DOPEFISH.ANS",
+        "CommanderGenius/games/KEEN4/ORDER.FRM",
+        "CommanderGenius/psvitaalive"
+      ]
+    },
+    {
       "t": "Official Website",
       "n": "Release Page",
       "u": "https://github.com/Northfear/Commander-Genius/releases"
