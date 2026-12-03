@@ -164,7 +164,11 @@ def fetch_image(url, target):
                         current = urljoin(current, dest)
                         continue
                     if r.status_code != 200:
-                        raise Deferred("WAITING_SOURCE", f"Media returned HTTP {r.status_code}")
+                        exc = Deferred("WAITING_SOURCE", f"Media returned HTTP {r.status_code}")
+                        if r.status_code == 429:
+                            # Callers may persist a cooldown; never retry inside this request.
+                            exc.retry_after = r.headers.get("Retry-After")
+                        raise exc
                     length = r.headers.get("Content-Length")
                     if length and (not length.isdigit() or int(length) > MAX_BYTES):
                         raise Deferred("TOO_LARGE_PENDING", "Media exceeds byte limit")
