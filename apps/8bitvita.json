@@ -16,9 +16,9 @@
   "v": "1.2",
   "vd": "2021-07-20",
   "sz": 53153,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/8bitvita/0e45b1b7e06123d93686afb305a9002ca0cecdfe57e4abc9713f0f6a4012bead.png",
+  "ic": "https://archive.org/download/psvitaalive-8bitvita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/8bitvita/0e45b1b7e06123d93686afb305a9002ca0cecdfe57e4abc9713f0f6a4012bead.png"
+    "https://archive.org/download/psvitaalive-8bitvita/icon0.png"
   ],
   "sn": "Orbit",
   "si": "gh:385528833",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/Ibrahim778/8BitVita/releases/download/V1.2/8BitVitaCompanion.vpk",
+      "u": "https://archive.org/download/psvitaalive-8bitvita/8bitvita%20v1.2.vpk",
       "rec": true
     }
   ]
