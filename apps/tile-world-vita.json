@@ -28,6 +28,13 @@
       "rec": true
     },
     {
+      "t": "Game Files",
+      "n": "Game Files (CCLP5)",
+      "u": "https://archive.org/download/psvitaalive-tile-world-vita/Game%20Files%20for%20PSVA.zip",
+      "sz": 262573,
+      "xp": "ux0:app/"
+    },
+    {
       "t": "Official Website",
       "n": "Release Page",
       "u": "https://github.com/koolaidxk1d/tworld-vita/releases/tag/1.0.0"

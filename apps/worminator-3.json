@@ -32,6 +32,16 @@
       "rec": true
     },
     {
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/psvitaalive-worminator-3/Game%20Files%20for%20PSVA.zip",
+      "sz": 14823715,
+      "xp": "ux0:data/",
+      "ips": [
+        "worminator/data"
+      ]
+    },
+    {
       "t": "Official Website",
       "n": "Official Website",
       "u": "https://kyuhen.customprotocol.com/en/submissions/worminator3/"

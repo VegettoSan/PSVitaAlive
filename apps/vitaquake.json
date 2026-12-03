@@ -32,6 +32,16 @@
       "rec": true
     },
     {
+      "t": "Game Files",
+      "n": "Game Files (LibreQuake freepak)",
+      "u": "https://archive.org/download/psvitaalive-vitaquake/Game%20Files%20for%20PSVA.zip",
+      "sz": 37610263,
+      "xp": "ux0:data/",
+      "ips": [
+        "Quake/id1"
+      ]
+    },
+    {
       "t": "Official Website",
       "n": "Official Website",
       "u": "http://wololo.net/talk/viewtopic.php?f=116&t=46185"

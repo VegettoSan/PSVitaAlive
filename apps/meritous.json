@@ -32,6 +32,16 @@
       "rec": true
     },
     {
+      "t": "Game Files",
+      "n": "Game Files (No Music)",
+      "u": "https://archive.org/download/psvitaalive-meritous/Game%20Files%20for%20PSVA.zip",
+      "sz": 1103185,
+      "xp": "ux0:data/",
+      "ips": [
+        "meritous"
+      ]
+    },
+    {
       "t": "Official Website",
       "n": "Official Website",
       "u": "https://www.psx-place.com/threads/meritous.31996/"

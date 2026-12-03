@@ -32,6 +32,16 @@
       "rec": true
     },
     {
+      "t": "Game Files",
+      "n": "Game Files (Front Lines Scenarios)",
+      "u": "https://archive.org/download/psvitaalive-wargus/Game%20Files%20for%20PSVA.zip",
+      "sz": 748416,
+      "xp": "ux0:data/",
+      "ips": [
+        "Wargus/maps/fl"
+      ]
+    },
+    {
       "t": "Official Website",
       "n": "Release Page",
       "u": "https://github.com/Northfear/stratagus-vita/releases"

@@ -32,6 +32,18 @@
       "rec": true
     },
     {
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/psvitaalive-enigma/Game%20Files%20for%20PSVA.zip",
+      "sz": 72487433,
+      "xp": "ux0:data/",
+      "ips": [
+        "enigma/data",
+        "enigma/doc",
+        "enigma/locale"
+      ]
+    },
+    {
       "t": "Official Website",
       "n": "Release Page",
       "u": "https://github.com/rsn8887/Enigma/releases/tag/1.16"
