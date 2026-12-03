@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Preserve explicitly approved official Data Files ZIPs in existing owned items.
+"""Automatically preserve eligible official Data Files ZIPs in existing owned items.
 
 No item creation, no Game Files, no VPK, no generated catalog edits.
-An exact source/size/SHA-256 and documented redistribution approval are required.
+Existing preservation exclusions, official source metadata and verified bytes apply.
 """
 from __future__ import annotations
 
@@ -21,6 +21,7 @@ from urllib.parse import urlparse, unquote
 from scripts.archive_backup_batch import (
     ROOT, Deferred, VALID_ID, load_policy, policy_entry, source_matches_approved,
     owned_metadata, existing_file, stream_download, git_publish, public_url, now_utc,
+    official_asset_metadata,
 )
 from scripts.archive_backup_batch_preview import upload_map
 from scripts.archive_media_backup import LOG, resolve_target
@@ -66,6 +67,15 @@ def job_key(app_id, url):
 
 def eligible_link(link):
     return isinstance(link, dict) and str(link.get("type", "")).strip().lower() == "data files"
+
+
+def archive_hosted(url):
+    try:
+        u = urlparse(url)
+        return (u.scheme == "https" and u.netloc.lower() in {"archive.org", "www.archive.org"}
+                and u.path.startswith("/download/"))
+    except (ValueError, TypeError, AttributeError):
+        return False
 
 
 def official_zip_url(url):
@@ -144,8 +154,9 @@ def candidate(root, path, app, source, policy, approvals, known, counts):
     if sum(eligible_link(l) and l.get("url") == source for l in app.get("links", [])) != 1:
         raise Deferred("PENDING_MANUAL", "Ambiguous canonical Data Files link")
     proof = approval_for(approvals, app_id, source)
-    if not proof:
-        raise Deferred("APPROVAL_REQUIRED", "Exact size, SHA-256 and redistribution evidence required")
+    entries = approvals.get(app_id, {})
+    if not isinstance(entries, dict) or (source in entries and proof is None):
+        raise Deferred("SOURCE_REVIEW", "Invalid explicit asset override")
     identifier, _ = resolve_target(app, known)
     if not identifier:
         raise Deferred("ITEM_REVIEW", "No unambiguous managed destination")
@@ -156,38 +167,55 @@ def candidate(root, path, app, source, policy, approvals, known, counts):
 
 
 def run_one(root, path, raw, source, identifier, proof, state, creds):
-    # Identity, approval, and ownership have already been checked under the
+    # Identity and existing preservation policy have been checked under the
     # shared publisher lock. Check canonical bytes again immediately before writes.
     if read_json(path) != raw:
         raise Deferred("PENDING_MANUAL", "Canonical app changed")
     key = job_key(path.stem, source)
-    name = "data_" + proof["sha256"] + ".zip"
-    record = {"app_id": path.stem, "source_url": source, "identifier": identifier,
-              "filename": name, "size": proof["size"], "sha256": proof["sha256"]}
     pending = state["pending"].get(key)
     completed = state["completed"].get(key)
     saved = pending or completed
-    if saved and any(saved.get(k) != v for k, v in record.items()):
-        raise Deferred("PENDING_MANUAL", "Checkpoint conflicts with current approved source")
     md = owned_metadata(identifier, creds[2])
     with tempfile.TemporaryDirectory(prefix="psva_data_") as tmp:
         folder = Path(tmp)
         if saved:
-            info = saved["info"]
-            if (info.get("size") != proof["size"] or info.get("sha256") != proof["sha256"]
+            size, sha = saved.get("size"), saved.get("sha256")
+            if (type(size) is not int or not 0 < size <= MAX_BYTES
+                    or not isinstance(sha, str) or not re.fullmatch(r"[a-f0-9]{64}", sha)):
+                raise Deferred("PENDING_MANUAL", "Invalid Data Files checkpoint")
+            name = "data_" + sha + ".zip"
+            record = {"app_id": path.stem, "source_url": source, "identifier": identifier,
+                      "filename": name, "size": size, "sha256": sha}
+            if any(saved.get(k) != v for k, v in record.items()) or (
+                    proof and (proof["size"] != size or proof["sha256"] != sha)):
+                raise Deferred("PENDING_MANUAL", "Checkpoint conflicts with source or override")
+            info = saved.get("info", {})
+            if (info.get("size") != size or info.get("sha256") != sha
                     or not re.fullmatch(r"[a-f0-9]{32}", str(info.get("md5", "")))):
                 raise Deferred("PENDING_MANUAL", "Invalid Data Files checkpoint digest")
-            # Reconcile without requiring the upstream download to survive.
+            # No upstream read or repeated PUT after a durable checkpoint.
             if existing_file(md, name) is None:
                 raise Deferred("VERIFYING", "Prior transfer not visible; no repeat PUT")
         else:
-            local = folder / name
-            size, md5, sha = stream_download(source, local, proof["size"],
+            expected_size, expected_sha = official_asset_metadata(
+                {"source_url": source}, extension=".zip")
+            if not 0 < expected_size <= MAX_BYTES:
+                raise Deferred("TOO_LARGE_PENDING", "Official Data Files ZIP exceeds limit")
+            if proof:
+                if proof["size"] != expected_size or (expected_sha and proof["sha256"] != expected_sha):
+                    raise Deferred("SOURCE_REVIEW", "Explicit override differs from official metadata")
+                expected_sha = proof["sha256"]
+            local = folder / "source.tmp"
+            size, md5, sha = stream_download(source, local, expected_size,
                                             deadline=time.monotonic() + 180)
-            if size != proof["size"] or sha != proof["sha256"]:
-                raise Deferred("SOURCE_REVIEW", "Source differs from approved size or SHA-256")
+            if size != expected_size or (expected_sha and sha != expected_sha):
+                raise Deferred("SOURCE_REVIEW", "Source differs from official size or SHA-256")
             validate_zip(local)
             info = {"size": size, "md5": md5, "sha256": sha}
+            name = "data_" + sha + ".zip"
+            local.rename(folder / name)
+            record = {"app_id": path.stem, "source_url": source, "identifier": identifier,
+                      "filename": name, "size": size, "sha256": sha}
             md = owned_metadata(identifier, creds[2])
             if existing_file(md, name) is None:
                 if any(r.get("identifier") == identifier and r.get("filename") == name
@@ -238,7 +266,8 @@ def main():
             if not eligible_link(link):
                 continue
             source = link.get("url")
-            if isinstance(source, str) and urlparse(source).hostname == "archive.org":
+            if archive_hosted(source):
+                rows.append({"app_id": path.stem, "status": "ALREADY_HOSTED"})
                 continue
             try:
                 identifier, proof = candidate(root, path, app, source, policy, approvals, known, counts)
