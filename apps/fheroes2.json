@@ -46,6 +46,16 @@
       "n": "VPK",
       "u": "https://archive.org/download/psvitaalive-fheroes2/fheroes2%20v1.1.18--zip-c5d1669f048e1ac3.vpk",
       "rec": true
+    },
+    {
+      "t": "Game Files",
+      "n": "Game Files English Demo",
+      "u": "https://archive.org/download/psvitaalive-fheroes2/Game%20Files%20for%20PSVA.zip",
+      "sz": 45620097,
+      "xp": "ux0:data/",
+      "ips": [
+        "fheroes2"
+      ]
     }
   ],
   "sn": "NeoVitaDB",

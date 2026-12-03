@@ -36,6 +36,16 @@
       "n": "VPK",
       "u": "https://archive.org/download/psvitaalive-openrct2vita/openrct2vita%20OpenRCT2Vitav.1.0.3--3f87ce9fd2ac37f6f5283511.vpk",
       "rec": true
+    },
+    {
+      "t": "Game Files",
+      "n": "Game Files (OpenScenarios; Requires RCT2)",
+      "u": "https://archive.org/download/psvitaalive-openrct2vita/Game%20Files%20for%20PSVA.zip",
+      "sz": 787582,
+      "xp": "ux0:data/",
+      "ips": [
+        "OpenRCT2/rct2/Scenarios/PSVitaAlive - OpenScenarios"
+      ]
     }
   ]
 }

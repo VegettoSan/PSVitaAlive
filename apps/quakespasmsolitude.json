@@ -35,6 +35,17 @@
       "n": "VPK",
       "u": "https://archive.org/download/psvitaalive-quakespasmsolitude/quakespasmsolitude%20v0.1.0.vpk",
       "rec": true
+    },
+    {
+      "t": "Data Files",
+      "n": "Data Files (QuakeSpasm Engine Defaults)",
+      "u": "https://archive.org/download/psvitaalive-quakespasmsolitude/Data%20Files%20for%20PSVA.zip",
+      "sz": 1150561,
+      "xp": "ux0:data/",
+      "ips": [
+        "Quakespasm/quakespasm.pak",
+        "Quakespasm/psvitaalive-solitude"
+      ]
     }
   ]
 }

@@ -32,6 +32,16 @@
       "rec": true
     },
     {
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/psvitaalive-hex-a-hop-vita/Game%20Files%20for%20PSVA.zip",
+      "sz": 10356534,
+      "xp": "ux0:data/",
+      "ips": [
+        "hex-a-hop"
+      ]
+    },
+    {
       "t": "Official Website",
       "n": "Release Page",
       "u": "https://github.com/withLogic/hexahop-vita/releases"
