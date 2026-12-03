@@ -34,7 +34,7 @@
     "shot_01.png",
     "SOURCES.txt"
   ],
-  "status": "CREATING",
+  "status": "PUBLISHED_VERIFIED",
   "created_at": "2026-12-03T16:53:19+00:00",
   "source_spec": {
     "automatic": true,
@@ -49,5 +49,6 @@
     "size": 68218032,
     "sha256": "ea9dc3159baf1a48e1133b3567824c1a32a3c053c574833c4313fa283ac13f30",
     "creator": "Humpelfunftel"
-  }
+  },
+  "completed_at": "2026-12-03T16:59:16+00:00"
 }
