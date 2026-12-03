@@ -1,0 +1,56 @@
+{
+  "app_id": "scp087bvita",
+  "identifier": "psvitaalive-scp087bvita",
+  "source_url": "https://github.com/MaloneCZSD/SCP087BVita/releases/download/Final/SCPBFinal.vpk",
+  "files": {
+    "scp087bvita Final--f4ed8fa656b74c5ddf5a54ec.vpk": {
+      "size": 47696812,
+      "md5": "9ad246df36b97c90655fb5a8950a9c64",
+      "sha256": "65e41fd822fd474f1100d5066d018c75bfeabc0501a5c01367f8ae8de7b11a62"
+    },
+    "icon0.png": {
+      "size": 3652,
+      "md5": "a6ed2532a2875f7f366c2082f61f4ddd",
+      "sha256": "37f266368fbfe4fe72a43c8a5b62cc4adb14e7c6e091218e33c6ba63d91d6962"
+    },
+    "shot_01.png": {
+      "size": 125977,
+      "md5": "41cc8e48b90ddf6e83b7d7b360124ee6",
+      "sha256": "20baa575195384c790535cc133376d3807ce21f668c47db400e0827c3aec1db3"
+    },
+    "shot_02.png": {
+      "size": 141746,
+      "md5": "416dea235ac78888c4f2cdf8be4d9020",
+      "sha256": "391f68658be2ed6eec140c18dce2808af7e26dee0e5d6dbbf6738ba00260d960"
+    },
+    "SOURCES.txt": {
+      "size": 813,
+      "md5": "f16c633fa5a65a74bc4aeb054b6561a1",
+      "sha256": "b9860142934bc990a099b827250791c25a7e290dc03b179d6c04d08b581223c4"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/scp087bvita/37f266368fbfe4fe72a43c8a5b62cc4adb14e7c6e091218e33c6ba63d91d6962.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/scp087bvita/20baa575195384c790535cc133376d3807ce21f668c47db400e0827c3aec1db3.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/scp087bvita/391f68658be2ed6eec140c18dce2808af7e26dee0e5d6dbbf6738ba00260d960.png": "shot_02.png"
+  },
+  "attempted": [
+    "scp087bvita Final--f4ed8fa656b74c5ddf5a54ec.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-03T17:18:35+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "SCPG12345",
+    "name": "SCP-087-B",
+    "search_title": "SCP-087-B",
+    "version": "Final",
+    "repo": "MaloneCZSD/SCP087BVita",
+    "tag": "Final",
+    "asset": "SCPBFinal.vpk",
+    "url": "https://github.com/MaloneCZSD/SCP087BVita/releases/download/Final/SCPBFinal.vpk",
+    "size": 47696812,
+    "sha256": "65e41fd822fd474f1100d5066d018c75bfeabc0501a5c01367f8ae8de7b11a62",
+    "creator": "MaloneCZSD"
+  }
+}
