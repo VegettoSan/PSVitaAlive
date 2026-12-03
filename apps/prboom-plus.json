@@ -32,22 +32,26 @@
       "t": "Game Files",
       "n": "Game Files (Freedoom and FreeDM)",
       "u": "https://archive.org/download/psvitaalive-prboom-plus/Game%20Files%20for%20PSVA.zip",
-      "sz": 77683408,
+      "sz": 81311482,
       "xp": "ux0:data/",
       "ips": [
-        "prboom/iwads"
+        "prboom/iwads/freedoom1.wad",
+        "prboom/iwads/freedoom2.wad",
+        "prboom/iwads/freedm.wad",
+        "prboom/psvitaalive-prboom-game"
       ]
     },
     {
       "t": "Data Files",
       "n": "Data Files (PrBoom+ Runtime)",
       "u": "https://archive.org/download/psvitaalive-prboom-plus/Data%20Files%20for%20PSVA.zip",
-      "sz": 6366842,
+      "sz": 10596332,
       "xp": "ux0:data/",
       "ips": [
         "prboom/prboom-plus.cfg",
         "prboom/prboom-plus.wad",
         "prboom/TimGM6mb.sf2",
+        "prboom/iwads/doom1.wad",
         "prboom/psvitaalive-prboom-data"
       ]
     },
