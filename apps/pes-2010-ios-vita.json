@@ -16,10 +16,10 @@
   "v": "0.1-preview",
   "vd": "2026-12-03",
   "sz": 1968812,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pes-2010-ios-vita/24692e7a3c30c4d988a1815b78c838a01d1c433f6365351cb7196cdadc33b7ad.png",
+  "ic": "https://archive.org/download/psvitaalive-pes-2010-ios-vita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pes-2010-ios-vita/2412b9aee40a22b594ac81e2bd6fe976ed8b094638c0a5b3906d7c96c1ec023a.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pes-2010-ios-vita/15c91fa379948f199f7d02c0303354d2430ea9ece41e8047e63a9d25d51ce895.png"
+    "https://archive.org/download/psvitaalive-pes-2010-ios-vita/shot_01.png",
+    "https://archive.org/download/psvitaalive-pes-2010-ios-vita/shot_02.png"
   ],
   "sn": "Orbit",
   "si": "gh:1481605621",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/MetalSyntax/PES-2010-iOS-vita/releases/download/v0.1/pes2010ios.vpk",
+      "u": "https://archive.org/download/psvitaalive-pes-2010-ios-vita/pes-2010-ios-vita%20v0.1-preview.vpk",
       "rec": true
     }
   ]
