@@ -16,10 +16,10 @@
   "v": "0.2.0-preview",
   "vd": "2026-12-03",
   "sz": 1831107,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pes-2012-ios-vita/f239f9fc1d7591f41c05e7baf3c3f7b4495a9a97ead3146e47d830bb32dd442b.png",
+  "ic": "https://archive.org/download/psvitaalive-pes-2012-ios-vita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pes-2012-ios-vita/81a08f3d3c5b2ec33dc0edd44cc932c6b96a0efc2dd7c9bd8cb3d28882ca610a.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pes-2012-ios-vita/38633ce975493f8c44abaddd87c0638eafe0a5ca2e031cc968f5202d65bdfcd8.png"
+    "https://archive.org/download/psvitaalive-pes-2012-ios-vita/shot_01.png",
+    "https://archive.org/download/psvitaalive-pes-2012-ios-vita/shot_02.png"
   ],
   "sn": "Orbit",
   "si": "gh:1456088080",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/MetalSyntax/PES-2012-iOS-vita/releases/download/v0.2.0/pes2012ios.vpk",
+      "u": "https://archive.org/download/psvitaalive-pes-2012-ios-vita/pes-2012-ios-vita%20v0.2.0-preview.vpk",
       "rec": true
     }
   ]
