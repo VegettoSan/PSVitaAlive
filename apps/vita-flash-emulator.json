@@ -16,10 +16,10 @@
   "v": "1.4.0",
   "vd": "2026-11-29",
   "sz": 9722231,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-flash-emulator/b219a8c41ac1dfc2d7752d20ab39c9bd448fdefe988dbb9c22bff0dad70dbfbc.png",
+  "ic": "https://archive.org/download/psvitaalive-vita-flash-emulator/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-flash-emulator/bbd3d486de59a78aee00db09bd4aa0858631807f4dfe170e98ab8d90d6033422.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-flash-emulator/1af966ffa446ecec47966e4ca36b927d809fc1f58d6e2aaacb10c7d2d3b107cd.png"
+    "https://archive.org/download/psvitaalive-vita-flash-emulator/shot_01.png",
+    "https://archive.org/download/psvitaalive-vita-flash-emulator/shot_02.png"
   ],
   "sn": "Orbit",
   "si": "gh:1393744955",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/ibrahim-dogan/vita-flash-emulator/releases/download/v1.4.0/rufflevita.vpk",
+      "u": "https://archive.org/download/psvitaalive-vita-flash-emulator/vita-flash-emulator%20v1.4.0.vpk",
       "rec": true
     }
   ]

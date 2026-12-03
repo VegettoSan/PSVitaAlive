@@ -41,7 +41,7 @@
     "shot_02.png",
     "SOURCES.txt"
   ],
-  "status": "CREATING",
+  "status": "PUBLISHED_VERIFIED",
   "created_at": "2026-12-03T10:40:26+00:00",
   "source_spec": {
     "automatic": true,
@@ -56,5 +56,6 @@
     "size": 9722231,
     "sha256": "15d36ebe07e3458bc45ed0af972e235477825353c7b129b6f94b707b6514c851",
     "creator": "Ibrahim Dogan"
-  }
+  },
+  "completed_at": "2026-12-03T14:08:57+00:00"
 }
