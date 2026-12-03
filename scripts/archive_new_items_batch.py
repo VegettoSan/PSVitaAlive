@@ -27,7 +27,7 @@ from scripts import archive_item_creation as initial
 from scripts.archive_backup_batch import (
     ROOT, Deferred, HARD_MAX_FILE, download_source, expected_filename,
     official_asset_metadata,
-    git_publish, load_policy, policy_entry, now_utc, public_url, save_canonical,
+    git_publish, load_policy, policy_entry, now_utc, public_url, save_canonical, stream_download,
 )
 from scripts.archive_backup_batch_preview import catalog_current_asset, upload_map
 from scripts.archive_media_backup import resolve_image, safe_media_url, catalog_artwork_provider, category_fallback_artwork
@@ -209,6 +209,39 @@ def validate_vpk_title(path, expected):
             raise ValueError()
     except (ValueError, UnicodeError, struct.error, OSError, RuntimeError, zipfile.BadZipFile, NotImplementedError):
         raise Deferred("PENDING_MANUAL", "VPK Title ID/structure does not match canonical record") from None
+
+
+def verify_archive_search_vpks(identifier, entries, other_title_id, *, download=None):
+    """Bounded read-only fallback for an owned, canonically indexed search hit."""
+    if download is None:
+        download = stream_download
+    per_file = 32 * 1024 * 1024
+    if not 1 <= len(entries) <= 8:
+        return False
+    files = {}
+    for row in entries:
+        name, size, md5 = row.get("name"), str(row.get("size")), row.get("md5")
+        if (not isinstance(name, str) or not re.fullmatch(r"[^/\\\x00-\x1f]+\.vpk", name, re.I)
+                or name.casefold() in files or not re.fullmatch(r"[0-9]{1,10}", size)
+                or not 0 < int(size) <= per_file
+                or not isinstance(md5, str) or not re.fullmatch(r"[0-9a-fA-F]{32}", md5)):
+            return False
+        files[name.casefold()] = (name, int(size), md5.lower())
+    if sum(size for _, size, _ in files.values()) > 96 * 1024 * 1024:
+        return False
+    deadline = time.monotonic() + 45
+    try:
+        with tempfile.TemporaryDirectory(prefix="owned-vpk-identity-") as folder:
+            local = Path(folder) / "asset.vpk"
+            for name, size, md5 in files.values():
+                got_size, got_md5, _ = download(public_url(identifier, name), local, size,
+                                                archive=True, deadline=deadline)
+                if (got_size, got_md5) != (size, md5):
+                    return False
+                validate_vpk_title(local, other_title_id)
+    except (Deferred, OSError):
+        return False
+    return True
 
 
 def auto_spec(root, app, app_id, counts, job=None):
@@ -432,7 +465,7 @@ def run_one(root, app_id, spec, creds, counts):
     def choose():
         candidate = initial.select_destination(app_id, creds[2],
             search=lambda owner: initial.search_pilot(owner, app_id, spec["search_title"]),
-            unrelated=initial.catalog_search_exclusions(root, app))
+            unrelated=initial.catalog_search_exclusions(root, app, verify_other_vpks=verify_archive_search_vpks))
         if candidate.casefold() in reserved:
             raise Deferred("PENDING_MANUAL", "Identifier reserved by another app checkpoint")
         return candidate
