@@ -66,3 +66,7 @@ Use the workflow report data-files.json to review APPROVAL_REQUIRED,
 SOURCE_REVIEW, ITEM_REVIEW, VERIFYING and PUBLISHED_VERIFIED. An empty
 approval inventory means no Data Files uploads or URL replacements.
 No production transfer is authorized by a PR; validate the branch first.
+
+## Explicit Daggerfall v0.4.2 exception
+
+Maintainer requested all seven official language VPKs and the six canonical artwork URLs. `scripts/archive_daggerfall_multilingual.py` now handles only that exact application, Title ID and release. It retains the canonical link names and all other metadata, including the existing third-party Game Files URL. Maximum 600 MiB per VPK; official asset size/digest (when present), bounded ZIP CRC and real SFO Title ID checks precede each upload. All thirteen files must be independently verified before any canonical link is replaced. Checkpoint: `data/archive_daggerfall_v042.json`; an uncertain transfer is not repeated. The existing publisher lock and scheduled preservation workflow resume this work. Future versions require a new review; this does not relax the general unique-VPK rule. The maintainer's request is not a legal determination of rights in third-party assets. The two non-Archive Data Files links in the catalog at this review were official shader ZIPs for Human Resource Machine Vita and 7 Billion Humans Vita; their upstream README distinguishes the ZIP from the separately obtained commercial game, but no explicit redistribution license was established, so the approval inventory remains empty pending review.
