@@ -16,9 +16,9 @@
   "v": "1.0.0",
   "vd": "2026-12-03",
   "sz": 158541,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitacompanion/36b86df3d64cd7a5f412162c3406099a34d9996e4980d39dfd40db928a440605.png",
+  "ic": "https://archive.org/download/psvitaalive-vitacompanion/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitacompanion/a2c03f5d827bc855ea322a9d122deee723941ba7e1dca5c413f4b2275d0e1356.png"
+    "https://archive.org/download/psvitaalive-vitacompanion/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:1472793547",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/madedaliant/VitaCompanion/releases/download/v1.0.0/VitaCompanion.vpk",
+      "u": "https://archive.org/download/psvitaalive-vitacompanion/vitacompanion%20v1.0.0.vpk",
       "rec": true
     }
   ]
