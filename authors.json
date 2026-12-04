@@ -8441,6 +8441,21 @@
     "ic": "https://github.com/OrbitalFlagStudio.png"
   },
   {
+    "id": "originalflava",
+    "n": "originalflava",
+    "av": "https://avatars.githubusercontent.com/u/135569719?v=4",
+    "b": "Developer",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/originalflava",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "orion",
     "n": "Orion",
     "av": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png",
