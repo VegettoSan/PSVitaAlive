@@ -16,7 +16,14 @@ add_executable(PSVACommunityTLS main.cpp "${CLIENT}/source/network/community_htt
 target_include_directories(PSVACommunityTLS PRIVATE "${CLIENT}/include")
 set_source_files_properties("${CLIENT}/source/network/community_http_client.cpp" PROPERTIES COMPILE_DEFINITIONS "PSVITAALIVE_CURL_LIFECYCLE_PROXY")
 target_compile_options(PSVACommunityTLS PRIVATE -Os)
-target_link_libraries(PSVACommunityTLS vita2d png jpeg z SceDisplay_stub SceGxm_stub ScePgf_stub SceCommonDialog_stub SceCtrl_stub SceSysmodule_stub SceNet_stub SceNetCtl_stub SceIofilemgr_stub SceLibKernel_stub SceSysmem_stub curl ssl crypto m "-Wl,--start-group" stdc++ pthread "-Wl,--end-group")
+# Static dependencies must follow their consumers (vita2d and curl).
+target_link_libraries(PSVACommunityTLS
+  vita2d png jpeg
+  SceDisplay_stub SceGxm_stub ScePgf_stub SceCommonDialog_stub
+  SceAppMgr_stub SceCtrl_stub SceSysmodule_stub SceNet_stub SceNetCtl_stub
+  SceIofilemgr_stub SceLibKernel_stub SceSysmem_stub
+  curl ssl crypto zstd z m
+  "-Wl,--start-group" stdc++ pthread "-Wl,--end-group")
 vita_create_self(eboot.bin PSVACommunityTLS UNSAFE)
 vita_create_vpk(PSVACommunityTLS.vpk PSVACTLS1 eboot.bin VERSION "01.00" NAME "PSVitaAlive TLS Diagnostic"
   FILE "${CA_BUNDLE}" community/ca-bundle.pem
