@@ -409,6 +409,16 @@ async function publicPreviewRead(request, env, url) {
     const dest=new URL(url.pathname+url.search,env.COMMENT_PREVIEW_ORIGIN);
     const fixture=await env.COMMENT_PREVIEW_SERVICE.fetch(new Request(dest.href));
     if (!fixture.ok || fixture.headers.get("X-PSVA-Preview")!=="synthetic") return null;
+    const actual=await env.DB.prepare(STATS_SQL+"(?)").bind("dragon-ball-tap-battle").all();
+    if (actual.success!==true || !Array.isArray(actual.results)) return null;
+    const baseline=actual.results.length ? serialize(actual.results[0]) : null;
+    if (!baseline || baseline.comments_count || baseline.ratings_count) return null;
+    if (url.pathname.endsWith("/stats")) {
+      const stage=await fixture.json();
+      const {comments_count, ratings_count, average_rating, rating_histogram}=stage;
+      return json(request,{...baseline,comments_count,ratings_count,average_rating,rating_histogram},
+        200,false,{"X-PSVA-Preview":"synthetic"});
+    }
     const headers=new Headers(fixture.headers);
     headers.set("Cache-Control","no-store");
     headers.set("Vary","Origin");

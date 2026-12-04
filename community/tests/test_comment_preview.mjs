@@ -105,7 +105,11 @@ test("public Dragon Ball sheet projects synthetic reads only; no credentials or 
   const {default:publicWorker}=await import("../src/worker.js");
   const live="https://api-psvitaalive.vegettosandev.com";
   const calls=[];
-  const DB={prepare(){return {bind(){return {all:async()=>({success:true,results:[]})}},first:async()=>({ok:1})}}};
+  let realComments=0;
+  const DB={prepare(sql){return {bind(id){return {all:async()=>({success:true,results:
+    sql.startsWith("SELECT a.id, s.downloads_completed") && id==="dragon-ball-tap-battle"
+      ? [{id,downloads_completed:123,comments_count:realComments,stars_1:0,stars_2:0,stars_3:0,stars_4:0,stars_5:0}]
+      : []})}},first:async()=>({ok:1})}}};
   const stageEnv={DB,COMMENT_PREVIEW_ORIGIN:root,COMMENT_PREVIEW_SERVICE:{
     fetch(request){calls.push([request.method,request.headers.get("Authorization"),request.url]);
       return preview.fetch(request,env);}
@@ -125,6 +129,7 @@ test("public Dragon Ball sheet projects synthetic reads only; no credentials or 
     assert.equal(sr.headers.get("cache-control"),"no-store");
     const s=await sr.json();
     assert.equal(s.average_rating,4.5);
+    assert.equal(s.downloads_completed,123);
     assert.equal(s.comments_count,2);
     assert.deepEqual(s.rating_histogram,[0,0,0,1,1]);
     assert.equal((await (await fromPublic(roots)).json()).items.length,1);
@@ -135,8 +140,16 @@ test("public Dragon Ball sheet projects synthetic reads only; no credentials or 
     assert.equal((await fromPublic("/v1/apps/vitashell/comments")).status,404);
     assert.equal(calls.length,count);
     assert.ok(calls.every(c=>c[0]==="GET"&&c[1]===null));
+    realComments=1;
+    const real=await fromPublic(stats);
+    assert.equal(real.headers.get("x-psva-preview"),null);
+    assert.equal((await real.json()).comments_count,1);
+    assert.equal((await fromPublic(roots)).headers.get("x-psva-preview"),null);
+    realComments=0;
     assert.equal((await call(admin+"close",operatorInit)).status,200);
-    assert.equal((await fromPublic(stats)).status,404);
+    const restored=await fromPublic(stats);
+    assert.equal(restored.headers.get("x-psva-preview"),null);
+    assert.equal((await restored.json()).downloads_completed,123);
     assert.equal(db.prepare("SELECT count(*) AS n FROM ratings").get().n,0);
   }finally{db.close();}
 });
