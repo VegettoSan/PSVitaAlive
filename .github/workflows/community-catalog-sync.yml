@@ -46,6 +46,7 @@ jobs:
         run: |
           python community/tests/test_schema.py
           python community/tests/test_sync_catalog.py
+          python community/tests/test_download_events.py
           python community/scripts/sync_catalog.py
           node --test community/tests/test_worker.mjs
       - name: Remote read-only preview
