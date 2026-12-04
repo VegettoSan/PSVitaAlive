@@ -663,7 +663,10 @@ private:
     void closeCommunity();
     void tickCommunity();
     bool communityAccountOnly_=false,communityAccountAutoLink_=false;
+    int communityAccountChoice_=0;
+    bool communityAccountConfirmSignOut_=false;
     void openCommunityAccount();
+    void selectCommunityAccountAction(int choice);
     void drawCommunity();
     void handleCommunityInput(uint32_t pressed);
     void handleCommunityTouch(const SceTouchData& touch);

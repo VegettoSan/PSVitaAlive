@@ -216,7 +216,7 @@ void CommunityPreview::pollBetaLink(){
 bool CommunityPreview::betaLogout(){
  if(thread_>=0||!betaLinked())return false;
  const bool started=launchBeta(BetaJob::signout);
- if(started){beta_profile::clear(betaSession_);betaStats_={};betaMessage_="COMM_BETA_SIGNED_OUT";}
+ if(started)betaMessage_="COMM_ACCOUNT_SIGNING_OUT";
  return started;
 }
 bool CommunityPreview::requestBetaComments(const std::string& target,bool replies,const std::string& cursor){
@@ -304,6 +304,10 @@ void CommunityPreview::finishBeta(uint64_t now,bool good){
     resetBetaLink();betaMessage_="COMM_BETA_LINKED";betaPosted_=true;
    }else if(http_==409){resetBetaLink();betaMessage_="COMM_BETA_EXPIRED";}
    else if(http_!=202){betaMessage_="COMM_BETA_ERROR";betaPollAt_=now+15000000ULL;}
+  }else if(betaJob_==BetaJob::signout){
+   if(code_==CURLE_OK&&http_==200){
+    beta_profile::clear(betaSession_);resetBetaLink();betaStats_={};betaMessage_="COMM_BETA_SIGNED_OUT";
+   }else betaMessage_="COMM_ACCOUNT_SIGN_OUT_ERROR";
   }else if(betaJob_==BetaJob::comments||betaJob_==BetaJob::replies){
    if(receivedPage_.valid)commentPage_=std::move(receivedPage_);
    commentStatus_=commentPage_.valid?"COMM_PAGE_LIVE":"COMM_PAGE_ERROR";
@@ -313,6 +317,8 @@ void CommunityPreview::finishBeta(uint64_t now,bool good){
    const bool sent=(http_==201||http_==200)&&code_==CURLE_OK;
    betaPosted_=sent;betaMessage_=sent?"COMM_BETA_SAVED":"COMM_BETA_ERROR";
   }
+ }else if(betaJob_==BetaJob::signout){
+  betaMessage_="COMM_ACCOUNT_SIGN_OUT_ERROR";
  }
  beta_profile::clear(betaSessionReceived_);beta_profile::clear(betaLinkReceived_.secret);
  beta_profile::clear(betaJobToken_);beta_profile::clear(betaJobSecret_);beta_profile::clear(betaPayload_);

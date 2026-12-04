@@ -10703,10 +10703,28 @@ void FullCatalogScreen::openCommunityAccount(){
     resetCommunityComments();
     communityAccountOnly_=communityVisible_=communityBetaMode_=true;
     communityAccountAutoLink_=!community_.betaLinked();
+    communityAccountChoice_=0;communityAccountConfirmSignOut_=false;
     communityRatings_=communityLocalComments_=communityStageMode_=false;
     communityTouch_=communityTouchMoved_=touchDown_=false;
     communityScroll_=0;
     chromeConfirmAwaitRelease_=true;
+}
+void FullCatalogScreen::selectCommunityAccountAction(int choice){
+    if(community_.betaLinked()){
+        if(choice==0){
+            if(communityAccountConfirmSignOut_){
+                communityAccountConfirmSignOut_=false;communityAccountChoice_=0;
+            }else if(!community_.busy())closeCommunity();
+        }else if(!community_.busy()){
+            if(!communityAccountConfirmSignOut_){
+                communityAccountConfirmSignOut_=true;communityAccountChoice_=0;
+            }else if(community_.betaLogout()){
+                communityAccountConfirmSignOut_=false;communityAccountChoice_=0;
+            }
+        }
+    }else if(!communityAccountAutoLink_&&!community_.busy()&&!community_.betaPairing()){
+        community_.beginBetaLink();
+    }
 }
 void FullCatalogScreen::openCommunity(bool ratings){
     if(queueProtected_||queueVisible_||installProgressActive_||catalogLoading_||selfUpdateBusy_.load())return;
@@ -10723,6 +10741,7 @@ void FullCatalogScreen::openCommunity(bool ratings){
 void FullCatalogScreen::closeCommunity(){
     if(communityBetaMode_)community_.cancelBetaLink();
     communityAccountOnly_=communityAccountAutoLink_=false;
+    communityAccountChoice_=0;communityAccountConfirmSignOut_=false;
     resetCommunityComments();communityLocalComments_=false;communityStageMode_=false;communityBetaMode_=false;
     communityStageDraft_.clear();communityStageNotice_.clear();
     communityVisible_=false;communityTouch_=communityTouchMoved_=false;communityHeaderFocus_=false;
@@ -10737,7 +10756,12 @@ void FullCatalogScreen::tickCommunity(){
         if(allowed){
             // Transport scope stays the existing isolated beta. Do not fetch
             // app stats or comments while visiting this global account panel.
+            const bool wasLinked=community_.betaLinked();
             community_.tick("dragon-ball-tap-battle",true,false);
+            if(wasLinked&&!community_.betaLinked()){
+                communityAccountAutoLink_=true;
+                communityAccountChoice_=0;communityAccountConfirmSignOut_=false;
+            }
             // Wait for any prior read to exit and arm only one request for
             // this visit. Failure or expiry requires an explicit retry.
             if(communityAccountAutoLink_&&
@@ -10800,11 +10824,12 @@ void FullCatalogScreen::communityActivate(){
 }
 void FullCatalogScreen::handleCommunityInput(uint32_t pressed){
     if(communityAccountOnly_){
-        if(pressed&SCE_CTRL_CIRCLE)closeCommunity();
-        else if(pressed&(SCE_CTRL_CROSS|SCE_CTRL_START)){
-            if(community_.betaLinked())community_.betaLogout();
-            else if(community_.beginBetaLink())communityAccountAutoLink_=false;
-        }
+        if(pressed&SCE_CTRL_CIRCLE){
+            if(communityAccountConfirmSignOut_)selectCommunityAccountAction(0);
+            else closeCommunity();
+        }else if(pressed&SCE_CTRL_LEFT)communityAccountChoice_=0;
+        else if((pressed&SCE_CTRL_RIGHT)&&community_.betaLinked())communityAccountChoice_=1;
+        else if(pressed&SCE_CTRL_CROSS)selectCommunityAccountAction(communityAccountChoice_);
         return;
     }
     if(pressed&SCE_CTRL_CIRCLE){
@@ -10833,10 +10858,6 @@ void FullCatalogScreen::handleCommunityInput(uint32_t pressed){
     }
     if((pressed&SCE_CTRL_START)&&communityBetaMode_&&!communityRatings_){
         if(!community_.busy()&&keyboard_.open(communityStageDraft_,::psvitaalive::L("COMM_BETA_DRAFT"),180))feedbackKeyboardField_=6;
-        return;
-    }
-    if((pressed&SCE_CTRL_START)&&communityBetaMode_&&communityRatings_){
-        if(community_.betaLogout()){communityRatings_=false;resetCommunityComments();}
         return;
     }
     // Shoulder shortcuts are local to this modal and consume the frame.
@@ -10901,12 +10922,14 @@ void FullCatalogScreen::handleCommunityTouch(const SceTouchData& td){
     if(!communityTouch_)return;communityTouch_=false;
     if(communityTouchMoved_){communityTouchMoved_=false;return;}
     const int x=communityTouchX_,y=communityTouchY_;
-    if(y<52&&x>800){closeCommunity();return;}
+    if(y<52&&x>800){
+        if(communityAccountOnly_&&communityAccountConfirmSignOut_)selectCommunityAccountAction(0);
+        else closeCommunity();
+        return;
+    }
     if(communityAccountOnly_){
-        if(y>=440&&y<488&&x>=12&&x<948){
-            if(community_.betaLinked())community_.betaLogout();
-            else if(community_.beginBetaLink())communityAccountAutoLink_=false;
-        }
+        if(y>=440&&y<488&&x>=12&&x<948)
+            selectCommunityAccountAction(community_.betaLinked()&&x>=480?1:0);
         return;
     }
     if(communityBetaMode_&&!community_.betaLinked()){
@@ -10952,18 +10975,42 @@ void FullCatalogScreen::drawCommunity(){
         action(800,6,148,40,false,ctrl_circle_classic,"COMM_BACK","O");
         skin::surface(skin::ui_atlas::ui_panel,12,62,936,352,SURFACE);
         const bool linked=community_.betaLinked();
+        const auto& status=community_.betaMessage();
+        const auto& code=community_.betaCode();
+        const bool waiting=communityAccountAutoLink_||community_.busy()||community_.betaPairing();
+        auto label=[&](int y,int w,unsigned color,float size,const char* key){
+            text(30,y,w,color,size,::psvitaalive::L(key));
+        };
+        auto progress=[&](int y){
+            constexpr int width=280, segment=48;
+            const int phase=static_cast<int>((sceKernelGetProcessTimeWide()/8000ULL)%(2*(width-segment)));
+            const int offset=phase<width-segment?phase:2*(width-segment)-phase;
+            vita2d_draw_rectangle(30,y,width,5,SURFACE2);
+            vita2d_draw_rectangle(30+offset,y,segment,5,ACCENT);
+        };
         if(linked){
-            text(30,114,900,ACCENT,1.22f,::psvitaalive::L("COMM_BETA_LINKED"));
+            if(communityAccountConfirmSignOut_){
+                label(114,900,WHITE,1.22f,"COMM_ACCOUNT_SIGN_OUT_ASK");
+                label(156,900,TEXT,1.0f,"COMM_ACCOUNT_SIGN_OUT_INFO");
+            }else{
+                label(114,900,ACCENT,1.22f,"COMM_ACCOUNT_LINKED");
+                if(status=="COMM_ACCOUNT_SIGNING_OUT"||status=="COMM_ACCOUNT_SIGN_OUT_ERROR")
+                    label(156,900,TEXT,1.0f,status.c_str());
+                if(status=="COMM_ACCOUNT_SIGNING_OUT")progress(180);
+            }
         }else{
             static const std::string site=std::string(::psvitaalive::CommunityPreview::accountBetaSite())+"/beta/";
-            text(30,109,680,WHITE,1.15f,::psvitaalive::L("COMM_ACCOUNT_PHONE"));
-            text(30,152,680,TEXT,.86f,site);
-            const auto& code=community_.betaCode();
-            text(30,226,655,ACCENT,1.75f,code.empty()?"—":code);
-            const auto& status=community_.betaMessage();
-            const char* message=communityAccountAutoLink_?"COMM_BETA_CONNECTING":
-                status.empty()?"COMM_ACCOUNT_GET_CODE":status.c_str();
-            text(30,282,625,TEXT,.94f,::psvitaalive::L(message));
+            label(109,522,WHITE,1.16f,"COMM_ACCOUNT_STEP_SCAN");
+            label(151,522,WHITE,1.08f,"COMM_ACCOUNT_STEP_ACCOUNT");
+            label(193,522,WHITE,1.08f,"COMM_ACCOUNT_STEP_APPROVE");
+            if(!code.empty())label(247,522,ACCENT,1.03f,"COMM_ACCOUNT_WAIT_WEB");
+            else label(247,522,TEXT,1.03f,waiting?"COMM_ACCOUNT_PREPARING":
+                status=="COMM_BETA_EXPIRED"?"COMM_ACCOUNT_CODE_EXPIRED":"COMM_ACCOUNT_CODE_RETRY");
+            if(waiting)progress(267);
+            if(!code.empty()){
+                text(30,326,522,WHITE,1.20f,code);
+                label(354,522,TEXT,.86f,"COMM_ACCOUNT_MANUAL_CODE");
+            }
             static std::array<uint8_t,qrcodegen_BUFFER_LEN_FOR_VERSION(8)> qr{};
             static std::string encodedCode;
             static bool ready=false;
@@ -10978,8 +11025,8 @@ void FullCatalogScreen::drawCommunity(){
                 }
             }
             if(ready){
-                const int n=qrcodegen_getSize(qr.data()),scale=4,side=(n+8)*scale;
-                const int x=914-side,y=134;
+                const int n=qrcodegen_getSize(qr.data()),scale=6,side=(n+8)*scale;
+                const int x=918-side,y=62+(352-side)/2;
                 vita2d_draw_rectangle(x,y,side,side,RGBA8(255,255,255,255));
                 for(int row=0;row<n;row++)for(int col=0;col<n;){
                     if(!qrcodegen_getModule(qr.data(),col,row)){++col;continue;}
@@ -10989,7 +11036,14 @@ void FullCatalogScreen::drawCommunity(){
                 }
             }
         }
-        action(12,440,936,48,true,ctrl_cross_classic,linked?"COMM_ACCOUNT_SIGN_OUT":"COMM_ACCOUNT_LINK","X");
+        if(linked){
+            action(12,440,462,48,communityAccountChoice_==0,ctrl_cross_classic,
+                communityAccountConfirmSignOut_?"COMM_ACCOUNT_CANCEL":"COMM_ACCOUNT_CONTINUE","X");
+            action(486,440,462,48,communityAccountChoice_==1,ctrl_cross_classic,
+                communityAccountConfirmSignOut_?"COMM_ACCOUNT_CONFIRM_SIGN_OUT":"COMM_ACCOUNT_SIGN_OUT","X");
+        }else if(!waiting){
+            action(12,440,936,48,true,ctrl_cross_classic,"COMM_ACCOUNT_NEW_CODE","X");
+        }
         text(20,531,920,TEXT,.82f,::psvitaalive::L("COMM_BETA_PRIVATE"));
         finishUiFrame();return;
     }
@@ -11146,7 +11200,7 @@ void FullCatalogScreen::drawCommunity(){
     if(communityBetaMode_){
         const auto& status=community_.betaMessage();
         text(20,511,920,TEXT,.82f,::psvitaalive::L(status.empty()?"COMM_BETA_TITLE":status.c_str()));
-        text(20,535,920,TEXT,.82f,::psvitaalive::L("COMM_BETA_LOGOUT"));
+        text(20,535,920,TEXT,.82f,::psvitaalive::L("COMM_ACCOUNT_MANAGE"));
     }else{
         text(20,511,920,TEXT,.82f,community_.status().empty()?"—": ::psvitaalive::L(community_.status().c_str()));
         skin::hint(&font_,20,535,920,TEXT,.82f,::psvitaalive::L("COMM_HINT_NAV"),false,22);

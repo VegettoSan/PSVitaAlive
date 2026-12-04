@@ -72,6 +72,9 @@ test("scanned code is held in memory, preselects Vita and needs no invitation fi
  assert.equal(h.cleaned,true);
  assert.equal(h.element("invite-fields").hidden,true);
  assert.equal(h.element("device-fields").hidden,true);
+ assert.match(h.element("account-intro").textContent,/1\. Create an account or sign in here\. 2\. Approve this Vita/);
+ assert.match(h.element("pair-instructions").textContent,/return to the Account screen/);
+ assert.ok(page.indexOf('id="signed-in"')<page.indexOf('id="trusted-passkeys"'));
  await h.submit("create-passkey",{nickname:"Sombra"});
  assert.match(h.posts()[0].path,/passkeys\/qr\/options$/);
  assert.equal(h.posts()[0].body.user_code,"ABCDEF2345");

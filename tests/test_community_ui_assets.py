@@ -89,7 +89,16 @@ assert "communityAccountAutoLink_=!community_.betaLinked();" in account_open
 assert "communityAccountOnly_=communityAccountAutoLink_=false;" in account_close
 assert account_tick.index("community_.tick(") < account_tick.index("community_.beginBetaLink()") < account_tick.index("community_.pollBetaLink()")
 assert "communityAccountAutoLink_=false;" in account_tick
-assert src.count("else if(community_.beginBetaLink())communityAccountAutoLink_=false;") == 2
+assert "if(wasLinked&&!community_.betaLinked())" in account_tick
+assert "betaLogout()" not in src.split("void FullCatalogScreen::handleCommunityInput",1)[1]
+account_action = src.split("void FullCatalogScreen::selectCommunityAccountAction(int choice){",1)[1].split("void FullCatalogScreen::openCommunity(",1)[0]
+assert src.count("community_.betaLogout()") == 1
+assert account_action.index("if(!communityAccountConfirmSignOut_)") < account_action.index("else if(community_.betaLogout())")
+assert account_action.count("communityAccountChoice_=0") >= 2
+assert "else if(!community_.busy())closeCommunity();" in account_action
+logout = net.split("bool CommunityPreview::betaLogout(){",1)[1].split("bool CommunityPreview::requestBetaComments",1)[0]
+assert "clear(betaSession_)" not in logout
+assert 'betaJob_==BetaJob::signout' in net and 'code_==CURLE_OK&&http_==200' in net
 begin_link = net.split("bool CommunityPreview::beginBetaLink(){", 1)[1].split("void CommunityPreview::pollBetaLink()", 1)[0]
 assert "||betaBeginPending_||thread_>=0" in begin_link
 print("Account QR code request starts once per visit with explicit retry")
@@ -97,4 +106,7 @@ print("Account QR code request starts once per visit with explicit retry")
 account_draw = src.split("void FullCatalogScreen::drawCommunity(){", 1)[1].split('text(20,34,760,WHITE,1.28f', 1)[0]
 assert 'site+"#vita="+code' in account_draw and "if(!code.empty())" in account_draw
 assert "encodedCode!=code" in account_draw and "device_code" not in account_draw
+assert "scale=6" in account_draw and "(n+8)*scale" in account_draw
+assert 62+(352-(49+8)*6)//2+(49+8)*6 <= 414  # QR v8 fits including the quiet zone.
+assert "COMM_ACCOUNT_WAIT_WEB" in account_draw and "if(waiting)progress(" in account_draw
 print("Account QR changes only with the public display code")

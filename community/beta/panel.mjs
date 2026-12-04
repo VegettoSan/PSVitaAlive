@@ -4,7 +4,7 @@ export const page=`<!doctype html>
 <header class="site-header"><div class="header-inner">
 <img class="site-logo" src="https://vegettosan.github.io/PSVitaAlive/assets/logo/PSVitaAlive_Store_logo_text.png" alt="PSVitaAlive Store" referrerpolicy="no-referrer">
 <span class="beta-badge">Private beta</span></div></header>
-<main><div class="intro"><p class="eyebrow">PSVitaAlive Community</p><h1>Your account</h1><p>Sign in or create an account to use community features on your Vita.</p></div>
+<main><div class="intro"><p class="eyebrow">PSVitaAlive Community</p><h1>Your account</h1><p id="account-intro">Sign in or create an account to use community features on your Vita.</p></div>
 <section id="signed-out"><h2>Sign in</h2><p>Your GitHub username is used as your display name in this beta. No email or repository access is requested.</p><form action="/v1/beta/auth/github/start" method="post"><button>Continue with GitHub</button></form></section>
 <section id="passkey-login" hidden>
 <span class="step-label">Step 1 of 2</span><h2>Create your account</h2>
@@ -20,13 +20,13 @@ export const page=`<!doctype html>
 </section>
 <section id="recovery-pack" hidden><h2>Save your recovery codes</h2><p>Each code works once. Save them outside this device. They are shown only now.</p>
 <ul id="recovery-codes" class="codes"></ul><button type="button" id="copy-recovery">Copy codes</button> <button type="button" id="dismiss-recovery">I saved my codes</button></section>
+<section id="signed-in" hidden><span class="step-label">Step 2 of 2</span><h2>Link your Vita</h2>
+<p id="pair-instructions">On your Vita, open <strong>Account</strong>. Enter the 10-character code shown next to the QR, then tap <strong>Approve this Vita</strong>.</p>
+<form id="pair"><div id="device-fields"><label for="device">Enter the code shown on your Vita</label><input id="device" placeholder="10-character Vita code" maxlength="128" autocomplete="off" autocapitalize="characters" spellcheck="false" required></div><button class="primary">Approve this Vita</button><p id="pair-result" class="form-result" role="status" aria-live="polite"></p></form>
+<h3>Linked devices</h3><ul id="devices"></ul><button id="logout" type="button">Sign out of this browser</button></section>
 <section id="trusted-passkeys" hidden><h2>Trusted passkeys</h2><p>You can save more than one passkey for the same account. Adding or removing one requires a recent sign-in.</p>
 <form id="add-passkey"><label>Label this passkey <input name="label" maxlength="40" placeholder="e.g. Backup phone"></label><button>Add passkey</button></form>
 <ul id="passkey-list"></ul></section>
-<section id="signed-in" hidden><span class="step-label">Step 2 of 2</span><h2>Link your Vita</h2>
-<p id="pair-instructions">Back on your Vita, open <strong>Account</strong> and look for the 10-character code. If you only see a QR, press <strong>X</strong> to get a code.</p>
-<form id="pair"><div id="device-fields"><label for="device">Enter the code shown on your Vita</label><input id="device" placeholder="10-character Vita code" maxlength="128" autocomplete="off" autocapitalize="characters" spellcheck="false" required></div><button class="primary">Approve this Vita</button><p id="pair-result" class="form-result" role="status" aria-live="polite"></p></form>
-<h3>Linked devices</h3><ul id="devices"></ul><button id="logout" type="button">Sign out of this browser</button></section>
 <section id="beta-discussion" hidden><h2>Dragon Ball Tap Battle</h2><p>Private test comments from linked devices.</p><p id="beta-tally"></p><button id="beta-reload" type="button">Refresh comments</button><div id="beta-roots"></div></section>
 <section id="moderation" hidden><h2>Moderation queue</h2><p>Private beta reports. Any action requires a reason.</p><div id="reports"></div></section>
 <p id="result" role="status" aria-live="polite"></p></main><script src="/beta/panel.js" defer></script></html>`;
@@ -70,10 +70,11 @@ if(scannedVita){
  history.replaceState(null,"","/beta/");
  get("invite").required=false;
  get("invite-fields").hidden=true;
- get("account-start-info").textContent="Your Vita is ready to link. Pick a nickname and save your passkey using your device's PIN, fingerprint or face.";
+ get("account-intro").textContent="1. Create an account or sign in here. 2. Approve this Vita. Then return to your console.";
+ get("account-start-info").textContent="New here? Choose a nickname and tap Create account. Your phone will ask you to confirm with your PIN, fingerprint or face.";
  get("device").required=false;
  get("device-fields").hidden=true;
- get("pair-instructions").textContent="Your Vita was selected by the QR. Approve it to finish signing in on the console.";
+ get("pair-instructions").textContent="Tap Approve this Vita, then return to the Account screen on your console. It will finish signing in automatically.";
 }
 const api=async(path,method="GET",body)=>fetch("/v1/beta/"+path,{method,credentials:"same-origin",cache:"no-store",redirect:"error",
   ...(body?{body:JSON.stringify(body),headers:{"Content-Type":"application/json"}}:{})});
@@ -105,7 +106,7 @@ get("pair").addEventListener("submit",async ev=>{
  button.disabled=true;tell("Approving your Vita…");
  try{
   const r=await api("device/approve","POST",{user_code});
-  if(!r.ok){tell(r.status===409?"That Vita code expired or was already used. Press X on the Vita for a new code.":"Could not approve this Vita. Check the code or sign in again.");return;}
+  if(!r.ok){tell(r.status===409?"That Vita code expired or was already used. On your Vita, choose Get a new code and scan the new QR.":"Could not approve this Vita. Check the code or sign in again.");return;}
   device.value="";if(scannedVita)button.hidden=true;scannedVita="";
   tell("Vita approved. Return to the console; it will finish linking automatically.");
  }catch{tell("Could not connect. Try again.");}finally{button.disabled=false;}
@@ -210,7 +211,7 @@ async function verifyPasskey(flow,payload,label="",tell=text){
    await navigator.credentials.create({publicKey:PublicKeyCredential.parseCreationOptionsFromJSON(options)});
  }catch(err){
   if(err?.name==="InvalidStateError")tell("This device may already have a passkey for the account. Try Sign in with a passkey.");
-  else if(login)tell("No passkey was selected. New here? Create your account first with your beta invitation.");
+  else if(login)tell(scannedVita?"No passkey was selected. New here? Choose Create account above.":"No passkey was selected. New here? Create your account first with your beta invitation.");
   else tell("No passkey was saved. Open the page directly in your browser, turn on your device's screen lock if needed, then try again.");
   return false;
  }
@@ -222,7 +223,7 @@ async function verifyPasskey(flow,payload,label="",tell=text){
  if(result.recovery_codes)showRecovery(result.recovery_codes);
  tell("");if(flow==="add")text("Passkey added to this account.");
  await Promise.all([devices(),moderation(),passkeys(),loadDiscussion()]);
- if(creating)text("Account created. Save your recovery codes, then enter the code from your Vita.");
+ if(creating)text(scannedVita?"Account created. Save your recovery codes, then tap Approve this Vita.":"Account created. Save your recovery codes, then enter the code from your Vita.");
  return true;
 }
 get("login-passkey").addEventListener("click",async ev=>{
