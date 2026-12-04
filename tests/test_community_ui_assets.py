@@ -63,8 +63,19 @@ tick = net.split("void CommunityPreview::tick(", 1)[1].split("void CommunityPrev
 reconcile = tick.index("if(stagePost_&&active_==wanted_)")
 assert tick.index("else if(active_==wanted_&&!sending_&&!fetchingComments_&&!stage_)") < reconcile
 assert "attempted_=false;due_=now;" in tick[reconcile:tick.index("stagePost_=false;", reconcile)]
-scheduler = tick[tick.index("if(allowed&&!wanted_.empty()", reconcile):]
+scheduler = tick[tick.index("if(loadPublicStats&&allowed&&!wanted_.empty()", reconcile):]
 assert "&&thread_<0&&now>=due_" in scheduler and "start(false)" in scheduler
 assert "start(true)" not in scheduler and "submitStage" not in scheduler
 assert "const auto& s=community_.stats();const bool ok=community_.id()==it.id&&s.valid;" in src
 print("Stage POST refreshes the matching public detail counter without retrying writes")
+
+
+# The independent account panel must not issue catalog stats requests or allow
+# pairing to continue when the protected queue takes the screen.
+account_tick = src.split("void FullCatalogScreen::tickCommunity(){", 1)[1]
+account_tick = account_tick.split("const int i=selectedIndex();", 1)[0]
+assert "if(communityAccountOnly_)" in account_tick
+assert "community_.tick(\"dragon-ball-tap-battle\",true,false);" in account_tick
+assert "!queueProtected_" in account_tick and "closeCommunity();" in account_tick
+assert "currentTimeLabel()" not in src and "app0:ui/account-avatar.png" in src
+print("Central account opens independently and yields to protected downloads")
