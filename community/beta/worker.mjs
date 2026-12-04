@@ -1,7 +1,7 @@
 // Private beta candidate. Never deploy as the public community Worker.
 import publicReader from "../src/worker.js";
 import {buildPasskeys} from "./passkeys.mjs";
-import {validPepper} from "./recovery.mjs";
+import {canonicalRecovery,codeDigest,recoveryCodes,validPepper} from "./recovery.mjs";
 const PREFIX="/v1/beta/";
 const LOGIN_COOKIE="__Host-psva_beta_login";
 const SESSION_COOKIE="__Host-psva_beta_session";
@@ -310,6 +310,22 @@ async function moderate(request,db,user,target,id){
  return change[0].results.length&&change[1].results.length?json({status:to}):conflict();
 }
 
+async function rotateVitaRecovery(request,db,user,pepper){
+ if(user.kind!=="vita"||user.provider!=="passkey")return notFound();
+ if(!await noBody(request))return error("Recovery rotation does not accept a body",400);
+ if(!await budget(db,"vita-recovery-"+user.user_id,1))return limitResponse();
+ const pack=recoveryCodes();
+ const digests=await Promise.all(pack.map(code=>codeDigest(pepper,"recovery",canonicalRecovery(code))));
+ const guard=sessionArgs(user);
+ const changed=await batch(db,[
+  sql(db,`UPDATE beta_passkey_recovery SET revoked_at=unixepoch()
+    WHERE user_id=? AND used_at IS NULL AND revoked_at IS NULL AND ${liveSession}`,user.user_id,...guard),
+  ...digests.map(hash=>sql(db,`INSERT INTO beta_passkey_recovery(hash,user_id)
+    SELECT ?,? WHERE ${liveSession} RETURNING hash`,hash,user.user_id,...guard))
+ ]);
+ return changed.slice(1).every(r=>r.results.length===1)?json({recovery_codes:pack},201):unauthorized();
+}
+
 import {page,script,css} from "./panel.mjs";
 const assets={"/beta/":[page,"text/html; charset=utf-8"],"/beta/panel.js":[script,"text/javascript; charset=utf-8"],
  "/beta/panel.css":[css,"text/css; charset=utf-8"]};
@@ -372,6 +388,8 @@ export function buildBeta({githubFetch=globalThis.fetch,passkeyLibrary}={}){
     if(!await budget(db,"moderator-"+user.user_id,12))return limitResponse();
     return await moderate(request,db,user,review[1],extractId(review[2]));
    }
+   if(method==="POST"&&path===PREFIX+"me/recovery-codes"&&passkeyMode)
+    return await rotateVitaRecovery(request,db,user,env.BETA_PASSKEY_PEPPER);
    if(method==="GET"&&path===PREFIX+"devices")return await devices(db,user);
    if(method==="POST"&&path===PREFIX+"auth/logout")return await logout(db,user);
    const device=/^\/v1\/beta\/devices\/([^/]+)$/.exec(path);

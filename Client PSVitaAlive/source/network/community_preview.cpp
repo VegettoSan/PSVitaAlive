@@ -192,7 +192,7 @@ void CommunityPreview::clearComments(){
  commentPage_={};commentStatus_.clear();
  if(betaMessage_=="COMM_COMMENT_REFRESH")betaMessage_="COMM_BETA_SAVED";
 }
-void CommunityPreview::shutdown(){cancel_.store(true);if(thread_>=0){sceKernelWaitThreadEnd(thread_,nullptr,nullptr);sceKernelDeleteThread(thread_);thread_=-1;}clearStageCode(stageCode_);stagePayload_.clear();resetBetaLink();beta_profile::clear(betaSession_);beta_profile::clear(betaSessionReceived_);beta_profile::clear(betaJobToken_);beta_profile::clear(betaJobSecret_);beta_profile::clear(betaLinkReceived_.secret);beta_profile::clear(betaPayload_);}
+void CommunityPreview::shutdown(){cancel_.store(true);if(thread_>=0){sceKernelWaitThreadEnd(thread_,nullptr,nullptr);sceKernelDeleteThread(thread_);thread_=-1;}clearStageCode(stageCode_);stagePayload_.clear();resetBetaLink();beta_profile::clear(betaSession_);beta_profile::clear(betaSessionReceived_);beta_profile::clear(betaJobToken_);beta_profile::clear(betaJobSecret_);beta_profile::clear(betaLinkReceived_.secret);beta_profile::clear(betaPayload_);clearBetaRecovery();beta_profile::clear(betaRecoveryReceived_);}
 bool CommunityPreview::accountBetaAvailable(){
 #if LIBCURL_VERSION_NUM >= 0x074d00
  return stage_config::betaOrigin[0]!=0&&stage_config::ca[0]!=0;
@@ -223,6 +223,21 @@ bool CommunityPreview::requestBetaActivity(){
  if(betaSession_.empty()||thread_>=0||!launchBeta(BetaJob::activity))return false;
  if(betaRestoring_)betaMessage_="COMM_ACCOUNT_RESTORING";
  return true;
+}
+bool CommunityPreview::rotateBetaRecovery(){
+ if(!betaLinked()||thread_>=0)return false;
+ clearBetaRecovery();
+ if(!launchBeta(BetaJob::recovery))return false;
+ betaRecoveryVisible_=true;
+ betaMessage_="COMM_RECOVERY_GENERATING";
+ return true;
+}
+void CommunityPreview::clearBetaRecovery(){
+ betaRecoveryVisible_=false;
+ beta_profile::clear(betaRecoveryCodes_);
+ if(betaJob_==BetaJob::recovery)cancel_.store(true);
+ if(betaMessage_=="COMM_RECOVERY_GENERATING"||betaMessage_=="COMM_RECOVERY_SEND_ERROR"||
+    betaMessage_=="COMM_RECOVERY_LIMIT")betaMessage_.clear();
 }
 void CommunityPreview::resetBetaLink(){
  beta_profile::clear(betaLink_.secret);betaLink_.code.clear();betaUntil_=0;betaPollAt_=0;betaBeginPending_=false;
@@ -320,6 +335,7 @@ void CommunityPreview::runBeta(){
   case BetaJob::vote:route=Route::vote;id=active_;payload=betaPayload_;break;
   case BetaJob::signout:route=Route::signout;break;
   case BetaJob::activity:route=Route::accountActivity;break;
+  case BetaJob::recovery:route=Route::rotateRecovery;break;
   default:return;
  }
  const bool received=betaTransport_.request(route,id,page,token,payload,cancel_,reply);
@@ -332,6 +348,8 @@ void CommunityPreview::runBeta(){
   if(!beta_profile::linked(reply.body,betaSessionReceived_,betaSecondsReceived_))beta_profile::clear(betaSessionReceived_);
  }else if((betaJob_==BetaJob::comments||betaJob_==BetaJob::replies)&&http_==200){
   parseCommunityPage(reply.body,commentTarget_,betaJob_==BetaJob::replies,receivedPage_);
+ }else if(betaJob_==BetaJob::recovery&&http_==201){
+  betaRecoveryReceivedValid_=beta_profile::recovery(reply.body,betaRecoveryReceived_);
  }else if(betaJob_==BetaJob::activity&&http_==200){
   beta_profile::activity(reply.body,betaActivityReceived_);
  }else if(betaJob_==BetaJob::stats&&http_==200){
@@ -341,7 +359,7 @@ void CommunityPreview::runBeta(){
 void CommunityPreview::finishBeta(uint64_t now,bool good){
  if(good){
   if(http_==401){
-   removeBetaSession();betaRestoring_=false;betaSessionPersisted_=false;betaActivity_={};
+   removeBetaSession();clearBetaRecovery();betaRestoring_=false;betaSessionPersisted_=false;betaActivity_={};
    beta_profile::clear(betaSession_);resetBetaLink();betaStats_={};betaMessage_="COMM_BETA_SIGNED_OUT";
   }else if(betaJob_==BetaJob::start){
    if(!betaLinkReceived_.secret.empty()){
@@ -357,6 +375,12 @@ void CommunityPreview::finishBeta(uint64_t now,bool good){
     resetBetaLink();betaMessage_="COMM_BETA_LINKED";betaPosted_=true;
    }else if(http_==409){resetBetaLink();betaMessage_="COMM_BETA_EXPIRED";}
    else if(http_!=202){betaMessage_="COMM_BETA_ERROR";betaPollAt_=now+15000000ULL;}
+  }else if(betaJob_==BetaJob::recovery){
+   if(betaRecoveryVisible_){
+    if(betaRecoveryReceivedValid_){
+     betaRecoveryCodes_.swap(betaRecoveryReceived_);betaMessage_.clear();
+    }else betaMessage_=http_==429?"COMM_RECOVERY_LIMIT":"COMM_RECOVERY_SEND_ERROR";
+   }
   }else if(betaJob_==BetaJob::activity){
    if(betaActivityReceived_.valid){
     betaActivity_=std::move(betaActivityReceived_);
@@ -393,6 +417,7 @@ void CommunityPreview::finishBeta(uint64_t now,bool good){
  }else if(betaCommentRefresh_){
   betaMessage_="COMM_COMMENT_REFRESH_FAILED";
  }
+ beta_profile::clear(betaRecoveryReceived_);betaRecoveryReceivedValid_=false;
  betaCommentRefresh_=false;betaActivityReceived_={};
  beta_profile::clear(betaSessionReceived_);beta_profile::clear(betaLinkReceived_.secret);
  beta_profile::clear(betaJobToken_);beta_profile::clear(betaJobSecret_);beta_profile::clear(betaPayload_);

@@ -32,6 +32,9 @@ public:
  const beta_profile::Activity& betaActivity()const{return betaActivity_;}
  void loadBetaSession();
  bool requestBetaActivity();
+ bool rotateBetaRecovery();
+ void clearBetaRecovery();
+ const beta_profile::RecoveryPack& betaRecoveryCodes()const{return betaRecoveryCodes_;}
  bool betaPairing()const{return !betaLink_.secret.empty();}
  const std::string& betaCode()const{return betaLink_.code;}
  const std::string& betaMessage()const{return betaMessage_;}
@@ -58,7 +61,7 @@ public:
 private:
  static int entry(SceSize,void*);
  void run();
- enum class BetaJob { none, start, exchange, comments, replies, stats, post, vote, signout, activity };
+ enum class BetaJob { none, start, exchange, comments, replies, stats, post, vote, signout, activity, recovery };
  bool launchBeta(BetaJob);
  void runBeta();
  void finishBeta(uint64_t,bool);
@@ -68,6 +71,8 @@ private:
  beta_profile::Link betaLink_{},betaLinkReceived_{};
  uint64_t betaUntil_=0,betaPollAt_=0,betaSessionUntil_=0;
  bool betaRestoreRead_=false,betaRestoring_=false,betaSessionPersisted_=false;
+ bool betaRecoveryVisible_=false,betaRecoveryReceivedValid_=false;
+ beta_profile::RecoveryPack betaRecoveryCodes_{},betaRecoveryReceived_{};
  beta_profile::Activity betaActivity_{},betaActivityReceived_{};
  bool betaBeginPending_=false,betaPosted_=false,betaCommentRefresh_=false;
  std::string betaSession_,betaSessionReceived_,betaJobToken_,betaJobSecret_,betaPayload_,betaMessage_;

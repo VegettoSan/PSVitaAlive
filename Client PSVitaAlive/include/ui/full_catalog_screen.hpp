@@ -665,7 +665,11 @@ private:
     bool communityAccountOnly_=false,communityAccountAutoLink_=false;
     int communityAccountChoice_=0;
     bool communityAccountConfirmSignOut_=false,communityAccountRefreshProfile_=false;
-    void openCommunityAccount();
+    bool communityAccountConfirmRecovery_=false,communityAccountShowingRecovery_=false;
+    bool communityResumeComments_=false,communityComposeFocused_=false;
+    void openCommunityAccount(bool fromComments=false);
+    void leaveCommunityAccount();
+    void composeCommunityComment();
     void selectCommunityAccountAction(int choice);
     void drawCommunity();
     void handleCommunityInput(uint32_t pressed);

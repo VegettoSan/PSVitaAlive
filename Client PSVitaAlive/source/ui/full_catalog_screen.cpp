@@ -10697,31 +10697,69 @@ void FullCatalogScreen::activateCommunityComment(){
     communityRootCursor_=communityCursor_;communityRootRow_=communityRow_;communityRootScroll_=communityScroll_;
     reloadCommunityPage("");
 }
-void FullCatalogScreen::openCommunityAccount(){
-    if(!chromeNavigationAvailable()||queueProtected_||isTransitioning()||
+void FullCatalogScreen::openCommunityAccount(bool fromComments){
+    if((!fromComments&&!chromeNavigationAvailable())||queueProtected_||queueVisible_||
+       installProgressActive_||catalogLoading_||selfUpdateBusy_.load()||isTransitioning()||
        !::psvitaalive::CommunityPreview::accountBetaAvailable())return;
-    resetCommunityComments();
+    if(fromComments&&(!communityVisible_||!communityBetaMode_||communityAppId_!="dragon-ball-tap-battle"))return;
+    communityResumeComments_=fromComments;
+    community_.clearBetaRecovery();resetCommunityComments();
     communityAccountOnly_=communityVisible_=communityBetaMode_=true;
     communityAccountAutoLink_=!community_.betaLinked();
     communityAccountRefreshProfile_=true;
     communityAccountChoice_=0;communityAccountConfirmSignOut_=false;
+    communityAccountConfirmRecovery_=communityAccountShowingRecovery_=false;
     communityRatings_=communityLocalComments_=communityStageMode_=false;
     communityTouch_=communityTouchMoved_=touchDown_=false;
     communityScroll_=0;
     chromeConfirmAwaitRelease_=true;
 }
+void FullCatalogScreen::leaveCommunityAccount(){
+    community_.cancelBetaLink();community_.clearBetaRecovery();
+    if(communityResumeComments_&&!queueProtected_&&!queueVisible_&&state_.mode==UiMode::SPLIT_DETAIL){
+        const int i=selectedIndex();
+        if(i>=0&&catalogView()[i].id==communityAppId_){
+            communityResumeComments_=false;
+            communityAccountOnly_=communityAccountAutoLink_=communityAccountRefreshProfile_=false;
+            communityAccountConfirmSignOut_=communityAccountConfirmRecovery_=communityAccountShowingRecovery_=false;
+            communityComposeFocused_=true;resetCommunityComments();
+            communityTouch_=communityTouchMoved_=touchDown_=false;chromeConfirmAwaitRelease_=true;
+            return;
+        }
+    }
+    closeCommunity();
+}
+void FullCatalogScreen::composeCommunityComment(){
+    if(!communityVisible_||!communityBetaMode_||communityRatings_||queueProtected_||
+       queueVisible_||installProgressActive_||community_.betaCommentSending())return;
+    if(!community_.betaLinked()){openCommunityAccount(true);return;}
+    if(!community_.busy()&&keyboard_.open(communityStageDraft_,::psvitaalive::L("COMM_BETA_DRAFT"),180))
+        feedbackKeyboardField_=6;
+}
 void FullCatalogScreen::selectCommunityAccountAction(int choice){
     if(community_.betaLinked()){
-        if(choice==0){
-            if(communityAccountConfirmSignOut_){
-                communityAccountConfirmSignOut_=false;communityAccountChoice_=0;
-            }else if(!community_.busy())closeCommunity();
-        }else if(!community_.busy()){
-            if(!communityAccountConfirmSignOut_){
-                communityAccountConfirmSignOut_=true;communityAccountChoice_=0;
-            }else if(community_.betaLogout()){
-                communityAccountConfirmSignOut_=false;communityAccountChoice_=0;
+        if(communityAccountShowingRecovery_){
+            if(!community_.busy()){
+                community_.clearBetaRecovery();communityAccountShowingRecovery_=false;communityAccountChoice_=0;
             }
+            return;
+        }
+        if(communityAccountConfirmRecovery_||communityAccountConfirmSignOut_){
+            if(choice==0){
+                communityAccountConfirmRecovery_=communityAccountConfirmSignOut_=false;communityAccountChoice_=0;
+            }else if(!community_.busy()){
+                if(communityAccountConfirmRecovery_){
+                    if(!community_.rotateBetaRecovery())return;
+                    communityAccountShowingRecovery_=true;
+                }else if(!community_.betaLogout())return;
+                communityAccountConfirmRecovery_=communityAccountConfirmSignOut_=false;communityAccountChoice_=0;
+            }
+        }else if(choice==0){
+            if(!community_.busy())leaveCommunityAccount();
+        }else if(!community_.busy()){
+            if(choice==1)communityAccountConfirmRecovery_=true;
+            else communityAccountConfirmSignOut_=true;
+            communityAccountChoice_=0;
         }
     }else if(community_.betaRestoring()){
         if(!community_.busy())community_.requestBetaActivity();
@@ -10736,6 +10774,8 @@ void FullCatalogScreen::openCommunity(bool ratings){
     communityStageDraft_.clear();communityStageNotice_.clear();
     communityVisible_=true;communityRatings_=ratings;communityFocus_=0;communityStars_=5;
     communityName_=catalogView()[i].name;communityAppId_=catalogView()[i].id;
+    communityBetaMode_=communityAppId_=="dragon-ball-tap-battle"&&::psvitaalive::CommunityPreview::accountBetaAvailable();
+    communityComposeFocused_=communityBetaMode_&&!ratings;
     communityIcon_=catalogView()[i].icon.empty()?catalogView()[i].cover:catalogView()[i].icon;
     communityDraft_.clear();
     communityTouch_=communityTouchMoved_=false;touchDown_=false;communityHeaderFocus_=false;
@@ -10743,6 +10783,8 @@ void FullCatalogScreen::openCommunity(bool ratings){
 }
 void FullCatalogScreen::closeCommunity(){
     if(communityBetaMode_)community_.cancelBetaLink();
+    community_.clearBetaRecovery();communityResumeComments_=communityComposeFocused_=false;
+    communityAccountConfirmRecovery_=communityAccountShowingRecovery_=false;
     communityAccountOnly_=communityAccountAutoLink_=communityAccountRefreshProfile_=false;
     communityAccountChoice_=0;communityAccountConfirmSignOut_=false;
     resetCommunityComments();communityLocalComments_=false;communityStageMode_=false;communityBetaMode_=false;
@@ -10764,6 +10806,8 @@ void FullCatalogScreen::tickCommunity(){
             if(wasLinked&&!community_.betaLinked()){
                 communityAccountAutoLink_=communityAccountRefreshProfile_=true;
                 communityAccountChoice_=0;communityAccountConfirmSignOut_=false;
+                communityAccountConfirmRecovery_=communityAccountShowingRecovery_=false;
+                community_.clearBetaRecovery();
             }
             community_.loadBetaSession();
             if(communityAccountRefreshProfile_&&(community_.betaLinked()||community_.betaRestoring())&&
@@ -10846,11 +10890,16 @@ void FullCatalogScreen::communityActivate(){
 }
 void FullCatalogScreen::handleCommunityInput(uint32_t pressed){
     if(communityAccountOnly_){
+        const int maxChoice=communityAccountShowingRecovery_?0:
+            (communityAccountConfirmRecovery_||communityAccountConfirmSignOut_)?1:2;
         if(pressed&SCE_CTRL_CIRCLE){
-            if(communityAccountConfirmSignOut_)selectCommunityAccountAction(0);
-            else closeCommunity();
-        }else if(pressed&SCE_CTRL_LEFT)communityAccountChoice_=0;
-        else if((pressed&SCE_CTRL_RIGHT)&&community_.betaLinked())communityAccountChoice_=1;
+            if(communityAccountConfirmSignOut_||communityAccountConfirmRecovery_||communityAccountShowingRecovery_)
+                selectCommunityAccountAction(0);
+            else leaveCommunityAccount();
+        }else if((pressed&SCE_CTRL_LEFT)&&community_.betaLinked())
+            communityAccountChoice_=std::max(0,communityAccountChoice_-1);
+        else if((pressed&SCE_CTRL_RIGHT)&&community_.betaLinked())
+            communityAccountChoice_=std::min(maxChoice,communityAccountChoice_+1);
         else if(pressed&SCE_CTRL_CROSS)selectCommunityAccountAction(communityAccountChoice_);
         return;
     }
@@ -10879,20 +10928,16 @@ void FullCatalogScreen::handleCommunityInput(uint32_t pressed){
         resetCommunityComments();return;
     }
     if(communityBetaMode_&&!community_.betaLinked()){
-        if(pressed&SCE_CTRL_START){
+        if(pressed&SCE_CTRL_CROSS){
             if(community_.betaRestoring())community_.requestBetaActivity();
-            else community_.beginBetaLink();
+            else openCommunityAccount(true);
         }
-        return;
-    }
-    if((pressed&SCE_CTRL_START)&&communityBetaMode_&&!communityRatings_){
-        if(!community_.busy()&&keyboard_.open(communityStageDraft_,::psvitaalive::L("COMM_BETA_DRAFT"),180))feedbackKeyboardField_=6;
         return;
     }
     // Shoulder shortcuts are local to this modal and consume the frame.
     const auto shoulders=pressed&(SCE_CTRL_LTRIGGER|SCE_CTRL_RTRIGGER);
     if(shoulders){
-        if(shoulders==SCE_CTRL_LTRIGGER){communityRatings_=false;communityFocus_=0;}
+        if(shoulders==SCE_CTRL_LTRIGGER){communityRatings_=false;communityFocus_=0;communityComposeFocused_=communityBetaMode_;}
         else if(shoulders==SCE_CTRL_RTRIGGER){communityRatings_=true;communityFocus_=0;resetCommunityComments();}
         return;
     }
@@ -10907,6 +10952,15 @@ void FullCatalogScreen::handleCommunityInput(uint32_t pressed){
         const auto& page=communityDisplayPage();
         if(pressed&SCE_CTRL_TRIANGLE){reloadCommunityPage("");return;}
         if(pressed&SCE_CTRL_SQUARE){if(page.valid&&!page.next.empty()){const auto next=page.next;reloadCommunityPage(next);}return;}
+        if(communityBetaMode_){
+            if((pressed&SCE_CTRL_UP)&&(!page.valid||!page.size||(communityRow_==0&&communityScroll_==0))){
+                communityComposeFocused_=true;return;
+            }
+            if((pressed&SCE_CTRL_DOWN)&&communityComposeFocused_&&page.valid&&page.size){
+                communityComposeFocused_=false;communityRow_=communityScroll_=0;return;
+            }
+            if((pressed&SCE_CTRL_CROSS)&&(communityComposeFocused_||!page.size)){composeCommunityComment();return;}
+        }
         if(pressed&SCE_CTRL_UP)moveCommunityCards(-1,true);
         if(pressed&SCE_CTRL_DOWN)moveCommunityCards(1,true);
         if(pressed&SCE_CTRL_LEFT)moveCommunityCards(-1,false);
@@ -10952,24 +11006,31 @@ void FullCatalogScreen::handleCommunityTouch(const SceTouchData& td){
     if(communityTouchMoved_){communityTouchMoved_=false;return;}
     const int x=communityTouchX_,y=communityTouchY_;
     if(y<52&&x>800){
-        if(communityAccountOnly_&&communityAccountConfirmSignOut_)selectCommunityAccountAction(0);
-        else closeCommunity();
+        if(communityAccountOnly_){
+            if(communityAccountConfirmSignOut_||communityAccountConfirmRecovery_||communityAccountShowingRecovery_)
+                selectCommunityAccountAction(0);
+            else leaveCommunityAccount();
+        }else closeCommunity();
         return;
     }
     if(communityAccountOnly_){
-        if(y>=440&&y<488&&x>=12&&x<948)
-            selectCommunityAccountAction(community_.betaLinked()&&x>=480?1:0);
+        if(y>=440&&y<488&&x>=12&&x<948){
+            const int choice=!community_.betaLinked()||communityAccountShowingRecovery_?0:
+                (communityAccountConfirmRecovery_||communityAccountConfirmSignOut_)?(x>=480?1:0):
+                (x>=641?2:x>=323?1:0);
+            selectCommunityAccountAction(choice);
+        }
         return;
     }
     if(communityBetaMode_&&community_.betaCommentSending())return;
     if(communityBetaMode_&&!community_.betaLinked()){
         if(y>=438&&y<490){
             if(community_.betaRestoring())community_.requestBetaActivity();
-            else community_.beginBetaLink();
+            else openCommunityAccount(true);
         }
         return;
     }
-    if(y>=135&&y<180){communityRatings_=x>=480;communityFocus_=0;if(communityRatings_)resetCommunityComments();return;}
+    if(y>=135&&y<180){communityRatings_=x>=480;communityFocus_=0;communityComposeFocused_=communityBetaMode_&&!communityRatings_;if(communityRatings_)resetCommunityComments();return;}
     if(!communityRatings_){
         const auto& page=communityDisplayPage();
         using namespace ::psvitaalive::ui::community_cards;
@@ -10979,10 +11040,11 @@ void FullCatalogScreen::handleCommunityTouch(const SceTouchData& td){
             const int at=y-listTop+communityScroll_;
             for(unsigned row=0;row<communityCardsCount_;++row){
                 const auto& card=communityCards_[row];
-                if(at>=card.top&&at<card.top+card.height){communityRow_=static_cast<int>(row);activateCommunityComment();break;}
+                if(at>=card.top&&at<card.top+card.height){communityComposeFocused_=false;communityRow_=static_cast<int>(row);activateCommunityComment();break;}
             }
         }else if(y>=440&&y<488){
-            if(x<480){if(page.valid&&!page.next.empty()){const auto next=page.next;reloadCommunityPage(next);}}
+            if(communityBetaMode_&&x<323){communityComposeFocused_=true;composeCommunityComment();}
+            else if(x<(communityBetaMode_?641:480)){if(page.valid&&!page.next.empty()){const auto next=page.next;reloadCommunityPage(next);}}
             else reloadCommunityPage("");
         }
         return;
@@ -11022,7 +11084,24 @@ void FullCatalogScreen::drawCommunity(){
             vita2d_draw_rectangle(30+offset,y,segment,5,ACCENT);
         };
         if(linked){
-            if(communityAccountConfirmSignOut_){
+            if(communityAccountShowingRecovery_){
+                const auto& codes=community_.betaRecoveryCodes();
+                label(105,900,ACCENT,1.25f,"COMM_RECOVERY_CODES");
+                if(!codes[0].empty()){
+                    label(146,900,WHITE,1.0f,"COMM_RECOVERY_SAVE");
+                    for(unsigned i=0;i<codes.size();++i){
+                        const int x=30+static_cast<int>(i%2)*448,y=166+static_cast<int>(i/2)*64;
+                        box(x,y,432,52,false);text(x+20,y+34,392,WHITE,1.32f,codes[i]);
+                    }
+                    label(390,900,TEXT,.92f,"COMM_RECOVERY_ONE_USE");
+                }else{
+                    label(156,900,WHITE,1.0f,status.empty()?"COMM_RECOVERY_SEND_ERROR":status.c_str());
+                    if(community_.busy())progress(177);
+                }
+            }else if(communityAccountConfirmRecovery_){
+                label(114,900,WHITE,1.22f,"COMM_RECOVERY_REPLACE_ASK");
+                label(156,900,TEXT,1.0f,"COMM_RECOVERY_REPLACE_INFO");
+            }else if(communityAccountConfirmSignOut_){
                 label(114,900,WHITE,1.22f,"COMM_ACCOUNT_SIGN_OUT_ASK");
                 label(156,900,TEXT,1.0f,"COMM_ACCOUNT_SIGN_OUT_INFO");
             }else{
@@ -11082,10 +11161,17 @@ void FullCatalogScreen::drawCommunity(){
             }
         }
         if(linked){
-            action(12,440,462,48,communityAccountChoice_==0,ctrl_cross_classic,
-                communityAccountConfirmSignOut_?"COMM_ACCOUNT_CANCEL":"COMM_ACCOUNT_CONTINUE","X");
-            action(486,440,462,48,communityAccountChoice_==1,ctrl_cross_classic,
-                communityAccountConfirmSignOut_?"COMM_ACCOUNT_CONFIRM_SIGN_OUT":"COMM_ACCOUNT_SIGN_OUT","X");
+            if(communityAccountShowingRecovery_){
+                if(!community_.busy())action(12,440,936,48,true,ctrl_cross_classic,"COMM_RECOVERY_DONE","X");
+            }else if(communityAccountConfirmRecovery_||communityAccountConfirmSignOut_){
+                action(12,440,462,48,communityAccountChoice_==0,ctrl_cross_classic,"COMM_ACCOUNT_CANCEL","X");
+                action(486,440,462,48,communityAccountChoice_==1,ctrl_cross_classic,
+                    communityAccountConfirmRecovery_?"COMM_RECOVERY_GENERATE":"COMM_ACCOUNT_CONFIRM_SIGN_OUT","X");
+            }else{
+                action(12,440,302,48,communityAccountChoice_==0,ctrl_cross_classic,"COMM_ACCOUNT_CONTINUE","X");
+                action(328,440,304,48,communityAccountChoice_==1,ctrl_cross_classic,"COMM_RECOVERY_CODES","X");
+                action(646,440,302,48,communityAccountChoice_==2,ctrl_cross_classic,"COMM_ACCOUNT_SIGN_OUT","X");
+            }
         }else if(community_.betaRestoring()){
             if(!community_.busy())action(12,440,936,48,true,ctrl_cross_classic,"COMM_ACCOUNT_RETRY","X");
         }else if(!waiting){
@@ -11121,42 +11207,14 @@ void FullCatalogScreen::drawCommunity(){
     text(534,166,360,communityRatings_?ACCENT:TEXT,1.0f,::psvitaalive::L("COMM_RATINGS"));
     skin::control(ctrl_l,434,145,26);
     skin::control(ctrl_r,908,145,26);
-    if(communityBetaMode_&&community_.betaRestoring()){
-        skin::surface(skin::ui_atlas::ui_panel,12,190,936,244,SURFACE);
-        text(28,233,880,WHITE,1.05f,::psvitaalive::L(community_.busy()?"COMM_ACCOUNT_RESTORING":"COMM_ACCOUNT_ACTIVITY_ERROR"));
-        if(!community_.busy()){
-            box(12,440,936,48,true);
-            text(28,472,880,WHITE,1.05f,std::string("START  ")+::psvitaalive::L("COMM_ACCOUNT_RETRY"));
-        }
-        finishUiFrame();return;
-    }
     if(communityBetaMode_&&!community_.betaLinked()){
         skin::surface(skin::ui_atlas::ui_panel,12,190,936,244,SURFACE);
-        text(28,222,880,WHITE,1.05f,::psvitaalive::L("COMM_BETA_SCAN"));
-        static const std::string site=std::string(::psvitaalive::CommunityPreview::accountBetaSite())+"/beta/";
-        text(28,250,680,TEXT,.87f,site);
-        text(28,294,660,ACCENT,1.55f,community_.betaCode().empty()?"—":community_.betaCode());
-        const auto& status=community_.betaMessage();
-        text(28,335,660,TEXT,.93f,::psvitaalive::L(status.empty()?"COMM_BETA_HINT":status.c_str()));
-        static std::array<uint8_t,qrcodegen_BUFFER_LEN_FOR_VERSION(8)> code{};
-        static const bool qrReady=[](){
-            std::array<uint8_t,qrcodegen_BUFFER_LEN_FOR_VERSION(8)> temp{};
-            return qrcodegen_encodeText(site.c_str(),temp.data(),code.data(),qrcodegen_Ecc_LOW,1,8,qrcodegen_Mask_AUTO,true);
-        }();
-        if(qrReady){
-            const int size=qrcodegen_getSize(code.data());
-            constexpr int scale=3;
-            const int side=(size+8)*scale,x=920-side,y=216;
-            vita2d_draw_rectangle(x,y,side,side,RGBA8(255,255,255,255));
-            for(int row=0;row<size;++row)for(int col=0;col<size;){
-                if(!qrcodegen_getModule(code.data(),col,row)){++col;continue;}
-                const int first=col++;
-                while(col<size&&qrcodegen_getModule(code.data(),col,row))++col;
-                vita2d_draw_rectangle(x+(first+4)*scale,y+(row+4)*scale,(col-first)*scale,scale,RGBA8(0,0,0,255));
-            }
-        }
-        box(12,440,936,48,true);
-        text(29,472,902,WHITE,1.0f,::psvitaalive::L("COMM_BETA_HINT"));
+        const bool restoring=community_.betaRestoring();
+        const char* label=restoring?(community_.busy()?"COMM_ACCOUNT_RESTORING":"COMM_ACCOUNT_ACTIVITY_ERROR"):
+            "COMM_COMMENT_SIGN_IN";
+        text(28,233,880,WHITE,1.1f,::psvitaalive::L(label));
+        if(!restoring||!community_.busy())action(12,440,936,48,true,ctrl_cross_classic,
+            restoring?"COMM_ACCOUNT_RETRY":communityRatings_?"COMM_ACCOUNT_TITLE":"COMM_COMMENT_WRITE","X");
         text(20,531,920,TEXT,.82f,::psvitaalive::L("COMM_BETA_PRIVATE"));
         finishUiFrame();return;
     }
@@ -11194,7 +11252,7 @@ void FullCatalogScreen::drawCommunity(){
                 const int y=listTop+card.top-communityScroll_;
                 if(y>=bottom||y+card.height<=listTop)continue;
                 const int x=replies?26:12;
-                box(x,y,936-x,card.height,static_cast<int>(i)==communityRow_);
+                box(x,y,936-x,card.height,(!communityBetaMode_||!communityComposeFocused_)&&static_cast<int>(i)==communityRow_);
                 int baseline=y+pitch+4;
                 for(const auto& line:card.authorLines){
                     ::psvitaalive::ui::uiDrawText(&font_,x+16,baseline,ACCENT,authorScale,line.c_str());
@@ -11223,8 +11281,15 @@ void FullCatalogScreen::drawCommunity(){
             const char* label=page.valid?"COMM_PAGE_EMPTY":status.empty()?"COMM_STATUS_LOADING":status.c_str();
             text(25,listTop+47,900,WHITE,1.0f,::psvitaalive::L(label));
         }
-        action(12,440,462,48,false,ctrl_square_classic,"COMM_PAGE_NEXT","□");
-        action(486,440,462,48,false,ctrl_triangle_classic,"COMM_PAGE_RELOAD","△");
+        if(communityBetaMode_){
+            action(12,440,302,48,communityComposeFocused_||!page.size,ctrl_cross_classic,
+                replies?"COMM_COMMENT_WRITE_REPLY":"COMM_COMMENT_WRITE","X");
+            action(328,440,304,48,false,ctrl_square_classic,"COMM_PAGE_NEXT","□");
+            action(646,440,302,48,false,ctrl_triangle_classic,"COMM_PAGE_RELOAD","△");
+        }else{
+            action(12,440,462,48,false,ctrl_square_classic,"COMM_PAGE_NEXT","□");
+            action(486,440,462,48,false,ctrl_triangle_classic,"COMM_PAGE_RELOAD","△");
+        }
         vita2d_draw_rectangle(0,490,SCREEN_W,54,SURFACE2);
         const char* mode=communityLocalComments_?"COMM_PAGE_FIXTURE":communityReplyRoot_.empty()?"COMM_PAGE_LIVE":"COMM_PAGE_REPLIES";
         if(communityBetaMode_){
@@ -11236,7 +11301,7 @@ void FullCatalogScreen::drawCommunity(){
             const char* info=!status.empty()?status.c_str():!communityStageNotice_.empty()?communityStageNotice_.c_str():"COMM_STAGE_LABEL";
             text(20,511,920,TEXT,.82f,::psvitaalive::L(info));
         }else text(20,511,920,TEXT,.82f,::psvitaalive::L(mode));
-        text(20,535,920,TEXT,.82f,::psvitaalive::L(communityBetaMode_?"COMM_BETA_WRITE":communityStageMode_?"COMM_STAGE_HINT":"COMM_PAGE_HINT"));
+        text(20,535,920,TEXT,.82f,::psvitaalive::L(communityBetaMode_?"COMM_BETA_PRIVATE":communityStageMode_?"COMM_STAGE_HINT":"COMM_PAGE_HINT"));
         finishUiFrame();return;
     }
     box(12,374,936,52,communityFocus_==1);

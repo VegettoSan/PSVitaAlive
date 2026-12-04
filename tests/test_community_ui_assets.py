@@ -83,7 +83,7 @@ print("Central account opens independently and yields to protected downloads")
 
 # Opening arms one request only for a signed-out console. Start it after
 # transport context is prepared and stop auto-arming after close or handoff.
-account_open = src.split("void FullCatalogScreen::openCommunityAccount(){", 1)[1].split("void FullCatalogScreen::openCommunity(", 1)[0]
+account_open = src.split("void FullCatalogScreen::openCommunityAccount(bool fromComments){", 1)[1].split("void FullCatalogScreen::openCommunity(", 1)[0]
 account_close = src.split("void FullCatalogScreen::closeCommunity(){", 1)[1].split("void FullCatalogScreen::tickCommunity(){", 1)[0]
 assert "communityAccountAutoLink_=!community_.betaLinked();" in account_open
 assert "communityAccountOnly_=communityAccountAutoLink_=communityAccountRefreshProfile_=false;" in account_close
@@ -93,9 +93,9 @@ assert "if(wasLinked&&!community_.betaLinked())" in account_tick
 assert "betaLogout()" not in src.split("void FullCatalogScreen::handleCommunityInput",1)[1]
 account_action = src.split("void FullCatalogScreen::selectCommunityAccountAction(int choice){",1)[1].split("void FullCatalogScreen::openCommunity(",1)[0]
 assert src.count("community_.betaLogout()") == 1
-assert account_action.index("if(!communityAccountConfirmSignOut_)") < account_action.index("else if(community_.betaLogout())")
+assert account_action.index("if(communityAccountConfirmRecovery_||communityAccountConfirmSignOut_)") < account_action.index("else if(!community_.betaLogout())")
 assert account_action.count("communityAccountChoice_=0") >= 2
-assert "else if(!community_.busy())closeCommunity();" in account_action
+assert "if(!community_.busy())leaveCommunityAccount();" in account_action
 logout = net.split("bool CommunityPreview::betaLogout(){",1)[1].split("bool CommunityPreview::requestBetaComments",1)[0]
 assert "clear(betaSession_)" not in logout
 assert 'betaJob_==BetaJob::signout' in net and 'code_==CURLE_OK&&http_==200' in net
@@ -128,3 +128,13 @@ assert "community_.loadBetaSession()" in account_tick
 assert "betaActivityReceived_.valid" in net and "betaRestoring_=false" in net
 assert "COMM_ACCOUNT_COMMENTS_PUBLISHED" in account_draw and "COMM_ACCOUNT_APPS_RATED" in account_draw
 print("Vita keeps the beta-session candidate in app savedata and checks it over authenticated HTTPS")
+
+account_leave = src.split("void FullCatalogScreen::leaveCommunityAccount(){",1)[1].split("void FullCatalogScreen::composeCommunityComment",1)[0]
+assert "communityResumeComments_" in account_leave and "catalogView()[i].id==communityAppId_" in account_leave
+assert "communityComposeFocused_=true" in account_leave
+assert 'if((pressed&SCE_CTRL_CROSS)&&(communityComposeFocused_||!page.size)){composeCommunityComment();return;}' in src
+assert 'if(communityBetaMode_&&x<323){communityComposeFocused_=true;composeCommunityComment();}' in src
+assert '"COMM_COMMENT_WRITE_REPLY":"COMM_COMMENT_WRITE"' in src
+assert account_action.index("if(communityAccountConfirmRecovery_||communityAccountConfirmSignOut_)") < account_action.index("community_.rotateBetaRecovery()")
+assert "community_.clearBetaRecovery()" in account_leave and "COMM_RECOVERY_REPLACE_INFO" in account_draw
+print("Visible Vita compose and explicit one-time recovery-code confirmation are wired")

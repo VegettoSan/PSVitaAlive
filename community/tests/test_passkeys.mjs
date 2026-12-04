@@ -183,3 +183,37 @@ test("expired pairing between browser start and passkey verification does not co
   assert.equal(t.d.prepare("SELECT count(*) AS n FROM beta_passkey_invites").get().n,0);
  }finally{t.d.close();}
 });
+
+test("a linked Vita can rotate only its own recovery pack; web and revoked sessions cannot",async()=>{
+ const t=create();
+ try{
+  await t.allow();
+  const created=await t.register("register",{invite,nickname:"Rotation Tester"},"rotation_credential");
+  const web=t.short(created.res),old=(await created.res.json()).recovery_codes;
+  const start=await t.req("/v1/beta/device/start",{method:"POST"});
+  const pair=await start.json();
+  assert.equal((await t.req("/v1/beta/device/approve",{method:"POST",
+    headers:{Cookie:web,Origin:origin,"Content-Type":"application/json"},body:JSON.stringify({user_code:pair.user_code})})).status,200);
+  const exchange=await t.req("/v1/beta/device/exchange",{method:"POST",
+    headers:{"Content-Type":"application/json"},body:JSON.stringify({device_code:pair.device_code})});
+  const {session_token}=await exchange.json(), path="/v1/beta/me/recovery-codes";
+  const headers={Authorization:"Bearer "+session_token};
+  const rotate=(extras={})=>t.req(path,{method:"POST",headers,...extras});
+  assert.equal((await t.req(path,{method:"POST"})).status,401);
+  assert.equal((await rotate({headers:{Cookie:web,Origin:origin}})).status,404);
+  assert.equal((await rotate({body:"{}"})).status,400);
+  assert.equal((await rotate({headers:{...headers,Origin:origin}})).status,401);
+  const r=await rotate();
+  assert.equal(r.status,201);assert.equal(r.headers.get("Cache-Control"),"no-store");
+  const {recovery_codes:fresh}=await r.json();
+  assert.equal(fresh.length,6);assert.equal(new Set(fresh).size,6);
+  assert.equal((await rotate()).status,429);
+  assert.equal((await t.post("recover/options",{code:old[0]})).status,401);
+  assert.equal((await t.post("recover/options",{code:fresh[0]})).status,200);
+  const available=t.d.prepare("SELECT hash FROM beta_passkey_recovery WHERE used_at IS NULL AND revoked_at IS NULL").all();
+  assert.equal(available.length,6);assert.ok(available.some(r=>r.hash.length===64));
+  assert.ok(!JSON.stringify(available).includes(fresh[0]));
+  assert.equal((await t.req("/v1/beta/auth/logout",{method:"POST",headers})).status,200);
+  assert.equal((await rotate()).status,401);
+ }finally{t.d.close();}
+});

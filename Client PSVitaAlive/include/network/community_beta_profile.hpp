@@ -35,6 +35,21 @@ inline bool activity(const std::string& body,Activity& out){
     if(mask!=7||!r.take('}')||!r.end())return false;
     parsed.valid=true;out=std::move(parsed);return true;
 }
+using RecoveryPack=std::array<std::string,6>;
+inline void clear(RecoveryPack& pack){for(auto& code:pack)clear(code);}
+inline bool recovery(const std::string& body,RecoveryPack& out){
+    comment_detail::Reader r(body);std::string key;
+    if(!r.take('{')||!r.string(key,14)||key!="recovery_codes"||!r.take(':')||!r.take('['))return false;
+    constexpr std::string_view alphabet="0123456789ABCDEFGHJKMNPQRSTVWXYZ";
+    for(unsigned i=0;i<out.size();++i){
+        if(!r.string(out[i],14)||out[i].size()!=14)return false;
+        for(unsigned j=0;j<14;++j)
+            if((j==4||j==9)?out[i][j]!='-':alphabet.find(out[i][j])==alphabet.npos)return false;
+        for(unsigned j=0;j<i;++j)if(out[j]==out[i])return false;
+        if(i+1<out.size()&&!r.take(','))return false;
+    }
+    return r.take(']')&&r.take('}')&&r.end();
+}
 inline bool begin(const std::string& text,Link& v){
     comment_detail::Reader r(text);std::string path;
     unsigned flags=0;
