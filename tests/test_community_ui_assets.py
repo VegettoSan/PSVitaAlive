@@ -147,3 +147,9 @@ assert 'if((pressed&SCE_CTRL_UP)&&haveCards)' in src
 assert 'if(row==communityRow_&&scroll==communityScroll_)communityCommentAction_=0;' in src
 assert 'if(!focus&&control.x==ctrl_cross_classic.x&&control.y==ctrl_cross_classic.y)' in src
 assert 'communityCommentDate(row.createdAt)' in src and '650-dateWidth' in src
+
+keyboard = Path("Client PSVitaAlive/source/ui/search_keyboard.cpp").read_text()
+assert "kPreviewRows = 3" in keyboard and "touchPreview_" in keyboard
+assert "A::Newline" in keyboard and "multiline&&!confidential" in keyboard
+assert "previewOffset_=std::min(previewLimit_,previewOffset_+1)" in keyboard
+assert "community_cards::wrap" in keyboard and "vita2d_enable_clipping()" in keyboard

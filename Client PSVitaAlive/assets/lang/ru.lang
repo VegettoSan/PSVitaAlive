@@ -1091,3 +1091,4 @@ COMM_RECOVERY_SEND_ERROR=Коды не подтверждены. Откройт�
 COMM_RECOVERY_LIMIT=Подождите минуту перед созданием новых кодов.
 COMM_RECOVERY_DONE=Готово
 COMM_COMMENT_NAV_HINT=→ Действия   ↑ Комментарии   X Выбрать
+KEYBOARD_PREVIEW_HINT=Нажмите ↑ в верхнем ряду, чтобы перечитать текст, или проведите пальцем.

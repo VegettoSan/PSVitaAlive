@@ -1091,3 +1091,4 @@ COMM_RECOVERY_SEND_ERROR=Códigos não confirmados. Volte para Conta e tente nov
 COMM_RECOVERY_LIMIT=Aguarde um minuto antes de gerar novos códigos.
 COMM_RECOVERY_DONE=Concluir
 COMM_COMMENT_NAV_HINT=→ Ações   ↑ Comentários   X Selecionar
+KEYBOARD_PREVIEW_HINT=Na primeira fileira, pressione ↑ para reler o texto, ou deslize.

@@ -2532,7 +2532,7 @@ void FullCatalogScreen::openFeedbackKeyboard(int field) {
     const bool title=field==1;
     if(keyboard_.open(title?feedbackTitle_:feedbackBody_,
                       ::psvitaalive::L(title?"FEEDBACK_TITLE_KEYBOARD":"FEEDBACK_BODY_KEYBOARD"),
-                      title?64:700)) {
+                      title?64:700,false,!title)) {
         feedbackKeyboardField_=field;
         feedbackFocus_=field;
     }
@@ -10744,7 +10744,7 @@ void FullCatalogScreen::composeCommunityComment(){
     if(!communityVisible_||!communityBetaMode_||communityRatings_||queueProtected_||
        queueVisible_||installProgressActive_||community_.betaCommentSending())return;
     if(!community_.betaLinked()){openCommunityAccount(true);return;}
-    if(!community_.busy()&&keyboard_.open(communityStageDraft_,::psvitaalive::L("COMM_BETA_DRAFT"),180))
+    if(!community_.busy()&&keyboard_.open(communityStageDraft_,::psvitaalive::L("COMM_BETA_DRAFT"),::psvitaalive::betaCommentMaxCharacters,false,true))
         feedbackKeyboardField_=6;
 }
 void FullCatalogScreen::selectCommunityAccountAction(int choice){
@@ -10955,7 +10955,7 @@ void FullCatalogScreen::handleCommunityInput(uint32_t pressed){
     if(!communityRatings_){
         if((pressed&SCE_CTRL_START)&&communityStageMode_){
             if(!community_.stageReady()||community_.busy()){communityStageNotice_="COMM_STAGE_UNAVAILABLE";return;}
-            if(keyboard_.open(communityStageDraft_,::psvitaalive::L("COMM_STAGE_DRAFT"),180)){
+            if(keyboard_.open(communityStageDraft_,::psvitaalive::L("COMM_STAGE_DRAFT"),180,false,true)){
                 communityStageNotice_.clear();feedbackKeyboardField_=4;
             }
             return;

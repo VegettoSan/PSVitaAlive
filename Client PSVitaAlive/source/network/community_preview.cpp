@@ -332,7 +332,7 @@ bool CommunityPreview::sendBetaComment(const std::string& draft,const std::strin
  if(!betaLinked()||thread_>=0)return false;
  std::string payload;
  if((!parent.empty()&&(parent.size()!=69||parent.compare(0,5,"beta-")!=0||!beta_profile::secretFormat(parent.substr(5))))||
-     !stageCommentPayload(draft,payload)){betaMessage_="COMM_BETA_ERROR";return false;}
+     !stageCommentPayload(draft,payload,betaCommentMaxCharacters)){betaMessage_="COMM_BETA_ERROR";return false;}
  unsigned char random[16];
  if(RAND_bytes(random,sizeof(random))!=1){betaMessage_="COMM_BETA_ERROR";return false;}
  random[6]=static_cast<unsigned char>((random[6]&15)|64);

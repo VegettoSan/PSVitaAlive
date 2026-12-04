@@ -41,6 +41,9 @@ int main(){
  std::string payload;
  assert(stageCommentPayload("reply \"🎮\"\nline",payload)&&payload=="{\"body\":\"reply \\\"🎮\\\"\\nline\"}");
  assert(!stageCommentPayload(std::string(181,'z'),payload));
+ assert(stageCommentPayload(std::string(500,'z'),payload,betaCommentMaxCharacters));
+ assert(!stageCommentPayload(std::string(501,'z'),payload,betaCommentMaxCharacters));
+ assert(!stageCommentPayload(" \n\t ",payload,betaCommentMaxCharacters));
  assert(!stageCommentPayload(std::string("x\0x",3),payload));
  namespace cc=psvitaalive::ui::community_cards;
  auto measure=[](const std::string& value){int size=0;for(unsigned char c:value)if((c&0xc0)!=0x80)++size;return size;};
