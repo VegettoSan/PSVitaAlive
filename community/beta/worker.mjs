@@ -333,7 +333,7 @@ export function buildBeta({githubFetch=globalThis.fetch,passkeyLibrary}={}){
     let [body,type]=assets[path];
     if(passkeyMode&&path==="/beta/")body=body.replace('id="signed-out"','id="signed-out" hidden').replace('id="passkey-login" hidden','id="passkey-login"');
     return new Response(body,{headers:{...headers,"Content-Type":type,"X-Robots-Tag":"noindex, nofollow",
-     "Content-Security-Policy":"default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; frame-ancestors 'none'; base-uri 'none'; form-action 'self' https://github.com"}});
+     "Content-Security-Policy":"default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src https://vegettosan.github.io/PSVitaAlive/assets/logo/PSVitaAlive_Store_logo_text.png; frame-ancestors 'none'; base-uri 'none'; form-action 'self' https://github.com"}});
    }
    if(path===PREFIX+"health"&&method==="GET"&&!u.search)
     return json({service:"PSVitaAlive Private Beta",protocol:1});

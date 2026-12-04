@@ -1,7 +1,10 @@
 export const page=`<!doctype html>
 <html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>PSVitaAlive private beta</title><link rel="stylesheet" href="/beta/panel.css">
-<main><h1>PSVitaAlive private beta</h1><p>For invited testers. Public store downloads and comments are unchanged.</p>
+<header class="site-header"><div class="header-inner">
+<img class="site-logo" src="https://vegettosan.github.io/PSVitaAlive/assets/logo/PSVitaAlive_Store_logo_text.png" alt="PSVitaAlive Store" referrerpolicy="no-referrer">
+<span class="beta-badge">Private beta</span></div></header>
+<main><div class="intro"><p class="eyebrow">PSVitaAlive Community</p><h1>Your account</h1><p>Sign in or create an account to use community features on your Vita.</p></div>
 <section id="signed-out"><h2>Sign in</h2><p>Your GitHub username is used as your display name in this beta. No email or repository access is requested.</p><form action="/v1/beta/auth/github/start" method="post"><button>Continue with GitHub</button></form></section>
 <section id="passkey-login" hidden>
 <span class="step-label">Step 1 of 2</span><h2>Create your account</h2>
@@ -28,7 +31,29 @@ export const page=`<!doctype html>
 <section id="moderation" hidden><h2>Moderation queue</h2><p>Private beta reports. Any action requires a reason.</p><div id="reports"></div></section>
 <p id="result" role="status" aria-live="polite"></p></main><script src="/beta/panel.js" defer></script></html>`;
 
-export const css=`*{box-sizing:border-box}[hidden]{display:none!important}body{background:#101010;color:#eee;font:1rem/1.55 system-ui,sans-serif;margin:0}main{width:min(42rem,92%);margin:7vh auto;padding:1rem 0}h1,h2{letter-spacing:-.02em}section{background:#202020;border:1px solid #505050;border-radius:.65rem;padding:1rem 1.2rem;margin:1.2rem 0}button,input{font:inherit;min-height:44px;border:1px solid #666;background:#2d2d2d;color:#fff;border-radius:.45rem;padding:.4rem .7rem}input{max-width:100%;min-width:0;margin:.45rem .5rem .45rem 0}button{cursor:pointer}button:hover{border-color:#63ec40}:focus-visible{outline:2px solid #63ec40;outline-offset:2px}label{display:block}li{overflow-wrap:anywhere;margin:.4rem 0}li button{margin:.45rem}.codes{display:grid;grid-template-columns:repeat(auto-fit,minmax(12ch,1fr));gap:.35rem;padding:0;list-style:none}.codes li{padding:.4rem;background:#151515;border-radius:.25rem;font:700 1rem monospace;white-space:nowrap}details{margin-top:.8rem}details form{margin:.5rem 0}#beta-roots article{margin:.7rem 0;padding:.7rem;border:1px solid #474747;border-radius:.45rem}#beta-roots p{white-space:pre-wrap;overflow-wrap:anywhere;margin:.25rem 0}#beta-roots details{margin-left:.4rem}.step-label{color:#a9ec9a;font-size:.8rem;font-weight:700}#passkey-login h2,#signed-in h2{margin:.15rem 0}#create-passkey input,#pair input{display:block;width:100%;margin:.25rem 0 .7rem}#invite,#device{font-family:monospace}.field-help,small{color:#ccc;font-size:.88rem}.field-help{margin:-.35rem 0 1rem}.primary{background:#b1f499;color:#11210d;border-color:#b1f499;font-weight:700}.primary:hover{background:#d3ffbf}button:disabled{opacity:.65;cursor:wait}summary{cursor:pointer}#result:not(:empty){padding:.65rem .8rem;border:1px solid #777;border-radius:.45rem;background:#1d281c}.form-result:not(:empty){display:block;margin:.7rem 0;color:#ffdbad}`;
+export const css=`:root{color-scheme:dark;--bg:#000;--surface:#373737;--border:#6e6e6e;--text:#aaa;--strong:#f3f3f3;--accent:#3bff00;--radius:12px}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--text);font:1rem/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.site-header{border-bottom:1px solid var(--border);background:#101010}
+.header-inner{max-width:1200px;width:calc(100% - 40px);min-height:72px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.site-logo{display:block;max-width:min(220px,56vw);height:42px;object-fit:contain}
+.beta-badge{font-size:.78rem;font-weight:700;color:#cfffc2;background:#15220e;border:1px solid #385b29;padding:.22rem .65rem;border-radius:999px;white-space:nowrap}
+main{width:min(39rem,calc(100% - 32px));margin:2.25rem auto 4rem}
+.intro{margin:0 0 1.5rem}.intro p{margin:.35rem 0}.eyebrow,.step-label{color:var(--accent);font-size:.8rem;font-weight:700;letter-spacing:.055em;text-transform:uppercase}
+h1,h2,h3,strong{color:var(--strong)}h1,h2{line-height:1.2;letter-spacing:-.025em}h1{font-size:clamp(1.85rem,6vw,2.45rem);margin:.35rem 0}
+section{background:#161616;border:1px solid #454545;border-radius:var(--radius);padding:clamp(1rem,4vw,1.5rem);margin:1rem 0}
+#passkey-login,#signed-in{border-top:2px solid var(--accent)}#passkey-login h2,#signed-in h2{margin:.25rem 0}
+button,input{font:inherit;min-height:44px;border:1px solid var(--border);background:#242424;color:var(--strong);border-radius:8px;padding:.55rem .75rem}
+input{max-width:100%;min-width:0;margin:.45rem .5rem .45rem 0}input::placeholder{color:#aaa}button{cursor:pointer}button:hover{border-color:var(--accent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}label{display:block;color:var(--strong);font-weight:600}li{overflow-wrap:anywhere;margin:.4rem 0}li button{margin:.45rem}
+.codes{display:grid;grid-template-columns:repeat(auto-fit,minmax(12ch,1fr));gap:.35rem;padding:0;list-style:none}.codes li{padding:.55rem;background:#202020;border:1px solid #4b4b4b;border-radius:8px;font:700 1rem monospace;white-space:nowrap;color:var(--strong)}
+details{margin-top:.85rem}details form{margin:.5rem 0}summary{cursor:pointer;color:var(--strong)}#passkey-login details{border-top:1px solid #454545;padding-top:.8rem}
+#beta-roots article{margin:.7rem 0;padding:.7rem;border:1px solid #474747;border-radius:8px}#beta-roots p{white-space:pre-wrap;overflow-wrap:anywhere;margin:.25rem 0}#beta-roots details{margin-left:.4rem}
+#create-passkey input,#pair input{display:block;width:100%;margin:.25rem 0 .75rem}#invite,#device{font-family:monospace}.field-help,small{color:var(--text);font-size:.88rem}.field-help{margin:-.35rem 0 1rem}
+.primary{background:var(--accent);color:#091100;border-color:var(--accent);font-weight:750;padding-inline:1rem}.primary:hover{background:#9bff80}
+button:disabled{opacity:.65;cursor:wait}#result:not(:empty){padding:.65rem .8rem;border:1px solid #456938;border-radius:8px;background:#15220e;color:#d7ffcb}.form-result:not(:empty){display:block;margin:.7rem 0;color:#ffdbad}
+@media(max-width:480px){.header-inner{width:calc(100% - 32px);min-height:64px}.site-logo{height:36px}main{margin-top:1.5rem}.primary{width:100%}}
+`;
 
 export const script=`"use strict";
 const get=id=>document.getElementById(id);
