@@ -8043,8 +8043,21 @@ if((pressed&SCE_CTRL_LTRIGGER)||(pressed&SCE_CTRL_RTRIGGER)){
 }if(installProgressActive_&&(pressed&SCE_CTRL_SQUARE)&&(installOutcome_==2)&&!installArchiveSourceUnavailable_&&shouldReportInstallFailure(installFailureKind_)&&!isNonReportableInstallError(installProgressMessage_)&&installProgressStage_!="Space"){trySendErrorReport("Installation failed",installProgressMessage_+" | file="+installProgressFile_);return;}if(installProgressActive_&&(pressed&SCE_CTRL_CIRCLE)){if(installOutcome_==1||installOutcome_==2||installOutcome_==3){if(installAcknowledge_)installAcknowledge_();if(installOutcome_==1&&installAllFinishedToast_){installAllFinishedToast_=false;showToast(::psvitaalive::L(::psvitaalive::TextId::ToastAllInstalled),2800);}reportUiState_=0;}else if(installCancel_)installCancel_();return;}if(installProgressActive_){if(pressed&(SCE_CTRL_CROSS|SCE_CTRL_TRIANGLE|SCE_CTRL_SQUARE|SCE_CTRL_UP|SCE_CTRL_DOWN|SCE_CTRL_LEFT|SCE_CTRL_RIGHT)){if(installOutcome_==0)showToast(::psvitaalive::L(::psvitaalive::TextId::ToastLockedCircleOnly),2400);}return;}if(catalogLoading_)return;
 if (handleChromeNavigation(pressed, nav, direct)) return;
 if(state_.mode==UiMode::SPLIT_DETAIL&&state_.catalog==CatalogType::Homebrew&&state_.activePanel==UiPanel::Detail&&!state_.linkNavigation&&!gallery_.focused){
-    if(communityHeaderFocus_){if(pressed&SCE_CTRL_CROSS){openCommunity(communityRatings_);return;}if(pressed&SCE_CTRL_CIRCLE||nav&SCE_CTRL_DOWN){communityHeaderFocus_=false;return;}if(nav&(SCE_CTRL_LEFT|SCE_CTRL_RIGHT)){communityRatings_=!communityRatings_;return;}}
-    else if((nav&SCE_CTRL_UP)&&state_.detailScroll==0){communityHeaderFocus_=true;communityRatings_=false;return;}
+    if(communityHeaderFocus_){
+        if(pressed&SCE_CTRL_CROSS){openCommunity(communityRatings_);return;}
+        if(pressed&SCE_CTRL_CIRCLE){communityHeaderFocus_=false;return;}
+        // Fresh vertical presses match the actual stacked cards; do not repeat
+        // across the boundary into the detail body while the button is held.
+        if(direct&SCE_CTRL_UP){communityRatings_=true;return;}
+        if(direct&SCE_CTRL_DOWN){
+            if(communityRatings_)communityRatings_=false;
+            else communityHeaderFocus_=false;
+            return;
+        }
+        if(nav&(SCE_CTRL_UP|SCE_CTRL_DOWN|SCE_CTRL_RIGHT))return;
+        if(nav&SCE_CTRL_LEFT){communityHeaderFocus_=false;state_.activePanel=UiPanel::Catalog;return;}
+    }
+    else if((direct&SCE_CTRL_UP)&&state_.detailScroll==0){communityHeaderFocus_=true;communityRatings_=false;return;}
 }else communityHeaderFocus_=false;
 if(state_.mode==UiMode::SPLIT_DETAIL&&state_.activePanel==UiPanel::Detail&&!state_.linkNavigation&&gallery_.focused){
     if(pressed&SCE_CTRL_CIRCLE){gallery_.focused=false;return;}
@@ -10593,13 +10606,21 @@ void FullCatalogScreen::communityActivate(){
 }
 void FullCatalogScreen::handleCommunityInput(uint32_t pressed){
     if(pressed&SCE_CTRL_CIRCLE){closeCommunity();return;}
+    // Shoulder shortcuts are local to this modal and consume the frame.
+    const auto shoulders=pressed&(SCE_CTRL_LTRIGGER|SCE_CTRL_RTRIGGER);
+    if(shoulders){
+        if(shoulders==SCE_CTRL_LTRIGGER){communityRatings_=false;communityFocus_=0;}
+        else if(shoulders==SCE_CTRL_RTRIGGER){communityRatings_=true;communityFocus_=0;}
+        return;
+    }
     if(pressed&SCE_CTRL_TRIANGLE){community_.refresh();return;}
     if(pressed&SCE_CTRL_SQUARE){if(!queueProtected_&&!installProgressActive_&&!community_.busy())community_.sendTest();return;}
     if(pressed&SCE_CTRL_UP)communityFocus_=std::max(0,communityFocus_-1);
     if(pressed&SCE_CTRL_DOWN)communityFocus_=std::min(3,communityFocus_+1);
     if(pressed&(SCE_CTRL_LEFT|SCE_CTRL_RIGHT)){
         if(communityFocus_==1&&communityRatings_)communityStars_=std::max(1,std::min(5,communityStars_+((pressed&SCE_CTRL_RIGHT)?1:-1)));
-        else communityRatings_=!communityRatings_;
+        else if(communityFocus_==0)communityRatings_=(pressed&SCE_CTRL_RIGHT)!=0;
+        else if(communityFocus_>=2)communityFocus_=(pressed&SCE_CTRL_RIGHT)?3:2;
     }
     if(pressed&SCE_CTRL_CROSS)communityActivate();
 }
@@ -10654,8 +10675,10 @@ void FullCatalogScreen::drawCommunity(){
     box(12,135,462,45,communityFocus_==0&&!communityRatings_);box(486,135,462,45,communityFocus_==0&&communityRatings_);
     glyph(icon_community_comment,26,145,26,communityRatings_?TEXT:ACCENT);
     glyph(icon_community_star,500,145,26,communityRatings_?gold:TEXT);
-    text(60,166,395,communityRatings_?TEXT:ACCENT,1.0f,::psvitaalive::L("COMM_COMMENTS"));
-    text(534,166,395,communityRatings_?ACCENT:TEXT,1.0f,::psvitaalive::L("COMM_RATINGS"));
+    text(60,166,360,communityRatings_?TEXT:ACCENT,1.0f,::psvitaalive::L("COMM_COMMENTS"));
+    text(534,166,360,communityRatings_?ACCENT:TEXT,1.0f,::psvitaalive::L("COMM_RATINGS"));
+    skin::control(ctrl_l,434,145,26);
+    skin::control(ctrl_r,908,145,26);
     if(communityRatings_){
         char avg[32]="—";if(ok&&s.votes)sceClibSnprintf(avg,sizeof(avg),"%.2f / 5",s.average);
         glyph(icon_community_star,24,192,36,gold);

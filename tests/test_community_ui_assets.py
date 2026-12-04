@@ -29,3 +29,18 @@ for language in ("en","es","fr","de","it","pt-BR","pt-PT","ru"):
     for key in keys:
         assert len(re.findall(r"^"+key+r"=.+$", data, re.M))==1,(language,key)
 print("Community UI sprites, shared image and localized controls validated")
+
+# Community navigation must stay isolated from global catalog shoulder shortcuts.
+modal = src.split("void FullCatalogScreen::handleCommunityInput(",1)[1].split("void FullCatalogScreen::handleCommunityTouch(",1)[0]
+assert "shoulders==SCE_CTRL_LTRIGGER" in modal and "communityRatings_=false;communityFocus_=0;" in modal
+assert "shoulders==SCE_CTRL_RTRIGGER" in modal and "communityRatings_=true;communityFocus_=0;" in modal
+assert "else if(communityFocus_==0)communityRatings_=(pressed&SCE_CTRL_RIGHT)!=0;" in modal
+assert "skin::control(ctrl_l" in screen and "skin::control(ctrl_r" in screen
+header = src.split("if(communityHeaderFocus_){",1)[1].split("}else communityHeaderFocus_=false;",1)[0]
+assert "if(direct&SCE_CTRL_UP){communityRatings_=true;return;}" in header
+assert "if(direct&SCE_CTRL_DOWN)" in header and "if(communityRatings_)communityRatings_=false;" in header
+assert "communityRatings_=!communityRatings_" not in header
+for language in ("en","es","fr","de","it","pt-BR","pt-PT","ru"):
+    data = (root / "assets/lang" / (language+".lang")).read_text(encoding="utf-8")
+    assert "COMM_HINT_NAV=L/R:" in data and "COMM_HEADER_HINT=↑ ↓" in data
+print("Community vertical card and shoulder navigation wiring validated")
