@@ -4,9 +4,14 @@ export const page=`<!doctype html>
 <main><h1>PSVitaAlive private beta</h1><p>For invited testers. Public store downloads and comments are unchanged.</p>
 <section id="signed-out"><h2>Sign in</h2><p>Your GitHub username is used as your display name in this beta. No email or repository access is requested.</p><form action="/v1/beta/auth/github/start" method="post"><button>Continue with GitHub</button></form></section>
 <section id="passkey-login" hidden>
-<h2>Sign in with a passkey</h2><button type="button" id="login-passkey">Sign in</button>
-<details><summary>Create an invited account</summary><form id="create-passkey"><label>Invitation code <input name="invite" required maxlength="64" autocomplete="off"></label>
-<label>Nickname <input name="nickname" required maxlength="24" autocomplete="nickname"></label><button>Create account</button></form></details>
+<span class="step-label">Step 1 of 2</span><h2>Create your account</h2>
+<p>Use the invitation sent by the beta team. Then your phone or computer will ask you to save a passkey with your PIN, fingerprint or face.</p>
+<form id="create-passkey"><label for="invite">Beta invitation <small>(the long code you received)</small></label>
+<input id="invite" name="invite" required maxlength="128" autocomplete="off" autocapitalize="none" spellcheck="false" aria-describedby="invite-help" placeholder="Paste your 64-character invitation">
+<p class="field-help" id="invite-help">Not the 10-character code on your Vita. You'll enter that after signing in.</p>
+<label for="nickname">Nickname</label><input id="nickname" name="nickname" required minlength="2" maxlength="24" autocomplete="nickname" placeholder="Your public name">
+<button type="submit" class="primary">Create account</button><p id="create-result" class="form-result" role="status" aria-live="polite"></p></form>
+<details><summary>Already have an account?</summary><p>Use the passkey you saved when you created your account.</p><button type="button" id="login-passkey">Sign in with a passkey</button><p id="login-result" class="form-result" role="status" aria-live="polite"></p></details>
 <details><summary>Recover my account</summary><form id="recover-passkey"><p>Use one recovery code and a new passkey. Older passkeys, sessions, and unused recovery codes will be revoked.</p>
 <label>Recovery code <input name="code" required maxlength="18" placeholder="ABCD-EFGH-JKMP" autocomplete="off" spellcheck="false"></label><button>Recover account</button></form></details>
 </section>
@@ -15,18 +20,22 @@ export const page=`<!doctype html>
 <section id="trusted-passkeys" hidden><h2>Trusted passkeys</h2><p>You can save more than one passkey for the same account. Adding or removing one requires a recent sign-in.</p>
 <form id="add-passkey"><label>Label this passkey <input name="label" maxlength="40" placeholder="e.g. Backup phone"></label><button>Add passkey</button></form>
 <ul id="passkey-list"></ul></section>
-<section id="signed-in" hidden><h2>Link your Vita</h2>
-<form id="pair"><label for="device">Enter the code shown on your Vita</label><input id="device" placeholder="XXXXXXXXXX" pattern="[A-Za-z2-7]{10}" maxlength="10" autocomplete="off" spellcheck="false" required><button>Approve this Vita</button></form>
+<section id="signed-in" hidden><span class="step-label">Step 2 of 2</span><h2>Link your Vita</h2>
+<p>Back on your Vita, open <strong>Account</strong> and look for the 10-character code. If you only see a QR, press <strong>X</strong> to get a code.</p>
+<form id="pair"><label for="device">Enter the code shown on your Vita</label><input id="device" placeholder="10-character Vita code" maxlength="128" autocomplete="off" autocapitalize="characters" spellcheck="false" required><button class="primary">Approve this Vita</button><p id="pair-result" class="form-result" role="status" aria-live="polite"></p></form>
 <h3>Linked devices</h3><ul id="devices"></ul><button id="logout" type="button">Sign out of this browser</button></section>
 <section id="beta-discussion" hidden><h2>Dragon Ball Tap Battle</h2><p>Private test comments from linked devices.</p><p id="beta-tally"></p><button id="beta-reload" type="button">Refresh comments</button><div id="beta-roots"></div></section>
 <section id="moderation" hidden><h2>Moderation queue</h2><p>Private beta reports. Any action requires a reason.</p><div id="reports"></div></section>
 <p id="result" role="status" aria-live="polite"></p></main><script src="/beta/panel.js" defer></script></html>`;
 
-export const css=`*{box-sizing:border-box}[hidden]{display:none!important}body{background:#101010;color:#eee;font:1rem/1.55 system-ui,sans-serif;margin:0}main{width:min(42rem,92%);margin:7vh auto;padding:1rem 0}h1,h2{letter-spacing:-.02em}section{background:#202020;border:1px solid #505050;border-radius:.65rem;padding:1rem 1.2rem;margin:1.2rem 0}button,input{font:inherit;min-height:44px;border:1px solid #666;background:#2d2d2d;color:#fff;border-radius:.45rem;padding:.4rem .7rem}input{max-width:100%;min-width:0;text-transform:uppercase;margin:.45rem .5rem .45rem 0}button{cursor:pointer}button:hover{border-color:#63ec40}:focus-visible{outline:2px solid #63ec40;outline-offset:2px}label{display:block}li{overflow-wrap:anywhere;margin:.4rem 0}li button{margin:.45rem}.codes{display:grid;grid-template-columns:repeat(auto-fit,minmax(12ch,1fr));gap:.35rem;padding:0;list-style:none}.codes li{padding:.4rem;background:#151515;border-radius:.25rem;font:700 1rem monospace;white-space:nowrap}details{margin-top:.8rem}details form{margin:.5rem 0}#beta-roots article{margin:.7rem 0;padding:.7rem;border:1px solid #474747;border-radius:.45rem}#beta-roots p{white-space:pre-wrap;overflow-wrap:anywhere;margin:.25rem 0}#beta-roots details{margin-left:.4rem}`;
+export const css=`*{box-sizing:border-box}[hidden]{display:none!important}body{background:#101010;color:#eee;font:1rem/1.55 system-ui,sans-serif;margin:0}main{width:min(42rem,92%);margin:7vh auto;padding:1rem 0}h1,h2{letter-spacing:-.02em}section{background:#202020;border:1px solid #505050;border-radius:.65rem;padding:1rem 1.2rem;margin:1.2rem 0}button,input{font:inherit;min-height:44px;border:1px solid #666;background:#2d2d2d;color:#fff;border-radius:.45rem;padding:.4rem .7rem}input{max-width:100%;min-width:0;margin:.45rem .5rem .45rem 0}button{cursor:pointer}button:hover{border-color:#63ec40}:focus-visible{outline:2px solid #63ec40;outline-offset:2px}label{display:block}li{overflow-wrap:anywhere;margin:.4rem 0}li button{margin:.45rem}.codes{display:grid;grid-template-columns:repeat(auto-fit,minmax(12ch,1fr));gap:.35rem;padding:0;list-style:none}.codes li{padding:.4rem;background:#151515;border-radius:.25rem;font:700 1rem monospace;white-space:nowrap}details{margin-top:.8rem}details form{margin:.5rem 0}#beta-roots article{margin:.7rem 0;padding:.7rem;border:1px solid #474747;border-radius:.45rem}#beta-roots p{white-space:pre-wrap;overflow-wrap:anywhere;margin:.25rem 0}#beta-roots details{margin-left:.4rem}.step-label{color:#a9ec9a;font-size:.8rem;font-weight:700}#passkey-login h2,#signed-in h2{margin:.15rem 0}#create-passkey input,#pair input{display:block;width:100%;margin:.25rem 0 .7rem}#invite,#device{font-family:monospace}.field-help,small{color:#ccc;font-size:.88rem}.field-help{margin:-.35rem 0 1rem}.primary{background:#b1f499;color:#11210d;border-color:#b1f499;font-weight:700}.primary:hover{background:#d3ffbf}button:disabled{opacity:.65;cursor:wait}summary{cursor:pointer}#result:not(:empty){padding:.65rem .8rem;border:1px solid #777;border-radius:.45rem;background:#1d281c}.form-result:not(:empty){display:block;margin:.7rem 0;color:#ffdbad}`;
 
 export const script=`"use strict";
 const get=id=>document.getElementById(id);
 const text=message=>{get("result").textContent=message;};
+const formMessage=(id,message)=>{get(id).textContent=message;};
+const isVitaCode=value=>/^[A-Z2-7]{10}$/i.test(value);
+const isInvite=value=>/^[0-9a-f]{64}$/i.test(value);
 const api=async(path,method="GET",body)=>fetch("/v1/beta/"+path,{method,credentials:"same-origin",cache:"no-store",redirect:"error",
   ...(body?{body:JSON.stringify(body),headers:{"Content-Type":"application/json"}}:{})});
 async function devices(){
@@ -47,11 +56,20 @@ async function devices(){
   entry.append(button);list.append(entry);
  }
 }
-get("pair").addEventListener("submit",async ev=>{ev.preventDefault();const button=ev.currentTarget.querySelector("button");button.disabled=true;try{
- const r=await api("device/approve","POST",{user_code:get("device").value.trim().toUpperCase()});
- if(!r.ok){text(r.status===409?"This code was already used or expired. Generate another on your Vita.":"Could not approve this Vita.");return;}
- get("device").value="";text("Vita approved. Finish pairing on your console, then reload this page.");
-}catch{text("Could not connect.");}finally{button.disabled=false;}});
+get("pair").addEventListener("submit",async ev=>{
+ ev.preventDefault();const button=ev.currentTarget.querySelector("button"),device=get("device");
+ const user_code=device.value.trim().toUpperCase(),tell=message=>formMessage("pair-result",message);
+ if(!isVitaCode(user_code)){
+  tell(isInvite(user_code)?"That's a beta invitation. Enter the 10-character code shown on your Vita.":"Enter the 10-character code shown on your Vita.");
+  device.focus();return;
+ }
+ button.disabled=true;tell("Approving your Vita…");
+ try{
+  const r=await api("device/approve","POST",{user_code});
+  if(!r.ok){tell(r.status===409?"That Vita code expired or was already used. Press X on the Vita for a new code.":"Could not approve this Vita. Check the code or sign in again.");return;}
+  device.value="";tell("Vita approved. Return to the console; it will finish linking automatically.");
+ }catch{tell("Could not connect. Try again.");}finally{button.disabled=false;}
+});
 get("logout").addEventListener("click",async()=>{try{
  if(!(await api("auth/logout","POST")).ok)throw Error();
  location.assign("/beta/");
@@ -116,32 +134,59 @@ get("copy-recovery").addEventListener("click",async()=>{try{
 get("dismiss-recovery").addEventListener("click",()=>{
  get("recovery-codes").replaceChildren();get("recovery-pack").hidden=true;
 });
-async function verifyPasskey(flow,payload,label=""){
- const login=flow==="login";
+async function verifyPasskey(flow,payload,label="",tell=text){
+ const login=flow==="login", creating=flow==="register";
+ const invalidAccount=creating?"That beta invitation is invalid, expired, or already used. Use the 64-character invitation sent to you.":flow==="recover"?"This recovery code could not be used. Check it and try again.":"Sign in again before adding another passkey.";
+ if(creating){
+  payload.invite=payload.invite.trim().toLowerCase();payload.nickname=payload.nickname.trim();
+  if(isVitaCode(payload.invite)){
+   tell("That is your Vita code. First create your account with the long beta invitation. Enter the Vita code in Link your Vita afterward.");
+   return false;
+  }
+  if(!isInvite(payload.invite)){tell("Paste the 64-character beta invitation sent to you.");return false;}
+  if(Array.from(payload.nickname).length<2){tell("Enter a nickname with at least 2 characters.");return false;}
+ }
  if(!window.PublicKeyCredential||!PublicKeyCredential.parseCreationOptionsFromJSON||!PublicKeyCredential.parseRequestOptionsFromJSON){
-  text("Use an up-to-date browser on your phone or computer to sign in with a passkey.");return;
+  tell("This browser can't create or use a passkey here. Open this page directly in an up-to-date browser, outside the QR scanner.");return false;
  }
  const start=await api("passkeys/"+flow+"/options","POST",payload);
- if(!start.ok)throw Error();
+ if(!start.ok){tell(start.status===401&&!login?invalidAccount:"Could not start. Check your connection and try again.");return false;}
  const {options}=await start.json();
- const credential=login?await navigator.credentials.get({publicKey:PublicKeyCredential.parseRequestOptionsFromJSON(options)}):
-  await navigator.credentials.create({publicKey:PublicKeyCredential.parseCreationOptionsFromJSON(options)});
- if(!credential||!credential.toJSON)throw Error();
+ let credential;
+ tell(login?"Choose your saved passkey.":"Follow your device's prompt to save your passkey.");
+ try {
+  credential=login?await navigator.credentials.get({publicKey:PublicKeyCredential.parseRequestOptionsFromJSON(options)}):
+   await navigator.credentials.create({publicKey:PublicKeyCredential.parseCreationOptionsFromJSON(options)});
+ }catch(err){
+  if(err?.name==="InvalidStateError")tell("This device may already have a passkey for the account. Try Sign in with a passkey.");
+  else if(login)tell("No passkey was selected. New here? Create your account first with your beta invitation.");
+  else tell("No passkey was saved. Open the page directly in your browser, turn on your device's screen lock if needed, then try again.");
+  return false;
+ }
+ if(!credential||!credential.toJSON){tell("No usable passkey was saved or selected. Try again in an up-to-date browser.");return false;}
  const finish=await api("passkeys/"+(login?"login":"register")+"/verify","POST",
   login?{response:credential.toJSON()}:{response:credential.toJSON(),label});
- if(!finish.ok)throw Error();
+ if(!finish.ok){tell("The passkey was not confirmed. Try again; if you already created the account, use Sign in.");return false;}
  const result=await finish.json();
  if(result.recovery_codes)showRecovery(result.recovery_codes);
- if(flow==="add")text("Passkey added to this account.");
+ tell("");if(flow==="add")text("Passkey added to this account.");
  await Promise.all([devices(),moderation(),passkeys(),loadDiscussion()]);
+ if(creating)text("Account created. Save your recovery codes, then enter the code from your Vita.");
+ return true;
 }
-get("login-passkey").addEventListener("click",()=>verifyPasskey("login",{}).catch(()=>text("Could not sign in with this passkey.")));
+get("login-passkey").addEventListener("click",async ev=>{
+ const button=ev.currentTarget,tell=message=>formMessage("login-result",message);
+ button.disabled=true;tell("Preparing sign-in…");
+ try{await verifyPasskey("login",{},"",tell);}catch{tell("Could not connect. Try again.");}finally{button.disabled=false;}
+});
 for(const [id,flow] of [["create-passkey","register"],["recover-passkey","recover"],["add-passkey","add"]]){
  get(id).addEventListener("submit",async ev=>{
-  ev.preventDefault();const form=ev.currentTarget,data=Object.fromEntries(new FormData(form));
-  const label=data.label;delete data.label;
-  try{await verifyPasskey(flow,data,label);form.reset();}
-  catch{text(flow==="add"?"Sign in again to add a passkey.":"Could not verify your invite, recovery code or passkey.");}
+  ev.preventDefault();const form=ev.currentTarget,data=Object.fromEntries(new FormData(form)),button=form.querySelector("button");
+  const label=data.label,tell=flow==="register"?message=>formMessage("create-result",message):text;delete data.label;
+  button.disabled=true;tell("Checking…");
+  try{if(await verifyPasskey(flow,data,label,tell))form.reset();}
+  catch{tell("Could not connect. Check your connection and try again.");}
+  finally{button.disabled=false;}
  });
 }
 async function discussion(){
