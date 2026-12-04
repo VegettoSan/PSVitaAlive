@@ -16,10 +16,10 @@
   "v": "1.0",
   "vd": "2026-12-02",
   "sz": 11519172,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/balrum-psvita/06c9d677a6e464152372bc9655bf05bf8af0b06379939bd92ea72138fe58e277.png",
+  "ic": "https://archive.org/download/psvitaalive-balrum-psvita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/balrum-psvita/2bba972e451412f0b243faac9d41e92a8ce385e314060ded84155e1781aceb38.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/balrum-psvita/d3b54fc7e91af721639c2a83dffc3025a217eef3b82a60ea30cbf60fe0c49df5.png"
+    "https://archive.org/download/psvitaalive-balrum-psvita/shot_01.png",
+    "https://archive.org/download/psvitaalive-balrum-psvita/shot_02.png"
   ],
   "sn": "Orbit",
   "si": "gh:1479955497",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/Digital33Studios/Balrum_PSVita/releases/download/v1.0/BALRUM.vpk",
+      "u": "https://archive.org/download/psvitaalive-balrum-psvita/balrum-psvita%20v1.0.vpk",
       "rec": true
     }
   ]
