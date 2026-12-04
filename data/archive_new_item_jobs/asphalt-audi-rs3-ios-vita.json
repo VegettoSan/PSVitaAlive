@@ -30,7 +30,8 @@
   },
   "attempted": [
     "asphalt-audi-rs3-ios-vita v0.1-alpha.vpk",
-    "icon0.png"
+    "icon0.png",
+    "shot_01.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-04T01:29:40+00:00",
