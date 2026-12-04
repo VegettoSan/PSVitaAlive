@@ -15,18 +15,6 @@ jobs:
         run: |
           c++ -std=c++17 -Wall -Wextra -Werror -I"Client PSVitaAlive/include" tests/test_community_health.cpp "Client PSVitaAlive/source/network/community_health_parser.cpp" -o /tmp/test-community-health
           /tmp/test-community-health
-      - name: Fetch dated official Mozilla CA bundle and verify published SHA256
-        run: |
-          set -euo pipefail
-          cd "Client PSVitaAlive/community_diagnostic"
-          curl --fail --silent --show-error --proto '=https' --tlsv1.2 https://curl.se/ca/cacert-2026-12-03.pem -o ca-bundle.pem
-          curl --fail --silent --show-error --proto '=https' --tlsv1.2 https://curl.se/ca/cacert-2026-12-03.pem.sha256 -o published.sha256
-          hash=$(awk 'NR==1{print $1}' published.sha256)
-          [[ "$hash" =~ ^[0-9a-fA-F]{64}$ ]]
-          printf '%s  ca-bundle.pem\n' "$hash" | sha256sum --check
-          printf '%s  ca-bundle.pem\n' 'e356a5219f234da64b8589947e3a6f1ed9fc0906358c8d354d804bf3c0ff2f12' | sha256sum --check
-          sha256sum ca-bundle.pem
-          test "$(grep -c '^-----BEGIN CERTIFICATE-----' ca-bundle.pem)" -eq 113
       - name: Build separate diagnostic VPK
         run: |
           docker pull vitasdk/vitasdk:2026.08
@@ -38,7 +26,7 @@ jobs:
           p="Client PSVitaAlive/community_diagnostic/"
           with zipfile.ZipFile(p+"build/PSVACommunityTLS.vpk") as z:
               assert z.testzip() is None
-              assert z.read("community/ca-bundle.pem")==open(p+"ca-bundle.pem","rb").read()
+              assert not any(n.lower().endswith((".pem",".crt",".cer")) for n in z.namelist())
               assert "eboot.bin" in z.namelist()
               assert "sce_sys/param.sfo" in z.namelist()
               assert "community/intentional-missing-ca.pem" not in z.namelist()
@@ -48,6 +36,5 @@ jobs:
           name: PSVACommunityTLS-${{ github.sha }}
           path: |
             Client PSVitaAlive/community_diagnostic/build/PSVACommunityTLS.vpk
-            Client PSVitaAlive/community_diagnostic/published.sha256
           if-no-files-found: error
           retention-days: 14
