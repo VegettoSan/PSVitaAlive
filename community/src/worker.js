@@ -1,6 +1,6 @@
-// PSVitaAlive Community API 0.0.6 — read API, private pilot and gated event ingestion.
+// PSVitaAlive Community API 0.0.7 — read API, private pilot and gated event ingestion.
 // Single file for dashboard deployment. No embedded credentials; ingestion disabled unless explicitly enabled.
-const VERSION = "0.0.6";
+const VERSION = "0.0.7";
 const MAX_IDS = 25;
 // Links opened from external apps may carry analytics parameters.
 // Ignore only these known nonfunctional keys, never use them in SQL.
@@ -235,9 +235,80 @@ async function ingest(request, env, url) {
   }
 }
 
+
+// Operator-only synthetic review roundtrip. No real app, account, session,
+// user text or vote is accepted. The inactive fixture never enters public stats.
+// The separate secret is absent by default and is NOT intended for Vita.
+async function reviewPilot(request, env, url) {
+  const secret = env.COMMUNITY_REVIEW_PILOT_TOKEN;
+  if (url.protocol !== "https:" || url.hostname !== API_HOST || url.port ||
+      typeof secret !== "string" || !/^[0-9a-f]{64}$/.test(secret))
+    return json(request,{error:"Not found"},404);
+  if (request.method !== "POST")
+    return json(request,{error:"Method not allowed"},405,false,{Allow:"POST"});
+  const match = /^Bearer ([0-9a-f]{64})$/.exec(request.headers.get("Authorization") || "");
+  if (!match) return json(request,{error:"Unauthorized"},401);
+  let diff = 0;
+  for(let i=0;i<64;i++) diff |= match[1].charCodeAt(i) ^ secret.charCodeAt(i);
+  if(diff !== 0) return json(request,{error:"Unauthorized"},401);
+  if(url.search || request.headers.has("Origin") || !(await emptyPilotBody(request)))
+    return json(request,{error:"Pilot accepts no parameters, origin or body"},400);
+  const id="__community_pilot__"+crypto.randomUUID();
+  const user1=id+"-a", user2=id+"-b", root=id+"-root", reply=id+"-reply", hidden=id+"-hidden";
+  try {
+    const statements=[];
+    const add=(sql,...args)=>{statements.push(env.DB.prepare(sql).bind(...args));return statements.length-1;};
+    add("INSERT INTO apps(id,title_id,active,catalog_revision) VALUES (?,?,0,?)",id,"REVIEW-"+crypto.randomUUID(),"review-pilot");
+    add("INSERT INTO app_stats(app_id) VALUES (?)",id);
+    for(const user of [user1,user2])
+      add("INSERT INTO users(id,provider,provider_subject,display_name) VALUES (?,?,?,?)",user,"review-pilot",user,"Synthetic test");
+    add("INSERT INTO comments(id,app_id,user_id,body) VALUES (?,?,?,?)",root,id,user1,"Synthetic root");
+    add("INSERT INTO comments(id,app_id,user_id,body,parent_comment_id) VALUES (?,?,?,?,?)",reply,id,user2,"Synthetic reply",root);
+    add("INSERT INTO comments(id,app_id,user_id,body,status) VALUES (?,?,?,?,'hidden')",hidden,id,user2,"Synthetic hidden");
+    add("INSERT INTO ratings(app_id,user_id,score) VALUES (?,?,?)",id,user1,2);
+    add("INSERT INTO ratings(app_id,user_id,score) VALUES (?,?,?)",id,user2,5);
+    const initial=add("SELECT COUNT(*) AS votes, SUM(score) AS score_sum FROM ratings WHERE app_id=?",id);
+    // One editable rating per account/app, using the existing primary key.
+    add("INSERT INTO ratings(app_id,user_id,score) VALUES (?,?,?) ON CONFLICT(app_id,user_id) DO UPDATE SET score=excluded.score,updated_at=unixepoch()",id,user1,4);
+    // Derive the synthetic aggregate only from visible comments and stored ratings.
+    const counts=["comments_count=(SELECT COUNT(*) FROM comments WHERE app_id=? AND status='visible')",
+      ...[1,2,3,4,5].map(n=>"stars_"+n+"=(SELECT COUNT(*) FROM ratings WHERE app_id=? AND score="+n+")")];
+    add("UPDATE app_stats SET "+counts.join(",")+",updated_at=unixepoch() WHERE app_id=?",...Array(7).fill(id));
+    const comments=add("SELECT id,body,parent_comment_id FROM comments WHERE app_id=? AND status='visible' AND parent_comment_id IS NULL ORDER BY created_at DESC,id DESC LIMIT 10",id);
+    const replies=add("SELECT id,body,parent_comment_id FROM comments WHERE app_id=? AND status='visible' AND parent_comment_id=? ORDER BY created_at,id LIMIT 10",id,root);
+    const stats=add("SELECT a.id,s.* FROM apps a JOIN app_stats s ON s.app_id=a.id WHERE a.id=?",id);
+    add("DELETE FROM comments WHERE app_id=? AND id=?",id,reply);
+    add("DELETE FROM comments WHERE app_id=? AND id IN (?,?)",id,root,hidden);
+    add("DELETE FROM ratings WHERE app_id=? AND user_id IN (?,?)",id,user1,user2);
+    add("DELETE FROM app_stats WHERE app_id=?",id);
+    add("DELETE FROM apps WHERE id=?",id);
+    add("DELETE FROM users WHERE id IN (?,?)",user1,user2);
+    const remaining=add("SELECT (SELECT COUNT(*) FROM apps WHERE id=?)+(SELECT COUNT(*) FROM app_stats WHERE app_id=?)+(SELECT COUNT(*) FROM comments WHERE app_id=?)+(SELECT COUNT(*) FROM ratings WHERE app_id=?)+(SELECT COUNT(*) FROM users WHERE id IN (?,?)) AS total",id,id,id,id,user1,user2);
+    const results=await env.DB.batch(statements);
+    if(results.length!==statements.length || results.some(r=>r.success!==true)) throw Error();
+    const before=results[initial].results[0];
+    const roots=results[comments].results, children=results[replies].results;
+    const row=results[stats].results[0], left=results[remaining].results[0].total;
+    if(!row) throw Error();
+    const aggregate=serialize(row);
+    const passed=before.votes===2 && before.score_sum===7 &&
+      roots.length===1 && roots[0].id===root && roots[0].body==="Synthetic root" &&
+      children.length===1 && children[0].id===reply && children[0].parent_comment_id===root && children[0].body==="Synthetic reply" &&
+      aggregate.comments_count===2 && aggregate.ratings_count===2 && aggregate.average_rating===4.5 &&
+      aggregate.rating_histogram.join(",")==="0,0,0,1,1" && left===0;
+    return json(request,{status:passed?"passed":"failed",synthetic_test:true,
+      visible_roots:roots.length,visible_replies:children.length,comments_count:aggregate.comments_count,
+      ratings_count:aggregate.ratings_count,average_rating:aggregate.average_rating,
+      rating_histogram:aggregate.rating_histogram,remaining_fixture_rows:left},passed?200:503);
+  }catch{
+    return json(request,{status:"failed",error:"Review pilot transaction unavailable"},503);
+  }
+}
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    if (url.pathname === "/v1/internal/review-pilot") return reviewPilot(request, env, url);
     if (url.pathname === EVENT_PATH) return ingest(request, env, url);
     if (url.pathname === "/v1/internal/download-pilot") return pilot(request, env, url);
     const single = /^\/v1\/apps\/([^/]+)\/stats$/.exec(url.pathname);

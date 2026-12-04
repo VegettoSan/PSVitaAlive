@@ -23,7 +23,7 @@ const call = (path,env=environment(),init) => worker.fetch(new Request(root+path
 test("health stays available and no-cache",async()=>{
   const response = await call("/v1/health");
   assert.equal(response.status,200);
-  assert.equal((await response.json()).version,"0.0.6");
+  assert.equal((await response.json()).version,"0.0.7");
   assert.equal(response.headers.get("cache-control"),"no-store");
 });
 test("zero counts are real, zero votes have null average",async()=>{
@@ -230,5 +230,58 @@ test("gated event route enforces atomic SQL, duplicates, collisions, budget and 
     assert.equal((await submit({...event,event_id:crypto.randomUUID()})).status,503);
     assert.equal(db.prepare("SELECT COUNT(*) AS total FROM download_events").get().total,2);
     assert.equal(db.prepare("SELECT downloads_completed FROM app_stats").get().downloads_completed,1);
+  }finally{db.close();}
+});
+
+test("review pilot is private, fixed and fail-closed before any D1 calls",async()=>{
+  const env=environment(), path="/v1/internal/review-pilot";
+  const auth={method:"POST",headers:{Authorization:"Bearer "+"e".repeat(64)}};
+  assert.equal((await call(path,env,auth)).status,404);
+  env.COMMUNITY_REVIEW_PILOT_TOKEN="e".repeat(64);
+  assert.equal((await call(path,env,{method:"POST"})).status,401);
+  assert.equal((await call(path,env,{method:"POST",headers:{Authorization:"Bearer "+"f".repeat(64)}})).status,401);
+  assert.equal((await worker.fetch(new Request("https://wrong.example"+path,auth),env)).status,404);
+  assert.equal((await call(path,env)).status,405);
+  assert.equal((await call(path+"?app=vitashell",env,auth)).status,400);
+  assert.equal((await call(path,env,{...auth,body:"{}"})).status,400);
+  assert.equal((await call(path,env,{...auth,headers:{...auth.headers,Origin:"https://vegettosan.github.io"}})).status,400);
+  assert.equal(env.calls.length,0);
+});
+test("review pilot uses existing schema, edits vote, excludes hidden comment and cleans fixture atomically",async()=>{
+  const {DatabaseSync}=await import("node:sqlite");
+  const db=new DatabaseSync(":memory:");
+  try{
+    db.exec("PRAGMA foreign_keys=ON");
+    for(const name of ["0001_initial.sql","0002_comment_replies.sql","0003_download_event_aggregation.sql","0004_download_event_daily_budget.sql"])
+      db.exec(await readFile(new URL("../migrations/"+name,import.meta.url),"utf8"));
+    db.exec("INSERT INTO apps(id,title_id,catalog_revision) VALUES ('vitashell','VITASHELL','real'); INSERT INTO app_stats(app_id,comments_count,stars_5) VALUES ('vitashell',1,1); INSERT INTO users(id,provider,provider_subject,display_name) VALUES ('real','github','real','Existing'); INSERT INTO comments(id,app_id,user_id,body) VALUES ('real-comment','vitashell','real','Existing'); INSERT INTO ratings(app_id,user_id,score) VALUES ('vitashell','real',5);");
+    let fail=false;
+    const env={COMMUNITY_REVIEW_PILOT_TOKEN:"e".repeat(64),DB:{
+      prepare(sql){return {bind(...args){return {sql,args}}}},
+      async batch(statements){
+        db.exec("BEGIN");
+        try{
+          const out=statements.map(({sql,args},i)=>{
+            if(fail&&i===10)throw Error("injected failure");
+            return {success:true,results:db.prepare(sql).all(...args)};
+          });
+          db.exec("COMMIT");return out;
+        }catch(e){db.exec("ROLLBACK");throw e;}
+      }
+    }};
+    const path="/v1/internal/review-pilot", init={method:"POST",headers:{Authorization:"Bearer "+env.COMMUNITY_REVIEW_PILOT_TOKEN}};
+    for(let i=0;i<2;i++){
+      const response=await call(path,env,init), value=await response.json();
+      assert.equal(response.status,200,JSON.stringify(value));
+      assert.deepEqual(value,{status:"passed",synthetic_test:true,visible_roots:1,visible_replies:1,comments_count:2,ratings_count:2,average_rating:4.5,rating_histogram:[0,0,0,1,1],remaining_fixture_rows:0});
+    }
+    fail=true;
+    assert.equal((await call(path,env,init)).status,503);
+    for(const table of ["apps","app_stats","users","comments","ratings"])
+      assert.equal(db.prepare("SELECT COUNT(*) AS n FROM "+table).get().n,1,table);
+    assert.equal(db.prepare("SELECT comments_count FROM app_stats WHERE app_id='vitashell'").get().comments_count,1);
+    assert.equal(db.prepare("SELECT score FROM ratings WHERE app_id='vitashell'").get().score,5);
+    assert.equal(db.prepare("SELECT COUNT(*) AS n FROM download_events").get().n,0);
+    assert.deepEqual(db.prepare("PRAGMA foreign_key_check").all(),[]);
   }finally{db.close();}
 });
