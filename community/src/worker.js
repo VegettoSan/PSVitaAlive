@@ -1,6 +1,6 @@
-// PSVitaAlive Community API 0.0.5 — public read-only API plus protected synthetic self-test.
-// Single file for dashboard deployment. No embedded credentials or public write routes.
-const VERSION = "0.0.5";
+// PSVitaAlive Community API 0.0.6 — read API, private pilot and gated event ingestion.
+// Single file for dashboard deployment. No embedded credentials; ingestion disabled unless explicitly enabled.
+const VERSION = "0.0.6";
 const MAX_IDS = 25;
 // Links opened from external apps may carry analytics parameters.
 // Ignore only these known nonfunctional keys, never use them in SQL.
@@ -133,9 +133,112 @@ async function pilot(request, env, url) {
   }
 }
 
+// Public ingestion is fail-closed until the maintainer explicitly approves launch.
+// D1 and the edge rule protect against duplicates and volume, not forged unique events.
+const EVENT_PATH = "/v1/psvitaalive/download-events";
+const API_HOST = "api-psvitaalive.vegettosandev.com";
+const EVENT_TYPES = new Set(["app_completed","update_completed","game_data_completed",
+  "installation_completed","download_requested","web_click","bgdl_handoff"]);
+const MAX_EVENT_BYTES = 1024;
+const BUDGET_LIMIT = 2000; // Keep in sync with migration 0004.
+const READY_SQL = "(SELECT count(*) FROM sqlite_master WHERE type='trigger' AND name IN ('download_events_aggregate_insert','download_events_daily_budget_insert'))=2";
+const ACTIVE_SQL = "EXISTS (SELECT 1 FROM apps a JOIN app_stats s ON s.app_id=a.id WHERE a.id=? AND a.active=1)";
+const BUDGET_SQL = "COALESCE((SELECT accepted_events FROM download_event_daily_budget WHERE day_utc=date('now')),0)";
+
+async function eventPayload(request) {
+  const type = (request.headers.get("Content-Type") || "").split(";")[0].trim().toLowerCase();
+  if (type !== "application/json") return {status:415};
+  const length = request.headers.get("Content-Length");
+  if (length !== null && (!/^\d+$/.test(length) || Number(length)>MAX_EVENT_BYTES)) return {status:413};
+  if (!request.body) return {status:400};
+  let reader;
+  try {
+    reader=request.body.getReader();
+    const bytes=new Uint8Array(MAX_EVENT_BYTES);
+    let offset=0;
+    for(let i=0;i<128;i++){
+      const {done,value}=await reader.read();
+      if(done){
+        const obj=JSON.parse(new TextDecoder("utf-8",{fatal:true}).decode(bytes.subarray(0,offset)));
+        if (!obj || typeof obj!=="object" || Array.isArray(obj) ||
+            Object.keys(obj).length!==4 ||
+            !["event_id","app_id","event_type","source"].every(k=>Object.hasOwn(obj,k)) ||
+            typeof obj.event_id!=="string" ||
+            !/^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/.test(obj.event_id) ||
+            !validId(obj.app_id) || obj.app_id.startsWith("__community_pilot__") ||
+            !EVENT_TYPES.has(obj.event_type) ||
+            obj.source!==(obj.event_type==="web_click"?"web":"vita"))
+          return {status:400};
+        return {obj};
+      }
+      if (!(value instanceof Uint8Array) || offset+value.byteLength>MAX_EVENT_BYTES) {
+        await reader.cancel(); return {status:413};
+      }
+      bytes.set(value,offset);offset+=value.byteLength;
+    }
+    await reader.cancel(); return {status:400};
+  } catch {return {status:400};}
+  finally {if(reader)reader.releaseLock();}
+}
+
+async function ingest(request, env, url) {
+  if (url.protocol!=="https:" || url.hostname!==API_HOST || url.port)
+    return json(request,{error:"Not found"},404);
+  if (env.COMMUNITY_DOWNLOAD_EVENTS_ENABLED!=="true")
+    return json(request,{error:"Download event collection disabled"},503,false,{"Retry-After":"3600"});
+  if (url.search) return json(request,{error:"Unexpected query"},400);
+  const origin=request.headers.get("Origin");
+  if (origin && origin!==WEB_ORIGIN) return json(request,{error:"Origin not allowed"},403);
+  if(request.method==="OPTIONS" && origin===WEB_ORIGIN) {
+    if(request.headers.get("Access-Control-Request-Method")!=="POST")
+      return json(request,{error:"Method not allowed"},405,false,{Allow:"POST, OPTIONS"});
+    return new Response(null,{status:204,headers:{
+      "Access-Control-Allow-Origin":WEB_ORIGIN,"Access-Control-Allow-Methods":"POST",
+      "Access-Control-Allow-Headers":"Content-Type","Access-Control-Max-Age":"600",
+      "Cache-Control":"no-store","Vary":"Origin, Access-Control-Request-Method, Access-Control-Request-Headers"}});
+  }
+  if(request.method!=="POST") return json(request,{error:"Method not allowed"},405,false,{Allow:"POST, OPTIONS"});
+  const input=await eventPayload(request);
+  if(!input.obj) return json(request,{error:"Invalid event payload"},input.status);
+  const {event_id,app_id,event_type,source}=input.obj;
+  if ((source==="web" && origin!==WEB_ORIGIN) || (source==="vita" && origin))
+    return json(request,{error:"Source not allowed"},403);
+  try {
+    const p=(sql,...args)=>env.DB.prepare(sql).bind(...args);
+    // Check schema and availability inside the same transaction as the insert.
+    // The triggers enforce atomic aggregation and the global budget independently.
+    const result=await env.DB.batch([
+      p("INSERT INTO download_events(event_id,app_id,event_type,source) SELECT ?,?,?,? WHERE "+
+        READY_SQL+" AND "+ACTIVE_SQL+" AND "+BUDGET_SQL+" < ? "+
+        "ON CONFLICT(event_id) DO NOTHING RETURNING event_id",
+        event_id,app_id,event_type,source,app_id,BUDGET_LIMIT),
+      p("SELECT app_id,event_type,source FROM download_events WHERE event_id=?",event_id),
+      p("SELECT "+READY_SQL+" AS ready, "+ACTIVE_SQL+" AS active, "+BUDGET_SQL+" AS used",app_id)
+    ]);
+    if(result.length!==3 || result.some(x=>x.success!==true)) throw Error();
+    const state=result[2].results[0], saved=result[1].results[0];
+    if(!state || state.ready!==1) throw Error();
+    if(saved){
+      if(saved.app_id!==app_id || saved.event_type!==event_type || saved.source!==source)
+        return json(request,{error:"Event ID conflict"},409);
+      const created=result[0].results.length===1;
+      return json(request,{event_id,status:created?"accepted":"duplicate"},created?201:200);
+    }
+    if(state.active!==1) return json(request,{error:"App not available"},404);
+    if(state.used>=BUDGET_LIMIT){
+      const seconds=86400-Math.floor(Date.now()/1000)%86400;
+      return json(request,{error:"Daily event budget exhausted"},429,false,{"Retry-After":String(seconds)});
+    }
+    throw Error();
+  } catch {
+    return json(request,{error:"Event collection unavailable"},503,false,{"Retry-After":"60"});
+  }
+}
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    if (url.pathname === EVENT_PATH) return ingest(request, env, url);
     if (url.pathname === "/v1/internal/download-pilot") return pilot(request, env, url);
     const single = /^\/v1\/apps\/([^/]+)\/stats$/.exec(url.pathname);
     const batch = url.pathname === "/v1/apps/stats";

@@ -23,7 +23,7 @@ const call = (path,env=environment(),init) => worker.fetch(new Request(root+path
 test("health stays available and no-cache",async()=>{
   const response = await call("/v1/health");
   assert.equal(response.status,200);
-  assert.equal((await response.json()).version,"0.0.5");
+  assert.equal((await response.json()).version,"0.0.6");
   assert.equal(response.headers.get("cache-control"),"no-store");
 });
 test("zero counts are real, zero votes have null average",async()=>{
@@ -175,4 +175,60 @@ test("pilot accepts empty HTTP bodies but rejects nonempty streams before D1",as
   assert.equal((await call(path,env,{...init,body:"{}"})).status,400);
   assert.equal((await call(path,env,{...init,headers:{...init.headers,"Content-Length":"5"}})).status,400);
   assert.equal(batches,2);
+});
+
+test("event ingestion fails closed before touching D1",async()=>{
+  const env=environment();
+  const path="/v1/psvitaalive/download-events";
+  assert.equal((await call(path,env,{method:"POST"})).status,503);
+  env.COMMUNITY_DOWNLOAD_EVENTS_ENABLED="false";
+  assert.equal((await call(path,env,{method:"POST"})).status,503);
+  env.COMMUNITY_DOWNLOAD_EVENTS_ENABLED="true";
+  assert.equal((await worker.fetch(new Request("https://example.workers.dev"+path,{method:"POST"}),env)).status,404);
+  assert.equal((await call(path,env,{method:"GET"})).status,405);
+  assert.equal((await call(path,env,{method:"POST",body:"{}"})).status,415);
+  assert.equal((await call(path,env,{method:"POST",headers:{"Content-Type":"application/json"},body:"x".repeat(1025)})).status,413);
+  assert.equal((await call(path,env,{method:"POST",headers:{"Content-Type":"application/json"},body:"{}"})).status,400);
+  assert.equal(env.calls.length,0);
+});
+test("gated event route enforces atomic SQL, duplicates, collisions, budget and source",async()=>{
+  const {DatabaseSync}=await import("node:sqlite");
+  const db=new DatabaseSync(":memory:");
+  try {
+    db.exec("PRAGMA foreign_keys=ON");
+    for(const name of ["0001_initial.sql","0002_comment_replies.sql","0003_download_event_aggregation.sql","0004_download_event_daily_budget.sql"])
+      db.exec(await readFile(new URL("../migrations/"+name,import.meta.url),"utf8"));
+    db.exec("INSERT INTO apps(id,title_id,catalog_revision) VALUES ('vitashell','VITASHELL','test'); INSERT INTO app_stats(app_id) VALUES ('vitashell');");
+    const env={COMMUNITY_DOWNLOAD_EVENTS_ENABLED:"true",DB:{
+      prepare(sql){return {bind(...args){return {sql,args}}}},
+      async batch(statements){
+        db.exec("BEGIN");
+        try {
+          const out=statements.map(({sql,args})=>({success:true,results:db.prepare(sql).all(...args)}));
+          db.exec("COMMIT");return out;
+        }catch(e){db.exec("ROLLBACK");throw e;}
+      }
+    }};
+    const path="/v1/psvitaalive/download-events";
+    const event={event_id:"12345678-1234-4234-8234-123456789abc",app_id:"vitashell",event_type:"app_completed",source:"vita"};
+    const submit=(body,headers={})=>call(path,env,{method:"POST",headers:{"Content-Type":"application/json",...headers},body:JSON.stringify(body)});
+    const first=await submit(event);assert.equal(first.status,201);assert.equal((await first.json()).status,"accepted");
+    const dup=await submit(event);assert.equal(dup.status,200);assert.equal((await dup.json()).status,"duplicate");
+    assert.equal((await submit({...event,event_type:"update_completed"})).status,409);
+    assert.equal((await submit({...event,event_id:crypto.randomUUID(),app_id:"unknown"})).status,404);
+    assert.equal((await submit({...event,event_id:crypto.randomUUID(),event_type:"web_click",source:"web"})).status,403);
+    assert.equal((await submit(event,{Origin:"https://vegettosan.github.io"})).status,403);
+    const web=await submit({...event,event_id:crypto.randomUUID(),event_type:"web_click",source:"web"},{Origin:"https://vegettosan.github.io"});
+    assert.equal(web.status,201);
+    assert.equal(db.prepare("SELECT downloads_completed FROM app_stats").get().downloads_completed,1);
+    assert.equal(db.prepare("SELECT web_download_clicks FROM app_stats").get().web_download_clicks,1);
+    assert.equal(db.prepare("SELECT accepted_events FROM download_event_daily_budget").get().accepted_events,2);
+    db.exec("UPDATE download_event_daily_budget SET accepted_events=2000");
+    const cap=await submit({...event,event_id:crypto.randomUUID()});assert.equal(cap.status,429);assert.ok(cap.headers.get("Retry-After"));
+    assert.equal((await submit(event)).status,200);
+    db.exec("DROP TRIGGER download_events_daily_budget_insert");
+    assert.equal((await submit({...event,event_id:crypto.randomUUID()})).status,503);
+    assert.equal(db.prepare("SELECT COUNT(*) AS total FROM download_events").get().total,2);
+    assert.equal(db.prepare("SELECT downloads_completed FROM app_stats").get().downloads_completed,1);
+  }finally{db.close();}
 });
