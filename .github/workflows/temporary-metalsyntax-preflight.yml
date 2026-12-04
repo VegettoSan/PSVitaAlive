@@ -2,11 +2,15 @@ name: Temporary MetalSyntax package preflight
 on:
   push:
     branches: [review/metalsyntax-missing-ports-20261203]
+  pull_request:
+    branches: [main]
+    types: [opened, synchronize, reopened]
   workflow_dispatch:
 permissions:
   contents: read
 jobs:
   preflight:
+    if: github.ref == 'refs/heads/review/metalsyntax-missing-ports-20261203' || (github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'review/metalsyntax-missing-ports-20261203')
     runs-on: ubuntu-latest
     timeout-minutes: 12
     steps:
