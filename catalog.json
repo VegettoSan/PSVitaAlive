@@ -4347,9 +4347,9 @@
     "req": "- Homebrew-enabled PS Vita, kubridge and libshacccg.suprx.\n- A legally obtained compatible iOS copy is required. Follow the upstream README and use its staging tools to prepare the game data in ux0:data/asphalt-audirs3/.\n- Original game files are not included; this is an alpha release.",
     "sz": 2484744,
     "st": "Archive",
-    "ic": "https://raw.githubusercontent.com/MetalSyntax/Asphalt-Audi-RS3-iOS-vita/v0.1-alpha/extras/livearea/icon0.png",
+    "ic": "https://archive.org/download/psvitaalive-asphalt-audi-rs3-ios-vita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/MetalSyntax/Asphalt-Audi-RS3-iOS-vita/v0.1-alpha/extras/livearea/pic0.png"
+      "https://archive.org/download/psvitaalive-asphalt-audi-rs3-ios-vita/shot_01.png"
     ],
     "su": "https://github.com/MetalSyntax/Asphalt-Audi-RS3-iOS-vita",
     "rp": "https://github.com/MetalSyntax/Asphalt-Audi-RS3-iOS-vita/releases/tag/v0.1-alpha",
@@ -4357,7 +4357,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/MetalSyntax/Asphalt-Audi-RS3-iOS-vita/releases/download/v0.1-alpha/AsphaltAudiRS3.vpk",
+        "u": "https://archive.org/download/psvitaalive-asphalt-audi-rs3-ios-vita/asphalt-audi-rs3-ios-vita%20v0.1-alpha.vpk",
         "rec": true
       },
       {
@@ -8786,9 +8786,9 @@
     "req": "- Homebrew-enabled PS Vita with kubridge and libshacccg.suprx.\n- A legally obtained compatible iOS copy (version 1.0.3). Prepare the data under ux0:data/ironman2/ following the upstream instructions.\n- Copy the official controls.example.txt from this release as controls.txt in the same directory.\n- Experimental pre-release; original game files are not included.",
     "sz": 2032692,
     "st": "Archive",
-    "ic": "https://raw.githubusercontent.com/MetalSyntax/iron-man-2-mach-o/v0.2.0/extras/livearea/icon0.png",
+    "ic": "https://archive.org/download/psvitaalive-iron-man-2-vita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/MetalSyntax/iron-man-2-mach-o/v0.2.0/extras/livearea/pic0.png"
+      "https://archive.org/download/psvitaalive-iron-man-2-vita/shot_01.png"
     ],
     "su": "https://github.com/MetalSyntax/iron-man-2-mach-o",
     "rp": "https://github.com/MetalSyntax/iron-man-2-mach-o/releases/tag/v0.2.0",
@@ -8796,7 +8796,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/MetalSyntax/iron-man-2-mach-o/releases/download/v0.2.0/ironman2.vpk",
+        "u": "https://archive.org/download/psvitaalive-iron-man-2-vita/iron-man-2-vita%20v0.2.0.vpk",
         "rec": true
       },
       {
