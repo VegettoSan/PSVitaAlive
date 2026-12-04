@@ -1766,6 +1766,21 @@
     "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
   },
   {
+    "id": "chopnautilus",
+    "n": "ChopNautilus",
+    "b": "Developer",
+    "av": "https://avatars.githubusercontent.com/u/364732311?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/ChopNautilus",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "chuta7x",
     "n": "CHUTA7X",
     "av": "https://avatars.githubusercontent.com/u/319663347?v=4",

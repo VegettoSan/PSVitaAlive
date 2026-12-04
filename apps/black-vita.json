@@ -1,0 +1,41 @@
+{
+  "id": "black-vita",
+  "tid": "BLCK00001",
+  "n": "BLACK",
+  "d": "BLACK for PS Vita: releases (bring your own copy of the game)",
+  "ld": "BLACK (2006) running natively on the PS Vita. No emulator.",
+  "aids": [
+    "henrykun55"
+  ],
+  "cid": "ports",
+  "sids": [
+    "fps"
+  ],
+  "req": "- You need your own copy of the game. No game files are included. See the README.\n- No game files are included. You need your own copy of BLACK for the original Xbox (USA or Europe).\n- To install CapUnlocker, copy CapUnlocker.skprx to ur0:tai/, add this line under KERNEL in ur0:tai/config.txt and\n- Copy everything to ux0:data/black/game/ on the Vita.\n- Something failed? The reason is in ux0:data/black/update/update.log. You can always install the new black.vpk",
+  "st": "Archive",
+  "v": "0.3.1",
+  "vd": "2026-12-04",
+  "sz": 9383707,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/black-vita/8846d2127dae36e478be087e7f2c123249a4fb164f5738f0545e5c5f3def63d5.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/black-vita/e8d82e8f37a10ab96ac7a922059c63d8f7fb9c5ab41478ba8ed1cb78d8492f1e.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/black-vita/a38de376f70afac860bbb19c7c3a1e3d5dd4d5a21baacdf3bbe6aa2767246f45.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1482455286",
+  "su": "https://github.com/HenryKun55/black-vita",
+  "rp": "https://github.com/HenryKun55/black-vita/releases/tag/v0.3.1",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/HenryKun55/black-vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/HenryKun55/black-vita/releases/download/v0.3.1/black.vpk",
+      "rec": true
+    }
+  ]
+}

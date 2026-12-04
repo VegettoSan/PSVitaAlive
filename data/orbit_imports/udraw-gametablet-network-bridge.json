@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "app_id": "udraw-gametablet-network-bridge",
+  "candidate_key": "gh:1483188593",
+  "repo": "ChopNautilus/uDraw-GameTablet-Network-Bridge",
+  "tag": "v1.0",
+  "sha256": "921bc59ee0dd1996f4a5c51c9bcc321e45f630475f40d2cf04ed90f612d1d8f9"
+}

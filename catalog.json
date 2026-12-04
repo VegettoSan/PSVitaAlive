@@ -1,5 +1,46 @@
 [
   {
+    "id": "black-vita",
+    "tid": "BLCK00001",
+    "n": "BLACK",
+    "d": "BLACK for PS Vita: releases (bring your own copy of the game)",
+    "ld": "BLACK (2006) running natively on the PS Vita. No emulator.",
+    "aids": [
+      "henrykun55"
+    ],
+    "cid": "ports",
+    "sids": [
+      "fps"
+    ],
+    "req": "- You need your own copy of the game. No game files are included. See the README.\n- No game files are included. You need your own copy of BLACK for the original Xbox (USA or Europe).\n- To install CapUnlocker, copy CapUnlocker.skprx to ur0:tai/, add this line under KERNEL in ur0:tai/config.txt and\n- Copy everything to ux0:data/black/game/ on the Vita.\n- Something failed? The reason is in ux0:data/black/update/update.log. You can always install the new black.vpk",
+    "st": "Archive",
+    "v": "0.3.1",
+    "vd": "2026-12-04",
+    "sz": 9383707,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/black-vita/8846d2127dae36e478be087e7f2c123249a4fb164f5738f0545e5c5f3def63d5.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/black-vita/e8d82e8f37a10ab96ac7a922059c63d8f7fb9c5ab41478ba8ed1cb78d8492f1e.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/black-vita/a38de376f70afac860bbb19c7c3a1e3d5dd4d5a21baacdf3bbe6aa2767246f45.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1482455286",
+    "su": "https://github.com/HenryKun55/black-vita",
+    "rp": "https://github.com/HenryKun55/black-vita/releases/tag/v0.3.1",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/HenryKun55/black-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/HenryKun55/black-vita/releases/download/v0.3.1/black.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "gofvita",
     "tid": "GOFVITA00",
     "n": "Galaxy on Fire",
@@ -178,6 +219,46 @@
     "ic": "https://archive.org/download/re4-psvita/icon0.png",
     "ss": [
       "https://archive.org/download/re4-psvita/shot0.png"
+    ]
+  },
+  {
+    "id": "udraw-gametablet-network-bridge",
+    "tid": "UDRW00001",
+    "n": "uDraw Vita Sender",
+    "d": "Wireless uDraw GameTablet bridge useing Raspberry Pi Pico 2 W, with PC or PS Vita sernders.",
+    "ld": "An open-source project that brings a THQ uDraw GameTablet for PlayStation 3 back to life by using a Raspberry Pi Pico 2 W as a USB HID receiver and either a Windows PC or a PlayStation Vita as the network input device.",
+    "aids": [
+      "chopnautilus"
+    ],
+    "cid": "networking",
+    "sids": [
+      "network-tools"
+    ],
+    "req": "- no data",
+    "st": "Archive",
+    "v": "1.0",
+    "vd": "2026-12-04",
+    "sz": 509355,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/udraw-gametablet-network-bridge/3666f2e980d987736bd5b3cf53a5bd730a771fab4564fc82105fcf2f53b5593e.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/udraw-gametablet-network-bridge/d1c4061a1b77306bf7a4185658f9f950acea3b7aa7b97a5de1fbdce19c1a25b6.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1483188593",
+    "su": "https://github.com/ChopNautilus/uDraw-GameTablet-Network-Bridge",
+    "rp": "https://github.com/ChopNautilus/uDraw-GameTablet-Network-Bridge/releases/tag/v1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/ChopNautilus/uDraw-GameTablet-Network-Bridge"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/ChopNautilus/uDraw-GameTablet-Network-Bridge/releases/download/v1.0/uDraw-Vita-Sender-v1.0.vpk",
+        "rec": true
+      }
     ]
   },
   {
