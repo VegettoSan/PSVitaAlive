@@ -91,3 +91,5 @@ Rama [feature/community-tls-diagnostic](https://github.com/VegettoSan/PSVitaAliv
 
 ### Corrección de build TLS y ruta de logs (2026-12-04)
 El mantenedor decidió conservar el archivo independiente `ux0:data/psva_tls_diag/result.log`. Primer CI 47295369360 falló al enlazar (SceAppMgr_stub y dependencias estáticas zstd/z de curl); fuentes y checksum pasaron. Corrección en rama de diagnóstico `708191fbd123536d893ef3d05d76186706b86c71`; nuevo CI [47334371783](https://github.com/VegettoSan/PSVitaAlive/actions/runs/47334371783). No cambiar main funcional ni mover logs. Verificar nuevo build/artifact y probar en hardware antes de integrar.
+
+La CI 47334371783 corrigió el enlace y generó SELF, pero falló al empaquetar debido a expansión de rutas con espacios en vita_create_vpk. Corrección `ce4e872839e057950e87137637db374b26f15c43`: empaquetado explícito con recursos relativos y VERBATIM, nuevo CI [47334517010](https://github.com/VegettoSan/PSVitaAlive/actions/runs/47334517010). Usar esta revisión o la posterior validada, no los builds fallidos. Ruta de logs original sin cambios.
