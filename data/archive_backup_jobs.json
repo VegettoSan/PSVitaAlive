@@ -24,18 +24,6 @@
       "title_id": "VTRP00001",
       "sha256": "fad470c9d06a52f0efbec1bc0f463b099cdc30b871d08a14db5b09ab1369360c",
       "md5": "05543cd109e15263499130f76006fbc0"
-    },
-    "gofvita": {
-      "version": "01.01",
-      "source_url": "https://github.com/Alberwood/gofvita/releases/download/v01.01/Galaxy.on.Fire.vpk",
-      "archive_identifier": "psvitaalive-gofvita",
-      "filename": "gofvita v01.01.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-04T08:44:29+00:00",
-      "size_bytes": 2600761,
-      "title_id": "GOFVITA00",
-      "sha256": "a4e580adfc75b9f10caee5326ce753f8744afb4fa366e3fbca0943e17b89333f",
-      "md5": "af7c82d6e5956a3799e8e52600560d13"
     }
   },
   "superseded": {
