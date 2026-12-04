@@ -387,7 +387,7 @@ jobs:
         run: |
           set -euo pipefail
           docker pull vitasdk/vitasdk:2026.08
-          docker run --rm \
+          docker run --rm -e GITHUB_REF \
             -v "$PWD:/workspace" \
             -w "/workspace/Client PSVitaAlive" \
             vitasdk/vitasdk:2026.08 \
