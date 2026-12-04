@@ -444,6 +444,9 @@
     "BKYS00001": {
       "version": "v.1.1"
     },
+    "BLCK00001": {
+      "version": "0.3.1"
+    },
     "BLKY00001": {
       "version": "v.0.4"
     },
@@ -3803,6 +3806,9 @@
     },
     "UAE4ALLHD": {
       "version": "1.14"
+    },
+    "UDRW00001": {
+      "version": "1.0"
     },
     "UFOAI0002": {
       "version": "v.0.5"
