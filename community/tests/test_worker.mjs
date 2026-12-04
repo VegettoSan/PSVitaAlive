@@ -23,7 +23,7 @@ const call = (path,env=environment(),init) => worker.fetch(new Request(root+path
 test("health stays available and no-cache",async()=>{
   const response = await call("/v1/health");
   assert.equal(response.status,200);
-  assert.equal((await response.json()).version,"0.0.3");
+  assert.equal((await response.json()).version,"0.0.4");
   assert.equal(response.headers.get("cache-control"),"no-store");
 });
 test("zero counts are real, zero votes have null average",async()=>{
@@ -96,4 +96,61 @@ test("known tracking parameters do not reject valid app IDs", async()=>{
   assert.equal((await call("/v1/apps/stats?id=vitashell&unknown=1&utm_source=chatgpt.com",env)).status,400);
   assert.equal((await call("/v1/apps/stats?id=%00&utm_source=chatgpt.com",env)).status,400);
   assert.equal(env.calls.length,2);
+});
+
+test("pilot is disabled without secret and rejects unauthorized or arbitrary requests before D1",async()=>{
+  const env=environment();
+  const path="/v1/internal/download-pilot";
+  assert.equal((await call(path,env,{method:"POST"})).status,404);
+  env.COMMUNITY_PILOT_TOKEN="a".repeat(64);
+  assert.equal((await call(path,env,{method:"POST"})).status,401);
+  assert.equal((await call(path,env,{method:"POST",headers:{Authorization:"Bearer "+"b".repeat(64)}})).status,401);
+  const init={method:"POST",headers:{Authorization:"Bearer "+env.COMMUNITY_PILOT_TOKEN}};
+  assert.equal((await call(path+"?id=vitashell",env,init)).status,400);
+  assert.equal((await call(path,env,{...init,body:"{}"})).status,400);
+  assert.equal(env.calls.length,0);
+});
+test("pilot executes real SQLite migration statements atomically and removes synthetic fixture",async()=>{
+  const { DatabaseSync } = await import("node:sqlite");
+  const db=new DatabaseSync(":memory:");
+  try {
+    db.exec("PRAGMA foreign_keys=ON");
+    for (const name of ["0001_initial.sql","0002_comment_replies.sql","0003_download_event_aggregation.sql"])
+      db.exec(await readFile(new URL("../migrations/"+name,import.meta.url),"utf8"));
+    db.exec("INSERT INTO apps(id,title_id,catalog_revision) VALUES ('vitashell','VITASHELL','real'); INSERT INTO app_stats(app_id) VALUES ('vitashell');");
+    const env={COMMUNITY_PILOT_TOKEN:"c".repeat(64), DB:{
+      prepare(sql){return {bind(...args){return {sql,args}}}},
+      async batch(statements){
+        db.exec("BEGIN");
+        try {
+          const results=statements.map(({sql,args})=>{
+            const stmt=db.prepare(sql);
+            if (/^SELECT /i.test(sql)) return {success:true,results:stmt.all(...args)};
+            stmt.run(...args); return {success:true,results:[]};
+          });
+          db.exec("COMMIT"); return results;
+        } catch(e){db.exec("ROLLBACK");throw e;}
+      }
+    }};
+    const init={method:"POST",headers:{Authorization:"Bearer "+env.COMMUNITY_PILOT_TOKEN}};
+    const path="/v1/internal/download-pilot";
+    for(let i=0;i<2;i++){
+      const response=await call(path,env,init);
+      const value=await response.json();
+      assert.equal(response.status,200,JSON.stringify(value));
+      assert.equal(value.status,"passed");
+      assert.equal(value.unique_events,7);
+      assert.equal(value.counters.downloads_completed,2);
+      assert.equal(value.remaining_fixture_rows,0);
+      assert.equal(db.prepare("SELECT COUNT(*) AS n FROM apps").get().n,1);
+      assert.equal(db.prepare("SELECT COUNT(*) AS n FROM download_events").get().n,0);
+      assert.equal(db.prepare("SELECT downloads_completed FROM app_stats WHERE app_id='vitashell'").get().downloads_completed,0);
+    }
+    db.exec("DROP TRIGGER download_events_aggregate_insert");
+    const failure=await call(path,env,init);
+    assert.equal(failure.status,503);
+    assert.equal((await failure.json()).remaining_fixture_rows,0);
+    assert.equal(db.prepare("SELECT COUNT(*) AS n FROM apps").get().n,1);
+    assert.equal(db.prepare("SELECT COUNT(*) AS n FROM download_events").get().n,0);
+  } finally {db.close();}
 });
