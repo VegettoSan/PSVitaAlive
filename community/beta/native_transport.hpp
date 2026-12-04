@@ -10,7 +10,7 @@
 
 namespace psva::beta {
 enum class Route { health, deviceStart, deviceExchange, signout,
-                   comments, replies, postComment, editComment, vote, report };
+                   comments, replies, stats, postComment, editComment, vote, report };
 struct Config { std::string_view origin, caPem; };
 struct Target { std::string path; const char* method; bool bearer; bool body; };
 inline bool hostChar(char c) {
@@ -58,11 +58,12 @@ inline Target target(Route route,std::string_view id={},std::string_view page={}
     if(route==Route::signout)return {std::string(p)+"auth/logout","POST",true,false};
     const auto key=urlSegment(id);
     if(key.empty()||page.size()>512)return {};
-    std::string query="?limit=6";
+    std::string query="?limit=4";
     for(const char c:page)if(!((c>='a'&&c<='z')||(c>='A'&&c<='Z')||(c>='0'&&c<='9')||c=='_'||c=='-'))return {};
     if(!page.empty())query+="&cursor="+std::string(page);
     if(route==Route::comments)return {std::string(p)+"apps/"+key+"/comments"+query,"GET",true,false};
     if(route==Route::replies)return {std::string(p)+"comments/"+key+"/replies"+query,"GET",true,false};
+    if(route==Route::stats)return {std::string(p)+"apps/"+key+"/stats","GET",true,false};
     if(route==Route::postComment)return {std::string(p)+"apps/"+key+"/comments","POST",true,true};
     if(route==Route::editComment)return {std::string(p)+"comments/"+key,"PATCH",true,true};
     if(route==Route::vote)return {std::string(p)+"apps/"+key+"/rating","PUT",true,true};

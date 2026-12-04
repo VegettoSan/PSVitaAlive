@@ -1,6 +1,7 @@
 // Generated for a dedicated test build only. Public CA certificate, not a credential.
 #pragma once
 namespace psvitaalive::stage_config {
+inline constexpr char betaOrigin[]="@PSVA_ACCOUNT_BETA_ORIGIN@";
 inline constexpr char origin[]="@PSVA_COMMENT_STAGE_ORIGIN@";
 inline constexpr char ca[] = R"PSVA_CERT(@PSVA_COMMENT_STAGE_CA_PEM@)PSVA_CERT";
 }

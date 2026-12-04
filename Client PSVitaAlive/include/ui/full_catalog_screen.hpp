@@ -638,7 +638,7 @@ private:
     bool communityVisible_=false,communityRatings_=false,communityHeaderFocus_=false,communityTouch_=false,communityTouchMoved_=false;
     int communityFocus_=0,communityStars_=5,communityTouchX_=0,communityTouchY_=0;
     std::string communityDraft_,communityName_,communityAppId_,communityIcon_;
-    bool communityLocalComments_=false,communityStageMode_=false,communityPageRequested_=false,communityStageStatsRequested_=false;
+    bool communityLocalComments_=false,communityStageMode_=false,communityBetaMode_=false,communityPageRequested_=false,communityStageStatsRequested_=false;
     int communityRow_=0,communityScroll_=0,communityRootRow_=0,communityRootScroll_=0;
     int communityTouchLastY_=0,communityCardsHeight_=0,communityCardsScale_=0;
     unsigned communityCardsCount_=0;

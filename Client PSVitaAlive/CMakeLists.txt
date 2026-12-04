@@ -85,6 +85,11 @@ add_executable(${PROJECT_NAME} ${SOURCES})
 
 # A staging build is opt-in. It never accepts a server URL or CA from the user
 # settings, catalog, network, or memory-card files. Nothing below is a secret.
+target_include_directories(${PROJECT_NAME} PRIVATE "${CMAKE_CURRENT_SOURCE_DIR}/../community/beta")
+set(PSVA_ACCOUNT_BETA_ORIGIN "")
+if("$ENV{GITHUB_REF}" STREQUAL "refs/heads/feature/community-client-preview")
+  set(PSVA_ACCOUNT_BETA_ORIGIN "https://psvitaalive-accounts-beta.juanpinzon500.workers.dev")
+endif()
 set(PSVA_COMMENT_STAGE_ORIGIN "" CACHE STRING "Dedicated HTTPS comment staging origin")
 set(PSVA_COMMENT_STAGE_CA_FILE "" CACHE FILEPATH "Public CA PEM for comment staging")
 set(PSVA_COMMENT_STAGE_CA_SHA256 "" CACHE STRING "Expected SHA256 of the public CA PEM")

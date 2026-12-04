@@ -36,7 +36,20 @@ async function batch(db,stmts){
  if(!r?.every(x=>x.success))throw Error("Database failure");
  return r;
 }
-const noBody=request=>request.body===null;
+async function noBody(request){
+ const length=request.headers.get("Content-Length");
+ if(length!==null&&!/^0+$/.test(length))return false;
+ if(!request.body)return true;
+ const reader=request.body.getReader();
+ try{
+  for(let i=0;i<8;i++){
+   const {done,value}=await reader.read();
+   if(done)return true;
+   if(!value||value.byteLength)return false;
+  }
+  return false;
+ } finally {try{await reader.cancel();}finally{reader.releaseLock();}}
+}
 function cookie(request,name){
  const items=(request.headers.get("Cookie")??"").split(";").map(x=>x.trim()).filter(x=>x.startsWith(name+"="));
  return items.length===1 ? items[0].slice(name.length+1) : "";
@@ -153,7 +166,7 @@ async function completeLogin(request,env,db,origin,githubFetch){
  return redirect("/beta/",[secureCookie(LOGIN_COOKIE,"",0,"Lax"),secureCookie(SESSION_COOKIE,token,WEB_TTL)]);
 }
 async function deviceStart(request,db){
- if(request.headers.has("Origin")||request.headers.has("Cookie")||!noBody(request))return notFound();
+ if(request.headers.has("Origin")||request.headers.has("Cookie")||!await noBody(request))return notFound();
  if(!await budget(db,"device-start",16))return limitResponse();
  const secret=random(),userCode=code();
  await batch(db,[sql(db,"DELETE FROM beta_device_challenges WHERE expires_at<=unixepoch()"),

@@ -6,9 +6,12 @@
 #include <psp2/kernel/threadmgr.h>
 #include "network/community_stats.hpp"
 #include "network/community_comments.hpp"
+#include "network/community_beta_profile.hpp"
+#include "native_transport.hpp"
 namespace psvitaalive {
 class CommunityPreview {
 public:
+ CommunityPreview();
  ~CommunityPreview(){shutdown();}
  void tick(const std::string& id,bool allowed);
  void refresh();
@@ -21,6 +24,22 @@ public:
  const CommunityStats& stageStats()const{return stageStats_;}
  bool takeStageSent(){const bool sent=stageSent_;stageSent_=false;return sent;}
  const std::string& stageStatus()const{return stageStatus_;}
+ static bool accountBetaAvailable();
+ static const char* accountBetaSite();
+ bool betaLinked()const{return !betaSession_.empty();}
+ bool betaPairing()const{return !betaLink_.secret.empty();}
+ const std::string& betaCode()const{return betaLink_.code;}
+ const std::string& betaMessage()const{return betaMessage_;}
+ const CommunityStats& betaStats()const{return betaStats_;}
+ bool beginBetaLink();
+ void pollBetaLink();
+ void cancelBetaLink();
+ bool betaLogout();
+ bool requestBetaComments(const std::string&,bool,const std::string&);
+ bool requestBetaStats();
+ bool sendBetaComment(const std::string&,const std::string&);
+ bool sendBetaRating(int);
+ bool takeBetaPosted(){bool result=betaPosted_;betaPosted_=false;return result;}
  void clearComments();
  const CommunityPage& comments()const{return commentPage_;}
  const std::string& commentStatus()const{return commentStatus_;}
@@ -33,6 +52,19 @@ public:
 private:
  static int entry(SceSize,void*);
  void run();
+ enum class BetaJob { none, start, exchange, comments, replies, stats, post, vote, signout };
+ bool launchBeta(BetaJob);
+ void runBeta();
+ void finishBeta(uint64_t,bool);
+ void resetBetaLink();
+ ::psva::beta::Transport betaTransport_;
+ BetaJob betaJob_=BetaJob::none;
+ beta_profile::Link betaLink_{},betaLinkReceived_{};
+ uint64_t betaUntil_=0,betaPollAt_=0,betaSessionUntil_=0;
+ bool betaBeginPending_=false,betaPosted_=false;
+ std::string betaSession_,betaSessionReceived_,betaJobToken_,betaJobSecret_,betaPayload_,betaMessage_;
+ unsigned betaSecondsReceived_=0;
+ CommunityStats betaStats_;
  bool start(bool sending,bool comments=false,bool stage=false,bool stagePost=false);
  SceUID thread_=-1;
  std::atomic<bool> cancel_{false},done_{false};
