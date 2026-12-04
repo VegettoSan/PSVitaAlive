@@ -31,7 +31,8 @@
   "attempted": [
     "iron-man-2-vita v0.2.0.vpk",
     "icon0.png",
-    "shot_01.png"
+    "shot_01.png",
+    "SOURCES.txt"
   ],
   "status": "CREATING",
   "created_at": "2026-12-04T01:33:01+00:00",
