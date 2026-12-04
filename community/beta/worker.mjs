@@ -1,5 +1,5 @@
 // Private beta candidate. Never deploy as the public community Worker.
-import publicReader from "../src/worker.js";
+import publicReader,{readComments} from "../src/worker.js";
 import {buildPasskeys} from "./passkeys.mjs";
 import {canonicalRecovery,codeDigest,recoveryCodes,validPepper} from "./recovery.mjs";
 const PREFIX="/v1/beta/";
@@ -367,7 +367,13 @@ export function buildBeta({githubFetch=globalThis.fetch,passkeyLibrary}={}){
    if(!user)return unauthorized();
    if(read){
     const dest=origin+path.slice(PREFIX.length-1).replace(/^\//,"/v1/")+u.search;
-    const r=await publicReader.fetch(new Request(dest),{DB:db});
+    const clean=new Request(dest), url=new URL(dest);
+    const roots=/^\/v1\/apps\/([^/]+)\/comments$/.exec(url.pathname);
+    const replies=/^\/v1\/comments\/([^/]+)\/replies$/.exec(url.pathname);
+    const ratings=request.headers.get("X-PSVA-Comment-Rating")==="1";
+    const r=ratings&&(roots||replies)
+     ?await readComments(clean,{DB:db},url,roots?"roots":"replies",(roots||replies)[1],true)
+     :await publicReader.fetch(clean,{DB:db});
     const h=new Headers(r.headers);h.set("Cache-Control","no-store");
     return new Response(r.body,{status:r.status,headers:h});
    }

@@ -163,6 +163,10 @@ public:
             list=curl_slist_append(nullptr,header.c_str());wipe(header.data(),header.size());
             if(!list){done();return false;}
         }
+        if(op==Route::comments||op==Route::replies){
+            auto* next=curl_slist_append(list,"X-PSVA-Comment-Rating: 1");
+            if(!next){done();return false;} list=next;
+        }
         if(dest.body){
             auto* next=curl_slist_append(list,"Content-Type: application/json");
             if(!next){done();return false;} list=next;

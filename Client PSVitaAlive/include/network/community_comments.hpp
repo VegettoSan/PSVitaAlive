@@ -1,6 +1,8 @@
 #pragma once
 #include <array>
 #include <cstdint>
+#include <ctime>
+#include <limits>
 #include <string>
 #include <string_view>
 #include <utility>
@@ -11,6 +13,8 @@ constexpr size_t CommunityPageBytes=20*1024;
 struct CommunityComment {
     std::string id, author, body;
     unsigned replies=0;
+    uint64_t createdAt=0;
+    unsigned rating=0;
 };
 struct CommunityPage {
     std::array<CommunityComment,CommunityPageSize> items{};
@@ -18,6 +22,16 @@ struct CommunityPage {
     unsigned size=0;
     bool valid=false;
 };
+// Use a stable UTC day rather than guessing the console's timezone.
+inline std::string communityCommentDate(uint64_t seconds){
+    if(!seconds||seconds>253402300799ULL||
+       seconds>static_cast<uint64_t>(std::numeric_limits<std::time_t>::max()))return {};
+    const std::time_t epoch=static_cast<std::time_t>(seconds);
+    std::tm utc{};
+    if(!gmtime_r(&epoch,&utc))return {};
+    char date[11]{};
+    return std::strftime(date,sizeof(date),"%Y-%m-%d",&utc)==10?std::string(date):std::string{};
+}
 namespace comment_detail {
 // Flat bounded schema reader. No recursion and no untrusted JSON on the UI thread.
 class Reader {
@@ -119,7 +133,8 @@ inline bool item(Reader& r,bool replies,CommunityComment& c){
         if(key=="id"){bit=1;if(!r.string(c.id,512)||!routeId(c.id))return false;}
         else if(key=="author"){bit=2;if(!r.string(c.author,320)||c.author.empty())return false;}
         else if(key=="body"){bit=4;if(!r.string(c.body,2000)||c.body.empty())return false;}
-        else if(key=="created_at"){bit=8;if(!r.number(n))return false;}
+        else if(key=="created_at"){bit=8;if(!r.number(c.createdAt))return false;}
+        else if(key=="author_rating"){bit=32;if(!r.number(n)||n<1||n>5)return false;c.rating=static_cast<unsigned>(n);}
         else if(key=="reply_count"&&!replies){bit=16;if(!r.number(n)||n>0xffffffffULL)return false;c.replies=static_cast<unsigned>(n);}
         else return false;
         if(flags&bit)return false;
@@ -129,7 +144,7 @@ inline bool item(Reader& r,bool replies,CommunityComment& c){
     }
     safeDisplay(c.author);safeDisplay(c.body);
     for(char& ch:c.author)if(ch=='\n')ch=' ';
-    return flags==(replies?15:31);
+    return (flags&~32u)==(replies?15:31);
 }
 }
 inline bool parseCommunityPage(std::string_view input,const std::string& target,bool replies,CommunityPage& out){

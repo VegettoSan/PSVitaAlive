@@ -1090,3 +1090,4 @@ COMM_RECOVERY_GENERATING=Wiederherstellungscodes werden erstellt…
 COMM_RECOVERY_SEND_ERROR=Codes nicht bestätigt. Gehe zu Konto und versuche es erneut.
 COMM_RECOVERY_LIMIT=Warte eine Minute, bevor du neue Codes erstellst.
 COMM_RECOVERY_DONE=Fertig
+COMM_COMMENT_NAV_HINT=→ Aktionen   ↑ Kommentare   X Auswählen

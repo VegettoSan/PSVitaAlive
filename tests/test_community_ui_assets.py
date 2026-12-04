@@ -121,7 +121,7 @@ assert 'if(submittingRoot&&community_.betaMessage()=="COMM_COMMENT_PUBLISHED")' 
 assert "community_.sendBetaComment(communityStageDraft_,communityReplyRoot_);" in src
 print("Vita comment posting keeps rendered cards until the new page is ready")
 
-assert '"savedata0:psva-accounts-beta-v1.session"' in net
+assert '"savedata0:/psva-accounts-beta-v1.session"' in net
 assert "betaSession_.swap(stored);betaSessionPersisted_=true;betaRestoring_=true;" in net
 assert "const bool wasLinked=community_.betaLinked()" in account_tick
 assert "community_.loadBetaSession()" in account_tick
@@ -131,10 +131,19 @@ print("Vita keeps the beta-session candidate in app savedata and checks it over 
 
 account_leave = src.split("void FullCatalogScreen::leaveCommunityAccount(){",1)[1].split("void FullCatalogScreen::composeCommunityComment",1)[0]
 assert "communityResumeComments_" in account_leave and "catalogView()[i].id==communityAppId_" in account_leave
-assert "communityComposeFocused_=true" in account_leave
-assert 'if((pressed&SCE_CTRL_CROSS)&&(communityComposeFocused_||!page.size)){composeCommunityComment();return;}' in src
-assert 'if(communityBetaMode_&&x<323){communityComposeFocused_=true;composeCommunityComment();}' in src
+assert "communityCommentAction_=0" in account_leave
+assert "if(communityCommentAction_==0)composeCommunityComment();" in src
+assert 'if(communityBetaMode_&&x<323){communityCommentAction_=0;composeCommunityComment();}' in src
 assert '"COMM_COMMENT_WRITE_REPLY":"COMM_COMMENT_WRITE"' in src
 assert account_action.index("if(communityAccountConfirmRecovery_||communityAccountConfirmSignOut_)") < account_action.index("community_.rotateBetaRecovery()")
 assert "community_.clearBetaRecovery()" in account_leave and "COMM_RECOVERY_REPLACE_INFO" in account_draw
 print("Visible Vita compose and explicit one-time recovery-code confirmation are wired")
+
+assert 'sceAppUtilSaveDataDataSave(nullptr,&file,1,nullptr,nullptr)' in net
+assert 'readBetaSession(betaSessionFile,saved)==64&&saved==token' in net
+assert 'sceIoSync("savedata0:",0)' in net
+assert 'if(pressed&SCE_CTRL_RIGHT){communityCommentAction_=0;return;}' in src
+assert 'if((pressed&SCE_CTRL_UP)&&haveCards)' in src
+assert 'if(row==communityRow_&&scroll==communityScroll_)communityCommentAction_=0;' in src
+assert 'if(!focus&&control.x==ctrl_cross_classic.x&&control.y==ctrl_cross_classic.y)' in src
+assert 'communityCommentDate(row.createdAt)' in src and '650-dateWidth' in src

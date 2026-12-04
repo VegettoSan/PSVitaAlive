@@ -19,6 +19,11 @@ int main(){
  const std::string roots=R"({"app_id":"test","items":[{"id":"root","author":"Ve 🎮","body":"Hola \uD83C\uDFAE\nLínea y \"comillas\"","created_at":1796366792,"reply_count":2}],"next_cursor":"AB_cd-1"})";
  assert(parseCommunityPage(roots,"test",false,page)&&page.valid&&page.size==1&&page.next=="AB_cd-1");
  assert(page.items[0].body=="Hola 🎮\nLínea y \"comillas\""&&page.items[0].replies==2);
+ assert(communityCommentDate(page.items[0].createdAt)=="2026-12-04"&&page.items[0].rating==0);
+ assert(communityCommentDate(0).empty()&&communityCommentDate(UINT64_MAX).empty());
+ assert(parseCommunityPage(R"({"root_id":"id","items":[{"id":"a","author":"A","body":"Reply","created_at":1,"author_rating":5}],"next_cursor":null})","id",true,page));
+ assert(page.items[0].rating==5&&communityCommentDate(page.items[0].createdAt)=="1970-01-01");
+ assert(!parseCommunityPage(R"({"root_id":"id","items":[{"id":"a","author":"A","body":"Reply","created_at":1,"author_rating":6}],"next_cursor":null})","id",true,page));
  assert(!parseCommunityPage(roots,"other",false,page));
  assert(!parseCommunityPage(roots,"test",true,page));
  assert(!parseCommunityPage(roots+"!","test",false,page));

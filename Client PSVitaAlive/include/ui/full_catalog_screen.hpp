@@ -666,7 +666,8 @@ private:
     int communityAccountChoice_=0;
     bool communityAccountConfirmSignOut_=false,communityAccountRefreshProfile_=false;
     bool communityAccountConfirmRecovery_=false,communityAccountShowingRecovery_=false;
-    bool communityResumeComments_=false,communityComposeFocused_=false;
+    bool communityResumeComments_=false;
+    int communityCommentAction_=-1; // -1 = cards; 0/1/2 = footer buttons
     void openCommunityAccount(bool fromComments=false);
     void leaveCommunityAccount();
     void composeCommunityComment();

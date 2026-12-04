@@ -1133,3 +1133,4 @@ COMM_RECOVERY_GENERATING=Generating recovery codes…
 COMM_RECOVERY_SEND_ERROR=Couldn't confirm the new codes. Return to Account and try again.
 COMM_RECOVERY_LIMIT=Wait a minute before generating another set.
 COMM_RECOVERY_DONE=Done
+COMM_COMMENT_NAV_HINT=→ Actions   ↑ Comments   X Select

@@ -75,7 +75,7 @@ function setup(){
   assert.notEqual(sqlite.prepare("SELECT token_hash FROM sessions JOIN beta_session_context USING(token_hash) WHERE public_id=?").get(linked.device_id).token_hash,linked.session_token);
   return linked;
  }
- const native=(path,method,body,bearer)=>request(p+path,{method,headers:{Authorization:"Bearer "+bearer,"Content-Type":"application/json"},body:body===undefined?undefined:JSON.stringify(body)});
+ const native=(path,method,body,bearer,extra={})=>request(p+path,{method,headers:{Authorization:"Bearer "+bearer,"Content-Type":"application/json",...extra},body:body===undefined?undefined:JSON.stringify(body)});
  return {sqlite,db,env,request,send,login,device,native,calls:()=>githubCalls};
 }
 test("disabled, public or different origins cannot enter the beta or access D1",async()=>{
@@ -153,6 +153,16 @@ test("same Vita session persists only owned comments, direct replies, one editab
   const visible=await (await a("apps/test-port/comments?limit=2","GET")).json();
   assert.equal(visible.items[0].body,"Edited by author");
   assert.equal(visible.items[0].reply_count,1);
+  assert.equal(visible.items[0].author_rating,undefined); // older Vita clients
+  const opt={"X-PSVA-Comment-Rating":"1"};
+  const withRating=async (path)=> (await t.native(path,"GET",undefined,first.session_token,opt)).json();
+  const enriched=await withRating("apps/test-port/comments?limit=2");
+  assert.equal(enriched.items[0].author_rating,5);
+  assert.equal((await withRating("comments/"+id+"/replies?limit=2")).items[0].author_rating,4);
+  await b("apps/other-port/rating","PUT",{score:2});
+  const other={body:"No vote for this app",parent_id:null,request_id:crypto.randomUUID()};
+  assert.equal((await a("apps/other-port/comments","POST",other)).status,201);
+  assert.equal((await withRating("apps/other-port/comments")).items[0].author_rating,undefined);
   t.sqlite.exec("UPDATE users SET status='blocked' WHERE provider_subject='111'");
   assert.equal((await a("apps/test-port/stats","GET")).status,401);
   const next=await (await b("apps/test-port/stats","GET")).json();

@@ -1090,3 +1090,4 @@ COMM_RECOVERY_GENERATING=Génération des codes de récupération…
 COMM_RECOVERY_SEND_ERROR=Codes non confirmés. Revenez dans Compte et réessayez.
 COMM_RECOVERY_LIMIT=Attendez une minute avant de générer de nouveaux codes.
 COMM_RECOVERY_DONE=Terminé
+COMM_COMMENT_NAV_HINT=→ Actions   ↑ Commentaires   X Sélectionner
