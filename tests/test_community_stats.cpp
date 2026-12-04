@@ -45,7 +45,15 @@ int main(){
  assert(!stageCommentPayload(std::string(501,'z'),payload,betaCommentMaxCharacters));
  assert(!stageCommentPayload(" \n\t ",payload,betaCommentMaxCharacters));
  assert(!stageCommentPayload(std::string("x\0x",3),payload));
+ assert(parseCommunityPage(R"({"app_id":"test","items":[],"next_cursor":null,"total_count":15})","test",false,page)&&page.totalKnown&&page.total==15);
+ assert(!parseCommunityPage(R"({"app_id":"test","items":[],"next_cursor":null,"total_count":4294967296})","test",false,page));
  namespace cc=psvitaalive::ui::community_cards;
+ assert(cc::pageCount(4,10)==1&&cc::pageCount(15,10)==2&&cc::pageCount(20,10)==2&&cc::pageCount(30,10)==3);
+ float scroll=cc::animate(0,100,16666);
+ assert(scroll>0&&scroll<100);
+ for(int i=0;i<45;i++)scroll=cc::animate(scroll,100,16666);
+ assert(scroll==100);
+ assert(cc::animate(100,0,16666)<100);
  auto measure=[](const std::string& value){int size=0;for(unsigned char c:value)if((c&0xc0)!=0x80)++size;return size;};
  assert((cc::wrap("猫猫猫猫猫\n\nHola prueba",3,measure)==std::vector<std::string>{"猫猫猫","猫猫","","Hol","a","pru","eba"}));
  assert((cc::wrap("Dos palabras",5,measure)==std::vector<std::string>{"Dos","palab","ras"}));

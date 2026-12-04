@@ -14,7 +14,7 @@ int main(){
  assert(!target(Route::health).bearer);
  assert(!target(Route::deviceStart).bearer&&!target(Route::deviceStart).body);
  assert(!target(Route::deviceExchange).bearer&&target(Route::deviceExchange).body);
- assert(target(Route::comments,"test-port","valid_cursor").path=="/v1/beta/apps/test-port/comments?limit=4&cursor=valid_cursor");
+ assert(target(Route::comments,"test-port","valid_cursor").path=="/v1/beta/apps/test-port/comments?limit=10&cursor=valid_cursor");
  assert(target(Route::postComment,"a test?").path=="/v1/beta/apps/a%20test%3F/comments");
  assert(target(Route::postComment,"a test?").bearer);
  assert(target(Route::editComment,"../escape").path.empty());

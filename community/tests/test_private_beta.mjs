@@ -3,6 +3,7 @@ import {readFileSync,readdirSync} from "node:fs";
 import {test} from "node:test";
 import assert from "node:assert/strict";
 import {buildBeta} from "../beta/worker.mjs";
+import publicReader from "../src/worker.js";
 const migrations=new URL("../migrations/",import.meta.url);
 const origin="https://community-beta.example";
 const p="/v1/beta/";
@@ -170,6 +171,57 @@ test("same Vita session persists only owned comments, direct replies, one editab
   assert.equal(next.downloads_completed,8);
   assert.equal((await b("auth/logout","POST")).status,200);
   assert.equal((await b("me/activity","GET")).status,401);
+ }finally{t.sqlite.close();}
+});
+
+test("pagination v2 is authenticated, scoped, exact across cursors, and opt-in",async()=>{
+ const t=setup();
+ try{
+  const device=await t.device(await t.login()), v2={"X-PSVA-Comment-Rating":"2"};
+  const get=(path,extra={})=>t.native(path,"GET",undefined,device.session_token,extra);
+  const user=t.sqlite.prepare("SELECT id FROM users WHERE provider_subject='111'").get().id;
+  t.sqlite.exec("INSERT INTO users(id,provider,provider_subject,display_name,status) VALUES('blocked','github','blocked','Blocked','blocked')");
+  const seed=t.sqlite.prepare("INSERT INTO comments(id,app_id,user_id,parent_comment_id,body,status) VALUES(?,?,?,?,'Synthetic pagination fixture',?)");
+  for(let i=0;i<15;i++)seed.run("root-"+i,"test-port",user,null,"visible");
+  seed.run("hidden-root","test-port",user,null,"hidden");
+  seed.run("blocked-root","test-port","blocked",null,"visible");
+  seed.run("visible-reply","test-port",user,"root-0","visible");
+  seed.run("visible-reply-b","test-port",user,"root-0","visible");
+  seed.run("unrelated-reply","test-port",user,"root-1","visible");
+  seed.run("hidden-reply","test-port",user,"root-0","hidden");
+  seed.run("blocked-reply","test-port","blocked","root-0","visible");
+  t.sqlite.prepare("INSERT INTO ratings(app_id,user_id,score) VALUES('test-port',?,4)").run(user);
+  const rootPath="apps/test-port/comments?limit=10";
+  assert.equal((await t.request(p+rootPath,{headers:v2})).status,401);
+  const first=await (await get(rootPath,v2)).json();
+  assert.equal(first.total_count,15);
+  assert.equal(first.items.length,10);
+  assert.ok(first.next_cursor);
+  assert.equal(first.items[0].author_rating,4);
+  const second=await (await get(rootPath+"&cursor="+first.next_cursor,v2)).json();
+  assert.equal(second.total_count,15);
+  assert.equal(second.items.length,5);
+  assert.equal(second.next_cursor,null);
+  assert.equal(new Set([...first.items,...second.items].map(x=>x.id)).size,15);
+  const replies=await (await get("comments/root-0/replies?limit=1",v2)).json();
+  assert.equal(replies.total_count,2);
+  assert.equal(replies.items.length,1);
+  const more=await (await get("comments/root-0/replies?limit=1&cursor="+replies.next_cursor,v2)).json();
+  assert.equal(more.total_count,2);
+  assert.equal(more.items.length,1);
+  assert.equal(more.next_cursor,null);
+  const empty=await (await get("apps/other-port/comments",v2)).json();
+  assert.deepEqual(empty,{app_id:"other-port",items:[],next_cursor:null,total_count:0});
+  assert.equal((await get("comments/no-such-root/replies",v2)).status,404);
+  assert.equal((await get("comments/hidden-root/replies",v2)).status,404);
+  const oldRating=await (await get(rootPath,{"X-PSVA-Comment-Rating":"1"})).json();
+  const legacy=await (await get(rootPath)).json();
+  const publicPage=await (await publicReader.fetch(new Request(origin+"/v1/"+rootPath,{headers:v2}),{DB:t.db})).json();
+  assert.deepEqual(Object.keys(oldRating),["app_id","items","next_cursor"]);
+  assert.equal(oldRating.items[0].author_rating,4);
+  assert.deepEqual(Object.keys(legacy),["app_id","items","next_cursor"]);
+  assert.equal(legacy.items[0].author_rating,undefined);
+  assert.deepEqual(publicPage,legacy);
  }finally{t.sqlite.close();}
 });
 

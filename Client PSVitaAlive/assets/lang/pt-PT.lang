@@ -1092,3 +1092,6 @@ COMM_RECOVERY_LIMIT=Aguarde um minuto antes de gerar novos códigos.
 COMM_RECOVERY_DONE=Concluir
 COMM_COMMENT_NAV_HINT=→ Ações   ↑ Comentários   X Selecionar
 KEYBOARD_PREVIEW_HINT=Na primeira fila, prima ↑ para reler o texto ou deslize.
+COMM_UI_ACTIONS=Ações
+COMM_UI_SELECT=Selecionar
+COMM_UI_PAGE=Página

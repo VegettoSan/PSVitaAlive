@@ -1,6 +1,8 @@
 #include "network/community_preview.hpp"
 #include "diagnostic_logger.hpp"
 #include "network/community_stage.hpp"
+#include "network/community_session_store.hpp"
+#include "storage/storage_manager.hpp"
 #ifdef PSVA_COMMENT_STAGE_ENABLED
 #include "community_stage_config.hpp"
 #else
@@ -9,67 +11,92 @@ namespace psvitaalive::stage_config { inline constexpr char origin[]="", ca[]=""
 #include <curl/curl.h>
 #include <psp2/kernel/processmgr.h>
 #include <psp2/io/fcntl.h>
-#include <psp2/apputil.h>
+#include <psp2/kernel/openpsid.h>
 #include <array>
 #include <limits>
 #include <openssl/rand.h>
 namespace psvitaalive {
 namespace {
-// The title save partition is the only persistence backend. AppUtil uses a
-// save-relative filename; direct reads need the canonical mount/root separator.
-constexpr char betaSessionName[]="psva-accounts-beta-v1.session";
-constexpr char betaSessionFile[]="savedata0:/psva-accounts-beta-v1.session";
-constexpr char betaSessionTemp[]="savedata0:/psva-accounts-beta-v1.tmp";
-constexpr char betaLegacyFile[]="savedata0:psva-accounts-beta-v1.session";
-void removeBetaSession(){
- SceAppUtilSaveDataRemoveItem file{};
- file.dataPath=betaSessionName;
- sceAppUtilSaveDataDataRemove(nullptr,&file,1,nullptr);
- sceIoRemove(betaSessionTemp);sceIoRemove(betaSessionFile);sceIoRemove(betaLegacyFile);
+// Keep the sealed session only in the app's existing data directory. This
+// also works on installations where the title save partition is unavailable.
+constexpr char betaSessionFile[]="ux0:data/psvitaalive/psva-accounts-beta-v2.session";
+constexpr char betaSessionTemp[]="ux0:data/psvitaalive/psva-accounts-beta-v2.tmp";
+constexpr uint32_t ioMissing=0x80010002u,ioExists=0x80010011u;
+bool readConsoleId(beta_session_store::ConsoleId& out){
+ SceKernelOpenPsId id{};
+ const int status=sceKernelGetOpenPsId(&id);
+ if(status>=0)std::memcpy(out.data(),id.id,out.size());
+ OPENSSL_cleanse(&id,sizeof(id));
+ // A zero identifier must never be used as a common key.
+ for(auto byte:out)if(byte)return status>=0;
+ return false;
 }
-int readBetaSession(const char* path,std::string& out){
- std::array<char,65> bytes{};
+void removeBetaSession(){
+ const auto temp=sceIoRemove(betaSessionTemp);
+ const auto file=sceIoRemove(betaSessionFile);
+ if(temp>=0||file>=0)sceIoSync("ux0:",0);
+}
+int readBetaSession(const char* path,beta_session_store::Record& record){
  const auto fd=sceIoOpen(path,SCE_O_RDONLY,0);
  if(fd<0)return fd;
- const auto n=sceIoRead(fd,bytes.data(),bytes.size());
- const auto closed=sceIoClose(fd);
- if(n==64&&closed>=0)out.assign(bytes.data(),64);
- for(volatile char& byte:bytes)byte=0;
- return closed<0?closed:n;
+ std::size_t count=0;
+ int read=0;
+ while(count<record.size()){
+  read=sceIoRead(fd,record.data()+count,record.size()-count);
+  if(read<=0)break;
+  count+=static_cast<std::size_t>(read);
+ }
+ unsigned char extra=0;
+ if(count==record.size())read=sceIoRead(fd,&extra,1);
+ const int close=sceIoClose(fd);
+ if(read<0||close<0)return read<0?read:close;
+ return static_cast<int>(count)+read;
 }
 bool saveBetaSession(const std::string& token){
- if(!beta_profile::secretFormat(token))return false;
- auto verified=[&](){
-  std::string saved;
-  const bool match=readBetaSession(betaSessionFile,saved)==64&&saved==token;
-  beta_profile::clear(saved);
-  return match;
- };
- SceAppUtilSaveDataFile file{};
- file.filePath=betaSessionName; // relative to this title's save
- std::string payload=token;
- file.buf=payload.data();file.bufSize=static_cast<SceSize>(payload.size());
- file.mode=SCE_APPUTIL_SAVEDATA_DATA_SAVE_MODE_FILE;
- const int result=sceAppUtilSaveDataDataSave(nullptr,&file,1,nullptr,nullptr);
- beta_profile::clear(payload);
- if(result>=0&&verified())return true;
- // Some homebrew launchers expose savedata through I/O but not AppUtil.
- const auto fd=sceIoOpen(betaSessionTemp,SCE_O_WRONLY|SCE_O_CREAT|SCE_O_TRUNC,0600);
- if(fd>=0){
-  const auto written=sceIoWrite(fd,token.data(),token.size());
-  const auto closed=sceIoClose(fd);
-  if(written==64&&closed>=0){
-   if(sceIoRename(betaSessionTemp,betaSessionFile)<0){
-    sceIoRemove(betaSessionFile);
-    sceIoRename(betaSessionTemp,betaSessionFile);
-   }
-   sceIoSync("savedata0:",0);
-  }
-  sceIoRemove(betaSessionTemp);
-  if(verified())return true;
+ using namespace beta_session_store;
+ ConsoleId id{};
+ Record record{};
+ const bool sealed=readConsoleId(id)&&seal(token,id,record);
+ OPENSSL_cleanse(id.data(),id.size());
+ if(!sealed){
+  diagnostics::log("[Community Account] unable to protect Vita session");
+  return false;
  }
- diagnostics::log("[Community Account] savedata write not verified; AppUtil="+std::to_string(result));
- return false;
+ StorageManager storage;
+ if(!storage.createDirectories(StorageManager::BASE_DIR))return false;
+ auto fail=[](const char* phase,int error){
+  sceIoRemove(betaSessionTemp);
+  diagnostics::log(std::string("[Community Account] session save ")+phase+"; I/O="+std::to_string(error));
+  return false;
+ };
+ const auto fd=sceIoOpen(betaSessionTemp,SCE_O_WRONLY|SCE_O_CREAT|SCE_O_TRUNC,0600);
+ if(fd<0)return fail("open failed",fd);
+ std::size_t count=0;
+ int write=0;
+ while(count<record.size()){
+  write=sceIoWrite(fd,record.data()+count,record.size()-count);
+  if(write<=0)break;
+  count+=static_cast<std::size_t>(write);
+ }
+ const int close=sceIoClose(fd);
+ if(count!=record.size()||close<0)return fail("write failed",write<0?write:close);
+ const auto flushTemp=sceIoSync("ux0:",0);
+ if(flushTemp<0)return fail("temporary data sync failed",flushTemp);
+ Record check{};
+ const int tempSize=readBetaSession(betaSessionTemp,check);
+ if(tempSize!=static_cast<int>(check.size())||check!=record)return fail("temporary file check failed",tempSize);
+ int move=sceIoRename(betaSessionTemp,betaSessionFile);
+ if(static_cast<uint32_t>(move)==ioExists){
+  const int remove=sceIoRemove(betaSessionFile);
+  if(remove<0&&static_cast<uint32_t>(remove)!=ioMissing)return fail("replace failed",remove);
+  move=sceIoRename(betaSessionTemp,betaSessionFile);
+ }
+ if(move<0)return fail("rename failed",move);
+ const int sync=sceIoSync("ux0:",0);
+ if(sync<0)return fail("volume sync failed",sync);
+ const int size=readBetaSession(betaSessionFile,check);
+ if(size!=static_cast<int>(check.size())||check!=record)return fail("final file check failed",size);
+ return true;
 }
 struct Buffer{std::string body;std::atomic<bool>* cancel;size_t max;};
 size_t writeCb(char* p,size_t a,size_t b,void* u){auto& x=*static_cast<Buffer*>(u);if(a&&b>std::numeric_limits<size_t>::max()/a)return 0;size_t n=a*b;if(n>x.max-x.body.size()||x.cancel->load())return 0;x.body.append(p,n);return n;}
@@ -247,13 +274,34 @@ void CommunityPreview::loadBetaSession(){
  if(betaRestoreRead_||!accountBetaAvailable()||thread_>=0||wanted_!="dragon-ball-tap-battle")return;
  betaRestoreRead_=true;
  if(!betaSession_.empty())return;
+ using namespace beta_session_store;
+ Record record{};
+ const int bytes=readBetaSession(betaSessionFile,record);
+ if(bytes<0){
+  if(static_cast<uint32_t>(bytes)!=ioMissing)
+   diagnostics::log("[Community Account] session read failed; I/O="+std::to_string(bytes));
+  return;
+ }
+ if(bytes!=static_cast<int>(record.size())){
+  diagnostics::log("[Community Account] invalid session file size");
+  removeBetaSession();
+  return;
+ }
+ ConsoleId id{};
+ if(!readConsoleId(id)){
+  diagnostics::log("[Community Account] device identifier unavailable for local session");
+  OPENSSL_cleanse(id.data(),id.size());
+  return;
+ }
  std::string stored;
- int n=readBetaSession(betaSessionFile,stored);
- if(n<0)n=readBetaSession(betaLegacyFile,stored);
- if(n==64&&beta_profile::secretFormat(stored)){
+ const bool valid=unseal(record,id,stored);
+ OPENSSL_cleanse(id.data(),id.size());
+ if(valid){
   betaSession_.swap(stored);betaSessionPersisted_=true;betaRestoring_=true;
- }else if(n>=0)removeBetaSession();
- else diagnostics::log("[Community Account] no readable savedata session; I/O="+std::to_string(n));
+ }else{
+  diagnostics::log("[Community Account] session file failed device validation");
+  removeBetaSession();
+ }
  beta_profile::clear(stored);
 }
 bool CommunityPreview::requestBetaActivity(){

@@ -642,6 +642,9 @@ private:
     bool communityLocalComments_=false,communityStageMode_=false,communityBetaMode_=false,communityPageRequested_=false,communityStageStatsRequested_=false;
     int communityRow_=0,communityScroll_=0,communityRootRow_=0,communityRootScroll_=0;
     int communityTouchLastY_=0,communityCardsHeight_=0,communityCardsScale_=0;
+    float communityRenderScroll_=0, communitySelectionGlow_=1;
+    int communityRenderedRow_=-1;
+    uint64_t communityFrameUs_=0;
     unsigned communityCardsCount_=0;
     bool communityTouchOnCards_=false;
     struct CommentCard {
@@ -651,11 +654,14 @@ private:
     };
     std::array<CommentCard,::psvitaalive::CommunityPageSize> communityCards_{};
     std::string communityReplyRoot_,communityCursor_,communityRootCursor_;
+    std::vector<std::string> communityPreviousPages_,communityRootPreviousPages_;
     std::string communityRootAuthor_,communityRootSnippet_;
     std::string communityStageDraft_,communityStageNotice_;
     void resetCommunityComments();
     void reloadCommunityPage(const std::string& cursor);
     void activateCommunityComment();
+    void stepCommunityPage(int direction);
+    void activateCommunityFooter(int action);
     const ::psvitaalive::CommunityPage& communityDisplayPage() const;
     void measureCommunityCards(const ::psvitaalive::CommunityPage& page);
     void moveCommunityCards(int direction,bool changeSelection);
@@ -667,7 +673,7 @@ private:
     bool communityAccountConfirmSignOut_=false,communityAccountRefreshProfile_=false;
     bool communityAccountConfirmRecovery_=false,communityAccountShowingRecovery_=false;
     bool communityResumeComments_=false;
-    int communityCommentAction_=-1; // -1 = cards; 0/1/2 = footer buttons
+    int communityCommentAction_=-1; // -1 = cards; 0/1/2/3 = write/previous/next/refresh
     void openCommunityAccount(bool fromComments=false);
     void leaveCommunityAccount();
     void composeCommunityComment();

@@ -325,7 +325,7 @@ function decodeCommentCursor(raw, mode, target) {
   return [time, id];
 }
 
-export async function readComments(request, env, url, mode, rawTarget, withRating = false) {
+export async function readComments(request, env, url, mode, rawTarget, withRating = false, withTotal = false) {
   if (request.method !== "GET") {
     return json(request, {error: "Method not allowed"}, 405, false, {Allow: "GET"});
   }
@@ -361,15 +361,26 @@ export async function readComments(request, env, url, mode, rawTarget, withRatin
       WHERE k.app_id=s.app_id AND k.parent_comment_id=p.id AND k.status='visible')`;
   const voter = withRating ? ", c.user_id" : "";
   const score = withRating ? ", (SELECT r.score FROM ratings r WHERE r.app_id=s.app_id AND r.user_id=p.user_id AND r.score BETWEEN 1 AND 5) AS author_rating" : "";
+  // Count visible rows across the entire scope before applying the cursor.
+  // A separate aggregate CTE keeps the count a single SQL operation, not a
+  // repeated correlated count for every displayed comment.
+  const parentFilter = replies ? "c.parent_comment_id=s.root_id" : "c.parent_comment_id IS NULL";
+  const total = withTotal ? `, totals AS (
+      SELECT COUNT(*) AS total_count
+      FROM scope s JOIN comments c ON c.app_id=s.app_id
+      JOIN users u ON u.id=c.user_id AND u.status='active'
+      WHERE ${parentFilter} AND c.status='visible'
+    )` : "";
   const sql = `WITH scope AS (${scope}), page AS (
       SELECT c.id, c.body, c.created_at, u.display_name${voter}
       FROM scope s JOIN comments c ON c.app_id=s.app_id
       JOIN users u ON u.id=c.user_id AND u.status='active'
-      WHERE ${replies ? "c.parent_comment_id=s.root_id" : "c.parent_comment_id IS NULL"}
+      WHERE ${parentFilter}
         AND c.status='visible' ${boundary}
       ORDER BY c.created_at ${dir}, c.id ${dir} LIMIT ?
-    ) SELECT s.app_id, p.id, p.body, p.created_at, p.display_name, ${count} AS reply_count${score}
-      FROM scope s LEFT JOIN page p ON 1=1 ORDER BY p.created_at ${dir}, p.id ${dir}`;
+    )${total} SELECT s.app_id, p.id, p.body, p.created_at, p.display_name, ${count} AS reply_count${score}${withTotal ? ", totals.total_count" : ""}
+      FROM scope s LEFT JOIN page p ON 1=1${withTotal ? " CROSS JOIN totals" : ""}
+      ORDER BY p.created_at ${dir}, p.id ${dir}`;
   try {
     const result = await env.DB.prepare(sql).bind(target, ...(cursor ?? []), limit + 1).all();
     if (result.success !== true || !Array.isArray(result.results)) throw new Error();
@@ -384,10 +395,13 @@ export async function readComments(request, env, url, mode, rawTarget, withRatin
       ...(withRating && Number.isInteger(row.author_rating) && row.author_rating >= 1 && row.author_rating <= 5 && {author_rating: row.author_rating})
     }));
     const last = items.at(-1);
+    const totalCount = withTotal ? result.results[0].total_count : undefined;
+    if (withTotal && (!Number.isSafeInteger(totalCount) || totalCount < items.length)) throw new Error();
     const page = {
       ...(replies ? {root_id: target} : {app_id: target}),
       items,
-      next_cursor: rows.length > limit ? encodeCommentCursor(mode, target, last.created_at, last.id) : null
+      next_cursor: rows.length > limit ? encodeCommentCursor(mode, target, last.created_at, last.id) : null,
+      ...(withTotal && {total_count: totalCount})
     };
     if (new TextEncoder().encode(JSON.stringify(page)).length > COMMENT_RESPONSE_MAX) throw new Error();
     // No shared cache: moderation changes take effect without waiting for a TTL.

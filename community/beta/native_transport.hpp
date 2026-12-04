@@ -60,7 +60,7 @@ inline Target target(Route route,std::string_view id={},std::string_view page={}
     if(route==Route::rotateRecovery)return {std::string(p)+"me/recovery-codes","POST",true,false};
     const auto key=urlSegment(id);
     if(key.empty()||page.size()>512)return {};
-    std::string query="?limit=4";
+    std::string query="?limit=10";
     for(const char c:page)if(!((c>='a'&&c<='z')||(c>='A'&&c<='Z')||(c>='0'&&c<='9')||c=='_'||c=='-'))return {};
     if(!page.empty())query+="&cursor="+std::string(page);
     if(route==Route::comments)return {std::string(p)+"apps/"+key+"/comments"+query,"GET",true,false};
@@ -130,7 +130,7 @@ public:
         };
         const std::string url=std::string(config_.origin)+dest.path;
         curl_blob ca{const_cast<char*>(config_.caPem.data()),config_.caPem.size(),CURL_BLOB_NOCOPY};
-        Output output{&reply,&cancel,(op==Route::comments||op==Route::replies)?24576U:4096U};
+        Output output{&reply,&cancel,(op==Route::comments||op==Route::replies)?32768U:4096U};
 #define PSVA_BETA_OPT(option,value) do { reply.transport=curl_easy_setopt(curl,option,value); \
          if(reply.transport!=CURLE_OK){verified_=false;done();return false;} } while(0)
         PSVA_BETA_OPT(CURLOPT_URL,url.c_str());
@@ -164,7 +164,7 @@ public:
             if(!list){done();return false;}
         }
         if(op==Route::comments||op==Route::replies){
-            auto* next=curl_slist_append(list,"X-PSVA-Comment-Rating: 1");
+            auto* next=curl_slist_append(list,"X-PSVA-Comment-Rating: 2");
             if(!next){done();return false;} list=next;
         }
         if(dest.body){

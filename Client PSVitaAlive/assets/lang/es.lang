@@ -1135,3 +1135,6 @@ COMM_RECOVERY_LIMIT=Espera un minuto antes de generar otro grupo.
 COMM_RECOVERY_DONE=Listo
 COMM_COMMENT_NAV_HINT=→ Acciones   ↑ Comentarios   X Seleccionar
 KEYBOARD_PREVIEW_HINT=Desde la primera fila, pulsa ↑ para releer el texto. También puedes deslizar.
+COMM_UI_ACTIONS=Acciones
+COMM_UI_SELECT=Seleccionar
+COMM_UI_PAGE=Página

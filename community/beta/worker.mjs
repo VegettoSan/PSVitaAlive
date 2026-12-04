@@ -370,9 +370,9 @@ export function buildBeta({githubFetch=globalThis.fetch,passkeyLibrary}={}){
     const clean=new Request(dest), url=new URL(dest);
     const roots=/^\/v1\/apps\/([^/]+)\/comments$/.exec(url.pathname);
     const replies=/^\/v1\/comments\/([^/]+)\/replies$/.exec(url.pathname);
-    const ratings=request.headers.get("X-PSVA-Comment-Rating")==="1";
-    const r=ratings&&(roots||replies)
-     ?await readComments(clean,{DB:db},url,roots?"roots":"replies",(roots||replies)[1],true)
+    const version=request.headers.get("X-PSVA-Comment-Rating");
+    const r=(version==="1"||version==="2")&&(roots||replies)
+     ?await readComments(clean,{DB:db},url,roots?"roots":"replies",(roots||replies)[1],true,version==="2")
      :await publicReader.fetch(clean,{DB:db});
     const h=new Headers(r.headers);h.set("Cache-Control","no-store");
     return new Response(r.body,{status:r.status,headers:h});

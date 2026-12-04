@@ -1,24 +1,36 @@
 #pragma once
 #include <algorithm>
+#include <cstdint>
 #include <string>
 #include <vector>
 
 namespace psvitaalive::ui::community_cards {
-constexpr int top=190;
-constexpr int bottom=433;
+constexpr int top=194;
+constexpr int bottom=431;
 constexpr int viewport=bottom-top;
 constexpr int replyContext=64;
 inline int viewTop(bool replies){return top+(replies?replyContext:0);}
 inline int viewHeight(bool replies){return bottom-viewTop(replies);}
-constexpr int gap=10;
+constexpr int gap=9;
 constexpr int step=48;
-constexpr float authorScale=1.26f;
-constexpr float bodyScale=1.14f;
+constexpr float authorScale=1.14f;
+constexpr float bodyScale=1.045f;
 inline int linePitch(int percentage) {
-    return std::max(25,31*percentage/100);
+    return std::max(23,28*percentage/100);
 }
 inline int cardHeight(int nameLines,int bodyLines,int pitch) {
-    return 26+(std::max(1,nameLines)+std::max(1,bodyLines))*pitch;
+    return 22+(std::max(1,nameLines)+std::max(1,bodyLines))*pitch;
+}
+inline unsigned pageCount(uint32_t total,unsigned pageSize){
+    return pageSize?std::max(1u,total/pageSize+unsigned(total%pageSize!=0)):1u;
+}
+// Frame-rate independent-ish approach with bounded delta, constant settle
+// time and exact snap at the endpoint. Only used for button navigation.
+inline float animate(float value,int target,uint64_t frameUs){
+    const float dt=static_cast<float>(std::min<uint64_t>(frameUs,50000))*0.000001f;
+    const float gap=static_cast<float>(target)-value;
+    if(gap>-0.5f&&gap<0.5f)return static_cast<float>(target);
+    return value+gap*(dt/(dt+0.045f));
 }
 inline int limit(int value,int content,int visible=viewport) {
     return std::clamp(value,0,std::max(0,content-visible));

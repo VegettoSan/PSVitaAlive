@@ -1135,3 +1135,6 @@ COMM_RECOVERY_LIMIT=Wait a minute before generating another set.
 COMM_RECOVERY_DONE=Done
 COMM_COMMENT_NAV_HINT=→ Actions   ↑ Comments   X Select
 KEYBOARD_PREVIEW_HINT=From the top row, press ↑ to review the text. You can also swipe it.
+COMM_UI_ACTIONS=Actions
+COMM_UI_SELECT=Select
+COMM_UI_PAGE=Page

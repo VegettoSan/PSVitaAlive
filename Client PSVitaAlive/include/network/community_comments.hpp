@@ -8,8 +8,8 @@
 #include <utility>
 
 namespace psvitaalive {
-constexpr unsigned CommunityPageSize=4;
-constexpr size_t CommunityPageBytes=20*1024;
+constexpr unsigned CommunityPageSize=10;
+constexpr size_t CommunityPageBytes=32*1024;
 struct CommunityComment {
     std::string id, author, body;
     unsigned replies=0;
@@ -20,6 +20,8 @@ struct CommunityPage {
     std::array<CommunityComment,CommunityPageSize> items{};
     std::string next;
     unsigned size=0;
+    uint32_t total=0;
+    bool totalKnown=false;
     bool valid=false;
 };
 // Use a stable UTC day rather than guessing the console's timezone.
@@ -164,6 +166,10 @@ inline bool parseCommunityPage(std::string_view input,const std::string& target,
                 ++page.size;if(r.take(']'))break;
                 if(!r.take(','))return false;
             }
+        }else if(key=="total_count"){
+            uint64_t total=0;bit=8;
+            if(!r.number(total)||total>UINT32_MAX)return false;
+            page.total=static_cast<uint32_t>(total);page.totalKnown=true;
         }else if(key=="next_cursor"){
             bit=4;if(!r.nil()){
                 if(!r.string(page.next,2048)||page.next.empty())return false;
@@ -176,7 +182,8 @@ inline bool parseCommunityPage(std::string_view input,const std::string& target,
         if(r.take('}'))break;
         if(!r.take(','))return false;
     }
-    if(fields!=7||!r.end()||(page.size==0&&!page.next.empty()))return false;
+    if((fields&7u)!=7||!r.end()||(page.size==0&&!page.next.empty())||
+       (page.totalKnown&&page.total<page.size))return false;
     page.valid=true;out=std::move(page);return true;
 }
 }

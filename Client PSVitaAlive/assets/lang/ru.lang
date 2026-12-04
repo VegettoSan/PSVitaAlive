@@ -1092,3 +1092,6 @@ COMM_RECOVERY_LIMIT=Подождите минуту перед создание�
 COMM_RECOVERY_DONE=Готово
 COMM_COMMENT_NAV_HINT=→ Действия   ↑ Комментарии   X Выбрать
 KEYBOARD_PREVIEW_HINT=Нажмите ↑ в верхнем ряду, чтобы перечитать текст, или проведите пальцем.
+COMM_UI_ACTIONS=Действия
+COMM_UI_SELECT=Выбрать
+COMM_UI_PAGE=Стр.

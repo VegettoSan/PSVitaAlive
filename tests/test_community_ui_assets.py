@@ -49,8 +49,8 @@ print("Community vertical card and shoulder navigation wiring validated")
 # clips the list into the reply breadcrumb or repeats a selected-body preview.
 assert "card.authorLines" in screen and "card.bodyLines" in screen
 assert "communityBodyOffset_" not in src and "communityWrappedBody_" not in src
-assert "COMM_REPLY_TO" in screen and "COMM_REPLY_BACK" in screen and "communityRootSnippet_" in screen
-assert "vita2d_set_clip_rectangle(12,listTop,948,bottom)" in screen
+assert "COMM_REPLY_TO" in screen and "back();" in screen and "communityRootSnippet_" in screen
+assert "vita2d_set_clip_rectangle(15,listTop,945,bottom)" in screen
 assert "communityRootScroll_" in src and "moveCommunityCards" in src
 assert "CURLOPT_CAINFO_BLOB" in net and "CURLOPT_SSL_VERIFYHOST,2L" in net
 assert "CURLE_NOT_BUILT_IN" in net and "stageReady_" in net
@@ -121,30 +121,30 @@ assert 'if(submittingRoot&&community_.betaMessage()=="COMM_COMMENT_PUBLISHED")' 
 assert "community_.sendBetaComment(communityStageDraft_,communityReplyRoot_);" in src
 print("Vita comment posting keeps rendered cards until the new page is ready")
 
-assert '"savedata0:/psva-accounts-beta-v1.session"' in net
-assert "betaSession_.swap(stored);betaSessionPersisted_=true;betaRestoring_=true;" in net
+assert '"ux0:data/psvitaalive/psva-accounts-beta-v2.session"' in net
+assert "betaRestoring_=true;" in net and "readConsoleId" in net
 assert "const bool wasLinked=community_.betaLinked()" in account_tick
 assert "community_.loadBetaSession()" in account_tick
 assert "betaActivityReceived_.valid" in net and "betaRestoring_=false" in net
 assert "COMM_ACCOUNT_COMMENTS_PUBLISHED" in account_draw and "COMM_ACCOUNT_APPS_RATED" in account_draw
-print("Vita keeps the beta-session candidate in app savedata and checks it over authenticated HTTPS")
+print("Vita keeps the beta-session candidate encrypted in the store data directory and checks it over authenticated HTTPS")
 
 account_leave = src.split("void FullCatalogScreen::leaveCommunityAccount(){",1)[1].split("void FullCatalogScreen::composeCommunityComment",1)[0]
 assert "communityResumeComments_" in account_leave and "catalogView()[i].id==communityAppId_" in account_leave
 assert "communityCommentAction_=0" in account_leave
-assert "if(communityCommentAction_==0)composeCommunityComment();" in src
-assert 'if(communityBetaMode_&&x<323){communityCommentAction_=0;composeCommunityComment();}' in src
+assert "if(action==0&&communityBetaMode_)composeCommunityComment();" in src
+assert 'if(slot==0&&communityBetaMode_){communityCommentAction_=0;composeCommunityComment();}' in src
 assert '"COMM_COMMENT_WRITE_REPLY":"COMM_COMMENT_WRITE"' in src
 assert account_action.index("if(communityAccountConfirmRecovery_||communityAccountConfirmSignOut_)") < account_action.index("community_.rotateBetaRecovery()")
 assert "community_.clearBetaRecovery()" in account_leave and "COMM_RECOVERY_REPLACE_INFO" in account_draw
 print("Visible Vita compose and explicit one-time recovery-code confirmation are wired")
 
-assert 'sceAppUtilSaveDataDataSave(nullptr,&file,1,nullptr,nullptr)' in net
-assert 'readBetaSession(betaSessionFile,saved)==64&&saved==token' in net
-assert 'sceIoSync("savedata0:",0)' in net
-assert 'if(pressed&SCE_CTRL_RIGHT){communityCommentAction_=0;return;}' in src
+assert 'if(!sealed)' in net and 'readBetaSession(betaSessionFile,check)' in net
+assert 'recordEquals(check,record)' in net or 'check!=record' in net
+assert 'sceIoSync("ux0:",0)' in net
+assert 'if(pressed&SCE_CTRL_RIGHT){communityCommentAction_=first;return;}' in src
 assert 'if((pressed&SCE_CTRL_UP)&&haveCards)' in src
-assert 'if(row==communityRow_&&scroll==communityScroll_)communityCommentAction_=0;' in src
+assert 'if(row==communityRow_&&scroll==communityScroll_)communityCommentAction_=first;' in src
 assert 'if(!focus&&control.x==ctrl_cross_classic.x&&control.y==ctrl_cross_classic.y)' in src
 assert 'communityCommentDate(row.createdAt)' in src and '650-dateWidth' in src
 
@@ -154,3 +154,10 @@ assert "A::Newline" in keyboard and "multiline&&!confidential" in keyboard
 assert "previewOffset_=std::min(previewLimit_,previewOffset_+1)" in keyboard
 assert "community_cards::wrap" in keyboard and "vita2d_enable_clipping()" in keyboard
 assert "if(nextRow==communityRow_)return;" in src
+
+assert "if(prev||next)" in screen and "communityPreviousPages_" in modal
+assert "if(prev)arrow(" in screen and "if(next)arrow(" in screen
+assert "page.totalKnown?pageCount" in screen and "COMM_PAGE_NEXT" not in screen
+assert "communityRenderScroll_=animate" in screen and "if(communityTouchOnCards_&&communityTouch_)" in screen
+assert "const auto tray=lerpColorU(BG,SURFACE" in screen
+assert 'action(796,497,152,40,false,ctrl_circle_classic,"COMM_BACK","O")' in screen
