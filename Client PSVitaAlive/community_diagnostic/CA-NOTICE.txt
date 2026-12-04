@@ -1,0 +1,6 @@
+Mozilla CA certificate store converted to PEM by curl.
+Version dated 2026-12-03. Source: https://curl.se/ca/cacert-2026-12-03.pem
+SHA-256 published at https://curl.se/ca/cacert-2026-12-03.pem.sha256
+Original source information and license: https://curl.se/docs/caextract.html
+MPL 2.0: https://www.mozilla.org/MPL/2.0/
+Original unmodified PEM is included in this VPK. The converted bundle does not reproduce all Mozilla browser name constraints.
