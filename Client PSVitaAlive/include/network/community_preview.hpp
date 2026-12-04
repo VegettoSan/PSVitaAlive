@@ -35,10 +35,11 @@ public:
  void pollBetaLink();
  void cancelBetaLink();
  bool betaLogout();
- bool requestBetaComments(const std::string&,bool,const std::string&);
+ bool requestBetaComments(const std::string&,bool,const std::string&,bool keepPage=false);
  bool requestBetaStats();
  bool sendBetaComment(const std::string&,const std::string&);
  bool sendBetaRating(int);
+ bool betaCommentSending()const{return betaJob_==BetaJob::post||betaCommentRefresh_||betaMessage_=="COMM_COMMENT_REFRESH";}
  bool takeBetaPosted(){bool result=betaPosted_;betaPosted_=false;return result;}
  void clearComments();
  const CommunityPage& comments()const{return commentPage_;}
@@ -61,7 +62,7 @@ private:
  BetaJob betaJob_=BetaJob::none;
  beta_profile::Link betaLink_{},betaLinkReceived_{};
  uint64_t betaUntil_=0,betaPollAt_=0,betaSessionUntil_=0;
- bool betaBeginPending_=false,betaPosted_=false;
+ bool betaBeginPending_=false,betaPosted_=false,betaCommentRefresh_=false;
  std::string betaSession_,betaSessionReceived_,betaJobToken_,betaJobSecret_,betaPayload_,betaMessage_;
  unsigned betaSecondsReceived_=0;
  CommunityStats betaStats_;

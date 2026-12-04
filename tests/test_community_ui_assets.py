@@ -110,3 +110,13 @@ assert "scale=6" in account_draw and "(n+8)*scale" in account_draw
 assert 62+(352-(49+8)*6)//2+(49+8)*6 <= 414  # QR v8 fits including the quiet zone.
 assert "COMM_ACCOUNT_WAIT_WEB" in account_draw and "if(waiting)progress(" in account_draw
 print("Account QR changes only with the public display code")
+
+# Publishing reuses the existing page until a successful replacement arrives.
+beta_read = net.split("bool CommunityPreview::requestBetaComments(",1)[1].split("bool CommunityPreview::requestBetaStats",1)[0]
+assert "if(!keepPage)commentPage_={};" in beta_read
+assert 'if(!keepPage)commentStatus_="COMM_STATUS_LOADING";' in beta_read
+assert 'if(betaCommentRefresh_)betaMessage_=loaded?"COMM_COMMENT_PUBLISHED":"COMM_COMMENT_REFRESH_FAILED";' in net
+assert "requestBetaComments(replies?communityReplyRoot_:communityAppId_,replies,communityCursor_,keepPage)" in src
+assert 'if(submittingRoot&&community_.betaMessage()=="COMM_COMMENT_PUBLISHED")' in src
+assert "community_.sendBetaComment(communityStageDraft_,communityReplyRoot_);" in src
+print("Vita comment posting keeps rendered cards until the new page is ready")

@@ -1067,3 +1067,7 @@ COMM_ACCOUNT_CANCEL=Annulla
 COMM_ACCOUNT_CONFIRM_SIGN_OUT=Sì, esci
 COMM_ACCOUNT_NEW_CODE=Ottieni un nuovo codice
 COMM_ACCOUNT_MANAGE=Gestisci questa Vita da Account nel catalogo.
+COMM_COMMENT_SENDING=Invio del commento…
+COMM_COMMENT_REFRESH=Commento inviato. Aggiornamento dell’elenco…
+COMM_COMMENT_PUBLISHED=Commento pubblicato.
+COMM_COMMENT_REFRESH_FAILED=Commento inviato. Aggiorna per vederlo.

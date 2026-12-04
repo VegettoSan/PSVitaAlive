@@ -1067,3 +1067,7 @@ COMM_ACCOUNT_CANCEL=Abbrechen
 COMM_ACCOUNT_CONFIRM_SIGN_OUT=Ja, abmelden
 COMM_ACCOUNT_NEW_CODE=Neuen Code anfordern
 COMM_ACCOUNT_MANAGE=Verwalte diese Vita über Konto im Katalog.
+COMM_COMMENT_SENDING=Kommentar wird gesendet…
+COMM_COMMENT_REFRESH=Kommentar gesendet. Liste wird aktualisiert…
+COMM_COMMENT_PUBLISHED=Kommentar veröffentlicht.
+COMM_COMMENT_REFRESH_FAILED=Kommentar gesendet. Aktualisiere die Liste.

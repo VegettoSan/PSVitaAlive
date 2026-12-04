@@ -172,6 +172,7 @@ void CommunityPreview::clearComments(){
  if(thread_>=0&&(betaJob_==BetaJob::start||betaJob_==BetaJob::exchange||betaJob_==BetaJob::stats))cancel_.store(true);
  stageReady_=false;stageSent_=false;stageStatus_.clear();stageStats_={};
  commentPage_={};commentStatus_.clear();
+ if(betaMessage_=="COMM_COMMENT_REFRESH")betaMessage_="COMM_BETA_SAVED";
 }
 void CommunityPreview::shutdown(){cancel_.store(true);if(thread_>=0){sceKernelWaitThreadEnd(thread_,nullptr,nullptr);sceKernelDeleteThread(thread_);thread_=-1;}clearStageCode(stageCode_);stagePayload_.clear();resetBetaLink();beta_profile::clear(betaSession_);beta_profile::clear(betaSessionReceived_);beta_profile::clear(betaJobToken_);beta_profile::clear(betaJobSecret_);beta_profile::clear(betaLinkReceived_.secret);beta_profile::clear(betaPayload_);}
 bool CommunityPreview::accountBetaAvailable(){
@@ -219,11 +220,17 @@ bool CommunityPreview::betaLogout(){
  if(started)betaMessage_="COMM_ACCOUNT_SIGNING_OUT";
  return started;
 }
-bool CommunityPreview::requestBetaComments(const std::string& target,bool replies,const std::string& cursor){
+bool CommunityPreview::requestBetaComments(const std::string& target,bool replies,const std::string& cursor,bool keepPage){
  if(!betaLinked()||thread_>=0||!comment_detail::routeId(target)||(!replies&&target!=wanted_)||cursor.size()>512)return false;
- commentTarget_=target;commentCursor_=cursor;commentReplies_=replies;commentPage_={};
- if(!launchBeta(replies?BetaJob::replies:BetaJob::comments))return false;
- commentStatus_="COMM_STATUS_LOADING";return true;
+ commentTarget_=target;commentCursor_=cursor;commentReplies_=replies;
+ if(!keepPage)commentPage_={};
+ if(!launchBeta(replies?BetaJob::replies:BetaJob::comments)){
+  if(keepPage)betaMessage_="COMM_COMMENT_REFRESH_FAILED";
+  return false;
+ }
+ betaCommentRefresh_=keepPage;
+ if(!keepPage)commentStatus_="COMM_STATUS_LOADING";
+ return true;
 }
 bool CommunityPreview::requestBetaStats(){
  return betaLinked()&&thread_<0&&launchBeta(BetaJob::stats);
@@ -244,7 +251,7 @@ bool CommunityPreview::sendBetaComment(const std::string& draft,const std::strin
   uuid+=hex[random[i]>>4];uuid+=hex[random[i]&15];
  }
  payload.pop_back();payload+=",\"request_id\":\""+uuid+"\",\"parent_id\":"+(parent.empty()?"null":"\""+parent+"\"")+"}";
- betaPayload_=std::move(payload);betaMessage_="COMM_STAGE_SENDING";
+ betaPayload_=std::move(payload);betaMessage_="COMM_COMMENT_SENDING";
  return launchBeta(BetaJob::post);
 }
 bool CommunityPreview::sendBetaRating(int score){
@@ -309,17 +316,27 @@ void CommunityPreview::finishBeta(uint64_t now,bool good){
     beta_profile::clear(betaSession_);resetBetaLink();betaStats_={};betaMessage_="COMM_BETA_SIGNED_OUT";
    }else betaMessage_="COMM_ACCOUNT_SIGN_OUT_ERROR";
   }else if(betaJob_==BetaJob::comments||betaJob_==BetaJob::replies){
-   if(receivedPage_.valid)commentPage_=std::move(receivedPage_);
-   commentStatus_=commentPage_.valid?"COMM_PAGE_LIVE":"COMM_PAGE_ERROR";
+   const bool loaded=receivedPage_.valid;
+   if(loaded)commentPage_=std::move(receivedPage_);
+   commentStatus_=loaded?"COMM_PAGE_LIVE":"COMM_PAGE_ERROR";
+   if(betaCommentRefresh_)betaMessage_=loaded?"COMM_COMMENT_PUBLISHED":"COMM_COMMENT_REFRESH_FAILED";
   }else if(betaJob_==BetaJob::stats){
    if(received_.valid)betaStats_=received_;
   }else if(betaJob_==BetaJob::post||betaJob_==BetaJob::vote){
    const bool sent=(http_==201||http_==200)&&code_==CURLE_OK;
-   betaPosted_=sent;betaMessage_=sent?"COMM_BETA_SAVED":"COMM_BETA_ERROR";
+   betaPosted_=sent;
+   betaMessage_=betaJob_==BetaJob::post
+    ?(sent?"COMM_COMMENT_REFRESH":"COMM_STAGE_SEND_ERROR")
+    :(sent?"COMM_BETA_SAVED":"COMM_BETA_ERROR");
   }
  }else if(betaJob_==BetaJob::signout){
   betaMessage_="COMM_ACCOUNT_SIGN_OUT_ERROR";
+ }else if(betaJob_==BetaJob::post){
+  betaMessage_="COMM_STAGE_SEND_ERROR";
+ }else if(betaCommentRefresh_){
+  betaMessage_="COMM_COMMENT_REFRESH_FAILED";
  }
+ betaCommentRefresh_=false;
  beta_profile::clear(betaSessionReceived_);beta_profile::clear(betaLinkReceived_.secret);
  beta_profile::clear(betaJobToken_);beta_profile::clear(betaJobSecret_);beta_profile::clear(betaPayload_);
  betaLinkReceived_={};betaSecondsReceived_=0;betaJob_=BetaJob::none;

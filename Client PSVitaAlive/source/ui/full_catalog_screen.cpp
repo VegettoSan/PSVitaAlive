@@ -10779,17 +10779,28 @@ void FullCatalogScreen::tickCommunity(){
     if(communityVisible_&&id!=communityAppId_)closeCommunity();
     if(!selected)communityHeaderFocus_=false;
     const bool allowed=selected&&!queueProtected_&&!queueVisible_&&!installProgressActive_&&!catalogLoading_&&!selfUpdateBusy_.load()&&!isTransitioning();
+    const bool submittingRoot=communityVisible_&&communityBetaMode_&&!communityRatings_&&
+        communityReplyRoot_.empty()&&community_.betaCommentSending();
     community_.tick(id,allowed);
     if(communityVisible_&&communityBetaMode_){
         if(!allowed)return;
+        if(submittingRoot&&community_.betaMessage()=="COMM_COMMENT_PUBLISHED")
+            communityRow_=communityScroll_=0;
         community_.pollBetaLink();
         if(community_.takeBetaPosted()){
-            reloadCommunityPage("");
+            if(community_.betaMessage()=="COMM_COMMENT_REFRESH"){
+                communityStageDraft_.clear();
+                communityCursor_.clear();
+                communityPageRequested_=false;
+                communityStageStatsRequested_=false;
+            }else if(!community_.betaCommentSending())reloadCommunityPage("");
         }
         if(community_.betaLinked()&&!community_.busy()){
             if(!communityRatings_&&!communityPageRequested_){
                 const bool replies=!communityReplyRoot_.empty();
-                communityPageRequested_=community_.requestBetaComments(replies?communityReplyRoot_:communityAppId_,replies,communityCursor_);
+                const bool keepPage=community_.betaMessage()=="COMM_COMMENT_REFRESH";
+                communityPageRequested_=community_.requestBetaComments(replies?communityReplyRoot_:communityAppId_,replies,communityCursor_,keepPage);
+                if(keepPage&&!communityPageRequested_)communityPageRequested_=true; // No automatic retry after a posted comment.
             }else if(!communityStageStatsRequested_){
                 communityStageStatsRequested_=community_.requestBetaStats();
             }
@@ -10830,6 +10841,10 @@ void FullCatalogScreen::handleCommunityInput(uint32_t pressed){
         }else if(pressed&SCE_CTRL_LEFT)communityAccountChoice_=0;
         else if((pressed&SCE_CTRL_RIGHT)&&community_.betaLinked())communityAccountChoice_=1;
         else if(pressed&SCE_CTRL_CROSS)selectCommunityAccountAction(communityAccountChoice_);
+        return;
+    }
+    if(communityBetaMode_&&community_.betaCommentSending()){
+        if(pressed&SCE_CTRL_CIRCLE)closeCommunity();
         return;
     }
     if(pressed&SCE_CTRL_CIRCLE){
@@ -10932,6 +10947,7 @@ void FullCatalogScreen::handleCommunityTouch(const SceTouchData& td){
             selectCommunityAccountAction(community_.betaLinked()&&x>=480?1:0);
         return;
     }
+    if(communityBetaMode_&&community_.betaCommentSending())return;
     if(communityBetaMode_&&!community_.betaLinked()){
         if(y>=438&&y<490)community_.beginBetaLink();
         return;
@@ -11173,7 +11189,8 @@ void FullCatalogScreen::drawCommunity(){
         const char* mode=communityLocalComments_?"COMM_PAGE_FIXTURE":communityReplyRoot_.empty()?"COMM_PAGE_LIVE":"COMM_PAGE_REPLIES";
         if(communityBetaMode_){
             const auto& status=community_.betaMessage();
-            text(20,511,920,TEXT,.82f,::psvitaalive::L(status.empty()?"COMM_BETA_TITLE":status.c_str()));
+            text(20,511,920,community_.betaCommentSending()?ACCENT:TEXT,.95f,
+                ::psvitaalive::L(status.empty()?"COMM_BETA_TITLE":status.c_str()));
         }else if(communityStageMode_){
             const auto& status=community_.stageStatus();
             const char* info=!status.empty()?status.c_str():!communityStageNotice_.empty()?communityStageNotice_.c_str():"COMM_STAGE_LABEL";
@@ -15414,7 +15431,7 @@ void FullCatalogScreen::draw(){
             } else if(accepted && target==6 && communityVisible_ && communityBetaMode_
                       && !communityRatings_ && !queueProtected_ && !queueVisible_ && !installProgressActive_) {
                 communityStageDraft_=result;
-                if(community_.sendBetaComment(communityStageDraft_,communityReplyRoot_))communityStageDraft_.clear();
+                community_.sendBetaComment(communityStageDraft_,communityReplyRoot_);
             } else if(target==5) {
                 if(accepted && communityVisible_ && communityStageMode_ && !communityRatings_
                    && !queueProtected_ && !installProgressActive_ && !queueVisible_){
