@@ -39,11 +39,15 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
       - name: Validate schema and synchronization
         run: |
           python community/tests/test_schema.py
           python community/tests/test_sync_catalog.py
           python community/scripts/sync_catalog.py
+          node --test community/tests/test_worker.mjs
       - name: Remote read-only preview
         if: github.event_name == 'workflow_dispatch' && inputs.mode == 'remote-preview'
         env:

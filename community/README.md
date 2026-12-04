@@ -11,7 +11,7 @@ Referencia aprobada: [diseño V3 y plan técnico](../docs/COMMUNITY_SYSTEM_DESIG
 - /v1/health 0.0.1 devuelve online/connected, confirmado por captura del navegador del mantenedor.
 - La consulta inicial a sqlite_master mostró únicamente _cf_KV (interna; no tocar).
 - HTTPS validado en navegador según la prueba del mantenedor; TLS seguro en Vita sigue pendiente.
-- src/worker.js conserva una copia de referencia del código entregado al mantenedor; no se ha descargado el código efectivamente desplegado ni se ha desplegado nada desde GitHub.
+- src/worker.js versiona el Worker; la versión 0.0.1 fue desplegada manualmente, 0.0.2 pendiente de desplegar. No hay despliegue automático del Worker.
 
 ## Aplicar esquema inicial
 
@@ -39,7 +39,7 @@ Sin filas significa que no se detectan violaciones referenciales. Confirmar estr
 
 ## Contrato y decisiones iniciales (pendientes de validación D1)
 
-- Solo Homebrew en fase inicial; apps contiene referencias oficiales id, Title ID y revisión de catálogo, nunca metadatos editables duplicados. Marcar retiro con active=0; no borrar historial ni reutilizar IDs. Sincronización y normalización aún no implementadas.
+- Solo Homebrew en fase inicial; apps contiene referencias oficiales id, Title ID y revisión de catálogo, nunca metadatos editables duplicados. Marcar retiro con active=0; no borrar historial ni reutilizar IDs. Sincronización inicial validada; política de bajas pendiente.
 - Timestamps Unix UTC en segundos. IDs internos opacos, generados/validados en servidor. El servidor debe establecer timestamps, roles y estado, nunca aceptar esos campos del cliente.
 - Ratings: clave compuesta usuario/app y puntuación entera 1–5. Promedio y total se derivan del histograma, sin promedio si no hay votos.
 - app_stats es caché de agregados: no se actualiza automáticamente por el esquema. El backend debe crear filas al registrar apps y mantener agregados transaccionalmente con D1 batch, o reconciliar desde la fuente; probar concurrencia y evitar contar duplicados. app_completed/update_completed incrementan el contador de descargas de app, update_completed también su subconjunto. Web clicks, solicitudes, game/data, instalación y handoff separados. BGDL no cuenta como descarga completa sin evidencia.
@@ -47,13 +47,13 @@ Sin filas significa que no se detectan violaciones referenciales. Confirmar estr
 - users: identidad de proveedor + subject únicos. sessions: solo hash SHA-256 de token aleatorio (hex de 64 caracteres validado por servidor), no token en claro. No se almacenan contraseñas, emails ni tokens OAuth. Autorización, revocación, vinculación de dispositivo, política de eliminación/anonimización y permisos aún no implementados. No crear administradores con SQL de demostración.
 - Respuestas directas: `comments.parent_comment_id` NULL para comentario principal, ID de raíz visible de la misma app para respuesta. No anidar, no mover relaciones. Los triggers protegen las inserciones y cambios de identidad; el backend también valida app, estado y permisos, usa INSERT explícito (no REPLACE) y consultas preparadas. Lectura paginada de raíces y respuestas bajo demanda. Ver reglas de visibilidad, contadores y UI en el diseño V3, §6.2.
 - comments: 500 caracteres como límite inicial; texto plano. Reporte único por usuario/comentario. Moderación mantiene auditoría; backend valida privilegios, estado y transición. Sin borrados en cascada; eliminación/retención debe diseñarse explícitamente antes de abrir cuentas reales.
-- Las tablas no son una API. No habilitar escrituras públicas hasta tener validación de IDs, autorización, rate limits, protección antispam, TLS seguro, política de privacidad y pruebas. El Worker 0.0.1 permanece health-only.
-- No se ha aplicado SQL en Cloudflare desde el repositorio. No hay despliegue automático, configuración Wrangler con identificadores inventados, ni secretos. El esquema es una base propuesta, no un contrato final de autenticación.
+- Las tablas no son una API. No habilitar escrituras públicas hasta tener validación de IDs, autorización, rate limits, protección antispam, TLS seguro, política de privacidad y pruebas. El Worker 0.0.2 se prepara para lectura pública de estadísticas; el despliegue se valida manualmente.
+- Las migraciones se aplicaron manualmente y la sincronización inicial por GitHub Actions; no repetir ALTER TABLE. No hay despliegue automático, configuración Wrangler con identificadores inventados, ni secretos. El esquema es una base propuesta, no un contrato final de autenticación.
 - Prueba local reproducible (SQLite con foreign_keys=ON): python3 community/tests/test_schema.py. No sustituye prueba de D1 ni de hardware.
 
 ## Estado de migraciones y sincronización (2026-12-04)
 
-El mantenedor confirmó aplicación manual de 0001/0002 en D1 dev: 9 tablas, 11 índices propios, 2 triggers y foreign_key_check sin errores. No repetir ALTER TABLE ni aplicar migraciones Wrangler sin conciliar historial. La conexión remota del sincronizador todavía debe verificarse.
+El mantenedor confirmó aplicación manual de 0001/0002 en D1 dev: 9 tablas, 11 índices propios, 2 triggers y foreign_key_check sin errores. No repetir ALTER TABLE ni aplicar migraciones Wrangler sin conciliar historial. Remote-preview #47283719461 y apply #47283894269 completaron correctamente; se verificaron 1.476 referencias y estadísticas para todas las activas. El mantenedor confirmó la comprobación SQL y creación de COMMUNITY_SYNC_ENABLED=true; queda observar la primera ejecución disparada por publicación real (no se ha comprobado por API la variable).
 
 ### Sincronización de referencias del catálogo
 
@@ -79,3 +79,15 @@ Esperar missing_stats=0 y FK sin filas; comparar active con snapshot (si existen
 ### Compatibilidad con identificadores históricos
 
 La primera CI detectó dos Title IDs con espacios existentes en el catálogo oficial: `crow-country` (`Crow Country`) y `red-space-vita` (`REDVITASS `, espacio final). Se preserva exactamente el valor fuente (incluyendo mayúsculas y espacios) y se advierte en el preview; la unicidad y conflictos se comparan con ASCII NOCASE, sin recortar ni renombrar IDs. Se rechazan valores vacíos/solo espacios, controles y Title IDs no ASCII. Auditar el catálogo original por separado si procede; el sincronizador no cambia sus datos ni presupone que estos IDs sean válidos para instalar. Prueba de regresión específica incluida.
+
+## API de estadísticas 0.0.2 (piloto de lectura)
+
+- GET /v1/health conserva el contrato previo; versión 0.0.2.
+- GET /v1/apps/{id}/stats devuelve una referencia activa con estadísticas (id codificado como segmento URL).
+- GET /v1/apps/stats?id=vitashell&id=vitaforge devuelve {apps:[...],missing_ids:[...]}; máximo 25 parámetros id, deduplicados, orden de solicitud, una consulta parametrizada. Sin listado ilimitado ni carga global.
+- Campos: id, downloads_completed, web_download_clicks, download_requests, update_downloads, game_data_downloads, installations_completed, comments_count, ratings_count, average_rating (null sin votos, promedio ponderado redondeado a dos decimales), rating_histogram (índices 0..4 equivalen a 1..5 estrellas), updated_at (Unix UTC). Cero real no equivale a falta de datos. 400 inválido, 404 desconocido/no disponible, 405 método, 503 D1 indisponible, sin detalles internos. La consulta une apps activas y app_stats; no expone usuarios ni eventos individuales.
+- Cache-Control público max-age=60 solo para estadísticas exitosas; cliente deberá aprovechar TTL y evitar consultas por tarjeta. No se presume caché de edge habilitada; evaluar métricas y protección de tasa antes de integración pública. CORS lectura para https://vegettosan.github.io únicamente, sin credenciales; no es autenticación ni limita clientes no navegador. No abrir otros orígenes sin revisión.
+- D1 Free tiene límites diarios y Workers Free 100k peticiones/día (ver docs oficiales); cuota compartida y agotamiento provoca indisponibilidad. No activar plan de pago. El cliente debe funcionar sin comunidad.
+- No se permite POST ni se ha habilitado telemetría. Pendiente siguiente fase: registro atómico e idempotente de eventos, pruebas contra abuso y cuotas, privacidad y TLS en Vita. No simular datos reales. Las referencias ausentes del catálogo siguen en revisión, no habilitar escritura hasta resolver política de retiro.
+- Despliegue manual: abrir Worker existente, Edit code, reemplazar por el contenido completo de src/worker.js, Deploy, conservar binding DB y dominio. Verificar health, stats de vitashell y lote vitashell/vitaforge; si falla, revisar o restaurar versión anterior en Deployments. Sin migraciones nuevas ni cambios cliente/web.
+- Prueba Node 22: node --test community/tests/test_worker.mjs. Usa D1 simulado; no reemplaza pruebas remotas. CI de sincronización ejecuta también estas pruebas antes de acceder a D1.
