@@ -24,18 +24,6 @@
       "title_id": "VTRP00001",
       "sha256": "fad470c9d06a52f0efbec1bc0f463b099cdc30b871d08a14db5b09ab1369360c",
       "md5": "05543cd109e15263499130f76006fbc0"
-    },
-    "nfsse": {
-      "version": "1.6.1",
-      "source_url": "https://github.com/Buyukcaglar/NFSSE/releases/download/v1.6.1/NFSSE-v1.6.0-PSVita-nodata.vpk",
-      "archive_identifier": "psvitaalive-nfsse",
-      "filename": "nfsse v1.6.1.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-04T08:45:52+00:00",
-      "size_bytes": 3932478,
-      "title_id": "NFSSE0001",
-      "sha256": "63778321d7a8298b04b21553f23d2a6fac9fd858309a02925933a28be047d641",
-      "md5": "b696bad56b06c1ebc587f91de49f6173"
     }
   },
   "superseded": {
