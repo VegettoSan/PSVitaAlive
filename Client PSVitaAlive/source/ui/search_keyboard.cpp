@@ -351,7 +351,7 @@ void SearchKeyboard::update() {
     if (pressed & SCE_CTRL_CIRCLE) { finish(false, now); return; }
     if (pressed & SCE_CTRL_START) { finish(true, now); return; }
     if (pressed & SCE_CTRL_CROSS) {
-        if(previewFocused_)previewFocused_=false;
+        if(previewFocused_){previewFocused_=false;previewOffset_=0;}
         else activate(focused_, now);
     }
     if (closing_) return;
