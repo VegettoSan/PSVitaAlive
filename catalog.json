@@ -1,5 +1,46 @@
 [
   {
+    "id": "resident-evil-4-definitive-edition",
+    "tid": "RE4GC0001",
+    "n": "Resident Evil 4 - Definitive Edition",
+    "d": "Resident Evil 4 Port",
+    "ld": "Resident Evil 4 Port",
+    "aids": [
+      "mgdldev-droid"
+    ],
+    "cid": "ports",
+    "sids": [
+      "action",
+      "adventure",
+      "shooter",
+      "strategy",
+      "horror"
+    ],
+    "v": "1.0",
+    "vd": "2026-12-04",
+    "req": "- PS Vita / PS TV with HENkaku or Ensō (firmware 3.60 to 3.74).\n  - In Settings > HENkaku: \"Enable unsafe homebrew\" set to ON.\n  - VitaShell.\n  - Free space on ux0: approximately 7 GB during installation (the 3.4 GB VPK + the 3.4 GB installed game). Once installation is complete, delete the VPK; the game will then occupy 3.4 GB.\n  - Recommended: ur0:data/libshacccg.suprx (see \"libshacccg\" below).",
+    "sz": 3435973837,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK + Game Files",
+        "u": "https://archive.org/download/re4-psvita/re4-v1.0.2.vpk",
+        "sz": 3435973837,
+        "rec": true
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/mgdldev-droid/RE4-PSVITA"
+      }
+    ],
+    "ic": "https://archive.org/download/re4-psvita/icon0.png",
+    "ss": [
+      "https://archive.org/download/re4-psvita/shot0.png"
+    ]
+  },
+  {
     "id": "vitaforge",
     "tid": "VITAFORGE",
     "n": "VitaForge",
