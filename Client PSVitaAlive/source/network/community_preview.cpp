@@ -13,10 +13,10 @@ bool CommunityPreview::start(bool sending){
  if(thread_>=0||wanted_.empty()||wanted_.size()>128)return false;
  active_=wanted_;sending_=sending;done_.store(false);cancel_.store(false);received_={};http_=code_=0;
  thread_=sceKernelCreateThread("PSVACommunity",entry,0x10000100,128*1024,0,0,nullptr);
- if(thread_<0){status_="Worker unavailable";return false;}
+ if(thread_<0){status_="COMM_STATUS_WORKER";return false;}
  CommunityPreview* self=this;
- if(sceKernelStartThread(thread_,sizeof(self),&self)<0){sceKernelDeleteThread(thread_);thread_=-1;status_="Worker unavailable";return false;}
- status_=sending?"Sending test...":"Loading...";return true;
+ if(sceKernelStartThread(thread_,sizeof(self),&self)<0){sceKernelDeleteThread(thread_);thread_=-1;status_="COMM_STATUS_WORKER";return false;}
+ status_=sending?"COMM_STATUS_SENDING":"COMM_STATUS_LOADING";return true;
 }
 int CommunityPreview::entry(SceSize,void* arg){auto* self=*static_cast<CommunityPreview**>(arg);self->run();self->done_.store(true,std::memory_order_release);return 0;}
 void CommunityPreview::run(){
@@ -59,9 +59,9 @@ void CommunityPreview::tick(const std::string& id,bool allowed){
  if(thread_>=0&&done_.load(std::memory_order_acquire)){
   sceKernelWaitThreadEnd(thread_,nullptr,nullptr);sceKernelDeleteThread(thread_);thread_=-1;
   if(active_==wanted_&&!cancel_.load()){
-   if(sending_)status_=code_==0&&http_==405?"POST test: 405 expected (no write)":"POST test failed";
-   else{visible_=received_;status_=visible_.valid?"Live statistics":http_==404?"Not in community":"Unavailable";}
-   diagnostics::log("[Community] "+active_+" "+(sending_?"POST":"GET")+" curl="+std::to_string(code_)+" HTTP="+std::to_string(http_)+" parsed="+std::to_string(visible_.valid));
+   if(sending_)status_=code_==0&&http_==405?"COMM_STATUS_POST_OK":code_==CURLE_SSL_CONNECT_ERROR?"COMM_STATUS_TLS":"COMM_STATUS_POST_FAIL";
+   else{visible_=received_;status_=visible_.valid?"COMM_STATUS_LIVE":http_==404?"COMM_STATUS_MISSING":code_==CURLE_SSL_CONNECT_ERROR?"COMM_STATUS_TLS":"COMM_STATUS_UNAVAILABLE";}
+   diagnostics::log("[Community] "+active_+" "+(sending_?"POST":"GET")+" curl="+std::to_string(code_)+" HTTP="+std::to_string(http_)+(sending_?std::string(" expected405=")+std::to_string(code_==0&&http_==405):std::string(" parsed=")+std::to_string(received_.valid)));
   }else if(active_==wanted_&&!sending_){attempted_=false;due_=now+650000;}
   sending_=false;active_.clear();received_={};
  }

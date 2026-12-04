@@ -1024,6 +1024,7 @@ SPACE_WARN_MISSING=Debes liberar
 SPACE_WARN_FINAL=Espacio final estimado
 SPACE_WARN_SHORT=Espacio insuficiente. Para instalar se necesita aproximadamente el doble.
 
+# Community preview
 COMM_DOWNLOADS=Descargas
 COMM_RATINGS=Valoraciones
 COMM_COMMENTS=Comentarios
@@ -1035,3 +1036,17 @@ COMM_DRAFT=Escribir borrador de prueba
 COMM_LOCAL_RATING=Valoración local de prueba
 COMM_TEST_POST=Enviar POST de prueba
 COMM_REFRESH=Actualizar estadísticas
+COMM_VOTES=votos
+COMM_BACK=Atrás
+COMM_HINT_NAV=D-Pad: Navegar   X: Elegir   O: Atrás
+COMM_DETAIL_HINT=START: Zonas   ← Lista   ↑ Comunidad   X: Acción   O: Atrás
+COMM_HEADER_HINT=← → Pestañas   X: Abrir   ↓ Salir   O: Atrás
+COMM_STATUS_WORKER=Hilo no disponible
+COMM_STATUS_LOADING=Cargando...
+COMM_STATUS_SENDING=Enviando prueba...
+COMM_STATUS_POST_OK=POST: 405 esperado (sin escritura)
+COMM_STATUS_POST_FAIL=Falló el POST de prueba
+COMM_STATUS_LIVE=Estadísticas en directo
+COMM_STATUS_MISSING=No está en Comunidad
+COMM_STATUS_UNAVAILABLE=Estadísticas no disponibles
+COMM_STATUS_TLS=Falló la conexión; reintenta

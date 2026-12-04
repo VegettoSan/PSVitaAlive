@@ -1024,6 +1024,7 @@ SPACE_WARN_MISSING=Space to free
 SPACE_WARN_FINAL=Estimated final space
 SPACE_WARN_SHORT=Insufficient space. Installation needs about twice the download size.
 
+# Community preview
 COMM_DOWNLOADS=Downloads
 COMM_RATINGS=Ratings
 COMM_COMMENTS=Comments
@@ -1035,3 +1036,17 @@ COMM_DRAFT=Write a test draft
 COMM_LOCAL_RATING=Draft rating only
 COMM_TEST_POST=Send test POST
 COMM_REFRESH=Refresh statistics
+COMM_VOTES=votes
+COMM_BACK=Back
+COMM_HINT_NAV=D-Pad: Navigate   X: Select   O: Back
+COMM_DETAIL_HINT=START: Zones   ← List   ↑ Community   X: Action   O: Back
+COMM_HEADER_HINT=← → Tabs   X: Open   ↓ Exit   O: Back
+COMM_STATUS_WORKER=Worker unavailable
+COMM_STATUS_LOADING=Loading...
+COMM_STATUS_SENDING=Sending test...
+COMM_STATUS_POST_OK=POST test: 405 expected (no write)
+COMM_STATUS_POST_FAIL=POST test failed
+COMM_STATUS_LIVE=Live statistics
+COMM_STATUS_MISSING=Not in community
+COMM_STATUS_UNAVAILABLE=Statistics unavailable
+COMM_STATUS_TLS=Connection failed; try again

@@ -635,9 +635,9 @@ private:
     void drawCatalogPanel(int x, int y, int width, int height, bool splitMode);
     void drawDetailPanel(int x, int y, int width, int height);
     ::psvitaalive::CommunityPreview community_;
-    bool communityVisible_=false,communityRatings_=false,communityHeaderFocus_=false,communityTouch_=false;
+    bool communityVisible_=false,communityRatings_=false,communityHeaderFocus_=false,communityTouch_=false,communityTouchMoved_=false;
     int communityFocus_=0,communityStars_=5,communityTouchX_=0,communityTouchY_=0;
-    std::string communityDraft_,communityName_,communityAppId_;
+    std::string communityDraft_,communityName_,communityAppId_,communityIcon_;
     void openCommunity(bool ratings);
     void closeCommunity();
     void tickCommunity();

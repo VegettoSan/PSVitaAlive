@@ -8625,6 +8625,14 @@ void FullCatalogScreen::prepareVisibleTextures(){
         if(!path.empty())keep.insert(path);
     };
 
+    // Community is a full-screen surface. Keep the existing app LRU, but
+    // admit only its icon; don't start screenshots behind the overlay.
+    if(communityVisible_){
+        markKeep(communityIcon_,"app");
+        imageCache_->cancelQueuedExcept(keep);
+        if(!communityIcon_.empty())prepareImageTexture(communityIcon_,"app");
+        return;
+    }
     // At most one new GPU texture decode per frame (avoids hitch + free/load storms).
     constexpr int kLoadsPerFrame = 1;
     // UI-first scheduling: do not enqueue missing network images while animated scroll is still moving.
@@ -10552,13 +10560,16 @@ void FullCatalogScreen::openCommunity(bool ratings){
     if(queueProtected_||queueVisible_||installProgressActive_||catalogLoading_||selfUpdateBusy_.load())return;
     const int i=selectedIndex();if(i<0||state_.catalog!=CatalogType::Homebrew)return;
     communityVisible_=true;communityRatings_=ratings;communityFocus_=0;communityStars_=5;
-    communityName_=catalogView()[i].name;communityAppId_=catalogView()[i].id;communityDraft_.clear();
-    communityTouch_=false;touchDown_=false;communityHeaderFocus_=false;
+    communityName_=catalogView()[i].name;communityAppId_=catalogView()[i].id;
+    communityIcon_=catalogView()[i].icon.empty()?catalogView()[i].cover:catalogView()[i].icon;
+    communityDraft_.clear();
+    communityTouch_=communityTouchMoved_=false;touchDown_=false;communityHeaderFocus_=false;
     chromeConfirmAwaitRelease_=true;
 }
 void FullCatalogScreen::closeCommunity(){
-    communityVisible_=false;communityTouch_=false;communityHeaderFocus_=false;
-    std::string().swap(communityDraft_);std::string().swap(communityName_);std::string().swap(communityAppId_);
+    communityVisible_=false;communityTouch_=communityTouchMoved_=false;communityHeaderFocus_=false;
+    touchDown_=touchMoved_=false;galleryGestureBlocked_=true;
+    std::string().swap(communityDraft_);std::string().swap(communityName_);std::string().swap(communityAppId_);std::string().swap(communityIcon_);
     chromeConfirmAwaitRelease_=true;
 }
 void FullCatalogScreen::tickCommunity(){
@@ -10582,6 +10593,8 @@ void FullCatalogScreen::communityActivate(){
 }
 void FullCatalogScreen::handleCommunityInput(uint32_t pressed){
     if(pressed&SCE_CTRL_CIRCLE){closeCommunity();return;}
+    if(pressed&SCE_CTRL_TRIANGLE){community_.refresh();return;}
+    if(pressed&SCE_CTRL_SQUARE){if(!queueProtected_&&!installProgressActive_&&!community_.busy())community_.sendTest();return;}
     if(pressed&SCE_CTRL_UP)communityFocus_=std::max(0,communityFocus_-1);
     if(pressed&SCE_CTRL_DOWN)communityFocus_=std::min(3,communityFocus_+1);
     if(pressed&(SCE_CTRL_LEFT|SCE_CTRL_RIGHT)){
@@ -10591,48 +10604,92 @@ void FullCatalogScreen::handleCommunityInput(uint32_t pressed){
     if(pressed&SCE_CTRL_CROSS)communityActivate();
 }
 void FullCatalogScreen::handleCommunityTouch(const SceTouchData& td){
-    if(td.reportNum>0){if(!communityTouch_){communityTouch_=true;communityTouchX_=td.report[0].x*SCREEN_W/1920;communityTouchY_=td.report[0].y*SCREEN_H/1088;}return;}
+    if(td.reportNum>0){
+        const int x=td.report[0].x*SCREEN_W/1920,y=td.report[0].y*SCREEN_H/1088;
+        if(!communityTouch_){communityTouch_=true;communityTouchMoved_=false;communityTouchX_=x;communityTouchY_=y;}
+        else if(std::abs(x-communityTouchX_)>14||std::abs(y-communityTouchY_)>14)communityTouchMoved_=true;
+        return;
+    }
     if(!communityTouch_)return;communityTouch_=false;
+    if(communityTouchMoved_){communityTouchMoved_=false;return;}
     const int x=communityTouchX_,y=communityTouchY_;
     if(y<52&&x>800){closeCommunity();return;}
     if(y>=135&&y<180){communityRatings_=x>=480;communityFocus_=0;return;}
-    if(y>=374&&y<426){communityFocus_=1;if(communityRatings_){communityStars_=std::max(1,std::min(5,(x-36)/50+1));}else communityActivate();return;}
+    if(y>=374&&y<426){communityFocus_=1;if(communityRatings_){if(x>=24&&x<284)communityStars_=1+(x-24)/52;}else communityActivate();return;}
     if(y>=440&&y<488){communityFocus_=x<480?2:3;communityActivate();}
 }
 void FullCatalogScreen::drawCommunity(){
     startSkinFrame();vita2d_set_clear_color(BG);vita2d_clear_screen();
     const auto& s=community_.stats();const bool ok=s.valid&&community_.id()==communityAppId_;
+    const unsigned gold=RGBA8(0xFF,0xB0,0x20,255);
+    using namespace skin::controls_atlas;
     auto text=[&](int x,int y,int w,unsigned color,float scale,const std::string& value){drawMarqueeText(&font_,x,y,w,color,scale,value,false);};
     auto box=[&](int x,int y,int w,int h,bool focus){skin::surface(skin::ui_atlas::ui_button_secondary,x,y,w,h,SURFACE2);if(focus)skin::focus(x,y,w,h,ACCENT);};
-    text(20,34,760,WHITE,1.28f,::psvitaalive::L("COMM_TITLE"));text(810,34,132,TEXT,.9f,"O Back");
+    auto glyph=[&](const skin::Sprite& sprite,int x,int y,int size,unsigned color){skin::icon(sprite,x,y,size,color,skin::Atlas::Controls);};
+    auto action=[&](int x,int y,int w,int h,bool focus,const skin::Sprite& control,const char* key,const char* token){
+        box(x,y,w,h,focus);
+        const std::string fallback=std::string(token)+" "+::psvitaalive::L(key);
+        skin::action(&font_,x,y,w,h,WHITE,.95f,control,::psvitaalive::L(key),fallback.c_str());
+    };
+    text(20,34,760,WHITE,1.28f,::psvitaalive::L("COMM_TITLE"));
+    action(800,6,148,40,false,ctrl_circle_classic,"COMM_BACK","O");
     skin::surface(skin::ui_atlas::ui_panel,12,52,936,76,SURFACE);
-    text(24,82,460,WHITE,1.30f,communityName_);
-    text(24,110,460,DIM,.85f,::psvitaalive::L("COMM_PREVIEW"));
-    text(516,80,200,WHITE,1.0f,ok?std::to_string(s.downloads):"—");
+    // Reuse the app texture already used by the detail card, with a real fallback.
+    skin::surface(skin::ui_atlas::ui_placeholder,24,60,60,60,SURFACE2);
+    bool hasIcon=false;
+    if(imageCache_&&!communityIcon_.empty()&&!mediaTexturesSuspended_){
+        const auto path=imageCache_->pathFor(communityIcon_,"app");
+        const auto it=textures_.find(path);hasIcon=it!=textures_.end()&&it->second;
+        if(hasIcon)drawImage(communityIcon_,"app",24,60,60,60);
+    }
+    if(!hasIcon)skin::icon(skin::icons_atlas::icon_package,38,74,32,TEXT);
+    text(96,82,400,WHITE,1.30f,communityName_);
+    text(96,110,400,DIM,.85f,::psvitaalive::L("COMM_PREVIEW"));
+    skin::icon(skin::icons_atlas::icon_download,516,61,28,ACCENT);
+    text(550,82,170,WHITE,1.0f,ok?std::to_string(s.downloads):"—");
     text(516,110,200,TEXT,.78f,::psvitaalive::L("COMM_DOWNLOADS"));
-    text(748,80,180,WHITE,1.0f,ok?std::to_string(s.comments):"—");
+    glyph(icon_community_comment,748,61,28,ACCENT);
+    text(782,82,150,WHITE,1.0f,ok?std::to_string(s.comments):"—");
     text(748,110,180,TEXT,.78f,::psvitaalive::L("COMM_COMMENTS"));
     box(12,135,462,45,communityFocus_==0&&!communityRatings_);box(486,135,462,45,communityFocus_==0&&communityRatings_);
-    text(28,166,430,communityRatings_?TEXT:ACCENT,1.0f,::psvitaalive::L("COMM_COMMENTS"));
-    text(502,166,430,communityRatings_?ACCENT:TEXT,1.0f,::psvitaalive::L("COMM_RATINGS"));
+    glyph(icon_community_comment,26,145,26,communityRatings_?TEXT:ACCENT);
+    glyph(icon_community_star,500,145,26,communityRatings_?gold:TEXT);
+    text(60,166,395,communityRatings_?TEXT:ACCENT,1.0f,::psvitaalive::L("COMM_COMMENTS"));
+    text(534,166,395,communityRatings_?ACCENT:TEXT,1.0f,::psvitaalive::L("COMM_RATINGS"));
     if(communityRatings_){
         char avg[32]="—";if(ok&&s.votes)sceClibSnprintf(avg,sizeof(avg),"%.2f / 5",s.average);
-        text(24,220,230,WHITE,1.24f,avg);
-        text(24,249,230,TEXT,.92f,ok?std::to_string(s.votes)+" "+::psvitaalive::L("COMM_RATINGS"):"—");
-        for(int i=0;i<5;++i){int y=196+i*31;text(295,y+22,55,TEXT,.9f,std::to_string(5-i));vita2d_draw_rectangle(350,y+7,500,14,SURFACE2);
-            if(ok&&s.votes)vita2d_draw_rectangle(350,y+7,static_cast<int>(500.0*s.histogram[4-i]/s.votes),14,ACCENT);
-            text(864,y+22,72,TEXT,.9f,ok?std::to_string(s.histogram[4-i]):"—");}
+        glyph(icon_community_star,24,192,36,gold);
+        text(68,220,205,WHITE,1.24f,avg);
+        text(24,249,244,TEXT,.92f,ok?std::to_string(s.votes)+" "+::psvitaalive::L("COMM_VOTES"):"—");
+        for(int i=0;i<5;++i){
+            int y=196+i*31;glyph(icon_community_star,290,y+3,22,gold);text(318,y+22,28,TEXT,.9f,std::to_string(5-i));
+            skin::surface(skin::ui_atlas::ui_progress_track,350,y+7,500,14,SURFACE2);
+            if(ok&&s.votes&&s.histogram[4-i])skin::surface(skin::ui_atlas::ui_progress_fill,350,y+7,std::max(1,static_cast<int>(500.0*s.histogram[4-i]/s.votes)),14,ACCENT);
+            text(864,y+22,72,TEXT,.9f,ok?std::to_string(s.histogram[4-i]):"—");
+        }
     }else{
         skin::surface(skin::ui_atlas::ui_panel,12,190,936,170,SURFACE);
-        text(28,230,900,WHITE,1.0f,::psvitaalive::L("COMM_COMMENTS_PENDING"));
-        text(28,266,900,TEXT,.92f,::psvitaalive::L("COMM_DRAFT_NOTE"));
+        glyph(icon_community_comment,28,208,40,TEXT);
+        text(80,230,850,WHITE,1.0f,::psvitaalive::L("COMM_COMMENTS_PENDING"));
+        text(80,266,850,TEXT,.92f,::psvitaalive::L("COMM_DRAFT_NOTE"));
     }
     box(12,374,936,52,communityFocus_==1);
-    if(communityRatings_){for(int i=0;i<5;++i)text(36+i*50,408,44,i<communityStars_?ACCENT:DIM,1.24f,std::to_string(i+1));text(318,408,600,TEXT,.92f,::psvitaalive::L("COMM_LOCAL_RATING"));}
-    else text(26,408,906,WHITE,1.0f,communityDraft_.empty()?::psvitaalive::L("COMM_DRAFT"):communityDraft_);
-    box(12,440,462,48,communityFocus_==2);box(486,440,462,48,communityFocus_==3);
-    text(28,471,430,WHITE,.95f,::psvitaalive::L("COMM_TEST_POST"));text(502,471,430,WHITE,.95f,::psvitaalive::L("COMM_REFRESH"));
-    text(20,522,920,TEXT,.9f,community_.status().empty()?"—":community_.status());
+    if(communityRatings_){
+        for(int i=0;i<5;++i)glyph(i<communityStars_?icon_community_star:icon_community_star_outline,30+i*52,381,38,i<communityStars_?gold:DIM);
+        text(300,407,84,WHITE,1.0f,std::to_string(communityStars_)+"/5");
+        text(390,407,540,TEXT,.92f,::psvitaalive::L("COMM_LOCAL_RATING"));
+    }else{
+        glyph(icon_community_edit,24,385,30,TEXT);
+        text(62,408,868,WHITE,1.0f,communityDraft_.empty()?::psvitaalive::L("COMM_DRAFT"):communityDraft_);
+    }
+    action(12,440,462,48,communityFocus_==2,ctrl_square_classic,"COMM_TEST_POST","□");
+    action(486,440,462,48,communityFocus_==3,ctrl_triangle_classic,"COMM_REFRESH","△");
+    glyph(icon_community_send,26,452,24,TEXT);
+    skin::icon(skin::icons_atlas::icon_update,500,452,24,TEXT);
+    vita2d_draw_rectangle(0,490,SCREEN_W,54,SURFACE2);
+    vita2d_draw_rectangle(0,490,SCREEN_W,2,ACCENT);
+    text(20,511,920,TEXT,.82f,community_.status().empty()?"—": ::psvitaalive::L(community_.status().c_str()));
+    skin::hint(&font_,20,535,920,TEXT,.82f,::psvitaalive::L("COMM_HINT_NAV"),false,22);
     finishUiFrame();
 }
 
@@ -10712,17 +10769,20 @@ skin::surface(skin::ui_atlas::ui_panel,x,y,w,h,PANEL);
     if(state_.catalog==CatalogType::Homebrew){
         const auto d=DetailExpandedLayout::downloads(x,y,w),r=DetailExpandedLayout::ratings(x,y,w),c=DetailExpandedLayout::comments(x,y,w);
         const auto& s=community_.stats();const bool ok=community_.id()==it.id&&s.valid;
-        auto card=[&](DetailGalleryRect a,const std::string& value,const char* label){
+        auto card=[&](DetailGalleryRect a,const std::string& value,const char* label,const skin::Sprite& sprite,skin::Atlas atlas,unsigned color){
             skin::surface(skin::ui_atlas::ui_button_secondary,a.x,a.y,a.w,a.h,SURFACE2);
-            drawMarqueeText(&font_,a.x+8,a.y+25,a.w-16,WHITE,1.0f,value,false,x,y,x+w,y+DETAIL_HEADER_H);
+            skin::icon(sprite,a.x+8,a.y+8,24,color,atlas);
+            drawMarqueeText(&font_,a.x+40,a.y+25,a.w-48,WHITE,1.0f,value,false,x,y,x+w,y+DETAIL_HEADER_H);
             drawMarqueeText(&font_,a.x+8,a.y+49,a.w-16,TEXT,.78f,label,false,x,y,x+w,y+DETAIL_HEADER_H);
         };
-        card(d,ok?std::to_string(s.downloads):"—",::psvitaalive::L("COMM_DOWNLOADS"));
+        card(d,ok?std::to_string(s.downloads):"—",::psvitaalive::L("COMM_DOWNLOADS"),skin::icons_atlas::icon_download,skin::Atlas::Icons,ACCENT);
         char avg[32]="—";if(ok&&s.votes)sceClibSnprintf(avg,sizeof(avg),"%.2f",s.average);
-        const std::string votes=ok?std::to_string(s.votes)+" "+::psvitaalive::L("COMM_RATINGS"):std::string(::psvitaalive::L("COMM_RATINGS"));
-        card(r,avg,votes.c_str());
+        const std::string votes=ok?std::to_string(s.votes)+" "+::psvitaalive::L("COMM_VOTES"):std::string(::psvitaalive::L("COMM_RATINGS"));
+        card(r,avg,votes.c_str(),skin::controls_atlas::icon_community_star,skin::Atlas::Controls,RGBA8(0xFF,0xB0,0x20,255));
         skin::surface(skin::ui_atlas::ui_button_secondary,c.x,c.y,c.w,c.h,SURFACE2);
-        drawMarqueeText(&font_,c.x+12,c.y+32,c.w-24,WHITE,.95f,std::string(::psvitaalive::L("COMM_COMMENTS"))+"   "+(ok?std::to_string(s.comments):"—")+"  >",false,x,y,x+w,y+DETAIL_HEADER_H);
+        skin::icon(skin::controls_atlas::icon_community_comment,c.x+10,c.y+12,28,ACCENT,skin::Atlas::Controls);
+        drawMarqueeText(&font_,c.x+46,c.y+32,c.w-86,WHITE,.95f,std::string(::psvitaalive::L("COMM_COMMENTS"))+"   "+(ok?std::to_string(s.comments):"—"),false,x,y,x+w,y+DETAIL_HEADER_H);
+        skin::icon(skin::controls_atlas::icon_community_chevron,c.x+c.w-30,c.y+13,24,TEXT,skin::Atlas::Controls);
         if(communityHeaderFocus_&&active){const auto a=communityRatings_?r:c;skin::focus(a.x,a.y,a.w,a.h,ACCENT);}
     }
     // Restore the enclosing panel after drawing the contextual action.
@@ -13216,7 +13276,7 @@ void FullCatalogScreen::drawPluginRebootOverlay() {
         ::psvitaalive::L(::psvitaalive::TextId::PluginRebootFooter), w - 56);
 }
 
-void FullCatalogScreen::drawFullCatalog(){startSkinFrame();vita2d_set_clear_color(BG);vita2d_clear_screen();drawHeader(SCREEN_W);drawTabs(SCREEN_W);drawCatalogPanel(0,HEADER_H+TABS_H,SCREEN_W,SCREEN_H-HEADER_H-TABS_H-FOOTER_H,false);drawFooterBar(&font_, navigationFocus_.visible && navigationFocus_.zone != FocusZone::Catalog && chromeNavigationAvailable() ? ::psvitaalive::L("NAV_CHROME_HINT") : ::psvitaalive::L(::psvitaalive::TextId::FooterCatalog),updateChipVisible());drawReportChip();drawDiscordChip();drawUpdateChip();drawQueueChip();drawChromeFocus(FocusZone::Footer,3,SCREEN_W-UX0_FOOTER_PANEL_W-6,SCREEN_H-FOOTER_H+2,UX0_FOOTER_PANEL_W,FOOTER_H-4);if(catalogLoading_||installProgressActive_||catalogSplashAlpha_>0.01f)drawLoadingOverlay();if(newsVisible_)drawNewsOverlay();if(themeSetupVisible_)drawThemeSetupOverlay();if(reportConfirmVisible_)drawReportConfirmOverlay();if(dataRequestConfirmVisible_)drawDataRequestConfirmOverlay();if(installAllPhase_!=InstallAllPhase::Hidden&&installAllPhase_!=InstallAllPhase::Running)drawInstallAllOverlay();if(essentialPluginsModal_)drawEssentialPluginsOverlay();if(pspSetupModal_)drawPspSetupOverlay();if(pluginRebootModal_)drawPluginRebootOverlay();if(pluginChoiceModal_||installAllPhase_==InstallAllPhase::PickPlugin)drawPluginChoiceOverlay();if(filterModalOpen_)drawFilterOverlay();if(!catalogError_.empty())::psvitaalive::ui::uiDrawText(&font_,18,HEADER_H+TABS_H+26,ACCENT,.66f,catalogError_.c_str());drawToast();drawWebQrOverlay();if(archiveWarningVisible_)drawArchiveServiceOverlay();finishUiFrame();}void FullCatalogScreen::drawSplitDetail(){startSkinFrame();vita2d_set_clear_color(BG);vita2d_clear_screen();drawHeader(SCREEN_W);drawTabs(SCREEN_W);int top=HEADER_H+TABS_H,hh=SCREEN_H-HEADER_H-TABS_H-FOOTER_H,lw=CATALOG_PANEL_W;drawCatalogPanel(0,top,lw,hh,true);drawDetailPanel(lw,top,SCREEN_W-lw,hh);vita2d_draw_rectangle(lw-1,top,2,hh,BORDER);drawFooterBar(&font_, navigationFocus_.visible && navigationFocus_.zone != FocusZone::Catalog && chromeNavigationAvailable() ? ::psvitaalive::L("NAV_CHROME_HINT") : (state_.activePanel==UiPanel::Catalog ? ::psvitaalive::L(::psvitaalive::TextId::FooterDetailList) : (gallery_.focused?::psvitaalive::L("GALLERY_FOCUS_HINT") : ::psvitaalive::L(::psvitaalive::TextId::FooterDetailPanel))),updateChipVisible());drawReportChip();drawDiscordChip();drawUpdateChip();drawQueueChip();drawChromeFocus(FocusZone::Footer,3,SCREEN_W-UX0_FOOTER_PANEL_W-6,SCREEN_H-FOOTER_H+2,UX0_FOOTER_PANEL_W,FOOTER_H-4);if(catalogLoading_||installProgressActive_||catalogSplashAlpha_>0.01f)drawLoadingOverlay();if(newsVisible_)drawNewsOverlay();if(themeSetupVisible_)drawThemeSetupOverlay();if(reportConfirmVisible_)drawReportConfirmOverlay();if(dataRequestConfirmVisible_)drawDataRequestConfirmOverlay();if(installAllPhase_!=InstallAllPhase::Hidden&&installAllPhase_!=InstallAllPhase::Running)drawInstallAllOverlay();if(essentialPluginsModal_)drawEssentialPluginsOverlay();if(pspSetupModal_)drawPspSetupOverlay();if(pluginRebootModal_)drawPluginRebootOverlay();if(pluginChoiceModal_||installAllPhase_==InstallAllPhase::PickPlugin)drawPluginChoiceOverlay();drawWebQrOverlay();if(savedZipActionVisible_)drawSavedZipActionOverlay();if(gallery_.modalActive())drawGalleryViewer();if(archiveWarningVisible_)drawArchiveServiceOverlay();drawToast();finishUiFrame();}void FullCatalogScreen::drawOpeningDetail(){float p=transitionProgress();int lw=SCREEN_W-(int)(DETAIL_PANEL_W*p),rw=SCREEN_W-lw;startSkinFrame();vita2d_set_clear_color(BG);vita2d_clear_screen();drawHeader(SCREEN_W);drawTabs(SCREEN_W);int top=HEADER_H+TABS_H,hh=SCREEN_H-HEADER_H-TABS_H-FOOTER_H;drawCatalogPanel(0,top,lw,hh,true);if(rw>0)drawDetailPanel(lw,top,rw,hh);finishUiFrame();}void FullCatalogScreen::drawClosingDetail(){float p=1.0f-transitionProgress();int lw=SCREEN_W-(int)(DETAIL_PANEL_W*p),rw=SCREEN_W-lw;startSkinFrame();vita2d_set_clear_color(BG);vita2d_clear_screen();drawHeader(SCREEN_W);drawTabs(SCREEN_W);int top=HEADER_H+TABS_H,hh=SCREEN_H-HEADER_H-TABS_H-FOOTER_H;drawCatalogPanel(0,top,lw,hh,true);if(rw>0)drawDetailPanel(lw,top,SCREEN_W-lw,hh);finishUiFrame();}void FullCatalogScreen::finishUiFrame(){
+void FullCatalogScreen::drawFullCatalog(){startSkinFrame();vita2d_set_clear_color(BG);vita2d_clear_screen();drawHeader(SCREEN_W);drawTabs(SCREEN_W);drawCatalogPanel(0,HEADER_H+TABS_H,SCREEN_W,SCREEN_H-HEADER_H-TABS_H-FOOTER_H,false);drawFooterBar(&font_, navigationFocus_.visible && navigationFocus_.zone != FocusZone::Catalog && chromeNavigationAvailable() ? ::psvitaalive::L("NAV_CHROME_HINT") : ::psvitaalive::L(::psvitaalive::TextId::FooterCatalog),updateChipVisible());drawReportChip();drawDiscordChip();drawUpdateChip();drawQueueChip();drawChromeFocus(FocusZone::Footer,3,SCREEN_W-UX0_FOOTER_PANEL_W-6,SCREEN_H-FOOTER_H+2,UX0_FOOTER_PANEL_W,FOOTER_H-4);if(catalogLoading_||installProgressActive_||catalogSplashAlpha_>0.01f)drawLoadingOverlay();if(newsVisible_)drawNewsOverlay();if(themeSetupVisible_)drawThemeSetupOverlay();if(reportConfirmVisible_)drawReportConfirmOverlay();if(dataRequestConfirmVisible_)drawDataRequestConfirmOverlay();if(installAllPhase_!=InstallAllPhase::Hidden&&installAllPhase_!=InstallAllPhase::Running)drawInstallAllOverlay();if(essentialPluginsModal_)drawEssentialPluginsOverlay();if(pspSetupModal_)drawPspSetupOverlay();if(pluginRebootModal_)drawPluginRebootOverlay();if(pluginChoiceModal_||installAllPhase_==InstallAllPhase::PickPlugin)drawPluginChoiceOverlay();if(filterModalOpen_)drawFilterOverlay();if(!catalogError_.empty())::psvitaalive::ui::uiDrawText(&font_,18,HEADER_H+TABS_H+26,ACCENT,.66f,catalogError_.c_str());drawToast();drawWebQrOverlay();if(archiveWarningVisible_)drawArchiveServiceOverlay();finishUiFrame();}void FullCatalogScreen::drawSplitDetail(){startSkinFrame();vita2d_set_clear_color(BG);vita2d_clear_screen();drawHeader(SCREEN_W);drawTabs(SCREEN_W);int top=HEADER_H+TABS_H,hh=SCREEN_H-HEADER_H-TABS_H-FOOTER_H,lw=CATALOG_PANEL_W;drawCatalogPanel(0,top,lw,hh,true);drawDetailPanel(lw,top,SCREEN_W-lw,hh);vita2d_draw_rectangle(lw-1,top,2,hh,BORDER);drawFooterBar(&font_, navigationFocus_.visible && navigationFocus_.zone != FocusZone::Catalog && chromeNavigationAvailable() ? ::psvitaalive::L("NAV_CHROME_HINT") : (state_.activePanel==UiPanel::Catalog ? ::psvitaalive::L(::psvitaalive::TextId::FooterDetailList) : (gallery_.focused?::psvitaalive::L("GALLERY_FOCUS_HINT") : (state_.catalog==CatalogType::Homebrew&&!state_.linkNavigation&&state_.detailScroll==0 ? ::psvitaalive::L(communityHeaderFocus_?"COMM_HEADER_HINT":"COMM_DETAIL_HINT") : ::psvitaalive::L(::psvitaalive::TextId::FooterDetailPanel)))),updateChipVisible());drawReportChip();drawDiscordChip();drawUpdateChip();drawQueueChip();drawChromeFocus(FocusZone::Footer,3,SCREEN_W-UX0_FOOTER_PANEL_W-6,SCREEN_H-FOOTER_H+2,UX0_FOOTER_PANEL_W,FOOTER_H-4);if(catalogLoading_||installProgressActive_||catalogSplashAlpha_>0.01f)drawLoadingOverlay();if(newsVisible_)drawNewsOverlay();if(themeSetupVisible_)drawThemeSetupOverlay();if(reportConfirmVisible_)drawReportConfirmOverlay();if(dataRequestConfirmVisible_)drawDataRequestConfirmOverlay();if(installAllPhase_!=InstallAllPhase::Hidden&&installAllPhase_!=InstallAllPhase::Running)drawInstallAllOverlay();if(essentialPluginsModal_)drawEssentialPluginsOverlay();if(pspSetupModal_)drawPspSetupOverlay();if(pluginRebootModal_)drawPluginRebootOverlay();if(pluginChoiceModal_||installAllPhase_==InstallAllPhase::PickPlugin)drawPluginChoiceOverlay();drawWebQrOverlay();if(savedZipActionVisible_)drawSavedZipActionOverlay();if(gallery_.modalActive())drawGalleryViewer();if(archiveWarningVisible_)drawArchiveServiceOverlay();drawToast();finishUiFrame();}void FullCatalogScreen::drawOpeningDetail(){float p=transitionProgress();int lw=SCREEN_W-(int)(DETAIL_PANEL_W*p),rw=SCREEN_W-lw;startSkinFrame();vita2d_set_clear_color(BG);vita2d_clear_screen();drawHeader(SCREEN_W);drawTabs(SCREEN_W);int top=HEADER_H+TABS_H,hh=SCREEN_H-HEADER_H-TABS_H-FOOTER_H;drawCatalogPanel(0,top,lw,hh,true);if(rw>0)drawDetailPanel(lw,top,rw,hh);finishUiFrame();}void FullCatalogScreen::drawClosingDetail(){float p=1.0f-transitionProgress();int lw=SCREEN_W-(int)(DETAIL_PANEL_W*p),rw=SCREEN_W-lw;startSkinFrame();vita2d_set_clear_color(BG);vita2d_clear_screen();drawHeader(SCREEN_W);drawTabs(SCREEN_W);int top=HEADER_H+TABS_H,hh=SCREEN_H-HEADER_H-TABS_H-FOOTER_H;drawCatalogPanel(0,top,lw,hh,true);if(rw>0)drawDetailPanel(lw,top,SCREEN_W-lw,hh);finishUiFrame();}void FullCatalogScreen::finishUiFrame(){
     // The catalog/background, existing modals and keyboard share one frame.
     // Keyboard input owns the controls, so the catalog is drawn without
     // updating input, animations or new image textures underneath.

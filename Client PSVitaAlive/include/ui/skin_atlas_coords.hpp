@@ -135,5 +135,12 @@ constexpr Sprite ctrl_start = {124, 124, 32, 32, 0, 0, 0, 0};
 constexpr Sprite ctrl_select = {164, 124, 32, 32, 0, 0, 0, 0};
 constexpr Sprite ctrl_touch_front = {204, 124, 32, 32, 0, 0, 0, 0};
 constexpr Sprite ctrl_touch_rear = {4, 164, 32, 32, 0, 0, 0, 0};
+constexpr Sprite icon_community_star = {44, 164, 32, 32, 0, 0, 0, 0};
+constexpr Sprite icon_community_star_outline = {84, 164, 32, 32, 0, 0, 0, 0};
+constexpr Sprite icon_community_comment = {124, 164, 32, 32, 0, 0, 0, 0};
+constexpr Sprite icon_community_reply = {164, 164, 32, 32, 0, 0, 0, 0};
+constexpr Sprite icon_community_send = {204, 164, 32, 32, 0, 0, 0, 0};
+constexpr Sprite icon_community_edit = {4, 204, 32, 32, 0, 0, 0, 0};
+constexpr Sprite icon_community_chevron = {44, 204, 32, 32, 0, 0, 0, 0};
 }
 }}
