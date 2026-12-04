@@ -23,7 +23,16 @@ int main(){
     assert(DetailExpandedLayout::galleryTouch(r,5).contains(left.x,left.y));
     assert(DetailExpandedLayout::galleryTouch(r,5).contains(right.x+right.w-1,right.y));
     const auto action=DetailExpandedLayout::action(240,88,720);
-    assert(action.w==210&&action.h==42&&action.y+action.h<88+103);
+    assert(DetailExpandedLayout::header==152);
+    assert(action.x==418&&action.y==192&&action.w==210&&action.h==42&&action.y+action.h<=88+152);
+    const auto downloads=DetailExpandedLayout::downloads(240,88,720);
+    const auto ratings=DetailExpandedLayout::ratings(240,88,720);
+    const auto comments=DetailExpandedLayout::comments(240,88,720);
+    assert(action.x+action.w<downloads.x);
+    assert(downloads.x+downloads.w<ratings.x);
+    assert(downloads.y+downloads.h<comments.y);
+    assert(comments.x+comments.w<=960&&comments.y+comments.h<=240);
+    assert(ratings.contains(ratings.x,ratings.y)&&!comments.contains(ratings.x,ratings.y));
     for(const auto pair: {std::array<DetailGalleryRect,3>{DetailConfirmationLayout::request,DetailConfirmationLayout::requestCancel,DetailConfirmationLayout::requestSend},
                           std::array<DetailGalleryRect,3>{DetailConfirmationLayout::install,DetailConfirmationLayout::installContinue,DetailConfirmationLayout::installCancel}}){
         assert(pair[0].contains(pair[1].x,pair[1].y));

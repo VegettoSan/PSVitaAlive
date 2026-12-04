@@ -4,14 +4,8 @@
 #include <string>
 #include <cstdint>
 #include <psp2/kernel/threadmgr.h>
+#include "network/community_stats.hpp"
 namespace psvitaalive {
-struct CommunityStats {
- bool valid=false;
- unsigned downloads=0,comments=0,votes=0;
- double average=0;
- std::array<unsigned,5> histogram{};
-};
-bool parseCommunityStats(const std::string&,const std::string&,CommunityStats&);
 class CommunityPreview {
 public:
  ~CommunityPreview(){shutdown();}

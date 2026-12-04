@@ -374,6 +374,11 @@ jobs:
           /tmp/psvitaalive-skin/bin/pip install Pillow==12.3.0 CairoSVG==2.8.2
           /tmp/psvitaalive-skin/bin/python "Client PSVitaAlive/tools/prepare_skin.py"
 
+      - name: Test community statistics parser
+        run: |
+          c++ -std=c++17 -Wall -Wextra -Werror -I"Client PSVitaAlive/include" tests/test_community_stats.cpp "Client PSVitaAlive/source/network/community_stats_parser.cpp" -o /tmp/test-community-stats
+          /tmp/test-community-stats
+
       - name: Build with official VitaSDK image
         shell: bash
         run: |

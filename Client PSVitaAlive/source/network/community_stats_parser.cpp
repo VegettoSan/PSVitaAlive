@@ -1,4 +1,4 @@
-#include "network/community_preview.hpp"
+#include "network/community_stats.hpp"
 #include <cstdlib>
 #include <cmath>
 #include <map>

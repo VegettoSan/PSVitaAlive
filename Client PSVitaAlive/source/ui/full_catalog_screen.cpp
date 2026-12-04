@@ -7588,13 +7588,13 @@ void FullCatalogScreen::handleInput(){
             return;
         chromeConfirmAwaitRelease_ = false;
     }
+    if(communityVisible_){handleCommunityInput(framePressed);return;}
     if(spaceWarningMode() && !storageVisible_ && !installedDataVisible_) {
         if(framePressed&SCE_CTRL_CIRCLE)closeSpaceWarning(false);
         else if(framePressed&SCE_CTRL_CROSS && spaceWarningStorageAvailable())closeSpaceWarning(true);
         return;
     }
     if(updateCenterVisible_) {handleUpdateInput(framePressed,controllerPad.buttons|leftStickNavMask(controllerPad));return;}
-    if(communityVisible_){handleCommunityInput(framePressed);return;}
     if (installedDataVisible_) {
         const SceCtrlData& pad=controllerPad;
         static uint32_t prevIdAnalog=0;
@@ -10567,13 +10567,16 @@ void FullCatalogScreen::tickCommunity(){
     const bool selected=state_.mode==UiMode::SPLIT_DETAIL&&state_.catalog==CatalogType::Homebrew&&i>=0;
     const std::string id=selected?catalogView()[i].id:"";
     if(communityVisible_&&id!=communityAppId_)closeCommunity();
+    if(!selected)communityHeaderFocus_=false;
     const bool allowed=selected&&!queueProtected_&&!queueVisible_&&!installProgressActive_&&!catalogLoading_&&!selfUpdateBusy_.load()&&!isTransitioning();
     community_.tick(id,allowed);
 }
 void FullCatalogScreen::communityActivate(){
     if(communityFocus_==0){communityRatings_=!communityRatings_;return;}
     if(communityFocus_==1){if(communityRatings_)communityStars_=communityStars_%5+1;
-        else if(keyboard_.open(communityDraft_,::psvitaalive::L("COMM_DRAFT")))feedbackKeyboardField_=3;return;}
+        else if(keyboard_.open(communityDraft_,::psvitaalive::L("COMM_DRAFT")))feedbackKeyboardField_=3;
+        return;
+    }
     if(communityFocus_==2){if(!queueProtected_&&!installProgressActive_&&!community_.busy())community_.sendTest();return;}
     community_.refresh();
 }
