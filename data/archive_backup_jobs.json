@@ -24,6 +24,18 @@
       "title_id": "VTRP00001",
       "sha256": "fad470c9d06a52f0efbec1bc0f463b099cdc30b871d08a14db5b09ab1369360c",
       "md5": "05543cd109e15263499130f76006fbc0"
+    },
+    "nfs-carbon": {
+      "version": "0.4.0",
+      "source_url": "https://github.com/Swisha33/NFSCVita/releases/download/v0.4.0/NFSCVita.vpk",
+      "archive_identifier": "NFSCVita",
+      "filename": "nfs-carbon v0.4.0.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-04T08:47:14+00:00",
+      "size_bytes": 15909594,
+      "title_id": "NFSCVITA0",
+      "sha256": "eb9eeaa1edbfb8a51946f9d6836c813226b891a4c2eff0e970a9cfa165bacf02",
+      "md5": "67a04e131df781ca89f81983b1520ab7"
     }
   },
   "superseded": {
