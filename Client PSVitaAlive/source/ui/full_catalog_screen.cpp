@@ -10691,9 +10691,13 @@ void FullCatalogScreen::moveCommunityCards(int direction,bool changeSelection){
             communityScroll_=limit(std::max(communityScroll_-step,current.top),communityCardsHeight_,visible);return;
         }
     }
-    communityRow_=std::clamp(communityRow_+direction,0,static_cast<int>(communityCardsCount_)-1);
+    const int nextRow=std::clamp(communityRow_+direction,0,static_cast<int>(communityCardsCount_)-1);
+    if(nextRow==communityRow_)return; // Don't jump back to the start of a tall last card.
+    communityRow_=nextRow;
     const auto& next=communityCards_[communityRow_];
-    communityScroll_=reveal(communityScroll_,next.top,next.height,communityCardsHeight_,visible);
+    communityScroll_=direction<0&&next.height>visible
+        ?limit(next.top+next.height-visible,communityCardsHeight_,visible)
+        :reveal(communityScroll_,next.top,next.height,communityCardsHeight_,visible);
 }
 void FullCatalogScreen::activateCommunityComment(){
     if(!communityReplyRoot_.empty())return;

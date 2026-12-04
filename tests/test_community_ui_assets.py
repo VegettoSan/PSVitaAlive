@@ -153,3 +153,4 @@ assert "kPreviewRows = 3" in keyboard and "touchPreview_" in keyboard
 assert "A::Newline" in keyboard and "multiline&&!confidential" in keyboard
 assert "previewOffset_=std::min(previewLimit_,previewOffset_+1)" in keyboard
 assert "community_cards::wrap" in keyboard and "vita2d_enable_clipping()" in keyboard
+assert "if(nextRow==communityRow_)return;" in src
