@@ -1,0 +1,54 @@
+name: Temporary MetalSyntax package preflight
+on:
+  push:
+    branches: [review/metalsyntax-missing-ports-20261203]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  preflight:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install 'internetarchive==5.13.0' 'requests==2.32.5' 'Pillow==12.1.1'
+      - name: Verify official VPK bytes and native identity without execution
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import hashlib, io, json, tempfile, time
+          from pathlib import Path
+          import requests
+          from PIL import Image
+          from scripts.archive_backup_batch import stream_download
+          from scripts.import_orbit_discoveries import full_package
+          targets = {
+              "advena-vita": "3abb6483a0b0690bd8ff062001eb20baa8a6368bf18c1ec6066cc29c411ed5ef",
+              "asphalt-audi-rs3-ios-vita": "9cb796552da02c68baf97eacfefa667bed333878da3a6f722d11c5f405abddec",
+          }
+          for app_id, expected in targets.items():
+              app = json.loads(Path(f"apps/{app_id}.json").read_text())
+              url = next(x["u"] for x in app["l"] if x.get("rec"))
+              with tempfile.TemporaryDirectory() as temp:
+                  path = Path(temp) / "package.vpk"
+                  size, _, sha = stream_download(url, path, 64*1024*1024, archive=False, deadline=time.monotonic()+90)
+                  assert sha == expected and size == app["sz"], (app_id, size, sha)
+                  full_package(path, app["tid"])
+                  print("VPK verified:", app_id, app["tid"], size, sha, flush=True)
+              for url in [app["ic"], *app["ss"]]:
+                  r = requests.get(url, timeout=20)
+                  r.raise_for_status()
+                  assert len(r.content) <= 8*1024*1024
+                  with Image.open(io.BytesIO(r.content)) as im:
+                      assert im.format == "PNG" and max(im.size) <= 4096
+                      im.verify()
+                  print("Media verified:", url, flush=True)
+          PY
+      - name: Validate canonical catalog sources
+        env:
+          VITAHUB_SKIP_REMOTE_CHECKS: 'true'
+        run: python scripts/validate_catalog_ci.py
