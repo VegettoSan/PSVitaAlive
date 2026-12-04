@@ -153,3 +153,33 @@ test("public Dragon Ball sheet projects synthetic reads only; no credentials or 
     assert.equal(db.prepare("SELECT count(*) AS n FROM ratings").get().n,0);
   }finally{db.close();}
 });
+
+test("untimed isolated rehearsal accepts several distinct comments, deduplicates, caps and cleans",async()=>{
+  const {db,env,call}=setup();
+  try {
+    assert.equal((await call(admin+"open",operatorInit)).status,201);
+    assert.equal((await call(admin+"publish",operatorInit)).status,201);
+    assert.equal((await call(admin+"reply",operatorInit)).status,201);
+    db.prepare("UPDATE psva_comment_preview_window SET marker='dbtb-vita-rehearsal',expires_at=0,vita_code_hash=?,vita_code_until=0").run(code_sha256);
+    const safe={...env};delete safe.PREVIEW_OPERATOR_TOKEN;
+    const stage=(path,init)=>preview.fetch(new Request(root+path,init),safe);
+    assert.equal((await stage(roots)).status,200);
+    assert.equal((await stage(admin+"close",operatorInit)).status,404);
+    assert.equal((await stage(vita,body("A".repeat(16),{body:"not authorized"}))).status,404);
+    const ids=new Set();
+    for(let i=0;i<12;i++){
+      const response=await stage(vita,body(confirmation,{body:"Synthetic round "+i}));
+      assert.equal(response.status,201);
+      const data=await response.json();
+      assert.match(data.id,/^psva-preview-vita-root-[a-f0-9]{24}$/);
+      ids.add(data.id);
+      if(i===0)assert.equal((await stage(vita,body(confirmation,{body:"Synthetic round 0"}))).status,409);
+    }
+    assert.equal(ids.size,12);
+    assert.equal((await stage(vita,body(confirmation,{body:"Synthetic over cap"}))).status,409);
+    assert.equal((await (await stage(roots)).json()).items.length,10);
+    assert.equal((await call(admin+"close",operatorInit)).status,200);
+    assert.equal(db.prepare("SELECT count(*) AS n FROM comments").get().n,0);
+    assert.equal((await stage(roots)).status,404);
+  }finally{db.close();}
+});

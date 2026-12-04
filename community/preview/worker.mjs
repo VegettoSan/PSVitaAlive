@@ -11,7 +11,12 @@ const CODE_SECONDS = 5 * 60;
 const OPERATOR = "psva-preview-operator";
 const REPLIER = "psva-preview-replier";
 const OPEN_SECONDS = 30 * 60;
-const WINDOW = "singleton=1 AND closed=0 AND marker<>'' AND expires_at>unixepoch()";
+// Untimed mode is provisioned only in the isolated D1 by its owner. The
+// short-lived operator API below cannot switch a normal window to this mode.
+const REHEARSAL_MARKER = "dbtb-vita-rehearsal";
+const REHEARSAL_MAX = 12;
+const WINDOW = "singleton=1 AND closed=0 AND marker<>'' AND (expires_at>unixepoch() OR (marker='dbtb-vita-rehearsal' AND expires_at=0))";
+const VALID_CODE = "vita_code_hash=? AND (vita_code_until>unixepoch() OR (marker='dbtb-vita-rehearsal' AND vita_code_until=0))";
 const ROOTS_PATH = `/v1/apps/${APP}/comments`;
 const STATS_PATH = `/v1/apps/${APP}/stats`;
 const REPLIES_PATH = `/v1/comments/${ROOT}/replies`;
@@ -89,18 +94,21 @@ async function vitaPublish(request,db) {
     if (!message || [...message].length>180 ||
         /[\u0000-\u0008\u000b-\u001f\u007f]|[\uD800-\uDFFF]/u.test(message)) throw Error();
   } catch { return json({error:"Invalid synthetic comment"},400); }
-  // Single statement: only the authorized, active code can insert the fixed
-  // Vita ID. A replay never appends or updates a row, including a concurrent POST.
+  // Deterministic IDs make retransmission of the same text idempotent.
+  const fingerprint=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(hash+"\u001f"+message));
+  const id=VITA_ROOT+"-"+Array.from(new Uint8Array(fingerprint).slice(0,12),x=>x.toString(16).padStart(2,"0")).join("");
+  // The quota and insert are in one SQL statement. The original, short
+  // operator window still accepts just one insert with its original ID.
   const rows=await run(db,`INSERT INTO comments(id,app_id,user_id,status,body)
-    SELECT ?,?,?,'visible',? FROM ${WINDOW_TABLE} WHERE ${WINDOW}
-    AND vita_code_hash=? AND vita_code_until>unixepoch()
+    SELECT CASE WHEN marker=? THEN ? ELSE ? END,?,?,'visible',? FROM ${WINDOW_TABLE} WHERE ${WINDOW}
+    AND ${VALID_CODE}
+    AND (marker<>? OR (SELECT count(*) FROM comments WHERE app_id=? AND user_id=?)<?)
     ON CONFLICT(id) DO NOTHING RETURNING id`,
-    VITA_ROOT,APP,VITA_USER,"[Vita · Prueba] "+message,hash);
+    REHEARSAL_MARKER,id,VITA_ROOT,APP,VITA_USER,"[Vita · Prueba] "+message,hash,
+    REHEARSAL_MARKER,APP,VITA_USER,REHEARSAL_MAX);
   if (rows.length) return json({synthetic_test:true,id:rows[0].id},201);
-  const replay=await run(db,`SELECT 1 AS used FROM ${WINDOW_TABLE} WHERE ${WINDOW}
-    AND vita_code_hash=? AND vita_code_until>unixepoch()
-    AND EXISTS(SELECT 1 FROM comments WHERE id=? AND app_id=? AND user_id=?)`,hash,VITA_ROOT,APP,VITA_USER);
-  return replay.length ? json({error:"Test code already used"},409) : unavailable();
+  const authorizedCode=await run(db,`SELECT 1 AS recognized FROM ${WINDOW_TABLE} WHERE ${WINDOW} AND ${VALID_CODE}`,hash);
+  return authorizedCode.length ? json({error:"Synthetic comment already sent or trial quota reached"},409) : unavailable();
 }
 
 async function run(db, sql, ...values) {
@@ -151,12 +159,12 @@ async function operatorAction(action, db, request) {
       q(`UPDATE ${WINDOW_TABLE} SET closed=1,expires_at=0,vita_code_hash='',vita_code_until=0 WHERE singleton=1`),
       q(`DELETE FROM comments WHERE app_id=? AND id=? AND user_id=? AND ${guard}`,APP,REPLY,REPLIER),
       q(`DELETE FROM comments WHERE app_id=? AND id=? AND user_id=? AND ${guard}`,APP,ROOT,OPERATOR),
-      q(`DELETE FROM comments WHERE app_id=? AND id=? AND user_id=? AND ${guard}`,APP,VITA_ROOT,VITA_USER),
+      q(`DELETE FROM comments WHERE app_id=? AND (id=? OR id GLOB ?) AND user_id=? AND ${guard}`,APP,VITA_ROOT,VITA_ROOT+"-*",VITA_USER),
       q(`DELETE FROM ratings WHERE app_id=? AND user_id IN (?,?) AND ${guard}`,APP,OPERATOR,REPLIER),
       q(`UPDATE app_stats SET stars_4=0,stars_5=0,updated_at=unixepoch() WHERE app_id=? AND ${guard}`,APP),
-      q(`SELECT (SELECT count(*) FROM comments WHERE app_id=? AND id IN (?,?,?))
+      q(`SELECT (SELECT count(*) FROM comments WHERE app_id=? AND (id IN (?,?,?) OR (id GLOB ? AND user_id=?)))
         +(SELECT count(*) FROM ratings WHERE app_id=? AND user_id IN (?,?)) AS remaining`,
-        APP,ROOT,REPLY,VITA_ROOT,APP,OPERATOR,REPLIER)
+        APP,ROOT,REPLY,VITA_ROOT,VITA_ROOT+"-*",VITA_USER,APP,OPERATOR,REPLIER)
     ]);
     if (!outcome?.every(x=>x.success) || outcome[6]?.results?.[0]?.remaining!==0) throw Error("cleanup failed");
     return json({closed:true,remaining:0},200);
