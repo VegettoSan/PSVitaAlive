@@ -21,6 +21,7 @@
 #include "ui/ui_font.hpp"
 #include "ui/detail_wrap_cache.hpp"
 #include "ui/detail_expanded_layout.hpp"
+#include "network/community_preview.hpp"
 #include <psp2/io/stat.h>
 #include <psp2/touch.h>
 #include <psp2/kernel/threadmgr.h>
@@ -633,6 +634,17 @@ private:
     void drawTabs(int width);
     void drawCatalogPanel(int x, int y, int width, int height, bool splitMode);
     void drawDetailPanel(int x, int y, int width, int height);
+    ::psvitaalive::CommunityPreview community_;
+    bool communityVisible_=false,communityRatings_=false,communityHeaderFocus_=false,communityTouch_=false;
+    int communityFocus_=0,communityStars_=5,communityTouchX_=0,communityTouchY_=0;
+    std::string communityDraft_,communityName_,communityAppId_;
+    void openCommunity(bool ratings);
+    void closeCommunity();
+    void tickCommunity();
+    void drawCommunity();
+    void handleCommunityInput(uint32_t pressed);
+    void handleCommunityTouch(const SceTouchData& touch);
+    void communityActivate();
     void drawCatalogCard(const CatalogItem& item, int index, int x, int y, int width, int height, bool focused, int clipLeft, int clipTop, int clipRight, int clipBottom);
     LocalInstallInfo queryLocalInstall(const CatalogItem& item);
     bool detailNeedsGameFilesNotice(const CatalogItem& item, bool installed);

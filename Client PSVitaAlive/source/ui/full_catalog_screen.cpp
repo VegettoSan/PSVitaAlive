@@ -4219,6 +4219,7 @@ void FullCatalogScreen::drawStorageOverlay() {
 }
 
 void FullCatalogScreen::shutdown(){
+    community_.shutdown();
     stopAsyncInstallProbe();
     if(installedDataWorker_>=0){
         sceKernelWaitThreadEnd(installedDataWorker_,nullptr,nullptr);
@@ -5216,6 +5217,7 @@ void FullCatalogScreen::handleTouch() {
     }
     if (queueVisible_) { if(touchRet>0) handleQueueTouch(td); return; }
     if(updateCenterVisible_) { if(touchRet>0)handleUpdateTouch(td);return; }
+    if(communityVisible_){if(touchRet>0)handleCommunityTouch(td);return;}
     if (touchRet > 0 && td.reportNum > 0) navigationFocus_.touch();
     if (archiveWarningVisible_) {
         if (touchRet > 0 && td.reportNum > 0) {
@@ -6634,6 +6636,10 @@ void FullCatalogScreen::handleTouch() {
     // Contextual header action; exactly the same geometry used for drawing.
     if (const int i=selectedIndex();i>=0){
         const auto& tapItem=catalogView()[i];
+        if(!state_.linkNavigation&&state_.catalog==CatalogType::Homebrew){
+            if(DetailExpandedLayout::ratings(dx,dy,dw).contains(x,y)){openCommunity(true);return;}
+            if(DetailExpandedLayout::comments(dx,dy,dw).contains(x,y)){openCommunity(false);return;}
+        }
         const auto action=DetailExpandedLayout::action(dx,dy,dw);
         const auto local=queryLocalInstall(tapItem);
         const bool uninstallButton=state_.catalog==CatalogType::Homebrew && tapItem.titleId!="PSVAS1178" &&
@@ -7588,6 +7594,7 @@ void FullCatalogScreen::handleInput(){
         return;
     }
     if(updateCenterVisible_) {handleUpdateInput(framePressed,controllerPad.buttons|leftStickNavMask(controllerPad));return;}
+    if(communityVisible_){handleCommunityInput(framePressed);return;}
     if (installedDataVisible_) {
         const SceCtrlData& pad=controllerPad;
         static uint32_t prevIdAnalog=0;
@@ -8035,6 +8042,10 @@ if((pressed&SCE_CTRL_LTRIGGER)||(pressed&SCE_CTRL_RTRIGGER)){
     return;
 }if(installProgressActive_&&(pressed&SCE_CTRL_SQUARE)&&(installOutcome_==2)&&!installArchiveSourceUnavailable_&&shouldReportInstallFailure(installFailureKind_)&&!isNonReportableInstallError(installProgressMessage_)&&installProgressStage_!="Space"){trySendErrorReport("Installation failed",installProgressMessage_+" | file="+installProgressFile_);return;}if(installProgressActive_&&(pressed&SCE_CTRL_CIRCLE)){if(installOutcome_==1||installOutcome_==2||installOutcome_==3){if(installAcknowledge_)installAcknowledge_();if(installOutcome_==1&&installAllFinishedToast_){installAllFinishedToast_=false;showToast(::psvitaalive::L(::psvitaalive::TextId::ToastAllInstalled),2800);}reportUiState_=0;}else if(installCancel_)installCancel_();return;}if(installProgressActive_){if(pressed&(SCE_CTRL_CROSS|SCE_CTRL_TRIANGLE|SCE_CTRL_SQUARE|SCE_CTRL_UP|SCE_CTRL_DOWN|SCE_CTRL_LEFT|SCE_CTRL_RIGHT)){if(installOutcome_==0)showToast(::psvitaalive::L(::psvitaalive::TextId::ToastLockedCircleOnly),2400);}return;}if(catalogLoading_)return;
 if (handleChromeNavigation(pressed, nav, direct)) return;
+if(state_.mode==UiMode::SPLIT_DETAIL&&state_.catalog==CatalogType::Homebrew&&state_.activePanel==UiPanel::Detail&&!state_.linkNavigation&&!gallery_.focused){
+    if(communityHeaderFocus_){if(pressed&SCE_CTRL_CROSS){openCommunity(communityRatings_);return;}if(pressed&SCE_CTRL_CIRCLE||nav&SCE_CTRL_DOWN){communityHeaderFocus_=false;return;}if(nav&(SCE_CTRL_LEFT|SCE_CTRL_RIGHT)){communityRatings_=!communityRatings_;return;}}
+    else if((nav&SCE_CTRL_UP)&&state_.detailScroll==0){communityHeaderFocus_=true;communityRatings_=false;return;}
+}else communityHeaderFocus_=false;
 if(state_.mode==UiMode::SPLIT_DETAIL&&state_.activePanel==UiPanel::Detail&&!state_.linkNavigation&&gallery_.focused){
     if(pressed&SCE_CTRL_CIRCLE){gallery_.focused=false;return;}
     if(pressed&SCE_CTRL_CROSS){openGalleryViewer();return;}
@@ -10536,6 +10547,92 @@ skin::surface(skin::ui_atlas::ui_panel,cx,cardTop,cw,cardH,SURFACE2);
 }
 
 
+
+void FullCatalogScreen::openCommunity(bool ratings){
+    if(queueProtected_||queueVisible_||installProgressActive_||catalogLoading_||selfUpdateBusy_.load())return;
+    const int i=selectedIndex();if(i<0||state_.catalog!=CatalogType::Homebrew)return;
+    communityVisible_=true;communityRatings_=ratings;communityFocus_=0;communityStars_=5;
+    communityName_=catalogView()[i].name;communityAppId_=catalogView()[i].id;communityDraft_.clear();
+    communityTouch_=false;touchDown_=false;communityHeaderFocus_=false;
+    chromeConfirmAwaitRelease_=true;
+}
+void FullCatalogScreen::closeCommunity(){
+    communityVisible_=false;communityTouch_=false;communityHeaderFocus_=false;
+    std::string().swap(communityDraft_);std::string().swap(communityName_);std::string().swap(communityAppId_);
+    chromeConfirmAwaitRelease_=true;
+}
+void FullCatalogScreen::tickCommunity(){
+    if(communityVisible_&&(queueProtected_||queueVisible_||installProgressActive_||catalogLoading_||state_.mode!=UiMode::SPLIT_DETAIL))closeCommunity();
+    const int i=selectedIndex();
+    const bool selected=state_.mode==UiMode::SPLIT_DETAIL&&state_.catalog==CatalogType::Homebrew&&i>=0;
+    const std::string id=selected?catalogView()[i].id:"";
+    if(communityVisible_&&id!=communityAppId_)closeCommunity();
+    const bool allowed=selected&&!queueProtected_&&!queueVisible_&&!installProgressActive_&&!catalogLoading_&&!selfUpdateBusy_.load()&&!isTransitioning();
+    community_.tick(id,allowed);
+}
+void FullCatalogScreen::communityActivate(){
+    if(communityFocus_==0){communityRatings_=!communityRatings_;return;}
+    if(communityFocus_==1){if(communityRatings_)communityStars_=communityStars_%5+1;
+        else if(keyboard_.open(communityDraft_,::psvitaalive::L("COMM_DRAFT")))feedbackKeyboardField_=3;return;}
+    if(communityFocus_==2){if(!queueProtected_&&!installProgressActive_&&!community_.busy())community_.sendTest();return;}
+    community_.refresh();
+}
+void FullCatalogScreen::handleCommunityInput(uint32_t pressed){
+    if(pressed&SCE_CTRL_CIRCLE){closeCommunity();return;}
+    if(pressed&SCE_CTRL_UP)communityFocus_=std::max(0,communityFocus_-1);
+    if(pressed&SCE_CTRL_DOWN)communityFocus_=std::min(3,communityFocus_+1);
+    if(pressed&(SCE_CTRL_LEFT|SCE_CTRL_RIGHT)){
+        if(communityFocus_==1&&communityRatings_)communityStars_=std::max(1,std::min(5,communityStars_+((pressed&SCE_CTRL_RIGHT)?1:-1)));
+        else communityRatings_=!communityRatings_;
+    }
+    if(pressed&SCE_CTRL_CROSS)communityActivate();
+}
+void FullCatalogScreen::handleCommunityTouch(const SceTouchData& td){
+    if(td.reportNum>0){if(!communityTouch_){communityTouch_=true;communityTouchX_=td.report[0].x*SCREEN_W/1920;communityTouchY_=td.report[0].y*SCREEN_H/1088;}return;}
+    if(!communityTouch_)return;communityTouch_=false;
+    const int x=communityTouchX_,y=communityTouchY_;
+    if(y<52&&x>800){closeCommunity();return;}
+    if(y>=135&&y<180){communityRatings_=x>=480;communityFocus_=0;return;}
+    if(y>=374&&y<426){communityFocus_=1;if(communityRatings_){communityStars_=std::max(1,std::min(5,(x-36)/50+1));}else communityActivate();return;}
+    if(y>=440&&y<488){communityFocus_=x<480?2:3;communityActivate();}
+}
+void FullCatalogScreen::drawCommunity(){
+    startSkinFrame();vita2d_set_clear_color(BG);vita2d_clear_screen();
+    const auto& s=community_.stats();const bool ok=s.valid&&community_.id()==communityAppId_;
+    auto text=[&](int x,int y,int w,unsigned color,float scale,const std::string& value){drawMarqueeText(&font_,x,y,w,color,scale,value,false);};
+    auto box=[&](int x,int y,int w,int h,bool focus){skin::surface(skin::ui_atlas::ui_button_secondary,x,y,w,h,SURFACE2);if(focus)skin::focus(x,y,w,h,ACCENT);};
+    text(20,34,760,WHITE,1.28f,::psvitaalive::L("COMM_TITLE"));text(810,34,132,TEXT,.9f,"O Back");
+    skin::surface(skin::ui_atlas::ui_panel,12,52,936,76,SURFACE);
+    text(24,82,460,WHITE,1.30f,communityName_);
+    text(24,110,460,DIM,.85f,::psvitaalive::L("COMM_PREVIEW"));
+    text(516,80,200,WHITE,1.0f,ok?std::to_string(s.downloads):"—");
+    text(516,110,200,TEXT,.78f,::psvitaalive::L("COMM_DOWNLOADS"));
+    text(748,80,180,WHITE,1.0f,ok?std::to_string(s.comments):"—");
+    text(748,110,180,TEXT,.78f,::psvitaalive::L("COMM_COMMENTS"));
+    box(12,135,462,45,communityFocus_==0&&!communityRatings_);box(486,135,462,45,communityFocus_==0&&communityRatings_);
+    text(28,166,430,communityRatings_?TEXT:ACCENT,1.0f,::psvitaalive::L("COMM_COMMENTS"));
+    text(502,166,430,communityRatings_?ACCENT:TEXT,1.0f,::psvitaalive::L("COMM_RATINGS"));
+    if(communityRatings_){
+        char avg[32]="—";if(ok&&s.votes)sceClibSnprintf(avg,sizeof(avg),"%.2f / 5",s.average);
+        text(24,220,230,WHITE,1.24f,avg);
+        text(24,249,230,TEXT,.92f,ok?std::to_string(s.votes)+" "+::psvitaalive::L("COMM_RATINGS"):"—");
+        for(int i=0;i<5;++i){int y=196+i*31;text(295,y+22,55,TEXT,.9f,std::to_string(5-i));vita2d_draw_rectangle(350,y+7,500,14,SURFACE2);
+            if(ok&&s.votes)vita2d_draw_rectangle(350,y+7,static_cast<int>(500.0*s.histogram[4-i]/s.votes),14,ACCENT);
+            text(864,y+22,72,TEXT,.9f,ok?std::to_string(s.histogram[4-i]):"—");}
+    }else{
+        skin::surface(skin::ui_atlas::ui_panel,12,190,936,170,SURFACE);
+        text(28,230,900,WHITE,1.0f,::psvitaalive::L("COMM_COMMENTS_PENDING"));
+        text(28,266,900,TEXT,.92f,::psvitaalive::L("COMM_DRAFT_NOTE"));
+    }
+    box(12,374,936,52,communityFocus_==1);
+    if(communityRatings_){for(int i=0;i<5;++i)text(36+i*50,408,44,i<communityStars_?ACCENT:DIM,1.24f,std::to_string(i+1));text(318,408,600,TEXT,.92f,::psvitaalive::L("COMM_LOCAL_RATING"));}
+    else text(26,408,906,WHITE,1.0f,communityDraft_.empty()?::psvitaalive::L("COMM_DRAFT"):communityDraft_);
+    box(12,440,462,48,communityFocus_==2);box(486,440,462,48,communityFocus_==3);
+    text(28,471,430,WHITE,.95f,::psvitaalive::L("COMM_TEST_POST"));text(502,471,430,WHITE,.95f,::psvitaalive::L("COMM_REFRESH"));
+    text(20,522,920,TEXT,.9f,community_.status().empty()?"—":community_.status());
+    finishUiFrame();
+}
+
 void FullCatalogScreen::drawDetailPanel(int x,int y,int w,int h){
     if(w<=0 || h<=0) return;
     // During the first/last pixels of the sliding panel, the content's
@@ -10553,14 +10650,14 @@ skin::surface(skin::ui_atlas::ui_panel,x,y,w,h,PANEL);
     const bool active = (state_.mode == UiMode::SPLIT_DETAIL && state_.activePanel == UiPanel::Detail);
     skin::surface(skin::ui_atlas::ui_panel,x,y,w,DETAIL_HEADER_H,SURFACE);
     // A narrow opening strip is only chrome; avoid recalculating text for every transition pixel.
-    if(w<420){vita2d_disable_clipping();return;}
+    if(w<680){vita2d_disable_clipping();return;}
     const auto li=queryLocalInstall(it);
     const bool installed=isInstallBadgeState(li);
     const auto* job=queuedJobFor(it);
     const bool canUninstall=state_.catalog==CatalogType::Homebrew && it.titleId!="PSVAS1178" && installed;
     const bool request=!canUninstall && itemEligibleForDataRequest(it);
     const auto action=DetailExpandedLayout::action(x,y,w);
-    const int titleX=x+112, titleW=std::max(20,action.x-titleX-12);
+    const int titleX=x+112, titleW=276;
     drawImage(!it.icon.empty()?it.icon:it.cover,"app",x+12,y+12,88,88);
     auto line=[&](int baseline,float scale,unsigned color,const std::string& text,bool marquee){
         drawMarqueeText(&font_,titleX,y+baseline,titleW,color,scale,text,marquee,x,y,x+w,y+DETAIL_HEADER_H);
@@ -10592,12 +10689,12 @@ skin::surface(skin::ui_atlas::ui_panel,x,y,w,h,PANEL);
         }
     }else if(!it.titleId.empty())status=::psvitaalive::L(::psvitaalive::TextId::InstallStateNotInstalled);
     if(!status.empty()){
-        skin::surface(skin::ui_atlas::ui_badge,action.x,y+8,action.w,27,SURFACE2);
-        drawMarqueeText(&font_,action.x+8,y+28,action.w-16,statusColor,.85f,status,true,x,y,x+w,y+DETAIL_HEADER_H);
+        skin::surface(skin::ui_atlas::ui_badge,x+12,y+104,158,42,SURFACE2);
+        drawMarqueeText(&font_,x+18,y+122,146,statusColor,.78f,status,true,x,y,x+w,y+DETAIL_HEADER_H);
     }
     vita2d_enable_clipping();vita2d_set_clip_rectangle(x,y,x+w,y+h);
     if(!li.installedVersion.empty())
-        drawMarqueeText(&font_,action.x+4,y+52,action.w-8,TEXT,.85f,
+        drawMarqueeText(&font_,x+18,y+142,146,TEXT,.73f,
             std::string("v")+li.installedVersion,false,x,y,x+w,y+DETAIL_HEADER_H);
     if(!state_.linkNavigation && (canUninstall||request)){
         const unsigned tint=canUninstall?RGBA8(0xF0,0xA0,0xA0,255):RGBA8(0xFF,0xB0,0x20,255);
@@ -10608,6 +10705,22 @@ skin::surface(skin::ui_atlas::ui_panel,x,y,w,h,PANEL);
         const std::string label=canUninstall?std::string("△ ")+::psvitaalive::L("ID_UNINSTALL_BUTTON"):
             std::string(::psvitaalive::L(::psvitaalive::TextId::RequestData));
         skin::hint(&font_,action.x+8,action.y+28,action.w-16,tint,.95f,label.c_str(),true,27);
+    }
+    if(state_.catalog==CatalogType::Homebrew){
+        const auto d=DetailExpandedLayout::downloads(x,y,w),r=DetailExpandedLayout::ratings(x,y,w),c=DetailExpandedLayout::comments(x,y,w);
+        const auto& s=community_.stats();const bool ok=community_.id()==it.id&&s.valid;
+        auto card=[&](DetailGalleryRect a,const std::string& value,const char* label){
+            skin::surface(skin::ui_atlas::ui_button_secondary,a.x,a.y,a.w,a.h,SURFACE2);
+            drawMarqueeText(&font_,a.x+8,a.y+25,a.w-16,WHITE,1.0f,value,false,x,y,x+w,y+DETAIL_HEADER_H);
+            drawMarqueeText(&font_,a.x+8,a.y+49,a.w-16,TEXT,.78f,label,false,x,y,x+w,y+DETAIL_HEADER_H);
+        };
+        card(d,ok?std::to_string(s.downloads):"—",::psvitaalive::L("COMM_DOWNLOADS"));
+        char avg[32]="—";if(ok&&s.votes)sceClibSnprintf(avg,sizeof(avg),"%.2f",s.average);
+        const std::string votes=ok?std::to_string(s.votes)+" "+::psvitaalive::L("COMM_RATINGS"):std::string(::psvitaalive::L("COMM_RATINGS"));
+        card(r,avg,votes.c_str());
+        skin::surface(skin::ui_atlas::ui_button_secondary,c.x,c.y,c.w,c.h,SURFACE2);
+        drawMarqueeText(&font_,c.x+12,c.y+32,c.w-24,WHITE,.95f,std::string(::psvitaalive::L("COMM_COMMENTS"))+"   "+(ok?std::to_string(s.comments):"—")+"  >",false,x,y,x+w,y+DETAIL_HEADER_H);
+        if(communityHeaderFocus_&&active){const auto a=communityRatings_?r:c;skin::focus(a.x,a.y,a.w,a.h,ACCENT);}
     }
     // Restore the enclosing panel after drawing the contextual action.
     vita2d_enable_clipping();
@@ -14627,6 +14740,7 @@ void FullCatalogScreen::draw(){
     }
     if(queueVisible_ || (queueProtected_ && gProtectionActive)) { drawQueueScreen(); return; }
     if(updateCenterVisible_) {drawQueueScreen(true);return;}
+    if(communityVisible_){drawCommunity();return;}
     // Storage dialogs own all input. Draw just the topmost dialog over a
     // theme-colored backdrop, not a live catalog or another hidden dialog.
     // Do not change update/poll/input logic or GPU pool lifetime.
@@ -14709,6 +14823,9 @@ void FullCatalogScreen::draw(){
                 feedbackBody_=result;
                 refreshFeedbackWrap();
                 feedbackScrollY_=0;
+            } else if(accepted && target==3 && communityVisible_) {
+                communityDraft_=result;
+                if(communityDraft_.size()>500){size_t n=500;while(n>0&&(static_cast<unsigned char>(communityDraft_[n])&0xc0)==0x80)--n;communityDraft_.resize(n);}
             } else if(accepted && target==0) {
                 completeSearch(result);
             }
@@ -14809,6 +14926,7 @@ void FullCatalogScreen::draw(){
     protectionTick();
     protectionServiceMascot();
     updateAnimations();
+    tickCommunity();
     if(!updateCenterVisible_)advanceInstallFilterScan();
     advanceUpdateScan();
     refreshVisibleQueueInstallStatus();
@@ -14840,7 +14958,7 @@ void FullCatalogScreen::openArchiveServiceWarningIfReady() {
         themeSetupVisible_ || newsVisible_ || essentialPluginsModal_ ||
         essentialInstallRunning_ || pluginRebootModal_ || pspSetupModal_ ||
         filterModalOpen_ || webQrVisible_ || reportConfirmVisible_ ||
-        dataRequestConfirmVisible_ || keyboard_.active() ||
+        dataRequestConfirmVisible_ || communityVisible_ || keyboard_.active() ||
         (installAllPhase_ != InstallAllPhase::Hidden &&
          installAllPhase_ != InstallAllPhase::Running) ||
         state_.mode == UiMode::SETTINGS || isTransitioning())
