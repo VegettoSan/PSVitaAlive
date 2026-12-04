@@ -36,6 +36,16 @@
       "n": "VPK",
       "u": "https://archive.org/download/psvitaalive-zenonia5-psvita-port/zenonia5-psvita-port%20v0.2.vpk",
       "rec": true
+    },
+    {
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/psvitaalive-zenonia5-psvita-port/11%20-%20Zenonia5-psvita-port%201.1.3%20-%20Game%20Files%20for%20PSVA.zip",
+      "sz": 77043014,
+      "xp": "ux0:data/",
+      "ips": [
+        "zenonia5ios"
+      ]
     }
   ]
 }

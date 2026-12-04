@@ -36,6 +36,16 @@
       "n": "VPK",
       "u": "https://archive.org/download/psvitaalive-real-racing-hd-vita/real-racing-hd-vita%20v1.0.0.vpk",
       "rec": true
+    },
+    {
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/psvitaalive-real-racing-hd-vita/12%20-%20Real-Racing-HD%201.04%20-%20Game%20Files%20for%20PSVA.zip",
+      "sz": 219481924,
+      "xp": "ux0:data/",
+      "ips": [
+        "realracinghd"
+      ]
     }
   ]
 }

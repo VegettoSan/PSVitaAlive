@@ -36,6 +36,16 @@
       "n": "VPK",
       "u": "https://archive.org/download/psvitaalive-feanor-ios-vita/feanor-ios-vita%20v0.1.0.vpk",
       "rec": true
+    },
+    {
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/psvitaalive-feanor-ios-vita/16%20-%20Feanor%201.0.4%20-%20Game%20Files%20for%20PSVA.zip",
+      "sz": 60036882,
+      "xp": "ux0:data/",
+      "ips": [
+        "feanor"
+      ]
     }
   ]
 }

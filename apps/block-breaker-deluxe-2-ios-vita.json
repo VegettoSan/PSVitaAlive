@@ -36,6 +36,16 @@
       "n": "VPK",
       "u": "https://archive.org/download/psvitaalive-block-breaker-deluxe-2-ios-vita/block-breaker-deluxe-2-ios-vita%20v0.1.vpk",
       "rec": true
+    },
+    {
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/psvitaalive-block-breaker-deluxe-2-ios-vita/02%20-%20Block-Breaker-Deluxe-2%201.1.7%20-%20Game%20Files%20for%20PSVA.zip",
+      "sz": 120361992,
+      "xp": "ux0:data/",
+      "ips": [
+        "bbdeluxe2"
+      ]
     }
   ]
 }

@@ -36,6 +36,16 @@
       "n": "VPK",
       "u": "https://archive.org/download/psvitaalive-real-soccer-2010-vita/real-soccer-2010-vita%20v1.0.0.vpk",
       "rec": true
+    },
+    {
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/psvitaalive-real-soccer-2010-vita/24%20-%20Real-Soccer-2010%201.1.0%20-%20Game%20Files%20for%20PSVA.zip",
+      "sz": 129349244,
+      "xp": "ux0:data/",
+      "ips": [
+        "realsoccer10"
+      ]
     }
   ]
 }

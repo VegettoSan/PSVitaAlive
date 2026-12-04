@@ -36,6 +36,16 @@
       "n": "VPK",
       "u": "https://archive.org/download/psvitaalive-brothers-in-arms-hour-of-heroes-vita/brothers-in-arms-hour-of-heroes-vita%20v0.1.vpk",
       "rec": true
+    },
+    {
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/psvitaalive-brothers-in-arms-hour-of-heroes-vita/20%20-%20Brothers-In-Arms-Hour-of-Heroes%201.3.1%20-%20Game%20Files%20for%20PSVA.zip",
+      "sz": 252460764,
+      "xp": "ux0:data/",
+      "ips": [
+        "brothersinarmshourofheroes"
+      ]
     }
   ]
 }

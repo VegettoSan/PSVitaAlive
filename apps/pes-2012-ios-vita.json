@@ -36,6 +36,16 @@
       "n": "VPK",
       "u": "https://archive.org/download/psvitaalive-pes-2012-ios-vita/pes-2012-ios-vita%20v0.2.0-preview.vpk",
       "rec": true
+    },
+    {
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/psvitaalive-pes-2012-ios-vita/09%20-%20PES-2012%201.0.2%20-%20Game%20Files%20for%20PSVA.zip",
+      "sz": 391954087,
+      "xp": "ux0:data/",
+      "ips": [
+        "pes2012ios"
+      ]
     }
   ]
 }

@@ -36,6 +36,16 @@
       "n": "VPK",
       "u": "https://archive.org/download/psvitaalive-the-sims-3-ambitions-ios-vita/the-sims-3-ambitions-ios-vita%20v0.1.vpk",
       "rec": true
+    },
+    {
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/psvitaalive-the-sims-3-ambitions-ios-vita/14%20-%20The-Sims-3-Ambitions%201.1.84%20-%20Game%20Files%20for%20PSVA.zip",
+      "sz": 487538621,
+      "xp": "ux0:data/",
+      "ips": [
+        "sims3ambitions"
+      ]
     }
   ]
 }

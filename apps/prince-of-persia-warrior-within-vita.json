@@ -37,6 +37,16 @@
       "n": "VPK",
       "u": "https://archive.org/download/psvitaalive-prince-of-persia-warrior-within-vita/prince-of-persia-warrior-within-vita%20v1.1.1.vpk",
       "rec": true
+    },
+    {
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/psvitaalive-prince-of-persia-warrior-within-vita/19%20-%20Prince-of-Persia-Warrior-Within%201.0.7%20-%20Game%20Files%20for%20PSVA.zip",
+      "sz": 732259941,
+      "xp": "ux0:data/",
+      "ips": [
+        "princeofpersiawarriorwithin"
+      ]
     }
   ]
 }

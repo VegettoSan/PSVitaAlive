@@ -36,6 +36,16 @@
       "n": "VPK",
       "u": "https://archive.org/download/psvitaalive-inotia2-vita/inotia2-vita%20v1.2.0.vpk",
       "rec": true
+    },
+    {
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/psvitaalive-inotia2-vita/08%20-%20Inotia2%201.1.41%20-%20Game%20Files%20for%20PSVA.zip",
+      "sz": 93584957,
+      "xp": "ux0:data/",
+      "ips": [
+        "inotia2"
+      ]
     }
   ]
 }
