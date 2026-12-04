@@ -241,7 +241,8 @@ assert header.count('L("GAME_FILES_MISSING_NOTICE")') == 1
 assert header.count("detailNeedsGameFilesNotice(it,installed)") == 1
 assert "li.state==LocalInstallState::UpdateAvailable||li.dataUpdateAvailable" in header
 assert "warningBg" not in header and "ny = y + 103" not in header
-assert "action.w-16,statusColor,.85f,status,true" in header
+assert "x+18,y+122,146,statusColor,.78f,status,true" in header
+assert "DetailExpandedLayout::downloads" in header and "DetailExpandedLayout::ratings" in header and "DetailExpandedLayout::comments" in header
 for language in ("en","es","de","fr","it","pt-BR","pt-PT","ru"):
     lang=(root / "assets/lang" / (language+".lang")).read_text(encoding="utf-8")
     assert len(re.findall(r"^GAME_FILES_MISSING_NOTICE=.+$",lang,re.M)) == 1, language
