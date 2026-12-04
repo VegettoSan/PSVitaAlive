@@ -5,3 +5,5 @@ Instalar VPK junto al cliente estable, Wi-Fi conectada y reloj correcto. X prueb
 
 ## Corrección del primer build
 CI 47295369360 compiló las fuentes y verificó el bundle, pero falló al enlazar: faltaba SceAppMgr_stub para vita2d y libcurl necesitaba zstd/z después de curl. Se corrige el enlace estático del VPK independiente; no cambia main ni política TLS. El mantenedor confirmó mantener la ruta original ux0:data/psva_tls_diag/result.log (no mover al directorio del cliente).
+
+CI 47334371783: enlace y SELF correctos; vita_create_vpk dividió la ruta absoluta con espacios. Empaquetado explícito con recursos copiados a nombres relativos simples, como el cliente principal. Verificar nuevo CI.

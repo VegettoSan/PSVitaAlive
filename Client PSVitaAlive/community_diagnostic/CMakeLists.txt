@@ -25,6 +25,17 @@ target_link_libraries(PSVACommunityTLS
   curl ssl crypto zstd z m
   "-Wl,--start-group" stdc++ pthread "-Wl,--end-group")
 vita_create_self(eboot.bin PSVACommunityTLS UNSAFE)
-vita_create_vpk(PSVACommunityTLS.vpk PSVACTLS1 eboot.bin VERSION "01.00" NAME "PSVitaAlive TLS Diagnostic"
-  FILE "${CA_BUNDLE}" community/ca-bundle.pem
-  FILE "${CA_NOTICE}" community/CA-NOTICE.txt)
+# vita_create_vpk's FILE argument expansion splits absolute paths with spaces.
+# Stage files with simple names in the build directory and use the same
+# explicit packer approach as the main client.
+configure_file("${CA_BUNDLE}" "${CMAKE_CURRENT_BINARY_DIR}/community-ca.pem" COPYONLY)
+configure_file("${CA_NOTICE}" "${CMAKE_CURRENT_BINARY_DIR}/community-ca-notice.txt" COPYONLY)
+add_custom_command(OUTPUT "${CMAKE_CURRENT_BINARY_DIR}/PSVACommunityTLS.vpk"
+  COMMAND ${VITA_MKSFOEX} -d PARENTAL_LEVEL=1 -s APP_VER=01.00 -s TITLE_ID=PSVACTLS1 "PSVitaAlive TLS Diagnostic" diagnostic-param.sfo
+  COMMAND ${VITA_PACK_VPK} -a "community-ca.pem=community/ca-bundle.pem"
+    -a "community-ca-notice.txt=community/CA-NOTICE.txt"
+    -s diagnostic-param.sfo -b eboot.bin PSVACommunityTLS.vpk
+  WORKING_DIRECTORY "${CMAKE_CURRENT_BINARY_DIR}"
+  DEPENDS eboot.bin-self "${CMAKE_CURRENT_BINARY_DIR}/community-ca.pem" "${CMAKE_CURRENT_BINARY_DIR}/community-ca-notice.txt"
+  VERBATIM)
+add_custom_target(PSVACommunityTLS-package ALL DEPENDS "${CMAKE_CURRENT_BINARY_DIR}/PSVACommunityTLS.vpk")
