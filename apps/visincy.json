@@ -13,9 +13,9 @@
   ],
   "req": "- no data",
   "st": "Archive",
-  "v": "build-15",
+  "v": "build-18",
   "vd": "2026-12-04",
-  "sz": 2224903,
+  "sz": 2226461,
   "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/visincy/a48830c7df0db55b9c82f9da0e60c2fd8ee4de6779f871a4b5e69100147df950.png",
   "ss": [
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/visincy/e22d43e838db81c03c39a502f2fddb9857feb80cc806175146faea2313cab6e3.png"
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/ai7en/Visincy/releases/download/build-15/Visincy.vpk",
+      "u": "https://github.com/ai7en/Visincy/releases/download/build-18/Visincy.vpk",
       "rec": true
     }
   ]
