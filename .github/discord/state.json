@@ -1441,7 +1441,7 @@
       "version": "v.1.0"
     },
     "GOFVITA00": {
-      "version": "01.00"
+      "version": "01.01"
     },
     "GOLF55533": {
       "version": "v.1.0"
@@ -2269,7 +2269,7 @@
       "version": "v.1.0"
     },
     "NFSCVITA0": {
-      "version": "0.3.0"
+      "version": "0.4.0"
     },
     "NFSHP0000": {
       "version": "v.1.0"
@@ -2284,7 +2284,7 @@
       "version": "1.00"
     },
     "NFSSE0001": {
-      "version": "1.6.0"
+      "version": "1.6.1"
     },
     "NFSU2VITA": {
       "version": "0.9.4"
@@ -3943,7 +3943,7 @@
       "version": "1.5"
     },
     "VISN00001": {
-      "version": "build-13"
+      "version": "build-15"
     },
     "VITABOOKS": {
       "version": "v.1.0"
