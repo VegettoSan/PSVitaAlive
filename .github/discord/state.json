@@ -126,6 +126,9 @@
     "ADRINSTAL": {
       "version": "v.1.15"
     },
+    "ADVENA001": {
+      "version": "1.0.0"
+    },
     "ADVSLOP00": {
       "version": "0.1.0"
     },
@@ -1668,6 +1671,9 @@
     "IPAV00001": {
       "version": "v.1.1"
     },
+    "IRONMAN02": {
+      "version": "0.2.0"
+    },
     "ISAACR001": {
       "version": "0.2.0"
     },
@@ -2663,6 +2669,9 @@
     },
     "PSVAER004": {
       "version": "1.0.0"
+    },
+    "PSVAUDIRS": {
+      "version": "0.1-alpha"
     },
     "PSVBB3U00": {
       "version": "1.0"
