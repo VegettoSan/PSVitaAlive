@@ -3,6 +3,8 @@
 
 For current PSVitaAlive Game Files, values are relative to ux0:data/,
 not to links[].extract_path. App folder ZIPs do not use installed_paths.
+Rayman Fiesta Run has a documented root-level extraction exception; its
+installed files are outside the supported data-manager scope.
 No network access, deletion, or generated catalog changes.
 """
 import json
@@ -20,7 +22,7 @@ def valid_path(value):
 
 def main():
     errors=[]
-    external_apps=app_apps=ext_links=app_links=0
+    external_apps=app_apps=ext_links=app_links=root_apps=root_links=0
     shared={}
     drifter=False
     for file in sorted((ROOT/"apps").glob("*.json")):
@@ -47,16 +49,26 @@ def main():
             elif dest in ("ux0:app/",f'ux0:app/{app["title_id"]}/'):
                 app_links+=1;types.add("app")
                 if paths is not None:errors.append(f"{location}: app Game Files must omit installed_paths")
+            elif (dest == "ux0:" and app["id"] == "rayman-fiesta-run-vita"
+                  and app["title_id"] == "PSVRFR001"):
+                # The ZIP already contains raymanfiesta/ (upstream requires
+                # ux0:raymanfiesta/ to avoid Vita directory-depth limits).
+                # Do not register this root as relative to ux0:data/ or
+                # grant the data manager permission to delete it.
+                root_links+=1;types.add("root")
+                if "installed_paths" in link:
+                    errors.append(f"{location}: root Game Files must omit installed_paths")
             else:errors.append(f"{location}: unknown Game Files destination {dest!r}")
         if types=={"data"}:external_apps+=1
         elif types=={"app"}:app_apps+=1
+        elif types=={"root"}:root_apps+=1
         else:errors.append(f"{file.name}: mixes Game Files data and app destinations")
         if app["id"]=="the-drifter":
             drifter=len(game)==1 and game[0].get("extract_path")=="ux0:app/" and "installed_paths" not in game[0]
     if not drifter:errors.append("The Drifter must extract ZIP title-id root under ux0:app/")
-    print(f"Game Files: data apps={external_apps}, app apps={app_apps}, data links={ext_links}, app links={app_links}")
+    print(f"Game Files: data apps={external_apps}, app apps={app_apps}, data links={ext_links}, app links={app_links}, root apps={root_apps}, root links={root_links}")
     print("Shared roots:",{k:sorted(set(v)) for k,v in shared.items() if len(set(v))>1})
-    if external_apps+app_apps == 0:
+    if external_apps+app_apps+root_apps == 0:
         errors.append("no applications with Game Files found")
     if errors:
         for message in errors:print("ERROR:",message,file=sys.stderr)
