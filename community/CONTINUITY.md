@@ -1,0 +1,85 @@
+# PSVitaAlive Community — continuidad
+Fecha: 2026-12-04 (Colombia). Revisión de referencia: 2e6dcd99a09320d31ffe37ba745a94e8d7d2ed8f.
+**Próxima tarea aprobada: preparar rama de diagnóstico, módulo HTTPS seguro para Vita y VPK de prueba. No implementado ni compilado todavía.**
+
+## Documentos principales
+- [Diseño visual V3 aprobado](../docs/COMMUNITY_SYSTEM_DESIGN_20261204.md): conservar geometría y navegación, cabecera 152 px e icono 88 px propuestos, métricas a derecha, comunidad fullscreen Comments/Ratings, teclado propio y respuestas directas sin anidamiento.
+- [README técnico e historial](README.md): migraciones, despliegue, contratos y pruebas por versión. Sus notas antiguas no representan el estado actual.
+- [Plan TLS y criterios de aceptación](TLS_VITA_VALIDATION.md): siguiente fase exacta.
+- [TLS del descargador existente](../docs/NETWORK_TLS.md).
+
+## Estado consolidado
+Arquitectura oficial apps/ + authors/ + categories/ → Actions → catalog.json + authors.json + categories.json → cliente y web. No editar generados ni sustituir catálogo por D1. Infraestructura gratuita; GitHub Pages continúa alojando la web, Cloudflare Worker/D1 para funciones dinámicas, sin proxy de archivos ni servidor propio. Descargas y lectura anónimas; cuentas para publicar/votar/reportar, una valoración editable por usuario/app. Vinculación de Vita mediante código en PC/teléfono; GitHub primero como propuesta, Google/Discord después. No introducir secretos en VPK. No avanzar de fase sin validación.
+
+## Infraestructura ya configurada
+| Recurso | Estado |
+|---|---|
+| Dominio | vegettosandev.com, Spaceship, DNS Cloudflare |
+| Worker | psvitaalive-community-api |
+| Custom Domain | https://api-psvitaalive.vegettosandev.com |
+| Entorno | Production del Worker, datos de desarrollo |
+| D1 | psvitaalive-community-dev; binding DB |
+| Worker desplegado | 0.0.6; código community/src/worker.js; despliegue manual |
+| Escrituras públicas | COMMUNITY_DOWNLOAD_EVENTS_ENABLED ausente o distinto de true; **no activar** |
+| Piloto | COMMUNITY_PILOT_TOKEN retirado según mantenedor; no recrear |
+| WAF | ruta /v1/psvitaalive/download-events; propuesta aplicada 20 peticiones/10 s por IP, Block 10 s; bloqueo real en petición 21 |
+| Actions | COMMUNITY_SYNC_ENABLED=true según mantenedor; secrets CLOUDFLARE_API_TOKEN, CLOUDFLARE_ACCOUNT_ID, CLOUDFLARE_D1_DATABASE_ID |
+El token de Actions se limita a Account > D1 > Edit de cuenta seleccionada, no Global API Key. No exponer valores ni reutilizar en cliente. No se dispone de acceso directo al dashboard Cloudflare; configuración confirmada por mantenedor, no inspección directa. Revisar workers.dev/preview deshabilitados antes de apertura. No contratar servicios de pago.
+
+## D1: migraciones completadas
+- 0001_initial.sql: apps, app_stats, users, sessions, comments, ratings, download_events, reports, moderation_logs.
+- 0002_comment_replies.sql: parent_comment_id, índice, dos triggers; solo respuestas a raíz visible de misma app, identidad inmutable.
+- 0003_download_event_aggregation.sql: agregación atómica AFTER INSERT, duplicados no incrementan.
+- 0004_download_event_daily_budget.sql: tabla de presupuesto y trigger, máximo 2000 eventos nuevos por día UTC (19:00 Colombia); no equivale a 2000 descargas ni a garantía de cuota Cloudflare.
+Última verificación confirmada por mantenedor: 10 tablas propias, 11 índices explícitos, 4 triggers, PRAGMA foreign_key_check sin filas. No repetir migraciones/ALTER TABLE; no borrar datos. Antes de nuevas migraciones, /bookmark. D1 consola aplana comentarios --; pegar sentencias sin comentario inicial, triggers completos BEGIN/END. Conciliar historial manual antes de Wrangler.
+
+[Sincronizador](scripts/sync_catalog.py): lee solo catalog.json oficial compacto v2, referencia id + title_id, conserva stats e historial, rechaza conflictos, lotes de 25. Title IDs históricos con espacios se preservan exactamente (crow-country y red-space-vita). Primera sincronización verificó 1476 referencias activas (snapshot, no recuento actual). Remote-preview [47283719461](https://github.com/VegettoSan/PSVitaAlive/actions/runs/47283719461) y apply [47283894269](https://github.com/VegettoSan/PSVitaAlive/actions/runs/47283894269) exitosos. [Workflow](../.github/workflows/community-catalog-sync.yml) recibe psvitaalive_catalog_ready; primera ejecución automática tras publicación real todavía no constatada en esta sesión. Ausentes se informan, no desactivan: política de bajas pendiente. No borrar historial ni reutilizar ID.
+
+## API y pruebas
+GET /v1/health; GET /v1/apps/{id}/stats; GET /v1/apps/stats?id=vitashell&id=vitaforge (máximo 25, deduplicados). Cero real, average_rating null sin votos; cache max-age=60 en éxito (no implica caché edge efectiva). CORS lectura https://vegettosan.github.io. 0.0.3 corrige parámetros UTM conocidos.
+
+POST /v1/internal/download-pilot: privado, cerrado sin secreto. 0.0.4 rechazaba POST vacío PowerShell 5.1, 0.0.5 acepta stream cero bytes. Prueba real del mantenedor exitosa: status passed, synthetic_test true, 7 eventos únicos, 2 descargas, 1 actualización, 1 game/data, 1 instalación, 1 solicitud, 1 clic web, comentarios/estrellas cero, 0 filas de fixture restantes. No reactivar piloto; desde 0004 consumiría presupuesto aunque limpie fixture.
+
+POST /v1/psvitaalive/download-events: ruta vigente desde 0.0.6 (no la ruta preliminar del diseño V3). Cerrada por defecto. JSON UTF-8 máximo 1024 bytes, event_id UUIDv4 minúsculo persistente, app_id oficial, event_type, source. Solo host HTTPS exacto; Vita sin Origin, web_click con origen web permitido. 201 accepted, 200 duplicate, 409 conflicto, 404 app no disponible, 400/413/415 inválido, 403 origen/fuente, 429 cuota, 503 desactivado/fallo; respetar Retry-After. D1 batch condicionado a triggers, app activa con stats y presupuesto. No incrementar también desde JS, no REPLACE. Mismo UUID ante respuesta ambigua. No IP ni ID hardware en D1. Origin y UUID no prueban descargas genuinas.
+
+app_completed/update_completed incrementan total de descargas (update es subconjunto); game_data_completed, installation_completed, download_requested y web_click separados; bgdl_handoff no prueba finalización. No contar segmentos, reintentos, extracción, instalación de archivo previamente descargado, inicio ni cancelación como nueva descarga completa. Definir qué eventos enviar para ahorrar cuota.
+
+**Validaciones reales del 4 de diciembre:**
+- POST 0.0.6 cerrado desde PowerShell: {"error":"Download event collection disabled"}.
+- WAF: peticiones 1–20 HTTP 503; petición 21 HTTP 429; prueba detenida. No se habilitó escritura. Resultado de una ruta/IP, no garantía contra ataques distribuidos.
+- [CI 47291324009](https://github.com/VegettoSan/PSVitaAlive/actions/runs/47291324009): 13 pruebas API, 9 eventos SQL, 4 sincronización y smoke schema exitosos. SQLite con adaptador D1 simulado no sustituye prueba remota de ingestión habilitada.
+No repetir pruebas ni migraciones salvo necesidad. No sembrar eventos ficticios en apps reales.
+
+Verificación no destructiva si se necesita:
+```sql
+SELECT type, COUNT(*) AS total FROM sqlite_master WHERE name NOT LIKE 'sqlite_%' AND name NOT LIKE '_cf_%' GROUP BY type;
+PRAGMA foreign_key_check;
+SELECT COUNT(*) AS events FROM download_events;
+SELECT COUNT(*) AS active FROM apps WHERE active=1;
+SELECT COUNT(*) AS missing_stats FROM apps a LEFT JOIN app_stats s ON s.app_id=a.id WHERE a.active=1 AND s.app_id IS NULL;
+```
+Events esperado cero mientras no se abra escritura ni se reactive piloto. Si cambia, investigar, nunca resetear. Recuento de apps puede crecer.
+
+## Próxima fase exacta
+Usuario aprobó preparar rama y VPK de diagnóstico y pidió documentar continuidad. No se ha creado rama aún. Revisar HEAD de main (catálogo cambia mientras trabajamos), rama sugerida feature/community-tls-diagnostic. No publicar release ni integrar cliente funcional en main antes de validar.
+1. Leer TLS_VITA_VALIDATION.md. Revisar http_client.cpp/.hpp, curl_lifecycle.cpp, proxy de curl.h, CMakeLists.txt, inicialización de red y patrón de hilos del cliente. Actual applyVitaSslDefaults desactiva VERIFYHOST/VERIFYPEER; no reutilizar para comunidad ni cambiar descargador heredado.
+2. CommunityHttpClient independiente: easy handle propio, host HTTPS fijo, VERIFYHOST=2, VERIFYPEER=1, CAINFO local de solo lectura, TLS >=1.2, HTTPS exclusivo, FOLLOWLOCATION=0, NOSIGNAL, verificar resultados setopt y abortar si falla. IPv4/HTTP1.1 inicial. Compartir ciclo global curl; nunca cleanup mientras otros workers activos.
+3. Bundle Mozilla/curl oficial versionado, verificar SHA-256 y licencia; empaquetar mediante CMake; ruta propuesta app0:community/ca-bundle.pem. No seleccionado aún. No pin único de hoja ni raíz descargada inseguramente.
+4. Primera sonda explícita GET /v1/health fuera del render/arranque, máximo 4096 bytes, conexión 5s/total 10s iniciales, cancelable, sin auth ni eventos. Validar JSON. Logs curl/backend, código, HTTP, verify result y tiempo; sin secretos.
+5. Pruebas positivas y negativas (CA incorrecta, hostname, expiración/reloj, offline, lentitud, cancelación, sin fallback inseguro), regresión de descargador. Build VitaSDK de diagnóstico; client-build.yml tiene ramas específicas, verificar disparador/PR/manual, no asumir push en cualquier rama compila. Vita3K complementario; requerir Vita física y logs. No publicar versión estable. No afirmar build hasta CI exitosa.
+6. Después de aprobación física: caché de lectura acotada, política de bajas, privacidad/retención y cuotas, cola persistente por transferencia con UUID, backoff, expiración y tolerancia al cierre. Probar ingestión en D1 aislada/controlada antes de abrir. Mantener descargas funcionales sin comunidad.
+
+## Fases posteriores
+Autenticación revocable de dispositivo/web; ratings; comentarios y respuestas planas de un nivel, paginación, moderación, reportes, privacidad y backups; integración UI V3 web y Vita, traducciones y regresiones; publicación solo tras aceptación. No cargar comunidad masivamente por tarjeta ni al inicio. No bloquear render ni descargas. Dato ausente no equivale a cero. No se han implementado cuentas, votos, comentarios ni UI.
+
+## Commits de referencia
+- Diseño V3 8ade1590; esquema 7d8c9455; respuestas 8f1d9327.
+- Sincronización c9f263d6 / 119b43b1; lectura 6e36128d / 4c1c05ba.
+- Agregación 7638b010; piloto 2af45540 / cad4458a.
+- Presupuesto 1b4bb6bd; ingestión 78920f1e; validación WAF/TLS 8d19ba4b.
+- CI presupuesto 47288644370; piloto 47287966073; API 0.0.6 47291324009.
+
+## Texto para retomar en otro chat
+Lee community/CONTINUITY.md, community/TLS_VITA_VALIDATION.md y docs/COMMUNITY_SYSTEM_DESIGN_20261204.md de VegettoSan/PSVitaAlive. Continúa desde la fase de HTTPS verificado en Vita: rama de diagnóstico y VPK de prueba. Worker 0.0.6 y D1 dev migraciones 0001–0004 ya desplegados, WAF validado, ingestión cerrada. No repitas configuraciones, no actives escritura, no publiques releases. Revisa HEAD actual y actualiza este archivo tras cada hito. No se ha generado todavía VPK ni validado TLS en hardware.
+
+Snapshot de continuidad, no sustituye revisión de estado actual. No contiene valores de secretos.

@@ -1,5 +1,7 @@
 # PSVitaAlive Community — fase inicial de desarrollo
 
+> **Retomar trabajo:** [CONTINUITY.md](CONTINUITY.md) contiene el estado consolidado al 4 de diciembre de 2026 y la próxima tarea aprobada. Tiene prioridad sobre notas históricas de versiones y pasos pendientes de este README. No repetir migraciones ni habilitar escrituras públicas.
+
 Referencia aprobada: [diseño V3 y plan técnico](../docs/COMMUNITY_SYSTEM_DESIGN_20261204.md).
 
 ## Infraestructura confirmada (2026-12-04)
