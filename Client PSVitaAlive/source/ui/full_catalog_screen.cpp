@@ -10965,10 +10965,18 @@ void FullCatalogScreen::drawCommunity(){
                 status.empty()?"COMM_ACCOUNT_GET_CODE":status.c_str();
             text(30,282,625,TEXT,.94f,::psvitaalive::L(message));
             static std::array<uint8_t,qrcodegen_BUFFER_LEN_FOR_VERSION(8)> qr{};
-            static const bool ready=[](){
-                std::array<uint8_t,qrcodegen_BUFFER_LEN_FOR_VERSION(8)> temp{};
-                return qrcodegen_encodeText(site.c_str(),temp.data(),qr.data(),qrcodegen_Ecc_LOW,1,8,qrcodegen_Mask_AUTO,true);
-            }();
+            static std::string encodedCode;
+            static bool ready=false;
+            if(encodedCode!=code){
+                encodedCode=code;
+                ready=false;
+                if(!code.empty()){
+                    // Use only the display code, never the native exchange secret.
+                    const auto target=site+"#vita="+code;
+                    std::array<uint8_t,qrcodegen_BUFFER_LEN_FOR_VERSION(8)> temp{};
+                    ready=qrcodegen_encodeText(target.c_str(),temp.data(),qr.data(),qrcodegen_Ecc_LOW,1,8,qrcodegen_Mask_AUTO,true);
+                }
+            }
             if(ready){
                 const int n=qrcodegen_getSize(qr.data()),scale=4,side=(n+8)*scale;
                 const int x=914-side,y=134;

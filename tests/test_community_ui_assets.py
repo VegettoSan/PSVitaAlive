@@ -93,3 +93,8 @@ assert src.count("else if(community_.beginBetaLink())communityAccountAutoLink_=f
 begin_link = net.split("bool CommunityPreview::beginBetaLink(){", 1)[1].split("void CommunityPreview::pollBetaLink()", 1)[0]
 assert "||betaBeginPending_||thread_>=0" in begin_link
 print("Account QR code request starts once per visit with explicit retry")
+
+account_draw = src.split("void FullCatalogScreen::drawCommunity(){", 1)[1].split('text(20,34,760,WHITE,1.28f', 1)[0]
+assert 'site+"#vita="+code' in account_draw and "if(!code.empty())" in account_draw
+assert "encodedCode!=code" in account_draw and "device_code" not in account_draw
+print("Account QR changes only with the public display code")

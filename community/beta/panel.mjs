@@ -5,10 +5,10 @@ export const page=`<!doctype html>
 <section id="signed-out"><h2>Sign in</h2><p>Your GitHub username is used as your display name in this beta. No email or repository access is requested.</p><form action="/v1/beta/auth/github/start" method="post"><button>Continue with GitHub</button></form></section>
 <section id="passkey-login" hidden>
 <span class="step-label">Step 1 of 2</span><h2>Create your account</h2>
-<p>Use the invitation sent by the beta team. Then your phone or computer will ask you to save a passkey with your PIN, fingerprint or face.</p>
-<form id="create-passkey"><label for="invite">Beta invitation <small>(the long code you received)</small></label>
+<p id="account-start-info">Use the invitation sent by the beta team. Your phone or computer will ask you to save a passkey with your PIN, fingerprint or face.</p>
+<form id="create-passkey"><div id="invite-fields"><label for="invite">Beta invitation <small>(the long code you received)</small></label>
 <input id="invite" name="invite" required maxlength="128" autocomplete="off" autocapitalize="none" spellcheck="false" aria-describedby="invite-help" placeholder="Paste your 64-character invitation">
-<p class="field-help" id="invite-help">Not the 10-character code on your Vita. You'll enter that after signing in.</p>
+<p class="field-help" id="invite-help">Not the 10-character code on your Vita. You'll enter that after signing in.</p></div>
 <label for="nickname">Nickname</label><input id="nickname" name="nickname" required minlength="2" maxlength="24" autocomplete="nickname" placeholder="Your public name">
 <button type="submit" class="primary">Create account</button><p id="create-result" class="form-result" role="status" aria-live="polite"></p></form>
 <details><summary>Already have an account?</summary><p>Use the passkey you saved when you created your account.</p><button type="button" id="login-passkey">Sign in with a passkey</button><p id="login-result" class="form-result" role="status" aria-live="polite"></p></details>
@@ -21,8 +21,8 @@ export const page=`<!doctype html>
 <form id="add-passkey"><label>Label this passkey <input name="label" maxlength="40" placeholder="e.g. Backup phone"></label><button>Add passkey</button></form>
 <ul id="passkey-list"></ul></section>
 <section id="signed-in" hidden><span class="step-label">Step 2 of 2</span><h2>Link your Vita</h2>
-<p>Back on your Vita, open <strong>Account</strong> and look for the 10-character code. If you only see a QR, press <strong>X</strong> to get a code.</p>
-<form id="pair"><label for="device">Enter the code shown on your Vita</label><input id="device" placeholder="10-character Vita code" maxlength="128" autocomplete="off" autocapitalize="characters" spellcheck="false" required><button class="primary">Approve this Vita</button><p id="pair-result" class="form-result" role="status" aria-live="polite"></p></form>
+<p id="pair-instructions">Back on your Vita, open <strong>Account</strong> and look for the 10-character code. If you only see a QR, press <strong>X</strong> to get a code.</p>
+<form id="pair"><div id="device-fields"><label for="device">Enter the code shown on your Vita</label><input id="device" placeholder="10-character Vita code" maxlength="128" autocomplete="off" autocapitalize="characters" spellcheck="false" required></div><button class="primary">Approve this Vita</button><p id="pair-result" class="form-result" role="status" aria-live="polite"></p></form>
 <h3>Linked devices</h3><ul id="devices"></ul><button id="logout" type="button">Sign out of this browser</button></section>
 <section id="beta-discussion" hidden><h2>Dragon Ball Tap Battle</h2><p>Private test comments from linked devices.</p><p id="beta-tally"></p><button id="beta-reload" type="button">Refresh comments</button><div id="beta-roots"></div></section>
 <section id="moderation" hidden><h2>Moderation queue</h2><p>Private beta reports. Any action requires a reason.</p><div id="reports"></div></section>
@@ -36,6 +36,20 @@ const text=message=>{get("result").textContent=message;};
 const formMessage=(id,message)=>{get(id).textContent=message;};
 const isVitaCode=value=>/^[A-Z2-7]{10}$/i.test(value);
 const isInvite=value=>/^[0-9a-f]{64}$/i.test(value);
+const vitaFragment=typeof location==="undefined"?"":location.hash;
+const matchVita=/^#vita=([A-Z2-7]{10})$/i.exec(vitaFragment);
+let scannedVita=matchVita?.[1].toUpperCase()??"";
+if(scannedVita){
+ // Stay on the same page across the passkey prompt. Never send the fragment
+ // with an HTTP request or keep a pairing code in browser history/storage.
+ history.replaceState(null,"","/beta/");
+ get("invite").required=false;
+ get("invite-fields").hidden=true;
+ get("account-start-info").textContent="Your Vita is ready to link. Pick a nickname and save your passkey using your device's PIN, fingerprint or face.";
+ get("device").required=false;
+ get("device-fields").hidden=true;
+ get("pair-instructions").textContent="Your Vita was selected by the QR. Approve it to finish signing in on the console.";
+}
 const api=async(path,method="GET",body)=>fetch("/v1/beta/"+path,{method,credentials:"same-origin",cache:"no-store",redirect:"error",
   ...(body?{body:JSON.stringify(body),headers:{"Content-Type":"application/json"}}:{})});
 async function devices(){
@@ -58,7 +72,7 @@ async function devices(){
 }
 get("pair").addEventListener("submit",async ev=>{
  ev.preventDefault();const button=ev.currentTarget.querySelector("button"),device=get("device");
- const user_code=device.value.trim().toUpperCase(),tell=message=>formMessage("pair-result",message);
+ const user_code=scannedVita||device.value.trim().toUpperCase(),tell=message=>formMessage("pair-result",message);
  if(!isVitaCode(user_code)){
   tell(isInvite(user_code)?"That's a beta invitation. Enter the 10-character code shown on your Vita.":"Enter the 10-character code shown on your Vita.");
   device.focus();return;
@@ -67,7 +81,8 @@ get("pair").addEventListener("submit",async ev=>{
  try{
   const r=await api("device/approve","POST",{user_code});
   if(!r.ok){tell(r.status===409?"That Vita code expired or was already used. Press X on the Vita for a new code.":"Could not approve this Vita. Check the code or sign in again.");return;}
-  device.value="";tell("Vita approved. Return to the console; it will finish linking automatically.");
+  device.value="";if(scannedVita)button.hidden=true;scannedVita="";
+  tell("Vita approved. Return to the console; it will finish linking automatically.");
  }catch{tell("Could not connect. Try again.");}finally{button.disabled=false;}
 });
 get("logout").addEventListener("click",async()=>{try{
@@ -133,11 +148,12 @@ get("copy-recovery").addEventListener("click",async()=>{try{
 }catch{text("Could not copy. Write the codes down before closing this screen.");}});
 get("dismiss-recovery").addEventListener("click",()=>{
  get("recovery-codes").replaceChildren();get("recovery-pack").hidden=true;
+ if(scannedVita&&!get("signed-in").hidden){get("signed-in").scrollIntoView({block:"nearest"});get("pair").querySelector("button").focus();}
 });
 async function verifyPasskey(flow,payload,label="",tell=text){
- const login=flow==="login", creating=flow==="register";
+ const login=flow==="login", creating=flow==="register"||flow==="qr";
  const invalidAccount=creating?"That beta invitation is invalid, expired, or already used. Use the 64-character invitation sent to you.":flow==="recover"?"This recovery code could not be used. Check it and try again.":"Sign in again before adding another passkey.";
- if(creating){
+ if(flow==="register"){
   payload.invite=payload.invite.trim().toLowerCase();payload.nickname=payload.nickname.trim();
   if(isVitaCode(payload.invite)){
    tell("That is your Vita code. First create your account with the long beta invitation. Enter the Vita code in Link your Vita afterward.");
@@ -149,8 +165,18 @@ async function verifyPasskey(flow,payload,label="",tell=text){
  if(!window.PublicKeyCredential||!PublicKeyCredential.parseCreationOptionsFromJSON||!PublicKeyCredential.parseRequestOptionsFromJSON){
   tell("This browser can't create or use a passkey here. Open this page directly in an up-to-date browser, outside the QR scanner.");return false;
  }
+ if(flow==="qr"){
+  payload.user_code=scannedVita;delete payload.invite;payload.nickname=payload.nickname.trim();
+  if(Array.from(payload.nickname).length<2){tell("Enter a nickname with at least 2 characters.");return false;}
+ }
  const start=await api("passkeys/"+flow+"/options","POST",payload);
- if(!start.ok){tell(start.status===401&&!login?invalidAccount:"Could not start. Check your connection and try again.");return false;}
+ if(!start.ok){
+  tell(flow==="qr"?(start.status===409?"New accounts are not open for this beta session. Already registered? Sign in below.":
+   start.status===401?"This Vita code expired or the test slot was used. If your account already exists, sign in below.":
+   "Could not start. Check your connection and try again."):
+   start.status===401&&!login?invalidAccount:"Could not start. Check your connection and try again.");
+  return false;
+ }
  const {options}=await start.json();
  let credential;
  tell(login?"Choose your saved passkey.":"Follow your device's prompt to save your passkey.");
@@ -184,7 +210,7 @@ for(const [id,flow] of [["create-passkey","register"],["recover-passkey","recove
   ev.preventDefault();const form=ev.currentTarget,data=Object.fromEntries(new FormData(form)),button=form.querySelector("button");
   const label=data.label,tell=flow==="register"?message=>formMessage("create-result",message):text;delete data.label;
   button.disabled=true;tell("Checking…");
-  try{if(await verifyPasskey(flow,data,label,tell))form.reset();}
+  try{if(await verifyPasskey(flow==="register"&&scannedVita?"qr":flow,data,label,tell))form.reset();}
   catch{tell("Could not connect. Check your connection and try again.");}
   finally{button.disabled=false;}
  });

@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import vm from "node:vm";
 import {page,script} from "../beta/panel.mjs";
 
-function harness({finishStatus=401, rejectPrompt=false}={}){
+function harness({finishStatus=401, rejectPrompt=false, fragment=""}={}){
  const elements={},calls=[];
  function element(id){
   return elements[id]??={id,handlers:{},children:[],value:"",textContent:"",
@@ -18,7 +18,8 @@ function harness({finishStatus=401, rejectPrompt=false}={}){
  }
  function Cred(){}
  Cred.parseCreationOptionsFromJSON=Cred.parseRequestOptionsFromJSON=x=>x;
- const ctx={document:{getElementById:element,createElement:()=>element("create-"+(Object.keys(elements).length))},
+ let cleaned=false;
+ const ctx={location:{hash:fragment},history:{replaceState(_,__,url){assert.equal(url,"/beta/");cleaned=true;}},document:{getElementById:element,createElement:()=>element("create-"+(Object.keys(elements).length))},
   window:{PublicKeyCredential:Cred},PublicKeyCredential:Cred,
   FormData:class {constructor(form){return Object.entries(form.data??{});}},
   navigator:{credentials:{get:async()=>{throw Object.assign(Error(),{name:"NotAllowedError"});}, create:async()=>{
@@ -35,7 +36,7 @@ function harness({finishStatus=401, rejectPrompt=false}={}){
   await form.handlers.submit({preventDefault(){},currentTarget:form});
  }
  const posts=()=>calls.filter(x=>x.body);
- return {element,submit,posts};
+ return {element,submit,posts,cleaned};
 }
 
 test("registration is the first step and distinguishes both codes",async()=>{
@@ -64,4 +65,17 @@ test("failed verification is reported beside the form",async()=>{
  await h.submit("create-passkey",{nickname:"Sombra",invite:"ab".repeat(32)});
  assert.match(h.element("create-result").textContent,/passkey was not confirmed/);
  assert.equal(h.posts().length,2);
+});
+
+test("scanned code is held in memory, preselects Vita and needs no invitation field",async()=>{
+ const h=harness({fragment:"#vita=ABCDEF2345"});
+ assert.equal(h.cleaned,true);
+ assert.equal(h.element("invite-fields").hidden,true);
+ assert.equal(h.element("device-fields").hidden,true);
+ await h.submit("create-passkey",{nickname:"Sombra"});
+ assert.match(h.posts()[0].path,/passkeys\/qr\/options$/);
+ assert.equal(h.posts()[0].body.user_code,"ABCDEF2345");
+ assert.ok(!("invite" in h.posts()[0].body));
+ await h.submit("pair",{});
+ assert.equal(h.posts().at(-1).body.user_code,"ABCDEF2345");
 });

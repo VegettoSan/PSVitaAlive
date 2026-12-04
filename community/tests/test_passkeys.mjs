@@ -139,3 +139,47 @@ test("a recovery code is consumed only after proof, resets trusted credentials a
 test("served panel JavaScript can be parsed in a browser host",()=>{
  assert.doesNotThrow(()=>new Script(browserScript));
 });
+
+test("QR enrollment is closed by default and its isolated slot is single use",async()=>{
+ const t=create();
+ try{
+  const start=await t.req("/v1/beta/device/start",{method:"POST"});
+  const pair=await start.json(),data={nickname:"Vita Tester",user_code:pair.user_code};
+  assert.equal((await t.post("qr/options",data)).status,409);
+  t.env.BETA_QR_SIGNUP_UNTIL=String(Math.floor(Date.now()/1000)+600);
+  assert.equal((await t.post("qr/options",data,"","https://other.example")).status,404);
+  assert.equal((await t.post("qr/options",{...data,user_code:pair.device_code})).status,401);
+  assert.equal((await t.post("qr/options",{...data,user_code:"AAAAAAAAAA"})).status,401);
+  const otherPair=await (await t.req("/v1/beta/device/start",{method:"POST"})).json();
+  const second=await t.post("qr/options",{...data,user_code:otherPair.user_code});
+  const secondOptions=(await second.json()).options;
+  assert.equal(second.status,200);
+  const a=await t.register("qr",data,"qr_credential");
+  assert.equal(a.res.status,201);
+  const session=t.short(a.res);
+  assert.equal((await a.res.json()).recovery_codes.length,6);
+  assert.equal((await t.post("register/verify",{label:"other",response:{id:"other_credential",challenge:secondOptions.challenge}},t.short(second))).status,401);
+  assert.equal((await t.post("qr/options",{...data,user_code:otherPair.user_code})).status,401);
+  const exchange=()=>t.req("/v1/beta/device/exchange",{method:"POST",
+   headers:{"Content-Type":"application/json"},body:JSON.stringify({device_code:pair.device_code})});
+  assert.equal((await exchange()).status,202); // Registration never approves a console silently.
+  assert.equal((await t.req("/v1/beta/device/approve",{method:"POST",
+   headers:{Cookie:session,Origin:origin,"Content-Type":"application/json"},body:JSON.stringify({user_code:pair.user_code})})).status,200);
+  assert.equal((await exchange()).status,201);
+  assert.equal(t.d.prepare("SELECT count(*) AS n FROM users").get().n,1);
+ }finally{t.d.close();}
+});
+
+test("expired pairing between browser start and passkey verification does not consume QR enrollment",async()=>{
+ const t=create();
+ try{
+  t.env.BETA_QR_SIGNUP_UNTIL=String(Math.floor(Date.now()/1000)+600);
+  const pair=await (await t.req("/v1/beta/device/start",{method:"POST"})).json();
+  const options=await t.post("qr/options",{nickname:"Vita Tester",user_code:pair.user_code});
+  const {options:{challenge}}=await options.json();
+  t.d.exec("UPDATE beta_device_challenges SET expires_at=unixepoch()-1");
+  assert.equal((await t.post("register/verify",{label:"",response:{id:"expired_cred",challenge}},t.short(options))).status,401);
+  assert.equal(t.d.prepare("SELECT count(*) AS n FROM users").get().n,0);
+  assert.equal(t.d.prepare("SELECT count(*) AS n FROM beta_passkey_invites").get().n,0);
+ }finally{t.d.close();}
+});
