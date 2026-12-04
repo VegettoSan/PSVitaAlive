@@ -1007,3 +1007,12 @@ COMM_STATUS_LIVE=Текущая статистика
 COMM_STATUS_MISSING=Нет в сообществе
 COMM_STATUS_UNAVAILABLE=Статистика недоступна
 COMM_STATUS_TLS=Ошибка соединения; повторите
+
+COMM_PAGE_NEXT=Ещё комментарии
+COMM_PAGE_RELOAD=Обновить страницу
+COMM_PAGE_EMPTY=Нет видимых комментариев
+COMM_PAGE_ERROR=Комментарии недоступны с этой версией API
+COMM_PAGE_LIVE=Комментарии онлайн
+COMM_PAGE_REPLIES=Прямые ответы
+COMM_PAGE_FIXTURE=ЛОКАЛЬНЫЕ ТЕСТОВЫЕ ДАННЫЕ · Не опубликованы
+COMM_PAGE_HINT=SELECT: Тест   X: Ответы   ←/→: Читать   O: Назад

@@ -1050,3 +1050,12 @@ COMM_STATUS_LIVE=Live statistics
 COMM_STATUS_MISSING=Not in community
 COMM_STATUS_UNAVAILABLE=Statistics unavailable
 COMM_STATUS_TLS=Connection failed; try again
+
+COMM_PAGE_NEXT=More comments
+COMM_PAGE_RELOAD=Reload page
+COMM_PAGE_EMPTY=No visible comments
+COMM_PAGE_ERROR=Comments unavailable on the current API
+COMM_PAGE_LIVE=Live comments
+COMM_PAGE_REPLIES=Direct replies
+COMM_PAGE_FIXTURE=LOCAL TEST DATA • Not published
+COMM_PAGE_HINT=SELECT: Test   X: Replies   ←/→: Read   O: Back

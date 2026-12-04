@@ -638,6 +638,13 @@ private:
     bool communityVisible_=false,communityRatings_=false,communityHeaderFocus_=false,communityTouch_=false,communityTouchMoved_=false;
     int communityFocus_=0,communityStars_=5,communityTouchX_=0,communityTouchY_=0;
     std::string communityDraft_,communityName_,communityAppId_,communityIcon_;
+    bool communityLocalComments_=false,communityPageRequested_=false;
+    int communityRow_=0,communityBodyOffset_=0,communityRootRow_=0;
+    std::string communityReplyRoot_,communityCursor_,communityRootCursor_,communityWrappedBody_;
+    std::vector<std::string> communityBodyLines_;
+    void resetCommunityComments();
+    void reloadCommunityPage(const std::string& cursor);
+    void activateCommunityComment();
     void openCommunity(bool ratings);
     void closeCommunity();
     void tickCommunity();
