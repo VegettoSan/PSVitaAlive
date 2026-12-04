@@ -53,26 +53,28 @@ test('read errors are isolated from the catalog and do not mutate links', () => 
 });
 test('staging preview forwards only the three anonymous reads, never writes or credentials', async () => {
     const {default:worker} = await import('../../community/web-preview/worker.mjs');
-    const previousFetch = global.fetch;
     const seen = [];
-    global.fetch = (url, init) => {
-        seen.push([url, init]);
+    const bindings = {COMMUNITY_READ:{async fetch(request) {
+        seen.push(request);
         return json({app_id:id,items:[],next_cursor:null},{headers:{'X-PSVA-Preview':'synthetic'}});
-    };
-    try {
-        const base = 'https://preview.example/';
-        const route = `v1/apps/${id}/comments?limit=6`;
-        const signed = new Request(base+route,{headers:{Authorization:'Bearer not-forwarded',Cookie:'private=1'}});
-        const response = await worker.fetch(signed,{});
-        assert.equal(response.status,200);
-        assert.equal(response.headers.get('X-PSVA-Preview'),'synthetic');
-        assert.equal(response.headers.get('Cache-Control'),'no-store');
-        assert.equal(seen[0][0],"https://api-psvitaalive.vegettosandev.com/"+route);
-        assert.deepEqual(seen[0][1].headers,{Accept:'application/json'});
-        assert.equal((await worker.fetch(new Request(base+route,{method:'POST'}),{})).status,405);
-        assert.equal((await worker.fetch(new Request(base+'v1/internal/review-pilot'),{})).status,404);
-        assert.equal(seen.length,1);
-    } finally {
-        global.fetch = previousFetch;
-    }
+    }}};
+    const base = 'https://preview.example/';
+    const route = `v1/apps/${id}/comments?limit=6`;
+    const signed = new Request(base+route,{headers:{Authorization:'Bearer not-forwarded',Cookie:'private=1'}});
+    const response = await worker.fetch(signed,bindings);
+    assert.equal(response.status,200);
+    assert.equal(response.headers.get('X-PSVA-Preview'),'synthetic');
+    assert.equal(response.headers.get('Cache-Control'),'no-store');
+    assert.equal(seen[0].url,"https://api-psvitaalive.vegettosandev.com/"+route);
+    assert.equal(seen[0].headers.get('Accept'),'application/json');
+    assert.equal(seen[0].redirect,'manual');
+    assert.equal(seen[0].headers.get('Cookie'),null);
+    assert.equal(seen[0].headers.get('Authorization'),null);
+    assert.equal((await worker.fetch(new Request(base+route,{method:'POST'}),bindings)).status,405);
+    assert.equal((await worker.fetch(new Request(base+'v1/internal/review-pilot'),bindings)).status,404);
+    assert.equal(seen.length,1);
+    const redirect = {COMMUNITY_READ:{fetch:async () => Response.redirect('https://example.test')}};
+    const ignored = await worker.fetch(new Request(base+route), redirect);
+    assert.equal(ignored.status,503);
+    assert.equal(ignored.headers.get('Location'),null);
 });

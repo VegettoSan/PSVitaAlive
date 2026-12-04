@@ -22,11 +22,11 @@ export default {
         }
         try {
             // Forward neither headers nor credentials. No writes, redirects or arbitrary hosts.
-            const reply = await fetch(LIVE_READ_API + url.pathname + url.search, {
-                method: "GET", redirect: "error",
-                headers: {Accept: "application/json"},
-                signal: AbortSignal.timeout(8000)
+            const upstream = new Request(LIVE_READ_API + url.pathname + url.search, {
+                method: "GET", redirect: "manual", headers: {Accept: "application/json"}
             });
+            const reply = await env.COMMUNITY_READ.fetch(upstream);
+            if (reply.status >= 300 && reply.status <= 399) throw new Error("Unexpected upstream redirect");
             const responseHeaders = new Headers({
                 ...headers, "Content-Type": "application/json; charset=utf-8",
                 "X-Content-Type-Options": "nosniff"
