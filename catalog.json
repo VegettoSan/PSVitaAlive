@@ -1,5 +1,102 @@
 [
   {
+    "id": "vitaforge",
+    "tid": "VITAFORGE",
+    "n": "VitaForge",
+    "d": "Homebrew catalog browser, installer and plugin manager for PS Vita.",
+    "ld": "VitaForge is a native PS Vita application written in Rust with egui, SDL2 and vitaGL. It lets users discover and install homebrew, manage installed applications and updates, and manage taiHEN plugins. It includes search and filters, cached artwork, requirement alerts, installation progress, themes, multilingual navigation, and self-updates. The project is open source under GPL-3.0.",
+    "aids": [
+      "josephinoo"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "homebrew-store"
+    ],
+    "v": "0.1.18",
+    "vd": "2026-12-04",
+    "req": "Homebrew-enabled PS Vita. No libshacccg.suprx required (precompiled shaders).",
+    "sz": 7174447,
+    "st": "Legacy",
+    "ic": "https://archive.org/download/psvitaalive-vitaforge/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-vitaforge/icon0.png"
+    ],
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/josephinoo/vitaForge/releases/download/v0.1.18/vitaforge.vpk",
+        "rec": true
+      },
+      {
+        "t": "Official Website",
+        "n": "Release Page",
+        "u": "https://github.com/josephinoo/vitaForge/releases"
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub Repository",
+        "u": "https://github.com/josephinoo/vitaForge"
+      },
+      {
+        "t": "Official Website",
+        "n": "Official Website",
+        "u": "https://vitaforge.josephinoo.dev"
+      },
+      {
+        "t": "Issues",
+        "n": "Report an Issue",
+        "u": "https://github.com/josephinoo/vitaForge/issues"
+      }
+    ],
+    "sn": "VitaHomebrewDB",
+    "si": "1451",
+    "su": "https://github.com/josephinoo/vitaForge",
+    "rp": "https://github.com/josephinoo/vitaForge/releases",
+    "ua": "2026-08-13T15:34:48.323857+00:00"
+  },
+  {
+    "id": "air-vita",
+    "tid": "AIRV00001",
+    "n": "AirVita",
+    "d": "Homebrew to connect PS vita to a mac using air play",
+    "ld": "PS Vita homebrew that turns the console into an **AirPlay display for the Mac** (screen mirroring with sound) and a **controller** for the Mac's games.",
+    "aids": [
+      "hide1983"
+    ],
+    "cid": "networking",
+    "sids": [
+      "wireless-display",
+      "streaming"
+    ],
+    "req": "- By hand: install AirVita.vpk with VitaShell, and replace ur0:tai/vita_ns_controller.skprx. Then restart the Vita.",
+    "st": "Archive",
+    "v": "1.03",
+    "vd": "2026-12-04",
+    "sz": 3550898,
+    "ic": "https://archive.org/download/psvitaalive-air-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-air-vita/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1475495384",
+    "su": "https://github.com/hide1983/air-vita",
+    "rp": "https://github.com/hide1983/air-vita/releases/tag/v1.01",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/hide1983/air-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/hide1983/air-vita/releases/download/v1.03/AirVita.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "black-vita",
     "tid": "BLCK00001",
     "n": "BLACK",
@@ -79,6 +176,67 @@
         "u": "https://archive.org/download/psvitaalive-gofvita/gofvita%20v01.01.vpk",
         "rec": true
       }
+    ]
+  },
+  {
+    "id": "metroid-prime",
+    "tid": "MPPT00001",
+    "n": "Metroid Prime",
+    "d": "A port of Metroid Prime for the PS Vita based on Odrannnn's MetroidPrimePort",
+    "ld": "A port of Metroid Prime for the PS Vita based on Odrannnn's MetroidPrimePort",
+    "aids": [
+      "curiousfox446"
+    ],
+    "cid": "ports",
+    "sids": [
+      "action",
+      "adventure",
+      "fps",
+      "shooter",
+      "source-port"
+    ],
+    "v": "1.1",
+    "vd": "2026-12-04",
+    "req": "- libshacccg.suprx in ur0:data/.\n- Recommended: CapUnlocker. It opens the Vita's fourth CPU core to games.\n- Your own Metroid Prime GameCube disc image, as a plain .iso or .gcm.\n- About 1.6 GB free on ux0:",
+    "sz": 14133699,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/CuriousFox446/Metroid-Prime-Vita-Port/releases/download/1.1/MetroidPrimeVita.vpk",
+        "sz": 14133699,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files English",
+        "u": "https://archive.org/download/psvitaalive-metroid-prime-ps-vita/Game%20Files%20English%20for%20PSVA.zip",
+        "sz": 1503238554,
+        "xp": "ux0:data/",
+        "ips": [
+          "MetroidPrime"
+        ]
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files Spanish",
+        "u": "https://archive.org/download/psvitaalive-metroid-prime-ps-vita/Game%20Files%20Spanish%20for%20PSVA.zip",
+        "sz": 1503238554,
+        "xp": "ux0:data/",
+        "ips": [
+          "MetroidPrime"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/CuriousFox446/Metroid-Prime-Vita-Port"
+      }
+    ],
+    "ic": "https://archive.org/download/psvitaalive-metroid-prime-ps-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-metroid-prime-ps-vita/shot0.png"
     ]
   },
   {
@@ -369,62 +527,6 @@
       "https://raw.githubusercontent.com/originalflava/vitaflux/main/docs/2026-12-04-020101.png"
     ],
     "rp": "https://github.com/originalflava/vitaflux/releases/tag/v0.0.2"
-  },
-  {
-    "id": "vitaforge",
-    "tid": "VITAFORGE",
-    "n": "VitaForge",
-    "d": "Homebrew catalog browser, installer and plugin manager for PS Vita.",
-    "ld": "VitaForge is a native PS Vita application written in Rust with egui, SDL2 and vitaGL. It lets users discover and install homebrew, manage installed applications and updates, and manage taiHEN plugins. It includes search and filters, cached artwork, requirement alerts, installation progress, themes, multilingual navigation, and self-updates. The project is open source under GPL-3.0.",
-    "aids": [
-      "josephinoo"
-    ],
-    "cid": "utilities",
-    "sids": [
-      "homebrew-store"
-    ],
-    "v": "0.1.17",
-    "vd": "2026-12-03",
-    "req": "Homebrew-enabled PS Vita. No libshacccg.suprx required (precompiled shaders).",
-    "sz": 7170772,
-    "st": "Legacy",
-    "ic": "https://archive.org/download/psvitaalive-vitaforge/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-vitaforge/icon0.png"
-    ],
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-vitaforge/vitaforge%20v0.1.17.vpk",
-        "rec": true
-      },
-      {
-        "t": "Official Website",
-        "n": "Release Page",
-        "u": "https://github.com/josephinoo/vitaForge/releases"
-      },
-      {
-        "t": "Repository",
-        "n": "GitHub Repository",
-        "u": "https://github.com/josephinoo/vitaForge"
-      },
-      {
-        "t": "Official Website",
-        "n": "Official Website",
-        "u": "https://vitaforge.josephinoo.dev"
-      },
-      {
-        "t": "Issues",
-        "n": "Report an Issue",
-        "u": "https://github.com/josephinoo/vitaForge/issues"
-      }
-    ],
-    "sn": "VitaHomebrewDB",
-    "si": "1451",
-    "su": "https://github.com/josephinoo/vitaForge",
-    "rp": "https://github.com/josephinoo/vitaForge/releases",
-    "ua": "2026-08-13T15:34:48.323857+00:00"
   },
   {
     "id": "brewstorevita",
@@ -1521,47 +1623,6 @@
     "su": "https://github.com/Shimakaze909/lumivita",
     "rp": "https://github.com/Shimakaze909/lumivita/releases",
     "ua": "2026-12-01T00:00:00+00:00"
-  },
-  {
-    "id": "air-vita",
-    "tid": "AIRV00001",
-    "n": "AirVita",
-    "d": "Homebrew to connect PS vita to a mac using air play",
-    "ld": "PS Vita homebrew that turns the console into an **AirPlay display for the Mac** (screen mirroring with sound) and a **controller** for the Mac's games.",
-    "aids": [
-      "hide1983"
-    ],
-    "cid": "networking",
-    "sids": [
-      "wireless-display",
-      "streaming"
-    ],
-    "req": "- By hand: install AirVita.vpk with VitaShell, and replace ur0:tai/vita_ns_controller.skprx. Then restart the Vita.",
-    "st": "Archive",
-    "v": "1.02",
-    "vd": "2026-12-01",
-    "sz": 3550835,
-    "ic": "https://archive.org/download/psvitaalive-air-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-air-vita/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1475495384",
-    "su": "https://github.com/hide1983/air-vita",
-    "rp": "https://github.com/hide1983/air-vita/releases/tag/v1.01",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/hide1983/air-vita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-air-vita/air-vita%20v1.02.vpk",
-        "rec": true
-      }
-    ]
   },
   {
     "id": "area-play",
@@ -4337,67 +4398,6 @@
     "su": "https://github.com/OpenCloudGaming/OpenNOW-vita",
     "rp": "https://github.com/OpenCloudGaming/OpenNOW-vita/releases/tag/v0.3.1",
     "ua": "2026-08-13T15:34:48.324387+00:00"
-  },
-  {
-    "id": "metroid-prime",
-    "tid": "MPPT00001",
-    "n": "Metroid Prime",
-    "d": "A port of Metroid Prime for the PS Vita based on Odrannnn's MetroidPrimePort",
-    "ld": "A port of Metroid Prime for the PS Vita based on Odrannnn's MetroidPrimePort",
-    "aids": [
-      "curiousfox446"
-    ],
-    "cid": "ports",
-    "sids": [
-      "action",
-      "adventure",
-      "fps",
-      "shooter",
-      "source-port"
-    ],
-    "v": "1.0",
-    "vd": "2026-11-26",
-    "req": "- libshacccg.suprx in ur0:data/.\n- Recommended: CapUnlocker. It opens the Vita's fourth CPU core to games.\n- Your own Metroid Prime GameCube disc image, as a plain .iso or .gcm.\n- About 1.6 GB free on ux0:",
-    "sz": 14470349,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-metroid-prime-ps-vita/MetroidPrimeVita%20v1.0.vpk",
-        "sz": 14470349,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files English",
-        "u": "https://archive.org/download/psvitaalive-metroid-prime-ps-vita/Game%20Files%20English%20for%20PSVA.zip",
-        "sz": 1503238554,
-        "xp": "ux0:data/",
-        "ips": [
-          "MetroidPrime"
-        ]
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files Spanish",
-        "u": "https://archive.org/download/psvitaalive-metroid-prime-ps-vita/Game%20Files%20Spanish%20for%20PSVA.zip",
-        "sz": 1503238554,
-        "xp": "ux0:data/",
-        "ips": [
-          "MetroidPrime"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/CuriousFox446/Metroid-Prime-Vita-Port"
-      }
-    ],
-    "ic": "https://archive.org/download/psvitaalive-metroid-prime-ps-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-metroid-prime-ps-vita/shot0.png"
-    ]
   },
   {
     "id": "prince-of-persia-warrior-within-vita",
