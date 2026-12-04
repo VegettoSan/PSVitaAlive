@@ -10702,6 +10702,7 @@ void FullCatalogScreen::openCommunityAccount(){
        !::psvitaalive::CommunityPreview::accountBetaAvailable())return;
     resetCommunityComments();
     communityAccountOnly_=communityVisible_=communityBetaMode_=true;
+    communityAccountAutoLink_=!community_.betaLinked();
     communityRatings_=communityLocalComments_=communityStageMode_=false;
     communityTouch_=communityTouchMoved_=touchDown_=false;
     communityScroll_=0;
@@ -10721,7 +10722,7 @@ void FullCatalogScreen::openCommunity(bool ratings){
 }
 void FullCatalogScreen::closeCommunity(){
     if(communityBetaMode_)community_.cancelBetaLink();
-    communityAccountOnly_=false;
+    communityAccountOnly_=communityAccountAutoLink_=false;
     resetCommunityComments();communityLocalComments_=false;communityStageMode_=false;communityBetaMode_=false;
     communityStageDraft_.clear();communityStageNotice_.clear();
     communityVisible_=false;communityTouch_=communityTouchMoved_=false;communityHeaderFocus_=false;
@@ -10737,6 +10738,11 @@ void FullCatalogScreen::tickCommunity(){
             // Transport scope stays the existing isolated beta. Do not fetch
             // app stats or comments while visiting this global account panel.
             community_.tick("dragon-ball-tap-battle",true,false);
+            // Wait for any prior read to exit and arm only one request for
+            // this visit. Failure or expiry requires an explicit retry.
+            if(communityAccountAutoLink_&&
+               (community_.betaLinked()||community_.betaPairing()||community_.beginBetaLink()))
+                communityAccountAutoLink_=false;
             community_.pollBetaLink();
             return;
         }
@@ -10797,7 +10803,7 @@ void FullCatalogScreen::handleCommunityInput(uint32_t pressed){
         if(pressed&SCE_CTRL_CIRCLE)closeCommunity();
         else if(pressed&(SCE_CTRL_CROSS|SCE_CTRL_START)){
             if(community_.betaLinked())community_.betaLogout();
-            else community_.beginBetaLink();
+            else if(community_.beginBetaLink())communityAccountAutoLink_=false;
         }
         return;
     }
@@ -10899,7 +10905,7 @@ void FullCatalogScreen::handleCommunityTouch(const SceTouchData& td){
     if(communityAccountOnly_){
         if(y>=440&&y<488&&x>=12&&x<948){
             if(community_.betaLinked())community_.betaLogout();
-            else community_.beginBetaLink();
+            else if(community_.beginBetaLink())communityAccountAutoLink_=false;
         }
         return;
     }
@@ -10955,7 +10961,9 @@ void FullCatalogScreen::drawCommunity(){
             const auto& code=community_.betaCode();
             text(30,226,655,ACCENT,1.75f,code.empty()?"—":code);
             const auto& status=community_.betaMessage();
-            text(30,282,625,TEXT,.94f,::psvitaalive::L(status.empty()?"COMM_ACCOUNT_GET_CODE":status.c_str()));
+            const char* message=communityAccountAutoLink_?"COMM_BETA_CONNECTING":
+                status.empty()?"COMM_ACCOUNT_GET_CODE":status.c_str();
+            text(30,282,625,TEXT,.94f,::psvitaalive::L(message));
             static std::array<uint8_t,qrcodegen_BUFFER_LEN_FOR_VERSION(8)> qr{};
             static const bool ready=[](){
                 std::array<uint8_t,qrcodegen_BUFFER_LEN_FOR_VERSION(8)> temp{};

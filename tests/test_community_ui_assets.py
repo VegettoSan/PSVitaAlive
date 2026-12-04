@@ -79,3 +79,17 @@ assert "community_.tick(\"dragon-ball-tap-battle\",true,false);" in account_tick
 assert "!queueProtected_" in account_tick and "closeCommunity();" in account_tick
 assert "currentTimeLabel()" not in src and "app0:ui/account-avatar.png" in src
 print("Central account opens independently and yields to protected downloads")
+
+
+# Opening arms one request only for a signed-out console. Start it after
+# transport context is prepared and stop auto-arming after close or handoff.
+account_open = src.split("void FullCatalogScreen::openCommunityAccount(){", 1)[1].split("void FullCatalogScreen::openCommunity(", 1)[0]
+account_close = src.split("void FullCatalogScreen::closeCommunity(){", 1)[1].split("void FullCatalogScreen::tickCommunity(){", 1)[0]
+assert "communityAccountAutoLink_=!community_.betaLinked();" in account_open
+assert "communityAccountOnly_=communityAccountAutoLink_=false;" in account_close
+assert account_tick.index("community_.tick(") < account_tick.index("community_.beginBetaLink()") < account_tick.index("community_.pollBetaLink()")
+assert "communityAccountAutoLink_=false;" in account_tick
+assert src.count("else if(community_.beginBetaLink())communityAccountAutoLink_=false;") == 2
+begin_link = net.split("bool CommunityPreview::beginBetaLink(){", 1)[1].split("void CommunityPreview::pollBetaLink()", 1)[0]
+assert "||betaBeginPending_||thread_>=0" in begin_link
+print("Account QR code request starts once per visit with explicit retry")

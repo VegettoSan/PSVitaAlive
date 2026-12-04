@@ -198,7 +198,7 @@ bool CommunityPreview::launchBeta(BetaJob job){
  beta_profile::clear(betaPayload_);betaMessage_="COMM_BETA_ERROR";return false;
 }
 bool CommunityPreview::beginBetaLink(){
- if(!accountBetaAvailable()||betaLinked()||betaPairing()||thread_>=0)return false;
+ if(!accountBetaAvailable()||betaLinked()||betaPairing()||betaBeginPending_||thread_>=0)return false;
  betaBeginPending_=true;betaMessage_="COMM_BETA_CONNECTING";return true;
 }
 void CommunityPreview::pollBetaLink(){

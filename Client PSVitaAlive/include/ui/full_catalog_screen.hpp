@@ -662,7 +662,7 @@ private:
     void openCommunity(bool ratings);
     void closeCommunity();
     void tickCommunity();
-    bool communityAccountOnly_=false;
+    bool communityAccountOnly_=false,communityAccountAutoLink_=false;
     void openCommunityAccount();
     void drawCommunity();
     void handleCommunityInput(uint32_t pressed);
