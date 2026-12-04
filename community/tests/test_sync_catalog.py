@@ -44,6 +44,13 @@ class SyncTests(unittest.TestCase):
                     [{"id":"a","tid":"X","title_id":"Y"}], [{"id":"a"}]):
             with self.assertRaises(ValueError):
                 mod.identities(raw)
+    def test_legacy_title_ids_preserved(self):
+        refs = mod.identities([{"id":"crow-country","tid":"Crow Country"},{"id":"red-space-vita","tid":"REDVITASS "}])
+        self.apply(refs)
+        self.assertEqual({row["id"]: row["title_id"] for row in self.rows()}, refs)
+        self.assertEqual(self.apply(refs), ([], [], []))
+        with self.assertRaises(ValueError):
+            mod.identities([{"id":"blank","tid":"  "}])
     def test_batch_limits(self):
         refs = {f"app-{i}": f"T{i:08}" for i in range(77)}
         for sql, params in mod.statements(refs, list(refs), mod.revision_for(refs)):

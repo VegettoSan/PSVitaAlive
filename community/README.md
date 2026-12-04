@@ -75,3 +75,7 @@ PRAGMA foreign_key_check;
 ```
 
 Esperar missing_stats=0 y FK sin filas; comparar active con snapshot (si existen ausentes pendientes de revisión puede ser superior). No introducir datos ficticios. Pruebas: python3 community/tests/test_schema.py; python3 community/tests/test_sync_catalog.py; python3 community/scripts/sync_catalog.py. Validar ejecución en CI antes del piloto remoto. Siguiente puerta: confirmar primera sincronización y política de bajas; después endpoints públicos de lectura. No tocar cliente, web, catálogos ni releases.
+
+### Compatibilidad con identificadores históricos
+
+La primera CI detectó dos Title IDs con espacios existentes en el catálogo oficial: `crow-country` (`Crow Country`) y `red-space-vita` (`REDVITASS `, espacio final). Se preserva exactamente el valor fuente (incluyendo mayúsculas y espacios) y se advierte en el preview; la unicidad y conflictos se comparan con ASCII NOCASE, sin recortar ni renombrar IDs. Se rechazan valores vacíos/solo espacios, controles y Title IDs no ASCII. Auditar el catálogo original por separado si procede; el sincronizador no cambia sus datos ni presupone que estos IDs sean válidos para instalar. Prueba de regresión específica incluida.

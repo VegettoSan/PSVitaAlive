@@ -37,14 +37,15 @@ def identities(raw):
         if (not isinstance(ident, str) or not 1 <= len(ident) <= 128 or
                 ident != ident.strip() or any(ord(c) < 32 or ord(c) == 127 for c in ident)):
             raise ValueError("invalid app ID")
-        if (not isinstance(tid, str) or not tid or tid != tid.strip() or
-                not tid.isascii() or any(ord(c) < 33 or ord(c) == 127 for c in tid)):
+        if (not isinstance(tid, str) or not tid.strip() or
+                not tid.isascii() or any(ord(c) < 32 or ord(c) == 127 for c in tid)):
             raise ValueError("invalid Title ID")
-        tid = tid.upper()
-        if ident in refs or tid in tids:
+        # Legacy official Title IDs can contain spaces. Preserve exact source;
+        # compare ASCII case-insensitively as D1 COLLATE NOCASE does.
+        if ident in refs or tid.upper() in tids:
             raise ValueError("duplicate app ID or Title ID")
         refs[ident] = tid
-        tids.add(tid)
+        tids.add(tid.upper())
     return dict(sorted(refs.items()))
 
 def revision_for(refs):
@@ -54,9 +55,9 @@ def plan(refs, existing):
     old = {r["id"]: r for r in existing}
     by_tid = {r["title_id"].upper(): r["id"] for r in existing}
     for ident, tid in refs.items():
-        if ident in old and old[ident]["title_id"].upper() != tid:
+        if ident in old and old[ident]["title_id"].upper() != tid.upper():
             raise ValueError(f"Title ID changed for {ident}; explicit identity review required")
-        if tid in by_tid and by_tid[tid] != ident:
+        if tid.upper() in by_tid and by_tid[tid.upper()] != ident:
             raise ValueError(f"Title ID collision for {ident}; explicit identity review required")
     new = [i for i in refs if i not in old]
     reactivate = [i for i in refs if i in old and old[i]["active"] == 0]
@@ -140,7 +141,7 @@ def sync(db, refs, apply=False):
     for sql, params in statements(refs, new + reactivate, revision_for(refs)):
         db.query(sql, params)
     after = {r["id"]: r for r in db.existing()}
-    if any(i not in after or after[i]["title_id"].upper() != tid or after[i]["active"] != 1
+    if any(i not in after or after[i]["title_id"].upper() != tid.upper() or after[i]["active"] != 1
            for i, tid in refs.items()):
         raise RuntimeError("post-sync identity verification failed")
     missing_stats = db.query("SELECT count(*) AS total FROM apps WHERE active=1 AND NOT EXISTS "
@@ -157,6 +158,9 @@ def main():
     args = parser.parse_args()
     refs = identities(json.loads(args.catalog.read_text(encoding="utf-8"), object_pairs_hook=unique_object))
     print(f"Valid Homebrew identities: {len(refs)}; identity revision: {revision_for(refs)}")
+    legacy = {i: t for i, t in refs.items() if " " in t}
+    if legacy:
+        print("Legacy Title IDs containing spaces, preserved verbatim: " + json.dumps(legacy, ensure_ascii=True))
     if args.apply or args.remote_preview:
         sync(D1(), refs, apply=args.apply)
     else:
