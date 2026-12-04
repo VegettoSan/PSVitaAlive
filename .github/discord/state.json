@@ -828,6 +828,9 @@
     "Crow Country": {
       "version": "1.0"
     },
+    "D33B00017": {
+      "version": "1.0"
+    },
     "D33S00001": {
       "version": "v.075"
     },
@@ -4145,6 +4148,9 @@
     },
     "VTCD00001": {
       "version": "v.1.5fix1"
+    },
+    "VTCM00001": {
+      "version": "1.0.0"
     },
     "VTDY00001": {
       "version": "1.0.4"
