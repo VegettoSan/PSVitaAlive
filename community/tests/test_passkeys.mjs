@@ -1,6 +1,8 @@
 import {DatabaseSync} from "node:sqlite";
 import {readFileSync,readdirSync} from "node:fs";
 import {test} from "node:test";
+import {Script} from "node:vm";
+import {script as browserScript} from "../beta/panel.mjs";
 import assert from "node:assert/strict";
 import {buildBeta} from "../beta/worker.mjs";
 import {canonicalRecovery,codeDigest,recoveryCodes} from "../beta/recovery.mjs";
@@ -132,4 +134,8 @@ test("a recovery code is consumed only after proof, resets trusted credentials a
   assert.deepEqual(active,["new_credential"]);
   assert.equal(t.d.prepare("SELECT count(*) AS n FROM users").get().n,1);
  }finally{t.d.close();}
+});
+
+test("served panel JavaScript can be parsed in a browser host",()=>{
+ assert.doesNotThrow(()=>new Script(browserScript));
 });

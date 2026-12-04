@@ -18,10 +18,11 @@ export const page=`<!doctype html>
 <section id="signed-in" hidden><h2>Link your Vita</h2>
 <form id="pair"><label for="device">Enter the code shown on your Vita</label><input id="device" placeholder="XXXXXXXXXX" pattern="[A-Za-z2-7]{10}" maxlength="10" autocomplete="off" spellcheck="false" required><button>Approve this Vita</button></form>
 <h3>Linked devices</h3><ul id="devices"></ul><button id="logout" type="button">Sign out of this browser</button></section>
+<section id="beta-discussion" hidden><h2>Dragon Ball Tap Battle</h2><p>Private test comments from linked devices.</p><p id="beta-tally"></p><button id="beta-reload" type="button">Refresh comments</button><div id="beta-roots"></div></section>
 <section id="moderation" hidden><h2>Moderation queue</h2><p>Private beta reports. Any action requires a reason.</p><div id="reports"></div></section>
 <p id="result" role="status" aria-live="polite"></p></main><script src="/beta/panel.js" defer></script></html>`;
 
-export const css=`*{box-sizing:border-box}[hidden]{display:none!important}body{background:#101010;color:#eee;font:1rem/1.55 system-ui,sans-serif;margin:0}main{width:min(42rem,92%);margin:7vh auto;padding:1rem 0}h1,h2{letter-spacing:-.02em}section{background:#202020;border:1px solid #505050;border-radius:.65rem;padding:1rem 1.2rem;margin:1.2rem 0}button,input{font:inherit;min-height:44px;border:1px solid #666;background:#2d2d2d;color:#fff;border-radius:.45rem;padding:.4rem .7rem}input{max-width:100%;min-width:0;text-transform:uppercase;margin:.45rem .5rem .45rem 0}button{cursor:pointer}button:hover{border-color:#63ec40}:focus-visible{outline:2px solid #63ec40;outline-offset:2px}label{display:block}li{overflow-wrap:anywhere;margin:.4rem 0}li button{margin:.45rem}.codes{display:grid;grid-template-columns:repeat(auto-fit,minmax(12ch,1fr));gap:.35rem;padding:0;list-style:none}.codes li{padding:.4rem;background:#151515;border-radius:.25rem;font:700 1rem monospace;white-space:nowrap}details{margin-top:.8rem}details form{margin:.5rem 0}`;
+export const css=`*{box-sizing:border-box}[hidden]{display:none!important}body{background:#101010;color:#eee;font:1rem/1.55 system-ui,sans-serif;margin:0}main{width:min(42rem,92%);margin:7vh auto;padding:1rem 0}h1,h2{letter-spacing:-.02em}section{background:#202020;border:1px solid #505050;border-radius:.65rem;padding:1rem 1.2rem;margin:1.2rem 0}button,input{font:inherit;min-height:44px;border:1px solid #666;background:#2d2d2d;color:#fff;border-radius:.45rem;padding:.4rem .7rem}input{max-width:100%;min-width:0;text-transform:uppercase;margin:.45rem .5rem .45rem 0}button{cursor:pointer}button:hover{border-color:#63ec40}:focus-visible{outline:2px solid #63ec40;outline-offset:2px}label{display:block}li{overflow-wrap:anywhere;margin:.4rem 0}li button{margin:.45rem}.codes{display:grid;grid-template-columns:repeat(auto-fit,minmax(12ch,1fr));gap:.35rem;padding:0;list-style:none}.codes li{padding:.4rem;background:#151515;border-radius:.25rem;font:700 1rem monospace;white-space:nowrap}details{margin-top:.8rem}details form{margin:.5rem 0}#beta-roots article{margin:.7rem 0;padding:.7rem;border:1px solid #474747;border-radius:.45rem}#beta-roots p{white-space:pre-wrap;overflow-wrap:anywhere;margin:.25rem 0}#beta-roots details{margin-left:.4rem}`;
 
 export const script=`"use strict";
 const get=id=>document.getElementById(id);
@@ -109,7 +110,7 @@ function showRecovery(codes){
  get("recovery-pack").scrollIntoView({block:"nearest"});
 }
 get("copy-recovery").addEventListener("click",async()=>{try{
- await navigator.clipboard.writeText(Array.from(get("recovery-codes").children,li=>li.textContent).join("\n"));
+ await navigator.clipboard.writeText(Array.from(get("recovery-codes").children,li=>li.textContent).join(String.fromCharCode(10)));
  text("Recovery codes copied.");
 }catch{text("Could not copy. Write the codes down before closing this screen.");}});
 get("dismiss-recovery").addEventListener("click",()=>{
@@ -132,7 +133,7 @@ async function verifyPasskey(flow,payload,label=""){
  const result=await finish.json();
  if(result.recovery_codes)showRecovery(result.recovery_codes);
  if(flow==="add")text("Passkey added to this account.");
- await Promise.all([devices(),moderation(),passkeys()]);
+ await Promise.all([devices(),moderation(),passkeys(),loadDiscussion()]);
 }
 get("login-passkey").addEventListener("click",()=>verifyPasskey("login",{}).catch(()=>text("Could not sign in with this passkey.")));
 for(const [id,flow] of [["create-passkey","register"],["recover-passkey","recover"],["add-passkey","add"]]){
@@ -143,5 +144,37 @@ for(const [id,flow] of [["create-passkey","register"],["recover-passkey","recove
   catch{text(flow==="add"?"Sign in again to add a passkey.":"Could not verify your invite, recovery code or passkey.");}
  });
 }
-Promise.all([devices(),moderation(),passkeys()]).catch(()=>text("Could not load this private beta."));
+async function discussion(){
+ const me=await api("me");if(!me.ok||!(await me.json()).passkeys)return;
+ get("beta-discussion").hidden=false;
+ const [roots,metrics]=await Promise.all([api("apps/dragon-ball-tap-battle/comments?limit=10"),api("apps/dragon-ball-tap-battle/stats")]);
+ if(!roots.ok||!metrics.ok)throw Error();
+ const [{items},stats]=await Promise.all([roots.json(),metrics.json()]);
+ get("beta-tally").textContent=stats.comments_count+" comments · "+stats.ratings_count+" ratings"+(stats.average_rating===null?"":" · "+stats.average_rating+" / 5");
+ const list=get("beta-roots");list.replaceChildren();
+ if(!items.length){list.textContent="No private beta comments yet.";return;}
+ function card(item){
+  const entry=document.createElement("article"), author=document.createElement("strong"), body=document.createElement("p");
+  author.textContent=item.author;body.textContent=item.body;entry.append(author,body);return entry;
+ }
+ for(const item of items){
+  const entry=card(item);list.append(entry);
+  if(!item.reply_count)continue;
+  const details=document.createElement("details"),summary=document.createElement("summary"),children=document.createElement("div");
+  summary.textContent="Replies to "+item.author+" ("+item.reply_count+")";
+  details.append(summary,children);entry.append(details);
+  let read=false;
+  details.addEventListener("toggle",async()=>{
+   if(!details.open||read)return;read=true;
+   try{
+    const r=await api("comments/"+encodeURIComponent(item.id)+"/replies?limit=10");
+    if(!r.ok)throw Error();
+    children.replaceChildren(...(await r.json()).items.map(card));
+   }catch{children.textContent="Could not load replies.";read=false;}
+  });
+ }
+}
+const loadDiscussion=()=>discussion().catch(()=>text("Could not load private beta comments."));
+get("beta-reload").addEventListener("click",loadDiscussion);
+Promise.all([devices(),moderation(),passkeys(),loadDiscussion()]).catch(()=>text("Could not load this private beta."));
 `;
