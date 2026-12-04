@@ -1,5 +1,145 @@
 [
   {
+    "id": "gofvita",
+    "tid": "GOFVITA00",
+    "n": "Galaxy on Fire",
+    "d": "Galaxy on Fire 3D · PS Vita IPA Loader",
+    "ld": "This project is a loader that runs the **iOS binary of Galaxy on Fire 3D (IPA, versions **1.1.5** and **1.1.6**) directly on the PS Vita. It provides compatibility layers for Objective-C, OpenGL ES 1.1, audio and input, so the original ARMv6 executable runs without being rewritten.",
+    "aids": [
+      "alberwood"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- You must provide your own copy of the IPA (ux0:data/gof/GalaxyOnFire.ipa); it is not included.\n- Nothing else is required: no other plugin, no overclocking tool (the game sets\n- the clocks itself) and no patched files. Install kubridge by copying\n- You also need some free space in ux0: (at least 150 MB) for the IPA and the\n- Extra languages: place a <name>.lang file in ux0:data/gof/lang (same format",
+    "st": "Archive",
+    "v": "01.01",
+    "vd": "2026-12-04",
+    "sz": 2600761,
+    "ic": "https://archive.org/download/psvitaalive-gofvita/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-gofvita/shot_01.png",
+      "https://archive.org/download/psvitaalive-gofvita/shot_02.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1431002774",
+    "su": "https://github.com/Alberwood/gofvita",
+    "rp": "https://github.com/Alberwood/gofvita/releases/tag/v01.00",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Alberwood/gofvita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Alberwood/gofvita/releases/download/v01.01/Galaxy.on.Fire.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "nfs-carbon",
+    "tid": "NFSCVITA0",
+    "n": "NFS Carbon",
+    "d": "Need for Speed Carbon, on the PS Vita",
+    "ld": "Need for Speed Carbon (PC v1.4) on the PS Vita: static recompilation of your own NFSC.exe with a sceGxm renderer. Unofficial fan port.",
+    "aids": [
+      "swisha33"
+    ],
+    "cid": "ports",
+    "sids": [
+      "racing",
+      "simulation",
+      "source-port"
+    ],
+    "v": "0.4.0",
+    "vd": "2026-12-04",
+    "req": "- PS Vita with HENkaku / Ensō and VitaShell\n- About 5.5 GB free on the memory card\n- CapUnlocker is strongly recommended: it lets the port use the Vita's fourth CPU core.",
+    "sz": 15909594,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Swisha33/NFSCVita/releases/download/v0.4.0/NFSCVita.vpk",
+        "sz": 15909594,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/NFSCVita/Game%20Files%20for%20PSVA.zip",
+        "sz": 4187593114,
+        "xp": "ux0:data/",
+        "ips": [
+          "NFSCVITA"
+        ]
+      },
+      {
+        "t": "Plugin",
+        "n": "CapUnlocker 1.4 (Recommended)",
+        "u": "https://archive.org/download/plugins-ps-vita/CapUnlocker.skprx",
+        "sz": 5222,
+        "xp": "ur0:tai/",
+        "sec": "*KERNEL",
+        "ln": "ur0:tai/CapUnlocker.skprx",
+        "rq": false
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/Swisha33/NFSCVita"
+      }
+    ],
+    "ic": "https://archive.org/download/NFSCVita/icon0.png",
+    "ss": [
+      "https://archive.org/download/NFSCVita/shot0.png"
+    ]
+  },
+  {
+    "id": "nfsse",
+    "tid": "NFSSE0001",
+    "n": "The Need for Speed: Special Edition",
+    "d": "Native ports of The Need for Speed: Special Edition for Windows (64-bit), macOS, PlayStation 3 and PlayStation Vita, made by static recompilation of the original game program.",
+    "ld": "program by static recompilation and run natively, with no emulator or compatibility layer: Enhanced 3D at the display's resolution, a widescreen race, a longer draw distance, controllers with analog steering, force feedback, and network races between all of them on a local network. The downloads contain no game data: you need your own copy of the game.",
+    "aids": [
+      "buyukcaglar"
+    ],
+    "cid": "ports",
+    "sids": [
+      "racing"
+    ],
+    "req": "- The downloads contain no game data. You need your own copy of the game\n- The downloads contain no game data: you need your own copy of the game.\n- right way on mirrored tracks, and damaged files of the game copy are named",
+    "st": "Archive",
+    "v": "1.6.1",
+    "vd": "2026-12-04",
+    "sz": 3932478,
+    "ic": "https://archive.org/download/psvitaalive-nfsse/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-nfsse/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1406368112",
+    "su": "https://github.com/Buyukcaglar/NFSSE",
+    "rp": "https://github.com/Buyukcaglar/NFSSE/releases/tag/v1.5.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Buyukcaglar/NFSSE"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Buyukcaglar/NFSSE/releases/download/v1.6.1/NFSSE-v1.6.0-PSVita-nodata.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "resident-evil-4-definitive-edition",
     "tid": "RE4GC0001",
     "n": "Resident Evil 4 - Definitive Edition",
@@ -38,6 +178,46 @@
     "ic": "https://archive.org/download/re4-psvita/icon0.png",
     "ss": [
       "https://archive.org/download/re4-psvita/shot0.png"
+    ]
+  },
+  {
+    "id": "visincy",
+    "tid": "VISN00001",
+    "n": "Visincy",
+    "d": "Ручная синхронизация ROM'ов между облаком и PS Vita (по мотивам ai7en/Synchronality).",
+    "ld": "Ручная синхронизация ROM'ов между облаком и PS Vita (по мотивам ai7en/Synchronality).",
+    "aids": [
+      "ai7en"
+    ],
+    "cid": "networking",
+    "sids": [
+      "file-sharing"
+    ],
+    "req": "- no data",
+    "st": "Archive",
+    "v": "build-15",
+    "vd": "2026-12-04",
+    "sz": 2224903,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/visincy/a48830c7df0db55b9c82f9da0e60c2fd8ee4de6779f871a4b5e69100147df950.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/visincy/e22d43e838db81c03c39a502f2fddb9857feb80cc806175146faea2313cab6e3.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1480567092",
+    "su": "https://github.com/ai7en/Visincy",
+    "rp": "https://github.com/ai7en/Visincy/releases/tag/build-13",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/ai7en/Visincy"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/ai7en/Visincy/releases/download/build-15/Visincy.vpk",
+        "rec": true
+      }
     ]
   },
   {
@@ -203,65 +383,6 @@
         "u": "https://archive.org/download/psvitaalive-brewstorevita/brewstorevita%20v1.03.vpk",
         "rec": true
       }
-    ]
-  },
-  {
-    "id": "nfs-carbon",
-    "tid": "NFSCVITA0",
-    "n": "NFS Carbon",
-    "d": "Need for Speed Carbon, on the PS Vita",
-    "ld": "Need for Speed Carbon (PC v1.4) on the PS Vita: static recompilation of your own NFSC.exe with a sceGxm renderer. Unofficial fan port.",
-    "aids": [
-      "swisha33"
-    ],
-    "cid": "ports",
-    "sids": [
-      "racing",
-      "simulation",
-      "source-port"
-    ],
-    "v": "0.3.0",
-    "vd": "2026-12-03",
-    "req": "- PS Vita with HENkaku / Ensō and VitaShell\n- About 5.5 GB free on the memory card\n- CapUnlocker is strongly recommended: it lets the port use the Vita's fourth CPU core.",
-    "sz": 15561208,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/NFSCVita/nfs-carbon%20v0.3.0.vpk",
-        "sz": 15561208,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/NFSCVita/Game%20Files%20for%20PSVA.zip",
-        "sz": 4187593114,
-        "xp": "ux0:data/",
-        "ips": [
-          "NFSCVITA"
-        ]
-      },
-      {
-        "t": "Plugin",
-        "n": "CapUnlocker 1.4 (Recommended)",
-        "u": "https://archive.org/download/plugins-ps-vita/CapUnlocker.skprx",
-        "sz": 5222,
-        "xp": "ur0:tai/",
-        "sec": "*KERNEL",
-        "ln": "ur0:tai/CapUnlocker.skprx",
-        "rq": false
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/Swisha33/NFSCVita"
-      }
-    ],
-    "ic": "https://archive.org/download/NFSCVita/icon0.png",
-    "ss": [
-      "https://archive.org/download/NFSCVita/shot0.png"
     ]
   },
   {
@@ -1059,46 +1180,6 @@
     ]
   },
   {
-    "id": "nfsse",
-    "tid": "NFSSE0001",
-    "n": "The Need for Speed: Special Edition",
-    "d": "Native ports of The Need for Speed: Special Edition for Windows (64-bit), macOS, PlayStation 3 and PlayStation Vita, made by static recompilation of the original game program.",
-    "ld": "program by static recompilation and run natively, with no emulator or compatibility layer: Enhanced 3D at the display's resolution, a widescreen race, a longer draw distance, controllers with analog steering, force feedback, and network races between all of them on a local network. The downloads contain no game data: you need your own copy of the game.",
-    "aids": [
-      "buyukcaglar"
-    ],
-    "cid": "ports",
-    "sids": [
-      "racing"
-    ],
-    "req": "- The downloads contain no game data. You need your own copy of the game\n- The downloads contain no game data: you need your own copy of the game.\n- right way on mirrored tracks, and damaged files of the game copy are named",
-    "st": "Archive",
-    "v": "1.6.0",
-    "vd": "2026-12-02",
-    "sz": 3932478,
-    "ic": "https://archive.org/download/psvitaalive-nfsse/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-nfsse/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1406368112",
-    "su": "https://github.com/Buyukcaglar/NFSSE",
-    "rp": "https://github.com/Buyukcaglar/NFSSE/releases/tag/v1.5.0",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/Buyukcaglar/NFSSE"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-nfsse/nfsse%20v1.6.0.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
     "id": "retrovault-vita",
     "tid": "RETROVLT1",
     "n": "RetroVault Vita",
@@ -1235,46 +1316,6 @@
       "https://archive.org/download/smg-vita/shot0.png",
       "https://archive.org/download/smg-vita/shot.png",
       "https://archive.org/download/smg-vita/shot1.png"
-    ]
-  },
-  {
-    "id": "visincy",
-    "tid": "VISN00001",
-    "n": "Visincy",
-    "d": "Ручная синхронизация ROM'ов между облаком и PS Vita (по мотивам ai7en/Synchronality).",
-    "ld": "Ручная синхронизация ROM'ов между облаком и PS Vita (по мотивам ai7en/Synchronality).",
-    "aids": [
-      "ai7en"
-    ],
-    "cid": "networking",
-    "sids": [
-      "file-sharing"
-    ],
-    "req": "- no data",
-    "st": "Archive",
-    "v": "build-13",
-    "vd": "2026-12-02",
-    "sz": 1958123,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/visincy/a48830c7df0db55b9c82f9da0e60c2fd8ee4de6779f871a4b5e69100147df950.png",
-    "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/visincy/e22d43e838db81c03c39a502f2fddb9857feb80cc806175146faea2313cab6e3.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1480567092",
-    "su": "https://github.com/ai7en/Visincy",
-    "rp": "https://github.com/ai7en/Visincy/releases/tag/build-13",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/ai7en/Visincy"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://github.com/ai7en/Visincy/releases/download/build-13/Visincy.vpk",
-        "rec": true
-      }
     ]
   },
   {
@@ -2694,47 +2735,6 @@
     "ic": "https://archive.org/download/ghost-trick-vita-ghtr00001/icon0.png",
     "ss": [
       "https://archive.org/download/ghost-trick-vita-ghtr00001/shot0.png"
-    ]
-  },
-  {
-    "id": "gofvita",
-    "tid": "GOFVITA00",
-    "n": "Galaxy on Fire",
-    "d": "Galaxy on Fire 3D · PS Vita IPA Loader",
-    "ld": "This project is a loader that runs the **iOS binary of Galaxy on Fire 3D (IPA, versions **1.1.5** and **1.1.6**) directly on the PS Vita. It provides compatibility layers for Objective-C, OpenGL ES 1.1, audio and input, so the original ARMv6 executable runs without being rewritten.",
-    "aids": [
-      "alberwood"
-    ],
-    "cid": "ports",
-    "sids": [
-      "other"
-    ],
-    "req": "- You must provide your own copy of the IPA (ux0:data/gof/GalaxyOnFire.ipa); it is not included.\n- Nothing else is required: no other plugin, no overclocking tool (the game sets\n- the clocks itself) and no patched files. Install kubridge by copying\n- You also need some free space in ux0: (at least 150 MB) for the IPA and the\n- Extra languages: place a <name>.lang file in ux0:data/gof/lang (same format",
-    "st": "Archive",
-    "v": "01.00",
-    "vd": "2026-11-29",
-    "sz": 2595110,
-    "ic": "https://archive.org/download/psvitaalive-gofvita/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-gofvita/shot_01.png",
-      "https://archive.org/download/psvitaalive-gofvita/shot_02.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1431002774",
-    "su": "https://github.com/Alberwood/gofvita",
-    "rp": "https://github.com/Alberwood/gofvita/releases/tag/v01.00",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/Alberwood/gofvita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-gofvita/gofvita%20v01.00.vpk",
-        "rec": true
-      }
     ]
   },
   {
