@@ -18,9 +18,9 @@
   "req": "- Homebrew-enabled PS Vita with kubridge and libshacccg.suprx.\n- A legally obtained compatible iOS copy (version 1.0.3). Prepare the data under ux0:data/ironman2/ following the upstream instructions.\n- Copy the official controls.example.txt from this release as controls.txt in the same directory.\n- Experimental pre-release; original game files are not included.",
   "sz": 2032692,
   "st": "Archive",
-  "ic": "https://raw.githubusercontent.com/MetalSyntax/iron-man-2-mach-o/v0.2.0/extras/livearea/icon0.png",
+  "ic": "https://archive.org/download/psvitaalive-iron-man-2-vita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/MetalSyntax/iron-man-2-mach-o/v0.2.0/extras/livearea/pic0.png"
+    "https://archive.org/download/psvitaalive-iron-man-2-vita/shot_01.png"
   ],
   "su": "https://github.com/MetalSyntax/iron-man-2-mach-o",
   "rp": "https://github.com/MetalSyntax/iron-man-2-mach-o/releases/tag/v0.2.0",
@@ -28,7 +28,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/MetalSyntax/iron-man-2-mach-o/releases/download/v0.2.0/ironman2.vpk",
+      "u": "https://archive.org/download/psvitaalive-iron-man-2-vita/iron-man-2-vita%20v0.2.0.vpk",
       "rec": true
     },
     {
