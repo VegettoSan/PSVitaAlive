@@ -1023,3 +1023,15 @@ SPACE_WARN_AVAILABLE=Space available
 SPACE_WARN_MISSING=Space to free
 SPACE_WARN_FINAL=Estimated final space
 SPACE_WARN_SHORT=Insufficient space. Installation needs about twice the download size.
+
+COMM_DOWNLOADS=Downloads
+COMM_RATINGS=Ratings
+COMM_COMMENTS=Comments
+COMM_TITLE=Community
+COMM_PREVIEW=Preview - no public writes
+COMM_COMMENTS_PENDING=Comment list not available yet
+COMM_DRAFT_NOTE=Draft stays in RAM; not published
+COMM_DRAFT=Write a test draft
+COMM_LOCAL_RATING=Draft rating only
+COMM_TEST_POST=Send test POST
+COMM_REFRESH=Refresh statistics

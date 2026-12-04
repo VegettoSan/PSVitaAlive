@@ -1023,3 +1023,15 @@ SPACE_WARN_AVAILABLE=Espacio disponible
 SPACE_WARN_MISSING=Debes liberar
 SPACE_WARN_FINAL=Espacio final estimado
 SPACE_WARN_SHORT=Espacio insuficiente. Para instalar se necesita aproximadamente el doble.
+
+COMM_DOWNLOADS=Descargas
+COMM_RATINGS=Valoraciones
+COMM_COMMENTS=Comentarios
+COMM_TITLE=Comunidad
+COMM_PREVIEW=Prueba - sin publicaciones reales
+COMM_COMMENTS_PENDING=Lista de comentarios aún no disponible
+COMM_DRAFT_NOTE=Borrador en RAM; no se publica
+COMM_DRAFT=Escribir borrador de prueba
+COMM_LOCAL_RATING=Valoración local de prueba
+COMM_TEST_POST=Enviar POST de prueba
+COMM_REFRESH=Actualizar estadísticas

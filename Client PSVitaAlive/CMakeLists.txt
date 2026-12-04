@@ -29,6 +29,8 @@ set(SOURCES
   source/storage/installed_directory_cache.cpp
   source/storage/installed_directory_codec.cpp
   source/network/http_client.cpp
+  source/network/community_preview.cpp
+  source/network/community_stats_parser.cpp
   source/network/archive_service_probe.cpp
   source/network/parallel_archive_download.cpp
   source/network/curl_lifecycle.cpp
@@ -81,7 +83,7 @@ set(SOURCES
 
 add_executable(${PROJECT_NAME} ${SOURCES})
 
-set_source_files_properties(source/network/http_client.cpp PROPERTIES
+set_source_files_properties(source/network/http_client.cpp source/network/community_preview.cpp PROPERTIES
   COMPILE_DEFINITIONS "PSVITAALIVE_CURL_LIFECYCLE_PROXY"
 )
 
