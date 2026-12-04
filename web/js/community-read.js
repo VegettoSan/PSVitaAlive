@@ -96,22 +96,36 @@
         };
         const markTest = () => { find("community-synthetic").hidden = false; };
         const comment = (row, replies) => {
-            const li = node("li", "community-comment");
+            const li = node("li", replies ? "community-comment community-comment-reply" : "community-comment");
+            const content = node("div", "community-comment-inner");
             const head = node("header", "community-comment-head");
+            const initials = row.author.trim().split(/\s+/u).filter(Boolean).slice(0, 2)
+                .map(word => Array.from(word)[0]).join("").toLocaleUpperCase() || "?";
+            const avatar = node("span", "community-avatar", initials);
+            avatar.setAttribute("aria-hidden", "true");
             head.append(node("span", "community-comment-author", row.author));
             if (tests(row.id)) head.append(node("span", "community-badge", "Test"));
             const date = new Date(row.created_at * 1000);
             if (!Number.isNaN(date.getTime())) {
-                const time = node("time", null, date.toLocaleDateString());
+                const time = node("time", null, date.toLocaleDateString(undefined, {
+                    month: "short", day: "numeric", year: "numeric"
+                }));
                 time.dateTime = date.toISOString();
                 head.append(time);
             }
-            li.append(head, node("p", "community-comment-body", row.body));
+            content.append(head, node("p", "community-comment-body", row.body));
+            li.append(avatar, content);
             if (!replies && row.reply_count > 0) {
                 const details = node("details", "community-reply-group");
                 const word = row.reply_count === 1 ? "reply" : "replies";
-                const summary = node("summary", null, `View ${row.reply_count.toLocaleString()} ${word}`);
-                summary.setAttribute("aria-label", `View ${row.reply_count.toLocaleString()} ${word} to ${row.author}`);
+                const count = row.reply_count.toLocaleString();
+                const summary = node("summary");
+                const icon = node("span", "community-reply-icon");
+                icon.setAttribute("aria-hidden", "true");
+                const caret = node("span", "community-reply-caret");
+                caret.setAttribute("aria-hidden", "true");
+                summary.append(icon, node("span", "community-reply-label", `${count} ${word}`), caret);
+                summary.setAttribute("aria-label", `${count} ${word} to ${row.author}`);
                 const thread = node("div", "community-replies");
                 const info = node("p", "community-status");
                 info.setAttribute("role", "status");
@@ -119,9 +133,11 @@
                 const more = node("button", "community-button", "Load more replies");
                 more.type = "button";
                 more.hidden = true;
-                thread.append(node("h4", null, `Replies to ${row.author}`), info, list, more);
+                const title = node("h4", "community-thread-title");
+                title.append(doc.createTextNode("Replies to "), node("b", null, row.author));
+                thread.append(title, info, list, more);
                 details.append(summary, thread);
-                li.append(details);
+                content.append(details);
 
                 const load = pager({loadPage: cursor => reader.replies(row.id, cursor),
                     status: info, list, more, kind: "replies"});
@@ -142,6 +158,7 @@
                 if (busy) return;
                 busy = true;
                 more.disabled = true;
+                status.classList.remove("community-status-announcement");
                 status.textContent = `Loading ${kind}…`;
                 try {
                     const response = await loadPage(next);
@@ -160,8 +177,10 @@
                         list.append(comment(row, kind === "replies"));
                         appended++;
                     }
+                    const singular = kind === "replies" ? "reply" : "comment";
                     status.textContent = !seen.size ? `No ${kind} yet.` :
-                        `${appended.toLocaleString()} new ${kind} loaded.`;
+                        `${appended.toLocaleString()} ${appended === 1 ? singular : kind} loaded.`;
+                    if (seen.size) status.classList.add("community-status-announcement");
                     next = data.next_cursor;
                     more.hidden = next === null;
                     more.textContent = `Load more ${kind}`;

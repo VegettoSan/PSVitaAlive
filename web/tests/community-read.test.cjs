@@ -78,3 +78,14 @@ test('staging preview forwards only the three anonymous reads, never writes or c
     assert.equal(ignored.status,503);
     assert.equal(ignored.headers.get('Location'),null);
 });
+
+test('styled reply threads stay inside their parent comment and collapse natively', () => {
+    const css = fs.readFileSync(path.join(__dirname, '../css/community-read.css'), 'utf8');
+    assert.match(source, /node\("details", "community-reply-group"\)/);
+    assert.match(source, /details\.append\(summary, thread\);\s*content\.append\(details\);/);
+    assert.match(source, /if \(!opened && details\.open\)/);
+    assert.match(source, /createTextNode\("Replies to "\).*row\.author/);
+    assert.match(css, /\.community-comment-body[^\n]*white-space:\s*pre-wrap/);
+    assert.match(css, /\.community-reply-group\[open\]/);
+    assert.match(css, /@media \(max-width:\s*760px\)/);
+});
