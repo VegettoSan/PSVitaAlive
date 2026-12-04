@@ -1,5 +1,7 @@
 // Private beta candidate. Never deploy as the public community Worker.
 import publicReader from "../src/worker.js";
+import {buildPasskeys} from "./passkeys.mjs";
+import {validPepper} from "./recovery.mjs";
 const PREFIX="/v1/beta/";
 const LOGIN_COOKIE="__Host-psva_beta_login";
 const SESSION_COOKIE="__Host-psva_beta_session";
@@ -45,10 +47,10 @@ function redirect(url,cookies=[]){
  for(const value of cookies)h.append("Set-Cookie",value);
  return new Response(null,{status:303,headers:h});
 }
-async function input(request,keys){
+async function input(request,keys,max=4096){
  if(!/^application\/json(?:;\s*charset=utf-8)?$/i.test(request.headers.get("Content-Type")??""))throw new TypeError("Invalid data");
- if(!request.body || Number(request.headers.get("Content-Length")||0)>4096)throw new TypeError("Invalid data");
- const reader=request.body.getReader(), buffer=new Uint8Array(4096);
+ if(!request.body || Number(request.headers.get("Content-Length")||0)>max)throw new TypeError("Invalid data");
+ const reader=request.body.getReader(), buffer=new Uint8Array(max);
  let offset=0;
  try{
   for(let i=0;i<128;i++){
@@ -75,11 +77,11 @@ function cleanBody(value,max=500){
  if(!s||[...s].length>max||/[\u0000-\u0008\u000b-\u001f\u007f]|[\uD800-\uDFFF]/u.test(s))throw new TypeError("Invalid body");
  return s;
 }
-const active= `SELECT s.user_id,c.kind,u.role FROM sessions s JOIN beta_session_context c ON c.token_hash=s.token_hash
+const active= `SELECT s.user_id,c.kind,u.role,u.provider FROM sessions s JOIN beta_session_context c ON c.token_hash=s.token_hash
  JOIN users u ON u.id=s.user_id AND u.status='active'
  JOIN beta_invites i ON i.subject=u.provider_subject AND i.enabled=1
- WHERE s.token_hash=? AND s.revoked_at IS NULL AND s.expires_at>unixepoch() AND u.provider='github' AND c.kind=?`;
-async function identity(request,db,origin){
+ WHERE s.token_hash=? AND s.revoked_at IS NULL AND s.expires_at>unixepoch() AND u.provider IN ('github','passkey') AND c.kind=?`;
+async function identity(request,db,origin,provider="github"){
  const auth=request.headers.get("Authorization");
  const web=auth===null;
  // Never accept a device bearer from a browser-origin request or a web cookie cross-site.
@@ -89,7 +91,7 @@ async function identity(request,db,origin){
  if(!token||!MATCH_TOKEN.test(token))return null;
  const hash=await digest(token),kind=web?"web":"vita";
  const [user]=await query(db,active,hash,kind);
- return user?{...user,hash,kind}:null;
+ return user?.provider===provider?{...user,hash,kind}:null;
 }
 const liveSession=`EXISTS (SELECT 1 FROM (${active}) auth WHERE auth.user_id=?)`;
 const sessionArgs=user=>[user.hash,user.kind,user.user_id];
@@ -167,7 +169,7 @@ async function approve(request,db,user){
  user.user_id,await digest(user_code),...sessionArgs(user));
  return rows.length===1?json({linked:true}):conflict();
 }
-async function deviceExchange(request,db){
+async function deviceExchange(request,db,provider){
  if(request.headers.has("Origin")||request.headers.has("Cookie"))return notFound();
  if(!await budget(db,"device-exchange",90))return limitResponse();
  const {device_code}=await input(request,["device_code"]);
@@ -180,7 +182,7 @@ async function deviceExchange(request,db){
  const r=await batch(db,[
   sql(db,`UPDATE beta_device_challenges SET issued_hash=? WHERE device_hash=? AND issued_hash IS NULL
    AND expires_at>unixepoch() AND EXISTS(SELECT 1 FROM users u JOIN beta_invites i ON i.subject=u.provider_subject
-    WHERE u.id=approved_by AND u.status='active' AND u.provider='github' AND i.enabled=1) RETURNING device_hash`,hash,dh),
+    WHERE u.id=approved_by AND u.status='active' AND u.provider=? AND i.enabled=1) RETURNING device_hash`,hash,dh,provider),
   sql(db,`INSERT INTO sessions(token_hash,user_id,expires_at)
    SELECT ?,approved_by,unixepoch()+? FROM beta_device_challenges WHERE device_hash=? AND issued_hash=?`,hash,VITA_TTL,dh,hash),
   sql(db,"INSERT INTO beta_session_context(token_hash,kind,public_id) SELECT token_hash,'vita',? FROM sessions WHERE token_hash=?",publicID,hash)
@@ -298,7 +300,8 @@ async function moderate(request,db,user,target,id){
 import {page,script,css} from "./panel.mjs";
 const assets={"/beta/":[page,"text/html; charset=utf-8"],"/beta/panel.js":[script,"text/javascript; charset=utf-8"],
  "/beta/panel.css":[css,"text/css; charset=utf-8"]};
-export function buildBeta({githubFetch=globalThis.fetch}={}){
+export function buildBeta({githubFetch=globalThis.fetch,passkeyLibrary}={}){
+ const passkeyAuth=buildPasskeys({sql,query,batch,random,digest,cookie,secureCookie,input,budget,limitResponse,json,notFound,unauthorized,identity},passkeyLibrary);
  return {async fetch(request,env){
   const u=new URL(request.url),origin=env?.BETA_ORIGIN,db=env?.BETA_DB;
   if(env?.BETA_ACCOUNT_WRITES!=="true"||env.DB||!db||
@@ -306,25 +309,32 @@ export function buildBeta({githubFetch=globalThis.fetch}={}){
    origin==="https://api-psvitaalive.vegettosandev.com"||u.origin!==origin)return notFound();
   const method=request.method,path=u.pathname;
   if(!(path.startsWith(PREFIX)||Object.hasOwn(assets,path))||u.search.length>2048)return notFound();
+  if(!["passkey","github-lab"].includes(env.BETA_AUTH_MODE))return notFound();
+  const passkeyMode=env.BETA_AUTH_MODE==="passkey";
+  const provider=passkeyMode?"passkey":"github";
+  if(passkeyMode&&!validPepper(env.BETA_PASSKEY_PEPPER))return notFound();
   try {
    const marker=await query(db,"SELECT purpose FROM beta_scope WHERE singleton=1");
    if(marker.length!==1||marker[0].purpose!=="isolated-accounts-v1")return notFound();
    if(method==="GET"&&Object.hasOwn(assets,path)&&!u.search){
-    const [body,type]=assets[path];
+    let [body,type]=assets[path];
+    if(passkeyMode&&path==="/beta/")body=body.replace('id="signed-out"','id="signed-out" hidden').replace('id="passkey-login" hidden','id="passkey-login"');
     return new Response(body,{headers:{...headers,"Content-Type":type,"X-Robots-Tag":"noindex, nofollow",
      "Content-Security-Policy":"default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; frame-ancestors 'none'; base-uri 'none'; form-action 'self' https://github.com"}});
    }
    if(path===PREFIX+"health"&&method==="GET"&&!u.search)
     return json({service:"PSVitaAlive Private Beta",protocol:1});
-   if(path===PREFIX+"auth/github/callback"&&method==="GET")return await completeLogin(request,env,db,origin,githubFetch);
+   if(path.startsWith(PREFIX+"passkeys/"))return await passkeyAuth(request,env,db,origin);
+   if(passkeyMode&&path.startsWith(PREFIX+"auth/github/"))return notFound();
+   if(path===PREFIX+"auth/github/callback"&&method==="GET"&&!passkeyMode)return await completeLogin(request,env,db,origin,githubFetch);
    // GET pages for authenticated beta testers use only the catalog reader,
    // against the ISOLATED D1, without forwarding credentials or extra flags.
    const read=method==="GET"&&/^\/(?:apps\/[^/]+\/(?:comments|stats)|comments\/[^/]+\/replies)$/.test(path.slice(PREFIX.length-1));
    if(u.search&&!read)return notFound();
-   if(path===PREFIX+"auth/github/start"&&method==="POST")return await beginLogin(request,env,db,origin);
+   if(path===PREFIX+"auth/github/start"&&method==="POST"&&!passkeyMode)return await beginLogin(request,env,db,origin);
    if(path===PREFIX+"device/start"&&method==="POST")return await deviceStart(request,db);
-   if(path===PREFIX+"device/exchange"&&method==="POST")return await deviceExchange(request,db);
-   const user=await identity(request,db,origin);
+   if(path===PREFIX+"device/exchange"&&method==="POST")return await deviceExchange(request,db,provider);
+   const user=await identity(request,db,origin,provider);
    if(!user)return unauthorized();
    if(read){
     const dest=origin+path.slice(PREFIX.length-1).replace(/^\//,"/v1/")+u.search;
@@ -332,7 +342,7 @@ export function buildBeta({githubFetch=globalThis.fetch}={}){
     const h=new Headers(r.headers);h.set("Cache-Control","no-store");
     return new Response(r.body,{status:r.status,headers:h});
    }
-   if(method==="GET"&&path===PREFIX+"me")return json({signed_in:true,kind:user.kind,moderation:moderator(user)});
+   if(method==="GET"&&path===PREFIX+"me")return json({signed_in:true,kind:user.kind,passkeys:passkeyMode,moderation:moderator(user)});
    if(method==="GET"&&path===PREFIX+"moderation/reports")return await reportQueue(db,user);
    const review=/^\/v1\/beta\/moderation\/(comments|reports)\/([^/]+)$/.exec(path);
    if(method==="POST"&&review){

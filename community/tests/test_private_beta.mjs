@@ -8,7 +8,7 @@ const origin="https://community-beta.example";
 const p="/v1/beta/";
 const hdr={"Content-Type":"application/json",Origin:origin};
 const providerToken="github_generated_token_example";
-const betaConfig={BETA_ACCOUNT_WRITES:"true", BETA_ORIGIN:origin,GITHUB_CLIENT_ID:"exampleClient123",
+const betaConfig={BETA_ACCOUNT_WRITES:"true", BETA_AUTH_MODE:"github-lab", BETA_ORIGIN:origin,GITHUB_CLIENT_ID:"exampleClient123",
  GITHUB_CLIENT_SECRET:"synthetic_server_secret_only"};
 const json=Response.json;
 function setup(){
