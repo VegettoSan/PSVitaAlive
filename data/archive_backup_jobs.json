@@ -24,6 +24,18 @@
       "title_id": "VTRP00001",
       "sha256": "fad470c9d06a52f0efbec1bc0f463b099cdc30b871d08a14db5b09ab1369360c",
       "md5": "05543cd109e15263499130f76006fbc0"
+    },
+    "air-vita": {
+      "version": "1.03",
+      "source_url": "https://github.com/hide1983/air-vita/releases/download/v1.03/AirVita.vpk",
+      "archive_identifier": "psvitaalive-air-vita",
+      "filename": "air-vita v1.03.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-04T17:31:27+00:00",
+      "size_bytes": 3550898,
+      "title_id": "AIRV00001",
+      "sha256": "9774ba05abd57c37fbfb7ec25eeae882ca492e1dfda946d8a1463025d16e6e16",
+      "md5": "17234103063393f4b493d59c77e2988e"
     }
   },
   "superseded": {
