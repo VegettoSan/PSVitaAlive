@@ -1,0 +1,50 @@
+{
+  "id": "iron-man-2-vita",
+  "tid": "IRONMAN02",
+  "n": "Iron Man 2",
+  "d": "iOS to PS Vita port of Gameloft's Iron Man 2.",
+  "ld": "Native iOS wrapper port based on the original project by Gh0sTRX, with a community fork and Mach-O loader work by MetalSyntax. The v0.2.0 pre-release improves input, camera controls and menu stability. Some features and performance changes remain untested. The original commercial game data is not included.",
+  "aids": [
+    "gh0strx",
+    "metalsyntax"
+  ],
+  "cid": "ports",
+  "sids": [
+    "action",
+    "adventure"
+  ],
+  "v": "0.2.0",
+  "vd": "2026-11-13",
+  "req": "- Homebrew-enabled PS Vita with kubridge and libshacccg.suprx.\n- A legally obtained compatible iOS copy (version 1.0.3). Prepare the data under ux0:data/ironman2/ following the upstream instructions.\n- Copy the official controls.example.txt from this release as controls.txt in the same directory.\n- Experimental pre-release; original game files are not included.",
+  "sz": 2032692,
+  "st": "Archive",
+  "ic": "https://raw.githubusercontent.com/MetalSyntax/iron-man-2-mach-o/v0.2.0/extras/livearea/icon0.png",
+  "ss": [
+    "https://raw.githubusercontent.com/MetalSyntax/iron-man-2-mach-o/v0.2.0/extras/livearea/pic0.png"
+  ],
+  "su": "https://github.com/MetalSyntax/iron-man-2-mach-o",
+  "rp": "https://github.com/MetalSyntax/iron-man-2-mach-o/releases/tag/v0.2.0",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/MetalSyntax/iron-man-2-mach-o/releases/download/v0.2.0/ironman2.vpk",
+      "rec": true
+    },
+    {
+      "t": "Repository",
+      "n": "Original Project (Gh0sTRX)",
+      "u": "https://github.com/Gh0sTRX/iron-man-2-mach-o"
+    },
+    {
+      "t": "Repository",
+      "n": "Community Fork (MetalSyntax)",
+      "u": "https://github.com/MetalSyntax/iron-man-2-mach-o"
+    },
+    {
+      "t": "Official Website",
+      "n": "Release Page and Controls",
+      "u": "https://github.com/MetalSyntax/iron-man-2-mach-o/releases/tag/v0.2.0"
+    }
+  ]
+}
