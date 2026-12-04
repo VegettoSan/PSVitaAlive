@@ -3963,6 +3963,21 @@
     "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
   },
   {
+    "id": "gh0strx",
+    "n": "Gh0sTRX",
+    "av": "https://avatars.githubusercontent.com/u/118396811?v=4",
+    "b": "Original developer of the Iron Man 2 iOS-to-PS Vita port, as credited by the upstream repository and MetalSyntax community fork.",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Gh0sTRX",
+        "rec": true
+      }
+    ],
+    "ic": "https://avatars.githubusercontent.com/u/118396811?v=4"
+  },
+  {
     "id": "ghostmeson",
     "n": "ghostmeson",
     "b": "Developer",
