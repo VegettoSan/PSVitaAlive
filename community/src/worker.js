@@ -1,7 +1,11 @@
-// PSVitaAlive Community API 0.0.2 — public read-only development pilot.
+// PSVitaAlive Community API 0.0.3 — public read-only development pilot.
 // Single file for dashboard deployment. No credentials or write routes.
-const VERSION = "0.0.2";
+const VERSION = "0.0.3";
 const MAX_IDS = 25;
+// Links opened from external apps may carry analytics parameters.
+// Ignore only these known nonfunctional keys, never use them in SQL.
+const TRACKING_KEYS = new Set(["utm_source", "utm_medium", "utm_campaign",
+  "utm_content", "utm_term", "utm_id"]);
 const WEB_ORIGIN = "https://vegettosan.github.io";
 const STATS_SQL = "SELECT a.id, s.downloads_completed, s.web_download_clicks, " +
   "s.download_requests, s.update_downloads, s.game_data_downloads, " +
@@ -69,13 +73,15 @@ export default {
     let ids;
     try {
       if (url.search.length > 8192) throw new Error();
+      const params = new URLSearchParams(url.search);
+      for (const key of TRACKING_KEYS) params.delete(key);
       if (single) {
-        if (url.search) throw new Error();
+        if ([...params.keys()].length) throw new Error();
         ids = [decodeURIComponent(single[1])];
       } else {
         // Repeated ids parameters avoid ambiguity in IDs containing commas.
-        if ([...url.searchParams.keys()].some(key => key !== "id")) throw new Error();
-        ids = url.searchParams.getAll("id");
+        if ([...params.keys()].some(key => key !== "id")) throw new Error();
+        ids = params.getAll("id");
       }
       if (!ids.length || ids.length > MAX_IDS || !ids.every(validId)) throw new Error();
       ids = [...new Set(ids)];

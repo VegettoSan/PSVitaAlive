@@ -23,7 +23,7 @@ const call = (path,env=environment(),init) => worker.fetch(new Request(root+path
 test("health stays available and no-cache",async()=>{
   const response = await call("/v1/health");
   assert.equal(response.status,200);
-  assert.equal((await response.json()).version,"0.0.2");
+  assert.equal((await response.json()).version,"0.0.3");
   assert.equal(response.headers.get("cache-control"),"no-store");
 });
 test("zero counts are real, zero votes have null average",async()=>{
@@ -80,4 +80,20 @@ test("CORS exact trusted origin and database failure not fake zero",async()=>{
   assert.equal(fail.status,503);
   assert.equal(fail.headers.get("cache-control"),"no-store");
   assert.deepEqual(await fail.json(),{error:"Statistics unavailable"});
+});
+
+test("known tracking parameters do not reject valid app IDs", async()=>{
+  const env=environment();
+  const single=await call("/v1/apps/vitashell/stats?utm_source=chatgpt.com",env);
+  assert.equal(single.status,200);
+  assert.equal((await single.json()).id,"vitashell");
+  const batch=await call("/v1/apps/stats?id=vitashell&id=sample&utm_source=chatgpt.com&utm_medium=referral",env);
+  assert.equal(batch.status,200);
+  assert.deepEqual((await batch.json()).apps.map(x=>x.id),["vitashell","sample"]);
+  assert.deepEqual(env.calls.map(x=>x.ids),[["vitashell"],["vitashell","sample"]]);
+  assert.equal((await call("/v1/apps/stats?utm_source=chatgpt.com",env)).status,400);
+  assert.equal((await call("/v1/apps/vitashell/stats?id=sample&utm_source=chatgpt.com",env)).status,400);
+  assert.equal((await call("/v1/apps/stats?id=vitashell&unknown=1&utm_source=chatgpt.com",env)).status,400);
+  assert.equal((await call("/v1/apps/stats?id=%00&utm_source=chatgpt.com",env)).status,400);
+  assert.equal(env.calls.length,2);
 });
