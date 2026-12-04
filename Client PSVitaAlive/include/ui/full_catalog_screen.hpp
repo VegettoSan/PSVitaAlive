@@ -399,6 +399,7 @@ private:
     vita2d_texture* headerLogoTex_ = nullptr;
     /** Monochrome header logo for non-brand theme tinting. */
     vita2d_texture* headerLogoMonoTex_ = nullptr;
+    vita2d_texture* headerAccountTex_ = nullptr;
     /** 1 = show splash, animates to 0 when catalog load ends. */
     float catalogSplashAlpha_ = 0.f;
     bool ready_ = false;
@@ -661,6 +662,8 @@ private:
     void openCommunity(bool ratings);
     void closeCommunity();
     void tickCommunity();
+    bool communityAccountOnly_=false;
+    void openCommunityAccount();
     void drawCommunity();
     void handleCommunityInput(uint32_t pressed);
     void handleCommunityTouch(const SceTouchData& touch);

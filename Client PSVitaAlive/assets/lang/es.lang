@@ -1086,3 +1086,9 @@ COMM_BETA_DRAFT=Escribe un comentario de prueba
 COMM_BETA_WRITE=START: Comentar   R: Votos   SELECT: Modo
 COMM_BETA_VOTE=Enviar valoración
 COMM_BETA_LOGOUT=Cuadrado: Votar   START: Cerrar sesión   L: Comentarios
+
+COMM_ACCOUNT_TITLE=Cuenta
+COMM_ACCOUNT_PHONE=Escanea para iniciar sesión o crear una cuenta
+COMM_ACCOUNT_GET_CODE=Obtén un código e introdúcelo en el celular.
+COMM_ACCOUNT_LINK=Vincular esta Vita
+COMM_ACCOUNT_SIGN_OUT=Cerrar sesión en esta Vita

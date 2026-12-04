@@ -74,7 +74,11 @@ constexpr int FILTER_CHIP_W = 192;
 constexpr int FILTER_CHIP_Y = 8;
 constexpr int FILTER_CHIP_H = 36;
 constexpr int FILTER_CHIP_GAP = 8;
-constexpr int HEADER_STATUS_RESERVE = 188; // battery + clock; keep the filter button width
+constexpr int HEADER_ACCOUNT_W=48, HEADER_ACCOUNT_Y=4, HEADER_ACCOUNT_H=44;
+constexpr int HEADER_ACCOUNT_MARGIN=8, HEADER_BATTERY_W=90;
+int headerStatusReserve(bool account){
+    return HEADER_BATTERY_W+(account?HEADER_ACCOUNT_W+HEADER_ACCOUNT_MARGIN:0);
+}
 constexpr int FILTER_MODAL_X = 98;
 constexpr int FILTER_MODAL_Y = 46;
 constexpr int FILTER_MODAL_W = 764;
@@ -139,14 +143,6 @@ uint32_t leftStickNavMask(const SceCtrlData& pad) {
     return ::psvitaalive::ui::clientStickDirections(pad);
 }
 
-
-std::string currentTimeLabel() {
-    SceDateTime dt{};
-    if (sceRtcGetCurrentClockLocalTime(&dt) < 0) return "--:--";
-    char buf[16];
-    sceClibSnprintf(buf, sizeof(buf), "%02d:%02d", (int)dt.hour, (int)dt.minute);
-    return buf;
-}
 
 std::string formatBytesShort(uint64_t bytes) {
     char buf[32];
@@ -3494,6 +3490,8 @@ bool FullCatalogScreen::init(){
     } else {
         diagnostics::log("[UI] header logo mono not found (tint fallback to color art)");
     }
+    if(::psvitaalive::CommunityPreview::accountBetaAvailable())
+        headerAccountTex_=vita2d_load_PNG_file("app0:ui/account-avatar.png");
     state_=UiState{};
     startUx0SnapshotWorker();
     startAsyncInstallProbe();
@@ -4260,6 +4258,10 @@ void FullCatalogScreen::shutdown(){
     if (headerLogoMonoTex_) {
         vita2d_free_texture(headerLogoMonoTex_);
         headerLogoMonoTex_ = nullptr;
+    }
+    if(headerAccountTex_){
+        vita2d_free_texture(headerAccountTex_);
+        headerAccountTex_=nullptr;
     }
     detailWrapCache_.clear();
     font_.reset();
@@ -6518,7 +6520,12 @@ void FullCatalogScreen::handleTouch() {
 // --- Header search + filters; hitbox mirrors drawHeader() ---
     if (y < HEADER_H) {
         const int barY = 10, barH = 32;
-        const int clockReserve = HEADER_STATUS_RESERVE;
+        const bool account=::psvitaalive::CommunityPreview::accountBetaAvailable();
+        if(account&&hit(x,y,SCREEN_W-HEADER_ACCOUNT_MARGIN-HEADER_ACCOUNT_W,
+                       HEADER_ACCOUNT_Y,HEADER_ACCOUNT_W,HEADER_ACCOUNT_H)){
+            openCommunityAccount();return;
+        }
+        const int statusReserve=headerStatusReserve(account);
         const int filterGap = FILTER_CHIP_GAP;
         // Match drawHeader exactly so the visual search box and touch hitbox stay aligned.
         int barX = 200;
@@ -6536,7 +6543,7 @@ void FullCatalogScreen::handleTouch() {
         }
         const bool showContentFilter = canShowFilterButton();
         const int gdW = FILTER_CHIP_W;
-        const int barW = std::max(100, SCREEN_W - barX - clockReserve -
+        const int barW = std::max(100, SCREEN_W - barX - statusReserve -
             (showContentFilter ? (gdW + filterGap) : 0));
         const int gdX = barX + barW + filterGap;
         if (showContentFilter && hit(x, y, gdX, FILTER_CHIP_Y, gdW, FILTER_CHIP_H)) {
@@ -7505,7 +7512,8 @@ bool FullCatalogScreen::handleChromeNavigation(uint32_t pressed, uint32_t nav,
     const bool clear = !searchQuery_.empty();
     const int tabs = static_cast<int>(CatalogType::Count);
     const int activeTab = static_cast<int>(state_.catalog);
-    navigationFocus_.normalize(clear, filters, tabs, updateChipVisible());
+    const bool account=::psvitaalive::CommunityPreview::accountBetaAvailable();
+    navigationFocus_.normalize(clear, filters, tabs, updateChipVisible(),account);
     if (pressed & SCE_CTRL_START) {
         navigationFocus_.controller();
         navigationFocus_.cycle();
@@ -7545,6 +7553,7 @@ bool FullCatalogScreen::handleChromeNavigation(uint32_t pressed, uint32_t nav,
                 applySearch("");
                 navigationFocus_.header();
             } else if (navigationFocus_.index == 2 && filters) openFilterMenu();
+            else if(navigationFocus_.index==3&&account)openCommunityAccount();
             break;
         case FocusZone::Tabs:
             if (navigationFocus_.index != activeTab)
@@ -7566,13 +7575,13 @@ bool FullCatalogScreen::handleChromeNavigation(uint32_t pressed, uint32_t nav,
     }
     // Fresh Up/Down only between zones; left/right can repeat within a row.
     if (nav & SCE_CTRL_LEFT)
-        navigationFocus_.move(FocusDirection::Left, clear, filters, activeTab, tabs, updateChipVisible());
+        navigationFocus_.move(FocusDirection::Left, clear, filters, activeTab, tabs, updateChipVisible(),account);
     else if (nav & SCE_CTRL_RIGHT)
-        navigationFocus_.move(FocusDirection::Right, clear, filters, activeTab, tabs, updateChipVisible());
+        navigationFocus_.move(FocusDirection::Right, clear, filters, activeTab, tabs, updateChipVisible(),account);
     else if (direct & SCE_CTRL_UP)
-        navigationFocus_.move(FocusDirection::Up, clear, filters, activeTab, tabs, updateChipVisible());
+        navigationFocus_.move(FocusDirection::Up, clear, filters, activeTab, tabs, updateChipVisible(),account);
     else if (direct & SCE_CTRL_DOWN)
-        navigationFocus_.move(FocusDirection::Down, clear, filters, activeTab, tabs, updateChipVisible());
+        navigationFocus_.move(FocusDirection::Down, clear, filters, activeTab, tabs, updateChipVisible(),account);
     return true;
 }
 
@@ -8117,13 +8126,13 @@ unsigned FullCatalogScreen::colorForStatus(const std::string&s)const{if(s=="Veri
         searchLeft = 200;
         }
     }
-    // Keep the original filter chip dimensions; reduce search to add battery before clock.
-    // [logo][ search ][ gap ][ filters ][ battery ][ clock ].
+    // Keep filter dimensions. Account replaces the clock at the far right.
+    const bool account=::psvitaalive::CommunityPreview::accountBetaAvailable();
     const int barY = 10, barH = 32;
     const int barX = searchLeft;
     const bool showContentFilter = canShowFilterButton();
     const int gdW = FILTER_CHIP_W;
-    const int barW = std::max(100, w - barX - HEADER_STATUS_RESERVE -
+    const int barW = std::max(100, w - barX - headerStatusReserve(account) -
         (showContentFilter ? gdW + FILTER_CHIP_GAP : 0));
     const int gdX = barX + barW + FILTER_CHIP_GAP;
     if (skin::ready()) {
@@ -8202,16 +8211,27 @@ unsigned FullCatalogScreen::colorForStatus(const std::string&s)const{if(s=="Veri
             chipFg, 0.89f, activeFilterLabel, true);
         drawChromeFocus(FocusZone::Header, 2, gdX, FILTER_CHIP_Y, gdW, FILTER_CHIP_H);
     }
-    {
-        const std::string clock = currentTimeLabel();
-        const int clockX = w - 16 - (int)clock.size() * 11;
-
-        // Center the full battery icon + percent in the gap before the clock.
-        // Without filters, the search box expands and becomes the left edge.
-        const int statusLeft = showContentFilter ? gdX + gdW : barX + barW;
-        const int batteryCenterX = statusLeft + (clockX - statusLeft) / 2;
-        drawBatteryIndicator(&font_, batteryCenterX, 17, 0.72f, true);
-        ::psvitaalive::ui::uiDrawText(&font_, clockX, 32, SILVER, 0.78f, clock.c_str());
+    const int accountX=w-HEADER_ACCOUNT_MARGIN-HEADER_ACCOUNT_W;
+    const int batteryRight=account?accountX:w;
+    drawBatteryIndicator(&font_,batteryRight-HEADER_BATTERY_W/2,17,.72f,true);
+    if(account){
+        const int cx=accountX+HEADER_ACCOUNT_W/2,cy=HEADER_ACCOUNT_Y+HEADER_ACCOUNT_H/2;
+        const bool focus=chromeFocusVisible(FocusZone::Header)&&navigationFocus_.index==3;
+        const unsigned fg=focus||community_.betaLinked()?ACCENT:TEXT;
+        vita2d_draw_fill_circle(cx,cy,20,fg);
+        vita2d_draw_fill_circle(cx,cy,focus?17:18,SURFACE);
+        if(headerAccountTex_){
+            const float sx=36.f/vita2d_texture_get_width(headerAccountTex_);
+            const float sy=36.f/vita2d_texture_get_height(headerAccountTex_);
+            vita2d_draw_texture_scale(headerAccountTex_,cx-18,cy-18,sx,sy);
+            if(focus)drawChromeFocus(FocusZone::Header,3,accountX,HEADER_ACCOUNT_Y,
+                                      HEADER_ACCOUNT_W,HEADER_ACCOUNT_H);
+        }else{
+            vita2d_draw_fill_circle(cx,cy-5,4,fg);
+            vita2d_draw_fill_circle(cx,cy+7,8,fg);
+            vita2d_draw_rectangle(cx-9,cy+9,18,8,SURFACE);
+        }
+        if(community_.betaLinked())vita2d_draw_fill_circle(cx+14,cy+13,4,ACCENT);
     }
 }
 
@@ -10677,6 +10697,16 @@ void FullCatalogScreen::activateCommunityComment(){
     communityRootCursor_=communityCursor_;communityRootRow_=communityRow_;communityRootScroll_=communityScroll_;
     reloadCommunityPage("");
 }
+void FullCatalogScreen::openCommunityAccount(){
+    if(!chromeNavigationAvailable()||queueProtected_||isTransitioning()||
+       !::psvitaalive::CommunityPreview::accountBetaAvailable())return;
+    resetCommunityComments();
+    communityAccountOnly_=communityVisible_=communityBetaMode_=true;
+    communityRatings_=communityLocalComments_=communityStageMode_=false;
+    communityTouch_=communityTouchMoved_=touchDown_=false;
+    communityScroll_=0;
+    chromeConfirmAwaitRelease_=true;
+}
 void FullCatalogScreen::openCommunity(bool ratings){
     if(queueProtected_||queueVisible_||installProgressActive_||catalogLoading_||selfUpdateBusy_.load())return;
     const int i=selectedIndex();if(i<0||state_.catalog!=CatalogType::Homebrew)return;
@@ -10691,6 +10721,7 @@ void FullCatalogScreen::openCommunity(bool ratings){
 }
 void FullCatalogScreen::closeCommunity(){
     if(communityBetaMode_)community_.cancelBetaLink();
+    communityAccountOnly_=false;
     resetCommunityComments();communityLocalComments_=false;communityStageMode_=false;communityBetaMode_=false;
     communityStageDraft_.clear();communityStageNotice_.clear();
     communityVisible_=false;communityTouch_=communityTouchMoved_=false;communityHeaderFocus_=false;
@@ -10699,6 +10730,18 @@ void FullCatalogScreen::closeCommunity(){
     chromeConfirmAwaitRelease_=true;
 }
 void FullCatalogScreen::tickCommunity(){
+    if(communityAccountOnly_){
+        const bool allowed=!queueProtected_&&!queueVisible_&&!installProgressActive_&&
+            !catalogLoading_&&!selfUpdateBusy_.load()&&!isTransitioning();
+        if(allowed){
+            // Transport scope stays the existing isolated beta. Do not fetch
+            // app stats or comments while visiting this global account panel.
+            community_.tick("dragon-ball-tap-battle",true,false);
+            community_.pollBetaLink();
+            return;
+        }
+        closeCommunity();
+    }
     if(communityVisible_&&(queueProtected_||queueVisible_||installProgressActive_||catalogLoading_||state_.mode!=UiMode::SPLIT_DETAIL))closeCommunity();
     const int i=selectedIndex();
     const bool selected=state_.mode==UiMode::SPLIT_DETAIL&&state_.catalog==CatalogType::Homebrew&&i>=0;
@@ -10750,6 +10793,14 @@ void FullCatalogScreen::communityActivate(){
     if(communityBetaMode_)communityStageStatsRequested_=false;else community_.refresh();
 }
 void FullCatalogScreen::handleCommunityInput(uint32_t pressed){
+    if(communityAccountOnly_){
+        if(pressed&SCE_CTRL_CIRCLE)closeCommunity();
+        else if(pressed&(SCE_CTRL_CROSS|SCE_CTRL_START)){
+            if(community_.betaLinked())community_.betaLogout();
+            else community_.beginBetaLink();
+        }
+        return;
+    }
     if(pressed&SCE_CTRL_CIRCLE){
         if(!communityRatings_&&!communityReplyRoot_.empty()){
             communityReplyRoot_.clear();communityRootAuthor_.clear();communityRootSnippet_.clear();
@@ -10845,6 +10896,13 @@ void FullCatalogScreen::handleCommunityTouch(const SceTouchData& td){
     if(communityTouchMoved_){communityTouchMoved_=false;return;}
     const int x=communityTouchX_,y=communityTouchY_;
     if(y<52&&x>800){closeCommunity();return;}
+    if(communityAccountOnly_){
+        if(y>=440&&y<488&&x>=12&&x<948){
+            if(community_.betaLinked())community_.betaLogout();
+            else community_.beginBetaLink();
+        }
+        return;
+    }
     if(communityBetaMode_&&!community_.betaLinked()){
         if(y>=438&&y<490)community_.beginBetaLink();
         return;
@@ -10883,6 +10941,42 @@ void FullCatalogScreen::drawCommunity(){
         const std::string fallback=std::string(token)+" "+::psvitaalive::L(key);
         skin::action(&font_,x,y,w,h,WHITE,.95f,control,::psvitaalive::L(key),fallback.c_str());
     };
+    if(communityAccountOnly_){
+        text(20,34,760,WHITE,1.30f,::psvitaalive::L("COMM_ACCOUNT_TITLE"));
+        action(800,6,148,40,false,ctrl_circle_classic,"COMM_BACK","O");
+        skin::surface(skin::ui_atlas::ui_panel,12,62,936,352,SURFACE);
+        const bool linked=community_.betaLinked();
+        if(linked){
+            text(30,114,900,ACCENT,1.22f,::psvitaalive::L("COMM_BETA_LINKED"));
+        }else{
+            static const std::string site=std::string(::psvitaalive::CommunityPreview::accountBetaSite())+"/beta/";
+            text(30,109,680,WHITE,1.15f,::psvitaalive::L("COMM_ACCOUNT_PHONE"));
+            text(30,152,680,TEXT,.86f,site);
+            const auto& code=community_.betaCode();
+            text(30,226,655,ACCENT,1.75f,code.empty()?"—":code);
+            const auto& status=community_.betaMessage();
+            text(30,282,625,TEXT,.94f,::psvitaalive::L(status.empty()?"COMM_ACCOUNT_GET_CODE":status.c_str()));
+            static std::array<uint8_t,qrcodegen_BUFFER_LEN_FOR_VERSION(8)> qr{};
+            static const bool ready=[](){
+                std::array<uint8_t,qrcodegen_BUFFER_LEN_FOR_VERSION(8)> temp{};
+                return qrcodegen_encodeText(site.c_str(),temp.data(),qr.data(),qrcodegen_Ecc_LOW,1,8,qrcodegen_Mask_AUTO,true);
+            }();
+            if(ready){
+                const int n=qrcodegen_getSize(qr.data()),scale=4,side=(n+8)*scale;
+                const int x=914-side,y=134;
+                vita2d_draw_rectangle(x,y,side,side,RGBA8(255,255,255,255));
+                for(int row=0;row<n;row++)for(int col=0;col<n;){
+                    if(!qrcodegen_getModule(qr.data(),col,row)){++col;continue;}
+                    const int first=col++;
+                    while(col<n&&qrcodegen_getModule(qr.data(),col,row))++col;
+                    vita2d_draw_rectangle(x+(first+4)*scale,y+(row+4)*scale,(col-first)*scale,scale,RGBA8(0,0,0,255));
+                }
+            }
+        }
+        action(12,440,936,48,true,ctrl_cross_classic,linked?"COMM_ACCOUNT_SIGN_OUT":"COMM_ACCOUNT_LINK","X");
+        text(20,531,920,TEXT,.82f,::psvitaalive::L("COMM_BETA_PRIVATE"));
+        finishUiFrame();return;
+    }
     text(20,34,760,WHITE,1.28f,::psvitaalive::L("COMM_TITLE"));
     action(800,6,148,40,false,ctrl_circle_classic,"COMM_BACK","O");
     skin::surface(skin::ui_atlas::ui_panel,12,52,936,76,SURFACE);

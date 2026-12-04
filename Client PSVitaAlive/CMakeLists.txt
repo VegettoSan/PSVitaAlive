@@ -290,6 +290,14 @@ set(VPK_PARAM_SFO "${CMAKE_CURRENT_BINARY_DIR}/${PROJECT_NAME}.vpk_param.sfo")
 set(VPK_OUT "${CMAKE_CURRENT_BINARY_DIR}/${PROJECT_NAME}.vpk.out")
 set(VPK_FILE "${CMAKE_CURRENT_BINARY_DIR}/${PROJECT_NAME}.vpk")
 
+# Bundle the same fallback used by the website, with no runtime download.
+set(ACCOUNTS_VPK_IMAGE_ARGS)
+set(ACCOUNTS_VPK_IMAGE_DEPENDS)
+if(PSVA_ACCOUNT_BETA_ORIGIN)
+  set(ACCOUNTS_VPK_IMAGE_DEPENDS "${CMAKE_CURRENT_SOURCE_DIR}/../authors/icon/autoricon.png")
+  set(ACCOUNTS_VPK_IMAGE_ARGS -a "${ACCOUNTS_VPK_IMAGE_DEPENDS}=ui/account-avatar.png")
+endif()
+
 add_custom_command(
   OUTPUT "${VPK_OUT}"
   COMMAND ${VITA_MKSFOEX}
@@ -301,6 +309,7 @@ add_custom_command(
   COMMAND ${VITA_PACK_VPK}
     -a "../assets/sce_sys=sce_sys"
     -a "../assets/ui=ui"
+    ${ACCOUNTS_VPK_IMAGE_ARGS}
     -a "../assets/lang=lang"
     -a "../assets/font=font"
     -a "../assets/mascots=mascots"
@@ -318,6 +327,7 @@ add_custom_command(
     PSVitaAliveUpdaterSfo
     "${CMAKE_SOURCE_DIR}/assets/sce_sys"
     "${CMAKE_SOURCE_DIR}/assets/ui"
+    ${ACCOUNTS_VPK_IMAGE_DEPENDS}
     "${CMAKE_SOURCE_DIR}/assets/lang"
     "${CMAKE_SOURCE_DIR}/assets/font"
     "${CMAKE_SOURCE_DIR}/assets/mascots"

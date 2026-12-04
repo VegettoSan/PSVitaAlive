@@ -13,7 +13,7 @@ class CommunityPreview {
 public:
  CommunityPreview();
  ~CommunityPreview(){shutdown();}
- void tick(const std::string& id,bool allowed);
+ void tick(const std::string& id,bool allowed,bool loadPublicStats=true);
  void refresh();
  bool sendTest();
  bool requestComments(const std::string& target,bool replies,const std::string& cursor,bool stage=false);

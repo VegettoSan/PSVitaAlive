@@ -1043,3 +1043,9 @@ COMM_BETA_DRAFT=Write a private beta comment
 COMM_BETA_WRITE=START: Comment   R: Ratings   SELECT: Mode
 COMM_BETA_VOTE=Send rating
 COMM_BETA_LOGOUT=Square: Vote   START: Sign out   L: Comments
+
+COMM_ACCOUNT_TITLE=Account
+COMM_ACCOUNT_PHONE=Scansiona per accedere o creare un account
+COMM_ACCOUNT_GET_CODE=Ottieni un codice e inseriscilo sul telefono.
+COMM_ACCOUNT_LINK=Collega questa Vita
+COMM_ACCOUNT_SIGN_OUT=Esci da questa Vita

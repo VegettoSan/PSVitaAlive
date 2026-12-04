@@ -95,7 +95,7 @@ void CommunityPreview::run(){
   else parseCommunityStats(buf.body,active_,received_);
  }
 }
-void CommunityPreview::tick(const std::string& id,bool allowed){
+void CommunityPreview::tick(const std::string& id,bool allowed,bool loadPublicStats){
  const auto now=sceKernelGetProcessTimeWide();
  if(id!=wanted_){resetBetaLink();stageReady_=false;wanted_=id;visible_={};status_.clear();attempted_=false;due_=now+650000;cancel_.store(true);}
  if(!allowed)cancel_.store(true);
@@ -133,7 +133,7 @@ void CommunityPreview::tick(const std::string& id,bool allowed){
   clearStageCode(stageCode_);stagePayload_.clear();stagePost_=false;stage_=false;
   sending_=false;fetchingComments_=false;active_.clear();received_={};receivedPage_={};
  }
- if(allowed&&!wanted_.empty()&&wanted_.size()<=128&&!attempted_&&thread_<0&&now>=due_){attempted_=true;start(false);}
+ if(loadPublicStats&&allowed&&!wanted_.empty()&&wanted_.size()<=128&&!attempted_&&thread_<0&&now>=due_){attempted_=true;start(false);}
 }
 void CommunityPreview::refresh(){if(thread_<0){attempted_=false;due_=0;}}
 bool CommunityPreview::sendTest(){return start(true);}
