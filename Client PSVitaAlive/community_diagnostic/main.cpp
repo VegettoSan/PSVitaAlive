@@ -14,9 +14,11 @@
 #include <string>
 #include "network/community_http_client.hpp"
 using namespace psvitaalive;
+CommunityProbeResult probeUnverifiedPublicHealth(const std::atomic<bool>& cancel);
 namespace {
 std::atomic<bool> done{true}, cancel{false};
 CommunityProbeMode mode=CommunityProbeMode::Normal;
+bool compatibilityOnly=false;
 CommunityProbeResult result;
 SceUID worker=-1;
 char line[512]={};
@@ -26,9 +28,9 @@ void logLine(const char* msg){
     if(fd>=0){sceIoWrite(fd,msg,std::strlen(msg));sceIoWrite(fd,"\n",1);sceIoClose(fd);}
 }
 int run(SceSize,void*){
-    result=probeCommunityHealth(mode,cancel);
+    result=compatibilityOnly?probeUnverifiedPublicHealth(cancel):probeCommunityHealth(mode,cancel);
     std::snprintf(line,sizeof(line),"mode=%s pass=%d curl=%d HTTP=%ld verify=%ld ms=%.0f ca_bytes=%lu ca_sha256_ok=%d backend=%s detail=%s",
-        mode==CommunityProbeMode::Normal?"normal":"invalid-ca",result.ok?1:0,result.curlCode,result.httpStatus,result.verifyResult,result.elapsedMs,static_cast<unsigned long>(result.caBytes),result.caHashOk?1:0,result.backend.c_str(),result.detail.c_str());
+        compatibilityOnly?"unverified-public-health":mode==CommunityProbeMode::Normal?"normal":"invalid-ca",result.ok?1:0,result.curlCode,result.httpStatus,result.verifyResult,result.elapsedMs,static_cast<unsigned long>(result.caBytes),result.caHashOk?1:0,result.backend.c_str(),result.detail.c_str());
     logLine(line);
     done.store(true,std::memory_order_release);return 0;
 }
@@ -43,7 +45,7 @@ int main(){
     SceNetInitParam param{};param.memory=mem;param.size=1024*1024;param.flags=0;
     const int net=mem?sceNetInit(&param):-1;
     const int ctl=net>=0?sceNetCtlInit():-1;
-    std::snprintf(line,sizeof(line),"diagnostic=01.01 network load=%d init=%d ctl=%d",load,net,ctl);logLine(line);
+    std::snprintf(line,sizeof(line),"diagnostic=01.02 network load=%d init=%d ctl=%d",load,net,ctl);logLine(line);
     const bool ready=net>=0&&ctl>=0;
     std::string message=ready?"Ready - select a test":"Network initialization failed";
     uint32_t previous=0;
@@ -56,27 +58,29 @@ int main(){
             message=result.ok?"PASS: "+result.detail:"FAIL: "+result.detail;
         }
         if(pressed&SCE_CTRL_CIRCLE){if(worker>=0){cancel.store(true);message="Cancelling...";}else exit=true;}
-        if(ready&&worker<0&&(pressed&(SCE_CTRL_CROSS|SCE_CTRL_TRIANGLE))){
+        if(ready&&worker<0&&(pressed&(SCE_CTRL_CROSS|SCE_CTRL_TRIANGLE|SCE_CTRL_SQUARE))){
+            compatibilityOnly=(pressed&SCE_CTRL_SQUARE)!=0;
             mode=(pressed&SCE_CTRL_TRIANGLE)?CommunityProbeMode::InvalidCA:CommunityProbeMode::Normal;
             cancel.store(false);done.store(false);
             worker=sceKernelCreateThread("PSVACommunityTLS",run,0x10000100,256*1024,0,0,nullptr);
             if(worker<0||sceKernelStartThread(worker,0,nullptr)<0){
                 if(worker>=0)sceKernelDeleteThread(worker);
                 worker=-1;done.store(true);message="Worker start failed";
-            }else message="Running verified HTTPS test...";
+            }else message=compatibilityOnly?"Running UNVERIFIED connectivity test...":"Running verified HTTPS test...";
         }
         vita2d_start_drawing();vita2d_clear_screen();
         if(font){
             const auto white=RGBA8(232,239,246,255), accent=RGBA8(92,226,136,255);
-            vita2d_pgf_draw_text(font,44,65,accent,1.1f,"PSVitaAlive Community TLS 01.01");
+            vita2d_pgf_draw_text(font,44,65,accent,1.1f,"PSVitaAlive Community TLS 01.02");
             vita2d_pgf_draw_text(font,44,117,white,0.85f,"X: verified GET /v1/health");
             vita2d_pgf_draw_text(font,44,151,white,0.85f,"Triangle: invalid CA (must reject)");
-            vita2d_pgf_draw_text(font,44,185,white,0.85f,"Circle: cancel / exit");
-            vita2d_pgf_draw_text(font,44,253,white,0.9f,message.c_str());
+            vita2d_pgf_draw_text(font,44,185,white,0.85f,"Square: unverified public GET (diagnostic only)");
+            vita2d_pgf_draw_text(font,44,219,white,0.85f,"Circle: cancel / exit");
+            vita2d_pgf_draw_text(font,44,280,white,0.9f,message.c_str());
             if(worker<0&&result.curlCode>=0){
                 char summary[160];std::snprintf(summary,sizeof(summary),"curl=%d HTTP=%ld verify=%ld ms=%.0f",result.curlCode,result.httpStatus,result.verifyResult,result.elapsedMs);
-                vita2d_pgf_draw_text(font,44,300,white,0.8f,summary);
-                vita2d_pgf_draw_text(font,44,334,white,0.65f,result.backend.c_str());
+                vita2d_pgf_draw_text(font,44,324,white,0.8f,summary);
+                vita2d_pgf_draw_text(font,44,358,white,0.65f,result.backend.c_str());
             }
             vita2d_pgf_draw_text(font,44,470,white,0.7f,"Log: ux0:data/psva_tls_diag/result.log");
             vita2d_pgf_draw_text(font,44,510,white,0.65f,"Read-only test. No downloads or account data.");
