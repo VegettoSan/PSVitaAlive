@@ -26,7 +26,12 @@ public:
  const std::string& stageStatus()const{return stageStatus_;}
  static bool accountBetaAvailable();
  static const char* accountBetaSite();
- bool betaLinked()const{return !betaSession_.empty();}
+ bool betaLinked()const{return !betaSession_.empty()&&!betaRestoring_;}
+ bool betaRestoring()const{return betaRestoring_;}
+ bool betaSessionPersisted()const{return betaSessionPersisted_;}
+ const beta_profile::Activity& betaActivity()const{return betaActivity_;}
+ void loadBetaSession();
+ bool requestBetaActivity();
  bool betaPairing()const{return !betaLink_.secret.empty();}
  const std::string& betaCode()const{return betaLink_.code;}
  const std::string& betaMessage()const{return betaMessage_;}
@@ -53,7 +58,7 @@ public:
 private:
  static int entry(SceSize,void*);
  void run();
- enum class BetaJob { none, start, exchange, comments, replies, stats, post, vote, signout };
+ enum class BetaJob { none, start, exchange, comments, replies, stats, post, vote, signout, activity };
  bool launchBeta(BetaJob);
  void runBeta();
  void finishBeta(uint64_t,bool);
@@ -62,6 +67,8 @@ private:
  BetaJob betaJob_=BetaJob::none;
  beta_profile::Link betaLink_{},betaLinkReceived_{};
  uint64_t betaUntil_=0,betaPollAt_=0,betaSessionUntil_=0;
+ bool betaRestoreRead_=false,betaRestoring_=false,betaSessionPersisted_=false;
+ beta_profile::Activity betaActivity_{},betaActivityReceived_{};
  bool betaBeginPending_=false,betaPosted_=false,betaCommentRefresh_=false;
  std::string betaSession_,betaSessionReceived_,betaJobToken_,betaJobSecret_,betaPayload_,betaMessage_;
  unsigned betaSecondsReceived_=0;

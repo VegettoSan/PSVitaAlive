@@ -9,7 +9,7 @@
 #include <string_view>
 
 namespace psva::beta {
-enum class Route { health, deviceStart, deviceExchange, signout,
+enum class Route { health, deviceStart, deviceExchange, signout, accountActivity,
                    comments, replies, stats, postComment, editComment, vote, report };
 struct Config { std::string_view origin, caPem; };
 struct Target { std::string path; const char* method; bool bearer; bool body; };
@@ -56,6 +56,7 @@ inline Target target(Route route,std::string_view id={},std::string_view page={}
     if(route==Route::deviceStart)return {std::string(p)+"device/start","POST",false,false};
     if(route==Route::deviceExchange)return {std::string(p)+"device/exchange","POST",false,true};
     if(route==Route::signout)return {std::string(p)+"auth/logout","POST",true,false};
+    if(route==Route::accountActivity)return {std::string(p)+"me/activity","GET",true,false};
     const auto key=urlSegment(id);
     if(key.empty()||page.size()>512)return {};
     std::string query="?limit=4";

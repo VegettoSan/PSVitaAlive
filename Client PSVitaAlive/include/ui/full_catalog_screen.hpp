@@ -664,7 +664,7 @@ private:
     void tickCommunity();
     bool communityAccountOnly_=false,communityAccountAutoLink_=false;
     int communityAccountChoice_=0;
-    bool communityAccountConfirmSignOut_=false;
+    bool communityAccountConfirmSignOut_=false,communityAccountRefreshProfile_=false;
     void openCommunityAccount();
     void selectCommunityAccountAction(int choice);
     void drawCommunity();

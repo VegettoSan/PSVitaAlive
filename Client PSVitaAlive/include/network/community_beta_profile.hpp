@@ -2,6 +2,7 @@
 #include "network/community_comments.hpp"
 #include <string>
 namespace psvitaalive::beta_profile {
+struct Activity {std::string name;uint64_t comments=0,ratings=0;bool valid=false;};
 struct Link {std::string secret,code;unsigned expires=0,interval=0;};
 inline bool secretFormat(const std::string& s){
     if(s.size()!=64)return false;
@@ -14,6 +15,26 @@ inline bool shortCode(const std::string& s){
     return true;
 }
 inline void clear(std::string& value){volatile char* p=value.data();for(size_t i=0;i<value.size();++i)p[i]=0;value.clear();}
+inline bool activity(const std::string& body,Activity& out){
+    comment_detail::Reader r(body);Activity parsed;
+    unsigned mask=0;
+    if(!r.take('{'))return false;
+    for(unsigned i=0;i<3;++i){
+        std::string key;unsigned bit=0;
+        if(!r.string(key,32)||!r.take(':'))return false;
+        if(key=="display_name"){
+            bit=1;if(!r.string(parsed.name,128)||parsed.name.empty())return false;
+            for(unsigned char c:parsed.name)if(c<32||c==127)return false;
+        }else if(key=="comments_count"){bit=2;if(!r.number(parsed.comments))return false;}
+        else if(key=="rated_apps_count"){bit=4;if(!r.number(parsed.ratings))return false;}
+        else return false;
+        if(mask&bit)return false;
+        mask|=bit;
+        if(i<2&&!r.take(','))return false;
+    }
+    if(mask!=7||!r.take('}')||!r.end())return false;
+    parsed.valid=true;out=std::move(parsed);return true;
+}
 inline bool begin(const std::string& text,Link& v){
     comment_detail::Reader r(text);std::string path;
     unsigned flags=0;

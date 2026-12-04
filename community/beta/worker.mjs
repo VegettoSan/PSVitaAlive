@@ -355,6 +355,15 @@ export function buildBeta({githubFetch=globalThis.fetch,passkeyLibrary}={}){
     const h=new Headers(r.headers);h.set("Cache-Control","no-store");
     return new Response(r.body,{status:r.status,headers:h});
    }
+   if(method==="GET"&&path===PREFIX+"me/activity"&&user.kind==="vita"){
+    const [row]=await query(db,`SELECT u.display_name,
+      (SELECT COUNT(*) FROM comments c JOIN apps a ON a.id=c.app_id
+        WHERE c.user_id=u.id AND c.status='visible' AND a.active=1) AS comments_count,
+      (SELECT COUNT(DISTINCT r.app_id) FROM ratings r JOIN apps a ON a.id=r.app_id
+        WHERE r.user_id=u.id AND a.active=1) AS rated_apps_count
+      FROM users u WHERE u.id=? AND u.status='active'`,user.user_id);
+    return row?json(row):unauthorized();
+   }
    if(method==="GET"&&path===PREFIX+"me")return json({signed_in:true,kind:user.kind,passkeys:passkeyMode,moderation:moderator(user)});
    if(method==="GET"&&path===PREFIX+"moderation/reports")return await reportQueue(db,user);
    const review=/^\/v1\/beta\/moderation\/(comments|reports)\/([^/]+)$/.exec(path);

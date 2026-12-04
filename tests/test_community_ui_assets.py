@@ -86,7 +86,7 @@ print("Central account opens independently and yields to protected downloads")
 account_open = src.split("void FullCatalogScreen::openCommunityAccount(){", 1)[1].split("void FullCatalogScreen::openCommunity(", 1)[0]
 account_close = src.split("void FullCatalogScreen::closeCommunity(){", 1)[1].split("void FullCatalogScreen::tickCommunity(){", 1)[0]
 assert "communityAccountAutoLink_=!community_.betaLinked();" in account_open
-assert "communityAccountOnly_=communityAccountAutoLink_=false;" in account_close
+assert "communityAccountOnly_=communityAccountAutoLink_=communityAccountRefreshProfile_=false;" in account_close
 assert account_tick.index("community_.tick(") < account_tick.index("community_.beginBetaLink()") < account_tick.index("community_.pollBetaLink()")
 assert "communityAccountAutoLink_=false;" in account_tick
 assert "if(wasLinked&&!community_.betaLinked())" in account_tick
@@ -120,3 +120,11 @@ assert "requestBetaComments(replies?communityReplyRoot_:communityAppId_,replies,
 assert 'if(submittingRoot&&community_.betaMessage()=="COMM_COMMENT_PUBLISHED")' in src
 assert "community_.sendBetaComment(communityStageDraft_,communityReplyRoot_);" in src
 print("Vita comment posting keeps rendered cards until the new page is ready")
+
+assert '"savedata0:psva-accounts-beta-v1.session"' in net
+assert "betaSession_.swap(stored);betaSessionPersisted_=true;betaRestoring_=true;" in net
+assert "const bool wasLinked=community_.betaLinked()" in account_tick
+assert "community_.loadBetaSession()" in account_tick
+assert "betaActivityReceived_.valid" in net and "betaRestoring_=false" in net
+assert "COMM_ACCOUNT_COMMENTS_PUBLISHED" in account_draw and "COMM_ACCOUNT_APPS_RATED" in account_draw
+print("Vita keeps the beta-session candidate in app savedata and checks it over authenticated HTTPS")

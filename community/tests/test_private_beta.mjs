@@ -140,6 +140,13 @@ test("same Vita session persists only owned comments, direct replies, one editab
   assert.equal((await b("apps/test-port/rating","PUT",{score:4})).status,200);
   assert.equal((await b("comments/"+id+"/report","POST",{reason:"test report"})).status,201);
   assert.equal((await b("comments/"+id+"/report","POST",{reason:"duplicate"})).status,409);
+  const activityA=await (await a("me/activity","GET")).json();
+  const activityB=await (await b("me/activity","GET")).json();
+  assert.equal(typeof activityA.display_name,"string");
+  assert.deepEqual([activityA.comments_count,activityA.rated_apps_count],[1,1]);
+  assert.deepEqual([activityB.comments_count,activityB.rated_apps_count],[1,1]);
+  assert.equal((await a("me/activity?user_id=222","GET")).status,404);
+  assert.equal((await t.native("me/activity","GET",undefined,"0".repeat(64))).status,401);
   const stats=await (await a("apps/test-port/stats","GET")).json();
   assert.equal(stats.comments_count,2);assert.equal(stats.ratings_count,2);assert.equal(stats.average_rating,4.5);
   assert.equal(stats.downloads_completed,8);
@@ -151,6 +158,8 @@ test("same Vita session persists only owned comments, direct replies, one editab
   const next=await (await b("apps/test-port/stats","GET")).json();
   assert.equal(next.comments_count,0);assert.equal(next.ratings_count,1);
   assert.equal(next.downloads_completed,8);
+  assert.equal((await b("auth/logout","POST")).status,200);
+  assert.equal((await b("me/activity","GET")).status,401);
  }finally{t.sqlite.close();}
 });
 
