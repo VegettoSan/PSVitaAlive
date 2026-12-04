@@ -711,6 +711,46 @@
     ]
   },
   {
+    "id": "vitacompanion",
+    "tid": "VTCM00001",
+    "n": "VitaCompanion",
+    "d": "Homebrew Compatibility Recorder App for PS Vita",
+    "ld": "This is my very first piece of PS Vita homebrew app named VitaCompanion. This is a simple utility app that allows you to write and read some app names and their compatibility.\\ I know, it's boring stuffs, take it as a \"baby's first step\". I made this app for a college assignment, I don't want to make _something super boring and generic_ thus PS Vita homebrew thing it is! That'll catch some attention :P",
+    "aids": [
+      "madedaliant"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "other"
+    ],
+    "req": "- no data",
+    "st": "Archive",
+    "v": "1.0.0",
+    "vd": "2026-12-03",
+    "sz": 158541,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitacompanion/36b86df3d64cd7a5f412162c3406099a34d9996e4980d39dfd40db928a440605.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitacompanion/a2c03f5d827bc855ea322a9d122deee723941ba7e1dca5c413f4b2275d0e1356.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1472793547",
+    "su": "https://github.com/madedaliant/VitaCompanion",
+    "rp": "https://github.com/madedaliant/VitaCompanion/releases/tag/v1.0.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/madedaliant/VitaCompanion"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/madedaliant/VitaCompanion/releases/download/v1.0.0/VitaCompanion.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "vitatrophy",
     "tid": "VTRP00001",
     "n": "VitaTrophy",
@@ -838,6 +878,47 @@
     "rp": "https://github.com/Masturbeto/Angry-Birds-Go-Psvita/releases",
     "ss": [
       "https://archive.org/download/psvitaalive-angry-birds-go-vita/icon0.png"
+    ]
+  },
+  {
+    "id": "balrum-psvita",
+    "tid": "D33B00017",
+    "n": "BALRUM",
+    "d": "Old-school, isometric, turn-based open-world role-playing game originally on pc, ported to the PSVita",
+    "ld": "An unofficial PlayStation Vita port of **BALRUM**, originally developed by Balcony Team, brought to the PS Vita by **Digital33 Studios**.",
+    "aids": [
+      "digital33"
+    ],
+    "cid": "ports",
+    "sids": [
+      "rpg"
+    ],
+    "req": "- libshacccg.suprx installed at ur0:data/libshacccg.suprx.\n- At least 600 MB of free storage.\n- Once preparation is complete, copy the Balrum folder from the prepared directory to ux0:data/ on your Vita.\n- If data preparation fails, use a clean copy of the original game and a new output directory.\n- An original copy of BALRUM is required. The standalone VPK incorporates compiled original game logic but does not include the original PC resource files.",
+    "st": "Archive",
+    "v": "1.0",
+    "vd": "2026-12-02",
+    "sz": 11519172,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/balrum-psvita/06c9d677a6e464152372bc9655bf05bf8af0b06379939bd92ea72138fe58e277.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/balrum-psvita/2bba972e451412f0b243faac9d41e92a8ce385e314060ded84155e1781aceb38.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/balrum-psvita/d3b54fc7e91af721639c2a83dffc3025a217eef3b82a60ea30cbf60fe0c49df5.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1479955497",
+    "su": "https://github.com/Digital33Studios/Balrum_PSVita",
+    "rp": "https://github.com/Digital33Studios/Balrum_PSVita/releases/tag/v1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Digital33Studios/Balrum_PSVita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Digital33Studios/Balrum_PSVita/releases/download/v1.0/BALRUM.vpk",
+        "rec": true
+      }
     ]
   },
   {

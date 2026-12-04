@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "app_id": "vitacompanion",
+  "candidate_key": "gh:1472793547",
+  "repo": "madedaliant/VitaCompanion",
+  "tag": "v1.0.0",
+  "sha256": "dad68ba946a1a1cedc726bcdcdbda376c24093ce7fa48b53998c8117f887bf33"
+}

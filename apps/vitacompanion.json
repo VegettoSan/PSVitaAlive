@@ -1,0 +1,40 @@
+{
+  "id": "vitacompanion",
+  "tid": "VTCM00001",
+  "n": "VitaCompanion",
+  "d": "Homebrew Compatibility Recorder App for PS Vita",
+  "ld": "This is my very first piece of PS Vita homebrew app named VitaCompanion. This is a simple utility app that allows you to write and read some app names and their compatibility.\\ I know, it's boring stuffs, take it as a \"baby's first step\". I made this app for a college assignment, I don't want to make _something super boring and generic_ thus PS Vita homebrew thing it is! That'll catch some attention :P",
+  "aids": [
+    "madedaliant"
+  ],
+  "cid": "utilities",
+  "sids": [
+    "other"
+  ],
+  "req": "- no data",
+  "st": "Archive",
+  "v": "1.0.0",
+  "vd": "2026-12-03",
+  "sz": 158541,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitacompanion/36b86df3d64cd7a5f412162c3406099a34d9996e4980d39dfd40db928a440605.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitacompanion/a2c03f5d827bc855ea322a9d122deee723941ba7e1dca5c413f4b2275d0e1356.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1472793547",
+  "su": "https://github.com/madedaliant/VitaCompanion",
+  "rp": "https://github.com/madedaliant/VitaCompanion/releases/tag/v1.0.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/madedaliant/VitaCompanion"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/madedaliant/VitaCompanion/releases/download/v1.0.0/VitaCompanion.vpk",
+      "rec": true
+    }
+  ]
+}

@@ -6748,6 +6748,21 @@
     "ic": "https://github.com/Macperek.png"
   },
   {
+    "id": "madedaliant",
+    "n": "Made Daliant",
+    "b": "Professional Battletech junkie, bestest mechjock in the Inner Sphere :]\r\n\r\nThis is where I store my college code stuffs :]",
+    "av": "https://avatars.githubusercontent.com/u/188806350?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/madedaliant",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "mafu",
     "n": "mafu",
     "av": "https://github.com/mafu9.png",
