@@ -15,17 +15,17 @@
     "shooter",
     "source-port"
   ],
-  "v": "1.0",
-  "vd": "2026-11-26",
+  "v": "1.1",
+  "vd": "2026-12-04",
   "req": "- libshacccg.suprx in ur0:data/.\n- Recommended: CapUnlocker. It opens the Vita's fourth CPU core to games.\n- Your own Metroid Prime GameCube disc image, as a plain .iso or .gcm.\n- About 1.6 GB free on ux0:",
-  "sz": 14470349,
+  "sz": 14133699,
   "st": "Verified",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-metroid-prime-ps-vita/MetroidPrimeVita%20v1.0.vpk",
-      "sz": 14470349,
+      "u": "https://github.com/CuriousFox446/Metroid-Prime-Vita-Port/releases/download/1.1/MetroidPrimeVita.vpk",
+      "sz": 14133699,
       "rec": true
     },
     {
