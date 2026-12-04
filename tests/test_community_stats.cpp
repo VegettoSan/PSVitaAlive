@@ -1,5 +1,7 @@
 #include "network/community_stats.hpp"
 #include "network/community_comments.hpp"
+#include "network/community_stage.hpp"
+#include "ui/community_comment_layout.hpp"
 #include <cassert>
 using namespace psvitaalive;
 int main(){
@@ -27,4 +29,22 @@ int main(){
  assert(parseCommunityPage(R"({"root_id":"root","items":[{"id":"a","author":"A\nB","body":"Second line\nAgain","created_at":1}],"next_cursor":null})","root",true,page));
  assert(page.size==1&&page.items[0].author=="A B"&&page.next.empty());
  assert(parseCommunityPage(R"({"app_id":"test","items":[],"next_cursor":null})","test",false,page)&&page.valid&&page.size==0);
+ std::string code="mw4he5rcnz4wqs2d";
+ assert(normalizeStageCode(code)&&code=="MW4HE5RCNZ4WQS2D");
+ clearStageCode(code);assert(code.empty());
+ code="MW4HE5RCNZ4WQS21";assert(!normalizeStageCode(code));
+ std::string payload;
+ assert(stageCommentPayload("reply \"🎮\"\nline",payload)&&payload=="{\"body\":\"reply \\\"🎮\\\"\\nline\"}");
+ assert(!stageCommentPayload(std::string(181,'z'),payload));
+ assert(!stageCommentPayload(std::string("x\0x",3),payload));
+ namespace cc=psvitaalive::ui::community_cards;
+ auto measure=[](const std::string& value){int size=0;for(unsigned char c:value)if((c&0xc0)!=0x80)++size;return size;};
+ assert((cc::wrap("猫猫猫猫猫\n\nHola prueba",3,measure)==std::vector<std::string>{"猫猫猫","猫猫","","Hol","a","pru","eba"}));
+ assert((cc::wrap("Dos palabras",5,measure)==std::vector<std::string>{"Dos","palab","ras"}));
+ assert(cc::cardHeight(1,7,31)>cc::cardHeight(1,1,31));
+ assert(cc::cardHeight(1,3,cc::linePitch(150))>cc::cardHeight(1,3,cc::linePitch(100)));
+ assert(cc::viewTop(true)>cc::viewTop(false));
+ assert(cc::viewHeight(true)<cc::viewHeight(false));
+ assert(cc::limit(999,444,cc::viewHeight(true))==444-cc::viewHeight(true));
+ assert(cc::reveal(0,100,340,700,cc::viewHeight(true))==100);
 }

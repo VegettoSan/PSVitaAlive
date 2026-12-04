@@ -44,3 +44,14 @@ for language in ("en","es","fr","de","it","pt-BR","pt-PT","ru"):
     data = (root / "assets/lang" / (language+".lang")).read_text(encoding="utf-8")
     assert "COMM_HINT_NAV=L/R:" in data and "COMM_HEADER_HINT=↑ ↓" in data
 print("Community vertical card and shoulder navigation wiring validated")
+
+# The comment and response views use one measured card per post, and neither
+# clips the list into the reply breadcrumb or repeats a selected-body preview.
+assert "card.authorLines" in screen and "card.bodyLines" in screen
+assert "communityBodyOffset_" not in src and "communityWrappedBody_" not in src
+assert "COMM_REPLY_TO" in screen and "COMM_REPLY_BACK" in screen and "communityRootSnippet_" in screen
+assert "vita2d_set_clip_rectangle(12,listTop,948,bottom)" in screen
+assert "communityRootScroll_" in src and "moveCommunityCards" in src
+assert "CURLOPT_CAINFO_BLOB" in net and "CURLOPT_SSL_VERIFYHOST,2L" in net
+assert "CURLE_NOT_BUILT_IN" in net and "stageReady_" in net
+print("Comment card scroll, direct reply context and protected staging path validated")

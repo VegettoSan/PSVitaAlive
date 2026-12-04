@@ -1015,4 +1015,15 @@ COMM_PAGE_ERROR=Комментарии недоступны с этой верс
 COMM_PAGE_LIVE=Комментарии онлайн
 COMM_PAGE_REPLIES=Прямые ответы
 COMM_PAGE_FIXTURE=ЛОКАЛЬНЫЕ ТЕСТОВЫЕ ДАННЫЕ · Не опубликованы
-COMM_PAGE_HINT=SELECT: Тест   X: Ответы   ←/→: Читать   O: Назад
+COMM_PAGE_HINT=SELECT: Тест   X: Ответы   ↑↓ / Смахивание: Читать   O: Назад
+
+COMM_STAGE_LABEL=ИЗОЛИРОВАННЫЙ ТЕСТ КОММЕНТАРИЕВ
+COMM_STAGE_HINT=START: Написать и отправить   SELECT: Режим   O: Назад
+COMM_STAGE_DRAFT=Напишите тестовый комментарий
+COMM_STAGE_CODE=Одноразовый тестовый код
+COMM_STAGE_UNAVAILABLE=Ожидание проверенного тестового сервера
+COMM_STAGE_SENDING=Отправка тестового комментария…
+COMM_STAGE_SENT=Отправлено на тестовый сервер
+COMM_STAGE_SEND_ERROR=Нет подтверждения: обновите список перед повтором
+COMM_REPLY_TO=Ответы на комментарий
+COMM_REPLY_BACK=O: К комментариям

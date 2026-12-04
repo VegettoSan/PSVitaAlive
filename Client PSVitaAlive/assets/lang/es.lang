@@ -1058,4 +1058,15 @@ COMM_PAGE_ERROR=Comentarios no disponibles con la API actual
 COMM_PAGE_LIVE=Comentarios en línea
 COMM_PAGE_REPLIES=Respuestas directas
 COMM_PAGE_FIXTURE=DATOS DE PRUEBA LOCALES · No publicados
-COMM_PAGE_HINT=SELECT: Prueba   X: Respuestas   ←/→: Leer   O: Atrás
+COMM_PAGE_HINT=SELECT: Prueba   X: Respuestas   ↑↓ / Desliza: Leer   O: Atrás
+
+COMM_STAGE_LABEL=PRUEBA AISLADA DE COMENTARIOS
+COMM_STAGE_HINT=START: Escribir y enviar   SELECT: Modo   O: Atrás
+COMM_STAGE_DRAFT=Escribe un comentario de prueba
+COMM_STAGE_CODE=Código de prueba de un solo uso
+COMM_STAGE_UNAVAILABLE=Esperando un servidor de prueba verificado
+COMM_STAGE_SENDING=Enviando comentario de prueba…
+COMM_STAGE_SENT=Enviado al servidor de prueba
+COMM_STAGE_SEND_ERROR=Envío no confirmado: recarga antes de reintentar
+COMM_REPLY_TO=Respuestas a
+COMM_REPLY_BACK=O: Volver a comentarios

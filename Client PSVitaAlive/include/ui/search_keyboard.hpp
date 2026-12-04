@@ -22,7 +22,7 @@ struct KeyboardPalette {
 class SearchKeyboard {
 public:
     bool open(const std::string& initial, const std::string& title,
-              size_t maxCharacters = 128);
+              size_t maxCharacters = 128, bool confidential = false);
     bool active() const { return active_; }
     enum class InputSource { None, Controller, Touch };
     InputSource lastInputSource() const { return lastInputSource_; }
@@ -57,6 +57,7 @@ private:
 
     std::vector<Key> keys_;
     std::string input_;
+    bool confidential_ = false;
     std::string title_;
     size_t maxCharacters_ = 128;
     bool active_ = false;

@@ -1058,4 +1058,15 @@ COMM_PAGE_ERROR=Comments unavailable on the current API
 COMM_PAGE_LIVE=Live comments
 COMM_PAGE_REPLIES=Direct replies
 COMM_PAGE_FIXTURE=LOCAL TEST DATA • Not published
-COMM_PAGE_HINT=SELECT: Test   X: Replies   ←/→: Read   O: Back
+COMM_PAGE_HINT=SELECT: Test   X: Replies   ↑↓ / Swipe: Read   O: Back
+
+COMM_STAGE_LABEL=ISOLATED COMMENT TEST
+COMM_STAGE_HINT=START: Write and send   SELECT: Mode   O: Back
+COMM_STAGE_DRAFT=Write a synthetic comment
+COMM_STAGE_CODE=One-use test code
+COMM_STAGE_UNAVAILABLE=Waiting for a verified test server
+COMM_STAGE_SENDING=Sending synthetic comment...
+COMM_STAGE_SENT=Sent to the test server
+COMM_STAGE_SEND_ERROR=Not confirmed: reload before trying again
+COMM_REPLY_TO=Replies to
+COMM_REPLY_BACK=O: Back to comments

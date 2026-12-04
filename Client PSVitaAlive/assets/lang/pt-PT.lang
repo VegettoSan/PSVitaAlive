@@ -1015,4 +1015,15 @@ COMM_PAGE_ERROR=Comentários indisponíveis nesta API
 COMM_PAGE_LIVE=Comentários online
 COMM_PAGE_REPLIES=Respostas diretas
 COMM_PAGE_FIXTURE=DADOS DE TESTE LOCAIS · Não publicados
-COMM_PAGE_HINT=SELECT: Teste   X: Respostas   ←/→: Ler   O: Voltar
+COMM_PAGE_HINT=SELECT: Teste   X: Respostas   ↑↓ / Desliza: Ler   O: Voltar
+
+COMM_STAGE_LABEL=TESTE ISOLADO DE COMENTÁRIOS
+COMM_STAGE_HINT=START: Escrever e enviar   SELECT: Modo   O: Voltar
+COMM_STAGE_DRAFT=Escreve um comentário de teste
+COMM_STAGE_CODE=Código de teste de utilização única
+COMM_STAGE_UNAVAILABLE=A aguardar servidor de teste verificado
+COMM_STAGE_SENDING=A enviar comentário de teste…
+COMM_STAGE_SENT=Enviado para o servidor de teste
+COMM_STAGE_SEND_ERROR=Envio não confirmado: recarrega antes de repetir
+COMM_REPLY_TO=Respostas a
+COMM_REPLY_BACK=O: Voltar aos comentários

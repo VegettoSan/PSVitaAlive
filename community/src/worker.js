@@ -394,9 +394,36 @@ async function readComments(request, env, url, mode, rawTarget) {
   }
 }
 
+// Explicit operator opt-in, read-only projection of the isolated Dragon Ball
+// test. No writes, sessions, real data or arbitrary paths cross this binding.
+const PREVIEW_READ_PATHS = new Set([
+  "/v1/apps/dragon-ball-tap-battle/comments",
+  "/v1/apps/dragon-ball-tap-battle/stats",
+  "/v1/comments/psva-preview-root/replies"
+]);
+async function publicPreviewRead(request, env, url) {
+  if (request.method!=="GET" || !PREVIEW_READ_PATHS.has(url.pathname) ||
+      !env.COMMENT_PREVIEW_SERVICE || typeof env.COMMENT_PREVIEW_ORIGIN!=="string" ||
+      !/^https:\/\/[a-z0-9-]+(?:\.[a-z0-9-]+)+$/.test(env.COMMENT_PREVIEW_ORIGIN)) return null;
+  try {
+    const dest=new URL(url.pathname+url.search,env.COMMENT_PREVIEW_ORIGIN);
+    const fixture=await env.COMMENT_PREVIEW_SERVICE.fetch(new Request(dest.href));
+    if (!fixture.ok || fixture.headers.get("X-PSVA-Preview")!=="synthetic") return null;
+    const headers=new Headers(fixture.headers);
+    headers.set("Cache-Control","no-store");
+    headers.set("Vary","Origin");
+    if (request.headers.get("Origin")===WEB_ORIGIN) headers.set("Access-Control-Allow-Origin",WEB_ORIGIN);
+    return new Response(fixture.body,{status:fixture.status,headers});
+  } catch { return null; } // The public reader survives a disabled/expired test.
+}
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    if (env.COMMENT_PREVIEW_SERVICE && PREVIEW_READ_PATHS.has(url.pathname)) {
+      const response=await publicPreviewRead(request,env,url);
+      if (response) return response;
+    }
     if (url.pathname === "/v1/internal/review-pilot") return reviewPilot(request, env, url);
     if (url.pathname === EVENT_PATH) return ingest(request, env, url);
     if (url.pathname === "/v1/internal/download-pilot") return pilot(request, env, url);

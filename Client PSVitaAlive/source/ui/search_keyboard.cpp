@@ -61,10 +61,11 @@ float smooth(float t) {
 } // namespace
 
 bool SearchKeyboard::open(const std::string& initial, const std::string& title,
-                          size_t maxCharacters) {
+                          size_t maxCharacters, bool confidential) {
     if (active_) return false;
     maxCharacters_ = std::max<size_t>(1,std::min<size_t>(700,maxCharacters));
-    input_ = limitUtf8(initial,maxCharacters_);
+    confidential_=confidential;
+    input_ = confidential_?std::string{}:limitUtf8(initial,maxCharacters_);
     title_ = title.empty() ? ::psvitaalive::L("KEYBOARD_SEARCH_TITLE") : title;
     numbers_ = more_ = shift_ = false;
     closing_ = accepted_ = ready_ = eraseHeld_ = false;
@@ -187,6 +188,11 @@ void SearchKeyboard::navigate(int direction) {
 
 void SearchKeyboard::eraseOne() {
     if (input_.empty()) return;
+    if(confidential_){
+        // The one-use code is ASCII. Erase its last byte before shrinking.
+        volatile char* byte=input_.data()+input_.size()-1;
+        *byte=0;input_.pop_back();return;
+    }
     // Preserve an existing multi-byte UTF-8 query when deleting from the end.
     input_.pop_back();
     while (!input_.empty() && (((unsigned char)input_.back() & 0xC0) == 0x80))
@@ -334,7 +340,13 @@ bool SearchKeyboard::takeResult(std::string& text, bool& accepted) {
     if (!ready_) return false;
     ready_ = false;
     accepted = accepted_;
-    text = input_;
+    if(confidential_){
+        if(accepted)text=input_;else text.clear();
+        volatile char* memory=input_.data();
+        for(size_t i=0;i<input_.size();++i)memory[i]=0;
+        input_.clear();
+        confidential_=false;
+    }else text = input_;
     return true;
 }
 
@@ -373,7 +385,7 @@ void SearchKeyboard::drawOverlay(const UiFont* font, const KeyboardPalette& colo
     }
     // Cap the measured preview even when composing a long feedback paragraph.
     const size_t tailStart=input_.size()>120?input_.size()-120:0;
-    std::string visible=input_.substr(tailStart);
+    std::string visible=confidential_?std::string(utf8Chars(input_),'*'):input_.substr(tailStart);
     while (!visible.empty() && ((unsigned char)visible[0]&0xC0)==0x80)
         visible.erase(visible.begin());
     while (!visible.empty() && uiTextWidth(font, 1.10f, visible.c_str()) > inputW - 55) {
