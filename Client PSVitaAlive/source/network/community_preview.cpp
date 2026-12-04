@@ -115,6 +115,13 @@ void CommunityPreview::tick(const std::string& id,bool allowed){
    else{visible_=received_;status_=visible_.valid?"COMM_STATUS_LIVE":http_==404?"COMM_STATUS_MISSING":code_==CURLE_SSL_CONNECT_ERROR?"COMM_STATUS_TLS":"COMM_STATUS_UNAVAILABLE";}
    if(!fetchingComments_&&!stage_)diagnostics::log("[Community] "+active_+" "+(sending_?"POST":"GET")+" curl="+std::to_string(code_)+" HTTP="+std::to_string(http_)+(sending_?std::string(" expected405=")+std::to_string(code_==0&&http_==405):std::string(" parsed=")+std::to_string(received_.valid)));
   }else if(active_==wanted_&&!sending_&&!fetchingComments_&&!stage_){attempted_=false;due_=now+650000;}
+  // The detail card reads visible_ (the public aggregate), not the modal's
+  // isolated stageStats_. Schedule one fresh GET for this same app after a
+  // POST completes, even if the modal closed while the response was in flight.
+  // This never retries a write and the queue/selection gate below still wins.
+  if(stagePost_&&active_==wanted_){
+   attempted_=false;due_=now;
+  }
   clearStageCode(stageCode_);stagePayload_.clear();stagePost_=false;stage_=false;
   sending_=false;fetchingComments_=false;active_.clear();received_={};receivedPage_={};
  }

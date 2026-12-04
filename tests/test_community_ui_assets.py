@@ -55,3 +55,16 @@ assert "communityRootScroll_" in src and "moveCommunityCards" in src
 assert "CURLOPT_CAINFO_BLOB" in net and "CURLOPT_SSL_VERIFYHOST,2L" in net
 assert "CURLE_NOT_BUILT_IN" in net and "stageReady_" in net
 print("Comment card scroll, direct reply context and protected staging path validated")
+
+
+# The detail counter is the ordinary public aggregate. Finishing a stage POST,
+# including leaving the modal while it ran, schedules a GET per selection.
+tick = net.split("void CommunityPreview::tick(", 1)[1].split("void CommunityPreview::refresh(", 1)[0]
+reconcile = tick.index("if(stagePost_&&active_==wanted_)")
+assert tick.index("else if(active_==wanted_&&!sending_&&!fetchingComments_&&!stage_)") < reconcile
+assert "attempted_=false;due_=now;" in tick[reconcile:tick.index("stagePost_=false;", reconcile)]
+scheduler = tick[tick.index("if(allowed&&!wanted_.empty()", reconcile):]
+assert "&&thread_<0&&now>=due_" in scheduler and "start(false)" in scheduler
+assert "start(true)" not in scheduler and "submitStage" not in scheduler
+assert "const auto& s=community_.stats();const bool ok=community_.id()==it.id&&s.valid;" in src
+print("Stage POST refreshes the matching public detail counter without retrying writes")
