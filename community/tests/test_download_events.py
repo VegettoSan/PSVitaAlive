@@ -61,6 +61,56 @@ class DownloadTests(unittest.TestCase):
         self.db.rollback()
         self.assertEqual(self.totals(),(0,0,0,0,0,0))
         self.assertEqual(self.db.execute("SELECT count(*) FROM download_events").fetchone()[0],0)
+    def budget(self):
+        row=self.db.execute("SELECT accepted_events FROM download_event_daily_budget WHERE day_utc=date('now')").fetchone()
+        return row[0] if row else 0
+    def test_budget_counts_only_accepted_events_and_rollback(self):
+        self.assertEqual(self.event(1,"app_completed"),1)
+        self.assertEqual(self.event(1,"app_completed"),0)
+        self.assertEqual(self.budget(),1)
+        with self.assertRaises(sqlite3.IntegrityError):
+            self.event(2,"app_completed",app="inactive")
+        self.assertEqual(self.budget(),1)
+        self.db.rollback()
+        self.assertEqual(self.budget(),0)
+        self.assertEqual(self.totals(),(0,0,0,0,0,0))
+    def test_daily_cap_and_duplicate_at_cap(self):
+        self.event(1,"app_completed")
+        self.db.execute("UPDATE download_event_daily_budget SET accepted_events=1999 WHERE day_utc=date('now')")
+        self.assertEqual(self.event(2,"update_completed"),1)
+        self.assertEqual(self.budget(),2000)
+        self.assertEqual(self.event(2,"update_completed"),0)
+        with self.assertRaisesRegex(sqlite3.IntegrityError,"daily event budget exhausted"):
+            self.event(3,"app_completed")
+        self.assertEqual(self.totals(),(2,1,0,0,0,0))
+        self.assertEqual(self.budget(),2000)
+        self.assertEqual(self.db.execute("SELECT count(*) FROM download_events").fetchone()[0],2)
+    def test_old_day_does_not_consume_today(self):
+        self.db.execute("INSERT INTO download_event_daily_budget VALUES (date('now','-1 day'),2000)")
+        self.assertEqual(self.event(1,"app_completed"),1)
+        self.assertEqual(self.budget(),1)
+    def test_concurrent_budget_limit(self):
+        with tempfile.TemporaryDirectory() as directory:
+            path=Path(directory)/"budget.sqlite"
+            with sqlite3.connect(path) as db:
+                initialize(db)
+                db.execute("INSERT INTO download_event_daily_budget VALUES(date('now'),1998)")
+            def submit(n):
+                with sqlite3.connect(path,timeout=10) as db:
+                    db.execute("PRAGMA foreign_keys=ON")
+                    try:
+                        return db.execute(INSERT,(f"budget-event-{n:08}","a","app_completed","vita")).rowcount
+                    except sqlite3.IntegrityError as e:
+                        if "daily event budget exhausted" not in str(e):
+                            raise
+                        return 0
+            with ThreadPoolExecutor(max_workers=4) as pool:
+                outcomes=list(pool.map(submit,range(8)))
+            self.assertEqual(sum(outcomes),2)
+            with sqlite3.connect(path) as db:
+                self.assertEqual(db.execute("SELECT accepted_events FROM download_event_daily_budget WHERE day_utc=date('now')").fetchone()[0],2000)
+                self.assertEqual(db.execute("SELECT downloads_completed FROM app_stats WHERE app_id='a'").fetchone()[0],2)
+                self.assertEqual(db.execute("SELECT count(*) FROM download_events").fetchone()[0],2)
     def test_concurrent_retries(self):
         with tempfile.TemporaryDirectory() as directory:
             path = Path(directory)/"test.sqlite"
