@@ -31,7 +31,7 @@ vita_create_self(eboot.bin PSVACommunityTLS UNSAFE)
 configure_file("${CA_BUNDLE}" "${CMAKE_CURRENT_BINARY_DIR}/community-ca.pem" COPYONLY)
 configure_file("${CA_NOTICE}" "${CMAKE_CURRENT_BINARY_DIR}/community-ca-notice.txt" COPYONLY)
 add_custom_command(OUTPUT "${CMAKE_CURRENT_BINARY_DIR}/PSVACommunityTLS.vpk"
-  COMMAND ${VITA_MKSFOEX} -d PARENTAL_LEVEL=1 -s APP_VER=01.00 -s TITLE_ID=PSVACTLS1 "PSVitaAlive TLS Diagnostic" diagnostic-param.sfo
+  COMMAND ${VITA_MKSFOEX} -d PARENTAL_LEVEL=1 -s APP_VER=01.01 -s TITLE_ID=PSVACTLS1 "PSVitaAlive TLS Diagnostic" diagnostic-param.sfo
   COMMAND ${VITA_PACK_VPK} -a "community-ca.pem=community/ca-bundle.pem"
     -a "community-ca-notice.txt=community/CA-NOTICE.txt"
     -s diagnostic-param.sfo -b eboot.bin PSVACommunityTLS.vpk
