@@ -35,7 +35,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Alberwood/gofvita/releases/download/v01.01/Galaxy.on.Fire.vpk",
+        "u": "https://archive.org/download/psvitaalive-gofvita/gofvita%20v01.01.vpk",
         "rec": true
       }
     ]
@@ -64,7 +64,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Swisha33/NFSCVita/releases/download/v0.4.0/NFSCVita.vpk",
+        "u": "https://archive.org/download/NFSCVita/nfs-carbon%20v0.4.0.vpk",
         "sz": 15909594,
         "rec": true
       },
@@ -134,7 +134,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Buyukcaglar/NFSSE/releases/download/v1.6.1/NFSSE-v1.6.0-PSVita-nodata.vpk",
+        "u": "https://archive.org/download/psvitaalive-nfsse/nfsse%20v1.6.1.vpk",
         "rec": true
       }
     ]
