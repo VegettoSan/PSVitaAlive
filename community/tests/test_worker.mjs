@@ -23,7 +23,7 @@ const call = (path,env=environment(),init) => worker.fetch(new Request(root+path
 test("health stays available and no-cache",async()=>{
   const response = await call("/v1/health");
   assert.equal(response.status,200);
-  assert.equal((await response.json()).version,"0.0.4");
+  assert.equal((await response.json()).version,"0.0.5");
   assert.equal(response.headers.get("cache-control"),"no-store");
 });
 test("zero counts are real, zero votes have null average",async()=>{
@@ -135,7 +135,9 @@ test("pilot executes real SQLite migration statements atomically and removes syn
     const init={method:"POST",headers:{Authorization:"Bearer "+env.COMMUNITY_PILOT_TOKEN}};
     const path="/v1/internal/download-pilot";
     for(let i=0;i<2;i++){
-      const response=await call(path,env,init);
+      const emptyStream = new ReadableStream({start(controller){controller.close();}});
+      const requestInit = i === 0 ? init : {...init, body:emptyStream, duplex:"half", headers:{...init.headers,"Content-Length":"0"}};
+      const response=await call(path,env,requestInit);
       const value=await response.json();
       assert.equal(response.status,200,JSON.stringify(value));
       assert.equal(value.status,"passed");
@@ -153,4 +155,24 @@ test("pilot executes real SQLite migration statements atomically and removes syn
     assert.equal(db.prepare("SELECT COUNT(*) AS n FROM apps").get().n,1);
     assert.equal(db.prepare("SELECT COUNT(*) AS n FROM download_events").get().n,0);
   } finally {db.close();}
+});
+
+test("pilot accepts empty HTTP bodies but rejects nonempty streams before D1",async()=>{
+  const env=environment();
+  env.COMMUNITY_PILOT_TOKEN="d".repeat(64);
+  let batches=0;
+  env.DB.batch=async()=>{batches++;throw Error("test sentinel");};
+  const path="/v1/internal/download-pilot";
+  const init={method:"POST",headers:{Authorization:"Bearer "+env.COMMUNITY_PILOT_TOKEN}};
+  // Empty string and empty stream are non-null bodies in Node Fetch.
+  for(const body of ["",new ReadableStream({start(c){c.close();}})]){
+    const res=await call(path,env,{...init,body,duplex:"half"});
+    assert.equal(res.status,503); // sentinel proves request reached transaction
+  }
+  const stream=new ReadableStream({start(c){c.enqueue(new Uint8Array([1]));c.close();}});
+  assert.equal((await call(path,env,{...init,body:stream,duplex:"half"})).status,400);
+  assert.equal((await call(path,env,{...init,body:" ",headers:{...init.headers,"Content-Length":"1"}})).status,400);
+  assert.equal((await call(path,env,{...init,body:"{}"})).status,400);
+  assert.equal((await call(path,env,{...init,headers:{...init.headers,"Content-Length":"5"}})).status,400);
+  assert.equal(batches,2);
 });

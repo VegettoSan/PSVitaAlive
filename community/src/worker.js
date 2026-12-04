@@ -1,6 +1,6 @@
-// PSVitaAlive Community API 0.0.4 — public read-only API plus protected synthetic self-test.
+// PSVitaAlive Community API 0.0.5 — public read-only API plus protected synthetic self-test.
 // Single file for dashboard deployment. No embedded credentials or public write routes.
-const VERSION = "0.0.4";
+const VERSION = "0.0.5";
 const MAX_IDS = 25;
 // Links opened from external apps may carry analytics parameters.
 // Ignore only these known nonfunctional keys, never use them in SQL.
@@ -50,6 +50,30 @@ function serialize(row) {
   };
 }
 
+// Incoming HTTP POSTs may expose a non-null stream containing zero bytes.
+// Never buffer an arbitrary request body; reject on the first nonempty chunk.
+async function emptyPilotBody(request) {
+  const length = request.headers.get("Content-Length");
+  if (length !== null && !/^0+$/.test(length)) return false;
+  if (request.body === null) return true;
+  let reader;
+  try {
+    reader = request.body.getReader();
+    // Bound empty chunks as well; network streams normally finish immediately.
+    for (let i = 0; i < 16; i++) {
+      const {done, value} = await reader.read();
+      if (done) return true;
+      if (!(value instanceof Uint8Array) || value.byteLength !== 0) break;
+    }
+    await reader.cancel();
+    return false;
+  } catch {
+    return false;
+  } finally {
+    if (reader) reader.releaseLock();
+  }
+}
+
 // Fixed development-only self-test; never accepts a real app or arbitrary SQL.
 async function pilot(request, env, url) {
   if (typeof env.COMMUNITY_PILOT_TOKEN !== "string" ||
@@ -63,7 +87,7 @@ async function pilot(request, env, url) {
   let diff = 0;
   for (let i = 0; i < 64; i++) diff |= match[1].charCodeAt(i) ^ env.COMMUNITY_PILOT_TOKEN.charCodeAt(i);
   if (diff !== 0) return json(request, {error: "Unauthorized"}, 401);
-  if (url.search || request.body !== null)
+  if (url.search || !(await emptyPilotBody(request)))
     return json(request, {error: "Pilot accepts no parameters or body"}, 400);
   const id = "__community_pilot__" + crypto.randomUUID();
   const tid = "PILOT-" + crypto.randomUUID();
