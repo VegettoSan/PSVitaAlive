@@ -23,7 +23,7 @@ const call = (path,env=environment(),init) => worker.fetch(new Request(root+path
 test("health stays available and no-cache",async()=>{
   const response = await call("/v1/health");
   assert.equal(response.status,200);
-  assert.equal((await response.json()).version,"0.0.7");
+  assert.equal((await response.json()).version,"0.0.8");
   assert.equal(response.headers.get("cache-control"),"no-store");
 });
 test("zero counts are real, zero votes have null average",async()=>{
@@ -283,5 +283,135 @@ test("review pilot uses existing schema, edits vote, excludes hidden comment and
     assert.equal(db.prepare("SELECT score FROM ratings WHERE app_id='vitashell'").get().score,5);
     assert.equal(db.prepare("SELECT COUNT(*) AS n FROM download_events").get().n,0);
     assert.deepEqual(db.prepare("PRAGMA foreign_key_check").all(),[]);
+  }finally{db.close();}
+});
+
+async function commentFixture() {
+  const {DatabaseSync}=await import("node:sqlite");
+  const db=new DatabaseSync(":memory:");
+  db.exec("PRAGMA foreign_keys=ON");
+  for (const file of ["0001_initial.sql","0002_comment_replies.sql"]) {
+    db.exec(await readFile(new URL("../migrations/"+file,import.meta.url),"utf8"));
+  }
+  db.exec(`INSERT INTO apps(id,title_id,active,catalog_revision) VALUES
+    ('demo','DEMO00000',1,'test'),('other','OTHER0000',1,'test'),
+    ('inactive','INACTIVE0',0,'test'),('empty','EMPTY0000',1,'test');
+    INSERT INTO users(id,provider,provider_subject,display_name,status) VALUES
+    ('internal-id','test','private-subject','Ve 🎮','active'),
+    ('removed-user','test','private-removed','Removed', 'deleted');`);
+  const insert=db.prepare("INSERT INTO comments(id,app_id,user_id,body,created_at,parent_comment_id,status) VALUES(?,?,?,?,?,?,?)");
+  const add=(id,{app="demo",user="internal-id",body="Texto <b>plano</b> 🎮",at=100,parent=null,status="visible"}={})=>
+    insert.run(id,app,user,body,at,parent,status);
+  const calls=[];
+  const env={DB:{prepare(sql) {
+    return {bind(...args) {return {async all() {
+      assert.match(sql,/^WITH scope AS/);
+      calls.push({sql,args});
+      return {success:true,results:db.prepare(sql).all(...args)};
+    }};}};
+  }}};
+  return {db,env,add,calls};
+}
+
+test("comment roots have stable descending keyset pages and exclude hidden or private rows",async()=>{
+  const {db,env,add,calls}=await commentFixture();
+  try{
+    for(let i=0;i<12;i++) add("root-"+String(i).padStart(2,"0"));
+    add("hidden",{status:"hidden",at:200});
+    add("deleted",{status:"deleted",at:200});
+    add("other",{app:"other",at:200});
+    add("no-author",{user:"removed-user",at:200});
+    add("reply-visible",{parent:"root-11",at:300});
+    add("reply-hidden",{parent:"root-11",status:"hidden"});
+    add("reply-user-deleted",{parent:"root-11",user:"removed-user"});
+    const first=await call("/v1/apps/demo/comments",env,{headers:{Origin:"https://vegettosan.github.io"}});
+    assert.equal(first.status,200);
+    assert.equal(first.headers.get("cache-control"),"no-store");
+    assert.equal(first.headers.get("access-control-allow-origin"),"https://vegettosan.github.io");
+    const page=await first.json();
+    assert.equal(page.app_id,"demo");
+    assert.deepEqual(page.items.map(i=>i.id),["root-11","root-10","root-09","root-08","root-07","root-06","root-05","root-04","root-03","root-02"]);
+    assert.deepEqual(page.items[0],{id:"root-11",author:"Ve 🎮",body:"Texto <b>plano</b> 🎮",created_at:100,reply_count:1});
+    assert.ok(!JSON.stringify(page).includes("private-subject"));
+    assert.ok(page.next_cursor);
+    add("new-top",{at:400}); // A newer row must not shift an already-issued cursor.
+    const second=await (await call("/v1/apps/demo/comments?cursor="+page.next_cursor,env)).json();
+    assert.deepEqual(second.items.map(i=>i.id),["root-01","root-00"]);
+    assert.equal(second.next_cursor,null);
+    assert.equal(calls.length,2);
+    assert.deepEqual(calls[0].args,["demo",11]);
+    assert.ok(db.prepare("EXPLAIN QUERY PLAN "+calls[0].sql).all(...calls[0].args)
+      .some(x=>x.detail.includes("idx_comments_app_parent_status_date")));
+  }finally{db.close();}
+});
+
+test("replies load independently in stable ascending order; root visibility and app gates apply",async()=>{
+  const {db,env,add}=await commentFixture();
+  try{
+    add("root"); add("inactive-root",{app:"inactive"}); add("blocked-root",{user:"removed-user"});
+    add("r-é",{parent:"root",at:99});
+    add("r-z",{parent:"root",at:100});
+    add("r-a",{parent:"root",at:100});
+    add("hide-r",{parent:"root",at:98,status:"hidden"});
+    const p=await (await call("/v1/comments/root/replies?limit=1",env)).json();
+    assert.equal(p.root_id,"root"); assert.deepEqual(p.items.map(i=>i.id),["r-é"]);
+    assert.equal(p.items[0].reply_count,undefined);
+    const next=await (await call("/v1/comments/root/replies?cursor="+p.next_cursor,env)).json();
+    assert.deepEqual(next.items.map(i=>i.id),["r-a","r-z"]);assert.equal(next.next_cursor,null);
+    for(const id of ["inactive-root","blocked-root","nonexistent","r-z"]) {
+      assert.equal((await call("/v1/comments/"+id+"/replies",env)).status,404,id);
+    }
+    db.exec("UPDATE comments SET status='hidden' WHERE id='root'");
+    assert.equal((await call("/v1/comments/root/replies?cursor="+p.next_cursor,env)).status,404);
+    assert.equal((await call("/v1/apps/demo/comments",env)).status,200);
+    assert.deepEqual(await (await call("/v1/apps/demo/comments",env)).json(),{app_id:"demo",items:[],next_cursor:null});
+  }finally{db.close();}
+});
+
+test("empty existing comment scopes differ from inactive or missing ones",async()=>{
+  const {db,env,add}=await commentFixture();
+  try{
+    add("no-replies");
+    assert.deepEqual(await (await call("/v1/apps/empty/comments",env)).json(),{app_id:"empty",items:[],next_cursor:null});
+    assert.deepEqual(await (await call("/v1/comments/no-replies/replies",env)).json(),{root_id:"no-replies",items:[],next_cursor:null});
+    for(const id of ["inactive","nothing"]) assert.equal((await call("/v1/apps/"+id+"/comments",env)).status,404);
+  }finally{db.close();}
+});
+
+test("bad cursors, limits, route escapes and write methods never touch D1",async()=>{
+  const {db,env,add,calls}=await commentFixture();
+  try{
+    add("root-one"); add("root-two");
+    const {next_cursor}=await (await call("/v1/apps/demo/comments?limit=1",env)).json();
+    calls.length=0;
+    for(const p of [
+      "/v1/apps/demo/comments?limit=0","/v1/apps/demo/comments?limit=11","/v1/apps/demo/comments?limit=01",
+      "/v1/apps/demo/comments?limit=1&limit=2","/v1/apps/demo/comments?cursor=", "/v1/apps/demo/comments?limit=2&unknown=1",
+      "/v1/apps/demo/comments?cursor=?!","/v1/apps/demo/comments?cursor="+"x".repeat(2049),
+      "/v1/apps/%00/comments","/v1/apps/%ZZ/comments",
+      "/v1/apps/other/comments?cursor="+next_cursor,"/v1/comments/demo/replies?cursor="+next_cursor,
+    ]) assert.equal((await call(p,env)).status,400,p.slice(0,100));
+    for(const p of ["/v1/apps/demo/comments","/v1/comments/root-one/replies"]){
+      for(const method of ["POST","PUT","DELETE","PATCH"]){
+        const response=await call(p,env,{method});
+        assert.equal(response.status,405); assert.equal(response.headers.get("allow"),"GET");
+      }
+    }
+    assert.equal(calls.length,0);
+  }finally{db.close();}
+});
+
+test("comment page supports maximum UTF-8 input within the transport ceiling and no shared cache",async()=>{
+  const {db,env,add}=await commentFixture();
+  try{
+    for(let i=0;i<11;i++) add("emoji-"+i,{body:"🎮".repeat(500)});
+    const a=await call("/v1/apps/demo/comments?utm_source=test&limit=10",env,{headers:{Origin:"https://example.net"}});
+    assert.equal(a.status,200);
+    assert.equal(a.headers.get("access-control-allow-origin"),null);
+    const bytes=await a.arrayBuffer();
+    assert.ok(bytes.byteLength>16384 && bytes.byteLength<=48*1024);
+    assert.equal(JSON.parse(new TextDecoder().decode(bytes)).items.length,10);
+    const bad=await call("/v1/apps/demo/comments",{DB:{prepare(){throw Error("secret private diagnostic");}}});
+    assert.equal(bad.status,503);assert.deepEqual(await bad.json(),{error:"Comments unavailable"});
   }finally{db.close();}
 });

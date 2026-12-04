@@ -1,6 +1,6 @@
-// PSVitaAlive Community API 0.0.7 — read API, private pilot and gated event ingestion.
+// PSVitaAlive Community API 0.0.8 — read API, private pilot and gated event ingestion.
 // Single file for dashboard deployment. No embedded credentials; ingestion disabled unless explicitly enabled.
-const VERSION = "0.0.7";
+const VERSION = "0.0.8";
 const MAX_IDS = 25;
 // Links opened from external apps may carry analytics parameters.
 // Ignore only these known nonfunctional keys, never use them in SQL.
@@ -305,12 +305,105 @@ async function reviewPilot(request, env, url) {
   }
 }
 
+const COMMENT_PAGE_MAX = 10;
+const COMMENT_CURSOR_MAX = 2048;
+const COMMENT_RESPONSE_MAX = 48 * 1024;
+
+function encodeCommentCursor(mode, target, time, id) {
+  const bytes = new TextEncoder().encode(JSON.stringify([1, mode, target, time, id]));
+  return btoa(String.fromCharCode(...bytes)).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+}
+
+function decodeCommentCursor(raw, mode, target) {
+  if (!/^[A-Za-z0-9_-]+$/.test(raw) || raw.length > COMMENT_CURSOR_MAX) throw new Error();
+  const bytes = Uint8Array.from(atob(raw.replace(/-/g, "+").replace(/_/g, "/")), x => x.charCodeAt(0));
+  const fields = JSON.parse(new TextDecoder("utf-8", {fatal: true}).decode(bytes));
+  if (!Array.isArray(fields) || fields.length !== 5) throw new Error();
+  const [version, kind, scope, time, id] = fields;
+  if (version !== 1 || kind !== mode || scope !== target || !Number.isSafeInteger(time) ||
+      time < 0 || !validId(id) || encodeCommentCursor(mode, target, time, id) !== raw) throw new Error();
+  return [time, id];
+}
+
+async function readComments(request, env, url, mode, rawTarget) {
+  if (request.method !== "GET") {
+    return json(request, {error: "Method not allowed"}, 405, false, {Allow: "GET"});
+  }
+  const replies = mode === "replies";
+  let target, limit, cursor;
+  try {
+    if (url.search.length > 4096) throw new Error();
+    target = decodeURIComponent(rawTarget);
+    if (!validId(target)) throw new Error();
+    const params = url.searchParams;
+    for (const key of TRACKING_KEYS) params.delete(key);
+    if ([...params.keys()].some(key => key !== "limit" && key !== "cursor") ||
+        params.getAll("limit").length > 1 || params.getAll("cursor").length > 1) throw new Error();
+    const size = params.get("limit") ?? String(COMMENT_PAGE_MAX);
+    if (!/^(?:[1-9]|10)$/.test(size)) throw new Error();
+    limit = Number(size);
+    cursor = params.has("cursor") ? decodeCommentCursor(params.get("cursor"), mode, target) : null;
+  } catch {
+    return json(request, {error: "Invalid comment page parameters", max_limit: COMMENT_PAGE_MAX}, 400);
+  }
+
+  // Read scope, bounded page and counts in one SQL snapshot. The outer LEFT JOIN
+  // distinguishes an existing scope with an empty page from a missing scope.
+  const scope = replies
+    ? `SELECT r.id AS root_id, r.app_id FROM comments r JOIN apps a ON a.id=r.app_id
+       JOIN users u ON u.id=r.user_id AND u.status='active'
+       WHERE r.id=? AND r.parent_comment_id IS NULL AND r.status='visible' AND a.active=1`
+    : `SELECT id AS app_id, NULL AS root_id FROM apps WHERE id=? AND active=1`;
+  const dir = replies ? "ASC" : "DESC";
+  const boundary = cursor ? `AND (c.created_at,c.id) ${replies ? ">" : "<"} (?,?)` : "";
+  const count = replies ? "NULL" : `(SELECT count(*) FROM comments k
+      JOIN users v ON v.id=k.user_id AND v.status='active'
+      WHERE k.app_id=s.app_id AND k.parent_comment_id=p.id AND k.status='visible')`;
+  const sql = `WITH scope AS (${scope}), page AS (
+      SELECT c.id, c.body, c.created_at, u.display_name
+      FROM scope s JOIN comments c ON c.app_id=s.app_id
+      JOIN users u ON u.id=c.user_id AND u.status='active'
+      WHERE ${replies ? "c.parent_comment_id=s.root_id" : "c.parent_comment_id IS NULL"}
+        AND c.status='visible' ${boundary}
+      ORDER BY c.created_at ${dir}, c.id ${dir} LIMIT ?
+    ) SELECT s.app_id, p.id, p.body, p.created_at, p.display_name, ${count} AS reply_count
+      FROM scope s LEFT JOIN page p ON 1=1 ORDER BY p.created_at ${dir}, p.id ${dir}`;
+  try {
+    const result = await env.DB.prepare(sql).bind(target, ...(cursor ?? []), limit + 1).all();
+    if (result.success !== true || !Array.isArray(result.results)) throw new Error();
+    if (!result.results.length) return json(request, {error: "Not found"}, 404);
+    const rows = result.results.filter(row => row.id !== null);
+    const items = rows.slice(0, limit).map(row => ({
+      id: row.id,
+      author: row.display_name,
+      body: row.body,
+      created_at: row.created_at,
+      ...(!replies && {reply_count: row.reply_count})
+    }));
+    const last = items.at(-1);
+    const page = {
+      ...(replies ? {root_id: target} : {app_id: target}),
+      items,
+      next_cursor: rows.length > limit ? encodeCommentCursor(mode, target, last.created_at, last.id) : null
+    };
+    if (new TextEncoder().encode(JSON.stringify(page)).length > COMMENT_RESPONSE_MAX) throw new Error();
+    // No shared cache: moderation changes take effect without waiting for a TTL.
+    return json(request, page);
+  } catch {
+    return json(request, {error: "Comments unavailable"}, 503);
+  }
+}
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
     if (url.pathname === "/v1/internal/review-pilot") return reviewPilot(request, env, url);
     if (url.pathname === EVENT_PATH) return ingest(request, env, url);
     if (url.pathname === "/v1/internal/download-pilot") return pilot(request, env, url);
+    const roots = /^\/v1\/apps\/([^/]+)\/comments$/.exec(url.pathname);
+    if (roots) return readComments(request, env, url, "roots", roots[1]);
+    const replies = /^\/v1\/comments\/([^/]+)\/replies$/.exec(url.pathname);
+    if (replies) return readComments(request, env, url, "replies", replies[1]);
     const single = /^\/v1\/apps\/([^/]+)\/stats$/.exec(url.pathname);
     const batch = url.pathname === "/v1/apps/stats";
     const health = url.pathname === "/v1/health";
