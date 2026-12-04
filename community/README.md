@@ -51,4 +51,27 @@ Sin filas significa que no se detectan violaciones referenciales. Confirmar estr
 - No se ha aplicado SQL en Cloudflare desde el repositorio. No hay despliegue automático, configuración Wrangler con identificadores inventados, ni secretos. El esquema es una base propuesta, no un contrato final de autenticación.
 - Prueba local reproducible (SQLite con foreign_keys=ON): python3 community/tests/test_schema.py. No sustituye prueba de D1 ni de hardware.
 
-Siguiente puerta: confirmar las nueve tablas, columna de respuestas, los dos triggers, índice y consulta de integridad en D1. Solo después preparar sincronización de referencias del catálogo y endpoints de lectura. No tocar cliente, web, catálogos ni releases.
+## Estado de migraciones y sincronización (2026-12-04)
+
+El mantenedor confirmó aplicación manual de 0001/0002 en D1 dev: 9 tablas, 11 índices propios, 2 triggers y foreign_key_check sin errores. No repetir ALTER TABLE ni aplicar migraciones Wrangler sin conciliar historial. La conexión remota del sincronizador todavía debe verificarse.
+
+### Sincronización de referencias del catálogo
+
+- [Script](scripts/sync_catalog.py) lee únicamente el catalog.json oficial de main (lista compacta v2 o alias title_id), valida no vacío, IDs y Title IDs únicos sin distinción de mayúsculas para Title ID. En revisión inicial se comprobó un snapshot con 1.476 IDs y Title IDs únicos.
+- Revisión SHA-256 del mapa ordenado id → Title ID; catalog_revision registra la revisión de identidad al registrar/reactivar la fila, no la versión de la aplicación. Cambios de versión no generan escrituras innecesarias. No almacenar descripción, iconos ni enlaces en D1.
+- Preflight remoto comprueba nombre exacto de BD dev, esquema y FK. Inserta referencias nuevas, reactiva la misma identidad, crea estadísticas solo si faltan. Rechaza conflictos de Title ID incluso con IDs retirados; no reemplaza ni borra filas. IDs ausentes se informan, no se desactivan automáticamente durante piloto; decidir retiro explícito antes de habilitar política de bajas. El servidor debe comprobar actividad y catálogo oficial antes de abrir escrituras públicas.
+- D1 REST API con parámetros, grupos de hasta 25 identidades/75 parámetros, HTTPS, sin redirects; pasos idempotentes, no transacción global. Si falla a mitad, revisar y repetir; no borrar datos. No reintentar escrituras ambiguas automáticamente. Tras aplicar, verifica identidades, stats y FK. No modifica usuarios, votos, comentarios ni descargas.
+- [Workflow](../.github/workflows/community-catalog-sync.yml) ejecuta pruebas y preview local al cambiar community/ en main, o manualmente. El evento psvitaalive_catalog_ready existente se usa solo con variable COMMUNITY_SYNC_ENABLED=true. Checkout de main actual, concurrencia serial, sin modificar el publicador existente ni confiar en SHA proporcionada por el evento. No habilitar variable hasta validar primera aplicación. Solo lectura de GitHub y ningún secreto en preview local.
+- Configurar tres GitHub Actions secrets: CLOUDFLARE_ACCOUNT_ID (ID de cuenta), CLOUDFLARE_D1_DATABASE_ID (UUID de psvitaalive-community-dev) y CLOUDFLARE_API_TOKEN (token limitado a Account > D1 > Edit y cuenta específica; alcance a D1 de la cuenta, no necesariamente solo esta BD). No Global API Key ni permisos Workers/DNS; no compartir token por chat, logs, repositorio o VPK. Revocar/rotar si se expone.
+- Ejecutar workflow manual mode=preview, luego remote-preview (sin escritura) y comprobar destino/recuentos, luego apply; verificar SQL en consola. Solo tras aprobación añadir Actions variable COMMUNITY_SYNC_ENABLED=true para sincronizar posteriores publicaciones. No deploy del Worker ni acceso público nuevo. Referencia: https://developers.cloudflare.com/api/resources/d1/subresources/database/methods/query/ y https://developers.cloudflare.com/d1/platform/limits/.
+
+Consultas de verificación tras apply:
+
+```sql
+SELECT COUNT(*) AS total, SUM(active) AS active FROM apps;
+SELECT COUNT(*) AS stats_rows FROM app_stats;
+SELECT COUNT(*) AS missing_stats FROM apps a LEFT JOIN app_stats s ON s.app_id=a.id WHERE a.active=1 AND s.app_id IS NULL;
+PRAGMA foreign_key_check;
+```
+
+Esperar missing_stats=0 y FK sin filas; comparar active con snapshot (si existen ausentes pendientes de revisión puede ser superior). No introducir datos ficticios. Pruebas: python3 community/tests/test_schema.py; python3 community/tests/test_sync_catalog.py; python3 community/scripts/sync_catalog.py. Validar ejecución en CI antes del piloto remoto. Siguiente puerta: confirmar primera sincronización y política de bajas; después endpoints públicos de lectura. No tocar cliente, web, catálogos ni releases.
