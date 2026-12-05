@@ -1,5 +1,87 @@
 [
   {
+    "id": "black-vita",
+    "tid": "BLCK00001",
+    "n": "BLACK",
+    "d": "BLACK for PS Vita: releases (bring your own copy of the game)",
+    "ld": "BLACK (2006) running natively on the PS Vita. No emulator.",
+    "aids": [
+      "henrykun55"
+    ],
+    "cid": "ports",
+    "sids": [
+      "fps"
+    ],
+    "req": "- You need your own copy of the game. No game files are included. See the README.\n- No game files are included. You need your own copy of BLACK for the original Xbox (USA or Europe).\n- To install CapUnlocker, copy CapUnlocker.skprx to ur0:tai/, add this line under KERNEL in ur0:tai/config.txt and\n- Copy everything to ux0:data/black/game/ on the Vita.\n- Something failed? The reason is in ux0:data/black/update/update.log. You can always install the new black.vpk",
+    "st": "Archive",
+    "v": "0.8.0",
+    "vd": "2026-12-05",
+    "sz": 9612401,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/black-vita/8846d2127dae36e478be087e7f2c123249a4fb164f5738f0545e5c5f3def63d5.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/black-vita/e8d82e8f37a10ab96ac7a922059c63d8f7fb9c5ab41478ba8ed1cb78d8492f1e.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/black-vita/a38de376f70afac860bbb19c7c3a1e3d5dd4d5a21baacdf3bbe6aa2767246f45.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1482455286",
+    "su": "https://github.com/HenryKun55/black-vita",
+    "rp": "https://github.com/HenryKun55/black-vita/releases/tag/v0.3.1",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/HenryKun55/black-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/HenryKun55/black-vita/releases/download/v0.8.0/black.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "cutscene",
+    "tid": "REEL00001",
+    "n": "Cutscene",
+    "d": "A touch-first video player for the PS Vita: library and folders, resume, MP4/H.264 up to 720p.",
+    "ld": "Cutscene is a video player for the PS Vita. Copy MP4 videos to the memory card and play them, with thumbnails, resume and Up next. Decoding runs on the Vita's hardware decoder.",
+    "aids": [
+      "dadcapgamer"
+    ],
+    "cid": "media",
+    "sids": [
+      "audio",
+      "video-player"
+    ],
+    "req": "- Cutscene is a video player for the PS Vita. Copy MP4 videos to the memory card and play them, with thumbnails, resume and Up next. Decoding runs on the Vita's hardware decoder.\n- Put your videos in ux0:data/video/. Cutscene creates this folder the first time it runs. Folders inside it are fine (for example Show/Season 1/). You can pick a different folder in Settings → Library.\n- the log, ux0:data/Cutscene/cutscene.log (VitaShell's FTP server is the quickest way to copy it).\n- If a video won't play, Cutscene can test it in several decoder setups. Put the video's full path (for example ux0:data/video/clip.mp4) on a line in ux0:data/Cutscene/selftest.txt and launch Cutscene. It plays each listed video for 6 seconds, writes the results to the log and renames the file selftest.done. Include that log.",
+    "st": "Archive",
+    "v": "0.9.2",
+    "vd": "2026-12-05",
+    "sz": 2073579,
+    "ic": "https://archive.org/download/psvitaalive-cutscene/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-cutscene/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1482848789",
+    "su": "https://github.com/dadcapgamer/Cutscene",
+    "rp": "https://github.com/dadcapgamer/Cutscene/releases/tag/v0.9.1",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/dadcapgamer/Cutscene"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/dadcapgamer/Cutscene/releases/download/v0.9.2/Cutscene.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "dbz-infinite-world-vita",
     "tid": "DBIW00001",
     "n": "DBZ Infinite World",
@@ -36,6 +118,50 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-dbz-infinite-world-vita/dbz-infinite-world-vita%20v1.1.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "emustation",
+    "tid": "EMUS00001",
+    "n": "EmuStation",
+    "d": "A console-style emulator frontend for the PS Vita, built on libretro cores.",
+    "ld": "A modern retro-emulation frontend for the PlayStation Vita. Pick a system, pick a game, play. It has save states with thumbnails, resume-where-you-left-off, sharp pixel scaling, per-system settings, themes and accent colours. Everything on screen, the menus and the in-game quick menu, is built on Astro, the shared design system for these Vita apps.",
+    "aids": [
+      "dadcapgamer"
+    ],
+    "cid": "emulators",
+    "sids": [
+      "game-boy-advance",
+      "game-boy-color",
+      "snes",
+      "nes",
+      "genesis"
+    ],
+    "req": "- Copy your games to ux0:data/EmuStation/roms/<system>/ (folders: nes snes gb gbc gba sms gg md). ux0:roms/<system>/ is scanned too.\n- Copy your games to ux0:data/EmuStation/roms/<system>/, for example roms/gba/, roms/snes/,\n- BIOS files, where a core needs one (such as gba_bios.bin for accurate GBA), go in\n- the log, ux0:data/EmuStation/log.txt (VitaShell's FTP server is the quickest way to copy it).",
+    "st": "Archive",
+    "v": "0.9.1",
+    "vd": "2026-12-05",
+    "sz": 28033124,
+    "ic": "https://archive.org/download/psvitaalive-emustation/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-emustation/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1482848887",
+    "su": "https://github.com/dadcapgamer/EmuStation",
+    "rp": "https://github.com/dadcapgamer/EmuStation/releases/tag/v0.9.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/dadcapgamer/EmuStation"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/dadcapgamer/EmuStation/releases/download/v0.9.1/EmuStation.vpk",
         "rec": true
       }
     ]
@@ -93,6 +219,146 @@
       "https://archive.org/download/psva-ghost-in-the-shell-first-assault-ps-vita/shot2.jpg",
       "https://archive.org/download/psva-ghost-in-the-shell-first-assault-ps-vita/shot3.jpg",
       "https://archive.org/download/psva-ghost-in-the-shell-first-assault-ps-vita/shot4.jpg"
+    ]
+  },
+  {
+    "id": "mixtape",
+    "tid": "HUMM00001",
+    "n": "Mixtape",
+    "d": "A touch-first music player for the PS Vita (and PSP): library, playlists, folders, background play.",
+    "ld": "Mixtape is a music player for the PS Vita. Copy music to the memory card (`ux0:data/music` by default) and play it: by playlist, artist, album and song, or straight from your folders.",
+    "aids": [
+      "dadcapgamer"
+    ],
+    "cid": "plugins",
+    "sids": [
+      "other"
+    ],
+    "req": "- Put your music in ux0:data/music/ (Mixtape creates it on first launch). Folders inside are fine; tags and cover art are read. You can pick another folder in Settings → Library.\n- Mixtape is a music player for the PS Vita. Copy music to the memory card (ux0:data/music by default) and play it: by playlist, artist, album and song, or straight from your folders.\n- Put your music in ux0:data/music/. Mixtape creates this folder the first time it runs. Folders inside it are fine, and Mixtape reads the tags. You can pick a different folder in Settings → Library.\n- ux0:music belongs to the system's Music app. On some boots the Vita refuses that folder to homebrew, with error 0x80010001, even for apps like Mixtape that have full access to the memory card. Then Mixtape finds no music, and on the next boot it may read the folder again. Folders you create yourself haven't been blocked. That's why ux0:data/music is the default, but any folder of your own works, such as ux0:Music Library or ux0:data/songs.\n- Copy mixtapeshell.suprx to ur0:tai/ in VitaShell. (ur0 isn't reachable over USB. Keep the plugin on ur0, not ux0: with a storage plugin like YAMT, a plugin loaded from ux0 can leave apps unable to read ux0:music.)\n- Remove: delete the line from ur0:tai/config.txt (or put # in front of it) and reboot. You can then delete the .suprx.\n- the log, ux0:data/Mixtape/log.txt. It's rewritten each launch, so copy it right after the problem (VitaShell's FTP server is the quickest way).",
+    "st": "Archive",
+    "v": "0.9.1",
+    "vd": "2026-12-05",
+    "sz": 2196286,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mixtape/805025f9a822b9fc1bb36dbd088080e5d82fee1461dc4ce838454896fc420e8f.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mixtape/91a4085526d75a6757622ac41f7084a5896ec55495f97cdc77b474d4ff64908b.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1482848685",
+    "su": "https://github.com/dadcapgamer/Mixtape",
+    "rp": "https://github.com/dadcapgamer/Mixtape/releases/tag/v0.9.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/dadcapgamer/Mixtape"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/dadcapgamer/Mixtape/releases/download/v0.9.1/Mixtape.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "nfs-underground-2",
+    "tid": "NFSU2VITA",
+    "n": "NFS Underground 2",
+    "d": "Need for Speed Underground 2 port for the PS VITA",
+    "ld": "A fan project that enables you to play your own PC copy of Need For Speed Underground 2 (Version 1.2) on your PS VITA.",
+    "aids": [
+      "danos-x5"
+    ],
+    "cid": "ports",
+    "sids": [
+      "racing",
+      "simulation",
+      "strategy",
+      "source-port"
+    ],
+    "v": "0.9.5",
+    "vd": "2026-12-05",
+    "req": "- PS Vita with HENkaku / Ensō and VitaShell\n- About 2.5 GB free on the memory card\n- CapUnlocker is recommended: it lets the port use the Vita's fourth CPU core.\n- PSVshell is optional but recommended in this playtest state: overclocking the CPU to 500 MHz with it increases performance.",
+    "sz": 12740731,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/danos-x5/NFSUG2_VITA/releases/download/v0.9.5/NFSU2VITA.vpk",
+        "sz": 12740731,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/NFSUG2_VITA/Game%20Files%20for%20PSVA.zip",
+        "sz": 2899102925,
+        "xp": "ux0:data/",
+        "ips": [
+          "NeedForSpeedUnderground2"
+        ]
+      },
+      {
+        "t": "Plugin",
+        "n": "CapUnlocker 1.4 (Recommended)",
+        "u": "https://archive.org/download/plugins-ps-vita/CapUnlocker.skprx",
+        "sz": 5837,
+        "xp": "ur0:tai/",
+        "sec": "*KERNEL",
+        "ln": "ur0:tai/CapUnlocker.skprx",
+        "rq": false
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/danos-x5/NFSUG2_VITA"
+      }
+    ],
+    "ic": "https://archive.org/download/NFSUG2_VITA/icon0.png",
+    "ss": [
+      "https://archive.org/download/NFSUG2_VITA/shot0.png"
+    ]
+  },
+  {
+    "id": "nfsse",
+    "tid": "NFSSE0001",
+    "n": "The Need for Speed: Special Edition",
+    "d": "Native ports of The Need for Speed: Special Edition for Windows (64-bit), macOS, PlayStation 3 and PlayStation Vita, made by static recompilation of the original game program.",
+    "ld": "program by static recompilation and run natively, with no emulator or compatibility layer: Enhanced 3D at the display's resolution, a widescreen race, a longer draw distance, controllers with analog steering, force feedback, and network races between all of them on a local network. The downloads contain no game data: you need your own copy of the game.",
+    "aids": [
+      "buyukcaglar"
+    ],
+    "cid": "ports",
+    "sids": [
+      "racing"
+    ],
+    "req": "- The downloads contain no game data. You need your own copy of the game\n- The downloads contain no game data: you need your own copy of the game.\n- right way on mirrored tracks, and damaged files of the game copy are named",
+    "st": "Archive",
+    "v": "1.6.3",
+    "vd": "2026-12-05",
+    "sz": 3932478,
+    "ic": "https://archive.org/download/psvitaalive-nfsse/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-nfsse/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1406368112",
+    "su": "https://github.com/Buyukcaglar/NFSSE",
+    "rp": "https://github.com/Buyukcaglar/NFSSE/releases/tag/v1.5.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Buyukcaglar/NFSSE"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Buyukcaglar/NFSSE/releases/download/v1.6.3/NFSSE-v1.6.0-PSVita-nodata.vpk",
+        "rec": true
+      }
     ]
   },
   {
@@ -193,88 +459,6 @@
     ]
   },
   {
-    "id": "black-vita",
-    "tid": "BLCK00001",
-    "n": "BLACK",
-    "d": "BLACK for PS Vita: releases (bring your own copy of the game)",
-    "ld": "BLACK (2006) running natively on the PS Vita. No emulator.",
-    "aids": [
-      "henrykun55"
-    ],
-    "cid": "ports",
-    "sids": [
-      "fps"
-    ],
-    "req": "- You need your own copy of the game. No game files are included. See the README.\n- No game files are included. You need your own copy of BLACK for the original Xbox (USA or Europe).\n- To install CapUnlocker, copy CapUnlocker.skprx to ur0:tai/, add this line under KERNEL in ur0:tai/config.txt and\n- Copy everything to ux0:data/black/game/ on the Vita.\n- Something failed? The reason is in ux0:data/black/update/update.log. You can always install the new black.vpk",
-    "st": "Archive",
-    "v": "0.3.1",
-    "vd": "2026-12-04",
-    "sz": 9383707,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/black-vita/8846d2127dae36e478be087e7f2c123249a4fb164f5738f0545e5c5f3def63d5.png",
-    "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/black-vita/e8d82e8f37a10ab96ac7a922059c63d8f7fb9c5ab41478ba8ed1cb78d8492f1e.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/black-vita/a38de376f70afac860bbb19c7c3a1e3d5dd4d5a21baacdf3bbe6aa2767246f45.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1482455286",
-    "su": "https://github.com/HenryKun55/black-vita",
-    "rp": "https://github.com/HenryKun55/black-vita/releases/tag/v0.3.1",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/HenryKun55/black-vita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://github.com/HenryKun55/black-vita/releases/download/v0.3.1/black.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
-    "id": "cutscene",
-    "tid": "REEL00001",
-    "n": "Cutscene",
-    "d": "A touch-first video player for the PS Vita: library and folders, resume, MP4/H.264 up to 720p.",
-    "ld": "Cutscene is a video player for the PS Vita. Copy MP4 videos to the memory card and play them, with thumbnails, resume and Up next. Decoding runs on the Vita's hardware decoder.",
-    "aids": [
-      "dadcapgamer"
-    ],
-    "cid": "media",
-    "sids": [
-      "audio",
-      "video-player"
-    ],
-    "req": "- Cutscene is a video player for the PS Vita. Copy MP4 videos to the memory card and play them, with thumbnails, resume and Up next. Decoding runs on the Vita's hardware decoder.\n- Put your videos in ux0:data/video/. Cutscene creates this folder the first time it runs. Folders inside it are fine (for example Show/Season 1/). You can pick a different folder in Settings → Library.\n- the log, ux0:data/Cutscene/cutscene.log (VitaShell's FTP server is the quickest way to copy it).\n- If a video won't play, Cutscene can test it in several decoder setups. Put the video's full path (for example ux0:data/video/clip.mp4) on a line in ux0:data/Cutscene/selftest.txt and launch Cutscene. It plays each listed video for 6 seconds, writes the results to the log and renames the file selftest.done. Include that log.",
-    "st": "Archive",
-    "v": "0.9.1-preview",
-    "vd": "2026-12-04",
-    "sz": 2073547,
-    "ic": "https://archive.org/download/psvitaalive-cutscene/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-cutscene/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1482848789",
-    "su": "https://github.com/dadcapgamer/Cutscene",
-    "rp": "https://github.com/dadcapgamer/Cutscene/releases/tag/v0.9.1",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/dadcapgamer/Cutscene"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-cutscene/cutscene%20v0.9.1-preview.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
     "id": "destroyallhumans2-vita",
     "tid": "DAHV00002",
     "n": "Destroy All Humans! 2",
@@ -310,50 +494,6 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-destroyallhumans2-vita/destroyallhumans2-vita%20v1.0.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
-    "id": "emustation",
-    "tid": "EMUS00001",
-    "n": "EmuStation",
-    "d": "A console-style emulator frontend for the PS Vita, built on libretro cores.",
-    "ld": "A modern retro-emulation frontend for the PlayStation Vita. Pick a system, pick a game, play. It has save states with thumbnails, resume-where-you-left-off, sharp pixel scaling, per-system settings, themes and accent colours. Everything on screen, the menus and the in-game quick menu, is built on Astro, the shared design system for these Vita apps.",
-    "aids": [
-      "dadcapgamer"
-    ],
-    "cid": "emulators",
-    "sids": [
-      "game-boy-advance",
-      "game-boy-color",
-      "snes",
-      "nes",
-      "genesis"
-    ],
-    "req": "- Copy your games to ux0:data/EmuStation/roms/<system>/ (folders: nes snes gb gbc gba sms gg md). ux0:roms/<system>/ is scanned too.\n- Copy your games to ux0:data/EmuStation/roms/<system>/, for example roms/gba/, roms/snes/,\n- BIOS files, where a core needs one (such as gba_bios.bin for accurate GBA), go in\n- the log, ux0:data/EmuStation/log.txt (VitaShell's FTP server is the quickest way to copy it).",
-    "st": "Archive",
-    "v": "0.9.0-preview",
-    "vd": "2026-12-04",
-    "sz": 28014332,
-    "ic": "https://archive.org/download/psvitaalive-emustation/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-emustation/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1482848887",
-    "su": "https://github.com/dadcapgamer/EmuStation",
-    "rp": "https://github.com/dadcapgamer/EmuStation/releases/tag/v0.9.0",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/dadcapgamer/EmuStation"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-emustation/emustation%20v0.9.0-preview.vpk",
         "rec": true
       }
     ]
@@ -461,46 +601,6 @@
     ]
   },
   {
-    "id": "mixtape",
-    "tid": "HUMM00001",
-    "n": "Mixtape",
-    "d": "A touch-first music player for the PS Vita (and PSP): library, playlists, folders, background play.",
-    "ld": "Mixtape is a music player for the PS Vita. Copy music to the memory card (`ux0:data/music` by default) and play it: by playlist, artist, album and song, or straight from your folders.",
-    "aids": [
-      "dadcapgamer"
-    ],
-    "cid": "plugins",
-    "sids": [
-      "other"
-    ],
-    "req": "- Put your music in ux0:data/music/ (Mixtape creates it on first launch). Folders inside are fine; tags and cover art are read. You can pick another folder in Settings → Library.\n- Mixtape is a music player for the PS Vita. Copy music to the memory card (ux0:data/music by default) and play it: by playlist, artist, album and song, or straight from your folders.\n- Put your music in ux0:data/music/. Mixtape creates this folder the first time it runs. Folders inside it are fine, and Mixtape reads the tags. You can pick a different folder in Settings → Library.\n- ux0:music belongs to the system's Music app. On some boots the Vita refuses that folder to homebrew, with error 0x80010001, even for apps like Mixtape that have full access to the memory card. Then Mixtape finds no music, and on the next boot it may read the folder again. Folders you create yourself haven't been blocked. That's why ux0:data/music is the default, but any folder of your own works, such as ux0:Music Library or ux0:data/songs.\n- Copy mixtapeshell.suprx to ur0:tai/ in VitaShell. (ur0 isn't reachable over USB. Keep the plugin on ur0, not ux0: with a storage plugin like YAMT, a plugin loaded from ux0 can leave apps unable to read ux0:music.)\n- Remove: delete the line from ur0:tai/config.txt (or put # in front of it) and reboot. You can then delete the .suprx.\n- the log, ux0:data/Mixtape/log.txt. It's rewritten each launch, so copy it right after the problem (VitaShell's FTP server is the quickest way).",
-    "st": "Archive",
-    "v": "0.9.0-preview",
-    "vd": "2026-12-04",
-    "sz": 2196395,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mixtape/805025f9a822b9fc1bb36dbd088080e5d82fee1461dc4ce838454896fc420e8f.png",
-    "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mixtape/91a4085526d75a6757622ac41f7084a5896ec55495f97cdc77b474d4ff64908b.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1482848685",
-    "su": "https://github.com/dadcapgamer/Mixtape",
-    "rp": "https://github.com/dadcapgamer/Mixtape/releases/tag/v0.9.0",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/dadcapgamer/Mixtape"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://github.com/dadcapgamer/Mixtape/releases/download/v0.9.0/Mixtape.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
     "id": "nfs-carbon",
     "tid": "NFSCVITA0",
     "n": "NFS Carbon",
@@ -557,46 +657,6 @@
     "ic": "https://archive.org/download/NFSCVita/icon0.png",
     "ss": [
       "https://archive.org/download/NFSCVita/shot0.png"
-    ]
-  },
-  {
-    "id": "nfsse",
-    "tid": "NFSSE0001",
-    "n": "The Need for Speed: Special Edition",
-    "d": "Native ports of The Need for Speed: Special Edition for Windows (64-bit), macOS, PlayStation 3 and PlayStation Vita, made by static recompilation of the original game program.",
-    "ld": "program by static recompilation and run natively, with no emulator or compatibility layer: Enhanced 3D at the display's resolution, a widescreen race, a longer draw distance, controllers with analog steering, force feedback, and network races between all of them on a local network. The downloads contain no game data: you need your own copy of the game.",
-    "aids": [
-      "buyukcaglar"
-    ],
-    "cid": "ports",
-    "sids": [
-      "racing"
-    ],
-    "req": "- The downloads contain no game data. You need your own copy of the game\n- The downloads contain no game data: you need your own copy of the game.\n- right way on mirrored tracks, and damaged files of the game copy are named",
-    "st": "Archive",
-    "v": "1.6.2",
-    "vd": "2026-12-04",
-    "sz": 3932478,
-    "ic": "https://archive.org/download/psvitaalive-nfsse/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-nfsse/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1406368112",
-    "su": "https://github.com/Buyukcaglar/NFSSE",
-    "rp": "https://github.com/Buyukcaglar/NFSSE/releases/tag/v1.5.0",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/Buyukcaglar/NFSSE"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-nfsse/nfsse%20v1.6.2.vpk",
-        "rec": true
-      }
     ]
   },
   {
@@ -1682,66 +1742,6 @@
     "ic": "https://archive.org/download/nba-2k16-android-port-for-playstation-vita/icon0.png",
     "ss": [
       "https://archive.org/download/nba-2k16-android-port-for-playstation-vita/shot0.png"
-    ]
-  },
-  {
-    "id": "nfs-underground-2",
-    "tid": "NFSU2VITA",
-    "n": "NFS Underground 2",
-    "d": "Need for Speed Underground 2 port for the PS VITA",
-    "ld": "A fan project that enables you to play your own PC copy of Need For Speed Underground 2 (Version 1.2) on your PS VITA.",
-    "aids": [
-      "danos-x5"
-    ],
-    "cid": "ports",
-    "sids": [
-      "racing",
-      "simulation",
-      "strategy",
-      "source-port"
-    ],
-    "v": "0.9.4",
-    "vd": "2026-12-02",
-    "req": "- PS Vita with HENkaku / Ensō and VitaShell\n- About 2.5 GB free on the memory card\n- CapUnlocker is recommended: it lets the port use the Vita's fourth CPU core.\n- PSVshell is optional but recommended in this playtest state: overclocking the CPU to 500 MHz with it increases performance.",
-    "sz": 12727234,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/NFSUG2_VITA/nfs-underground-2%20v0.9.4.vpk",
-        "sz": 12727234,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/NFSUG2_VITA/Game%20Files%20for%20PSVA.zip",
-        "sz": 2899102925,
-        "xp": "ux0:data/",
-        "ips": [
-          "NeedForSpeedUnderground2"
-        ]
-      },
-      {
-        "t": "Plugin",
-        "n": "CapUnlocker 1.4 (Recommended)",
-        "u": "https://archive.org/download/plugins-ps-vita/CapUnlocker.skprx",
-        "sz": 5837,
-        "xp": "ur0:tai/",
-        "sec": "*KERNEL",
-        "ln": "ur0:tai/CapUnlocker.skprx",
-        "rq": false
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/danos-x5/NFSUG2_VITA"
-      }
-    ],
-    "ic": "https://archive.org/download/NFSUG2_VITA/icon0.png",
-    "ss": [
-      "https://archive.org/download/NFSUG2_VITA/shot0.png"
     ]
   },
   {
