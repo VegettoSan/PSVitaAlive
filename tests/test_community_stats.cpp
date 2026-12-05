@@ -14,6 +14,18 @@ int main(){
  assert(!parseCatalogRankings("PSVA-RANKINGS-1\nabc\t450\t1\t0\nabc\t400\t2\t0\n",rankings));
  assert(ui::catalogRankCompare(ui::CatalogOrder::Rated,rankingRow(rankings,"abc"),rankingRow(rankings,"other"))>0);
  assert(ui::catalogRankCompare(ui::CatalogOrder::Downloads,rankingRow(rankings,"abc"),rankingRow(rankings,"other"))<0);
+ using ui::CatalogOrder;
+ assert(ui::catalogRankIncludes(CatalogOrder::Rated,{450,1,0}));
+ assert(!ui::catalogRankIncludes(CatalogOrder::Rated,{0,0,8}));
+ assert(ui::catalogRankIncludes(CatalogOrder::Downloads,{0,0,8}));
+ assert(!ui::catalogRankIncludes(CatalogOrder::Downloads,{450,1,0}));
+ assert(!ui::catalogRankIncludes(CatalogOrder::Rated,rankingRow(rankings,"missing")));
+ assert(ui::catalogRankIncludes(CatalogOrder::Default,{}));
+ assert(ui::catalogRankIncludes(CatalogOrder::ZA,{}));
+ assert(ui::toggleCatalogOrder(CatalogOrder::Rated,CatalogOrder::Rated,CatalogOrder::Default)==CatalogOrder::Default);
+ assert(ui::toggleCatalogOrder(CatalogOrder::Rated,CatalogOrder::AZ,CatalogOrder::Rated)==CatalogOrder::Default);
+ assert(ui::toggleCatalogOrder(CatalogOrder::Downloads,CatalogOrder::Rated,CatalogOrder::Default)==CatalogOrder::Downloads);
+ assert(ui::toggleCatalogOrder(CatalogOrder::Default,CatalogOrder::Rated,CatalogOrder::Default)==CatalogOrder::Default);
  assert(ui::catalogNameCompare("App","apple")<0&&ui::catalogNameCompare("aPP","app")==0);
  const std::string digest(64,'a');
  assert(comment_detail::replyParentId("",true)&&comment_detail::replyParentId("",false));

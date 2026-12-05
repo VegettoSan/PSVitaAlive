@@ -225,11 +225,13 @@ private:
     };
     /** Browsing without search/filter reuses allItems_, avoiding a second list. */
     const std::vector<CatalogItem>& catalogView() const {
-        return (searchQuery_.empty() && filterMode_ == ContentFilter::All) ? allItems_ : items_;
+        return (searchQuery_.empty() && filterMode_ == ContentFilter::All &&
+                !isRankOrder(catalogOrder_)) ? allItems_ : items_;
     }
     void rebuildFilteredItems();
     bool isInstallStateFilter() const;
     void advanceInstallFilterScan();
+    bool itemMatchesCatalogOrder(const CatalogItem& item) const;
     bool itemMatchesCurrentFilter(const CatalogItem& item);
     void applyContentFilter(ContentFilter mode, const char* category = "");
     void chooseCatalogOrder(CatalogOrder order);

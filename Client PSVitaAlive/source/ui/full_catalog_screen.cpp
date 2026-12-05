@@ -4283,7 +4283,7 @@ void FullCatalogScreen::rebuildFilteredItems() {
     installFilterScanNext_ = 0;
     // Never perform a synchronous whole-catalog filesystem probe on filter input.
     if (isInstallStateFilter()) return;
-    if (searchQuery_.empty() && filterMode_ == ContentFilter::All) {
+    if (searchQuery_.empty() && filterMode_ == ContentFilter::All && !isRankOrder(catalogOrder_)) {
         // No extra catalog copy; keep the existing RAM behavior unchanged.
         return;
     }
@@ -4295,7 +4295,13 @@ void FullCatalogScreen::rebuildFilteredItems() {
     }
 }
 
+bool FullCatalogScreen::itemMatchesCatalogOrder(const CatalogItem& item) const {
+    return !isRankOrder(catalogOrder_) ||
+        catalogRankIncludes(catalogOrder_, rankingRow(community_.catalogRanking(), item.id));
+}
+
 bool FullCatalogScreen::itemMatchesCurrentFilter(const CatalogItem& item) {
+    if (!itemMatchesCatalogOrder(item)) return false;
     switch (filterMode_) {
         case ContentFilter::All: return true;
         case ContentFilter::Installed: {
@@ -4339,6 +4345,11 @@ void FullCatalogScreen::advanceInstallFilterScan() {
     unsigned examined = 0;
     while (installFilterScanNext_ < allItems_.size() && examined < 64) {
         const CatalogItem& item = allItems_[installFilterScanNext_];
+        if (!itemMatchesCatalogOrder(item)) {
+            ++installFilterScanNext_;
+            ++examined;
+            continue;
+        }
         const LocalInstallInfo probe = queryLocalInstall(item);
         if (probe.state == LocalInstallState::Unknown && !item.titleId.empty())
             break;
@@ -4351,7 +4362,15 @@ void FullCatalogScreen::advanceInstallFilterScan() {
 
 void FullCatalogScreen::applyContentFilter(ContentFilter mode, const char* category) {
     if (mode==ContentFilter::Heading||mode==ContentFilter::Order) return;
-    if (filterMode_ == mode && std::strcmp(filterCategory_, category) == 0) return;
+    const bool clearOrder = mode==ContentFilter::All &&
+        (catalogOrder_!=CatalogOrder::Default || pendingCatalogOrder_!=CatalogOrder::Default);
+    if (!clearOrder && filterMode_ == mode && std::strcmp(filterCategory_, category) == 0) return;
+    if (clearOrder) {
+        catalogOrder_=pendingCatalogOrder_=CatalogOrder::Default;
+        catalogRankingRequested_=false;
+        sortCatalogOrder();
+        resetUpdateScan(true);
+    }
     filterMode_ = mode;
     filterCategory_ = (mode == ContentFilter::Category || mode == ContentFilter::Genre)
         ? category : "";
@@ -4385,6 +4404,7 @@ void FullCatalogScreen::sortCatalogOrder(){
 }
 
 void FullCatalogScreen::chooseCatalogOrder(CatalogOrder order){
+    order=toggleCatalogOrder(order,catalogOrder_,pendingCatalogOrder_);
     pendingCatalogOrder_=CatalogOrder::Default;catalogRankingRequested_=false;
     if(isRankOrder(order)){
         if(state_.catalog!=CatalogType::Homebrew||!CommunityPreview::accountBetaAvailable())return;
@@ -4402,11 +4422,13 @@ void FullCatalogScreen::applyCatalogOrder(CatalogOrder order){
     sortCatalogOrder();resetUpdateScan(true);rebuildFilteredItems();
     state_.focusIndex=state_.catalogScrollRow=state_.detailScroll=0;
     visualCatalogScroll_=0.f;visualFocusIndex_=0.f;
-    showToast(::psvitaalive::L("FILTER_ORDER_APPLIED"),1500);
+    showToast(::psvitaalive::L(order==CatalogOrder::Default?"FILTER_CLEARED":"FILTER_ORDER_APPLIED"),1500);
 }
 
 bool FullCatalogScreen::filterOptionSelected(const FilterOption& option) const {
     if(option.mode==ContentFilter::Order)return option.order==catalogOrder_;
+    if(option.mode==ContentFilter::All &&
+       (catalogOrder_!=CatalogOrder::Default || pendingCatalogOrder_!=CatalogOrder::Default))return false;
     return option.mode==filterMode_&&
         ((option.mode!=ContentFilter::Category&&option.mode!=ContentFilter::Genre)||
          std::strcmp(option.category,filterCategory_)==0);

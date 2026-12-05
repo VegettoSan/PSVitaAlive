@@ -13,6 +13,14 @@ inline int catalogNameCompare(std::string_view a,std::string_view b){
  }
  return (a.size()>b.size())-(a.size()<b.size());
 }
+inline bool catalogRankIncludes(CatalogOrder order,CatalogRankRow row){
+ if(order==CatalogOrder::Rated)return row.votes>0;
+ if(order==CatalogOrder::Downloads)return row.downloads>0;
+ return true;
+}
+inline CatalogOrder toggleCatalogOrder(CatalogOrder requested,CatalogOrder active,CatalogOrder pending){
+ return requested==active||requested==pending?CatalogOrder::Default:requested;
+}
 inline int catalogRankCompare(CatalogOrder order,CatalogRankRow a,CatalogRankRow b){
  if(order==CatalogOrder::Downloads)return (a.downloads>b.downloads)-(a.downloads<b.downloads);
  if(order!=CatalogOrder::Rated)return 0;
