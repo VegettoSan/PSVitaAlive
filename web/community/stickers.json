@@ -1,5 +1,454 @@
 {
   "version": 1,
-  "enabled": false,
-  "stickers": []
+  "enabled": true,
+  "stickers": [
+    {
+      "id": "0000",
+      "lang": "all",
+      "label": "0000",
+      "image": "community/stickers/0000.png",
+      "thumbnail": "community/stickers/0000-128.png"
+    },
+    {
+      "id": "0001",
+      "lang": "all",
+      "label": "0001",
+      "image": "community/stickers/0001.png",
+      "thumbnail": "community/stickers/0001-128.png"
+    },
+    {
+      "id": "0002",
+      "lang": "all",
+      "label": "0002",
+      "image": "community/stickers/0002.png",
+      "thumbnail": "community/stickers/0002-128.png"
+    },
+    {
+      "id": "0003",
+      "lang": "all",
+      "label": "0003",
+      "image": "community/stickers/0003.png",
+      "thumbnail": "community/stickers/0003-128.png"
+    },
+    {
+      "id": "0004",
+      "lang": "all",
+      "label": "0004",
+      "image": "community/stickers/0004.png",
+      "thumbnail": "community/stickers/0004-128.png"
+    },
+    {
+      "id": "0005",
+      "lang": "all",
+      "label": "0005",
+      "image": "community/stickers/0005.png",
+      "thumbnail": "community/stickers/0005-128.png"
+    },
+    {
+      "id": "0006",
+      "lang": "all",
+      "label": "0006",
+      "image": "community/stickers/0006.png",
+      "thumbnail": "community/stickers/0006-128.png"
+    },
+    {
+      "id": "0007",
+      "lang": "all",
+      "label": "0007",
+      "image": "community/stickers/0007.png",
+      "thumbnail": "community/stickers/0007-128.png"
+    },
+    {
+      "id": "0008",
+      "lang": "all",
+      "label": "0008",
+      "image": "community/stickers/0008.png",
+      "thumbnail": "community/stickers/0008-128.png"
+    },
+    {
+      "id": "0009",
+      "lang": "all",
+      "label": "0009",
+      "image": "community/stickers/0009.png",
+      "thumbnail": "community/stickers/0009-128.png"
+    },
+    {
+      "id": "0010",
+      "lang": "all",
+      "label": "0010",
+      "image": "community/stickers/0010.png",
+      "thumbnail": "community/stickers/0010-128.png"
+    },
+    {
+      "id": "0011",
+      "lang": "all",
+      "label": "0011",
+      "image": "community/stickers/0011.png",
+      "thumbnail": "community/stickers/0011-128.png"
+    },
+    {
+      "id": "0012",
+      "lang": "all",
+      "label": "0012",
+      "image": "community/stickers/0012.png",
+      "thumbnail": "community/stickers/0012-128.png"
+    },
+    {
+      "id": "0013",
+      "lang": "all",
+      "label": "0013",
+      "image": "community/stickers/0013.png",
+      "thumbnail": "community/stickers/0013-128.png"
+    },
+    {
+      "id": "0014",
+      "lang": "all",
+      "label": "0014",
+      "image": "community/stickers/0014.png",
+      "thumbnail": "community/stickers/0014-128.png"
+    },
+    {
+      "id": "0015",
+      "lang": "all",
+      "label": "0015",
+      "image": "community/stickers/0015.png",
+      "thumbnail": "community/stickers/0015-128.png"
+    },
+    {
+      "id": "0016",
+      "lang": "all",
+      "label": "0016",
+      "image": "community/stickers/0016.png",
+      "thumbnail": "community/stickers/0016-128.png"
+    },
+    {
+      "id": "0017",
+      "lang": "all",
+      "label": "0017",
+      "image": "community/stickers/0017.png",
+      "thumbnail": "community/stickers/0017-128.png"
+    },
+    {
+      "id": "0018",
+      "lang": "all",
+      "label": "0018",
+      "image": "community/stickers/0018.png",
+      "thumbnail": "community/stickers/0018-128.png"
+    },
+    {
+      "id": "0019",
+      "lang": "all",
+      "label": "0019",
+      "image": "community/stickers/0019.png",
+      "thumbnail": "community/stickers/0019-128.png"
+    },
+    {
+      "id": "0020",
+      "lang": "all",
+      "label": "0020",
+      "image": "community/stickers/0020.png",
+      "thumbnail": "community/stickers/0020-128.png"
+    },
+    {
+      "id": "0021",
+      "lang": "all",
+      "label": "0021",
+      "image": "community/stickers/0021.png",
+      "thumbnail": "community/stickers/0021-128.png"
+    },
+    {
+      "id": "0022",
+      "lang": "all",
+      "label": "0022",
+      "image": "community/stickers/0022.png",
+      "thumbnail": "community/stickers/0022-128.png"
+    },
+    {
+      "id": "0023",
+      "lang": "all",
+      "label": "0023",
+      "image": "community/stickers/0023.png",
+      "thumbnail": "community/stickers/0023-128.png"
+    },
+    {
+      "id": "0024",
+      "lang": "all",
+      "label": "0024",
+      "image": "community/stickers/0024.png",
+      "thumbnail": "community/stickers/0024-128.png"
+    },
+    {
+      "id": "0025",
+      "lang": "all",
+      "label": "0025",
+      "image": "community/stickers/0025.png",
+      "thumbnail": "community/stickers/0025-128.png"
+    },
+    {
+      "id": "0026",
+      "lang": "all",
+      "label": "0026",
+      "image": "community/stickers/0026.png",
+      "thumbnail": "community/stickers/0026-128.png"
+    },
+    {
+      "id": "0027",
+      "lang": "all",
+      "label": "0027",
+      "image": "community/stickers/0027.png",
+      "thumbnail": "community/stickers/0027-128.png"
+    },
+    {
+      "id": "0028",
+      "lang": "all",
+      "label": "0028",
+      "image": "community/stickers/0028.png",
+      "thumbnail": "community/stickers/0028-128.png"
+    },
+    {
+      "id": "0029",
+      "lang": "all",
+      "label": "0029",
+      "image": "community/stickers/0029.png",
+      "thumbnail": "community/stickers/0029-128.png"
+    },
+    {
+      "id": "0030",
+      "lang": "all",
+      "label": "0030",
+      "image": "community/stickers/0030.png",
+      "thumbnail": "community/stickers/0030-128.png"
+    },
+    {
+      "id": "0031",
+      "lang": "all",
+      "label": "0031",
+      "image": "community/stickers/0031.png",
+      "thumbnail": "community/stickers/0031-128.png"
+    },
+    {
+      "id": "0032",
+      "lang": "all",
+      "label": "0032",
+      "image": "community/stickers/0032.png",
+      "thumbnail": "community/stickers/0032-128.png"
+    },
+    {
+      "id": "0033",
+      "lang": "all",
+      "label": "0033",
+      "image": "community/stickers/0033.png",
+      "thumbnail": "community/stickers/0033-128.png"
+    },
+    {
+      "id": "0034",
+      "lang": "all",
+      "label": "0034",
+      "image": "community/stickers/0034.png",
+      "thumbnail": "community/stickers/0034-128.png"
+    },
+    {
+      "id": "0035",
+      "lang": "all",
+      "label": "0035",
+      "image": "community/stickers/0035.png",
+      "thumbnail": "community/stickers/0035-128.png"
+    },
+    {
+      "id": "0036",
+      "lang": "all",
+      "label": "0036",
+      "image": "community/stickers/0036.png",
+      "thumbnail": "community/stickers/0036-128.png"
+    },
+    {
+      "id": "0037",
+      "lang": "all",
+      "label": "0037",
+      "image": "community/stickers/0037.png",
+      "thumbnail": "community/stickers/0037-128.png"
+    },
+    {
+      "id": "0038",
+      "lang": "all",
+      "label": "0038",
+      "image": "community/stickers/0038.png",
+      "thumbnail": "community/stickers/0038-128.png"
+    },
+    {
+      "id": "0039",
+      "lang": "all",
+      "label": "0039",
+      "image": "community/stickers/0039.png",
+      "thumbnail": "community/stickers/0039-128.png"
+    },
+    {
+      "id": "0040",
+      "lang": "all",
+      "label": "0040",
+      "image": "community/stickers/0040.png",
+      "thumbnail": "community/stickers/0040-128-1.png"
+    },
+    {
+      "id": "0041",
+      "lang": "all",
+      "label": "0041",
+      "image": "community/stickers/0041.png",
+      "thumbnail": "community/stickers/0041-128-1.png"
+    },
+    {
+      "id": "0042",
+      "lang": "all",
+      "label": "0042",
+      "image": "community/stickers/0042.png",
+      "thumbnail": "community/stickers/0042-128-1.png"
+    },
+    {
+      "id": "0043",
+      "lang": "all",
+      "label": "0043",
+      "image": "community/stickers/0043.png",
+      "thumbnail": "community/stickers/0043-128-1.png"
+    },
+    {
+      "id": "0044",
+      "lang": "all",
+      "label": "0044",
+      "image": "community/stickers/0044.png",
+      "thumbnail": "community/stickers/0044-128-1.png"
+    },
+    {
+      "id": "0045",
+      "lang": "all",
+      "label": "0045",
+      "image": "community/stickers/0045.png",
+      "thumbnail": "community/stickers/0045-128-2.png"
+    },
+    {
+      "id": "0046",
+      "lang": "all",
+      "label": "0046",
+      "image": "community/stickers/0046.png",
+      "thumbnail": "community/stickers/0046-128-1.png"
+    },
+    {
+      "id": "0047",
+      "lang": "all",
+      "label": "0047",
+      "image": "community/stickers/0047.png",
+      "thumbnail": "community/stickers/0047-128-3.png"
+    },
+    {
+      "id": "0048",
+      "lang": "all",
+      "label": "0048",
+      "image": "community/stickers/0048.png",
+      "thumbnail": "community/stickers/0048-128.png"
+    },
+    {
+      "id": "0049",
+      "lang": "all",
+      "label": "0049",
+      "image": "community/stickers/0049.png",
+      "thumbnail": "community/stickers/0049-128.png"
+    },
+    {
+      "id": "0050",
+      "lang": "all",
+      "label": "0050",
+      "image": "community/stickers/0050.png",
+      "thumbnail": "community/stickers/0050-128.png"
+    },
+    {
+      "id": "0051",
+      "lang": "all",
+      "label": "0051",
+      "image": "community/stickers/0051.png",
+      "thumbnail": "community/stickers/0051-128-3.png"
+    },
+    {
+      "id": "0052",
+      "lang": "all",
+      "label": "0052",
+      "image": "community/stickers/0052.png",
+      "thumbnail": "community/stickers/0052-128.png"
+    },
+    {
+      "id": "0053",
+      "lang": "all",
+      "label": "0053",
+      "image": "community/stickers/0053.png",
+      "thumbnail": "community/stickers/0053-128-1.png"
+    },
+    {
+      "id": "0054",
+      "lang": "all",
+      "label": "0054",
+      "image": "community/stickers/0054.png",
+      "thumbnail": "community/stickers/0054-128.png"
+    },
+    {
+      "id": "0055",
+      "lang": "all",
+      "label": "0055",
+      "image": "community/stickers/0055.png",
+      "thumbnail": "community/stickers/0055-128.png"
+    },
+    {
+      "id": "0056",
+      "lang": "all",
+      "label": "0056",
+      "image": "community/stickers/0056.png",
+      "thumbnail": "community/stickers/0056-128.png"
+    },
+    {
+      "id": "0057",
+      "lang": "all",
+      "label": "0057",
+      "image": "community/stickers/0057.png",
+      "thumbnail": "community/stickers/0057-128.png"
+    },
+    {
+      "id": "0058",
+      "lang": "all",
+      "label": "0058",
+      "image": "community/stickers/0058.png",
+      "thumbnail": "community/stickers/0058-128.png"
+    },
+    {
+      "id": "0059",
+      "lang": "all",
+      "label": "0059",
+      "image": "community/stickers/0059.png",
+      "thumbnail": "community/stickers/0059-128-4.png"
+    },
+    {
+      "id": "0060",
+      "lang": "all",
+      "label": "0060",
+      "image": "community/stickers/0060.png",
+      "thumbnail": "community/stickers/0060-128.png"
+    },
+    {
+      "id": "0061",
+      "lang": "all",
+      "label": "0061",
+      "image": "community/stickers/0061.png",
+      "thumbnail": "community/stickers/0061-128.png"
+    },
+    {
+      "id": "0062",
+      "lang": "all",
+      "label": "0062",
+      "image": "community/stickers/0062.png",
+      "thumbnail": "community/stickers/0062-128-1.png"
+    },
+    {
+      "id": "0063",
+      "lang": "all",
+      "label": "0063",
+      "image": "community/stickers/0063.png",
+      "thumbnail": "community/stickers/0063-128.png"
+    }
+  ]
 }
