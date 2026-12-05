@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="panel" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#202727"/><stop offset="1" stop-color="#0b0f0e"/></linearGradient>
+    <linearGradient id="rim" x2="1" y2="1"><stop stop-color="#75ff4e"/><stop offset=".47" stop-color="#486255"/><stop offset="1" stop-color="#63ff39"/></linearGradient>
+    <linearGradient id="silver" x2=".22" y2="1"><stop stop-color="#e0e4e3"/><stop offset=".55" stop-color="#a5abaa"/><stop offset="1" stop-color="#7f8985"/></linearGradient>
+    <linearGradient id="green" x2=".3" y2="1"><stop stop-color="#a6ff75"/><stop offset="1" stop-color="#56e827"/></linearGradient>
+  </defs>
+  <path d="M18 4h92l14 14v92l-14 14H18L4 110V18Z" fill="url(#panel)" stroke="url(#rim)" stroke-width="2"/>
+  <path d="m5 33 28-28m62 118 28-28" fill="none" stroke="#659c66" stroke-width="1.4" opacity=".65"/>
+  <path d="M33 96v-5c0-15 15-26 31-26s31 11 31 26v5a6 6 0 0 1-6 6H39a6 6 0 0 1-6-6Z" fill="url(#silver)" stroke="#d0d7d2" stroke-width="1.4"/>
+  <path d="M46 44a18 18 0 1 1 36 0 18 18 0 0 1-36 0Z" fill="url(#silver)" stroke="#e0e5e3" stroke-width="1.4"/>
+  <path d="M57 70h14l-7 10Z" fill="url(#green)"/>
+</svg>

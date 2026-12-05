@@ -8232,22 +8232,36 @@ unsigned FullCatalogScreen::colorForStatus(const std::string&s)const{if(s=="Veri
     drawBatteryIndicator(&font_,batteryRight-HEADER_BATTERY_W/2,17,.72f,true);
     if(account){
         const int cx=accountX+HEADER_ACCOUNT_W/2,cy=HEADER_ACCOUNT_Y+HEADER_ACCOUNT_H/2;
-        const bool focus=chromeFocusVisible(FocusZone::Header)&&navigationFocus_.index==3;
-        const unsigned fg=focus||community_.betaLinked()?ACCENT:TEXT;
-        vita2d_draw_fill_circle(cx,cy,20,fg);
-        vita2d_draw_fill_circle(cx,cy,focus?17:18,SURFACE);
-        if(headerAccountTex_){
-            const float sx=36.f/vita2d_texture_get_width(headerAccountTex_);
-            const float sy=36.f/vita2d_texture_get_height(headerAccountTex_);
-            vita2d_draw_texture_scale(headerAccountTex_,cx-18,cy-18,sx,sy);
-            if(focus)drawChromeFocus(FocusZone::Header,3,accountX,HEADER_ACCOUNT_Y,
-                                      HEADER_ACCOUNT_W,HEADER_ACCOUNT_H);
-        }else{
-            vita2d_draw_fill_circle(cx,cy-5,4,fg);
-            vita2d_draw_fill_circle(cx,cy+7,8,fg);
-            vita2d_draw_rectangle(cx-9,cy+9,18,8,SURFACE);
+        const bool focus = chromeFocusVisible(FocusZone::Header) && navigationFocus_.index == 3;
+        const bool linked = community_.betaLinked();
+        const auto chamferedSquare = [cx, cy](int size, int cut, unsigned color) {
+            const int x = cx - size / 2, y = cy - size / 2;
+            vita2d_draw_rectangle(x, y + cut, size, size - 2 * cut, color);
+            for (int row = 0; row < cut; ++row) {
+                const int inset = cut - row;
+                vita2d_draw_rectangle(x + inset, y + row, size - 2 * inset, 1, color);
+                vita2d_draw_rectangle(x + inset, y + size - 1 - row, size - 2 * inset, 1, color);
+            }
+        };
+        if (focus) {
+            chamferedSquare(42, 7, ACCENT);
+            chamferedSquare(38, 6, SURFACE);
         }
-        if(community_.betaLinked())vita2d_draw_fill_circle(cx+14,cy+13,4,ACCENT);
+        if (headerAccountTex_) {
+            constexpr float tileSize = 36.f;
+            const float sx = tileSize / vita2d_texture_get_width(headerAccountTex_);
+            const float sy = tileSize / vita2d_texture_get_height(headerAccountTex_);
+            vita2d_draw_texture_scale(headerAccountTex_, cx - tileSize / 2, cy - tileSize / 2, sx, sy);
+        } else {
+            chamferedSquare(34, 5, SURFACE);
+            vita2d_draw_fill_circle(cx, cy - 5, 4, TEXT);
+            vita2d_draw_fill_circle(cx, cy + 7, 8, TEXT);
+            vita2d_draw_rectangle(cx - 9, cy + 9, 18, 8, SURFACE);
+        }
+        if (linked) {
+            vita2d_draw_fill_circle(cx + 11, cy + 11, 4, BG);
+            vita2d_draw_fill_circle(cx + 11, cy + 11, 3, ACCENT);
+        }
     }
 }
 

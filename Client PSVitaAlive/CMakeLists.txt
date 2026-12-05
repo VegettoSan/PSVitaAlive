@@ -306,11 +306,11 @@ set(VPK_PARAM_SFO "${CMAKE_CURRENT_BINARY_DIR}/${PROJECT_NAME}.vpk_param.sfo")
 set(VPK_OUT "${CMAKE_CURRENT_BINARY_DIR}/${PROJECT_NAME}.vpk.out")
 set(VPK_FILE "${CMAKE_CURRENT_BINARY_DIR}/${PROJECT_NAME}.vpk")
 
-# Bundle the same fallback used by the website, with no runtime download.
+# Bundle the Vita account tile, with no runtime download.
 set(ACCOUNTS_VPK_IMAGE_ARGS)
 set(ACCOUNTS_VPK_IMAGE_DEPENDS)
 if(PSVA_ACCOUNT_BETA_ORIGIN)
-  set(ACCOUNTS_VPK_IMAGE_DEPENDS "${CMAKE_CURRENT_SOURCE_DIR}/../authors/icon/autoricon.png")
+  set(ACCOUNTS_VPK_IMAGE_DEPENDS "${CMAKE_CURRENT_SOURCE_DIR}/assets/ui/account-avatar.png")
   set(ACCOUNTS_VPK_IMAGE_ARGS -a "${ACCOUNTS_VPK_IMAGE_DEPENDS}=ui/account-avatar.png")
 endif()
 

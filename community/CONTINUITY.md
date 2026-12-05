@@ -409,3 +409,8 @@ Integración pública en `3cf49ff889f5ee1bc8c1aa8b408c265180ad100c`, [Pages 4747
 Se comprobó además que Register Options genera un desafío real contra `accounts.vegettosandev.com` y exige verificación de usuario; no se creó una cuenta de prueba ni se escribió contenido. El límite inicial de solicitud de registro es cinco por minuto en conjunto. El token temporal de GitHub Actions sirve solo al despliegue, no al Worker en ejecución, y caduca el 5 de diciembre a las 23:59 de Bogotá. La primera cuenta de moderación deberá ser asignada por el operador a una cuenta real de forma explícita; no se concedió un rol por defecto.
 
 [VitaSDK y publicación 47480363188](https://github.com/VegettoSan/PSVitaAlive/actions/runs/47480363188) aprobaron. [Release público 02.22](https://github.com/VegettoSan/PSVitaAlive/releases/tag/02.22), publicado a las 04:46 UTC: VPK oficial de 10.737.929 bytes; SHA-256 `2d6306f617d10f44d6fb4bc13763515ac893db0a82609968e18b457adc361ccb`, corroborado con artefacto exacto 15915791842, checksum publicado, TITLE_ID `PSVAS1178`, APP_VER `02.22` y rutas canónicas en el ejecutable. No se afirma una prueba física de esta versión.
+
+### Vita account tile polish (2026-12-05)
+
+- Replaced the circular header avatar with a beveled square profile tile styled like the existing category icons. The catalog and app detail share the same tile, controller focus frame and linked indicator; touch, navigation and Accounts behavior remain unchanged.
+- Host UI/asset and controller-navigation checks passed. Verify the unfocused, controller-focused and linked states in the catalog and detail on physical Vita before release. No release publication is part of this change.
