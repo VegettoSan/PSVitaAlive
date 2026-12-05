@@ -35,6 +35,23 @@ inline bool activity(const std::string& body,Activity& out){
     if(mask!=7||!r.take('}')||!r.end())return false;
     parsed.valid=true;out=std::move(parsed);return true;
 }
+inline bool downloadTrialCount(const std::string& body,unsigned& count){
+    comment_detail::Reader r(body);
+    if(!r.take('{'))return false;
+    unsigned mask=0;uint64_t value=0;
+    for(unsigned i=0;i<2;++i){
+        std::string key;unsigned bit=0;
+        if(!r.string(key,24)||!r.take(':'))return false;
+        if(key=="synthetic_test"){bit=1;if(!r.trueValue())return false;}
+        else if(key=="downloads_completed"){bit=2;if(!r.number(value)||value>std::numeric_limits<unsigned>::max())return false;}
+        else return false;
+        if(mask&bit)return false;
+        mask|=bit;
+        if(i==0&&!r.take(','))return false;
+    }
+    if(mask!=3||!r.take('}')||!r.end())return false;
+    count=static_cast<unsigned>(value);return true;
+}
 using RecoveryPack=std::array<std::string,6>;
 inline void clear(RecoveryPack& pack){for(auto& code:pack)clear(code);}
 inline bool recovery(const std::string& body,RecoveryPack& out){

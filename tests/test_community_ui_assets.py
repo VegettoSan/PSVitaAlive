@@ -76,7 +76,7 @@ print("Stage POST refreshes the matching public detail counter without retrying 
 account_tick = src.split("void FullCatalogScreen::tickCommunity(){", 1)[1]
 account_tick = account_tick.split("const int i=selectedIndex();", 1)[0]
 assert "if(communityAccountOnly_)" in account_tick
-assert "community_.tick(\"dragon-ball-tap-battle\",true,false);" in account_tick
+assert "community_.tick(\"dragon-ball-tap-battle\",true,false,trialAllowed);" in account_tick
 assert "!queueProtected_" in account_tick and "closeCommunity();" in account_tick
 assert "currentTimeLabel()" not in src and "app0:ui/account-avatar.png" in src
 print("Central account opens independently and yields to protected downloads")
@@ -184,7 +184,9 @@ assert "SCE_CTRL_SQUARE" not in beta_vote and "std::clamp(communityStars_" in be
 assert 'voting?"COMM_RATING_SENDING":"COMM_RATING_ACTION","X"' in screen
 assert 'communityAverage(row.rating)' in screen and 'communityAverage(communityStars_/2.0)' in screen
 assert 'communityAverage(s.average)+" / 5"' not in screen
-assert 's.halfHistogram[slot]' in screen and "if(filled==1)" in screen
+assert "const unsigned value=s.histogram[4-i];" in screen and "std::to_string(5-i)" in screen
+assert "s.halfHistogram[" not in screen and "if(filled==1)" in screen
+assert 'COMM_RATING_ADJUST=Elige tu valoración' in (root / 'assets/lang/es.lang').read_text(encoding='utf-8')
 assert 'betaRatingRefresh_||(!betaStats_.valid&&!betaDetailStatsAttempted_)' in tick
 assert 'if(requestBetaStats())return;' in tick
 assert ' betaRatingRefresh_=http_==200&&code_==CURLE_OK;' in net
@@ -198,9 +200,16 @@ assert "queueProtected_" not in queue_open and "if(queueVisible_||installProgres
 queue_poll = src.split("void FullCatalogScreen::tickCommunity(){",1)[1].split("void FullCatalogScreen::communityActivate()",1)[0]
 assert "if(communityVisible_&&(queueVisible_||installProgressActive_" in queue_poll
 assert "const bool allowed=selected&&!queueProtected_&&!queueVisible_" in queue_poll
-assert "community_.tick(id,allowed);" in queue_poll
+assert "community_.tick(id,allowed,true,trialAllowed);" in queue_poll
 assert "communityPageRequested_=communityStageStatsRequested_=false;" in queue_poll
 assert "communityCachedAppId_==communityAppId_" in src
 assert "communityCachedBeta_==communityBetaMode_&&(!communityBetaMode_||community_.betaLinked())" in src
 assert "return; // No workers, account actions, composition, writes or pagination during download." in src
 print("Background downloads allow the community pane without giving it network or write access")
+
+assert "const bool trialAllowed=!queueProtected_&&!installProgressActive_" in queue_poll
+assert "(!queueVisible_||queueReport_)" in queue_poll
+assert queue_poll.index("community_.sendBetaDownloadTrial(event)") < queue_poll.index("if(communityAccountOnly_)")
+assert "betaDownloadConfirmed_=betaDownloadReply_" in net
+assert "beta_profile::downloadTrialCount(reply.body,count)" in net
+print("Verified download confirmations update the UI from the POST, outside the protected queue")

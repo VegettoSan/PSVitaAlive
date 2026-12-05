@@ -2,6 +2,7 @@
 #include <atomic>
 #include <array>
 #include <string>
+#include <optional>
 #include <cstdint>
 #include <psp2/kernel/threadmgr.h>
 #include "network/community_stats.hpp"
@@ -13,7 +14,7 @@ class CommunityPreview {
 public:
  CommunityPreview();
  ~CommunityPreview(){shutdown();}
- void tick(const std::string& id,bool allowed,bool loadPublicStats=true);
+ void tick(const std::string& id,bool allowed,bool loadPublicStats=true,bool allowTrial=false);
  void refresh();
  bool sendTest();
  bool requestComments(const std::string& target,bool replies,const std::string& cursor,bool stage=false);
@@ -46,6 +47,11 @@ public:
  bool requestBetaComments(const std::string&,bool,const std::string&,bool keepPage=false);
  bool requestBetaStats();
  bool sendBetaDownloadTrial(const std::string& id);
+ std::optional<unsigned> betaDownloadCount()const{
+  if(!betaLinked())return std::nullopt;
+  if(betaDownloadConfirmed_)return betaDownloadConfirmed_;
+  return betaStats_.valid?std::optional<unsigned>{betaStats_.downloads}:std::nullopt;
+ }
  std::string takeBetaDownloadTrialAck(){std::string id;id.swap(betaDownloadAck_);return id;}
  bool sendBetaComment(const std::string&,const std::string&);
  bool sendBetaRating(int halfTicks);
@@ -82,6 +88,7 @@ private:
  std::string betaSession_,betaSessionReceived_,betaJobToken_,betaJobSecret_,betaPayload_,betaMessage_;
  std::string betaDownloadId_,betaDownloadAck_;
  uint64_t betaDownloadRetryAt_=0;
+ std::optional<unsigned> betaDownloadConfirmed_,betaDownloadReply_;
  unsigned betaSecondsReceived_=0;
  CommunityStats betaStats_;
  bool start(bool sending,bool comments=false,bool stage=false,bool stagePost=false);

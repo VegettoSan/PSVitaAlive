@@ -10843,6 +10843,18 @@ void FullCatalogScreen::closeCommunity(){
 }
 void FullCatalogScreen::tickCommunity(){
     if(betaDownloadTrialEnable_)betaDownloadTrialEnable_(community_.betaLinked());
+    // As soon as the protected transfer/installation yields, submit the
+    // completion in the background, even over the queue's terminal report.
+    // No selection or Ratings visit required; cancellation uses the same UUID.
+    const bool trialAllowed=!queueProtected_&&!installProgressActive_&&!catalogLoading_&&
+        !selfUpdateBusy_.load()&&!isTransitioning()&&(!queueVisible_||queueReport_);
+    if(betaDownloadTrialAck_){
+        const auto acknowledged=community_.takeBetaDownloadTrialAck();
+        if(!acknowledged.empty())betaDownloadTrialAck_(acknowledged);
+    }
+    const std::string event=community_.betaLinked()&&betaDownloadTrialPeek_?betaDownloadTrialPeek_():"";
+    communityDownloadSyncPending_=!event.empty();
+    if(trialAllowed&&communityDownloadSyncPending_&&!community_.busy())community_.sendBetaDownloadTrial(event);
     if(communityAccountOnly_){
         const bool allowed=!queueProtected_&&!queueVisible_&&!installProgressActive_&&
             !catalogLoading_&&!selfUpdateBusy_.load()&&!isTransitioning();
@@ -10850,7 +10862,7 @@ void FullCatalogScreen::tickCommunity(){
             // Transport scope stays the existing isolated beta. Do not fetch
             // app stats or comments while visiting this global account panel.
             const bool wasLinked=community_.betaLinked();
-            community_.tick("dragon-ball-tap-battle",true,false);
+            community_.tick("dragon-ball-tap-battle",true,false,trialAllowed);
             if(wasLinked&&!community_.betaLinked()){
                 communityAccountAutoLink_=communityAccountRefreshProfile_=true;
                 communityAccountChoice_=0;communityAccountConfirmSignOut_=false;
@@ -10879,7 +10891,7 @@ void FullCatalogScreen::tickCommunity(){
     const bool allowed=selected&&!queueProtected_&&!queueVisible_&&!installProgressActive_&&!catalogLoading_&&!selfUpdateBusy_.load()&&!isTransitioning();
     const bool submittingRoot=communityVisible_&&communityBetaMode_&&!communityRatings_&&
         communityReplyRoot_.empty()&&community_.betaCommentSending();
-    community_.tick(id,allowed);
+    community_.tick(id,allowed,true,trialAllowed);
     if(queueProtected_&&communityVisible_){
         // An in-flight read can be cancelled when the queue takes priority.
         // Arm its replacement for the first idle frame, never while downloading.
@@ -10894,17 +10906,6 @@ void FullCatalogScreen::tickCommunity(){
         communityCachedPage_=community_.comments();
         communityCachedAppId_=communityAppId_;communityCachedBeta_=communityBetaMode_;
         communityCachedThisPage_=true;
-    }
-    if(betaDownloadTrialAck_){
-        const auto confirmed=community_.takeBetaDownloadTrialAck();
-        if(!confirmed.empty()){betaDownloadTrialAck_(confirmed);communityStageStatsRequested_=false;}
-    }
-    // Trial traffic is opt-in (Beta Ratings), after the installer/report releases
-    // queue protection, never from the transfer or installer thread.
-    if(allowed&&communityVisible_&&communityBetaMode_&&communityRatings_&&
-       community_.betaLinked()&&!community_.busy()&&betaDownloadTrialPeek_){
-        const auto event=betaDownloadTrialPeek_();
-        if(!event.empty()&&community_.sendBetaDownloadTrial(event))return;
     }
     if(communityVisible_&&communityBetaMode_){
         if(!allowed)return;
@@ -11337,8 +11338,10 @@ void FullCatalogScreen::drawCommunity(){
     text(96,82,400,WHITE,1.30f,communityBetaMode_?::psvitaalive::L("COMM_BETA_TITLE"):communityStageMode_?::psvitaalive::L("COMM_STAGE_LABEL"):communityName_);
     text(96,110,400,DIM,.85f,::psvitaalive::L("COMM_PREVIEW"));
     skin::icon(skin::icons_atlas::icon_download,516,61,28,ACCENT);
-    text(550,82,170,WHITE,1.0f,ok?std::to_string(s.downloads):"—");
-    text(516,110,200,TEXT,.78f,::psvitaalive::L("COMM_DOWNLOADS"));
+    const auto confirmedDownloads=communityBetaMode_?community_.betaDownloadCount():std::optional<unsigned>{};
+    text(550,82,170,WHITE,1.0f,confirmedDownloads?std::to_string(*confirmedDownloads):ok?std::to_string(s.downloads):"—");
+    text(516,110,225,TEXT,.78f,::psvitaalive::L(communityBetaMode_&&communityDownloadSyncPending_?
+        "COMM_DOWNLOAD_SYNC":"COMM_DOWNLOADS"));
     glyph(icon_community_comment,748,61,28,ACCENT);
     text(782,82,150,WHITE,1.0f,ok?std::to_string(s.comments):"—");
     text(748,110,180,TEXT,.78f,::psvitaalive::L("COMM_COMMENTS"));
@@ -11366,19 +11369,17 @@ void FullCatalogScreen::drawCommunity(){
         glyph(icon_community_star,24,192,36,gold);
         text(68,220,205,WHITE,1.24f,avg);
         text(24,249,244,TEXT,.92f,ok?std::to_string(s.votes)+" "+::psvitaalive::L("COMM_VOTES"):"—");
-        const bool half=communityBetaMode_&&ok&&s.halfHistogramKnown;
-        const int rows=half?10:5;
-        for(int i=0;i<rows;++i){
-            const int slot=rows-1-i;
-            const unsigned value=half?s.halfHistogram[slot]:s.histogram[slot];
-            const int y=half?193+i*17:196+i*31;
-            const int baseline=y+(half?12:22),barY=y+(half?3:7),barH=half?9:14;
-            if(!half)glyph(icon_community_star,290,y+3,22,gold);
-            text(312,baseline,36,TEXT,half?.72f:.9f,communityAverage(half?(slot+1)/2.0:slot+1));
-            skin::surface(skin::ui_atlas::ui_progress_track,350,barY,500,barH,SURFACE2);
+        // The five totals already group each half-star with the whole above
+        // it (for example 3.5 and 4); the average and chosen score stay exact.
+        for(int i=0;i<5;++i){
+            const unsigned value=s.histogram[4-i];
+            const int y=196+i*31;
+            glyph(icon_community_star,290,y+3,22,gold);
+            text(318,y+22,28,TEXT,.9f,std::to_string(5-i));
+            skin::surface(skin::ui_atlas::ui_progress_track,350,y+7,500,14,SURFACE2);
             if(ok&&s.votes&&value)
-                skin::surface(skin::ui_atlas::ui_progress_fill,350,barY,std::max(1,static_cast<int>(500.0*value/s.votes)),barH,ACCENT);
-            text(864,baseline,72,TEXT,half?.72f:.9f,ok?std::to_string(value):"—");
+                skin::surface(skin::ui_atlas::ui_progress_fill,350,y+7,std::max(1,static_cast<int>(500.0*value/s.votes)),14,ACCENT);
+            text(864,y+22,72,TEXT,.9f,ok?std::to_string(value):"—");
         }
     }else{
         const auto& page=communityDisplayPage();
@@ -11640,7 +11641,10 @@ skin::surface(skin::ui_atlas::ui_panel,x,y,w,h,PANEL);
             drawMarqueeText(&font_,a.x+40,a.y+25,a.w-48,WHITE,1.0f,value,false,x,y,x+w,y+DETAIL_HEADER_H);
             drawMarqueeText(&font_,a.x+8,a.y+49,a.w-16,TEXT,.78f,label,false,x,y,x+w,y+DETAIL_HEADER_H);
         };
-        card(d,ok?std::to_string(s.downloads):"—",::psvitaalive::L("COMM_DOWNLOADS"),skin::icons_atlas::icon_download,skin::Atlas::Icons,ACCENT);
+        const auto counted=betaDetail?community_.betaDownloadCount():std::optional<unsigned>{};
+        card(d,counted?std::to_string(*counted):ok?std::to_string(s.downloads):"—",
+             ::psvitaalive::L(betaDetail&&communityDownloadSyncPending_?"COMM_DOWNLOAD_SYNC":"COMM_DOWNLOADS"),
+             skin::icons_atlas::icon_download,skin::Atlas::Icons,ACCENT);
         const std::string avg=ok&&s.votes?communityAverage(s.average):"—";
         const std::string votes=ok?std::to_string(s.votes)+" "+::psvitaalive::L("COMM_VOTES"):std::string(::psvitaalive::L("COMM_RATINGS"));
         card(r,avg.c_str(),votes.c_str(),skin::controls_atlas::icon_community_star,skin::Atlas::Controls,RGBA8(0xFF,0xB0,0x20,255));

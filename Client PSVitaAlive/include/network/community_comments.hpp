@@ -64,6 +64,7 @@ public:
     bool end(){ws();return p==s.size();}
     bool take(char c){ws();if(p>=s.size()||s[p]!=c)return false;++p;return true;}
     bool nil(){ws();if(s.substr(p,4)!="null")return false;p+=4;return true;}
+    bool trueValue(){ws();if(s.substr(p,4)!="true")return false;p+=4;return true;}
     bool number(uint64_t& n){
         ws();n=0;size_t a=p;
         while(p<s.size()&&s[p]>='0'&&s[p]<='9'){

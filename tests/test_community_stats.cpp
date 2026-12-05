@@ -17,6 +17,8 @@ int main(){
  assert(!parseCommunityStats(std::string(4097,'x'),"app",s));
  const std::string half=R"({"id":"app","downloads_completed":3,"comments_count":0,"ratings_count":2,"average_rating":0.75,"rating_histogram":[2,0,0,0,0],"rating_histogram_half":[1,1,0,0,0,0,0,0,0,0],"my_rating":0.5})";
  assert(parseCommunityStats(half,"app",s)&&s.halfHistogramKnown&&s.halfHistogram[0]==1&&s.myRatingTicks==1&&s.average==0.75);
+ const std::string grouped=R"({"id":"app","downloads_completed":0,"comments_count":0,"ratings_count":2,"average_rating":3.75,"rating_histogram":[0,0,0,2,0],"rating_histogram_half":[0,0,0,0,0,0,1,1,0,0],"my_rating":3.5})";
+ assert(parseCommunityStats(grouped,"app",s)&&s.histogram[3]==2&&s.average==3.75&&s.myRatingTicks==7);
  assert(parseCommunityStats(R"({"id":"app","downloads_completed":3,"comments_count":0,"ratings_count":0,"average_rating":null,"rating_histogram":[0,0,0,0,0],"rating_histogram_half":[0,0,0,0,0,0,0,0,0,0],"my_rating":null})","app",s)&&s.halfHistogramKnown&&s.myRatingTicks==0);
  assert(!parseCommunityStats(R"({"id":"app","downloads_completed":3,"comments_count":0,"ratings_count":1,"average_rating":3.5,"rating_histogram":[0,0,0,1,0],"rating_histogram_half":[0,0,0,0,0,1,0,0,0,0],"my_rating":3.5})","app",s));
  assert(!parseCommunityStats(R"({"id":"app","downloads_completed":3,"comments_count":0,"ratings_count":1,"average_rating":3.5,"rating_histogram":[0,0,0,1,0],"rating_histogram_half":[0,0,0,0,0,0,1,0,0,0],"my_rating":3.25})","app",s));
