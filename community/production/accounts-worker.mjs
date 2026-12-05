@@ -35,6 +35,22 @@ const downloads=/^apps\/([^/]+)\/download-events$/;
 const writes=/^apps\/([^/]+)\/(comments|rating)$/;
 const edits=/^comments\/([^/]+)(\/report)?$/;
 const audits=/^moderation\/(comments|reports)\/([^/]+)$/;
+async function readAppFacts(db,app){
+ const [value]=await query(db,`SELECT a.id,s.downloads_completed,s.web_download_clicks,s.download_requests,
+  s.update_downloads,s.game_data_downloads,s.installations_completed,s.comments_count,s.updated_at
+  FROM apps a JOIN app_stats s ON s.app_id=a.id WHERE a.id=? AND a.active=1`,app);
+ return value;
+}
+async function mutationReceipt(db,user,app,result,comment){
+ if(!result.ok)return result;
+ // A failed optional read must not turn a committed write into a failed one.
+ try {
+  const value=await readAppFacts(db,app);
+  if(!value)return result;
+  const extra=comment?{comments_count:value.comments_count}:await exactRatingStats(db,user,value);
+  return json({...await result.clone().json(),...extra},result.status);
+ }catch{return result;}
+}
 function readable(request,response){
  if(request.headers.get("Origin")!==STORE)return response;
  // No Access-Control-Allow-Credentials: store-origin reads are anonymous.
@@ -56,7 +72,8 @@ export function buildAccounts({passkeyLibrary,validateSticker=buildStickerValida
   const routes=reads.exec(suffix), write=writes.exec(suffix), download=downloads.exec(suffix), edit=edits.exec(suffix), audit=audits.exec(suffix);
   const targetQuery=/^(?:|\?title_id=[A-Z0-9]{9}(?:&app_id=[A-Za-z0-9][A-Za-z0-9._-]{0,127})?|\?app_id=[A-Za-z0-9][A-Za-z0-9._-]{0,127})$/;
   const safeQuery=path===SITE?targetQuery.test(url.search):
-   routes&&(routes[2]==="comments"||routes[3])||!url.search;
+   routes&&(routes[2]==="comments"||routes[3])||
+   (suffix==="catalog-rankings"&&method==="GET"&&url.search==="?v=2")||!url.search;
   if(!safeQuery)return notFound();
   // Do not check D1 for unknown paths, including every historical trial route.
   if(!asset&&!routes&&!write&&!download&&!edit&&!audit&&
@@ -82,7 +99,7 @@ export function buildAccounts({passkeyLibrary,validateSticker=buildStickerValida
     if(origin&&origin!==ORIGIN&&origin!==STORE)return notFound();
     // This public cache key never includes account state.
     if(request.headers.has("Authorization")||request.headers.has("Cookie"))return notFound();
-    return readable(request,new Response(await catalogRankings(db,query),{headers:{
+    return readable(request,new Response(await catalogRankings(db,query,url.search?2:1),{headers:{
      ...headers,"Cache-Control":"public, max-age=60","Content-Type":"text/plain; charset=utf-8"
     }}));
    }
@@ -97,9 +114,7 @@ export function buildAccounts({passkeyLibrary,validateSticker=buildStickerValida
     const user=remote?null:await identify(request,db);
     if(!user&&(request.headers.has("Authorization")||cookie(request,COOKIE)))return unauthorized();
     if(routes[2]==="stats"){
-     const [value]=await query(db,`SELECT a.id,s.downloads_completed,s.web_download_clicks,s.download_requests,
-      s.update_downloads,s.game_data_downloads,s.installations_completed,s.comments_count,s.updated_at
-      FROM apps a JOIN app_stats s ON s.app_id=a.id WHERE a.id=? AND a.active=1`,pathId(routes[1]));
+     const value=await readAppFacts(db,pathId(routes[1]));
      if(!value)return readable(request,notFound());
      const stats=await exactRatingStats(db,user,value);
      if(!user)delete stats.my_rating;
@@ -151,8 +166,11 @@ export function buildAccounts({passkeyLibrary,validateSticker=buildStickerValida
    if(!await budget(db,"user-"+user.user_id,12))return limitResponse();
    if(write){
     const app=pathId(write[1]);
-    return write[2]==="comments"?await postComment(request,db,user,app,"comment-",stickersOpen?validateSticker:null):
+    const comment=write[2]==="comments";
+    const result=comment?await postComment(request,db,user,app,"comment-",stickersOpen?validateSticker:null):
      await rating(request,db,user,app,true);
+    return user.kind==="vita"&&request.headers.get("X-PSVA-Mutation-Stats")==="1"?
+     await mutationReceipt(db,user,app,result,comment):result;
    }
    return edit[2]?await report(request,db,user,pathId(edit[1])):await editComment(request,db,user,pathId(edit[1]));
   }catch(e){

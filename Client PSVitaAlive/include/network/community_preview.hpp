@@ -16,7 +16,7 @@ class CommunityPreview {
 public:
  CommunityPreview();
  ~CommunityPreview(){shutdown();}
- void tick(const std::string& id,bool allowed,bool loadPublicStats=true,bool allowTrial=false,bool allowCatalogRanking=false,bool allowPassiveComments=false);
+ void tick(const std::string& id,bool allowed,bool loadPublicStats=true,bool allowTrial=false,bool allowCatalogRanking=false,bool allowPassiveComments=false,bool anonymousRatings=false);
  void refresh();
  bool sendTest();
  bool requestComments(const std::string& target,bool replies,const std::string& cursor,bool stage=false,bool keepPage=false,bool retry=false);
@@ -71,6 +71,11 @@ public:
  bool takeBetaCommentCheck(std::string_view app,std::string_view parent);
  bool takeBetaPosted(){bool result=betaPosted_;betaPosted_=false;return result;}
  void clearComments();
+ void restoreComments(CommunityPage page){ clearComments(); commentPage_=std::move(page); }
+ bool takeReplyPosted(){const bool posted=betaReplyPosted_;betaReplyPosted_=false;return posted;}
+ bool commentCountConfirmed()const{return betaCommentCountConfirmed_;}
+ bool hasCatalogSummary()const{return rankingSummary_;}
+ CommunityStats detailStatsFor(const std::string&)const;
  bool commentRetryPending()const{return commentReadRetry_.pending();}
  void retryCommentRead(uint64_t now,bool authenticated);
  const CommunityPage& comments()const{return commentPage_;}
@@ -105,6 +110,8 @@ private:
  bool betaRecoveryVisible_=false,betaRecoveryReceivedValid_=false;
  beta_profile::RecoveryPack betaRecoveryCodes_{},betaRecoveryReceived_{};
  beta_profile::Activity betaActivity_{},betaActivityReceived_{};
+ bool betaReplyPosted_=false,betaCommentCountConfirmed_=false;
+ std::optional<unsigned> betaCommentCountReply_;
  bool betaBeginPending_=false,betaPosted_=false,betaCommentRefresh_=false;
  bool betaCommentCheckPending_=false,betaCommentChecking_=false;
  std::string betaPostedApp_,betaPostedParent_;
@@ -124,6 +131,7 @@ private:
  CommunityCatalogFactsCache catalogFacts_;
  uint64_t catalogFactsNow_=0;
  bool catalogRanking_=false;
+ bool rankingSummary_=false,rankingReceivedSummary_=false;
  bool rankingReady_=false,rankingFailed_=false,rankingReceivedValid_=false;
  uint64_t rankingRetryAt_=0;
  unsigned rankingAttempts_=0;

@@ -29,6 +29,7 @@ bool parseCommunityStats(const std::string& s,const std::string& id,CommunitySta
   if(k=="id"){if(!str(got))return false;}
   else if(k=="rating_histogram"){if(!arrayCounts(t.histogram))return false;}
   else if(k=="rating_histogram_half"){if(!arrayCounts(t.halfHistogram))return false;t.halfHistogramKnown=true;}
+  else if(k=="score"){double v;if(!num(v)||v<0.5||v>5||!whole(v*2))return false;}
   else if(k=="my_rating"){
    if(s.compare(p,4,"null")==0)p+=4;
    else{double v;if(!num(v)||v<0.5||v>5||!whole(v*2))return false;t.myRatingTicks=static_cast<unsigned>(v*2);}

@@ -688,6 +688,7 @@ private:
         int top=0,height=0;
     };
     std::array<CommentCard,::psvitaalive::CommunityPageSize> communityCards_{};
+    ::psvitaalive::CommunityPage communityRootPage_{};
     std::string communityReplyRoot_,communityCursor_,communityRootCursor_;
     std::vector<std::string> communityPreviousPages_,communityRootPreviousPages_;
     std::string communityRootAuthor_,communityRootSnippet_;

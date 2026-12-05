@@ -1,25 +1,29 @@
-// Sparse snapshot: unranked apps consume no bandwidth. No IDs for users,
-// no comments, no per-user vote, and no mutation of download counters.
+// Sparse public aggregates only. No user IDs, comment bodies, or per-user votes.
+// Format 1 is kept byte-compatible for released clients.
 const MAX_ROWS=4096,MAX_BYTES=384*1024;
-export async function catalogRankings(db,query){
+export async function catalogRankings(db,query,version=1){
+ const withComments=version===2;
+ const commentColumn=withComments?",s.comments_count AS comments":"";
+ const predicate=withComments?"(s.downloads_completed>0 OR v.votes>0 OR s.comments_count>0)":
+  "a.title_id NOT LIKE 'catalog:%' AND (s.downloads_completed>0 OR v.votes>0)";
  const rows=await query(db,`WITH vote AS (
   SELECT r.app_id, COUNT(*) AS votes, SUM(COALESCE(h.ticks,r.score*2)) AS ticks
   FROM ratings r JOIN users u ON u.id=r.user_id AND u.status='active'
   LEFT JOIN beta_exact_ratings h ON h.app_id=r.app_id AND h.user_id=r.user_id
   GROUP BY r.app_id)
-  SELECT a.id,COALESCE(v.votes,0) AS votes,COALESCE(v.ticks,0) AS ticks,s.downloads_completed AS downloads
+  SELECT a.id,COALESCE(v.votes,0) AS votes,COALESCE(v.ticks,0) AS ticks,s.downloads_completed AS downloads${commentColumn}
   FROM apps a JOIN app_stats s ON s.app_id=a.id
   LEFT JOIN vote v ON v.app_id=a.id
-  WHERE a.active=1 AND a.title_id NOT LIKE 'catalog:%' AND (s.downloads_completed>0 OR v.votes>0)
+  WHERE a.active=1 AND ${predicate}
   ORDER BY a.id LIMIT ${MAX_ROWS+1}`);
  if(rows.length>MAX_ROWS)throw Error("Catalog ranking too large");
- let body="PSVA-RANKINGS-1\n";
+ let body=withComments?"PSVA-RANKINGS-2\n":"PSVA-RANKINGS-1\n";
  for(const row of rows){
   if(!/^[A-Za-z0-9][A-Za-z0-9._-]{0,127}$/.test(row.id)||
-     ![row.votes,row.ticks,row.downloads].every(n=>Number.isSafeInteger(n)&&n>=0&&n<=0xffffffff)||
+     ![row.votes,row.ticks,row.downloads,...(withComments?[row.comments]:[])].every(n=>Number.isSafeInteger(n)&&n>=0&&n<=0xffffffff)||
      row.ticks<row.votes||row.ticks>10*row.votes)throw Error("Invalid catalog ranking");
   const score=row.votes?Math.round(50*row.ticks/row.votes):0;
-  body+=`${row.id}\t${score}\t${row.votes}\t${row.downloads}\n`;
+  body+=`${row.id}\t${score}\t${row.votes}\t${row.downloads}${withComments?`\t${row.comments}`:""}\n`;
   if(body.length>MAX_BYTES)throw Error("Catalog ranking too large");
  }
  return body;

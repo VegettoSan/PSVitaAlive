@@ -15,9 +15,11 @@ function fixture(){
  sqlite.exec(`INSERT INTO apps(id,title_id,active,catalog_revision) VALUES('first-app','FIRSTAPP1',1,'unit-test'),
   ('second-app','SECNDAPP2',1,'unit-test'),('inactive-app','INACTAPP3',0,'unit-test');
   INSERT INTO app_stats(app_id) SELECT id FROM apps;`);
- let readCount=0;
+ let readCount=0,failFacts=false;
  const db={prepare(text){return {bind(...args){return {async all(){
-  readCount++; return {success:true,results:sqlite.prepare(text).all(...args)};
+  readCount++;
+  if(failFacts&&text.includes('SELECT a.id,s.downloads_completed'))throw Error('Receipt facts unavailable');
+  return {success:true,results:sqlite.prepare(text).all(...args)};
  }}}}},async batch(items){
   sqlite.exec("BEGIN");
   try{const data=[];for(const i of items)data.push(await i.all());sqlite.exec("COMMIT");return data;}
@@ -57,7 +59,7 @@ function fixture(){
   const exchange=await call("device/exchange","POST",{device_code:pair.device_code});assert.equal(exchange.status,201);
   return await exchange.json();
  }
- return {sqlite,req,env,call,browser,short,register,link,readCount:()=>readCount};
+ return {sqlite,req,env,call,browser,short,register,link,readCount:()=>readCount,failFacts:()=>{failFacts=true;}};
 }
 
 test("production config and origin fail closed before querying D1; there are no trial routes",async()=>{
@@ -302,5 +304,74 @@ test("Vita, PSP, PS1 and homebrew preserve independent feedback for the same slu
   }
   assert.equal((await t.call("apps/psp.first-app/download-events","POST",{event_id:crypto.randomUUID()},auth,open)).status,404);
   assert.doesNotMatch(await (await t.call("catalog-rankings","GET",undefined,{},open)).text(),/ps1\.first-app/);
+ }finally{t.sqlite.close();}
+});
+
+test("version 2 summary covers all catalog kinds and comment-only entries without changing v1",async()=>{
+ const t=fixture();
+ try{
+  t.sqlite.exec(`INSERT INTO apps(id,title_id,catalog_revision) VALUES
+   ('psp.first-app','catalog:psp.first-app','test'),('ps1.first-app','catalog:ps1.first-app','test');
+   INSERT INTO app_stats(app_id) SELECT id FROM apps WHERE title_id LIKE 'catalog:%';
+   UPDATE app_stats SET downloads_completed=2 WHERE app_id='first-app';
+   UPDATE app_stats SET comments_count=99 WHERE app_id='inactive-app';`);
+  const cookie=await t.register(),link=await t.link(cookie);
+  const auth={Authorization:"Bearer "+link.session_token};
+  const open={...t.env,ACCOUNTS_WRITES_OPEN:"true"};
+  const v2="catalog-rankings?v=2";
+  assert.equal((await t.call(v2,"GET",undefined,auth)).status,404);
+  assert.equal((await t.call(v2,"GET",undefined,{Cookie:cookie})).status,404);
+  assert.equal((await t.call(v2+"&v=2","GET")).status,404);
+  assert.equal((await t.call("catalog-rankings?v=3","GET")).status,404);
+  assert.equal((await t.call("apps/ps1.first-app/rating","PUT",{score:4.5},auth,open)).status,200);
+  assert.equal((await t.call("apps/psp.first-app/comments","POST",{
+   body:"PSP comment",parent_id:null,request_id:crypto.randomUUID()},auth,open)).status,201);
+  assert.equal(await (await t.call("catalog-rankings","GET")).text(),"PSVA-RANKINGS-1\nfirst-app\t0\t0\t2\n");
+  const summary=await t.call(v2,"GET",undefined,{Origin:"https://vegettosan.github.io"});
+  assert.equal(summary.headers.get("Access-Control-Allow-Origin"),"https://vegettosan.github.io");
+  assert.equal(summary.headers.get("Cache-Control"),"public, max-age=60");
+  assert.equal(await summary.text(),
+   "PSVA-RANKINGS-2\nfirst-app\t0\t0\t2\t0\nps1.first-app\t450\t1\t0\t0\npsp.first-app\t0\t0\t0\t1\n");
+ }finally{t.sqlite.close();}
+});
+
+test("native comment and rating receipts expose confirmed totals only when opted in",async()=>{
+ const t=fixture();
+ try{
+  const cookie=await t.register(),link=await t.link(cookie);
+  const auth={Authorization:"Bearer "+link.session_token};
+  const opted={...auth,"X-PSVA-Mutation-Stats":"1"};
+  const open={...t.env,ACCOUNTS_WRITES_OPEN:"true"};
+  const path="apps/first-app/", post=(body,parent_id=null)=>({body,parent_id,request_id:crypto.randomUUID()});
+  const old=await (await t.call(path+"comments","POST",post("Legacy comment"),auth,open)).json();
+  assert.deepEqual(Object.keys(old).sort(),["created","id"]);
+  const payload=post("Native comment");
+  const create=await t.call(path+"comments","POST",payload,opted,open);
+  assert.equal(create.status,201);
+  const {id,comments_count}=await create.json();
+  assert.equal(comments_count,2);
+  const reply=await t.call(path+"comments","POST",post("Native reply",id),opted,open);
+  assert.equal(reply.status,201);
+  const canonical=await (await t.call(path+"stats","GET",undefined,auth,open)).json();
+  assert.equal((await reply.json()).comments_count,canonical.comments_count);
+  const retry=await t.call(path+"comments","POST",payload,opted,open);
+  assert.equal(retry.status,200);
+  assert.deepEqual(await retry.json(),{id,created:false,comments_count:canonical.comments_count});
+  const vote=await t.call(path+"rating","PUT",{score:4.5},opted,open);
+  assert.equal(vote.status,200);
+  assert.equal(vote.headers.get("Cache-Control"),"no-store");
+  const voted=await vote.json();
+  const {score,...receiptStats}=voted;
+  assert.equal(score,4.5);
+  assert.deepEqual(receiptStats,await (await t.call(path+"stats","GET",undefined,auth,open)).json());
+  assert.deepEqual([voted.my_rating,voted.average_rating,voted.ratings_count],[4.5,4.5,1]);
+  assert.deepEqual(await (await t.call(path+"rating","PUT",{score:5},auth,open)).json(),{score:5});
+  t.failFacts();
+  const fallback=await t.call(path+"rating","PUT",{score:3},opted,open);
+  assert.equal(fallback.status,200);
+  assert.deepEqual(await fallback.json(),{score:3});
+  const fallbackComment=await t.call(path+"comments","POST",post("Saved despite optional facts read"),opted,open);
+  assert.equal(fallbackComment.status,201);
+  assert.deepEqual(Object.keys(await fallbackComment.json()).sort(),["created","id"]);
  }finally{t.sqlite.close();}
 });

@@ -1,6 +1,7 @@
 #include "ui/community_catalog_identity.hpp"
 #include "network/community_stage.hpp"
 #include "network/community_stats.hpp"
+#include "network/community_beta_profile.hpp"
 #include "network/community_comments.hpp"
 #include "network/community_stage.hpp"
 #include "network/community_sticker_manifest.hpp"
@@ -29,6 +30,25 @@ int main(){
  assert(!parseCatalogRankings("PSVA-RANKINGS-1\nabc\t450\t1\t0\nabc\t400\t2\t0\n",rankings));
  assert(ui::catalogRankCompare(ui::CatalogOrder::Rated,rankingRow(rankings,"abc"),rankingRow(rankings,"other"))>0);
  assert(ui::catalogRankCompare(ui::CatalogOrder::Downloads,rankingRow(rankings,"abc"),rankingRow(rankings,"other"))<0);
+ {
+  CatalogRankings aggregate;
+  bool v2=false;
+  assert(parseCatalogRankings("PSVA-RANKINGS-2\npsvita.game\t0\t0\t0\t2\npsp.game\t483\t3\t1\t7\n",aggregate,&v2));
+  assert(v2&&aggregate.size()==2&&rankingRow(aggregate,"psvita.game").comments==2);
+  assert(rankingRow(aggregate,"psp.game").score==483);
+  assert(!parseCatalogRankings("PSVA-RANKINGS-2\nabc\t0\t0\t0\t0\n",aggregate,&v2));
+  assert(!parseCatalogRankings("PSVA-RANKINGS-2\nabc\t450\t2\t0\n",aggregate,&v2));
+  assert(v2&&aggregate.size()==2); // a malformed feed never replaces local data
+  assert(parseCatalogRankings("PSVA-RANKINGS-1\nabc\t450\t2\t0\n",aggregate,&v2)&&!v2);
+  unsigned count=0;
+  assert(beta_profile::commentReceiptCount(R"({"id":"comment-abc","created":false,"comments_count":6})",count)&&count==6);
+  assert(!beta_profile::commentReceiptCount(R"({"id":"comment-abc","created":true})",count));
+  assert(!beta_profile::commentReceiptCount(R"({"id":"comment-abc","created":true,"comments_count":4294967296})",count));
+  CommunityStats accepted;
+  const std::string receipt=R"({"score":4.5,"id":"psp.game","downloads_completed":1,"comments_count":7,"ratings_count":3,"average_rating":4.83,"rating_histogram":[0,0,0,0,3],"rating_histogram_half":[0,0,0,0,0,0,0,0,1,2],"my_rating":4.5})";
+  assert(parseCommunityStats(receipt,"psp.game",accepted)&&accepted.myRatingTicks==9&&accepted.votes==3&&accepted.comments==7);
+  assert(!parseCommunityStats(receipt,"psvita.game",accepted));
+ }
  using ui::CatalogOrder;
  assert(ui::catalogRankIncludes(CatalogOrder::Rated,{450,1,0}));
  assert(!ui::catalogRankIncludes(CatalogOrder::Rated,{0,0,8}));

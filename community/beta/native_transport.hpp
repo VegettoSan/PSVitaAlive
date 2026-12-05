@@ -182,6 +182,12 @@ public:
             auto* next=curl_slist_append(list,"X-PSVA-Comment-Rating: 3");
             if(!next){done();return false;} list=next;
         }
+#ifdef PSVA_COMMUNITY_RELEASE_CANDIDATE
+        if(op==Route::postComment||op==Route::vote){
+            auto* next=curl_slist_append(list,"X-PSVA-Mutation-Stats: 1");
+            if(!next){done();return false;} list=next;
+        }
+#endif
         if(dest.body){
             auto* next=curl_slist_append(list,"Content-Type: application/json");
             if(!next){done();return false;} list=next;

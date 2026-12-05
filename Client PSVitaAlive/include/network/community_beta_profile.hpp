@@ -53,6 +53,24 @@ inline bool downloadTrialCount(const std::string& body,unsigned& count,bool cand
     if(mask!=(candidate?2u:3u)||!r.take('}')||!r.end())return false;
     count=static_cast<unsigned>(value);return true;
 }
+inline bool commentReceiptCount(const std::string& body,unsigned& count){
+    comment_detail::Reader r(body);
+    if(!r.take('{'))return false;
+    unsigned mask=0;uint64_t value=0;
+    for(unsigned i=0;i<3;++i){
+        std::string key,id;unsigned bit=0;
+        if(!r.string(key,24)||!r.take(':'))return false;
+        if(key=="id"){bit=1;if(!r.string(id,128)||id.empty())return false;}
+        else if(key=="created"){bit=2;if(!r.trueValue()&&!r.falseValue())return false;}
+        else if(key=="comments_count"){bit=4;if(!r.number(value)||value>UINT32_MAX)return false;}
+        else return false;
+        if(mask&bit)return false;
+        mask|=bit;
+        if(i<2&&!r.take(','))return false;
+    }
+    if(mask!=7||!r.take('}')||!r.end())return false;
+    count=static_cast<unsigned>(value);return true;
+}
 using RecoveryPack=std::array<std::string,6>;
 inline void clear(RecoveryPack& pack){for(auto& code:pack)clear(code);}
 inline bool recovery(const std::string& body,RecoveryPack& out){

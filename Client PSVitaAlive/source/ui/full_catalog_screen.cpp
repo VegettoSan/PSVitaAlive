@@ -11096,7 +11096,7 @@ void FullCatalogScreen::resetCommunityComments(){
     communityPageRequested_=false;communityStageStatsRequested_=false;
     communityReplyRoot_.clear();communityCursor_.clear();communityRootCursor_.clear();
     communityPreviousPages_.clear();communityRootPreviousPages_.clear();
-    communityRootAuthor_.clear();communityRootSnippet_.clear();
+    communityRootAuthor_.clear();communityRootSnippet_.clear();communityRootPage_={};
     communityRow_=communityScroll_=communityRootRow_=communityRootScroll_=0;
     communityRenderScroll_=0;communityFrameUs_=0;communityRenderedRow_=-1;
     communityCards_={};communityCardsCount_=0;communityCardsHeight_=0;communityCardsScale_=0;
@@ -11224,6 +11224,7 @@ void FullCatalogScreen::activateCommunityComment(){
     communityRootAuthor_=row.author;
     const auto firstVisible=row.body.find_first_not_of(" \n\r\t");
     communityRootSnippet_=firstVisible==std::string::npos?std::string{}:row.body.substr(firstVisible,row.body.find('\n',firstVisible)-firstVisible);
+    communityRootPage_=page;
     communityRootCursor_=communityCursor_;communityRootRow_=communityRow_;communityRootScroll_=communityScroll_;
     communityRootPreviousPages_=std::move(communityPreviousPages_);communityPreviousPages_.clear();
     reloadCommunityPage("");
@@ -11421,12 +11422,14 @@ void FullCatalogScreen::tickCommunity(){
         community_.betaCommentSending();
     const bool rankingWanted=isRankOrder(pendingCatalogOrder_);
     const bool snapshotAllowed=CommunityPreview::accountBetaAvailable()&&receiptAllowed&&!queueVisible_&&
-        state_.catalog==CatalogType::Homebrew&&state_.mode==UiMode::FULL_CATALOG;
-    const bool snapshotIdle=snapshotAllowed&&chromeNavigationAvailable()&&
+        (state_.mode==UiMode::FULL_CATALOG||state_.mode==UiMode::SPLIT_DETAIL);
+    const bool snapshotIdle=snapshotAllowed&&state_.mode==UiMode::FULL_CATALOG&&chromeNavigationAvailable()&&
         !touchDown_&&!verticalNavHeld_&&catalogSwitchCooldownFrames_==0;
     const bool canReadQueue=selected&&communityVisible_&&
         !communityDraftPreview_&&canReadCommentsDuringDownload();
-    community_.tick(id,allowed,true,receiptAllowed||queuedReceiptAllowed,snapshotAllowed,canReadQueue);
+    const bool anonymousRatings=communityVisible_&&communityRatings_&&
+        !(communityBetaMode_&&community_.betaLinked());
+    community_.tick(id,allowed,true,receiptAllowed||queuedReceiptAllowed,snapshotAllowed,canReadQueue,anonymousRatings);
     if(rankingWanted&&!snapshotAllowed&&
        (state_.catalog!=CatalogType::Homebrew||state_.mode!=UiMode::FULL_CATALOG)){
         pendingCatalogOrder_=CatalogOrder::Default;catalogRankingRequested_=false;
@@ -11477,15 +11480,23 @@ void FullCatalogScreen::tickCommunity(){
         if(submittingComment&&community_.betaMessage()=="COMM_COMMENT_PUBLISHED"){
             if(communityReplyRoot_.empty()){communityRow_=communityScroll_=0;communityRenderScroll_=0;}
             // Refresh the detail count once after the confirmed local post.
-            communityStageStatsRequested_=community_.requestBetaStats();
+            if(!community_.commentCountConfirmed())
+                communityStageStatsRequested_=community_.requestBetaStats();
         }
         if(community_.takeBetaPosted()&&community_.betaMessage()=="COMM_COMMENT_REFRESH"){
             clearCommunityDraft();
+            if(community_.takeReplyPosted()&&!communityReplyRoot_.empty()){
+                for(unsigned j=0;j<communityRootPage_.size;++j){
+                    auto& root=communityRootPage_.items[j];
+                    if(root.id==communityReplyRoot_&&root.replies<UINT32_MAX){++root.replies;break;}
+                }
+            }
             communityCursor_.clear();communityPreviousPages_.clear();
             communityPageRequested_=false;
         }
         // Only reconcile with a fresh GET. The draft remains available and the POST is never replayed.
         if(community_.takeBetaCommentCheck(communityAppId_,communityReplyRoot_)){
+            if(!communityReplyRoot_.empty())communityRootPage_={};
             communityCursor_.clear();communityPreviousPages_.clear();
             communityPageRequested_=false;
         }
@@ -11498,7 +11509,7 @@ void FullCatalogScreen::tickCommunity(){
         // Keep the current view but never pass a cursor across that boundary.
         reloadCommunityPage("");
         communityPreviousPages_.clear();
-        communityRootCursor_.clear();communityRootPreviousPages_.clear();
+        communityRootCursor_.clear();communityRootPreviousPages_.clear();communityRootPage_={};
         communityRootRow_=communityRootScroll_=0;
         if(!authenticated){
             clearCommunityDraft();
@@ -11565,7 +11576,13 @@ void FullCatalogScreen::handleCommunityInput(uint32_t pressed){
             clearCommunityDraft();
             communityReplyRoot_.clear();communityRootAuthor_.clear();communityRootSnippet_.clear();
             communityPreviousPages_=std::move(communityRootPreviousPages_);
-            reloadCommunityPage(communityRootCursor_);communityRow_=communityRootRow_;
+            reloadCommunityPage(communityRootCursor_);
+            if(communityRootPage_.valid){
+                community_.restoreComments(std::move(communityRootPage_));
+                communityPageRequested_=true;
+            }
+            communityRootPage_={};
+            communityRow_=communityRootRow_;
             communityScroll_=communityRootScroll_;communityRenderScroll_=static_cast<float>(communityRootScroll_);
         }else{closeCommunity();beginPanelReveal();}
         return;
@@ -11768,6 +11785,7 @@ void FullCatalogScreen::drawCommunity(){
     const auto& signedInStats=community_.betaStatsFor(communityAppId_);
     const auto& s=communityBetaMode_&&community_.betaLinked()&&signedInStats.valid?signedInStats:community_.stats();
     const bool ok=s.valid&&community_.id()==communityAppId_;
+    const auto summary=community_.detailStatsFor(communityAppId_);
     const unsigned gold=RGBA8(0xFF,0xB0,0x20,255);
     using namespace skin::controls_atlas;
     auto text=[&](int x,int y,int w,unsigned color,float scale,const std::string& value){drawMarqueeText(&font_,x,y,w,color,scale,value,false);};
@@ -12013,11 +12031,11 @@ void FullCatalogScreen::drawCommunity(){
     if(state_.catalog==CatalogType::Homebrew){
         skin::icon(skin::icons_atlas::icon_download,516,77,23,ACCENT);
         const auto completed=community_.betaDownloadCountFor(communityAppId_);
-        text(550,95,170,WHITE,1.0f,completed?std::to_string(*completed):ok?std::to_string(s.downloads):"—");
+        text(550,95,170,WHITE,1.0f,completed?std::to_string(*completed):summary.valid?std::to_string(summary.downloads):"—");
         text(516,119,225,TEXT,.78f,::psvitaalive::L("COMM_DOWNLOADS"));
     }
     glyph(icon_community_comment,748,77,23,ACCENT);
-    text(782,95,150,WHITE,1.0f,ok?std::to_string(s.comments):"—");
+    text(782,95,150,WHITE,1.0f,summary.valid?std::to_string(summary.comments):"—");
     text(748,119,180,TEXT,.78f,::psvitaalive::L("COMM_COMMENTS"));
     if(communityRatings_){
         const std::string avg=ok&&s.votes?communityAverage(s.average):"—";
@@ -12306,9 +12324,7 @@ skin::surface(skin::ui_atlas::ui_panel,x,y,w,h,PANEL);
     const auto communityKey=communityCatalogKey(state_.catalog,it.id);
     if(!communityKey.empty()){
         const auto d=DetailExpandedLayout::downloads(x,y,w),r=DetailExpandedLayout::ratings(x,y,w),c=DetailExpandedLayout::comments(x,y,w);
-        // Never reuse a signed-in result for a different application.
-        const auto& accountStats=community_.betaStatsFor(communityKey);
-        const auto& s=community_.betaLinked()&&accountStats.valid?accountStats:community_.stats();
+        const auto s=community_.detailStatsFor(communityKey);
         const bool ok=community_.id()==communityKey&&s.valid;
         auto card=[&](DetailGalleryRect a,const std::string& value,const char* label,const skin::Sprite& sprite,skin::Atlas atlas,unsigned color){
             skin::surface(skin::ui_atlas::ui_button_secondary,a.x,a.y,a.w,a.h,SURFACE2);

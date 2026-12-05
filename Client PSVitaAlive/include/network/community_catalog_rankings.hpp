@@ -6,7 +6,7 @@
 #include <utility>
 namespace psvitaalive {
 inline constexpr std::size_t CatalogRankingsBytes=384*1024;
-struct CatalogRankRow { unsigned score=0,votes=0,downloads=0; };
+struct CatalogRankRow { unsigned score=0,votes=0,downloads=0,comments=0; bool commentsConfirmed=false; };
 using CatalogRankings=std::map<std::string,CatalogRankRow,std::less<>>;
 inline bool catalogRankingId(std::string_view id){
  if(id.empty()||id.size()>128)return false;
@@ -15,8 +15,10 @@ inline bool catalogRankingId(std::string_view id){
  for(char c:id)if(!alnum(c)&&c!='.'&&c!='_'&&c!='-')return false;
  return true;
 }
-inline bool parseCatalogRankings(std::string_view body,CatalogRankings& out){
- constexpr std::string_view header="PSVA-RANKINGS-1\n";
+inline bool parseCatalogRankings(std::string_view body,CatalogRankings& out,bool* summary=nullptr){
+ constexpr std::string_view v2="PSVA-RANKINGS-2\n";
+ const bool isV2=body.substr(0,v2.size())==v2;
+ const std::string_view header=isV2?v2:"PSVA-RANKINGS-1\n";
  if(body.size()>CatalogRankingsBytes||body.substr(0,header.size())!=header)return false;
  body.remove_prefix(header.size());
  const auto number=[](std::string_view s,unsigned& n){
@@ -33,11 +35,12 @@ inline bool parseCatalogRankings(std::string_view body,CatalogRankings& out){
   auto line=body.substr(0,end);body.remove_prefix(end+1);
   const auto field=[&line](){const auto cut=line.find('\t');if(cut==line.npos)return std::string_view{};auto f=line.substr(0,cut);line.remove_prefix(cut+1);return f;};
   auto id=field(),score=field(),votes=field();CatalogRankRow row;
-  if(!catalogRankingId(id)||!number(score,row.score)||!number(votes,row.votes)||!number(line,row.downloads)||
-     (row.votes?(row.score<50||row.score>500):row.score!=0)||(!row.votes&&!row.downloads))return false;
+  const auto downloads=isV2?field():line;
+  if(!catalogRankingId(id)||!number(score,row.score)||!number(votes,row.votes)||!number(downloads,row.downloads)||(isV2&&!number(line,row.comments))||
+     (row.votes?(row.score<50||row.score>500):row.score!=0)||(!row.votes&&!row.downloads&&!row.comments))return false;
   if(!parsed.emplace(std::string(id),row).second)return false;
  }
- out=std::move(parsed);return true;
+ out=std::move(parsed);if(summary)*summary=isV2;return true;
 }
 inline CatalogRankRow rankingRow(const CatalogRankings& data,std::string_view id){
  const auto it=data.find(id);return it!=data.end()?it->second:CatalogRankRow{};

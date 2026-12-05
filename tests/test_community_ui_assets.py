@@ -76,11 +76,12 @@ tick = net.split("void CommunityPreview::tick(", 1)[1].split("void CommunityPrev
 reconcile = tick.index("if(stagePost_&&active_==wanted_)")
 assert tick.index("else if(active_==wanted_&&!sending_&&!fetchingComments_&&!stage_)") < reconcile
 assert "attempted_=false;due_=now;" in tick[reconcile:tick.index("stagePost_=false;", reconcile)]
-scheduler = tick[tick.index("if(loadPublicStats&&allowed&&!wanted_.empty()", reconcile):]
+scheduler = tick[tick.index("if((legacyDetail||anonymousRatings)&&allowed&&!wanted_.empty()", reconcile):]
 assert "&&thread_<0&&now>=due_" in scheduler and "start(false)" in scheduler
 assert "start(true)" not in scheduler and "submitStage" not in scheduler
-assert 'const auto& accountStats=community_.betaStatsFor(communityKey);' in src
-assert 'const auto& s=community_.betaLinked()&&accountStats.valid?accountStats:community_.stats();' in src
+assert "const auto s=community_.detailStatsFor(communityKey);" in src
+assert "CommunityStats CommunityPreview::detailStatsFor" in net
+assert "loadPublicStats&&!rankingSummary_" in tick
 print("Stage POST refreshes the matching public detail counter without retrying writes")
 
 
@@ -226,9 +227,9 @@ assert 'communityAverage(s.average)+" / 5"' not in screen
 assert "const unsigned value=s.histogram[4-i];" in screen and "std::to_string(5-i)" in screen
 assert "s.halfHistogram[" not in screen and "if(filled==1)" in screen
 assert 'COMM_RATING_ADJUST=Elige tu valoración' in (root / 'assets/lang/es.lang').read_text(encoding='utf-8')
-assert 'betaRatingRefresh_||((betaStatsId_!=wanted_||!betaStats_.valid)&&!betaDetailStatsAttempted_)' in tick
+assert 'betaRatingRefresh_||(loadPublicStats&&!rankingSummary_&&((betaStatsId_!=wanted_||!betaStats_.valid)&&!betaDetailStatsAttempted_)' in tick
 assert 'if(requestBetaStats())return;' in tick
-assert ' betaRatingRefresh_=http_==200&&code_==CURLE_OK;' in net
+assert ' betaRatingRefresh_=http_==200&&code_==CURLE_OK&&!received_.valid;' in net
 assert 'betaMessage_="COMM_RATING_SENDING";' in net
 print("Private Vita ratings submit with Cross, use half-stars and refresh the matching detail")
 
@@ -239,7 +240,7 @@ assert "queueProtected_" not in queue_open and "if(queueVisible_||installProgres
 queue_poll = src.split("void FullCatalogScreen::tickCommunity(){",1)[1].split("void FullCatalogScreen::handleCommunityInput",1)[0]
 assert "if(communityVisible_&&(queueVisible_||installProgressActive_" in queue_poll
 assert "const bool allowed=selected&&!queueProtected_&&!queueVisible_" in queue_poll
-assert "community_.tick(id,allowed,true,receiptAllowed||queuedReceiptAllowed,snapshotAllowed,canReadQueue);" in queue_poll
+assert "community_.tick(id,allowed,true,receiptAllowed||queuedReceiptAllowed,snapshotAllowed,canReadQueue,anonymousRatings);" in queue_poll
 assert "snapshotAllowed=CommunityPreview::accountBetaAvailable()&&receiptAllowed&&!queueVisible_" in queue_poll
 assert "automaticCatalogSnapshotReady()" in queue_poll
 assert "catalogRanking_?!allowCatalogRanking" in net
@@ -247,8 +248,8 @@ assert "prefetchCatalogStats" not in queue_poll and "catalogPrefetch_" not in ne
 assert "rankingRetryAt_=catalogFactsNow_+60000000ULL" in net
 assert "if(candidate)catalogFacts_.remember(active_,visible_,now)" in net
 assert "row->second.downloads=std::max(row->second.downloads,*betaDownloadReply_)" in net
-assert "betaRatingRefresh_&&received_.votes" in net
-assert "row->second={score,received_.votes,std::max(row->second.downloads,received_.downloads)}" in net
+assert "(betaRatingRefresh_||vote)&&received_.votes" in net
+assert "row->second={score,received_.votes,std::max(row->second.downloads,received_.downloads)," in net
 assert "if(queueProtected_&&communityVisible_&&!canReadQueue&&!community_.comments().valid)" in queue_poll
 assert "else if(communityRatings_&&!communityStageStatsRequested_)" in queue_poll
 assert 'submittingComment&&community_.betaMessage()=="COMM_COMMENT_PUBLISHED"' in queue_poll
@@ -335,3 +336,8 @@ assert "finishCommentRead(now,loaded,!passiveCommentJob_&&!stage_&&allowed)" in 
 assert "!communityRatings_&&!communityDraftPreview_&&!communityStickerPicker_" in src
 assert "(!queueProtected_&&community_.commentRetryPending())" in src
 print("Transient recovery reads the same page and does not replay writes or protected queue reads")
+
+assert "communityRootPage_=page;" in src
+assert "community_.restoreComments(std::move(communityRootPage_));" in src
+assert "if(!community_.commentCountConfirmed())" in queue_poll
+assert "catalog-rankings?v=2" in net
