@@ -1,0 +1,50 @@
+{
+  "app_id": "emustation",
+  "identifier": "psvitaalive-emustation",
+  "source_url": "https://github.com/dadcapgamer/EmuStation/releases/download/v0.9.0/EmuStation.vpk",
+  "files": {
+    "emustation v0.9.0-preview.vpk": {
+      "size": 28014332,
+      "md5": "d6f61d4e06d6513c4768f92166b74c0a",
+      "sha256": "aca3e2ed2166320ac7e1a01c2de7e6fa969be58fb0f95141f0d5c72236d9e51b"
+    },
+    "icon0.png": {
+      "size": 7017,
+      "md5": "022efc88480ab06a426a219eb8e19fca",
+      "sha256": "cb1964f73687f58f7e22d4e1923ac3a4ff8e7f1e33c5d8915f2f987c53a394b1"
+    },
+    "shot_01.png": {
+      "size": 47225,
+      "md5": "33f9a36edcc24a807274a3fabff8a058",
+      "sha256": "3839c16588cee444f4e0d36ba46044fc49f568949bbb42bc8017c65ce3816279"
+    },
+    "SOURCES.txt": {
+      "size": 645,
+      "md5": "8ea06652699f090f9ed01e94e99d0515",
+      "sha256": "8f6b5961fc5bc5865bdccc69be445aae32d7b2cf56b3b6727cade9540f07b981"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/emustation/cb1964f73687f58f7e22d4e1923ac3a4ff8e7f1e33c5d8915f2f987c53a394b1.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/emustation/3839c16588cee444f4e0d36ba46044fc49f568949bbb42bc8017c65ce3816279.png": "shot_01.png"
+  },
+  "attempted": [
+    "emustation v0.9.0-preview.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-05T10:43:46+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "EMUS00001",
+    "name": "EmuStation",
+    "search_title": "EmuStation",
+    "version": "0.9.0-preview",
+    "repo": "dadcapgamer/EmuStation",
+    "tag": "v0.9.0",
+    "asset": "EmuStation.vpk",
+    "url": "https://github.com/dadcapgamer/EmuStation/releases/download/v0.9.0/EmuStation.vpk",
+    "size": 28014332,
+    "sha256": "aca3e2ed2166320ac7e1a01c2de7e6fa969be58fb0f95141f0d5c72236d9e51b",
+    "creator": "Dadcap"
+  }
+}
