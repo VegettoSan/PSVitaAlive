@@ -104,7 +104,7 @@
         };
     }
 
-    function mount(appId, panel, reader, titleId) {
+    function mount(appId, panel, reader, titleId, {hideIfMissing = false} = {}) {
         if (!panel || !idOK(appId)) return;
         const production = global.PSVITAALIVE_CONFIG?.communityReleaseEnabled === true;
         const preview = global.PSVITAALIVE_CONFIG?.communityPreviewSameOrigin === true;
@@ -311,7 +311,8 @@
             try {
                 const response = await reader.ratings(appId);
                 if (response === null) {
-                    stars.textContent = "Community ratings aren’t available for this app yet.";
+                    if (hideIfMissing) panel.hidden = true;
+                    else stars.textContent = "Community ratings aren’t available for this app yet.";
                     return;
                 }
                 const data = response.value;
@@ -351,10 +352,34 @@
 
         panel.hidden = false;
         ratingRetry.addEventListener("click", () => { void renderRatings(); });
-        void renderRatings();
-        void pager({loadPage: cursor => reader.comments(appId, cursor),
+        const loadComments = pager({loadPage: cursor => reader.comments(appId, cursor),
             status: find("community-root-status"), list: find("community-root-list"),
-            more: find("community-root-more"), kind: "comments"})();
+            more: find("community-root-more"), kind: "comments"});
+        let started = false;
+        let observer;
+        function start() {
+            if (started) return;
+            started = true;
+            observer?.disconnect();
+            // Game scopes may not be seeded. Reuse the visible ratings read as
+            // the scope check instead of making another request on page load.
+            if (hideIfMissing) {
+                void renderRatings().then(() => {
+                    if (!panel.hidden) void loadComments();
+                });
+            } else {
+                void renderRatings();
+                void loadComments();
+            }
+        }
+        if (typeof global.IntersectionObserver === "function") {
+            observer = new global.IntersectionObserver(entries => {
+                if (entries.some(entry => entry.target === panel && entry.isIntersecting)) start();
+            });
+            observer.observe(panel);
+        } else {
+            start(); // Keep Community usable on browsers without IntersectionObserver.
+        }
     }
     global.PSVitaAliveCommunityRead = Object.freeze({createReader, mount, parseStickers});
 })(globalThis);

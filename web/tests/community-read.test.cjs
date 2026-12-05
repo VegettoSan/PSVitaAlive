@@ -209,3 +209,112 @@ test('web gallery is lazy and shares image URLs with comment rendering', async (
     const row = app.querySelector("#community-root-list").children[0];
     assert.equal(row.children[1].children[1].children[0].src,item.image);
 });
+
+function viewportHarness(reader, options) {
+    const observed = [];
+    let disconnected = 0;
+    const sandbox = {
+        URL,
+        PSVITAALIVE_CONFIG: {communityReleaseEnabled:true},
+        IntersectionObserver: class {
+            constructor(callback) { this.callback = callback; }
+            observe(target) { observed.push({target, callback:this.callback}); }
+            disconnect() { ++disconnected; }
+        }
+    };
+    vm.runInNewContext(source, sandbox);
+    const make = () => ({
+        hidden:true, children:[], handlers:{}, textContent:"",
+        classList:{add(){},remove(){}},
+        append(...children){this.children.push(...children);},
+        replaceChildren(...children){this.children=children;},
+        addEventListener(event, fn){this.handlers[event]=fn;},
+        setAttribute(){}
+    });
+    const panel = make(), elements = new Map();
+    panel.querySelector = selector => {
+        if (!elements.has(selector)) elements.set(selector, make());
+        return elements.get(selector);
+    };
+    panel.ownerDocument = {createElement: make};
+    sandbox.PSVitaAliveCommunityRead.mount(id, panel, reader, undefined, options);
+    return {panel, find:name => panel.querySelector("#"+name), observed,
+        show(isIntersecting) { observed[0].callback([{target:panel,isIntersecting}]); },
+        disconnected:() => disconnected};
+}
+const flush = () => new Promise(resolve => setImmediate(resolve));
+test('the mounted panel fetches only when first visible; retries and pagination stay explicit', async () => {
+    const calls = [];
+    let failRatings = true;
+    const view = viewportHarness({
+        async ratings(app) {
+            calls.push(["ratings",app]);
+            if (failRatings) throw Error("Offline");
+            return {value:{ratings_count:0}};
+        },
+        async comments(app,cursor) {
+            calls.push(["comments",app,cursor]);
+            return {value:{items:[], next_cursor:cursor?null:"more_1"}};
+        }
+    });
+    assert.equal(view.panel.hidden,false);
+    assert.equal(view.observed.length,1);
+    assert.equal(view.observed[0].target,view.panel);
+    view.show(false);
+    await flush();
+    assert.deepEqual(calls,[]);
+    view.show(true);
+    await flush();
+    assert.deepEqual(calls,[["ratings",id],["comments",id,null]]);
+    assert.equal(view.disconnected(),1);
+    assert.equal(view.find("community-ratings-retry").hidden,false);
+    view.show(false);
+    view.show(true);
+    assert.equal(calls.length,2);
+    failRatings = false;
+    view.find("community-ratings-retry").handlers.click();
+    view.find("community-root-more").handlers.click();
+    await flush();
+    assert.deepEqual(calls.slice(2),[["ratings",id],["comments",id,"more_1"]]);
+    assert.equal(view.find("community-rating-overview").textContent,"No ratings yet.");
+});
+test('Vita, PSP and PS1 web details defer the scope check and do not load unknown comments', async () => {
+    const controller = fs.readFileSync(path.join(__dirname,"../js/game-page.js"),"utf8");
+    assert.match(controller,/community\.mount\(key,[\s\S]+\{hideIfMissing: true\}/);
+    assert.doesNotMatch(controller,/reader\.ratings\(key\)/);
+    const calls = [];
+    const view = viewportHarness({
+        async ratings(app){calls.push(["ratings",app]);return null;},
+        async comments(app){calls.push(["comments",app]);return null;}
+    }, {hideIfMissing:true});
+    assert.deepEqual(calls,[]);
+    view.show(true);
+    await flush();
+    assert.deepEqual(calls,[["ratings",id]]);
+    assert.equal(view.panel.hidden,true);
+});
+test('game scope check reuses the first ratings read and a transient error leaves retry available', async () => {
+    const calls = [];
+    let unavailable = true;
+    const view = viewportHarness({
+        async ratings(app) {
+            calls.push(["ratings",app]);
+            if (unavailable) throw Error("Temporary error");
+            return {value:{ratings_count:0}};
+        },
+        async comments(app,cursor) {
+            calls.push(["comments",app,cursor]);
+            return {value:{items:[],next_cursor:null}};
+        }
+    }, {hideIfMissing:true});
+    view.show(true);
+    await flush();
+    assert.equal(view.panel.hidden,false);
+    assert.deepEqual(calls,[["ratings",id],["comments",id,null]]);
+    assert.equal(view.find("community-ratings-retry").hidden,false);
+    unavailable = false;
+    view.find("community-ratings-retry").handlers.click();
+    await flush();
+    assert.deepEqual(calls.slice(2),[["ratings",id]]);
+    assert.equal(view.find("community-ratings-retry").hidden,true);
+});
