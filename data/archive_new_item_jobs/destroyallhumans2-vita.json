@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/destroyallhumans2-vita/62f3641dca226ee6d0e6b2199ccd9f9d27d279c24ae8280c69a329afc6c3d1e6.png": "shot_01.png"
   },
   "attempted": [
-    "destroyallhumans2-vita v1.0.vpk"
+    "destroyallhumans2-vita v1.0.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-05T10:42:25+00:00",
