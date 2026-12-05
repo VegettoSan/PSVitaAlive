@@ -646,6 +646,8 @@ private:
     std::string communityCachedAppId_;
     bool communityCachedBeta_=false,communityCachedThisPage_=false;
     bool communityDownloadSyncPending_=false;
+    uint32_t communityHeldDirections_=0;
+    uint64_t communityRepeatAtUs_=0;
     std::function<void(bool)> betaDownloadTrialEnable_;
     std::function<std::string()> betaDownloadTrialPeek_;
     std::function<void(const std::string&)> betaDownloadTrialAck_;

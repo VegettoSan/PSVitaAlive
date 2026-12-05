@@ -7600,7 +7600,23 @@ void FullCatalogScreen::handleInput(){
             return;
         chromeConfirmAwaitRelease_ = false;
     }
-    if(communityVisible_){handleCommunityInput(framePressed);return;}
+    if(communityVisible_){
+        const uint32_t held=(controllerPad.buttons&NAV_DIRECTION_MASK)|leftStickNavMask(controllerPad);
+        const uint32_t direct=((framePressed&NAV_DIRECTION_MASK)|held)&~communityHeldDirections_;
+        const uint64_t now=sceKernelGetProcessTimeWide();
+        uint32_t repeat=0;
+        if(!held)communityRepeatAtUs_=0;
+        else if(direct)communityRepeatAtUs_=now+DIRECTION_REPEAT_DELAY_US;
+        else if(communityRepeatAtUs_&&now>=communityRepeatAtUs_){
+            repeat=held;
+            communityRepeatAtUs_=now+DIRECTION_REPEAT_INTERVAL_US;
+        }
+        communityHeldDirections_=held;
+        handleCommunityInput((framePressed&~NAV_DIRECTION_MASK)|direct|repeat);
+        return;
+    }
+    communityHeldDirections_=0;
+    communityRepeatAtUs_=0;
     if(spaceWarningMode() && !storageVisible_ && !installedDataVisible_) {
         if(framePressed&SCE_CTRL_CIRCLE)closeSpaceWarning(false);
         else if(framePressed&SCE_CTRL_CROSS && spaceWarningStorageAvailable())closeSpaceWarning(true);
@@ -10837,6 +10853,7 @@ void FullCatalogScreen::closeCommunity(){
     resetCommunityComments();communityLocalComments_=false;communityStageMode_=false;communityBetaMode_=false;
     communityStageDraft_.clear();communityStageNotice_.clear();
     communityVisible_=false;communityTouch_=communityTouchMoved_=false;communityHeaderFocus_=false;
+    communityHeldDirections_=0;communityRepeatAtUs_=0;
     touchDown_=touchMoved_=false;galleryGestureBlocked_=true;
     std::string().swap(communityDraft_);std::string().swap(communityName_);std::string().swap(communityAppId_);std::string().swap(communityIcon_);
     chromeConfirmAwaitRelease_=true;

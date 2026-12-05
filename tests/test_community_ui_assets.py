@@ -213,3 +213,10 @@ assert queue_poll.index("community_.sendBetaDownloadTrial(event)") < queue_poll.
 assert "betaDownloadConfirmed_=betaDownloadReply_" in net
 assert "beta_profile::downloadTrialCount(reply.body,count)" in net
 print("Verified download confirmations update the UI from the POST, outside the protected queue")
+
+community_input=src.split("if(communityVisible_){\n        const uint32_t held=",1)[1].split("if(spaceWarningMode()",1)[0]
+assert "leftStickNavMask(controllerPad)" in community_input
+assert "controllerPad.buttons&NAV_DIRECTION_MASK" in community_input
+assert "DIRECTION_REPEAT_DELAY_US" in community_input and "DIRECTION_REPEAT_INTERVAL_US" in community_input
+assert "handleCommunityInput((framePressed&~NAV_DIRECTION_MASK)|direct|repeat);" in community_input
+print("The left stick and D-pad share Community navigation without repeating confirmation buttons")
