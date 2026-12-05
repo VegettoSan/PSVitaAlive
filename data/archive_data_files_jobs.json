@@ -1,21 +1,6 @@
 {
   "schema_version": 1,
-  "pending": {
-    "0024fafdbd9bb0f591dff2dc40f6c86ecf72ccdf48dc997e8f9add745e9456a8": {
-      "app_id": "sonic-3-a-i-r",
-      "source_url": "https://github.com/v-atamanenko/sonic3air/releases/download/beta-1/sonic3air.zip",
-      "identifier": "psvitaalive-sonic-3-a-i-r",
-      "filename": "data_3b9f0d60095263b92aa5bb2bfc55cbd670f6c065f92667b71a2d4c47a11b7e55.zip",
-      "size": 4258263,
-      "sha256": "3b9f0d60095263b92aa5bb2bfc55cbd670f6c065f92667b71a2d4c47a11b7e55",
-      "info": {
-        "size": 4258263,
-        "md5": "d8f8a82de28a66d269881586db9597e9",
-        "sha256": "3b9f0d60095263b92aa5bb2bfc55cbd670f6c065f92667b71a2d4c47a11b7e55"
-      },
-      "created_at": "2026-12-05T10:52:52+00:00"
-    }
-  },
+  "pending": {},
   "completed": {
     "f1b0bd71e3ea69292e9d577773a1b280312b5ba4c65a4910520c731a207ff601": {
       "app_id": "7-billion-humans-vita",
@@ -72,6 +57,20 @@
         "sha256": "807e62bc0aff462eb025466278938e9fbb52d559557a6e609a37849d25658954"
       },
       "completed_at": "2026-12-05T10:50:42+00:00"
+    },
+    "0024fafdbd9bb0f591dff2dc40f6c86ecf72ccdf48dc997e8f9add745e9456a8": {
+      "app_id": "sonic-3-a-i-r",
+      "source_url": "https://github.com/v-atamanenko/sonic3air/releases/download/beta-1/sonic3air.zip",
+      "identifier": "psvitaalive-sonic-3-a-i-r",
+      "filename": "data_3b9f0d60095263b92aa5bb2bfc55cbd670f6c065f92667b71a2d4c47a11b7e55.zip",
+      "size": 4258263,
+      "sha256": "3b9f0d60095263b92aa5bb2bfc55cbd670f6c065f92667b71a2d4c47a11b7e55",
+      "info": {
+        "size": 4258263,
+        "md5": "d8f8a82de28a66d269881586db9597e9",
+        "sha256": "3b9f0d60095263b92aa5bb2bfc55cbd670f6c065f92667b71a2d4c47a11b7e55"
+      },
+      "completed_at": "2026-12-05T11:12:03+00:00"
     }
   }
 }
