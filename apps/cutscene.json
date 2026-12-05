@@ -17,9 +17,9 @@
   "v": "0.9.1-preview",
   "vd": "2026-12-04",
   "sz": 2073547,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/cutscene/1387a4224ca71569b63299feb672ce63bab71d10cdcd6a413620993d952d3753.png",
+  "ic": "https://archive.org/download/psvitaalive-cutscene/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/cutscene/e199aeff1470bafd164bc8762cc7a3b950e9eb202ae95c716a6c19b7199fb330.png"
+    "https://archive.org/download/psvitaalive-cutscene/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:1482848789",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/dadcapgamer/Cutscene/releases/download/v0.9.1/Cutscene.vpk",
+      "u": "https://archive.org/download/psvitaalive-cutscene/cutscene%20v0.9.1-preview.vpk",
       "rec": true
     }
   ]
