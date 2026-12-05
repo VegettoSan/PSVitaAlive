@@ -36,7 +36,8 @@
   },
   "attempted": [
     "apple-tv-remote v1.0.0-rc.1.vpk",
-    "icon0.png"
+    "icon0.png",
+    "shot_01.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-05T19:26:09+00:00",
