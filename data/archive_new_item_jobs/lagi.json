@@ -31,7 +31,8 @@
   "attempted": [
     "lagi v0.3.0alpha.vpk",
     "icon0.png",
-    "shot_01.png"
+    "shot_01.png",
+    "SOURCES.txt"
   ],
   "status": "CREATING",
   "created_at": "2026-12-05T00:17:46+00:00",
