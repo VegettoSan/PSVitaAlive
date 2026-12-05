@@ -131,7 +131,7 @@ assert "if(!keepPage&&!retry)commentPage_={};" in beta_read
 assert 'if(!keepPage)commentStatus_="COMM_STATUS_LOADING";' in beta_read
 assert 'if(betaCommentRefresh_)betaMessage_=loaded?"COMM_COMMENT_PUBLISHED":"COMM_COMMENT_REFRESH_FAILED";' in net
 assert "requestBetaComments(replies?communityReplyRoot_:communityAppId_," in src and "replies,communityCursor_,keepPage)" in src
-assert 'if(submittingRoot&&community_.betaMessage()=="COMM_COMMENT_PUBLISHED")' in src
+assert 'if(submittingComment&&community_.betaMessage()=="COMM_COMMENT_PUBLISHED")' in src
 draft_action = src.split("void FullCatalogScreen::activateCommunityDraftAction(",1)[1].split(
     "void FullCatalogScreen::handleCommunityDraftInput(",1)[0]
 draft_input = src.split("void FullCatalogScreen::handleCommunityDraftInput(",1)[1].split(
@@ -251,6 +251,7 @@ assert "betaRatingRefresh_&&received_.votes" in net
 assert "row->second={score,received_.votes,std::max(row->second.downloads,received_.downloads)}" in net
 assert "if(queueProtected_&&communityVisible_&&!canReadQueue&&!community_.comments().valid)" in queue_poll
 assert "else if(communityRatings_&&!communityStageStatsRequested_)" in queue_poll
+assert 'submittingComment&&community_.betaMessage()=="COMM_COMMENT_PUBLISHED"' in queue_poll
 assert "communityCachedAppId_==communityAppId_" in src
 assert "communityCachedBeta_==communityPageAuthenticated_" in src and "(!communityCachedBeta_||community_.betaLinked())" in src
 assert "return; // No account actions, composition, writes or pagination during download." in src

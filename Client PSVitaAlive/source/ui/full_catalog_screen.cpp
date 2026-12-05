@@ -11417,8 +11417,8 @@ void FullCatalogScreen::tickCommunity(){
     if(communityVisible_&&id!=communityAppId_)closeCommunity();
     if(!selected)communityHeaderFocus_=false;
     const bool allowed=selected&&!queueProtected_&&!queueVisible_&&!installProgressActive_&&!catalogLoading_&&!selfUpdateBusy_.load()&&!isTransitioning();
-    const bool submittingRoot=communityVisible_&&communityBetaMode_&&!communityRatings_&&
-        communityReplyRoot_.empty()&&community_.betaCommentSending();
+    const bool submittingComment=communityVisible_&&communityBetaMode_&&!communityRatings_&&
+        community_.betaCommentSending();
     const bool rankingWanted=isRankOrder(pendingCatalogOrder_);
     const bool snapshotAllowed=CommunityPreview::accountBetaAvailable()&&receiptAllowed&&!queueVisible_&&
         state_.catalog==CatalogType::Homebrew&&state_.mode==UiMode::FULL_CATALOG;
@@ -11474,8 +11474,11 @@ void FullCatalogScreen::tickCommunity(){
         community_.loadBetaSession();
         if(community_.betaRestoring()&&community_.betaMessage()!="COMM_ACCOUNT_ACTIVITY_ERROR")
             community_.requestBetaActivity();
-        if(submittingRoot&&community_.betaMessage()=="COMM_COMMENT_PUBLISHED")
-            {communityRow_=communityScroll_=0;communityRenderScroll_=0;}
+        if(submittingComment&&community_.betaMessage()=="COMM_COMMENT_PUBLISHED"){
+            if(communityReplyRoot_.empty()){communityRow_=communityScroll_=0;communityRenderScroll_=0;}
+            // Refresh the detail count once after the confirmed local post.
+            communityStageStatsRequested_=community_.requestBetaStats();
+        }
         if(community_.takeBetaPosted()&&community_.betaMessage()=="COMM_COMMENT_REFRESH"){
             clearCommunityDraft();
             communityCursor_.clear();communityPreviousPages_.clear();
