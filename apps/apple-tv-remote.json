@@ -16,10 +16,10 @@
   "v": "1.0.0-rc.1",
   "vd": "2026-12-01",
   "sz": 3850746,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/apple-tv-remote/d662789f6af461dac968caa91906a77340810c13c3f0d54bbfffdcf000530b4f.png",
+  "ic": "https://archive.org/download/psvitaalive-apple-tv-remote/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/apple-tv-remote/a3603acfd135702c36661742fd029306fe93071beaed1c8345a3a1260b99036a.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/apple-tv-remote/592e295d635d489dcbc25f7acb01167649fd75739a2ab289ee532f9c46fab6ec.png"
+    "https://archive.org/download/psvitaalive-apple-tv-remote/shot_01.png",
+    "https://archive.org/download/psvitaalive-apple-tv-remote/shot_02.png"
   ],
   "sn": "Orbit",
   "si": "gh:1479856586",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/withLogic/apple-tv-remote/releases/download/v1.0.0-rc.1/apple-tv-remote.vpk",
+      "u": "https://archive.org/download/psvitaalive-apple-tv-remote/apple-tv-remote%20v1.0.0-rc.1.vpk",
       "rec": true
     }
   ]
