@@ -9979,13 +9979,24 @@ void FullCatalogScreen::drawCatalogCard(const CatalogItem&it,int idx,int x,int y
             const int sizeWidth=sizeDisplay.empty()?0:
                 ::psvitaalive::ui::uiTextWidth(&font_,.70f,sizeDisplay.c_str())+12;
             const int limit=x+ox+ww-10-sizeWidth;
-            constexpr float small=.60f;
+            // Same visual weight as the status label, not a tiny badge.
+            constexpr float statScale=.80f;
+            constexpr int iconSize=17, iconGap=4;
+            // If a long version/size leaves too little room, the upper row
+            // stays in the left gutter below the thumbnail, outside file tags.
+            int upperLeft=metaX;
+            const int upperLimit=x+ox+is+18;
             const auto mark=[&](const skin::Sprite& sprite,skin::Atlas atlas,unsigned tint,const std::string& value){
-                const int width=15+::psvitaalive::ui::uiTextWidth(&font_,small,value.c_str());
-                if(left+width>limit)return;
-                skin::icon(sprite,left,metaY-12,12,tint,atlas);
-                ::psvitaalive::ui::uiDrawText(&font_,left+15,metaY,TEXT,small,value.c_str());
-                left+=width+8;
+                const int textX=iconSize+iconGap;
+                const int width=textX+::psvitaalive::ui::uiTextWidth(&font_,statScale,value.c_str());
+                int* cursor=&left, baseline=metaY;
+                if(left+width>limit){
+                    if(upperLeft+width>upperLimit)return;
+                    cursor=&upperLeft;baseline=metaY-17;
+                }
+                skin::icon(sprite,*cursor,baseline-15,iconSize,tint,atlas);
+                ::psvitaalive::ui::uiDrawText(&font_,*cursor+textX,baseline,WHITE,statScale,value.c_str());
+                *cursor+=width+8;
             };
             if(facts.average>0)
                 mark(skin::controls_atlas::icon_community_star,skin::Atlas::Controls,RGBA8(0xFF,0xB0,0x20,255),communityAverage(facts.average));

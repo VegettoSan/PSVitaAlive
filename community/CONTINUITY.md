@@ -428,3 +428,6 @@ Se comprobó además que Register Options genera un desafío real contra `accoun
 
 - Added an independent Sort by section under Filters. Default stays newest, and A–Z / Z–A are local to each tab. The Homebrew rankings use one sparse anonymous snapshot over all active apps, sorted once per selection; missing scores/downloads go last, and a failed request keeps the current order. Rankings do not use the partial grid cache.
 - A read-only Accounts deployment adds the snapshot with no migrations, secrets, binding or flag changes. Build from main, test physical navigation/filter combinations, and do not publish a release without explicit confirmation.
+
+### Catalog badge legibility
+- After physical feedback, enlarged both grid stats to the weight of the status text and increased icon size. If version and package size exhaust the bottom line, badges fall back to the left gutter without covering Game Files or size.
