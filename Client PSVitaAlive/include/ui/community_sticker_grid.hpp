@@ -3,8 +3,11 @@
 #include <utility>
 
 namespace psvitaalive::ui::sticker_grid {
-inline constexpr int columns=5, rows=3, top=80, bottom=482, tile=126, pitch=134;
-inline constexpr int left=(960-(columns-1)*pitch-tile)/2;
+inline constexpr int columns=7, rows=3, top=80, bottom=482, tile=122, pitch=134, strideX=128;
+inline constexpr int scrollbarX=929, width=(columns-1)*strideX+tile;
+inline constexpr int left=(944-width)/2;
+inline constexpr int maxVisible=(rows+1)*columns;
+static_assert(left>=20 && left+width+6<=scrollbarX && scrollbarX+5<948);
 
 inline float maxScroll(int count){
     const int rowCount=(count+columns-1)/columns;
@@ -22,10 +25,10 @@ inline std::pair<int,int> visible(float offset,int count){
 }
 inline int hit(int x,int y,float offset,int count){
     x-=left;
-    if(x<0||x>=(columns-1)*pitch+tile||y<top||y>=bottom||x%pitch>=tile)return -1;
+    if(x<0||x>=width||y<top||y>=bottom||x%strideX>=tile)return -1;
     y+=static_cast<int>(std::clamp(offset,0.f,maxScroll(count)))-top;
     if(y%pitch>=tile)return -1;
-    const int i=y/pitch*columns+x/pitch;
+    const int i=y/pitch*columns+x/strideX;
     return i<count?i:-1;
 }
 inline int move(int index,int dx,int dy,int count){

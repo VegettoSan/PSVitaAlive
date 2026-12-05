@@ -479,3 +479,7 @@ Se comprobó además que Register Options genera un desafío real contra `accoun
 - Solo el selector rellena los recuadros mediante recorte centrado del contenido; el borrador y los comentarios conservan la imagen completa.
 - En producción, Accounts D1 tiene la migración aditiva (dos columnas y un trigger). Despliegue [47546268311](https://github.com/VegettoSan/PSVitaAlive/actions/runs/47546268311) y activación de envíos verificados. Lectura pública compatible y POST no autenticado devuelve 401. Sin cuentas ni comentarios de prueba; pendiente comprobar un envío real desde la Vita.
 - Actualizaciones pendientes usa la misma transición de 200 ms del Gestor de descargas tanto al abrir como al cerrar. Esto no cambia el escaneo ni el encolado.
+
+### Más ancho en el selector de Vita (2026-12-05)
+- En prueba física, Vegetto confirmó que el selector anterior se desplaza con fluidez y muestra la barra por imagen. Se ajusta a siete columnas y tres filas completas, reservando el carril derecho para la barra de scroll. Caché acotada a 28 miniaturas (incluida la cuarta fila parcial al desplazarse); mismo servidor y mismo envío.
+- Compilación anterior [47546727863](https://github.com/VegettoSan/PSVitaAlive/actions/runs/47546727863), commit `c1f7c11237e8acd6d79bdae50f93fe9d1d4b5af2`: VPK 02.22 entregado; integridad y SFO verificados. Sin release.

@@ -25,6 +25,7 @@
 #include "ui/detail_expanded_layout.hpp"
 #include "network/community_preview.hpp"
 #include "network/community_sticker_cache.hpp"
+#include "ui/community_sticker_grid.hpp"
 #include <psp2/io/stat.h>
 #include <psp2/touch.h>
 #include <psp2/kernel/threadmgr.h>
@@ -715,8 +716,8 @@ private:
         uint64_t lastUse=0;
         ::psvitaalive::community_stickers::ThumbCrop crop{};
     };
-    std::array<StickerTexture,20> communityStickerTextures_{};
-    std::array<std::pair<std::string,uint64_t>,24> communityStickerAttempts_{};
+    std::array<StickerTexture,::psvitaalive::ui::sticker_grid::maxVisible> communityStickerTextures_{};
+    std::array<std::pair<std::string,uint64_t>,::psvitaalive::ui::sticker_grid::maxVisible+4> communityStickerAttempts_{};
     std::string communityDraftSticker_,communityStickerLanguage_;
     unsigned communityStickerGeneration_=0,communityStickerAttemptNext_=0;
     uint64_t communityStickerNextUs_=0;

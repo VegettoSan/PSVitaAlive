@@ -11767,7 +11767,7 @@ void FullCatalogScreen::drawCommunity(){
             vita2d_set_clip_rectangle(20,stickerGrid::top,940,stickerGrid::bottom);
             for(int i=visible.first;i<visible.second;++i){
                 const auto& item=communityStickerOptions_[i];
-                const int x=stickerGrid::left+(i%stickerGrid::columns)*stickerGrid::pitch;
+                const int x=stickerGrid::left+(i%stickerGrid::columns)*stickerGrid::strideX;
                 const int y=stickerGrid::top+(i/stickerGrid::columns)*stickerGrid::pitch-shift;
                 const bool focused=i==communityStickerFocus_;
                 box(x,y,stickerGrid::tile,stickerGrid::tile,false);
@@ -11781,8 +11781,8 @@ void FullCatalogScreen::drawCommunity(){
             if(max>0){
                 constexpr int h=stickerGrid::bottom-stickerGrid::top;
                 const int thumb=std::max(24,static_cast<int>(h*h/(h+max)));
-                skin::surface(skin::ui_atlas::ui_scroll_track,899,stickerGrid::top,5,h,BORDER);
-                skin::surface(skin::ui_atlas::ui_scroll_thumb,899,stickerGrid::top+
+                skin::surface(skin::ui_atlas::ui_scroll_track,stickerGrid::scrollbarX,stickerGrid::top,5,h,BORDER);
+                skin::surface(skin::ui_atlas::ui_scroll_thumb,stickerGrid::scrollbarX,stickerGrid::top+
                     static_cast<int>((h-thumb)*communityStickerOffset_/max),5,thumb,ACCENT);
             }
         }
