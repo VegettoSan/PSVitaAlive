@@ -490,3 +490,8 @@ Se comprobó además que Register Options genera un desafío real contra `accoun
 ### Más espacio para la conversación (2026-12-05)
 - Vegetto confirmó en Vita el envío real de una respuesta con solo sticker tras el despliegue [47548329791](https://github.com/VegettoSan/PSVitaAlive/actions/runs/47548329791).
 - Comentarios y Valoraciones pasan a la barra superior entre el título y la batería. La lista recupera 53 px de alto en comentarios y 61 px en respuestas, sin cambiar el tamaño del texto. Los stickers publicados se muestran completos hasta 150 px. El selector de 7 columnas y el botón de valorar se conservan.
+
+### Comunidad en PS Vita Games, PSP y PS1 (2026-12-05)
+- La revisión de la instantánea oficial encontró 1969 fichas de PS Vita, 1228 de PSP y 810 de PS1. Separar por plataforma evita cruces entre 49 pares de slugs y mantiene cada ficha agrupada por sus variantes regionales.
+- Cliente y web reutilizan la misma sesión, estadísticas, hilos, stickers y moderación con claves por plataforma. El contador VPK y ranking de Homebrew no reciben los juegos.
+- La siembra aditiva valida el marcador de producción. Prueba local repite la importación de las 4007 fichas sin tocar estadísticas existentes; la API aislada comprueba comentarios y votos separados en las cuatro listas. Activación remota y prueba física por consola se registran por separado.

@@ -15,13 +15,13 @@ export async function recordDownload(request,env,db,user,app){
  const [write,read]=await batch(db,[
   sql(db,`INSERT INTO accounts_download_events(event_id,app_id,user_id,utc_day)
    SELECT ?,a.id,?,${utcDay} FROM apps a JOIN app_stats s ON s.app_id=a.id
-   WHERE a.id=? AND a.active=1 AND ${liveSession}
+   WHERE a.id=? AND a.active=1 AND a.title_id NOT LIKE 'catalog:%' AND ${liveSession}
    AND coalesce((SELECT spent FROM accounts_download_budget WHERE utc_day=${utcDay} AND bucket='total'),0)<?
    AND coalesce((SELECT spent FROM accounts_download_budget WHERE utc_day=${utcDay} AND bucket=?),0)<?
    ON CONFLICT(event_id) DO NOTHING RETURNING event_id`,id,user.user_id,app,...guard,maxPerUtcDay,"user:"+user.user_id,maxPerAccountUtcDay),
   sql(db,`SELECT s.downloads_completed,e.app_id,e.user_id FROM apps a JOIN app_stats s ON s.app_id=a.id
    LEFT JOIN accounts_download_events e ON e.event_id=?
-   WHERE a.id=? AND a.active=1 AND ${liveSession}`,id,app,...guard)
+   WHERE a.id=? AND a.active=1 AND a.title_id NOT LIKE 'catalog:%' AND ${liveSession}`,id,app,...guard)
  ]);
  const row=read.results[0];
  if(!row)return notFound();

@@ -1,3 +1,4 @@
+#include "ui/community_catalog_identity.hpp"
 #include "network/community_stage.hpp"
 #include "network/community_stats.hpp"
 #include "network/community_comments.hpp"
@@ -143,6 +144,14 @@ int main(){
  assert(parseCommunityPage(R"({"app_id":"app","items":[{"id":"a","author":"A","body":"B","created_at":1,"reply_count":0,"sticker_id":null}],"next_cursor":null})","app",false,page));
  assert(page.items[0].stickerId.empty());
  assert(!parseCommunityPage(R"({"root_id":"r","items":[{"id":"a","author":"A","body":"B","created_at":1,"sticker_id":"../hola"}],"next_cursor":null})","r",true,page));
+ using psvitaalive::ui::CatalogType;
+ using psvitaalive::ui::communityCatalogKey;
+ assert(communityCatalogKey(CatalogType::Homebrew,"game")=="game");
+ assert(communityCatalogKey(CatalogType::VitaGames,"game")=="psvita.game");
+ assert(communityCatalogKey(CatalogType::PspGames,"game")=="psp.game");
+ assert(communityCatalogKey(CatalogType::Ps1Games,"game")=="ps1.game");
+ assert(communityCatalogKey(CatalogType::PspGames,"../wrong").empty());
+ assert(communityCatalogKey(CatalogType::VitaGames,std::string(126,'a')).empty());
  namespace cc=psvitaalive::ui::community_cards;
  assert(cc::pageCount(4,10)==1&&cc::pageCount(15,10)==2&&cc::pageCount(20,10)==2&&cc::pageCount(30,10)==3);
  float scroll=cc::animate(0,100,16666);

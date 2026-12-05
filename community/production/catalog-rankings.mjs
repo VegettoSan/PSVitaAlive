@@ -10,7 +10,7 @@ export async function catalogRankings(db,query){
   SELECT a.id,COALESCE(v.votes,0) AS votes,COALESCE(v.ticks,0) AS ticks,s.downloads_completed AS downloads
   FROM apps a JOIN app_stats s ON s.app_id=a.id
   LEFT JOIN vote v ON v.app_id=a.id
-  WHERE a.active=1 AND (s.downloads_completed>0 OR v.votes>0)
+  WHERE a.active=1 AND a.title_id NOT LIKE 'catalog:%' AND (s.downloads_completed>0 OR v.votes>0)
   ORDER BY a.id LIMIT ${MAX_ROWS+1}`);
  if(rows.length>MAX_ROWS)throw Error("Catalog ranking too large");
  let body="PSVA-RANKINGS-1\n";

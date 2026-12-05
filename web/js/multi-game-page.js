@@ -24,7 +24,7 @@ const PSVITA_ALIVE_GAME_PAGE_CATALOGS = {
 function getPSVitaAliveGamePageCatalog() {
     const params = new URLSearchParams(window.location.search);
     const catalog = params.get("catalog");
-    return PSVITA_ALIVE_GAME_PAGE_CATALOGS[catalog] ? catalog : "psvita";
+    return Object.hasOwn(PSVITA_ALIVE_GAME_PAGE_CATALOGS, catalog) ? catalog : "psvita";
 }
 
 // game-page.js calls this during its existing initialization.

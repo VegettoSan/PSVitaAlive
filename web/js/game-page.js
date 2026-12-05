@@ -1146,6 +1146,29 @@ async function initGamePage() {
         renderGame(
             game
         );
+        const catalog = getPSVitaAliveGamePageCatalog();
+        if (["psvita", "psp", "ps1"].includes(catalog)) {
+            const community = window.PSVitaAliveCommunityRead;
+            if (community && window.PSVITAALIVE_CONFIG?.communityReleaseEnabled === true) {
+                const key = catalog + "." + game.id;
+                const reader = community.createReader({
+                    root: "https://accounts.vegettosandev.com", route: "/v1/accounts", stickers: true
+                });
+                // An unseeded catalog should not expose a dead Community panel.
+                const stats = reader.ratings(key);
+                void stats.then(result => {
+                    if (!result) return;
+                    let first = true;
+                    community.mount(key, document.getElementById("game-community"), {
+                        comments: reader.comments, replies: reader.replies,
+                        ratings: id => {
+                            if (first) { first = false; return stats; }
+                            return reader.ratings(id);
+                        }
+                    });
+                }).catch(() => {});
+            }
+        }
 
         console.log(
             "Game page loaded:",

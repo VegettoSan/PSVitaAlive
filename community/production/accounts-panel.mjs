@@ -67,6 +67,12 @@ if(title){
 }
 const candidateApp=new URLSearchParams(location.search).get("app_id");
 const appId=/^[A-Za-z0-9][A-Za-z0-9._-]{0,127}$/.test(candidateApp??"")?candidateApp:null;
+const gameCatalog=["psvita","psp","ps1"].find(p=>appId?.startsWith(p+"."));
+if(gameCatalog){
+ const link=get("back");
+ link.href="https://vegettosan.github.io/PSVitaAlive/game.html?"+new URLSearchParams({catalog:gameCatalog,id:appId.slice(gameCatalog.length+1)});
+ link.textContent="← Back to the game";
+}
 const query=new URLSearchParams();
 if(title)query.set("title_id",title);
 if(appId)query.set("app_id",appId);

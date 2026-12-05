@@ -276,3 +276,31 @@ test("Accounts allows sticker-only roots and replies without exposing a placehol
 
  }finally{t.sqlite.close();}
 });
+
+test("Vita, PSP, PS1 and homebrew preserve independent feedback for the same slug",async()=>{
+ const t=fixture();
+ try{
+  t.sqlite.exec(`INSERT INTO apps(id,title_id,catalog_revision) VALUES
+  ('psvita.first-app','catalog:psvita.first-app','test'),
+  ('psp.first-app','catalog:psp.first-app','test'),
+  ('ps1.first-app','catalog:ps1.first-app','test');
+  INSERT INTO app_stats(app_id) SELECT id FROM apps WHERE title_id LIKE 'catalog:%';`);
+  const cookie=await t.register(),link=await t.link(cookie);
+  const auth={Authorization:"Bearer "+link.session_token};
+  const open={...t.env,ACCOUNTS_WRITES_OPEN:"true",ACCOUNTS_DOWNLOADS_ENABLED:"true"};
+  const vote=await t.call("apps/ps1.first-app/rating","PUT",{score:.5},auth,open);
+  assert.equal(vote.status,200);
+  const comment=await t.call("apps/psp.first-app/comments","POST",{
+   body:"A scoped PSP comment",parent_id:null,request_id:crypto.randomUUID()
+  },auth,open);
+  assert.equal(comment.status,201);
+  for(const [app,ratings,comments] of [["psvita.first-app",0,0],["psp.first-app",0,1],["ps1.first-app",1,0],["first-app",0,0]]){
+   const r=await t.call("apps/"+app+"/stats","GET",undefined,{},open);
+   assert.equal(r.status,200);
+   const value=await r.json();
+   assert.deepEqual([value.ratings_count,value.comments_count],[ratings,comments]);
+  }
+  assert.equal((await t.call("apps/psp.first-app/download-events","POST",{event_id:crypto.randomUUID()},auth,open)).status,404);
+  assert.doesNotMatch(await (await t.call("catalog-rankings","GET",undefined,{},open)).text(),/ps1\.first-app/);
+ }finally{t.sqlite.close();}
+});

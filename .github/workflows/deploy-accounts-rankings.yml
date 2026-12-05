@@ -1,6 +1,12 @@
 name: Deploy Accounts read-only catalog rankings
 on:
   workflow_dispatch:
+    inputs:
+      seed_game_catalogs:
+        description: "Add official game identities to production Accounts D1"
+        required: true
+        type: boolean
+        default: false
 permissions:
   contents: read
 concurrency:
@@ -18,6 +24,8 @@ jobs:
           node-version: '24'
       - run: npm ci --prefix community/beta --ignore-scripts --no-audit
       - run: node --test community/tests/test_production_accounts.mjs community/tests/test_sticker_registry.mjs
+      - if: inputs.seed_game_catalogs
+        run: python3 -m unittest community.tests.test_seed_game_catalogs
       - name: Deploy the verified Accounts code without changing flags or data
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.PSVA_ACCOUNTS_DEPLOY_TOKEN }}
@@ -43,3 +51,30 @@ jobs:
           curl -fsS --max-time 10 "$host/v1/accounts/health" | jq -e '.protocol==1' >/dev/null
           curl -fsS --max-time 10 "$host/v1/accounts/apps/dragon-ball-tap-battle/stats" |
             jq -e '.id=="dragon-ball-tap-battle" and (has("my_rating")|not)' >/dev/null
+
+      - name: Seed game community identities after a production recovery bookmark
+        if: inputs.seed_game_catalogs
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.PSVA_ACCOUNTS_CATALOG_TOKEN || secrets.PSVA_ACCOUNTS_DEPLOY_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: '872fd135441bbb5644fdf79b33771da7'
+          DATABASE_ID: '908af517-0abd-4213-85e2-fad67bdbc037'
+        run: |
+          set -euo pipefail
+          : "${CLOUDFLARE_API_TOKEN:?Scoped production Accounts D1 credential required}"
+          db=psvitaalive-accounts
+          base="https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/d1/database/$DATABASE_ID"
+          curl --fail --silent --show-error --max-time 20 -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" "$base" |
+            jq -e --arg name "$db" --arg id "$DATABASE_ID" '.success and .result.name==$name and .result.uuid==$id' >/dev/null
+          config=community/production/.catalog-seed.json
+          trap 'rm -f "$config"' EXIT
+          jq --arg id "$DATABASE_ID" 'del(.vars) | .d1_databases[0].database_id=$id' \
+            community/production/wrangler.accounts.json.example > "$config"
+          rw() { npx --yes wrangler@4.74.0 "$@" --config "$config"; }
+          d1() { rw d1 execute "$db" --remote "$@"; }
+          d1 --json --command="SELECT purpose FROM accounts_scope WHERE singleton=1" |
+            jq -e '.[0].success and .[0].results[0].purpose=="production-accounts-v1"' >/dev/null
+          rw d1 time-travel info "$db"
+          python3 -m community.production.seed_game_catalogs > "$RUNNER_TEMP/game-community.sql"
+          d1 --yes --file "$RUNNER_TEMP/game-community.sql"
+          d1 --json --command="SELECT count(*) AS n FROM apps a JOIN app_stats s ON s.app_id=a.id WHERE a.active=1 AND a.title_id='catalog:'||a.id" |
+            jq -e --argjson expected "$(awk 'NR==1{print $2}' "$RUNNER_TEMP/game-community.sql")" '.[0].success and .[0].results[0].n >= $expected'

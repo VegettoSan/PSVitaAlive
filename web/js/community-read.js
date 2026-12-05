@@ -95,7 +95,7 @@
                         !data.rating_histogram.every(natural) ||
                         data.rating_histogram.reduce((sum, n) => sum + n, 0) !== data.ratings_count ||
                         (data.ratings_count === 0 ? data.average_rating !== null :
-                            !Number.isFinite(data.average_rating) || data.average_rating < 1 || data.average_rating > 5)) {
+                            !Number.isFinite(data.average_rating) || data.average_rating < .5 || data.average_rating > 5)) {
                         throw new Error("Invalid community ratings");
                     }
                     return data;
@@ -114,7 +114,7 @@
         const doc = panel.ownerDocument;
         const find = id => panel.querySelector("#" + id);
         const participate = find("community-participate");
-        if (participate && production && /^[-a-z0-9_]{1,128}$/i.test(appId)) {
+        if (participate && production && /^[a-z0-9][a-z0-9._-]{0,127}$/i.test(appId)) {
             const accounts = new URL("/account/", ACCOUNTS_ORIGIN);
             if (typeof titleId === "string" && /^[a-z0-9]{9}$/i.test(titleId)) {
                 accounts.searchParams.set("title_id", titleId.toUpperCase());

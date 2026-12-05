@@ -66,7 +66,7 @@ assert "attempted_=false;due_=now;" in tick[reconcile:tick.index("stagePost_=fal
 scheduler = tick[tick.index("if(loadPublicStats&&allowed&&!wanted_.empty()", reconcile):]
 assert "&&thread_<0&&now>=due_" in scheduler and "start(false)" in scheduler
 assert "start(true)" not in scheduler and "submitStage" not in scheduler
-assert 'const auto& accountStats=community_.betaStatsFor(it.id);' in src
+assert 'const auto& accountStats=community_.betaStatsFor(communityKey);' in src
 assert 'const auto& s=community_.betaLinked()&&accountStats.valid?accountStats:community_.stats();' in src
 print("Stage POST refreshes the matching public detail counter without retrying writes")
 
@@ -155,7 +155,7 @@ assert "COMM_ACCOUNT_COMMENTS_PUBLISHED" in account_draw and "COMM_ACCOUNT_APPS_
 print("Vita keeps the beta-session candidate in the store data directory and checks it over authenticated HTTPS")
 
 account_leave = src.split("void FullCatalogScreen::leaveCommunityAccount(){",1)[1].split("void FullCatalogScreen::composeCommunityComment",1)[0]
-assert "communityResumeComments_" in account_leave and "catalogView()[i].id==communityAppId_" in account_leave
+assert "communityResumeComments_" in account_leave and "communityCatalogKey(state_.catalog,catalogView()[i].id)==communityAppId_" in account_leave
 assert "communityCommentAction_=communityRatings_?-1:0;" in account_leave
 assert "communityRatings_=communityResumeRatings_;" in account_leave
 assert "if(action==0&&communityBetaMode_)composeCommunityComment();" in src

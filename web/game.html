@@ -13,6 +13,7 @@
 
     <link rel="stylesheet" href="css/main.css">
     <link rel="stylesheet" href="css/game.css">
+    <link rel="stylesheet" href="css/community-read.css?v=20261205-stickers">
 </head>
 
 <body>
@@ -136,6 +137,33 @@
                 <div id="game-other-links" class="game-links"></div>
             </section>
 
+            <section id="game-community" class="game-section community-read" aria-labelledby="community-heading" hidden>
+                <header class="community-read-header">
+                    <h2 id="community-heading">Community</h2>
+                    <span id="community-synthetic" class="community-badge" hidden>Test data</span>
+                    <a id="community-participate" class="community-button community-participate" rel="noreferrer" hidden>Comment or rate</a>
+                </header>
+                <div class="community-read-grid">
+                    <section class="community-discussion" aria-labelledby="community-comments-heading">
+                        <h3 id="community-comments-heading">Comments</h3>
+                        <p id="community-root-status" class="community-status" role="status"></p>
+                        <ol id="community-root-list" class="community-comment-list"></ol>
+                        <button type="button" id="community-root-more" class="community-button" hidden>Load more comments</button>
+                        <details id="community-stickers" class="community-sticker-gallery" hidden>
+                            <summary>Browse stickers</summary>
+                            <p id="community-sticker-status" class="community-status" role="status"></p>
+                            <ul id="community-sticker-grid" class="community-sticker-grid" aria-label="Community stickers"></ul>
+                        </details>
+                    </section>
+                    <section class="community-ratings" aria-labelledby="community-ratings-heading">
+                        <h3 id="community-ratings-heading">Ratings</h3>
+                        <p id="community-rating-overview" class="community-status" role="status"></p>
+                        <ol id="community-rating-breakdown" class="community-rating-breakdown" aria-label="Ratings by star count" hidden></ol>
+                        <button type="button" id="community-ratings-retry" class="community-button" hidden>Retry ratings</button>
+                    </section>
+                </div>
+            </section>
+
         </article>
     </main>
 
@@ -151,7 +179,8 @@
     <script src="js/catalog-schema-v2.js?v=20261129b"></script>
     <script src="js/data.js?v=20261129b"></script>
     <script src="js/components.js"></script>
-    <script src="js/game-page.js"></script>
+    <script src="js/community-read.js?v=20261205-games"></script>
+    <script src="js/game-page.js?v=20261205-community"></script>
     <script src="js/multi-game-page.js"></script>
 
 </body>
