@@ -154,7 +154,7 @@
       "version": "v.1.0.0"
     },
     "AIRV00001": {
-      "version": "1.03"
+      "version": "1.05"
     },
     "ALEX00001": {
       "version": "vpk"
@@ -2119,7 +2119,7 @@
       "version": "v.1.1"
     },
     "MHRE00001": {
-      "version": "0.10.12"
+      "version": "0.10.13"
     },
     "MIDI00001": {
       "version": "v.1.0"
@@ -3991,7 +3991,7 @@
       "version": "1.5"
     },
     "VISN00001": {
-      "version": "build-18"
+      "version": "build-19"
     },
     "VITABOOKS": {
       "version": "v.1.0"
