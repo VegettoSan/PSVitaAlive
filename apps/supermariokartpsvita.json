@@ -16,10 +16,10 @@
   "v": "00.03-preview",
   "vd": "2022-12-10",
   "sz": 52232846,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/supermariokartpsvita/6ff2ceb7d9a17487b6adbf7a774b37121cc7cb2d5660c2c6c9abadd2e377a78b.png",
+  "ic": "https://archive.org/download/psvitaalive-supermariokartpsvita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/supermariokartpsvita/022e39895b734d8743ea227a8fd1a91249aa7bff6138e06107238fbf41df2e41.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/supermariokartpsvita/7b443cc97d32222641841f5101feb8601706cd7f8553a20198ec34e870d41db8.png"
+    "https://archive.org/download/psvitaalive-supermariokartpsvita/shot_01.png",
+    "https://archive.org/download/psvitaalive-supermariokartpsvita/shot_02.png"
   ],
   "sn": "Orbit",
   "si": "gh:569336873",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/Comet-Games/SuperMarioKartPSVita/releases/download/00.03/Build9.vpk",
+      "u": "https://archive.org/download/psvitaalive-supermariokartpsvita/supermariokartpsvita%20v00.03-preview.vpk",
       "rec": true
     }
   ]
