@@ -520,3 +520,11 @@
     .author-card h2 { font-size: 1rem; }
     .author-card-bio { font-size: .76rem; -webkit-line-clamp: 2; }
 }
+
+/* Keep the shared fallback tile intact; custom avatars keep their circular frame. */
+.author-card-avatar:has(img[src$="/authors/icon/autoricon.png"]) {
+    border-radius: 0;
+    border-color: transparent;
+    background: transparent;
+    box-shadow: none;
+}

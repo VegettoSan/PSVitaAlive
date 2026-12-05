@@ -778,3 +778,11 @@
     .author-profile { grid-template-columns: 72px minmax(0, 1fr); gap: 12px; padding: 14px; }
     .author-avatar { width: 72px; height: 72px; }
 }
+
+/* Keep the shared fallback tile intact; custom avatars keep their circular frame. */
+.author-avatar:has(img[src$="/authors/icon/autoricon.png"]) {
+    border-radius: 0;
+    border-color: transparent;
+    background: transparent;
+    box-shadow: none;
+}
