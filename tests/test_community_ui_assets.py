@@ -178,7 +178,7 @@ print("Vita keeps the beta-session candidate in the store data directory and che
 
 account_leave = src.split("void FullCatalogScreen::leaveCommunityAccount(){",1)[1].split("void FullCatalogScreen::composeCommunityComment",1)[0]
 assert "communityResumeComments_" in account_leave and "communityCatalogKey(state_.catalog,catalogView()[i].id)==communityAppId_" in account_leave
-assert "communityCommentAction_=communityRatings_?-1:0;" in account_leave
+assert "communityCommentAction_=-1;" in account_leave
 assert "communityRatings_=communityResumeRatings_;" in account_leave
 assert "if(action==0&&communityBetaMode_)composeCommunityComment();" in src
 assert 'if(slot==0&&communityBetaMode_){communityCommentAction_=0;composeCommunityComment();}' in src
@@ -374,3 +374,14 @@ assert queue_poll.count("communityPreviousPages_.clear();communityPageTotal_.res
 assert "false,true,commentJobTotal_" in comment_retry
 assert 'standardUrl+"&total=omit"' in net and "commentOmitLegacy_.store(true)" in net
 assert "restoreCommunityTotal(receivedPage_,commentJobTotal_)" in net
+
+# Initial load must not latch the Compose footer. The first populated card
+# receives Down; the empty initial page still offers the existing compose action.
+assert "communityCommentAction_=-1;" in queue_open
+assert "communityBetaMode_&&!ratings?0:-1" not in queue_open
+provisional=modal.split("if(!haveCards&&communityCommentAction_<0&&communityCursor_.empty()&&!havePrev&&!haveNext){",1)[1].split("if(!haveCards&&communityCommentAction_<0)communityCommentAction_=first;",1)[0]
+assert "activateCommunityFooter(first)" in provisional and "return;" in provisional
+assert "communityCommentAction_=" not in provisional
+assert "moveCommunityCards(1,true);" in modal
+assert "communityCommentAction_==0||(!page.size&&communityCommentAction_<0)" in screen
+print("Initial comment focus starts on the first row without disabling compose for empty pages")

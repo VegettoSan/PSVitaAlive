@@ -11266,7 +11266,7 @@ void FullCatalogScreen::leaveCommunityAccount(){
             communityAccountOnly_=communityAccountAutoLink_=communityAccountRefreshProfile_=false;
             communityAccountConfirmSignOut_=communityAccountConfirmRecovery_=communityAccountShowingRecovery_=false;
             communityRatings_=communityResumeRatings_;communityResumeRatings_=false;
-            communityFocus_=communityRatings_?1:0;communityCommentAction_=communityRatings_?-1:0;
+            communityFocus_=communityRatings_?1:0;communityCommentAction_=-1;
             communityPageRequested_=communityStageStatsRequested_=communityCachedThisPage_=false;
             communityTouch_=communityTouchMoved_=touchDown_=false;chromeConfirmAwaitRelease_=true;
             return;
@@ -11329,7 +11329,9 @@ void FullCatalogScreen::openCommunity(bool ratings){
     communityBetaMode_=::psvitaalive::CommunityPreview::accountBetaAvailable();
     communityPageAuthenticated_=communityBetaMode_&&community_.betaLinked();
     if(communityBetaMode_&&ratings)communityFocus_=1;
-    communityCommentAction_=communityBetaMode_&&!ratings?0:-1;
+    // The first rendered card owns focus; composing stays usable as a
+    // temporary default while the initial page is loading or empty.
+    communityCommentAction_=-1;
     communityIcon_=catalogView()[i].icon.empty()?catalogView()[i].cover:catalogView()[i].icon;
     communityTouch_=communityTouchMoved_=false;touchDown_=false;communityHeaderFocus_=false;
     chromeConfirmAwaitRelease_=true;
@@ -11620,6 +11622,12 @@ void FullCatalogScreen::handleCommunityInput(uint32_t pressed){
         const bool haveNext=page.valid&&!page.next.empty()&&communityPreviousPages_.size()<256;
         const int first=communityBetaMode_?0:havePrev?1:haveNext?2:-1;
         auto enabled=[&](int i){return i==0?communityBetaMode_:i==1?havePrev:i==2?haveNext:false;};
+        if(!haveCards&&communityCommentAction_<0&&communityCursor_.empty()&&!havePrev&&!haveNext){
+            // Keep the compose default transient, even if the user presses
+            // Down while the read is running. Ready cards retain list focus.
+            if((pressed&SCE_CTRL_CROSS)&&first>=0)activateCommunityFooter(first);
+            return;
+        }
         if(!haveCards&&communityCommentAction_<0)communityCommentAction_=first;
         if(communityCommentAction_>=0){
             if(!enabled(communityCommentAction_))communityCommentAction_=first;
