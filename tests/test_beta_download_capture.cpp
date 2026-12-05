@@ -19,6 +19,14 @@ int main() {
     assert(!eligibleCandidate("../unsafe", "VITASHELL", "Download", "vpk", false, false, true));
     assert(!eligibleCandidate("valid-slug", "VITASHELL", "Download", "vpk", false, false, false));
     assert(!eligibleCandidate("valid-slug", "VITASHELL", "Game Files", "zip", false, false, true));
+    assert(eligibleCandidate("valid-slug", "VITASHELL", "Game Files", "zip", false, true, true));
+    assert(eligibleCandidate("valid-slug", "VITASHELL", "Data Files", "zip", false, true, true));
+    assert(!eligibleCandidate("valid-slug", "VITASHELL", "Plugin", "zip", false, true, true));
+    assert(eligibleCandidate("valid-slug", "VITASHELL", "Plugin", "skprx", false, true, true));
+    assert(eligibleCandidate("valid-slug", "VITASHELL", "Plugins", "suprx", false, true, true));
+    assert(!eligibleCandidate("valid-slug", "VITASHELL", "Plugins", "suprx", false, true, false));
+    assert(!eligibleCandidate("valid-slug", "VITASHELL", "Game Files", "zip", true, true, true));
+
     assert(!eligibleCandidate("valid-slug", "VITASHELL", "Download", "vpk", true, false, true));
     assert(!eligibleCandidate("valid-slug", "VITASHELL", "Download", "vpk", false, true, true));
     assert(countsFinalization(1, 200, 0));

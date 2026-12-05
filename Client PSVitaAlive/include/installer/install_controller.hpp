@@ -204,6 +204,9 @@ public:
 private:
 #if defined(PSVA_ACCOUNT_BETA_ENABLED) || defined(PSVA_COMMUNITY_RELEASE_CANDIDATE)
     beta_download::Outbox betaDownloadOutbox_;
+#ifdef PSVA_COMMUNITY_RELEASE_CANDIDATE
+    std::atomic<uint32_t> queuedCommunityTransferGeneration_{0};
+#endif
 #endif
     std::atomic<bool> queueProtection_{false};
     std::atomic<bool> installedDataProtection_{false};

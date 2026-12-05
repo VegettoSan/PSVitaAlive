@@ -174,6 +174,7 @@ struct Routing {
 struct ResultDetails {
     std::string stage, fileName, installPath, titleId, savedZipPath;
     bool liveAreaOk=false, needsReboot=false, archiveSourceUnavailable=false;
+    uint32_t communityTransferGeneration=0; // Live only; never serialized.
 };
 enum class Component { App, GameFiles, DataFiles, Plugin, SavedZip, SystemPackage, PspMedia, Other };
 struct Step {
@@ -221,6 +222,16 @@ struct Job {
     std::string iconUrl; // live UI only; never serialized
     std::string iconCacheKey; // opaque display-only v3 app cache identity
 };
+// One event per completed app group with a newly transferred primary VPK.
+inline uint32_t completedCommunityDownloadGeneration(const Job& job) {
+    if(job.aborted || job.state!=State::Completed || job.steps.empty()) return 0;
+    uint32_t generation=0;
+    for(const auto& step:job.steps){
+        if(step.state!=State::Completed)return 0;
+        if(step.details.communityTransferGeneration)generation=step.details.communityTransferGeneration;
+    }
+    return generation;
+}
 // Preserve the old Install All receipt rule: only all selected Game/Data
 // components successful, and no deliberate abort. App receipt is independent.
 inline bool shouldWriteDataRevision(const Job& j) {

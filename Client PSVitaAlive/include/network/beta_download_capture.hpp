@@ -24,14 +24,23 @@ inline bool validAppId(std::string_view value) {
         if (!((c >= 'a' && c <= 'z') || (c >= '0' && c <= '9') || c == '-' || c == '_')) return false;
     return value.front() != '-' && value.front() != '_';
 }
+inline bool isCountableDataLink(std::string_view type){
+    return type=="Data Files" || type=="Game Files";
+}
+inline bool isCountablePluginLink(std::string_view type){
+    return type=="Plugin" || type=="Plugins" || type=="plugin" || type=="plugins";
+}
 inline bool eligibleCandidate(std::string_view appId, std::string_view titleId,
                               std::string_view linkType, std::string_view extension,
                               bool background, bool extracted, bool primary) {
     if (!primary || !validAppId(appId) || titleId.size() != 9) return false;
     for (const char c : titleId)
         if (!((c >= 'A' && c <= 'Z') || (c >= '0' && c <= '9'))) return false;
+    if(background)return false;
+    if(isCountableDataLink(linkType))return extension=="zip"&&extracted;
+    if(isCountablePluginLink(linkType))return extension=="skprx"||extension=="suprx";
     return (linkType == "Download" || linkType == "download" || linkType == "Downloads") &&
-        extension == "vpk" && !background && !extracted;
+        extension == "vpk" && !extracted;
 }
 
 struct Completion { std::string appId, eventId; };
@@ -63,7 +72,11 @@ inline EventId makeUuidV4(std::array<unsigned char, 16> random) {
 // events from disk. The event ID stays fixed until ACK within this process.
 class Outbox {
 public:
+#ifdef PSVA_COMMUNITY_RELEASE_CANDIDATE
+    static constexpr uint32_t capacity = 128; // One protected queue admits up to 100 apps.
+#else
     static constexpr uint32_t capacity = 8;
+#endif
     void enable(bool enabled) noexcept {
         auto generation = generation_.load(std::memory_order_relaxed);
         if ((generation & 1u) != static_cast<unsigned>(enabled))

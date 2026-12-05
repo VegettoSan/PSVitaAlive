@@ -1641,6 +1641,9 @@ bool InstallController::startQueuedStep(const queue::Session& session, queue::To
         if(size!=step.expectedBytes)return false;
     }
     queuedToken_ = token;
+#ifdef PSVA_COMMUNITY_RELEASE_CANDIDATE
+    queuedCommunityTransferGeneration_.store(0,std::memory_order_relaxed);
+#endif
     queueTransferPausable_.store(false,std::memory_order_release);
     bindQueuedSignals(nullptr);
     queueLiveStaging_.reset();
@@ -1883,8 +1886,23 @@ bool InstallController::settleQueuedStep(queue::Session& session, const QueuedIn
     details.liveAreaOk = observed.liveAreaOk;
     details.needsReboot = observed.needsReboot;
     details.archiveSourceUnavailable = observed.archiveSourceUnavailable;
+#ifdef PSVA_COMMUNITY_RELEASE_CANDIDATE
+    if(outcome==queue::Outcome::Completed)
+        details.communityTransferGeneration=queuedCommunityTransferGeneration_.load(std::memory_order_relaxed);
+#endif
     if (!session.settle(token, outcome, true, observed.needsReboot, observed.message, std::move(details)))
         return false;
+#ifdef PSVA_COMMUNITY_RELEASE_CANDIDATE
+    // The worker has exited before settlement. Producer ownership is exclusive.
+    if(const auto* job=session.find(token.job)){
+        const auto generation=queue::completedCommunityDownloadGeneration(*job);
+        if(generation&&generation==betaDownloadOutbox_.captureGeneration()){
+            std::array<unsigned char,16> random{};
+            if(RAND_bytes(random.data(),static_cast<int>(random.size()))==1)
+                betaDownloadOutbox_.publish(generation,job->appId,beta_download::makeUuidV4(random));
+        }
+    }
+#endif
     queuedAcknowledging_ = true;
     acknowledgeResult();
     queuedAcknowledging_ = false;
@@ -2409,6 +2427,21 @@ int InstallController::workerMain() {
     setState(InstallStatus::State::Installing, ::psvitaalive::L(::psvitaalive::TextId::InstMsgPreparingInstall));
     diagnostics::log(std::string("[Installer] installing job=") + activeJobId_ + " file=" + job->finalPath);
 
+#ifdef PSVA_COMMUNITY_RELEASE_CANDIDATE
+    const auto recordVerifiedCommunityTransfer=[&](){
+        if(!beta_download::countsFinalization(job->betaDownloadGeneration,job->downloadedSize,
+                                               job->bytesBeforeTransfer)||
+           job->betaDownloadGeneration!=betaDownloadOutbox_.captureGeneration())return;
+        if(job->queueManaged){
+            queuedCommunityTransferGeneration_.store(job->betaDownloadGeneration,std::memory_order_relaxed);
+        }else{
+            std::array<unsigned char,16> random{};
+            if(RAND_bytes(random.data(),static_cast<int>(random.size()))==1)
+                betaDownloadOutbox_.publish(job->betaDownloadGeneration,pendingAppId_,
+                                            beta_download::makeUuidV4(random));
+        }
+    };
+#endif
     // --- Plugin link: copy binary to extract_path + append config.txt line (no VPK/ZIP path) ---
     if (isPluginLinkType(activeLinkType_)) {
         setStage("Plugin");
@@ -2542,6 +2575,9 @@ int InstallController::workerMain() {
         setState(InstallStatus::State::Completed,
             ::psvitaalive::L(::psvitaalive::TextId::InstMsgPluginInstalled));
         resultShownAtMs_.store(0); // no auto-dismiss — UI shows reboot modal
+#ifdef PSVA_COMMUNITY_RELEASE_CANDIDATE
+        recordVerifiedCommunityTransfer();
+#endif
         diagnostics::log("[Installer] plugin install completed — reboot required");
         downloads_.cleanupCompletedJob(activeJobId_);
         activeJobId_.clear();
@@ -2553,17 +2589,12 @@ int InstallController::workerMain() {
     FormatDetector payloadDetector;
     const DetectResult downloadedPayload = payloadDetector.detectFile(job->finalPath);
 #ifdef PSVA_COMMUNITY_RELEASE_CANDIDATE
-    // Reuse the installer’s payload check; a .vpk name alone cannot vouch for
-    // an HTML/error body. Report a completed transfer, never an install result.
-    if (downloadedPayload.matchedByMagic && downloadedPayload.format == FileFormat::Vpk &&
-        beta_download::countsFinalization(job->betaDownloadGeneration, job->downloadedSize,
-                                         job->bytesBeforeTransfer) &&
-        job->betaDownloadGeneration == betaDownloadOutbox_.captureGeneration()) {
-        std::array<unsigned char, 16> random{};
-        if (RAND_bytes(random.data(), static_cast<int>(random.size())) == 1)
-            betaDownloadOutbox_.publish(job->betaDownloadGeneration, pendingAppId_,
-                                        beta_download::makeUuidV4(random));
-    }
+    // Only count verified primary VPKs or catalog Data/Game Files ZIPs.
+    // An HTML/error body with an archive extension never counts.
+    const bool communityDataZip=beta_download::isCountableDataLink(activeLinkType_);
+    if(downloadedPayload.matchedByMagic&&
+       downloadedPayload.format==(communityDataZip?FileFormat::Zip:FileFormat::Vpk))
+        recordVerifiedCommunityTransfer();
 #endif
     // VPK-looking ZIPs are still recoverable when the user requested extraction.
     // Keep this in sync with InstallDispatcher ZIP routing.

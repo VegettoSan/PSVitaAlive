@@ -25,6 +25,30 @@ static Snapshot snap(const Session& s,uint64_t free, Space remaining={}) {
 }
 int main() {
     {
+        Job grouped;
+        grouped.installAll=true;
+        grouped.steps.resize(2);
+        grouped.steps[0].state=State::Completed;
+        grouped.steps[0].details.communityTransferGeneration=3;
+        grouped.state=State::Running;
+        assert(completedCommunityDownloadGeneration(grouped)==0);
+        grouped.state=State::Partial;
+        grouped.steps[1].state=State::Failed;
+        assert(completedCommunityDownloadGeneration(grouped)==0);
+        grouped.state=State::Completed;
+        grouped.steps[1].state=State::Completed;
+        assert(completedCommunityDownloadGeneration(grouped)==3);
+        grouped.aborted=true;
+        assert(completedCommunityDownloadGeneration(grouped)==0);
+        Job next=grouped;
+        next.aborted=false;next.installAll=false;next.steps.resize(1);
+        next.steps[0].details.communityTransferGeneration=5;
+        assert(completedCommunityDownloadGeneration(next)==5);
+        next.steps[0].details.communityTransferGeneration=0;
+        assert(completedCommunityDownloadGeneration(next)==0);
+    }
+
+    {
         using psvitaalive::ui::queueFailureReportEligible;
         assert(queueFailureReportEligible(true,false,"zip_fread failed","Extracting"));
         assert(queueFailureReportEligible(true,false,"promote failed","Installing"));

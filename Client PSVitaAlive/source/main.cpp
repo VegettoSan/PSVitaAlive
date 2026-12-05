@@ -602,7 +602,9 @@ int main(){
         step.destination=zipDestination; step.zrif=link.zrif; step.linkType=link.type;
 #ifdef PSVA_COMMUNITY_RELEASE_CANDIDATE
         step.primaryHomebrewDownload=screen.activeCatalog()==psvitaalive::ui::CatalogType::Homebrew &&
-            !item.downloadUrl.empty() && link.url==item.downloadUrl;
+            ((!item.downloadUrl.empty()&&link.url==item.downloadUrl)||
+             psvitaalive::beta_download::isCountableDataLink(link.type)||
+             psvitaalive::beta_download::isCountablePluginLink(link.type));
 #endif
         step.contentId=link.contentId; step.pluginSection=link.section; step.pluginLine=link.line;
         step.expectedBytes=psvitaalive::chooseSelectedLinkSizeBytes(
@@ -625,7 +627,7 @@ int main(){
             step.zrif,step.linkType,step.contentId,item.name,step.expectedBytes,
             step.pluginSection,step.pluginLine,screen.installAllSpaceApproved(),
 #ifdef PSVA_COMMUNITY_RELEASE_CANDIDATE
-            step.primaryHomebrewDownload
+            step.primaryHomebrewDownload&&!screen.installAllSpaceApproved()
 #else
             false
 #endif

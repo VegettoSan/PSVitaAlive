@@ -11351,7 +11351,7 @@ bool FullCatalogScreen::canReadCommentsDuringDownload() const {
 
 void FullCatalogScreen::tickCommunity(){
     tickCommunityStickers();
-    bool receiptAllowed=false;
+    bool receiptAllowed=false,queuedReceiptAllowed=false;
 #ifdef PSVA_COMMUNITY_RELEASE_CANDIDATE
     if(betaDownloadTrialAck_){
         const auto ack=community_.takeBetaDownloadTrialAck();
@@ -11365,7 +11365,13 @@ void FullCatalogScreen::tickCommunity(){
         if(community_.betaRestoring()&&community_.betaMessage()!="COMM_ACCOUNT_ACTIVITY_ERROR")
             community_.requestBetaActivity();
     }
-    if(receiptAllowed&&community_.betaLinked()&&betaDownloadTrialPeek_){
+    using InstallPhase=::psvitaalive::InstallStatus::State;
+    queuedReceiptAllowed=queueProtected_&&queueSession_&&!queueSession_->cancelRequested()&&
+        queueStatus_.state==InstallPhase::Downloading&&queueStatus_.stage=="Downloading"&&
+        !queueStatus_.zipRecoveryAvailable&&!queuePauseTransition_&&!queueGlobalPaused_&&
+        !queueWaitingSpace_&&!gProtectionActive&&!installProgressActive_&&
+        !catalogLoading_&&!selfUpdateBusy_.load()&&!isTransitioning();
+    if((receiptAllowed||queuedReceiptAllowed)&&community_.betaLinked()&&betaDownloadTrialPeek_){
         const auto event=betaDownloadTrialPeek_();
         if(!event.eventId.empty())community_.sendBetaDownloadTrial(event.eventId,event.appId);
     }
@@ -11413,7 +11419,7 @@ void FullCatalogScreen::tickCommunity(){
         !touchDown_&&!verticalNavHeld_&&catalogSwitchCooldownFrames_==0;
     const bool canReadQueue=selected&&communityVisible_&&!communityRatings_&&
         !communityDraftPreview_&&canReadCommentsDuringDownload();
-    community_.tick(id,allowed,true,receiptAllowed,snapshotAllowed,canReadQueue);
+    community_.tick(id,allowed,true,receiptAllowed||queuedReceiptAllowed,snapshotAllowed,canReadQueue);
     if(rankingWanted&&!snapshotAllowed&&
        (state_.catalog!=CatalogType::Homebrew||state_.mode!=UiMode::FULL_CATALOG)){
         pendingCatalogOrder_=CatalogOrder::Default;catalogRankingRequested_=false;

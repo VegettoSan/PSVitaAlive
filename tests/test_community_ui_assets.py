@@ -234,7 +234,7 @@ assert "queueProtected_" not in queue_open and "if(queueVisible_||installProgres
 queue_poll = src.split("void FullCatalogScreen::tickCommunity(){",1)[1].split("void FullCatalogScreen::handleCommunityInput",1)[0]
 assert "if(communityVisible_&&(queueVisible_||installProgressActive_" in queue_poll
 assert "const bool allowed=selected&&!queueProtected_&&!queueVisible_" in queue_poll
-assert "community_.tick(id,allowed,true,receiptAllowed,snapshotAllowed,canReadQueue);" in queue_poll
+assert "community_.tick(id,allowed,true,receiptAllowed||queuedReceiptAllowed,snapshotAllowed,canReadQueue);" in queue_poll
 assert "snapshotAllowed=CommunityPreview::accountBetaAvailable()&&receiptAllowed&&!queueVisible_" in queue_poll
 assert "automaticCatalogSnapshotReady()" in queue_poll
 assert "catalogRanking_?!allowCatalogRanking" in net
@@ -262,8 +262,12 @@ assert "betaDownloadTrialEnable_(community_.betaLinked())" in queue_poll
 assert "receiptAllowed=!queueProtected_" in queue_poll
 assert "sendBetaDownloadTrial(event.eventId,event.appId)" in queue_poll
 assert "betaDownloadCountFor(communityAppId_)" in screen
-assert "receiptAllowed&&community_.betaLinked()&&betaDownloadTrialPeek_" in queue_poll
-print("Release capture is scoped to the confirmed app and yields to downloads")
+assert "(receiptAllowed||queuedReceiptAllowed)&&community_.betaLinked()&&betaDownloadTrialPeek_" in queue_poll
+installer=(root / "source/installer/install_controller.cpp").read_text(encoding="utf-8")
+assert "queue::completedCommunityDownloadGeneration(*job)" in installer
+assert "queuedCommunityTransferGeneration_.store(job->betaDownloadGeneration" in installer
+assert 'queueStatus_.state==InstallPhase::Downloading&&queueStatus_.stage=="Downloading"' in queue_poll
+print("Release capture emits once per successful app group and yields to installation")
 
 assert "dragon-ball-tap-battle" not in queue_poll + queue_open + screen
 assert 'text(96,107,400,WHITE,1.30f,communityName_);' in screen

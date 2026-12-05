@@ -1,0 +1,27 @@
+id: 2026-12-05-0224-final
+title: PSVitaAlive 02.24 - Community Update
+enabled: true
+
+---
+
+# PSVitaAlive 02.24 is available!
+
+## Community in all four catalogs
+- Read and reply to comments in Homebrew, PS Vita Games, PSP and PS1.
+- Rate titles from 0.5 to 5 stars and see the community average.
+- Preview your comment before sending. Add a sticker or post one on its own.
+
+## Your account and a smoother store
+- Open Account on Vita and scan the QR. Sign in with a passkey in your browser, without email or GitHub. Save your recovery codes.
+- Browse Community, links and screenshots with the D-pad or left stick. Press X to open the highlighted item.
+
+## Fewer requests, same catalog
+- Community stats load together once at startup, reducing server traffic. A confirmed download or rating updates only that title.
+- Install All counts once; eligible standalone VPK, Game Files, Data Files and plugin downloads count separately.
+
+## Get version 02.24
+Open the store with automatic updates enabled, or install the official PSVitaAlive.vpk over your existing app using VitaShell.
+
+https://github.com/VegettoSan/PSVitaAlive/releases/tag/02.24
+
+Thank you for supporting PSVitaAlive!
