@@ -10949,10 +10949,16 @@ void FullCatalogScreen::handleCommunityStickerInput(uint32_t pressed){
         communityStickerTarget_=stickerGrid::reveal(communityStickerTarget_,communityStickerFocus_,count);
     }else if(pressed&SCE_CTRL_CROSS)useCommunitySticker(old);
 }
-void FullCatalogScreen::drawCommunityStickerImage(const ::psvitaalive::community_stickers::Entry* item,int x,int y,int size){
+void FullCatalogScreen::drawCommunityStickerImage(const ::psvitaalive::community_stickers::Entry* item,int x,int y,int size,bool fill){
     if(item)for(auto& slot:communityStickerTextures_)
         if(slot.texture&&slot.url==item->thumbnail){
             slot.lastUse=sceKernelGetProcessTimeWide();
+            if(fill&&slot.crop.side){
+                const float ratio=static_cast<float>(size)/slot.crop.side;
+                vita2d_draw_texture_part_scale(slot.texture,x,y,slot.crop.x,slot.crop.y,
+                    slot.crop.side,slot.crop.side,ratio,ratio);
+                return;
+            }
             const float w=static_cast<float>(vita2d_texture_get_width(slot.texture));
             const float h=static_cast<float>(vita2d_texture_get_height(slot.texture));
             const float ratio=static_cast<float>(size)/std::max(w,h);
@@ -11012,7 +11018,7 @@ void FullCatalogScreen::tickCommunityStickers(){
                 auto slot=std::min_element(communityStickerTextures_.begin(),communityStickerTextures_.end(),
                     [](const auto& a,const auto& b){return a.lastUse<b.lastUse;});
                 scheduleTextureFree(slot->texture);
-                *slot={std::move(pixels.url),tex,now};
+                *slot={std::move(pixels.url),tex,now,pixels.crop};
                 // Successful images can be reloaded immediately from disk after an LRU eviction.
                 // Keep the retry delay only for incomplete or failed requests.
                 for(auto& attempt:communityStickerAttempts_)if(attempt.first==slot->url)attempt={};
@@ -11765,7 +11771,7 @@ void FullCatalogScreen::drawCommunity(){
                 const int y=stickerGrid::top+(i/stickerGrid::columns)*stickerGrid::pitch-shift;
                 const bool focused=i==communityStickerFocus_;
                 box(x,y,stickerGrid::tile,stickerGrid::tile,false);
-                drawCommunityStickerImage(&item,x+5,y+5,stickerGrid::tile-10);
+                drawCommunityStickerImage(&item,x+3,y+3,stickerGrid::tile-6,true);
                 if(focused)skin::focus(x,y,stickerGrid::tile,stickerGrid::tile,ACCENT);
                 else if(item.id==communityDraftSticker_)
                     vita2d_draw_fill_circle(x+stickerGrid::tile-10,y+10,4,ACCENT);

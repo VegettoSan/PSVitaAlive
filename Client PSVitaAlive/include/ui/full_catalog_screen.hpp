@@ -705,7 +705,7 @@ private:
     void tickCommunityStickers();
     void handleCommunityStickerInput(uint32_t pressed);
     void useCommunitySticker(int index);
-    void drawCommunityStickerImage(const ::psvitaalive::community_stickers::Entry*, int x,int y,int size);
+    void drawCommunityStickerImage(const ::psvitaalive::community_stickers::Entry*, int x,int y,int size,bool fill=false);
     void releaseCommunityStickerTextures();
     ::psvitaalive::community_stickers::Cache communityStickerCache_;
     std::vector<::psvitaalive::community_stickers::Entry> communityStickerOptions_;
@@ -713,6 +713,7 @@ private:
         std::string url;
         vita2d_texture* texture=nullptr;
         uint64_t lastUse=0;
+        ::psvitaalive::community_stickers::ThumbCrop crop{};
     };
     std::array<StickerTexture,20> communityStickerTextures_{};
     std::array<std::pair<std::string,uint64_t>,24> communityStickerAttempts_{};

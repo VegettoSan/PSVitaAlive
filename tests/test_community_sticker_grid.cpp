@@ -1,7 +1,21 @@
 #include "ui/community_sticker_grid.hpp"
+#include <array>
 #include <cassert>
+#include "network/community_sticker_crop.hpp"
 using namespace psvitaalive::ui::sticker_grid;
 int main(){
+    std::array<unsigned char,8*8*4> pixels{};
+    for(unsigned y=2;y<6;++y)for(unsigned x=0;x<8;++x)pixels[(y*8+x)*4+3]=255;
+    auto crop=psvitaalive::community_stickers::centerCrop(pixels.data(),8,8);
+    assert(crop.x==2&&crop.y==2&&crop.side==4);
+    pixels.fill(0);
+    for(unsigned y=0;y<8;++y)for(unsigned x=1;x<5;++x)pixels[(y*8+x)*4+3]=255;
+    crop=psvitaalive::community_stickers::centerCrop(pixels.data(),8,8);
+    assert(crop.x==1&&crop.y==2&&crop.side==4);
+    pixels.fill(0);
+    crop=psvitaalive::community_stickers::centerCrop(pixels.data(),8,8);
+    assert(crop.side==8);
+
     assert(maxScroll(0)==0&&maxScroll(15)==0&&maxScroll(64)>0);
     auto first=visible(0,64); assert(first.first==0&&first.second==15);
     const float next=reveal(0,15,64);

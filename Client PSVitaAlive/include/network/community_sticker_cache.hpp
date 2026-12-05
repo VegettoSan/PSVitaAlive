@@ -1,5 +1,6 @@
 #pragma once
 #include "network/community_sticker_manifest.hpp"
+#include "network/community_sticker_crop.hpp"
 #include <atomic>
 #include <psp2/kernel/threadmgr.h>
 namespace psvitaalive::community_stickers {
@@ -11,6 +12,7 @@ public:
         std::vector<unsigned char> rgba;
         unsigned width=0,height=0;
         std::string url;
+        ThumbCrop crop{};
     };
     ~Cache(){shutdown();}
     const Manifest& manifest()const{return visible_;}

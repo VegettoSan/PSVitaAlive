@@ -108,7 +108,11 @@ bool decode(const std::string& png,Cache::Pixels& pixels){
     img.format=PNG_FORMAT_RGBA;
     std::vector<unsigned char> rgba(PNG_IMAGE_SIZE(img));
     const bool ok=png_image_finish_read(&img,nullptr,rgba.data(),0,nullptr)!=0;
-    if(ok){pixels.width=img.width;pixels.height=img.height;pixels.rgba=std::move(rgba);}
+    if(ok){
+        pixels.width=img.width;pixels.height=img.height;
+        pixels.crop=centerCrop(rgba.data(),img.width,img.height);
+        pixels.rgba=std::move(rgba);
+    }
     png_image_free(&img);
     return ok;
 }
