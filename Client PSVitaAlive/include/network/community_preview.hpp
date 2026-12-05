@@ -6,6 +6,7 @@
 #include <cstdint>
 #include <psp2/kernel/threadmgr.h>
 #include "network/community_stats.hpp"
+#include "network/community_catalog_rankings.hpp"
 #include "network/community_comments.hpp"
 #include "network/community_beta_profile.hpp"
 #include "native_transport.hpp"
@@ -14,7 +15,7 @@ class CommunityPreview {
 public:
  CommunityPreview();
  ~CommunityPreview(){shutdown();}
- void tick(const std::string& id,bool allowed,bool loadPublicStats=true,bool allowTrial=false,bool allowCatalogPrefetch=false);
+ void tick(const std::string& id,bool allowed,bool loadPublicStats=true,bool allowTrial=false,bool allowCatalogPrefetch=false,bool allowCatalogRanking=false);
  void refresh();
  bool sendTest();
  bool requestComments(const std::string& target,bool replies,const std::string& cursor,bool stage=false);
@@ -73,6 +74,10 @@ public:
  bool catalogFactsFresh(std::string_view id)const{return catalogFacts_.fresh(id,catalogFactsNow_);}
  bool catalogPrefetchReady()const{return thread_<0&&catalogFactsNow_>=catalogPrefetchAfter_;}
  bool prefetchCatalogStats(const std::string& appId);
+ bool requestCatalogRanking();
+ bool catalogRankingAvailable()const{return rankingReady_&&catalogFactsNow_-rankingAt_<120000000ULL;}
+ bool catalogRankingFailed()const{return rankingFailed_;}
+ const CatalogRankings& catalogRanking()const{return rankingVisible_;}
  CommunityCatalogFacts catalogFactsFor(std::string_view id)const{return catalogFacts_.get(id,catalogFactsNow_);}
  const CommunityStats& stats()const{return visible_;}
  const std::string& status()const{return status_;}
@@ -103,14 +108,17 @@ private:
  unsigned betaSecondsReceived_=0;
  CommunityStats betaStats_,emptyBetaStats_;
  std::string betaStatsId_,betaDownloadActiveApp_,betaDownloadConfirmedApp_;
- bool start(bool sending,bool comments=false,bool stage=false,bool stagePost=false,const std::string& prefetchId={});
+ bool start(bool sending,bool comments=false,bool stage=false,bool stagePost=false,const std::string& prefetchId={},bool ranking=false);
  SceUID thread_=-1;
  std::atomic<bool> cancel_{false},done_{false};
  std::string wanted_,active_,status_;
  CommunityStats visible_,received_,stageStats_;
  CommunityCatalogFactsCache catalogFacts_;
  uint64_t catalogFactsNow_=0,catalogPrefetchAfter_=0;
- bool catalogPrefetch_=false;
+ bool catalogPrefetch_=false,catalogRanking_=false;
+ bool rankingReady_=false,rankingFailed_=false,rankingReceivedValid_=false;
+ uint64_t rankingAt_=0;
+ CatalogRankings rankingVisible_,rankingReceived_;
  CommunityPage commentPage_,receivedPage_;
  std::string commentTarget_,commentCursor_,commentStatus_;
  bool fetchingComments_=false,commentReplies_=false;

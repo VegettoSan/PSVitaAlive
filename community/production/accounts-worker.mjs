@@ -9,6 +9,7 @@ import {readComments} from "../src/worker.js";
 import {buildPasskeys} from "../beta/passkeys.mjs";
 import {validPepper} from "../beta/recovery.mjs";
 import {recordDownload} from "./downloads.mjs";
+import {catalogRankings} from "./catalog-rankings.mjs";
 import {page,script,css} from "./accounts-panel.mjs";
 
 export const ORIGIN="https://accounts.vegettosandev.com";
@@ -58,7 +59,7 @@ export function buildAccounts({passkeyLibrary}={}){
   if(!safeQuery)return notFound();
   // Do not check D1 for unknown paths, including every historical trial route.
   if(!asset&&!routes&&!write&&!download&&!edit&&!audit&&
-   !["health","me","me/activity","device/start","device/exchange","device/approve","devices","auth/logout",
+   !["health","catalog-rankings","me","me/activity","device/start","device/exchange","device/approve","devices","auth/logout",
      "me/recovery-codes","moderation/reports"].includes(suffix)&&!/^devices\/[^/]+$/.test(suffix)&&!suffix.startsWith("passkeys/"))return notFound();
   try {
    const marker=await query(db,"SELECT purpose FROM accounts_scope WHERE singleton=1");
@@ -74,6 +75,15 @@ export function buildAccounts({passkeyLibrary}={}){
     }});
    }
    if(suffix==="health"&&method==="GET")return json({service:"PSVitaAlive Accounts",protocol:1});
+   if(suffix==="catalog-rankings"&&method==="GET"){
+    const origin=request.headers.get("Origin");
+    if(origin&&origin!==ORIGIN&&origin!==STORE)return notFound();
+    // This public cache key never includes account state.
+    if(request.headers.has("Authorization")||request.headers.has("Cookie"))return notFound();
+    return readable(request,new Response(await catalogRankings(db,query),{headers:{
+     ...headers,"Cache-Control":"public, max-age=60","Content-Type":"text/plain; charset=utf-8"
+    }}));
+   }
    if(suffix.startsWith("passkeys/"))return await passkeys(request,env,db,ORIGIN);
    if(suffix==="device/start"&&method==="POST")return await deviceStart(request,db,SITE);
    if(suffix==="device/exchange"&&method==="POST")return await deviceExchange(request,db,"passkey");

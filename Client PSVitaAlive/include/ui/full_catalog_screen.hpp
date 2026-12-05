@@ -1,5 +1,6 @@
 #pragma once
 
+#include "ui/catalog_sort_order.hpp"
 #include "network/beta_download_capture.hpp"
 #include "ui/ui_types.hpp"
 #include "ui/image_cache.hpp"
@@ -214,12 +215,13 @@ private:
     std::vector<CatalogItem> allItems_;
     std::vector<CatalogItem> items_; // existing filtered view (RAM optimization deferred)
     enum class ContentFilter {
-        All, Installed, Updates, Unrecognized, DataOrGame, Dlc, Category, Genre, Heading
+        All, Installed, Updates, Unrecognized, DataOrGame, Dlc, Category, Genre, Order, Heading
     };
     struct FilterOption {
         ContentFilter mode;
         const char* category;
         const char* labelKey;
+        CatalogOrder order=CatalogOrder::Default;
     };
     /** Browsing without search/filter reuses allItems_, avoiding a second list. */
     const std::vector<CatalogItem>& catalogView() const {
@@ -230,6 +232,10 @@ private:
     void advanceInstallFilterScan();
     bool itemMatchesCurrentFilter(const CatalogItem& item);
     void applyContentFilter(ContentFilter mode, const char* category = "");
+    void chooseCatalogOrder(CatalogOrder order);
+    void applyCatalogOrder(CatalogOrder order);
+    void sortCatalogOrder();
+    bool filterOptionSelected(const FilterOption&) const;
     bool canShowFilterButton() const;
     const FilterOption* filterOptionsForCatalog(int& count) const;
     void openFilterMenu();
@@ -414,6 +420,8 @@ private:
     std::string searchQuery_;
     SearchKeyboard keyboard_;
     ContentFilter filterMode_ = ContentFilter::All;
+    CatalogOrder catalogOrder_=CatalogOrder::Default, pendingCatalogOrder_=CatalogOrder::Default;
+    bool catalogRankingRequested_=false;
     const char* filterCategory_ = ""; // points into compiled-in menu table (no allocation)
     size_t installFilterScanNext_ = 0; // status filters scan progressively
     bool filterModalOpen_ = false;

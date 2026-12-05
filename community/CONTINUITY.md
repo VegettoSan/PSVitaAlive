@@ -423,3 +423,8 @@ Se comprobó además que Register Options genera un desafío real contra `accoun
 ### Read-only community badges in the Vita grid (2026-12-05)
 
 - Homebrew grid reuses recent confirmed details; when idle it fills visible cards through the existing anonymous API with at most one request in flight, spacing requests and giving priority to installation and downloads. No API or disk changes. Stars require votes, downloads require a positive count, and both yield to space reserved for the version and size labels. Unvisited and expired cards remain unchanged. Host checks cover scope and expiration; verify spacing on hardware.
+
+### Filter sort options (2026-12-05)
+
+- Added an independent Sort by section under Filters. Default stays newest, and A–Z / Z–A are local to each tab. The Homebrew rankings use one sparse anonymous snapshot over all active apps, sorted once per selection; missing scores/downloads go last, and a failed request keeps the current order. Rankings do not use the partial grid cache.
+- A read-only Accounts deployment adds the snapshot with no migrations, secrets, binding or flag changes. Build from main, test physical navigation/filter combinations, and do not publish a release without explicit confirmation.

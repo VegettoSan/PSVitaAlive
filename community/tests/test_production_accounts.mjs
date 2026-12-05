@@ -152,6 +152,23 @@ test("Vita can answer a stable Accounts comment and read the reply",async()=>{
  }finally{t.sqlite.close();}
 });
 
+test("catalog rankings are complete, sparse, public and use exact half-star averages",async()=>{
+ const t=fixture();
+ try{
+  const cookie=await t.register(),link=await t.link(cookie),auth={Authorization:"Bearer "+link.session_token};
+  const open={...t.env,ACCOUNTS_WRITES_OPEN:"true",ACCOUNTS_DOWNLOADS_ENABLED:"true"};
+  assert.equal((await t.call("catalog-rankings","GET",undefined,auth)).status,404);
+  assert.equal((await t.call("catalog-rankings","GET",undefined,{Origin:"https://other.example"})).status,404);
+  assert.equal(await (await t.call("catalog-rankings","GET")).text(),"PSVA-RANKINGS-1\n");
+  assert.equal((await t.call("apps/first-app/rating","PUT",{score:3.5},auth,open)).status,200);
+  assert.equal((await t.call("apps/second-app/download-events","POST",{event_id:crypto.randomUUID()},auth,open)).status,201);
+  const ranked=await t.call("catalog-rankings","GET",undefined,{Origin:"https://vegettosan.github.io"});
+  assert.equal(ranked.status,200);
+  assert.equal(ranked.headers.get("Access-Control-Allow-Origin"),"https://vegettosan.github.io");
+  assert.equal(await ranked.text(),"PSVA-RANKINGS-1\nfirst-app\t350\t1\t0\nsecond-app\t0\t0\t1\n");
+ }finally{t.sqlite.close();}
+});
+
 test("completed native downloads use their own gate, scope, budget, and idempotency",async()=>{
  const t=fixture();
  try{

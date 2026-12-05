@@ -3,8 +3,18 @@
 #include "network/community_stage.hpp"
 #include "ui/community_comment_layout.hpp"
 #include <cassert>
+#include "ui/catalog_sort_order.hpp"
 using namespace psvitaalive;
 int main(){
+ CatalogRankings rankings;
+ assert(parseCatalogRankings("PSVA-RANKINGS-1\nabc\t450\t2\t0\nother\t0\t0\t4\n",rankings));
+ assert(rankingRow(rankings,"abc").score==450&&rankingRow(rankings,"missing").votes==0);
+ assert(!parseCatalogRankings("PSVA-RANKINGS-1\nabc\t450\t0\t1\n",rankings));
+ assert(rankings.size()==2);
+ assert(!parseCatalogRankings("PSVA-RANKINGS-1\nabc\t450\t1\t0\nabc\t400\t2\t0\n",rankings));
+ assert(ui::catalogRankCompare(ui::CatalogOrder::Rated,rankingRow(rankings,"abc"),rankingRow(rankings,"other"))>0);
+ assert(ui::catalogRankCompare(ui::CatalogOrder::Downloads,rankingRow(rankings,"abc"),rankingRow(rankings,"other"))<0);
+ assert(ui::catalogNameCompare("App","apple")<0&&ui::catalogNameCompare("aPP","app")==0);
  const std::string digest(64,'a');
  assert(comment_detail::replyParentId("",true)&&comment_detail::replyParentId("",false));
  assert(comment_detail::replyParentId("comment-"+digest,true));

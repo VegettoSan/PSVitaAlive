@@ -1150,3 +1150,13 @@ COMM_DOWNLOAD_SYNC=Registrando descarga…
 COMM_REFRESH_HINT=Actualizar
 COMM_SIGN_IN_TO_COMMENT=Inicia sesión para comentar
 COMM_SIGN_IN_TO_RATE=Inicia sesión para valorar
+
+FILTER_ORDER_HEADING=Ordenar por
+FILTER_ORDER_DEFAULT=Predeterminado
+FILTER_ORDER_AZ=A–Z
+FILTER_ORDER_ZA=Z–A
+FILTER_ORDER_RATED=Mejor valoradas
+FILTER_ORDER_DOWNLOADS=Más descargadas
+FILTER_ORDER_LOADING=Cargando clasificación…
+FILTER_ORDER_APPLIED=Orden aplicado
+FILTER_ORDER_UNAVAILABLE=Clasificación no disponible. Inténtalo de nuevo.

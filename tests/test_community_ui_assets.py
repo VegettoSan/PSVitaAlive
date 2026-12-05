@@ -201,7 +201,7 @@ assert "queueProtected_" not in queue_open and "if(queueVisible_||installProgres
 queue_poll = src.split("void FullCatalogScreen::tickCommunity(){",1)[1].split("void FullCatalogScreen::handleCommunityInput",1)[0]
 assert "if(communityVisible_&&(queueVisible_||installProgressActive_" in queue_poll
 assert "const bool allowed=selected&&!queueProtected_&&!queueVisible_" in queue_poll
-assert "community_.tick(id,allowed,true,receiptAllowed,gridReady);" in queue_poll
+assert "community_.tick(id,allowed,true,receiptAllowed,gridReady&&!rankingWanted,rankingAllowed);" in queue_poll
 assert "gridIdle=receiptAllowed&&state_.mode==UiMode::FULL_CATALOG" in queue_poll
 assert "visibleRowsFull()*3" in queue_poll and "catalogFactsFresh(app)" in queue_poll
 assert "catalogPrefetch_?!allowCatalogPrefetch" in net

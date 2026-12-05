@@ -119,19 +119,19 @@ size_t writeCb(char* p,size_t a,size_t b,void* u){auto& x=*static_cast<Buffer*>(
 int progress(void* p,curl_off_t,curl_off_t,curl_off_t,curl_off_t){return static_cast<std::atomic<bool>*>(p)->load()?1:0;}
 }
 CommunityPreview::CommunityPreview():betaTransport_({stage_config::betaOrigin,stage_config::ca}){}
-bool CommunityPreview::start(bool sending,bool comments,bool stage,bool stagePost,const std::string& prefetchId){
+bool CommunityPreview::start(bool sending,bool comments,bool stage,bool stagePost,const std::string& prefetchId,bool ranking){
  const bool downloadTrial=betaJob_==BetaJob::downloadTrial;
  const bool accountJob=candidate&&(betaJob_==BetaJob::start||betaJob_==BetaJob::exchange||
   betaJob_==BetaJob::activity||betaJob_==BetaJob::recovery||betaJob_==BetaJob::signout);
  const std::string& requestApp=prefetchId.empty()?wanted_:prefetchId;
- if(thread_>=0||(!accountJob&&!downloadTrial&&(requestApp.empty()||requestApp.size()>128)))return false;
- catalogPrefetch_=!prefetchId.empty();
+ if(thread_>=0||(!ranking&&!accountJob&&!downloadTrial&&(requestApp.empty()||requestApp.size()>128)))return false;
+ catalogPrefetch_=!prefetchId.empty();catalogRanking_=ranking;
  active_=downloadTrial?betaDownloadActiveApp_:requestApp;sending_=sending;fetchingComments_=comments;stage_=stage;stagePost_=stagePost;receivedPage_={};done_.store(false);cancel_.store(false);received_={};http_=code_=0;
  thread_=sceKernelCreateThread("PSVACommunity",entry,0x10000100,128*1024,0,0,nullptr);
  if(thread_<0){status_="COMM_STATUS_WORKER";return false;}
  CommunityPreview* self=this;
  if(sceKernelStartThread(thread_,sizeof(self),&self)<0){sceKernelDeleteThread(thread_);thread_=-1;status_="COMM_STATUS_WORKER";return false;}
- if(!comments&&!stage&&!downloadTrial&&!catalogPrefetch_)status_=sending?"COMM_STATUS_SENDING":"COMM_STATUS_LOADING";
+ if(!comments&&!stage&&!downloadTrial&&!catalogPrefetch_&&!catalogRanking_)status_=sending?"COMM_STATUS_SENDING":"COMM_STATUS_LOADING";
  return true;
 }
 int CommunityPreview::entry(SceSize,void* arg){auto* self=*static_cast<CommunityPreview**>(arg);self->run();self->done_.store(true,std::memory_order_release);return 0;}
@@ -139,7 +139,7 @@ void CommunityPreview::run(){
  if(betaJob_!=BetaJob::none){runBeta();return;}
  auto rc=curl_global_init(CURL_GLOBAL_DEFAULT);if(rc!=CURLE_OK){code_=rc;return;}
  CURL* h=curl_easy_init();if(!h){code_=CURLE_FAILED_INIT;return;}
- Buffer buf{{},&cancel_,fetchingComments_?CommunityPageBytes:4096};long http=0;
+ Buffer buf{{},&cancel_,catalogRanking_?CatalogRankingsBytes:(fetchingComments_?CommunityPageBytes:4096)};long http=0;
  const auto& target=fetchingComments_?commentTarget_:active_;
  char* escaped=curl_easy_escape(h,target.c_str(),static_cast<int>(target.size()));
  if(!escaped){curl_easy_cleanup(h);code_=CURLE_OUT_OF_MEMORY;return;}
@@ -156,6 +156,7 @@ void CommunityPreview::run(){
   url+=commentReplies_?"/replies?limit=4":"/comments?limit=4";
   if(!commentCursor_.empty())url+="&cursor="+commentCursor_; // Validated base64url.
  }else url+="/stats";
+ if(catalogRanking_)url=std::string(stage_config::betaOrigin)+"/v1/accounts/catalog-rankings";
  if(stagePost_)url=std::string(stage_config::origin)+"/v1/preview/vita-comment";
  curl_slist* headers=nullptr;
  auto cleanup=[&](){curl_slist_free_all(headers);curl_easy_cleanup(h);};
@@ -204,17 +205,18 @@ void CommunityPreview::run(){
  rc=cancel_.load()?CURLE_ABORTED_BY_CALLBACK:curl_easy_perform(h);
  curl_easy_getinfo(h,CURLINFO_RESPONSE_CODE,&http);http_=static_cast<int>(http);code_=rc;cleanup();
  if(!sending_&&!stagePost_&&rc==CURLE_OK&&http==200){
-  if(fetchingComments_)parseCommunityPage(buf.body,commentTarget_,commentReplies_,receivedPage_);
+  if(catalogRanking_)rankingReceivedValid_=parseCatalogRankings(buf.body,rankingReceived_);
+  else if(fetchingComments_)parseCommunityPage(buf.body,commentTarget_,commentReplies_,receivedPage_);
   else parseCommunityStats(buf.body,active_,received_);
  }
 }
-void CommunityPreview::tick(const std::string& id,bool allowed,bool loadPublicStats,bool allowTrial,bool allowCatalogPrefetch){
+void CommunityPreview::tick(const std::string& id,bool allowed,bool loadPublicStats,bool allowTrial,bool allowCatalogPrefetch,bool allowCatalogRanking){
  const auto now=sceKernelGetProcessTimeWide();
  catalogFactsNow_=now;
  const bool trial=betaJob_==BetaJob::downloadTrial;
  const bool restoring=candidate&&betaRestoring_&&betaJob_==BetaJob::activity;
  if(id!=wanted_){betaRatingRefresh_=false;betaDetailStatsAttempted_=false;resetBetaLink();stageReady_=false;wanted_=id;visible_={};status_.clear();attempted_=false;due_=now+650000;if(!trial&&!restoring)cancel_.store(true);}
- if(catalogPrefetch_?!allowCatalogPrefetch:((trial||restoring)?!allowTrial:!allowed))cancel_.store(true);
+ if(catalogRanking_?!allowCatalogRanking:(catalogPrefetch_?!allowCatalogPrefetch:((trial||restoring)?!allowTrial:!allowed)))cancel_.store(true);
  if(betaLinked()&&now>=betaSessionUntil_&&thread_<0){
   diagnostics::log("[Community Account] session cleared: device expiry");
   removeBetaSession();betaSessionPersisted_=false;betaActivity_={};
@@ -222,7 +224,13 @@ void CommunityPreview::tick(const std::string& id,bool allowed,bool loadPublicSt
  }
  if(thread_>=0&&done_.load(std::memory_order_acquire)){
   sceKernelWaitThreadEnd(thread_,nullptr,nullptr);sceKernelDeleteThread(thread_);thread_=-1;
-  if(catalogPrefetch_){
+  if(catalogRanking_){
+   rankingFailed_=!rankingReceivedValid_||cancel_.load();
+   if(!rankingFailed_){
+    rankingVisible_=std::move(rankingReceived_);rankingReady_=true;rankingAt_=now;
+   }
+   rankingReceived_.clear();catalogRanking_=false;
+  }else if(catalogPrefetch_){
    const bool cancelled=cancel_.load();
    if(!cancelled&&received_.valid){
     catalogFacts_.remember(active_,received_,now);
@@ -277,6 +285,12 @@ bool CommunityPreview::prefetchCatalogStats(const std::string& appId){
  if(start(false,false,false,false,appId))return true;
  catalogPrefetch_=false;catalogPrefetchAfter_=catalogFactsNow_+20000000ULL;
  return false;
+}
+bool CommunityPreview::requestCatalogRanking(){
+ if(!candidate||thread_>=0)return false;
+ rankingFailed_=false;rankingReceivedValid_=false;rankingReceived_.clear();
+ if(start(false,false,false,false,{},true))return true;
+ catalogRanking_=false;rankingFailed_=true;return false;
 }
 void CommunityPreview::refresh(){if(thread_<0){attempted_=false;due_=0;}}
 bool CommunityPreview::sendTest(){return !candidate&&start(true);}
