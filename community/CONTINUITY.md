@@ -503,3 +503,6 @@ Se comprobó además que Register Options genera un desafío real contra `accoun
 - Una lista vacía confirmada invita a dejar la primera opinión o respuesta, con copy de los ocho idiomas. No se muestra la invitación durante carga, errores ni mientras están pausados los envíos por descargas.
 
 - [Compilación VitaSDK 47551359010](https://github.com/VegettoSan/PSVitaAlive/actions/runs/47551359010) de `e27c2313a702439fe1672c16abf728a455496cbc`: VPK 02.22 entregado y SFO PSVAS1178/02.22 e integridad verificados. SHA-256 del VPK: `deaaa36315426d41abdeed2493d9631373e5f7e88e2c7149f9b95bafa49c438e`. Falta la prueba física del efecto. No se publicó release.
+
+### Estándar de desplazamiento del cliente (2026-12-05)
+- [Guía de interfaz](../docs/UI_REDESIGN_INTEGRATION_20261124.md#smooth-scrolling-standard-2026-12-05): todos los desplazamientos deben sentirse fluidos como Catálogo y Stickers, con animación por cruceta/joystick y arrastre táctil directo. Verificado en el código del VPK ya entregado que Comentarios y Respuestas animan el desplazamiento por mando y siguen el dedo; no se modificó el binario y queda pendiente la verificación visual en Vita.

@@ -27,6 +27,15 @@ The same layout geometry is used for drawing and touch hit-testing. Each theme b
 - Focus uses the current global `ACCENT` (including its existing palette transition), **not** the candidate's swatch. The focused card and Save use the existing filled button sprite as a rounded 4-pixel frame, with a dark inner surface (10% accent tint) and a subtle lighter inner outline. Labels remain light. Unfocused cards have a subdued accent outline. No white-filled focus button, additional atlas, or new animation.
 - The save path must never copy `themeSetupFocus_` into the persistent theme. `applyThemeSetupFocus()` is the explicit application path. The same renderer helper is used for the grid and Save.
 
+### Smooth scrolling standard (2026-12-05)
+
+All scrollable Vita client views should move smoothly, using the main catalog and sticker picker as the visual reference. New or touched scroll views must meet this rule before shipping.
+
+- D-pad and left stick move the target position; animate the rendered position toward it with a time-based easing and settle exactly at the target. Keep navigation responsive during held input and direction changes.
+- During a touch drag, the content tracks the finger directly without added animation delay. Keep touch hit-testing, the scrollbar, focus and the rendered position aligned.
+- Clamp to the real content bounds, keep keyboard/controller focus reachable, and keep the last item fully reachable. Preserve each view's existing clipping, layout and page boundaries. Scroll motion must not restart an item's entrance effect or trigger additional network/image work.
+- Check short and long lists, sustained input, quick reversals and the top and bottom with D-pad, left stick and touch on hardware. A source or build check is not a visual Vita test.
+
 ## Performance and resource management
 
 - `skin_renderer.hpp`: nine-slice geometry is submitted in one textured draw, with GPU-visible vertices allocated from the vita2d pool. Use 16-byte alignment, geometry and capacity checks. The 2 MiB frame pool reserves at least 1 MiB at frame start; recycle only after a proven GPU idle, not an unconditional per-frame wait/reset. Maintain scene and clipping ownership. No extra framebuffer or atlas is introduced by the final theme fix.
