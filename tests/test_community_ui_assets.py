@@ -35,7 +35,7 @@ print("Community UI sprites, shared image and localized controls validated")
 modal = src.split("void FullCatalogScreen::handleCommunityInput(",1)[1].split("void FullCatalogScreen::handleCommunityTouch(",1)[0]
 assert "shoulders==SCE_CTRL_LTRIGGER" in modal and "communityRatings_=false;communityFocus_=0;" in modal
 assert "shoulders==SCE_CTRL_RTRIGGER" in modal and "communityRatings_=true;communityFocus_=0;" in modal
-assert "skin::control(ctrl_l" in screen and "skin::control(ctrl_r" in screen
+assert "skin::control(shoulder" in screen and ",ctrl_l,\"COMM_COMMENTS\")" in screen and ",ctrl_r,\"COMM_RATINGS\")" in screen
 header = src.split("if(communityHeaderFocus_){",1)[1].split("}else communityHeaderFocus_=false;",1)[0]
 assert "if(direct&SCE_CTRL_UP){communityRatings_=true;return;}" in header
 assert "if(direct&SCE_CTRL_DOWN)" in header and "if(communityRatings_)communityRatings_=false;" in header
@@ -295,3 +295,10 @@ assert "box(12,374,936,52,communityFocus_==1);" in screen
 assert "box(12,440,936,48,false);" in screen
 assert "ctrl_cross_classic,title,title" in screen
 print("Rating stars are the only focused control; X remains a direct shortcut")
+
+assert 'panelHeader("COMM_TITLE",236)' in screen
+assert 'headerTab(commentsX,!communityRatings_' in screen
+assert 'headerTab(ratingsX,communityRatings_' in screen
+assert 'community_cards::hitTab(x,y)' in src
+assert 'kStickerCommentSize=150' in src
+print("Community tabs share header rendering and touch bounds; comment stickers are enlarged")

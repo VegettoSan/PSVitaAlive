@@ -5,10 +5,17 @@
 #include <vector>
 
 namespace psvitaalive::ui::community_cards {
-constexpr int top=194;
+constexpr int tabY=18, tabHeight=40, tabWidth=246, commentsX=280, ratingsX=536;
+inline int hitTab(int x,int y){
+    if(y<tabY||y>=tabY+tabHeight)return -1;
+    if(x>=commentsX&&x<commentsX+tabWidth)return 0;
+    if(x>=ratingsX&&x<ratingsX+tabWidth)return 1;
+    return -1;
+}
+constexpr int top=141;
 constexpr int bottom=431;
 constexpr int viewport=bottom-top;
-constexpr int replyContext=64;
+constexpr int replyContext=56;
 inline int viewTop(bool replies){return top+(replies?replyContext:0);}
 inline int viewHeight(bool replies){return bottom-viewTop(replies);}
 constexpr int gap=7;

@@ -156,6 +156,9 @@ int main(){
  assert(cc::cardHeight(1,7,31)>cc::cardHeight(1,1,31));
  assert(cc::cardHeight(1,3,cc::linePitch(150))>cc::cardHeight(1,3,cc::linePitch(100)));
  assert(cc::viewTop(true)>cc::viewTop(false));
+ assert(cc::viewHeight(false)==290&&cc::viewHeight(true)==234);
+ assert(cc::hitTab(cc::commentsX,cc::tabY)==0&&cc::hitTab(cc::ratingsX,cc::tabY)==1);
+ assert(cc::hitTab(880,cc::tabY)==-1&&cc::hitTab(cc::commentsX,cc::top)==-1);
  assert(cc::viewHeight(true)<cc::viewHeight(false));
  assert(cc::limit(999,444,cc::viewHeight(true))==444-cc::viewHeight(true));
  assert(cc::reveal(0,100,340,700,cc::viewHeight(true))==100);

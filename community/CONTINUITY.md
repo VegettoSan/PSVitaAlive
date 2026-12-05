@@ -486,3 +486,7 @@ Se comprobó además que Register Options genera un desafío real contra `accoun
 - Un envío sin confirmación ahora comprueba automáticamente el mismo listado o hilo sin volver a ejecutar la escritura y conserva el borrador. Al reabrir Comentarios se solicita una página nueva como antes.
 - Reporte de Vita: solo texto llegaba; con sticker fallaba en ambos modos. En workerd se reprodujo que Fetch rechaza redirect:error antes de consultar Pages. Ahora redirect:manual rechaza 3xx sin seguirlos y permite el manifiesto validado de 64 IDs. No se repite la migración.
 - Valoraciones: el foco resaltado pertenece a las estrellas. La franja inferior conserva X y toque sin un segundo borde seleccionado.
+
+### Más espacio para la conversación (2026-12-05)
+- Vegetto confirmó en Vita el envío real de una respuesta con solo sticker tras el despliegue [47548329791](https://github.com/VegettoSan/PSVitaAlive/actions/runs/47548329791).
+- Comentarios y Valoraciones pasan a la barra superior entre el título y la batería. La lista recupera 53 px de alto en comentarios y 61 px en respuestas, sin cambiar el tamaño del texto. Los stickers publicados se muestran completos hasta 150 px. El selector de 7 columnas y el botón de valorar se conservan.

@@ -10804,7 +10804,7 @@ int draftLineHeight(){return psvitaalive::ui::community_cards::linePitch(psvitaa
 int draftVisibleLines(){return 1+(kDraftCardY+kDraftCardH-16-kDraftFirstBaseline)/draftLineHeight();}
 constexpr int kDraftButtonsY=440,kDraftButtonsH=48;
 namespace stickerGrid=::psvitaalive::ui::sticker_grid;
-constexpr int kStickerCommentSize=112;
+constexpr int kStickerCommentSize=150;
 constexpr int kStickerDraftSize=160;
 }
 
@@ -11138,7 +11138,9 @@ void FullCatalogScreen::measureCommunityCards(const ::psvitaalive::CommunityPage
         const int dateWidth=::psvitaalive::ui::uiTextWidth(&font_,.92f,"0000-00-00");
         card.authorLines=wrap(card.author,std::max(360,650-dateWidth),authorWidth);
         card.bodyLines=card.body.empty()?std::vector<std::string>{}:wrap(card.body,864,bodyWidth);
-        card.top=y;card.height=cardHeight(static_cast<int>(card.authorLines.size()),static_cast<int>(card.bodyLines.size()),pitch)+(card.stickerId.empty()?0:kStickerCommentSize+12);
+        card.top=y;
+        card.height=cardHeight(static_cast<int>(card.authorLines.size()),static_cast<int>(card.bodyLines.size()),pitch);
+        if(!card.stickerId.empty())card.height+=kStickerCommentSize+12-(card.bodyLines.empty()?pitch:0);
         y+=card.height+gap;
     }
     for(unsigned i=page.size;i<communityCards_.size();++i)communityCards_[i]={};
@@ -11691,13 +11693,14 @@ void FullCatalogScreen::handleCommunityTouch(const SceTouchData& td){
         }
         return;
     }
+    const int communityTab=::psvitaalive::ui::community_cards::hitTab(x,y);
     if(queueProtected_){
-        if(y>=135&&y<180){communityRatings_=x>=480;return;}
+        if(communityTab>=0){communityRatings_=communityTab==1;return;}
         if(communityRatings_||!canReadCommentsDuringDownload())return;
         if(y>=::psvitaalive::ui::community_cards::bottom)return;
     }
     if(communityBetaMode_&&(community_.betaCommentSending()||community_.betaRatingSending()))return;
-    if(y>=135&&y<180){communityRatings_=x>=480;communityFocus_=0;communityCommentAction_=communityBetaMode_&&!communityRatings_?0:-1;if(communityRatings_){resetCommunityComments();if(communityBetaMode_)communityFocus_=1;}return;}
+    if(communityTab>=0){communityRatings_=communityTab==1;communityFocus_=0;communityCommentAction_=communityBetaMode_&&!communityRatings_?0:-1;if(communityRatings_){resetCommunityComments();if(communityBetaMode_)communityFocus_=1;}return;}
     if(!communityRatings_){
         const auto& page=communityDisplayPage();
         using namespace ::psvitaalive::ui::community_cards;
@@ -11752,10 +11755,10 @@ void FullCatalogScreen::drawCommunity(){
     auto back=[&](){
         action(796,497,152,40,false,ctrl_circle_classic,"COMM_BACK","O");
     };
-    const auto panelHeader=[&](const char* key){
+    const auto panelHeader=[&](const char* key,int titleWidth=760){
         // Match the Download Manager header and leave content coordinates independent.
         skin::surface(skin::ui_atlas::ui_panel,12,10,936,56,SURFACE);
-        text(26,45,760,ACCENT,1.28f,::psvitaalive::L(key));
+        text(26,45,titleWidth,ACCENT,1.28f,::psvitaalive::L(key));
         drawBatteryIndicator(&font_,880,27,.82f,true);
     };
     if(communityStickerPicker_&&!communityAccountOnly_){
@@ -11953,7 +11956,17 @@ void FullCatalogScreen::drawCommunity(){
         skin::control(ctrl_triangle_classic,626,504,25);
         text(656,523,130,TEXT,.85f,::psvitaalive::L("COMM_REFRESH_HINT"));
     };
-    panelHeader("COMM_TITLE");
+    using namespace ::psvitaalive::ui::community_cards;
+    panelHeader("COMM_TITLE",236);
+    auto headerTab=[&](int x,bool active,const skin::Sprite& mark,const skin::Sprite& shoulder,const char* key){
+        skin::surface(skin::ui_atlas::ui_button_secondary,x,tabY,tabWidth,tabHeight,active?SURFACE2:SURFACE);
+        if(active)vita2d_draw_rectangle(x+7,tabY+tabHeight-4,tabWidth-14,2,ACCENT);
+        glyph(mark,x+12,tabY+9,22,active?ACCENT:TEXT);
+        text(x+43,tabY+27,tabWidth-80,active?ACCENT:TEXT,.98f,::psvitaalive::L(key));
+        skin::control(shoulder,x+tabWidth-32,tabY+9,22);
+    };
+    headerTab(commentsX,!communityRatings_,icon_community_comment,ctrl_l,"COMM_COMMENTS");
+    headerTab(ratingsX,communityRatings_,icon_community_star,ctrl_r,"COMM_RATINGS");
 
     skin::surface(skin::ui_atlas::ui_panel,12,70,936,62,SURFACE);
     // Reuse the app texture already used by the detail card, with a real fallback.
@@ -11973,23 +11986,16 @@ void FullCatalogScreen::drawCommunity(){
     glyph(icon_community_comment,748,77,23,ACCENT);
     text(782,95,150,WHITE,1.0f,ok?std::to_string(s.comments):"—");
     text(748,119,180,TEXT,.78f,::psvitaalive::L("COMM_COMMENTS"));
-    box(12,135,462,45,false);box(486,135,462,45,communityFocus_==0&&communityRatings_);
-    glyph(icon_community_comment,26,145,26,communityRatings_?TEXT:ACCENT);
-    glyph(icon_community_star,500,145,26,communityRatings_?gold:TEXT);
-    text(60,166,360,communityRatings_?TEXT:ACCENT,1.0f,::psvitaalive::L("COMM_COMMENTS"));
-    text(534,166,360,communityRatings_?ACCENT:TEXT,1.0f,::psvitaalive::L("COMM_RATINGS"));
-    skin::control(ctrl_l,434,145,26);
-    skin::control(ctrl_r,908,145,26);
     if(communityRatings_){
         const std::string avg=ok&&s.votes?communityAverage(s.average):"—";
-        glyph(icon_community_star,24,192,36,gold);
-        text(68,220,205,WHITE,1.24f,avg);
-        text(24,249,244,TEXT,.92f,ok?std::to_string(s.votes)+" "+::psvitaalive::L("COMM_VOTES"):"—");
+        glyph(icon_community_star,24,157,36,gold);
+        text(68,185,205,WHITE,1.24f,avg);
+        text(24,214,244,TEXT,.92f,ok?std::to_string(s.votes)+" "+::psvitaalive::L("COMM_VOTES"):"—");
         // The five totals already group each half-star with the whole above
         // it (for example 3.5 and 4); the average and chosen score stay exact.
         for(int i=0;i<5;++i){
             const unsigned value=s.histogram[4-i];
-            const int y=196+i*31;
+            const int y=159+i*36;
             glyph(icon_community_star,290,y+3,22,gold);
             text(318,y+22,28,TEXT,.9f,std::to_string(5-i));
             skin::surface(skin::ui_atlas::ui_progress_track,350,y+7,500,14,SURFACE2);
@@ -12007,11 +12013,11 @@ void FullCatalogScreen::drawCommunity(){
         vita2d_draw_rectangle(13,listTop-5,934,1,BORDER);
         if(replies){
             skin::surface(skin::ui_atlas::ui_panel,12,top,936,replyContext-6,SURFACE);
-            glyph(icon_community_reply,23,top+7,24,ACCENT);
+            glyph(icon_community_reply,23,top+5,22,ACCENT);
             const std::string source=std::string(::psvitaalive::L("COMM_REPLY_TO"))+" "+communityRootAuthor_;
-            text(55,top+25,570,ACCENT,1.1f,source);
+            text(55,top+21,570,ACCENT,1.05f,source);
 
-            text(55,top+49,870,WHITE,.99f,communityRootSnippet_);
+            text(55,top+43,870,WHITE,.99f,communityRootSnippet_);
         }
         if(page.valid&&page.size){
             measureCommunityCards(page);
