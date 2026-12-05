@@ -290,3 +290,8 @@ assert 'message=="COMM_COMMENT_REFRESH"||message=="COMM_COMMENT_CHECKING"' in sr
 assert 'betaCommentCheckPending_=!betaPosted_;' in net
 assert 'loaded?"COMM_COMMENT_CHECKED":"COMM_COMMENT_NOT_CONFIRMED"' in net
 print("Unconfirmed comment refreshes the correct list without replaying the POST")
+
+assert "box(12,374,936,52,communityFocus_==1);" in screen
+assert "box(12,440,936,48,false);" in screen
+assert "ctrl_cross_classic,title,title" in screen
+print("Rating stars are the only focused control; X remains a direct shortcut")

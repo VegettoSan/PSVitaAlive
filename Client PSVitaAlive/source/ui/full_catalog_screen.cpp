@@ -12145,7 +12145,11 @@ void FullCatalogScreen::drawCommunity(){
         const bool voting=community_.betaRatingSending();
         const char* label=!community_.betaLinked()?"COMM_SIGN_IN_TO_RATE":
             voting?"COMM_RATING_SENDING":"COMM_RATING_ACTION";
-        action(12,440,936,48,!voting,ctrl_cross_classic,label,"X");
+        // The star row owns controller focus. The lower strip is a direct shortcut, not a second focus stop.
+        box(12,440,936,48,false);
+        const auto* title=::psvitaalive::L(label);
+        if(voting)skin::hint(&font_,24,473,912,TEXT,.95f,title,true);
+        else skin::action(&font_,12,440,936,48,WHITE,.95f,ctrl_cross_classic,title,title);
     }
     vita2d_draw_rectangle(0,490,SCREEN_W,54,SURFACE2);
     vita2d_draw_rectangle(0,490,SCREEN_W,2,ACCENT);

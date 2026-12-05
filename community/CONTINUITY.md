@@ -485,3 +485,4 @@ Se comprobó además que Register Options genera un desafío real contra `accoun
 - Compilación anterior [47546727863](https://github.com/VegettoSan/PSVitaAlive/actions/runs/47546727863), commit `c1f7c11237e8acd6d79bdae50f93fe9d1d4b5af2`: VPK 02.22 entregado; integridad y SFO verificados. Sin release.
 - Un envío sin confirmación ahora comprueba automáticamente el mismo listado o hilo sin volver a ejecutar la escritura y conserva el borrador. Al reabrir Comentarios se solicita una página nueva como antes.
 - Reporte de Vita: solo texto llegaba; con sticker fallaba en ambos modos. En workerd se reprodujo que Fetch rechaza redirect:error antes de consultar Pages. Ahora redirect:manual rechaza 3xx sin seguirlos y permite el manifiesto validado de 64 IDs. No se repite la migración.
+- Valoraciones: el foco resaltado pertenece a las estrellas. La franja inferior conserva X y toque sin un segundo borde seleccionado.
