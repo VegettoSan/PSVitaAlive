@@ -26,6 +26,7 @@
 #include "network/community_preview.hpp"
 #include "network/community_sticker_cache.hpp"
 #include "ui/community_sticker_grid.hpp"
+#include "ui/community_comment_layout.hpp"
 #include <psp2/io/stat.h>
 #include <psp2/touch.h>
 #include <psp2/kernel/threadmgr.h>
@@ -682,6 +683,7 @@ private:
     int communityRenderedRow_=-1;
     uint64_t communityFrameUs_=0;
     unsigned communityCardsCount_=0;
+    community_cards::Entrances<::psvitaalive::CommunityPageSize> communityEntrances_;
     bool communityTouchOnCards_=false;
     struct CommentCard {
         std::string author,body,stickerId;

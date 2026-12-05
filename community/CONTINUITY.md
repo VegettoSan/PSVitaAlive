@@ -495,3 +495,7 @@ Se comprobó además que Register Options genera un desafío real contra `accoun
 - La revisión de la instantánea oficial encontró 1969 fichas de PS Vita, 1228 de PSP y 810 de PS1. Separar por plataforma evita cruces entre 49 pares de slugs y mantiene cada ficha agrupada por sus variantes regionales.
 - Cliente y web reutilizan la misma sesión, estadísticas, hilos, stickers y moderación con claves por plataforma. El contador VPK y ranking de Homebrew no reciben los juegos.
 - La siembra aditiva valida el marcador de producción. Prueba local repite la importación de las 4007 fichas sin tocar estadísticas existentes; la API aislada comprueba comentarios y votos separados en las cuatro listas. Activación remota y prueba física por consola se registran por separado.
+
+### Entrada visual de comentarios en Vita (2026-12-05)
+- Comentarios y respuestas crecen suavemente durante 210 ms cuando aparece su página. Si después de publicar se conservó la lista, solo crece el comentario nuevo. El scroll, las zonas táctiles y la carga de stickers siguen intactos. No se añade una textura ni una consulta de red por animación.
+- La prueba de escritorio cubre aparición inicial, reposo, refresco idéntico, inserción y cambio de página. Pendiente validar el efecto en Vita física. Sin release ni cambios de backend.

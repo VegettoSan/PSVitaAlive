@@ -1,5 +1,6 @@
 #pragma once
 #include <algorithm>
+#include <array>
 #include <cstdint>
 #include <string>
 #include <vector>
@@ -31,6 +32,43 @@ inline int cardHeight(int nameLines,int bodyLines,int pitch) {
 inline unsigned pageCount(uint32_t total,unsigned pageSize){
     return pageSize?std::max(1u,total/pageSize+unsigned(total%pageSize!=0)):1u;
 }
+// Keep the original layout and hitboxes. Only the painted card grows.
+constexpr uint64_t entranceDurationUs=210000;
+inline float entranceScale(uint64_t started,uint64_t now) {
+    if(!started||now<started||now-started>=entranceDurationUs)return 1.0f;
+    const float remaining=1.0f-static_cast<float>(now-started)/entranceDurationUs;
+    return 1.0f-.10f*remaining*remaining*remaining;
+}
+// Timestamps advance independently of visibility: scrolling never starts a
+// second animation, nor does a refresh that returns the same comments.
+template<size_t Capacity>
+class Entrances {
+    struct Entry { std::string id; uint64_t start=0; };
+    std::array<Entry,Capacity> entries_{};
+    unsigned count_=0;
+public:
+    void clear(){count_=0;entries_={};}
+    template<class Items>
+    void update(const Items& items,unsigned count,uint64_t now) {
+        count=std::min<unsigned>(count,Capacity);
+        if(count==count_){
+            unsigned i=0;
+            while(i<count&&entries_[i].id==items[i].id)++i;
+            if(i==count)return;
+        }
+        std::array<Entry,Capacity> next{};
+        for(unsigned i=0;i<count;++i){
+            next[i]={items[i].id,now};
+            for(unsigned j=0;j<count_;++j)
+                if(entries_[j].id==items[i].id){next[i].start=entries_[j].start;break;}
+        }
+        entries_.swap(next);
+        count_=count;
+    }
+    float scale(unsigned i,uint64_t now)const{
+        return i<count_?entranceScale(entries_[i].start,now):1.0f;
+    }
+};
 // Frame-rate independent-ish approach with bounded delta, constant settle
 // time and exact snap at the endpoint. Only used for button navigation.
 inline float animate(float value,int target,uint64_t frameUs){
