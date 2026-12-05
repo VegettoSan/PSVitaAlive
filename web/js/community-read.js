@@ -11,8 +11,27 @@
     const natural = value => Number.isSafeInteger(value) && value >= 0;
     const tests = id => /^psva-preview-/.test(id);
 
-    function createReader({fetcher = global.fetch, root = PUBLIC_ORIGIN, route = "/v1"} = {}) {
-        async function get(path, validate) {
+    const stickerId = value => typeof value === "string" && /^[a-z0-9][a-z0-9_-]{0,47}$/.test(value);
+    const stickerPath = value => typeof value === "string" &&
+        /^community\/stickers\/[A-Za-z0-9_-]{1,100}\.png$/.test(value);
+    function parseStickers(manifest) {
+        if (manifest?.version !== 1 || typeof manifest.enabled !== "boolean" ||
+            !Array.isArray(manifest.stickers) || manifest.stickers.length > 512) throw new Error("Invalid sticker list");
+        const entries = new Map();
+        for (const item of manifest.stickers) {
+            if (!stickerId(item?.id) || entries.has(item.id) ||
+                !["all", "es", "en"].includes(item.lang) || typeof item.label !== "string" ||
+                !item.label.trim() || item.label.length > 80 || !stickerPath(item.image) ||
+                !stickerPath(item.thumbnail) || item.retired !== undefined && typeof item.retired !== "boolean") {
+                throw new Error("Invalid sticker entry");
+            }
+            entries.set(item.id, item);
+        }
+        return {enabled: manifest.enabled, entries};
+    }
+
+    function createReader({fetcher = global.fetch, root = PUBLIC_ORIGIN, route = "/v1", stickers = false} = {}) {
+        async function get(path, validate, fallbackOnBadQuery = false) {
             const controller = new AbortController();
             const timer = setTimeout(() => controller.abort(), 9000);
             try {
@@ -20,6 +39,7 @@
                     method: "GET", credentials: "omit", redirect: "error",
                     cache: "no-store", signal: controller.signal
                 });
+                if (res.status === 400 && fallbackOnBadQuery) return get(path.replace(/&stickers=1$/, ""), validate);
                 if (res.status === 404) return null;
                 if (!res.ok) throw new Error("Community read failed");
                 const length = Number(res.headers.get("content-length"));
@@ -43,7 +63,7 @@
             const base = replies ? route + "/comments/" : route + "/apps/";
             const path = base + encodeURIComponent(id) + "/" + kind + "?limit=" + PAGE_SIZE +
                 (cursor ? "&cursor=" + encodeURIComponent(cursor) : "");
-            return get(path, data => {
+            return get(stickers ? path + "&stickers=1" : path, data => {
                 if (data?.[replies ? "root_id" : "app_id"] !== id ||
                     !Array.isArray(data.items) || data.items.length > PAGE_SIZE ||
                     !(data.next_cursor === null || cursorOK(data.next_cursor)) ||
@@ -52,14 +72,16 @@
                 }
                 for (const row of data.items) {
                     if (!idOK(row?.id) || typeof row.author !== "string" || !row.author ||
-                        row.author.length > 160 || typeof row.body !== "string" || !row.body ||
+                        row.author.length > 160 || typeof row.body !== "string" ||
+                        !row.body && !(stickers && stickerId(row.sticker_id)) ||
+                        row.sticker_id !== undefined && row.sticker_id !== null && !stickerId(row.sticker_id) ||
                         row.body.length > 2000 || !natural(row.created_at) ||
                         (!replies && !natural(row.reply_count))) {
                         throw new Error("Invalid community comment");
                     }
                 }
                 return data;
-            });
+            }, stickers);
         }
 
         return {
@@ -88,7 +110,7 @@
         const preview = global.PSVITAALIVE_CONFIG?.communityPreviewSameOrigin === true;
         if (production === preview) return;
         reader ??= preview ? createReader({root: ""})
-            : createReader({root: ACCOUNTS_ORIGIN, route: "/v1/accounts"});
+            : createReader({root: ACCOUNTS_ORIGIN, route: "/v1/accounts", stickers: true});
         const doc = panel.ownerDocument;
         const find = id => panel.querySelector("#" + id);
         const participate = find("community-participate");
@@ -108,6 +130,61 @@
             if (value !== undefined) result.textContent = value;
             return result;
         };
+        // Lazy: ordinary comments and ratings do not need the stickers manifest.
+        let stickerListPromise;
+        function loadStickers() {
+            return stickerListPromise ??= (async () => {
+                const response = await global.fetch("community/stickers.json", {
+                    cache: "no-cache", credentials: "omit", redirect: "error",
+                    signal: AbortSignal.timeout(7000)
+                });
+                if (!response.ok || Number(response.headers.get("content-length")) > 256 * 1024) throw new Error("Sticker list unavailable");
+                const body = await response.text();
+                if (body.length > 256 * 1024) throw new Error("Sticker list too large");
+                return parseStickers(JSON.parse(body));
+            })().catch(error => {
+                stickerListPromise = null;
+                throw error;
+            });
+        }
+        function image(item, thumb = false) {
+            const img = node("img", "community-sticker-image");
+            img.alt = "Sticker " + item.label;
+            img.loading = "lazy";
+            img.decoding = "async";
+            img.width = img.height = 128;
+            img.src = thumb ? item.thumbnail : item.image;
+            return img;
+        }
+        const gallery = find("community-stickers");
+        if (production && gallery) {
+            const list = find("community-sticker-grid");
+            const status = find("community-sticker-status");
+            let populated = false;
+            async function showGallery() {
+                if (populated || !gallery.open) return;
+                status.textContent = "Loading stickers…";
+                try {
+                    const {enabled, entries} = await loadStickers();
+                    const lang = (doc.documentElement?.lang || "en").toLowerCase().split("-")[0];
+                    const visible = enabled ? [...entries.values()].filter(item =>
+                        !item.retired && (item.lang === "all" || item.lang === lang)) : [];
+                    list.replaceChildren(...visible.map(item => {
+                        const tile = node("li", "community-sticker-tile");
+                        tile.append(image(item, true), node("span", null, item.label));
+                        return tile;
+                    }));
+                    status.textContent = visible.length ? `${visible.length} stickers` : "No stickers available yet.";
+                    populated = true;
+                } catch { status.textContent = "Couldn’t load stickers. Close and reopen to try again."; }
+            }
+            gallery.hidden = false;
+            gallery.addEventListener("toggle", () => { void showGallery(); });
+            if (global.location?.hash === "#community-stickers") {
+                gallery.open = true;
+                void showGallery();
+            }
+        }
         const markTest = () => { find("community-synthetic").hidden = false; };
         const comment = (row, replies) => {
             const li = node("li", replies ? "community-comment community-comment-reply" : "community-comment");
@@ -127,7 +204,17 @@
                 time.dateTime = date.toISOString();
                 head.append(time);
             }
-            content.append(head, node("p", "community-comment-body", row.body));
+            content.append(head);
+            if (row.body) content.append(node("p", "community-comment-body", row.body));
+            if (production && stickerId(row.sticker_id)) {
+                const frame = node("div", "community-comment-sticker");
+                if (!row.body) frame.textContent = "Sticker";
+                content.append(frame);
+                void loadStickers().then(({entries}) => {
+                    const item = entries.get(row.sticker_id);
+                    if (item) frame.replaceChildren(image(item));
+                }).catch(() => {}); // Keep text and the sticker-only fallback on errors.
+            }
             li.append(avatar, content);
             if (!replies && row.reply_count > 0) {
                 const details = node("details", "community-reply-group");
@@ -269,5 +356,5 @@
             status: find("community-root-status"), list: find("community-root-list"),
             more: find("community-root-more"), kind: "comments"})();
     }
-    global.PSVitaAliveCommunityRead = Object.freeze({createReader, mount});
+    global.PSVitaAliveCommunityRead = Object.freeze({createReader, mount, parseStickers});
 })(globalThis);

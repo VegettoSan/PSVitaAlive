@@ -140,3 +140,72 @@ test('styled reply threads stay inside their parent comment and collapse nativel
     assert.match(css, /\.community-reply-group\[open\]/);
     assert.match(css, /@media \(max-width:\s*760px\)/);
 });
+test('sticker-only reads accept a canonical ID, never an image URL in its place', async () => {
+    let sticker_id = "0000", body = "";
+    const {reader,calls} = harness(() => json({app_id:id,items:[{...sample,body,sticker_id}],next_cursor:null}),
+        {root:"https://accounts.vegettosandev.com",route:"/v1/accounts",stickers:true});
+    assert.equal((await reader.comments(id)).value.items[0].sticker_id,"0000");
+    assert.match(calls[0].url,/comments\?limit=6&stickers=1$/);
+    sticker_id = "https://example.org/sticker.png";
+    await assert.rejects(reader.comments(id),/Invalid community comment/);
+    sticker_id = null;
+    await assert.rejects(reader.comments(id),/Invalid community comment/);
+    body = "Ordinary text";
+    assert.equal((await reader.comments(id)).value.items[0].body,"Ordinary text");
+});
+test('older Accounts endpoints can reject sticker negotiation without breaking reads', async () => {
+    const {reader,calls} = harness(url => url.endsWith("&stickers=1")
+        ? json({}, {status:400})
+        : json({root_id:"a-root",items:[sample],next_cursor:null}),{stickers:true});
+    assert.equal((await reader.replies("a-root")).value.items.length,1);
+    assert.equal(calls.length,2);
+    assert.match(calls[1].url,/replies\?limit=6$/);
+});
+test('only canonical same-site manifest PNGs are accepted', () => {
+    const box = {};
+    vm.runInNewContext(source,box);
+    const {parseStickers} = box.PSVitaAliveCommunityRead;
+    const manifest = JSON.parse(fs.readFileSync(path.join(__dirname,"../community/stickers.json"),"utf8"));
+    assert.equal(parseStickers(manifest).entries.size,manifest.stickers.length);
+    const item = {id:"0000",label:"0000",lang:"all",image:"community/stickers/0000.png",thumbnail:"community/stickers/0000-128.png"};
+    assert.equal(parseStickers({version:1,enabled:true,stickers:[item]}).entries.get("0000").image,item.image);
+    for (const image of ["https://elsewhere.example/0000.png","community/stickers/../0000.png","community/stickers/0000.png?bad=true"]) {
+        assert.throws(() => parseStickers({version:1,enabled:true,stickers:[{...item,image}]}),/Invalid sticker entry/);
+    }
+});
+test('web gallery is lazy and shares image URLs with comment rendering', async () => {
+    const box = {AbortController,AbortSignal,URL,PSVITAALIVE_CONFIG:{communityReleaseEnabled:true}};
+    let requests = 0;
+    const item = {id:"0000",label:"0000",lang:"all",image:"community/stickers/0000.png",thumbnail:"community/stickers/0000-128.png"};
+    box.fetch = async url => {
+        assert.equal(url,"community/stickers.json");
+        ++requests;
+        return json({version:1,enabled:true,stickers:[item,{...item,id:"0001",lang:"es"}]});
+    };
+    vm.runInNewContext(source,box);
+    const make = (tag) => ({tag,hidden:true,children:[],handlers:{},textContent:"",
+        classList:{add(){},remove(){}},append(...c){this.children.push(...c);},
+        replaceChildren(...c){this.children=c;},setAttribute(){},addEventListener(k, cb){this.handlers[k]=cb;}});
+    const app = make("section"), nodes = new Map();
+    app.querySelector = key => {
+        if (!nodes.has(key)) nodes.set(key,make(key));
+        return nodes.get(key);
+    };
+    app.ownerDocument = {createElement:make,documentElement:{lang:"en"}};
+    const reader = {ratings:async()=>null,comments:async()=>({value:{items:[],next_cursor:null}})};
+    box.PSVitaAliveCommunityRead.mount(id,app,reader);
+    await new Promise(resolve=>setImmediate(resolve));
+    assert.equal(requests,0);
+    const gallery = app.querySelector("#community-stickers");
+    assert.equal(gallery.hidden,false);
+    gallery.open = true; gallery.handlers.toggle();
+    await new Promise(resolve=>setImmediate(resolve));
+    const grid = app.querySelector("#community-sticker-grid");
+    assert.equal(grid.children.length,1,app.querySelector("#community-sticker-status").textContent);
+    assert.equal(grid.children[0].children[0].src,item.thumbnail);
+    reader.comments = async()=>({value:{items:[{...sample,id:"sticker-test",body:"",sticker_id:"0000",reply_count:0}],next_cursor:null}});
+    box.PSVitaAliveCommunityRead.mount(id,app,reader);
+    await new Promise(resolve=>setImmediate(resolve));
+    const row = app.querySelector("#community-root-list").children[0];
+    assert.equal(row.children[1].children[1].children[0].src,item.image);
+});

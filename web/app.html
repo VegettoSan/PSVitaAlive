@@ -27,7 +27,7 @@
         href="css/app.css"
     >
     <link rel="stylesheet" href="css/app-links-visual.css">
-    <link rel="stylesheet" href="css/community-read.css?v=20261204b">
+    <link rel="stylesheet" href="css/community-read.css?v=20261205-stickers">
 
 </head>
 
@@ -328,6 +328,11 @@
                         <p id="community-root-status" class="community-status" role="status"></p>
                         <ol id="community-root-list" class="community-comment-list"></ol>
                         <button type="button" id="community-root-more" class="community-button" hidden>Load more comments</button>
+                        <details id="community-stickers" class="community-sticker-gallery" hidden>
+                            <summary>Browse stickers</summary>
+                            <p id="community-sticker-status" class="community-status" role="status"></p>
+                            <ul id="community-sticker-grid" class="community-sticker-grid" aria-label="Community stickers"></ul>
+                        </details>
                     </section>
                     <section class="community-ratings" aria-labelledby="community-ratings-heading">
                         <h3 id="community-ratings-heading">Ratings</h3>
@@ -366,7 +371,7 @@
 
     <!-- Application page controller -->
 
-    <script src="js/community-read.js?v=20261204b"></script>
+    <script src="js/community-read.js?v=20261205-stickers"></script>
     <script src="js/app-page.js?v=20261204"></script>
     <script src="js/app-links-visual.js"></script>
 

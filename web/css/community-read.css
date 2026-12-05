@@ -89,3 +89,21 @@
     .community-comment-reply .community-avatar { width: 23px; height: 23px; }
 }
 @media (forced-colors: active) { .community-rating-stars { display: none; } }
+
+.community-sticker-gallery {
+    margin-top: 1rem;
+    border-top: 1px solid currentColor;
+    padding-top: .8rem;
+}
+.community-sticker-gallery summary { cursor: pointer; font-weight: 650; }
+.community-sticker-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(84px, 1fr));
+    gap: .75rem;
+    padding: 0;
+    list-style: none;
+}
+.community-sticker-tile { text-align: center; font-variant-numeric: tabular-nums; }
+.community-sticker-image { display: block; width: min(100%, 128px); height: auto; aspect-ratio: 1; object-fit: contain; }
+.community-sticker-tile img { margin-inline: auto; border-radius: .4rem; }
+.community-comment-sticker { margin-top: .35rem; }
