@@ -725,6 +725,7 @@ private:
     bool communityStickerPicker_=false,communityStickerReadRefresh_=false;
     void resetCommunityComments();
     void reloadCommunityPage(const std::string& cursor);
+    void selectCommunityTab(bool ratings);
     void refreshCommunityView();
     void activateCommunityComment();
     void stepCommunityPage(int direction);

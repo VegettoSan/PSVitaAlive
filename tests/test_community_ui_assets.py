@@ -33,8 +33,13 @@ print("Community UI sprites, shared image and localized controls validated")
 
 # Community navigation must stay isolated from global catalog shoulder shortcuts.
 modal = src.split("void FullCatalogScreen::handleCommunityInput(",1)[1].split("void FullCatalogScreen::handleCommunityTouch(",1)[0]
-assert "shoulders==SCE_CTRL_LTRIGGER" in modal and "communityRatings_=false;communityFocus_=0;" in modal
-assert "shoulders==SCE_CTRL_RTRIGGER" in modal and "communityRatings_=true;communityFocus_=0;" in modal
+assert "shoulders==SCE_CTRL_LTRIGGER)selectCommunityTab(false)" in modal
+assert "shoulders==SCE_CTRL_RTRIGGER)selectCommunityTab(true)" in modal
+tabs = src.split("void FullCatalogScreen::selectCommunityTab(",1)[1].split("void FullCatalogScreen::refreshCommunityView(",1)[0]
+assert "resetCommunityComments" not in tabs and "reloadCommunityPage" not in tabs
+assert "communityPageRequested_" not in tabs and "communityScroll_" not in tabs
+assert "resetCommunityComments()" not in modal
+assert src.count("if(communityTab>=0){selectCommunityTab(communityTab==1);return;}")==2
 assert "skin::control(shoulder" in screen and ",ctrl_l,\"COMM_COMMENTS\")" in screen and ",ctrl_r,\"COMM_RATINGS\")" in screen
 header = src.split("void FullCatalogScreen::moveDetailFocus(",1)[1].split("void FullCatalogScreen::activateFocusedLink",1)[0]
 assert "if(direction<0)communityRatings_=true;" in header
@@ -244,7 +249,8 @@ assert "if(candidate)catalogFacts_.remember(active_,visible_,now)" in net
 assert "row->second.downloads=std::max(row->second.downloads,*betaDownloadReply_)" in net
 assert "betaRatingRefresh_&&received_.votes" in net
 assert "row->second={score,received_.votes,std::max(row->second.downloads,received_.downloads)}" in net
-assert "communityPageRequested_=communityStageStatsRequested_=false;" in queue_poll
+assert "if(queueProtected_&&communityVisible_&&!canReadQueue&&!community_.comments().valid)" in queue_poll
+assert "else if(communityRatings_&&!communityStageStatsRequested_)" in queue_poll
 assert "communityCachedAppId_==communityAppId_" in src
 assert "communityCachedBeta_==communityPageAuthenticated_" in src and "(!communityCachedBeta_||community_.betaLinked())" in src
 assert "return; // No account actions, composition, writes or pagination during download." in src
@@ -252,7 +258,7 @@ assert 'queueStatus_.state==I::Downloading&&queueStatus_.stage=="Downloading"' i
 assert "queuePauseTransition_&&!queueGlobalPaused_" in src
 assert "!queueVisible_&&!gProtectionActive&&!installProgressActive_" in src
 assert "allowPassiveComments&&fetchingComments_&&!stage_&&!sending_&&betaJob_==BetaJob::none" in net
-queue_read = queue_poll.split("if(canReadQueue){",1)[1].split("if(!allowed||!communityVisible_)return;",1)[0]
+queue_read = queue_poll.split("if(canReadQueue&&!communityRatings_){",1)[1].split("if(!allowed||!communityVisible_)return;",1)[0]
 assert "community_.requestComments(" in queue_read and "community_.requestBeta" not in queue_read
 assert "communityQueueReadAfter_=now+2000000ULL" in queue_read
 assert "if(!keepPage)commentPage_={};" in net and "replies,communityCursor_,false,true);" in queue_read

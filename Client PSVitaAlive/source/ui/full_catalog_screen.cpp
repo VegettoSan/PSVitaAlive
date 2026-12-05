@@ -11106,17 +11106,24 @@ void FullCatalogScreen::reloadCommunityPage(const std::string& cursor){
     community_.clearComments();
     communityCachedThisPage_=false;
     communityCursor_=cursor;
-    communityPageRequested_=false;communityStageStatsRequested_=false;
+    communityPageRequested_=false;
     communityRow_=communityScroll_=0;communityRenderScroll_=0;communityFrameUs_=0;
     communityCardsCount_=0;communityRenderedRow_=-1;
 }
+void FullCatalogScreen::selectCommunityTab(bool ratings){
+    if(communityRatings_==ratings)return;
+    communityRatings_=ratings;
+    communityFocus_=ratings&&communityBetaMode_?1:0;
+    // Keep comment rows, reply context, cursor, scroll and any in-flight read.
+}
+
 void FullCatalogScreen::refreshCommunityView(){
     if(queueVisible_||installProgressActive_||community_.busy())return;
     if(queueProtected_){
         if(!communityRatings_&&canReadCommentsDuringDownload())communityPageRequested_=false;
         return;
     }
-    if(!communityRatings_)reloadCommunityPage(communityCursor_);
+    if(!communityRatings_){reloadCommunityPage(communityCursor_);return;}
     if(communityBetaMode_&&community_.betaLinked())communityStageStatsRequested_=false;
     else community_.refresh();
 }
@@ -11417,7 +11424,7 @@ void FullCatalogScreen::tickCommunity(){
         state_.catalog==CatalogType::Homebrew&&state_.mode==UiMode::FULL_CATALOG;
     const bool snapshotIdle=snapshotAllowed&&chromeNavigationAvailable()&&
         !touchDown_&&!verticalNavHeld_&&catalogSwitchCooldownFrames_==0;
-    const bool canReadQueue=selected&&communityVisible_&&!communityRatings_&&
+    const bool canReadQueue=selected&&communityVisible_&&
         !communityDraftPreview_&&canReadCommentsDuringDownload();
     community_.tick(id,allowed,true,receiptAllowed||queuedReceiptAllowed,snapshotAllowed,canReadQueue);
     if(rankingWanted&&!snapshotAllowed&&
@@ -11441,14 +11448,14 @@ void FullCatalogScreen::tickCommunity(){
             community_.requestCatalogRanking();
         }
     }
-    if(queueProtected_&&communityVisible_&&!canReadQueue){
-        // Installation/verification wins; arm the suspended page for a later read.
-        communityPageRequested_=communityStageStatsRequested_=false;
+    if(queueProtected_&&communityVisible_&&!canReadQueue&&!community_.comments().valid){
+        // Arm only a suspended initial read, not a page already on screen.
+        communityPageRequested_=false;
     }
     if(communityCachedBeta_&&!community_.betaLinked()){
         communityCachedPage_={};communityCachedAppId_.clear();communityCachedBeta_=false;
     }
-    if(canReadQueue){
+    if(canReadQueue&&!communityRatings_){
         // A release Accounts GET is anonymous, bounded to four comments and
         // never scheduled when the panel is closed or the queue is finalizing.
         if(!communityPageRequested_&&!community_.busy()){
@@ -11472,17 +11479,18 @@ void FullCatalogScreen::tickCommunity(){
         if(community_.takeBetaPosted()&&community_.betaMessage()=="COMM_COMMENT_REFRESH"){
             clearCommunityDraft();
             communityCursor_.clear();communityPreviousPages_.clear();
-            communityPageRequested_=communityStageStatsRequested_=false;
+            communityPageRequested_=false;
         }
         // Only reconcile with a fresh GET. The draft remains available and the POST is never replayed.
         if(community_.takeBetaCommentCheck(communityAppId_,communityReplyRoot_)){
             communityCursor_.clear();communityPreviousPages_.clear();
-            communityPageRequested_=communityStageStatsRequested_=false;
+            communityPageRequested_=false;
         }
     }
     const bool authenticated=communityBetaMode_&&community_.betaLinked();
     if(communityPageAuthenticated_!=authenticated){
         communityPageAuthenticated_=authenticated;
+        communityStageStatsRequested_=false;
         // Public and account readers can use different cursor namespaces.
         // Keep the current view but never pass a cursor across that boundary.
         reloadCommunityPage("");
@@ -11518,7 +11526,7 @@ void FullCatalogScreen::tickCommunity(){
                 replies,communityCursor_,keepPage);
             if(!communityPageRequested_&&(keepPage||community_.commentStatus()=="COMM_PAGE_ERROR"))
                 communityPageRequested_=true; // No frame-by-frame worker launch after a hard failure.
-        }else if(!communityStageStatsRequested_){
+        }else if(communityRatings_&&!communityStageStatsRequested_){
             communityStageStatsRequested_=community_.requestBetaStats();
         }
     }else if(!communityRatings_&&!communityPageRequested_){
@@ -11561,8 +11569,8 @@ void FullCatalogScreen::handleCommunityInput(uint32_t pressed){
     }
     if(pressed&SCE_CTRL_TRIANGLE){refreshCommunityView();return;}
     if(queueProtected_){
-        if(pressed&SCE_CTRL_LTRIGGER)communityRatings_=false;
-        else if(pressed&SCE_CTRL_RTRIGGER)communityRatings_=true;
+        if(pressed&SCE_CTRL_LTRIGGER)selectCommunityTab(false);
+        else if(pressed&SCE_CTRL_RTRIGGER)selectCommunityTab(true);
         else if(!communityRatings_){
             if(pressed&SCE_CTRL_UP)moveCommunityCards(-1,true);
             else if(pressed&SCE_CTRL_DOWN)moveCommunityCards(1,true);
@@ -11573,11 +11581,8 @@ void FullCatalogScreen::handleCommunityInput(uint32_t pressed){
     // Shoulder shortcuts are local to this modal and consume the frame.
     const auto shoulders=pressed&(SCE_CTRL_LTRIGGER|SCE_CTRL_RTRIGGER);
     if(shoulders){
-        if(shoulders==SCE_CTRL_LTRIGGER){communityRatings_=false;communityFocus_=0;communityCommentAction_=communityBetaMode_?0:-1;}
-        else if(shoulders==SCE_CTRL_RTRIGGER){
-            communityRatings_=true;communityFocus_=0;resetCommunityComments();
-            if(communityBetaMode_)communityFocus_=1;
-        }
+        if(shoulders==SCE_CTRL_LTRIGGER)selectCommunityTab(false);
+        else if(shoulders==SCE_CTRL_RTRIGGER)selectCommunityTab(true);
         return;
     }
     if(!communityRatings_){
@@ -11718,12 +11723,12 @@ void FullCatalogScreen::handleCommunityTouch(const SceTouchData& td){
     }
     const int communityTab=::psvitaalive::ui::community_cards::hitTab(x,y);
     if(queueProtected_){
-        if(communityTab>=0){communityRatings_=communityTab==1;return;}
+        if(communityTab>=0){selectCommunityTab(communityTab==1);return;}
         if(communityRatings_||!canReadCommentsDuringDownload())return;
         if(y>=::psvitaalive::ui::community_cards::bottom)return;
     }
     if(communityBetaMode_&&(community_.betaCommentSending()||community_.betaRatingSending()))return;
-    if(communityTab>=0){communityRatings_=communityTab==1;communityFocus_=0;communityCommentAction_=communityBetaMode_&&!communityRatings_?0:-1;if(communityRatings_){resetCommunityComments();if(communityBetaMode_)communityFocus_=1;}return;}
+    if(communityTab>=0){selectCommunityTab(communityTab==1);return;}
     if(!communityRatings_){
         const auto& page=communityDisplayPage();
         using namespace ::psvitaalive::ui::community_cards;
