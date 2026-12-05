@@ -35,7 +35,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/supermariokartpsvita/7b443cc97d32222641841f5101feb8601706cd7f8553a20198ec34e870d41db8.png": "shot_02.png"
   },
   "attempted": [
-    "supermariokartpsvita v00.03-preview.vpk"
+    "supermariokartpsvita v00.03-preview.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-05T00:12:04+00:00",
