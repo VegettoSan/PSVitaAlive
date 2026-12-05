@@ -11094,18 +11094,19 @@ void FullCatalogScreen::resetCommunityComments(){
     community_.clearComments();
     communityCachedThisPage_=false;
     communityPageRequested_=false;communityStageStatsRequested_=false;
-    communityReplyRoot_.clear();communityCursor_.clear();communityRootCursor_.clear();
+    communityReplyRoot_.clear();communityCursor_.clear();communityRootCursor_.clear();communityPageTotal_.reset();
     communityPreviousPages_.clear();communityRootPreviousPages_.clear();
     communityRootAuthor_.clear();communityRootSnippet_.clear();communityRootPage_={};
     communityRow_=communityScroll_=communityRootRow_=communityRootScroll_=0;
     communityRenderScroll_=0;communityFrameUs_=0;communityRenderedRow_=-1;
     communityCards_={};communityCardsCount_=0;communityCardsHeight_=0;communityCardsScale_=0;
 }
-void FullCatalogScreen::reloadCommunityPage(const std::string& cursor){
+void FullCatalogScreen::reloadCommunityPage(const std::string& cursor,std::optional<uint32_t> total){
     communityEntrances_.clear();
     community_.clearComments();
     communityCachedThisPage_=false;
     communityCursor_=cursor;
+    communityPageTotal_=total;
     communityPageRequested_=false;
     communityRow_=communityScroll_=0;communityRenderScroll_=0;communityFrameUs_=0;
     communityCardsCount_=0;communityRenderedRow_=-1;
@@ -11120,7 +11121,9 @@ void FullCatalogScreen::selectCommunityTab(bool ratings){
 void FullCatalogScreen::refreshCommunityView(){
     if(queueVisible_||installProgressActive_||community_.busy())return;
     if(queueProtected_){
-        if(!communityRatings_&&canReadCommentsDuringDownload())communityPageRequested_=false;
+        if(!communityRatings_&&canReadCommentsDuringDownload()){
+            communityPageTotal_.reset();communityPageRequested_=false;
+        }
         return;
     }
     if(!communityRatings_){reloadCommunityPage(communityCursor_);return;}
@@ -11134,11 +11137,11 @@ void FullCatalogScreen::stepCommunityPage(int direction){
         if(communityPreviousPages_.empty())return;
         const std::string cursor=std::move(communityPreviousPages_.back());
         communityPreviousPages_.pop_back();
-        reloadCommunityPage(cursor);
+        reloadCommunityPage(cursor,retainedCommunityTotal(page,cursor));
     }else if(page.valid&&!page.next.empty()&&communityPreviousPages_.size()<256){
         const auto cursor=page.next;
         communityPreviousPages_.push_back(communityCursor_);
-        reloadCommunityPage(cursor);
+        reloadCommunityPage(cursor,retainedCommunityTotal(page,cursor));
     }
 }
 void FullCatalogScreen::activateCommunityFooter(int action){
@@ -11495,13 +11498,13 @@ void FullCatalogScreen::tickCommunity(){
                     if(root.id==communityReplyRoot_&&root.replies<UINT32_MAX){++root.replies;break;}
                 }
             }
-            communityCursor_.clear();communityPreviousPages_.clear();
+            communityCursor_.clear();communityPreviousPages_.clear();communityPageTotal_.reset();
             communityPageRequested_=false;
         }
         // Only reconcile with a fresh GET. The draft remains available and the POST is never replayed.
         if(community_.takeBetaCommentCheck(communityAppId_,communityReplyRoot_)){
             if(!communityReplyRoot_.empty())communityRootPage_={};
-            communityCursor_.clear();communityPreviousPages_.clear();
+            communityCursor_.clear();communityPreviousPages_.clear();communityPageTotal_.reset();
             communityPageRequested_=false;
         }
     }
@@ -11541,7 +11544,7 @@ void FullCatalogScreen::tickCommunity(){
             const auto& message=community_.betaMessage();
             const bool keepPage=message=="COMM_COMMENT_REFRESH"||message=="COMM_COMMENT_CHECKING";
             communityPageRequested_=community_.requestBetaComments(replies?communityReplyRoot_:communityAppId_,
-                replies,communityCursor_,keepPage);
+                replies,communityCursor_,keepPage,false,communityPageTotal_);
             if(!communityPageRequested_&&(keepPage||community_.commentStatus()=="COMM_PAGE_ERROR"))
                 communityPageRequested_=true; // No frame-by-frame worker launch after a hard failure.
         }else if(communityRatings_&&!communityStageStatsRequested_){
@@ -11550,7 +11553,7 @@ void FullCatalogScreen::tickCommunity(){
     }else if(!communityRatings_&&!communityPageRequested_){
         const bool replies=!communityReplyRoot_.empty();
         communityPageRequested_=community_.requestComments(replies?communityReplyRoot_:communityAppId_,
-            replies,communityCursor_);
+            replies,communityCursor_,false,false,false,communityPageTotal_);
         if(!communityPageRequested_&&community_.commentStatus()=="COMM_PAGE_ERROR")communityPageRequested_=true;
     }
 }

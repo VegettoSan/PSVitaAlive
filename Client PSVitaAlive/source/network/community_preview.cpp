@@ -166,7 +166,9 @@ void CommunityPreview::run(){
  auto cleanup=[&](){curl_slist_free_all(headers);curl_easy_cleanup(h);};
 #define OPT(k,v) do{rc=curl_easy_setopt(h,k,v);if(rc!=CURLE_OK){code_=rc;cleanup();return;}}while(0)
  const bool wantStickers=stickersJob_&&fetchingComments_;
- const auto requestUrl=wantStickers?url+"&stickers=1":url;
+ const auto standardUrl=wantStickers?url+"&stickers=1":url;
+ const bool omitTotal=fetchingComments_&&commentOmitTotalJob_;
+ const auto requestUrl=omitTotal?standardUrl+"&total=omit":standardUrl;
  OPT(CURLOPT_URL,requestUrl.c_str());
  if(stage_||candidate){
 #if LIBCURL_VERSION_NUM >= 0x074d00
@@ -212,12 +214,17 @@ void CommunityPreview::run(){
  curl_easy_getinfo(h,CURLINFO_RESPONSE_CODE,&http);
  // GET-only fallback for previously deployed Workers which reject the
  // opt-in query. Never retry a POST or drop TLS validation.
- if(wantStickers&&rc==CURLE_OK&&http==400&&!cancel_.load()){
+ if(omitTotal&&rc==CURLE_OK&&http==400&&!cancel_.load()){
+  commentOmitLegacy_.store(true);
+  buf.body.clear();
+  rc=curl_easy_setopt(h,CURLOPT_URL,standardUrl.c_str());
+  if(rc==CURLE_OK){rc=curl_easy_perform(h);curl_easy_getinfo(h,CURLINFO_RESPONSE_CODE,&http);}
+ }else if(wantStickers&&rc==CURLE_OK&&http==400&&!cancel_.load()){
   stickersLegacy_.store(true);
   buf.body.clear();
   rc=curl_easy_setopt(h,CURLOPT_URL,url.c_str());
   if(rc==CURLE_OK){rc=curl_easy_perform(h);curl_easy_getinfo(h,CURLINFO_RESPONSE_CODE,&http);}
- }
+ }else if(omitTotal)commentOmitSucceeded_=rc==CURLE_OK&&http==200;
  // Old production rejects the version query with 404. Retain the
  // supported V1 ranking and live detail fallback until V2 is deployed.
  if(catalogRanking_&&rc==CURLE_OK&&http==404&&!cancel_.load()){
@@ -355,7 +362,7 @@ bool CommunityPreview::requestStageStats(){
  stageStats_={};
  return start(false,false,true);
 }
-bool CommunityPreview::requestComments(const std::string& target,bool replies,const std::string& cursor,bool stage,bool keepPage,bool retry){
+bool CommunityPreview::requestComments(const std::string& target,bool replies,const std::string& cursor,bool stage,bool keepPage,bool retry,std::optional<uint32_t> retainedTotal){
  if(thread_>=0||!comment_detail::routeId(target)||cursor.size()>2048)return false;
  if(stage){
   if(!stageAvailable()||wanted_!="dragon-ball-tap-battle"||target!=(replies?"psva-preview-root":"dragon-ball-tap-battle"))return false;
@@ -363,12 +370,16 @@ bool CommunityPreview::requestComments(const std::string& target,bool replies,co
  for(const char c:cursor)if(!((c>='0'&&c<='9')||(c>='a'&&c<='z')||(c>='A'&&c<='Z')||c=='_'||c=='-'))return false;
  if(!retry)commentReadRetry_.reset();
  commentTarget_=target;commentReplies_=replies;commentCursor_=cursor;if(!keepPage)commentPage_={};
+ commentJobTotal_=retainedTotal;
+ commentOmitSucceeded_=false;
+ commentOmitTotalJob_=candidate&&!stage&&!keepPage&&!cursor.empty()&&retainedTotal.has_value()&&!commentOmitLegacy_.load();
  if(!start(false,true,stage,false,false,keepPage)){commentStatus_="COMM_PAGE_ERROR";return false;}
  commentStatus_="COMM_STATUS_LOADING";return true;
 }
 void CommunityPreview::finishCommentRead(uint64_t now,bool loaded,bool retryAllowed){
  if(loaded){
   commentReadRetry_.reset();
+  if(commentOmitSucceeded_)restoreCommunityTotal(receivedPage_,commentJobTotal_);
   commentPage_=std::move(receivedPage_);commentStatus_="COMM_PAGE_LIVE";return;
  }
  const bool temporary=code_==CURLE_COULDNT_RESOLVE_HOST||code_==CURLE_COULDNT_CONNECT||
@@ -382,8 +393,8 @@ void CommunityPreview::retryCommentRead(uint64_t now,bool authenticated){
  if(thread_>=0||!commentReadRetry_.ready(now))return;
  commentReadRetry_.start();
  const bool started=authenticated?
-  requestBetaComments(commentTarget_,commentReplies_,commentCursor_,false,true):
-  requestComments(commentTarget_,commentReplies_,commentCursor_,false,false,true);
+  requestBetaComments(commentTarget_,commentReplies_,commentCursor_,false,true,commentJobTotal_):
+  requestComments(commentTarget_,commentReplies_,commentCursor_,false,false,true,commentJobTotal_);
  if(!started){commentReadRetry_.reset();commentStatus_="COMM_PAGE_ERROR";}
 }
 void CommunityPreview::clearComments(){
@@ -499,10 +510,13 @@ bool CommunityPreview::takeBetaCommentCheck(std::string_view app,std::string_vie
  betaMessage_="COMM_COMMENT_CHECKING";
  return true;
 }
-bool CommunityPreview::requestBetaComments(const std::string& target,bool replies,const std::string& cursor,bool keepPage,bool retry){
+bool CommunityPreview::requestBetaComments(const std::string& target,bool replies,const std::string& cursor,bool keepPage,bool retry,std::optional<uint32_t> retainedTotal){
  if(!betaLinked()||thread_>=0||!comment_detail::routeId(target)||(!replies&&target!=wanted_)||cursor.size()>512)return false;
  if(!retry)commentReadRetry_.reset();
  commentTarget_=target;commentCursor_=cursor;commentReplies_=replies;
+ commentJobTotal_=retainedTotal;
+ commentOmitSucceeded_=false;
+ commentOmitTotalJob_=candidate&&!keepPage&&!cursor.empty()&&retainedTotal.has_value()&&!commentOmitLegacy_.load();
  if(!keepPage&&!retry)commentPage_={};
  const bool checking=!retry&&betaMessage_=="COMM_COMMENT_CHECKING";
  if(!launchBeta(replies?BetaJob::replies:BetaJob::comments)){
@@ -588,11 +602,15 @@ void CommunityPreview::runBeta(){
   default:return;
  }
  const bool optIn=stickersJob_&&(route==Route::comments||route==Route::replies);
- bool received=betaTransport_.request(route,id,page,token,payload,cancel_,reply,optIn);
- if(optIn&&received&&reply.status==400&&!cancel_.load()){
+ const bool omitTotal=commentOmitTotalJob_&&(route==Route::comments||route==Route::replies);
+ bool received=betaTransport_.request(route,id,page,token,payload,cancel_,reply,optIn,omitTotal);
+ if(omitTotal&&received&&reply.status==400&&!cancel_.load()){
+    commentOmitLegacy_.store(true);
+    received=betaTransport_.request(route,id,page,token,payload,cancel_,reply,optIn);
+ }else if(optIn&&received&&reply.status==400&&!cancel_.load()){
     stickersLegacy_.store(true);
     received=betaTransport_.request(route,id,page,token,payload,cancel_,reply);
- }
+ }else if(omitTotal)commentOmitSucceeded_=received&&reply.status==200;
  beta_profile::clear(payload);
  code_=reply.transport;http_=static_cast<int>(reply.status);
  if(!received)return;

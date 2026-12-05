@@ -131,7 +131,7 @@ beta_read = net.split("bool CommunityPreview::requestBetaComments(",1)[1].split(
 assert "if(!keepPage&&!retry)commentPage_={};" in beta_read
 assert 'if(!keepPage)commentStatus_="COMM_STATUS_LOADING";' in beta_read
 assert 'if(betaCommentRefresh_)betaMessage_=loaded?"COMM_COMMENT_PUBLISHED":"COMM_COMMENT_REFRESH_FAILED";' in net
-assert "requestBetaComments(replies?communityReplyRoot_:communityAppId_," in src and "replies,communityCursor_,keepPage)" in src
+assert "requestBetaComments(replies?communityReplyRoot_:communityAppId_," in src and "replies,communityCursor_,keepPage,false,communityPageTotal_)" in src
 assert 'if(submittingComment&&community_.betaMessage()=="COMM_COMMENT_PUBLISHED")' in src
 draft_action = src.split("void FullCatalogScreen::activateCommunityDraftAction(",1)[1].split(
     "void FullCatalogScreen::handleCommunityDraftInput(",1)[0]
@@ -347,8 +347,8 @@ print("Community tabs share header rendering and touch bounds; comment stickers 
 
 comment_retry = net.split("void CommunityPreview::retryCommentRead",1)[1].split("void CommunityPreview::clearComments",1)[0]
 assert "commentReadRetry_.ready(now)" in comment_retry
-assert "requestBetaComments(commentTarget_,commentReplies_,commentCursor_,false,true)" in comment_retry
-assert "requestComments(commentTarget_,commentReplies_,commentCursor_,false,false,true)" in comment_retry
+assert "requestBetaComments(commentTarget_,commentReplies_,commentCursor_,false,true,commentJobTotal_)" in comment_retry
+assert "requestComments(commentTarget_,commentReplies_,commentCursor_,false,false,true,commentJobTotal_)" in comment_retry
 assert "launchBeta" not in comment_retry and "sendBetaComment" not in comment_retry
 assert "finishCommentRead(now,loaded,!passiveCommentJob_&&!stage_&&allowed)" in net
 assert "!communityRatings_&&!communityDraftPreview_&&!communityStickerPicker_" in src
@@ -359,3 +359,12 @@ assert "communityRootPage_=page;" in src
 assert "community_.restoreComments(std::move(communityRootPage_));" in src
 assert "if(!community_.commentCountConfirmed())" in queue_poll
 assert "catalog-rankings?v=2" in net
+# Only page navigation passes a total; opening a thread, explicit reload, and
+# account changes keep the original scoped counts/cursor checks.
+pagination = src.split("void FullCatalogScreen::stepCommunityPage(",1)[1].split("void FullCatalogScreen::activateCommunityFooter",1)[0]
+assert pagination.count("retainedCommunityTotal(page,cursor)") == 2
+assert "reloadCommunityPage(communityCursor_);return;" in src
+assert queue_poll.count("communityPreviousPages_.clear();communityPageTotal_.reset();") == 2
+assert "false,true,commentJobTotal_" in comment_retry
+assert 'standardUrl+"&total=omit"' in net and "commentOmitLegacy_.store(true)" in net
+assert "restoreCommunityTotal(receivedPage_,commentJobTotal_)" in net

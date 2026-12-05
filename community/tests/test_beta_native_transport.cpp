@@ -4,7 +4,20 @@
 
 int main(){
  using namespace psva::beta;
+#ifdef PSVA_COMMUNITY_RELEASE_CANDIDATE
+ const std::string prefix="/v1/accounts/";
+ assert(trustedBuildOrigin("https://accounts.vegettosandev.com"));
+ assert(!trustedBuildOrigin("https://beta-dev.example.org"));
+ assert(target(Route::comments,"test-port","valid_cursor",true,true).path==
+        prefix+"apps/test-port/comments?limit=10&cursor=valid_cursor&stickers=1&total=omit");
+ assert(target(Route::replies,"test-port","",false,true).path==prefix+"comments/test-port/replies?limit=10");
+ assert(target(Route::postComment,"test-port","valid_cursor",true,true).path==prefix+"apps/test-port/comments");
+#else
+ const std::string prefix="/v1/beta/";
  assert(trustedBuildOrigin("https://beta-dev.example.org"));
+ assert(target(Route::comments,"test-port","valid_cursor",true,true).path==
+        prefix+"apps/test-port/comments?limit=10&cursor=valid_cursor&stickers=1");
+#endif
  assert(!trustedBuildOrigin("http://beta-dev.example.org"));
  assert(!trustedBuildOrigin("https://beta-dev.example.org:8888"));
  assert(!trustedBuildOrigin("https://other@example.org"));
@@ -14,8 +27,8 @@ int main(){
  assert(!target(Route::health).bearer);
  assert(!target(Route::deviceStart).bearer&&!target(Route::deviceStart).body);
  assert(!target(Route::deviceExchange).bearer&&target(Route::deviceExchange).body);
- assert(target(Route::comments,"test-port","valid_cursor").path=="/v1/beta/apps/test-port/comments?limit=10&cursor=valid_cursor");
- assert(target(Route::postComment,"a test?").path=="/v1/beta/apps/a%20test%3F/comments");
+ assert(target(Route::comments,"test-port","valid_cursor").path==prefix+"apps/test-port/comments?limit=10&cursor=valid_cursor");
+ assert(target(Route::postComment,"a test?").path==prefix+"apps/a%20test%3F/comments");
  assert(target(Route::postComment,"a test?").bearer);
  assert(target(Route::editComment,"../escape").path.empty());
  assert(target(Route::comments,"test-port","foo?next=bar").path.empty());

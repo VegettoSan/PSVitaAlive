@@ -54,7 +54,7 @@ inline std::string urlSegment(std::string_view id) {
     }
     return out;
 }
-inline Target target(Route route,std::string_view id={},std::string_view page={},bool stickers=false) {
+inline Target target(Route route,std::string_view id={},std::string_view page={},bool stickers=false,bool omitTotal=false) {
 #ifdef PSVA_COMMUNITY_RELEASE_CANDIDATE
     constexpr auto p="/v1/accounts/";
 #else
@@ -74,7 +74,13 @@ inline Target target(Route route,std::string_view id={},std::string_view page={}
     std::string query="?limit=10";
     for(const char c:page)if(!((c>='a'&&c<='z')||(c>='A'&&c<='Z')||(c>='0'&&c<='9')||c=='_'||c=='-'))return {};
     if(!page.empty())query+="&cursor="+std::string(page);
-    if(stickers&&(route==Route::comments||route==Route::replies))query+="&stickers=1";
+    const bool commentPage=route==Route::comments||route==Route::replies;
+    if(stickers&&commentPage)query+="&stickers=1";
+#ifdef PSVA_COMMUNITY_RELEASE_CANDIDATE
+    if(omitTotal&&commentPage&&!page.empty())query+="&total=omit";
+#else
+    (void)omitTotal;
+#endif
     if(route==Route::comments)return {std::string(p)+"apps/"+key+"/comments"+query,"GET",true,false};
     if(route==Route::replies)return {std::string(p)+"comments/"+key+"/replies"+query,"GET",true,false};
 #ifdef PSVA_COMMUNITY_RELEASE_CANDIDATE
@@ -122,10 +128,10 @@ public:
     // that complete after a UI/account change. No automatic retry.
     bool request(Route op,std::string_view id,std::string_view page,
                  std::string_view token,std::string_view jsonBody,
-                 const std::atomic<bool>& cancel,Reply& reply,bool stickers=false) {
+                 const std::atomic<bool>& cancel,Reply& reply,bool stickers=false,bool omitTotal=false) {
         reply.clear();
         reply.transport=CURLE_FAILED_INIT;
-        const auto dest=target(op,id,page,stickers);
+        const auto dest=target(op,id,page,stickers,omitTotal);
         if(op==Route::health)verified_=false;
         if(cancel.load()||dest.path.empty()||!trustedBuildOrigin(config_.origin)||
             config_.caPem.empty()||config_.caPem.size()>524288||

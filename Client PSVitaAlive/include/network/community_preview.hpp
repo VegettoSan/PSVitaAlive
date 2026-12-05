@@ -19,7 +19,7 @@ public:
  void tick(const std::string& id,bool allowed,bool loadPublicStats=true,bool allowTrial=false,bool allowCatalogRanking=false,bool allowPassiveComments=false,bool anonymousRatings=false);
  void refresh();
  bool sendTest();
- bool requestComments(const std::string& target,bool replies,const std::string& cursor,bool stage=false,bool keepPage=false,bool retry=false);
+ bool requestComments(const std::string& target,bool replies,const std::string& cursor,bool stage=false,bool keepPage=false,bool retry=false,std::optional<uint32_t> retainedTotal={});
  static bool stageAvailable();
  bool stageReady()const{return stageReady_;}
  bool submitStage(std::string code,const std::string& draft);
@@ -50,7 +50,7 @@ public:
  void pollBetaLink();
  void cancelBetaLink();
  bool betaLogout();
- bool requestBetaComments(const std::string&,bool,const std::string&,bool keepPage=false,bool retry=false);
+ bool requestBetaComments(const std::string&,bool,const std::string&,bool keepPage=false,bool retry=false,std::optional<uint32_t> retainedTotal={});
  bool requestBetaStats();
  bool sendBetaDownloadTrial(const std::string& id,const std::string& appId="dragon-ball-tap-battle");
  std::optional<unsigned> betaDownloadCountFor(const std::string& appId)const{
@@ -139,6 +139,9 @@ private:
  CommunityPage commentPage_,receivedPage_;
  std::string commentTarget_,commentCursor_,commentStatus_;
  comment_read::Retry commentReadRetry_;
+ std::optional<uint32_t> commentJobTotal_;
+ bool commentOmitTotalJob_=false,commentOmitSucceeded_=false;
+ std::atomic<bool> commentOmitLegacy_{false};
  void finishCommentRead(uint64_t now,bool loaded,bool retryAllowed);
  bool fetchingComments_=false,commentReplies_=false,passiveCommentJob_=false;
  bool stickersEnabled_=false,stickersJob_=false;

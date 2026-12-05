@@ -34,6 +34,7 @@
 #include <atomic>
 #include <cstdint>
 #include <functional>
+#include <optional>
 #include <string>
 #include <utility>
 #include <unordered_map>
@@ -690,6 +691,7 @@ private:
     std::array<CommentCard,::psvitaalive::CommunityPageSize> communityCards_{};
     ::psvitaalive::CommunityPage communityRootPage_{};
     std::string communityReplyRoot_,communityCursor_,communityRootCursor_;
+    std::optional<uint32_t> communityPageTotal_;
     std::vector<std::string> communityPreviousPages_,communityRootPreviousPages_;
     std::string communityRootAuthor_,communityRootSnippet_;
     std::string communityCommentDraft_;
@@ -725,7 +727,7 @@ private:
     float communityStickerTarget_=0,communityStickerOffset_=0;
     bool communityStickerPicker_=false,communityStickerReadRefresh_=false;
     void resetCommunityComments();
-    void reloadCommunityPage(const std::string& cursor);
+    void reloadCommunityPage(const std::string& cursor,std::optional<uint32_t> total={});
     void selectCommunityTab(bool ratings);
     void refreshCommunityView();
     void activateCommunityComment();

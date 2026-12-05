@@ -107,6 +107,17 @@ int main(){
  CommunityPage page;
  const std::string roots=R"({"app_id":"test","items":[{"id":"root","author":"Ve 🎮","body":"Hola \uD83C\uDFAE\nLínea y \"comillas\"","created_at":1796366792,"reply_count":2}],"next_cursor":"AB_cd-1"})";
  assert(parseCommunityPage(roots,"test",false,page)&&page.valid&&page.size==1&&page.next=="AB_cd-1");
+ {
+  assert(!retainedCommunityTotal(page,page.next)); // Server omitted an exact total.
+  auto exact=page;exact.totalKnown=true;exact.total=31;
+  assert(retainedCommunityTotal(exact,page.next)==31);
+  assert(!retainedCommunityTotal(exact,"")); // First page / new scope always recounts.
+  restoreCommunityTotal(page,0);assert(!page.totalKnown); // Stale inconsistent count.
+  restoreCommunityTotal(page,retainedCommunityTotal(exact,page.next));
+  assert(page.totalKnown&&page.total==31);
+  restoreCommunityTotal(exact,28);
+  assert(exact.total==31); // Never override a freshly returned total.
+ }
  assert(page.items[0].body=="Hola 🎮\nLínea y \"comillas\""&&page.items[0].replies==2);
  assert(communityCommentDate(page.items[0].createdAt)=="2026-12-04"&&page.items[0].rating==0);
  assert(communityCommentDate(0).empty()&&communityCommentDate(UINT64_MAX).empty());

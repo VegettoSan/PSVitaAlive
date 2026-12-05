@@ -4,6 +4,7 @@
 #include <cstdint>
 #include <ctime>
 #include <limits>
+#include <optional>
 #include <string>
 #include <string_view>
 #include <utility>
@@ -26,6 +27,18 @@ struct CommunityPage {
     bool totalKnown=false;
     bool valid=false;
 };
+// An exact total belongs to the current comment/reply scope only; the UI
+// passes it explicitly when navigating from a valid page of that scope.
+inline std::optional<uint32_t> retainedCommunityTotal(const CommunityPage& current,std::string_view cursor){
+    if(cursor.empty()||!current.valid||!current.totalKnown)return std::nullopt;
+    return current.total;
+}
+inline void restoreCommunityTotal(CommunityPage& page,std::optional<uint32_t> retained){
+    if(page.valid&&!page.totalKnown&&retained&&*retained>=page.size){
+        page.totalKnown=true;
+        page.total=*retained;
+    }
+}
 // Use a stable UTC day rather than guessing the console's timezone.
 inline std::string communityCommentDate(uint64_t seconds){
     if(!seconds||seconds>253402300799ULL||
