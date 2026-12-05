@@ -1,0 +1,31 @@
+name: Publish PSVitaAlive Accounts
+on:
+  push:
+    branches: [feature/community-client-preview]
+    paths: ['.github/workflows/community-accounts-rollout.yml', 'community/production/rollout.sh']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: psvitaalive-accounts-public-rollout
+  cancel-in-progress: false
+jobs:
+  roll-out:
+    if: github.repository == 'VegettoSan/PSVitaAlive' && github.ref == 'refs/heads/feature/community-client-preview'
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci --prefix community/beta --ignore-scripts --no-audit --no-fund
+      - run: node --test community/tests/test_production_accounts.mjs
+      - name: Deploy new Accounts service and verify public paths
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.PSVA_ACCOUNTS_DEPLOY_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: '872fd135441bbb5644fdf79b33771da7'
+          WRANGLER_SEND_METRICS: 'false'
+        run: bash community/production/rollout.sh
