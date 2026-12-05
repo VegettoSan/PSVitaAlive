@@ -379,3 +379,5 @@ Se quitó el requisito de abrir Valoraciones para enviar la descarga ya completa
 Valoraciones muestra cinco barras numeradas 5 a 1 (p. ej., 3.5 y 4 comparten barra 4), manteniendo la nota exacta y el promedio exacto. El selector dice «Elige tu valoración» y conserva cruceta, medias estrellas y X. Pendiente validación física del ajuste combinado; no se publicó un release.
 
 La navegación en Comunidad acepta cruceta y joystick izquierdo con la misma zona muerta y cadencia del catálogo. La combinación del mismo sentido no duplica el movimiento; solo las direcciones repiten, no X, L/R ni Atrás. Sigue pendiente verificar en Vita comentarios, respuestas y ajuste de estrellas.
+
+Se retiró el botón grande de actualización de ambos paneles; el pie indica △ Actualizar y también admite toque. En Comentarios, △ recarga la página actual y sus estadísticas en vez de avanzar; los botones de página siguen visibles cuando existen y se activan con X o toque. Se compactaron ligeramente texto, renglones y separación de las tarjetas sin truncar el comentario ni quitar el contexto de las respuestas. La descarga en segundo plano mantiene prioridad y difiere la actualización.

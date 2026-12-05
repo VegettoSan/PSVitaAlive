@@ -675,6 +675,7 @@ private:
     std::string communityStageDraft_,communityStageNotice_;
     void resetCommunityComments();
     void reloadCommunityPage(const std::string& cursor);
+    void refreshCommunityView();
     void activateCommunityComment();
     void stepCommunityPage(int direction);
     void activateCommunityFooter(int action);

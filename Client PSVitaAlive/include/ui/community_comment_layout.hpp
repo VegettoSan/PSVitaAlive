@@ -11,15 +11,15 @@ constexpr int viewport=bottom-top;
 constexpr int replyContext=64;
 inline int viewTop(bool replies){return top+(replies?replyContext:0);}
 inline int viewHeight(bool replies){return bottom-viewTop(replies);}
-constexpr int gap=9;
+constexpr int gap=7;
 constexpr int step=48;
-constexpr float authorScale=1.14f;
-constexpr float bodyScale=1.045f;
+constexpr float authorScale=1.07f;
+constexpr float bodyScale=.99f;
 inline int linePitch(int percentage) {
-    return std::max(23,28*percentage/100);
+    return std::max(21,25*percentage/100);
 }
 inline int cardHeight(int nameLines,int bodyLines,int pitch) {
-    return 22+(std::max(1,nameLines)+std::max(1,bodyLines))*pitch;
+    return 18+(std::max(1,nameLines)+std::max(1,bodyLines))*pitch;
 }
 inline unsigned pageCount(uint32_t total,unsigned pageSize){
     return pageSize?std::max(1u,total/pageSize+unsigned(total%pageSize!=0)):1u;

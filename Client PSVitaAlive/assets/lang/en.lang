@@ -1147,3 +1147,4 @@ COMM_UI_SELECT=Select
 COMM_UI_PAGE=Page
 COMM_QUEUE_READ_ONLY=Download in progress. Community refreshes when it finishes.
 COMM_DOWNLOAD_SYNC=Counting download…
+COMM_REFRESH_HINT=Refresh

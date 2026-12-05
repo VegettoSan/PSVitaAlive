@@ -1104,3 +1104,4 @@ COMM_UI_SELECT=Selecionar
 COMM_UI_PAGE=Página
 COMM_QUEUE_READ_ONLY=Download em andamento. A comunidade será atualizada ao terminar.
 COMM_DOWNLOAD_SYNC=Registrando download…
+COMM_REFRESH_HINT=Atualizar

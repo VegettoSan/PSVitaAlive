@@ -1104,3 +1104,4 @@ COMM_UI_SELECT=Selecionar
 COMM_UI_PAGE=Página
 COMM_QUEUE_READ_ONLY=Transferência em curso. A comunidade será atualizada quando terminar.
 COMM_DOWNLOAD_SYNC=A contar a transferência…
+COMM_REFRESH_HINT=Atualizar

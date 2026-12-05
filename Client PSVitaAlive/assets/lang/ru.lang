@@ -1104,3 +1104,4 @@ COMM_UI_SELECT=Выбрать
 COMM_UI_PAGE=Стр.
 COMM_QUEUE_READ_ONLY=Идёт загрузка. Сообщество обновится после её завершения.
 COMM_DOWNLOAD_SYNC=Учитываем загрузку…
+COMM_REFRESH_HINT=Обновить

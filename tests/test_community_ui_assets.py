@@ -178,7 +178,7 @@ print("Vita session flushes the temporary file directly and verifies the final p
 
 
 # Only the explicit beta action writes ratings. The public modal remains read-only.
-beta_vote = modal.split("if(communityBetaMode_){\n        if(pressed&SCE_CTRL_TRIANGLE)", 1)[1].split("    if(pressed&SCE_CTRL_TRIANGLE)", 1)[0]
+beta_vote = modal.split("if(communityBetaMode_){\n        if(pressed&(SCE_CTRL_UP|SCE_CTRL_DOWN))", 1)[1].split("    if(pressed&SCE_CTRL_SQUARE)", 1)[0]
 assert "pressed&SCE_CTRL_CROSS" in beta_vote and "sendBetaRating(communityStars_)" in beta_vote
 assert "SCE_CTRL_SQUARE" not in beta_vote and "std::clamp(communityStars_" in beta_vote
 assert 'voting?"COMM_RATING_SENDING":"COMM_RATING_ACTION","X"' in screen
@@ -220,3 +220,11 @@ assert "controllerPad.buttons&NAV_DIRECTION_MASK" in community_input
 assert "DIRECTION_REPEAT_DELAY_US" in community_input and "DIRECTION_REPEAT_INTERVAL_US" in community_input
 assert "handleCommunityInput((framePressed&~NAV_DIRECTION_MASK)|direct|repeat);" in community_input
 print("The left stick and D-pad share Community navigation without repeating confirmation buttons")
+
+assert modal.count("pressed&SCE_CTRL_TRIANGLE")==1
+assert "if(pressed&SCE_CTRL_TRIANGLE){refreshCommunityView();return;}" in modal
+assert "stepCommunityPage(1);return;" not in modal
+assert screen.count("refreshHint();back();")==2 and "COMM_REFRESH_HINT" in screen
+assert ',"COMM_REFRESH","' not in screen
+assert "if(next)arrow(644,2,ctrl_cross_classic)" in screen
+print("Both tabs refresh with Triangle, while paging uses the visible arrows")
