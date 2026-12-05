@@ -16,9 +16,9 @@
   "v": "0.3.0alpha",
   "vd": "2026-10-07",
   "sz": 1243075,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/lagi/78015c900a570a180fcb93c1c197f60d1ac1b27d5b22b69dfca7e7b169525323.png",
+  "ic": "https://archive.org/download/psvitaalive-lagi/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/lagi/5ad9a266b3dbeb188966e37e2deace3891e92b18afd3a268a4c4f362a60b977d.png"
+    "https://archive.org/download/psvitaalive-lagi/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:1393049637",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/noradninja/Lagi/releases/download/v0.3.0alpha/Lagi.vpk",
+      "u": "https://archive.org/download/psvitaalive-lagi/lagi%20v0.3.0alpha.vpk",
       "rec": true
     }
   ]
