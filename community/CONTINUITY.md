@@ -501,3 +501,5 @@ Se comprobó además que Register Options genera un desafío real contra `accoun
 - La prueba de escritorio cubre aparición inicial, reposo, refresco idéntico, inserción y cambio de página. Pendiente validar el efecto en Vita física. Sin release ni cambios de backend.
 - El pie de la lista muestra una barra de carga indeterminada en comentarios, respuestas y refrescos con la lista visible. Desaparece al responder la API; el estado vacío, el error y la pausa por instalación conservan su mensaje.
 - Una lista vacía confirmada invita a dejar la primera opinión o respuesta, con copy de los ocho idiomas. No se muestra la invitación durante carga, errores ni mientras están pausados los envíos por descargas.
+
+- [Compilación VitaSDK 47551359010](https://github.com/VegettoSan/PSVitaAlive/actions/runs/47551359010) de `e27c2313a702439fe1672c16abf728a455496cbc`: VPK 02.22 entregado y SFO PSVAS1178/02.22 e integridad verificados. SHA-256 del VPK: `deaaa36315426d41abdeed2493d9631373e5f7e88e2c7149f9b95bafa49c438e`. Falta la prueba física del efecto. No se publicó release.
