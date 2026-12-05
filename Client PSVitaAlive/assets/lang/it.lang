@@ -1132,3 +1132,7 @@ COMM_DRAFT_WRITE_TEXT=Scrivi testo
 COMM_DRAFT_ADD_CONTENT=Scrivi qualcosa o aggiungi uno sticker.
 
 COMM_STICKER_CHOOSE=Scegli un adesivo
+
+COMM_COMMENT_CHECKING=Invio non confermato. Controllo dei commenti…
+COMM_COMMENT_CHECKED=Invio non confermato. Commenti aggiornati.
+COMM_COMMENT_NOT_CONFIRMED=Impossibile confermare l’invio.

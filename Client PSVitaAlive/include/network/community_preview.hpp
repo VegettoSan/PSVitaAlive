@@ -65,7 +65,9 @@ public:
  void setCommunityStickersEnabled(bool enabled){stickersEnabled_=enabled;}
  bool sendBetaRating(int halfTicks);
  bool betaRatingSending()const{return betaJob_==BetaJob::vote||betaRatingRefresh_;}
- bool betaCommentSending()const{return betaJob_==BetaJob::post||betaCommentRefresh_||betaMessage_=="COMM_COMMENT_REFRESH";}
+ bool betaCommentSending()const{return betaJob_==BetaJob::post||betaCommentRefresh_||
+  betaMessage_=="COMM_COMMENT_REFRESH"||betaMessage_=="COMM_COMMENT_CHECKING";}
+ bool takeBetaCommentCheck(std::string_view app,std::string_view parent);
  bool takeBetaPosted(){bool result=betaPosted_;betaPosted_=false;return result;}
  void clearComments();
  const CommunityPage& comments()const{return commentPage_;}
@@ -101,6 +103,8 @@ private:
  beta_profile::RecoveryPack betaRecoveryCodes_{},betaRecoveryReceived_{};
  beta_profile::Activity betaActivity_{},betaActivityReceived_{};
  bool betaBeginPending_=false,betaPosted_=false,betaCommentRefresh_=false;
+ bool betaCommentCheckPending_=false,betaCommentChecking_=false;
+ std::string betaPostedApp_,betaPostedParent_;
  bool betaRatingRefresh_=false,betaDetailStatsAttempted_=false;
  std::string betaSession_,betaSessionReceived_,betaJobToken_,betaJobSecret_,betaPayload_,betaMessage_;
  std::string betaDownloadId_,betaDownloadAck_;

@@ -1132,3 +1132,7 @@ COMM_DRAFT_WRITE_TEXT=Написать текст
 COMM_DRAFT_ADD_CONTENT=Напишите текст или добавьте стикер.
 
 COMM_STICKER_CHOOSE=Выберите стикер
+
+COMM_COMMENT_CHECKING=Отправка не подтверждена. Проверяем комментарии…
+COMM_COMMENT_CHECKED=Отправка не подтверждена. Комментарии обновлены.
+COMM_COMMENT_NOT_CONFIRMED=Не удалось подтвердить отправку.

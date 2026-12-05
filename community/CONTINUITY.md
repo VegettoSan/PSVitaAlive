@@ -483,3 +483,5 @@ Se comprobó además que Register Options genera un desafío real contra `accoun
 ### Más ancho en el selector de Vita (2026-12-05)
 - En prueba física, Vegetto confirmó que el selector anterior se desplaza con fluidez y muestra la barra por imagen. Se ajusta a siete columnas y tres filas completas, reservando el carril derecho para la barra de scroll. Caché acotada a 28 miniaturas (incluida la cuarta fila parcial al desplazarse); mismo servidor y mismo envío.
 - Compilación anterior [47546727863](https://github.com/VegettoSan/PSVitaAlive/actions/runs/47546727863), commit `c1f7c11237e8acd6d79bdae50f93fe9d1d4b5af2`: VPK 02.22 entregado; integridad y SFO verificados. Sin release.
+- Un envío sin confirmación ahora comprueba automáticamente el mismo listado o hilo sin volver a ejecutar la escritura y conserva el borrador. Al reabrir Comentarios se solicita una página nueva como antes.
+- Reporte de Vita: solo texto llegaba; con sticker fallaba en ambos modos. En workerd se reprodujo que Fetch rechaza redirect:error antes de consultar Pages. Ahora redirect:manual rechaza 3xx sin seguirlos y permite el manifiesto validado de 64 IDs. No se repite la migración.

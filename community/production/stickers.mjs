@@ -24,7 +24,7 @@ export function parseStickerRegistry(value) {
  return live;
 }
 async function loadRegistry(fetcher){
- const response=await fetcher(manifestURL,{redirect:"error",signal:AbortSignal.timeout(TIMEOUT_MS)});
+ const response=await fetcher(manifestURL,{redirect:"manual",signal:AbortSignal.timeout(TIMEOUT_MS)});
  if(!response.ok||!response.body||Number(response.headers.get("Content-Length"))>MAX_BYTES)
   throw Error("Sticker manifest unavailable");
  const reader=response.body.getReader(),buffer=new Uint8Array(MAX_BYTES);

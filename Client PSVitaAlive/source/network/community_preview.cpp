@@ -344,6 +344,7 @@ void CommunityPreview::clearComments(){
  stageReady_=false;stageSent_=false;stageStatus_.clear();stageStats_={};
  commentPage_={};commentStatus_.clear();
  if(betaMessage_=="COMM_COMMENT_REFRESH")betaMessage_="COMM_BETA_SAVED";
+ if(betaMessage_=="COMM_COMMENT_CHECKING")betaMessage_.clear();
 }
 void CommunityPreview::shutdown(){cancel_.store(true);if(thread_>=0){sceKernelWaitThreadEnd(thread_,nullptr,nullptr);sceKernelDeleteThread(thread_);thread_=-1;}clearStageCode(stageCode_);stagePayload_.clear();resetBetaLink();beta_profile::clear(betaSession_);beta_profile::clear(betaSessionReceived_);beta_profile::clear(betaJobToken_);beta_profile::clear(betaJobSecret_);beta_profile::clear(betaLinkReceived_.secret);beta_profile::clear(betaPayload_);clearBetaRecovery();beta_profile::clear(betaRecoveryReceived_);}
 bool CommunityPreview::accountBetaAvailable(){
@@ -442,15 +443,23 @@ bool CommunityPreview::betaLogout(){
  if(started)betaMessage_="COMM_ACCOUNT_SIGNING_OUT";
  return started;
 }
+bool CommunityPreview::takeBetaCommentCheck(std::string_view app,std::string_view parent){
+ if(!betaCommentCheckPending_)return false;
+ betaCommentCheckPending_=false;
+ if(betaPostedApp_!=app||betaPostedParent_!=parent)return false;
+ betaMessage_="COMM_COMMENT_CHECKING";
+ return true;
+}
 bool CommunityPreview::requestBetaComments(const std::string& target,bool replies,const std::string& cursor,bool keepPage){
  if(!betaLinked()||thread_>=0||!comment_detail::routeId(target)||(!replies&&target!=wanted_)||cursor.size()>512)return false;
  commentTarget_=target;commentCursor_=cursor;commentReplies_=replies;
  if(!keepPage)commentPage_={};
+ const bool checking=betaMessage_=="COMM_COMMENT_CHECKING";
  if(!launchBeta(replies?BetaJob::replies:BetaJob::comments)){
-  if(keepPage)betaMessage_="COMM_COMMENT_REFRESH_FAILED";
+  if(keepPage)betaMessage_=checking?"COMM_COMMENT_NOT_CONFIRMED":"COMM_COMMENT_REFRESH_FAILED";
   return false;
  }
- betaCommentRefresh_=keepPage;
+ betaCommentRefresh_=keepPage;betaCommentChecking_=checking;
  if(!keepPage)commentStatus_="COMM_STATUS_LOADING";
  return true;
 }
@@ -490,7 +499,9 @@ bool CommunityPreview::sendBetaComment(const std::string& draft,const std::strin
  payload.pop_back();payload+=",\"request_id\":\""+uuid+"\",\"parent_id\":"+(parent.empty()?"null":"\""+parent+"\"")+"}";
  if(!stickerId.empty()){payload.pop_back();payload+=",\"sticker_id\":\""+stickerId+"\"}";}
  betaPayload_=std::move(payload);betaMessage_="COMM_COMMENT_SENDING";
- return launchBeta(BetaJob::post);
+ if(!launchBeta(BetaJob::post))return false;
+ betaPostedApp_=wanted_;betaPostedParent_=parent;betaCommentCheckPending_=false;
+ return true;
 }
 bool CommunityPreview::sendBetaRating(int halfTicks){
  if(!betaLinked()||thread_>=0||betaRatingRefresh_||halfTicks<1||halfTicks>10)return false;
@@ -605,7 +616,8 @@ void CommunityPreview::finishBeta(uint64_t now,bool good){
    const bool loaded=receivedPage_.valid;
    if(loaded)commentPage_=std::move(receivedPage_);
    commentStatus_=loaded?"COMM_PAGE_LIVE":"COMM_PAGE_ERROR";
-   if(betaCommentRefresh_)betaMessage_=loaded?"COMM_COMMENT_PUBLISHED":"COMM_COMMENT_REFRESH_FAILED";
+   if(betaCommentChecking_)betaMessage_=loaded?"COMM_COMMENT_CHECKED":"COMM_COMMENT_NOT_CONFIRMED";
+   else if(betaCommentRefresh_)betaMessage_=loaded?"COMM_COMMENT_PUBLISHED":"COMM_COMMENT_REFRESH_FAILED";
   }else if(betaJob_==BetaJob::stats){
    if(received_.valid){betaStats_=received_;betaStatsId_=active_;if(candidate)catalogFacts_.remember(active_,received_,now);}
    if(betaRatingRefresh_){
@@ -620,7 +632,9 @@ void CommunityPreview::finishBeta(uint64_t now,bool good){
    betaMessage_=betaRatingRefresh_?"COMM_RATING_SENDING":"COMM_RATING_FAILED";
   }else if(betaJob_==BetaJob::post){
    betaPosted_=(http_==201||http_==200)&&code_==CURLE_OK;
-   betaMessage_=betaPosted_?"COMM_COMMENT_REFRESH":"COMM_STAGE_SEND_ERROR";
+   betaCommentCheckPending_=!betaPosted_;
+   betaMessage_=betaPosted_?"COMM_COMMENT_REFRESH":"COMM_COMMENT_NOT_CONFIRMED";
+   diagnostics::log("[Community Comment] HTTP="+std::to_string(http_)+"; transport="+std::to_string(code_));
   }
  }else if(betaJob_==BetaJob::activity){
   if(betaRestoring_)betaMessage_="COMM_ACCOUNT_ACTIVITY_ERROR";
@@ -631,10 +645,13 @@ void CommunityPreview::finishBeta(uint64_t now,bool good){
   // Resync on next eligible view without repeating it.
   betaRatingRefresh_=true;betaMessage_="COMM_RATING_UNCONFIRMED";
  }else if(betaJob_==BetaJob::post){
-  betaMessage_="COMM_STAGE_SEND_ERROR";
+  betaCommentCheckPending_=true;
+  betaMessage_="COMM_COMMENT_NOT_CONFIRMED";
+  diagnostics::log("[Community Comment] unconfirmed; HTTP="+std::to_string(http_)+"; transport="+std::to_string(code_));
  }else if(betaCommentRefresh_){
-  betaMessage_="COMM_COMMENT_REFRESH_FAILED";
+  betaMessage_=betaCommentChecking_?"COMM_COMMENT_NOT_CONFIRMED":"COMM_COMMENT_REFRESH_FAILED";
  }
+ betaCommentChecking_=false;
  beta_profile::clear(betaRecoveryReceived_);betaRecoveryReceivedValid_=false;
  betaCommentRefresh_=false;betaActivityReceived_={};
  beta_profile::clear(betaSessionReceived_);beta_profile::clear(betaLinkReceived_.secret);

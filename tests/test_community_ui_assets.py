@@ -284,3 +284,9 @@ update_panel = src.split('void FullCatalogScreen::openUpdateCenter()', 1)[1].spl
 assert update_panel.count('beginPanelReveal();') == 2
 assert 'if(updateCenterVisible_) {drawQueueScreen(true);return;}' in src
 print('Pending Updates entrance and exit use shared panel transition')
+
+assert "takeBetaCommentCheck(communityAppId_,communityReplyRoot_)" in src
+assert 'message=="COMM_COMMENT_REFRESH"||message=="COMM_COMMENT_CHECKING"' in src
+assert 'betaCommentCheckPending_=!betaPosted_;' in net
+assert 'loaded?"COMM_COMMENT_CHECKED":"COMM_COMMENT_NOT_CONFIRMED"' in net
+print("Unconfirmed comment refreshes the correct list without replaying the POST")

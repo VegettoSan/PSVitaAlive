@@ -11456,6 +11456,11 @@ void FullCatalogScreen::tickCommunity(){
             communityCursor_.clear();communityPreviousPages_.clear();
             communityPageRequested_=communityStageStatsRequested_=false;
         }
+        // Only reconcile with a fresh GET. The draft remains available and the POST is never replayed.
+        if(community_.takeBetaCommentCheck(communityAppId_,communityReplyRoot_)){
+            communityCursor_.clear();communityPreviousPages_.clear();
+            communityPageRequested_=communityStageStatsRequested_=false;
+        }
     }
     const bool authenticated=communityBetaMode_&&community_.betaLinked();
     if(communityPageAuthenticated_!=authenticated){
@@ -11484,7 +11489,8 @@ void FullCatalogScreen::tickCommunity(){
             communityStars_=static_cast<int>(rating.myRatingTicks);
         if(!communityRatings_&&!communityPageRequested_){
             const bool replies=!communityReplyRoot_.empty();
-            const bool keepPage=community_.betaMessage()=="COMM_COMMENT_REFRESH";
+            const auto& message=community_.betaMessage();
+            const bool keepPage=message=="COMM_COMMENT_REFRESH"||message=="COMM_COMMENT_CHECKING";
             communityPageRequested_=community_.requestBetaComments(replies?communityReplyRoot_:communityAppId_,
                 replies,communityCursor_,keepPage);
             if(keepPage&&!communityPageRequested_)communityPageRequested_=true; // No automatic write retry.

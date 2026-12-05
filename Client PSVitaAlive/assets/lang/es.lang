@@ -1185,3 +1185,7 @@ COMM_DRAFT_WRITE_TEXT=Escribir texto
 COMM_DRAFT_ADD_CONTENT=Escribe algo o agrega un sticker.
 
 COMM_STICKER_CHOOSE=Elige un sticker
+
+COMM_COMMENT_CHECKING=Envío sin confirmar. Comprobando comentarios…
+COMM_COMMENT_CHECKED=Envío sin confirmar. Lista actualizada.
+COMM_COMMENT_NOT_CONFIRMED=No se pudo confirmar el envío.

@@ -25,7 +25,7 @@ test("validator coalesces requests, expires cleanly and never allows stale IDs a
  const fetcher=async(url,options)=>{
   count++;
   assert.equal(url,"https://vegettosan.github.io/PSVitaAlive/community/stickers.json");
-  assert.equal(options.redirect,"error");
+  assert.equal(options.redirect,"manual");
   return count===1?Response.json(valid):new Response(null,{status:503});
  };
  const verify=buildStickerValidator(fetcher,()=>tick);
@@ -63,4 +63,16 @@ test("catalog image files exist with bounded dimensions and static PNG thumbnail
    assert.ok(ended&&at===bytes.length,"complete PNG");
   }
  }
+});
+
+test("workerd manual redirects reject 3xx without following the remote Location",async()=>{
+ let calls=0;
+ const verify=buildStickerValidator(async(url,options)=>{
+  calls++;
+  assert.equal(options.redirect,"manual");
+  assert.equal(url,"https://vegettosan.github.io/PSVitaAlive/community/stickers.json");
+  return Response.redirect("https://example.net/stickers.json",302);
+ });
+ assert.equal(await verify("vita_wave"),false);
+ assert.equal(calls,1);
 });
