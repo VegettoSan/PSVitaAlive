@@ -3,7 +3,7 @@ export const page=`<!doctype html>
 <title>PSVitaAlive private beta</title><link rel="stylesheet" href="/beta/panel.css">
 <header class="site-header"><div class="header-inner">
 <img class="site-logo" src="https://vegettosan.github.io/PSVitaAlive/assets/logo/PSVitaAlive_Store_logo_text.png" alt="PSVitaAlive Store" referrerpolicy="no-referrer">
-<span class="beta-badge">Private beta</span></div></header>
+<div class="header-actions"><a id="back-to-store" href="https://vegettosan.github.io/PSVitaAlive/">Back to store</a><span class="beta-badge">Private beta</span></div></div></header>
 <main><div class="intro"><p class="eyebrow">PSVitaAlive Community</p><h1>Your account</h1><p id="account-intro">Sign in or create an account to use community features on your Vita.</p></div>
 <section id="signed-out"><h2>Sign in</h2><p>Your GitHub username is used as your display name in this beta. No email or repository access is requested.</p><form action="/v1/beta/auth/github/start" method="post"><button>Continue with GitHub</button></form></section>
 <section id="passkey-login" hidden>
@@ -37,6 +37,7 @@ body{margin:0;background:var(--bg);color:var(--text);font:1rem/1.5 -apple-system
 .site-header{border-bottom:1px solid var(--border);background:#101010}
 .header-inner{max-width:1200px;width:calc(100% - 40px);min-height:72px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:12px}
 .site-logo{display:block;max-width:min(220px,56vw);height:42px;object-fit:contain}
+.header-actions{display:flex;align-items:center;gap:.7rem;flex-wrap:wrap;justify-content:flex-end}.header-actions a{color:var(--strong);font-size:.88rem;white-space:nowrap}.header-actions a:hover{color:var(--accent)}
 .beta-badge{font-size:.78rem;font-weight:700;color:#cfffc2;background:#15220e;border:1px solid #385b29;padding:.22rem .65rem;border-radius:999px;white-space:nowrap}
 main{width:min(39rem,calc(100% - 32px));margin:2.25rem auto 4rem}
 .intro{margin:0 0 1.5rem}.intro p{margin:.35rem 0}.eyebrow,.step-label{color:var(--accent);font-size:.8rem;font-weight:700;letter-spacing:.055em;text-transform:uppercase}
@@ -61,13 +62,24 @@ const text=message=>{get("result").textContent=message;};
 const formMessage=(id,message)=>{get(id).textContent=message;};
 const isVitaCode=value=>/^[A-Z2-7]{10}$/i.test(value);
 const isInvite=value=>/^[0-9a-f]{64}$/i.test(value);
+// Only a fixed store origin and a validated public Title ID are accepted.
+const accountQuery=new URLSearchParams(typeof location==="undefined"? "":location.search);
+const storeTitle=(accountQuery.get("title_id")||"").toUpperCase();
+const fromStore=accountQuery.get("from")==="store-preview";
+const previewStore="https://psvitaalive-web-community-preview.juanpinzon500.workers.dev/";
+const returnToApp=fromStore&&/^[A-Z0-9]{9}$/.test(storeTitle);
+if(fromStore){
+ get("back-to-store").href=returnToApp?previewStore+"app?title_id="+storeTitle:previewStore;
+ if(returnToApp)get("back-to-store").textContent="Back to app";
+}
+const accountPage=fromStore?"/beta/?from=store-preview"+(returnToApp?"&title_id="+storeTitle:""):"/beta/";
 const vitaFragment=typeof location==="undefined"?"":location.hash;
 const matchVita=/^#vita=([A-Z2-7]{10})$/i.exec(vitaFragment);
 let scannedVita=matchVita?.[1].toUpperCase()??"";
 if(scannedVita){
  // Stay on the same page across the passkey prompt. Never send the fragment
  // with an HTTP request or keep a pairing code in browser history/storage.
- history.replaceState(null,"","/beta/");
+ history.replaceState(null,"",accountPage);
  get("invite").required=false;
  get("invite-fields").hidden=true;
  get("account-intro").textContent="1. Create an account or sign in here. 2. Approve this Vita. Then return to your console.";
@@ -113,7 +125,7 @@ get("pair").addEventListener("submit",async ev=>{
 });
 get("logout").addEventListener("click",async()=>{try{
  if(!(await api("auth/logout","POST")).ok)throw Error();
- location.assign("/beta/");
+ location.assign(accountPage);
 }catch{text("Could not sign out.");}});
 async function moderation(){
  const me=await api("me");

@@ -7,11 +7,6 @@ export default {
         const url = new URL(request.url);
         if (request.method !== "GET") return new Response("Read only", {status: 405, headers});
         if (!url.pathname.startsWith("/v1/")) {
-            if (url.pathname === "/") {
-                return new Response(null, {status: 302, headers: {
-                    ...headers, Location: "/app.html?title_id=DBTB01178"
-                }});
-            }
             const asset = await env.ASSETS.fetch(request);
             const finalHeaders = new Headers(asset.headers);
             finalHeaders.set("X-Robots-Tag", "noindex, nofollow");

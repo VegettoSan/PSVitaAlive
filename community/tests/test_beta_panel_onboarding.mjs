@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import vm from "node:vm";
 import {page,script} from "../beta/panel.mjs";
 
-function harness({finishStatus=401, rejectPrompt=false, fragment=""}={}){
+function harness({finishStatus=401, rejectPrompt=false, fragment="", search=""}={}){
  const elements={},calls=[];
  function element(id){
   return elements[id]??={id,handlers:{},children:[],value:"",textContent:"",
@@ -19,7 +19,7 @@ function harness({finishStatus=401, rejectPrompt=false, fragment=""}={}){
  function Cred(){}
  Cred.parseCreationOptionsFromJSON=Cred.parseRequestOptionsFromJSON=x=>x;
  let cleaned=false;
- const ctx={location:{hash:fragment},history:{replaceState(_,__,url){assert.equal(url,"/beta/");cleaned=true;}},document:{getElementById:element,createElement:()=>element("create-"+(Object.keys(elements).length))},
+ const ctx={URLSearchParams,location:{hash:fragment,search},history:{replaceState(_,__,url){assert.equal(url,"/beta/");cleaned=true;}},document:{getElementById:element,createElement:()=>element("create-"+(Object.keys(elements).length))},
   window:{PublicKeyCredential:Cred},PublicKeyCredential:Cred,
   FormData:class {constructor(form){return Object.entries(form.data??{});}},
   navigator:{credentials:{get:async()=>{throw Object.assign(Error(),{name:"NotAllowedError"});}, create:async()=>{
@@ -81,4 +81,14 @@ test("scanned code is held in memory, preselects Vita and needs no invitation fi
  assert.ok(!("invite" in h.posts()[0].body));
  await h.submit("pair",{});
  assert.equal(h.posts().at(-1).body.user_code,"ABCDEF2345");
+});
+
+test("return to the store stays on a fixed origin and preserves a valid catalog title",()=>{
+ const app=harness({search:"?from=store-preview&title_id=dbtb01178"});
+ assert.match(page,/id="back-to-store" href="https:\/\/vegettosan\.github\.io\/PSVitaAlive\/"/);
+ assert.equal(app.element("back-to-store").href,"https://psvitaalive-web-community-preview.juanpinzon500.workers.dev/app?title_id=DBTB01178");
+ assert.equal(app.element("back-to-store").textContent,"Back to app");
+ const home=harness({search:"?from=store-preview&title_id=not-a-title"});
+ assert.equal(home.element("back-to-store").href,"https://psvitaalive-web-community-preview.juanpinzon500.workers.dev/");
+ assert.equal(harness({search:"?title_id=DBTB01178"}).element("back-to-store").href,undefined);
 });
