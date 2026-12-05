@@ -1,8 +1,11 @@
-id: 2026-12-05-0224-final
+id: 2026-12-05-0224-service-notice
 title: PSVitaAlive 02.24 - Community Update
 enabled: true
 
 ---
+
+## Community service notice
+Comments and ratings may be briefly unavailable while we finish an adjustment. They’ll be back automatically. You can still browse the catalog and download files.
 
 # PSVitaAlive 02.24 is available!
 
