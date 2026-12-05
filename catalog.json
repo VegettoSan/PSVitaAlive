@@ -1909,10 +1909,10 @@
     "v": "0.3.1-alpha",
     "vd": "2026-12-01",
     "sz": 5226855,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-nfsu2/2b2413286d18e6ce0a7dec84299d0a4fb4b08e8fa7c329b45676ef80aac3d383.png",
+    "ic": "https://archive.org/download/psvitaalive-vita-nfsu2/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-nfsu2/714c86037c3c365bdd2fc2a386ad6d31842328a962666b00c37d37234fbcb0c7.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-nfsu2/6f7360be6809a3d64241c5b3c302d1dc63ceb05eab57f38379e99c267d4380f9.png"
+      "https://archive.org/download/psvitaalive-vita-nfsu2/shot_01.png",
+      "https://archive.org/download/psvitaalive-vita-nfsu2/shot_02.png"
     ],
     "sn": "Orbit",
     "si": "gh:1451442664",
@@ -1927,7 +1927,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/elmnt22/vita-nfsu2/releases/download/v0.3.1-alpha/NFSU2Vita.vpk",
+        "u": "https://archive.org/download/psvitaalive-vita-nfsu2/vita-nfsu2%20v0.3.1-alpha.vpk",
         "rec": true
       }
     ]
@@ -45467,10 +45467,10 @@
     "v": "00.03-preview",
     "vd": "2022-12-10",
     "sz": 52232846,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/supermariokartpsvita/6ff2ceb7d9a17487b6adbf7a774b37121cc7cb2d5660c2c6c9abadd2e377a78b.png",
+    "ic": "https://archive.org/download/psvitaalive-supermariokartpsvita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/supermariokartpsvita/022e39895b734d8743ea227a8fd1a91249aa7bff6138e06107238fbf41df2e41.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/supermariokartpsvita/7b443cc97d32222641841f5101feb8601706cd7f8553a20198ec34e870d41db8.png"
+      "https://archive.org/download/psvitaalive-supermariokartpsvita/shot_01.png",
+      "https://archive.org/download/psvitaalive-supermariokartpsvita/shot_02.png"
     ],
     "sn": "Orbit",
     "si": "gh:569336873",
@@ -45485,7 +45485,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Comet-Games/SuperMarioKartPSVita/releases/download/00.03/Build9.vpk",
+        "u": "https://archive.org/download/psvitaalive-supermariokartpsvita/supermariokartpsvita%20v00.03-preview.vpk",
         "rec": true
       }
     ]
