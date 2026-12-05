@@ -18,6 +18,11 @@ on:
         type: boolean
         required: true
         default: false
+      announce_discord:
+        description: 'Also send the official release announcement to Discord'
+        type: boolean
+        required: false
+        default: false
 
 permissions:
   actions: read
@@ -169,7 +174,7 @@ jobs:
             --latest
 
       - name: Trigger Discord notification for published release
-        if: steps.meta.outputs.publish == 'true'
+        if: steps.meta.outputs.publish == 'true' && inputs.announce_discord == true
         shell: bash
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
