@@ -16,10 +16,10 @@
   "v": "1.1",
   "vd": "2026-12-05",
   "sz": 14501574,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dbz-infinite-world-vita/be5b86ebe86b8f3bae62ef711448153d3ef25ef6eab4fc5acd674cc9184d2559.png",
+  "ic": "https://archive.org/download/psvitaalive-dbz-infinite-world-vita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dbz-infinite-world-vita/3d43841316dcc45e07dd3e631370bf6a7c8a47a0f74b8049eaccbc5eaf6f27ea.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dbz-infinite-world-vita/48b99d3970c287123e665083930fc64bbc3e197673e752de0b989fcae279a796.png"
+    "https://archive.org/download/psvitaalive-dbz-infinite-world-vita/shot_01.png",
+    "https://archive.org/download/psvitaalive-dbz-infinite-world-vita/shot_02.png"
   ],
   "sn": "Orbit",
   "si": "gh:1482943402",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/arielxflores/DBZ-Infinite-World-Vita/releases/download/v1.1/DBZ_Infinite_World_Vita.vpk",
+      "u": "https://archive.org/download/psvitaalive-dbz-infinite-world-vita/dbz-infinite-world-vita%20v1.1.vpk",
       "rec": true
     }
   ]
