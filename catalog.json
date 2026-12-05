@@ -76,7 +76,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/dadcapgamer/Cutscene/releases/download/v0.9.2/Cutscene.vpk",
+        "u": "https://archive.org/download/psvitaalive-cutscene/cutscene%20v0.9.2.vpk",
         "rec": true
       }
     ]
@@ -161,7 +161,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/dadcapgamer/EmuStation/releases/download/v0.9.1/EmuStation.vpk",
+        "u": "https://archive.org/download/psvitaalive-emustation/emustation%20v0.9.1.vpk",
         "rec": true
       }
     ]
@@ -286,7 +286,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/danos-x5/NFSUG2_VITA/releases/download/v0.9.5/NFSU2VITA.vpk",
+        "u": "https://archive.org/download/NFSUG2_VITA/nfs-underground-2%20v0.9.5.vpk",
         "sz": 12740731,
         "rec": true
       },
@@ -356,7 +356,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Buyukcaglar/NFSSE/releases/download/v1.6.3/NFSSE-v1.6.0-PSVita-nodata.vpk",
+        "u": "https://archive.org/download/psvitaalive-nfsse/nfsse%20v1.6.3.vpk",
         "rec": true
       }
     ]
