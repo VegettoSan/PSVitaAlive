@@ -431,3 +431,8 @@ Se comprobó además que Register Options genera un desafío real contra `accoun
 
 ### Catalog badge legibility
 - After physical feedback, enlarged both grid stats to the weight of the status text and increased icon size. If version and package size exhaust the bottom line, badges fall back to the left gutter without covering Game Files or size.
+
+### Verificación y entrega (2026-12-05)
+- VPK privado 02.22 compilado desde main en 352ee6b399dd5da0b9f3ed775996d3fe44b29f97: build 47487783327 exitoso, SHA-256 d940427fbe0c40522c85c3f271128575a32d1bf7668362aa256641a6cdda945e.
+- Despliegue autorizado de la consulta anónima de rankings: 47487652417 exitoso. Verificados registro público, salud, lectura anónima y rankings reales. No hubo migraciones ni cambio de flags o credenciales. La web usa el ícono compartido.
+- Vegetto confirmó en una Vita que el VPK anterior con la misma corrección permite enviar respuestas. Quedan validar ordenamiento y legibilidad del nuevo VPK en consola. El release 02.22 fue retirado a petición de Vegetto; el último release público sigue siendo 02.21. No publicar otro sin autorización directa y específica.
