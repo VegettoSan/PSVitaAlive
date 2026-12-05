@@ -17,10 +17,10 @@
     "v": "1.1",
     "vd": "2026-12-05",
     "sz": 14501574,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dbz-infinite-world-vita/be5b86ebe86b8f3bae62ef711448153d3ef25ef6eab4fc5acd674cc9184d2559.png",
+    "ic": "https://archive.org/download/psvitaalive-dbz-infinite-world-vita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dbz-infinite-world-vita/3d43841316dcc45e07dd3e631370bf6a7c8a47a0f74b8049eaccbc5eaf6f27ea.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dbz-infinite-world-vita/48b99d3970c287123e665083930fc64bbc3e197673e752de0b989fcae279a796.png"
+      "https://archive.org/download/psvitaalive-dbz-infinite-world-vita/shot_01.png",
+      "https://archive.org/download/psvitaalive-dbz-infinite-world-vita/shot_02.png"
     ],
     "sn": "Orbit",
     "si": "gh:1482943402",
@@ -35,7 +35,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/arielxflores/DBZ-Infinite-World-Vita/releases/download/v1.1/DBZ_Infinite_World_Vita.vpk",
+        "u": "https://archive.org/download/psvitaalive-dbz-infinite-world-vita/dbz-infinite-world-vita%20v1.1.vpk",
         "rec": true
       }
     ]
@@ -66,7 +66,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/arielxflores/gitsfa-vita/releases/download/v1.1/GITSFA-Vita.vpk",
+        "u": "https://archive.org/download/psva-ghost-in-the-shell-first-assault-ps-vita/gits-sac-first-assault%20v1.1.vpk",
         "sz": 2197999,
         "rec": true
       },
@@ -252,9 +252,9 @@
     "v": "0.9.1-preview",
     "vd": "2026-12-04",
     "sz": 2073547,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/cutscene/1387a4224ca71569b63299feb672ce63bab71d10cdcd6a413620993d952d3753.png",
+    "ic": "https://archive.org/download/psvitaalive-cutscene/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/cutscene/e199aeff1470bafd164bc8762cc7a3b950e9eb202ae95c716a6c19b7199fb330.png"
+      "https://archive.org/download/psvitaalive-cutscene/shot_01.png"
     ],
     "sn": "Orbit",
     "si": "gh:1482848789",
@@ -269,7 +269,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/dadcapgamer/Cutscene/releases/download/v0.9.1/Cutscene.vpk",
+        "u": "https://archive.org/download/psvitaalive-cutscene/cutscene%20v0.9.1-preview.vpk",
         "rec": true
       }
     ]
@@ -292,9 +292,9 @@
     "v": "1.0",
     "vd": "2026-12-04",
     "sz": 8132995,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/destroyallhumans2-vita/a713c2da93bc74f9d62ae4f8b8ffaf6386364b5979bea3f203cd278d19cf0b89.png",
+    "ic": "https://archive.org/download/psvitaalive-destroyallhumans2-vita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/destroyallhumans2-vita/62f3641dca226ee6d0e6b2199ccd9f9d27d279c24ae8280c69a329afc6c3d1e6.png"
+      "https://archive.org/download/psvitaalive-destroyallhumans2-vita/shot_01.png"
     ],
     "sn": "Orbit",
     "si": "gh:1483661626",
@@ -309,7 +309,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/arielxflores/DestroyAllHumans2-Vita/releases/download/v1.0/DestroyAllHumans2-Vita.vpk",
+        "u": "https://archive.org/download/psvitaalive-destroyallhumans2-vita/destroyallhumans2-vita%20v1.0.vpk",
         "rec": true
       }
     ]
@@ -336,9 +336,9 @@
     "v": "0.9.0-preview",
     "vd": "2026-12-04",
     "sz": 28014332,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/emustation/cb1964f73687f58f7e22d4e1923ac3a4ff8e7f1e33c5d8915f2f987c53a394b1.png",
+    "ic": "https://archive.org/download/psvitaalive-emustation/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/emustation/3839c16588cee444f4e0d36ba46044fc49f568949bbb42bc8017c65ce3816279.png"
+      "https://archive.org/download/psvitaalive-emustation/shot_01.png"
     ],
     "sn": "Orbit",
     "si": "gh:1482848887",
@@ -353,7 +353,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/dadcapgamer/EmuStation/releases/download/v0.9.0/EmuStation.vpk",
+        "u": "https://archive.org/download/psvitaalive-emustation/emustation%20v0.9.0-preview.vpk",
         "rec": true
       }
     ]
@@ -1463,9 +1463,9 @@
     "v": "1.0.1",
     "vd": "2026-12-02",
     "sz": 2449601,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fnaf3-ps-vita/30e67c46db59acb8fc1dcca09ca2448be121122a67f15deb89a264ed4881199c.png",
+    "ic": "https://archive.org/download/psvitaalive-fnaf3-ps-vita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fnaf3-ps-vita/b6cdcb69ba9f745d9d51c3af21b75f1f856831e532b2f26625d5887561b5b526.png"
+      "https://archive.org/download/psvitaalive-fnaf3-ps-vita/shot_01.png"
     ],
     "sn": "Orbit",
     "si": "gh:1464770260",
@@ -1480,7 +1480,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/noxgp/fnaf3_ps_vita/releases/download/v1.0.1/FNaF3_Vita_v1.0.1_.vpk",
+        "u": "https://archive.org/download/psvitaalive-fnaf3-ps-vita/fnaf3-ps-vita%20v1.0.1.vpk",
         "rec": true
       }
     ]
