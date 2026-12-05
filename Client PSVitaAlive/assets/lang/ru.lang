@@ -1010,7 +1010,10 @@ COMM_STATUS_TLS=Ошибка соединения; повторите
 
 COMM_PAGE_NEXT=Ещё комментарии
 COMM_PAGE_RELOAD=Обновить страницу
-COMM_PAGE_EMPTY=Нет видимых комментариев
+COMM_PAGE_EMPTY=Комментариев пока нет
+COMM_PAGE_EMPTY_INVITE=Поделитесь своим мнением первым!
+COMM_REPLIES_EMPTY=Ответов пока нет
+COMM_REPLIES_EMPTY_INVITE=Напишите первый ответ!
 COMM_PAGE_ERROR=Комментарии недоступны с этой версией API
 COMM_PAGE_LIVE=Комментарии онлайн
 COMM_PAGE_REPLIES=Прямые ответы

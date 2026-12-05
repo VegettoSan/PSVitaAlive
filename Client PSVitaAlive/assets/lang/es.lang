@@ -1053,7 +1053,10 @@ COMM_STATUS_TLS=Falló la conexión; reintenta
 
 COMM_PAGE_NEXT=Más comentarios
 COMM_PAGE_RELOAD=Recargar página
-COMM_PAGE_EMPTY=No hay comentarios visibles
+COMM_PAGE_EMPTY=Aún no hay comentarios
+COMM_PAGE_EMPTY_INVITE=¡Sé el primero en dejar tu opinión!
+COMM_REPLIES_EMPTY=Aún no hay respuestas
+COMM_REPLIES_EMPTY_INVITE=¡Anímate a responder!
 COMM_PAGE_ERROR=Comentarios no disponibles con la API actual
 COMM_PAGE_LIVE=Comentarios en línea
 COMM_PAGE_REPLIES=Respuestas directas

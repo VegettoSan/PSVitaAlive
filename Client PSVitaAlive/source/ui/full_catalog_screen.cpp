@@ -12096,9 +12096,16 @@ void FullCatalogScreen::drawCommunity(){
             }
         }else{
             communityEntrances_.clear();
-            if(!loading){
-                const char* label=page.valid?"COMM_PAGE_EMPTY":readPaused?"COMM_QUEUE_READ_ONLY":status.c_str();
-                text(25,listTop+47,900,WHITE,1.0f,::psvitaalive::L(label));
+            if(page.valid&&!loading&&!readPaused){
+                glyph(replies?icon_community_reply:icon_community_comment,38,listTop+31,30,ACCENT);
+                text(83,listTop+53,830,WHITE,1.12f,
+                    ::psvitaalive::L(replies?"COMM_REPLIES_EMPTY":"COMM_PAGE_EMPTY"));
+                if(!queueProtected_)
+                    text(83,listTop+83,830,TEXT,1.0f,
+                        ::psvitaalive::L(replies?"COMM_REPLIES_EMPTY_INVITE":"COMM_PAGE_EMPTY_INVITE"));
+            }else if(!loading){
+                text(25,listTop+47,900,WHITE,1.0f,
+                    ::psvitaalive::L(readPaused?"COMM_QUEUE_READ_ONLY":status.c_str()));
             }
         }
         if(loading){
