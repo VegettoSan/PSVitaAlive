@@ -168,7 +168,10 @@ split_tap = body("// --- Left list ---", "// --- Right detail panel ---")
 assert "state_.activePanel = UiPanel::Detail;" in split_tap
 assert "releaseScreenshotTextures();" in split_tap and "state_.linkNavigation=false;" in split_tap
 # Both directions use the same 25/75 boundary as the renderer and tap handling.
-assert source.count("if (touchStartX_ >= CATALOG_PANEL_W)") == 2
+assert "if(state_.mode==UiMode::SPLIT_DETAIL&&touchStartX_>=CATALOG_PANEL_W)" in source
+detail_drag = source.split("if(state_.mode==UiMode::SPLIT_DETAIL&&touchStartX_>=CATALOG_PANEL_W)",1)[1].split("touchAccumY_+=",1)[0]
+assert "state_.detailScroll-=firstDrag?y-touchStartY_:dy;" in detail_drag
+assert "visualDetailScroll_=static_cast<float>(state_.detailScroll);" in detail_drag
 assert "const int mid = CATALOG_PANEL_W;" in source
 assert "lw=CATALOG_PANEL_W;drawCatalogPanel" in source
 assert "CATALOG_PANEL_W=DetailExpandedLayout::catalogWidth" in source

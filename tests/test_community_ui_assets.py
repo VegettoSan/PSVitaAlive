@@ -36,9 +36,17 @@ modal = src.split("void FullCatalogScreen::handleCommunityInput(",1)[1].split("v
 assert "shoulders==SCE_CTRL_LTRIGGER" in modal and "communityRatings_=false;communityFocus_=0;" in modal
 assert "shoulders==SCE_CTRL_RTRIGGER" in modal and "communityRatings_=true;communityFocus_=0;" in modal
 assert "skin::control(shoulder" in screen and ",ctrl_l,\"COMM_COMMENTS\")" in screen and ",ctrl_r,\"COMM_RATINGS\")" in screen
-header = src.split("if(communityHeaderFocus_){",1)[1].split("}else communityHeaderFocus_=false;",1)[0]
-assert "if(direct&SCE_CTRL_UP){communityRatings_=true;return;}" in header
-assert "if(direct&SCE_CTRL_DOWN)" in header and "if(communityRatings_)communityRatings_=false;" in header
+header = src.split("void FullCatalogScreen::moveDetailFocus(",1)[1].split("void FullCatalogScreen::activateFocusedLink",1)[0]
+assert "if(direction<0)communityRatings_=true;" in header
+assert "else if(communityRatings_)communityRatings_=false;" in header
+assert "else focusDetailLink(0);" in header and "focusDetailLink(count-1);" in header
+assert "if(next<0){if(communityAvailable)focusComments();return;}" in header
+assert "if(next<count){focusDetailLink(next);return;}" in header
+assert "moveDetailScroll(1);" in header and "moveDetailScroll(direction);" in header
+assert "enterLinkNavigation" not in src
+assert "moveDetailFocus(-1);return;" in src and "moveDetailFocus(1);return;" in src
+assert "else if(state_.linkNavigation)activateFocusedLink();" in src
+assert "else if(gallery_.focused)openGalleryViewer();" in src
 assert "communityRatings_=!communityRatings_" not in header
 for language in ("en","es","fr","de","it","pt-BR","pt-PT","ru"):
     data = (root / "assets/lang" / (language+".lang")).read_text(encoding="utf-8")

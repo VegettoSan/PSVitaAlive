@@ -564,7 +564,6 @@ private:
 
     // Preserves the normal detail position while the temporary link-navigation
     // viewport is active.
-    int detailScrollBeforeLinkMode_ = 0;
     // Snapshot plugin link statuses outside the render loop (indexed by linkDetails).
     std::vector<bool> detailPluginInstalled_;
     // Selected detail Game Files probe (no per-frame filesystem I/O).
@@ -839,7 +838,9 @@ private:
     void clampCatalogScroll();
     void clampDetailScroll();
     int detailLinkScrollLimit(const CatalogItem& item, int width, int height);
-    void enterLinkNavigation();
+    void moveDetailFocus(int direction);
+    int detailLinkFocusCount(const CatalogItem&);
+    void focusDetailLink(int index);
     void exitLinkNavigation();
     int totalRows() const;
     int visibleRowsFull() const;
@@ -850,7 +851,6 @@ private:
     void changeCatalog(int direction);
     void moveCatalogFocus(int direction);
     void moveDetailScroll(int direction);
-    void moveLinkFocus(int dx, int dy);
     void activateFocusedLink();
     void applySearch(const std::string& query);
     void drawSettings();

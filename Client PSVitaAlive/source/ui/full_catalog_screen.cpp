@@ -3314,7 +3314,7 @@ void FullCatalogScreen::setActiveCatalog(CatalogType c){
     visualCatalogScroll_=0.f;
     visualDetailScroll_=0.f;
     contentFade_=0.45f;
-    detailScrollBeforeLinkMode_=0;
+    
     state_.linkFocus=-1;
     state_.linkNavigation=false;
 }
@@ -4391,7 +4391,7 @@ void FullCatalogScreen::applyContentFilter(ContentFilter mode, const char* categ
     state_.focusIndex = 0;
     state_.catalogScrollRow = 0;
     state_.detailScroll = 0;
-    detailScrollBeforeLinkMode_ = 0;
+    
     state_.linkFocus = -1;
     state_.linkNavigation = false;
     visualCatalogScroll_ = 0.f;
@@ -4785,7 +4785,7 @@ void FullCatalogScreen::applySearch(const std::string& q) {
     state_.focusIndex = 0;
     state_.catalogScrollRow = 0;
     state_.detailScroll = 0;
-    detailScrollBeforeLinkMode_ = 0;
+    
     state_.linkFocus = -1;
     state_.linkNavigation = false;
     char m[256];
@@ -4906,55 +4906,100 @@ int FullCatalogScreen::detailLinkScrollLimit(const CatalogItem&i,int w,int h){
     const int v = std::max(1, h - DETAIL_HEADER_H - 18);
     return std::max(0, lh - v);
 }
-void FullCatalogScreen::clampDetailScroll(){int i=selectedIndex();if(i<0){state_.detailScroll=0;return;}int vh=std::max(1,SCREEN_H-HEADER_H-TABS_H-FOOTER_H-DETAIL_HEADER_H-18),total=detailContentHeight(catalogView()[i],DETAIL_PANEL_W),mx=std::max(0,total-vh);state_.detailScroll=std::max(0,std::min(state_.detailScroll,mx));const int focusCount=(int)(queuedJobFor(catalogView()[i])?std::vector<int>{}:downloadLinkIndices(catalogView()[i])).size()+(primaryActionFor(catalogView()[i])!=PrimaryAction::None?1:0)+1+savedZipCountFor(catalogView()[i]);
-    if(focusCount==0){state_.linkFocus=-1;state_.linkNavigation=false;}
-    else if(state_.linkFocus>=focusCount)state_.linkFocus=focusCount-1;if(state_.linkNavigation){int lim=detailLinkScrollLimit(catalogView()[i],DETAIL_PANEL_W,SCREEN_H-HEADER_H-TABS_H-FOOTER_H);state_.detailScroll=std::max(0,std::min(state_.detailScroll,lim));}}
-void FullCatalogScreen::moveCatalogFocus(int d){if(catalogView().empty())return;if(state_.mode!=UiMode::FULL_CATALOG){releaseScreenshotTextures();gallery_.reset();galleryItemId_.clear();}if(state_.mode==UiMode::FULL_CATALOG){state_.focusIndex=moveCatalogGridVertical(state_.focusIndex,static_cast<int>(catalogView().size()),d);}else{if(d<0&&state_.focusIndex>0)--state_.focusIndex;if(d>0&&state_.focusIndex+1<(int)catalogView().size())++state_.focusIndex;}clampCatalogFocus();clampCatalogScroll();state_.detailScroll=0;detailScrollBeforeLinkMode_=0;state_.linkFocus=-1;state_.linkNavigation=false;if(state_.mode==UiMode::SPLIT_DETAIL)refreshDetailPluginStatus();}void FullCatalogScreen::moveDetailScroll(int d){state_.detailScroll+=d<0?-72:72;clampDetailScroll();updateGalleryFocus();}void FullCatalogScreen::enterLinkNavigation(){
-    int i=selectedIndex();
-    if(i<0)return;
-    refreshDetailPluginStatus();
-    const auto idxs=(queuedJobFor(catalogView()[i])?std::vector<int>{}:downloadLinkIndices(catalogView()[i]));
-    const bool hasAll=primaryActionFor(catalogView()[i])!=PrimaryAction::None;
-    // QR is always selectable, even when the item has no normal links.
-    detailScrollBeforeLinkMode_=state_.detailScroll;
-    gallery_.focused=false;
-    state_.linkNavigation=true;
-    state_.linkFocus=0;
-    state_.detailScroll=0;
-    clampDetailScroll();
-    
-}void FullCatalogScreen::exitLinkNavigation(){if(!state_.linkNavigation)return;state_.linkNavigation=false;state_.linkFocus=-1;state_.detailScroll=detailScrollBeforeLinkMode_;detailScrollBeforeLinkMode_=0;clampDetailScroll();diagnostics::log("[UI] link navigation disabled; detail scroll restored");}void FullCatalogScreen::moveLinkFocus(int dx, int dy) {
-    (void)dx;
-    int i = selectedIndex();
-    if (i < 0) return;
-    const CatalogItem& item = catalogView()[i];
-    const int linkCount = static_cast<int>((queuedJobFor(item)?std::vector<int>{}:downloadLinkIndices(item)).size());
-    const bool hasAll = primaryActionFor(item) != PrimaryAction::None;
-    const int off = hasAll ? 1 : 0;
-    const int saved = savedZipCountFor(item);
-    const int count = linkCount + off + 1 + saved;
-    if (state_.linkFocus < 0) state_.linkFocus = 0;
-    else state_.linkFocus = std::max(0, std::min(count - 1, state_.linkFocus + dy));
-    state_.linkNavigation = true;
-    const auto rows = (queuedJobFor(item)?std::vector<LinkLayoutRow>{}:buildLinkLayout(item));
-    int top = 0;
-    const int primaryH = hasAll ? LINK_SECTION_H + 4 + INSTALL_ALL_BLOCK_H + 8 : 0;
-    if (hasAll && state_.linkFocus == 0) {
-        top = 0;
-    } else if (state_.linkFocus >= off && state_.linkFocus < off + saved) {
-        top = primaryH + LINK_SECTION_H + 4 + (state_.linkFocus - off) * LINK_ROW_H;
-    } else if (state_.linkFocus == off + saved) {
-        top = primaryH + savedZipBlockHeight(item) + LINK_SECTION_H + 4;
-    } else {
-        const int linkFocus = state_.linkFocus - off - saved - 1;
-        top = yOfLinkFocus(rows, linkFocus) + primaryH + WEB_QR_BLOCK_H +
-              savedZipBlockHeight(item);
+int FullCatalogScreen::detailLinkFocusCount(const CatalogItem& item){
+    return (queuedJobFor(item)?0:static_cast<int>(downloadLinkIndices(item).size()))+
+        (primaryActionFor(item)!=PrimaryAction::None?1:0)+savedZipCountFor(item)+1; // Web QR.
+}
+void FullCatalogScreen::clampDetailScroll(){
+    const int i=selectedIndex();
+    if(i<0){state_.detailScroll=0;exitLinkNavigation();return;}
+    const auto& item=catalogView()[i];
+    constexpr int visible=SCREEN_H-HEADER_H-TABS_H-FOOTER_H-DETAIL_HEADER_H-18;
+    state_.detailScroll=std::clamp(state_.detailScroll,0,std::max(0,detailContentHeight(item,DETAIL_PANEL_W)-visible));
+    if(state_.linkNavigation){
+        const int count=detailLinkFocusCount(item);
+        if(state_.linkFocus<0||state_.linkFocus>=count)exitLinkNavigation();
     }
-    const int vis = SCREEN_H - HEADER_H - TABS_H - FOOTER_H - DETAIL_HEADER_H - 18;
-    const int lim = detailLinkScrollLimit(item, DETAIL_PANEL_W, SCREEN_H-HEADER_H-TABS_H-FOOTER_H);
-    if (top < state_.detailScroll) state_.detailScroll = top;
-    if (top + LINK_ROW_H > state_.detailScroll + vis) state_.detailScroll = top + LINK_ROW_H - vis;
-    state_.detailScroll = std::max(0, std::min(state_.detailScroll, lim));
+}
+void FullCatalogScreen::moveCatalogFocus(int d){if(catalogView().empty())return;if(state_.mode!=UiMode::FULL_CATALOG){releaseScreenshotTextures();gallery_.reset();galleryItemId_.clear();}if(state_.mode==UiMode::FULL_CATALOG){state_.focusIndex=moveCatalogGridVertical(state_.focusIndex,static_cast<int>(catalogView().size()),d);}else{if(d<0&&state_.focusIndex>0)--state_.focusIndex;if(d>0&&state_.focusIndex+1<(int)catalogView().size())++state_.focusIndex;}clampCatalogFocus();clampCatalogScroll();state_.detailScroll=0;communityHeaderFocus_=false;state_.linkFocus=-1;state_.linkNavigation=false;if(state_.mode==UiMode::SPLIT_DETAIL)refreshDetailPluginStatus();}
+void FullCatalogScreen::moveDetailScroll(int d){
+    exitLinkNavigation();
+    communityHeaderFocus_=false;
+    state_.detailScroll+=d<0?-72:72;
+    clampDetailScroll();
+    updateGalleryFocus();
+}
+void FullCatalogScreen::exitLinkNavigation(){
+    // Link focus no longer owns the body scroll.
+    state_.linkNavigation=false;
+    state_.linkFocus=-1;
+}
+void FullCatalogScreen::focusDetailLink(int index){
+    const int i=selectedIndex();
+    if(i<0)return;
+    const auto& item=catalogView()[i];
+    const int off=primaryActionFor(item)!=PrimaryAction::None?1:0;
+    const int saved=savedZipCountFor(item);
+    const auto rows=queuedJobFor(item)?std::vector<LinkLayoutRow>{}:buildLinkLayout(item);
+    const int count=detailLinkFocusCount(item);
+    state_.linkFocus=std::clamp(index,0,count-1);
+    state_.linkNavigation=true;
+    communityHeaderFocus_=false;
+    gallery_.focused=false;
+    const int primaryH=off?LINK_SECTION_H+4+INSTALL_ALL_BLOCK_H+8:0;
+    int top=0,height=LINK_ROW_H;
+    if(off&&state_.linkFocus==0){
+        top=LINK_SECTION_H+4;height=INSTALL_ALL_BLOCK_H;
+    }else if(state_.linkFocus<off+saved){
+        top=primaryH+LINK_SECTION_H+4+(state_.linkFocus-off)*LINK_ROW_H;
+    }else if(state_.linkFocus==off+saved){
+        top=primaryH+savedZipBlockHeight(item)+LINK_SECTION_H+4;
+    }else{
+        top=yOfLinkFocus(rows,state_.linkFocus-off-saved-1)+primaryH+WEB_QR_BLOCK_H+savedZipBlockHeight(item);
+    }
+    constexpr int visible=SCREEN_H-HEADER_H-TABS_H-FOOTER_H-DETAIL_HEADER_H-18;
+    if(top<state_.detailScroll)state_.detailScroll=top;
+    if(top+height>state_.detailScroll+visible)state_.detailScroll=top+height-visible;
+    clampDetailScroll();
+}
+void FullCatalogScreen::moveDetailFocus(int direction){
+    const int i=selectedIndex();
+    if(i<0)return;
+    const auto& item=catalogView()[i];
+    const bool communityAvailable=!communityCatalogKey(state_.catalog,item.id).empty();
+    const int count=detailLinkFocusCount(item);
+    auto focusComments=[&](){
+        exitLinkNavigation();gallery_.focused=false;state_.detailScroll=0;
+        communityHeaderFocus_=communityAvailable;communityRatings_=false;
+    };
+    if(communityHeaderFocus_&&communityAvailable){
+        if(direction<0)communityRatings_=true;
+        else if(communityRatings_)communityRatings_=false;
+        else focusDetailLink(0);
+        return;
+    }
+    if(state_.linkNavigation){
+        const int next=state_.linkFocus+direction;
+        if(next<0){if(communityAvailable)focusComments();return;}
+        if(next<count){focusDetailLink(next);return;}
+        const int previous=state_.detailScroll;
+        moveDetailScroll(1);
+        // A short detail can already fit in its viewport: stay on the last
+        // control if there is neither more content to reveal nor a gallery.
+        if(state_.detailScroll==previous&&!gallery_.focused)focusDetailLink(count-1);
+        return;
+    }
+    if(state_.detailScroll==0&&!gallery_.focused){
+        if(direction<0){if(communityAvailable)focusComments();}
+        else focusDetailLink(0);
+        return;
+    }
+    const int linkEnd=detailLinkScrollLimit(item,DETAIL_PANEL_W,SCREEN_H-HEADER_H-TABS_H-FOOTER_H);
+    if(direction<0&&state_.detailScroll<=linkEnd+72){
+        focusDetailLink(count-1);
+        return;
+    }
+    moveDetailScroll(direction);
 }
 void FullCatalogScreen::activateFocusedLink(){
     int i=selectedIndex();
@@ -5298,7 +5343,7 @@ void FullCatalogScreen::refreshDetailPluginStatus() {
             detailPluginInstalled_[n] = isPluginAlreadyInstalled(links[n]);
     }
 }
-void FullCatalogScreen::startOpeningDetail(){if(state_.mode!=UiMode::FULL_CATALOG||catalogLoading_||installProgressActive_||selectedIndex()<0)return;refreshDetailPluginStatus();state_.detailScroll=0;detailScrollBeforeLinkMode_=0;state_.linkFocus=-1;state_.linkNavigation=false;state_.transitionStart=sceKernelGetProcessTimeWide();gallery_.reset();galleryItemId_.clear();state_.mode=UiMode::OPENING_DETAIL;state_.catalogScrollRow=std::max(0,std::min(state_.focusIndex,static_cast<int>(catalogView().size())-visibleRowsSplit()));visualCatalogScroll_=catalogScrollTarget();}void FullCatalogScreen::startClosingDetail(){
+void FullCatalogScreen::startOpeningDetail(){if(state_.mode!=UiMode::FULL_CATALOG||catalogLoading_||installProgressActive_||selectedIndex()<0)return;refreshDetailPluginStatus();state_.detailScroll=0;state_.linkFocus=-1;state_.linkNavigation=false;state_.transitionStart=sceKernelGetProcessTimeWide();gallery_.reset();galleryItemId_.clear();state_.mode=UiMode::OPENING_DETAIL;state_.catalogScrollRow=std::max(0,std::min(state_.focusIndex,static_cast<int>(catalogView().size())-visibleRowsSplit()));visualCatalogScroll_=catalogScrollTarget();}void FullCatalogScreen::startClosingDetail(){
     if(state_.mode!=UiMode::SPLIT_DETAIL)return;
     exitLinkNavigation();
     gallery_.reset();galleryItemId_.clear();
@@ -5315,8 +5360,15 @@ void FullCatalogScreen::startOpeningDetail(){if(state_.mode!=UiMode::FULL_CATALO
     const bool closing=(state_.mode==UiMode::CLOSING_DETAIL);
     const bool opening = (state_.mode == UiMode::OPENING_DETAIL);
     state_.mode = opening ? UiMode::SPLIT_DETAIL : UiMode::FULL_CATALOG;
-    // After opening detail, put focus on DETAIL so the user can browse metadata first.
+    // The highlighted header item or first link is actionable immediately.
     state_.activePanel = opening ? UiPanel::Detail : UiPanel::Catalog;
+    communityHeaderFocus_=false;
+    if(opening){
+        const int i=selectedIndex();
+        if(i>=0&&!communityCatalogKey(state_.catalog,catalogView()[i].id).empty()){
+            communityHeaderFocus_=true;communityRatings_=false;
+        }else if(i>=0)focusDetailLink(0);
+    }
     clampCatalogScroll();
     visualCatalogScroll_=catalogScrollTarget();
     if(closing){
@@ -6515,7 +6567,7 @@ void FullCatalogScreen::handleTouch() {
     if (catalogLoading_) return;
 
     constexpr int kDragSlop = 20;       // px before a gesture counts as drag
-    constexpr float kScrollPx = 48.f;   // pixels of drag per one catalog/detail step
+    constexpr float kScrollPx = 48.f;   // pixels of drag per catalog step
 
     if (td.reportNum > 0) {
         const int x = mapX(td.report[0].x);
@@ -6530,10 +6582,11 @@ void FullCatalogScreen::handleTouch() {
             touchDownMs_ = sceKernelGetProcessTimeWide() / 1000ULL;
             galleryGesture_=false;galleryGestureAxis_=0;galleryTouchLastX_=x;
             const int si=selectedIndex();
-            if(state_.mode==UiMode::SPLIT_DETAIL&&!state_.linkNavigation&&si>=0&&!catalogView()[si].screenshots.empty()&&
+            if(state_.mode==UiMode::SPLIT_DETAIL&&si>=0&&!catalogView()[si].screenshots.empty()&&
                y>=HEADER_H+TABS_H+DETAIL_HEADER_H+10&&y<SCREEN_H-FOOTER_H-10)
                 galleryGesture_=DetailExpandedLayout::galleryTouch(galleryPreview(catalogView()[si],static_cast<int>(visualDetailScroll_)),std::min(5,static_cast<int>(catalogView()[si].screenshots.size()))).contains(x,y);
         } else {
+            const bool firstDrag=!touchMoved_;
             const int dy = y - touchLastY_;
             touchLastY_ = y;
             if (std::abs(x - touchStartX_) > kDragSlop || std::abs(y - touchStartY_) > kDragSlop)
@@ -6546,36 +6599,22 @@ void FullCatalogScreen::handleTouch() {
                 if(galleryGestureAxis_==1)return;
             }
 
-            touchAccumY_ += static_cast<float>(dy);
-            while (touchAccumY_ <= -kScrollPx) {
-                touchAccumY_ += kScrollPx;
-                // Scroll direction: finger up → content moves up → next items
-                if (state_.mode == UiMode::FULL_CATALOG) {
-                    moveCatalogFocus(1);
-                } else if (state_.mode == UiMode::SPLIT_DETAIL) {
-                    if (touchStartX_ >= CATALOG_PANEL_W) {
-                        state_.activePanel = UiPanel::Detail;
-                        moveDetailScroll(1);
-                    } else {
-                        state_.activePanel = UiPanel::Catalog;
-                        moveCatalogFocus(1);
-                    }
-                }
+            if(state_.mode==UiMode::SPLIT_DETAIL&&touchStartX_>=CATALOG_PANEL_W){
+                // Start from the rendered position if the controller was
+                // already animating; after that the body tracks the finger.
+                if(firstDrag)state_.detailScroll=static_cast<int>(visualDetailScroll_);
+                state_.activePanel=UiPanel::Detail;
+                exitLinkNavigation();communityHeaderFocus_=false;
+                state_.detailScroll-=firstDrag?y-touchStartY_:dy;
+                clampDetailScroll();
+                visualDetailScroll_=static_cast<float>(state_.detailScroll);
+                updateGalleryFocus();
+                return;
             }
-            while (touchAccumY_ >= kScrollPx) {
-                touchAccumY_ -= kScrollPx;
-                if (state_.mode == UiMode::FULL_CATALOG) {
-                    moveCatalogFocus(-1);
-                } else if (state_.mode == UiMode::SPLIT_DETAIL) {
-                    if (touchStartX_ >= CATALOG_PANEL_W) {
-                        state_.activePanel = UiPanel::Detail;
-                        moveDetailScroll(-1);
-                    } else {
-                        state_.activePanel = UiPanel::Catalog;
-                        moveCatalogFocus(-1);
-                    }
-                }
-            }
+            touchAccumY_+=static_cast<float>(dy);
+            if(state_.mode==UiMode::SPLIT_DETAIL)state_.activePanel=UiPanel::Catalog;
+            while(touchAccumY_<=-kScrollPx){touchAccumY_+=kScrollPx;moveCatalogFocus(1);}
+            while(touchAccumY_>=kScrollPx){touchAccumY_-=kScrollPx;moveCatalogFocus(-1);}
         }
         return;
     }
@@ -6590,7 +6629,7 @@ void FullCatalogScreen::handleTouch() {
     touchAccumY_ = 0.f;
     if(galleryGesture_&&galleryGestureAxis_==1){
         const int delta=galleryTouchLastX_-touchStartX_;galleryGesture_=false;galleryGestureAxis_=0;
-        if(std::abs(delta)>=40){state_.activePanel=UiPanel::Detail;gallery_.focused=true;changeGallery(gallery_.index+(delta<0?1:-1));}
+        if(std::abs(delta)>=40){state_.activePanel=UiPanel::Detail;exitLinkNavigation();communityHeaderFocus_=false;gallery_.focused=true;changeGallery(gallery_.index+(delta<0?1:-1));}
         return;
     }
     galleryGesture_=false;galleryGestureAxis_=0;
@@ -6743,16 +6782,19 @@ void FullCatalogScreen::handleTouch() {
                 state_.focusIndex = idx;
                 state_.detailScroll = 0;
                 visualDetailScroll_ = 0.f;
-                detailScrollBeforeLinkMode_=0;
+                
                 state_.linkNavigation=false;
                 state_.linkFocus=-1;
                 clampCatalogFocus();
                 clampCatalogScroll();
                 refreshDetailPluginStatus();
-            } else if(state_.linkNavigation) {
-                exitLinkNavigation();
             }
             state_.activePanel = UiPanel::Detail;
+            if(state_.detailScroll==0&&!state_.linkNavigation){
+                if(!communityCatalogKey(state_.catalog,catalogView()[idx].id).empty()){
+                    communityHeaderFocus_=true;communityRatings_=false;
+                }else focusDetailLink(0);
+            }else if(!state_.linkNavigation)updateGalleryFocus();
         } else {
             state_.activePanel = UiPanel::Catalog;
         }
@@ -6768,7 +6810,7 @@ void FullCatalogScreen::handleTouch() {
     // Contextual header action; exactly the same geometry used for drawing.
     if (const int i=selectedIndex();i>=0){
         const auto& tapItem=catalogView()[i];
-        if(!state_.linkNavigation&&!communityCatalogKey(state_.catalog,tapItem.id).empty()){
+        if(!communityCatalogKey(state_.catalog,tapItem.id).empty()){
             if(DetailExpandedLayout::ratings(dx,dy,dw).contains(x,y)){openCommunity(true);return;}
             if(DetailExpandedLayout::comments(dx,dy,dw).contains(x,y)){openCommunity(false);return;}
         }
@@ -6776,7 +6818,7 @@ void FullCatalogScreen::handleTouch() {
         const auto local=queryLocalInstall(tapItem);
         const bool uninstallButton=state_.catalog==CatalogType::Homebrew && tapItem.titleId!="PSVAS1178" &&
             (local.state==LocalInstallState::Installed||local.state==LocalInstallState::UpdateAvailable||local.state==LocalInstallState::InstalledUnknown);
-        if(!state_.linkNavigation && action.contains(x,y)){
+        if(action.contains(x,y)){
             if(uninstallButton){openInstalledDataMenu(false,tapItem.titleId);return;}
             if(itemEligibleForDataRequest(tapItem)){openDataRequestConfirm();return;}
         }
@@ -6790,14 +6832,17 @@ void FullCatalogScreen::handleTouch() {
 
     if(y<dy+DETAIL_HEADER_H+10 || y>=panelBottom-10)return;
     if(handleGalleryTap(x,y))return;
-    // Install All + download link rows
-    // If not in link mode: enter mode and focus the tapped row (do not install yet).
-    // If already in link mode: activate the tapped control.
+    // One tap selects the exact control; a second tap on it confirms.
+    // Never launch a different download just because another link had focus.
     {
         const int i = selectedIndex();
         if (i >= 0) {
             const CatalogItem& it = catalogView()[i];
             const bool hasAll=primaryActionFor(it)!=PrimaryAction::None;
+            auto select=[&](int focus){
+                if(state_.linkNavigation&&state_.linkFocus==focus)activateFocusedLink();
+                else focusDetailLink(focus);
+            };
             const int primaryH=hasAll?(LINK_SECTION_H+4+INSTALL_ALL_BLOCK_H+8):0;
             const int savedCount = savedZipCountFor(it);
             const int savedH = savedZipBlockHeight(it);
@@ -6805,39 +6850,21 @@ void FullCatalogScreen::handleTouch() {
             const int listTop = dy + DETAIL_HEADER_H + 10 - (int)visualDetailScroll_;
             const int allBtnY = listTop + (hasAll ? (LINK_SECTION_H + 4) : 0);
             if (hasAll && hit(x, y, dx + 18, allBtnY, dw - 36, INSTALL_ALL_BLOCK_H)) {
-                if (!state_.linkNavigation) {
-                    state_.linkNavigation = true;
-                    state_.linkFocus = 0;
-                    diagnostics::log("[UI] link navigation enabled (touch Install All)");
-                    return;
-                }
-                activatePrimaryAction(it);
+                select(0);
                 return;
             }
             const int savedY = listTop + primaryH + LINK_SECTION_H + 4;
             for (int z = 0; z < savedCount; ++z) {
                 if (hit(x, y, dx + 18, savedY + z * LINK_ROW_H, dw - 36, LINK_ROW_H)) {
                     const int savedFocus = (hasAll ? 1 : 0) + z;
-                    if (!state_.linkNavigation) {
-                        enterLinkNavigation();
-                        state_.linkFocus = savedFocus;
-                    } else {
-                        state_.linkFocus = savedFocus;
-                        activateFocusedLink();
-                    }
+                    select(savedFocus);
                     return;
                 }
             }
             const int qrY = savedY + savedH;
             if (hit(x, y, dx + 18, qrY, dw - 36, LINK_ROW_H)) {
                 const int qrFocus = (hasAll ? 1 : 0) + savedCount;
-                if (!state_.linkNavigation) {
-                    enterLinkNavigation();
-                    state_.linkFocus = qrFocus;
-                } else {
-                    state_.linkFocus = qrFocus;
-                    openWebQrModal();
-                }
+                select(qrFocus);
                 return;
             }
             const auto rows = (queuedJobFor(it)?std::vector<LinkLayoutRow>{}:buildLinkLayout(it));
@@ -6847,14 +6874,7 @@ void FullCatalogScreen::handleTouch() {
                 const int ry = listTop + yOff + row.y;
                 if (hit(x, y, dx + 18, ry, dw - 36, LINK_ROW_H)) {
                     const int focus = row.focusIndex + focusOff;
-                    if (!state_.linkNavigation) {
-                        state_.linkNavigation = true;
-                        state_.linkFocus = focus;
-                        diagnostics::log("[UI] link navigation enabled (touch link)");
-                        return;
-                    }
-                    state_.linkFocus = focus;
-                    activateFocusedLink();
+                    select(focus);
                     return;
                 }
             }
@@ -8201,31 +8221,8 @@ if (state_.mode == UiMode::FULL_CATALOG && (pressed & SCE_CTRL_CIRCLE) &&
     return;
 }
 if (handleChromeNavigation(pressed, nav, direct)) return;
-if(state_.mode==UiMode::SPLIT_DETAIL&&state_.activePanel==UiPanel::Detail&&!state_.linkNavigation&&!gallery_.focused&&selectedIndex()>=0&&!communityCatalogKey(state_.catalog,catalogView()[selectedIndex()].id).empty()){
-    if(communityHeaderFocus_){
-        if(pressed&SCE_CTRL_CROSS){openCommunity(communityRatings_);return;}
-        if(pressed&SCE_CTRL_CIRCLE){communityHeaderFocus_=false;return;}
-        // Fresh vertical presses match the actual stacked cards; do not repeat
-        // across the boundary into the detail body while the button is held.
-        if(direct&SCE_CTRL_UP){communityRatings_=true;return;}
-        if(direct&SCE_CTRL_DOWN){
-            if(communityRatings_)communityRatings_=false;
-            else communityHeaderFocus_=false;
-            return;
-        }
-        if(nav&(SCE_CTRL_UP|SCE_CTRL_DOWN|SCE_CTRL_RIGHT))return;
-        if(nav&SCE_CTRL_LEFT){communityHeaderFocus_=false;state_.activePanel=UiPanel::Catalog;return;}
-    }
-    else if((direct&SCE_CTRL_UP)&&state_.detailScroll==0){communityHeaderFocus_=true;communityRatings_=false;return;}
-}else communityHeaderFocus_=false;
-if(state_.mode==UiMode::SPLIT_DETAIL&&state_.activePanel==UiPanel::Detail&&!state_.linkNavigation&&gallery_.focused){
-    if(pressed&SCE_CTRL_CIRCLE){gallery_.focused=false;return;}
-    if(pressed&SCE_CTRL_CROSS){openGalleryViewer();return;}
-    if(nav&SCE_CTRL_LEFT){changeGallery(gallery_.index-1);return;}
-    if(nav&SCE_CTRL_RIGHT){changeGallery(gallery_.index+1);return;}
-}
 if((pressed&SCE_CTRL_TRIANGLE)&&state_.mode==UiMode::SPLIT_DETAIL&&
-   state_.activePanel==UiPanel::Detail&&!state_.linkNavigation&&
+   state_.activePanel==UiPanel::Detail&&
    state_.catalog==CatalogType::Homebrew){
     const int i=selectedIndex();
     if(i>=0){
@@ -8240,7 +8237,35 @@ if((pressed&SCE_CTRL_TRIANGLE)&&state_.mode==UiMode::SPLIT_DETAIL&&
         }
     }
 }
-if(pressed&SCE_CTRL_SQUARE){if(canShowFilterButton()){openFilterMenu();return;}if(state_.mode==UiMode::SPLIT_DETAIL&&state_.activePanel==UiPanel::Detail&&!state_.linkNavigation){const int si=selectedIndex();if(si>=0&&itemEligibleForDataRequest(catalogView()[si])){openDataRequestConfirm();return;}}return;}if(state_.mode==UiMode::FULL_CATALOG){if(pressed&SCE_CTRL_CIRCLE)return;if(pressed&SCE_CTRL_TRIANGLE){if(searchRequest_)searchRequest_(searchQuery_);return;}if(nav&SCE_CTRL_LEFT&&state_.focusIndex%3>0)--state_.focusIndex;if(nav&SCE_CTRL_RIGHT&&state_.focusIndex%3<2&&state_.focusIndex+1<(int)catalogView().size())++state_.focusIndex;if(nav&SCE_CTRL_UP)moveCatalogFocus(-1);if(nav&SCE_CTRL_DOWN)moveCatalogFocus(1);clampCatalogScroll();if(pressed&SCE_CTRL_CROSS)startOpeningDetail();return;}if(state_.mode!=UiMode::SPLIT_DETAIL)return;if(pressed&SCE_CTRL_CIRCLE){if(state_.linkNavigation){exitLinkNavigation();return;}startClosingDetail();return;}if(state_.activePanel==UiPanel::Catalog){if(nav&SCE_CTRL_UP)moveCatalogFocus(-1);if(nav&SCE_CTRL_DOWN)moveCatalogFocus(1);if(((nav&SCE_CTRL_RIGHT)||(pressed&SCE_CTRL_CROSS))&&selectedIndex()>=0)state_.activePanel=UiPanel::Detail;return;}if(nav&SCE_CTRL_LEFT){state_.activePanel=UiPanel::Catalog;gallery_.focused=false;return;}if(!state_.linkNavigation&&(pressed&SCE_CTRL_CROSS)){enterLinkNavigation();return;}if(state_.linkNavigation){if(nav&SCE_CTRL_UP)moveLinkFocus(0,-1);if(nav&SCE_CTRL_DOWN)moveLinkFocus(0,1);if(pressed&SCE_CTRL_CROSS)activateFocusedLink();return;}if(nav&SCE_CTRL_UP)moveDetailScroll(-1);if(nav&SCE_CTRL_DOWN)moveDetailScroll(1);}
+if(pressed&SCE_CTRL_SQUARE){if(canShowFilterButton()){openFilterMenu();return;}if(state_.mode==UiMode::SPLIT_DETAIL&&state_.activePanel==UiPanel::Detail){const int si=selectedIndex();if(si>=0&&itemEligibleForDataRequest(catalogView()[si])){openDataRequestConfirm();return;}}return;}if(state_.mode==UiMode::FULL_CATALOG){if(pressed&SCE_CTRL_CIRCLE)return;if(pressed&SCE_CTRL_TRIANGLE){if(searchRequest_)searchRequest_(searchQuery_);return;}if(nav&SCE_CTRL_LEFT&&state_.focusIndex%3>0)--state_.focusIndex;if(nav&SCE_CTRL_RIGHT&&state_.focusIndex%3<2&&state_.focusIndex+1<(int)catalogView().size())++state_.focusIndex;if(nav&SCE_CTRL_UP)moveCatalogFocus(-1);if(nav&SCE_CTRL_DOWN)moveCatalogFocus(1);clampCatalogScroll();if(pressed&SCE_CTRL_CROSS)startOpeningDetail();return;}if(state_.mode!=UiMode::SPLIT_DETAIL)return;
+if(pressed&SCE_CTRL_CIRCLE){startClosingDetail();return;}
+if(state_.activePanel==UiPanel::Catalog){
+    if(nav&SCE_CTRL_UP)moveCatalogFocus(-1);
+    if(nav&SCE_CTRL_DOWN)moveCatalogFocus(1);
+    if(((nav&SCE_CTRL_RIGHT)||(pressed&SCE_CTRL_CROSS))&&selectedIndex()>=0){
+        state_.activePanel=UiPanel::Detail;
+        if(state_.detailScroll==0&&!state_.linkNavigation){
+            if(!communityCatalogKey(state_.catalog,catalogView()[selectedIndex()].id).empty()){
+                communityHeaderFocus_=true;communityRatings_=false;
+            }else focusDetailLink(0);
+        }else updateGalleryFocus();
+    }
+    return;
+}
+if((nav&SCE_CTRL_UP)&&!(nav&SCE_CTRL_DOWN)){moveDetailFocus(-1);return;}
+if((nav&SCE_CTRL_DOWN)&&!(nav&SCE_CTRL_UP)){moveDetailFocus(1);return;}
+if(gallery_.focused){
+    const int count=selectedIndex()>=0?static_cast<int>(catalogView()[selectedIndex()].screenshots.size()):0;
+    if((nav&SCE_CTRL_LEFT)&&count>1&&gallery_.index>0){changeGallery(gallery_.index-1);return;}
+    if(nav&SCE_CTRL_RIGHT){changeGallery(gallery_.index+1);return;}
+}
+if(nav&SCE_CTRL_LEFT){state_.activePanel=UiPanel::Catalog;gallery_.focused=false;return;}
+if(pressed&SCE_CTRL_CROSS){
+    if(communityHeaderFocus_)openCommunity(communityRatings_);
+    else if(state_.linkNavigation)activateFocusedLink();
+    else if(gallery_.focused)openGalleryViewer();
+}
+}
 unsigned FullCatalogScreen::colorForStatus(const std::string&s)const{if(s=="Verified")return ACCENT;if(s=="Legacy")return TEXT;if(s=="Archive")return DIM;return TEXT;}void FullCatalogScreen::drawHeader(int w){
     // Near-black bar + dual neon edge (LiveArea brand)
     vita2d_draw_rectangle(0, 0, w, HEADER_H, SURFACE2);
@@ -8555,18 +8580,18 @@ void FullCatalogScreen::openGalleryViewer(){
     galleryModalTouch_=false;galleryGestureBlocked_=true;
 }
 bool FullCatalogScreen::handleGalleryTap(int x,int y){
-    const int i=selectedIndex();if(i<0||state_.linkNavigation||catalogView()[i].screenshots.empty())return false;
+    const int i=selectedIndex();if(i<0||catalogView()[i].screenshots.empty())return false;
     const auto rect=galleryPreview(catalogView()[i],static_cast<int>(visualDetailScroll_));
     if(!rect.intersects(HEADER_H+TABS_H+DETAIL_HEADER_H+10,SCREEN_H-FOOTER_H-10))return false;
     const int count=std::min(5,static_cast<int>(catalogView()[i].screenshots.size()));
-    if(rect.contains(x,y)){gallery_.focused=true;openGalleryViewer();return true;}
+    if(rect.contains(x,y)){exitLinkNavigation();communityHeaderFocus_=false;gallery_.focused=true;openGalleryViewer();return true;}
     if(count>1&&y>=rect.y&&y<rect.y+rect.h){
-        if(x>=rect.x-DetailExpandedLayout::gallerySideReach&&x<rect.x){gallery_.focused=true;changeGallery(gallery_.index-1);return true;}
-        if(x>=rect.x+rect.w&&x<rect.x+rect.w+DetailExpandedLayout::gallerySideReach){gallery_.focused=true;changeGallery(gallery_.index+1);return true;}
+        if(x>=rect.x-DetailExpandedLayout::gallerySideReach&&x<rect.x){exitLinkNavigation();communityHeaderFocus_=false;gallery_.focused=true;changeGallery(gallery_.index-1);return true;}
+        if(x>=rect.x+rect.w&&x<rect.x+rect.w+DetailExpandedLayout::gallerySideReach){exitLinkNavigation();communityHeaderFocus_=false;gallery_.focused=true;changeGallery(gallery_.index+1);return true;}
     }
     if(count>1&&y>=rect.y+rect.h&&y<rect.y+rect.h+30){
         const int first=rect.x+rect.w/2-(count-1)*10;
-        for(int j=0;j<count;++j)if(std::abs(x-(first+j*20))<10){gallery_.focused=true;changeGallery(j);return true;}
+        for(int j=0;j<count;++j)if(std::abs(x-(first+j*20))<10){exitLinkNavigation();communityHeaderFocus_=false;gallery_.focused=true;changeGallery(j);return true;}
     }
     return false;
 }
@@ -10519,7 +10544,7 @@ void FullCatalogScreen::drawDetailLinks(const CatalogItem& it, int x, int y, int
         vita2d_draw_rectangle(x,y+LINK_SECTION_H-1,w,1,BORDER);
         ::psvitaalive::ui::uiDrawText(&font_,x+4,y+24,ACCENT,1.00f,actionTitle);
         const int by = y + LINK_SECTION_H + 4;
-        const bool fAll = chromeFocusVisible(FocusZone::Catalog) && state_.linkNavigation && state_.linkFocus == 0;
+        const bool fAll = state_.activePanel==UiPanel::Detail && chromeFocusVisible(FocusZone::Catalog) && state_.linkNavigation && state_.linkFocus == 0;
         // Same look as download rows (SURFACE2 / ACCENT focus) + soft border pulse
         const float pulse = 0.40f + 0.60f * focusPulse();
         const unsigned borderA = (unsigned)(120.f + 135.f * pulse);
@@ -10554,7 +10579,7 @@ void FullCatalogScreen::drawDetailLinks(const CatalogItem& it, int x, int y, int
         for (int z = 0; z < savedCount; ++z) {
             const int btnY = baseY + z * LINK_ROW_H;
             if(!visible(btnY,LINK_ROW_H)) continue;
-            const bool focused = state_.linkNavigation &&
+            const bool focused = state_.activePanel==UiPanel::Detail && state_.linkNavigation &&
                 chromeFocusVisible(FocusZone::Catalog) && state_.linkFocus == (showAll ? 1 : 0) + z;
             skin::surface(focused?skin::ui_atlas::ui_button_primary:skin::ui_atlas::ui_button_secondary,x,btnY,w,LINK_ROW_H,focused?ACCENT:SURFACE2);
             const std::string& name = savedZipOptions[z].fileName;
@@ -10576,7 +10601,7 @@ void FullCatalogScreen::drawDetailLinks(const CatalogItem& it, int x, int y, int
     ::psvitaalive::ui::uiDrawText(&font_, x + 4, webHeaderY + 24, ACCENT, 1.00f,
         ::psvitaalive::L("WEB_QR_SECTION"));
     const int webButtonY = webHeaderY + LINK_SECTION_H + 4;
-    const bool webFocused = chromeFocusVisible(FocusZone::Catalog) && state_.linkNavigation && state_.linkFocus == ((showAll ? 1 : 0) + savedCount);
+    const bool webFocused = state_.activePanel==UiPanel::Detail && chromeFocusVisible(FocusZone::Catalog) && state_.linkNavigation && state_.linkFocus == ((showAll ? 1 : 0) + savedCount);
     skin::surface(webFocused?skin::ui_atlas::ui_button_primary:skin::ui_atlas::ui_button_secondary,x,webButtonY,w,LINK_ROW_H,webFocused?ACCENT:SURFACE2);
     ::psvitaalive::ui::uiDrawText(&font_, x + 10, webButtonY + 23,
         webFocused ? BG : WHITE, 1.00f, ::psvitaalive::L("WEB_QR_BUTTON"));
@@ -10593,7 +10618,7 @@ void FullCatalogScreen::drawDetailLinks(const CatalogItem& it, int x, int y, int
             continue;
         }
         const CatalogLink& l = it.linkDetails[row.detailIndex];
-        const bool f = chromeFocusVisible(FocusZone::Catalog) && state_.linkNavigation && state_.linkFocus == (row.focusIndex + focusOff);
+        const bool f = state_.activePanel==UiPanel::Detail && chromeFocusVisible(FocusZone::Catalog) && state_.linkNavigation && state_.linkFocus == (row.focusIndex + focusOff);
         const bool can = actionableLink(l);
         const bool pluginDone = isPluginTypeLink(l) && row.detailIndex >= 0 &&
             static_cast<size_t>(row.detailIndex) < detailPluginInstalled_.size() &&
@@ -11281,6 +11306,7 @@ void FullCatalogScreen::openCommunity(bool ratings){
     if(queueVisible_||installProgressActive_||catalogLoading_||selfUpdateBusy_.load())return;
     const int i=selectedIndex();if(i<0)return;
     const auto key=communityCatalogKey(state_.catalog,catalogView()[i].id);if(key.empty())return;
+    exitLinkNavigation();gallery_.focused=false;state_.detailScroll=0;
     resetCommunityComments();communityBetaMode_=false;
     communityVisible_=true;communityRatings_=ratings;communityFocus_=0;communityStars_=10;communityRatingEdited_=false;
     communityName_=catalogView()[i].name;communityAppId_=key;
@@ -11301,7 +11327,10 @@ void FullCatalogScreen::closeCommunity(){
     communityAccountChoice_=0;communityAccountConfirmSignOut_=false;
     resetCommunityComments();communityBetaMode_=false;
     releaseCommunityStickerTextures();
-    communityVisible_=false;communityTouch_=communityTouchMoved_=false;communityHeaderFocus_=false;
+    communityVisible_=false;communityTouch_=communityTouchMoved_=false;
+    const int item=selectedIndex();
+    communityHeaderFocus_=state_.mode==UiMode::SPLIT_DETAIL&&state_.activePanel==UiPanel::Detail&&
+        item>=0&&!communityCatalogKey(state_.catalog,catalogView()[item].id).empty();
     communityHeldDirections_=0;communityRepeatAtUs_=0;
     touchDown_=touchMoved_=false;galleryGestureBlocked_=true;
     std::string().swap(communityName_);std::string().swap(communityAppId_);std::string().swap(communityIcon_);
@@ -12274,7 +12303,7 @@ skin::surface(skin::ui_atlas::ui_panel,x,y,w,h,PANEL);
     if(!li.installedVersion.empty())
         drawMarqueeText(&font_,x+18,y+142,146,TEXT,.73f,
             std::string("v")+li.installedVersion,false,x,y,x+w,y+DETAIL_HEADER_H);
-    if(!state_.linkNavigation && (canUninstall||request)){
+    if(canUninstall||request){
         const unsigned tint=canUninstall?RGBA8(0xF0,0xA0,0xA0,255):RGBA8(0xFF,0xB0,0x20,255);
         skin::surface(skin::ui_atlas::ui_button_secondary,action.x,action.y,action.w,action.h,SURFACE2);
         skin::focus(action.x,action.y,action.w,action.h,tint);
@@ -12309,7 +12338,7 @@ skin::surface(skin::ui_atlas::ui_panel,x,y,w,h,PANEL);
         skin::icon(skin::controls_atlas::icon_community_comment,c.x+10,c.y+12,28,ACCENT,skin::Atlas::Controls);
         drawMarqueeText(&font_,c.x+46,c.y+32,c.w-86,WHITE,.95f,std::string(::psvitaalive::L("COMM_COMMENTS"))+"   "+(ok?std::to_string(s.comments):"—"),false,x,y,x+w,y+DETAIL_HEADER_H);
         skin::icon(skin::controls_atlas::icon_community_chevron,c.x+c.w-30,c.y+13,24,TEXT,skin::Atlas::Controls);
-        if(communityHeaderFocus_&&active){const auto a=communityRatings_?r:c;skin::focus(a.x,a.y,a.w,a.h,ACCENT);}
+        if(communityHeaderFocus_&&active&&chromeFocusVisible(FocusZone::Catalog)){const auto a=communityRatings_?r:c;skin::focus(a.x,a.y,a.w,a.h,ACCENT);}
     }
     // Restore the enclosing panel after drawing the contextual action.
     vita2d_enable_clipping();
@@ -14802,7 +14831,7 @@ void FullCatalogScreen::drawPluginRebootOverlay() {
         ::psvitaalive::L(::psvitaalive::TextId::PluginRebootFooter), w - 56);
 }
 
-void FullCatalogScreen::drawFullCatalog(){startSkinFrame();vita2d_set_clear_color(BG);vita2d_clear_screen();drawHeader(SCREEN_W);drawTabs(SCREEN_W);drawCatalogPanel(0,HEADER_H+TABS_H,SCREEN_W,SCREEN_H-HEADER_H-TABS_H-FOOTER_H,false);drawFooterBar(&font_, navigationFocus_.visible && navigationFocus_.zone != FocusZone::Catalog && chromeNavigationAvailable() ? ::psvitaalive::L("NAV_CHROME_HINT") : ::psvitaalive::L(::psvitaalive::TextId::FooterCatalog),updateChipVisible());drawReportChip();drawDiscordChip();drawUpdateChip();drawQueueChip();drawChromeFocus(FocusZone::Footer,3,SCREEN_W-UX0_FOOTER_PANEL_W-6,SCREEN_H-FOOTER_H+2,UX0_FOOTER_PANEL_W,FOOTER_H-4);if(catalogLoading_||installProgressActive_||catalogSplashAlpha_>0.01f)drawLoadingOverlay();if(newsVisible_)drawNewsOverlay();if(themeSetupVisible_)drawThemeSetupOverlay();if(reportConfirmVisible_)drawReportConfirmOverlay();if(dataRequestConfirmVisible_)drawDataRequestConfirmOverlay();if(installAllPhase_!=InstallAllPhase::Hidden&&installAllPhase_!=InstallAllPhase::Running)drawInstallAllOverlay();if(essentialPluginsModal_)drawEssentialPluginsOverlay();if(pspSetupModal_)drawPspSetupOverlay();if(pluginRebootModal_)drawPluginRebootOverlay();if(pluginChoiceModal_||installAllPhase_==InstallAllPhase::PickPlugin)drawPluginChoiceOverlay();if(filterModalOpen_)drawFilterOverlay();if(!catalogError_.empty())::psvitaalive::ui::uiDrawText(&font_,18,HEADER_H+TABS_H+26,ACCENT,.66f,catalogError_.c_str());drawToast();drawWebQrOverlay();if(archiveWarningVisible_)drawArchiveServiceOverlay();finishUiFrame();}void FullCatalogScreen::drawSplitDetail(){startSkinFrame();vita2d_set_clear_color(BG);vita2d_clear_screen();drawHeader(SCREEN_W);drawTabs(SCREEN_W);int top=HEADER_H+TABS_H,hh=SCREEN_H-HEADER_H-TABS_H-FOOTER_H,lw=CATALOG_PANEL_W;drawCatalogPanel(0,top,lw,hh,true);drawDetailPanel(lw,top,SCREEN_W-lw,hh);vita2d_draw_rectangle(lw-1,top,2,hh,BORDER);drawFooterBar(&font_, navigationFocus_.visible && navigationFocus_.zone != FocusZone::Catalog && chromeNavigationAvailable() ? ::psvitaalive::L("NAV_CHROME_HINT") : (state_.activePanel==UiPanel::Catalog ? ::psvitaalive::L(::psvitaalive::TextId::FooterDetailList) : (gallery_.focused?::psvitaalive::L("GALLERY_FOCUS_HINT") : (!state_.linkNavigation&&state_.detailScroll==0&&selectedIndex()>=0&&!communityCatalogKey(state_.catalog,catalogView()[selectedIndex()].id).empty() ? ::psvitaalive::L(communityHeaderFocus_?"COMM_HEADER_HINT":"COMM_DETAIL_HINT") : ::psvitaalive::L(::psvitaalive::TextId::FooterDetailPanel)))),updateChipVisible());drawReportChip();drawDiscordChip();drawUpdateChip();drawQueueChip();drawChromeFocus(FocusZone::Footer,3,SCREEN_W-UX0_FOOTER_PANEL_W-6,SCREEN_H-FOOTER_H+2,UX0_FOOTER_PANEL_W,FOOTER_H-4);if(catalogLoading_||installProgressActive_||catalogSplashAlpha_>0.01f)drawLoadingOverlay();if(newsVisible_)drawNewsOverlay();if(themeSetupVisible_)drawThemeSetupOverlay();if(reportConfirmVisible_)drawReportConfirmOverlay();if(dataRequestConfirmVisible_)drawDataRequestConfirmOverlay();if(installAllPhase_!=InstallAllPhase::Hidden&&installAllPhase_!=InstallAllPhase::Running)drawInstallAllOverlay();if(essentialPluginsModal_)drawEssentialPluginsOverlay();if(pspSetupModal_)drawPspSetupOverlay();if(pluginRebootModal_)drawPluginRebootOverlay();if(pluginChoiceModal_||installAllPhase_==InstallAllPhase::PickPlugin)drawPluginChoiceOverlay();drawWebQrOverlay();if(savedZipActionVisible_)drawSavedZipActionOverlay();if(gallery_.modalActive())drawGalleryViewer();if(archiveWarningVisible_)drawArchiveServiceOverlay();drawToast();finishUiFrame();}void FullCatalogScreen::drawOpeningDetail(){float p=transitionProgress();int lw=SCREEN_W-(int)(DETAIL_PANEL_W*p),rw=SCREEN_W-lw;startSkinFrame();vita2d_set_clear_color(BG);vita2d_clear_screen();drawHeader(SCREEN_W);drawTabs(SCREEN_W);int top=HEADER_H+TABS_H,hh=SCREEN_H-HEADER_H-TABS_H-FOOTER_H;drawCatalogPanel(0,top,lw,hh,true);if(rw>0)drawDetailPanel(lw,top,rw,hh);finishUiFrame();}void FullCatalogScreen::drawClosingDetail(){float p=1.0f-transitionProgress();int lw=SCREEN_W-(int)(DETAIL_PANEL_W*p),rw=SCREEN_W-lw;startSkinFrame();vita2d_set_clear_color(BG);vita2d_clear_screen();drawHeader(SCREEN_W);drawTabs(SCREEN_W);int top=HEADER_H+TABS_H,hh=SCREEN_H-HEADER_H-TABS_H-FOOTER_H;drawCatalogPanel(0,top,lw,hh,true);if(rw>0)drawDetailPanel(lw,top,SCREEN_W-lw,hh);finishUiFrame();}void FullCatalogScreen::finishUiFrame(){
+void FullCatalogScreen::drawFullCatalog(){startSkinFrame();vita2d_set_clear_color(BG);vita2d_clear_screen();drawHeader(SCREEN_W);drawTabs(SCREEN_W);drawCatalogPanel(0,HEADER_H+TABS_H,SCREEN_W,SCREEN_H-HEADER_H-TABS_H-FOOTER_H,false);drawFooterBar(&font_, navigationFocus_.visible && navigationFocus_.zone != FocusZone::Catalog && chromeNavigationAvailable() ? ::psvitaalive::L("NAV_CHROME_HINT") : ::psvitaalive::L(::psvitaalive::TextId::FooterCatalog),updateChipVisible());drawReportChip();drawDiscordChip();drawUpdateChip();drawQueueChip();drawChromeFocus(FocusZone::Footer,3,SCREEN_W-UX0_FOOTER_PANEL_W-6,SCREEN_H-FOOTER_H+2,UX0_FOOTER_PANEL_W,FOOTER_H-4);if(catalogLoading_||installProgressActive_||catalogSplashAlpha_>0.01f)drawLoadingOverlay();if(newsVisible_)drawNewsOverlay();if(themeSetupVisible_)drawThemeSetupOverlay();if(reportConfirmVisible_)drawReportConfirmOverlay();if(dataRequestConfirmVisible_)drawDataRequestConfirmOverlay();if(installAllPhase_!=InstallAllPhase::Hidden&&installAllPhase_!=InstallAllPhase::Running)drawInstallAllOverlay();if(essentialPluginsModal_)drawEssentialPluginsOverlay();if(pspSetupModal_)drawPspSetupOverlay();if(pluginRebootModal_)drawPluginRebootOverlay();if(pluginChoiceModal_||installAllPhase_==InstallAllPhase::PickPlugin)drawPluginChoiceOverlay();if(filterModalOpen_)drawFilterOverlay();if(!catalogError_.empty())::psvitaalive::ui::uiDrawText(&font_,18,HEADER_H+TABS_H+26,ACCENT,.66f,catalogError_.c_str());drawToast();drawWebQrOverlay();if(archiveWarningVisible_)drawArchiveServiceOverlay();finishUiFrame();}void FullCatalogScreen::drawSplitDetail(){startSkinFrame();vita2d_set_clear_color(BG);vita2d_clear_screen();drawHeader(SCREEN_W);drawTabs(SCREEN_W);int top=HEADER_H+TABS_H,hh=SCREEN_H-HEADER_H-TABS_H-FOOTER_H,lw=CATALOG_PANEL_W;drawCatalogPanel(0,top,lw,hh,true);drawDetailPanel(lw,top,SCREEN_W-lw,hh);vita2d_draw_rectangle(lw-1,top,2,hh,BORDER);drawFooterBar(&font_, navigationFocus_.visible && navigationFocus_.zone != FocusZone::Catalog && chromeNavigationAvailable() ? ::psvitaalive::L("NAV_CHROME_HINT") : (state_.activePanel==UiPanel::Catalog ? ::psvitaalive::L(::psvitaalive::TextId::FooterDetailList) : (gallery_.focused?::psvitaalive::L("GALLERY_FOCUS_HINT") : ::psvitaalive::L("COMM_DETAIL_HINT"))),updateChipVisible());drawReportChip();drawDiscordChip();drawUpdateChip();drawQueueChip();drawChromeFocus(FocusZone::Footer,3,SCREEN_W-UX0_FOOTER_PANEL_W-6,SCREEN_H-FOOTER_H+2,UX0_FOOTER_PANEL_W,FOOTER_H-4);if(catalogLoading_||installProgressActive_||catalogSplashAlpha_>0.01f)drawLoadingOverlay();if(newsVisible_)drawNewsOverlay();if(themeSetupVisible_)drawThemeSetupOverlay();if(reportConfirmVisible_)drawReportConfirmOverlay();if(dataRequestConfirmVisible_)drawDataRequestConfirmOverlay();if(installAllPhase_!=InstallAllPhase::Hidden&&installAllPhase_!=InstallAllPhase::Running)drawInstallAllOverlay();if(essentialPluginsModal_)drawEssentialPluginsOverlay();if(pspSetupModal_)drawPspSetupOverlay();if(pluginRebootModal_)drawPluginRebootOverlay();if(pluginChoiceModal_||installAllPhase_==InstallAllPhase::PickPlugin)drawPluginChoiceOverlay();drawWebQrOverlay();if(savedZipActionVisible_)drawSavedZipActionOverlay();if(gallery_.modalActive())drawGalleryViewer();if(archiveWarningVisible_)drawArchiveServiceOverlay();drawToast();finishUiFrame();}void FullCatalogScreen::drawOpeningDetail(){float p=transitionProgress();int lw=SCREEN_W-(int)(DETAIL_PANEL_W*p),rw=SCREEN_W-lw;startSkinFrame();vita2d_set_clear_color(BG);vita2d_clear_screen();drawHeader(SCREEN_W);drawTabs(SCREEN_W);int top=HEADER_H+TABS_H,hh=SCREEN_H-HEADER_H-TABS_H-FOOTER_H;drawCatalogPanel(0,top,lw,hh,true);if(rw>0)drawDetailPanel(lw,top,rw,hh);finishUiFrame();}void FullCatalogScreen::drawClosingDetail(){float p=1.0f-transitionProgress();int lw=SCREEN_W-(int)(DETAIL_PANEL_W*p),rw=SCREEN_W-lw;startSkinFrame();vita2d_set_clear_color(BG);vita2d_clear_screen();drawHeader(SCREEN_W);drawTabs(SCREEN_W);int top=HEADER_H+TABS_H,hh=SCREEN_H-HEADER_H-TABS_H-FOOTER_H;drawCatalogPanel(0,top,lw,hh,true);if(rw>0)drawDetailPanel(lw,top,SCREEN_W-lw,hh);finishUiFrame();}void FullCatalogScreen::finishUiFrame(){
     // The catalog/background, existing modals and keyboard share one frame.
     // Keyboard input owns the controls, so the catalog is drawn without
     // updating input, animations or new image textures underneath.
