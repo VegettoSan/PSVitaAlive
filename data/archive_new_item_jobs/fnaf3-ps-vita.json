@@ -1,0 +1,50 @@
+{
+  "app_id": "fnaf3-ps-vita",
+  "identifier": "psvitaalive-fnaf3-ps-vita",
+  "source_url": "https://github.com/noxgp/fnaf3_ps_vita/releases/download/v1.0.1/FNaF3_Vita_v1.0.1_.vpk",
+  "files": {
+    "fnaf3-ps-vita v1.0.1.vpk": {
+      "size": 2449601,
+      "md5": "2063608956d2b8a22468ab5f63a3b08c",
+      "sha256": "989703024c4bf2b11b33dcc3d710e485266006a366bb818bd000059256ba8afc"
+    },
+    "icon0.png": {
+      "size": 9423,
+      "md5": "5f64ed44fa72f6b72bf97d34fb5e48c4",
+      "sha256": "30e67c46db59acb8fc1dcca09ca2448be121122a67f15deb89a264ed4881199c"
+    },
+    "shot_01.png": {
+      "size": 49978,
+      "md5": "cd40ecbfa1888b74e547617d450757d2",
+      "sha256": "b6cdcb69ba9f745d9d51c3af21b75f1f856831e532b2f26625d5887561b5b526"
+    },
+    "SOURCES.txt": {
+      "size": 664,
+      "md5": "c098972561b789e8cae8bf83fc8c68a0",
+      "sha256": "6f37ff85dff5f5827eed2f1b9cb039bc1802b8d5e76377a610e4f83e1ddce5f5"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fnaf3-ps-vita/30e67c46db59acb8fc1dcca09ca2448be121122a67f15deb89a264ed4881199c.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fnaf3-ps-vita/b6cdcb69ba9f745d9d51c3af21b75f1f856831e532b2f26625d5887561b5b526.png": "shot_01.png"
+  },
+  "attempted": [
+    "fnaf3-ps-vita v1.0.1.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-05T10:45:06+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "FNAF30003",
+    "name": "Five Nights at Freddy's 3",
+    "search_title": "Five Nights at Freddy s 3",
+    "version": "1.0.1",
+    "repo": "noxgp/fnaf3_ps_vita",
+    "tag": "v1.0.1",
+    "asset": "FNaF3_Vita_v1.0.1_.vpk",
+    "url": "https://github.com/noxgp/fnaf3_ps_vita/releases/download/v1.0.1/FNaF3_Vita_v1.0.1_.vpk",
+    "size": 2449601,
+    "sha256": "989703024c4bf2b11b33dcc3d710e485266006a366bb818bd000059256ba8afc",
+    "creator": "noxgp"
+  }
+}
