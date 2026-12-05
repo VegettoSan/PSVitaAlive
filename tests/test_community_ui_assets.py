@@ -24,6 +24,7 @@ assert 'expected405=' in net
 assert "COMM_STATUS_TLS" in net
 keys=set(re.findall(r'\bCOMM_[A-Z_]+\b', screen+net))
 keys.update(("COMM_DETAIL_HINT","COMM_HEADER_HINT","COMM_DRAFT"))
+keys.update(re.findall(r"\bCOMM_DRAFT_[A-Z_]+\b", src))
 for language in ("en","es","fr","de","it","pt-BR","pt-PT","ru"):
     data = (root / "assets/lang" / (language+".lang")).read_text(encoding="utf-8")
     for key in keys:
@@ -118,7 +119,22 @@ assert 'if(!keepPage)commentStatus_="COMM_STATUS_LOADING";' in beta_read
 assert 'if(betaCommentRefresh_)betaMessage_=loaded?"COMM_COMMENT_PUBLISHED":"COMM_COMMENT_REFRESH_FAILED";' in net
 assert "requestBetaComments(replies?communityReplyRoot_:communityAppId_," in src and "replies,communityCursor_,keepPage)" in src
 assert 'if(submittingRoot&&community_.betaMessage()=="COMM_COMMENT_PUBLISHED")' in src
-assert "community_.sendBetaComment(communityCommentDraft_,communityReplyRoot_);" in src
+draft_action = src.split("void FullCatalogScreen::activateCommunityDraftAction(",1)[1].split(
+    "void FullCatalogScreen::handleCommunityDraftInput(",1)[0]
+draft_input = src.split("void FullCatalogScreen::handleCommunityDraftInput(",1)[1].split(
+    "void FullCatalogScreen::resetCommunityComments(",1)[0]
+keyboard_result = src.split("if(keyboard_.takeResult(result,accepted))",1)[1].split(
+    "if(keyboard_.active())",1)[0]
+assert src.count("community_.sendBetaComment(") == 1
+assert "community_.sendBetaComment(communityCommentDraft_,communityReplyRoot_)" in draft_action
+assert "queueProtected_||queueVisible_||installProgressActive_||community_.busy()" in draft_action
+assert "previewCommunityDraft(std::move(result))" in keyboard_result and "sendBetaComment" not in keyboard_result
+assert "if(choice==1){clearCommunityDraft();return;}" in draft_action
+assert "else if(choice==0){composeCommunityComment();return;}" in draft_action
+assert "communityDraftConfirmExit_=!communityDraftConfirmExit_" in draft_input
+assert "SCE_CTRL_START" not in draft_input
+assert "COMM_DRAFT_UNSENT" in screen and "COMM_DRAFT_DISCARD" in screen
+print("Vita draft preview isolates Send from keyboard acceptance and confirms discard")
 print("Vita comment posting keeps rendered cards until the new page is ready")
 
 assert '"ux0:data/psvitaalive/psva-accounts-beta-v3.session"' in net

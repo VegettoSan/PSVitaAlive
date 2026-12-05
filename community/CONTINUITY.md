@@ -447,3 +447,8 @@ Se comprobó además que Register Options genera un desafío real contra `accoun
 - El VPK anterior no quitaba A–Z ni rankings con Círculo. En la cuadrícula, Círculo ahora quita el filtro, el orden (también si espera la consulta de rankings) y la búsqueda, como ya hacía con filtros de contenido. En Filtros, Círculo sigue cerrando el panel sin cambiar la selección. Se quitó la opción redundante «Predeterminado» de los cuatro catálogos.
 - La cuadrícula ahora desplaza la fracción de fila necesaria para que la ficha seleccionada quede enteramente por encima del pie de pantalla. Funciona también cuando el filtro o la búsqueda dejan solo tres filas. La barra y los toques siguen el desplazamiento visible.
 - Pasaron los controles locales de geometría de la cuadrícula, navegación e integración de entrada. Pendiente compilación VitaSDK y validación física del mantenedor. No publicar release.
+- Build 47536121311 de 0e994b63446c0a61031f178d9570276f0fc7bfc2: VPK privado entregado, CRC y metadatos correctos. SHA-256 ea6af99f449d945bfd615d2fd9e3beae8e49d7af862b827b0127a97e59e5c6cd. La prueba física queda para el VPK combinado.
+
+### Borrador y envío explícito (2026-12-05)
+- OK/START en el teclado solo abre una vista previa local con el texto completo y la marca «Sin enviar». Permite editar el mismo borrador, leerlo con controles o tacto y enviarlo con una acción aparte. Círculo abre confirmación con volver al borrador, descartar o enviar; la opción inicial no es destructiva.
+- Comentarios y respuestas comparten el flujo. El envío conserva las barreras de sesión, descarga y tarea en curso; no se cambia API, red ni cola. Los stickers siguen siendo una propuesta, no se incluyen. Pendiente validación física; no publicar release.

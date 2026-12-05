@@ -687,6 +687,14 @@ private:
     std::vector<std::string> communityPreviousPages_,communityRootPreviousPages_;
     std::string communityRootAuthor_,communityRootSnippet_;
     std::string communityCommentDraft_;
+    std::vector<std::string> communityDraftLines_;
+    int communityDraftAction_=0,communityDraftScroll_=0;
+    bool communityDraftPreview_=false,communityDraftConfirmExit_=false,communityDraftValid_=false;
+    void clearCommunityDraft();
+    void previewCommunityDraft(std::string text);
+    void scrollCommunityDraft(int lines);
+    void activateCommunityDraftAction(int choice);
+    void handleCommunityDraftInput(uint32_t pressed);
     void resetCommunityComments();
     void reloadCommunityPage(const std::string& cursor);
     void refreshCommunityView();
