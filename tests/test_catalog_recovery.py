@@ -116,4 +116,5 @@ assert ui.index("if (filterModalOpen_) {\n        if (pressed & (SCE_CTRL_CIRCLE
 assert "UiMode::FULL_CATALOG && (pressed & SCE_CTRL_CIRCLE)" in ui[cancel_grid-100:cancel_grid]
 assert cancel_grid < ui.index("if (handleChromeNavigation(pressed, nav, direct))")
 assert "const float targetCat = catalogScrollTarget();" in ui
+assert '"FILTER_ORDER_DEFAULT",CatalogOrder::Default' not in ui
 print("Catalog filter cancellation and animated grid wiring validated")

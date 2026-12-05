@@ -4475,7 +4475,6 @@ const FullCatalogScreen::FilterOption* FullCatalogScreen::filterOptionsForCatalo
     static constexpr FilterOption homebrew[] = {
         {ContentFilter::All, "", "FILTERS_ALL"},
         {ContentFilter::Heading, "", "FILTER_ORDER_HEADING"},
-        {ContentFilter::Order, "", "FILTER_ORDER_DEFAULT",CatalogOrder::Default},
         {ContentFilter::Order, "", "FILTER_ORDER_AZ",CatalogOrder::AZ},
         {ContentFilter::Order, "", "FILTER_ORDER_ZA",CatalogOrder::ZA},
 #ifdef PSVA_COMMUNITY_RELEASE_CANDIDATE
@@ -4502,7 +4501,6 @@ const FullCatalogScreen::FilterOption* FullCatalogScreen::filterOptionsForCatalo
     static constexpr FilterOption vita[] = {
         {ContentFilter::All, "", "FILTERS_ALL"},
         {ContentFilter::Heading, "", "FILTER_ORDER_HEADING"},
-        {ContentFilter::Order, "", "FILTER_ORDER_DEFAULT",CatalogOrder::Default},
         {ContentFilter::Order, "", "FILTER_ORDER_AZ",CatalogOrder::AZ},
         {ContentFilter::Order, "", "FILTER_ORDER_ZA",CatalogOrder::ZA},
         {ContentFilter::Heading, "", "FILTERS_STATUS_HEADING"},
@@ -4530,7 +4528,6 @@ const FullCatalogScreen::FilterOption* FullCatalogScreen::filterOptionsForCatalo
     static constexpr FilterOption psp[] = {
         {ContentFilter::All, "", "FILTERS_ALL"},
         {ContentFilter::Heading, "", "FILTER_ORDER_HEADING"},
-        {ContentFilter::Order, "", "FILTER_ORDER_DEFAULT",CatalogOrder::Default},
         {ContentFilter::Order, "", "FILTER_ORDER_AZ",CatalogOrder::AZ},
         {ContentFilter::Order, "", "FILTER_ORDER_ZA",CatalogOrder::ZA},
         {ContentFilter::Heading, "", "FILTERS_STATUS_HEADING"},
@@ -4557,7 +4554,6 @@ const FullCatalogScreen::FilterOption* FullCatalogScreen::filterOptionsForCatalo
     static constexpr FilterOption ps1[] = {
         {ContentFilter::All, "", "FILTERS_ALL"},
         {ContentFilter::Heading, "", "FILTER_ORDER_HEADING"},
-        {ContentFilter::Order, "", "FILTER_ORDER_DEFAULT",CatalogOrder::Default},
         {ContentFilter::Order, "", "FILTER_ORDER_AZ",CatalogOrder::AZ},
         {ContentFilter::Order, "", "FILTER_ORDER_ZA",CatalogOrder::ZA},
         {ContentFilter::Heading, "", "FILTERS_STATUS_HEADING"},
