@@ -1,0 +1,56 @@
+{
+  "app_id": "vita-nfsu2",
+  "identifier": "psvitaalive-vita-nfsu2",
+  "source_url": "https://github.com/elmnt22/vita-nfsu2/releases/download/v0.3.1-alpha/NFSU2Vita.vpk",
+  "files": {
+    "vita-nfsu2 v0.3.1-alpha.vpk": {
+      "size": 5226855,
+      "md5": "4bd5f52273b678ddf9fed1381281fb91",
+      "sha256": "0ed2c54cbbda48087939e5b6c7359efd723695da220a83212bd1ea136847dce2"
+    },
+    "icon0.png": {
+      "size": 13875,
+      "md5": "ebfbea8852bbdc00d6162a69f074965e",
+      "sha256": "2b2413286d18e6ce0a7dec84299d0a4fb4b08e8fa7c329b45676ef80aac3d383"
+    },
+    "shot_01.png": {
+      "size": 179621,
+      "md5": "c1fe1e68d18bcab4ca15551731c71402",
+      "sha256": "714c86037c3c365bdd2fc2a386ad6d31842328a962666b00c37d37234fbcb0c7"
+    },
+    "shot_02.png": {
+      "size": 157180,
+      "md5": "36e29312267b18216a8c2ddcd94fc236",
+      "sha256": "6f7360be6809a3d64241c5b3c302d1dc63ceb05eab57f38379e99c267d4380f9"
+    },
+    "SOURCES.txt": {
+      "size": 827,
+      "md5": "39d40398a1162e88df4135a68e043767",
+      "sha256": "ce26cc463b3cd5f19dc09d277787389ad3e90e540ee080804413dba805a81be2"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-nfsu2/2b2413286d18e6ce0a7dec84299d0a4fb4b08e8fa7c329b45676ef80aac3d383.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-nfsu2/714c86037c3c365bdd2fc2a386ad6d31842328a962666b00c37d37234fbcb0c7.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-nfsu2/6f7360be6809a3d64241c5b3c302d1dc63ceb05eab57f38379e99c267d4380f9.png": "shot_02.png"
+  },
+  "attempted": [
+    "vita-nfsu2 v0.3.1-alpha.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-05T00:14:14+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "NFSU20001",
+    "name": "NFS Underground 2",
+    "search_title": "NFS Underground 2",
+    "version": "0.3.1-alpha",
+    "repo": "elmnt22/vita-nfsu2",
+    "tag": "v0.3.1-alpha",
+    "asset": "NFSU2Vita.vpk",
+    "url": "https://github.com/elmnt22/vita-nfsu2/releases/download/v0.3.1-alpha/NFSU2Vita.vpk",
+    "size": 5226855,
+    "sha256": "0ed2c54cbbda48087939e5b6c7359efd723695da220a83212bd1ea136847dce2",
+    "creator": "Element 22"
+  }
+}
