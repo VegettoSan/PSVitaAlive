@@ -201,7 +201,7 @@ test("gated event route enforces atomic SQL, duplicates, collisions, budget and 
       db.exec(await readFile(new URL("../migrations/"+name,import.meta.url),"utf8"));
     db.exec("INSERT INTO apps(id,title_id,catalog_revision) VALUES ('vitashell','VITASHELL','test'); INSERT INTO app_stats(app_id) VALUES ('vitashell');");
     const env={COMMUNITY_DOWNLOAD_EVENTS_ENABLED:"true",DB:{
-      prepare(sql){return {bind(...args){return {sql,args}}}},
+      prepare(sql){return {bind(...args){return {sql,args,all:async()=>({success:true,results:db.prepare(sql).all(...args)})}}}},
       async batch(statements){
         db.exec("BEGIN");
         try {
@@ -213,8 +213,20 @@ test("gated event route enforces atomic SQL, duplicates, collisions, budget and 
     const path="/v1/psvitaalive/download-events";
     const event={event_id:"12345678-1234-4234-8234-123456789abc",app_id:"vitashell",event_type:"app_completed",source:"vita"};
     const submit=(body,headers={})=>call(path,env,{method:"POST",headers:{"Content-Type":"application/json",...headers},body:JSON.stringify(body)});
+    const visibleDownloads=async()=>{
+      const result=await call("/v1/apps/vitashell/stats",env);
+      assert.equal(result.status,200);
+      return (await result.json()).downloads_completed;
+    };
+    assert.equal(await visibleDownloads(),0);
     const first=await submit(event);assert.equal(first.status,201);assert.equal((await first.json()).status,"accepted");
+    assert.equal(await visibleDownloads(),1);
     const dup=await submit(event);assert.equal(dup.status,200);assert.equal((await dup.json()).status,"duplicate");
+    assert.equal(await visibleDownloads(),1);
+    const installed=await submit({...event,event_id:crypto.randomUUID(),event_type:"installation_completed"});
+    assert.equal(installed.status,201);
+    assert.equal(await visibleDownloads(),1);
+    assert.equal(db.prepare("SELECT installations_completed FROM app_stats").get().installations_completed,1);
     assert.equal((await submit({...event,event_type:"update_completed"})).status,409);
     assert.equal((await submit({...event,event_id:crypto.randomUUID(),app_id:"unknown"})).status,404);
     assert.equal((await submit({...event,event_id:crypto.randomUUID(),event_type:"web_click",source:"web"})).status,403);
@@ -223,13 +235,13 @@ test("gated event route enforces atomic SQL, duplicates, collisions, budget and 
     assert.equal(web.status,201);
     assert.equal(db.prepare("SELECT downloads_completed FROM app_stats").get().downloads_completed,1);
     assert.equal(db.prepare("SELECT web_download_clicks FROM app_stats").get().web_download_clicks,1);
-    assert.equal(db.prepare("SELECT accepted_events FROM download_event_daily_budget").get().accepted_events,2);
+    assert.equal(db.prepare("SELECT accepted_events FROM download_event_daily_budget").get().accepted_events,3);
     db.exec("UPDATE download_event_daily_budget SET accepted_events=2000");
     const cap=await submit({...event,event_id:crypto.randomUUID()});assert.equal(cap.status,429);assert.ok(cap.headers.get("Retry-After"));
     assert.equal((await submit(event)).status,200);
     db.exec("DROP TRIGGER download_events_daily_budget_insert");
     assert.equal((await submit({...event,event_id:crypto.randomUUID()})).status,503);
-    assert.equal(db.prepare("SELECT COUNT(*) AS total FROM download_events").get().total,2);
+    assert.equal(db.prepare("SELECT COUNT(*) AS total FROM download_events").get().total,3);
     assert.equal(db.prepare("SELECT downloads_completed FROM app_stats").get().downloads_completed,1);
   }finally{db.close();}
 });
