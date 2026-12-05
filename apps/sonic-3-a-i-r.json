@@ -35,6 +35,16 @@
       "rec": true
     },
     {
+      "t": "Data Files",
+      "n": "Sonic 3 A.I.R. Resources",
+      "u": "https://github.com/v-atamanenko/sonic3air/releases/download/beta-1/sonic3air.zip",
+      "sz": 4258263,
+      "xp": "ux0:data/",
+      "ips": [
+        "sonic3air"
+      ]
+    },
+    {
       "t": "Official Website",
       "n": "Release Page",
       "u": "https://github.com/v-atamanenko/sonic3air/releases"

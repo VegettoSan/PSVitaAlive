@@ -32,6 +32,16 @@
       "rec": true
     },
     {
+      "t": "Data Files",
+      "n": "OpenXcom Resources",
+      "u": "https://github.com/Northfear/OpenXcom-vita/releases/download/v1.0-vita.6/openxcom-data.zip",
+      "sz": 3141542,
+      "xp": "ux0:data/",
+      "ips": [
+        "OpenXcom"
+      ]
+    },
+    {
       "t": "Official Website",
       "n": "Official Website",
       "u": "https://kyuhen.customprotocol.com/en/submissions/xcom/"

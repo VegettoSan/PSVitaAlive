@@ -32,6 +32,16 @@
       "rec": true
     },
     {
+      "t": "Data Files",
+      "n": "OpenXcom Extended Resources",
+      "u": "https://github.com/Northfear/OpenXcom-vita/releases/download/v.7.10.0-vita.1/oxce-data.zip",
+      "sz": 3223069,
+      "xp": "ux0:data/",
+      "ips": [
+        "OXCE"
+      ]
+    },
+    {
       "t": "Official Website",
       "n": "Release Page",
       "u": "https://github.com/Northfear/OpenXcom-vita/releases"
