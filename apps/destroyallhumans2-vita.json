@@ -16,9 +16,9 @@
   "v": "1.0",
   "vd": "2026-12-04",
   "sz": 8132995,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/destroyallhumans2-vita/a713c2da93bc74f9d62ae4f8b8ffaf6386364b5979bea3f203cd278d19cf0b89.png",
+  "ic": "https://archive.org/download/psvitaalive-destroyallhumans2-vita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/destroyallhumans2-vita/62f3641dca226ee6d0e6b2199ccd9f9d27d279c24ae8280c69a329afc6c3d1e6.png"
+    "https://archive.org/download/psvitaalive-destroyallhumans2-vita/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:1483661626",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/arielxflores/DestroyAllHumans2-Vita/releases/download/v1.0/DestroyAllHumans2-Vita.vpk",
+      "u": "https://archive.org/download/psvitaalive-destroyallhumans2-vita/destroyallhumans2-vita%20v1.0.vpk",
       "rec": true
     }
   ]
