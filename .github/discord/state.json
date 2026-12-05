@@ -288,6 +288,9 @@
     "ASTR01234": {
       "version": "v.1.0"
     },
+    "ATVR00001": {
+      "version": "1.0.0-rc.1"
+    },
     "AUGUSTUS1": {
       "version": "v.4.0.0"
     },
@@ -3227,6 +3230,9 @@
     },
     "SCPG12345": {
       "version": "Final"
+    },
+    "SCPV00001": {
+      "version": "1.0"
     },
     "SCRATEBOX": {
       "version": "v.1.1"
