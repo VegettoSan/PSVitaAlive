@@ -1,3 +1,4 @@
+#include "network/community_stage.hpp"
 #include "network/community_stats.hpp"
 #include "network/community_comments.hpp"
 #include "network/community_stage.hpp"
@@ -7,6 +8,18 @@
 #include "ui/catalog_sort_order.hpp"
 using namespace psvitaalive;
 int main(){
+ {
+    std::string payload;
+    assert(!psvitaalive::accountCommentPayload(" ",false,payload));
+    assert(psvitaalive::accountCommentPayload("",true,payload) && payload==R"({"body":""})");
+    assert(psvitaalive::accountCommentPayload("Hola",false,payload));
+    assert(psvitaalive::accountCommentPayload("Hola",true,payload));
+    psvitaalive::CommunityPage page;
+    assert(psvitaalive::parseCommunityPage(R"({"app_id":"test","items":[{"id":"comment-1","author":"Test","body":"","created_at":1,"reply_count":0,"sticker_id":"vita_ok"}],"next_cursor":null})","test",false,page));
+    assert(page.items[0].body.empty() && page.items[0].stickerId=="vita_ok");
+    assert(!psvitaalive::parseCommunityPage(R"({"app_id":"test","items":[{"id":"comment-1","author":"Test","body":"","created_at":1,"reply_count":0}],"next_cursor":null})","test",false,page));
+ }
+
  CatalogRankings rankings;
  assert(parseCatalogRankings("PSVA-RANKINGS-1\nabc\t450\t2\t0\nother\t0\t0\t4\n",rankings));
  assert(rankingRow(rankings,"abc").score==450&&rankingRow(rankings,"missing").votes==0);

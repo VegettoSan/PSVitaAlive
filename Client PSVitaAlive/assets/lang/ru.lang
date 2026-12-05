@@ -1127,3 +1127,6 @@ COMM_STICKER_UNAVAILABLE=Стикеры пока недоступны.
 COMM_STICKER_REMOVE=Удалить стикер
 COMM_STICKER_PREV=Назад
 COMM_STICKER_NEXT=Далее
+COMM_DRAFT_PREPARE=Подготовьте комментарий
+COMM_DRAFT_WRITE_TEXT=Написать текст
+COMM_DRAFT_ADD_CONTENT=Напишите текст или добавьте стикер.

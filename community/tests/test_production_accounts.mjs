@@ -226,7 +226,7 @@ test("stickers are opt-in on reads, gated on writes and bound to the same commen
   const env={...writing,ACCOUNTS_STICKERS_ENABLED:"true"};
   assert.equal((await t.call(endpoint,"POST",{...base,sticker_id:"missing"},headers,env)).status,400);
   assert.equal((await t.call(endpoint,"POST",{...base,sticker_id:null},headers,env)).status,400);
-  assert.equal((await t.call(endpoint,"POST",{...base,body:" ",sticker_id:"vita_ok"},headers,env)).status,400);
+  assert.equal((await t.call(endpoint,"POST",{...base,body:" "},headers,env)).status,400);
   assert.equal((await t.call(endpoint,"POST",{...base,sticker_id:"vita_ok"},{},env)).status,401);
   const root=await t.call(endpoint,"POST",{...base,sticker_id:"vita_ok"},headers,env);
   assert.equal(root.status,201);
@@ -244,5 +244,35 @@ test("stickers are opt-in on reads, gated on writes and bound to the same commen
   assert.equal((await t.call(endpoint+"?stickers=1&stickers=1","GET",undefined,{},env)).status,400);
   assert.equal((await t.browser("comments/"+id,"PATCH",{body:"edited"},session,env)).status,200);
   assert.equal(t.sqlite.prepare("SELECT sticker_id FROM comments WHERE id=?").get(id).sticker_id,"vita_ok");
+ }finally{t.sqlite.close();}
+});
+
+test("Accounts allows sticker-only roots and replies without exposing a placeholder to new readers",async()=>{
+ const t=fixture();
+ try{
+  t.sqlite.exec(file("../production/accounts-stickers.sql"));
+  const session=await t.register(),device=await t.link(session);
+  const headers={Authorization:"Bearer "+device.session_token};
+  const env={...t.env,ACCOUNTS_WRITES_OPEN:"true",ACCOUNTS_STICKERS_ENABLED:"true"};
+  const endpoint="apps/first-app/comments";
+  const parent=await t.call(endpoint,"POST",{body:"Parent",parent_id:null,request_id:crypto.randomUUID()},headers,env);
+  assert.equal(parent.status,201);
+  const {id}=await parent.json();
+  const only={body:"",parent_id:null,request_id:crypto.randomUUID(),sticker_id:"vita_ok"};
+  const sticker=await t.call(endpoint,"POST",only,headers,env);
+  assert.equal(sticker.status,201);
+  const stickerId=(await sticker.json()).id;
+  assert.equal((await t.call(endpoint,"POST",only,headers,env)).status,200);
+  assert.equal((await t.call(endpoint,"POST",{...only,body:"[Sticker]"},headers,env)).status,409);
+  let page=await (await t.call(endpoint+"?stickers=1","GET",undefined,{},env)).json();
+  assert.equal(page.items.find(x=>x.id===stickerId).body,"");
+  page=await (await t.call(endpoint,"GET",undefined,{},env)).json();
+  assert.equal(page.items.find(x=>x.id===stickerId).body,"[Sticker]");
+  assert.equal((await t.call(endpoint,"POST",{...only,parent_id:id,request_id:crypto.randomUUID()},headers,env)).status,201);
+  const stickerReplies=await (await t.call("comments/"+id+"/replies?stickers=1","GET",undefined,{},env)).json();
+  assert.ok(stickerReplies.items.some(x=>x.body===""&&x.sticker_id==="vita_ok"));
+  assert.equal((await t.browser("comments/"+stickerId,"PATCH",{body:"Text after sticker"},session,env)).status,200);
+  assert.equal(t.sqlite.prepare("SELECT sticker_only FROM comments WHERE id=?").get(stickerId).sticker_only,0);
+
  }finally{t.sqlite.close();}
 });

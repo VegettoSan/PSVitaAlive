@@ -1180,3 +1180,6 @@ COMM_STICKER_UNAVAILABLE=Stickers are not available yet.
 COMM_STICKER_REMOVE=Remove sticker
 COMM_STICKER_PREV=Prev
 COMM_STICKER_NEXT=Next
+COMM_DRAFT_PREPARE=Prepare your comment
+COMM_DRAFT_WRITE_TEXT=Write text
+COMM_DRAFT_ADD_CONTENT=Write something or add a sticker.

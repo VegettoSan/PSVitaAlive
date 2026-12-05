@@ -158,7 +158,7 @@ inline bool item(Reader& r,bool replies,CommunityComment& c){
         if(!r.string(key,24)||!r.take(':'))return false;
         if(key=="id"){bit=1;if(!r.string(c.id,512)||!routeId(c.id))return false;}
         else if(key=="author"){bit=2;if(!r.string(c.author,320)||c.author.empty())return false;}
-        else if(key=="body"){bit=4;if(!r.string(c.body,2000)||c.body.empty())return false;}
+        else if(key=="body"){bit=4;if(!r.string(c.body,2000))return false;}
         else if(key=="created_at"){bit=8;if(!r.number(c.createdAt))return false;}
         else if(key=="author_rating"){bit=32;if(!r.score(c.rating))return false;}
         else if(key=="sticker_id"){bit=64;if(!r.nil()&&(!r.string(c.stickerId,48)||!community_stickers::validId(c.stickerId)))return false;}
@@ -171,7 +171,7 @@ inline bool item(Reader& r,bool replies,CommunityComment& c){
     }
     safeDisplay(c.author);safeDisplay(c.body);
     for(char& ch:c.author)if(ch=='\n')ch=' ';
-    return (flags&~96u)==(replies?15:31);
+    return (flags&~96u)==(replies?15:31)&&(!c.body.empty()||!c.stickerId.empty());
 }
 }
 inline bool parseCommunityPage(std::string_view input,const std::string& target,bool replies,CommunityPage& out){

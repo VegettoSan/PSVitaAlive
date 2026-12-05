@@ -372,13 +372,13 @@ export async function readComments(request, env, url, mode, rawTarget, withRatin
       WHERE ${parentFilter} AND c.status='visible'
     )` : "";
   const sql = `WITH scope AS (${scope}), page AS (
-      SELECT c.id, c.body, c.created_at, u.display_name${voter}${withStickers ? ", c.sticker_id" : ""}
+      SELECT c.id, c.body, c.created_at, u.display_name${voter}${withStickers ? ", c.sticker_id, c.sticker_only" : ""}
       FROM scope s JOIN comments c ON c.app_id=s.app_id
       JOIN users u ON u.id=c.user_id AND u.status='active'
       WHERE ${parentFilter}
         AND c.status='visible' ${boundary}
       ORDER BY c.created_at ${dir}, c.id ${dir} LIMIT ?
-    )${total} SELECT s.app_id, p.id, p.body, p.created_at, p.display_name, ${count} AS reply_count${score}${withTotal ? ", totals.total_count" : ""}${withStickers ? ", p.sticker_id" : ""}
+    )${total} SELECT s.app_id, p.id, p.body, p.created_at, p.display_name, ${count} AS reply_count${score}${withTotal ? ", totals.total_count" : ""}${withStickers ? ", p.sticker_id, p.sticker_only" : ""}
       FROM scope s LEFT JOIN page p ON 1=1${withTotal ? " CROSS JOIN totals" : ""}
       ORDER BY p.created_at ${dir}, p.id ${dir}`;
   try {
@@ -389,7 +389,7 @@ export async function readComments(request, env, url, mode, rawTarget, withRatin
     const items = rows.slice(0, limit).map(row => ({
       id: row.id,
       author: row.display_name,
-      body: row.body,
+      body: withStickers && row.sticker_only === 1 && row.sticker_id ? "" : row.body,
       created_at: row.created_at,
       ...(!replies && {reply_count: row.reply_count}),
       ...(withStickers && typeof row.sticker_id === "string" && {sticker_id: row.sticker_id}),

@@ -1127,3 +1127,6 @@ COMM_STICKER_UNAVAILABLE=Gli adesivi non sono ancora disponibili.
 COMM_STICKER_REMOVE=Rimuovi adesivo
 COMM_STICKER_PREV=Prima
 COMM_STICKER_NEXT=Dopo
+COMM_DRAFT_PREPARE=Prepara il commento
+COMM_DRAFT_WRITE_TEXT=Scrivi testo
+COMM_DRAFT_ADD_CONTENT=Scrivi qualcosa o aggiungi uno sticker.

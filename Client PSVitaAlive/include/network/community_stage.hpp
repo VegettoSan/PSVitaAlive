@@ -28,6 +28,15 @@ inline bool stageCommentPayload(const std::string& draft,std::string& out,size_t
     payload+="\"}";
     out=std::move(payload);return true;
 }
+// Sticker-only comments use an empty wire body, not visible fallback text.
+inline bool accountCommentPayload(const std::string& draft,bool hasSticker,std::string& out){
+    if(draft.find_first_not_of(" \r\n\t")==std::string::npos){
+        if(!hasSticker)return false;
+        out="{\"body\":\"\"}";
+        return true;
+    }
+    return stageCommentPayload(draft,out,betaCommentMaxCharacters);
+}
 inline void clearStageCode(std::string& code) {
     volatile char* p=code.data();
     for(size_t i=0;i<code.size();++i)p[i]=0;

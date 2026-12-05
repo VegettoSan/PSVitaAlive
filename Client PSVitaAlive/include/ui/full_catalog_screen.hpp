@@ -744,6 +744,7 @@ private:
     void openCommunityAccount(bool fromComments=false);
     void leaveCommunityAccount();
     void composeCommunityComment();
+    void editCommunityDraftText();
     void selectCommunityAccountAction(int choice);
     void drawCommunity();
     void handleCommunityInput(uint32_t pressed);

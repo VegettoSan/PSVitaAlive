@@ -476,7 +476,7 @@ bool CommunityPreview::sendBetaComment(const std::string& draft,const std::strin
  if(!stickerId.empty()&&(!candidate||!stickersEnabled_||!community_stickers::validId(stickerId)))return false;
  std::string payload;
  if(!comment_detail::replyParentId(parent,candidate)||
-     !stageCommentPayload(draft,payload,betaCommentMaxCharacters)){betaMessage_="COMM_BETA_ERROR";return false;}
+     !accountCommentPayload(draft,!stickerId.empty(),payload)){betaMessage_="COMM_BETA_ERROR";return false;}
  unsigned char random[16];
  if(RAND_bytes(random,sizeof(random))!=1){betaMessage_="COMM_BETA_ERROR";return false;}
  random[6]=static_cast<unsigned char>((random[6]&15)|64);

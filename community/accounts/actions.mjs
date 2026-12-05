@@ -168,23 +168,25 @@ async function logout(db,user,sessionCookie=BETA_SESSION_COOKIE){
 }
 async function postComment(request,db,user,app,idPrefix="beta-",validateSticker=null){
  const data=await input(request,["body","parent_id","request_id"],4096,validateSticker?["sticker_id"]:[]);
- const body=cleanBody(data.body);
  const sticker=Object.hasOwn(data,"sticker_id")?data.sticker_id:null;
  const {parent_id:parent,request_id:rid}=data;
  if(typeof rid!=="string"||!MATCH_UUID.test(rid)||
   (parent!==null&&(typeof parent!=="string"||extractId(parent)!==parent)))throw new TypeError("Invalid comment");
+ const stickerOnly=sticker!==null&&typeof data.body==="string"&&data.body.trim()==="";
+ const body=stickerOnly?"[Sticker]":cleanBody(data.body);
  if(Object.hasOwn(data,"sticker_id")&&(typeof sticker!=="string"||!await validateSticker(sticker)))
   throw new TypeError("Invalid sticker");
+ const stickerFields=validateSticker?[sticker,Number(stickerOnly)]:[];
  const id=idPrefix+await digest(user.user_id+"\n"+rid);
- const r=await query(db,`INSERT INTO comments(id,app_id,user_id,body,parent_comment_id${validateSticker?",sticker_id":""})
- SELECT ?,a.id,?,?,?${validateSticker?",?":""} FROM apps a WHERE a.id=? AND a.active=1 AND ${liveSession}
+ const r=await query(db,`INSERT INTO comments(id,app_id,user_id,body,parent_comment_id${validateSticker?",sticker_id,sticker_only":""})
+ SELECT ?,a.id,?,?,?${validateSticker?",?,?":""} FROM apps a WHERE a.id=? AND a.active=1 AND ${liveSession}
  AND (? IS NULL OR EXISTS(SELECT 1 FROM comments p JOIN users pu ON pu.id=p.user_id AND pu.status='active'
  WHERE p.id=? AND p.app_id=a.id AND p.parent_comment_id IS NULL AND p.status='visible'))
- ON CONFLICT(id) DO NOTHING RETURNING id`,id,user.user_id,body,parent,...(validateSticker?[sticker]:[]),app,...sessionArgs(user),parent,parent);
+ ON CONFLICT(id) DO NOTHING RETURNING id`,id,user.user_id,body,parent,...stickerFields,app,...sessionArgs(user),parent,parent);
  if(r.length)return json({id,created:true},201);
  const same=await query(db,`SELECT id FROM comments WHERE id=? AND app_id=? AND user_id=? AND body=?
-  AND parent_comment_id IS ?${validateSticker?" AND sticker_id IS ?":""} AND status='visible' AND ${liveSession}`,
-  id,app,user.user_id,body,parent,...(validateSticker?[sticker]:[]),...sessionArgs(user));
+  AND parent_comment_id IS ?${validateSticker?" AND sticker_id IS ? AND sticker_only = ?":""} AND status='visible' AND ${liveSession}`,
+  id,app,user.user_id,body,parent,...stickerFields,...sessionArgs(user));
  return same.length?json({id,created:false}):conflict();
 }
 async function editComment(request,db,user,id){

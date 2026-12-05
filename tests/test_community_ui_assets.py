@@ -130,10 +130,19 @@ assert "community_.sendBetaComment(communityCommentDraft_,communityReplyRoot_,co
 assert "queueProtected_||queueVisible_||installProgressActive_||community_.busy()" in draft_action
 assert "previewCommunityDraft(std::move(result))" in keyboard_result and "sendBetaComment" not in keyboard_result
 assert "if(choice==1){clearCommunityDraft();return;}" in draft_action
-assert "else if(choice==0){composeCommunityComment();return;}" in draft_action
+assert "else if(choice==0){editCommunityDraftText();return;}" in draft_action
 assert "communityDraftConfirmExit_=!communityDraftConfirmExit_" in draft_input
 assert "SCE_CTRL_START" not in draft_input
 assert "COMM_DRAFT_UNSENT" in screen and "COMM_DRAFT_DISCARD" in screen
+compose = src.split("void FullCatalogScreen::composeCommunityComment(){",1)[1].split(
+    "void FullCatalogScreen::editCommunityDraftText(){",1)[0]
+edit_draft = src.split("void FullCatalogScreen::editCommunityDraftText(){",1)[1].split(
+    "void FullCatalogScreen::selectCommunityAccountAction",1)[0]
+assert "previewCommunityDraft(communityCommentDraft_);" in compose and "keyboard_.open" not in compose
+assert "keyboard_.open(communityCommentDraft_" in edit_draft
+assert 'communityCommentDraft_.empty()&&communityDraftSticker_.empty()' in draft_input
+assert '"COMM_DRAFT_ADD_CONTENT"' in screen and '"COMM_DRAFT_WRITE_TEXT"' in screen
+
 print("Vita draft preview isolates Send from keyboard acceptance and confirms discard")
 print("Vita comment posting keeps rendered cards until the new page is ready")
 

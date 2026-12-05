@@ -1127,3 +1127,6 @@ COMM_STICKER_UNAVAILABLE=Sticker sind noch nicht verfügbar.
 COMM_STICKER_REMOVE=Sticker entfernen
 COMM_STICKER_PREV=Zurück
 COMM_STICKER_NEXT=Weiter
+COMM_DRAFT_PREPARE=Kommentar vorbereiten
+COMM_DRAFT_WRITE_TEXT=Text schreiben
+COMM_DRAFT_ADD_CONTENT=Schreibe etwas oder füge einen Sticker hinzu.

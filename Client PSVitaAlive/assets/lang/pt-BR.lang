@@ -1127,3 +1127,6 @@ COMM_STICKER_UNAVAILABLE=As figurinhas ainda não estão disponíveis.
 COMM_STICKER_REMOVE=Remover figurinha
 COMM_STICKER_PREV=Anterior
 COMM_STICKER_NEXT=Próximo
+COMM_DRAFT_PREPARE=Prepare seu comentário
+COMM_DRAFT_WRITE_TEXT=Escrever texto
+COMM_DRAFT_ADD_CONTENT=Escreva algo ou adicione um sticker.

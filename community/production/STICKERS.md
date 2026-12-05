@@ -1,6 +1,6 @@
 # Community stickers: staged rollout
 
-The Vita selector is for comments and direct replies only. One sticker can be selected, replaced or removed in the local draft. A submission still requires text. The request contains only the existing text/parent/request ID fields and optional `sticker_id`. The image URL is never accepted from a commenter. Existing web and Vita clients keep a text-only response; only new clients opt in with `?stickers=1`, optionally combined with existing pagination parameters.
+The Vita selector is for comments and direct replies only. One sticker can be selected, replaced or removed in the local draft. A submission requires text, one approved sticker, or both. The composer opens before the keyboard. Sticker-only submissions send an empty body; legacy readers receive a neutral placeholder while opted-in clients render the sticker alone. The request contains only the existing text/parent/request ID fields and optional `sticker_id`. The image URL is never accepted from a commenter. Existing web and Vita clients keep a text-only response; only new clients opt in with `?stickers=1`, optionally combined with existing pagination parameters.
 
 ## Artwork and manifest
 

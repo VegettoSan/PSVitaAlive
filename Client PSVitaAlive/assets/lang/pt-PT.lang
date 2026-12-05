@@ -1127,3 +1127,6 @@ COMM_STICKER_UNAVAILABLE=Os autocolantes ainda não estão disponíveis.
 COMM_STICKER_REMOVE=Remover autocolante
 COMM_STICKER_PREV=Anterior
 COMM_STICKER_NEXT=Seguinte
+COMM_DRAFT_PREPARE=Prepara o teu comentário
+COMM_DRAFT_WRITE_TEXT=Escrever texto
+COMM_DRAFT_ADD_CONTENT=Escreve algo ou adiciona um sticker.
