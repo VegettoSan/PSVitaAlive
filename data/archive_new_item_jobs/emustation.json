@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/emustation/3839c16588cee444f4e0d36ba46044fc49f568949bbb42bc8017c65ce3816279.png": "shot_01.png"
   },
   "attempted": [
-    "emustation v0.9.0-preview.vpk"
+    "emustation v0.9.0-preview.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-05T10:43:46+00:00",
