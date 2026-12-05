@@ -118,3 +118,14 @@ assert cancel_grid < ui.index("if (handleChromeNavigation(pressed, nav, direct))
 assert "const float targetCat = catalogScrollTarget();" in ui
 assert '"FILTER_ORDER_DEFAULT",CatalogOrder::Default' not in ui
 print("Catalog filter cancellation and animated grid wiring validated")
+
+# Community rankings are ordering only: preserve apps without data and never
+# build a separate copy just to rank. The existing shared summary is reused.
+assert "itemMatchesCatalogOrder" not in ui
+assert "writeCommunityCatalogKey(state_.catalog,item.id,scopedKey)" in ui
+assert "catalogRankCompare(order,left,right,summaryV2)" in ui
+assert "findCatalogRankRow(community_.catalogRanking(),key)" in ui
+assert "if(stats&&stats->comments>0)" in ui and "std::to_string(stats->comments)" in ui
+assert "catalogRankOrderAvailable(pendingCatalogOrder_" in ui
+for label in ("FILTER_ORDER_RATED_ASC", "FILTER_ORDER_DOWNLOADS_ASC", "FILTER_ORDER_COMMENTS", "FILTER_ORDER_COMMENTS_ASC"):
+    assert ui.count('"'+label+'"') == 4

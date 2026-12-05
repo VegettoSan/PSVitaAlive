@@ -1142,3 +1142,9 @@ COMM_STICKER_CHOOSE=Escolha uma figurinha
 COMM_COMMENT_CHECKING=Envio não confirmado. Verificando comentários…
 COMM_COMMENT_CHECKED=Envio não confirmado. Comentários atualizados.
 COMM_COMMENT_NOT_CONFIRMED=Não foi possível confirmar o envio.
+
+# Community catalog ordering
+FILTER_ORDER_RATED_ASC=Menos bem avaliados
+FILTER_ORDER_DOWNLOADS_ASC=Menos baixados
+FILTER_ORDER_COMMENTS=Mais comentados
+FILTER_ORDER_COMMENTS_ASC=Menos comentados

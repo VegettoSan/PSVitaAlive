@@ -28,8 +28,8 @@ int main(){
  assert(!parseCatalogRankings("PSVA-RANKINGS-1\nabc\t450\t0\t1\n",rankings));
  assert(rankings.size()==2);
  assert(!parseCatalogRankings("PSVA-RANKINGS-1\nabc\t450\t1\t0\nabc\t400\t2\t0\n",rankings));
- assert(ui::catalogRankCompare(ui::CatalogOrder::Rated,rankingRow(rankings,"abc"),rankingRow(rankings,"other"))>0);
- assert(ui::catalogRankCompare(ui::CatalogOrder::Downloads,rankingRow(rankings,"abc"),rankingRow(rankings,"other"))<0);
+ assert(ui::catalogRankCompare(ui::CatalogOrder::Rated,findCatalogRankRow(rankings,"abc"),findCatalogRankRow(rankings,"other"),false)>0);
+ assert(ui::catalogRankCompare(ui::CatalogOrder::Downloads,findCatalogRankRow(rankings,"abc"),findCatalogRankRow(rankings,"other"),false)<0);
  {
   CatalogRankings aggregate;
   bool v2=false;
@@ -50,13 +50,29 @@ int main(){
   assert(!parseCommunityStats(receipt,"psvita.game",accepted));
  }
  using ui::CatalogOrder;
- assert(ui::catalogRankIncludes(CatalogOrder::Rated,{450,1,0}));
- assert(!ui::catalogRankIncludes(CatalogOrder::Rated,{0,0,8}));
- assert(ui::catalogRankIncludes(CatalogOrder::Downloads,{0,0,8}));
- assert(!ui::catalogRankIncludes(CatalogOrder::Downloads,{450,1,0}));
- assert(!ui::catalogRankIncludes(CatalogOrder::Rated,rankingRow(rankings,"missing")));
- assert(ui::catalogRankIncludes(CatalogOrder::Default,{}));
- assert(ui::catalogRankIncludes(CatalogOrder::ZA,{}));
+ const CatalogRankRow unrated{0,0,9,7},zeroCounts{410,3,0,0},popular{490,5,12,20},equalMoreVotes{490,9,12,20};
+ assert(ui::catalogRankCompare(CatalogOrder::RatedAsc,&zeroCounts,&popular,true)>0);
+ assert(ui::catalogRankCompare(CatalogOrder::RatedAsc,&zeroCounts,&unrated,true)>0);
+ for(const auto order:{CatalogOrder::Rated,CatalogOrder::RatedAsc})
+  assert(ui::catalogRankCompare(order,&equalMoreVotes,&popular,true)>0);
+ for(const auto order:{CatalogOrder::Rated,CatalogOrder::RatedAsc,CatalogOrder::Downloads,CatalogOrder::DownloadsAsc,CatalogOrder::Comments,CatalogOrder::CommentsAsc}){
+  assert(ui::catalogRankCompare(order,&popular,nullptr,true)>0);
+  assert(ui::catalogRankCompare(order,nullptr,&popular,true)<0);
+ }
+ assert(ui::catalogRankCompare(CatalogOrder::DownloadsAsc,&zeroCounts,&popular,true)>0);
+ assert(ui::catalogRankCompare(CatalogOrder::DownloadsAsc,&zeroCounts,&popular,false)<0);
+ assert(ui::catalogRankCompare(CatalogOrder::CommentsAsc,&zeroCounts,&popular,true)>0);
+ assert(ui::catalogRankCompare(CatalogOrder::Comments,&popular,&unrated,true)>0);
+ assert(ui::catalogRankCompare(CatalogOrder::Comments,&popular,&unrated,false)==0);
+ assert(!ui::catalogRankOrderAvailable(CatalogOrder::Comments,false,true,true));
+ assert(!ui::catalogRankOrderAvailable(CatalogOrder::Comments,true,false,true));
+ assert(!ui::catalogRankOrderAvailable(CatalogOrder::DownloadsAsc,true,false,false));
+ assert(ui::catalogRankOrderAvailable(CatalogOrder::DownloadsAsc,true,false,true));
+ assert(ui::catalogRankOrderAvailable(CatalogOrder::Comments,true,true,false));
+ std::string orderKey;
+ assert(ui::writeCommunityCatalogKey(ui::CatalogType::VitaGames,"same-id",orderKey)&&orderKey=="psvita.same-id");
+ assert(ui::writeCommunityCatalogKey(ui::CatalogType::Homebrew,"same-id",orderKey)&&orderKey=="same-id");
+ assert(!ui::writeCommunityCatalogKey(ui::CatalogType::PspGames,"bad/id",orderKey));
  assert(ui::toggleCatalogOrder(CatalogOrder::Rated,CatalogOrder::Rated,CatalogOrder::Default)==CatalogOrder::Default);
  assert(ui::toggleCatalogOrder(CatalogOrder::Rated,CatalogOrder::AZ,CatalogOrder::Rated)==CatalogOrder::Default);
  assert(ui::toggleCatalogOrder(CatalogOrder::Downloads,CatalogOrder::Rated,CatalogOrder::Default)==CatalogOrder::Downloads);

@@ -42,7 +42,10 @@ inline bool parseCatalogRankings(std::string_view body,CatalogRankings& out,bool
  }
  out=std::move(parsed);if(summary)*summary=isV2;return true;
 }
+inline const CatalogRankRow* findCatalogRankRow(const CatalogRankings& data,std::string_view id){
+ const auto it=data.find(id);return it==data.end()?nullptr:&it->second;
+}
 inline CatalogRankRow rankingRow(const CatalogRankings& data,std::string_view id){
- const auto it=data.find(id);return it!=data.end()?it->second:CatalogRankRow{};
+ const auto* row=findCatalogRankRow(data,id);return row?*row:CatalogRankRow{};
 }
 }

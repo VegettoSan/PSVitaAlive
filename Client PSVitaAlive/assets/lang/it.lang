@@ -1142,3 +1142,9 @@ COMM_STICKER_CHOOSE=Scegli un adesivo
 COMM_COMMENT_CHECKING=Invio non confermato. Controllo dei commenti…
 COMM_COMMENT_CHECKED=Invio non confermato. Commenti aggiornati.
 COMM_COMMENT_NOT_CONFIRMED=Impossibile confermare l’invio.
+
+# Community catalog ordering
+FILTER_ORDER_RATED_ASC=Meno votati
+FILTER_ORDER_DOWNLOADS_ASC=Meno scaricati
+FILTER_ORDER_COMMENTS=Più commentati
+FILTER_ORDER_COMMENTS_ASC=Meno commentati

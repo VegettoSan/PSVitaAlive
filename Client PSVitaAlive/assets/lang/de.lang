@@ -1142,3 +1142,9 @@ COMM_STICKER_CHOOSE=Sticker auswählen
 COMM_COMMENT_CHECKING=Senden nicht bestätigt. Kommentare werden geprüft…
 COMM_COMMENT_CHECKED=Senden nicht bestätigt. Kommentare aktualisiert.
 COMM_COMMENT_NOT_CONFIRMED=Senden nicht bestätigt.
+
+# Community catalog ordering
+FILTER_ORDER_RATED_ASC=Am niedrigsten bewertet
+FILTER_ORDER_DOWNLOADS_ASC=Am wenigsten heruntergeladen
+FILTER_ORDER_COMMENTS=Meiste Kommentare
+FILTER_ORDER_COMMENTS_ASC=Wenigste Kommentare

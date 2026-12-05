@@ -4296,7 +4296,7 @@ void FullCatalogScreen::rebuildFilteredItems() {
     installFilterScanNext_ = 0;
     // Never perform a synchronous whole-catalog filesystem probe on filter input.
     if (isInstallStateFilter()) return;
-    if (searchQuery_.empty() && filterMode_ == ContentFilter::All && !isRankOrder(catalogOrder_)) {
+    if (searchQuery_.empty() && filterMode_ == ContentFilter::All) {
         // No extra catalog copy; keep the existing RAM behavior unchanged.
         return;
     }
@@ -4308,13 +4308,7 @@ void FullCatalogScreen::rebuildFilteredItems() {
     }
 }
 
-bool FullCatalogScreen::itemMatchesCatalogOrder(const CatalogItem& item) const {
-    return !isRankOrder(catalogOrder_) ||
-        catalogRankIncludes(catalogOrder_, rankingRow(community_.catalogRanking(), item.id));
-}
-
 bool FullCatalogScreen::itemMatchesCurrentFilter(const CatalogItem& item) {
-    if (!itemMatchesCatalogOrder(item)) return false;
     switch (filterMode_) {
         case ContentFilter::All: return true;
         case ContentFilter::Installed: {
@@ -4358,11 +4352,6 @@ void FullCatalogScreen::advanceInstallFilterScan() {
     unsigned examined = 0;
     while (installFilterScanNext_ < allItems_.size() && examined < 64) {
         const CatalogItem& item = allItems_[installFilterScanNext_];
-        if (!itemMatchesCatalogOrder(item)) {
-            ++installFilterScanNext_;
-            ++examined;
-            continue;
-        }
         const LocalInstallInfo probe = queryLocalInstall(item);
         if (probe.state == LocalInstallState::Unknown && !item.titleId.empty())
             break;
@@ -4420,9 +4409,19 @@ void FullCatalogScreen::sortCatalogOrder(){
     if(catalogOrder_==CatalogOrder::Default){sortItemsByDate(allItems_);return;}
     const auto order=catalogOrder_;
     const auto& ranks=community_.catalogRanking();
+    const bool summaryV2=community_.hasCatalogSummary();
+    // One reusable key buffer, not a heap allocation per comparator call.
+    std::string scopedKey;
+    if(isRankOrder(order))scopedKey.reserve(128);
+    const auto rankFor=[&](const CatalogItem& item)->const CatalogRankRow*{
+        return writeCommunityCatalogKey(state_.catalog,item.id,scopedKey)?
+            findCatalogRankRow(ranks,scopedKey):nullptr;
+    };
     std::sort(allItems_.begin(),allItems_.end(),[&](const CatalogItem& a,const CatalogItem& b){
         if(isRankOrder(order)){
-            const int rank=catalogRankCompare(order,rankingRow(ranks,a.id),rankingRow(ranks,b.id));
+            const auto* left=rankFor(a);
+            const auto* right=rankFor(b);
+            const int rank=catalogRankCompare(order,left,right,summaryV2);
             if(rank)return rank>0;
         }
         const int name=catalogNameCompare(a.name,b.name);
@@ -4437,10 +4436,14 @@ void FullCatalogScreen::chooseCatalogOrder(CatalogOrder order){
     order=toggleCatalogOrder(order,catalogOrder_,pendingCatalogOrder_);
     pendingCatalogOrder_=CatalogOrder::Default;catalogRankingRequested_=false;
     if(isRankOrder(order)){
-        if(state_.catalog!=CatalogType::Homebrew||!CommunityPreview::accountBetaAvailable())return;
+        if(!CommunityPreview::accountBetaAvailable())return;
         if(!community_.catalogRankingAvailable()){
             pendingCatalogOrder_=order;
             showToast(::psvitaalive::L("FILTER_ORDER_LOADING"),1800);
+            return;
+        }
+        if(!catalogRankOrderAvailable(order,true,community_.hasCatalogSummary(),state_.catalog==CatalogType::Homebrew)){
+            showToast(::psvitaalive::L("FILTER_ORDER_UNAVAILABLE"),2600);
             return;
         }
     }
@@ -4484,7 +4487,11 @@ const FullCatalogScreen::FilterOption* FullCatalogScreen::filterOptionsForCatalo
         {ContentFilter::Order, "", "FILTER_ORDER_ZA",CatalogOrder::ZA},
 #ifdef PSVA_COMMUNITY_RELEASE_CANDIDATE
         {ContentFilter::Order, "", "FILTER_ORDER_RATED",CatalogOrder::Rated},
+        {ContentFilter::Order, "", "FILTER_ORDER_RATED_ASC",CatalogOrder::RatedAsc},
         {ContentFilter::Order, "", "FILTER_ORDER_DOWNLOADS",CatalogOrder::Downloads},
+        {ContentFilter::Order, "", "FILTER_ORDER_DOWNLOADS_ASC",CatalogOrder::DownloadsAsc},
+        {ContentFilter::Order, "", "FILTER_ORDER_COMMENTS",CatalogOrder::Comments},
+        {ContentFilter::Order, "", "FILTER_ORDER_COMMENTS_ASC",CatalogOrder::CommentsAsc},
 #endif
         {ContentFilter::Heading, "", "FILTERS_STATUS_HEADING"},
         {ContentFilter::Installed, "", "FILTERS_INSTALLED"},
@@ -4508,6 +4515,14 @@ const FullCatalogScreen::FilterOption* FullCatalogScreen::filterOptionsForCatalo
         {ContentFilter::Heading, "", "FILTER_ORDER_HEADING"},
         {ContentFilter::Order, "", "FILTER_ORDER_AZ",CatalogOrder::AZ},
         {ContentFilter::Order, "", "FILTER_ORDER_ZA",CatalogOrder::ZA},
+#ifdef PSVA_COMMUNITY_RELEASE_CANDIDATE
+        {ContentFilter::Order, "", "FILTER_ORDER_RATED",CatalogOrder::Rated},
+        {ContentFilter::Order, "", "FILTER_ORDER_RATED_ASC",CatalogOrder::RatedAsc},
+        {ContentFilter::Order, "", "FILTER_ORDER_DOWNLOADS",CatalogOrder::Downloads},
+        {ContentFilter::Order, "", "FILTER_ORDER_DOWNLOADS_ASC",CatalogOrder::DownloadsAsc},
+        {ContentFilter::Order, "", "FILTER_ORDER_COMMENTS",CatalogOrder::Comments},
+        {ContentFilter::Order, "", "FILTER_ORDER_COMMENTS_ASC",CatalogOrder::CommentsAsc},
+#endif
         {ContentFilter::Heading, "", "FILTERS_STATUS_HEADING"},
         {ContentFilter::Installed, "", "FILTERS_INSTALLED"},
         {ContentFilter::Heading, "", "FILTERS_FILES_HEADING"},
@@ -4535,6 +4550,14 @@ const FullCatalogScreen::FilterOption* FullCatalogScreen::filterOptionsForCatalo
         {ContentFilter::Heading, "", "FILTER_ORDER_HEADING"},
         {ContentFilter::Order, "", "FILTER_ORDER_AZ",CatalogOrder::AZ},
         {ContentFilter::Order, "", "FILTER_ORDER_ZA",CatalogOrder::ZA},
+#ifdef PSVA_COMMUNITY_RELEASE_CANDIDATE
+        {ContentFilter::Order, "", "FILTER_ORDER_RATED",CatalogOrder::Rated},
+        {ContentFilter::Order, "", "FILTER_ORDER_RATED_ASC",CatalogOrder::RatedAsc},
+        {ContentFilter::Order, "", "FILTER_ORDER_DOWNLOADS",CatalogOrder::Downloads},
+        {ContentFilter::Order, "", "FILTER_ORDER_DOWNLOADS_ASC",CatalogOrder::DownloadsAsc},
+        {ContentFilter::Order, "", "FILTER_ORDER_COMMENTS",CatalogOrder::Comments},
+        {ContentFilter::Order, "", "FILTER_ORDER_COMMENTS_ASC",CatalogOrder::CommentsAsc},
+#endif
         {ContentFilter::Heading, "", "FILTERS_STATUS_HEADING"},
         {ContentFilter::Installed, "", "FILTERS_INSTALLED"},
         {ContentFilter::Heading, "", "FILTERS_FILES_HEADING"},
@@ -4561,6 +4584,14 @@ const FullCatalogScreen::FilterOption* FullCatalogScreen::filterOptionsForCatalo
         {ContentFilter::Heading, "", "FILTER_ORDER_HEADING"},
         {ContentFilter::Order, "", "FILTER_ORDER_AZ",CatalogOrder::AZ},
         {ContentFilter::Order, "", "FILTER_ORDER_ZA",CatalogOrder::ZA},
+#ifdef PSVA_COMMUNITY_RELEASE_CANDIDATE
+        {ContentFilter::Order, "", "FILTER_ORDER_RATED",CatalogOrder::Rated},
+        {ContentFilter::Order, "", "FILTER_ORDER_RATED_ASC",CatalogOrder::RatedAsc},
+        {ContentFilter::Order, "", "FILTER_ORDER_DOWNLOADS",CatalogOrder::Downloads},
+        {ContentFilter::Order, "", "FILTER_ORDER_DOWNLOADS_ASC",CatalogOrder::DownloadsAsc},
+        {ContentFilter::Order, "", "FILTER_ORDER_COMMENTS",CatalogOrder::Comments},
+        {ContentFilter::Order, "", "FILTER_ORDER_COMMENTS_ASC",CatalogOrder::CommentsAsc},
+#endif
         {ContentFilter::Heading, "", "FILTERS_STATUS_HEADING"},
         {ContentFilter::Installed, "", "FILTERS_INSTALLED"},
         {ContentFilter::Heading, "", "FILTERS_GENRES_HEADING"},
@@ -10061,9 +10092,11 @@ void FullCatalogScreen::drawCatalogCard(const CatalogItem&it,int idx,int x,int y
     const float versionScale = compact?.66f:.72f;
     if(!version.empty())
         ::psvitaalive::ui::uiDrawText(&font_,metaX,metaY,DIM,versionScale,version.c_str());
-    if(state_.catalog==CatalogType::Homebrew&&skin::ready()){
-        const auto facts=community_.catalogFactsFor(it.id);
-        if(facts.average>0||facts.downloads>0){
+    if((state_.catalog==CatalogType::Homebrew||community_.hasCatalogSummary())&&skin::ready()){
+        const auto key=communityCatalogKey(state_.catalog,it.id);
+        const auto facts=community_.catalogFactsFor(key);
+        const auto* stats=community_.hasCatalogSummary()?findCatalogRankRow(community_.catalogRanking(),key):nullptr;
+        if(facts.average>0||facts.downloads>0||(stats&&stats->comments>0)){
             int left=metaX;
             if(!version.empty())left+=::psvitaalive::ui::uiTextWidth(&font_,versionScale,version.c_str())+8;
             const int sizeWidth=sizeDisplay.empty()?0:
@@ -10092,6 +10125,8 @@ void FullCatalogScreen::drawCatalogCard(const CatalogItem&it,int idx,int x,int y
                 mark(skin::controls_atlas::icon_community_star,skin::Atlas::Controls,RGBA8(0xFF,0xB0,0x20,255),communityAverage(facts.average));
             if(facts.downloads>0)
                 mark(skin::icons_atlas::icon_download,skin::Atlas::Icons,ACCENT,std::to_string(facts.downloads));
+            if(stats&&stats->comments>0)
+                mark(skin::controls_atlas::icon_community_comment,skin::Atlas::Controls,ACCENT,std::to_string(stats->comments));
         }
     }
     {
@@ -11440,13 +11475,14 @@ void FullCatalogScreen::tickCommunity(){
     const bool anonymousRatings=communityVisible_&&communityRatings_&&
         !(communityBetaMode_&&community_.betaLinked());
     community_.tick(id,allowed,true,receiptAllowed||queuedReceiptAllowed,snapshotAllowed,canReadQueue,anonymousRatings);
-    if(rankingWanted&&!snapshotAllowed&&
-       (state_.catalog!=CatalogType::Homebrew||state_.mode!=UiMode::FULL_CATALOG)){
+    if(rankingWanted&&!snapshotAllowed&&state_.mode!=UiMode::FULL_CATALOG){
         pendingCatalogOrder_=CatalogOrder::Default;catalogRankingRequested_=false;
     }
     if(snapshotIdle){
         if(rankingWanted&&community_.catalogRankingAvailable()){
-            applyCatalogOrder(pendingCatalogOrder_);
+            if(catalogRankOrderAvailable(pendingCatalogOrder_,true,community_.hasCatalogSummary(),state_.catalog==CatalogType::Homebrew))
+                applyCatalogOrder(pendingCatalogOrder_);
+            else showToast(::psvitaalive::L("FILTER_ORDER_UNAVAILABLE"),2600);
             pendingCatalogOrder_=CatalogOrder::Default;catalogRankingRequested_=false;
         }else if(rankingWanted&&catalogRankingRequested_&&community_.catalogRankingFailed()){
             pendingCatalogOrder_=CatalogOrder::Default;catalogRankingRequested_=false;

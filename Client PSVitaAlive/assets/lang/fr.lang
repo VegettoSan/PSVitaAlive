@@ -1142,3 +1142,9 @@ COMM_STICKER_CHOOSE=Choisir un sticker
 COMM_COMMENT_CHECKING=Envoi non confirmé. Vérification des commentaires…
 COMM_COMMENT_CHECKED=Envoi non confirmé. Commentaires actualisés.
 COMM_COMMENT_NOT_CONFIRMED=Impossible de confirmer l’envoi.
+
+# Community catalog ordering
+FILTER_ORDER_RATED_ASC=Les moins bien notés
+FILTER_ORDER_DOWNLOADS_ASC=Les moins téléchargés
+FILTER_ORDER_COMMENTS=Les plus commentés
+FILTER_ORDER_COMMENTS_ASC=Les moins commentés

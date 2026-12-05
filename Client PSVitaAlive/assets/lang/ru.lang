@@ -1142,3 +1142,9 @@ COMM_STICKER_CHOOSE=Выберите стикер
 COMM_COMMENT_CHECKING=Отправка не подтверждена. Проверяем комментарии…
 COMM_COMMENT_CHECKED=Отправка не подтверждена. Комментарии обновлены.
 COMM_COMMENT_NOT_CONFIRMED=Не удалось подтвердить отправку.
+
+# Community catalog ordering
+FILTER_ORDER_RATED_ASC=С низкой оценкой
+FILTER_ORDER_DOWNLOADS_ASC=Меньше загрузок
+FILTER_ORDER_COMMENTS=Больше комментариев
+FILTER_ORDER_COMMENTS_ASC=Меньше комментариев
