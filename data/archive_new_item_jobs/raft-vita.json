@@ -1,0 +1,56 @@
+{
+  "app_id": "raft-vita",
+  "identifier": "psvitaalive-raft-vita",
+  "source_url": "https://github.com/BurAndBY/raft_vita/releases/download/v4/raft_v4_quickfix.vpk",
+  "files": {
+    "raft-vita v4.vpk": {
+      "size": 46309882,
+      "md5": "8cb28f0ae3a095f6f24779a9207ee0e4",
+      "sha256": "1362583ef20633747b97bc1489202510e8c38369568b3fef278f783e95f95926"
+    },
+    "icon0.png": {
+      "size": 6537,
+      "md5": "48dd42d7a6446def4347f004ed0d3996",
+      "sha256": "e9b8eea35af9412c6cde5787973051c748fb321cf23f4d5cb4cec1cca66c4d07"
+    },
+    "shot_01.png": {
+      "size": 156223,
+      "md5": "5429b56e89335536ea632a8304df72c0",
+      "sha256": "a18e9c7eef7a1dcfb0eb7b1b566bffb4f52a7877278586243f6fc12753cf041c"
+    },
+    "shot_02.png": {
+      "size": 74342,
+      "md5": "a90c993b78219c0f77f4e45bac4be356",
+      "sha256": "8950dbb50c9906e007b82445cea503499430600ab6b5b46885347fc29bf7f619"
+    },
+    "SOURCES.txt": {
+      "size": 786,
+      "md5": "aaf338fa556f5a0824fbf6e38adf308b",
+      "sha256": "85e654b26806602db65ccce80ea61e956760d8f283a2bcf91304a0a577aff313"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/raft-vita/e9b8eea35af9412c6cde5787973051c748fb321cf23f4d5cb4cec1cca66c4d07.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/raft-vita/a18e9c7eef7a1dcfb0eb7b1b566bffb4f52a7877278586243f6fc12753cf041c.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/raft-vita/8950dbb50c9906e007b82445cea503499430600ab6b5b46885347fc29bf7f619.png": "shot_02.png"
+  },
+  "attempted": [
+    "raft-vita v4.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-05T00:19:43+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "RAFT12345",
+    "name": "raft",
+    "search_title": "raft",
+    "version": "4",
+    "repo": "BurAndBY/raft_vita",
+    "tag": "v4",
+    "asset": "raft_v4_quickfix.vpk",
+    "url": "https://github.com/BurAndBY/raft_vita/releases/download/v4/raft_v4_quickfix.vpk",
+    "size": 46309882,
+    "sha256": "1362583ef20633747b97bc1489202510e8c38369568b3fef278f783e95f95926",
+    "creator": "BurAndBY"
+  }
+}
