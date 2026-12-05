@@ -38,7 +38,8 @@
     "raft-vita v4.vpk",
     "icon0.png",
     "shot_01.png",
-    "shot_02.png"
+    "shot_02.png",
+    "SOURCES.txt"
   ],
   "status": "CREATING",
   "created_at": "2026-12-05T00:19:43+00:00",
