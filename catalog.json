@@ -41,6 +41,46 @@
     ]
   },
   {
+    "id": "brewstorevita",
+    "tid": "BREWSVITA",
+    "n": "BrewStore",
+    "d": "A homebrew store front-end for the PlayStation Vita that browses the Brewology catalog directly on the console.",
+    "ld": "A homebrew store front-end for the PlayStation Vita that browses the Brewology catalog directly on the console.",
+    "aids": [
+      "theherogac"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "homebrew-store"
+    ],
+    "req": "- no data",
+    "st": "Archive",
+    "v": "1.04",
+    "vd": "2026-12-05",
+    "sz": 5678683,
+    "ic": "https://archive.org/download/psvitaalive-brewstorevita/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-brewstorevita/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1478153895",
+    "su": "https://github.com/theheroGAC/BrewStoreVita",
+    "rp": "https://github.com/theheroGAC/BrewStoreVita/releases/tag/1.02",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/theheroGAC/BrewStoreVita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/theheroGAC/BrewStoreVita/releases/download/1.04/BrewStoreVita.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "cutscene",
     "tid": "REEL00001",
     "n": "Cutscene",
@@ -897,46 +937,6 @@
       "https://raw.githubusercontent.com/originalflava/vitaflux/main/docs/2026-12-04-020101.png"
     ],
     "rp": "https://github.com/originalflava/vitaflux/releases/tag/v0.0.2"
-  },
-  {
-    "id": "brewstorevita",
-    "tid": "BREWSVITA",
-    "n": "BrewStore",
-    "d": "A homebrew store front-end for the PlayStation Vita that browses the Brewology catalog directly on the console.",
-    "ld": "A homebrew store front-end for the PlayStation Vita that browses the Brewology catalog directly on the console.",
-    "aids": [
-      "theherogac"
-    ],
-    "cid": "utilities",
-    "sids": [
-      "homebrew-store"
-    ],
-    "req": "- no data",
-    "st": "Archive",
-    "v": "1.03",
-    "vd": "2026-12-03",
-    "sz": 3813368,
-    "ic": "https://archive.org/download/psvitaalive-brewstorevita/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-brewstorevita/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1478153895",
-    "su": "https://github.com/theheroGAC/BrewStoreVita",
-    "rp": "https://github.com/theheroGAC/BrewStoreVita/releases/tag/1.02",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/theheroGAC/BrewStoreVita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-brewstorevita/brewstorevita%20v1.03.vpk",
-        "rec": true
-      }
-    ]
   },
   {
     "id": "pes-2010-ios-vita",
