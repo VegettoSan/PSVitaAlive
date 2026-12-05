@@ -23,11 +23,18 @@ Path(os.environ["CONFIG"]).write_text(json.dumps(data))
 PY
 }
 healthy() {
- curl -fsS --connect-timeout 5 --max-time 12 "$host/v1/accounts/health" |
+ curl -4 -fsS --connect-timeout 7 --max-time 14 "$host/v1/accounts/health" |
    jq -e '.service=="PSVitaAlive Accounts" and .protocol==1' >/dev/null
 }
 wait_health() {
- for i in $(seq 1 24); do if healthy 2>/dev/null; then return; fi; sleep 5; done
+ for i in $(seq 1 30); do
+  if healthy 2>"$work/health.err"; then echo "Accounts public health reachable."; return; fi
+  if ((i % 5 == 1)); then
+    printf "Public health attempt %s: " "$i"
+    curl -4 -sS -o /dev/null --connect-timeout 6 --max-time 8 -w "HTTP %{http_code}\n" "$host/v1/accounts/health" || true
+  fi
+  sleep 5
+ done
  echo 'Accounts health check did not become ready' >&2; return 1
 }
 mode closed
@@ -47,7 +54,8 @@ d1 --json --command="SELECT (SELECT COUNT(*) FROM apps WHERE active=1) AS total,
 jq -e '.[0].results[0] | .total >= 1000 and .total==.covered' "$work/count.json" >/dev/null
 d1 --json --command="PRAGMA foreign_key_check" > "$work/fk.json"
 jq -e '.[0].results|length==0' "$work/fk.json" >/dev/null
-if ! healthy 2>/dev/null; then
+w secret list --format=json --config "$config" > "$work/existing-secrets.json" || printf "[]" > "$work/existing-secrets.json"
+if ! jq -e 'any(.[]; .name=="ACCOUNTS_PASSKEY_PEPPER")' "$work/existing-secrets.json" >/dev/null; then
  w deploy --config "$config"
  if ! w secret list --format=json --config "$config" > "$work/secrets.json"; then
    echo 'Could not inspect secret names; no credential was rotated' >&2; exit 1
@@ -57,8 +65,8 @@ if ! healthy 2>/dev/null; then
  fi
  mode read
  w deploy --config "$config"
- wait_health
 fi
+wait_health
 sample=$(jq -r 'map(select(.id=="dragon-ball-tap-battle"))[0].id // empty' "$work/catalog.json")
 [[ "$sample" == dragon-ball-tap-battle ]]
 endpoint="$host/v1/accounts/apps/$sample"
