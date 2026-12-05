@@ -8,7 +8,7 @@ import {script} from "../production/accounts-panel.mjs";
 
 const pepper="c".repeat(64),file=path=>readFileSync(new URL(path,import.meta.url),"utf8");
 const cfg=JSON.parse(file("../production/wrangler.accounts.json.example"));
-function fixture(){
+function fixture(rankingCache){
  const sqlite=new DatabaseSync(":memory:");
  sqlite.exec("PRAGMA foreign_keys=ON");
  for(const f of ["../migrations/0001_initial.sql","../migrations/0002_comment_replies.sql","../production/accounts-schema.sql"])sqlite.exec(file(f));
@@ -36,7 +36,7 @@ function fixture(){
    return {verified:o.response.challenge===o.expectedChallenge,registrationInfo:{credential:{id:o.response.id,publicKey:new Uint8Array([1,2,3]),counter:0}}};
   }
  };
- const app=buildAccounts({passkeyLibrary:lib,validateSticker:async id=>id==="vita_ok"});
+ const app=buildAccounts({passkeyLibrary:lib,validateSticker:async id=>id==="vita_ok",rankingCache});
  const env={...cfg.vars,ACCOUNTS_ENABLED:"true",ACCOUNTS_PASSKEY_PEPPER:pepper,ACCOUNTS_DB:db};
  const req=(path,init={},config=env,origin=ORIGIN)=>app.fetch(new Request(origin+path,init),config);
  const call=(path,method,body,headers={},config=env)=>req(PREFIX+path,{method,headers:{
@@ -374,4 +374,103 @@ test("native comment and rating receipts expose confirmed totals only when opted
   assert.equal(fallbackComment.status,201);
   assert.deepEqual(Object.keys(await fallbackComment.json()).sort(),["created","id"]);
  }finally{t.sqlite.close();}
+});
+
+test("compact comment pages omit unused counts and author ratings; Vita can omit just totals after the first page",async()=>{
+ const t=fixture();
+ try{
+  t.sqlite.exec(file("../production/accounts-stickers.sql"));
+  const session=await t.register(),device=await t.link(session);
+  const signed={Authorization:"Bearer "+device.session_token};
+  const store={Origin:"https://vegettosan.github.io"};
+  const env={...t.env,ACCOUNTS_WRITES_OPEN:"true",ACCOUNTS_STICKERS_ENABLED:"true"};
+  const root="apps/first-app/comments";
+  const publish=async(body,parent_id=null,sticker_id)=>{
+   const response=await t.call(root,"POST",{body,parent_id,request_id:crypto.randomUUID(),...(sticker_id?{sticker_id}:{})},signed,env);
+   assert.equal(response.status,201);
+   return (await response.json()).id;
+  };
+  assert.equal((await t.call("apps/first-app/rating","PUT",{score:4.5},signed,env)).status,200);
+  const parent=await publish("Thread");
+  await publish("Second root");
+  await publish("First reply",parent);
+  await publish("",parent,"vita_ok");
+  const hidden=await publish("Hidden",parent);
+  t.sqlite.prepare("UPDATE comments SET status='hidden' WHERE id=?").run(hidden);
+  for(const endpoint of [root,"comments/"+parent+"/replies"]){
+   const initial=t.readCount();
+   const ordinary=await t.call(endpoint+"?limit=1&stickers=1","GET",undefined,store,env);
+   const ordinaryReads=t.readCount()-initial;
+   assert.equal(ordinary.status,200);
+   const first=await ordinary.json();
+   assert.equal(first.total_count,2);
+   assert.equal(first.items[0].author_rating,4.5);
+   const before=t.readCount();
+   const result=await t.call(endpoint+"?limit=1&stickers=1&view=compact","GET",undefined,store,env);
+   const compactReads=t.readCount()-before;
+   assert.equal(result.status,200);
+   assert.equal(result.headers.get("Access-Control-Allow-Origin"),store.Origin);
+   assert.equal(result.headers.get("Access-Control-Allow-Credentials"),null);
+   assert.equal(result.headers.get("Cache-Control"),"no-store");
+   const compact=await result.json();
+   const {total_count,...noTotal}=first;
+   assert.deepEqual(compact,{...noTotal,items:noTotal.items.map(({author_rating,...item})=>item)});
+   assert.equal(ordinaryReads,compactReads+1,"no separate author-rating query");
+   assert.ok(first.next_cursor);
+   const base=endpoint+"?limit=1&stickers=1&cursor="+first.next_cursor;
+   const standardSecond=await (await t.call(base,"GET",undefined,signed,env)).json();
+   const leanSecond=await (await t.call(base+"&total=omit","GET",undefined,signed,env)).json();
+   const {total_count:standardTotal,...standardRest}=standardSecond;
+   assert.equal(standardTotal,2);
+   assert.deepEqual(leanSecond,standardRest);
+   assert.equal(leanSecond.items[0].author_rating,4.5);
+   const compactSecond=await (await t.call(base+"&view=compact","GET",undefined,store,env)).json();
+   assert.deepEqual(compactSecond,{...standardRest,items:standardRest.items.map(({author_rating,...item})=>item)});
+  }
+  for(const suffix of ["view=bad","view=compact&view=compact","total=omit","cursor=abc&total=include",
+    "cursor=abc&total=omit&total=omit","cursor=abc&view=compact&total=omit",
+    "cursor=abc&cursor=def&total=omit"]){
+   assert.equal((await t.call(root+"?"+suffix,"GET",undefined,{},env)).status,400,suffix);
+  }
+  assert.equal((await t.call("apps/first-app/stats?view=compact","GET",undefined,{},env)).status,404);
+  assert.equal((await t.call(root+"?view=compact","GET",undefined,{...store,Authorization:"Bearer "+"a".repeat(64)},env)).status,404);
+  assert.equal((await t.call("comments/"+hidden+"/replies?view=compact","GET",undefined,store,env)).status,404);
+ }finally{t.sqlite.close();}
+});
+
+test("only public V1 and V2 snapshots share edge-cached bodies; no cookie or CORS reuse",async()=>{
+ const data=new Map();
+ const t=fixture({
+  async match(req){return data.get(req.url)?.clone();},
+  async put(req,res){data.set(req.url,res.clone());}
+ });
+ const route=PREFIX+"catalog-rankings";
+ const start=t.readCount();
+ const v1=await t.req(route);
+ assert.equal(v1.status,200);
+ assert.equal((await v1.text()).split("\n")[0],"PSVA-RANKINGS-1");
+ assert.equal(t.readCount()-start,2); // scope check and aggregate
+ const hitStart=t.readCount();
+ const hit=await t.req(route,{headers:{Origin:"https://vegettosan.github.io"}});
+ assert.equal(hit.status,200);
+ assert.equal(hit.headers.get("Access-Control-Allow-Origin"),"https://vegettosan.github.io");
+ assert.equal(t.readCount()-hitStart,1); // still checks production scope
+ const v2=await t.req(route+"?v=2");
+ assert.equal((await v2.text()).split("\n")[0],"PSVA-RANKINGS-2");
+ assert.equal(data.size,2);
+ const denied=await t.req(route,{headers:{Cookie:"session=not-public"}});
+ assert.equal(denied.status,404);
+ assert.equal((await t.req(route)).headers.get("Access-Control-Allow-Origin"),null);
+ const stats=await t.req(PREFIX+"apps/first-app/stats");
+ assert.equal(stats.status,200);
+ assert.equal(data.size,2);
+ const off=await t.req(route,{}, {...t.env,ACCOUNTS_ENABLED:"false"});
+ assert.equal(off.status,404);
+});
+test("snapshot cache errors do not break either supported version",async()=>{
+ const t=fixture({async match(){throw Error("not available");},async put(){throw Error("storage unavailable");}});
+ for(const [suffix,expected] of [["","PSVA-RANKINGS-1"],["?v=2","PSVA-RANKINGS-2"]]){
+  const v=await t.req(PREFIX+"catalog-rankings"+suffix);
+  assert.equal(v.status,200);assert.equal((await v.text()).split("\n")[0],expected);
+ }
 });

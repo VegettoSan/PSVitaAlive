@@ -59,10 +59,10 @@ function readable(request,response){
  h.append("Vary","Origin");
  return new Response(response.body,{status:response.status,headers:h});
 }
-export function buildAccounts({passkeyLibrary,validateSticker=buildStickerValidator()}={}){
+export function buildAccounts({passkeyLibrary,validateSticker=buildStickerValidator(),rankingCache=globalThis.caches?.default}={}){
  const passkeys=buildPasskeys({sql,query,batch,random,digest,cookie,secureCookie,input,budget,limitResponse,json,
   notFound,unauthorized,identity:identify},passkeyLibrary,{production:true,prefix:PREFIX+"passkeys/",challengeCookie,sessionCookie:COOKIE});
- return {async fetch(request,env){
+ return {async fetch(request,env,ctx){
   const url=new URL(request.url),method=request.method,path=url.pathname,db=env?.ACCOUNTS_DB;
   // Refuse legacy/public bindings rather than accidentally serving data from them.
   if(url.origin!==ORIGIN||env?.ACCOUNTS_ENABLED!=="true"||env.DB||env.BETA_DB||!db||
@@ -99,9 +99,25 @@ export function buildAccounts({passkeyLibrary,validateSticker=buildStickerValida
     if(origin&&origin!==ORIGIN&&origin!==STORE)return notFound();
     // This public cache key never includes account state.
     if(request.headers.has("Authorization")||request.headers.has("Cookie"))return notFound();
-    return readable(request,new Response(await catalogRankings(db,query,url.search?2:1),{headers:{
+    // Share only the two public, credential-free aggregate bodies. Rebuild
+    // CORS for the actual caller, not the caller that populated this cache.
+    const version=url.search?2:1;
+    const key=rankingCache?new Request(ORIGIN+PREFIX+"__catalog-cache-r3/v"+version):null;
+    if(key){
+     try {
+      const hit=await rankingCache.match(key);
+      if(hit?.ok)return readable(request,hit);
+     }catch{} // Cache outages fall back to the existing database route.
+    }
+    const response=new Response(await catalogRankings(db,query,version),{headers:{
      ...headers,"Cache-Control":"public, max-age=60","Content-Type":"text/plain; charset=utf-8"
-    }}));
+    }});
+    if(key){
+     const cachedCopy=response.clone();
+     const cacheWrite=Promise.resolve().then(()=>rankingCache.put(key,cachedCopy)).catch(()=>{});
+     if(ctx?.waitUntil)ctx.waitUntil(cacheWrite);else await cacheWrite;
+    }
+    return readable(request,response);
    }
    if(suffix.startsWith("passkeys/"))return await passkeys(request,env,db,ORIGIN);
    if(suffix==="device/start"&&method==="POST")return await deviceStart(request,db,SITE);
@@ -122,12 +138,21 @@ export function buildAccounts({passkeyLibrary,validateSticker=buildStickerValida
     }
     const raw=routes[3]??routes[1];
     pathId(raw);
-    const stickerOptIn=url.searchParams.getAll("stickers");
+    const stickerOptIn=url.searchParams.getAll("stickers"),view=url.searchParams.getAll("view"),
+     total=url.searchParams.getAll("total"),cursor=url.searchParams.getAll("cursor");
     if(stickerOptIn.length&&(stickerOptIn.length!==1||stickerOptIn[0]!=="1"))return error("Invalid stickers flag",400);
+    if(view.length&&(view.length!==1||view[0]!=="compact"))return error("Invalid comment view",400);
+    if(total.length&&(total.length!==1||total[0]!=="omit"||cursor.length!==1||!cursor[0]||view.length))
+     return error("Invalid comment total option",400);
+    const compact=view.length===1;
     const readURL=new URL(url);
-    readURL.searchParams.delete("stickers");
-    const result=await readComments(request,{DB:db},readURL,routes[3]?"replies":"roots",raw,false,true,stickersOpen&&stickerOptIn.length===1);
-    return readable(request,result.ok?json(await exactCommentRatings(db,await result.json())):result);
+    for(const option of ["stickers","view","total"])readURL.searchParams.delete(option);
+    const result=await readComments(request,{DB:db},readURL,routes[3]?"replies":"roots",raw,false,
+     !compact&&!total.length,stickersOpen&&stickerOptIn.length===1);
+    // Cache policy, pagination, visibility and reply counts do not change.
+    if(!result.ok)return readable(request,result);
+    const page=await result.json();
+    return readable(request,json(compact?page:await exactCommentRatings(db,page)));
    }
    // Separate content gate: closing comments/votes must not trap sessions or
    // prevent a user from revoking a lost device.
