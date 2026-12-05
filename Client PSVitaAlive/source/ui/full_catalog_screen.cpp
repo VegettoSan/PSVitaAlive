@@ -15391,14 +15391,17 @@ void FullCatalogScreen::openUpdateCenter() {
     verticalNavHeld_=false;
     updateTouchAwaitRelease_=true;updateTouchDown_=false;touchDown_=false;
     chromeConfirmAwaitRelease_=true;updateNavigation_.reset();
+    beginPanelReveal();
 }
 void FullCatalogScreen::closeUpdateCenter() {
+    if(!updateCenterVisible_)return;
     updateCenterVisible_=false;
     // Accepted batch intent survives closing the center; catalog switching is
     // excluded until all remaining admissions have been attempted.
     updateSelected_.clear();updateTouchDown_=false;touchDown_=false;
     chromeConfirmAwaitRelease_=true;updateNavigation_.reset();
     if(!updateChipVisible() && navigationFocus_.zone==FocusZone::Footer && navigationFocus_.index==4)navigationFocus_.index=2;
+    beginPanelReveal();
 }
 void FullCatalogScreen::moveUpdateFocus(int delta) {
     const int count=static_cast<int>(updateRows_.size());

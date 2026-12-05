@@ -278,3 +278,9 @@ assert screen.count("refreshHint();back();")==2 and "if(reading)refreshHint();" 
 assert ',"COMM_REFRESH","' not in screen
 assert "if(next)arrow(644,2,ctrl_cross_classic)" in screen
 print("Both tabs refresh with Triangle, while paging uses the visible arrows")
+
+# Updates use the same fade and input suppression as the Download Manager.
+update_panel = src.split('void FullCatalogScreen::openUpdateCenter()', 1)[1].split('void FullCatalogScreen::moveUpdateFocus', 1)[0]
+assert update_panel.count('beginPanelReveal();') == 2
+assert 'if(updateCenterVisible_) {drawQueueScreen(true);return;}' in src
+print('Pending Updates entrance and exit use shared panel transition')

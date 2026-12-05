@@ -478,3 +478,4 @@ Se comprobó además que Register Options genera un desafío real contra `accoun
 - Cada imagen pendiente muestra una barra discreta. Las miniaturas cargadas correctamente no conservan la espera de reintento al salir de la caché de texturas y volver a la fila.
 - Solo el selector rellena los recuadros mediante recorte centrado del contenido; el borrador y los comentarios conservan la imagen completa.
 - En producción, Accounts D1 tiene la migración aditiva (dos columnas y un trigger). Despliegue [47546268311](https://github.com/VegettoSan/PSVitaAlive/actions/runs/47546268311) y activación de envíos verificados. Lectura pública compatible y POST no autenticado devuelve 401. Sin cuentas ni comentarios de prueba; pendiente comprobar un envío real desde la Vita.
+- Actualizaciones pendientes usa la misma transición de 200 ms del Gestor de descargas tanto al abrir como al cerrar. Esto no cambia el escaneo ni el encolado.
