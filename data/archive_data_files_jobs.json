@@ -1,21 +1,6 @@
 {
   "schema_version": 1,
-  "pending": {
-    "2f7fdf123d09ef1b428488a74973730cee26588158d8b4d33a06ac11ecad2f2c": {
-      "app_id": "openxcom-extended",
-      "source_url": "https://github.com/Northfear/OpenXcom-vita/releases/download/v.7.10.0-vita.1/oxce-data.zip",
-      "identifier": "psvitaalive-openxcom-extended",
-      "filename": "data_110e8a5f6a476f810f9fd1d0dc8b4f4be9862d73a6fe616d2f7bbdca6bef18a9.zip",
-      "size": 3223069,
-      "sha256": "110e8a5f6a476f810f9fd1d0dc8b4f4be9862d73a6fe616d2f7bbdca6bef18a9",
-      "info": {
-        "size": 3223069,
-        "md5": "3a5938577bdb8ac809457fe3a24eb3d3",
-        "sha256": "110e8a5f6a476f810f9fd1d0dc8b4f4be9862d73a6fe616d2f7bbdca6bef18a9"
-      },
-      "created_at": "2026-12-05T02:46:27+00:00"
-    }
-  },
+  "pending": {},
   "completed": {
     "f1b0bd71e3ea69292e9d577773a1b280312b5ba4c65a4910520c731a207ff601": {
       "app_id": "7-billion-humans-vita",
@@ -44,6 +29,20 @@
         "sha256": "c9040f71228ca90b39764fed4f9aec858696471bf96cd1265f7e2f7f03454933"
       },
       "completed_at": "2026-12-03T19:38:52+00:00"
+    },
+    "2f7fdf123d09ef1b428488a74973730cee26588158d8b4d33a06ac11ecad2f2c": {
+      "app_id": "openxcom-extended",
+      "source_url": "https://github.com/Northfear/OpenXcom-vita/releases/download/v.7.10.0-vita.1/oxce-data.zip",
+      "identifier": "psvitaalive-openxcom-extended",
+      "filename": "data_110e8a5f6a476f810f9fd1d0dc8b4f4be9862d73a6fe616d2f7bbdca6bef18a9.zip",
+      "size": 3223069,
+      "sha256": "110e8a5f6a476f810f9fd1d0dc8b4f4be9862d73a6fe616d2f7bbdca6bef18a9",
+      "info": {
+        "size": 3223069,
+        "md5": "3a5938577bdb8ac809457fe3a24eb3d3",
+        "sha256": "110e8a5f6a476f810f9fd1d0dc8b4f4be9862d73a6fe616d2f7bbdca6bef18a9"
+      },
+      "completed_at": "2026-12-05T02:57:01+00:00"
     }
   }
 }
