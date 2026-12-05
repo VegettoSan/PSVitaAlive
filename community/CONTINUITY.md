@@ -517,3 +517,8 @@ Se comprobó además que Register Options genera un desafío real contra `accoun
 - Validación previa de la Vita física por Vegetto: aprobó el scroll de comentarios, la animación de entrada y el mensaje de lista vacía del VPK `e27c2313`. La nueva navegación y la recuperación de red se prueban juntas en el siguiente VPK. [CI de reintentos](https://github.com/VegettoSan/PSVitaAlive/actions/runs/47553079648) aprobada en `50780b3f`, no se entregó compilación intermedia.
 
 - [Compilación VitaSDK 47553738975](https://github.com/VegettoSan/PSVitaAlive/actions/runs/47553738975) de `b12d8e5cd3014668eb01e603968ea43ed504b6b6`: VPK combinado 02.22 entregado; integridad y SFO PSVAS1178/02.22 verificados. SHA-256 `ac715703059d79da48f5217a3afd3b2f4d53125a4b60484fc2f0e85a62a63d47`. Pruebas locales: recorrido en ambos sentidos y lista corta sin capturas. Sin release; falta prueba física de ambos cambios.
+
+### Publicación oficial 02.23 (2026-12-05)
+- El mantenedor autorizó explícitamente el release público 02.23 y su noticia. Las notas enumeran los cambios desde 02.21, sin repetir las novedades anteriores.
+- [VitaSDK 47556181081](https://github.com/VegettoSan/PSVitaAlive/actions/runs/47556181081) y [publicador manual 47556684239](https://github.com/VegettoSan/PSVitaAlive/actions/runs/47556684239) pasaron para `da42fd87ce0c5bc2ad2a817ac1bac1bc289d8257`. El VPK público coincide con el de CI, TITLE_ID `PSVAS1178`, APP_VER `02.23`, SHA-256 `37ca89e5918fe287c9713894209bb54379ae26acdcd267b734dd372bcecde1db`. Sin envío a Discord. La validación de la actualización automática en Vita no se afirma como realizada.
+- Noticia `2026-12-05-0223-final` en `news.txt`, solo después de verificar la release pública.
