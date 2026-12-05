@@ -1,0 +1,50 @@
+{
+  "app_id": "destroyallhumans2-vita",
+  "identifier": "psvitaalive-destroyallhumans2-vita",
+  "source_url": "https://github.com/arielxflores/DestroyAllHumans2-Vita/releases/download/v1.0/DestroyAllHumans2-Vita.vpk",
+  "files": {
+    "destroyallhumans2-vita v1.0.vpk": {
+      "size": 8132995,
+      "md5": "3f480393c6d77e442c75b2f23f65d2ee",
+      "sha256": "729e832c20b04ebee546b7bb6470f7d6c51d575c0cde35e5c821bd59741c7079"
+    },
+    "icon0.png": {
+      "size": 14384,
+      "md5": "3e4b1ef8ce381e2b3b330d3ff3e87f63",
+      "sha256": "a713c2da93bc74f9d62ae4f8b8ffaf6386364b5979bea3f203cd278d19cf0b89"
+    },
+    "shot_01.png": {
+      "size": 175804,
+      "md5": "50c41e615e10faf10b7a8b840e6aa16d",
+      "sha256": "62f3641dca226ee6d0e6b2199ccd9f9d27d279c24ae8280c69a329afc6c3d1e6"
+    },
+    "SOURCES.txt": {
+      "size": 731,
+      "md5": "92d3ac4379e6da9ed32f9e939770b091",
+      "sha256": "dcc9ce7d7406ca86a370d4df1107992260f47fa5b2e74cf377dd4181eebf8288"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/destroyallhumans2-vita/a713c2da93bc74f9d62ae4f8b8ffaf6386364b5979bea3f203cd278d19cf0b89.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/destroyallhumans2-vita/62f3641dca226ee6d0e6b2199ccd9f9d27d279c24ae8280c69a329afc6c3d1e6.png": "shot_01.png"
+  },
+  "attempted": [
+    "destroyallhumans2-vita v1.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-05T10:42:25+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "DAHV00002",
+    "name": "Destroy All Humans! 2",
+    "search_title": "Destroy All Humans  2",
+    "version": "1.0",
+    "repo": "arielxflores/DestroyAllHumans2-Vita",
+    "tag": "v1.0",
+    "asset": "DestroyAllHumans2-Vita.vpk",
+    "url": "https://github.com/arielxflores/DestroyAllHumans2-Vita/releases/download/v1.0/DestroyAllHumans2-Vita.vpk",
+    "size": 8132995,
+    "sha256": "729e832c20b04ebee546b7bb6470f7d6c51d575c0cde35e5c821bd59741c7079",
+    "creator": "arielxflores"
+  }
+}
