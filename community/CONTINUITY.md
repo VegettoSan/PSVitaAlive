@@ -329,3 +329,7 @@ A petición del usuario, el candidato local elimina OpenPSID y el cifrado en dis
 
 
 Verificado el candidato `042161c08137dffefc9c1e73d906708a33f1afa9`: [VitaSDK](https://github.com/VegettoSan/PSVitaAlive/actions/runs/47457436994) produjo el artefacto 15905695632 y [pruebas de la API aislada](https://github.com/VegettoSan/PSVitaAlive/actions/runs/47457437011) aprobadas. Se comprobó SHA-256 del artefacto, integridad del VPK, Title ID `PSVAS1178` y ruta v3 en el ejecutable. El VPK pesa 10.734.196 bytes (SHA-256 `c67284923fde13dd3857018944e52b4292ce64b4985e871c55f06130d4d0cef1`). Pendiente comprobar en consola que la sesión sobreviva al cierre completo, además de la primera respuesta al comentario propio.
+
+### Registro físico: creación del archivo temporal (2026-12-05)
+
+El registro de la Vita de la prueba v3 muestra `session save open failed` con `0x80010016` (argumento inválido) antes de escribir. En el siguiente arranque, `session read failed` devuelve `0x80010002` (no existe). La lectura de comentarios devolvió 200 durante la sesión previa. El candidato sustituye el modo 0600 de la apertura temporal por 0777, el modo que usa StorageManager al crear archivos en ux0:, y añade una comprobación de regresión para la llamada. No cambia ruta, formato, token, HTTPS, catálogo, API ni datos reales. Pendiente verificar en la Vita física que se escriba el archivo y se restaure al cerrar completamente y volver a abrir.

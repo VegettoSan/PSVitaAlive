@@ -58,7 +58,9 @@ bool saveBetaSession(const std::string& token){
   diagnostics::log(std::string("[Community Account] session save ")+phase+"; I/O="+std::to_string(error));
   return false;
  };
- const auto fd=sceIoOpen(betaSessionTemp,SCE_O_WRONLY|SCE_O_CREAT|SCE_O_TRUNC,0600);
+ // Match the create mode already used by StorageManager on ux0:.
+ // The console rejected the POSIX-style 0600 call with EINVAL before writing.
+ const auto fd=sceIoOpen(betaSessionTemp,SCE_O_WRONLY|SCE_O_CREAT|SCE_O_TRUNC,0777);
  if(fd<0)return fail("open failed",fd);
  std::size_t count=0;
  int write=0;

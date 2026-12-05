@@ -169,6 +169,7 @@ assert "if(row.replies||(!replies&&communityBetaMode_&&community_.betaLinked()))
 print("Vita users can open a writable thread before its first reply")
 
 save_session = net.split("bool saveBetaSession(", 1)[1].split("struct Buffer", 1)[0]
+assert "sceIoOpen(betaSessionTemp,SCE_O_WRONLY|SCE_O_CREAT|SCE_O_TRUNC,0777)" in save_session
 assert save_session.index("sceIoSyncByFd(fd,0)") < save_session.index("sceIoClose(fd)")
 assert "if(fileSync<0)" in save_session and "if(volumeSync<0)" in save_session
 assert save_session.index("sceIoRename(betaSessionTemp,betaSessionFile)") < save_session.index("readBetaSession(betaSessionFile,check)")
