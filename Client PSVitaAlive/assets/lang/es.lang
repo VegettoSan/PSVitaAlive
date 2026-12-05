@@ -1145,3 +1145,4 @@ KEYBOARD_PREVIEW_HINT=Desde la primera fila, pulsa ↑ para releer el texto. Tam
 COMM_UI_ACTIONS=Acciones
 COMM_UI_SELECT=Seleccionar
 COMM_UI_PAGE=Página
+COMM_QUEUE_READ_ONLY=Descarga en curso. La comunidad se actualiza al terminar.

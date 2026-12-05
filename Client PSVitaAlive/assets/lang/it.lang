@@ -1102,3 +1102,4 @@ KEYBOARD_PREVIEW_HINT=Dalla prima riga, premi ↑ per rileggere oppure scorri su
 COMM_UI_ACTIONS=Azioni
 COMM_UI_SELECT=Seleziona
 COMM_UI_PAGE=Pagina
+COMM_QUEUE_READ_ONLY=Download in corso. La community si aggiornerà al termine.

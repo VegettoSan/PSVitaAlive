@@ -642,6 +642,9 @@ private:
     void drawCatalogPanel(int x, int y, int width, int height, bool splitMode);
     void drawDetailPanel(int x, int y, int width, int height);
     ::psvitaalive::CommunityPreview community_;
+    ::psvitaalive::CommunityPage communityCachedPage_;
+    std::string communityCachedAppId_;
+    bool communityCachedBeta_=false,communityCachedThisPage_=false;
     std::function<void(bool)> betaDownloadTrialEnable_;
     std::function<std::string()> betaDownloadTrialPeek_;
     std::function<void(const std::string&)> betaDownloadTrialAck_;

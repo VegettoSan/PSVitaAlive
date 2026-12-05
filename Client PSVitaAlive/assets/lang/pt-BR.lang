@@ -1102,3 +1102,4 @@ KEYBOARD_PREVIEW_HINT=Na primeira fileira, pressione ↑ para reler o texto, ou 
 COMM_UI_ACTIONS=Ações
 COMM_UI_SELECT=Selecionar
 COMM_UI_PAGE=Página
+COMM_QUEUE_READ_ONLY=Download em andamento. A comunidade será atualizada ao terminar.

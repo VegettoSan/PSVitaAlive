@@ -1102,3 +1102,4 @@ KEYBOARD_PREVIEW_HINT=Нажмите ↑ в верхнем ряду, чтобы 
 COMM_UI_ACTIONS=Действия
 COMM_UI_SELECT=Выбрать
 COMM_UI_PAGE=Стр.
+COMM_QUEUE_READ_ONLY=Идёт загрузка. Сообщество обновится после её завершения.

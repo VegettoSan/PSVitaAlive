@@ -190,3 +190,17 @@ assert 'if(requestBetaStats())return;' in tick
 assert ' betaRatingRefresh_=http_==200&&code_==CURLE_OK;' in net
 assert 'betaMessage_="COMM_RATING_SENDING";' in net
 print("Private Vita ratings submit with Cross, use half-stars and refresh the matching detail")
+
+
+# Listening to the download queue and viewing a cached page are independent.
+queue_open = src.split("void FullCatalogScreen::openCommunity(bool ratings){",1)[1].split("void FullCatalogScreen::closeCommunity()",1)[0]
+assert "queueProtected_" not in queue_open and "if(queueVisible_||installProgressActive_" in queue_open
+queue_poll = src.split("void FullCatalogScreen::tickCommunity(){",1)[1].split("void FullCatalogScreen::communityActivate()",1)[0]
+assert "if(communityVisible_&&(queueVisible_||installProgressActive_" in queue_poll
+assert "const bool allowed=selected&&!queueProtected_&&!queueVisible_" in queue_poll
+assert "community_.tick(id,allowed);" in queue_poll
+assert "communityPageRequested_=communityStageStatsRequested_=false;" in queue_poll
+assert "communityCachedAppId_==communityAppId_" in src
+assert "communityCachedBeta_==communityBetaMode_&&(!communityBetaMode_||community_.betaLinked())" in src
+assert "return; // No workers, account actions, composition, writes or pagination during download." in src
+print("Background downloads allow the community pane without giving it network or write access")

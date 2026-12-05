@@ -363,3 +363,9 @@ VitaSDK 47471229112 aprobada. Artefacto 15911637204 verificado contra digest ofi
 ### Preparación de producción (2026-12-05)
 
 A petición del mantenedor, se documentó la [lista para usuarios reales](PRODUCTION_READINESS.md). La beta actual de descargas y medias estrellas sigue disponible para la prueba física; no copiar sus cuentas, votos ni estadísticas. El GET público de Dragon Ball aún devolvió `X-PSVA-Preview: synthetic` y media 4.5; verificar retiro de esa proyección al cerrar la aceptación del ensayo. No se modificó Cloudflare, `main`, flags ni releases.
+
+### Comunidad visible con descargas de fondo (2026-12-05)
+
+El mantenedor observó en Vita que no se puede abrir Comentarios ni Valoraciones mientras descarga. El VPK previo lo bloqueaba de forma explícita mediante `queueProtected_` tanto al abrir como al mantener el panel. El candidato separa la pantalla de la actividad de red: si la cola está en segundo plano, se pueden abrir las pestañas, leer las estadísticas disponibles y como máximo una página inicial ya consultada para la misma ficha y el mismo modo. No se muestra una página de beta si no hay sesión enlazada. Si no hay datos disponibles, se avisa que se actualizarán al terminar, no se muestra un cero o lista vacía falsos.
+
+Mientras la cola esté protegida, no se inicia red de Comunidad, escrituras, paginación ni acceso a Cuenta desde ese panel; no se modifica ni se pausa la cola. Se conservan la prioridad de la cola visible, el instalador modal y el protector de pantalla. Se rearman las lecturas cuando la cola libera la protección, incluida una lectura cancelada al comenzar la descarga. Prueba local de regresión aprobada; pendiente confirmar físicamente la navegación mientras hay descarga nueva. Sin modificaciones a servidores, flags, catálogo o main.

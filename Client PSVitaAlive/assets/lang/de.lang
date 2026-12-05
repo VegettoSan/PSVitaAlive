@@ -1102,3 +1102,4 @@ KEYBOARD_PREVIEW_HINT=In der ersten Reihe ↑ drücken, um den Text zu lesen, od
 COMM_UI_ACTIONS=Aktionen
 COMM_UI_SELECT=Auswählen
 COMM_UI_PAGE=Seite
+COMM_QUEUE_READ_ONLY=Download läuft. Die Community wird danach aktualisiert.

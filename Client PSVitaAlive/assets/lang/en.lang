@@ -1145,3 +1145,4 @@ KEYBOARD_PREVIEW_HINT=From the top row, press ↑ to review the text. You can al
 COMM_UI_ACTIONS=Actions
 COMM_UI_SELECT=Select
 COMM_UI_PAGE=Page
+COMM_QUEUE_READ_ONLY=Download in progress. Community refreshes when it finishes.

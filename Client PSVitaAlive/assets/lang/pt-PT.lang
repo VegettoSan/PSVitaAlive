@@ -1102,3 +1102,4 @@ KEYBOARD_PREVIEW_HINT=Na primeira fila, prima ↑ para reler o texto ou deslize.
 COMM_UI_ACTIONS=Ações
 COMM_UI_SELECT=Selecionar
 COMM_UI_PAGE=Página
+COMM_QUEUE_READ_ONLY=Transferência em curso. A comunidade será atualizada quando terminar.
