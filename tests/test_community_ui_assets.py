@@ -218,13 +218,19 @@ assert "!replies&&page.valid&&row>=0&&static_cast<unsigned>(row)<page.size" in t
 assert "page.items[row].replies||canStart" in thread_gate
 assert "if(row.replies||(!replies&&communityBetaMode_&&community_.betaLinked()))" in src
 assert "if(pressed&SCE_CTRL_CROSS)activateCommunityComment();" in modal
-assert "const auto threadHint=" in screen and 'L("COMM_VIEW_REPLIES")' in screen
-assert "canOpenCommunityThread(page,communityRow_,replies,false)" in screen
-assert "else if(canOpenCommunityThread(page,communityRow_,replies,communityBetaMode_&&community_.betaLinked()))" in screen
+assert "const bool selectingCard=queueProtected_||communityCommentAction_<0;" in screen
+assert "const bool threadHintAvailable=canSelectComment&&!readPaused&&selectingCard" in screen
+assert "canOpenCommunityThread(page,communityRow_,replies," in screen
+assert "if(selected&&threadHintAvailable)" in screen
+assert 'L("COMM_VIEW_REPLIES")' in screen
+assert "const int pillY=y+card.height-threadPillInset-threadPillHeight;" in screen
+assert "const int pillX=x+width-threadPillInset-pillW;" in screen
+assert "card.height+=threadRoom(" in src
+assert "const auto threadHint=" not in screen
 for lang in (root/"assets/lang").glob("*.lang"):
     assert lang.read_text(encoding="utf-8").count("COMM_VIEW_REPLIES=")==1
 assert "COMM_VIEW_REPLIES=Ver respuestas" in (root/"assets/lang/es.lang").read_text(encoding="utf-8")
-print("The Vita footer exposes X only when the focused root can open a thread")
+print("The selected Vita card exposes X at its lower right only when the thread can open")
 
 save_session = net.split("bool saveBetaSession(", 1)[1].split("struct Buffer", 1)[0]
 assert "sceIoOpen(betaSessionTemp,SCE_O_WRONLY|SCE_O_CREAT|SCE_O_TRUNC,0777)" in save_session

@@ -194,6 +194,12 @@ int main(){
  assert((cc::wrap("猫猫猫猫猫\n\nHola prueba",3,measure)==std::vector<std::string>{"猫猫猫","猫猫","","Hol","a","pru","eba"}));
  assert((cc::wrap("Dos palabras",5,measure)==std::vector<std::string>{"Dos","palab","ras"}));
  assert(cc::cardHeight(1,7,31)>cc::cardHeight(1,1,31));
+ assert(cc::threadRoom(false,false)==34);
+ assert(cc::threadRoom(true,false)==0&&cc::threadRoom(false,true)==0);
+ for(int pitch:{21,25,37}) {
+  const int pillTop=cc::cardHeight(2,3,pitch)+cc::threadRoom(false,false)-cc::threadPillInset-cc::threadPillHeight;
+  assert(pillTop>5*pitch+4);
+ }
  assert(cc::cardHeight(1,3,cc::linePitch(150))>cc::cardHeight(1,3,cc::linePitch(100)));
  assert(cc::viewTop(true)>cc::viewTop(false));
  assert(cc::viewHeight(false)==290&&cc::viewHeight(true)==234);

@@ -21,6 +21,14 @@ inline int viewTop(bool replies){return top+(replies?replyContext:0);}
 inline int viewHeight(bool replies){return bottom-viewTop(replies);}
 constexpr int gap=7;
 constexpr int step=48;
+constexpr int threadPillHeight=30;
+constexpr int threadPillInset=8;
+constexpr int threadPillRoom=34;
+// The right side of a sticker row is already free. Text-only roots get a
+// stable action row; moving the focus never reflows the selected card.
+inline int threadRoom(bool replies,bool hasSticker){
+    return !replies&&!hasSticker?threadPillRoom:0;
+}
 constexpr float authorScale=1.07f;
 constexpr float bodyScale=.99f;
 inline int linePitch(int percentage) {
