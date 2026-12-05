@@ -88,6 +88,11 @@ jobs:
           c++ -std=c++17 -Wall -Wextra -Werror -I"Client PSVitaAlive/include" tests/test_community_comment_entrance.cpp -o /tmp/psva-comment-entrance-test
           /tmp/psva-comment-entrance-test
 
+      - name: Test Community read retries
+        run: |
+          c++ -std=c++17 -Wall -Wextra -Werror -I"Client PSVitaAlive/include" tests/test_community_comment_retry.cpp -o /tmp/psva-comment-retry-test
+          /tmp/psva-comment-retry-test
+
       - name: Test controller navigation zones and touch focus
         run: |
           c++ -std=c++17 -Wall -Wextra -Werror -I"Client PSVitaAlive/include" \

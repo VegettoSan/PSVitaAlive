@@ -11490,6 +11490,11 @@ void FullCatalogScreen::tickCommunity(){
         communityCachedThisPage_=true;
     }
     if(community_.busy())return;
+    if(!communityRatings_&&!communityDraftPreview_&&!communityStickerPicker_&&
+       !keyboard_.active()&&communityPageRequested_&&community_.commentRetryPending()){
+        community_.retryCommentRead(sceKernelGetProcessTimeWide(),authenticated);
+        return;
+    }
     if(authenticated){
         const auto& rating=community_.betaStatsFor(communityAppId_);
         if(communityRatings_&&!communityRatingEdited_&&rating.valid&&rating.myRatingTicks)
@@ -11500,7 +11505,8 @@ void FullCatalogScreen::tickCommunity(){
             const bool keepPage=message=="COMM_COMMENT_REFRESH"||message=="COMM_COMMENT_CHECKING";
             communityPageRequested_=community_.requestBetaComments(replies?communityReplyRoot_:communityAppId_,
                 replies,communityCursor_,keepPage);
-            if(keepPage&&!communityPageRequested_)communityPageRequested_=true; // No automatic write retry.
+            if(!communityPageRequested_&&(keepPage||community_.commentStatus()=="COMM_PAGE_ERROR"))
+                communityPageRequested_=true; // No frame-by-frame worker launch after a hard failure.
         }else if(!communityStageStatsRequested_){
             communityStageStatsRequested_=community_.requestBetaStats();
         }
@@ -11508,6 +11514,7 @@ void FullCatalogScreen::tickCommunity(){
         const bool replies=!communityReplyRoot_.empty();
         communityPageRequested_=community_.requestComments(replies?communityReplyRoot_:communityAppId_,
             replies,communityCursor_);
+        if(!communityPageRequested_&&community_.commentStatus()=="COMM_PAGE_ERROR")communityPageRequested_=true;
     }
 }
 void FullCatalogScreen::handleCommunityInput(uint32_t pressed){
@@ -12017,7 +12024,8 @@ void FullCatalogScreen::drawCommunity(){
         const int listTop=viewTop(replies),visible=viewHeight(replies);
         const auto& status=community_.commentStatus();
         const bool readPaused=queueProtected_&&!canReadCommentsDuringDownload();
-        const bool loading=!readPaused&&(community_.commentsBusy()||(!page.valid&&status.empty()));
+        const bool loading=!readPaused&&(community_.commentsBusy()||
+            (!queueProtected_&&community_.commentRetryPending())||(!page.valid&&status.empty()));
         const auto tray=lerpColorU(BG,SURFACE,.36f);
         skin::surface(skin::ui_atlas::ui_panel,12,listTop-5,936,visible+8,tray);
         vita2d_draw_rectangle(13,listTop-5,934,1,BORDER);

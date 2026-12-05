@@ -114,7 +114,7 @@ print("Account QR changes only with the public display code")
 
 # Publishing reuses the existing page until a successful replacement arrives.
 beta_read = net.split("bool CommunityPreview::requestBetaComments(",1)[1].split("bool CommunityPreview::requestBetaStats",1)[0]
-assert "if(!keepPage)commentPage_={};" in beta_read
+assert "if(!keepPage&&!retry)commentPage_={};" in beta_read
 assert 'if(!keepPage)commentStatus_="COMM_STATUS_LOADING";' in beta_read
 assert 'if(betaCommentRefresh_)betaMessage_=loaded?"COMM_COMMENT_PUBLISHED":"COMM_COMMENT_REFRESH_FAILED";' in net
 assert "requestBetaComments(replies?communityReplyRoot_:communityAppId_," in src and "replies,communityCursor_,keepPage)" in src
@@ -302,3 +302,13 @@ assert 'headerTab(ratingsX,communityRatings_' in screen
 assert 'community_cards::hitTab(x,y)' in src
 assert 'kStickerCommentSize=150' in src
 print("Community tabs share header rendering and touch bounds; comment stickers are enlarged")
+
+comment_retry = net.split("void CommunityPreview::retryCommentRead",1)[1].split("void CommunityPreview::clearComments",1)[0]
+assert "commentReadRetry_.ready(now)" in comment_retry
+assert "requestBetaComments(commentTarget_,commentReplies_,commentCursor_,false,true)" in comment_retry
+assert "requestComments(commentTarget_,commentReplies_,commentCursor_,false,false,true)" in comment_retry
+assert "launchBeta" not in comment_retry and "sendBetaComment" not in comment_retry
+assert "finishCommentRead(now,loaded,!passiveCommentJob_&&!stage_&&allowed)" in net
+assert "!communityRatings_&&!communityDraftPreview_&&!communityStickerPicker_" in src
+assert "(!queueProtected_&&community_.commentRetryPending())" in src
+print("Transient recovery reads the same page and does not replay writes or protected queue reads")

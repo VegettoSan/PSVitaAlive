@@ -8,6 +8,7 @@
 #include "network/community_stats.hpp"
 #include "network/community_catalog_rankings.hpp"
 #include "network/community_comments.hpp"
+#include "network/comment_read_retry.hpp"
 #include "network/community_beta_profile.hpp"
 #include "native_transport.hpp"
 namespace psvitaalive {
@@ -18,7 +19,7 @@ public:
  void tick(const std::string& id,bool allowed,bool loadPublicStats=true,bool allowTrial=false,bool allowCatalogPrefetch=false,bool allowCatalogRanking=false,bool allowPassiveComments=false);
  void refresh();
  bool sendTest();
- bool requestComments(const std::string& target,bool replies,const std::string& cursor,bool stage=false,bool keepPage=false);
+ bool requestComments(const std::string& target,bool replies,const std::string& cursor,bool stage=false,bool keepPage=false,bool retry=false);
  static bool stageAvailable();
  bool stageReady()const{return stageReady_;}
  bool submitStage(std::string code,const std::string& draft);
@@ -49,7 +50,7 @@ public:
  void pollBetaLink();
  void cancelBetaLink();
  bool betaLogout();
- bool requestBetaComments(const std::string&,bool,const std::string&,bool keepPage=false);
+ bool requestBetaComments(const std::string&,bool,const std::string&,bool keepPage=false,bool retry=false);
  bool requestBetaStats();
  bool sendBetaDownloadTrial(const std::string& id,const std::string& appId="dragon-ball-tap-battle");
  std::optional<unsigned> betaDownloadCountFor(const std::string& appId)const{
@@ -70,6 +71,8 @@ public:
  bool takeBetaCommentCheck(std::string_view app,std::string_view parent);
  bool takeBetaPosted(){bool result=betaPosted_;betaPosted_=false;return result;}
  void clearComments();
+ bool commentRetryPending()const{return commentReadRetry_.pending();}
+ void retryCommentRead(uint64_t now,bool authenticated);
  const CommunityPage& comments()const{return commentPage_;}
  const std::string& commentStatus()const{return commentStatus_;}
  bool commentsBusy()const{return thread_>=0&&fetchingComments_;}
@@ -126,7 +129,9 @@ private:
  CatalogRankings rankingVisible_,rankingReceived_;
  CommunityPage commentPage_,receivedPage_;
  std::string commentTarget_,commentCursor_,commentStatus_;
- bool fetchingComments_=false,commentReplies_=false;
+ comment_read::Retry commentReadRetry_;
+ void finishCommentRead(uint64_t now,bool loaded,bool retryAllowed);
+ bool fetchingComments_=false,commentReplies_=false,passiveCommentJob_=false;
  bool stickersEnabled_=false,stickersJob_=false;
  std::atomic<bool> stickersLegacy_{false};
  bool stage_=false,stagePost_=false,stageReady_=false,stageSent_=false;

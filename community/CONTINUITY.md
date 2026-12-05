@@ -506,3 +506,7 @@ Se comprobó además que Register Options genera un desafío real contra `accoun
 
 ### Estándar de desplazamiento del cliente (2026-12-05)
 - [Guía de interfaz](../docs/UI_REDESIGN_INTEGRATION_20261124.md#smooth-scrolling-standard-2026-12-05): todos los desplazamientos deben sentirse fluidos como Catálogo y Stickers, con animación por cruceta/joystick y arrastre táctil directo. Verificado en el código del VPK ya entregado que Comentarios y Respuestas animan el desplazamiento por mando y siguen el dedo; no se modificó el binario y queda pendiente la verificación visual en Vita.
+
+### Recuperación de lectura temporal en Comunidad (2026-12-05)
+- El usuario vio «Comentarios no disponibles con la API actual» al abrir las respuestas de Dragon Ball Tap Battle. La misma raíz devolvió 200 con lista vacía en el GET público, con y sin stickers; no se obtuvo el código de la solicitud original de su Vita. El aviso anterior agrupaba errores de transporte, protocolo y contenido.
+- Mientras la vista siga abierta, hasta tres reintentos GET para errores transitorios, con espera creciente (30 s ante 429). Se conservan el hilo, la página y cualquier comentario ya visible. Durante el reintento aparece la barra, no el aviso anterior. Si el fallo persiste o no es recuperable, se ofrece actualizar con Triángulo. No se reenvía ningún POST, no se reintenta una lectura pasiva durante descargas y no se cambia el servidor.

@@ -127,6 +127,7 @@ bool CommunityPreview::start(bool sending,bool comments,bool stage,bool stagePos
  if(thread_>=0||(!ranking&&!accountJob&&!downloadTrial&&(requestApp.empty()||requestApp.size()>128)))return false;
  catalogPrefetch_=!prefetchId.empty();catalogRanking_=ranking;
  stickersJob_=candidate&&comments&&!passiveComment&&!stickersLegacy_.load();
+ passiveCommentJob_=passiveComment;
  active_=downloadTrial?betaDownloadActiveApp_:requestApp;sending_=sending;fetchingComments_=comments;stage_=stage;stagePost_=stagePost;receivedPage_={};done_.store(false);cancel_.store(false);received_={};http_=code_=0;
  thread_=sceKernelCreateThread("PSVACommunity",entry,passiveComment?0x10000110:0x10000100,128*1024,0,0,nullptr);
  if(thread_<0){status_="COMM_STATUS_WORKER";return false;}
@@ -227,7 +228,7 @@ void CommunityPreview::tick(const std::string& id,bool allowed,bool loadPublicSt
  catalogFactsNow_=now;
  const bool trial=betaJob_==BetaJob::downloadTrial;
  const bool restoring=candidate&&betaRestoring_&&betaJob_==BetaJob::activity;
- if(id!=wanted_){betaRatingRefresh_=false;betaDetailStatsAttempted_=false;resetBetaLink();stageReady_=false;wanted_=id;visible_={};status_.clear();attempted_=false;due_=now+650000;if(!trial&&!restoring)cancel_.store(true);}
+ if(id!=wanted_){commentReadRetry_.reset();betaRatingRefresh_=false;betaDetailStatsAttempted_=false;resetBetaLink();stageReady_=false;wanted_=id;visible_={};status_.clear();attempted_=false;due_=now+650000;if(!trial&&!restoring)cancel_.store(true);}
  const bool passiveComment=allowPassiveComments&&fetchingComments_&&!stage_&&!sending_&&betaJob_==BetaJob::none;
  if(catalogRanking_?!allowCatalogRanking:(catalogPrefetch_?!allowCatalogPrefetch:((trial||restoring)?!allowTrial:!allowed&&!passiveComment)))cancel_.store(true);
  if(betaLinked()&&now>=betaSessionUntil_&&thread_<0){
@@ -265,8 +266,7 @@ void CommunityPreview::tick(const std::string& id,bool allowed,bool loadPublicSt
    }else if(fetchingComments_){
     if(stage_)stageReady_=receivedPage_.valid&&code_==CURLE_OK&&http_==200;
     const bool loaded=receivedPage_.valid&&code_==CURLE_OK&&http_==200;
-    if(loaded)commentPage_=std::move(receivedPage_);
-    commentStatus_=loaded?"COMM_PAGE_LIVE":"COMM_PAGE_ERROR";
+    finishCommentRead(now,loaded,!passiveCommentJob_&&!stage_&&allowed);
     diagnostics::log("[Community] GET "+std::string(commentReplies_?"replies":"comments")+" curl="+std::to_string(code_)+" HTTP="+std::to_string(http_)+" parsed="+std::to_string(commentPage_.valid&&code_==0&&http_==200));
    }else if(stage_){
     stageStats_=received_;
@@ -328,17 +328,39 @@ bool CommunityPreview::requestStageStats(){
  stageStats_={};
  return start(false,false,true);
 }
-bool CommunityPreview::requestComments(const std::string& target,bool replies,const std::string& cursor,bool stage,bool keepPage){
+bool CommunityPreview::requestComments(const std::string& target,bool replies,const std::string& cursor,bool stage,bool keepPage,bool retry){
  if(thread_>=0||!comment_detail::routeId(target)||cursor.size()>2048)return false;
  if(stage){
   if(!stageAvailable()||wanted_!="dragon-ball-tap-battle"||target!=(replies?"psva-preview-root":"dragon-ball-tap-battle"))return false;
  }else if(!replies&&target!=wanted_)return false;
  for(const char c:cursor)if(!((c>='0'&&c<='9')||(c>='a'&&c<='z')||(c>='A'&&c<='Z')||c=='_'||c=='-'))return false;
+ if(!retry)commentReadRetry_.reset();
  commentTarget_=target;commentReplies_=replies;commentCursor_=cursor;if(!keepPage)commentPage_={};
  if(!start(false,true,stage,false,{},false,keepPage)){commentStatus_="COMM_PAGE_ERROR";return false;}
  commentStatus_="COMM_STATUS_LOADING";return true;
 }
+void CommunityPreview::finishCommentRead(uint64_t now,bool loaded,bool retryAllowed){
+ if(loaded){
+  commentReadRetry_.reset();
+  commentPage_=std::move(receivedPage_);commentStatus_="COMM_PAGE_LIVE";return;
+ }
+ const bool temporary=code_==CURLE_COULDNT_RESOLVE_HOST||code_==CURLE_COULDNT_CONNECT||
+  code_==CURLE_OPERATION_TIMEDOUT||code_==CURLE_GOT_NOTHING||code_==CURLE_PARTIAL_FILE||
+  code_==CURLE_RECV_ERROR||code_==CURLE_SEND_ERROR||code_==CURLE_SSL_CONNECT_ERROR;
+ commentStatus_=commentReadRetry_.failed(now,http_,temporary,retryAllowed&&
+  code_!=CURLE_PEER_FAILED_VERIFICATION&&code_!=CURLE_ABORTED_BY_CALLBACK)?
+  "COMM_STATUS_LOADING":"COMM_PAGE_ERROR";
+}
+void CommunityPreview::retryCommentRead(uint64_t now,bool authenticated){
+ if(thread_>=0||!commentReadRetry_.ready(now))return;
+ commentReadRetry_.start();
+ const bool started=authenticated?
+  requestBetaComments(commentTarget_,commentReplies_,commentCursor_,false,true):
+  requestComments(commentTarget_,commentReplies_,commentCursor_,false,false,true);
+ if(!started){commentReadRetry_.reset();commentStatus_="COMM_PAGE_ERROR";}
+}
 void CommunityPreview::clearComments(){
+ commentReadRetry_.reset();
  if(commentsBusy()||(thread_>=0&&stage_))cancel_.store(true);
  if(thread_>=0&&(betaJob_==BetaJob::start||betaJob_==BetaJob::exchange||(betaJob_==BetaJob::stats&&!betaRatingRefresh_)))cancel_.store(true);
  stageReady_=false;stageSent_=false;stageStatus_.clear();stageStats_={};
@@ -450,13 +472,15 @@ bool CommunityPreview::takeBetaCommentCheck(std::string_view app,std::string_vie
  betaMessage_="COMM_COMMENT_CHECKING";
  return true;
 }
-bool CommunityPreview::requestBetaComments(const std::string& target,bool replies,const std::string& cursor,bool keepPage){
+bool CommunityPreview::requestBetaComments(const std::string& target,bool replies,const std::string& cursor,bool keepPage,bool retry){
  if(!betaLinked()||thread_>=0||!comment_detail::routeId(target)||(!replies&&target!=wanted_)||cursor.size()>512)return false;
+ if(!retry)commentReadRetry_.reset();
  commentTarget_=target;commentCursor_=cursor;commentReplies_=replies;
- if(!keepPage)commentPage_={};
- const bool checking=betaMessage_=="COMM_COMMENT_CHECKING";
+ if(!keepPage&&!retry)commentPage_={};
+ const bool checking=!retry&&betaMessage_=="COMM_COMMENT_CHECKING";
  if(!launchBeta(replies?BetaJob::replies:BetaJob::comments)){
   if(keepPage)betaMessage_=checking?"COMM_COMMENT_NOT_CONFIRMED":"COMM_COMMENT_REFRESH_FAILED";
+  commentStatus_="COMM_PAGE_ERROR";
   return false;
  }
  betaCommentRefresh_=keepPage;betaCommentChecking_=checking;
@@ -514,7 +538,9 @@ void CommunityPreview::runBeta(){
  using ::psva::beta::Route;
  ::psva::beta::Reply reply;
  if(!betaTransport_.verified()&&!betaTransport_.request(Route::health,{},{},{},{},cancel_,reply)){
-  code_=reply.transport;return;
+  code_=reply.transport;
+  if(reply.status==429||reply.status>=500)http_=static_cast<int>(reply.status);
+  return;
  }
  Route route=Route::health;
  std::string_view id, page, token=betaJobToken_;
@@ -613,9 +639,11 @@ void CommunityPreview::finishBeta(uint64_t now,bool good){
     beta_profile::clear(betaSession_);resetBetaLink();betaStats_={};betaDownloadConfirmed_.reset();betaRatingRefresh_=false;betaDetailStatsAttempted_=false;betaMessage_="COMM_BETA_SIGNED_OUT";
    }else betaMessage_="COMM_ACCOUNT_SIGN_OUT_ERROR";
   }else if(betaJob_==BetaJob::comments||betaJob_==BetaJob::replies){
-   const bool loaded=receivedPage_.valid;
-   if(loaded)commentPage_=std::move(receivedPage_);
-   commentStatus_=loaded?"COMM_PAGE_LIVE":"COMM_PAGE_ERROR";
+   const bool loaded=receivedPage_.valid&&http_==200&&code_==CURLE_OK;
+   finishCommentRead(now,loaded,true);
+   if(!loaded)diagnostics::log(std::string("[Community] account GET ")+
+    (commentReplies_?"replies":"comments")+" curl="+std::to_string(code_)+
+    " HTTP="+std::to_string(http_)+" retry="+std::to_string(commentRetryPending()));
    if(betaCommentChecking_)betaMessage_=loaded?"COMM_COMMENT_CHECKED":"COMM_COMMENT_NOT_CONFIRMED";
    else if(betaCommentRefresh_)betaMessage_=loaded?"COMM_COMMENT_PUBLISHED":"COMM_COMMENT_REFRESH_FAILED";
   }else if(betaJob_==BetaJob::stats){
