@@ -41,7 +41,7 @@ inline const ControlToken* tokenAt(const char* p, const char* begin) {
         {"START", &ctrl_start}, {"Start", &ctrl_start},
         {"△", &ctrl_triangle_classic}, {"□", &ctrl_square_classic},
         {"○", &ctrl_circle_classic}, {"×", &ctrl_cross_classic},
-        {"✕", &ctrl_cross_classic}, {"→", &ctrl_dpad_right}, {"←", &ctrl_dpad_left},
+        {"✕", &ctrl_cross_classic}, {"→", &ctrl_dpad_right}, {"←", &ctrl_dpad_left}, {"↑", &ctrl_dpad_up}, {"↓", &ctrl_dpad_down},
         {"X", &ctrl_cross_classic}, {"O", &ctrl_circle_classic}
     };
     auto boundary = [](char c) {

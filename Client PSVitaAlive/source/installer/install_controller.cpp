@@ -1,4 +1,7 @@
 #include "installer/install_controller.hpp"
+#if defined(PSVA_ACCOUNT_BETA_ENABLED) || defined(PSVA_COMMUNITY_RELEASE_CANDIDATE)
+#include <openssl/rand.h>
+#endif
 #include "network/parallel_archive_download.hpp"
 #include "network/connectivity_state.hpp"
 #include "update/installed_release_tracker.hpp"
@@ -1011,7 +1014,8 @@ bool InstallController::requestInstall(
     uint64_t expectedBytes,
     const std::string& pluginSection,
     const std::string& pluginLine,
-    bool installAllSpaceApproved
+    bool installAllSpaceApproved,
+    [[maybe_unused]] bool primaryHomebrewDownload
 ) {
     if (installedDataProtectionActive() || ((queueProtectionActive() || ownsQueuedStep()) && !queuedDispatching_) || url.empty() || fileName.empty() || busy()) return false;
     // Game Files / Data Files are extraction-only. Do not enqueue a download
@@ -1224,6 +1228,17 @@ bool InstallController::requestInstall(
     }
 
     if (auto* download=downloads_.findJob(jobId)) {
+#ifdef PSVA_COMMUNITY_RELEASE_CANDIDATE
+        if (beta_download::eligibleCandidate(pendingAppId_, pendingTitleId_, linkType,
+                FormatDetector::extensionOf(fileName), wantBgdl || pkgInstall,
+                isZipExtraction || !zipDestination.empty(), primaryHomebrewDownload))
+            download->betaDownloadGeneration = betaDownloadOutbox_.captureGeneration();
+#elif defined(PSVA_ACCOUNT_BETA_ENABLED)
+        if (beta_download::eligible(pendingAppId_, pendingTitleId_, linkType,
+                FormatDetector::extensionOf(fileName), wantBgdl || pkgInstall,
+                isZipExtraction || !zipDestination.empty()))
+            download->betaDownloadGeneration = betaDownloadOutbox_.captureGeneration();
+#endif
         download->queueManaged=ownsQueuedStep();
         if(ownsQueuedStep())bindQueuedSignals(download);
     }
@@ -1649,11 +1664,15 @@ bool InstallController::startQueuedStep(const queue::Session& session, queue::To
         if(!restored) {queuedToken_={};setStage("Idle");setState(InstallStatus::State::Idle,"Ready");}
         return restored;
     }
+    bool primaryHomebrewDownload = false;
+#ifdef PSVA_COMMUNITY_RELEASE_CANDIDATE
+    primaryHomebrewDownload = step.primaryHomebrewDownload;
+#endif
     const bool started = !step.savedZipPath.empty()
         ?requestSavedZipExtraction(job.appId,job.titleId,step.savedZipPath)
         :requestInstall(step.url, step.fileName, step.destination,
             step.zrif, step.linkType, step.contentId, job.name, step.expectedBytes,
-            step.pluginSection, step.pluginLine, false); // never reuse stale space approval
+            step.pluginSection, step.pluginLine, false, primaryHomebrewDownload); // no stale space approval
     queuedDispatching_ = false;
     if (!started && static_cast<InstallStatus::State>(state_.load()) == InstallStatus::State::Idle) {
         setStage("Preparing");
@@ -2350,6 +2369,18 @@ int InstallController::workerMain() {
     current_.store(0);
     total_.store(0);
     speed_.store(0);
+#if defined(PSVA_ACCOUNT_BETA_ENABLED) && !defined(PSVA_COMMUNITY_RELEASE_CANDIDATE)
+    // Reaching here proves this network job succeeded and its bytes finalized.
+    // This is intentionally independent of the result of the subsequent install.
+    if (beta_download::countsFinalization(job->betaDownloadGeneration, job->downloadedSize,
+                                         job->bytesBeforeTransfer) &&
+        job->betaDownloadGeneration == betaDownloadOutbox_.captureGeneration()) {
+        std::array<unsigned char,16> random{};
+        if (RAND_bytes(random.data(), static_cast<int>(random.size())) == 1) {
+            betaDownloadOutbox_.publish(job->betaDownloadGeneration, beta_download::makeUuidV4(random));
+        }
+    }
+#endif
     // With direct segmented ZIP/VPK, DownloadManager has already closed and
     // renamed every range and checked the authoritative combined size.
     // Avoid an unconditional 3-second delay on each successful transfer.
@@ -2521,6 +2552,19 @@ int InstallController::workerMain() {
 
     FormatDetector payloadDetector;
     const DetectResult downloadedPayload = payloadDetector.detectFile(job->finalPath);
+#ifdef PSVA_COMMUNITY_RELEASE_CANDIDATE
+    // Reuse the installer’s payload check; a .vpk name alone cannot vouch for
+    // an HTML/error body. Report a completed transfer, never an install result.
+    if (downloadedPayload.matchedByMagic && downloadedPayload.format == FileFormat::Vpk &&
+        beta_download::countsFinalization(job->betaDownloadGeneration, job->downloadedSize,
+                                         job->bytesBeforeTransfer) &&
+        job->betaDownloadGeneration == betaDownloadOutbox_.captureGeneration()) {
+        std::array<unsigned char, 16> random{};
+        if (RAND_bytes(random.data(), static_cast<int>(random.size())) == 1)
+            betaDownloadOutbox_.publish(job->betaDownloadGeneration, pendingAppId_,
+                                        beta_download::makeUuidV4(random));
+    }
+#endif
     // VPK-looking ZIPs are still recoverable when the user requested extraction.
     // Keep this in sync with InstallDispatcher ZIP routing.
     const bool zipRecoveryCandidate = !activeZipDestination_.empty() &&

@@ -9,9 +9,9 @@ struct DetailGalleryRect {
     bool intersects(int top,int bottom)const{return w>0&&h>0&&y<bottom&&y+h>top;}
 };
 struct DetailExpandedLayout {
-    static constexpr int catalogWidth=240,detailWidth=720,compactRow=64,header=124;
+    static constexpr int catalogWidth=240,detailWidth=720,compactRow=64,header=152;
     static constexpr int bodyLine=29,section=36,meta=34,gap=20,previewHeight=216,galleryBlock=250;
-    static constexpr int actionWidth=210,actionHeight=42,actionY=59,actionRight=14;
+    static constexpr int actionWidth=210,actionHeight=42,actionY=104,actionRight=14;
     static constexpr DetailGalleryRect modal{70,24,820,496},modalImage{108,60,744,418};
     static DetailGalleryRect preview(int x,int w,int y){
         const int width=std::max(0,std::min(384,w-100));
@@ -32,7 +32,10 @@ struct DetailExpandedLayout {
         if(count>1){r.x-=gallerySideReach;r.w+=2*gallerySideReach;}
         return r;
     }
-    static DetailGalleryRect action(int x,int y,int w){return {x+w-actionRight-actionWidth,y+actionY,actionWidth,actionHeight};}
+    static DetailGalleryRect action(int x,int y,int w){return {x+std::min(178,std::max(12,w-actionWidth-12)),y+actionY,actionWidth,actionHeight};}
+    static DetailGalleryRect downloads(int x,int y,int w){return {x+w-321,y+12,150,64};}
+    static DetailGalleryRect ratings(int x,int y,int w){return {x+w-164,y+12,152,64};}
+    static DetailGalleryRect comments(int x,int y,int w){return {x+w-321,y+83,309,51};}
     static int detailWidthAt(float p){return static_cast<int>(detailWidth*std::max(0.f,std::min(1.f,p)));}
 };
 // Confirmation rectangles are shared by drawing and touch; other wizard phases retain their layout.

@@ -1,0 +1,202 @@
+// Private beta candidate. Never deploy as the public community Worker.
+import publicReader,{readComments} from "../src/worker.js";
+import {buildDownloadTrial} from "./download-trial.mjs";
+import {buildPasskeys} from "./passkeys.mjs";
+import {validPepper} from "./recovery.mjs";
+import {
+ headers,
+ json,
+ error,
+ notFound,
+ unauthorized,
+ random,
+ sum,
+ digest,
+ sql,
+ query,
+ batch,
+ cookie,
+ secureCookie,
+ redirect,
+ input,
+ extractId,
+ identity,
+ liveSession,
+ sessionArgs,
+ budget,
+ limitResponse,
+ deviceStart,
+ deviceExchange,
+ approve,
+ devices,
+ revokeDevice,
+ logout,
+ postComment,
+ editComment,
+ ratingVersion,
+ rating,
+ exactRatingStats,
+ exactCommentRatings,
+ report,
+ moderator,
+ reportQueue,
+ moderate,
+ rotateVitaRecovery} from "../accounts/actions.mjs";
+const PREFIX="/v1/beta/";
+const MATCH_TOKEN=/^[a-f0-9]{64}$/;
+const LOGIN_COOKIE="__Host-psva_beta_login";
+const SESSION_COOKIE="__Host-psva_beta_session";
+const GITHUB="https://github.com";
+const GITHUB_API="https://api.github.com";
+const WEB_TTL=8*60*60;
+const base64url=v=>btoa(String.fromCharCode(...v)).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"");
+const loginReady=env=>typeof env.GITHUB_CLIENT_ID==="string"&&/^[A-Za-z0-9_]{8,64}$/.test(env.GITHUB_CLIENT_ID)&&typeof env.GITHUB_CLIENT_SECRET==="string"&&env.GITHUB_CLIENT_SECRET.length>=20;
+async function beginLogin(request,env,db,origin){
+ if(!loginReady(env)||request.headers.get("Origin")!==origin)return notFound();
+ if(!await budget(db,"oauth-start",20))return limitResponse();
+ const state=random(),verifier=random();
+ await batch(db,[sql(db,"DELETE FROM beta_oauth_challenges WHERE expires_at<=unixepoch()"),
+  sql(db,"DELETE FROM beta_budget WHERE minute<unixepoch()/60-1440"),
+  sql(db,"INSERT INTO beta_oauth_challenges(state_hash,expires_at) VALUES(?,unixepoch()+300)",await digest(state))]);
+ const dest=new URL("/login/oauth/authorize",GITHUB);
+ dest.search=new URLSearchParams({client_id:env.GITHUB_CLIENT_ID,redirect_uri:origin+PREFIX+"auth/github/callback",
+  state,code_challenge:base64url(await sum(verifier)),code_challenge_method:"S256",scope:"",allow_signup:"false"}).toString();
+ return redirect(dest.href,[secureCookie(LOGIN_COOKIE,state+"."+verifier,300,"Lax")]);
+}
+async function githubIdentity(githubFetch,env,origin,authorization,verifier){
+ const config=new URLSearchParams({client_id:env.GITHUB_CLIENT_ID,client_secret:env.GITHUB_CLIENT_SECRET,
+  code:authorization,code_verifier:verifier,redirect_uri:origin+PREFIX+"auth/github/callback"});
+ const r=await githubFetch(GITHUB+"/login/oauth/access_token",{method:"POST",body:config,redirect:"manual",
+  signal:AbortSignal.timeout(6000),headers:{Accept:"application/json"}});
+ if(!r.ok)return null;
+ const token=(await r.json()).access_token;
+ if(typeof token!=="string"||!/^[A-Za-z0-9_]{16,200}$/.test(token))return null;
+ const profile=await githubFetch(GITHUB_API+"/user",{redirect:"manual",signal:AbortSignal.timeout(6000),
+  headers:{Authorization:"Bearer "+token,Accept:"application/vnd.github+json","User-Agent":"PSVitaAlive-Private-Beta"}});
+ if(!profile.ok)return null;
+ const me=await profile.json();
+ if(!Number.isSafeInteger(me.id)||me.id<1||typeof me.login!=="string"||!/^[a-zA-Z0-9-]{1,39}$/.test(me.login))return null;
+ return {subject:String(me.id),name:me.login};
+}
+async function completeLogin(request,env,db,origin,githubFetch){
+ if(!loginReady(env))return notFound();
+ const params=new URL(request.url).searchParams;
+ const state=params.get("state"),authorization=params.get("code");
+ const [saved,verifier,extra]=cookie(request,LOGIN_COOKIE).split(".");
+ if(!MATCH_TOKEN.test(state??"")||saved!==state||!MATCH_TOKEN.test(verifier??"")||extra!==undefined||
+  params.getAll("state").length!==1||params.getAll("code").length!==1||!/^[-A-Za-z0-9_]{1,160}$/.test(authorization??""))return unauthorized();
+ const taken=await query(db,"DELETE FROM beta_oauth_challenges WHERE state_hash=? AND expires_at>unixepoch() RETURNING state_hash",await digest(state));
+ if(taken.length!==1)return unauthorized();
+ const info=await githubIdentity(githubFetch,env,origin,authorization,verifier);
+ if(!info)return unauthorized();
+ const users=await query(db,`INSERT INTO users(id,provider,provider_subject,display_name)
+   SELECT ?,'github',?,? WHERE EXISTS(SELECT 1 FROM beta_invites WHERE subject=? AND enabled=1)
+   ON CONFLICT(provider,provider_subject) DO UPDATE SET display_name=excluded.display_name WHERE users.status='active'
+   RETURNING id`,crypto.randomUUID(),info.subject,info.name,info.subject);
+ if(users.length!==1)return error("Not invited to the private beta",403);
+ const token=random(), hash=await digest(token);
+ await batch(db,[sql(db,"INSERT INTO sessions(token_hash,user_id,expires_at) VALUES(?,?,unixepoch()+?)",hash,users[0].id,WEB_TTL),
+  sql(db,"INSERT INTO beta_session_context(token_hash,kind,public_id) VALUES(?,'web',?)",hash,crypto.randomUUID())]);
+ return redirect("/beta/",[secureCookie(LOGIN_COOKIE,"",0,"Lax"),secureCookie(SESSION_COOKIE,token,WEB_TTL)]);
+}
+import {page,script,css} from "./panel.mjs";
+const assets={"/beta/":[page,"text/html; charset=utf-8"],"/beta/panel.js":[script,"text/javascript; charset=utf-8"],
+ "/beta/panel.css":[css,"text/css; charset=utf-8"]};
+export function buildBeta({githubFetch=globalThis.fetch,passkeyLibrary}={}){
+ const downloadTrial=buildDownloadTrial({query,sql,batch,input,budget,limitResponse,json,notFound,unauthorized,liveSession,sessionArgs});
+ const passkeyAuth=buildPasskeys({sql,query,batch,random,digest,cookie,secureCookie,input,budget,limitResponse,json,notFound,unauthorized,identity},passkeyLibrary);
+ return {async fetch(request,env){
+  const u=new URL(request.url),origin=env?.BETA_ORIGIN,db=env?.BETA_DB;
+  if(env?.BETA_ACCOUNT_WRITES!=="true"||env.DB||!db||
+   !/^https:\/\/[a-z0-9-]+(?:\.[a-z0-9-]+)+$/.test(origin??"")||
+   origin==="https://api-psvitaalive.vegettosandev.com"||u.origin!==origin)return notFound();
+  const method=request.method,path=u.pathname;
+  if(!(path.startsWith(PREFIX)||Object.hasOwn(assets,path))||u.search.length>2048)return notFound();
+  if(!["passkey","github-lab"].includes(env.BETA_AUTH_MODE))return notFound();
+  const passkeyMode=env.BETA_AUTH_MODE==="passkey";
+  const provider=passkeyMode?"passkey":"github";
+  if(passkeyMode&&!validPepper(env.BETA_PASSKEY_PEPPER))return notFound();
+  try {
+   const marker=await query(db,"SELECT purpose FROM beta_scope WHERE singleton=1");
+   if(marker.length!==1||marker[0].purpose!=="isolated-accounts-v1")return notFound();
+   const storeQuery=path==="/beta/"&&/^\?from=store-preview(?:&title_id=[A-Z0-9]{9})?$/.test(u.search);
+   if(method==="GET"&&Object.hasOwn(assets,path)&&(!u.search||storeQuery)){
+    let [body,type]=assets[path];
+    if(passkeyMode&&path==="/beta/")body=body.replace('id="signed-out"','id="signed-out" hidden').replace('id="passkey-login" hidden','id="passkey-login"');
+    return new Response(body,{headers:{...headers,"Content-Type":type,"X-Robots-Tag":"noindex, nofollow",
+     "Content-Security-Policy":"default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src https://vegettosan.github.io/PSVitaAlive/assets/logo/PSVitaAlive_Store_logo_text.png; frame-ancestors 'none'; base-uri 'none'; form-action 'self' https://github.com"}});
+   }
+   if(path===PREFIX+"health"&&method==="GET"&&!u.search)
+    return json({service:"PSVitaAlive Private Beta",protocol:1});
+   if(path.startsWith(PREFIX+"passkeys/"))return await passkeyAuth(request,env,db,origin);
+   if(passkeyMode&&path.startsWith(PREFIX+"auth/github/"))return notFound();
+   if(path===PREFIX+"auth/github/callback"&&method==="GET"&&!passkeyMode)return await completeLogin(request,env,db,origin,githubFetch);
+   // GET pages for authenticated beta testers use only the catalog reader,
+   // against the ISOLATED D1, without forwarding credentials or extra flags.
+   const read=method==="GET"&&/^\/(?:apps\/[^/]+\/(?:comments|stats)|comments\/[^/]+\/replies)$/.test(path.slice(PREFIX.length-1));
+   if(u.search&&!read)return notFound();
+   if(path===PREFIX+"auth/github/start"&&method==="POST"&&!passkeyMode)return await beginLogin(request,env,db,origin);
+   if(path===PREFIX+"device/start"&&method==="POST")return await deviceStart(request,db);
+   if(path===PREFIX+"device/exchange"&&method==="POST")return await deviceExchange(request,db,provider);
+   const user=await identity(request,db,origin,provider);
+   if(!user)return unauthorized();
+   if(path===downloadTrial.path)return await downloadTrial.write(request,env,db,user);
+   if(read){
+    const dest=origin+path.slice(PREFIX.length-1).replace(/^\//,"/v1/")+u.search;
+    const clean=new Request(dest), url=new URL(dest);
+    const roots=/^\/v1\/apps\/([^/]+)\/comments$/.exec(url.pathname);
+    const replies=/^\/v1\/comments\/([^/]+)\/replies$/.exec(url.pathname);
+    const version=ratingVersion(request);
+    const commentPage=roots||replies;
+    const r=(version==="1"||version==="2"||version==="3")&&commentPage
+     ?await readComments(clean,{DB:db},url,roots?"roots":"replies",commentPage[1],version!=="3",version!=="1")
+     :await publicReader.fetch(clean,{DB:db});
+    if(version==="3"&&r.ok){
+     const value=await r.json();
+     if(commentPage)return json(await exactCommentRatings(db,value));
+     return json(await downloadTrial.intoStats(env,db,value.id,await exactRatingStats(db,user,value)));
+    }
+    const h=new Headers(r.headers);h.set("Cache-Control","no-store");
+    return new Response(r.body,{status:r.status,headers:h});
+   }
+   if(method==="GET"&&path===PREFIX+"me/activity"&&user.kind==="vita"){
+    const [row]=await query(db,`SELECT u.display_name,
+      (SELECT COUNT(*) FROM comments c JOIN apps a ON a.id=c.app_id
+        WHERE c.user_id=u.id AND c.status='visible' AND a.active=1) AS comments_count,
+      (SELECT COUNT(DISTINCT r.app_id) FROM ratings r JOIN apps a ON a.id=r.app_id
+        WHERE r.user_id=u.id AND a.active=1) AS rated_apps_count
+      FROM users u WHERE u.id=? AND u.status='active'`,user.user_id);
+    return row?json(row):unauthorized();
+   }
+   if(method==="GET"&&path===PREFIX+"me")return json({signed_in:true,kind:user.kind,passkeys:passkeyMode,moderation:moderator(user)});
+   if(method==="GET"&&path===PREFIX+"moderation/reports")return await reportQueue(db,user);
+   const review=/^\/v1\/beta\/moderation\/(comments|reports)\/([^/]+)$/.exec(path);
+   if(method==="POST"&&review){
+    if(!moderator(user))return notFound();
+    if(!await budget(db,"moderator-"+user.user_id,12))return limitResponse();
+    return await moderate(request,db,user,review[1],extractId(review[2]));
+   }
+   if(method==="POST"&&path===PREFIX+"me/recovery-codes"&&passkeyMode)
+    return await rotateVitaRecovery(request,db,user,env.BETA_PASSKEY_PEPPER);
+   if(method==="GET"&&path===PREFIX+"devices")return await devices(db,user);
+   if(method==="POST"&&path===PREFIX+"auth/logout")return await logout(db,user);
+   const device=/^\/v1\/beta\/devices\/([^/]+)$/.exec(path);
+   if(method==="DELETE"&&device)return await revokeDevice(db,user,extractId(device[1]));
+   if(method!=="POST"&&method!=="PUT"&&method!=="PATCH")return notFound();
+   const write=/^\/v1\/beta\/apps\/([^/]+)\/(comments|rating)$/.exec(path);
+   const edit=/^\/v1\/beta\/comments\/([^/]+)(\/report)?$/.exec(path);
+   const pairing=path===PREFIX+"device/approve"&&method==="POST";
+   const canWrite=(write&&((write[2]==="comments"&&method==="POST")||(write[2]==="rating"&&method==="PUT")))||
+    (edit&&((edit[2]&&method==="POST")||(!edit[2]&&method==="PATCH")));
+   if(!pairing&&!canWrite)return notFound();
+   if(!await budget(db,"user-"+user.user_id,pairing?5:12))return limitResponse();
+   if(pairing)return await approve(request,db,user);
+   if(write)return write[2]==="comments"?await postComment(request,db,user,extractId(write[1])):await rating(request,db,user,extractId(write[1]));
+   return edit[2]?await report(request,db,user,extractId(edit[1])):await editComment(request,db,user,extractId(edit[1]));
+  }catch(e){
+   if(e instanceof SyntaxError||e instanceof TypeError||e instanceof URIError)return error("Invalid request",400);
+   return error("Beta service unavailable",503);
+  }
+ }};
+}
+export default buildBeta();

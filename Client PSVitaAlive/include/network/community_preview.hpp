@@ -1,0 +1,116 @@
+#pragma once
+#include <atomic>
+#include <array>
+#include <string>
+#include <optional>
+#include <cstdint>
+#include <psp2/kernel/threadmgr.h>
+#include "network/community_stats.hpp"
+#include "network/community_comments.hpp"
+#include "network/community_beta_profile.hpp"
+#include "native_transport.hpp"
+namespace psvitaalive {
+class CommunityPreview {
+public:
+ CommunityPreview();
+ ~CommunityPreview(){shutdown();}
+ void tick(const std::string& id,bool allowed,bool loadPublicStats=true,bool allowTrial=false);
+ void refresh();
+ bool sendTest();
+ bool requestComments(const std::string& target,bool replies,const std::string& cursor,bool stage=false);
+ static bool stageAvailable();
+ bool stageReady()const{return stageReady_;}
+ bool submitStage(std::string code,const std::string& draft);
+ bool requestStageStats();
+ const CommunityStats& stageStats()const{return stageStats_;}
+ bool takeStageSent(){const bool sent=stageSent_;stageSent_=false;return sent;}
+ const std::string& stageStatus()const{return stageStatus_;}
+ static bool accountBetaAvailable();
+ static const char* accountBetaSite();
+ static std::string accountPortalUrl();
+ bool betaLinked()const{return !betaSession_.empty()&&!betaRestoring_;}
+ bool betaRestoring()const{return betaRestoring_;}
+ bool betaSessionPersisted()const{return betaSessionPersisted_;}
+ const beta_profile::Activity& betaActivity()const{return betaActivity_;}
+ void loadBetaSession();
+ bool requestBetaActivity();
+ bool rotateBetaRecovery();
+ void clearBetaRecovery();
+ const beta_profile::RecoveryPack& betaRecoveryCodes()const{return betaRecoveryCodes_;}
+ bool betaPairing()const{return !betaLink_.secret.empty();}
+ const std::string& betaCode()const{return betaLink_.code;}
+ const std::string& betaMessage()const{return betaMessage_;}
+ const CommunityStats& betaStats()const{return betaStatsFor(wanted_);}
+ const CommunityStats& betaStatsFor(const std::string& id)const{
+  return betaStatsId_==id&&betaLinked()?betaStats_:emptyBetaStats_;
+ }
+ bool beginBetaLink();
+ void pollBetaLink();
+ void cancelBetaLink();
+ bool betaLogout();
+ bool requestBetaComments(const std::string&,bool,const std::string&,bool keepPage=false);
+ bool requestBetaStats();
+ bool sendBetaDownloadTrial(const std::string& id,const std::string& appId="dragon-ball-tap-battle");
+ std::optional<unsigned> betaDownloadCountFor(const std::string& appId)const{
+  if(!betaLinked())return std::nullopt;
+  const auto& s=betaStatsFor(appId);
+  if(betaDownloadConfirmed_&&betaDownloadConfirmedApp_==appId&&(!s.valid||*betaDownloadConfirmed_>s.downloads))
+   return betaDownloadConfirmed_;
+  return s.valid?std::optional<unsigned>{s.downloads}:std::nullopt;
+ }
+ std::optional<unsigned> betaDownloadCount()const{return betaDownloadCountFor(wanted_);}
+ std::string takeBetaDownloadTrialAck(){std::string id;id.swap(betaDownloadAck_);return id;}
+ bool sendBetaComment(const std::string&,const std::string&);
+ bool sendBetaRating(int halfTicks);
+ bool betaRatingSending()const{return betaJob_==BetaJob::vote||betaRatingRefresh_;}
+ bool betaCommentSending()const{return betaJob_==BetaJob::post||betaCommentRefresh_||betaMessage_=="COMM_COMMENT_REFRESH";}
+ bool takeBetaPosted(){bool result=betaPosted_;betaPosted_=false;return result;}
+ void clearComments();
+ const CommunityPage& comments()const{return commentPage_;}
+ const std::string& commentStatus()const{return commentStatus_;}
+ bool commentsBusy()const{return thread_>=0&&fetchingComments_;}
+ void shutdown();
+ const CommunityStats& stats()const{return visible_;}
+ const std::string& status()const{return status_;}
+ const std::string& id()const{return wanted_;}
+ bool busy()const{return thread_>=0;}
+private:
+ static int entry(SceSize,void*);
+ void run();
+ enum class BetaJob { none, start, exchange, comments, replies, stats, post, vote, signout, activity, recovery, downloadTrial };
+ bool launchBeta(BetaJob);
+ void runBeta();
+ void finishBeta(uint64_t,bool);
+ void resetBetaLink();
+ ::psva::beta::Transport betaTransport_;
+ BetaJob betaJob_=BetaJob::none;
+ beta_profile::Link betaLink_{},betaLinkReceived_{};
+ uint64_t betaUntil_=0,betaPollAt_=0,betaSessionUntil_=0;
+ bool betaRestoreRead_=false,betaRestoring_=false,betaSessionPersisted_=false;
+ bool betaRecoveryVisible_=false,betaRecoveryReceivedValid_=false;
+ beta_profile::RecoveryPack betaRecoveryCodes_{},betaRecoveryReceived_{};
+ beta_profile::Activity betaActivity_{},betaActivityReceived_{};
+ bool betaBeginPending_=false,betaPosted_=false,betaCommentRefresh_=false;
+ bool betaRatingRefresh_=false,betaDetailStatsAttempted_=false;
+ std::string betaSession_,betaSessionReceived_,betaJobToken_,betaJobSecret_,betaPayload_,betaMessage_;
+ std::string betaDownloadId_,betaDownloadAck_;
+ uint64_t betaDownloadRetryAt_=0;
+ std::optional<unsigned> betaDownloadConfirmed_,betaDownloadReply_;
+ unsigned betaSecondsReceived_=0;
+ CommunityStats betaStats_,emptyBetaStats_;
+ std::string betaStatsId_,betaDownloadActiveApp_,betaDownloadConfirmedApp_;
+ bool start(bool sending,bool comments=false,bool stage=false,bool stagePost=false);
+ SceUID thread_=-1;
+ std::atomic<bool> cancel_{false},done_{false};
+ std::string wanted_,active_,status_;
+ CommunityStats visible_,received_,stageStats_;
+ CommunityPage commentPage_,receivedPage_;
+ std::string commentTarget_,commentCursor_,commentStatus_;
+ bool fetchingComments_=false,commentReplies_=false;
+ bool stage_=false,stagePost_=false,stageReady_=false,stageSent_=false;
+ std::string stageCode_,stagePayload_,stageStatus_;
+ bool sending_=false,attempted_=false;
+ int http_=0,code_=0;
+ uint64_t due_=0;
+};
+}

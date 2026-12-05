@@ -2,7 +2,7 @@ name: Build PS Vita Client
 
 on:
   push:
-    branches: [main, fix/storage-controller-edge-20261126, feature/download-queue-manager, feature/ui-redesign, diagnostics/catalog-startup-trace-20261012, fix/catalog-startup-nonblocking-20261012, fix/image-download-throughput-20261012, fix/async-image-buckets-20261012, fix/async-ux0-space-20261012, fix/event-driven-ux0-space-20261012]
+    branches: [main, feature/community-client-preview, fix/storage-controller-edge-20261126, feature/download-queue-manager, feature/ui-redesign, diagnostics/catalog-startup-trace-20261012, fix/catalog-startup-nonblocking-20261012, fix/image-download-throughput-20261012, fix/async-image-buckets-20261012, fix/async-ux0-space-20261012, fix/event-driven-ux0-space-20261012]
     paths:
       - "Client PSVitaAlive/**"
       - "tests/test_*.cpp"
@@ -12,6 +12,7 @@ on:
       - "tests/test_installed_storage_readability.py"
       - "tests/test_provider_neutral_ui_copy.py"
       - "tests/test_ui_skin_coverage.py"
+      - "tests/test_community_ui_assets.py"
       - "scripts/catalog_schema_v2_consumers_test.py"
       - "scripts/catalog_schema_v2.py"
       - "web/js/catalog-schema-v2.js"
@@ -28,6 +29,7 @@ on:
       - "tests/test_installed_storage_readability.py"
       - "tests/test_provider_neutral_ui_copy.py"
       - "tests/test_ui_skin_coverage.py"
+      - "tests/test_community_ui_assets.py"
       - "scripts/catalog_schema_v2_consumers_test.py"
       - "scripts/catalog_schema_v2.py"
       - "web/js/catalog-schema-v2.js"
@@ -58,6 +60,12 @@ jobs:
 
       - name: Verify Vita and web catalog field mappings
         run: python3 scripts/catalog_schema_v2_consumers_test.py
+
+      - name: Test isolated beta download completion mailbox
+        run: |
+          c++ -std=c++17 -Wall -Wextra -Werror -pthread -I"Client PSVitaAlive/include" \
+            tests/test_beta_download_capture.cpp -o /tmp/psvitaalive-beta-download-capture
+          /tmp/psvitaalive-beta-download-capture
 
       - name: Test automatic download recovery policy
         run: |
@@ -374,12 +382,20 @@ jobs:
           /tmp/psvitaalive-skin/bin/pip install Pillow==12.3.0 CairoSVG==2.8.2
           /tmp/psvitaalive-skin/bin/python "Client PSVitaAlive/tools/prepare_skin.py"
 
+      - name: Check community assets and localizations
+        run: python3 tests/test_community_ui_assets.py
+
+      - name: Test community statistics parser
+        run: |
+          c++ -std=c++17 -Wall -Wextra -Werror -I"Client PSVitaAlive/include" tests/test_community_stats.cpp "Client PSVitaAlive/source/network/community_stats_parser.cpp" -o /tmp/test-community-stats
+          /tmp/test-community-stats
+
       - name: Build with official VitaSDK image
         shell: bash
         run: |
           set -euo pipefail
           docker pull vitasdk/vitasdk:2026.08
-          docker run --rm \
+          docker run --rm -e GITHUB_REF \
             -v "$PWD:/workspace" \
             -w "/workspace/Client PSVitaAlive" \
             vitasdk/vitasdk:2026.08 \
@@ -416,7 +432,7 @@ jobs:
         if: success()
         uses: actions/upload-artifact@v4
         with:
-          name: PSVitaAlive-ui-redesign-${{ github.sha }}
+          name: ${{ github.ref == 'refs/heads/main' && 'PSVitaAlive-ui-redesign-' || 'PSVitaAlive-community-preview-' }}${{ github.sha }}
           path: Client PSVitaAlive/build-ci/PSVitaAlive.vpk
           if-no-files-found: error
           retention-days: 14

@@ -463,6 +463,12 @@ int main(){
         const std::string& titleId, std::string& name, std::string& icon) {
         return catalogs.savedZipAppDisplay(appId, titleId, name, icon);
     });
+#ifdef PSVA_COMMUNITY_RELEASE_CANDIDATE
+    screen.setBetaDownloadTrialCallbacks(
+        [&installer](bool enabled){installer.setBetaDownloadTrialEnabled(enabled);},
+        [&installer](){return installer.peekCommunityDownload();},
+        [&installer](const std::string& id){installer.acknowledgeBetaDownloadTrial(id);});
+#endif
     screen.setInstallAcknowledgeCallback([&installer](){ installer.acknowledgeResult(); });
     screen.setInstallZipRecoveryCallback([&installer, &screen](bool keep, std::string& savedPath){ const bool resolved=installer.resolveZipRecovery(keep, &savedPath); if(resolved) screen.requestUx0SpaceRefresh(); return resolved; });
     screen.setDeleteSavedZipCallback([&installer, &screen](const std::string& appId, const std::string& titleId, const std::string& archivePath){
@@ -527,13 +533,20 @@ int main(){
             auto job=newJob(item,false); q::Step step;
             step.url=item.downloadUrl; step.fileName=item.downloadFileName;
             step.destination=zipDestination; step.zrif=zrif; step.linkType=ltype;
-            step.contentId=cid; step.expectedBytes=exp; job.steps.push_back(std::move(step));
+            step.contentId=cid; step.expectedBytes=exp;
+            bool primaryHomebrewDownload=false;
+#ifdef PSVA_COMMUNITY_RELEASE_CANDIDATE
+            primaryHomebrewDownload=screen.activeCatalog()==psvitaalive::ui::CatalogType::Homebrew;
+            step.primaryHomebrewDownload=primaryHomebrewDownload;
+#endif
+            job.steps.push_back(std::move(step));
             const int queued=submitQueue(std::move(job));
             if(queued>=0) return queued==1;
             installer.setPendingCatalogMeta(item.id, item.version, item.versionDate, 0, item.titleId);
             screen.setInstallDisplayItem(item);
             screen.prepareForHeavyWork();
-            const bool started = installer.requestInstall(item.downloadUrl,item.downloadFileName,zipDestination,zrif,ltype,cid,item.name,exp);
+            const bool started = installer.requestInstall(item.downloadUrl,item.downloadFileName,zipDestination,zrif,ltype,cid,item.name,exp,
+                {},{},false,primaryHomebrewDownload);
             if (!started) screen.clearInstallDisplayItem();
             return started;
         }},[&installer](){return installStatusText(installer.status());});
@@ -587,6 +600,10 @@ int main(){
         }
         step.url=requestItem.downloadUrl; step.fileName=requestItem.downloadFileName;
         step.destination=zipDestination; step.zrif=link.zrif; step.linkType=link.type;
+#ifdef PSVA_COMMUNITY_RELEASE_CANDIDATE
+        step.primaryHomebrewDownload=screen.activeCatalog()==psvitaalive::ui::CatalogType::Homebrew &&
+            !item.downloadUrl.empty() && link.url==item.downloadUrl;
+#endif
         step.contentId=link.contentId; step.pluginSection=link.section; step.pluginLine=link.line;
         step.expectedBytes=psvitaalive::chooseSelectedLinkSizeBytes(
             parseCatalogSizeBytes(link.size),parseCatalogSizeBytes(item.size),link.url,item.downloadUrl);
@@ -606,7 +623,13 @@ int main(){
         screen.setInstallDisplayItem(item); screen.prepareForHeavyWork();
         const bool started=installer.requestInstall(step.url,step.fileName,step.destination,
             step.zrif,step.linkType,step.contentId,item.name,step.expectedBytes,
-            step.pluginSection,step.pluginLine,screen.installAllSpaceApproved());
+            step.pluginSection,step.pluginLine,screen.installAllSpaceApproved(),
+#ifdef PSVA_COMMUNITY_RELEASE_CANDIDATE
+            step.primaryHomebrewDownload
+#else
+            false
+#endif
+        );
         if(!started) screen.clearInstallDisplayItem();
         return started;
     });
@@ -643,6 +666,10 @@ int main(){
                    q::recoverySource(link.url,link.type,link.contentId)!=saved.source)continue;
                 q::Step step;step.url=link.url;step.fileName=fileNameFromUrl(link.url,item.id);
                 step.linkType=link.type;step.contentId=link.contentId;
+#ifdef PSVA_COMMUNITY_RELEASE_CANDIDATE
+                step.primaryHomebrewDownload=job.catalogType==static_cast<uint8_t>(psvitaalive::ui::CatalogType::Homebrew) &&
+                    !item.downloadUrl.empty() && link.url==item.downloadUrl;
+#endif
                 if(isZipName(step.fileName) || psvitaalive::isDataOrGameFilesLinkType(link.type)) {
                     if(link.extractPath.empty())continue; // user-picked destinations require manual review
                     step.destination=link.extractPath;

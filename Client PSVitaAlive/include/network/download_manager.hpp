@@ -40,6 +40,11 @@ struct DownloadJob {
 
     uint64_t expectedSize = 0;
     uint64_t downloadedSize = 0;
+#if defined(PSVA_ACCOUNT_BETA_ENABLED) || defined(PSVA_COMMUNITY_RELEASE_CANDIDATE)
+    uint64_t bytesBeforeTransfer = 0; // Snapshot for this run, never persisted.
+    uint32_t betaDownloadGeneration = 0; // Account opted in before enqueue.
+#endif
+
     uint64_t bytesPerSecond = 0;
 
     DownloadState state = DownloadState::Queued;

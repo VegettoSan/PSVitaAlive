@@ -149,3 +149,21 @@ Pendiente obligatorio antes de habilitar: política de bajas (la sincronización
 ## Validación de WAF y siguiente puerta TLS
 
 El mantenedor confirmó 20 respuestas HTTP 503 (ingestión cerrada) y HTTP 429 en la petición 21, con la regla desplegada. CI 47291324009 exitosa. Véase [plan de HTTPS verificado y prueba física](TLS_VITA_VALIDATION.md). Mantener el registro desactivado. No se ha cambiado el cliente ni publicado VPK.
+
+## API 0.0.7 candidata — piloto aislado de comentarios y valoraciones
+Rama feature/community-client-preview, no desplegada. Ruta POST /v1/internal/review-pilot, solo operador por HTTPS con host exacto y un secreto independiente COMMUNITY_REVIEW_PILOT_TOKEN (64 hex minúsculos). Sin secreto responde 404. No usar COMMUNITY_PILOT_TOKEN anterior. No enviar token a Vita, ni incluirlo en VPK, repositorio, logs o URL. No acepta Origin, query ni body. No se habilita ingestión pública, no hay cambios de migraciones ni de catálogo.
+En un único DB.batch transaccional se crea una app sintética inactiva y dos usuarios sintéticos, un comentario raíz, una respuesta directa y un comentario oculto; se insertan dos votos y se edita uno de 2 a 4. Se derivan agregados solo del fixture, se leen raíz y respuesta con límite 10, y se eliminan exclusivamente las filas sintéticas antes de confirmar. Resultado esperado: 1 raíz, 1 respuesta, 2 comentarios visibles (incluye reply), 2 votos, promedio 4.5, histograma [0,0,0,1,1], 0 filas restantes. Esos valores no son datos públicos ni estadísticas reales. Los eventos de descarga y su presupuesto no intervienen.
+CI ejecuta pruebas de autorización y SQLite real con adaptador D1 simulado, incluyendo conservación de registros existentes y rollback ante fallo. Antes de prueba remota: esperar CI, validar el VPK de navegación, conservar 0.0.6, confirmar DB de desarrollo y guardar bookmark. Desplegar manualmente worker.js completo desde rama solo tras aprobación; crear secreto temporal aleatorio desde PC y ejecutar POST vacío mediante HTTPS verificado, sin imprimir token. Tras resultado, retirar secreto, verificar 404 y lectura pública, conservar ingestión cerrada. No usar esta ruta desde Vita: TLS no autentica al servidor. No introducir nuevos endpoints públicos hasta validar y definir autenticación, cuotas y moderación.
+
+## API 0.0.8 candidata: comentarios de solo lectura
+
+La rama de desarrollo añade dos rutas GET anónimas, sin desplegar aún:
+
+| Ruta | Alcance y orden |
+|---|---|
+| `/v1/apps/{app_id}/comments` | Raíces visibles de una app activa: fecha descendente y, en empate, ID descendente. Incluye `reply_count` visible por raíz. |
+| `/v1/comments/{root_id}/replies` | Respuestas directas a una raíz visible de una app activa: fecha ascendente y, en empate, ID ascendente. No devuelve raíces ni hilos anidados. |
+
+Ambas aceptan `limit` de 1 a 10 (10 por defecto) y `cursor`. El cursor no es un token de acceso; enviar el valor de `next_cursor` sin interpretarlo, en la misma ruta, hasta que devuelva `null`. Respuesta `{app_id|root_id, items, next_cursor}`. Cada elemento expone `id`, `author` (apodo), `body` (texto plano; no interpretar como HTML) y `created_at` (Unix UTC). Las raíces también exponen `reply_count`. No se devuelven IDs internos de usuario, datos del proveedor, sesiones ni estados de moderación. Los mensajes de cuentas no activas, el contenido oculto/borrado y las respuestas a una raíz no visible no se muestran.
+
+Un ámbito válido sin publicaciones da 200 con lista vacía; app ausente/inactiva o raíz no disponible, 404; parámetros inválidos, 400; método distinto de GET, 405; D1 indisponible, 503. Sin caché compartida, máximo 48 KiB por página, y una consulta parametrizada por página que reutiliza el índice de 0002. El conteo y los elementos observan la misma consulta. No se modifica el contador histórico ni se toca D1 desde las pruebas: se usan fixtures en memoria con SQLite. Vita debe cargar respuestas solo al expandir, cancelar al cambiar de ficha y mantener todo en RAM; esa integración y las pruebas en hardware todavía están pendientes. No se envían sesiones por el transporte Vita no autenticado. No hay nuevas escrituras, migraciones o flags públicos.

@@ -131,6 +131,17 @@ def hardware_label(word):
  sc=.75; total=(len(word)*6-1)*sc; return '<g transform="translate('+str((32-total)/2)+' 12) scale(.75)">'+''.join(f'<g transform="translate({i*6} 0)">{path(letters[ch],sw=1.3)}</g>' for i,ch in enumerate(word))+'</g>'
 for key in ['start','select']: controls.append(C('ctrl_'+key,rect(1,8,30,16,7,'#242424','#777777',1)+hardware_label(key.upper())))
 controls.extend([C('ctrl_touch_front',rect(5,3,22,26,4,'#242424','#777777',1.2)+rect(8,7,16,16,2,'none','white',1.2)+circle(16,15,3,'none','white',1.4)),C('ctrl_touch_rear',rect(5,3,22,26,4,'#242424','#777777',1.2)+''.join(circle(x,y,1.1) for x in [11,16,21] for y in [10,15,20]))])
+# v0.3: community pictograms use the seven vacant cells of the controller atlas.
+# They are monochrome multiply sprites, not physical control glyphs.
+controls.extend([
+ I('icon_community_star',path('M12 2L15 8.5 22 9.5 17 14.5 18.5 22 12 18.3 5.5 22 7 14.5 2 9.5 9 8.5Z','white','none')),
+ I('icon_community_star_outline',path('M12 2L15 8.5 22 9.5 17 14.5 18.5 22 12 18.3 5.5 22 7 14.5 2 9.5 9 8.5Z',sw=1.7)),
+ I('icon_community_comment',path('M3 4H21V17H10L4 21V17H3Z')+path('M7 9H17M7 13H14',sw=1.5)),
+ I('icon_community_reply',path('M10 4L3 11 10 18V13H15Q21 13 21 20V11Q21 9 15 9H10Z')),
+ I('icon_community_send',path('M2 3L22 12 2 21 6 12Z')+path('M6 12H22',sw=1.6)),
+ I('icon_community_edit',path('M3 17L16 4 20 8 7 21H3ZM13 7L17 11M16 4L18 2 22 6 20 8')),
+ I('icon_community_chevron',path('M9 5L16 12 9 19',sw=2.5)),
+])
 make_atlas('controls_atlas',256,40,6,controls)
 manifest={'format_version':1,'project':'PSVitaAlive','palette':PALETTE,'coordinates':'top-left pixels; x/y/w/h exclude 2 px extruded gutter','nine_slice_order':['left','top','right','bottom'],'alpha':'straight RGBA8888; verify blend configuration in client','atlases':AT}
 (P/'atlases'/'atlas.json').write_text(json.dumps(manifest,indent=2)+'\n')

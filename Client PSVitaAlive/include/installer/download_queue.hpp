@@ -180,6 +180,9 @@ struct Step {
     Component component=Component::Other;
     std::string url, fileName, linkType, destination, contentId, zrif;
     std::string savedZipPath; // mutually exclusive with remote URL
+#ifdef PSVA_COMMUNITY_RELEASE_CANDIDATE
+    bool primaryHomebrewDownload=false; // Transient catalog fact, never serialized.
+#endif
     std::string pluginSection, pluginLine;
     uint64_t expectedBytes=0;
     Space space;

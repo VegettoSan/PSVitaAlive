@@ -1,0 +1,242 @@
+"""Community sprite, localization and input wiring regression guards."""
+from pathlib import Path
+import re
+root = Path("Client PSVitaAlive")
+coords = (root / "include/ui/skin_atlas_coords.hpp").read_text(encoding="utf-8")
+gen = (root / "tools/build_skin_assets.py").read_text(encoding="utf-8")
+src = (root / "source/ui/full_catalog_screen.cpp").read_text(encoding="utf-8")
+net = (root / "source/network/community_preview.cpp").read_text(encoding="utf-8")
+controls = coords.split("namespace controls_atlas {",1)[1]
+assert "width = 256, height = 256" in controls
+for name in ("star","star_outline","comment","reply","send","edit","chevron"):
+    symbol = "icon_community_" + name
+    assert re.search(r"constexpr Sprite "+symbol+r" = \{", controls)
+    assert "I('"+symbol+"'," in gen
+    if name not in {"send", "edit"}:
+        assert symbol in src
+screen = src.split("void FullCatalogScreen::drawCommunity(){",1)[1].split("void FullCatalogScreen::drawDetailPanel(",1)[0]
+for value in ("ctrl_circle_classic","ctrl_triangle_classic","skin::action","drawImage(communityIcon_", "icon_package","Atlas::Controls","COMM_VOTES"):
+    assert value in screen, value
+assert '"O Back"' not in screen
+assert "communityTouchMoved_" in src
+assert 'markKeep(communityIcon_,"app")' in src
+assert 'expected405=' in net
+assert "COMM_STATUS_TLS" in net
+keys=set(re.findall(r'\bCOMM_[A-Z_]+\b', screen+net))
+keys.update(("COMM_DETAIL_HINT","COMM_HEADER_HINT","COMM_DRAFT"))
+for language in ("en","es","fr","de","it","pt-BR","pt-PT","ru"):
+    data = (root / "assets/lang" / (language+".lang")).read_text(encoding="utf-8")
+    for key in keys:
+        assert len(re.findall(r"^"+key+r"=.+$", data, re.M))==1,(language,key)
+print("Community UI sprites, shared image and localized controls validated")
+
+# Community navigation must stay isolated from global catalog shoulder shortcuts.
+modal = src.split("void FullCatalogScreen::handleCommunityInput(",1)[1].split("void FullCatalogScreen::handleCommunityTouch(",1)[0]
+assert "shoulders==SCE_CTRL_LTRIGGER" in modal and "communityRatings_=false;communityFocus_=0;" in modal
+assert "shoulders==SCE_CTRL_RTRIGGER" in modal and "communityRatings_=true;communityFocus_=0;" in modal
+assert "skin::control(ctrl_l" in screen and "skin::control(ctrl_r" in screen
+header = src.split("if(communityHeaderFocus_){",1)[1].split("}else communityHeaderFocus_=false;",1)[0]
+assert "if(direct&SCE_CTRL_UP){communityRatings_=true;return;}" in header
+assert "if(direct&SCE_CTRL_DOWN)" in header and "if(communityRatings_)communityRatings_=false;" in header
+assert "communityRatings_=!communityRatings_" not in header
+for language in ("en","es","fr","de","it","pt-BR","pt-PT","ru"):
+    data = (root / "assets/lang" / (language+".lang")).read_text(encoding="utf-8")
+    assert "COMM_HINT_NAV=L/R:" in data and "COMM_HEADER_HINT=↑ ↓" in data
+print("Community vertical card and shoulder navigation wiring validated")
+
+# The comment and response views use one measured card per post, and neither
+# clips the list into the reply breadcrumb or repeats a selected-body preview.
+assert "card.authorLines" in screen and "card.bodyLines" in screen
+assert "communityBodyOffset_" not in src and "communityWrappedBody_" not in src
+assert "COMM_REPLY_TO" in screen and "back();" in screen and "communityRootSnippet_" in screen
+assert "vita2d_set_clip_rectangle(15,listTop,945,bottom)" in screen
+assert "communityRootScroll_" in src and "moveCommunityCards" in src
+assert "CURLOPT_CAINFO_BLOB" in net and "CURLOPT_SSL_VERIFYHOST,2L" in net
+assert "CURLE_NOT_BUILT_IN" in net and "stageReady_" in net
+print("Comment card scroll, direct reply context and protected staging path validated")
+
+
+# The detail counter is the ordinary public aggregate. Finishing a stage POST,
+# including leaving the modal while it ran, schedules a GET per selection.
+tick = net.split("void CommunityPreview::tick(", 1)[1].split("void CommunityPreview::refresh(", 1)[0]
+reconcile = tick.index("if(stagePost_&&active_==wanted_)")
+assert tick.index("else if(active_==wanted_&&!sending_&&!fetchingComments_&&!stage_)") < reconcile
+assert "attempted_=false;due_=now;" in tick[reconcile:tick.index("stagePost_=false;", reconcile)]
+scheduler = tick[tick.index("if(loadPublicStats&&allowed&&!wanted_.empty()", reconcile):]
+assert "&&thread_<0&&now>=due_" in scheduler and "start(false)" in scheduler
+assert "start(true)" not in scheduler and "submitStage" not in scheduler
+assert 'const auto& accountStats=community_.betaStatsFor(it.id);' in src
+assert 'const auto& s=community_.betaLinked()&&accountStats.valid?accountStats:community_.stats();' in src
+print("Stage POST refreshes the matching public detail counter without retrying writes")
+
+
+# The independent account panel must not issue catalog stats requests or allow
+# pairing to continue when the protected queue takes the screen.
+account_tick = src.split("void FullCatalogScreen::tickCommunity(){", 1)[1]
+account_tick = account_tick.split("const int i=selectedIndex();", 1)[0]
+assert "if(communityAccountOnly_)" in account_tick
+assert "community_.tick(\"\",true,false,receiptAllowed);" in account_tick
+assert "!queueProtected_" in account_tick and "closeCommunity();" in account_tick
+assert "currentTimeLabel()" not in src and "app0:ui/account-avatar.png" in src
+print("Central account opens independently and yields to protected downloads")
+
+
+# Opening arms one request only for a signed-out console. Start it after
+# transport context is prepared and stop auto-arming after close or handoff.
+account_open = src.split("void FullCatalogScreen::openCommunityAccount(bool fromComments){", 1)[1].split("void FullCatalogScreen::openCommunity(", 1)[0]
+account_close = src.split("void FullCatalogScreen::closeCommunity(){", 1)[1].split("void FullCatalogScreen::tickCommunity(){", 1)[0]
+assert "communityAccountAutoLink_=!community_.betaLinked();" in account_open
+assert "communityAccountOnly_=communityAccountAutoLink_=communityAccountRefreshProfile_=false;" in account_close
+assert account_tick.index("community_.tick(") < account_tick.index("community_.beginBetaLink()") < account_tick.index("community_.pollBetaLink()")
+assert "communityAccountAutoLink_=false;" in account_tick
+assert "if(wasLinked&&!community_.betaLinked())" in account_tick
+assert "betaLogout()" not in src.split("void FullCatalogScreen::handleCommunityInput",1)[1]
+account_action = src.split("void FullCatalogScreen::selectCommunityAccountAction(int choice){",1)[1].split("void FullCatalogScreen::openCommunity(",1)[0]
+assert src.count("community_.betaLogout()") == 1
+assert account_action.index("if(communityAccountConfirmRecovery_||communityAccountConfirmSignOut_)") < account_action.index("else if(!community_.betaLogout())")
+assert account_action.count("communityAccountChoice_=0") >= 2
+assert "if(!community_.busy())leaveCommunityAccount();" in account_action
+logout = net.split("bool CommunityPreview::betaLogout(){",1)[1].split("bool CommunityPreview::requestBetaComments",1)[0]
+assert "clear(betaSession_)" not in logout
+assert 'betaJob_==BetaJob::signout' in net and 'code_==CURLE_OK&&http_==200' in net
+begin_link = net.split("bool CommunityPreview::beginBetaLink(){", 1)[1].split("void CommunityPreview::pollBetaLink()", 1)[0]
+assert "||betaBeginPending_||thread_>=0" in begin_link
+print("Account QR code request starts once per visit with explicit retry")
+
+account_draw = src.split("void FullCatalogScreen::drawCommunity(){", 1)[1].split('text(20,34,760,WHITE,1.28f', 1)[0]
+assert 'site+"#vita="+code' in account_draw and "if(!code.empty())" in account_draw
+assert "encodedCode!=code" in account_draw and "device_code" not in account_draw
+assert "scale=6" in account_draw and "(n+8)*scale" in account_draw
+assert 62+(352-(49+8)*6)//2+(49+8)*6 <= 414  # QR v8 fits including the quiet zone.
+assert "COMM_ACCOUNT_WAIT_WEB" in account_draw and "if(waiting)progress(" in account_draw
+print("Account QR changes only with the public display code")
+
+# Publishing reuses the existing page until a successful replacement arrives.
+beta_read = net.split("bool CommunityPreview::requestBetaComments(",1)[1].split("bool CommunityPreview::requestBetaStats",1)[0]
+assert "if(!keepPage)commentPage_={};" in beta_read
+assert 'if(!keepPage)commentStatus_="COMM_STATUS_LOADING";' in beta_read
+assert 'if(betaCommentRefresh_)betaMessage_=loaded?"COMM_COMMENT_PUBLISHED":"COMM_COMMENT_REFRESH_FAILED";' in net
+assert "requestBetaComments(replies?communityReplyRoot_:communityAppId_," in src and "replies,communityCursor_,keepPage)" in src
+assert 'if(submittingRoot&&community_.betaMessage()=="COMM_COMMENT_PUBLISHED")' in src
+assert "community_.sendBetaComment(communityCommentDraft_,communityReplyRoot_);" in src
+print("Vita comment posting keeps rendered cards until the new page is ready")
+
+assert '"ux0:data/psvitaalive/psva-accounts-beta-v3.session"' in net
+assert "betaRestoring_=true;" in net and "decode(record,stored)" in net and "sceKernelGetOpenPsId" not in net
+assert "const bool wasLinked=community_.betaLinked()" in account_tick
+assert "community_.loadBetaSession()" in account_tick
+assert "betaActivityReceived_.valid" in net and "betaRestoring_=false" in net
+assert "COMM_ACCOUNT_COMMENTS_PUBLISHED" in account_draw and "COMM_ACCOUNT_APPS_RATED" in account_draw
+print("Vita keeps the beta-session candidate in the store data directory and checks it over authenticated HTTPS")
+
+account_leave = src.split("void FullCatalogScreen::leaveCommunityAccount(){",1)[1].split("void FullCatalogScreen::composeCommunityComment",1)[0]
+assert "communityResumeComments_" in account_leave and "catalogView()[i].id==communityAppId_" in account_leave
+assert "communityCommentAction_=communityRatings_?-1:0;" in account_leave
+assert "communityRatings_=communityResumeRatings_;" in account_leave
+assert "if(action==0&&communityBetaMode_)composeCommunityComment();" in src
+assert 'if(slot==0&&communityBetaMode_){communityCommentAction_=0;composeCommunityComment();}' in src
+assert '"COMM_COMMENT_WRITE_REPLY":"COMM_COMMENT_WRITE"' in src
+assert account_action.index("if(communityAccountConfirmRecovery_||communityAccountConfirmSignOut_)") < account_action.index("community_.rotateBetaRecovery()")
+assert "community_.clearBetaRecovery()" in account_leave and "COMM_RECOVERY_REPLACE_INFO" in account_draw
+print("Visible Vita compose and explicit one-time recovery-code confirmation are wired")
+
+assert 'if(!encode(token,record))' in net and 'readBetaSession(betaSessionFile,check)' in net
+assert 'recordEquals(check,record)' in net or 'check!=record' in net
+assert 'sceIoSync("ux0:",0)' in net
+assert 'if(pressed&SCE_CTRL_RIGHT){communityCommentAction_=first;return;}' in src
+assert 'if((pressed&SCE_CTRL_UP)&&haveCards)' in src
+assert 'if(row==communityRow_&&scroll==communityScroll_)communityCommentAction_=first;' in src
+assert 'if(!focus&&control.x==ctrl_cross_classic.x&&control.y==ctrl_cross_classic.y)' in src
+assert 'communityCommentDate(row.createdAt)' in src and '650-dateWidth' in src
+
+keyboard = Path("Client PSVitaAlive/source/ui/search_keyboard.cpp").read_text()
+assert "kPreviewRows = 3" in keyboard and "touchPreview_" in keyboard
+assert "A::Newline" in keyboard and "multiline&&!confidential" in keyboard
+assert "previewOffset_=std::min(previewLimit_,previewOffset_+1)" in keyboard
+assert "community_cards::wrap" in keyboard and "vita2d_enable_clipping()" in keyboard
+assert "if(nextRow==communityRow_)return;" in src
+
+assert "if(prev||next)" in screen and "communityPreviousPages_" in modal
+assert "if(prev)arrow(" in screen and "if(next)arrow(" in screen
+assert "page.totalKnown?pageCount" in screen and "COMM_PAGE_NEXT" not in screen
+assert "communityRenderScroll_=animate" in screen and "if(communityTouchOnCards_&&communityTouch_)" in screen
+assert "const auto tray=lerpColorU(BG,SURFACE" in screen
+assert 'action(796,497,152,40,false,ctrl_circle_classic,"COMM_BACK","O")' in screen
+
+thread_entry = src.split("void FullCatalogScreen::activateCommunityComment(){", 1)[1].split("void FullCatalogScreen::openCommunityAccount", 1)[0]
+assert "if(!communityReplyRoot_.empty())return;" in thread_entry
+assert "if(!row.replies&&!(communityBetaMode_&&community_.betaLinked()))return;" in thread_entry
+assert "if(row.replies||(!replies&&communityBetaMode_&&community_.betaLinked()))" in src
+print("Vita users can open a writable thread before its first reply")
+
+save_session = net.split("bool saveBetaSession(", 1)[1].split("struct Buffer", 1)[0]
+assert "sceIoOpen(betaSessionTemp,SCE_O_WRONLY|SCE_O_CREAT|SCE_O_TRUNC,0777)" in save_session
+assert save_session.index("sceIoSyncByFd(fd,0)") < save_session.index("sceIoClose(fd)")
+assert "if(fileSync<0)" in save_session and "if(volumeSync<0)" in save_session
+assert save_session.index("sceIoRename(betaSessionTemp,betaSessionFile)") < save_session.index("readBetaSession(betaSessionFile,check)")
+print("Vita session flushes the temporary file directly and verifies the final path")
+
+
+# Only the explicit beta action writes ratings. The public modal remains read-only.
+beta_vote = modal.split("if(communityBetaMode_){\n        if(pressed&(SCE_CTRL_UP|SCE_CTRL_DOWN))", 1)[1]
+assert "pressed&SCE_CTRL_CROSS" in beta_vote and "sendBetaRating(communityStars_)" in beta_vote
+assert "SCE_CTRL_SQUARE" not in beta_vote and "std::clamp(communityStars_" in beta_vote
+assert 'voting?"COMM_RATING_SENDING":"COMM_RATING_ACTION"' in screen
+assert 'if(!community_.betaLinked())openCommunityAccount(true);' in beta_vote
+assert 'communityAverage(row.rating)' in screen and 'communityAverage(communityStars_/2.0)' in screen
+assert 'communityAverage(s.average)+" / 5"' not in screen
+assert "const unsigned value=s.histogram[4-i];" in screen and "std::to_string(5-i)" in screen
+assert "s.halfHistogram[" not in screen and "if(filled==1)" in screen
+assert 'COMM_RATING_ADJUST=Elige tu valoración' in (root / 'assets/lang/es.lang').read_text(encoding='utf-8')
+assert 'betaRatingRefresh_||((betaStatsId_!=wanted_||!betaStats_.valid)&&!betaDetailStatsAttempted_)' in tick
+assert 'if(requestBetaStats())return;' in tick
+assert ' betaRatingRefresh_=http_==200&&code_==CURLE_OK;' in net
+assert 'betaMessage_="COMM_RATING_SENDING";' in net
+print("Private Vita ratings submit with Cross, use half-stars and refresh the matching detail")
+
+
+# Listening to the download queue and viewing a cached page are independent.
+queue_open = src.split("void FullCatalogScreen::openCommunity(bool ratings){",1)[1].split("void FullCatalogScreen::closeCommunity()",1)[0]
+assert "queueProtected_" not in queue_open and "if(queueVisible_||installProgressActive_" in queue_open
+queue_poll = src.split("void FullCatalogScreen::tickCommunity(){",1)[1].split("void FullCatalogScreen::handleCommunityInput",1)[0]
+assert "if(communityVisible_&&(queueVisible_||installProgressActive_" in queue_poll
+assert "const bool allowed=selected&&!queueProtected_&&!queueVisible_" in queue_poll
+assert "community_.tick(id,allowed,true,receiptAllowed);" in queue_poll
+assert "communityPageRequested_=communityStageStatsRequested_=false;" in queue_poll
+assert "communityCachedAppId_==communityAppId_" in src
+assert "communityCachedBeta_==communityPageAuthenticated_" in src and "(!communityCachedBeta_||community_.betaLinked())" in src
+assert "return; // No workers, account actions, composition, writes or pagination during download." in src
+print("Background downloads allow the community pane without giving it network or write access")
+
+assert "betaDownloadTrialEnable_(community_.betaLinked())" in queue_poll
+assert "receiptAllowed=!queueProtected_" in queue_poll
+assert "sendBetaDownloadTrial(event.eventId,event.appId)" in queue_poll
+assert "betaDownloadCountFor(communityAppId_)" in screen
+assert "receiptAllowed&&community_.betaLinked()&&betaDownloadTrialPeek_" in queue_poll
+print("Release capture is scoped to the confirmed app and yields to downloads")
+
+assert "dragon-ball-tap-battle" not in queue_poll + queue_open + screen
+assert 'text(96,91,400,WHITE,1.30f,communityName_);' in screen
+assert 'SCE_CTRL_SELECT' not in modal and 'SCE_CTRL_START' not in modal and 'sendTest()' not in modal
+assert 'COMM_STAGE_LABEL' not in screen and 'COMM_BETA_PRIVATE' not in screen and 'COMM_PREVIEW' not in screen
+assert 'COMM_SIGN_IN_TO_COMMENT' in screen and 'COMM_SIGN_IN_TO_RATE' in screen
+assert 'else if(!communityRatings_&&!communityPageRequested_)' in queue_poll
+assert 'community_.requestComments(replies?communityReplyRoot_:communityAppId_,' in queue_poll
+assert 'if(communityPageAuthenticated_!=authenticated)' in queue_poll
+assert 'CommunityPreview::accountPortalUrl()' in account_draw
+print("Any Homebrew can browse signed out and use the account only for participation")
+
+community_input=src.split("if(communityVisible_){\n        const uint32_t held=",1)[1].split("if(spaceWarningMode()",1)[0]
+assert "leftStickNavMask(controllerPad)" in community_input
+assert "controllerPad.buttons&NAV_DIRECTION_MASK" in community_input
+assert "DIRECTION_REPEAT_DELAY_US" in community_input and "DIRECTION_REPEAT_INTERVAL_US" in community_input
+assert "handleCommunityInput((framePressed&~NAV_DIRECTION_MASK)|direct|repeat);" in community_input
+print("The left stick and D-pad share Community navigation without repeating confirmation buttons")
+
+assert modal.count("pressed&SCE_CTRL_TRIANGLE")==1
+assert "if(pressed&SCE_CTRL_TRIANGLE){refreshCommunityView();return;}" in modal
+assert "stepCommunityPage(1);return;" not in modal
+assert screen.count("refreshHint();back();")==2 and "COMM_REFRESH_HINT" in screen
+assert ',"COMM_REFRESH","' not in screen
+assert "if(next)arrow(644,2,ctrl_cross_classic)" in screen
+print("Both tabs refresh with Triangle, while paging uses the visible arrows")

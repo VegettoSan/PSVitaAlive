@@ -256,6 +256,10 @@ bool DownloadManager::runJob(DownloadJob& job) {
     const uint64_t savedParallel = parallelSavedBytes(job.temporaryPath);
     if (savedParallel > 0) offset = 0; // let HttpClient validate the checkpoint
     job.downloadedSize = savedParallel > 0 ? savedParallel : offset;
+#if defined(PSVA_ACCOUNT_BETA_ENABLED) || defined(PSVA_COMMUNITY_RELEASE_CANDIDATE)
+    // Do not count an existing complete checkpoint that is merely finalized.
+    job.bytesBeforeTransfer = job.downloadedSize;
+#endif
     job.state = DownloadState::Downloading;
     saveMetadata(job);
     activeJobId_ = job.id;

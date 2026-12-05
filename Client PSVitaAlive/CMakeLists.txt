@@ -13,7 +13,7 @@ include("$ENV{VITASDK}/share/vita.cmake" REQUIRED)
 
 set(VITA_APP_NAME "PSVitaAlive")
 set(VITA_TITLEID  "PSVAS1178")
-set(VITA_VERSION "02.21")
+set(VITA_VERSION "02.22")
 set(VITA_MKSFOEX_FLAGS "${VITA_MKSFOEX_FLAGS} -d PARENTAL_LEVEL=1")
 
 # PSM Runtime helper: separate kernel target, loaded only on demand.
@@ -29,6 +29,8 @@ set(SOURCES
   source/storage/installed_directory_cache.cpp
   source/storage/installed_directory_codec.cpp
   source/network/http_client.cpp
+  source/network/community_preview.cpp
+  source/network/community_stats_parser.cpp
   source/network/archive_service_probe.cpp
   source/network/parallel_archive_download.cpp
   source/network/curl_lifecycle.cpp
@@ -81,7 +83,63 @@ set(SOURCES
 
 add_executable(${PROJECT_NAME} ${SOURCES})
 
-set_source_files_properties(source/network/http_client.cpp PROPERTIES
+# A staging build is opt-in. It never accepts a server URL or CA from the user
+# settings, catalog, network, or memory-card files. Nothing below is a secret.
+target_include_directories(${PROJECT_NAME} PRIVATE "${CMAKE_CURRENT_SOURCE_DIR}/../community/beta")
+set(PSVA_ACCOUNT_BETA_ORIGIN "")
+set(_psva_rc_default OFF)
+if("$ENV{GITHUB_REF}" STREQUAL "refs/heads/main" OR "$ENV{GITHUB_REF}" STREQUAL "refs/heads/feature/community-client-preview")
+  set(_psva_rc_default ON)
+endif()
+option(PSVA_COMMUNITY_RELEASE_CANDIDATE "Use the stable Accounts contract" ${_psva_rc_default})
+if(PSVA_COMMUNITY_RELEASE_CANDIDATE)
+  set(PSVA_ACCOUNT_BETA_ORIGIN "https://accounts.vegettosandev.com")
+  target_compile_definitions(${PROJECT_NAME} PRIVATE PSVA_COMMUNITY_RELEASE_CANDIDATE=1)
+elseif("$ENV{GITHUB_REF}" STREQUAL "refs/heads/feature/community-client-preview")
+  set(PSVA_ACCOUNT_BETA_ORIGIN "https://psvitaalive-accounts-beta.juanpinzon500.workers.dev")
+  target_compile_definitions(${PROJECT_NAME} PRIVATE PSVA_ACCOUNT_BETA_ENABLED=1)
+endif()
+set(PSVA_COMMENT_STAGE_ORIGIN "" CACHE STRING "Dedicated HTTPS comment staging origin")
+set(PSVA_COMMENT_STAGE_CA_FILE "" CACHE FILEPATH "Public CA PEM for comment staging")
+set(PSVA_COMMENT_STAGE_CA_SHA256 "" CACHE STRING "Expected SHA256 of the public CA PEM")
+# Only the development branch artifact enables the temporary write pilot.
+if(PSVA_COMMUNITY_RELEASE_CANDIDATE OR ("$ENV{GITHUB_REF}" STREQUAL "refs/heads/feature/community-client-preview"
+    AND NOT (PSVA_COMMENT_STAGE_ORIGIN OR PSVA_COMMENT_STAGE_CA_FILE OR PSVA_COMMENT_STAGE_CA_SHA256)))
+  if(PSVA_COMMUNITY_RELEASE_CANDIDATE)
+    set(PSVA_COMMENT_STAGE_ORIGIN "")
+  else()
+    set(PSVA_COMMENT_STAGE_ORIGIN "https://psvitaalive-dbtb-preview.juanpinzon500.workers.dev")
+  endif()
+  set(PSVA_COMMENT_STAGE_CA_FILE "${CMAKE_CURRENT_SOURCE_DIR}/../community/preview/stage-ca.pem")
+  set(PSVA_COMMENT_STAGE_CA_SHA256 "ed5a438c6692c788d4c7ad6aeab55d98caba4ef27eca50354e66c692fc858543")
+endif()
+if(PSVA_COMMENT_STAGE_ORIGIN OR PSVA_COMMENT_STAGE_CA_FILE OR PSVA_COMMENT_STAGE_CA_SHA256)
+  if((NOT PSVA_COMMUNITY_RELEASE_CANDIDATE AND NOT PSVA_COMMENT_STAGE_ORIGIN MATCHES "^https://[a-z0-9-]+([.][a-z0-9-]+)+$")
+      OR PSVA_COMMENT_STAGE_ORIGIN STREQUAL "https://api-psvitaalive.vegettosandev.com"
+      OR NOT EXISTS "${PSVA_COMMENT_STAGE_CA_FILE}")
+    message(FATAL_ERROR "Comment test requires an isolated HTTPS origin and a public CA PEM")
+  endif()
+  file(SHA256 "${PSVA_COMMENT_STAGE_CA_FILE}" PSVA_STAGE_ACTUAL_SHA)
+  string(TOLOWER "${PSVA_COMMENT_STAGE_CA_SHA256}" PSVA_STAGE_EXPECTED_SHA)
+  file(SIZE "${PSVA_COMMENT_STAGE_CA_FILE}" PSVA_STAGE_CA_BYTES)
+  if(NOT PSVA_STAGE_ACTUAL_SHA STREQUAL PSVA_STAGE_EXPECTED_SHA OR PSVA_STAGE_CA_BYTES GREATER 524288)
+    message(FATAL_ERROR "Comment test CA digest/size mismatch")
+  endif()
+  file(READ "${PSVA_COMMENT_STAGE_CA_FILE}" PSVA_COMMENT_STAGE_CA_PEM)
+  if(NOT PSVA_COMMENT_STAGE_CA_PEM MATCHES "-----BEGIN CERTIFICATE-----"
+      OR PSVA_COMMENT_STAGE_CA_PEM MATCHES "PRIVATE KEY|PSVA_CERT")
+    message(FATAL_ERROR "Comment test needs public certificates only")
+  endif()
+  configure_file(cmake/community_stage_config.hpp.in "${CMAKE_CURRENT_BINARY_DIR}/community_stage_config.hpp" @ONLY)
+  target_include_directories(${PROJECT_NAME} PRIVATE "${CMAKE_CURRENT_BINARY_DIR}")
+  target_compile_definitions(${PROJECT_NAME} PRIVATE PSVA_COMMUNITY_TRANSPORT_CONFIG=1)
+  if(NOT PSVA_COMMUNITY_RELEASE_CANDIDATE)
+    target_compile_definitions(${PROJECT_NAME} PRIVATE PSVA_COMMENT_STAGE_ENABLED=1)
+  endif()
+endif()
+
+
+set_source_files_properties(source/network/http_client.cpp source/network/community_preview.cpp PROPERTIES
   COMPILE_DEFINITIONS "PSVITAALIVE_CURL_LIFECYCLE_PROXY"
 )
 
@@ -248,6 +306,14 @@ set(VPK_PARAM_SFO "${CMAKE_CURRENT_BINARY_DIR}/${PROJECT_NAME}.vpk_param.sfo")
 set(VPK_OUT "${CMAKE_CURRENT_BINARY_DIR}/${PROJECT_NAME}.vpk.out")
 set(VPK_FILE "${CMAKE_CURRENT_BINARY_DIR}/${PROJECT_NAME}.vpk")
 
+# Bundle the same fallback used by the website, with no runtime download.
+set(ACCOUNTS_VPK_IMAGE_ARGS)
+set(ACCOUNTS_VPK_IMAGE_DEPENDS)
+if(PSVA_ACCOUNT_BETA_ORIGIN)
+  set(ACCOUNTS_VPK_IMAGE_DEPENDS "${CMAKE_CURRENT_SOURCE_DIR}/../authors/icon/autoricon.png")
+  set(ACCOUNTS_VPK_IMAGE_ARGS -a "${ACCOUNTS_VPK_IMAGE_DEPENDS}=ui/account-avatar.png")
+endif()
+
 add_custom_command(
   OUTPUT "${VPK_OUT}"
   COMMAND ${VITA_MKSFOEX}
@@ -259,6 +325,7 @@ add_custom_command(
   COMMAND ${VITA_PACK_VPK}
     -a "../assets/sce_sys=sce_sys"
     -a "../assets/ui=ui"
+    ${ACCOUNTS_VPK_IMAGE_ARGS}
     -a "../assets/lang=lang"
     -a "../assets/font=font"
     -a "../assets/mascots=mascots"
@@ -276,6 +343,7 @@ add_custom_command(
     PSVitaAliveUpdaterSfo
     "${CMAKE_SOURCE_DIR}/assets/sce_sys"
     "${CMAKE_SOURCE_DIR}/assets/ui"
+    ${ACCOUNTS_VPK_IMAGE_DEPENDS}
     "${CMAKE_SOURCE_DIR}/assets/lang"
     "${CMAKE_SOURCE_DIR}/assets/font"
     "${CMAKE_SOURCE_DIR}/assets/mascots"
