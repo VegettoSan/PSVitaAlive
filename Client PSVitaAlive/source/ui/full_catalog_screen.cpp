@@ -10961,6 +10961,18 @@ void FullCatalogScreen::drawCommunityStickerImage(const ::psvitaalive::community
         }
     vita2d_draw_rectangle(x,y,size,size,SURFACE2);
     skin::icon(skin::controls_atlas::icon_community_comment,x+size/3,y+size/3,size/3,TEXT,skin::Atlas::Controls);
+    if(item&&communityStickerCache_.thumbnailWorkAllowed()){
+        const auto now=sceKernelGetProcessTimeWide();
+        const bool waiting=std::none_of(communityStickerAttempts_.begin(),communityStickerAttempts_.end(),
+            [&](const auto& attempt){return attempt.first==item->thumbnail&&now<attempt.second;});
+        if(waiting||communityStickerCache_.thumbnailLoading(item->thumbnail)){
+            const int w=size-10, segment=w/3, travel=w-segment;
+            const int phase=static_cast<int>((now/9000ULL)%(2*travel));
+            const int offset=phase<travel?phase:2*travel-phase;
+            skin::surface(skin::ui_atlas::ui_progress_track,x+5,y+size-7,w,5,BORDER);
+            skin::surface(skin::ui_atlas::ui_progress_fill,x+5+offset,y+size-7,segment,5,ACCENT);
+        }
+    }
 }
 void FullCatalogScreen::tickCommunityStickers(){
 #ifdef PSVA_COMMUNITY_RELEASE_CANDIDATE
@@ -11001,6 +11013,9 @@ void FullCatalogScreen::tickCommunityStickers(){
                     [](const auto& a,const auto& b){return a.lastUse<b.lastUse;});
                 scheduleTextureFree(slot->texture);
                 *slot={std::move(pixels.url),tex,now};
+                // Successful images can be reloaded immediately from disk after an LRU eviction.
+                // Keep the retry delay only for incomplete or failed requests.
+                for(auto& attempt:communityStickerAttempts_)if(attempt.first==slot->url)attempt={};
             }else scheduleTextureFree(tex);
         }
     }

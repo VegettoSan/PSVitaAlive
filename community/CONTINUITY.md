@@ -475,3 +475,4 @@ Se comprobó además que Register Options genera un desafío real contra `accoun
 - Selector continuo de cinco columnas y tres filas, con desplazamiento animado por controles, arrastre táctil, imágenes sin identificador visible y carga asíncrona de las filas visibles. La caché de texturas queda acotada a 20 miniaturas.
 - Vista previa más amplia y acción táctil o Triángulo para quitar el sticker sin borrar el texto. Imágenes más grandes en comentarios y respuestas. Las pruebas del cálculo de scroll, límites, últimas filas y toque forman parte del build. Pendiente de validación física; no publicar release.
 - Comunidad, Cuenta, borrador y selector reutilizan la barra visual del Gestor de descargas, incluido el color de acento y la batería.
+- Cada imagen pendiente muestra una barra discreta. Las miniaturas cargadas correctamente no conservan la espera de reintento al salir de la caché de texturas y volver a la fila.

@@ -18,6 +18,10 @@ public:
     void refresh(){refreshPending_=true;}
     void tick(bool needed,bool networkAllowed);
     bool requestThumbnail(const std::string& url);
+    bool thumbnailLoading(std::string_view url)const {
+        return (worker_>=0&&job_==Job::thumbnail&&wantedUrl_==url)||readyPixels_.url==url;
+    }
+    bool thumbnailWorkAllowed()const{return networkAllowed_;}
     bool takePixels(Pixels& out);
     void shutdown();
 private:
