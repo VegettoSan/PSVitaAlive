@@ -1,0 +1,50 @@
+{
+  "app_id": "lagi",
+  "identifier": "psvitaalive-lagi",
+  "source_url": "https://github.com/noradninja/Lagi/releases/download/v0.3.0alpha/Lagi.vpk",
+  "files": {
+    "lagi v0.3.0alpha.vpk": {
+      "size": 1243075,
+      "md5": "f30e2c23ede05e1cf9afe36301c1550b",
+      "sha256": "c81af9de4136309861877322248b16938e4c00e95740df5afe7ffa02c4c8d847"
+    },
+    "icon0.png": {
+      "size": 16522,
+      "md5": "888d846a8f15f174d18be4ccd14caf20",
+      "sha256": "78015c900a570a180fcb93c1c197f60d1ac1b27d5b22b69dfca7e7b169525323"
+    },
+    "shot_01.png": {
+      "size": 300011,
+      "md5": "e0f6eac527ee459d5130e10d3a9fb508",
+      "sha256": "5ad9a266b3dbeb188966e37e2deace3891e92b18afd3a268a4c4f362a60b977d"
+    },
+    "SOURCES.txt": {
+      "size": 631,
+      "md5": "49e05f9b00d66f64b7d9a48c9e95f31b",
+      "sha256": "082545121ac746959394e00ca20e77af53d97414d68747924268b566e65e82e5"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/lagi/78015c900a570a180fcb93c1c197f60d1ac1b27d5b22b69dfca7e7b169525323.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/lagi/5ad9a266b3dbeb188966e37e2deace3891e92b18afd3a268a4c4f362a60b977d.png": "shot_01.png"
+  },
+  "attempted": [
+    "lagi v0.3.0alpha.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-05T00:17:46+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "LAGI00001",
+    "name": "Lagi 0.040-alpha",
+    "search_title": "Lagi 0.040-alpha",
+    "version": "0.3.0alpha",
+    "repo": "noradninja/Lagi",
+    "tag": "v0.3.0alpha",
+    "asset": "Lagi.vpk",
+    "url": "https://github.com/noradninja/Lagi/releases/download/v0.3.0alpha/Lagi.vpk",
+    "size": 1243075,
+    "sha256": "c81af9de4136309861877322248b16938e4c00e95740df5afe7ffa02c4c8d847",
+    "creator": "noradninja"
+  }
+}
