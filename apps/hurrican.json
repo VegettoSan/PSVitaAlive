@@ -13,7 +13,7 @@
   ],
   "v": "v.0.9",
   "vd": "2021-02-15",
-  "req": "- libshacccg.suprx",
+  "req": "- libshacccg.suprx\n- Install the Game Files before launching; extract the ZIP to ux0:data/ (folder: hurrican).",
   "sz": 1999158,
   "st": "Legacy",
   "ic": "https://archive.org/download/psvitaalive-hurrican/icon0.png",
@@ -30,6 +30,16 @@
       "n": "VPK",
       "u": "https://archive.org/download/psvitaalive-hurrican/hurrican.vpk",
       "rec": true
+    },
+    {
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/psvitaalive-hurrican/Game%20Files%20for%20PSVA.zip",
+      "sz": 58148680,
+      "xp": "ux0:data/",
+      "ips": [
+        "hurrican"
+      ]
     },
     {
       "t": "Official Website",

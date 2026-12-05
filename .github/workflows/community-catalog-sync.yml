@@ -1,0 +1,65 @@
+name: Community catalog sync
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "preview (local), remote-preview (read-only), apply (development D1)"
+        type: choice
+        options:
+          - preview
+          - remote-preview
+          - apply
+        default: preview
+  repository_dispatch:
+    types: [psvitaalive_catalog_ready]
+  push:
+    branches: [main]
+    paths:
+      - 'community/**'
+      - '.github/workflows/community-catalog-sync.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: community-catalog-sync-dev
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    if: github.ref == 'refs/heads/main' && (github.event_name != 'repository_dispatch' || vars.COMMUNITY_SYNC_ENABLED == 'true')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validate schema and synchronization
+        run: |
+          python community/tests/test_schema.py
+          python community/tests/test_sync_catalog.py
+          python community/tests/test_download_events.py
+          python community/scripts/sync_catalog.py
+          node --test community/tests/test_worker.mjs
+      - name: Remote read-only preview
+        if: github.event_name == 'workflow_dispatch' && inputs.mode == 'remote-preview'
+        env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_D1_DATABASE_ID: ${{ secrets.CLOUDFLARE_D1_DATABASE_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: python community/scripts/sync_catalog.py --remote-preview
+      - name: Synchronize approved development D1
+        if: (github.event_name == 'workflow_dispatch' && inputs.mode == 'apply') || (github.event_name == 'repository_dispatch' && vars.COMMUNITY_SYNC_ENABLED == 'true')
+        env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_D1_DATABASE_ID: ${{ secrets.CLOUDFLARE_D1_DATABASE_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: python community/scripts/sync_catalog.py --apply

@@ -35,6 +35,16 @@
       "rec": true
     },
     {
+      "t": "Data Files",
+      "n": "Sonic 3 A.I.R. Resources",
+      "u": "https://archive.org/download/psvitaalive-sonic-3-a-i-r/data_3b9f0d60095263b92aa5bb2bfc55cbd670f6c065f92667b71a2d4c47a11b7e55.zip",
+      "sz": 4258263,
+      "xp": "ux0:data/",
+      "ips": [
+        "sonic3air"
+      ]
+    },
+    {
       "t": "Official Website",
       "n": "Release Page",
       "u": "https://github.com/v-atamanenko/sonic3air/releases"

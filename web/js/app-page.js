@@ -361,6 +361,12 @@ function renderApplication(app, authors, category) {
 
     document.getElementById("app-loading").hidden = true;
     document.getElementById("app-content").hidden = false;
+    // Community failures must not hide the catalog, media or download links.
+    try {
+        window.PSVitaAliveCommunityRead?.mount(app.id, document.getElementById("app-community"), undefined, app.title_id);
+    } catch (error) {
+        console.warn("Community section could not start", error);
+    }
 }
 
 function showApplicationError(kind = "missing") {

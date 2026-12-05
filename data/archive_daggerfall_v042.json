@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "app_id": "daggerfall-unity-vita",
+  "version": "0.4.2",
+  "title_id": "DFUV00001",
+  "identifier": "psvitaalive-daggerfall-unity-vita",
+  "created_at": "2026-12-03T18:36:28+00:00",
+  "files": {
+    "https://raw.githubusercontent.com/GalvarinoDev/daggerfall-unity-vita/master/Assets/Resources/DFUIcon.png": {
+      "filename": "media_d353d022c96792857527ac03c204fd6178d65d8cbcbd14dc6e6b975232b95125.png",
+      "info": {
+        "size": 70086,
+        "md5": "c69448cea3375cb5cb01606149e78199",
+        "sha256": "d353d022c96792857527ac03c204fd6178d65d8cbcbd14dc6e6b975232b95125"
+      },
+      "verified": true
+    },
+    "https://github.com/GalvarinoDev/daggerfall-unity-vita/releases/download/v0.4.2/DFU-en.vpk": {
+      "filename": "DFU-en-v0.4.2.vpk",
+      "info": {
+        "size": 517137882,
+        "md5": "86486ba55a278ca1d2073001c38e5ed0",
+        "sha256": "8af930cf0f6a3fcfea246b965476da4cee084a90538c5c054a10701ac22eaee2"
+      },
+      "verified": true
+    },
+    "https://github.com/GalvarinoDev/daggerfall-unity-vita/releases/download/v0.4.2/DFU-es.vpk": {
+      "filename": "DFU-es-v0.4.2.vpk",
+      "info": {
+        "size": 517737870,
+        "md5": "9488edc648f74e1610aebef4de85e759",
+        "sha256": "a3268566eb4b3559e2cf3684d16ad6babb059fdc4988a42211b78690780e25dd"
+      },
+      "verified": true
+    },
+    "https://github.com/GalvarinoDev/daggerfall-unity-vita/releases/download/v0.4.2/DFU-pt.vpk": {
+      "filename": "DFU-pt-v0.4.2.vpk",
+      "info": {
+        "size": 517666553,
+        "md5": "1e629dbd4da361e877009dfa6ad91eae",
+        "sha256": "6cb95d98e03d89a4abf11e1cc9d05613ab3b329cfc2518b77f57b9c24494179c"
+      },
+      "verified": false
+    },
+    "https://github.com/GalvarinoDev/daggerfall-unity-vita/releases/download/v0.4.2/DFU-it.vpk": {
+      "filename": "DFU-it-v0.4.2.vpk",
+      "info": {
+        "size": 540577923,
+        "md5": "8d5f96d0f8a9540bcf6d8e894b2bdbb6",
+        "sha256": "b8a3cc14bad548f5a2b0dddd2d38f3c33f56a2e418e0131fb3177ca8cf76191b"
+      },
+      "verified": true
+    },
+    "https://github.com/GalvarinoDev/daggerfall-unity-vita/releases/download/v0.4.2/DFU-fr.vpk": {
+      "filename": "DFU-fr-v0.4.2.vpk",
+      "info": {
+        "size": 517597824,
+        "md5": "f87e271c11f4da8a0094ca3030d6678f",
+        "sha256": "f8f550104194514692291e49903ba4eb8443c0aab993d67b5547dba5feaf6099"
+      },
+      "verified": true
+    },
+    "https://github.com/GalvarinoDev/daggerfall-unity-vita/releases/download/v0.4.2/DFU-de.vpk": {
+      "filename": "DFU-de-v0.4.2.vpk",
+      "info": {
+        "size": 517694111,
+        "md5": "b34e8180827664f1524175ecba950c7e",
+        "sha256": "dfb0fdcf2a101d15c7968b8019d5d22501c3ed0aca66db0f7157023edef5c350"
+      },
+      "verified": false
+    },
+    "https://github.com/GalvarinoDev/daggerfall-unity-vita/releases/download/v0.4.2/DFU-zh.vpk": {
+      "filename": "DFU-zh-v0.4.2.vpk",
+      "info": {
+        "size": 517509775,
+        "md5": "80c42e695d6ea5086284260cc94a5714",
+        "sha256": "cc04f92ce6703f4483552170bcc04c46b044d364852dbd760e2414a796e0ff6d"
+      },
+      "verified": true
+    }
+  },
+  "status": "CREATING",
+  "imgur_not_before": 1796473721
+}

@@ -13,9 +13,9 @@
   ],
   "req": "- You must provide your own copy of the IPA (ux0:data/gof/GalaxyOnFire.ipa); it is not included.\n- Nothing else is required: no other plugin, no overclocking tool (the game sets\n- the clocks itself) and no patched files. Install kubridge by copying\n- You also need some free space in ux0: (at least 150 MB) for the IPA and the\n- Extra languages: place a <name>.lang file in ux0:data/gof/lang (same format",
   "st": "Archive",
-  "v": "01.00",
-  "vd": "2026-11-29",
-  "sz": 2595110,
+  "v": "01.01",
+  "vd": "2026-12-04",
+  "sz": 2600761,
   "ic": "https://archive.org/download/psvitaalive-gofvita/icon0.png",
   "ss": [
     "https://archive.org/download/psvitaalive-gofvita/shot_01.png",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-gofvita/gofvita%20v01.00.vpk",
+      "u": "https://archive.org/download/psvitaalive-gofvita/gofvita%20v01.01.vpk",
       "rec": true
     }
   ]

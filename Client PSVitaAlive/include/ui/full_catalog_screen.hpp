@@ -1,5 +1,7 @@
 #pragma once
 
+#include "ui/catalog_sort_order.hpp"
+#include "network/beta_download_capture.hpp"
 #include "ui/ui_types.hpp"
 #include "ui/image_cache.hpp"
 #include "ui/search_keyboard.hpp"
@@ -21,6 +23,7 @@
 #include "ui/ui_font.hpp"
 #include "ui/detail_wrap_cache.hpp"
 #include "ui/detail_expanded_layout.hpp"
+#include "network/community_preview.hpp"
 #include <psp2/io/stat.h>
 #include <psp2/touch.h>
 #include <psp2/kernel/threadmgr.h>
@@ -104,6 +107,12 @@ public:
                                                    std::string&, std::string&)>;
     void setStorageAppDisplayCallback(StorageAppDisplayFn callback) {
         storageAppDisplay_ = std::move(callback);
+    }
+    void setBetaDownloadTrialCallbacks(std::function<void(bool)> enable, std::function<::psvitaalive::beta_download::Completion()> peek,
+                                      std::function<void(const std::string&)> ack) {
+        betaDownloadTrialEnable_=std::move(enable);
+        betaDownloadTrialPeek_=std::move(peek);
+        betaDownloadTrialAck_=std::move(ack);
     }
     void setInstallAcknowledgeCallback(InstallAcknowledgeFn callback);
     void setInstallZipRecoveryCallback(InstallZipRecoveryFn callback) { installZipRecovery_ = callback; }
@@ -206,22 +215,29 @@ private:
     std::vector<CatalogItem> allItems_;
     std::vector<CatalogItem> items_; // existing filtered view (RAM optimization deferred)
     enum class ContentFilter {
-        All, Installed, Updates, Unrecognized, DataOrGame, Dlc, Category, Genre, Heading
+        All, Installed, Updates, Unrecognized, DataOrGame, Dlc, Category, Genre, Order, Heading
     };
     struct FilterOption {
         ContentFilter mode;
         const char* category;
         const char* labelKey;
+        CatalogOrder order=CatalogOrder::Default;
     };
     /** Browsing without search/filter reuses allItems_, avoiding a second list. */
     const std::vector<CatalogItem>& catalogView() const {
-        return (searchQuery_.empty() && filterMode_ == ContentFilter::All) ? allItems_ : items_;
+        return (searchQuery_.empty() && filterMode_ == ContentFilter::All &&
+                !isRankOrder(catalogOrder_)) ? allItems_ : items_;
     }
     void rebuildFilteredItems();
     bool isInstallStateFilter() const;
     void advanceInstallFilterScan();
+    bool itemMatchesCatalogOrder(const CatalogItem& item) const;
     bool itemMatchesCurrentFilter(const CatalogItem& item);
     void applyContentFilter(ContentFilter mode, const char* category = "");
+    void chooseCatalogOrder(CatalogOrder order);
+    void applyCatalogOrder(CatalogOrder order);
+    void sortCatalogOrder();
+    bool filterOptionSelected(const FilterOption&) const;
     bool canShowFilterButton() const;
     const FilterOption* filterOptionsForCatalog(int& count) const;
     void openFilterMenu();
@@ -398,6 +414,7 @@ private:
     vita2d_texture* headerLogoTex_ = nullptr;
     /** Monochrome header logo for non-brand theme tinting. */
     vita2d_texture* headerLogoMonoTex_ = nullptr;
+    vita2d_texture* headerAccountTex_ = nullptr;
     /** 1 = show splash, animates to 0 when catalog load ends. */
     float catalogSplashAlpha_ = 0.f;
     bool ready_ = false;
@@ -405,6 +422,8 @@ private:
     std::string searchQuery_;
     SearchKeyboard keyboard_;
     ContentFilter filterMode_ = ContentFilter::All;
+    CatalogOrder catalogOrder_=CatalogOrder::Default, pendingCatalogOrder_=CatalogOrder::Default;
+    bool catalogRankingRequested_=false;
     const char* filterCategory_ = ""; // points into compiled-in menu table (no allocation)
     size_t installFilterScanNext_ = 0; // status filters scan progressively
     bool filterModalOpen_ = false;
@@ -633,6 +652,65 @@ private:
     void drawTabs(int width);
     void drawCatalogPanel(int x, int y, int width, int height, bool splitMode);
     void drawDetailPanel(int x, int y, int width, int height);
+    ::psvitaalive::CommunityPreview community_;
+    uint64_t catalogFactsIdleSince_=0,catalogFactsScanAfter_=0;
+    int catalogFactsRow_=-1;
+    ::psvitaalive::CommunityPage communityCachedPage_;
+    std::string communityCachedAppId_;
+    bool communityCachedBeta_=false,communityCachedThisPage_=false;
+    uint32_t communityHeldDirections_=0;
+    uint64_t communityRepeatAtUs_=0;
+    std::function<void(bool)> betaDownloadTrialEnable_;
+    std::function<::psvitaalive::beta_download::Completion()> betaDownloadTrialPeek_;
+    std::function<void(const std::string&)> betaDownloadTrialAck_;
+    bool communityVisible_=false,communityRatings_=false,communityHeaderFocus_=false,communityTouch_=false,communityTouchMoved_=false;
+    int communityFocus_=0,communityStars_=10,communityTouchX_=0,communityTouchY_=0;
+    bool communityRatingEdited_=false;
+    std::string communityName_,communityAppId_,communityIcon_;
+    bool communityBetaMode_=false,communityPageRequested_=false,communityStageStatsRequested_=false;
+    bool communityPageAuthenticated_=false,communityResumeRatings_=false;
+    int communityRow_=0,communityScroll_=0,communityRootRow_=0,communityRootScroll_=0;
+    int communityTouchLastY_=0,communityCardsHeight_=0,communityCardsScale_=0;
+    float communityRenderScroll_=0, communitySelectionGlow_=1;
+    int communityRenderedRow_=-1;
+    uint64_t communityFrameUs_=0;
+    unsigned communityCardsCount_=0;
+    bool communityTouchOnCards_=false;
+    struct CommentCard {
+        std::string author,body;
+        std::vector<std::string> authorLines,bodyLines;
+        int top=0,height=0;
+    };
+    std::array<CommentCard,::psvitaalive::CommunityPageSize> communityCards_{};
+    std::string communityReplyRoot_,communityCursor_,communityRootCursor_;
+    std::vector<std::string> communityPreviousPages_,communityRootPreviousPages_;
+    std::string communityRootAuthor_,communityRootSnippet_;
+    std::string communityCommentDraft_;
+    void resetCommunityComments();
+    void reloadCommunityPage(const std::string& cursor);
+    void refreshCommunityView();
+    void activateCommunityComment();
+    void stepCommunityPage(int direction);
+    void activateCommunityFooter(int action);
+    const ::psvitaalive::CommunityPage& communityDisplayPage() const;
+    void measureCommunityCards(const ::psvitaalive::CommunityPage& page);
+    void moveCommunityCards(int direction,bool changeSelection);
+    void openCommunity(bool ratings);
+    void closeCommunity();
+    void tickCommunity();
+    bool communityAccountOnly_=false,communityAccountAutoLink_=false;
+    int communityAccountChoice_=0;
+    bool communityAccountConfirmSignOut_=false,communityAccountRefreshProfile_=false;
+    bool communityAccountConfirmRecovery_=false,communityAccountShowingRecovery_=false;
+    bool communityResumeComments_=false;
+    int communityCommentAction_=-1; // -1 = cards; 0/1/2/3 = write/previous/next/refresh
+    void openCommunityAccount(bool fromComments=false);
+    void leaveCommunityAccount();
+    void composeCommunityComment();
+    void selectCommunityAccountAction(int choice);
+    void drawCommunity();
+    void handleCommunityInput(uint32_t pressed);
+    void handleCommunityTouch(const SceTouchData& touch);
     void drawCatalogCard(const CatalogItem& item, int index, int x, int y, int width, int height, bool focused, int clipLeft, int clipTop, int clipRight, int clipBottom);
     LocalInstallInfo queryLocalInstall(const CatalogItem& item);
     bool detailNeedsGameFilesNotice(const CatalogItem& item, bool installed);

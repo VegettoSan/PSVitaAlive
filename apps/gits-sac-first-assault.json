@@ -15,17 +15,17 @@
     "strategy",
     "source-port"
   ],
-  "v": "1.0",
-  "vd": "2026-11-25",
+  "v": "1.1",
+  "vd": "2026-12-05",
   "req": "- libshacccg.suprx in ur0:data/\n- our own install of the PC game (its Game Files folder with Data\\map.dat, model.dat, ...).",
-  "sz": 2202010,
+  "sz": 2197999,
   "st": "Verified",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psva-ghost-in-the-shell-first-assault-ps-vita/GITSFA-Vita%20v1.0.vpk",
-      "sz": 2202010,
+      "u": "https://archive.org/download/psva-ghost-in-the-shell-first-assault-ps-vita/gits-sac-first-assault%20v1.1.vpk",
+      "sz": 2197999,
       "rec": true
     },
     {

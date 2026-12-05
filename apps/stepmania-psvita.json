@@ -11,7 +11,7 @@
   "sids": [
     "rhythm"
   ],
-  "req": "- no data",
+  "req": "- Optional song pack: two playable tracks from StepMania 5.0.12. Launch the VPK once and wait for first-time setup; the pack appears under PSVitaAlive - StepMania 5.\n- Noncommercial redistribution only.",
   "st": "Archive",
   "v": "b123",
   "vd": "2026-11-15",
@@ -35,6 +35,16 @@
       "n": "VPK",
       "u": "https://archive.org/download/psvitaalive-stepmania-psvita/stepmania-psvita%20b123--60bcad77c43c4ab9840d8aa4.vpk",
       "rec": true
+    },
+    {
+      "t": "Game Files",
+      "n": "Game Files (Official Song Pack)",
+      "u": "https://archive.org/download/psvitaalive-stepmania-psvita/Game%20Files%20for%20PSVA.zip",
+      "sz": 13069288,
+      "xp": "ux0:data/",
+      "ips": [
+        "stepmania-5.0/Songs/PSVitaAlive - StepMania 5"
+      ]
     }
   ]
 }

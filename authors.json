@@ -255,6 +255,21 @@
     "ic": "https://github.com/aggressivepixels.png"
   },
   {
+    "id": "ai7en",
+    "n": "ai7en",
+    "b": "Developer",
+    "av": "https://avatars.githubusercontent.com/u/42236452?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/ai7en",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "aionmagan",
     "n": "aionmagan",
     "av": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png",
@@ -1321,6 +1336,21 @@
     "ic": "https://avatars.githubusercontent.com/u/332337963?v=4"
   },
   {
+    "id": "breezyslasher",
+    "n": "Breezyslasher",
+    "b": "Developer",
+    "av": "https://avatars.githubusercontent.com/u/167659924?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Breezyslasher",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "bren",
     "n": "bren",
     "av": "https://github.com/Brendonm17.png",
@@ -1730,6 +1760,21 @@
         "t": "Other",
         "n": "Buscar autor",
         "u": "https://github.com/search?q=Chocodino&type=users",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
+    "id": "chopnautilus",
+    "n": "ChopNautilus",
+    "b": "Developer",
+    "av": "https://avatars.githubusercontent.com/u/364732311?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/ChopNautilus",
         "rec": true
       }
     ],
@@ -2174,6 +2219,21 @@
       }
     ],
     "ic": "https://github.com/D5C85B13876B8.png"
+  },
+  {
+    "id": "dadcapgamer",
+    "n": "Dadcap",
+    "b": "Just a dad who loves to build and tinker.",
+    "av": "https://avatars.githubusercontent.com/u/311263164?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/dadcapgamer",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
   },
   {
     "id": "daedalusx64-team",
@@ -3207,6 +3267,21 @@
     "ic": "https://github.com/enriquesomolinos.png"
   },
   {
+    "id": "ergot-lef",
+    "n": "ergot-lef",
+    "b": "Developer",
+    "av": "https://avatars.githubusercontent.com/u/18703657?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/ergot-lef",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "linuxmint-user",
     "n": "Eric Chan",
     "b": "Swim or drown.",
@@ -3783,6 +3858,21 @@
     "ic": "https://github.com/G333333.png"
   },
   {
+    "id": "galvarinodev",
+    "n": "Galvarino",
+    "av": "https://avatars.githubusercontent.com/u/265556169?v=4",
+    "b": "The username Galvarino was sadly taken.",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/GalvarinoDev",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "gambikules",
     "n": "gambikules",
     "av": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png",
@@ -3901,6 +3991,21 @@
       }
     ],
     "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
+    "id": "gh0strx",
+    "n": "Gh0sTRX",
+    "av": "https://avatars.githubusercontent.com/u/118396811?v=4",
+    "b": "Original developer of the Iron Man 2 iOS-to-PS Vita port, as credited by the upstream repository and MetalSyntax community fork.",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Gh0sTRX",
+        "rec": true
+      }
+    ],
+    "ic": "https://avatars.githubusercontent.com/u/118396811?v=4"
   },
   {
     "id": "ghostmeson",
@@ -4596,6 +4701,21 @@
       }
     ],
     "ic": "https://github.com/huckleberrypie.png"
+  },
+  {
+    "id": "humpelfunftel",
+    "n": "Humpelfunftel",
+    "b": "Creater of RetroVaultVita",
+    "av": "https://avatars.githubusercontent.com/u/363709662?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Humpelfunftel",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
   },
   {
     "id": "hwnj",
@@ -6658,6 +6778,21 @@
     "ic": "https://github.com/Macperek.png"
   },
   {
+    "id": "madedaliant",
+    "n": "Made Daliant",
+    "b": "Professional Battletech junkie, bestest mechjock in the Inner Sphere :]\r\n\r\nThis is where I store my college code stuffs :]",
+    "av": "https://avatars.githubusercontent.com/u/188806350?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/madedaliant",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "mafu",
     "n": "mafu",
     "av": "https://github.com/mafu9.png",
@@ -6821,6 +6956,21 @@
       }
     ],
     "ic": "https://github.com/masteroga101.png"
+  },
+  {
+    "id": "masturbeto",
+    "n": "Masturbeto",
+    "av": "https://github.com/Masturbeto.png",
+    "b": "PS Vita homebrew porter. Angry Birds Go! Vita.",
+    "l": [
+      {
+        "t": "GitHub",
+        "n": "GitHub",
+        "u": "https://github.com/Masturbeto",
+        "rec": true
+      }
+    ],
+    "ic": "https://github.com/Masturbeto.png"
   },
   {
     "id": "matfsouza",
@@ -7616,6 +7766,21 @@
     "ic": "https://github.com/aagallag.png"
   },
   {
+    "id": "mrwhite2312-is",
+    "n": "MrWhite2312-IS",
+    "b": "Developer",
+    "av": "https://avatars.githubusercontent.com/u/203027504?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/MrWhite2312-IS",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "mwpenny",
     "n": "mwpenny",
     "av": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png",
@@ -7886,6 +8051,21 @@
     "ic": "https://github.com/Nevak.png"
   },
   {
+    "id": "nexarea",
+    "n": "NexArea",
+    "av": "https://github.com/NexArea-Official.png",
+    "b": "Developer of Area Play, a game hub for PS Vita.",
+    "l": [
+      {
+        "t": "GitHub",
+        "n": "GitHub",
+        "u": "https://github.com/NexArea-Official",
+        "rec": true
+      }
+    ],
+    "ic": "https://github.com/NexArea-Official.png"
+  },
+  {
     "id": "nguyen-chi-tam",
     "n": "Nguyen Chi Tam",
     "av": "https://github.com/gtzampanakis.png",
@@ -8141,6 +8321,21 @@
     "ic": "https://github.com/nzp-team.png"
   },
   {
+    "id": "ocelot-oss",
+    "n": "ocelot-oss",
+    "b": "Developer",
+    "av": "https://avatars.githubusercontent.com/u/251364763?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/ocelot-oss",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "oestriot",
     "n": "oestriot",
     "av": "https://github.com/oestriot.png",
@@ -8289,6 +8484,21 @@
       }
     ],
     "ic": "https://github.com/OrbitalFlagStudio.png"
+  },
+  {
+    "id": "originalflava",
+    "n": "originalflava",
+    "av": "https://avatars.githubusercontent.com/u/135569719?v=4",
+    "b": "Developer",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/originalflava",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
   },
   {
     "id": "orion",
@@ -10934,6 +11144,21 @@
     "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
   },
   {
+    "id": "tutuifc",
+    "n": "TutuiFC",
+    "b": "Developer",
+    "av": "https://avatars.githubusercontent.com/u/106887738?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/TutuiFC",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "twilight-games-studio",
     "n": "Twilight Games Studio",
     "av": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png",
@@ -11353,6 +11578,21 @@
     "ic": "https://github.com/TheMrIron2.png"
   },
   {
+    "id": "watchmakerers",
+    "n": "watchmakerer",
+    "b": "i make ai make stupid shit that comes to my head, \r\nactual programmer from time to time",
+    "av": "https://avatars.githubusercontent.com/u/71794379?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/watchmakerers",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "wavy667",
     "n": "Wavy667",
     "av": "https://github.com/wavy667.png",
@@ -11381,6 +11621,21 @@
       }
     ],
     "ic": "https://github.com/WeegeeDEVELOPER.png"
+  },
+  {
+    "id": "weeniemount",
+    "n": "weenie",
+    "b": "making random softwer's frfr",
+    "av": "https://avatars.githubusercontent.com/u/59868100?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/weeniemount",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
   },
   {
     "id": "weetabix",

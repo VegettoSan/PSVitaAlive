@@ -1,0 +1,54 @@
+{
+  "app_id": "vitacompanion",
+  "identifier": "psvitaalive-vitacompanion",
+  "source_url": "https://github.com/madedaliant/VitaCompanion/releases/download/v1.0.0/VitaCompanion.vpk",
+  "files": {
+    "vitacompanion v1.0.0.vpk": {
+      "size": 158541,
+      "md5": "a68747c292447926b8941fd12d8db805",
+      "sha256": "dad68ba946a1a1cedc726bcdcdbda376c24093ce7fa48b53998c8117f887bf33"
+    },
+    "icon0.png": {
+      "size": 1375,
+      "md5": "b1a3290c51bc58f6c306995ae6f15e38",
+      "sha256": "36b86df3d64cd7a5f412162c3406099a34d9996e4980d39dfd40db928a440605"
+    },
+    "shot_01.png": {
+      "size": 324,
+      "md5": "8caef8520c80e27db4ce0b6f6405d542",
+      "sha256": "a2c03f5d827bc855ea322a9d122deee723941ba7e1dca5c413f4b2275d0e1356"
+    },
+    "SOURCES.txt": {
+      "size": 672,
+      "md5": "dff1a5f7ca7831832da7d9e5f4d563ca",
+      "sha256": "4aa118570bf20069ff63c3ad15fe02e05a28f91a497cf0adcfcd52add9eb6bf4"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitacompanion/36b86df3d64cd7a5f412162c3406099a34d9996e4980d39dfd40db928a440605.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitacompanion/a2c03f5d827bc855ea322a9d122deee723941ba7e1dca5c413f4b2275d0e1356.png": "shot_01.png"
+  },
+  "attempted": [
+    "vitacompanion v1.0.0.vpk",
+    "icon0.png",
+    "shot_01.png",
+    "SOURCES.txt"
+  ],
+  "status": "PUBLISHED_VERIFIED",
+  "created_at": "2026-12-04T09:41:59+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "VTCM00001",
+    "name": "VitaCompanion",
+    "search_title": "VitaCompanion",
+    "version": "1.0.0",
+    "repo": "madedaliant/VitaCompanion",
+    "tag": "v1.0.0",
+    "asset": "VitaCompanion.vpk",
+    "url": "https://github.com/madedaliant/VitaCompanion/releases/download/v1.0.0/VitaCompanion.vpk",
+    "size": 158541,
+    "sha256": "dad68ba946a1a1cedc726bcdcdbda376c24093ce7fa48b53998c8117f887bf33",
+    "creator": "Made Daliant"
+  },
+  "completed_at": "2026-12-04T09:48:32+00:00"
+}

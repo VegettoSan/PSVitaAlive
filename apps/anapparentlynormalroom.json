@@ -1,0 +1,41 @@
+{
+  "id": "anapparentlynormalroom",
+  "tid": "AANR54383",
+  "n": "An Apparently Normal Room",
+  "d": "An Apparently Normal Room for Playstation Vita.",
+  "ld": "An Apparently Normal Room for Playstation Vita.",
+  "aids": [
+    "maloneczsd"
+  ],
+  "cid": "games",
+  "sids": [
+    "adventure"
+  ],
+  "req": "- no data",
+  "st": "Legacy",
+  "v": "Beta",
+  "vd": "2024-08-13",
+  "sz": 81390095,
+  "ic": "https://archive.org/download/psvitaalive-anapparentlynormalroom/icon0.png",
+  "ss": [
+    "https://archive.org/download/psvitaalive-anapparentlynormalroom/shot_01.png",
+    "https://archive.org/download/psvitaalive-anapparentlynormalroom/shot_02.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:841919290",
+  "su": "https://github.com/MaloneCZSD/AnApparentlyNormalRoom",
+  "rp": "https://github.com/MaloneCZSD/AnApparentlyNormalRoom/releases/tag/Beta",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/MaloneCZSD/AnApparentlyNormalRoom"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/psvitaalive-anapparentlynormalroom/anapparentlynormalroom%20Beta--703390318bd55aef50b7823d.vpk",
+      "rec": true
+    }
+  ]
+}

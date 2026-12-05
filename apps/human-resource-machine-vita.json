@@ -32,6 +32,27 @@
       "rec": true
     },
     {
+      "t": "Data Files",
+      "n": "Shaders",
+      "u": "https://archive.org/download/psvitaalive-human-resource-machine-vita/data_c9040f71228ca90b39764fed4f9aec858696471bf96cd1265f7e2f7f03454933.zip",
+      "sz": 5295,
+      "xp": "ux0:data/",
+      "ips": [
+        "hrm/assets/aarect.ps",
+        "hrm/assets/aastrip.ps",
+        "hrm/assets/common.vs",
+        "hrm/assets/coverage.ps",
+        "hrm/assets/df.ps",
+        "hrm/assets/df_border.ps",
+        "hrm/assets/doodleseg.ps",
+        "hrm/assets/gauss.vs",
+        "hrm/assets/gaussblur.ps",
+        "hrm/assets/simple.ps",
+        "hrm/assets/sprite.ps",
+        "hrm/assets/sprite_bcsh.ps"
+      ]
+    },
+    {
       "t": "Official Website",
       "n": "Release Page",
       "u": "https://github.com/Rinnegatamante/hrm-vita/releases"

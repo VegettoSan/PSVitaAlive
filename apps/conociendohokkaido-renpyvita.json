@@ -1,0 +1,41 @@
+{
+  "id": "conociendohokkaido-renpyvita",
+  "tid": "BUNKAI008",
+  "n": "Conociendo Hokkaido",
+  "d": "A Visual Novel Demo for PS Vita made with Ren'Py and the Ren'Py PSVita Distribution Tool",
+  "ld": "A Visual Novel Demo for PS Vita made with Ren'Py and the Ren'Py PSVita Distribution Tool",
+  "aids": [
+    "bunkai"
+  ],
+  "cid": "games",
+  "sids": [
+    "visual-novel"
+  ],
+  "req": "- no data",
+  "st": "Legacy",
+  "v": "RenPy_Vita (pre-release)",
+  "vd": "2024-02-22",
+  "sz": 18023160,
+  "ic": "https://archive.org/download/psvitaalive-conociendohokkaido-renpyvita/icon0.png",
+  "ss": [
+    "https://archive.org/download/psvitaalive-conociendohokkaido-renpyvita/shot_01.png",
+    "https://archive.org/download/psvitaalive-conociendohokkaido-renpyvita/shot_02.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:761782200",
+  "su": "https://github.com/Bunkai9448/ConociendoHokkaido_renpyVita",
+  "rp": "https://github.com/Bunkai9448/ConociendoHokkaido_renpyVita/releases/tag/RenPy_Vita",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/Bunkai9448/ConociendoHokkaido_renpyVita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/psvitaalive-conociendohokkaido-renpyvita/conociendohokkaido-renpyvita%20RenPy_Vita%20-pre-release--690a8253e61a79531936537b.vpk",
+      "rec": true
+    }
+  ]
+}

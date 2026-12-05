@@ -13,7 +13,7 @@
   ],
   "v": "1.08switchgit-vita/switch-rsn8887",
   "vd": "2021-05-22",
-  "req": "- Game Data Files",
+  "req": "- Install the Data Files (configuration and ROM placement instructions) to ux0:data/cannonball/.\n- Provide your own OutRun arcade Revision B ROMs in ux0:data/cannonball/roms/. ROMs are not included in the Data Files.",
   "sz": 1123006,
   "st": "Legacy",
   "ic": "https://archive.org/download/psvitaalive-cannonball/icon0.png",
@@ -30,6 +30,16 @@
       "n": "VPK",
       "u": "https://archive.org/download/psvitaalive-cannonball/Cannonball_1.05.vpk",
       "rec": true
+    },
+    {
+      "t": "Data Files",
+      "n": "Configuration",
+      "u": "https://archive.org/download/psvitaalive-cannonball/Data%20Files%20for%20PSVA.zip",
+      "sz": 13819,
+      "xp": "ux0:data/",
+      "ips": [
+        "cannonball"
+      ]
     },
     {
       "t": "Official Website",

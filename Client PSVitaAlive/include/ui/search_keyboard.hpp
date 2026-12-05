@@ -22,7 +22,7 @@ struct KeyboardPalette {
 class SearchKeyboard {
 public:
     bool open(const std::string& initial, const std::string& title,
-              size_t maxCharacters = 128);
+              size_t maxCharacters = 128, bool confidential = false, bool multiline = false);
     bool active() const { return active_; }
     enum class InputSource { None, Controller, Touch };
     InputSource lastInputSource() const { return lastInputSource_; }
@@ -33,7 +33,7 @@ public:
 
 private:
     enum class Action { Character, Shift, Numbers, More, Letters, Space,
-                        Backspace, Confirm, Cancel };
+                        Backspace, Confirm, Cancel, Newline };
     struct Definition {
         const char* label;
         char character;
@@ -57,6 +57,13 @@ private:
 
     std::vector<Key> keys_;
     std::string input_;
+    bool confidential_ = false, multiline_ = false;
+    bool previewFocused_ = false, touchPreview_ = false;
+    int touchPreviewY_ = 0;
+    mutable int previewOffset_ = 0;
+    mutable int previewLimit_ = 0, previewScale_ = 0;
+    mutable bool previewDirty_ = true;
+    mutable std::vector<std::string> previewLines_;
     std::string title_;
     size_t maxCharacters_ = 128;
     bool active_ = false;

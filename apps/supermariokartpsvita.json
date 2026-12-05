@@ -1,0 +1,41 @@
+{
+  "id": "supermariokartpsvita",
+  "tid": "SMKV54321",
+  "n": "MarioKartVita",
+  "d": "A Super Mario Kart style game for the PS Vita",
+  "ld": "A Super Mario Kart style game for the PS Vita",
+  "aids": [
+    "comet-games"
+  ],
+  "cid": "games",
+  "sids": [
+    "other"
+  ],
+  "req": "- no data",
+  "st": "Legacy",
+  "v": "00.03-preview",
+  "vd": "2022-12-10",
+  "sz": 52232846,
+  "ic": "https://archive.org/download/psvitaalive-supermariokartpsvita/icon0.png",
+  "ss": [
+    "https://archive.org/download/psvitaalive-supermariokartpsvita/shot_01.png",
+    "https://archive.org/download/psvitaalive-supermariokartpsvita/shot_02.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:569336873",
+  "su": "https://github.com/Comet-Games/SuperMarioKartPSVita",
+  "rp": "https://github.com/Comet-Games/SuperMarioKartPSVita/releases/tag/00.03",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/Comet-Games/SuperMarioKartPSVita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/psvitaalive-supermariokartpsvita/supermariokartpsvita%20v00.03-preview.vpk",
+      "rec": true
+    }
+  ]
+}

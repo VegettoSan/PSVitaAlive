@@ -1,0 +1,54 @@
+{
+  "app_id": "googleballs-app",
+  "identifier": "psvitaalive-googleballs-app",
+  "source_url": "https://github.com/weeniemount/googleballs-app/releases/download/1.9.0/google_balls-psvita.vpk",
+  "files": {
+    "googleballs-app v1.9.0.vpk": {
+      "size": 625564,
+      "md5": "46b670294a1776bb3e97c0bbee145b98",
+      "sha256": "8c89f1116c82cb1a6206e4e9853ada4bf66d768736fa024b64855297a4981638"
+    },
+    "icon0.png": {
+      "size": 5058,
+      "md5": "242fd69ed140c7b5f1cfc13a3e391e19",
+      "sha256": "5f2b858994a6d7db8e99d2ed16a38ee4c5e5d6e076f24ef271f5e4fadc6b0ef7"
+    },
+    "shot_01.png": {
+      "size": 35433,
+      "md5": "9cddd9ee2d76cb0055bafc50ecde09bd",
+      "sha256": "46b5373da1254d44af0983a69cee742a5f08becf5288283582c82244d92f63c8"
+    },
+    "SOURCES.txt": {
+      "size": 678,
+      "md5": "0596f0d9cef9108352ae5d4a7b15863f",
+      "sha256": "04d2f0fcaeaa785eea931a8a7491ed3517a0eb381af08b257bc89212b7ace2a9"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/googleballs-app/5f2b858994a6d7db8e99d2ed16a38ee4c5e5d6e076f24ef271f5e4fadc6b0ef7.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/googleballs-app/46b5373da1254d44af0983a69cee742a5f08becf5288283582c82244d92f63c8.png": "shot_01.png"
+  },
+  "attempted": [
+    "googleballs-app v1.9.0.vpk",
+    "icon0.png",
+    "shot_01.png",
+    "SOURCES.txt"
+  ],
+  "status": "PUBLISHED_VERIFIED",
+  "created_at": "2026-12-03T17:14:35+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "GBAL00001",
+    "name": "Google Balls",
+    "search_title": "Google Balls",
+    "version": "1.9.0",
+    "repo": "weeniemount/googleballs-app",
+    "tag": "1.9.0",
+    "asset": "google_balls-psvita.vpk",
+    "url": "https://github.com/weeniemount/googleballs-app/releases/download/1.9.0/google_balls-psvita.vpk",
+    "size": 625564,
+    "sha256": "8c89f1116c82cb1a6206e4e9853ada4bf66d768736fa024b64855297a4981638",
+    "creator": "weenie"
+  },
+  "completed_at": "2026-12-03T18:10:13+00:00"
+}

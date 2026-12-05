@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "app_id": "vitafin",
+  "candidate_key": "gh:1446369479",
+  "repo": "watchmakerers/VitaFin",
+  "tag": "v1.0.0",
+  "sha256": "76f066c79ab562faa149a58faccdc5e0e652b01016310c27b8b1f49474ae71fc"
+}

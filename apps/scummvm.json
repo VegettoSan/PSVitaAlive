@@ -34,6 +34,16 @@
       "rec": true
     },
     {
+      "t": "Game Files",
+      "n": "Game Files (Beneath a Steel Sky)",
+      "u": "https://archive.org/download/psvitaalive-scummvm/Game%20Files%20for%20PSVA.zip",
+      "sz": 8849245,
+      "xp": "ux0:data/",
+      "ips": [
+        "scummvm-games/beneath-a-steel-sky"
+      ]
+    },
+    {
       "t": "Official Website",
       "n": "Official Website",
       "u": "https://wiki.scummvm.org/index.php?title=PlayStation_Vita"

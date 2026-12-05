@@ -1,0 +1,54 @@
+{
+  "app_id": "iron-man-2-vita",
+  "identifier": "psvitaalive-iron-man-2-vita",
+  "source_url": "https://github.com/MetalSyntax/iron-man-2-mach-o/releases/download/v0.2.0/ironman2.vpk",
+  "files": {
+    "iron-man-2-vita v0.2.0.vpk": {
+      "size": 2032692,
+      "md5": "50da14c0c22f1ca824dbc11402708597",
+      "sha256": "4bc14b63a60d5ded2006d4b6644db1aed07b141e8eec69beb3ea145935827dea"
+    },
+    "icon0.png": {
+      "size": 9517,
+      "md5": "e9bd31f6d9a20704ad2a2752486fb1ff",
+      "sha256": "4a84b27c7b21bb0668cc3afd178728175bdbec9751ac43abe84b2179237a0b3b"
+    },
+    "shot_01.png": {
+      "size": 182375,
+      "md5": "5fec278b94524fd3227af8a713b1d968",
+      "sha256": "e941331ef08666892c589038df01319f7028ebf4119475eb746097f9215e7ae0"
+    },
+    "SOURCES.txt": {
+      "size": 565,
+      "md5": "c5f3f0f6301db6e2acf46037a61c81a7",
+      "sha256": "bf118803e78cf53991de9ccde0c66d9ee186ea108409f3386d0d157a4d95213a"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/MetalSyntax/iron-man-2-mach-o/v0.2.0/extras/livearea/icon0.png": "icon0.png",
+    "https://raw.githubusercontent.com/MetalSyntax/iron-man-2-mach-o/v0.2.0/extras/livearea/pic0.png": "shot_01.png"
+  },
+  "attempted": [
+    "iron-man-2-vita v0.2.0.vpk",
+    "icon0.png",
+    "shot_01.png",
+    "SOURCES.txt"
+  ],
+  "status": "PUBLISHED_VERIFIED",
+  "created_at": "2026-12-04T01:33:01+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "IRONMAN02",
+    "name": "Iron Man 2",
+    "search_title": "Iron Man 2",
+    "version": "0.2.0",
+    "repo": "MetalSyntax/iron-man-2-mach-o",
+    "tag": "v0.2.0",
+    "asset": "ironman2.vpk",
+    "url": "https://github.com/MetalSyntax/iron-man-2-mach-o/releases/download/v0.2.0/ironman2.vpk",
+    "size": 2032692,
+    "sha256": "4bc14b63a60d5ded2006d4b6644db1aed07b141e8eec69beb3ea145935827dea",
+    "creator": "Gh0sTRX, MetalSyntax"
+  },
+  "completed_at": "2026-12-04T08:07:41+00:00"
+}

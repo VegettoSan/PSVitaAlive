@@ -32,6 +32,16 @@
       "rec": true
     },
     {
+      "t": "Game Files",
+      "n": "Game Files (µCity, Game Boy Color)",
+      "u": "https://archive.org/download/psvitaalive-mgba/Game%20Files%20for%20PSVA.zip",
+      "sz": 1201647,
+      "xp": "ux0:data/",
+      "ips": [
+        "mgba-homebrew/ucity"
+      ]
+    },
+    {
       "t": "Official Website",
       "n": "Official Website",
       "u": "https://mgba.io/"

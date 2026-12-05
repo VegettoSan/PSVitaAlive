@@ -120,7 +120,7 @@
                 </section>
 
                 <section class="form-card" id="section-links">
-                    <div class="card-heading"><h2>5. Links</h2><p>Download and reference links. Drag ⋮⋮ to reorder. Mark <strong>one</strong> link as Recommended (main install button).</p></div>
+                    <div class="card-heading"><h2>5. Links</h2><p>Download and reference links. Drag ⋮⋮ to reorder. If the app has a VPK, mark <strong>only the primary Download VPK</strong> as Recommended.</p></div>
                     <div class="notice info field-help-box">
                         <strong>Link types</strong>
                         <ul>
@@ -132,6 +132,7 @@
                             <li><strong>Mirror</strong> — alternative downloadable file; its size can be specified.</li>
                             <li><strong>Repository / Official Website / Documentation / Issues / Community / Other</strong> — reference links only; no file size.</li>
                         </ul>
+                        <p style="margin:8px 0 0"><strong>Recommended link:</strong> If your Homebrew has an installable <code>.vpk</code>, check Recommended on exactly one primary <code>Download</code> VPK (your intended default). Keep other language/build VPKs as separate Download links and leave them unchecked, along with Game Files, Data Files, mirrors, plugins and reference links. The default does not remove alternative downloads. Compact JSON uses <code>rec: true</code>. This is submission guidance, not a new validation requirement; projects without a VPK do not need a recommended VPK.</p>
                         <p style="margin:8px 0 0"><strong>Automatic VPK updates:</strong> For the primary <code>.vpk</code>, use type <code>Download</code> and set the link name to exactly <code>VPK</code> (not <code>My App v1.0 VPK</code>). This is recommended for GitHub/GitLab release synchronization, not required by catalog validation. Keep distinct names for alternative builds and other links.</p>
                         <p style="margin:8px 0 0"><strong>Size:</strong> available only for file downloads (including mirrors, PKG, DLC, updates and plugins); optional per link, stored in bytes. Repository, community and other reference links have no size. <strong>URLs:</strong> must be public <code>http://</code> or <code>https://</code> direct file links when possible (GitHub Releases, Archive.org, MediaFire, etc.).</p>
                     </div>

@@ -36,6 +36,16 @@
       "n": "VPK",
       "u": "https://archive.org/download/psvitaalive-block-breaker-3-unlimited-vita/block-breaker-3-unlimited-vita%20v1.0.vpk",
       "rec": true
+    },
+    {
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/psvitaalive-block-breaker-3-unlimited-vita/27%20-%20Block-Breaker-3-Unlimited%201.0.2%20-%20Game%20Files%20for%20PSVA.zip",
+      "sz": 20971620,
+      "xp": "ux0:data/",
+      "ips": [
+        "blockbreaker3unlimited"
+      ]
     }
   ]
 }

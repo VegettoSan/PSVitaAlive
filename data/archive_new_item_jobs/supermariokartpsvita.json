@@ -1,0 +1,61 @@
+{
+  "app_id": "supermariokartpsvita",
+  "identifier": "psvitaalive-supermariokartpsvita",
+  "source_url": "https://github.com/Comet-Games/SuperMarioKartPSVita/releases/download/00.03/Build9.vpk",
+  "files": {
+    "supermariokartpsvita v00.03-preview.vpk": {
+      "size": 52232846,
+      "md5": "5b32190342d77edc6de005078f0bc004",
+      "sha256": "5d9b37c4488904dede928bb5b47b1b2769aa4fb320852ddb13b8b927c8c4a9a2"
+    },
+    "icon0.png": {
+      "size": 6074,
+      "md5": "83e67b3036f5fdb2d1daf076cfea4f80",
+      "sha256": "6ff2ceb7d9a17487b6adbf7a774b37121cc7cb2d5660c2c6c9abadd2e377a78b"
+    },
+    "shot_01.png": {
+      "size": 10391,
+      "md5": "76d83eabd149f646fdd9c6470b320e32",
+      "sha256": "022e39895b734d8743ea227a8fd1a91249aa7bff6138e06107238fbf41df2e41"
+    },
+    "shot_02.png": {
+      "size": 4553,
+      "md5": "38920d8a30f9dd087a109a2e12f30ba5",
+      "sha256": "7b443cc97d32222641841f5101feb8601706cd7f8553a20198ec34e870d41db8"
+    },
+    "SOURCES.txt": {
+      "size": 872,
+      "md5": "2171059bc943c71da5300e8fa2c222da",
+      "sha256": "f3bcc505bff7cf39d26ae39afb5aec36bff5498885d87435c8ff370ba6f84075"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/supermariokartpsvita/6ff2ceb7d9a17487b6adbf7a774b37121cc7cb2d5660c2c6c9abadd2e377a78b.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/supermariokartpsvita/022e39895b734d8743ea227a8fd1a91249aa7bff6138e06107238fbf41df2e41.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/supermariokartpsvita/7b443cc97d32222641841f5101feb8601706cd7f8553a20198ec34e870d41db8.png": "shot_02.png"
+  },
+  "attempted": [
+    "supermariokartpsvita v00.03-preview.vpk",
+    "icon0.png",
+    "shot_01.png",
+    "shot_02.png",
+    "SOURCES.txt"
+  ],
+  "status": "PUBLISHED_VERIFIED",
+  "created_at": "2026-12-05T00:12:04+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "SMKV54321",
+    "name": "MarioKartVita",
+    "search_title": "MarioKartVita",
+    "version": "00.03-preview",
+    "repo": "Comet-Games/SuperMarioKartPSVita",
+    "tag": "00.03",
+    "asset": "Build9.vpk",
+    "url": "https://github.com/Comet-Games/SuperMarioKartPSVita/releases/download/00.03/Build9.vpk",
+    "size": 52232846,
+    "sha256": "5d9b37c4488904dede928bb5b47b1b2769aa4fb320852ddb13b8b927c8c4a9a2",
+    "creator": "Comet Games"
+  },
+  "completed_at": "2026-12-05T02:44:59+00:00"
+}

@@ -13,7 +13,7 @@
   ],
   "v": "v.1.0",
   "vd": "2022-09-01",
-  "req": "- libshacccg.suprx",
+  "req": "- libshacccg.suprx\n- Install the Game Files before launching; extract the ZIP to ux0:data/ (folder: Neverputt-dev).",
   "sz": 1493107,
   "st": "Legacy",
   "ic": "https://archive.org/download/psvitaalive-neverputt-vita/icon0.png",
@@ -30,6 +30,16 @@
       "n": "VPK",
       "u": "https://archive.org/download/psvitaalive-neverputt-vita/neverputt-vita.vpk",
       "rec": true
+    },
+    {
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/psvitaalive-neverputt-vita/Game%20Files%20for%20PSVA.zip",
+      "sz": 43760183,
+      "xp": "ux0:data/",
+      "ips": [
+        "Neverputt-dev"
+      ]
     },
     {
       "t": "Official Website",

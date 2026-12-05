@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "app_id": "vita-flash-emulator",
+  "candidate_key": "gh:1393744955",
+  "repo": "ibrahim-dogan/vita-flash-emulator",
+  "tag": "v1.4.0",
+  "sha256": "15d36ebe07e3458bc45ed0af972e235477825353c7b129b6f94b707b6514c851"
+}

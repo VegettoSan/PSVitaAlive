@@ -51,6 +51,9 @@ def catalog_artwork_provider(url):
                 or u.query or u.fragment):
             return None
         host = u.netloc.lower()
+        if host == "i.imgur.com" and re.fullmatch(
+                r"/[A-Za-z0-9]{5,12}\.(?:png|jpe?g|webp)", u.path, re.I):
+            return "Imgur"
         if host == "raw.githubusercontent.com":
             if re.fullmatch(r"/DrDecki/VitaDBtoo-db/main/(?:icons|screenshots)/[0-9a-f]{64}\.png", u.path, re.I):
                 return "VitaDBtoo"
@@ -67,7 +70,7 @@ def catalog_artwork_provider(url):
 def safe_media_url(url):
     try:
         u = urlparse(url)
-        return (u.scheme == "https" and (u.netloc.lower() in HOSTS or catalog_artwork_provider(url) == "VitaDB")
+        return (u.scheme == "https" and (u.netloc.lower() in HOSTS or catalog_artwork_provider(url) in {"VitaDB", "Imgur"})
                 and not u.username and not u.password and not u.fragment
                 and bool(u.path))
     except (ValueError, TypeError, AttributeError):
@@ -161,7 +164,11 @@ def fetch_image(url, target):
                         current = urljoin(current, dest)
                         continue
                     if r.status_code != 200:
-                        raise Deferred("WAITING_SOURCE", f"Media returned HTTP {r.status_code}")
+                        exc = Deferred("WAITING_SOURCE", f"Media returned HTTP {r.status_code}")
+                        if r.status_code == 429:
+                            # Callers may persist a cooldown; never retry inside this request.
+                            exc.retry_after = r.headers.get("Retry-After")
+                        raise exc
                     length = r.headers.get("Content-Length")
                     if length and (not length.isdigit() or int(length) > MAX_BYTES):
                         raise Deferred("TOO_LARGE_PENDING", "Media exceeds byte limit")
@@ -197,6 +204,121 @@ def image_info(path):
         raise Deferred("TOO_LARGE_PENDING", "Media exceeds byte limit")
     return {"size": len(b), "md5": hashlib.md5(b).hexdigest(),
             "sha256": hashlib.sha256(b).hexdigest()}, {"PNG": ".png", "JPEG": ".jpg", "WEBP": ".webp"}[fmt]
+
+
+
+ARTWORK_SOURCES = Path("config/archive_artwork_sources.json")
+LOCAL_ARTWORK = Path("preservation/media")
+
+
+def reviewed_artwork(root, app_id, source):
+    """Exact maintainer-reviewed mapping; never discover arbitrary mirrors."""
+    path = root / ARTWORK_SOURCES
+    if not path.is_file():
+        return None
+    try:
+        data = json.loads(path.read_text("utf-8"))
+        if data.get("schema_version") != 1 or not isinstance(data.get("apps"), dict):
+            raise ValueError()
+        entries = data["apps"].get(app_id, {})
+        if not isinstance(entries, dict):
+            raise ValueError()
+        if source not in entries:
+            return None
+        r = entries[source]
+        if (not isinstance(r, dict) or not VALID_ID.fullmatch(app_id)
+                or not safe_media_url(source)
+                or not isinstance(r.get("sha256"), str)
+                or not re.fullmatch(r"[a-f0-9]{64}", r["sha256"])
+                or not isinstance(r.get("evidence"), str) or not r["evidence"].strip()
+                or ("local" in r) == ("url" in r)):
+            raise ValueError()
+        if "local" in r:
+            if not isinstance(r["local"], str) or not re.fullmatch(
+                    r"[A-Za-z0-9_-]{1,100}\.(png|jpe?g|webp)", r["local"], re.I):
+                raise ValueError()
+        else:
+            # Immutable GitHub source only; every redirect still uses fetch_image's allowlist.
+            if not isinstance(r["url"], str) or not re.fullmatch(
+                    r"https://raw\.githubusercontent\.com/[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+/[a-fA-F0-9]{40}/[A-Za-z0-9_. /-]+\.(?:png|jpe?g|webp)",
+                    r["url"], re.I):
+                raise ValueError()
+            if any(part in {".", "..", ""} for part in urlparse(r["url"]).path.split("/")[1:]):
+                raise ValueError()
+        return r
+    except (ValueError, OSError, TypeError, AttributeError):
+        raise Deferred("SOURCE_REVIEW", "Invalid reviewed artwork mapping") from None
+
+
+def imgur_metadata_link(source, client_id):
+    """Optional official read-only API. No credential forwarded to image CDN."""
+    if catalog_artwork_provider(source) != "Imgur" or not re.fullmatch(r"[A-Za-z0-9]{5,100}", client_id or ""):
+        return None
+    image_id = urlparse(source).path.split("/")[1].split(".")[0]
+    try:
+        with requests.Session() as sess:
+            sess.trust_env = False
+            with sess.get("https://api.imgur.com/3/image/" + image_id,
+                          headers={"Authorization": "Client-ID " + client_id,
+                                   "Accept": "application/json"},
+                          stream=True, allow_redirects=False, timeout=(5, 10)) as r:
+                if r.status_code != 200:
+                    return None
+                body = bytearray()
+                for chunk in r.iter_content(4096):
+                    body.extend(chunk)
+                    if len(body) > 65536:
+                        return None
+                result = json.loads(body)
+        obj = result.get("data", {})
+        link = obj.get("link")
+        if (result.get("success") is not True or obj.get("id") != image_id
+                or obj.get("animated") is not False
+                or obj.get("type") not in {"image/png", "image/jpeg", "image/webp"}
+                or type(obj.get("size")) is not int or not 0 < obj["size"] <= MAX_BYTES
+                or catalog_artwork_provider(link) != "Imgur"
+                or urlparse(link).path.split("/")[1].split(".")[0] != image_id):
+            return None
+        return link
+    except (requests.RequestException, ValueError, TypeError, AttributeError):
+        return None
+
+
+def resolve_image(root, app_id, source, target, *, download_url=None):
+    """Resolve exact canonical source, approved local/immutable copy, or official API."""
+    record = reviewed_artwork(root, app_id, source)
+    if record is not None:
+        if "local" in record:
+            folder = root / LOCAL_ARTWORK / app_id
+            local = folder / record["local"]
+            if (any(p.is_symlink() for p in (root / "preservation", root / LOCAL_ARTWORK, folder, local))
+                    or not local.is_file() or not 0 < local.stat().st_size <= MAX_BYTES):
+                raise Deferred("SOURCE_REVIEW", "Reviewed local image missing or unsafe")
+            with local.open("rb") as src:
+                data = src.read(MAX_BYTES + 1)
+            if len(data) > MAX_BYTES:
+                raise Deferred("TOO_LARGE_PENDING", "Reviewed local image exceeds limit")
+            target.write_bytes(data)
+            info, ext = image_info(target)
+        else:
+            info, ext = fetch_image(record["url"], target)
+        if info["sha256"] != record["sha256"]:
+            raise Deferred("SOURCE_REVIEW", "Reviewed artwork SHA-256 mismatch")
+        return info, ext
+    url = download_url or source
+    try:
+        return fetch_image(url, target)
+    except Deferred as exc:
+        # Do not try another CDN request after a rate limit. API is only useful
+        # for resolving a missing/changed extension of the same image ID.
+        if (exc.status != "WAITING_SOURCE" or not any(
+                exc.reason.endswith("HTTP " + code) for code in ("404", "410"))
+                or catalog_artwork_provider(source) != "Imgur"):
+            raise
+        link = imgur_metadata_link(source, os.environ.get("IMGUR_CLIENT_ID", ""))
+        if not link or link == url:
+            raise
+        return fetch_image(link, target)
 
 
 def load_state(root):
@@ -251,7 +373,7 @@ def run_one(root, path, source, identifier, state, creds, known):
     with tempfile.TemporaryDirectory(prefix="psva_media_") as tmp:
         folder = Path(tmp)
         local = folder / "source.tmp"
-        info, ext = fetch_image(source, local)
+        info, ext = resolve_image(root, path.stem, source, local)
         name = "media_" + info["sha256"] + ext
         key = hashlib.sha256((path.stem + "\n" + source).encode()).hexdigest()
         record = {"app_id": path.stem, "identifier": identifier, "filename": name,

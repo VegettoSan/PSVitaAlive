@@ -13,7 +13,7 @@
   ],
   "v": "v.1.6",
   "vd": "2023-01-15",
-  "req": "- libshacccg.suprx",
+  "req": "- libshacccg.suprx\n- Optional free alternative: LibreQuake Lite. Back up and remove any existing id1 folder before installing this alternative; it uses the same PAK filenames.",
   "sz": 2143782,
   "st": "Legacy",
   "ic": "https://archive.org/download/psvitaalive-quakespasm-spiked/icon0.png",
@@ -30,6 +30,16 @@
       "n": "VPK",
       "u": "https://archive.org/download/psvitaalive-quakespasm-spiked/quakespasm-spiked.vpk",
       "rec": true
+    },
+    {
+      "t": "Game Files",
+      "n": "Game Files (LibreQuake Lite)",
+      "u": "https://archive.org/download/psvitaalive-quakespasm-spiked/Game%20Files%20for%20PSVA.zip",
+      "sz": 83275064,
+      "xp": "ux0:data/",
+      "ips": [
+        "Quakespasm"
+      ]
     },
     {
       "t": "Official Website",

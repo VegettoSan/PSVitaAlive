@@ -36,6 +36,16 @@
       "n": "VPK",
       "u": "https://archive.org/download/psvitaalive-guitar-rock-tour-ios-vita/guitar-rock-tour-ios-vita%20v0.1.vpk",
       "rec": true
+    },
+    {
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/psvitaalive-guitar-rock-tour-ios-vita/04%20-%20Guitar-Rock-Tour%201.3.7%20-%20Game%20Files%20for%20PSVA.zip",
+      "sz": 185324527,
+      "xp": "ux0:data/",
+      "ips": [
+        "guitarrocktour"
+      ]
     }
   ]
 }

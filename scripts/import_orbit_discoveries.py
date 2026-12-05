@@ -38,7 +38,7 @@ ORBIT_BASE = "https://raw.githubusercontent.com/" + ORBIT_REPO + "/"
 CANONICAL = "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/"
 MAX_VPK = auto.MAX_VPK_BYTES
 MAX_MEDIA = 2 * 1024 * 1024
-MAX_UNPACKED = 256 * 1024 * 1024
+MAX_UNPACKED = auto.MAX_STANDARD_EXPANDED
 MAX_AUTOMATIC_SECONDS = 480
 MAX_AUTOMATIC_VPK_BYTES = 768 * 1024 * 1024
 
@@ -193,18 +193,36 @@ def select_release(spec, release):
     return asset, published.isoformat()
 
 
-def full_package(path, expected):
+def full_package(path, expected, *, expected_expanded_bytes=None):
+    large = expected_expanded_bytes is not None
+    if large:
+        require(type(expected_expanded_bytes) is int and MAX_UNPACKED < expected_expanded_bytes <= auto.MAX_LARGE_EXPANDED,
+                "Invalid expanded VPK evidence")
     validate_vpk_title(path, expected)
     with zipfile.ZipFile(path) as z:
         infos = z.infolist()
         names = [i.filename for i in infos]
         require(len(names) <= 10000 and len(names) == len(set(names)), "Duplicate or excessive ZIP entries")
-        require(sum(i.file_size for i in infos) <= MAX_UNPACKED, "VPK expands beyond pilot budget")
+        expanded = sum(i.file_size for i in infos)
+        require(expanded <= (auto.MAX_LARGE_EXPANDED if large else MAX_UNPACKED), "VPK expands beyond pilot budget")
+        if large:
+            require(expanded == expected_expanded_bytes, "VPK expanded size changed since enrichment")
         for i in infos:
             require(not i.filename.startswith("/") and ".." not in i.filename.split("/")
                     and "\\" not in i.filename and ":" not in i.filename and not i.flag_bits & 1
                     and not stat.S_ISLNK(i.external_attr >> 16), "Unsafe ZIP entry")
-        require(z.getinfo("eboot.bin").file_size > 0 and z.testzip() is None, "VPK CRC or executable entry invalid")
+        require(z.getinfo("eboot.bin").file_size > 0, "Executable entry invalid")
+        limit = time.monotonic() + (90 if large else 45)
+        total = 0
+        for i in infos:
+            if i.is_dir():
+                require(i.file_size == 0, "Directory contains data")
+                continue
+            with z.open(i) as src:
+                while chunk := src.read(262144):
+                    total += len(chunk)
+                    require(total <= expanded and time.monotonic() <= limit, "VPK CRC verification budget exceeded")
+        require(total == expanded, "VPK expanded size mismatch")
 
 
 def png_bytes(raw):
@@ -349,7 +367,7 @@ def plan_one(root, spec, entry, new_author=None):
                                       target, max_file=MAX_VPK)
         if spec.get("automatic"):
             require(measured == spec["expected_sha256"], "VPK changed since enrichment")
-        full_package(target, tid)
+        full_package(target, tid, expected_expanded_bytes=spec.get("expected_expanded_bytes") if spec.get("automatic") else None)
         native_name, name_field = vpk_display_name(target)
         icon, shots, media = native_media(target, app_id, allow_missing_icon=bool(spec.get("automatic")))
         if icon is None:
@@ -470,7 +488,12 @@ def main():
     # item is not a failure and receives no cooldown; it can use a later run.
     deadline = time.monotonic() + config["time_budget_seconds"]
     remaining_bytes = config["vpk_budget_bytes"]
-    created = checked = byte_deferred = time_deferred = 0
+    created = checked = byte_deferred = time_deferred = expanded_deferred = 0
+    large_checked = False
+    # Use at most one expanded-package slot early, before ordinary downloads.
+    first_large = next((row for row in rows if "expanded_bytes" in row[2]["vpk"]), None)
+    if first_large is not None:
+        rows = [first_large] + [row for row in rows if row is not first_large]
     for index, row in enumerate(rows):
         if time.monotonic() >= deadline:
             time_deferred = len(rows) - index
@@ -480,6 +503,11 @@ def main():
         if size > remaining_bytes:
             byte_deferred += 1
             continue
+        if "expanded_bytes" in result["vpk"]:
+            if large_checked:
+                expanded_deferred += 1
+                continue
+            large_checked = True
         remaining_bytes -= size
         checked+=1
         last=key
@@ -496,7 +524,7 @@ def main():
         cursor_path.write_text(json.dumps({"last_key":last,"feedback":feedback},indent=2,sort_keys=True)+"\n","utf-8")
     print(f"Automatic publication staged: {created}; checked: {checked}; preflight eligible: {len(rows)}; "
           f"VPK bytes reserved: {config['vpk_budget_bytes'] - remaining_bytes}; "
-          f"deferred by VPK bytes: {byte_deferred}; deferred by time: {time_deferred}", flush=True)
+          f"deferred by VPK bytes: {byte_deferred}; deferred by expanded VPK slot: {expanded_deferred}; deferred by time: {time_deferred}", flush=True)
     return 0
 
 

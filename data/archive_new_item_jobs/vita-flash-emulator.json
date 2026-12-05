@@ -1,0 +1,61 @@
+{
+  "app_id": "vita-flash-emulator",
+  "identifier": "psvitaalive-vita-flash-emulator",
+  "source_url": "https://github.com/ibrahim-dogan/vita-flash-emulator/releases/download/v1.4.0/rufflevita.vpk",
+  "files": {
+    "vita-flash-emulator v1.4.0.vpk": {
+      "size": 9722231,
+      "md5": "72335bdb1d1d62856365c038164a8144",
+      "sha256": "15d36ebe07e3458bc45ed0af972e235477825353c7b129b6f94b707b6514c851"
+    },
+    "icon0.png": {
+      "size": 973,
+      "md5": "ae729395cbf3f0d6e9c1644fcbb59452",
+      "sha256": "b219a8c41ac1dfc2d7752d20ab39c9bd448fdefe988dbb9c22bff0dad70dbfbc"
+    },
+    "shot_01.png": {
+      "size": 12660,
+      "md5": "c8bd9b97ba2249ca4f7653010453ae44",
+      "sha256": "bbd3d486de59a78aee00db09bd4aa0858631807f4dfe170e98ab8d90d6033422"
+    },
+    "shot_02.png": {
+      "size": 3089,
+      "md5": "78bcfe9bb37ac36df00ef65f16c6ecc0",
+      "sha256": "1af966ffa446ecec47966e4ca36b927d809fc1f58d6e2aaacb10c7d2d3b107cd"
+    },
+    "SOURCES.txt": {
+      "size": 878,
+      "md5": "61c9cc265f440853b5eaa71e490d01e6",
+      "sha256": "20c1ecb9f7c748a365ee8164b047e548205aad9b95ea07362d83070cc8ef373d"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-flash-emulator/b219a8c41ac1dfc2d7752d20ab39c9bd448fdefe988dbb9c22bff0dad70dbfbc.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-flash-emulator/bbd3d486de59a78aee00db09bd4aa0858631807f4dfe170e98ab8d90d6033422.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-flash-emulator/1af966ffa446ecec47966e4ca36b927d809fc1f58d6e2aaacb10c7d2d3b107cd.png": "shot_02.png"
+  },
+  "attempted": [
+    "vita-flash-emulator v1.4.0.vpk",
+    "icon0.png",
+    "shot_01.png",
+    "shot_02.png",
+    "SOURCES.txt"
+  ],
+  "status": "PUBLISHED_VERIFIED",
+  "created_at": "2026-12-03T10:40:26+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "RUFFLEVIT",
+    "name": "RuffleVita",
+    "search_title": "RuffleVita",
+    "version": "1.4.0",
+    "repo": "ibrahim-dogan/vita-flash-emulator",
+    "tag": "v1.4.0",
+    "asset": "rufflevita.vpk",
+    "url": "https://github.com/ibrahim-dogan/vita-flash-emulator/releases/download/v1.4.0/rufflevita.vpk",
+    "size": 9722231,
+    "sha256": "15d36ebe07e3458bc45ed0af972e235477825353c7b129b6f94b707b6514c851",
+    "creator": "Ibrahim Dogan"
+  },
+  "completed_at": "2026-12-03T14:08:57+00:00"
+}

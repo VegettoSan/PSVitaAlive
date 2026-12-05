@@ -32,6 +32,27 @@
       "rec": true
     },
     {
+      "t": "Game Files",
+      "n": "Game Files (Apogee Duke Nukem II Shareware)",
+      "u": "https://archive.org/download/psvitaalive-rigelengine-vita/Game%20Files%20for%20PSVA.zip",
+      "sz": 4771324,
+      "xp": "ux0:data/",
+      "ips": [
+        "rigel/NUKEM2.EXE",
+        "rigel/DN2HELP.EXE",
+        "rigel/NUKEM2.CMP",
+        "rigel/NUKEM2.F1",
+        "rigel/NUKEM2.F2",
+        "rigel/NUKEM2.F3",
+        "rigel/NUKEM2.F4",
+        "rigel/NUKEM2.F5",
+        "rigel/VENDOR.DOC",
+        "rigel/ORDER.FRM",
+        "rigel/psvitaalive",
+        "rigel/Original Distribution"
+      ]
+    },
+    {
       "t": "Official Website",
       "n": "Official Website",
       "u": "https://www.psx-place.com/threads/release-rigelengine-vita-enhanced-port-of-duke-nukem-ii-with-mods-support.38444/"

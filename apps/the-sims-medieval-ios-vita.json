@@ -36,6 +36,16 @@
       "n": "VPK",
       "u": "https://archive.org/download/psvitaalive-the-sims-medieval-ios-vita/the-sims-medieval-ios-vita%20v0.1.vpk",
       "rec": true
+    },
+    {
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/psvitaalive-the-sims-medieval-ios-vita/15%20-%20The-Sims-Medieval%201.0.1%20-%20Game%20Files%20for%20PSVA.zip",
+      "sz": 75233554,
+      "xp": "ux0:data/",
+      "ips": [
+        "simsmedieval"
+      ]
     }
   ]
 }

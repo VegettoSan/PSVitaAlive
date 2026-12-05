@@ -13,7 +13,7 @@
   ],
   "v": "v.1.1",
   "vd": "2024-12-02",
-  "req": "- libshacccg.suprx",
+  "req": "- libshacccg.suprx\n- Install the Game Files before launching; extract the ZIP to ux0:data/ (folder: BillyFrontier).",
   "sz": 1858496,
   "st": "Legacy",
   "ic": "https://archive.org/download/psvitaalive-billy-frontier-vita/icon0.png",
@@ -30,6 +30,16 @@
       "n": "VPK",
       "u": "https://archive.org/download/psvitaalive-billy-frontier-vita/billy-frontier-vita.vpk",
       "rec": true
+    },
+    {
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/psvitaalive-billy-frontier-vita/Game%20Files%20for%20PSVA.zip",
+      "sz": 100015429,
+      "xp": "ux0:data/",
+      "ips": [
+        "BillyFrontier"
+      ]
     },
     {
       "t": "Official Website",

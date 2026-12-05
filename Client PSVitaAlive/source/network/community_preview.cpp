@@ -1,0 +1,623 @@
+#include "network/community_preview.hpp"
+#include "diagnostic_logger.hpp"
+#include "network/community_stage.hpp"
+#include "network/community_session_store.hpp"
+#include "storage/storage_manager.hpp"
+#if defined(PSVA_COMMENT_STAGE_ENABLED) || defined(PSVA_COMMUNITY_TRANSPORT_CONFIG)
+#include "community_stage_config.hpp"
+#else
+namespace psvitaalive::stage_config { inline constexpr char origin[]="", ca[]="", betaOrigin[]=""; }
+#endif
+#include <curl/curl.h>
+#include <psp2/kernel/processmgr.h>
+#include <psp2/io/fcntl.h>
+#include <array>
+#include <cstring>
+#include <limits>
+#include <openssl/rand.h>
+namespace psvitaalive {
+namespace {
+// Private beta device session in the app's existing data directory.
+#ifdef PSVA_COMMUNITY_RELEASE_CANDIDATE
+constexpr char betaSessionFile[]="ux0:data/psvitaalive/psva-accounts.session";
+constexpr char betaSessionTemp[]="ux0:data/psvitaalive/psva-accounts.tmp";
+constexpr std::string_view accountPortalPath="/account/";
+constexpr bool candidate=true;
+#else
+constexpr char betaSessionFile[]="ux0:data/psvitaalive/psva-accounts-beta-v3.session";
+constexpr char betaSessionTemp[]="ux0:data/psvitaalive/psva-accounts-beta-v3.tmp";
+constexpr std::string_view accountPortalPath="/beta/";
+constexpr bool candidate=false;
+#endif
+bool accountAppScope(const std::string& id){
+ return candidate?comment_detail::routeId(id):id=="dragon-ball-tap-battle";
+}
+constexpr uint32_t ioMissing=0x80010002u,ioExists=0x80010011u;
+void removeBetaSession(){
+ const auto temp=sceIoRemove(betaSessionTemp);
+ const auto file=sceIoRemove(betaSessionFile);
+ if(temp>=0||file>=0)sceIoSync("ux0:",0);
+}
+int readBetaSession(const char* path,beta_session_store::Record& record){
+ const auto fd=sceIoOpen(path,SCE_O_RDONLY,0);
+ if(fd<0)return fd;
+ std::size_t count=0;
+ int read=0;
+ while(count<record.size()){
+  read=sceIoRead(fd,record.data()+count,record.size()-count);
+  if(read<=0)break;
+  count+=static_cast<std::size_t>(read);
+ }
+ unsigned char extra=0;
+ if(count==record.size())read=sceIoRead(fd,&extra,1);
+ const int close=sceIoClose(fd);
+ if(read<0||close<0)return read<0?read:close;
+ return static_cast<int>(count)+read;
+}
+bool saveBetaSession(const std::string& token){
+ using namespace beta_session_store;
+ Record record{};
+ if(!encode(token,record)){
+  diagnostics::log("[Community Account] invalid session format before saving");
+  return false;
+ }
+ StorageManager storage;
+ if(!storage.createDirectories(StorageManager::BASE_DIR)){
+  diagnostics::log("[Community Account] save directory unavailable");
+  return false;
+ }
+ auto fail=[](const char* phase,int error){
+  sceIoRemove(betaSessionTemp);
+  diagnostics::log(std::string("[Community Account] session save ")+phase+"; I/O="+std::to_string(error));
+  return false;
+ };
+ // Match the create mode already used by StorageManager on ux0:.
+ // The console rejected the POSIX-style 0600 call with EINVAL before writing.
+ const auto fd=sceIoOpen(betaSessionTemp,SCE_O_WRONLY|SCE_O_CREAT|SCE_O_TRUNC,0777);
+ if(fd<0)return fail("open failed",fd);
+ std::size_t count=0;
+ int write=0;
+ while(count<record.size()){
+  write=sceIoWrite(fd,record.data()+count,record.size()-count);
+  if(write<=0)break;
+  count+=static_cast<std::size_t>(write);
+ }
+ // Flush the file we actually opened. The volume call can fail on a
+ // mount/driver even though file-level synchronization is available.
+ const int fileSync=count==record.size()?sceIoSyncByFd(fd,0):0;
+ const int close=sceIoClose(fd);
+ if(count!=record.size())return fail("write failed",write);
+ if(close<0)return fail("close failed",close);
+ if(fileSync<0){
+  const int volumeSync=sceIoSync("ux0:",0);
+  if(volumeSync<0){
+   diagnostics::log("[Community Account] temporary file sync failed; I/O="+std::to_string(fileSync));
+   return fail("temporary volume sync failed",volumeSync);
+  }
+ }
+ Record check{};
+ const int tempSize=readBetaSession(betaSessionTemp,check);
+ if(tempSize!=static_cast<int>(check.size())||check!=record)return fail("temporary file check failed",tempSize);
+ int move=sceIoRename(betaSessionTemp,betaSessionFile);
+ if(static_cast<uint32_t>(move)==ioExists){
+  const int remove=sceIoRemove(betaSessionFile);
+  if(remove<0&&static_cast<uint32_t>(remove)!=ioMissing)return fail("replace failed",remove);
+  move=sceIoRename(betaSessionTemp,betaSessionFile);
+ }
+ if(move<0)return fail("rename failed",move);
+ const int sync=sceIoSync("ux0:",0);
+ // The record was flushed before rename; log a directory/volume flush
+ // failure separately and use the final readback to check installation.
+ if(sync<0)diagnostics::log("[Community Account] post-rename volume sync unavailable; I/O="+std::to_string(sync));
+ const int size=readBetaSession(betaSessionFile,check);
+ if(size!=static_cast<int>(check.size())||check!=record)return fail("final file check failed",size);
+ diagnostics::log("[Community Account] session file saved and verified");
+ return true;
+}
+struct Buffer{std::string body;std::atomic<bool>* cancel;size_t max;};
+size_t writeCb(char* p,size_t a,size_t b,void* u){auto& x=*static_cast<Buffer*>(u);if(a&&b>std::numeric_limits<size_t>::max()/a)return 0;size_t n=a*b;if(n>x.max-x.body.size()||x.cancel->load())return 0;x.body.append(p,n);return n;}
+int progress(void* p,curl_off_t,curl_off_t,curl_off_t,curl_off_t){return static_cast<std::atomic<bool>*>(p)->load()?1:0;}
+}
+CommunityPreview::CommunityPreview():betaTransport_({stage_config::betaOrigin,stage_config::ca}){}
+bool CommunityPreview::start(bool sending,bool comments,bool stage,bool stagePost,const std::string& prefetchId,bool ranking){
+ const bool downloadTrial=betaJob_==BetaJob::downloadTrial;
+ const bool accountJob=candidate&&(betaJob_==BetaJob::start||betaJob_==BetaJob::exchange||
+  betaJob_==BetaJob::activity||betaJob_==BetaJob::recovery||betaJob_==BetaJob::signout);
+ const std::string& requestApp=prefetchId.empty()?wanted_:prefetchId;
+ if(thread_>=0||(!ranking&&!accountJob&&!downloadTrial&&(requestApp.empty()||requestApp.size()>128)))return false;
+ catalogPrefetch_=!prefetchId.empty();catalogRanking_=ranking;
+ active_=downloadTrial?betaDownloadActiveApp_:requestApp;sending_=sending;fetchingComments_=comments;stage_=stage;stagePost_=stagePost;receivedPage_={};done_.store(false);cancel_.store(false);received_={};http_=code_=0;
+ thread_=sceKernelCreateThread("PSVACommunity",entry,0x10000100,128*1024,0,0,nullptr);
+ if(thread_<0){status_="COMM_STATUS_WORKER";return false;}
+ CommunityPreview* self=this;
+ if(sceKernelStartThread(thread_,sizeof(self),&self)<0){sceKernelDeleteThread(thread_);thread_=-1;status_="COMM_STATUS_WORKER";return false;}
+ if(!comments&&!stage&&!downloadTrial&&!catalogPrefetch_&&!catalogRanking_)status_=sending?"COMM_STATUS_SENDING":"COMM_STATUS_LOADING";
+ return true;
+}
+int CommunityPreview::entry(SceSize,void* arg){auto* self=*static_cast<CommunityPreview**>(arg);self->run();self->done_.store(true,std::memory_order_release);return 0;}
+void CommunityPreview::run(){
+ if(betaJob_!=BetaJob::none){runBeta();return;}
+ auto rc=curl_global_init(CURL_GLOBAL_DEFAULT);if(rc!=CURLE_OK){code_=rc;return;}
+ CURL* h=curl_easy_init();if(!h){code_=CURLE_FAILED_INIT;return;}
+ Buffer buf{{},&cancel_,catalogRanking_?CatalogRankingsBytes:(fetchingComments_?CommunityPageBytes:4096)};long http=0;
+ const auto& target=fetchingComments_?commentTarget_:active_;
+ char* escaped=curl_easy_escape(h,target.c_str(),static_cast<int>(target.size()));
+ if(!escaped){curl_easy_cleanup(h);code_=CURLE_OUT_OF_MEMORY;return;}
+ std::string url="https://api-psvitaalive.vegettosandev.com/v1/";
+#ifdef PSVA_COMMUNITY_RELEASE_CANDIDATE
+ if(stage_||stagePost_||sending_){curl_easy_cleanup(h);code_=CURLE_UNSUPPORTED_PROTOCOL;return;}
+ url=std::string(stage_config::betaOrigin)+"/v1/accounts/";
+#else
+ if(stage_)url=std::string(stage_config::origin)+"/v1/";
+#endif
+ url+=fetchingComments_&&commentReplies_?"comments/":"apps/";
+ url+=escaped;curl_free(escaped);
+ if(fetchingComments_){
+  url+=commentReplies_?"/replies?limit=4":"/comments?limit=4";
+  if(!commentCursor_.empty())url+="&cursor="+commentCursor_; // Validated base64url.
+ }else url+="/stats";
+ if(catalogRanking_)url=std::string(stage_config::betaOrigin)+"/v1/accounts/catalog-rankings";
+ if(stagePost_)url=std::string(stage_config::origin)+"/v1/preview/vita-comment";
+ curl_slist* headers=nullptr;
+ auto cleanup=[&](){curl_slist_free_all(headers);curl_easy_cleanup(h);};
+#define OPT(k,v) do{rc=curl_easy_setopt(h,k,v);if(rc!=CURLE_OK){code_=rc;cleanup();return;}}while(0)
+ OPT(CURLOPT_URL,url.c_str());
+ if(stage_||candidate){
+#if LIBCURL_VERSION_NUM >= 0x074d00
+  const char* pem=stage_config::ca;
+  curl_blob ca{const_cast<char*>(pem),std::strlen(pem),CURL_BLOB_COPY};
+  OPT(CURLOPT_SSL_VERIFYPEER,1L);OPT(CURLOPT_SSL_VERIFYHOST,2L);
+  OPT(CURLOPT_CAINFO_BLOB,&ca);
+#else
+  code_=CURLE_NOT_BUILT_IN;cleanup();return; // Never fall back to unverified TLS.
+#endif
+ }else{
+  OPT(CURLOPT_SSL_VERIFYPEER,0L);OPT(CURLOPT_SSL_VERIFYHOST,0L);
+ }
+ OPT(CURLOPT_CAINFO,static_cast<const char*>(nullptr));OPT(CURLOPT_CAPATH,static_cast<const char*>(nullptr));
+ OPT(CURLOPT_SSLVERSION,CURL_SSLVERSION_TLSv1_2);
+#if LIBCURL_VERSION_NUM >= 0x075500
+ OPT(CURLOPT_PROTOCOLS_STR,"https");OPT(CURLOPT_REDIR_PROTOCOLS_STR,"https");
+#else
+ OPT(CURLOPT_PROTOCOLS,static_cast<long>(CURLPROTO_HTTPS));OPT(CURLOPT_REDIR_PROTOCOLS,static_cast<long>(CURLPROTO_HTTPS));
+#endif
+ OPT(CURLOPT_PROXY,"");OPT(CURLOPT_FOLLOWLOCATION,0L);OPT(CURLOPT_NOSIGNAL,1L);
+ OPT(CURLOPT_IPRESOLVE,CURL_IPRESOLVE_V4);OPT(CURLOPT_HTTP_VERSION,CURL_HTTP_VERSION_1_1);
+ OPT(CURLOPT_CONNECTTIMEOUT,catalogPrefetch_?4L:5L);OPT(CURLOPT_TIMEOUT,catalogPrefetch_?6L:10L);
+ OPT(CURLOPT_WRITEFUNCTION,writeCb);OPT(CURLOPT_WRITEDATA,&buf);
+ OPT(CURLOPT_NOPROGRESS,0L);OPT(CURLOPT_XFERINFOFUNCTION,progress);OPT(CURLOPT_XFERINFODATA,&cancel_);
+ if(stagePost_){
+  headers=curl_slist_append(nullptr,"Content-Type: application/json");
+  if(!headers){code_=CURLE_OUT_OF_MEMORY;cleanup();return;}
+  std::string auth="Authorization: Bearer "+stageCode_;
+  auto* next=curl_slist_append(headers,auth.c_str());
+  clearStageCode(auth);
+  if(!next){code_=CURLE_OUT_OF_MEMORY;cleanup();return;}
+  headers=next;
+  OPT(CURLOPT_HTTPHEADER,headers);OPT(CURLOPT_POST,1L);
+  OPT(CURLOPT_POSTFIELDS,stagePayload_.c_str());OPT(CURLOPT_POSTFIELDSIZE,static_cast<long>(stagePayload_.size()));
+ }else if(sending_){
+  headers=curl_slist_append(nullptr,"Content-Type: application/json");
+  if(!headers){code_=CURLE_OUT_OF_MEMORY;cleanup();return;}
+  OPT(CURLOPT_HTTPHEADER,headers);OPT(CURLOPT_POST,1L);OPT(CURLOPT_POSTFIELDS,"{\"test\":true}");OPT(CURLOPT_POSTFIELDSIZE,13L);
+ }else OPT(CURLOPT_HTTPGET,1L);
+#undef OPT
+ rc=cancel_.load()?CURLE_ABORTED_BY_CALLBACK:curl_easy_perform(h);
+ curl_easy_getinfo(h,CURLINFO_RESPONSE_CODE,&http);http_=static_cast<int>(http);code_=rc;cleanup();
+ if(!sending_&&!stagePost_&&rc==CURLE_OK&&http==200){
+  if(catalogRanking_)rankingReceivedValid_=parseCatalogRankings(buf.body,rankingReceived_);
+  else if(fetchingComments_)parseCommunityPage(buf.body,commentTarget_,commentReplies_,receivedPage_);
+  else parseCommunityStats(buf.body,active_,received_);
+ }
+}
+void CommunityPreview::tick(const std::string& id,bool allowed,bool loadPublicStats,bool allowTrial,bool allowCatalogPrefetch,bool allowCatalogRanking){
+ const auto now=sceKernelGetProcessTimeWide();
+ catalogFactsNow_=now;
+ const bool trial=betaJob_==BetaJob::downloadTrial;
+ const bool restoring=candidate&&betaRestoring_&&betaJob_==BetaJob::activity;
+ if(id!=wanted_){betaRatingRefresh_=false;betaDetailStatsAttempted_=false;resetBetaLink();stageReady_=false;wanted_=id;visible_={};status_.clear();attempted_=false;due_=now+650000;if(!trial&&!restoring)cancel_.store(true);}
+ if(catalogRanking_?!allowCatalogRanking:(catalogPrefetch_?!allowCatalogPrefetch:((trial||restoring)?!allowTrial:!allowed)))cancel_.store(true);
+ if(betaLinked()&&now>=betaSessionUntil_&&thread_<0){
+  diagnostics::log("[Community Account] session cleared: device expiry");
+  removeBetaSession();betaSessionPersisted_=false;betaActivity_={};
+  beta_profile::clear(betaSession_);betaStats_={};betaDownloadConfirmed_.reset();betaRatingRefresh_=false;betaDetailStatsAttempted_=false;betaMessage_="COMM_BETA_SIGNED_OUT";
+ }
+ if(thread_>=0&&done_.load(std::memory_order_acquire)){
+  sceKernelWaitThreadEnd(thread_,nullptr,nullptr);sceKernelDeleteThread(thread_);thread_=-1;
+  if(catalogRanking_){
+   rankingFailed_=!rankingReceivedValid_||cancel_.load();
+   if(!rankingFailed_){
+    rankingVisible_=std::move(rankingReceived_);rankingReady_=true;rankingAt_=now;
+   }
+   rankingReceived_.clear();catalogRanking_=false;
+  }else if(catalogPrefetch_){
+   const bool cancelled=cancel_.load();
+   if(!cancelled&&received_.valid){
+    catalogFacts_.remember(active_,received_,now);
+   }else if(!cancelled&&code_==CURLE_OK&&http_==404){
+    CommunityStats empty;empty.valid=true;
+    catalogFacts_.remember(active_,empty,now);
+   }
+   // Back off on network errors and limits; never queue a second request.
+   catalogPrefetchAfter_=now+(cancelled||received_.valid||http_==404?1200000ULL:
+                             http_==403||http_==429?60000000ULL:20000000ULL);
+   catalogPrefetch_=false;
+  }else if(betaJob_!=BetaJob::none){
+   finishBeta(now,(trial||restoring||active_==wanted_)&&!cancel_.load());
+  }else if(active_==wanted_&&!cancel_.load()){
+   if(stagePost_){
+    stageSent_=code_==CURLE_OK&&http_==201;
+    stageStatus_=stageSent_?"COMM_STAGE_SENT":"COMM_STAGE_SEND_ERROR";
+    diagnostics::log("[Community Stage] POST curl="+std::to_string(code_)+" HTTP="+std::to_string(http_));
+   }else if(fetchingComments_){
+    if(stage_)stageReady_=receivedPage_.valid&&code_==CURLE_OK&&http_==200;
+    if(receivedPage_.valid)commentPage_=std::move(receivedPage_);
+    commentStatus_=commentPage_.valid&&code_==0&&http_==200?"COMM_PAGE_LIVE":"COMM_PAGE_ERROR";
+    diagnostics::log("[Community] GET "+std::string(commentReplies_?"replies":"comments")+" curl="+std::to_string(code_)+" HTTP="+std::to_string(http_)+" parsed="+std::to_string(commentPage_.valid&&code_==0&&http_==200));
+   }else if(stage_){
+    stageStats_=received_;
+    diagnostics::log("[Community Stage] GET stats curl="+std::to_string(code_)+" HTTP="+std::to_string(http_));
+   }else if(sending_)status_=code_==0&&http_==405?"COMM_STATUS_POST_OK":code_==CURLE_SSL_CONNECT_ERROR?"COMM_STATUS_TLS":"COMM_STATUS_POST_FAIL";
+   else{visible_=received_;if(candidate)catalogFacts_.remember(active_,visible_,now);status_=visible_.valid?"COMM_STATUS_LIVE":http_==404?"COMM_STATUS_MISSING":code_==CURLE_SSL_CONNECT_ERROR?"COMM_STATUS_TLS":"COMM_STATUS_UNAVAILABLE";}
+   if(!fetchingComments_&&!stage_)diagnostics::log("[Community] "+active_+" "+(sending_?"POST":"GET")+" curl="+std::to_string(code_)+" HTTP="+std::to_string(http_)+(sending_?std::string(" expected405=")+std::to_string(code_==0&&http_==405):std::string(" parsed=")+std::to_string(received_.valid)));
+  }else if(active_==wanted_&&!sending_&&!fetchingComments_&&!stage_){attempted_=false;due_=now+650000;}
+  // The detail card reads visible_ (the public aggregate), not the modal's
+  // isolated stageStats_. Schedule one fresh GET for this same app after a
+  // POST completes, even if the modal closed while the response was in flight.
+  // This never retries a write and the queue/selection gate below still wins.
+  if(stagePost_&&active_==wanted_){
+   attempted_=false;due_=now;
+  }
+  clearStageCode(stageCode_);stagePayload_.clear();stagePost_=false;stage_=false;
+  sending_=false;fetchingComments_=false;active_.clear();received_={};receivedPage_={};
+ }
+ if(loadPublicStats&&allowed&&accountAppScope(wanted_)&&betaLinked()&&thread_<0&&
+   (betaRatingRefresh_||((betaStatsId_!=wanted_||!betaStats_.valid)&&!betaDetailStatsAttempted_))){
+  betaDetailStatsAttempted_=true;
+  if(requestBetaStats())return;
+  if(betaRatingRefresh_){betaRatingRefresh_=false;betaMessage_="COMM_RATING_REFRESH_FAILED";}
+ }
+ if(loadPublicStats&&allowed&&!wanted_.empty()&&wanted_.size()<=128&&!attempted_&&thread_<0&&now>=due_){attempted_=true;start(false);}
+}
+bool CommunityPreview::prefetchCatalogStats(const std::string& appId){
+ if(!candidate||!catalogPrefetchReady()||!comment_detail::routeId(appId)||
+    appId.size()>128||catalogFactsFresh(appId))return false;
+ if(start(false,false,false,false,appId))return true;
+ catalogPrefetch_=false;catalogPrefetchAfter_=catalogFactsNow_+20000000ULL;
+ return false;
+}
+bool CommunityPreview::requestCatalogRanking(){
+ if(!candidate||thread_>=0)return false;
+ rankingFailed_=false;rankingReceivedValid_=false;rankingReceived_.clear();
+ if(start(false,false,false,false,{},true))return true;
+ catalogRanking_=false;rankingFailed_=true;return false;
+}
+void CommunityPreview::refresh(){if(thread_<0){attempted_=false;due_=0;}}
+bool CommunityPreview::sendTest(){return !candidate&&start(true);}
+bool CommunityPreview::stageAvailable(){
+#if defined(PSVA_COMMENT_STAGE_ENABLED) && LIBCURL_VERSION_NUM >= 0x074d00
+ return stage_config::origin[0]!=0&&stage_config::ca[0]!=0;
+#else
+ return false;
+#endif
+}
+bool CommunityPreview::submitStage(std::string code,const std::string& draft){
+ if(!stageAvailable()||wanted_!="dragon-ball-tap-battle"||!stageReady_||thread_>=0||!normalizeStageCode(code)||!stageCommentPayload(draft,stagePayload_)){
+  clearStageCode(code);stageStatus_="COMM_STAGE_SEND_ERROR";return false;
+ }
+ stageCode_.swap(code);clearStageCode(code);stageSent_=false;
+ if(!start(false,false,true,true)){clearStageCode(stageCode_);stagePayload_.clear();stageStatus_="COMM_STAGE_SEND_ERROR";return false;}
+ stageStatus_="COMM_STAGE_SENDING";return true;
+}
+bool CommunityPreview::requestStageStats(){
+ if(!stageAvailable()||wanted_!="dragon-ball-tap-battle"||thread_>=0)return false;
+ stageStats_={};
+ return start(false,false,true);
+}
+bool CommunityPreview::requestComments(const std::string& target,bool replies,const std::string& cursor,bool stage){
+ if(thread_>=0||!comment_detail::routeId(target)||cursor.size()>2048)return false;
+ if(stage){
+  if(!stageAvailable()||wanted_!="dragon-ball-tap-battle"||target!=(replies?"psva-preview-root":"dragon-ball-tap-battle"))return false;
+ }else if(!replies&&target!=wanted_)return false;
+ for(const char c:cursor)if(!((c>='0'&&c<='9')||(c>='a'&&c<='z')||(c>='A'&&c<='Z')||c=='_'||c=='-'))return false;
+ commentTarget_=target;commentReplies_=replies;commentCursor_=cursor;commentPage_={};
+ if(!start(false,true,stage)){commentStatus_="COMM_PAGE_ERROR";return false;}
+ commentStatus_="COMM_STATUS_LOADING";return true;
+}
+void CommunityPreview::clearComments(){
+ if(commentsBusy()||(thread_>=0&&stage_))cancel_.store(true);
+ if(thread_>=0&&(betaJob_==BetaJob::start||betaJob_==BetaJob::exchange||(betaJob_==BetaJob::stats&&!betaRatingRefresh_)))cancel_.store(true);
+ stageReady_=false;stageSent_=false;stageStatus_.clear();stageStats_={};
+ commentPage_={};commentStatus_.clear();
+ if(betaMessage_=="COMM_COMMENT_REFRESH")betaMessage_="COMM_BETA_SAVED";
+}
+void CommunityPreview::shutdown(){cancel_.store(true);if(thread_>=0){sceKernelWaitThreadEnd(thread_,nullptr,nullptr);sceKernelDeleteThread(thread_);thread_=-1;}clearStageCode(stageCode_);stagePayload_.clear();resetBetaLink();beta_profile::clear(betaSession_);beta_profile::clear(betaSessionReceived_);beta_profile::clear(betaJobToken_);beta_profile::clear(betaJobSecret_);beta_profile::clear(betaLinkReceived_.secret);beta_profile::clear(betaPayload_);clearBetaRecovery();beta_profile::clear(betaRecoveryReceived_);}
+bool CommunityPreview::accountBetaAvailable(){
+#if LIBCURL_VERSION_NUM >= 0x074d00
+ return stage_config::betaOrigin[0]!=0&&stage_config::ca[0]!=0;
+#else
+ return false;
+#endif
+}
+const char* CommunityPreview::accountBetaSite(){return stage_config::betaOrigin;}
+std::string CommunityPreview::accountPortalUrl(){return std::string(stage_config::betaOrigin)+std::string(accountPortalPath);}
+void CommunityPreview::loadBetaSession(){
+ if(betaRestoreRead_||!accountBetaAvailable()||thread_>=0||(!candidate&&!accountAppScope(wanted_)))return;
+ betaRestoreRead_=true;
+ if(!betaSession_.empty())return;
+ using namespace beta_session_store;
+ Record record{};
+ const int bytes=readBetaSession(betaSessionFile,record);
+ if(bytes<0){
+  diagnostics::log("[Community Account] session read failed; I/O="+std::to_string(bytes));
+  return;
+ }
+ if(bytes!=static_cast<int>(record.size())){
+  diagnostics::log("[Community Account] invalid session file size");
+  removeBetaSession();
+  return;
+ }
+ std::string stored;
+ const bool valid=decode(record,stored);
+ if(valid){
+  betaSession_.swap(stored);betaSessionPersisted_=true;betaRestoring_=true;
+ }else{
+  diagnostics::log("[Community Account] invalid session file format");
+  removeBetaSession();
+ }
+ beta_profile::clear(stored);
+}
+bool CommunityPreview::requestBetaActivity(){
+ if(betaSession_.empty()||thread_>=0||!launchBeta(BetaJob::activity))return false;
+ if(betaRestoring_)betaMessage_="COMM_ACCOUNT_RESTORING";
+ return true;
+}
+bool CommunityPreview::rotateBetaRecovery(){
+ if(!betaLinked()||thread_>=0)return false;
+ clearBetaRecovery();
+ if(!launchBeta(BetaJob::recovery))return false;
+ betaRecoveryVisible_=true;
+ betaMessage_="COMM_RECOVERY_GENERATING";
+ return true;
+}
+void CommunityPreview::clearBetaRecovery(){
+ betaRecoveryVisible_=false;
+ beta_profile::clear(betaRecoveryCodes_);
+ if(betaJob_==BetaJob::recovery)cancel_.store(true);
+ if(betaMessage_=="COMM_RECOVERY_GENERATING"||betaMessage_=="COMM_RECOVERY_SEND_ERROR"||
+    betaMessage_=="COMM_RECOVERY_LIMIT")betaMessage_.clear();
+}
+void CommunityPreview::resetBetaLink(){
+ beta_profile::clear(betaLink_.secret);betaLink_.code.clear();betaUntil_=0;betaPollAt_=0;betaBeginPending_=false;
+}
+void CommunityPreview::cancelBetaLink(){
+ if(betaJob_==BetaJob::start||betaJob_==BetaJob::exchange)cancel_.store(true);
+ resetBetaLink();
+}
+bool CommunityPreview::launchBeta(BetaJob job){
+ const bool appJob=job==BetaJob::comments||job==BetaJob::replies||job==BetaJob::stats||
+                   job==BetaJob::post||job==BetaJob::vote;
+ if(!accountBetaAvailable()||thread_>=0||
+    ((appJob||(!candidate&&job!=BetaJob::downloadTrial))&&!accountAppScope(wanted_)))return false;
+ betaJob_=job;betaJobToken_=betaSession_;betaJobSecret_=betaLink_.secret;
+ const bool reading=job==BetaJob::comments||job==BetaJob::replies;
+ if(start(false,reading,false,false))return true;
+ betaJob_=BetaJob::none;beta_profile::clear(betaJobToken_);beta_profile::clear(betaJobSecret_);
+ beta_profile::clear(betaPayload_);betaMessage_="COMM_BETA_ERROR";return false;
+}
+bool CommunityPreview::beginBetaLink(){
+ if(!accountBetaAvailable()||!betaSession_.empty()||betaPairing()||betaBeginPending_||thread_>=0)return false;
+ betaBeginPending_=true;betaMessage_="COMM_BETA_CONNECTING";return true;
+}
+void CommunityPreview::pollBetaLink(){
+ const auto now=sceKernelGetProcessTimeWide();
+ if(betaPairing()&&now>=betaUntil_){
+  resetBetaLink();betaMessage_="COMM_BETA_EXPIRED";return;
+ }
+ if(thread_>=0)return;
+ if(betaBeginPending_){
+  betaBeginPending_=false;launchBeta(BetaJob::start);
+ }else if(betaPairing()&&now>=betaPollAt_){
+  betaPollAt_=now+uint64_t(betaLink_.interval)*1000000ULL;launchBeta(BetaJob::exchange);
+ }
+}
+bool CommunityPreview::betaLogout(){
+ if(thread_>=0||!betaLinked())return false;
+ const bool started=launchBeta(BetaJob::signout);
+ if(started)betaMessage_="COMM_ACCOUNT_SIGNING_OUT";
+ return started;
+}
+bool CommunityPreview::requestBetaComments(const std::string& target,bool replies,const std::string& cursor,bool keepPage){
+ if(!betaLinked()||thread_>=0||!comment_detail::routeId(target)||(!replies&&target!=wanted_)||cursor.size()>512)return false;
+ commentTarget_=target;commentCursor_=cursor;commentReplies_=replies;
+ if(!keepPage)commentPage_={};
+ if(!launchBeta(replies?BetaJob::replies:BetaJob::comments)){
+  if(keepPage)betaMessage_="COMM_COMMENT_REFRESH_FAILED";
+  return false;
+ }
+ betaCommentRefresh_=keepPage;
+ if(!keepPage)commentStatus_="COMM_STATUS_LOADING";
+ return true;
+}
+bool CommunityPreview::sendBetaDownloadTrial(const std::string& id,const std::string& appId){
+ if(!betaLinked()||thread_>=0||!accountAppScope(appId)||sceKernelGetProcessTimeWide()<betaDownloadRetryAt_||id.size()!=36)return false;
+ betaDownloadReply_.reset();
+ for(std::size_t i=0;i<id.size();++i){
+  const char c=id[i];
+  if((i==8||i==13||i==18||i==23)?c!='-':!((c>='0'&&c<='9')||(c>='a'&&c<='f')))return false;
+ }
+ if(id[14]!='4'||(id[19]!='8'&&id[19]!='9'&&id[19]!='a'&&id[19]!='b'))return false;
+ betaPayload_="{\"event_id\":\""+id+"\"}";
+ betaDownloadActiveApp_=appId;
+ if(!launchBeta(BetaJob::downloadTrial))return false;
+ betaDownloadId_=id;
+ return true;
+}
+bool CommunityPreview::requestBetaStats(){
+ return betaLinked()&&thread_<0&&launchBeta(BetaJob::stats);
+}
+bool CommunityPreview::sendBetaComment(const std::string& draft,const std::string& parent){
+ if(!betaLinked()||thread_>=0)return false;
+ std::string payload;
+ if(!comment_detail::replyParentId(parent,candidate)||
+     !stageCommentPayload(draft,payload,betaCommentMaxCharacters)){betaMessage_="COMM_BETA_ERROR";return false;}
+ unsigned char random[16];
+ if(RAND_bytes(random,sizeof(random))!=1){betaMessage_="COMM_BETA_ERROR";return false;}
+ random[6]=static_cast<unsigned char>((random[6]&15)|64);
+ random[8]=static_cast<unsigned char>((random[8]&63)|128);
+ constexpr char hex[]="0123456789abcdef";
+ std::string uuid;uuid.reserve(36);
+ for(unsigned i=0;i<16;i++){
+  if(i==4||i==6||i==8||i==10)uuid+='-';
+  uuid+=hex[random[i]>>4];uuid+=hex[random[i]&15];
+ }
+ payload.pop_back();payload+=",\"request_id\":\""+uuid+"\",\"parent_id\":"+(parent.empty()?"null":"\""+parent+"\"")+"}";
+ betaPayload_=std::move(payload);betaMessage_="COMM_COMMENT_SENDING";
+ return launchBeta(BetaJob::post);
+}
+bool CommunityPreview::sendBetaRating(int halfTicks){
+ if(!betaLinked()||thread_>=0||betaRatingRefresh_||halfTicks<1||halfTicks>10)return false;
+ betaPayload_="{\"score\":"+std::to_string(halfTicks/2)+(halfTicks%2?".5":"")+"}";
+ betaMessage_="COMM_RATING_SENDING";
+ return launchBeta(BetaJob::vote);
+}
+void CommunityPreview::runBeta(){
+ if(curl_global_init(CURL_GLOBAL_DEFAULT)!=CURLE_OK)return;
+ using ::psva::beta::Route;
+ ::psva::beta::Reply reply;
+ if(!betaTransport_.verified()&&!betaTransport_.request(Route::health,{},{},{},{},cancel_,reply)){
+  code_=reply.transport;return;
+ }
+ Route route=Route::health;
+ std::string_view id, page, token=betaJobToken_;
+ std::string payload;
+ switch(betaJob_){
+  case BetaJob::start: route=Route::deviceStart;token={};break;
+  case BetaJob::exchange:route=Route::deviceExchange;token={};payload="{\"device_code\":\""+betaJobSecret_+"\"}";break;
+  case BetaJob::comments:case BetaJob::replies:
+   route=betaJob_==BetaJob::comments?Route::comments:Route::replies;id=commentTarget_;page=commentCursor_;break;
+  case BetaJob::stats:route=Route::stats;id=active_;break;
+  case BetaJob::post:route=Route::postComment;id=active_;payload=betaPayload_;break;
+  case BetaJob::vote:route=Route::vote;id=active_;payload=betaPayload_;break;
+  case BetaJob::signout:route=Route::signout;break;
+  case BetaJob::activity:route=Route::accountActivity;break;
+  case BetaJob::recovery:route=Route::rotateRecovery;break;
+  case BetaJob::downloadTrial:route=Route::downloadTrial;id=active_;payload=betaPayload_;break;
+  default:return;
+ }
+ const bool received=betaTransport_.request(route,id,page,token,payload,cancel_,reply);
+ beta_profile::clear(payload);
+ code_=reply.transport;http_=static_cast<int>(reply.status);
+ if(!received)return;
+ if(betaJob_==BetaJob::start&&http_==201){
+  if(!beta_profile::begin(reply.body,betaLinkReceived_,accountPortalPath))beta_profile::clear(betaLinkReceived_.secret);
+ }else if(betaJob_==BetaJob::exchange&&http_==201){
+  if(!beta_profile::linked(reply.body,betaSessionReceived_,betaSecondsReceived_))beta_profile::clear(betaSessionReceived_);
+ }else if((betaJob_==BetaJob::comments||betaJob_==BetaJob::replies)&&http_==200){
+  parseCommunityPage(reply.body,commentTarget_,betaJob_==BetaJob::replies,receivedPage_);
+ }else if(betaJob_==BetaJob::recovery&&http_==201){
+  betaRecoveryReceivedValid_=beta_profile::recovery(reply.body,betaRecoveryReceived_);
+ }else if(betaJob_==BetaJob::activity&&http_==200){
+  beta_profile::activity(reply.body,betaActivityReceived_);
+ }else if(betaJob_==BetaJob::downloadTrial&&(http_==200||http_==201)){
+  unsigned count=0;
+  if(beta_profile::downloadTrialCount(reply.body,count,candidate))betaDownloadReply_=count;
+ }else if(betaJob_==BetaJob::stats&&http_==200){
+  parseCommunityStats(reply.body,active_,received_);
+ }
+}
+void CommunityPreview::finishBeta(uint64_t now,bool good){
+ if(betaJob_==BetaJob::downloadTrial){
+  const bool accepted=good&&code_==CURLE_OK&&betaDownloadReply_.has_value();
+  betaDownloadRetryAt_=accepted?0:now+60000000ULL;
+  if(accepted){
+   betaDownloadConfirmed_=betaDownloadReply_;
+   betaDownloadConfirmedApp_=active_;
+   if(candidate)catalogFacts_.confirmedDownload(active_,*betaDownloadReply_,now);
+   betaDownloadAck_.swap(betaDownloadId_);
+  }
+  betaDownloadReply_.reset();
+  betaDownloadId_.clear();
+  diagnostics::log(std::string("[Community Download] ")+(accepted?"count accepted":"waiting")+
+   "; HTTP="+std::to_string(http_));
+ }
+ if(good){
+  if(http_==401){
+   if(!betaSession_.empty())diagnostics::log("[Community Account] session cleared: server rejected session");
+   removeBetaSession();clearBetaRecovery();betaRestoring_=false;betaSessionPersisted_=false;betaActivity_={};
+   beta_profile::clear(betaSession_);resetBetaLink();betaStats_={};betaDownloadConfirmed_.reset();betaRatingRefresh_=false;betaDetailStatsAttempted_=false;betaMessage_="COMM_BETA_SIGNED_OUT";
+  }else if(betaJob_==BetaJob::start){
+   if(!betaLinkReceived_.secret.empty()){
+    betaLink_=std::move(betaLinkReceived_);
+    betaUntil_=now+uint64_t(betaLink_.expires)*1000000ULL;
+    betaPollAt_=now+uint64_t(betaLink_.interval)*1000000ULL;
+    betaMessage_="COMM_BETA_APPROVE";
+   }else betaMessage_="COMM_BETA_ERROR";
+  }else if(betaJob_==BetaJob::exchange){
+   if(!betaSessionReceived_.empty()){
+    betaSession_.swap(betaSessionReceived_);betaSessionUntil_=now+uint64_t(betaSecondsReceived_)*1000000ULL;
+    betaRestoreRead_=true;betaSessionPersisted_=saveBetaSession(betaSession_);
+    resetBetaLink();betaMessage_="COMM_BETA_LINKED";betaPosted_=true;
+   }else if(http_==409){resetBetaLink();betaMessage_="COMM_BETA_EXPIRED";}
+   else if(http_!=202){betaMessage_="COMM_BETA_ERROR";betaPollAt_=now+15000000ULL;}
+  }else if(betaJob_==BetaJob::recovery){
+   if(betaRecoveryVisible_){
+    if(betaRecoveryReceivedValid_){
+     betaRecoveryCodes_.swap(betaRecoveryReceived_);betaMessage_.clear();
+    }else betaMessage_=http_==429?"COMM_RECOVERY_LIMIT":"COMM_RECOVERY_SEND_ERROR";
+   }
+  }else if(betaJob_==BetaJob::activity){
+   if(betaActivityReceived_.valid){
+    betaActivity_=std::move(betaActivityReceived_);
+    if(betaRestoring_){
+     betaSessionUntil_=now+86400000000ULL; // Server expiry/revocation remains authoritative.
+     betaRestoring_=false;betaMessage_="COMM_BETA_LINKED";
+    }else if(betaMessage_=="COMM_ACCOUNT_ACTIVITY_ERROR")betaMessage_="COMM_BETA_LINKED";
+   }else betaMessage_="COMM_ACCOUNT_ACTIVITY_ERROR";
+  }else if(betaJob_==BetaJob::signout){
+   if(code_==CURLE_OK&&http_==200){
+    removeBetaSession();betaSessionPersisted_=false;betaActivity_={};
+    beta_profile::clear(betaSession_);resetBetaLink();betaStats_={};betaDownloadConfirmed_.reset();betaRatingRefresh_=false;betaDetailStatsAttempted_=false;betaMessage_="COMM_BETA_SIGNED_OUT";
+   }else betaMessage_="COMM_ACCOUNT_SIGN_OUT_ERROR";
+  }else if(betaJob_==BetaJob::comments||betaJob_==BetaJob::replies){
+   const bool loaded=receivedPage_.valid;
+   if(loaded)commentPage_=std::move(receivedPage_);
+   commentStatus_=loaded?"COMM_PAGE_LIVE":"COMM_PAGE_ERROR";
+   if(betaCommentRefresh_)betaMessage_=loaded?"COMM_COMMENT_PUBLISHED":"COMM_COMMENT_REFRESH_FAILED";
+  }else if(betaJob_==BetaJob::stats){
+   if(received_.valid){betaStats_=received_;betaStatsId_=active_;if(candidate)catalogFacts_.remember(active_,received_,now);}
+   if(betaRatingRefresh_){
+    betaRatingRefresh_=false;
+    if(betaMessage_!="COMM_RATING_UNCONFIRMED")
+     betaMessage_=received_.valid?"COMM_RATING_SAVED":"COMM_RATING_REFRESH_FAILED";
+   }
+  }else if(betaJob_==BetaJob::vote){
+   // Do not replay a write. On acknowledgement, refresh the isolated stats once,
+   // even when the modal has already closed, so the detail card follows the vote.
+   betaRatingRefresh_=http_==200&&code_==CURLE_OK;
+   betaMessage_=betaRatingRefresh_?"COMM_RATING_SENDING":"COMM_RATING_FAILED";
+  }else if(betaJob_==BetaJob::post){
+   betaPosted_=(http_==201||http_==200)&&code_==CURLE_OK;
+   betaMessage_=betaPosted_?"COMM_COMMENT_REFRESH":"COMM_STAGE_SEND_ERROR";
+  }
+ }else if(betaJob_==BetaJob::activity){
+  if(betaRestoring_)betaMessage_="COMM_ACCOUNT_ACTIVITY_ERROR";
+ }else if(betaJob_==BetaJob::signout){
+  betaMessage_="COMM_ACCOUNT_SIGN_OUT_ERROR";
+ }else if(betaJob_==BetaJob::vote){
+  // The server might have accepted a request that was cancelled locally.
+  // Resync on next eligible view without repeating it.
+  betaRatingRefresh_=true;betaMessage_="COMM_RATING_UNCONFIRMED";
+ }else if(betaJob_==BetaJob::post){
+  betaMessage_="COMM_STAGE_SEND_ERROR";
+ }else if(betaCommentRefresh_){
+  betaMessage_="COMM_COMMENT_REFRESH_FAILED";
+ }
+ beta_profile::clear(betaRecoveryReceived_);betaRecoveryReceivedValid_=false;
+ betaCommentRefresh_=false;betaActivityReceived_={};
+ beta_profile::clear(betaSessionReceived_);beta_profile::clear(betaLinkReceived_.secret);
+ beta_profile::clear(betaJobToken_);beta_profile::clear(betaJobSecret_);beta_profile::clear(betaPayload_);
+ betaLinkReceived_={};betaSecondsReceived_=0;betaJob_=BetaJob::none;
+}
+
+}

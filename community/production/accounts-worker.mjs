@@ -1,0 +1,158 @@
+// Production candidate only. This entry neither imports the beta Worker nor
+// forwards to the public worker's router. Every namespace is origin-bound.
+import {
+ headers,json,error,notFound,unauthorized,random,digest,sql,query,batch,cookie,secureCookie,input,extractId,
+ identity,budget,limitResponse,deviceStart,deviceExchange,approve,devices,revokeDevice,logout,
+ postComment,editComment,rating,exactRatingStats,exactCommentRatings,report,moderator,reportQueue,moderate,rotateVitaRecovery
+} from "../accounts/actions.mjs";
+import {readComments} from "../src/worker.js";
+import {buildPasskeys} from "../beta/passkeys.mjs";
+import {validPepper} from "../beta/recovery.mjs";
+import {recordDownload} from "./downloads.mjs";
+import {catalogRankings} from "./catalog-rankings.mjs";
+import {page,script,css} from "./accounts-panel.mjs";
+
+export const ORIGIN="https://accounts.vegettosandev.com";
+export const PREFIX="/v1/accounts/";
+const SITE="/account/";
+const COOKIE="__Host-psva_session";
+const challengeCookie="__Host-psva_key_challenge";
+const STORE="https://vegettosan.github.io";
+const ASSETS={
+ [SITE]:[page,"text/html; charset=utf-8"],
+ [SITE+"app.js"]:[script,"text/javascript; charset=utf-8"],
+ [SITE+"app.css"]:[css,"text/css; charset=utf-8"]
+};
+const pathId=raw=>{
+ const id=extractId(raw);
+ if(id!==raw||!/^[A-Za-z0-9][A-Za-z0-9._-]{0,127}$/.test(id))throw new TypeError("Invalid id");
+ return id;
+};
+const identify=(request,db,origin=ORIGIN)=>identity(request,db,origin,"passkey",COOKIE);
+const reads=/^apps\/([^/]+)\/(stats|comments)$|^comments\/([^/]+)\/replies$/;
+const downloads=/^apps\/([^/]+)\/download-events$/;
+const writes=/^apps\/([^/]+)\/(comments|rating)$/;
+const edits=/^comments\/([^/]+)(\/report)?$/;
+const audits=/^moderation\/(comments|reports)\/([^/]+)$/;
+function readable(request,response){
+ if(request.headers.get("Origin")!==STORE)return response;
+ // No Access-Control-Allow-Credentials: store-origin reads are anonymous.
+ const h=new Headers(response.headers);
+ h.set("Access-Control-Allow-Origin",STORE);
+ h.append("Vary","Origin");
+ return new Response(response.body,{status:response.status,headers:h});
+}
+export function buildAccounts({passkeyLibrary}={}){
+ const passkeys=buildPasskeys({sql,query,batch,random,digest,cookie,secureCookie,input,budget,limitResponse,json,
+  notFound,unauthorized,identity:identify},passkeyLibrary,{production:true,prefix:PREFIX+"passkeys/",challengeCookie,sessionCookie:COOKIE});
+ return {async fetch(request,env){
+  const url=new URL(request.url),method=request.method,path=url.pathname,db=env?.ACCOUNTS_DB;
+  // Refuse legacy/public bindings rather than accidentally serving data from them.
+  if(url.origin!==ORIGIN||env?.ACCOUNTS_ENABLED!=="true"||env.DB||env.BETA_DB||!db||
+     !validPepper(env.ACCOUNTS_PASSKEY_PEPPER)||url.search.length>2048)return notFound();
+  const asset=Object.hasOwn(ASSETS,path)?ASSETS[path]:null;
+  const suffix=path.startsWith(PREFIX)?path.slice(PREFIX.length):"";
+  const routes=reads.exec(suffix), write=writes.exec(suffix), download=downloads.exec(suffix), edit=edits.exec(suffix), audit=audits.exec(suffix);
+  const targetQuery=/^(?:|\?title_id=[A-Z0-9]{9}(?:&app_id=[A-Za-z0-9][A-Za-z0-9._-]{0,127})?|\?app_id=[A-Za-z0-9][A-Za-z0-9._-]{0,127})$/;
+  const safeQuery=path===SITE?targetQuery.test(url.search):
+   routes&&(routes[2]==="comments"||routes[3])||!url.search;
+  if(!safeQuery)return notFound();
+  // Do not check D1 for unknown paths, including every historical trial route.
+  if(!asset&&!routes&&!write&&!download&&!edit&&!audit&&
+   !["health","catalog-rankings","me","me/activity","device/start","device/exchange","device/approve","devices","auth/logout",
+     "me/recovery-codes","moderation/reports"].includes(suffix)&&!/^devices\/[^/]+$/.test(suffix)&&!suffix.startsWith("passkeys/"))return notFound();
+  try {
+   const marker=await query(db,"SELECT purpose FROM accounts_scope WHERE singleton=1");
+   if(marker.length!==1||marker[0].purpose!=="production-accounts-v1")return notFound();
+   const enroll=env.ACCOUNTS_ENROLLMENT_OPEN==="true",writeOpen=env.ACCOUNTS_WRITES_OPEN==="true";
+   if(asset&&method==="GET"){
+    const [body,type]=asset;
+    const document=path!==SITE?body:(enroll?body.replace('id="enroll" hidden','id="enroll"'):body)
+     .replace('data-compose="off"',writeOpen&&url.searchParams.has("app_id")?'data-compose="on"':'data-compose="off"');
+    return new Response(document,{headers:{
+     ...headers,"Content-Type":type,"X-Robots-Tag":"noindex, nofollow",
+     "Content-Security-Policy":"default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'"
+    }});
+   }
+   if(suffix==="health"&&method==="GET")return json({service:"PSVitaAlive Accounts",protocol:1});
+   if(suffix==="catalog-rankings"&&method==="GET"){
+    const origin=request.headers.get("Origin");
+    if(origin&&origin!==ORIGIN&&origin!==STORE)return notFound();
+    // This public cache key never includes account state.
+    if(request.headers.has("Authorization")||request.headers.has("Cookie"))return notFound();
+    return readable(request,new Response(await catalogRankings(db,query),{headers:{
+     ...headers,"Cache-Control":"public, max-age=60","Content-Type":"text/plain; charset=utf-8"
+    }}));
+   }
+   if(suffix.startsWith("passkeys/"))return await passkeys(request,env,db,ORIGIN);
+   if(suffix==="device/start"&&method==="POST")return await deviceStart(request,db,SITE);
+   if(suffix==="device/exchange"&&method==="POST")return await deviceExchange(request,db,"passkey");
+   // Only same-origin web and authenticated native clients can receive my_rating.
+   if(routes&&method==="GET"){
+    const remote=request.headers.has("Origin")&&request.headers.get("Origin")!==ORIGIN;
+    if(remote&&request.headers.get("Origin")!==STORE)return notFound();
+    if(remote&&(request.headers.has("Authorization")||request.headers.has("Cookie")))return notFound();
+    const user=remote?null:await identify(request,db);
+    if(!user&&(request.headers.has("Authorization")||cookie(request,COOKIE)))return unauthorized();
+    if(routes[2]==="stats"){
+     const [value]=await query(db,`SELECT a.id,s.downloads_completed,s.web_download_clicks,s.download_requests,
+      s.update_downloads,s.game_data_downloads,s.installations_completed,s.comments_count,s.updated_at
+      FROM apps a JOIN app_stats s ON s.app_id=a.id WHERE a.id=? AND a.active=1`,pathId(routes[1]));
+     if(!value)return readable(request,notFound());
+     const stats=await exactRatingStats(db,user,value);
+     if(!user)delete stats.my_rating;
+     return readable(request,json(stats));
+    }
+    const raw=routes[3]??routes[1];
+    pathId(raw);
+    const result=await readComments(request,{DB:db},url,routes[3]?"replies":"roots",raw,false,true);
+    return readable(request,result.ok?json(await exactCommentRatings(db,await result.json())):result);
+   }
+   // Separate content gate: closing comments/votes must not trap sessions or
+   // prevent a user from revoking a lost device.
+   const canWrite=write&&((write[2]==="comments"&&method==="POST")||(write[2]==="rating"&&method==="PUT"))||
+    edit&&((edit[2]&&method==="POST")||(!edit[2]&&method==="PATCH"));
+   if(canWrite&&!writeOpen)return error("Community writes are closed",503);
+   if(download&&method==="POST"&&env.ACCOUNTS_DOWNLOADS_ENABLED!=="true")return error("Download counting is closed",503);
+   const user=await identify(request,db);
+   if(!user)return unauthorized();
+   if(download&&method==="POST")return await recordDownload(request,env,db,user,pathId(download[1]));
+   if(suffix==="me"&&method==="GET")return json({signed_in:true,kind:user.kind,passkeys:true,moderation:moderator(user)});
+   if(suffix==="me/activity"&&method==="GET"&&user.kind==="vita"){
+    const [row]=await query(db,`SELECT u.display_name,
+     (SELECT COUNT(*) FROM comments c JOIN apps a ON a.id=c.app_id
+       WHERE c.user_id=u.id AND c.status='visible' AND a.active=1) AS comments_count,
+     (SELECT COUNT(DISTINCT r.app_id) FROM ratings r JOIN apps a ON a.id=r.app_id
+       WHERE r.user_id=u.id AND a.active=1) AS rated_apps_count
+     FROM users u WHERE u.id=? AND u.status='active'`,user.user_id);
+    return row?json(row):unauthorized();
+   }
+   if(suffix==="me/recovery-codes"&&method==="POST")return await rotateVitaRecovery(request,db,user,env.ACCOUNTS_PASSKEY_PEPPER);
+   if(suffix==="devices"&&method==="GET")return await devices(db,user);
+   if(suffix==="auth/logout"&&method==="POST")return await logout(db,user,COOKIE);
+   if(suffix.startsWith("devices/")&&method==="DELETE")return await revokeDevice(db,user,pathId(suffix.slice("devices/".length)));
+   if(suffix==="device/approve"&&method==="POST"){
+    if(!await budget(db,"pair-"+user.user_id,5))return limitResponse();
+    return await approve(request,db,user);
+   }
+   if(suffix==="moderation/reports"&&method==="GET")return await reportQueue(db,user);
+   if(audit&&method==="POST"){
+    if(!moderator(user))return notFound();
+    if(!await budget(db,"moderator-"+user.user_id,12))return limitResponse();
+    return await moderate(request,db,user,audit[1],pathId(audit[2]));
+   }
+   if(!canWrite)return notFound();
+   if(!await budget(db,"user-"+user.user_id,12))return limitResponse();
+   if(write){
+    const app=pathId(write[1]);
+    return write[2]==="comments"?await postComment(request,db,user,app,"comment-"):
+     await rating(request,db,user,app,true);
+   }
+   return edit[2]?await report(request,db,user,pathId(edit[1])):await editComment(request,db,user,pathId(edit[1]));
+  }catch(e){
+   return e instanceof SyntaxError||e instanceof TypeError||e instanceof URIError?
+    error("Invalid request",400):error("Accounts service unavailable",503);
+  }
+ }};
+}
+export default buildAccounts();

@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "app_id": "vitapcmonitor",
+  "candidate_key": "gh:1453164701",
+  "repo": "MrWhite2312-IS/VitaPCMonitor",
+  "tag": "v1.3.0-beta.1",
+  "sha256": "89041bdc7f3f08881add837622e736e4cf1df647263da91e8938d4150188ba67"
+}

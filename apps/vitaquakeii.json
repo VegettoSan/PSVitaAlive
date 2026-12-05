@@ -32,6 +32,19 @@
       "rec": true
     },
     {
+      "t": "Game Files",
+      "n": "Game Files (Quake II Official Demo)",
+      "u": "https://archive.org/download/psvitaalive-vitaquakeii/Game%20Files%20for%20PSVA.zip",
+      "sz": 91564605,
+      "xp": "ux0:data/",
+      "ips": [
+        "quake2/baseq2/pak0.pak",
+        "quake2/baseq2/gamex86.dll",
+        "quake2/Original Distribution",
+        "quake2/psvitaalive"
+      ]
+    },
+    {
       "t": "Official Website",
       "n": "Official Website",
       "u": "https://www.psx-place.com/threads/vitaquakeii.31916/"

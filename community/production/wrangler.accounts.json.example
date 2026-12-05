@@ -1,0 +1,23 @@
+{
+  "name": "psvitaalive-accounts",
+  "main": "./accounts-worker.mjs",
+  "compatibility_date": "2026-12-04",
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [
+    { "pattern": "accounts.vegettosandev.com", "custom_domain": true }
+  ],
+  "vars": {
+    "ACCOUNTS_ENABLED": "false",
+    "ACCOUNTS_ENROLLMENT_OPEN": "false",
+    "ACCOUNTS_WRITES_OPEN": "false",
+    "ACCOUNTS_DOWNLOADS_ENABLED": "false"
+  },
+  "d1_databases": [
+    {
+      "binding": "ACCOUNTS_DB",
+      "database_name": "psvitaalive-accounts",
+      "database_id": "00000000-0000-0000-0000-000000000000"
+    }
+  ]
+}

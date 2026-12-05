@@ -36,6 +36,16 @@
       "n": "VPK",
       "u": "https://archive.org/download/psvitaalive-inotia4-ios-vita/inotia4-ios-vita%20v0.2.vpk",
       "rec": true
+    },
+    {
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/psvitaalive-inotia4-ios-vita/28%20-%20Inotia4%201.0.3%20-%20Game%20Files%20for%20PSVA.zip",
+      "sz": 52100676,
+      "xp": "ux0:data/",
+      "ips": [
+        "inotia4ios"
+      ]
     }
   ]
 }

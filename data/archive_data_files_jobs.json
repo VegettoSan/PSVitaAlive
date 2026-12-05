@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "pending": {},
+  "completed": {
+    "f1b0bd71e3ea69292e9d577773a1b280312b5ba4c65a4910520c731a207ff601": {
+      "app_id": "7-billion-humans-vita",
+      "source_url": "https://github.com/Rinnegatamante/seven-vita/releases/download/v.1.1/datafiles.zip",
+      "identifier": "psvitaalive-7-billion-humans-vita",
+      "filename": "data_c922481a1b7294340c87b331d23089588b978be23b3dfda8d57d2a285dfe02d7.zip",
+      "size": 5435,
+      "sha256": "c922481a1b7294340c87b331d23089588b978be23b3dfda8d57d2a285dfe02d7",
+      "info": {
+        "size": 5435,
+        "md5": "32faaf60134ecc91c41769d4a2e37230",
+        "sha256": "c922481a1b7294340c87b331d23089588b978be23b3dfda8d57d2a285dfe02d7"
+      },
+      "completed_at": "2026-12-03T19:18:12+00:00"
+    },
+    "ee4acffc58061337175b7860a7e506d422ac24dca7d463bf6e82684d0f7b216f": {
+      "app_id": "human-resource-machine-vita",
+      "source_url": "https://github.com/Rinnegatamante/hrm-vita/releases/download/v.1.3.1/datafiles.zip",
+      "identifier": "psvitaalive-human-resource-machine-vita",
+      "filename": "data_c9040f71228ca90b39764fed4f9aec858696471bf96cd1265f7e2f7f03454933.zip",
+      "size": 5295,
+      "sha256": "c9040f71228ca90b39764fed4f9aec858696471bf96cd1265f7e2f7f03454933",
+      "info": {
+        "size": 5295,
+        "md5": "20a1c4909b9ba701edd902dcf408ae0a",
+        "sha256": "c9040f71228ca90b39764fed4f9aec858696471bf96cd1265f7e2f7f03454933"
+      },
+      "completed_at": "2026-12-03T19:38:52+00:00"
+    },
+    "2f7fdf123d09ef1b428488a74973730cee26588158d8b4d33a06ac11ecad2f2c": {
+      "app_id": "openxcom-extended",
+      "source_url": "https://github.com/Northfear/OpenXcom-vita/releases/download/v.7.10.0-vita.1/oxce-data.zip",
+      "identifier": "psvitaalive-openxcom-extended",
+      "filename": "data_110e8a5f6a476f810f9fd1d0dc8b4f4be9862d73a6fe616d2f7bbdca6bef18a9.zip",
+      "size": 3223069,
+      "sha256": "110e8a5f6a476f810f9fd1d0dc8b4f4be9862d73a6fe616d2f7bbdca6bef18a9",
+      "info": {
+        "size": 3223069,
+        "md5": "3a5938577bdb8ac809457fe3a24eb3d3",
+        "sha256": "110e8a5f6a476f810f9fd1d0dc8b4f4be9862d73a6fe616d2f7bbdca6bef18a9"
+      },
+      "completed_at": "2026-12-05T02:57:01+00:00"
+    },
+    "c3d0bcede4a4178b44a5d51b7ec1046f5099ae5020dd40cb40c23734691182a6": {
+      "app_id": "openxcom",
+      "source_url": "https://github.com/Northfear/OpenXcom-vita/releases/download/v1.0-vita.6/openxcom-data.zip",
+      "identifier": "psvitaalive-openxcom",
+      "filename": "data_807e62bc0aff462eb025466278938e9fbb52d559557a6e609a37849d25658954.zip",
+      "size": 3141542,
+      "sha256": "807e62bc0aff462eb025466278938e9fbb52d559557a6e609a37849d25658954",
+      "info": {
+        "size": 3141542,
+        "md5": "1d4ecca3a4ebb385128366e9e1eedc72",
+        "sha256": "807e62bc0aff462eb025466278938e9fbb52d559557a6e609a37849d25658954"
+      },
+      "completed_at": "2026-12-05T10:50:42+00:00"
+    },
+    "0024fafdbd9bb0f591dff2dc40f6c86ecf72ccdf48dc997e8f9add745e9456a8": {
+      "app_id": "sonic-3-a-i-r",
+      "source_url": "https://github.com/v-atamanenko/sonic3air/releases/download/beta-1/sonic3air.zip",
+      "identifier": "psvitaalive-sonic-3-a-i-r",
+      "filename": "data_3b9f0d60095263b92aa5bb2bfc55cbd670f6c065f92667b71a2d4c47a11b7e55.zip",
+      "size": 4258263,
+      "sha256": "3b9f0d60095263b92aa5bb2bfc55cbd670f6c065f92667b71a2d4c47a11b7e55",
+      "info": {
+        "size": 4258263,
+        "md5": "d8f8a82de28a66d269881586db9597e9",
+        "sha256": "3b9f0d60095263b92aa5bb2bfc55cbd670f6c065f92667b71a2d4c47a11b7e55"
+      },
+      "completed_at": "2026-12-05T11:12:03+00:00"
+    }
+  }
+}

@@ -18,6 +18,9 @@
     "A3A400001": {
       "version": "v.0.2"
     },
+    "AANR54383": {
+      "version": "Beta"
+    },
     "ABAF00011": {
       "version": "v.1.01"
     },
@@ -62,6 +65,9 @@
     },
     "ABDD44345": {
       "version": "v.1.0"
+    },
+    "ABGO00002": {
+      "version": "1.0"
     },
     "ABLK00001": {
       "version": "v.1.2"
@@ -120,6 +126,9 @@
     "ADRINSTAL": {
       "version": "v.1.15"
     },
+    "ADVENA001": {
+      "version": "1.0.0"
+    },
     "ADVSLOP00": {
       "version": "0.1.0"
     },
@@ -145,7 +154,7 @@
       "version": "v.1.0.0"
     },
     "AIRV00001": {
-      "version": "1.02"
+      "version": "1.03"
     },
     "ALEX00001": {
       "version": "vpk"
@@ -252,6 +261,9 @@
     "ARKSPSPHB": {
       "version": "v.0.9b"
     },
+    "ARPL00001": {
+      "version": "1.2"
+    },
     "ARSP03714": {
       "version": "v.1.0"
     },
@@ -293,6 +305,9 @@
     },
     "AZAHARPSV": {
       "version": "beta-1"
+    },
+    "AZHR00001": {
+      "version": "0.3-preview"
     },
     "BABAISYOU": {
       "version": "v.1.4"
@@ -429,6 +444,9 @@
     "BKYS00001": {
       "version": "v.1.1"
     },
+    "BLCK00001": {
+      "version": "0.3.1"
+    },
     "BLKY00001": {
       "version": "v.0.4"
     },
@@ -493,7 +511,7 @@
       "version": "v.1.1"
     },
     "BREWSVITA": {
-      "version": "1.02"
+      "version": "1.03"
     },
     "BREWW0001": {
       "version": "v.1.0"
@@ -524,6 +542,9 @@
     },
     "BTHAZARD2": {
       "version": "v.1.1"
+    },
+    "BTLSHP001": {
+      "version": "v.1.0.0 (pre-release)"
     },
     "BTLSHPARN": {
       "version": "v.1.2"
@@ -566,6 +587,9 @@
     },
     "BUNKAI007": {
       "version": "v.1.0"
+    },
+    "BUNKAI008": {
+      "version": "RenPy_Vita (pre-release)"
     },
     "BUNKAI010": {
       "version": "0.05-alpha"
@@ -807,6 +831,9 @@
     "Crow Country": {
       "version": "1.0"
     },
+    "D33B00017": {
+      "version": "1.0"
+    },
     "D33S00001": {
       "version": "v.075"
     },
@@ -819,11 +846,17 @@
     "DACC22232": {
       "version": "v.1.0.0a"
     },
+    "DAHV00002": {
+      "version": "1.0"
+    },
     "DAKR00001": {
       "version": "v.1.1"
     },
     "DARIUS0SP": {
       "version": "v.1.1"
+    },
+    "DBIW00001": {
+      "version": "1.1"
     },
     "DBMA00001": {
       "version": "v2.0"
@@ -869,6 +902,9 @@
     },
     "DETHRACE1": {
       "version": "v.1.0"
+    },
+    "DFUV00001": {
+      "version": "0.4.2"
     },
     "DGSO12345": {
       "version": "v.1.0"
@@ -1071,6 +1107,9 @@
     "EMUARCH01": {
       "version": "v.1.10"
     },
+    "EMUS00001": {
+      "version": "0.9.0-preview"
+    },
     "ENBORNX01": {
       "version": "v.1.0"
     },
@@ -1213,10 +1252,13 @@
       "version": "v.1.1"
     },
     "FNAF20002": {
-      "version": "1.0.3"
+      "version": "1.0.4"
     },
     "FNAF2VITA": {
       "version": "v.0.3.5"
+    },
+    "FNAF30003": {
+      "version": "1.0.1"
     },
     "FNAF40001": {
       "version": "v.0.1.0"
@@ -1299,6 +1341,9 @@
     "GAUT16912": {
       "version": "v.0.2.1"
     },
+    "GBAL00001": {
+      "version": "1.9.0"
+    },
     "GBLN00001": {
       "version": "1.7.2"
     },
@@ -1378,7 +1423,7 @@
       "version": "og1.0"
     },
     "GITS00001": {
-      "version": "1.0"
+      "version": "1.1"
     },
     "GLCH00004": {
       "version": "1.1"
@@ -1414,7 +1459,7 @@
       "version": "v.1.0"
     },
     "GOFVITA00": {
-      "version": "01.00"
+      "version": "01.01"
     },
     "GOLF55533": {
       "version": "v.1.0"
@@ -1575,6 +1620,9 @@
     "HUCE00101": {
       "version": "v.1.01"
     },
+    "HUMM00001": {
+      "version": "0.9.0-preview"
+    },
     "HWCG00002": {
       "version": "v.1.0"
     },
@@ -1643,6 +1691,9 @@
     },
     "IPAV00001": {
       "version": "v.1.1"
+    },
+    "IRONMAN02": {
+      "version": "0.2.0"
     },
     "ISAACR001": {
       "version": "0.2.0"
@@ -1785,11 +1836,14 @@
     "KGHG89678": {
       "version": "v.1.1"
     },
+    "KHCOM0001": {
+      "version": "0.08.08-preview"
+    },
     "KHDD00358": {
-      "version": "1.3.0"
+      "version": "1.3.1"
     },
     "KHRC00001": {
-      "version": "0.7.0"
+      "version": "0.7.1"
     },
     "KICK00001": {
       "version": "kick"
@@ -1838,6 +1892,9 @@
     },
     "LADX00001": {
       "version": "2.0.9"
+    },
+    "LAGI00001": {
+      "version": "0.3.0alpha"
     },
     "LANGO0002": {
       "version": "v.0.1.0"
@@ -2152,7 +2209,7 @@
       "version": "v.0.2b"
     },
     "MPPT00001": {
-      "version": "1.0"
+      "version": "1.1"
     },
     "MSCN00003": {
       "version": "2.0.2"
@@ -2239,7 +2296,7 @@
       "version": "v.1.0"
     },
     "NFSCVITA0": {
-      "version": "0.1.9"
+      "version": "0.5.0"
     },
     "NFSHP0000": {
       "version": "v.1.0"
@@ -2254,10 +2311,13 @@
       "version": "1.00"
     },
     "NFSSE0001": {
-      "version": "1.6.0"
+      "version": "1.6.2"
+    },
+    "NFSU20001": {
+      "version": "0.3.1-alpha"
     },
     "NFSU2VITA": {
-      "version": "0.9.3"
+      "version": "0.9.4"
     },
     "NFSUG1VTA": {
       "version": "1.0.2"
@@ -2478,6 +2538,9 @@
     "PEND00000": {
       "version": "v.2.4"
     },
+    "PES201201": {
+      "version": "0.2.0-preview"
+    },
     "PESV00006": {
       "version": "0.0.6-beta"
     },
@@ -2637,6 +2700,9 @@
     "PSVAER004": {
       "version": "1.0.0"
     },
+    "PSVAUDIRS": {
+      "version": "0.1-alpha"
+    },
     "PSVBB3U00": {
       "version": "1.0"
     },
@@ -2725,13 +2791,16 @@
       "version": "1.01"
     },
     "PSVITAHUB": {
-      "version": "1.3.4"
+      "version": "1.3.5"
     },
     "PSVNOVA02": {
       "version": "1.1"
     },
+    "PSVPES10I": {
+      "version": "0.1-preview"
+    },
     "PSVPES11I": {
-      "version": "0.1"
+      "version": "0.2"
     },
     "PSVPOPWW1": {
       "version": "1.1.1"
@@ -2797,7 +2866,7 @@
       "version": "0.1"
     },
     "PSVTIG001": {
-      "version": "1.3.1"
+      "version": "1.4.1"
     },
     "PSVZ00002": {
       "version": "1.40"
@@ -2859,6 +2928,9 @@
     "RAED67053": {
       "version": "Demo v.2"
     },
+    "RAFT12345": {
+      "version": "4"
+    },
     "RANDOMPSV": {
       "version": "v.1.0"
     },
@@ -2885,6 +2957,9 @@
     },
     "RDBL40001": {
       "version": "1.1.1"
+    },
+    "RE4GC0001": {
+      "version": "1.0"
     },
     "REACT0000": {
       "version": "0.80"
@@ -2913,8 +2988,11 @@
     "REDVITASS ": {
       "version": "v.1.0"
     },
+    "REEL00001": {
+      "version": "0.9.1-preview"
+    },
     "REGEDIT01": {
-      "version": "1.4"
+      "version": "2.0"
     },
     "RELICLOOT": {
       "version": "v.1.0"
@@ -2948,6 +3026,9 @@
     },
     "RETROVITA": {
       "version": "Nightly"
+    },
+    "RETROVLT1": {
+      "version": "1.10-preview"
     },
     "REVOLTGLV": {
       "version": "v.1.2"
@@ -3036,6 +3117,9 @@
     "ROMM00001": {
       "version": "0.8.1"
     },
+    "ROTA00001": {
+      "version": "dev"
+    },
     "ROTT00001": {
       "version": "v1.0-vita.1"
     },
@@ -3108,6 +3192,9 @@
     "RUFFLELDR": {
       "version": "1.0"
     },
+    "RUFFLEVIT": {
+      "version": "1.4.0"
+    },
     "RVGL00001": {
       "version": "v.1.1"
     },
@@ -3137,6 +3224,9 @@
     },
     "SBFH12345": {
       "version": "v.1.0"
+    },
+    "SCPG12345": {
+      "version": "Final"
     },
     "SCRATEBOX": {
       "version": "v.1.1"
@@ -3187,7 +3277,7 @@
       "version": "v.1.3"
     },
     "SHBI00001": {
-      "version": "1.1.0"
+      "version": "1.2.0"
     },
     "SHC100001": {
       "version": "v.1.0"
@@ -3317,6 +3407,9 @@
     },
     "SMGV00001": {
       "version": "3.0.4"
+    },
+    "SMKV54321": {
+      "version": "00.03-preview"
     },
     "SMLA00001": {
       "version": "v.3.9.6"
@@ -3709,7 +3802,7 @@
       "version": "3.0"
     },
     "TSVITA001": {
-      "version": "1.2.1"
+      "version": "1.3"
     },
     "TSVT22824": {
       "version": "v.0.2"
@@ -3746,6 +3839,9 @@
     },
     "UAE4ALLHD": {
       "version": "1.14"
+    },
+    "UDRW00001": {
+      "version": "1.0"
     },
     "UFOAI0002": {
       "version": "v.0.5"
@@ -3822,6 +3918,9 @@
     "VDRP00001": {
       "version": "v.1.0.0"
     },
+    "VFIN00001": {
+      "version": "1.0.0-preview"
+    },
     "VFMF00001": {
       "version": "v.1.0"
     },
@@ -3885,6 +3984,9 @@
     "VIRC00001": {
       "version": "1.5"
     },
+    "VISN00001": {
+      "version": "build-18"
+    },
     "VITABOOKS": {
       "version": "v.1.0"
     },
@@ -3921,8 +4023,11 @@
     "VITAFBA01": {
       "version": "v.1.57"
     },
+    "VITAFLUX": {
+      "version": "0.0.2"
+    },
     "VITAFORGE": {
-      "version": "0.1.16"
+      "version": "0.1.18"
     },
     "VITAGRM01": {
       "version": "0.40.06"
@@ -3956,6 +4061,9 @@
     },
     "VITAPONG0": {
       "version": "v.1.10"
+    },
+    "VITARD001": {
+      "version": "0.10.0-beta.1"
     },
     "VITASHELL": {
       "version": "v.2.02"
@@ -3996,6 +4104,9 @@
     "VMIC00001": {
       "version": "1.1"
     },
+    "VMON00001": {
+      "version": "1.3.0-beta.1"
+    },
     "VOID00001": {
       "version": "v.0.1.0"
     },
@@ -4019,6 +4130,9 @@
     },
     "VPKSOURCE": {
       "version": "v.0.95"
+    },
+    "VPLEX0001": {
+      "version": "Beta-1.4.2"
     },
     "VPNT00001": {
       "version": "0.1.0"
@@ -4074,6 +4188,9 @@
     "VTCD00001": {
       "version": "v.1.5fix1"
     },
+    "VTCM00001": {
+      "version": "1.0.0"
+    },
     "VTDY00001": {
       "version": "1.0.4"
     },
@@ -4102,7 +4219,7 @@
       "version": "1.8.1"
     },
     "VTRP00001": {
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "VTSOKOBAN": {
       "version": "02-11-25"
@@ -4367,7 +4484,8 @@
   "releases": [
     "02.19",
     "02.20",
-    "02.21"
+    "02.21",
+    "02.22"
   ],
   "schema": 1
 }

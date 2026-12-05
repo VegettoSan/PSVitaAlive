@@ -13,9 +13,9 @@
   ],
   "req": "- You need a Vita with HENkaku/Ensō and VitaShell, and a PC with Python 3.8+ and ffmpeg.\n- Prepare the game data. Download FNaF2_Vita_DataTool.zip and extract it.\n- Copy the data to the Vita. Copy the game folder to ux0:data/fnaf2/, so you have ux0:data/fnaf2/game/application.ccn. Watch out for a nested game/game folder.\n- This repository contains no game files. You need your own legally obtained copy of the FNaF 2 Android APK.\n- You need a Vita with HENkaku/Ensō and VitaShell, plus a PC with Python 3.8+ and ffmpeg. Windows, macOS and Linux all work.\n- Copy the data to the Vita. Copy the game folder to ux0:data/fnaf2/, so you end up with ux0:data/fnaf2/game/application.ccn. Watch out for a nested game/game folder.",
   "st": "Archive",
-  "v": "1.0.3",
-  "vd": "2026-11-30",
-  "sz": 1045932,
+  "v": "1.0.4",
+  "vd": "2026-12-02",
+  "sz": 1045946,
   "ic": "https://archive.org/download/psvitaalive-fnaf2-ps-vita/icon0.png",
   "ss": [
     "https://archive.org/download/psvitaalive-fnaf2-ps-vita/shot_01.png"
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-fnaf2-ps-vita/fnaf2-ps-vita%20v1.0.3.vpk",
+      "u": "https://archive.org/download/psvitaalive-fnaf2-ps-vita/fnaf2-ps-vita%20v1.0.4.vpk",
       "rec": true
     }
   ]

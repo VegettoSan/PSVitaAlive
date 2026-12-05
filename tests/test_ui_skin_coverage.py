@@ -225,7 +225,8 @@ print("Theme picker geometry, save semantics and settings readability checks OK"
 
 # Visual polish: hit boxes shared with rendering; literal typing must not use the controller token parser.
 keyboard=(Path("Client PSVitaAlive/source/ui/search_keyboard.cpp")).read_text(encoding="utf-8")
-assert "uiDrawText(font,inputX+15,inputY+39,ink,1.10f,visible.c_str())" in keyboard
+assert "uiDrawText(font,inputX+15,baseline,placeholder?colors.dim:colors.text,inputScale," in keyboard
+assert "placeholder?::psvitaalive::L(\"KEYBOARD_PLACEHOLDER\"):line.c_str()" in keyboard
 assert "skin::hint(font,inputX+15,inputY+39" not in keyboard
 assert "skin::ui_atlas::ui_card,k.x,y,k.width,k.height,fill" in keyboard
 assert "DetailConfirmationLayout::requestCancel.contains(x,y)" in source
@@ -241,7 +242,8 @@ assert header.count('L("GAME_FILES_MISSING_NOTICE")') == 1
 assert header.count("detailNeedsGameFilesNotice(it,installed)") == 1
 assert "li.state==LocalInstallState::UpdateAvailable||li.dataUpdateAvailable" in header
 assert "warningBg" not in header and "ny = y + 103" not in header
-assert "action.w-16,statusColor,.85f,status,true" in header
+assert "x+18,y+122,146,statusColor,.78f,status,true" in header
+assert "DetailExpandedLayout::downloads" in header and "DetailExpandedLayout::ratings" in header and "DetailExpandedLayout::comments" in header
 for language in ("en","es","de","fr","it","pt-BR","pt-PT","ru"):
     lang=(root / "assets/lang" / (language+".lang")).read_text(encoding="utf-8")
     assert len(re.findall(r"^GAME_FILES_MISSING_NOTICE=.+$",lang,re.M)) == 1, language

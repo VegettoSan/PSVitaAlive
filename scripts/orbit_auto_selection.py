@@ -21,6 +21,8 @@ CURSOR = Path("data/orbit_import_cursor.json")
 # Orbit: do not publish a queued classification from an older revision.
 MIN_CLASSIFIER_REVISION = 18
 MAX_VPK_BYTES = 96 * 1024 * 1024
+MAX_STANDARD_EXPANDED = 256 * 1024 * 1024
+MAX_LARGE_EXPANDED = 640 * 1024 * 1024  # Keep aligned with Orbit's dedicated retry lane.
 
 
 def require(ok, message):
@@ -293,6 +295,11 @@ def automatic_spec(root, row, policy, retired, api_json, public_bytes):
           "name":str(draft.get("name") or project.split("/")[-1])[:128],"description":desc,"long_description":long_desc,
           "requirements":req,
           "expected_sha256":vpk["sha256"],"expected_url":vpk["url"],"expected_bytes":vpk["bytes_read"]}
+    expanded = vpk.get("expanded_bytes")
+    if expanded is not None:
+        require(type(expanded) is int and MAX_STANDARD_EXPANDED < expanded <= MAX_LARGE_EXPANDED,
+                "Invalid expanded VPK evidence")
+        spec["expected_expanded_bytes"] = expanded
     proof = result.get("publication_preflight") or {}
     if proof.get("channel") == "prerelease_only":
         asset_id = (proof.get("asset") or {}).get("asset_id")

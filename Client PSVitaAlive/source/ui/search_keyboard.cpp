@@ -1,5 +1,6 @@
 #include "ui/controller_input.hpp"
 #include "ui/search_keyboard.hpp"
+#include "ui/community_comment_layout.hpp"
 #include "ui/skin_hints.hpp"
 #include "localization/localization.hpp"
 
@@ -18,9 +19,9 @@ namespace {
 constexpr int kScreenW = 960;
 constexpr int kScreenH = 544;
 constexpr int kPanelX = 46;
-constexpr int kPanelY = 34;
+constexpr int kPanelY = 14;
 constexpr int kPanelW = 868;
-constexpr int kPanelH = 482;
+constexpr int kPanelH = 516;
 constexpr int kKeyGap = 7;
 constexpr int kActionW = 91;
 constexpr int kInnerMargin = 22;
@@ -33,7 +34,8 @@ static_assert(kRowX + kRowW + kKeyGap == kActionX,
               "QWERTY must not overlap the action rail");
 static_assert(kRowX - kPanelX == kPanelX + kPanelW - kActionX - kActionW,
               "Keep balanced margins inside the keyboard modal");
-constexpr int kRowTop = 178;
+constexpr int kRowTop = 202;
+constexpr int kInputY = kPanelY+48, kInputH = 100, kPreviewRows = 3, kPitch = 30;
 constexpr int kRowHeight = 57;
 constexpr int kRowGap = 9;
 constexpr uint64_t kAnimationUs = 230000ULL;
@@ -61,10 +63,14 @@ float smooth(float t) {
 } // namespace
 
 bool SearchKeyboard::open(const std::string& initial, const std::string& title,
-                          size_t maxCharacters) {
+                          size_t maxCharacters, bool confidential, bool multiline) {
     if (active_) return false;
     maxCharacters_ = std::max<size_t>(1,std::min<size_t>(700,maxCharacters));
-    input_ = limitUtf8(initial,maxCharacters_);
+    confidential_=confidential;multiline_=multiline&&!confidential;
+    previewFocused_=touchPreview_=false;
+    previewOffset_=previewLimit_=0;previewDirty_=true;previewLines_.clear();
+    input_ = confidential_?std::string{}:limitUtf8(initial,maxCharacters_);
+    if(!multiline_)std::replace(input_.begin(),input_.end(),'\n',' ');
     title_ = title.empty() ? ::psvitaalive::L("KEYBOARD_SEARCH_TITLE") : title;
     numbers_ = more_ = shift_ = false;
     closing_ = accepted_ = ready_ = eraseHeld_ = false;
@@ -117,7 +123,9 @@ void SearchKeyboard::rebuild() {
                 {"B",'b',A::Character,1},{"N",'n',A::Character,1},
                 {"M",'m',A::Character,1},{"?",'?',A::Character,1},
                 {"!",'!',A::Character,1}},2);
-        addRow({{"123",0,A::Numbers,3},{"SPACE",0,A::Space,8},
+        if(multiline_)addRow({{"123",0,A::Numbers,3},{"SPACE",0,A::Space,6},
+                {".",'.',A::Character,2},{"↵",0,A::Newline,2}},3);
+        else addRow({{"123",0,A::Numbers,3},{"SPACE",0,A::Space,8},
                 {".",'.',A::Character,2}},3);
     } else {
         addRow({{"1",'1',A::Character,1},{"2",'2',A::Character,1},
@@ -148,7 +156,9 @@ void SearchKeyboard::rebuild() {
                     {"/",'/',A::Character,1},{"@",'@',A::Character,1},
                     {"_", '_',A::Character,1}},2);
         }
-        addRow({{"ABC",0,A::Letters,3},{"MORE",0,A::More,3},
+        if(multiline_)addRow({{"ABC",0,A::Letters,3},{"MORE",0,A::More,3},
+                {"SPACE",0,A::Space,6},{".",'.',A::Character,2},{"↵",0,A::Newline,2}},3);
+        else addRow({{"ABC",0,A::Letters,3},{"MORE",0,A::More,3},
                 {"SPACE",0,A::Space,8},{".",'.',A::Character,2}},3);
     }
     // Dedicated right-hand action column, on both QWERTY and 123 pages.
@@ -165,6 +175,15 @@ void SearchKeyboard::rebuild() {
 void SearchKeyboard::navigate(int direction) {
     if (keys_.empty()) return;
     const Key& selected = keys_[focused_];
+    if(previewFocused_){
+        if(direction==-2)previewOffset_=std::min(previewLimit_,previewOffset_+1);
+        else if(direction==2){
+            if(previewOffset_>0)--previewOffset_;
+            else previewFocused_=false;
+        }
+        return;
+    }
+    if(direction==-2&&selected.row==0){previewFocused_=true;return;}
     int best = focused_;
     int closest = 10000000;
     const int cx = selected.x + selected.width / 2;
@@ -187,10 +206,16 @@ void SearchKeyboard::navigate(int direction) {
 
 void SearchKeyboard::eraseOne() {
     if (input_.empty()) return;
+    previewDirty_=true;previewOffset_=0;
+    if(confidential_){
+        // The one-use code is ASCII. Erase its last byte before shrinking.
+        volatile char* byte=input_.data()+input_.size()-1;
+        *byte=0;input_.pop_back();return;
+    }
     // Preserve an existing multi-byte UTF-8 query when deleting from the end.
-    input_.pop_back();
-    while (!input_.empty() && (((unsigned char)input_.back() & 0xC0) == 0x80))
-        input_.pop_back();
+    size_t at=input_.size()-1;
+    while(at&&(static_cast<unsigned char>(input_[at])&0xC0)==0x80)--at;
+    input_.resize(at);
 }
 
 void SearchKeyboard::finish(bool accepted, uint64_t now) {
@@ -204,14 +229,14 @@ void SearchKeyboard::finish(bool accepted, uint64_t now) {
 
 void SearchKeyboard::activate(int index, uint64_t now) {
     if (closing_ || index < 0 || index >= (int)keys_.size()) return;
-    focused_ = index;
+    focused_ = index;previewFocused_=false;
     const Key k = keys_[index];
     switch (k.action) {
     case Action::Character:
         if (utf8Chars(input_) < maxCharacters_) {
             char ch = k.character;
             if (shift_ && ch >= 'a' && ch <= 'z') ch = (char)(ch - 32);
-            input_.push_back(ch);
+            input_.push_back(ch);previewDirty_=true;previewOffset_=0;
         }
         // SHIFT is a persistent toggle: the user decides when to disable it.
         break;
@@ -219,7 +244,12 @@ void SearchKeyboard::activate(int index, uint64_t now) {
     case Action::Numbers: numbers_ = true; more_ = false; rebuild(); break;
     case Action::Letters: numbers_ = false; more_ = false; rebuild(); break;
     case Action::More: more_ = !more_; rebuild(); break;
-    case Action::Space: if (utf8Chars(input_) < maxCharacters_) input_.push_back(' '); break;
+    case Action::Space:
+    case Action::Newline:
+        if ((k.action!=Action::Newline||multiline_)&&utf8Chars(input_)<maxCharacters_){
+            input_.push_back(k.action==Action::Newline?'\n':' ');previewDirty_=true;previewOffset_=0;
+        }
+        break;
     case Action::Backspace: eraseOne(); nextEraseUs_ = now + 420000ULL; break;
     case Action::Confirm: finish(true, now); break;
     case Action::Cancel: finish(false, now); break;
@@ -255,13 +285,16 @@ void SearchKeyboard::update() {
     SceTouchData touch{};
     const bool down = sceTouchPeek(SCE_TOUCH_PORT_FRONT, &touch, 1) > 0 &&
                       touch.reportNum > 0;
-    int touchKey = -1;
+    int touchKey = -1, touchY = 0;
+    bool overPreview=false;
     if (down) {
         // Keys are stored at their final positions. Account for panel animation.
         float vis = smooth((float)(now - openedAtUs_) / kAnimationUs);
         const int offset = (int)((1.f - vis) * 510.f);
-        touchKey = hitTest(touch.report[0].x * kScreenW / 1920,
-                           touch.report[0].y * kScreenH / 1088 - offset);
+        const int touchX=touch.report[0].x*kScreenW/1920;
+        touchY=touch.report[0].y*kScreenH/1088-offset;
+        touchKey=hitTest(touchX,touchY);
+        overPreview=touchX>=kRowX&&touchX<kPanelX+kPanelW-kInnerMargin&&touchY>=kInputY&&touchY<kInputY+kInputH;
     }
     if (now - openedAtUs_ < 160000ULL) {
         touchWasDown_ = down;
@@ -273,7 +306,14 @@ void SearchKeyboard::update() {
         touchBackspace_ = (keys_[touchKey].action == Action::Backspace) ? touchKey : -1;
         activate(touchKey, now);
     }
-    if (!down) touchBackspace_ = -1;
+    if(down&&!touchWasDown_&&overPreview){
+        lastInputSource_=InputSource::Touch;
+        touchPreview_=previewFocused_=true;touchPreviewY_=touchY;
+    }else if(down&&touchPreview_){
+        const int delta=(touchY-touchPreviewY_)/20;
+        if(delta){previewOffset_=std::clamp(previewOffset_+delta,0,previewLimit_);touchPreviewY_+=delta*20;}
+    }
+    if (!down) {touchBackspace_ = -1;touchPreview_=false;}
     touchWasDown_ = down;
     if (closing_) return;
 
@@ -310,7 +350,10 @@ void SearchKeyboard::update() {
     if (pressed & SCE_CTRL_LTRIGGER) { shift_ = !shift_; }
     if (pressed & SCE_CTRL_CIRCLE) { finish(false, now); return; }
     if (pressed & SCE_CTRL_START) { finish(true, now); return; }
-    if (pressed & SCE_CTRL_CROSS) activate(focused_, now);
+    if (pressed & SCE_CTRL_CROSS) {
+        if(previewFocused_){previewFocused_=false;previewOffset_=0;}
+        else activate(focused_, now);
+    }
     if (closing_) return;
     if (pressed & SCE_CTRL_SQUARE) {
         eraseOne();
@@ -334,7 +377,13 @@ bool SearchKeyboard::takeResult(std::string& text, bool& accepted) {
     if (!ready_) return false;
     ready_ = false;
     accepted = accepted_;
-    text = input_;
+    if(confidential_){
+        if(accepted)text=input_;else text.clear();
+        volatile char* memory=input_.data();
+        for(size_t i=0;i<input_.size();++i)memory[i]=0;
+        input_.clear();
+        confidential_=false;
+    }else text = input_;
     return true;
 }
 
@@ -363,37 +412,49 @@ void SearchKeyboard::drawOverlay(const UiFont* font, const KeyboardPalette& colo
 
     const int inputX = kPanelX + 22;
     const int inputW = kPanelW - 44;
-    const int inputY = panelY + 48;
-    if (skin::ready()) {
-        skin::surface(skin::ui_atlas::ui_input,inputX,inputY,inputW,59,colors.surface2);
-        skin::focus(inputX,inputY,inputW,59,colors.accent);
-    } else {
-        vita2d_draw_rectangle(inputX,inputY,inputW,59,colors.border);
-        vita2d_draw_rectangle(inputX+2,inputY+2,inputW-4,55,colors.surface2);
+    const int inputY=kInputY+offset;
+    if(skin::ready()){
+        skin::surface(skin::ui_atlas::ui_input,inputX,inputY,inputW,kInputH,colors.surface2);
+        skin::focus(inputX,inputY,inputW,kInputH,previewFocused_?colors.accent:colors.border);
+    }else{
+        vita2d_draw_rectangle(inputX,inputY,inputW,kInputH,previewFocused_?colors.accent:colors.border);
+        vita2d_draw_rectangle(inputX+2,inputY+2,inputW-4,kInputH-4,colors.surface2);
     }
-    // Cap the measured preview even when composing a long feedback paragraph.
-    const size_t tailStart=input_.size()>120?input_.size()-120:0;
-    std::string visible=input_.substr(tailStart);
-    while (!visible.empty() && ((unsigned char)visible[0]&0xC0)==0x80)
-        visible.erase(visible.begin());
-    while (!visible.empty() && uiTextWidth(font, 1.10f, visible.c_str()) > inputW - 55) {
-        visible.erase(visible.begin());
-        while (!visible.empty() && ((unsigned char)visible[0]&0xC0)==0x80)
-            visible.erase(visible.begin());
+    // Measure only on edits (or font scale changes); confidential fields cache
+    // only asterisks and never make an extra copy of the user-entered secret.
+    constexpr float inputScale=.92f;
+    const int fontScale=getUiFontScalePercent();
+    if(previewDirty_||previewScale_!=fontScale){
+        auto measure=[&](const std::string& line){return uiTextWidth(font,inputScale,line.c_str());};
+        if(confidential_)previewLines_=community_cards::wrap(std::string(utf8Chars(input_),'*'),inputW-45,measure);
+        else previewLines_=community_cards::wrap(input_,inputW-45,measure);
+        previewLimit_=std::max(0,static_cast<int>(previewLines_.size())-kPreviewRows);
+        previewOffset_=std::clamp(previewOffset_,0,previewLimit_);
+        previewScale_=fontScale;previewDirty_=false;
     }
-    const bool placeholder=visible.empty();
-    if(placeholder)visible=::psvitaalive::L("KEYBOARD_PLACEHOLDER");
-    const unsigned ink=placeholder?colors.dim:colors.text;
-    // User-entered text is literal: X/O are characters, never controller sprites.
+    const int first=previewLimit_-previewOffset_;
     vita2d_enable_clipping();
-    vita2d_set_clip_rectangle(inputX+12,inputY+4,inputX+inputW-12,inputY+55);
-    uiDrawText(font,inputX+15,inputY+39,ink,1.10f,visible.c_str());
-    vita2d_disable_clipping();
-    if(!closing_&&((now/500000ULL)&1)==0){
-        const int cursorX=inputX+15+(placeholder?0:uiTextWidth(font,1.10f,visible.c_str()));
-        vita2d_draw_rectangle(cursorX,inputY+14,2,31,colors.accent);
+    vita2d_set_clip_rectangle(inputX+10,inputY+2,inputX+inputW-14,inputY+kInputH-4);
+    for(int i=0;i<kPreviewRows&&first+i<static_cast<int>(previewLines_.size());++i){
+        const bool placeholder=input_.empty()&&i==0;
+        const auto& line=previewLines_[first+i];
+        const int baseline=inputY+27+kPitch*i;
+        uiDrawText(font,inputX+15,baseline,placeholder?colors.dim:colors.text,inputScale,
+            placeholder?::psvitaalive::L("KEYBOARD_PLACEHOLDER"):line.c_str());
+        if(!closing_&&!previewFocused_&&first+i+1==static_cast<int>(previewLines_.size())&&((now/500000ULL)&1)==0){
+            const int x=inputX+15+(placeholder?0:uiTextWidth(font,inputScale,line.c_str()));
+            vita2d_draw_rectangle(x,baseline-19,2,22,colors.accent);
+        }
     }
-    const int progressY=panelY+132;
+    vita2d_disable_clipping();
+    if(previewLimit_>0){
+        constexpr int track=kInputH-14;
+        const int thumb=std::max(12,track*kPreviewRows/static_cast<int>(previewLines_.size()));
+        const int x=inputX+inputW-9;
+        vita2d_draw_rectangle(x,inputY+7,3,track,colors.border);
+        vita2d_draw_rectangle(x,inputY+7+(track-thumb)*first/previewLimit_,3,thumb,colors.accent);
+    }
+    const int progressY=kInputY+kInputH+24+offset;
     char counter[36];
     sceClibSnprintf(counter,sizeof(counter),"%u/%u",(unsigned)utf8Chars(input_),(unsigned)maxCharacters_);
     const int countW=uiTextWidth(font,.85f,counter);
@@ -403,7 +464,7 @@ void SearchKeyboard::drawOverlay(const UiFont* font, const KeyboardPalette& colo
     for (int i = 0; i < (int)keys_.size(); ++i) {
         const Key& k = keys_[i];
         const int y = k.y + offset;
-        const bool focused = focused_ == i;
+        const bool focused = !previewFocused_&&focused_ == i;
         const bool special = k.action != Action::Character;
         const bool affirmative = k.action == Action::Confirm;
         const bool toggled=(k.action==Action::Shift&&shift_)||(k.action==Action::More&&more_);
@@ -462,7 +523,7 @@ void SearchKeyboard::drawOverlay(const UiFont* font, const KeyboardPalette& colo
             vita2d_draw_rectangle(k.x + 9, y + k.height - 7, k.width - 18, 3,
                                   colors.accent);
     }
-    skin::hint(font,kPanelX+16,panelY+463,kPanelW-32,colors.text,.85f,::psvitaalive::L("KEYBOARD_TOUCH_HINT"),true,23);
+    skin::hint(font,kPanelX+16,panelY+495,kPanelW-32,colors.text,.85f,::psvitaalive::L("KEYBOARD_PREVIEW_HINT"),true,23);
 }
 
 } // namespace psvitaalive::ui

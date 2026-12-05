@@ -13,7 +13,7 @@
   ],
   "v": "1.15",
   "vd": "2021-05-22",
-  "req": "- Game Data Files: PC",
+  "req": "- Install the Game Files before launching; extract the ZIP to ux0:data/ (folder: rocksndiamonds).",
   "sz": 2814410,
   "st": "Legacy",
   "ic": "https://archive.org/download/psvitaalive-rocksndiamonds/icon0.png",
@@ -30,6 +30,16 @@
       "n": "VPK",
       "u": "https://archive.org/download/psvitaalive-rocksndiamonds/rocksndiamonds_vita_1.12.vpk",
       "rec": true
+    },
+    {
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/psvitaalive-rocksndiamonds/Game%20Files%20for%20PSVA.zip",
+      "sz": 2155017,
+      "xp": "ux0:data/",
+      "ips": [
+        "rocksndiamonds"
+      ]
     },
     {
       "t": "Official Website",

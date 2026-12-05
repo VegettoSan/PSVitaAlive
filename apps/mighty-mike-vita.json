@@ -13,7 +13,7 @@
   ],
   "v": "v.1.0",
   "vd": "2025-02-01",
-  "req": "- libshacccg.suprx",
+  "req": "- libshacccg.suprx\n- Install the Game Files into ux0:data/MightyMike/Data/ before launching.",
   "sz": 1564753,
   "st": "Legacy",
   "ic": "https://archive.org/download/psvitaalive-mighty-mike-vita/icon0.png",
@@ -30,6 +30,16 @@
       "n": "VPK",
       "u": "https://archive.org/download/psvitaalive-mighty-mike-vita/mighty-mike-vita.vpk",
       "rec": true
+    },
+    {
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/psvitaalive-mighty-mike-vita/Game%20Files%20for%20PSVA.zip",
+      "sz": 14651352,
+      "xp": "ux0:data/",
+      "ips": [
+        "MightyMike"
+      ]
     },
     {
       "t": "Official Website",

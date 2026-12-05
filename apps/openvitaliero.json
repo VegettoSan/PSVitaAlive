@@ -29,6 +29,16 @@
       "rec": true
     },
     {
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/psvitaalive-openvitaliero/Game%20Files%20for%20PSVA.zip",
+      "sz": 634957,
+      "xp": "ux0:data/",
+      "ips": [
+        "openliero/TC/openliero"
+      ]
+    },
+    {
       "t": "Official Website",
       "n": "Release Page",
       "u": "https://github.com/Ak1M1223/vitaliero/releases"

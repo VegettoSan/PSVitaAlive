@@ -1,0 +1,214 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import {readFileSync} from "node:fs";
+import {DatabaseSync} from "node:sqlite";
+import {Script} from "node:vm";
+import {buildAccounts,ORIGIN,PREFIX} from "../production/accounts-worker.mjs";
+import {script} from "../production/accounts-panel.mjs";
+
+const pepper="c".repeat(64),file=path=>readFileSync(new URL(path,import.meta.url),"utf8");
+const cfg=JSON.parse(file("../production/wrangler.accounts.json.example"));
+function fixture(){
+ const sqlite=new DatabaseSync(":memory:");
+ sqlite.exec("PRAGMA foreign_keys=ON");
+ for(const f of ["../migrations/0001_initial.sql","../migrations/0002_comment_replies.sql","../production/accounts-schema.sql"])sqlite.exec(file(f));
+ sqlite.exec(`INSERT INTO apps(id,title_id,active,catalog_revision) VALUES('first-app','FIRSTAPP1',1,'unit-test'),
+  ('second-app','SECNDAPP2',1,'unit-test'),('inactive-app','INACTAPP3',0,'unit-test');
+  INSERT INTO app_stats(app_id) SELECT id FROM apps;`);
+ let readCount=0;
+ const db={prepare(text){return {bind(...args){return {async all(){
+  readCount++; return {success:true,results:sqlite.prepare(text).all(...args)};
+ }}}}},async batch(items){
+  sqlite.exec("BEGIN");
+  try{const data=[];for(const i of items)data.push(await i.all());sqlite.exec("COMMIT");return data;}
+  catch(error){sqlite.exec("ROLLBACK");throw error;}
+ }};
+ const lib={
+  async generateRegistrationOptions(o){
+   assert.equal(o.rpID,"accounts.vegettosandev.com");assert.equal(o.authenticatorSelection.userVerification,"required");
+   return {challenge:crypto.randomUUID(),user:{id:Buffer.from(o.userID).toString("base64url")}};
+  },
+  async verifyRegistrationResponse(o){
+   assert.equal(o.expectedOrigin,ORIGIN);assert.equal(o.expectedRPID,"accounts.vegettosandev.com");
+   assert.equal(o.requireUserVerification,true);
+   return {verified:o.response.challenge===o.expectedChallenge,registrationInfo:{credential:{id:o.response.id,publicKey:new Uint8Array([1,2,3]),counter:0}}};
+  }
+ };
+ const app=buildAccounts({passkeyLibrary:lib});
+ const env={...cfg.vars,ACCOUNTS_ENABLED:"true",ACCOUNTS_PASSKEY_PEPPER:pepper,ACCOUNTS_DB:db};
+ const req=(path,init={},config=env,origin=ORIGIN)=>app.fetch(new Request(origin+path,init),config);
+ const call=(path,method,body,headers={},config=env)=>req(PREFIX+path,{method,headers:{
+   ...headers,...(body===undefined?{}:{"Content-Type":"application/json"})},body:body===undefined?undefined:JSON.stringify(body)},config);
+ const browser=(path,method,body,cookie="",config=env)=>call(path,method,body,{Origin:ORIGIN,...(cookie?{Cookie:cookie}:{})},config);
+ const short=response=>response.headers.getSetCookie()[0].split(";")[0];
+ async function register(id="credential123"){
+  const config={...env,ACCOUNTS_ENROLLMENT_OPEN:"true"};
+  const start=await browser("passkeys/register/options","POST",{nickname:"Fixture"},"",config);
+  assert.equal(start.status,200);
+  const {options}=await start.json();
+  const finish=await browser("passkeys/register/verify","POST",{response:{id,challenge:options.challenge},label:"Test phone"},short(start),config);
+  assert.equal(finish.status,201);assert.equal((await finish.json()).recovery_codes.length,6);assert.match(short(finish),/^__Host-psva_session=/);
+  return short(finish);
+ }
+ async function link(cookie){
+  const start=await call("device/start","POST");assert.equal(start.status,201);
+  const pair=await start.json();assert.equal(pair.verification_uri,"/account/");
+  assert.equal((await browser("device/approve","POST",{user_code:pair.user_code},cookie)).status,200);
+  const exchange=await call("device/exchange","POST",{device_code:pair.device_code});assert.equal(exchange.status,201);
+  return await exchange.json();
+ }
+ return {sqlite,req,env,call,browser,short,register,link,readCount:()=>readCount};
+}
+
+test("production config and origin fail closed before querying D1; there are no trial routes",async()=>{
+ const t=fixture();
+ try{
+  assert.deepEqual(cfg.vars,{ACCOUNTS_ENABLED:"false",ACCOUNTS_ENROLLMENT_OPEN:"false",ACCOUNTS_WRITES_OPEN:"false",ACCOUNTS_DOWNLOADS_ENABLED:"false"});
+  assert.equal(cfg.workers_dev,false);assert.equal(cfg.preview_urls,false);
+  for(const [config,host] of [[cfg.vars,ORIGIN],[{...t.env,DB:{}},ORIGIN],[{...t.env,BETA_DB:{}},ORIGIN],[t.env,"https://other.example"]]){
+   assert.equal((await t.req(PREFIX+"health",{},config,host)).status,404);
+  }
+  for(const path of ["/v1/beta/health","/v1/beta/download-trial","/v1/accounts/download-trial","/v1/accounts/internal/review-pilot","/beta/"]){
+   assert.equal((await t.req(path)).status,404);
+  }
+  assert.equal(t.readCount(),0);
+  assert.equal((await t.req(PREFIX+"health")).status,200);
+  const tables=t.sqlite.prepare("SELECT name FROM sqlite_master WHERE type='table'").all().map(x=>x.name);
+  for(const table of ["beta_scope","beta_oauth_challenges","beta_download_trial","download_events"]){
+   // 0001's dormant download_events may exist; no trigger, writer or fixtures there.
+   if(table==="download_events"){assert.equal(t.sqlite.prepare("SELECT count(*) AS n FROM download_events").get().n,0);continue;}
+   assert.ok(!tables.includes(table));
+  }
+  const page=await t.req("/account/?title_id=FIRSTAPP1");
+  assert.equal(page.status,200);assert.match(await page.text(),/id="enroll" hidden/);
+  assert.equal((await t.req("/account/?next=https://other.example")).status,404);
+  new Script(script);
+ }finally{t.sqlite.close();}
+});
+
+test("new enrollment needs explicit opt-in both before and after the passkey challenge",async()=>{
+ const t=fixture();
+ try{
+  assert.equal((await t.browser("passkeys/register/options","POST",{nickname:"Fixture"})).status,403);
+  let start=await t.browser("passkeys/register/options","POST",{nickname:"Fixture"},"",{...t.env,ACCOUNTS_ENROLLMENT_OPEN:"true"});
+  assert.equal(start.status,200);const {options}=await start.json();
+  assert.equal((await t.browser("passkeys/register/verify","POST",{response:{id:"credential123",challenge:options.challenge},label:"Phone"},t.short(start))).status,401);
+  assert.equal(t.sqlite.prepare("SELECT count(*) AS n FROM users").get().n,0);
+  const cookie=await t.register();
+  assert.ok(await t.link(cookie));
+ }finally{t.sqlite.close();}
+});
+
+test("active app reads and precise comment and rating writes stay scoped to Accounts",async()=>{
+ const t=fixture();
+ try{
+  const cookie=await t.register(),link=await t.link(cookie),auth={Authorization:"Bearer "+link.session_token};
+  const open={...t.env,ACCOUNTS_WRITES_OPEN:"true"};
+  const payload={body:"Test comment",parent_id:null,request_id:crypto.randomUUID()};
+  assert.equal((await t.call("apps/first-app/comments","POST",payload,auth)).status,503);
+  assert.equal((await t.call("apps/first-app/comments","POST",payload,auth,open)).status,201);
+  assert.equal((await t.call("apps/inactive-app/rating","PUT",{score:3.5},auth,open)).status,404);
+  assert.equal((await t.call("apps/first-app/rating","PUT",{score:3.5},auth,open)).status,200);
+  assert.equal((await t.call("apps/second-app/rating","PUT",{score:5},auth,open)).status,200);
+  const s=await (await t.call("apps/first-app/stats","GET",undefined,auth)).json();
+  assert.deepEqual([s.my_rating,s.average_rating,s.ratings_count,s.comments_count],[3.5,3.5,1,1]);
+  const remote=await t.call("apps/first-app/stats","GET",undefined,{Origin:"https://vegettosan.github.io"});
+  assert.equal(remote.status,200);assert.equal(remote.headers.get("Access-Control-Allow-Origin"),"https://vegettosan.github.io");
+  assert.equal(remote.headers.get("Access-Control-Allow-Credentials"),null);assert.equal(Object.hasOwn(await remote.json(),"my_rating"),false);
+  const ready=await t.call("apps/first-app/stats","GET",undefined,{Cookie:"other_cookie=1"});
+  assert.equal(ready.status,200);
+  assert.equal(Object.hasOwn(await ready.json(),"my_rating"),false);
+  assert.equal((await t.call("apps/first-app/stats","GET",undefined,{Authorization:"Bearer "+"a".repeat(64)})).status,401);
+  assert.equal((await t.call("apps/first-app/stats","GET",undefined,{Origin:"https://vegettosan.github.io",...auth})).status,404);
+  const comments=await (await t.call("apps/first-app/comments","GET",undefined)).json();
+  assert.equal(comments.items[0].author_rating,3.5);
+  const second=await (await t.call("apps/second-app/stats","GET",undefined)).json();
+  assert.deepEqual([second.average_rating,second.comments_count],[5,0]);
+ }finally{t.sqlite.close();}
+});
+
+test("Vita can answer a stable Accounts comment and read the reply",async()=>{
+ const t=fixture();
+ try{
+  const cookie=await t.register(), link=await t.link(cookie);
+  const auth={Authorization:"Bearer "+link.session_token};
+  const open={...t.env,ACCOUNTS_WRITES_OPEN:"true"};
+  const path="apps/first-app/comments";
+  const post=(route,body,parent_id)=>t.call(route,"POST",{body,parent_id,request_id:crypto.randomUUID()},auth,open);
+  const root=await post(path,"Synthetic production root",null);
+  assert.equal(root.status,201);
+  const {id}=await root.json();
+  assert.match(id,/^comment-[a-f0-9]{64}$/);
+  assert.equal((await post("apps/second-app/comments","Wrong application",id)).status,409);
+  const reply=await post(path,"Synthetic production reply",id);
+  assert.equal(reply.status,201);
+  const child=await reply.json();
+  assert.equal((await post(path,"Nested reply is not supported",child.id)).status,409);
+  const read=await t.call("comments/"+id+"/replies","GET",undefined);
+  assert.equal(read.status,200);
+  const page=await read.json();
+  assert.equal(page.items.length,1);
+  assert.equal(page.items[0].body,"Synthetic production reply");
+ }finally{t.sqlite.close();}
+});
+
+test("catalog rankings are complete, sparse, public and use exact half-star averages",async()=>{
+ const t=fixture();
+ try{
+  const cookie=await t.register(),link=await t.link(cookie),auth={Authorization:"Bearer "+link.session_token};
+  const open={...t.env,ACCOUNTS_WRITES_OPEN:"true",ACCOUNTS_DOWNLOADS_ENABLED:"true"};
+  assert.equal((await t.call("catalog-rankings","GET",undefined,auth)).status,404);
+  assert.equal((await t.call("catalog-rankings","GET",undefined,{Origin:"https://other.example"})).status,404);
+  assert.equal(await (await t.call("catalog-rankings","GET")).text(),"PSVA-RANKINGS-1\n");
+  assert.equal((await t.call("apps/first-app/rating","PUT",{score:3.5},auth,open)).status,200);
+  assert.equal((await t.call("apps/second-app/download-events","POST",{event_id:crypto.randomUUID()},auth,open)).status,201);
+  const ranked=await t.call("catalog-rankings","GET",undefined,{Origin:"https://vegettosan.github.io"});
+  assert.equal(ranked.status,200);
+  assert.equal(ranked.headers.get("Access-Control-Allow-Origin"),"https://vegettosan.github.io");
+  assert.equal(await ranked.text(),"PSVA-RANKINGS-1\nfirst-app\t350\t1\t0\nsecond-app\t0\t0\t1\n");
+ }finally{t.sqlite.close();}
+});
+
+test("completed native downloads use their own gate, scope, budget, and idempotency",async()=>{
+ const t=fixture();
+ try{
+  const cookie=await t.register(),link=await t.link(cookie),auth={Authorization:"Bearer "+link.session_token};
+  const open={...t.env,ACCOUNTS_DOWNLOADS_ENABLED:"true"},data={event_id:crypto.randomUUID()};
+  const route=app=>"apps/"+app+"/download-events";
+  assert.equal((await t.call(route("first-app"),"POST",data,auth)).status,503);
+  assert.equal((await t.browser(route("first-app"),"POST",data,cookie,open)).status,401);
+  assert.equal((await t.call(route("inactive-app"),"POST",data,auth,open)).status,404);
+  assert.equal((await t.call(route("first-app"),"POST",{event_id:"invalid"},auth,open)).status,400);
+  const first=await t.call(route("first-app"),"POST",data,auth,open);
+  assert.equal(first.status,201);assert.deepEqual(await first.json(),{downloads_completed:1});
+  const conflict=await t.call(route("second-app"),"POST",data,auth,open);assert.equal(conflict.status,409);
+  t.sqlite.exec("UPDATE accounts_download_budget SET spent=2000 WHERE bucket='total'");
+  const retry=await t.call(route("first-app"),"POST",data,auth,open);
+  assert.equal(retry.status,200);assert.deepEqual(await retry.json(),{downloads_completed:1});
+  assert.equal((await t.call(route("first-app"),"POST",{event_id:crypto.randomUUID()},auth,open)).status,429);
+  assert.equal((await (await t.call("apps/first-app/stats","GET",undefined)).json()).downloads_completed,1);
+  assert.equal((await (await t.call("apps/second-app/stats","GET",undefined)).json()).downloads_completed,0);
+  assert.equal((await t.call("auth/logout","POST",undefined,auth)).status,200);
+  assert.equal((await t.call(route("first-app"),"POST",data,auth,open)).status,401);
+ }finally{t.sqlite.close();}
+});
+
+test("targeted web composer uses the canonical app only and respects the write gate",async()=>{
+ const t=fixture();
+ try{
+  const path="/account/?title_id=FIRSTAPP1&app_id=first-app";
+  assert.match(await (await t.req(path)).text(),/data-compose="off"/);
+  const cfg={...t.env,ACCOUNTS_WRITES_OPEN:"true"};
+  assert.match(await (await t.req(path,{},cfg)).text(),/data-compose="on"/);
+  assert.equal((await t.req(path+"&app_id=second-app",{},cfg)).status,404);
+  const cookie=await t.register();
+  const d={body:"From the official web portal",parent_id:null,request_id:crypto.randomUUID()};
+  assert.equal((await t.browser("apps/first-app/comments","POST",d,cookie,cfg)).status,201);
+  assert.equal((await t.browser("apps/first-app/rating","PUT",{score:3.5},cookie,cfg)).status,200);
+  assert.equal((await (await t.call("apps/first-app/stats","GET",undefined)).json()).average_rating,3.5);
+  const page=await (await t.call("apps/first-app/comments","GET",undefined)).json();
+  assert.equal(page.items[0].body,d.body);
+  assert.equal((await t.call("apps/first-app/comments","POST",d,
+   {Origin:"https://vegettosan.github.io",Cookie:cookie},cfg)).status,401);
+ }finally{t.sqlite.close();}
+});

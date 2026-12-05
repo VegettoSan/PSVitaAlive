@@ -1,0 +1,51 @@
+{
+  "id": "pes-2012-ios-vita",
+  "tid": "PES201201",
+  "n": "PES 2012",
+  "d": "iOS to PSVita Port of PES 2012",
+  "ld": "Work-in-progress port of the iOS version of PES 2012 (v1.0.2) to the PS Vita, using a custom Mach-O loader and Objective-C runtime. Not playable yet: it has not been run on hardware.",
+  "aids": [
+    "metalsyntax"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- You need your own legally obtained IPA. No game files are included in this repository.\n- libshacccg.suprx (https://github.com/Rinnegatamante/ShaRKBR33D/releases/latest) installed in ur0:data/ (extract it with ShaRKBR33D).\n- A legally obtained, decrypted copy of PES 2012 v1.0.2 for iOS (PES2012_v1.0.2_os30.ipa, cryptid 0). No game files are included in this repository.\n- This software does NOT contain original game code, binaries, copyrighted graphics, or game assets. The authors do not promote or condone piracy in any way. To play, you must provide your own legally obtained, decrypted copy of the iOS .ipa.\n- Game files are never distributed. You always need your own legally obtained copy of the game.",
+  "st": "Archive",
+  "v": "0.2.0-preview",
+  "vd": "2026-12-03",
+  "sz": 1831107,
+  "ic": "https://archive.org/download/psvitaalive-pes-2012-ios-vita/icon0.png",
+  "ss": [
+    "https://archive.org/download/psvitaalive-pes-2012-ios-vita/shot_01.png",
+    "https://archive.org/download/psvitaalive-pes-2012-ios-vita/shot_02.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1456088080",
+  "su": "https://github.com/MetalSyntax/PES-2012-iOS-vita",
+  "rp": "https://github.com/MetalSyntax/PES-2012-iOS-vita/releases/tag/v0.2.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/MetalSyntax/PES-2012-iOS-vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/psvitaalive-pes-2012-ios-vita/pes-2012-ios-vita%20v0.2.0-preview.vpk",
+      "rec": true
+    },
+    {
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/psvitaalive-pes-2012-ios-vita/09%20-%20PES-2012%201.0.2%20-%20Game%20Files%20for%20PSVA.zip",
+      "sz": 391954087,
+      "xp": "ux0:data/",
+      "ips": [
+        "pes2012ios"
+      ]
+    }
+  ]
+}

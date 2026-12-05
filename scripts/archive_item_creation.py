@@ -160,7 +160,7 @@ def vpk_name_family(name):
     return re.sub(r"[-_. ]+v?\d+(?:[._-]\d+)*$", "", name[:-4].casefold())
 
 
-def catalog_search_exclusions(root, app):
+def catalog_search_exclusions(root, app, *, verify_other_vpks=None):
     """Recognize search hits already assigned to a different canonical VPK.
 
     A title substring or an uploader match alone is not identity. Require an
@@ -214,9 +214,16 @@ def catalog_search_exclusions(root, app):
             return False
         vpks = [f["name"] for f in files if isinstance(f, dict)
                 and isinstance(f.get("name"), str) and f["name"].casefold().endswith(".vpk")]
-        if name not in vpks or any(v.casefold() == target_file or target_tid in v.casefold() for v in vpks):
+        if name not in vpks or any(target_tid in v.casefold() for v in vpks):
             return False
-        return all(vpk_name_family(v) == vpk_name_family(name) for v in vpks)
+        if all(v.casefold() != target_file and vpk_name_family(v) == vpk_name_family(name) for v in vpks):
+            return True
+        # Older and newer builds can have different filenames. Treat the
+        # candidate as unrelated only after checking every embedded Title ID.
+        if verify_other_vpks is None:
+            return False
+        entries = [f for f in files if isinstance(f, dict) and f.get("name") in vpks]
+        return verify_other_vpks(identifier, entries, other_tid)
 
     return unrelated
 

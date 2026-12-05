@@ -13,7 +13,7 @@
   ],
   "v": "v.1.0",
   "vd": "2022-08-17",
-  "req": "- libshacccg.suprx",
+  "req": "- libshacccg.suprx\n- Install the Game Files before launching; extract the ZIP to ux0:data/ (folder: Nanosaur).",
   "sz": 1698368,
   "st": "Legacy",
   "ic": "https://archive.org/download/psvitaalive-nanosaur-vita/icon0.png",
@@ -30,6 +30,16 @@
       "n": "VPK",
       "u": "https://archive.org/download/psvitaalive-nanosaur-vita/nanosaur-vita.vpk",
       "rec": true
+    },
+    {
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/psvitaalive-nanosaur-vita/Game%20Files%20for%20PSVA.zip",
+      "sz": 18902979,
+      "xp": "ux0:data/",
+      "ips": [
+        "Nanosaur"
+      ]
     },
     {
       "t": "Official Website",

@@ -13,7 +13,7 @@
   ],
   "v": "v.0.8",
   "vd": "2023-10-08",
-  "req": "- libshacccg.suprx",
+  "req": "- libshacccg.suprx\n- Install Game Files (Fantasycore and the Empyrean Campaign) before launching.",
   "sz": 3515158,
   "st": "Legacy",
   "ic": "https://archive.org/download/psvitaalive-flare-rpg/icon0.png",
@@ -30,6 +30,16 @@
       "n": "VPK",
       "u": "https://archive.org/download/psvitaalive-flare-rpg/flare-rpg.vpk",
       "rec": true
+    },
+    {
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/psvitaalive-flare-rpg/Game%20Files%20for%20PSVA.zip",
+      "sz": 148543110,
+      "xp": "ux0:data/",
+      "ips": [
+        "flare"
+      ]
     },
     {
       "t": "Repository",

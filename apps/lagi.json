@@ -1,0 +1,40 @@
+{
+  "id": "lagi",
+  "tid": "LAGI00001",
+  "n": "Lagi 0.040-alpha",
+  "d": "A native PlayStation Vita runtime for Panzer Dragoon Saga, adapting reconstructed Azel game logic and Saturn rendering systems to VitaSDK and native SceGxm.",
+  "ld": "Lagi runs reconstructed Panzer Dragoon Saga game logic directly on the Vita's ARM CPU. It translates the original game's Saturn display and platform behavior into Vita services, with **Neptune** handling native SceGxm rendering. This is not a Saturn emulator and does not use VitaGL.",
+  "aids": [
+    "noradninja"
+  ],
+  "cid": "games",
+  "sids": [
+    "other"
+  ],
+  "req": "- Original Panzer Dragoon Saga game data in BIN/CUE format, stored as follows:\n- ux0:/data/Lagi/Disc 1/.bin\n- ux0:/data/Lagi/Disc 1/.cue\n- Lagi does not include or distribute copyrighted Panzer Dragoon Saga game data.\n- This remains an early native-runtime project rather than a complete replacement for the original game. The significance of 0.3.0 is that rendering, movie playback, game-driven front-end flow, and now substantial portions of the original audio pipeline are all executing natively on Vita hardware.\n- Panzer Dragoon Saga and its assets belong to Sega and their respective rights holders. Lagi is an independent community project; users must supply game files they are entitled to use.",
+  "st": "Archive",
+  "v": "0.3.0alpha",
+  "vd": "2026-10-07",
+  "sz": 1243075,
+  "ic": "https://archive.org/download/psvitaalive-lagi/icon0.png",
+  "ss": [
+    "https://archive.org/download/psvitaalive-lagi/shot_01.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1393049637",
+  "su": "https://github.com/noradninja/Lagi",
+  "rp": "https://github.com/noradninja/Lagi/releases/tag/v0.3.0alpha",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/noradninja/Lagi"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/psvitaalive-lagi/lagi%20v0.3.0alpha.vpk",
+      "rec": true
+    }
+  ]
+}

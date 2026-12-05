@@ -24,12 +24,12 @@ public:
     }
     void catalog() { zone = FocusZone::Catalog; index = 0; }
 
-    // Header indices are stable: search, clear search (conditional), filters.
-    static constexpr bool headerAvailable(int i, bool clear, bool filters) {
-        return i == 0 || (i == 1 && clear) || (i == 2 && filters);
+    // Stable header slots: search, clear, filters, account (last three conditional).
+    static constexpr bool headerAvailable(int i, bool clear, bool filters, bool account=false) {
+        return i == 0 || (i == 1 && clear) || (i == 2 && filters) || (i == 3 && account);
     }
-    void normalize(bool clear, bool filters, int tabs, bool updates=false) {
-        if (zone == FocusZone::Header && !headerAvailable(index, clear, filters))
+    void normalize(bool clear, bool filters, int tabs, bool updates=false, bool account=false) {
+        if (zone == FocusZone::Header && !headerAvailable(index, clear, filters, account))
             index = 0;
         if (zone == FocusZone::Tabs && (index < 0 || index >= tabs))
             index = 0;
@@ -49,15 +49,15 @@ public:
     }
 
     // Only called for chrome; the catalog's existing movement stays intact.
-    void move(FocusDirection d, bool clear, bool filters, int activeTab, int tabs, bool updates=false) {
-        normalize(clear, filters, tabs, updates);
+    void move(FocusDirection d, bool clear, bool filters, int activeTab, int tabs, bool updates=false, bool account=false) {
+        normalize(clear, filters, tabs, updates, account);
         switch (zone) {
         case FocusZone::Header:
             if (d == FocusDirection::Down) tab(activeTab);
             else if (d == FocusDirection::Left || d == FocusDirection::Right) {
                 const int step = d == FocusDirection::Left ? -1 : 1;
-                for (int next = index + step; next >= 0 && next <= 2; next += step)
-                    if (headerAvailable(next, clear, filters)) { index = next; break; }
+                for (int next = index + step; next >= 0 && next <= 3; next += step)
+                    if (headerAvailable(next, clear, filters, account)) { index = next; break; }
             }
             break;
         case FocusZone::Tabs:

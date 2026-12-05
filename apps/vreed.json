@@ -1,0 +1,40 @@
+{
+  "id": "vreed",
+  "tid": "VITARD001",
+  "n": "Vreed",
+  "d": "Ultimate vita booker reader",
+  "ld": "A native EPUB and PDF reader for homebrew-enabled **PS Vita** systems. Browse a bookshelf, read on warm paper or a true-black OLED theme, and keep your place with a bookmark ribbon.",
+  "aids": [
+    "ocelot-oss"
+  ],
+  "cid": "utilities",
+  "sids": [
+    "other"
+  ],
+  "req": "- Install Vreed.vpk with VitaShell, then launch once to create ux0:/data/VitaReader/books/. Put EPUB/PDF files there and press Triangle in the library to refresh. Updates preserve the existing title ID and data directory.\n- Bookmark screenshot is disabled by default (Français: Capture sur signet). Enable it in reading settings to save a PNG when placing a bookmark. Captures go into ux0:/data/Vreed/screenshots/, created automatically: 960×544 in landscape, or upright 544×960 in portrait. Existing captures are retained when a bookmark is removed. A screenshot failure does not discard a successfully saved bookmark.",
+  "st": "Archive",
+  "v": "0.10.0-beta.1",
+  "vd": "2026-10-16",
+  "sz": 32591640,
+  "ic": "https://archive.org/download/psvitaalive-vreed/icon0.png",
+  "ss": [
+    "https://archive.org/download/psvitaalive-vreed/shot_01.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1407085904",
+  "su": "https://github.com/ocelot-oss/Vreed",
+  "rp": "https://github.com/ocelot-oss/Vreed/releases/tag/v0.10.0-beta.1",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/ocelot-oss/Vreed"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/psvitaalive-vreed/vreed%20v0.10.0-beta.1.vpk",
+      "rec": true
+    }
+  ]
+}

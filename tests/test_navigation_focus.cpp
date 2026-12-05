@@ -90,6 +90,13 @@ int main() {
     assert(q.sample(false,true,2000001)==0);
     q.reset();
     assert(q.sample(true,false,2000002)==-1);
+    f.header();
+    f.move(D::Right,false,false,0,4,false,true);assert(f.index==3);
+    f.normalize(false,false,4,false,false);assert(f.index==0);
+    f.move(D::Right,true,true,0,4,true,true);assert(f.index==1);
+    f.move(D::Right,true,true,0,4,true,true);assert(f.index==2);
+    f.move(D::Right,true,true,0,4,true,true);assert(f.index==3);
+    f.move(D::Left,false,false,0,4,true,true);assert(f.index==0);
     // Every combination of dynamic header controls: no invisible focus.
     for (bool clear : {false, true}) {
         for (bool filters : {false, true}) {

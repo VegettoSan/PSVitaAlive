@@ -28,6 +28,16 @@
       "rec": true
     },
     {
+      "t": "Data Files",
+      "n": "Bonus Levels",
+      "u": "https://archive.org/download/psvitaalive-supertux-classic/Data%20Files%20for%20PSVA.zip",
+      "sz": 130594,
+      "xp": "ux0:data/",
+      "ips": [
+        "supertux/levels/Arvid&Sylvia"
+      ]
+    },
+    {
       "t": "Official Website",
       "n": "Release Page",
       "u": "https://github.com/theheroGAC/SuperTux-PSVITA/releases"

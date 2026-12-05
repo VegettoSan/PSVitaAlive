@@ -34,6 +34,16 @@
       "rec": true
     },
     {
+      "t": "Game Files",
+      "n": "Game Files (Gloom 3)",
+      "u": "https://archive.org/download/psvitaalive-zgloom-vita/Game%20Files%20for%20PSVA.zip",
+      "sz": 6128713,
+      "xp": "ux0:data/",
+      "ips": [
+        "ZGloom/gloom3"
+      ]
+    },
+    {
       "t": "Official Website",
       "n": "Release Page",
       "u": "https://github.com/Andiweli/ZGloom-Vita-Vita2D/releases"

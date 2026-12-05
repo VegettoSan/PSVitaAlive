@@ -1,0 +1,61 @@
+{
+  "app_id": "vita-plex",
+  "identifier": "psvitaalive-vita-plex",
+  "source_url": "https://github.com/Breezyslasher/Vita_plex/releases/download/Beta-1.4.2/VitaPlex.Beta-1.4.2.vpk",
+  "files": {
+    "vita-plex Beta-1.4.2--6771d8a990dcad1fc66aea3b.vpk": {
+      "size": 14821449,
+      "md5": "cf1da0312d8c67b2966d1d2dd2525bec",
+      "sha256": "9dcfc9bdfece9383614e71b411e86c9bbba6769339c162ccca5f2b258ecb9af4"
+    },
+    "icon0.png": {
+      "size": 2643,
+      "md5": "8b64ac69f06882054f3a6728e6a5730c",
+      "sha256": "664eec49ce7c8107c2362b61d9e011e168a162b79912fac97221110c220d413d"
+    },
+    "shot_01.png": {
+      "size": 13061,
+      "md5": "bd7b4978e204e8d13154f3cd3d739272",
+      "sha256": "d35de090d37647275daadcfca9d9db4e5d24d31e0d8702902429101099376248"
+    },
+    "shot_02.png": {
+      "size": 565,
+      "md5": "080ba046ae726ffe3cdf88e55fca5a07",
+      "sha256": "a23ee67e4cd94eed2f3a60d9fcc8f1def4a3f915e81bdd63016f572ae5367256"
+    },
+    "SOURCES.txt": {
+      "size": 837,
+      "md5": "7528f3c3f025ec6e2c6c50e32d84e890",
+      "sha256": "174c1a7bb62e266f7cba22b864dc2af728143f4350059d785915dabff9de666b"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-plex/664eec49ce7c8107c2362b61d9e011e168a162b79912fac97221110c220d413d.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-plex/d35de090d37647275daadcfca9d9db4e5d24d31e0d8702902429101099376248.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-plex/a23ee67e4cd94eed2f3a60d9fcc8f1def4a3f915e81bdd63016f572ae5367256.png": "shot_02.png"
+  },
+  "attempted": [
+    "vita-plex Beta-1.4.2--6771d8a990dcad1fc66aea3b.vpk",
+    "icon0.png",
+    "shot_01.png",
+    "shot_02.png",
+    "SOURCES.txt"
+  ],
+  "status": "PUBLISHED_VERIFIED",
+  "created_at": "2026-12-03T18:11:29+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "VPLEX0001",
+    "name": "VitaPlex",
+    "search_title": "VitaPlex",
+    "version": "Beta-1.4.2",
+    "repo": "Breezyslasher/Vita_plex",
+    "tag": "Beta-1.4.2",
+    "asset": "VitaPlex.Beta-1.4.2.vpk",
+    "url": "https://github.com/Breezyslasher/Vita_plex/releases/download/Beta-1.4.2/VitaPlex.Beta-1.4.2.vpk",
+    "size": 14821449,
+    "sha256": "9dcfc9bdfece9383614e71b411e86c9bbba6769339c162ccca5f2b258ecb9af4",
+    "creator": "Breezyslasher"
+  },
+  "completed_at": "2026-12-03T18:31:50+00:00"
+}

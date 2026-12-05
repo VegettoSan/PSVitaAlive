@@ -36,6 +36,16 @@
       "n": "VPK",
       "u": "https://archive.org/download/psvitaalive-brain-challenge-ios-vita/brain-challenge-ios-vita%20v0.1.vpk",
       "rec": true
+    },
+    {
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/psvitaalive-brain-challenge-ios-vita/17%20-%20Brain-Challenge%201.6.1%20-%20Game%20Files%20for%20PSVA.zip",
+      "sz": 130052212,
+      "xp": "ux0:data/",
+      "ips": [
+        "brainchallenge"
+      ]
     }
   ]
 }

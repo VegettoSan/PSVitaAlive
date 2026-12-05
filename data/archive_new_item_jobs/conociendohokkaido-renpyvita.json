@@ -1,0 +1,61 @@
+{
+  "app_id": "conociendohokkaido-renpyvita",
+  "identifier": "psvitaalive-conociendohokkaido-renpyvita",
+  "source_url": "https://github.com/Bunkai9448/ConociendoHokkaido_renpyVita/releases/download/RenPy_Vita/Conociendo.Hokkaido-00.00.vpk",
+  "files": {
+    "conociendohokkaido-renpyvita RenPy_Vita -pre-release--690a8253e61a79531936537b.vpk": {
+      "size": 18023160,
+      "md5": "adf5853e6baa1b72091d552ea8b47779",
+      "sha256": "de18411b6f880b526f00fad264c3c9c2aee9886e4dc13b85c3341e4738c9e67b"
+    },
+    "icon0.png": {
+      "size": 2826,
+      "md5": "18a2f92b941372a3e838a929b38ad604",
+      "sha256": "c2ac0419dfbb9750f5cd16cb3e4bdf7ca43a7b0eb9fb3482aad04a9ace0bb604"
+    },
+    "shot_01.png": {
+      "size": 8443,
+      "md5": "f6a23a438e8d6227de78de01fc307614",
+      "sha256": "4095e8dd7fee2f6239037c75cb685f0a624bc2fa808a65a70b43747b6a7ae76c"
+    },
+    "shot_02.png": {
+      "size": 13595,
+      "md5": "919821a3c2d26607cb84be8c2c598d2d",
+      "sha256": "77f3c330f5dfcb4efc76bb6f07b09048a7edf3a462a24f9cadf54969a65cccd2"
+    },
+    "SOURCES.txt": {
+      "size": 952,
+      "md5": "4e4d085502c58175858031c207d9e0f3",
+      "sha256": "9f6ab253ca9c9d50deade833ddaef29835975719f72ad3a738d20fa3e91f4252"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/conociendohokkaido-renpyvita/c2ac0419dfbb9750f5cd16cb3e4bdf7ca43a7b0eb9fb3482aad04a9ace0bb604.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/conociendohokkaido-renpyvita/4095e8dd7fee2f6239037c75cb685f0a624bc2fa808a65a70b43747b6a7ae76c.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/conociendohokkaido-renpyvita/77f3c330f5dfcb4efc76bb6f07b09048a7edf3a462a24f9cadf54969a65cccd2.png": "shot_02.png"
+  },
+  "attempted": [
+    "conociendohokkaido-renpyvita RenPy_Vita -pre-release--690a8253e61a79531936537b.vpk",
+    "icon0.png",
+    "shot_01.png",
+    "shot_02.png",
+    "SOURCES.txt"
+  ],
+  "status": "PUBLISHED_VERIFIED",
+  "created_at": "2026-12-03T18:20:01+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "BUNKAI008",
+    "name": "Conociendo Hokkaido",
+    "search_title": "Conociendo Hokkaido",
+    "version": "RenPy_Vita (pre-release)",
+    "repo": "Bunkai9448/ConociendoHokkaido_renpyVita",
+    "tag": "RenPy_Vita",
+    "asset": "Conociendo.Hokkaido-00.00.vpk",
+    "url": "https://github.com/Bunkai9448/ConociendoHokkaido_renpyVita/releases/download/RenPy_Vita/Conociendo.Hokkaido-00.00.vpk",
+    "size": 18023160,
+    "sha256": "de18411b6f880b526f00fad264c3c9c2aee9886e4dc13b85c3341e4738c9e67b",
+    "creator": "Bunkai"
+  },
+  "completed_at": "2026-12-03T18:34:25+00:00"
+}

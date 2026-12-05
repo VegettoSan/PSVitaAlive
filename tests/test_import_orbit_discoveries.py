@@ -52,7 +52,7 @@ class ImportTests(unittest.TestCase):
             with self.subTest(seconds=seconds, size=size), self.assertRaises(ValueError):
                 imp.validate_automatic_limits({"time_budget_seconds": seconds, "vpk_budget_bytes": size})
 
-    def run_batch(self, sizes, expected_counts, *, capacity=None, seconds=480, stage_seconds=0):
+    def run_batch(self, sizes, expected_counts, *, capacity=None, seconds=480, stage_seconds=0, large_indices=()):
         # Exercise the production import loop and new-run retry behavior.
         with tempfile.TemporaryDirectory() as td:
             root = Path(td)
@@ -67,8 +67,9 @@ class ImportTests(unittest.TestCase):
             published = []
             elapsed = 0
             def eligible(*args, **kwargs):
-                return [(key, {}, {"vpk": {"bytes_read": size}})
-                        for key, size in zip(inventory, sizes) if key not in published]
+                return [(key, {}, {"vpk": {"bytes_read": size, **({"expanded_bytes": 528_600_445}
+                          if index in large_indices else {})}})
+                        for index, (key, size) in enumerate(zip(inventory, sizes)) if key not in published]
             def spec(root, row, *args):
                 return {"key": row[0]}, None
             def stage(root, spec, *args):
@@ -105,6 +106,25 @@ class ImportTests(unittest.TestCase):
 
     def test_time_budget_resumes_unattempted_candidates(self):
         self.run_batch([100]*23, [12, 23], seconds=12, stage_seconds=1)
+
+    def test_expanded_package_uses_one_reserved_slot_then_rotates(self):
+        self.assertEqual(self.run_batch([100, 200, 300, 400], [3, 4], large_indices=(1, 3)),
+                         ["gh:101", "gh:100", "gh:102", "gh:103"])
+
+    def test_expanded_package_requires_exact_enrichment_evidence(self):
+        with tempfile.TemporaryDirectory() as d, patch.object(imp, "MAX_UNPACKED", 64):
+            path = Path(d) / "test.vpk"
+            with zipfile.ZipFile(path, "w") as z:
+                z.writestr("sce_sys/param.sfo", sfo("DEMO00001"))
+                z.writestr("eboot.bin", b"x"*100)
+                total = sum(i.file_size for i in z.infolist())
+            with self.assertRaisesRegex(ValueError, "expands beyond"):
+                imp.full_package(path, "DEMO00001")
+            with self.assertRaisesRegex(ValueError, "expanded size changed"):
+                imp.full_package(path, "DEMO00001", expected_expanded_bytes=total+1)
+            with self.assertRaisesRegex(ValueError, "Invalid expanded VPK evidence"):
+                imp.full_package(path, "DEMO00001", expected_expanded_bytes=imp.auto.MAX_LARGE_EXPANDED+1)
+            imp.full_package(path, "DEMO00001", expected_expanded_bytes=total)
 
     def test_select_release_accepts_96_mib_but_not_one_extra_byte(self):
         limit = 96 * 1024 * 1024

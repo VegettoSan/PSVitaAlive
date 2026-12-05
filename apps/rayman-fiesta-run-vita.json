@@ -36,6 +36,13 @@
       "n": "VPK",
       "u": "https://archive.org/download/psvitaalive-rayman-fiesta-run-vita/rayman-fiesta-run-vita%20v0.1.vpk",
       "rec": true
+    },
+    {
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/psvitaalive-rayman-fiesta-run-vita/29%20-%20Rayman-Fiesta-Run%201.2.3%20-%20Game%20Files%20for%20PSVA.zip",
+      "sz": 134541294,
+      "xp": "ux0:"
     }
   ]
 }

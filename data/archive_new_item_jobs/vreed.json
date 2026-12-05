@@ -1,0 +1,54 @@
+{
+  "app_id": "vreed",
+  "identifier": "psvitaalive-vreed",
+  "source_url": "https://github.com/ocelot-oss/Vreed/releases/download/v0.10.0-beta.1/Vreed.vpk",
+  "files": {
+    "vreed v0.10.0-beta.1.vpk": {
+      "size": 32591640,
+      "md5": "e72e3ec19d128dd57e4f764527f37f09",
+      "sha256": "0003be95b8ff77950d902abe0ece0e3545ac1214257b8b0f21eace1eff3bf108"
+    },
+    "icon0.png": {
+      "size": 8438,
+      "md5": "d1f425f62964ac3f5235877211f358ca",
+      "sha256": "3daedec651d7d7eb9f5fe3837338ecc4b59542c1036b750ab9592fd92f216b4f"
+    },
+    "shot_01.png": {
+      "size": 221351,
+      "md5": "25fbb5a9ae4012f56e3b45cf78d51cd5",
+      "sha256": "c7c90e254015e225ab8db5ccd9196a63259c059683889bb9441486ce561c8451"
+    },
+    "SOURCES.txt": {
+      "size": 635,
+      "md5": "394efedee798168fcd7fa293e90899a5",
+      "sha256": "c4734fed936ecf4f563b84da959f3eba8bba8aa9363727be4e97e7f34b925bd5"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vreed/3daedec651d7d7eb9f5fe3837338ecc4b59542c1036b750ab9592fd92f216b4f.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vreed/c7c90e254015e225ab8db5ccd9196a63259c059683889bb9441486ce561c8451.png": "shot_01.png"
+  },
+  "attempted": [
+    "vreed v0.10.0-beta.1.vpk",
+    "icon0.png",
+    "shot_01.png",
+    "SOURCES.txt"
+  ],
+  "status": "PUBLISHED_VERIFIED",
+  "created_at": "2026-12-03T18:17:03+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "VITARD001",
+    "name": "Vreed",
+    "search_title": "Vreed",
+    "version": "0.10.0-beta.1",
+    "repo": "ocelot-oss/Vreed",
+    "tag": "v0.10.0-beta.1",
+    "asset": "Vreed.vpk",
+    "url": "https://github.com/ocelot-oss/Vreed/releases/download/v0.10.0-beta.1/Vreed.vpk",
+    "size": 32591640,
+    "sha256": "0003be95b8ff77950d902abe0ece0e3545ac1214257b8b0f21eace1eff3bf108",
+    "creator": "ocelot-oss"
+  },
+  "completed_at": "2026-12-03T18:39:07+00:00"
+}

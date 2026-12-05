@@ -108,6 +108,32 @@ class CreationTests(unittest.TestCase):
             with self.assertRaisesRegex(Deferred, "Existing own candidate"):
                 select(md)
 
+    def test_kart_variants_require_binary_identity_before_ignoring_search_hit(self):
+        target = {"id": "srb2-vita", "title_id": "SRBV00001", "name": "Sonic Robo Blast 2",
+                  "links": [{"type": "Download", "name": "VPK", "url": "https://github.com/dev/srb2/releases/download/0.5.1/srb2.vpk"}]}
+        ident = "sonic-robo-blast-2-kart-psvita"
+        other = {"id": "srb2-kart", "title_id": "SRB2KART0", "name": "Sonic Robo Blast 2 Kart",
+                 "links": [{"type": "Download", "name": "VPK",
+                            "url": f"https://archive.org/download/{ident}/srb2kart-modern-vitagl.vpk"}]}
+        entries = [{"name": "srb2kart-modern-vitagl.vpk"}, {"name": "srb2kart-2019-vitagl.vpk"}]
+        md = {"metadata": {"uploader": "expected", "title": other["name"]}, "files": entries}
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            (root / "apps").mkdir()
+            (root / "apps" / "kart.json").write_text(json.dumps(other), encoding="utf-8")
+            seen = []
+            def verify(identifier, files, title_id):
+                seen.append((identifier, files, title_id))
+                return True
+            checker = a.catalog_search_exclusions(root, target, verify_other_vpks=verify)
+            self.assertEqual(a.select_destination("srb2-vita", "expected",
+                fetch=lambda x: md if x == ident else None, search=lambda _: [ident],
+                unrelated=checker), "psvitaalive-srb2-vita")
+            self.assertEqual(seen, [(ident, entries, "srb2kart0")])
+            self.assertFalse(checker(ident, {**md, "metadata": {**md["metadata"], "title_id": "SRBV00001"}}))
+            self.assertFalse(a.catalog_search_exclusions(root, target,
+                verify_other_vpks=lambda *_: False)(ident, md))
+
     def test_exact_destination_never_ignored_by_search_exclusion(self):
         with self.assertRaisesRegex(Deferred, "Existing own candidate"):
             a.select_destination("descent-vita", "expected",

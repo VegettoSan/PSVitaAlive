@@ -1,0 +1,40 @@
+{
+  "id": "tuizavita-3ds-emu",
+  "tid": "AZHR00001",
+  "n": "TuizaVita 3DS (TutuiFC)",
+  "d": "Port de Azahar (emulador 3DS) a PS Vita real",
+  "ld": "Port del emulador de Nintendo 3DS Azahar a PS Vita real (ARMv7, Cortex-A9).",
+  "aids": [
+    "tutuifc"
+  ],
+  "cid": "emulators",
+  "sids": [
+    "nintendo-3ds"
+  ],
+  "req": "- no data",
+  "st": "Archive",
+  "v": "0.3-preview",
+  "vd": "2026-11-21",
+  "sz": 10031617,
+  "ic": "https://archive.org/download/psvitaalive-tuizavita-3ds-emu/icon0.png",
+  "ss": [
+    "https://archive.org/download/psvitaalive-tuizavita-3ds-emu/shot_01.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1372356361",
+  "su": "https://github.com/TutuiFC/TuizaVita-3ds-emu",
+  "rp": "https://github.com/TutuiFC/TuizaVita-3ds-emu/releases/tag/v0.3",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/TutuiFC/TuizaVita-3ds-emu"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/psvitaalive-tuizavita-3ds-emu/tuizavita-3ds-emu%20v0.3-preview.vpk",
+      "rec": true
+    }
+  ]
+}

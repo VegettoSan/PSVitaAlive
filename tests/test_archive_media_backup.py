@@ -1,4 +1,6 @@
 import tempfile
+import json
+from unittest.mock import patch
 import unittest
 from pathlib import Path
 from PIL import Image
@@ -66,6 +68,82 @@ class MediaBackupTests(unittest.TestCase):
                "links": [{"type": "Game Files", "name": "data",
                           "url": "https://archive.org/download/item/game.zip"}]}
         self.assertIsNone(a.resolve_target(app, {})[0])
+
+    def test_imgur_direct_images_only(self):
+        for ext in ("png", "jpg", "jpeg", "webp"):
+            url = "https://i.imgur.com/C6yFEvb." + ext
+            self.assertTrue(a.safe_media_url(url))
+            self.assertEqual(a.catalog_artwork_provider(url), "Imgur")
+        for url in ("https://imgur.com/a/C6yFEvb",
+                    "https://i.imgur.com/C6yFEvb.gif",
+                    "https://i.imgur.com/C6yFEvb.jpeg?x=1",
+                    "https://i.imgur.com.evil.test/C6yFEvb.jpeg",
+                    "https://i.imgur.com:443/C6yFEvb.jpeg",
+                    "https://i.imgur.com@127.0.0.1/C6yFEvb.jpeg",
+                    "https://i.imgur.com/a/C6yFEvb.jpeg",
+                    "http://i.imgur.com/C6yFEvb.jpeg"):
+            self.assertFalse(a.safe_media_url(url))
+
+    def test_local_reviewed_artwork_is_validated_and_hash_pinned(self):
+        source = "https://i.imgur.com/C6yFEvb.jpeg"
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            folder = root / a.LOCAL_ARTWORK / "test"
+            folder.mkdir(parents=True)
+            path = folder / "shot.png"
+            Image.new("RGB", (8, 8)).save(path)
+            info, ext = a.image_info(path)
+            cfg = root / a.ARTWORK_SOURCES
+            cfg.parent.mkdir()
+            record = {"local": "shot.png", "sha256": info["sha256"],
+                      "evidence": "Author supplied original screenshot (fixture)"}
+            cfg.write_text(json.dumps({"schema_version": 1, "apps": {"test": {source: record}}}))
+            with patch.object(a, "fetch_image") as fetch:
+                self.assertEqual(a.resolve_image(root, "test", source, root / "out"), (info, ext))
+                fetch.assert_not_called()
+            record["sha256"] = "a" * 64
+            cfg.write_text(json.dumps({"schema_version": 1, "apps": {"test": {source: record}}}))
+            with self.assertRaises(Deferred):
+                a.resolve_image(root, "test", source, root / "out")
+
+    def test_reviewed_source_rejects_path_traversal_and_unpinned_mirror(self):
+        source = "https://i.imgur.com/C6yFEvb.jpeg"
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            cfg = root / a.ARTWORK_SOURCES
+            cfg.parent.mkdir()
+            for candidate in ({"local": "../shot.png"},
+                              {"url": "https://raw.githubusercontent.com/o/r/main/shot.png"},
+                              {"url": "https://example.com/shot.png"}):
+                record = {**candidate, "sha256": "a" * 64, "evidence": "fixture"}
+                cfg.write_text(json.dumps({"schema_version": 1, "apps": {"test": {source: record}}}))
+                with self.assertRaises(Deferred):
+                    a.reviewed_artwork(root, "test", source)
+
+    def test_imgur_429_does_not_try_api_or_retry(self):
+        source = "https://i.imgur.com/C6yFEvb.jpeg"
+        exc = Deferred("WAITING_SOURCE", "Media returned HTTP 429")
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            with patch.object(a, "fetch_image", side_effect=exc) as fetch, \
+                    patch.object(a, "imgur_metadata_link") as api:
+                with self.assertRaises(Deferred) as raised:
+                    a.resolve_image(root, "test", source, root / "out")
+                self.assertIs(raised.exception, exc)
+                fetch.assert_called_once()
+                api.assert_not_called()
+
+    def test_api_can_resolve_missing_extension_without_changing_identity(self):
+        source = "https://i.imgur.com/C6yFEvb.jpeg"
+        alternate = "https://i.imgur.com/C6yFEvb.jpg"
+        info = {"sha256": "a" * 64}
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            with patch.object(a, "fetch_image", side_effect=[
+                    Deferred("WAITING_SOURCE", "Media returned HTTP 404"), (info, ".jpg")]) as fetch, \
+                    patch.object(a, "imgur_metadata_link", return_value=alternate):
+                self.assertEqual(a.resolve_image(root, "test", source, root / "out"), (info, ".jpg"))
+                self.assertEqual(fetch.call_args_list[-1].args[0], alternate)
 
 
 if __name__ == "__main__":

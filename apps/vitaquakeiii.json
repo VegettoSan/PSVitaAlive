@@ -33,6 +33,42 @@
       "rec": true
     },
     {
+      "t": "Game Files",
+      "n": "Game Files (OpenArena 0.8.8)",
+      "u": "https://archive.org/download/psvitaalive-vitaquakeiii/Game%20Files%20for%20PSVA.zip",
+      "sz": 421665455,
+      "xp": "ux0:data/",
+      "ips": [
+        "openarena/baseoa/pak0.pk3",
+        "openarena/baseoa/pak1-maps.pk3",
+        "openarena/baseoa/pak2-players-mature.pk3",
+        "openarena/baseoa/pak2-players.pk3",
+        "openarena/baseoa/pak4-textures.pk3",
+        "openarena/baseoa/pak5-TA.pk3",
+        "openarena/baseoa/pak6-misc.pk3",
+        "openarena/baseoa/pak6-patch085.pk3",
+        "openarena/baseoa/pak6-patch088.pk3",
+        "openarena/missionpack",
+        "openarena/psvitaalive-notices",
+        "openarena/psvitaalive"
+      ]
+    },
+    {
+      "t": "Data Files",
+      "n": "OpenArena Vita Modules",
+      "u": "https://archive.org/download/psvitaalive-vitaquakeiii/Data%20Files%20for%20PSVA.zip",
+      "sz": 6381962,
+      "xp": "ux0:data/",
+      "ips": [
+        "openarena/baseoa/cgamearm.suprx",
+        "openarena/baseoa/qagamearm.suprx",
+        "openarena/baseoa/uiarm.suprx",
+        "openarena/baseoa/q3config.cfg",
+        "openarena/baseoa/psvitaalive",
+        "openarena/psvitaalive-port-notices"
+      ]
+    },
+    {
       "t": "Official Website",
       "n": "Official Website",
       "u": "https://www.psx-place.com/threads/release-vitaquakeiii-ioquake3-port-for-psvita-quake-iii-quake-iii-team-arena-openarena.34480/"

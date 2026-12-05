@@ -32,6 +32,20 @@
       "rec": true
     },
     {
+      "t": "Data Files",
+      "n": "Engine Support",
+      "u": "https://archive.org/download/psvitaalive-serious-sam-tfe-vita/Data%20Files%20for%20PSVA.zip",
+      "sz": 86615001,
+      "xp": "ux0:data/",
+      "ips": [
+        "ssam_tfe/Controls/Controls0.ctl",
+        "ssam_tfe/LICENSE-Serious-Engine.txt",
+        "ssam_tfe/SE1_10.gro",
+        "ssam_tfe/Scripts/PersistentSymbols.ini",
+        "ssam_tfe/psvitaalive"
+      ]
+    },
+    {
       "t": "Official Website",
       "n": "Release Page",
       "u": "https://github.com/fgsfdsfgs/Serious-Engine/releases"

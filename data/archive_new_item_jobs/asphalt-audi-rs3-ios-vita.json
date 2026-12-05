@@ -1,0 +1,54 @@
+{
+  "app_id": "asphalt-audi-rs3-ios-vita",
+  "identifier": "psvitaalive-asphalt-audi-rs3-ios-vita",
+  "source_url": "https://github.com/MetalSyntax/Asphalt-Audi-RS3-iOS-vita/releases/download/v0.1-alpha/AsphaltAudiRS3.vpk",
+  "files": {
+    "asphalt-audi-rs3-ios-vita v0.1-alpha.vpk": {
+      "size": 2484744,
+      "md5": "c90f639f93bc2ab9944a140af6e9d9ac",
+      "sha256": "9cb796552da02c68baf97eacfefa667bed333878da3a6f722d11c5f405abddec"
+    },
+    "icon0.png": {
+      "size": 7703,
+      "md5": "00e09a9ae690f217207c608185f5a451",
+      "sha256": "178d3c6d83d7ec2e355bf494e526afd0053e3d835d2daa924436e2aaac5ddeb0"
+    },
+    "shot_01.png": {
+      "size": 175705,
+      "md5": "427b2f0f3138cf3c3f31dd658e2ae22e",
+      "sha256": "30418f9d920eb19a3eed3ea16313654e98860b268a2aeddbdb03d35e37378ca0"
+    },
+    "SOURCES.txt": {
+      "size": 629,
+      "md5": "2017bd91e08436713c8ccd942e2a7191",
+      "sha256": "75037a923184bf58c9615523c76c514e31d42a97b794ef411a28261cf98f4755"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/MetalSyntax/Asphalt-Audi-RS3-iOS-vita/v0.1-alpha/extras/livearea/icon0.png": "icon0.png",
+    "https://raw.githubusercontent.com/MetalSyntax/Asphalt-Audi-RS3-iOS-vita/v0.1-alpha/extras/livearea/pic0.png": "shot_01.png"
+  },
+  "attempted": [
+    "asphalt-audi-rs3-ios-vita v0.1-alpha.vpk",
+    "icon0.png",
+    "shot_01.png",
+    "SOURCES.txt"
+  ],
+  "status": "PUBLISHED_VERIFIED",
+  "created_at": "2026-12-04T01:29:40+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "PSVAUDIRS",
+    "name": "Asphalt Audi RS 3",
+    "search_title": "Asphalt Audi RS 3",
+    "version": "0.1-alpha",
+    "repo": "MetalSyntax/Asphalt-Audi-RS3-iOS-vita",
+    "tag": "v0.1-alpha",
+    "asset": "AsphaltAudiRS3.vpk",
+    "url": "https://github.com/MetalSyntax/Asphalt-Audi-RS3-iOS-vita/releases/download/v0.1-alpha/AsphaltAudiRS3.vpk",
+    "size": 2484744,
+    "sha256": "9cb796552da02c68baf97eacfefa667bed333878da3a6f722d11c5f405abddec",
+    "creator": "MetalSyntax"
+  },
+  "completed_at": "2026-12-04T08:09:38+00:00"
+}

@@ -41,7 +41,7 @@
     "shot_02.png",
     "SOURCES.txt"
   ],
-  "status": "CREATING",
+  "status": "PUBLISHED_VERIFIED",
   "created_at": "2026-12-02T20:45:26+00:00",
   "source_spec": {
     "automatic": true,
@@ -56,5 +56,6 @@
     "size": 1238088,
     "sha256": "a87deb94b72ac35da7e32b0c56677c50bf2e6bd88daa89ab837732395191dcb2",
     "creator": "HoloFlix"
-  }
+  },
+  "completed_at": "2026-12-02T22:36:35+00:00"
 }

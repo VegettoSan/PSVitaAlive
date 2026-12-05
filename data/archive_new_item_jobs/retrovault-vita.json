@@ -1,0 +1,54 @@
+{
+  "app_id": "retrovault-vita",
+  "identifier": "psvitaalive-retrovault-vita",
+  "source_url": "https://github.com/Humpelfunftel/RetroVault-Vita/releases/download/v1.10/RetroVaultBeta-1.10.vpk",
+  "files": {
+    "retrovault-vita v1.10-preview.vpk": {
+      "size": 68218032,
+      "md5": "c571b37e436c3d990338a88cc289d549",
+      "sha256": "ea9dc3159baf1a48e1133b3567824c1a32a3c053c574833c4313fa283ac13f30"
+    },
+    "icon0.png": {
+      "size": 8722,
+      "md5": "3c4ccd47db244eb493afcf1d0b62bc0f",
+      "sha256": "4c8e687d2487bc97115f791321bf2a94901894802e90fcb04a570361ca25fa33"
+    },
+    "shot_01.png": {
+      "size": 173958,
+      "md5": "6c92ec926fe5ad3b12d56f9ad5840de6",
+      "sha256": "351b8d36d4665eecbe34a4ce1f256e13f0b6ad4d30d71e3e1fac6d3cdc538696"
+    },
+    "SOURCES.txt": {
+      "size": 694,
+      "md5": "c41b699ed97b363424be71c4173faddc",
+      "sha256": "99343f28131f59008823323673fea4ab6feec294965c4a7c50996337d4779d50"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/retrovault-vita/4c8e687d2487bc97115f791321bf2a94901894802e90fcb04a570361ca25fa33.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/retrovault-vita/351b8d36d4665eecbe34a4ce1f256e13f0b6ad4d30d71e3e1fac6d3cdc538696.png": "shot_01.png"
+  },
+  "attempted": [
+    "retrovault-vita v1.10-preview.vpk",
+    "icon0.png",
+    "shot_01.png",
+    "SOURCES.txt"
+  ],
+  "status": "PUBLISHED_VERIFIED",
+  "created_at": "2026-12-03T16:53:19+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "RETROVLT1",
+    "name": "RetroVault Vita",
+    "search_title": "RetroVault Vita",
+    "version": "1.10-preview",
+    "repo": "Humpelfunftel/RetroVault-Vita",
+    "tag": "v1.10",
+    "asset": "RetroVaultBeta-1.10.vpk",
+    "url": "https://github.com/Humpelfunftel/RetroVault-Vita/releases/download/v1.10/RetroVaultBeta-1.10.vpk",
+    "size": 68218032,
+    "sha256": "ea9dc3159baf1a48e1133b3567824c1a32a3c053c574833c4313fa283ac13f30",
+    "creator": "Humpelfunftel"
+  },
+  "completed_at": "2026-12-03T16:59:16+00:00"
+}

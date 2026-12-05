@@ -32,6 +32,30 @@
       "rec": true
     },
     {
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/psvitaalive-ufoai-vita/Game%20Files%20for%20PSVA.zip",
+      "sz": 1324032461,
+      "xp": "ux0:data/",
+      "ips": [
+        "ufoai/base/0base.pk3",
+        "ufoai/base/0maps.pk3",
+        "ufoai/base/0materials.pk3",
+        "ufoai/base/0media.pk3",
+        "ufoai/base/0models.pk3",
+        "ufoai/base/0music.pk3",
+        "ufoai/base/0pics.pk3",
+        "ufoai/base/0shaders.pk3",
+        "ufoai/base/0snd.pk3",
+        "ufoai/base/0textures.pk3",
+        "ufoai/base/0ufos.pk3",
+        "ufoai/base/0videos.pk3",
+        "ufoai/base/i18n",
+        "ufoai/psvitaalive-licenses",
+        "ufoai/psvitaalive"
+      ]
+    },
+    {
       "t": "Official Website",
       "n": "Official Website",
       "u": "https://www.psx-place.com/threads/release-ufoai-vita-port-of-ufo-alien-invasion-for-psvita.40248/"

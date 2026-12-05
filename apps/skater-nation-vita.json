@@ -36,6 +36,16 @@
       "n": "VPK",
       "u": "https://archive.org/download/psvitaalive-skater-nation-vita/skater-nation-vita%20v1.0.0.vpk",
       "rec": true
+    },
+    {
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/psvitaalive-skater-nation-vita/06%20-%20Skater-Nation%201.2.1%20-%20Game%20Files%20for%20PSVA.zip",
+      "sz": 189954541,
+      "xp": "ux0:data/",
+      "ips": [
+        "skaternation"
+      ]
     }
   ]
 }

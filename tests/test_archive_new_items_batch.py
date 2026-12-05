@@ -1,5 +1,7 @@
 import unittest
 import json
+import hashlib
+import io
 import struct
 import tempfile
 import zipfile
@@ -339,11 +341,50 @@ class NewItemsBatchTests(unittest.TestCase):
             with self.assertRaises(Deferred):
                 b.validate_vpk_title(path, "OTHER0001")
 
+    def test_archive_hit_vpks_require_bounded_verified_title_ids(self):
+        def make_vpk(tid):
+            value = tid.encode() + b"\x00"
+            keys = b"TITLE_ID\x00"
+            sfo = struct.pack("<4sIIII", b"\x00PSF", 0x101, 36, 36+len(keys), 1)
+            sfo += struct.pack("<HHIII", 0, 0x0204, len(value), len(value), 0) + keys + value
+            buf = io.BytesIO()
+            with zipfile.ZipFile(buf, "w") as z:
+                z.writestr("sce_sys/param.sfo", sfo)
+                z.writestr("eboot.bin", b"binary")
+            return buf.getvalue()
+        files = {"modern.vpk": make_vpk("SRB2KART0"), "classic.vpk": make_vpk("SRB2KART0")}
+        def entries():
+            return [{"name": n, "size": str(len(data)), "md5": hashlib.md5(data).hexdigest()}
+                    for n, data in files.items()]
+        calls = []
+        def download(url, path, maximum, *, archive, deadline):
+            self.assertTrue(archive)
+            data = files[url.rsplit("/", 1)[-1]]
+            self.assertEqual(maximum, len(data))
+            calls.append(url)
+            path.write_bytes(data)
+            return len(data), hashlib.md5(data).hexdigest(), None
+        self.assertTrue(b.verify_archive_search_vpks("kart", entries(), "SRB2KART0", download=download))
+        files["classic.vpk"] = make_vpk("SRBV00001")
+        self.assertFalse(b.verify_archive_search_vpks("kart", entries(), "SRB2KART0", download=download))
+        calls.clear()
+        self.assertFalse(b.verify_archive_search_vpks("kart", [{**entries()[0], "size": "99999999"}],
+                                                    "SRB2KART0", download=download))
+        self.assertEqual(calls, [])
+        self.assertFalse(b.verify_archive_search_vpks("kart", [{**entries()[0], "md5": "0"*32}],
+                                                    "SRB2KART0", download=download))
+
     def test_dynamic_checkpoint_paths_safe(self):
         self.assertEqual(b.job_path("new-app").name, "new-app.json")
         for app_id in ("../escape", "a/b", "vitaforge"):
             with self.assertRaises(Deferred):
                 b.job_path(app_id)
+
+    def test_imgur_direct_artwork_in_automatic_creation(self):
+        spec = {"automatic": True, "repo": "owner/project"}
+        url = "https://i.imgur.com/C6yFEvb.jpeg"
+        self.assertEqual(b.artwork_download_url(url, spec), url)
+        self.assertIsNone(b.artwork_download_url("https://imgur.com/a/C6yFEvb", spec))
 
 
 if __name__ == "__main__":

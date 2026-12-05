@@ -1,0 +1,54 @@
+{
+  "app_id": "rota",
+  "identifier": "psvitaalive-rota",
+  "source_url": "https://github.com/ergot-lef/rota/releases/download/dev/rota.vpk",
+  "files": {
+    "rota dev--ef260e9aa3c673af240d17a2.vpk": {
+      "size": 1168611,
+      "md5": "48326650f38e63a3712dfe5ba8447c45",
+      "sha256": "e723bcd42b6487eab3778f7680bf5ca044a8ed0aabff80886e067a0d0003af8d"
+    },
+    "icon0.png": {
+      "size": 1645,
+      "md5": "4174d4d94791983f6bd693dbca5cd535",
+      "sha256": "10891a63a303e3583e4c1c22ee2a44bc260fefa4b37bb271d67c9600624158df"
+    },
+    "shot_01.png": {
+      "size": 51697,
+      "md5": "fad697b5eea0d866776988d6646df62e",
+      "sha256": "370984120e4759425f8693ef7e55281ffbd440cf2580a637be095dc4cdcf6e53"
+    },
+    "SOURCES.txt": {
+      "size": 591,
+      "md5": "ad9f75c554eed2a2bc806103dd0cd84b",
+      "sha256": "a990ac8dc2f346a3c8bee2a1675728a3b00964ad1298b7022e8e696a2e2208a4"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rota/10891a63a303e3583e4c1c22ee2a44bc260fefa4b37bb271d67c9600624158df.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rota/370984120e4759425f8693ef7e55281ffbd440cf2580a637be095dc4cdcf6e53.png": "shot_01.png"
+  },
+  "attempted": [
+    "rota dev--ef260e9aa3c673af240d17a2.vpk",
+    "icon0.png",
+    "shot_01.png",
+    "SOURCES.txt"
+  ],
+  "status": "PUBLISHED_VERIFIED",
+  "created_at": "2026-12-03T17:17:02+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "ROTA00001",
+    "name": "Rota",
+    "search_title": "Rota",
+    "version": "dev",
+    "repo": "ergot-lef/rota",
+    "tag": "dev",
+    "asset": "rota.vpk",
+    "url": "https://github.com/ergot-lef/rota/releases/download/dev/rota.vpk",
+    "size": 1168611,
+    "sha256": "e723bcd42b6487eab3778f7680bf5ca044a8ed0aabff80886e067a0d0003af8d",
+    "creator": "ergot-lef"
+  },
+  "completed_at": "2026-12-03T17:29:16+00:00"
+}

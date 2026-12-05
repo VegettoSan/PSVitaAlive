@@ -1,0 +1,54 @@
+{
+  "app_id": "advena-vita",
+  "identifier": "psvitaalive-advena-vita",
+  "source_url": "https://github.com/MetalSyntax/Advena-Vita/releases/download/v1.0.0/advena.vpk",
+  "files": {
+    "advena-vita v1.0.0.vpk": {
+      "size": 1085148,
+      "md5": "0301c50241b4e55412cfcd0c197136e3",
+      "sha256": "3abb6483a0b0690bd8ff062001eb20baa8a6368bf18c1ec6066cc29c411ed5ef"
+    },
+    "icon0.png": {
+      "size": 12459,
+      "md5": "57f6f293753483a6bd570417f96bd4f5",
+      "sha256": "a35186439f99cb28a14c90d12003250a2b17914d8ac7d6153be54c74571ec874"
+    },
+    "shot_01.png": {
+      "size": 248309,
+      "md5": "7e6dbadc7ba18ff32be959ec85c6032d",
+      "sha256": "123465fb26590cf3f8c22ee254e19554a5b01b0455935c40fbb5b0ba9b2c3018"
+    },
+    "SOURCES.txt": {
+      "size": 538,
+      "md5": "90170b75907a25265429267df141650e",
+      "sha256": "0926f03dae4ced7f98605a3e2edd7d19926fa01f3078b3f2530357102b0c31bb"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/MetalSyntax/Advena-Vita/v1.0.0/extras/livearea/icon0.png": "icon0.png",
+    "https://raw.githubusercontent.com/MetalSyntax/Advena-Vita/v1.0.0/extras/livearea/pic0.png": "shot_01.png"
+  },
+  "attempted": [
+    "advena-vita v1.0.0.vpk",
+    "icon0.png",
+    "shot_01.png",
+    "SOURCES.txt"
+  ],
+  "status": "PUBLISHED_VERIFIED",
+  "created_at": "2026-12-04T01:35:43+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "ADVENA001",
+    "name": "Advena: Legend of Emeris",
+    "search_title": "Advena  Legend of Emeris",
+    "version": "1.0.0",
+    "repo": "MetalSyntax/Advena-Vita",
+    "tag": "v1.0.0",
+    "asset": "advena.vpk",
+    "url": "https://github.com/MetalSyntax/Advena-Vita/releases/download/v1.0.0/advena.vpk",
+    "size": 1085148,
+    "sha256": "3abb6483a0b0690bd8ff062001eb20baa8a6368bf18c1ec6066cc29c411ed5ef",
+    "creator": "MetalSyntax"
+  },
+  "completed_at": "2026-12-04T04:52:17+00:00"
+}

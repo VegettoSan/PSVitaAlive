@@ -1,0 +1,61 @@
+{
+  "app_id": "dbz-infinite-world-vita",
+  "identifier": "psvitaalive-dbz-infinite-world-vita",
+  "source_url": "https://github.com/arielxflores/DBZ-Infinite-World-Vita/releases/download/v1.1/DBZ_Infinite_World_Vita.vpk",
+  "files": {
+    "dbz-infinite-world-vita v1.1.vpk": {
+      "size": 14501574,
+      "md5": "3f6e43bb242fdc365788b14df6d99d41",
+      "sha256": "cc0f43fb3818c2a0cf2cec7add26837bd23559a836e2d67b406d80bba4357087"
+    },
+    "icon0.png": {
+      "size": 12246,
+      "md5": "43f86ced4fe09c02999e2638f88506d5",
+      "sha256": "be5b86ebe86b8f3bae62ef711448153d3ef25ef6eab4fc5acd674cc9184d2559"
+    },
+    "shot_01.png": {
+      "size": 262855,
+      "md5": "5f6bba42d2330eb61236a075d75f479a",
+      "sha256": "3d43841316dcc45e07dd3e631370bf6a7c8a47a0f74b8049eaccbc5eaf6f27ea"
+    },
+    "shot_02.png": {
+      "size": 214418,
+      "md5": "b4e4d43e50022eab10e8f900cd08129d",
+      "sha256": "48b99d3970c287123e665083930fc64bbc3e197673e752de0b989fcae279a796"
+    },
+    "SOURCES.txt": {
+      "size": 913,
+      "md5": "ffb75ba21422e12f699c63e2eb897b6c",
+      "sha256": "10bc9fc19ecc0e32183ed6533c7e770d5a7043e854f0ff8475d50687604293d2"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dbz-infinite-world-vita/be5b86ebe86b8f3bae62ef711448153d3ef25ef6eab4fc5acd674cc9184d2559.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dbz-infinite-world-vita/3d43841316dcc45e07dd3e631370bf6a7c8a47a0f74b8049eaccbc5eaf6f27ea.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dbz-infinite-world-vita/48b99d3970c287123e665083930fc64bbc3e197673e752de0b989fcae279a796.png": "shot_02.png"
+  },
+  "attempted": [
+    "dbz-infinite-world-vita v1.1.vpk",
+    "icon0.png",
+    "shot_01.png",
+    "shot_02.png",
+    "SOURCES.txt"
+  ],
+  "status": "PUBLISHED_VERIFIED",
+  "created_at": "2026-12-05T10:41:06+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "DBIW00001",
+    "name": "DBZ Infinite World",
+    "search_title": "DBZ Infinite World",
+    "version": "1.1",
+    "repo": "arielxflores/DBZ-Infinite-World-Vita",
+    "tag": "v1.1",
+    "asset": "DBZ_Infinite_World_Vita.vpk",
+    "url": "https://github.com/arielxflores/DBZ-Infinite-World-Vita/releases/download/v1.1/DBZ_Infinite_World_Vita.vpk",
+    "size": 14501574,
+    "sha256": "cc0f43fb3818c2a0cf2cec7add26837bd23559a836e2d67b406d80bba4357087",
+    "creator": "arielxflores"
+  },
+  "completed_at": "2026-12-05T11:57:18+00:00"
+}

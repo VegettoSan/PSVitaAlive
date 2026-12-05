@@ -36,6 +36,16 @@
       "n": "VPK",
       "u": "https://archive.org/download/psvitaalive-hawx-vita/hawx-vita%20v1.0.0.vpk",
       "rec": true
+    },
+    {
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/psvitaalive-hawx-vita/07%20-%20HAWX%201.1.3%20-%20Game%20Files%20for%20PSVA.zip",
+      "sz": 264889361,
+      "xp": "ux0:data/",
+      "ips": [
+        "hawx"
+      ]
     }
   ]
 }

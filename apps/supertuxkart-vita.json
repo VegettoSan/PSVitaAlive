@@ -28,8 +28,8 @@
     {
       "t": "Game Files",
       "n": "Game Files",
-      "u": "https://github.com/edgarlugo/stk-code/releases/download/vita-1.0/supertuxkart-data.zip",
-      "sz": 135873387,
+      "u": "https://archive.org/download/psvitaalive-supertuxkart-vita/Game%20Files%20for%20PSVA.zip",
+      "sz": 212571768,
       "xp": "ux0:data/",
       "ips": [
         "supertuxkart"

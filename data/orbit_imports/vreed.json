@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "app_id": "vreed",
+  "candidate_key": "gh:1407085904",
+  "repo": "ocelot-oss/Vreed",
+  "tag": "v0.10.0-beta.1",
+  "sha256": "0003be95b8ff77950d902abe0ece0e3545ac1214257b8b0f21eace1eff3bf108"
+}

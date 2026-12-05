@@ -13,9 +13,9 @@
   ],
   "req": "- no data",
   "st": "Archive",
-  "v": "0.2.0",
-  "vd": "2026-11-28",
-  "sz": 2221896,
+  "v": "0.3.0",
+  "vd": "2026-12-03",
+  "sz": 2445339,
   "ic": "https://archive.org/download/psvitaalive-vitatrophy/icon0.png",
   "ss": [
     "https://archive.org/download/psvitaalive-vitatrophy/icon0.png"
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-vitatrophy/vitatrophy%20v0.2.0.vpk",
+      "u": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
       "rec": true
     }
   ]

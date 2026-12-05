@@ -1,0 +1,42 @@
+{
+  "id": "vitafin",
+  "tid": "VFIN00001",
+  "n": "VitaFin",
+  "d": "Jellyfin client for PS Vita that looks and feels like the Vita's own system apps",
+  "ld": "A native homebrew Jellyfin client styled after the PS Vita **Settings** app (firmware 3.x):",
+  "aids": [
+    "watchmakerers"
+  ],
+  "cid": "media",
+  "sids": [
+    "audio",
+    "video-player"
+  ],
+  "req": "- Requires a hacked Vita (HENkaku / h-encore / Ensō, firmware 3.60–3.74).",
+  "st": "Archive",
+  "v": "1.0.0-preview",
+  "vd": "2026-11-05",
+  "sz": 2266930,
+  "ic": "https://archive.org/download/psvitaalive-vitafin/icon0.png",
+  "ss": [
+    "https://archive.org/download/psvitaalive-vitafin/shot_01.png",
+    "https://archive.org/download/psvitaalive-vitafin/shot_02.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1446369479",
+  "su": "https://github.com/watchmakerers/VitaFin",
+  "rp": "https://github.com/watchmakerers/VitaFin/releases/tag/v1.0.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/watchmakerers/VitaFin"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/psvitaalive-vitafin/vitafin%20v1.0.0-preview.vpk",
+      "rec": true
+    }
+  ]
+}

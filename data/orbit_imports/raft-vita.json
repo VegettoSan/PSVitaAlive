@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "app_id": "raft-vita",
+  "candidate_key": "gh:480113464",
+  "repo": "BurAndBY/raft_vita",
+  "tag": "v4",
+  "sha256": "1362583ef20633747b97bc1489202510e8c38369568b3fef278f783e95f95926"
+}

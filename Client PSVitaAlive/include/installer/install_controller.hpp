@@ -2,6 +2,10 @@
 
 #include "network/http_client.hpp"
 #include "network/download_manager.hpp"
+#if defined(PSVA_ACCOUNT_BETA_ENABLED) || defined(PSVA_COMMUNITY_RELEASE_CANDIDATE)
+#include "network/beta_download_capture.hpp"
+#endif
+#include <string_view>
 #include "installer/install_dispatcher.hpp"
 #include "installer/app_settings.hpp"
 #include "installer/plugin_detector.hpp"
@@ -91,7 +95,8 @@ public:
         uint64_t expectedBytes = 0,
         const std::string& pluginSection = std::string(),
         const std::string& pluginLine = std::string(),
-        bool installAllSpaceApproved = false // checked once, before batch start
+        bool installAllSpaceApproved = false, // checked once, before batch start
+        [[maybe_unused]] bool primaryHomebrewDownload = false // RC telemetry only
     );
     void cancel();
     /** Cooperative manual pause; preserves validated partial bytes. */
@@ -154,6 +159,36 @@ public:
 
     bool busy() const;
 
+    // Main-thread adapter for the isolated authenticated download exercise.
+    // No network, disk work, or install state changes in these accessors.
+    void setBetaDownloadTrialEnabled(bool enabled) noexcept {
+#if defined(PSVA_ACCOUNT_BETA_ENABLED) || defined(PSVA_COMMUNITY_RELEASE_CANDIDATE)
+        betaDownloadOutbox_.enable(enabled);
+#else
+        (void)enabled;
+#endif
+    }
+    std::string peekBetaDownloadTrial() {
+#if defined(PSVA_ACCOUNT_BETA_ENABLED) || defined(PSVA_COMMUNITY_RELEASE_CANDIDATE)
+        return betaDownloadOutbox_.peek();
+#else
+        return {};
+#endif
+    }
+#ifdef PSVA_COMMUNITY_RELEASE_CANDIDATE
+    beta_download::Completion peekCommunityDownload() {
+        return betaDownloadOutbox_.peekCompletion();
+    }
+#endif
+    bool acknowledgeBetaDownloadTrial(std::string_view eventId) noexcept {
+#if defined(PSVA_ACCOUNT_BETA_ENABLED) || defined(PSVA_COMMUNITY_RELEASE_CANDIDATE)
+        return betaDownloadOutbox_.acknowledge(eventId);
+#else
+        (void)eventId;
+        return false;
+#endif
+    }
+
     /** Loaded from config.json (install_method, psp_target, plugin warnings). */
     const AppSettingsData& settings() const { return settings_; }
     void setSettings(const AppSettingsData& s);
@@ -167,6 +202,9 @@ public:
                                const std::string& titleId = std::string());
 
 private:
+#if defined(PSVA_ACCOUNT_BETA_ENABLED) || defined(PSVA_COMMUNITY_RELEASE_CANDIDATE)
+    beta_download::Outbox betaDownloadOutbox_;
+#endif
     std::atomic<bool> queueProtection_{false};
     std::atomic<bool> installedDataProtection_{false};
     // Download-only high-water size hint, independent of reused extraction counters.

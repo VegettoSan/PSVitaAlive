@@ -30,6 +30,20 @@
       "rec": true
     },
     {
+      "t": "Game Files",
+      "n": "Game Files (Free Community Campaign)",
+      "u": "https://archive.org/download/psvitaalive-augustus/Game%20Files%20for%20PSVA.zip",
+      "sz": 110608156,
+      "xp": "ux0:data/",
+      "ips": [
+        "julius/Desert Oasis.map",
+        "julius/Open Fields.map",
+        "julius/Northern Frontier.map",
+        "julius/Tiber Valley.map",
+        "julius/psvitaalive-community-campaign"
+      ]
+    },
+    {
       "t": "Official Website",
       "n": "Release Page",
       "u": "https://github.com/Keriew/augustus/releases"

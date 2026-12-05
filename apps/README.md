@@ -118,7 +118,21 @@ never overwritten.
 Common types: `Download`, `Mirror`, `Repository`, `Official Website`, `Documentation`, `Issues`, `Community`.  
 Commercial catalogs additionally use `DLC`, `Update`, and `Mod` (see the [root README](../README.md#link-types)).
 
-Only **one** `recommended: true` download per app is preferred for validation/UX consistency.
+**Recommended link policy for developer submissions:** if your Homebrew offers an installable `.vpk`, mark exactly one primary `Download` VPK with `recommended: true` (compact V2: `rec: true`). If several VPKs are available (languages, builds or variants), choose the developer's intended default and retain the other VPKs as separate `Download` links with descriptive names. Leave the flag absent or `false` on every other link, including Game Files, Data Files, mirrors, plugins and reference links. The flag identifies the default; it does not remove alternatives or replace user selection in Install All. This is submission guidance, not a new schema requirement; projects without a VPK do not need a recommended VPK.
+
+Example (compact V2, illustrative URLs):
+
+```json
+{
+  "l": [
+    { "t": "Download", "n": "VPK", "u": "https://example.org/app-en.vpk", "rec": true },
+    { "t": "Download", "n": "Spanish VPK", "u": "https://example.org/app-es.vpk" },
+    { "t": "Game Files", "n": "Game Files", "u": "https://example.org/data.zip", "xp": "ux0:data/" }
+  ]
+}
+```
+
+This example illustrates link selection only; it is not a complete app record. The existing limit remains at most one recommended link per app.
 
 ### VitaDB link migration
 
@@ -160,6 +174,6 @@ Historical homebrew catalog material remains under CC0 1.0, without retroactive 
 
 - `size` — integer **bytes**
 - `extract_path` — auto extract destination for ZIP types (omit to let the client ask)
-- `recommended` — at most one `true` per app
+- `recommended` (`rec` in compact V2) — at most one `true` per app; for submissions with a VPK, use it on the primary `Download` VPK only
 
 Draft records with the [live App JSON Generator](https://vegettosan.github.io/PSVitaAlive/tools/app-generator/) (Create mode auto-fills Internal ID from Name).

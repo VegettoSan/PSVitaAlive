@@ -1,0 +1,40 @@
+{
+  "id": "googleballs-app",
+  "tid": "GBAL00001",
+  "n": "Google Balls",
+  "d": "port of the remake of the 2010 google doodle for desktop, mobile, PS Vita, 3DS, Tizen, and others, too.",
+  "ld": "google balls!! that one doodle from 2010! yeah its an app now",
+  "aids": [
+    "weeniemount"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- no data",
+  "st": "Archive",
+  "v": "1.9.0",
+  "vd": "2026-08-08",
+  "sz": 625564,
+  "ic": "https://archive.org/download/psvitaalive-googleballs-app/icon0.png",
+  "ss": [
+    "https://archive.org/download/psvitaalive-googleballs-app/shot_01.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1048681170",
+  "su": "https://github.com/weeniemount/googleballs-app",
+  "rp": "https://github.com/weeniemount/googleballs-app/releases/tag/1.9.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/weeniemount/googleballs-app"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/psvitaalive-googleballs-app/googleballs-app%20v1.9.0.vpk",
+      "rec": true
+    }
+  ]
+}

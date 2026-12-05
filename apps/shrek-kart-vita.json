@@ -36,6 +36,16 @@
       "n": "VPK",
       "u": "https://archive.org/download/psvitaalive-shrek-kart-vita/shrek-kart-vita%20v1.0.vpk",
       "rec": true
+    },
+    {
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/psvitaalive-shrek-kart-vita/25%20-%20Shrek-Kart%201.1.0%20-%20Game%20Files%20for%20PSVA.zip",
+      "sz": 116553469,
+      "xp": "ux0:data/",
+      "ips": [
+        "shrekkart"
+      ]
     }
   ]
 }

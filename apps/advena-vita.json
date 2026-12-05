@@ -1,0 +1,44 @@
+{
+  "id": "advena-vita",
+  "tid": "ADVENA001",
+  "n": "Advena: Legend of Emeris",
+  "d": "Android to PS Vita port of Gamevil's action RPG Advena: Legend of Emeris.",
+  "ld": "Native Android wrapper port using a shared-object loader and vitaGL. The v1.0.0 release reports working save and load on physical hardware; frame rate can still drop in busy combat. Original game data is not included.",
+  "aids": [
+    "metalsyntax"
+  ],
+  "cid": "ports",
+  "sids": [
+    "rpg",
+    "action"
+  ],
+  "v": "1.0.0",
+  "vd": "2026-08-31",
+  "req": "- Homebrew-enabled PS Vita, kubridge, FdFix (or rePatch), and libshacccg.suprx.\n- Use a legally obtained compatible Android copy (v1.0.1). Follow the upstream README to prepare libgameDSO.so, assets/ and res/ under ux0:data/advena/.\n- Original game files are not included.",
+  "sz": 1085148,
+  "st": "Archive",
+  "ic": "https://archive.org/download/psvitaalive-advena-vita/icon0.png",
+  "ss": [
+    "https://archive.org/download/psvitaalive-advena-vita/shot_01.png"
+  ],
+  "su": "https://github.com/MetalSyntax/Advena-Vita",
+  "rp": "https://github.com/MetalSyntax/Advena-Vita/releases/tag/v1.0.0",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/psvitaalive-advena-vita/advena-vita%20v1.0.0.vpk",
+      "rec": true
+    },
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/MetalSyntax/Advena-Vita"
+    },
+    {
+      "t": "Official Website",
+      "n": "Release Page",
+      "u": "https://github.com/MetalSyntax/Advena-Vita/releases/tag/v1.0.0"
+    }
+  ]
+}

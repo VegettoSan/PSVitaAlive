@@ -1,0 +1,41 @@
+{
+  "id": "scp087bvita",
+  "tid": "SCPG12345",
+  "n": "SCP-087-B",
+  "d": "SCP-087-B Unity Remake for the Playstation Vita. Based on LLFredbear0345LL version.",
+  "ld": "SCP-087-B Unity Remake for the Playstation Vita. Based on LLFredbear0345LL version.",
+  "aids": [
+    "maloneczsd"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- no data",
+  "st": "Legacy",
+  "v": "Final",
+  "vd": "2024-09-01",
+  "sz": 47696812,
+  "ic": "https://archive.org/download/psvitaalive-scp087bvita/icon0.png",
+  "ss": [
+    "https://archive.org/download/psvitaalive-scp087bvita/shot_01.png",
+    "https://archive.org/download/psvitaalive-scp087bvita/shot_02.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:850736556",
+  "su": "https://github.com/MaloneCZSD/SCP087BVita",
+  "rp": "https://github.com/MaloneCZSD/SCP087BVita/releases/tag/Final",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/MaloneCZSD/SCP087BVita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/psvitaalive-scp087bvita/scp087bvita%20Final--f4ed8fa656b74c5ddf5a54ec.vpk",
+      "rec": true
+    }
+  ]
+}

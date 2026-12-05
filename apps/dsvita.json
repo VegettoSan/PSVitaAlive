@@ -32,6 +32,17 @@
       "rec": true
     },
     {
+      "t": "Game Files",
+      "n": "Game Files (2048 DS)",
+      "u": "https://archive.org/download/psvitaalive-dsvita/Game%20Files%20for%20PSVA.zip",
+      "sz": 925278,
+      "xp": "ux0:data/",
+      "ips": [
+        "dsvita/2048-nds.nds",
+        "dsvita/PSVitaAlive - 2048 DS"
+      ]
+    },
+    {
       "t": "Official Website",
       "n": "Release Page",
       "u": "https://github.com/Grarak/DSVita/releases"

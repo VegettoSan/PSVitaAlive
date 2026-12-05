@@ -13,7 +13,7 @@
   ],
   "v": "v.1.0.0",
   "vd": "2026-06-05",
-  "req": "Not specified",
+  "req": "- Optional: Install Data Files and select Options > Custom Maps to play the sample missions.",
   "sz": 595151,
   "st": "Legacy",
   "ic": "https://archive.org/download/psvitaalive-sdl-sopwith-vita/icon0.png",
@@ -30,6 +30,16 @@
       "n": "VPK",
       "u": "https://archive.org/download/psvitaalive-sdl-sopwith-vita/sdl-sopwith-vita.vpk",
       "rec": true
+    },
+    {
+      "t": "Data Files",
+      "n": "Sample Missions",
+      "u": "https://archive.org/download/psvitaalive-sdl-sopwith-vita/Data%20Files%20for%20PSVA.zip",
+      "sz": 174064,
+      "xp": "ux0:data/",
+      "ips": [
+        "sopwith"
+      ]
     },
     {
       "t": "Official Website",

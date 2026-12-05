@@ -36,6 +36,16 @@
       "n": "VPK",
       "u": "https://archive.org/download/psvitaalive-ferrari-gt-evolution-vita/ferrari-gt-evolution-vita%20v1.0.0.vpk",
       "rec": true
+    },
+    {
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/psvitaalive-ferrari-gt-evolution-vita/22%20-%20Ferrari-GT-Evolution%201.3.4%20-%20Game%20Files%20for%20PSVA.zip",
+      "sz": 108102901,
+      "xp": "ux0:data/",
+      "ips": [
+        "ferrarigt"
+      ]
     }
   ]
 }
