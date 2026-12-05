@@ -134,6 +134,16 @@ inline bool routeId(const std::string& id){
     for(unsigned char c:id)if(c<32||c==127)return false;
     return true;
 }
+// Accounts and beta generate lowercase SHA-256 IDs in different namespaces.
+inline bool replyParentId(std::string_view id, bool production){
+    if(id.empty())return true; // A root comment sends a null parent.
+    const std::string_view prefix=production?"comment-":"beta-";
+    if(id.size()!=prefix.size()+64||id.substr(0,prefix.size())!=prefix)return false;
+    for(char c:id.substr(prefix.size())){
+        if(!((c>='0'&&c<='9')||(c>='a'&&c<='f')))return false;
+    }
+    return true;
+}
 inline void safeDisplay(std::string& text){
     for(char& c:text)if((static_cast<unsigned char>(c)<32&&c!='\n')||c==127)c=' ';
 }

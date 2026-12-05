@@ -127,6 +127,31 @@ test("active app reads and precise comment and rating writes stay scoped to Acco
  }finally{t.sqlite.close();}
 });
 
+test("Vita can answer a stable Accounts comment and read the reply",async()=>{
+ const t=fixture();
+ try{
+  const cookie=await t.register(), link=await t.link(cookie);
+  const auth={Authorization:"Bearer "+link.session_token};
+  const open={...t.env,ACCOUNTS_WRITES_OPEN:"true"};
+  const path="apps/first-app/comments";
+  const post=(route,body,parent_id)=>t.call(route,"POST",{body,parent_id,request_id:crypto.randomUUID()},auth,open);
+  const root=await post(path,"Synthetic production root",null);
+  assert.equal(root.status,201);
+  const {id}=await root.json();
+  assert.match(id,/^comment-[a-f0-9]{64}$/);
+  assert.equal((await post("apps/second-app/comments","Wrong application",id)).status,409);
+  const reply=await post(path,"Synthetic production reply",id);
+  assert.equal(reply.status,201);
+  const child=await reply.json();
+  assert.equal((await post(path,"Nested reply is not supported",child.id)).status,409);
+  const read=await t.call("comments/"+id+"/replies","GET",undefined);
+  assert.equal(read.status,200);
+  const page=await read.json();
+  assert.equal(page.items.length,1);
+  assert.equal(page.items[0].body,"Synthetic production reply");
+ }finally{t.sqlite.close();}
+});
+
 test("completed native downloads use their own gate, scope, budget, and idempotency",async()=>{
  const t=fixture();
  try{

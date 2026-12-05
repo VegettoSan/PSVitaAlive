@@ -5,6 +5,15 @@
 #include <cassert>
 using namespace psvitaalive;
 int main(){
+ const std::string digest(64,'a');
+ assert(comment_detail::replyParentId("",true)&&comment_detail::replyParentId("",false));
+ assert(comment_detail::replyParentId("comment-"+digest,true));
+ assert(comment_detail::replyParentId("beta-"+digest,false));
+ assert(!comment_detail::replyParentId("comment-"+digest,false));
+ assert(!comment_detail::replyParentId("beta-"+digest,true));
+ assert(!comment_detail::replyParentId("comment-"+digest+"0",true));
+ assert(!comment_detail::replyParentId("comment-"+std::string(64,'A'),true));
+ assert(!comment_detail::replyParentId("comment-"+std::string(64,'"'),true));
  CommunityStats s;
  const std::string zero=R"({"id":"vitashell","downloads_completed":0,"web_download_clicks":0,"download_requests":0,"update_downloads":0,"game_data_downloads":0,"installations_completed":0,"comments_count":0,"ratings_count":0,"average_rating":null,"rating_histogram":[0,0,0,0,0],"updated_at":0})";
  assert(parseCommunityStats(zero,"vitashell",s)&&s.valid&&s.votes==0&&s.downloads==0);
