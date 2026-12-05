@@ -66,7 +66,8 @@ assert "attempted_=false;due_=now;" in tick[reconcile:tick.index("stagePost_=fal
 scheduler = tick[tick.index("if(loadPublicStats&&allowed&&!wanted_.empty()", reconcile):]
 assert "&&thread_<0&&now>=due_" in scheduler and "start(false)" in scheduler
 assert "start(true)" not in scheduler and "submitStage" not in scheduler
-assert "const auto& s=community_.stats();const bool ok=community_.id()==it.id&&s.valid;" in src
+assert 'const bool betaDetail=it.id=="dragon-ball-tap-battle"&&community_.betaLinked();' in src
+assert "const auto& s=betaDetail?community_.betaStats():community_.stats();" in src
 print("Stage POST refreshes the matching public detail counter without retrying writes")
 
 
@@ -174,3 +175,18 @@ assert save_session.index("sceIoSyncByFd(fd,0)") < save_session.index("sceIoClos
 assert "if(fileSync<0)" in save_session and "if(volumeSync<0)" in save_session
 assert save_session.index("sceIoRename(betaSessionTemp,betaSessionFile)") < save_session.index("readBetaSession(betaSessionFile,check)")
 print("Vita session flushes the temporary file directly and verifies the final path")
+
+
+# Only the explicit beta action writes ratings. The public modal remains read-only.
+beta_vote = modal.split("if(communityBetaMode_){\n        if(pressed&SCE_CTRL_TRIANGLE)", 1)[1].split("    if(pressed&SCE_CTRL_TRIANGLE)", 1)[0]
+assert "pressed&SCE_CTRL_CROSS" in beta_vote and "sendBetaRating(communityStars_)" in beta_vote
+assert "SCE_CTRL_SQUARE" not in beta_vote and "std::clamp(communityStars_" in beta_vote
+assert 'voting?"COMM_RATING_SENDING":"COMM_RATING_ACTION","X"' in screen
+assert 'communityAverage(row.rating)' in screen and 'communityAverage(communityStars_/2.0)' in screen
+assert 'communityAverage(s.average)+" / 5"' not in screen
+assert 's.halfHistogram[slot]' in screen and "if(filled==1)" in screen
+assert 'betaRatingRefresh_||(!betaStats_.valid&&!betaDetailStatsAttempted_)' in tick
+assert 'if(requestBetaStats())return;' in tick
+assert ' betaRatingRefresh_=http_==200&&code_==CURLE_OK;' in net
+assert 'betaMessage_="COMM_RATING_SENDING";' in net
+print("Private Vita ratings submit with Cross, use half-stars and refresh the matching detail")

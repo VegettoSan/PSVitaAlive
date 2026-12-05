@@ -106,6 +106,12 @@ public:
     void setStorageAppDisplayCallback(StorageAppDisplayFn callback) {
         storageAppDisplay_ = std::move(callback);
     }
+    void setBetaDownloadTrialCallbacks(std::function<void(bool)> enable, std::function<std::string()> peek,
+                                      std::function<void(const std::string&)> ack) {
+        betaDownloadTrialEnable_=std::move(enable);
+        betaDownloadTrialPeek_=std::move(peek);
+        betaDownloadTrialAck_=std::move(ack);
+    }
     void setInstallAcknowledgeCallback(InstallAcknowledgeFn callback);
     void setInstallZipRecoveryCallback(InstallZipRecoveryFn callback) { installZipRecovery_ = callback; }
     void setDeleteSavedZipCallback(DeleteSavedZipFn callback) { deleteSavedZip_ = callback; }
@@ -636,8 +642,12 @@ private:
     void drawCatalogPanel(int x, int y, int width, int height, bool splitMode);
     void drawDetailPanel(int x, int y, int width, int height);
     ::psvitaalive::CommunityPreview community_;
+    std::function<void(bool)> betaDownloadTrialEnable_;
+    std::function<std::string()> betaDownloadTrialPeek_;
+    std::function<void(const std::string&)> betaDownloadTrialAck_;
     bool communityVisible_=false,communityRatings_=false,communityHeaderFocus_=false,communityTouch_=false,communityTouchMoved_=false;
-    int communityFocus_=0,communityStars_=5,communityTouchX_=0,communityTouchY_=0;
+    int communityFocus_=0,communityStars_=10,communityTouchX_=0,communityTouchY_=0;
+    bool communityRatingEdited_=false;
     std::string communityDraft_,communityName_,communityAppId_,communityIcon_;
     bool communityLocalComments_=false,communityStageMode_=false,communityBetaMode_=false,communityPageRequested_=false,communityStageStatsRequested_=false;
     int communityRow_=0,communityScroll_=0,communityRootRow_=0,communityRootScroll_=0;

@@ -180,6 +180,53 @@ test("same Vita session persists only owned comments, direct replies, one editab
  }finally{t.sqlite.close();}
 });
 
+test("beta v3 preserves old votes and reads exact half stars without changing legacy clients",async()=>{
+ const t=setup();
+ try{
+  const first=await t.device(await t.login(111)),second=await t.device(await t.login(222));
+  const beta3={"X-PSVA-Comment-Rating":"3"},beta2={"X-PSVA-Comment-Rating":"2"};
+  const request=(link,path,method,body,extra=beta3)=>t.native(path,method,body,link.session_token,extra);
+  const a=(path,method="GET",body,extra)=>request(first,path,method,body,extra);
+  const b=(path,method="GET",body,extra)=>request(second,path,method,body,extra);
+  const stats="apps/test-port/stats",rate="apps/test-port/rating",comments="apps/test-port/comments";
+  assert.equal((await b(rate,"PUT",{score:4},{})).status,200);
+  const schema=readFileSync(new URL("../beta/ratings-half.sql",import.meta.url),"utf8");
+  t.sqlite.exec(schema);t.sqlite.exec(schema);
+  let data=await (await a(stats)).json();
+  assert.deepEqual([data.ratings_count,data.average_rating,data.my_rating],[1,4,null]);
+  assert.deepEqual(data.rating_histogram_half,[0,0,0,0,0,0,0,1,0,0]);
+  for(const score of [0,0.75,5.5,"3.5"])
+   assert.equal((await a(rate,"PUT",{score})).status,400);
+  assert.equal((await a(rate,"PUT",{score:0.5},beta2)).status,400);
+  let response=await a(rate,"PUT",{score:0.5});
+  assert.equal(response.status,200);assert.deepEqual(await response.json(),{score:0.5});
+  data=await (await a(stats)).json();
+  assert.deepEqual([data.ratings_count,data.average_rating,data.my_rating],[2,2.25,0.5]);
+  assert.deepEqual(data.rating_histogram,[1,0,0,1,0]);
+  assert.deepEqual(data.rating_histogram_half,[1,0,0,0,0,0,0,1,0,0]);
+  assert.equal((await a(rate,"PUT",{score:3.5})).status,200);
+  response=await a(comments,"POST",{body:"Synthetic rating",parent_id:null,request_id:crypto.randomUUID()});
+  assert.equal(response.status,201);const {id}=await response.json();
+  assert.equal((await a(comments,"POST",{body:"Synthetic reply",parent_id:id,request_id:crypto.randomUUID()})).status,201);
+  data=await (await a(stats)).json();
+  assert.deepEqual([data.ratings_count,data.average_rating,data.my_rating],[2,3.75,3.5]);
+  assert.deepEqual(data.rating_histogram_half,[0,0,0,0,0,0,1,1,0,0]);
+  assert.equal((await (await a(comments)).json()).items[0].author_rating,3.5);
+  assert.equal((await (await a("comments/"+id+"/replies")).json()).items[0].author_rating,3.5);
+  assert.equal((await (await a(comments,"GET",undefined,beta2)).json()).items[0].author_rating,4);
+  const legacy=await (await a(stats,"GET",undefined,beta2)).json();
+  assert.equal(legacy.average_rating,4);
+  assert.ok(!Object.hasOwn(legacy,"rating_histogram_half"));
+  assert.equal((await b("apps/other-port/stats")).status,200);
+  assert.equal((await t.request(p+stats,{headers:beta3})).status,401);
+  // An older client edits the same compatibility bucket; the old fraction
+  // must be discarded rather than resurrected on a subsequent v3 read.
+  assert.equal((await a(rate,"PUT",{score:4},{})).status,200);
+  data=await (await a(stats)).json();
+  assert.deepEqual([data.ratings_count,data.average_rating,data.my_rating],[2,4,4]);
+  assert.equal(t.sqlite.prepare("SELECT COUNT(*) AS total FROM beta_exact_ratings").get().total,0);
+ }finally{t.sqlite.close();}
+});
 test("pagination v2 is authenticated, scoped, exact across cursors, and opt-in",async()=>{
  const t=setup();
  try{

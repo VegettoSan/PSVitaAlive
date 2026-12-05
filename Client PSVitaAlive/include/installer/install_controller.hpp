@@ -2,6 +2,10 @@
 
 #include "network/http_client.hpp"
 #include "network/download_manager.hpp"
+#ifdef PSVA_ACCOUNT_BETA_ENABLED
+#include "network/beta_download_capture.hpp"
+#endif
+#include <string_view>
 #include "installer/install_dispatcher.hpp"
 #include "installer/app_settings.hpp"
 #include "installer/plugin_detector.hpp"
@@ -154,6 +158,31 @@ public:
 
     bool busy() const;
 
+    // Main-thread adapter for the isolated authenticated download exercise.
+    // No network, disk work, or install state changes in these accessors.
+    void setBetaDownloadTrialEnabled(bool enabled) noexcept {
+#ifdef PSVA_ACCOUNT_BETA_ENABLED
+        betaDownloadOutbox_.enable(enabled);
+#else
+        (void)enabled;
+#endif
+    }
+    std::string peekBetaDownloadTrial() {
+#ifdef PSVA_ACCOUNT_BETA_ENABLED
+        return betaDownloadOutbox_.peek();
+#else
+        return {};
+#endif
+    }
+    bool acknowledgeBetaDownloadTrial(std::string_view eventId) noexcept {
+#ifdef PSVA_ACCOUNT_BETA_ENABLED
+        return betaDownloadOutbox_.acknowledge(eventId);
+#else
+        (void)eventId;
+        return false;
+#endif
+    }
+
     /** Loaded from config.json (install_method, psp_target, plugin warnings). */
     const AppSettingsData& settings() const { return settings_; }
     void setSettings(const AppSettingsData& s);
@@ -167,6 +196,9 @@ public:
                                const std::string& titleId = std::string());
 
 private:
+#ifdef PSVA_ACCOUNT_BETA_ENABLED
+    beta_download::Outbox betaDownloadOutbox_;
+#endif
     std::atomic<bool> queueProtection_{false};
     std::atomic<bool> installedDataProtection_{false};
     // Download-only high-water size hint, independent of reused extraction counters.

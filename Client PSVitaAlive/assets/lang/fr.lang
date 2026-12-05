@@ -1042,6 +1042,13 @@ COMM_BETA_SAVED=Saved to the private beta.
 COMM_BETA_DRAFT=Write a private beta comment
 COMM_BETA_WRITE=START: Comment   R: Ratings   SELECT: Mode
 COMM_BETA_VOTE=Send rating
+COMM_RATING_ACTION=Noter cette application
+COMM_RATING_ADJUST=Ajuster par demi-étoile
+COMM_RATING_SENDING=Enregistrement de votre note…
+COMM_RATING_SAVED=Note enregistrée.
+COMM_RATING_FAILED=Impossible d’enregistrer la note.
+COMM_RATING_REFRESH_FAILED=Note enregistrée. Actualisez pour voir le nouveau score.
+COMM_RATING_UNCONFIRMED=Envoi non confirmé. Vérifiez la note.
 COMM_BETA_LOGOUT=Square: Vote   START: Sign out   L: Comments
 
 COMM_ACCOUNT_TITLE=Compte

@@ -45,8 +45,11 @@ public:
  bool betaLogout();
  bool requestBetaComments(const std::string&,bool,const std::string&,bool keepPage=false);
  bool requestBetaStats();
+ bool sendBetaDownloadTrial(const std::string& id);
+ std::string takeBetaDownloadTrialAck(){std::string id;id.swap(betaDownloadAck_);return id;}
  bool sendBetaComment(const std::string&,const std::string&);
- bool sendBetaRating(int);
+ bool sendBetaRating(int halfTicks);
+ bool betaRatingSending()const{return betaJob_==BetaJob::vote||betaRatingRefresh_;}
  bool betaCommentSending()const{return betaJob_==BetaJob::post||betaCommentRefresh_||betaMessage_=="COMM_COMMENT_REFRESH";}
  bool takeBetaPosted(){bool result=betaPosted_;betaPosted_=false;return result;}
  void clearComments();
@@ -61,7 +64,7 @@ public:
 private:
  static int entry(SceSize,void*);
  void run();
- enum class BetaJob { none, start, exchange, comments, replies, stats, post, vote, signout, activity, recovery };
+ enum class BetaJob { none, start, exchange, comments, replies, stats, post, vote, signout, activity, recovery, downloadTrial };
  bool launchBeta(BetaJob);
  void runBeta();
  void finishBeta(uint64_t,bool);
@@ -75,7 +78,10 @@ private:
  beta_profile::RecoveryPack betaRecoveryCodes_{},betaRecoveryReceived_{};
  beta_profile::Activity betaActivity_{},betaActivityReceived_{};
  bool betaBeginPending_=false,betaPosted_=false,betaCommentRefresh_=false;
+ bool betaRatingRefresh_=false,betaDetailStatsAttempted_=false;
  std::string betaSession_,betaSessionReceived_,betaJobToken_,betaJobSecret_,betaPayload_,betaMessage_;
+ std::string betaDownloadId_,betaDownloadAck_;
+ uint64_t betaDownloadRetryAt_=0;
  unsigned betaSecondsReceived_=0;
  CommunityStats betaStats_;
  bool start(bool sending,bool comments=false,bool stage=false,bool stagePost=false);

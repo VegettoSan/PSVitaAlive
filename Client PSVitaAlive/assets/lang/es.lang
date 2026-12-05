@@ -1085,6 +1085,13 @@ COMM_BETA_SAVED=Guardado en la beta privada.
 COMM_BETA_DRAFT=Escribe un comentario de prueba
 COMM_BETA_WRITE=START: Comentar   R: Votos   SELECT: Modo
 COMM_BETA_VOTE=Enviar valoración
+COMM_RATING_ACTION=Valorar esta aplicación
+COMM_RATING_ADJUST=Ajustar de media en media estrella
+COMM_RATING_SENDING=Guardando tu valoración…
+COMM_RATING_SAVED=Valoración guardada.
+COMM_RATING_FAILED=No se pudo guardar la valoración.
+COMM_RATING_REFRESH_FAILED=Valoración guardada. Actualiza para ver la nueva nota.
+COMM_RATING_UNCONFIRMED=No se pudo confirmar el envío. Comprueba la nota.
 COMM_BETA_LOGOUT=Cuadrado: Votar   START: Cerrar sesión   L: Comentarios
 
 COMM_ACCOUNT_TITLE=Cuenta

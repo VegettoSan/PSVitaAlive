@@ -17,13 +17,31 @@ bool parseCommunityStats(const std::string& s,const std::string& id,CommunitySta
  std::map<std::string,bool> seen;std::string got;CommunityStats t;bool nil=false;
  for(int i=0;i<24;++i){
   std::string k;if(!str(k)||!take(':')||!seen.emplace(k,true).second)return false;ws();
+  auto arrayCounts=[&](auto& counts){
+   if(!take('['))return false;
+   for(size_t j=0;j<counts.size();++j){
+    double v;if(!num(v)||!whole(v))return false;
+    counts[j]=static_cast<unsigned>(v);
+    if(j+1<counts.size()&&!take(','))return false;
+   }
+   return take(']');
+  };
   if(k=="id"){if(!str(got))return false;}
-  else if(k=="rating_histogram"){if(!take('['))return false;for(int j=0;j<5;++j){double v;if(!num(v)||!whole(v))return false;t.histogram[j]=static_cast<unsigned>(v);if(j<4&&!take(','))return false;}if(!take(']'))return false;}
+  else if(k=="rating_histogram"){if(!arrayCounts(t.histogram))return false;}
+  else if(k=="rating_histogram_half"){if(!arrayCounts(t.halfHistogram))return false;t.halfHistogramKnown=true;}
+  else if(k=="my_rating"){
+   if(s.compare(p,4,"null")==0)p+=4;
+   else{double v;if(!num(v)||v<0.5||v>5||!whole(v*2))return false;t.myRatingTicks=static_cast<unsigned>(v*2);}
+  }
   else if(k=="average_rating"&&s.compare(p,4,"null")==0){p+=4;nil=true;}
-  else{double v;if(!num(v))return false;if(k=="average_rating"){if(v<1||v>5)return false;t.average=v;}else{if(!whole(v))return false;if(k=="downloads_completed")t.downloads=static_cast<unsigned>(v);if(k=="comments_count")t.comments=static_cast<unsigned>(v);if(k=="ratings_count")t.votes=static_cast<unsigned>(v);}}
+  else{double v;if(!num(v))return false;if(k=="average_rating"){if(v<0.5||v>5)return false;t.average=v;}else{if(!whole(v))return false;if(k=="downloads_completed")t.downloads=static_cast<unsigned>(v);if(k=="comments_count")t.comments=static_cast<unsigned>(v);if(k=="ratings_count")t.votes=static_cast<unsigned>(v);}}
   if(take('}')){ws();if(p!=s.size()||got!=id)return false;
    for(const char* key:{"id","downloads_completed","comments_count","ratings_count","average_rating","rating_histogram"})if(!seen.count(key))return false;
-   uint64_t sum=0;for(auto n:t.histogram)sum+=n;if(sum!=t.votes||nil!=(t.votes==0))return false;t.valid=true;out=t;return true;}
+   uint64_t sum=0;for(auto n:t.histogram)sum+=n;if(sum!=t.votes||nil!=(t.votes==0))return false;
+   if(t.average>0&&t.average<1&&!t.halfHistogramKnown)return false;
+   if(t.halfHistogramKnown)for(size_t j=0;j<t.histogram.size();++j)
+    if(static_cast<uint64_t>(t.halfHistogram[j*2])+t.halfHistogram[j*2+1]!=t.histogram[j])return false;
+   t.valid=true;out=t;return true;}
   if(!take(','))return false;
  }return false;
 }

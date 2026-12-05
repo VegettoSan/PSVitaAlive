@@ -1042,6 +1042,13 @@ COMM_BETA_SAVED=Saved to the private beta.
 COMM_BETA_DRAFT=Write a private beta comment
 COMM_BETA_WRITE=START: Comment   R: Ratings   SELECT: Mode
 COMM_BETA_VOTE=Send rating
+COMM_RATING_ACTION=Оценить приложение
+COMM_RATING_ADJUST=Изменить на ползвезды
+COMM_RATING_SENDING=Сохранение оценки…
+COMM_RATING_SAVED=Оценка сохранена.
+COMM_RATING_FAILED=Не удалось сохранить оценку.
+COMM_RATING_REFRESH_FAILED=Оценка сохранена. Обновите результат.
+COMM_RATING_UNCONFIRMED=Отправка не подтверждена. Проверьте оценку.
 COMM_BETA_LOGOUT=Square: Vote   START: Sign out   L: Comments
 
 COMM_ACCOUNT_TITLE=Аккаунт

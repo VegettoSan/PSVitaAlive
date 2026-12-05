@@ -1,4 +1,7 @@
 #include "installer/install_controller.hpp"
+#ifdef PSVA_ACCOUNT_BETA_ENABLED
+#include <openssl/rand.h>
+#endif
 #include "network/parallel_archive_download.hpp"
 #include "network/connectivity_state.hpp"
 #include "update/installed_release_tracker.hpp"
@@ -1224,6 +1227,12 @@ bool InstallController::requestInstall(
     }
 
     if (auto* download=downloads_.findJob(jobId)) {
+#ifdef PSVA_ACCOUNT_BETA_ENABLED
+        if (beta_download::eligible(pendingAppId_, pendingTitleId_, linkType,
+                FormatDetector::extensionOf(fileName), wantBgdl || pkgInstall,
+                isZipExtraction || !zipDestination.empty()))
+            download->betaDownloadGeneration = betaDownloadOutbox_.captureGeneration();
+#endif
         download->queueManaged=ownsQueuedStep();
         if(ownsQueuedStep())bindQueuedSignals(download);
     }
@@ -2350,6 +2359,18 @@ int InstallController::workerMain() {
     current_.store(0);
     total_.store(0);
     speed_.store(0);
+#ifdef PSVA_ACCOUNT_BETA_ENABLED
+    // Reaching here proves this network job succeeded and its bytes finalized.
+    // This is intentionally independent of the result of the subsequent install.
+    if (beta_download::countsFinalization(job->betaDownloadGeneration, job->downloadedSize,
+                                         job->bytesBeforeTransfer) &&
+        job->betaDownloadGeneration == betaDownloadOutbox_.captureGeneration()) {
+        std::array<unsigned char,16> random{};
+        if (RAND_bytes(random.data(), static_cast<int>(random.size())) == 1) {
+            betaDownloadOutbox_.publish(job->betaDownloadGeneration, beta_download::makeUuidV4(random));
+        }
+    }
+#endif
     // With direct segmented ZIP/VPK, DownloadManager has already closed and
     // renamed every range and checked the authoritative combined size.
     // Avoid an unconditional 3-second delay on each successful transfer.

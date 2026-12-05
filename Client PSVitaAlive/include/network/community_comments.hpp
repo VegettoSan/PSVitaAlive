@@ -14,7 +14,7 @@ struct CommunityComment {
     std::string id, author, body;
     unsigned replies=0;
     uint64_t createdAt=0;
-    unsigned rating=0;
+    double rating=0;
 };
 struct CommunityPage {
     std::array<CommunityComment,CommunityPageSize> items{};
@@ -71,6 +71,16 @@ public:
             n=n*10+static_cast<unsigned>(s[p++]-'0');
         }
         return p>a&&n<=9007199254740991ULL;
+    }
+    bool score(double& out){
+        uint64_t whole=0;
+        if(!number(whole)||whole>5)return false;
+        out=static_cast<double>(whole);
+        if(p<s.size()&&s[p]=='.'){
+            if(++p>=s.size()||s[p]!='5')return false;
+            ++p;out+=0.5;
+        }
+        return out>=0.5&&out<=5;
     }
     bool string(std::string& out,size_t cap){
         if(!take('"'))return false;
@@ -136,7 +146,7 @@ inline bool item(Reader& r,bool replies,CommunityComment& c){
         else if(key=="author"){bit=2;if(!r.string(c.author,320)||c.author.empty())return false;}
         else if(key=="body"){bit=4;if(!r.string(c.body,2000)||c.body.empty())return false;}
         else if(key=="created_at"){bit=8;if(!r.number(c.createdAt))return false;}
-        else if(key=="author_rating"){bit=32;if(!r.number(n)||n<1||n>5)return false;c.rating=static_cast<unsigned>(n);}
+        else if(key=="author_rating"){bit=32;if(!r.score(c.rating))return false;}
         else if(key=="reply_count"&&!replies){bit=16;if(!r.number(n)||n>0xffffffffULL)return false;c.replies=static_cast<unsigned>(n);}
         else return false;
         if(flags&bit)return false;

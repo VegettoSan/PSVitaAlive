@@ -463,6 +463,12 @@ int main(){
         const std::string& titleId, std::string& name, std::string& icon) {
         return catalogs.savedZipAppDisplay(appId, titleId, name, icon);
     });
+#ifdef PSVA_ACCOUNT_BETA_ENABLED
+    screen.setBetaDownloadTrialCallbacks(
+        [&installer](bool enabled){installer.setBetaDownloadTrialEnabled(enabled);},
+        [&installer](){return installer.peekBetaDownloadTrial();},
+        [&installer](const std::string& id){installer.acknowledgeBetaDownloadTrial(id);});
+#endif
     screen.setInstallAcknowledgeCallback([&installer](){ installer.acknowledgeResult(); });
     screen.setInstallZipRecoveryCallback([&installer, &screen](bool keep, std::string& savedPath){ const bool resolved=installer.resolveZipRecovery(keep, &savedPath); if(resolved) screen.requestUx0SpaceRefresh(); return resolved; });
     screen.setDeleteSavedZipCallback([&installer, &screen](const std::string& appId, const std::string& titleId, const std::string& archivePath){

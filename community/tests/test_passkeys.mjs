@@ -217,3 +217,37 @@ test("a linked Vita can rotate only its own recovery pack; web and revoked sessi
   assert.equal((await rotate()).status,401);
  }finally{t.d.close();}
 });
+
+test("Vita-only synthetic download trial is deduplicated and never updates app stats",async()=>{
+ const t=create();
+ try{
+  t.d.exec(readFileSync(new URL("../beta/ratings-half.sql",import.meta.url),"utf8"));
+  t.d.exec(readFileSync(new URL("../beta/download-trial.sql",import.meta.url),"utf8"));
+  t.d.exec("INSERT INTO apps(id,title_id,catalog_revision) VALUES ('dragon-ball-tap-battle','DBTB01178','test'); INSERT INTO app_stats(app_id,downloads_completed) VALUES ('dragon-ball-tap-battle',17);");
+  await t.allow();
+  const account=await t.register("register",{invite,nickname:"Trial tester"},"download_trial_credential");
+  const web=t.short(account.res);
+  const pair=await (await t.req("/v1/beta/device/start",{method:"POST"})).json();
+  assert.equal((await t.req("/v1/beta/device/approve",{method:"POST",headers:{Cookie:web,Origin:origin,"Content-Type":"application/json"},body:JSON.stringify({user_code:pair.user_code})})).status,200);
+  const {session_token}=await (await t.req("/v1/beta/device/exchange",{method:"POST",
+   headers:{"Content-Type":"application/json"},body:JSON.stringify({device_code:pair.device_code})})).json();
+  assert.match(session_token,/^[a-f0-9]{64}$/);
+  const path="/v1/beta/download-trial", auth={Authorization:"Bearer "+session_token,"Content-Type":"application/json"};
+  const trial={...t.env,BETA_NATIVE_DOWNLOAD_TRIAL:"true"};
+  const event=crypto.randomUUID(), init={method:"POST",headers:auth,body:JSON.stringify({event_id:event})};
+  assert.equal((await t.req(path,init)).status,404);
+  assert.equal((await t.req(path,{...init,headers:{"Content-Type":"application/json",Origin:origin,Cookie:web}},trial)).status,401);
+  assert.equal((await t.req(path,{...init,body:JSON.stringify({app_id:"some-real-app",event_id:event})},trial)).status,400);
+  assert.equal(t.d.prepare("SELECT COUNT(*) AS total FROM beta_vita_download_trial").get().total,0);
+  const stats=async config=>(await t.req("/v1/beta/apps/dragon-ball-tap-battle/stats",{headers:{...auth,"X-PSVA-Comment-Rating":"3"}},config)).json();
+  assert.equal((await stats(trial)).downloads_completed,0);
+  const jobs=await Promise.all([t.req(path,init,trial),t.req(path,init,trial)]);
+  assert.deepEqual(jobs.map(x=>x.status).sort(),[200,201]);
+  assert.deepEqual(await jobs[0].json(),{synthetic_test:true,downloads_completed:1});
+  assert.equal((await stats(trial)).downloads_completed,1);
+  assert.equal((await stats(t.env)).downloads_completed,17);
+  assert.equal(t.d.prepare("SELECT COUNT(*) AS n FROM download_events").get().n,0);
+  assert.equal((await t.req("/beta/?from=store-preview&title_id=DBTB01178")).status,200);
+  assert.equal((await t.req("/beta/?from=bad")).status,404);
+ }finally{t.d.close();}
+});

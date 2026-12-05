@@ -15,6 +15,11 @@ int main(){
  assert(!parseCommunityStats(R"({"id":"app","downloads_completed":0,"comments_count":0,"ratings_count":0,"average_rating":null,"rating_histogram":[0,0,0,0,1]})","app",s));
  assert(!parseCommunityStats(R"({"id":"app","id":"app","downloads_completed":0,"comments_count":0,"ratings_count":0,"average_rating":null,"rating_histogram":[0,0,0,0,0]})","app",s));
  assert(!parseCommunityStats(std::string(4097,'x'),"app",s));
+ const std::string half=R"({"id":"app","downloads_completed":3,"comments_count":0,"ratings_count":2,"average_rating":0.75,"rating_histogram":[2,0,0,0,0],"rating_histogram_half":[1,1,0,0,0,0,0,0,0,0],"my_rating":0.5})";
+ assert(parseCommunityStats(half,"app",s)&&s.halfHistogramKnown&&s.halfHistogram[0]==1&&s.myRatingTicks==1&&s.average==0.75);
+ assert(parseCommunityStats(R"({"id":"app","downloads_completed":3,"comments_count":0,"ratings_count":0,"average_rating":null,"rating_histogram":[0,0,0,0,0],"rating_histogram_half":[0,0,0,0,0,0,0,0,0,0],"my_rating":null})","app",s)&&s.halfHistogramKnown&&s.myRatingTicks==0);
+ assert(!parseCommunityStats(R"({"id":"app","downloads_completed":3,"comments_count":0,"ratings_count":1,"average_rating":3.5,"rating_histogram":[0,0,0,1,0],"rating_histogram_half":[0,0,0,0,0,1,0,0,0,0],"my_rating":3.5})","app",s));
+ assert(!parseCommunityStats(R"({"id":"app","downloads_completed":3,"comments_count":0,"ratings_count":1,"average_rating":3.5,"rating_histogram":[0,0,0,1,0],"rating_histogram_half":[0,0,0,0,0,0,1,0,0,0],"my_rating":3.25})","app",s));
  CommunityPage page;
  const std::string roots=R"({"app_id":"test","items":[{"id":"root","author":"Ve 🎮","body":"Hola \uD83C\uDFAE\nLínea y \"comillas\"","created_at":1796366792,"reply_count":2}],"next_cursor":"AB_cd-1"})";
  assert(parseCommunityPage(roots,"test",false,page)&&page.valid&&page.size==1&&page.next=="AB_cd-1");
@@ -23,6 +28,9 @@ int main(){
  assert(communityCommentDate(0).empty()&&communityCommentDate(UINT64_MAX).empty());
  assert(parseCommunityPage(R"({"root_id":"id","items":[{"id":"a","author":"A","body":"Reply","created_at":1,"author_rating":5}],"next_cursor":null})","id",true,page));
  assert(page.items[0].rating==5&&communityCommentDate(page.items[0].createdAt)=="1970-01-01");
+ assert(parseCommunityPage(R"({"root_id":"id","items":[{"id":"a","author":"A","body":"Reply","created_at":1,"author_rating":3.5}],"next_cursor":null})","id",true,page));
+ assert(page.items[0].rating==3.5);
+ assert(!parseCommunityPage(R"({"root_id":"id","items":[{"id":"a","author":"A","body":"Reply","created_at":1,"author_rating":3.25}],"next_cursor":null})","id",true,page));
  assert(!parseCommunityPage(R"({"root_id":"id","items":[{"id":"a","author":"A","body":"Reply","created_at":1,"author_rating":6}],"next_cursor":null})","id",true,page));
  assert(!parseCommunityPage(roots,"other",false,page));
  assert(!parseCommunityPage(roots,"test",true,page));

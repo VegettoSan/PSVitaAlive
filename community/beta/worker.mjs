@@ -1,5 +1,6 @@
 // Private beta candidate. Never deploy as the public community Worker.
 import publicReader,{readComments} from "../src/worker.js";
+import {buildDownloadTrial} from "./download-trial.mjs";
 import {buildPasskeys} from "./passkeys.mjs";
 import {canonicalRecovery,codeDigest,recoveryCodes,validPepper} from "./recovery.mjs";
 const PREFIX="/v1/beta/";
@@ -247,14 +248,65 @@ async function editComment(request,db,user,id){
  RETURNING id`,body,id,user.user_id,...sessionArgs(user));
  return r.length?json({id,updated:true}):notFound();
 }
+const ratingVersion=request=>request.headers.get("X-PSVA-Comment-Rating");
+const exactRatings=request=>ratingVersion(request)==="3";
 async function rating(request,db,user,app){
- const {score}=await input(request,["score"]);
- if(!Number.isInteger(score)||score<1||score>5)throw new TypeError("Invalid rating");
- const r=await query(db,`INSERT INTO ratings(app_id,user_id,score)
+ const exact=exactRatings(request), {score}=await input(request,["score"]);
+ const ticks=typeof score==="number"?score*2:NaN;
+ if(exact?(!Number.isInteger(ticks)||ticks<1||ticks>10):
+   (!Number.isInteger(score)||score<1||score>5))throw new TypeError("Invalid rating");
+ const save=`INSERT INTO ratings(app_id,user_id,score)
  SELECT id,?,? FROM apps WHERE id=? AND active=1 AND ${liveSession}
- ON CONFLICT(app_id,user_id) DO UPDATE SET score=excluded.score,updated_at=unixepoch() RETURNING score`,
- user.user_id,score,app,...sessionArgs(user));
- return r.length?json({score}):notFound();
+ ON CONFLICT(app_id,user_id) DO UPDATE SET score=excluded.score,updated_at=unixepoch() RETURNING score`;
+ if(!exact){
+  const r=await query(db,save,user.user_id,score,app,...sessionArgs(user));
+  return r.length?json({score}):notFound();
+ }
+ // Same batch, same transaction. The legacy score is a rounded compatibility
+ // bucket; its update trigger removes any earlier exact score before insertion.
+ const [legacy,precision]=await batch(db,[
+  sql(db,save,user.user_id,Math.ceil(ticks/2),app,...sessionArgs(user)),
+  sql(db,`INSERT INTO beta_exact_ratings(app_id,user_id,ticks)
+   SELECT r.app_id,r.user_id,? FROM ratings r JOIN apps a ON a.id=r.app_id AND a.active=1
+   WHERE r.app_id=? AND r.user_id=? AND ${liveSession}
+   ON CONFLICT(app_id,user_id) DO UPDATE SET ticks=excluded.ticks RETURNING ticks`,ticks,app,user.user_id,...sessionArgs(user))
+ ]);
+ return legacy.results.length===1&&precision.results.length===1?json({score:ticks/2}):notFound();
+}
+async function exactRatingStats(db,user,value){
+ // Exact distribution and the viewer's vote come from one bounded snapshot.
+ const groups=await query(db,`SELECT coalesce(h.ticks,r.score*2) AS ticks,count(*) AS total,
+  max(r.user_id=?) AS mine FROM ratings r
+  JOIN users u ON u.id=r.user_id AND u.status='active'
+  LEFT JOIN beta_exact_ratings h ON h.app_id=r.app_id AND h.user_id=r.user_id
+  WHERE r.app_id=? GROUP BY 1`,user.user_id,value.id);
+ const half=Array(10).fill(0);
+ let count=0,sum=0,mine=null;
+ for(const row of groups){
+  if(!Number.isInteger(row.ticks)||row.ticks<1||row.ticks>10||
+     !Number.isSafeInteger(row.total)||row.total<1)throw Error("Invalid beta rating row");
+  half[row.ticks-1]=row.total;
+  count+=row.total;sum+=row.ticks*row.total;
+  if(row.mine===1)mine=row.ticks/2;
+ }
+ return {...value,ratings_count:count,average_rating:count?Math.round(50*sum/count)/100:null,
+  rating_histogram:Array.from({length:5},(_,i)=>half[2*i]+half[2*i+1]),
+  rating_histogram_half:half,my_rating:mine};
+}
+async function exactCommentRatings(db,page){
+ if(!page.items.length)return page;
+ const ids=page.items.map(item=>item.id);
+ const rows=await query(db,`SELECT c.id,coalesce(h.ticks,r.score*2) AS ticks
+  FROM comments c JOIN ratings r ON r.app_id=c.app_id AND r.user_id=c.user_id
+  LEFT JOIN beta_exact_ratings h ON h.app_id=r.app_id AND h.user_id=r.user_id
+  WHERE c.id IN (${ids.map(()=>"?").join(",")})`,...ids);
+ const ratings=new Map(rows.map(row=>[row.id,row.ticks]));
+ const result={...page,items:page.items.map(item=>{
+  const ticks=ratings.get(item.id);
+  return Number.isInteger(ticks)&&ticks>=1&&ticks<=10?{...item,author_rating:ticks/2}:item;
+ })};
+ if(new TextEncoder().encode(JSON.stringify(result)).length>48*1024)throw Error("Comment page too large");
+ return result;
 }
 async function report(request,db,user,id){
  const {reason:value}=await input(request,["reason"]),reason=cleanBody(value,300);
@@ -330,6 +382,7 @@ import {page,script,css} from "./panel.mjs";
 const assets={"/beta/":[page,"text/html; charset=utf-8"],"/beta/panel.js":[script,"text/javascript; charset=utf-8"],
  "/beta/panel.css":[css,"text/css; charset=utf-8"]};
 export function buildBeta({githubFetch=globalThis.fetch,passkeyLibrary}={}){
+ const downloadTrial=buildDownloadTrial({query,sql,batch,input,budget,limitResponse,json,notFound,unauthorized,liveSession,sessionArgs});
  const passkeyAuth=buildPasskeys({sql,query,batch,random,digest,cookie,secureCookie,input,budget,limitResponse,json,notFound,unauthorized,identity},passkeyLibrary);
  return {async fetch(request,env){
   const u=new URL(request.url),origin=env?.BETA_ORIGIN,db=env?.BETA_DB;
@@ -345,7 +398,8 @@ export function buildBeta({githubFetch=globalThis.fetch,passkeyLibrary}={}){
   try {
    const marker=await query(db,"SELECT purpose FROM beta_scope WHERE singleton=1");
    if(marker.length!==1||marker[0].purpose!=="isolated-accounts-v1")return notFound();
-   if(method==="GET"&&Object.hasOwn(assets,path)&&!u.search){
+   const storeQuery=path==="/beta/"&&/^\?from=store-preview(?:&title_id=[A-Z0-9]{9})?$/.test(u.search);
+   if(method==="GET"&&Object.hasOwn(assets,path)&&(!u.search||storeQuery)){
     let [body,type]=assets[path];
     if(passkeyMode&&path==="/beta/")body=body.replace('id="signed-out"','id="signed-out" hidden').replace('id="passkey-login" hidden','id="passkey-login"');
     return new Response(body,{headers:{...headers,"Content-Type":type,"X-Robots-Tag":"noindex, nofollow",
@@ -365,15 +419,22 @@ export function buildBeta({githubFetch=globalThis.fetch,passkeyLibrary}={}){
    if(path===PREFIX+"device/exchange"&&method==="POST")return await deviceExchange(request,db,provider);
    const user=await identity(request,db,origin,provider);
    if(!user)return unauthorized();
+   if(path===downloadTrial.path)return await downloadTrial.write(request,env,db,user);
    if(read){
     const dest=origin+path.slice(PREFIX.length-1).replace(/^\//,"/v1/")+u.search;
     const clean=new Request(dest), url=new URL(dest);
     const roots=/^\/v1\/apps\/([^/]+)\/comments$/.exec(url.pathname);
     const replies=/^\/v1\/comments\/([^/]+)\/replies$/.exec(url.pathname);
-    const version=request.headers.get("X-PSVA-Comment-Rating");
-    const r=(version==="1"||version==="2")&&(roots||replies)
-     ?await readComments(clean,{DB:db},url,roots?"roots":"replies",(roots||replies)[1],true,version==="2")
+    const version=ratingVersion(request);
+    const commentPage=roots||replies;
+    const r=(version==="1"||version==="2"||version==="3")&&commentPage
+     ?await readComments(clean,{DB:db},url,roots?"roots":"replies",commentPage[1],version!=="3",version!=="1")
      :await publicReader.fetch(clean,{DB:db});
+    if(version==="3"&&r.ok){
+     const value=await r.json();
+     if(commentPage)return json(await exactCommentRatings(db,value));
+     return json(await downloadTrial.intoStats(env,db,value.id,await exactRatingStats(db,user,value)));
+    }
     const h=new Headers(r.headers);h.set("Cache-Control","no-store");
     return new Response(r.body,{status:r.status,headers:h});
    }
