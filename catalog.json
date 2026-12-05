@@ -36868,6 +36868,16 @@
         "rec": true
       },
       {
+        "t": "Data Files",
+        "n": "Sonic 3 A.I.R. Resources",
+        "u": "https://github.com/v-atamanenko/sonic3air/releases/download/beta-1/sonic3air.zip",
+        "sz": 4258263,
+        "xp": "ux0:data/",
+        "ips": [
+          "sonic3air"
+        ]
+      },
+      {
         "t": "Official Website",
         "n": "Release Page",
         "u": "https://github.com/v-atamanenko/sonic3air/releases"
@@ -38482,6 +38492,16 @@
         "rec": true
       },
       {
+        "t": "Data Files",
+        "n": "OpenXcom Extended Resources",
+        "u": "https://github.com/Northfear/OpenXcom-vita/releases/download/v.7.10.0-vita.1/oxce-data.zip",
+        "sz": 3223069,
+        "xp": "ux0:data/",
+        "ips": [
+          "OXCE"
+        ]
+      },
+      {
         "t": "Official Website",
         "n": "Release Page",
         "u": "https://github.com/Northfear/OpenXcom-vita/releases"
@@ -38956,6 +38976,16 @@
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-openxcom/openxcom.vpk",
         "rec": true
+      },
+      {
+        "t": "Data Files",
+        "n": "OpenXcom Resources",
+        "u": "https://github.com/Northfear/OpenXcom-vita/releases/download/v1.0-vita.6/openxcom-data.zip",
+        "sz": 3141542,
+        "xp": "ux0:data/",
+        "ips": [
+          "OpenXcom"
+        ]
       },
       {
         "t": "Official Website",
