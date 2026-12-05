@@ -1892,6 +1892,47 @@
     ]
   },
   {
+    "id": "vita-nfsu2",
+    "tid": "NFSU20001",
+    "n": "NFS Underground 2",
+    "d": "Native PS Vita port of Need for Speed Underground 2.",
+    "ld": "A native PlayStation Vita port of **Need for Speed Underground 2**, rebuilt in C and runs the PC game's own data on the console. That covers the city, cars, menus, HUD, speech, music and movies.",
+    "aids": [
+      "elmnt22"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- No game data is included. You need your own copy of NFSU2 for PC, patched to v1.2. For the World Expansion and the add-on cars, you also need your own PC copy of Need for Speed Most Wanted (2005) and/or Need for Speed Carbon. This project is not affiliated with or endorsed by Electronic Arts.\n- your game files and puts them on the Vita. You can also copy them yourself.\n- it checks your game files, then sends only the ones the Vita needs over\n- Checks your game files. Every file the Vita needs is compared with the\n- Put It on Your Vita. Leave Game files too ticked the first time\n- and connect the Vita. Click Copy to Memory Card... and pick the\n- Send to Vita or Copy to Memory Card.... Files already there are\n- HENkaku / Ensō by TheFloW and contributors. Players need them to run",
+    "st": "Archive",
+    "v": "0.3.1-alpha",
+    "vd": "2026-12-01",
+    "sz": 5226855,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-nfsu2/2b2413286d18e6ce0a7dec84299d0a4fb4b08e8fa7c329b45676ef80aac3d383.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-nfsu2/714c86037c3c365bdd2fc2a386ad6d31842328a962666b00c37d37234fbcb0c7.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-nfsu2/6f7360be6809a3d64241c5b3c302d1dc63ceb05eab57f38379e99c267d4380f9.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1451442664",
+    "su": "https://github.com/elmnt22/vita-nfsu2",
+    "rp": "https://github.com/elmnt22/vita-nfsu2/releases/tag/v0.3.1-alpha",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/elmnt22/vita-nfsu2"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/elmnt22/vita-nfsu2/releases/download/v0.3.1-alpha/NFSU2Vita.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "block-breaker-deluxe-2-ios-vita",
     "tid": "PSVBBD002",
     "n": "Block Breaker Deluxe 2",
@@ -16001,6 +16042,46 @@
     "ua": "2026-08-13T15:34:48.352888+00:00"
   },
   {
+    "id": "kh-com-vita",
+    "tid": "KHCOM0001",
+    "n": "Kingdom Hearts: Chain of Memories",
+    "d": "Kingdom Hearts: Chain of Memories decomp port to vita",
+    "ld": "A native **PS Vita port of *Kingdom Hearts: Chain of Memories* (Game Boy Advance)**, built on top of the community decompilation of the game (Pheenoh/khcom).",
+    "aids": [
+      "ggdrn"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- Copy your own ROM dump to ux0:data/khcom/ (rom.gba or any .gba name):\n- it must end up at ur0:data/libshacccg.suprx. It is Sony software and is not distributed here.\n- functions the port needs, and the handler stays off with them. If ux0:tai/config.txt exists, taiHEN\n- Copy your own ROM dump of Kingdom Hearts: Chain of Memories to ux0:data/khcom/rom.gba\n- Your own ROM dump: Kingdom Hearts: Chain of Memories (USA), B8CE, SHA-1",
+    "st": "Archive",
+    "v": "0.08.08-preview",
+    "vd": "2026-10-17",
+    "sz": 5055427,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/kh-com-vita/64ec3aa3ed7f04c216d6515254baf0d866fbc09f8113b0108e6171cae024b0ed.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/kh-com-vita/48c353c6555d4a0a9d444e67a2967d4abce73063c62b5baff9560da123a0feee.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1394062054",
+    "su": "https://github.com/ggdrn/KH_COM_VITA",
+    "rp": "https://github.com/ggdrn/KH_COM_VITA/releases/tag/v0.08.08",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/ggdrn/KH_COM_VITA"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/ggdrn/KH_COM_VITA/releases/download/v0.08.08/khcom_v0.08.08.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "link-s-awakening-dx-hd",
     "tid": "LADX00001",
     "n": "Link's Awakening DX HD",
@@ -17479,6 +17560,46 @@
       "https://archive.org/download/GE007Vita/shot2.png",
       "https://archive.org/download/GE007Vita/shot3.png",
       "https://archive.org/download/GE007Vita/shot4.png"
+    ]
+  },
+  {
+    "id": "lagi",
+    "tid": "LAGI00001",
+    "n": "Lagi 0.040-alpha",
+    "d": "A native PlayStation Vita runtime for Panzer Dragoon Saga, adapting reconstructed Azel game logic and Saturn rendering systems to VitaSDK and native SceGxm.",
+    "ld": "Lagi runs reconstructed Panzer Dragoon Saga game logic directly on the Vita's ARM CPU. It translates the original game's Saturn display and platform behavior into Vita services, with **Neptune** handling native SceGxm rendering. This is not a Saturn emulator and does not use VitaGL.",
+    "aids": [
+      "noradninja"
+    ],
+    "cid": "games",
+    "sids": [
+      "other"
+    ],
+    "req": "- Original Panzer Dragoon Saga game data in BIN/CUE format, stored as follows:\n- ux0:/data/Lagi/Disc 1/.bin\n- ux0:/data/Lagi/Disc 1/.cue\n- Lagi does not include or distribute copyrighted Panzer Dragoon Saga game data.\n- This remains an early native-runtime project rather than a complete replacement for the original game. The significance of 0.3.0 is that rendering, movie playback, game-driven front-end flow, and now substantial portions of the original audio pipeline are all executing natively on Vita hardware.\n- Panzer Dragoon Saga and its assets belong to Sega and their respective rights holders. Lagi is an independent community project; users must supply game files they are entitled to use.",
+    "st": "Archive",
+    "v": "0.3.0alpha",
+    "vd": "2026-10-07",
+    "sz": 1243075,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/lagi/78015c900a570a180fcb93c1c197f60d1ac1b27d5b22b69dfca7e7b169525323.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/lagi/5ad9a266b3dbeb188966e37e2deace3891e92b18afd3a268a4c4f362a60b977d.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1393049637",
+    "su": "https://github.com/noradninja/Lagi",
+    "rp": "https://github.com/noradninja/Lagi/releases/tag/v0.3.0alpha",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/noradninja/Lagi"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/noradninja/Lagi/releases/download/v0.3.0alpha/Lagi.vpk",
+        "rec": true
+      }
     ]
   },
   {
@@ -45299,6 +45420,47 @@
     "ua": "2026-08-13T15:34:48.522491+00:00"
   },
   {
+    "id": "supermariokartpsvita",
+    "tid": "SMKV54321",
+    "n": "MarioKartVita",
+    "d": "A Super Mario Kart style game for the PS Vita",
+    "ld": "A Super Mario Kart style game for the PS Vita",
+    "aids": [
+      "comet-games"
+    ],
+    "cid": "games",
+    "sids": [
+      "other"
+    ],
+    "req": "- no data",
+    "st": "Legacy",
+    "v": "00.03-preview",
+    "vd": "2022-12-10",
+    "sz": 52232846,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/supermariokartpsvita/6ff2ceb7d9a17487b6adbf7a774b37121cc7cb2d5660c2c6c9abadd2e377a78b.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/supermariokartpsvita/022e39895b734d8743ea227a8fd1a91249aa7bff6138e06107238fbf41df2e41.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/supermariokartpsvita/7b443cc97d32222641841f5101feb8601706cd7f8553a20198ec34e870d41db8.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:569336873",
+    "su": "https://github.com/Comet-Games/SuperMarioKartPSVita",
+    "rp": "https://github.com/Comet-Games/SuperMarioKartPSVita/releases/tag/00.03",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Comet-Games/SuperMarioKartPSVita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Comet-Games/SuperMarioKartPSVita/releases/download/00.03/Build9.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "crosscraft-survivaltest",
     "tid": "CCST00100",
     "n": "CrossCraft SurvivalTest",
@@ -48810,6 +48972,47 @@
     "su": "https://github.com/v-atamanenko/osu-octave",
     "rp": "https://github.com/v-atamanenko/osu-octave/releases",
     "ua": "2026-08-13T15:34:48.547065+00:00"
+  },
+  {
+    "id": "raft-vita",
+    "tid": "RAFT12345",
+    "n": "raft",
+    "d": "Reverse-engineered source code of Raft with PSVita Port",
+    "ld": "Reverse-engineered source code of Raft with PSVita Port",
+    "aids": [
+      "burandby"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- no data",
+    "st": "Legacy",
+    "v": "4",
+    "vd": "2022-04-27",
+    "sz": 46309882,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/raft-vita/e9b8eea35af9412c6cde5787973051c748fb321cf23f4d5cb4cec1cca66c4d07.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/raft-vita/a18e9c7eef7a1dcfb0eb7b1b566bffb4f52a7877278586243f6fc12753cf041c.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/raft-vita/8950dbb50c9906e007b82445cea503499430600ab6b5b46885347fc29bf7f619.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:480113464",
+    "su": "https://github.com/BurAndBY/raft_vita",
+    "rp": "https://github.com/BurAndBY/raft_vita/releases/tag/v4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/BurAndBY/raft_vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/BurAndBY/raft_vita/releases/download/v4/raft_v4_quickfix.vpk",
+        "rec": true
+      }
+    ]
   },
   {
     "id": "yoyo-loader-vita",
