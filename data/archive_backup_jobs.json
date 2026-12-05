@@ -67,10 +67,12 @@
         "title_id": "AIRV00001",
         "sha256": "9774ba05abd57c37fbfb7ec25eeae882ca492e1dfda946d8a1463025d16e6e16",
         "md5": "17234103063393f4b493d59c77e2988e",
-        "recovery_status": "NOT_VISIBLE",
-        "checks": 0,
+        "recovery_status": "VERIFYING",
+        "checks": 1,
         "superseded_at": "2026-12-05T20:30:23+00:00",
-        "superseded_by": "1.05"
+        "superseded_by": "1.05",
+        "last_checked_at": "2026-12-05T20:31:59+00:00",
+        "recovery_detail": "Historical file not visible; no repeat PUT"
       }
     }
   }
