@@ -52,7 +52,7 @@ function redirect(url,cookies=[]){
  for(const value of cookies)h.append("Set-Cookie",value);
  return new Response(null,{status:303,headers:h});
 }
-async function input(request,keys,max=4096){
+async function input(request,keys,max=4096,optional=[]){
  if(!/^application\/json(?:;\s*charset=utf-8)?$/i.test(request.headers.get("Content-Type")??""))throw new TypeError("Invalid data");
  if(!request.body || Number(request.headers.get("Content-Length")||0)>max)throw new TypeError("Invalid data");
  const reader=request.body.getReader(), buffer=new Uint8Array(max);
@@ -62,7 +62,9 @@ async function input(request,keys,max=4096){
    const {done,value}=await reader.read();
    if(done){
     const data=JSON.parse(new TextDecoder("utf-8",{fatal:true}).decode(buffer.subarray(0,offset)));
-    if(!data||Array.isArray(data)||typeof data!=="object"||Object.keys(data).sort().join(",")!==[...keys].sort().join(","))throw new TypeError("Invalid fields");
+    if(!data||Array.isArray(data)||typeof data!=="object"||
+       keys.some(key=>!Object.hasOwn(data,key))||
+       Object.keys(data).some(key=>!keys.includes(key)&&!optional.includes(key)))throw new TypeError("Invalid fields");
     return data;
    }
    if(offset+value.length>buffer.length)throw new TypeError("Invalid data");
@@ -164,20 +166,25 @@ async function logout(db,user,sessionCookie=BETA_SESSION_COOKIE){
  await query(db,"UPDATE sessions SET revoked_at=unixepoch() WHERE token_hash=? AND revoked_at IS NULL RETURNING token_hash",user.hash);
  return json({revoked:true},200,user.kind==="web"?{"Set-Cookie":secureCookie(sessionCookie,"",0)}:{});
 }
-async function postComment(request,db,user,app,idPrefix="beta-"){
- const data=await input(request,["body","parent_id","request_id"]), body=cleanBody(data.body);
+async function postComment(request,db,user,app,idPrefix="beta-",validateSticker=null){
+ const data=await input(request,["body","parent_id","request_id"],4096,validateSticker?["sticker_id"]:[]);
+ const body=cleanBody(data.body);
+ const sticker=Object.hasOwn(data,"sticker_id")?data.sticker_id:null;
  const {parent_id:parent,request_id:rid}=data;
  if(typeof rid!=="string"||!MATCH_UUID.test(rid)||
   (parent!==null&&(typeof parent!=="string"||extractId(parent)!==parent)))throw new TypeError("Invalid comment");
+ if(Object.hasOwn(data,"sticker_id")&&(typeof sticker!=="string"||!await validateSticker(sticker)))
+  throw new TypeError("Invalid sticker");
  const id=idPrefix+await digest(user.user_id+"\n"+rid);
- const r=await query(db,`INSERT INTO comments(id,app_id,user_id,body,parent_comment_id)
- SELECT ?,a.id,?,?,? FROM apps a WHERE a.id=? AND a.active=1 AND ${liveSession}
+ const r=await query(db,`INSERT INTO comments(id,app_id,user_id,body,parent_comment_id${validateSticker?",sticker_id":""})
+ SELECT ?,a.id,?,?,?${validateSticker?",?":""} FROM apps a WHERE a.id=? AND a.active=1 AND ${liveSession}
  AND (? IS NULL OR EXISTS(SELECT 1 FROM comments p JOIN users pu ON pu.id=p.user_id AND pu.status='active'
  WHERE p.id=? AND p.app_id=a.id AND p.parent_comment_id IS NULL AND p.status='visible'))
- ON CONFLICT(id) DO NOTHING RETURNING id`,id,user.user_id,body,parent,app,...sessionArgs(user),parent,parent);
+ ON CONFLICT(id) DO NOTHING RETURNING id`,id,user.user_id,body,parent,...(validateSticker?[sticker]:[]),app,...sessionArgs(user),parent,parent);
  if(r.length)return json({id,created:true},201);
  const same=await query(db,`SELECT id FROM comments WHERE id=? AND app_id=? AND user_id=? AND body=?
-  AND parent_comment_id IS ? AND status='visible' AND ${liveSession}`,id,app,user.user_id,body,parent,...sessionArgs(user));
+  AND parent_comment_id IS ?${validateSticker?" AND sticker_id IS ?":""} AND status='visible' AND ${liveSession}`,
+  id,app,user.user_id,body,parent,...(validateSticker?[sticker]:[]),...sessionArgs(user));
  return same.length?json({id,created:false}):conflict();
 }
 async function editComment(request,db,user,id){

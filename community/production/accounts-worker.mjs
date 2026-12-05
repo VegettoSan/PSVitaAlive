@@ -9,6 +9,7 @@ import {readComments} from "../src/worker.js";
 import {buildPasskeys} from "../beta/passkeys.mjs";
 import {validPepper} from "../beta/recovery.mjs";
 import {recordDownload} from "./downloads.mjs";
+import {buildStickerValidator} from "./stickers.mjs";
 import {catalogRankings} from "./catalog-rankings.mjs";
 import {page,script,css} from "./accounts-panel.mjs";
 
@@ -42,7 +43,7 @@ function readable(request,response){
  h.append("Vary","Origin");
  return new Response(response.body,{status:response.status,headers:h});
 }
-export function buildAccounts({passkeyLibrary}={}){
+export function buildAccounts({passkeyLibrary,validateSticker=buildStickerValidator()}={}){
  const passkeys=buildPasskeys({sql,query,batch,random,digest,cookie,secureCookie,input,budget,limitResponse,json,
   notFound,unauthorized,identity:identify},passkeyLibrary,{production:true,prefix:PREFIX+"passkeys/",challengeCookie,sessionCookie:COOKIE});
  return {async fetch(request,env){
@@ -65,6 +66,7 @@ export function buildAccounts({passkeyLibrary}={}){
    const marker=await query(db,"SELECT purpose FROM accounts_scope WHERE singleton=1");
    if(marker.length!==1||marker[0].purpose!=="production-accounts-v1")return notFound();
    const enroll=env.ACCOUNTS_ENROLLMENT_OPEN==="true",writeOpen=env.ACCOUNTS_WRITES_OPEN==="true";
+   const stickersOpen=env.ACCOUNTS_STICKERS_ENABLED==="true";
    if(asset&&method==="GET"){
     const [body,type]=asset;
     const document=path!==SITE?body:(enroll?body.replace('id="enroll" hidden','id="enroll"'):body)
@@ -105,7 +107,11 @@ export function buildAccounts({passkeyLibrary}={}){
     }
     const raw=routes[3]??routes[1];
     pathId(raw);
-    const result=await readComments(request,{DB:db},url,routes[3]?"replies":"roots",raw,false,true);
+    const stickerOptIn=url.searchParams.getAll("stickers");
+    if(stickerOptIn.length&&(stickerOptIn.length!==1||stickerOptIn[0]!=="1"))return error("Invalid stickers flag",400);
+    const readURL=new URL(url);
+    readURL.searchParams.delete("stickers");
+    const result=await readComments(request,{DB:db},readURL,routes[3]?"replies":"roots",raw,false,true,stickersOpen&&stickerOptIn.length===1);
     return readable(request,result.ok?json(await exactCommentRatings(db,await result.json())):result);
    }
    // Separate content gate: closing comments/votes must not trap sessions or
@@ -145,7 +151,7 @@ export function buildAccounts({passkeyLibrary}={}){
    if(!await budget(db,"user-"+user.user_id,12))return limitResponse();
    if(write){
     const app=pathId(write[1]);
-    return write[2]==="comments"?await postComment(request,db,user,app,"comment-"):
+    return write[2]==="comments"?await postComment(request,db,user,app,"comment-",stickersOpen?validateSticker:null):
      await rating(request,db,user,app,true);
    }
    return edit[2]?await report(request,db,user,pathId(edit[1])):await editComment(request,db,user,pathId(edit[1]));

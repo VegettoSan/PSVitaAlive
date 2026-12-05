@@ -1,4 +1,5 @@
 #include "ui/controller_button_edges.hpp"
+#include "ui/panel_reveal.hpp"
 #include <cassert>
 
 int main() {
@@ -41,6 +42,27 @@ int main() {
         for (int frame = 0; frame < 60; ++frame) assert(sample(circle) == 0);
         assert(sample(0) == 0);
     }
+    // Full-screen fades consume input while concealing the destination.
+    // The shared button sampler still sees presses/releases behind the fade.
+    namespace reveal = psvitaalive::ui::panelReveal;
+    static_assert(reveal::opacity(0) == 255);
+    static_assert(reveal::opacity(reveal::durationUs / 2) == 128);
+    static_assert(reveal::opacity(reveal::durationUs - 1) == 1);
+    static_assert(reveal::opacity(reveal::durationUs) == 0);
+    ControllerButtonEdges duringReveal;
+    auto deliver = [&](uint32_t buttons, uint64_t elapsedUs) {
+        const auto pressed = duringReveal.sample(buttons, true);
+        return reveal::active(elapsedUs) ? 0u : pressed;
+    };
+    assert(deliver(cross, 1200) == 0);
+    assert(deliver(cross, reveal::durationUs) == 0);
+    assert(deliver(0, reveal::durationUs + 1) == 0);
+    assert(deliver(cross, reveal::durationUs + 2) == cross);
+    for (uint64_t elapsed=1; elapsed<=reveal::durationUs; ++elapsed) {
+        assert(reveal::opacity(elapsed) <= reveal::opacity(elapsed-1));
+        assert((reveal::opacity(elapsed) > 0) == reveal::active(elapsed));
+    }
+
     // Direction edges and independent buttons are preserved.
     assert(sample(down) == down);
     assert(sample(down | triangle) == triangle);

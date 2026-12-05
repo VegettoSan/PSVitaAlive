@@ -30,6 +30,7 @@ set(SOURCES
   source/storage/installed_directory_codec.cpp
   source/network/http_client.cpp
   source/network/community_preview.cpp
+  source/network/community_sticker_cache.cpp
   source/network/community_stats_parser.cpp
   source/network/archive_service_probe.cpp
   source/network/parallel_archive_download.cpp
@@ -141,7 +142,7 @@ if(PSVA_COMMENT_STAGE_ORIGIN OR PSVA_COMMENT_STAGE_CA_FILE OR PSVA_COMMENT_STAGE
 endif()
 
 
-set_source_files_properties(source/network/http_client.cpp source/network/community_preview.cpp PROPERTIES
+set_source_files_properties(source/network/http_client.cpp source/network/community_preview.cpp source/network/community_sticker_cache.cpp PROPERTIES
   COMPILE_DEFINITIONS "PSVITAALIVE_CURL_LIFECYCLE_PROXY"
 )
 
@@ -329,6 +330,7 @@ add_custom_command(
     -a "../assets/ui=ui"
     ${ACCOUNTS_VPK_IMAGE_ARGS}
     -a "../assets/lang=lang"
+    -a "../assets/network/sticker-ca.pem=network/sticker-ca.pem"
     -a "../assets/font=font"
     -a "../assets/mascots=mascots"
     -a "updater_eboot.bin=updater/eboot.bin"
@@ -347,6 +349,7 @@ add_custom_command(
     "${CMAKE_SOURCE_DIR}/assets/ui"
     ${ACCOUNTS_VPK_IMAGE_DEPENDS}
     "${CMAKE_SOURCE_DIR}/assets/lang"
+    "${CMAKE_SOURCE_DIR}/assets/network/sticker-ca.pem"
     "${CMAKE_SOURCE_DIR}/assets/font"
     "${CMAKE_SOURCE_DIR}/assets/mascots"
   COMMENT "Building vpk ${PROJECT_NAME}"

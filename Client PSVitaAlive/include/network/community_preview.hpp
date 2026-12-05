@@ -15,10 +15,10 @@ class CommunityPreview {
 public:
  CommunityPreview();
  ~CommunityPreview(){shutdown();}
- void tick(const std::string& id,bool allowed,bool loadPublicStats=true,bool allowTrial=false,bool allowCatalogPrefetch=false,bool allowCatalogRanking=false);
+ void tick(const std::string& id,bool allowed,bool loadPublicStats=true,bool allowTrial=false,bool allowCatalogPrefetch=false,bool allowCatalogRanking=false,bool allowPassiveComments=false);
  void refresh();
  bool sendTest();
- bool requestComments(const std::string& target,bool replies,const std::string& cursor,bool stage=false);
+ bool requestComments(const std::string& target,bool replies,const std::string& cursor,bool stage=false,bool keepPage=false);
  static bool stageAvailable();
  bool stageReady()const{return stageReady_;}
  bool submitStage(std::string code,const std::string& draft);
@@ -61,7 +61,8 @@ public:
  }
  std::optional<unsigned> betaDownloadCount()const{return betaDownloadCountFor(wanted_);}
  std::string takeBetaDownloadTrialAck(){std::string id;id.swap(betaDownloadAck_);return id;}
- bool sendBetaComment(const std::string&,const std::string&);
+ bool sendBetaComment(const std::string&,const std::string&,const std::string& stickerId={});
+ void setCommunityStickersEnabled(bool enabled){stickersEnabled_=enabled;}
  bool sendBetaRating(int halfTicks);
  bool betaRatingSending()const{return betaJob_==BetaJob::vote||betaRatingRefresh_;}
  bool betaCommentSending()const{return betaJob_==BetaJob::post||betaCommentRefresh_||betaMessage_=="COMM_COMMENT_REFRESH";}
@@ -108,7 +109,7 @@ private:
  unsigned betaSecondsReceived_=0;
  CommunityStats betaStats_,emptyBetaStats_;
  std::string betaStatsId_,betaDownloadActiveApp_,betaDownloadConfirmedApp_;
- bool start(bool sending,bool comments=false,bool stage=false,bool stagePost=false,const std::string& prefetchId={},bool ranking=false);
+ bool start(bool sending,bool comments=false,bool stage=false,bool stagePost=false,const std::string& prefetchId={},bool ranking=false,bool passiveComment=false);
  SceUID thread_=-1;
  std::atomic<bool> cancel_{false},done_{false};
  std::string wanted_,active_,status_;
@@ -122,6 +123,8 @@ private:
  CommunityPage commentPage_,receivedPage_;
  std::string commentTarget_,commentCursor_,commentStatus_;
  bool fetchingComments_=false,commentReplies_=false;
+ bool stickersEnabled_=false,stickersJob_=false;
+ std::atomic<bool> stickersLegacy_{false};
  bool stage_=false,stagePost_=false,stageReady_=false,stageSent_=false;
  std::string stageCode_,stagePayload_,stageStatus_;
  bool sending_=false,attempted_=false;

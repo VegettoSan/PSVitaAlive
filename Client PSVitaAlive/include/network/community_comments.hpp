@@ -1,4 +1,5 @@
 #pragma once
+#include "network/community_sticker_id.hpp"
 #include <array>
 #include <cstdint>
 #include <ctime>
@@ -15,6 +16,7 @@ struct CommunityComment {
     unsigned replies=0;
     uint64_t createdAt=0;
     double rating=0;
+    std::string stickerId;
 };
 struct CommunityPage {
     std::array<CommunityComment,CommunityPageSize> items{};
@@ -65,6 +67,7 @@ public:
     bool take(char c){ws();if(p>=s.size()||s[p]!=c)return false;++p;return true;}
     bool nil(){ws();if(s.substr(p,4)!="null")return false;p+=4;return true;}
     bool trueValue(){ws();if(s.substr(p,4)!="true")return false;p+=4;return true;}
+    bool falseValue(){ws();if(s.substr(p,5)!="false")return false;p+=5;return true;}
     bool number(uint64_t& n){
         ws();n=0;size_t a=p;
         while(p<s.size()&&s[p]>='0'&&s[p]<='9'){
@@ -158,6 +161,7 @@ inline bool item(Reader& r,bool replies,CommunityComment& c){
         else if(key=="body"){bit=4;if(!r.string(c.body,2000)||c.body.empty())return false;}
         else if(key=="created_at"){bit=8;if(!r.number(c.createdAt))return false;}
         else if(key=="author_rating"){bit=32;if(!r.score(c.rating))return false;}
+        else if(key=="sticker_id"){bit=64;if(!r.nil()&&(!r.string(c.stickerId,48)||!community_stickers::validId(c.stickerId)))return false;}
         else if(key=="reply_count"&&!replies){bit=16;if(!r.number(n)||n>0xffffffffULL)return false;c.replies=static_cast<unsigned>(n);}
         else return false;
         if(flags&bit)return false;
@@ -167,7 +171,7 @@ inline bool item(Reader& r,bool replies,CommunityComment& c){
     }
     safeDisplay(c.author);safeDisplay(c.body);
     for(char& ch:c.author)if(ch=='\n')ch=' ';
-    return (flags&~32u)==(replies?15:31);
+    return (flags&~96u)==(replies?15:31);
 }
 }
 inline bool parseCommunityPage(std::string_view input,const std::string& target,bool replies,CommunityPage& out){

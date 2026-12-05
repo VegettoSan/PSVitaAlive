@@ -24,7 +24,7 @@ assert 'expected405=' in net
 assert "COMM_STATUS_TLS" in net
 keys=set(re.findall(r'\bCOMM_[A-Z_]+\b', screen+net))
 keys.update(("COMM_DETAIL_HINT","COMM_HEADER_HINT","COMM_DRAFT"))
-keys.update(re.findall(r"\bCOMM_DRAFT_[A-Z_]+\b", src))
+keys.update(re.findall(r"\bCOMM_(?:DRAFT|STICKER)_[A-Z_]+\b", src))
 for language in ("en","es","fr","de","it","pt-BR","pt-PT","ru"):
     data = (root / "assets/lang" / (language+".lang")).read_text(encoding="utf-8")
     for key in keys:
@@ -126,7 +126,7 @@ draft_input = src.split("void FullCatalogScreen::handleCommunityDraftInput(",1)[
 keyboard_result = src.split("if(keyboard_.takeResult(result,accepted))",1)[1].split(
     "if(keyboard_.active())",1)[0]
 assert src.count("community_.sendBetaComment(") == 1
-assert "community_.sendBetaComment(communityCommentDraft_,communityReplyRoot_)" in draft_action
+assert "community_.sendBetaComment(communityCommentDraft_,communityReplyRoot_,communityDraftSticker_)" in draft_action
 assert "queueProtected_||queueVisible_||installProgressActive_||community_.busy()" in draft_action
 assert "previewCommunityDraft(std::move(result))" in keyboard_result and "sendBetaComment" not in keyboard_result
 assert "if(choice==1){clearCommunityDraft();return;}" in draft_action
@@ -181,7 +181,7 @@ assert 'action(796,497,152,40,false,ctrl_circle_classic,"COMM_BACK","O")' in scr
 
 thread_entry = src.split("void FullCatalogScreen::activateCommunityComment(){", 1)[1].split("void FullCatalogScreen::openCommunityAccount", 1)[0]
 assert "if(!communityReplyRoot_.empty())return;" in thread_entry
-assert "if(!row.replies&&!(communityBetaMode_&&community_.betaLinked()))return;" in thread_entry
+assert "if(!row.replies&&(queueProtected_||!(communityBetaMode_&&community_.betaLinked())))return;" in thread_entry
 assert "if(row.replies||(!replies&&communityBetaMode_&&community_.betaLinked()))" in src
 print("Vita users can open a writable thread before its first reply")
 
@@ -217,7 +217,7 @@ assert "queueProtected_" not in queue_open and "if(queueVisible_||installProgres
 queue_poll = src.split("void FullCatalogScreen::tickCommunity(){",1)[1].split("void FullCatalogScreen::handleCommunityInput",1)[0]
 assert "if(communityVisible_&&(queueVisible_||installProgressActive_" in queue_poll
 assert "const bool allowed=selected&&!queueProtected_&&!queueVisible_" in queue_poll
-assert "community_.tick(id,allowed,true,receiptAllowed,gridReady&&!rankingWanted,rankingAllowed);" in queue_poll
+assert "community_.tick(id,allowed,true,receiptAllowed,gridReady&&!rankingWanted,rankingAllowed,canReadQueue);" in queue_poll
 assert "gridIdle=receiptAllowed&&state_.mode==UiMode::FULL_CATALOG" in queue_poll
 assert "visibleRowsFull()*3" in queue_poll and "catalogFactsFresh(app)" in queue_poll
 assert "catalogPrefetch_?!allowCatalogPrefetch" in net
@@ -226,8 +226,16 @@ assert "60000000ULL:20000000ULL" in net
 assert "communityPageRequested_=communityStageStatsRequested_=false;" in queue_poll
 assert "communityCachedAppId_==communityAppId_" in src
 assert "communityCachedBeta_==communityPageAuthenticated_" in src and "(!communityCachedBeta_||community_.betaLinked())" in src
-assert "return; // No workers, account actions, composition, writes or pagination during download." in src
-print("Background downloads allow the community pane without giving it network or write access")
+assert "return; // No account actions, composition, writes or pagination during download." in src
+assert 'queueStatus_.state==I::Downloading&&queueStatus_.stage=="Downloading"' in src
+assert "queuePauseTransition_&&!queueGlobalPaused_" in src
+assert "!queueVisible_&&!gProtectionActive&&!installProgressActive_" in src
+assert "allowPassiveComments&&fetchingComments_&&!stage_&&!sending_&&betaJob_==BetaJob::none" in net
+queue_read = queue_poll.split("if(canReadQueue){",1)[1].split("if(!allowed||!communityVisible_)return;",1)[0]
+assert "community_.requestComments(" in queue_read and "community_.requestBeta" not in queue_read
+assert "communityQueueReadAfter_=now+2000000ULL" in queue_read
+assert "if(!keepPage)commentPage_={};" in net and "replies,communityCursor_,false,true);" in queue_read
+print("Background game transfers allow only bounded anonymous comment reads")
 
 assert "betaDownloadTrialEnable_(community_.betaLinked())" in queue_poll
 assert "receiptAllowed=!queueProtected_" in queue_poll
@@ -257,7 +265,7 @@ print("The left stick and D-pad share Community navigation without repeating con
 assert modal.count("pressed&SCE_CTRL_TRIANGLE")==1
 assert "if(pressed&SCE_CTRL_TRIANGLE){refreshCommunityView();return;}" in modal
 assert "stepCommunityPage(1);return;" not in modal
-assert screen.count("refreshHint();back();")==2 and "COMM_REFRESH_HINT" in screen
+assert screen.count("refreshHint();back();")==2 and "if(reading)refreshHint();" in screen and "COMM_REFRESH_HINT" in screen
 assert ',"COMM_REFRESH","' not in screen
 assert "if(next)arrow(644,2,ctrl_cross_classic)" in screen
 print("Both tabs refresh with Triangle, while paging uses the visible arrows")

@@ -24,6 +24,7 @@
 #include "ui/detail_wrap_cache.hpp"
 #include "ui/detail_expanded_layout.hpp"
 #include "network/community_preview.hpp"
+#include "network/community_sticker_cache.hpp"
 #include <psp2/io/stat.h>
 #include <psp2/touch.h>
 #include <psp2/kernel/threadmgr.h>
@@ -284,9 +285,13 @@ private:
     uint64_t queueConfirmId_=0;
     int queueTouchLastY_=0;
     bool queueTouchMoved_=false;
-    uint64_t queueExitFadeUs_=0;
+    uint64_t panelRevealUs_=0;
+    bool panelRevealTouchAwaitRelease_=false;
+    void beginPanelReveal();
+    bool panelRevealActive() const;
+    void finishPanelFrame();
     QueueVerticalNavigation queueVerticalNavigation_;
-    uint64_t queueSelectedId_=0,queueTransitionUs_=0;
+    uint64_t queueSelectedId_=0;
     uint64_t queueImageDecodeAfterUs_=0,queueScreenshotUploadAfterUs_=0;
     bool queuePassiveRead_=false;
     std::vector<std::string> historyIconUrls_;
@@ -678,7 +683,7 @@ private:
     unsigned communityCardsCount_=0;
     bool communityTouchOnCards_=false;
     struct CommentCard {
-        std::string author,body;
+        std::string author,body,stickerId;
         std::vector<std::string> authorLines,bodyLines;
         int top=0,height=0;
     };
@@ -695,6 +700,27 @@ private:
     void scrollCommunityDraft(int lines);
     void activateCommunityDraftAction(int choice);
     void handleCommunityDraftInput(uint32_t pressed);
+    void openCommunityStickers();
+    void closeCommunityStickers();
+    void tickCommunityStickers();
+    void handleCommunityStickerInput(uint32_t pressed);
+    void useCommunitySticker(int index);
+    void drawCommunityStickerImage(const ::psvitaalive::community_stickers::Entry*, int x,int y,int size);
+    void releaseCommunityStickerTextures();
+    ::psvitaalive::community_stickers::Cache communityStickerCache_;
+    std::vector<::psvitaalive::community_stickers::Entry> communityStickerOptions_;
+    struct StickerTexture {
+        std::string url;
+        vita2d_texture* texture=nullptr;
+        uint64_t lastUse=0;
+    };
+    std::array<StickerTexture,8> communityStickerTextures_{};
+    std::array<std::pair<std::string,uint64_t>,16> communityStickerAttempts_{};
+    std::string communityDraftSticker_,communityStickerLanguage_;
+    unsigned communityStickerGeneration_=0,communityStickerAttemptNext_=0;
+    uint64_t communityStickerNextUs_=0;
+    int communityStickerFocus_=0;
+    bool communityStickerPicker_=false,communityStickerReadRefresh_=false;
     void resetCommunityComments();
     void reloadCommunityPage(const std::string& cursor);
     void refreshCommunityView();
@@ -707,6 +733,8 @@ private:
     void openCommunity(bool ratings);
     void closeCommunity();
     void tickCommunity();
+    bool canReadCommentsDuringDownload() const;
+    uint64_t communityQueueReadAfter_=0;
     bool communityAccountOnly_=false,communityAccountAutoLink_=false;
     int communityAccountChoice_=0;
     bool communityAccountConfirmSignOut_=false,communityAccountRefreshProfile_=false;

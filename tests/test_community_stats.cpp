@@ -1,6 +1,7 @@
 #include "network/community_stats.hpp"
 #include "network/community_comments.hpp"
 #include "network/community_stage.hpp"
+#include "network/community_sticker_manifest.hpp"
 #include "ui/community_comment_layout.hpp"
 #include <cassert>
 #include "ui/catalog_sort_order.hpp"
@@ -104,6 +105,31 @@ int main(){
  assert(!stageCommentPayload(std::string("x\0x",3),payload));
  assert(parseCommunityPage(R"({"app_id":"test","items":[],"next_cursor":null,"total_count":15})","test",false,page)&&page.totalKnown&&page.total==15);
  assert(!parseCommunityPage(R"({"app_id":"test","items":[],"next_cursor":null,"total_count":4294967296})","test",false,page));
+ namespace sc=psvitaalive::community_stickers;
+ sc::Manifest manifest;
+ assert(sc::parse(R"({"version":1,"enabled":false,"stickers":[]})",manifest)&&manifest.ready&&!manifest.enabled);
+ assert(sc::parse(R"({"version":1,"enabled":true,"stickers":[
+    {"id":"welcome","lang":"all","label":"Welcome","image":"community/stickers/welcome.png","thumbnail":"community/stickers/welcome-128.png"},
+    {"id":"hola","lang":"es","label":"¡Hola!","image":"community/stickers/hola.png","thumbnail":"community/stickers/hola-128.png"},
+    {"id":"retired","lang":"all","label":"Old","image":"community/stickers/old.png","thumbnail":"community/stickers/old-128.png","retired":true}
+ ]})",manifest)&&manifest.enabled&&manifest.get("retired")->retired);
+ assert(!sc::parse(R"({"version":1,"enabled":true,"enabled":false,"stickers":[]})",manifest));
+ assert(sc::normalizedUrl("community/stickers/../bad.png").empty());
+ assert(sc::normalizedUrl("https://other.example/PSVitaAlive/community/stickers/hola.png").empty());
+ assert(sc::normalizedUrl("community/stickers/%2E.png").empty());
+ assert(sc::normalizedUrl("community/stickers/hola.png?token").empty());
+ assert(sc::normalizedUrl("community/stickers/hola.png")==manifest.get("hola")->image);
+ std::vector<sc::Entry> stickerSnapshot;
+ sc::appendForSelector(stickerSnapshot,manifest,"en");
+ assert(stickerSnapshot.size()==1&&stickerSnapshot[0].id=="welcome");
+ std::swap(manifest.entries[0],manifest.entries[1]);
+ sc::appendForSelector(stickerSnapshot,manifest,"es");
+ assert(stickerSnapshot.size()==2&&stickerSnapshot[0].id=="welcome"&&stickerSnapshot[1].id=="hola");
+ assert(parseCommunityPage(R"({"root_id":"r","items":[{"id":"a","author":"A","body":"B","created_at":1,"sticker_id":"hola"}],"next_cursor":null})","r",true,page));
+ assert(page.items[0].stickerId=="hola");
+ assert(parseCommunityPage(R"({"app_id":"app","items":[{"id":"a","author":"A","body":"B","created_at":1,"reply_count":0,"sticker_id":null}],"next_cursor":null})","app",false,page));
+ assert(page.items[0].stickerId.empty());
+ assert(!parseCommunityPage(R"({"root_id":"r","items":[{"id":"a","author":"A","body":"B","created_at":1,"sticker_id":"../hola"}],"next_cursor":null})","r",true,page));
  namespace cc=psvitaalive::ui::community_cards;
  assert(cc::pageCount(4,10)==1&&cc::pageCount(15,10)==2&&cc::pageCount(20,10)==2&&cc::pageCount(30,10)==3);
  float scroll=cc::animate(0,100,16666);

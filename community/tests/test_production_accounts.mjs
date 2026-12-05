@@ -34,7 +34,7 @@ function fixture(){
    return {verified:o.response.challenge===o.expectedChallenge,registrationInfo:{credential:{id:o.response.id,publicKey:new Uint8Array([1,2,3]),counter:0}}};
   }
  };
- const app=buildAccounts({passkeyLibrary:lib});
+ const app=buildAccounts({passkeyLibrary:lib,validateSticker:async id=>id==="vita_ok"});
  const env={...cfg.vars,ACCOUNTS_ENABLED:"true",ACCOUNTS_PASSKEY_PEPPER:pepper,ACCOUNTS_DB:db};
  const req=(path,init={},config=env,origin=ORIGIN)=>app.fetch(new Request(origin+path,init),config);
  const call=(path,method,body,headers={},config=env)=>req(PREFIX+path,{method,headers:{
@@ -210,5 +210,39 @@ test("targeted web composer uses the canonical app only and respects the write g
   assert.equal(page.items[0].body,d.body);
   assert.equal((await t.call("apps/first-app/comments","POST",d,
    {Origin:"https://vegettosan.github.io",Cookie:cookie},cfg)).status,401);
+ }finally{t.sqlite.close();}
+});
+
+test("stickers are opt-in on reads, gated on writes and bound to the same comment",async()=>{
+ const t=fixture();
+ try{
+  const session=await t.register(), device=await t.link(session);
+  const headers={Authorization:"Bearer "+device.session_token};
+  const endpoint="apps/first-app/comments", writing={...t.env,ACCOUNTS_WRITES_OPEN:"true"}, base={request_id:crypto.randomUUID(),body:"comment with sticker",parent_id:null};
+  assert.equal((await t.call(endpoint,"POST",{...base,sticker_id:"vita_ok"},headers,writing)).status,400);
+  // A newly deployed dormant Worker must accept opt-in reads before schema rollout.
+  assert.equal((await t.call(endpoint+"?stickers=1","GET",undefined,headers,t.env)).status,200);
+  t.sqlite.exec(file("../production/accounts-stickers.sql"));
+  const env={...writing,ACCOUNTS_STICKERS_ENABLED:"true"};
+  assert.equal((await t.call(endpoint,"POST",{...base,sticker_id:"missing"},headers,env)).status,400);
+  assert.equal((await t.call(endpoint,"POST",{...base,sticker_id:null},headers,env)).status,400);
+  assert.equal((await t.call(endpoint,"POST",{...base,body:" ",sticker_id:"vita_ok"},headers,env)).status,400);
+  assert.equal((await t.call(endpoint,"POST",{...base,sticker_id:"vita_ok"},{},env)).status,401);
+  const root=await t.call(endpoint,"POST",{...base,sticker_id:"vita_ok"},headers,env);
+  assert.equal(root.status,201);
+  const {id}=await root.json();
+  assert.equal((await t.call(endpoint,"POST",{...base,sticker_id:"vita_ok"},headers,env)).status,200);
+  assert.equal((await t.call(endpoint,"POST",base,headers,env)).status,409);
+  const reply={...base,parent_id:id,request_id:crypto.randomUUID()};
+  assert.equal((await t.call(endpoint,"POST",{...reply,sticker_id:"vita_ok"},headers,env)).status,201);
+  const normal=await (await t.call(endpoint,"GET",undefined,{},env)).json();
+  assert.equal(Object.hasOwn(normal.items[0],"sticker_id"),false);
+  const opt=await (await t.call(endpoint+"?stickers=1&limit=1","GET",undefined,{},env)).json();
+  assert.equal(opt.items[0].sticker_id,"vita_ok");
+  const replies=await (await t.call("comments/"+id+"/replies?stickers=1","GET",undefined,{},env)).json();
+  assert.equal(replies.items[0].sticker_id,"vita_ok");
+  assert.equal((await t.call(endpoint+"?stickers=1&stickers=1","GET",undefined,{},env)).status,400);
+  assert.equal((await t.browser("comments/"+id,"PATCH",{body:"edited"},session,env)).status,200);
+  assert.equal(t.sqlite.prepare("SELECT sticker_id FROM comments WHERE id=?").get(id).sticker_id,"vita_ok");
  }finally{t.sqlite.close();}
 });

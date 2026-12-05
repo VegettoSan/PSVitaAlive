@@ -4,6 +4,7 @@
 #include "ui/skin_hints.hpp"
 #include "ui/full_catalog_screen.hpp"
 #include "ui/queue_progress_policy.hpp"
+#include "ui/panel_reveal.hpp"
 #include "ui/queue_image_policy.hpp"
 #include <ctime>
 #include "ui/catalog_grid_navigation.hpp"
@@ -4223,6 +4224,8 @@ void FullCatalogScreen::drawStorageOverlay() {
 }
 
 void FullCatalogScreen::shutdown(){
+    communityStickerCache_.shutdown();
+    releaseCommunityStickerTextures();
     community_.shutdown();
     stopAsyncInstallProbe();
     if(installedDataWorker_>=0){
@@ -5327,6 +5330,11 @@ void FullCatalogScreen::handleTouch() {
     const int touchRet = sceTouchPeek(SCE_TOUCH_PORT_FRONT, &td, 1);
     if(spaceWarningTouchAwaitRelease_) {
         if(touchRet>0 && td.reportNum==0)spaceWarningTouchAwaitRelease_=false;
+        return;
+    }
+    if (panelRevealActive()) return;
+    if (panelRevealTouchAwaitRelease_) {
+        if (touchRet > 0 && td.reportNum == 0) panelRevealTouchAwaitRelease_=false;
         return;
     }
     if (queueVisible_) { if(touchRet>0) handleQueueTouch(td); return; }
@@ -7706,6 +7714,8 @@ void FullCatalogScreen::handleInput(){
     SceCtrlData controllerPad{};
     uint32_t framePressed = 0;
     if (::psvitaalive::ui::readClientControllerActions(controllerPad, framePressed) <= 0) return;
+    // Consume button edges during the fade without delaying queue service.
+    if (panelRevealActive()) return;
     if(queueVisible_) { handleQueueInput(framePressed, controllerPad.buttons | leftStickNavMask(controllerPad)); return; }
     if (chromeConfirmAwaitRelease_) {
         if (controllerPad.buttons & (SCE_CTRL_CROSS | SCE_CTRL_CIRCLE | SCE_CTRL_START))
@@ -10792,10 +10802,16 @@ constexpr int kDraftFirstBaseline=192;
 int draftLineHeight(){return psvitaalive::ui::community_cards::linePitch(psvitaalive::ui::getUiFontScalePercent());}
 int draftVisibleLines(){return 1+(kDraftCardY+kDraftCardH-16-kDraftFirstBaseline)/draftLineHeight();}
 constexpr int kDraftButtonsY=440,kDraftButtonsH=48;
+constexpr int kStickerPage=6,kStickerColumns=3;
+constexpr int kStickerX=20,kStickerY=99,kStickerStrideX=309,kStickerStrideY=154;
+constexpr int kStickerW=294,kStickerH=140;
+constexpr int kStickerCommentSize=88;
+constexpr int kStickerDraftSize=112;
 }
 
 void FullCatalogScreen::clearCommunityDraft(){
-    communityCommentDraft_.clear();communityDraftLines_.clear();
+    communityCommentDraft_.clear();communityDraftLines_.clear();communityDraftSticker_.clear();
+    closeCommunityStickers();
     communityDraftAction_=communityDraftScroll_=0;
     communityDraftPreview_=communityDraftConfirmExit_=communityDraftValid_=false;
 }
@@ -10809,7 +10825,7 @@ void FullCatalogScreen::previewCommunityDraft(std::string text){
     communityDraftValid_=::psvitaalive::stageCommentPayload(
         communityCommentDraft_,payload,::psvitaalive::betaCommentMaxCharacters);
     using namespace ::psvitaalive::ui::community_cards;
-    communityDraftLines_=wrap(communityCommentDraft_,kDraftCardW-64,[&](const std::string& line){
+    communityDraftLines_=wrap(communityCommentDraft_,kDraftCardW-64-(communityDraftSticker_.empty()?0:kStickerDraftSize+8),[&](const std::string& line){
         return uiTextWidth(&font_,bodyScale,line.c_str());
     });
     communityDraftAction_=communityDraftScroll_=0;communityDraftConfirmExit_=false;
@@ -10828,13 +10844,22 @@ void FullCatalogScreen::activateCommunityDraftAction(int choice){
         }
         if(choice==1){clearCommunityDraft();return;}
     }else if(choice==0){composeCommunityComment();return;}
+    else if(choice==1){openCommunityStickers();return;}
+    if(choice!=2)return;
+    if(!communityDraftSticker_.empty()){
+        const auto& manifest=communityStickerCache_.manifest();
+        const auto* entry=manifest.get(communityDraftSticker_);
+        if(!manifest.enabled||!entry||entry->retired){
+            showToast(::psvitaalive::L("COMM_STICKER_UNAVAILABLE"),2400);return;
+        }
+    }
     if(!communityDraftPreview_||!communityDraftValid_||!community_.betaLinked()||
        queueProtected_||queueVisible_||installProgressActive_||community_.busy()){
         showToast(::psvitaalive::L(communityDraftValid_?"COMM_DRAFT_WAIT":"COMM_DRAFT_INVALID"),2400);
         return;
     }
     // The only write from the draft flow is an explicit Send action.
-    if(community_.sendBetaComment(communityCommentDraft_,communityReplyRoot_)){
+    if(community_.sendBetaComment(communityCommentDraft_,communityReplyRoot_,communityDraftSticker_)){
         communityDraftPreview_=communityDraftConfirmExit_=false;
         communityDraftLines_.clear();
         chromeConfirmAwaitRelease_=true;
@@ -10848,12 +10873,153 @@ void FullCatalogScreen::handleCommunityDraftInput(uint32_t pressed){
         communityDraftAction_=0;
         return;
     }
-    const int last=communityDraftConfirmExit_?2:1;
+    constexpr int last=2;
     if(pressed&SCE_CTRL_LEFT)communityDraftAction_=std::max(0,communityDraftAction_-1);
     else if(pressed&SCE_CTRL_RIGHT)communityDraftAction_=std::min(last,communityDraftAction_+1);
     else if(pressed&SCE_CTRL_UP)scrollCommunityDraft(-1);
     else if(pressed&SCE_CTRL_DOWN)scrollCommunityDraft(1);
     else if(pressed&SCE_CTRL_CROSS)activateCommunityDraftAction(communityDraftAction_);
+}
+
+void FullCatalogScreen::openCommunityStickers(){
+#ifdef PSVA_COMMUNITY_RELEASE_CANDIDATE
+    if(queueProtected_||queueVisible_||installProgressActive_)return;
+    const auto lang=LocalizationManager::instance().currentLanguage();
+    communityStickerLanguage_=languageCode(lang);
+    communityStickerOptions_.clear();
+    ::psvitaalive::community_stickers::appendForSelector(communityStickerOptions_,
+        communityStickerCache_.manifest(),communityStickerLanguage_);
+    communityStickerGeneration_=communityStickerCache_.generation();
+    communityStickerCache_.refresh();
+    communityStickerPicker_=true;communityStickerFocus_=0;
+    communityTouch_=communityTouchMoved_=communityTouchOnCards_=false;
+    chromeConfirmAwaitRelease_=true;
+#endif
+}
+void FullCatalogScreen::closeCommunityStickers(){
+    communityStickerPicker_=false;communityStickerFocus_=0;
+    communityStickerOptions_.clear();
+}
+void FullCatalogScreen::releaseCommunityStickerTextures(){
+    for(auto& slot:communityStickerTextures_){
+        scheduleTextureFree(slot.texture);slot={};
+    }
+    for(auto& slot:communityStickerAttempts_)slot={};
+}
+void FullCatalogScreen::useCommunitySticker(int index){
+    if(index<0){
+        communityDraftSticker_.clear();
+    }else{
+        const auto& manifest=communityStickerCache_.manifest();
+        if(index>=static_cast<int>(communityStickerOptions_.size())||queueProtected_||queueVisible_||installProgressActive_)return;
+        const auto* chosen=manifest.get(communityStickerOptions_[index].id);
+        if(!manifest.enabled||!chosen||chosen->retired){
+            showToast(::psvitaalive::L("COMM_STICKER_UNAVAILABLE"),1800);return;
+        }
+        communityDraftSticker_=chosen->id;
+    }
+    closeCommunityStickers();
+    previewCommunityDraft(communityCommentDraft_);
+    communityDraftAction_=1;
+    chromeConfirmAwaitRelease_=true;
+}
+void FullCatalogScreen::handleCommunityStickerInput(uint32_t pressed){
+    if(pressed&SCE_CTRL_CIRCLE){closeCommunityStickers();return;}
+    if(pressed&SCE_CTRL_TRIANGLE){if(!communityDraftSticker_.empty())useCommunitySticker(-1);return;}
+    if(communityStickerOptions_.empty())return;
+    const int last=static_cast<int>(communityStickerOptions_.size())-1;
+    const int old=communityStickerFocus_;
+    if(pressed&SCE_CTRL_LEFT)communityStickerFocus_=std::max(0,old-1);
+    else if(pressed&SCE_CTRL_RIGHT)communityStickerFocus_=std::min(last,old+1);
+    else if(pressed&SCE_CTRL_UP)communityStickerFocus_=std::max(0,old-kStickerColumns);
+    else if(pressed&SCE_CTRL_DOWN)communityStickerFocus_=std::min(last,old+kStickerColumns);
+    else if(pressed&SCE_CTRL_LTRIGGER)communityStickerFocus_=std::max(0,old-kStickerPage);
+    else if(pressed&SCE_CTRL_RTRIGGER)communityStickerFocus_=std::min(last,old+kStickerPage);
+    else if(pressed&SCE_CTRL_CROSS)useCommunitySticker(old);
+}
+void FullCatalogScreen::drawCommunityStickerImage(const ::psvitaalive::community_stickers::Entry* item,int x,int y,int size){
+    if(item)for(auto& slot:communityStickerTextures_)
+        if(slot.texture&&slot.url==item->thumbnail){
+            slot.lastUse=sceKernelGetProcessTimeWide();
+            const float w=static_cast<float>(vita2d_texture_get_width(slot.texture));
+            const float h=static_cast<float>(vita2d_texture_get_height(slot.texture));
+            const float ratio=static_cast<float>(size)/std::max(w,h);
+            vita2d_draw_texture_scale(slot.texture,x+(size-w*ratio)*.5f,y+(size-h*ratio)*.5f,ratio,ratio);
+            return;
+        }
+    vita2d_draw_rectangle(x,y,size,size,SURFACE2);
+    skin::icon(skin::controls_atlas::icon_community_comment,x+size/3,y+size/3,size/3,TEXT,skin::Atlas::Controls);
+}
+void FullCatalogScreen::tickCommunityStickers(){
+#ifdef PSVA_COMMUNITY_RELEASE_CANDIDATE
+    const bool needed=communityVisible_&&!communityRatings_&&!communityAccountOnly_;
+    const bool allowed=needed&&!queueProtected_&&!queueVisible_&&!installProgressActive_&&
+        !selfUpdateBusy_.load()&&!catalogLoading_&&!keyboard_.active();
+    communityStickerCache_.tick(needed,allowed);
+    const auto& manifest=communityStickerCache_.manifest();
+    community_.setCommunityStickersEnabled(manifest.enabled);
+    if(!needed){
+        if(std::any_of(communityStickerTextures_.begin(),communityStickerTextures_.end(),[](const auto& slot){return slot.texture!=nullptr;}))
+            releaseCommunityStickerTextures();
+        return;
+    }
+    if(communityStickerPicker_&&communityStickerGeneration_!=communityStickerCache_.generation()){
+        ::psvitaalive::community_stickers::appendForSelector(communityStickerOptions_,manifest,communityStickerLanguage_);
+        communityStickerGeneration_=communityStickerCache_.generation();
+    }
+    if(!allowed)return;
+    const auto now=sceKernelGetProcessTimeWide();
+    if(communityHeldDirections_||communityTouch_)return;
+    ::psvitaalive::community_stickers::Cache::Pixels pixels;
+    if(communityStickerCache_.takePixels(pixels)&&pixels.width&&pixels.height&&
+       pixels.rgba.size()==static_cast<size_t>(pixels.width)*pixels.height*4){
+        auto* tex=vita2d_create_empty_texture(pixels.width,pixels.height);
+        if(tex){
+            const auto stride=vita2d_texture_get_stride(tex);
+            auto* data=static_cast<unsigned char*>(vita2d_texture_get_datap(tex));
+            const auto row=static_cast<size_t>(pixels.width)*4;
+            if(data&&stride>=row){
+                for(unsigned y=0;y<pixels.height;++y)
+                    std::memcpy(data+static_cast<size_t>(y)*stride,pixels.rgba.data()+static_cast<size_t>(y)*row,row);
+                auto slot=std::min_element(communityStickerTextures_.begin(),communityStickerTextures_.end(),
+                    [](const auto& a,const auto& b){return a.lastUse<b.lastUse;});
+                scheduleTextureFree(slot->texture);
+                *slot={std::move(pixels.url),tex,now};
+            }else scheduleTextureFree(tex);
+        }
+    }
+    if(now<communityStickerNextUs_)return;
+    auto request=[&](const ::psvitaalive::community_stickers::Entry* item){
+        if(!item)return false;
+        const auto& url=item->thumbnail;
+        for(const auto& slot:communityStickerTextures_)if(slot.texture&&slot.url==url)return false;
+        for(const auto& slot:communityStickerAttempts_)if(slot.first==url&&now<slot.second)return false;
+        if(!communityStickerCache_.requestThumbnail(url))return false;
+        communityStickerAttempts_[communityStickerAttemptNext_++%communityStickerAttempts_.size()]={url,now+12000000ULL};
+        communityStickerNextUs_=now+180000ULL;
+        return true;
+    };
+    if(communityStickerPicker_){
+        const int start=communityStickerFocus_/kStickerPage*kStickerPage;
+        for(int i=start;i<start+kStickerPage&&i<static_cast<int>(communityStickerOptions_.size());++i)
+            if(request(&communityStickerOptions_[i]))break;
+    }else if(communityDraftPreview_){
+        request(manifest.get(communityDraftSticker_));
+    }else{
+        const auto& page=communityDisplayPage();
+        const int top=static_cast<int>(communityRenderScroll_);
+        const int size=community_cards::viewHeight(!communityReplyRoot_.empty());
+        if(page.valid)for(unsigned i=0;i<page.size&&i<communityCardsCount_;++i){
+            const auto& card=communityCards_[i];
+            if(card.stickerId.empty()||card.top+card.height<=top||card.top>=top+size)continue;
+            const auto* item=manifest.get(card.stickerId);
+            if(!item&&!communityStickerReadRefresh_){
+                communityStickerReadRefresh_=true;communityStickerCache_.refresh();break;
+            }
+            if(request(item))break;
+        }
+    }
+#endif
 }
 
 void FullCatalogScreen::resetCommunityComments(){
@@ -10877,7 +11043,11 @@ void FullCatalogScreen::reloadCommunityPage(const std::string& cursor){
     communityCardsCount_=0;communityRenderedRow_=-1;
 }
 void FullCatalogScreen::refreshCommunityView(){
-    if(queueProtected_||queueVisible_||installProgressActive_||community_.busy())return;
+    if(queueVisible_||installProgressActive_||community_.busy())return;
+    if(queueProtected_){
+        if(!communityRatings_&&canReadCommentsDuringDownload())communityPageRequested_=false;
+        return;
+    }
     if(!communityRatings_)reloadCommunityPage(communityCursor_);
     if(communityBetaMode_&&community_.betaLinked())communityStageStatsRequested_=false;
     else community_.refresh();
@@ -10915,20 +11085,20 @@ void FullCatalogScreen::measureCommunityCards(const ::psvitaalive::CommunityPage
     const int scale=getUiFontScalePercent();
     bool changed=communityCardsCount_!=page.size||communityCardsScale_!=scale;
     for(unsigned i=0;i<page.size&&!changed;++i)
-        changed=communityCards_[i].author!=page.items[i].author||communityCards_[i].body!=page.items[i].body;
+        changed=communityCards_[i].author!=page.items[i].author||communityCards_[i].body!=page.items[i].body||communityCards_[i].stickerId!=page.items[i].stickerId;
     if(!changed)return;
     const int pitch=linePitch(scale);
     int y=0;
     for(unsigned i=0;i<page.size;++i){
         auto& card=communityCards_[i];
         const auto& item=page.items[i];
-        card.author=item.author;card.body=item.body;
+        card.author=item.author;card.body=item.body;card.stickerId=item.stickerId;
         auto authorWidth=[&](const std::string& v){return ::psvitaalive::ui::uiTextWidth(&font_,authorScale,v.c_str());};
         auto bodyWidth=[&](const std::string& v){return ::psvitaalive::ui::uiTextWidth(&font_,bodyScale,v.c_str());};
         const int dateWidth=::psvitaalive::ui::uiTextWidth(&font_,.92f,"0000-00-00");
         card.authorLines=wrap(card.author,std::max(360,650-dateWidth),authorWidth);
         card.bodyLines=wrap(card.body,864,bodyWidth);
-        card.top=y;card.height=cardHeight(static_cast<int>(card.authorLines.size()),static_cast<int>(card.bodyLines.size()),pitch);
+        card.top=y;card.height=cardHeight(static_cast<int>(card.authorLines.size()),static_cast<int>(card.bodyLines.size()),pitch)+(card.stickerId.empty()?0:kStickerCommentSize+12);
         y+=card.height+gap;
     }
     for(unsigned i=page.size;i<communityCards_.size();++i)communityCards_[i]={};
@@ -10971,7 +11141,7 @@ void FullCatalogScreen::activateCommunityComment(){
     const auto& page=communityDisplayPage();
     if(communityRow_<0||static_cast<unsigned>(communityRow_)>=page.size)return;
     const auto& row=page.items[communityRow_];
-    if(!row.replies&&!(communityBetaMode_&&community_.betaLinked()))return;
+    if(!row.replies&&(queueProtected_||!(communityBetaMode_&&community_.betaLinked())))return;
     clearCommunityDraft();
     communityReplyRoot_=row.id;
     communityRootAuthor_=row.author;
@@ -11069,6 +11239,7 @@ void FullCatalogScreen::openCommunity(bool ratings){
     communityIcon_=catalogView()[i].icon.empty()?catalogView()[i].cover:catalogView()[i].icon;
     communityTouch_=communityTouchMoved_=false;touchDown_=false;communityHeaderFocus_=false;
     chromeConfirmAwaitRelease_=true;
+    beginPanelReveal();
 }
 void FullCatalogScreen::closeCommunity(){
     if(communityBetaMode_)community_.cancelBetaLink();
@@ -11077,13 +11248,28 @@ void FullCatalogScreen::closeCommunity(){
     communityAccountOnly_=communityAccountAutoLink_=communityAccountRefreshProfile_=false;
     communityAccountChoice_=0;communityAccountConfirmSignOut_=false;
     resetCommunityComments();communityBetaMode_=false;
+    releaseCommunityStickerTextures();
     communityVisible_=false;communityTouch_=communityTouchMoved_=false;communityHeaderFocus_=false;
     communityHeldDirections_=0;communityRepeatAtUs_=0;
     touchDown_=touchMoved_=false;galleryGestureBlocked_=true;
     std::string().swap(communityName_);std::string().swap(communityAppId_);std::string().swap(communityIcon_);
     chromeConfirmAwaitRelease_=true;
 }
+bool FullCatalogScreen::canReadCommentsDuringDownload() const {
+#ifdef PSVA_COMMUNITY_RELEASE_CANDIDATE
+    using I=::psvitaalive::InstallStatus::State;
+    return queueProtected_&&queueSession_&&!queueSession_->cancelRequested()&&
+        queueStatus_.state==I::Downloading&&queueStatus_.stage=="Downloading"&&
+        !queueStatus_.zipRecoveryAvailable&&!queuePauseTransition_&&!queueGlobalPaused_&&
+        !queueWaitingSpace_&&!queueVisible_&&!gProtectionActive&&!installProgressActive_&&
+        !catalogLoading_&&!selfUpdateBusy_.load()&&!isTransitioning();
+#else
+    return false;
+#endif
+}
+
 void FullCatalogScreen::tickCommunity(){
+    tickCommunityStickers();
     bool receiptAllowed=false;
 #ifdef PSVA_COMMUNITY_RELEASE_CANDIDATE
     if(betaDownloadTrialAck_){
@@ -11157,7 +11343,9 @@ void FullCatalogScreen::tickCommunity(){
     const bool rankingWanted=isRankOrder(pendingCatalogOrder_);
     const bool rankingAllowed=rankingWanted&&receiptAllowed&&!queueVisible_&&
         state_.catalog==CatalogType::Homebrew&&state_.mode==UiMode::FULL_CATALOG&&chromeNavigationAvailable();
-    community_.tick(id,allowed,true,receiptAllowed,gridReady&&!rankingWanted,rankingAllowed);
+    const bool canReadQueue=selected&&communityVisible_&&!communityRatings_&&
+        !communityDraftPreview_&&canReadCommentsDuringDownload();
+    community_.tick(id,allowed,true,receiptAllowed,gridReady&&!rankingWanted,rankingAllowed,canReadQueue);
     if(rankingWanted){
         if(state_.catalog!=CatalogType::Homebrew||state_.mode!=UiMode::FULL_CATALOG){
             pendingCatalogOrder_=CatalogOrder::Default;catalogRankingRequested_=false;
@@ -11189,13 +11377,26 @@ void FullCatalogScreen::tickCommunity(){
         }
     }
 #endif
-    if(queueProtected_&&communityVisible_){
-        // An in-flight read can be cancelled when the queue takes priority.
-        // Arm its replacement for the first idle frame, never while downloading.
+    if(queueProtected_&&communityVisible_&&!canReadQueue){
+        // Installation/verification wins; arm the suspended page for a later read.
         communityPageRequested_=communityStageStatsRequested_=false;
     }
     if(communityCachedBeta_&&!community_.betaLinked()){
         communityCachedPage_={};communityCachedAppId_.clear();communityCachedBeta_=false;
+    }
+    if(canReadQueue){
+        // A release Accounts GET is anonymous, bounded to four comments and
+        // never scheduled when the panel is closed or the queue is finalizing.
+        if(!communityPageRequested_&&!community_.busy()){
+            const auto now=sceKernelGetProcessTimeWide();
+            if(now>=communityQueueReadAfter_){
+                communityQueueReadAfter_=now+2000000ULL;
+                const bool replies=!communityReplyRoot_.empty();
+                communityPageRequested_=true; // No automatic network retries during a transfer.
+                community_.requestComments(replies?communityReplyRoot_:communityAppId_,replies,communityCursor_,false,true);
+            }
+        }
+        return;
     }
     if(!allowed||!communityVisible_)return;
     if(communityBetaMode_){
@@ -11265,9 +11466,10 @@ void FullCatalogScreen::handleCommunityInput(uint32_t pressed){
         else if(pressed&SCE_CTRL_CROSS)selectCommunityAccountAction(communityAccountChoice_);
         return;
     }
+    if(communityStickerPicker_){handleCommunityStickerInput(pressed);return;}
     if(communityDraftPreview_){handleCommunityDraftInput(pressed);return;}
     if(communityBetaMode_&&(community_.betaCommentSending()||community_.betaRatingSending())){
-        if(pressed&SCE_CTRL_CIRCLE)closeCommunity();
+        if(pressed&SCE_CTRL_CIRCLE){closeCommunity();beginPanelReveal();}
         return;
     }
     if(pressed&SCE_CTRL_CIRCLE){
@@ -11277,17 +11479,19 @@ void FullCatalogScreen::handleCommunityInput(uint32_t pressed){
             communityPreviousPages_=std::move(communityRootPreviousPages_);
             reloadCommunityPage(communityRootCursor_);communityRow_=communityRootRow_;
             communityScroll_=communityRootScroll_;communityRenderScroll_=static_cast<float>(communityRootScroll_);
-        }else closeCommunity();
+        }else{closeCommunity();beginPanelReveal();}
         return;
     }
+    if(pressed&SCE_CTRL_TRIANGLE){refreshCommunityView();return;}
     if(queueProtected_){
         if(pressed&SCE_CTRL_LTRIGGER)communityRatings_=false;
         else if(pressed&SCE_CTRL_RTRIGGER)communityRatings_=true;
         else if(!communityRatings_){
             if(pressed&SCE_CTRL_UP)moveCommunityCards(-1,true);
             else if(pressed&SCE_CTRL_DOWN)moveCommunityCards(1,true);
+            else if(pressed&SCE_CTRL_CROSS&&canReadCommentsDuringDownload())activateCommunityComment();
         }
-        return; // No workers, account actions, composition, writes or pagination during download.
+        return; // No account actions, composition, writes or pagination during download.
     }
     // Shoulder shortcuts are local to this modal and consume the frame.
     const auto shoulders=pressed&(SCE_CTRL_LTRIGGER|SCE_CTRL_RTRIGGER);
@@ -11299,7 +11503,6 @@ void FullCatalogScreen::handleCommunityInput(uint32_t pressed){
         }
         return;
     }
-    if(pressed&SCE_CTRL_TRIANGLE){refreshCommunityView();return;}
     if(!communityRatings_){
         const auto& page=communityDisplayPage();
         const bool haveCards=page.valid&&page.size;
@@ -11359,7 +11562,7 @@ void FullCatalogScreen::handleCommunityTouch(const SceTouchData& td){
             if(communityTouchOnCards_)communityScroll_=static_cast<int>(std::lround(communityRenderScroll_));
         }else{
             const bool moved=std::abs(x-communityTouchX_)>14||std::abs(y-communityTouchY_)>14;
-            if(communityDraftPreview_&&communityTouchY_>=kDraftCardY&&communityTouchY_<kDraftCardY+kDraftCardH&&
+            if(communityDraftPreview_&&!communityStickerPicker_&&communityTouchY_>=kDraftCardY&&communityTouchY_<kDraftCardY+kDraftCardH&&
                (moved||communityTouchMoved_)){
                 const int drag=communityTouchLastY_-y;
                 if(std::abs(drag)>=draftLineHeight()){
@@ -11386,9 +11589,22 @@ void FullCatalogScreen::handleCommunityTouch(const SceTouchData& td){
     if(communityTouchMoved_){communityTouchMoved_=false;return;}
     const int x=communityTouchX_,y=communityTouchY_;
     if(y>=497&&y<537&&x>=796&&x<948){handleCommunityInput(SCE_CTRL_CIRCLE);return;}
+    if(communityStickerPicker_){
+        const int lx=x-kStickerX,ly=y-kStickerY;
+        if(lx>=0&&lx<3*kStickerStrideX&&ly>=0&&ly<2*kStickerStrideY&&
+           lx%kStickerStrideX<kStickerW&&ly%kStickerStrideY<kStickerH){
+            const int start=communityStickerFocus_/kStickerPage*kStickerPage;
+            useCommunitySticker(start+ly/kStickerStrideY*kStickerColumns+lx/kStickerStrideX);
+        }else if(y>=497&&y<537){
+            if(x>=16&&x<290&&!communityDraftSticker_.empty())useCommunitySticker(-1);
+            else if(x>=351&&x<474)handleCommunityStickerInput(SCE_CTRL_LTRIGGER);
+            else if(x>=604&&x<727)handleCommunityStickerInput(SCE_CTRL_RTRIGGER);
+        }
+        return;
+    }
     if(communityDraftPreview_){
         if(y>=kDraftButtonsY&&y<kDraftButtonsY+kDraftButtonsH){
-            const int columns=communityDraftConfirmExit_?3:2;
+            constexpr int columns=3;
             const int stride=(SCREEN_W-32)/columns;
             const int local=x-16;
             if(local>=0&&local<columns*stride&&local%stride<stride-8){
@@ -11402,7 +11618,7 @@ void FullCatalogScreen::handleCommunityTouch(const SceTouchData& td){
         return;
     }
 
-    if(!communityAccountOnly_&&!queueProtected_&&
+    if(!communityAccountOnly_&&(!queueProtected_||(!communityRatings_&&canReadCommentsDuringDownload()))&&
        y>=497&&y<537&&x>=622&&x<790){refreshCommunityView();return;}
     if(communityAccountOnly_){
         if(y>=440&&y<488&&x>=12&&x<948){
@@ -11415,8 +11631,9 @@ void FullCatalogScreen::handleCommunityTouch(const SceTouchData& td){
         return;
     }
     if(queueProtected_){
-        if(y>=135&&y<180)communityRatings_=x>=480;
-        return;
+        if(y>=135&&y<180){communityRatings_=x>=480;return;}
+        if(communityRatings_||!canReadCommentsDuringDownload())return;
+        if(y>=::psvitaalive::ui::community_cards::bottom)return;
     }
     if(communityBetaMode_&&(community_.betaCommentSending()||community_.betaRatingSending()))return;
     if(y>=135&&y<180){communityRatings_=x>=480;communityFocus_=0;communityCommentAction_=communityBetaMode_&&!communityRatings_?0:-1;if(communityRatings_){resetCommunityComments();if(communityBetaMode_)communityFocus_=1;}return;}
@@ -11474,6 +11691,27 @@ void FullCatalogScreen::drawCommunity(){
     auto back=[&](){
         action(796,497,152,40,false,ctrl_circle_classic,"COMM_BACK","O");
     };
+    if(communityStickerPicker_&&!communityAccountOnly_){
+        const auto& manifest=communityStickerCache_.manifest();
+        text(20,44,920,WHITE,1.30f,::psvitaalive::L("COMM_STICKER_PICK"));
+        if(!manifest.ready||!manifest.enabled||communityStickerOptions_.empty()){
+            text(20,81,920,TEXT,.92f,::psvitaalive::L(!manifest.ready?"COMM_STICKER_LOADING":
+                !manifest.enabled?"COMM_STICKER_UNAVAILABLE":"COMM_STICKER_EMPTY"));
+        }
+        const int start=communityStickerFocus_/kStickerPage*kStickerPage;
+        for(int i=start;i<start+kStickerPage&&i<static_cast<int>(communityStickerOptions_.size());++i){
+            const auto& item=communityStickerOptions_[i];
+            const int n=i-start,x=kStickerX+(n%kStickerColumns)*kStickerStrideX,y=kStickerY+(n/kStickerColumns)*kStickerStrideY;
+            box(x,y,kStickerW,kStickerH,i==communityStickerFocus_);
+            drawCommunityStickerImage(&item,x+(kStickerW-92)/2,y+6,92);
+            text(x+15,y+123,kStickerW-30,item.id==communityDraftSticker_?ACCENT:WHITE,.9f,item.label);
+        }
+        if(!communityDraftSticker_.empty())action(16,497,274,40,false,ctrl_triangle_classic,"COMM_STICKER_REMOVE","△");
+        if(start>0)action(351,497,123,40,false,ctrl_l,"COMM_STICKER_PREV","L");
+        if(start+kStickerPage<static_cast<int>(communityStickerOptions_.size()))
+            action(604,497,123,40,false,ctrl_r,"COMM_STICKER_NEXT","R");
+        back();drawToast();finishUiFrame();return;
+    }
     if(communityDraftPreview_&&!communityAccountOnly_){
         const bool exit=communityDraftConfirmExit_;
         text(20,44,920,WHITE,1.30f,::psvitaalive::L(exit?"COMM_DRAFT_EXIT":"COMM_DRAFT_PREVIEW"));
@@ -11495,9 +11733,11 @@ void FullCatalogScreen::drawCommunity(){
             skin::surface(skin::ui_atlas::ui_scroll_track,919,174,4,h,BORDER);
             skin::surface(skin::ui_atlas::ui_scroll_thumb,919,174+(h-thumb)*communityDraftScroll_/max,4,thumb,ACCENT);
         }
-        const int columns=exit?3:2, stride=(SCREEN_W-32)/columns;
+        if(!communityDraftSticker_.empty())
+            drawCommunityStickerImage(communityStickerCache_.manifest().get(communityDraftSticker_),795,170,kStickerDraftSize);
+        constexpr int columns=3, stride=(SCREEN_W-32)/columns;
         const char* choices[]={exit?"COMM_DRAFT_KEEP":"COMM_DRAFT_EDIT",
-                               exit?"COMM_DRAFT_DISCARD":"COMM_DRAFT_SEND","COMM_DRAFT_SEND"};
+                               exit?"COMM_DRAFT_DISCARD":"COMM_STICKER_PICK","COMM_DRAFT_SEND"};
         for(int i=0;i<columns;++i)
             action(16+i*stride,kDraftButtonsY,stride-8,kDraftButtonsH,
                    i==communityDraftAction_,ctrl_cross_classic,choices[i],"X");
@@ -11728,6 +11968,8 @@ void FullCatalogScreen::drawCommunity(){
                     ::psvitaalive::ui::uiDrawText(&font_,x+16,baseline,WHITE,bodyScale,line.c_str());
                     baseline+=pitch;
                 }
+                if(!row.stickerId.empty())
+                    drawCommunityStickerImage(communityStickerCache_.manifest().get(row.stickerId),x+16,baseline-pitch+7,kStickerCommentSize);
                 if(row.replies||(!replies&&communityBetaMode_&&community_.betaLinked())){
                     glyph(icon_community_reply,854,y+10,22,TEXT);
                     if(row.replies){
@@ -11745,12 +11987,14 @@ void FullCatalogScreen::drawCommunity(){
             }
         }else{
             const auto& status=community_.commentStatus();
-            const char* label=page.valid?"COMM_PAGE_EMPTY":queueProtected_?"COMM_QUEUE_READ_ONLY":status.empty()?"COMM_STATUS_LOADING":status.c_str();
+            const char* label=page.valid?"COMM_PAGE_EMPTY":queueProtected_&&!canReadCommentsDuringDownload()?"COMM_QUEUE_READ_ONLY":status.empty()?"COMM_STATUS_LOADING":status.c_str();
             text(25,listTop+47,900,WHITE,1.0f,::psvitaalive::L(label));
         }
         if(queueProtected_){
             vita2d_draw_rectangle(0,490,SCREEN_W,54,SURFACE2);
-            text(20,523,760,TEXT,.9f,::psvitaalive::L("COMM_QUEUE_READ_ONLY"));
+            const bool reading=canReadCommentsDuringDownload();
+            text(20,523,575,TEXT,.9f,::psvitaalive::L(reading?"COMM_QUEUE_COMMENTS":"COMM_QUEUE_READ_ONLY"));
+            if(reading)refreshHint();
             back();finishUiFrame();return;
         }
         const bool prev=!communityPreviousPages_.empty();
@@ -14423,10 +14667,28 @@ void FullCatalogScreen::drawFullCatalog(){startSkinFrame();vita2d_set_clear_colo
     if(admissionSpaceNotice_.visible)drawAdmissionSpaceWarning();
     if(keyboard_.active())
         keyboard_.drawOverlay(&font_, {BG,SURFACE,SURFACE2,BORDER,TEXT,DIM,ACCENT});
-    if(queueExitFadeUs_) {
-        const uint64_t dt=sceKernelGetProcessTimeWide()-queueExitFadeUs_;
-        if(dt<200000ULL) { vita2d_disable_clipping(); vita2d_draw_rectangle(0,0,SCREEN_W,SCREEN_H,withAlpha(BG,(unsigned)(255*(200000ULL-dt)/200000ULL))); }
-        else queueExitFadeUs_=0;
+    finishPanelFrame();
+}
+
+void FullCatalogScreen::beginPanelReveal(){
+    panelRevealUs_=sceKernelGetProcessTimeWide();
+    panelRevealTouchAwaitRelease_=true;
+}
+
+bool FullCatalogScreen::panelRevealActive() const {
+    return panelRevealUs_ &&
+        panelReveal::active(sceKernelGetProcessTimeWide()-panelRevealUs_);
+}
+
+void FullCatalogScreen::finishPanelFrame(){
+    // Use one screen-sized rectangle rather than buffering two live scenes.
+    // All visible branches reach here after their content and toast drawing.
+    if(panelRevealUs_){
+        const auto opacity=panelReveal::opacity(sceKernelGetProcessTimeWide()-panelRevealUs_);
+        if(opacity){
+            vita2d_disable_clipping();
+            vita2d_draw_rectangle(0,0,SCREEN_W,SCREEN_H,withAlpha(BG,opacity));
+        }else panelRevealUs_=0;
     }
     finishFrame();
 }
@@ -14514,6 +14776,7 @@ void FullCatalogScreen::setQueueFrame(bool protectedSession,bool report,
         invalidateAsyncInstallProbe();
     const bool newReport=report && !queueReport_;
     queueProtected_=protectedSession; queueReport_=report;
+    if(protectedSession)communityStickerCache_.tick(false,false);
     using TimingState=::psvitaalive::InstallStatus::State;
     queueStatus_=status; queueWaitingSpace_=waitingSpace; queueInvariantBlocked_=invariantBlocked;
     queueWaitingNetwork_=waitingNetwork;queueGlobalPaused_=globalPaused;queuePauseTransition_=pauseTransition;
@@ -14633,7 +14896,7 @@ void FullCatalogScreen::openQueue(uint64_t id,bool detail) {
     queueScroll_=0; queueStepScroll_=0; queueStepFocus_=0; queueConfirmCancel_=false;
     queueAwaitRelease_=true; queueTouchAwaitRelease_=true; queueTouchDown_=false; touchDown_=false;
     queueVerticalNavigation_.reset();
-    queueTransitionUs_=sceKernelGetProcessTimeWide();
+    beginPanelReveal();
     const auto& jobs=queueSession_->jobs();
     if(queueHistoryMode()) {
         refreshQueueHistoryIcons();
@@ -14662,7 +14925,7 @@ void FullCatalogScreen::closeQueue() {
     queueReorderUs_=0;
     queueTouchDown_=touchDown_=false;
     chromeConfirmAwaitRelease_=true;
-    queueExitFadeUs_=sceKernelGetProcessTimeWide();
+    beginPanelReveal();
 }
 bool FullCatalogScreen::queueReorderActive() const {
     return queueReorderUs_ && sceKernelGetProcessTimeWide()-queueReorderUs_<320000ULL;
@@ -15409,7 +15672,7 @@ void FullCatalogScreen::drawQueueScreen(bool updateView) {
         }
         if(updateScanning() || updateBatchNext_<updateBatch_.size())
             label(320,459,610,ACCENT,.82f,::psvitaalive::L(updateScanning()?"UC_SCANNING":"UC_PREPARING"));
-        drawQueueBattery();drawToast();finishFrame();return;
+        drawQueueBattery();drawToast();finishPanelFrame();return;
     }
     if(queueRecoveryMode()) {
         const auto& entries=queueRecovery_->entries();
@@ -15436,7 +15699,7 @@ void FullCatalogScreen::drawQueueScreen(bool updateView) {
             label(82,220,796,WHITE,1.12f,::psvitaalive::L(queueConfirmAction_==QueueAction::RestoreRecovery?(selected && selected->systemDeferred?"QUEUE_SYSTEM_CONFIRM":"QUEUE_RECOVERY_CONFIRM_RESTORE"):"QUEUE_RECOVERY_CONFIRM_DISCARD"));
             btn(150,300,310,"QUEUE_BACK",false,&ctrl_circle_classic); btn(500,300,310,"QUEUE_CONFIRM",true,&ctrl_cross_classic);
         }
-        drawQueueBattery(); drawToast();finishFrame();return;
+        drawQueueBattery(); drawToast();finishPanelFrame();return;
     }
     if(queueHistoryMode()) {
         const auto& entries=queueHistory_->entries();
@@ -15504,7 +15767,7 @@ void FullCatalogScreen::drawQueueScreen(bool updateView) {
         btn(20,478,212,"QUEUE_BACK",false,&ctrl_circle_classic);
         if(!queueDetail_ && selected)btn(244,478,212,"QUEUE_VIEW_DETAILS",true,&ctrl_cross_classic);
         if(queueRecovery_ && !queueRecovery_->entries().empty())btn(692,478,248,"QUEUE_RECOVERY_TITLE",false,&ctrl_r);
-        drawQueueBattery(); drawToast(); finishFrame(); return;
+        drawQueueBattery(); drawToast(); finishPanelFrame(); return;
     }
     const auto& jobs=queueSession_->jobs();
     label(26,45,queueReport_?266:queueProtected_?(queueWaitingSpace_?370:545):760,ACCENT,1.28f,::psvitaalive::L(queueReport_?"QUEUE_REPORT":"QUEUE_TITLE"));
@@ -15726,11 +15989,7 @@ void FullCatalogScreen::drawQueueScreen(bool updateView) {
         btn(150,300,310,"QUEUE_BACK",false,&ctrl_circle_classic); btn(500,300,310,"QUEUE_CONFIRM",true,&ctrl_cross_classic);
     }
     drawQueueBattery();
-    if(queueTransitionUs_) {
-        const auto elapsed=sceKernelGetProcessTimeWide()-queueTransitionUs_;
-        if(elapsed<200000ULL)vita2d_draw_rectangle(0,0,SCREEN_W,SCREEN_H,withAlpha(BG,(unsigned)(255*(200000ULL-elapsed)/200000ULL)));
-    }
-    drawToast(); finishFrame();
+    drawToast(); finishPanelFrame();
 }
 void FullCatalogScreen::handleQueueInput(uint32_t pressed, uint32_t heldButtons) {
     if(!queueSession_)return;
@@ -15965,6 +16224,7 @@ void FullCatalogScreen::draw(){
     }
     switch(state_.mode){case UiMode::FULL_CATALOG:drawFullCatalog();break;case UiMode::OPENING_DETAIL:drawOpeningDetail();break;case UiMode::SPLIT_DETAIL:drawSplitDetail();break;case UiMode::CLOSING_DETAIL:drawClosingDetail();break;case UiMode::SETTINGS:drawSettings();break;}}bool FullCatalogScreen::updateAndDraw(){
     if(!ready_)return false;
+    if(queueProtected_||queueVisible_||installProgressActive_||installedDataProtected_)communityStickerCache_.tick(false,false);
     // Poll destructive workers even while OLED protection owns the screen.
     // Completion releases shell protection and restores the result UI immediately.
     if(installedDataWorker_>=0 && installedDataAction_>=0) pollInstalledDataOperation();
@@ -16008,6 +16268,7 @@ void FullCatalogScreen::draw(){
             catalogLoading_, catalogSplashAlpha_ > 0.01f, interactiveOverlay));
     };
     refreshLoadingInputGate();
+    if(keyboard_.active())communityStickerCache_.tick(false,false);
     if(keyboard_.active()){
         keyboard_.update();
         std::string result; bool accepted=false;

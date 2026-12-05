@@ -325,7 +325,7 @@ function decodeCommentCursor(raw, mode, target) {
   return [time, id];
 }
 
-export async function readComments(request, env, url, mode, rawTarget, withRating = false, withTotal = false) {
+export async function readComments(request, env, url, mode, rawTarget, withRating = false, withTotal = false, withStickers = false) {
   if (request.method !== "GET") {
     return json(request, {error: "Method not allowed"}, 405, false, {Allow: "GET"});
   }
@@ -372,13 +372,13 @@ export async function readComments(request, env, url, mode, rawTarget, withRatin
       WHERE ${parentFilter} AND c.status='visible'
     )` : "";
   const sql = `WITH scope AS (${scope}), page AS (
-      SELECT c.id, c.body, c.created_at, u.display_name${voter}
+      SELECT c.id, c.body, c.created_at, u.display_name${voter}${withStickers ? ", c.sticker_id" : ""}
       FROM scope s JOIN comments c ON c.app_id=s.app_id
       JOIN users u ON u.id=c.user_id AND u.status='active'
       WHERE ${parentFilter}
         AND c.status='visible' ${boundary}
       ORDER BY c.created_at ${dir}, c.id ${dir} LIMIT ?
-    )${total} SELECT s.app_id, p.id, p.body, p.created_at, p.display_name, ${count} AS reply_count${score}${withTotal ? ", totals.total_count" : ""}
+    )${total} SELECT s.app_id, p.id, p.body, p.created_at, p.display_name, ${count} AS reply_count${score}${withTotal ? ", totals.total_count" : ""}${withStickers ? ", p.sticker_id" : ""}
       FROM scope s LEFT JOIN page p ON 1=1${withTotal ? " CROSS JOIN totals" : ""}
       ORDER BY p.created_at ${dir}, p.id ${dir}`;
   try {
@@ -392,6 +392,7 @@ export async function readComments(request, env, url, mode, rawTarget, withRatin
       body: row.body,
       created_at: row.created_at,
       ...(!replies && {reply_count: row.reply_count}),
+      ...(withStickers && typeof row.sticker_id === "string" && {sticker_id: row.sticker_id}),
       ...(withRating && Number.isInteger(row.author_rating) && row.author_rating >= 1 && row.author_rating <= 5 && {author_rating: row.author_rating})
     }));
     const last = items.at(-1);

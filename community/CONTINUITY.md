@@ -454,3 +454,9 @@ Se comprobó además que Register Options genera un desafío real contra `accoun
 - Comentarios y respuestas comparten el flujo. El envío conserva las barreras de sesión, descarga y tarea en curso; no se cambia API, red ni cola. Los stickers siguen siendo una propuesta, no se incluyen. Pendiente validación física; no publicar release.
 
 - Build VitaSDK [47536894043](https://github.com/VegettoSan/PSVitaAlive/actions/runs/47536894043) del commit 631dc91ded7820fc32d981973d5e7c96c268a922 completado. Entregado el VPK combinado privado 02.22, TITLE_ID PSVAS1178, 10.712.549 bytes y SHA-256 8e280e00f02bf881abd6c895a872757c0c1374383120d51013bd93c9b21548e9. Incluye Círculo, scroll y borradores. Sin publicar release; pendiente la prueba del mantenedor.
+
+### Preparación de stickers y transiciones de Vita (2026-12-05)
+- Vegetto pidió preparar el selector mientras busca las imágenes, revisar el manifiesto cada vez que abre el selector y filtrar los stickers en español/inglés según el idioma de la app, manteniendo visibles los ya publicados. El registro GitHub Pages inicial está vacío y desactivado. [Contrato, formato y pasos de activación](production/STICKERS.md).
+- El backend preparado conserva los clientes anteriores y exige el ID aprobado; la migración aditiva no se aplicó, no se desplegó Cloudflare y no se activó la escritura de stickers.
+- Transiciones de entrada y salida para Descargas, Comentarios y Valoraciones, sin retrasar la cola. Falta validar efectos y rendimiento en Vita; no publicar release sin autorización expresa.
+- Durante una descarga nativa activa, la vista de Comentarios puede solicitar una página pequeña anónima o abrir respuestas. La instalación, verificación, cola protegida y envíos conservan prioridad; no se solicitan stickers, estadísticas ni escrituras durante esa lectura.
