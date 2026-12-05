@@ -440,3 +440,5 @@ Se comprobó además que Register Options genera un desafío real contra `accoun
 ### Rankings como filtros reversibles (2026-12-05)
 - Mejor valoradas muestra solo fichas con votos; Más descargadas, solo fichas con descargas. Ambos usan el ranking completo y se combinan con búsqueda, categoría y estado de instalación.
 - Volver a elegir el orden activo o seleccionar Predeterminado vuelve al orden normal sin tocar búsqueda ni categoría. Todos también quita el orden y el filtro de contenido. Un fallo de red conserva la selección anterior. No hay cambios en Accounts ni en releases.
+
+- Build de Vita 47488778123 completado; VPK privado 02.22 de f73a754a1b0f068552f0304b536eab2438b5ab28 verificado y entregado. SHA-256: 8ce7d7b392749216138adbc2b935129286432f49780b96fd07cbe1cd82cd4f6a. Pendiente confirmar el comportamiento en consola. No se publicó release.
