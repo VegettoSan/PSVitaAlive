@@ -545,3 +545,9 @@ Vegetto confirmó que en su Vita la actualización automática se detectó, inst
 - Validación local: 84 pruebas Node (Comunidad y web), fuentes y navegación Community UI, pruebas C++ de formatos/recibos y transporte, y comprobación de sintaxis de red en ambos perfiles. La compilación completa con VitaSDK y verificación física todavía están pendientes. No se publicó otro release ni se desplegó el Worker.
 
 - Web integrada y publicada desde `main` en `29f5f25` (Pages `47578798181`, éxito). Compilación VitaSDK de la optimización `47578299758`, exitosa. Siguiente VPK de prueba agregará la indicación contextual **X Ver respuestas** y las etiquetas **Enviar comentario / Enviar respuesta**, sin otro release ni despliegue del Worker.
+
+### 2026-12-05 — comparación A/B y reducción de filas D1
+
+- A: `ec922c6`, compilación VitaSDK `47579244348`; B: `979d8ad`, compilación VitaSDK `47581332024`. Ambos conservan el identificador PSVitaAlive y APP_VER 02.24, no son releases. B reutiliza el total conocido al navegar con cursor y renueva el contador al actualizar, publicar o cambiar de hilo. Compatibilidad: un solo reintento de lectura con el Worker anterior y nunca reintento de una escritura.
+- Backend completo preparado para integrar al autorizar su activación: `33bb3d0` (rankings V1/V2 equivalentes, acceso por actividad, caché de 60 segundos solo para resúmenes públicos, comentarios optativos sin recuento repetido); web `fc0fc33` (solo los campos que dibuja, preserva respuestas, cursor y stickers). No se aplicó el índice opcional en producción. Validación local: 90 tests Node, regresión UI y pruebas host de estadísticas/transporte. Falta probar físicamente en Vita con ambas compilaciones y medir filas reales en D1.
+- El despliegue oficial V2 anterior queda separado y autorizado tras el reinicio de cuota; no publicar un release 02.25 sin autorización explícita.
