@@ -499,3 +499,4 @@ Se comprobó además que Register Options genera un desafío real contra `accoun
 ### Entrada visual de comentarios en Vita (2026-12-05)
 - Comentarios y respuestas crecen suavemente durante 210 ms cuando aparece su página. Si después de publicar se conservó la lista, solo crece el comentario nuevo. El scroll, las zonas táctiles y la carga de stickers siguen intactos. No se añade una textura ni una consulta de red por animación.
 - La prueba de escritorio cubre aparición inicial, reposo, refresco idéntico, inserción y cambio de página. Pendiente validar el efecto en Vita física. Sin release ni cambios de backend.
+- El pie de la lista muestra una barra de carga indeterminada en comentarios, respuestas y refrescos con la lista visible. Desaparece al responder la API; el estado vacío, el error y la pausa por instalación conservan su mensaje.

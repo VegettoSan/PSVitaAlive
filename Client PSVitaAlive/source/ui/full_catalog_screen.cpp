@@ -12015,6 +12015,9 @@ void FullCatalogScreen::drawCommunity(){
         using namespace ::psvitaalive::ui::community_cards;
         const bool replies=!communityReplyRoot_.empty();
         const int listTop=viewTop(replies),visible=viewHeight(replies);
+        const auto& status=community_.commentStatus();
+        const bool readPaused=queueProtected_&&!canReadCommentsDuringDownload();
+        const bool loading=!readPaused&&(community_.commentsBusy()||(!page.valid&&status.empty()));
         const auto tray=lerpColorU(BG,SURFACE,.36f);
         skin::surface(skin::ui_atlas::ui_panel,12,listTop-5,936,visible+8,tray);
         vita2d_draw_rectangle(13,listTop-5,934,1,BORDER);
@@ -12093,9 +12096,20 @@ void FullCatalogScreen::drawCommunity(){
             }
         }else{
             communityEntrances_.clear();
-            const auto& status=community_.commentStatus();
-            const char* label=page.valid?"COMM_PAGE_EMPTY":queueProtected_&&!canReadCommentsDuringDownload()?"COMM_QUEUE_READ_ONLY":status.empty()?"COMM_STATUS_LOADING":status.c_str();
-            text(25,listTop+47,900,WHITE,1.0f,::psvitaalive::L(label));
+            if(!loading){
+                const char* label=page.valid?"COMM_PAGE_EMPTY":readPaused?"COMM_QUEUE_READ_ONLY":status.c_str();
+                text(25,listTop+47,900,WHITE,1.0f,::psvitaalive::L(label));
+            }
+        }
+        if(loading){
+            // No byte percentage is available from this request. Use the
+            // same moving segment as thumbnails, below the clipped list.
+            constexpr int x=23,y=bottom+2,width=914,height=4;
+            constexpr int segment=134,travel=width-segment;
+            const int phase=static_cast<int>((sceKernelGetProcessTimeWide()/850ULL)%(2*travel));
+            const int offset=phase<travel?phase:2*travel-phase;
+            skin::surface(skin::ui_atlas::ui_progress_track,x,y,width,height,BORDER);
+            skin::surface(skin::ui_atlas::ui_progress_fill,x+offset,y,segment,height,ACCENT);
         }
         if(queueProtected_){
             vita2d_draw_rectangle(0,490,SCREEN_W,54,SURFACE2);
