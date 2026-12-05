@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "app_id": "emustation",
+  "candidate_key": "gh:1482848887",
+  "repo": "dadcapgamer/EmuStation",
+  "tag": "v0.9.0",
+  "sha256": "aca3e2ed2166320ac7e1a01c2de7e6fa969be58fb0f95141f0d5c72236d9e51b"
+}

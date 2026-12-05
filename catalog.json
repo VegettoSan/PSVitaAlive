@@ -1,5 +1,46 @@
 [
   {
+    "id": "dbz-infinite-world-vita",
+    "tid": "DBIW00001",
+    "n": "DBZ Infinite World",
+    "d": "PS Vita port of Dragon Ball Z: Infinite World (PS2), its code recompiled for the Vita",
+    "ld": "A native PS Vita port of **Dragon Ball Z: Infinite World** (PlayStation 2, USA release, SLUS-21842). The game's executable is recompiled to C and runs on the Vita with the PS2's hardware replaced: a renderer for the Vita's GPU (vitaGL), sound, films through the Vita's video decoder, and controls written for the handheld. It is not an emulator.",
+    "aids": [
+      "arielxflores"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- A PS Vita or PS TV running HENkaku / Ensō\n- Recommended: libshacccg.suprx extracted to ur0:data/ (see\n- Recommended: the CapUnlocker (https://github.com/GrapheneCt/CapUnlocker) kernel plugin, which lets the game use\n- About 3 GB free on ux0: for the disc image (more for the films, below)\n- Copy your disc image to the memory card as described below.\n- Then copy the .mp4 files from movies to ux0:data/iw/movies/ on the Vita.\n- Copy the files from movies/hd to ux0:data/iw/movies/hd/; the game plays those first.",
+    "st": "Archive",
+    "v": "1.1",
+    "vd": "2026-12-05",
+    "sz": 14501574,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dbz-infinite-world-vita/be5b86ebe86b8f3bae62ef711448153d3ef25ef6eab4fc5acd674cc9184d2559.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dbz-infinite-world-vita/3d43841316dcc45e07dd3e631370bf6a7c8a47a0f74b8049eaccbc5eaf6f27ea.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dbz-infinite-world-vita/48b99d3970c287123e665083930fc64bbc3e197673e752de0b989fcae279a796.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1482943402",
+    "su": "https://github.com/arielxflores/DBZ-Infinite-World-Vita",
+    "rp": "https://github.com/arielxflores/DBZ-Infinite-World-Vita/releases/tag/v1.1",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/arielxflores/DBZ-Infinite-World-Vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/arielxflores/DBZ-Infinite-World-Vita/releases/download/v1.1/DBZ_Infinite_World_Vita.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "vitaforge",
     "tid": "VITAFORGE",
     "n": "VitaForge",
@@ -138,6 +179,131 @@
     ]
   },
   {
+    "id": "cutscene",
+    "tid": "REEL00001",
+    "n": "Cutscene",
+    "d": "A touch-first video player for the PS Vita: library and folders, resume, MP4/H.264 up to 720p.",
+    "ld": "Cutscene is a video player for the PS Vita. Copy MP4 videos to the memory card and play them, with thumbnails, resume and Up next. Decoding runs on the Vita's hardware decoder.",
+    "aids": [
+      "dadcapgamer"
+    ],
+    "cid": "media",
+    "sids": [
+      "audio",
+      "video-player"
+    ],
+    "req": "- Cutscene is a video player for the PS Vita. Copy MP4 videos to the memory card and play them, with thumbnails, resume and Up next. Decoding runs on the Vita's hardware decoder.\n- Put your videos in ux0:data/video/. Cutscene creates this folder the first time it runs. Folders inside it are fine (for example Show/Season 1/). You can pick a different folder in Settings → Library.\n- the log, ux0:data/Cutscene/cutscene.log (VitaShell's FTP server is the quickest way to copy it).\n- If a video won't play, Cutscene can test it in several decoder setups. Put the video's full path (for example ux0:data/video/clip.mp4) on a line in ux0:data/Cutscene/selftest.txt and launch Cutscene. It plays each listed video for 6 seconds, writes the results to the log and renames the file selftest.done. Include that log.",
+    "st": "Archive",
+    "v": "0.9.1-preview",
+    "vd": "2026-12-04",
+    "sz": 2073547,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/cutscene/1387a4224ca71569b63299feb672ce63bab71d10cdcd6a413620993d952d3753.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/cutscene/e199aeff1470bafd164bc8762cc7a3b950e9eb202ae95c716a6c19b7199fb330.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1482848789",
+    "su": "https://github.com/dadcapgamer/Cutscene",
+    "rp": "https://github.com/dadcapgamer/Cutscene/releases/tag/v0.9.1",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/dadcapgamer/Cutscene"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/dadcapgamer/Cutscene/releases/download/v0.9.1/Cutscene.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "destroyallhumans2-vita",
+    "tid": "DAHV00002",
+    "n": "Destroy All Humans! 2",
+    "d": "PS Vita port of Destroy All Humans! 2 (Xbox), statically recompiled with xboxrecomp",
+    "ld": "A native PS Vita port of **Destroy All Humans!",
+    "aids": [
+      "arielxflores"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- then copy it to ux0:data/dah2. See Game files (https://github.com/arielxflores/DestroyAllHumans2-Vita#game-files).\n- libshacccg.suprx must be extracted to ur0:data/ (ShaRKBR33D). The\n- A PS Vita or PS TV running HENkaku / Ensō\n- libshacccg.suprx in ur0:data/ (install it once with ShaRKBR33D, from VitaDB): the game's shaders are compiled\n- on the Vita, the first time each is used, and kept in ux0:data/shader_cache/\n- Recommended: the CapUnlocker (https://github.com/GrapheneCt/CapUnlocker) kernel plugin, which lets the game use\n- Free space on ux0: for the game files: about 2 GB\n- Make the game folder from your disc image and copy it to ux0:data/dah2/ as described below.\n- Then copy the dah2 folder to the Vita (VitaShell, USB or FTP), so that the memory card has:\n- and copy ps2glyphs.bin to ux0:data/dah2/. Nothing from either disc is stored in the script.\n- one at a time to find the one at fault. The game needs no overclocking plugin (see the notes below).",
+    "st": "Archive",
+    "v": "1.0",
+    "vd": "2026-12-04",
+    "sz": 8132995,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/destroyallhumans2-vita/a713c2da93bc74f9d62ae4f8b8ffaf6386364b5979bea3f203cd278d19cf0b89.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/destroyallhumans2-vita/62f3641dca226ee6d0e6b2199ccd9f9d27d279c24ae8280c69a329afc6c3d1e6.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1483661626",
+    "su": "https://github.com/arielxflores/DestroyAllHumans2-Vita",
+    "rp": "https://github.com/arielxflores/DestroyAllHumans2-Vita/releases/tag/v1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/arielxflores/DestroyAllHumans2-Vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/arielxflores/DestroyAllHumans2-Vita/releases/download/v1.0/DestroyAllHumans2-Vita.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "emustation",
+    "tid": "EMUS00001",
+    "n": "EmuStation",
+    "d": "A console-style emulator frontend for the PS Vita, built on libretro cores.",
+    "ld": "A modern retro-emulation frontend for the PlayStation Vita. Pick a system, pick a game, play. It has save states with thumbnails, resume-where-you-left-off, sharp pixel scaling, per-system settings, themes and accent colours. Everything on screen, the menus and the in-game quick menu, is built on Astro, the shared design system for these Vita apps.",
+    "aids": [
+      "dadcapgamer"
+    ],
+    "cid": "emulators",
+    "sids": [
+      "game-boy-advance",
+      "game-boy-color",
+      "snes",
+      "nes",
+      "genesis"
+    ],
+    "req": "- Copy your games to ux0:data/EmuStation/roms/<system>/ (folders: nes snes gb gbc gba sms gg md). ux0:roms/<system>/ is scanned too.\n- Copy your games to ux0:data/EmuStation/roms/<system>/, for example roms/gba/, roms/snes/,\n- BIOS files, where a core needs one (such as gba_bios.bin for accurate GBA), go in\n- the log, ux0:data/EmuStation/log.txt (VitaShell's FTP server is the quickest way to copy it).",
+    "st": "Archive",
+    "v": "0.9.0-preview",
+    "vd": "2026-12-04",
+    "sz": 28014332,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/emustation/cb1964f73687f58f7e22d4e1923ac3a4ff8e7f1e33c5d8915f2f987c53a394b1.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/emustation/3839c16588cee444f4e0d36ba46044fc49f568949bbb42bc8017c65ce3816279.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1482848887",
+    "su": "https://github.com/dadcapgamer/EmuStation",
+    "rp": "https://github.com/dadcapgamer/EmuStation/releases/tag/v0.9.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/dadcapgamer/EmuStation"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/dadcapgamer/EmuStation/releases/download/v0.9.0/EmuStation.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "gofvita",
     "tid": "GOFVITA00",
     "n": "Galaxy on Fire",
@@ -237,6 +403,46 @@
     "ic": "https://archive.org/download/psvitaalive-metroid-prime-ps-vita/icon0.png",
     "ss": [
       "https://archive.org/download/psvitaalive-metroid-prime-ps-vita/shot0.png"
+    ]
+  },
+  {
+    "id": "mixtape",
+    "tid": "HUMM00001",
+    "n": "Mixtape",
+    "d": "A touch-first music player for the PS Vita (and PSP): library, playlists, folders, background play.",
+    "ld": "Mixtape is a music player for the PS Vita. Copy music to the memory card (`ux0:data/music` by default) and play it: by playlist, artist, album and song, or straight from your folders.",
+    "aids": [
+      "dadcapgamer"
+    ],
+    "cid": "plugins",
+    "sids": [
+      "other"
+    ],
+    "req": "- Put your music in ux0:data/music/ (Mixtape creates it on first launch). Folders inside are fine; tags and cover art are read. You can pick another folder in Settings → Library.\n- Mixtape is a music player for the PS Vita. Copy music to the memory card (ux0:data/music by default) and play it: by playlist, artist, album and song, or straight from your folders.\n- Put your music in ux0:data/music/. Mixtape creates this folder the first time it runs. Folders inside it are fine, and Mixtape reads the tags. You can pick a different folder in Settings → Library.\n- ux0:music belongs to the system's Music app. On some boots the Vita refuses that folder to homebrew, with error 0x80010001, even for apps like Mixtape that have full access to the memory card. Then Mixtape finds no music, and on the next boot it may read the folder again. Folders you create yourself haven't been blocked. That's why ux0:data/music is the default, but any folder of your own works, such as ux0:Music Library or ux0:data/songs.\n- Copy mixtapeshell.suprx to ur0:tai/ in VitaShell. (ur0 isn't reachable over USB. Keep the plugin on ur0, not ux0: with a storage plugin like YAMT, a plugin loaded from ux0 can leave apps unable to read ux0:music.)\n- Remove: delete the line from ur0:tai/config.txt (or put # in front of it) and reboot. You can then delete the .suprx.\n- the log, ux0:data/Mixtape/log.txt. It's rewritten each launch, so copy it right after the problem (VitaShell's FTP server is the quickest way).",
+    "st": "Archive",
+    "v": "0.9.0-preview",
+    "vd": "2026-12-04",
+    "sz": 2196395,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mixtape/805025f9a822b9fc1bb36dbd088080e5d82fee1461dc4ce838454896fc420e8f.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mixtape/91a4085526d75a6757622ac41f7084a5896ec55495f97cdc77b474d4ff64908b.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1482848685",
+    "su": "https://github.com/dadcapgamer/Mixtape",
+    "rp": "https://github.com/dadcapgamer/Mixtape/releases/tag/v0.9.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/dadcapgamer/Mixtape"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/dadcapgamer/Mixtape/releases/download/v0.9.0/Mixtape.vpk",
+        "rec": true
+      }
     ]
   },
   {
@@ -1180,6 +1386,46 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-fnaf2-ps-vita/fnaf2-ps-vita%20v1.0.4.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "fnaf3-ps-vita",
+    "tid": "FNAF30003",
+    "n": "Five Nights at Freddy's 3",
+    "d": "Unofficial native PS Vita port of Five Nights at Freddy's 3 (Android 2.0.4).",
+    "ld": "An unofficial PS Vita port of **Five Nights at Freddy's 3** (Android version 2.0.4).",
+    "aids": [
+      "noxgp"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- This VPK contains no game files. You need your own copy of the FNaF 3 Android APK (version 2.0.4). If you already have ux0:data/fnaf3/game from v1.0.0, just install the new VPK over the old one.\n- Copy the folder fnaf3_data/game to ux0:data/fnaf3/, so you have ux0:data/fnaf3/game/game.ccn.\n- This repository contains no game files. You need your own legally obtained copy of the FNaF 3 Android APK.\n- You need a Vita with HENkaku/Ensō and VitaShell. You also need a PC with Python 3.8+.\n- Copy the data to the Vita. Copy the game folder to ux0:data/fnaf3/, so you end up with ux0:data/fnaf3/game/game.ccn.",
+    "st": "Archive",
+    "v": "1.0.1",
+    "vd": "2026-12-02",
+    "sz": 2449601,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fnaf3-ps-vita/30e67c46db59acb8fc1dcca09ca2448be121122a67f15deb89a264ed4881199c.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fnaf3-ps-vita/b6cdcb69ba9f745d9d51c3af21b75f1f856831e532b2f26625d5887561b5b526.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1464770260",
+    "su": "https://github.com/noxgp/fnaf3_ps_vita",
+    "rp": "https://github.com/noxgp/fnaf3_ps_vita/releases/tag/v1.0.1",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/noxgp/fnaf3_ps_vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/noxgp/fnaf3_ps_vita/releases/download/v1.0.1/FNaF3_Vita_v1.0.1_.vpk",
         "rec": true
       }
     ]

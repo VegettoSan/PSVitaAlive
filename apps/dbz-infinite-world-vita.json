@@ -1,0 +1,41 @@
+{
+  "id": "dbz-infinite-world-vita",
+  "tid": "DBIW00001",
+  "n": "DBZ Infinite World",
+  "d": "PS Vita port of Dragon Ball Z: Infinite World (PS2), its code recompiled for the Vita",
+  "ld": "A native PS Vita port of **Dragon Ball Z: Infinite World** (PlayStation 2, USA release, SLUS-21842). The game's executable is recompiled to C and runs on the Vita with the PS2's hardware replaced: a renderer for the Vita's GPU (vitaGL), sound, films through the Vita's video decoder, and controls written for the handheld. It is not an emulator.",
+  "aids": [
+    "arielxflores"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- A PS Vita or PS TV running HENkaku / Ensō\n- Recommended: libshacccg.suprx extracted to ur0:data/ (see\n- Recommended: the CapUnlocker (https://github.com/GrapheneCt/CapUnlocker) kernel plugin, which lets the game use\n- About 3 GB free on ux0: for the disc image (more for the films, below)\n- Copy your disc image to the memory card as described below.\n- Then copy the .mp4 files from movies to ux0:data/iw/movies/ on the Vita.\n- Copy the files from movies/hd to ux0:data/iw/movies/hd/; the game plays those first.",
+  "st": "Archive",
+  "v": "1.1",
+  "vd": "2026-12-05",
+  "sz": 14501574,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dbz-infinite-world-vita/be5b86ebe86b8f3bae62ef711448153d3ef25ef6eab4fc5acd674cc9184d2559.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dbz-infinite-world-vita/3d43841316dcc45e07dd3e631370bf6a7c8a47a0f74b8049eaccbc5eaf6f27ea.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dbz-infinite-world-vita/48b99d3970c287123e665083930fc64bbc3e197673e752de0b989fcae279a796.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1482943402",
+  "su": "https://github.com/arielxflores/DBZ-Infinite-World-Vita",
+  "rp": "https://github.com/arielxflores/DBZ-Infinite-World-Vita/releases/tag/v1.1",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/arielxflores/DBZ-Infinite-World-Vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/arielxflores/DBZ-Infinite-World-Vita/releases/download/v1.1/DBZ_Infinite_World_Vita.vpk",
+      "rec": true
+    }
+  ]
+}

@@ -2221,6 +2221,21 @@
     "ic": "https://github.com/D5C85B13876B8.png"
   },
   {
+    "id": "dadcapgamer",
+    "n": "Dadcap",
+    "b": "Just a dad who loves to build and tinker.",
+    "av": "https://avatars.githubusercontent.com/u/311263164?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/dadcapgamer",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "daedalusx64-team",
     "n": "DaedalusX64 Team",
     "av": "https://github.com/DaedalusX64.png",

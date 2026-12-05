@@ -1,0 +1,44 @@
+{
+  "id": "emustation",
+  "tid": "EMUS00001",
+  "n": "EmuStation",
+  "d": "A console-style emulator frontend for the PS Vita, built on libretro cores.",
+  "ld": "A modern retro-emulation frontend for the PlayStation Vita. Pick a system, pick a game, play. It has save states with thumbnails, resume-where-you-left-off, sharp pixel scaling, per-system settings, themes and accent colours. Everything on screen, the menus and the in-game quick menu, is built on Astro, the shared design system for these Vita apps.",
+  "aids": [
+    "dadcapgamer"
+  ],
+  "cid": "emulators",
+  "sids": [
+    "game-boy-advance",
+    "game-boy-color",
+    "snes",
+    "nes",
+    "genesis"
+  ],
+  "req": "- Copy your games to ux0:data/EmuStation/roms/<system>/ (folders: nes snes gb gbc gba sms gg md). ux0:roms/<system>/ is scanned too.\n- Copy your games to ux0:data/EmuStation/roms/<system>/, for example roms/gba/, roms/snes/,\n- BIOS files, where a core needs one (such as gba_bios.bin for accurate GBA), go in\n- the log, ux0:data/EmuStation/log.txt (VitaShell's FTP server is the quickest way to copy it).",
+  "st": "Archive",
+  "v": "0.9.0-preview",
+  "vd": "2026-12-04",
+  "sz": 28014332,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/emustation/cb1964f73687f58f7e22d4e1923ac3a4ff8e7f1e33c5d8915f2f987c53a394b1.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/emustation/3839c16588cee444f4e0d36ba46044fc49f568949bbb42bc8017c65ce3816279.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1482848887",
+  "su": "https://github.com/dadcapgamer/EmuStation",
+  "rp": "https://github.com/dadcapgamer/EmuStation/releases/tag/v0.9.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/dadcapgamer/EmuStation"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/dadcapgamer/EmuStation/releases/download/v0.9.0/EmuStation.vpk",
+      "rec": true
+    }
+  ]
+}

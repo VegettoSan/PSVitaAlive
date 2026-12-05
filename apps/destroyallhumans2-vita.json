@@ -1,0 +1,40 @@
+{
+  "id": "destroyallhumans2-vita",
+  "tid": "DAHV00002",
+  "n": "Destroy All Humans! 2",
+  "d": "PS Vita port of Destroy All Humans! 2 (Xbox), statically recompiled with xboxrecomp",
+  "ld": "A native PS Vita port of **Destroy All Humans!",
+  "aids": [
+    "arielxflores"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- then copy it to ux0:data/dah2. See Game files (https://github.com/arielxflores/DestroyAllHumans2-Vita#game-files).\n- libshacccg.suprx must be extracted to ur0:data/ (ShaRKBR33D). The\n- A PS Vita or PS TV running HENkaku / Ensō\n- libshacccg.suprx in ur0:data/ (install it once with ShaRKBR33D, from VitaDB): the game's shaders are compiled\n- on the Vita, the first time each is used, and kept in ux0:data/shader_cache/\n- Recommended: the CapUnlocker (https://github.com/GrapheneCt/CapUnlocker) kernel plugin, which lets the game use\n- Free space on ux0: for the game files: about 2 GB\n- Make the game folder from your disc image and copy it to ux0:data/dah2/ as described below.\n- Then copy the dah2 folder to the Vita (VitaShell, USB or FTP), so that the memory card has:\n- and copy ps2glyphs.bin to ux0:data/dah2/. Nothing from either disc is stored in the script.\n- one at a time to find the one at fault. The game needs no overclocking plugin (see the notes below).",
+  "st": "Archive",
+  "v": "1.0",
+  "vd": "2026-12-04",
+  "sz": 8132995,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/destroyallhumans2-vita/a713c2da93bc74f9d62ae4f8b8ffaf6386364b5979bea3f203cd278d19cf0b89.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/destroyallhumans2-vita/62f3641dca226ee6d0e6b2199ccd9f9d27d279c24ae8280c69a329afc6c3d1e6.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1483661626",
+  "su": "https://github.com/arielxflores/DestroyAllHumans2-Vita",
+  "rp": "https://github.com/arielxflores/DestroyAllHumans2-Vita/releases/tag/v1.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/arielxflores/DestroyAllHumans2-Vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/arielxflores/DestroyAllHumans2-Vita/releases/download/v1.0/DestroyAllHumans2-Vita.vpk",
+      "rec": true
+    }
+  ]
+}
