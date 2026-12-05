@@ -70,6 +70,7 @@ public:
  const std::string& commentStatus()const{return commentStatus_;}
  bool commentsBusy()const{return thread_>=0&&fetchingComments_;}
  void shutdown();
+ CommunityCatalogFacts catalogFactsFor(std::string_view id)const{return catalogFacts_.get(id,catalogFactsNow_);}
  const CommunityStats& stats()const{return visible_;}
  const std::string& status()const{return status_;}
  const std::string& id()const{return wanted_;}
@@ -104,6 +105,8 @@ private:
  std::atomic<bool> cancel_{false},done_{false};
  std::string wanted_,active_,status_;
  CommunityStats visible_,received_,stageStats_;
+ CommunityCatalogFactsCache catalogFacts_;
+ uint64_t catalogFactsNow_=0;
  CommunityPage commentPage_,receivedPage_;
  std::string commentTarget_,commentCursor_,commentStatus_;
  bool fetchingComments_=false,commentReplies_=false;

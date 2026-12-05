@@ -66,6 +66,8 @@
 #include <vector>
 namespace psvitaalive::ui { namespace {
 
+std::string communityAverage(double value);
+
 // Shared header/modal geometry: touch and rendering MUST use the same values.
 // Shared UX0 footer width: render, Discord/Report placement and touch must match.
 constexpr int UX0_FOOTER_PANEL_W = 280;
@@ -9898,11 +9900,35 @@ void FullCatalogScreen::drawCatalogCard(const CatalogItem&it,int idx,int x,int y
         ellipsize(it.author.empty() ? ::psvitaalive::L(::psvitaalive::TextId::UnknownAuthor) : it.author, compact ? 16 : 18).c_str());
     ::psvitaalive::ui::uiDrawText(&font_, tx, y + (compact ? 64 : 72) + oy, colorForStatus(it.status), compact ? 0.72f : 0.80f,
         ellipsize(it.status, 14).c_str());
-    // Keep only the version on catalog cards. The release date remains
-    // available in the detail view; size and file-type chips stay unchanged.
-    std::string meta = it.version.empty() ? "" : "v" + it.version;
-    if (!meta.empty())
-        ::psvitaalive::ui::uiDrawText(&font_, x + 10 + ox, y + h - (compact ? 10 : 12) + oy, DIM, compact ? 0.66f : 0.72f, ellipsize(meta, compact ? 16 : 18).c_str());
+    const std::string rawSize = itemCardSizeLabel(it);
+    const std::string sizeDisplay = rawSize.empty()?"":ellipsize(rawSize,22);
+    const std::string version = it.version.empty()?"":ellipsize("v"+it.version,compact?16:18);
+    const int metaX = x + 10 + ox, metaY = y + h - (compact?10:12) + oy;
+    const float versionScale = compact?.66f:.72f;
+    if(!version.empty())
+        ::psvitaalive::ui::uiDrawText(&font_,metaX,metaY,DIM,versionScale,version.c_str());
+    if(state_.catalog==CatalogType::Homebrew&&skin::ready()){
+        const auto facts=community_.catalogFactsFor(it.id);
+        if(facts.average>0||facts.downloads>0){
+            int left=metaX;
+            if(!version.empty())left+=::psvitaalive::ui::uiTextWidth(&font_,versionScale,version.c_str())+8;
+            const int sizeWidth=sizeDisplay.empty()?0:
+                ::psvitaalive::ui::uiTextWidth(&font_,.70f,sizeDisplay.c_str())+12;
+            const int limit=x+ox+ww-10-sizeWidth;
+            constexpr float small=.60f;
+            const auto mark=[&](const skin::Sprite& sprite,skin::Atlas atlas,unsigned tint,const std::string& value){
+                const int width=15+::psvitaalive::ui::uiTextWidth(&font_,small,value.c_str());
+                if(left+width>limit)return;
+                skin::icon(sprite,left,metaY-12,12,tint,atlas);
+                ::psvitaalive::ui::uiDrawText(&font_,left+15,metaY,TEXT,small,value.c_str());
+                left+=width+8;
+            };
+            if(facts.average>0)
+                mark(skin::controls_atlas::icon_community_star,skin::Atlas::Controls,RGBA8(0xFF,0xB0,0x20,255),communityAverage(facts.average));
+            if(facts.downloads>0)
+                mark(skin::icons_atlas::icon_download,skin::Atlas::Icons,ACCENT,std::to_string(facts.downloads));
+        }
+    }
     {
         // Bottom-right chips: size + optional Data / Game Files tags (stacked upward)
         {
@@ -9946,9 +9972,7 @@ void FullCatalogScreen::drawCatalogCard(const CatalogItem&it,int idx,int x,int y
                     folderText,sc,label,false,cardL,cardT,cardR,cardB);
                 sy-=24;
             };
-            const std::string sz = itemCardSizeLabel(it);
-            // Allow a bit more room for "16 MB + 1.5 GB"
-            if (!sz.empty()) drawSizeChip(ellipsize(sz, 22));
+            if (!sizeDisplay.empty()) drawSizeChip(sizeDisplay);
             // Amber folder-style marks (same visual language as Homebrew G/D Files)
             if (itemHasLinkType(it, "data files")) drawFolderChip(::psvitaalive::L(::psvitaalive::TextId::MetaDataFiles),skin::ui_atlas::icon_data,skin::Atlas::Ui);
             if (itemHasLinkType(it, "game files")) drawFolderChip(::psvitaalive::L(::psvitaalive::TextId::MetaGameFiles),skin::icons_atlas::icon_gamepad,skin::Atlas::Icons);

@@ -419,3 +419,7 @@ Se comprobó además que Register Options genera un desafío real contra `accoun
 
 - The physical Vita could open the Cuphead reply thread but not send: native compose only accepted beta IDs. It now validates the production comment-ID namespace in the production build and retains the isolated beta namespace in beta builds. No backend or publishing change.
 - Host validation covers both ID formats, rejected malformed IDs, production reply writes and anonymous readback with in-memory fixtures, including app scope and no nested replies. Confirm again on physical hardware with the new VPK before release.
+
+### Read-only community badges in the Vita grid (2026-12-05)
+
+- Homebrew grid reuses recent confirmed details without adding requests, API changes or disk work. Stars require votes, downloads require a positive count, and both yield to space reserved for the version and size labels. Unvisited and expired cards remain unchanged. Host checks cover scope and expiration; verify spacing on hardware.
