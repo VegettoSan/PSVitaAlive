@@ -148,6 +148,14 @@ assert "else if(choice==0){editCommunityDraftText();return;}" in draft_action
 assert "communityDraftConfirmExit_=!communityDraftConfirmExit_" in draft_input
 assert "SCE_CTRL_START" not in draft_input
 assert "COMM_DRAFT_UNSENT" in screen and "COMM_DRAFT_DISCARD" in screen
+assert "const bool replying=!communityReplyRoot_.empty();" in screen
+assert 'exit?(replying?"COMM_DRAFT_EXIT_REPLY":"COMM_DRAFT_EXIT"):"COMM_DRAFT_PREPARE"' in screen
+assert 'replying?"COMM_DRAFT_SEND_REPLY":"COMM_DRAFT_SEND"' in screen
+for lang in (root/"assets/lang").glob("*.lang"):
+    translations = lang.read_text(encoding="utf-8")
+    assert translations.count("COMM_DRAFT_SEND_REPLY=")==translations.count("COMM_DRAFT_EXIT_REPLY=")==1
+es = (root/"assets/lang/es.lang").read_text(encoding="utf-8")
+assert "COMM_DRAFT_SEND=Enviar comentario" in es and "COMM_DRAFT_SEND_REPLY=Enviar respuesta" in es
 compose = src.split("void FullCatalogScreen::composeCommunityComment(){",1)[1].split(
     "void FullCatalogScreen::editCommunityDraftText(){",1)[0]
 edit_draft = src.split("void FullCatalogScreen::editCommunityDraftText(){",1)[1].split(
@@ -203,10 +211,20 @@ assert "const auto tray=lerpColorU(BG,SURFACE" in screen
 assert 'action(796,497,152,40,false,ctrl_circle_classic,"COMM_BACK","O")' in screen
 
 thread_entry = src.split("void FullCatalogScreen::activateCommunityComment(){", 1)[1].split("void FullCatalogScreen::openCommunityAccount", 1)[0]
-assert "if(!communityReplyRoot_.empty())return;" in thread_entry
-assert "if(!row.replies&&(queueProtected_||!(communityBetaMode_&&community_.betaLinked())))return;" in thread_entry
+assert "canOpenCommunityThread(page,communityRow_,!communityReplyRoot_.empty()," in thread_entry
+assert "!queueProtected_&&communityBetaMode_&&community_.betaLinked()))return;" in thread_entry
+thread_gate = src.split("static bool canOpenCommunityThread(",1)[1].split("void FullCatalogScreen::activateCommunityComment",1)[0]
+assert "!replies&&page.valid&&row>=0&&static_cast<unsigned>(row)<page.size" in thread_gate
+assert "page.items[row].replies||canStart" in thread_gate
 assert "if(row.replies||(!replies&&communityBetaMode_&&community_.betaLinked()))" in src
-print("Vita users can open a writable thread before its first reply")
+assert "if(pressed&SCE_CTRL_CROSS)activateCommunityComment();" in modal
+assert "const auto threadHint=" in screen and 'L("COMM_VIEW_REPLIES")' in screen
+assert "canOpenCommunityThread(page,communityRow_,replies,false)" in screen
+assert "else if(canOpenCommunityThread(page,communityRow_,replies,communityBetaMode_&&community_.betaLinked()))" in screen
+for lang in (root/"assets/lang").glob("*.lang"):
+    assert lang.read_text(encoding="utf-8").count("COMM_VIEW_REPLIES=")==1
+assert "COMM_VIEW_REPLIES=Ver respuestas" in (root/"assets/lang/es.lang").read_text(encoding="utf-8")
+print("The Vita footer exposes X only when the focused root can open a thread")
 
 save_session = net.split("bool saveBetaSession(", 1)[1].split("struct Buffer", 1)[0]
 assert "sceIoOpen(betaSessionTemp,SCE_O_WRONLY|SCE_O_CREAT|SCE_O_TRUNC,0777)" in save_session

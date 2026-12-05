@@ -11213,12 +11213,16 @@ void FullCatalogScreen::moveCommunityCards(int direction,bool changeSelection){
         ?limit(next.top+next.height-visible,communityCardsHeight_,visible)
         :reveal(communityScroll_,next.top,next.height,communityCardsHeight_,visible);
 }
+static bool canOpenCommunityThread(const ::psvitaalive::CommunityPage& page,int row,bool replies,bool canStart){
+    return !replies&&page.valid&&row>=0&&static_cast<unsigned>(row)<page.size&&
+        (page.items[row].replies||canStart);
+}
+
 void FullCatalogScreen::activateCommunityComment(){
-    if(!communityReplyRoot_.empty())return;
     const auto& page=communityDisplayPage();
-    if(communityRow_<0||static_cast<unsigned>(communityRow_)>=page.size)return;
+    if(!canOpenCommunityThread(page,communityRow_,!communityReplyRoot_.empty(),
+                              !queueProtected_&&communityBetaMode_&&community_.betaLinked()))return;
     const auto& row=page.items[communityRow_];
-    if(!row.replies&&(queueProtected_||!(communityBetaMode_&&community_.betaLinked())))return;
     clearCommunityDraft();
     communityReplyRoot_=row.id;
     communityRootAuthor_=row.author;
@@ -11848,7 +11852,8 @@ void FullCatalogScreen::drawCommunity(){
     }
     if(communityDraftPreview_&&!communityAccountOnly_){
         const bool exit=communityDraftConfirmExit_;
-        panelHeader(exit?"COMM_DRAFT_EXIT":"COMM_DRAFT_PREPARE");
+        const bool replying=!communityReplyRoot_.empty();
+        panelHeader(exit?(replying?"COMM_DRAFT_EXIT_REPLY":"COMM_DRAFT_EXIT"):"COMM_DRAFT_PREPARE");
         text(20,82,920,ACCENT,1.f,::psvitaalive::L("COMM_DRAFT_UNSENT"));
         text(20,109,920,TEXT,.9f,communityReplyRoot_.empty()?communityName_:
             std::string(::psvitaalive::L("COMM_REPLY_TO"))+" "+communityRootAuthor_);
@@ -11873,7 +11878,8 @@ void FullCatalogScreen::drawCommunity(){
             drawCommunityStickerImage(communityStickerCache_.manifest().get(communityDraftSticker_),744,170,kStickerDraftSize);
         constexpr int columns=3, stride=(SCREEN_W-32)/columns;
         const char* choices[]={exit?"COMM_DRAFT_KEEP":communityCommentDraft_.empty()?"COMM_DRAFT_WRITE_TEXT":"COMM_DRAFT_EDIT",
-                               exit?"COMM_DRAFT_DISCARD":"COMM_STICKER_PICK","COMM_DRAFT_SEND"};
+                               exit?"COMM_DRAFT_DISCARD":"COMM_STICKER_PICK",
+                               replying?"COMM_DRAFT_SEND_REPLY":"COMM_DRAFT_SEND"};
         for(int i=0;i<columns;++i)
             action(16+i*stride,kDraftButtonsY,stride-8,kDraftButtonsH,
                    i==communityDraftAction_,ctrl_cross_classic,choices[i],"X");
@@ -12163,10 +12169,19 @@ void FullCatalogScreen::drawCommunity(){
             skin::surface(skin::ui_atlas::ui_progress_track,x,y,width,height,BORDER);
             skin::surface(skin::ui_atlas::ui_progress_fill,x+offset,y,segment,height,ACCENT);
         }
+        const bool canSelectComment=!(communityBetaMode_&&
+            (community_.betaCommentSending()||community_.betaRatingSending()));
+        const auto threadHint=[&]{
+            skin::control(ctrl_cross_classic,410,515,21);
+            text(436,533,185,ACCENT,.82f,::psvitaalive::L("COMM_VIEW_REPLIES"));
+        };
         if(queueProtected_){
             vita2d_draw_rectangle(0,490,SCREEN_W,54,SURFACE2);
             const bool reading=canReadCommentsDuringDownload();
-            text(20,523,575,TEXT,.9f,::psvitaalive::L(reading?"COMM_QUEUE_COMMENTS":"COMM_QUEUE_READ_ONLY"));
+            const bool viewReplies=reading&&canSelectComment&&
+                canOpenCommunityThread(page,communityRow_,replies,false);
+            text(20,523,viewReplies?375:575,TEXT,.9f,::psvitaalive::L(reading?"COMM_QUEUE_COMMENTS":"COMM_QUEUE_READ_ONLY"));
+            if(viewReplies)threadHint();
             if(reading)refreshHint();
             back();finishUiFrame();return;
         }
@@ -12199,8 +12214,14 @@ void FullCatalogScreen::drawCommunity(){
         text(45,533,147,TEXT,.82f,::psvitaalive::L("COMM_UI_ACTIONS"));
         skin::control(ctrl_dpad_up,204,515,21);
         text(230,533,168,TEXT,.82f,::psvitaalive::L("COMM_COMMENTS"));
-        skin::control(ctrl_cross_classic,410,515,21);
-        text(436,533,185,TEXT,.82f,::psvitaalive::L("COMM_UI_SELECT"));
+        if(canSelectComment){
+            if(communityCommentAction_>=0){
+                skin::control(ctrl_cross_classic,410,515,21);
+                text(436,533,185,TEXT,.82f,::psvitaalive::L("COMM_UI_SELECT"));
+            }else if(canOpenCommunityThread(page,communityRow_,replies,communityBetaMode_&&community_.betaLinked())){
+                threadHint();
+            }
+        }
         refreshHint();back();
         finishUiFrame();return;
     }
