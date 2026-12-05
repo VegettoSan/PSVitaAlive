@@ -35,7 +35,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/raft-vita/8950dbb50c9906e007b82445cea503499430600ab6b5b46885347fc29bf7f619.png": "shot_02.png"
   },
   "attempted": [
-    "raft-vita v4.vpk"
+    "raft-vita v4.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-05T00:19:43+00:00",
