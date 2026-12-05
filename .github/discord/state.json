@@ -846,11 +846,17 @@
     "DACC22232": {
       "version": "v.1.0.0a"
     },
+    "DAHV00002": {
+      "version": "1.0"
+    },
     "DAKR00001": {
       "version": "v.1.1"
     },
     "DARIUS0SP": {
       "version": "v.1.1"
+    },
+    "DBIW00001": {
+      "version": "1.1"
     },
     "DBMA00001": {
       "version": "v2.0"
@@ -1101,6 +1107,9 @@
     "EMUARCH01": {
       "version": "v.1.10"
     },
+    "EMUS00001": {
+      "version": "0.9.0-preview"
+    },
     "ENBORNX01": {
       "version": "v.1.0"
     },
@@ -1247,6 +1256,9 @@
     },
     "FNAF2VITA": {
       "version": "v.0.3.5"
+    },
+    "FNAF30003": {
+      "version": "1.0.1"
     },
     "FNAF40001": {
       "version": "v.0.1.0"
@@ -1607,6 +1619,9 @@
     },
     "HUCE00101": {
       "version": "v.1.01"
+    },
+    "HUMM00001": {
+      "version": "0.9.0-preview"
     },
     "HWCG00002": {
       "version": "v.1.0"
@@ -2972,6 +2987,9 @@
     },
     "REDVITASS ": {
       "version": "v.1.0"
+    },
+    "REEL00001": {
+      "version": "0.9.1-preview"
     },
     "REGEDIT01": {
       "version": "2.0"
