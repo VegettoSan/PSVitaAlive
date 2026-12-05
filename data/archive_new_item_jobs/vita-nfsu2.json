@@ -35,7 +35,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-nfsu2/6f7360be6809a3d64241c5b3c302d1dc63ceb05eab57f38379e99c267d4380f9.png": "shot_02.png"
   },
   "attempted": [
-    "vita-nfsu2 v0.3.1-alpha.vpk"
+    "vita-nfsu2 v0.3.1-alpha.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-05T00:14:14+00:00",
