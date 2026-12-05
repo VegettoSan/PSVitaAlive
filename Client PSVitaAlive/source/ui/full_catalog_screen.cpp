@@ -11406,59 +11406,35 @@ void FullCatalogScreen::tickCommunity(){
     const bool allowed=selected&&!queueProtected_&&!queueVisible_&&!installProgressActive_&&!catalogLoading_&&!selfUpdateBusy_.load()&&!isTransitioning();
     const bool submittingRoot=communityVisible_&&communityBetaMode_&&!communityRatings_&&
         communityReplyRoot_.empty()&&community_.betaCommentSending();
-    bool gridReady=false;
-#ifdef PSVA_COMMUNITY_RELEASE_CANDIDATE
-    const uint64_t gridNow=sceKernelGetProcessTimeWide();
-    const bool gridIdle=receiptAllowed&&state_.mode==UiMode::FULL_CATALOG&&
-        state_.catalog==CatalogType::Homebrew&&chromeNavigationAvailable()&&
-        !touchDown_&&!verticalNavHeld_&&catalogSwitchCooldownFrames_==0&&
-        std::fabs(catalogScrollTarget()-visualCatalogScroll_)<.025f;
-    if(!gridIdle){
-        catalogFactsIdleSince_=0;
-    }else if(!catalogFactsIdleSince_||catalogFactsRow_!=state_.catalogScrollRow){
-        catalogFactsIdleSince_=gridNow;
-        catalogFactsRow_=state_.catalogScrollRow;
-    }
-    gridReady=gridIdle&&gridNow-catalogFactsIdleSince_>=400000;
-#endif
-    // An explicit order precedes passive card reads. All apps or no reorder.
     const bool rankingWanted=isRankOrder(pendingCatalogOrder_);
-    const bool rankingAllowed=rankingWanted&&receiptAllowed&&!queueVisible_&&
-        state_.catalog==CatalogType::Homebrew&&state_.mode==UiMode::FULL_CATALOG&&chromeNavigationAvailable();
+    const bool snapshotAllowed=CommunityPreview::accountBetaAvailable()&&receiptAllowed&&!queueVisible_&&
+        state_.catalog==CatalogType::Homebrew&&state_.mode==UiMode::FULL_CATALOG;
+    const bool snapshotIdle=snapshotAllowed&&chromeNavigationAvailable()&&
+        !touchDown_&&!verticalNavHeld_&&catalogSwitchCooldownFrames_==0;
     const bool canReadQueue=selected&&communityVisible_&&!communityRatings_&&
         !communityDraftPreview_&&canReadCommentsDuringDownload();
-    community_.tick(id,allowed,true,receiptAllowed,gridReady&&!rankingWanted,rankingAllowed,canReadQueue);
-    if(rankingWanted){
-        if(state_.catalog!=CatalogType::Homebrew||state_.mode!=UiMode::FULL_CATALOG){
+    community_.tick(id,allowed,true,receiptAllowed,snapshotAllowed,canReadQueue);
+    if(rankingWanted&&!snapshotAllowed&&
+       (state_.catalog!=CatalogType::Homebrew||state_.mode!=UiMode::FULL_CATALOG)){
+        pendingCatalogOrder_=CatalogOrder::Default;catalogRankingRequested_=false;
+    }
+    if(snapshotIdle){
+        if(rankingWanted&&community_.catalogRankingAvailable()){
+            applyCatalogOrder(pendingCatalogOrder_);
             pendingCatalogOrder_=CatalogOrder::Default;catalogRankingRequested_=false;
-        }else if(rankingAllowed){
-            if(community_.catalogRankingAvailable()){
-                applyCatalogOrder(pendingCatalogOrder_);
-                pendingCatalogOrder_=CatalogOrder::Default;catalogRankingRequested_=false;
-            }else if(catalogRankingRequested_&&community_.catalogRankingFailed()){
-                pendingCatalogOrder_=CatalogOrder::Default;catalogRankingRequested_=false;
+        }else if(rankingWanted&&catalogRankingRequested_&&community_.catalogRankingFailed()){
+            pendingCatalogOrder_=CatalogOrder::Default;catalogRankingRequested_=false;
+            showToast(::psvitaalive::L("FILTER_ORDER_UNAVAILABLE"),2600);
+        }else if(rankingWanted&&!catalogRankingRequested_&&!community_.busy()){
+            catalogRankingRequested_=community_.requestCatalogRanking();
+            if(!catalogRankingRequested_){
+                pendingCatalogOrder_=CatalogOrder::Default;
                 showToast(::psvitaalive::L("FILTER_ORDER_UNAVAILABLE"),2600);
-            }else if(!catalogRankingRequested_&&!community_.busy()){
-                catalogRankingRequested_=community_.requestCatalogRanking();
-                if(!catalogRankingRequested_){
-                    pendingCatalogOrder_=CatalogOrder::Default;
-                    showToast(::psvitaalive::L("FILTER_ORDER_UNAVAILABLE"),2600);
-                }
             }
+        }else if(!rankingWanted&&community_.automaticCatalogSnapshotReady()){
+            community_.requestCatalogRanking();
         }
     }
-#ifdef PSVA_COMMUNITY_RELEASE_CANDIDATE
-    if(gridReady&&!rankingWanted&&gridNow>=catalogFactsScanAfter_&&community_.catalogPrefetchReady()){
-        catalogFactsScanAfter_=gridNow+500000;
-        const auto& view=catalogView();
-        const int first=std::max(0,state_.catalogScrollRow*3);
-        const int last=std::min(static_cast<int>(view.size()),first+visibleRowsFull()*3);
-        for(int row=first;row<last;++row){
-            const auto& app=view[row].id;
-            if(!community_.catalogFactsFresh(app)&&community_.prefetchCatalogStats(app))break;
-        }
-    }
-#endif
     if(queueProtected_&&communityVisible_&&!canReadQueue){
         // Installation/verification wins; arm the suspended page for a later read.
         communityPageRequested_=communityStageStatsRequested_=false;

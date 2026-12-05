@@ -16,7 +16,7 @@ class CommunityPreview {
 public:
  CommunityPreview();
  ~CommunityPreview(){shutdown();}
- void tick(const std::string& id,bool allowed,bool loadPublicStats=true,bool allowTrial=false,bool allowCatalogPrefetch=false,bool allowCatalogRanking=false,bool allowPassiveComments=false);
+ void tick(const std::string& id,bool allowed,bool loadPublicStats=true,bool allowTrial=false,bool allowCatalogRanking=false,bool allowPassiveComments=false);
  void refresh();
  bool sendTest();
  bool requestComments(const std::string& target,bool replies,const std::string& cursor,bool stage=false,bool keepPage=false,bool retry=false);
@@ -77,14 +77,14 @@ public:
  const std::string& commentStatus()const{return commentStatus_;}
  bool commentsBusy()const{return thread_>=0&&fetchingComments_;}
  void shutdown();
- bool catalogFactsFresh(std::string_view id)const{return catalogFacts_.fresh(id,catalogFactsNow_);}
- bool catalogPrefetchReady()const{return thread_<0&&catalogFactsNow_>=catalogPrefetchAfter_;}
- bool prefetchCatalogStats(const std::string& appId);
  bool requestCatalogRanking();
- bool catalogRankingAvailable()const{return rankingReady_&&catalogFactsNow_-rankingAt_<120000000ULL;}
+ bool catalogRankingAvailable()const{return rankingReady_;}
+ bool automaticCatalogSnapshotReady()const{
+  return !rankingReady_&&thread_<0&&rankingAttempts_<2&&catalogFactsNow_>=rankingRetryAt_;
+ }
  bool catalogRankingFailed()const{return rankingFailed_;}
  const CatalogRankings& catalogRanking()const{return rankingVisible_;}
- CommunityCatalogFacts catalogFactsFor(std::string_view id)const{return catalogFacts_.get(id,catalogFactsNow_);}
+ CommunityCatalogFacts catalogFactsFor(std::string_view id)const;
  const CommunityStats& stats()const{return visible_;}
  const std::string& status()const{return status_;}
  const std::string& id()const{return wanted_;}
@@ -116,16 +116,17 @@ private:
  unsigned betaSecondsReceived_=0;
  CommunityStats betaStats_,emptyBetaStats_;
  std::string betaStatsId_,betaDownloadActiveApp_,betaDownloadConfirmedApp_;
- bool start(bool sending,bool comments=false,bool stage=false,bool stagePost=false,const std::string& prefetchId={},bool ranking=false,bool passiveComment=false);
+ bool start(bool sending,bool comments=false,bool stage=false,bool stagePost=false,bool ranking=false,bool passiveComment=false);
  SceUID thread_=-1;
  std::atomic<bool> cancel_{false},done_{false};
  std::string wanted_,active_,status_;
  CommunityStats visible_,received_,stageStats_;
  CommunityCatalogFactsCache catalogFacts_;
- uint64_t catalogFactsNow_=0,catalogPrefetchAfter_=0;
- bool catalogPrefetch_=false,catalogRanking_=false;
+ uint64_t catalogFactsNow_=0;
+ bool catalogRanking_=false;
  bool rankingReady_=false,rankingFailed_=false,rankingReceivedValid_=false;
- uint64_t rankingAt_=0;
+ uint64_t rankingRetryAt_=0;
+ unsigned rankingAttempts_=0;
  CatalogRankings rankingVisible_,rankingReceived_;
  CommunityPage commentPage_,receivedPage_;
  std::string commentTarget_,commentCursor_,commentStatus_;
