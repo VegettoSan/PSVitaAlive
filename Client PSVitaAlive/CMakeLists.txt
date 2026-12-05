@@ -88,7 +88,9 @@ add_executable(${PROJECT_NAME} ${SOURCES})
 target_include_directories(${PROJECT_NAME} PRIVATE "${CMAKE_CURRENT_SOURCE_DIR}/../community/beta")
 set(PSVA_ACCOUNT_BETA_ORIGIN "")
 set(_psva_rc_default OFF)
-if("$ENV{GITHUB_REF}" STREQUAL "refs/heads/main" OR "$ENV{GITHUB_REF}" STREQUAL "refs/heads/feature/community-client-preview")
+if("$ENV{GITHUB_REF}" STREQUAL "refs/heads/main"
+   OR "$ENV{GITHUB_REF}" STREQUAL "refs/heads/feature/community-client-preview"
+   OR "$ENV{GITHUB_REF}" STREQUAL "refs/heads/feature/vita-account-icon-polish")
   set(_psva_rc_default ON)
 endif()
 option(PSVA_COMMUNITY_RELEASE_CANDIDATE "Use the stable Accounts contract" ${_psva_rc_default})
