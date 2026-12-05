@@ -1130,3 +1130,5 @@ COMM_STICKER_NEXT=Далее
 COMM_DRAFT_PREPARE=Подготовьте комментарий
 COMM_DRAFT_WRITE_TEXT=Написать текст
 COMM_DRAFT_ADD_CONTENT=Напишите текст или добавьте стикер.
+
+COMM_STICKER_CHOOSE=Выберите стикер

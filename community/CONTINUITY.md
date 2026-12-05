@@ -470,3 +470,8 @@ Se comprobó además que Register Options genera un desafío real contra `accoun
 ### Primer paquete y lectura web de stickers (2026-12-05)
 - Los 64 stickers aportados por el mantenedor (`0000`–`0063`) y el manifiesto se publicaron por GitHub Pages en `b59114dbe80fed2626803489b43264a95a203d49`. Masters 256×256 y miniaturas 128×128, sin recorte ni deformación; los fondos presentes en el JPG original se conservan. Créditos conocidos y alcance: [primer paquete](STICKER_PACK_0000_0063.md).
 - La ficha web y la Vita leen el mismo manifiesto. La galería web carga al abrirse; el lector de los comentarios solicita opcionalmente IDs de stickers y carga la imagen solo para IDs registrados. La previsualización del selector está habilitada; no se desplegó el Worker ni se migró D1, por lo que falta activar y probar los envíos. No se publicó release.
+
+### Cuadrícula de stickers en Vita (2026-12-05)
+- Selector continuo de cinco columnas y tres filas, con desplazamiento animado por controles, arrastre táctil, imágenes sin identificador visible y carga asíncrona de las filas visibles. La caché de texturas queda acotada a 20 miniaturas.
+- Vista previa más amplia y acción táctil o Triángulo para quitar el sticker sin borrar el texto. Imágenes más grandes en comentarios y respuestas. Las pruebas del cálculo de scroll, límites, últimas filas y toque forman parte del build. Pendiente de validación física; no publicar release.
+- Comunidad, Cuenta, borrador y selector reutilizan la barra visual del Gestor de descargas, incluido el color de acento y la batería.

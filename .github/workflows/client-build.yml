@@ -78,6 +78,11 @@ jobs:
             tests/test_storage_layout.cpp -o /tmp/psvitaalive-storage-layout-test
           /tmp/psvitaalive-storage-layout-test
 
+      - name: Test continuous community sticker grid
+        run: |
+          c++ -std=c++17 -Wall -Wextra -Werror -I"Client PSVitaAlive/include" tests/test_community_sticker_grid.cpp -o /tmp/psva-sticker-grid-test
+          /tmp/psva-sticker-grid-test
+
       - name: Test controller navigation zones and touch focus
         run: |
           c++ -std=c++17 -Wall -Wextra -Werror -I"Client PSVitaAlive/include" \

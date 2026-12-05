@@ -1183,3 +1183,5 @@ COMM_STICKER_NEXT=Next
 COMM_DRAFT_PREPARE=Prepare your comment
 COMM_DRAFT_WRITE_TEXT=Write text
 COMM_DRAFT_ADD_CONTENT=Write something or add a sticker.
+
+COMM_STICKER_CHOOSE=Choose a sticker

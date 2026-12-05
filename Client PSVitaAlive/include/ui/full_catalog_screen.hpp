@@ -714,12 +714,13 @@ private:
         vita2d_texture* texture=nullptr;
         uint64_t lastUse=0;
     };
-    std::array<StickerTexture,8> communityStickerTextures_{};
-    std::array<std::pair<std::string,uint64_t>,16> communityStickerAttempts_{};
+    std::array<StickerTexture,20> communityStickerTextures_{};
+    std::array<std::pair<std::string,uint64_t>,24> communityStickerAttempts_{};
     std::string communityDraftSticker_,communityStickerLanguage_;
     unsigned communityStickerGeneration_=0,communityStickerAttemptNext_=0;
     uint64_t communityStickerNextUs_=0;
     int communityStickerFocus_=0;
+    float communityStickerTarget_=0,communityStickerOffset_=0;
     bool communityStickerPicker_=false,communityStickerReadRefresh_=false;
     void resetCommunityComments();
     void reloadCommunityPage(const std::string& cursor);

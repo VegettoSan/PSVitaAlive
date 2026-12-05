@@ -254,7 +254,7 @@ assert "receiptAllowed&&community_.betaLinked()&&betaDownloadTrialPeek_" in queu
 print("Release capture is scoped to the confirmed app and yields to downloads")
 
 assert "dragon-ball-tap-battle" not in queue_poll + queue_open + screen
-assert 'text(96,91,400,WHITE,1.30f,communityName_);' in screen
+assert 'text(96,107,400,WHITE,1.30f,communityName_);' in screen
 assert 'SCE_CTRL_SELECT' not in modal and 'SCE_CTRL_START' not in modal and 'sendTest()' not in modal
 assert 'COMM_STAGE_LABEL' not in screen and 'COMM_BETA_PRIVATE' not in screen and 'COMM_PREVIEW' not in screen
 assert 'COMM_SIGN_IN_TO_COMMENT' in screen and 'COMM_SIGN_IN_TO_RATE' in screen
