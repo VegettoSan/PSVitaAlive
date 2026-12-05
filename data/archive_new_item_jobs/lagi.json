@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/lagi/5ad9a266b3dbeb188966e37e2deace3891e92b18afd3a268a4c4f362a60b977d.png": "shot_01.png"
   },
   "attempted": [
-    "lagi v0.3.0alpha.vpk"
+    "lagi v0.3.0alpha.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-05T00:17:46+00:00",
