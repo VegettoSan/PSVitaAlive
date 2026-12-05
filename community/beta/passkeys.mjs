@@ -13,12 +13,14 @@ function enrollmentDeadline(env){
  const now=Math.floor(Date.now()/1000),until=Number(value);
  return until>now&&until<=now+3600?until:0;
 }
+const errorEnrollmentClosed=json=>json({error:"Registration is closed"},403);
 const safeID=/^[A-Za-z0-9_-]{8,1024}$/;
 const webTTL=8*60*60;
 const to64=bytes=>btoa(String.fromCharCode(...bytes)).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"");
 const from64=value=>Uint8Array.from(atob(value.replace(/-/g,"+").replace(/_/g,"/")),s=>s.charCodeAt(0));
 
-export function buildPasskeys(ctx, lib=webauthn){
+export function buildPasskeys(ctx, lib=webauthn, profile={}){
+ const {prefix="/v1/beta/passkeys/",challengeCookie=COOKIE,sessionCookie=SESSION,production=false}=profile;
  const {sql,query,batch,random,digest,cookie,secureCookie,input,budget,limitResponse,json,notFound,unauthorized,identity}=ctx;
  const live= `s.revoked_at IS NULL AND s.expires_at>unixepoch() AND s.created_at>=unixepoch()-300
  AND c.kind='web' AND u.status='active' AND u.provider='passkey' AND i.enabled=1`;
@@ -35,10 +37,10 @@ export function buildPasskeys(ctx, lib=webauthn){
   await batch(db,[sql(db,"DELETE FROM beta_passkey_challenges WHERE expires_at<=unixepoch()"),
    sql(db,`INSERT INTO beta_passkey_challenges(hash,challenge,kind,user_id,subject,display_name,authority_hash,expires_at)
     VALUES(?,?,?,?,?,?,?,unixepoch()+240)`,await digest(token),options.challenge,kind,id,subject,name,authority)]);
-  return json({options},200,{"Set-Cookie":secureCookie(COOKIE,token,240)});
+  return json({options},200,{"Set-Cookie":secureCookie(challengeCookie,token,240)});
  }
  async function take(db,request,login){
-  const token=cookie(request,COOKIE);
+  const token=cookie(request,challengeCookie);
   if(!match.test(token))return null;
   const data=await query(db,`DELETE FROM beta_passkey_challenges WHERE hash=? AND expires_at>unixepoch()
    AND ${login?"kind='login'":"kind IN ('invite','recover','add')"} RETURNING *`,await digest(token));
@@ -47,9 +49,9 @@ export function buildPasskeys(ctx, lib=webauthn){
  async function registrationOptions(db,request,origin,pepper,kind,until=0){
   const rpID=new URL(origin).hostname;
   let id,subject,name,authority="";
-  if(kind==="invite"||kind==="qr"){
-   const {invite,user_code,nickname}=kind==="qr"?await input(request,["user_code","nickname"]):
-    await input(request,["invite","nickname"]);
+  if(kind==="invite"||kind==="qr"||kind==="open"){
+   const fields=kind==="qr"?["user_code","nickname"]:kind==="open"?["nickname"]:["invite","nickname"];
+   const {invite,user_code,nickname}=await input(request,fields);
    if(typeof nickname!=="string")return unauthorized();
    name=nickname.trim();
    if([...name].length<2||[...name].length>24||/[\u0000-\u001f\u007f\u202a-\u202e\u2066-\u2069]/u.test(name))return unauthorized();
@@ -61,6 +63,16 @@ export function buildPasskeys(ctx, lib=webauthn){
      AND NOT EXISTS(SELECT 1 FROM beta_passkey_invites WHERE hash=?)`,pairing,slot)).length)return unauthorized();
     authority="qr:"+slot+":"+pairing;
     // Use the existing registration challenge kind, without schema changes.
+    kind="invite";
+   }else if(kind==="open"){
+    if(!production)return notFound();
+    // A single short-lived server-side enrollment grant uses the same atomic
+    // claim flow as a provisioned invitation, without asking for an invite code.
+    authority=await codeDigest(pepper,"invite",random());
+    await batch(db,[
+     sql(db,"DELETE FROM beta_passkey_invites WHERE expires_at<=unixepoch() AND redeemed_by IS NULL"),
+     sql(db,"INSERT INTO beta_passkey_invites(hash,expires_at) VALUES(?,unixepoch()+240)",authority)
+    ]);
     kind="invite";
    }else{
     if(typeof invite!=="string"||!match.test(invite))return unauthorized();
@@ -90,11 +102,11 @@ export function buildPasskeys(ctx, lib=webauthn){
    authenticatorSelection:{residentKey:"required",userVerification:"required"}});
   return pending(db,kind,options,[id,subject,name,authority]);
  }
- async function registrationVerify(db,request,origin,pepper,until=0){
+ async function registrationVerify(db,request,origin,pepper,until=0,allowSignup=false){
   const {response,label}=await input(request,["response","label"],32768);
   if(typeof label!=="string"||[...label].length>40||/[\u0000-\u001f\u007f]/.test(label))return unauthorized();
   const c=await take(db,request,false);
-  if(!c)return unauthorized();
+  if(!c||(production&&c.kind==="invite"&&!allowSignup))return unauthorized();
   const user=c.kind==="add"?await identity(request,db,origin,"passkey"):null;
   if(c.kind==="add"&&(user?.user_id!==c.user_id||!await verifiedRecently(db,user)))return unauthorized();
   let verified;
@@ -147,7 +159,7 @@ export function buildPasskeys(ctx, lib=webauthn){
   stmts.push(sql(db,"INSERT INTO beta_passkey_session(token_hash,credential_id) SELECT token_hash,? FROM sessions WHERE token_hash=?",cred.id,sessionHash));
   const written=await batch(db,stmts);
   if(written[qr?1:0].results.length!==1)return unauthorized();
-  return json({signed_in:true,recovery_codes:codes},201,{"Set-Cookie":secureCookie(SESSION,token,webTTL)});
+  return json({signed_in:true,recovery_codes:codes},201,{"Set-Cookie":secureCookie(sessionCookie,token,webTTL)});
  }
  async function loginVerify(db,request,origin){
   const {response}=await input(request,["response"],32768);
@@ -176,29 +188,32 @@ export function buildPasskeys(ctx, lib=webauthn){
    sql(db,"INSERT INTO beta_passkey_session(token_hash,credential_id) SELECT token_hash,? FROM sessions WHERE token_hash=?",stored.id,hash)
   ]);
   if(r[0].results.length!==1||r[1].meta?.changes===0)return unauthorized();
-  return json({signed_in:true},200,{"Set-Cookie":secureCookie(SESSION,token,webTTL)});
+  return json({signed_in:true},200,{"Set-Cookie":secureCookie(sessionCookie,token,webTTL)});
  }
  return async function dispatch(request,env,db,origin){
   const url=new URL(request.url), path=url.pathname;
-  if(!path.startsWith("/v1/beta/passkeys/"))return null;
-  const name=path.slice("/v1/beta/passkeys/".length),pepper=env.BETA_PASSKEY_PEPPER;
-  if(env.BETA_AUTH_MODE!=="passkey"||!validPepper(pepper)||url.search)return notFound();
+  if(!path.startsWith(prefix))return null;
+  const name=path.slice(prefix.length),pepper=production?env.ACCOUNTS_PASSKEY_PEPPER:env.BETA_PASSKEY_PEPPER;
+  if((!production&&env.BETA_AUTH_MODE!=="passkey")||!validPepper(pepper)||url.search)return notFound();
+  const allowSignup=production&&env.ACCOUNTS_ENROLLMENT_OPEN==="true";
   if(request.method==="GET"&&name==="list"){
    const user=await identity(request,db,origin,"passkey");if(user?.kind!=="web")return unauthorized();
    return json({items:await query(db,"SELECT id,label,created_at FROM beta_passkey_credentials WHERE user_id=? AND revoked_at IS NULL ORDER BY created_at,id LIMIT 8",user.user_id)});
   }
   if(request.method!=="POST"||request.headers.get("Origin")!==origin||request.headers.has("Authorization"))return notFound();
   if(!["register/options","qr/options","recover/options","add/options","register/verify","login/options","login/verify","revoke"].includes(name))return notFound();
-  if(!await budget(db,"passkey-"+name,30))return limitResponse();
+  if(production&&name==="qr/options")return notFound();
+  if(production&&name==="register/options"&&!allowSignup)return errorEnrollmentClosed(json);
+  if(!await budget(db,"passkey-"+name,production&&name==="register/options"?5:30))return limitResponse();
   if(name==="qr/options"){
    const until=enrollmentDeadline(env);
    if(!until)return json({error:"Registration from Vita QR is not open for this test"},409);
    return registrationOptions(db,request,origin,pepper,"qr",until);
   }
-  if(name==="register/options")return registrationOptions(db,request,origin,pepper,"invite");
+  if(name==="register/options")return registrationOptions(db,request,origin,pepper,production?"open":"invite");
   if(name==="recover/options")return registrationOptions(db,request,origin,pepper,"recover");
   if(name==="add/options")return registrationOptions(db,request,origin,pepper,"add");
-  if(name==="register/verify")return registrationVerify(db,request,origin,pepper,enrollmentDeadline(env));
+  if(name==="register/verify")return registrationVerify(db,request,origin,pepper,production?0:enrollmentDeadline(env),allowSignup);
   if(name==="login/options"){
    const options=await lib.generateAuthenticationOptions({rpID:new URL(origin).hostname,userVerification:"required",timeout:60000});
    return pending(db,"login",options);

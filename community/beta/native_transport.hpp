@@ -17,6 +17,9 @@ inline bool hostChar(char c) {
     return (c>='a'&&c<='z')||(c>='0'&&c<='9')||c=='-';
 }
 inline bool trustedBuildOrigin(std::string_view origin) {
+#ifdef PSVA_COMMUNITY_RELEASE_CANDIDATE
+    return origin=="https://accounts.vegettosandev.com";
+#else
     constexpr std::string_view prefix="https://";
     if(origin.size()<=prefix.size()||origin.substr(0,prefix.size())!=prefix||
         origin=="https://api-psvitaalive.vegettosandev.com"||
@@ -34,6 +37,7 @@ inline bool trustedBuildOrigin(std::string_view origin) {
         prev=c;
     }
     return dot&&!labelStart&&prev!='-'&&origin.size()<=140;
+#endif
 }
 inline bool validSession(std::string_view value) {
     if(value.size()!=64)return false;
@@ -51,13 +55,19 @@ inline std::string urlSegment(std::string_view id) {
     return out;
 }
 inline Target target(Route route,std::string_view id={},std::string_view page={}) {
+#ifdef PSVA_COMMUNITY_RELEASE_CANDIDATE
+    constexpr auto p="/v1/accounts/";
+#else
     constexpr auto p="/v1/beta/";
+#endif
     if(route==Route::health)return {std::string(p)+"health","GET",false,false};
     if(route==Route::deviceStart)return {std::string(p)+"device/start","POST",false,false};
     if(route==Route::deviceExchange)return {std::string(p)+"device/exchange","POST",false,true};
     if(route==Route::signout)return {std::string(p)+"auth/logout","POST",true,false};
     if(route==Route::accountActivity)return {std::string(p)+"me/activity","GET",true,false};
+#ifndef PSVA_COMMUNITY_RELEASE_CANDIDATE
     if(route==Route::downloadTrial)return {std::string(p)+"download-trial","POST",true,true};
+#endif
     if(route==Route::rotateRecovery)return {std::string(p)+"me/recovery-codes","POST",true,false};
     const auto key=urlSegment(id);
     if(key.empty()||page.size()>512)return {};
@@ -66,6 +76,9 @@ inline Target target(Route route,std::string_view id={},std::string_view page={}
     if(!page.empty())query+="&cursor="+std::string(page);
     if(route==Route::comments)return {std::string(p)+"apps/"+key+"/comments"+query,"GET",true,false};
     if(route==Route::replies)return {std::string(p)+"comments/"+key+"/replies"+query,"GET",true,false};
+#ifdef PSVA_COMMUNITY_RELEASE_CANDIDATE
+    if(route==Route::downloadTrial)return {std::string(p)+"apps/"+key+"/download-events","POST",true,true};
+#endif
     if(route==Route::stats)return {std::string(p)+"apps/"+key+"/stats","GET",true,false};
     if(route==Route::postComment)return {std::string(p)+"apps/"+key+"/comments","POST",true,true};
     if(route==Route::editComment)return {std::string(p)+"comments/"+key,"PATCH",true,true};
@@ -182,7 +195,11 @@ public:
         done();
         if(reply.transport!=CURLE_OK){verified_=false;reply.clear();return false;}
         if(op==Route::health){
+#ifdef PSVA_COMMUNITY_RELEASE_CANDIDATE
+            verified_=reply.status==200&&reply.body=="{\"service\":\"PSVitaAlive Accounts\",\"protocol\":1}";
+#else
             verified_=reply.status==200&&reply.body=="{\"service\":\"PSVitaAlive Private Beta\",\"protocol\":1}";
+#endif
             return verified_;
         }
         if(reply.status>=300&&reply.status<400){verified_=false;reply.clear();return false;}

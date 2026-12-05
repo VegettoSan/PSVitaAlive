@@ -8,5 +8,8 @@ window.PSVITAALIVE_CONFIG = window.PSVITAALIVE_CONFIG || {
      * "https://psvitaalive-vitadb-proxy.example.workers.dev"
      * Leave empty until the worker is deployed.
      */
-    vitadbDownloadProxy: ""
+    vitadbDownloadProxy: "",
+    // The release candidate must never enable the public feature just by merging.
+    // This switch is supplied by the store operator only at actual launch.
+    communityReleaseEnabled: false
 };

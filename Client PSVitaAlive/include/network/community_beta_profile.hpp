@@ -35,21 +35,22 @@ inline bool activity(const std::string& body,Activity& out){
     if(mask!=7||!r.take('}')||!r.end())return false;
     parsed.valid=true;out=std::move(parsed);return true;
 }
-inline bool downloadTrialCount(const std::string& body,unsigned& count){
+inline bool downloadTrialCount(const std::string& body,unsigned& count,bool candidate=false){
     comment_detail::Reader r(body);
     if(!r.take('{'))return false;
     unsigned mask=0;uint64_t value=0;
-    for(unsigned i=0;i<2;++i){
+    const unsigned fields=candidate?1:2;
+    for(unsigned i=0;i<fields;++i){
         std::string key;unsigned bit=0;
         if(!r.string(key,24)||!r.take(':'))return false;
-        if(key=="synthetic_test"){bit=1;if(!r.trueValue())return false;}
+        if(key=="synthetic_test"&&!candidate){bit=1;if(!r.trueValue())return false;}
         else if(key=="downloads_completed"){bit=2;if(!r.number(value)||value>std::numeric_limits<unsigned>::max())return false;}
         else return false;
         if(mask&bit)return false;
         mask|=bit;
-        if(i==0&&!r.take(','))return false;
+        if(i+1<fields&&!r.take(','))return false;
     }
-    if(mask!=3||!r.take('}')||!r.end())return false;
+    if(mask!=(candidate?2u:3u)||!r.take('}')||!r.end())return false;
     count=static_cast<unsigned>(value);return true;
 }
 using RecoveryPack=std::array<std::string,6>;
@@ -67,7 +68,7 @@ inline bool recovery(const std::string& body,RecoveryPack& out){
     }
     return r.take(']')&&r.take('}')&&r.end();
 }
-inline bool begin(const std::string& text,Link& v){
+inline bool begin(const std::string& text,Link& v,std::string_view expectedPortal="/beta/"){
     comment_detail::Reader r(text);std::string path;
     unsigned flags=0;
     if(!r.take('{'))return false;
@@ -76,7 +77,7 @@ inline bool begin(const std::string& text,Link& v){
         if(!r.string(k,24)||!r.take(':'))return false;
         if(k=="device_code"){bit=1;if(!r.string(v.secret,64)||!secretFormat(v.secret))return false;}
         else if(k=="user_code"){bit=2;if(!r.string(v.code,10)||!shortCode(v.code))return false;}
-        else if(k=="verification_uri"){bit=4;if(!r.string(path,10)||path!="/beta/")return false;}
+        else if(k=="verification_uri"){bit=4;if(!r.string(path,24)||path!=expectedPortal)return false;}
         else if(k=="expires_in"){bit=8;if(!r.number(n)||n<30||n>600)return false;v.expires=static_cast<unsigned>(n);}
         else if(k=="interval"){bit=16;if(!r.number(n)||n<5||n>30)return false;v.interval=static_cast<unsigned>(n);}
         else return false;

@@ -21,10 +21,12 @@ int main(){
     assert(!encode(token+token,empty));
     const auto count=psvitaalive::beta_profile::downloadTrialCount;
     unsigned confirmed=0;
-    assert(count(R"({"synthetic_test":true,"downloads_completed":7})",confirmed)&&confirmed==7);
-    assert(count(R"({"downloads_completed":9,"synthetic_test":true})",confirmed)&&confirmed==9);
-    assert(!count(R"({"synthetic_test":false,"downloads_completed":11})",confirmed)&&confirmed==9);
-    assert(!count(R"({"synthetic_test":true,"downloads_completed":4294967296})",confirmed)&&confirmed==9);
-    assert(!count(R"({"synthetic_test":true,"downloads_completed":1,"app":"unexpected"})",confirmed)&&confirmed==9);
-    assert(!count(R"({"downloads_completed":1,"downloads_completed":2})",confirmed)&&confirmed==9);
+    assert(count(R"({"downloads_completed":7})",confirmed,true)&&confirmed==7);
+    assert(!count(R"({"synthetic_test":true,"downloads_completed":11})",confirmed,true));
+    assert(count(R"({"synthetic_test":true,"downloads_completed":7})",confirmed,false)&&confirmed==7);
+    assert(count(R"({"downloads_completed":9,"synthetic_test":true})",confirmed,false)&&confirmed==9);
+    assert(!count(R"({"synthetic_test":false,"downloads_completed":11})",confirmed,false)&&confirmed==9);
+    assert(!count(R"({"synthetic_test":true,"downloads_completed":4294967296})",confirmed,false)&&confirmed==9);
+    assert(!count(R"({"synthetic_test":true,"downloads_completed":1,"app":"unexpected"})",confirmed,false)&&confirmed==9);
+    assert(!count(R"({"downloads_completed":1,"downloads_completed":2})",confirmed,false)&&confirmed==9);
 }

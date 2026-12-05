@@ -87,7 +87,15 @@ add_executable(${PROJECT_NAME} ${SOURCES})
 # settings, catalog, network, or memory-card files. Nothing below is a secret.
 target_include_directories(${PROJECT_NAME} PRIVATE "${CMAKE_CURRENT_SOURCE_DIR}/../community/beta")
 set(PSVA_ACCOUNT_BETA_ORIGIN "")
+set(_psva_rc_default OFF)
 if("$ENV{GITHUB_REF}" STREQUAL "refs/heads/feature/community-client-preview")
+  set(_psva_rc_default ON)
+endif()
+option(PSVA_COMMUNITY_RELEASE_CANDIDATE "Use the stable Accounts contract" ${_psva_rc_default})
+if(PSVA_COMMUNITY_RELEASE_CANDIDATE)
+  set(PSVA_ACCOUNT_BETA_ORIGIN "https://accounts.vegettosandev.com")
+  target_compile_definitions(${PROJECT_NAME} PRIVATE PSVA_COMMUNITY_RELEASE_CANDIDATE=1)
+elseif("$ENV{GITHUB_REF}" STREQUAL "refs/heads/feature/community-client-preview")
   set(PSVA_ACCOUNT_BETA_ORIGIN "https://psvitaalive-accounts-beta.juanpinzon500.workers.dev")
   target_compile_definitions(${PROJECT_NAME} PRIVATE PSVA_ACCOUNT_BETA_ENABLED=1)
 endif()
@@ -95,14 +103,18 @@ set(PSVA_COMMENT_STAGE_ORIGIN "" CACHE STRING "Dedicated HTTPS comment staging o
 set(PSVA_COMMENT_STAGE_CA_FILE "" CACHE FILEPATH "Public CA PEM for comment staging")
 set(PSVA_COMMENT_STAGE_CA_SHA256 "" CACHE STRING "Expected SHA256 of the public CA PEM")
 # Only the development branch artifact enables the temporary write pilot.
-if("$ENV{GITHUB_REF}" STREQUAL "refs/heads/feature/community-client-preview"
-    AND NOT (PSVA_COMMENT_STAGE_ORIGIN OR PSVA_COMMENT_STAGE_CA_FILE OR PSVA_COMMENT_STAGE_CA_SHA256))
-  set(PSVA_COMMENT_STAGE_ORIGIN "https://psvitaalive-dbtb-preview.juanpinzon500.workers.dev")
+if(PSVA_COMMUNITY_RELEASE_CANDIDATE OR ("$ENV{GITHUB_REF}" STREQUAL "refs/heads/feature/community-client-preview"
+    AND NOT (PSVA_COMMENT_STAGE_ORIGIN OR PSVA_COMMENT_STAGE_CA_FILE OR PSVA_COMMENT_STAGE_CA_SHA256)))
+  if(PSVA_COMMUNITY_RELEASE_CANDIDATE)
+    set(PSVA_COMMENT_STAGE_ORIGIN "")
+  else()
+    set(PSVA_COMMENT_STAGE_ORIGIN "https://psvitaalive-dbtb-preview.juanpinzon500.workers.dev")
+  endif()
   set(PSVA_COMMENT_STAGE_CA_FILE "${CMAKE_CURRENT_SOURCE_DIR}/../community/preview/stage-ca.pem")
   set(PSVA_COMMENT_STAGE_CA_SHA256 "ed5a438c6692c788d4c7ad6aeab55d98caba4ef27eca50354e66c692fc858543")
 endif()
 if(PSVA_COMMENT_STAGE_ORIGIN OR PSVA_COMMENT_STAGE_CA_FILE OR PSVA_COMMENT_STAGE_CA_SHA256)
-  if(NOT PSVA_COMMENT_STAGE_ORIGIN MATCHES "^https://[a-z0-9-]+([.][a-z0-9-]+)+$"
+  if((NOT PSVA_COMMUNITY_RELEASE_CANDIDATE AND NOT PSVA_COMMENT_STAGE_ORIGIN MATCHES "^https://[a-z0-9-]+([.][a-z0-9-]+)+$")
       OR PSVA_COMMENT_STAGE_ORIGIN STREQUAL "https://api-psvitaalive.vegettosandev.com"
       OR NOT EXISTS "${PSVA_COMMENT_STAGE_CA_FILE}")
     message(FATAL_ERROR "Comment test requires an isolated HTTPS origin and a public CA PEM")
@@ -120,7 +132,10 @@ if(PSVA_COMMENT_STAGE_ORIGIN OR PSVA_COMMENT_STAGE_CA_FILE OR PSVA_COMMENT_STAGE
   endif()
   configure_file(cmake/community_stage_config.hpp.in "${CMAKE_CURRENT_BINARY_DIR}/community_stage_config.hpp" @ONLY)
   target_include_directories(${PROJECT_NAME} PRIVATE "${CMAKE_CURRENT_BINARY_DIR}")
-  target_compile_definitions(${PROJECT_NAME} PRIVATE PSVA_COMMENT_STAGE_ENABLED=1)
+  target_compile_definitions(${PROJECT_NAME} PRIVATE PSVA_COMMUNITY_TRANSPORT_CONFIG=1)
+  if(NOT PSVA_COMMUNITY_RELEASE_CANDIDATE)
+    target_compile_definitions(${PROJECT_NAME} PRIVATE PSVA_COMMENT_STAGE_ENABLED=1)
+  endif()
 endif()
 
 

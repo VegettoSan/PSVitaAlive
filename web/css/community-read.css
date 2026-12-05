@@ -75,6 +75,8 @@
 .community-comment-reply .community-avatar { width: 27px; height: 27px; border-radius: 6px; font-size: .65rem; }
 .community-comment-reply .community-comment-body { font-size: .93rem; }
 .community-button { margin: 10px 0 0; padding: 7px 13px; min-height: 40px; background: var(--community-panel); color: #fff; border: 1px solid #737373; border-radius: 8px; font: inherit; cursor: pointer; }
+.community-participate { display: inline-flex; align-items: center; margin: 0 0 0 auto; text-decoration: none; }
+.community-participate:hover { border-color: var(--accent); }
 .community-button:disabled { opacity: .75; cursor: wait; }
 .community-button:focus-visible, .community-reply-group summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 @media (max-width: 760px) { .community-read-grid { grid-template-columns: minmax(0, 1fr); } }

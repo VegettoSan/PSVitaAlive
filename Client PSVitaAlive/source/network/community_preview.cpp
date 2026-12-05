@@ -3,7 +3,7 @@
 #include "network/community_stage.hpp"
 #include "network/community_session_store.hpp"
 #include "storage/storage_manager.hpp"
-#ifdef PSVA_COMMENT_STAGE_ENABLED
+#if defined(PSVA_COMMENT_STAGE_ENABLED) || defined(PSVA_COMMUNITY_TRANSPORT_CONFIG)
 #include "community_stage_config.hpp"
 #else
 namespace psvitaalive::stage_config { inline constexpr char origin[]="", ca[]="", betaOrigin[]=""; }
@@ -12,13 +12,26 @@ namespace psvitaalive::stage_config { inline constexpr char origin[]="", ca[]=""
 #include <psp2/kernel/processmgr.h>
 #include <psp2/io/fcntl.h>
 #include <array>
+#include <cstring>
 #include <limits>
 #include <openssl/rand.h>
 namespace psvitaalive {
 namespace {
 // Private beta device session in the app's existing data directory.
+#ifdef PSVA_COMMUNITY_RELEASE_CANDIDATE
+constexpr char betaSessionFile[]="ux0:data/psvitaalive/psva-accounts.session";
+constexpr char betaSessionTemp[]="ux0:data/psvitaalive/psva-accounts.tmp";
+constexpr std::string_view accountPortalPath="/account/";
+constexpr bool candidate=true;
+#else
 constexpr char betaSessionFile[]="ux0:data/psvitaalive/psva-accounts-beta-v3.session";
 constexpr char betaSessionTemp[]="ux0:data/psvitaalive/psva-accounts-beta-v3.tmp";
+constexpr std::string_view accountPortalPath="/beta/";
+constexpr bool candidate=false;
+#endif
+bool accountAppScope(const std::string& id){
+ return candidate?comment_detail::routeId(id):id=="dragon-ball-tap-battle";
+}
 constexpr uint32_t ioMissing=0x80010002u,ioExists=0x80010011u;
 void removeBetaSession(){
  const auto temp=sceIoRemove(betaSessionTemp);
@@ -108,8 +121,10 @@ int progress(void* p,curl_off_t,curl_off_t,curl_off_t,curl_off_t){return static_
 CommunityPreview::CommunityPreview():betaTransport_({stage_config::betaOrigin,stage_config::ca}){}
 bool CommunityPreview::start(bool sending,bool comments,bool stage,bool stagePost){
  const bool downloadTrial=betaJob_==BetaJob::downloadTrial;
- if(thread_>=0||(!downloadTrial&&(wanted_.empty()||wanted_.size()>128)))return false;
- active_=downloadTrial?"dragon-ball-tap-battle":wanted_;sending_=sending;fetchingComments_=comments;stage_=stage;stagePost_=stagePost;receivedPage_={};done_.store(false);cancel_.store(false);received_={};http_=code_=0;
+ const bool accountJob=candidate&&(betaJob_==BetaJob::start||betaJob_==BetaJob::exchange||
+  betaJob_==BetaJob::activity||betaJob_==BetaJob::recovery||betaJob_==BetaJob::signout);
+ if(thread_>=0||(!accountJob&&!downloadTrial&&(wanted_.empty()||wanted_.size()>128)))return false;
+ active_=downloadTrial?betaDownloadActiveApp_:wanted_;sending_=sending;fetchingComments_=comments;stage_=stage;stagePost_=stagePost;receivedPage_={};done_.store(false);cancel_.store(false);received_={};http_=code_=0;
  thread_=sceKernelCreateThread("PSVACommunity",entry,0x10000100,128*1024,0,0,nullptr);
  if(thread_<0){status_="COMM_STATUS_WORKER";return false;}
  CommunityPreview* self=this;
@@ -127,7 +142,12 @@ void CommunityPreview::run(){
  char* escaped=curl_easy_escape(h,target.c_str(),static_cast<int>(target.size()));
  if(!escaped){curl_easy_cleanup(h);code_=CURLE_OUT_OF_MEMORY;return;}
  std::string url="https://api-psvitaalive.vegettosandev.com/v1/";
+#ifdef PSVA_COMMUNITY_RELEASE_CANDIDATE
+ if(stage_||stagePost_||sending_){curl_easy_cleanup(h);code_=CURLE_UNSUPPORTED_PROTOCOL;return;}
+ url=std::string(stage_config::betaOrigin)+"/v1/accounts/";
+#else
  if(stage_)url=std::string(stage_config::origin)+"/v1/";
+#endif
  url+=fetchingComments_&&commentReplies_?"comments/":"apps/";
  url+=escaped;curl_free(escaped);
  if(fetchingComments_){
@@ -139,9 +159,10 @@ void CommunityPreview::run(){
  auto cleanup=[&](){curl_slist_free_all(headers);curl_easy_cleanup(h);};
 #define OPT(k,v) do{rc=curl_easy_setopt(h,k,v);if(rc!=CURLE_OK){code_=rc;cleanup();return;}}while(0)
  OPT(CURLOPT_URL,url.c_str());
- if(stage_){
+ if(stage_||candidate){
 #if LIBCURL_VERSION_NUM >= 0x074d00
-  curl_blob ca{const_cast<char*>(stage_config::ca),sizeof(stage_config::ca)-1,CURL_BLOB_NOCOPY};
+  const char* pem=stage_config::ca;
+  curl_blob ca{const_cast<char*>(pem),std::strlen(pem),CURL_BLOB_COPY};
   OPT(CURLOPT_SSL_VERIFYPEER,1L);OPT(CURLOPT_SSL_VERIFYHOST,2L);
   OPT(CURLOPT_CAINFO_BLOB,&ca);
 #else
@@ -188,8 +209,9 @@ void CommunityPreview::run(){
 void CommunityPreview::tick(const std::string& id,bool allowed,bool loadPublicStats,bool allowTrial){
  const auto now=sceKernelGetProcessTimeWide();
  const bool trial=betaJob_==BetaJob::downloadTrial;
- if(id!=wanted_){betaDetailStatsAttempted_=false;resetBetaLink();stageReady_=false;wanted_=id;visible_={};status_.clear();attempted_=false;due_=now+650000;if(!trial)cancel_.store(true);}
- if(trial?!allowTrial:!allowed)cancel_.store(true);
+ const bool restoring=candidate&&betaRestoring_&&betaJob_==BetaJob::activity;
+ if(id!=wanted_){betaRatingRefresh_=false;betaDetailStatsAttempted_=false;resetBetaLink();stageReady_=false;wanted_=id;visible_={};status_.clear();attempted_=false;due_=now+650000;if(!trial&&!restoring)cancel_.store(true);}
+ if((trial||restoring)?!allowTrial:!allowed)cancel_.store(true);
  if(betaLinked()&&now>=betaSessionUntil_&&thread_<0){
   diagnostics::log("[Community Account] session cleared: device expiry");
   removeBetaSession();betaSessionPersisted_=false;betaActivity_={};
@@ -198,7 +220,7 @@ void CommunityPreview::tick(const std::string& id,bool allowed,bool loadPublicSt
  if(thread_>=0&&done_.load(std::memory_order_acquire)){
   sceKernelWaitThreadEnd(thread_,nullptr,nullptr);sceKernelDeleteThread(thread_);thread_=-1;
   if(betaJob_!=BetaJob::none){
-   finishBeta(now,(trial||active_==wanted_)&&!cancel_.load());
+   finishBeta(now,(trial||restoring||active_==wanted_)&&!cancel_.load());
   }else if(active_==wanted_&&!cancel_.load()){
    if(stagePost_){
     stageSent_=code_==CURLE_OK&&http_==201;
@@ -226,8 +248,8 @@ void CommunityPreview::tick(const std::string& id,bool allowed,bool loadPublicSt
   clearStageCode(stageCode_);stagePayload_.clear();stagePost_=false;stage_=false;
   sending_=false;fetchingComments_=false;active_.clear();received_={};receivedPage_={};
  }
- if(loadPublicStats&&allowed&&wanted_=="dragon-ball-tap-battle"&&betaLinked()&&thread_<0&&
-   (betaRatingRefresh_||(!betaStats_.valid&&!betaDetailStatsAttempted_))){
+ if(loadPublicStats&&allowed&&accountAppScope(wanted_)&&betaLinked()&&thread_<0&&
+   (betaRatingRefresh_||((betaStatsId_!=wanted_||!betaStats_.valid)&&!betaDetailStatsAttempted_))){
   betaDetailStatsAttempted_=true;
   if(requestBetaStats())return;
   if(betaRatingRefresh_){betaRatingRefresh_=false;betaMessage_="COMM_RATING_REFRESH_FAILED";}
@@ -235,9 +257,9 @@ void CommunityPreview::tick(const std::string& id,bool allowed,bool loadPublicSt
  if(loadPublicStats&&allowed&&!wanted_.empty()&&wanted_.size()<=128&&!attempted_&&thread_<0&&now>=due_){attempted_=true;start(false);}
 }
 void CommunityPreview::refresh(){if(thread_<0){attempted_=false;due_=0;}}
-bool CommunityPreview::sendTest(){return start(true);}
+bool CommunityPreview::sendTest(){return !candidate&&start(true);}
 bool CommunityPreview::stageAvailable(){
-#if LIBCURL_VERSION_NUM >= 0x074d00
+#if defined(PSVA_COMMENT_STAGE_ENABLED) && LIBCURL_VERSION_NUM >= 0x074d00
  return stage_config::origin[0]!=0&&stage_config::ca[0]!=0;
 #else
  return false;
@@ -282,8 +304,9 @@ bool CommunityPreview::accountBetaAvailable(){
 #endif
 }
 const char* CommunityPreview::accountBetaSite(){return stage_config::betaOrigin;}
+std::string CommunityPreview::accountPortalUrl(){return std::string(stage_config::betaOrigin)+std::string(accountPortalPath);}
 void CommunityPreview::loadBetaSession(){
- if(betaRestoreRead_||!accountBetaAvailable()||thread_>=0||wanted_!="dragon-ball-tap-battle")return;
+ if(betaRestoreRead_||!accountBetaAvailable()||thread_>=0||(!candidate&&!accountAppScope(wanted_)))return;
  betaRestoreRead_=true;
  if(!betaSession_.empty())return;
  using namespace beta_session_store;
@@ -336,8 +359,10 @@ void CommunityPreview::cancelBetaLink(){
  resetBetaLink();
 }
 bool CommunityPreview::launchBeta(BetaJob job){
+ const bool appJob=job==BetaJob::comments||job==BetaJob::replies||job==BetaJob::stats||
+                   job==BetaJob::post||job==BetaJob::vote;
  if(!accountBetaAvailable()||thread_>=0||
-    (job!=BetaJob::downloadTrial&&wanted_!="dragon-ball-tap-battle"))return false;
+    ((appJob||(!candidate&&job!=BetaJob::downloadTrial))&&!accountAppScope(wanted_)))return false;
  betaJob_=job;betaJobToken_=betaSession_;betaJobSecret_=betaLink_.secret;
  const bool reading=job==BetaJob::comments||job==BetaJob::replies;
  if(start(false,reading,false,false))return true;
@@ -378,8 +403,8 @@ bool CommunityPreview::requestBetaComments(const std::string& target,bool replie
  if(!keepPage)commentStatus_="COMM_STATUS_LOADING";
  return true;
 }
-bool CommunityPreview::sendBetaDownloadTrial(const std::string& id){
- if(!betaLinked()||thread_>=0||sceKernelGetProcessTimeWide()<betaDownloadRetryAt_||id.size()!=36)return false;
+bool CommunityPreview::sendBetaDownloadTrial(const std::string& id,const std::string& appId){
+ if(!betaLinked()||thread_>=0||!accountAppScope(appId)||sceKernelGetProcessTimeWide()<betaDownloadRetryAt_||id.size()!=36)return false;
  betaDownloadReply_.reset();
  for(std::size_t i=0;i<id.size();++i){
   const char c=id[i];
@@ -387,6 +412,7 @@ bool CommunityPreview::sendBetaDownloadTrial(const std::string& id){
  }
  if(id[14]!='4'||(id[19]!='8'&&id[19]!='9'&&id[19]!='a'&&id[19]!='b'))return false;
  betaPayload_="{\"event_id\":\""+id+"\"}";
+ betaDownloadActiveApp_=appId;
  if(!launchBeta(BetaJob::downloadTrial))return false;
  betaDownloadId_=id;
  return true;
@@ -440,7 +466,7 @@ void CommunityPreview::runBeta(){
   case BetaJob::signout:route=Route::signout;break;
   case BetaJob::activity:route=Route::accountActivity;break;
   case BetaJob::recovery:route=Route::rotateRecovery;break;
-  case BetaJob::downloadTrial:route=Route::downloadTrial;payload=betaPayload_;break;
+  case BetaJob::downloadTrial:route=Route::downloadTrial;id=active_;payload=betaPayload_;break;
   default:return;
  }
  const bool received=betaTransport_.request(route,id,page,token,payload,cancel_,reply);
@@ -448,7 +474,7 @@ void CommunityPreview::runBeta(){
  code_=reply.transport;http_=static_cast<int>(reply.status);
  if(!received)return;
  if(betaJob_==BetaJob::start&&http_==201){
-  if(!beta_profile::begin(reply.body,betaLinkReceived_))beta_profile::clear(betaLinkReceived_.secret);
+  if(!beta_profile::begin(reply.body,betaLinkReceived_,accountPortalPath))beta_profile::clear(betaLinkReceived_.secret);
  }else if(betaJob_==BetaJob::exchange&&http_==201){
   if(!beta_profile::linked(reply.body,betaSessionReceived_,betaSecondsReceived_))beta_profile::clear(betaSessionReceived_);
  }else if((betaJob_==BetaJob::comments||betaJob_==BetaJob::replies)&&http_==200){
@@ -459,7 +485,7 @@ void CommunityPreview::runBeta(){
   beta_profile::activity(reply.body,betaActivityReceived_);
  }else if(betaJob_==BetaJob::downloadTrial&&(http_==200||http_==201)){
   unsigned count=0;
-  if(beta_profile::downloadTrialCount(reply.body,count))betaDownloadReply_=count;
+  if(beta_profile::downloadTrialCount(reply.body,count,candidate))betaDownloadReply_=count;
  }else if(betaJob_==BetaJob::stats&&http_==200){
   parseCommunityStats(reply.body,active_,received_);
  }
@@ -470,11 +496,12 @@ void CommunityPreview::finishBeta(uint64_t now,bool good){
   betaDownloadRetryAt_=accepted?0:now+60000000ULL;
   if(accepted){
    betaDownloadConfirmed_=betaDownloadReply_;
+   betaDownloadConfirmedApp_=active_;
    betaDownloadAck_.swap(betaDownloadId_);
   }
   betaDownloadReply_.reset();
   betaDownloadId_.clear();
-  diagnostics::log(std::string("[Community Download Trial] ")+(accepted?"count accepted":"waiting")+
+  diagnostics::log(std::string("[Community Download] ")+(accepted?"count accepted":"waiting")+
    "; HTTP="+std::to_string(http_));
  }
  if(good){
@@ -521,7 +548,7 @@ void CommunityPreview::finishBeta(uint64_t now,bool good){
    commentStatus_=loaded?"COMM_PAGE_LIVE":"COMM_PAGE_ERROR";
    if(betaCommentRefresh_)betaMessage_=loaded?"COMM_COMMENT_PUBLISHED":"COMM_COMMENT_REFRESH_FAILED";
   }else if(betaJob_==BetaJob::stats){
-   if(received_.valid){betaStats_=received_;betaDownloadConfirmed_=received_.downloads;}
+   if(received_.valid){betaStats_=received_;betaStatsId_=active_;}
    if(betaRatingRefresh_){
     betaRatingRefresh_=false;
     if(betaMessage_!="COMM_RATING_UNCONFIRMED")

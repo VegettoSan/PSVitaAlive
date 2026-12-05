@@ -2,6 +2,7 @@
 (function (global) {
     "use strict";
     const PUBLIC_ORIGIN = "https://api-psvitaalive.vegettosandev.com";
+    const ACCOUNTS_ORIGIN = "https://accounts.vegettosandev.com";
     const PAGE_SIZE = 6;
     const MAX_BYTES = 48 * 1024;
     const idOK = id => typeof id === "string" && id.length > 0 && id.length <= 128 &&
@@ -10,7 +11,7 @@
     const natural = value => Number.isSafeInteger(value) && value >= 0;
     const tests = id => /^psva-preview-/.test(id);
 
-    function createReader({fetcher = global.fetch, root = PUBLIC_ORIGIN} = {}) {
+    function createReader({fetcher = global.fetch, root = PUBLIC_ORIGIN, route = "/v1"} = {}) {
         async function get(path, validate) {
             const controller = new AbortController();
             const timer = setTimeout(() => controller.abort(), 9000);
@@ -39,7 +40,7 @@
                 throw new TypeError("Invalid community page scope");
             }
             const replies = kind === "replies";
-            const base = replies ? "/v1/comments/" : "/v1/apps/";
+            const base = replies ? route + "/comments/" : route + "/apps/";
             const path = base + encodeURIComponent(id) + "/" + kind + "?limit=" + PAGE_SIZE +
                 (cursor ? "&cursor=" + encodeURIComponent(cursor) : "");
             return get(path, data => {
@@ -66,7 +67,7 @@
             replies: (id, cursor) => page("replies", id, cursor),
             ratings(id) {
                 if (!idOK(id)) throw new TypeError("Invalid community application");
-                return get("/v1/apps/" + encodeURIComponent(id) + "/stats", data => {
+                return get(route + "/apps/" + encodeURIComponent(id) + "/stats", data => {
                     if (data?.id !== id || !natural(data.ratings_count) ||
                         !Array.isArray(data.rating_histogram) || data.rating_histogram.length !== 5 ||
                         !data.rating_histogram.every(natural) ||
@@ -81,12 +82,25 @@
         };
     }
 
-    function mount(appId, panel, reader = createReader({
-        root: global.PSVITAALIVE_CONFIG?.communityPreviewSameOrigin === true ? "" : PUBLIC_ORIGIN
-    })) {
+    function mount(appId, panel, reader, titleId) {
         if (!panel || !idOK(appId)) return;
+        const production = global.PSVITAALIVE_CONFIG?.communityReleaseEnabled === true;
+        const preview = global.PSVITAALIVE_CONFIG?.communityPreviewSameOrigin === true;
+        if (production === preview) return;
+        reader ??= preview ? createReader({root: ""})
+            : createReader({root: ACCOUNTS_ORIGIN, route: "/v1/accounts"});
         const doc = panel.ownerDocument;
         const find = id => panel.querySelector("#" + id);
+        const participate = find("community-participate");
+        if (participate && production && /^[-a-z0-9_]{1,128}$/i.test(appId)) {
+            const accounts = new URL("/account/", ACCOUNTS_ORIGIN);
+            if (typeof titleId === "string" && /^[a-z0-9]{9}$/i.test(titleId)) {
+                accounts.searchParams.set("title_id", titleId.toUpperCase());
+            }
+            accounts.searchParams.set("app_id", appId);
+            participate.href = accounts.href;
+            participate.hidden = false;
+        }
         const node = (tag, cls, value) => {
             const result = doc.createElement(tag);
             if (cls) result.className = cls;
@@ -104,7 +118,7 @@
             const avatar = node("span", "community-avatar", initials);
             avatar.setAttribute("aria-hidden", "true");
             head.append(node("span", "community-comment-author", row.author));
-            if (tests(row.id)) head.append(node("span", "community-badge", "Test"));
+            if (preview && tests(row.id)) head.append(node("span", "community-badge", "Test"));
             const date = new Date(row.created_at * 1000);
             if (!Number.isNaN(date.getTime())) {
                 const time = node("time", null, date.toLocaleDateString(undefined, {
@@ -169,9 +183,14 @@
                         return;
                     }
                     const data = response.value;
-                    if (response.synthetic || data.items.some(row => tests(row.id))) markTest();
+                    if (preview && (response.synthetic || data.items.some(row => tests(row.id)))) markTest();
                     let appended = 0;
-                    for (const row of data.items) {
+                    // An accidentally configured synthetic upstream must not
+                    // expose fixtures or test labels in the release view.
+                    const visible = production
+                        ? response.synthetic ? [] : data.items.filter(row => !tests(row.id))
+                        : data.items;
+                    for (const row of visible) {
                         if (seen.has(row.id)) continue;
                         seen.add(row.id);
                         list.append(comment(row, kind === "replies"));
@@ -181,7 +200,7 @@
                     status.textContent = !seen.size ? `No ${kind} yet.` :
                         `${appended.toLocaleString()} ${appended === 1 ? singular : kind} loaded.`;
                     if (seen.size) status.classList.add("community-status-announcement");
-                    next = data.next_cursor;
+                    next = production && response.synthetic ? null : data.next_cursor;
                     more.hidden = next === null;
                     more.textContent = `Load more ${kind}`;
                 } catch {
@@ -209,7 +228,10 @@
                     return;
                 }
                 const data = response.value;
-                if (response.synthetic) markTest();
+                if (response.synthetic) {
+                    if (preview) markTest();
+                    else { stars.textContent = "No ratings yet."; return; }
+                }
                 if (!data.ratings_count) {
                     stars.textContent = "No ratings yet.";
                     return;

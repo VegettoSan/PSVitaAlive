@@ -27,6 +27,7 @@ public:
  const std::string& stageStatus()const{return stageStatus_;}
  static bool accountBetaAvailable();
  static const char* accountBetaSite();
+ static std::string accountPortalUrl();
  bool betaLinked()const{return !betaSession_.empty()&&!betaRestoring_;}
  bool betaRestoring()const{return betaRestoring_;}
  bool betaSessionPersisted()const{return betaSessionPersisted_;}
@@ -39,19 +40,25 @@ public:
  bool betaPairing()const{return !betaLink_.secret.empty();}
  const std::string& betaCode()const{return betaLink_.code;}
  const std::string& betaMessage()const{return betaMessage_;}
- const CommunityStats& betaStats()const{return betaStats_;}
+ const CommunityStats& betaStats()const{return betaStatsFor(wanted_);}
+ const CommunityStats& betaStatsFor(const std::string& id)const{
+  return betaStatsId_==id&&betaLinked()?betaStats_:emptyBetaStats_;
+ }
  bool beginBetaLink();
  void pollBetaLink();
  void cancelBetaLink();
  bool betaLogout();
  bool requestBetaComments(const std::string&,bool,const std::string&,bool keepPage=false);
  bool requestBetaStats();
- bool sendBetaDownloadTrial(const std::string& id);
- std::optional<unsigned> betaDownloadCount()const{
+ bool sendBetaDownloadTrial(const std::string& id,const std::string& appId="dragon-ball-tap-battle");
+ std::optional<unsigned> betaDownloadCountFor(const std::string& appId)const{
   if(!betaLinked())return std::nullopt;
-  if(betaDownloadConfirmed_)return betaDownloadConfirmed_;
-  return betaStats_.valid?std::optional<unsigned>{betaStats_.downloads}:std::nullopt;
+  const auto& s=betaStatsFor(appId);
+  if(betaDownloadConfirmed_&&betaDownloadConfirmedApp_==appId&&(!s.valid||*betaDownloadConfirmed_>s.downloads))
+   return betaDownloadConfirmed_;
+  return s.valid?std::optional<unsigned>{s.downloads}:std::nullopt;
  }
+ std::optional<unsigned> betaDownloadCount()const{return betaDownloadCountFor(wanted_);}
  std::string takeBetaDownloadTrialAck(){std::string id;id.swap(betaDownloadAck_);return id;}
  bool sendBetaComment(const std::string&,const std::string&);
  bool sendBetaRating(int halfTicks);
@@ -90,7 +97,8 @@ private:
  uint64_t betaDownloadRetryAt_=0;
  std::optional<unsigned> betaDownloadConfirmed_,betaDownloadReply_;
  unsigned betaSecondsReceived_=0;
- CommunityStats betaStats_;
+ CommunityStats betaStats_,emptyBetaStats_;
+ std::string betaStatsId_,betaDownloadActiveApp_,betaDownloadConfirmedApp_;
  bool start(bool sending,bool comments=false,bool stage=false,bool stagePost=false);
  SceUID thread_=-1;
  std::atomic<bool> cancel_{false},done_{false};

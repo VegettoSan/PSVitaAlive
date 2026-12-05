@@ -6,14 +6,14 @@ const path = require('node:path');
 const source = fs.readFileSync(path.join(__dirname, '../js/community-read.js'), 'utf8');
 const id = 'dragon-ball-tap-battle';
 const sample = {id:'psva-preview-root',author:'A & B',body:'First line\n<b>not HTML</b>',created_at:1796404552,reply_count:1};
-function harness(handler) {
+function harness(handler, options) {
     const calls = [];
     const sandbox = {
         AbortController, setTimeout, clearTimeout,
         fetch(url, init) { calls.push({url, ...init}); return handler(url, init); }
     };
     vm.runInNewContext(source, sandbox);
-    return {reader:sandbox.PSVitaAliveCommunityRead.createReader(), calls};
+    return {reader:sandbox.PSVitaAliveCommunityRead.createReader(options), calls};
 }
 const json = (value, init) => Response.json(value, init);
 test('the canonical app slug and cursor are used with anonymous GET only', async () => {
@@ -44,12 +44,62 @@ test('missing scopes are not fabricated as zero ratings; invalid histograms are 
     result = json({id,ratings_count:0,average_rating:0,rating_histogram:[0,0,0,0,0]});
     await assert.rejects(reader.ratings(id), /Invalid community ratings/);
 });
+test('canonical Accounts reads use explicit routes and never carry browser credentials', async () => {
+    const root = "https://accounts.vegettosandev.com";
+    const {reader,calls} = harness(url => {
+        if (url.includes("/replies")) return json({root_id:"a-root",items:[],next_cursor:null});
+        if (url.endsWith("/stats")) return json({id,ratings_count:0,average_rating:null,rating_histogram:[0,0,0,0,0]});
+        return json({app_id:id,items:[],next_cursor:null});
+    },{root,route:"/v1/accounts"});
+    await reader.comments(id);
+    await reader.replies("a-root");
+    await reader.ratings(id);
+    assert.deepEqual(calls.map(call=>call.url),[
+        root + "/v1/accounts/apps/" + id + "/comments?limit=6",
+        root + "/v1/accounts/comments/a-root/replies?limit=6",
+        root + "/v1/accounts/apps/" + id + "/stats"
+    ]);
+    assert.ok(calls.every(call=>call.method==="GET"&& call.credentials==="omit"&&call.redirect==="error"));
+});
 test('read errors are isolated from the catalog and do not mutate links', () => {
     const controller = fs.readFileSync(path.join(__dirname, '../js/app-page.js'), 'utf8');
     const template = fs.readFileSync(path.join(__dirname, '../app.html'), 'utf8');
     assert.match(controller, /renderLinks\(app\);[\s\S]+PSVitaAliveCommunityRead\?\.mount\(app\.id/);
     assert.match(template, /id="app-community".*hidden/);
     assert.doesNotMatch(source,/innerHTML|Authorization|cookie\s*=/i);
+});
+test('the release entry is closed by default and never renders synthetic comments or votes', async () => {
+    const config = fs.readFileSync(path.join(__dirname, '../js/config.js'), 'utf8');
+    const sandbox = {window:{},setTimeout,clearTimeout,AbortController,URL};
+    vm.runInNewContext(config,sandbox);
+    assert.equal(sandbox.window.PSVITAALIVE_CONFIG.communityReleaseEnabled,false);
+    sandbox.PSVITAALIVE_CONFIG=sandbox.window.PSVITAALIVE_CONFIG;
+    vm.runInNewContext(source,sandbox);
+    const make=()=>({hidden:true,children:[],classList:{add(){},remove(){}},
+        textContent:"",append(...children){this.children.push(...children);},
+        addEventListener(){}, setAttribute(){}, replaceChildren(...children){this.children=children;}});
+    const root=make(), children=new Map();
+    root.querySelector=name=>{
+        if (!children.has(name)) children.set(name, make());
+        return children.get(name);
+    };
+    root.ownerDocument={createElement:make};
+    const fixture={ratings(){return {synthetic:true,value:{ratings_count:20}};},
+        comments(){return {synthetic:true, value:{items:[sample],next_cursor:'abc_1'}};}};
+    const {mount}=sandbox.PSVitaAliveCommunityRead;
+    mount(id,root,fixture,"dbtb01178");
+    assert.equal(root.hidden,true);
+    assert.equal(children.size,0);
+    sandbox.PSVITAALIVE_CONFIG.communityReleaseEnabled=true;
+    mount(id,root,fixture,"dbtb01178");
+    await new Promise(resolve=>setImmediate(resolve));
+    assert.equal(root.hidden,false);
+    assert.equal(root.querySelector("#community-synthetic").hidden,true);
+    assert.equal(root.querySelector("#community-root-list").children.length,0);
+    assert.equal(root.querySelector("#community-root-more").hidden,true);
+    assert.equal(root.querySelector("#community-rating-overview").textContent,"No ratings yet.");
+    assert.equal(root.querySelector("#community-participate").href,
+        "https://accounts.vegettosandev.com/account/?title_id=DBTB01178&app_id=dragon-ball-tap-battle");
 });
 test('staging preview forwards only the three anonymous reads, never writes or credentials', async () => {
     const {default:worker} = await import('../../community/web-preview/worker.mjs');

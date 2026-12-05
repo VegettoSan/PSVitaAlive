@@ -12,10 +12,10 @@ for name in ("star","star_outline","comment","reply","send","edit","chevron"):
     symbol = "icon_community_" + name
     assert re.search(r"constexpr Sprite "+symbol+r" = \{", controls)
     assert "I('"+symbol+"'," in gen
-    if name != "reply":
+    if name not in {"send", "edit"}:
         assert symbol in src
 screen = src.split("void FullCatalogScreen::drawCommunity(){",1)[1].split("void FullCatalogScreen::drawDetailPanel(",1)[0]
-for value in ("ctrl_circle_classic","ctrl_square_classic","ctrl_triangle_classic","skin::action","COMM_HINT_NAV","drawImage(communityIcon_", "icon_package","Atlas::Controls","COMM_VOTES"):
+for value in ("ctrl_circle_classic","ctrl_triangle_classic","skin::action","drawImage(communityIcon_", "icon_package","Atlas::Controls","COMM_VOTES"):
     assert value in screen, value
 assert '"O Back"' not in screen
 assert "communityTouchMoved_" in src
@@ -34,7 +34,6 @@ print("Community UI sprites, shared image and localized controls validated")
 modal = src.split("void FullCatalogScreen::handleCommunityInput(",1)[1].split("void FullCatalogScreen::handleCommunityTouch(",1)[0]
 assert "shoulders==SCE_CTRL_LTRIGGER" in modal and "communityRatings_=false;communityFocus_=0;" in modal
 assert "shoulders==SCE_CTRL_RTRIGGER" in modal and "communityRatings_=true;communityFocus_=0;" in modal
-assert "else if(communityFocus_==0)communityRatings_=(pressed&SCE_CTRL_RIGHT)!=0;" in modal
 assert "skin::control(ctrl_l" in screen and "skin::control(ctrl_r" in screen
 header = src.split("if(communityHeaderFocus_){",1)[1].split("}else communityHeaderFocus_=false;",1)[0]
 assert "if(direct&SCE_CTRL_UP){communityRatings_=true;return;}" in header
@@ -66,8 +65,8 @@ assert "attempted_=false;due_=now;" in tick[reconcile:tick.index("stagePost_=fal
 scheduler = tick[tick.index("if(loadPublicStats&&allowed&&!wanted_.empty()", reconcile):]
 assert "&&thread_<0&&now>=due_" in scheduler and "start(false)" in scheduler
 assert "start(true)" not in scheduler and "submitStage" not in scheduler
-assert 'const bool betaDetail=it.id=="dragon-ball-tap-battle"&&community_.betaLinked();' in src
-assert "const auto& s=betaDetail?community_.betaStats():community_.stats();" in src
+assert 'const auto& accountStats=community_.betaStatsFor(it.id);' in src
+assert 'const auto& s=community_.betaLinked()&&accountStats.valid?accountStats:community_.stats();' in src
 print("Stage POST refreshes the matching public detail counter without retrying writes")
 
 
@@ -76,7 +75,7 @@ print("Stage POST refreshes the matching public detail counter without retrying 
 account_tick = src.split("void FullCatalogScreen::tickCommunity(){", 1)[1]
 account_tick = account_tick.split("const int i=selectedIndex();", 1)[0]
 assert "if(communityAccountOnly_)" in account_tick
-assert "community_.tick(\"dragon-ball-tap-battle\",true,false,trialAllowed);" in account_tick
+assert "community_.tick(\"\",true,false,receiptAllowed);" in account_tick
 assert "!queueProtected_" in account_tick and "closeCommunity();" in account_tick
 assert "currentTimeLabel()" not in src and "app0:ui/account-avatar.png" in src
 print("Central account opens independently and yields to protected downloads")
@@ -117,9 +116,9 @@ beta_read = net.split("bool CommunityPreview::requestBetaComments(",1)[1].split(
 assert "if(!keepPage)commentPage_={};" in beta_read
 assert 'if(!keepPage)commentStatus_="COMM_STATUS_LOADING";' in beta_read
 assert 'if(betaCommentRefresh_)betaMessage_=loaded?"COMM_COMMENT_PUBLISHED":"COMM_COMMENT_REFRESH_FAILED";' in net
-assert "requestBetaComments(replies?communityReplyRoot_:communityAppId_,replies,communityCursor_,keepPage)" in src
+assert "requestBetaComments(replies?communityReplyRoot_:communityAppId_," in src and "replies,communityCursor_,keepPage)" in src
 assert 'if(submittingRoot&&community_.betaMessage()=="COMM_COMMENT_PUBLISHED")' in src
-assert "community_.sendBetaComment(communityStageDraft_,communityReplyRoot_);" in src
+assert "community_.sendBetaComment(communityCommentDraft_,communityReplyRoot_);" in src
 print("Vita comment posting keeps rendered cards until the new page is ready")
 
 assert '"ux0:data/psvitaalive/psva-accounts-beta-v3.session"' in net
@@ -132,7 +131,8 @@ print("Vita keeps the beta-session candidate in the store data directory and che
 
 account_leave = src.split("void FullCatalogScreen::leaveCommunityAccount(){",1)[1].split("void FullCatalogScreen::composeCommunityComment",1)[0]
 assert "communityResumeComments_" in account_leave and "catalogView()[i].id==communityAppId_" in account_leave
-assert "communityCommentAction_=0" in account_leave
+assert "communityCommentAction_=communityRatings_?-1:0;" in account_leave
+assert "communityRatings_=communityResumeRatings_;" in account_leave
 assert "if(action==0&&communityBetaMode_)composeCommunityComment();" in src
 assert 'if(slot==0&&communityBetaMode_){communityCommentAction_=0;composeCommunityComment();}' in src
 assert '"COMM_COMMENT_WRITE_REPLY":"COMM_COMMENT_WRITE"' in src
@@ -178,16 +178,17 @@ print("Vita session flushes the temporary file directly and verifies the final p
 
 
 # Only the explicit beta action writes ratings. The public modal remains read-only.
-beta_vote = modal.split("if(communityBetaMode_){\n        if(pressed&(SCE_CTRL_UP|SCE_CTRL_DOWN))", 1)[1].split("    if(pressed&SCE_CTRL_SQUARE)", 1)[0]
+beta_vote = modal.split("if(communityBetaMode_){\n        if(pressed&(SCE_CTRL_UP|SCE_CTRL_DOWN))", 1)[1]
 assert "pressed&SCE_CTRL_CROSS" in beta_vote and "sendBetaRating(communityStars_)" in beta_vote
 assert "SCE_CTRL_SQUARE" not in beta_vote and "std::clamp(communityStars_" in beta_vote
-assert 'voting?"COMM_RATING_SENDING":"COMM_RATING_ACTION","X"' in screen
+assert 'voting?"COMM_RATING_SENDING":"COMM_RATING_ACTION"' in screen
+assert 'if(!community_.betaLinked())openCommunityAccount(true);' in beta_vote
 assert 'communityAverage(row.rating)' in screen and 'communityAverage(communityStars_/2.0)' in screen
 assert 'communityAverage(s.average)+" / 5"' not in screen
 assert "const unsigned value=s.histogram[4-i];" in screen and "std::to_string(5-i)" in screen
 assert "s.halfHistogram[" not in screen and "if(filled==1)" in screen
 assert 'COMM_RATING_ADJUST=Elige tu valoración' in (root / 'assets/lang/es.lang').read_text(encoding='utf-8')
-assert 'betaRatingRefresh_||(!betaStats_.valid&&!betaDetailStatsAttempted_)' in tick
+assert 'betaRatingRefresh_||((betaStatsId_!=wanted_||!betaStats_.valid)&&!betaDetailStatsAttempted_)' in tick
 assert 'if(requestBetaStats())return;' in tick
 assert ' betaRatingRefresh_=http_==200&&code_==CURLE_OK;' in net
 assert 'betaMessage_="COMM_RATING_SENDING";' in net
@@ -197,22 +198,33 @@ print("Private Vita ratings submit with Cross, use half-stars and refresh the ma
 # Listening to the download queue and viewing a cached page are independent.
 queue_open = src.split("void FullCatalogScreen::openCommunity(bool ratings){",1)[1].split("void FullCatalogScreen::closeCommunity()",1)[0]
 assert "queueProtected_" not in queue_open and "if(queueVisible_||installProgressActive_" in queue_open
-queue_poll = src.split("void FullCatalogScreen::tickCommunity(){",1)[1].split("void FullCatalogScreen::communityActivate()",1)[0]
+queue_poll = src.split("void FullCatalogScreen::tickCommunity(){",1)[1].split("void FullCatalogScreen::handleCommunityInput",1)[0]
 assert "if(communityVisible_&&(queueVisible_||installProgressActive_" in queue_poll
 assert "const bool allowed=selected&&!queueProtected_&&!queueVisible_" in queue_poll
-assert "community_.tick(id,allowed,true,trialAllowed);" in queue_poll
+assert "community_.tick(id,allowed,true,receiptAllowed);" in queue_poll
 assert "communityPageRequested_=communityStageStatsRequested_=false;" in queue_poll
 assert "communityCachedAppId_==communityAppId_" in src
-assert "communityCachedBeta_==communityBetaMode_&&(!communityBetaMode_||community_.betaLinked())" in src
+assert "communityCachedBeta_==communityPageAuthenticated_" in src and "(!communityCachedBeta_||community_.betaLinked())" in src
 assert "return; // No workers, account actions, composition, writes or pagination during download." in src
 print("Background downloads allow the community pane without giving it network or write access")
 
-assert "const bool trialAllowed=!queueProtected_&&!installProgressActive_" in queue_poll
-assert "(!queueVisible_||queueReport_)" in queue_poll
-assert queue_poll.index("community_.sendBetaDownloadTrial(event)") < queue_poll.index("if(communityAccountOnly_)")
-assert "betaDownloadConfirmed_=betaDownloadReply_" in net
-assert "beta_profile::downloadTrialCount(reply.body,count)" in net
-print("Verified download confirmations update the UI from the POST, outside the protected queue")
+assert "betaDownloadTrialEnable_(community_.betaLinked())" in queue_poll
+assert "receiptAllowed=!queueProtected_" in queue_poll
+assert "sendBetaDownloadTrial(event.eventId,event.appId)" in queue_poll
+assert "betaDownloadCountFor(communityAppId_)" in screen
+assert "receiptAllowed&&community_.betaLinked()&&betaDownloadTrialPeek_" in queue_poll
+print("Release capture is scoped to the confirmed app and yields to downloads")
+
+assert "dragon-ball-tap-battle" not in queue_poll + queue_open + screen
+assert 'text(96,91,400,WHITE,1.30f,communityName_);' in screen
+assert 'SCE_CTRL_SELECT' not in modal and 'SCE_CTRL_START' not in modal and 'sendTest()' not in modal
+assert 'COMM_STAGE_LABEL' not in screen and 'COMM_BETA_PRIVATE' not in screen and 'COMM_PREVIEW' not in screen
+assert 'COMM_SIGN_IN_TO_COMMENT' in screen and 'COMM_SIGN_IN_TO_RATE' in screen
+assert 'else if(!communityRatings_&&!communityPageRequested_)' in queue_poll
+assert 'community_.requestComments(replies?communityReplyRoot_:communityAppId_,' in queue_poll
+assert 'if(communityPageAuthenticated_!=authenticated)' in queue_poll
+assert 'CommunityPreview::accountPortalUrl()' in account_draw
+print("Any Homebrew can browse signed out and use the account only for participation")
 
 community_input=src.split("if(communityVisible_){\n        const uint32_t held=",1)[1].split("if(spaceWarningMode()",1)[0]
 assert "leftStickNavMask(controllerPad)" in community_input

@@ -14,6 +14,13 @@ int main() {
     assert(!eligible(app, tid, "Game Files", "zip", false, true));
     assert(!eligible(app, tid, "Download", "vpk", true, false));
     assert(!eligible(app, tid, "Download", "vpk", false, true));
+    assert(eligibleCandidate("cspot_vita", "VITASHELL", "Download", "vpk", false, false, true));
+    assert(!eligibleCandidate("unknown", "short", "Download", "vpk", false, false, true));
+    assert(!eligibleCandidate("../unsafe", "VITASHELL", "Download", "vpk", false, false, true));
+    assert(!eligibleCandidate("valid-slug", "VITASHELL", "Download", "vpk", false, false, false));
+    assert(!eligibleCandidate("valid-slug", "VITASHELL", "Game Files", "zip", false, false, true));
+    assert(!eligibleCandidate("valid-slug", "VITASHELL", "Download", "vpk", true, false, true));
+    assert(!eligibleCandidate("valid-slug", "VITASHELL", "Download", "vpk", false, true, true));
     assert(countsFinalization(1, 200, 0));
     assert(countsFinalization(1, 200, 100));
     assert(!countsFinalization(1, 200, 200));
@@ -45,6 +52,12 @@ int main() {
     assert(next && next != generation);
     assert(!queue.publish(generation, a));
     assert(queue.peek().empty());
+    assert(!queue.publish(next, "../wrong", a));
+    assert(queue.publish(next, "vitashell", a));
+    const auto tagged = queue.peekCompletion();
+    assert(tagged.appId == "vitashell" && tagged.eventId == first);
+    assert(queue.peekCompletion().appId == tagged.appId);
+    assert(queue.acknowledge(tagged.eventId));
 
     // Exercise the exact worker -> main publication and acknowledgement path.
     std::thread producer([&] {

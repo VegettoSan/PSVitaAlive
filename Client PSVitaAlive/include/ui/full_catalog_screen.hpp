@@ -1,5 +1,6 @@
 #pragma once
 
+#include "network/beta_download_capture.hpp"
 #include "ui/ui_types.hpp"
 #include "ui/image_cache.hpp"
 #include "ui/search_keyboard.hpp"
@@ -106,7 +107,7 @@ public:
     void setStorageAppDisplayCallback(StorageAppDisplayFn callback) {
         storageAppDisplay_ = std::move(callback);
     }
-    void setBetaDownloadTrialCallbacks(std::function<void(bool)> enable, std::function<std::string()> peek,
+    void setBetaDownloadTrialCallbacks(std::function<void(bool)> enable, std::function<::psvitaalive::beta_download::Completion()> peek,
                                       std::function<void(const std::string&)> ack) {
         betaDownloadTrialEnable_=std::move(enable);
         betaDownloadTrialPeek_=std::move(peek);
@@ -645,17 +646,17 @@ private:
     ::psvitaalive::CommunityPage communityCachedPage_;
     std::string communityCachedAppId_;
     bool communityCachedBeta_=false,communityCachedThisPage_=false;
-    bool communityDownloadSyncPending_=false;
     uint32_t communityHeldDirections_=0;
     uint64_t communityRepeatAtUs_=0;
     std::function<void(bool)> betaDownloadTrialEnable_;
-    std::function<std::string()> betaDownloadTrialPeek_;
+    std::function<::psvitaalive::beta_download::Completion()> betaDownloadTrialPeek_;
     std::function<void(const std::string&)> betaDownloadTrialAck_;
     bool communityVisible_=false,communityRatings_=false,communityHeaderFocus_=false,communityTouch_=false,communityTouchMoved_=false;
     int communityFocus_=0,communityStars_=10,communityTouchX_=0,communityTouchY_=0;
     bool communityRatingEdited_=false;
-    std::string communityDraft_,communityName_,communityAppId_,communityIcon_;
-    bool communityLocalComments_=false,communityStageMode_=false,communityBetaMode_=false,communityPageRequested_=false,communityStageStatsRequested_=false;
+    std::string communityName_,communityAppId_,communityIcon_;
+    bool communityBetaMode_=false,communityPageRequested_=false,communityStageStatsRequested_=false;
+    bool communityPageAuthenticated_=false,communityResumeRatings_=false;
     int communityRow_=0,communityScroll_=0,communityRootRow_=0,communityRootScroll_=0;
     int communityTouchLastY_=0,communityCardsHeight_=0,communityCardsScale_=0;
     float communityRenderScroll_=0, communitySelectionGlow_=1;
@@ -672,7 +673,7 @@ private:
     std::string communityReplyRoot_,communityCursor_,communityRootCursor_;
     std::vector<std::string> communityPreviousPages_,communityRootPreviousPages_;
     std::string communityRootAuthor_,communityRootSnippet_;
-    std::string communityStageDraft_,communityStageNotice_;
+    std::string communityCommentDraft_;
     void resetCommunityComments();
     void reloadCommunityPage(const std::string& cursor);
     void refreshCommunityView();
@@ -698,7 +699,6 @@ private:
     void drawCommunity();
     void handleCommunityInput(uint32_t pressed);
     void handleCommunityTouch(const SceTouchData& touch);
-    void communityActivate();
     void drawCatalogCard(const CatalogItem& item, int index, int x, int y, int width, int height, bool focused, int clipLeft, int clipTop, int clipRight, int clipBottom);
     LocalInstallInfo queryLocalInstall(const CatalogItem& item);
     bool detailNeedsGameFilesNotice(const CatalogItem& item, bool installed);
