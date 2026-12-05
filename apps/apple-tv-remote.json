@@ -1,0 +1,41 @@
+{
+  "id": "apple-tv-remote",
+  "tid": "ATVR00001",
+  "n": "Apple TV Remote",
+  "d": "Unofficial native Apple TV remote for PlayStation Vita, with pairing, app launcher and Now Playing.",
+  "ld": "An unofficial native homebrew remote for Apple TV HD and Apple TV 4K, built for the PlayStation Vita. Control a paired Apple TV over your local network using the Vita's buttons, analog stick and touchscreen.",
+  "aids": [
+    "withlogic"
+  ],
+  "cid": "utilities",
+  "sids": [
+    "launcher"
+  ],
+  "req": "- For manual connection, put the actual IPv4 address and advertised Companion TCP port on one line in ux0:data/apple-tv-remote/endpoint.txt, then press L in the device picker. The Companion port is not fixed.\n- External artwork lookup requests send app bundle identifiers and the storefront to Apple's catalog. Create ux0:data/apple-tv-remote/artwork-offline.txt and restart to disable external artwork lookups. Pairing and local remote control do not require those lookups.",
+  "st": "Archive",
+  "v": "1.0.0-rc.1",
+  "vd": "2026-12-01",
+  "sz": 3850746,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/apple-tv-remote/d662789f6af461dac968caa91906a77340810c13c3f0d54bbfffdcf000530b4f.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/apple-tv-remote/a3603acfd135702c36661742fd029306fe93071beaed1c8345a3a1260b99036a.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/apple-tv-remote/592e295d635d489dcbc25f7acb01167649fd75739a2ab289ee532f9c46fab6ec.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1479856586",
+  "su": "https://github.com/withLogic/apple-tv-remote",
+  "rp": "https://github.com/withLogic/apple-tv-remote/releases/tag/v1.0.0-rc.1",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/withLogic/apple-tv-remote"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/withLogic/apple-tv-remote/releases/download/v1.0.0-rc.1/apple-tv-remote.vpk",
+      "rec": true
+    }
+  ]
+}

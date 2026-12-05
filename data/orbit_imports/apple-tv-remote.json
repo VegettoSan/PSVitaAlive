@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "app_id": "apple-tv-remote",
+  "candidate_key": "gh:1479856586",
+  "repo": "withLogic/apple-tv-remote",
+  "tag": "v1.0.0-rc.1",
+  "sha256": "f8720cd30cec7c5024bbe9bee0da3c2db6e7e0921b6601171e8df9628a2b4eec"
+}
