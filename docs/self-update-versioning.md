@@ -19,9 +19,9 @@ If a tag does not contain exactly one dotted numeric version, the client must fa
 
 Before this rule, the updater collected version-like numbers from `tag_name`, release `name`, and release `body`, then selected the numerically highest candidate. A number such as `64` in release notes could therefore override a real version such as `02.04` and cause the client to repeatedly download and install the same release.
 
-## Publication safeguards — implemented for 02.17 (28 October 2026)
+## Publication safeguards — manual since 5 December 2026
 
-[`publish-client-release.yml`](../.github/workflows/publish-client-release.yml) listens for **successful push builds on main** and requires a valid `NN.NN` version in `Client PSVitaAlive/CMakeLists.txt`, plus human-written notes in `docs/releases/NN.NN.md`.
+[`publish-client-release.yml`](../.github/workflows/publish-client-release.yml) is manual-only. After physical validation, explicitly dispatch it on `main` with the exact successful client push build run ID, the version, and the publication confirmation. It requires a matching `NN.NN` version in `Client PSVitaAlive/CMakeLists.txt`, plus human-written notes in `docs/releases/NN.NN.md`.
 
 It downloads the *exact* successful VitaSDK CI `PSVitaAlive.vpk`, validates its ZIP CRC, checks `sce_sys/param.sfo` for matching **APP_VER** and `TITLE_ID=PSVAS1178`, calculates SHA-256, and publishes the latest stable GitHub Release under that version tag. An existing release is left intact; a pre-existing tag without a release blocks publication.
 
@@ -31,7 +31,7 @@ The publisher's `NN.NN` format restriction is stricter than the **runtime update
 
 ## 02.20 release preparation (2026-11-26)
 
-The version bump and matching notes are staged on `release/02.20`. Do not merge until the maintainer approves the physical-device navigation test. On a successful push build of main, the existing publisher will release the exact versioned artifact and then publish the prepared news/Discord notification. The announcement replaces only the expected 02.19 news (or does nothing if already published); unrelated news must be reviewed manually. The release branch and PR builds never authorize publication. Check the actual latest release, uploaded VPK and checksum before announcing availability. No catalog schema or generated JSON changes are required.
+The version bump and matching notes are staged on `release/02.20`. Do not merge until the maintainer approves the physical-device navigation test. At the time, a successful push build of main triggered the publisher. Current releases require the explicit manual dispatch described above; news and Discord still follow a successful publication. The announcement replaces only the expected 02.19 news (or does nothing if already published); unrelated news must be reviewed manually. The release branch and PR builds never authorize publication. Check the actual latest release, uploaded VPK and checksum before announcing availability. No catalog schema or generated JSON changes are required.
 
 ## 02.21 release approval (2026-12-01)
 

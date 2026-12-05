@@ -7,20 +7,21 @@
 | `validate.yml` | Validate catalog structure and policies on changes |
 | `pages.yml` | GitHub Pages / static site publication |
 | `client-build.yml` | Host C++ policy tests + translations + **VitaSDK 2026.08** client build; uploads a VPK smoke-test artifact |
-| `publish-client-release.yml` | Publish a new stable GitHub Release from the successful client CI VPK after verifying version, Title ID, ZIP CRC and notes; attach SHA-256 |
+| `publish-client-release.yml` | Manually publish a new stable GitHub Release from a selected successful client CI VPK after verifying version, Title ID, ZIP CRC and notes; attach SHA-256 |
 | `discord-notifications.yml` | GitHub Actions notifications for Discord catalog changes; independent of client release publishing |
 | `app-generator-check.yml` | JS syntax and offline unit tests for the browser App JSON generator |
 | `internet-archive-diagnostics.yml` | Diagnoses Internet Archive endpoints (see workflow triggers/steps) |
 
 Exact job names and triggers live in the YAML files; this README only describes intent.
 
-## Release publication (02.17 and later)
+## Release publication (manual since 2026-12-05)
 
 1. Set `VITA_VERSION` to the new `NN.NN` in `Client PSVitaAlive/CMakeLists.txt` and add `docs/releases/NN.NN.md` with the release body.
 2. Push to `main`. The normal `Build PS Vita Client` runs C++ tests and compiles `PSVitaAlive.vpk` using official VitaSDK.
-3. On a **successful push** build, `Publish PSVitaAlive Release` downloads that exact artifact, verifies VPK CRC and `sce_sys/param.sfo` (`APP_VER=NN.NN`, `TITLE_ID=PSVAS1178`) and creates `PSVitaAlive.vpk.sha256`.
-4. The workflow publishes the version tag `NN.NN` with `PSVitaAlive.vpk` and its checksum. Missing release notes or an existing release prevent duplicate publication; an existing tag without a release is a blocking error.
-5. Confirm the GitHub `releases/latest` tag, VPK asset and hardware updater. PR/failed builds cannot publish. Keep credentials in GitHub Actions, never in the repo.
+3. Test that exact versioned VPK on physical hardware. When the maintainer explicitly decides to publish, open **Actions → Publish PSVitaAlive Release → Run workflow** on `main`. Enter the numeric build run ID (the last part of its Actions URL), the exact version, and check the public-publication confirmation. A build alone never triggers this workflow.
+4. The publisher accepts only a successful `Build PS Vita Client` push from this repository on `main`, with a commit in the dispatched main history. It downloads the exact artifact, verifies CRC and `sce_sys/param.sfo` (`APP_VER=NN.NN`, `TITLE_ID=PSVAS1178`), and creates `PSVitaAlive.vpk.sha256`.
+5. The workflow publishes the version tag `NN.NN` with `PSVitaAlive.vpk` and its checksum. Missing release notes or an existing release prevent duplicate publication; an existing tag without a release is a blocking error.
+6. Confirm the GitHub `releases/latest` tag, VPK asset and hardware updater. PR/failed builds cannot publish. Keep credentials in GitHub Actions, never in the repo.
 
 **First verified workflow release:** [02.17](https://github.com/VegettoSan/PSVitaAlive/releases/tag/02.17) · [body](../../docs/releases/02.17.md) · [versioning rules](../../docs/self-update-versioning.md). No private servers or manual catalog regeneration are required.
 

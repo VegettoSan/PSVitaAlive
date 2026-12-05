@@ -1,11 +1,23 @@
 name: Publish PSVitaAlive Release
 
-# Publish a new client version only after the normal VitaSDK build and tests pass.
+# A test build is never permission to publish. A maintainer dispatches this
+# workflow explicitly after testing the exact artifact.
 on:
-  workflow_run:
-    workflows: ["Build PS Vita Client"]
-    types: [completed]
-    branches: [main]
+  workflow_dispatch:
+    inputs:
+      build_run_id:
+        description: 'Run ID of a successful Build PS Vita Client push on main'
+        type: string
+        required: true
+      release_version:
+        description: 'Exact version to publish (NN.NN)'
+        type: string
+        required: true
+      confirm_publish:
+        description: 'Publish this exact VPK publicly after physical validation'
+        type: boolean
+        required: true
+        default: false
 
 permissions:
   actions: read
@@ -17,17 +29,43 @@ concurrency:
 
 jobs:
   publish:
-    if: >-
-      ${{ github.event.workflow_run.conclusion == 'success' &&
-          github.event.workflow_run.event == 'push' &&
-          github.event.workflow_run.head_branch == 'main' &&
-          github.event.workflow_run.head_repository.full_name == github.repository }}
+    if: ${{ github.ref == 'refs/heads/main' && inputs.confirm_publish == true }}
     runs-on: ubuntu-latest
     steps:
+      - name: Verify the selected successful main build
+        id: source
+        shell: bash
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          RUN_ID: ${{ inputs.build_run_id }}
+          REQUESTED_VERSION: ${{ inputs.release_version }}
+          DISPATCH_SHA: ${{ github.sha }}
+        run: |
+          set -euo pipefail
+          [[ "$RUN_ID" =~ ^[1-9][0-9]*$ ]] || { echo "Invalid build run ID" >&2; exit 1; }
+          [[ "$REQUESTED_VERSION" =~ ^[0-9]{2}\.[0-9]{2}$ ]] || {
+            echo "Release version must match NN.NN" >&2; exit 1;
+          }
+          run_json="$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$RUN_ID")"
+          sha="$(jq -er --arg repo "$GITHUB_REPOSITORY" '
+            select(.name == "Build PS Vita Client"
+              and (.path | split("@")[0]) == ".github/workflows/client-build.yml"
+              and .event == "push" and .head_branch == "main"
+              and .status == "completed" and .conclusion == "success"
+              and .repository.full_name == $repo and .head_repository.full_name == $repo)
+            | .head_sha | select(test("^[0-9a-f]{40}$"))
+          ' <<< "$run_json")" || { echo "Not a successful client push build from this repository on main." >&2; exit 1; }
+          relation="$(gh api "repos/$GITHUB_REPOSITORY/compare/$sha...${DISPATCH_SHA}" --jq '.status')"
+          case "$relation" in
+            identical|ahead) ;;
+            *) echo "The build is not in the main history used for this release." >&2; exit 1 ;;
+          esac
+          echo "sha=$sha" >> "$GITHUB_OUTPUT"
+
       - name: Check out the exact successfully built revision
         uses: actions/checkout@v4
         with:
-          ref: ${{ github.event.workflow_run.head_sha }}
+          ref: ${{ steps.source.outputs.sha }}
           persist-credentials: false
 
       - name: Validate version and release request
@@ -35,6 +73,7 @@ jobs:
         shell: bash
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REQUESTED_VERSION: ${{ inputs.release_version }}
         run: |
           set -euo pipefail
           version="$(grep '^set(VITA_VERSION "' "Client PSVitaAlive/CMakeLists.txt" | cut -d '"' -f2)"
@@ -42,18 +81,22 @@ jobs:
             echo "Invalid or missing VITA_VERSION: $version" >&2
             exit 1
           fi
+          if [[ "$version" != "$REQUESTED_VERSION" ]]; then
+            echo "Requested version $REQUESTED_VERSION does not match the selected build ($version)." >&2
+            exit 1
+          fi
           echo "version=$version" >> "$GITHUB_OUTPUT"
           if [[ ! -s "docs/releases/$version.md" ]]; then
-            echo "No notes for $version; normal development build, not a release."
-            echo "publish=false" >> "$GITHUB_OUTPUT"
-            exit 0
+            echo "Missing release notes for $version in the selected revision." >&2
+            exit 1
           fi
           if gh release view "$version" -R "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
             echo "Release $version already exists; leaving it unchanged."
             echo "publish=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
-          if git ls-remote --tags origin "refs/tags/$version" | grep -q .; then
+          matching_tags="$(git ls-remote --tags origin "refs/tags/$version")"
+          if [[ -n "$matching_tags" ]]; then
             echo "Tag $version exists without a release; refusing to overwrite." >&2
             exit 1
           fi
@@ -64,8 +107,8 @@ jobs:
         shell: bash
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          SOURCE_SHA: ${{ github.event.workflow_run.head_sha }}
-          RUN_ID: ${{ github.event.workflow_run.id }}
+          SOURCE_SHA: ${{ steps.source.outputs.sha }}
+          RUN_ID: ${{ inputs.build_run_id }}
         run: |
           set -euo pipefail
           mkdir -p release-asset
@@ -113,7 +156,7 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           RELEASE_VERSION: ${{ steps.meta.outputs.version }}
-          SOURCE_SHA: ${{ github.event.workflow_run.head_sha }}
+          SOURCE_SHA: ${{ steps.source.outputs.sha }}
         run: |
           set -euo pipefail
           gh release create "$RELEASE_VERSION" \
