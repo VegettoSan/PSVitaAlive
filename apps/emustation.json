@@ -20,9 +20,9 @@
   "v": "0.9.0-preview",
   "vd": "2026-12-04",
   "sz": 28014332,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/emustation/cb1964f73687f58f7e22d4e1923ac3a4ff8e7f1e33c5d8915f2f987c53a394b1.png",
+  "ic": "https://archive.org/download/psvitaalive-emustation/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/emustation/3839c16588cee444f4e0d36ba46044fc49f568949bbb42bc8017c65ce3816279.png"
+    "https://archive.org/download/psvitaalive-emustation/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:1482848887",
@@ -37,7 +37,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/dadcapgamer/EmuStation/releases/download/v0.9.0/EmuStation.vpk",
+      "u": "https://archive.org/download/psvitaalive-emustation/emustation%20v0.9.0-preview.vpk",
       "rec": true
     }
   ]
