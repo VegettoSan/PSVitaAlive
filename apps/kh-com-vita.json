@@ -16,9 +16,9 @@
   "v": "0.08.08-preview",
   "vd": "2026-10-17",
   "sz": 5055427,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/kh-com-vita/64ec3aa3ed7f04c216d6515254baf0d866fbc09f8113b0108e6171cae024b0ed.png",
+  "ic": "https://archive.org/download/psvitaalive-kh-com-vita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/kh-com-vita/48c353c6555d4a0a9d444e67a2967d4abce73063c62b5baff9560da123a0feee.png"
+    "https://archive.org/download/psvitaalive-kh-com-vita/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:1394062054",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/ggdrn/KH_COM_VITA/releases/download/v0.08.08/khcom_v0.08.08.vpk",
+      "u": "https://archive.org/download/psvitaalive-kh-com-vita/kh-com-vita%20v0.08.08-preview.vpk",
       "rec": true
     }
   ]
