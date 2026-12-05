@@ -422,4 +422,4 @@ Se comprobó además que Register Options genera un desafío real contra `accoun
 
 ### Read-only community badges in the Vita grid (2026-12-05)
 
-- Homebrew grid reuses recent confirmed details without adding requests, API changes or disk work. Stars require votes, downloads require a positive count, and both yield to space reserved for the version and size labels. Unvisited and expired cards remain unchanged. Host checks cover scope and expiration; verify spacing on hardware.
+- Homebrew grid reuses recent confirmed details; when idle it fills visible cards through the existing anonymous API with at most one request in flight, spacing requests and giving priority to installation and downloads. No API or disk changes. Stars require votes, downloads require a positive count, and both yield to space reserved for the version and size labels. Unvisited and expired cards remain unchanged. Host checks cover scope and expiration; verify spacing on hardware.

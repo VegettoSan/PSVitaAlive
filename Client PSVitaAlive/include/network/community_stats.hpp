@@ -26,6 +26,11 @@ class CommunityCatalogFactsCache {
   entry={};entry.id=id;return entry;
  }
 public:
+ bool fresh(std::string_view id,uint64_t now)const{
+  if(id.empty())return false;
+  for(const auto& entry:entries_)if(entry.id==id)return now>=entry.at&&now-entry.at<ttlUs;
+  return false;
+ }
  CommunityCatalogFacts get(std::string_view id,uint64_t now)const{
   if(id.empty())return {};
   for(const auto& entry:entries_)if(entry.id==id){

@@ -16,7 +16,7 @@ int main(){
  assert(!comment_detail::replyParentId("comment-"+std::string(64,'"'),true));
  CommunityCatalogFactsCache grid;
  CommunityStats summary;
- assert(grid.get("one",5).downloads==0);
+ assert(grid.get("one",5).downloads==0&&!grid.fresh("one",5));
  grid.remember("one",summary,5);
  summary.valid=true;summary.downloads=12;summary.average=4.5;
  grid.remember("one",summary,6);
@@ -28,7 +28,8 @@ int main(){
  assert(grid.get("one",300000008).downloads==0&&grid.get("one",300000008).average==0);
  summary.downloads=summary.votes=0;
  grid.remember("one",summary,9);
- assert(grid.get("one",9).downloads==0&&grid.get("one",9).average==0);
+ assert(grid.get("one",9).downloads==0&&grid.get("one",9).average==0&&grid.fresh("one",9));
+ assert(!grid.fresh("one",300000009));
  CommunityStats s;
  const std::string zero=R"({"id":"vitashell","downloads_completed":0,"web_download_clicks":0,"download_requests":0,"update_downloads":0,"game_data_downloads":0,"installations_completed":0,"comments_count":0,"ratings_count":0,"average_rating":null,"rating_histogram":[0,0,0,0,0],"updated_at":0})";
  assert(parseCommunityStats(zero,"vitashell",s)&&s.valid&&s.votes==0&&s.downloads==0);

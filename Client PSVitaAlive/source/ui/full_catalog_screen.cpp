@@ -10940,7 +10940,34 @@ void FullCatalogScreen::tickCommunity(){
     const bool allowed=selected&&!queueProtected_&&!queueVisible_&&!installProgressActive_&&!catalogLoading_&&!selfUpdateBusy_.load()&&!isTransitioning();
     const bool submittingRoot=communityVisible_&&communityBetaMode_&&!communityRatings_&&
         communityReplyRoot_.empty()&&community_.betaCommentSending();
-    community_.tick(id,allowed,true,receiptAllowed);
+    bool gridReady=false;
+#ifdef PSVA_COMMUNITY_RELEASE_CANDIDATE
+    const uint64_t gridNow=sceKernelGetProcessTimeWide();
+    const bool gridIdle=receiptAllowed&&state_.mode==UiMode::FULL_CATALOG&&
+        state_.catalog==CatalogType::Homebrew&&chromeNavigationAvailable()&&
+        !touchDown_&&!verticalNavHeld_&&catalogSwitchCooldownFrames_==0&&
+        std::fabs(float(state_.catalogScrollRow)-visualCatalogScroll_)<.025f;
+    if(!gridIdle){
+        catalogFactsIdleSince_=0;
+    }else if(!catalogFactsIdleSince_||catalogFactsRow_!=state_.catalogScrollRow){
+        catalogFactsIdleSince_=gridNow;
+        catalogFactsRow_=state_.catalogScrollRow;
+    }
+    gridReady=gridIdle&&gridNow-catalogFactsIdleSince_>=400000;
+#endif
+    community_.tick(id,allowed,true,receiptAllowed,gridReady);
+#ifdef PSVA_COMMUNITY_RELEASE_CANDIDATE
+    if(gridReady&&gridNow>=catalogFactsScanAfter_&&community_.catalogPrefetchReady()){
+        catalogFactsScanAfter_=gridNow+500000;
+        const auto& view=catalogView();
+        const int first=std::max(0,state_.catalogScrollRow*3);
+        const int last=std::min(static_cast<int>(view.size()),first+visibleRowsFull()*3);
+        for(int row=first;row<last;++row){
+            const auto& app=view[row].id;
+            if(!community_.catalogFactsFresh(app)&&community_.prefetchCatalogStats(app))break;
+        }
+    }
+#endif
     if(queueProtected_&&communityVisible_){
         // An in-flight read can be cancelled when the queue takes priority.
         // Arm its replacement for the first idle frame, never while downloading.

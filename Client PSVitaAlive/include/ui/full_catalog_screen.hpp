@@ -643,6 +643,8 @@ private:
     void drawCatalogPanel(int x, int y, int width, int height, bool splitMode);
     void drawDetailPanel(int x, int y, int width, int height);
     ::psvitaalive::CommunityPreview community_;
+    uint64_t catalogFactsIdleSince_=0,catalogFactsScanAfter_=0;
+    int catalogFactsRow_=-1;
     ::psvitaalive::CommunityPage communityCachedPage_;
     std::string communityCachedAppId_;
     bool communityCachedBeta_=false,communityCachedThisPage_=false;
