@@ -3271,7 +3271,7 @@ void FullCatalogScreen::refreshCatalogItems(std::vector<CatalogItem> items) {
     }
     state_.catalogScrollRow=oldScroll;
     clampCatalogScroll();
-    visualCatalogScroll_=(float)state_.catalogScrollRow;
+    visualCatalogScroll_=catalogScrollTarget();
     visualFocusIndex_=(float)state_.focusIndex;
     if(found>=0){
         state_.detailScroll=oldDetailScroll;
@@ -4271,6 +4271,14 @@ void FullCatalogScreen::shutdown(){
     if(ready_){vita2d_fini();ready_=false;}
     diagnostics::log("[UI] shutdown");
 }
+float FullCatalogScreen::catalogScrollTarget() const {
+    if (state_.mode != UiMode::FULL_CATALOG)
+        return static_cast<float>(state_.catalogScrollRow);
+    constexpr int viewport = SCREEN_H - HEADER_H - TABS_H - FOOTER_H;
+    return catalogGridScrollTarget(state_.catalogScrollRow, state_.focusIndex / GRID_COLS,
+                                   totalRows(), viewport, FULL_CARD_H, CARD_GAP, GRID_PAD + 2);
+}
+
 int FullCatalogScreen::totalRows()const{return catalogView().empty()?0:(int(catalogView().size())+2)/3;}int FullCatalogScreen::visibleRowsFull()const{return 3;}int FullCatalogScreen::visibleRowsSplit()const{const int usable=SCREEN_H-HEADER_H-TABS_H-FOOTER_H-GRID_PAD*2;return std::max(1,(usable+CARD_GAP)/(SPLIT_CARD_H+CARD_GAP));}int FullCatalogScreen::selectedIndex()const{return catalogView().empty()?-1:std::max(0,std::min(state_.focusIndex,(int)catalogView().size()-1));}void FullCatalogScreen::clampCatalogFocus(){if(catalogView().empty())state_.focusIndex=0;else state_.focusIndex=std::max(0,std::min(state_.focusIndex,(int)catalogView().size()-1));}void FullCatalogScreen::clampCatalogScroll(){if(catalogView().empty()){state_.catalogScrollRow=0;return;}int v=state_.mode==UiMode::FULL_CATALOG?visibleRowsFull():visibleRowsSplit();if(state_.mode==UiMode::FULL_CATALOG){int r=state_.focusIndex/3;if(r<state_.catalogScrollRow)state_.catalogScrollRow=r;if(r>=state_.catalogScrollRow+v)state_.catalogScrollRow=r-v+1;state_.catalogScrollRow=std::max(0,std::min(state_.catalogScrollRow,std::max(0,totalRows()-v)));}else{int m=std::max(0,(int)catalogView().size()-v);if(state_.focusIndex<state_.catalogScrollRow)state_.catalogScrollRow=state_.focusIndex;if(state_.focusIndex>=state_.catalogScrollRow+v)state_.catalogScrollRow=state_.focusIndex-v+1;state_.catalogScrollRow=std::max(0,std::min(state_.catalogScrollRow,m));}}
 void FullCatalogScreen::sortItemsByDate(std::vector<CatalogItem>&v)const{std::stable_sort(v.begin(),v.end(),[](const CatalogItem&a,const CatalogItem&b){if(a.versionDate!=b.versionDate)return a.versionDate>b.versionDate;return lowerAscii(a.name)<lowerAscii(b.name);});}bool FullCatalogScreen::matchesSearch(const CatalogItem&i,const std::string&q)const{if(q.empty())return true;std::string x=lowerAscii(q),h=lowerAscii(i.name+"\n"+i.titleId+"\n"+i.author+"\n"+i.description+"\n"+i.longDescription+"\n"+i.category+"\n"+i.subcategory);return h.find(x)!=std::string::npos;}bool FullCatalogScreen::isInstallStateFilter() const {
     return filterMode_ == ContentFilter::Installed ||
@@ -4384,6 +4392,23 @@ void FullCatalogScreen::applyContentFilter(ContentFilter mode, const char* categ
     visualCatalogScroll_ = 0.f;
     diagnostics::log("[UI] filter selected; results=" + std::to_string(catalogView().size()));
     showToast(::psvitaalive::L(mode == ContentFilter::All ? "FILTER_CLEARED" : "FILTERS_APPLIED"), 1700);
+}
+
+bool FullCatalogScreen::clearCatalogFilters() {
+    // A pending ranking is also a filter: clearing must prevent its async
+    // response from reapplying an order after the user presses Circle.
+    const bool hasFilters = filterMode_ != ContentFilter::All ||
+        catalogOrder_ != CatalogOrder::Default || pendingCatalogOrder_ != CatalogOrder::Default;
+    if (hasFilters) {
+        searchQuery_.clear();
+        applyContentFilter(ContentFilter::All);
+    } else if (!searchQuery_.empty()) {
+        applySearch("");
+        showToast(::psvitaalive::L(::psvitaalive::TextId::ToastFiltersCleared), 1200);
+    } else {
+        return false;
+    }
+    return true;
 }
 
 void FullCatalogScreen::sortCatalogOrder(){
@@ -5272,7 +5297,7 @@ void FullCatalogScreen::refreshDetailPluginStatus() {
             detailPluginInstalled_[n] = isPluginAlreadyInstalled(links[n]);
     }
 }
-void FullCatalogScreen::startOpeningDetail(){if(state_.mode!=UiMode::FULL_CATALOG||catalogLoading_||installProgressActive_||selectedIndex()<0)return;refreshDetailPluginStatus();state_.detailScroll=0;detailScrollBeforeLinkMode_=0;state_.linkFocus=-1;state_.linkNavigation=false;state_.transitionStart=sceKernelGetProcessTimeWide();gallery_.reset();galleryItemId_.clear();state_.mode=UiMode::OPENING_DETAIL;state_.catalogScrollRow=std::max(0,std::min(state_.focusIndex,static_cast<int>(catalogView().size())-visibleRowsSplit()));visualCatalogScroll_=static_cast<float>(state_.catalogScrollRow);}void FullCatalogScreen::startClosingDetail(){
+void FullCatalogScreen::startOpeningDetail(){if(state_.mode!=UiMode::FULL_CATALOG||catalogLoading_||installProgressActive_||selectedIndex()<0)return;refreshDetailPluginStatus();state_.detailScroll=0;detailScrollBeforeLinkMode_=0;state_.linkFocus=-1;state_.linkNavigation=false;state_.transitionStart=sceKernelGetProcessTimeWide();gallery_.reset();galleryItemId_.clear();state_.mode=UiMode::OPENING_DETAIL;state_.catalogScrollRow=std::max(0,std::min(state_.focusIndex,static_cast<int>(catalogView().size())-visibleRowsSplit()));visualCatalogScroll_=catalogScrollTarget();}void FullCatalogScreen::startClosingDetail(){
     if(state_.mode!=UiMode::SPLIT_DETAIL)return;
     exitLinkNavigation();
     gallery_.reset();galleryItemId_.clear();
@@ -5292,7 +5317,7 @@ void FullCatalogScreen::startOpeningDetail(){if(state_.mode!=UiMode::FULL_CATALO
     // After opening detail, put focus on DETAIL so the user can browse metadata first.
     state_.activePanel = opening ? UiPanel::Detail : UiPanel::Catalog;
     clampCatalogScroll();
-    visualCatalogScroll_=static_cast<float>(state_.catalogScrollRow);
+    visualCatalogScroll_=catalogScrollTarget();
     if(closing){
         releaseScreenshotTextures();
         catalogSwitchCooldownFrames_=2;
@@ -6672,11 +6697,14 @@ void FullCatalogScreen::handleTouch() {
         const float rowH = static_cast<float>(FULL_CARD_H + CARD_GAP);
         const int localX = x - GRID_PAD;
         const int localY = y - (panelTop + GRID_PAD);
-        if (localX < 0 || localY < 0) return;
+        if (localX < 0) return;
         const int col = localX / (cw + CARD_GAP);
-        const int row = static_cast<int>(localY / rowH + visualCatalogScroll_);
-        if (col < 0 || col > 2) return;
-        const int idx = row * 3 + col;
+        const float visualRow = localY / rowH + visualCatalogScroll_;
+        if (visualRow < 0.f || col >= GRID_COLS || localX % (cw + CARD_GAP) >= cw) return;
+        const int row = static_cast<int>(visualRow + 1.f / rowH);
+        const int cardTop = static_cast<int>(panelTop + GRID_PAD + (row - visualCatalogScroll_) * rowH);
+        if (y < cardTop || y >= cardTop + FULL_CARD_H) return;
+        const int idx = row * GRID_COLS + col;
         if (idx < 0 || idx >= (int)catalogView().size()) return;
         if (idx == state_.focusIndex) startOpeningDetail();
         else {
@@ -8157,6 +8185,13 @@ if((pressed&SCE_CTRL_LTRIGGER)||(pressed&SCE_CTRL_RTRIGGER)){
     }
     return;
 }if(installProgressActive_&&(pressed&SCE_CTRL_SQUARE)&&(installOutcome_==2)&&!installArchiveSourceUnavailable_&&shouldReportInstallFailure(installFailureKind_)&&!isNonReportableInstallError(installProgressMessage_)&&installProgressStage_!="Space"){trySendErrorReport("Installation failed",installProgressMessage_+" | file="+installProgressFile_);return;}if(installProgressActive_&&(pressed&SCE_CTRL_CIRCLE)){if(installOutcome_==1||installOutcome_==2||installOutcome_==3){if(installAcknowledge_)installAcknowledge_();if(installOutcome_==1&&installAllFinishedToast_){installAllFinishedToast_=false;showToast(::psvitaalive::L(::psvitaalive::TextId::ToastAllInstalled),2800);}reportUiState_=0;}else if(installCancel_)installCancel_();return;}if(installProgressActive_){if(pressed&(SCE_CTRL_CROSS|SCE_CTRL_TRIANGLE|SCE_CTRL_SQUARE|SCE_CTRL_UP|SCE_CTRL_DOWN|SCE_CTRL_LEFT|SCE_CTRL_RIGHT)){if(installOutcome_==0)showToast(::psvitaalive::L(::psvitaalive::TextId::ToastLockedCircleOnly),2400);}return;}if(catalogLoading_)return;
+// As with content filters, Circle restores the unfiltered catalog in one
+// press, even if focus has moved to the header, tabs or footer.
+if (state_.mode == UiMode::FULL_CATALOG && (pressed & SCE_CTRL_CIRCLE) &&
+    clearCatalogFilters()) {
+    navigationFocus_.catalog();
+    return;
+}
 if (handleChromeNavigation(pressed, nav, direct)) return;
 if(state_.mode==UiMode::SPLIT_DETAIL&&state_.catalog==CatalogType::Homebrew&&state_.activePanel==UiPanel::Detail&&!state_.linkNavigation&&!gallery_.focused){
     if(communityHeaderFocus_){
@@ -8197,7 +8232,7 @@ if((pressed&SCE_CTRL_TRIANGLE)&&state_.mode==UiMode::SPLIT_DETAIL&&
         }
     }
 }
-if(pressed&SCE_CTRL_SQUARE){if(canShowFilterButton()){openFilterMenu();return;}if(state_.mode==UiMode::SPLIT_DETAIL&&state_.activePanel==UiPanel::Detail&&!state_.linkNavigation){const int si=selectedIndex();if(si>=0&&itemEligibleForDataRequest(catalogView()[si])){openDataRequestConfirm();return;}}return;}if(state_.mode==UiMode::FULL_CATALOG){if(pressed&SCE_CTRL_CIRCLE){if(!searchQuery_.empty()||filterMode_!=ContentFilter::All){filterMode_=ContentFilter::All;filterCategory_ = "";applySearch("");showToast(::psvitaalive::L(::psvitaalive::TextId::ToastFiltersCleared),1200);}return;}if(pressed&SCE_CTRL_TRIANGLE){if(searchRequest_)searchRequest_(searchQuery_);return;}if(nav&SCE_CTRL_LEFT&&state_.focusIndex%3>0)--state_.focusIndex;if(nav&SCE_CTRL_RIGHT&&state_.focusIndex%3<2&&state_.focusIndex+1<(int)catalogView().size())++state_.focusIndex;if(nav&SCE_CTRL_UP)moveCatalogFocus(-1);if(nav&SCE_CTRL_DOWN)moveCatalogFocus(1);clampCatalogScroll();if(pressed&SCE_CTRL_CROSS)startOpeningDetail();return;}if(state_.mode!=UiMode::SPLIT_DETAIL)return;if(pressed&SCE_CTRL_CIRCLE){if(state_.linkNavigation){exitLinkNavigation();return;}startClosingDetail();return;}if(state_.activePanel==UiPanel::Catalog){if(nav&SCE_CTRL_UP)moveCatalogFocus(-1);if(nav&SCE_CTRL_DOWN)moveCatalogFocus(1);if(((nav&SCE_CTRL_RIGHT)||(pressed&SCE_CTRL_CROSS))&&selectedIndex()>=0)state_.activePanel=UiPanel::Detail;return;}if(nav&SCE_CTRL_LEFT){state_.activePanel=UiPanel::Catalog;gallery_.focused=false;return;}if(!state_.linkNavigation&&(pressed&SCE_CTRL_CROSS)){enterLinkNavigation();return;}if(state_.linkNavigation){if(nav&SCE_CTRL_UP)moveLinkFocus(0,-1);if(nav&SCE_CTRL_DOWN)moveLinkFocus(0,1);if(pressed&SCE_CTRL_CROSS)activateFocusedLink();return;}if(nav&SCE_CTRL_UP)moveDetailScroll(-1);if(nav&SCE_CTRL_DOWN)moveDetailScroll(1);}
+if(pressed&SCE_CTRL_SQUARE){if(canShowFilterButton()){openFilterMenu();return;}if(state_.mode==UiMode::SPLIT_DETAIL&&state_.activePanel==UiPanel::Detail&&!state_.linkNavigation){const int si=selectedIndex();if(si>=0&&itemEligibleForDataRequest(catalogView()[si])){openDataRequestConfirm();return;}}return;}if(state_.mode==UiMode::FULL_CATALOG){if(pressed&SCE_CTRL_CIRCLE)return;if(pressed&SCE_CTRL_TRIANGLE){if(searchRequest_)searchRequest_(searchQuery_);return;}if(nav&SCE_CTRL_LEFT&&state_.focusIndex%3>0)--state_.focusIndex;if(nav&SCE_CTRL_RIGHT&&state_.focusIndex%3<2&&state_.focusIndex+1<(int)catalogView().size())++state_.focusIndex;if(nav&SCE_CTRL_UP)moveCatalogFocus(-1);if(nav&SCE_CTRL_DOWN)moveCatalogFocus(1);clampCatalogScroll();if(pressed&SCE_CTRL_CROSS)startOpeningDetail();return;}if(state_.mode!=UiMode::SPLIT_DETAIL)return;if(pressed&SCE_CTRL_CIRCLE){if(state_.linkNavigation){exitLinkNavigation();return;}startClosingDetail();return;}if(state_.activePanel==UiPanel::Catalog){if(nav&SCE_CTRL_UP)moveCatalogFocus(-1);if(nav&SCE_CTRL_DOWN)moveCatalogFocus(1);if(((nav&SCE_CTRL_RIGHT)||(pressed&SCE_CTRL_CROSS))&&selectedIndex()>=0)state_.activePanel=UiPanel::Detail;return;}if(nav&SCE_CTRL_LEFT){state_.activePanel=UiPanel::Catalog;gallery_.focused=false;return;}if(!state_.linkNavigation&&(pressed&SCE_CTRL_CROSS)){enterLinkNavigation();return;}if(state_.linkNavigation){if(nav&SCE_CTRL_UP)moveLinkFocus(0,-1);if(nav&SCE_CTRL_DOWN)moveLinkFocus(0,1);if(pressed&SCE_CTRL_CROSS)activateFocusedLink();return;}if(nav&SCE_CTRL_UP)moveDetailScroll(-1);if(nav&SCE_CTRL_DOWN)moveDetailScroll(1);}
 unsigned FullCatalogScreen::colorForStatus(const std::string&s)const{if(s=="Verified")return ACCENT;if(s=="Legacy")return TEXT;if(s=="Archive")return DIM;return TEXT;}void FullCatalogScreen::drawHeader(int w){
     // Near-black bar + dual neon edge (LiveArea brand)
     vita2d_draw_rectangle(0, 0, w, HEADER_H, SURFACE2);
@@ -8791,7 +8826,7 @@ void FullCatalogScreen::prepareVisibleTextures(){
     constexpr int kLoadsPerFrame = 1;
     // UI-first scheduling: do not enqueue missing network images while animated scroll is still moving.
     // Do not decode even cached entries while navigation or a panel transition is active.
-    const float targetCatalogScroll=static_cast<float>(state_.catalogScrollRow);
+    const float targetCatalogScroll=catalogScrollTarget();
     const bool catalogScrollMoving=std::fabs(targetCatalogScroll-visualCatalogScroll_)>0.08f;
     const float targetDetailScroll=static_cast<float>(state_.detailScroll);
     const bool detailScrollMoving=std::fabs(targetDetailScroll-visualDetailScroll_)>4.0f;
@@ -9102,7 +9137,7 @@ void FullCatalogScreen::updateAnimations() {
     }else {gallery_.reset();galleryItemId_.clear();}
 
     // Catalog list scroll (row units)
-    const float targetCat = static_cast<float>(state_.catalogScrollRow);
+    const float targetCat = catalogScrollTarget();
     visualCatalogScroll_ += (targetCat - visualCatalogScroll_) * 0.18f;
     if (std::fabs(targetCat - visualCatalogScroll_) < 0.008f)
         visualCatalogScroll_ = targetCat;
@@ -9744,7 +9779,7 @@ void FullCatalogScreen::refreshVisibleQueueInstallStatus() {
        queueStorageContended() || queueStatus_.zipRecoveryAvailable ||
        catalogSwitchCooldownFrames_!=0 || isTransitioning() || verticalNavHeld_)
         return;
-    if(!safe || std::fabs(static_cast<float>(state_.catalogScrollRow)-visualCatalogScroll_)>0.08f)
+    if(!safe || std::fabs(catalogScrollTarget()-visualCatalogScroll_)>0.08f)
         return;
     const uint64_t now=sceKernelGetProcessTimeWide(), nowMs=now/1000ULL;
     if(now<queueInstallProbeAfterUs_ || nowMs<installStatusWarmupUntilMs_)return;
@@ -10160,12 +10195,12 @@ void FullCatalogScreen::drawCatalogPanel(int x,int y,int w,int h,bool split){
             }
         }
         vita2d_disable_clipping();
-        if (rows > vis) {
+        const float maxScroll = catalogGridScrollLimit(rows, h, FULL_CARD_H, CARD_GAP, GRID_PAD + 2);
+        if (maxScroll > 0.f) {
             int tx = x + w - 8, ty = y + 12, th = h - 24;
             skin::surface(skin::ui_atlas::ui_scroll_track,tx,ty,4,th,BORDER);
-            int thumb = std::max(24, th * vis / std::max(1, rows));
-            int mr = std::max(1, rows - vis);
-            float scrollT = std::min(1.f, visualCatalogScroll_ / static_cast<float>(mr));
+            int thumb = std::max(24, static_cast<int>(th * (1.f - maxScroll / rows)));
+            float scrollT = std::min(1.f, visualCatalogScroll_ / maxScroll);
             int yy = ty + static_cast<int>((th - thumb) * scrollT);
             skin::surface(skin::ui_atlas::ui_scroll_thumb,tx,yy,4,thumb,ACCENT);
         }
@@ -11043,7 +11078,7 @@ void FullCatalogScreen::tickCommunity(){
     const bool gridIdle=receiptAllowed&&state_.mode==UiMode::FULL_CATALOG&&
         state_.catalog==CatalogType::Homebrew&&chromeNavigationAvailable()&&
         !touchDown_&&!verticalNavHeld_&&catalogSwitchCooldownFrames_==0&&
-        std::fabs(float(state_.catalogScrollRow)-visualCatalogScroll_)<.025f;
+        std::fabs(catalogScrollTarget()-visualCatalogScroll_)<.025f;
     if(!gridIdle){
         catalogFactsIdleSince_=0;
     }else if(!catalogFactsIdleSince_||catalogFactsRow_!=state_.catalogScrollRow){
@@ -14818,7 +14853,7 @@ void FullCatalogScreen::advanceUpdateScan() {
     if(!safe || p.thread<0 || now<updateScanAfterUs_ || now/1000ULL<installStatusWarmupUntilMs_ ||
        catalogSwitchCooldownFrames_ || verticalNavHeld_ ||
        (!updateCenterVisible_ && (imageWorkResumeAfterUs_>now ||
-          std::fabs(static_cast<float>(state_.catalogScrollRow)-visualCatalogScroll_)>0.08f ||
+          std::fabs(catalogScrollTarget()-visualCatalogScroll_)>0.08f ||
           std::fabs(static_cast<float>(state_.detailScroll)-visualDetailScroll_)>4.0f)) ||
        updateBatchNext_<updateBatch_.size() ||
        p.slot.load(std::memory_order_acquire)!=InstallProbeSlot::Empty)return;

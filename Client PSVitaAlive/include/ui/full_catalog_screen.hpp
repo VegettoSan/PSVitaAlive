@@ -233,6 +233,7 @@ private:
     void advanceInstallFilterScan();
     bool itemMatchesCatalogOrder(const CatalogItem& item) const;
     bool itemMatchesCurrentFilter(const CatalogItem& item);
+    bool clearCatalogFilters();
     void applyContentFilter(ContentFilter mode, const char* category = "");
     void chooseCatalogOrder(CatalogOrder order);
     void applyCatalogOrder(CatalogOrder order);
@@ -792,6 +793,7 @@ private:
     void startClosingDetail();
     void updateTransition();
     void clampCatalogFocus();
+    float catalogScrollTarget() const;
     void clampCatalogScroll();
     void clampDetailScroll();
     int detailLinkScrollLimit(const CatalogItem& item, int width, int height);

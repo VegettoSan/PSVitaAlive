@@ -23,6 +23,34 @@ int main() {
     assert(moveCatalogGridVertical(20, 4, 1) == 3);
     assert(moveCatalogGridVertical(4, 10, 0) == 4);
 
+    using psvitaalive::ui::catalogGridScrollLimit;
+    using psvitaalive::ui::catalogGridScrollTarget;
+    constexpr int viewport = 544 - 52 - 36 - 54;
+    constexpr int height = 136, gap = 10, padding = 14;
+    constexpr int stride = height + gap;
+    assert(catalogGridScrollLimit(0, viewport, height, gap, padding) == 0.f);
+    assert(catalogGridScrollTarget(0, 1, 2, viewport, height, gap, padding) == 0.f);
+    assert(catalogGridScrollTarget(0, 1, 3, viewport, height, gap, padding) == 0.f);
+    // Even three rows need fractional travel: no full-row scroll was possible before.
+    const float lastOfThree = catalogGridScrollTarget(0, 2, 3, viewport, height, gap, padding);
+    assert(lastOfThree > 0.f && lastOfThree < 1.f);
+
+    // Focus stays entirely above the footer, whether the result has one row,
+    // a short last row or hundreds of rows; scrolling never overshoots the end.
+    for (int rows = 1; rows < 201; ++rows) {
+        for (int focus = 0; focus < rows; ++focus) {
+            for (int first = focus >= 2 ? focus - 2 : 0; first <= focus; ++first) {
+                const float target = catalogGridScrollTarget(first, focus, rows, viewport, height, gap, padding);
+                const float y = padding + (focus - target) * stride;
+                assert(y >= padding - .01f);
+                assert(y + height <= viewport - padding + .01f);
+                const float max = catalogGridScrollLimit(rows, viewport, height, gap, padding);
+                assert(target >= 0.f && target <= max);
+                if (focus == rows - 1) assert(target == max);
+            }
+        }
+    }
+
     // All valid starting cards, all final-row shapes and filtered counts.
     for (int count = 1; count <= 200; ++count) {
         for (int focus = 0; focus < count; ++focus) {

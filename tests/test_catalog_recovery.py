@@ -96,3 +96,24 @@ for lang in ("en", "es", "fr", "de", "it", "pt-BR", "pt-PT", "ru"):
     assert len(matches) == 1 and matches[0].split("=", 1)[1].strip(), lang
 
 print("Catalog recovery and priority source integration checks passed")
+
+# Circle on the grid clears every filter, including an in-flight rating/download
+# sort; Circle in the filter overlay keeps its distinct close/back behavior.
+clear_filters = ui.split("bool FullCatalogScreen::clearCatalogFilters()", 1)[1].split(
+    "void FullCatalogScreen::sortCatalogOrder()", 1)[0]
+for setting in ("filterMode_ != ContentFilter::All", "catalogOrder_ != CatalogOrder::Default",
+                "pendingCatalogOrder_ != CatalogOrder::Default"):
+    assert setting in clear_filters
+assert clear_filters.index("searchQuery_.clear();") < clear_filters.index(
+    "applyContentFilter(ContentFilter::All);")
+reset = ui.split("void FullCatalogScreen::applyContentFilter(", 1)[1].split(
+    "bool FullCatalogScreen::clearCatalogFilters()", 1)[0]
+assert "catalogOrder_=pendingCatalogOrder_=CatalogOrder::Default" in reset
+assert "catalogRankingRequested_=false" in reset
+assert "sortCatalogOrder();" in reset and "rebuildFilteredItems();" in reset
+cancel_grid = ui.index("clearCatalogFilters())")
+assert ui.index("if (filterModalOpen_) {\n        if (pressed & (SCE_CTRL_CIRCLE | SCE_CTRL_SQUARE))") < cancel_grid
+assert "UiMode::FULL_CATALOG && (pressed & SCE_CTRL_CIRCLE)" in ui[cancel_grid-100:cancel_grid]
+assert cancel_grid < ui.index("if (handleChromeNavigation(pressed, nav, direct))")
+assert "const float targetCat = catalogScrollTarget();" in ui
+print("Catalog filter cancellation and animated grid wiring validated")
