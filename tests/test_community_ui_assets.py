@@ -242,6 +242,8 @@ assert "prefetchCatalogStats" not in queue_poll and "catalogPrefetch_" not in ne
 assert "rankingRetryAt_=catalogFactsNow_+60000000ULL" in net
 assert "if(candidate)catalogFacts_.remember(active_,visible_,now)" in net
 assert "row->second.downloads=std::max(row->second.downloads,*betaDownloadReply_)" in net
+assert "betaRatingRefresh_&&received_.votes" in net
+assert "row->second={score,received_.votes,std::max(row->second.downloads,received_.downloads)}" in net
 assert "communityPageRequested_=communityStageStatsRequested_=false;" in queue_poll
 assert "communityCachedAppId_==communityAppId_" in src
 assert "communityCachedBeta_==communityPageAuthenticated_" in src and "(!communityCachedBeta_||community_.betaLinked())" in src

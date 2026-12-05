@@ -13,6 +13,7 @@ namespace psvitaalive::stage_config { inline constexpr char origin[]="", ca[]=""
 #include <psp2/io/fcntl.h>
 #include <algorithm>
 #include <array>
+#include <cmath>
 #include <cstring>
 #include <limits>
 #include <openssl/rand.h>
@@ -242,6 +243,15 @@ void CommunityPreview::tick(const std::string& id,bool allowed,bool loadPublicSt
   if(catalogRanking_){
    rankingFailed_=!rankingReceivedValid_||cancel_.load();
    if(!rankingFailed_){
+    // The first snapshot may come from an edge cache. Keep confirmations
+    // received locally before it arrived, without retaining a second index.
+    for(const auto& [id,local]:rankingVisible_){
+     auto row=rankingReceived_.find(id);
+     if(row!=rankingReceived_.end()){
+      row->second.downloads=std::max(row->second.downloads,local.downloads);
+      if(local.votes){row->second.score=local.score;row->second.votes=local.votes;}
+     }else if(rankingReceived_.size()<4096)rankingReceived_.emplace(id,local);
+    }
     rankingVisible_=std::move(rankingReceived_);rankingReady_=true;
    }else if(cancel_.load()){
     // A cancelled transfer can already have reached the Worker. Count it.
@@ -591,7 +601,7 @@ void CommunityPreview::finishBeta(uint64_t now,bool good){
     // The server acknowledged the new total; no second catalog request.
     auto row=rankingVisible_.find(active_);
     if(row!=rankingVisible_.end())row->second.downloads=std::max(row->second.downloads,*betaDownloadReply_);
-    else if(rankingReady_&&rankingVisible_.size()<4096&&catalogRankingId(active_))
+    else if(rankingVisible_.size()<4096&&catalogRankingId(active_)&&*betaDownloadReply_)
      rankingVisible_.emplace(active_,CatalogRankRow{0,0,*betaDownloadReply_});
    }
    betaDownloadAck_.swap(betaDownloadId_);
@@ -648,7 +658,21 @@ void CommunityPreview::finishBeta(uint64_t now,bool good){
    if(betaCommentChecking_)betaMessage_=loaded?"COMM_COMMENT_CHECKED":"COMM_COMMENT_NOT_CONFIRMED";
    else if(betaCommentRefresh_)betaMessage_=loaded?"COMM_COMMENT_PUBLISHED":"COMM_COMMENT_REFRESH_FAILED";
   }else if(betaJob_==BetaJob::stats){
-   if(received_.valid){betaStats_=received_;betaStatsId_=active_;if(candidate)catalogFacts_.remember(active_,received_,now);}
+   if(received_.valid){
+    betaStats_=received_;betaStatsId_=active_;
+    if(candidate){
+     catalogFacts_.remember(active_,received_,now);
+     if(betaRatingRefresh_&&received_.votes&&received_.average>=0.5&&received_.average<=5.0&&catalogRankingId(active_)){
+      const auto score=static_cast<unsigned>(std::lround(received_.average*100.0));
+      auto row=rankingVisible_.find(active_);
+      if(row!=rankingVisible_.end()){
+       row->second={score,received_.votes,std::max(row->second.downloads,received_.downloads)};
+      }else if(rankingVisible_.size()<4096){
+       rankingVisible_.emplace(active_,CatalogRankRow{score,received_.votes,received_.downloads});
+      }
+     }
+    }
+   }
    if(betaRatingRefresh_){
     betaRatingRefresh_=false;
     if(betaMessage_!="COMM_RATING_UNCONFIRMED")
