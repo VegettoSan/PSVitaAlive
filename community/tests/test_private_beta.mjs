@@ -160,6 +160,12 @@ test("same Vita session persists only owned comments, direct replies, one editab
   const enriched=await withRating("apps/test-port/comments?limit=2");
   assert.equal(enriched.items[0].author_rating,5);
   assert.equal((await withRating("comments/"+id+"/replies?limit=2")).items[0].author_rating,4);
+  const ownReply=await a("apps/test-port/comments","POST",{
+   body:"Author follows up on their own comment", parent_id:id, request_id:crypto.randomUUID()
+  });
+  assert.equal(ownReply.status,201);
+  const {id:ownId}=await ownReply.json();
+  assert.ok((await withRating("comments/"+id+"/replies?limit=10")).items.some(row=>row.id===ownId));
   await b("apps/other-port/rating","PUT",{score:2});
   const other={body:"No vote for this app",parent_id:null,request_id:crypto.randomUUID()};
   assert.equal((await a("apps/other-port/comments","POST",other)).status,201);

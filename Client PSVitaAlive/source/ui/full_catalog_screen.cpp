@@ -10727,7 +10727,7 @@ void FullCatalogScreen::activateCommunityComment(){
     const auto& page=communityDisplayPage();
     if(communityRow_<0||static_cast<unsigned>(communityRow_)>=page.size)return;
     const auto& row=page.items[communityRow_];
-    if(!row.replies)return;
+    if(!row.replies&&!(communityBetaMode_&&community_.betaLinked()))return;
     communityReplyRoot_=row.id;
     communityRootAuthor_=row.author;
     const auto firstVisible=row.body.find_first_not_of(" \n\r\t");
@@ -11179,7 +11179,7 @@ void FullCatalogScreen::drawCommunity(){
                 text(510,275,390,WHITE,1.0f,::psvitaalive::L("COMM_ACCOUNT_APPS_RATED"));
                 if(status=="COMM_ACCOUNT_SIGNING_OUT"||status=="COMM_ACCOUNT_SIGN_OUT_ERROR"||
                    status=="COMM_ACCOUNT_ACTIVITY_ERROR")label(352,900,TEXT,1.0f,status.c_str());
-                else if(!community_.betaSessionPersisted())label(352,900,TEXT,1.0f,"COMM_ACCOUNT_SAVE_FAILED");
+                if(!community_.betaSessionPersisted())label(402,900,WHITE,1.03f,"COMM_ACCOUNT_SAVE_FAILED");
                 if(status=="COMM_ACCOUNT_SIGNING_OUT")progress(374);
             }
         }else if(community_.betaRestoring()){
@@ -11352,10 +11352,12 @@ void FullCatalogScreen::drawCommunity(){
                     ::psvitaalive::ui::uiDrawText(&font_,x+16,baseline,WHITE,bodyScale,line.c_str());
                     baseline+=pitch;
                 }
-                if(row.replies){
+                if(row.replies||(!replies&&communityBetaMode_&&community_.betaLinked())){
                     glyph(icon_community_reply,854,y+10,22,TEXT);
-                    const auto count=std::to_string(row.replies);
-                    ::psvitaalive::ui::uiDrawText(&font_,881,y+pitch+4,TEXT,1.0f,count.c_str());
+                    if(row.replies){
+                        const auto count=std::to_string(row.replies);
+                        ::psvitaalive::ui::uiDrawText(&font_,881,y+pitch+4,TEXT,1.0f,count.c_str());
+                    }
                 }
             }
             vita2d_disable_clipping();

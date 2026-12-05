@@ -11,26 +11,15 @@ namespace psvitaalive::stage_config { inline constexpr char origin[]="", ca[]=""
 #include <curl/curl.h>
 #include <psp2/kernel/processmgr.h>
 #include <psp2/io/fcntl.h>
-#include <psp2/kernel/openpsid.h>
 #include <array>
 #include <limits>
 #include <openssl/rand.h>
 namespace psvitaalive {
 namespace {
-// Keep the sealed session only in the app's existing data directory. This
-// also works on installations where the title save partition is unavailable.
-constexpr char betaSessionFile[]="ux0:data/psvitaalive/psva-accounts-beta-v2.session";
-constexpr char betaSessionTemp[]="ux0:data/psvitaalive/psva-accounts-beta-v2.tmp";
+// Private beta device session in the app's existing data directory.
+constexpr char betaSessionFile[]="ux0:data/psvitaalive/psva-accounts-beta-v3.session";
+constexpr char betaSessionTemp[]="ux0:data/psvitaalive/psva-accounts-beta-v3.tmp";
 constexpr uint32_t ioMissing=0x80010002u,ioExists=0x80010011u;
-bool readConsoleId(beta_session_store::ConsoleId& out){
- SceKernelOpenPsId id{};
- const int status=sceKernelGetOpenPsId(&id);
- if(status>=0)std::memcpy(out.data(),id.id,out.size());
- OPENSSL_cleanse(&id,sizeof(id));
- // A zero identifier must never be used as a common key.
- for(auto byte:out)if(byte)return status>=0;
- return false;
-}
 void removeBetaSession(){
  const auto temp=sceIoRemove(betaSessionTemp);
  const auto file=sceIoRemove(betaSessionFile);
@@ -54,16 +43,16 @@ int readBetaSession(const char* path,beta_session_store::Record& record){
 }
 bool saveBetaSession(const std::string& token){
  using namespace beta_session_store;
- ConsoleId id{};
  Record record{};
- const bool sealed=readConsoleId(id)&&seal(token,id,record);
- OPENSSL_cleanse(id.data(),id.size());
- if(!sealed){
-  diagnostics::log("[Community Account] unable to protect Vita session");
+ if(!encode(token,record)){
+  diagnostics::log("[Community Account] invalid session format before saving");
   return false;
  }
  StorageManager storage;
- if(!storage.createDirectories(StorageManager::BASE_DIR))return false;
+ if(!storage.createDirectories(StorageManager::BASE_DIR)){
+  diagnostics::log("[Community Account] save directory unavailable");
+  return false;
+ }
  auto fail=[](const char* phase,int error){
   sceIoRemove(betaSessionTemp);
   diagnostics::log(std::string("[Community Account] session save ")+phase+"; I/O="+std::to_string(error));
@@ -78,10 +67,19 @@ bool saveBetaSession(const std::string& token){
   if(write<=0)break;
   count+=static_cast<std::size_t>(write);
  }
+ // Flush the file we actually opened. The volume call can fail on a
+ // mount/driver even though file-level synchronization is available.
+ const int fileSync=count==record.size()?sceIoSyncByFd(fd,0):0;
  const int close=sceIoClose(fd);
- if(count!=record.size()||close<0)return fail("write failed",write<0?write:close);
- const auto flushTemp=sceIoSync("ux0:",0);
- if(flushTemp<0)return fail("temporary data sync failed",flushTemp);
+ if(count!=record.size())return fail("write failed",write);
+ if(close<0)return fail("close failed",close);
+ if(fileSync<0){
+  const int volumeSync=sceIoSync("ux0:",0);
+  if(volumeSync<0){
+   diagnostics::log("[Community Account] temporary file sync failed; I/O="+std::to_string(fileSync));
+   return fail("temporary volume sync failed",volumeSync);
+  }
+ }
  Record check{};
  const int tempSize=readBetaSession(betaSessionTemp,check);
  if(tempSize!=static_cast<int>(check.size())||check!=record)return fail("temporary file check failed",tempSize);
@@ -93,9 +91,12 @@ bool saveBetaSession(const std::string& token){
  }
  if(move<0)return fail("rename failed",move);
  const int sync=sceIoSync("ux0:",0);
- if(sync<0)return fail("volume sync failed",sync);
+ // The record was flushed before rename; log a directory/volume flush
+ // failure separately and use the final readback to check installation.
+ if(sync<0)diagnostics::log("[Community Account] post-rename volume sync unavailable; I/O="+std::to_string(sync));
  const int size=readBetaSession(betaSessionFile,check);
  if(size!=static_cast<int>(check.size())||check!=record)return fail("final file check failed",size);
+ diagnostics::log("[Community Account] session file saved and verified");
  return true;
 }
 struct Buffer{std::string body;std::atomic<bool>* cancel;size_t max;};
@@ -186,6 +187,7 @@ void CommunityPreview::tick(const std::string& id,bool allowed,bool loadPublicSt
  if(id!=wanted_){resetBetaLink();stageReady_=false;wanted_=id;visible_={};status_.clear();attempted_=false;due_=now+650000;cancel_.store(true);}
  if(!allowed)cancel_.store(true);
  if(betaLinked()&&now>=betaSessionUntil_&&thread_<0){
+  diagnostics::log("[Community Account] session cleared: device expiry");
   removeBetaSession();betaSessionPersisted_=false;betaActivity_={};
   beta_profile::clear(betaSession_);betaStats_={};betaMessage_="COMM_BETA_SIGNED_OUT";
  }
@@ -278,8 +280,7 @@ void CommunityPreview::loadBetaSession(){
  Record record{};
  const int bytes=readBetaSession(betaSessionFile,record);
  if(bytes<0){
-  if(static_cast<uint32_t>(bytes)!=ioMissing)
-   diagnostics::log("[Community Account] session read failed; I/O="+std::to_string(bytes));
+  diagnostics::log("[Community Account] session read failed; I/O="+std::to_string(bytes));
   return;
  }
  if(bytes!=static_cast<int>(record.size())){
@@ -287,19 +288,12 @@ void CommunityPreview::loadBetaSession(){
   removeBetaSession();
   return;
  }
- ConsoleId id{};
- if(!readConsoleId(id)){
-  diagnostics::log("[Community Account] device identifier unavailable for local session");
-  OPENSSL_cleanse(id.data(),id.size());
-  return;
- }
  std::string stored;
- const bool valid=unseal(record,id,stored);
- OPENSSL_cleanse(id.data(),id.size());
+ const bool valid=decode(record,stored);
  if(valid){
   betaSession_.swap(stored);betaSessionPersisted_=true;betaRestoring_=true;
  }else{
-  diagnostics::log("[Community Account] session file failed device validation");
+  diagnostics::log("[Community Account] invalid session file format");
   removeBetaSession();
  }
  beta_profile::clear(stored);
@@ -444,6 +438,7 @@ void CommunityPreview::runBeta(){
 void CommunityPreview::finishBeta(uint64_t now,bool good){
  if(good){
   if(http_==401){
+   if(!betaSession_.empty())diagnostics::log("[Community Account] session cleared: server rejected session");
    removeBetaSession();clearBetaRecovery();betaRestoring_=false;betaSessionPersisted_=false;betaActivity_={};
    beta_profile::clear(betaSession_);resetBetaLink();betaStats_={};betaMessage_="COMM_BETA_SIGNED_OUT";
   }else if(betaJob_==BetaJob::start){

@@ -121,13 +121,13 @@ assert 'if(submittingRoot&&community_.betaMessage()=="COMM_COMMENT_PUBLISHED")' 
 assert "community_.sendBetaComment(communityStageDraft_,communityReplyRoot_);" in src
 print("Vita comment posting keeps rendered cards until the new page is ready")
 
-assert '"ux0:data/psvitaalive/psva-accounts-beta-v2.session"' in net
-assert "betaRestoring_=true;" in net and "readConsoleId" in net
+assert '"ux0:data/psvitaalive/psva-accounts-beta-v3.session"' in net
+assert "betaRestoring_=true;" in net and "decode(record,stored)" in net and "sceKernelGetOpenPsId" not in net
 assert "const bool wasLinked=community_.betaLinked()" in account_tick
 assert "community_.loadBetaSession()" in account_tick
 assert "betaActivityReceived_.valid" in net and "betaRestoring_=false" in net
 assert "COMM_ACCOUNT_COMMENTS_PUBLISHED" in account_draw and "COMM_ACCOUNT_APPS_RATED" in account_draw
-print("Vita keeps the beta-session candidate encrypted in the store data directory and checks it over authenticated HTTPS")
+print("Vita keeps the beta-session candidate in the store data directory and checks it over authenticated HTTPS")
 
 account_leave = src.split("void FullCatalogScreen::leaveCommunityAccount(){",1)[1].split("void FullCatalogScreen::composeCommunityComment",1)[0]
 assert "communityResumeComments_" in account_leave and "catalogView()[i].id==communityAppId_" in account_leave
@@ -139,7 +139,7 @@ assert account_action.index("if(communityAccountConfirmRecovery_||communityAccou
 assert "community_.clearBetaRecovery()" in account_leave and "COMM_RECOVERY_REPLACE_INFO" in account_draw
 print("Visible Vita compose and explicit one-time recovery-code confirmation are wired")
 
-assert 'if(!sealed)' in net and 'readBetaSession(betaSessionFile,check)' in net
+assert 'if(!encode(token,record))' in net and 'readBetaSession(betaSessionFile,check)' in net
 assert 'recordEquals(check,record)' in net or 'check!=record' in net
 assert 'sceIoSync("ux0:",0)' in net
 assert 'if(pressed&SCE_CTRL_RIGHT){communityCommentAction_=first;return;}' in src
@@ -161,3 +161,15 @@ assert "page.totalKnown?pageCount" in screen and "COMM_PAGE_NEXT" not in screen
 assert "communityRenderScroll_=animate" in screen and "if(communityTouchOnCards_&&communityTouch_)" in screen
 assert "const auto tray=lerpColorU(BG,SURFACE" in screen
 assert 'action(796,497,152,40,false,ctrl_circle_classic,"COMM_BACK","O")' in screen
+
+thread_entry = src.split("void FullCatalogScreen::activateCommunityComment(){", 1)[1].split("void FullCatalogScreen::openCommunityAccount", 1)[0]
+assert "if(!communityReplyRoot_.empty())return;" in thread_entry
+assert "if(!row.replies&&!(communityBetaMode_&&community_.betaLinked()))return;" in thread_entry
+assert "if(row.replies||(!replies&&communityBetaMode_&&community_.betaLinked()))" in src
+print("Vita users can open a writable thread before its first reply")
+
+save_session = net.split("bool saveBetaSession(", 1)[1].split("struct Buffer", 1)[0]
+assert save_session.index("sceIoSyncByFd(fd,0)") < save_session.index("sceIoClose(fd)")
+assert "if(fileSync<0)" in save_session and "if(volumeSync<0)" in save_session
+assert save_session.index("sceIoRename(betaSessionTemp,betaSessionFile)") < save_session.index("readBetaSession(betaSessionFile,check)")
+print("Vita session flushes the temporary file directly and verifies the final path")
