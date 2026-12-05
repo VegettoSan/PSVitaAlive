@@ -1,0 +1,50 @@
+{
+  "app_id": "scpcb-vita",
+  "identifier": "psvitaalive-scpcb-vita",
+  "source_url": "https://github.com/arielxflores/scpcb-Vita/releases/download/v1.0/scpcb-Vita.vpk",
+  "files": {
+    "scpcb-vita v1.0.vpk": {
+      "size": 859223,
+      "md5": "8d209086ae285dba780dac796fb3e8b6",
+      "sha256": "9abc0803627efe1ae7fe54daa09d58d137d681fec3ead8037c09b39649e1fc72"
+    },
+    "icon0.png": {
+      "size": 10558,
+      "md5": "ceb3668d23ef438025a6af7a4f1f14a9",
+      "sha256": "9ed61bfa63035ffb0ae851383e556c36918100b253ae63151088bc2078a2b016"
+    },
+    "shot_01.png": {
+      "size": 1267,
+      "md5": "a8a4876a3bc61034eea36ef8f5c52646",
+      "sha256": "ee69051d00092922d7d040a41be2a5d9612fb61b4cb22447f92eb0f352baedcc"
+    },
+    "SOURCES.txt": {
+      "size": 645,
+      "md5": "91a84edada935b09b7e1dbc2e1e2e61a",
+      "sha256": "5abcdc21991acf14717487e6d84814154bc5276d1d674a344611c20e524e5ba9"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/scpcb-vita/9ed61bfa63035ffb0ae851383e556c36918100b253ae63151088bc2078a2b016.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/scpcb-vita/ee69051d00092922d7d040a41be2a5d9612fb61b4cb22447f92eb0f352baedcc.png": "shot_01.png"
+  },
+  "attempted": [
+    "scpcb-vita v1.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-05T19:20:48+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "SCPV00001",
+    "name": "SCP: CB",
+    "search_title": "SCP  CB",
+    "version": "1.0",
+    "repo": "arielxflores/scpcb-Vita",
+    "tag": "v1.0",
+    "asset": "scpcb-Vita.vpk",
+    "url": "https://github.com/arielxflores/scpcb-Vita/releases/download/v1.0/scpcb-Vita.vpk",
+    "size": 859223,
+    "sha256": "9abc0803627efe1ae7fe54daa09d58d137d681fec3ead8037c09b39649e1fc72",
+    "creator": "arielxflores"
+  }
+}
