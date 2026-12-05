@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/scpcb-vita/ee69051d00092922d7d040a41be2a5d9612fb61b4cb22447f92eb0f352baedcc.png": "shot_01.png"
   },
   "attempted": [
-    "scpcb-vita v1.0.vpk"
+    "scpcb-vita v1.0.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-05T19:20:48+00:00",
