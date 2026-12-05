@@ -452,3 +452,5 @@ Se comprobó además que Register Options genera un desafío real contra `accoun
 ### Borrador y envío explícito (2026-12-05)
 - OK/START en el teclado solo abre una vista previa local con el texto completo y la marca «Sin enviar». Permite editar el mismo borrador, leerlo con controles o tacto y enviarlo con una acción aparte. Círculo abre confirmación con volver al borrador, descartar o enviar; la opción inicial no es destructiva.
 - Comentarios y respuestas comparten el flujo. El envío conserva las barreras de sesión, descarga y tarea en curso; no se cambia API, red ni cola. Los stickers siguen siendo una propuesta, no se incluyen. Pendiente validación física; no publicar release.
+
+- Build VitaSDK [47536894043](https://github.com/VegettoSan/PSVitaAlive/actions/runs/47536894043) del commit 631dc91ded7820fc32d981973d5e7c96c268a922 completado. Entregado el VPK combinado privado 02.22, TITLE_ID PSVAS1178, 10.712.549 bytes y SHA-256 8e280e00f02bf881abd6c895a872757c0c1374383120d51013bd93c9b21548e9. Incluye Círculo, scroll y borradores. Sin publicar release; pendiente la prueba del mantenedor.
