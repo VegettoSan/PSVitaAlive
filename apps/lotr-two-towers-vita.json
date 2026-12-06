@@ -12,11 +12,35 @@
     "action",
     "adventure"
   ],
-  "req": "- ⚠️ No game files are included. You need your own copy of the Xbox game (USA version). Please don't ask for ISOs.\n- 3. Copy the game files to the Vita\n- When you're done, this file must exist: ux0:data/twotowers/game_files/default.xbe.\n- Download PSVshell (https://github.com/Electry/PSVshell) and install it as its readme explains (a plugin in ur0:tai/ plus a line in config.txt).\n- A native PC port of The Lord of the Rings: The Two Towers (Xbox, USA, 2002), made by static recompilation. It needs your own copy of the game, either the disc image (ISO) or an extracted folder. No game data is included.\n- No game data is included. You need your own copy of the game (Xbox, USA disc image).\n- A PS Vita / PS TV with HENkaku/Ensō (any recent setup with VitaShell).\n- About 4–5 GB free on ux0: for the game files.\n- so that you have, for example, ux0:data/twotowers/game_files/default.xbe and",
-  "st": "Archive",
   "v": "0.4",
   "vd": "2026-12-01",
+  "req": "- No game files are included. You need your own copy of the Xbox game (USA version). Please don't ask for ISOs.\n- 3. Copy the game files to the Vita\n- When you're done, this file must exist: ux0:data/twotowers/game_files/default.xbe.\n- Download PSVshell (https://github.com/Electry/PSVshell) and install it as its readme explains (a plugin in ur0:tai/ plus a line in config.txt).\n- A native PC port of The Lord of the Rings: The Two Towers (Xbox, USA, 2002), made by static recompilation. It needs your own copy of the game, either the disc image (ISO) or an extracted folder. No game data is included.\n- No game data is included. You need your own copy of the game (Xbox, USA disc image).\n- A PS Vita / PS TV with HENkaku/Ensō (any recent setup with VitaShell).\n- About 4–5 GB free on ux0: for the game files.\n- so that you have, for example, ux0:data/twotowers/game_files/default.xbe and",
   "sz": 9852624,
+  "st": "Archive",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/psvitaalive-lotr-two-towers-vita/lotr-two-towers-vita%20v0.4.vpk",
+      "sz": 9852624,
+      "rec": true
+    },
+    {
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/psvitaalive-lotr-two-towers-vita/Game%20Files%20for%20PSVA.zip",
+      "sz": 5368709120,
+      "xp": "ux0:data/",
+      "ips": [
+        "twotowers"
+      ]
+    },
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/federicopellegrino994/lotr-two-towers-vita"
+    }
+  ],
   "ic": "https://archive.org/download/psvitaalive-lotr-two-towers-vita/icon0.png",
   "ss": [
     "https://archive.org/download/psvitaalive-lotr-two-towers-vita/shot_01.png"
@@ -24,18 +48,5 @@
   "sn": "Orbit",
   "si": "gh:1460036012",
   "su": "https://github.com/federicopellegrino994/lotr-two-towers-vita",
-  "rp": "https://github.com/federicopellegrino994/lotr-two-towers-vita/releases/tag/v0.3",
-  "l": [
-    {
-      "t": "Repository",
-      "n": "GitHub",
-      "u": "https://github.com/federicopellegrino994/lotr-two-towers-vita"
-    },
-    {
-      "t": "Download",
-      "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-lotr-two-towers-vita/lotr-two-towers-vita%20v0.4.vpk",
-      "rec": true
-    }
-  ]
+  "rp": "https://github.com/federicopellegrino994/lotr-two-towers-vita/releases/tag/v0.3"
 }
