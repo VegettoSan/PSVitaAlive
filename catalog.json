@@ -41,6 +41,152 @@
     ]
   },
   {
+    "id": "five-nights-at-freddy-s-1",
+    "tid": "FNAFSCN01",
+    "n": "Five Nights at Freddy's 1",
+    "d": "Unofficial native PS Vita port of Five Nights at Freddy's.",
+    "ld": "A native PS Vita port based on Android 2.0.7, featuring Nights 1–6, Custom Night, touch controls, remappable buttons, local saves, and subtitles.",
+    "aids": [
+      "nox"
+    ],
+    "cid": "ports",
+    "sids": [
+      "horror"
+    ],
+    "v": "1.0.9",
+    "vd": "2026-12-06",
+    "req": "Homebrew-enabled PS Vita. Game data prepared locally from a supported Android 2.0.7 copy using the PC Data Tool. The installation guide covers Windows, macOS, and Linux.",
+    "sz": 480601,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/noxgp/fnaf1_ps_vita/releases/download/v1.0.9/FNAF1-Vita-v1.0.9.vpk",
+        "sz": 480601,
+        "rec": true
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub repository",
+        "u": "https://github.com/noxgp/fnaf1_ps_vita"
+      },
+      {
+        "t": "Documentation",
+        "n": "Installation guide",
+        "u": "https://github.com/noxgp/fnaf1_ps_vita#installation"
+      },
+      {
+        "t": "Other",
+        "n": "Data Tool (PC)",
+        "u": "https://github.com/noxgp/fnaf1_ps_vita/releases/download/v1.0.8/FNAF1-Data-Tool-v1.0.8.zip",
+        "sz": 203199
+      },
+      {
+        "t": "Issues",
+        "n": "Report a bug",
+        "u": "https://github.com/noxgp/fnaf1_ps_vita/issues"
+      }
+    ],
+    "sn": "GitHub",
+    "su": "https://github.com/noxgp/fnaf1_ps_vita",
+    "rp": "https://github.com/noxgp/fnaf1_ps_vita/releases/tag/v1.0.8",
+    "cl": "Update 8 (Vita APP_VER 00.30). Faster office panning and revised panorama; full-resolution camera feeds are cached. Improved loading and transition timing, texture diagnostics, and Vita options.",
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/ports.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/ports.png"
+    ]
+  },
+  {
+    "id": "fnaf3-ps-vita",
+    "tid": "FNAF30003",
+    "n": "Five Nights at Freddy's 3",
+    "d": "Unofficial native PS Vita port of Five Nights at Freddy's 3 (Android 2.0.4).",
+    "ld": "An unofficial PS Vita port of **Five Nights at Freddy's 3** (Android version 2.0.4).",
+    "aids": [
+      "noxgp"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- This VPK contains no game files. You need your own copy of the FNaF 3 Android APK (version 2.0.4). If you already have ux0:data/fnaf3/game from v1.0.0, just install the new VPK over the old one.\n- Copy the folder fnaf3_data/game to ux0:data/fnaf3/, so you have ux0:data/fnaf3/game/game.ccn.\n- This repository contains no game files. You need your own legally obtained copy of the FNaF 3 Android APK.\n- You need a Vita with HENkaku/Ensō and VitaShell. You also need a PC with Python 3.8+.\n- Copy the data to the Vita. Copy the game folder to ux0:data/fnaf3/, so you end up with ux0:data/fnaf3/game/game.ccn.",
+    "st": "Archive",
+    "v": "1.0.2",
+    "vd": "2026-12-06",
+    "sz": 2449843,
+    "ic": "https://archive.org/download/psvitaalive-fnaf3-ps-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-fnaf3-ps-vita/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1464770260",
+    "su": "https://github.com/noxgp/fnaf3_ps_vita",
+    "rp": "https://github.com/noxgp/fnaf3_ps_vita/releases/tag/v1.0.1",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/noxgp/fnaf3_ps_vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/noxgp/fnaf3_ps_vita/releases/download/v1.0.2/FNaF3_Vita_v1.0.2.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "manhunt",
+    "tid": "MHRE00001",
+    "n": "Manhunt",
+    "d": "Builds of an unofficial, from-scratch reimplementation of the engine of Manhunt (2003) for macOS and the PS Vita.",
+    "ld": "Builds of an unofficial, from-scratch reimplementation of the engine of Manhunt (2003) for macOS and the PS Vita.",
+    "aids": [
+      "xesf"
+    ],
+    "cid": "ports",
+    "sids": [
+      "action",
+      "strategy",
+      "engine-port"
+    ],
+    "v": "0.11.0",
+    "vd": "2026-12-06",
+    "req": "- The first start compiles nothing if the shipped shaders match; otherwise it needs libshacccg.suprx in ur0:data/ (the same file other homebrew ports use).",
+    "sz": 1925774,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/xesf/manhunt-releases/releases/download/v0.11.0/manhunt-v0.11.0-vita.vpk",
+        "sz": 1925774,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/manhunt-1-2-ps-vita-port/Game%20Files%20for%20PSVA.zip",
+        "sz": 2040109466,
+        "xp": "ux0:data/",
+        "ips": [
+          "manhunt"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/xesf/manhunt-releases"
+      }
+    ],
+    "ic": "https://archive.org/download/manhunt-1-2-ps-vita-port/icon0.png",
+    "ss": [
+      "https://archive.org/download/manhunt-1-2-ps-vita-port/shot.png"
+    ]
+  },
+  {
     "id": "minigore2-vita",
     "tid": "MINZ00001",
     "n": "Minigore 2: Zombies",
@@ -150,6 +296,46 @@
     "rp": "https://github.com/elpepi21/NVForever/releases/tag/v0.4.0"
   },
   {
+    "id": "nfsse",
+    "tid": "NFSSE0001",
+    "n": "The Need for Speed: Special Edition",
+    "d": "Native ports of The Need for Speed: Special Edition for Windows (64-bit), macOS, PlayStation 3 and PlayStation Vita, made by static recompilation of the original game program.",
+    "ld": "program by static recompilation and run natively, with no emulator or compatibility layer: Enhanced 3D at the display's resolution, a widescreen race, a longer draw distance, controllers with analog steering, force feedback, and network races between all of them on a local network. The downloads contain no game data: you need your own copy of the game.",
+    "aids": [
+      "buyukcaglar"
+    ],
+    "cid": "ports",
+    "sids": [
+      "racing"
+    ],
+    "req": "- The downloads contain no game data. You need your own copy of the game\n- The downloads contain no game data: you need your own copy of the game.\n- right way on mirrored tracks, and damaged files of the game copy are named",
+    "st": "Archive",
+    "v": "1.6.4",
+    "vd": "2026-12-06",
+    "sz": 3934768,
+    "ic": "https://archive.org/download/psvitaalive-nfsse/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-nfsse/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1406368112",
+    "su": "https://github.com/Buyukcaglar/NFSSE",
+    "rp": "https://github.com/Buyukcaglar/NFSSE/releases/tag/v1.5.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Buyukcaglar/NFSSE"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Buyukcaglar/NFSSE/releases/download/v1.6.4/NFSSE-v1.6.4-PSVita-nodata.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "towers-rebuilt-vita",
     "tid": "LOTR00002",
     "n": "The Towers Rebuilt",
@@ -245,9 +431,9 @@
     ],
     "req": "- no data",
     "st": "Archive",
-    "v": "2.0.0",
+    "v": "2.1.0",
     "vd": "2026-12-06",
-    "sz": 7616501,
+    "sz": 7620389,
     "ic": "https://archive.org/download/psvitaalive-vitatube/icon0.png",
     "ss": [
       "https://archive.org/download/psvitaalive-vitatube/shot_01.png"
@@ -265,7 +451,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-vitatube/vitatube%20v2.0.0.vpk",
+        "u": "https://github.com/DIGP1/VitaTube/releases/download/v2.1.0/VitaTube.vpk",
         "rec": true
       }
     ]
@@ -568,55 +754,6 @@
     ]
   },
   {
-    "id": "manhunt",
-    "tid": "MHRE00001",
-    "n": "Manhunt",
-    "d": "Builds of an unofficial, from-scratch reimplementation of the engine of Manhunt (2003) for macOS and the PS Vita.",
-    "ld": "Builds of an unofficial, from-scratch reimplementation of the engine of Manhunt (2003) for macOS and the PS Vita.",
-    "aids": [
-      "xesf"
-    ],
-    "cid": "ports",
-    "sids": [
-      "action",
-      "strategy",
-      "engine-port"
-    ],
-    "v": "0.10.13",
-    "vd": "2026-12-05",
-    "req": "- The first start compiles nothing if the shipped shaders match; otherwise it needs libshacccg.suprx in ur0:data/ (the same file other homebrew ports use).",
-    "sz": 1899700,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/manhunt-1-2-ps-vita-port/manhunt%20v0.10.13.vpk",
-        "sz": 1899700,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/manhunt-1-2-ps-vita-port/Game%20Files%20for%20PSVA.zip",
-        "sz": 2040109466,
-        "xp": "ux0:data/",
-        "ips": [
-          "manhunt"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/xesf/manhunt-releases"
-      }
-    ],
-    "ic": "https://archive.org/download/manhunt-1-2-ps-vita-port/icon0.png",
-    "ss": [
-      "https://archive.org/download/manhunt-1-2-ps-vita-port/shot.png"
-    ]
-  },
-  {
     "id": "mixtape",
     "tid": "HUMM00001",
     "n": "Mixtape",
@@ -714,46 +851,6 @@
     "ic": "https://archive.org/download/NFSUG2_VITA/icon0.png",
     "ss": [
       "https://archive.org/download/NFSUG2_VITA/shot0.png"
-    ]
-  },
-  {
-    "id": "nfsse",
-    "tid": "NFSSE0001",
-    "n": "The Need for Speed: Special Edition",
-    "d": "Native ports of The Need for Speed: Special Edition for Windows (64-bit), macOS, PlayStation 3 and PlayStation Vita, made by static recompilation of the original game program.",
-    "ld": "program by static recompilation and run natively, with no emulator or compatibility layer: Enhanced 3D at the display's resolution, a widescreen race, a longer draw distance, controllers with analog steering, force feedback, and network races between all of them on a local network. The downloads contain no game data: you need your own copy of the game.",
-    "aids": [
-      "buyukcaglar"
-    ],
-    "cid": "ports",
-    "sids": [
-      "racing"
-    ],
-    "req": "- The downloads contain no game data. You need your own copy of the game\n- The downloads contain no game data: you need your own copy of the game.\n- right way on mirrored tracks, and damaged files of the game copy are named",
-    "st": "Archive",
-    "v": "1.6.3",
-    "vd": "2026-12-05",
-    "sz": 3932478,
-    "ic": "https://archive.org/download/psvitaalive-nfsse/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-nfsse/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1406368112",
-    "su": "https://github.com/Buyukcaglar/NFSSE",
-    "rp": "https://github.com/Buyukcaglar/NFSSE/releases/tag/v1.5.0",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/Buyukcaglar/NFSSE"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-nfsse/nfsse%20v1.6.3.vpk",
-        "rec": true
-      }
     ]
   },
   {
@@ -2009,46 +2106,6 @@
     ]
   },
   {
-    "id": "fnaf3-ps-vita",
-    "tid": "FNAF30003",
-    "n": "Five Nights at Freddy's 3",
-    "d": "Unofficial native PS Vita port of Five Nights at Freddy's 3 (Android 2.0.4).",
-    "ld": "An unofficial PS Vita port of **Five Nights at Freddy's 3** (Android version 2.0.4).",
-    "aids": [
-      "noxgp"
-    ],
-    "cid": "ports",
-    "sids": [
-      "other"
-    ],
-    "req": "- This VPK contains no game files. You need your own copy of the FNaF 3 Android APK (version 2.0.4). If you already have ux0:data/fnaf3/game from v1.0.0, just install the new VPK over the old one.\n- Copy the folder fnaf3_data/game to ux0:data/fnaf3/, so you have ux0:data/fnaf3/game/game.ccn.\n- This repository contains no game files. You need your own legally obtained copy of the FNaF 3 Android APK.\n- You need a Vita with HENkaku/Ensō and VitaShell. You also need a PC with Python 3.8+.\n- Copy the data to the Vita. Copy the game folder to ux0:data/fnaf3/, so you end up with ux0:data/fnaf3/game/game.ccn.",
-    "st": "Archive",
-    "v": "1.0.1",
-    "vd": "2026-12-02",
-    "sz": 2449601,
-    "ic": "https://archive.org/download/psvitaalive-fnaf3-ps-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-fnaf3-ps-vita/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1464770260",
-    "su": "https://github.com/noxgp/fnaf3_ps_vita",
-    "rp": "https://github.com/noxgp/fnaf3_ps_vita/releases/tag/v1.0.1",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/noxgp/fnaf3_ps_vita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-fnaf3-ps-vita/fnaf3-ps-vita%20v1.0.1.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
     "id": "kingdom-hearts-358-2-days",
     "tid": "KHDD00358",
     "n": "Kingdom Hearts 358/2 Days",
@@ -3093,63 +3150,6 @@
     "su": "https://github.com/GalvarinoDev/daggerfall-unity-vita/",
     "rp": "https://github.com/GalvarinoDev/daggerfall-unity-vita/releases/tag/v0.4.2",
     "dl": 0
-  },
-  {
-    "id": "five-nights-at-freddy-s-1",
-    "tid": "FNAFSCN01",
-    "n": "Five Nights at Freddy's 1",
-    "d": "Unofficial native PS Vita port of Five Nights at Freddy's.",
-    "ld": "A native PS Vita port based on Android 2.0.7, featuring Nights 1–6, Custom Night, touch controls, remappable buttons, local saves, and subtitles.",
-    "aids": [
-      "nox"
-    ],
-    "cid": "ports",
-    "sids": [
-      "horror"
-    ],
-    "v": "1.0.8",
-    "vd": "2026-11-30",
-    "req": "Homebrew-enabled PS Vita. Game data prepared locally from a supported Android 2.0.7 copy using the PC Data Tool. The installation guide covers Windows, macOS, and Linux.",
-    "sz": 479776,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://github.com/noxgp/fnaf1_ps_vita/releases/download/v1.0.8/FNAF1-Vita-v1.0.8.vpk",
-        "sz": 479776,
-        "rec": true
-      },
-      {
-        "t": "Repository",
-        "n": "GitHub repository",
-        "u": "https://github.com/noxgp/fnaf1_ps_vita"
-      },
-      {
-        "t": "Documentation",
-        "n": "Installation guide",
-        "u": "https://github.com/noxgp/fnaf1_ps_vita#installation"
-      },
-      {
-        "t": "Other",
-        "n": "Data Tool (PC)",
-        "u": "https://github.com/noxgp/fnaf1_ps_vita/releases/download/v1.0.8/FNAF1-Data-Tool-v1.0.8.zip",
-        "sz": 203199
-      },
-      {
-        "t": "Issues",
-        "n": "Report a bug",
-        "u": "https://github.com/noxgp/fnaf1_ps_vita/issues"
-      }
-    ],
-    "sn": "GitHub",
-    "su": "https://github.com/noxgp/fnaf1_ps_vita",
-    "rp": "https://github.com/noxgp/fnaf1_ps_vita/releases/tag/v1.0.8",
-    "cl": "Update 8 (Vita APP_VER 00.30). Faster office panning and revised panorama; full-resolution camera feeds are cached. Improved loading and transition timing, texture diagnostics, and Vita options.",
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/ports.png",
-    "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/ports.png"
-    ]
   },
   {
     "id": "guitar-rock-tour-2-ios-vita",
