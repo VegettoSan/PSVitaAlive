@@ -1,0 +1,44 @@
+{
+  "app_id": "nfs3vita",
+  "identifier": "psvitaalive-nfs3vita",
+  "source_url": "https://github.com/NDRWhun/NFS3VITA/releases/download/release-1.0/NFS3VITA-1.0.vpk",
+  "files": {
+    "nfs3vita release-1.0--4929bd40c39ac974cba2ec9f.vpk": {
+      "size": 4710326,
+      "md5": "d68ac5436961aad292fce1aa579e4485",
+      "sha256": "9436203f4afcdebbc6d3e5dd86e7eb764825d3d1e3aba205eb451ad8e6b93ee3"
+    },
+    "icon0.png": {
+      "size": 12445,
+      "md5": "0a92e74856d05db8ca9c20acc0f92462",
+      "sha256": "870f88378ecbc06b3306df0f5c73a8e8e23b5d810c220aef44d6ecb6c81cf5eb"
+    },
+    "SOURCES.txt": {
+      "size": 472,
+      "md5": "4f7454fee12f13f29adffef76931730b",
+      "sha256": "99309a803f67bd10edcf88f7bce79f44a03fecb0070f852b2b5db368a4100251"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nfs3vita/870f88378ecbc06b3306df0f5c73a8e8e23b5d810c220aef44d6ecb6c81cf5eb.png": "icon0.png"
+  },
+  "attempted": [
+    "nfs3vita release-1.0--4929bd40c39ac974cba2ec9f.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-06T18:05:45+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "NFS3VITA1",
+    "name": "NFS3VITA",
+    "search_title": "NFS3VITA",
+    "version": "release-1.0",
+    "repo": "NDRWhun/NFS3VITA",
+    "tag": "release-1.0",
+    "asset": "NFS3VITA-1.0.vpk",
+    "url": "https://github.com/NDRWhun/NFS3VITA/releases/download/release-1.0/NFS3VITA-1.0.vpk",
+    "size": 4710326,
+    "sha256": "9436203f4afcdebbc6d3e5dd86e7eb764825d3d1e3aba205eb451ad8e6b93ee3",
+    "creator": "NDRW"
+  }
+}
