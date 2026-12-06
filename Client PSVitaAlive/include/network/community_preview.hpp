@@ -32,6 +32,7 @@ public:
  static std::string accountPortalUrl();
  bool betaLinked()const{return !betaSession_.empty()&&!betaRestoring_;}
  bool betaRestoring()const{return betaRestoring_;}
+ uint64_t betaSessionRevision()const{return betaSessionRevision_;}
  bool betaSessionPersisted()const{return betaSessionPersisted_;}
  const beta_profile::Activity& betaActivity()const{return betaActivity_;}
  void loadBetaSession();
@@ -71,7 +72,10 @@ public:
  bool takeBetaCommentCheck(std::string_view app,std::string_view parent);
  bool takeBetaPosted(){bool result=betaPosted_;betaPosted_=false;return result;}
  void clearComments();
- void restoreComments(CommunityPage page){ clearComments(); commentPage_=std::move(page); }
+ void restoreComments(CommunityPage page){
+  clearComments();commentPage_=std::move(page);
+  if(commentPage_.valid)commentStatus_="COMM_PAGE_LIVE";
+ }
  bool takeReplyPosted(){const bool posted=betaReplyPosted_;betaReplyPosted_=false;return posted;}
  bool commentCountConfirmed()const{return betaCommentCountConfirmed_;}
  bool hasCatalogSummary()const{return rankingSummary_;}
@@ -105,7 +109,7 @@ private:
  ::psva::beta::Transport betaTransport_;
  BetaJob betaJob_=BetaJob::none;
  beta_profile::Link betaLink_{},betaLinkReceived_{};
- uint64_t betaUntil_=0,betaPollAt_=0,betaSessionUntil_=0;
+ uint64_t betaUntil_=0,betaPollAt_=0,betaSessionUntil_=0,betaSessionRevision_=0;
  bool betaRestoreRead_=false,betaRestoring_=false,betaSessionPersisted_=false;
  bool betaRecoveryVisible_=false,betaRecoveryReceivedValid_=false;
  beta_profile::RecoveryPack betaRecoveryCodes_{},betaRecoveryReceived_{};

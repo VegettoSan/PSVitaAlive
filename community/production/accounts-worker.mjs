@@ -51,6 +51,11 @@ async function mutationReceipt(db,user,app,result,comment){
   return json({...await result.clone().json(),...extra},result.status);
  }catch{return result;}
 }
+const RANKING_TTL=180,RANKING_LEASE_MS=2000;
+const rankingHeaders=seconds=>({...headers,"Cache-Control":"public, max-age="+seconds,
+ "Content-Type":"text/plain; charset=utf-8"});
+const rankingDelay=ms=>new Promise(resolve=>setTimeout(resolve,ms));
+
 function readable(request,response){
  if(request.headers.get("Origin")!==STORE)return response;
  // No Access-Control-Allow-Credentials: store-origin reads are anonymous.
@@ -60,6 +65,7 @@ function readable(request,response){
  return new Response(response.body,{status:response.status,headers:h});
 }
 export function buildAccounts({passkeyLibrary,validateSticker=buildStickerValidator(),rankingCache=globalThis.caches?.default}={}){
+ const rankingStates=new WeakMap();
  const passkeys=buildPasskeys({sql,query,batch,random,digest,cookie,secureCookie,input,budget,limitResponse,json,
   notFound,unauthorized,identity:identify},passkeyLibrary,{production:true,prefix:PREFIX+"passkeys/",challengeCookie,sessionCookie:COOKIE});
  return {async fetch(request,env,ctx){
@@ -102,22 +108,44 @@ export function buildAccounts({passkeyLibrary,validateSticker=buildStickerValida
     // Share only the two public, credential-free aggregate bodies. Rebuild
     // CORS for the actual caller, not the caller that populated this cache.
     const version=url.search?2:1;
-    const key=rankingCache?new Request(ORIGIN+PREFIX+"__catalog-cache-r3/v"+version):null;
+    const key=rankingCache?new Request(ORIGIN+PREFIX+"__catalog-cache-r4/v"+version):null;
     if(key){
      try {
       const hit=await rankingCache.match(key);
       if(hit?.ok)return readable(request,hit);
      }catch{} // Cache outages fall back to the existing database route.
     }
-    const response=new Response(await catalogRankings(db,query,version),{headers:{
-     ...headers,"Cache-Control":"public, max-age=60","Content-Type":"text/plain; charset=utf-8"
-    }});
+    let state,lease;
     if(key){
-     const cachedCopy=response.clone();
-     const cacheWrite=Promise.resolve().then(()=>rankingCache.put(key,cachedCopy)).catch(()=>{});
-     if(ctx?.waitUntil)ctx.waitUntil(cacheWrite);else await cacheWrite;
+     let versions=rankingStates.get(db);
+     if(!versions)rankingStates.set(db,versions=[]);
+     state=versions[version]??={body:null,expires:0,until:0,token:null};
+     // Share plain aggregates only, never a Promise or Response from a
+     // different request. A stalled leader must not block other invocations.
+     for(const delay of [20,40,80,120,200,320,0]){
+      const now=Date.now();
+      if(state.expires>now)return readable(request,new Response(state.body,{
+       headers:rankingHeaders(Math.ceil((state.expires-now)/1000))
+      }));
+      if(state.until<=now){
+       lease=Symbol();state.token=lease;state.until=now+RANKING_LEASE_MS;break;
+      }
+      if(delay)await rankingDelay(delay);
+     }
     }
-    return readable(request,response);
+    try {
+     const body=await catalogRankings(db,query,version);
+     const response=new Response(body,{headers:rankingHeaders(RANKING_TTL)});
+     if(state&&lease&&state.token===lease){
+      state.body=body;state.expires=Date.now()+RANKING_TTL*1000;
+      const cachedCopy=response.clone();
+      const cacheWrite=Promise.resolve().then(()=>rankingCache.put(key,cachedCopy)).catch(()=>{});
+      if(ctx?.waitUntil)ctx.waitUntil(cacheWrite);else await cacheWrite;
+     }
+     return readable(request,response);
+    }finally{
+     if(state&&lease&&state.token===lease){state.token=null;state.until=0;}
+    }
    }
    if(suffix.startsWith("passkeys/"))return await passkeys(request,env,db,ORIGIN);
    if(suffix==="device/start"&&method==="POST")return await deviceStart(request,db,SITE);

@@ -251,7 +251,7 @@ void CommunityPreview::tick(const std::string& id,bool allowed,bool loadPublicSt
  if(betaLinked()&&now>=betaSessionUntil_&&thread_<0){
   diagnostics::log("[Community Account] session cleared: device expiry");
   removeBetaSession();betaSessionPersisted_=false;betaActivity_={};
-  beta_profile::clear(betaSession_);betaStats_={};betaDownloadConfirmed_.reset();betaRatingRefresh_=false;betaDetailStatsAttempted_=false;betaMessage_="COMM_BETA_SIGNED_OUT";
+  ++betaSessionRevision_;beta_profile::clear(betaSession_);betaStats_={};betaDownloadConfirmed_.reset();betaRatingRefresh_=false;betaDetailStatsAttempted_=false;betaMessage_="COMM_BETA_SIGNED_OUT";
  }
  if(thread_>=0&&done_.load(std::memory_order_acquire)){
   sceKernelWaitThreadEnd(thread_,nullptr,nullptr);sceKernelDeleteThread(thread_);thread_=-1;
@@ -435,7 +435,7 @@ void CommunityPreview::loadBetaSession(){
  std::string stored;
  const bool valid=decode(record,stored);
  if(valid){
-  betaSession_.swap(stored);betaSessionPersisted_=true;betaRestoring_=true;
+  ++betaSessionRevision_;betaSession_.swap(stored);betaSessionPersisted_=true;betaRestoring_=true;
  }else{
   diagnostics::log("[Community Account] invalid session file format");
   removeBetaSession();
@@ -641,6 +641,8 @@ void CommunityPreview::finishBeta(uint64_t now,bool good){
   if(accepted){
    betaDownloadConfirmed_=betaDownloadReply_;
    betaDownloadConfirmedApp_=active_;
+   if(betaStatsId_==active_&&betaStats_.valid)
+    betaStats_.downloads=std::max(betaStats_.downloads,*betaDownloadReply_);
    if(candidate){
     catalogFacts_.confirmedDownload(active_,*betaDownloadReply_,now);
     // The server acknowledged the new total; no second catalog request.
@@ -660,7 +662,7 @@ void CommunityPreview::finishBeta(uint64_t now,bool good){
   if(http_==401){
    if(!betaSession_.empty())diagnostics::log("[Community Account] session cleared: server rejected session");
    removeBetaSession();clearBetaRecovery();betaRestoring_=false;betaSessionPersisted_=false;betaActivity_={};
-   beta_profile::clear(betaSession_);resetBetaLink();betaStats_={};betaDownloadConfirmed_.reset();betaRatingRefresh_=false;betaDetailStatsAttempted_=false;betaMessage_="COMM_BETA_SIGNED_OUT";
+   ++betaSessionRevision_;beta_profile::clear(betaSession_);resetBetaLink();betaStats_={};betaDownloadConfirmed_.reset();betaRatingRefresh_=false;betaDetailStatsAttempted_=false;betaMessage_="COMM_BETA_SIGNED_OUT";
   }else if(betaJob_==BetaJob::start){
    if(!betaLinkReceived_.secret.empty()){
     betaLink_=std::move(betaLinkReceived_);
@@ -670,7 +672,7 @@ void CommunityPreview::finishBeta(uint64_t now,bool good){
    }else betaMessage_="COMM_BETA_ERROR";
   }else if(betaJob_==BetaJob::exchange){
    if(!betaSessionReceived_.empty()){
-    betaSession_.swap(betaSessionReceived_);betaSessionUntil_=now+uint64_t(betaSecondsReceived_)*1000000ULL;
+    ++betaSessionRevision_;betaSession_.swap(betaSessionReceived_);betaSessionUntil_=now+uint64_t(betaSecondsReceived_)*1000000ULL;
     betaRestoreRead_=true;betaSessionPersisted_=saveBetaSession(betaSession_);
     resetBetaLink();betaMessage_="COMM_BETA_LINKED";betaPosted_=true;
    }else if(http_==409){resetBetaLink();betaMessage_="COMM_BETA_EXPIRED";}
@@ -692,7 +694,7 @@ void CommunityPreview::finishBeta(uint64_t now,bool good){
   }else if(betaJob_==BetaJob::signout){
    if(code_==CURLE_OK&&http_==200){
     removeBetaSession();betaSessionPersisted_=false;betaActivity_={};
-    beta_profile::clear(betaSession_);resetBetaLink();betaStats_={};betaDownloadConfirmed_.reset();betaRatingRefresh_=false;betaDetailStatsAttempted_=false;betaMessage_="COMM_BETA_SIGNED_OUT";
+    ++betaSessionRevision_;beta_profile::clear(betaSession_);resetBetaLink();betaStats_={};betaDownloadConfirmed_.reset();betaRatingRefresh_=false;betaDetailStatsAttempted_=false;betaMessage_="COMM_BETA_SIGNED_OUT";
    }else betaMessage_="COMM_ACCOUNT_SIGN_OUT_ERROR";
   }else if(betaJob_==BetaJob::comments||betaJob_==BetaJob::replies){
    const bool loaded=receivedPage_.valid&&http_==200&&code_==CURLE_OK;

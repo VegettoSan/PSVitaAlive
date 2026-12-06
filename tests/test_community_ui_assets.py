@@ -277,8 +277,21 @@ assert "row->second={score,received_.votes,std::max(row->second.downloads,receiv
 assert "if(queueProtected_&&communityVisible_&&!canReadQueue&&!community_.comments().valid)" in queue_poll
 assert "else if(communityRatings_&&!communityStageStatsRequested_)" in queue_poll
 assert 'submittingComment&&community_.betaMessage()=="COMM_COMMENT_PUBLISHED"' in queue_poll
-assert "communityCachedAppId_==communityAppId_" in src
-assert "communityCachedBeta_==communityPageAuthenticated_" in src and "(!communityCachedBeta_||community_.betaLinked())" in src
+root_reuse = src.split("bool FullCatalogScreen::canReuseCommunityRoot()const{",1)[1].split("void FullCatalogScreen::invalidateCommunityRoot()",1)[0]
+assert "communityCachedPage_.valid" in root_reuse and "communityCachedAppId_==communityAppId_" in root_reuse
+assert "communityCachedBeta_==communityPageAuthenticated_" in root_reuse
+assert "community_.betaLinked()" in root_reuse and "communityCachedSessionRevision_==community_.betaSessionRevision()" in root_reuse
+assert "community_.restoreComments(communityCachedPage_);" in queue_open
+assert "communityPageRequested_=communityCachedThisPage_=true;" in queue_open
+assert "communityStageStatsRequested_=communityPageAuthenticated_&&community_.betaStatsFor(key).valid;" in queue_open
+refresh = src.split("void FullCatalogScreen::refreshCommunityView(){",1)[1].split("void FullCatalogScreen::stepCommunityPage",1)[0]
+assert "invalidateCommunityRoot();" in refresh and "communityStageStatsRequested_=false" in refresh
+write = src.split("if(community_.sendBetaComment(communityCommentDraft_",1)[1].split("communityDraftPreview_",1)[0]
+assert "invalidateCommunityRoot();" in write
+assert "communityCachedSessionRevision_!=community_.betaSessionRevision()" in queue_poll
+assert 'community_.commentStatus()=="COMM_PAGE_LIVE"' in queue_poll
+assert "if(betaStatsId_==active_&&betaStats_.valid)" in net
+assert "betaStats_.downloads=std::max(betaStats_.downloads,*betaDownloadReply_)" in net
 assert "return; // No account actions, composition, writes or pagination during download." in src
 assert 'queueStatus_.state==I::Downloading&&queueStatus_.stage=="Downloading"' in src
 assert "queuePauseTransition_&&!queueGlobalPaused_" in src

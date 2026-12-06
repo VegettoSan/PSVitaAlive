@@ -661,6 +661,7 @@ private:
     ::psvitaalive::CommunityPreview community_;
     ::psvitaalive::CommunityPage communityCachedPage_;
     std::string communityCachedAppId_;
+    uint64_t communityCachedSessionRevision_=0;
     bool communityCachedBeta_=false,communityCachedThisPage_=false;
     uint32_t communityHeldDirections_=0;
     uint64_t communityRepeatAtUs_=0;
@@ -725,6 +726,8 @@ private:
     float communityStickerTarget_=0,communityStickerOffset_=0;
     bool communityStickerPicker_=false,communityStickerReadRefresh_=false;
     void resetCommunityComments();
+    bool canReuseCommunityRoot()const;
+    void invalidateCommunityRoot();
     void reloadCommunityPage(const std::string& cursor,std::optional<uint32_t> total={});
     void selectCommunityTab(bool ratings);
     void refreshCommunityView();

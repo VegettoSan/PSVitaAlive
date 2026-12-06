@@ -10919,6 +10919,8 @@ void FullCatalogScreen::activateCommunityDraftAction(int choice){
     }
     // The only write from the draft flow is an explicit Send action.
     if(community_.sendBetaComment(communityCommentDraft_,communityReplyRoot_,communityDraftSticker_)){
+        // Also invalidate if the POST result is uncertain or the panel is closed in flight.
+        invalidateCommunityRoot();
         communityDraftPreview_=communityDraftConfirmExit_=false;
         communityDraftLines_.clear();
         chromeConfirmAwaitRelease_=true;
@@ -11123,6 +11125,19 @@ void FullCatalogScreen::tickCommunityStickers(){
 #endif
 }
 
+bool FullCatalogScreen::canReuseCommunityRoot()const{
+    return communityCachedPage_.valid&&!communityAppId_.empty()&&
+        communityCachedAppId_==communityAppId_&&communityCachedBeta_==communityPageAuthenticated_&&
+        (!communityCachedBeta_||(community_.betaLinked()&&
+            communityCachedSessionRevision_==community_.betaSessionRevision()));
+}
+void FullCatalogScreen::invalidateCommunityRoot(){
+    if(communityCachedAppId_==communityAppId_){
+        communityCachedPage_={};communityCachedAppId_.clear();communityCachedBeta_=false;
+        communityCachedSessionRevision_=0;
+    }
+    communityCachedThisPage_=false;
+}
 void FullCatalogScreen::resetCommunityComments(){
     communityEntrances_.clear();
     clearCommunityDraft();
@@ -11155,6 +11170,8 @@ void FullCatalogScreen::selectCommunityTab(bool ratings){
 
 void FullCatalogScreen::refreshCommunityView(){
     if(queueVisible_||installProgressActive_||community_.busy())return;
+    if(!communityRatings_&&(!queueProtected_||canReadCommentsDuringDownload()))
+        invalidateCommunityRoot();
     if(queueProtected_){
         if(!communityRatings_&&canReadCommentsDuringDownload()){
             communityPageTotal_.reset();communityPageRequested_=false;
@@ -11187,8 +11204,7 @@ void FullCatalogScreen::activateCommunityFooter(int action){
 const ::psvitaalive::CommunityPage& FullCatalogScreen::communityDisplayPage()const{
     const auto& live=community_.comments();
     if(queueProtected_&&!live.valid&&communityReplyRoot_.empty()&&communityCursor_.empty()&&
-       communityCachedAppId_==communityAppId_&&communityCachedBeta_==communityPageAuthenticated_&&
-       (!communityCachedBeta_||community_.betaLinked()))
+       canReuseCommunityRoot())
         return communityCachedPage_;
     return live;
 }
@@ -11363,6 +11379,13 @@ void FullCatalogScreen::openCommunity(bool ratings){
     communityName_=catalogView()[i].name;communityAppId_=key;
     communityBetaMode_=::psvitaalive::CommunityPreview::accountBetaAvailable();
     communityPageAuthenticated_=communityBetaMode_&&community_.betaLinked();
+    if(canReuseCommunityRoot()){
+        community_.restoreComments(communityCachedPage_);
+        communityPageRequested_=communityCachedThisPage_=true;
+    }
+    // The authenticated stats slot is keyed by title and cleared on sign-out.
+    // Explicit Triangle refresh still clears the request flag in refreshCommunityView().
+    communityStageStatsRequested_=communityPageAuthenticated_&&community_.betaStatsFor(key).valid;
     if(communityBetaMode_&&ratings)communityFocus_=1;
     // The first rendered card owns focus; composing stays usable as a
     // temporary default while the initial page is loading or empty.
@@ -11501,8 +11524,10 @@ void FullCatalogScreen::tickCommunity(){
         // Arm only a suspended initial read, not a page already on screen.
         communityPageRequested_=false;
     }
-    if(communityCachedBeta_&&!community_.betaLinked()){
+    if(communityCachedBeta_&&(!community_.betaLinked()||
+        communityCachedSessionRevision_!=community_.betaSessionRevision())){
         communityCachedPage_={};communityCachedAppId_.clear();communityCachedBeta_=false;
+        communityCachedSessionRevision_=0;
     }
     if(canReadQueue&&!communityRatings_){
         // A release Accounts GET is anonymous, bounded to four comments and
@@ -11562,10 +11587,13 @@ void FullCatalogScreen::tickCommunity(){
             communityReplyRoot_.clear();communityRootAuthor_.clear();communityRootSnippet_.clear();
         }
     }
-    if(!communityCachedThisPage_&&!communityRatings_&&communityReplyRoot_.empty()&&communityCursor_.empty()&&
-       community_.id()==communityAppId_&&community_.comments().valid){
+    if(!communityCachedThisPage_&&communityPageRequested_&&!community_.busy()&&
+       !communityRatings_&&communityReplyRoot_.empty()&&communityCursor_.empty()&&
+       community_.id()==communityAppId_&&community_.comments().valid&&
+       community_.commentStatus()=="COMM_PAGE_LIVE"){
         communityCachedPage_=community_.comments();
         communityCachedAppId_=communityAppId_;communityCachedBeta_=authenticated;
+        communityCachedSessionRevision_=community_.betaSessionRevision();
         communityCachedThisPage_=true;
     }
     if(community_.busy())return;

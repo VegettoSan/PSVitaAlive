@@ -8,7 +8,7 @@ import {script} from "../production/accounts-panel.mjs";
 
 const pepper="c".repeat(64),file=path=>readFileSync(new URL(path,import.meta.url),"utf8");
 const cfg=JSON.parse(file("../production/wrangler.accounts.json.example"));
-function fixture(rankingCache){
+function fixture(rankingCache,beforeRanking){
  const sqlite=new DatabaseSync(":memory:");
  sqlite.exec("PRAGMA foreign_keys=ON");
  for(const f of ["../migrations/0001_initial.sql","../migrations/0002_comment_replies.sql","../production/accounts-schema.sql"])sqlite.exec(file(f));
@@ -18,6 +18,7 @@ function fixture(rankingCache){
  let readCount=0,failFacts=false;
  const db={prepare(text){return {bind(...args){return {async all(){
   readCount++;
+  if(beforeRanking&&text.includes("WITH vote AS"))await beforeRanking();
   if(failFacts&&text.includes('SELECT a.id,s.downloads_completed'))throw Error('Receipt facts unavailable');
   return {success:true,results:sqlite.prepare(text).all(...args)};
  }}}}},async batch(items){
@@ -329,7 +330,7 @@ test("version 2 summary covers all catalog kinds and comment-only entries withou
   assert.equal(await (await t.call("catalog-rankings","GET")).text(),"PSVA-RANKINGS-1\nfirst-app\t0\t0\t2\n");
   const summary=await t.call(v2,"GET",undefined,{Origin:"https://vegettosan.github.io"});
   assert.equal(summary.headers.get("Access-Control-Allow-Origin"),"https://vegettosan.github.io");
-  assert.equal(summary.headers.get("Cache-Control"),"public, max-age=60");
+  assert.equal(summary.headers.get("Cache-Control"),"public, max-age=180");
   assert.equal(await summary.text(),
    "PSVA-RANKINGS-2\nfirst-app\t0\t0\t2\t0\nps1.first-app\t450\t1\t0\t0\npsp.first-app\t0\t0\t0\t1\n");
  }finally{t.sqlite.close();}
@@ -472,5 +473,56 @@ test("snapshot cache errors do not break either supported version",async()=>{
  for(const [suffix,expected] of [["","PSVA-RANKINGS-1"],["?v=2","PSVA-RANKINGS-2"]]){
   const v=await t.req(PREFIX+"catalog-rankings"+suffix);
   assert.equal(v.status,200);assert.equal((await v.text()).split("\n")[0],expected);
+ }
+});
+
+test("same-isolate misses coalesce only public bodies of the same ranking version",async()=>{
+ const t=fixture({async match(){return undefined;},async put(){}},
+  ()=>new Promise(resolve=>setTimeout(resolve,35)));
+ try{
+  const route=PREFIX+"catalog-rankings",before=t.readCount(),store="https://vegettosan.github.io";
+  const [first,second,other]=await Promise.all([t.req(route),t.req(route,{headers:{Origin:store}}),t.req(route+"?v=2")]);
+  assert.equal(await first.text(),"PSVA-RANKINGS-1\n");
+  assert.equal(await second.text(),"PSVA-RANKINGS-1\n");
+  assert.equal(await other.text(),"PSVA-RANKINGS-2\n");
+  assert.equal(first.headers.get("Access-Control-Allow-Origin"),null);
+  assert.equal(second.headers.get("Access-Control-Allow-Origin"),store);
+  assert.equal(t.readCount()-before,5); // 3 scope checks and just 2 aggregates.
+ }finally{t.sqlite.close();}
+});
+
+test("failed coalesced lookup releases the lease for another reader",async()=>{
+ let tries=0;
+ const t=fixture({async match(){return undefined;},async put(){}},async()=>{
+  if(++tries===1){await new Promise(resolve=>setTimeout(resolve,25));throw Error("temporary D1 error");}
+ });
+ try{
+  const route=PREFIX+"catalog-rankings";
+  const [first,second]=await Promise.all([t.req(route),t.req(route)]);
+  assert.deepEqual([first.status,second.status],[503,200]);
+  assert.equal(await second.text(),"PSVA-RANKINGS-1\n");
+  assert.equal(tries,2);
+ }finally{t.sqlite.close();}
+});
+
+test("a stalled leader cannot block another ranking reader",async()=>{
+ let releaseLeader,entered,tries=0;
+ const pause=new Promise(resolve=>{releaseLeader=resolve;});
+ const started=new Promise(resolve=>{entered=resolve;});
+ const t=fixture({async match(){return undefined;},async put(){}},async()=>{
+  if(++tries===1){entered();await pause;}
+ });
+ const route=PREFIX+"catalog-rankings";
+ const leader=t.req(route);
+ try{
+  await started;
+  const next=await t.req(route);
+  assert.equal(next.status,200);
+  assert.equal(await next.text(),"PSVA-RANKINGS-1\n");
+  assert.equal(tries,2);
+ }finally{
+  releaseLeader();
+  await leader;
+  t.sqlite.close();
  }
 });
