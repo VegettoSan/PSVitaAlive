@@ -78,7 +78,7 @@ assert tick.index("else if(active_==wanted_&&!sending_&&!fetchingComments_&&!sta
 assert "attempted_=false;due_=now;" in tick[reconcile:tick.index("stagePost_=false;", reconcile)]
 scheduler = tick[tick.index("if((legacyDetail||anonymousRatings)&&allowed&&!wanted_.empty()", reconcile):]
 assert "!attempted_&&thread_<0" in scheduler
-assert "publicStatsCache_.get(wanted_,now)" in scheduler
+assert "publicStatsCache_.get(wanted_)" in scheduler
 assert re.search(r"if\(saved\.valid\)\{[^}]*visible_=saved;[^}]*attempted_=true;\}\s*"
                  r"else if\(now>=due_\)\{attempted_=true;start\(false\);\}", scheduler)
 assert "publicStatsCache_.forget(wanted_);attempted_=false;due_=0;" in net
@@ -257,7 +257,7 @@ assert "const unsigned value=s.histogram[4-i];" in screen and "std::to_string(5-
 assert "s.halfHistogram[" not in screen and "if(filled==1)" in screen
 assert 'COMM_RATING_ADJUST=Elige tu valoración' in (root / 'assets/lang/es.lang').read_text(encoding='utf-8')
 assert 'betaRatingRefresh_||(loadPublicStats&&!rankingSummary_&&((betaStatsId_!=wanted_||!betaStats_.valid)&&!betaDetailStatsAttempted_)' in tick
-assert 'if(requestBetaStats())return;' in tick
+assert 'if(requestBetaStats(betaRatingRefresh_))return;' in tick
 assert ' betaRatingRefresh_=http_==200&&code_==CURLE_OK&&!received_.valid;' in net
 assert 'betaMessage_="COMM_RATING_SENDING";' in net
 print("Private Vita ratings submit with Cross, use half-stars and refresh the matching detail")
@@ -291,7 +291,7 @@ assert "community_.restoreComments(communityCachedPage_);" in queue_open
 assert "communityPageRequested_=communityCachedThisPage_=true;" in queue_open
 assert "communityStageStatsRequested_=communityPageAuthenticated_&&community_.betaStatsFor(key).valid;" in queue_open
 refresh = src.split("void FullCatalogScreen::refreshCommunityView(){",1)[1].split("void FullCatalogScreen::stepCommunityPage",1)[0]
-assert "invalidateCommunityRoot();" in refresh and "communityStageStatsRequested_=false" in refresh
+assert "invalidateCommunityRoot();" in refresh and "requestBetaStats(true)" in refresh
 write = src.split("if(community_.sendBetaComment(communityCommentDraft_",1)[1].split("communityDraftPreview_",1)[0]
 assert "invalidateCommunityRoot();" in write
 assert "communityCachedSessionRevision_!=community_.betaSessionRevision()" in queue_poll
@@ -404,3 +404,12 @@ assert "communityCommentAction_=" not in provisional
 assert "moveCommunityCards(1,true);" in modal
 assert "communityCommentAction_==0||(!page.size&&communityCommentAction_<0)" in screen
 print("Initial comment focus starts on the first row without disabling compose for empty pages")
+
+# Revisits reuse existing data; writes, explicit refresh, and account changes
+# cannot replay stale private pages or suppress a necessary reconciliation GET.
+assert beta_read.index("commentCache_.get(") < beta_read.index("launchBeta(")
+assert "if(candidate&&!keepPage&&!retry)" in beta_read
+assert "community_.invalidateCommentCache(communityAppId_);" in src
+assert "accountStatsCache_.clear();commentCache_.clearAccount();" in net
+assert "accountStatsCache_.get(wanted_)" in net and "if(candidate&&!force)" in net
+assert "if(candidate&&!stage_&&!passiveCommentJob_)" in net

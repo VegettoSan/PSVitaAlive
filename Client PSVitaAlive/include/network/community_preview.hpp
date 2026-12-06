@@ -52,7 +52,8 @@ public:
  void cancelBetaLink();
  bool betaLogout();
  bool requestBetaComments(const std::string&,bool,const std::string&,bool keepPage=false,bool retry=false,std::optional<uint32_t> retainedTotal={});
- bool requestBetaStats();
+ bool requestBetaStats(bool force=false);
+ void invalidateCommentCache(std::string_view app){commentCache_.forget(app);}
  bool sendBetaDownloadTrial(const std::string& id,const std::string& appId="dragon-ball-tap-battle");
  std::optional<unsigned> betaDownloadCountFor(const std::string& appId)const{
   if(!betaLinked())return std::nullopt;
@@ -134,6 +135,8 @@ private:
  CommunityStats visible_,received_,stageStats_;
  CommunityCatalogFactsCache catalogFacts_;
  CommunityPublicStatsCache publicStatsCache_;
+ CommunityStatsCache<true> accountStatsCache_;
+ CommunityCommentCache commentCache_;
  uint64_t catalogFactsNow_=0;
  bool catalogRanking_=false;
  bool rankingSummary_=false,rankingReceivedSummary_=false;

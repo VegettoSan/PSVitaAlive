@@ -11132,6 +11132,7 @@ bool FullCatalogScreen::canReuseCommunityRoot()const{
             communityCachedSessionRevision_==community_.betaSessionRevision()));
 }
 void FullCatalogScreen::invalidateCommunityRoot(){
+    community_.invalidateCommentCache(communityAppId_);
     if(communityCachedAppId_==communityAppId_){
         communityCachedPage_={};communityCachedAppId_.clear();communityCachedBeta_=false;
         communityCachedSessionRevision_=0;
@@ -11179,7 +11180,7 @@ void FullCatalogScreen::refreshCommunityView(){
         return;
     }
     if(!communityRatings_){reloadCommunityPage(communityCursor_);return;}
-    if(communityBetaMode_&&community_.betaLinked())communityStageStatsRequested_=false;
+    if(communityBetaMode_&&community_.betaLinked())communityStageStatsRequested_=community_.requestBetaStats(true);
     else community_.refresh();
 }
 void FullCatalogScreen::stepCommunityPage(int direction){
@@ -11383,8 +11384,8 @@ void FullCatalogScreen::openCommunity(bool ratings){
         community_.restoreComments(communityCachedPage_);
         communityPageRequested_=communityCachedThisPage_=true;
     }
-    // The authenticated stats slot is keyed by title and cleared on sign-out.
-    // Explicit Triangle refresh still clears the request flag in refreshCommunityView().
+    // The per-account cache restores previously read stats without a GET.
+    // Triangle bypasses the cache explicitly in refreshCommunityView().
     communityStageStatsRequested_=communityPageAuthenticated_&&community_.betaStatsFor(key).valid;
     if(communityBetaMode_&&ratings)communityFocus_=1;
     // The first rendered card owns focus; composing stays usable as a
@@ -11555,7 +11556,7 @@ void FullCatalogScreen::tickCommunity(){
             if(communityReplyRoot_.empty()){communityRow_=communityScroll_=0;communityRenderScroll_=0;}
             // Refresh the detail count once after the confirmed local post.
             if(!community_.commentCountConfirmed())
-                communityStageStatsRequested_=community_.requestBetaStats();
+                communityStageStatsRequested_=community_.requestBetaStats(true);
         }
         if(community_.takeBetaPosted()&&community_.betaMessage()=="COMM_COMMENT_REFRESH"){
             clearCommunityDraft();

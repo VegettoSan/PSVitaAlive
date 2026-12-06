@@ -91,25 +91,60 @@ int main(){
   CommunityPublicStatsCache cache;
   CommunityStats histogram;histogram.valid=true;histogram.halfHistogramKnown=true;
   histogram.halfHistogram[8]=2;histogram.votes=2;histogram.average=4.5;
-  cache.remember("psp.first",histogram,10);
-  const auto reused=cache.get("psp.first",60000009);
+  cache.remember("psp.first",histogram);
+  const auto reused=cache.get("psp.first");
   assert(reused.valid&&reused.halfHistogram[8]==2&&reused.average==4.5);
-  assert(!cache.get("psvita.first",100).valid&&!cache.get("psp.first",9).valid);
-  assert(!cache.get("psp.first",60000010).valid); // Reads never renew the TTL.
+  assert(!cache.get("psvita.first").valid);
   histogram.myRatingTicks=9;
-  cache.remember("private",histogram,50);
-  cache.remember("psp.first",histogram,50);
-  assert(!cache.get("private",51).valid&&cache.get("psp.first",51).myRatingTicks==0);
+  cache.remember("private",histogram);
+  cache.remember("psp.first",histogram);
+  assert(!cache.get("private").valid&&cache.get("psp.first").myRatingTicks==0);
+  cache.confirmedDownload("psp.first",35);
+  cache.confirmedCommentCount("psp.first",4);
+  assert(cache.get("psp.first").downloads==35&&cache.get("psp.first").comments==4);
   cache.forget("psp.first");
-  assert(!cache.get("psp.first",52).valid); // Manual refresh and local writes bypass reuse.
+  assert(!cache.get("psp.first").valid);
+  CommunityStatsCache<true> account;
+  account.remember("psp.first",histogram);
+  assert(account.get("psp.first").myRatingTicks==9);
+  account.clear();
+  assert(!account.get("psp.first").valid);
   histogram.myRatingTicks=0;
-  for(int i=0;i<9;++i)cache.remember("bounded-"+std::to_string(i),histogram,60+i);
-  assert(!cache.get("bounded-0",70).valid&&cache.get("bounded-8",70).valid);
+  for(int i=0;i<65;++i)cache.remember("bounded-"+std::to_string(i),histogram);
+  assert(!cache.get("bounded-0").valid&&cache.get("bounded-64").valid);
   assert(!cancelCommunityReadOnSelection(false,false,true,true));
   assert(cancelCommunityReadOnSelection(false,false,true,false));
   assert(cancelCommunityReadOnSelection(false,false,false,true));
   assert(!cancelCommunityReadOnSelection(true,false,false,false));
   assert(!cancelCommunityReadOnSelection(false,true,false,false));
+ }
+ {
+  CommunityCommentCache pages;
+  CommunityPage empty;empty.valid=true;empty.totalKnown=true;
+  CommunityPage page=empty;page.size=1;page.total=20;page.next="page_2";page.items[0].body="written";
+  pages.remember("app","app","",false,false,empty);
+  pages.remember("app","app","",false,true,page);
+  pages.remember("app","app","page_2",false,true,empty);
+  pages.remember("app","root","",true,true,page);
+  pages.remember("other","other","",false,true,empty);
+  assert(pages.get("app","app","",false,false)->size==0);
+  assert(pages.get("app","app","",false,true)->next=="page_2");
+  assert(pages.get("app","app","page_2",false,true)->size==0);
+  assert(pages.get("app","root","",true,true)->items[0].body=="written");
+  assert(!pages.get("other","root","",true,true));
+  assert(!pages.get("app","root","",false,true));
+  pages.forget("app");
+  assert(!pages.get("app","app","",false,true)&&!pages.get("app","root","",true,true));
+  assert(pages.get("other","other","",false,true));
+  pages.remember("app","app","",false,false,empty);
+  pages.clearAccount();
+  assert(!pages.get("other","other","",false,true)&&pages.get("app","app","",false,false));
+  pages.remember("bad","bad","",false,false,CommunityPage{});
+  assert(!pages.get("bad","bad","",false,false));
+  for(int i=0;i<47;++i){auto cursor=std::to_string(i);pages.remember("pages","pages",cursor,false,false,page);}
+  assert(pages.get("app","app","",false,false)); // Touch the oldest.
+  pages.remember("overflow","overflow","",false,false,empty);
+  assert(pages.get("app","app","",false,false)&&!pages.get("pages","pages","0",false,false));
  }
  CommunityCatalogFactsCache grid;
  CommunityStats summary;

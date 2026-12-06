@@ -13,33 +13,37 @@ struct CommunityStats {
  bool halfHistogramKnown=false;
  unsigned myRatingTicks=0;
 };
-// Full public histograms for recently visited titles. Never store per-user
-// fields, error responses or disk state. A cached read does not extend its TTL.
-class CommunityPublicStatsCache {
- static constexpr uint64_t ttlUs=60000000;
- struct Entry { std::string id; CommunityStats stats; uint64_t at=0; };
- std::array<Entry,8> entries_{};
+// Per-launch cache; private stats are kept separately and cleared on any
+// account transition. Successful reads never expire on a timer.
+template<bool Private=false>
+class CommunityStatsCache {
+ struct Entry { std::string id; CommunityStats stats; };
+ std::array<Entry,64> entries_{};
  std::size_t next_=0;
 public:
- CommunityStats get(std::string_view id,uint64_t now)const{
-  if(id.empty())return {};
-  for(const auto& entry:entries_)if(entry.id==id){
-   if(now>=entry.at&&now-entry.at<ttlUs)return entry.stats;
-   break;
-  }
+ CommunityStats get(std::string_view id)const{
+  if(!id.empty())for(const auto& entry:entries_)if(entry.id==id)return entry.stats;
   return {};
  }
- void remember(std::string_view id,CommunityStats stats,uint64_t now){
-  if(id.empty()||id.size()>128||!stats.valid||stats.myRatingTicks)return;
-  for(auto& entry:entries_)if(entry.id==id){entry.stats=stats;entry.at=now;return;}
-  entries_[next_++%entries_.size()]={std::string(id),stats,now};
+ void remember(std::string_view id,CommunityStats stats){
+  if(id.empty()||id.size()>128||!stats.valid||(!Private&&stats.myRatingTicks))return;
+  for(auto& entry:entries_)if(entry.id==id){entry.stats=stats;return;}
+  entries_[next_++%entries_.size()]={std::string(id),stats};
  }
  void forget(std::string_view id){
-  if(id.empty())return;
-  for(auto& entry:entries_)if(entry.id==id){entry={};return;}
+  if(!id.empty())for(auto& entry:entries_)if(entry.id==id){entry={};return;}
  }
+ void confirmedDownload(std::string_view id,unsigned count){
+  auto stats=get(id);
+  if(stats.valid&&count>stats.downloads){stats.downloads=count;remember(id,stats);}
+ }
+ void confirmedCommentCount(std::string_view id,unsigned count){
+  auto stats=get(id);
+  if(stats.valid){stats.comments=count;remember(id,stats);}
+ }
+ void clear(){entries_={};next_=0;}
 };
-
+using CommunityPublicStatsCache=CommunityStatsCache<>;
 // The global snapshot belongs to the catalog, not the detail title. An
 // interactive community view or a protected transfer may still interrupt it.
 constexpr bool cancelCommunityReadOnSelection(bool receipt,bool restoring,bool ranking,bool rankingAllowed){

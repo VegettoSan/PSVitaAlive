@@ -8,6 +8,7 @@
 #include <string>
 #include <string_view>
 #include <utility>
+#include <vector>
 
 namespace psvitaalive {
 constexpr unsigned CommunityPageSize=10;
@@ -26,6 +27,50 @@ struct CommunityPage {
     uint32_t total=0;
     bool totalKnown=false;
     bool valid=false;
+};
+// Keep only pages actually read. Bound RAM even when browsing many threads;
+// a page loaded during a protected transfer is a separate small projection.
+class CommunityCommentCache {
+ struct Entry {
+    std::string app,target,cursor;
+    bool replies=false,account=false;
+    uint64_t access=0;
+    CommunityPage page;
+ };
+ static constexpr std::size_t capacity=48;
+ std::vector<Entry> entries_;
+ uint64_t clock_=0;
+ Entry* find(std::string_view app,std::string_view target,std::string_view cursor,bool replies,bool account){
+    if(!app.empty())for(auto& e:entries_)if(e.app==app&&e.target==target&&e.cursor==cursor&&
+        e.replies==replies&&e.account==account)return &e;
+    return nullptr;
+ }
+public:
+ const CommunityPage* get(std::string_view app,std::string_view target,std::string_view cursor,bool replies,bool account){
+    auto* e=find(app,target,cursor,replies,account);
+    if(!e)return nullptr;
+    e->access=++clock_;return &e->page;
+ }
+ void remember(std::string_view app,std::string_view target,std::string_view cursor,bool replies,bool account,const CommunityPage& page){
+    if(app.empty()||app.size()>128||target.empty()||target.size()>128||cursor.size()>2048||!page.valid)return;
+    auto* e=find(app,target,cursor,replies,account);
+    if(!e){
+        if(entries_.size()<capacity){
+            if(entries_.empty())entries_.reserve(capacity);
+            entries_.emplace_back();e=&entries_.back();
+        }else{
+            e=&entries_[0];
+            for(auto& slot:entries_)if(slot.access<e->access)e=&slot;
+        }
+    }
+    *e={std::string(app),std::string(target),std::string(cursor),replies,account,++clock_,page};
+ }
+ void forget(std::string_view app){
+    if(!app.empty())for(auto& e:entries_)if(e.app==app)e={};
+ }
+ void clearAccount(){
+    for(auto& e:entries_)if(e.account)e={};
+ }
 };
 // An exact total belongs to the current comment/reply scope only; the UI
 // passes it explicitly when navigating from a valid page of that scope.
