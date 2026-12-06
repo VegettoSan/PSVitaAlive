@@ -1,0 +1,37 @@
+{
+  "app_id": "southern-poker",
+  "identifier": "psvitaalive-southern-poker",
+  "source_url": "https://github.com/omegamix475689-bot/Tien-Len-Mien-Nam-PSVITA-/releases/download/V1.0/TienLen-V1.0.vpk",
+  "files": {
+    "southern-poker v1.0.vpk": {
+      "size": 11612665,
+      "md5": "b66847ed213367207d4c0e067eda925e",
+      "sha256": "8a19b41fcffbbab5b8ad638a75976a2189ba32b483140afc230670859d07ff99"
+    },
+    "SOURCES.txt": {
+      "size": 404,
+      "md5": "4b4ef30a4168ddc0e1be5c6d7b1582cb",
+      "sha256": "a310fc8a3233551b288b7a54203c4b63bd8dd3d962d85b81d07f0ebe5078a733"
+    }
+  },
+  "media": {},
+  "attempted": [
+    "southern-poker v1.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-06T03:16:37+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "TLMN00001",
+    "name": "Southern Poker (Tien Len)",
+    "search_title": "Southern Poker (Tien Len)",
+    "version": "1.0",
+    "repo": "omegamix475689-bot/Tien-Len-Mien-Nam-PSVITA-",
+    "tag": "V1.0",
+    "asset": "TienLen-V1.0.vpk",
+    "url": "https://github.com/omegamix475689-bot/Tien-Len-Mien-Nam-PSVITA-/releases/download/V1.0/TienLen-V1.0.vpk",
+    "size": 11612665,
+    "sha256": "8a19b41fcffbbab5b8ad638a75976a2189ba32b483140afc230670859d07ff99",
+    "creator": "omegamix475689-bot"
+  }
+}
