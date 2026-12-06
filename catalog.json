@@ -893,6 +893,44 @@
     ]
   },
   {
+    "id": "nfs-collection",
+    "tid": "NFSCOLHUB",
+    "n": "NFS Collection",
+    "d": "An unofficial PS Vita launcher and encyclopedia for Underground, Underground 2, Most Wanted (2005), and Carbon.",
+    "ld": "Browse vehicle profiles, release histories, race strategies and illustrated pursuit guides. Play music from your local collection. Install compatible Vita ports and supply any required game files separately.",
+    "aids": [
+      "incidentelectron"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "launcher"
+    ],
+    "v": "1.0.0",
+    "vd": "2026-12-05",
+    "sz": 12575114,
+    "rp": "https://github.com/tmorache/nfs-collection/releases/tag/v1.0.0",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/tmorache/nfs-collection/releases/download/v1.0.0/NFS-Collection-1.0.vpk",
+        "rec": true,
+        "sz": 12575114
+      },
+      {
+        "t": "Official Website",
+        "n": "Project and release notes",
+        "u": "https://github.com/tmorache/nfs-collection"
+      }
+    ],
+    "req": "Not specified",
+    "st": "Legacy",
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/utilities.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/utilities.png"
+    ]
+  },
+  {
     "id": "nfs-underground-2",
     "tid": "NFSU2VITA",
     "n": "NFS Underground 2",

@@ -28,5 +28,11 @@
       "n": "Project and release notes",
       "u": "https://github.com/tmorache/nfs-collection"
     }
+  ],
+  "req": "Not specified",
+  "st": "Legacy",
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/utilities.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/utilities.png"
   ]
 }

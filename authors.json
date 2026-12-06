@@ -4883,6 +4883,20 @@
     "ic": "https://github.com/Imroy.png"
   },
   {
+    "id": "incidentelectron",
+    "n": "IncidentElectron",
+    "av": "https://avatars.githubusercontent.com/u/285113564?v=4",
+    "b": "Creator of NFS Collection for PS Vita.",
+    "l": [
+      {
+        "t": "GitHub",
+        "n": "GitHub",
+        "u": "https://github.com/tmorache"
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "ing156",
     "n": "ing156",
     "b": "Developer",
