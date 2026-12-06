@@ -35,10 +35,16 @@ const downloads=/^apps\/([^/]+)\/download-events$/;
 const writes=/^apps\/([^/]+)\/(comments|rating)$/;
 const edits=/^comments\/([^/]+)(\/report)?$/;
 const audits=/^moderation\/(comments|reports)\/([^/]+)$/;
-async function readAppFacts(db,app){
+async function readAppFacts(db,app,ratings=false,user=null){
+ // Look up the viewer's one vote by the existing (app_id,user_id) key.
+ const own=user?`, (SELECT COALESCE(h.ticks,r.score*2)
+  FROM ratings r JOIN users u ON u.id=r.user_id AND u.status='active'
+  LEFT JOIN beta_exact_ratings h ON h.app_id=r.app_id AND h.user_id=r.user_id
+  WHERE r.app_id=a.id AND r.user_id=?) AS viewer_ticks`:"";
+ const bins=ratings?", s.stars_1, s.stars_2, s.stars_3, s.stars_4, s.stars_5":"";
  const [value]=await query(db,`SELECT a.id,s.downloads_completed,s.web_download_clicks,s.download_requests,
-  s.update_downloads,s.game_data_downloads,s.installations_completed,s.comments_count,s.updated_at
-  FROM apps a JOIN app_stats s ON s.app_id=a.id WHERE a.id=? AND a.active=1`,app);
+  s.update_downloads,s.game_data_downloads,s.installations_completed,s.comments_count,s.updated_at${bins}${own}
+  FROM apps a JOIN app_stats s ON s.app_id=a.id WHERE a.id=? AND a.active=1`,...(user?[user.user_id,app]:[app]));
  return value;
 }
 async function mutationReceipt(db,user,app,result,comment){
@@ -50,6 +56,43 @@ async function mutationReceipt(db,user,app,result,comment){
   const extra=comment?{comments_count:value.comments_count}:await exactRatingStats(db,user,value);
   return json({...await result.clone().json(),...extra},result.status);
  }catch{return result;}
+}
+const RATING_TTL=60;
+const ratingKey=app=>new Request(ORIGIN+PREFIX+"__rating-stats-v1/"+app);
+function ratingPublic(stats){
+ return {ratings_count:stats.ratings_count,average_rating:stats.average_rating,
+  rating_histogram:stats.rating_histogram,rating_histogram_half:stats.rating_histogram_half};
+}
+async function ratingSummary(db,value,cache,ctx){
+ const {stars_1,stars_2,stars_3,stars_4,stars_5,viewer_ticks,...facts}=value;
+ const stamp=JSON.stringify([facts.updated_at,stars_1,stars_2,stars_3,stars_4,stars_5]);
+ const key=cache?ratingKey(facts.id):null;
+ let summary;
+ if(key){
+  try {
+   const hit=await cache.match(key);
+   if(hit?.ok){
+    const data=await hit.json();
+    if(data.stamp===stamp&&Number.isFinite(data.expires)&&data.expires>Date.now()){
+     const h=data.summary;
+     if(Number.isSafeInteger(h.ratings_count)&&(h.average_rating===null||Number.isFinite(h.average_rating))&&
+        Array.isArray(h.rating_histogram)&&h.rating_histogram.length===5&&Array.isArray(h.rating_histogram_half)&&
+        h.rating_histogram_half.length===10)summary=ratingPublic(h);
+    }
+   }
+  }catch{} // Unavailable cache never prevents a live stats read.
+ }
+ if(!summary){
+  summary=ratingPublic(await exactRatingStats(db,null,facts));
+  if(key){
+   const record=JSON.stringify({stamp,expires:Date.now()+RATING_TTL*1000,summary});
+   const save=Promise.resolve().then(()=>cache.put(key,new Response(record,{
+    headers:{"Cache-Control":"public, max-age="+RATING_TTL,"Content-Type":"application/json"}
+   }))).catch(()=>{});
+   if(ctx?.waitUntil)ctx.waitUntil(save);else await save;
+  }
+ }
+ return {...facts,...summary};
 }
 const RANKING_TTL=180,RANKING_LEASE_MS=2000;
 const rankingHeaders=seconds=>({...headers,"Cache-Control":"public, max-age="+seconds,
@@ -64,7 +107,7 @@ function readable(request,response){
  h.append("Vary","Origin");
  return new Response(response.body,{status:response.status,headers:h});
 }
-export function buildAccounts({passkeyLibrary,validateSticker=buildStickerValidator(),rankingCache=globalThis.caches?.default}={}){
+export function buildAccounts({passkeyLibrary,validateSticker=buildStickerValidator(),rankingCache=globalThis.caches?.default,ratingCache=globalThis.caches?.default}={}){
  const rankingStates=new WeakMap();
  const passkeys=buildPasskeys({sql,query,batch,random,digest,cookie,secureCookie,input,budget,limitResponse,json,
   notFound,unauthorized,identity:identify},passkeyLibrary,{production:true,prefix:PREFIX+"passkeys/",challengeCookie,sessionCookie:COOKIE});
@@ -161,10 +204,11 @@ export function buildAccounts({passkeyLibrary,validateSticker=buildStickerValida
     const user=remote?null:await identify(request,db);
     if(!user&&(request.headers.has("Authorization")||cookie(request,COOKIE)))return unauthorized();
     if(routes[2]==="stats"){
-     const value=await readAppFacts(db,pathId(routes[1]));
+     const value=await readAppFacts(db,pathId(routes[1]),true,user);
      if(!value)return readable(request,notFound());
-     const stats=await exactRatingStats(db,user,value);
-     if(!user)delete stats.my_rating;
+     const stats=await ratingSummary(db,value,ratingCache,ctx);
+     if(user)stats.my_rating=Number.isInteger(value.viewer_ticks)&&value.viewer_ticks>=1&&value.viewer_ticks<=10?
+      value.viewer_ticks/2:null;
      return readable(request,json(stats));
     }
     const raw=routes[3]??routes[1];
@@ -225,6 +269,10 @@ export function buildAccounts({passkeyLibrary,validateSticker=buildStickerValida
     const comment=write[2]==="comments";
     const result=comment?await postComment(request,db,user,app,"comment-",stickersOpen?validateSticker:null):
      await rating(request,db,user,app,true);
+    // Same-edge invalidation also covers same-second half-step changes.
+    if(!comment&&result.ok&&ratingCache){
+     try{await ratingCache.delete(ratingKey(app));}catch{}
+    }
     return user.kind==="vita"&&request.headers.get("X-PSVA-Mutation-Stats")==="1"?
      await mutationReceipt(db,user,app,result,comment):result;
    }

@@ -8,16 +8,17 @@ import {script} from "../production/accounts-panel.mjs";
 
 const pepper="c".repeat(64),file=path=>readFileSync(new URL(path,import.meta.url),"utf8");
 const cfg=JSON.parse(file("../production/wrangler.accounts.json.example"));
-function fixture(rankingCache,beforeRanking){
+function fixture(rankingCache,beforeRanking,ratingCache){
  const sqlite=new DatabaseSync(":memory:");
  sqlite.exec("PRAGMA foreign_keys=ON");
  for(const f of ["../migrations/0001_initial.sql","../migrations/0002_comment_replies.sql","../production/accounts-schema.sql"])sqlite.exec(file(f));
  sqlite.exec(`INSERT INTO apps(id,title_id,active,catalog_revision) VALUES('first-app','FIRSTAPP1',1,'unit-test'),
   ('second-app','SECNDAPP2',1,'unit-test'),('inactive-app','INACTAPP3',0,'unit-test');
   INSERT INTO app_stats(app_id) SELECT id FROM apps;`);
- let readCount=0,failFacts=false;
+ let readCount=0,aggregateCount=0,failFacts=false;
  const db={prepare(text){return {bind(...args){return {async all(){
   readCount++;
+  if(text.includes("max(r.user_id=?) AS mine"))aggregateCount++;
   if(beforeRanking&&text.includes("WITH vote AS"))await beforeRanking();
   if(failFacts&&text.includes('SELECT a.id,s.downloads_completed'))throw Error('Receipt facts unavailable');
   return {success:true,results:sqlite.prepare(text).all(...args)};
@@ -37,7 +38,7 @@ function fixture(rankingCache,beforeRanking){
    return {verified:o.response.challenge===o.expectedChallenge,registrationInfo:{credential:{id:o.response.id,publicKey:new Uint8Array([1,2,3]),counter:0}}};
   }
  };
- const app=buildAccounts({passkeyLibrary:lib,validateSticker:async id=>id==="vita_ok",rankingCache});
+ const app=buildAccounts({passkeyLibrary:lib,validateSticker:async id=>id==="vita_ok",rankingCache,ratingCache});
  const env={...cfg.vars,ACCOUNTS_ENABLED:"true",ACCOUNTS_PASSKEY_PEPPER:pepper,ACCOUNTS_DB:db};
  const req=(path,init={},config=env,origin=ORIGIN)=>app.fetch(new Request(origin+path,init),config);
  const call=(path,method,body,headers={},config=env)=>req(PREFIX+path,{method,headers:{
@@ -60,7 +61,7 @@ function fixture(rankingCache,beforeRanking){
   const exchange=await call("device/exchange","POST",{device_code:pair.device_code});assert.equal(exchange.status,201);
   return await exchange.json();
  }
- return {sqlite,req,env,call,browser,short,register,link,readCount:()=>readCount,failFacts:()=>{failFacts=true;}};
+ return {sqlite,req,env,call,browser,short,register,link,readCount:()=>readCount,aggregateCount:()=>aggregateCount,failFacts:()=>{failFacts=true;}};
 }
 
 test("production config and origin fail closed before querying D1; there are no trial routes",async()=>{
@@ -527,4 +528,55 @@ test("a stalled leader cannot block another ranking reader",async()=>{
   await leader;
   t.sqlite.close();
  }
+});
+
+test("rating summary cache shares only public counts; vote receipt and viewer stay fresh",async()=>{
+ const items=new Map();
+ const cache={async match(key){return items.get(key.url)?.clone();},
+  async put(key,res){items.set(key.url,res.clone());},async delete(key){return items.delete(key.url);}};
+ const t=fixture(undefined,undefined,cache);
+ try{
+  const stats="apps/first-app/stats",vote="apps/first-app/rating";
+  const cookie=await t.register(),link=await t.link(cookie),other=await t.register("other-credential");
+  const auth={Authorization:"Bearer "+link.session_token,"X-PSVA-Mutation-Stats":"1"};
+  const open={...t.env,ACCOUNTS_WRITES_OPEN:"true"};
+  assert.equal((await t.call(vote,"PUT",{score:4.5},auth,open)).status,200);
+  const count=t.aggregateCount();
+  const native=await t.call(stats,"GET",undefined,auth);
+  assert.equal(native.headers.get("Cache-Control"),"no-store");
+  assert.equal((await native.json()).my_rating,4.5);
+  const otherData=await (await t.call(stats,"GET",undefined,{Cookie:other})).json();
+  assert.equal(otherData.my_rating,null);
+  const publicData=await (await t.call(stats,"GET")).json();
+  assert.ok(!Object.hasOwn(publicData,"my_rating"));
+  assert.equal(publicData.average_rating,4.5);
+  assert.equal(t.aggregateCount()-count,1);
+  for(const res of items.values()){
+   const payload=await res.clone().json();
+   assert.deepEqual(Object.keys(payload.summary).sort(),["average_rating","rating_histogram","rating_histogram_half","ratings_count"]);
+  }
+  const receipt=await (await t.call(vote,"PUT",{score:5},auth,open)).json();
+  assert.equal(receipt.my_rating,5);assert.equal(receipt.average_rating,5);
+  assert.equal(items.size,0);
+  assert.equal((await (await t.call(stats,"GET",undefined,auth)).json()).average_rating,5);
+  // Fresh application counts are loaded separately from the cached histogram.
+  t.sqlite.exec("UPDATE app_stats SET downloads_completed=123,comments_count=7 WHERE app_id='first-app'");
+  const now=t.aggregateCount(),fresh=await (await t.call(stats,"GET")).json();
+  assert.equal(fresh.downloads_completed,123);assert.equal(fresh.comments_count,7);
+  assert.equal(t.aggregateCount(),now);
+ }finally{t.sqlite.close();}
+});
+
+test("rating cache failure falls back to the exact D1 result",async()=>{
+ const blocked=async()=>{throw Error("cache unavailable");};
+ const t=fixture(undefined,undefined,{match:blocked,put:blocked,delete:blocked});
+ try{
+  const cookie=await t.register(),link=await t.link(cookie);
+  const auth={Authorization:"Bearer "+link.session_token,"X-PSVA-Mutation-Stats":"1"};
+  const open={...t.env,ACCOUNTS_WRITES_OPEN:"true"};
+  const res=await t.call("apps/first-app/rating","PUT",{score:2.5},auth,open);
+  assert.equal(res.status,200);assert.equal((await res.json()).my_rating,2.5);
+  const fresh=await t.call("apps/first-app/stats","GET");
+  assert.equal(fresh.status,200);assert.equal((await fresh.json()).average_rating,2.5);
+ }finally{t.sqlite.close();}
 });
