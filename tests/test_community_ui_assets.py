@@ -77,7 +77,12 @@ reconcile = tick.index("if(stagePost_&&active_==wanted_)")
 assert tick.index("else if(active_==wanted_&&!sending_&&!fetchingComments_&&!stage_)") < reconcile
 assert "attempted_=false;due_=now;" in tick[reconcile:tick.index("stagePost_=false;", reconcile)]
 scheduler = tick[tick.index("if((legacyDetail||anonymousRatings)&&allowed&&!wanted_.empty()", reconcile):]
-assert "&&thread_<0&&now>=due_" in scheduler and "start(false)" in scheduler
+assert "!attempted_&&thread_<0" in scheduler
+assert "publicStatsCache_.get(wanted_,now)" in scheduler
+assert re.search(r"if\(saved\.valid\)\{[^}]*visible_=saved;[^}]*attempted_=true;\}\s*"
+                 r"else if\(now>=due_\)\{attempted_=true;start\(false\);\}", scheduler)
+assert "publicStatsCache_.forget(wanted_);attempted_=false;due_=0;" in net
+assert "snapshotAllowed&&!communityVisible_,canReadQueue,anonymousRatings" in src
 assert "start(true)" not in scheduler and "submitStage" not in scheduler
 assert "const auto s=community_.detailStatsFor(communityKey);" in src
 assert "CommunityStats CommunityPreview::detailStatsFor" in net
@@ -264,13 +269,14 @@ assert "queueProtected_" not in queue_open and "if(queueVisible_||installProgres
 queue_poll = src.split("void FullCatalogScreen::tickCommunity(){",1)[1].split("void FullCatalogScreen::handleCommunityInput",1)[0]
 assert "if(communityVisible_&&(queueVisible_||installProgressActive_" in queue_poll
 assert "const bool allowed=selected&&!queueProtected_&&!queueVisible_" in queue_poll
-assert "community_.tick(id,allowed,true,receiptAllowed||queuedReceiptAllowed,snapshotAllowed,canReadQueue,anonymousRatings);" in queue_poll
+assert ("community_.tick(id,allowed,true,receiptAllowed||queuedReceiptAllowed,"
+        "snapshotAllowed&&!communityVisible_,canReadQueue,anonymousRatings);") in re.sub(r"\s+", "", queue_poll)
 assert "snapshotAllowed=CommunityPreview::accountBetaAvailable()&&receiptAllowed&&!queueVisible_" in queue_poll
 assert "automaticCatalogSnapshotReady()" in queue_poll
 assert "catalogRanking_?!allowCatalogRanking" in net
 assert "prefetchCatalogStats" not in queue_poll and "catalogPrefetch_" not in net
 assert "rankingRetryAt_=catalogFactsNow_+60000000ULL" in net
-assert "if(candidate)catalogFacts_.remember(active_,visible_,now)" in net
+assert "if(candidate){catalogFacts_.remember(active_,visible_,now)" in net
 assert "row->second.downloads=std::max(row->second.downloads,*betaDownloadReply_)" in net
 assert "(betaRatingRefresh_||vote)&&received_.votes" in net
 assert "row->second={score,received_.votes,std::max(row->second.downloads,received_.downloads)," in net
