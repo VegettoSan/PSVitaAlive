@@ -112,7 +112,17 @@ def synchronize(db, refs, apply=False):
         return len(stats)
     for sql, args in statements(refs, new, stats):
         db.query(sql, args)
-    after = {row["id"]: row for row in paging(db)}
+    # The initial scan validates global identity conflicts. After the additive
+    # writes, re-read only the IDs we planned to add/repair, with the same checks.
+    after = {}
+    for group in groups(stats):
+        slots = ",".join("?" for _ in group)
+        rows = db.query(
+            "SELECT a.id,a.title_id,a.active,s.app_id IS NOT NULL AS has_stats "
+            f"FROM apps a LEFT JOIN app_stats s ON s.app_id=a.id WHERE a.id IN ({slots})",
+            group,
+        )
+        after.update({row["id"]: row for row in rows})
     remaining = [i for i in stats if i not in after or not after[i]["has_stats"] or
                  after[i]["active"] != 1 or after[i]["title_id"].upper() != refs[i].upper()]
     if remaining:

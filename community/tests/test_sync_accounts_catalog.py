@@ -7,6 +7,7 @@ from community.production.sync_accounts_catalog import ROOT, catalog, changes, s
 
 class SQLiteAccounts:
     def __init__(self, marker=True):
+        self.calls = []
         self.connection = sqlite3.connect(":memory:")
         self.connection.row_factory = sqlite3.Row
         self.connection.executescript(
@@ -17,6 +18,7 @@ class SQLiteAccounts:
             self.connection.execute("INSERT INTO accounts_scope VALUES(1,'production-accounts-v1')")
 
     def query(self, sql, args=()):
+        self.calls.append((sql, tuple(args)))
         return [dict(row) for row in self.connection.execute(sql, args).fetchall()]
 
     def preflight(self):
@@ -50,6 +52,30 @@ class SyncTest(unittest.TestCase):
         self.assertFalse(db.query("SELECT id FROM apps WHERE id='other-claim'"))
         self.assertEqual(db.query("SELECT app_id FROM app_stats WHERE comments_count=0 ORDER BY app_id"),
                          [{"app_id": "new-homebrew"}, {"app_id": "orphan"}, {"app_id": "psp.new-game"}])
+
+    def test_verification_reads_only_changed_ids(self):
+        db = SQLiteAccounts()
+        for i in range(550):
+            db.query("INSERT INTO apps(id,title_id,active,catalog_revision) VALUES (?,?,1,'keep')",
+                     (f"old{i:03}", f"OLD{i:06}"))
+        db.calls.clear()
+        refs = {f"new{i:03}": f"NEW{i:06}" for i in range(27)}
+        self.assertEqual(synchronize(db, refs, True), len(refs))
+        scans = [args for sql, args in db.calls if "a.id>? ORDER BY" in sql]
+        self.assertEqual(len(scans), 2)
+        verified = [args for sql, args in db.calls if "WHERE a.id IN" in sql]
+        self.assertEqual([len(group) for group in verified], [25, 2])
+        self.assertEqual({ident for group in verified for ident in group}, refs.keys())
+
+    def test_targeted_verification_still_rejects_missing_counters(self):
+        class NoCounters(SQLiteAccounts):
+            def query(self, sql, args=()):
+                if "INSERT INTO app_stats" in sql:
+                    return []
+                return super().query(sql, args)
+
+        with self.assertRaisesRegex(RuntimeError, "could not verify: new"):
+            synchronize(NoCounters(), {"new": "NEWAPP001"}, True)
 
     def test_wrong_binding_and_unexpected_bulk_changes_fail_closed(self):
         db = SQLiteAccounts(False)
