@@ -36,18 +36,6 @@
       "title_id": "VITAFORGE",
       "sha256": "86a29731f11c86f271088b9d9c0d1986a6bb99f4a6029be369e1ca4fe4f3156c",
       "md5": "9781b216f4b4f4962ceb6ab78b1ff9de"
-    },
-    "vitatube": {
-      "version": "2.0.0",
-      "source_url": "https://github.com/DIGP1/VitaTube/releases/download/v2.0.0/VitaTube.vpk",
-      "archive_identifier": "psvitaalive-vitatube",
-      "filename": "vitatube v2.0.0.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-06T11:54:30+00:00",
-      "size_bytes": 7616501,
-      "title_id": "VTTB00001",
-      "sha256": "cf37d4a7ffcddc098b6d25e41b06a833b790b363e3ebdf4e467b27b6c60586e2",
-      "md5": "07b38df3ee32153737c260ae9f3530d3"
     }
   },
   "superseded": {
