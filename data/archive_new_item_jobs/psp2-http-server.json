@@ -1,0 +1,37 @@
+{
+  "app_id": "psp2-http-server",
+  "identifier": "psvitaalive-psp2-http-server",
+  "source_url": "https://github.com/Princess-of-Sleeping/PSP2-HTTP-Server/releases/download/v1.10/PSP2-HTTP-Server.vpk",
+  "files": {
+    "psp2-http-server v1.10.vpk": {
+      "size": 8010,
+      "md5": "f430605bac3e069cf71b4772c2272e77",
+      "sha256": "afbdff9c5c5497e0d669f9f8fd0c9d594deedb6a17f3bdf148e4e4b42d5a6fe0"
+    },
+    "SOURCES.txt": {
+      "size": 383,
+      "md5": "32f0777f8925f38bb3c8c7f8e8162a2f",
+      "sha256": "1e7e1de50e7831fea7bd04ef77f047ccc95f1bc97a97124a59e34eacc6923e7b"
+    }
+  },
+  "media": {},
+  "attempted": [
+    "psp2-http-server v1.10.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-06T19:19:34+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "PSWS00001",
+    "name": "PSP2-HTTP-Server",
+    "search_title": "PSP2-HTTP-Server",
+    "version": "1.10",
+    "repo": "Princess-of-Sleeping/PSP2-HTTP-Server",
+    "tag": "v1.10",
+    "asset": "PSP2-HTTP-Server.vpk",
+    "url": "https://github.com/Princess-of-Sleeping/PSP2-HTTP-Server/releases/download/v1.10/PSP2-HTTP-Server.vpk",
+    "size": 8010,
+    "sha256": "afbdff9c5c5497e0d669f9f8fd0c9d594deedb6a17f3bdf148e4e4b42d5a6fe0",
+    "creator": "Princess-Of-Sleeping"
+  }
+}
