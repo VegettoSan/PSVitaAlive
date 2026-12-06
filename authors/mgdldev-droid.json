@@ -1,8 +1,8 @@
 {
   "id": "mgdldev-droid",
   "n": "Catchuru Preto",
-  "b": "No bio, No problem!",
   "av": "https://avatars.githubusercontent.com/u/362369958?v=4",
+  "b": "No bio, No problem!",
   "l": [
     {
       "t": "Repository",
@@ -10,6 +10,5 @@
       "u": "https://github.com/mgdldev-droid",
       "rec": true
     }
-  ],
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  ]
 }
