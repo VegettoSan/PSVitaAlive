@@ -1,0 +1,44 @@
+{
+  "app_id": "retro-bowl",
+  "identifier": "psvitaalive-retro-bowl",
+  "source_url": "https://github.com/SennaBrady/retrobowl-vita/releases/download/v1.0/RetroBowl-BYO.vpk",
+  "files": {
+    "retro-bowl v1.0.vpk": {
+      "size": 3079949,
+      "md5": "635b8e3fc030d56aac09d4ac4cab5333",
+      "sha256": "4f0078e36256de4e310db9bf275d1724ff4e3478656f6711230a67326f3ef59e"
+    },
+    "shot_01.png": {
+      "size": 26822,
+      "md5": "7a1f6a5dc8fc9a67d8a01a5b79c688d8",
+      "sha256": "be4a1f41f867b3c5f8fd279fa4041f986273d686e907195ea0760a1a3cc4829e"
+    },
+    "SOURCES.txt": {
+      "size": 430,
+      "md5": "cc4a1ffae23ba02cb629f1f783b6d5c5",
+      "sha256": "dcc5bfe7856e41f4d78828ee90c0818d0adfbd61c2fc8c37c4b7484df93b9cab"
+    }
+  },
+  "media": {
+    "https://github.com/SennaBrady/retrobowl-vita/releases/download/v1.0/screenshot-gameplay.png": "shot_01.png"
+  },
+  "attempted": [
+    "retro-bowl v1.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-06T03:21:19+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "RETROBOWL",
+    "name": "Retro Bowl",
+    "search_title": "Retro Bowl",
+    "version": "1.0",
+    "repo": "SennaBrady/retrobowl-vita",
+    "tag": "v1.0",
+    "asset": "RetroBowl-BYO.vpk",
+    "url": "https://github.com/SennaBrady/retrobowl-vita/releases/download/v1.0/RetroBowl-BYO.vpk",
+    "size": 3079949,
+    "sha256": "4f0078e36256de4e310db9bf275d1724ff4e3478656f6711230a67326f3ef59e",
+    "creator": "SennaBrady"
+  }
+}
