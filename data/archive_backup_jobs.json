@@ -48,6 +48,18 @@
       "title_id": "FNAF30003",
       "sha256": "eac0b87a973ad7a7c2040ff944749dc757296ae6231e83baf8544b316f016838",
       "md5": "2837a7b89bafab06300c193428585418"
+    },
+    "nfsse": {
+      "version": "1.6.4",
+      "source_url": "https://github.com/Buyukcaglar/NFSSE/releases/download/v1.6.4/NFSSE-v1.6.4-PSVita-nodata.vpk",
+      "archive_identifier": "psvitaalive-nfsse",
+      "filename": "nfsse v1.6.4.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-06T20:33:17+00:00",
+      "size_bytes": 3934768,
+      "title_id": "NFSSE0001",
+      "sha256": "c3a2e905554948e74d86f44435beef11633afd0c48f8110d36058d6769981503",
+      "md5": "f1a8059916c75930ecd5efa9125e8aac"
     }
   },
   "superseded": {
