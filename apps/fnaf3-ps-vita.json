@@ -13,9 +13,9 @@
   ],
   "req": "- This VPK contains no game files. You need your own copy of the FNaF 3 Android APK (version 2.0.4). If you already have ux0:data/fnaf3/game from v1.0.0, just install the new VPK over the old one.\n- Copy the folder fnaf3_data/game to ux0:data/fnaf3/, so you have ux0:data/fnaf3/game/game.ccn.\n- This repository contains no game files. You need your own legally obtained copy of the FNaF 3 Android APK.\n- You need a Vita with HENkaku/Ensō and VitaShell. You also need a PC with Python 3.8+.\n- Copy the data to the Vita. Copy the game folder to ux0:data/fnaf3/, so you end up with ux0:data/fnaf3/game/game.ccn.",
   "st": "Archive",
-  "v": "1.0.1",
-  "vd": "2026-12-02",
-  "sz": 2449601,
+  "v": "1.0.2",
+  "vd": "2026-12-06",
+  "sz": 2449843,
   "ic": "https://archive.org/download/psvitaalive-fnaf3-ps-vita/icon0.png",
   "ss": [
     "https://archive.org/download/psvitaalive-fnaf3-ps-vita/shot_01.png"
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-fnaf3-ps-vita/fnaf3-ps-vita%20v1.0.1.vpk",
+      "u": "https://github.com/noxgp/fnaf3_ps_vita/releases/download/v1.0.2/FNaF3_Vita_v1.0.2.vpk",
       "rec": true
     }
   ]

@@ -13,9 +13,9 @@
   ],
   "req": "- no data",
   "st": "Archive",
-  "v": "2.0.0",
+  "v": "2.1.0",
   "vd": "2026-12-06",
-  "sz": 7616501,
+  "sz": 7620389,
   "ic": "https://archive.org/download/psvitaalive-vitatube/icon0.png",
   "ss": [
     "https://archive.org/download/psvitaalive-vitatube/shot_01.png"
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-vitatube/vitatube%20v2.0.0.vpk",
+      "u": "https://github.com/DIGP1/VitaTube/releases/download/v2.1.0/VitaTube.vpk",
       "rec": true
     }
   ]

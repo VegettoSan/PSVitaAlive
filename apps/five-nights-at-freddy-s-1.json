@@ -11,17 +11,17 @@
   "sids": [
     "horror"
   ],
-  "v": "1.0.8",
-  "vd": "2026-11-30",
+  "v": "1.0.9",
+  "vd": "2026-12-06",
   "req": "Homebrew-enabled PS Vita. Game data prepared locally from a supported Android 2.0.7 copy using the PC Data Tool. The installation guide covers Windows, macOS, and Linux.",
-  "sz": 479776,
+  "sz": 480601,
   "st": "Verified",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/noxgp/fnaf1_ps_vita/releases/download/v1.0.8/FNAF1-Vita-v1.0.8.vpk",
-      "sz": 479776,
+      "u": "https://github.com/noxgp/fnaf1_ps_vita/releases/download/v1.0.9/FNAF1-Vita-v1.0.9.vpk",
+      "sz": 480601,
       "rec": true
     },
     {
