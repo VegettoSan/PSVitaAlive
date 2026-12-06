@@ -360,7 +360,13 @@ export async function readComments(request, env, url, mode, rawTarget, withRatin
       JOIN users v ON v.id=k.user_id AND v.status='active'
       WHERE k.app_id=s.app_id AND k.parent_comment_id=p.id AND k.status='visible')`;
   const voter = withRating ? ", c.user_id" : "";
-  const score = withRating ? ", (SELECT r.score FROM ratings r WHERE r.app_id=s.app_id AND r.user_id=p.user_id AND r.score BETWEEN 1 AND 5) AS author_rating" : "";
+  // Accounts carries half stars in a companion table. Read by the page's
+  // (app_id,user_id), without fetching the same comments again by ID.
+  // The legacy/public and beta readers keep their existing projections.
+  const exactRating = withRating === "exact";
+  const score = exactRating ? `, (SELECT COALESCE(h.ticks,r.score*2)
+    FROM ratings r LEFT JOIN beta_exact_ratings h ON h.app_id=r.app_id AND h.user_id=r.user_id
+    WHERE r.app_id=s.app_id AND r.user_id=p.user_id) AS author_rating` : withRating ? ", (SELECT r.score FROM ratings r WHERE r.app_id=s.app_id AND r.user_id=p.user_id AND r.score BETWEEN 1 AND 5) AS author_rating" : "";
   // Count visible rows across the entire scope before applying the cursor.
   // A separate aggregate CTE keeps the count a single SQL operation, not a
   // repeated correlated count for every displayed comment.
@@ -393,7 +399,8 @@ export async function readComments(request, env, url, mode, rawTarget, withRatin
       created_at: row.created_at,
       ...(!replies && {reply_count: row.reply_count}),
       ...(withStickers && typeof row.sticker_id === "string" && {sticker_id: row.sticker_id}),
-      ...(withRating && Number.isInteger(row.author_rating) && row.author_rating >= 1 && row.author_rating <= 5 && {author_rating: row.author_rating})
+      ...(withRating && Number.isInteger(row.author_rating) && row.author_rating >= 1 &&
+        row.author_rating <= (exactRating ? 10 : 5) && {author_rating: exactRating ? row.author_rating / 2 : row.author_rating})
     }));
     const last = items.at(-1);
     const totalCount = withTotal ? result.results[0].total_count : undefined;

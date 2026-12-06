@@ -417,7 +417,7 @@ test("compact comment pages omit unused counts and author ratings; Vita can omit
    const compact=await result.json();
    const {total_count,...noTotal}=first;
    assert.deepEqual(compact,{...noTotal,items:noTotal.items.map(({author_rating,...item})=>item)});
-   assert.equal(ordinaryReads,compactReads+1,"no separate author-rating query");
+   assert.equal(ordinaryReads,compactReads,"ordinary pages include ratings without another D1 call");
    assert.ok(first.next_cursor);
    const base=endpoint+"?limit=1&stickers=1&cursor="+first.next_cursor;
    const standardSecond=await (await t.call(base,"GET",undefined,signed,env)).json();

@@ -3,7 +3,7 @@
 import {
  headers,json,error,notFound,unauthorized,random,digest,sql,query,batch,cookie,secureCookie,input,extractId,
  identity,budget,limitResponse,deviceStart,deviceExchange,approve,devices,revokeDevice,logout,
- postComment,editComment,rating,exactRatingStats,exactCommentRatings,report,moderator,reportQueue,moderate,rotateVitaRecovery
+ postComment,editComment,rating,exactRatingStats,report,moderator,reportQueue,moderate,rotateVitaRecovery
 } from "../accounts/actions.mjs";
 import {readComments} from "../src/worker.js";
 import {buildPasskeys} from "../beta/passkeys.mjs";
@@ -232,12 +232,11 @@ export function buildAccounts({passkeyLibrary,validateSticker=buildStickerValida
     const compact=view.length===1;
     const readURL=new URL(url);
     for(const option of ["stickers","view","total"])readURL.searchParams.delete(option);
-    const result=await readComments(request,{DB:db},readURL,routes[3]?"replies":"roots",raw,false,
+    const result=await readComments(request,{DB:db},readURL,routes[3]?"replies":"roots",raw,compact?false:"exact",
      !compact&&!total.length,stickersOpen&&stickerOptIn.length===1);
     // Cache policy, pagination, visibility and reply counts do not change.
     if(!result.ok)return readable(request,result);
-    const page=await result.json();
-    return readable(request,json(compact?page:await exactCommentRatings(db,page)));
+    return readable(request,json(await result.json()));
    }
    // Separate content gate: closing comments/votes must not trap sessions or
    // prevent a user from revoking a lost device.
