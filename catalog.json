@@ -41,6 +41,128 @@
     ]
   },
   {
+    "id": "minigore2-vita",
+    "tid": "MINZ00001",
+    "n": "Minigore 2: Zombies",
+    "d": "A Vita port using the same Android engine data bundled in this repository.",
+    "ld": "A Vita port using the same Android engine data bundled in this repository.",
+    "aids": [
+      "storxenon122-cmyk"
+    ],
+    "cid": "ports",
+    "sids": [
+      "shooter",
+      "action"
+    ],
+    "req": "- Game data is identical to v1.6 (eboot-only fixes). If you already have v1.6's data installed,\n- Black screen / nothing happens: the game data is not at ux0:data/minigore2/. Re-extract the\n- release data zip into ux0:data/ (see \"Download a ready-to-install release\" above) and make sure the\n- inside it into ux0:data/ (VitaShell USB mode, or copy it over FTP). Afterwards you must see:",
+    "st": "Archive",
+    "v": "2.0",
+    "vd": "2026-12-06",
+    "sz": 979055,
+    "ic": "https://archive.org/download/psvitaalive-minigore2-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-minigore2-vita/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1475218993",
+    "su": "https://github.com/storxenon122-cmyk/Minigore2-vita",
+    "rp": "https://github.com/storxenon122-cmyk/Minigore2-vita/releases/tag/v1.7",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/storxenon122-cmyk/Minigore2-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/storxenon122-cmyk/Minigore2-vita/releases/download/v2.0/Minigore2-Vita-v2.0.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "uae4all2-hd-vita",
+    "tid": "UAE4ALLHD",
+    "n": "UAE4All2 HD",
+    "d": "A cleaned PlayStation Vita build of UAE4ALL2 HD, an Amiga emulator based on the UAE4ALL2 project.",
+    "ld": "A cleaned PlayStation Vita build of UAE4ALL2 HD, an Amiga emulator based on the UAE4ALL2 project.",
+    "aids": [
+      "theherogac"
+    ],
+    "cid": "emulators",
+    "sids": [
+      "amiga",
+      "commodore"
+    ],
+    "req": "- Copy legally obtained Kickstart ROMs to:\n- Copy Amiga disk images to a folder on ux0: or uma0:.\n- For the CD32 preset, both ROMs are required:\n- Copy the .lha files to any accessible folder on your Vita (ux0: or uma0:).",
+    "st": "Archive",
+    "v": "1.15",
+    "vd": "2026-12-06",
+    "sz": 8241993,
+    "ic": "https://archive.org/download/psvitaalive-uae4all2-hd-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-uae4all2-hd-vita/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1335918227",
+    "su": "https://github.com/theheroGAC/UAE4ALL2-HD-VITA",
+    "rp": "https://github.com/theheroGAC/UAE4ALL2-HD-VITA/releases/tag/1.14",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/theheroGAC/UAE4ALL2-HD-VITA"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/theheroGAC/UAE4ALL2-HD-VITA/releases/download/1.15/uae4all2hd.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "vitatube",
+    "tid": "VTTB00001",
+    "n": "VitaTube",
+    "d": "Unofficial YouTube homebrew client for PS Vita written in C, featuring video & live stream playback via libmpv/FFmpeg, search, and touch controls.",
+    "ld": "Un cliente homebrew de YouTube para PlayStation Vita escrito en C. Permite explorar tendencias, realizar búsquedas con sugerencias en vivo y reproducir tanto videos bajo demanda como transmisiones en directo directamente en la consola mediante `libmpv` y `FFmpeg` acelerados por GXM sobre `vita2d`.",
+    "aids": [
+      "digp1"
+    ],
+    "cid": "media",
+    "sids": [
+      "video-player"
+    ],
+    "req": "- no data",
+    "st": "Archive",
+    "v": "2.0.0",
+    "vd": "2026-12-06",
+    "sz": 7616501,
+    "ic": "https://archive.org/download/psvitaalive-vitatube/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-vitatube/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1454638217",
+    "su": "https://github.com/DIGP1/VitaTube",
+    "rp": "https://github.com/DIGP1/VitaTube/releases/tag/v1.0.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/DIGP1/VitaTube"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/DIGP1/VitaTube/releases/download/v2.0.0/VitaTube.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "black-vita",
     "tid": "BLCK00001",
     "n": "BLACK",
@@ -3912,47 +4034,6 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-minerdigdeep-vita/minerdigdeep-vita%20v00.02.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
-    "id": "minigore2-vita",
-    "tid": "MINZ00001",
-    "n": "Minigore 2: Zombies",
-    "d": "A Vita port using the same Android engine data bundled in this repository.",
-    "ld": "A Vita port using the same Android engine data bundled in this repository.",
-    "aids": [
-      "storxenon122-cmyk"
-    ],
-    "cid": "ports",
-    "sids": [
-      "shooter",
-      "action"
-    ],
-    "req": "- Game data is identical to v1.6 (eboot-only fixes). If you already have v1.6's data installed,\n- Black screen / nothing happens: the game data is not at ux0:data/minigore2/. Re-extract the\n- release data zip into ux0:data/ (see \"Download a ready-to-install release\" above) and make sure the\n- inside it into ux0:data/ (VitaShell USB mode, or copy it over FTP). Afterwards you must see:",
-    "st": "Archive",
-    "v": "1.7",
-    "vd": "2026-11-29",
-    "sz": 2706073,
-    "ic": "https://archive.org/download/psvitaalive-minigore2-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-minigore2-vita/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1475218993",
-    "su": "https://github.com/storxenon122-cmyk/Minigore2-vita",
-    "rp": "https://github.com/storxenon122-cmyk/Minigore2-vita/releases/tag/v1.7",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/storxenon122-cmyk/Minigore2-vita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-minigore2-vita/minigore2-vita%20v1.7.vpk",
         "rec": true
       }
     ]
@@ -9991,47 +10072,6 @@
     "rp": "https://github.com/iwannagooutside/thug2-vita/releases"
   },
   {
-    "id": "uae4all2-hd-vita",
-    "tid": "UAE4ALLHD",
-    "n": "UAE4All2 HD",
-    "d": "A cleaned PlayStation Vita build of UAE4ALL2 HD, an Amiga emulator based on the UAE4ALL2 project.",
-    "ld": "A cleaned PlayStation Vita build of UAE4ALL2 HD, an Amiga emulator based on the UAE4ALL2 project.",
-    "aids": [
-      "theherogac"
-    ],
-    "cid": "emulators",
-    "sids": [
-      "amiga",
-      "commodore"
-    ],
-    "req": "- Copy legally obtained Kickstart ROMs to:\n- Copy Amiga disk images to a folder on ux0: or uma0:.\n- For the CD32 preset, both ROMs are required:\n- Copy the .lha files to any accessible folder on your Vita (ux0: or uma0:).",
-    "st": "Archive",
-    "v": "1.14",
-    "vd": "2026-11-13",
-    "sz": 6956127,
-    "ic": "https://archive.org/download/psvitaalive-uae4all2-hd-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-uae4all2-hd-vita/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1335918227",
-    "su": "https://github.com/theheroGAC/UAE4ALL2-HD-VITA",
-    "rp": "https://github.com/theheroGAC/UAE4ALL2-HD-VITA/releases/tag/1.14",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/theheroGAC/UAE4ALL2-HD-VITA"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-uae4all2-hd-vita/uae4all2-hd-vita%20v1.14.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
     "id": "zombiewood",
     "tid": "ZMBW00001",
     "n": "Zombiewood",
@@ -10354,46 +10394,6 @@
       "https://archive.org/download/teenage-mutant-ninja-turtles-2003-ps-vita/shot0.png",
       "https://archive.org/download/teenage-mutant-ninja-turtles-2003-ps-vita/shot1.png",
       "https://archive.org/download/teenage-mutant-ninja-turtles-2003-ps-vita/shot2.png"
-    ]
-  },
-  {
-    "id": "vitatube",
-    "tid": "VTTB00001",
-    "n": "VitaTube",
-    "d": "Unofficial YouTube homebrew client for PS Vita written in C, featuring video & live stream playback via libmpv/FFmpeg, search, and touch controls.",
-    "ld": "Un cliente homebrew de YouTube para PlayStation Vita escrito en C. Permite explorar tendencias, realizar búsquedas con sugerencias en vivo y reproducir tanto videos bajo demanda como transmisiones en directo directamente en la consola mediante `libmpv` y `FFmpeg` acelerados por GXM sobre `vita2d`.",
-    "aids": [
-      "digp1"
-    ],
-    "cid": "media",
-    "sids": [
-      "video-player"
-    ],
-    "req": "- no data",
-    "st": "Archive",
-    "v": "1.0.0",
-    "vd": "2026-11-12",
-    "sz": 5957360,
-    "ic": "https://archive.org/download/psvitaalive-vitatube/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-vitatube/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1454638217",
-    "su": "https://github.com/DIGP1/VitaTube",
-    "rp": "https://github.com/DIGP1/VitaTube/releases/tag/v1.0.0",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/DIGP1/VitaTube"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-vitatube/vitatube%20v1.0.0.vpk",
-        "rec": true
-      }
     ]
   },
   {
