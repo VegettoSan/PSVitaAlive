@@ -33,12 +33,22 @@ jobs:
         run: |
           set -euo pipefail
           : "${CLOUDFLARE_API_TOKEN:?Scoped Cloudflare deployment secret required}"
-          config=community/production/.rankings-deploy.json
-          trap 'rm -f "$config"' EXIT
-          jq 'del(.vars) | .compatibility_flags=["nodejs_compat"] |
+          config="community/production/.rankings-deploy-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}.json"
+          output="$(mktemp "${RUNNER_TEMP}/psva-wrangler.XXXXXX")"
+          trap 'rm -f "$config" "$output"' EXIT
+          # Domains and routes are managed separately in Cloudflare.
+          jq 'del(.vars, .route, .routes) | .keep_vars=true | .compatibility_flags=["nodejs_compat"] |
             .d1_databases[0].database_id="908af517-0abd-4213-85e2-fad67bdbc037"' \
             community/production/wrangler.accounts.json.example > "$config"
-          npx --yes wrangler@4.74.0 deploy --config "$config" --keep-vars
+          wrangler() { npx --yes wrangler@4.74.0 "$@" --config "$config"; }
+          WRANGLER_OUTPUT_FILE_PATH="$output" wrangler versions upload
+          version_id="$(jq -ers '
+            map(select(.type == "version-upload" and .worker_name == "psvitaalive-accounts")
+                | .version_id | strings
+                | select(test("^[0-9a-fA-F]{8}(-[0-9a-fA-F]{4}){3}-[0-9a-fA-F]{12}$")))
+            | if length == 1 then .[0] else error("Expected exactly one Accounts version ID") end
+          ' "$output")"
+          wrangler versions deploy "${version_id}@100" --yes
       - name: Verify anonymous Accounts reads
         run: |
           set -euo pipefail
