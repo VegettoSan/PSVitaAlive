@@ -319,6 +319,117 @@ def repository_icon(repo, tag, app_id, default_branch=""):
     return None, {}
 
 
+SCREENSHOT_FORMATS = {"PNG": ".png", "JPEG": ".jpg", "WEBP": ".webp"}
+SCREENSHOT_FOLDERS = {"screenshot", "screenshots", "screen", "screens", "screen-shot",
+                      "screen-shots", "screen-shot-gallery", "capture", "captures", "captura",
+                      "capturas", "shot", "shots", "gallery", "galeria", "preview", "previews",
+                      "gameplay", "pantallazos", "captures-ecran", "capturas-de-pantalla"}
+SCREENSHOT_PLATFORM_FOLDER = re.compile(r"(?:(?:ps-vita|psvita|vita|ps-tv|pstv)-(?:screenshots?|screens|captures?)|"
+                                        r"(?:screenshots?|screens|captures?)-(?:ps-vita|psvita|vita|ps-tv|pstv))")
+SCREENSHOT_EXCLUDED_FOLDERS = {"sce-sys", "livearea", "vendor", "third-party", "external",
+                               "extern", "ext", "dependencies", "submodules", "node-modules",
+                               "test", "tests", "fixtures", "icons", "logos", "banners",
+                               "sprites", "textures", "fonts"}
+SCREENSHOT_NAME = re.compile(r"(?:screen-?shot|(?:screen|capture|captura)-?\d|"
+                             r"gameplay|in-?game|title-?screen|preview(?:-?\d|$))")
+SCREENSHOT_DECORATION = re.compile(r"(?:^|-)(?:pic0|bg[0-9]*|background|logo|badge|"
+                                  r"icon[0-9]*|banner|sprite|texture|font|thumbnail|cover|"
+                                  r"avatar|loading|overlay|button|cursor|spinner)(?:-|$)")
+
+
+def screenshot_tokens(name):
+    return re.sub(r"[\s_.-]+", "-", name.casefold()).strip("-")
+
+
+def screenshot_format(raw):
+    """Return a safe extension for verified original bytes; never relabel HTML."""
+    if not 0 < len(raw) <= MAX_MEDIA:
+        return None
+    try:
+        with Image.open(io.BytesIO(raw)) as image:
+            fmt = SCREENSHOT_FORMATS.get(image.format)
+            if (fmt is None or not 0 < image.width <= 4096 or not 0 < image.height <= 4096
+                    or image.width * image.height > 12_000_000 or getattr(image, "is_animated", False)):
+                return None
+            image.verify()
+        with Image.open(io.BytesIO(raw)) as image:
+            image.load()
+        return fmt
+    except (ValueError, OSError, SyntaxError, Image.DecompressionBombError):
+        return None
+
+
+def repository_screenshots(repo, tag, app_id, default_branch="", orbit_hints=(), *, extra_skip=()):
+    """Find real captures on the release ref, then fall back to the official default branch."""
+    refs = list(dict.fromkeys(ref for ref in (tag, default_branch)
+                              if isinstance(ref, str) and re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_./+-]{0,99}", ref)
+                              and not any(part in ("", ".", "..") for part in ref.split("/"))))
+    hints = {u for u in list(orbit_hints)[:20] if isinstance(u, str)} if isinstance(orbit_hints, (list, tuple)) else set()
+    deadline = time.monotonic() + 15
+    attempts = 0
+    for ref in refs:
+        if time.monotonic() >= deadline:
+            break
+        try:
+            tree = api_json(repo, "git/trees/" + quote(ref, safe="") + "?recursive=1")
+        except (ValueError, OSError, requests.RequestException):
+            continue
+        rows = tree.get("tree", []) if isinstance(tree, dict) else []
+        if not isinstance(rows, list):
+            continue
+        candidates = []
+        prefix = "https://raw.githubusercontent.com/" + repo + "/" + quote(ref, safe="") + "/"
+        for row in rows:
+            if not isinstance(row, dict) or row.get("type") != "blob" or row.get("mode") != "100644":
+                continue
+            path, size, blob = row.get("path"), row.get("size"), row.get("sha")
+            if (not isinstance(path, str) or len(path) > 280
+                    or not path.lower().endswith((".png", ".jpg", ".jpeg", ".webp"))
+                    or any(c in path for c in ("\\", "%", "?", "#")) or any(ord(c) < 32 for c in path)
+                    or type(size) is not int or not 0 < size <= MAX_MEDIA
+                    or not isinstance(blob, str) or not re.fullmatch(r"[0-9a-f]{40}", blob)):
+                continue
+            parts = path.split("/")
+            if len(parts) > 10 or any(p in ("", ".", "..") or p.startswith(".") for p in parts):
+                continue
+            folders = {screenshot_tokens(p) for p in parts[:-1]}
+            filename = screenshot_tokens(Path(parts[-1]).stem)
+            if folders & SCREENSHOT_EXCLUDED_FOLDERS or SCREENSHOT_DECORATION.search(filename):
+                continue
+            url = prefix + quote(path, safe="/")
+            hinted = any(h in hints for h in (url, "https://raw.githubusercontent.com/" + repo + "/" + ref + "/" + path))
+            gallery = bool(folders & SCREENSHOT_FOLDERS
+                           or any(SCREENSHOT_PLATFORM_FOLDER.fullmatch(p) for p in folders))
+            if not (hinted or gallery or SCREENSHOT_NAME.search(filename)):
+                continue
+            rank = 0 if gallery else 1 if hinted else 2
+            candidates.append((rank, path.casefold(), url, size, blob))
+        shots, media, seen = [], {}, set(extra_skip)
+        for _, _, url, size, blob in sorted(candidates):
+            if len(shots) == 5 or attempts >= 12 or time.monotonic() >= deadline:
+                break
+            attempts += 1
+            try:
+                raw = public_bytes(url, MAX_MEDIA)
+                if len(raw) != size or hashlib.sha1(f"blob {size}\0".encode() + raw).hexdigest() != blob:
+                    continue  # Stale branch or bytes do not match the repository tree.
+                extension = screenshot_format(raw)
+                if extension is None:
+                    continue
+            except (ValueError, OSError, requests.RequestException):
+                continue
+            digest = hashlib.sha256(raw).hexdigest()
+            if digest in seen:
+                continue
+            seen.add(digest)
+            dest = Path("apps/media") / app_id / (digest + extension)
+            media[dest] = raw
+            shots.append(CANONICAL + dest.as_posix())
+        if shots:
+            return shots, media
+    return [], {}
+
+
 def plan_one(root, spec, entry, new_author=None):
     app_id, tid = spec["id"], spec["title_id"]
     require(re.fullmatch(r"[a-z0-9][a-z0-9-]{0,70}", app_id), "Invalid app ID")
@@ -376,6 +487,15 @@ def plan_one(root, spec, entry, new_author=None):
         if icon is None:
             icon = category_icon(root, category)
             print("Category fallback icon:", app_id, icon, flush=True)
+        drafts = entry.get("app_draft") or {}
+        repo_shots, repo_media = repository_screenshots(repo, spec["tag"], app_id,
+            metadata.get("default_branch", ""), drafts.get("screenshots", ()),
+            extra_skip=(Path(icon).stem,))
+        if repo_shots:
+            # The VPK icon stays authoritative; package backgrounds are fallback only.
+            media = {path: raw for path, raw in media.items() if CANONICAL + path.as_posix() not in shots}
+            media.update(repo_media)
+            shots = repo_shots
     app = {k: spec[k] for k in ("id", "title_id", "name", "description", "long_description",
                                 "author_ids", "category_id", "subcategory_ids", "requirements", "status")}
     if spec.get("license"):

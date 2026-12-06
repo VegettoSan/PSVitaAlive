@@ -231,6 +231,54 @@ class ImportTests(unittest.TestCase):
         self.assertEqual(len(media), 1)
         self.assertTrue(reader.call_args.args[0].startswith("https://raw.githubusercontent.com/dev/demo/v1/"))
 
+    @staticmethod
+    def screenshot_blob(path, raw):
+        return {"path": path, "type": "blob", "mode": "100644", "size": len(raw),
+                "sha": hashlib.sha1(f"blob {len(raw)}\0".encode() + raw).hexdigest()}
+
+    def test_repository_gallery_variants_and_only_verified_bytes(self):
+        img = io.BytesIO()
+        Image.new("RGB", (320, 180), "yellow").save(img, "JPEG")
+        jpg = img.getvalue()
+        web = io.BytesIO()
+        Image.new("RGB", (320, 180), "purple").save(web, "WEBP")
+        webp = web.getvalue()
+        gallery = {"docs/screenshots/bay-city.jpg": jpg, "media/Vita-Screens/nivel 1.webp": webp,
+                   "Screens/duplicate.jpeg": jpg, "docs/images/scene.png": png("blue"),
+                   "docs/screenshots/banner.png": png("red"), "tests/screenshots/no.png": png("white"),
+                   "sce_sys/livearea/contents/bg.png": png("gray"),
+                   "docs/screenshots/broken.png": b"<html>not an image</html>"}
+        tree = {"tree": [self.screenshot_blob(path, raw) for path, raw in gallery.items()]}
+        from urllib.parse import unquote
+        root = "https://raw.githubusercontent.com/dev/demo/v1.0/"
+        def fetch(url, limit):
+            self.assertTrue(url.startswith(root))
+            return gallery[unquote(url.removeprefix(root))]
+        hints = [root + "docs/images/scene.png",
+                 "https://raw.githubusercontent.com/other/repo/v1.0/screenshot.png"]
+        with patch.object(imp, "api_json", return_value=tree) as api, \
+             patch.object(imp, "public_bytes", side_effect=fetch) as reader:
+            shots, media = imp.repository_screenshots("dev/demo", "v1.0", "demo", "main", hints)
+        self.assertEqual({p.suffix for p in media}, {".jpg", ".webp", ".png"})
+        self.assertEqual(len(shots), 3)
+        self.assertEqual(set(media.values()), {jpg, webp, gallery["docs/images/scene.png"]})
+        api.assert_called_once_with("dev/demo", "git/trees/v1.0?recursive=1")
+        self.assertNotIn(root + "docs/screenshots/banner.png", [x.args[0] for x in reader.call_args_list])
+
+    def test_default_branch_when_release_captures_unavailable(self):
+        raw = png("blue")
+        good = {"tree": [self.screenshot_blob("assets/gameplay-01.png", raw)]}
+        bad = {"tree": [self.screenshot_blob("screens/a.png", png("red"))]}
+        with patch.object(imp, "api_json", side_effect=[bad, good]) as api, \
+             patch.object(imp, "public_bytes", return_value=raw) as fetch:
+            shots, media = imp.repository_screenshots("dev/demo", "v1.0", "demo", "main")
+        self.assertEqual(len(shots), 1)
+        self.assertEqual(list(media.values()), [raw])
+        self.assertIn("/main/", fetch.call_args.args[0])
+        self.assertEqual(api.call_count, 2)
+        with patch.object(imp, "api_json", side_effect=imp.GitHubResourceNotFound("missing")):
+            self.assertEqual(imp.repository_screenshots("dev/demo", "v1.0", "demo", "main"), ([], {}))
+
     def test_multilingual_vpk_title_survives_import_and_archive_identity(self):
         # Use a real synthetic VPK/SFO and execute the full staging path.
         title = "云音"
@@ -245,6 +293,7 @@ class ImportTests(unittest.TestCase):
             z.writestr("sce_sys/param.sfo", raw)
             z.writestr("eboot.bin", b"fixture")
             z.writestr("sce_sys/icon0.png", png("red"))
+            z.writestr("sce_sys/livearea/contents/bg.png", png("black"))
         payload = buffer.getvalue()
         digest = hashlib.sha256(payload).hexdigest()
         spec = {**self.spec, "id": "yunyin", "title_id": tid, "name": "YUNYIN",
@@ -265,10 +314,23 @@ class ImportTests(unittest.TestCase):
             (root/"registry/retired_ids.json").write_text(json.dumps({"apps":{"ids":[],"title_ids":[]},"authors":{"ids":[]}}))
             (root/"authors/dev.json").write_text(json.dumps({"id":"dev","name":"dev"}))
             (root/"categories/media.json").write_text(json.dumps({"id":"media","subcategories":[{"id":"music-player"}]}))
-            with patch.object(imp, "api_json", side_effect=[{"id":123,"full_name":"dev/demo"},release]), \
+            upstream = png("blue")
+            tree = {"tree": [self.screenshot_blob("docs/screenshots/goals.png", upstream)]}
+            with patch.object(imp, "api_json", side_effect=[{"id":123,"full_name":"dev/demo"},release,tree]), \
                  patch.object(imp, "official_asset_metadata", return_value=(len(payload), digest)), \
+                 patch.object(imp, "public_bytes", return_value=upstream), \
                  patch.object(imp, "download_source", side_effect=download):
                 app, media = imp.plan_one(root, spec, entry)
+            self.assertEqual(set(media.values()), {png("red"), upstream})
+            self.assertEqual(app["screenshots"], [imp.CANONICAL + "apps/media/yunyin/" +
+                                                  hashlib.sha256(upstream).hexdigest() + ".png"])
+            with patch.object(imp, "api_json", side_effect=[{"id":123,"full_name":"dev/demo"},release,{"tree":[]}]), \
+                 patch.object(imp, "official_asset_metadata", return_value=(len(payload), digest)), \
+                 patch.object(imp, "download_source", side_effect=download):
+                fallback, fallback_media = imp.plan_one(root, spec, entry)
+            self.assertEqual(set(fallback_media.values()), {png("red"), png("black")})
+            self.assertEqual(fallback["icon"], app["icon"])
+            self.assertEqual(len(fallback["screenshots"]), 1)
             with patch.object(imp, "api_json", side_effect=[{"id":123,"full_name":"dev/demo"},release]), \
                  patch.object(imp, "download_source") as forbidden_download:
                 with self.assertRaisesRegex(ValueError, "Enrichment and current release differ"):
