@@ -89,9 +89,9 @@ public:
  void shutdown();
  bool requestCatalogRanking();
  void requestManualCatalogRefresh(){
-  rankingManualPending_=true;rankingRefresh_.change(catalogFactsNow_);
+  rankingRefresh_.change(catalogFactsNow_);
  }
- bool catalogRefreshInCommunity()const{return rankingManualPending_||rankingManualJob_;}
+ bool catalogRefreshInCommunity()const{return rankingRefresh_.pending||rankingRefreshJob_;}
  bool catalogRefreshReady()const{return thread_<0&&rankingRefresh_.ready(catalogFactsNow_);}
  bool catalogRankingAvailable()const{return rankingReady_;}
  bool automaticCatalogSnapshotReady()const{
@@ -150,7 +150,7 @@ private:
  unsigned rankingAttempts_=0;
  CatalogRankings rankingVisible_,rankingReceived_;
  CatalogSummaryRefresh rankingRefresh_;
- bool rankingManualPending_=false,rankingManualJob_=false;
+ bool rankingRefreshJob_=false;
  struct LocalRank {CatalogRankRow row;uint64_t at=0;};
  std::map<std::string,LocalRank,std::less<>> rankingLocal_;
  void confirmedRankChange(const std::string& id,CatalogRankRow row,uint64_t now);

@@ -11500,14 +11500,15 @@ void FullCatalogScreen::tickCommunity(){
     const bool anonymousRatings=communityVisible_&&communityRatings_&&
         !(communityBetaMode_&&community_.betaLinked());
     // Keep the startup snapshot running across grid/detail navigation, but
-    // let Community take priority unless Triangle explicitly asked for the summary.
+    // Community's own reads come first. A requested summary can then complete
+    // without making the user close the panel.
     const bool summaryAllowed=snapshotAllowed&&(!communityVisible_||community_.catalogRefreshInCommunity());
     community_.tick(id,allowed,true,receiptAllowed||queuedReceiptAllowed,
         summaryAllowed,canReadQueue,anonymousRatings);
     if(rankingWanted&&!snapshotAllowed&&state_.mode!=UiMode::FULL_CATALOG){
         pendingCatalogOrder_=CatalogOrder::Default;catalogRankingRequested_=false;
     }
-    if(summaryAllowed&&community_.catalogRefreshReady()&&
+    if(!communityVisible_&&summaryAllowed&&community_.catalogRefreshReady()&&
        (snapshotIdle||allowed))community_.requestCatalogRanking();
     if(snapshotIdle){
         if(rankingWanted&&community_.catalogRankingAvailable()){
@@ -11631,6 +11632,12 @@ void FullCatalogScreen::tickCommunity(){
             replies,communityCursor_,false,false,false,communityPageTotal_);
         if(!communityPageRequested_&&community_.commentStatus()=="COMM_PAGE_ERROR")communityPageRequested_=true;
     }
+    // After the visible page/histogram has had first use of the worker,
+    // flush one coalesced summary while this view remains open.
+    if(summaryAllowed&&community_.catalogRefreshReady()&&
+       !community_.betaCommentSending()&&!community_.betaRatingSending()&&
+       !communityDraftPreview_&&!communityStickerPicker_&&!keyboard_.active())
+        community_.requestCatalogRanking();
 }
 void FullCatalogScreen::handleCommunityInput(uint32_t pressed){
     if(communityAccountOnly_){

@@ -413,8 +413,10 @@ assert "community_.invalidateCommentCache(communityAppId_);" in src
 assert "accountStatsCache_.clear();commentCache_.clearAccount();" in net
 assert "accountStatsCache_.get(wanted_)" in net and "if(candidate&&!force)" in net
 assert "if(candidate&&!stage_&&!passiveCommentJob_)" in net
-assert "if(refresh){rankingRefresh_.consume();rankingManualPending_=false;}" in net
+assert "if(refresh)rankingRefresh_.consume();" in net
 assert "summaryAllowed&&community_.catalogRefreshReady()" in queue_poll
+assert "return rankingRefresh_.pending||rankingRefreshJob_;" in (root / "include/network/community_preview.hpp").read_text(encoding="utf-8")
+assert queue_poll.rfind("catalogRefreshReady()")>queue_poll.rfind("requestBetaStats()")
 assert "community_.requestManualCatalogRefresh();" in refresh
 assert "(!communityVisible_||community_.catalogRefreshInCommunity())" in queue_poll
 assert "mergeConfirmedRankRow(row->second,local.row)" in net

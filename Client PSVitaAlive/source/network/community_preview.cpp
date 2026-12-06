@@ -274,7 +274,7 @@ void CommunityPreview::tick(const std::string& id,bool allowed,bool loadPublicSt
     // A cancelled transfer can already have reached the Worker. Count it.
     rankingRetryAt_=now+5000000ULL;
    }
-   rankingReceived_.clear();catalogRanking_=false;rankingManualJob_=false;
+   rankingReceived_.clear();catalogRanking_=false;rankingRefreshJob_=false;
   }else if(betaJob_!=BetaJob::none){
    finishBeta(now,(trial||restoring||active_==wanted_)&&!cancel_.load());
   }else if(active_==wanted_&&!cancel_.load()){
@@ -351,12 +351,12 @@ bool CommunityPreview::requestCatalogRanking(){
  const bool refresh=catalogRefreshReady();
  if(!candidate||thread_>=0||(!refresh&&(rankingReady_||catalogFactsNow_<rankingRetryAt_)))return false;
  rankingFailed_=false;rankingReceivedValid_=false;rankingReceivedSummary_=false;rankingReceived_.clear();
- rankingManualJob_=refresh&&rankingManualPending_;
- if(refresh){rankingRefresh_.consume();rankingManualPending_=false;}
+ rankingRefreshJob_=refresh;
+ if(refresh)rankingRefresh_.consume();
  else ++rankingAttempts_;
  rankingRetryAt_=catalogFactsNow_+60000000ULL;
  if(start(false,false,false,false,true))return true;
- catalogRanking_=false;rankingManualJob_=false;rankingFailed_=true;return false;
+ catalogRanking_=false;rankingRefreshJob_=false;rankingFailed_=true;return false;
 }
 void CommunityPreview::refresh(){if(thread_<0){publicStatsCache_.forget(wanted_);attempted_=false;due_=0;}}
 bool CommunityPreview::sendTest(){return !candidate&&start(true);}
