@@ -27,7 +27,7 @@
     "icon0.png",
     "SOURCES.txt"
   ],
-  "status": "CREATING",
+  "status": "PUBLISHED_VERIFIED",
   "created_at": "2026-12-06T18:05:45+00:00",
   "source_spec": {
     "automatic": true,
@@ -42,5 +42,6 @@
     "size": 4710326,
     "sha256": "9436203f4afcdebbc6d3e5dd86e7eb764825d3d1e3aba205eb451ad8e6b93ee3",
     "creator": "NDRW"
-  }
+  },
+  "completed_at": "2026-12-06T19:22:15+00:00"
 }
