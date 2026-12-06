@@ -1086,13 +1086,13 @@
     "v": "0.1-prototype (pre-release)",
     "vd": "2026-12-03",
     "sz": 840788,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/parappa2-vita/e569a87fc7d8bec823725fc9e9d6aa89d95534025c2d8cfa4aec66488af9c76b.png",
+    "ic": "https://archive.org/download/psvitaalive-parappa2-vita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/parappa2-vita/03417b43f6ff490d923eb9bb5946f2a7315882ff00a9a14f945f9bb8d07306c0.jpg",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/parappa2-vita/696094f29bf0c074f0a630ee008c786189bab2447ce52c22989843bf1b8b8f65.jpg",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/parappa2-vita/9696d55d59700d4dd03fd7787cfd6e81797ce92eeb6cc2464e90b83e902d5b9c.jpg",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/parappa2-vita/f3bfebe79b6a61e70ea67de19aa79ca0e1420970fff6851d6813880c397814cb.jpg",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/parappa2-vita/310726915266f020ded5e98024ff1b091b1bb9b839497dfb827410817d85a818.jpg"
+      "https://archive.org/download/psvitaalive-parappa2-vita/shot_01.jpg",
+      "https://archive.org/download/psvitaalive-parappa2-vita/shot_02.jpg",
+      "https://archive.org/download/psvitaalive-parappa2-vita/shot_03.jpg",
+      "https://archive.org/download/psvitaalive-parappa2-vita/shot_04.jpg",
+      "https://archive.org/download/psvitaalive-parappa2-vita/shot_05.jpg"
     ],
     "sn": "Orbit",
     "si": "gh:1479842688",
@@ -1107,7 +1107,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/PKpro4/parappa2-vita/releases/download/v0.1-prototype/parappa2-vita-v0.1-prototype.vpk",
+        "u": "https://archive.org/download/psvitaalive-parappa2-vita/parappa2-vita%200.1-prototype%20-pre-release--1d6e05ad8fe6af0394a96390.vpk",
         "rec": true
       }
     ]
