@@ -15,7 +15,7 @@
   ],
   "v": "0.4.0",
   "vd": "2026-12-06",
-  "req": "Requires a homebrew-enabled PS Vita and your own PC copy of Fallout: New Vegas. Use the matching v0.4.0 Windows Cooker to prepare or update the data, then transfer the cooked folder to ux0:data/newvitas/cooked/.",
+  "req": "Requires a homebrew-enabled PS Vita. For manual setup from your own PC copy of Fallout: New Vegas, use the v0.4.0 Windows Cooker and transfer the cooked folder to ux0:data/newvitas/cooked/.",
   "sz": 14921642,
   "st": "Archive",
   "l": [
@@ -33,10 +33,14 @@
       "sz": 104991003
     },
     {
-      "t": "Other",
-      "n": "Game Files (manual)",
+      "t": "Game Files",
+      "n": "Game Files",
       "u": "https://archive.org/download/new-vitas-nvts00001/Game%20Files%20for%20PSVA.zip",
-      "sz": 8063900425
+      "sz": 8063900425,
+      "xp": "ux0:data/",
+      "ips": [
+        "newvitas/cooked"
+      ]
     },
     {
       "t": "Documentation",
