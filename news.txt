@@ -1,8 +1,11 @@
-id: 2026-12-05-0225-final
+id: 2026-12-06-0225-service-notice
 title: PSVitaAlive 02.25 - Community Update
 enabled: true
 
 ---
+
+## Community service notice
+Comments and ratings may be temporarily unavailable today. You can still browse the catalog and download files. There’s no need to reinstall the app.
 
 # PSVitaAlive 02.25 is available!
 
