@@ -1266,6 +1266,9 @@
     "FNAF40001": {
       "version": "v.0.1.0"
     },
+    "FNAFSCN01": {
+      "version": "1.0.8"
+    },
     "FNAFW0RLD": {
       "version": "v.1.0"
     },
@@ -3024,6 +3027,9 @@
     "RETBUBMKR": {
       "version": "v.1.0"
     },
+    "RETROBOWL": {
+      "version": "1.0"
+    },
     "RETROFLOW": {
       "version": "8.5.0"
     },
@@ -3690,6 +3696,9 @@
     "SYOBONCAT": {
       "version": "v.1.0"
     },
+    "T64V00009": {
+      "version": "1.0"
+    },
     "TAMA99999": {
       "version": "v.0.1"
     },
@@ -3743,6 +3752,9 @@
     },
     "TIEE00000": {
       "version": "v.1.0"
+    },
+    "TLMN00001": {
+      "version": "1.0"
     },
     "TLOL00020": {
       "version": "v.1.0"
