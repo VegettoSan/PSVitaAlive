@@ -36,6 +36,16 @@
       "n": "VPK",
       "u": "https://archive.org/download/psvitaalive-pes-2010-ios-vita/pes-2010-ios-vita%20v0.1-preview.vpk",
       "rec": true
+    },
+    {
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/psvitaalive-pes-2010-ios-vita/13%20-%20PES-2010%201.1.0%20-%20Game%20Files%20for%20PSVA.zip",
+      "sz": 90267651,
+      "xp": "ux0:data/",
+      "ips": [
+        "pes2010ios"
+      ]
     }
   ]
 }
