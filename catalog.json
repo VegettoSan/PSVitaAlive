@@ -1,5 +1,46 @@
 [
   {
+    "id": "air-vita",
+    "tid": "AIRV00001",
+    "n": "AirVita",
+    "d": "Homebrew to connect PS vita to a mac using air play",
+    "ld": "PS Vita homebrew that turns the console into an **AirPlay display for the Mac** (screen mirroring with sound) and a **controller** for the Mac's games.",
+    "aids": [
+      "hide1983"
+    ],
+    "cid": "networking",
+    "sids": [
+      "wireless-display",
+      "streaming"
+    ],
+    "req": "- By hand: install AirVita.vpk with VitaShell, and replace ur0:tai/vita_ns_controller.skprx. Then restart the Vita.",
+    "st": "Archive",
+    "v": "1.07",
+    "vd": "2026-12-06",
+    "sz": 3558907,
+    "ic": "https://archive.org/download/psvitaalive-air-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-air-vita/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1475495384",
+    "su": "https://github.com/hide1983/air-vita",
+    "rp": "https://github.com/hide1983/air-vita/releases/tag/v1.01",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/hide1983/air-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/hide1983/air-vita/releases/download/v1.07/AirVita.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "black-vita",
     "tid": "BLCK00001",
     "n": "BLACK",
@@ -545,47 +586,6 @@
     "su": "https://github.com/josephinoo/vitaForge",
     "rp": "https://github.com/josephinoo/vitaForge/releases",
     "ua": "2026-08-13T15:34:48.323857+00:00"
-  },
-  {
-    "id": "air-vita",
-    "tid": "AIRV00001",
-    "n": "AirVita",
-    "d": "Homebrew to connect PS vita to a mac using air play",
-    "ld": "PS Vita homebrew that turns the console into an **AirPlay display for the Mac** (screen mirroring with sound) and a **controller** for the Mac's games.",
-    "aids": [
-      "hide1983"
-    ],
-    "cid": "networking",
-    "sids": [
-      "wireless-display",
-      "streaming"
-    ],
-    "req": "- By hand: install AirVita.vpk with VitaShell, and replace ur0:tai/vita_ns_controller.skprx. Then restart the Vita.",
-    "st": "Archive",
-    "v": "1.05",
-    "vd": "2026-12-04",
-    "sz": 3552121,
-    "ic": "https://archive.org/download/psvitaalive-air-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-air-vita/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1475495384",
-    "su": "https://github.com/hide1983/air-vita",
-    "rp": "https://github.com/hide1983/air-vita/releases/tag/v1.01",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/hide1983/air-vita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-air-vita/air-vita%20v1.05.vpk",
-        "rec": true
-      }
-    ]
   },
   {
     "id": "destroyallhumans2-vita",
