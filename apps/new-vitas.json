@@ -1,0 +1,58 @@
+{
+  "id": "new-vitas",
+  "tid": "NVTS00001",
+  "n": "New Vitas",
+  "d": "Unofficial native port of Fallout: New Vegas for PlayStation Vita.",
+  "ld": "A clean-room Vita port built around NVForever’s simulation and a native Rust engine and renderer. This prerelease includes an updated V.A.T.S. interface, smoother world streaming, and support for texture layers.",
+  "aids": [
+    "elpepi21"
+  ],
+  "cid": "ports",
+  "sids": [
+    "rpg",
+    "open-world",
+    "action"
+  ],
+  "v": "0.4.0",
+  "vd": "2026-12-06",
+  "req": "Requires a homebrew-enabled PS Vita and your own PC copy of Fallout: New Vegas. Use the matching v0.4.0 Windows Cooker to prepare or update the data, then transfer the cooked folder to ux0:data/newvitas/cooked/. An older cooked folder should be updated before use.",
+  "sz": 14921642,
+  "st": "Archive",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/new-vitas-nvts00001/newvitas-v0.4.0.vpk",
+      "sz": 14921642,
+      "rec": true
+    },
+    {
+      "t": "Other",
+      "n": "Windows Cooker",
+      "u": "https://github.com/elpepi21/NVForever/releases/download/v0.4.0/nvvcooker.v0.4.0.zip",
+      "sz": 104991003
+    },
+    {
+      "t": "Documentation",
+      "n": "Installation guide",
+      "u": "https://github.com/elpepi21/NVForever#install-and-play"
+    },
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/elpepi21/NVForever"
+    },
+    {
+      "t": "Official Website",
+      "n": "Release notes",
+      "u": "https://github.com/elpepi21/NVForever/releases/tag/v0.4.0"
+    }
+  ],
+  "ic": "https://archive.org/download/new-vitas-nvts00001/icon0.png",
+  "ss": [
+    "https://archive.org/download/new-vitas-nvts00001/shot0.png"
+  ],
+  "sn": "Manual",
+  "su": "https://github.com/elpepi21/NVForever",
+  "rp": "https://github.com/elpepi21/NVForever/releases/tag/v0.4.0"
+}
