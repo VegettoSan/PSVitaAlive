@@ -16,9 +16,9 @@
   "v": "1.1.9",
   "vd": "2026-12-05",
   "sz": 7351172,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/wolffsstore/904816b7cd2806091d48c2baafa8be02221dc0f1b3c28b066c14c9dbc28a8dac.png",
+  "ic": "https://archive.org/download/psvitaalive-wolffsstore/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/wolffsstore/462e8b5e302c857da19b04732d7cdbd40e24555cd795fbeb32b4798b8b8b1adf.png"
+    "https://archive.org/download/psvitaalive-wolffsstore/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:1457798769",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/WolffsRoom/WolffsStore/releases/download/v1.1.9/WolffsStore.vpk",
+      "u": "https://archive.org/download/psvitaalive-wolffsstore/wolffsstore%20v1.1.9.vpk",
       "rec": true
     }
   ]
