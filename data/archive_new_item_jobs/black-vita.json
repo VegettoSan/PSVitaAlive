@@ -1,12 +1,12 @@
 {
   "app_id": "black-vita",
   "identifier": "psvitaalive-black-vita",
-  "source_url": "https://github.com/HenryKun55/black-vita/releases/download/v0.3.1/black.vpk",
+  "source_url": "https://github.com/HenryKun55/black-vita/releases/download/v0.8.0/black.vpk",
   "files": {
-    "black-vita v0.3.1.vpk": {
-      "size": 9383707,
-      "md5": "3fd310427e5cd4d5ef495bd88260fa45",
-      "sha256": "6703cf66d3e4e776962eafc33d7f32607d92cf2cfdc0fb7022c582c5d1a7304a"
+    "black-vita v0.8.0.vpk": {
+      "size": 9612401,
+      "md5": "3bfe1a51b9a0ac36ff9cb796054573ba",
+      "sha256": "84cc2e95e2f368608d698dca2bfeeee7961eb91e51c7e619a7ccf33d8d05fae0"
     },
     "icon0.png": {
       "size": 15865,
@@ -25,8 +25,8 @@
     },
     "SOURCES.txt": {
       "size": 802,
-      "md5": "fa4b54c5e411b8ac02ebc3b4d774b587",
-      "sha256": "06a8ff72238f3bdf35a2500da44375781f1826927a2e9a27145f4d7ce235ead0"
+      "md5": "1bb0d94d351d8bd56c2705e47fe18b49",
+      "sha256": "c5e778b3a2ab8005f2cbc81e57b1e0a58731944d88ecce33904acb51af2256b4"
     }
   },
   "media": {
@@ -35,22 +35,29 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/black-vita/a38de376f70afac860bbb19c7c3a1e3d5dd4d5a21baacdf3bbe6aa2767246f45.png": "shot_02.png"
   },
   "attempted": [
-    "black-vita v0.3.1.vpk"
+    "black-vita v0.8.0.vpk"
   ],
   "status": "CREATING",
-  "created_at": "2026-12-04T16:45:04+00:00",
+  "created_at": "2026-12-06T04:22:22+00:00",
   "source_spec": {
     "automatic": true,
     "title_id": "BLCK00001",
     "name": "BLACK",
     "search_title": "BLACK",
-    "version": "0.3.1",
+    "version": "0.8.0",
     "repo": "HenryKun55/black-vita",
-    "tag": "v0.3.1",
+    "tag": "v0.8.0",
     "asset": "black.vpk",
-    "url": "https://github.com/HenryKun55/black-vita/releases/download/v0.3.1/black.vpk",
-    "size": 9383707,
-    "sha256": "6703cf66d3e4e776962eafc33d7f32607d92cf2cfdc0fb7022c582c5d1a7304a",
+    "url": "https://github.com/HenryKun55/black-vita/releases/download/v0.8.0/black.vpk",
+    "size": 9612401,
+    "sha256": "84cc2e95e2f368608d698dca2bfeeee7961eb91e51c7e619a7ccf33d8d05fae0",
     "creator": "HenryKun55"
+  },
+  "previous_first_uploads": {
+    "black-vita v0.3.1.vpk": {
+      "size": 9383707,
+      "md5": "3fd310427e5cd4d5ef495bd88260fa45",
+      "sha256": "6703cf66d3e4e776962eafc33d7f32607d92cf2cfdc0fb7022c582c5d1a7304a"
+    }
   }
 }
