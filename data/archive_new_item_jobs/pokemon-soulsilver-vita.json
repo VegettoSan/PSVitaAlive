@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/Arfatnaik0/CLN-Pokemon-HGSS-PSvita/main/images/SoulSilver-1.png": "shot_01.png"
   },
   "attempted": [
-    "pokemon-soulsilver-vita v0.9.2.vpk"
+    "pokemon-soulsilver-vita v0.9.2.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-06T23:53:38+00:00",
