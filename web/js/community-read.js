@@ -30,8 +30,10 @@
         return {enabled: manifest.enabled, entries};
     }
 
-    function createReader({fetcher = global.fetch, root = PUBLIC_ORIGIN, route = "/v1", stickers = false} = {}) {
-        async function get(path, validate, fallbackOnBadQuery = false) {
+    function createReader({fetcher = global.fetch, root = PUBLIC_ORIGIN, route = "/v1", stickers = false, compact = false} = {}) {
+        let compactEnabled=compact, requestStickers=stickers;
+        let compactProbe, compactEstablished=false;
+        async function get(path, validate, onBadQuery) {
             const controller = new AbortController();
             const timer = setTimeout(() => controller.abort(), 9000);
             try {
@@ -39,7 +41,7 @@
                     method: "GET", credentials: "omit", redirect: "error",
                     cache: "no-store", signal: controller.signal
                 });
-                if (res.status === 400 && fallbackOnBadQuery) return get(path.replace(/&stickers=1$/, ""), validate);
+                if (res.status === 400 && onBadQuery) return get(onBadQuery(), validate);
                 if (res.status === 404) return null;
                 if (!res.ok) throw new Error("Community read failed");
                 const length = Number(res.headers.get("content-length"));
@@ -63,7 +65,7 @@
             const base = replies ? route + "/comments/" : route + "/apps/";
             const path = base + encodeURIComponent(id) + "/" + kind + "?limit=" + PAGE_SIZE +
                 (cursor ? "&cursor=" + encodeURIComponent(cursor) : "");
-            return get(stickers ? path + "&stickers=1" : path, data => {
+            return readPage(path, data => {
                 if (data?.[replies ? "root_id" : "app_id"] !== id ||
                     !Array.isArray(data.items) || data.items.length > PAGE_SIZE ||
                     !(data.next_cursor === null || cursorOK(data.next_cursor)) ||
@@ -81,7 +83,29 @@
                     }
                 }
                 return data;
-            }, stickers);
+            });
+        }
+
+        async function readPage(path, validate) {
+            if (compactProbe) await compactProbe;
+            const withStickers = requestStickers ? path + "&stickers=1" : path;
+            if (compactEnabled) {
+                const request = get(withStickers + "&view=compact", validate, () => {
+                    compactEnabled = false;
+                    return withStickers; // Keep sticker negotiation on the older Worker.
+                });
+                // If views request pages together, share the first negotiation so
+                // only one request probes an older server before downgrading.
+                if (compactEstablished) return request;
+                const probe = request.then(() => { compactEstablished = compactEnabled; }, () => {});
+                compactProbe = probe;
+                try { return await request; }
+                finally { if (compactProbe === probe) compactProbe = undefined; }
+            }
+            return get(withStickers, validate, requestStickers ? () => {
+                requestStickers = false;
+                return path;
+            } : undefined);
         }
 
         return {
@@ -110,7 +134,7 @@
         const preview = global.PSVITAALIVE_CONFIG?.communityPreviewSameOrigin === true;
         if (production === preview) return;
         reader ??= preview ? createReader({root: ""})
-            : createReader({root: ACCOUNTS_ORIGIN, route: "/v1/accounts", stickers: true});
+            : createReader({root: ACCOUNTS_ORIGIN, route: "/v1/accounts", stickers: true, compact: true});
         const doc = panel.ownerDocument;
         const find = id => panel.querySelector("#" + id);
         const participate = find("community-participate");

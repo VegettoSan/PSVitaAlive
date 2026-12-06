@@ -161,6 +161,30 @@ test('older Accounts endpoints can reject sticker negotiation without breaking r
     assert.equal(calls.length,2);
     assert.match(calls[1].url,/replies\?limit=6$/);
 });
+test('compact Accounts readings preserve stickers and negotiate old Workers only once', async () => {
+    const origin="https://accounts.vegettosandev.com", route="/v1/accounts";
+    const {reader,calls}=harness(url => {
+        if(url.includes("&view=compact")) return json({error:"Invalid comment page parameters"},{status:400});
+        return url.includes("/replies?")
+            ? json({root_id:"a-root",items:[{...sample,body:"",sticker_id:"0000"}],next_cursor:null})
+            : json({app_id:id,items:[{...sample,body:"",sticker_id:"0000"}],next_cursor:null});
+    },{root:origin,route,stickers:true,compact:true});
+    const [roots,replies]=await Promise.all([reader.comments(id),reader.replies("a-root","next_cursor")]);
+    assert.equal(roots.value.items[0].sticker_id,"0000");
+    assert.equal(replies.value.items[0].sticker_id,"0000");
+    assert.equal(calls.length,3);
+    assert.equal(calls.filter(c=>c.url.endsWith("&view=compact")).length,1);
+    assert.ok(calls.every(c=>c.url.includes("&stickers=1")));
+    assert.match(calls[2].url,/replies\?limit=6&cursor=next_cursor&stickers=1$/);
+});
+test('compact reader does not retry service outages or unknown apps', async () => {
+    for(const status of [404,503]){
+        const {reader,calls}=harness(()=>json({}, {status}),{compact:true,stickers:true});
+        if(status===404) assert.equal(await reader.comments(id),null);
+        else await assert.rejects(reader.comments(id),/Community read failed/);
+        assert.equal(calls.length,1);
+    }
+});
 test('only canonical same-site manifest PNGs are accepted', () => {
     const box = {};
     vm.runInNewContext(source,box);
