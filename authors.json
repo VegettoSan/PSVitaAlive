@@ -8231,6 +8231,20 @@
     "ic": "https://github.com/noword.png"
   },
   {
+    "id": "nox",
+    "n": "nox",
+    "av": "https://avatars.githubusercontent.com/u/358097639?v=4",
+    "b": "Developer",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/noxgp"
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "noxgp",
     "n": "noxgp",
     "b": "Developer",
@@ -8361,6 +8375,20 @@
         "n": "Buscar autor",
         "u": "https://github.com/search?q=oldsport099&type=users",
         "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
+    "id": "omegamix475689-bot",
+    "n": "omegamix475689-bot",
+    "av": "https://avatars.githubusercontent.com/u/317132317?v=4",
+    "b": "Developer",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/omegamix475689-bot"
       }
     ],
     "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
@@ -9819,6 +9847,20 @@
       }
     ],
     "ic": "https://github.com/SemvdH.png"
+  },
+  {
+    "id": "sennabrady",
+    "n": "SennaBrady",
+    "av": "https://github.com/SennaBrady.png",
+    "b": "PS Vita homebrew porter.",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/SennaBrady"
+      }
+    ],
+    "ic": "https://github.com/SennaBrady.png"
   },
   {
     "id": "sergiossantiago",

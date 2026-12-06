@@ -492,6 +492,45 @@
     ]
   },
   {
+    "id": "retro-bowl",
+    "tid": "RETROBOWL",
+    "n": "Retro Bowl",
+    "d": "Unofficial PS Vita port of the Android version of Retro Bowl (New Star Games). No game files included: bring your own APK.",
+    "ld": "A patched YoYo Loader build that runs the Android GameMaker runtime (libyoyo.so) of Retro Bowl natively on the PS Vita. Fixes for the newer GameMaker runtime include extra bionic imports, clock, errno and condition-variable fixes, and a fast APK asset index for quick menus. No game files are included or distributed: you need your own legally obtained copy of Retro Bowl for Android. Copy its armeabi-v7a APK to ux0:data/gms/RETROBOWL/game.apk. The first boot decodes the game's textures and caches them in ux0:data/gms/RETROBOWL/assets/, so later boots are faster.",
+    "aids": [
+      "sennabrady"
+    ],
+    "cid": "ports",
+    "sids": [
+      "sports",
+      "engine-port"
+    ],
+    "v": "1.0",
+    "vd": "2026-12-05",
+    "req": "- kubridge.skprx and fd_fix.skprx in ux0:tai/ (under *KERNEL).\n- libshacccg.suprx.\n- Your own Retro Bowl Android APK (armeabi-v7a, tested with 1.6.28), copied to ux0:data/gms/RETROBOWL/game.apk.\n- About 150 MB free on ux0: for the APK, texture cache and compiled shaders.",
+    "sz": 3079949,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/SennaBrady/retrobowl-vita/releases/download/v1.0/RetroBowl-BYO.vpk",
+        "sz": 3079949,
+        "rec": true
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/SennaBrady/retrobowl-vita/tree/retrobowl"
+      }
+    ],
+    "ss": [
+      "https://github.com/SennaBrady/retrobowl-vita/releases/download/v1.0/screenshot-gameplay.png"
+    ],
+    "rp": "https://github.com/SennaBrady/retrobowl-vita/releases/tag/v1.0",
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/ports.png"
+  },
+  {
     "id": "visincy",
     "tid": "VISN00001",
     "n": "Visincy",
@@ -828,6 +867,51 @@
     "ss": [
       "https://archive.org/download/re4-psvita/shot0.png"
     ]
+  },
+  {
+    "id": "t64v",
+    "tid": "T64V00009",
+    "n": "T64V - Tetris 64",
+    "d": "Native PS Vita and PlayStation TV port of the Japan-only Nintendo 64 release of Tetris 64.",
+    "ld": "Play Regular Tetris in A-Type, B-Type or C-Type, plus Giga Tetris and Bio Tetris without the original sensor. PlayStation TV supports 2-4 local players in Regular Tetris and two in Bio Tetris. Single-player rankings save on both devices. This independent fan port was developed with substantial AI assistance and tested on both handheld Vita and PlayStation TV. It reads original game resources from a ROM supplied by the player.",
+    "aids": [
+      "t64ncollection"
+    ],
+    "cid": "ports",
+    "sids": [
+      "puzzle"
+    ],
+    "v": "1.0",
+    "vd": "2026-12-04",
+    "req": "Requires a homebrew-enabled Vita or PlayStation TV and a player-supplied compatible Japanese Tetris 64 ROM in ux0:/data/T64V/ (z64, v64 or n64). Multiplayer requires PlayStation TV and paired controllers.",
+    "sz": 465202,
+    "st": "Verified",
+    "ic": "https://raw.githubusercontent.com/T64NCollection/T64V-Release/v1.0/sce_sys/icon0.png",
+    "ss": [
+      "https://raw.githubusercontent.com/T64NCollection/T64V-Release/v1.0/screenshots/single-player.png",
+      "https://raw.githubusercontent.com/T64NCollection/T64V-Release/v1.0/screenshots/multiplayer.png",
+      "https://raw.githubusercontent.com/T64NCollection/T64V-Release/v1.0/screenshots/bio-tetris.png"
+    ],
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/T64NCollection/T64V-Release/releases/download/v1.0/T64V_v1.0.vpk",
+        "rec": true,
+        "sz": 465202
+      },
+      {
+        "t": "Repository",
+        "n": "Source repository",
+        "u": "https://github.com/T64NCollection/T64V-Release"
+      },
+      {
+        "t": "Documentation",
+        "n": "Installation and requirements",
+        "u": "https://github.com/T64NCollection/T64V-Release/blob/main/INSTALLATION.md"
+      }
+    ],
+    "rp": "https://github.com/T64NCollection/T64V-Release/releases/tag/v1.0"
   },
   {
     "id": "udraw-gametablet-network-bridge",
@@ -1865,6 +1949,46 @@
     ]
   },
   {
+    "id": "southern-poker",
+    "tid": "TLMN00001",
+    "n": "Southern Poker (Tien Len)",
+    "d": "A Vietnamese card game based on the traditional Tien Len (Thirteen) rules.",
+    "ld": "TienLen is a Vietnamese card game based on the popular traditional game Tien Len, also known as Thirteen. Play cards strategically, outsmart your opponents, and be the first to get rid of all your cards. Enjoy this classic Vietnamese card game on your PlayStation Vita.",
+    "aids": [
+      "omegamix475689-bot"
+    ],
+    "cid": "games",
+    "sids": [
+      "card"
+    ],
+    "v": "1.0",
+    "vd": "2026-12-02",
+    "req": "Homebrew-enabled PlayStation Vita.",
+    "sz": 11612665,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/omegamix475689-bot/Tien-Len-Mien-Nam-PSVITA-/releases/download/V1.0/TienLen-V1.0.vpk",
+        "sz": 11612665,
+        "rec": true
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/omegamix475689-bot/Tien-Len-Mien-Nam-PSVITA-"
+      }
+    ],
+    "rp": "https://github.com/omegamix475689-bot/Tien-Len-Mien-Nam-PSVITA-/releases/tag/V1.0",
+    "su": "https://github.com/omegamix475689-bot/Tien-Len-Mien-Nam-PSVITA-",
+    "sn": "GitHub",
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/games.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/games.png"
+    ]
+  },
+  {
     "id": "super-mario-galaxy",
     "tid": "SMGV00001",
     "n": "Super Mario Galaxy",
@@ -2565,6 +2689,63 @@
     "su": "https://github.com/GalvarinoDev/daggerfall-unity-vita/",
     "rp": "https://github.com/GalvarinoDev/daggerfall-unity-vita/releases/tag/v0.4.2",
     "dl": 0
+  },
+  {
+    "id": "five-nights-at-freddy-s-1",
+    "tid": "FNAFSCN01",
+    "n": "Five Nights at Freddy's 1",
+    "d": "Unofficial native PS Vita port of Five Nights at Freddy's.",
+    "ld": "A native PS Vita port based on Android 2.0.7, featuring Nights 1–6, Custom Night, touch controls, remappable buttons, local saves, and subtitles.",
+    "aids": [
+      "nox"
+    ],
+    "cid": "ports",
+    "sids": [
+      "horror"
+    ],
+    "v": "1.0.8",
+    "vd": "2026-11-30",
+    "req": "Homebrew-enabled PS Vita. Game data prepared locally from a supported Android 2.0.7 copy using the PC Data Tool. The installation guide covers Windows, macOS, and Linux.",
+    "sz": 479776,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/noxgp/fnaf1_ps_vita/releases/download/v1.0.8/FNAF1-Vita-v1.0.8.vpk",
+        "sz": 479776,
+        "rec": true
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub repository",
+        "u": "https://github.com/noxgp/fnaf1_ps_vita"
+      },
+      {
+        "t": "Documentation",
+        "n": "Installation guide",
+        "u": "https://github.com/noxgp/fnaf1_ps_vita#installation"
+      },
+      {
+        "t": "Other",
+        "n": "Data Tool (PC)",
+        "u": "https://github.com/noxgp/fnaf1_ps_vita/releases/download/v1.0.8/FNAF1-Data-Tool-v1.0.8.zip",
+        "sz": 203199
+      },
+      {
+        "t": "Issues",
+        "n": "Report a bug",
+        "u": "https://github.com/noxgp/fnaf1_ps_vita/issues"
+      }
+    ],
+    "sn": "GitHub",
+    "su": "https://github.com/noxgp/fnaf1_ps_vita",
+    "rp": "https://github.com/noxgp/fnaf1_ps_vita/releases/tag/v1.0.8",
+    "cl": "Update 8 (Vita APP_VER 00.30). Faster office panning and revised panorama; full-resolution camera feeds are cached. Improved loading and transition timing, texture diagnostics, and Vita options.",
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/ports.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/ports.png"
+    ]
   },
   {
     "id": "guitar-rock-tour-2-ios-vita",

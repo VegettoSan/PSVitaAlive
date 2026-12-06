@@ -49,5 +49,9 @@
   "sn": "GitHub",
   "su": "https://github.com/noxgp/fnaf1_ps_vita",
   "rp": "https://github.com/noxgp/fnaf1_ps_vita/releases/tag/v1.0.8",
-  "cl": "Update 8 (Vita APP_VER 00.30). Faster office panning and revised panorama; full-resolution camera feeds are cached. Improved loading and transition timing, texture diagnostics, and Vita options."
+  "cl": "Update 8 (Vita APP_VER 00.30). Faster office panning and revised panorama; full-resolution camera feeds are cached. Improved loading and transition timing, texture diagnostics, and Vita options.",
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/ports.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/ports.png"
+  ]
 }
