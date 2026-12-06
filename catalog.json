@@ -231,7 +231,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/noxgp/fnaf3_ps_vita/releases/download/v1.0.2/FNaF3_Vita_v1.0.2.vpk",
+        "u": "https://archive.org/download/psvitaalive-fnaf3-ps-vita/fnaf3-ps-vita%20v1.0.2.vpk",
         "rec": true
       }
     ]
@@ -514,6 +514,75 @@
         "rec": true
       }
     ]
+  },
+  {
+    "id": "vitaflux",
+    "tid": "VITAFLUX",
+    "n": "vitaflux",
+    "d": "Night Light for PS Vita: warm screen tint with an on/off switch, warmth and tone sliders in the Quick Menu, 24/7 or scheduled in Settings",
+    "ld": "A taiHEN plugin that warms the screen like f.lux / Android Night Light. Hold PS for an on/off switch, a warmth slider (4000 K to 1900 K) and a tone slider that blends from Natural through Amber, Sunset and Ember to Red. Settings > Sound & Display > vitaflux: always on (24/7) or a custom schedule with gradual transitions, tone, Night backlight (lowers the PS Vita 2000 backlight below Sony's minimum), optional dimming, restore after reboot. It adjusts the display's own colour levels (no overlay). Works on PS Vita 2000 (LCD) and PS Vita 1000 (OLED), firmware 3.60 and 3.65; Night backlight is PS Vita 2000 only. PS TV not supported.",
+    "aids": [
+      "originalflava"
+    ],
+    "cid": "plugins",
+    "sids": [
+      "display",
+      "quick-menu"
+    ],
+    "v": "0.0.5",
+    "vd": "2026-12-06",
+    "req": "- HENkaku/Ensō with taiHEN (firmware 3.60-3.74)\n- QuickMenuReborn V2.5 installed (ur0:tai/QuickMenuReborn.suprx under *main, qmr_plugin.rco in ur0:QuickMenuReborn/)\n- vitaflux.suprx goes in ur0:QuickMenuReborn/ (or in ux0:QuickMenuReborn/ if that folder exists: QuickMenuReborn reads ux0 first) and is NOT listed in config.txt\n- Don't combine with other colour plugins (VitaBrightEX filter, VitaDisplayCalibration colour profiles)\n- Updating from 0.0.2 or older: replace all three files; from 0.0.4 only vitaflux.suprx changed\n- Night backlight works on PS Vita 2000 only (use Dim on a 1000)\n- If anything goes wrong, hold L while the Vita boots to skip all plugins",
+    "sz": 34955,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/originalflava/vitaflux",
+        "rec": true
+      },
+      {
+        "t": "Plugin",
+        "n": "vitaflux.skprx (kernel, required)",
+        "u": "https://github.com/originalflava/vitaflux/releases/download/v0.0.5/vitaflux.skprx",
+        "sz": 7308,
+        "xp": "ur0:tai/",
+        "sec": "*KERNEL",
+        "ln": "ur0:tai/vitaflux.skprx",
+        "rq": true
+      },
+      {
+        "t": "Plugin",
+        "n": "vitaflux_settings.suprx (Settings page)",
+        "u": "https://github.com/originalflava/vitaflux/releases/download/v0.0.5/vitaflux_settings.suprx",
+        "sz": 18929,
+        "xp": "ur0:tai/",
+        "sec": "*NPXS10015",
+        "ln": "ur0:tai/vitaflux_settings.suprx",
+        "rq": true
+      },
+      {
+        "t": "Plugin",
+        "n": "vitaflux.suprx (Quick Menu, loaded by QuickMenuReborn)",
+        "u": "https://github.com/originalflava/vitaflux/releases/download/v0.0.5/vitaflux.suprx",
+        "sz": 17193,
+        "xp": "ur0:QuickMenuReborn/",
+        "sec": "none",
+        "rq": true
+      },
+      {
+        "t": "Download",
+        "n": "ZIP (all files + INSTALL.txt)",
+        "u": "https://github.com/originalflava/vitaflux/releases/download/v0.0.5/vitaflux-0.0.5.zip",
+        "sz": 34955
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/originalflava/vitaflux/main/docs/vitaflux.png",
+    "ss": [
+      "https://raw.githubusercontent.com/originalflava/vitaflux/main/docs/vitaflux.png",
+      "https://raw.githubusercontent.com/originalflava/vitaflux/main/docs/2026-12-04-020101.png"
+    ],
+    "rp": "https://github.com/originalflava/vitaflux/releases/tag/v0.0.5"
   },
   {
     "id": "vitatube",
@@ -1502,75 +1571,6 @@
         "rec": true
       }
     ]
-  },
-  {
-    "id": "vitaflux",
-    "tid": "VITAFLUX",
-    "n": "vitaflux",
-    "d": "Night Light for PS Vita: warm screen tint with an on/off switch, warmth and tone sliders in the Quick Menu, 24/7 or scheduled in Settings",
-    "ld": "A taiHEN plugin that warms the screen like f.lux / Android Night Light. Hold PS for an on/off switch, a warmth slider (4000 K to 1900 K) and a tone slider that blends from Natural through Amber, Sunset and Ember to Red. Settings > Sound & Display > vitaflux: always on (24/7) or a custom schedule with gradual transitions, tone, Night backlight (lowers the PS Vita 2000 backlight below Sony's minimum), optional dimming, restore after reboot. It adjusts the display's own colour levels (no overlay). Tested on PS Vita 2000 (LCD); untested on PS Vita 1000 (OLED); PS TV not supported.",
-    "aids": [
-      "originalflava"
-    ],
-    "cid": "plugins",
-    "sids": [
-      "display",
-      "quick-menu"
-    ],
-    "v": "0.0.2",
-    "vd": "2026-12-04",
-    "req": "- HENkaku/Ensō with taiHEN (firmware 3.60-3.74)\n- QuickMenuReborn V2.5 installed (ur0:tai/QuickMenuReborn.suprx under *main, qmr_plugin.rco in ur0:QuickMenuReborn/)\n- vitaflux.suprx goes in ur0:QuickMenuReborn/ and is NOT listed in config.txt\n- Don't combine with other colour plugins (VitaBrightEX filter, VitaDisplayCalibration colour profiles)\n- Updating from 0.0.1: replace all three files\n- Tested on PS Vita 2000 only; untested on PS Vita 1000\n- If anything goes wrong, hold L while the Vita boots to skip all plugins",
-    "sz": 34650,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/originalflava/vitaflux",
-        "rec": true
-      },
-      {
-        "t": "Plugin",
-        "n": "vitaflux.skprx (kernel, required)",
-        "u": "https://github.com/originalflava/vitaflux/releases/download/v0.0.2/vitaflux.skprx",
-        "sz": 7308,
-        "xp": "ur0:tai/",
-        "sec": "*KERNEL",
-        "ln": "ur0:tai/vitaflux.skprx",
-        "rq": true
-      },
-      {
-        "t": "Plugin",
-        "n": "vitaflux_settings.suprx (Settings page)",
-        "u": "https://github.com/originalflava/vitaflux/releases/download/v0.0.2/vitaflux_settings.suprx",
-        "sz": 18682,
-        "xp": "ur0:tai/",
-        "sec": "*NPXS10015",
-        "ln": "ur0:tai/vitaflux_settings.suprx",
-        "rq": true
-      },
-      {
-        "t": "Plugin",
-        "n": "vitaflux.suprx (Quick Menu, loaded by QuickMenuReborn)",
-        "u": "https://github.com/originalflava/vitaflux/releases/download/v0.0.2/vitaflux.suprx",
-        "sz": 17097,
-        "xp": "ur0:QuickMenuReborn/",
-        "sec": "none",
-        "rq": true
-      },
-      {
-        "t": "Download",
-        "n": "ZIP (all files + INSTALL.txt)",
-        "u": "https://github.com/originalflava/vitaflux/releases/download/v0.0.2/vitaflux-0.0.2.zip",
-        "sz": 34650
-      }
-    ],
-    "ic": "https://raw.githubusercontent.com/originalflava/vitaflux/main/docs/vitaflux.png",
-    "ss": [
-      "https://raw.githubusercontent.com/originalflava/vitaflux/main/docs/vitaflux.png",
-      "https://raw.githubusercontent.com/originalflava/vitaflux/main/docs/2026-12-04-020101.png"
-    ],
-    "rp": "https://github.com/originalflava/vitaflux/releases/tag/v0.0.2"
   },
   {
     "id": "parappa2-vita",
