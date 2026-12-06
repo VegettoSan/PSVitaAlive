@@ -16831,6 +16831,46 @@
     ]
   },
   {
+    "id": "nfs3vita",
+    "tid": "NFS3VITA1",
+    "n": "NFS3VITA",
+    "d": "Need for Speed III: Hot Pursuit, on the PS Vita",
+    "ld": "Need for Speed III: Hot Pursuit, on the PS Vita",
+    "aids": [
+      "ndrw"
+    ],
+    "cid": "ports",
+    "sids": [
+      "racing"
+    ],
+    "req": "- Copy the fedata and gamedata folders of your game to ux0:data/nfs3vita/\n- Copy the fedata and gamedata folders of your game (CD or installed game) to ux0:data/nfs3vita/.",
+    "st": "Archive",
+    "v": "release-1.0",
+    "vd": "2026-10-17",
+    "sz": 4710326,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nfs3vita/870f88378ecbc06b3306df0f5c73a8e8e23b5d810c220aef44d6ecb6c81cf5eb.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nfs3vita/870f88378ecbc06b3306df0f5c73a8e8e23b5d810c220aef44d6ecb6c81cf5eb.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1423801445",
+    "su": "https://github.com/NDRWhun/NFS3VITA",
+    "rp": "https://github.com/NDRWhun/NFS3VITA/releases/tag/release-1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/NDRWhun/NFS3VITA"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/NDRWhun/NFS3VITA/releases/download/release-1.0/NFS3VITA-1.0.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "street-fighter-iv-ce",
     "tid": "SF4CE0000",
     "n": "Street Fighter IV CE",
