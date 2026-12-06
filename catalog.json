@@ -435,6 +435,67 @@
     ]
   },
   {
+    "id": "nfsu2-pacmanics",
+    "tid": "NFSU2PAC1",
+    "n": "NFSU2 PacmanicS",
+    "d": "Need for Speed Underground 2 port for PS Vita featuring near-locked 30 FPS, Online Free Roam, multiplayer rankings, an integrated auto-updater and the PacmanicS Trainer Menu.",
+    "ld": "Need for Speed Underground 2 returns to the PlayStation Vita with the PacmanicS port, based on the recompiled PC version and extensively optimized for a console-like handheld experience.\n\nFeatures:\n- Near-locked 30 FPS at stock clock speeds\n- Original offline career and Quick Race\n- Online multiplayer with a dedicated PacmanicS Master Server\n- Shared Online Free Roam in Bayview with one-on-one Outrun challenges\n- Free Cam with HUD-free photos\n- Eligible race lobbies can be minimized while recent chat remains visible\n- Online rankings and persistent player identities\n- No registration or EA account required\n- Integrated automatic updater\n- PacmanicS Trainer Menu with optional intro skipping\n- PlayStation-style controls and button prompts\n- Original soundtrack, videos and multilingual support\n\nThe project is actively maintained with ongoing performance improvements and new features.",
+    "aids": [
+      "pacmanics"
+    ],
+    "cid": "ports",
+    "sids": [
+      "arcade",
+      "racing",
+      "open-world"
+    ],
+    "v": "0.4",
+    "vd": "2026-12-06",
+    "req": "Homebrew-enabled PS Vita with VitaShell installed.\n\nCompatible original NFS Underground 2 PC game files must be placed in ux0:data/NFSU2/.\n\nInternet connection required for online multiplayer and automatic updates. Offline gameplay is supported.\n\nNo overclocking or fourth CPU core activation required.",
+    "sz": 14445382,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://pacmanics.com/ps-vita/nfs-underground-2/vitaalive/nfsu2-vita-v0.4-20261206.vpk",
+        "sz": 14445382,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files (Multilingual + All Cars)",
+        "u": "https://archive.org/download/nfsu2-pc-game-data-for-pacmanics-vita-port-speed2.exe/NFSU2_Data_for_PacmanicS_Vita_Port.zip",
+        "xp": "ux0:data/",
+        "ips": [
+          "NFSU2"
+        ]
+      },
+      {
+        "t": "Official Website",
+        "n": "Official PacmanicS Website",
+        "u": "https://pacmanics.com/ps-vita/nfs-underground-2/"
+      },
+      {
+        "t": "Community",
+        "n": "Instagram",
+        "u": "https://www.instagram.com/pacmanics/"
+      }
+    ],
+    "ic": "https://pacmanics.com/ps-vita/nfs-underground-2/NFSU2-PacmanicS-Bubble-128x128.png",
+    "ss": [
+      "https://pacmanics.com/ps-vita/nfs-underground-2/vitaalive/1.png",
+      "https://pacmanics.com/ps-vita/nfs-underground-2/vitaalive/2.png",
+      "https://pacmanics.com/ps-vita/nfs-underground-2/vitaalive/3.png",
+      "https://pacmanics.com/ps-vita/nfs-underground-2/vitaalive/4.png",
+      "https://pacmanics.com/ps-vita/nfs-underground-2/vitaalive/5.png"
+    ],
+    "sn": "PacmanicS",
+    "su": "https://pacmanics.com",
+    "rp": "https://pacmanics.com/ps-vita/nfs-underground-2/",
+    "cl": "- Added shared Online Free Roam in Bayview and one-on-one Outrun challenges.\n- Added Free Cam with HUD-free photos.\n- Eligible race lobbies can now be minimized while recent chat remains visible on the HUD.\n- New saves use ux0:data/NFSU2/SAVEGAMES; saves from other ports remain in their original folders."
+  },
+  {
     "id": "towers-rebuilt-vita",
     "tid": "LOTR00002",
     "n": "The Towers Rebuilt",
@@ -1058,6 +1119,106 @@
     "ss": [
       "https://archive.org/download/NFSUG2_VITA/shot0.png"
     ]
+  },
+  {
+    "id": "pokemon-heartgold-vita",
+    "tid": "PKMNHG001",
+    "n": "Pokemon HeartGold",
+    "d": "Native single-screen 16:9 widescreen PS Vita port of Pokemon HeartGold.",
+    "ld": "Native-speed single-screen 16:9 widescreen (960x544) PlayStation Vita port of Pokemon HeartGold (PKMNHG001), powered by static AOT ARMv5->ARMv7-A recompilation, native ARM7 HLE, PlayStation button prompts, and hardware-accelerated vitaGL (SGX543MP4+) 3D rendering across all 4 Vita CPU cores.",
+    "aids": [
+      "arfatnaik0"
+    ],
+    "cid": "ports",
+    "sids": [
+      "adventure",
+      "rpg"
+    ],
+    "v": "0.9.2",
+    "vd": "2026-12-05",
+    "req": "libshacccg.suprx (required), CapUnlocker (recommended for 4-core performance), Game Files in ux0:data/PKMNHG/",
+    "sz": 22907179,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Arfatnaik0/CLN-Pokemon-HGSS-PSvita/releases/download/v0.9.2/Pokemon-HeartGold-v0.9.2.vpk",
+        "sz": 22907179,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/pokemon-soul-silver-data/Pokemon-HeartGold-Data.zip",
+        "sz": 60824519,
+        "xp": "ux0:data/",
+        "ips": [
+          "PKMNHG"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "Source",
+        "u": "https://github.com/Arfatnaik0/CLN-Pokemon-HGSS-PSvita"
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/Arfatnaik0/CLN-Pokemon-HGSS-PSvita/main/images/Home-screen.png",
+    "ss": [
+      "https://raw.githubusercontent.com/Arfatnaik0/CLN-Pokemon-HGSS-PSvita/main/images/HeartGold-1.png",
+      "https://raw.githubusercontent.com/Arfatnaik0/CLN-Pokemon-HGSS-PSvita/main/images/HeartGold-2.png",
+      "https://raw.githubusercontent.com/Arfatnaik0/CLN-Pokemon-HGSS-PSvita/main/images/HeartGold-3.png"
+    ],
+    "dsz": 60824519
+  },
+  {
+    "id": "pokemon-soulsilver-vita",
+    "tid": "PKMNSS001",
+    "n": "Pokemon SoulSilver",
+    "d": "Native single-screen 16:9 widescreen PS Vita port of Pokemon SoulSilver.",
+    "ld": "Native-speed single-screen 16:9 widescreen (960x544) PlayStation Vita port of Pokemon SoulSilver (PKMNSS001), powered by static AOT ARMv5->ARMv7-A recompilation, native ARM7 HLE, PlayStation button prompts, and hardware-accelerated vitaGL (SGX543MP4+) 3D rendering across all 4 Vita CPU cores.",
+    "aids": [
+      "arfatnaik0"
+    ],
+    "cid": "ports",
+    "sids": [
+      "adventure",
+      "rpg"
+    ],
+    "v": "0.9.2",
+    "vd": "2026-12-05",
+    "req": "libshacccg.suprx (required), CapUnlocker (recommended for 4-core performance), Game Files in ux0:data/PKMNSS/",
+    "sz": 22919907,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Arfatnaik0/CLN-Pokemon-HGSS-PSvita/releases/download/v0.9.2/Pokemon-SoulSilver-v0.9.2.vpk",
+        "sz": 22919907,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/pokemon-soul-silver-data/Pokemon-SoulSilver-Data.zip",
+        "sz": 60824927,
+        "xp": "ux0:data/",
+        "ips": [
+          "PKMNSS"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "Source",
+        "u": "https://github.com/Arfatnaik0/CLN-Pokemon-HGSS-PSvita"
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/Arfatnaik0/CLN-Pokemon-HGSS-PSvita/main/images/Home-screen.png",
+    "ss": [
+      "https://raw.githubusercontent.com/Arfatnaik0/CLN-Pokemon-HGSS-PSvita/main/images/SoulSilver-1.png"
+    ],
+    "dsz": 60824927
   },
   {
     "id": "retro-bowl",

@@ -8633,6 +8633,39 @@
     "ic": "https://github.com/OsirizX.png"
   },
   {
+    "id": "pacmanics",
+    "n": "PacmanicS",
+    "av": "https://avatars.githubusercontent.com/u/234399792?v=4",
+    "b": "Independent developer focused on game ports, reverse engineering, static recompilation and performance optimization. Developer of the Need for Speed Underground 2 PacmanicS Edition for PS Vita, featuring custom online multiplayer services and integrated updates.",
+    "l": [
+      {
+        "t": "Official Website",
+        "n": "PacmanicS",
+        "u": "https://pacmanics.com",
+        "rec": true
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/PacmanicS",
+        "rec": false
+      },
+      {
+        "t": "Community",
+        "n": "Instagram",
+        "u": "https://www.instagram.com/pacmanics/",
+        "rec": false
+      },
+      {
+        "t": "Community",
+        "n": "X",
+        "u": "https://x.com/PacmanicS",
+        "rec": false
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "papileno",
     "n": "papileno",
     "av": "https://avatars.githubusercontent.com/u/346637778?v=4",
