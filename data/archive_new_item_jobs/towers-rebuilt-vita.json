@@ -1,0 +1,50 @@
+{
+  "app_id": "towers-rebuilt-vita",
+  "identifier": "psvitaalive-towers-rebuilt-vita",
+  "source_url": "https://github.com/maxxieheart/towers-rebuilt-vita/releases/download/v1.0/LOTR.vpk",
+  "files": {
+    "towers-rebuilt-vita v1.0.vpk": {
+      "size": 1744705,
+      "md5": "e7fd997039ee3ec2a9c6b43cb3ce2600",
+      "sha256": "affef9123e85f13e29f5abfe0baa682b77c863bb9275c4590efd5808d1b8e512"
+    },
+    "icon0.png": {
+      "size": 6026,
+      "md5": "a093f6c5c68e1e5efd458c5018143c18",
+      "sha256": "014cd12681ce7574cf17608d65e119b4206b9de49d1beac8e9365aec30005b2d"
+    },
+    "shot_01.png": {
+      "size": 21571,
+      "md5": "303fd456ce9fc0cc3e2e9f07aa5baf73",
+      "sha256": "e60e034210d58e34e1ccd84a28f3c44ab56a47f173f6a1f77480dbcf102755b0"
+    },
+    "SOURCES.txt": {
+      "size": 691,
+      "md5": "d8dd2aace35dcd843204bb11de77ba05",
+      "sha256": "3e3a40d48c9298f769a9efc180ac7fbe39083b8f43aae3d0ee42b910d7dc8c6c"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/towers-rebuilt-vita/014cd12681ce7574cf17608d65e119b4206b9de49d1beac8e9365aec30005b2d.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/towers-rebuilt-vita/e60e034210d58e34e1ccd84a28f3c44ab56a47f173f6a1f77480dbcf102755b0.png": "shot_01.png"
+  },
+  "attempted": [
+    "towers-rebuilt-vita v1.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-06T19:34:27+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "LOTR00002",
+    "name": "The Towers Rebuilt",
+    "search_title": "The Towers Rebuilt",
+    "version": "1.0",
+    "repo": "maxxieheart/towers-rebuilt-vita",
+    "tag": "v1.0",
+    "asset": "LOTR.vpk",
+    "url": "https://github.com/maxxieheart/towers-rebuilt-vita/releases/download/v1.0/LOTR.vpk",
+    "size": 1744705,
+    "sha256": "affef9123e85f13e29f5abfe0baa682b77c863bb9275c4590efd5808d1b8e512",
+    "creator": "maxxieheart"
+  }
+}
