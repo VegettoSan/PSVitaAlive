@@ -1,0 +1,48 @@
+{
+  "id": "pokemon-heartgold-vita",
+  "tid": "PKMNHG001",
+  "n": "Pokemon HeartGold",
+  "d": "Native single-screen 16:9 widescreen PS Vita port of Pokemon HeartGold.",
+  "ld": "Native-speed single-screen 16:9 widescreen (960x544) PlayStation Vita port of Pokemon HeartGold (PKMNHG001), powered by static AOT ARMv5->ARMv7-A recompilation, native ARM7 HLE, PlayStation button prompts, and hardware-accelerated vitaGL (SGX543MP4+) 3D rendering across all 4 Vita CPU cores.",
+  "aids": [
+    "arfatnaik0"
+  ],
+  "cid": "ports",
+  "sids": [
+    "adventure",
+    "rpg"
+  ],
+  "v": "0.9.2",
+  "vd": "2026-12-05",
+  "req": "libshacccg.suprx (required), CapUnlocker (recommended for 4-core performance), Game Files in ux0:data/PKMNHG/",
+  "sz": 22907179,
+  "st": "Verified",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/Arfatnaik0/CLN-Pokemon-HGSS-PSvita/releases/download/v0.9.2/Pokemon-HeartGold-v0.9.2.vpk",
+      "sz": 22907179,
+      "rec": true
+    },
+    {
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/pokemon-soul-silver-data/Pokemon-HeartGold-Data.zip",
+      "sz": 60824519,
+      "xp": "ux0:data/"
+    },
+    {
+      "t": "Repository",
+      "n": "Source",
+      "u": "https://github.com/Arfatnaik0/CLN-Pokemon-HGSS-PSvita"
+    }
+  ],
+  "ic": "https://raw.githubusercontent.com/Arfatnaik0/CLN-Pokemon-HGSS-PSvita/main/images/Home-screen.png",
+  "ss": [
+    "https://raw.githubusercontent.com/Arfatnaik0/CLN-Pokemon-HGSS-PSvita/main/images/HeartGold-1.png",
+    "https://raw.githubusercontent.com/Arfatnaik0/CLN-Pokemon-HGSS-PSvita/main/images/HeartGold-2.png",
+    "https://raw.githubusercontent.com/Arfatnaik0/CLN-Pokemon-HGSS-PSvita/main/images/HeartGold-3.png"
+  ],
+  "dsz": 60824519
+}
