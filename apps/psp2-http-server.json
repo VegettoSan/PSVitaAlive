@@ -1,0 +1,40 @@
+{
+  "id": "psp2-http-server",
+  "tid": "PSWS00001",
+  "n": "PSP2-HTTP-Server",
+  "d": "With this application, PS Vita / PS TV acts as a simple HTTP server.",
+  "ld": "With this application, PS Vita / PS TV acts as a simple HTTP server.",
+  "aids": [
+    "princess-of-sleeping"
+  ],
+  "cid": "networking",
+  "sids": [
+    "server"
+  ],
+  "req": "- no data",
+  "st": "Legacy",
+  "v": "1.10",
+  "vd": "2020-06-12",
+  "sz": 8010,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/networking.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/networking.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:146272755",
+  "su": "https://github.com/Princess-of-Sleeping/PSP2-HTTP-Server",
+  "rp": "https://github.com/Princess-of-Sleeping/PSP2-HTTP-Server/releases/tag/v1.10",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/Princess-of-Sleeping/PSP2-HTTP-Server"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/Princess-of-Sleeping/PSP2-HTTP-Server/releases/download/v1.10/PSP2-HTTP-Server.vpk",
+      "rec": true
+    }
+  ]
+}

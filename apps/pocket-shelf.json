@@ -1,0 +1,44 @@
+{
+  "id": "pocket-shelf",
+  "tid": "POCKTSHLF",
+  "n": "Pocket Shelf",
+  "d": "Pocket Shelf is an app launcher designed to be used for PS Vita.",
+  "ld": "A launcher for the PS Vita. It lists the titles installed on the console (Vita games, homebrew, PlayStation Mobile, PSP and PS1 games, and system applications) and the games in your RetroArch playlists and Emu4Vita++ favourites, in tabs. Each title gets an icon and a backdrop, and it starts with one button press.",
+  "aids": [
+    "fthdgn-gh"
+  ],
+  "cid": "utilities",
+  "sids": [
+    "launcher"
+  ],
+  "req": "- Install pocket-shelf.vpk with VitaShell, or update from SELECT ▸ System ▸ Updates on the Beta channel. Your settings, categories, title changes, artwork and game data carry over. No rescan is needed.\n- PSN-format PSP EBOOTs start: PSP games stored as an EBOOT.PBP that holds a disc image (PlayStation Store games, and EBOOTs made from an ISO by conversion tools, which need the npdrm_free plugin) went back to Adrenaline's XMB and the Vita needed a hard reset. They now start the way the PSP system starts a PSN game, using a PBOOT.PBP update when one sits next to the EBOOT. Homebrew and PS1 EBOOTs start as before.\n- The Adrenaline plugin (ux0:/pspemu/seplugins/pocketshelf.prx) is updated for the EBOOT fix. Pocket Shelf replaces the old copy on the memory stick before the first PSP or PS1 launch after the update; you are not asked again. If Adrenaline is already running in the background, close it once so it loads the new plugin.\n- Return after a game. Both need a taiHEN plugin in the home screen (the\n- copy of the old config kept as config.txt.pocketshelf.bak. The Plugin row\n- removes it the same way. Return after a game always needs this plugin.\n- PlayStation; arcade and Neo Geo have none, as the core depends on the ROM\n- app, or put it as one line in ux0:/data/PocketShelf/steamgriddb.txt.",
+  "st": "Archive",
+  "v": "shelf-v0.6.1-beta.3",
+  "vd": "2026-11-22",
+  "sz": 2623836,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pocket-shelf/781013c6f32b88b4d2456e936198ee87174647be3c1cc77b70da9583207e5ad0.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pocket-shelf/fde245cdc736ba8130510668f9d5438882914d479e2133142bb7ac8e9f5b084d.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pocket-shelf/dd827c84c1f85370e1d306f9b829781dd38d8b5f0359747d0cb6010513d40d0d.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pocket-shelf/24ae76d1f16f7e4c8adc90711fa1a42e69f43c1696928c0405cb54d202d68163.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pocket-shelf/92be6f59d809a3dce1cd72b796d113298b3572ae7aee0a23699f43c9ac3f7a4b.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pocket-shelf/156aa6a298a42ab9bfb884cdd9d83beaf9f32efbe098341b685fde03d050be04.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1400557557",
+  "su": "https://github.com/fthdgn-gh/pocket-shelf",
+  "rp": "https://github.com/fthdgn-gh/pocket-shelf/releases/tag/shelf-v0.6.1-beta.3",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/fthdgn-gh/pocket-shelf"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/fthdgn-gh/pocket-shelf/releases/download/shelf-v0.6.1-beta.3/pocket-shelf.vpk",
+      "rec": true
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "app_id": "pocket-shelf",
+  "candidate_key": "gh:1400557557",
+  "repo": "fthdgn-gh/pocket-shelf",
+  "tag": "shelf-v0.6.1-beta.3",
+  "sha256": "6f001fcb2bf8c112279d103c7bb63f553724d104b223c9734312305e1c1e14ec"
+}

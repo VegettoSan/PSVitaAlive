@@ -150,6 +150,46 @@
     "rp": "https://github.com/elpepi21/NVForever/releases/tag/v0.4.0"
   },
   {
+    "id": "towers-rebuilt-vita",
+    "tid": "LOTR00002",
+    "n": "The Towers Rebuilt",
+    "d": "Unofficial readable C rewrite of LOTR: The Two Towers, ported to the PS Vita from XBOX",
+    "ld": "An unofficial, non-commercial port of *The Lord of the Rings: The Two Towers* (2002) to the PS Vita**. The game's code has been rewritten by hand as readable C, function by function, using the PS2 and Xbox releases as references. The Vita runs the rewritten game natively, with its own renderer, sound mixer and controls. It is not an emulator, and it is not a recompilation.",
+    "aids": [
+      "maxxieheart"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- This download contains no game data. You need your own copy of the game (USA retail; the Xbox disc, and the PS2 disc for the Vita's button pictures) and the steps in the README (https://github.com/maxxieheart/towers-rebuilt-vita#download) to extract it and copy it to your Vita.\n- A trophy pack with 22 trophies and its own icons (needs the NoTrpDrm plugin)\n- No game data and no original code are in this repository. You need your own, legally\n- videos and texts from files you extract from your own disc. Please don't ask for game files\n- with its own icons: still no game data. You still need your own discs and the steps below,\n- Install the downloaded LOTR.vpk and copy for-vita\\lotr into ux0:data (step 3 below).\n- To install it, add CapUnlocker.skprx under KERNEL in ur0:tai/config.txt and reboot.\n- Copy for-vita\\LOTR.vpk to ux0: and the folder for-vita\\lotr into ux0:data.\n- In VitaShell, highlight ux0:LOTR.vpk, press CROSS and choose Install.",
+    "st": "Archive",
+    "v": "1.0",
+    "vd": "2026-12-06",
+    "sz": 1744705,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/towers-rebuilt-vita/014cd12681ce7574cf17608d65e119b4206b9de49d1beac8e9365aec30005b2d.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/towers-rebuilt-vita/e60e034210d58e34e1ccd84a28f3c44ab56a47f173f6a1f77480dbcf102755b0.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1485837702",
+    "su": "https://github.com/maxxieheart/towers-rebuilt-vita",
+    "rp": "https://github.com/maxxieheart/towers-rebuilt-vita/releases/tag/v1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/maxxieheart/towers-rebuilt-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/maxxieheart/towers-rebuilt-vita/releases/download/v1.0/LOTR.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "uae4all2-hd-vita",
     "tid": "UAE4ALLHD",
     "n": "UAE4All2 HD",
@@ -791,6 +831,46 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://github.com/ai7en/Visincy/releases/download/build-19/Visincy.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "wolffsstore",
+    "tid": "WFFS00042",
+    "n": "Wolff's Store",
+    "d": "Official Wolff's Room client for PSVITA/PSTV.",
+    "ld": "on their existing feed to avoid showing installs without plugin advisories.",
+    "aids": [
+      "wolff"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "homebrew-store"
+    ],
+    "req": "- no data",
+    "st": "Archive",
+    "v": "1.1.9",
+    "vd": "2026-12-05",
+    "sz": 7351172,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/wolffsstore/904816b7cd2806091d48c2baafa8be02221dc0f1b3c28b066c14c9dbc28a8dac.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/wolffsstore/462e8b5e302c857da19b04732d7cdbd40e24555cd795fbeb32b4798b8b8b1adf.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1457798769",
+    "su": "https://github.com/WolffsRoom/WolffsStore",
+    "rp": "https://github.com/WolffsRoom/WolffsStore/releases/tag/v1.1.9",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/WolffsRoom/WolffsStore"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/WolffsRoom/WolffsStore/releases/download/v1.1.9/WolffsStore.vpk",
         "rec": true
       }
     ]
@@ -6588,6 +6668,50 @@
     "ic": "https://archive.org/download/gta-vc-vita/icon0.png",
     "ss": [
       "https://archive.org/download/gta-vc-vita/shot0.png"
+    ]
+  },
+  {
+    "id": "pocket-shelf",
+    "tid": "POCKTSHLF",
+    "n": "Pocket Shelf",
+    "d": "Pocket Shelf is an app launcher designed to be used for PS Vita.",
+    "ld": "A launcher for the PS Vita. It lists the titles installed on the console (Vita games, homebrew, PlayStation Mobile, PSP and PS1 games, and system applications) and the games in your RetroArch playlists and Emu4Vita++ favourites, in tabs. Each title gets an icon and a backdrop, and it starts with one button press.",
+    "aids": [
+      "fthdgn-gh"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "launcher"
+    ],
+    "req": "- Install pocket-shelf.vpk with VitaShell, or update from SELECT ▸ System ▸ Updates on the Beta channel. Your settings, categories, title changes, artwork and game data carry over. No rescan is needed.\n- PSN-format PSP EBOOTs start: PSP games stored as an EBOOT.PBP that holds a disc image (PlayStation Store games, and EBOOTs made from an ISO by conversion tools, which need the npdrm_free plugin) went back to Adrenaline's XMB and the Vita needed a hard reset. They now start the way the PSP system starts a PSN game, using a PBOOT.PBP update when one sits next to the EBOOT. Homebrew and PS1 EBOOTs start as before.\n- The Adrenaline plugin (ux0:/pspemu/seplugins/pocketshelf.prx) is updated for the EBOOT fix. Pocket Shelf replaces the old copy on the memory stick before the first PSP or PS1 launch after the update; you are not asked again. If Adrenaline is already running in the background, close it once so it loads the new plugin.\n- Return after a game. Both need a taiHEN plugin in the home screen (the\n- copy of the old config kept as config.txt.pocketshelf.bak. The Plugin row\n- removes it the same way. Return after a game always needs this plugin.\n- PlayStation; arcade and Neo Geo have none, as the core depends on the ROM\n- app, or put it as one line in ux0:/data/PocketShelf/steamgriddb.txt.",
+    "st": "Archive",
+    "v": "shelf-v0.6.1-beta.3",
+    "vd": "2026-11-22",
+    "sz": 2623836,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pocket-shelf/781013c6f32b88b4d2456e936198ee87174647be3c1cc77b70da9583207e5ad0.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pocket-shelf/fde245cdc736ba8130510668f9d5438882914d479e2133142bb7ac8e9f5b084d.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pocket-shelf/dd827c84c1f85370e1d306f9b829781dd38d8b5f0359747d0cb6010513d40d0d.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pocket-shelf/24ae76d1f16f7e4c8adc90711fa1a42e69f43c1696928c0405cb54d202d68163.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pocket-shelf/92be6f59d809a3dce1cd72b796d113298b3572ae7aee0a23699f43c9ac3f7a4b.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pocket-shelf/156aa6a298a42ab9bfb884cdd9d83beaf9f32efbe098341b685fde03d050be04.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1400557557",
+    "su": "https://github.com/fthdgn-gh/pocket-shelf",
+    "rp": "https://github.com/fthdgn-gh/pocket-shelf/releases/tag/shelf-v0.6.1-beta.3",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/fthdgn-gh/pocket-shelf"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/fthdgn-gh/pocket-shelf/releases/download/shelf-v0.6.1-beta.3/pocket-shelf.vpk",
+        "rec": true
+      }
     ]
   },
   {
@@ -59774,6 +59898,46 @@
     "su": "https://github.com/keltar/ps4linkcontrols-gui",
     "rp": "https://github.com/keltar/ps4linkcontrols-gui/releases",
     "ua": "2026-08-13T15:34:48.617001+00:00"
+  },
+  {
+    "id": "psp2-http-server",
+    "tid": "PSWS00001",
+    "n": "PSP2-HTTP-Server",
+    "d": "With this application, PS Vita / PS TV acts as a simple HTTP server.",
+    "ld": "With this application, PS Vita / PS TV acts as a simple HTTP server.",
+    "aids": [
+      "princess-of-sleeping"
+    ],
+    "cid": "networking",
+    "sids": [
+      "server"
+    ],
+    "req": "- no data",
+    "st": "Legacy",
+    "v": "1.10",
+    "vd": "2020-06-12",
+    "sz": 8010,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/networking.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/networking.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:146272755",
+    "su": "https://github.com/Princess-of-Sleeping/PSP2-HTTP-Server",
+    "rp": "https://github.com/Princess-of-Sleeping/PSP2-HTTP-Server/releases/tag/v1.10",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Princess-of-Sleeping/PSP2-HTTP-Server"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Princess-of-Sleeping/PSP2-HTTP-Server/releases/download/v1.10/PSP2-HTTP-Server.vpk",
+        "rec": true
+      }
+    ]
   },
   {
     "id": "terri-fried",

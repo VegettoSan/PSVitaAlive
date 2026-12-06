@@ -1,0 +1,40 @@
+{
+  "id": "wolffsstore",
+  "tid": "WFFS00042",
+  "n": "Wolff's Store",
+  "d": "Official Wolff's Room client for PSVITA/PSTV.",
+  "ld": "on their existing feed to avoid showing installs without plugin advisories.",
+  "aids": [
+    "wolff"
+  ],
+  "cid": "utilities",
+  "sids": [
+    "homebrew-store"
+  ],
+  "req": "- no data",
+  "st": "Archive",
+  "v": "1.1.9",
+  "vd": "2026-12-05",
+  "sz": 7351172,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/wolffsstore/904816b7cd2806091d48c2baafa8be02221dc0f1b3c28b066c14c9dbc28a8dac.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/wolffsstore/462e8b5e302c857da19b04732d7cdbd40e24555cd795fbeb32b4798b8b8b1adf.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1457798769",
+  "su": "https://github.com/WolffsRoom/WolffsStore",
+  "rp": "https://github.com/WolffsRoom/WolffsStore/releases/tag/v1.1.9",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/WolffsRoom/WolffsStore"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/WolffsRoom/WolffsStore/releases/download/v1.1.9/WolffsStore.vpk",
+      "rec": true
+    }
+  ]
+}

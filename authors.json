@@ -3532,6 +3532,21 @@
     "ic": "https://github.com/rerulon.png"
   },
   {
+    "id": "fthdgn-gh",
+    "n": "Fatih Doğan",
+    "b": "Just a human.",
+    "av": "https://avatars.githubusercontent.com/u/12116697?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/fthdgn-gh",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "fatlenny",
     "n": "FatLenny",
     "av": "https://github.com/muukalainenpuhuu.png",
@@ -7087,6 +7102,21 @@
         "t": "Community",
         "n": "Reddit",
         "u": "https://www.reddit.com/user/Maximum-Programmer32/",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
+    "id": "maxxieheart",
+    "n": "maxxieheart",
+    "b": "Developer",
+    "av": "https://avatars.githubusercontent.com/u/365514634?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/maxxieheart",
         "rec": true
       }
     ],

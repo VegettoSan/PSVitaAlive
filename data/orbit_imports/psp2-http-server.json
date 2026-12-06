@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "app_id": "psp2-http-server",
+  "candidate_key": "gh:146272755",
+  "repo": "Princess-of-Sleeping/PSP2-HTTP-Server",
+  "tag": "v1.10",
+  "sha256": "afbdff9c5c5497e0d669f9f8fd0c9d594deedb6a17f3bdf148e4e4b42d5a6fe0"
+}
