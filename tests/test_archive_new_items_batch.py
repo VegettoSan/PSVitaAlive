@@ -268,6 +268,84 @@ class NewItemsBatchTests(unittest.TestCase):
                     b.auto_spec(Path("."), app, "tntv", count, {"source_spec": {**spec, **changed}})
             api.assert_not_called()
 
+    def rollover_fixture(self):
+        app = self.app("tntv")
+        app.update(id="rollover-vita", source_name="Orbit", source_id="gh:123",
+                   creator="Author")
+        counts = Counter({app["title_id"]: 1})
+        old = dict(b.automatic_identity(app, app["id"], counts),
+                   size=123, sha256="a" * 64, creator="Author")
+        old_name = b.expected_filename({"app_id": app["id"], "version": old["version"]})
+        info = {"size": 123, "md5": "b" * 32, "sha256": "a" * 64}
+        job = {"app_id": app["id"], "identifier": "psvitaalive-rollover-vita",
+               "status": "CREATING", "created_at": "2026-12-04T10:00:00+00:00",
+               "source_url": old["url"], "source_spec": old, "attempted": [old_name],
+               "files": {old_name: info}}
+        app["version"] = "1.06"
+        app["links"][0]["url"] = old["url"].replace("/v1.05/", "/v1.06/")
+        return app, counts, job, old_name
+
+    def test_newer_release_keeps_reserved_identifier_and_old_first_put(self):
+        app, counts, job, old_name = self.rollover_fixture()
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            from scripts.orbit_auto_selection import RECEIPTS
+            receipt = root / RECEIPTS / (app["id"] + ".json")
+            receipt.parent.mkdir(parents=True)
+            receipt.write_text(json.dumps({"schema_version": 1, "app_id": app["id"],
+                "repo": job["source_spec"]["repo"], "candidate_key": app["source_id"],
+                "tag": "v1.05", "sha256": "a" * 64, "license_notice": "only older release"}))
+            with patch.object(b, "official_asset_metadata", return_value=(321, "c" * 64)), \
+                 patch.object(b, "author_credit", return_value="Author"):
+                spec = b.auto_spec(root, app, app["id"], counts, job)
+            self.assertEqual((spec["sha256"], spec["size"]), ("c" * 64, 321))
+            self.assertNotIn("license_notice", spec)
+            (root / "apps").mkdir()
+            (root / "apps" / (app["id"] + ".json")).write_text(json.dumps(app))
+            b.write_job(root, app["id"], job)
+            current_name = b.expected_filename({"app_id": app["id"], "version": app["version"]})
+            new_files = {current_name: {"size": 321, "md5": "d" * 32, "sha256": "c" * 64}}
+            with patch.object(b, "stage", return_value=(new_files, {})), \
+                 patch.object(b, "load_policy", return_value={}), patch.object(b, "policy_entry", return_value={"enabled": True}), \
+                 patch.object(b, "reserved_identifiers", return_value=set()), \
+                 patch.object(b.initial, "select_destination", return_value=job["identifier"]), \
+                 patch.object(b.initial, "lookup", return_value=None), \
+                 patch.object(b.initial, "catalog_search_exclusions", return_value=None), \
+                 patch.object(b.initial, "transfer_batch") as transfer, \
+                 patch.object(b.initial, "verify_batch"), patch.object(b, "publish"):
+                outcome = b.run_one(root, app["id"], spec, ("a", "s", "o"), counts)
+            self.assertEqual(outcome, "PUBLISHED_VERIFIED")
+            self.assertEqual(transfer.call_args.args[2], job["identifier"])
+            self.assertEqual(set(transfer.call_args.args[3]), {current_name})
+            self.assertEqual(transfer.call_args.args[5]["attempted"], [])
+            self.assertEqual(transfer.call_args.args[5]["previous_first_uploads"], job["files"])
+            self.assertNotIn(old_name, transfer.call_args.args[3])
+            self.assertFalse(transfer.call_args.kwargs["existing_item"])
+
+    def test_rollover_blocks_recent_multiple_attempts_and_changes_of_identity(self):
+        app, counts, job, old_name = self.rollover_fixture()
+        identity = b.automatic_identity(app, app["id"], counts)
+        recent = datetime.fromisoformat("2026-12-04T11:00:00+00:00")
+        self.assertIsNone(b.first_upload_rollover(job, identity, app["id"], now=recent))
+        for change in ({"repo": "other/repo"}, {"tag": "v1.03"}, {"title_id": "OTHER0001"}):
+            self.assertIsNone(b.first_upload_rollover(job, {**identity, **change}, app["id"]))
+        self.assertIsNone(b.first_upload_rollover(
+            {**job, "attempted": [old_name, "SOURCES.txt"]}, identity, app["id"]))
+
+    def test_public_previous_vpk_requires_owner_hash_and_no_overwrite(self):
+        app, counts, job, old_name = self.rollover_fixture()
+        remote = {"metadata": {"uploader": "owner"}, "files": [{"name": old_name}]}
+        current = {"new.vpk": {}}
+        with patch.object(b.initial, "lookup", return_value=remote), \
+             patch.object(b.initial, "verify_remote") as verify:
+            self.assertTrue(b.rolled_item_exists(job["identifier"], "owner", job["files"], current, Path(".")))
+            verify.assert_called_once()
+            with self.assertRaises(Deferred):
+                b.rolled_item_exists(job["identifier"], "other", job["files"], current, Path("."))
+            remote["files"].append({"name": "new.vpk"})
+            with self.assertRaises(Deferred):
+                b.rolled_item_exists(job["identifier"], "owner", job["files"], current, Path("."))
+
     def test_auto_artwork_blob_and_host_restrictions(self):
         app = self.app("tntv")
         spec = b.automatic_identity(app, "tntv", Counter({"NTET00001": 1}))

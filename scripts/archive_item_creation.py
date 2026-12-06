@@ -510,7 +510,8 @@ def resume_owned_item(identifier, owner, job, *, fetch=None, sleep=None, now=Non
 
 
 def transfer_batch(root, app, identifier, files, folder, job, creds,
-                   *, fetch=None, checkpoint=None, upload=None, sleep=None, metadata_factory=creation_metadata):
+                   *, fetch=None, checkpoint=None, upload=None, sleep=None, metadata_factory=creation_metadata,
+                   existing_item=False):
     """Send never-attempted files; do not wait for public verification per PUT.
 
     Each PUT still has its own durable intent. An uncertain PUT is never
@@ -524,7 +525,7 @@ def transfer_batch(root, app, identifier, files, folder, job, creds,
         if name in job["attempted"]:
             print(f"Creation transfer: {name} previously attempted; no repeat PUT", flush=True)
             continue
-        create = not job["attempted"]
+        create = not existing_item and not job["attempted"]
         if create:
             if fetch(identifier) is not None:
                 raise Deferred("PENDING_MANUAL", "Identifier became occupied")

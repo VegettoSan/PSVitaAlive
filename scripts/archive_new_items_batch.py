@@ -18,6 +18,7 @@ import time
 import tempfile
 import zipfile
 from collections import Counter
+from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import unquote, urlparse, quote
 
@@ -32,7 +33,7 @@ from scripts.archive_backup_batch import (
 from scripts.archive_backup_batch_preview import catalog_current_asset, upload_map
 from scripts.archive_media_backup import resolve_image, safe_media_url, catalog_artwork_provider, category_fallback_artwork
 from scripts.catalog_schema_v2 import to_v1
-from scripts.sync_release_updates import select_current_download, normalized_repo, app_repositories
+from scripts.sync_release_updates import select_current_download, normalized_repo, app_repositories, newer_version
 
 LOG = initial.LOG
 STATE_DIR = Path("data/archive_new_item_jobs")
@@ -244,6 +245,59 @@ def verify_archive_search_vpks(identifier, entries, other_title_id, *, download=
     return True
 
 
+def first_upload_rollover(job, identity, app_id, *, now=None):
+    """Keep an uncertain first PUT reserved, but allow a different, newer VPK."""
+    saved = job.get("source_spec")
+    if (job.get("status") != "CREATING" or not isinstance(saved, dict)
+            or saved.get("automatic") is not True
+            or saved.get("title_id") != identity["title_id"]
+            or str(saved.get("repo", "")).casefold() != identity["repo"].casefold()
+            or not newer_version(saved.get("version"), identity["version"])
+            or not newer_version(saved.get("tag"), identity["tag"])
+            or saved.get("url") != job.get("source_url")
+            or normalized_repo(str(saved.get("url", ""))) != identity["repo"].casefold()
+            or saved.get("url") == identity["url"]):
+        return None
+    try:
+        created = datetime.fromisoformat(job["created_at"])
+        if created.tzinfo is None or ((now or datetime.now(timezone.utc)) - created).total_seconds() < 7200:
+            return None
+        old_name = expected_filename({"app_id": app_id, "version": saved["version"]})
+        new_name = expected_filename({"app_id": app_id, "version": identity["version"]})
+        # No new upload when other old filenames might still arrive, or
+        # when a new version would overwrite a previous first PUT.
+        if job.get("attempted") != [old_name] or old_name.casefold() == new_name.casefold():
+            return None
+        old_info = job["files"][old_name]
+        if (type(old_info["size"]) is not int or not 0 < old_info["size"] <= HARD_MAX_FILE
+                or old_info["size"] != saved["size"] or old_info["sha256"] != saved["sha256"]
+                or not re.fullmatch(r"[0-9a-f]{32}", old_info["md5"])
+                or not re.fullmatch(r"[0-9a-f]{64}", old_info["sha256"])):
+            return None
+        prior = job.get("previous_first_uploads", {})
+        if not isinstance(prior, dict) or any(
+                n.casefold() in {old_name.casefold(), new_name.casefold()} for n in prior):
+            return None
+        return {**prior, old_name: {k: old_info[k] for k in ("size", "md5", "sha256")}}
+    except (Deferred, KeyError, TypeError, ValueError):
+        return None
+
+
+def rolled_item_exists(identifier, owner, old_uploads, new_files, folder):
+    """Existing destination must be ours and contain independently verified old bytes."""
+    public = initial.lookup(identifier)
+    if public is None:
+        return False
+    initial.require_owner(public, owner)
+    if any(initial.existing_file(public, name) is not None for name in new_files):
+        raise Deferred("PENDING_MANUAL", "New manifest would overwrite an existing Archive filename")
+    for name, info in old_uploads.items():
+        if initial.existing_file(public, name) is not None:
+            initial.verify_remote(identifier, name, info, public, folder)
+            return True
+    raise Deferred("WAITING_ARCHIVE", "Reserved item exists but no previous VPK is publicly verifiable")
+
+
 def auto_spec(root, app, app_id, counts, job=None):
     identity = automatic_identity(app, app_id, counts)
     if job:
@@ -259,8 +313,10 @@ def auto_spec(root, app, app_id, counts, job=None):
                 or type(saved.get("size")) is not int or not 0 < saved["size"] <= HARD_MAX_FILE
                 or not isinstance(saved.get("sha256"), str) or not re.fullmatch(r"[0-9a-f]{64}", saved["sha256"])
                 or not isinstance(saved.get("creator"), str) or not saved["creator"].strip()):
-            raise Deferred("PENDING_MANUAL", "Automatic checkpoint source identity changed")
-        return dict(saved)
+            if first_upload_rollover(job, identity, app_id) is None:
+                raise Deferred("PENDING_MANUAL", "Automatic checkpoint source identity changed")
+        else:
+            return dict(saved)
     size, sha = official_asset_metadata({"source_url": identity["url"]})
     if not 0 < size <= HARD_MAX_FILE:
         raise Deferred("TOO_LARGE_PENDING", "Official VPK exceeds limit")
@@ -276,13 +332,20 @@ def auto_spec(root, app, app_id, counts, job=None):
                 expected = receipt.get("sha256")
                 if (receipt.get("schema_version") != 1 or receipt.get("app_id") != app_id
                         or str(receipt.get("repo", "")).casefold() != identity["repo"].casefold()
-                        or receipt.get("tag") != identity["tag"]
-                        or not isinstance(expected, str) or not re.fullmatch(r"[0-9a-f]{64}", expected)
-                        or (sha and sha != expected)):
+                        or not isinstance(expected, str) or not re.fullmatch(r"[0-9a-f]{64}", expected)):
                     raise ValueError("Automatic import receipt identity or digest mismatch")
-                spec["sha256"] = expected
-                if isinstance(receipt.get("license_notice"), str) and receipt["license_notice"].strip():
-                    spec["license_notice"] = receipt["license_notice"]
+                if receipt.get("tag") == identity["tag"]:
+                    if sha and sha != expected:
+                        raise ValueError("Automatic import receipt identity or digest mismatch")
+                    spec["sha256"] = expected
+                    if isinstance(receipt.get("license_notice"), str) and receipt["license_notice"].strip():
+                        spec["license_notice"] = receipt["license_notice"]
+                elif (receipt.get("candidate_key") != app.get("source_id")
+                        or not re.fullmatch(r"gh:\d+", str(receipt.get("candidate_key", "")))
+                        or not newer_version(receipt.get("tag"), identity["tag"])):
+                    raise ValueError("Automatic import receipt identity or digest mismatch")
+                # A same-project older import receipt is provenance, not the
+                # current release checksum or license notice.
             except (ValueError, OSError, KeyError) as exc:
                 raise Deferred("SOURCE_REVIEW", str(exc)) from None
         else:
@@ -474,7 +537,12 @@ def run_one(root, app_id, spec, creds, counts):
         raise Deferred("PENDING_MANUAL", "Invalid checkpoint identifier")
     item = {"app_id": app_id, "version": asset["version"], "source_url": asset["url"],
             "size_bytes": spec["size"], "archive_identifier": identifier}
-    if job:
+    old_uploads = None
+    if job and spec.get("automatic") and job.get("source_url") != item["source_url"]:
+        old_uploads = first_upload_rollover(job, identity, app_id)
+        if old_uploads is None:
+            raise Deferred("PENDING_MANUAL", "Unsafe automatic checkpoint rollover")
+    if job and old_uploads is None:
         files, media = initial.validate_job(job, app, item, spec["sha256"])
         if set(job["attempted"]) == set(files):
             with tempfile.TemporaryDirectory(prefix="psva_verify_") as td:
@@ -486,7 +554,18 @@ def run_one(root, app_id, spec, creds, counts):
     with tempfile.TemporaryDirectory(prefix="psva_new_") as td:
         folder = Path(td)
         staged_files, staged_media = stage(app, item, folder, spec, root=root)
-        if job:
+        existing_item = False
+        if old_uploads is not None:
+            files, media = staged_files, staged_media
+            existing_item = rolled_item_exists(identifier, creds[2], old_uploads, files, folder)
+            if not existing_item and choose() != identifier:
+                raise Deferred("PENDING_MANUAL", "Reserved identifier changed during rollover")
+            job = {"app_id": app_id, "identifier": identifier, "source_url": asset["url"],
+                   "files": files, "media": media, "attempted": [], "status": "CREATING",
+                   "created_at": now_utc(), "source_spec": dict(spec),
+                   "previous_first_uploads": old_uploads}
+            print(f"Creation rollover: {app_id} now targets {asset['version']}; old first PUT retained", flush=True)
+        elif job:
             if files != staged_files or media != staged_media:
                 raise Deferred("PENDING_MANUAL", "Source bytes changed since checkpoint")
         else:
@@ -500,7 +579,7 @@ def run_one(root, app_id, spec, creds, counts):
                 job["source_spec"] = dict(spec)
         initial.transfer_batch(root, app, identifier, files, folder, job, creds,
             checkpoint=lambda r, j: checkpoint(r, app_id, j),
-            metadata_factory=lambda a: metadata(a, spec))
+            metadata_factory=lambda a: metadata(a, spec), existing_item=existing_item)
         initial.verify_batch(identifier, files, folder, job, creds[2])
         publish(root, path, raw, app, item, files, media, job)
     return "PUBLISHED_VERIFIED"
@@ -511,6 +590,7 @@ def automatic_queue(root, creds, counts, *, execute):
     known = upload_map(root / LOG)
     policy = load_policy(root)
     pending, fresh = [], []
+    safe_rollovers = set()
     for path in sorted((root / "apps").glob("*.json")):
         app_id = path.stem
         if app_id in APPROVED or app_id == initial.PILOT:
@@ -528,7 +608,9 @@ def automatic_queue(root, creds, counts, *, execute):
                 continue
             if policy_entry(policy, app_id).get("enabled") is not True:
                 raise Deferred("EXCLUDED", "Existing exclusion policy")
-            automatic_identity(app, app_id, counts)
+            identity = automatic_identity(app, app_id, counts)
+            if job and first_upload_rollover(job, identity, app_id) is not None:
+                safe_rollovers.add(app_id)
             (pending if job else fresh).append((app_id, app, job))
         except Deferred as e:
             rows.append({"app_id": app_id, "status": e.status, "detail": e.reason})
@@ -552,6 +634,11 @@ def automatic_queue(root, creds, counts, *, execute):
         if lane:
             offset = (hour + run_number * max_checks) % len(lane)
             lane = lane[offset:] + lane[:offset]
+            if max_checks == MAX_RESUME:
+                # Expedite one superseded release without starving ordinary resumes.
+                first_rollover = next((i for i, row in enumerate(lane) if row[0] in safe_rollovers), None)
+                if first_rollover is not None:
+                    lane.insert(0, lane.pop(first_rollover))
         deadline = time.monotonic() + seconds
         started = checked = used = 0
         for app_id, app, job in lane:
