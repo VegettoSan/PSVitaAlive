@@ -10,7 +10,7 @@ import {buildPasskeys} from "../beta/passkeys.mjs";
 import {validPepper} from "../beta/recovery.mjs";
 import {recordDownload} from "./downloads.mjs";
 import {buildStickerValidator} from "./stickers.mjs";
-import {catalogRankings} from "./catalog-rankings.mjs";
+import {catalogRankingPair,catalogRankings} from "./catalog-rankings.mjs";
 import {page,script,css} from "./accounts-panel.mjs";
 
 export const ORIGIN="https://accounts.vegettosandev.com";
@@ -108,7 +108,8 @@ export function buildAccounts({passkeyLibrary,validateSticker=buildStickerValida
     // Share only the two public, credential-free aggregate bodies. Rebuild
     // CORS for the actual caller, not the caller that populated this cache.
     const version=url.search?2:1;
-    const key=rankingCache?new Request(ORIGIN+PREFIX+"__catalog-cache-r4/v"+version):null;
+    const keyFor=v=>new Request(ORIGIN+PREFIX+"__catalog-cache-r4/v"+v);
+    const key=rankingCache?keyFor(version):null;
     if(key){
      try {
       const hit=await rankingCache.match(key);
@@ -117,14 +118,13 @@ export function buildAccounts({passkeyLibrary,validateSticker=buildStickerValida
     }
     let state,lease;
     if(key){
-     let versions=rankingStates.get(db);
-     if(!versions)rankingStates.set(db,versions=[]);
-     state=versions[version]??={body:null,expires:0,until:0,token:null};
+     state=rankingStates.get(db);
+     if(!state)rankingStates.set(db,state={bodies:[],expires:0,until:0,token:null});
      // Share plain aggregates only, never a Promise or Response from a
      // different request. A stalled leader must not block other invocations.
      for(const delay of [20,40,80,120,200,320,0]){
       const now=Date.now();
-      if(state.expires>now)return readable(request,new Response(state.body,{
+      if(state.expires>now&&state.bodies[version-1]!=null)return readable(request,new Response(state.bodies[version-1],{
        headers:rankingHeaders(Math.ceil((state.expires-now)/1000))
       }));
       if(state.until<=now){
@@ -134,12 +134,15 @@ export function buildAccounts({passkeyLibrary,validateSticker=buildStickerValida
      }
     }
     try {
-     const body=await catalogRankings(db,query,version);
+     const bodies=key?await catalogRankingPair(db,query):[];
+     // Preserve the independent legacy limit and error handling.
+     const body=bodies[version-1]??await catalogRankings(db,query,version);
      const response=new Response(body,{headers:rankingHeaders(RANKING_TTL)});
      if(state&&lease&&state.token===lease){
-      state.body=body;state.expires=Date.now()+RANKING_TTL*1000;
-      const cachedCopy=response.clone();
-      const cacheWrite=Promise.resolve().then(()=>rankingCache.put(key,cachedCopy)).catch(()=>{});
+      bodies[version-1]=body;
+      state.bodies=bodies;state.expires=Date.now()+RANKING_TTL*1000;
+      const cacheWrite=Promise.allSettled(bodies.map((item,i)=>item==null?null:
+       Promise.resolve().then(()=>rankingCache.put(keyFor(i+1),new Response(item,{headers:rankingHeaders(RANKING_TTL)})))));
       if(ctx?.waitUntil)ctx.waitUntil(cacheWrite);else await cacheWrite;
      }
      return readable(request,response);

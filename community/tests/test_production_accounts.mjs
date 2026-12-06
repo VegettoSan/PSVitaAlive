@@ -456,7 +456,9 @@ test("only public V1 and V2 snapshots share edge-cached bodies; no cookie or COR
  assert.equal(hit.status,200);
  assert.equal(hit.headers.get("Access-Control-Allow-Origin"),"https://vegettosan.github.io");
  assert.equal(t.readCount()-hitStart,1); // still checks production scope
+ const beforeV2=t.readCount();
  const v2=await t.req(route+"?v=2");
+ assert.equal(t.readCount()-beforeV2,1); // V1 already populated V2.
  assert.equal((await v2.text()).split("\n")[0],"PSVA-RANKINGS-2");
  assert.equal(data.size,2);
  const denied=await t.req(route,{headers:{Cookie:"session=not-public"}});
@@ -476,7 +478,7 @@ test("snapshot cache errors do not break either supported version",async()=>{
  }
 });
 
-test("same-isolate misses coalesce only public bodies of the same ranking version",async()=>{
+test("same-isolate misses share one aggregate across both public ranking formats",async()=>{
  const t=fixture({async match(){return undefined;},async put(){}},
   ()=>new Promise(resolve=>setTimeout(resolve,35)));
  try{
@@ -487,7 +489,7 @@ test("same-isolate misses coalesce only public bodies of the same ranking versio
   assert.equal(await other.text(),"PSVA-RANKINGS-2\n");
   assert.equal(first.headers.get("Access-Control-Allow-Origin"),null);
   assert.equal(second.headers.get("Access-Control-Allow-Origin"),store);
-  assert.equal(t.readCount()-before,5); // 3 scope checks and just 2 aggregates.
+  assert.equal(t.readCount()-before,4); // 3 scope checks and just 1 aggregate.
  }finally{t.sqlite.close();}
 });
 
