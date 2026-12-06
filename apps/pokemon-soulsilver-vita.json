@@ -30,7 +30,10 @@
       "n": "Game Files",
       "u": "https://archive.org/download/pokemon-soul-silver-data/Pokemon-SoulSilver-Data.zip",
       "sz": 60824927,
-      "xp": "ux0:data/"
+      "xp": "ux0:data/",
+      "ips": [
+        "PKMNSS"
+      ]
     },
     {
       "t": "Repository",

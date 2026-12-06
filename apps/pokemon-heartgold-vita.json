@@ -30,7 +30,10 @@
       "n": "Game Files",
       "u": "https://archive.org/download/pokemon-soul-silver-data/Pokemon-HeartGold-Data.zip",
       "sz": 60824519,
-      "xp": "ux0:data/"
+      "xp": "ux0:data/",
+      "ips": [
+        "PKMNHG"
+      ]
     },
     {
       "t": "Repository",
