@@ -88,6 +88,11 @@ public:
  bool commentsBusy()const{return thread_>=0&&fetchingComments_;}
  void shutdown();
  bool requestCatalogRanking();
+ void requestManualCatalogRefresh(){
+  rankingManualPending_=true;rankingRefresh_.change(catalogFactsNow_);
+ }
+ bool catalogRefreshInCommunity()const{return rankingManualPending_||rankingManualJob_;}
+ bool catalogRefreshReady()const{return thread_<0&&rankingRefresh_.ready(catalogFactsNow_);}
  bool catalogRankingAvailable()const{return rankingReady_;}
  bool automaticCatalogSnapshotReady()const{
   return !rankingReady_&&thread_<0&&rankingAttempts_<2&&catalogFactsNow_>=rankingRetryAt_;
@@ -144,6 +149,11 @@ private:
  uint64_t rankingRetryAt_=0;
  unsigned rankingAttempts_=0;
  CatalogRankings rankingVisible_,rankingReceived_;
+ CatalogSummaryRefresh rankingRefresh_;
+ bool rankingManualPending_=false,rankingManualJob_=false;
+ struct LocalRank {CatalogRankRow row;uint64_t at=0;};
+ std::map<std::string,LocalRank,std::less<>> rankingLocal_;
+ void confirmedRankChange(const std::string& id,CatalogRankRow row,uint64_t now);
  CommunityPage commentPage_,receivedPage_;
  std::string commentTarget_,commentCursor_,commentStatus_;
  comment_read::Retry commentReadRetry_;

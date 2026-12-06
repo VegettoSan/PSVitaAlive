@@ -146,6 +146,22 @@ int main(){
   pages.remember("overflow","overflow","",false,false,empty);
   assert(pages.get("app","app","",false,false)&&!pages.get("pages","pages","0",false,false));
  }
+ {
+  CatalogSummaryRefresh update;
+  assert(!update.ready(99999999)); // No refresh merely because time passed.
+  update.change(10);
+  assert(!update.ready(2000009));
+  update.change(20); // Nearby confirmations coalesce.
+  assert(!update.ready(2000010)&&update.ready(2000020));
+  update.consume();
+  assert(!update.ready(99999999));
+  CatalogRankRow snapshot{400,4,14,3};
+  mergeConfirmedRankRow(snapshot,{450,4,15,4,true});
+  assert(snapshot.score==450&&snapshot.downloads==15&&snapshot.comments==4);
+  snapshot={500,7,25,6};
+  mergeConfirmedRankRow(snapshot,{450,4,15,4,true});
+  assert(snapshot.score==500&&snapshot.downloads==25&&snapshot.comments==6);
+ }
  CommunityCatalogFactsCache grid;
  CommunityStats summary;
  assert(grid.get("one",5).downloads==0&&!grid.fresh("one",5));

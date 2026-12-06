@@ -11171,6 +11171,7 @@ void FullCatalogScreen::selectCommunityTab(bool ratings){
 
 void FullCatalogScreen::refreshCommunityView(){
     if(queueVisible_||installProgressActive_||community_.busy())return;
+    community_.requestManualCatalogRefresh();
     if(!communityRatings_&&(!queueProtected_||canReadCommentsDuringDownload()))
         invalidateCommunityRoot();
     if(queueProtected_){
@@ -11499,12 +11500,15 @@ void FullCatalogScreen::tickCommunity(){
     const bool anonymousRatings=communityVisible_&&communityRatings_&&
         !(communityBetaMode_&&community_.betaLinked());
     // Keep the startup snapshot running across grid/detail navigation, but
-    // let an opened Community tab take priority over the background read.
+    // let Community take priority unless Triangle explicitly asked for the summary.
+    const bool summaryAllowed=snapshotAllowed&&(!communityVisible_||community_.catalogRefreshInCommunity());
     community_.tick(id,allowed,true,receiptAllowed||queuedReceiptAllowed,
-        snapshotAllowed&&!communityVisible_,canReadQueue,anonymousRatings);
+        summaryAllowed,canReadQueue,anonymousRatings);
     if(rankingWanted&&!snapshotAllowed&&state_.mode!=UiMode::FULL_CATALOG){
         pendingCatalogOrder_=CatalogOrder::Default;catalogRankingRequested_=false;
     }
+    if(summaryAllowed&&community_.catalogRefreshReady()&&
+       (snapshotIdle||allowed))community_.requestCatalogRanking();
     if(snapshotIdle){
         if(rankingWanted&&community_.catalogRankingAvailable()){
             if(catalogRankOrderAvailable(pendingCatalogOrder_,true,community_.hasCatalogSummary(),state_.catalog==CatalogType::Homebrew))
@@ -12124,10 +12128,13 @@ void FullCatalogScreen::drawCommunity(){
     text(782,95,150,WHITE,1.0f,summary.valid?std::to_string(summary.comments):"—");
     text(748,119,180,TEXT,.78f,::psvitaalive::L("COMM_COMMENTS"));
     if(communityRatings_){
-        const std::string avg=ok&&s.votes?communityAverage(s.average):"—";
+        // Present the same counts and average as the catalog/detail immediately.
+        // The separate, cached stats read is for the histogram and personal vote.
+        const auto& ratingSummary=summary.valid?summary:s;
+        const std::string avg=ratingSummary.valid&&ratingSummary.votes?communityAverage(ratingSummary.average):"—";
         glyph(icon_community_star,24,157,36,gold);
         text(68,185,205,WHITE,1.24f,avg);
-        text(24,214,244,TEXT,.92f,ok?std::to_string(s.votes)+" "+::psvitaalive::L("COMM_VOTES"):"—");
+        text(24,214,244,TEXT,.92f,ratingSummary.valid?std::to_string(ratingSummary.votes)+" "+::psvitaalive::L("COMM_VOTES"):"—");
         // The five totals already group each half-star with the whole above
         // it (for example 3.5 and 4); the average and chosen score stay exact.
         for(int i=0;i<5;++i){

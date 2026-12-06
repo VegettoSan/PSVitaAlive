@@ -82,7 +82,7 @@ assert "publicStatsCache_.get(wanted_)" in scheduler
 assert re.search(r"if\(saved\.valid\)\{[^}]*visible_=saved;[^}]*attempted_=true;\}\s*"
                  r"else if\(now>=due_\)\{attempted_=true;start\(false\);\}", scheduler)
 assert "publicStatsCache_.forget(wanted_);attempted_=false;due_=0;" in net
-assert "snapshotAllowed&&!communityVisible_,canReadQueue,anonymousRatings" in src
+assert "summaryAllowed,canReadQueue,anonymousRatings" in src
 assert "start(true)" not in scheduler and "submitStage" not in scheduler
 assert "const auto s=community_.detailStatsFor(communityKey);" in src
 assert "CommunityStats CommunityPreview::detailStatsFor" in net
@@ -270,7 +270,7 @@ queue_poll = src.split("void FullCatalogScreen::tickCommunity(){",1)[1].split("v
 assert "if(communityVisible_&&(queueVisible_||installProgressActive_" in queue_poll
 assert "const bool allowed=selected&&!queueProtected_&&!queueVisible_" in queue_poll
 assert ("community_.tick(id,allowed,true,receiptAllowed||queuedReceiptAllowed,"
-        "snapshotAllowed&&!communityVisible_,canReadQueue,anonymousRatings);") in re.sub(r"\s+", "", queue_poll)
+        "summaryAllowed,canReadQueue,anonymousRatings);") in re.sub(r"\s+", "", queue_poll)
 assert "snapshotAllowed=CommunityPreview::accountBetaAvailable()&&receiptAllowed&&!queueVisible_" in queue_poll
 assert "automaticCatalogSnapshotReady()" in queue_poll
 assert "catalogRanking_?!allowCatalogRanking" in net
@@ -413,3 +413,11 @@ assert "community_.invalidateCommentCache(communityAppId_);" in src
 assert "accountStatsCache_.clear();commentCache_.clearAccount();" in net
 assert "accountStatsCache_.get(wanted_)" in net and "if(candidate&&!force)" in net
 assert "if(candidate&&!stage_&&!passiveCommentJob_)" in net
+assert "if(refresh){rankingRefresh_.consume();rankingManualPending_=false;}" in net
+assert "summaryAllowed&&community_.catalogRefreshReady()" in queue_poll
+assert "community_.requestManualCatalogRefresh();" in refresh
+assert "(!communityVisible_||community_.catalogRefreshInCommunity())" in queue_poll
+assert "mergeConfirmedRankRow(row->second,local.row)" in net
+assert "if(betaPosted_&&candidate)rankingRefresh_.change(now);" in net
+assert "confirmedRankChange(active_,CatalogRankRow{0,0,*betaDownloadReply_},now);" in net
+assert "const auto& ratingSummary=summary.valid?summary:s;" in screen

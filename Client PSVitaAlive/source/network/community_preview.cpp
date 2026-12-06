@@ -258,22 +258,23 @@ void CommunityPreview::tick(const std::string& id,bool allowed,bool loadPublicSt
   if(catalogRanking_){
    rankingFailed_=!rankingReceivedValid_||cancel_.load();
    if(!rankingFailed_){
-    // The first snapshot may come from an edge cache. Keep confirmations
-    // received locally before it arrived, without retaining a second index.
-    for(const auto& [id,local]:rankingVisible_){
-     auto row=rankingReceived_.find(id);
-     if(row!=rankingReceived_.end()){
-      row->second.downloads=std::max(row->second.downloads,local.downloads);
-      if(local.votes){row->second.score=local.score;row->second.votes=local.votes;}
-       if(local.commentsConfirmed){row->second.comments=local.comments;row->second.commentsConfirmed=true;}
-     }else if(rankingReceived_.size()<4096)rankingReceived_.emplace(id,local);
+    // Cached snapshots may be older than receipts for this device.
+    constexpr uint64_t edgeWindowUs=300000000;
+    for(auto it=rankingLocal_.begin();it!=rankingLocal_.end();){
+     const auto& local=it->second;
+     if(now>=local.at&&now-local.at>=edgeWindowUs){it=rankingLocal_.erase(it);continue;}
+     auto row=rankingReceived_.find(it->first);
+     if(row==rankingReceived_.end()&&rankingReceived_.size()<4096)
+      row=rankingReceived_.emplace(it->first,CatalogRankRow{}).first;
+     if(row!=rankingReceived_.end())mergeConfirmedRankRow(row->second,local.row);
+     ++it;
     }
     rankingVisible_=std::move(rankingReceived_);rankingReady_=true;rankingSummary_=rankingReceivedSummary_;
    }else if(cancel_.load()){
     // A cancelled transfer can already have reached the Worker. Count it.
     rankingRetryAt_=now+5000000ULL;
    }
-   rankingReceived_.clear();catalogRanking_=false;
+   rankingReceived_.clear();catalogRanking_=false;rankingManualJob_=false;
   }else if(betaJob_!=BetaJob::none){
    finishBeta(now,(trial||restoring||active_==wanted_)&&!cancel_.load());
   }else if(active_==wanted_&&!cancel_.load()){
@@ -337,12 +338,25 @@ CommunityCatalogFacts CommunityPreview::catalogFactsFor(std::string_view id)cons
  // A download receipt does not include a rating. Keep the snapshot's rating.
  return {std::max(local.downloads,snapshot.downloads),local.average>0?local.average:snapshot.average};
 }
+void CommunityPreview::confirmedRankChange(const std::string& id,CatalogRankRow row,uint64_t now){
+ if(!candidate||!catalogRankingId(id))return;
+ if(rankingLocal_.size()>=128&&rankingLocal_.find(id)==rankingLocal_.end())
+  rankingLocal_.erase(std::min_element(rankingLocal_.begin(),rankingLocal_.end(),
+   [](const auto& a,const auto& b){return a.second.at<b.second.at;}));
+ auto& local=rankingLocal_[id];
+ mergeConfirmedRankRow(local.row,row);local.at=now;
+ rankingRefresh_.change(now);
+}
 bool CommunityPreview::requestCatalogRanking(){
- if(!candidate||thread_>=0||rankingReady_||catalogFactsNow_<rankingRetryAt_)return false;
+ const bool refresh=catalogRefreshReady();
+ if(!candidate||thread_>=0||(!refresh&&(rankingReady_||catalogFactsNow_<rankingRetryAt_)))return false;
  rankingFailed_=false;rankingReceivedValid_=false;rankingReceivedSummary_=false;rankingReceived_.clear();
- ++rankingAttempts_;rankingRetryAt_=catalogFactsNow_+60000000ULL;
+ rankingManualJob_=refresh&&rankingManualPending_;
+ if(refresh){rankingRefresh_.consume();rankingManualPending_=false;}
+ else ++rankingAttempts_;
+ rankingRetryAt_=catalogFactsNow_+60000000ULL;
  if(start(false,false,false,false,true))return true;
- catalogRanking_=false;rankingFailed_=true;return false;
+ catalogRanking_=false;rankingManualJob_=false;rankingFailed_=true;return false;
 }
 void CommunityPreview::refresh(){if(thread_<0){publicStatsCache_.forget(wanted_);attempted_=false;due_=0;}}
 bool CommunityPreview::sendTest(){return !candidate&&start(true);}
@@ -673,6 +687,7 @@ void CommunityPreview::finishBeta(uint64_t now,bool good){
     accountStatsCache_.confirmedDownload(active_,*betaDownloadReply_);
     if(visible_.valid&&active_==wanted_)visible_.downloads=std::max(visible_.downloads,*betaDownloadReply_);
     catalogFacts_.confirmedDownload(active_,*betaDownloadReply_,now);
+    confirmedRankChange(active_,CatalogRankRow{0,0,*betaDownloadReply_},now);
     // The server acknowledged the new total; no second catalog request.
     auto row=rankingVisible_.find(active_);
     if(row!=rankingVisible_.end())row->second.downloads=std::max(row->second.downloads,*betaDownloadReply_);
@@ -757,6 +772,9 @@ void CommunityPreview::finishBeta(uint64_t now,bool good){
      }
     }
    }
+   if((vote||betaRatingRefresh_)&&received_.valid&&received_.votes&&received_.average>=0.5&&received_.average<=5.0)
+    confirmedRankChange(active_,CatalogRankRow{static_cast<unsigned>(std::lround(received_.average*100.0)),
+                        received_.votes,received_.downloads},now);
    if(vote){
     // Old servers return only the saved score; read stats once in that case.
     betaRatingRefresh_=http_==200&&code_==CURLE_OK&&!received_.valid;
@@ -771,7 +789,9 @@ void CommunityPreview::finishBeta(uint64_t now,bool good){
    betaPosted_=(http_==201||http_==200)&&code_==CURLE_OK;
    betaReplyPosted_=betaPosted_&&http_==201&&!betaPostedParent_.empty();
    betaCommentCountConfirmed_=betaPosted_&&betaCommentCountReply_.has_value();
+   if(betaPosted_&&candidate)rankingRefresh_.change(now);
    if(betaCommentCountConfirmed_){
+    confirmedRankChange(active_,CatalogRankRow{0,0,0,*betaCommentCountReply_,true},now);
     auto row=rankingVisible_.find(active_);
     if(row==rankingVisible_.end()&&rankingVisible_.size()<4096&&catalogRankingId(active_))
      row=rankingVisible_.emplace(active_,CatalogRankRow{}).first;

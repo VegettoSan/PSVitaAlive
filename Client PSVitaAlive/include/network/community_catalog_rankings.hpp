@@ -1,5 +1,6 @@
 #pragma once
 #include <cstdint>
+#include <algorithm>
 #include <map>
 #include <string>
 #include <string_view>
@@ -8,6 +9,26 @@ namespace psvitaalive {
 inline constexpr std::size_t CatalogRankingsBytes=384*1024;
 struct CatalogRankRow { unsigned score=0,votes=0,downloads=0,comments=0; bool commentsConfirmed=false; };
 using CatalogRankings=std::map<std::string,CatalogRankRow,std::less<>>;
+// A local write can precede an edge-cached snapshot. Overlay only the
+// fields confirmed by that write, not the entire previous catalog.
+inline void mergeConfirmedRankRow(CatalogRankRow& snapshot,const CatalogRankRow& confirmed){
+ snapshot.downloads=std::max(snapshot.downloads,confirmed.downloads);
+ if(confirmed.votes&&confirmed.votes>=snapshot.votes){
+  snapshot.score=confirmed.score;snapshot.votes=confirmed.votes;
+ }
+ if(confirmed.commentsConfirmed){
+  snapshot.comments=std::max(snapshot.comments,confirmed.comments);
+  snapshot.commentsConfirmed=true;
+ }
+}
+struct CatalogSummaryRefresh {
+ static constexpr uint64_t quietUs=2000000;
+ uint64_t due=0;
+ bool pending=false;
+ void change(uint64_t now){pending=true;due=now+quietUs;}
+ bool ready(uint64_t now)const{return pending&&now>=due;}
+ void consume(){pending=false;}
+};
 inline bool catalogRankingId(std::string_view id){
  if(id.empty()||id.size()>128)return false;
  const auto alnum=[](char c){return (c>='A'&&c<='Z')||(c>='a'&&c<='z')||(c>='0'&&c<='9');};
