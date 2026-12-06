@@ -62,7 +62,7 @@
     "shot_05.png",
     "SOURCES.txt"
   ],
-  "status": "CREATING",
+  "status": "PUBLISHED_VERIFIED",
   "created_at": "2026-12-06T18:34:54+00:00",
   "source_spec": {
     "automatic": true,
@@ -77,5 +77,6 @@
     "size": 5897546,
     "sha256": "1f897ac75f4dd365a4ff2bcc46ddaa563fb3b275ef04c873bcfda0172a942b98",
     "creator": "Mitchell Vizensky"
-  }
+  },
+  "completed_at": "2026-12-06T19:32:52+00:00"
 }
