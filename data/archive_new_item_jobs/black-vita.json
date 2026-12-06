@@ -35,7 +35,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/black-vita/a38de376f70afac860bbb19c7c3a1e3d5dd4d5a21baacdf3bbe6aa2767246f45.png": "shot_02.png"
   },
   "attempted": [
-    "black-vita v0.8.0.vpk"
+    "black-vita v0.8.0.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-06T04:22:22+00:00",
