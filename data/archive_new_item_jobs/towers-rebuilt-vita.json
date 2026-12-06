@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/towers-rebuilt-vita/e60e034210d58e34e1ccd84a28f3c44ab56a47f173f6a1f77480dbcf102755b0.png": "shot_01.png"
   },
   "attempted": [
-    "towers-rebuilt-vita v1.0.vpk"
+    "towers-rebuilt-vita v1.0.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-06T19:34:27+00:00",
