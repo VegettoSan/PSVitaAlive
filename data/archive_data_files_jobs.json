@@ -1,6 +1,21 @@
 {
   "schema_version": 1,
-  "pending": {},
+  "pending": {
+    "873e4b164361e7dd70c5237b7c6e5d88255b33ce594ef0cb4b2ca5a41763d9aa": {
+      "app_id": "after-burner-climax-vita",
+      "source_url": "https://github.com/Rinnegatamante/afterburner-vita/releases/download/v.1.1/afterburner.zip",
+      "identifier": "psvitaalive-after-burner-climax-vita",
+      "filename": "data_1c986313d37c6978187773bf36ec2962d27e175029a863611101f08234bcc417.zip",
+      "size": 75064,
+      "sha256": "1c986313d37c6978187773bf36ec2962d27e175029a863611101f08234bcc417",
+      "info": {
+        "size": 75064,
+        "md5": "5a87305236a75068cd4a0b3590655dc2",
+        "sha256": "1c986313d37c6978187773bf36ec2962d27e175029a863611101f08234bcc417"
+      },
+      "created_at": "2026-12-06T02:53:58+00:00"
+    }
+  },
   "completed": {
     "f1b0bd71e3ea69292e9d577773a1b280312b5ba4c65a4910520c731a207ff601": {
       "app_id": "7-billion-humans-vita",
