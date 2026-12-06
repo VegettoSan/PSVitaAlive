@@ -1,0 +1,38 @@
+{
+  "id": "retro-bowl",
+  "tid": "RETROBOWL",
+  "n": "Retro Bowl",
+  "d": "Unofficial PS Vita port of the Android version of Retro Bowl (New Star Games). No game files included: bring your own APK.",
+  "ld": "A patched YoYo Loader build that runs the Android GameMaker runtime (libyoyo.so) of Retro Bowl natively on the PS Vita. Fixes for the newer GameMaker runtime include extra bionic imports, clock, errno and condition-variable fixes, and a fast APK asset index for quick menus. No game files are included or distributed: you need your own legally obtained copy of Retro Bowl for Android. Copy its armeabi-v7a APK to ux0:data/gms/RETROBOWL/game.apk. The first boot decodes the game's textures and caches them in ux0:data/gms/RETROBOWL/assets/, so later boots are faster.",
+  "aids": [
+    "sennabrady"
+  ],
+  "cid": "ports",
+  "sids": [
+    "sports",
+    "engine-port"
+  ],
+  "v": "1.0",
+  "vd": "2026-12-05",
+  "req": "- kubridge.skprx and fd_fix.skprx in ux0:tai/ (under *KERNEL).\n- libshacccg.suprx.\n- Your own Retro Bowl Android APK (armeabi-v7a, tested with 1.6.28), copied to ux0:data/gms/RETROBOWL/game.apk.\n- About 150 MB free on ux0: for the APK, texture cache and compiled shaders.",
+  "sz": 3079949,
+  "st": "Verified",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/SennaBrady/retrobowl-vita/releases/download/v1.0/RetroBowl-BYO.vpk",
+      "sz": 3079949,
+      "rec": true
+    },
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/SennaBrady/retrobowl-vita/tree/retrobowl"
+    }
+  ],
+  "ss": [
+    "https://github.com/SennaBrady/retrobowl-vita/releases/download/v1.0/screenshot-gameplay.png"
+  ],
+  "rp": "https://github.com/SennaBrady/retrobowl-vita/releases/tag/v1.0"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "t64v",
+  "tid": "T64V00009",
+  "n": "T64V - Tetris 64",
+  "d": "Native PS Vita and PlayStation TV port of the Japan-only Nintendo 64 release of Tetris 64.",
+  "ld": "Play Regular Tetris in A-Type, B-Type or C-Type, plus Giga Tetris and Bio Tetris without the original sensor. PlayStation TV supports 2-4 local players in Regular Tetris and two in Bio Tetris. Single-player rankings save on both devices. This independent fan port was developed with substantial AI assistance and tested on both handheld Vita and PlayStation TV. It reads original game resources from a ROM supplied by the player.",
+  "aids": [
+    "t64ncollection"
+  ],
+  "cid": "ports",
+  "sids": [
+    "puzzle"
+  ],
+  "v": "1.0",
+  "vd": "2026-12-04",
+  "req": "Requires a homebrew-enabled Vita or PlayStation TV and a player-supplied compatible Japanese Tetris 64 ROM in ux0:/data/T64V/ (z64, v64 or n64). Multiplayer requires PlayStation TV and paired controllers.",
+  "sz": 465202,
+  "st": "Verified",
+  "ic": "https://raw.githubusercontent.com/T64NCollection/T64V-Release/v1.0/sce_sys/icon0.png",
+  "ss": [
+    "https://raw.githubusercontent.com/T64NCollection/T64V-Release/v1.0/screenshots/single-player.png",
+    "https://raw.githubusercontent.com/T64NCollection/T64V-Release/v1.0/screenshots/multiplayer.png",
+    "https://raw.githubusercontent.com/T64NCollection/T64V-Release/v1.0/screenshots/bio-tetris.png"
+  ],
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/T64NCollection/T64V-Release/releases/download/v1.0/T64V_v1.0.vpk",
+      "rec": true,
+      "sz": 465202
+    },
+    {
+      "t": "Repository",
+      "n": "Source repository",
+      "u": "https://github.com/T64NCollection/T64V-Release"
+    },
+    {
+      "t": "Documentation",
+      "n": "Installation and requirements",
+      "u": "https://github.com/T64NCollection/T64V-Release/blob/main/INSTALLATION.md"
+    }
+  ],
+  "rp": "https://github.com/T64NCollection/T64V-Release/releases/tag/v1.0"
+}

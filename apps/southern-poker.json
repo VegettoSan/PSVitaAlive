@@ -1,0 +1,36 @@
+{
+  "id": "southern-poker",
+  "tid": "TLMN00001",
+  "n": "Southern Poker (Tien Len)",
+  "d": "A Vietnamese card game based on the traditional Tien Len (Thirteen) rules.",
+  "ld": "TienLen is a Vietnamese card game based on the popular traditional game Tien Len, also known as Thirteen. Play cards strategically, outsmart your opponents, and be the first to get rid of all your cards. Enjoy this classic Vietnamese card game on your PlayStation Vita.",
+  "aids": [
+    "omegamix475689-bot"
+  ],
+  "cid": "games",
+  "sids": [
+    "card"
+  ],
+  "v": "1.0",
+  "vd": "2026-12-02",
+  "req": "Homebrew-enabled PlayStation Vita.",
+  "sz": 11612665,
+  "st": "Verified",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/omegamix475689-bot/Tien-Len-Mien-Nam-PSVITA-/releases/download/V1.0/TienLen-V1.0.vpk",
+      "sz": 11612665,
+      "rec": true
+    },
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/omegamix475689-bot/Tien-Len-Mien-Nam-PSVITA-"
+    }
+  ],
+  "rp": "https://github.com/omegamix475689-bot/Tien-Len-Mien-Nam-PSVITA-/releases/tag/V1.0",
+  "su": "https://github.com/omegamix475689-bot/Tien-Len-Mien-Nam-PSVITA-",
+  "sn": "GitHub"
+}
