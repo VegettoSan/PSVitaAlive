@@ -1,0 +1,44 @@
+{
+  "id": "vitaos",
+  "tid": "VITAOS001",
+  "n": "VitaOS",
+  "d": "A modern home screen for the PS Vita: games, films, music, apps and a homebrew store behind one fast menu.",
+  "ld": "A modern home screen for the PS Vita. VitaOS puts your games, films, music, apps and photos behind one fast, good-looking menu, with a PS5-style feel on the handheld you already own.",
+  "aids": [
+    "hotdog-face"
+  ],
+  "cid": "utilities",
+  "sids": [
+    "homebrew-store"
+  ],
+  "req": "- What you need: a PS Vita (or PS TV) that can run homebrew: HENkaku, h-encore\n- in VitaShell, plug in the cable, copy the file to ux0:), or VitaShell's\n- sets up its small plugin by itself (it keeps a copy of your old plugin list),\n- This needs plugins to be loaded when the Vita powers on, which is what\n- Copy vitaos_ps.suprx (from the release) to ur0:tai/, then add it under",
+  "st": "Archive",
+  "v": "1.9.2",
+  "vd": "2026-11-13",
+  "sz": 5897546,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitaos/a527d3f46f07a0cdfb886227bc07f2426da4e637d765eab6f6d3c141dd355e0f.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitaos/c7fb70794e555d559706ff3da1d5dd4ccc03b004070781335f31c78900753f4d.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitaos/d7cd1f9be4200b847181a1fc7afb160317627fadeed36a6159b1381c3b0dd037.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitaos/e2a2b76f82f23d80a72c6650835992d02b3473ee75df7b3d1e9967916cbe964f.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitaos/bbb66b895abfae84504b3dbff6378ce6ec03d9dd21c6036cb7547c89bddaece5.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitaos/24cef2d69126ff2af795061e2271b399911461090effa37459cf15a61a02f33b.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1388370711",
+  "su": "https://github.com/hotdog-face/VitaOS",
+  "rp": "https://github.com/hotdog-face/VitaOS/releases/tag/v1.9.2",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/hotdog-face/VitaOS"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/hotdog-face/VitaOS/releases/download/v1.9.2/VitaOS.vpk",
+      "rec": true
+    }
+  ]
+}

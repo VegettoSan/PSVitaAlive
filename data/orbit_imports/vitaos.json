@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "app_id": "vitaos",
+  "candidate_key": "gh:1388370711",
+  "repo": "hotdog-face/VitaOS",
+  "tag": "v1.9.2",
+  "sha256": "1f897ac75f4dd365a4ff2bcc46ddaa563fb3b275ef04c873bcfda0172a942b98"
+}

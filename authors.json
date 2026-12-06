@@ -7481,6 +7481,21 @@
     "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
   },
   {
+    "id": "hotdog-face",
+    "n": "Mitchell Vizensky",
+    "b": "Senior game UX designer. I take features from idea to playable.",
+    "av": "https://avatars.githubusercontent.com/u/1531160?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/hotdog-face",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "mithrenes",
     "n": "Mithrenes",
     "av": "https://github.com/xamthor.png",
