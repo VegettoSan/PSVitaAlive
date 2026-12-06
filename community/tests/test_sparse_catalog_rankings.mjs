@@ -45,6 +45,7 @@ test("sparse ranking keeps both public wire formats, including old installations
   const expectedV2="PSVA-RANKINGS-2\nactive-download\t0\t0\t11\t2\nboth\t300\t1\t3\t0\ncomment-only\t0\t0\t0\t8\ngame-download\t0\t0\t4\t0\ngame-rated\t450\t1\t0\t0\nvote-only\t425\t2\t0\t0\n";
   assert.equal(await catalogRankings(db,query,1),expectedV1);
   assert.equal(await catalogRankings(db,query,2),expectedV2);
+  assert.deepEqual(await catalogRankingPair(db,query),[expectedV1,expectedV2]);
   let scans=0;
   assert.deepEqual(await catalogRankingPair(db,(...args)=>{scans++;return query(...args);}),[expectedV1,expectedV2]);
   assert.equal(scans,1);
@@ -53,6 +54,7 @@ test("sparse ranking keeps both public wire formats, including old installations
   db.exec(upgrade); // safe to run twice
   assert.equal(await catalogRankings(db,query,1),expectedV1);
   assert.equal(await catalogRankings(db,query,2),expectedV2);
+  assert.deepEqual(await catalogRankingPair(db,query),[expectedV1,expectedV2]);
   assert.deepEqual(await catalogRankingPair(db,query),[expectedV1,expectedV2]);
   const plan=db.prepare("EXPLAIN QUERY PLAN "+sql).all().map(row=>row.detail);
   assert.ok(plan.some(s=>s.includes("USING INDEX idx_accounts_rank_activity")),plan.join("\n"));
@@ -73,3 +75,4 @@ test("oversized V2 does not apply its row cap to the legacy ranking",async()=>{
  assert.equal(await catalogRankings(null,async()=>[],1),"PSVA-RANKINGS-1\n");
  await assert.rejects(catalogRankings(null,async()=>rows,2),/too large/);
 });
+

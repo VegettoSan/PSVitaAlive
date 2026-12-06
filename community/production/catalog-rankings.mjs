@@ -3,28 +3,33 @@
 const MAX_ROWS=4096,MAX_BYTES=384*1024;
 async function readRankingRows(db,query,version,shared=false){
  const withComments=version===2;
- const commentColumn=withComments?",s.comments_count AS comments":"";
- const legacyPredicate="a.title_id NOT LIKE 'catalog:%' AND (s.downloads_completed>0 OR v.votes>0)";
- const legacyColumn=shared?",("+legacyPredicate+") AS legacy":"";
- const predicate=withComments?"(s.downloads_completed>0 OR v.votes>0 OR s.comments_count>0)":
-  legacyPredicate;
- // Start from the sparse activity set instead of traversing every catalog entry.
- // The optional partial index speeds up its first branch, but is not required.
+ const comments=withComments?",s.comments_count AS comments":"";
+ const homebrew="a.title_id NOT LIKE 'catalog:%'";
+ const rankedLegacy=shared?",("+homebrew+") AS legacy":"";
+ const statsLegacy=shared?",("+homebrew+" AND s.downloads_completed>0)":"";
+ const active="(s.downloads_completed>0 OR s.comments_count>0)";
+ // Read app_stats directly for unvoted entries instead of building a
+ // deduplicated list and looking the same rows up again. The two branches
+ // are disjoint; both still require active apps and their app_stats row.
  return query(db,`WITH vote AS (
   SELECT r.app_id, COUNT(*) AS votes, SUM(COALESCE(h.ticks,r.score*2)) AS ticks
   FROM ratings r JOIN users u ON u.id=r.user_id AND u.status='active'
   LEFT JOIN beta_exact_ratings h ON h.app_id=r.app_id AND h.user_id=r.user_id
-  GROUP BY r.app_id), candidates AS (
-  SELECT app_id FROM app_stats WHERE downloads_completed>0 OR comments_count>0
-  UNION SELECT app_id FROM vote)
-  SELECT a.id,COALESCE(v.votes,0) AS votes,COALESCE(v.ticks,0) AS ticks,s.downloads_completed AS downloads${commentColumn}${legacyColumn}
-  FROM candidates c
-  CROSS JOIN apps a ON a.id=c.app_id
-  CROSS JOIN app_stats s ON s.app_id=c.app_id
-  LEFT JOIN vote v ON v.app_id=a.id
-  WHERE a.active=1 AND ${predicate}
-  ORDER BY a.id LIMIT ${MAX_ROWS+1}`);
+  GROUP BY r.app_id)
+  SELECT a.id AS id,v.votes,v.ticks,s.downloads_completed AS downloads${comments}${rankedLegacy}
+  FROM vote v
+  CROSS JOIN app_stats s ON s.app_id=v.app_id
+  CROSS JOIN apps a ON a.id=s.app_id
+  WHERE a.active=1${withComments?"":" AND "+homebrew}
+  UNION ALL
+  SELECT a.id,0,0,s.downloads_completed${comments}${statsLegacy}
+  FROM app_stats s
+  CROSS JOIN apps a ON a.id=s.app_id
+  WHERE ${active} AND a.active=1${withComments?"":" AND "+homebrew+" AND s.downloads_completed>0"}
+   AND NOT EXISTS (SELECT 1 FROM vote v WHERE v.app_id=s.app_id)
+  ORDER BY id LIMIT ${MAX_ROWS+1}`);
 }
+
 function serializeRanking(rows,version){
  const withComments=version===2;
  if(rows.length>MAX_ROWS)throw Error("Catalog ranking too large");
@@ -54,3 +59,4 @@ export async function catalogRankingPair(db,query){
  };
  return [encode(rows.filter(r=>r.legacy===1),1),encode(rows,2)];
 }
+
