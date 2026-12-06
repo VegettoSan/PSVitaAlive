@@ -13,10 +13,10 @@
     "adventure",
     "rpg"
   ],
-  "v": "0.4.2",
-  "vd": "2026-11-30",
+  "v": "0.4.3",
+  "vd": "2026-12-06",
   "req": "- A Vita with HENkaku or Enso. I test on firmware 3.65.\n- About 2 GB free on ux0: for the install. The game and its data take about 1.4 GB once you delete the VPK.\n- No extra plugins needed.",
-  "sz": 516947968,
+  "sz": 523239424,
   "st": "Verified",
   "l": [
     {
@@ -32,50 +32,50 @@
     {
       "t": "Download",
       "n": "Daggerfall Unity - English",
-      "u": "https://github.com/GalvarinoDev/daggerfall-unity-vita/releases/download/v0.4.2/DFU-en.vpk",
-      "sz": 516947968,
+      "u": "https://github.com/GalvarinoDev/daggerfall-unity-vita/releases/download/v.0.4.3/DFU-en.vpk",
+      "sz": 523239424,
       "rec": true
     },
     {
       "t": "Download",
       "n": "Daggerfall Unity - Spanish",
-      "u": "https://github.com/GalvarinoDev/daggerfall-unity-vita/releases/download/v0.4.2/DFU-es.vpk",
-      "sz": 517996544,
+      "u": "https://github.com/GalvarinoDev/daggerfall-unity-vita/releases/download/v.0.4.3/DFU-es.vpk",
+      "sz": 523239424,
       "rec": false
     },
     {
       "t": "Download",
       "n": "Daggerfall Unity - Portuguese",
-      "u": "https://github.com/GalvarinoDev/daggerfall-unity-vita/releases/download/v0.4.2/DFU-pt.vpk",
-      "sz": 517996544,
+      "u": "https://github.com/GalvarinoDev/daggerfall-unity-vita/releases/download/v.0.4.3/DFU-pt.vpk",
+      "sz": 523239424,
       "rec": false
     },
     {
       "t": "Download",
       "n": "Daggerfall Unity - Italian",
-      "u": "https://github.com/GalvarinoDev/daggerfall-unity-vita/releases/download/v0.4.2/DFU-it.vpk",
-      "sz": 541065216,
+      "u": "https://github.com/GalvarinoDev/daggerfall-unity-vita/releases/download/v.0.4.3/DFU-it.vpk",
+      "sz": 546308096,
       "rec": false
     },
     {
       "t": "Download",
       "n": "Daggerfall Unity - French",
-      "u": "https://github.com/GalvarinoDev/daggerfall-unity-vita/releases/download/v0.4.2/DFU-fr.vpk",
-      "sz": 517996544,
+      "u": "https://github.com/GalvarinoDev/daggerfall-unity-vita/releases/download/v.0.4.3/DFU-fr.vpk",
+      "sz": 523239424,
       "rec": false
     },
     {
       "t": "Download",
       "n": "Daggerfall Unity - German",
-      "u": "https://github.com/GalvarinoDev/daggerfall-unity-vita/releases/download/v0.4.2/DFU-de.vpk",
-      "sz": 517996544,
+      "u": "https://github.com/GalvarinoDev/daggerfall-unity-vita/releases/download/v.0.4.3/DFU-de.vpk",
+      "sz": 523239424,
       "rec": false
     },
     {
       "t": "Download",
       "n": "Daggerfall Unity - Chinese",
-      "u": "https://github.com/GalvarinoDev/daggerfall-unity-vita/releases/download/v0.4.2/DFU-zh.vpk",
-      "sz": 517996544,
+      "u": "https://github.com/GalvarinoDev/daggerfall-unity-vita/releases/download/v.0.4.3/DFU-zh.vpk",
+      "sz": 523239424,
       "rec": false
     },
     {
@@ -94,6 +94,6 @@
   ],
   "sn": "Github",
   "su": "https://github.com/GalvarinoDev/daggerfall-unity-vita/",
-  "rp": "https://github.com/GalvarinoDev/daggerfall-unity-vita/releases/tag/v0.4.2",
+  "rp": "https://github.com/GalvarinoDev/daggerfall-unity-vita/releases/tag/v.0.4.3",
   "dl": 0
 }
