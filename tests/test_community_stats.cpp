@@ -87,6 +87,30 @@ int main(){
  assert(!comment_detail::replyParentId("comment-"+digest+"0",true));
  assert(!comment_detail::replyParentId("comment-"+std::string(64,'A'),true));
  assert(!comment_detail::replyParentId("comment-"+std::string(64,'"'),true));
+ {
+  CommunityPublicStatsCache cache;
+  CommunityStats histogram;histogram.valid=true;histogram.halfHistogramKnown=true;
+  histogram.halfHistogram[8]=2;histogram.votes=2;histogram.average=4.5;
+  cache.remember("psp.first",histogram,10);
+  const auto reused=cache.get("psp.first",60000009);
+  assert(reused.valid&&reused.halfHistogram[8]==2&&reused.average==4.5);
+  assert(!cache.get("psvita.first",100).valid&&!cache.get("psp.first",9).valid);
+  assert(!cache.get("psp.first",60000010).valid); // Reads never renew the TTL.
+  histogram.myRatingTicks=9;
+  cache.remember("private",histogram,50);
+  cache.remember("psp.first",histogram,50);
+  assert(!cache.get("private",51).valid&&cache.get("psp.first",51).myRatingTicks==0);
+  cache.forget("psp.first");
+  assert(!cache.get("psp.first",52).valid); // Manual refresh and local writes bypass reuse.
+  histogram.myRatingTicks=0;
+  for(int i=0;i<9;++i)cache.remember("bounded-"+std::to_string(i),histogram,60+i);
+  assert(!cache.get("bounded-0",70).valid&&cache.get("bounded-8",70).valid);
+  assert(!cancelCommunityReadOnSelection(false,false,true,true));
+  assert(cancelCommunityReadOnSelection(false,false,true,false));
+  assert(cancelCommunityReadOnSelection(false,false,false,true));
+  assert(!cancelCommunityReadOnSelection(true,false,false,false));
+  assert(!cancelCommunityReadOnSelection(false,true,false,false));
+ }
  CommunityCatalogFactsCache grid;
  CommunityStats summary;
  assert(grid.get("one",5).downloads==0&&!grid.fresh("one",5));

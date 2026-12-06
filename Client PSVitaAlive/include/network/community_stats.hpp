@@ -13,6 +13,39 @@ struct CommunityStats {
  bool halfHistogramKnown=false;
  unsigned myRatingTicks=0;
 };
+// Full public histograms for recently visited titles. Never store per-user
+// fields, error responses or disk state. A cached read does not extend its TTL.
+class CommunityPublicStatsCache {
+ static constexpr uint64_t ttlUs=60000000;
+ struct Entry { std::string id; CommunityStats stats; uint64_t at=0; };
+ std::array<Entry,8> entries_{};
+ std::size_t next_=0;
+public:
+ CommunityStats get(std::string_view id,uint64_t now)const{
+  if(id.empty())return {};
+  for(const auto& entry:entries_)if(entry.id==id){
+   if(now>=entry.at&&now-entry.at<ttlUs)return entry.stats;
+   break;
+  }
+  return {};
+ }
+ void remember(std::string_view id,CommunityStats stats,uint64_t now){
+  if(id.empty()||id.size()>128||!stats.valid||stats.myRatingTicks)return;
+  for(auto& entry:entries_)if(entry.id==id){entry.stats=stats;entry.at=now;return;}
+  entries_[next_++%entries_.size()]={std::string(id),stats,now};
+ }
+ void forget(std::string_view id){
+  if(id.empty())return;
+  for(auto& entry:entries_)if(entry.id==id){entry={};return;}
+ }
+};
+
+// The global snapshot belongs to the catalog, not the detail title. An
+// interactive community view or a protected transfer may still interrupt it.
+constexpr bool cancelCommunityReadOnSelection(bool receipt,bool restoring,bool ranking,bool rankingAllowed){
+ return !receipt&&!restoring&&(!ranking||!rankingAllowed);
+}
+
 // Public aggregates only: fixed-capacity, in-memory facts for the catalog grid.
 struct CommunityCatalogFacts { unsigned downloads=0; double average=0; };
 class CommunityCatalogFactsCache {

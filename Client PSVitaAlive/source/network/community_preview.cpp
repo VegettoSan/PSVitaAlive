@@ -245,7 +245,7 @@ void CommunityPreview::tick(const std::string& id,bool allowed,bool loadPublicSt
  catalogFactsNow_=now;
  const bool trial=betaJob_==BetaJob::downloadTrial;
  const bool restoring=candidate&&betaRestoring_&&betaJob_==BetaJob::activity;
- if(id!=wanted_){commentReadRetry_.reset();betaRatingRefresh_=false;betaDetailStatsAttempted_=false;resetBetaLink();stageReady_=false;wanted_=id;visible_={};status_.clear();attempted_=false;due_=now+650000;if(!trial&&!restoring)cancel_.store(true);}
+ if(id!=wanted_){commentReadRetry_.reset();betaRatingRefresh_=false;betaDetailStatsAttempted_=false;resetBetaLink();stageReady_=false;wanted_=id;visible_={};status_.clear();attempted_=false;due_=now+650000;if(cancelCommunityReadOnSelection(trial,restoring,catalogRanking_,allowCatalogRanking))cancel_.store(true);}
  const bool passiveComment=allowPassiveComments&&fetchingComments_&&!stage_&&!sending_&&betaJob_==BetaJob::none;
  if(catalogRanking_?!allowCatalogRanking:((trial||restoring)?!allowTrial:!allowed&&!passiveComment))cancel_.store(true);
  if(betaLinked()&&now>=betaSessionUntil_&&thread_<0){
@@ -290,7 +290,7 @@ void CommunityPreview::tick(const std::string& id,bool allowed,bool loadPublicSt
     stageStats_=received_;
     diagnostics::log("[Community Stage] GET stats curl="+std::to_string(code_)+" HTTP="+std::to_string(http_));
    }else if(sending_)status_=code_==0&&http_==405?"COMM_STATUS_POST_OK":code_==CURLE_SSL_CONNECT_ERROR?"COMM_STATUS_TLS":"COMM_STATUS_POST_FAIL";
-   else{visible_=received_;if(candidate)catalogFacts_.remember(active_,visible_,now);status_=visible_.valid?"COMM_STATUS_LIVE":http_==404?"COMM_STATUS_MISSING":code_==CURLE_SSL_CONNECT_ERROR?"COMM_STATUS_TLS":"COMM_STATUS_UNAVAILABLE";}
+   else{visible_=received_;if(candidate){catalogFacts_.remember(active_,visible_,now);publicStatsCache_.remember(active_,visible_,now);}status_=visible_.valid?"COMM_STATUS_LIVE":http_==404?"COMM_STATUS_MISSING":code_==CURLE_SSL_CONNECT_ERROR?"COMM_STATUS_TLS":"COMM_STATUS_UNAVAILABLE";}
    if(!fetchingComments_&&!stage_)diagnostics::log("[Community] "+active_+" "+(sending_?"POST":"GET")+" curl="+std::to_string(code_)+" HTTP="+std::to_string(http_)+(sending_?std::string(" expected405=")+std::to_string(code_==0&&http_==405):std::string(" parsed=")+std::to_string(received_.valid)));
   }else if(active_==wanted_&&!sending_&&!fetchingComments_&&!stage_){attempted_=false;due_=now+650000;}
   // The detail card reads visible_ (the public aggregate), not the modal's
@@ -311,7 +311,11 @@ void CommunityPreview::tick(const std::string& id,bool allowed,bool loadPublicSt
  }
  const bool legacyDetail=loadPublicStats&&!rankingSummary_&&
     !(betaLinked()&&accountAppScope(wanted_)&&betaStatsId_==wanted_&&betaStats_.valid);
- if((legacyDetail||anonymousRatings)&&allowed&&!wanted_.empty()&&wanted_.size()<=128&&!attempted_&&thread_<0&&now>=due_){attempted_=true;start(false);}
+ if((legacyDetail||anonymousRatings)&&allowed&&!wanted_.empty()&&wanted_.size()<=128&&!attempted_&&thread_<0){
+  const auto saved=candidate?publicStatsCache_.get(wanted_,now):CommunityStats{};
+  if(saved.valid){visible_=saved;status_="COMM_STATUS_LIVE";attempted_=true;}
+  else if(now>=due_){attempted_=true;start(false);}
+ }
 }
 CommunityStats CommunityPreview::detailStatsFor(const std::string& id)const{
  if(id!=wanted_)return {};
@@ -340,7 +344,7 @@ bool CommunityPreview::requestCatalogRanking(){
  if(start(false,false,false,false,true))return true;
  catalogRanking_=false;rankingFailed_=true;return false;
 }
-void CommunityPreview::refresh(){if(thread_<0){attempted_=false;due_=0;}}
+void CommunityPreview::refresh(){if(thread_<0){publicStatsCache_.forget(wanted_);attempted_=false;due_=0;}}
 bool CommunityPreview::sendTest(){return !candidate&&start(true);}
 bool CommunityPreview::stageAvailable(){
 #if defined(PSVA_COMMENT_STAGE_ENABLED) && LIBCURL_VERSION_NUM >= 0x074d00
@@ -566,6 +570,7 @@ bool CommunityPreview::sendBetaComment(const std::string& draft,const std::strin
  betaCommentCountConfirmed_=false;betaCommentCountReply_.reset();betaReplyPosted_=false;
  betaPayload_=std::move(payload);betaMessage_="COMM_COMMENT_SENDING";
  if(!launchBeta(BetaJob::post))return false;
+ publicStatsCache_.forget(wanted_);
  betaPostedApp_=wanted_;betaPostedParent_=parent;betaCommentCheckPending_=false;
  return true;
 }
@@ -573,7 +578,9 @@ bool CommunityPreview::sendBetaRating(int halfTicks){
  if(!betaLinked()||thread_>=0||betaRatingRefresh_||halfTicks<1||halfTicks>10)return false;
  betaPayload_="{\"score\":"+std::to_string(halfTicks/2)+(halfTicks%2?".5":"")+"}";
  betaMessage_="COMM_RATING_SENDING";
- return launchBeta(BetaJob::vote);
+ if(!launchBeta(BetaJob::vote))return false;
+ publicStatsCache_.forget(wanted_);
+ return true;
 }
 void CommunityPreview::runBeta(){
  if(curl_global_init(CURL_GLOBAL_DEFAULT)!=CURLE_OK)return;
@@ -644,6 +651,7 @@ void CommunityPreview::finishBeta(uint64_t now,bool good){
    if(betaStatsId_==active_&&betaStats_.valid)
     betaStats_.downloads=std::max(betaStats_.downloads,*betaDownloadReply_);
    if(candidate){
+    publicStatsCache_.forget(active_);
     catalogFacts_.confirmedDownload(active_,*betaDownloadReply_,now);
     // The server acknowledged the new total; no second catalog request.
     auto row=rankingVisible_.find(active_);

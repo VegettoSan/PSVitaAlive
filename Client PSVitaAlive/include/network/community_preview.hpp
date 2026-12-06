@@ -133,6 +133,7 @@ private:
  std::string wanted_,active_,status_;
  CommunityStats visible_,received_,stageStats_;
  CommunityCatalogFactsCache catalogFacts_;
+ CommunityPublicStatsCache publicStatsCache_;
  uint64_t catalogFactsNow_=0;
  bool catalogRanking_=false;
  bool rankingSummary_=false,rankingReceivedSummary_=false;

@@ -11497,7 +11497,10 @@ void FullCatalogScreen::tickCommunity(){
         !communityDraftPreview_&&canReadCommentsDuringDownload();
     const bool anonymousRatings=communityVisible_&&communityRatings_&&
         !(communityBetaMode_&&community_.betaLinked());
-    community_.tick(id,allowed,true,receiptAllowed||queuedReceiptAllowed,snapshotAllowed,canReadQueue,anonymousRatings);
+    // Keep the startup snapshot running across grid/detail navigation, but
+    // let an opened Community tab take priority over the background read.
+    community_.tick(id,allowed,true,receiptAllowed||queuedReceiptAllowed,
+        snapshotAllowed&&!communityVisible_,canReadQueue,anonymousRatings);
     if(rankingWanted&&!snapshotAllowed&&state_.mode!=UiMode::FULL_CATALOG){
         pendingCatalogOrder_=CatalogOrder::Default;catalogRankingRequested_=false;
     }
