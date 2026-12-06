@@ -1,0 +1,74 @@
+{
+  "app_id": "parappa2-vita",
+  "identifier": "psvitaalive-parappa2-vita",
+  "source_url": "https://github.com/PKpro4/parappa2-vita/releases/download/v0.1-prototype/parappa2-vita-v0.1-prototype.vpk",
+  "files": {
+    "parappa2-vita 0.1-prototype -pre-release--1d6e05ad8fe6af0394a96390.vpk": {
+      "size": 840788,
+      "md5": "1904f12a9641e241443169051a34daa2",
+      "sha256": "c6b2a513b0891d13816bb7aec5838ea9c47be69e88fbd7e77d62c63ac70a6452"
+    },
+    "icon0.png": {
+      "size": 875,
+      "md5": "77337494ef1a9c8799f98f18c9a87735",
+      "sha256": "e569a87fc7d8bec823725fc9e9d6aa89d95534025c2d8cfa4aec66488af9c76b"
+    },
+    "shot_01.jpg": {
+      "size": 87228,
+      "md5": "232a6a77fab75675f34ef97ccbd1bcde",
+      "sha256": "03417b43f6ff490d923eb9bb5946f2a7315882ff00a9a14f945f9bb8d07306c0"
+    },
+    "shot_02.jpg": {
+      "size": 101479,
+      "md5": "a2ec3c00d3134b61a2bcbc98ad25dcb3",
+      "sha256": "696094f29bf0c074f0a630ee008c786189bab2447ce52c22989843bf1b8b8f65"
+    },
+    "shot_03.jpg": {
+      "size": 57794,
+      "md5": "7eded4b52c060bd8669ce81b6df29e6f",
+      "sha256": "9696d55d59700d4dd03fd7787cfd6e81797ce92eeb6cc2464e90b83e902d5b9c"
+    },
+    "shot_04.jpg": {
+      "size": 104007,
+      "md5": "a8ac2a7ce49d400f6f4d718e0b30e439",
+      "sha256": "f3bfebe79b6a61e70ea67de19aa79ca0e1420970fff6851d6813880c397814cb"
+    },
+    "shot_05.jpg": {
+      "size": 120959,
+      "md5": "ccd16317bbf31c81cbfcb47b0f5f3e42",
+      "sha256": "310726915266f020ded5e98024ff1b091b1bb9b839497dfb827410817d85a818"
+    },
+    "SOURCES.txt": {
+      "size": 1373,
+      "md5": "0182979238498820d0944afc12a8887d",
+      "sha256": "79154ac9069769ed9ce6cc6982792522c93c2954bf2acb041d96f309170eaf60"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/parappa2-vita/e569a87fc7d8bec823725fc9e9d6aa89d95534025c2d8cfa4aec66488af9c76b.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/parappa2-vita/03417b43f6ff490d923eb9bb5946f2a7315882ff00a9a14f945f9bb8d07306c0.jpg": "shot_01.jpg",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/parappa2-vita/696094f29bf0c074f0a630ee008c786189bab2447ce52c22989843bf1b8b8f65.jpg": "shot_02.jpg",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/parappa2-vita/9696d55d59700d4dd03fd7787cfd6e81797ce92eeb6cc2464e90b83e902d5b9c.jpg": "shot_03.jpg",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/parappa2-vita/f3bfebe79b6a61e70ea67de19aa79ca0e1420970fff6851d6813880c397814cb.jpg": "shot_04.jpg",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/parappa2-vita/310726915266f020ded5e98024ff1b091b1bb9b839497dfb827410817d85a818.jpg": "shot_05.jpg"
+  },
+  "attempted": [
+    "parappa2-vita 0.1-prototype -pre-release--1d6e05ad8fe6af0394a96390.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-06T10:21:49+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "PRPA00002",
+    "name": "PaRappa the Rapper 2",
+    "search_title": "PaRappa the Rapper 2",
+    "version": "0.1-prototype (pre-release)",
+    "repo": "PKpro4/parappa2-vita",
+    "tag": "v0.1-prototype",
+    "asset": "parappa2-vita-v0.1-prototype.vpk",
+    "url": "https://github.com/PKpro4/parappa2-vita/releases/download/v0.1-prototype/parappa2-vita-v0.1-prototype.vpk",
+    "size": 840788,
+    "sha256": "c6b2a513b0891d13816bb7aec5838ea9c47be69e88fbd7e77d62c63ac70a6452",
+    "creator": "PKpro4"
+  }
+}
