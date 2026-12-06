@@ -1261,13 +1261,13 @@
       "version": "v.0.3.5"
     },
     "FNAF30003": {
-      "version": "1.0.1"
+      "version": "1.0.2"
     },
     "FNAF40001": {
       "version": "v.0.1.0"
     },
     "FNAFSCN01": {
-      "version": "1.0.8"
+      "version": "1.0.9"
     },
     "FNAFW0RLD": {
       "version": "v.1.0"
@@ -2125,7 +2125,7 @@
       "version": "v.1.1"
     },
     "MHRE00001": {
-      "version": "0.10.13"
+      "version": "0.11.0"
     },
     "MIDI00001": {
       "version": "v.1.0"
@@ -2323,7 +2323,7 @@
       "version": "1.00"
     },
     "NFSSE0001": {
-      "version": "1.6.3"
+      "version": "1.6.4"
     },
     "NFSU20001": {
       "version": "0.3.1-alpha"
@@ -4264,7 +4264,7 @@
       "version": "02-11-25"
     },
     "VTTB00001": {
-      "version": "2.0.0"
+      "version": "2.1.0"
     },
     "VTUB00001": {
       "version": "2.0"
