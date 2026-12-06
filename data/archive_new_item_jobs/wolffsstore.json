@@ -1,0 +1,50 @@
+{
+  "app_id": "wolffsstore",
+  "identifier": "psvitaalive-wolffsstore",
+  "source_url": "https://github.com/WolffsRoom/WolffsStore/releases/download/v1.1.9/WolffsStore.vpk",
+  "files": {
+    "wolffsstore v1.1.9.vpk": {
+      "size": 7351172,
+      "md5": "d86e015ae0f5535ab8ec44f1046d88b4",
+      "sha256": "51bcc3fb28119ca9e5e4f429659259b7949f97be8aefc1d4459a048037375ee5"
+    },
+    "icon0.png": {
+      "size": 1855,
+      "md5": "d026295d807dcbccadf41af04ca249e8",
+      "sha256": "904816b7cd2806091d48c2baafa8be02221dc0f1b3c28b066c14c9dbc28a8dac"
+    },
+    "shot_01.png": {
+      "size": 87508,
+      "md5": "5aaa78cc3b1284fa7d2d740a887c21d5",
+      "sha256": "462e8b5e302c857da19b04732d7cdbd40e24555cd795fbeb32b4798b8b8b1adf"
+    },
+    "SOURCES.txt": {
+      "size": 655,
+      "md5": "1f815c9cb052b23b0b1509cec544ef06",
+      "sha256": "c259801fbc73ea4a5b1db7b68461cb8aa1feae94d7fc755be1afd04caac17ffe"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/wolffsstore/904816b7cd2806091d48c2baafa8be02221dc0f1b3c28b066c14c9dbc28a8dac.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/wolffsstore/462e8b5e302c857da19b04732d7cdbd40e24555cd795fbeb32b4798b8b8b1adf.png": "shot_01.png"
+  },
+  "attempted": [
+    "wolffsstore v1.1.9.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-06T19:22:48+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "WFFS00042",
+    "name": "Wolff's Store",
+    "search_title": "Wolff s Store",
+    "version": "1.1.9",
+    "repo": "WolffsRoom/WolffsStore",
+    "tag": "v1.1.9",
+    "asset": "WolffsStore.vpk",
+    "url": "https://github.com/WolffsRoom/WolffsStore/releases/download/v1.1.9/WolffsStore.vpk",
+    "size": 7351172,
+    "sha256": "51bcc3fb28119ca9e5e4f429659259b7949f97be8aefc1d4459a048037375ee5",
+    "creator": "WolffsRoom"
+  }
+}
