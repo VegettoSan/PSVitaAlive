@@ -1,0 +1,37 @@
+{
+  "app_id": "five-nights-at-freddy-s-1",
+  "identifier": "psvitaalive-five-nights-at-freddy-s-1",
+  "source_url": "https://github.com/noxgp/fnaf1_ps_vita/releases/download/v1.0.8/FNAF1-Vita-v1.0.8.vpk",
+  "files": {
+    "five-nights-at-freddy-s-1 v1.0.8.vpk": {
+      "size": 479776,
+      "md5": "f425cd3e1b2ba88d83f2d52e00e33e22",
+      "sha256": "b9044f1f6309149f78153f042b61c17fd1a584d32127c248342619ade7bd93f8"
+    },
+    "SOURCES.txt": {
+      "size": 325,
+      "md5": "7888318ba25b36cbbe055d3423aea2c1",
+      "sha256": "0dfb30111126f920ea27ee394b329ba37aca1ebe759c9b8b630c617cccf6e2bc"
+    }
+  },
+  "media": {},
+  "attempted": [
+    "five-nights-at-freddy-s-1 v1.0.8.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-06T03:19:39+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "FNAFSCN01",
+    "name": "Five Nights at Freddy's 1",
+    "search_title": "Five Nights at Freddy s 1",
+    "version": "1.0.8",
+    "repo": "noxgp/fnaf1_ps_vita",
+    "tag": "v1.0.8",
+    "asset": "FNAF1-Vita-v1.0.8.vpk",
+    "url": "https://github.com/noxgp/fnaf1_ps_vita/releases/download/v1.0.8/FNAF1-Vita-v1.0.8.vpk",
+    "size": 479776,
+    "sha256": "b9044f1f6309149f78153f042b61c17fd1a584d32127c248342619ade7bd93f8",
+    "creator": "nox"
+  }
+}
