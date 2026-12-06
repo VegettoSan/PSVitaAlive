@@ -8,6 +8,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import io
+import posixpath
 import json
 import os
 import re
@@ -18,8 +19,9 @@ import time
 import zipfile
 from collections import Counter
 from datetime import date, datetime, timedelta, timezone
+from html.parser import HTMLParser
 from pathlib import Path
-from urllib.parse import quote
+from urllib.parse import quote, unquote, urlsplit
 
 import requests
 from PIL import Image
@@ -341,6 +343,106 @@ def screenshot_tokens(name):
     return re.sub(r"[\s_.-]+", "-", name.casefold()).strip("-")
 
 
+README_SIZE = 160 * 1024
+README_PATH = re.compile(r"(?:docs/)?readme(?:[._-][a-z]{2,3}(?:[-_][a-z]{2,4})?)?\.(?:md|markdown)", re.I)
+README_CAPTURE = re.compile(r"\b(?:screen[ -]?shots?|gameplay|in[- ]game|capturas?(?: de pantalla)?|"
+                            r"pantallazos?|captures? d[’']écran|game running|jugabilidad)\b", re.I)
+README_DECORATION = re.compile(r"\b(?:badge|logo|banner|icon|[ií]cono|button|bot[oó]n|"
+                               r"thumbnail|cover|portada|workflow|build status|status badge|"
+                               r"download|descarga|patreon|sponsor|discord|donate|qr code)\b", re.I)
+README_IMAGES = re.compile(
+    r"!\[(?P<alt>[^\]\n]{0,240})\](?:\(\s*(?P<url><[^>\n]{1,350}>|[^)\s]{1,350})"
+    r"""(?:[ \t]+["'][^\n]{0,240}["'])?\s*\)|\[(?P<ref>[^\]\n]{0,240})\])"""
+    r"|(?P<html><img\b[^>]{0,1100}>)", re.I
+)
+README_LINK_DEFS = re.compile(r"^[ \t]{0,3}\[([^\]\n]{1,240})\]:[ \t]*(<[^>\n]{1,350}>|[^\s]{1,350})", re.M)
+README_HEAD = re.compile(r"^(#{1,6})[ \t]+([^\n]{1,180})$", re.M)
+
+
+class ReadmeImage(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.attrs = {}
+
+    def handle_starttag(self, tag, attrs):
+        if tag == "img":
+            self.attrs = {k: v for k, v in attrs if v is not None}
+
+
+def readme_gallery_evidence(raw, readme_path, repo, ref):
+    """A picture outside a gallery needs a screenshot section or descriptive label."""
+    text = raw.decode("utf-8-sig", errors="replace")
+    text = re.sub(r"(?ms)^[ \t]*(?:\x60{3,}|~{3,})[^\n]*\n.*?^[ \t]*(?:\x60{3,}|~{3,})[ \t]*$", "", text)
+    text = re.sub(r"(?s)<!--.*?-->", "", text)
+    text = re.sub(r"(?m)^([^#\n][^\n]{0,120})\n(=+|-{2,})[ \t]*$",
+                  lambda m: ("# " if m[2][0] == "=" else "## ") + m[1], text)
+    links = {m[1].strip().casefold(): m[2] for m in README_LINK_DEFS.finditer(text)}
+    heads = iter(README_HEAD.finditer(text))
+    head = next(heads, None)
+    sections, captures, decorations = [], set(), set()
+    for index, m in enumerate(README_IMAGES.finditer(text)):
+        if index >= 180:
+            break
+        while head and head.start() < m.start():
+            level = len(head[1])
+            while sections and sections[-1][0] >= level:
+                sections.pop()
+            sections.append((level, head[2]))
+            head = next(heads, None)
+        if m["html"]:
+            tag = ReadmeImage()
+            tag.feed(m["html"])
+            src = tag.attrs.get("src", "")
+            label = " ".join(tag.attrs.get(k, "") for k in ("alt", "title", "class"))
+        else:
+            label, src = m["alt"], m["url"] or links.get((m["ref"] or m["alt"]).strip().casefold(), "")
+        try:
+            parsed = urlsplit(src.strip("<>"))
+        except ValueError:
+            continue
+        path = unquote(parsed.path)
+        if parsed.scheme or parsed.netloc:
+            if parsed.scheme != "https" or parsed.username or parsed.password:
+                continue
+            prefix = "/" + repo + ("/blob/" if parsed.netloc == "github.com" else "/") + ref + "/"
+            if parsed.netloc not in ("github.com", "raw.githubusercontent.com") or not path.startswith(prefix):
+                continue
+            path = path[len(prefix):]
+        elif path and not path.startswith("/"):
+            path = posixpath.normpath(posixpath.join(posixpath.dirname(readme_path), path))
+        if not path or path.startswith("/") or ".." in path.split("/"):
+            continue
+        section = next((h for _, h in reversed(sections)
+                        if README_CAPTURE.search(h) or README_DECORATION.search(h)), "")
+        if (README_DECORATION.search(label)
+                or (README_DECORATION.search(section) and not README_CAPTURE.search(label))):
+            decorations.add(path)
+        elif README_CAPTURE.search(label) or README_CAPTURE.search(section):
+            captures.add(path)
+    return captures, decorations - captures
+
+
+def screenshot_tree_blob(row, limit):
+    if not isinstance(row, dict) or row.get("type") != "blob" or row.get("mode") != "100644":
+        return None
+    path, size, blob = row.get("path"), row.get("size"), row.get("sha")
+    if (not isinstance(path, str) or len(path) > 280 or any(c in path for c in ("\\", "%", "?", "#"))
+            or any(ord(c) < 32 for c in path) or type(size) is not int or not 0 < size <= limit
+            or not isinstance(blob, str) or not re.fullmatch(r"[0-9a-f]{40}", blob)):
+        return None
+    parts = path.split("/")
+    if len(parts) > 10 or any(p in ("", ".", "..") or p.startswith(".") for p in parts):
+        return None
+    return path, size, blob
+
+
+def pinned_media_bytes(url, size, blob, limit):
+    raw = public_bytes(url, limit)
+    if len(raw) != size or hashlib.sha1(f"blob {size}\0".encode() + raw).hexdigest() != blob:
+        return None
+    return raw
+
+
 def screenshot_format(raw):
     """Return a safe extension for verified original bytes; never relabel HTML."""
     if not 0 < len(raw) <= MAX_MEDIA:
@@ -379,19 +481,30 @@ def repository_screenshots(repo, tag, app_id, default_branch="", orbit_hints=(),
             continue
         candidates = []
         prefix = "https://raw.githubusercontent.com/" + repo + "/" + quote(ref, safe="") + "/"
-        for row in rows:
-            if not isinstance(row, dict) or row.get("type") != "blob" or row.get("mode") != "100644":
+        readmes = sorted(blob for row in rows
+                         if (blob := screenshot_tree_blob(row, README_SIZE)) and README_PATH.fullmatch(blob[0]))
+        documented, decorative = set(), set()
+        readmes.sort(key=lambda blob: (blob[0].count("/"), blob[0].lower() != "readme.md", blob[0].casefold()))
+        for path, size, blob in readmes[:2]:
+            if time.monotonic() >= deadline:
+                break
+            try:
+                raw = pinned_media_bytes(prefix + quote(path, safe="/"), size, blob, README_SIZE)
+                if raw is not None:
+                    shots_readme, decor_readme = readme_gallery_evidence(raw, path, repo, ref)
+                    documented.update(shots_readme)
+                    decorative.update(decor_readme)
+            except (ValueError, OSError, requests.RequestException):
                 continue
-            path, size, blob = row.get("path"), row.get("size"), row.get("sha")
-            if (not isinstance(path, str) or len(path) > 280
-                    or not path.lower().endswith((".png", ".jpg", ".jpeg", ".webp"))
-                    or any(c in path for c in ("\\", "%", "?", "#")) or any(ord(c) < 32 for c in path)
-                    or type(size) is not int or not 0 < size <= MAX_MEDIA
-                    or not isinstance(blob, str) or not re.fullmatch(r"[0-9a-f]{40}", blob)):
+        for row in rows:
+            entry = screenshot_tree_blob(row, MAX_MEDIA)
+            if entry is None:
+                continue
+            path, size, blob = entry
+            if (not path.lower().endswith((".png", ".jpg", ".jpeg", ".webp"))
+                    or (path in decorative and path not in documented)):
                 continue
             parts = path.split("/")
-            if len(parts) > 10 or any(p in ("", ".", "..") or p.startswith(".") for p in parts):
-                continue
             folders = {screenshot_tokens(p) for p in parts[:-1]}
             filename = screenshot_tokens(Path(parts[-1]).stem)
             if folders & SCREENSHOT_EXCLUDED_FOLDERS or SCREENSHOT_DECORATION.search(filename):
@@ -400,18 +513,18 @@ def repository_screenshots(repo, tag, app_id, default_branch="", orbit_hints=(),
             hinted = any(h in hints for h in (url, "https://raw.githubusercontent.com/" + repo + "/" + ref + "/" + path))
             gallery = bool(folders & SCREENSHOT_FOLDERS
                            or any(SCREENSHOT_PLATFORM_FOLDER.fullmatch(p) for p in folders))
-            if not (hinted or gallery or SCREENSHOT_NAME.search(filename)):
+            if not (path in documented or gallery or SCREENSHOT_NAME.search(filename)):
                 continue
-            rank = 0 if gallery else 1 if hinted else 2
-            candidates.append((rank, path.casefold(), url, size, blob))
+            rank = 0 if gallery else 1 if path in documented else 2
+            candidates.append((rank, not hinted, path.casefold(), url, size, blob))
         shots, media, seen = [], {}, set(extra_skip)
-        for _, _, url, size, blob in sorted(candidates):
+        for _, _, _, url, size, blob in sorted(candidates):
             if len(shots) == 5 or attempts >= 12 or time.monotonic() >= deadline:
                 break
             attempts += 1
             try:
-                raw = public_bytes(url, MAX_MEDIA)
-                if len(raw) != size or hashlib.sha1(f"blob {size}\0".encode() + raw).hexdigest() != blob:
+                raw = pinned_media_bytes(url, size, blob, MAX_MEDIA)
+                if raw is None:
                     continue  # Stale branch or bytes do not match the repository tree.
                 extension = screenshot_format(raw)
                 if extension is None:

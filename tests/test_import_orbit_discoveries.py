@@ -243,7 +243,8 @@ class ImportTests(unittest.TestCase):
         web = io.BytesIO()
         Image.new("RGB", (320, 180), "purple").save(web, "WEBP")
         webp = web.getvalue()
-        gallery = {"docs/screenshots/bay-city.jpg": jpg, "media/Vita-Screens/nivel 1.webp": webp,
+        gallery = {"README.md": b"![Gameplay](docs/images/scene.png)",
+                   "docs/screenshots/bay-city.jpg": jpg, "media/Vita-Screens/nivel 1.webp": webp,
                    "Screens/duplicate.jpeg": jpg, "docs/images/scene.png": png("blue"),
                    "docs/screenshots/banner.png": png("red"), "tests/screenshots/no.png": png("white"),
                    "sce_sys/livearea/contents/bg.png": png("gray"),
@@ -264,6 +265,42 @@ class ImportTests(unittest.TestCase):
         self.assertEqual(set(media.values()), {jpg, webp, gallery["docs/images/scene.png"]})
         api.assert_called_once_with("dev/demo", "git/trees/v1.0?recursive=1")
         self.assertNotIn(root + "docs/screenshots/banner.png", [x.args[0] for x in reader.call_args_list])
+
+    def test_readme_only_captures_require_context_and_matching_source(self):
+        raw = """# Proyecto
+![Decoración sin contexto](../resources/intro.png)
+![Logo del port](../resources/mark.png)
+## Capturas de pantalla
+![](../resources/step%201.jpg)
+<img alt="Gameplay" src="../media/step2.webp">
+![Partida][good]
+![Logo](../screens/gallery-picture.png)
+<img alt="badge" src="../resources/build.png">
+![](https://elsewhere.example/step.png)
+![](https://raw.githubusercontent.com/dev/demo/v1.0/media/stage.png)
+### Sponsor
+![](../media/sponsor.png)
+## Instalación
+![](../resources/example.png)
+[good]: ../photos/stage.jpg
+"""
+        captures, decorated = imp.readme_gallery_evidence(raw.encode(), "docs/README.es.md", "dev/demo", "v1.0")
+        self.assertEqual(captures, {"resources/step 1.jpg", "media/step2.webp",
+                                   "photos/stage.jpg", "media/stage.png"})
+        self.assertEqual(decorated, {"resources/mark.png", "screens/gallery-picture.png",
+                                    "resources/build.png", "media/sponsor.png"})
+
+    def test_orbit_hints_alone_do_not_promote_arbitrary_readme_images(self):
+        raw = png("green")
+        tree = {"tree": [self.screenshot_blob("docs/hero.png", raw),
+                          self.screenshot_blob("docs/screenshots/frame.png", raw)]}
+        prefix = "https://raw.githubusercontent.com/dev/demo/v1.0/"
+        with patch.object(imp, "api_json", return_value=tree), \
+             patch.object(imp, "public_bytes", return_value=raw) as reader:
+            shots, media = imp.repository_screenshots("dev/demo", "v1.0", "demo",
+                                                       orbit_hints=[prefix + "docs/hero.png"])
+        self.assertEqual(len(shots), 1)
+        reader.assert_called_once_with(prefix + "docs/screenshots/frame.png", imp.MAX_MEDIA)
 
     def test_default_branch_when_release_captures_unavailable(self):
         raw = png("blue")
