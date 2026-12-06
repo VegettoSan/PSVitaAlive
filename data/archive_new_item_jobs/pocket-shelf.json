@@ -1,0 +1,74 @@
+{
+  "app_id": "pocket-shelf",
+  "identifier": "psvitaalive-pocket-shelf",
+  "source_url": "https://github.com/fthdgn-gh/pocket-shelf/releases/download/shelf-v0.6.1-beta.3/pocket-shelf.vpk",
+  "files": {
+    "pocket-shelf shelf-v0.6.1-beta.3--adb81321ba1d55955e7a498a.vpk": {
+      "size": 2623836,
+      "md5": "5cd856d92d2f65a0ce0564c220a54a44",
+      "sha256": "6f001fcb2bf8c112279d103c7bb63f553724d104b223c9734312305e1c1e14ec"
+    },
+    "icon0.png": {
+      "size": 5737,
+      "md5": "2707d3edca32b12f5a8569449d35dbfe",
+      "sha256": "781013c6f32b88b4d2456e936198ee87174647be3c1cc77b70da9583207e5ad0"
+    },
+    "shot_01.png": {
+      "size": 387871,
+      "md5": "063aeea4a37f2745cbfda3d6e4bc3a14",
+      "sha256": "fde245cdc736ba8130510668f9d5438882914d479e2133142bb7ac8e9f5b084d"
+    },
+    "shot_02.png": {
+      "size": 292604,
+      "md5": "3a7713a3e316fe6aca038424b5f74712",
+      "sha256": "dd827c84c1f85370e1d306f9b829781dd38d8b5f0359747d0cb6010513d40d0d"
+    },
+    "shot_03.png": {
+      "size": 329618,
+      "md5": "dd834ce6f6a08a38443b46d812b9e601",
+      "sha256": "24ae76d1f16f7e4c8adc90711fa1a42e69f43c1696928c0405cb54d202d68163"
+    },
+    "shot_04.png": {
+      "size": 483891,
+      "md5": "b43cc8346b5e07eb482ef30eec624f34",
+      "sha256": "92be6f59d809a3dce1cd72b796d113298b3572ae7aee0a23699f43c9ac3f7a4b"
+    },
+    "shot_05.png": {
+      "size": 99160,
+      "md5": "97e8192724731c4a9f426b9d57bd1721",
+      "sha256": "156aa6a298a42ab9bfb884cdd9d83beaf9f32efbe098341b685fde03d050be04"
+    },
+    "SOURCES.txt": {
+      "size": 1370,
+      "md5": "4dee275e03d4cac5658839aa41373d54",
+      "sha256": "9856f8ade381edfca477616a3bb3f63c8d9314425f9aebc7e84d8ecc92f7b27e"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pocket-shelf/781013c6f32b88b4d2456e936198ee87174647be3c1cc77b70da9583207e5ad0.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pocket-shelf/fde245cdc736ba8130510668f9d5438882914d479e2133142bb7ac8e9f5b084d.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pocket-shelf/dd827c84c1f85370e1d306f9b829781dd38d8b5f0359747d0cb6010513d40d0d.png": "shot_02.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pocket-shelf/24ae76d1f16f7e4c8adc90711fa1a42e69f43c1696928c0405cb54d202d68163.png": "shot_03.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pocket-shelf/92be6f59d809a3dce1cd72b796d113298b3572ae7aee0a23699f43c9ac3f7a4b.png": "shot_04.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pocket-shelf/156aa6a298a42ab9bfb884cdd9d83beaf9f32efbe098341b685fde03d050be04.png": "shot_05.png"
+  },
+  "attempted": [
+    "pocket-shelf shelf-v0.6.1-beta.3--adb81321ba1d55955e7a498a.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-06T19:33:35+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "POCKTSHLF",
+    "name": "Pocket Shelf",
+    "search_title": "Pocket Shelf",
+    "version": "shelf-v0.6.1-beta.3",
+    "repo": "fthdgn-gh/pocket-shelf",
+    "tag": "shelf-v0.6.1-beta.3",
+    "asset": "pocket-shelf.vpk",
+    "url": "https://github.com/fthdgn-gh/pocket-shelf/releases/download/shelf-v0.6.1-beta.3/pocket-shelf.vpk",
+    "size": 2623836,
+    "sha256": "6f001fcb2bf8c112279d103c7bb63f553724d104b223c9734312305e1c1e14ec",
+    "creator": "Fatih Doğan"
+  }
+}
