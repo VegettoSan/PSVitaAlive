@@ -60,6 +60,18 @@
       "title_id": "NFSSE0001",
       "sha256": "c3a2e905554948e74d86f44435beef11633afd0c48f8110d36058d6769981503",
       "md5": "f1a8059916c75930ecd5efa9125e8aac"
+    },
+    "vitatube": {
+      "version": "2.1.0",
+      "source_url": "https://github.com/DIGP1/VitaTube/releases/download/v2.1.0/VitaTube.vpk",
+      "archive_identifier": "psvitaalive-vitatube",
+      "filename": "vitatube v2.1.0.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-06T20:35:15+00:00",
+      "size_bytes": 7620389,
+      "title_id": "VTTB00001",
+      "sha256": "d47b15684a741955ee4015f5c6ec05536972b1c8fe638ea91a3c747c8242d3ad",
+      "md5": "7ae1a69f427082e5573a65f47a6fadd6"
     }
   },
   "superseded": {
