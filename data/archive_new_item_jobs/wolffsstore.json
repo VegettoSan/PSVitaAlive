@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/wolffsstore/462e8b5e302c857da19b04732d7cdbd40e24555cd795fbeb32b4798b8b8b1adf.png": "shot_01.png"
   },
   "attempted": [
-    "wolffsstore v1.1.9.vpk"
+    "wolffsstore v1.1.9.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-06T19:22:48+00:00",
