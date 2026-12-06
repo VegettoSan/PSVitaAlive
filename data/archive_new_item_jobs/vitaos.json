@@ -53,7 +53,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitaos/24cef2d69126ff2af795061e2271b399911461090effa37459cf15a61a02f33b.png": "shot_05.png"
   },
   "attempted": [
-    "vitaos v1.9.2.vpk"
+    "vitaos v1.9.2.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-06T18:34:54+00:00",
