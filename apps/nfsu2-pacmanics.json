@@ -14,16 +14,16 @@
     "open-world"
   ],
   "v": "0.4",
-  "vd": "2026-12-05",
+  "vd": "2026-12-06",
   "req": "Homebrew-enabled PS Vita with VitaShell installed.\n\nCompatible original NFS Underground 2 PC game files must be placed in ux0:data/NFSU2/.\n\nInternet connection required for online multiplayer and automatic updates. Offline gameplay is supported.\n\nNo overclocking or fourth CPU core activation required.",
-  "sz": 14441213,
+  "sz": 14445382,
   "st": "Verified",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://pacmanics.com/ps-vita/nfs-underground-2/vitaalive/nfsu2-vita-v0.4-20261205.vpk",
-      "sz": 14441213,
+      "u": "https://pacmanics.com/ps-vita/nfs-underground-2/vitaalive/nfsu2-vita-v0.4-20261206.vpk",
+      "sz": 14445382,
       "rec": true
     },
     {
