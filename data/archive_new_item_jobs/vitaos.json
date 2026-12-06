@@ -1,0 +1,74 @@
+{
+  "app_id": "vitaos",
+  "identifier": "psvitaalive-vitaos",
+  "source_url": "https://github.com/hotdog-face/VitaOS/releases/download/v1.9.2/VitaOS.vpk",
+  "files": {
+    "vitaos v1.9.2.vpk": {
+      "size": 5897546,
+      "md5": "1b840ce049f20e16b26d84f35ea61d7b",
+      "sha256": "1f897ac75f4dd365a4ff2bcc46ddaa563fb3b275ef04c873bcfda0172a942b98"
+    },
+    "icon0.png": {
+      "size": 5551,
+      "md5": "7ff3517195ed306848fa2eb498677df4",
+      "sha256": "a527d3f46f07a0cdfb886227bc07f2426da4e637d765eab6f6d3c141dd355e0f"
+    },
+    "shot_01.png": {
+      "size": 312620,
+      "md5": "8e9b46ee3e4b5ca64db8d26a0d8b5bfa",
+      "sha256": "c7fb70794e555d559706ff3da1d5dd4ccc03b004070781335f31c78900753f4d"
+    },
+    "shot_02.png": {
+      "size": 272665,
+      "md5": "f9e2055d5cf6adef2be882f7bffc98fe",
+      "sha256": "d7cd1f9be4200b847181a1fc7afb160317627fadeed36a6159b1381c3b0dd037"
+    },
+    "shot_03.png": {
+      "size": 204552,
+      "md5": "f232011d1b63c3024ebc3e530d24bc47",
+      "sha256": "e2a2b76f82f23d80a72c6650835992d02b3473ee75df7b3d1e9967916cbe964f"
+    },
+    "shot_04.png": {
+      "size": 223393,
+      "md5": "9bcbae0acd507f847dee2ebc1317c420",
+      "sha256": "bbb66b895abfae84504b3dbff6378ce6ec03d9dd21c6036cb7547c89bddaece5"
+    },
+    "shot_05.png": {
+      "size": 169881,
+      "md5": "6ed0c147a62f99152366ca0853a01765",
+      "sha256": "24cef2d69126ff2af795061e2271b399911461090effa37459cf15a61a02f33b"
+    },
+    "SOURCES.txt": {
+      "size": 1276,
+      "md5": "9f4754f7732506ff53d594ba19f89244",
+      "sha256": "678e2a566f2f5ad222cbd71c02d7ad6acac5d33c6fbb6c235cb970d7a55ca311"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitaos/a527d3f46f07a0cdfb886227bc07f2426da4e637d765eab6f6d3c141dd355e0f.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitaos/c7fb70794e555d559706ff3da1d5dd4ccc03b004070781335f31c78900753f4d.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitaos/d7cd1f9be4200b847181a1fc7afb160317627fadeed36a6159b1381c3b0dd037.png": "shot_02.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitaos/e2a2b76f82f23d80a72c6650835992d02b3473ee75df7b3d1e9967916cbe964f.png": "shot_03.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitaos/bbb66b895abfae84504b3dbff6378ce6ec03d9dd21c6036cb7547c89bddaece5.png": "shot_04.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitaos/24cef2d69126ff2af795061e2271b399911461090effa37459cf15a61a02f33b.png": "shot_05.png"
+  },
+  "attempted": [
+    "vitaos v1.9.2.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-06T18:34:54+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "VITAOS001",
+    "name": "VitaOS",
+    "search_title": "VitaOS",
+    "version": "1.9.2",
+    "repo": "hotdog-face/VitaOS",
+    "tag": "v1.9.2",
+    "asset": "VitaOS.vpk",
+    "url": "https://github.com/hotdog-face/VitaOS/releases/download/v1.9.2/VitaOS.vpk",
+    "size": 5897546,
+    "sha256": "1f897ac75f4dd365a4ff2bcc46ddaa563fb3b275ef04c873bcfda0172a942b98",
+    "creator": "Mitchell Vizensky"
+  }
+}
