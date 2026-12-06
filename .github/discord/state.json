@@ -2004,6 +2004,9 @@
     "LOON8VITA": {
       "version": "r66"
     },
+    "LOTR00002": {
+      "version": "1.0"
+    },
     "LOVEVITA0": {
       "version": "v.1.0"
     },
@@ -2625,6 +2628,9 @@
     "PNJN00001": {
       "version": "0.9.1"
     },
+    "POCKTSHLF": {
+      "version": "shelf-v0.6.1-beta.3"
+    },
     "POKE30001": {
       "version": "0.9.2"
     },
@@ -2897,6 +2903,9 @@
     },
     "PSVZI0001": {
       "version": "1.1"
+    },
+    "PSWS00001": {
+      "version": "1.10"
     },
     "PTSAGE001": {
       "version": "0.64"
@@ -4298,6 +4307,9 @@
     },
     "WEREBROKE": {
       "version": "v.1.0.1"
+    },
+    "WFFS00042": {
+      "version": "1.1.9"
     },
     "WHEN22095": {
       "version": "v.1.0"
