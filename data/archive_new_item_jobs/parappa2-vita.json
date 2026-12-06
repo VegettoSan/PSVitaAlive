@@ -55,7 +55,8 @@
   "attempted": [
     "parappa2-vita 0.1-prototype -pre-release--1d6e05ad8fe6af0394a96390.vpk",
     "icon0.png",
-    "shot_01.jpg"
+    "shot_01.jpg",
+    "shot_02.jpg"
   ],
   "status": "CREATING",
   "created_at": "2026-12-06T10:21:49+00:00",
