@@ -1,0 +1,50 @@
+{
+  "app_id": "pokemon-soulsilver-vita",
+  "identifier": "psvitaalive-pokemon-soulsilver-vita",
+  "source_url": "https://github.com/Arfatnaik0/CLN-Pokemon-HGSS-PSvita/releases/download/v0.9.2/Pokemon-SoulSilver-v0.9.2.vpk",
+  "files": {
+    "pokemon-soulsilver-vita v0.9.2.vpk": {
+      "size": 22919907,
+      "md5": "867b6d066641cd23e617e111df704f3d",
+      "sha256": "0c351d3841b2f02cc7728014703cdf10f1a90249c8684151d23f7ac5e2026e5e"
+    },
+    "icon0.png": {
+      "size": 200015,
+      "md5": "cd26be0447932b9373a4c7c6aa599c9c",
+      "sha256": "2851ddef14a2f23ca2c14dfeafe17fd645fc27e1846f12d8ef853a23cc3f03b0"
+    },
+    "shot_01.png": {
+      "size": 335117,
+      "md5": "2ca2f42c7aa097856b4316b48669efed",
+      "sha256": "b12ddb0cd3eea7e922c677ada3e3e9812f0ba89e9b56cfc834ca099cd495abc7"
+    },
+    "SOURCES.txt": {
+      "size": 597,
+      "md5": "e02f383be5bf51b79b67047f3c2cd9de",
+      "sha256": "cfc126f278c4c398af5dfa250733edcb7e87947d847a5cd5eec1e5a63c65ae12"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/Arfatnaik0/CLN-Pokemon-HGSS-PSvita/main/images/Home-screen.png": "icon0.png",
+    "https://raw.githubusercontent.com/Arfatnaik0/CLN-Pokemon-HGSS-PSvita/main/images/SoulSilver-1.png": "shot_01.png"
+  },
+  "attempted": [
+    "pokemon-soulsilver-vita v0.9.2.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-06T23:53:38+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "PKMNSS001",
+    "name": "Pokemon SoulSilver",
+    "search_title": "Pokemon SoulSilver",
+    "version": "0.9.2",
+    "repo": "Arfatnaik0/CLN-Pokemon-HGSS-PSvita",
+    "tag": "v0.9.2",
+    "asset": "Pokemon-SoulSilver-v0.9.2.vpk",
+    "url": "https://github.com/Arfatnaik0/CLN-Pokemon-HGSS-PSvita/releases/download/v0.9.2/Pokemon-SoulSilver-v0.9.2.vpk",
+    "size": 22919907,
+    "sha256": "0c351d3841b2f02cc7728014703cdf10f1a90249c8684151d23f7ac5e2026e5e",
+    "creator": "Arfatnaik0"
+  }
+}
