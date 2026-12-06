@@ -36,18 +36,6 @@
       "title_id": "VITAFORGE",
       "sha256": "86a29731f11c86f271088b9d9c0d1986a6bb99f4a6029be369e1ca4fe4f3156c",
       "md5": "9781b216f4b4f4962ceb6ab78b1ff9de"
-    },
-    "manhunt": {
-      "version": "0.11.0",
-      "source_url": "https://github.com/xesf/manhunt-releases/releases/download/v0.11.0/manhunt-v0.11.0-vita.vpk",
-      "archive_identifier": "manhunt-1-2-ps-vita-port",
-      "filename": "manhunt v0.11.0.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-06T20:30:37+00:00",
-      "size_bytes": 1925774,
-      "title_id": "MHRE00001",
-      "sha256": "437040c2bdc00cb6b0ef28bb7ebbf24db84cc176e5dbcca79180c7e1f7e052bd",
-      "md5": "0a1f62541708b2cce21edd693434981f"
     }
   },
   "superseded": {
