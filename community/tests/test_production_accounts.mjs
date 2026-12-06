@@ -580,3 +580,36 @@ test("rating cache failure falls back to the exact D1 result",async()=>{
   assert.equal(fresh.status,200);assert.equal((await fresh.json()).average_rating,2.5);
  }finally{t.sqlite.close();}
 });
+
+test("ranking reuses the edge result for five minutes without extending client cache headers",async()=>{
+ const snapshots=new Map();
+ let edgeRemaining;
+ const t=fixture({
+  async put(key,res){snapshots.set(key.url,res.clone());},
+  async match(key){
+   const hit=snapshots.get(key.url);
+   if(!hit)return undefined;
+   if(edgeRemaining===undefined)return hit.clone();
+   const headers=new Headers(hit.headers);
+   headers.set("X-PSVA-Edge-Expires",String(Date.now()+edgeRemaining));
+   return new Response(hit.clone().body,{headers});
+  }
+ });
+ try{
+  const path=PREFIX+"catalog-rankings";
+  const initial=await t.req(path);
+  assert.equal(initial.headers.get("Cache-Control"),"public, max-age=180");
+  for(const hit of snapshots.values()){
+   assert.equal(hit.headers.get("Cache-Control"),"public, max-age=300");
+   assert.ok(Number(hit.headers.get("X-PSVA-Edge-Expires"))-Date.now()>290000);
+  }
+  const before=t.readCount();
+  const hit=await t.req(path+"?v=2");
+  assert.equal(hit.headers.get("Cache-Control"),"public, max-age=180");
+  assert.equal(hit.headers.get("X-PSVA-Edge-Expires"),null);
+  assert.equal(t.readCount()-before,1);
+  edgeRemaining=24000;
+  const nearExpiry=await t.req(path);
+  assert.match(nearExpiry.headers.get("Cache-Control"),/^public, max-age=2[0-4]$/);
+ }finally{t.sqlite.close();}
+});

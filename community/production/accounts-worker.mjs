@@ -94,7 +94,8 @@ async function ratingSummary(db,value,cache,ctx){
  }
  return {...facts,...summary};
 }
-const RANKING_TTL=180,RANKING_LEASE_MS=2000;
+const RANKING_HTTP_TTL=180,RANKING_EDGE_TTL=300,RANKING_LEASE_MS=2000;
+const RANKING_EXPIRY="X-PSVA-Edge-Expires";
 const rankingHeaders=seconds=>({...headers,"Cache-Control":"public, max-age="+seconds,
  "Content-Type":"text/plain; charset=utf-8"});
 const rankingDelay=ms=>new Promise(resolve=>setTimeout(resolve,ms));
@@ -156,7 +157,14 @@ export function buildAccounts({passkeyLibrary,validateSticker=buildStickerValida
     if(key){
      try {
       const hit=await rankingCache.match(key);
-      if(hit?.ok)return readable(request,hit);
+      if(hit?.ok){
+       const stamp=hit.headers.get(RANKING_EXPIRY);
+       if(stamp===null)return readable(request,hit); // compatible with entries already cached
+       const expires=Number(stamp),remaining=Math.floor((expires-Date.now())/1000);
+       if(Number.isSafeInteger(expires)&&remaining>=0&&remaining<=RANKING_EDGE_TTL){
+        return readable(request,new Response(hit.body,{headers:rankingHeaders(Math.min(remaining,RANKING_HTTP_TTL))}));
+       }
+      }
      }catch{} // Cache outages fall back to the existing database route.
     }
     let state,lease;
@@ -168,7 +176,7 @@ export function buildAccounts({passkeyLibrary,validateSticker=buildStickerValida
      for(const delay of [20,40,80,120,200,320,0]){
       const now=Date.now();
       if(state.expires>now&&state.bodies[version-1]!=null)return readable(request,new Response(state.bodies[version-1],{
-       headers:rankingHeaders(Math.ceil((state.expires-now)/1000))
+       headers:rankingHeaders(Math.min(RANKING_HTTP_TTL,Math.floor((state.expires-now)/1000)))
       }));
       if(state.until<=now){
        lease=Symbol();state.token=lease;state.until=now+RANKING_LEASE_MS;break;
@@ -180,12 +188,14 @@ export function buildAccounts({passkeyLibrary,validateSticker=buildStickerValida
      const bodies=key?await catalogRankingPair(db,query):[];
      // Preserve the independent legacy limit and error handling.
      const body=bodies[version-1]??await catalogRankings(db,query,version);
-     const response=new Response(body,{headers:rankingHeaders(RANKING_TTL)});
+     const response=new Response(body,{headers:rankingHeaders(RANKING_HTTP_TTL)});
      if(state&&lease&&state.token===lease){
       bodies[version-1]=body;
-      state.bodies=bodies;state.expires=Date.now()+RANKING_TTL*1000;
+      const expires=Date.now()+RANKING_EDGE_TTL*1000;
+      state.bodies=bodies;state.expires=expires;
+      const cacheHeaders={...rankingHeaders(RANKING_EDGE_TTL),[RANKING_EXPIRY]:String(expires)};
       const cacheWrite=Promise.allSettled(bodies.map((item,i)=>item==null?null:
-       Promise.resolve().then(()=>rankingCache.put(keyFor(i+1),new Response(item,{headers:rankingHeaders(RANKING_TTL)})))));
+       Promise.resolve().then(()=>rankingCache.put(keyFor(i+1),new Response(item,{headers:cacheHeaders})))));
       if(ctx?.waitUntil)ctx.waitUntil(cacheWrite);else await cacheWrite;
      }
      return readable(request,response);
