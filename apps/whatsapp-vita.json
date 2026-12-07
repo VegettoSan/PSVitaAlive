@@ -1,0 +1,30 @@
+{
+  "id": "whatsapp-vita",
+  "tid": "WHAP00001",
+  "n": "WhatsApp Vita",
+  "d": "Unofficial WhatsApp client for PS Vita.",
+  "ld": "Read and send messages, browse chats and channels, and view shared media on PS Vita. Account linking is handled on the Vita; no companion PC server is required.",
+  "aids": [
+    "figarocool"
+  ],
+  "cid": "networking",
+  "sids": [
+    "messaging",
+    "client"
+  ],
+  "req": "- Enable unsafe homebrew in HENkaku settings.\n- Link the Vita from the WhatsApp app on your phone.",
+  "st": "Archive",
+  "v": "2.0.4",
+  "vd": "2026-10-12",
+  "sz": 8041032,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/whatsapp-vita/icon0.png",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/figarocool/whatsapp-vita/releases/download/v2.0.4/whatsapp-vita.vpk",
+      "sz": 8041032,
+      "rec": true
+    }
+  ]
+}

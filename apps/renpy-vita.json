@@ -1,0 +1,32 @@
+{
+  "id": "renpy-vita",
+  "tid": "RPVT00001",
+  "n": "RenPy-Vita",
+  "d": "Ren'Py visual novel launcher for PS Vita.",
+  "ld": "Browse and run compatible Ren'Py 7 and Ren'Py 8 visual novels copied from your own PC game folders.",
+  "aids": [
+    "foxtrotte"
+  ],
+  "cid": "emulators",
+  "sids": [
+    "game-runtimes"
+  ],
+  "req": "- Install libshacccg.suprx.\n- Copy each compatible PC visual novel folder to ux0:data/RenPy-Vita/games/. No games are included.",
+  "st": "Archive",
+  "v": "0.1.0",
+  "vd": "2026-12-06",
+  "sz": 43017790,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/renpy-vita/icon0.png",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/FoxTrotte/RenPy-Vita/releases/download/v0.1.0/RenPyVita-0.1.0.vpk",
+      "sz": 43017790,
+      "rec": true
+    }
+  ],
+  "ss": [
+    "https://raw.githubusercontent.com/FoxTrotte/RenPy-Vita/v0.1.0/docs/images/game-library.png"
+  ]
+}

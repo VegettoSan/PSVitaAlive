@@ -1,0 +1,33 @@
+{
+  "id": "vitanuvio",
+  "tid": "VNUV00001",
+  "n": "VitaNuvio",
+  "d": "Native PS Vita video streaming client.",
+  "ld": "Browse and play streams from configured Stremio-compatible add-ons, with optional Nuvio account sync.",
+  "aids": [
+    "israel-sqlr"
+  ],
+  "cid": "networking",
+  "sids": [
+    "streaming",
+    "client"
+  ],
+  "req": "- Internet connection. Streaming sources depend on your configured add-ons.",
+  "st": "Archive",
+  "v": "1.0.2",
+  "vd": "2026-12-05",
+  "sz": 3134959,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitanuvio/icon0.png",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/Israel-SQlr/vitanuvio/releases/download/v1.0.2/VitaNuvio.vpk",
+      "sz": 3134959,
+      "rec": true
+    }
+  ],
+  "ss": [
+    "https://raw.githubusercontent.com/Israel-SQlr/vitanuvio/v1.0.2/docs/screenshots/01_home.png"
+  ]
+}

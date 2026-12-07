@@ -1411,6 +1411,38 @@
     ]
   },
   {
+    "id": "renpy-vita",
+    "tid": "RPVT00001",
+    "n": "RenPy-Vita",
+    "d": "Ren'Py visual novel launcher for PS Vita.",
+    "ld": "Browse and run compatible Ren'Py 7 and Ren'Py 8 visual novels copied from your own PC game folders.",
+    "aids": [
+      "foxtrotte"
+    ],
+    "cid": "emulators",
+    "sids": [
+      "game-runtimes"
+    ],
+    "req": "- Install libshacccg.suprx.\n- Copy each compatible PC visual novel folder to ux0:data/RenPy-Vita/games/. No games are included.",
+    "st": "Archive",
+    "v": "0.1.0",
+    "vd": "2026-12-06",
+    "sz": 43017790,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/renpy-vita/icon0.png",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/FoxTrotte/RenPy-Vita/releases/download/v0.1.0/RenPyVita-0.1.0.vpk",
+        "sz": 43017790,
+        "rec": true
+      }
+    ],
+    "ss": [
+      "https://raw.githubusercontent.com/FoxTrotte/RenPy-Vita/v0.1.0/docs/images/game-library.png"
+    ]
+  },
+  {
     "id": "black-vita",
     "tid": "BLCK00001",
     "n": "BLACK",
@@ -2106,6 +2138,39 @@
     ]
   },
   {
+    "id": "vitanuvio",
+    "tid": "VNUV00001",
+    "n": "VitaNuvio",
+    "d": "Native PS Vita video streaming client.",
+    "ld": "Browse and play streams from configured Stremio-compatible add-ons, with optional Nuvio account sync.",
+    "aids": [
+      "israel-sqlr"
+    ],
+    "cid": "networking",
+    "sids": [
+      "streaming",
+      "client"
+    ],
+    "req": "- Internet connection. Streaming sources depend on your configured add-ons.",
+    "st": "Archive",
+    "v": "1.0.2",
+    "vd": "2026-12-05",
+    "sz": 3134959,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitanuvio/icon0.png",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Israel-SQlr/vitanuvio/releases/download/v1.0.2/VitaNuvio.vpk",
+        "sz": 3134959,
+        "rec": true
+      }
+    ],
+    "ss": [
+      "https://raw.githubusercontent.com/Israel-SQlr/vitanuvio/v1.0.2/docs/screenshots/01_home.png"
+    ]
+  },
+  {
     "id": "vitaforge",
     "tid": "VITAFORGE",
     "n": "VitaForge",
@@ -2539,6 +2604,39 @@
         "u": "https://github.com/ChopNautilus/uDraw-GameTablet-Network-Bridge/releases/download/v1.0/uDraw-Vita-Sender-v1.0.vpk",
         "rec": true
       }
+    ]
+  },
+  {
+    "id": "thepurplechat",
+    "tid": "VDSC00001",
+    "n": "ThePurpleChat",
+    "d": "Unofficial Discord-compatible client for PS Vita.",
+    "ld": "A Cordless-based client for direct messages, servers and channels, with a Vita-friendly interface.",
+    "aids": [
+      "joaopedr00000"
+    ],
+    "cid": "networking",
+    "sids": [
+      "messaging",
+      "client"
+    ],
+    "req": "- Internet connection and a Discord account for messaging.",
+    "st": "Archive",
+    "v": "1.0.1",
+    "vd": "2026-12-04",
+    "sz": 7183816,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/thepurplechat/icon0.png",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/joaopedr00000/ThePurpleChat/releases/download/v1.0.1-beta.3/ThePurpleChat-1.0.1-beta.3.vpk",
+        "sz": 7183816,
+        "rec": true
+      }
+    ],
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/thepurplechat/icon0.png"
     ]
   },
   {
@@ -17952,6 +18050,39 @@
     ]
   },
   {
+    "id": "whatsapp-vita",
+    "tid": "WHAP00001",
+    "n": "WhatsApp Vita",
+    "d": "Unofficial WhatsApp client for PS Vita.",
+    "ld": "Read and send messages, browse chats and channels, and view shared media on PS Vita. Account linking is handled on the Vita; no companion PC server is required.",
+    "aids": [
+      "figarocool"
+    ],
+    "cid": "networking",
+    "sids": [
+      "messaging",
+      "client"
+    ],
+    "req": "- Enable unsafe homebrew in HENkaku settings.\n- Link the Vita from the WhatsApp app on your phone.",
+    "st": "Archive",
+    "v": "2.0.4",
+    "vd": "2026-10-12",
+    "sz": 8041032,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/whatsapp-vita/icon0.png",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/figarocool/whatsapp-vita/releases/download/v2.0.4/whatsapp-vita.vpk",
+        "sz": 8041032,
+        "rec": true
+      }
+    ],
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/whatsapp-vita/icon0.png"
+    ]
+  },
+  {
     "id": "scummvm",
     "tid": "VSCU00001",
     "n": "ScummVM",
@@ -22334,6 +22465,39 @@
       "https://archive.org/download/jet-set-knights/2.png",
       "https://archive.org/download/jet-set-knights/3.png",
       "https://archive.org/download/jet-set-knights/4.png"
+    ]
+  },
+  {
+    "id": "vita-vpk-installer-direct",
+    "tid": "VPKDIRECT",
+    "n": "Vita VPK Installer Direct",
+    "d": "Download and install VPKs directly on the Vita.",
+    "ld": "Download a VPK from a direct link, inspect its Title ID and version before installing, and choose whether to keep the downloaded file.",
+    "aids": [
+      "theherogac"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "installer",
+      "downloader"
+    ],
+    "req": "- PasteUnlock is optional for pasting URLs.",
+    "st": "Archive",
+    "v": "1.02",
+    "vd": "2026-08-23",
+    "sz": 2019531,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-vpk-installer-direct/icon0.png",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/theheroGAC/Vita-VPKInstaller-Direct/releases/download/1.02/VitaVPKDirect.vpk",
+        "sz": 2019531,
+        "rec": true
+      }
+    ],
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-vpk-installer-direct/icon0.png"
     ]
   },
   {

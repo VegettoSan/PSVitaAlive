@@ -1,0 +1,30 @@
+{
+  "id": "vita-vpk-installer-direct",
+  "tid": "VPKDIRECT",
+  "n": "Vita VPK Installer Direct",
+  "d": "Download and install VPKs directly on the Vita.",
+  "ld": "Download a VPK from a direct link, inspect its Title ID and version before installing, and choose whether to keep the downloaded file.",
+  "aids": [
+    "theherogac"
+  ],
+  "cid": "utilities",
+  "sids": [
+    "installer",
+    "downloader"
+  ],
+  "req": "- PasteUnlock is optional for pasting URLs.",
+  "st": "Archive",
+  "v": "1.02",
+  "vd": "2026-08-23",
+  "sz": 2019531,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-vpk-installer-direct/icon0.png",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/theheroGAC/Vita-VPKInstaller-Direct/releases/download/1.02/VitaVPKDirect.vpk",
+      "sz": 2019531,
+      "rec": true
+    }
+  ]
+}
