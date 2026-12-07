@@ -36,18 +36,6 @@
       "title_id": "VITAFORGE",
       "sha256": "86a29731f11c86f271088b9d9c0d1986a6bb99f4a6029be369e1ca4fe4f3156c",
       "md5": "9781b216f4b4f4962ceb6ab78b1ff9de"
-    },
-    "retrovault-vita": {
-      "version": "1.23",
-      "source_url": "https://github.com/Humpelfunftel/RetroVault-Vita/releases/download/v1.23/RetroVaultBeta-1.23.vpk",
-      "archive_identifier": "psvitaalive-retrovault-vita",
-      "filename": "retrovault-vita v1.23.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-07T00:05:54+00:00",
-      "size_bytes": 70771801,
-      "title_id": "RETROVLT1",
-      "sha256": "bb1d6564880fabbf3acbc9b910911977b18da32eca3712d6ff676a9d9ad7768e",
-      "md5": "2d571713f82ad9ffc8488c52546e2c4f"
     }
   },
   "superseded": {
