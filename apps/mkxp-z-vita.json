@@ -2,8 +2,8 @@
   "id": "mkxp-z-vita",
   "tid": "HARDRPG01",
   "n": "HardRPG",
-  "d": "HardRPG: play RPG Maker XP, VX, VX Ace, 2000 and 2003 games on PS Vita.",
-  "ld": "Copy your games to the Vita and play them from a game library with covers. XP, VX and VX Ace games run natively on mkxp-z-vita, this repository's Vita port of mkxp-z. RPG Maker 2000 and 2003 games run on the EasyRPG Player that comes built in. RPG Maker Dante 98 and Dante 98 II games (the PC-98 RPG Makers) run natively on a built-in port of OpenDT. It is free, open source homebrew for any Vita with HENkaku or Ensō.",
+  "d": "Play RPG Maker XP, VX, VX Ace, 2000, 2003, Dante 98 and (early alpha) MV and MZ games on PS Vita.",
+  "ld": "HardRPG plays RPG Maker games on the PS Vita from a game library with covers. XP, VX and VX Ace games run natively on mkxp-z-vita, HardRPG's Vita port of mkxp-z. RPG Maker 2000 and 2003 games run on the built-in EasyRPG Player. Dante 98 and Dante 98 II games run on a built-in port of OpenDT. RPG Maker MV and MZ games run natively on a built-in V8 JavaScript runtime, in early alpha.\n\nIt has an in-game menu (L+R+Start) with controls, display and cheats, fast forward, crash rescue, save backups, game artwork and an on-screen keyboard. No games are included: use games you own.",
   "aids": [
     "asukate"
   ],
@@ -11,30 +11,16 @@
   "sids": [
     "rpg"
   ],
-  "req": "- Copy each game's folder into ux0:/data/hardrpg/games/.\n- Copy everything inside app/ to ux0:/data/hardrpg/rtp/Standard/.\n- Copy everything inside app/ to ux0:/data/hardrpg/rtp/RPGVX/.\n- Copy everything inside app/ to ux0:/data/hardrpg/rtp/RPGVXAce/.\n- Copy everything inside RTP2000/ to ux0:/data/hardrpg/rtp/2000/.\n- Copy everything inside RTP2003/ to ux0:/data/hardrpg/rtp/2003/.\n- start. The copy is kept in ux0:/data/hardrpg/rescue/ and never replaces your\n- [Original game fonts](#original-game-fonts) to use your own copy.\n- Optional EasyRPG TestGame 2000: playable RPG Maker test rooms, not a full campaign. The sample appears in HardRPG after installing the Game Files. Use your own copies for other games.",
-  "st": "Archive",
-  "v": "0.6.2-alpha",
-  "vd": "2026-11-30",
-  "sz": 31072439,
-  "ic": "https://archive.org/download/psvitaalive-mkxp-z-vita/icon0.png",
-  "ss": [
-    "https://archive.org/download/psvitaalive-mkxp-z-vita/shot_01.png",
-    "https://archive.org/download/psvitaalive-mkxp-z-vita/shot_02.png"
-  ],
-  "sn": "Orbit",
-  "si": "gh:1400262917",
-  "su": "https://github.com/Asukate/mkxp-z-vita",
-  "rp": "https://github.com/Asukate/mkxp-z-vita/releases/tag/v0.6.1-alpha",
+  "v": "0.7.0-alpha",
+  "vd": "2026-12-06",
+  "req": "- Copy each game's whole folder into ux0:/data/hardrpg/games/ (the folder with Game.ini, RPG_RT.ini, or www/ / index.html for MV and MZ).\n- Only if a game asks for it: unpack its engine's RTP on a PC into ux0:/data/hardrpg/rtp/ (Standard for XP, RPGVX, RPGVXAce, 2000, 2003). MV and MZ games never need one.",
+  "sz": 43101054,
+  "st": "Verified",
   "l": [
-    {
-      "t": "Repository",
-      "n": "GitHub",
-      "u": "https://github.com/Asukate/mkxp-z-vita"
-    },
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-mkxp-z-vita/mkxp-z-vita%20v0.6.2-alpha.vpk",
+      "u": "https://github.com/Asukate/mkxp-z-vita/releases/download/v0.7.0-alpha/HardRPG-0.7.0.vpk",
       "rec": true
     },
     {
@@ -46,6 +32,30 @@
       "ips": [
         "hardrpg/games/PSVitaAlive - EasyRPG TestGame 2000"
       ]
+    },
+    {
+      "t": "Repository",
+      "n": "Source",
+      "u": "https://github.com/Asukate/mkxp-z-vita"
+    },
+    {
+      "t": "Issues",
+      "n": "Report a game",
+      "u": "https://github.com/Asukate/mkxp-z-vita/issues/new/choose"
     }
-  ]
+  ],
+  "ic": "https://raw.githubusercontent.com/Asukate/mkxp-z-vita/v0.7.0-alpha/launcher/livearea/icon0.png",
+  "ss": [
+    "https://raw.githubusercontent.com/Asukate/mkxp-z-vita/v0.7.0-alpha/docs/images/screenshots/launcher-home.png",
+    "https://raw.githubusercontent.com/Asukate/mkxp-z-vita/v0.7.0-alpha/docs/images/screenshots/launcher-details.png",
+    "https://raw.githubusercontent.com/Asukate/mkxp-z-vita/v0.7.0-alpha/docs/images/screenshots/launcher-mv-tab.png",
+    "https://raw.githubusercontent.com/Asukate/mkxp-z-vita/v0.7.0-alpha/docs/images/screenshots/fear-and-hunger.png",
+    "https://raw.githubusercontent.com/Asukate/mkxp-z-vita/v0.7.0-alpha/docs/images/screenshots/look-outside.png",
+    "https://raw.githubusercontent.com/Asukate/mkxp-z-vita/v0.7.0-alpha/docs/images/screenshots/to-the-moon.png",
+    "https://raw.githubusercontent.com/Asukate/mkxp-z-vita/v0.7.0-alpha/docs/images/screenshots/in-game-keyboard.png"
+  ],
+  "sn": "GitHub",
+  "su": "https://github.com/Asukate/mkxp-z-vita",
+  "rp": "https://github.com/Asukate/mkxp-z-vita/releases",
+  "cl": "- RPG Maker MV and MZ games (early alpha): Fear & Hunger, Termina, The Coffin of Andy and Leyley, Look Outside, Felvidek, Trench Face and Saihate Station start and play\n- Japanese text fixes and King Exit 3.0.0j\n- Faster VX Ace battles and steadier play after loading a save\n- New welcome guide, Resume from crash with a picture, faster launcher"
 }
