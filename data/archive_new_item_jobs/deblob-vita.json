@@ -24,7 +24,8 @@
   },
   "attempted": [
     "deblob-vita v0.1.13.vpk",
-    "icon0.png"
+    "icon0.png",
+    "SOURCES.txt"
   ],
   "status": "CREATING",
   "created_at": "2026-12-07T23:30:28+00:00",
