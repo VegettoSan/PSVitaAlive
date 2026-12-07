@@ -1168,6 +1168,38 @@
     "cl": "- Added shared Online Free Roam in Bayview and one-on-one Outrun challenges.\n- Added Free Cam with HUD-free photos.\n- Eligible race lobbies can now be minimized while recent chat remains visible on the HUD.\n- New saves use ux0:data/NFSU2/SAVEGAMES; saves from other ports remain in their original folders."
   },
   {
+    "id": "renpy-vita",
+    "tid": "RPVT00001",
+    "n": "RenPy-Vita",
+    "d": "Ren'Py visual novel launcher for PS Vita.",
+    "ld": "Browse and run compatible Ren'Py 7 and Ren'Py 8 visual novels copied from your own PC game folders.",
+    "aids": [
+      "foxtrotte"
+    ],
+    "cid": "emulators",
+    "sids": [
+      "game-runtimes"
+    ],
+    "req": "- Install libshacccg.suprx.\n- Copy each compatible PC visual novel folder to ux0:data/RenPy-Vita/games/. No games are included.",
+    "st": "Archive",
+    "v": "0.1.0",
+    "vd": "2026-12-06",
+    "sz": 43017790,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/renpy-vita/icon0.png",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/FoxTrotte/RenPy-Vita/releases/download/v0.1.0/RenPyVita-0.1.0.vpk",
+        "sz": 43017790,
+        "rec": true
+      }
+    ],
+    "ss": [
+      "https://raw.githubusercontent.com/FoxTrotte/RenPy-Vita/v0.1.0/docs/images/game-library.png"
+    ]
+  },
+  {
     "id": "spongebob-battle-for-bikini-bottom",
     "tid": "BBVT00002",
     "n": "Spongebob: Battle for Bikini Bottom",
@@ -1408,38 +1440,6 @@
         "u": "https://archive.org/download/psvitaalive-vitatube/vitatube%20v2.1.0.vpk",
         "rec": true
       }
-    ]
-  },
-  {
-    "id": "renpy-vita",
-    "tid": "RPVT00001",
-    "n": "RenPy-Vita",
-    "d": "Ren'Py visual novel launcher for PS Vita.",
-    "ld": "Browse and run compatible Ren'Py 7 and Ren'Py 8 visual novels copied from your own PC game folders.",
-    "aids": [
-      "foxtrotte"
-    ],
-    "cid": "emulators",
-    "sids": [
-      "game-runtimes"
-    ],
-    "req": "- Install libshacccg.suprx.\n- Copy each compatible PC visual novel folder to ux0:data/RenPy-Vita/games/. No games are included.",
-    "st": "Archive",
-    "v": "0.1.0",
-    "vd": "2026-12-06",
-    "sz": 43017790,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/renpy-vita/icon0.png",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://github.com/FoxTrotte/RenPy-Vita/releases/download/v0.1.0/RenPyVita-0.1.0.vpk",
-        "sz": 43017790,
-        "rec": true
-      }
-    ],
-    "ss": [
-      "https://raw.githubusercontent.com/FoxTrotte/RenPy-Vita/v0.1.0/docs/images/game-library.png"
     ]
   },
   {
@@ -2098,6 +2098,39 @@
     ]
   },
   {
+    "id": "vitanuvio",
+    "tid": "VNUV00001",
+    "n": "VitaNuvio",
+    "d": "Native PS Vita video streaming client.",
+    "ld": "Browse and play streams from configured Stremio-compatible add-ons, with optional Nuvio account sync.",
+    "aids": [
+      "israel-sqlr"
+    ],
+    "cid": "networking",
+    "sids": [
+      "streaming",
+      "client"
+    ],
+    "req": "- Internet connection. Streaming sources depend on your configured add-ons.",
+    "st": "Archive",
+    "v": "1.0.2",
+    "vd": "2026-12-05",
+    "sz": 3134959,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitanuvio/icon0.png",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Israel-SQlr/vitanuvio/releases/download/v1.0.2/VitaNuvio.vpk",
+        "sz": 3134959,
+        "rec": true
+      }
+    ],
+    "ss": [
+      "https://raw.githubusercontent.com/Israel-SQlr/vitanuvio/v1.0.2/docs/screenshots/01_home.png"
+    ]
+  },
+  {
     "id": "wolffsstore",
     "tid": "WFFS00042",
     "n": "Wolff's Store",
@@ -2135,39 +2168,6 @@
         "u": "https://archive.org/download/psvitaalive-wolffsstore/wolffsstore%20v1.1.9.vpk",
         "rec": true
       }
-    ]
-  },
-  {
-    "id": "vitanuvio",
-    "tid": "VNUV00001",
-    "n": "VitaNuvio",
-    "d": "Native PS Vita video streaming client.",
-    "ld": "Browse and play streams from configured Stremio-compatible add-ons, with optional Nuvio account sync.",
-    "aids": [
-      "israel-sqlr"
-    ],
-    "cid": "networking",
-    "sids": [
-      "streaming",
-      "client"
-    ],
-    "req": "- Internet connection. Streaming sources depend on your configured add-ons.",
-    "st": "Archive",
-    "v": "1.0.2",
-    "vd": "2026-12-05",
-    "sz": 3134959,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitanuvio/icon0.png",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://github.com/Israel-SQlr/vitanuvio/releases/download/v1.0.2/VitaNuvio.vpk",
-        "sz": 3134959,
-        "rec": true
-      }
-    ],
-    "ss": [
-      "https://raw.githubusercontent.com/Israel-SQlr/vitanuvio/v1.0.2/docs/screenshots/01_home.png"
     ]
   },
   {
@@ -2567,6 +2567,39 @@
     "rp": "https://github.com/T64NCollection/T64V-Release/releases/tag/v1.0"
   },
   {
+    "id": "thepurplechat",
+    "tid": "VDSC00001",
+    "n": "ThePurpleChat",
+    "d": "Unofficial Discord-compatible client for PS Vita.",
+    "ld": "A Cordless-based client for direct messages, servers and channels, with a Vita-friendly interface.",
+    "aids": [
+      "joaopedr00000"
+    ],
+    "cid": "networking",
+    "sids": [
+      "messaging",
+      "client"
+    ],
+    "req": "- Internet connection and a Discord account for messaging.",
+    "st": "Archive",
+    "v": "1.0.1",
+    "vd": "2026-12-04",
+    "sz": 7183816,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/thepurplechat/icon0.png",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/joaopedr00000/ThePurpleChat/releases/download/v1.0.1-beta.3/ThePurpleChat-1.0.1-beta.3.vpk",
+        "sz": 7183816,
+        "rec": true
+      }
+    ],
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/thepurplechat/icon0.png"
+    ]
+  },
+  {
     "id": "udraw-gametablet-network-bridge",
     "tid": "UDRW00001",
     "n": "uDraw Vita Sender",
@@ -2604,39 +2637,6 @@
         "u": "https://github.com/ChopNautilus/uDraw-GameTablet-Network-Bridge/releases/download/v1.0/uDraw-Vita-Sender-v1.0.vpk",
         "rec": true
       }
-    ]
-  },
-  {
-    "id": "thepurplechat",
-    "tid": "VDSC00001",
-    "n": "ThePurpleChat",
-    "d": "Unofficial Discord-compatible client for PS Vita.",
-    "ld": "A Cordless-based client for direct messages, servers and channels, with a Vita-friendly interface.",
-    "aids": [
-      "joaopedr00000"
-    ],
-    "cid": "networking",
-    "sids": [
-      "messaging",
-      "client"
-    ],
-    "req": "- Internet connection and a Discord account for messaging.",
-    "st": "Archive",
-    "v": "1.0.1",
-    "vd": "2026-12-04",
-    "sz": 7183816,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/thepurplechat/icon0.png",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://github.com/joaopedr00000/ThePurpleChat/releases/download/v1.0.1-beta.3/ThePurpleChat-1.0.1-beta.3.vpk",
-        "sz": 7183816,
-        "rec": true
-      }
-    ],
-    "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/thepurplechat/icon0.png"
     ]
   },
   {

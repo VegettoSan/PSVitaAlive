@@ -1631,66 +1631,6 @@
     "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
   },
   {
-    "id": "figarocool",
-    "n": "figarocool",
-    "av": "https://avatars.githubusercontent.com/u/133711737?v=4",
-    "b": "Developer of WhatsApp Vita.",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/figarocool",
-        "rec": true
-      }
-    ],
-    "ic": "https://avatars.githubusercontent.com/u/133711737?v=4"
-  },
-  {
-    "id": "foxtrotte",
-    "n": "FoxTrotte",
-    "av": "https://avatars.githubusercontent.com/u/38010451?v=4",
-    "b": "Developer of RenPy-Vita.",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/FoxTrotte",
-        "rec": true
-      }
-    ],
-    "ic": "https://avatars.githubusercontent.com/u/38010451?v=4"
-  },
-  {
-    "id": "israel-sqlr",
-    "n": "Israel-SQlr",
-    "av": "https://avatars.githubusercontent.com/u/19409936?v=4",
-    "b": "Developer of VitaNuvio.",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/Israel-SQlr",
-        "rec": true
-      }
-    ],
-    "ic": "https://avatars.githubusercontent.com/u/19409936?v=4"
-  },
-  {
-    "id": "joaopedr00000",
-    "n": "joaopedr00000",
-    "av": "https://avatars.githubusercontent.com/u/246823020?v=4",
-    "b": "Maintainer of ThePurpleChat for PS Vita.",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/joaopedr00000",
-        "rec": true
-      }
-    ],
-    "ic": "https://avatars.githubusercontent.com/u/246823020?v=4"
-  },
-  {
     "id": "mgdldev-droid",
     "n": "Catchuru Preto",
     "av": "https://avatars.githubusercontent.com/u/362369958?v=4",
@@ -3712,6 +3652,21 @@
     "ic": "https://github.com/ihhub.png"
   },
   {
+    "id": "figarocool",
+    "n": "figarocool",
+    "av": "https://avatars.githubusercontent.com/u/133711737?v=4",
+    "b": "Developer of WhatsApp Vita.",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/figarocool",
+        "rec": true
+      }
+    ],
+    "ic": "https://avatars.githubusercontent.com/u/133711737?v=4"
+  },
+  {
     "id": "firstbober",
     "n": "firstbober",
     "av": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png",
@@ -3805,6 +3760,21 @@
       }
     ],
     "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
+    "id": "foxtrotte",
+    "n": "FoxTrotte",
+    "av": "https://avatars.githubusercontent.com/u/38010451?v=4",
+    "b": "Developer of RenPy-Vita.",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/FoxTrotte",
+        "rec": true
+      }
+    ],
+    "ic": "https://avatars.githubusercontent.com/u/38010451?v=4"
   },
   {
     "id": "fr3dsp",
@@ -5132,6 +5102,21 @@
     "ic": "https://github.com/isledecomp.png"
   },
   {
+    "id": "israel-sqlr",
+    "n": "Israel-SQlr",
+    "av": "https://avatars.githubusercontent.com/u/19409936?v=4",
+    "b": "Developer of VitaNuvio.",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Israel-SQlr",
+        "rec": true
+      }
+    ],
+    "ic": "https://avatars.githubusercontent.com/u/19409936?v=4"
+  },
+  {
     "id": "ivanproff",
     "n": "ivanproff",
     "av": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png",
@@ -5440,6 +5425,21 @@
       }
     ],
     "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
+    "id": "joaopedr00000",
+    "n": "joaopedr00000",
+    "av": "https://avatars.githubusercontent.com/u/246823020?v=4",
+    "b": "Maintainer of ThePurpleChat for PS Vita.",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/joaopedr00000",
+        "rec": true
+      }
+    ],
+    "ic": "https://avatars.githubusercontent.com/u/246823020?v=4"
   },
   {
     "id": "joel16",
