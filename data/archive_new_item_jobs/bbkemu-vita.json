@@ -1,0 +1,62 @@
+{
+  "app_id": "bbkemu-vita",
+  "identifier": "psvitaalive-bbkemu-vita",
+  "source_url": "https://github.com/KoWming/BBKEmu-Vita/releases/download/v0.81/BBKEmu-Vita-v0.81.vpk",
+  "files": {
+    "bbkemu-vita v0.81.vpk": {
+      "size": 1113986,
+      "md5": "c7c196bf56bda00c46579e10d5133859",
+      "sha256": "cb5061f7e542663f035a8f3184efc81294196ba3fcb68f7bfa43d2c093e6c4b1"
+    },
+    "icon0.png": {
+      "size": 8518,
+      "md5": "00607c6e6f937cf24930b336f1dd4e30",
+      "sha256": "46d64aabec3b9b9f0ab2ecfc226019d166f267394661f940c22faa1cee7cb4dd"
+    },
+    "shot_01.png": {
+      "size": 74745,
+      "md5": "d57c2f45f00d7d255807928a2f53ef41",
+      "sha256": "86cb39a78e4c8f31c5b456a808f3453a870d556f2a1af37f00be9759bbc25df2"
+    },
+    "shot_02.png": {
+      "size": 19757,
+      "md5": "4e7395fa7c662caa199e3d0be53d5bfa",
+      "sha256": "61194aa450fc276f38966d51163a05c04dd3057e40aedab8a85fe1ef5575c740"
+    },
+    "shot_03.png": {
+      "size": 46889,
+      "md5": "4ada3aaad6cecf63f0c13dcf2361aa93",
+      "sha256": "6977f0dc8f0f0c8b3b21c598afc5e1bdd9f9d05b2bf3e859ff3704c6aac481aa"
+    },
+    "SOURCES.txt": {
+      "size": 973,
+      "md5": "aaa2f946fe9036651c76b2aae81cbbc2",
+      "sha256": "067ef013acce38afa8e3b364d26ac72e3c96d272bfc6520f0545fc9d83ac141c"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bbkemu-vita/46d64aabec3b9b9f0ab2ecfc226019d166f267394661f940c22faa1cee7cb4dd.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bbkemu-vita/86cb39a78e4c8f31c5b456a808f3453a870d556f2a1af37f00be9759bbc25df2.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bbkemu-vita/61194aa450fc276f38966d51163a05c04dd3057e40aedab8a85fe1ef5575c740.png": "shot_02.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bbkemu-vita/6977f0dc8f0f0c8b3b21c598afc5e1bdd9f9d05b2bf3e859ff3704c6aac481aa.png": "shot_03.png"
+  },
+  "attempted": [
+    "bbkemu-vita v0.81.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-07T11:35:10+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "BBKE00001",
+    "name": "BBKEmu",
+    "search_title": "BBKEmu",
+    "version": "0.81",
+    "repo": "KoWming/BBKEmu-Vita",
+    "tag": "v0.81",
+    "asset": "BBKEmu-Vita-v0.81.vpk",
+    "url": "https://github.com/KoWming/BBKEmu-Vita/releases/download/v0.81/BBKEmu-Vita-v0.81.vpk",
+    "size": 1113986,
+    "sha256": "cb5061f7e542663f035a8f3184efc81294196ba3fcb68f7bfa43d2c093e6c4b1",
+    "creator": "KoWming"
+  }
+}
