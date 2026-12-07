@@ -90,6 +90,29 @@ int main(){
   assert(!parseRankingCache(header+"PSVA-RANKINGS-2\nexample\t450\t2\t3","https://temp.example",cached,stamp));
   assert(rankingRow(cached,"example").downloads==3);
  }
+ {
+  using namespace psvitaalive::reply_notices;
+  const auto c1="comment-"+std::string(64,'a'),c2="comment-"+std::string(64,'b');
+  History history{{{"first",c1,"Known reader",2,true},"12"}};
+  const auto saved=encodeHistory(history);
+  History restored;
+  assert(!saved.empty()&&decodeHistory(saved,restored)&&restored.size()==1&&restored[0].item.opened);
+  assert(!decodeHistory(saved+"13\t../escape\t"+c2+"\tKnown reader\t1\t0\n",restored));
+  Batch replay;replay.cursor="12";replay.items={{"first",c1,"Known reader",2,false}};
+  mergeHistory(restored,replay,"0");
+  assert(replay.unread()==0&&restored.size()==1);
+  Batch newer;newer.cursor="13";newer.items={{"first",c1,"Known reader",1,false},
+                                             {"second",c2,"New name",1,false}};
+  mergeHistory(restored,newer,"12");
+  assert(newer.unread()==2&&restored.size()==2&&!restored[0].item.opened);
+  Batch empty;empty.cursor="13";
+  mergeHistory(restored,empty,"13");
+  assert(restored.size()==2&&restored[0].item.opened&&restored[1].item.opened);
+  Batch crowded;crowded.cursor="14";
+  for(unsigned i=0;i<limit;++i)crowded.items.push_back({"current","new-"+std::to_string(i),"Reader",1,false});
+  mergeHistory(restored,crowded,"13");
+  assert(restored.size()==limit&&crowded.unread()==limit);
+ }
  using ui::CatalogOrder;
  const CatalogRankRow unrated{0,0,9,7},zeroCounts{410,3,0,0},popular{490,5,12,20},equalMoreVotes{490,9,12,20};
  assert(ui::catalogRankCompare(CatalogOrder::RatedAsc,&zeroCounts,&popular,true)>0);

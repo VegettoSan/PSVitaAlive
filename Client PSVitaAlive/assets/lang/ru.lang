@@ -1154,3 +1154,6 @@ COMM_NOTICE_MULTIPLE=ответов на ваши комментарии
 COMM_NOTICE_MORE=Более
 COMM_NOTICE_OPEN=Посмотреть ответы
 COMM_NOTICE_THREAD=Ваш комментарий
+COMM_NOTICE_HISTORY=История ответов
+COMM_NOTICE_READ=Прочитано
+COMM_NOTICE_UNREAD=Новое

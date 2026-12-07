@@ -97,4 +97,75 @@ inline Cursor parseCursorRecord(std::string_view bytes){
     if(!accountId(a)||!cursor(v))return {};
     return {std::string(a),std::string(v)};
 }
+
+// Local-only history holds thread pointers, not reply bodies or credentials.
+constexpr std::size_t historyBytes=8192;
+struct HistoryEntry { Item item; std::string cursor; };
+using History=std::vector<HistoryEntry>;
+inline bool cursorBefore(std::string_view a,std::string_view b){
+    return a.size()!=b.size()?a.size()<b.size():a<b;
+}
+inline bool historyText(std::string_view value){
+    return std::none_of(value.begin(),value.end(),[](unsigned char c){return c<32||c==127;});
+}
+inline std::string encodeHistory(const History& history){
+    if(history.size()>limit)return {};
+    std::string output="PSVA-REPLY-HISTORY-1\n";
+    for(const auto& e:history){
+        const auto& i=e.item;
+        if(!cursor(e.cursor)||e.cursor.size()>16||e.cursor=="0"||!appId(i.app)||
+           i.comment.empty()||!comment_detail::replyParentId(i.comment,true)||
+           i.author.empty()||i.author.size()>128||!historyText(i.author)||
+           !i.count||i.count>limit)return {};
+        output+=e.cursor+"\t"+i.app+"\t"+i.comment+"\t"+i.author+"\t"+
+            std::to_string(i.count)+(i.opened?"\t1\n":"\t0\n");
+    }
+    return output.size()<=historyBytes?output:std::string{};
+}
+inline bool decodeHistory(std::string_view source,History& out){
+    constexpr std::string_view header="PSVA-REPLY-HISTORY-1\n";
+    if(source.size()>historyBytes||source.substr(0,header.size())!=header)return false;
+    source.remove_prefix(header.size());
+    History parsed;
+    while(!source.empty()){
+        const auto next=source.find('\n');
+        if(next==source.npos||parsed.size()>=limit)return false;
+        auto line=source.substr(0,next);source.remove_prefix(next+1);
+        const auto field=[&line](){
+            const auto delim=line.find('\t');
+            if(delim==line.npos)return std::string_view{};
+            auto value=line.substr(0,delim);line.remove_prefix(delim+1);return value;
+        };
+        auto stamp=field(),app=field(),comment=field(),author=field(),count=field();
+        unsigned n=0;
+        if(count.empty()||count.size()>2)return false;
+        for(char c:count){if(c<'0'||c>'9')return false;n=n*10+static_cast<unsigned>(c-'0');}
+        if(!n||n>limit||!cursor(stamp)||stamp.size()>16||stamp=="0"||!appId(app)||
+           comment.empty()||!comment_detail::replyParentId(comment,true)||author.empty()||
+           author.size()>128||!historyText(author)||(line!="0"&&line!="1")||
+           std::any_of(parsed.begin(),parsed.end(),[&](const auto& e){return e.item.comment==comment;}))return false;
+        parsed.push_back({{std::string(app),std::string(comment),std::string(author),n,line=="1"},std::string(stamp)});
+    }
+    out=std::move(parsed);return true;
+}
+inline void mergeHistory(History& history,Batch& latest,std::string_view after){
+    History merged;
+    for(auto& row:latest.items){
+        const auto old=std::find_if(history.begin(),history.end(),[&](const auto& e){return e.item.comment==row.comment;});
+        if(old!=history.end()&&old->item.opened&&cursorBefore(after,old->cursor)&&
+           old->item.count==row.count&&old->item.author==row.author)row.opened=true;
+        merged.push_back({row,latest.cursor});
+    }
+    for(auto& old:history){
+        if(merged.size()>=limit)break;
+        if(std::none_of(merged.begin(),merged.end(),[&](const auto& e){return e.item.comment==old.item.comment;}))
+        {
+            // A valid new result no longer includes this cached notification.
+            // Keep the pointer, but never invent unread status from stale data.
+            old.item.opened=true;
+            merged.push_back(std::move(old));
+        }
+    }
+    history=std::move(merged);
+}
 }

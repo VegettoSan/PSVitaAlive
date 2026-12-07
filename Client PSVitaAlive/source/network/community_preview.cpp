@@ -206,6 +206,49 @@ void saveReplyNoticeCursor(const reply_notices::Batch& batch){
  if(move<0)sceIoRemove(replyNoticeCursorTemp);
  else sceIoSync("ux0:",0);
 }
+// Only a verified response can name the account whose local history is opened.
+std::string replyHistoryPath(std::string_view account){
+ if(!reply_notices::accountId(account))return {};
+ return "ux0:data/psvitaalive/psva-reply-history-"+std::string(account)+".cache";
+}
+reply_notices::History loadReplyHistory(std::string_view account){
+ const auto path=replyHistoryPath(account);
+ if(path.empty())return {};
+ const auto fd=sceIoOpen(path.c_str(),SCE_O_RDONLY,0);
+ if(fd<0)return {};
+ std::string data(reply_notices::historyBytes+1,'\0');
+ std::size_t size=0;
+ int read=0;
+ while(size<data.size()&&(read=sceIoRead(fd,data.data()+size,data.size()-size))>0)
+  size+=static_cast<std::size_t>(read);
+ const auto close=sceIoClose(fd);
+ if(read<0||close<0||size>reply_notices::historyBytes)return {};
+ data.resize(size);
+ reply_notices::History history;
+ reply_notices::decodeHistory(data,history);
+ return history;
+}
+void saveReplyHistory(std::string_view account,const reply_notices::History& history){
+ const auto path=replyHistoryPath(account),bytes=reply_notices::encodeHistory(history);
+ if(path.empty()||bytes.empty())return;
+ const auto temp=path+".tmp";
+ const auto fd=sceIoOpen(temp.c_str(),SCE_O_WRONLY|SCE_O_CREAT|SCE_O_TRUNC,0777);
+ if(fd<0)return;
+ std::size_t size=0;
+ while(size<bytes.size()){
+  const auto n=sceIoWrite(fd,bytes.data()+size,bytes.size()-size);
+  if(n<=0)break;
+  size+=static_cast<std::size_t>(n);
+ }
+ const auto synced=sceIoSyncByFd(fd,0),closed=sceIoClose(fd);
+ if(size!=bytes.size()||closed<0||(synced<0&&sceIoSync("ux0:",0)<0)){
+  sceIoRemove(temp.c_str());return;
+ }
+ auto renamed=sceIoRename(temp.c_str(),path.c_str());
+ if(static_cast<uint32_t>(renamed)==ioExists&&sceIoRemove(path.c_str())>=0)
+  renamed=sceIoRename(temp.c_str(),path.c_str());
+ if(renamed<0)sceIoRemove(temp.c_str());
+}
 // One line per actual HTTP attempt, not per UI action. Labels are fixed;
 // never write routes with IDs, request bodies, headers or session tokens.
 void logWorkerRequest(const char* kind,long status,int curl){
@@ -367,7 +410,7 @@ void CommunityPreview::tick(const std::string& id,bool allowed,bool loadPublicSt
  if(betaLinked()&&now>=betaSessionUntil_&&thread_<0){
   diagnostics::log("[Community Account] session cleared: device expiry");
   removeBetaSession();betaSessionPersisted_=false;betaActivity_={};
-  ++betaSessionRevision_;replyNotices_={};replyNoticeOptInIssued_=betaActivityDirty_=false;accountStatsCache_.clear();commentCache_.clearAccount();beta_profile::clear(betaSession_);betaStats_={};betaDownloadConfirmed_.reset();betaRatingRefresh_=false;betaDetailStatsAttempted_=false;betaMessage_="COMM_BETA_SIGNED_OUT";
+  ++betaSessionRevision_;replyNotices_={};replyHistory_.clear();replyNoticeOptInIssued_=betaActivityDirty_=false;accountStatsCache_.clear();commentCache_.clearAccount();beta_profile::clear(betaSession_);betaStats_={};betaDownloadConfirmed_.reset();betaRatingRefresh_=false;betaDetailStatsAttempted_=false;betaMessage_="COMM_BETA_SIGNED_OUT";
  }
  if(thread_>=0&&done_.load(std::memory_order_acquire)){
   sceKernelWaitThreadEnd(thread_,nullptr,nullptr);sceKernelDeleteThread(thread_);thread_=-1;
@@ -581,7 +624,7 @@ void CommunityPreview::loadBetaSession(){
  std::string stored;
  const bool valid=decode(record,stored);
  if(valid){
-  ++betaSessionRevision_;replyNotices_={};replyNoticeOptInIssued_=betaActivityDirty_=false;accountStatsCache_.clear();commentCache_.clearAccount();betaSession_.swap(stored);betaSessionPersisted_=true;betaRestoring_=true;
+  ++betaSessionRevision_;replyNotices_={};replyHistory_.clear();replyNoticeOptInIssued_=betaActivityDirty_=false;accountStatsCache_.clear();commentCache_.clearAccount();betaSession_.swap(stored);betaSessionPersisted_=true;betaRestoring_=true;
  }else{
   diagnostics::log("[Community Account] invalid session file format");
   removeBetaSession();
@@ -609,6 +652,9 @@ void CommunityPreview::acknowledgeReplyNotice(std::string_view comment){
  bool changed=false;
  for(auto& item:replyNotices_.items)if(item.comment==comment&&!item.opened){
   item.opened=true;changed=true;break;
+ }
+ for(auto& e:replyHistory_)if(e.item.comment==comment&&!e.item.opened){
+  e.item.opened=true;saveReplyHistory(replyNotices_.account,replyHistory_);break;
  }
  if(changed&&!replyNotices_.unread())saveReplyNoticeCursor(replyNotices_);
 }
@@ -870,7 +916,7 @@ void CommunityPreview::finishBeta(uint64_t now,bool good){
   if(http_==401){
    if(!betaSession_.empty())diagnostics::log("[Community Account] session cleared: server rejected session");
    removeBetaSession();clearBetaRecovery();betaRestoring_=false;betaSessionPersisted_=false;betaActivity_={};
-   ++betaSessionRevision_;replyNotices_={};replyNoticeOptInIssued_=betaActivityDirty_=false;accountStatsCache_.clear();commentCache_.clearAccount();beta_profile::clear(betaSession_);resetBetaLink();betaStats_={};betaDownloadConfirmed_.reset();betaRatingRefresh_=false;betaDetailStatsAttempted_=false;betaMessage_="COMM_BETA_SIGNED_OUT";
+   ++betaSessionRevision_;replyNotices_={};replyHistory_.clear();replyNoticeOptInIssued_=betaActivityDirty_=false;accountStatsCache_.clear();commentCache_.clearAccount();beta_profile::clear(betaSession_);resetBetaLink();betaStats_={};betaDownloadConfirmed_.reset();betaRatingRefresh_=false;betaDetailStatsAttempted_=false;betaMessage_="COMM_BETA_SIGNED_OUT";
   }else if(betaJob_==BetaJob::start){
    if(!betaLinkReceived_.secret.empty()){
     betaLink_=std::move(betaLinkReceived_);
@@ -880,7 +926,7 @@ void CommunityPreview::finishBeta(uint64_t now,bool good){
    }else betaMessage_="COMM_BETA_ERROR";
   }else if(betaJob_==BetaJob::exchange){
    if(!betaSessionReceived_.empty()){
-    ++betaSessionRevision_;replyNotices_={};replyNoticeOptInIssued_=betaActivityDirty_=false;accountStatsCache_.clear();commentCache_.clearAccount();betaSession_.swap(betaSessionReceived_);betaSessionUntil_=now+uint64_t(betaSecondsReceived_)*1000000ULL;
+    ++betaSessionRevision_;replyNotices_={};replyHistory_.clear();replyNoticeOptInIssued_=betaActivityDirty_=false;accountStatsCache_.clear();commentCache_.clearAccount();betaSession_.swap(betaSessionReceived_);betaSessionUntil_=now+uint64_t(betaSecondsReceived_)*1000000ULL;
     betaRestoreRead_=true;betaSessionPersisted_=saveBetaSession(betaSession_);
     resetBetaLink();betaMessage_="COMM_BETA_LINKED";betaPosted_=true;
    }else if(http_==409){resetBetaLink();betaMessage_="COMM_BETA_EXPIRED";}
@@ -894,7 +940,17 @@ void CommunityPreview::finishBeta(uint64_t now,bool good){
   }else if(betaJob_==BetaJob::activity){
    if(betaActivityReceived_.valid){
     betaActivity_=std::move(betaActivityReceived_);betaActivityDirty_=false;
-    if(replyNoticesReceived_.valid)replyNotices_=std::move(replyNoticesReceived_);
+    if(replyNoticesReceived_.valid){
+     replyNotices_=std::move(replyNoticesReceived_);
+     replyHistory_=loadReplyHistory(replyNotices_.account);
+     const auto after=replyNoticeJobCursor_.account==replyNotices_.account?
+      std::string_view(replyNoticeJobCursor_.value):std::string_view("0");
+     if(!replyHistory_.empty()||!replyNotices_.items.empty()){
+      reply_notices::mergeHistory(replyHistory_,replyNotices_,after);
+      saveReplyHistory(replyNotices_.account,replyHistory_);
+      if(!replyNotices_.items.empty()&&!replyNotices_.unread())saveReplyNoticeCursor(replyNotices_);
+     }
+    }
     if(betaRestoring_){
      betaSessionUntil_=now+86400000000ULL; // Server expiry/revocation remains authoritative.
      betaRestoring_=false;betaMessage_="COMM_BETA_LINKED";
@@ -906,7 +962,7 @@ void CommunityPreview::finishBeta(uint64_t now,bool good){
   }else if(betaJob_==BetaJob::signout){
    if(code_==CURLE_OK&&http_==200){
     removeBetaSession();betaSessionPersisted_=false;betaActivity_={};
-    ++betaSessionRevision_;replyNotices_={};replyNoticeOptInIssued_=betaActivityDirty_=false;accountStatsCache_.clear();commentCache_.clearAccount();beta_profile::clear(betaSession_);resetBetaLink();betaStats_={};betaDownloadConfirmed_.reset();betaRatingRefresh_=false;betaDetailStatsAttempted_=false;betaMessage_="COMM_BETA_SIGNED_OUT";
+    ++betaSessionRevision_;replyNotices_={};replyHistory_.clear();replyNoticeOptInIssued_=betaActivityDirty_=false;accountStatsCache_.clear();commentCache_.clearAccount();beta_profile::clear(betaSession_);resetBetaLink();betaStats_={};betaDownloadConfirmed_.reset();betaRatingRefresh_=false;betaDetailStatsAttempted_=false;betaMessage_="COMM_BETA_SIGNED_OUT";
    }else betaMessage_="COMM_ACCOUNT_SIGN_OUT_ERROR";
   }else if(betaJob_==BetaJob::comments||betaJob_==BetaJob::replies){
    const bool loaded=receivedPage_.valid&&http_==200&&code_==CURLE_OK;

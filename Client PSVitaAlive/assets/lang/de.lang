@@ -1154,3 +1154,6 @@ COMM_NOTICE_MULTIPLE=Antworten auf deine Kommentare
 COMM_NOTICE_MORE=Mehr als
 COMM_NOTICE_OPEN=Antworten ansehen
 COMM_NOTICE_THREAD=Dein Kommentar
+COMM_NOTICE_HISTORY=Antwortverlauf
+COMM_NOTICE_READ=Gelesen
+COMM_NOTICE_UNREAD=Neu

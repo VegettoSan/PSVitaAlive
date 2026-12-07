@@ -1205,3 +1205,6 @@ COMM_NOTICE_MULTIPLE=respuestas a tus comentarios
 COMM_NOTICE_MORE=Más de
 COMM_NOTICE_OPEN=Ver respuestas
 COMM_NOTICE_THREAD=Tu comentario
+COMM_NOTICE_HISTORY=Historial de respuestas
+COMM_NOTICE_READ=Visto
+COMM_NOTICE_UNREAD=Nuevo

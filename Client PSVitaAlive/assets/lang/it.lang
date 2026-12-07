@@ -1154,3 +1154,6 @@ COMM_NOTICE_MULTIPLE=risposte ai tuoi commenti
 COMM_NOTICE_MORE=Più di
 COMM_NOTICE_OPEN=Vedi risposte
 COMM_NOTICE_THREAD=Il tuo commento
+COMM_NOTICE_HISTORY=Cronologia risposte
+COMM_NOTICE_READ=Letto
+COMM_NOTICE_UNREAD=Nuovo

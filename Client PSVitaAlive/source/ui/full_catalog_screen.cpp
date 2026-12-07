@@ -11308,21 +11308,16 @@ std::string FullCatalogScreen::communityNoticeSummary(const ::psvitaalive::reply
         std::to_string(count)+" "+::psvitaalive::L("COMM_NOTICE_MULTIPLE");
 }
 const ::psvitaalive::reply_notices::Item* FullCatalogScreen::activeCommunityNotice()const{
-    const auto& items=community_.replyNotices().items;
-    if(communityNoticeIndex_<items.size()&&!items[communityNoticeIndex_].opened)
-        return &items[communityNoticeIndex_];
-    const auto first=std::find_if(items.begin(),items.end(),[](const auto& row){return !row.opened;});
-    return first==items.end()?nullptr:&*first;
+    const auto& entries=community_.replyHistory();
+    if(entries.empty())return nullptr;
+    return &entries[std::min<std::size_t>(communityNoticeIndex_,entries.size()-1)].item;
 }
 void FullCatalogScreen::stepCommunityNotice(int direction){
-    const auto& items=community_.replyNotices().items;
-    const auto* item=activeCommunityNotice();
-    if(!item||items.size()<2)return;
-    const int n=static_cast<int>(items.size()),current=static_cast<int>(item-items.data());
-    for(int offset=1;offset<n;++offset){
-        const int i=(current+direction*offset+n)%n;
-        if(!items[i].opened){communityNoticeIndex_=static_cast<unsigned>(i);return;}
-    }
+    const auto& entries=community_.replyHistory();
+    if(entries.size()<2)return;
+    const int count=static_cast<int>(entries.size());
+    const int current=static_cast<int>(std::min<std::size_t>(communityNoticeIndex_,entries.size()-1));
+    communityNoticeIndex_=static_cast<unsigned>((current+direction+count)%count);
 }
 const std::string& FullCatalogScreen::communityNoticeAppLabel(const std::string& id){
     if(communityNoticeLabelKey_!=id||communityNoticeLabelCatalog_!=state_.catalog){
@@ -11370,7 +11365,7 @@ void FullCatalogScreen::returnFromCommunityNotice(){
     communityNoticeView_=false;
     communityAccountOnly_=communityVisible_=communityBetaMode_=true;
     communityAccountAutoLink_=communityAccountRefreshProfile_=false;
-    communityAccountChoice_=0;communityNoticeFocus_=community_.replyNotices().unread()!=0;
+    communityAccountChoice_=0;communityNoticeFocus_=!community_.replyHistory().empty();
     communityAccountConfirmSignOut_=communityAccountShowingRecovery_=communityAccountConfirmRecovery_=false;
     communityTouch_=communityTouchMoved_=touchDown_=false;
     chromeConfirmAwaitRelease_=true;
@@ -11391,6 +11386,11 @@ void FullCatalogScreen::openCommunityAccount(bool fromComments){
     communityAccountRefreshProfile_=true;
     communityAccountChoice_=0;communityAccountConfirmSignOut_=false;
     communityNoticeFocus_=community_.replyNotices().unread()!=0;communityNoticeIndex_=0;
+    if(communityNoticeFocus_){
+        const auto& entries=community_.replyHistory();
+        const auto first=std::find_if(entries.begin(),entries.end(),[](const auto& e){return !e.item.opened;});
+        if(first!=entries.end())communityNoticeIndex_=static_cast<unsigned>(first-entries.begin());
+    }
     communityNoticeLabelKey_.clear();
     communityAccountConfirmRecovery_=communityAccountShowingRecovery_=false;
     communityRatings_=false;
@@ -12162,13 +12162,13 @@ void FullCatalogScreen::drawCommunity(){
                 if(const auto* notice=activeCommunityNotice();notice&&status!="COMM_ACCOUNT_SIGNING_OUT"){
                     box(30,320,895,77,communityNoticeFocus_);
                     glyph(icon_community_reply,43,335,25,ACCENT);
-                    text(80,350,710,WHITE,1.04f,communityNoticeSummary(community_.replyNotices()));
-                    const auto& batch=community_.replyNotices();
+                    text(80,350,710,WHITE,1.04f,std::string(::psvitaalive::L("COMM_NOTICE_HISTORY"))+" · "+
+                         ::psvitaalive::L(notice->opened?"COMM_NOTICE_READ":"COMM_NOTICE_UNREAD")+" · "+notice->author);
+                    const auto& history=community_.replyHistory();
                     const auto& app=communityNoticeAppLabel(notice->app);
                     skin::control(ctrl_cross_classic,80,363,22);
                     text(109,381,694,TEXT,.88f,std::string(::psvitaalive::L("COMM_NOTICE_OPEN"))+" · "+app);
-                    const auto unreadThreads=std::count_if(batch.items.begin(),batch.items.end(),[](const auto& row){return !row.opened;});
-                    if(unreadThreads>1){
+                    if(history.size()>1){
                         box(826,334,40,45,false);box(876,334,40,45,false);
                         text(837,363,20,ACCENT,1.05f,"‹");
                         text(887,363,20,ACCENT,1.05f,"›");

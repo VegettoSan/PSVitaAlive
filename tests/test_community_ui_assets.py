@@ -436,3 +436,9 @@ for lang in (root / "assets/lang").glob("*.lang"):
     for key in ("SINGLE", "MULTIPLE", "MORE", "OPEN", "THREAD"):
         assert f"COMM_NOTICE_{key}=" in translations, lang
 print("Startup reply notices use the account read, grouped inbox and direct thread view")
+
+assert 'community_.replyHistory()' in src and 'COMM_NOTICE_HISTORY' in src
+assert 'loadReplyHistory(replyNotices_.account)' in net
+assert 'replyHistory_.clear()' in net
+assert 'mergeHistory(replyHistory_,replyNotices_,after)' in net
+print("Reply history stays local, is account-bound, and preserves exact thread views")

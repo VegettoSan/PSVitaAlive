@@ -36,6 +36,7 @@ public:
  bool betaSessionPersisted()const{return betaSessionPersisted_;}
  const beta_profile::Activity& betaActivity()const{return betaActivity_;}
  const reply_notices::Batch& replyNotices()const{return replyNotices_;}
+ const reply_notices::History& replyHistory()const{return replyHistory_;}
  void acknowledgeReplyNotice(std::string_view comment);
 
  void loadBetaSession();
@@ -124,6 +125,7 @@ private:
  beta_profile::RecoveryPack betaRecoveryCodes_{},betaRecoveryReceived_{};
  beta_profile::Activity betaActivity_{},betaActivityReceived_{};
  reply_notices::Batch replyNotices_{},replyNoticesReceived_{};
+ reply_notices::History replyHistory_;
  reply_notices::Cursor replyNoticeJobCursor_{};
  bool replyNoticeOptInIssued_=false,betaActivityDirty_=false;
 
