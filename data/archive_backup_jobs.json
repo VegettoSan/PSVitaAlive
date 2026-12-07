@@ -48,18 +48,6 @@
       "title_id": "INOTIA3PV",
       "sha256": "04f5bb34649a57d583e6ec3a3e6d1aabb913f0b708e86049f01038502aa25635",
       "md5": "0d0bb85fd229d88d4a953117cb9dea78"
-    },
-    "zenonia-3": {
-      "version": "01.50",
-      "source_url": "https://github.com/MetalSyntax/zenonia3-psvita-port/releases/download/v01.50/zenonia_3.vpk",
-      "archive_identifier": "zenonia-3-psvita",
-      "filename": "zenonia-3 v01.50.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-07T16:29:00+00:00",
-      "size_bytes": 3014615,
-      "title_id": "PSVZ00003",
-      "sha256": "a905b1d78ce8d71cfcac393400b4a8dc9ae2bd1d7638e2dd79afa71ccf258f5b",
-      "md5": "a5250bd092953992753ee4ec0912130a"
     }
   },
   "superseded": {
