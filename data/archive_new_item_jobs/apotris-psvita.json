@@ -1,0 +1,74 @@
+{
+  "app_id": "apotris-psvita",
+  "identifier": "psvitaalive-apotris-psvita",
+  "source_url": "https://github.com/Rocroverss/apotris-psvita/releases/download/v1.0/Apotris.v1.0-audio.vpk",
+  "files": {
+    "apotris-psvita v1.0.vpk": {
+      "size": 7874243,
+      "md5": "8167596ee37518942ab426daa27df146",
+      "sha256": "40ffa26d1e3103959d7e7b9ae70e3640dc59f50d5cbbf9fa8117a2dc67e11bc9"
+    },
+    "icon0.png": {
+      "size": 14405,
+      "md5": "d2d3540bf199d4f2b34a9fa14cf8d583",
+      "sha256": "cf4271e84c36b0b22d115cabf4d6c589e66900134be05e39988fbe7d373047ce"
+    },
+    "shot_01.jpg": {
+      "size": 170576,
+      "md5": "3ff33cdbf9390151624a117eee8f55e3",
+      "sha256": "6b60895e0423387fb9784a961ef11634e0828d4c9fdaa86ba4be14b3335536d2"
+    },
+    "shot_02.jpg": {
+      "size": 79095,
+      "md5": "f6b8c0fa9488dcfb4b9b24e7a042a1df",
+      "sha256": "a8b2d48d4455dedf4ecc42e8c9a91d1b881b35feb45ecb7247f79e7c5e457f35"
+    },
+    "shot_03.jpg": {
+      "size": 78609,
+      "md5": "2a7859d445467ff09caff1e2202908ee",
+      "sha256": "f50690e33e44738e3dca9f707cf2b96ec7d0d30663433a36f1c96cce09d254da"
+    },
+    "shot_04.jpg": {
+      "size": 74605,
+      "md5": "a0ca074ef441430a1eabde6ed8e29241",
+      "sha256": "6d9ea8514d194c51d8b3f8f43bf88e49d8fcde0dd3a070dd81ec59f0a4dccf84"
+    },
+    "shot_05.jpg": {
+      "size": 71850,
+      "md5": "f92bd689fd825565343630ee34d6813d",
+      "sha256": "bf6cd0c8a4f61356c90886a4f5b08b558709023fc3d9d1093038d47b7e4ff583"
+    },
+    "SOURCES.txt": {
+      "size": 1345,
+      "md5": "08fe4036095c902d0ba763acc1e9ea74",
+      "sha256": "a82aecf91022cb95726cb92d7e0362e0fc0dcfb58b48fd9fe151c5136b474cd6"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/apotris-psvita/cf4271e84c36b0b22d115cabf4d6c589e66900134be05e39988fbe7d373047ce.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/apotris-psvita/6b60895e0423387fb9784a961ef11634e0828d4c9fdaa86ba4be14b3335536d2.jpg": "shot_01.jpg",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/apotris-psvita/a8b2d48d4455dedf4ecc42e8c9a91d1b881b35feb45ecb7247f79e7c5e457f35.jpg": "shot_02.jpg",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/apotris-psvita/f50690e33e44738e3dca9f707cf2b96ec7d0d30663433a36f1c96cce09d254da.jpg": "shot_03.jpg",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/apotris-psvita/6d9ea8514d194c51d8b3f8f43bf88e49d8fcde0dd3a070dd81ec59f0a4dccf84.jpg": "shot_04.jpg",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/apotris-psvita/bf6cd0c8a4f61356c90886a4f5b08b558709023fc3d9d1093038d47b7e4ff583.jpg": "shot_05.jpg"
+  },
+  "attempted": [
+    "apotris-psvita v1.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-07T18:00:48+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "APOT00001",
+    "name": "Apotris",
+    "search_title": "Apotris",
+    "version": "1.0",
+    "repo": "Rocroverss/apotris-psvita",
+    "tag": "v1.0",
+    "asset": "Apotris.v1.0-audio.vpk",
+    "url": "https://github.com/Rocroverss/apotris-psvita/releases/download/v1.0/Apotris.v1.0-audio.vpk",
+    "size": 7874243,
+    "sha256": "40ffa26d1e3103959d7e7b9ae70e3640dc59f50d5cbbf9fa8117a2dc67e11bc9",
+    "creator": "Rocroverss"
+  }
+}
