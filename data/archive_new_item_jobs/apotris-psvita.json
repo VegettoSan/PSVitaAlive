@@ -53,7 +53,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/apotris-psvita/bf6cd0c8a4f61356c90886a4f5b08b558709023fc3d9d1093038d47b7e4ff583.jpg": "shot_05.jpg"
   },
   "attempted": [
-    "apotris-psvita v1.0.vpk"
+    "apotris-psvita v1.0.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-07T18:00:48+00:00",
