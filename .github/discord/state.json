@@ -154,7 +154,7 @@
       "version": "v.1.0.0"
     },
     "AIRV00001": {
-      "version": "1.07"
+      "version": "1.08"
     },
     "ALEX00001": {
       "version": "vpk"
@@ -2341,7 +2341,7 @@
       "version": "1.00"
     },
     "NFSSE0001": {
-      "version": "1.6.4"
+      "version": "1.6.5"
     },
     "NFSU20001": {
       "version": "0.3.1-alpha"
@@ -3025,7 +3025,7 @@
       "version": "v.1.0"
     },
     "RECM00001": {
-      "version": "1.2.3"
+      "version": "1.2.5"
     },
     "RECVX0001": {
       "version": "1.5"
