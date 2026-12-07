@@ -1,6 +1,19 @@
 {
   "schema_version": 1,
-  "pending": {},
+  "pending": {
+    "fe8ef99abca507a171e3dc0aea40d0b6184e657f061b5712ce72b7909e40c627": {
+      "app_id": "pokemon-heartgold-vita",
+      "identifier": "psvitaalive-pokemon-heartgold-vita",
+      "filename": "media_808001f784b442c5db59a71e7c793d45c0828a1223d418209451cadc306c9685.png",
+      "source_url": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pokemon-heartgold-vita/icon0-v0.9.2.png",
+      "info": {
+        "size": 14952,
+        "md5": "95b500465933765c609fde7d93075ecb",
+        "sha256": "808001f784b442c5db59a71e7c793d45c0828a1223d418209451cadc306c9685"
+      },
+      "created_at": "2026-12-07T23:48:37+00:00"
+    }
+  },
   "completed": {
     "e47bea4d6998a23afd7ae2a479d192a5a78929993c1c68676fe5e5d77ebbcbfe": {
       "app_id": "crosscraft-classic",
