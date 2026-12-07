@@ -1,0 +1,56 @@
+{
+  "app_id": "army-of-darkness-defense-vita",
+  "identifier": "psvitaalive-army-of-darkness-defense-vita",
+  "source_url": "https://github.com/P1R4N351/army-of-darkness-defense-vita/releases/download/v1.1.1/aod_vita.vpk",
+  "files": {
+    "army-of-darkness-defense-vita v1.1.1.vpk": {
+      "size": 3562952,
+      "md5": "be4b0994b6af2432e4b60acdbab8d1c0",
+      "sha256": "8c75c3485a3c01a841ab98fd334e3c5589c5ca94d1ac541f7003d922a0c1bdfa"
+    },
+    "icon0.png": {
+      "size": 7179,
+      "md5": "65ef4f19d16c22d72c44d3ba2ccc8857",
+      "sha256": "ad308a610dd09899c3feb6c45d9232b2847a5f11e2ddd96a599154191d14ea02"
+    },
+    "shot_01.png": {
+      "size": 249316,
+      "md5": "0951dd6c1d50adf3016ffd9eeb6fa514",
+      "sha256": "16ab90e3bf91e0d521179aed5eb77e293fbb9bda1c5a7a43888f92d9ccb6b992"
+    },
+    "shot_02.png": {
+      "size": 214953,
+      "md5": "b51d021ed12e89b755829af419ea565e",
+      "sha256": "53c1a8374197ff2e37b167425055f25316f58b0bbdbeef0661c76dae20b7d9f0"
+    },
+    "SOURCES.txt": {
+      "size": 930,
+      "md5": "21f6786f959f7c123d48c88d8573d379",
+      "sha256": "0dccd521c5572f55fb84d6e635a7132ed9b71dfd7b0cf6a353133d3632600aff"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/army-of-darkness-defense-vita/ad308a610dd09899c3feb6c45d9232b2847a5f11e2ddd96a599154191d14ea02.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/army-of-darkness-defense-vita/16ab90e3bf91e0d521179aed5eb77e293fbb9bda1c5a7a43888f92d9ccb6b992.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/army-of-darkness-defense-vita/53c1a8374197ff2e37b167425055f25316f58b0bbdbeef0661c76dae20b7d9f0.png": "shot_02.png"
+  },
+  "attempted": [
+    "army-of-darkness-defense-vita v1.1.1.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-07T01:58:29+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "AODD00001",
+    "name": "Army of Darkness Defense",
+    "search_title": "Army of Darkness Defense",
+    "version": "1.1.1",
+    "repo": "P1R4N351/army-of-darkness-defense-vita",
+    "tag": "v1.1.1",
+    "asset": "aod_vita.vpk",
+    "url": "https://github.com/P1R4N351/army-of-darkness-defense-vita/releases/download/v1.1.1/aod_vita.vpk",
+    "size": 3562952,
+    "sha256": "8c75c3485a3c01a841ab98fd334e3c5589c5ca94d1ac541f7003d922a0c1bdfa",
+    "creator": "Piranesi"
+  }
+}
