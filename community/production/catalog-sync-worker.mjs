@@ -20,8 +20,9 @@ const decoder = new TextDecoder("utf-8", { fatal: true });
 const encoder = new TextEncoder();
 
 function bytes(part) {
-  if (!/^[A-Za-z0-9_-]+$/.test(part)) throw Error("invalid JWT");
-  return Uint8Array.from(atob(part.replace(/-/g, "+").replace(/_/g, "/")), c => c.charCodeAt(0));
+  if (!/^[A-Za-z0-9_-]+$/.test(part) || part.length % 4 === 1) throw Error("invalid JWT");
+  const padded = part.replace(/-/g, "+").replace(/_/g, "/") + "=".repeat((4 - part.length % 4) % 4);
+  return Uint8Array.from(atob(padded), c => c.charCodeAt(0));
 }
 
 function json(data, status = 200) {
@@ -162,30 +163,40 @@ async function synchronize(db, { refs, revision, apply }) {
   return json({ ok: true, new_apps: fresh.length, missing_stats: stats.length, skipped, applied: apply });
 }
 
-export function buildCatalogSync({ fetcher = fetch, clock = () => Math.floor(Date.now() / 1000) } = {}) {
+export function buildCatalogSync({ fetcher = (url, options) => fetch(url, options), clock = () => Math.floor(Date.now() / 1000) } = {}) {
   let cache;
-  // A failed or unknown kid never triggers unbounded fetches. Refreshes are
-  // coalesced; when a network error occurs cache that rejection briefly.
-  function jwks(now) {
-    if (cache && now < cache.expires) return cache.promise;
-    const promise = (async () => {
-      const response = await fetcher(JWKS, { redirect: "error" });
-      if (!response.ok) throw Error("jwks unavailable");
+  // Cache settled values only; Cloudflare request-scoped I/O cannot be
+  // awaited in another concurrent request. A miss won't force a refresh.
+  async function jwks(now) {
+    if (cache && now < cache.expires) {
+      if (!cache.keys) throw Error("jwks unavailable");
+      return cache.keys;
+    }
+    try {
+      const response = await fetcher(JWKS, { redirect: "error", headers: {
+        accept: "application/json", "user-agent": "PSVitaAlive catalog synchronization"
+      } });
+      if (!response.ok) {
+        console.warn("Catalog sync identity provider HTTP status", response.status);
+        throw Error("jwks unavailable");
+      }
       const { keys } = await response.json();
       if (!Array.isArray(keys) || !keys.length || keys.length > 50) throw Error("jwks invalid");
+      cache = { keys, expires: now + 120 };
       return keys;
-    })();
-    const current = cache = { promise, expires: now + 120 };
-    promise.catch(() => { current.expires = now + 10; });
-    return promise;
+    } catch (error) {
+      console.warn("Catalog sync could not fetch issuer keys:", error instanceof Error ? error.name : "unknown");
+      if (!cache?.keys || now >= cache.expires) cache = { expires: now + 10 };
+      throw error;
+    }
   }
 
   async function authorized(request) {
     const header = request.headers.get("authorization") || "";
     const token = /^Bearer ([A-Za-z0-9_.-]{1,8192})$/i.exec(header)?.[1];
-    if (!token) return false;
+    if (!token) return [401, "authorization_required"];
     const parts = token.split(".");
-    if (parts.length !== 3 || parts.some(part => !part)) return false;
+    if (parts.length !== 3 || parts.some(part => !part)) return [401, "invalid_token_format"];
     const [h, p, s] = parts;
     const jwtHeader = JSON.parse(decoder.decode(bytes(h)));
     const claims = JSON.parse(decoder.decode(bytes(p)));
@@ -197,12 +208,26 @@ export function buildCatalogSync({ fetcher = fetch, clock = () => Math.floor(Dat
         !["workflow_dispatch", "repository_dispatch", "schedule", "push"].includes(claims.event_name) ||
         ![claims.exp, claims.iat, claims.nbf].every(Number.isSafeInteger) ||
         claims.exp <= now || claims.iat > now + 30 || claims.nbf > now + 30 ||
-        claims.nbf >= claims.exp || claims.exp <= claims.iat || claims.exp - claims.iat > 600) return false;
-    const keys = (await jwks(now)).filter(key => key.kid === jwtHeader.kid && key.kty === "RSA" &&
-      (key.use === undefined || key.use === "sig") && (key.alg === undefined || key.alg === "RS256"));
-    if (keys.length !== 1) return false;
-    const key = await crypto.subtle.importKey("jwk", keys[0], { name: "RSASSA-PKCS1-v1_5", hash: "SHA-256" }, false, ["verify"]);
-    return crypto.subtle.verify("RSASSA-PKCS1-v1_5", key, bytes(s), encoder.encode(h + "." + p));
+        claims.nbf >= claims.exp || claims.exp <= claims.iat || claims.exp - claims.iat > 600) return [401, "invalid_token_claims"];
+    const signature = bytes(s);
+    let keys;
+    try {
+      keys = (await jwks(now)).filter(key => key && key.kid === jwtHeader.kid && key.kty === "RSA" &&
+        (key.use === undefined || key.use === "sig") && (key.alg === undefined || key.alg === "RS256"));
+    } catch {
+      return [503, "issuer_keys_unavailable"];
+    }
+    if (keys.length !== 1) return [401, "unknown_signing_key"];
+    try {
+      // Only pass RSA public parameters to WebCrypto. Ignore optional X.509
+      // metadata; trust comes from the pinned issuer and exact key selection.
+      const { kty, n, e } = keys[0];
+      const key = await crypto.subtle.importKey("jwk", { kty, n, e }, { name: "RSASSA-PKCS1-v1_5", hash: "SHA-256" }, false, ["verify"]);
+      return await crypto.subtle.verify("RSASSA-PKCS1-v1_5", key, signature, encoder.encode(h + "." + p))
+        ? null : [401, "invalid_token_signature"];
+    } catch {
+      return [503, "signature_verification_unavailable"];
+    }
   }
 
   return {
@@ -210,7 +235,8 @@ export function buildCatalogSync({ fetcher = fetch, clock = () => Math.floor(Dat
       const url = new URL(request.url);
       if (url.pathname !== "/sync" || url.search) return fail("not_found", 404);
       if (request.method !== "POST") return fail("method_not_allowed", 405);
-      if (!await authorized(request).catch(() => false)) return fail("unauthorized", 401);
+      const rejection = await authorized(request).catch(() => [401, "invalid_token_format"]);
+      if (rejection) return fail(rejection[1], rejection[0]);
       let body;
       try {
         body = await validateBody(await readBody(request));

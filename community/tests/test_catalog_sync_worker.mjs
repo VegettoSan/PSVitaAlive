@@ -16,7 +16,7 @@ const claim = {
   workflow_ref: "VegettoSan/PSVitaAlive/.github/workflows/sync-production-accounts-catalog.yml@refs/heads/main",
   ref: "refs/heads/main",
   event_name: "repository_dispatch",
-  iat: NOW - 5, nbf: NOW - 5, exp: NOW + 295,
+  iat: NOW - 5, nbf: NOW - 305, exp: NOW + 295,
 };
 function token(claimOverrides = {}, headerOverrides = {}) {
   const encode = value => Buffer.from(JSON.stringify(value)).toString("base64url");
@@ -33,7 +33,7 @@ function payload(rows, apply = false) {
   return { rows, apply, revision: revision(rows) };
 }
 
-function harness() {
+function harness(issuer = () => Response.json({ keys: [jwk] })) {
   const sqlite = new DatabaseSync(":memory:");
   sqlite.exec(readFileSync(new URL("../migrations/0001_initial.sql", import.meta.url), "utf8"));
   sqlite.exec("CREATE TABLE accounts_scope(singleton INTEGER PRIMARY KEY, purpose TEXT NOT NULL); " +
@@ -65,7 +65,7 @@ function harness() {
     fetches++;
     assert.equal(url, "https://token.actions.githubusercontent.com/.well-known/jwks");
     assert.equal(options.redirect, "error");
-    return Response.json({ keys: [jwk] });
+    return issuer();
   };
   const worker = buildCatalogSync({ fetcher, clock: () => NOW });
   function request(body, { bearer = token(), route = "/sync", method = "POST", type = "application/json" } = {}) {
@@ -186,4 +186,28 @@ test("paginates through existing identities and verifies multiple write chunks",
   assert.equal(res.status, 200);
   assert.deepEqual(await res.json(), { ok: true, new_apps: 51, missing_stats: 51, skipped: 1, applied: true });
   assert.equal(ctx.sqlite.prepare("SELECT count(*) AS n FROM app_stats").get().n, 566);
+});
+
+test("reports bounded diagnostics for issuer outage, unknown key, and failed signature without touching D1", async () => {
+  const body = payload([["app", "ABCDE1234"]]);
+  const unavailable = harness(() => { throw Error("upstream internal details"); });
+  const failure = await unavailable.request(body);
+  assert.equal(failure.status, 503);
+  assert.deepEqual(await failure.json(), { ok: false, error: "issuer_keys_unavailable" });
+  assert.equal(unavailable.dbCalls(), 0);
+  const invalidKey = harness(() => Response.json({ keys: [{ ...jwk, n: undefined }] }));
+  const malformed = await invalidKey.request(body);
+  assert.equal(malformed.status, 503);
+  assert.deepEqual(await malformed.json(), { ok: false, error: "signature_verification_unavailable" });
+  assert.equal(invalidKey.dbCalls(), 0);
+  const ctx = harness();
+  const unknown = await ctx.request(body, { bearer: token({}, { kid: "unknown" }) });
+  assert.equal(unknown.status, 401);
+  assert.deepEqual(await unknown.json(), { ok: false, error: "unknown_signing_key" });
+  const parts = token().split(".");
+  parts[2] = Buffer.alloc(256, 0).toString("base64url");
+  const badSignature = await ctx.request(body, { bearer: parts.join(".") });
+  assert.equal(badSignature.status, 401);
+  assert.deepEqual(await badSignature.json(), { ok: false, error: "invalid_token_signature" });
+  assert.equal(ctx.dbCalls(), 0);
 });

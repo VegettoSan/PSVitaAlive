@@ -33,7 +33,18 @@ def fetch_json(url, bearer, payload=None, step="request"):
             body = response.read(8193)
     except urllib.error.HTTPError as error:
         # The credential and all response bodies must stay out of Actions logs.
-        raise RuntimeError(f"{step} failed (HTTP {error.code})") from None
+        reason = ""
+        if url == SYNC_URL:
+            try:
+                code = json.loads(error.read(2048)).get("error")
+                if code in {"issuer_keys_unavailable", "signature_verification_unavailable",
+                            "unknown_signing_key", "invalid_token_signature", "invalid_token_claims",
+                            "invalid_catalog", "invalid_database_scope", "database_scan_limit",
+                            "catalog_change_limit", "catalog_sync_failed"}:
+                    reason = f": {code}"
+            except (ValueError, AttributeError):
+                pass
+        raise RuntimeError(f"{step} failed (HTTP {error.code}){reason}") from None
     except urllib.error.URLError:
         raise RuntimeError(f"{step} could not reach its service") from None
     if len(body) > 8192:
@@ -63,7 +74,7 @@ def invoke(rows, revision, apply):
         result = fetch_json(SYNC_URL, token, {"rows": rows, "revision": revision, "apply": apply},
                             "Accounts catalog sync")
     except RuntimeError as exc:
-        if str(exc).endswith("(HTTP 401)"):
+        if "(HTTP 401)" in str(exc):
             # Only public repository metadata and boolean clock checks; never print the JWT,
             # signature, IDs of actors, or any other Authorization material.
             def decode_meta(segment):
