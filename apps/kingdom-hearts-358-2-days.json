@@ -14,17 +14,17 @@
     "source-port",
     "game-engine"
   ],
-  "v": "1.3.1",
-  "vd": "2026-12-02",
+  "v": "1.4.0",
+  "vd": "2026-12-07",
   "req": "- libshacccg.suprx in ur0:data/, extracted from your own console (see the vitaGL README).\n- Optional: kubridge in ur0:tai/ (*KERNEL in config.txt), for crash reports in the log. The port runs without it.\n- Your own dump of the European cartridge. No game data is included here.",
-  "sz": 4405379,
+  "sz": 3775982,
   "st": "Verified",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/kh-days-vita/kingdom-hearts-358-2-days%20v1.3.1.vpk",
-      "sz": 4405379,
+      "u": "https://github.com/ggdrn/KH-DAYS-VITA/releases/download/1.4.0/khdays-vita-1.4.0.vpk",
+      "sz": 3775982,
       "rec": true
     },
     {

@@ -14,9 +14,9 @@
   ],
   "req": "- Install the VPK and the Data Files. This companion ZIP contains the PS Vita settings and profiles for the Jill trilogy only.\n- Copy your own Jill DOS game data to ux0:data/JillEX/jillt/. No original game data is included.\n- For Onesimus, follow the upstream release instructions and provide your own game data.",
   "st": "Archive",
-  "v": "1.0",
-  "vd": "2026-11-28",
-  "sz": 1547082,
+  "v": "1.01",
+  "vd": "2026-12-06",
+  "sz": 1556356,
   "ic": "https://archive.org/download/psvitaalive-jill-ex/icon0.png",
   "ss": [
     "https://archive.org/download/psvitaalive-jill-ex/shot_01.png"
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-jill-ex/jill-ex%20v1.0.vpk",
+      "u": "https://github.com/JJXB/Jill-EX/releases/download/1.01/jill.vpk",
       "rec": true
     },
     {

@@ -14,17 +14,17 @@
     "puzzle",
     "source-port"
   ],
-  "v": "1.2",
-  "vd": "2026-11-27",
+  "v": "1.3",
+  "vd": "2026-12-06",
   "req": "- libshacccg.suprx",
-  "sz": 4458754,
+  "sz": 4459352,
   "st": "Verified",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/battle-for-bikini-bottom-vita/spongebob-battle-for-bikini-bottom%20v1.2.vpk",
-      "sz": 4458754,
+      "u": "https://github.com/Rinnegatamante/bfbb-vita/releases/download/v.1.3/bfbb.vpk",
+      "sz": 4459352,
       "rec": true
     },
     {
