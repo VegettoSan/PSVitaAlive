@@ -41,7 +41,7 @@
     "shot_02.png",
     "SOURCES.txt"
   ],
-  "status": "CREATING",
+  "status": "PUBLISHED_VERIFIED",
   "created_at": "2026-12-07T18:03:26+00:00",
   "source_spec": {
     "automatic": true,
@@ -56,5 +56,6 @@
     "size": 5896447,
     "sha256": "914c12cb2b7bea934ce3864266e7be97eee2805f4dedc489bbda47a636a3e504",
     "creator": "Rinnegatamante"
-  }
+  },
+  "completed_at": "2026-12-07T21:25:05+00:00"
 }

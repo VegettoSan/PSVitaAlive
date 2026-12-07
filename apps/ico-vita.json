@@ -16,10 +16,10 @@
   "v": "v.1.1",
   "vd": "2026-12-06",
   "sz": 5896447,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ico-vita/ad44e50757d0f131a5dd7025951274c2e3697335d9d77ffc7de6bd0cf4b58604.png",
+  "ic": "https://archive.org/download/psvitaalive-ico-vita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ico-vita/ec53582a6a44d96f3c9fef14f6ba10d9040708e5106f9c828c9a78c129e388fb.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ico-vita/e12f986a38bb29213aaf93fe9d6a6bf7efdc2c8f0b2950e44ae9b07705d9a4de.png"
+    "https://archive.org/download/psvitaalive-ico-vita/shot_01.png",
+    "https://archive.org/download/psvitaalive-ico-vita/shot_02.png"
   ],
   "sn": "Orbit",
   "si": "gh:1481295024",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/Rinnegatamante/ICO-Vita/releases/download/v.1.1/ICO-Vita.vpk",
+      "u": "https://archive.org/download/psvitaalive-ico-vita/ico-vita%20v.1.1.vpk",
       "rec": true
     }
   ]
