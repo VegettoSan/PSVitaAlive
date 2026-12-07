@@ -1143,7 +1143,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Arfatnaik0/CLN-Pokemon-HGSS-PSvita/releases/download/v0.9.2/Pokemon-HeartGold-v0.9.2.vpk",
+        "u": "https://archive.org/download/psvitaalive-pokemon-heartgold-vita/pokemon-heartgold-vita%20v0.9.2.vpk",
         "sz": 22907179,
         "rec": true
       },
@@ -1163,11 +1163,11 @@
         "u": "https://github.com/Arfatnaik0/CLN-Pokemon-HGSS-PSvita"
       }
     ],
-    "ic": "https://raw.githubusercontent.com/Arfatnaik0/CLN-Pokemon-HGSS-PSvita/main/images/Home-screen.png",
+    "ic": "https://archive.org/download/psvitaalive-pokemon-heartgold-vita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/Arfatnaik0/CLN-Pokemon-HGSS-PSvita/main/images/HeartGold-1.png",
-      "https://raw.githubusercontent.com/Arfatnaik0/CLN-Pokemon-HGSS-PSvita/main/images/HeartGold-2.png",
-      "https://raw.githubusercontent.com/Arfatnaik0/CLN-Pokemon-HGSS-PSvita/main/images/HeartGold-3.png"
+      "https://archive.org/download/psvitaalive-pokemon-heartgold-vita/shot_01.png",
+      "https://archive.org/download/psvitaalive-pokemon-heartgold-vita/shot_02.png",
+      "https://archive.org/download/psvitaalive-pokemon-heartgold-vita/shot_03.png"
     ],
     "dsz": 60824519
   },
@@ -1258,6 +1258,47 @@
     ],
     "rp": "https://github.com/SennaBrady/retrobowl-vita/releases/tag/v1.0",
     "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/ports.png"
+  },
+  {
+    "id": "retrovault-vita",
+    "tid": "RETROVLT1",
+    "n": "RetroVault Vita",
+    "d": "Native PS Vita game library with integrated emulation for nine classic systems, offline game information, optional cover search, save states, and local profiles. Bring your own games.",
+    "ld": "Browse a personal game library, customize covers, and launch supported games from RetroVault. It includes offline metadata, optional online lookup, screenshots, save states, and local profiles that do not require an account. Nintendo DS remains a preview backend. Version 1.23 includes the corrected native updater and profile-save handling.",
+    "aids": [
+      "humpelfunftel"
+    ],
+    "cid": "emulators",
+    "sids": [
+      "multi-system"
+    ],
+    "req": "- Homebrew-enabled PS Vita and your own legally obtained ROMs. No ROMs or dumped BIOS are included.\n- Before updating, fully close RetroVault and back up ux0:data/RetroVault/. Install the corrected VPK over the existing bubble with VitaShell; do not uninstall or erase your user data. The in-app updater does not offer a reinstall of the same version.\n- Nintendo DS is experimental and requires kubridge 0.3.1 or newer and libshacccg.suprx, installed separately.",
+    "st": "Verified",
+    "v": "1.23",
+    "vd": "2026-12-05",
+    "sz": 70771801,
+    "ic": "https://archive.org/download/psvitaalive-retrovault-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-retrovault-vita/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1480403266",
+    "su": "https://github.com/Humpelfunftel/RetroVault-Vita",
+    "rp": "https://github.com/Humpelfunftel/RetroVault-Vita/releases/tag/v1.23",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Humpelfunftel/RetroVault-Vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Humpelfunftel/RetroVault-Vita/releases/download/v1.23/RetroVaultBeta-1.23.vpk",
+        "rec": true,
+        "sz": 70771801
+      }
+    ]
   },
   {
     "id": "visincy",
@@ -2551,46 +2592,6 @@
     "ic": "https://archive.org/download/nba-2k16-android-port-for-playstation-vita/icon0.png",
     "ss": [
       "https://archive.org/download/nba-2k16-android-port-for-playstation-vita/shot0.png"
-    ]
-  },
-  {
-    "id": "retrovault-vita",
-    "tid": "RETROVLT1",
-    "n": "RetroVault Vita",
-    "d": "Native PS Vita game library with integrated emulation, offline metadata, online cover/details lookup, screenshots and Wi-Fi imports. Bring your own lawful ROMs. Public beta.",
-    "ld": "A native PS Vita game library with integrated emulation, offline game information, online cover/details lookup, and manual customization. Browse your collection, open a game's details, and play from the same RetroVault installation.",
-    "aids": [
-      "humpelfunftel"
-    ],
-    "cid": "emulators",
-    "sids": [
-      "multi-system"
-    ],
-    "req": "- This public beta supports NES, SNES, GB, GBC, GBA, Nintendo DS, Sega Master System, Game Gear, and Mega Drive / Genesis. Users must supply their own lawful games. No ROMs, dumped BIOS, commercial box art, or DS device plugins are included.\n- Use a homebrew-enabled Vita with VitaShell. Close RetroVault and back up ux0:/data/RetroVault/ before updating. Install the VPK over the existing bubble; do not uninstall or delete your data first. Launch it once, put extracted ROM files directly in ux0:/data/RetroVault/roms/<console>/, and use START → Rescan ROMs. The VPK already includes offline metadata.\n- Nintendo DS additionally requires kubridge ≥0.3.1 and libshacccg.suprx, installed separately. DS remains experimental; compatibility and speed vary. Do not assume the common non-DS quick-menu controls apply to DS.\n- Public beta: feedback is welcome. Users must supply their own lawful game files. No game ROMs, dumped BIOS, commercial box art, or DS device plugins are included in the installer or application source.\n- Use an already homebrew-enabled PS Vita with VitaShell. RetroVault does not install firmware modifications or device plugins. Have sufficient free storage for installation and your data: the two bundled metadata databases alone occupy about 418 MiB uncompressed.\n- Put your extracted game files directly inside the relevant console folder below. The scan is not recursive; do not leave games in ZIP archives or nested game folders for playback.\n- Nintendo DS: separately installed kubridge 0.3.1 or newer and libshacccg.suprx are required. RetroVault does not include or install them. DS uses its own PS-button pause menu rather than the common quick-menu shortcut. See the full user guide before using DS.\n- Online lookup needs Wi-Fi, a correct Vita date/time, and the temporary LAN transfer session closed. It uses approved indexed libretro-thumbnails artwork and accepted DS GameTDB routes; descriptions use verified Wikipedia/Wikidata identities. It is not an unrestricted internet image search and does not upload ROM contents.\n- Missing information does not necessarily mean a bad ROM. Playable revisions, alternate dumps, patches, filenames, and unavailable source mappings can affect identification or coverage. Some ordinary revision and alternate-title entries also have known artwork-mapping gaps in 1.10, even when a suitable image exists upstream. Metadata and artwork can succeed independently. Automatic lookup preserves existing/manual covers and manual metadata.",
-    "st": "Archive",
-    "v": "1.10-preview",
-    "vd": "2026-12-02",
-    "sz": 68218032,
-    "ic": "https://archive.org/download/psvitaalive-retrovault-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-retrovault-vita/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1480403266",
-    "su": "https://github.com/Humpelfunftel/RetroVault-Vita",
-    "rp": "https://github.com/Humpelfunftel/RetroVault-Vita/releases/tag/v1.10",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/Humpelfunftel/RetroVault-Vita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-retrovault-vita/retrovault-vita%20v1.10-preview.vpk",
-        "rec": true
-      }
     ]
   },
   {
@@ -6887,13 +6888,13 @@
     "v": "shelf-v0.6.1-beta.3",
     "vd": "2026-11-22",
     "sz": 2623836,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pocket-shelf/781013c6f32b88b4d2456e936198ee87174647be3c1cc77b70da9583207e5ad0.png",
+    "ic": "https://archive.org/download/psvitaalive-pocket-shelf/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pocket-shelf/fde245cdc736ba8130510668f9d5438882914d479e2133142bb7ac8e9f5b084d.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pocket-shelf/dd827c84c1f85370e1d306f9b829781dd38d8b5f0359747d0cb6010513d40d0d.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pocket-shelf/24ae76d1f16f7e4c8adc90711fa1a42e69f43c1696928c0405cb54d202d68163.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pocket-shelf/92be6f59d809a3dce1cd72b796d113298b3572ae7aee0a23699f43c9ac3f7a4b.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pocket-shelf/156aa6a298a42ab9bfb884cdd9d83beaf9f32efbe098341b685fde03d050be04.png"
+      "https://archive.org/download/psvitaalive-pocket-shelf/shot_01.png",
+      "https://archive.org/download/psvitaalive-pocket-shelf/shot_02.png",
+      "https://archive.org/download/psvitaalive-pocket-shelf/shot_03.png",
+      "https://archive.org/download/psvitaalive-pocket-shelf/shot_04.png",
+      "https://archive.org/download/psvitaalive-pocket-shelf/shot_05.png"
     ],
     "sn": "Orbit",
     "si": "gh:1400557557",
@@ -6908,7 +6909,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/fthdgn-gh/pocket-shelf/releases/download/shelf-v0.6.1-beta.3/pocket-shelf.vpk",
+        "u": "https://archive.org/download/psvitaalive-pocket-shelf/pocket-shelf%20shelf-v0.6.1-beta.3--adb81321ba1d55955e7a498a.vpk",
         "rec": true
       }
     ]
