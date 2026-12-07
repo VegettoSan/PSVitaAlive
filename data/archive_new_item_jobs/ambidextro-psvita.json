@@ -1,0 +1,74 @@
+{
+  "app_id": "ambidextro-psvita",
+  "identifier": "psvitaalive-ambidextro-psvita",
+  "source_url": "https://github.com/Rocroverss/ambidextro-psvita/releases/download/v1.0/ambidextro.vpk",
+  "files": {
+    "ambidextro-psvita v1.0.vpk": {
+      "size": 24454752,
+      "md5": "ed2de75f0975be8a6f45c9d73e2e14c3",
+      "sha256": "821f5c991039188154fddeb5d12b17f27d0a6ecd97932ebc8f9c7bf268e6e8f5"
+    },
+    "icon0.png": {
+      "size": 10451,
+      "md5": "a192ba395716a43ba02c712a64e53352",
+      "sha256": "fbf8c0fe7245f5286043bc035d436279f2a668dfaa4cdc8da650267d12d1838d"
+    },
+    "shot_01.jpg": {
+      "size": 46899,
+      "md5": "c1b1b493406440e0c31ab7c1bdeb6838",
+      "sha256": "190c088b1228376f49de4f3f1afaa5d5b04eb0c1f6c2bcedf263ff1fb3581bba"
+    },
+    "shot_02.jpg": {
+      "size": 82883,
+      "md5": "94d8943d2a09bdb02a80f4b8e9d777a1",
+      "sha256": "306cd2bd45c930f1b3df1f7dc771966272a2040b78a650e7d534f343a0ff2369"
+    },
+    "shot_03.jpg": {
+      "size": 98817,
+      "md5": "f816fb3d2a3c0e608086744488cd9618",
+      "sha256": "504b58b2f0b3a222e19a7452728c1be6e6bb96ac454971da650d3894105da0fa"
+    },
+    "shot_04.jpg": {
+      "size": 98425,
+      "md5": "3a1fca1f0edbf3d1dccabbebc3d40245",
+      "sha256": "6fd4106da15f029ba8808fc187a43c810082b3648f4810545305044443942e64"
+    },
+    "shot_05.jpg": {
+      "size": 91599,
+      "md5": "ba72a98c08f00549ef573653cb4ed209",
+      "sha256": "e1ea20daa938ee136ee28f7d038548b8a13846c1e2f5ca39a413dbb0089af0e7"
+    },
+    "SOURCES.txt": {
+      "size": 1367,
+      "md5": "ae0f916edf5ceae164c865081dccb74b",
+      "sha256": "90728f1a18f92d9aa381ed3963ca1982f79c5d4d654028e1b63dedb958785a64"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ambidextro-psvita/fbf8c0fe7245f5286043bc035d436279f2a668dfaa4cdc8da650267d12d1838d.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ambidextro-psvita/190c088b1228376f49de4f3f1afaa5d5b04eb0c1f6c2bcedf263ff1fb3581bba.jpg": "shot_01.jpg",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ambidextro-psvita/306cd2bd45c930f1b3df1f7dc771966272a2040b78a650e7d534f343a0ff2369.jpg": "shot_02.jpg",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ambidextro-psvita/504b58b2f0b3a222e19a7452728c1be6e6bb96ac454971da650d3894105da0fa.jpg": "shot_03.jpg",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ambidextro-psvita/6fd4106da15f029ba8808fc187a43c810082b3648f4810545305044443942e64.jpg": "shot_04.jpg",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ambidextro-psvita/e1ea20daa938ee136ee28f7d038548b8a13846c1e2f5ca39a413dbb0089af0e7.jpg": "shot_05.jpg"
+  },
+  "attempted": [
+    "ambidextro-psvita v1.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-07T11:34:02+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "AMBX00001",
+    "name": "Ambidextro",
+    "search_title": "Ambidextro",
+    "version": "1.0",
+    "repo": "Rocroverss/ambidextro-psvita",
+    "tag": "v1.0",
+    "asset": "ambidextro.vpk",
+    "url": "https://github.com/Rocroverss/ambidextro-psvita/releases/download/v1.0/ambidextro.vpk",
+    "size": 24454752,
+    "sha256": "821f5c991039188154fddeb5d12b17f27d0a6ecd97932ebc8f9c7bf268e6e8f5",
+    "creator": "Rocroverss"
+  }
+}
