@@ -48,6 +48,18 @@
       "title_id": "INOTIA3PV",
       "sha256": "04f5bb34649a57d583e6ec3a3e6d1aabb913f0b708e86049f01038502aa25635",
       "md5": "0d0bb85fd229d88d4a953117cb9dea78"
+    },
+    "nfs-most-wanted": {
+      "version": "1.7.0",
+      "source_url": "https://github.com/germanalvarez15/nfsmw-vita/releases/download/1.7.0/nfsmw.vpk",
+      "archive_identifier": "nfsmw-vita",
+      "filename": "nfs-most-wanted v1.7.0.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-07T16:34:13+00:00",
+      "size_bytes": 3707112,
+      "title_id": "NFSMWVITA",
+      "sha256": "03af6d239ecb4ea537d51a9733ae058b09af13d58527a5c3d140ec4346bff42d",
+      "md5": "f78db796069aa29acb3f046c0a3076ee"
     }
   },
   "superseded": {
