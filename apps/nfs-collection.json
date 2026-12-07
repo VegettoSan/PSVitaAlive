@@ -31,8 +31,8 @@
   ],
   "req": "Not specified",
   "st": "Legacy",
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/utilities.png",
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/artwork/nfs-collection/icon.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/utilities.png"
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/artwork/nfs-collection/launch-screen.jpg"
   ]
 }
