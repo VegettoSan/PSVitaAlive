@@ -16,10 +16,10 @@
   "v": "v.1.1",
   "vd": "2026-12-02",
   "sz": 10837626,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gran-turismo-3-vita/f91cac3cd74213cf1d089e158229921f177bbae43d8124fc5e8fe743bc701ced.png",
+  "ic": "https://archive.org/download/psvitaalive-gran-turismo-3-vita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gran-turismo-3-vita/669caca8f5aba4ca87619923af7996663dbeda98c4fb5ac49b4a894ad4b77504.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gran-turismo-3-vita/420c3fbadbffc8b1de10ff592b7a26c7572f6e29a27b179e6298b05d559ff7e4.png"
+    "https://archive.org/download/psvitaalive-gran-turismo-3-vita/shot_01.png",
+    "https://archive.org/download/psvitaalive-gran-turismo-3-vita/shot_02.png"
   ],
   "sn": "Orbit",
   "si": "gh:1474367297",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/Rinnegatamante/Gran-Turismo-3-Vita/releases/download/v.1.1/GranTurismo3.vpk",
+      "u": "https://archive.org/download/psvitaalive-gran-turismo-3-vita/gran-turismo-3-vita%20v.1.1.vpk",
       "rec": true
     }
   ]
