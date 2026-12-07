@@ -1,0 +1,39 @@
+{
+  "id": "engram-installer",
+  "tid": "ENGR00001",
+  "n": "Engram Installer",
+  "d": "Customize the Vita home screen, lock screen, animations, and fonts.",
+  "ld": "Engram adds home-screen effects and custom fonts throughout the system, including the on-screen keyboard. It also brings a lock-screen music player with visualizer, album artwork in the quick menu, loading animations, and a Google Fonts browser in the installer.",
+  "aids": [
+    "chazzarchibald-ops"
+  ],
+  "cid": "customization",
+  "sids": [
+    "interface",
+    "livearea",
+    "fonts"
+  ],
+  "req": "- Supported by the developer on retail firmware 3.60 and 3.65 with HENkaku Ensō.\n- Install the VPK, open Engram Installer, select Install or update Engram, and restart. Both Engram plugins are included; the installer backs up the previous taiHEN configuration.",
+  "st": "Verified",
+  "v": "2.0",
+  "vd": "2026-12-07",
+  "sz": 1489973,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/engram-installer/icon0.png",
+  "su": "https://github.com/chazzarchibald-ops/engram-vita",
+  "rp": "https://github.com/chazzarchibald-ops/engram-vita/releases/tag/2.0",
+  "ss": [
+    "https://raw.githubusercontent.com/chazzarchibald-ops/engram-vita/2.0/screenshots/music-player.png",
+    "https://raw.githubusercontent.com/chazzarchibald-ops/engram-vita/2.0/screenshots/home-screen.png",
+    "https://raw.githubusercontent.com/chazzarchibald-ops/engram-vita/2.0/screenshots/quick-menu.png",
+    "https://raw.githubusercontent.com/chazzarchibald-ops/engram-vita/2.0/screenshots/settings-music-player.png"
+  ],
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/chazzarchibald-ops/engram-vita/releases/download/2.0/engram_installer.vpk",
+      "sz": 1489973,
+      "rec": true
+    }
+  ]
+}
