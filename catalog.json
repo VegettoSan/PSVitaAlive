@@ -83,6 +83,46 @@
     ]
   },
   {
+    "id": "inotia-3-children-of-carnia",
+    "tid": "INOTIA3PV",
+    "n": "Inotia 3: Children of Carnia",
+    "d": "PS Vita port of the classic ARPG Inotia 3: Children of Carnia, originally published by Com2uS for Android, built on soloader-boilerplate.",
+    "ld": "An unofficial, native Android-to-PS Vita wrapper port of Inotia 3: Children of Carnia (originally developed by Com2uS). This port utilizes so-loader technology, FalsoJNI, and vitaGL to load the official ARMv6 shared library (libgame.so) directly in native PS Vita RAM.\n\n- PsVitaAlive -",
+    "aids": [
+      "metalsyntax"
+    ],
+    "cid": "ports",
+    "sids": [
+      "adventure",
+      "rpg",
+      "strategy"
+    ],
+    "v": "1.0.4",
+    "vd": "2026-12-07",
+    "req": "- (Recommended) Make sure that you are either on 3.60 enso or 3.65 enso firmware version. Other versions may work too, but no support are provided for them! - Install or update kubridge and FdFix by copying kubridge.skprx and fd_fix.skprx to your taiHEN plugins folder - Make sure you have libshacccg.suprx in the ur0:/data/ folder on your console. If you don't, use ShaRKBR33D to get it quickly and easily.",
+    "sz": 1641679,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/MetalSyntax/Inotia3-vita/releases/download/1.0.4/inotia3.vpk",
+        "sz": 1641679,
+        "rec": true
+      },
+      {
+        "t": "Repository",
+        "n": "Repositorio",
+        "u": "https://github.com/MetalSyntax/Inotia3-vita"
+      }
+    ],
+    "ic": "https://archive.org/download/psvitaalive-inotia-3-children-of-carnia/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-inotia-3-children-of-carnia/shot_01.png",
+      "https://archive.org/download/psvitaalive-inotia-3-children-of-carnia/shot_02.png"
+    ]
+  },
+  {
     "id": "kingdom-hearts-358-2-days",
     "tid": "KHDD00358",
     "n": "Kingdom Hearts 358/2 Days",
@@ -184,6 +224,94 @@
     ]
   },
   {
+    "id": "nfs-most-wanted",
+    "tid": "NFSMWVITA",
+    "n": "NFS Most Wanted",
+    "d": "An unofficial port of Need for Speed: Most Wanted (PS2, Black Edition, SLUS-21351) to the PS Vita.",
+    "ld": "An unofficial port of Need for Speed: Most Wanted (PS2, Black Edition, SLUS-21351) to the PS Vita.\n\n- PsVitaAlive -",
+    "aids": [
+      "germanalvarez15"
+    ],
+    "cid": "ports",
+    "sids": [
+      "racing",
+      "source-port"
+    ],
+    "v": "1.7.0",
+    "vd": "2026-12-07",
+    "req": "- No Data",
+    "sz": 3707112,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/germanalvarez15/nfsmw-vita/releases/download/1.7.0/nfsmw.vpk",
+        "sz": 3707112,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files Fix",
+        "u": "https://archive.org/download/nfsmw-vita/Game%20Files%20Fix%20for%20PSVA.zip",
+        "sz": 1610612736,
+        "xp": "ux0:data/",
+        "ips": [
+          "nfsmw"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "Gihub",
+        "u": "https://github.com/germanalvarez15/nfsmw-vita"
+      }
+    ],
+    "ic": "https://archive.org/download/nfsmw-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/nfsmw-vita/shot0.png"
+    ]
+  },
+  {
+    "id": "nfs3",
+    "tid": "NFS300001",
+    "n": "Need for Speed III: Hot Pursuit",
+    "d": "Need for Speed III: Hot Pursuit native port for PS3, PS Vita and Windows (static recompilation; bring your own game)",
+    "ld": "A native port of **Need for Speed III: Hot Pursuit** (1998) with the community **Modern Patch v1.6.1**, for **PlayStation 3**, **PS Vita** and **Windows**. The game program is translated to C by this project's own static recompiler. It runs natively with its own renderer, sound and controls. There is no emulator and no Windows compatibility layer.",
+    "aids": [
+      "buyukcaglar"
+    ],
+    "cid": "emulators",
+    "sids": [
+      "other"
+    ],
+    "req": "- The downloads contain no game data. You need your own copy of the game (a PC disc) and the free\n- PS Vita: copy the same four to ux0:data/NFS3/GAME/.\n- NEEDS: a PS Vita or PlayStation TV with HENkaku/Enso and VitaShell, about 500 MB free on ux0:.\n- COPY THE GAME FILES (once)",
+    "st": "Archive",
+    "v": "1.3",
+    "vd": "2026-12-07",
+    "sz": 5078134,
+    "ic": "https://archive.org/download/psvitaalive-nfs3/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-nfs3/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1481446650",
+    "su": "https://github.com/Buyukcaglar/NFS3",
+    "rp": "https://github.com/Buyukcaglar/NFS3/releases/tag/v1.2",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Buyukcaglar/NFS3"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Buyukcaglar/NFS3/releases/download/v1.3/NFS3-v1.3-PSVita-nodata.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "nfsse",
     "tid": "NFSSE0001",
     "n": "The Need for Speed: Special Edition",
@@ -264,6 +392,69 @@
     ]
   },
   {
+    "id": "prince-of-persia-classic",
+    "tid": "POPC00001",
+    "n": "Prince of Persia Classic",
+    "d": "PS Vita homebrew port/wrapper for Prince of Persia Classic (Android), originally published by Ubisoft for Android,built on soloader-boilerplate.",
+    "ld": "Prince of Persia Classic is a 2012 release for Android and iOS devices that recreates the levels of the legendary 1989 classic game with modernized 3D graphics\n\n- PsVitaAlive -",
+    "aids": [
+      "metalsyntax"
+    ],
+    "cid": "ports",
+    "sids": [
+      "action",
+      "adventure",
+      "arcade",
+      "platformer",
+      "puzzle",
+      "rpg",
+      "strategy"
+    ],
+    "v": "01.60",
+    "vd": "2026-12-07",
+    "req": "- (Recommended) Make sure that you are either on 3.60 enso or 3.65 enso firmware version. Other versions may work too, but no support are provided for them! - Install or update kubridge and FdFix by copying kubridge.skprx and fd_fix.skprx to your taiHEN plugins folder - Make sure you have libshacccg.suprx in the ur0:/data/ folder on your console. If you don't, use ShaRKBR33D to get it quickly and easily.",
+    "sz": 3220978,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/MetalSyntax/prince-of-persia-classic-psvita-port/releases/download/v01.60/popclassic.vpk",
+        "sz": 3220978,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Data Files ZIP - MediaFire",
+        "u": "https://www.mediafire.com/file/ovjjpaeqwidfqek/Game_Files.zip/file",
+        "sz": 81699799,
+        "xp": "ux0:data/",
+        "ips": [
+          "popclassic"
+        ]
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Data Files ZIP",
+        "u": "https://archive.org/download/ppc-psvita/Game%20Files.zip",
+        "sz": 81699799,
+        "xp": "ux0:data/",
+        "ips": [
+          "popclassic"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "Repositorio",
+        "u": "https://github.com/MetalSyntax/prince-of-persia-classic-psvita-port"
+      }
+    ],
+    "ic": "https://archive.org/download/ppc-psvita/icon0.png",
+    "ss": [
+      "https://archive.org/download/ppc-psvita/pic0.png"
+    ]
+  },
+  {
     "id": "ps-vita-recovery-menu-project",
     "tid": "RECM00001",
     "n": "PS Vita Recovery",
@@ -304,6 +495,169 @@
         "u": "https://archive.org/download/psvitaalive-ps-vita-recovery-menu-project/ps-vita-recovery-menu-project%20v1.2.5.vpk",
         "rec": true
       }
+    ]
+  },
+  {
+    "id": "rayman-fiesta-run-vita",
+    "tid": "PSVRFR001",
+    "n": "Rayman Fiesta Run",
+    "d": "iOS to PS Vita port of Ubisoft Rayman Fiesta Run",
+    "ld": "An unofficial, native **iOS-to-PS Vita wrapper port** of *Rayman Fiesta Run* (originally developed by **Ubisoft Montpellier** and **Pastagames**).",
+    "aids": [
+      "metalsyntax"
+    ],
+    "cid": "ports",
+    "sids": [
+      "platformer"
+    ],
+    "req": "- Enso 3.60/3.65, kubridge in ur0:tai/config.txt (KERNEL section), and libshacccg.suprx in ur0:data/.\n- Game files: a decrypted Rayman Fiesta Run 1.2.3 iOS .ipa (cryptid 0). Clone the repo, extract Payload/<App>.app/ (the folder with the rfr_dev executable), link it as game_app and run:\n- This stages ux0_data/raymanfiesta/ (game_app/, rebase.bin, binds.bin, nibs/, controls.txt) and converts the music to .ogg (needs ffmpeg). The game data is about 1.1 GB.\n- Copy ux0_data/raymanfiesta/ to ux0:raymanfiesta/ on the Vita (not ux0:data/: the game's folder tree is too deep for it). Documents/ and logs/ are created automatically.\n- libshacccg.suprx in ur0:data/ (extract it with ShaRKBR33D).\n- Copy ux0_data/raymanfiesta/ to ux0:raymanfiesta/ on the Vita. Do not use ux0:data/: the game's casa_gamedata tree is 9 folders deep under ux0:data/raymanfiesta/game_app/, and ux0: supports at most 8 nested folders. Documents/ and logs/ are created automatically.\n- This software does NOT contain original game code, binaries, copyrighted graphics, or game assets. The authors do not promote or condone piracy in any way. To play, you must provide your own legally obtained, decrypted copy of the iOS .ipa.\n- Game files are never distributed. You always need your own legally obtained copy of the game.",
+    "st": "Archive",
+    "v": "0.3",
+    "vd": "2026-12-07",
+    "sz": 3198405,
+    "ic": "https://archive.org/download/psvitaalive-rayman-fiesta-run-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-rayman-fiesta-run-vita/shot_01.png",
+      "https://archive.org/download/psvitaalive-rayman-fiesta-run-vita/shot_02.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1454637046",
+    "su": "https://github.com/MetalSyntax/Rayman-Fiesta-Run-vita",
+    "rp": "https://github.com/MetalSyntax/Rayman-Fiesta-Run-vita/releases/tag/v0.1",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/MetalSyntax/Rayman-Fiesta-Run-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/MetalSyntax/Rayman-Fiesta-Run-vita/releases/download/v0.3/raymanfiesta.vpk",
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/psvitaalive-rayman-fiesta-run-vita/29%20-%20Rayman-Fiesta-Run%201.2.3%20-%20Game%20Files%20for%20PSVA.zip",
+        "sz": 134541294,
+        "xp": "ux0:"
+      }
+    ]
+  },
+  {
+    "id": "zenonia-2",
+    "tid": "PSVZ00002",
+    "n": "Zenonia 2",
+    "d": "PS Vita port/loader of the Android release of Zenonia 2, originally published by Gamevil for Android, built on soloader-boilerplate.",
+    "ld": "ZENONIA® 2: The Lost Memories has been highly enhanced in every aspect compared to the original. Full character and control customization, four characters following individual epic storylines, three different modes, asynchronous online PvP feature and an extended world of ZENONIA guarantee greater enjoyment!\n\n- PsVitaAlive -",
+    "aids": [
+      "metalsyntax"
+    ],
+    "cid": "ports",
+    "sids": [
+      "adventure",
+      "arcade",
+      "puzzle",
+      "rpg",
+      "strategy"
+    ],
+    "v": "1.50",
+    "vd": "2026-12-07",
+    "req": "- (Recommended) Make sure that you are either on 3.60 enso or 3.65 enso firmware version. Other versions may work too, but no support are provided for them! - Install or update kubridge and FdFix by copying kubridge.skprx and fd_fix.skprx to your taiHEN plugins folder - Make sure you have libshacccg.suprx in the ur0:/data/ folder on your console. If you don't, use ShaRKBR33D to get it quickly and easily.",
+    "sz": 2177146,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/MetalSyntax/Zenonia2-psvita-port/releases/download/v1.50/zenonia_2.vpk",
+        "rec": true
+      },
+      {
+        "t": "Official Website",
+        "n": "Release Page",
+        "u": "https://github.com/MetalSyntax/Zenonia2-psvita-port/releases"
+      },
+      {
+        "t": "Repository",
+        "n": "Repositorio",
+        "u": "https://github.com/MetalSyntax/Zenonia2-psvita-port"
+      }
+    ],
+    "ic": "https://archive.org/download/psvitaalive-zenonia-2/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-zenonia-2/shot_01.png"
+    ]
+  },
+  {
+    "id": "zenonia-3",
+    "tid": "PSVZ00003",
+    "n": "Zenonia 3",
+    "d": "PS Vita wrapper/port of Zenonia 3, originally published by Gamevil for Android, built on soloader-boilerplate.",
+    "ld": "This repository contains a loader of the Android release of Zenonia 3, based on the Android SO Loader by TheFloW. The loader provides a tailored, minimalistic Android-like environment to run the official ARMv6 game executable on the PS Vita.\n\n- PsVitaAlive -",
+    "aids": [
+      "metalsyntax"
+    ],
+    "cid": "ports",
+    "sids": [
+      "adventure",
+      "arcade"
+    ],
+    "v": "01.50",
+    "vd": "2026-12-07",
+    "req": "- (Recommended) Make sure that you are either on 3.60 enso or 3.65 enso firmware version. Other versions may work too, but no support are provided for them! - Install or update kubridge and FdFix by copying kubridge.skprx and fd_fix.skprx to your taiHEN plugins folder - Make sure you have libshacccg.suprx in the ur0:/data/ folder on your console. If you don't, use ShaRKBR33D to get it quickly and easily.",
+    "sz": 3014615,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/MetalSyntax/zenonia3-psvita-port/releases/download/v01.50/zenonia_3.vpk",
+        "rec": true
+      },
+      {
+        "t": "Download",
+        "n": "VPK - MediaFire",
+        "u": "https://www.mediafire.com/file/rto093fw6cr0dd8/ZEN3.vpk/file",
+        "rec": false
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Data Files ZIP - MediaFire",
+        "u": "https://www.mediafire.com/file/3uxmygtsbymkhqc/Game_Files.zip/file",
+        "rec": false,
+        "sz": 12200000,
+        "xp": "ux0:data/",
+        "ips": [
+          "zenonia3"
+        ]
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Data Files ZIP",
+        "u": "https://archive.org/download/zenonia-3-psvita/Game%20Files.zip",
+        "rec": false,
+        "sz": 12200000,
+        "xp": "ux0:data/",
+        "ips": [
+          "zenonia3"
+        ]
+      },
+      {
+        "t": "Official Website",
+        "n": "Release Page",
+        "u": "https://github.com/MetalSyntax/zenonia3-psvita-port/releases"
+      },
+      {
+        "t": "Repository",
+        "n": "Repositorio",
+        "u": "https://github.com/MetalSyntax/zenonia3-psvita-port"
+      }
+    ],
+    "ic": "https://archive.org/download/zenonia-3-psvita/icon0.png",
+    "ss": [
+      "https://archive.org/download/zenonia-3-psvita/pic0.png"
     ]
   },
   {
@@ -710,46 +1064,6 @@
     "sn": "Manual",
     "su": "https://github.com/elpepi21/NVForever",
     "rp": "https://github.com/elpepi21/NVForever/releases/tag/v0.4.0"
-  },
-  {
-    "id": "nfs3",
-    "tid": "NFS300001",
-    "n": "Need for Speed III: Hot Pursuit",
-    "d": "Need for Speed III: Hot Pursuit native port for PS3, PS Vita and Windows (static recompilation; bring your own game)",
-    "ld": "A native port of **Need for Speed III: Hot Pursuit** (1998) with the community **Modern Patch v1.6.1**, for **PlayStation 3**, **PS Vita** and **Windows**. The game program is translated to C by this project's own static recompiler. It runs natively with its own renderer, sound and controls. There is no emulator and no Windows compatibility layer.",
-    "aids": [
-      "buyukcaglar"
-    ],
-    "cid": "emulators",
-    "sids": [
-      "other"
-    ],
-    "req": "- The downloads contain no game data. You need your own copy of the game (a PC disc) and the free\n- PS Vita: copy the same four to ux0:data/NFS3/GAME/.\n- NEEDS: a PS Vita or PlayStation TV with HENkaku/Enso and VitaShell, about 500 MB free on ux0:.\n- COPY THE GAME FILES (once)",
-    "st": "Archive",
-    "v": "1.2",
-    "vd": "2026-12-06",
-    "sz": 5076340,
-    "ic": "https://archive.org/download/psvitaalive-nfs3/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-nfs3/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1481446650",
-    "su": "https://github.com/Buyukcaglar/NFS3",
-    "rp": "https://github.com/Buyukcaglar/NFS3/releases/tag/v1.2",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/Buyukcaglar/NFS3"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-nfs3/nfs3%20v1.2.vpk",
-        "rec": true
-      }
-    ]
   },
   {
     "id": "nfsu2-pacmanics",
@@ -3852,54 +4166,6 @@
         "u": "https://archive.org/download/psvitaalive-linuxonvita/linuxonvita%20v1.7.0.vpk",
         "rec": true
       }
-    ]
-  },
-  {
-    "id": "nfs-most-wanted",
-    "tid": "NFSMWVITA",
-    "n": "NFS Most Wanted",
-    "d": "An unofficial port of Need for Speed: Most Wanted (PS2, Black Edition, SLUS-21351) to the PS Vita.",
-    "ld": "An unofficial port of Need for Speed: Most Wanted (PS2, Black Edition, SLUS-21351) to the PS Vita.\n\n- PsVitaAlive -",
-    "aids": [
-      "germanalvarez15"
-    ],
-    "cid": "ports",
-    "sids": [
-      "racing",
-      "source-port"
-    ],
-    "v": "1.6.3",
-    "vd": "2026-11-30",
-    "req": "- No Data",
-    "sz": 3283880,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/nfsmw-vita/nfs-most-wanted%20v1.6.3.vpk",
-        "sz": 3283880,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files Fix",
-        "u": "https://archive.org/download/nfsmw-vita/Game%20Files%20Fix%20for%20PSVA.zip",
-        "sz": 1610612736,
-        "xp": "ux0:data/",
-        "ips": [
-          "nfsmw"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "Gihub",
-        "u": "https://github.com/germanalvarez15/nfsmw-vita"
-      }
-    ],
-    "ic": "https://archive.org/download/nfsmw-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/nfsmw-vita/shot0.png"
     ]
   },
   {
@@ -10896,54 +11162,6 @@
     ]
   },
   {
-    "id": "rayman-fiesta-run-vita",
-    "tid": "PSVRFR001",
-    "n": "Rayman Fiesta Run",
-    "d": "iOS to PS Vita port of Ubisoft Rayman Fiesta Run",
-    "ld": "An unofficial, native **iOS-to-PS Vita wrapper port** of *Rayman Fiesta Run* (originally developed by **Ubisoft Montpellier** and **Pastagames**).",
-    "aids": [
-      "metalsyntax"
-    ],
-    "cid": "ports",
-    "sids": [
-      "platformer"
-    ],
-    "req": "- Enso 3.60/3.65, kubridge in ur0:tai/config.txt (KERNEL section), and libshacccg.suprx in ur0:data/.\n- Game files: a decrypted Rayman Fiesta Run 1.2.3 iOS .ipa (cryptid 0). Clone the repo, extract Payload/<App>.app/ (the folder with the rfr_dev executable), link it as game_app and run:\n- This stages ux0_data/raymanfiesta/ (game_app/, rebase.bin, binds.bin, nibs/, controls.txt) and converts the music to .ogg (needs ffmpeg). The game data is about 1.1 GB.\n- Copy ux0_data/raymanfiesta/ to ux0:raymanfiesta/ on the Vita (not ux0:data/: the game's folder tree is too deep for it). Documents/ and logs/ are created automatically.\n- libshacccg.suprx in ur0:data/ (extract it with ShaRKBR33D).\n- Copy ux0_data/raymanfiesta/ to ux0:raymanfiesta/ on the Vita. Do not use ux0:data/: the game's casa_gamedata tree is 9 folders deep under ux0:data/raymanfiesta/game_app/, and ux0: supports at most 8 nested folders. Documents/ and logs/ are created automatically.\n- This software does NOT contain original game code, binaries, copyrighted graphics, or game assets. The authors do not promote or condone piracy in any way. To play, you must provide your own legally obtained, decrypted copy of the iOS .ipa.\n- Game files are never distributed. You always need your own legally obtained copy of the game.",
-    "st": "Archive",
-    "v": "0.1",
-    "vd": "2026-11-12",
-    "sz": 2009077,
-    "ic": "https://archive.org/download/psvitaalive-rayman-fiesta-run-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-rayman-fiesta-run-vita/shot_01.png",
-      "https://archive.org/download/psvitaalive-rayman-fiesta-run-vita/shot_02.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1454637046",
-    "su": "https://github.com/MetalSyntax/Rayman-Fiesta-Run-vita",
-    "rp": "https://github.com/MetalSyntax/Rayman-Fiesta-Run-vita/releases/tag/v0.1",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/MetalSyntax/Rayman-Fiesta-Run-vita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-rayman-fiesta-run-vita/rayman-fiesta-run-vita%20v0.1.vpk",
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/psvitaalive-rayman-fiesta-run-vita/29%20-%20Rayman-Fiesta-Run%201.2.3%20-%20Game%20Files%20for%20PSVA.zip",
-        "sz": 134541294,
-        "xp": "ux0:"
-      }
-    ]
-  },
-  {
     "id": "teenage-mutant-ninja-turtles-2003",
     "tid": "TMNT02003",
     "n": "Teenage Mutant Ninja Turtles (2003)",
@@ -12070,51 +12288,6 @@
     ]
   },
   {
-    "id": "zenonia-2",
-    "tid": "PSVZ00002",
-    "n": "Zenonia 2",
-    "d": "PS Vita port/loader of the Android release of Zenonia 2, originally published by Gamevil for Android, built on soloader-boilerplate.",
-    "ld": "ZENONIA® 2: The Lost Memories has been highly enhanced in every aspect compared to the original. Full character and control customization, four characters following individual epic storylines, three different modes, asynchronous online PvP feature and an extended world of ZENONIA guarantee greater enjoyment!\n\n- PsVitaAlive -",
-    "aids": [
-      "metalsyntax"
-    ],
-    "cid": "ports",
-    "sids": [
-      "adventure",
-      "arcade",
-      "puzzle",
-      "rpg",
-      "strategy"
-    ],
-    "v": "1.40",
-    "vd": "2026-11-10",
-    "req": "- (Recommended) Make sure that you are either on 3.60 enso or 3.65 enso firmware version. Other versions may work too, but no support are provided for them! - Install or update kubridge and FdFix by copying kubridge.skprx and fd_fix.skprx to your taiHEN plugins folder - Make sure you have libshacccg.suprx in the ur0:/data/ folder on your console. If you don't, use ShaRKBR33D to get it quickly and easily.",
-    "sz": 973727,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-zenonia-2/zenonia-2%20v1.40.vpk",
-        "rec": true
-      },
-      {
-        "t": "Official Website",
-        "n": "Release Page",
-        "u": "https://github.com/MetalSyntax/Zenonia2-psvita-port/releases"
-      },
-      {
-        "t": "Repository",
-        "n": "Repositorio",
-        "u": "https://github.com/MetalSyntax/Zenonia2-psvita-port"
-      }
-    ],
-    "ic": "https://archive.org/download/psvitaalive-zenonia-2/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-zenonia-2/shot_01.png"
-    ]
-  },
-  {
     "id": "save-sync",
     "tid": "SAVSYNC01",
     "n": "Save Sync",
@@ -12986,46 +13159,6 @@
     ]
   },
   {
-    "id": "inotia-3-children-of-carnia",
-    "tid": "INOTIA3PV",
-    "n": "Inotia 3: Children of Carnia",
-    "d": "PS Vita port of the classic ARPG Inotia 3: Children of Carnia, originally published by Com2uS for Android, built on soloader-boilerplate.",
-    "ld": "An unofficial, native Android-to-PS Vita wrapper port of Inotia 3: Children of Carnia (originally developed by Com2uS). This port utilizes so-loader technology, FalsoJNI, and vitaGL to load the official ARMv6 shared library (libgame.so) directly in native PS Vita RAM.\n\n- PsVitaAlive -",
-    "aids": [
-      "metalsyntax"
-    ],
-    "cid": "ports",
-    "sids": [
-      "adventure",
-      "rpg",
-      "strategy"
-    ],
-    "v": "1.0.3",
-    "vd": "2026-11-06",
-    "req": "- (Recommended) Make sure that you are either on 3.60 enso or 3.65 enso firmware version. Other versions may work too, but no support are provided for them! - Install or update kubridge and FdFix by copying kubridge.skprx and fd_fix.skprx to your taiHEN plugins folder - Make sure you have libshacccg.suprx in the ur0:/data/ folder on your console. If you don't, use ShaRKBR33D to get it quickly and easily.",
-    "sz": 1141562,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-inotia-3-children-of-carnia/inotia-3-children-of-carnia%20v1.0.3.vpk",
-        "sz": 1141562,
-        "rec": true
-      },
-      {
-        "t": "Repository",
-        "n": "Repositorio",
-        "u": "https://github.com/MetalSyntax/Inotia3-vita"
-      }
-    ],
-    "ic": "https://archive.org/download/psvitaalive-inotia-3-children-of-carnia/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-inotia-3-children-of-carnia/shot_01.png",
-      "https://archive.org/download/psvitaalive-inotia-3-children-of-carnia/shot_02.png"
-    ]
-  },
-  {
     "id": "rayman-jungle-run-vita",
     "tid": "PSVRJR001",
     "n": "Rayman Jungle Run",
@@ -13064,76 +13197,6 @@
         "u": "https://archive.org/download/psvitaalive-rayman-jungle-run-vita/rayman-jungle-run-vita%20v1.2.0.vpk",
         "rec": true
       }
-    ]
-  },
-  {
-    "id": "zenonia-3",
-    "tid": "PSVZ00003",
-    "n": "Zenonia 3",
-    "d": "PS Vita wrapper/port of Zenonia 3, originally published by Gamevil for Android, built on soloader-boilerplate.",
-    "ld": "This repository contains a loader of the Android release of Zenonia 3, based on the Android SO Loader by TheFloW. The loader provides a tailored, minimalistic Android-like environment to run the official ARMv6 game executable on the PS Vita.\n\n- PsVitaAlive -",
-    "aids": [
-      "metalsyntax"
-    ],
-    "cid": "ports",
-    "sids": [
-      "adventure",
-      "arcade"
-    ],
-    "v": "01.40",
-    "vd": "2026-11-06",
-    "req": "- (Recommended) Make sure that you are either on 3.60 enso or 3.65 enso firmware version. Other versions may work too, but no support are provided for them! - Install or update kubridge and FdFix by copying kubridge.skprx and fd_fix.skprx to your taiHEN plugins folder - Make sure you have libshacccg.suprx in the ur0:/data/ folder on your console. If you don't, use ShaRKBR33D to get it quickly and easily.",
-    "sz": 1812693,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/zenonia-3-psvita/zenonia-3%20v01.40.vpk",
-        "rec": true
-      },
-      {
-        "t": "Download",
-        "n": "VPK - MediaFire",
-        "u": "https://www.mediafire.com/file/rto093fw6cr0dd8/ZEN3.vpk/file",
-        "rec": false
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Data Files ZIP - MediaFire",
-        "u": "https://www.mediafire.com/file/3uxmygtsbymkhqc/Game_Files.zip/file",
-        "rec": false,
-        "sz": 12200000,
-        "xp": "ux0:data/",
-        "ips": [
-          "zenonia3"
-        ]
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Data Files ZIP",
-        "u": "https://archive.org/download/zenonia-3-psvita/Game%20Files.zip",
-        "rec": false,
-        "sz": 12200000,
-        "xp": "ux0:data/",
-        "ips": [
-          "zenonia3"
-        ]
-      },
-      {
-        "t": "Official Website",
-        "n": "Release Page",
-        "u": "https://github.com/MetalSyntax/zenonia3-psvita-port/releases"
-      },
-      {
-        "t": "Repository",
-        "n": "Repositorio",
-        "u": "https://github.com/MetalSyntax/zenonia3-psvita-port"
-      }
-    ],
-    "ic": "https://archive.org/download/zenonia-3-psvita/icon0.png",
-    "ss": [
-      "https://archive.org/download/zenonia-3-psvita/pic0.png"
     ]
   },
   {
@@ -13752,69 +13815,6 @@
         "u": "https://archive.org/download/psvitaalive-j2vita/j2vita%20v0.9.2.vpk",
         "rec": true
       }
-    ]
-  },
-  {
-    "id": "prince-of-persia-classic",
-    "tid": "POPC00001",
-    "n": "Prince of Persia Classic",
-    "d": "PS Vita homebrew port/wrapper for Prince of Persia Classic (Android), originally published by Ubisoft for Android,built on soloader-boilerplate.",
-    "ld": "Prince of Persia Classic is a 2012 release for Android and iOS devices that recreates the levels of the legendary 1989 classic game with modernized 3D graphics\n\n- PsVitaAlive -",
-    "aids": [
-      "metalsyntax"
-    ],
-    "cid": "ports",
-    "sids": [
-      "action",
-      "adventure",
-      "arcade",
-      "platformer",
-      "puzzle",
-      "rpg",
-      "strategy"
-    ],
-    "v": "01.55",
-    "vd": "2026-11-04",
-    "req": "- (Recommended) Make sure that you are either on 3.60 enso or 3.65 enso firmware version. Other versions may work too, but no support are provided for them! - Install or update kubridge and FdFix by copying kubridge.skprx and fd_fix.skprx to your taiHEN plugins folder - Make sure you have libshacccg.suprx in the ur0:/data/ folder on your console. If you don't, use ShaRKBR33D to get it quickly and easily.",
-    "sz": 3323986,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/ppc-psvita/popclassic-v01.55.vpk",
-        "sz": 3323986,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Data Files ZIP - MediaFire",
-        "u": "https://www.mediafire.com/file/ovjjpaeqwidfqek/Game_Files.zip/file",
-        "sz": 81699799,
-        "xp": "ux0:data/",
-        "ips": [
-          "popclassic"
-        ]
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Data Files ZIP",
-        "u": "https://archive.org/download/ppc-psvita/Game%20Files.zip",
-        "sz": 81699799,
-        "xp": "ux0:data/",
-        "ips": [
-          "popclassic"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "Repositorio",
-        "u": "https://github.com/MetalSyntax/prince-of-persia-classic-psvita-port"
-      }
-    ],
-    "ic": "https://archive.org/download/ppc-psvita/icon0.png",
-    "ss": [
-      "https://archive.org/download/ppc-psvita/pic0.png"
     ]
   },
   {
