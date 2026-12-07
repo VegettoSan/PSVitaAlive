@@ -171,6 +171,9 @@
     "ALSA50001": {
       "version": "v.1.2"
     },
+    "AMBX00001": {
+      "version": "1.0"
+    },
     "AMNE00001": {
       "version": "01.50"
     },
@@ -371,6 +374,9 @@
     },
     "BBFF12345": {
       "version": "v.0.92"
+    },
+    "BBKE00001": {
+      "version": "0.81"
     },
     "BBPS00001": {
       "version": "01.09"
@@ -1512,6 +1518,9 @@
     "GTAVCECTY": {
       "version": "1.1"
     },
+    "GTURISMO3": {
+      "version": "v.1.1"
+    },
     "GUARDENER": {
       "version": "v.1.2"
     },
@@ -2603,6 +2612,9 @@
     },
     "PIXC02137": {
       "version": "v.1.0"
+    },
+    "PJAV00001": {
+      "version": "0.86"
     },
     "PKEV00001": {
       "version": "1.01"
