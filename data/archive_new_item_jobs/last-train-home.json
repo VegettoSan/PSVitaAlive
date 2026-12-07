@@ -53,7 +53,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/last-train-home/25123c15cce16b5a19154a50221c7f37000d2234547a858c8c803f4dc526dd01.jpg": "shot_05.jpg"
   },
   "attempted": [
-    "last-train-home v1.0.vpk"
+    "last-train-home v1.0.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-07T18:05:42+00:00",
