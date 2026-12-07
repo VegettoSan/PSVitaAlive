@@ -53,7 +53,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/the-dark-queen-of-mortholme-psvita/05156a2f20866614f16c852ec73ea9bbcfdae71a4166df5a0c92cb563dd5c566.jpg": "shot_05.jpg"
   },
   "attempted": [
-    "the-dark-queen-of-mortholme-psvita v1.0.vpk"
+    "the-dark-queen-of-mortholme-psvita v1.0.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-07T17:58:39+00:00",
