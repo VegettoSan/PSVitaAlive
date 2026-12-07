@@ -412,7 +412,8 @@ void CommunityPreview::tick(const std::string& id,bool allowed,bool loadPublicSt
  if(id!=wanted_){commentReadRetry_.reset();betaRatingRefresh_=false;betaDetailStatsAttempted_=false;resetBetaLink();stageReady_=false;wanted_=id;visible_={};status_.clear();attempted_=false;due_=now+650000;if(cancelCommunityReadOnSelection(trial,restoring,catalogRanking_,allowCatalogRanking))cancel_.store(true);}
  const bool passiveComment=allowPassiveComments&&fetchingComments_&&!stage_&&!sending_&&betaJob_==BetaJob::none;
  if(catalogRanking_?!allowCatalogRanking:((trial||restoring)?!allowTrial:!allowed&&!passiveComment))cancel_.store(true);
- if(betaLinked()&&now>=betaSessionUntil_&&thread_<0){
+ // The production device session is revoked by Accounts, not by a local timer.
+ if(!candidate&&betaLinked()&&now>=betaSessionUntil_&&thread_<0){
   diagnostics::log("[Community Account] session cleared: device expiry");
   removeBetaSession();betaSessionPersisted_=false;betaActivity_={};
   ++betaSessionRevision_;replyNotices_={};replySeenToSend_={};replySeenSending_={};replyHistory_.clear();replyNoticeOptInIssued_=betaActivityDirty_=false;accountStatsCache_.clear();commentCache_.clearAccount();beta_profile::clear(betaSession_);betaStats_={};betaDownloadConfirmed_.reset();betaRatingRefresh_=false;betaDetailStatsAttempted_=false;betaMessage_="COMM_BETA_SIGNED_OUT";
@@ -977,7 +978,8 @@ void CommunityPreview::finishBeta(uint64_t now,bool good){
    }else betaMessage_="COMM_BETA_ERROR";
   }else if(betaJob_==BetaJob::exchange){
    if(!betaSessionReceived_.empty()){
-    ++betaSessionRevision_;replyNotices_={};replySeenToSend_={};replySeenSending_={};replyHistory_.clear();replyNoticeOptInIssued_=betaActivityDirty_=false;accountStatsCache_.clear();commentCache_.clearAccount();betaSession_.swap(betaSessionReceived_);betaSessionUntil_=now+uint64_t(betaSecondsReceived_)*1000000ULL;
+    ++betaSessionRevision_;replyNotices_={};replySeenToSend_={};replySeenSending_={};replyHistory_.clear();replyNoticeOptInIssued_=betaActivityDirty_=false;accountStatsCache_.clear();commentCache_.clearAccount();betaSession_.swap(betaSessionReceived_);
+    if(!candidate)betaSessionUntil_=now+uint64_t(betaSecondsReceived_)*1000000ULL;
     betaRestoreRead_=true;betaSessionPersisted_=saveBetaSession(betaSession_);
     resetBetaLink();betaMessage_="COMM_BETA_LINKED";betaPosted_=true;
    }else if(http_==409){resetBetaLink();betaMessage_="COMM_BETA_EXPIRED";}
@@ -1018,7 +1020,7 @@ void CommunityPreview::finishBeta(uint64_t now,bool good){
      }
     }
     if(betaRestoring_){
-     betaSessionUntil_=now+86400000000ULL; // Server expiry/revocation remains authoritative.
+     if(!candidate)betaSessionUntil_=now+86400000000ULL; // Beta retains its TTL.
      betaRestoring_=false;betaMessage_="COMM_BETA_LINKED";
     }else if(betaMessage_=="COMM_ACCOUNT_ACTIVITY_ERROR")betaMessage_="COMM_BETA_LINKED";
    }else{

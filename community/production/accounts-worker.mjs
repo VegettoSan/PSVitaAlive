@@ -144,7 +144,7 @@ export function buildAccounts({passkeyLibrary,validateSticker=buildStickerValida
      "Content-Security-Policy":"default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'"
     }});
    }
-   if(suffix==="health"&&method==="GET")return json({service:"PSVitaAlive Accounts",protocol:1});
+   if(suffix==="health"&&method==="GET")return json({service:"PSVitaAlive Accounts",protocol:1,vita_session_policy:"persistent"});
    if(suffix==="catalog-rankings"&&method==="GET"){
     const origin=request.headers.get("Origin");
     if(origin&&origin!==ORIGIN&&origin!==STORE)return notFound();
@@ -206,7 +206,7 @@ export function buildAccounts({passkeyLibrary,validateSticker=buildStickerValida
    }
    if(suffix.startsWith("passkeys/"))return await passkeys(request,env,db,ORIGIN);
    if(suffix==="device/start"&&method==="POST")return await deviceStart(request,db,SITE);
-   if(suffix==="device/exchange"&&method==="POST")return await deviceExchange(request,db,"passkey");
+   if(suffix==="device/exchange"&&method==="POST")return await deviceExchange(request,db,"passkey",{persistent:true});
    // Only same-origin web and authenticated native clients can receive my_rating.
    if(routes&&method==="GET"){
     const remote=request.headers.has("Origin")&&request.headers.get("Origin")!==ORIGIN;

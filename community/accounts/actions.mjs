@@ -4,6 +4,9 @@ const MATCH_TOKEN=/^[a-f0-9]{64}$/;
 const MATCH_CODE=/^[A-Z2-7]{10}$/;
 const MATCH_UUID=/^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/;
 const VITA_TTL=24*60*60;
+// SQLite requires a non-null expiry. This sentinel keeps the existing auth
+// predicates and lets earlier Workers validate a production device on rollback.
+const PERSISTENT_VITA_EXPIRY=253402300799;
 const headers={"Cache-Control":"no-store","X-Content-Type-Options":"nosniff",
  "Referrer-Policy":"no-referrer","Content-Security-Policy":"default-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'"};
 const json=(value,status=200,extra={})=>Response.json(value,{status,headers:{...headers,...extra}});
@@ -127,7 +130,7 @@ async function approve(request,db,user){
  user.user_id,await digest(user_code),...sessionArgs(user));
  return rows.length===1?json({linked:true}):conflict();
 }
-async function deviceExchange(request,db,provider){
+async function deviceExchange(request,db,provider,{persistent=false}={}){
  if(request.headers.has("Origin")||request.headers.has("Cookie"))return notFound();
  if(!await budget(db,"device-exchange",90))return limitResponse();
  const {device_code}=await input(request,["device_code"]);
@@ -142,9 +145,10 @@ async function deviceExchange(request,db,provider){
    AND expires_at>unixepoch() AND EXISTS(SELECT 1 FROM users u JOIN beta_invites i ON i.subject=u.provider_subject
     WHERE u.id=approved_by AND u.status='active' AND u.provider=? AND i.enabled=1) RETURNING device_hash`,hash,dh,provider),
   sql(db,`INSERT INTO sessions(token_hash,user_id,expires_at)
-   SELECT ?,approved_by,unixepoch()+? FROM beta_device_challenges WHERE device_hash=? AND issued_hash=?`,hash,VITA_TTL,dh,hash),
+   SELECT ?,approved_by,CASE WHEN ? THEN ? ELSE unixepoch()+? END FROM beta_device_challenges WHERE device_hash=? AND issued_hash=?`,hash,persistent?1:0,PERSISTENT_VITA_EXPIRY,VITA_TTL,dh,hash),
   sql(db,"INSERT INTO beta_session_context(token_hash,kind,public_id) SELECT token_hash,'vita',? FROM sessions WHERE token_hash=?",publicID,hash)
  ]);
+ // Preserve the original three-field response for the already published Vita parser.
  return r[0].results.length===1?json({session_token:token,expires_in:VITA_TTL,device_id:publicID},201):conflict();
 }
 

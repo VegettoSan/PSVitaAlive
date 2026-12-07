@@ -38,3 +38,16 @@ The normal deployment does not seed these rows by default. Use the opt-in Accoun
 ### Automatic registration after catalog publication (2026-12-05)
 
 `sync-production-accounts-catalog.yml` uses the published Homebrew, PS Vita, PSP and PS1 catalogs on trusted `main`, after `psvitaalive_catalog_ready`, on catalog changes pushed directly to main, or at the hourly fallback check. This is independent of the older development-D1 workflow. The dedicated production D1 credential is preferred. Only after verifying the exact database and production marker, checking the delta, and obtaining a recovery bookmark does it insert missing active identities and zero-initialized stats. An unchanged snapshot writes nothing. Historical or inactive apps, conflicting IDs, existing statistics, comments and ratings are never changed. A delta above 300 is blocked for review. The workflow does not redeploy the Worker, alter flags, or change the client.
+
+### Vita device session policy
+
+Production Vita links stay valid until revocation or sign-out. Web and beta
+sessions keep their existing expiration. The exchange response retains
+`expires_in: 86400` for compatibility with the published Vita parser; the updated
+production client does not use a local expiry timer. Older VPKs still have
+their local timer and must update for the complete fix.
+
+The persistence migration only extends currently valid production Vita
+credentials; already expired or revoked credentials stay invalid. Affected
+users whose session already ended must link again once. Users can still
+sign out on Vita or revoke a linked device from the Accounts website.

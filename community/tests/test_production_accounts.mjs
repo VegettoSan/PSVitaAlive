@@ -748,3 +748,47 @@ test("shared reply markers survive relink and are bounded, owned and monotonic",
   assert.equal(t.sqlite.prepare("SELECT count(*) AS n FROM accounts_reply_notice_seen").get().n,1);
  }finally{t.sqlite.close();}
 });
+
+test("production Vita sessions remain valid after the old daily TTL and are still revocable",async()=>{
+ const t=fixture();
+ try{
+  const cookie=await t.register(),device=await t.link(cookie);
+  assert.deepEqual(Object.keys(device).sort(),["device_id","expires_in","session_token"]);
+  assert.equal(device.expires_in,86400); // Legacy Vita clients require this wire format.
+  const auth={Authorization:"Bearer "+device.session_token};
+  t.sqlite.exec("UPDATE sessions SET created_at=unixepoch()-172800 WHERE token_hash IN (SELECT token_hash FROM beta_session_context WHERE kind='vita')");
+  const {expires_at}=t.sqlite.prepare("SELECT expires_at FROM sessions JOIN beta_session_context USING(token_hash) WHERE kind='vita'").get();
+  assert.equal(expires_at,253402300799);
+  assert.equal((await t.call("me","GET",undefined,auth)).status,200);
+  assert.equal((await t.call("me/activity","GET",undefined,auth)).status,200);
+  assert.equal((await t.browser("devices/"+device.device_id,"DELETE",undefined,cookie)).status,200);
+  assert.equal((await t.call("me","GET",undefined,auth)).status,401);
+
+  const again=await t.link(cookie);
+  const authAgain={Authorization:"Bearer "+again.session_token};
+  assert.equal((await t.call("auth/logout","POST",undefined,authAgain)).status,200);
+  assert.equal((await t.call("me","GET",undefined,authAgain)).status,401);
+  assert.equal((await t.browser("devices","GET",undefined,cookie)).status,200);
+ }finally{t.sqlite.close();}
+});
+
+test("persistence migration keeps live Vita sessions only and never revives expired accounts",async()=>{
+ const t=fixture();
+ try{
+  const cookie=await t.register();
+  const live=await t.link(cookie),expired=await t.link(cookie),revoked=await t.link(cookie);
+  const expires=(d,n)=>t.sqlite.prepare("UPDATE sessions SET created_at=unixepoch()-1000,expires_at=unixepoch()+? WHERE token_hash=(SELECT token_hash FROM beta_session_context WHERE public_id=?)").run(n,d.device_id);
+  expires(live,600);expires(expired,-600);expires(revoked,600);
+  const revoke=await t.browser("devices/"+revoked.device_id,"DELETE",undefined,cookie);
+  assert.equal(revoke.status,200);
+  const get=d=>t.sqlite.prepare("SELECT expires_at,revoked_at FROM sessions JOIN beta_session_context USING(token_hash) WHERE public_id=?").get(d.device_id);
+  const web=()=>t.sqlite.prepare("SELECT expires_at,revoked_at FROM sessions JOIN beta_session_context USING(token_hash) WHERE kind='web'").all();
+  const before={expired:get(expired),revoked:get(revoked),web:web()};
+  const sql=file("../production/accounts-persistent-vita-sessions.sql");
+  t.sqlite.exec(sql);t.sqlite.exec(sql);
+  assert.equal(get(live).expires_at,253402300799);
+  assert.deepEqual(get(expired),before.expired);
+  assert.deepEqual(get(revoked),before.revoked);
+  assert.deepEqual(web(),before.web);
+ }finally{t.sqlite.close();}
+});
