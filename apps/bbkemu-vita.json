@@ -1,0 +1,42 @@
+{
+  "id": "bbkemu-vita",
+  "tid": "BBKE00001",
+  "n": "BBKEmu",
+  "d": "步步高电子词典（A4980/A4988）模拟器 PS Vita 原生移植版（Rust + sceGxm 硬件合成渲染）",
+  "ld": "BBKEmu（PS Vita 移植版）** 是基于 Rust 编写的步步高（BBK）A 系列电子词典（**A4980 / A4988**）`.gam` 游戏模拟器 PS Vita 原生自制软件（Homebrew），无需依赖 RetroArch 前端即可独立运行。",
+  "aids": [
+    "kowming"
+  ],
+  "cid": "emulators",
+  "sids": [
+    "other"
+  ],
+  "req": "- Vita3K 模拟器：通过菜单 File → Install .vpk 选择下载的 .vpk 文件安装。覆盖升级不会清除 ux0:/data/bbkemu/ 下的游戏、配置与存档。",
+  "st": "Archive",
+  "v": "0.81",
+  "vd": "2026-12-07",
+  "sz": 1113986,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bbkemu-vita/46d64aabec3b9b9f0ab2ecfc226019d166f267394661f940c22faa1cee7cb4dd.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bbkemu-vita/86cb39a78e4c8f31c5b456a808f3453a870d556f2a1af37f00be9759bbc25df2.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bbkemu-vita/61194aa450fc276f38966d51163a05c04dd3057e40aedab8a85fe1ef5575c740.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bbkemu-vita/6977f0dc8f0f0c8b3b21c598afc5e1bdd9f9d05b2bf3e859ff3704c6aac481aa.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1486450999",
+  "su": "https://github.com/KoWming/BBKEmu-Vita",
+  "rp": "https://github.com/KoWming/BBKEmu-Vita/releases/tag/v0.81",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/KoWming/BBKEmu-Vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/KoWming/BBKEmu-Vita/releases/download/v0.81/BBKEmu-Vita-v0.81.vpk",
+      "rec": true
+    }
+  ]
+}

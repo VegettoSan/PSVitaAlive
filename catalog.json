@@ -1,5 +1,47 @@
 [
   {
+    "id": "bbkemu-vita",
+    "tid": "BBKE00001",
+    "n": "BBKEmu",
+    "d": "步步高电子词典（A4980/A4988）模拟器 PS Vita 原生移植版（Rust + sceGxm 硬件合成渲染）",
+    "ld": "BBKEmu（PS Vita 移植版）** 是基于 Rust 编写的步步高（BBK）A 系列电子词典（**A4980 / A4988**）`.gam` 游戏模拟器 PS Vita 原生自制软件（Homebrew），无需依赖 RetroArch 前端即可独立运行。",
+    "aids": [
+      "kowming"
+    ],
+    "cid": "emulators",
+    "sids": [
+      "other"
+    ],
+    "req": "- Vita3K 模拟器：通过菜单 File → Install .vpk 选择下载的 .vpk 文件安装。覆盖升级不会清除 ux0:/data/bbkemu/ 下的游戏、配置与存档。",
+    "st": "Archive",
+    "v": "0.81",
+    "vd": "2026-12-07",
+    "sz": 1113986,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bbkemu-vita/46d64aabec3b9b9f0ab2ecfc226019d166f267394661f940c22faa1cee7cb4dd.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bbkemu-vita/86cb39a78e4c8f31c5b456a808f3453a870d556f2a1af37f00be9759bbc25df2.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bbkemu-vita/61194aa450fc276f38966d51163a05c04dd3057e40aedab8a85fe1ef5575c740.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bbkemu-vita/6977f0dc8f0f0c8b3b21c598afc5e1bdd9f9d05b2bf3e859ff3704c6aac481aa.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1486450999",
+    "su": "https://github.com/KoWming/BBKEmu-Vita",
+    "rp": "https://github.com/KoWming/BBKEmu-Vita/releases/tag/v0.81",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/KoWming/BBKEmu-Vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/KoWming/BBKEmu-Vita/releases/download/v0.81/BBKEmu-Vita-v0.81.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "kingdom-hearts-358-2-days",
     "tid": "KHDD00358",
     "n": "Kingdom Hearts 358/2 Days",
@@ -97,6 +139,46 @@
         "ips": [
           "hardrpg/games/PSVitaAlive - EasyRPG TestGame 2000"
         ]
+      }
+    ]
+  },
+  {
+    "id": "pijava-vita",
+    "tid": "PJAV00001",
+    "n": "Pi Java Vita",
+    "d": "Pi Java Vita — 面向 PlayStation Vita 的 J2ME / MIDP 手机游戏模拟器原生中文移植版 (C++17 + 三核 Cortex-A9 SMP + ARMv7 NEON 3D 加速 + vita2d/SceGxm)",
+    "ld": "面向 PlayStation Vita 自制软件环境的原生 C++17 J2ME / MIDP 手机游戏模拟器 移植自上游项目 incuryou/PiJava · 由 AI 辅助完成移植与运行说明编写",
+    "aids": [
+      "kowming"
+    ],
+    "cid": "emulators",
+    "sids": [
+      "java-me"
+    ],
+    "req": "- No Bundled Game ROMs / JARs: Neither this repository nor the automated GitHub Release .vpk packages contain any commercial or copyrighted J2ME game files (.jar / .jad). Copy your legally obtained games to ux0:data/PiJava/games/.",
+    "st": "Archive",
+    "v": "0.86",
+    "vd": "2026-12-07",
+    "sz": 9773631,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pijava-vita/d6c852c4cc192108e032b900b562d85da5d500d9a330878f7c4a2fe614ce94e8.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pijava-vita/21f567aace628d31fcf794314fbdf256ef745d923dd4d52c6c30e3326cb2c40d.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1486581855",
+    "su": "https://github.com/KoWming/PiJava-Vita",
+    "rp": "https://github.com/KoWming/PiJava-Vita/releases/tag/v0.86",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/KoWming/PiJava-Vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/KoWming/PiJava-Vita/releases/download/v0.86/PiJava-Vita-v0.86.vpk",
+        "rec": true
       }
     ]
   },
@@ -2685,6 +2767,47 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-fnaf2-ps-vita/fnaf2-ps-vita%20v1.0.4.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "gran-turismo-3-vita",
+    "tid": "GTURISMO3",
+    "n": "Gran Turismo 3: A-Spec",
+    "d": "Port of GT3-Revisited, a engine reimplementation of Gran Turismo 3, for PSVita.",
+    "ld": "Port of Gran Turismo 3 A-Spec for PSVita based off GT3 Revisited, an open-source reimplementation of the PS2 game's engine.",
+    "aids": [
+      "rinnegatamante"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- Place the iso file of Gran Turismo 3 A-Spec (SCUS-97102 NTSC-U, or the PBPX-95503 bundle disc) for PS2 named as gt3.iso in ux0:data/gt3r.",
+    "st": "Archive",
+    "v": "v.1.1",
+    "vd": "2026-12-02",
+    "sz": 10837626,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gran-turismo-3-vita/f91cac3cd74213cf1d089e158229921f177bbae43d8124fc5e8fe743bc701ced.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gran-turismo-3-vita/669caca8f5aba4ca87619923af7996663dbeda98c4fb5ac49b4a894ad4b77504.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gran-turismo-3-vita/420c3fbadbffc8b1de10ff592b7a26c7572f6e29a27b179e6298b05d559ff7e4.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1474367297",
+    "su": "https://github.com/Rinnegatamante/Gran-Turismo-3-Vita",
+    "rp": "https://github.com/Rinnegatamante/Gran-Turismo-3-Vita/releases/tag/v.1.1",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Rinnegatamante/Gran-Turismo-3-Vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Rinnegatamante/Gran-Turismo-3-Vita/releases/download/v.1.1/GranTurismo3.vpk",
         "rec": true
       }
     ]
@@ -18285,6 +18408,50 @@
     "su": "https://github.com/Rinnegatamante/Ghostship",
     "rp": "https://github.com/Rinnegatamante/Ghostship/releases",
     "ua": "2026-08-13T15:34"
+  },
+  {
+    "id": "ambidextro-psvita",
+    "tid": "AMBX00001",
+    "n": "Ambidextro",
+    "d": "Port of Ambidextro for PSVITA.",
+    "ld": "A patch for _Ambidextro_ to run on the PlayStation Vita. Ambidextro** is a multiplayer game for a single player. Learn to control two characters at once, one with each hand. Develop your ambidexterity and rescue the prince and princess simultaneously!",
+    "aids": [
+      "rocroverss"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- Place the game.pck file in ux0:app/AMBX00001/.",
+    "st": "Archive",
+    "v": "1.0",
+    "vd": "2026-10-09",
+    "sz": 24454752,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ambidextro-psvita/fbf8c0fe7245f5286043bc035d436279f2a668dfaa4cdc8da650267d12d1838d.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ambidextro-psvita/190c088b1228376f49de4f3f1afaa5d5b04eb0c1f6c2bcedf263ff1fb3581bba.jpg",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ambidextro-psvita/306cd2bd45c930f1b3df1f7dc771966272a2040b78a650e7d534f343a0ff2369.jpg",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ambidextro-psvita/504b58b2f0b3a222e19a7452728c1be6e6bb96ac454971da650d3894105da0fa.jpg",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ambidextro-psvita/6fd4106da15f029ba8808fc187a43c810082b3648f4810545305044443942e64.jpg",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ambidextro-psvita/e1ea20daa938ee136ee28f7d038548b8a13846c1e2f5ca39a413dbb0089af0e7.jpg"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1411841019",
+    "su": "https://github.com/Rocroverss/ambidextro-psvita",
+    "rp": "https://github.com/Rocroverss/ambidextro-psvita/releases/tag/v1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Rocroverss/ambidextro-psvita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Rocroverss/ambidextro-psvita/releases/download/v1.0/ambidextro.vpk",
+        "rec": true
+      }
+    ]
   },
   {
     "id": "dragon-ball-tap-battle",

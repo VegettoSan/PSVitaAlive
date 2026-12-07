@@ -1,0 +1,41 @@
+{
+  "id": "gran-turismo-3-vita",
+  "tid": "GTURISMO3",
+  "n": "Gran Turismo 3: A-Spec",
+  "d": "Port of GT3-Revisited, a engine reimplementation of Gran Turismo 3, for PSVita.",
+  "ld": "Port of Gran Turismo 3 A-Spec for PSVita based off GT3 Revisited, an open-source reimplementation of the PS2 game's engine.",
+  "aids": [
+    "rinnegatamante"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- Place the iso file of Gran Turismo 3 A-Spec (SCUS-97102 NTSC-U, or the PBPX-95503 bundle disc) for PS2 named as gt3.iso in ux0:data/gt3r.",
+  "st": "Archive",
+  "v": "v.1.1",
+  "vd": "2026-12-02",
+  "sz": 10837626,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gran-turismo-3-vita/f91cac3cd74213cf1d089e158229921f177bbae43d8124fc5e8fe743bc701ced.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gran-turismo-3-vita/669caca8f5aba4ca87619923af7996663dbeda98c4fb5ac49b4a894ad4b77504.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gran-turismo-3-vita/420c3fbadbffc8b1de10ff592b7a26c7572f6e29a27b179e6298b05d559ff7e4.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1474367297",
+  "su": "https://github.com/Rinnegatamante/Gran-Turismo-3-Vita",
+  "rp": "https://github.com/Rinnegatamante/Gran-Turismo-3-Vita/releases/tag/v.1.1",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/Rinnegatamante/Gran-Turismo-3-Vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/Rinnegatamante/Gran-Turismo-3-Vita/releases/download/v.1.1/GranTurismo3.vpk",
+      "rec": true
+    }
+  ]
+}
