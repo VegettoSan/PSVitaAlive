@@ -1,5 +1,46 @@
 [
   {
+    "id": "air-vita",
+    "tid": "AIRV00001",
+    "n": "AirVita",
+    "d": "Homebrew to connect PS vita to a mac using air play",
+    "ld": "PS Vita homebrew that turns the console into an **AirPlay display for the Mac** (screen mirroring with sound) and a **controller** for the Mac's games.",
+    "aids": [
+      "hide1983"
+    ],
+    "cid": "networking",
+    "sids": [
+      "wireless-display",
+      "streaming"
+    ],
+    "req": "- By hand: install AirVita.vpk with VitaShell, and replace ur0:tai/vita_ns_controller.skprx. Then restart the Vita.",
+    "st": "Archive",
+    "v": "1.08",
+    "vd": "2026-12-07",
+    "sz": 3558909,
+    "ic": "https://archive.org/download/psvitaalive-air-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-air-vita/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1475495384",
+    "su": "https://github.com/hide1983/air-vita",
+    "rp": "https://github.com/hide1983/air-vita/releases/tag/v1.01",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/hide1983/air-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/hide1983/air-vita/releases/download/v1.08/AirVita.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "bbkemu-vita",
     "tid": "BBKE00001",
     "n": "BBKEmu",
@@ -143,6 +184,46 @@
     ]
   },
   {
+    "id": "nfsse",
+    "tid": "NFSSE0001",
+    "n": "The Need for Speed: Special Edition",
+    "d": "Native ports of The Need for Speed: Special Edition for Windows (64-bit), macOS, PlayStation 3 and PlayStation Vita, made by static recompilation of the original game program.",
+    "ld": "program by static recompilation and run natively, with no emulator or compatibility layer: Enhanced 3D at the display's resolution, a widescreen race, a longer draw distance, controllers with analog steering, force feedback, and network races between all of them on a local network. The downloads contain no game data: you need your own copy of the game.",
+    "aids": [
+      "buyukcaglar"
+    ],
+    "cid": "ports",
+    "sids": [
+      "racing"
+    ],
+    "req": "- The downloads contain no game data. You need your own copy of the game\n- The downloads contain no game data: you need your own copy of the game.\n- right way on mirrored tracks, and damaged files of the game copy are named",
+    "st": "Archive",
+    "v": "1.6.5",
+    "vd": "2026-12-07",
+    "sz": 3934768,
+    "ic": "https://archive.org/download/psvitaalive-nfsse/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-nfsse/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1406368112",
+    "su": "https://github.com/Buyukcaglar/NFSSE",
+    "rp": "https://github.com/Buyukcaglar/NFSSE/releases/tag/v1.5.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Buyukcaglar/NFSSE"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Buyukcaglar/NFSSE/releases/download/v1.6.5/NFSSE-v1.6.4-PSVita-nodata.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "pijava-vita",
     "tid": "PJAV00001",
     "n": "Pi Java Vita",
@@ -183,42 +264,44 @@
     ]
   },
   {
-    "id": "air-vita",
-    "tid": "AIRV00001",
-    "n": "AirVita",
-    "d": "Homebrew to connect PS vita to a mac using air play",
-    "ld": "PS Vita homebrew that turns the console into an **AirPlay display for the Mac** (screen mirroring with sound) and a **controller** for the Mac's games.",
+    "id": "ps-vita-recovery-menu-project",
+    "tid": "RECM00001",
+    "n": "PS Vita Recovery",
+    "d": "A diagnostic and recovery environment for the PlayStation Vita with plugin repair tools, storage diagnostics, and planned boot-time recovery via R trigger.",
+    "ld": "A diagnostic and recovery environment for the PlayStation Vita with plugin repair tools, storage diagnostics, and boot-time recovery via R trigger.",
     "aids": [
-      "hide1983"
+      "drinkingsubset"
     ],
-    "cid": "networking",
+    "cid": "system",
     "sids": [
-      "wireless-display",
-      "streaming"
+      "recovery",
+      "diagnostics",
+      "storage"
     ],
-    "req": "- By hand: install AirVita.vpk with VitaShell, and replace ur0:tai/vita_ns_controller.skprx. Then restart the Vita.",
+    "req": "- No boot plugin changes: just install the VPK.\n- Install VitaRecovery_v1.2.3.vpk with VitaShell. No boot plugin changes, so you do not need to reinstall Boot Recovery. \"Enable Unsafe Homebrew\" must stay ticked in HENkaku Settings.\n- You have a basic understanding of PS Vita custom firmware and the risks involved in modifying system files.\n- Boot Recovery: installer for the boot plugins (Install / Update / Uninstall)\n- Safe Mode, Undo Safe Mode (puts back your exact config from before Safe Mode), View & Toggle, Re-enable All (turns on every plugin), Reset to Minimal (old config kept as config.txt.before_reset), Backup / Restore config.\n- Back Up Layout: copies ur0:shell/db/app.db to ux0:data/vita_recovery/layout/app.db and checks the copy before it replaces the old backup. The backup before it is kept too (\"Older\"). Nothing is rotated if the layout hasn't changed.\n- Restore Latest Backup / Restore Older Backup: builds the restored layout on a copy (the live database is never edited), shows what will happen, then restarts the Vita. Early in the next boot the boot plugin swaps it in and keeps the replaced database as ur0:shell/db/app.db.prelayout. Apps no longer installed are skipped; apps installed after the backup are added after the last bubble.\n- Requires Ensō and the current boot plugin. Uses the Vita's own SQLite module.\n- Checks this GitHub repository for the latest release and downloads the .vpk to ux0:downloads/ with a SHA-256 check. You install it yourself with VitaShell. Uses its own HTTPS client (mbedTLS with bundled root certificates) because the Vita's built-in SSL cannot connect to GitHub on older firmware.\n- Jailbreak required: HENkaku / h-encore / h-encore2 on firmware 3.60–3.74. Boot-time recovery (hold R), Rebuild Database and Home Screen Layout restore need Ensō.\n- Since v1.1.9 the app is \"unsafe\" homebrew: tick HENkaku Settings → Enable Unsafe Homebrew (VitaShell needs the same setting). It can then read every drive, but only writes to user storage; system drives (os0: vs0: sa0: pd0: tm0: ud0: vd0:) stay read-only.\n- sceAppMgrLaunchAppByUri needs SceShell to be running, so it cannot be called from the kernel plugin. The kernel plugin only checks the buttons early in boot and writes a flag file. The user plugin runs inside SceShell, reads the flag and launches the app.",
     "st": "Archive",
-    "v": "1.07",
-    "vd": "2026-12-06",
-    "sz": 3558907,
-    "ic": "https://archive.org/download/psvitaalive-air-vita/icon0.png",
+    "v": "1.2.5",
+    "vd": "2026-12-07",
+    "sz": 609899,
+    "ic": "https://archive.org/download/psvitaalive-ps-vita-recovery-menu-project/icon0.png",
     "ss": [
-      "https://archive.org/download/psvitaalive-air-vita/shot_01.png"
+      "https://archive.org/download/psvitaalive-ps-vita-recovery-menu-project/shot_01.png",
+      "https://archive.org/download/psvitaalive-ps-vita-recovery-menu-project/shot_02.png"
     ],
     "sn": "Orbit",
-    "si": "gh:1475495384",
-    "su": "https://github.com/hide1983/air-vita",
-    "rp": "https://github.com/hide1983/air-vita/releases/tag/v1.01",
+    "si": "gh:1176231607",
+    "su": "https://github.com/DrinkingSubset/PS-Vita-Recovery-Menu-Project",
+    "rp": "https://github.com/DrinkingSubset/PS-Vita-Recovery-Menu-Project/releases/tag/v1.2.3",
     "l": [
       {
         "t": "Repository",
         "n": "GitHub",
-        "u": "https://github.com/hide1983/air-vita"
+        "u": "https://github.com/DrinkingSubset/PS-Vita-Recovery-Menu-Project"
       },
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-air-vita/air-vita%20v1.07.vpk",
+        "u": "https://github.com/DrinkingSubset/PS-Vita-Recovery-Menu-Project/releases/download/v1.2.5/VitaRecovery_v1.2.5.vpk",
         "rec": true
       }
     ]
@@ -664,46 +747,6 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-nfs3/nfs3%20v1.2.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
-    "id": "nfsse",
-    "tid": "NFSSE0001",
-    "n": "The Need for Speed: Special Edition",
-    "d": "Native ports of The Need for Speed: Special Edition for Windows (64-bit), macOS, PlayStation 3 and PlayStation Vita, made by static recompilation of the original game program.",
-    "ld": "program by static recompilation and run natively, with no emulator or compatibility layer: Enhanced 3D at the display's resolution, a widescreen race, a longer draw distance, controllers with analog steering, force feedback, and network races between all of them on a local network. The downloads contain no game data: you need your own copy of the game.",
-    "aids": [
-      "buyukcaglar"
-    ],
-    "cid": "ports",
-    "sids": [
-      "racing"
-    ],
-    "req": "- The downloads contain no game data. You need your own copy of the game\n- The downloads contain no game data: you need your own copy of the game.\n- right way on mirrored tracks, and damaged files of the game copy are named",
-    "st": "Archive",
-    "v": "1.6.4",
-    "vd": "2026-12-06",
-    "sz": 3934768,
-    "ic": "https://archive.org/download/psvitaalive-nfsse/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-nfsse/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1406368112",
-    "su": "https://github.com/Buyukcaglar/NFSSE",
-    "rp": "https://github.com/Buyukcaglar/NFSSE/releases/tag/v1.5.0",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/Buyukcaglar/NFSSE"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-nfsse/nfsse%20v1.6.4.vpk",
         "rec": true
       }
     ]
@@ -9496,49 +9539,6 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-novelreader/novelreader%20v0.8.0.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
-    "id": "ps-vita-recovery-menu-project",
-    "tid": "RECM00001",
-    "n": "PS Vita Recovery",
-    "d": "A diagnostic and recovery environment for the PlayStation Vita with plugin repair tools, storage diagnostics, and planned boot-time recovery via R trigger.",
-    "ld": "A diagnostic and recovery environment for the PlayStation Vita with plugin repair tools, storage diagnostics, and boot-time recovery via R trigger.",
-    "aids": [
-      "drinkingsubset"
-    ],
-    "cid": "system",
-    "sids": [
-      "recovery",
-      "diagnostics",
-      "storage"
-    ],
-    "req": "- No boot plugin changes: just install the VPK.\n- Install VitaRecovery_v1.2.3.vpk with VitaShell. No boot plugin changes, so you do not need to reinstall Boot Recovery. \"Enable Unsafe Homebrew\" must stay ticked in HENkaku Settings.\n- You have a basic understanding of PS Vita custom firmware and the risks involved in modifying system files.\n- Boot Recovery: installer for the boot plugins (Install / Update / Uninstall)\n- Safe Mode, Undo Safe Mode (puts back your exact config from before Safe Mode), View & Toggle, Re-enable All (turns on every plugin), Reset to Minimal (old config kept as config.txt.before_reset), Backup / Restore config.\n- Back Up Layout: copies ur0:shell/db/app.db to ux0:data/vita_recovery/layout/app.db and checks the copy before it replaces the old backup. The backup before it is kept too (\"Older\"). Nothing is rotated if the layout hasn't changed.\n- Restore Latest Backup / Restore Older Backup: builds the restored layout on a copy (the live database is never edited), shows what will happen, then restarts the Vita. Early in the next boot the boot plugin swaps it in and keeps the replaced database as ur0:shell/db/app.db.prelayout. Apps no longer installed are skipped; apps installed after the backup are added after the last bubble.\n- Requires Ensō and the current boot plugin. Uses the Vita's own SQLite module.\n- Checks this GitHub repository for the latest release and downloads the .vpk to ux0:downloads/ with a SHA-256 check. You install it yourself with VitaShell. Uses its own HTTPS client (mbedTLS with bundled root certificates) because the Vita's built-in SSL cannot connect to GitHub on older firmware.\n- Jailbreak required: HENkaku / h-encore / h-encore2 on firmware 3.60–3.74. Boot-time recovery (hold R), Rebuild Database and Home Screen Layout restore need Ensō.\n- Since v1.1.9 the app is \"unsafe\" homebrew: tick HENkaku Settings → Enable Unsafe Homebrew (VitaShell needs the same setting). It can then read every drive, but only writes to user storage; system drives (os0: vs0: sa0: pd0: tm0: ud0: vd0:) stay read-only.\n- sceAppMgrLaunchAppByUri needs SceShell to be running, so it cannot be called from the kernel plugin. The kernel plugin only checks the buttons early in boot and writes a flag file. The user plugin runs inside SceShell, reads the flag and launches the app.",
-    "st": "Archive",
-    "v": "1.2.3",
-    "vd": "2026-11-16",
-    "sz": 602773,
-    "ic": "https://archive.org/download/psvitaalive-ps-vita-recovery-menu-project/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-ps-vita-recovery-menu-project/shot_01.png",
-      "https://archive.org/download/psvitaalive-ps-vita-recovery-menu-project/shot_02.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1176231607",
-    "su": "https://github.com/DrinkingSubset/PS-Vita-Recovery-Menu-Project",
-    "rp": "https://github.com/DrinkingSubset/PS-Vita-Recovery-Menu-Project/releases/tag/v1.2.3",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/DrinkingSubset/PS-Vita-Recovery-Menu-Project"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-ps-vita-recovery-menu-project/ps-vita-recovery-menu-project%20v1.2.3.vpk",
         "rec": true
       }
     ]
