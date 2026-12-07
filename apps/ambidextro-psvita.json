@@ -16,13 +16,13 @@
   "v": "1.0",
   "vd": "2026-10-09",
   "sz": 24454752,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ambidextro-psvita/fbf8c0fe7245f5286043bc035d436279f2a668dfaa4cdc8da650267d12d1838d.png",
+  "ic": "https://archive.org/download/psvitaalive-ambidextro-psvita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ambidextro-psvita/190c088b1228376f49de4f3f1afaa5d5b04eb0c1f6c2bcedf263ff1fb3581bba.jpg",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ambidextro-psvita/306cd2bd45c930f1b3df1f7dc771966272a2040b78a650e7d534f343a0ff2369.jpg",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ambidextro-psvita/504b58b2f0b3a222e19a7452728c1be6e6bb96ac454971da650d3894105da0fa.jpg",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ambidextro-psvita/6fd4106da15f029ba8808fc187a43c810082b3648f4810545305044443942e64.jpg",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ambidextro-psvita/e1ea20daa938ee136ee28f7d038548b8a13846c1e2f5ca39a413dbb0089af0e7.jpg"
+    "https://archive.org/download/psvitaalive-ambidextro-psvita/shot_01.jpg",
+    "https://archive.org/download/psvitaalive-ambidextro-psvita/shot_02.jpg",
+    "https://archive.org/download/psvitaalive-ambidextro-psvita/shot_03.jpg",
+    "https://archive.org/download/psvitaalive-ambidextro-psvita/shot_04.jpg",
+    "https://archive.org/download/psvitaalive-ambidextro-psvita/shot_05.jpg"
   ],
   "sn": "Orbit",
   "si": "gh:1411841019",
@@ -37,7 +37,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/Rocroverss/ambidextro-psvita/releases/download/v1.0/ambidextro.vpk",
+      "u": "https://archive.org/download/psvitaalive-ambidextro-psvita/ambidextro-psvita%20v1.0.vpk",
       "rec": true
     }
   ]
