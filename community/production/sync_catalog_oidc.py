@@ -1,0 +1,93 @@
+"""Synchronize the official catalog via a single-purpose D1-bound Worker."""
+import argparse
+import datetime
+import json
+import os
+import urllib.error
+import urllib.parse
+import urllib.request
+
+from community.production.sync_accounts_catalog import ROOT, catalog
+from community.scripts.sync_catalog import revision_for
+
+AUDIENCE = "urn:psvitaalive:catalog-sync"
+SYNC_URL = "https://psvitaalive-catalog-sync.juanpinzon500.workers.dev/sync"
+
+
+class NoRedirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, *args, **kwargs):
+        return None
+
+
+def fetch_json(url, bearer, payload=None, step="request"):
+    data = None if payload is None else json.dumps(payload, separators=(",", ":")).encode()
+    headers = {"Authorization": "Bearer " + bearer, "Accept": "application/json", "User-Agent": "PSVitaAlive-catalog-sync"}
+    if data is not None:
+        headers["Content-Type"] = "application/json"
+    request = urllib.request.Request(url, data=data, headers=headers)
+    try:
+        with urllib.request.build_opener(NoRedirect).open(request, timeout=45) as response:
+            if response.status != 200:
+                raise RuntimeError(f"{step} failed (HTTP {response.status})")
+            body = response.read(8193)
+    except urllib.error.HTTPError as error:
+        # The credential and all response bodies must stay out of Actions logs.
+        raise RuntimeError(f"{step} failed (HTTP {error.code})") from None
+    except urllib.error.URLError:
+        raise RuntimeError(f"{step} could not reach its service") from None
+    if len(body) > 8192:
+        raise ValueError(f"{step} returned too much data")
+    return json.loads(body)
+
+
+def get_identity():
+    url = urllib.parse.urlsplit(os.environ["ACTIONS_ID_TOKEN_REQUEST_URL"])
+    if (url.scheme != "https" or not url.hostname or url.username or url.password or url.port
+            or (url.hostname != "actions.githubusercontent.com" and
+                not url.hostname.endswith(".actions.githubusercontent.com"))):
+        raise ValueError("Unexpected GitHub OIDC host")
+    query = urllib.parse.parse_qsl(url.query)
+    query = [(key, value) for key, value in query if key != "audience"]
+    query.append(("audience", AUDIENCE))
+    request_url = urllib.parse.urlunsplit(url._replace(query=urllib.parse.urlencode(query)))
+    token = fetch_json(request_url, os.environ["ACTIONS_ID_TOKEN_REQUEST_TOKEN"], step="GitHub OIDC").get("value")
+    if not isinstance(token, str) or len(token) > 12000 or token.count(".") != 2:
+        raise ValueError("Invalid GitHub OIDC response")
+    return token
+
+
+def invoke(rows, revision, apply):
+    result = fetch_json(SYNC_URL, get_identity(), {"rows": rows, "revision": revision, "apply": apply},
+                        "Accounts catalog sync")
+    if not isinstance(result, dict) or result.get("ok") is not True:
+        raise RuntimeError("Accounts catalog sync did not verify")
+    for field in ("new_apps", "missing_stats", "skipped"):
+        if type(result.get(field)) is not int or result[field] < 0:
+            raise ValueError("Invalid catalog sync counts")
+    return result
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--verify-only", action="store_true")
+    args = parser.parse_args()
+    refs = catalog(ROOT)
+    rows = sorted(refs.items())
+    revision = revision_for(refs)
+    result = invoke(rows, revision, False)
+    print(f"Validated {len(rows)} identities. Missing apps: {result['new_apps']}; missing stats: "
+          f"{result['missing_stats']}; conflicts/inactive left untouched: {result['skipped']}.")
+    if not args.verify_only and (result["new_apps"] or result["missing_stats"]):
+        # D1 Time Travel can recover a precise UTC timestamp. Record it before
+        # the separately authenticated and still additive-only apply call.
+        print("Pre-write recovery time (UTC):", datetime.datetime.now(datetime.timezone.utc).isoformat(), flush=True)
+        applied = invoke(rows, revision, True)
+        if applied.get("applied") is not True and (applied["new_apps"] or applied["missing_stats"]):
+            raise RuntimeError("Additive catalog writes were not confirmed")
+        print(f"Verified catalog additions: {applied['new_apps']} apps, {applied['missing_stats']} stats entries.")
+    else:
+        print("No changes made.")
+
+
+if __name__ == "__main__":
+    main()

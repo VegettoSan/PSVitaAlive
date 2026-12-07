@@ -1,0 +1,58 @@
+name: Deploy isolated Accounts catalog sync
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: psvitaalive-deploy-accounts-catalog-sync
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    if: github.repository == 'VegettoSan/PSVitaAlive' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Test the isolated Worker
+        run: node --test community/tests/test_catalog_sync_worker.mjs
+      - name: Deploy only the dedicated catalog sync Worker
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.PSVA_ACCOUNTS_DEPLOY_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: '872fd135441bbb5644fdf79b33771da7'
+        run: |
+          set -euo pipefail
+          : "${CLOUDFLARE_API_TOKEN:?Worker deployment credential required}"
+          config="community/production/.catalog-sync-${GITHUB_RUN_ID}.json"
+          trap 'rm -f "$config"' EXIT
+          cat > "$config" <<'JSON'
+          {
+            "name": "psvitaalive-catalog-sync",
+            "main": "./catalog-sync-worker.mjs",
+            "compatibility_date": "2026-12-04",
+            "workers_dev": true,
+            "preview_urls": false,
+            "d1_databases": [{
+              "binding": "DB",
+              "database_name": "psvitaalive-accounts",
+              "database_id": "908af517-0abd-4213-85e2-fad67bdbc037"
+            }]
+          }
+          JSON
+          npx --yes wrangler@4.74.0 deploy --config "$config"
+      - name: Verify the isolated endpoint rejects unauthorized requests
+        run: |
+          set -euo pipefail
+          host=https://psvitaalive-catalog-sync.juanpinzon500.workers.dev
+          for attempt in {1..10}; do
+            result=$(curl -sS --max-time 8 -o /dev/null -w '%{http_code}' -X POST "$host/sync" || true)
+            if [ "$result" = 401 ]; then exit 0; fi
+            sleep 3
+          done
+          echo 'Expected the deployed sync service to reject unauthenticated requests with 401' >&2
+          exit 1

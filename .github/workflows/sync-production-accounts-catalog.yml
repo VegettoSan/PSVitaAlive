@@ -9,16 +9,19 @@ on:
       - catalog_psvita_games.json
       - catalog_psp_games.json
       - catalog_ps1_games.json
-      - community/production/sync_accounts_catalog.py
-      - community/tests/test_sync_accounts_catalog.py
-      - .github/workflows/sync-production-accounts-catalog.yml
   schedule:
     # Safety net for catalog pushes by a bot that do not emit Actions events.
     - cron: '23 * * * *'
   workflow_dispatch:
+    inputs:
+      verify_only:
+        description: "Verify credentials and calculate changes without writing"
+        type: boolean
+        default: false
 
 permissions:
   contents: read
+  id-token: write
 
 concurrency:
   group: psvitaalive-production-accounts-catalog-sync
@@ -28,41 +31,18 @@ jobs:
   sync:
     if: github.repository == 'VegettoSan/PSVitaAlive' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 10
-    env:
-      CLOUDFLARE_ACCOUNT_ID: '872fd135441bbb5644fdf79b33771da7'
-      CLOUDFLARE_D1_DATABASE_ID: '908af517-0abd-4213-85e2-fad67bdbc037'
+    timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
         with:
-          # Read the latest published main snapshot; never trust dispatch payloads.
           ref: main
           persist-credentials: false
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Validate additive-only synchronization
+      - name: Validate catalog identity rules
         run: |
-          python -m unittest community.tests.test_sync_accounts_catalog community.tests.test_seed_game_catalogs
+          python -m unittest community.tests.test_sync_accounts_catalog community.tests.test_seed_game_catalogs community.tests.test_sync_catalog_oidc
           python -m community.production.sync_accounts_catalog --validate
-      - name: Check for missing official identities or counters
-        id: plan
-        env:
-          CLOUDFLARE_API_TOKEN: ${{ secrets.PSVA_ACCOUNTS_CATALOG_TOKEN || secrets.PSVA_ACCOUNTS_DEPLOY_TOKEN }}
-        run: python -m community.production.sync_accounts_catalog --preview
-      - uses: actions/setup-node@v4
-        if: steps.plan.outputs.needs_write == 'true'
-        with:
-          node-version: '24'
-      - name: Save a recovery bookmark and add only missing records
-        if: steps.plan.outputs.needs_write == 'true'
-        env:
-          CLOUDFLARE_API_TOKEN: ${{ secrets.PSVA_ACCOUNTS_CATALOG_TOKEN || secrets.PSVA_ACCOUNTS_DEPLOY_TOKEN }}
-        run: |
-          set -euo pipefail
-          config=community/production/.accounts-sync-wrangler.json
-          trap 'rm -f "$config"' EXIT
-          jq --arg id "$CLOUDFLARE_D1_DATABASE_ID" 'del(.vars) | .d1_databases[0].database_id=$id' \
-            community/production/wrangler.accounts.json.example > "$config"
-          npx --yes wrangler@4.74.0 d1 time-travel info psvitaalive-accounts --config "$config"
-          python -m community.production.sync_accounts_catalog --apply
+      - name: Synchronize only missing official identities and counters
+        run: python -m community.production.sync_catalog_oidc ${{ inputs.verify_only && '--verify-only' || '' }}

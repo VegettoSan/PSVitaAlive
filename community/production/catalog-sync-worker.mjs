@@ -1,0 +1,229 @@
+// Isolated administrative endpoint. No credentials are shared with Accounts clients.
+const ISSUER = "https://token.actions.githubusercontent.com";
+const JWKS = ISSUER + "/.well-known/jwks";
+const REPO = "VegettoSan/PSVitaAlive";
+const REF = "refs/heads/main";
+const AUDIENCE = "urn:psvitaalive:catalog-sync";
+const WORKFLOW = REPO + "/.github/workflows/sync-production-accounts-catalog.yml@" + REF;
+const SCOPE = "production-accounts-v1";
+const GUARD = "EXISTS(SELECT 1 FROM accounts_scope WHERE singleton=1 AND purpose='production-accounts-v1')";
+const MAX_BYTES = 3 * 1024 * 1024;
+const MAX_ROWS = 10000;
+const MAX_SCAN = 20000;
+const MAX_CHANGES = 300;
+const PAGE = 500;
+const CHUNK = 25; // D1 permits 100 bound parameters per SQL statement.
+const ID = /^[A-Za-z0-9][A-Za-z0-9._-]{0,127}$/;
+const TITLE = /^[A-Za-z0-9][A-Za-z0-9._ -]{0,127}$/;
+const PLATFORM = /^(psvita|psp|ps1)\./i;
+const decoder = new TextDecoder("utf-8", { fatal: true });
+const encoder = new TextEncoder();
+
+function bytes(part) {
+  if (!/^[A-Za-z0-9_-]+$/.test(part)) throw Error("invalid JWT");
+  return Uint8Array.from(atob(part.replace(/-/g, "+").replace(/_/g, "/")), c => c.charCodeAt(0));
+}
+
+function json(data, status = 200) {
+  return new Response(JSON.stringify(data), {
+    status,
+    headers: { "content-type": "application/json; charset=utf-8", "cache-control": "no-store" },
+  });
+}
+
+function fail(error, status) {
+  return json({ ok: false, error }, status);
+}
+
+async function readBody(request) {
+  if (!/^application\/json(?:\s*;|$)/i.test(request.headers.get("content-type") || "")) throw Error("content type");
+  const declared = request.headers.get("content-length");
+  if (declared !== null && (!/^\d+$/.test(declared) || Number(declared) > MAX_BYTES)) throw Error("size");
+  if (!request.body) throw Error("no body");
+  const reader = request.body.getReader();
+  let size = 0;
+  let raw = "";
+  const utf8 = new TextDecoder("utf-8", { fatal: true });
+  try {
+    while (true) {
+      const { done, value } = await reader.read();
+      if (done) break;
+      size += value.byteLength;
+      if (size > MAX_BYTES) throw Error("size");
+      raw += utf8.decode(value, { stream: true });
+    }
+    return JSON.parse(raw + utf8.decode());
+  } catch (e) {
+    await reader.cancel().catch(() => {});
+    throw e;
+  } finally {
+    reader.releaseLock();
+  }
+}
+
+async function validateBody(body) {
+  if (!body || typeof body !== "object" || Object.keys(body).sort().join(",") !== "apply,revision,rows" ||
+      typeof body.apply !== "boolean" || typeof body.revision !== "string" || !/^[0-9a-f]{64}$/.test(body.revision) ||
+      !Array.isArray(body.rows) || !body.rows.length || body.rows.length > MAX_ROWS) throw Error("shape");
+  const refs = new Map();
+  const titles = new Set();
+  for (const row of body.rows) {
+    if (!Array.isArray(row) || row.length !== 2) throw Error("row");
+    const [id, title] = row;
+    if (typeof id !== "string" || !ID.test(id) || /[^\x20-\x7e]/.test(id) ||
+        typeof title !== "string" || /[^\x20-\x7e]/.test(title) ||
+        (PLATFORM.test(id) ? title !== "catalog:" + id : !TITLE.test(title))) throw Error("identity");
+    const key = title.toUpperCase();
+    if (refs.has(id) || titles.has(key)) throw Error("duplicate");
+    refs.set(id, title);
+    titles.add(key);
+  }
+  // Construct the map serialization in Python's ASCII lexicographic order,
+  // including numeric-only key names (JS objects reorder those).
+  const keys = [...refs.keys()].sort();
+  const canonical = "{" + keys.map(id => JSON.stringify(id) + ":" + JSON.stringify(refs.get(id))).join(",") + "}";
+  const checksum = await crypto.subtle.digest("SHA-256", encoder.encode(canonical));
+  const hex = Array.from(new Uint8Array(checksum), b => b.toString(16).padStart(2, "0")).join("");
+  if (hex !== body.revision) throw Error("revision");
+  return { refs, revision: hex, apply: body.apply };
+}
+
+function* groups(ids) {
+  for (let i = 0; i < ids.length; i += CHUNK) yield ids.slice(i, i + CHUNK);
+}
+
+function statement(db, sql, args = []) {
+  const query = db.prepare(sql);
+  return args.length ? query.bind(...args) : query;
+}
+
+async function all(query) {
+  const result = await query.all();
+  if (!result.success || !Array.isArray(result.results)) throw Error("invalid D1 result");
+  return result.results;
+}
+
+const READ = "SELECT a.id,a.title_id,a.active,s.app_id IS NOT NULL AS has_stats FROM apps a " +
+  "LEFT JOIN app_stats s ON s.app_id=a.id";
+
+async function synchronize(db, { refs, revision, apply }) {
+  const marker = await all(statement(db, "SELECT purpose FROM accounts_scope WHERE singleton=1"));
+  if (marker.length !== 1 || marker[0].purpose !== SCOPE) return fail("invalid_database_scope", 503);
+  const existing = new Map();
+  const byTitle = new Set();
+  let cursor = "";
+  for (;;) {
+    const rows = await all(statement(db, READ + " WHERE a.id>? ORDER BY a.id LIMIT ?", [cursor, PAGE]));
+    if (existing.size + rows.length > MAX_SCAN) return fail("database_scan_limit", 409);
+    for (const row of rows) {
+      existing.set(row.id, row);
+      byTitle.add(row.title_id.toUpperCase());
+    }
+    if (rows.length < PAGE) break;
+    const next = rows.at(-1).id;
+    if (next === cursor) throw Error("non-progressing scan");
+    cursor = next;
+  }
+  const fresh = [], stats = [];
+  let skipped = 0;
+  for (const [id, title] of refs) {
+    const row = existing.get(id);
+    if (row) {
+      if (row.title_id.toUpperCase() !== title.toUpperCase() || row.active !== 1) skipped++;
+      else if (!row.has_stats) stats.push(id);
+    } else if (byTitle.has(title.toUpperCase())) skipped++;
+    else {
+      fresh.push(id);
+      stats.push(id);
+    }
+  }
+  if (stats.length > MAX_CHANGES) return fail("catalog_change_limit", 409);
+  if (apply && stats.length) {
+    const batch = [];
+    const cte = ids => "WITH candidates(id,title_id) AS (VALUES " + ids.map(() => "(?,?)").join(",") + ") ";
+    const args = ids => ids.flatMap(id => [id, refs.get(id)]);
+    for (const ids of groups(fresh)) {
+      batch.push(statement(db, cte(ids) + "INSERT INTO apps(id,title_id,catalog_revision,active) " +
+        "SELECT id,title_id,?,1 FROM candidates WHERE " + GUARD + " ON CONFLICT DO NOTHING", [...args(ids), revision]));
+    }
+    for (const ids of groups(stats)) {
+      batch.push(statement(db, cte(ids) + "INSERT INTO app_stats(app_id) " +
+        "SELECT a.id FROM candidates c JOIN apps a ON a.id=c.id AND a.title_id=c.title_id COLLATE NOCASE " +
+        "WHERE a.active=1 AND " + GUARD + " ON CONFLICT(app_id) DO NOTHING", args(ids)));
+    }
+    const results = await db.batch(batch);
+    if (results.length !== batch.length || results.some(result => !result.success)) throw Error("batch failure");
+    for (const ids of groups(stats)) {
+      const checked = await all(statement(db, READ + " WHERE a.id IN (" + ids.map(() => "?").join(",") + ")", ids));
+      if (checked.length !== ids.length || checked.some(row => row.active !== 1 || !row.has_stats ||
+          row.title_id.toUpperCase() !== refs.get(row.id)?.toUpperCase())) throw Error("verification failure");
+    }
+  }
+  return json({ ok: true, new_apps: fresh.length, missing_stats: stats.length, skipped, applied: apply });
+}
+
+export function buildCatalogSync({ fetcher = fetch, clock = () => Math.floor(Date.now() / 1000) } = {}) {
+  let cache;
+  // A failed or unknown kid never triggers unbounded fetches. Refreshes are
+  // coalesced; when a network error occurs cache that rejection briefly.
+  function jwks(now) {
+    if (cache && now < cache.expires) return cache.promise;
+    const promise = (async () => {
+      const response = await fetcher(JWKS, { redirect: "error" });
+      if (!response.ok) throw Error("jwks unavailable");
+      const { keys } = await response.json();
+      if (!Array.isArray(keys) || !keys.length || keys.length > 50) throw Error("jwks invalid");
+      return keys;
+    })();
+    const current = cache = { promise, expires: now + 120 };
+    promise.catch(() => { current.expires = now + 10; });
+    return promise;
+  }
+
+  async function authorized(request) {
+    const header = request.headers.get("authorization") || "";
+    const token = /^Bearer ([A-Za-z0-9_.-]{1,8192})$/i.exec(header)?.[1];
+    if (!token) return false;
+    const parts = token.split(".");
+    if (parts.length !== 3 || parts.some(part => !part)) return false;
+    const [h, p, s] = parts;
+    const jwtHeader = JSON.parse(decoder.decode(bytes(h)));
+    const claims = JSON.parse(decoder.decode(bytes(p)));
+    const now = clock();
+    if (jwtHeader.alg !== "RS256" || typeof jwtHeader.kid !== "string" ||
+        !/^[A-Za-z0-9_-]{1,256}$/.test(jwtHeader.kid) || jwtHeader.crit !== undefined ||
+        claims.iss !== ISSUER || claims.aud !== AUDIENCE || claims.repository !== REPO ||
+        claims.repository_id !== "1322416117" || claims.ref !== REF || claims.workflow_ref !== WORKFLOW ||
+        !["workflow_dispatch", "repository_dispatch", "schedule", "push"].includes(claims.event_name) ||
+        ![claims.exp, claims.iat, claims.nbf].every(Number.isSafeInteger) ||
+        claims.exp <= now || claims.iat > now + 30 || claims.nbf > now + 30 ||
+        claims.nbf >= claims.exp || claims.exp <= claims.iat || claims.exp - claims.iat > 600) return false;
+    const keys = (await jwks(now)).filter(key => key.kid === jwtHeader.kid && key.kty === "RSA" &&
+      (key.use === undefined || key.use === "sig") && (key.alg === undefined || key.alg === "RS256"));
+    if (keys.length !== 1) return false;
+    const key = await crypto.subtle.importKey("jwk", keys[0], { name: "RSASSA-PKCS1-v1_5", hash: "SHA-256" }, false, ["verify"]);
+    return crypto.subtle.verify("RSASSA-PKCS1-v1_5", key, bytes(s), encoder.encode(h + "." + p));
+  }
+
+  return {
+    async fetch(request, env) {
+      const url = new URL(request.url);
+      if (url.pathname !== "/sync" || url.search) return fail("not_found", 404);
+      if (request.method !== "POST") return fail("method_not_allowed", 405);
+      if (!await authorized(request).catch(() => false)) return fail("unauthorized", 401);
+      let body;
+      try {
+        body = await validateBody(await readBody(request));
+      } catch {
+        return fail("invalid_catalog", 400);
+      }
+      try {
+        return await synchronize(env.DB, body);
+      } catch {
+        return fail("catalog_sync_failed", 503);
+      }
+    },
+  };
+}
+
+export default buildCatalogSync();
