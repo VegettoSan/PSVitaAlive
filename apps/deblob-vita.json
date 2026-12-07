@@ -39,5 +39,7 @@
       "rq": false
     }
   ],
-  "ss": []
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/deblob-vita/icon0.png"
+  ]
 }
