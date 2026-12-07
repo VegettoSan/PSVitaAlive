@@ -454,10 +454,16 @@ def main():
                 rows.append({"app_id": app_id, "status": "SOURCE_REVIEW", "reason": "Unsupported media provider"})
             else:
                 key = hashlib.sha256((app_id + "\n" + url).encode()).hexdigest()
-                tasks.append((key not in state["pending"], path, url, target))
-    tasks.sort(key=lambda x: (x[0], str(x[1]), x[2]))
+                try:
+                    reviewed = reviewed_artwork(root, app_id, url) is not None
+                except Deferred as exc:
+                    rows.append({"app_id": app_id, "status": exc.status, "reason": exc.reason})
+                    continue
+                tasks.append((key not in state["pending"], not reviewed, path, url, target))
+    # Recover in-flight writes first, then handle exact reviewed replacements.
+    tasks.sort(key=lambda x: (x[0], x[1], str(x[2]), x[3]))
     deadline = time.monotonic() + 5 * 60
-    for idx, (_, path, url, target) in enumerate(tasks):
+    for idx, (_, _, path, url, target) in enumerate(tasks):
         if not args.execute:
             rows.append({"app_id": path.stem, "status": "PREVIEW", "identifier": target})
             continue
