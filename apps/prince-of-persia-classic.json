@@ -17,17 +17,17 @@
     "rpg",
     "strategy"
   ],
-  "v": "01.55",
-  "vd": "2026-11-04",
+  "v": "01.60",
+  "vd": "2026-12-07",
   "req": "- (Recommended) Make sure that you are either on 3.60 enso or 3.65 enso firmware version. Other versions may work too, but no support are provided for them! - Install or update kubridge and FdFix by copying kubridge.skprx and fd_fix.skprx to your taiHEN plugins folder - Make sure you have libshacccg.suprx in the ur0:/data/ folder on your console. If you don't, use ShaRKBR33D to get it quickly and easily.",
-  "sz": 3323986,
+  "sz": 3220978,
   "st": "Verified",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/ppc-psvita/popclassic-v01.55.vpk",
-      "sz": 3323986,
+      "u": "https://github.com/MetalSyntax/prince-of-persia-classic-psvita-port/releases/download/v01.60/popclassic.vpk",
+      "sz": 3220978,
       "rec": true
     },
     {
