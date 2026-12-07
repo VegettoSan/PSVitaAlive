@@ -1,0 +1,56 @@
+{
+  "app_id": "ico-vita",
+  "identifier": "psvitaalive-ico-vita",
+  "source_url": "https://github.com/Rinnegatamante/ICO-Vita/releases/download/v.1.1/ICO-Vita.vpk",
+  "files": {
+    "ico-vita v.1.1.vpk": {
+      "size": 5896447,
+      "md5": "072eee516c2cd6fb2f3e58541fa387ec",
+      "sha256": "914c12cb2b7bea934ce3864266e7be97eee2805f4dedc489bbda47a636a3e504"
+    },
+    "icon0.png": {
+      "size": 11695,
+      "md5": "c369e2b47d991b71c788c13aa691cbd8",
+      "sha256": "ad44e50757d0f131a5dd7025951274c2e3697335d9d77ffc7de6bd0cf4b58604"
+    },
+    "shot_01.png": {
+      "size": 238387,
+      "md5": "7a32585dd108cfe9fa37318e18eecc74",
+      "sha256": "ec53582a6a44d96f3c9fef14f6ba10d9040708e5106f9c828c9a78c129e388fb"
+    },
+    "shot_02.png": {
+      "size": 211843,
+      "md5": "b1fe965a5432e28f27c7d126cb108a80",
+      "sha256": "e12f986a38bb29213aaf93fe9d6a6bf7efdc2c8f0b2950e44ae9b07705d9a4de"
+    },
+    "SOURCES.txt": {
+      "size": 804,
+      "md5": "df3f6d6e62e797a9667dd90551b337a2",
+      "sha256": "4c0c4a1e14e1dab28852483f23b56d1380d318d7f2aa8f1b46f8fe16c1f38dab"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ico-vita/ad44e50757d0f131a5dd7025951274c2e3697335d9d77ffc7de6bd0cf4b58604.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ico-vita/ec53582a6a44d96f3c9fef14f6ba10d9040708e5106f9c828c9a78c129e388fb.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ico-vita/e12f986a38bb29213aaf93fe9d6a6bf7efdc2c8f0b2950e44ae9b07705d9a4de.png": "shot_02.png"
+  },
+  "attempted": [
+    "ico-vita v.1.1.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-07T18:03:26+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "ICOV00001",
+    "name": "ICO",
+    "search_title": "ICO",
+    "version": "v.1.1",
+    "repo": "Rinnegatamante/ICO-Vita",
+    "tag": "v.1.1",
+    "asset": "ICO-Vita.vpk",
+    "url": "https://github.com/Rinnegatamante/ICO-Vita/releases/download/v.1.1/ICO-Vita.vpk",
+    "size": 5896447,
+    "sha256": "914c12cb2b7bea934ce3864266e7be97eee2805f4dedc489bbda47a636a3e504",
+    "creator": "Rinnegatamante"
+  }
+}
