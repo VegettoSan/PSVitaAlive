@@ -280,9 +280,9 @@
     "aids": [
       "buyukcaglar"
     ],
-    "cid": "emulators",
+    "cid": "ports",
     "sids": [
-      "other"
+      "racing"
     ],
     "req": "- The downloads contain no game data. You need your own copy of the game (a PC disc) and the free\n- PS Vita: copy the same four to ux0:data/NFS3/GAME/.\n- NEEDS: a PS Vita or PlayStation TV with HENkaku/Enso and VitaShell, about 500 MB free on ux0:.\n- COPY THE GAME FILES (once)",
     "st": "Archive",
