@@ -89,7 +89,8 @@ public:
     /** Nonblocking: request a one-off refresh after a user download/install completes. */
     void requestUx0SpaceRefresh();
     bool showAdmissionSpaceWarning(const std::string& name,const std::string& file,
-        const std::string& mount,uint64_t required,uint64_t free,uint64_t finalEstimate,bool temporary);
+        const std::string& mount,uint64_t required,uint64_t free,uint64_t finalEstimate,bool temporary,
+        CatalogType catalog,const std::string& appId,const std::string& titleId);
     void setInstallSpaceNotice(const ::psvitaalive::InstallStatus& status) {
         installSpaceRequired_=status.spaceRequired; installSpaceFree_=status.spaceFree;
         installSpaceEstimate_=status.spaceFinalEstimate; installSpaceTemporary_=status.spaceTemporary;
@@ -472,6 +473,7 @@ private:
     bool archiveWarningDownload_ = false;
     // QR/Web handoff: only the displayed symbol occupies VRAM.
     bool webQrVisible_ = false;
+    bool webQrFromSpaceWarning_ = false;
     bool webQrDiscord_ = false; // Same offline QR overlay with Discord colors.
     std::string webQrUrl_;
     std::string webQrPath_;
@@ -531,6 +533,16 @@ private:
     std::string installDisplayName_, installDisplayId_, installDisplayUrl_;
     vita2d_texture* installDisplayTexture_ = nullptr;
     std::string installProgressMessage_;
+    struct SpaceWarningWebTarget {
+        CatalogType catalog=CatalogType::Homebrew;
+        CatalogItem item;
+        bool available=false;
+    };
+    SpaceWarningWebTarget admissionSpaceWeb_,installAllSpaceWeb_,installResultSpaceWeb_;
+    SpaceWarningWebTarget makeSpaceWarningWebTarget(CatalogType catalog,const CatalogItem& item) const;
+    const SpaceWarningWebTarget* spaceWarningWebTarget() const;
+    void openSpaceWarningWeb();
+    void handleWebQrNavigation(uint32_t pressed,uint32_t nav);
     struct AdmissionSpaceNotice {
         std::string name,file,mount;
         uint64_t required=0,free=0,estimate=0;
@@ -785,6 +797,7 @@ private:
     const std::vector<std::string>& wrapDetailLines(const std::string& text, int contentWidth, bool bullets) const;
     void drawDetailLinks(const CatalogItem& item, int x, int y, int width, int& heightOut);
     void openWebQrModal();
+    void openWebQrModal(CatalogType catalog,const CatalogItem& item);
     void openDiscordQrModal();
     void closeWebQrModal();
     void drawWebQrOverlay();

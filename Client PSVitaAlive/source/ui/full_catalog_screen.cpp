@@ -101,10 +101,17 @@ constexpr int DOWNLOAD_TOUCH_BUTTON_H = 50;
 constexpr int DOWNLOAD_TOUCH_Y = 410;
 // Shared geometry for rendering and touch in the existing space warning.
 struct SpaceWarningButtons {
-    int y,h=54,storageX,storageW,closeX,closeW;
-    SpaceWarningButtons(int x,int top,int w,int hgt,bool storage):
-        y(top+hgt-88),storageX(x+28),storageW((w-78)/2),
-        closeX(storage?x+28+(w-78)/2+22:x+(w-280)/2),closeW(storage?(w-78)/2:280) {}
+    int y,h=54,storageX=0,storageW=0,webX=0,webW=0,closeX=0,closeW=0;
+    SpaceWarningButtons(int x,int top,int w,int hgt,bool storage,bool web):
+        y(top+hgt-88) {
+        const int count=1+static_cast<int>(storage)+static_cast<int>(web);
+        const int gap=count==3?12:22;
+        const int width=count==1?280:(w-56-gap*(count-1))/count;
+        int next=x+(w-(width*count+gap*(count-1)))/2;
+        if(storage){storageX=next;storageW=width;next+=width+gap;}
+        if(web){webX=next;webW=width;next+=width+gap;}
+        closeX=next;closeW=width;
+    }
 };
 constexpr int FILTER_MODAL_LIST_TOP = FILTER_MODAL_Y + 72;
 
@@ -3531,14 +3538,17 @@ void FullCatalogScreen::clearInstallDisplayItem() {
     installDisplayName_.clear();
     installDisplayId_.clear();
     installDisplayUrl_.clear();
+    installResultSpaceWeb_={};
 }
 void FullCatalogScreen::setInstallDisplayItem(const CatalogItem& item) {
     const std::string& url = item.icon.empty() ? item.cover : item.icon;
     if (item.id == installDisplayId_ && url == installDisplayUrl_ && installDisplayTexture_) {
         installDisplayName_ = item.name;
+        installResultSpaceWeb_=makeSpaceWarningWebTarget(state_.catalog,item);
         return;
     }
     clearInstallDisplayItem();
+    installResultSpaceWeb_=makeSpaceWarningWebTarget(state_.catalog,item);
     installDisplayName_ = item.name;
     installDisplayId_ = item.id;
     installDisplayUrl_ = url;
@@ -3731,12 +3741,52 @@ bool FullCatalogScreen::spaceWarningStorageAvailable() const {
         !selfUpdateBusy_.load() && !storageVisible_ && !installedDataVisible_ &&
         storageWorker_<0 && installedDataWorker_<0 && storageInstallerBusy_ && !storageInstallerBusy_();
 }
+FullCatalogScreen::SpaceWarningWebTarget FullCatalogScreen::makeSpaceWarningWebTarget(
+    CatalogType catalog,const CatalogItem& item) const {
+    SpaceWarningWebTarget target;
+    if(webPageUrl(catalog,item).empty())return target;
+    target.catalog=catalog;
+    target.item.id=item.id;
+    target.item.titleId=item.titleId;
+    target.item.linkDetails=item.linkDetails;
+    target.available=true;
+    return target;
+}
+const FullCatalogScreen::SpaceWarningWebTarget* FullCatalogScreen::spaceWarningWebTarget() const {
+    if(queueProtected_ || queueReport_ || queueVisible_ ||
+       (queueSession_ && queueSession_->protectedSession()) || selfUpdateBusy_.load())return nullptr;
+    const int mode=spaceWarningMode();
+    const SpaceWarningWebTarget* target=mode==1?&admissionSpaceWeb_:
+        mode==2?&installAllSpaceWeb_:mode==3?&installResultSpaceWeb_:nullptr;
+    return target && target->available?target:nullptr;
+}
+void FullCatalogScreen::openSpaceWarningWeb() {
+    const auto* target=spaceWarningWebTarget();
+    if(!target || webQrVisible_)return;
+    openWebQrModal(target->catalog,target->item);
+    if(webQrVisible_) {
+        webQrFromSpaceWarning_=true;
+        spaceWarningTouchAwaitRelease_=true;
+        chromeConfirmAwaitRelease_=true;
+    }
+}
 bool FullCatalogScreen::showAdmissionSpaceWarning(const std::string& name,const std::string& file,
-    const std::string& mount,uint64_t required,uint64_t free,uint64_t finalEstimate,bool temporary) {
+    const std::string& mount,uint64_t required,uint64_t free,uint64_t finalEstimate,bool temporary,
+    CatalogType catalog,const std::string& appId,const std::string& titleId) {
     if(required<=free || queueProtected_ || queueReport_ || queueVisible_ || updateCenterVisible_ ||
        storageVisible_ || installedDataVisible_ || keyboard_.active() || installProgressActive_ ||
        (state_.mode!=UiMode::FULL_CATALOG && state_.mode!=UiMode::SPLIT_DETAIL))return false;
     admissionSpaceNotice_={name,file,mount,required,free,finalEstimate,temporary,true};
+    admissionSpaceWeb_={};
+    if(catalog==state_.catalog && (!appId.empty() || !titleId.empty())) {
+        const CatalogItem* match=nullptr;
+        for(const auto& item:allItems_) {
+            if(item.id!=appId || item.titleId!=titleId)continue;
+            if(match){match=nullptr;break;}
+            match=&item;
+        }
+        if(match)admissionSpaceWeb_=makeSpaceWarningWebTarget(catalog,*match);
+    }
     touchDown_=touchMoved_=false;
     spaceWarningTouchAwaitRelease_=true;
     chromeConfirmAwaitRelease_=true;
@@ -3745,7 +3795,7 @@ bool FullCatalogScreen::showAdmissionSpaceWarning(const std::string& name,const 
 void FullCatalogScreen::closeSpaceWarning(bool storage) {
     const int mode=spaceWarningMode();
     if(!mode || (storage && !spaceWarningStorageAvailable()))return;
-    if(mode==1) admissionSpaceNotice_={};
+    if(mode==1) {admissionSpaceNotice_={};admissionSpaceWeb_={};}
     else if(mode==2) closeInstallAllWizard(true);
     else {
         if(installAcknowledge_)installAcknowledge_();
@@ -5466,6 +5516,32 @@ void FullCatalogScreen::handleTouch() {
         return x >= rx && x < rx + rw && y >= ry && y < ry + rh;
     };
 
+    // Touch drag scrolls only the right-hand instructions; QR/URL stay fixed.
+    if (webQrVisible_) {
+        if (td.reportNum <= 0) {
+            if (touchDown_ && !touchMoved_ &&
+                hit(touchStartX_, touchStartY_, WEB_QR_BTN_X, WEB_QR_BTN_Y,
+                    WEB_QR_BTN_W, WEB_QR_BTN_H))
+                closeWebQrModal();
+            touchDown_ = touchMoved_ = false;
+            return;
+        }
+        const int x = mapX(td.report[0].x), y = mapY(td.report[0].y);
+        if (!touchDown_) {
+            touchDown_ = true; touchStartX_ = x; touchStartY_ = y;
+            touchLastY_ = y;
+            touchMoved_ = false;
+        } else {
+            const int delta = touchLastY_ - y;
+            if (std::abs(x-touchStartX_) > 13 || std::abs(y-touchStartY_) > 13)
+                touchMoved_ = true;
+            if (touchStartX_ >= WEB_QR_HELP_X && touchStartX_ <= WEB_QR_HELP_X+WEB_QR_HELP_W
+                && touchStartY_ >= WEB_QR_HELP_TOP && touchStartY_ <= WEB_QR_HELP_BOTTOM)
+                scrollWebQrHelp(delta);
+            touchLastY_ = y;
+        }
+        return;
+    }
     if(const int mode=spaceWarningMode()) {
         if(td.reportNum>0) {
             const int x=mapX(td.report[0].x),y=mapY(td.report[0].y);
@@ -5476,8 +5552,10 @@ void FullCatalogScreen::handleTouch() {
             if(!moved) {
                 const int w=mode==2?820:900,h=mode==2?460:508;
                 const bool storage=spaceWarningStorageAvailable();
-                const SpaceWarningButtons b((SCREEN_W-w)/2,(SCREEN_H-h)/2,w,h,storage);
+                const bool web=spaceWarningWebTarget()!=nullptr;
+                const SpaceWarningButtons b((SCREEN_W-w)/2,(SCREEN_H-h)/2,w,h,storage,web);
                 if(storage && hit(touchStartX_,touchStartY_,b.storageX,b.y,b.storageW,b.h))closeSpaceWarning(true);
+                else if(web && hit(touchStartX_,touchStartY_,b.webX,b.y,b.webW,b.h))openSpaceWarningWeb();
                 else if(hit(touchStartX_,touchStartY_,b.closeX,b.y,b.closeW,b.h))closeSpaceWarning(false);
             }
         }
@@ -5829,32 +5907,6 @@ void FullCatalogScreen::handleTouch() {
         return;
     }
 
-    // Touch drag scrolls only the right-hand instructions; QR/URL stay fixed.
-    if (webQrVisible_) {
-        if (td.reportNum <= 0) {
-            if (touchDown_ && !touchMoved_ &&
-                hit(touchStartX_, touchStartY_, WEB_QR_BTN_X, WEB_QR_BTN_Y,
-                    WEB_QR_BTN_W, WEB_QR_BTN_H))
-                closeWebQrModal();
-            touchDown_ = touchMoved_ = false;
-            return;
-        }
-        const int x = mapX(td.report[0].x), y = mapY(td.report[0].y);
-        if (!touchDown_) {
-            touchDown_ = true; touchStartX_ = x; touchStartY_ = y;
-            touchLastY_ = y;
-            touchMoved_ = false;
-        } else {
-            const int delta = touchLastY_ - y;
-            if (std::abs(x-touchStartX_) > 13 || std::abs(y-touchStartY_) > 13)
-                touchMoved_ = true;
-            if (touchStartX_ >= WEB_QR_HELP_X && touchStartX_ <= WEB_QR_HELP_X+WEB_QR_HELP_W
-                && touchStartY_ >= WEB_QR_HELP_TOP && touchStartY_ <= WEB_QR_HELP_BOTTOM)
-                scrollWebQrHelp(delta);
-            touchLastY_ = y;
-        }
-        return;
-    }
     // Compact filter modal: consumes all front touch, including drags and taps outside.
     if (filterModalOpen_) {
         constexpr int x = FILTER_MODAL_X, y = FILTER_MODAL_Y;
@@ -7771,7 +7823,7 @@ void FullCatalogScreen::handleInput(){
     if (panelRevealActive()) return;
     if(queueVisible_) { handleQueueInput(framePressed, controllerPad.buttons | leftStickNavMask(controllerPad)); return; }
     if (chromeConfirmAwaitRelease_) {
-        if (controllerPad.buttons & (SCE_CTRL_CROSS | SCE_CTRL_CIRCLE | SCE_CTRL_START))
+        if (controllerPad.buttons & (SCE_CTRL_CROSS | SCE_CTRL_CIRCLE | SCE_CTRL_START | SCE_CTRL_TRIANGLE))
             return;
         chromeConfirmAwaitRelease_ = false;
     }
@@ -7792,9 +7844,25 @@ void FullCatalogScreen::handleInput(){
     }
     communityHeldDirections_=0;
     communityRepeatAtUs_=0;
+    // The child QR owns input while the original warning remains intact.
+    if(webQrFromSpaceWarning_ && webQrVisible_) {
+        const uint32_t held=(controllerPad.buttons&NAV_DIRECTION_MASK)|leftStickNavMask(controllerPad);
+        static uint32_t previous=0;
+        static uint64_t repeatAt=0;
+        const uint32_t direct=(framePressed&NAV_DIRECTION_MASK)|(held&~previous);
+        const uint64_t now=sceKernelGetProcessTimeWide();
+        uint32_t repeat=0;
+        if(!held)repeatAt=0;
+        else if(direct)repeatAt=now+DIRECTION_REPEAT_DELAY_US;
+        else if(repeatAt && now>=repeatAt){repeat=held;repeatAt=now+DIRECTION_REPEAT_INTERVAL_US;}
+        previous=held;
+        handleWebQrNavigation(framePressed,direct|repeat);
+        return;
+    }
     if(spaceWarningMode() && !storageVisible_ && !installedDataVisible_) {
         if(framePressed&SCE_CTRL_CIRCLE)closeSpaceWarning(false);
         else if(framePressed&SCE_CTRL_CROSS && spaceWarningStorageAvailable())closeSpaceWarning(true);
+        else if(framePressed&SCE_CTRL_TRIANGLE)openSpaceWarningWeb();
         return;
     }
     if(updateCenterVisible_) {handleUpdateInput(framePressed,controllerPad.buttons|leftStickNavMask(controllerPad));return;}
@@ -8011,11 +8079,7 @@ if (!themeSetupVisible_ && !newsVisible_ &&
     openStorageMenu(); return; // controller / PS TV access to the UX0 footer
 }
 if(webQrVisible_){
-    if(pressed&(SCE_CTRL_CIRCLE|SCE_CTRL_CROSS))closeWebQrModal();
-    else if(nav&SCE_CTRL_UP)scrollWebQrHelp(-49);
-    else if(nav&SCE_CTRL_DOWN)scrollWebQrHelp(49);
-    else if((nav&SCE_CTRL_LEFT)&&webQrUrlScrollLine_>0)--webQrUrlScrollLine_;
-    else if((nav&SCE_CTRL_RIGHT)&&webQrUrlScrollLine_+WEB_QR_URL_VISIBLE_LINES<(int)webQrUrlLines_.size())++webQrUrlScrollLine_;
+    handleWebQrNavigation(pressed,nav);
     return;
 }if(gProtectionActive&&(pressed!=0||direct!=0)){protectionDismiss();return;}if(themeSetupVisible_){
     const int themeCount=static_cast<int>(::psvitaalive::ColorTheme::Count);
@@ -10316,14 +10380,23 @@ void FullCatalogScreen::drawCatalogPanel(int x,int y,int w,int h,bool split){
 
 void FullCatalogScreen::wrapText(const std::string&t,int max,std::vector<std::string>&out)const{out.clear();std::string cur;for(char c:t){if(c=='\n'){out.push_back(cur);cur.clear();continue;}if((int)cur.size()>=max&&c==' '){out.push_back(cur);cur.clear();continue;}cur.push_back(c);if((int)cur.size()>=max){out.push_back(cur);cur.clear();}}if(!cur.empty())out.push_back(cur);}void FullCatalogScreen::drawTextLines(const std::vector<std::string>&l,int x,int y,int lh,unsigned col,float sc,int start,int max,int top,int bottom){int first=std::max(0,start),last=std::min((int)l.size(),first+max),dy=y+first*lh;for(int i=first;i<last;++i){if(dy>=top&&dy<=bottom)::psvitaalive::ui::uiDrawText(&font_,x,dy,col,sc,l[i].c_str());dy+=lh;}}
 
+void FullCatalogScreen::handleWebQrNavigation(uint32_t pressed,uint32_t nav) {
+    if(pressed&(SCE_CTRL_CIRCLE|SCE_CTRL_CROSS))closeWebQrModal();
+    else if(nav&SCE_CTRL_UP)scrollWebQrHelp(-49);
+    else if(nav&SCE_CTRL_DOWN)scrollWebQrHelp(49);
+    else if((nav&SCE_CTRL_LEFT)&&webQrUrlScrollLine_>0)--webQrUrlScrollLine_;
+    else if((nav&SCE_CTRL_RIGHT)&&webQrUrlScrollLine_+WEB_QR_URL_VISIBLE_LINES<(int)webQrUrlLines_.size())++webQrUrlScrollLine_;
+}
 void FullCatalogScreen::scrollWebQrHelp(int direction) {
     webQrHelpScroll_ = std::max(0, std::min(webQrHelpMaxScroll_, webQrHelpScroll_ + direction));
 }
 void FullCatalogScreen::openWebQrModal() {
     const int index = selectedIndex();
     if (index < 0 || installProgressActive_ || catalogLoading_) return;
-    const CatalogItem& item = catalogView()[index];
-    const std::string url = webPageUrl(state_.catalog, item);
+    openWebQrModal(state_.catalog,catalogView()[index]);
+}
+void FullCatalogScreen::openWebQrModal(CatalogType catalog,const CatalogItem& item) {
+    const std::string url = webPageUrl(catalog, item);
     if (url.empty()) {
         showToast(::psvitaalive::L("WEB_QR_INVALID"), 3000);
         return;
@@ -10337,7 +10410,7 @@ void FullCatalogScreen::openWebQrModal() {
     // Prepare both text columns once. No wrapping, link classification or
     // allocation runs in the frame renderer while the modal is open.
     webQrUrlLines_ = wrapTextToWidth(&font_, WEB_QR_URL_FONT_SCALE, webQrUrl_, WEB_QR_URL_TEXT_W);
-    const auto steps = makeWebQrGuide(state_.catalog, item);
+    const auto steps = makeWebQrGuide(catalog, item);
     auto appendLines = [&](const std::string& text, bool heading) {
         const float scale = heading ? 0.82f : 0.72f;
         const auto wrapped = wrapTextToWidth(&font_, scale, text, WEB_QR_HELP_W - 26);
@@ -10441,6 +10514,12 @@ void FullCatalogScreen::openDiscordQrModal() {
 }
 
 void FullCatalogScreen::closeWebQrModal() {
+    if(webQrFromSpaceWarning_) {
+        spaceWarningTouchAwaitRelease_=true;
+        chromeConfirmAwaitRelease_=true;
+        touchDown_=touchMoved_=false;
+    }
+    webQrFromSpaceWarning_=false;
     if (webQrTexture_) {
         scheduleTextureFree(webQrTexture_); // never free while GPU may still render previous frame
         webQrTexture_ = nullptr;
@@ -12759,6 +12838,7 @@ void FullCatalogScreen::openInstallAllWizard() {
     installAllRevisionUpdate_ = action == PrimaryAction::UpdateAll;
     installAllDataOnly_ = action == PrimaryAction::UpdateData;
     installAllItemIndex_ = i;
+    installAllSpaceWeb_=makeSpaceWarningWebTarget(state_.catalog,item);
     installAllChosenDownload_ = -1;
     installAllChosenGameFiles_ = -1;
     installAllChosenDataFiles_ = -1;
@@ -12807,6 +12887,7 @@ void FullCatalogScreen::closeInstallAllWizard(bool cancel) {
     // cancellation is processed by installAllTryAdvanceFromProgress().
     if (installAllPhase_ == InstallAllPhase::Running) return;
     installAllPhase_ = InstallAllPhase::Hidden;
+    installAllSpaceWeb_={};
     installAllOptions_.clear();
     installAllPluginCandidates_.clear();
     installAllPluginCandidateInstalled_.clear();
@@ -13730,7 +13811,8 @@ void FullCatalogScreen::drawSpaceWarningBody(int x,int y,int w,int h,int start,
     uint64_t required,uint64_t free,uint64_t estimate,bool temporary,bool unreadable,
     const std::string& mount,unsigned emphasis) {
     const bool storage=spaceWarningStorageAvailable();
-    const SpaceWarningButtons b(x,y,w,h,storage);
+    const bool web=spaceWarningWebTarget()!=nullptr;
+    const SpaceWarningButtons b(x,y,w,h,storage,web);
     const int inner=w-56;
     std::vector<std::pair<std::string,unsigned>> rows;
     rows.emplace_back(::psvitaalive::L(unreadable?"ALL_SPACE_READ_FAILED":
@@ -13768,6 +13850,13 @@ void FullCatalogScreen::drawSpaceWarningBody(int x,int y,int w,int h,int start,
         skin::surface(skin::ui_atlas::ui_button_primary,b.storageX,b.y,b.storageW,b.h,ACCENT);
         skin::action(&font_,b.storageX,b.y,b.storageW,b.h,BG,1.02f,skin::controls_atlas::ctrl_cross_classic,
             ::psvitaalive::L("STORAGE_OPEN_HINT"),::psvitaalive::L("STORAGE_OPEN_HINT"));
+    }
+    if(web) {
+        skin::surface(skin::ui_atlas::ui_button_secondary,b.webX,b.y,b.webW,b.h,SURFACE2);
+        skin::focus(b.webX,b.y,b.webW,b.h,BORDER);
+        const char* label=::psvitaalive::L("SPACE_WARN_WEB");
+        skin::action(&font_,b.webX,b.y,b.webW,b.h,WHITE,1.02f,
+            skin::controls_atlas::ctrl_triangle_classic,label,label);
     }
     skin::surface(skin::ui_atlas::ui_button_secondary,b.closeX,b.y,b.closeW,b.h,SURFACE2);
     skin::focus(b.closeX,b.y,b.closeW,b.h,BORDER);
@@ -15097,12 +15186,13 @@ void FullCatalogScreen::drawPluginRebootOverlay() {
         ::psvitaalive::L(::psvitaalive::TextId::PluginRebootFooter), w - 56);
 }
 
-void FullCatalogScreen::drawFullCatalog(){startSkinFrame();vita2d_set_clear_color(BG);vita2d_clear_screen();drawHeader(SCREEN_W);drawTabs(SCREEN_W);drawCatalogPanel(0,HEADER_H+TABS_H,SCREEN_W,SCREEN_H-HEADER_H-TABS_H-FOOTER_H,false);drawFooterBar(&font_, navigationFocus_.visible && navigationFocus_.zone != FocusZone::Catalog && chromeNavigationAvailable() ? ::psvitaalive::L("NAV_CHROME_HINT") : ::psvitaalive::L(::psvitaalive::TextId::FooterCatalog),updateChipVisible());drawReportChip();drawDiscordChip();drawUpdateChip();drawQueueChip();drawChromeFocus(FocusZone::Footer,3,SCREEN_W-UX0_FOOTER_PANEL_W-6,SCREEN_H-FOOTER_H+2,UX0_FOOTER_PANEL_W,FOOTER_H-4);if(catalogLoading_||installProgressActive_||catalogSplashAlpha_>0.01f)drawLoadingOverlay();if(newsVisible_)drawNewsOverlay();if(themeSetupVisible_)drawThemeSetupOverlay();if(reportConfirmVisible_)drawReportConfirmOverlay();if(dataRequestConfirmVisible_)drawDataRequestConfirmOverlay();if(installAllPhase_!=InstallAllPhase::Hidden&&installAllPhase_!=InstallAllPhase::Running)drawInstallAllOverlay();if(essentialPluginsModal_)drawEssentialPluginsOverlay();if(pspSetupModal_)drawPspSetupOverlay();if(pluginRebootModal_)drawPluginRebootOverlay();if(pluginChoiceModal_||installAllPhase_==InstallAllPhase::PickPlugin)drawPluginChoiceOverlay();if(filterModalOpen_)drawFilterOverlay();if(!catalogError_.empty())::psvitaalive::ui::uiDrawText(&font_,18,HEADER_H+TABS_H+26,ACCENT,.66f,catalogError_.c_str());drawToast();drawWebQrOverlay();if(archiveWarningVisible_)drawArchiveServiceOverlay();finishUiFrame();}void FullCatalogScreen::drawSplitDetail(){startSkinFrame();vita2d_set_clear_color(BG);vita2d_clear_screen();drawHeader(SCREEN_W);drawTabs(SCREEN_W);int top=HEADER_H+TABS_H,hh=SCREEN_H-HEADER_H-TABS_H-FOOTER_H,lw=CATALOG_PANEL_W;drawCatalogPanel(0,top,lw,hh,true);drawDetailPanel(lw,top,SCREEN_W-lw,hh);vita2d_draw_rectangle(lw-1,top,2,hh,BORDER);drawFooterBar(&font_, navigationFocus_.visible && navigationFocus_.zone != FocusZone::Catalog && chromeNavigationAvailable() ? ::psvitaalive::L("NAV_CHROME_HINT") : (state_.activePanel==UiPanel::Catalog ? ::psvitaalive::L(::psvitaalive::TextId::FooterDetailList) : (gallery_.focused?::psvitaalive::L("GALLERY_FOCUS_HINT") : ::psvitaalive::L("COMM_DETAIL_HINT"))),updateChipVisible());drawReportChip();drawDiscordChip();drawUpdateChip();drawQueueChip();drawChromeFocus(FocusZone::Footer,3,SCREEN_W-UX0_FOOTER_PANEL_W-6,SCREEN_H-FOOTER_H+2,UX0_FOOTER_PANEL_W,FOOTER_H-4);if(catalogLoading_||installProgressActive_||catalogSplashAlpha_>0.01f)drawLoadingOverlay();if(newsVisible_)drawNewsOverlay();if(themeSetupVisible_)drawThemeSetupOverlay();if(reportConfirmVisible_)drawReportConfirmOverlay();if(dataRequestConfirmVisible_)drawDataRequestConfirmOverlay();if(installAllPhase_!=InstallAllPhase::Hidden&&installAllPhase_!=InstallAllPhase::Running)drawInstallAllOverlay();if(essentialPluginsModal_)drawEssentialPluginsOverlay();if(pspSetupModal_)drawPspSetupOverlay();if(pluginRebootModal_)drawPluginRebootOverlay();if(pluginChoiceModal_||installAllPhase_==InstallAllPhase::PickPlugin)drawPluginChoiceOverlay();drawWebQrOverlay();if(savedZipActionVisible_)drawSavedZipActionOverlay();if(gallery_.modalActive())drawGalleryViewer();if(archiveWarningVisible_)drawArchiveServiceOverlay();drawToast();finishUiFrame();}void FullCatalogScreen::drawOpeningDetail(){float p=transitionProgress();int lw=SCREEN_W-(int)(DETAIL_PANEL_W*p),rw=SCREEN_W-lw;startSkinFrame();vita2d_set_clear_color(BG);vita2d_clear_screen();drawHeader(SCREEN_W);drawTabs(SCREEN_W);int top=HEADER_H+TABS_H,hh=SCREEN_H-HEADER_H-TABS_H-FOOTER_H;drawCatalogPanel(0,top,lw,hh,true);if(rw>0)drawDetailPanel(lw,top,rw,hh);finishUiFrame();}void FullCatalogScreen::drawClosingDetail(){float p=1.0f-transitionProgress();int lw=SCREEN_W-(int)(DETAIL_PANEL_W*p),rw=SCREEN_W-lw;startSkinFrame();vita2d_set_clear_color(BG);vita2d_clear_screen();drawHeader(SCREEN_W);drawTabs(SCREEN_W);int top=HEADER_H+TABS_H,hh=SCREEN_H-HEADER_H-TABS_H-FOOTER_H;drawCatalogPanel(0,top,lw,hh,true);if(rw>0)drawDetailPanel(lw,top,SCREEN_W-lw,hh);finishUiFrame();}void FullCatalogScreen::finishUiFrame(){
+void FullCatalogScreen::drawFullCatalog(){startSkinFrame();vita2d_set_clear_color(BG);vita2d_clear_screen();drawHeader(SCREEN_W);drawTabs(SCREEN_W);drawCatalogPanel(0,HEADER_H+TABS_H,SCREEN_W,SCREEN_H-HEADER_H-TABS_H-FOOTER_H,false);drawFooterBar(&font_, navigationFocus_.visible && navigationFocus_.zone != FocusZone::Catalog && chromeNavigationAvailable() ? ::psvitaalive::L("NAV_CHROME_HINT") : ::psvitaalive::L(::psvitaalive::TextId::FooterCatalog),updateChipVisible());drawReportChip();drawDiscordChip();drawUpdateChip();drawQueueChip();drawChromeFocus(FocusZone::Footer,3,SCREEN_W-UX0_FOOTER_PANEL_W-6,SCREEN_H-FOOTER_H+2,UX0_FOOTER_PANEL_W,FOOTER_H-4);if(catalogLoading_||installProgressActive_||catalogSplashAlpha_>0.01f)drawLoadingOverlay();if(newsVisible_)drawNewsOverlay();if(themeSetupVisible_)drawThemeSetupOverlay();if(reportConfirmVisible_)drawReportConfirmOverlay();if(dataRequestConfirmVisible_)drawDataRequestConfirmOverlay();if(installAllPhase_!=InstallAllPhase::Hidden&&installAllPhase_!=InstallAllPhase::Running)drawInstallAllOverlay();if(essentialPluginsModal_)drawEssentialPluginsOverlay();if(pspSetupModal_)drawPspSetupOverlay();if(pluginRebootModal_)drawPluginRebootOverlay();if(pluginChoiceModal_||installAllPhase_==InstallAllPhase::PickPlugin)drawPluginChoiceOverlay();if(filterModalOpen_)drawFilterOverlay();if(!catalogError_.empty())::psvitaalive::ui::uiDrawText(&font_,18,HEADER_H+TABS_H+26,ACCENT,.66f,catalogError_.c_str());drawToast();if(!webQrFromSpaceWarning_)drawWebQrOverlay();if(archiveWarningVisible_)drawArchiveServiceOverlay();finishUiFrame();}void FullCatalogScreen::drawSplitDetail(){startSkinFrame();vita2d_set_clear_color(BG);vita2d_clear_screen();drawHeader(SCREEN_W);drawTabs(SCREEN_W);int top=HEADER_H+TABS_H,hh=SCREEN_H-HEADER_H-TABS_H-FOOTER_H,lw=CATALOG_PANEL_W;drawCatalogPanel(0,top,lw,hh,true);drawDetailPanel(lw,top,SCREEN_W-lw,hh);vita2d_draw_rectangle(lw-1,top,2,hh,BORDER);drawFooterBar(&font_, navigationFocus_.visible && navigationFocus_.zone != FocusZone::Catalog && chromeNavigationAvailable() ? ::psvitaalive::L("NAV_CHROME_HINT") : (state_.activePanel==UiPanel::Catalog ? ::psvitaalive::L(::psvitaalive::TextId::FooterDetailList) : (gallery_.focused?::psvitaalive::L("GALLERY_FOCUS_HINT") : ::psvitaalive::L("COMM_DETAIL_HINT"))),updateChipVisible());drawReportChip();drawDiscordChip();drawUpdateChip();drawQueueChip();drawChromeFocus(FocusZone::Footer,3,SCREEN_W-UX0_FOOTER_PANEL_W-6,SCREEN_H-FOOTER_H+2,UX0_FOOTER_PANEL_W,FOOTER_H-4);if(catalogLoading_||installProgressActive_||catalogSplashAlpha_>0.01f)drawLoadingOverlay();if(newsVisible_)drawNewsOverlay();if(themeSetupVisible_)drawThemeSetupOverlay();if(reportConfirmVisible_)drawReportConfirmOverlay();if(dataRequestConfirmVisible_)drawDataRequestConfirmOverlay();if(installAllPhase_!=InstallAllPhase::Hidden&&installAllPhase_!=InstallAllPhase::Running)drawInstallAllOverlay();if(essentialPluginsModal_)drawEssentialPluginsOverlay();if(pspSetupModal_)drawPspSetupOverlay();if(pluginRebootModal_)drawPluginRebootOverlay();if(pluginChoiceModal_||installAllPhase_==InstallAllPhase::PickPlugin)drawPluginChoiceOverlay();if(!webQrFromSpaceWarning_)drawWebQrOverlay();if(savedZipActionVisible_)drawSavedZipActionOverlay();if(gallery_.modalActive())drawGalleryViewer();if(archiveWarningVisible_)drawArchiveServiceOverlay();drawToast();finishUiFrame();}void FullCatalogScreen::drawOpeningDetail(){float p=transitionProgress();int lw=SCREEN_W-(int)(DETAIL_PANEL_W*p),rw=SCREEN_W-lw;startSkinFrame();vita2d_set_clear_color(BG);vita2d_clear_screen();drawHeader(SCREEN_W);drawTabs(SCREEN_W);int top=HEADER_H+TABS_H,hh=SCREEN_H-HEADER_H-TABS_H-FOOTER_H;drawCatalogPanel(0,top,lw,hh,true);if(rw>0)drawDetailPanel(lw,top,rw,hh);finishUiFrame();}void FullCatalogScreen::drawClosingDetail(){float p=1.0f-transitionProgress();int lw=SCREEN_W-(int)(DETAIL_PANEL_W*p),rw=SCREEN_W-lw;startSkinFrame();vita2d_set_clear_color(BG);vita2d_clear_screen();drawHeader(SCREEN_W);drawTabs(SCREEN_W);int top=HEADER_H+TABS_H,hh=SCREEN_H-HEADER_H-TABS_H-FOOTER_H;drawCatalogPanel(0,top,lw,hh,true);if(rw>0)drawDetailPanel(lw,top,SCREEN_W-lw,hh);finishUiFrame();}void FullCatalogScreen::finishUiFrame(){
     // The catalog/background, existing modals and keyboard share one frame.
     // Keyboard input owns the controls, so the catalog is drawn without
     // updating input, animations or new image textures underneath.
     drawQueueArrival();
     if(admissionSpaceNotice_.visible)drawAdmissionSpaceWarning();
+    if(webQrFromSpaceWarning_)drawWebQrOverlay();
     if(keyboard_.active())
         keyboard_.drawOverlay(&font_, {BG,SURFACE,SURFACE2,BORDER,TEXT,DIM,ACCENT});
     finishPanelFrame();
@@ -16861,7 +16951,7 @@ void FullCatalogScreen::openArchiveServiceWarningIfReady() {
     if (catalogLoading_ || catalogSplashAlpha_ > 0.01f || installProgressActive_ ||
         themeSetupVisible_ || newsVisible_ || essentialPluginsModal_ ||
         essentialInstallRunning_ || pluginRebootModal_ || pspSetupModal_ ||
-        filterModalOpen_ || webQrVisible_ || reportConfirmVisible_ ||
+        filterModalOpen_ || webQrVisible_ || admissionSpaceNotice_.visible || reportConfirmVisible_ ||
         dataRequestConfirmVisible_ || communityVisible_ || keyboard_.active() ||
         (installAllPhase_ != InstallAllPhase::Hidden &&
          installAllPhase_ != InstallAllPhase::Running) ||

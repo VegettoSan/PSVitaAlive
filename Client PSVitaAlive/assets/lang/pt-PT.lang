@@ -973,6 +973,7 @@ GALLERY_VIEW_HINT=← → Mudar imagem
 
 # Capacity notice (existing installer dialog)
 SPACE_WARN_TITLE=Espaço insuficiente
+SPACE_WARN_WEB=Descarregar pela web
 SPACE_WARN_EXPLAIN=É necessário cerca do dobro do tamanho da transferência para extrair e instalar corretamente.
 SPACE_WARN_TEMPORARY=O espaço adicional só é necessário durante a instalação.
 SPACE_WARN_REQUIRED=Espaço necessário

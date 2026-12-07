@@ -376,6 +376,8 @@ int main(){
         psvitaalive::diagnostics::log("[Queue] admission request steps="+std::to_string(job.steps.size())+
             " provisional="+std::to_string(job.provisionalSpace)+" exclusiveTail="+std::to_string(job.exclusiveTail));
         const std::string warningName=job.name;
+        const auto warningCatalog=static_cast<psvitaalive::ui::CatalogType>(job.catalogType);
+        const std::string warningAppId=job.appId, warningTitleId=job.titleId;
         const std::string warningFile=job.steps.size()==1?job.steps.front().fileName:std::string();
         bool temporary=false, finalKnown=!job.steps.empty();
         uint64_t finalEstimate=0;
@@ -403,7 +405,7 @@ int main(){
                 for(size_t i=0;i<result.required.size();++i) {
                     if(result.required[i]<=result.free[i])continue;
                     if(screen.showAdmissionSpaceWarning(warningName,warningFile,mounts[i],result.required[i],result.free[i],
-                        finalEstimate,temporary))return 0;
+                        finalEstimate,temporary,warningCatalog,warningAppId,warningTitleId))return 0;
                     break;
                 }
                 screen.showToast(psvitaalive::L(temporary?"SPACE_WARN_SHORT":"SPACE_WARN_TITLE"),5600);

@@ -973,6 +973,7 @@ GALLERY_VIEW_HINT=← → Сменить снимок
 
 # Capacity notice (existing installer dialog)
 SPACE_WARN_TITLE=Недостаточно места
+SPACE_WARN_WEB=Скачать с сайта
 SPACE_WARN_EXPLAIN=Для правильной распаковки и установки нужно примерно вдвое больше места, чем размер загрузки.
 SPACE_WARN_TEMPORARY=Дополнительное место нужно только во время установки.
 SPACE_WARN_REQUIRED=Требуемое место

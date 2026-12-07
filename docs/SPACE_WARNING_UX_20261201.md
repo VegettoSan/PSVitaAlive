@@ -30,9 +30,10 @@ La cifra necesaria y la libre proceden de la misma comprobación rechazada; la d
 ### Controles y presentación
 
 - **X / Administrar espacio:** solo cuando la operación y la sesión lo permiten; cierra primero el aviso, abre el administrador habitual del catálogo activo, y al salir vuelve a la navegación normal. No inicia ni repite descargas automáticamente.
+- **Triángulo / Descargar desde la web:** si existe una ficha web identificada, abre el modal QR existente (QR, URL y guía de instalación), sin cerrar ni reconocer el aviso. Al cerrar el QR por mando o toque se regresa al aviso original, con sus cifras intactas. No inicia una descarga ni altera reservas. Se oculta si no se puede identificar la ficha o la sesión está protegida.
 - **Círculo / Cerrar:** descarta el aviso. En las rutas de resultado del instalador conserva el reconocimiento del resultado; en Install All cierra el wizard rechazado.
 - Pantalla táctil: mismas coordenadas que el render, consumo de la pulsación y liberación para no activar controles subyacentes.
-- Se reutilizan `skin::surface`, `skin::focus` y `skin::action` con sprites clásicos Cross/Circle. Nombre 0.98f, título 1.28f (admisión), cuerpo inicial 1.05f con ajuste por ancho y altura y escala de usuario, acciones 1.02f. Las dos acciones miden 54 px de alto; el cierre queda centrado si no se ofrece Storage.
+- Se reutilizan `skin::surface`, `skin::focus` y `skin::action` con sprites clásicos Cross/Circle. Nombre 0.98f, título 1.28f (admisión), cuerpo inicial 1.05f con ajuste por ancho y altura y escala de usuario, acciones 1.02f. Las acciones miden 54 px de alto. Tres acciones se distribuyen en una fila con separación de 12 px; dos mantienen 22 px y una queda centrada. Se reutilizan Cross, Triangle y Circle y la misma geometría para render y toque.
 - El wizard legado de Install All mantiene su panel de 820 × 460 y reutiliza el cuerpo. Si no puede leerse el espacio, no mostrar cifras ficticias; preservar el error y las barreras. Los errores de ejecución sin cantidades estructuradas conservan mensaje genérico. La recuperación ZIP no se reemplaza por este aviso.
 
 ## Caso 2 — descarga nueva rechazada con descargas pendientes
@@ -80,3 +81,9 @@ No se modifican las políticas de capacidad, extracción, transferencia, persist
 6. Probar los ocho idiomas, tamaños y estilos configurables, temas y Vita/PSTV. Comprobar que el toast no se trunca al límite de cuatro líneas y que textos/botones del modal no se superponen. Los tamaños y saltos de línea de las simulaciones en chat no son capturas reales.
 
 No se publica ni cambia una release mediante esta actualización documental.
+
+## Extensión: descarga manual desde el aviso (2026-12-07)
+
+Se reutiliza `openWebQrModal(CatalogType, const CatalogItem&)`, `webPageUrl`, la generación QR local, las instrucciones por tipo de enlace y la vida útil existente de la textura. El destino de admisión se captura antes de mover el trabajo y se resuelve por appId/titleId y catálogo, sin depender de la selección. El wizard y el instalador legado conservan el contexto de su aplicación. Solo se retienen identificadores y metadatos de enlaces para la guía. El QR se genera al solicitarlo y se libera por la ruta diferida existente. El modal hijo tiene prioridad de render e input y consume la liberación de pulsaciones/toques al abrir y cerrar. Se conserva el toast de cola protegida y las políticas de espacio, extracción y catálogos. `SPACE_WARN_WEB` está en los ocho idiomas.
+
+Validación pendiente: las tres rutas con QR válido, retorno mediante X/Círculo/toque, scroll de guía/URL, idiomas y escala de fuente, destino inválido, pulsaciones sostenidas, cola protegida y reintento manual. Compilación CI y prueba física deben confirmarse después del commit.
