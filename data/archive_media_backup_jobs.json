@@ -1,6 +1,19 @@
 {
   "schema_version": 1,
-  "pending": {},
+  "pending": {
+    "53b894c1b0f3f5a2b7fa34a32ae4be4aa1b79b7cf82083d4cdc100b7dc56910f": {
+      "app_id": "crosscraft-classic",
+      "identifier": "psvitaalive-crosscraft-classic",
+      "filename": "media_fab2a0a5058377326f4d9d5c4c265fbfdb8de238d915fa819e852e0238974d36.jpg",
+      "source_url": "https://www.rinnegatamante.eu/vitadb/screenshots/808852b117f554d12ebdfb82a88f2f44948758e9f31a1648dfcebcd4f8f1be35.png",
+      "info": {
+        "size": 708509,
+        "md5": "fa14de19431931000feb26ac8cd98648",
+        "sha256": "fab2a0a5058377326f4d9d5c4c265fbfdb8de238d915fa819e852e0238974d36"
+      },
+      "created_at": "2026-12-07T16:39:21+00:00"
+    }
+  },
   "completed": {
     "e47bea4d6998a23afd7ae2a479d192a5a78929993c1c68676fe5e5d77ebbcbfe": {
       "app_id": "crosscraft-classic",
