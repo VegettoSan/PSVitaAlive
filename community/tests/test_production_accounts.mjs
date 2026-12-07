@@ -76,7 +76,10 @@ test("production config and origin fail closed before querying D1; there are no 
    assert.equal((await t.req(path)).status,404);
   }
   assert.equal(t.readCount(),0);
-  assert.equal((await t.req(PREFIX+"health")).status,200);
+  const health=await t.req(PREFIX+"health");
+  assert.equal(health.status,200);
+  // Keep the protocol-1 Vita preflight byte-for-byte compatible with shipped VPKs.
+  assert.equal(await health.text(),'{"service":"PSVitaAlive Accounts","protocol":1}');
   const tables=t.sqlite.prepare("SELECT name FROM sqlite_master WHERE type='table'").all().map(x=>x.name);
   for(const table of ["beta_scope","beta_oauth_challenges","beta_download_trial","download_events"]){
    // 0001's dormant download_events may exist; no trigger, writer or fixtures there.

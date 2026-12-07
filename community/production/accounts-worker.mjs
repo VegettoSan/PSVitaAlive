@@ -144,7 +144,8 @@ export function buildAccounts({passkeyLibrary,validateSticker=buildStickerValida
      "Content-Security-Policy":"default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'"
     }});
    }
-   if(suffix==="health"&&method==="GET")return json({service:"PSVitaAlive Accounts",protocol:1,vita_session_policy:"persistent"});
+   // Published Vita clients check the exact protocol-1 health body before pairing.
+   if(suffix==="health"&&method==="GET")return json({service:"PSVitaAlive Accounts",protocol:1});
    if(suffix==="catalog-rankings"&&method==="GET"){
     const origin=request.headers.get("Origin");
     if(origin&&origin!==ORIGIN&&origin!==STORE)return notFound();
