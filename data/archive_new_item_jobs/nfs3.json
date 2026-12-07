@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nfs3/25f096be87ff64d5911b7063fe48110a07c593fec5cfe4be0a268e29a4538ad5.png": "shot_01.png"
   },
   "attempted": [
-    "nfs3 v1.2.vpk"
+    "nfs3 v1.2.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-07T01:56:34+00:00",
