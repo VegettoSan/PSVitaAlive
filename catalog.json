@@ -857,6 +857,47 @@
     ]
   },
   {
+    "id": "ico-vita",
+    "tid": "ICOV00001",
+    "n": "ICO",
+    "d": "Port of ICO for PSVita",
+    "ld": "Port of ICO for PSVita based off the decompilation of the PS2 build of the game.",
+    "aids": [
+      "rinnegatamante"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- Copy the content of ico-data/contents in ux0:data/ico/ so that you have:",
+    "st": "Archive",
+    "v": "v.1.1",
+    "vd": "2026-12-06",
+    "sz": 5896447,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ico-vita/ad44e50757d0f131a5dd7025951274c2e3697335d9d77ffc7de6bd0cf4b58604.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ico-vita/ec53582a6a44d96f3c9fef14f6ba10d9040708e5106f9c828c9a78c129e388fb.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ico-vita/e12f986a38bb29213aaf93fe9d6a6bf7efdc2c8f0b2950e44ae9b07705d9a4de.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1481295024",
+    "su": "https://github.com/Rinnegatamante/ICO-Vita",
+    "rp": "https://github.com/Rinnegatamante/ICO-Vita/releases/tag/v.1.1",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Rinnegatamante/ICO-Vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Rinnegatamante/ICO-Vita/releases/download/v.1.1/ICO-Vita.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "jill-ex",
     "tid": "JILLEX001",
     "n": "Jill-EX",
@@ -18077,6 +18118,50 @@
     ]
   },
   {
+    "id": "the-dark-queen-of-mortholme-psvita",
+    "tid": "MORT00001",
+    "n": "The Dark Queen of Mortholme",
+    "d": "Port of The Dark Queen Of Mortholme for PSVITA.",
+    "ld": "A patch for _The Dark Queen Of Mortholme_ to run on the PlayStation Vita. The Dark Queen Of Mortholme** is a game where you play as the Dark Queen—the most powerful being of your entire universe. Your lair is breached by an aspiring hero—a pitiful thing, easily crushed.",
+    "aids": [
+      "rocroverss"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- Place the game.pck file in ux0:app/MORT00001/.",
+    "st": "Archive",
+    "v": "1.0",
+    "vd": "2026-10-11",
+    "sz": 26360314,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/the-dark-queen-of-mortholme-psvita/02882675159fb9e3e1deefbbba2887501fdbe128bd5c1567c920937ea389579c.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/the-dark-queen-of-mortholme-psvita/2edc5bf4608c6701ad1a6455efed92984f20d9730a3dd95b5719d889d78a1511.jpg",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/the-dark-queen-of-mortholme-psvita/2a68ac5cbf5fae0a34b72feb54a4aff19f1742a21e706812e57acdedfcef7296.jpg",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/the-dark-queen-of-mortholme-psvita/9840879af8a78091d5c9a6644c7604b7d0664705d38a3c000fd3add9bcf5c5b1.jpg",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/the-dark-queen-of-mortholme-psvita/9b401094da8823e873cb3af6e42301f63e7736b50baab31d60fcf820a0aa3527.jpg",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/the-dark-queen-of-mortholme-psvita/05156a2f20866614f16c852ec73ea9bbcfdae71a4166df5a0c92cb563dd5c566.jpg"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1414312995",
+    "su": "https://github.com/Rocroverss/The-Dark-Queen-Of-Mortholme-psvita",
+    "rp": "https://github.com/Rocroverss/The-Dark-Queen-Of-Mortholme-psvita/releases/tag/v1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Rocroverss/The-Dark-Queen-Of-Mortholme-psvita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Rocroverss/The-Dark-Queen-Of-Mortholme-psvita/releases/download/v1.0/The-Dark-Queen-Of-Mortholme.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "vitairc",
     "tid": "VIRC00001",
     "n": "VitaIRC",
@@ -20007,6 +20092,50 @@
     "rp": "https://github.com/SergioSSantiago/SSSPlayer/releases"
   },
   {
+    "id": "apotris-psvita",
+    "tid": "APOT00001",
+    "n": "Apotris",
+    "d": "port of apotris psvita",
+    "ld": "Apotris** is a free multiplatform open-source block stacking game!",
+    "aids": [
+      "rocroverss"
+    ],
+    "cid": "ports",
+    "sids": [
+      "puzzle"
+    ],
+    "req": "- no data",
+    "st": "Archive",
+    "v": "1.0",
+    "vd": "2026-09-23",
+    "sz": 7874243,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/apotris-psvita/cf4271e84c36b0b22d115cabf4d6c589e66900134be05e39988fbe7d373047ce.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/apotris-psvita/6b60895e0423387fb9784a961ef11634e0828d4c9fdaa86ba4be14b3335536d2.jpg",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/apotris-psvita/a8b2d48d4455dedf4ecc42e8c9a91d1b881b35feb45ecb7247f79e7c5e457f35.jpg",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/apotris-psvita/f50690e33e44738e3dca9f707cf2b96ec7d0d30663433a36f1c96cce09d254da.jpg",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/apotris-psvita/6d9ea8514d194c51d8b3f8f43bf88e49d8fcde0dd3a070dd81ec59f0a4dccf84.jpg",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/apotris-psvita/bf6cd0c8a4f61356c90886a4f5b08b558709023fc3d9d1093038d47b7e4ff583.jpg"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1383662564",
+    "su": "https://github.com/Rocroverss/apotris-psvita",
+    "rp": "https://github.com/Rocroverss/apotris-psvita/releases/tag/v1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Rocroverss/apotris-psvita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Rocroverss/apotris-psvita/releases/download/v1.0/Apotris.v1.0-audio.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "monster-shooter",
     "tid": "MNST00001",
     "n": "Monster Shooter",
@@ -20981,6 +21110,51 @@
     "su": "https://github.com/onurkuru/skyrift",
     "rp": "https://github.com/onurkuru/skyrift/releases",
     "ua": "2026-08-13T15:34:48.327427+00:00"
+  },
+  {
+    "id": "last-train-home",
+    "tid": "LTRAIN001",
+    "n": "Last Train Home",
+    "d": "Last Train Home psvita port",
+    "ld": "Last Train Home** is a short horror-adventure game about being stuck on a train. It is loosely based on a story of the same name that its creator, hby, read on the internet. This game was submitted to MiniJam 47. The whole thing was written in C.",
+    "aids": [
+      "rocroverss"
+    ],
+    "cid": "ports",
+    "sids": [
+      "adventure",
+      "horror"
+    ],
+    "req": "- no data",
+    "st": "Archive",
+    "v": "1.0",
+    "vd": "2026-09-06",
+    "sz": 5509047,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/last-train-home/3867843da38b9f99468ff18e8dcb82dfdd6aa7dde57a17ec84eedaf7c8883d17.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/last-train-home/e0e819ef4cfec3b255ba11b12ffb5a023f1892af022ad8a4fb496edc4478a5d0.jpg",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/last-train-home/5fafc91b5bcde2c473e8bdeda469fa8889ee91cd91f9bf9955f5cb62680e10bd.jpg",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/last-train-home/1725ad1d55b2c628509a12a95ad9aa965aeac0228bf6c2adc3142dea5f6a39d2.jpg",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/last-train-home/e5651b12b46b7dba5acd9f29bed40568b00d2fe38d59ee70b08e76f25aeedaaf.jpg",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/last-train-home/25123c15cce16b5a19154a50221c7f37000d2234547a858c8c803f4dc526dd01.jpg"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1359366261",
+    "su": "https://github.com/Rocroverss/Last-Train-Home",
+    "rp": "https://github.com/Rocroverss/Last-Train-Home/releases/tag/v1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Rocroverss/Last-Train-Home"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Rocroverss/Last-Train-Home/releases/download/v1.0/last_train_home.vpk",
+        "rec": true
+      }
+    ]
   },
   {
     "id": "vagachatvita",

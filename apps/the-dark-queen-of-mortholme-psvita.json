@@ -1,0 +1,44 @@
+{
+  "id": "the-dark-queen-of-mortholme-psvita",
+  "tid": "MORT00001",
+  "n": "The Dark Queen of Mortholme",
+  "d": "Port of The Dark Queen Of Mortholme for PSVITA.",
+  "ld": "A patch for _The Dark Queen Of Mortholme_ to run on the PlayStation Vita. The Dark Queen Of Mortholme** is a game where you play as the Dark Queen—the most powerful being of your entire universe. Your lair is breached by an aspiring hero—a pitiful thing, easily crushed.",
+  "aids": [
+    "rocroverss"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- Place the game.pck file in ux0:app/MORT00001/.",
+  "st": "Archive",
+  "v": "1.0",
+  "vd": "2026-10-11",
+  "sz": 26360314,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/the-dark-queen-of-mortholme-psvita/02882675159fb9e3e1deefbbba2887501fdbe128bd5c1567c920937ea389579c.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/the-dark-queen-of-mortholme-psvita/2edc5bf4608c6701ad1a6455efed92984f20d9730a3dd95b5719d889d78a1511.jpg",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/the-dark-queen-of-mortholme-psvita/2a68ac5cbf5fae0a34b72feb54a4aff19f1742a21e706812e57acdedfcef7296.jpg",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/the-dark-queen-of-mortholme-psvita/9840879af8a78091d5c9a6644c7604b7d0664705d38a3c000fd3add9bcf5c5b1.jpg",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/the-dark-queen-of-mortholme-psvita/9b401094da8823e873cb3af6e42301f63e7736b50baab31d60fcf820a0aa3527.jpg",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/the-dark-queen-of-mortholme-psvita/05156a2f20866614f16c852ec73ea9bbcfdae71a4166df5a0c92cb563dd5c566.jpg"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1414312995",
+  "su": "https://github.com/Rocroverss/The-Dark-Queen-Of-Mortholme-psvita",
+  "rp": "https://github.com/Rocroverss/The-Dark-Queen-Of-Mortholme-psvita/releases/tag/v1.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/Rocroverss/The-Dark-Queen-Of-Mortholme-psvita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/Rocroverss/The-Dark-Queen-Of-Mortholme-psvita/releases/download/v1.0/The-Dark-Queen-Of-Mortholme.vpk",
+      "rec": true
+    }
+  ]
+}

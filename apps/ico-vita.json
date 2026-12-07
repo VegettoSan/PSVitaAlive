@@ -1,0 +1,41 @@
+{
+  "id": "ico-vita",
+  "tid": "ICOV00001",
+  "n": "ICO",
+  "d": "Port of ICO for PSVita",
+  "ld": "Port of ICO for PSVita based off the decompilation of the PS2 build of the game.",
+  "aids": [
+    "rinnegatamante"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- Copy the content of ico-data/contents in ux0:data/ico/ so that you have:",
+  "st": "Archive",
+  "v": "v.1.1",
+  "vd": "2026-12-06",
+  "sz": 5896447,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ico-vita/ad44e50757d0f131a5dd7025951274c2e3697335d9d77ffc7de6bd0cf4b58604.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ico-vita/ec53582a6a44d96f3c9fef14f6ba10d9040708e5106f9c828c9a78c129e388fb.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ico-vita/e12f986a38bb29213aaf93fe9d6a6bf7efdc2c8f0b2950e44ae9b07705d9a4de.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1481295024",
+  "su": "https://github.com/Rinnegatamante/ICO-Vita",
+  "rp": "https://github.com/Rinnegatamante/ICO-Vita/releases/tag/v.1.1",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/Rinnegatamante/ICO-Vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/Rinnegatamante/ICO-Vita/releases/download/v.1.1/ICO-Vita.vpk",
+      "rec": true
+    }
+  ]
+}
