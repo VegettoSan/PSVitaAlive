@@ -163,7 +163,7 @@ async function synchronize(db, { refs, revision, apply }) {
   return json({ ok: true, new_apps: fresh.length, missing_stats: stats.length, skipped, applied: apply });
 }
 
-export function buildCatalogSync({ fetcher = fetch, clock = () => Math.floor(Date.now() / 1000) } = {}) {
+export function buildCatalogSync({ fetcher = (url, options) => fetch(url, options), clock = () => Math.floor(Date.now() / 1000) } = {}) {
   let cache;
   // Cache settled values only; Cloudflare request-scoped I/O cannot be
   // awaited in another concurrent request. A miss won't force a refresh.
@@ -173,13 +173,19 @@ export function buildCatalogSync({ fetcher = fetch, clock = () => Math.floor(Dat
       return cache.keys;
     }
     try {
-      const response = await fetcher(JWKS, { redirect: "error", headers: { accept: "application/json" } });
-      if (!response.ok) throw Error("jwks unavailable");
+      const response = await fetcher(JWKS, { redirect: "error", headers: {
+        accept: "application/json", "user-agent": "PSVitaAlive catalog synchronization"
+      } });
+      if (!response.ok) {
+        console.warn("Catalog sync identity provider HTTP status", response.status);
+        throw Error("jwks unavailable");
+      }
       const { keys } = await response.json();
       if (!Array.isArray(keys) || !keys.length || keys.length > 50) throw Error("jwks invalid");
       cache = { keys, expires: now + 120 };
       return keys;
     } catch (error) {
+      console.warn("Catalog sync could not fetch issuer keys:", error instanceof Error ? error.name : "unknown");
       if (!cache?.keys || now >= cache.expires) cache = { expires: now + 10 };
       throw error;
     }
