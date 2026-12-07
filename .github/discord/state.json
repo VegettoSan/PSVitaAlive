@@ -222,6 +222,9 @@
     "AOWV00001": {
       "version": "v.1.1"
     },
+    "APOT00001": {
+      "version": "1.0"
+    },
     "APPLOCKER": {
       "version": "v.1.2"
     },
@@ -1662,6 +1665,9 @@
     "HYPRPITCH": {
       "version": "v.1.0"
     },
+    "ICOV00001": {
+      "version": "v.1.1"
+    },
     "IDLEMINER": {
       "version": "v.1.00"
     },
@@ -2037,6 +2043,9 @@
     "LSWCS0000": {
       "version": "v.0.1"
     },
+    "LTRAIN001": {
+      "version": "1.0"
+    },
     "LUAMANGAS": {
       "version": "v.2.5"
     },
@@ -2225,6 +2234,9 @@
     },
     "MORP25422": {
       "version": "v.1.2.2"
+    },
+    "MORT00001": {
+      "version": "1.0"
     },
     "MOTHER001": {
       "version": "v.0.2b"
