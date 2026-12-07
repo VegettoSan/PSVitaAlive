@@ -16,9 +16,9 @@
   "v": "0.86",
   "vd": "2026-12-07",
   "sz": 9773631,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pijava-vita/d6c852c4cc192108e032b900b562d85da5d500d9a330878f7c4a2fe614ce94e8.png",
+  "ic": "https://archive.org/download/psvitaalive-pijava-vita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pijava-vita/21f567aace628d31fcf794314fbdf256ef745d923dd4d52c6c30e3326cb2c40d.png"
+    "https://archive.org/download/psvitaalive-pijava-vita/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:1486581855",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/KoWming/PiJava-Vita/releases/download/v0.86/PiJava-Vita-v0.86.vpk",
+      "u": "https://archive.org/download/psvitaalive-pijava-vita/pijava-vita%20v0.86.vpk",
       "rec": true
     }
   ]
