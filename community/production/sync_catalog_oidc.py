@@ -124,7 +124,9 @@ def main():
     args = parser.parse_args()
     refs = catalog(ROOT)
     rows = sorted(refs.items())
-    revision = revision_for(refs)
+    # The Worker hashes a JSON object in ASCII ID order. Use the same order
+    # for the checksum regardless of the order of the separate catalog feeds.
+    revision = revision_for(dict(rows))
     result = invoke(rows, revision, False)
     print(f"Validated {len(rows)} identities. Missing apps: {result['new_apps']}; missing stats: "
           f"{result['missing_stats']}; conflicts/inactive left untouched: {result['skipped']}.")

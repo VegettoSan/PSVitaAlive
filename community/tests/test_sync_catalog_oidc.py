@@ -1,3 +1,4 @@
+import hashlib
 import os
 import unittest
 import urllib.parse
@@ -32,3 +33,14 @@ class OidcSyncTests(unittest.TestCase):
 
     def test_does_not_follow_redirects_with_credentials(self):
         self.assertIsNone(sync.NoRedirect().redirect_request())
+
+    def test_cli_revision_matches_worker_order_across_catalog_feeds(self):
+        refs = {"z-homebrew": "ZZZZ00001", "psp.test": "catalog:psp.test", "100": "NUM000100"}
+        expected = hashlib.sha256(
+            b'{"100":"NUM000100","psp.test":"catalog:psp.test","z-homebrew":"ZZZZ00001"}'
+        ).hexdigest()
+        with patch("sys.argv", ["sync_catalog_oidc", "--verify-only"]), \
+                patch.object(sync, "catalog", return_value=refs), \
+                patch.object(sync, "invoke", return_value={"new_apps": 0, "missing_stats": 0, "skipped": 0}) as invoke:
+            sync.main()
+        invoke.assert_called_once_with(sorted(refs.items()), expected, False)
