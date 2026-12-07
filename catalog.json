@@ -2433,8 +2433,6 @@
     "sz": 1711866,
     "req": "- Enable kubridge as a kernel plugin.\n- Install libshacccg.suprx in ur0:data/ or ur0:data/external/.\n- Install the VPK and extract the matching Game Files ZIP directly to ux0:data/. It creates the stt/ folder. Then launch from LiveArea.",
     "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/sonic-triple-trouble-16-bit/icon0.png",
-    "su": "https://github.com/OtterGamingGH/Sonic-Triple-Trouble-16-Bit-Vita-Port",
-    "rp": "https://github.com/OtterGamingGH/Sonic-Triple-Trouble-16-Bit-Vita-Port/releases/tag/v0.0.1",
     "l": [
       {
         "t": "Download",
@@ -2452,11 +2450,6 @@
         "ips": [
           "stt"
         ]
-      },
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/OtterGamingGH/Sonic-Triple-Trouble-16-Bit-Vita-Port"
       }
     ],
     "ss": [
