@@ -35,7 +35,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/hide1983/air-vita/releases/download/v1.08/AirVita.vpk",
+        "u": "https://archive.org/download/psvitaalive-air-vita/air-vita%20v1.08.vpk",
         "rec": true
       }
     ]
@@ -218,7 +218,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Buyukcaglar/NFSSE/releases/download/v1.6.5/NFSSE-v1.6.4-PSVita-nodata.vpk",
+        "u": "https://archive.org/download/psvitaalive-nfsse/nfsse%20v1.6.5.vpk",
         "rec": true
       }
     ]
