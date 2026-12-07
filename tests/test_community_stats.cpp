@@ -1,6 +1,7 @@
 #include "ui/community_catalog_identity.hpp"
 #include "network/community_stage.hpp"
 #include "network/community_stats.hpp"
+#include "network/community_ranking_cache.hpp"
 #include "network/community_beta_profile.hpp"
 #include "network/community_comments.hpp"
 #include "network/community_stage.hpp"
@@ -9,7 +10,32 @@
 #include <cassert>
 #include "ui/catalog_sort_order.hpp"
 using namespace psvitaalive;
+
+static void testReplyNotices(){
+  using namespace psvitaalive;
+  const std::string comment="comment-"+std::string(64,'b');
+  const std::string prefix=R"({"display_name":"Reader","comments_count":7,"rated_apps_count":2)";
+  const std::string row="{\"app_id\":\"psvita.PCSE00001\",\"comment_id\":\""+comment+
+    "\",\"author_name\":\"Player\",\"count\":2}";
+  const std::string inner=R"(,"reply_notifications":{"account_id":"account-demo","cursor":"25","more":false,"items":[)";
+  beta_profile::Activity profile;
+  reply_notices::Batch notices;
+  assert(beta_profile::activity(prefix+"}",profile,&notices)&&profile.valid&&!notices.valid);
+  assert(beta_profile::activity(prefix+inner+row+"]}}",profile,&notices));
+  assert(profile.comments==7&&notices.valid&&notices.cursor=="25"&&notices.unread()==2);
+  assert(notices.items[0].app=="psvita.PCSE00001"&&notices.items[0].comment==comment);
+  notices.items[0].opened=true;assert(notices.unread()==0);
+  assert(!beta_profile::activity(prefix+inner+row+"]}}",profile));  // old caller contract unchanged
+  assert(!beta_profile::activity(prefix+inner+row+","+row+"]}}",profile,&notices));
+  assert(reply_notices::parseCursorRecord("account-demo\n123\n").value=="123");
+  assert(reply_notices::parseCursorRecord("account-demo\n0123\n").value.empty());
+  assert(reply_notices::parseCursorRecord("account\r-demo\n10\n").account.empty());
+  assert(!reply_notices::cursor("9007199254740992"));
+  assert(!reply_notices::appId("../untrusted")&&!reply_notices::appId("x\rheader"));
+}
+
 int main(){
+  testReplyNotices();
  {
     std::string payload;
     assert(!psvitaalive::accountCommentPayload(" ",false,payload));
@@ -48,6 +74,21 @@ int main(){
   const std::string receipt=R"({"score":4.5,"id":"psp.game","downloads_completed":1,"comments_count":7,"ratings_count":3,"average_rating":4.83,"rating_histogram":[0,0,0,0,3],"rating_histogram_half":[0,0,0,0,0,0,0,0,1,2],"my_rating":4.5})";
   assert(parseCommunityStats(receipt,"psp.game",accepted)&&accepted.myRatingTicks==9&&accepted.votes==3&&accepted.comments==7);
   assert(!parseCommunityStats(receipt,"psvita.game",accepted));
+ }
+ {
+  CatalogRankings cached;
+  uint64_t stamp=0;
+  const std::string header="PSVA-PUBLIC-SUMMARY-1\nhttps://temp.example\n1700000000\n";
+  assert(parseRankingCache(header+"PSVA-RANKINGS-2\nexample\t450\t2\t3\t4\n","https://temp.example",cached,stamp));
+  assert(stamp==1700000000&&rankingRow(cached,"example").comments==4);
+  assert(rankingCacheFresh(stamp,stamp+299,false));
+  assert(!rankingCacheFresh(stamp,stamp+300,false));
+  assert(!rankingCacheFresh(stamp,stamp-1,false));
+  assert(!rankingCacheFresh(stamp,stamp,true));
+  assert(!parseRankingCache(header+"PSVA-RANKINGS-1\nexample\t450\t2\t3\n","https://temp.example",cached,stamp));
+  assert(!parseRankingCache(header+"PSVA-RANKINGS-2\n","https://other.example",cached,stamp));
+  assert(!parseRankingCache(header+"PSVA-RANKINGS-2\nexample\t450\t2\t3","https://temp.example",cached,stamp));
+  assert(rankingRow(cached,"example").downloads==3);
  }
  using ui::CatalogOrder;
  const CatalogRankRow unrated{0,0,9,7},zeroCounts{410,3,0,0},popular{490,5,12,20},equalMoreVotes{490,9,12,20};

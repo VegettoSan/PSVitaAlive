@@ -1,5 +1,6 @@
 #pragma once
 #include "network/community_comments.hpp"
+#include "network/community_reply_notices.hpp"
 #include <string>
 namespace psvitaalive::beta_profile {
 struct Activity {std::string name;uint64_t comments=0,ratings=0;bool valid=false;};
@@ -15,11 +16,11 @@ inline bool shortCode(const std::string& s){
     return true;
 }
 inline void clear(std::string& value){volatile char* p=value.data();for(size_t i=0;i<value.size();++i)p[i]=0;value.clear();}
-inline bool activity(const std::string& body,Activity& out){
-    comment_detail::Reader r(body);Activity parsed;
+inline bool activity(const std::string& body,Activity& out,reply_notices::Batch* notices=nullptr){
+    comment_detail::Reader r(body);Activity parsed;reply_notices::Batch parsedNotices;
     unsigned mask=0;
     if(!r.take('{'))return false;
-    for(unsigned i=0;i<3;++i){
+    for(unsigned i=0;i<(notices?4u:3u);++i){
         std::string key;unsigned bit=0;
         if(!r.string(key,32)||!r.take(':'))return false;
         if(key=="display_name"){
@@ -27,13 +28,19 @@ inline bool activity(const std::string& body,Activity& out){
             for(unsigned char c:parsed.name)if(c<32||c==127)return false;
         }else if(key=="comments_count"){bit=2;if(!r.number(parsed.comments))return false;}
         else if(key=="rated_apps_count"){bit=4;if(!r.number(parsed.ratings))return false;}
+        else if(key=="reply_notifications"&&notices){bit=8;if(!reply_notices::decode(r,parsedNotices))return false;}
         else return false;
         if(mask&bit)return false;
         mask|=bit;
-        if(i<2&&!r.take(','))return false;
+        if(r.take('}')){
+            if((mask&7)!=7||!r.end())return false;
+            parsed.valid=true;out=std::move(parsed);
+            if(notices)*notices=std::move(parsedNotices);
+            return true;
+        }
+        if(!r.take(','))return false;
     }
-    if(mask!=7||!r.take('}')||!r.end())return false;
-    parsed.valid=true;out=std::move(parsed);return true;
+    return false;
 }
 inline bool downloadTrialCount(const std::string& body,unsigned& count,bool candidate=false){
     comment_detail::Reader r(body);

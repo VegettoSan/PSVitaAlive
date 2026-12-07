@@ -269,7 +269,7 @@ assert "queueProtected_" not in queue_open and "if(queueVisible_||installProgres
 queue_poll = src.split("void FullCatalogScreen::tickCommunity(){",1)[1].split("void FullCatalogScreen::handleCommunityInput",1)[0]
 assert "if(communityVisible_&&(queueVisible_||installProgressActive_" in queue_poll
 assert "const bool allowed=selected&&!queueProtected_&&!queueVisible_" in queue_poll
-assert ("community_.tick(id,allowed,true,receiptAllowed||queuedReceiptAllowed,"
+assert ("community_.tick(id,allowed,!communityNoticeView_,receiptAllowed||queuedReceiptAllowed,"
         "summaryAllowed,canReadQueue,anonymousRatings);") in re.sub(r"\s+", "", queue_poll)
 assert "snapshotAllowed=CommunityPreview::accountBetaAvailable()&&receiptAllowed&&!queueVisible_" in queue_poll
 assert "automaticCatalogSnapshotReady()" in queue_poll
@@ -420,6 +420,19 @@ assert queue_poll.rfind("catalogRefreshReady()")>queue_poll.rfind("requestBetaSt
 assert "community_.requestManualCatalogRefresh();" in refresh
 assert "(!communityVisible_||community_.catalogRefreshInCommunity())" in queue_poll
 assert "mergeConfirmedRankRow(row->second,local.row)" in net
-assert "if(betaPosted_&&candidate)rankingRefresh_.change(now);" in net
+assert "if(betaPosted_&&candidate){betaActivityDirty_=true;rankingRefresh_.change(now);}" in net
 assert "confirmedRankChange(active_,CatalogRankRow{0,0,*betaDownloadReply_},now);" in net
 assert "const auto& ratingSummary=summary.valid?summary:s;" in screen
+
+
+# Startup-only activity opt-in and focus/pending affordances reuse existing UI.
+assert "candidate&&!replyNoticeOptInIssued_&&(betaRestoring_||!betaActivity_.valid)" in net
+assert "if(communityNoticeView_){returnFromCommunityNotice();return;}" in modal
+assert "communityReplyRoot_=notice->comment;" in src and "communityAppId_=notice->app;" in src
+assert "community_.acknowledgeReplyNotice(communityReplyRoot_);" in queue_poll
+assert "else if(linked&&community_.replyNotices().unread())" in src
+for lang in (root / "assets/lang").glob("*.lang"):
+    translations=lang.read_text(encoding="utf-8")
+    for key in ("SINGLE", "MULTIPLE", "MORE", "OPEN", "THREAD"):
+        assert f"COMM_NOTICE_{key}=" in translations, lang
+print("Startup reply notices use the account read, grouped inbox and direct thread view")

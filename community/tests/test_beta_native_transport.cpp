@@ -38,8 +38,8 @@ int main(){
  // Strict local gate: these calls must return without connecting at all.
  assert(!unopened.request(Route::postComment,"test-port","",std::string(64,'a'),"{}",allowed,reply));
  assert(!unopened.request(Route::deviceExchange,"","","","{}",allowed,reply));
- assert(!unopened.verified());
+ assert(!unopened.verified()&&!reply.attempted);
  allowed.store(true);
- assert(!unopened.request(Route::health,"","","","",allowed,reply));
+ assert(!unopened.request(Route::health,"","","","",allowed,reply)&&!reply.attempted);
  std::cout<<"Beta request paths, private session gates and preflight cancellation verified\n";
 }

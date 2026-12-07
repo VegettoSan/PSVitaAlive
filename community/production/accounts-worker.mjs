@@ -12,6 +12,7 @@ import {recordDownload} from "./downloads.mjs";
 import {buildStickerValidator} from "./stickers.mjs";
 import {catalogRankingPair,catalogRankings} from "./catalog-rankings.mjs";
 import {page,script,css} from "./accounts-panel.mjs";
+import {replyAfter,replyNoticeProjection,replyNotices} from "./reply-notices.mjs";
 
 export const ORIGIN="https://accounts.vegettosandev.com";
 export const PREFIX="/v1/accounts/";
@@ -249,12 +250,25 @@ export function buildAccounts({passkeyLibrary,validateSticker=buildStickerValida
    if(download&&method==="POST")return await recordDownload(request,env,db,user,pathId(download[1]));
    if(suffix==="me"&&method==="GET")return json({signed_in:true,kind:user.kind,passkeys:true,moderation:moderator(user)});
    if(suffix==="me/activity"&&method==="GET"&&user.kind==="vita"){
-    const [row]=await query(db,`SELECT u.display_name,
+    const after=replyAfter(request,user);
+    const activity=(notice=false)=>query(db,`SELECT u.display_name,
      (SELECT COUNT(*) FROM comments c JOIN apps a ON a.id=c.app_id
        WHERE c.user_id=u.id AND c.status='visible' AND a.active=1) AS comments_count,
      (SELECT COUNT(DISTINCT r.app_id) FROM ratings r JOIN apps a ON a.id=r.app_id
        WHERE r.user_id=u.id AND a.active=1) AS rated_apps_count
-     FROM users u WHERE u.id=? AND u.status='active'`,user.user_id);
+     ${notice?replyNoticeProjection:""}
+     FROM users u WHERE u.id=? AND u.status='active'`,...(notice?[after,user.user_id]:[user.user_id]));
+    if(after!==null){
+     // Rolling deploys or a temporarily unavailable inbox must never block
+     // device-session verification or wipe a client's last known notices.
+     try{
+      const [row]=await activity(true);
+      if(!row)return unauthorized();
+      const {reply_notice_rows,...profile}=row;
+      return json({...profile,reply_notifications:replyNotices(user.user_id,after,reply_notice_rows)});
+     }catch{}
+    }
+    const [row]=await activity();
     return row?json(row):unauthorized();
    }
    if(suffix==="me/recovery-codes"&&method==="POST")return await rotateVitaRecovery(request,db,user,env.ACCOUNTS_PASSKEY_PEPPER);

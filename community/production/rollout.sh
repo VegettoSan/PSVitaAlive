@@ -35,7 +35,7 @@ w d1 list --json --config "$config" > "$work/list.json"
 jq -e --arg id "$dbid" --arg db "$db" '[.[] | select(.name==$db and (.uuid // .id)==$id)] | length==1' "$work/list.json" >/dev/null
 d1 --json --command="SELECT COUNT(*) AS n FROM sqlite_schema WHERE type='table' AND name NOT LIKE 'sqlite_%' AND name NOT LIKE '_cf_%'" > "$work/shape.json"
 if jq -e '.[0].results[0].n==0' "$work/shape.json" >/dev/null; then
- cat community/migrations/0001_initial.sql community/migrations/0002_comment_replies.sql community/production/accounts-schema.sql > "$work/schema.sql"
+ cat community/migrations/0001_initial.sql community/migrations/0002_comment_replies.sql community/production/accounts-schema.sql community/production/accounts-reply-notices.sql > "$work/schema.sql"
  d1 --file="$work/schema.sql" --yes
 fi
 d1 --json --command="SELECT purpose FROM accounts_scope WHERE singleton=1" > "$work/marker.json"

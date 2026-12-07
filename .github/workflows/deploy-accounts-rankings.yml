@@ -1,7 +1,12 @@
-name: Deploy Accounts read-only catalog rankings
+name: Deploy Accounts backend
 on:
   workflow_dispatch:
     inputs:
+      migrate_reply_notices:
+        description: "Apply the additive reply-notice inbox migration to Accounts D1"
+        required: true
+        type: boolean
+        default: false
       seed_game_catalogs:
         description: "Add official game identities to production Accounts D1"
         required: true
@@ -26,6 +31,27 @@ jobs:
       - run: node --test community/tests/test_production_accounts.mjs community/tests/test_sticker_registry.mjs
       - if: inputs.seed_game_catalogs
         run: python3 -m unittest community.tests.test_seed_game_catalogs
+      - name: Prepare the reply-notice inbox without rewriting existing records
+        if: inputs.migrate_reply_notices
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.PSVA_ACCOUNTS_CATALOG_TOKEN || secrets.PSVA_ACCOUNTS_DEPLOY_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: '872fd135441bbb5644fdf79b33771da7'
+        run: |
+          set -euo pipefail
+          config="community/production/.accounts-replies-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}.json"
+          trap 'rm -f "$config"' EXIT
+          jq 'del(.vars) | .d1_databases[0].database_id="908af517-0abd-4213-85e2-fad67bdbc037"' \
+            community/production/wrangler.accounts.json.example > "$config"
+          wrangler() { npx --yes wrangler@4.74.0 "$@" --config "$config"; }
+          db=psvitaalive-accounts
+          d1() { wrangler d1 execute "$db" --remote "$@"; }
+          d1 --json --command="SELECT purpose FROM accounts_scope WHERE singleton=1" |
+            jq -e '.[0].success and .[0].results[0].purpose=="production-accounts-v1"' >/dev/null
+          wrangler d1 time-travel info "$db"
+          d1 --yes --file=community/production/accounts-reply-notices.sql
+          d1 --json --command="SELECT COUNT(*) AS n FROM sqlite_schema WHERE name IN ('accounts_reply_notice_events','idx_accounts_reply_notice_inbox','accounts_reply_notice_after_insert')" |
+            jq -e '.[0].success and .[0].results[0].n==3' >/dev/null
+
       - name: Deploy the verified Accounts code without changing flags or data
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.PSVA_ACCOUNTS_DEPLOY_TOKEN }}

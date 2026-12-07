@@ -11,7 +11,7 @@ const cfg=JSON.parse(file("../production/wrangler.accounts.json.example"));
 function fixture(rankingCache,beforeRanking,ratingCache){
  const sqlite=new DatabaseSync(":memory:");
  sqlite.exec("PRAGMA foreign_keys=ON");
- for(const f of ["../migrations/0001_initial.sql","../migrations/0002_comment_replies.sql","../production/accounts-schema.sql"])sqlite.exec(file(f));
+ for(const f of ["../migrations/0001_initial.sql","../migrations/0002_comment_replies.sql","../production/accounts-schema.sql","../production/accounts-reply-notices.sql"])sqlite.exec(file(f));
  sqlite.exec(`INSERT INTO apps(id,title_id,active,catalog_revision) VALUES('first-app','FIRSTAPP1',1,'unit-test'),
   ('second-app','SECNDAPP2',1,'unit-test'),('inactive-app','INACTAPP3',0,'unit-test');
   INSERT INTO app_stats(app_id) SELECT id FROM apps;`);
@@ -611,5 +611,94 @@ test("ranking reuses the edge result for five minutes without extending client c
   edgeRemaining=24000;
   const nearExpiry=await t.req(path);
   assert.match(nearExpiry.headers.get("Cache-Control"),/^public, max-age=2[0-4]$/);
+ }finally{t.sqlite.close();}
+});
+
+test("reply notices are opt-in, recipient-scoped, grouped and cursor-safe on native activity",async()=>{
+ const t=fixture();
+ try{
+  const author=await t.link(await t.register()),publicName="Second Tester";
+  const responder=await t.link(await t.register("second-credential"));
+  const auth={Authorization:"Bearer "+author.session_token};
+  const replyAuth={Authorization:"Bearer "+responder.session_token};
+  const open={...t.env,ACCOUNTS_WRITES_OPEN:"true"};
+  const req=(headers,env=t.env)=>t.call("me/activity","GET",undefined,headers,env);
+  const notices=(cursor,account)=>({"X-PSVA-Reply-Cursor":cursor,...(account?{"X-PSVA-Reply-Account":account}:{})});
+  const activity=async(headers)=>await (await req(headers)).json();
+  const post=async(headers,app,body,parent_id=null,request_id=crypto.randomUUID())=>{
+   const r=await t.call("apps/"+app+"/comments","POST",{body,parent_id,request_id},headers,open);
+   assert.ok(r.status===200||r.status===201);
+   return (await r.json()).id;
+  };
+  assert.equal((await req(notices("0"))).status,401);
+  const start=await activity({...auth,...notices("0")});
+  assert.equal(start.reply_notifications.cursor,"0");
+  const account=start.reply_notifications.account_id;
+  const second=(await activity({...replyAuth,...notices("0")})).reply_notifications.account_id;
+  assert.notEqual(account,second);
+  t.sqlite.prepare("UPDATE users SET display_name=? WHERE id=?").run(publicName,second);
+  const root=await post(auth,"first-app","Private fixture body not part of notices");
+  const other=await post(auth,"second-app","Other root");
+  await post(auth,"first-app","Own reply never notifies",root);
+  const duplicate=crypto.randomUUID();
+  const visible=await post(replyAuth,"first-app","One visible reply",root,duplicate);
+  assert.equal(await post(replyAuth,"first-app","One visible reply",root,duplicate),visible);
+  await post(replyAuth,"first-app","Two visible replies",root);
+  const hidden=await post(replyAuth,"first-app","Hidden reply",root);
+  t.sqlite.prepare("UPDATE comments SET status='hidden' WHERE id=?").run(hidden);
+  await post(replyAuth,"second-app","Other reply",other);
+  let before=t.readCount();
+  const legacy=await activity(auth),legacyReads=t.readCount()-before;
+  assert.deepEqual(Object.keys(legacy),["display_name","comments_count","rated_apps_count"]);
+  before=t.readCount();
+  const r=await req({...auth,...notices("0",account)});
+  assert.equal(r.headers.get("Cache-Control"),"no-store");
+  const grouped=await r.json();
+  assert.equal(t.readCount()-before,legacyReads);
+  assert.deepEqual(grouped.reply_notifications.items,[
+   {app_id:"second-app",comment_id:other,author_name:publicName,count:1},
+   {app_id:"first-app",comment_id:root,author_name:publicName,count:2}
+  ]);
+  assert.equal(grouped.reply_notifications.more,false);
+  const cursor=grouped.reply_notifications.cursor;
+  assert.match(cursor,/^[1-9][0-9]*$/);
+  assert.doesNotMatch(JSON.stringify(grouped),/fixture body|One visible|Two visible|Hidden reply/);
+  assert.deepEqual((await activity({...auth,...notices(cursor,account)})).reply_notifications.items,[]);
+  assert.deepEqual((await activity({...auth,...notices("9007199254740991",second)})).reply_notifications.items,
+    grouped.reply_notifications.items);
+  assert.deepEqual((await activity({...replyAuth,...notices("0",account)})).reply_notifications.items,[]);
+  assert.equal(Object.hasOwn(await activity({...auth,...notices("9007199254740992",account)}),"reply_notifications"),false);
+  t.sqlite.exec("UPDATE apps SET active=0 WHERE id='second-app'");
+  const trimmed=await activity({...auth,...notices("0",account)});
+  assert.deepEqual(trimmed.reply_notifications.items.map(x=>x.app_id),["first-app"]);
+  t.sqlite.prepare("UPDATE comments SET status='hidden' WHERE id=?").run(root);
+  assert.deepEqual((await activity({...auth,...notices("0",account)})).reply_notifications.items,[]);
+  t.sqlite.exec("DROP TRIGGER accounts_reply_notice_after_insert; DROP TABLE accounts_reply_notice_events;");
+  const rollout=await req({...auth,...notices("0",account)});
+  assert.equal(rollout.status,200);
+  assert.equal(Object.hasOwn(await rollout.json(),"reply_notifications"),false);
+ }finally{t.sqlite.close();}
+});
+
+test("reply-notice inbox uses an indexed recipient range and bounds event reads",async()=>{
+ const t=fixture();
+ try{
+  const owner=await t.link(await t.register()),second=await t.link(await t.register("bulk-credential"));
+  const one={Authorization:"Bearer "+owner.session_token,"X-PSVA-Reply-Cursor":"0"};
+  const two={Authorization:"Bearer "+second.session_token,"X-PSVA-Reply-Cursor":"0"};
+  const snapshot=async(auth)=>(await (await t.call("me/activity","GET",undefined,auth)).json()).reply_notifications;
+  const id1=(await snapshot(one)).account_id,id2=(await snapshot(two)).account_id;
+  t.sqlite.prepare("INSERT INTO comments(id,app_id,user_id,body) VALUES('root','first-app',?,'Comment')").run(id1);
+  const ins=t.sqlite.prepare("INSERT INTO comments(id,app_id,user_id,body,parent_comment_id) VALUES(?,'first-app',?,'Reply','root')");
+  for(let i=0;i<105;i++)ins.run("bulk-"+i,id2);
+  const result=await snapshot(one);
+  assert.equal(result.more,true);
+  assert.equal(result.cursor,"105");
+  assert.equal(result.items.length,1);
+  assert.equal(result.items[0].count,20);
+  const plan=t.sqlite.prepare("EXPLAIN QUERY PLAN SELECT cursor,reply_id FROM accounts_reply_notice_events WHERE recipient_id=? AND cursor>? ORDER BY cursor DESC LIMIT 81").all(id1,0);
+  assert.ok(plan.some(row=>/COVERING INDEX idx_accounts_reply_notice_inbox/.test(row.detail)));
+  assert.equal(t.sqlite.prepare("SELECT count(*) AS n FROM accounts_reply_notice_events").get().n,105);
+  assert.equal(await t.call("me/activity","GET",undefined,{...one,Origin:ORIGIN}).then(r=>r.status),401);
  }finally{t.sqlite.close();}
 });

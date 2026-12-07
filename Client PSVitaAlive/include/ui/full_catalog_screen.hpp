@@ -747,6 +747,18 @@ private:
     bool communityAccountConfirmSignOut_=false,communityAccountRefreshProfile_=false;
     bool communityAccountConfirmRecovery_=false,communityAccountShowingRecovery_=false;
     bool communityResumeComments_=false;
+    bool communityNoticeFocus_=false,communityNoticeView_=false,communityNoticeAnnounced_=false;
+    unsigned communityNoticeIndex_=0;
+    std::string communityNoticeLabelKey_,communityNoticeLabel_;
+    CatalogType communityNoticeLabelCatalog_=CatalogType::Count;
+    const std::string& communityNoticeAppLabel(const std::string& id);
+    uint64_t communityNoticeSessionRevision_=0;
+    void openCommunityNotice();
+    void returnFromCommunityNotice();
+    const ::psvitaalive::reply_notices::Item* activeCommunityNotice() const;
+    void stepCommunityNotice(int direction);
+    static std::string communityNoticeSummary(const ::psvitaalive::reply_notices::Batch&);
+
     int communityCommentAction_=-1; // -1 = cards; 0/1/2/3 = write/previous/next/refresh
     void openCommunityAccount(bool fromComments=false);
     void leaveCommunityAccount();

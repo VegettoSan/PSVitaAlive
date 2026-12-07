@@ -1148,3 +1148,9 @@ FILTER_ORDER_RATED_ASC=С низкой оценкой
 FILTER_ORDER_DOWNLOADS_ASC=Меньше загрузок
 FILTER_ORDER_COMMENTS=Больше комментариев
 FILTER_ORDER_COMMENTS_ASC=Меньше комментариев
+
+COMM_NOTICE_SINGLE=ответил(-а) на ваш комментарий
+COMM_NOTICE_MULTIPLE=ответов на ваши комментарии
+COMM_NOTICE_MORE=Более
+COMM_NOTICE_OPEN=Посмотреть ответы
+COMM_NOTICE_THREAD=Ваш комментарий

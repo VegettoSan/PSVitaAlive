@@ -35,6 +35,9 @@ public:
  uint64_t betaSessionRevision()const{return betaSessionRevision_;}
  bool betaSessionPersisted()const{return betaSessionPersisted_;}
  const beta_profile::Activity& betaActivity()const{return betaActivity_;}
+ const reply_notices::Batch& replyNotices()const{return replyNotices_;}
+ void acknowledgeReplyNotice(std::string_view comment);
+
  void loadBetaSession();
  bool requestBetaActivity();
  bool rotateBetaRecovery();
@@ -95,7 +98,7 @@ public:
  bool catalogRefreshReady()const{return thread_<0&&rankingRefresh_.ready(catalogFactsNow_);}
  bool catalogRankingAvailable()const{return rankingReady_;}
  bool automaticCatalogSnapshotReady()const{
-  return !rankingReady_&&thread_<0&&rankingAttempts_<2&&catalogFactsNow_>=rankingRetryAt_;
+  return !rankingStartupSatisfied_&&thread_<0&&rankingAttempts_<2&&catalogFactsNow_>=rankingRetryAt_;
  }
  bool catalogRankingFailed()const{return rankingFailed_;}
  const CatalogRankings& catalogRanking()const{return rankingVisible_;}
@@ -120,6 +123,10 @@ private:
  bool betaRecoveryVisible_=false,betaRecoveryReceivedValid_=false;
  beta_profile::RecoveryPack betaRecoveryCodes_{},betaRecoveryReceived_{};
  beta_profile::Activity betaActivity_{},betaActivityReceived_{};
+ reply_notices::Batch replyNotices_{},replyNoticesReceived_{};
+ reply_notices::Cursor replyNoticeJobCursor_{};
+ bool replyNoticeOptInIssued_=false,betaActivityDirty_=false;
+
  bool betaReplyPosted_=false,betaCommentCountConfirmed_=false;
  std::optional<unsigned> betaCommentCountReply_;
  bool betaBeginPending_=false,betaPosted_=false,betaCommentRefresh_=false;
@@ -145,6 +152,7 @@ private:
  uint64_t catalogFactsNow_=0;
  bool catalogRanking_=false;
  bool rankingSummary_=false,rankingReceivedSummary_=false;
+ bool rankingCacheChecked_=false,rankingStartupSatisfied_=false;
  bool rankingReady_=false,rankingFailed_=false,rankingReceivedValid_=false;
  uint64_t rankingRetryAt_=0;
  unsigned rankingAttempts_=0;

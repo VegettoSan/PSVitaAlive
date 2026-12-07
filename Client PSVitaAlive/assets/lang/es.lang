@@ -1199,3 +1199,9 @@ COMM_STICKER_CHOOSE=Elige un sticker
 COMM_COMMENT_CHECKING=Envío sin confirmar. Comprobando comentarios…
 COMM_COMMENT_CHECKED=Envío sin confirmar. Lista actualizada.
 COMM_COMMENT_NOT_CONFIRMED=No se pudo confirmar el envío.
+
+COMM_NOTICE_SINGLE=respondió a tu comentario
+COMM_NOTICE_MULTIPLE=respuestas a tus comentarios
+COMM_NOTICE_MORE=Más de
+COMM_NOTICE_OPEN=Ver respuestas
+COMM_NOTICE_THREAD=Tu comentario

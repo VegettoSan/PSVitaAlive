@@ -100,6 +100,7 @@ inline void wipe(char* p,std::size_t n) {
 struct Reply {
     CURLcode transport=CURLE_FAILED_INIT;
     long status=0;
+    bool attempted=false;
     std::string body; // May hold a one-time device code or session; do not log or persist.
     void clear(){wipe(body.data(),body.size());body.clear();status=0;}
     ~Reply(){clear();}
@@ -128,11 +129,20 @@ public:
     // that complete after a UI/account change. No automatic retry.
     bool request(Route op,std::string_view id,std::string_view page,
                  std::string_view token,std::string_view jsonBody,
-                 const std::atomic<bool>& cancel,Reply& reply,bool stickers=false,bool omitTotal=false) {
+                 const std::atomic<bool>& cancel,Reply& reply,bool stickers=false,bool omitTotal=false,
+                 std::string_view replyCursor={},std::string_view replyAccount={}) {
         reply.clear();
         reply.transport=CURLE_FAILED_INIT;
+        reply.attempted=false;
         const auto dest=target(op,id,page,stickers,omitTotal);
         if(op==Route::health)verified_=false;
+        const auto safeHeader=[](std::string_view value){
+            if(value.size()>80)return false;
+            for(char c:value)if(!hostChar(c)&&!(c>='A'&&c<='Z')&&c!='_')return false;
+            return true;
+        };
+        if((!replyCursor.empty()||!replyAccount.empty())&&
+            (op!=Route::accountActivity||replyCursor.empty()||!safeHeader(replyCursor)||!safeHeader(replyAccount)))return false;
         if(cancel.load()||dest.path.empty()||!trustedBuildOrigin(config_.origin)||
             config_.caPem.empty()||config_.caPem.size()>524288||
             config_.caPem.find("-----BEGIN CERTIFICATE-----")==std::string_view::npos||
@@ -151,7 +161,7 @@ public:
         };
         const std::string url=std::string(config_.origin)+dest.path;
         curl_blob ca{const_cast<char*>(config_.caPem.data()),config_.caPem.size(),CURL_BLOB_NOCOPY};
-        Output output{&reply,&cancel,(op==Route::comments||op==Route::replies)?32768U:4096U};
+        Output output{&reply,&cancel,(op==Route::comments||op==Route::replies||!replyCursor.empty())?32768U:4096U};
 #define PSVA_BETA_OPT(option,value) do { reply.transport=curl_easy_setopt(curl,option,value); \
          if(reply.transport!=CURLE_OK){verified_=false;done();return false;} } while(0)
         PSVA_BETA_OPT(CURLOPT_URL,url.c_str());
@@ -184,6 +194,16 @@ public:
             list=curl_slist_append(nullptr,header.c_str());wipe(header.data(),header.size());
             if(!list){done();return false;}
         }
+        if(!replyCursor.empty()){
+            const std::string header="X-PSVA-Reply-Cursor: "+std::string(replyCursor);
+            auto* next=curl_slist_append(list,header.c_str());
+            if(!next){done();return false;} list=next;
+            if(!replyAccount.empty()){
+                const std::string accountHeader="X-PSVA-Reply-Account: "+std::string(replyAccount);
+                next=curl_slist_append(list,accountHeader.c_str());
+                if(!next){done();return false;} list=next;
+            }
+        }
         if(op==Route::comments||op==Route::replies||op==Route::stats||op==Route::vote){
             auto* next=curl_slist_append(list,"X-PSVA-Comment-Rating: 3");
             if(!next){done();return false;} list=next;
@@ -203,7 +223,8 @@ public:
         if(list)PSVA_BETA_OPT(CURLOPT_HTTPHEADER,list);
         PSVA_BETA_OPT(CURLOPT_CUSTOMREQUEST,dest.method);
 #undef PSVA_BETA_OPT
-        reply.transport=cancel.load()?CURLE_ABORTED_BY_CALLBACK:curl_easy_perform(curl);
+        reply.attempted=!cancel.load();
+        reply.transport=reply.attempted?curl_easy_perform(curl):CURLE_ABORTED_BY_CALLBACK;
         curl_easy_getinfo(curl,CURLINFO_RESPONSE_CODE,&reply.status);
         done();
         if(reply.transport!=CURLE_OK){verified_=false;reply.clear();return false;}

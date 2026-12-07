@@ -1148,3 +1148,9 @@ FILTER_ORDER_RATED_ASC=Meno votati
 FILTER_ORDER_DOWNLOADS_ASC=Meno scaricati
 FILTER_ORDER_COMMENTS=Più commentati
 FILTER_ORDER_COMMENTS_ASC=Meno commentati
+
+COMM_NOTICE_SINGLE=ha risposto al tuo commento
+COMM_NOTICE_MULTIPLE=risposte ai tuoi commenti
+COMM_NOTICE_MORE=Più di
+COMM_NOTICE_OPEN=Vedi risposte
+COMM_NOTICE_THREAD=Il tuo commento
