@@ -45,12 +45,20 @@ jobs:
           wrangler() { npx --yes wrangler@4.74.0 "$@" --config "$config"; }
           db=psvitaalive-accounts
           d1() { wrangler d1 execute "$db" --remote "$@"; }
-          d1 --json --command="SELECT purpose FROM accounts_scope WHERE singleton=1" |
-            jq -e '.[0].success and .[0].results[0].purpose=="production-accounts-v1"' >/dev/null
+          base="https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/d1/database/908af517-0abd-4213-85e2-fad67bdbc037"
+          query() {
+            jq -n --arg sql "$1" '{sql:$sql,params:[]}' |
+              curl -fsS --max-time 20 -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" \
+                -H 'Content-Type: application/json' --data-binary @- "$base/query"
+          }
+          curl -fsS --max-time 20 -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" "$base" |
+            jq -e --arg db "$db" '.success and .result.name==$db' >/dev/null
+          query "SELECT purpose FROM accounts_scope WHERE singleton=1" |
+            jq -e '.success and .result[0].success and .result[0].results[0].purpose=="production-accounts-v1"' >/dev/null
           wrangler d1 time-travel info "$db"
           d1 --yes --file=community/production/accounts-reply-notices.sql
-          d1 --json --command="SELECT COUNT(*) AS n FROM sqlite_schema WHERE name IN ('accounts_reply_notice_events','idx_accounts_reply_notice_inbox','accounts_reply_notice_after_insert')" |
-            jq -e '.[0].success and .[0].results[0].n==3' >/dev/null
+          query "SELECT COUNT(*) AS n FROM sqlite_schema WHERE name IN ('accounts_reply_notice_events','idx_accounts_reply_notice_inbox','accounts_reply_notice_after_insert')" |
+            jq -e '.success and .result[0].success and .result[0].results[0].n==3' >/dev/null
 
       - name: Deploy the verified Accounts code without changing flags or data
         env:
