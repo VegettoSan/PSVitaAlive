@@ -51,3 +51,9 @@ The persistence migration only extends currently valid production Vita
 credentials; already expired or revoked credentials stay invalid. Affected
 users whose session already ended must link again once. Users can still
 sign out on Vita or revoke a linked device from the Accounts website.
+
+To run or verify the one-time data migration, use the production Accounts D1
+console with an authorized D1 operator. Verify the production scope, record a
+time-travel bookmark, apply `accounts-persistent-vita-sessions.sql`, and verify
+that no eligible active sessions retain the legacy expiry. The GitHub Worker
+deployment credential does not need general D1 data access.

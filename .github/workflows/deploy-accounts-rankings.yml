@@ -1,17 +1,9 @@
 name: Deploy Accounts backend
 on:
-  push:
-    branches: [main]
-    paths: ['community/production/accounts-persistent-vita-sessions.sql']
   workflow_dispatch:
     inputs:
       migrate_reply_notices:
         description: "Apply the additive reply-notice inbox migration to Accounts D1"
-        required: true
-        type: boolean
-        default: false
-      migrate_live_vita_sessions:
-        description: "Keep existing valid Vita sessions without the old daily expiry"
         required: true
         type: boolean
         default: false
@@ -103,35 +95,6 @@ jobs:
           curl -fsS --max-time 10 "$host/v1/accounts/health" | jq -e '.protocol==1' >/dev/null
           curl -fsS --max-time 10 "$host/v1/accounts/apps/dragon-ball-tap-battle/stats" |
             jq -e '.id=="dragon-ball-tap-battle" and (has("my_rating")|not)' >/dev/null
-
-      - name: Preserve valid Vita sessions after verifying the new Accounts version
-        if: github.event_name == 'push' || inputs.migrate_live_vita_sessions
-        env:
-          CLOUDFLARE_API_TOKEN: ${{ secrets.PSVA_ACCOUNTS_CATALOG_TOKEN || secrets.PSVA_ACCOUNTS_DEPLOY_TOKEN }}
-          CLOUDFLARE_ACCOUNT_ID: '872fd135441bbb5644fdf79b33771da7'
-        run: |
-          set -euo pipefail
-          curl -fsS --max-time 10 https://accounts.vegettosandev.com/v1/accounts/health |
-            jq -e '.protocol==1 and .vita_session_policy=="persistent"' >/dev/null
-          config="community/production/.persistent-vita-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}.json"
-          trap 'rm -f "$config"' EXIT
-          jq 'del(.vars) | .d1_databases[0].database_id="908af517-0abd-4213-85e2-fad67bdbc037"' \
-            community/production/wrangler.accounts.json.example > "$config"
-          wrangler() { npx --yes wrangler@4.74.0 "$@" --config "$config"; }
-          db=psvitaalive-accounts
-          d1() { wrangler d1 execute "$db" --remote "$@"; }
-          base="https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/d1/database/908af517-0abd-4213-85e2-fad67bdbc037"
-          query() {
-            jq -n --arg sql "$1" '{sql:$sql,params:[]}' |
-              curl -fsS --max-time 20 -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" \
-                -H 'Content-Type: application/json' --data-binary @- "$base/query"
-          }
-          query "SELECT purpose FROM accounts_scope WHERE singleton=1" |
-            jq -e '.success and .result[0].success and .result[0].results[0].purpose=="production-accounts-v1"' >/dev/null
-          wrangler d1 time-travel info "$db"
-          d1 --yes --file=community/production/accounts-persistent-vita-sessions.sql
-          query "SELECT COUNT(*) AS remaining FROM sessions s JOIN beta_session_context c USING(token_hash) JOIN users u ON u.id=s.user_id AND u.provider='passkey' AND u.status='active' JOIN beta_invites i ON i.subject=u.provider_subject AND i.enabled=1 WHERE c.kind='vita' AND s.revoked_at IS NULL AND s.expires_at>unixepoch() AND s.expires_at<253402300799" |
-            jq -e '.success and .result[0].success and .result[0].results[0].remaining==0' >/dev/null
 
       - name: Seed game community identities after a production recovery bookmark
         if: inputs.seed_game_catalogs
