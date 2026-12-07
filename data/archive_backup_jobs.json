@@ -48,18 +48,6 @@
       "title_id": "RECM00001",
       "sha256": "529ca3a139305b67e5cc7df8048ff28a675a75676dded25578e2b953deae890f",
       "md5": "0b6275260186911e8fc73a6fc10de390"
-    },
-    "air-vita": {
-      "version": "1.08",
-      "source_url": "https://github.com/hide1983/air-vita/releases/download/v1.08/AirVita.vpk",
-      "archive_identifier": "psvitaalive-air-vita",
-      "filename": "air-vita v1.08.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-07T13:21:42+00:00",
-      "size_bytes": 3558909,
-      "title_id": "AIRV00001",
-      "sha256": "cc345014251d6ea85e31484a65f7a4f09a13448a4caf26232628a41e95f4f904",
-      "md5": "39b33d1703c1c2720f43c9e77dd18601"
     }
   },
   "superseded": {
