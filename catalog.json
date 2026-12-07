@@ -246,7 +246,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/germanalvarez15/nfsmw-vita/releases/download/1.7.0/nfsmw.vpk",
+        "u": "https://archive.org/download/nfsmw-vita/nfs-most-wanted%20v1.7.0.vpk",
         "sz": 3707112,
         "rec": true
       },
@@ -306,7 +306,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Buyukcaglar/NFS3/releases/download/v1.3/NFS3-v1.3-PSVita-nodata.vpk",
+        "u": "https://archive.org/download/psvitaalive-nfs3/nfs3%20v1.3.vpk",
         "rec": true
       }
     ]
@@ -419,7 +419,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/MetalSyntax/prince-of-persia-classic-psvita-port/releases/download/v01.60/popclassic.vpk",
+        "u": "https://archive.org/download/ppc-psvita/prince-of-persia-classic%20v01.60.vpk",
         "sz": 3220978,
         "rec": true
       },
@@ -533,7 +533,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/MetalSyntax/Rayman-Fiesta-Run-vita/releases/download/v0.3/raymanfiesta.vpk",
+        "u": "https://archive.org/download/psvitaalive-rayman-fiesta-run-vita/rayman-fiesta-run-vita%20v0.3.vpk",
         "rec": true
       },
       {
@@ -571,7 +571,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/MetalSyntax/Zenonia2-psvita-port/releases/download/v1.50/zenonia_2.vpk",
+        "u": "https://archive.org/download/psvitaalive-zenonia-2/zenonia-2%20v1.50.vpk",
         "rec": true
       },
       {
@@ -613,7 +613,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/MetalSyntax/zenonia3-psvita-port/releases/download/v01.50/zenonia_3.vpk",
+        "u": "https://archive.org/download/zenonia-3-psvita/zenonia-3%20v01.50.vpk",
         "rec": true
       },
       {
