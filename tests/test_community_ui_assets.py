@@ -79,8 +79,8 @@ assert "attempted_=false;due_=now;" in tick[reconcile:tick.index("stagePost_=fal
 scheduler = tick[tick.index("if((legacyDetail||anonymousRatings)&&allowed&&!wanted_.empty()", reconcile):]
 assert "!attempted_&&thread_<0" in scheduler
 assert "publicStatsCache_.get(wanted_)" in scheduler
-assert re.search(r"if\(saved\.valid\)\{[^}]*visible_=saved;[^}]*attempted_=true;\}\s*"
-                 r"else if\(now>=due_\)\{attempted_=true;start\(false\);\}", scheduler)
+assert re.search(r"if\(saved\.valid\)\{[^}]*visible_=saved;[^}]*attempted_=true;\}\s*(?://[^\n]*\n\s*)?"
+                 r"else if\(anonymousRatings\|\|now>=due_\)\{attempted_=true;start\(false\);\}", scheduler)
 assert "publicStatsCache_.forget(wanted_);attempted_=false;due_=0;" in net
 assert "summaryAllowed,canReadQueue,anonymousRatings" in src
 assert "start(true)" not in scheduler and "submitStage" not in scheduler
@@ -428,7 +428,7 @@ assert "(!communityVisible_||community_.catalogRefreshInCommunity())" in queue_p
 assert "mergeConfirmedRankRow(row->second,local.row)" in net
 assert "if(betaPosted_&&candidate){betaActivityDirty_=true;rankingRefresh_.change(now);}" in net
 assert "confirmedRankChange(active_,CatalogRankRow{0,0,*betaDownloadReply_},now);" in net
-assert "const auto& ratingSummary=summary.valid?summary:s;" in screen
+assert "const auto& ratingSummary=ok?s:summary;" in screen
 
 
 # Startup-only activity opt-in and focus/pending affordances reuse existing UI.

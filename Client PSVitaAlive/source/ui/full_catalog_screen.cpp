@@ -12392,7 +12392,7 @@ void FullCatalogScreen::drawCommunity(){
     if(communityRatings_){
         // Present the same counts and average as the catalog/detail immediately.
         // The separate, cached stats read is for the histogram and personal vote.
-        const auto& ratingSummary=summary.valid?summary:s;
+        const auto& ratingSummary=ok?s:summary;
         const std::string avg=ratingSummary.valid&&ratingSummary.votes?communityAverage(ratingSummary.average):"—";
         glyph(icon_community_star,24,157,36,gold);
         text(68,185,205,WHITE,1.24f,avg);

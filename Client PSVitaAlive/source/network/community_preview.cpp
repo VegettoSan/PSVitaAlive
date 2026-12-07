@@ -494,7 +494,8 @@ void CommunityPreview::tick(const std::string& id,bool allowed,bool loadPublicSt
  if((legacyDetail||anonymousRatings)&&allowed&&!wanted_.empty()&&wanted_.size()<=128&&!attempted_&&thread_<0){
   const auto saved=candidate?publicStatsCache_.get(wanted_):CommunityStats{};
   if(saved.valid){visible_=saved;status_="COMM_STATUS_LIVE";attempted_=true;}
-  else if(now>=due_){attempted_=true;start(false);}
+  // Explicit Ratings opens immediately; debounce only passive detail reads.
+  else if(anonymousRatings||now>=due_){attempted_=true;start(false);}
  }
 }
 CommunityStats CommunityPreview::detailStatsFor(const std::string& id)const{

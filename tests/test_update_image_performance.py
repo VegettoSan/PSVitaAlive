@@ -80,3 +80,27 @@ assert "queueScreenshotUploadAfterUs_" in prepare and "350000ULL" in prepare
 assert "queue_.push_back({full,path,0})" in request
 assert "gallery_.resident(count,queueProtected_,imageNowUs)" in ui
 print("Queue transfer screenshot admission and heavy-phase protection checks passed.")
+
+
+# Visible normalized disk hits may progress while HTTP is blocked. The
+# auxiliary worker never downloads, mutates files, or uploads GPU textures.
+disk = section(image, "bool ImageCache::probeVisibleDiskCache()", "bool ImageCache::serviceDecodedIcon()")
+assert 'contains(decodeWanted_,job.path)' in disk
+assert 'queuePathAllowed(job.path)' in disk and 'queuePathAllowed(path)' in disk
+assert disk.index("diskProbePath_=next->path") < disk.index("sceIoGetstat") < disk.index("diskProbePath_.clear()")
+assert "candidate.path==diskProbePath_" in worker
+assert "diskProbeTried=true" in disk and "diskChecked=!exists" in disk
+assert "queue_.erase(job)" in disk and "ready_.push_back(path)" in disk
+assert "serviceDecodedIcon() || probeVisibleDiskCache()" in disk
+assert "downloadToFile" not in disk and "sceIoRemove" not in disk and "vita2d_" not in disk
+assert "if(diskWorkerThread_<0 && serviceDecodedIcon())continue;" in worker
+shutdown = section(image, "void ImageCache::shutdown()", "bool ImageCache::contains(")
+assert shutdown.index("sceKernelWaitThreadEnd(diskWorkerThread_") < shutdown.index("sceKernelDeleteMutex")
+decoded = section(image, "bool ImageCache::serviceDecodedIcon()", "bool ImageCache::isReady(")
+assert decoded.rindex("decodedPath_.empty()") < decoded.index("decodeWanted_.erase")
+assert "contains(ready_,path)" in decoded
+# Archive spacing happens before the next transfer, not before publishing pixels.
+assert "sceKernelDelayThread(static_cast<unsigned>(nextArchiveSafeTime-now))" in worker
+assert "sceKernelGetSystemTimeWide()+150000ULL" in worker
+assert "if(directoryReady&&archiveImage)" not in worker
+print("Independent visible cache reads, single upload buffer and Archive spacing checks passed.")

@@ -2,6 +2,7 @@
 
 #include <psp2/kernel/threadmgr.h>
 
+#include <atomic>
 #include <functional>
 #include <string>
 #include <unordered_map>
@@ -83,11 +84,13 @@ private:
         std::string path;
         int attempt = 0;
         bool diskChecked = false;
+        bool diskProbeTried = false; // invalid hits are rechecked by the network worker before removal
     };
 
     SceUID mutex_ = -1;
     SceUID workerThread_ = -1;
-    volatile bool stopping_ = false;
+    SceUID diskWorkerThread_ = -1;
+    std::atomic<bool> stopping_{false};
     volatile bool cancelRequested_ = false;
     volatile bool networkPaused_ = false;
     bool queueMode_ = false; // protected by mutex_
@@ -96,7 +99,8 @@ private:
     bool allowCachedIcons_ = false; // protected by mutex_
     bool workerBusy_ = false; // protected by mutex_; covers entire active job
     std::vector<Job> queue_;
-    // One published result and one worker-local normalized image (each <= 576 KiB at 384px).
+    std::string diskProbePath_; // reserved against transfer writes while probing; mutex held
+    // One published result plus at most one worker-local buffer per worker.
     // All request/result metadata is protected by mutex_.
     std::vector<std::string> decodeWanted_;
     std::string decodedPath_;
@@ -121,6 +125,9 @@ private:
 
     static int workerEntry(SceSize args, void* argp);
     int workerMain();
+    static int diskWorkerEntry(SceSize args, void* argp);
+    int diskWorkerMain();
+    bool probeVisibleDiskCache();
 
     std::string makePath(const std::string& url, const std::string& namespaceName) const;
     bool contains(const std::vector<std::string>& values, const std::string& value) const;
