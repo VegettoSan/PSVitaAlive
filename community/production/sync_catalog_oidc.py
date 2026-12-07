@@ -1,5 +1,6 @@
 """Synchronize the official catalog via a single-purpose D1-bound Worker."""
 import argparse
+import base64
 import datetime
 import json
 import os
@@ -57,8 +58,24 @@ def get_identity():
 
 
 def invoke(rows, revision, apply):
-    result = fetch_json(SYNC_URL, get_identity(), {"rows": rows, "revision": revision, "apply": apply},
-                        "Accounts catalog sync")
+    token = get_identity()
+    try:
+        result = fetch_json(SYNC_URL, token, {"rows": rows, "revision": revision, "apply": apply},
+                            "Accounts catalog sync")
+    except RuntimeError as exc:
+        if str(exc).endswith("(HTTP 401)"):
+            # Only public repository metadata and boolean clock checks; never print the JWT,
+            # signature, IDs of actors, or any other Authorization material.
+            def decode_meta(segment):
+                return json.loads(base64.urlsafe_b64decode(segment + "=" * (-len(segment) % 4)))
+            header, claims, _ = token.split(".")
+            h, c = decode_meta(header), decode_meta(claims)
+            now = datetime.datetime.now(datetime.timezone.utc).timestamp()
+            short = ("iss", "aud", "repository", "repository_id", "ref", "workflow_ref", "event_name")
+            print("OIDC metadata:", {k: c.get(k) for k in short}, "algorithm:", h.get("alg"),
+                  "clock checks:", {k: (round(c[k] - now) if type(c.get(k)) is int else None)
+                                    for k in ("iat", "nbf", "exp")}, flush=True)
+        raise
     if not isinstance(result, dict) or result.get("ok") is not True:
         raise RuntimeError("Accounts catalog sync did not verify")
     for field in ("new_apps", "missing_stats", "skipped"):
