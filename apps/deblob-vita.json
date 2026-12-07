@@ -1,0 +1,43 @@
+{
+  "id": "deblob-vita",
+  "tid": "DEBL00001",
+  "n": "de Blob",
+  "d": "Paint Chroma City back to life in this PS Vita port of the PC game.",
+  "ld": "Roll, bounce and splash colour across Chroma City in ten story levels. The port supports saving and playback of converted movies. Vita port by DR34M1FY, based on OpenToshi by AdventureT and InfiniteC0re. Original game by Blue Tongue Entertainment and THQ (now THQ Nordic).",
+  "aids": [
+    "dr34m1fy"
+  ],
+  "cid": "ports",
+  "sids": [
+    "action",
+    "platformer"
+  ],
+  "req": "- Use a homebrew-enabled PS Vita or PS TV and install the VPK.\n- Install the shader compiler with ShaRKBR33D at ur0:data/libshacccg.suprx.\n- Copy the Data folder from your own PC copy of de Blob to ux0:data/deblob/Data. Allow about 8 GB. Original game data is not included.\n- Recommended: PSVshell or another CPU clock plugin at 500 MHz. CapUnlocker is optional.\n- Optional: convert movies to MP4 with ffmpeg on a PC. New effects may stutter once while the shader cache is built.",
+  "st": "Archive",
+  "v": "0.1.13",
+  "vd": "2026-12-07",
+  "sz": 3789660,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/deblob-vita/icon0.png",
+  "su": "https://github.com/DR34M1FY/deblob-vita",
+  "rp": "https://github.com/DR34M1FY/deblob-vita/releases/tag/v.0.1.13",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/DR34M1FY/deblob-vita/releases/download/v.0.1.13/de_blob_vita_v0.1.13.vpk",
+      "sz": 3789660,
+      "rec": true
+    },
+    {
+      "t": "Plugin",
+      "n": "CapUnlocker 1.4 (Recommended)",
+      "u": "https://archive.org/download/plugins-ps-vita/CapUnlocker.skprx",
+      "sz": 5256,
+      "xp": "ur0:tai/",
+      "sec": "*KERNEL",
+      "ln": "ur0:tai/CapUnlocker.skprx",
+      "rq": false
+    }
+  ],
+  "ss": []
+}
