@@ -553,9 +553,9 @@
     "v": "1.0",
     "vd": "2026-12-06",
     "sz": 1744705,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/towers-rebuilt-vita/014cd12681ce7574cf17608d65e119b4206b9de49d1beac8e9365aec30005b2d.png",
+    "ic": "https://archive.org/download/psvitaalive-towers-rebuilt-vita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/towers-rebuilt-vita/e60e034210d58e34e1ccd84a28f3c44ab56a47f173f6a1f77480dbcf102755b0.png"
+      "https://archive.org/download/psvitaalive-towers-rebuilt-vita/shot_01.png"
     ],
     "sn": "Orbit",
     "si": "gh:1485837702",
@@ -570,7 +570,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/maxxieheart/towers-rebuilt-vita/releases/download/v1.0/LOTR.vpk",
+        "u": "https://archive.org/download/psvitaalive-towers-rebuilt-vita/towers-rebuilt-vita%20v1.0.vpk",
         "rec": true
       }
     ]
