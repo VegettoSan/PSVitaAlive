@@ -246,7 +246,8 @@ private:
     const FilterOption* filterOptionsForCatalog(int& count) const;
     void openFilterMenu();
     void closeFilterMenu();
-    void moveFilterFocus(int direction);
+    int filterGridCount() const;
+    void moveFilterFocus(int dx,int dy);
     void selectFilterOption(int index);
     const char* filterOptionLabel(const FilterOption& option) const;
     void drawFilterOverlay();
@@ -437,6 +438,7 @@ private:
     bool filterModalOpen_ = false;
     int filterFocus_ = 0;
     int filterScrollRow_ = 0;
+    float filterVisualScroll_ = 0.f;
 
     bool catalogLoading_ = false;
     bool startupCatalogInputPending_ = true;

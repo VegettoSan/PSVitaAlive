@@ -1,3 +1,4 @@
+#include "ui/filter_grid.hpp"
 #include "network/community_stage.hpp"
 #include "ui/community_comment_layout.hpp"
 #include "ui/controller_input.hpp"
@@ -84,12 +85,11 @@ constexpr int HEADER_ACCOUNT_MARGIN=8, HEADER_BATTERY_W=90;
 int headerStatusReserve(bool account){
     return HEADER_BATTERY_W+(account?HEADER_ACCOUNT_W+HEADER_ACCOUNT_MARGIN:0);
 }
-constexpr int FILTER_MODAL_X = 98;
-constexpr int FILTER_MODAL_Y = 46;
-constexpr int FILTER_MODAL_W = 764;
-constexpr int FILTER_MODAL_H = 448;
-constexpr int FILTER_MODAL_ROW_H = 62;
-constexpr int FILTER_MODAL_VISIBLE = 5;
+constexpr int FILTER_MODAL_W = 700, FILTER_MODAL_H = 500;
+constexpr int FILTER_MODAL_X = (SCREEN_W-FILTER_MODAL_W)/2, FILTER_MODAL_Y = (SCREEN_H-FILTER_MODAL_H)/2;
+constexpr int FILTER_GRID_X = FILTER_MODAL_X+(FILTER_MODAL_W-filter_grid::width)/2;
+constexpr int FILTER_GRID_Y = FILTER_MODAL_Y+62;
+static_assert(FILTER_GRID_Y+filter_grid::height<=FILTER_MODAL_Y+FILTER_MODAL_H-35);
 // Experimental download-only touch action. Keep a single layout definition
 // shared by touch hit-testing and progress-overlay rendering.
 constexpr int DOWNLOAD_TOUCH_PANEL_W = 900;
@@ -113,7 +113,7 @@ struct SpaceWarningButtons {
         closeX=next;closeW=width;
     }
 };
-constexpr int FILTER_MODAL_LIST_TOP = FILTER_MODAL_Y + 72;
+
 
 // Only active queue frames, and only genuinely slow calls. Each call site
 // owns a separate rate limit; logging never happens for normal frames.
@@ -4678,55 +4678,61 @@ const FullCatalogScreen::FilterOption* FullCatalogScreen::filterOptionsForCatalo
     return options;
 }
 
+int FullCatalogScreen::filterGridCount() const {
+    int count=0, tiles=0;
+    const auto* options=filterOptionsForCatalog(count);
+    for(int i=0;i<count;++i)tiles+=options[i].mode!=ContentFilter::Heading;
+    return tiles;
+}
+
 void FullCatalogScreen::openFilterMenu() {
     if (!canShowFilterButton() || filterModalOpen_) return;
-    int count = 0;
-    const FilterOption* options = filterOptionsForCatalog(count);
-    filterFocus_ = 0;
-    for (int i = 0; i < count; ++i) {
-        const FilterOption& option = options[i];
-        if (option.mode!=ContentFilter::Order&&filterOptionSelected(option)) {
-            filterFocus_ = i;
-            break;
+    int count=0,slot=0,activeOrder=-1,activeContent=-1;
+    const auto* options=filterOptionsForCatalog(count);
+    for(int i=0;i<count;++i){
+        const auto& option=options[i];
+        if(option.mode==ContentFilter::Heading)continue;
+        if(filterOptionSelected(option)){
+            if(option.mode==ContentFilter::Order)activeOrder=slot;
+            else activeContent=slot;
         }
+        ++slot;
     }
-    filterScrollRow_ = std::max(0, std::min(filterFocus_ - 2,
-        std::max(0, count - FILTER_MODAL_VISIBLE)));
-    touchDown_ = touchMoved_ = false;
-    touchAccumY_ = 0.f;
-    filterModalOpen_ = true;
+    filterFocus_=activeContent>=0?activeContent:std::max(0,activeOrder);
+    filterScrollRow_=filter_grid::reveal(filterFocus_,0,slot);
+    filterVisualScroll_=static_cast<float>(filterScrollRow_*filter_grid::pitchY);
+    touchDown_=touchMoved_=false;
+    touchAccumY_=0.f;
+    filterModalOpen_=true;
 }
 
 void FullCatalogScreen::closeFilterMenu() {
-    filterModalOpen_ = false;
-    filterFocus_ = 0;
-    filterScrollRow_ = 0;
-    touchDown_ = touchMoved_ = false;
-    touchAccumY_ = 0.f;
+    filterModalOpen_=false;
+    filterFocus_=filterScrollRow_=0;
+    filterVisualScroll_=0.f;
+    touchDown_=touchMoved_=false;
+    touchAccumY_=0.f;
 }
 
-void FullCatalogScreen::moveFilterFocus(int direction) {
-    int count = 0;
-    const FilterOption* options = filterOptionsForCatalog(count);
-    int candidate = filterFocus_ + direction;
-    while (candidate >= 0 && candidate < count &&
-           options[candidate].mode == ContentFilter::Heading) candidate += direction;
-    if (candidate < 0 || candidate >= count) return;
-    filterFocus_ = candidate;
-    if (filterFocus_ < filterScrollRow_) filterScrollRow_ = filterFocus_;
-    if (filterFocus_ >= filterScrollRow_ + FILTER_MODAL_VISIBLE)
-        filterScrollRow_ = filterFocus_ - FILTER_MODAL_VISIBLE + 1;
+void FullCatalogScreen::moveFilterFocus(int dx,int dy) {
+    const int tiles=filterGridCount();
+    filterFocus_=filter_grid::move(filterFocus_,dx,dy,tiles);
+    filterScrollRow_=filter_grid::reveal(filterFocus_,filterScrollRow_,tiles);
 }
 
-void FullCatalogScreen::selectFilterOption(int index) {
-    int count = 0;
-    const FilterOption* options = filterOptionsForCatalog(count);
-    if (index < 0 || index >= count) return;
-    const FilterOption option = options[index];
-    if (option.mode == ContentFilter::Heading) return;
-    closeFilterMenu();
-    if(option.mode==ContentFilter::Order)chooseCatalogOrder(option.order);
-    else applyContentFilter(option.mode, option.category);
+void FullCatalogScreen::selectFilterOption(int slot) {
+    if(slot<0)return;
+    int count=0;
+    const auto* options=filterOptionsForCatalog(count);
+    for(int i=0;i<count;++i){
+        const auto& option=options[i];
+        if(option.mode==ContentFilter::Heading)continue;
+        if(slot--!=0)continue;
+        closeFilterMenu();
+        if(option.mode==ContentFilter::Order)chooseCatalogOrder(option.order);
+        else applyContentFilter(option.mode,option.category);
+        return;
+    }
 }
 
 const char* FullCatalogScreen::filterOptionLabel(const FilterOption& option) const {
@@ -4741,7 +4747,7 @@ const char* FullCatalogScreen::filterOptionLabel(const FilterOption& option) con
 // std::string creation or copy is needed per row/frame.
 void drawFilterMarqueeText(const ::psvitaalive::ui::UiFont* font,
                            int x, int baseline, int maxWidth, int clipTop, int clipBottom,
-                           unsigned color, float scale, const char* label, bool animate) {
+                           unsigned color, float scale, const char* label, bool animate, bool center=false) {
     if (!font || !label || !*label || maxWidth <= 8) return;
     const int fullWidth = ::psvitaalive::ui::uiTextWidth(font, scale, label);
     vita2d_enable_clipping();
@@ -4749,7 +4755,7 @@ void drawFilterMarqueeText(const ::psvitaalive::ui::UiFont* font,
     if (fullWidth <= maxWidth || !animate) {
         // For a long unfocused label, the clip hides overflow; focusing it
         // activates the marquee without creating temporary strings.
-        ::psvitaalive::ui::uiDrawText(font, x, baseline, color, scale, label);
+        ::psvitaalive::ui::uiDrawText(font, x+(center?std::max(0,(maxWidth-fullWidth)/2):0), baseline, color, scale, label);
     } else {
         const int cycle = fullWidth + 48;
         const uint64_t t = (sceKernelGetProcessTimeWide() / 1000ULL) %
@@ -4763,101 +4769,150 @@ void drawFilterMarqueeText(const ::psvitaalive::ui::UiFont* font,
 }
 
 void FullCatalogScreen::drawFilterOverlay() {
-    if (!filterModalOpen_) return;
-    constexpr int x = FILTER_MODAL_X, y = FILTER_MODAL_Y;
-    constexpr int w = FILTER_MODAL_W, h = FILTER_MODAL_H;
-    constexpr int top = FILTER_MODAL_LIST_TOP, rowH = FILTER_MODAL_ROW_H;
-    constexpr int visible = FILTER_MODAL_VISIBLE;
-    vita2d_draw_rectangle(0, 0, SCREEN_W, SCREEN_H, RGBA8(0, 0, 0, 184));
-    if (skin::ready()) {
-        skin::surface(skin::ui_atlas::ui_dialog,x,y,w,h,SURFACE2);
-        skin::focus(x,y,w,h,withAlpha(ACCENT,125));
-    } else {
-        vita2d_draw_rectangle(x, y, w, h, SURFACE2);
-        vita2d_draw_rectangle(x, y, w, 3, ACCENT);
-        vita2d_draw_rectangle(x, y + h - 2, w, 2, BORDER);
+    if(!filterModalOpen_)return;
+    using namespace skin;
+    using namespace filter_grid;
+    constexpr int x=FILTER_MODAL_X,y=FILTER_MODAL_Y,w=FILTER_MODAL_W,h=FILTER_MODAL_H;
+    constexpr int gridBottom=FILTER_GRID_Y+height;
+    const bool styled=skin::ready();
+    const float target=static_cast<float>(filterScrollRow_*pitchY);
+    filterVisualScroll_+=(target-filterVisualScroll_)*0.23f;
+    if(std::abs(target-filterVisualScroll_)<0.55f)filterVisualScroll_=target;
+    const int drawn=static_cast<int>(filterVisualScroll_+0.5f);
+    vita2d_draw_rectangle(0,0,SCREEN_W,SCREEN_H,RGBA8(0,0,0,184));
+    if(styled){
+        surface(ui_atlas::ui_dialog,x,y,w,h,SURFACE2);
+        focus(x,y,w,h,withAlpha(ACCENT,125));
+    }else{
+        vita2d_draw_rectangle(x,y,w,h,SURFACE2);
+        vita2d_draw_rectangle(x,y,w,3,ACCENT);
     }
-    drawFilterMarqueeText(&font_, x + 26, y + 47, w - 52, y + 5, y + 57,
-        WHITE, 1.40f, ::psvitaalive::L("FILTERS_MENU_TITLE"), false);
-    skin::hint(&font_,x+25,y+h-18,w-50,DIM,.94f,::psvitaalive::L("FILTERS_HINT"));
-    int count = 0;
-    const FilterOption* options = filterOptionsForCatalog(count);
-    const int last = std::min(count, filterScrollRow_ + visible);
-    for (int index = filterScrollRow_; index < last; ++index) {
-        const FilterOption& option = options[index];
-        const int ry = top + (index - filterScrollRow_) * rowH;
-        const char* label = filterOptionLabel(option);
-        if (option.mode == ContentFilter::Heading) {
-            drawFilterMarqueeText(&font_, x + 26, ry + 41, w - 68,
-                ry + 4, ry + rowH - 3, ACCENT, 1.10f, label, false);
-            continue;
-        }
-        const bool focused = index == filterFocus_;
-        const bool selected=filterOptionSelected(option);
-        if (skin::ready()) {
-            using namespace skin;
-            const Sprite* symbol = &icons_atlas::icon_grid;
-            Atlas atlas=Atlas::Icons;
-            switch (option.mode) {
-                case ContentFilter::Installed: symbol=&icons_atlas::icon_installed; break;
-                case ContentFilter::Updates: symbol=&icons_atlas::icon_update; break;
-                case ContentFilter::Unrecognized: symbol=&ui_atlas::icon_unknown; atlas=Atlas::Ui; break;
-                case ContentFilter::DataOrGame: symbol=&ui_atlas::icon_data; atlas=Atlas::Ui; break;
-                case ContentFilter::Dlc: symbol=&ui_atlas::icon_dlc; atlas=Atlas::Ui; break;
-                case ContentFilter::Category:
-                case ContentFilter::Genre: {
-                    struct Entry { const char* id; const Sprite* sprite; Atlas atlas; };
-                    static const Entry map[] = {
-                        {"customization",&ui_atlas::icon_customization,Atlas::Ui},
-                        {"emulators",&ui_atlas::icon_emulator,Atlas::Ui},
-                        {"games",&icons_atlas::icon_gamepad,Atlas::Icons},
-                        {"media",&ui_atlas::icon_media,Atlas::Ui},
-                        {"networking",&icons_atlas::icon_wifi,Atlas::Icons},
-                        {"plugins",&ui_atlas::icon_plugin,Atlas::Ui},
-                        {"ports",&ui_atlas::icon_port,Atlas::Ui},
-                        {"utilities",&icons_atlas::icon_settings,Atlas::Icons},
-                        {"action",&ui_atlas::icon_genre_action,Atlas::Ui},
-                        {"adventure",&ui_atlas::icon_genre_adventure,Atlas::Ui},
-                        {"arcade",&icons_atlas::icon_gamepad,Atlas::Icons},
-                        {"fighting",&ui_atlas::icon_genre_action,Atlas::Ui},
-                        {"horror",&ui_atlas::icon_genre_horror,Atlas::Ui},
-                        {"music",&ui_atlas::icon_genre_music,Atlas::Ui},
-                        {"platformer",&icons_atlas::icon_gamepad,Atlas::Icons},
-                        {"puzzle",&ui_atlas::icon_genre_puzzle,Atlas::Ui},
-                        {"racing",&ui_atlas::icon_genre_racing,Atlas::Ui},
-                        {"rpg",&ui_atlas::icon_genre_adventure,Atlas::Ui},
-                        {"shooter",&ui_atlas::icon_genre_action,Atlas::Ui},
-                        {"simulation",&icons_atlas::icon_settings,Atlas::Icons},
-                        {"sports",&ui_atlas::icon_genre_sport,Atlas::Ui},
-                        {"strategy",&ui_atlas::icon_genre_strategy,Atlas::Ui}
-                    };
-                    for (const auto& e : map) if (std::strcmp(option.category,e.id)==0) {
-                        symbol=e.sprite; atlas=e.atlas; break;
-                    }
-                    break;
+    drawFilterMarqueeText(&font_,x+29,y+42,w-58,y+6,y+53,
+        WHITE,1.25f,::psvitaalive::L("FILTERS_MENU_TITLE"),false);
+    skin::hint(&font_,x+30,y+h-14,w-60,DIM,.84f,::psvitaalive::L("FILTERS_HINT"));
+    int count=0,slot=0;
+    const auto* options=filterOptionsForCatalog(count);
+    for(int index=0;index<count;++index){
+        const auto& option=options[index];
+        if(option.mode==ContentFilter::Heading)continue;
+        const int current=slot++;
+        const int tx=FILTER_GRID_X+(current%columns)*pitchX;
+        const int ty=FILTER_GRID_Y+(current/columns)*pitchY-drawn;
+        if(ty+tile<=FILTER_GRID_Y||ty>=gridBottom)continue;
+        const bool focused=current==filterFocus_, active=filterOptionSelected(option);
+        const Sprite* symbol=&icons_atlas::icon_grid;
+        Atlas atlas=Atlas::Icons;
+        int trend=0;
+        const char* letters=nullptr;
+        switch (option.mode) {
+            case ContentFilter::Installed: symbol=&icons_atlas::icon_installed; break;
+            case ContentFilter::Updates: symbol=&icons_atlas::icon_update; break;
+            case ContentFilter::Unrecognized: symbol=&ui_atlas::icon_unknown; atlas=Atlas::Ui; break;
+            case ContentFilter::DataOrGame: symbol=&ui_atlas::icon_data; atlas=Atlas::Ui; break;
+            case ContentFilter::Dlc: symbol=&ui_atlas::icon_dlc; atlas=Atlas::Ui; break;
+            case ContentFilter::Order:
+                switch(option.order){
+                    case CatalogOrder::AZ: case CatalogOrder::ZA:
+                        letters=option.order==CatalogOrder::AZ?"A-Z":"Z-A";break;
+                    case CatalogOrder::Rated: case CatalogOrder::RatedAsc:
+                        symbol=&controls_atlas::icon_community_star;atlas=Atlas::Controls;
+                        trend=option.order==CatalogOrder::Rated?1:-1;break;
+                    case CatalogOrder::Downloads: case CatalogOrder::DownloadsAsc:
+                        symbol=&icons_atlas::icon_download;
+                        trend=option.order==CatalogOrder::Downloads?1:-1;break;
+                    case CatalogOrder::Comments: case CatalogOrder::CommentsAsc:
+                        symbol=&controls_atlas::icon_community_comment;atlas=Atlas::Controls;
+                        trend=option.order==CatalogOrder::Comments?1:-1;break;
+                    default: break;
                 }
-                default: break;
+                break;
+            case ContentFilter::Category:
+            case ContentFilter::Genre: {
+                struct Entry { const char* id; const Sprite* sprite; Atlas atlas; };
+                static const Entry map[] = {
+                    {"customization",&ui_atlas::icon_customization,Atlas::Ui},
+                    {"emulators",&ui_atlas::icon_emulator,Atlas::Ui},
+                    {"games",&icons_atlas::icon_gamepad,Atlas::Icons},
+                    {"media",&ui_atlas::icon_media,Atlas::Ui},
+                    {"networking",&icons_atlas::icon_wifi,Atlas::Icons},
+                    {"plugins",&ui_atlas::icon_plugin,Atlas::Ui},
+                    {"ports",&ui_atlas::icon_port,Atlas::Ui},
+                    {"utilities",&icons_atlas::icon_settings,Atlas::Icons},
+                    {"action",&ui_atlas::icon_genre_action,Atlas::Ui},
+                    {"adventure",&ui_atlas::icon_genre_adventure,Atlas::Ui},
+                    {"arcade",&icons_atlas::icon_play,Atlas::Icons},
+                    {"fighting",&icons_atlas::icon_verified,Atlas::Icons},
+                    {"horror",&ui_atlas::icon_genre_horror,Atlas::Ui},
+                    {"music",&ui_atlas::icon_genre_music,Atlas::Ui},
+                    {"other",&icons_atlas::icon_list,Atlas::Icons},
+                    {"platformer",&ui_atlas::icon_chevron_up,Atlas::Ui},
+                    {"puzzle",&ui_atlas::icon_genre_puzzle,Atlas::Ui},
+                    {"racing",&ui_atlas::icon_genre_racing,Atlas::Ui},
+                    {"rpg",&icons_atlas::icon_user,Atlas::Icons},
+                    {"shooter",&icons_atlas::icon_report,Atlas::Icons},
+                    {"simulation",&ui_atlas::icon_customization,Atlas::Ui},
+                    {"sports",&ui_atlas::icon_genre_sport,Atlas::Ui},
+                    {"strategy",&ui_atlas::icon_genre_strategy,Atlas::Ui}
+                };
+                for (const auto& e : map) if (std::strcmp(option.category,e.id)==0) {
+                    symbol=e.sprite; atlas=e.atlas; break;
+                }
+                break;
             }
-            surface(ui_atlas::ui_card,x+15,ry+2,w-30,rowH-4,focused?SURFACE:SURFACE2);
-            if (focused) skin::focus(x+15,ry+2,w-30,rowH-4,ACCENT);
-            icon(*symbol,x+31,ry+(rowH-34)/2,34,selected?ACCENT:TEXT,atlas);
-            drawFilterMarqueeText(&font_,x+76,ry+43,w-151,ry+4,ry+rowH-3,
-                                  focused?WHITE:TEXT,1.30f,label,focused);
-            icon(selected?ui_atlas::ui_radio_on:ui_atlas::ui_radio_off,
-                 x+w-58,ry+(rowH-32)/2,32,selected?ACCENT:DIM,Atlas::Ui);
-        } else {
-            if (focused) vita2d_draw_rectangle(x + 15, ry + 2, w - 30, rowH - 4, SURFACE);
-            if (selected) vita2d_draw_rectangle(x + 17, ry + 9, 4, rowH - 18, ACCENT);
-            drawFilterMarqueeText(&font_, x + 34, ry + 43, w - 109,
-                ry + 4, ry + rowH - 3, focused ? WHITE : TEXT, 1.30f, label, focused);
-            if (selected)
-                ::psvitaalive::ui::uiDrawText(&font_, x + w - 53, ry + 42, ACCENT, 1.05f, "X");
+            default: break;
         }
+        const int clipTop=std::max(FILTER_GRID_Y,ty), clipBottom=std::min(gridBottom,ty+tile);
+        vita2d_enable_clipping();
+        vita2d_set_clip_rectangle(tx,clipTop,tx+tile,clipBottom);
+        const unsigned surfaceColor=focused?SURFACE:SURFACE2;
+        if(styled){
+            surface(ui_atlas::ui_card,tx,ty,tile,tile,surfaceColor);
+            if(focused)focus(tx,ty,tile,tile,ACCENT);
+        }else{
+            vita2d_draw_rectangle(tx,ty,tile,tile,surfaceColor);
+            const unsigned stroke=focused?ACCENT:BORDER;
+            const int edge=focused?3:1;
+            vita2d_draw_rectangle(tx,ty,tile,edge,stroke);
+            vita2d_draw_rectangle(tx,ty+tile-edge,tile,edge,stroke);
+            vita2d_draw_rectangle(tx,ty,edge,tile,stroke);
+            vita2d_draw_rectangle(tx+tile-edge,ty,edge,tile,stroke);
+        }
+        if(active&&!focused)vita2d_draw_rectangle(tx+2,ty+2,tile-4,tile-4,withAlpha(ACCENT,18));
+        vita2d_draw_rectangle(tx+10,ty+80,tile-20,1,withAlpha(DIM,75));
+        if(letters){
+            const int badgeWidth=::psvitaalive::ui::uiTextWidth(&font_,1.44f,letters);
+            ::psvitaalive::ui::uiDrawText(&font_,tx+(tile-badgeWidth)/2,ty+63,ACCENT,1.44f,letters);
+        }else if(styled){
+            icon(*symbol,tx+(tile-43)/2-(trend?8:0),ty+24,43,focused?WHITE:TEXT,atlas);
+        }else{
+            const char* mark=trend?(option.order==CatalogOrder::Rated||option.order==CatalogOrder::RatedAsc?"*":
+              option.order==CatalogOrder::Comments||option.order==CatalogOrder::CommentsAsc?"...":"v"):"+";
+            ::psvitaalive::ui::uiDrawText(&font_,tx+48,ty+59,TEXT,1.25f,mark);
+        }
+        if(trend){
+            if(styled)icon(trend>0?ui_atlas::icon_chevron_up:ui_atlas::icon_chevron_down,
+                tx+75,ty+42,22,ACCENT,Atlas::Ui);
+            else ::psvitaalive::ui::uiDrawText(&font_,tx+78,ty+60,ACCENT,.9f,trend>0?"^":"v");
+        }
+        if(active){
+            // The solid check badge means applied; the outside frame is focus.
+            vita2d_draw_fill_circle(tx+tile-16,ty+16,10,ACCENT);
+            if(styled)icon(icons_atlas::icon_check,tx+tile-24,ty+8,16,BG);
+            else ::psvitaalive::ui::uiDrawText(&font_,tx+tile-21,ty+21,BG,.65f,"+");
+        }
+        vita2d_disable_clipping();
+        if(ty+115>clipTop&&ty+84<clipBottom)
+            drawFilterMarqueeText(&font_,tx+8,ty+104,tile-16,
+                std::max(clipTop,ty+83),std::min(clipBottom,ty+119),
+                focused?WHITE:TEXT,.88f,filterOptionLabel(option),focused,true);
     }
-    if (filterScrollRow_ > 0)
-        vita2d_draw_rectangle(x + w - 12, top + 5, 4, 16, ACCENT);
-    if (last < count)
-        vita2d_draw_rectangle(x + w - 12, top + visible * rowH - 21, 4, 16, ACCENT);
+    const int maxRow=maxScrollRow(slot);
+    if(maxRow>0){
+        const int sx=FILTER_GRID_X+width+22, thumb=height*visibleRows/rows(slot);
+        const int offset=drawn*(height-thumb)/(maxRow*pitchY);
+        vita2d_draw_rectangle(sx,FILTER_GRID_Y,3,height,withAlpha(DIM,65));
+        vita2d_draw_rectangle(sx-1,FILTER_GRID_Y+offset,5,thumb,ACCENT);
+    }
 }
 
 void FullCatalogScreen::applySearch(const std::string& q) {
@@ -5907,54 +5962,38 @@ void FullCatalogScreen::handleTouch() {
         return;
     }
 
-    // Compact filter modal: consumes all front touch, including drags and taps outside.
-    if (filterModalOpen_) {
-        constexpr int x = FILTER_MODAL_X, y = FILTER_MODAL_Y;
-        constexpr int w = FILTER_MODAL_W, h = FILTER_MODAL_H;
-        constexpr int top = FILTER_MODAL_LIST_TOP, rowH = FILTER_MODAL_ROW_H;
-        constexpr int visible = FILTER_MODAL_VISIBLE;
-        if (td.reportNum > 0) {
-            const int px = mapX(td.report[0].x), py = mapY(td.report[0].y);
-            if (!touchDown_) {
-                touchDown_ = true;
-                touchStartX_ = px;
-                touchStartY_ = py;
-                touchLastY_ = py;
-                touchMoved_ = false;
-                touchAccumY_ = 0.f;
-            } else {
-                const int dy = py - touchLastY_;
-                touchLastY_ = py;
-                if (std::abs(px - touchStartX_) > 14 || std::abs(py - touchStartY_) > 14)
-                    touchMoved_ = true;
-                if (touchMoved_) {
-                    touchAccumY_ += (float)dy;
-                    int count = 0;
-                    filterOptionsForCatalog(count);
-                    const int maximum = std::max(0, count - visible);
-                    while (touchAccumY_ <= -46.f) {
-                        filterScrollRow_ = std::min(maximum, filterScrollRow_ + 1);
-                        touchAccumY_ += 46.f;
-                    }
-                    while (touchAccumY_ >= 46.f) {
-                        filterScrollRow_ = std::max(0, filterScrollRow_ - 1);
-                        touchAccumY_ -= 46.f;
+    // The grid owns touch until it closes; separators and empty tiles are inert.
+    if(filterModalOpen_){
+        if(td.reportNum>0){
+            const int px=mapX(td.report[0].x),py=mapY(td.report[0].y);
+            if(!touchDown_){
+                touchDown_=true;touchStartX_=px;touchStartY_=touchLastY_=py;
+                touchMoved_=false;touchAccumY_=0.f;
+            }else{
+                const int dy=py-touchLastY_;touchLastY_=py;
+                if(std::abs(px-touchStartX_)>14||std::abs(py-touchStartY_)>14)touchMoved_=true;
+                if(touchMoved_){
+                    touchAccumY_+=static_cast<float>(dy);
+                    constexpr float step=56.f;
+                    const int rows=static_cast<int>(touchAccumY_/step);
+                    if(rows){
+                        const int count=filterGridCount();
+                        filterScrollRow_=filter_grid::clampScroll(filterScrollRow_-rows,count);
+                        touchAccumY_-=static_cast<float>(rows)*step;
+                        const int first=filterScrollRow_*filter_grid::columns;
+                        const int last=std::min(count-1,first+filter_grid::visibleRows*filter_grid::columns-1);
+                        if(last>=first)filterFocus_=std::clamp(filterFocus_,first,last);
                     }
                 }
             }
-        } else if (touchDown_) {
-            const int px = touchStartX_, py = touchStartY_;
-            const bool dragged = touchMoved_;
-            touchDown_ = false;
-            touchMoved_ = false;
-            touchAccumY_ = 0.f;
-            if (!dragged) {
-                if (!hit(px, py, x, y, w, h)) {
-                    closeFilterMenu();
-                } else if (hit(px, py, x + 12, top, w - 24, rowH * visible)) {
-                    const int index = filterScrollRow_ + (py - top) / rowH;
-                    selectFilterOption(index);
-                }
+        }else if(touchDown_){
+            const int px=touchStartX_,py=touchStartY_;
+            const bool dragged=touchMoved_;
+            touchDown_=touchMoved_=false;touchAccumY_=0.f;
+            if(!dragged){
+                if(!hit(px,py,FILTER_MODAL_X,FILTER_MODAL_Y,FILTER_MODAL_W,FILTER_MODAL_H))closeFilterMenu();
+                else selectFilterOption(filter_grid::hit(px-FILTER_GRID_X,py-FILTER_GRID_Y,
+                    static_cast<int>(filterVisualScroll_+.5f),filterGridCount()));
             }
         }
         return;
@@ -8106,8 +8145,10 @@ if(webQrVisible_){
     return;
 }if (filterModalOpen_) {
         if (pressed & (SCE_CTRL_CIRCLE | SCE_CTRL_SQUARE)) { closeFilterMenu(); return; }
-        if (nav & SCE_CTRL_UP) { moveFilterFocus(-1); return; }
-        if (nav & SCE_CTRL_DOWN) { moveFilterFocus(1); return; }
+        if (nav & SCE_CTRL_UP) { moveFilterFocus(0,-1); return; }
+        if (nav & SCE_CTRL_DOWN) { moveFilterFocus(0,1); return; }
+        if (nav & SCE_CTRL_LEFT) { moveFilterFocus(-1,0); return; }
+        if (nav & SCE_CTRL_RIGHT) { moveFilterFocus(1,0); return; }
         if (pressed & SCE_CTRL_CROSS) { selectFilterOption(filterFocus_); return; }
         return; // Filters have modal input priority over SELECT/L/R and catalog actions.
     }
@@ -8438,25 +8479,29 @@ unsigned FullCatalogScreen::colorForStatus(const std::string&s)const{if(s=="Veri
     // Square is drawn geometrically: it works even if a .pgf font lacks '□'.
     // The label gets its own clipping strip and scrolls if localized text overflows.
     if (showContentFilter) {
-        // No filter selected: keep the familiar "Filters" button label.
-        // Otherwise display the active localized category/status with marquee.
-        const char* activeFilterLabel = ::psvitaalive::L("FILTERS_MENU_TITLE");
-        if (filterMode_ != ContentFilter::All) {
-            int filterCount = 0;
-            const FilterOption* filterOptions = filterOptionsForCatalog(filterCount);
-            for (int i = 0; i < filterCount; ++i) {
-                const FilterOption& option = filterOptions[i];
-                if (option.mode == ContentFilter::Heading || option.mode != filterMode_)
-                    continue;
-                if ((option.mode == ContentFilter::Category || option.mode == ContentFilter::Genre) &&
-                    std::strcmp(option.category, filterCategory_) != 0)
-                    continue;
-                activeFilterLabel = filterOptionLabel(option);
-                break;
+        const char* contentLabel=nullptr;
+        const char* orderLabel=nullptr;
+        const bool filtered=filterMode_!=ContentFilter::All||catalogOrder_!=CatalogOrder::Default;
+        if(filtered){
+            int count=0;
+            const auto* options=filterOptionsForCatalog(count);
+            for(int i=0;i<count;++i){
+                const auto& option=options[i];
+                if(option.mode==ContentFilter::All||option.mode==ContentFilter::Heading||
+                    !filterOptionSelected(option))continue;
+                if(option.mode==ContentFilter::Order)orderLabel=filterOptionLabel(option);
+                else contentLabel=filterOptionLabel(option);
             }
         }
-        const unsigned chipBg = filterMode_ != ContentFilter::All ? SURFACE : SURFACE2;
-        const unsigned chipFg = filterMode_ != ContentFilter::All ? WHITE : ACCENT;
+        char bothLabels[256];
+        const char* activeFilterLabel=contentLabel?contentLabel:
+            orderLabel?orderLabel : ::psvitaalive::L("FILTERS_MENU_TITLE");
+        if(contentLabel&&orderLabel){
+            sceClibSnprintf(bothLabels,sizeof(bothLabels),"%s  /  %s",contentLabel,orderLabel);
+            activeFilterLabel=bothLabels;
+        }
+        const unsigned chipBg=filtered?SURFACE:SURFACE2;
+        const unsigned chipFg=filtered?WHITE:ACCENT;
         if (skin::ready()) {
             skin::surface(skin::ui_atlas::ui_button_secondary,gdX,FILTER_CHIP_Y,gdW,FILTER_CHIP_H,chipBg);
             skin::control(skin::controls_atlas::ctrl_square_classic,gdX+9,FILTER_CHIP_Y+4,28);

@@ -1,6 +1,7 @@
 #include "installer/app_settings.hpp"
 #include "storage/storage_manager.hpp"
 #include "localization/localization.hpp"
+#include "ui/ui_font_bundle.hpp"
 
 #include <psp2/io/fcntl.h>
 #include <psp2/kernel/clib.h>
@@ -134,6 +135,15 @@ AppSettingsData AppSettings::load() {
     if (containsKey(json, "language", v) && !v.empty()) data.language = v;
     if (containsKey(json, "ui_font_style", v)) data.uiFontStyle = parseUiFontStyle(v);
     if (containsKey(json, "ui_font_file", v)) data.uiFontFile = v;
+    // Normalize in memory; the next regular settings write persists it.
+    // The local-font probe runs only for the retired bundled basename.
+    ui::normalizeRetiredFontSelection(data, [](const std::string& basename) {
+        const std::string path = "ux0:data/psvitaalive/fonts/" + basename;
+        const SceUID font = sceIoOpen(path.c_str(), SCE_O_RDONLY, 0);
+        if (font < 0) return false;
+        sceIoClose(font);
+        return true;
+    });
     if (containsKey(json, "mascot_selection", v) && validMascotSelection(v)) data.mascotSelection = v;
     {
         const std::string pattern = "\"ui_font_scale\"";

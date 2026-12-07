@@ -553,9 +553,9 @@ Fallback   -> "Привет"
 
 ## Fuente de respaldo
 
-Actualmente `MinSans-Regular.ttf` es considerablemente más grande que otras fuentes incluidas en el proyecto y parece diseñada para una cobertura Unicode mucho más amplia.
+`MinSans-Regular.ttf` se retiró de los assets incluidos debido a su tamaño. Puede seguir usándose como fuente externa; no forma parte del respaldo incluido en el VPK.
 
-Antes de adoptarla formalmente como fallback debe comprobarse su cobertura real y licencia aplicable.
+Antes de adoptar cualquier fuente distribuida como fallback debe comprobarse su cobertura real y licencia aplicable.
 
 ## Criterio de validación
 
@@ -673,8 +673,7 @@ PS Vita real
 ## Fuentes incluidas actualmente
 
 ```text
-Default PGF
-MinSans-Regular.ttf
+Default PGF (del sistema)
 Coolvetica Rg.otf
 arial_narrow_7.ttf
 ```

@@ -1,4 +1,5 @@
 #include "ui/ui_font.hpp"
+#include "ui/ui_font_bundle.hpp"
 
 #include <psp2/io/dirent.h>
 #include <psp2/io/fcntl.h>
@@ -44,13 +45,13 @@ bool isFontFileName(const char* name) {
         || endsWithIgnoreCase(name, n, ".otf");
 }
 
-void scanDirForFonts(const char* dir, std::vector<std::string>& out) {
+void scanDirForFonts(const char* dir, std::vector<std::string>& out, bool bundled) {
     SceUID dfd = sceIoDopen(dir);
     if (dfd < 0) return;
     SceIoDirent de{};
     while (sceIoDread(dfd, &de) > 0) {
         if (SCE_S_ISDIR(de.d_stat.st_mode)) continue;
-        if (isFontFileName(de.d_name))
+        if (isFontFileName(de.d_name) && (!bundled || !isRetiredBundledFont(de.d_name)))
             out.emplace_back(de.d_name);
     }
     sceIoDclose(dfd);
@@ -106,7 +107,7 @@ UiFont loadByBasename(const char* file) {
     char path[256];
     sceClibSnprintf(path, sizeof(path), "ux0:data/psvitaalive/fonts/%s", file);
     out = tryLoadPath(path, ft);
-    if (out) return out;
+    if (out || isRetiredBundledFont(file)) return out;
     sceClibSnprintf(path, sizeof(path), "app0:font/%s", file);
     return tryLoadPath(path, ft);
 }
@@ -153,8 +154,8 @@ const char* uiFontStyleKey(UiFontStyle style) {
 
 std::vector<std::string> listAvailableUiFonts() {
     std::vector<std::string> files;
-    scanDirForFonts("ux0:data/psvitaalive/fonts", files);
-    scanDirForFonts("app0:font", files);
+    scanDirForFonts("ux0:data/psvitaalive/fonts", files, false);
+    scanDirForFonts("app0:font", files, true);
     std::sort(files.begin(), files.end());
     files.erase(std::unique(files.begin(), files.end()), files.end());
     return files;

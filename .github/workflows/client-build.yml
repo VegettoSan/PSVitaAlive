@@ -78,6 +78,16 @@ jobs:
             tests/test_storage_layout.cpp -o /tmp/psvitaalive-storage-layout-test
           /tmp/psvitaalive-storage-layout-test
 
+      - name: Test catalog filter grid navigation and touch
+        run: |
+          c++ -std=c++17 -Wall -Wextra -Werror -I"Client PSVitaAlive/include" tests/test_filter_grid.cpp -o /tmp/psva-filter-grid-test
+          /tmp/psva-filter-grid-test
+
+      - name: Test fallback for the retired bundled font
+        run: |
+          c++ -std=c++17 -Wall -Wextra -Werror -I"Client PSVitaAlive/include" tests/test_ui_font_bundle.cpp -o /tmp/psva-font-bundle-test
+          /tmp/psva-font-bundle-test
+
       - name: Test continuous community sticker grid
         run: |
           c++ -std=c++17 -Wall -Wextra -Werror -I"Client PSVitaAlive/include" tests/test_community_sticker_grid.cpp -o /tmp/psva-sticker-grid-test
