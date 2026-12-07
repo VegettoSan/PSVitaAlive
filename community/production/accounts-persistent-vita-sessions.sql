@@ -1,5 +1,6 @@
 -- Upgrade only production Vita sessions that are still valid. Do not revive
 -- revoked or expired credentials or touch any of the web sessions.
+-- The WHERE clause makes retrying the migration idempotent.
 UPDATE sessions
 SET expires_at = 253402300799
 WHERE revoked_at IS NULL

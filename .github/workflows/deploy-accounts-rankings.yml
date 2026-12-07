@@ -120,12 +120,18 @@ jobs:
           wrangler() { npx --yes wrangler@4.74.0 "$@" --config "$config"; }
           db=psvitaalive-accounts
           d1() { wrangler d1 execute "$db" --remote "$@"; }
-          d1 --json --command="SELECT purpose FROM accounts_scope WHERE singleton=1" |
-            jq -e '.[0].success and .[0].results[0].purpose=="production-accounts-v1"' >/dev/null
+          base="https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/d1/database/908af517-0abd-4213-85e2-fad67bdbc037"
+          query() {
+            jq -n --arg sql "$1" '{sql:$sql,params:[]}' |
+              curl -fsS --max-time 20 -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" \
+                -H 'Content-Type: application/json' --data-binary @- "$base/query"
+          }
+          query "SELECT purpose FROM accounts_scope WHERE singleton=1" |
+            jq -e '.success and .result[0].success and .result[0].results[0].purpose=="production-accounts-v1"' >/dev/null
           wrangler d1 time-travel info "$db"
           d1 --yes --file=community/production/accounts-persistent-vita-sessions.sql
-          d1 --json --command="SELECT COUNT(*) AS remaining FROM sessions s JOIN beta_session_context c USING(token_hash) JOIN users u ON u.id=s.user_id AND u.provider='passkey' AND u.status='active' JOIN beta_invites i ON i.subject=u.provider_subject AND i.enabled=1 WHERE c.kind='vita' AND s.revoked_at IS NULL AND s.expires_at>unixepoch() AND s.expires_at<253402300799" |
-            jq -e '.[0].success and .[0].results[0].remaining==0' >/dev/null
+          query "SELECT COUNT(*) AS remaining FROM sessions s JOIN beta_session_context c USING(token_hash) JOIN users u ON u.id=s.user_id AND u.provider='passkey' AND u.status='active' JOIN beta_invites i ON i.subject=u.provider_subject AND i.enabled=1 WHERE c.kind='vita' AND s.revoked_at IS NULL AND s.expires_at>unixepoch() AND s.expires_at<253402300799" |
+            jq -e '.success and .result[0].success and .result[0].results[0].remaining==0' >/dev/null
 
       - name: Seed game community identities after a production recovery bookmark
         if: inputs.seed_game_catalogs
