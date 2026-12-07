@@ -48,6 +48,18 @@
       "title_id": "INOTIA3PV",
       "sha256": "04f5bb34649a57d583e6ec3a3e6d1aabb913f0b708e86049f01038502aa25635",
       "md5": "0d0bb85fd229d88d4a953117cb9dea78"
+    },
+    "prince-of-persia-classic": {
+      "version": "01.60",
+      "source_url": "https://github.com/MetalSyntax/prince-of-persia-classic-psvita-port/releases/download/v01.60/popclassic.vpk",
+      "archive_identifier": "ppc-psvita",
+      "filename": "prince-of-persia-classic v01.60.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-07T16:32:50+00:00",
+      "size_bytes": 3220978,
+      "title_id": "POPC00001",
+      "sha256": "4c29c58c0b85de972e02ee972a20cad8a4675e33435510d50dc6bc7b87eac4d5",
+      "md5": "4b0a1639edd72b32a53cac7a6a215727"
     }
   },
   "superseded": {
