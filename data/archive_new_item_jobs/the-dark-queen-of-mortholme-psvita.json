@@ -62,7 +62,7 @@
     "shot_05.jpg",
     "SOURCES.txt"
   ],
-  "status": "CREATING",
+  "status": "PUBLISHED_VERIFIED",
   "created_at": "2026-12-07T17:58:39+00:00",
   "source_spec": {
     "automatic": true,
@@ -77,5 +77,6 @@
     "size": 26360314,
     "sha256": "f765594c1396237e89d4102c13e79adf019379490dabdc287d4db77c50e44348",
     "creator": "Rocroverss"
-  }
+  },
+  "completed_at": "2026-12-07T21:23:30+00:00"
 }
