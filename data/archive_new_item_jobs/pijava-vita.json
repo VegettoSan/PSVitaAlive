@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pijava-vita/21f567aace628d31fcf794314fbdf256ef745d923dd4d52c6c30e3326cb2c40d.png": "shot_01.png"
   },
   "attempted": [
-    "pijava-vita v0.86.vpk"
+    "pijava-vita v0.86.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-07T11:32:18+00:00",
