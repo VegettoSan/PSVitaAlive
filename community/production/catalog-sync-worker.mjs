@@ -53,7 +53,7 @@ async function readBody(request) {
       if (size > MAX_BYTES) throw Error("size");
       raw += utf8.decode(value, { stream: true });
     }
-    return JSON.parse(raw + utf8.decode());
+    return raw + utf8.decode();
   } catch (e) {
     await reader.cancel().catch(() => {});
     throw e;
@@ -163,6 +163,14 @@ async function synchronize(db, { refs, revision, apply }) {
   return json({ ok: true, new_apps: fresh.length, missing_stats: stats.length, skipped, applied: apply });
 }
 
+const MAC_CONTEXT = "psvitaalive-accounts-catalog-sync-v1\n";
+async function verifyScopedSignature(raw, signature, at, key){
+  const material = Uint8Array.from(key.match(/../g), digit => parseInt(digit,16));
+  const mac = Uint8Array.from(signature.match(/../g), digit => parseInt(digit,16));
+  const imported = await crypto.subtle.importKey("raw", material, {name:"HMAC",hash:"SHA-256"},false,["verify"]);
+  return crypto.subtle.verify("HMAC", imported, mac, encoder.encode(MAC_CONTEXT+at+"\n"+raw));
+}
+
 export function buildCatalogSync({ fetcher = (url, options) => fetch(url, options), clock = () => Math.floor(Date.now() / 1000) } = {}) {
   let cache;
   // Cache settled values only; Cloudflare request-scoped I/O cannot be
@@ -235,13 +243,30 @@ export function buildCatalogSync({ fetcher = (url, options) => fetch(url, option
       const url = new URL(request.url);
       if (url.pathname !== "/sync" || url.search) return fail("not_found", 404);
       if (request.method !== "POST") return fail("method_not_allowed", 405);
-      const rejection = await authorized(request).catch(() => [401, "invalid_token_format"]);
-      if (rejection) return fail(rejection[1], rejection[0]);
-      let body;
+      // Optional service-specific key: only verifies signatures for this one
+      // additive endpoint. The key is not a Cloudflare or D1 credential.
+      const signature = request.headers.get("X-PSVA-Sync-Signature");
+      const at = request.headers.get("X-PSVA-Sync-Time");
+      if(env.CATALOG_SYNC_SIGNING_KEY || signature!==null || at!==null){
+        if(!/^[0-9a-f]{64}$/.test(env.CATALOG_SYNC_SIGNING_KEY||"") ||
+           !/^[0-9a-f]{64}$/.test(signature||"") || !/^[1-9][0-9]{8,10}$/.test(at||"") ||
+           Math.abs(clock()-Number(at))>120) return fail("invalid_scoped_signature",401);
+      }else{
+        const rejection = await authorized(request).catch(() => [401, "invalid_token_format"]);
+        if (rejection) return fail(rejection[1], rejection[0]);
+      }
+      let raw, body;
       try {
-        body = await validateBody(await readBody(request));
+        raw=await readBody(request);
       } catch {
-        return fail("invalid_catalog", 400);
+        return fail("invalid_catalog",400);
+      }
+      if(signature!==null && !await verifyScopedSignature(raw,signature,at,env.CATALOG_SYNC_SIGNING_KEY).catch(()=>false))
+        return fail("invalid_scoped_signature",401);
+      try {
+        body=await validateBody(JSON.parse(raw));
+      } catch {
+        return fail("invalid_catalog",400);
       }
       try {
         return await synchronize(env.DB, body);

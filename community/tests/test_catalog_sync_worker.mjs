@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { createHash, generateKeyPairSync, sign } from "node:crypto";
+import { createHash, createHmac, generateKeyPairSync, sign } from "node:crypto";
 import { readFileSync } from "node:fs";
 import { DatabaseSync } from "node:sqlite";
 import test from "node:test";
@@ -68,12 +68,12 @@ function harness(issuer = () => Response.json({ keys: [jwk] })) {
     return issuer();
   };
   const worker = buildCatalogSync({ fetcher, clock: () => NOW });
-  function request(body, { bearer = token(), route = "/sync", method = "POST", type = "application/json" } = {}) {
-    const headers = { "Content-Type": type };
+  function request(body, { bearer = token(), route = "/sync", method = "POST", type = "application/json", macHeaders = {}, appKey = "" } = {}) {
+    const headers = { "Content-Type": type, ...macHeaders };
     if (bearer) headers.Authorization = "Bearer " + bearer;
     return worker.fetch(new Request("https://catalog-sync.example.test" + route, {
       method, headers, ...(method === "POST" ? { body: JSON.stringify(body) } : {}),
-    }), { DB });
+    }), { DB, CATALOG_SYNC_SIGNING_KEY: appKey });
   }
   return { sqlite, request, dbCalls: () => calls, fetches: () => fetches, DB };
 }
@@ -210,4 +210,28 @@ test("reports bounded diagnostics for issuer outage, unknown key, and failed sig
   assert.equal(badSignature.status, 401);
   assert.deepEqual(await badSignature.json(), { ok: false, error: "invalid_token_signature" });
   assert.equal(ctx.dbCalls(), 0);
+});
+
+test("an endpoint-scoped app key requires its exact short-lived body signature", async () => {
+  const ctx = harness(() => { throw Error("OIDC should not be called here"); });
+  const body = payload([["app", "ABCDE1234"]], true);
+  const key = "12".repeat(32);
+  const headersFor = (timestamp, signedBody) => {
+    const signature = createHmac("sha256", Buffer.from(key,"hex")).update(
+      "psvitaalive-accounts-catalog-sync-v1\n"+timestamp+"\n"+JSON.stringify(signedBody)).digest("hex");
+    return { "X-PSVA-Sync-Time": String(timestamp), "X-PSVA-Sync-Signature": signature };
+  };
+  for (const [stamp, provided, actual] of [
+    [NOW-121, key, body], [NOW+121, key, body], [NOW, "23".repeat(32), body],
+    [NOW, key, payload([["other","ABCDE1235"]], true)],
+  ]) {
+    const denied = await ctx.request(actual,{bearer:"",macHeaders:headersFor(stamp,body),appKey:provided});
+    assert.equal(denied.status,401);
+  }
+  assert.equal(ctx.dbCalls(), 0);
+  assert.equal(ctx.fetches(), 0);
+  const accepted=await ctx.request(body,{bearer:"",macHeaders:headersFor(NOW,body),appKey:key});
+  assert.equal(accepted.status,200);
+  assert.equal((await accepted.json()).applied,true);
+  assert.equal(ctx.sqlite.prepare("SELECT count(*) AS n FROM app_stats").get().n,1);
 });

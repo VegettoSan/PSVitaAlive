@@ -5,7 +5,7 @@ permissions:
   contents: read
 concurrency:
   group: psvitaalive-deploy-accounts-catalog-sync
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 jobs:
   deploy:
@@ -36,6 +36,7 @@ jobs:
             "main": "./catalog-sync-worker.mjs",
             "compatibility_date": "2026-12-04",
             "workers_dev": true,
+            "keep_vars": true,
             "preview_urls": false,
             "d1_databases": [{
               "binding": "DB",

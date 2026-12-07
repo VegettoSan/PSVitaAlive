@@ -3,6 +3,10 @@ import argparse
 import base64
 import datetime
 import json
+import hashlib
+import hmac
+import re
+import time
 import os
 import urllib.error
 import urllib.parse
@@ -20,9 +24,13 @@ class NoRedirect(urllib.request.HTTPRedirectHandler):
         return None
 
 
-def fetch_json(url, bearer, payload=None, step="request"):
-    data = None if payload is None else json.dumps(payload, separators=(",", ":")).encode()
-    headers = {"Authorization": "Bearer " + bearer, "Accept": "application/json", "User-Agent": "PSVitaAlive-catalog-sync"}
+def fetch_json(url, bearer, payload=None, step="request", scoped_headers=None):
+    data = None if payload is None else (payload if isinstance(payload, bytes) else json.dumps(payload, separators=(",", ":")).encode())
+    headers = {"Accept": "application/json", "User-Agent": "PSVitaAlive-catalog-sync"}
+    if bearer is not None:
+        headers["Authorization"] = "Bearer " + bearer
+    if scoped_headers:
+        headers.update(scoped_headers)
     if data is not None:
         headers["Content-Type"] = "application/json"
     request = urllib.request.Request(url, data=data, headers=headers)
@@ -39,7 +47,7 @@ def fetch_json(url, bearer, payload=None, step="request"):
                 code = json.loads(error.read(2048)).get("error")
                 if code in {"issuer_keys_unavailable", "signature_verification_unavailable",
                             "unknown_signing_key", "invalid_token_signature", "invalid_token_claims",
-                            "invalid_catalog", "invalid_database_scope", "database_scan_limit",
+                            "invalid_scoped_signature", "invalid_catalog", "invalid_database_scope", "database_scan_limit",
                             "catalog_change_limit", "catalog_sync_failed"}:
                     reason = f": {code}"
             except (ValueError, AttributeError):
@@ -69,12 +77,27 @@ def get_identity():
 
 
 def invoke(rows, revision, apply):
-    token = get_identity()
+    payload = {"rows": rows, "revision": revision, "apply": apply}
+    signing_key = os.environ.get("PSVA_CATALOG_SYNC_SIGNING_KEY", "")
+    token = None
+    signed = None
+    if signing_key:
+        if not re.fullmatch(r"[0-9a-f]{64}", signing_key):
+            raise ValueError("Invalid dedicated sync key")
+        payload = json.dumps(payload, separators=(",", ":")).encode()
+        stamp = str(int(time.time()))
+        prefix = ("psvitaalive-accounts-catalog-sync-v1\n" + stamp + "\n").encode()
+        signature = hmac.new(bytes.fromhex(signing_key), prefix + payload, hashlib.sha256).hexdigest()
+        signed = {"X-PSVA-Sync-Signature": signature, "X-PSVA-Sync-Time": stamp}
+    else:
+        token = get_identity()
     try:
-        result = fetch_json(SYNC_URL, token, {"rows": rows, "revision": revision, "apply": apply},
-                            "Accounts catalog sync")
+        if signed:
+            result = fetch_json(SYNC_URL, token, payload, "Accounts catalog sync", signed)
+        else:
+            result = fetch_json(SYNC_URL, token, payload, "Accounts catalog sync")
     except RuntimeError as exc:
-        if "(HTTP 401)" in str(exc):
+        if token and "(HTTP 401)" in str(exc):
             # Only public repository metadata and boolean clock checks; never print the JWT,
             # signature, IDs of actors, or any other Authorization material.
             def decode_meta(segment):

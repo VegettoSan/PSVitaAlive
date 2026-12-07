@@ -45,4 +45,6 @@ jobs:
           python -m unittest community.tests.test_sync_accounts_catalog community.tests.test_seed_game_catalogs community.tests.test_sync_catalog_oidc
           python -m community.production.sync_accounts_catalog --validate
       - name: Synchronize only missing official identities and counters
+        env:
+          PSVA_CATALOG_SYNC_SIGNING_KEY: ${{ secrets.PSVA_CATALOG_SYNC_SIGNING_KEY }}
         run: python -m community.production.sync_catalog_oidc ${{ inputs.verify_only && '--verify-only' || '' }}
