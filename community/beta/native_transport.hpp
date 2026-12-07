@@ -10,7 +10,7 @@
 
 namespace psva::beta {
 enum class Route { health, deviceStart, deviceExchange, signout, accountActivity, rotateRecovery, downloadTrial,
-                   comments, replies, stats, postComment, editComment, vote, report };
+                   comments, replies, stats, postComment, editComment, vote, report, replyNoticeSeen };
 struct Config { std::string_view origin, caPem; };
 struct Target { std::string path; const char* method; bool bearer; bool body; };
 inline bool hostChar(char c) {
@@ -65,7 +65,9 @@ inline Target target(Route route,std::string_view id={},std::string_view page={}
     if(route==Route::deviceExchange)return {std::string(p)+"device/exchange","POST",false,true};
     if(route==Route::signout)return {std::string(p)+"auth/logout","POST",true,false};
     if(route==Route::accountActivity)return {std::string(p)+"me/activity","GET",true,false};
-#ifndef PSVA_COMMUNITY_RELEASE_CANDIDATE
+#ifdef PSVA_COMMUNITY_RELEASE_CANDIDATE
+    if(route==Route::replyNoticeSeen)return {std::string(p)+"reply-notices/seen","POST",true,true};
+#else
     if(route==Route::downloadTrial)return {std::string(p)+"download-trial","POST",true,true};
 #endif
     if(route==Route::rotateRecovery)return {std::string(p)+"me/recovery-codes","POST",true,false};
@@ -130,7 +132,7 @@ public:
     bool request(Route op,std::string_view id,std::string_view page,
                  std::string_view token,std::string_view jsonBody,
                  const std::atomic<bool>& cancel,Reply& reply,bool stickers=false,bool omitTotal=false,
-                 std::string_view replyCursor={},std::string_view replyAccount={}) {
+                 std::string_view replyCursor={},std::string_view replyAccount={},bool sharedSeen=false) {
         reply.clear();
         reply.transport=CURLE_FAILED_INIT;
         reply.attempted=false;
@@ -141,6 +143,7 @@ public:
             for(char c:value)if(!hostChar(c)&&!(c>='A'&&c<='Z')&&c!='_')return false;
             return true;
         };
+        if(sharedSeen&&(op!=Route::accountActivity||replyCursor.empty()))return false;
         if((!replyCursor.empty()||!replyAccount.empty())&&
             (op!=Route::accountActivity||replyCursor.empty()||!safeHeader(replyCursor)||!safeHeader(replyAccount)))return false;
         if(cancel.load()||dest.path.empty()||!trustedBuildOrigin(config_.origin)||
@@ -193,6 +196,10 @@ public:
             std::string header="Authorization: Bearer "+std::string(token);
             list=curl_slist_append(nullptr,header.c_str());wipe(header.data(),header.size());
             if(!list){done();return false;}
+        }
+        if(sharedSeen){
+            auto* next=curl_slist_append(list,"X-PSVA-Reply-Protocol: 2");
+            if(!next){done();return false;} list=next;
         }
         if(!replyCursor.empty()){
             const std::string header="X-PSVA-Reply-Cursor: "+std::string(replyCursor);

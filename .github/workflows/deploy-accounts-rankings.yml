@@ -57,8 +57,8 @@ jobs:
             jq -e '.success and .result[0].success and .result[0].results[0].purpose=="production-accounts-v1"' >/dev/null
           wrangler d1 time-travel info "$db"
           d1 --yes --file=community/production/accounts-reply-notices.sql
-          query "SELECT COUNT(*) AS n FROM sqlite_schema WHERE name IN ('accounts_reply_notice_events','idx_accounts_reply_notice_inbox','accounts_reply_notice_after_insert')" |
-            jq -e '.success and .result[0].success and .result[0].results[0].n==3' >/dev/null
+          query "SELECT COUNT(*) AS n FROM sqlite_schema WHERE name IN ('accounts_reply_notice_events','idx_accounts_reply_notice_inbox','accounts_reply_notice_after_insert','accounts_reply_notice_seen')" |
+            jq -e '.success and .result[0].success and .result[0].results[0].n==4' >/dev/null
 
       - name: Deploy the verified Accounts code without changing flags or data
         env:

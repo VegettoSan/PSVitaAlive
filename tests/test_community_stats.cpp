@@ -27,6 +27,12 @@ static void testReplyNotices(){
   notices.items[0].opened=true;assert(notices.unread()==0);
   assert(!beta_profile::activity(prefix+inner+row+"]}}",profile));  // old caller contract unchanged
   assert(!beta_profile::activity(prefix+inner+row+","+row+"]}}",profile,&notices));
+  const auto shared=prefix+inner+row+"],";
+  assert(beta_profile::activity(shared+R"("protocol":2,"seen_cursor":"20"}})",profile,&notices));
+  assert(notices.sharedSeen&&notices.seenCursor=="20"&&notices.unread()==2);
+  assert(!beta_profile::activity(shared+R"("protocol":2,"seen_cursor":"30"}})",profile,&notices));
+  assert(!beta_profile::activity(shared+R"("seen_cursor":"20"}})",profile,&notices));
+  assert(!beta_profile::activity(shared+R"("protocol":3,"seen_cursor":"20"}})",profile,&notices));
   assert(reply_notices::parseCursorRecord("account-demo\n123\n").value=="123");
   assert(reply_notices::parseCursorRecord("account-demo\n0123\n").value.empty());
   assert(reply_notices::parseCursorRecord("account\r-demo\n10\n").account.empty());

@@ -17,3 +17,9 @@ BEGIN
     WHERE p.id=NEW.parent_comment_id AND p.user_id<>NEW.user_id
       AND p.app_id=NEW.app_id AND p.status='visible' AND p.parent_comment_id IS NULL;
 END;
+-- One monotonic read marker per account; never backfill from the device's
+-- older newest-first local cursor, as it may have skipped replies.
+CREATE TABLE IF NOT EXISTS accounts_reply_notice_seen (
+    recipient_id TEXT PRIMARY KEY REFERENCES users(id) ON DELETE CASCADE,
+    seen_cursor INTEGER NOT NULL CHECK (seen_cursor BETWEEN 1 AND 9007199254740991)
+) WITHOUT ROWID;

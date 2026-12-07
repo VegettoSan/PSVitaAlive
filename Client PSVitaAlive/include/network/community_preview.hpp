@@ -111,7 +111,7 @@ public:
 private:
  static int entry(SceSize,void*);
  void run();
- enum class BetaJob { none, start, exchange, comments, replies, stats, post, vote, signout, activity, recovery, downloadTrial };
+ enum class BetaJob { none, start, exchange, comments, replies, stats, post, vote, signout, activity, recovery, downloadTrial, replyNoticeSeen };
  bool launchBeta(BetaJob);
  void runBeta();
  void finishBeta(uint64_t,bool);
@@ -126,7 +126,8 @@ private:
  beta_profile::Activity betaActivity_{},betaActivityReceived_{};
  reply_notices::Batch replyNotices_{},replyNoticesReceived_{};
  reply_notices::History replyHistory_;
- reply_notices::Cursor replyNoticeJobCursor_{};
+ reply_notices::Cursor replyNoticeJobCursor_{},replySeenToSend_{},replySeenSending_{};
+ void queueReplySeen();
  bool replyNoticeOptInIssued_=false,betaActivityDirty_=false;
 
  bool betaReplyPosted_=false,betaCommentCountConfirmed_=false;

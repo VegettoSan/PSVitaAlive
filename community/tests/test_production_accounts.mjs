@@ -702,3 +702,49 @@ test("reply-notice inbox uses an indexed recipient range and bounds event reads"
   assert.equal(await t.call("me/activity","GET",undefined,{...one,Origin:ORIGIN}).then(r=>r.status),401);
  }finally{t.sqlite.close();}
 });
+
+test("shared reply markers survive relink and are bounded, owned and monotonic",async()=>{
+ const t=fixture();
+ try{
+  const ownerCredential=await t.register(), owner=await t.link(ownerCredential);
+  const other=await t.link(await t.register("shared-notices-second"));
+  const ownerAuth={Authorization:"Bearer "+owner.session_token};
+  const otherAuth={Authorization:"Bearer "+other.session_token};
+  const flags={"X-PSVA-Reply-Protocol":"2","X-PSVA-Reply-Cursor":"0"};
+  const activity=async(auth,more={})=>(await (await t.call("me/activity","GET",undefined,{...auth,...flags,...more})).json()).reply_notifications;
+  const ack=(auth,cursor)=>t.call("reply-notices/seen","POST",{cursor},auth);
+  const ownerId=(await activity(ownerAuth)).account_id, otherId=(await activity(otherAuth)).account_id;
+  const insert=t.sqlite.prepare("INSERT INTO comments(id,app_id,user_id,body,parent_comment_id) VALUES(?,'first-app',?,'Reply',?)");
+  insert.run("shared-root",ownerId,null);
+  insert.run("other-root",otherId,null);
+  for(let i=1;i<=22;i++)insert.run("shared-reply-"+i,otherId,"shared-root");
+  insert.run("other-reply",ownerId,"other-root");
+  const local={"X-PSVA-Reply-Cursor":"22","X-PSVA-Reply-Account":ownerId};
+  const before=t.readCount();
+  assert.equal((await t.call("me/activity","GET",undefined,ownerAuth)).status,200);
+  const primaryReads=t.readCount()-before;
+  const beforeShared=t.readCount(), first=await activity(ownerAuth,local);
+  assert.equal(t.readCount()-beforeShared,primaryReads);
+  assert.equal(first.protocol,2);
+  assert.equal(first.seen_cursor,"0");
+  assert.equal(first.cursor,"20");
+  assert.equal(first.more,true);
+  assert.equal(first.items[0].count,20);
+  assert.equal((await ack({},first.cursor)).status,401);
+  assert.equal((await ack(ownerAuth,"9007199254740992")).status,400);
+  assert.equal((await ack(otherAuth,first.cursor)).status,200);
+  assert.equal((await activity(otherAuth)).seen_cursor,"0");
+  assert.equal((await ack(ownerAuth,first.cursor)).status,200);
+  assert.equal((await ack(ownerAuth,"1")).status,200);
+  const ownerSecond=await t.link(ownerCredential);
+  const ownerSecondAuth={Authorization:"Bearer "+ownerSecond.session_token};
+  const next=await activity(ownerSecondAuth);
+  assert.equal(next.account_id,ownerId);
+  assert.equal(next.seen_cursor,"20");
+  assert.equal(next.cursor,"22");
+  assert.equal(next.items[0].count,2);
+  assert.equal((await ack(ownerSecondAuth,next.cursor)).status,200);
+  assert.deepEqual((await activity(ownerAuth)).items,[]);
+  assert.equal(t.sqlite.prepare("SELECT count(*) AS n FROM accounts_reply_notice_seen").get().n,1);
+ }finally{t.sqlite.close();}
+});

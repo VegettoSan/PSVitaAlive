@@ -10,9 +10,9 @@ struct Item {
     bool opened=false;
 };
 struct Batch {
-    std::string account, cursor;
+    std::string account, cursor, seenCursor;
     std::vector<Item> items;
-    bool more=false,valid=false;
+    bool more=false,valid=false,sharedSeen=false;
     unsigned unread()const{
         unsigned n=0;
         for(const auto& item:items)if(!item.opened)n+=item.count;
@@ -57,15 +57,21 @@ inline bool item(comment_detail::Reader& r,Item& parsed){
     }
     return seen==15&&r.take('}');
 }
+inline bool cursorBefore(std::string_view a,std::string_view b){
+    return a.size()!=b.size()?a.size()<b.size():a<b;
+}
 inline bool decode(comment_detail::Reader& r,Batch& out){
     if(!r.take('{'))return false;
     unsigned seen=0;
     Batch parsed;
-    for(unsigned i=0;i<4;++i){
+    bool closed=false;
+    for(unsigned i=0;i<6;++i){
         std::string key;unsigned bit=0;
         if(!r.string(key,24)||!r.take(':'))return false;
         if(key=="account_id"){bit=1;if(!r.string(parsed.account,80)||!accountId(parsed.account))return false;}
         else if(key=="cursor"){bit=2;if(!r.string(parsed.cursor,16)||!cursor(parsed.cursor))return false;}
+        else if(key=="seen_cursor"){bit=16;if(!r.string(parsed.seenCursor,16)||!cursor(parsed.seenCursor))return false;}
+        else if(key=="protocol"){bit=32;uint64_t version=0;if(!r.number(version)||version!=2)return false;}
         else if(key=="more"){bit=4;parsed.more=r.trueValue();if(!parsed.more&&!r.falseValue())return false;}
         else if(key=="items"){
             bit=8;
@@ -83,10 +89,14 @@ inline bool decode(comment_detail::Reader& r,Batch& out){
         }else return false;
         if(seen&bit)return false;
         seen|=bit;
-        if(i<3&&!r.take(','))return false;
+        if(r.take('}')){closed=true;break;}
+        if(!r.take(','))return false;
     }
-    if(seen!=15||!r.take('}')||parsed.unread()>limit||
+    if(!closed||(seen!=15&&seen!=63)||parsed.unread()>limit||
        (!parsed.items.empty()&&parsed.cursor=="0"))return false;
+    parsed.sharedSeen=seen==63;
+    if(parsed.sharedSeen&&(cursorBefore(parsed.cursor,parsed.seenCursor)||
+       (!parsed.items.empty()&&parsed.cursor==parsed.seenCursor)))return false;
     parsed.valid=true;out=std::move(parsed);return true;
 }
 struct Cursor {std::string account,value;};
@@ -102,9 +112,6 @@ inline Cursor parseCursorRecord(std::string_view bytes){
 constexpr std::size_t historyBytes=8192;
 struct HistoryEntry { Item item; std::string cursor; };
 using History=std::vector<HistoryEntry>;
-inline bool cursorBefore(std::string_view a,std::string_view b){
-    return a.size()!=b.size()?a.size()<b.size():a<b;
-}
 inline bool historyText(std::string_view value){
     return std::none_of(value.begin(),value.end(),[](unsigned char c){return c<32||c==127;});
 }
@@ -152,12 +159,13 @@ inline void mergeHistory(History& history,Batch& latest,std::string_view after){
     History merged;
     for(auto& row:latest.items){
         const auto old=std::find_if(history.begin(),history.end(),[&](const auto& e){return e.item.comment==row.comment;});
-        if(old!=history.end()&&old->item.opened&&cursorBefore(after,old->cursor)&&
+        if(!latest.sharedSeen&&old!=history.end()&&old->item.opened&&cursorBefore(after,old->cursor)&&
            old->item.count==row.count&&old->item.author==row.author)row.opened=true;
         merged.push_back({row,latest.cursor});
     }
     for(auto& old:history){
         if(merged.size()>=limit)break;
+        if(latest.sharedSeen&&!old.item.opened&&cursorBefore(latest.seenCursor,old.cursor))continue;
         if(std::none_of(merged.begin(),merged.end(),[&](const auto& e){return e.item.comment==old.item.comment;}))
         {
             // A valid new result no longer includes this cached notification.
