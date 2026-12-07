@@ -1,0 +1,50 @@
+{
+  "app_id": "nfs3",
+  "identifier": "psvitaalive-nfs3",
+  "source_url": "https://github.com/Buyukcaglar/NFS3/releases/download/v1.2/NFS3-v1.2-PSVita-nodata.vpk",
+  "files": {
+    "nfs3 v1.2.vpk": {
+      "size": 5076340,
+      "md5": "25db824b0403c74e16182423de74268f",
+      "sha256": "da56bd741828274cdbcdbf2c451ee64fc96e549ff74e848d7f08f409ec9527f6"
+    },
+    "icon0.png": {
+      "size": 12453,
+      "md5": "ddb243e1d24c35259d43bdbdef91b727",
+      "sha256": "76f694ee229ff78177643007aa0d22abacd27703f9ef660fa64fde4b4487f878"
+    },
+    "shot_01.png": {
+      "size": 87409,
+      "md5": "3e1eb82de578f08757248560fbe91d72",
+      "sha256": "25f096be87ff64d5911b7063fe48110a07c593fec5cfe4be0a268e29a4538ad5"
+    },
+    "SOURCES.txt": {
+      "size": 657,
+      "md5": "d5a8a8e642775eb00ef32bbc75e0f925",
+      "sha256": "da9925b704c2c597687f3f5d00c4063c6b838b81895bde37aa25f4f43385ca67"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nfs3/76f694ee229ff78177643007aa0d22abacd27703f9ef660fa64fde4b4487f878.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nfs3/25f096be87ff64d5911b7063fe48110a07c593fec5cfe4be0a268e29a4538ad5.png": "shot_01.png"
+  },
+  "attempted": [
+    "nfs3 v1.2.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-07T01:56:34+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "NFS300001",
+    "name": "Need for Speed III: Hot Pursuit",
+    "search_title": "Need for Speed III  Hot Pursuit",
+    "version": "1.2",
+    "repo": "Buyukcaglar/NFS3",
+    "tag": "v1.2",
+    "asset": "NFS3-v1.2-PSVita-nodata.vpk",
+    "url": "https://github.com/Buyukcaglar/NFS3/releases/download/v1.2/NFS3-v1.2-PSVita-nodata.vpk",
+    "size": 5076340,
+    "sha256": "da56bd741828274cdbcdbf2c451ee64fc96e549ff74e848d7f08f409ec9527f6",
+    "creator": "Onur Büyükçağlar"
+  }
+}
