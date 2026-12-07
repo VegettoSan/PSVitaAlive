@@ -16,11 +16,11 @@
   "v": "0.81",
   "vd": "2026-12-07",
   "sz": 1113986,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bbkemu-vita/46d64aabec3b9b9f0ab2ecfc226019d166f267394661f940c22faa1cee7cb4dd.png",
+  "ic": "https://archive.org/download/psvitaalive-bbkemu-vita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bbkemu-vita/86cb39a78e4c8f31c5b456a808f3453a870d556f2a1af37f00be9759bbc25df2.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bbkemu-vita/61194aa450fc276f38966d51163a05c04dd3057e40aedab8a85fe1ef5575c740.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bbkemu-vita/6977f0dc8f0f0c8b3b21c598afc5e1bdd9f9d05b2bf3e859ff3704c6aac481aa.png"
+    "https://archive.org/download/psvitaalive-bbkemu-vita/shot_01.png",
+    "https://archive.org/download/psvitaalive-bbkemu-vita/shot_02.png",
+    "https://archive.org/download/psvitaalive-bbkemu-vita/shot_03.png"
   ],
   "sn": "Orbit",
   "si": "gh:1486450999",
@@ -35,7 +35,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/KoWming/BBKEmu-Vita/releases/download/v0.81/BBKEmu-Vita-v0.81.vpk",
+      "u": "https://archive.org/download/psvitaalive-bbkemu-vita/bbkemu-vita%20v0.81.vpk",
       "rec": true
     }
   ]
