@@ -35,7 +35,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gran-turismo-3-vita/420c3fbadbffc8b1de10ff592b7a26c7572f6e29a27b179e6298b05d559ff7e4.png": "shot_02.png"
   },
   "attempted": [
-    "gran-turismo-3-vita v.1.1.vpk"
+    "gran-turismo-3-vita v.1.1.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-07T11:36:54+00:00",
