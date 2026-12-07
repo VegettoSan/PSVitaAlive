@@ -197,7 +197,8 @@ assert 'recordEquals(check,record)' in net or 'check!=record' in net
 assert 'sceIoSync("ux0:",0)' in net
 assert 'if(pressed&SCE_CTRL_RIGHT){communityCommentAction_=first;return;}' in src
 assert 'if((pressed&SCE_CTRL_UP)&&haveCards)' in src
-assert 'if(row==communityRow_&&scroll==communityScroll_)communityCommentAction_=first;' in src
+assert 'if(row==communityRow_&&scroll==communityScroll_)' in src
+assert 'if(loadMoreCommunityComments()||!page.next.empty())return;' in modal
 assert 'if(!focus&&control.x==ctrl_cross_classic.x&&control.y==ctrl_cross_classic.y)' in src
 assert 'communityCommentDate(row.createdAt)' in src and '650-dateWidth' in src
 
@@ -208,9 +209,9 @@ assert "previewOffset_=std::min(previewLimit_,previewOffset_+1)" in keyboard
 assert "community_cards::wrap" in keyboard and "vita2d_enable_clipping()" in keyboard
 assert "if(nextRow==communityRow_)return;" in src
 
-assert "if(prev||next)" in screen and "communityPreviousPages_" in modal
-assert "if(prev)arrow(" in screen and "if(next)arrow(" in screen
-assert "page.totalKnown?pageCount" in screen and "COMM_PAGE_NEXT" not in screen
+assert "COMM_UI_PAGE" not in screen and "COMM_PAGE_NEXT" not in screen
+assert "if(drag>0&&communityScroll_+visible>=communityCardsHeight_)loadMoreCommunityComments();" in src
+assert "std::lower_bound(communityCards_.begin()" in screen
 assert "communityRenderScroll_=animate" in screen and "if(communityTouchOnCards_&&communityTouch_)" in screen
 assert "const auto tray=lerpColorU(BG,SURFACE" in screen
 assert 'action(796,497,152,40,false,ctrl_circle_classic,"COMM_BACK","O")' in screen
@@ -290,7 +291,7 @@ assert "community_.betaLinked()" in root_reuse and "communityCachedSessionRevisi
 assert "community_.restoreComments(communityCachedPage_);" in queue_open
 assert "communityPageRequested_=communityCachedThisPage_=true;" in queue_open
 assert "communityStageStatsRequested_=communityPageAuthenticated_&&community_.betaStatsFor(key).valid;" in queue_open
-refresh = src.split("void FullCatalogScreen::refreshCommunityView(){",1)[1].split("void FullCatalogScreen::stepCommunityPage",1)[0]
+refresh = src.split("void FullCatalogScreen::refreshCommunityView(){",1)[1].split("bool FullCatalogScreen::loadMoreCommunityComments",1)[0]
 assert "invalidateCommunityRoot();" in refresh and "requestBetaStats(true)" in refresh
 write = src.split("if(community_.sendBetaComment(communityCommentDraft_",1)[1].split("communityDraftPreview_",1)[0]
 assert "invalidateCommunityRoot();" in write
@@ -343,8 +344,8 @@ assert "if(pressed&SCE_CTRL_TRIANGLE){refreshCommunityView();return;}" in modal
 assert "stepCommunityPage(1);return;" not in modal
 assert screen.count("refreshHint();back();")==2 and "if(reading)refreshHint();" in screen and "COMM_REFRESH_HINT" in screen
 assert ',"COMM_REFRESH","' not in screen
-assert "if(next)arrow(644,2,ctrl_cross_classic)" in screen
-print("Both tabs refresh with Triangle, while paging uses the visible arrows")
+assert "arrow(644" not in screen
+print("Both tabs refresh with Triangle; comments continue without page arrows")
 
 # Updates use the same fade and input suppression as the Download Manager.
 update_panel = src.split('void FullCatalogScreen::openUpdateCenter()', 1)[1].split('void FullCatalogScreen::moveUpdateFocus', 1)[0]
@@ -380,16 +381,17 @@ assert "!communityRatings_&&!communityDraftPreview_&&!communityStickerPicker_" i
 assert "(!queueProtected_&&community_.commentRetryPending())" in src
 print("Transient recovery reads the same page and does not replay writes or protected queue reads")
 
-assert "communityRootPage_=page;" in src
-assert "community_.restoreComments(std::move(communityRootPage_));" in src
+assert "communityRootFeed_=std::move(communityFeed_);" in src
+assert "communityFeed_=std::move(communityRootFeed_);" in src
 assert "if(!community_.commentCountConfirmed())" in queue_poll
 assert "catalog-rankings?v=2" in net
 # Only page navigation passes a total; opening a thread, explicit reload, and
 # account changes keep the original scoped counts/cursor checks.
-pagination = src.split("void FullCatalogScreen::stepCommunityPage(",1)[1].split("void FullCatalogScreen::activateCommunityFooter",1)[0]
-assert pagination.count("retainedCommunityTotal(page,cursor)") == 2
-assert "reloadCommunityPage(communityCursor_);return;" in src
-assert queue_poll.count("communityPreviousPages_.clear();communityPageTotal_.reset();") == 2
+pagination = src.split("bool FullCatalogScreen::loadMoreCommunityComments(",1)[1].split("void FullCatalogScreen::activateCommunityFooter",1)[0]
+assert "communityPageTotal_=communityFeed_.total;" in pagination
+assert "communityFeed_.append(community_.comments(),communityCursor_," in pagination
+assert 'reloadCommunityPage("");return;' in refresh
+assert queue_poll.count("communityCursor_.clear();communityPageTotal_.reset();") == 2
 assert "false,true,commentJobTotal_" in comment_retry
 assert 'standardUrl+"&total=omit"' in net and "commentOmitLegacy_.store(true)" in net
 assert "restoreCommunityTotal(receivedPage_,commentJobTotal_)" in net
@@ -398,7 +400,7 @@ assert "restoreCommunityTotal(receivedPage_,commentJobTotal_)" in net
 # receives Down; the empty initial page still offers the existing compose action.
 assert "communityCommentAction_=-1;" in queue_open
 assert "communityBetaMode_&&!ratings?0:-1" not in queue_open
-provisional=modal.split("if(!haveCards&&communityCommentAction_<0&&communityCursor_.empty()&&!havePrev&&!haveNext){",1)[1].split("if(!haveCards&&communityCommentAction_<0)communityCommentAction_=first;",1)[0]
+provisional=modal.split("if(!haveCards&&communityCommentAction_<0){",1)[1].split("if(communityCommentAction_>=0){",1)[0]
 assert "activateCommunityFooter(first)" in provisional and "return;" in provisional
 assert "communityCommentAction_=" not in provisional
 assert "moveCommunityCards(1,true);" in modal

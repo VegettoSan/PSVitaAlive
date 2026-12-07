@@ -7,9 +7,30 @@
 #include "network/community_stage.hpp"
 #include "network/community_sticker_manifest.hpp"
 #include "ui/community_comment_layout.hpp"
+#include "ui/community_comment_feed.hpp"
 #include <cassert>
 #include "ui/catalog_sort_order.hpp"
 using namespace psvitaalive;
+
+static void testContinuousComments(){
+    ui::CommunityCommentFeed feed;
+    CommunityPage page;
+    page.valid=true;page.size=2;page.totalKnown=true;page.total=12;
+    page.items[0].id="one";page.items[1].id="two";page.next="cursor_two";
+    assert(!feed.append(page,"unexpected",100));
+    assert(feed.append(page,"",100));
+    assert(feed.valid&&feed.size==2&&feed.lastCursor.empty()&&feed.next=="cursor_two");
+    assert(!feed.append(page,"",200));
+    assert(!feed.append(CommunityPage{},"cursor_two",200));
+    assert(feed.next=="cursor_two"&&feed.size==2); // failed read leaves cards usable
+    page.items[0].id="two";page.items[1].id="three";page.next="cursor_three";page.totalKnown=false;
+    assert(feed.append(page,"cursor_two",300));
+    assert(feed.size==3&&feed.items[2].id=="three"&&feed.total==12);
+    assert(feed.enteredAt[0]==100&&feed.enteredAt[1]==100&&feed.enteredAt[2]==300);
+    page.items[0].id="four";page.size=1;page.next="cursor_two";
+    assert(feed.append(page,"cursor_three",400));
+    assert(feed.size==4&&feed.lastCursor=="cursor_three"&&feed.next.empty()); // server cursor loop
+}
 
 static void testReplyNotices(){
   using namespace psvitaalive;
@@ -56,6 +77,7 @@ static void testReplyNotices(){
 }
 
 int main(){
+ testContinuousComments();
   testReplyNotices();
  {
     std::string payload;

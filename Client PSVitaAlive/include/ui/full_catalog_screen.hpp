@@ -1,4 +1,5 @@
 #pragma once
+#include "ui/community_comment_feed.hpp"
 
 #include "ui/catalog_sort_order.hpp"
 #include "network/beta_download_capture.hpp"
@@ -694,18 +695,17 @@ private:
     int communityRenderedRow_=-1;
     uint64_t communityFrameUs_=0;
     unsigned communityCardsCount_=0;
-    community_cards::Entrances<::psvitaalive::CommunityPageSize> communityEntrances_;
     bool communityTouchOnCards_=false;
     struct CommentCard {
         std::string author,body,stickerId;
         std::vector<std::string> authorLines,bodyLines;
         int top=0,height=0;
     };
-    std::array<CommentCard,::psvitaalive::CommunityPageSize> communityCards_{};
-    ::psvitaalive::CommunityPage communityRootPage_{};
-    std::string communityReplyRoot_,communityCursor_,communityRootCursor_;
+    std::vector<CommentCard> communityCards_;
+    CommunityCommentFeed communityFeed_,communityRootFeed_;
+    bool communityReplaceFeed_=false;
+    std::string communityReplyRoot_,communityCursor_;
     std::optional<uint32_t> communityPageTotal_;
-    std::vector<std::string> communityPreviousPages_,communityRootPreviousPages_;
     std::string communityRootAuthor_,communityRootSnippet_;
     std::string communityCommentDraft_;
     std::vector<std::string> communityDraftLines_;
@@ -746,10 +746,11 @@ private:
     void selectCommunityTab(bool ratings);
     void refreshCommunityView();
     void activateCommunityComment();
-    void stepCommunityPage(int direction);
+    bool loadMoreCommunityComments();
+    void collectCommunityComments();
     void activateCommunityFooter(int action);
-    const ::psvitaalive::CommunityPage& communityDisplayPage() const;
-    void measureCommunityCards(const ::psvitaalive::CommunityPage& page);
+    const CommunityCommentFeed& communityDisplayPage() const;
+    void measureCommunityCards(const CommunityCommentFeed& page);
     void moveCommunityCards(int direction,bool changeSelection);
     void openCommunity(bool ratings);
     void closeCommunity();
