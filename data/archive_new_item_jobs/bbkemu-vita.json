@@ -42,7 +42,8 @@
   },
   "attempted": [
     "bbkemu-vita v0.81.vpk",
-    "icon0.png"
+    "icon0.png",
+    "shot_01.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-07T11:35:10+00:00",
