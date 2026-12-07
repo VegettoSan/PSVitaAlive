@@ -21,7 +21,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/Arfatnaik0/CLN-Pokemon-HGSS-PSvita/releases/download/v0.9.2/Pokemon-SoulSilver-v0.9.2.vpk",
+      "u": "https://archive.org/download/psvitaalive-pokemon-soulsilver-vita/pokemon-soulsilver-vita%20v0.9.2.vpk",
       "sz": 22919907,
       "rec": true
     },
@@ -41,9 +41,9 @@
       "u": "https://github.com/Arfatnaik0/CLN-Pokemon-HGSS-PSvita"
     }
   ],
-  "ic": "https://raw.githubusercontent.com/Arfatnaik0/CLN-Pokemon-HGSS-PSvita/main/images/Home-screen.png",
+  "ic": "https://archive.org/download/psvitaalive-pokemon-soulsilver-vita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/Arfatnaik0/CLN-Pokemon-HGSS-PSvita/main/images/SoulSilver-1.png"
+    "https://archive.org/download/psvitaalive-pokemon-soulsilver-vita/shot_01.png"
   ],
   "dsz": 60824927
 }
