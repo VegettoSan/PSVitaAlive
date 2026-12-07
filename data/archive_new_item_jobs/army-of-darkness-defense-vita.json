@@ -35,7 +35,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/army-of-darkness-defense-vita/53c1a8374197ff2e37b167425055f25316f58b0bbdbeef0661c76dae20b7d9f0.png": "shot_02.png"
   },
   "attempted": [
-    "army-of-darkness-defense-vita v1.1.1.vpk"
+    "army-of-darkness-defense-vita v1.1.1.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-07T01:58:29+00:00",
