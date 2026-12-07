@@ -36,18 +36,6 @@
       "title_id": "VITAFORGE",
       "sha256": "86a29731f11c86f271088b9d9c0d1986a6bb99f4a6029be369e1ca4fe4f3156c",
       "md5": "9781b216f4b4f4962ceb6ab78b1ff9de"
-    },
-    "mkxp-z-vita": {
-      "version": "0.7.0-alpha",
-      "source_url": "https://github.com/Asukate/mkxp-z-vita/releases/download/v0.7.0-alpha/HardRPG-0.7.0.vpk",
-      "archive_identifier": "psvitaalive-mkxp-z-vita",
-      "filename": "mkxp-z-vita v0.7.0-alpha.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-07T02:36:26+00:00",
-      "size_bytes": 43101054,
-      "title_id": "HARDRPG01",
-      "sha256": "30379af5b5006301c5fe203fb90cbfcc7669cadb0f267a5b82495d8f968f8db3",
-      "md5": "0b04fb5c75a2a36d67f1bb532e939161"
     }
   },
   "superseded": {
