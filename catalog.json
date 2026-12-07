@@ -1,5 +1,106 @@
 [
   {
+    "id": "kingdom-hearts-358-2-days",
+    "tid": "KHDD00358",
+    "n": "Kingdom Hearts 358/2 Days",
+    "d": "Port of Decompilation of Kingdom Hearts: 358/2 Days to PS VITA",
+    "ld": "A native PS Vita port of Kingdom Hearts 358/2 Days (Nintendo DS), built from the khdays-decomp decompilation.\n\nThe game code is recompiled for the Vita, not emulated. The DS hardware it expects (2D and 3D engines, sound, card, touch screen) is reimplemented on top of VitaSDK and vitaGL.\n\n- PsVitaAlive -",
+    "aids": [
+      "ggdrn"
+    ],
+    "cid": "ports",
+    "sids": [
+      "adventure",
+      "rpg",
+      "source-port",
+      "game-engine"
+    ],
+    "v": "1.4.0",
+    "vd": "2026-12-07",
+    "req": "- libshacccg.suprx in ur0:data/, extracted from your own console (see the vitaGL README).\n- Optional: kubridge in ur0:tai/ (*KERNEL in config.txt), for crash reports in the log. The port runs without it.\n- Your own dump of the European cartridge. No game data is included here.",
+    "sz": 3775982,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/ggdrn/KH-DAYS-VITA/releases/download/1.4.0/khdays-vita-1.4.0.vpk",
+        "sz": 3775982,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/kh-days-vita/Game%20Files.zip",
+        "sz": 268435456,
+        "xp": "ux0:data/",
+        "ips": [
+          "khdays"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/ggdrn/KH-DAYS-VITA"
+      }
+    ],
+    "ic": "https://archive.org/download/kh-days-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/kh-days-vita/shot0.png"
+    ]
+  },
+  {
+    "id": "mkxp-z-vita",
+    "tid": "HARDRPG01",
+    "n": "HardRPG",
+    "d": "HardRPG: play RPG Maker XP, VX, VX Ace, 2000 and 2003 games on PS Vita.",
+    "ld": "Copy your games to the Vita and play them from a game library with covers. XP, VX and VX Ace games run natively on mkxp-z-vita, this repository's Vita port of mkxp-z. RPG Maker 2000 and 2003 games run on the EasyRPG Player that comes built in. RPG Maker Dante 98 and Dante 98 II games (the PC-98 RPG Makers) run natively on a built-in port of OpenDT. It is free, open source homebrew for any Vita with HENkaku or Ensō.",
+    "aids": [
+      "asukate"
+    ],
+    "cid": "ports",
+    "sids": [
+      "rpg"
+    ],
+    "req": "- Copy each game's folder into ux0:/data/hardrpg/games/.\n- Copy everything inside app/ to ux0:/data/hardrpg/rtp/Standard/.\n- Copy everything inside app/ to ux0:/data/hardrpg/rtp/RPGVX/.\n- Copy everything inside app/ to ux0:/data/hardrpg/rtp/RPGVXAce/.\n- Copy everything inside RTP2000/ to ux0:/data/hardrpg/rtp/2000/.\n- Copy everything inside RTP2003/ to ux0:/data/hardrpg/rtp/2003/.\n- start. The copy is kept in ux0:/data/hardrpg/rescue/ and never replaces your\n- [Original game fonts](#original-game-fonts) to use your own copy.\n- Optional EasyRPG TestGame 2000: playable RPG Maker test rooms, not a full campaign. The sample appears in HardRPG after installing the Game Files. Use your own copies for other games.",
+    "st": "Archive",
+    "v": "0.7.0-alpha",
+    "vd": "2026-12-07",
+    "sz": 43101054,
+    "ic": "https://archive.org/download/psvitaalive-mkxp-z-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-mkxp-z-vita/shot_01.png",
+      "https://archive.org/download/psvitaalive-mkxp-z-vita/shot_02.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1400262917",
+    "su": "https://github.com/Asukate/mkxp-z-vita",
+    "rp": "https://github.com/Asukate/mkxp-z-vita/releases/tag/v0.6.1-alpha",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Asukate/mkxp-z-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Asukate/mkxp-z-vita/releases/download/v0.7.0-alpha/HardRPG-0.7.0.vpk",
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files (EasyRPG Test Demo)",
+        "u": "https://archive.org/download/psvitaalive-mkxp-z-vita/Game%20Files%20for%20PSVA.zip",
+        "sz": 36400559,
+        "xp": "ux0:data/",
+        "ips": [
+          "hardrpg/games/PSVitaAlive - EasyRPG TestGame 2000"
+        ]
+      }
+    ]
+  },
+  {
     "id": "air-vita",
     "tid": "AIRV00001",
     "n": "AirVita",
@@ -233,6 +334,57 @@
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-fnaf3-ps-vita/fnaf3-ps-vita%20v1.0.2.vpk",
         "rec": true
+      }
+    ]
+  },
+  {
+    "id": "jill-ex",
+    "tid": "JILLEX001",
+    "n": "Jill-EX",
+    "d": "Jill of the Jungle \"Jill-EX\" Engine.",
+    "ld": "No game data or artwork is shipped on PC (PS4 Icon uses Jill portrait, see DISCLAIMER.txt) - supply your own legally obtained copy of the games (see Legal / trademarks).",
+    "aids": [
+      "jjxb"
+    ],
+    "cid": "ports",
+    "sids": [
+      "platformer",
+      "engine-port"
+    ],
+    "req": "- Install the VPK and the Data Files. This companion ZIP contains the PS Vita settings and profiles for the Jill trilogy only.\n- Copy your own Jill DOS game data to ux0:data/JillEX/jillt/. No original game data is included.\n- For Onesimus, follow the upstream release instructions and provide your own game data.",
+    "st": "Archive",
+    "v": "1.01",
+    "vd": "2026-12-06",
+    "sz": 1556356,
+    "ic": "https://archive.org/download/psvitaalive-jill-ex/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-jill-ex/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1451759736",
+    "su": "https://github.com/JJXB/Jill-EX",
+    "rp": "https://github.com/JJXB/Jill-EX/releases/tag/1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/JJXB/Jill-EX"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/JJXB/Jill-EX/releases/download/1.01/jill.vpk",
+        "rec": true
+      },
+      {
+        "t": "Data Files",
+        "n": "Settings & Profiles",
+        "u": "https://archive.org/download/psvitaalive-jill-ex/Data%20Files%20for%20PSVA.zip",
+        "sz": 27239,
+        "xp": "ux0:data/",
+        "ips": [
+          "JillEX"
+        ]
       }
     ]
   },
@@ -534,6 +686,59 @@
     "su": "https://pacmanics.com",
     "rp": "https://pacmanics.com/ps-vita/nfs-underground-2/",
     "cl": "- Added shared Online Free Roam in Bayview and one-on-one Outrun challenges.\n- Added Free Cam with HUD-free photos.\n- Eligible race lobbies can now be minimized while recent chat remains visible on the HUD.\n- New saves use ux0:data/NFSU2/SAVEGAMES; saves from other ports remain in their original folders."
+  },
+  {
+    "id": "spongebob-battle-for-bikini-bottom",
+    "tid": "BBVT00002",
+    "n": "Spongebob: Battle for Bikini Bottom",
+    "d": "Port of Spongebob: Battle for Bikini Bottom for PSVita.",
+    "ld": "Port of Spongebob: Battle for Bikini Bottom for PSVita based off the decompilation of the Gamecube version.",
+    "aids": [
+      "rinnegatamante"
+    ],
+    "cid": "ports",
+    "sids": [
+      "adventure",
+      "platformer",
+      "puzzle",
+      "source-port"
+    ],
+    "v": "1.3",
+    "vd": "2026-12-06",
+    "req": "- libshacccg.suprx",
+    "sz": 4459352,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Rinnegatamante/bfbb-vita/releases/download/v.1.3/bfbb.vpk",
+        "sz": 4459352,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/battle-for-bikini-bottom-vita/Game%20Files%20for%20PSVA.zip",
+        "sz": 1503238554,
+        "xp": "ux0:data/",
+        "ips": [
+          "bfbb"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/Rinnegatamante/bfbb-vita"
+      }
+    ],
+    "ic": "https://archive.org/download/battle-for-bikini-bottom-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/battle-for-bikini-bottom-vita/shot0.jpg",
+      "https://archive.org/download/battle-for-bikini-bottom-vita/shot1.jpg",
+      "https://archive.org/download/battle-for-bikini-bottom-vita/shot2.jpg",
+      "https://archive.org/download/battle-for-bikini-bottom-vita/shot3.jpg"
+    ]
   },
   {
     "id": "towers-rebuilt-vita",
@@ -2485,56 +2690,6 @@
     ]
   },
   {
-    "id": "kingdom-hearts-358-2-days",
-    "tid": "KHDD00358",
-    "n": "Kingdom Hearts 358/2 Days",
-    "d": "Port of Decompilation of Kingdom Hearts: 358/2 Days to PS VITA",
-    "ld": "A native PS Vita port of Kingdom Hearts 358/2 Days (Nintendo DS), built from the khdays-decomp decompilation.\n\nThe game code is recompiled for the Vita, not emulated. The DS hardware it expects (2D and 3D engines, sound, card, touch screen) is reimplemented on top of VitaSDK and vitaGL.\n\n- PsVitaAlive -",
-    "aids": [
-      "ggdrn"
-    ],
-    "cid": "ports",
-    "sids": [
-      "adventure",
-      "rpg",
-      "source-port",
-      "game-engine"
-    ],
-    "v": "1.3.1",
-    "vd": "2026-12-02",
-    "req": "- libshacccg.suprx in ur0:data/, extracted from your own console (see the vitaGL README).\n- Optional: kubridge in ur0:tai/ (*KERNEL in config.txt), for crash reports in the log. The port runs without it.\n- Your own dump of the European cartridge. No game data is included here.",
-    "sz": 4405379,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/kh-days-vita/kingdom-hearts-358-2-days%20v1.3.1.vpk",
-        "sz": 4405379,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/kh-days-vita/Game%20Files.zip",
-        "sz": 268435456,
-        "xp": "ux0:data/",
-        "ips": [
-          "khdays"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/ggdrn/KH-DAYS-VITA"
-      }
-    ],
-    "ic": "https://archive.org/download/kh-days-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/kh-days-vita/shot0.png"
-    ]
-  },
-  {
     "id": "kingdom-hearts-re-coded",
     "tid": "KHRC00001",
     "n": "Kingdom Hearts RE:CODED",
@@ -3530,57 +3685,6 @@
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-linuxonvita/linuxonvita%20v1.7.0.vpk",
         "rec": true
-      }
-    ]
-  },
-  {
-    "id": "mkxp-z-vita",
-    "tid": "HARDRPG01",
-    "n": "HardRPG",
-    "d": "HardRPG: play RPG Maker XP, VX, VX Ace, 2000 and 2003 games on PS Vita.",
-    "ld": "Copy your games to the Vita and play them from a game library with covers. XP, VX and VX Ace games run natively on mkxp-z-vita, this repository's Vita port of mkxp-z. RPG Maker 2000 and 2003 games run on the EasyRPG Player that comes built in. RPG Maker Dante 98 and Dante 98 II games (the PC-98 RPG Makers) run natively on a built-in port of OpenDT. It is free, open source homebrew for any Vita with HENkaku or Ensō.",
-    "aids": [
-      "asukate"
-    ],
-    "cid": "ports",
-    "sids": [
-      "rpg"
-    ],
-    "req": "- Copy each game's folder into ux0:/data/hardrpg/games/.\n- Copy everything inside app/ to ux0:/data/hardrpg/rtp/Standard/.\n- Copy everything inside app/ to ux0:/data/hardrpg/rtp/RPGVX/.\n- Copy everything inside app/ to ux0:/data/hardrpg/rtp/RPGVXAce/.\n- Copy everything inside RTP2000/ to ux0:/data/hardrpg/rtp/2000/.\n- Copy everything inside RTP2003/ to ux0:/data/hardrpg/rtp/2003/.\n- start. The copy is kept in ux0:/data/hardrpg/rescue/ and never replaces your\n- [Original game fonts](#original-game-fonts) to use your own copy.\n- Optional EasyRPG TestGame 2000: playable RPG Maker test rooms, not a full campaign. The sample appears in HardRPG after installing the Game Files. Use your own copies for other games.",
-    "st": "Archive",
-    "v": "0.6.2-alpha",
-    "vd": "2026-11-30",
-    "sz": 31072439,
-    "ic": "https://archive.org/download/psvitaalive-mkxp-z-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-mkxp-z-vita/shot_01.png",
-      "https://archive.org/download/psvitaalive-mkxp-z-vita/shot_02.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1400262917",
-    "su": "https://github.com/Asukate/mkxp-z-vita",
-    "rp": "https://github.com/Asukate/mkxp-z-vita/releases/tag/v0.6.1-alpha",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/Asukate/mkxp-z-vita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-mkxp-z-vita/mkxp-z-vita%20v0.6.2-alpha.vpk",
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files (EasyRPG Test Demo)",
-        "u": "https://archive.org/download/psvitaalive-mkxp-z-vita/Game%20Files%20for%20PSVA.zip",
-        "sz": 36400559,
-        "xp": "ux0:data/",
-        "ips": [
-          "hardrpg/games/PSVitaAlive - EasyRPG TestGame 2000"
-        ]
       }
     ]
   },
@@ -5034,57 +5138,6 @@
     ]
   },
   {
-    "id": "jill-ex",
-    "tid": "JILLEX001",
-    "n": "Jill-EX",
-    "d": "Jill of the Jungle \"Jill-EX\" Engine.",
-    "ld": "No game data or artwork is shipped on PC (PS4 Icon uses Jill portrait, see DISCLAIMER.txt) - supply your own legally obtained copy of the games (see Legal / trademarks).",
-    "aids": [
-      "jjxb"
-    ],
-    "cid": "ports",
-    "sids": [
-      "platformer",
-      "engine-port"
-    ],
-    "req": "- Install the VPK and the Data Files. This companion ZIP contains the PS Vita settings and profiles for the Jill trilogy only.\n- Copy your own Jill DOS game data to ux0:data/JillEX/jillt/. No original game data is included.\n- For Onesimus, follow the upstream release instructions and provide your own game data.",
-    "st": "Archive",
-    "v": "1.0",
-    "vd": "2026-11-28",
-    "sz": 1547082,
-    "ic": "https://archive.org/download/psvitaalive-jill-ex/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-jill-ex/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1451759736",
-    "su": "https://github.com/JJXB/Jill-EX",
-    "rp": "https://github.com/JJXB/Jill-EX/releases/tag/1.0",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/JJXB/Jill-EX"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-jill-ex/jill-ex%20v1.0.vpk",
-        "rec": true
-      },
-      {
-        "t": "Data Files",
-        "n": "Settings & Profiles",
-        "u": "https://archive.org/download/psvitaalive-jill-ex/Data%20Files%20for%20PSVA.zip",
-        "sz": 27239,
-        "xp": "ux0:data/",
-        "ips": [
-          "JillEX"
-        ]
-      }
-    ]
-  },
-  {
     "id": "mushihimesama-vita",
     "tid": "BUGP00001",
     "n": "Mushihimesama",
@@ -5459,59 +5512,6 @@
       "https://archive.org/download/resident-evil-code-veronica-x-vita/shot2.png",
       "https://archive.org/download/resident-evil-code-veronica-x-vita/shot3.png",
       "https://archive.org/download/resident-evil-code-veronica-x-vita/shot4.png"
-    ]
-  },
-  {
-    "id": "spongebob-battle-for-bikini-bottom",
-    "tid": "BBVT00002",
-    "n": "Spongebob: Battle for Bikini Bottom",
-    "d": "Port of Spongebob: Battle for Bikini Bottom for PSVita.",
-    "ld": "Port of Spongebob: Battle for Bikini Bottom for PSVita based off the decompilation of the Gamecube version.",
-    "aids": [
-      "rinnegatamante"
-    ],
-    "cid": "ports",
-    "sids": [
-      "adventure",
-      "platformer",
-      "puzzle",
-      "source-port"
-    ],
-    "v": "1.2",
-    "vd": "2026-11-27",
-    "req": "- libshacccg.suprx",
-    "sz": 4458754,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/battle-for-bikini-bottom-vita/spongebob-battle-for-bikini-bottom%20v1.2.vpk",
-        "sz": 4458754,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/battle-for-bikini-bottom-vita/Game%20Files%20for%20PSVA.zip",
-        "sz": 1503238554,
-        "xp": "ux0:data/",
-        "ips": [
-          "bfbb"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/Rinnegatamante/bfbb-vita"
-      }
-    ],
-    "ic": "https://archive.org/download/battle-for-bikini-bottom-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/battle-for-bikini-bottom-vita/shot0.jpg",
-      "https://archive.org/download/battle-for-bikini-bottom-vita/shot1.jpg",
-      "https://archive.org/download/battle-for-bikini-bottom-vita/shot2.jpg",
-      "https://archive.org/download/battle-for-bikini-bottom-vita/shot3.jpg"
     ]
   },
   {
