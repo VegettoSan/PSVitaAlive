@@ -7,10 +7,10 @@
   "aids": [
     "disp06"
   ],
-  "cid": "networking",
+  "cid": "games",
   "sids": [
-    "ftp",
-    "server"
+    "board",
+    "strategy"
   ],
   "req": "- no data",
   "st": "Archive",

@@ -7,9 +7,9 @@
   "aids": [
     "jwfeniello"
   ],
-  "cid": "utilities",
+  "cid": "ports",
   "sids": [
-    "launcher"
+    "puzzle"
   ],
   "req": "- The Vita needs homebrew support, VitaShell, the kubridge kernel plugin and\n- ur0:data/libshacccg.suprx. The data preparation script requires Python 3.9+\n- Copy dist/data/amazingalex/ to ux0:data/amazingalex/ on the Vita. The\n- result must contain ux0:data/amazingalex/libamazingalex.so and",
   "st": "Archive",

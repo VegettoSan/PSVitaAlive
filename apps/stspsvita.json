@@ -7,9 +7,10 @@
   "aids": [
     "mmrmagno"
   ],
-  "cid": "utilities",
+  "cid": "ports",
   "sids": [
-    "launcher"
+    "card",
+    "roguelike"
   ],
   "req": "- Copy the contents of out/ to ux0: on the Vita. Over Wi-Fi, press SELECT in VitaShell\n- Install ux0:SlayTheSpire.vpk with VitaShell.\n- Pull the new builder image and do the install again. Your saves in ux0:data/stsvita/ are",
   "st": "Archive",
