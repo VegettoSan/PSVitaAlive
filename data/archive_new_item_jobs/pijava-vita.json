@@ -1,0 +1,50 @@
+{
+  "app_id": "pijava-vita",
+  "identifier": "psvitaalive-pijava-vita",
+  "source_url": "https://github.com/KoWming/PiJava-Vita/releases/download/v0.86/PiJava-Vita-v0.86.vpk",
+  "files": {
+    "pijava-vita v0.86.vpk": {
+      "size": 9773631,
+      "md5": "cbca22e6fb036ecb78cc1b93f2e62b09",
+      "sha256": "09a3f37a17be3c88e4f2616b9b7b60979071cfb494da4caf391fad48fc2fd5fc"
+    },
+    "icon0.png": {
+      "size": 6686,
+      "md5": "0a4afd8ed541d67cb6de80c3a0bd36c1",
+      "sha256": "d6c852c4cc192108e032b900b562d85da5d500d9a330878f7c4a2fe614ce94e8"
+    },
+    "shot_01.png": {
+      "size": 72689,
+      "md5": "0959db1add70868085e51416bbaea696",
+      "sha256": "21f567aace628d31fcf794314fbdf256ef745d923dd4d52c6c30e3326cb2c40d"
+    },
+    "SOURCES.txt": {
+      "size": 645,
+      "md5": "e33227b1f82009cc06181a84f7c9380b",
+      "sha256": "443a5bd673b703f45d77e5594022fb30b671097e489603e4e945fb2bbafaa086"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pijava-vita/d6c852c4cc192108e032b900b562d85da5d500d9a330878f7c4a2fe614ce94e8.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pijava-vita/21f567aace628d31fcf794314fbdf256ef745d923dd4d52c6c30e3326cb2c40d.png": "shot_01.png"
+  },
+  "attempted": [
+    "pijava-vita v0.86.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-07T11:32:18+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "PJAV00001",
+    "name": "Pi Java Vita",
+    "search_title": "Pi Java Vita",
+    "version": "0.86",
+    "repo": "KoWming/PiJava-Vita",
+    "tag": "v0.86",
+    "asset": "PiJava-Vita-v0.86.vpk",
+    "url": "https://github.com/KoWming/PiJava-Vita/releases/download/v0.86/PiJava-Vita-v0.86.vpk",
+    "size": 9773631,
+    "sha256": "09a3f37a17be3c88e4f2616b9b7b60979071cfb494da4caf391fad48fc2fd5fc",
+    "creator": "KoWming"
+  }
+}
