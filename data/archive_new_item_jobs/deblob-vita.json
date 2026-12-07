@@ -1,0 +1,44 @@
+{
+  "app_id": "deblob-vita",
+  "identifier": "psvitaalive-deblob-vita",
+  "source_url": "https://github.com/DR34M1FY/deblob-vita/releases/download/v.0.1.13/de_blob_vita_v0.1.13.vpk",
+  "files": {
+    "deblob-vita v0.1.13.vpk": {
+      "size": 3789660,
+      "md5": "e3faa6e3f51736310b28fc50babc0d93",
+      "sha256": "967e3d244552c83db1d5ab6c5cd69dbc5efe2734fcc382e67185e5aca089c036"
+    },
+    "icon0.png": {
+      "size": 6981,
+      "md5": "12a5db5f4553efd37df182e6ef6d9e89",
+      "sha256": "23b14e82a8dda01fe4f69f9bfb8d68ca7b603bef72c3e9f5c796d187e8f5a3b3"
+    },
+    "SOURCES.txt": {
+      "size": 430,
+      "md5": "8c371b08e8e30772d1606808328b1da8",
+      "sha256": "2247d589c178e914087ef8a091b6b299459e7c94fb541d2a55bb106042001db4"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/deblob-vita/icon0.png": "icon0.png"
+  },
+  "attempted": [
+    "deblob-vita v0.1.13.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-07T23:30:28+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "DEBL00001",
+    "name": "de Blob",
+    "search_title": "de Blob",
+    "version": "0.1.13",
+    "repo": "DR34M1FY/deblob-vita",
+    "tag": "v.0.1.13",
+    "asset": "de_blob_vita_v0.1.13.vpk",
+    "url": "https://github.com/DR34M1FY/deblob-vita/releases/download/v.0.1.13/de_blob_vita_v0.1.13.vpk",
+    "size": 3789660,
+    "sha256": "967e3d244552c83db1d5ab6c5cd69dbc5efe2734fcc382e67185e5aca089c036",
+    "creator": "DR34M1FY"
+  }
+}
