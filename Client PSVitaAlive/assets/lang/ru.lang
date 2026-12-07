@@ -1112,6 +1112,7 @@ COMM_QUEUE_COMMENTS=Идёт загрузка. Можно читать комм�
 COMM_DOWNLOAD_SYNC=Учитываем загрузку…
 COMM_REFRESH_HINT=Обновить
 COMM_SIGN_IN_TO_COMMENT=Войдите, чтобы комментировать
+COMM_SIGN_IN_TO_REPLY=Войдите, чтобы ответить
 COMM_SIGN_IN_TO_RATE=Войдите, чтобы оценить
 COMM_DRAFT_COMPOSE=Написать комментарий
 COMM_DRAFT_PREVIEW=Предпросмотр комментария

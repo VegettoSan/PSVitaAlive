@@ -11396,15 +11396,15 @@ void FullCatalogScreen::moveCommunityCards(int direction,bool changeSelection){
         ?limit(next.top+next.height-visible,communityCardsHeight_,visible)
         :reveal(communityScroll_,next.top,next.height,communityCardsHeight_,visible);
 }
-static bool canOpenCommunityThread(const CommunityCommentFeed& page,int row,bool replies,bool canStart){
+static bool canOpenCommunityThread(const CommunityCommentFeed& page,int row,bool replies,bool allowEmptyThread){
     return !replies&&page.valid&&row>=0&&static_cast<unsigned>(row)<page.size&&
-        (page.items[row].replies||canStart);
+        (page.items[row].replies||allowEmptyThread);
 }
 
 void FullCatalogScreen::activateCommunityComment(){
     const auto& page=communityDisplayPage();
     if(!canOpenCommunityThread(page,communityRow_,!communityReplyRoot_.empty(),
-                              !queueProtected_&&communityBetaMode_&&community_.betaLinked()))return;
+                              !queueProtected_&&communityBetaMode_))return;
     const auto& row=page.items[communityRow_];
     clearCommunityDraft();
     communityReplyRoot_=row.id;
@@ -11526,7 +11526,10 @@ void FullCatalogScreen::leaveCommunityAccount(){
             communityAccountConfirmSignOut_=communityAccountConfirmRecovery_=communityAccountShowingRecovery_=false;
             communityRatings_=communityResumeRatings_;communityResumeRatings_=false;
             communityFocus_=communityRatings_?1:0;communityCommentAction_=-1;
-            communityPageRequested_=communityStageStatsRequested_=communityCachedThisPage_=false;
+            // Cancelling sign-in must not fetch a page that is already visible.
+            // A changed session is reconciled separately before reads resume.
+            communityPageRequested_=communityFeed_.valid&&communityFeed_.lastCursor==communityCursor_;
+            communityStageStatsRequested_=communityCachedThisPage_=false;
             communityTouch_=communityTouchMoved_=touchDown_=false;chromeConfirmAwaitRelease_=true;
             return;
         }
@@ -11821,10 +11824,9 @@ void FullCatalogScreen::tickCommunity(){
         reloadCommunityPage("");
         communityRootFeed_={};
         communityRootRow_=communityRootScroll_=0;
-        if(!authenticated){
-            clearCommunityDraft();
-            communityReplyRoot_.clear();communityRootAuthor_.clear();communityRootSnippet_.clear();
-        }
+        // A public reply thread is readable without a session. Only the
+        // draft and unpublished state belong to the signed-in account.
+        if(!authenticated)clearCommunityDraft();
     }
     collectCommunityComments();
     if(!communityCachedThisPage_&&communityPageRequested_&&!community_.busy()&&
@@ -12419,7 +12421,7 @@ void FullCatalogScreen::drawCommunity(){
         const bool selectingCard=queueProtected_||communityCommentAction_<0;
         const bool threadHintAvailable=canSelectComment&&!readPaused&&selectingCard&&
             canOpenCommunityThread(page,communityRow_,replies,
-                !queueProtected_&&communityBetaMode_&&community_.betaLinked());
+                !queueProtected_&&communityBetaMode_);
         const bool loading=!readPaused&&(community_.commentsBusy()||
             (!queueProtected_&&community_.commentRetryPending())||(!page.valid&&status.empty())||
             (!queueProtected_&&!communityPageRequested_&&!communityCursor_.empty()&&communityCursor_==page.next));
@@ -12496,7 +12498,7 @@ void FullCatalogScreen::drawCommunity(){
                     skin::control(ctrl_cross_classic,sx(pillX+9),sy(pillY+3),dim(24));
                     text(sx(pillX+40),sy(pillY+23),dim(pillW-48),ACCENT,1.0f*scale,label);
                 }
-                if(row.replies||(!replies&&communityBetaMode_&&community_.betaLinked())){
+                if(row.replies||(!replies&&communityBetaMode_&&!queueProtected_)){
                     glyph(icon_community_reply,sx(854),sy(y+10),dim(22),TEXT);
                     if(row.replies){
                         const auto count=std::to_string(row.replies);
@@ -12542,7 +12544,7 @@ void FullCatalogScreen::drawCommunity(){
             back();finishUiFrame();return;
         }
         if(communityBetaMode_)action(12,440,378,48,communityCommentAction_==0||(!page.size&&communityCommentAction_<0),
-            ctrl_cross_classic,!community_.betaLinked()?"COMM_SIGN_IN_TO_COMMENT":
+            ctrl_cross_classic,!community_.betaLinked()?(replies?"COMM_SIGN_IN_TO_REPLY":"COMM_SIGN_IN_TO_COMMENT"):
             replies?"COMM_COMMENT_WRITE_REPLY":"COMM_COMMENT_WRITE","X");
         if(page.size&&!loading&&status=="COMM_PAGE_ERROR")
             text(418,470,510,TEXT,.85f,::psvitaalive::L("COMM_PAGE_ERROR"));

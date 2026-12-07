@@ -1155,6 +1155,7 @@ COMM_QUEUE_COMMENTS=Download in progress. You can read comments.
 COMM_DOWNLOAD_SYNC=Counting download…
 COMM_REFRESH_HINT=Refresh
 COMM_SIGN_IN_TO_COMMENT=Sign in to comment
+COMM_SIGN_IN_TO_REPLY=Sign in to reply
 COMM_SIGN_IN_TO_RATE=Sign in to rate
 
 FILTER_ORDER_HEADING=Sort by

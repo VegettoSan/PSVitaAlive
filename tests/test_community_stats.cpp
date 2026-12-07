@@ -13,6 +13,9 @@
 using namespace psvitaalive;
 
 static void testContinuousComments(){
+    static_assert(communityGuestPageSize(true,false)==CommunityPageSize);
+    static_assert(communityGuestPageSize(true,true)==4);
+    static_assert(communityGuestPageSize(false,false)==4);
     ui::CommunityCommentFeed feed;
     CommunityPage page;
     page.valid=true;page.size=2;page.totalKnown=true;page.total=12;

@@ -1112,6 +1112,7 @@ COMM_QUEUE_COMMENTS=Download em andamento. Você pode ler os comentários.
 COMM_DOWNLOAD_SYNC=Registrando download…
 COMM_REFRESH_HINT=Atualizar
 COMM_SIGN_IN_TO_COMMENT=Entre para comentar
+COMM_SIGN_IN_TO_REPLY=Entre para responder
 COMM_SIGN_IN_TO_RATE=Entre para avaliar
 COMM_DRAFT_COMPOSE=Escreva um comentário
 COMM_DRAFT_PREVIEW=Prévia do comentário

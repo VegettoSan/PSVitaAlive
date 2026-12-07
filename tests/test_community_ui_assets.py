@@ -184,6 +184,7 @@ print("Vita keeps the beta-session candidate in the store data directory and che
 account_leave = src.split("void FullCatalogScreen::leaveCommunityAccount(){",1)[1].split("void FullCatalogScreen::composeCommunityComment",1)[0]
 assert "communityResumeComments_" in account_leave and "communityCatalogKey(state_.catalog,catalogView()[i].id)==communityAppId_" in account_leave
 assert "communityCommentAction_=-1;" in account_leave
+assert "communityFeed_.valid&&communityFeed_.lastCursor==communityCursor_" in account_leave
 assert "communityRatings_=communityResumeRatings_;" in account_leave
 assert "if(action==0&&communityBetaMode_)composeCommunityComment();" in src
 assert 'if(slot==0&&communityBetaMode_){communityCommentAction_=0;composeCommunityComment();}' in src
@@ -218,11 +219,13 @@ assert 'action(796,497,152,40,false,ctrl_circle_classic,"COMM_BACK","O")' in scr
 
 thread_entry = src.split("void FullCatalogScreen::activateCommunityComment(){", 1)[1].split("void FullCatalogScreen::openCommunityAccount", 1)[0]
 assert "canOpenCommunityThread(page,communityRow_,!communityReplyRoot_.empty()," in thread_entry
-assert "!queueProtected_&&communityBetaMode_&&community_.betaLinked()))return;" in thread_entry
+assert "!queueProtected_&&communityBetaMode_))return;" in thread_entry
 thread_gate = src.split("static bool canOpenCommunityThread(",1)[1].split("void FullCatalogScreen::activateCommunityComment",1)[0]
 assert "!replies&&page.valid&&row>=0&&static_cast<unsigned>(row)<page.size" in thread_gate
-assert "page.items[row].replies||canStart" in thread_gate
-assert "if(row.replies||(!replies&&communityBetaMode_&&community_.betaLinked()))" in src
+assert "page.items[row].replies||allowEmptyThread" in thread_gate
+assert "betaLinked" not in thread_gate
+assert "communityGuestPageSize(candidate,passiveCommentJob_)" in net
+assert "if(row.replies||(!replies&&communityBetaMode_&&!queueProtected_))" in src
 assert "if(pressed&SCE_CTRL_CROSS)activateCommunityComment();" in modal
 assert "const bool selectingCard=queueProtected_||communityCommentAction_<0;" in screen
 assert "const bool threadHintAvailable=canSelectComment&&!readPaused&&selectingCard" in screen
@@ -235,6 +238,7 @@ assert "card.height+=threadRoom(" in src
 assert "const auto threadHint=" not in screen
 for lang in (root/"assets/lang").glob("*.lang"):
     assert lang.read_text(encoding="utf-8").count("COMM_VIEW_REPLIES=")==1
+    assert lang.read_text(encoding="utf-8").count("COMM_SIGN_IN_TO_REPLY=")==1
 assert "COMM_VIEW_REPLIES=Ver respuestas" in (root/"assets/lang/es.lang").read_text(encoding="utf-8")
 print("The selected Vita card exposes X at its lower right only when the thread can open")
 

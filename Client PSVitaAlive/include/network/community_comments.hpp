@@ -12,6 +12,11 @@
 
 namespace psvitaalive {
 constexpr unsigned CommunityPageSize=10;
+// Normal signed-out Accounts reads use the same batch size as signed-in
+// reads. Keep the small projection only for protected downloads and preview.
+constexpr unsigned communityGuestPageSize(bool production,bool protectedRead){
+    return production&&!protectedRead?CommunityPageSize:4;
+}
 constexpr size_t CommunityPageBytes=32*1024;
 struct CommunityComment {
     std::string id, author, body;

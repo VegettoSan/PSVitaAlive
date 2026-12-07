@@ -300,7 +300,8 @@ void CommunityPreview::run(){
  url+=fetchingComments_&&commentReplies_?"comments/":"apps/";
  url+=escaped;curl_free(escaped);
  if(fetchingComments_){
-  url+=commentReplies_?"/replies?limit=4":"/comments?limit=4";
+  url+=commentReplies_?"/replies?limit=":"/comments?limit=";
+  url+=std::to_string(communityGuestPageSize(candidate,passiveCommentJob_));
   if(!commentCursor_.empty())url+="&cursor="+commentCursor_; // Validated base64url.
  }else url+="/stats";
  if(catalogRanking_)url=std::string(stage_config::betaOrigin)+"/v1/accounts/catalog-rankings?v=2";
