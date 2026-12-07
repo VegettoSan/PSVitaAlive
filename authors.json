@@ -8906,6 +8906,21 @@
     "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
   },
   {
+    "id": "p1r4n351",
+    "n": "Piranesi",
+    "b": "I am Piranesi, a self-conducting experiment.",
+    "av": "https://avatars.githubusercontent.com/u/282074240?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/P1R4N351",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "pkpro4",
     "n": "PKpro4",
     "b": "Developer",

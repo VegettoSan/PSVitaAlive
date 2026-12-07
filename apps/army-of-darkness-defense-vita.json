@@ -1,0 +1,41 @@
+{
+  "id": "army-of-darkness-defense-vita",
+  "tid": "AODD00001",
+  "n": "Army of Darkness Defense",
+  "d": "Army of Darkness Defense (Android 1.1.1) for PS Vita: so-loader port; bring your own APK",
+  "ld": "A port of the Android game *Army of Darkness Defense* **1.1.1** to the PlayStation Vita, by **PiSCES**. It is a so-loader port: the game's own ARMv7 code from the Android APK (`libgame.so`, `libfmodex.so`) runs natively on the Vita, and this loader supplies the Android, JNI, OpenGL ES and audio interfaces it expects.",
+  "aids": [
+    "p1r4n351"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- Install aod_vita.vpk with VitaShell and back up/preserve ux0:data/aodd/files/ and your saves. The exact reviewed VPK is preserved byte-for-byte, including its existing application version 01.10; the GitHub release tag is v1.1.1. Use VitaShell for the update rather than relying on a higher internal version number. The title and trophy communication identity remain AODD00001.\n- The unchanged aodd-prepare-kit-1.1.zip remains the matching own-APK data preparation kit. If upgrading from 1.1.0, prepared game data does not need to change; if upgrading from 1.0, regenerate it from your own supported Android 1.1.1 APK and preserve saves. Settings creates only its own ux0:data/aodd/input-controls.cfg when Save succeeds. The settings screen does not require the game APK, assets or trophy data, but still needs the port's normal homebrew/VitaGL runtime prerequisites.\n- no game assets. You need your own copy of the Android game (the APK file of version 1.1.1); a small, offline\n- libshacccg.suprx at ur0:data/libshacccg.suprx or ur0:data/external/libshacccg.suprx (extract it with\n- If ux0:data/aodd/ already exists (an earlier install), delete everything in it except files/.\n- Copy the contents of out/aodd/ into ux0:data/aodd/ (VitaShell over USB or FTP). The prepared\n- then copy the prepared game data while preserving ux0:data/aodd/files/ and your existing saves.",
+  "st": "Archive",
+  "v": "1.1.1",
+  "vd": "2026-10-07",
+  "sz": 3562952,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/army-of-darkness-defense-vita/ad308a610dd09899c3feb6c45d9232b2847a5f11e2ddd96a599154191d14ea02.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/army-of-darkness-defense-vita/16ab90e3bf91e0d521179aed5eb77e293fbb9bda1c5a7a43888f92d9ccb6b992.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/army-of-darkness-defense-vita/53c1a8374197ff2e37b167425055f25316f58b0bbdbeef0661c76dae20b7d9f0.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1391587743",
+  "su": "https://github.com/P1R4N351/army-of-darkness-defense-vita",
+  "rp": "https://github.com/P1R4N351/army-of-darkness-defense-vita/releases/tag/v1.1.1",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/P1R4N351/army-of-darkness-defense-vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/P1R4N351/army-of-darkness-defense-vita/releases/download/v1.1.1/aod_vita.vpk",
+      "rec": true
+    }
+  ]
+}

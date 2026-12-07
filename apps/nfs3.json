@@ -1,0 +1,40 @@
+{
+  "id": "nfs3",
+  "tid": "NFS300001",
+  "n": "Need for Speed III: Hot Pursuit",
+  "d": "Need for Speed III: Hot Pursuit native port for PS3, PS Vita and Windows (static recompilation; bring your own game)",
+  "ld": "A native port of **Need for Speed III: Hot Pursuit** (1998) with the community **Modern Patch v1.6.1**, for **PlayStation 3**, **PS Vita** and **Windows**. The game program is translated to C by this project's own static recompiler. It runs natively with its own renderer, sound and controls. There is no emulator and no Windows compatibility layer.",
+  "aids": [
+    "buyukcaglar"
+  ],
+  "cid": "emulators",
+  "sids": [
+    "other"
+  ],
+  "req": "- The downloads contain no game data. You need your own copy of the game (a PC disc) and the free\n- PS Vita: copy the same four to ux0:data/NFS3/GAME/.\n- NEEDS: a PS Vita or PlayStation TV with HENkaku/Enso and VitaShell, about 500 MB free on ux0:.\n- COPY THE GAME FILES (once)",
+  "st": "Archive",
+  "v": "1.2",
+  "vd": "2026-12-06",
+  "sz": 5076340,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nfs3/76f694ee229ff78177643007aa0d22abacd27703f9ef660fa64fde4b4487f878.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nfs3/25f096be87ff64d5911b7063fe48110a07c593fec5cfe4be0a268e29a4538ad5.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1481446650",
+  "su": "https://github.com/Buyukcaglar/NFS3",
+  "rp": "https://github.com/Buyukcaglar/NFS3/releases/tag/v1.2",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/Buyukcaglar/NFS3"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/Buyukcaglar/NFS3/releases/download/v1.2/NFS3-v1.2-PSVita-nodata.vpk",
+      "rec": true
+    }
+  ]
+}

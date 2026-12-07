@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "app_id": "nfs3",
+  "candidate_key": "gh:1481446650",
+  "repo": "Buyukcaglar/NFS3",
+  "tag": "v1.2",
+  "sha256": "da56bd741828274cdbcdbf2c451ee64fc96e549ff74e848d7f08f409ec9527f6"
+}
