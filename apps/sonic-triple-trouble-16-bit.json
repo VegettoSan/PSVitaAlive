@@ -1,0 +1,47 @@
+{
+  "id": "sonic-triple-trouble-16-bit",
+  "tid": "STTV00001",
+  "n": "Sonic Triple Trouble 16-Bit",
+  "d": "Unofficial PS Vita port of the Sonic Triple Trouble 16-Bit fangame.",
+  "ld": "An unofficial PS Vita port by OtterGamingGH of the platform fangame by Noah N. Copeland and the Sonic Triple Trouble 16-Bit team. This is an experimental pre-release: performance can dip into the 20s, some audio and palette effects may not behave as expected, and full progression and saves have not been fully tested.",
+  "aids": [
+    "ottergaminggh"
+  ],
+  "cid": "ports",
+  "sids": [
+    "platformer"
+  ],
+  "v": "0.0.1",
+  "vd": "2026-12-04",
+  "st": "Archive",
+  "sz": 1711866,
+  "req": "- Enable kubridge as a kernel plugin.\n- Install libshacccg.suprx in ur0:data/ or ur0:data/external/.\n- Install the VPK and extract the matching Game Files ZIP directly to ux0:data/. It creates the stt/ folder. Then launch from LiveArea.",
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/sonic-triple-trouble-16-bit/icon0.png",
+  "su": "https://github.com/OtterGamingGH/Sonic-Triple-Trouble-16-Bit-Vita-Port",
+  "rp": "https://github.com/OtterGamingGH/Sonic-Triple-Trouble-16-Bit-Vita-Port/releases/tag/v0.0.1",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/OtterGamingGH/Sonic-Triple-Trouble-16-Bit-Vita-Port/releases/download/v0.0.1/STT16-v0.0.1.vpk",
+      "sz": 1711866,
+      "rec": true
+    },
+    {
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://github.com/OtterGamingGH/Sonic-Triple-Trouble-16-Bit-Vita-Port/releases/download/v0.0.1/STT16-v0.0.1-Data.zip",
+      "sz": 96019454,
+      "xp": "ux0:data/",
+      "ips": [
+        "stt"
+      ]
+    },
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/OtterGamingGH/Sonic-Triple-Trouble-16-Bit-Vita-Port"
+    }
+  ],
+  "ss": []
+}
