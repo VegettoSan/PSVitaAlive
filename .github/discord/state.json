@@ -210,6 +210,9 @@
     "ANTSCT001": {
       "version": "v.2.3"
     },
+    "AODD00001": {
+      "version": "1.1.1"
+    },
     "AOTLMC001": {
       "version": "v.1.0"
     },
@@ -2303,6 +2306,9 @@
     },
     "NEVERPUTT": {
       "version": "v.1.0"
+    },
+    "NFS300001": {
+      "version": "1.2"
     },
     "NFS3VITA1": {
       "version": "release-1.0"
