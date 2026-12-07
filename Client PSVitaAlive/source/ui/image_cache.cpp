@@ -12,6 +12,7 @@
 #include <png.h>
 #include <jpeglib.h>
 #include <algorithm>
+#include <iterator>
 #include <cstdio>
 #include <cstring>
 #include <setjmp.h>
@@ -289,7 +290,7 @@ bool ImageCache::init(const StartupMaintenanceProgressFn&startupProgress){
     ensureDirectory("ux0:data/psvitaalive/logs");
     mutex_=sceKernelCreateMutex("PSVitaAliveImageCache",0,0,nullptr);
     if(mutex_<0)return false;
-    stopping_=false;cancelRequested_=false;workerBusy_=false;
+    stopping_=false; lanes_={}; nextArchiveStartUs_=0;
     workerThread_=sceKernelCreateThread("PSVitaAliveImageWorker",&ImageCache::workerEntry,
                                         WORKER_PRIORITY,WORKER_STACK,0,0,nullptr);
     if(workerThread_<0){sceKernelDeleteMutex(mutex_);mutex_=-1;return false;}
@@ -300,6 +301,21 @@ bool ImageCache::init(const StartupMaintenanceProgressFn&startupProgress){
                                            WORKER_PRIORITY+0x10,WORKER_STACK,0,0,nullptr);
     if(diskWorkerThread_>=0 && sceKernelStartThread(diskWorkerThread_,sizeof(self),&self)<0){
         sceKernelDeleteThread(diskWorkerThread_);diskWorkerThread_=-1;
+    }
+    // Keep a single-worker fallback if the lower-priority cold lane cannot start.
+    if(diskWorkerThread_>=0){
+        normalizeMutex_=sceKernelCreateMutex("PSVAImageNormalize",0,0,nullptr);
+        if(normalizeMutex_>=0){
+            for(unsigned i=1;i<kColdLanes;++i){
+                auto& handle=auxiliaryWorkerThreads_[i-1];
+                handle=sceKernelCreateThread(i==1?"PSVAImageDownload2":"PSVAImageDownload3",
+                    &ImageCache::auxiliaryWorkerEntry,WORKER_PRIORITY+0x10,WORKER_STACK,0,0,nullptr);
+                WorkerArgs args{this,i};
+                if(handle>=0 && sceKernelStartThread(handle,sizeof(args),&args)<0){
+                    sceKernelDeleteThread(handle);handle=-1;
+                }
+            }
+        }
     }
     if(sceKernelStartThread(workerThread_,sizeof(self),&self)<0){
         sceKernelDeleteThread(workerThread_);workerThread_=-1;
@@ -313,14 +329,15 @@ bool ImageCache::init(const StartupMaintenanceProgressFn&startupProgress){
 void ImageCache::shutdown(){
     stopping_=true;
     if(mutex_>=0){
-        sceKernelLockMutex(mutex_,1,nullptr);cancelRequested_=true;sceKernelUnlockMutex(mutex_,1);
+        sceKernelLockMutex(mutex_,1,nullptr);for(auto& lane:lanes_)lane.cancelled=true;sceKernelUnlockMutex(mutex_,1);
     }
     if(workerThread_>=0){sceKernelWaitThreadEnd(workerThread_,nullptr,nullptr);sceKernelDeleteThread(workerThread_);workerThread_=-1;}
+    for(auto& handle:auxiliaryWorkerThreads_)if(handle>=0){sceKernelWaitThreadEnd(handle,nullptr,nullptr);sceKernelDeleteThread(handle);handle=-1;}
+    if(normalizeMutex_>=0){sceKernelDeleteMutex(normalizeMutex_);normalizeMutex_=-1;}
     if(diskWorkerThread_>=0){sceKernelWaitThreadEnd(diskWorkerThread_,nullptr,nullptr);sceKernelDeleteThread(diskWorkerThread_);diskWorkerThread_=-1;}
     if(mutex_>=0){sceKernelDeleteMutex(mutex_);mutex_=-1;}
     queue_.clear();diskProbePath_.clear();decodeWanted_.clear();decodedPath_.clear();decodedIcon_={};
-    pending_.clear();ready_.clear();failed_.clear();retryAfter_.clear();workerBusy_=false;
-    currentFile_.clear();currentPath_.clear();currentDownloaded_=0;currentTotal_=0;currentSpeed_=0;
+    pending_.clear();ready_.clear();failed_.clear();retryAfter_.clear();lanes_={};
     diagnostics::log("[ImageCache] shutdown");
 }
 bool ImageCache::contains(const std::vector<std::string>&v,const std::string&s)const{return std::find(v.begin(),v.end(),s)!=v.end();}
@@ -347,8 +364,6 @@ std::string ImageCache::pathFor(const std::string& url, const std::string& names
 void ImageCache::pruneSupersededVersions(const std::string&currentPath){
     const std::string stem=identityStemForPath(currentPath);if(stem.empty()||mutex_<0)return;
     const std::string dirPath=parentDirOf(currentPath);if(dirPath.empty())return;
-    std::string activePath;
-    sceKernelLockMutex(mutex_,1,nullptr);activePath=currentPath_;sceKernelUnlockMutex(mutex_,1);
 
     std::vector<std::string>removedPaths;uint64_t freed=0;
     SceUID dir=sceIoDopen(dirPath.c_str());if(dir<0)return;
@@ -359,8 +374,22 @@ void ImageCache::pruneSupersededVersions(const std::string&currentPath){
         const std::string name=ent.d_name;
         if(name==currentName||name.rfind(stem,0)!=0)continue;
         const std::string full=dirPath+"/"+name;
-        if(full==activePath)continue;
+        sceKernelLockMutex(mutex_,1,nullptr);
+        const bool reserved=full==diskProbePath_ || std::any_of(lanes_.begin(),lanes_.end(),
+            [&](const TransferLane& l){return l.path==full;});
+        // Keep disk I/O out of the shared scheduler mutex. Retain versions
+        // that are being browsed; only this identity can be claimed in workerMain.
+        if(reserved || contains(decodeWanted_,full) || decodedPath_==full){
+            sceKernelUnlockMutex(mutex_,1);continue;
+        }
+        pruningPath_=full;
+        sceKernelUnlockMutex(mutex_,1);
         if(sceIoRemove(full.c_str())>=0){removedPaths.push_back(full);if(ent.d_stat.st_size>0)freed+=(uint64_t)ent.d_stat.st_size;}
+        sceKernelLockMutex(mutex_,1,nullptr);
+        if(!removedPaths.empty() && removedPaths.back()==full)
+            ready_.erase(std::remove(ready_.begin(),ready_.end(),full),ready_.end());
+        pruningPath_.clear();
+        sceKernelUnlockMutex(mutex_,1);
     }
     sceIoDclose(dir);
     if(removedPaths.empty())return;
@@ -398,22 +427,17 @@ void ImageCache::cancelQueuedExcept(const std::unordered_set<std::string>& keep)
     // Scroll animations briefly report an empty/old viewport. Previously that
     // immediately cancelled the active transfer, sometimes multiple times in
     // one second, preventing small icon downloads from ever finishing.
-    bool cancelActive = false;
-    if (currentPath_.empty() || keep.find(currentPath_) != keep.end()) {
-        activeOffscreenSinceUs_ = 0;
-    } else if (activeOffscreenSinceUs_ == 0) {
-        activeOffscreenSinceUs_ = now;
-    } else if (!cancelRequested_ && now >= activeOffscreenSinceUs_ &&
-               now - activeOffscreenSinceUs_ >= 1500000ULL) {
-        cancelRequested_ = true;
-        cancelActive = true;
+    for(auto& lane:lanes_){
+        if(lane.path.empty() || keep.count(lane.path)) lane.offscreenSinceUs=0;
+        else if(!lane.offscreenSinceUs) lane.offscreenSinceUs=now;
+        else if(now>=lane.offscreenSinceUs && now-lane.offscreenSinceUs>=1500000ULL)
+            lane.cancelled=true;
     }
     sceKernelUnlockMutex(mutex_, 1);
     (void)removed;
-    (void)cancelActive; // Normal viewport pruning is not an error-report event.
 }
 
-std::string ImageCache::request(const std::string&url,const std::string&ns){
+std::string ImageCache::request(const std::string&url,const std::string&ns,bool highPriority){
     if(url.empty()||mutex_<0)return{};
     const TaggedImageUrl tagged=splitCacheTag(url);
     const std::string full=normalizeUrl(tagged.url);
@@ -431,13 +455,19 @@ std::string ImageCache::request(const std::string&url,const std::string&ns){
                 queue_.erase(queue_.begin()+i);++supersededQueued;
             }else ++i;
         }
-        if(!currentPath_.empty()&&currentPath_!=path&&pathMatchesIdentity(currentPath_,identityStem)){
-            cancelRequested_=true;cancelledSupersededActive=true;
+        for(auto& lane:lanes_){
+            if(!lane.path.empty()&&lane.path!=path&&pathMatchesIdentity(lane.path,identityStem)){
+                lane.cancelled=true;cancelledSupersededActive=true;
+            }
         }
     }
 
     if(contains(ready_,path)){sceKernelUnlockMutex(mutex_,1);return path;}
-    if(contains(pending_,path)){sceKernelUnlockMutex(mutex_,1);return path;}
+    if(contains(pending_,path) || std::any_of(lanes_.begin(),lanes_.end(),
+        [&](const TransferLane& lane){return lane.path==path;})){
+        if(highPriority)for(auto& job:queue_)if(job.path==path)job.highPriority=true;
+        sceKernelUnlockMutex(mutex_,1);return path;
+    }
     if(networkPaused_ && !(queueMode_ && allowCachedIcons_ && ns=="app")){sceKernelUnlockMutex(mutex_,1);return path;}
     if(contains(failed_,path)){
         auto it=retryAfter_.find(path);
@@ -448,12 +478,17 @@ std::string ImageCache::request(const std::string&url,const std::string&ns){
     // Only queue work here: stat, PNG validation, and version cleanup belong
     // to the worker even for a warm disk cache.
     if(!bulkPreload_&&queue_.size()>=MAX_INTERACTIVE_QUEUE){
-        sceKernelUnlockMutex(mutex_,1);return path;
+        const auto lowest=std::find_if(queue_.rbegin(),queue_.rend(),[&](const Job& job){
+            return !job.highPriority && job.path!=diskProbePath_;
+        });
+        if(!highPriority || lowest==queue_.rend()){sceKernelUnlockMutex(mutex_,1);return path;}
+        pending_.erase(std::remove(pending_.begin(),pending_.end(),lowest->path),pending_.end());
+        decodeWanted_.erase(std::remove(decodeWanted_.begin(),decodeWanted_.end(),lowest->path),decodeWanted_.end());
+        queue_.erase(std::prev(lowest.base()));
     }
-    // Visible callers already traverse top-to-bottom. Preserve that order;
-    // never displace an earlier pending image with a later row.
     pending_.push_back(path);
     queue_.push_back({full,path,0});
+    queue_.back().highPriority=highPriority;
     (void)supersededQueued;
     (void)cancelledSupersededActive;
     sceKernelUnlockMutex(mutex_,1);
@@ -501,7 +536,7 @@ bool ImageCache::probeVisibleDiskCache(){
     sceKernelLockMutex(mutex_,1,nullptr);
     if(!stopping_ && (!networkPaused_ || allowCachedIcons_)){
         const auto next=std::find_if(queue_.begin(),queue_.end(),[&](const Job& job){
-            return !job.diskChecked && !job.diskProbeTried && queuePathAllowed(job.path)
+            return job.path!=pruningPath_ && !job.diskChecked && !job.diskProbeTried && queuePathAllowed(job.path)
                 && contains(decodeWanted_,job.path);
         });
         if(next!=queue_.end())path=diskProbePath_=next->path;
@@ -587,7 +622,8 @@ bool ImageCache::isFailed(const std::string&p)const{if(mutex_<0||p.empty())retur
 bool ImageCache::isPending(const std::string& localPath) const {
     if (mutex_ < 0 || localPath.empty()) return false;
     sceKernelLockMutex(mutex_, 1, nullptr);
-    const bool pending = contains(pending_, localPath) || currentPath_ == localPath;
+    const bool pending = contains(pending_, localPath) || std::any_of(lanes_.begin(),lanes_.end(),
+        [&](const TransferLane& lane){return lane.path==localPath;});
     sceKernelUnlockMutex(mutex_, 1);
     return pending;
 }
@@ -597,20 +633,34 @@ ImageCache::ProgressSnapshot ImageCache::progress()const{
     ProgressSnapshot s;
     if(mutex_<0)return s;
     sceKernelLockMutex(mutex_,1,nullptr);
-    s.active=!currentPath_.empty();
-    s.downloaded=currentDownloaded_;
-    s.total=currentTotal_;
-    s.speed=currentSpeed_;
     s.completedBytes=completedBytes_;
     s.knownTotalBytes=completedTotalBytes_;
-    if(s.active&&s.total>0)s.knownTotalBytes+=s.total;
-    s.fileName=currentFile_;
-    s.localPath=currentPath_;
+    for(const auto& lane:lanes_){
+        if(lane.path.empty())continue;
+        if(!s.active){
+            s.active=true;s.fileName=lane.file;s.localPath=lane.path;
+            s.downloaded=lane.downloaded;s.total=lane.total;s.speed=lane.speed;
+        }
+        if(lane.total>0)s.knownTotalBytes+=lane.total;
+    }
     sceKernelUnlockMutex(mutex_,1);
     return s;
 }
-void ImageCache::resetProgress(){if(mutex_<0)return;sceKernelLockMutex(mutex_,1,nullptr);completedBytes_=0;completedTotalBytes_=0;currentDownloaded_=0;currentTotal_=0;currentSpeed_=0;currentFile_.clear();currentPath_.clear();sceKernelUnlockMutex(mutex_,1);}
-void ImageCache::cancelAll(){if(mutex_<0)return;sceKernelLockMutex(mutex_,1,nullptr);const bool active=workerBusy_;const size_t queued=queue_.size();for(const Job&j:queue_)pending_.erase(std::remove(pending_.begin(),pending_.end(),j.path),pending_.end());queue_.clear();decodeWanted_.clear();decodedPath_.clear();decodedIcon_={};cancelRequested_=active;sceKernelUnlockMutex(mutex_,1);(void)queued; /* Routine image cancellation during navigation is intentionally silent. */}
+void ImageCache::resetProgress(){
+    if(mutex_<0)return;
+    sceKernelLockMutex(mutex_,1,nullptr);
+    completedBytes_=0;completedTotalBytes_=0;
+    for(auto& lane:lanes_){lane.downloaded=0;lane.total=0;lane.speed=0;}
+    sceKernelUnlockMutex(mutex_,1);
+}
+void ImageCache::cancelAll(){
+    if(mutex_<0)return;
+    sceKernelLockMutex(mutex_,1,nullptr);
+    for(const Job& j:queue_)pending_.erase(std::remove(pending_.begin(),pending_.end(),j.path),pending_.end());
+    queue_.clear();decodeWanted_.clear();decodedPath_.clear();decodedIcon_={};
+    for(auto& lane:lanes_)if(!lane.path.empty())lane.cancelled=true;
+    sceKernelUnlockMutex(mutex_,1);
+}
 void ImageCache::cancelQueuedRequests(){if(mutex_<0)return;sceKernelLockMutex(mutex_,1,nullptr);std::vector<std::string>cancelled;cancelled.reserve(queue_.size());for(const Job&j:queue_)cancelled.push_back(j.path);const size_t count=queue_.size();queue_.clear();for(const auto&p:cancelled)pending_.erase(std::remove(pending_.begin(),pending_.end(),p),pending_.end());sceKernelUnlockMutex(mutex_,1);(void)count;}
 void ImageCache::markReady(const std::string&p,DecodedIcon* pixels){
     sceKernelLockMutex(mutex_,1,nullptr);
@@ -629,10 +679,17 @@ void ImageCache::markReady(const std::string&p,DecodedIcon* pixels){
     sceKernelUnlockMutex(mutex_,1);
 }
 void ImageCache::markFailed(const std::string&p,uint64_t cooldownUs){sceKernelLockMutex(mutex_,1,nullptr);pending_.erase(std::remove(pending_.begin(),pending_.end(),p),pending_.end());decodeWanted_.erase(std::remove(decodeWanted_.begin(),decodeWanted_.end(),p),decodeWanted_.end());if(!contains(failed_,p))failed_.push_back(p);retryAfter_[p]=sceKernelGetSystemTimeWide()+(cooldownUs?cooldownUs:RETRY_COOLDOWN_US);sceKernelUnlockMutex(mutex_,1);}
-int ImageCache::workerEntry(SceSize a,void*arg){(void)a;ImageCache*self=nullptr;if(arg)std::memcpy(&self,arg,sizeof(self));return self?self->workerMain():-1;}
+int ImageCache::workerEntry(SceSize a,void*arg){(void)a;ImageCache*self=nullptr;if(arg)std::memcpy(&self,arg,sizeof(self));return self?self->workerMain(0):-1;}
+int ImageCache::auxiliaryWorkerEntry(SceSize size,void* arg){
+    WorkerArgs args{};
+    if(!arg||size!=sizeof(args))return -1;
+    std::memcpy(&args,arg,sizeof(args));
+    return args.self && args.index>0 && args.index<kColdLanes?args.self->workerMain(args.index):-1;
+}
 void ImageCache::setNetworkPaused(bool paused){
     if(mutex_>=0)sceKernelLockMutex(mutex_,1,nullptr);
     const bool changed=(networkPaused_!=paused);
+    if(paused)for(auto& lane:lanes_)if(!lane.path.empty())lane.cancelled=true;
     networkPaused_=paused; queueMode_=false; allowCachedIcons_=false; allowQueueScreenshots_=false;
     if(mutex_>=0)sceKernelUnlockMutex(mutex_,1);
     if(changed)diagnostics::log(paused?"[ImageCache] network paused (install/download active)":"[ImageCache] network resumed");
@@ -666,128 +723,235 @@ void ImageCache::setQueueImagePolicy(bool pauseNetwork,bool allowCachedIcons,boo
             } else ++it;
         }
     }
-    if(workerBusy_ && (pauseStarted || (tighten && !queuePathAllowed(currentPath_))))
-        cancelRequested_=true;
+    for(size_t i=0;i<lanes_.size();++i){
+        auto& lane=lanes_[i];
+        if(!lane.path.empty() && (i!=0 || pauseStarted || (tighten && !queuePathAllowed(lane.path))))
+            lane.cancelled=true;
+    }
     sceKernelUnlockMutex(mutex_,1);
     if(changed)diagnostics::log(allowScreenshots?"[ImageCache] queue media: visible icons and screenshots":
         (pauseNetwork?"[ImageCache] queue icons: local cache only":"[ImageCache] queue icons: network enabled"));
 }
-int ImageCache::workerMain(){HttpClient http;if(http.init()!=HttpResult::Ok){diagnostics::log("[ImageCache] HTTP initialization failed");return-1;}
-    uint64_t nextArchiveSafeTime=0;
+int ImageCache::workerMain(unsigned index) {
+    HttpClient http;
+    if(http.init()!=HttpResult::Ok){
+        diagnostics::log("[ImageCache] HTTP initialization failed");
+        return -1;
+    }
+    auto& lane=lanes_[index];
+    const auto lock=[this](){sceKernelLockMutex(mutex_,1,nullptr);};
+    const auto unlock=[this](){sceKernelUnlockMutex(mutex_,1);};
+    const auto removePending=[&](const std::string& path){
+        pending_.erase(std::remove(pending_.begin(),pending_.end(),path),pending_.end());
+    };
     while(!stopping_){
-    const uint64_t now=sceKernelGetSystemTimeWide();
-    if(now<nextArchiveSafeTime)sceKernelDelayThread(static_cast<unsigned>(nextArchiveSafeTime-now));
-    if(stopping_)break;
-    if(diskWorkerThread_<0 && serviceDecodedIcon())continue;
-    bool paused=false,cacheOnly=false;
-    if(mutex_>=0){sceKernelLockMutex(mutex_,1,nullptr);paused=networkPaused_;cacheOnly=queueMode_&&allowCachedIcons_;sceKernelUnlockMutex(mutex_,1);}
-    if(paused&&!cacheOnly){sceKernelDelayThread(100*1000);continue;}
-    // Offline: process unexamined cache files before waiting for connectivity.
-    // A cache miss is parked, not retried against disk on every worker tick.
-    sceKernelLockMutex(mutex_,1,nullptr);
-    const bool queued=!queue_.empty();
-    sceKernelUnlockMutex(mutex_,1);
-    if(!queued){sceKernelDelayThread(50*1000);continue;}
-    const bool connected=!paused && imageNetworkConnected();
-    Job job;
-    bool have=false;
-    sceKernelLockMutex(mutex_,1,nullptr);
-    if((!networkPaused_ || (queueMode_ && allowCachedIcons_)) && !queue_.empty()){
-        auto next=std::find_if(queue_.begin(),queue_.end(),[&](const Job& candidate){
-            if(!queuePathAllowed(candidate.path) || candidate.path==diskProbePath_)return false;
-            if(diskWorkerThread_>=0 && !candidate.diskChecked && !candidate.diskProbeTried &&
-               (!networkPaused_ || allowCachedIcons_) && contains(decodeWanted_,candidate.path))return false;
-            if(!networkPaused_ && connected)return true;
-            return !candidate.diskChecked;
-        });
-        if(next!=queue_.end()){
-            job=*next;queue_.erase(next);have=true;workerBusy_=true;
-            const size_t slash=job.url.find_last_of('/');
-            currentFile_=(slash==std::string::npos?job.url:job.url.substr(slash+1));
-            currentPath_=job.path;activeOffscreenSinceUs_=0;
-            currentDownloaded_=0;currentTotal_=0;currentSpeed_=0;
+        if(index==0 && diskWorkerThread_<0 && serviceDecodedIcon())continue;
+        lock();
+        const bool paused=networkPaused_, cacheOnly=queueMode_&&allowCachedIcons_;
+        const bool queued=!queue_.empty();
+        unlock();
+        if(!queued || (paused&&!cacheOnly)){sceKernelDelayThread(50000);continue;}
+        const bool connected=!paused && imageNetworkConnected();
+        Job job;
+        bool selected=false;
+        lock();
+        unsigned active=0, activeArchive=0;
+        bool activeVisible=true;
+        for(const auto& other:lanes_)if(!other.path.empty()){
+            ++active;
+            if(other.archive)++activeArchive;
+            activeVisible=activeVisible && !other.cancelled &&
+                contains(decodeWanted_,other.path);
         }
-    }
-    sceKernelUnlockMutex(mutex_,1);
-    if(!have){sceKernelDelayThread(connected?50*1000:250*1000);continue;}
+        // Only visible browsing work can run in parallel. After the UI moves
+        // to a protected phase, wait for cancelled secondary lanes to exit.
+        const bool allowParallel=!queueMode_&&!networkPaused_&&!bulkPreload_&&activeVisible;
+        if((index==0 || (active>0&&allowParallel)) &&
+           (!networkPaused_ || (queueMode_ && allowCachedIcons_))){
+            const auto eligible=[&](const Job& candidate){
+                if(!queuePathAllowed(candidate.path) || candidate.path==diskProbePath_ ||
+                   candidate.path==pruningPath_)return false;
+                for(const auto& other:lanes_)if(!other.path.empty()){
+                    if(candidate.path==other.path)return false;
+                    const auto stem=identityStemForPath(other.path);
+                    if(!stem.empty() && pathMatchesIdentity(candidate.path,stem))return false;
+                }
+                const bool visible=contains(decodeWanted_,candidate.path);
+                if(active && (!allowParallel || !visible))return false;
+                // Third slot may use other providers, but Archive has a lower
+                // host-family cap plus shared request spacing.
+                if(activeArchive>=2 && candidate.url.find("archive.org")!=std::string::npos)return false;
+                if(diskWorkerThread_>=0 && !candidate.diskChecked && !candidate.diskProbeTried &&
+                   (!networkPaused_ || allowCachedIcons_) && visible)return false;
+                // The auxiliary lane does not handle bulk preload, history,
+                // offline parking, or local-cache-only installer reads.
+                if(index!=0 && (!connected || candidate.url.empty() || !visible))return false;
+                return (!networkPaused_ && connected) || !candidate.diskChecked;
+            };
+            auto next=std::find_if(queue_.begin(),queue_.end(),
+                [&](const Job& candidate){return candidate.highPriority&&eligible(candidate);});
+            if(next==queue_.end())next=std::find_if(queue_.begin(),queue_.end(),eligible);
+            if(next!=queue_.end()){
+                job=*next;queue_.erase(next);selected=true;
+                const size_t slash=job.url.find_last_of('/');
+                lane={};lane.path=job.path;
+                lane.archive=job.url.find("archive.org")!=std::string::npos;
+                lane.file=slash==std::string::npos?job.url:job.url.substr(slash+1);
+            }
+        }
+        unlock();
+        if(!selected){sceKernelDelayThread(connected?25000:100000);continue;}
 
-    if(!job.diskChecked){
-        SceIoStat st{};
-        const bool exists=sceIoGetstat(job.path.c_str(),&st)>=0&&st.st_size>0;
-        const unsigned maxDim=job.path.find("/app_")!=std::string::npos?APP_IMAGE_MAX_DIM:SCREENSHOT_IMAGE_MAX_DIM;
-        const bool hit=exists&&cachedNormalizedPngLooksValid(job.path,maxDim);
-        if(exists&&!hit&&!job.url.empty())sceIoRemove(job.path.c_str());
-        job.diskChecked=true;
-        if(hit){
-            markReady(job.path);
-            // Serve a waiting cache hit before scanning obsolete versions.
-            if(diskWorkerThread_<0)serviceDecodedIcon();
-            sceKernelLockMutex(mutex_,1,nullptr);
-            const bool supersededOrCancelled=cancelRequested_||stopping_;
-            sceKernelUnlockMutex(mutex_,1);
-            if(!supersededOrCancelled && !paused && !job.url.empty())pruneSupersededVersions(job.path);
-            sceKernelLockMutex(mutex_,1,nullptr);
-            currentFile_.clear();currentPath_.clear();workerBusy_=false;cancelRequested_=false;
-            sceKernelUnlockMutex(mutex_,1);
-            continue;
+        if(!job.diskChecked){
+            SceIoStat st{};
+            const bool exists=sceIoGetstat(job.path.c_str(),&st)>=0&&st.st_size>0;
+            const unsigned maxDim=job.path.find("/app_")!=std::string::npos?APP_IMAGE_MAX_DIM:SCREENSHOT_IMAGE_MAX_DIM;
+            const bool hit=exists&&cachedNormalizedPngLooksValid(job.path,maxDim);
+            if(exists&&!hit&&!job.url.empty())sceIoRemove(job.path.c_str());
+            job.diskChecked=true;
+            if(hit){
+                markReady(job.path);
+                if(diskWorkerThread_<0)serviceDecodedIcon();
+                lock();const bool prune=index==0&&!lane.cancelled&&!stopping_&&!paused&&!job.url.empty();unlock();
+                if(prune)pruneSupersededVersions(job.path);
+                lock();lane={};unlock();continue;
+            }
         }
-    }
-    if(job.url.empty()) {
-        // History cache miss: never synthesize a URL, delete files, or retry HTTP.
-        markFailed(job.path,60000000ULL);
-        sceKernelLockMutex(mutex_,1,nullptr);
-        currentFile_.clear();currentPath_.clear();workerBusy_=false;cancelRequested_=false;
-        sceKernelUnlockMutex(mutex_,1);
-        continue;
-    }
-    // Recheck pause/cancellation after disk I/O, before opening a connection.
-    sceKernelLockMutex(mutex_,1,nullptr);
-    if(cancelRequested_||stopping_||networkPaused_||!connected||
-       !queuePathAllowed(job.path)){
-        if(cancelRequested_||stopping_||!queuePathAllowed(job.path)){
-            pending_.erase(std::remove(pending_.begin(),pending_.end(),job.path),pending_.end());
-        }else if(bulkPreload_||queue_.size()<MAX_INTERACTIVE_QUEUE){
-            queue_.push_back(job);
-        }else{
-            pending_.erase(std::remove(pending_.begin(),pending_.end(),job.path),pending_.end());
+        if(job.url.empty()){
+            // Do not turn an offline history probe into a request.
+            markFailed(job.path,60000000ULL);
+            lock();lane={};unlock();continue;
         }
-        currentFile_.clear();currentPath_.clear();workerBusy_=false;cancelRequested_=false;
-        sceKernelUnlockMutex(mutex_,1);
-        continue;
-    }
-    sceKernelUnlockMutex(mutex_,1);
-    uint64_t latestDownloaded=0,latestTotal=0,latestSpeed=0,lastProgressPublishUs=0;HttpProgressFn onProgress=[this,&latestDownloaded,&latestTotal,&latestSpeed,&lastProgressPublishUs](const HttpProgress&p){latestDownloaded=p.downloaded;latestTotal=p.total;latestSpeed=p.bytesPerSecond;const uint64_t now=sceKernelGetSystemTimeWide();const bool finalKnown=p.total>0&&p.downloaded>=p.total;if(!finalKnown&&lastProgressPublishUs!=0&&now-lastProgressPublishUs<IMAGE_PROGRESS_PUBLISH_INTERVAL_US)return;lastProgressPublishUs=now;if(mutex_<0)return;sceKernelLockMutex(mutex_,1,nullptr);currentDownloaded_=latestDownloaded;currentTotal_=latestTotal;currentSpeed_=latestSpeed;sceKernelUnlockMutex(mutex_,1);};HttpCancelFn shouldCancel=[this](){if(mutex_<0)return true;sceKernelLockMutex(mutex_,1,nullptr);const bool c=cancelRequested_||stopping_;sceKernelUnlockMutex(mutex_,1);return c;};/* A: only real catalog URL (icon0/shots). B: IMAGE_HTTP_ATTEMPTS retries to fill cache. */const bool archiveImage=job.url.find("archive.org")!=std::string::npos;
-    const int attempts=archiveImage?ARCHIVE_IMAGE_HTTP_ATTEMPTS:IMAGE_HTTP_ATTEMPTS;
-    // Create the parent bucket here, off the render thread, before curl opens
-    // the destination. Keep the same on-disk v3 layout and failure handling.
-    const std::string parent=parentDirOf(job.path);
-    const bool directoryReady=parent.empty()||ensureDirectory(parent);
-    if(!directoryReady)diagnostics::log(std::string("[ImageCache] cannot create image bucket path=")+parent);
-    HttpResult r=directoryReady?http.downloadToFile(job.url,job.path,0,onProgress,shouldCancel,attempts):HttpResult::IoError;
-    nextArchiveSafeTime=directoryReady&&archiveImage?sceKernelGetSystemTimeWide()+150000ULL:0;const uint64_t doneBytes=latestDownloaded,doneTotal=latestTotal;sceKernelLockMutex(mutex_,1,nullptr);const bool cancelled=cancelRequested_||r==HttpResult::Cancelled||stopping_;sceKernelUnlockMutex(mutex_,1);if(cancelled){sceIoRemove(job.path.c_str());sceKernelLockMutex(mutex_,1,nullptr);pending_.erase(std::remove(pending_.begin(),pending_.end(),job.path),pending_.end());currentFile_.clear();currentPath_.clear();currentDownloaded_=0;currentTotal_=0;currentSpeed_=0;cancelRequested_=false;workerBusy_=false;sceKernelUnlockMutex(mutex_,1);/* routine off-screen image cancellation */continue;}uint64_t sourceBytes=0;if(r==HttpResult::Ok){SceIoStat st={};if(sceIoGetstat(job.path.c_str(),&st)>=0&&st.st_size>0)sourceBytes=static_cast<uint64_t>(st.st_size);}bool valid=sourceBytes>0;DecodedIcon normalized;const uint64_t normalizeBegin=sceKernelGetSystemTimeWide();if(valid)valid=normalizeImageForVita(job.path,job.path.find("/app_")!=std::string::npos?APP_IMAGE_MAX_DIM:SCREENSHOT_IMAGE_MAX_DIM,sourceBytes,normalized);const uint64_t normalizeMs=(sceKernelGetSystemTimeWide()-normalizeBegin)/1000ULL;sceKernelLockMutex(mutex_,1,nullptr);const bool cancelledAfterNormalize=cancelRequested_||stopping_;if(!cancelledAfterNormalize&&r==HttpResult::Ok&&valid){completedBytes_+=doneBytes;if(doneTotal>0)completedTotalBytes_+=doneTotal;}currentFile_.clear();currentPath_.clear();currentDownloaded_=0;currentTotal_=0;currentSpeed_=0;cancelRequested_=false;sceKernelUnlockMutex(mutex_,1);if(cancelledAfterNormalize){if(valid){markReady(job.path);}else{sceIoRemove(job.path.c_str());}sceKernelLockMutex(mutex_,1,nullptr);pending_.erase(std::remove(pending_.begin(),pending_.end(),job.path),pending_.end());cancelRequested_=false;workerBusy_=false;sceKernelUnlockMutex(mutex_,1);/* Keep a fully normalized image on disk; a future visit needs no download. */continue;}if(valid){
-            markReady(job.path,&normalized);
-            // If the handoff was temporarily occupied, release the unused
-            // pixels before any fallback cache decode or maintenance.
-            normalized={};
+
+        uint64_t latestDownloaded=0,latestTotal=0,lastProgressPublishUs=0;
+        const HttpProgressFn onProgress=[&](const HttpProgress& progress){
+            latestDownloaded=progress.downloaded;latestTotal=progress.total;
+            const auto timestamp=sceKernelGetSystemTimeWide();
+            const bool finalKnown=progress.total>0&&progress.downloaded>=progress.total;
+            if(!finalKnown&&lastProgressPublishUs&&timestamp-lastProgressPublishUs<IMAGE_PROGRESS_PUBLISH_INTERVAL_US)return;
+            lastProgressPublishUs=timestamp;
+            lock();lane.downloaded=progress.downloaded;lane.total=progress.total;lane.speed=progress.bytesPerSecond;unlock();
+        };
+        const HttpCancelFn shouldCancel=[&](){
+            lock();
+            const bool cancel=lane.cancelled||stopping_||networkPaused_||
+                !queuePathAllowed(job.path)||(index!=0&&(queueMode_||bulkPreload_));
+            unlock();
+            return cancel;
+        };
+        const bool archiveImage=lane.archive;
+        const int attempts=archiveImage?ARCHIVE_IMAGE_HTTP_ATTEMPTS:IMAGE_HTTP_ATTEMPTS;
+        const std::string parent=parentDirOf(job.path);
+        const bool directoryReady=parent.empty()||ensureDirectory(parent);
+        if(!directoryReady)diagnostics::log(std::string("[ImageCache] cannot create image bucket path=")+parent);
+
+        // Per-provider start spacing is shared by both lanes. Reserve under the
+        // scheduler lock, and keep every wait off the render thread.
+        bool admitted=false;
+        while(!admitted){
+            lock();
+            const auto start=sceKernelGetSystemTimeWide();
+            if(lane.cancelled||stopping_||networkPaused_||!connected||!queuePathAllowed(job.path)||
+               (index!=0&&(queueMode_||bulkPreload_))){
+                if(lane.cancelled||stopping_||!queuePathAllowed(job.path)||
+                   (!bulkPreload_&&queue_.size()>=MAX_INTERACTIVE_QUEUE))removePending(job.path);
+                else queue_.push_back(job);
+                lane={};
+                unlock();break;
+            }
+            if(!archiveImage || start>=nextArchiveStartUs_){
+                if(archiveImage)nextArchiveStartUs_=start+150000ULL;
+                admitted=true;
+                unlock();
+            }else{
+                const auto delay=nextArchiveStartUs_-start;unlock();
+                sceKernelDelayThread(static_cast<unsigned>(std::min<uint64_t>(delay,25000)));
+            }
+        }
+        if(!admitted)continue;
+
+        const auto httpStart=sceKernelGetSystemTimeWide();
+        HttpResult r=directoryReady?http.downloadToFile(job.url,job.path,0,onProgress,shouldCancel,attempts):HttpResult::IoError;
+        lock();
+        if(directoryReady&&archiveImage)
+            nextArchiveStartUs_=std::max<uint64_t>(nextArchiveStartUs_,sceKernelGetSystemTimeWide()+150000ULL);
+        const bool cancelled=lane.cancelled||r==HttpResult::Cancelled||stopping_;
+        unlock();
+        if(cancelled){
+            sceIoRemove(job.path.c_str());
+            lock();removePending(job.path);lane={};unlock();continue;
+        }
+
+        if(directoryReady){
+            const auto httpMs=(sceKernelGetSystemTimeWide()-httpStart)/1000ULL;
+            diagnostics::log("[ImagePerf] http_lane="+std::to_string(index+1)+
+                " http_ms="+std::to_string(httpMs)+" status="+std::to_string(http.lastStatusCode())+
+                " path="+job.path);
+        }
+
+        // Restrict working memory to a single large PNG/JPEG transformation;
+        // libcurl can still receive the other visible image while we decode.
+        if(normalizeMutex_>=0)sceKernelLockMutex(normalizeMutex_,1,nullptr);
+        // Do not start another expensive conversion if the game/IME took
+        // priority while this lane was waiting for the normalizer.
+        if(shouldCancel()){
+            if(normalizeMutex_>=0)sceKernelUnlockMutex(normalizeMutex_,1);
+            sceIoRemove(job.path.c_str());
+            lock();removePending(job.path);lane={};unlock();continue;
+        }
+        uint64_t sourceBytes=0;
+        if(r==HttpResult::Ok){
+            SceIoStat st{};
+            if(sceIoGetstat(job.path.c_str(),&st)>=0&&st.st_size>0)sourceBytes=static_cast<uint64_t>(st.st_size);
+        }
+        const auto normalizeBegin=sceKernelGetSystemTimeWide();
+        DecodedIcon normalized;
+        const bool valid=sourceBytes>0 && normalizeImageForVita(job.path,
+            job.path.find("/app_")!=std::string::npos?APP_IMAGE_MAX_DIM:SCREENSHOT_IMAGE_MAX_DIM,sourceBytes,normalized);
+        const auto normalizeMs=(sceKernelGetSystemTimeWide()-normalizeBegin)/1000ULL;
+        lock();
+        const bool cancelledAfterNormalize=lane.cancelled||stopping_;
+        if(!cancelledAfterNormalize&&valid){
+            completedBytes_+=latestDownloaded;
+            if(latestTotal)completedTotalBytes_+=latestTotal;
+        }
+        lane.downloaded=0;lane.total=0;lane.speed=0;
+        unlock();
+        if(valid)markReady(job.path,cancelledAfterNormalize?nullptr:&normalized);
+        normalized={};
+        if(normalizeMutex_>=0)sceKernelUnlockMutex(normalizeMutex_,1);
+
+        if(cancelledAfterNormalize){
+            if(!valid)sceIoRemove(job.path.c_str());
+            lock();removePending(job.path);lane={};unlock();continue;
+        }
+        if(valid){
             if(normalizeMs>=100)diagnostics::log("[ImagePerf] normalize_ms="+std::to_string(normalizeMs)+" path="+job.path);
-            if(diskWorkerThread_<0)serviceDecodedIcon();
-            pruneSupersededVersions(job.path);
-        }else{sceIoRemove(job.path.c_str());char m[1000];sceClibSnprintf(m,sizeof(m),"[ImageCache] failed url=%s path=%s attempt=%d http=%d error=%s",job.url.c_str(),job.path.c_str(),job.attempt+1,http.lastStatusCode(),http.lastError().c_str());diagnostics::log(m);if(r!=HttpResult::Ok&&!http.lastSourceUnavailable()&&job.attempt+1<MAX_RETRIES&&!stopping_){sceKernelDelayThread((job.attempt+1)*250*1000);job.attempt++;sceKernelLockMutex(mutex_,1,nullptr);queue_.push_back(job);sceKernelUnlockMutex(mutex_,1);}else {
-            // When an Archive edge serves HTTP 5xx, back off this single URL
-            // so other visible icons have a chance to download first.
+            if(index==0){
+                if(diskWorkerThread_<0)serviceDecodedIcon();
+                pruneSupersededVersions(job.path);
+            }
+        }else{
+            sceIoRemove(job.path.c_str());
+            char m[1000];sceClibSnprintf(m,sizeof(m),"[ImageCache] failed url=%s path=%s attempt=%d http=%d error=%s",
+                job.url.c_str(),job.path.c_str(),job.attempt+1,http.lastStatusCode(),http.lastError().c_str());
+            diagnostics::log(m);
+            if(r!=HttpResult::Ok&&!http.lastSourceUnavailable()&&job.attempt+1<MAX_RETRIES&&!stopping_){
+                sceKernelDelayThread((job.attempt+1)*250*1000);
+                job.attempt++;lock();
+                if(!lane.cancelled && !stopping_)queue_.push_back(job);
+                else removePending(job.path);
+                lane={};unlock();continue;
+            }
             const long status=http.lastStatusCode();
-            // A currently unreachable host should not requeue the same icon
-            // repeatedly while blocking images hosted on GitHub/GitLab.
             const uint64_t retryDelay=r==HttpResult::Ok?60000000ULL:(archiveImage &&
-                (http.lastSourceUnavailable() || (status>=500 && status<=599)))
-                ? 45000000ULL : RETRY_COOLDOWN_US;
+                (http.lastSourceUnavailable() || (status>=500 && status<=599)))?45000000ULL:RETRY_COOLDOWN_US;
             markFailed(job.path,retryDelay);
-        }}
-        // Includes any post-download image normalization/pruning/retries;
-        // only now can the IME safely consider the image worker quiescent.
-        sceKernelLockMutex(mutex_,1,nullptr);
-        workerBusy_=false;
-        cancelRequested_=false;
-        sceKernelUnlockMutex(mutex_,1);
-    }http.shutdown();return 0;}
+        }
+        lock();lane={};unlock();
+    }
+    http.shutdown();
+    return 0;
+}
+
 } // namespace psvitaalive::ui

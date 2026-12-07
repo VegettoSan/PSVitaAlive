@@ -100,15 +100,16 @@ image = (root / "source/ui/image_cache.cpp").read_text(encoding="utf-8")
 request = image.split("std::string ImageCache::request(",1)[1].split("void ImageCache::preload(",1)[0]
 for forbidden in ("sceIoGetstat", "cachedNormalizedPngLooksValid", "pruneSupersededVersions", "sceIoRemove"):
     assert forbidden not in request, forbidden
-worker = image.split("int ImageCache::workerMain()",1)[1]
-assert "return !candidate.diskChecked;" in worker
+worker = image.split("int ImageCache::workerMain(unsigned index)",1)[1]
+assert "|| !candidate.diskChecked;" in worker
 assert "cachedNormalizedPngLooksValid(job.path,maxDim)" in worker
 assert "job.diskChecked=true;" in worker
 assert worker.index("cachedNormalizedPngLooksValid(job.path,maxDim)") < worker.index("http.downloadToFile")
-assert "if(cancelledAfterNormalize){if(valid){markReady(job.path);}else{sceIoRemove(job.path.c_str());}" in worker
+assert "if(valid)markReady(job.path,cancelledAfterNormalize?nullptr:&normalized);" in worker
+assert "if(!valid)sceIoRemove(job.path.c_str());" in worker
 assert image.count("PNG_IMAGE_FLAG_FAST") == 2
 load = body("bool FullCatalogScreen::prepareImageTexture(", "int FullCatalogScreen::detailScreenshotContentOffset(")
-assert load.index("textures_.find(path)") < load.index("imageCache_->request(url,ns)")
+assert load.index("textures_.find(path)") < load.index("imageCache_->request(url,ns")
 # One shared worker RGBA upload path must allocate successfully before evicting.
 assert load.index("takeDecodedIcon") < load.index("vita2d_create_empty_texture") < load.index("evictTextureIfNeeded(ns)")
 assert load.index("if(!texture)") < load.index("evictTextureIfNeeded(ns)")

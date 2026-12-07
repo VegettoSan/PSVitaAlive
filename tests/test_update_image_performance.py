@@ -52,8 +52,8 @@ publish = section(image, "void ImageCache::markReady(", "void ImageCache::markFa
 assert "decodedPath_.empty()" in publish and "contains(decodeWanted_,p)" in publish
 assert "decodedIcon_=std::move(*pixels)" in publish
 assert publish.index("sceKernelLockMutex") < publish.index("decodedIcon_=std::move(*pixels)") < publish.index("sceKernelUnlockMutex")
-worker = section(image, "int ImageCache::workerMain()", "\\n} // namespace")
-assert worker.index("markReady(job.path,&normalized)") < worker.index("pruneSupersededVersions(job.path);",worker.index("markReady(job.path,&normalized)"))
+worker = section(image, "int ImageCache::workerMain(unsigned index)", "\\n} // namespace")
+assert worker.index("markReady(job.path,cancelledAfterNormalize?nullptr:&normalized)") < worker.index("pruneSupersededVersions(job.path);",worker.index("markReady(job.path,cancelledAfterNormalize?nullptr:&normalized)"))
 assert "decoded.rgba=std::move(outPixels)" in image and "decoded.rgba[n*4+3]=255" in image
 batch = section(ui, "void FullCatalogScreen::advanceUpdateBatch()", "void FullCatalogScreen::handleUpdateInput(")
 assert "queueStorageContended()" not in batch
@@ -69,11 +69,11 @@ assert "if(!queuePathAllowed(path))" in request
 assert "queuePathAllowed(path)" in take
 assert "queuePathAllowed(p)" in publish
 assert "queuePathAllowed(p)" in section(image, "bool ImageCache::serviceDecodedIcon()", "bool ImageCache::isReady(")
-policy = section(image, "void ImageCache::setQueueImagePolicy(", "int ImageCache::workerMain()")
+policy = section(image, "void ImageCache::setQueueImagePolicy(", "int ImageCache::workerMain(unsigned index)")
 assert "allowScreenshots=allowScreenshots&&!pauseNetwork" in policy
 assert "allowQueueScreenshots_&&!allowScreenshots" in policy
 assert "decodedPath_.clear();decodedIcon_={};" in policy
-assert "cancelRequested_=true" in policy
+assert "lane.cancelled=true" in policy
 assert "queuePathAllowed(candidate.path)" in worker and "!queuePathAllowed(job.path)" in worker
 assert "queueScreenshotTransferAllowed" in main and "queueScreenshotTransferAllowed" in prepare
 assert "queueScreenshotUploadAfterUs_" in prepare and "350000ULL" in prepare
@@ -93,14 +93,46 @@ assert "diskProbeTried=true" in disk and "diskChecked=!exists" in disk
 assert "queue_.erase(job)" in disk and "ready_.push_back(path)" in disk
 assert "serviceDecodedIcon() || probeVisibleDiskCache()" in disk
 assert "downloadToFile" not in disk and "sceIoRemove" not in disk and "vita2d_" not in disk
-assert "if(diskWorkerThread_<0 && serviceDecodedIcon())continue;" in worker
+assert "if(index==0 && diskWorkerThread_<0 && serviceDecodedIcon())continue;" in worker
 shutdown = section(image, "void ImageCache::shutdown()", "bool ImageCache::contains(")
-assert shutdown.index("sceKernelWaitThreadEnd(diskWorkerThread_") < shutdown.index("sceKernelDeleteMutex")
+assert shutdown.index("sceKernelWaitThreadEnd(diskWorkerThread_") < shutdown.index("sceKernelDeleteMutex(mutex_")
 decoded = section(image, "bool ImageCache::serviceDecodedIcon()", "bool ImageCache::isReady(")
 assert decoded.rindex("decodedPath_.empty()") < decoded.index("decodeWanted_.erase")
 assert "contains(ready_,path)" in decoded
 # Archive spacing happens before the next transfer, not before publishing pixels.
-assert "sceKernelDelayThread(static_cast<unsigned>(nextArchiveSafeTime-now))" in worker
+assert "if(archiveImage)nextArchiveStartUs_=start+150000ULL" in worker
 assert "sceKernelGetSystemTimeWide()+150000ULL" in worker
-assert "if(directoryReady&&archiveImage)" not in worker
+assert worker.index("unlock();",worker.index("const auto delay=nextArchiveStartUs_")) < worker.index("sceKernelDelayThread(static_cast<unsigned>",worker.index("const auto delay=nextArchiveStartUs_"))
+# The second HTTP client never admits invisible work or retains a lane when a
+# protected download, installer or keyboard changes the shared policy.
+assert "!queueMode_&&!networkPaused_&&!bulkPreload_" in worker
+assert "if(index!=0 && (!connected || candidate.url.empty() || !visible))return false;" in worker
+assert "candidate.path==other.path" in worker and "candidate.path==pruningPath_" in worker
+assert "candidate.highPriority&&eligible(candidate)" in worker
+assert "if(highPriority)for(auto& job:queue_)" in request
+assert "contains(decodeWanted_,other.path)" in worker and "activeArchive>=2" in worker
+assert "(index!=0&&(queueMode_||bulkPreload_))" in worker
+assert "i!=0 || pauseStarted" in policy
+assert "lane.cancelled=true" in policy
+assert worker.index("sceKernelLockMutex(normalizeMutex_") < worker.index("normalizeImageForVita(job.path") < worker.index("sceKernelUnlockMutex(normalizeMutex_", worker.index("normalizeImageForVita(job.path"))
+assert shutdown.index("sceKernelWaitThreadEnd(handle") < shutdown.index("sceKernelDeleteMutex(normalizeMutex_")
 print("Independent visible cache reads, single upload buffer and Archive spacing checks passed.")
+# Valid, already-sized PNG icons keep their original bytes; fallback still
+# downsizes larger PNGs and converts JPEGs for the existing disk reader.
+png = section(image, "bool normalizePngForVita(", "struct JpegError")
+fast = section(png, "if(maxDim==APP_IMAGE_MAX_DIM", "if(maxDim>0&&")
+assert "srcW<=maxDim && srcH<=maxDim" in fast
+assert "sourceBytes>0 && sourceBytes<=MAX_READY_ICON_PNG_BYTES" in fast
+assert png.index("png_image_finish_read") < png.index(fast)
+assert "decoded.rgba=std::move(pixels)" in fast and "return true;" in fast
+assert "png_image_write_to_file" not in fast and "sceIoRename" not in fast
+assert png.index("return true;") < png.index("png_image_write_to_file")
+assert "normalizePngForVita(path,maxDim,sourceBytes,decoded)" in image
+assert "normalizeJpegForVita(path,maxDim,decoded)" in image
+print("Ready PNG icon passthrough, size guards and normalization fallback checked.")
+
+# Recheck the current phase after waiting for the single decode budget.
+before_normalize = section(worker, "if(normalizeMutex_>=0)sceKernelLockMutex", "uint64_t sourceBytes=0;")
+assert "if(shouldCancel())" in before_normalize and "sceIoRemove(job.path.c_str())" in before_normalize
+assert 'prepareOne(visibleScreenshots.front(),"shot",true)' in ui
+assert "imageCache_->request(url,ns,highPriority)" in prepare

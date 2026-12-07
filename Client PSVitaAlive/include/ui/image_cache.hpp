@@ -3,6 +3,7 @@
 #include <psp2/kernel/threadmgr.h>
 
 #include <atomic>
+#include <array>
 #include <functional>
 #include <string>
 #include <unordered_map>
@@ -28,7 +29,7 @@ public:
     bool init(const StartupMaintenanceProgressFn& startupProgress = StartupMaintenanceProgressFn());
     void shutdown();
 
-    std::string request(const std::string& url, const std::string& namespaceName);
+    std::string request(const std::string& url, const std::string& namespaceName, bool highPriority=false);
     // History may only probe a validated local app key; never download from it.
     std::string requestHistoryIcon(const std::string& key);
     std::string historyIconPath(const std::string& key) const;
@@ -84,21 +85,24 @@ private:
         std::string path;
         int attempt = 0;
         bool diskChecked = false;
+        bool highPriority = false;
         bool diskProbeTried = false; // invalid hits are rechecked by the network worker before removal
     };
 
     SceUID mutex_ = -1;
     SceUID workerThread_ = -1;
+    static constexpr unsigned kColdLanes = 3;
+    std::array<SceUID,kColdLanes-1> auxiliaryWorkerThreads_{{-1,-1}};
+    SceUID normalizeMutex_ = -1;
     SceUID diskWorkerThread_ = -1;
     std::atomic<bool> stopping_{false};
-    volatile bool cancelRequested_ = false;
-    volatile bool networkPaused_ = false;
+    std::atomic<bool> networkPaused_{false};
     bool queueMode_ = false; // protected by mutex_
     bool allowQueueScreenshots_ = false; // protected by mutex_
     bool queuePathAllowed(const std::string& path) const; // caller holds mutex_
     bool allowCachedIcons_ = false; // protected by mutex_
-    bool workerBusy_ = false; // protected by mutex_; covers entire active job
     std::vector<Job> queue_;
+    std::string pruningPath_; // primary worker reserves each removal against other workers
     std::string diskProbePath_; // reserved against transfer writes while probing; mutex held
     // One published result plus at most one worker-local buffer per worker.
     // All request/result metadata is protected by mutex_.
@@ -111,20 +115,21 @@ private:
     std::vector<std::string> failed_;
     std::unordered_map<std::string, uint64_t> retryAfter_;
 
-    std::string currentFile_;
-    std::string currentPath_;
-    uint64_t currentDownloaded_ = 0;
-    uint64_t currentTotal_ = 0;
-    uint64_t currentSpeed_ = 0;
-    // Ignore transient viewport churn before cancelling an in-flight image.
-    // Accessed under mutex_, unlike the renderer's per-frame keep set.
-    uint64_t activeOffscreenSinceUs_ = 0;
+    struct TransferLane {
+        std::string file, path;
+        uint64_t downloaded=0, total=0, speed=0, offscreenSinceUs=0;
+        bool cancelled=false, archive=false;
+    };
+    std::array<TransferLane,kColdLanes> lanes_; // held under mutex_, including reservations
+    uint64_t nextArchiveStartUs_=0;
     uint64_t completedBytes_ = 0;
     uint64_t completedTotalBytes_ = 0;
     bool bulkPreload_ = false;
 
     static int workerEntry(SceSize args, void* argp);
-    int workerMain();
+    struct WorkerArgs { ImageCache* self; unsigned index; };
+    static int auxiliaryWorkerEntry(SceSize args, void* argp);
+    int workerMain(unsigned index);
     static int diskWorkerEntry(SceSize args, void* argp);
     int diskWorkerMain();
     bool probeVisibleDiskCache();

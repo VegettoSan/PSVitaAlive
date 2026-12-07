@@ -846,7 +846,7 @@ private:
     void drawThemeSetupOverlay();
     void closeThemeSetup(bool save);
     void applyThemeSetupFocus();
-    bool prepareImageTexture(const std::string& url, const std::string& namespaceName);
+    bool prepareImageTexture(const std::string& url, const std::string& namespaceName, bool highPriority=false);
     void prepareVisibleTextures();
     void drawImage(const std::string& url, const std::string& namespaceName, int x, int y, int width, int height);
     void drawImageLoadingPlaceholder(const std::string& url, const std::string& namespaceName, int x, int y, int width, int height);

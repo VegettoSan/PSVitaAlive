@@ -8621,7 +8621,7 @@ void FullCatalogScreen::drawTabs(int w){
         }
     }
 }
-bool FullCatalogScreen::prepareImageTexture(const std::string&url,const std::string&ns){
+bool FullCatalogScreen::prepareImageTexture(const std::string&url,const std::string&ns,bool highPriority){
     static std::set<std::string> failedTextureLoads;
     if(!imageCache_||url.empty())return false;
     const std::string path=imageCache_->pathFor(url,ns);
@@ -8633,7 +8633,7 @@ bool FullCatalogScreen::prepareImageTexture(const std::string&url,const std::str
            queueStatus_.stage=="Downloading",queueStatus_.zipRecoveryAvailable,
            queuePauseTransition_||queueGlobalPaused_,keyboardVisible()))return false;
     if((!queueProtected_ && !queueVisible_) || ns=="app" || (queueProtected_&&shot&&!queueVisible_))
-        imageCache_->request(url,ns);
+        imageCache_->request(url,ns,highPriority);
     if(imageCache_->isFailed(path))return false;
     if(failedTextureLoads.find(path)!=failedTextureLoads.end())return false;
     // Pace only new screenshot uploads during ordinary transfer, independently
@@ -9163,21 +9163,26 @@ void FullCatalogScreen::prepareVisibleTextures(){
         syncImageNetwork(keep);
 
         int loads=0;
-        auto prepareOne=[&](const std::string& url, const char* ns){
+        auto prepareOne=[&](const std::string& url, const char* ns, bool highPriority=false){
             if(loads>=kLoadsPerFrame||url.empty())return;
             if(navigationBusy)return;
-            if(prepareImageTexture(url, ns))++loads;
+            if(prepareImageTexture(url, ns, highPriority))++loads;
         };
-        if(!visibleScreenshots.empty())prepareOne(visibleScreenshots.front(),"shot");
-        if(sel>=0){const auto& it=catalogView()[sel];prepareOne(!it.icon.empty()?it.icon:it.cover,"app");}
+        // Gallery residency puts the screen being viewed first. Promote it
+        // even if it was queued before the user moved the gallery selection.
+        if(!visibleScreenshots.empty())prepareOne(visibleScreenshots.front(),"shot",true);
+        if(sel>=0){
+            const auto& it=catalogView()[sel];
+            prepareOne(!it.icon.empty()?it.icon:it.cover,"app",visibleScreenshots.empty());
+        }
+        // Keep and load from the same list; do not prefetch the rest of the gallery.
+        for(size_t n=1;n<visibleScreenshots.size();++n)
+            prepareOne(visibleScreenshots[n],"shot");
         for(int i=first;i<last;++i){
+            if(i==sel)continue;
             const CatalogItem& it=catalogView()[i];
             prepareOne(!it.icon.empty()?it.icon:it.cover, "app");
         }
-        // Use the SAME visible list for keeping and loading. The previous
-        // duplicated layout estimates could disagree with the renderer.
-        for(size_t n=1;n<visibleScreenshots.size();++n)
-            prepareOne(visibleScreenshots[n],"shot");
         return;
     }
 
