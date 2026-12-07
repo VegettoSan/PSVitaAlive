@@ -19,6 +19,12 @@ struct Batch {
         return n;
     }
 };
+// Reply pages are oldest first. A notice must remain unread while a later
+// page may still contain its replies; cached last pages are refreshed by
+// the caller before this gate can commit to the cross-device marker.
+inline bool reachedReplyNoticeEnd(const CommunityPage& page){
+    return page.valid&&page.size!=0&&page.next.empty();
+}
 inline bool accountId(std::string_view value){
     if(value.empty()||value.size()>80)return false;
     for(const char c:value)
@@ -112,6 +118,10 @@ inline Cursor parseCursorRecord(std::string_view bytes){
 constexpr std::size_t historyBytes=8192;
 struct HistoryEntry { Item item; std::string cursor; };
 using History=std::vector<HistoryEntry>;
+inline bool nextSeenWindowReady(const Batch& batch){
+    return batch.valid&&batch.sharedSeen&&batch.more&&batch.unread()==0&&
+      !cursorBefore(batch.seenCursor,batch.cursor);
+}
 inline bool historyText(std::string_view value){
     return std::none_of(value.begin(),value.end(),[](unsigned char c){return c<32||c==127;});
 }

@@ -647,7 +647,10 @@ void CommunityPreview::loadBetaSession(){
 }
 bool CommunityPreview::requestBetaActivity(){
  if(betaSession_.empty()||thread_>=0)return false;
- const bool includeReplies=candidate&&!replyNoticeOptInIssued_&&(betaRestoring_||!betaActivity_.valid);
+ // Reopening the account can load one further window, only after its
+ // predecessor was acknowledged. Keep the existing single startup request.
+ const bool initialReplies=candidate&&!replyNoticeOptInIssued_&&(betaRestoring_||!betaActivity_.valid);
+ const bool includeReplies=initialReplies||(candidate&&reply_notices::nextSeenWindowReady(replyNotices_));
  // All authenticated requests retain expiry handling; reopened profile cards
  // reuse their own session's last successful counts until a local mutation.
  if(candidate&&!includeReplies&&!betaRestoring_&&betaActivity_.valid&&!betaActivityDirty_)return true;
@@ -662,7 +665,7 @@ bool CommunityPreview::requestBetaActivity(){
  return true;
 }
 void CommunityPreview::acknowledgeReplyNotice(std::string_view comment){
- if(!betaLinked()||!replyNotices_.valid)return;
+ if(!betaLinked()||!replyNotices_.valid||!reply_notices::reachedReplyNoticeEnd(commentPage_))return;
  bool changed=false;
  for(auto& item:replyNotices_.items)if(item.comment==comment&&!item.opened){
   item.opened=true;changed=true;break;
@@ -754,7 +757,12 @@ bool CommunityPreview::requestBetaComments(const std::string& target,bool replie
  if(!retry)commentReadRetry_.reset();
  if(candidate&&!keepPage&&!retry){
   if(const auto* saved=commentCache_.get(wanted_,target,cursor,replies,true)){
-   commentPage_=*saved;commentStatus_="COMM_PAGE_LIVE";return true;
+   // A cached terminal page may have been saved before this reply arrived.
+   // Older nonterminal pages can still be reused without acknowledging it.
+   const bool pendingNotice=replies&&saved->next.empty()&&std::any_of(
+    replyNotices_.items.begin(),replyNotices_.items.end(),
+    [&](const auto& notice){return !notice.opened&&notice.comment==target;});
+   if(!pendingNotice){commentPage_=*saved;commentStatus_="COMM_PAGE_LIVE";return true;}
   }
  }
  commentTarget_=target;commentCursor_=cursor;commentReplies_=replies;

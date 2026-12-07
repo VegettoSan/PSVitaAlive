@@ -38,6 +38,21 @@ static void testReplyNotices(){
   assert(reply_notices::parseCursorRecord("account\r-demo\n10\n").account.empty());
   assert(!reply_notices::cursor("9007199254740992"));
   assert(!reply_notices::appId("../untrusted")&&!reply_notices::appId("x\rheader"));
+  CommunityPage longThread;
+  longThread.valid=true;longThread.size=10;longThread.next="latest_reply";
+  assert(!reply_notices::reachedReplyNoticeEnd(longThread));
+  longThread.size=1;longThread.next.clear();
+  assert(reply_notices::reachedReplyNoticeEnd(longThread));
+  longThread.size=0;
+  assert(!reply_notices::reachedReplyNoticeEnd(longThread));
+  reply_notices::Batch window;
+  window.valid=window.sharedSeen=window.more=true;
+  window.cursor="20";window.seenCursor="0";
+  assert(!reply_notices::nextSeenWindowReady(window));
+  window.seenCursor="20";
+  assert(reply_notices::nextSeenWindowReady(window));
+  window.more=false;
+  assert(!reply_notices::nextSeenWindowReady(window));
 }
 
 int main(){
