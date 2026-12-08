@@ -6,6 +6,7 @@
 #include "pkg2zip_psp.h"
 #include "pkg2zip_sys.h"
 #include "pkg2zip_utils.h"
+#include "psp_pbp_policy.h"
 
 #include <stdio.h>
 #include <string.h>
@@ -91,7 +92,7 @@ static void find_psp_sfo(const aes128_key* key, const aes128_key* ps3_key, const
     }
 }
 
-static int do_unpack(const char* pkg_arg, const char* partition, int as_iso, char* out_path, unsigned out_path_sz)
+static int do_unpack(const char* pkg_arg, const char* partition, int as_iso, int allow_dlc, char* out_path, unsigned out_path_sz)
 {
     uint64_t pkg_size;
     sys_file pkg = sys_open(pkg_arg, &pkg_size);
@@ -143,6 +144,9 @@ static int do_unpack(const char* pkg_arg, const char* partition, int as_iso, cha
     char title[256] = {0};
     char category[256] = {0};
     const char* id = (char*)pkg_header + 0x37;
+    const int psp_folder = type == PKG_TYPE_PSP && !as_iso;
+    if (psp_folder && !psp_pbp_valid_title_id(id))
+        sys_error("ERROR: invalid PSP title ID\n");
     find_psp_sfo(&key, &ps3_key, iv, pkg, pkg_size, enc_offset, items_offset, item_count, category, title);
 
     sys_output("[*] %s [%.9s] type=%s\n", title, id, type == PKG_TYPE_PSX ? "PSX" : "PSP");
@@ -151,6 +155,8 @@ static int do_unpack(const char* pkg_arg, const char* partition, int as_iso, cha
     sys_output_progress_init(pkg_size);
 
     char primary[512] = {0};
+    int folder_files = 0;
+    int folder_eboots = 0;
 
     for (uint32_t item_index = 0; item_index < item_count; item_index++) {
         uint8_t item[32];
@@ -185,7 +191,33 @@ static int do_unpack(const char* pkg_arg, const char* partition, int as_iso, cha
         (void)flags;
 
         char path[512];
-        if (type == PKG_TYPE_PSX) {
+        if (psp_folder) {
+            const char* relative = psp_pbp_content_path(name, name_size);
+            if (!relative || flags == 4 || flags == 18) continue;
+            const int is_eboot = psp_pbp_content_is(relative, "EBOOT.PBP");
+            const int is_key = psp_pbp_content_is(relative, "PSP-KEY.EDAT");
+            if (is_eboot) relative = "EBOOT.PBP";
+            if (is_key) relative = "PSP-KEY.EDAT";
+            const int path_len = snprintf(path, sizeof(path), "pspemu/PSP/GAME/%.9s/%s", id, relative);
+            if (path_len < 0 || path_len >= (int)sizeof(path) - 5)
+                sys_error("ERROR: PSP content path too long\n");
+            if (is_eboot) {
+                uint8_t pbp[0x28];
+                if (folder_eboots || allow_dlc || data_size < sizeof(pbp))
+                    sys_error("ERROR: unexpected or truncated PSP EBOOT.PBP\n");
+                sys_read(pkg, enc_offset + data_offset, pbp, sizeof(pbp));
+                aes128_ctr_xor(item_key, iv, data_offset / 16, pbp, sizeof(pbp));
+                if (!psp_pbp_valid_header(pbp, data_size))
+                    sys_error("ERROR: invalid PSP EBOOT.PBP header\n");
+                ++folder_eboots;
+            }
+            ++folder_files;
+            if (!primary[0]) snprintf(primary, sizeof(primary), "pspemu/PSP/GAME/%.9s", id);
+            if (is_key) {
+                unpack_psp_key(path, item_key, iv, pkg, enc_offset, data_offset, data_size);
+                continue;
+            }
+        } else if (type == PKG_TYPE_PSX) {
             if (strcmp("USRDIR/CONTENT/EBOOT.PBP", name) == 0) {
                 snprintf(path, sizeof(path), "pspemu/PSP/GAME/%.9s/EBOOT.PBP", id);
                 if (!primary[0]) snprintf(primary, sizeof(primary), "pspemu/PSP/GAME/%.9s", id);
@@ -207,9 +239,7 @@ static int do_unpack(const char* pkg_arg, const char* partition, int as_iso, cha
                     sys_output_progress_set_phase("Finishing install");
                     continue;
                 }
-                /* Default: folder / EBOOT.PBP (PKGj install_psp_as_pbp) */
-                snprintf(path, sizeof(path), "pspemu/PSP/GAME/%.9s/EBOOT.PBP", id);
-                if (!primary[0]) snprintf(primary, sizeof(primary), "pspemu/PSP/GAME/%.9s", id);
+                continue; /* PSP folder is handled separately above. */
             } else if (strcmp("USRDIR/CONTENT/PSP-KEY.EDAT", name) == 0) {
                 snprintf(path, sizeof(path), "pspemu/PSP/GAME/%.9s/PSP-KEY.EDAT", id);
                 unpack_psp_key(path, item_key, iv, pkg, enc_offset, data_offset, data_size);
@@ -238,6 +268,9 @@ static int do_unpack(const char* pkg_arg, const char* partition, int as_iso, cha
         out_end_file();
     }
 
+    if (psp_folder && (!folder_files || (!allow_dlc && !folder_eboots)))
+        sys_error("ERROR: PSP package is missing installable content or EBOOT.PBP\n");
+
     out_end();
     sys_close(pkg);
     if (out_path && out_path_sz) {
@@ -252,9 +285,9 @@ static int do_unpack(const char* pkg_arg, const char* partition, int as_iso, cha
 
 
 
-int psp_pkg_probe_is_psp_psx(const char* pkg_path)
+static int probe_pkg(void* context)
 {
-    if (!pkg_path || !pkg_path[0]) return -1;
+    const char* pkg_path = context;
     /* Full paths (ux0:...) — no prefix rewrite needed for probe. */
     uint64_t pkg_size = 0;
     sys_file pkg = sys_open(pkg_path, &pkg_size);
@@ -283,19 +316,40 @@ int psp_pkg_probe_is_psp_psx(const char* pkg_path)
     return 0; /* Vita / other — use LiveArea/BGDL path */
 }
 
-int psp_pkg_unpack_to_pspemu(const char* pkg_path, const char* partition, int as_iso,
-                             char* out_path, unsigned out_path_sz)
+int psp_pkg_probe_is_psp_psx(const char* pkg_path)
 {
     if (!pkg_path || !pkg_path[0]) return -1;
-    pkg2zip_set_root_prefix(partition ? partition : "ux0:");
+    return pkg2zip_run_guarded(probe_pkg, (void*)pkg_path);
+}
+
+struct unpack_context {
+    const char* pkg_path;
+    const char* partition;
+    int as_iso;
+    int allow_dlc;
+    char* out_path;
+    unsigned out_path_sz;
+};
+
+static int unpack_pkg(void* opaque)
+{
+    const struct unpack_context* ctx = opaque;
+    return do_unpack(ctx->pkg_path, ctx->partition, ctx->as_iso, ctx->allow_dlc,
+                     ctx->out_path, ctx->out_path_sz);
+}
+
+int psp_pkg_unpack_to_pspemu(const char* pkg_path, const char* partition, int as_iso,
+                             int allow_dlc, char* out_path, unsigned out_path_sz)
+{
+    if (out_path && out_path_sz) out_path[0] = 0;
+    if (!pkg_path || !pkg_path[0]) return -1;
+    struct unpack_context ctx = {
+        pkg_path, partition && partition[0] ? partition : "ux0:", as_iso != 0,
+        allow_dlc != 0, out_path, out_path_sz
+    };
+    pkg2zip_set_root_prefix(ctx.partition);
     sys_output_init();
-    if (pkg2zip_setjmp_begin() != 0) {
-        pkg2zip_setjmp_end();
-        sys_output_done();
-        return -1;
-    }
-    do_unpack(pkg_path, partition ? partition : "ux0:", as_iso ? 1 : 0, out_path, out_path_sz);
-    pkg2zip_setjmp_end();
+    int result = pkg2zip_run_guarded(unpack_pkg, &ctx);
     sys_output_done();
-    return 0;
+    return result;
 }

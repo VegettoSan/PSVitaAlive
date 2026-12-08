@@ -6,6 +6,7 @@ on:
     paths:
       - "Client PSVitaAlive/**"
       - "tests/test_*.cpp"
+      - "tests/test_psp_pkg_folder.c"
       - "tests/test_catalog_recovery.py"
       - "tests/test_feedback_render_clipping.py"
       - "tests/test_storage_catalog_integration.py"
@@ -23,6 +24,7 @@ on:
     paths:
       - "Client PSVitaAlive/**"
       - "tests/test_*.cpp"
+      - "tests/test_psp_pkg_folder.c"
       - "tests/test_catalog_recovery.py"
       - "tests/test_feedback_render_clipping.py"
       - "tests/test_storage_catalog_integration.py"
@@ -87,6 +89,14 @@ jobs:
         run: |
           c++ -std=c++17 -Wall -Wextra -Werror -I"Client PSVitaAlive/include" tests/test_psp_setup_layout.cpp -o /tmp/psva-psp-setup-test
           /tmp/psva-psp-setup-test
+
+      - name: Test PSP EBOOT folder paths and header validation
+        run: |
+          c++ -std=c++17 -Wall -Wextra -Werror -I"Client PSVitaAlive/third_party/pkg2zip" tests/test_psp_pbp_policy.cpp -o /tmp/psva-psp-pbp-test
+          /tmp/psva-psp-pbp-test
+          d="Client PSVitaAlive/third_party/pkg2zip"
+          cc -std=c11 -O2 -Wall -Wextra -Werror -I"$d" tests/test_psp_pkg_folder.c "$d/psp_pkg_unpack.c" -o /tmp/psva-psp-folder-test
+          /tmp/psva-psp-folder-test
 
       - name: Test fallback for the retired bundled font
         run: |

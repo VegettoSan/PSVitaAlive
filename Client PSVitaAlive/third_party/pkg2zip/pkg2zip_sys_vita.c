@@ -16,6 +16,19 @@ static char g_prefix[16] = "ux0:";
 static char g_last_error[512];
 static jmp_buf g_jmp;
 static int g_jmp_ready = 0;
+/* The installer serializes pkg2zip calls. Track only guarded descriptors. */
+static SceUID g_files[4];
+static unsigned g_file_count;
+
+static void track_file(SceUID fd)
+{
+    if (!g_jmp_ready) return;
+    if (g_file_count == sizeof(g_files) / sizeof(g_files[0])) {
+        sceIoClose(fd);
+        sys_error("ERROR: too many open package files\n");
+    }
+    g_files[g_file_count++] = fd;
+}
 static uint64_t g_progress_size;
 static uint32_t g_progress_next;
 static pkg2zip_progress_cb g_progress_cb = NULL;
@@ -32,16 +45,18 @@ void pkg2zip_set_root_prefix(const char* prefix)
     g_prefix[sizeof(g_prefix) - 1] = 0;
 }
 
-int pkg2zip_setjmp_begin(void)
+int pkg2zip_run_guarded(int (*work)(void*), void* context)
 {
     g_jmp_ready = 1;
     g_last_error[0] = 0;
-    return setjmp(g_jmp);
-}
-
-void pkg2zip_setjmp_end(void)
-{
+    /* Keep this frame live for the entire call; never jump into a returned helper. */
+    int result = -1;
+    if (setjmp(g_jmp) == 0)
+        result = work(context);
     g_jmp_ready = 0;
+    while (g_file_count != 0)
+        sceIoClose(g_files[--g_file_count]);
+    return result;
 }
 
 const char* pkg2zip_last_error(void)
@@ -123,6 +138,7 @@ sys_file sys_open(const char* fname, uint64_t* size)
         sys_error("ERROR: cannot stat '%s'\n", abs);
     }
     *size = (uint64_t)st.st_size;
+    track_file(fd);
     return (void*)(intptr_t)fd;
 }
 
@@ -160,12 +176,20 @@ sys_file sys_create(const char* fname)
     if (fd < 0) {
         sys_error("ERROR: cannot create '%s'\n", abs);
     }
+    track_file(fd);
     return (void*)(intptr_t)fd;
 }
 
 void sys_close(sys_file file)
 {
-    sceIoClose((SceUID)(intptr_t)file);
+    const SceUID fd = (SceUID)(intptr_t)file;
+    for (unsigned i = 0; i < g_file_count; ++i) {
+        if (g_files[i] == fd) {
+            g_files[i] = g_files[--g_file_count];
+            break;
+        }
+    }
+    sceIoClose(fd);
 }
 
 void sys_read(sys_file file, uint64_t offset, void* buffer, uint32_t size)

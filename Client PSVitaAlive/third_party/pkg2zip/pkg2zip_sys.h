@@ -36,8 +36,7 @@ void sys_vstrncat(char* dst, size_t n, const char* format, ...);
 void pkg2zip_set_root_prefix(const char* prefix);
 
 /* Returns 0 on success, -1 on error. last error in pkg2zip_last_error(). */
-int pkg2zip_setjmp_begin(void);
-void pkg2zip_setjmp_end(void);
+int pkg2zip_run_guarded(int (*work)(void*), void* context);
 const char* pkg2zip_last_error(void);
 
 #ifdef __cplusplus

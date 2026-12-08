@@ -110,12 +110,22 @@ When **Settings → PSP / PS1 target = Adrenaline** and the payload is an offici
 | Folder (default) | 0 | `pspemu/PSP/GAME/<ID>/EBOOT.PBP` | `pspemu/PSP/GAME/<ID>/EBOOT.PBP` |
 | ISO | 1 | `pspemu/ISO/<title> [<ID>].iso` via `unpack_psp_eboot` | GAME folder (unchanged) |
 
+For PSP Folder mode, the installer copies the package's safe `USRDIR/CONTENT/`
+files to the title folder on the selected mount, preserving their relative paths.
+It checks that a base game contains an EBOOT with a valid PBP header and offsets;
+DLC may have no EBOOT. Payload and output errors fail the job rather than
+reporting an empty folder as installed. ISO, PS1, and LiveArea keep their routes.
+A structurally valid EBOOT is not a launch guarantee: Adrenaline must have the
+appropriate VSH/license support for that title. See the
+[PKGj EBOOT/80010087 FAQ](https://github.com/blastrock/pkgj#qa). The installer
+does not change VSH configuration or license requirements.
+
 API:
 
 ```c
 int psp_pkg_probe_is_psp_psx(const char* pkg_path);
 int psp_pkg_unpack_to_pspemu(const char* pkg_path, const char* partition,
-                             int as_iso, char* out_path, unsigned out_path_sz);
+                             int as_iso, int allow_dlc, char* out_path, unsigned out_path_sz);
 const char* pkg2zip_last_error(void);
 ```
 

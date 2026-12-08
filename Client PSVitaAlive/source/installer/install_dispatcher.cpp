@@ -87,7 +87,8 @@ InstallDispatchResult InstallDispatcher::installFile(
     const std::string& zipDestination,
     const std::string& rifPath,
     bool forceZipExtract,
-    bool segmentedZip
+    bool segmentedZip,
+    bool pspDlc
 ) {
     lastError_.clear();
     clearResultMeta();
@@ -239,7 +240,7 @@ InstallDispatchResult InstallDispatcher::installFile(
                 }
                 const char* partition = AppSettings::toString(directStorage);
                 diagnostics::log(std::string("[InstallDispatcher] Adrenaline destination=") + partition);
-                const int ur = psp_pkg_unpack_to_pspemu(path.c_str(), partition, asIso, installed, sizeof(installed));
+                const int ur = psp_pkg_unpack_to_pspemu(path.c_str(), partition, asIso, pspDlc, installed, sizeof(installed));
                 pkg2zip_set_progress_callback(nullptr);
                 g_pkg2zipProgressFn = InstallDispatchProgressFn();
                 g_pkg2zipInstallPath.clear();

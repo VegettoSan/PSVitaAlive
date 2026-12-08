@@ -16,14 +16,15 @@ int psp_pkg_probe_is_psp_psx(const char* pkg_path);
  * @param pkg_path   Full path to .pkg on device
  * @param partition  e.g. "ux0:"
  * @param as_iso     0 = Folder/PBP (default): PSP → GAME/<ID>/EBOOT.PBP
- *                   1 = ISO: PSP → ISO/*.iso (pkg2zip eboot→iso)
+ *                   1 = ISO: PSP → ISO/<title>.iso (pkg2zip eboot→iso)
  *                   PSX always uses GAME folder.
+ * @param allow_dlc  Nonzero only for an explicitly identified PSP DLC package.
  * @param out_path   Optional buffer for primary install path
  * @param out_path_sz
  * @return 0 on success, -1 on failure (see pkg2zip_last_error())
  */
 int psp_pkg_unpack_to_pspemu(const char* pkg_path, const char* partition, int as_iso,
-                             char* out_path, unsigned out_path_sz);
+                             int allow_dlc, char* out_path, unsigned out_path_sz);
 
 const char* pkg2zip_last_error(void);
 

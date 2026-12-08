@@ -2783,7 +2783,8 @@ int InstallController::workerMain() {
             activeZipDestination_,
             directRifPath,
             isDataOrGameFilesLinkType(activeLinkType_),
-            installArchiveSegmented
+            installArchiveSegmented,
+            queue::isPspDlcLink(activeLinkType_)
         );
 
         if (result == InstallDispatchResult::Ok ||
