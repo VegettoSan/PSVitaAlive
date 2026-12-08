@@ -75,7 +75,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/dragonflylee/switchfin/releases/download/1.0.0/Switchfin.vpk",
+        "u": "https://archive.org/download/psvitaalive-switchfin/switchfin%20v1.0.0.vpk",
         "rec": true
       },
       {
@@ -139,6 +139,40 @@
         "u": "https://archive.org/download/psvitaalive-air-vita/air-vita%20v1.09.vpk",
         "rec": true
       }
+    ]
+  },
+  {
+    "id": "aitd-series-engine-vita",
+    "tid": "AITD00001",
+    "n": "AITD Series Engine",
+    "d": "An engine reimplementation for the original Alone in the Dark games.",
+    "ld": "One Vita launcher for compatible classic Alone in the Dark games and related titles. Original game files are not included.",
+    "aids": [
+      "xesf"
+    ],
+    "cid": "ports",
+    "sids": [
+      "horror",
+      "source-port"
+    ],
+    "req": "Place each owned compatible PC game in a separate folder under ux0:data/aitd/.",
+    "st": "Verified",
+    "v": "0.7.2",
+    "vd": "2026-12-08",
+    "sz": 743251,
+    "ic": "https://archive.org/download/psvitaalive-aitd-series-engine-vita/media_c6ea1feec5c77c470d793af3e7a4c757488a11518b72ab7e46911a7ff3853294.png",
+    "su": "https://github.com/xesf/aitd",
+    "rp": "https://github.com/xesf/aitd/releases/tag/v0.7.0",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://archive.org/download/psvitaalive-aitd-series-engine-vita/aitd-series-engine-vita%20v0.7.2--zip-b459fbcbd08a2a37.vpk",
+        "rec": true
+      }
+    ],
+    "ss": [
+      "https://archive.org/download/psvitaalive-aitd-series-engine-vita/media_c6ea1feec5c77c470d793af3e7a4c757488a11518b72ab7e46911a7ff3853294.png"
     ]
   },
   {
@@ -293,7 +327,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/devwithzachary/LinuxOnVita/releases/download/v1.8.0/LinuxOnVita.vpk",
+        "u": "https://archive.org/download/psvitaalive-linuxonvita/linuxonvita%20v1.8.0.vpk",
         "rec": true
       }
     ]
@@ -334,7 +368,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/nahucirujano/mushihimesama-vita/releases/download/v1.01/Mushihimesama_1.01.vpk",
+        "u": "https://archive.org/download/psvitaalive-mushihimesama-vita/mushihimesama-vita%20v1.01.vpk",
         "rec": true
       }
     ]
@@ -363,7 +397,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Swisha33/NFSCVita/releases/download/v0.7.0/NFSCVita.vpk",
+        "u": "https://archive.org/download/NFSCVita/nfs-carbon%20v0.7.0.vpk",
         "sz": 16269034,
         "rec": true
       },
@@ -421,7 +455,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Arfatnaik0/CLN-Pokemon-HGSS-PSvita/releases/download/v0.9.5/Pokemon-HeartGold-v0.9.5.vpk",
+        "u": "https://archive.org/download/psvitaalive-pokemon-heartgold-vita/pokemon-heartgold-vita%20v0.9.5.vpk",
         "sz": 68122865,
         "rec": true
       },
@@ -482,7 +516,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Arfatnaik0/CLN-Pokemon-HGSS-PSvita/releases/download/v0.9.5/Pokemon-SoulSilver-v0.9.5.vpk",
+        "u": "https://archive.org/download/psvitaalive-pokemon-soulsilver-vita/pokemon-soulsilver-vita%20v0.9.5.vpk",
         "sz": 68136032,
         "rec": true
       },
@@ -877,40 +911,6 @@
     "su": "https://github.com/MetalSyntax/Destinia-vita",
     "rp": "https://github.com/MetalSyntax/Destinia-vita/releases",
     "ua": "2026-08-21T23:38:25.795507+00:00"
-  },
-  {
-    "id": "aitd-series-engine-vita",
-    "tid": "AITD00001",
-    "n": "AITD Series Engine",
-    "d": "An engine reimplementation for the original Alone in the Dark games.",
-    "ld": "One Vita launcher for compatible classic Alone in the Dark games and related titles. Original game files are not included.",
-    "aids": [
-      "xesf"
-    ],
-    "cid": "ports",
-    "sids": [
-      "horror",
-      "source-port"
-    ],
-    "req": "Place each owned compatible PC game in a separate folder under ux0:data/aitd/.",
-    "st": "Verified",
-    "v": "0.7.0",
-    "vd": "2026-12-07",
-    "sz": 726616,
-    "ic": "https://archive.org/download/psvitaalive-aitd-series-engine-vita/media_c6ea1feec5c77c470d793af3e7a4c757488a11518b72ab7e46911a7ff3853294.png",
-    "su": "https://github.com/xesf/aitd",
-    "rp": "https://github.com/xesf/aitd/releases/tag/v0.7.0",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-aitd-series-engine-vita/aitd-series-engine-vita%20v0.7.0--zip-a2eeedcb997348c3.vpk",
-        "rec": true
-      }
-    ],
-    "ss": [
-      "https://archive.org/download/psvitaalive-aitd-series-engine-vita/media_c6ea1feec5c77c470d793af3e7a4c757488a11518b72ab7e46911a7ff3853294.png"
-    ]
   },
   {
     "id": "aniwatch-vita",
@@ -1742,17 +1742,17 @@
     "st": "Verified",
     "su": "https://github.com/kion-dgl/psz-decomp",
     "rp": "https://github.com/kion-dgl/psz-decomp/releases/tag/v0.8.0",
-    "ic": "https://raw.githubusercontent.com/kion-dgl/psz-decomp/c55803a37d7d4912150031c5841282ffe213097d/port/host_vita/livearea/icon0.png",
+    "ic": "https://archive.org/download/psvitaalive-phantasy-star-zero/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/kion-dgl/psz-decomp/c55803a37d7d4912150031c5841282ffe213097d/docs/screenshots/char_create.png",
-      "https://raw.githubusercontent.com/kion-dgl/psz-decomp/c55803a37d7d4912150031c5841282ffe213097d/docs/screenshots/field_hud.png",
-      "https://raw.githubusercontent.com/kion-dgl/psz-decomp/c55803a37d7d4912150031c5841282ffe213097d/docs/screenshots/city_hd.png"
+      "https://archive.org/download/psvitaalive-phantasy-star-zero/shot_01.png",
+      "https://archive.org/download/psvitaalive-phantasy-star-zero/shot_02.png",
+      "https://archive.org/download/psvitaalive-phantasy-star-zero/shot_03.png"
     ],
     "l": [
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/kion-dgl/psz-decomp/releases/download/v0.8.0/psz-decomp-v0.8.0-vita.vpk",
+        "u": "https://archive.org/download/psvitaalive-phantasy-star-zero/phantasy-star-zero%20v0.8.0.vpk",
         "sz": 4496736,
         "rec": true
       }
@@ -16103,14 +16103,14 @@
     "v": "1.0.3",
     "vd": "2026-11-01",
     "sz": 99169,
-    "ic": "https://raw.githubusercontent.com/emrhky/nestfolder/main/installer/sce_sys/icon0.png",
+    "ic": "https://archive.org/download/psvitaalive-nestfolder/icon0.png",
     "su": "https://github.com/emrhky/nestfolder",
     "rp": "https://github.com/emrhky/nestfolder/releases/tag/v1.0.3",
     "l": [
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/emrhky/nestfolder/releases/download/v1.0.3/nestfolder.vpk",
+        "u": "https://archive.org/download/psvitaalive-nestfolder/nestfolder%20v1.0.3.vpk",
         "sz": 99169,
         "rec": true
       },
@@ -16121,7 +16121,7 @@
       }
     ],
     "ss": [
-      "https://raw.githubusercontent.com/emrhky/nestfolder/main/installer/sce_sys/icon0.png"
+      "https://archive.org/download/psvitaalive-nestfolder/icon0.png"
     ]
   },
   {
