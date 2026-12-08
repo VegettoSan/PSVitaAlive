@@ -23,7 +23,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/drl-jupiter-hell-classic/icon0.png": "icon0.png"
   },
   "attempted": [
-    "drl-jupiter-hell-classic v1.1.0.vpk"
+    "drl-jupiter-hell-classic v1.1.0.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-08T00:39:40+00:00",
