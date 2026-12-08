@@ -1,0 +1,50 @@
+{
+  "app_id": "repohub",
+  "identifier": "psvitaalive-repohub",
+  "source_url": "https://github.com/robDevs/RepoHub/releases/download/v0.15/RepoHub.vpk",
+  "files": {
+    "repohub v0.15.vpk": {
+      "size": 2318041,
+      "md5": "b04b2d1fa9601024aa7dbd4e1f552476",
+      "sha256": "9f7a9a9a8c81e8e771016652b1beacfaf09f5ac894167ed3edae51268ceb9d8d"
+    },
+    "icon0.png": {
+      "size": 14358,
+      "md5": "164ff715ee99151279443541a0ab1daf",
+      "sha256": "5754fd760a0db60bdb5540050b8f63259987b4e0b251b399e02fbce248d06686"
+    },
+    "shot_01.png": {
+      "size": 89679,
+      "md5": "9f5793c39aca3410f0eea6908c57e1a5",
+      "sha256": "9b1f359345ea57d084de02887278bdc9f97771a0dc68c3ad4cdf1ecbcbbe7591"
+    },
+    "SOURCES.txt": {
+      "size": 610,
+      "md5": "7268fadd40faead3fc028ce5404a59d7",
+      "sha256": "22aeceaf11831ca1644a9934ad7b474d355f35c8d3fb5d3a5b8b2d0f4b4e835a"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/repohub/5754fd760a0db60bdb5540050b8f63259987b4e0b251b399e02fbce248d06686.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/repohub/9b1f359345ea57d084de02887278bdc9f97771a0dc68c3ad4cdf1ecbcbbe7591.png": "shot_01.png"
+  },
+  "attempted": [
+    "repohub v0.15.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-08T03:46:46+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "REPOHUB01",
+    "name": "RepoHub",
+    "search_title": "RepoHub",
+    "version": "0.15",
+    "repo": "robDevs/RepoHub",
+    "tag": "v0.15",
+    "asset": "RepoHub.vpk",
+    "url": "https://github.com/robDevs/RepoHub/releases/download/v0.15/RepoHub.vpk",
+    "size": 2318041,
+    "sha256": "9f7a9a9a8c81e8e771016652b1beacfaf09f5ac894167ed3edae51268ceb9d8d",
+    "creator": "robDevs"
+  }
+}
