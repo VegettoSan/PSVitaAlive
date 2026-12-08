@@ -1,16 +1,19 @@
 #include "catalog/catalog_parser.hpp"
 #include "catalog/catalog_trace.hpp"
 #include "catalog/catalog_parse_policy.hpp"
+#include "catalog/catalog_fast_json.hpp"
 
 #include <psp2/json.h>
 #include <psp2/sysmodule.h>
 #include <psp2/kernel/clib.h>
 #include <psp2/io/fcntl.h>
+#include <psp2/io/stat.h>
 
 #include <cstdlib>
 #include <cstring>
 #include <cctype>
 #include <string>
+#include <memory>
 
 namespace psvitaalive {
 
@@ -37,16 +40,23 @@ const sce::Json::Value& getCatalogField(const sce::Json::Value& object, const ch
     return catalog_parse::field(object, key, compactKey);
 }
 
-std::string getString(const sce::Json::Value& object, const char* key,
-                      const char* compactKey = nullptr) {
-    const sce::Json::Value& value = getCatalogField(object, key, compactKey);
-    if (!value) return {};
-    return value.getString().c_str();
+catalog_parse::FastJsonValue getCatalogField(const catalog_parse::FastJsonValue& object,
+                                             const char* key, const char* compactKey = nullptr) {
+    return catalog_parse::fastField(object, key, compactKey);
 }
 
-uint64_t getUnsigned(const sce::Json::Value& object, const char* key,
+template<class Value>
+std::string getString(const Value& object, const char* key,
+                      const char* compactKey = nullptr) {
+    const auto& value = getCatalogField(object, key, compactKey);
+    if (!value) return {};
+    return catalog_parse::textData(value, 0);
+}
+
+template<class Value>
+uint64_t getUnsigned(const Value& object, const char* key,
                      const char* compactKey = nullptr) {
-    const sce::Json::Value& value = getCatalogField(object, key, compactKey);
+    const auto& value = getCatalogField(object, key, compactKey);
     if (!value) return 0;
     return value.getUInteger();
 }
@@ -72,16 +82,18 @@ std::string formatSize(uint64_t bytes) {
     return buffer;
 }
 
-std::string firstArrayString(const sce::Json::Value& object, const char* key,
+template<class Value>
+std::string firstArrayString(const Value& object, const char* key,
                              const char* compactKey = nullptr) {
-    const sce::Json::Value& value = getCatalogField(object, key, compactKey);
+    const auto& value = getCatalogField(object, key, compactKey);
     if (!value) return {};
-    const sce::Json::Array& array = value.getArray();
-    if (array.empty()) return {};
-    return value[static_cast<SceSize>(0)].getString().c_str();
+    const auto& array = value.getArray();
+    if (array.size() == 0) return {};
+    return catalog_parse::textData(*array.begin(), 0);
 }
 
-void parseStringArray(const sce::Json::Value& object, const char* key,
+template<class Value>
+void parseStringArray(const Value& object, const char* key,
                       std::vector<std::string>& out, const char* compactKey = nullptr,
                       size_t limit = std::numeric_limits<size_t>::max()) {
     catalog_parse::appendStrings(getCatalogField(object, key, compactKey), out, limit);
@@ -166,15 +178,22 @@ void addCatalogTitleId(ui::CatalogItem& item, std::string tid) {
     item.alternateTitleIds += tid;
 }
 
-void parseLinks(const sce::Json::Value& application, ui::CatalogItem& item, SceUID zrifIdxFd, uint32_t* zrifWritten) {
-    const sce::Json::Value& linksValue = getCatalogField(application, "links", "l");
+bool isCatalogBoolean(const sce::Json::Value& value) {
+    return value.getType() == sce::Json::ValueType::BoolValue;
+}
+bool isCatalogBoolean(const catalog_parse::FastJsonValue& value) {
+    return value.isBool();
+}
+template<class Value>
+void parseLinks(const Value& application, ui::CatalogItem& item, SceUID zrifIdxFd, uint32_t* zrifWritten) {
+    const auto& linksValue = getCatalogField(application, "links", "l");
     if (!linksValue) return;
 
-    const sce::Json::Array& links = linksValue.getArray();
+    const auto& links = linksValue.getArray();
     std::string fallbackDownloadUrl;
     std::string fallbackDownloadName;
 
-    for (const sce::Json::Value& link : links) {
+    for (const auto& link : links) {
         const std::string type = getString(link, "type", "t");
         const std::string name = getString(link, "name", "n");
         const std::string url = getString(link, "url", "u");
@@ -207,12 +226,12 @@ void parseLinks(const sce::Json::Value& application, ui::CatalogItem& item, SceU
         if (detail.contentId.empty()) detail.contentId = getString(link, "contentId", "coi");
         detail.recommended = getCatalogField(link, "recommended", "rec").getBoolean();
         // Optional per-link size (numeric bytes preferred).
-        const sce::Json::Value& linkSize = getCatalogField(link, "size", "sz");
+        const auto& linkSize = getCatalogField(link, "size", "sz");
         if (linkSize) {
             const uint64_t bytes = linkSize.getUInteger();
             if (bytes > 0) detail.size = formatSize(bytes);
             else {
-                detail.size = linkSize.getString().c_str();
+                detail.size = catalog_parse::textData(linkSize, 0);
             }
         }
         // Optional ZIP extract destination (skip path picker when set).
@@ -252,8 +271,8 @@ void parseLinks(const sce::Json::Value& application, ui::CatalogItem& item, SceU
             }
             // Presence matters: false means Optional; missing means Unspecified.
             if (isPlugin) {
-                const sce::Json::Value& required = getCatalogField(link, "required", "rq");
-                if (required.getType() == sce::Json::ValueType::BoolValue) {
+                const auto& required = getCatalogField(link, "required", "rq");
+                if (isCatalogBoolean(required)) {
                     detail.pluginRequirement = required.getBoolean()
                         ? ui::CatalogLink::PluginRequirement::Required
                         : ui::CatalogLink::PluginRequirement::Optional;
@@ -291,77 +310,25 @@ void parseLinks(const sce::Json::Value& application, ui::CatalogItem& item, SceU
     }
 }
 
-} // namespace
-
-bool CatalogParser::parseFile(const std::string& path, std::vector<ui::CatalogItem>& outItems) {
-    const uint64_t traceStarted=catalog_trace::nowUs();
-    PSVA_TRACE_EVENT("parser_begin","path="+path);
-    outItems.clear();
-
-    // Sidecar zRIF index next to the catalog JSON. Install looks up by URL so
-    // we never keep thousands of license strings in RAM (Vita Games OOM).
-    const std::string zrifIndexPath = path + ".zrifidx";
-    sceIoRemove(zrifIndexPath.c_str());
-    const SceUID zrifIdxFd = sceIoOpen(
-        zrifIndexPath.c_str(), SCE_O_WRONLY | SCE_O_CREAT | SCE_O_TRUNC, 0777);
-    uint32_t zrifWritten = 0;
-
-    const int moduleResult = sceSysmoduleLoadModule(SCE_SYSMODULE_JSON);
-    if (moduleResult < 0) {
-        sceClibPrintf("[CatalogParser] Failed to load JSON module: 0x%08X\n", moduleResult);
-        if (zrifIdxFd >= 0) sceIoClose(zrifIdxFd);
-        return false;
-    }
-
-    VitaJsonAllocator allocator;
-    sce::Json::InitParameter params;
-    params.allocator = &allocator;
-    params.userData = nullptr;
-    params.bufSize = 64 * 1024;
-
-    sce::Json::Initializer initializer;
-    const int initResult = initializer.initialize(&params);
-    if (initResult < 0) {
-        sceClibPrintf("[CatalogParser] JSON initializer failed: 0x%08X\n", initResult);
-        if (zrifIdxFd >= 0) sceIoClose(zrifIdxFd);
-        return false;
-    }
-
-    // Values must be destroyed before terminating their allocator. The guard
-    // also covers malformed responses without changing cache recovery.
-    struct JsonLifetime {
-        sce::Json::Initializer& initializer;
-        ~JsonLifetime() { initializer.terminate(); }
-    } jsonLifetime{initializer};
-    sce::Json::Value root;
-    const uint64_t domStart=catalog_trace::nowUs();
-    const int parseResult = sce::Json::Parser::parse(root, path.c_str());
-    const uint64_t domEnd=catalog_trace::nowUs();
-    PSVA_TRACE_DURATION("parser_dom_end",domStart,
-        "rc="+std::to_string(parseResult));
-    if (parseResult < 0) {
-        sceClibPrintf("[CatalogParser] JSON parse failed: 0x%08X\n", parseResult);
-        if (zrifIdxFd >= 0) sceIoClose(zrifIdxFd);
-        return false;
-    }
-
-    const char* imagePrefix = imageCatalogPrefixForPath(path);
-    const uint64_t conversionStart=catalog_trace::nowUs();
-    const sce::Json::Array& applications = root.getArray();
+template<class Value>
+void decodeApplications(const Value& root, const char* imagePrefix,
+                        std::vector<ui::CatalogItem>& outItems, SceUID zrifIdxFd,
+                        uint32_t& zrifWritten) {
+    const auto& applications = root.getArray();
     const auto applicationCount = applications.size();
     const size_t initialReserve = catalog_parse::initialItemReserve(applicationCount);
     if (outItems.capacity() < initialReserve) outItems.reserve(initialReserve);
     PSVA_TRACE_EVENT("parser_conversion_begin","entries="+std::to_string(applicationCount));
     // Walk SDK arrays once rather than repeatedly indexing from the root.
     SceSize index = 0;
-    for (const sce::Json::Value& app : applications) {
+    for (const auto& app : applications) {
         const auto i = index++;
         ui::CatalogItem item;
 
         item.id = getString(app, "id");
         item.titleId = getString(app, "title_id", "tid");
         // Regional game IDs are grouped in title_ids rather than title_id.
-        const sce::Json::Value& regionIds = getCatalogField(app, "title_ids", "tids");
+        const auto& regionIds = getCatalogField(app, "title_ids", "tids");
         if (regionIds) {
             static const char* regions[] = {
                 "US", "EU", "JP", "AS", "ASIA", "AU", "KR", "CA", "CN", "TW",
@@ -435,10 +402,124 @@ bool CatalogParser::parseFile(const std::string& path, std::vector<ui::CatalogIt
         outItems.push_back(std::move(item));
     }
 
+}
+
+SceUID openCatalogSidecar(const std::string& path) {
+    const std::string index = path + ".zrifidx";
+    sceIoRemove(index.c_str());
+    return sceIoOpen(index.c_str(), SCE_O_WRONLY | SCE_O_CREAT | SCE_O_TRUNC, 0777);
+}
+
+// Limit the additional in-situ buffer on Vita. An oversized snapshot or a
+// reader/file error falls back to the existing SDK parser.
+constexpr std::size_t kFastHomebrewMaxBytes = 5 * 1024 * 1024;
+
+bool parseFastHomebrew(const std::string& path, std::vector<ui::CatalogItem>& outItems) {
+    const auto began = catalog_trace::nowUs();
+    SceIoStat st{};
+    if (sceIoGetstat(path.c_str(), &st) < 0 || st.st_size <= 0 ||
+        static_cast<uint64_t>(st.st_size) > kFastHomebrewMaxBytes) return false;
+    const auto size = static_cast<std::size_t>(st.st_size);
+    std::unique_ptr<char, decltype(&std::free)> bytes(
+        static_cast<char*>(std::malloc(size + YYJSON_PADDING_SIZE)), &std::free);
+    if (!bytes) return false;
+    const SceUID fd = sceIoOpen(path.c_str(), SCE_O_RDONLY, 0);
+    if (fd < 0) return false;
+    std::size_t used = 0;
+    while (used < size) {
+        const int count = sceIoRead(fd, bytes.get()+used, static_cast<SceSize>(size-used));
+        if (count <= 0) break;
+        used += static_cast<std::size_t>(count);
+    }
+    sceIoClose(fd);
+    if (used != size) return false;
+    std::memset(bytes.get()+size, 0, YYJSON_PADDING_SIZE);
+    const auto readEnd = catalog_trace::nowUs();
+    yyjson_read_err error{};
+    std::unique_ptr<yyjson_doc, decltype(&yyjson_doc_free)> doc(
+        yyjson_read_opts(bytes.get(), size, YYJSON_READ_INSITU, nullptr, &error), &yyjson_doc_free);
+    auto* root = yyjson_doc_get_root(doc.get());
+    if (!yyjson_is_arr(root)) return false;
+    const auto parsed = catalog_trace::nowUs();
+    const auto index = openCatalogSidecar(path);
+    uint32_t zrifWritten = 0;
+    decodeApplications(catalog_parse::FastJsonValue(root), "H", outItems, index, zrifWritten);
+    const auto decoded = catalog_trace::nowUs();
+    if (index >= 0) sceIoClose(index);
+    doc.reset();
+    bytes.reset();
+    const auto done = catalog_trace::nowUs();
+    diagnostics::log(std::string("[CatalogPerf] parser catalog=H engine=fast read_ms=") +
+        std::to_string((readEnd-began)/1000ULL) +
+        " dom_ms=" + std::to_string((parsed-readEnd)/1000ULL) +
+        " convert_ms=" + std::to_string((decoded-parsed)/1000ULL) +
+        " cleanup_ms=" + std::to_string((done-decoded)/1000ULL) +
+        " items=" + std::to_string(outItems.size()));
+    return !outItems.empty();
+}
+
+} // namespace
+
+bool CatalogParser::parseFile(const std::string& path, std::vector<ui::CatalogItem>& outItems) {
+    [[maybe_unused]] const uint64_t traceStarted=catalog_trace::nowUs();
+    PSVA_TRACE_EVENT("parser_begin","path="+path);
+    outItems.clear();
+
+    // Sidecar zRIF index next to the catalog JSON. Install looks up by URL so
+    // we never keep thousands of license strings in RAM (Vita Games OOM).
+    if (std::strcmp(imageCatalogPrefixForPath(path), "H") == 0) {
+        if (parseFastHomebrew(path, outItems)) return true;
+        diagnostics::log("[CatalogPerf] Homebrew fast parser unavailable; using SDK fallback");
+    }
+    const SceUID zrifIdxFd = openCatalogSidecar(path);
+    uint32_t zrifWritten = 0;
+
+    const int moduleResult = sceSysmoduleLoadModule(SCE_SYSMODULE_JSON);
+    if (moduleResult < 0) {
+        sceClibPrintf("[CatalogParser] Failed to load JSON module: 0x%08X\n", moduleResult);
+        if (zrifIdxFd >= 0) sceIoClose(zrifIdxFd);
+        return false;
+    }
+
+    VitaJsonAllocator allocator;
+    sce::Json::InitParameter params;
+    params.allocator = &allocator;
+    params.userData = nullptr;
+    params.bufSize = 64 * 1024;
+
+    sce::Json::Initializer initializer;
+    const int initResult = initializer.initialize(&params);
+    if (initResult < 0) {
+        sceClibPrintf("[CatalogParser] JSON initializer failed: 0x%08X\n", initResult);
+        if (zrifIdxFd >= 0) sceIoClose(zrifIdxFd);
+        return false;
+    }
+
+    // Values must be destroyed before terminating their allocator. The guard
+    // also covers malformed responses without changing cache recovery.
+    struct JsonLifetime {
+        sce::Json::Initializer& initializer;
+        ~JsonLifetime() { initializer.terminate(); }
+    } jsonLifetime{initializer};
+    sce::Json::Value root;
+    const uint64_t domStart=catalog_trace::nowUs();
+    const int parseResult = sce::Json::Parser::parse(root, path.c_str());
+    const uint64_t domEnd=catalog_trace::nowUs();
+    PSVA_TRACE_DURATION("parser_dom_end",domStart,
+        "rc="+std::to_string(parseResult));
+    if (parseResult < 0) {
+        sceClibPrintf("[CatalogParser] JSON parse failed: 0x%08X\n", parseResult);
+        if (zrifIdxFd >= 0) sceIoClose(zrifIdxFd);
+        return false;
+    }
+
+    const char* imagePrefix = imageCatalogPrefixForPath(path);
+    const uint64_t conversionStart = catalog_trace::nowUs();
+    decodeApplications(root, imagePrefix, outItems, zrifIdxFd, zrifWritten);
     const uint64_t conversionEnd = catalog_trace::nowUs();
     PSVA_TRACE_DURATION("parser_conversion_end",conversionStart,
         "loaded="+std::to_string(outItems.size())+
-        " entries="+std::to_string(applicationCount));
+        " entries="+std::to_string(root.getArray().size()));
     root.clear();
     if (zrifIdxFd >= 0) sceIoClose(zrifIdxFd);
     diagnostics::log(std::string("[CatalogPerf] parser catalog=") + imagePrefix +

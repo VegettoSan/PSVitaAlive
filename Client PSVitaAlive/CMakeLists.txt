@@ -64,6 +64,7 @@ set(SOURCES
   source/installer/queue_coordinator.cpp
   source/installer/psm_runtime_installer.cpp
   source/catalog/catalog_parser.cpp
+  third_party/yyjson/yyjson.c
   source/catalog/catalog_manager.cpp
   source/update/update_checker.cpp
   source/update/startup_update_manager.cpp
@@ -83,6 +84,10 @@ set(SOURCES
 )
 
 add_executable(${PROJECT_NAME} ${SOURCES})
+set_source_files_properties(third_party/yyjson/yyjson.c PROPERTIES
+  COMPILE_OPTIONS "-O2"
+  COMPILE_DEFINITIONS "YYJSON_DISABLE_WRITER=1;YYJSON_DISABLE_UTILS=1;YYJSON_DISABLE_INCR_READER=1;YYJSON_DISABLE_UNALIGNED_MEMORY_ACCESS=1"
+)
 
 # A staging build is opt-in. It never accepts a server URL or CA from the user
 # settings, catalog, network, or memory-card files. Nothing below is a secret.
@@ -190,6 +195,7 @@ target_include_directories(${PROJECT_NAME} PRIVATE
   ${CMAKE_SOURCE_DIR}/source
   ${CMAKE_CURRENT_SOURCE_DIR}/third_party/pkg2zip
   ${CMAKE_CURRENT_SOURCE_DIR}/third_party/qrcodegen
+  ${CMAKE_CURRENT_SOURCE_DIR}/third_party/yyjson
 )
 
 target_compile_options(${PROJECT_NAME} PRIVATE
@@ -333,6 +339,7 @@ add_custom_command(
     -a "../assets/network/sticker-ca.pem=network/sticker-ca.pem"
     -a "../assets/font=font"
     -a "../assets/mascots=mascots"
+    -a "../third_party/yyjson/LICENSE=licenses/yyjson.txt"
     -a "updater_eboot.bin=updater/eboot.bin"
     -a "updater_param.sfo=updater/param.sfo"
     -a "psm_runtime_driver.skprx=psm_runtime_driver.skprx"
@@ -352,6 +359,7 @@ add_custom_command(
     "${CMAKE_SOURCE_DIR}/assets/network/sticker-ca.pem"
     "${CMAKE_SOURCE_DIR}/assets/font"
     "${CMAKE_SOURCE_DIR}/assets/mascots"
+    "${CMAKE_CURRENT_SOURCE_DIR}/third_party/yyjson/LICENSE"
   COMMENT "Building vpk ${PROJECT_NAME}"
   VERBATIM
 )

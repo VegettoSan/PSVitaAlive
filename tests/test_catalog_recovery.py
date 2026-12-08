@@ -140,8 +140,8 @@ parse = soft.index("CatalogParser::parseFile(temp, fresh)", free_retired)
 assert detach < unlock < lower_priority < free_retired < parse
 assert "sceKernelChangeThreadPriority(thread, WORKER_PRIORITY)" in manager
 parser = (root / "source/catalog/catalog_parser.cpp").read_text(encoding="utf-8")
-assert "for (const sce::Json::Value& app : applications)" in parser
-assert "for (const sce::Json::Value& link : links)" in parser
+assert "for (const auto& app : applications)" in parser
+assert "for (const auto& link : links)" in parser
 assert "root[i]" not in parser
 assert "dom_ms=" in parser and "convert_ms=" in parser and "cleanup_ms=" in parser
 # Never rebuild install-path metadata during catalog publication. Both
@@ -155,14 +155,37 @@ detail = installed.split("void FullCatalogScreen::openInstalledDataMenu(", 1)[1]
 assert "if (!fromStorage && state_.catalog == CatalogType::Homebrew)" in detail
 assert detail.index("rebuildInstalledDataCandidates()") < detail.index("startInstalledDataOperation(-1)")
 
-# Only the warm Homebrew snapshot opts out of adaptive ranges; game
-# payloads/hard loading retain the previous default.
-assert "catalog != ui::CatalogType::Homebrew);" in soft
-assert "allowParallelRanges && (isArchive" in http
-assert "catalog != ui::CatalogType::Homebrew);" not in hard
+# The Vita still downloads the same source, now with adaptive ranges restored.
+assert "allowParallelRanges" not in http
+assert "ParallelArchiveOutcome::Segmented" in http
+# Fast validated decoding is restricted to Homebrew; SDK fallback remains.
+assert 'std::strcmp(imageCatalogPrefixForPath(path), "H") == 0' in parser
+assert "parseFastHomebrew(path, outItems)" in parser
+assert "sce::Json::Parser::parse(root, path.c_str())" in parser
+assert "YYJSON_READ_INSITU" in parser and "kFastHomebrewMaxBytes" in parser
+assert parser.count("decodeApplications(")==3
 # The visible old data is finally released in bounded frame slices.
 assert "retiredCatalogItems_ = std::move(allItems_);" in ui
 assert "retiredFilteredItems_ = std::move(items_);" in ui
 assert "drainRetiredItems(retiredCatalogItems_, 96 - removed, withinBudget)" in ui
 assert "[CatalogPerf] slow_frame after_swap=" in ui
 assert "catalogHandoffStartupDueUs = sceKernelGetProcessTimeWide() + 900000ULL;" in main
+
+
+# Exercise the real reader in the existing CI step without needing a Vita
+# toolchain or a network fetch for the pinned third-party source.
+import subprocess
+import tempfile
+vendor = root / "third_party/yyjson"
+with tempfile.TemporaryDirectory() as work:
+    obj = str(Path(work) / "yyjson.o")
+    exe = str(Path(work) / "test-fast-catalog")
+    subprocess.run(["cc", "-std=c99", "-O2", "-DYYJSON_DISABLE_WRITER=1",
+                    "-DYYJSON_DISABLE_UTILS=1", "-DYYJSON_DISABLE_INCR_READER=1",
+                    "-DYYJSON_DISABLE_UNALIGNED_MEMORY_ACCESS=1", "-c",
+                    str(vendor / "yyjson.c"), "-o", obj], check=True)
+    subprocess.run(["c++", "-std=c++17", "-Wall", "-Wextra", "-Werror",
+                    "-I", str(root / "include"), "-I", str(vendor),
+                    "tests/test_catalog_fast_json.cpp", obj, "-o", exe], check=True)
+    subprocess.run([exe], check=True)
+print("Fast Homebrew JSON compatibility fixtures passed")

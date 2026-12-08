@@ -18,6 +18,16 @@ const auto& field(const Object& object, const char* legacyKey,
     return object[compactKey];
 }
 
+// Adapt string access without creating an SDK string copy on the fast path.
+template<class Value>
+auto textData(const Value& value, int) -> decltype(value.string()) {
+    return value.string();
+}
+template<class Value>
+std::string textData(const Value& value, long) {
+    return value.getString().c_str();
+}
+
 // Limit accepted, nonempty strings, not raw array positions.
 template<class Value>
 void appendStrings(const Value& value, std::vector<std::string>& out,
@@ -29,7 +39,7 @@ void appendStrings(const Value& value, std::vector<std::string>& out,
     for (; out.size() < limit && it != end; ++it) {
         const auto& entry = *it;
         if (entry) {
-            std::string text = entry.getString().c_str();
+            std::string text = textData(entry, 0);
             if (!text.empty()) out.push_back(std::move(text));
         }
     }
