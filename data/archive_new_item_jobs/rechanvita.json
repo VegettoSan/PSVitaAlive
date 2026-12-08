@@ -1,0 +1,62 @@
+{
+  "app_id": "rechanvita",
+  "identifier": "psvitaalive-rechanvita",
+  "source_url": "https://github.com/steryo/ReChanVita/releases/download/v0.5/ReChanVita.vpk",
+  "files": {
+    "rechanvita v0.5.vpk": {
+      "size": 7157030,
+      "md5": "b6e631b8cd1c998889975ed215dffbf4",
+      "sha256": "1e3daf6ec286591dc871726aa1ea507c24d513d99f90ebcd9011dedb01e97189"
+    },
+    "icon0.png": {
+      "size": 4009,
+      "md5": "5a8a17e91985a1380137fd37aecd591b",
+      "sha256": "759b81c76394dd2112138fd3a6a09f903ca019fb8f26182418ad29796411abaf"
+    },
+    "shot_01.png": {
+      "size": 2859844,
+      "md5": "d6e1d06fe63524fd030d980937dc1086",
+      "sha256": "0d0e3d642553df8f507bba3251e621b25b585d21137f19a9bf41c4f054df9f68"
+    },
+    "shot_02.png": {
+      "size": 1571973,
+      "md5": "19929c3a0c6a03a253179ae959d1072b",
+      "sha256": "e9466d65a8c818f0a3a3cceb5b6109cd2c258a7a9dc798a6dea47da6a62bd3cd"
+    },
+    "shot_03.png": {
+      "size": 727246,
+      "md5": "7036a0fc76e8d78471d88bafeea09955",
+      "sha256": "6ea111798502d78e0277de70bb5b30dc26475d3dff4d97a39c9cda291b3fd1f0"
+    },
+    "SOURCES.txt": {
+      "size": 774,
+      "md5": "4505601b2a5cf9b4eac70a5fe1ea7390",
+      "sha256": "90ab09f7da8197e8560f7742943fd8d6b9473e9a7ae7166a2ce0d84dc6192dff"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rechanvita/759b81c76394dd2112138fd3a6a09f903ca019fb8f26182418ad29796411abaf.png": "icon0.png",
+    "https://raw.githubusercontent.com/steryo/ReChanVita/refs/tags/v0.5/res/screenshots/title.png": "shot_01.png",
+    "https://raw.githubusercontent.com/steryo/ReChanVita/refs/tags/v0.5/res/screenshots/hub.png": "shot_02.png",
+    "https://raw.githubusercontent.com/steryo/ReChanVita/refs/tags/v0.5/res/screenshots/level.png": "shot_03.png"
+  },
+  "attempted": [
+    "rechanvita v0.5.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-08T03:24:33+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "RCHN00684",
+    "name": "ReChanVita",
+    "search_title": "ReChanVita",
+    "version": "0.5",
+    "repo": "steryo/ReChanVita",
+    "tag": "v0.5",
+    "asset": "ReChanVita.vpk",
+    "url": "https://github.com/steryo/ReChanVita/releases/download/v0.5/ReChanVita.vpk",
+    "size": 7157030,
+    "sha256": "1e3daf6ec286591dc871726aa1ea507c24d513d99f90ebcd9011dedb01e97189",
+    "creator": "steryo"
+  }
+}
