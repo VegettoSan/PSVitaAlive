@@ -48,7 +48,7 @@
     "shot_03.png",
     "SOURCES.txt"
   ],
-  "status": "CREATING",
+  "status": "PUBLISHED_VERIFIED",
   "created_at": "2026-12-08T02:56:17+00:00",
   "source_spec": {
     "automatic": true,
@@ -63,5 +63,6 @@
     "size": 3413284,
     "sha256": "a59308c8293e8620851e10112ed7c0dafb864ee46253f0a62b8fa8f35ae7ae9c",
     "creator": "Sanya-arbuz"
-  }
+  },
+  "completed_at": "2026-12-08T04:46:15+00:00"
 }
