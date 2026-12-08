@@ -1,0 +1,44 @@
+{
+  "app_id": "demonstar-vita",
+  "identifier": "psvitaalive-demonstar-vita",
+  "source_url": "https://github.com/disp06/ps-vita-recomp-demonstar/releases/download/v1.0.4/DemonStar-v1.04.vpk",
+  "files": {
+    "demonstar-vita v1.0.4.vpk": {
+      "size": 30480032,
+      "md5": "68f91ff6a60deb54f14cea1051293c60",
+      "sha256": "fceba084f468f89e2a2838c563b1f33220e704bb877ee577e6ba24cd7fa3dda4"
+    },
+    "icon0.png": {
+      "size": 5174,
+      "md5": "737bcc82e0119842f9a3c2825974dc91",
+      "sha256": "3d560db3d05a384e7092e8361b3495fbad18a978ce0f2a3ed77a03b2fe6fe79e"
+    },
+    "SOURCES.txt": {
+      "size": 475,
+      "md5": "53e48ca7403670df511cd1cf400b06fb",
+      "sha256": "e1a401c2e1929e52ce8f6cad86d13f2af376464a4383a840897b2530a5e1ef25"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/demonstar-vita/icon0.png": "icon0.png"
+  },
+  "attempted": [
+    "demonstar-vita v1.0.4.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-08T00:37:46+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "DMST00001",
+    "name": "DemonStar + Secret Missions 1",
+    "search_title": "DemonStar   Secret Missions 1",
+    "version": "1.0.4",
+    "repo": "disp06/ps-vita-recomp-demonstar",
+    "tag": "v1.0.4",
+    "asset": "DemonStar-v1.04.vpk",
+    "url": "https://github.com/disp06/ps-vita-recomp-demonstar/releases/download/v1.0.4/DemonStar-v1.04.vpk",
+    "size": 30480032,
+    "sha256": "fceba084f468f89e2a2838c563b1f33220e704bb877ee577e6ba24cd7fa3dda4",
+    "creator": "disp06"
+  }
+}
