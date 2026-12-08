@@ -540,6 +540,9 @@
     "BREWW0001": {
       "version": "v.1.0"
     },
+    "BRMA00001": {
+      "version": "1.5.0"
+    },
     "BRND00001": {
       "version": "0.0.1"
     },
@@ -3182,6 +3185,9 @@
     },
     "RKYCASTLE": {
       "version": "v.1.1"
+    },
+    "RLYM00001": {
+      "version": "1.3.0"
     },
     "RLYX00002": {
       "version": "v.1.03"
