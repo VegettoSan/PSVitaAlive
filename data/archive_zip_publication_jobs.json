@@ -312,8 +312,9 @@
         "aitd-series-engine-vita v0.7.2--zip-b459fbcbd08a2a37.vpk",
         "aitd-series-engine-vita v0.7.2--zip-b459fbcbd08a2a37-SOURCES.txt"
       ],
-      "status": "TRANSFERRING",
-      "created_at": "2026-12-08T17:40:33+00:00"
+      "status": "PUBLISHED_VERIFIED",
+      "created_at": "2026-12-08T17:40:33+00:00",
+      "completed_at": "2026-12-08T17:52:31+00:00"
     }
   }
 }
