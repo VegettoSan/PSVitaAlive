@@ -1,19 +1,6 @@
 {
   "schema_version": 1,
-  "pending": {
-    "eb37f4c5cf941c07bfd76cb458d5751e1f5c41c90472cf3c5e398cc1a5b7f060": {
-      "app_id": "achtung-die-kurve-vita",
-      "identifier": "psvitaalive-achtung-die-kurve-vita",
-      "filename": "media_97e0644252031c1a9aa1025c6e15a0cf098409afc625290d17fa785d3eb7866c.png",
-      "source_url": "https://raw.githubusercontent.com/rsn8887/AchtungDieKurve/5ef8d52dffa41c3552694c15614bd56766d9fd80/Screenshots/Achtung_Die_Kurve_Screenshot_2.png",
-      "info": {
-        "size": 501938,
-        "md5": "ba21b0c8e5c4a96276e5674910cd2ebd",
-        "sha256": "97e0644252031c1a9aa1025c6e15a0cf098409afc625290d17fa785d3eb7866c"
-      },
-      "created_at": "2026-12-08T13:30:12+00:00"
-    }
-  },
+  "pending": {},
   "completed": {
     "e47bea4d6998a23afd7ae2a479d192a5a78929993c1c68676fe5e5d77ebbcbfe": {
       "app_id": "crosscraft-classic",
@@ -78,6 +65,14 @@
       "source_url": "https://raw.githubusercontent.com/rsn8887/AchtungDieKurve/5ef8d52dffa41c3552694c15614bd56766d9fd80/Screenshots/Achtung_Die_Kurve_Screenshot_1.png",
       "sha256": "2a69f9e43557951309989c93025cc31ba6d1d3c8da880a631e73643ad70ca12c",
       "completed_at": "2026-12-08T13:33:12+00:00"
+    },
+    "eb37f4c5cf941c07bfd76cb458d5751e1f5c41c90472cf3c5e398cc1a5b7f060": {
+      "app_id": "achtung-die-kurve-vita",
+      "identifier": "psvitaalive-achtung-die-kurve-vita",
+      "filename": "media_97e0644252031c1a9aa1025c6e15a0cf098409afc625290d17fa785d3eb7866c.png",
+      "source_url": "https://raw.githubusercontent.com/rsn8887/AchtungDieKurve/5ef8d52dffa41c3552694c15614bd56766d9fd80/Screenshots/Achtung_Die_Kurve_Screenshot_2.png",
+      "sha256": "97e0644252031c1a9aa1025c6e15a0cf098409afc625290d17fa785d3eb7866c",
+      "completed_at": "2026-12-08T13:33:16+00:00"
     }
   }
 }
