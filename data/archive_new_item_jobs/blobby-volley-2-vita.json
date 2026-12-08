@@ -1,0 +1,62 @@
+{
+  "app_id": "blobby-volley-2-vita",
+  "identifier": "psvitaalive-blobby-volley-2-vita",
+  "source_url": "https://github.com/Sanya-arbuz/blobbyvolley2/releases/download/v1.0/blobby.vpk",
+  "files": {
+    "blobby-volley-2-vita v1.0.vpk": {
+      "size": 3413284,
+      "md5": "0aff511a1cda43c4c0a41f65ea6aef74",
+      "sha256": "a59308c8293e8620851e10112ed7c0dafb864ee46253f0a62b8fa8f35ae7ae9c"
+    },
+    "icon0.png": {
+      "size": 8467,
+      "md5": "c3d3bee530f7507f71e972236e586c28",
+      "sha256": "65fa2c2dc7a0134cd740d8d90a26c010b76dabbd0d5ed08c2759466989441835"
+    },
+    "shot_01.png": {
+      "size": 995012,
+      "md5": "2f192660ef9a4b9b0b104797dae30594",
+      "sha256": "63e83b5920a8a6542eec99f080e71fe31d9ff52d370072cf2d338fee24416810"
+    },
+    "shot_02.png": {
+      "size": 996139,
+      "md5": "9fce94cac0b71365469f493c431419be",
+      "sha256": "1d5bb6cf659f8d35bb108d1cdc941ca190f186f0662675a848d60e4b0cf1233d"
+    },
+    "shot_03.png": {
+      "size": 992144,
+      "md5": "f80b33d7a7bc8e2e200c7106a452f4f1",
+      "sha256": "ff5e9ef877c663ef3661b26f368878c0a8f8b6b356a4ccdad7a26880fe48de77"
+    },
+    "SOURCES.txt": {
+      "size": 827,
+      "md5": "1602a90bbab3a0621c5c4d713cddde84",
+      "sha256": "14d4fb5b5f54d5ed97149ee3cfe59193d7c37b3ca1ba1bd6d456361384317c87"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/blobby-volley-2-vita/65fa2c2dc7a0134cd740d8d90a26c010b76dabbd0d5ed08c2759466989441835.png": "icon0.png",
+    "https://raw.githubusercontent.com/Sanya-arbuz/blobbyvolley2/refs/tags/v1.0/screenshots/serve.png": "shot_01.png",
+    "https://raw.githubusercontent.com/Sanya-arbuz/blobbyvolley2/refs/tags/v1.0/screenshots/rally.png": "shot_02.png",
+    "https://raw.githubusercontent.com/Sanya-arbuz/blobbyvolley2/refs/tags/v1.0/screenshots/jump.png": "shot_03.png"
+  },
+  "attempted": [
+    "blobby-volley-2-vita v1.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-08T02:56:17+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "BLOB00001",
+    "name": "Blobby Volley 2",
+    "search_title": "Blobby Volley 2",
+    "version": "1.0",
+    "repo": "Sanya-arbuz/blobbyvolley2",
+    "tag": "v1.0",
+    "asset": "blobby.vpk",
+    "url": "https://github.com/Sanya-arbuz/blobbyvolley2/releases/download/v1.0/blobby.vpk",
+    "size": 3413284,
+    "sha256": "a59308c8293e8620851e10112ed7c0dafb864ee46253f0a62b8fa8f35ae7ae9c",
+    "creator": "Sanya-arbuz"
+  }
+}
