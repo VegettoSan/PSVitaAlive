@@ -1,0 +1,37 @@
+{
+  "app_id": "flashvita",
+  "identifier": "psvitaalive-flashvita",
+  "source_url": "https://github.com/robin994/FlashVita/releases/download/v0.15.31-alpha.1/FlashVita-v0.15.31-alpha.1.vpk",
+  "files": {
+    "flashvita v0.15.31-alpha.1.vpk": {
+      "size": 4410636,
+      "md5": "33f8751fadf3342060771b9f436491d2",
+      "sha256": "44bb9cf5f9983494b6e7e8e187c072fb56b45b6fce8864dfc754cfe708c098c0"
+    },
+    "SOURCES.txt": {
+      "size": 350,
+      "md5": "95c9f2b38bf8c8d58ecd2fd49c247561",
+      "sha256": "1e38d184a32a1dad13d166ea87addcdad506e67bc14f2709e5941b5e0ff02eff"
+    }
+  },
+  "media": {},
+  "attempted": [
+    "flashvita v0.15.31-alpha.1.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-08T01:59:46+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "FLASHVITA",
+    "name": "FlashVita",
+    "search_title": "FlashVita",
+    "version": "0.15.31-alpha.1",
+    "repo": "robin994/FlashVita",
+    "tag": "v0.15.31-alpha.1",
+    "asset": "FlashVita-v0.15.31-alpha.1.vpk",
+    "url": "https://github.com/robin994/FlashVita/releases/download/v0.15.31-alpha.1/FlashVita-v0.15.31-alpha.1.vpk",
+    "size": 4410636,
+    "sha256": "44bb9cf5f9983494b6e7e8e187c072fb56b45b6fce8864dfc754cfe708c098c0",
+    "creator": "robin994"
+  }
+}
