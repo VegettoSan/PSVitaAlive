@@ -53,7 +53,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/burnoutdominator-vita/e25eb82d93cc2b6802586e9934f1dc1cb47d55835bd1cf947424b6fe517e424c.jpg": "shot_05.jpg"
   },
   "attempted": [
-    "burnoutdominator-vita v0.0.1.vpk"
+    "burnoutdominator-vita v0.0.1.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-08T01:58:25+00:00",
