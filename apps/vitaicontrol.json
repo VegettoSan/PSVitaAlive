@@ -16,19 +16,19 @@
   "v": "1.10",
   "vd": "2026-12-07",
   "sz": 156187,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitaicontrol/a3ea1ab035eadf2381fcf4d596d62e1c066462368c9fd729f7a5fb428a5e596a.png",
+  "ic": "https://archive.org/download/psvitaalive-vitaicontrol/icon0.png",
   "su": "https://github.com/hide1983/vitaIcontrol",
   "rp": "https://github.com/hide1983/vitaIcontrol/releases/tag/v1.10",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/hide1983/vitaIcontrol/releases/download/v1.10/VitaIControl.vpk",
+      "u": "https://archive.org/download/psvitaalive-vitaicontrol/vitaicontrol%20v1.10.vpk",
       "sz": 156187,
       "rec": true
     }
   ],
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitaicontrol/a3ea1ab035eadf2381fcf4d596d62e1c066462368c9fd729f7a5fb428a5e596a.png"
+    "https://archive.org/download/psvitaalive-vitaicontrol/icon0.png"
   ]
 }
