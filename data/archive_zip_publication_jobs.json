@@ -264,7 +264,8 @@
         }
       },
       "attempted": [
-        "aitd-series-engine-vita v0.7.0--zip-a2eeedcb997348c3.vpk"
+        "aitd-series-engine-vita v0.7.0--zip-a2eeedcb997348c3.vpk",
+        "aitd-series-engine-vita v0.7.0--zip-a2eeedcb997348c3-SOURCES.txt"
       ],
       "status": "CREATING",
       "created_at": "2026-12-08T03:03:15+00:00"
