@@ -1,0 +1,44 @@
+{
+  "app_id": "vitals-tls-vita",
+  "identifier": "psvitaalive-vitals-tls-vita",
+  "source_url": "https://github.com/nyirsh/vitals/releases/download/2.4/psv-vitals-app.vpk",
+  "files": {
+    "vitals-tls-vita v2.4.vpk": {
+      "size": 3910370,
+      "md5": "215d727b7e611646ae284db603b8d052",
+      "sha256": "ca702b8083bf5d719146c4a38de19c8aa60a9917d0f807f9ebc29ab822eb9343"
+    },
+    "icon0.png": {
+      "size": 2841,
+      "md5": "0c34f282afc432a65d7db951b27e9cdb",
+      "sha256": "e7fcb97fea63f488d170b13db16aabcdcbd1c44c8bbf9b60535535d4bd788169"
+    },
+    "SOURCES.txt": {
+      "size": 468,
+      "md5": "bfecaccaafc4b491614911fb228dff01",
+      "sha256": "84913cd13a56ba9b18537aa3919cdebb0b5093ecca813b7c48546681e6bf154f"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitals-tls-vita/e7fcb97fea63f488d170b13db16aabcdcbd1c44c8bbf9b60535535d4bd788169.png": "icon0.png"
+  },
+  "attempted": [
+    "vitals-tls-vita v2.4.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-08T02:35:16+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "VITALS001",
+    "name": "vitals",
+    "search_title": "vitals",
+    "version": "2.4",
+    "repo": "nyirsh/vitals",
+    "tag": "2.4",
+    "asset": "psv-vitals-app.vpk",
+    "url": "https://github.com/nyirsh/vitals/releases/download/2.4/psv-vitals-app.vpk",
+    "size": 3910370,
+    "sha256": "ca702b8083bf5d719146c4a38de19c8aa60a9917d0f807f9ebc29ab822eb9343",
+    "creator": "Davide Villa, devnoname120"
+  }
+}
