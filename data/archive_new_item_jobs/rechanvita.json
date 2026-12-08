@@ -41,7 +41,8 @@
     "https://raw.githubusercontent.com/steryo/ReChanVita/refs/tags/v0.5/res/screenshots/level.png": "shot_03.png"
   },
   "attempted": [
-    "rechanvita v0.5.vpk"
+    "rechanvita v0.5.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-08T03:24:33+00:00",
