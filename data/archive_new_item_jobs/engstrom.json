@@ -23,7 +23,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/engstrom/042bb523b248ba2418a8018a31f874f0490434705b1463b0672574d9960d8d4c.png": "icon0.png"
   },
   "attempted": [
-    "engstrom v0.1.1.vpk"
+    "engstrom v0.1.1.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-08T03:31:59+00:00",
