@@ -48,18 +48,6 @@
       "title_id": "SILH00003",
       "sha256": "32b2543793512318360797f79703c822eda4a5e50a1e47f41be0550c4d81bf45",
       "md5": "df14c3cb5208ec9b090d554b413b584d"
-    },
-    "mushihimesama-vita": {
-      "version": "1.01",
-      "source_url": "https://github.com/nahucirujano/mushihimesama-vita/releases/download/v1.01/Mushihimesama_1.01.vpk",
-      "archive_identifier": "psvitaalive-mushihimesama-vita",
-      "filename": "mushihimesama-vita v1.01.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-08T17:28:34+00:00",
-      "size_bytes": 13090775,
-      "title_id": "BUGP00001",
-      "sha256": "b2c2bbbf6c1caebc15e3b680af59e2b06fe2991681fca46a8eeb2c6e4e1b21a5",
-      "md5": "2be9ae33c3c71184de1730fb17b7c27a"
     }
   },
   "superseded": {
