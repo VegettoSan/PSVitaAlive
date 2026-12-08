@@ -48,18 +48,6 @@
       "title_id": "SILH00003",
       "sha256": "32b2543793512318360797f79703c822eda4a5e50a1e47f41be0550c4d81bf45",
       "md5": "df14c3cb5208ec9b090d554b413b584d"
-    },
-    "pokemon-soulsilver-vita": {
-      "version": "0.9.5",
-      "source_url": "https://github.com/Arfatnaik0/CLN-Pokemon-HGSS-PSvita/releases/download/v0.9.5/Pokemon-SoulSilver-v0.9.5.vpk",
-      "archive_identifier": "psvitaalive-pokemon-soulsilver-vita",
-      "filename": "pokemon-soulsilver-vita v0.9.5.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-08T17:47:50+00:00",
-      "size_bytes": 68136032,
-      "title_id": "PKMNSS001",
-      "sha256": "2a391809aec1784c343ffaef27242807102908fc31f6b7a33a282872f016fb78",
-      "md5": "91f6a581f484b3da0ef0b194ee8d729c"
     }
   },
   "superseded": {
