@@ -16,19 +16,19 @@
   "v": "1.0",
   "vd": "2026-10-10",
   "sz": 1466555,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/music-vita/c93893e0fdc753f3bc488be6d236834b756b33a79b6c68b9a19b86f01b9095a1.png",
+  "ic": "https://archive.org/download/psvitaalive-music-vita/icon0.png",
   "su": "https://github.com/bvilleretro/music-vita",
   "rp": "https://github.com/bvilleretro/music-vita/releases/tag/v1.0",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/bvilleretro/music-vita/releases/download/v1.0/MusicVita-v1.0.vpk",
+      "u": "https://archive.org/download/psvitaalive-music-vita/music-vita%20v1.0.vpk",
       "sz": 1466555,
       "rec": true
     }
   ],
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/music-vita/c93893e0fdc753f3bc488be6d236834b756b33a79b6c68b9a19b86f01b9095a1.png"
+    "https://archive.org/download/psvitaalive-music-vita/icon0.png"
   ]
 }
