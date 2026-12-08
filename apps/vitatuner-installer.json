@@ -13,17 +13,17 @@
   ],
   "req": "Required modules are bundled. Review the installer’s config preview and resolve any conflicts with existing clock plugins before applying changes.",
   "st": "Verified",
-  "v": "0.45",
+  "v": "0.46.2",
   "vd": "2026-12-08",
-  "sz": 291962,
+  "sz": 297504,
   "su": "https://github.com/WolffsRoom/VitaTuner",
-  "rp": "https://github.com/WolffsRoom/VitaTuner/releases/tag/v0.45-alpha.1",
+  "rp": "https://github.com/WolffsRoom/VitaTuner/releases/tag/v0.46.2-alpha.2",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/WolffsRoom/VitaTuner/releases/download/v0.45-alpha.1/VitaTuner-Installer-v0.45.vpk",
-      "sz": 291962,
+      "u": "https://github.com/WolffsRoom/VitaTuner/releases/download/v0.46.2-alpha.2/VitaTuner-Installer-v0.46.2.vpk",
+      "sz": 297504,
       "rec": true
     },
     {
