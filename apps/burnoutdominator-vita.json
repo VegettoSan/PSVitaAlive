@@ -1,0 +1,44 @@
+{
+  "id": "burnoutdominator-vita",
+  "tid": "BRND00001",
+  "n": "Burnout Dominator 2.0",
+  "d": "Native port of Burnout Dominator (PSP) to the PS Vita, by static recompilation",
+  "ld": "A native port of **Burnout Dominator** (PSP) to the PS Vita, made by statically recompiling the game's PSP executable to ARM code with PSPRecomp. This is not an emulator: the game's code runs natively, with its own renderer on the Vita's GXM, and sound, movies and saves rebuilt for the Vita.",
+  "aids": [
+    "lab0ulange"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- Put your own ISO/CSO (ULES00703) in ux0:pspemu/ISO/, install the VPK with VitaShell, start Burnout Dominator 2.0: the first launch installs the game from your ISO, once. About 1.1 GB free needed on ux0:. See the README (https://github.com/LAB0ULANGE/BurnoutDominator-Vita#readme).\n- A PS Vita / PS TV on HENkaku / Ensō, with VitaShell (https://github.com/TheOfficialFloW/VitaShell)\n- ur0:data/external/. The game's shaders ship compiled; it is only a fallback.\n- ur0:data/external/libshacccg.suprx.\n- About 1.1 GB free on ux0:\n- Put your Burnout Dominator ISO or CSO in ux0:pspemu/ISO/ (where\n- If no ISO is found, the game tells you: copy it to ux0:pspemu/ISO/ and start",
+  "st": "Archive",
+  "v": "0.0.1",
+  "vd": "2026-12-07",
+  "sz": 16473502,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/burnoutdominator-vita/cd2aa8d2193a4cb7eeeb7527d2d5e1fc6f603bb0d9d09507a6bcc648dbee3710.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/burnoutdominator-vita/a3ae9902d96f42482731b46da43a937e3bc7c6894a34218fce69fccfd876acef.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/burnoutdominator-vita/e18c492820c3ede9790052e4b7c6c7135a5e337156a679f196ddf74beb5ceae4.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/burnoutdominator-vita/1a585a795c8d5e5e6009a5d02037fe17a932048bcae460b2d0f39452dc447dbe.jpg",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/burnoutdominator-vita/58522b2ea49d70d96468ea09d58a032288c2d11a81a5c6966441c9d91df15e9f.jpg",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/burnoutdominator-vita/e25eb82d93cc2b6802586e9934f1dc1cb47d55835bd1cf947424b6fe517e424c.jpg"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1487595461",
+  "su": "https://github.com/LAB0ULANGE/BurnoutDominator-Vita",
+  "rp": "https://github.com/LAB0ULANGE/BurnoutDominator-Vita/releases/tag/v0.0.1",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/LAB0ULANGE/BurnoutDominator-Vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/LAB0ULANGE/BurnoutDominator-Vita/releases/download/v0.0.1/BurnoutDominator-Vita-0.0.1.vpk",
+      "rec": true
+    }
+  ]
+}

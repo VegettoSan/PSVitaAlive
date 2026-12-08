@@ -1,0 +1,40 @@
+{
+  "id": "flashvita",
+  "tid": "FLASHVITA",
+  "n": "FlashVita",
+  "d": "FlashVita is an experimental native Flash/SWF player for PlayStation Vita.",
+  "ld": "FlashVita is an experimental native Flash/SWF player for PlayStation Vita.",
+  "aids": [
+    "robin994"
+  ],
+  "cid": "utilities",
+  "sids": [
+    "launcher"
+  ],
+  "req": "- Copy your legally obtained .swf files to ux0:data/FlashVita/games/.\n- Games that need external files can use ux0:data/FlashVita/gamefiles/<game>/. See the README for directory examples, data/ overrides and origin.override.txt.",
+  "st": "Archive",
+  "v": "0.15.31-alpha.1",
+  "vd": "2026-09-28",
+  "sz": 4410636,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/utilities.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/utilities.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1387982908",
+  "su": "https://github.com/robin994/FlashVita",
+  "rp": "https://github.com/robin994/FlashVita/releases/tag/v0.15.31-alpha.1",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/robin994/FlashVita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/robin994/FlashVita/releases/download/v0.15.31-alpha.1/FlashVita-v0.15.31-alpha.1.vpk",
+      "rec": true
+    }
+  ]
+}
