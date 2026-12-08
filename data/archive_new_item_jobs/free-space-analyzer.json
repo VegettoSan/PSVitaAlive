@@ -27,7 +27,7 @@
     "icon0.png",
     "SOURCES.txt"
   ],
-  "status": "CREATING",
+  "status": "PUBLISHED_VERIFIED",
   "created_at": "2026-12-08T04:13:52+00:00",
   "source_spec": {
     "automatic": true,
@@ -42,5 +42,6 @@
     "size": 117318,
     "sha256": "2b4299f0bc135268edf659f0a90b79d403e6399aeea4f1ae0c85919b69819e08",
     "creator": "theheroGAC"
-  }
+  },
+  "completed_at": "2026-12-08T13:26:05+00:00"
 }
