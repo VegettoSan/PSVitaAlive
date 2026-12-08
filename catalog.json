@@ -132,7 +132,7 @@
     "v": "0.7.0",
     "vd": "2026-12-07",
     "sz": 726616,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/aitd-series-engine-vita/c6ea1feec5c77c470d793af3e7a4c757488a11518b72ab7e46911a7ff3853294.png",
+    "ic": "https://archive.org/download/psvitaalive-aitd-series-engine-vita/media_c6ea1feec5c77c470d793af3e7a4c757488a11518b72ab7e46911a7ff3853294.png",
     "su": "https://github.com/xesf/aitd",
     "rp": "https://github.com/xesf/aitd/releases/tag/v0.7.0",
     "l": [
@@ -144,7 +144,7 @@
       }
     ],
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/aitd-series-engine-vita/c6ea1feec5c77c470d793af3e7a4c757488a11518b72ab7e46911a7ff3853294.png"
+      "https://archive.org/download/psvitaalive-aitd-series-engine-vita/media_c6ea1feec5c77c470d793af3e7a4c757488a11518b72ab7e46911a7ff3853294.png"
     ]
   },
   {
@@ -1287,20 +1287,20 @@
     "v": "2.1.1",
     "vd": "2026-12-06",
     "sz": 3810252,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gish-revibed-vita/b70cc6432184f9845735478632c0b49de4954d981f0fe603f4a150d80b113dfd.png",
+    "ic": "https://archive.org/download/psvitaalive-gish-revibed-vita/icon0.png",
     "su": "https://github.com/AGTS10k/Gish-vita-revibed",
     "rp": "https://github.com/AGTS10k/Gish-vita-revibed/releases/tag/vita-2.1.1-revibed",
     "l": [
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/AGTS10k/Gish-vita-revibed/releases/download/vita-2.1.1-revibed/Gish.vpk",
+        "u": "https://archive.org/download/psvitaalive-gish-revibed-vita/gish-revibed-vita%20v2.1.1.vpk",
         "sz": 3810252,
         "rec": true
       }
     ],
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gish-revibed-vita/b70cc6432184f9845735478632c0b49de4954d981f0fe603f4a150d80b113dfd.png"
+      "https://archive.org/download/psvitaalive-gish-revibed-vita/icon0.png"
     ]
   },
   {
@@ -19284,20 +19284,20 @@
     "v": "1.0",
     "vd": "2026-10-10",
     "sz": 1466555,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/music-vita/c93893e0fdc753f3bc488be6d236834b756b33a79b6c68b9a19b86f01b9095a1.png",
+    "ic": "https://archive.org/download/psvitaalive-music-vita/icon0.png",
     "su": "https://github.com/bvilleretro/music-vita",
     "rp": "https://github.com/bvilleretro/music-vita/releases/tag/v1.0",
     "l": [
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/bvilleretro/music-vita/releases/download/v1.0/MusicVita-v1.0.vpk",
+        "u": "https://archive.org/download/psvitaalive-music-vita/music-vita%20v1.0.vpk",
         "sz": 1466555,
         "rec": true
       }
     ],
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/music-vita/c93893e0fdc753f3bc488be6d236834b756b33a79b6c68b9a19b86f01b9095a1.png"
+      "https://archive.org/download/psvitaalive-music-vita/icon0.png"
     ]
   },
   {
