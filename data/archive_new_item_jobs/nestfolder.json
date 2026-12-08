@@ -23,7 +23,8 @@
     "https://raw.githubusercontent.com/emrhky/nestfolder/main/installer/sce_sys/icon0.png": "icon0.png"
   },
   "attempted": [
-    "nestfolder v1.0.3.vpk"
+    "nestfolder v1.0.3.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-08T13:28:14+00:00",
