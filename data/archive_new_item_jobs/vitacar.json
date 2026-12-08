@@ -47,7 +47,8 @@
     "https://raw.githubusercontent.com/inigosui/VitaCar/refs/tags/v0.6.0/docs/capturas/inicio.png": "shot_04.png"
   },
   "attempted": [
-    "vitacar v0.6.0.vpk"
+    "vitacar v0.6.0.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-08T04:16:03+00:00",
