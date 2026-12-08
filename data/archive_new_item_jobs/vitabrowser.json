@@ -16,7 +16,8 @@
   },
   "media": {},
   "attempted": [
-    "vitabrowser v0.15.vpk"
+    "vitabrowser v0.15.vpk",
+    "SOURCES.txt"
   ],
   "status": "CREATING",
   "created_at": "2026-12-08T13:20:05+00:00",
