@@ -23,7 +23,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitals-tls-vita/e7fcb97fea63f488d170b13db16aabcdcbd1c44c8bbf9b60535535d4bd788169.png": "icon0.png"
   },
   "attempted": [
-    "vitals-tls-vita v2.4.vpk"
+    "vitals-tls-vita v2.4.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-08T02:35:16+00:00",
