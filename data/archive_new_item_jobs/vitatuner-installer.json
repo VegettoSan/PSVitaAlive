@@ -16,7 +16,8 @@
   },
   "media": {},
   "attempted": [
-    "vitatuner-installer v0.46.2.vpk"
+    "vitatuner-installer v0.46.2.vpk",
+    "SOURCES.txt"
   ],
   "status": "CREATING",
   "created_at": "2026-12-08T13:26:37+00:00",
