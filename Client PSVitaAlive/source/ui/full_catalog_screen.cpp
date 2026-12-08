@@ -17157,36 +17157,40 @@ void FullCatalogScreen::drawPspSetupOverlay() {
             vita2d_draw_rectangle(px + w - 3, py, 3, h, ACCENT);
         }
     };
+    const int fontPercent = getUiFontScalePercent();
     const auto line = [&](int px, int baseline, int maxW, float scale, unsigned color,
                           const char* label, bool centered = false) {
-        const int measured = uiTextWidth(&font_, scale, label);
-        if (measured > maxW) scale *= static_cast<float>(maxW - 2) / measured;
-        const int offset = centered ? (maxW - uiTextWidth(&font_, scale, label)) / 2 : 0;
+        scale = textScale(scale, fontPercent);
+        int measured = uiTextWidth(&font_, scale, label);
+        for (int i = 0; measured > maxW && i < 4; ++i) {
+            scale *= static_cast<float>(maxW - 4) / measured;
+            measured = uiTextWidth(&font_, scale, label);
+        }
+        const int offset = centered ? (maxW - measured) / 2 : 0;
         uiDrawText(&font_, px + offset, baseline, color, scale, label);
     };
-    const auto paragraph = [&](int px, int baseline, int maxW, int maxLines, unsigned color,
+    const auto paragraph = [&](int px, int baseline, int maxW, unsigned color,
                                const char* label) {
-        float scale = .96f;
-        auto lines = wrapTextToWidth(&font_, scale, label, maxW);
-        while (static_cast<int>(lines.size()) > maxLines && scale > .70f) {
-            scale -= .03f;
-            lines = wrapTextToWidth(&font_, scale, label, maxW);
-        }
-        int count = 0;
-        for (const auto& part : lines) {
-            if (count == maxLines) break;
-            line(px, baseline + count++ * 20, maxW, scale, color, part.c_str());
+        const auto lines = descriptionLines(label, maxW, [&](std::string_view part) {
+            const std::string buffer(part);
+            return uiTextWidth(&font_, textScale(descriptionScale, fontPercent), buffer.c_str());
+        });
+        const std::string first(lines.first);
+        line(px, baseline, maxW, descriptionScale, color, first.c_str());
+        if (!lines.second.empty()) {
+            const std::string second(lines.second);
+            line(px, baseline + descriptionLeading, maxW, descriptionScale, color, second.c_str());
         }
     };
     const auto heading = [&](int choice, const char* label) {
         const int top = y + bounds(choice).y;
-        line(x + padding + 2, top - 7, innerW, .89f, TEXT, label);
+        line(x + padding + 3, top + headingOffset, innerW, .75f, SILVER, label);
     };
 
     panel(skin::ui_atlas::ui_dialog, x, y, width, height, SURFACE2);
-    vita2d_draw_rectangle(x + padding, y + 80, innerW, 1, withAlpha(DIM, 90));
-    line(x + padding, y + 40, innerW, 1.35f, WHITE, L(TID::PspSetupTitle));
-    line(x + padding, y + 67, innerW, .92f, TEXT, L(TID::PspSetupIntro));
+    vita2d_draw_rectangle(x + padding, y + 78, innerW, 1, withAlpha(DIM, 110));
+    line(x + padding, y + 36, innerW, 1.24f, WHITE, L(TID::PspSetupTitle));
+    line(x + padding, y + 64, innerW, .87f, TEXT, L(TID::PspSetupIntro));
 
     const bool selected[] = {!adrenaline, adrenaline,
         pspSetupMedia_ == ::psvitaalive::PspMediaFormat::Folder,
@@ -17204,7 +17208,7 @@ void FullCatalogScreen::drawPspSetupOverlay() {
         heading(Folder, L("PSP_SETUP_FORMAT_SECTION"));
         heading(Ux0, L("PSP_STORAGE_DESTINATION"));
     } else if (!pluginsStatus_.nopspemudrmKern || !pluginsStatus_.nopspemudrmUser) {
-        paragraph(x + padding + 12, y + 254, innerW - 24, 3,
+        paragraph(x + padding + cardInset, y + 252, innerW - 2 * cardInset,
                   RGBA8(255, 176, 64, 255), L(TID::PspSetupLiveAreaBlocked));
     }
 
@@ -17218,7 +17222,8 @@ void FullCatalogScreen::drawPspSetupOverlay() {
               px, py, r.w, r.h, focused ? SURFACE2 : SURFACE);
         if (focused) drawFocus(px, py, r.w, r.h);
         if (action) {
-            line(px + 12, py + 34, r.w - 24, 1.06f, WHITE, titles[choice], true);
+            line(px + cardInset, py + actionBaseline, r.w - 2 * cardInset,
+                 titleScale, WHITE, titles[choice], true);
             continue;
         }
 
@@ -17233,11 +17238,14 @@ void FullCatalogScreen::drawPspSetupOverlay() {
                     vita2d_draw_rectangle(px + r.w - 30 + i, py + 25 - i, 2, 2, ACCENT);
             }
         }
-        line(px + 15, py + 28, r.w - 64, 1.08f, WHITE, titles[choice]);
-        paragraph(px + 15, py + 46, r.w - 30, choice >= Ux0 ? 1 : 2, TEXT, descriptions[choice]);
+        line(px + cardInset, py + titleBaseline, r.w - cardInset - 50,
+             titleScale, WHITE, titles[choice]);
+        paragraph(px + cardInset, py + firstDescriptionBaseline, r.w - 2 * cardInset,
+                  TEXT, descriptions[choice]);
     }
 
-    skin::hint(&font_, x + padding, y + height - 15, innerW, TEXT, .89f, L(TID::PspSetupNavHint));
+    skin::hint(&font_, x + padding, y + footerBaseline, innerW, TEXT,
+               textScale(.80f, fontPercent), L(TID::PspSetupNavHint));
 }
 
 #include "installed_data_screen.inc"
