@@ -101,14 +101,14 @@
     "v": "0.1.13",
     "vd": "2026-12-07",
     "sz": 3789660,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/deblob-vita/icon0.png",
+    "ic": "https://archive.org/download/psvitaalive-deblob-vita/icon0.png",
     "su": "https://github.com/DR34M1FY/deblob-vita",
     "rp": "https://github.com/DR34M1FY/deblob-vita/releases/tag/v.0.1.13",
     "l": [
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/DR34M1FY/deblob-vita/releases/download/v.0.1.13/de_blob_vita_v0.1.13.vpk",
+        "u": "https://archive.org/download/psvitaalive-deblob-vita/deblob-vita%20v0.1.13.vpk",
         "sz": 3789660,
         "rec": true
       },
@@ -124,7 +124,7 @@
       }
     ],
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/deblob-vita/icon0.png"
+      "https://archive.org/download/psvitaalive-deblob-vita/icon0.png"
     ]
   },
   {
@@ -2004,7 +2004,7 @@
         "u": "https://github.com/Arfatnaik0/CLN-Pokemon-HGSS-PSvita"
       }
     ],
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pokemon-heartgold-vita/icon0-v0.9.2.png",
+    "ic": "https://archive.org/download/psvitaalive-pokemon-heartgold-vita/media_808001f784b442c5db59a71e7c793d45c0828a1223d418209451cadc306c9685.png",
     "ss": [
       "https://archive.org/download/psvitaalive-pokemon-heartgold-vita/shot_01.png",
       "https://archive.org/download/psvitaalive-pokemon-heartgold-vita/shot_02.png",
