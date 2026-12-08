@@ -217,7 +217,7 @@
     "v": "0.1.13",
     "vd": "2026-12-07",
     "sz": 3916914,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/deblob-vita/1b2b301976817309e50ea52942742edfb365d4b57eab4f5263bccd6551b8831f.png",
+    "ic": "https://archive.org/download/psvitaalive-deblob-vita/media_1b2b301976817309e50ea52942742edfb365d4b57eab4f5263bccd6551b8831f.png",
     "su": "https://github.com/DR34M1FY/deblob-vita",
     "rp": "https://github.com/DR34M1FY/deblob-vita/releases/tag/v.0.1.13",
     "l": [
@@ -240,7 +240,7 @@
       }
     ],
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/deblob-vita/1b2b301976817309e50ea52942742edfb365d4b57eab4f5263bccd6551b8831f.png"
+      "https://archive.org/download/psvitaalive-deblob-vita/media_1b2b301976817309e50ea52942742edfb365d4b57eab4f5263bccd6551b8831f.png"
     ]
   },
   {
@@ -7090,20 +7090,20 @@
     "v": "1.0.4",
     "vd": "2026-11-24",
     "sz": 30480032,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/demonstar-vita/icon0.png",
+    "ic": "https://archive.org/download/psvitaalive-demonstar-vita/icon0.png",
     "su": "https://github.com/disp06/ps-vita-recomp-demonstar",
     "rp": "https://github.com/disp06/ps-vita-recomp-demonstar/releases/tag/v1.0.4",
     "l": [
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/disp06/ps-vita-recomp-demonstar/releases/download/v1.0.4/DemonStar-v1.04.vpk",
+        "u": "https://archive.org/download/psvitaalive-demonstar-vita/demonstar-vita%20v1.0.4.vpk",
         "sz": 30480032,
         "rec": true
       }
     ],
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/demonstar-vita/icon0.png"
+      "https://archive.org/download/psvitaalive-demonstar-vita/icon0.png"
     ]
   },
   {
