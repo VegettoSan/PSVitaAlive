@@ -1,0 +1,62 @@
+{
+  "app_id": "vitadrive",
+  "identifier": "psvitaalive-vitadrive",
+  "source_url": "https://github.com/v-man92-commits/VitaDrive/releases/download/0.1/VitaDrive.vpk",
+  "files": {
+    "vitadrive v0.1.vpk": {
+      "size": 65687,
+      "md5": "0272c46d58a0c7cd40ed657a0578031d",
+      "sha256": "4239dba168ff8258f43d0471fca317f27909f825fccb4b98e56cd17bca60d292"
+    },
+    "icon0.png": {
+      "size": 1180,
+      "md5": "eb0d04997681a7f5271bb8dbb5175f8d",
+      "sha256": "8622221dc2394b3e9e26de845ceda82586d9cd2cb532bde18f5165432683eaaf"
+    },
+    "shot_01.png": {
+      "size": 10193,
+      "md5": "ff6c6abb7eb526aaff3775195e556425",
+      "sha256": "bcd4f084112275e5e8f9754dd48074817252ade2aa5169aa984beaf0717067e3"
+    },
+    "shot_02.png": {
+      "size": 11209,
+      "md5": "a914a267cb4a2abcdd823baffaec4969",
+      "sha256": "a4badb6d656ddffa8980e4802c83b522360737fb3d9a4d1927d867739b0c3bd6"
+    },
+    "shot_03.png": {
+      "size": 10958,
+      "md5": "ba57a7e33ba22aef052af36b0983c3aa",
+      "sha256": "ee3b3214297c0b73e092d04e91782dd147be21f4568f2ca5e49997e7ee67f797"
+    },
+    "SOURCES.txt": {
+      "size": 814,
+      "md5": "29e98edc0efe8c407ebb167b7586518b",
+      "sha256": "38221d018036f3a0b16d08da6f4cb857ccfe063eaba7450830236a1d8727cf15"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitadrive/8622221dc2394b3e9e26de845ceda82586d9cd2cb532bde18f5165432683eaaf.png": "icon0.png",
+    "https://raw.githubusercontent.com/v-man92-commits/VitaDrive/refs/tags/0.1/docs/screen_main.png": "shot_01.png",
+    "https://raw.githubusercontent.com/v-man92-commits/VitaDrive/refs/tags/0.1/docs/screen_mounted.png": "shot_02.png",
+    "https://raw.githubusercontent.com/v-man92-commits/VitaDrive/refs/tags/0.1/docs/screen_create.png": "shot_03.png"
+  },
+  "attempted": [
+    "vitadrive v0.1.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-08T03:30:17+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "VITADRIVE",
+    "name": "VitaDrive",
+    "search_title": "VitaDrive",
+    "version": "0.1",
+    "repo": "v-man92-commits/VitaDrive",
+    "tag": "0.1",
+    "asset": "VitaDrive.vpk",
+    "url": "https://github.com/v-man92-commits/VitaDrive/releases/download/0.1/VitaDrive.vpk",
+    "size": 65687,
+    "sha256": "4239dba168ff8258f43d0471fca317f27909f825fccb4b98e56cd17bca60d292",
+    "creator": "v-man92-commits"
+  }
+}
