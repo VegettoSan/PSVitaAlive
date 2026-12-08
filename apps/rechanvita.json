@@ -17,21 +17,21 @@
   "v": "0.5",
   "vd": "2026-12-05",
   "sz": 7157030,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rechanvita/759b81c76394dd2112138fd3a6a09f903ca019fb8f26182418ad29796411abaf.png",
+  "ic": "https://archive.org/download/psvitaalive-rechanvita/icon0.png",
   "su": "https://github.com/steryo/ReChanVita",
   "rp": "https://github.com/steryo/ReChanVita/releases/tag/v0.5",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/steryo/ReChanVita/releases/download/v0.5/ReChanVita.vpk",
+      "u": "https://archive.org/download/psvitaalive-rechanvita/rechanvita%20v0.5.vpk",
       "sz": 7157030,
       "rec": true
     }
   ],
   "ss": [
-    "https://raw.githubusercontent.com/steryo/ReChanVita/refs/tags/v0.5/res/screenshots/title.png",
-    "https://raw.githubusercontent.com/steryo/ReChanVita/refs/tags/v0.5/res/screenshots/hub.png",
-    "https://raw.githubusercontent.com/steryo/ReChanVita/refs/tags/v0.5/res/screenshots/level.png"
+    "https://archive.org/download/psvitaalive-rechanvita/shot_01.png",
+    "https://archive.org/download/psvitaalive-rechanvita/shot_02.png",
+    "https://archive.org/download/psvitaalive-rechanvita/shot_03.png"
   ]
 }
