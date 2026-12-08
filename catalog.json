@@ -316,41 +316,6 @@
     ]
   },
   {
-    "id": "engstrom",
-    "tid": "ENGS00001",
-    "n": "Engstrom",
-    "d": "A reimplementation of the PC racing game Juiced.",
-    "ld": "Race and tune street cars using the original PC game data, which is not included.",
-    "aids": [
-      "fthdgn-gh"
-    ],
-    "cid": "ports",
-    "sids": [
-      "racing",
-      "source-port"
-    ],
-    "req": "Requires your own PC copy of Juiced and libshacccg.suprx in ur0:data/. Copy the contents of the PC installation to ux0:data/Engstrom/.",
-    "st": "Verified",
-    "v": "0.1.1",
-    "vd": "2026-12-05",
-    "sz": 7232112,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/engstrom/042bb523b248ba2418a8018a31f874f0490434705b1463b0672574d9960d8d4c.png",
-    "su": "https://github.com/fthdgn-gh/Engstrom",
-    "rp": "https://github.com/fthdgn-gh/Engstrom/releases/tag/v0.1.1",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://github.com/fthdgn-gh/Engstrom/releases/download/v0.1.1/engstrom-0.1.1-vita.vpk",
-        "sz": 7232112,
-        "rec": true
-      }
-    ],
-    "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/engstrom/042bb523b248ba2418a8018a31f874f0490434705b1463b0672574d9960d8d4c.png"
-    ]
-  },
-  {
     "id": "inotia-3-children-of-carnia",
     "tid": "INOTIA3PV",
     "n": "Inotia 3: Children of Carnia",
@@ -577,80 +542,6 @@
         "u": "https://archive.org/download/psvitaalive-nfs3/nfs3%20v1.3.vpk",
         "rec": true
       }
-    ]
-  },
-  {
-    "id": "rechanvita",
-    "tid": "RCHN00684",
-    "n": "ReChanVita",
-    "d": "A native reimplementation of Jackie Chan Stuntmaster.",
-    "ld": "The port builds its own game data on the Vita from your original disc dump. Original game assets are not included.",
-    "aids": [
-      "steryo"
-    ],
-    "cid": "ports",
-    "sids": [
-      "action",
-      "source-port"
-    ],
-    "req": "Requires libshacccg.suprx in ur0:data/ or ur0:data/external/. Copy your own NTSC-U disc dump (SLUS-00684, BIN and CUE) to ux0:data/rechan/discimage/.",
-    "st": "Verified",
-    "v": "0.5",
-    "vd": "2026-12-05",
-    "sz": 7157030,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rechanvita/759b81c76394dd2112138fd3a6a09f903ca019fb8f26182418ad29796411abaf.png",
-    "su": "https://github.com/steryo/ReChanVita",
-    "rp": "https://github.com/steryo/ReChanVita/releases/tag/v0.5",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://github.com/steryo/ReChanVita/releases/download/v0.5/ReChanVita.vpk",
-        "sz": 7157030,
-        "rec": true
-      }
-    ],
-    "ss": [
-      "https://raw.githubusercontent.com/steryo/ReChanVita/refs/tags/v0.5/res/screenshots/title.png",
-      "https://raw.githubusercontent.com/steryo/ReChanVita/refs/tags/v0.5/res/screenshots/hub.png",
-      "https://raw.githubusercontent.com/steryo/ReChanVita/refs/tags/v0.5/res/screenshots/level.png"
-    ]
-  },
-  {
-    "id": "star-swarm-vita",
-    "tid": "STSW00001",
-    "n": "Star Swarm",
-    "d": "An arcade space shooter inspired by Galaga.",
-    "ld": "Fly through themed stages, fight bosses and unlock ships in this original Vita game. The VPK includes the game data.",
-    "aids": [
-      "antaica"
-    ],
-    "cid": "games",
-    "sids": [
-      "shooter",
-      "arcade"
-    ],
-    "req": "No additional files or plugins required. Online features require Wi-Fi.",
-    "st": "Verified",
-    "v": "2.02",
-    "vd": "2026-12-04",
-    "sz": 78843598,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/star-swarm-vita/11e900ef1851d7697a7fe9960de80776100e84fca77e3f5e91dc6a37261b2611.png",
-    "su": "https://github.com/AnTaiCa/starswarm-vita",
-    "rp": "https://github.com/AnTaiCa/starswarm-vita/releases/tag/v2.02",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://github.com/AnTaiCa/starswarm-vita/releases/download/v2.02/StarSwarm.vpk",
-        "sz": 78843598,
-        "rec": true
-      }
-    ],
-    "ss": [
-      "https://raw.githubusercontent.com/AnTaiCa/starswarm-vita/refs/tags/v2.02/screenshots/02_iss.png",
-      "https://raw.githubusercontent.com/AnTaiCa/starswarm-vita/refs/tags/v2.02/screenshots/05_boss_omega_core.png",
-      "https://raw.githubusercontent.com/AnTaiCa/starswarm-vita/refs/tags/v2.02/screenshots/10_mars.png"
     ]
   },
   {
@@ -885,78 +776,6 @@
         "sz": 134541294,
         "xp": "ux0:"
       }
-    ]
-  },
-  {
-    "id": "tux-paddle",
-    "tid": "TXPDL0003",
-    "n": "Tux Paddle!",
-    "d": "Paddle game starring Tux and Konqi.",
-    "ld": "A port of the Scratch paddle game with a local match against the CPU. Based on the work of NateXS and Dogo2009.",
-    "aids": [
-      "git-effl"
-    ],
-    "cid": "games",
-    "sids": [
-      "arcade",
-      "sports"
-    ],
-    "req": "No external game data is required.",
-    "st": "Verified",
-    "v": "1.3",
-    "vd": "2026-12-06",
-    "sz": 34328518,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/tux-paddle/fc49e6e79d07334fc594ef73f1321a56a603b93a24901ce1fb9e3fa46475f72a.png",
-    "su": "https://github.com/git-effl/Tux-Paddle",
-    "rp": "https://github.com/git-effl/Tux-Paddle/releases/tag/v1.3",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://github.com/git-effl/Tux-Paddle/releases/download/v1.3/tuxpaddle.vpk",
-        "sz": 34328518,
-        "rec": true
-      }
-    ],
-    "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/tux-paddle/fc49e6e79d07334fc594ef73f1321a56a603b93a24901ce1fb9e3fa46475f72a.png"
-    ]
-  },
-  {
-    "id": "vitadrive",
-    "tid": "VITADRIVE",
-    "n": "VitaDrive",
-    "d": "Mount disk images from your Vita as USB drives.",
-    "ld": "Expose a disk, ISO, or BIN/CUE image over USB without installing a permanent taiHEN configuration entry.",
-    "aids": [
-      "v-man92-commits"
-    ],
-    "cid": "system",
-    "sids": [
-      "mount",
-      "storage"
-    ],
-    "req": "Requires taiHEN on firmware 3.60–3.74. Put images in ux0:images/. Use read-only mode or a copy of any important image.",
-    "st": "Verified",
-    "v": "0.1",
-    "vd": "2026-12-04",
-    "sz": 65687,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitadrive/8622221dc2394b3e9e26de845ceda82586d9cd2cb532bde18f5165432683eaaf.png",
-    "su": "https://github.com/v-man92-commits/VitaDrive",
-    "rp": "https://github.com/v-man92-commits/VitaDrive/releases/tag/0.1",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://github.com/v-man92-commits/VitaDrive/releases/download/0.1/VitaDrive.vpk",
-        "sz": 65687,
-        "rec": true
-      }
-    ],
-    "ss": [
-      "https://raw.githubusercontent.com/v-man92-commits/VitaDrive/refs/tags/0.1/docs/screen_main.png",
-      "https://raw.githubusercontent.com/v-man92-commits/VitaDrive/refs/tags/0.1/docs/screen_mounted.png",
-      "https://raw.githubusercontent.com/v-man92-commits/VitaDrive/refs/tags/0.1/docs/screen_create.png"
     ]
   },
   {
@@ -1916,6 +1735,41 @@
     ]
   },
   {
+    "id": "tux-paddle",
+    "tid": "TXPDL0003",
+    "n": "Tux Paddle!",
+    "d": "Paddle game starring Tux and Konqi.",
+    "ld": "A port of the Scratch paddle game with a local match against the CPU. Based on the work of NateXS and Dogo2009.",
+    "aids": [
+      "git-effl"
+    ],
+    "cid": "games",
+    "sids": [
+      "arcade",
+      "sports"
+    ],
+    "req": "No external game data is required.",
+    "st": "Verified",
+    "v": "1.3",
+    "vd": "2026-12-06",
+    "sz": 34328518,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/tux-paddle/fc49e6e79d07334fc594ef73f1321a56a603b93a24901ce1fb9e3fa46475f72a.png",
+    "su": "https://github.com/git-effl/Tux-Paddle",
+    "rp": "https://github.com/git-effl/Tux-Paddle/releases/tag/v1.3",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/git-effl/Tux-Paddle/releases/download/v1.3/tuxpaddle.vpk",
+        "sz": 34328518,
+        "rec": true
+      }
+    ],
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/tux-paddle/fc49e6e79d07334fc594ef73f1321a56a603b93a24901ce1fb9e3fa46475f72a.png"
+    ]
+  },
+  {
     "id": "uae4all2-hd-vita",
     "tid": "UAE4ALLHD",
     "n": "UAE4All2 HD",
@@ -2308,6 +2162,41 @@
     ]
   },
   {
+    "id": "engstrom",
+    "tid": "ENGS00001",
+    "n": "Engstrom",
+    "d": "A reimplementation of the PC racing game Juiced.",
+    "ld": "Race and tune street cars using the original PC game data, which is not included.",
+    "aids": [
+      "fthdgn-gh"
+    ],
+    "cid": "ports",
+    "sids": [
+      "racing",
+      "source-port"
+    ],
+    "req": "Requires your own PC copy of Juiced and libshacccg.suprx in ur0:data/. Copy the contents of the PC installation to ux0:data/Engstrom/.",
+    "st": "Verified",
+    "v": "0.1.1",
+    "vd": "2026-12-05",
+    "sz": 7232112,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/engstrom/042bb523b248ba2418a8018a31f874f0490434705b1463b0672574d9960d8d4c.png",
+    "su": "https://github.com/fthdgn-gh/Engstrom",
+    "rp": "https://github.com/fthdgn-gh/Engstrom/releases/tag/v0.1.1",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/fthdgn-gh/Engstrom/releases/download/v0.1.1/engstrom-0.1.1-vita.vpk",
+        "sz": 7232112,
+        "rec": true
+      }
+    ],
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/engstrom/042bb523b248ba2418a8018a31f874f0490434705b1463b0672574d9960d8d4c.png"
+    ]
+  },
+  {
     "id": "gits-sac-first-assault",
     "tid": "GITS00001",
     "n": "GITS: SAC First Assault",
@@ -2599,6 +2488,43 @@
       "https://archive.org/download/psvitaalive-pokemon-soulsilver-vita/shot_01.png"
     ],
     "dsz": 60824927
+  },
+  {
+    "id": "rechanvita",
+    "tid": "RCHN00684",
+    "n": "ReChanVita",
+    "d": "A native reimplementation of Jackie Chan Stuntmaster.",
+    "ld": "The port builds its own game data on the Vita from your original disc dump. Original game assets are not included.",
+    "aids": [
+      "steryo"
+    ],
+    "cid": "ports",
+    "sids": [
+      "action",
+      "source-port"
+    ],
+    "req": "Requires libshacccg.suprx in ur0:data/ or ur0:data/external/. Copy your own NTSC-U disc dump (SLUS-00684, BIN and CUE) to ux0:data/rechan/discimage/.",
+    "st": "Verified",
+    "v": "0.5",
+    "vd": "2026-12-05",
+    "sz": 7157030,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rechanvita/759b81c76394dd2112138fd3a6a09f903ca019fb8f26182418ad29796411abaf.png",
+    "su": "https://github.com/steryo/ReChanVita",
+    "rp": "https://github.com/steryo/ReChanVita/releases/tag/v0.5",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/steryo/ReChanVita/releases/download/v0.5/ReChanVita.vpk",
+        "sz": 7157030,
+        "rec": true
+      }
+    ],
+    "ss": [
+      "https://raw.githubusercontent.com/steryo/ReChanVita/refs/tags/v0.5/res/screenshots/title.png",
+      "https://raw.githubusercontent.com/steryo/ReChanVita/refs/tags/v0.5/res/screenshots/hub.png",
+      "https://raw.githubusercontent.com/steryo/ReChanVita/refs/tags/v0.5/res/screenshots/level.png"
+    ]
   },
   {
     "id": "retro-bowl",
@@ -3145,6 +3071,43 @@
     ]
   },
   {
+    "id": "star-swarm-vita",
+    "tid": "STSW00001",
+    "n": "Star Swarm",
+    "d": "An arcade space shooter inspired by Galaga.",
+    "ld": "Fly through themed stages, fight bosses and unlock ships in this original Vita game. The VPK includes the game data.",
+    "aids": [
+      "antaica"
+    ],
+    "cid": "games",
+    "sids": [
+      "shooter",
+      "arcade"
+    ],
+    "req": "No additional files or plugins required. Online features require Wi-Fi.",
+    "st": "Verified",
+    "v": "2.02",
+    "vd": "2026-12-04",
+    "sz": 78843598,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/star-swarm-vita/11e900ef1851d7697a7fe9960de80776100e84fca77e3f5e91dc6a37261b2611.png",
+    "su": "https://github.com/AnTaiCa/starswarm-vita",
+    "rp": "https://github.com/AnTaiCa/starswarm-vita/releases/tag/v2.02",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/AnTaiCa/starswarm-vita/releases/download/v2.02/StarSwarm.vpk",
+        "sz": 78843598,
+        "rec": true
+      }
+    ],
+    "ss": [
+      "https://raw.githubusercontent.com/AnTaiCa/starswarm-vita/refs/tags/v2.02/screenshots/02_iss.png",
+      "https://raw.githubusercontent.com/AnTaiCa/starswarm-vita/refs/tags/v2.02/screenshots/05_boss_omega_core.png",
+      "https://raw.githubusercontent.com/AnTaiCa/starswarm-vita/refs/tags/v2.02/screenshots/10_mars.png"
+    ]
+  },
+  {
     "id": "t64v",
     "tid": "T64V00009",
     "n": "T64V - Tetris 64",
@@ -3260,6 +3223,43 @@
         "u": "https://github.com/ChopNautilus/uDraw-GameTablet-Network-Bridge/releases/download/v1.0/uDraw-Vita-Sender-v1.0.vpk",
         "rec": true
       }
+    ]
+  },
+  {
+    "id": "vitadrive",
+    "tid": "VITADRIVE",
+    "n": "VitaDrive",
+    "d": "Mount disk images from your Vita as USB drives.",
+    "ld": "Expose a disk, ISO, or BIN/CUE image over USB without installing a permanent taiHEN configuration entry.",
+    "aids": [
+      "v-man92-commits"
+    ],
+    "cid": "system",
+    "sids": [
+      "mount",
+      "storage"
+    ],
+    "req": "Requires taiHEN on firmware 3.60–3.74. Put images in ux0:images/. Use read-only mode or a copy of any important image.",
+    "st": "Verified",
+    "v": "0.1",
+    "vd": "2026-12-04",
+    "sz": 65687,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitadrive/8622221dc2394b3e9e26de845ceda82586d9cd2cb532bde18f5165432683eaaf.png",
+    "su": "https://github.com/v-man92-commits/VitaDrive",
+    "rp": "https://github.com/v-man92-commits/VitaDrive/releases/tag/0.1",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/v-man92-commits/VitaDrive/releases/download/0.1/VitaDrive.vpk",
+        "sz": 65687,
+        "rec": true
+      }
+    ],
+    "ss": [
+      "https://raw.githubusercontent.com/v-man92-commits/VitaDrive/refs/tags/0.1/docs/screen_main.png",
+      "https://raw.githubusercontent.com/v-man92-commits/VitaDrive/refs/tags/0.1/docs/screen_mounted.png",
+      "https://raw.githubusercontent.com/v-man92-commits/VitaDrive/refs/tags/0.1/docs/screen_create.png"
     ]
   },
   {
