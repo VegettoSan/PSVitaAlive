@@ -1,0 +1,32 @@
+{
+  "id": "renegade-vita-demo",
+  "tid": "RNEGA3101",
+  "n": "Renegade Vita Demo",
+  "d": "Play the M00 tutorial of Command & Conquer: Renegade on PS Vita.",
+  "ld": "Native Vita demo for the M00 tutorial. The VPK does not contain original retail game data.",
+  "aids": [
+    "thegh0stship"
+  ],
+  "cid": "demos",
+  "sids": [
+    "gameplay-demo"
+  ],
+  "req": "Copy the required files from your own installed PC copy to ux0:data/renegade/retail/, following the developer's file list. No taiHEN plugin is required.",
+  "st": "Verified",
+  "v": "A3.5-dev134",
+  "vd": "2026-09-15",
+  "sz": 3604321,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/demos.png",
+  "su": "https://github.com/TheGh0stShip/Renegade-Vita-Demo",
+  "rp": "https://github.com/TheGh0stShip/Renegade-Vita-Demo/releases/tag/A3.5-dev134",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/TheGh0stShip/Renegade-Vita-Demo/releases/download/A3.5-dev134/RenegadeVita-A3.5-dev134.vpk",
+      "sz": 3604321,
+      "rec": true
+    }
+  ],
+  "ss": []
+}

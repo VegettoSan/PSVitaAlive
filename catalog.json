@@ -1,5 +1,39 @@
 [
   {
+    "id": "deus-ex-gxm",
+    "tid": "DXGXM2000",
+    "n": "Deus Ex GXM",
+    "d": "Native PS Vita port of Deus Ex with an sceGxm renderer.",
+    "ld": "Ater-Solis brings the original Deus Ex to Vita using OpenDE. The VPK does not include the PC game data.",
+    "aids": [
+      "ater-solis"
+    ],
+    "cid": "ports",
+    "sids": [
+      "fps"
+    ],
+    "req": "Requires your own Deus Ex GOTY 1112fm installation or the official 1002f demo. Copy System, Maps, Textures, Sounds and Music to ux0:data/DXV/game-data/. No kubridge or libshacccg plugin is required.",
+    "st": "Verified",
+    "v": "1.02",
+    "vd": "2026-12-08",
+    "sz": 2691905,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/deus-ex-gxm/92b7b38a355034aaed1fd6dae5b0411f3f60ca61c0b59dfd7e2eb7ac4f8dc67e.png",
+    "su": "https://github.com/Ater-Solis/Deus_Ex_GXM",
+    "rp": "https://github.com/Ater-Solis/Deus_Ex_GXM/releases/tag/1.02",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Ater-Solis/Deus_Ex_GXM/releases/download/1.02/DXV.vpk",
+        "sz": 2691905,
+        "rec": true
+      }
+    ],
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/deus-ex-gxm/92b7b38a355034aaed1fd6dae5b0411f3f60ca61c0b59dfd7e2eb7ac4f8dc67e.png"
+    ]
+  },
+  {
     "id": "air-vita",
     "tid": "AIRV00001",
     "n": "AirVita",
@@ -824,6 +858,42 @@
     "ic": "https://archive.org/download/zenonia-3-psvita/icon0.png",
     "ss": [
       "https://archive.org/download/zenonia-3-psvita/pic0.png"
+    ]
+  },
+  {
+    "id": "vitals-tls-vita",
+    "tid": "VITALS001",
+    "n": "vitals",
+    "d": "Modern TLS, HTTP and DNS support for PS Vita.",
+    "ld": "Updates the network libraries used by supported Vita software and adds an updated certificate store. The installer changes system networking; review the author's instructions before enabling its components.",
+    "aids": [
+      "nyirsh",
+      "devnoname120"
+    ],
+    "cid": "networking",
+    "sids": [
+      "http",
+      "dns"
+    ],
+    "req": "Requires a PS Vita on firmware 3.60 or 3.65 with taiHEN. Follow the developer's installation instructions.",
+    "st": "Verified",
+    "v": "2.4",
+    "vd": "2026-12-07",
+    "sz": 3910370,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitals-tls-vita/e7fcb97fea63f488d170b13db16aabcdcbd1c44c8bbf9b60535535d4bd788169.png",
+    "su": "https://github.com/nyirsh/vitals",
+    "rp": "https://github.com/nyirsh/vitals/releases/tag/2.4",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/nyirsh/vitals/releases/download/2.4/psv-vitals-app.vpk",
+        "sz": 3910370,
+        "rec": true
+      }
+    ],
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitals-tls-vita/e7fcb97fea63f488d170b13db16aabcdcbd1c44c8bbf9b60535535d4bd788169.png"
     ]
   },
   {
@@ -18823,6 +18893,40 @@
     ]
   },
   {
+    "id": "music-vita",
+    "tid": "MUSC00001",
+    "n": "Music Vita",
+    "d": "Play local MP3 and WAV files on PS Vita.",
+    "ld": "A local music player with playlists, lyrics, and customizable themes.",
+    "aids": [
+      "bvilleretro"
+    ],
+    "cid": "media",
+    "sids": [
+      "music-player"
+    ],
+    "req": "Place your MP3 or WAV files in ux0:data/MusicVita/.",
+    "st": "Verified",
+    "v": "1.0",
+    "vd": "2026-10-10",
+    "sz": 1466555,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/music-vita/c93893e0fdc753f3bc488be6d236834b756b33a79b6c68b9a19b86f01b9095a1.png",
+    "su": "https://github.com/bvilleretro/music-vita",
+    "rp": "https://github.com/bvilleretro/music-vita/releases/tag/v1.0",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/bvilleretro/music-vita/releases/download/v1.0/MusicVita-v1.0.vpk",
+        "sz": 1466555,
+        "rec": true
+      }
+    ],
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/music-vita/c93893e0fdc753f3bc488be6d236834b756b33a79b6c68b9a19b86f01b9095a1.png"
+    ]
+  },
+  {
     "id": "battleship-vita",
     "tid": "SSB64VITA",
     "n": "Battleship Vita",
@@ -21283,6 +21387,40 @@
     "ss": [
       "https://archive.org/download/vi-tube-psvita/shot0.png",
       "https://archive.org/download/vi-tube-psvita/shot1.png"
+    ]
+  },
+  {
+    "id": "renegade-vita-demo",
+    "tid": "RNEGA3101",
+    "n": "Renegade Vita Demo",
+    "d": "Play the M00 tutorial of Command & Conquer: Renegade on PS Vita.",
+    "ld": "Native Vita demo for the M00 tutorial. The VPK does not contain original retail game data.",
+    "aids": [
+      "thegh0stship"
+    ],
+    "cid": "demos",
+    "sids": [
+      "gameplay-demo"
+    ],
+    "req": "Copy the required files from your own installed PC copy to ux0:data/renegade/retail/, following the developer's file list. No taiHEN plugin is required.",
+    "st": "Verified",
+    "v": "A3.5-dev134",
+    "vd": "2026-09-15",
+    "sz": 3604321,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/demos.png",
+    "su": "https://github.com/TheGh0stShip/Renegade-Vita-Demo",
+    "rp": "https://github.com/TheGh0stShip/Renegade-Vita-Demo/releases/tag/A3.5-dev134",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/TheGh0stShip/Renegade-Vita-Demo/releases/download/A3.5-dev134/RenegadeVita-A3.5-dev134.vpk",
+        "sz": 3604321,
+        "rec": true
+      }
+    ],
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/demos.png"
     ]
   },
   {
@@ -37318,6 +37456,41 @@
     "su": "https://github.com/DrDecki/VitaDBtoo-db/releases/download/mirror/1231-IdleMiner.vpk",
     "rp": "",
     "ua": "2026-08-13T15:34:48.432108+00:00"
+  },
+  {
+    "id": "omnibus-demo-vita",
+    "tid": "DEMO20242",
+    "n": "OmniBus Demo",
+    "d": "Play the free OmniBus driving demo on PS Vita.",
+    "ld": "MaloneCZSD ported the free demo of OmniBus, a physics-based driving game, to PS Vita. This listing contains the demo, not the full game.",
+    "aids": [
+      "maloneczsd"
+    ],
+    "cid": "demos",
+    "sids": [
+      "gameplay-demo"
+    ],
+    "req": "Install the VPK on a homebrew-enabled PS Vita.",
+    "st": "Verified",
+    "v": "1.0",
+    "vd": "2024-09-02",
+    "sz": 36169909,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/omnibus-demo-vita/b58e3f56fd8cf9cbb1300dfc27e924d0117febf676167829a933da0f2bc707d7.png",
+    "su": "https://github.com/MaloneCZSD/OmnibusVita",
+    "rp": "https://github.com/MaloneCZSD/OmnibusVita/releases/tag/Abandonned",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/MaloneCZSD/OmnibusVita/releases/download/Abandonned/OmnibusDemoBuild.vpk",
+        "sz": 36169909,
+        "rec": true
+      }
+    ],
+    "ss": [
+      "https://github.com/user-attachments/assets/a1a8cfc1-554c-4822-98c3-b467a93e2b1e",
+      "https://github.com/user-attachments/assets/64e3e7a8-f07b-4486-8c9d-19e0812f3368"
+    ]
   },
   {
     "id": "pizzadeliveryvita",

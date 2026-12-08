@@ -1,0 +1,32 @@
+{
+  "id": "deus-ex-gxm",
+  "tid": "DXGXM2000",
+  "n": "Deus Ex GXM",
+  "d": "Native PS Vita port of Deus Ex with an sceGxm renderer.",
+  "ld": "Ater-Solis brings the original Deus Ex to Vita using OpenDE. The VPK does not include the PC game data.",
+  "aids": [
+    "ater-solis"
+  ],
+  "cid": "ports",
+  "sids": [
+    "fps"
+  ],
+  "req": "Requires your own Deus Ex GOTY 1112fm installation or the official 1002f demo. Copy System, Maps, Textures, Sounds and Music to ux0:data/DXV/game-data/. No kubridge or libshacccg plugin is required.",
+  "st": "Verified",
+  "v": "1.02",
+  "vd": "2026-12-08",
+  "sz": 2691905,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/deus-ex-gxm/92b7b38a355034aaed1fd6dae5b0411f3f60ca61c0b59dfd7e2eb7ac4f8dc67e.png",
+  "su": "https://github.com/Ater-Solis/Deus_Ex_GXM",
+  "rp": "https://github.com/Ater-Solis/Deus_Ex_GXM/releases/tag/1.02",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/Ater-Solis/Deus_Ex_GXM/releases/download/1.02/DXV.vpk",
+      "sz": 2691905,
+      "rec": true
+    }
+  ],
+  "ss": []
+}

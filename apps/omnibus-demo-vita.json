@@ -1,0 +1,35 @@
+{
+  "id": "omnibus-demo-vita",
+  "tid": "DEMO20242",
+  "n": "OmniBus Demo",
+  "d": "Play the free OmniBus driving demo on PS Vita.",
+  "ld": "MaloneCZSD ported the free demo of OmniBus, a physics-based driving game, to PS Vita. This listing contains the demo, not the full game.",
+  "aids": [
+    "maloneczsd"
+  ],
+  "cid": "demos",
+  "sids": [
+    "gameplay-demo"
+  ],
+  "req": "Install the VPK on a homebrew-enabled PS Vita.",
+  "st": "Verified",
+  "v": "1.0",
+  "vd": "2024-09-02",
+  "sz": 36169909,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/omnibus-demo-vita/b58e3f56fd8cf9cbb1300dfc27e924d0117febf676167829a933da0f2bc707d7.png",
+  "su": "https://github.com/MaloneCZSD/OmnibusVita",
+  "rp": "https://github.com/MaloneCZSD/OmnibusVita/releases/tag/Abandonned",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/MaloneCZSD/OmnibusVita/releases/download/Abandonned/OmnibusDemoBuild.vpk",
+      "sz": 36169909,
+      "rec": true
+    }
+  ],
+  "ss": [
+    "https://github.com/user-attachments/assets/a1a8cfc1-554c-4822-98c3-b467a93e2b1e",
+    "https://github.com/user-attachments/assets/64e3e7a8-f07b-4486-8c9d-19e0812f3368"
+  ]
+}

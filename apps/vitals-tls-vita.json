@@ -1,0 +1,34 @@
+{
+  "id": "vitals-tls-vita",
+  "tid": "VITALS001",
+  "n": "vitals",
+  "d": "Modern TLS, HTTP and DNS support for PS Vita.",
+  "ld": "Updates the network libraries used by supported Vita software and adds an updated certificate store. The installer changes system networking; review the author's instructions before enabling its components.",
+  "aids": [
+    "nyirsh",
+    "devnoname120"
+  ],
+  "cid": "networking",
+  "sids": [
+    "http",
+    "dns"
+  ],
+  "req": "Requires a PS Vita on firmware 3.60 or 3.65 with taiHEN. Follow the developer's installation instructions.",
+  "st": "Verified",
+  "v": "2.4",
+  "vd": "2026-12-07",
+  "sz": 3910370,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitals-tls-vita/e7fcb97fea63f488d170b13db16aabcdcbd1c44c8bbf9b60535535d4bd788169.png",
+  "su": "https://github.com/nyirsh/vitals",
+  "rp": "https://github.com/nyirsh/vitals/releases/tag/2.4",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/nyirsh/vitals/releases/download/2.4/psv-vitals-app.vpk",
+      "sz": 3910370,
+      "rec": true
+    }
+  ],
+  "ss": []
+}
