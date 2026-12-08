@@ -1,18 +1,6 @@
 {
   "schema_version": 1,
   "pending": {
-    "fe8ef99abca507a171e3dc0aea40d0b6184e657f061b5712ce72b7909e40c627": {
-      "app_id": "pokemon-heartgold-vita",
-      "identifier": "psvitaalive-pokemon-heartgold-vita",
-      "filename": "media_808001f784b442c5db59a71e7c793d45c0828a1223d418209451cadc306c9685.png",
-      "source_url": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pokemon-heartgold-vita/icon0-v0.9.2.png",
-      "info": {
-        "size": 14952,
-        "md5": "95b500465933765c609fde7d93075ecb",
-        "sha256": "808001f784b442c5db59a71e7c793d45c0828a1223d418209451cadc306c9685"
-      },
-      "created_at": "2026-12-07T23:48:37+00:00"
-    },
     "8896bb5404bbbef918fcbaf32aa8cae50d994d185b0866861aca184f6ede65a7": {
       "app_id": "pokemon-soulsilver-vita",
       "identifier": "psvitaalive-pokemon-soulsilver-vita",
@@ -50,6 +38,14 @@
       "source_url": "https://www.rinnegatamante.eu/vitadb/screenshots/808852b117f554d12ebdfb82a88f2f44948758e9f31a1648dfcebcd4f8f1be35.png",
       "sha256": "fab2a0a5058377326f4d9d5c4c265fbfdb8de238d915fa819e852e0238974d36",
       "completed_at": "2026-12-07T18:07:47+00:00"
+    },
+    "fe8ef99abca507a171e3dc0aea40d0b6184e657f061b5712ce72b7909e40c627": {
+      "app_id": "pokemon-heartgold-vita",
+      "identifier": "psvitaalive-pokemon-heartgold-vita",
+      "filename": "media_808001f784b442c5db59a71e7c793d45c0828a1223d418209451cadc306c9685.png",
+      "source_url": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pokemon-heartgold-vita/icon0-v0.9.2.png",
+      "sha256": "808001f784b442c5db59a71e7c793d45c0828a1223d418209451cadc306c9685",
+      "completed_at": "2026-12-08T00:02:11+00:00"
     }
   }
 }
