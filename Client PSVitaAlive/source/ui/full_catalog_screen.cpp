@@ -1,6 +1,7 @@
 #include "performance_diagnostics.hpp"
 #include "catalog/catalog_memory_policy.hpp"
 #include "ui/filter_grid.hpp"
+#include "ui/psp_setup_layout.hpp"
 #include "network/community_stage.hpp"
 #include "ui/community_comment_layout.hpp"
 #include "ui/controller_input.hpp"
@@ -6157,48 +6158,14 @@ void FullCatalogScreen::handleTouch() {
     if (pspSetupModal_) {
         if (td.reportNum <= 0) {
             if (touchDown_ && !touchMoved_) {
-                const int w = 936, h = 532;
-                const int ox = (SCREEN_W - w) / 2, oy = (SCREEN_H - h) / 2;
-                const int gap = 12, pad = 20;
-                const int boxW = (w - pad * 2 - gap) / 2;
-                const int introCount = static_cast<int>(std::min<size_t>(2,
-                    wrapTextToWidth(&font_, 0.90f, ::psvitaalive::L(::psvitaalive::TextId::PspSetupIntro), w - pad * 2).size()));
-                const int rowY = oy + 56 + 24 * introCount + 10;
-                const int targetH = 108;
-                const int mediaY = rowY + targetH + 12;
-                const int mediaH = 88;
-                const int storageY = mediaY + mediaH + 12;
-                const int storageH = 54;
-                const int px = touchStartX_, py = touchStartY_;
-                if (hit(px, py, ox + pad, rowY, boxW, targetH)) {
-                    pspSetupTarget_ = ::psvitaalive::PspTarget::LiveArea;
-                    pspSetupFocus_ = 0;
-                } else if (hit(px, py, ox + pad + boxW + gap, rowY, boxW, targetH)) {
-                    pspSetupTarget_ = ::psvitaalive::PspTarget::Adrenaline;
-                    pspSetupFocus_ = 1;
-                } else if (pspSetupTarget_ == ::psvitaalive::PspTarget::Adrenaline &&
-                           hit(px, py, ox + pad, mediaY, boxW, mediaH)) {
-                    pspSetupMedia_ = ::psvitaalive::PspMediaFormat::Folder;
-                    pspSetupFocus_ = 2;
-                } else if (pspSetupTarget_ == ::psvitaalive::PspTarget::Adrenaline &&
-                           hit(px, py, ox + pad + boxW + gap, mediaY, boxW, mediaH)) {
-                    pspSetupMedia_ = ::psvitaalive::PspMediaFormat::Iso;
-                    pspSetupFocus_ = 3;
-                } else if (pspSetupTarget_ == ::psvitaalive::PspTarget::Adrenaline &&
-                           hit(px, py, ox + pad, storageY, boxW, storageH)) {
-                    pspSetupStorage_ = ::psvitaalive::PspStorage::Ux0;
-                    pspSetupFocus_ = 4;
-                } else if (pspSetupTarget_ == ::psvitaalive::PspTarget::Adrenaline &&
-                           hit(px, py, ox + pad + boxW + gap, storageY, boxW, storageH)) {
-                    pspSetupStorage_ = ::psvitaalive::PspStorage::Uma0;
-                    pspSetupFocus_ = 5;
+                using namespace psp_setup;
+                const bool adrenaline = pspSetupTarget_ == ::psvitaalive::PspTarget::Adrenaline;
+                const int choice = psp_setup::hit(touchStartX_ - (SCREEN_W - width) / 2,
+                                       touchStartY_ - (SCREEN_H - height) / 2, adrenaline);
+                if (choice >= 0) {
+                    pspSetupFocus_ = choice;
+                    activatePspSetupChoice(choice, false);
                 }
-                const int btnH = 58, btnGap = 14;
-                const int btnY = oy + h - 74;
-                const int btnW = (w - pad * 2 - btnGap) / 2;
-                const int x0 = ox + pad, x1 = x0 + btnW + btnGap;
-                if (hit(px, py, x0, btnY, btnW, btnH)) closePspSetupWizard(true);
-                else if (hit(px, py, x1, btnY, btnW, btnH)) closePspSetupWizard(false);
             }
             touchDown_ = false;
             return;
@@ -8107,43 +8074,12 @@ void FullCatalogScreen::handleInput(){
         prevAnalogPsp=analog;
         const bool adrenaline = pspSetupTarget_ == ::psvitaalive::PspTarget::Adrenaline;
         if (pressed & SCE_CTRL_CIRCLE) { closePspSetupWizard(false); return; }
-        if (navPressed & SCE_CTRL_LEFT) {
-            if (pspSetupFocus_ == 1) { pspSetupFocus_ = 0; pspSetupTarget_ = ::psvitaalive::PspTarget::LiveArea; }
-            else if (pspSetupFocus_ == 3) { pspSetupFocus_ = 2; pspSetupMedia_ = ::psvitaalive::PspMediaFormat::Folder; }
-            else if (pspSetupFocus_ == 5) { pspSetupFocus_ = 4; pspSetupStorage_ = ::psvitaalive::PspStorage::Ux0; }
-            else if (pspSetupFocus_ == 7) pspSetupFocus_ = 6;
-            return;
-        }
-        if (navPressed & SCE_CTRL_RIGHT) {
-            if (pspSetupFocus_ == 0) { pspSetupFocus_ = 1; pspSetupTarget_ = ::psvitaalive::PspTarget::Adrenaline; }
-            else if (pspSetupFocus_ == 2) { pspSetupFocus_ = 3; pspSetupMedia_ = ::psvitaalive::PspMediaFormat::Iso; }
-            else if (pspSetupFocus_ == 4) { pspSetupFocus_ = 5; pspSetupStorage_ = ::psvitaalive::PspStorage::Uma0; }
-            else if (pspSetupFocus_ == 6) pspSetupFocus_ = 7;
-            return;
-        }
-        if (navPressed & SCE_CTRL_UP) {
-            if (pspSetupFocus_ >= 6) pspSetupFocus_ = adrenaline ? (pspSetupStorage_ == ::psvitaalive::PspStorage::Uma0 ? 5 : 4) : 0;
-            else if (pspSetupFocus_ >= 4) pspSetupFocus_ = pspSetupMedia_ == ::psvitaalive::PspMediaFormat::Iso ? 3 : 2;
-            else if (pspSetupFocus_ >= 2) pspSetupFocus_ = 1;
-            return;
-        }
-        if (navPressed & SCE_CTRL_DOWN) {
-            if (pspSetupFocus_ <= 1) pspSetupFocus_ = adrenaline ? (pspSetupMedia_ == ::psvitaalive::PspMediaFormat::Iso ? 3 : 2) : 6;
-            else if (pspSetupFocus_ <= 3) pspSetupFocus_ = pspSetupStorage_ == ::psvitaalive::PspStorage::Uma0 ? 5 : 4;
-            else if (pspSetupFocus_ <= 5) pspSetupFocus_ = 6;
-            return;
-        }
-        if (pressed & SCE_CTRL_CROSS) {
-            if (pspSetupFocus_ == 0) { pspSetupTarget_ = ::psvitaalive::PspTarget::LiveArea; pspSetupFocus_ = 6; }
-            else if (pspSetupFocus_ == 1) { pspSetupTarget_ = ::psvitaalive::PspTarget::Adrenaline; pspSetupFocus_ = 2; }
-            else if (pspSetupFocus_ == 2) { pspSetupMedia_ = ::psvitaalive::PspMediaFormat::Folder; pspSetupFocus_ = 4; }
-            else if (pspSetupFocus_ == 3) { pspSetupMedia_ = ::psvitaalive::PspMediaFormat::Iso; pspSetupFocus_ = 4; }
-            else if (pspSetupFocus_ == 4) { pspSetupStorage_ = ::psvitaalive::PspStorage::Ux0; pspSetupFocus_ = 6; }
-            else if (pspSetupFocus_ == 5) { pspSetupStorage_ = ::psvitaalive::PspStorage::Uma0; pspSetupFocus_ = 6; }
-            else if (pspSetupFocus_ == 6) closePspSetupWizard(true);
-            else if (pspSetupFocus_ == 7) closePspSetupWizard(false);
-            return;
-        }
+        using namespace psp_setup;
+        if (navPressed & SCE_CTRL_LEFT) pspSetupFocus_ = move(pspSetupFocus_, Move::Left, adrenaline);
+        else if (navPressed & SCE_CTRL_RIGHT) pspSetupFocus_ = move(pspSetupFocus_, Move::Right, adrenaline);
+        else if (navPressed & SCE_CTRL_UP) pspSetupFocus_ = move(pspSetupFocus_, Move::Up, adrenaline);
+        else if (navPressed & SCE_CTRL_DOWN) pspSetupFocus_ = move(pspSetupFocus_, Move::Down, adrenaline);
+        else if (pressed & SCE_CTRL_CROSS) activatePspSetupChoice(pspSetupFocus_, true);
         return;
     }
     // Modal X/O presses use shared edges. Consume a held confirm/
@@ -17144,149 +17080,141 @@ void FullCatalogScreen::drawArchiveServiceOverlay() {
                                  BG, 0.90f, label);
 }
 
-void FullCatalogScreen::drawPspSetupOverlay() {
-    if (!pspSetupModal_ || !font_) return;
-    using TID = ::psvitaalive::TextId;
-    vita2d_draw_rectangle(0, 0, SCREEN_W, SCREEN_H, RGBA8(0, 0, 0, 210));
-    // Near full-screen so larger type still fits without overlap.
-    const int w = 936, h = 532;
-    const int x = (SCREEN_W - w) / 2, y = (SCREEN_H - h) / 2;
-    if (skin::ready()) {
-        skin::surface(skin::ui_atlas::ui_dialog,x,y,w,h,SURFACE);
-        skin::focus(x,y,w,h,withAlpha(ACCENT,125));
-    } else {
-        vita2d_draw_rectangle(x, y, w, h, SURFACE);
-        vita2d_draw_rectangle(x, y, w, 4, ACCENT);
-        vita2d_draw_rectangle(x, y, 4, h, ACCENT);
-        vita2d_draw_rectangle(x + w - 4, y, 4, h, ACCENT);
-        vita2d_draw_rectangle(x, y + h - 4, w, 4, ACCENT);
+void FullCatalogScreen::activatePspSetupChoice(int choice, bool advance) {
+    using namespace psp_setup;
+    using ::psvitaalive::PspTarget;
+    using ::psvitaalive::PspMediaFormat;
+    using ::psvitaalive::PspStorage;
+    switch (choice) {
+        case LiveArea:
+            pspSetupTarget_ = PspTarget::LiveArea;
+            if (advance) pspSetupFocus_ = Save;
+            break;
+        case Adrenaline:
+            pspSetupTarget_ = PspTarget::Adrenaline;
+            if (advance) pspSetupFocus_ = pspSetupMedia_ == PspMediaFormat::Iso ? Iso : Folder;
+            break;
+        case Folder:
+        case Iso:
+            pspSetupMedia_ = choice == Iso ? PspMediaFormat::Iso : PspMediaFormat::Folder;
+            if (advance) pspSetupFocus_ = pspSetupStorage_ == PspStorage::Uma0 ? Uma0 : Ux0;
+            break;
+        case Ux0:
+        case Uma0:
+            pspSetupStorage_ = choice == Uma0 ? PspStorage::Uma0 : PspStorage::Ux0;
+            if (advance) pspSetupFocus_ = Save;
+            break;
+        case Save: closePspSetupWizard(true); break;
+        case Cancel: closePspSetupWizard(false); break;
     }
-
-    const int pad = 20;
-    const int textMaxW = w - pad * 2;
-    const int btnH = 58, btnGap = 14;
-    const int btnY = y + h - 74;
-    const int footerBandTop = btnY - 78;
-    const int contentMaxY = btnY - 58;
-
-    ::psvitaalive::ui::uiDrawText(&font_, x + pad, y + 32, WHITE, 1.22f, ::psvitaalive::L(TID::PspSetupTitle));
-
-    int ty = y + 56;
-    {
-        auto lines = wrapTextToWidth(&font_, 0.90f, ::psvitaalive::L(TID::PspSetupIntro), textMaxW);
-        for (size_t i = 0; i < lines.size() && i < 2; ++i) {
-            ::psvitaalive::ui::uiDrawText(&font_, x + pad, ty, TEXT, 0.90f, lines[i].c_str());
-            ty += 24;
-        }
-        ty += 10;
-    }
-
-    auto drawChoice = [&](int fx, int fy, int fw, int fh, bool selected, bool focused,
-                          const char* title, const char* desc, int maxDescLines) {
-        const unsigned border = focused ? ACCENT : (selected ? withAlpha(ACCENT, 180) : BORDER);
-        skin::surface(skin::ui_atlas::ui_card,fx,fy,fw,fh,selected?SURFACE2:SURFACE);
-        skin::focus(fx,fy,fw,fh,border);
-        const float titleSc = 1.00f;
-        const float descSc = 0.82f;
-        ::psvitaalive::ui::uiDrawText(&font_, fx + 12, fy + 24, selected ? ACCENT : WHITE, titleSc, title);
-        auto dl = wrapTextToWidth(&font_, descSc, desc ? desc : "", fw - 24);
-        int dy = fy + 46;
-        const int lineH = 20;
-        for (size_t i = 0; i < dl.size() && (int)i < maxDescLines; ++i) {
-            if (dy + lineH > fy + fh - 6) break;
-            ::psvitaalive::ui::uiDrawText(&font_, fx + 12, dy, DIM, descSc, dl[i].c_str());
-            dy += lineH;
-        }
-    };
-
-    const int gap = 12;
-    const int boxW = (w - pad * 2 - gap) / 2;
-    const bool liveOn = (pspSetupTarget_ == ::psvitaalive::PspTarget::LiveArea);
-    const bool adrOn = !liveOn;
-    const int targetH = 108;
-    const int rowY = ty;
-    if (rowY + targetH <= contentMaxY) {
-        drawChoice(x + pad, rowY, boxW, targetH, liveOn, pspSetupFocus_ == 0,
-                   ::psvitaalive::L(TID::PspSetupLiveAreaTitle), ::psvitaalive::L(TID::PspSetupLiveAreaDesc), 3);
-        drawChoice(x + pad + boxW + gap, rowY, boxW, targetH, adrOn, pspSetupFocus_ == 1,
-                   ::psvitaalive::L(TID::PspSetupAdrenalineTitle), ::psvitaalive::L(TID::PspSetupAdrenalineDesc), 3);
-    }
-    ty = rowY + targetH + 12;
-
-    if (adrOn) {
-        const int mediaH = 88;
-        if (ty + mediaH <= contentMaxY) {
-            const bool foldOn = (pspSetupMedia_ == ::psvitaalive::PspMediaFormat::Folder);
-            const bool isoOn = !foldOn;
-            drawChoice(x + pad, ty, boxW, mediaH, foldOn, pspSetupFocus_ == 2,
-                       ::psvitaalive::L(TID::PspSetupFolderTitle), ::psvitaalive::L(TID::PspSetupFolderDesc), 2);
-            drawChoice(x + pad + boxW + gap, ty, boxW, mediaH, isoOn, pspSetupFocus_ == 3,
-                       ::psvitaalive::L(TID::PspSetupIsoTitle), ::psvitaalive::L(TID::PspSetupIsoDesc), 2);
-        }
-        ty += mediaH + 12;
-        const int storageH = 54;
-        if (ty + storageH <= contentMaxY) {
-            auto drawStorage = [&](int sx, bool selected, bool focused, const char* mount, const char* description) {
-                const unsigned border = focused ? ACCENT : (selected ? withAlpha(ACCENT, 180) : BORDER);
-                skin::surface(skin::ui_atlas::ui_card,sx,ty,boxW,storageH,selected?SURFACE2:SURFACE);
-                skin::focus(sx,ty,boxW,storageH,border);
-                ::psvitaalive::ui::uiDrawText(&font_, sx + 14, ty + 24, selected ? ACCENT : WHITE, 1.00f, mount);
-                ::psvitaalive::ui::uiDrawText(&font_, sx + 14, ty + 44, DIM, 0.72f, description);
-            };
-            drawStorage(x + pad, pspSetupStorage_ == ::psvitaalive::PspStorage::Ux0,
-                        pspSetupFocus_ == 4, "ux0:", ::psvitaalive::L("PSP_STORAGE_UX0_DESC"));
-            drawStorage(x + pad + boxW + gap, pspSetupStorage_ == ::psvitaalive::PspStorage::Uma0,
-                        pspSetupFocus_ == 5, "uma0:", ::psvitaalive::L("PSP_STORAGE_UMA0_DESC"));
-        }
-    }
-
-    // Footer texts bottom-anchored above buttons (no overlap with cards).
-    {
-        std::vector<std::pair<unsigned, std::string>> footerLines;
-        if (liveOn) {
-            const bool ready = pluginsStatus_.nopspemudrmKern && pluginsStatus_.nopspemudrmUser;
-            if (!ready) {
-                auto wl = wrapTextToWidth(&font_, 0.86f, ::psvitaalive::L(TID::PspSetupLiveAreaBlocked), textMaxW);
-                for (size_t i = 0; i < wl.size() && i < 2; ++i)
-                    footerLines.push_back({RGBA8(0xFF, 0xB0, 0x40, 255), wl[i]});
-            }
-        }
-        {
-            auto hl = wrapTextToWidth(&font_, 0.84f, ::psvitaalive::L(TID::PspSetupSettingsHint), textMaxW);
-            for (size_t i = 0; i < hl.size() && i < 2; ++i)
-                footerLines.push_back({TEXT, hl[i]});
-        }
-        const int lineH = 22;
-        const int totalH = (int)footerLines.size() * lineH;
-        int fy = btnY - 12 - totalH;
-        if (fy < footerBandTop) fy = footerBandTop;
-        for (const auto& fl : footerLines) {
-            ::psvitaalive::ui::uiDrawText(&font_, x + pad, fy + 16, fl.first, 0.84f, fl.second.c_str());
-            fy += lineH;
-        }
-    }
-
-    const int btnW = (w - pad * 2 - btnGap) / 2;
-    const int x0 = x + pad, x1 = x0 + btnW + btnGap;
-    const bool confOn = (pspSetupFocus_ == 6);
-    const bool canOn = (pspSetupFocus_ == 7);
-    skin::surface(skin::ui_atlas::ui_button_secondary,x0,btnY,btnW,btnH,confOn?ACCENT:SURFACE2);
-    {
-        const char* lab = ::psvitaalive::L(TID::PspSetupConfirm);
-        const float sc = 1.00f;
-        const int tw = ::psvitaalive::ui::uiTextWidth(&font_, sc, lab);
-        ::psvitaalive::ui::uiDrawText(&font_, x0 + (btnW - tw) / 2, btnY + 36, confOn ? BG : WHITE, sc, lab);
-    }
-    skin::surface(skin::ui_atlas::ui_button_secondary,x1,btnY,btnW,btnH,canOn?ACCENT:SURFACE2);
-    {
-        const char* lab = ::psvitaalive::L(TID::PspSetupCancel);
-        const float sc = 1.00f;
-        const int tw = ::psvitaalive::ui::uiTextWidth(&font_, sc, lab);
-        ::psvitaalive::ui::uiDrawText(&font_, x1 + (btnW - tw) / 2, btnY + 36, canOn ? BG : WHITE, sc, lab);
-    }
-    skin::hint(&font_,x+pad,y+h-12,w-2*pad,DIM,.72f,::psvitaalive::L(TID::PspSetupNavHint));
 }
 
+void FullCatalogScreen::drawPspSetupOverlay() {
+    if (!pspSetupModal_ || !font_) return;
+    using namespace psp_setup;
+    using ::psvitaalive::L;
+    using TID = ::psvitaalive::TextId;
+    constexpr int x = (SCREEN_W - width) / 2, y = (SCREEN_H - height) / 2;
+    constexpr int innerW = width - 2 * padding;
+    const bool styled = skin::ready();
+    const bool adrenaline = pspSetupTarget_ == ::psvitaalive::PspTarget::Adrenaline;
+    vita2d_draw_rectangle(0, 0, SCREEN_W, SCREEN_H, RGBA8(0, 0, 0, 192));
+
+    const auto panel = [&](const skin::Sprite& sprite, int px, int py, int w, int h, unsigned color) {
+        if (styled) skin::surface(sprite, px, py, w, h, color);
+        else vita2d_draw_rectangle(px, py, w, h, color);
+    };
+    const auto drawFocus = [&](int px, int py, int w, int h) {
+        if (styled) skin::focus(px, py, w, h, ACCENT);
+        else {
+            vita2d_draw_rectangle(px, py, w, 3, ACCENT);
+            vita2d_draw_rectangle(px, py + h - 3, w, 3, ACCENT);
+            vita2d_draw_rectangle(px, py, 3, h, ACCENT);
+            vita2d_draw_rectangle(px + w - 3, py, 3, h, ACCENT);
+        }
+    };
+    const auto line = [&](int px, int baseline, int maxW, float scale, unsigned color,
+                          const char* label, bool centered = false) {
+        const int measured = uiTextWidth(&font_, scale, label);
+        if (measured > maxW) scale *= static_cast<float>(maxW - 2) / measured;
+        const int offset = centered ? (maxW - uiTextWidth(&font_, scale, label)) / 2 : 0;
+        uiDrawText(&font_, px + offset, baseline, color, scale, label);
+    };
+    const auto paragraph = [&](int px, int baseline, int maxW, int maxLines, unsigned color,
+                               const char* label) {
+        float scale = .96f;
+        auto lines = wrapTextToWidth(&font_, scale, label, maxW);
+        while (static_cast<int>(lines.size()) > maxLines && scale > .70f) {
+            scale -= .03f;
+            lines = wrapTextToWidth(&font_, scale, label, maxW);
+        }
+        int count = 0;
+        for (const auto& part : lines) {
+            if (count == maxLines) break;
+            line(px, baseline + count++ * 20, maxW, scale, color, part.c_str());
+        }
+    };
+    const auto heading = [&](int choice, const char* label) {
+        const int top = y + bounds(choice).y;
+        line(x + padding + 2, top - 7, innerW, .89f, TEXT, label);
+    };
+
+    panel(skin::ui_atlas::ui_dialog, x, y, width, height, SURFACE2);
+    vita2d_draw_rectangle(x + padding, y + 80, innerW, 1, withAlpha(DIM, 90));
+    line(x + padding, y + 40, innerW, 1.35f, WHITE, L(TID::PspSetupTitle));
+    line(x + padding, y + 67, innerW, .92f, TEXT, L(TID::PspSetupIntro));
+
+    const bool selected[] = {!adrenaline, adrenaline,
+        pspSetupMedia_ == ::psvitaalive::PspMediaFormat::Folder,
+        pspSetupMedia_ == ::psvitaalive::PspMediaFormat::Iso,
+        pspSetupStorage_ == ::psvitaalive::PspStorage::Ux0,
+        pspSetupStorage_ == ::psvitaalive::PspStorage::Uma0};
+    const char* titles[] = {L(TID::PspSetupLiveAreaTitle), L(TID::PspSetupAdrenalineTitle),
+        L(TID::PspSetupFolderTitle), L(TID::PspSetupIsoTitle), "ux0:", "uma0:",
+        L(TID::PspSetupConfirm), L(TID::PspSetupCancel)};
+    const char* descriptions[] = {L(TID::PspSetupLiveAreaDesc), L(TID::PspSetupAdrenalineDesc),
+        L(TID::PspSetupFolderDesc), L(TID::PspSetupIsoDesc),
+        L("PSP_STORAGE_UX0_DESC"), L("PSP_STORAGE_UMA0_DESC")};
+    heading(LiveArea, L("PSP_SETUP_TARGET_SECTION"));
+    if (adrenaline) {
+        heading(Folder, L("PSP_SETUP_FORMAT_SECTION"));
+        heading(Ux0, L("PSP_STORAGE_DESTINATION"));
+    } else if (!pluginsStatus_.nopspemudrmKern || !pluginsStatus_.nopspemudrmUser) {
+        paragraph(x + padding + 12, y + 254, innerW - 24, 3,
+                  RGBA8(255, 176, 64, 255), L(TID::PspSetupLiveAreaBlocked));
+    }
+
+    for (int choice = 0; choice < Count; ++choice) {
+        if (!visible(choice, adrenaline)) continue;
+        const auto r = bounds(choice);
+        const int px = x + r.x, py = y + r.y;
+        const bool focused = pspSetupFocus_ == choice;
+        const bool action = choice >= Save;
+        panel(action ? skin::ui_atlas::ui_button_secondary : skin::ui_atlas::ui_card,
+              px, py, r.w, r.h, focused ? SURFACE2 : SURFACE);
+        if (focused) drawFocus(px, py, r.w, r.h);
+        if (action) {
+            line(px + 12, py + 34, r.w - 24, 1.06f, WHITE, titles[choice], true);
+            continue;
+        }
+
+        // The checkmark is the chosen value; only controller focus gets an outline.
+        if (selected[choice]) {
+            vita2d_draw_rectangle(px + r.w - 42, py + 9, 28, 26, withAlpha(ACCENT, 50));
+            if (!styled || !skin::icon(skin::icons_atlas::icon_check, px + r.w - 39, py + 11,
+                                       22, ACCENT)) {
+                for (int i = 0; i < 5; ++i)
+                    vita2d_draw_rectangle(px + r.w - 35 + i, py + 21 + i, 2, 2, ACCENT);
+                for (int i = 0; i < 9; ++i)
+                    vita2d_draw_rectangle(px + r.w - 30 + i, py + 25 - i, 2, 2, ACCENT);
+            }
+        }
+        line(px + 15, py + 28, r.w - 64, 1.08f, WHITE, titles[choice]);
+        paragraph(px + 15, py + 46, r.w - 30, choice >= Ux0 ? 1 : 2, TEXT, descriptions[choice]);
+    }
+
+    skin::hint(&font_, x + padding, y + height - 15, innerW, TEXT, .89f, L(TID::PspSetupNavHint));
+}
 
 #include "installed_data_screen.inc"
 

@@ -83,6 +83,11 @@ jobs:
           c++ -std=c++17 -Wall -Wextra -Werror -I"Client PSVitaAlive/include" tests/test_filter_grid.cpp -o /tmp/psva-filter-grid-test
           /tmp/psva-filter-grid-test
 
+      - name: Test PSP and PS1 installation dialog navigation and touch
+        run: |
+          c++ -std=c++17 -Wall -Wextra -Werror -I"Client PSVitaAlive/include" tests/test_psp_setup_layout.cpp -o /tmp/psva-psp-setup-test
+          /tmp/psva-psp-setup-test
+
       - name: Test fallback for the retired bundled font
         run: |
           c++ -std=c++17 -Wall -Wextra -Werror -I"Client PSVitaAlive/include" tests/test_ui_font_bundle.cpp -o /tmp/psva-font-bundle-test

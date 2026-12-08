@@ -376,21 +376,23 @@ UPDATE_STARTUP_UNAVAILABLE=Mise à jour au démarrage indisponible — poursuite
 UPDATE_UNAVAILABLE_CONTINUE=Mise à jour indisponible — poursuite
 
 # First-time PSP/PS1 install wizard
-PSP_SETUP_TITLE=PSP / PS1 install method
-PSP_SETUP_INTRO=Choose how PSP and PS1 games are installed. This only appears once; you can change it later in Settings (SELECT).
+PSP_SETUP_TITLE=Installation PSP / PS1
+PSP_SETUP_INTRO=Modifiez ces options dans les paramètres (SELECT).
+PSP_SETUP_TARGET_SECTION=Où jouer
+PSP_SETUP_FORMAT_SECTION=Format PSP
 PSP_SETUP_LIVEAREA_TITLE=LiveArea
-PSP_SETUP_LIVEAREA_DESC=Installs like official bubbles on the LiveArea. Needs the NoPspEmuDrm plugin (kern + user). Install it with AutoPlugin II if missing.
-PSP_SETUP_ADRENALINE_TITLE=Adrenaline only
-PSP_SETUP_ADRENALINE_DESC=Installs into Adrenaline (pspemu). Games do NOT appear on the LiveArea. Best if you play only inside Adrenaline.
-PSP_SETUP_FOLDER_TITLE=Folder (EBOOT)
-PSP_SETUP_FOLDER_DESC=PSP/GAME folder with EBOOT.PBP. Required for PSP DLC. Recommended default.
+PSP_SETUP_LIVEAREA_DESC=Crée des bulles LiveArea. Nécessite NoPspEmuDrm.
+PSP_SETUP_ADRENALINE_TITLE=Adrenaline uniquement
+PSP_SETUP_ADRENALINE_DESC=Jouez dans Adrenaline, sans bulle LiveArea.
+PSP_SETUP_FOLDER_TITLE=Dossier (EBOOT)
+PSP_SETUP_FOLDER_DESC=Utilise EBOOT.PBP. Prend en charge les DLC PSP.
 PSP_SETUP_ISO_TITLE=ISO
-PSP_SETUP_ISO_DESC=Converts the package to an ISO under pspemu/ISO. Faster in some cases; PSP DLC will not work in this mode.
+PSP_SETUP_ISO_DESC=Utilise pspemu/ISO. Pas de DLC PSP.
 PSP_SETUP_SETTINGS_HINT=Tip: press SELECT anytime to open Settings and change PSP/PS1 target or media format.
-PSP_SETUP_CONFIRM=Save and continue
-PSP_SETUP_CANCEL=Cancel
-PSP_SETUP_NAV_HINT=L/R choose  X confirm  O cancel
-PSP_SETUP_LIVEAREA_BLOCKED=LiveArea needs NoPspEmuDrm (kern + user). Install it with AutoPlugin II, or choose Adrenaline instead.
+PSP_SETUP_CONFIRM=Enregistrer et continuer
+PSP_SETUP_CANCEL=Annuler
+PSP_SETUP_NAV_HINT=X Choisir   O Annuler
+PSP_SETUP_LIVEAREA_BLOCKED=LiveArea requiert les plugins noyau et utilisateur NoPspEmuDrm. Installez-les avec AutoPlugin II ou choisissez Adrenaline.
 PROTECTION_PRESS_ANY_BUTTON=Appuyez sur un bouton pour revenir
 
 # ZIP extraction manual recovery

@@ -818,6 +818,7 @@ private:
     void drawArchiveServiceOverlay();
     void drawEssentialPluginsOverlay();
     void closeEssentialPluginsPrompt(bool install);
+    void activatePspSetupChoice(int choice, bool advance);
     void drawPspSetupOverlay();
     void openPspSetupWizard(bool forInstallAll, int itemIndex, int linkDetailIndex);
     void closePspSetupWizard(bool confirm);
