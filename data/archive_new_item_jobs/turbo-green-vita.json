@@ -27,7 +27,7 @@
     "icon0.png",
     "SOURCES.txt"
   ],
-  "status": "CREATING",
+  "status": "PUBLISHED_VERIFIED",
   "created_at": "2026-12-08T00:08:27+00:00",
   "source_spec": {
     "automatic": true,
@@ -42,5 +42,6 @@
     "size": 14248763,
     "sha256": "f1f2053d650120be8ae347f38360890ce9a66388138eaa84da84e4df608059bc",
     "creator": "PoissMi, DayOS"
-  }
+  },
+  "completed_at": "2026-12-08T03:18:30+00:00"
 }
