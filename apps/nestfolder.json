@@ -1,0 +1,36 @@
+{
+  "id": "nestfolder",
+  "tid": "NESTF0001",
+  "n": "nestfolder",
+  "d": "Organize LiveArea bubbles in nested folders.",
+  "ld": "Organize LiveArea bubbles in nested folders.",
+  "aids": [
+    "emrhky"
+  ],
+  "cid": "customization",
+  "sids": [
+    "livearea"
+  ],
+  "req": "The installer includes the required shell plugin. Do not use it with livearea_nolimits.",
+  "st": "Verified",
+  "v": "1.0.3",
+  "vd": "2026-11-01",
+  "sz": 99169,
+  "ic": "https://raw.githubusercontent.com/emrhky/nestfolder/main/installer/sce_sys/icon0.png",
+  "su": "https://github.com/emrhky/nestfolder",
+  "rp": "https://github.com/emrhky/nestfolder/releases/tag/v1.0.3",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/emrhky/nestfolder/releases/download/v1.0.3/nestfolder.vpk",
+      "sz": 99169,
+      "rec": true
+    },
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/emrhky/nestfolder"
+    }
+  ]
+}

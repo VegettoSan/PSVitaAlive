@@ -1,0 +1,35 @@
+{
+  "id": "vitatuner-installer",
+  "tid": "VTIN00001",
+  "n": "VitaTuner Installer",
+  "d": "Installs VitaTuner, a performance overlay with FPS, frame-time and optional clock profiles.",
+  "ld": "Installs VitaTuner, a performance overlay with FPS, frame-time and optional clock profiles.",
+  "aids": [
+    "wolff"
+  ],
+  "cid": "utilities",
+  "sids": [
+    "installer"
+  ],
+  "req": "Required modules are bundled. Review the installer’s config preview and resolve any conflicts with existing clock plugins before applying changes.",
+  "st": "Verified",
+  "v": "0.45",
+  "vd": "2026-12-08",
+  "sz": 291962,
+  "su": "https://github.com/WolffsRoom/VitaTuner",
+  "rp": "https://github.com/WolffsRoom/VitaTuner/releases/tag/v0.45-alpha.1",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/WolffsRoom/VitaTuner/releases/download/v0.45-alpha.1/VitaTuner-Installer-v0.45.vpk",
+      "sz": 291962,
+      "rec": true
+    },
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/WolffsRoom/VitaTuner"
+    }
+  ]
+}

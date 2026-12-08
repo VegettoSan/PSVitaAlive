@@ -1,0 +1,36 @@
+{
+  "id": "vitasurf",
+  "tid": "VSRF00001",
+  "n": "VitaSurf",
+  "d": "A standalone web browser for the PS Vita.",
+  "ld": "A standalone web browser for the PS Vita.",
+  "aids": [
+    "breezyslasher"
+  ],
+  "cid": "networking",
+  "sids": [
+    "web-browser"
+  ],
+  "req": "No separate files are listed by the author.",
+  "st": "Verified",
+  "v": "0.0.5",
+  "vd": "2026-10-05",
+  "sz": 14207329,
+  "ic": "https://raw.githubusercontent.com/Breezyslasher/VitaSurf/main/sce_sys/icon0.png",
+  "su": "https://github.com/Breezyslasher/VitaSurf",
+  "rp": "https://github.com/Breezyslasher/VitaSurf/releases/tag/Alpha-0.0.5",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/Breezyslasher/VitaSurf/releases/download/Alpha-0.0.5/VitaSurf.Alpha-0.0.5.vpk",
+      "sz": 14207329,
+      "rec": true
+    },
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/Breezyslasher/VitaSurf"
+    }
+  ]
+}

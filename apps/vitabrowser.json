@@ -1,0 +1,35 @@
+{
+  "id": "vitabrowser",
+  "tid": "VBRW00001",
+  "n": "VitaBrowser",
+  "d": "Browse the web from a Vita through an Android companion.",
+  "ld": "Browse the web from a Vita through an Android companion.",
+  "aids": [
+    "kristyncredible"
+  ],
+  "cid": "networking",
+  "sids": [
+    "web-browser"
+  ],
+  "req": "For web browsing, install VitaBrowser Host 0.18 from the same official release on an Android 8+ phone and connect both devices to the same Wi-Fi network.",
+  "st": "Verified",
+  "v": "0.15",
+  "vd": "2026-12-04",
+  "sz": 2712750,
+  "su": "https://github.com/Kristyncredible/VitaBrowser",
+  "rp": "https://github.com/Kristyncredible/VitaBrowser/releases/tag/v0.15-beta.1",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/Kristyncredible/VitaBrowser/releases/download/v0.15-beta.1/VitaBrowser-0.15.vpk",
+      "sz": 2712750,
+      "rec": true
+    },
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/Kristyncredible/VitaBrowser"
+    }
+  ]
+}
