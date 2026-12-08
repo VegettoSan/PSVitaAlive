@@ -225,6 +225,49 @@
       "status": "PUBLISHED_VERIFIED",
       "created_at": "2026-11-28T03:04:52+00:00",
       "completed_at": "2026-11-28T03:07:06+00:00"
+    },
+    "b6be91e2d834cd20cab8ea9470107a8685481dc96a0c0a8ca7e9cbd919712fbd": {
+      "app_id": "aitd-series-engine-vita",
+      "title_id": "AITD00001",
+      "identifier": "psvitaalive-aitd-series-engine-vita",
+      "create": true,
+      "asset": {
+        "repo": "xesf/aitd",
+        "tag": "v0.7.0",
+        "release_id": 472848417,
+        "asset_id": 847246094,
+        "name": "aitd-vita-0.7.0.zip",
+        "url": "https://github.com/xesf/aitd/releases/download/v0.7.0/aitd-vita-0.7.0.zip",
+        "size": 750549,
+        "updated_at": "2026-12-07T20:28:15Z",
+        "digest": "sha256:d212a863598b8260a3971c7de8edcfe5077c52be11806dd874f878a04d467b86"
+      },
+      "inner": {
+        "entry": "aitd.vpk",
+        "size": 726616,
+        "sha256": "a2eeedcb997348c3c93eea8aaebbe337b8b65809d091759b751cb66a3a03b4c4",
+        "title_id": "AITD00001"
+      },
+      "outer_sha256": "d212a863598b8260a3971c7de8edcfe5077c52be11806dd874f878a04d467b86",
+      "name": "aitd-series-engine-vita v0.7.0--zip-a2eeedcb997348c3.vpk",
+      "sources": "aitd-series-engine-vita v0.7.0--zip-a2eeedcb997348c3-SOURCES.txt",
+      "files": {
+        "aitd-series-engine-vita v0.7.0--zip-a2eeedcb997348c3.vpk": {
+          "size": 726616,
+          "md5": "1f9bb1f671af5c46a8ec476c700d9583",
+          "sha256": "a2eeedcb997348c3c93eea8aaebbe337b8b65809d091759b751cb66a3a03b4c4"
+        },
+        "aitd-series-engine-vita v0.7.0--zip-a2eeedcb997348c3-SOURCES.txt": {
+          "size": 483,
+          "md5": "a4216c118761196d582e574e66d9535a",
+          "sha256": "9ebc78746af2bbad6eb391e4d4df56dc34950ad097e56a77344d823a32d5b977"
+        }
+      },
+      "attempted": [
+        "aitd-series-engine-vita v0.7.0--zip-a2eeedcb997348c3.vpk"
+      ],
+      "status": "CREATING",
+      "created_at": "2026-12-08T03:03:15+00:00"
     }
   }
 }
