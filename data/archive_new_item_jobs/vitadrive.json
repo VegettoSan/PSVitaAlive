@@ -48,7 +48,7 @@
     "shot_03.png",
     "SOURCES.txt"
   ],
-  "status": "CREATING",
+  "status": "PUBLISHED_VERIFIED",
   "created_at": "2026-12-08T03:30:17+00:00",
   "source_spec": {
     "automatic": true,
@@ -63,5 +63,6 @@
     "size": 65687,
     "sha256": "4239dba168ff8258f43d0471fca317f27909f825fccb4b98e56cd17bca60d292",
     "creator": "v-man92-commits"
-  }
+  },
+  "completed_at": "2026-12-08T04:12:50+00:00"
 }

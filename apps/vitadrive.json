@@ -17,21 +17,21 @@
   "v": "0.1",
   "vd": "2026-12-04",
   "sz": 65687,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitadrive/8622221dc2394b3e9e26de845ceda82586d9cd2cb532bde18f5165432683eaaf.png",
+  "ic": "https://archive.org/download/psvitaalive-vitadrive/icon0.png",
   "su": "https://github.com/v-man92-commits/VitaDrive",
   "rp": "https://github.com/v-man92-commits/VitaDrive/releases/tag/0.1",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/v-man92-commits/VitaDrive/releases/download/0.1/VitaDrive.vpk",
+      "u": "https://archive.org/download/psvitaalive-vitadrive/vitadrive%20v0.1.vpk",
       "sz": 65687,
       "rec": true
     }
   ],
   "ss": [
-    "https://raw.githubusercontent.com/v-man92-commits/VitaDrive/refs/tags/0.1/docs/screen_main.png",
-    "https://raw.githubusercontent.com/v-man92-commits/VitaDrive/refs/tags/0.1/docs/screen_mounted.png",
-    "https://raw.githubusercontent.com/v-man92-commits/VitaDrive/refs/tags/0.1/docs/screen_create.png"
+    "https://archive.org/download/psvitaalive-vitadrive/shot_01.png",
+    "https://archive.org/download/psvitaalive-vitadrive/shot_02.png",
+    "https://archive.org/download/psvitaalive-vitadrive/shot_03.png"
   ]
 }
