@@ -252,3 +252,33 @@ for language in ("en","es","de","fr","it","pt-BR","pt-PT","ru"):
     lang=(root / "assets/lang" / (language+".lang")).read_text(encoding="utf-8")
     assert len(re.findall(r"^GAME_FILES_MISSING_NOTICE=.+$",lang,re.M)) == 1, language
 print("Game Files header status precedence and localization OK")
+
+# Locale tables must cover the same built-in UI keys as English. The separate
+# updater and titles/descriptions from the catalog are not part of these tables.
+def locale_keys(code):
+    path = root / "assets/lang" / (code + ".lang")
+    values = {}
+    for line in path.read_text(encoding="utf-8-sig").splitlines():
+        if "=" not in line or line.lstrip().startswith(("#", ";")):
+            continue
+        key, value = (part.strip() for part in line.split("=", 1))
+        assert key not in values, (code, key, "duplicate")
+        values[key] = value
+    return values
+
+english = locale_keys("en")
+for code in ("en", "es", "fr", "de", "it", "pt-PT", "pt-BR", "ru"):
+    table = locale_keys(code)
+    missing = english.keys() - table.keys()
+    assert not missing, (code, sorted(missing))
+    for key in ("FILTER_SECTION_QUICK", "FILTER_SECTION_CATEGORIES",
+                "FILTER_SECTION_INSTALLATION", "FILTER_SECTION_SORT",
+                "IMAGE_CACHE_LABEL", "ZIP_DEST_TITLE", "INSTALL_PROGRESS_SAVED_ZIP"):
+        assert table[key], (code, key)
+
+options = body("static constexpr FilterOption homebrew[] = {", "static constexpr FilterOption vita[] = {")
+assert options.index("FILTER_SECTION_QUICK") < options.index("FILTERS_ALL") < options.index("FILTERS_ANY_FILES")
+assert options.index("FILTERS_ANY_FILES") < options.index("FILTER_SECTION_CATEGORIES")
+assert options.index("FILTER_SECTION_CATEGORIES") < options.index("FILTER_SECTION_INSTALLATION") < options.index("FILTER_SECTION_SORT")
+assert 'readyStatus.message=="Catalog updated"' in main
+print("Packaged language parity, filter group order and status marker OK")

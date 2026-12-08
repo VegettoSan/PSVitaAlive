@@ -425,7 +425,7 @@ bool InstallController::pauseDownloadImpl() {
     // Cooperative HTTP abort; validated serial and range checkpoints are retained.
     if (!downloads_.pause(activeJobId_)) return false;
     setStage("Pausing");
-    setMessage("Pausing download safely...");
+    setMessage(::psvitaalive::L("INSTALL_PROGRESS_PAUSING"));
     diagnostics::log("[Installer] pause requested job=" + activeJobId_);
     return true;
 }
@@ -545,7 +545,7 @@ bool InstallController::resumeDownloadImpl(bool automatic) {
     archiveSourceUnavailable_.store(false, std::memory_order_release);
     speed_.store(0);
     setStage("Downloading");
-    setState(InstallStatus::State::Downloading, "Resuming saved download...");
+    setState(InstallStatus::State::Downloading, ::psvitaalive::L("INSTALL_PROGRESS_RESUMING"));
     workerDone_.store(false, std::memory_order_release);
     workerThread_ = sceKernelCreateThread("PSVitaAliveInstall", &InstallController::workerEntry,
         0x10000100, 512 * 1024, 0, 0, nullptr);
@@ -612,7 +612,7 @@ void InstallController::cancelImpl() {
         // Never terminate a worker mid-write.
         installCancelRequested_.store(true, std::memory_order_release);
         setStage("Cancelling");
-        setState(InstallStatus::State::Installing, "Cancelling installation...");
+        setState(InstallStatus::State::Installing, ::psvitaalive::L("INSTALL_PROGRESS_CANCELLING"));
         diagnostics::log("[Installer] extraction/installation cancellation requested");
     }
 }
@@ -953,14 +953,14 @@ bool InstallController::requestSavedZipExtraction(
     resultShownAtMs_.store(0);
     setFileName(selected->fileName.c_str());
     setStage("Extracting");
-    setState(InstallStatus::State::Installing, "Extracting saved ZIP without downloading...");
+    setState(InstallStatus::State::Installing, ::psvitaalive::L("INSTALL_PROGRESS_SAVED_ZIP"));
     workerDone_.store(false, std::memory_order_release);
     workerThread_ = sceKernelCreateThread("PSVitaAliveInstall", &InstallController::workerEntry,
                                          0x10000100, 512 * 1024, 0, 0, nullptr);
     if (workerThread_ < 0) {
         savedZipMode_ = false;
         workerDone_.store(true);
-        setState(InstallStatus::State::Failed, "Could not create ZIP extraction worker");
+        setState(InstallStatus::State::Failed, ::psvitaalive::L(TextId::InstMsgCouldNotCreateThread));
         return false;
     }
     InstallController* self = this;
@@ -970,7 +970,7 @@ bool InstallController::requestSavedZipExtraction(
         workerThread_ = -1;
         savedZipMode_ = false;
         workerDone_.store(true);
-        setState(InstallStatus::State::Failed, "Could not start ZIP extraction worker");
+        setState(InstallStatus::State::Failed, ::psvitaalive::L(TextId::InstMsgCouldNotStartThread));
         return false;
     }
     diagnostics::log("[Installer] offline ZIP retry started path=" + savedZipPath_ +

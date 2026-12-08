@@ -175,6 +175,22 @@ This prevents localized labels such as `ACTUALIZACIÓN`, `AGGIORNAMENTO` or `О�
 
 Update-state semantics, receipt compatibility and Vita `APP_VER` normalization are documented in [`../../../docs/UPDATE_DETECTION.md`](../../../docs/UPDATE_DETECTION.md).
 
+## Current filter menu and language coverage
+
+The four-column grid groups tiles under Quick filters, Categories (Genres on
+game catalogs), Installation and Sort by. On Homebrew, Game Files or Data Files
+is the second tile, directly after Show all. Section headings do not receive
+focus or touch activation. Shared row geometry drives focus movement, scrolling
+and touch hit-testing, while the active filter remains visually distinct from
+the focused tile. Filtering and sorting rules have not changed.
+
+All eight bundled language tables cover the native client's English UI keys.
+The latest pass also routes the ZIP destination dialog, image-cache startup
+progress, catalog progress and selected installer messages through the language
+table; status tokens used by the installer and catalog refresh remain stable.
+The separate system updater bubble and descriptive catalog data do not use this
+runtime language table.
+
 ## Catalog UI updates in 02.17
 
 - Card metadata now renders just `v<version>` at bottom-left (when present), no `versionDate`. Author, status, size, Game/Data Files indicators and badge remain. Detail view and date sorting still use the original date.

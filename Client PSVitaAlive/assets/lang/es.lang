@@ -1210,3 +1210,31 @@ COMM_NOTICE_THREAD=Tu comentario
 COMM_NOTICE_HISTORY=Historial de respuestas
 COMM_NOTICE_READ=Visto
 COMM_NOTICE_UNREAD=Nuevo
+
+FILTER_SECTION_QUICK=Filtros rápidos
+FILTER_SECTION_CATEGORIES=Categorías
+FILTER_SECTION_INSTALLATION=Instalación
+FILTER_SECTION_SORT=Ordenar por
+
+ZIP_DEST_TITLE=Archivo ZIP detectado
+ZIP_DEST_SUBTITLE=Elige dónde extraer el archivo:
+ZIP_DEST_DATA_DESC=Datos de homebrew y juegos
+ZIP_DEST_APP_DESC=Aplicaciones y juegos de PS Vita
+ZIP_DEST_REPATCH_DESC=Mods y parches (rePatch)
+ZIP_DEST_PSP_ISO_DESC=Imágenes de PSP/PS1 (ISO o CSO)
+ZIP_DEST_PSP_GAME_DESC=Carpetas y EBOOT de PSP/PS1
+ZIP_DEST_CUSTOM=Ruta personalizada…
+ZIP_DEST_CUSTOM_DESC=Escribe la carpeta de destino
+ZIP_DEST_HINT=Cruceta / Táctil: elegir   X: confirmar   Círculo: cancelar
+UPDATE_CANCELLED_CONTINUE=Actualización cancelada. Continuando…
+WARN_NONPDRM_MISSING=Falta NoNpDrm: los PKG de Vita con licencia pueden fallar
+
+IMAGE_CACHE_LABEL=Caché de imágenes
+IMAGE_CACHE_CHECKING=Revisando imágenes guardadas…
+IMAGE_CACHE_CLEANING=Eliminando imágenes antiguas…
+IMAGE_CACHE_READY=Caché de imágenes lista.
+
+INSTALL_PROGRESS_PAUSING=Pausando la descarga de forma segura…
+INSTALL_PROGRESS_RESUMING=Reanudando la descarga guardada…
+INSTALL_PROGRESS_CANCELLING=Cancelando la instalación…
+INSTALL_PROGRESS_SAVED_ZIP=Extrayendo el ZIP guardado sin descargarlo de nuevo…

@@ -252,7 +252,6 @@ private:
     const FilterOption* filterOptionsForCatalog(int& count) const;
     void openFilterMenu();
     void closeFilterMenu();
-    int filterGridCount() const;
     void moveFilterFocus(int dx,int dy);
     void selectFilterOption(int index);
     const char* filterOptionLabel(const FilterOption& option) const;

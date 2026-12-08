@@ -1210,3 +1210,31 @@ COMM_NOTICE_THREAD=Your comment
 COMM_NOTICE_HISTORY=Reply history
 COMM_NOTICE_READ=Seen
 COMM_NOTICE_UNREAD=New
+
+FILTER_SECTION_QUICK=Quick filters
+FILTER_SECTION_CATEGORIES=Categories
+FILTER_SECTION_INSTALLATION=Installation
+FILTER_SECTION_SORT=Sort by
+
+ZIP_DEST_TITLE=ZIP file detected
+ZIP_DEST_SUBTITLE=Choose where to extract the archive:
+ZIP_DEST_DATA_DESC=Homebrew and game data
+ZIP_DEST_APP_DESC=PS Vita apps and games
+ZIP_DEST_REPATCH_DESC=Mods and game patches (rePatch)
+ZIP_DEST_PSP_ISO_DESC=PSP/PS1 disc images (ISO or CSO)
+ZIP_DEST_PSP_GAME_DESC=PSP/PS1 folders and EBOOTs
+ZIP_DEST_CUSTOM=Custom path…
+ZIP_DEST_CUSTOM_DESC=Enter a destination folder
+ZIP_DEST_HINT=D-pad / Touch: select   X: confirm   Circle: cancel
+UPDATE_CANCELLED_CONTINUE=Update cancelled. Continuing…
+WARN_NONPDRM_MISSING=NoNpDrm missing: licensed Vita PKGs may fail
+
+IMAGE_CACHE_LABEL=Image cache
+IMAGE_CACHE_CHECKING=Checking cached images…
+IMAGE_CACHE_CLEANING=Removing old images…
+IMAGE_CACHE_READY=Image cache ready.
+
+INSTALL_PROGRESS_PAUSING=Pausing download safely…
+INSTALL_PROGRESS_RESUMING=Resuming saved download…
+INSTALL_PROGRESS_CANCELLING=Cancelling installation…
+INSTALL_PROGRESS_SAVED_ZIP=Extracting saved ZIP without downloading…

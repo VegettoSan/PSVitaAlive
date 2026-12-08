@@ -4548,25 +4548,10 @@ const FullCatalogScreen::FilterOption* FullCatalogScreen::filterOptionsForCatalo
     // Compiled-in menu tables: no catalog scan, vector, or heap allocations on open.
 
     static constexpr FilterOption homebrew[] = {
+        {ContentFilter::Heading, "", "FILTER_SECTION_QUICK"},
         {ContentFilter::All, "", "FILTERS_ALL"},
-        {ContentFilter::Heading, "", "FILTER_ORDER_HEADING"},
-        {ContentFilter::Order, "", "FILTER_ORDER_AZ",CatalogOrder::AZ},
-        {ContentFilter::Order, "", "FILTER_ORDER_ZA",CatalogOrder::ZA},
-#ifdef PSVA_COMMUNITY_RELEASE_CANDIDATE
-        {ContentFilter::Order, "", "FILTER_ORDER_RATED",CatalogOrder::Rated},
-        {ContentFilter::Order, "", "FILTER_ORDER_RATED_ASC",CatalogOrder::RatedAsc},
-        {ContentFilter::Order, "", "FILTER_ORDER_DOWNLOADS",CatalogOrder::Downloads},
-        {ContentFilter::Order, "", "FILTER_ORDER_DOWNLOADS_ASC",CatalogOrder::DownloadsAsc},
-        {ContentFilter::Order, "", "FILTER_ORDER_COMMENTS",CatalogOrder::Comments},
-        {ContentFilter::Order, "", "FILTER_ORDER_COMMENTS_ASC",CatalogOrder::CommentsAsc},
-#endif
-        {ContentFilter::Heading, "", "FILTERS_STATUS_HEADING"},
-        {ContentFilter::Installed, "", "FILTERS_INSTALLED"},
-        {ContentFilter::Updates, "", "FILTERS_UPDATES"},
-        {ContentFilter::Unrecognized, "", "FILTERS_VERSION_UNKNOWN"},
-        {ContentFilter::Heading, "", "FILTERS_FILES_HEADING"},
         {ContentFilter::DataOrGame, "", "FILTERS_ANY_FILES"},
-        {ContentFilter::Heading, "", "FILTERS_CATEGORIES_HEADING"},
+        {ContentFilter::Heading, "", "FILTER_SECTION_CATEGORIES"},
         {ContentFilter::Category, "customization", "FILTER_CATEGORY_CUSTOMIZATION"},
         {ContentFilter::Category, "emulators", "FILTER_CATEGORY_EMULATORS"},
         {ContentFilter::Category, "games", "FILTER_CATEGORY_GAMES"},
@@ -4575,11 +4560,11 @@ const FullCatalogScreen::FilterOption* FullCatalogScreen::filterOptionsForCatalo
         {ContentFilter::Category, "plugins", "FILTER_CATEGORY_PLUGINS"},
         {ContentFilter::Category, "ports", "FILTER_CATEGORY_PORTS"},
         {ContentFilter::Category, "utilities", "FILTER_CATEGORY_UTILITIES"},
-    };
-
-    static constexpr FilterOption vita[] = {
-        {ContentFilter::All, "", "FILTERS_ALL"},
-        {ContentFilter::Heading, "", "FILTER_ORDER_HEADING"},
+        {ContentFilter::Heading, "", "FILTER_SECTION_INSTALLATION"},
+        {ContentFilter::Installed, "", "FILTERS_INSTALLED"},
+        {ContentFilter::Updates, "", "FILTERS_UPDATES"},
+        {ContentFilter::Unrecognized, "", "FILTERS_VERSION_UNKNOWN"},
+        {ContentFilter::Heading, "", "FILTER_SECTION_SORT"},
         {ContentFilter::Order, "", "FILTER_ORDER_AZ",CatalogOrder::AZ},
         {ContentFilter::Order, "", "FILTER_ORDER_ZA",CatalogOrder::ZA},
 #ifdef PSVA_COMMUNITY_RELEASE_CANDIDATE
@@ -4590,9 +4575,11 @@ const FullCatalogScreen::FilterOption* FullCatalogScreen::filterOptionsForCatalo
         {ContentFilter::Order, "", "FILTER_ORDER_COMMENTS",CatalogOrder::Comments},
         {ContentFilter::Order, "", "FILTER_ORDER_COMMENTS_ASC",CatalogOrder::CommentsAsc},
 #endif
-        {ContentFilter::Heading, "", "FILTERS_STATUS_HEADING"},
-        {ContentFilter::Installed, "", "FILTERS_INSTALLED"},
-        {ContentFilter::Heading, "", "FILTERS_FILES_HEADING"},
+    };
+
+    static constexpr FilterOption vita[] = {
+        {ContentFilter::Heading, "", "FILTER_SECTION_QUICK"},
+        {ContentFilter::All, "", "FILTERS_ALL"},
         {ContentFilter::Dlc, "", "FILTERS_DLC"},
         {ContentFilter::Heading, "", "FILTERS_GENRES_HEADING"},
         {ContentFilter::Genre, "action", "FILTER_GENRE_ACTION"},
@@ -4610,11 +4597,9 @@ const FullCatalogScreen::FilterOption* FullCatalogScreen::filterOptionsForCatalo
         {ContentFilter::Genre, "simulation", "FILTER_GENRE_SIMULATION"},
         {ContentFilter::Genre, "sports", "FILTER_GENRE_SPORTS"},
         {ContentFilter::Genre, "strategy", "FILTER_GENRE_STRATEGY"},
-    };
-
-    static constexpr FilterOption psp[] = {
-        {ContentFilter::All, "", "FILTERS_ALL"},
-        {ContentFilter::Heading, "", "FILTER_ORDER_HEADING"},
+        {ContentFilter::Heading, "", "FILTER_SECTION_INSTALLATION"},
+        {ContentFilter::Installed, "", "FILTERS_INSTALLED"},
+        {ContentFilter::Heading, "", "FILTER_SECTION_SORT"},
         {ContentFilter::Order, "", "FILTER_ORDER_AZ",CatalogOrder::AZ},
         {ContentFilter::Order, "", "FILTER_ORDER_ZA",CatalogOrder::ZA},
 #ifdef PSVA_COMMUNITY_RELEASE_CANDIDATE
@@ -4625,9 +4610,11 @@ const FullCatalogScreen::FilterOption* FullCatalogScreen::filterOptionsForCatalo
         {ContentFilter::Order, "", "FILTER_ORDER_COMMENTS",CatalogOrder::Comments},
         {ContentFilter::Order, "", "FILTER_ORDER_COMMENTS_ASC",CatalogOrder::CommentsAsc},
 #endif
-        {ContentFilter::Heading, "", "FILTERS_STATUS_HEADING"},
-        {ContentFilter::Installed, "", "FILTERS_INSTALLED"},
-        {ContentFilter::Heading, "", "FILTERS_FILES_HEADING"},
+    };
+
+    static constexpr FilterOption psp[] = {
+        {ContentFilter::Heading, "", "FILTER_SECTION_QUICK"},
+        {ContentFilter::All, "", "FILTERS_ALL"},
         {ContentFilter::Dlc, "", "FILTERS_DLC"},
         {ContentFilter::Heading, "", "FILTERS_GENRES_HEADING"},
         {ContentFilter::Genre, "action", "FILTER_GENRE_ACTION"},
@@ -4644,11 +4631,9 @@ const FullCatalogScreen::FilterOption* FullCatalogScreen::filterOptionsForCatalo
         {ContentFilter::Genre, "shooter", "FILTER_GENRE_SHOOTER"},
         {ContentFilter::Genre, "sports", "FILTER_GENRE_SPORTS"},
         {ContentFilter::Genre, "strategy", "FILTER_GENRE_STRATEGY"},
-    };
-
-    static constexpr FilterOption ps1[] = {
-        {ContentFilter::All, "", "FILTERS_ALL"},
-        {ContentFilter::Heading, "", "FILTER_ORDER_HEADING"},
+        {ContentFilter::Heading, "", "FILTER_SECTION_INSTALLATION"},
+        {ContentFilter::Installed, "", "FILTERS_INSTALLED"},
+        {ContentFilter::Heading, "", "FILTER_SECTION_SORT"},
         {ContentFilter::Order, "", "FILTER_ORDER_AZ",CatalogOrder::AZ},
         {ContentFilter::Order, "", "FILTER_ORDER_ZA",CatalogOrder::ZA},
 #ifdef PSVA_COMMUNITY_RELEASE_CANDIDATE
@@ -4659,8 +4644,11 @@ const FullCatalogScreen::FilterOption* FullCatalogScreen::filterOptionsForCatalo
         {ContentFilter::Order, "", "FILTER_ORDER_COMMENTS",CatalogOrder::Comments},
         {ContentFilter::Order, "", "FILTER_ORDER_COMMENTS_ASC",CatalogOrder::CommentsAsc},
 #endif
-        {ContentFilter::Heading, "", "FILTERS_STATUS_HEADING"},
-        {ContentFilter::Installed, "", "FILTERS_INSTALLED"},
+    };
+
+    static constexpr FilterOption ps1[] = {
+        {ContentFilter::Heading, "", "FILTER_SECTION_QUICK"},
+        {ContentFilter::All, "", "FILTERS_ALL"},
         {ContentFilter::Heading, "", "FILTERS_GENRES_HEADING"},
         {ContentFilter::Genre, "action", "FILTER_GENRE_ACTION"},
         {ContentFilter::Genre, "adventure", "FILTER_GENRE_ADVENTURE"},
@@ -4674,6 +4662,19 @@ const FullCatalogScreen::FilterOption* FullCatalogScreen::filterOptionsForCatalo
         {ContentFilter::Genre, "rpg", "FILTER_GENRE_RPG"},
         {ContentFilter::Genre, "shooter", "FILTER_GENRE_SHOOTER"},
         {ContentFilter::Genre, "sports", "FILTER_GENRE_SPORTS"},
+        {ContentFilter::Heading, "", "FILTER_SECTION_INSTALLATION"},
+        {ContentFilter::Installed, "", "FILTERS_INSTALLED"},
+        {ContentFilter::Heading, "", "FILTER_SECTION_SORT"},
+        {ContentFilter::Order, "", "FILTER_ORDER_AZ",CatalogOrder::AZ},
+        {ContentFilter::Order, "", "FILTER_ORDER_ZA",CatalogOrder::ZA},
+#ifdef PSVA_COMMUNITY_RELEASE_CANDIDATE
+        {ContentFilter::Order, "", "FILTER_ORDER_RATED",CatalogOrder::Rated},
+        {ContentFilter::Order, "", "FILTER_ORDER_RATED_ASC",CatalogOrder::RatedAsc},
+        {ContentFilter::Order, "", "FILTER_ORDER_DOWNLOADS",CatalogOrder::Downloads},
+        {ContentFilter::Order, "", "FILTER_ORDER_DOWNLOADS_ASC",CatalogOrder::DownloadsAsc},
+        {ContentFilter::Order, "", "FILTER_ORDER_COMMENTS",CatalogOrder::Comments},
+        {ContentFilter::Order, "", "FILTER_ORDER_COMMENTS_ASC",CatalogOrder::CommentsAsc},
+#endif
     };
     const FilterOption* options = homebrew;
     count = static_cast<int>(sizeof(homebrew) / sizeof(homebrew[0]));
@@ -4695,13 +4696,6 @@ const FullCatalogScreen::FilterOption* FullCatalogScreen::filterOptionsForCatalo
     return options;
 }
 
-int FullCatalogScreen::filterGridCount() const {
-    int count=0, tiles=0;
-    const auto* options=filterOptionsForCatalog(count);
-    for(int i=0;i<count;++i)tiles+=options[i].mode!=ContentFilter::Heading;
-    return tiles;
-}
-
 void FullCatalogScreen::openFilterMenu() {
     if (!canShowFilterButton() || filterModalOpen_) return;
     int count=0,slot=0,activeOrder=-1,activeContent=-1;
@@ -4716,8 +4710,9 @@ void FullCatalogScreen::openFilterMenu() {
         ++slot;
     }
     filterFocus_=activeContent>=0?activeContent:std::max(0,activeOrder);
-    filterScrollRow_=filter_grid::reveal(filterFocus_,0,slot);
-    filterVisualScroll_=static_cast<float>(filterScrollRow_*filter_grid::pitchY);
+    const auto grid=filter_grid::layout(options,count,ContentFilter::Heading);
+    filterScrollRow_=grid.revealSlot(filterFocus_,0);
+    filterVisualScroll_=static_cast<float>(grid.offset(filterScrollRow_));
     touchDown_=touchMoved_=false;
     touchAccumY_=0.f;
     filterModalOpen_=true;
@@ -4732,9 +4727,11 @@ void FullCatalogScreen::closeFilterMenu() {
 }
 
 void FullCatalogScreen::moveFilterFocus(int dx,int dy) {
-    const int tiles=filterGridCount();
-    filterFocus_=filter_grid::move(filterFocus_,dx,dy,tiles);
-    filterScrollRow_=filter_grid::reveal(filterFocus_,filterScrollRow_,tiles);
+    int count=0;
+    const auto* options=filterOptionsForCatalog(count);
+    const auto grid=filter_grid::layout(options,count,ContentFilter::Heading);
+    filterFocus_=grid.moveSlot(filterFocus_,dx,dy);
+    filterScrollRow_=grid.revealSlot(filterFocus_,filterScrollRow_);
 }
 
 void FullCatalogScreen::selectFilterOption(int slot) {
@@ -4792,7 +4789,10 @@ void FullCatalogScreen::drawFilterOverlay() {
     constexpr int x=FILTER_MODAL_X,y=FILTER_MODAL_Y,w=FILTER_MODAL_W,h=FILTER_MODAL_H;
     constexpr int gridBottom=FILTER_GRID_Y+height;
     const bool styled=skin::ready();
-    const float target=static_cast<float>(filterScrollRow_*pitchY);
+    int count=0,slot=0;
+    const auto* options=filterOptionsForCatalog(count);
+    const auto grid=layout(options,count,ContentFilter::Heading);
+    const float target=static_cast<float>(grid.offset(filterScrollRow_));
     filterVisualScroll_+=(target-filterVisualScroll_)*0.23f;
     if(std::abs(target-filterVisualScroll_)<0.55f)filterVisualScroll_=target;
     const int drawn=static_cast<int>(filterVisualScroll_+0.5f);
@@ -4807,14 +4807,29 @@ void FullCatalogScreen::drawFilterOverlay() {
     drawFilterMarqueeText(&font_,x+29,y+42,w-58,y+6,y+53,
         WHITE,1.25f,::psvitaalive::L("FILTERS_MENU_TITLE"),false);
     skin::hint(&font_,x+30,y+h-14,w-60,DIM,.84f,::psvitaalive::L("FILTERS_HINT"));
-    int count=0,slot=0;
-    const auto* options=filterOptionsForCatalog(count);
+    for(int n=0;n<grid.rowCount;++n){
+        const auto& row=grid.row[n];
+        if(!row.heading)continue;
+        const int top=FILTER_GRID_Y+grid.anchor(n)-drawn;
+        const int bottom=top+headingHeight;
+        if(bottom<=FILTER_GRID_Y||top>=gridBottom)continue;
+        const int clipTop=std::max(FILTER_GRID_Y,top),clipBottom=std::min(gridBottom,bottom);
+        const char* title=::psvitaalive::L(row.heading);
+        drawFilterMarqueeText(&font_,FILTER_GRID_X+3,top+20,width-6,clipTop,clipBottom,
+                             TEXT,.91f,title,false);
+        const int ruleX=FILTER_GRID_X+3+
+            ::psvitaalive::ui::uiTextWidth(&font_,.91f,title)+11;
+        const int ruleY=top+17;
+        if(ruleY>=clipTop&&ruleY<clipBottom&&ruleX<FILTER_GRID_X+width)
+            vita2d_draw_rectangle(ruleX,ruleY,FILTER_GRID_X+width-ruleX,1,withAlpha(DIM,95));
+    }
     for(int index=0;index<count;++index){
         const auto& option=options[index];
         if(option.mode==ContentFilter::Heading)continue;
         const int current=slot++;
-        const int tx=FILTER_GRID_X+(current%columns)*pitchX;
-        const int ty=FILTER_GRID_Y+(current/columns)*pitchY-drawn;
+        const auto& row=grid.row[grid.rowFor(current)];
+        const int tx=FILTER_GRID_X+(current-row.first)*pitchX;
+        const int ty=FILTER_GRID_Y+row.top-drawn;
         if(ty+tile<=FILTER_GRID_Y||ty>=gridBottom)continue;
         const bool focused=current==filterFocus_, active=filterOptionSelected(option);
         const Sprite* symbol=&icons_atlas::icon_grid;
@@ -5994,12 +6009,12 @@ void FullCatalogScreen::handleTouch() {
                     constexpr float step=56.f;
                     const int rows=static_cast<int>(touchAccumY_/step);
                     if(rows){
-                        const int count=filterGridCount();
-                        filterScrollRow_=filter_grid::clampScroll(filterScrollRow_-rows,count);
+                        int count=0;
+                        const auto* options=filterOptionsForCatalog(count);
+                        const auto grid=filter_grid::layout(options,count,ContentFilter::Heading);
+                        filterScrollRow_=grid.clampRow(filterScrollRow_-rows);
                         touchAccumY_-=static_cast<float>(rows)*step;
-                        const int first=filterScrollRow_*filter_grid::columns;
-                        const int last=std::min(count-1,first+filter_grid::visibleRows*filter_grid::columns-1);
-                        if(last>=first)filterFocus_=std::clamp(filterFocus_,first,last);
+                        filterFocus_=grid.keepVisible(filterFocus_,filterScrollRow_);
                     }
                 }
             }
@@ -6009,8 +6024,13 @@ void FullCatalogScreen::handleTouch() {
             touchDown_=touchMoved_=false;touchAccumY_=0.f;
             if(!dragged){
                 if(!hit(px,py,FILTER_MODAL_X,FILTER_MODAL_Y,FILTER_MODAL_W,FILTER_MODAL_H))closeFilterMenu();
-                else selectFilterOption(filter_grid::hit(px-FILTER_GRID_X,py-FILTER_GRID_Y,
-                    static_cast<int>(filterVisualScroll_+.5f),filterGridCount()));
+                else {
+                    int count=0;
+                    const auto* options=filterOptionsForCatalog(count);
+                    const auto grid=filter_grid::layout(options,count,ContentFilter::Heading);
+                    selectFilterOption(grid.hitSlot(px-FILTER_GRID_X,py-FILTER_GRID_Y,
+                        static_cast<int>(filterVisualScroll_+.5f)));
+                }
             }
         }
         return;

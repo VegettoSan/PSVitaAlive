@@ -89,15 +89,15 @@ ZipDestChoice promptZipDestinationChoice() {
 
     struct ZipOption {
         const char* path;
-        const char* desc;
+        const char* descKey;
     };
     static const ZipOption kOptions[] = {
-        { "ux0:data/",            "Homebrew app data and game data files" },
-        { "ux0:app/",             "PS Vita apps - homebrew or games" },
-        { "ux0:repatch/",         "Mods and game patches (rePatch)" },
-        { "ux0:pspemu/ISO/",      "PSP / PS1 disc images (ISO or CSO)" },
-        { "ux0:pspemu/PSP/GAME/", "PSP / PS1 folder-style games and EBOOTs" },
-        { "Custom path...",       "Type any extraction folder manually" },
+        { "ux0:data/",            "ZIP_DEST_DATA_DESC" },
+        { "ux0:app/",             "ZIP_DEST_APP_DESC" },
+        { "ux0:repatch/",         "ZIP_DEST_REPATCH_DESC" },
+        { "ux0:pspemu/ISO/",      "ZIP_DEST_PSP_ISO_DESC" },
+        { "ux0:pspemu/PSP/GAME/", "ZIP_DEST_PSP_GAME_DESC" },
+        { nullptr,       "ZIP_DEST_CUSTOM_DESC" },
     };
     constexpr int kCount = 6;
 
@@ -188,9 +188,9 @@ ZipDestChoice promptZipDestinationChoice() {
         skin::focus(boxX,boxY,boxW,boxH,ACCENT);
 
         ::psvitaalive::ui::uiDrawText(&font, boxX + 28, boxY + 32, ACCENT, 0.62f, "PSVitaAlive");
-        ::psvitaalive::ui::uiDrawText(&font, boxX + 28, boxY + 58, WHITE, 1.00f, "ZIP file detected");
+        ::psvitaalive::ui::uiDrawText(&font, boxX + 28, boxY + 58, WHITE, 1.00f, ::psvitaalive::L("ZIP_DEST_TITLE"));
         ::psvitaalive::ui::uiDrawText(&font, boxX + 28, boxY + 80, TEXT, 0.58f,
-            "Choose where to extract the archive contents:");
+            ::psvitaalive::L("ZIP_DEST_SUBTITLE"));
 
         for (int i = 0; i < kCount; ++i) {
             const int ry = listTop + i * rowH;
@@ -199,13 +199,13 @@ ZipDestChoice promptZipDestinationChoice() {
             if (on) skin::focus(listLeft,ry,listW,rowH-6,ACCENT);
             const unsigned pathCol = on ? ACCENT : WHITE;
             const unsigned descCol = on ? TEXT : DIM;
-            ::psvitaalive::ui::uiDrawText(&font, listLeft + 16, ry + 18, pathCol, 0.72f, kOptions[i].path);
-            ::psvitaalive::ui::uiDrawText(&font, listLeft + 16, ry + 38, descCol, 0.52f, kOptions[i].desc);
+            ::psvitaalive::ui::uiDrawText(&font, listLeft + 16, ry + 18, pathCol, 0.72f, kOptions[i].path ? kOptions[i].path : ::psvitaalive::L("ZIP_DEST_CUSTOM"));
+            ::psvitaalive::ui::uiDrawText(&font, listLeft + 16, ry + 38, descCol, 0.52f, ::psvitaalive::L(kOptions[i].descKey));
         }
 
         skin::surface(skin::ui_atlas::ui_panel_inset,boxX+1,boxY+boxH-36,boxW-2,35,SURFACE2);
         skin::hint(&font,boxX+28,boxY+boxH-14,boxW-56,DIM,.52f,
-            "D-Pad / Touch: select    X: confirm    Circle: cancel");
+            ::psvitaalive::L("ZIP_DEST_HINT"));
 
         vita2d_end_drawing();
         vita2d_swap_buffers();
@@ -306,6 +306,22 @@ std::string fileNameFromUrl(const std::string&url,const std::string&id){
     name=urlDecodePath(name);return name.empty()||name=="file"?id+".bin":name;
 }
 bool isZipName(const std::string&name){if(name.size()<4)return false;std::string ext=name.substr(name.size()-4);for(char&c:ext){if(c>='A'&&c<='Z')c=static_cast<char>(c-'A'+'a');}return ext==".zip";}
+// Translate catalog progress at the UI boundary; manager messages also
+// contain internal markers used for state transitions.
+static std::string catalogStatusText(const std::string& message) {
+    if (message == "Switching catalog — please wait...")
+        return ::psvitaalive::L("LOADING_CATALOG_FALLBACK");
+    if (message == "Updating catalog from network — please wait..." ||
+        message == "Downloading catalog from network — please wait...")
+        return ::psvitaalive::L("CATALOG_SYNC_DOWNLOADING");
+    if (message == "Processing updated catalog..." ||
+        message == "Processing downloaded catalog...")
+        return ::psvitaalive::L("CATALOG_SYNC_APPLYING");
+    if (message == "Unable to load catalog")
+        return ::psvitaalive::L(::psvitaalive::TextId::UnableToLoadCatalog);
+    return message;
+}
+
 std::string progressMessage(uint64_t current,uint64_t total,const std::string&prefix,const std::string&file){char b[320];const uint64_t pct=total?std::min<uint64_t>(100,(current*100)/total):0;sceClibSnprintf(b,sizeof(b),"%s | %llu%% | %llu / %llu%s%s",prefix.c_str(),(unsigned long long)pct,(unsigned long long)current,(unsigned long long)total,file.empty()?"":" | ",file.c_str());return b;}
 }
 
@@ -829,7 +845,7 @@ int main(){
             if(us.state == psvitaalive::StartupUpdateManager::State::Failed)
                 screen.showToast(::psvitaalive::L(::psvitaalive::TextId::UpdateUnavailableContinue), 1800);
             else if(us.state == psvitaalive::StartupUpdateManager::State::Cancelled)
-                screen.showToast("Update cancelled — continuing", 1600);
+                screen.showToast(::psvitaalive::L("UPDATE_CANCELLED_CONTINUE"), 1600);
         }
     } else {
         psvitaalive::diagnostics::log("[Startup] update check disabled by config");
@@ -950,7 +966,7 @@ while(true){
                     " nopspU=" + (pl.nopspemudrmUser ? "1" : "0"));
                 // NoPspEmuDrm missing: no startup toast (still detected in Settings + install path).
                 if (!pl.nonpdrm) {
-                    screen.showToast("NoNpDrm not found: licensed Vita PKGs may fail", 4500);
+                    screen.showToast(::psvitaalive::L("WARN_NONPDRM_MISSING"), 4500);
                 }
             }
         }
@@ -970,7 +986,7 @@ while(true){
                     " progress="+std::to_string(cs.current)+"/"+std::to_string(cs.total));
             }
         }
-        if(startupCatalogs&&cs.state==psvitaalive::CatalogManager::State::Loading){screen.setCatalogLoading(true,cs.label,cs.current,cs.total,progressMessage(cs.current,cs.total,cs.message,""));}
+        if(startupCatalogs&&cs.state==psvitaalive::CatalogManager::State::Loading){screen.setCatalogLoading(true,cs.label,cs.current,cs.total,progressMessage(cs.current,cs.total,catalogStatusText(cs.message),""));}
         else if(startupCatalogs&&cs.state==psvitaalive::CatalogManager::State::Failed){
             psvitaalive::diagnostics::log(std::string("[Startup] catalog failed: ")+cs.label+" error="+cs.error);
 #if PSVITAALIVE_STARTUP_HOMEBREW_ONLY
@@ -1033,7 +1049,7 @@ while(true){
                     screen.setActiveCatalog(readyCatalog);
                 }
                 if(catalogs.isBusy()){
-                    screen.setCatalogLoading(true,psvitaalive::ui::catalogName(readyCatalog),0,0,"Loading next catalog — please wait...");
+                    screen.setCatalogLoading(true,psvitaalive::ui::catalogName(readyCatalog),0,0,::psvitaalive::L("LOADING_CATALOG_FALLBACK"));
                 }else{
                     screen.setCatalogLoading(false,psvitaalive::ui::catalogName(readyCatalog),1,1,"Ready");
                     // The shared catalog sync indicator owns the update toast.
@@ -1069,12 +1085,12 @@ while(true){
             if(catalogs.isBusy()||csBusy.state==psvitaalive::CatalogManager::State::Loading){
                 const char* fallback =
                     csBusy.softRefresh
-                        ? "Updating catalog in background (cache already shown)..."
-                        : "Loading this catalog — please wait (not preloaded at startup)...";
+                        ? ::psvitaalive::L("CATALOG_SYNC_DOWNLOADING")
+                        : ::psvitaalive::L("LOADING_CATALOG_FALLBACK");
                 screen.setCatalogLoading(true,
                     csBusy.label.empty()?psvitaalive::ui::catalogName(csBusy.catalog):csBusy.label,
                     csBusy.current,csBusy.total,
-                    csBusy.message.empty()?fallback:csBusy.message);
+                    csBusy.message.empty()?fallback:catalogStatusText(csBusy.message));
             } else {
                 screen.setCatalogLoading(false, "", 0, 0, "");
                 if (csBusy.state == psvitaalive::CatalogManager::State::Failed &&
