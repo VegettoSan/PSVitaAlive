@@ -17,19 +17,19 @@
   "v": "2.1.1",
   "vd": "2026-12-06",
   "sz": 3810252,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gish-revibed-vita/b70cc6432184f9845735478632c0b49de4954d981f0fe603f4a150d80b113dfd.png",
+  "ic": "https://archive.org/download/psvitaalive-gish-revibed-vita/icon0.png",
   "su": "https://github.com/AGTS10k/Gish-vita-revibed",
   "rp": "https://github.com/AGTS10k/Gish-vita-revibed/releases/tag/vita-2.1.1-revibed",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/AGTS10k/Gish-vita-revibed/releases/download/vita-2.1.1-revibed/Gish.vpk",
+      "u": "https://archive.org/download/psvitaalive-gish-revibed-vita/gish-revibed-vita%20v2.1.1.vpk",
       "sz": 3810252,
       "rec": true
     }
   ],
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gish-revibed-vita/b70cc6432184f9845735478632c0b49de4954d981f0fe603f4a150d80b113dfd.png"
+    "https://archive.org/download/psvitaalive-gish-revibed-vita/icon0.png"
   ]
 }
