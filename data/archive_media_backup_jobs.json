@@ -1,6 +1,19 @@
 {
   "schema_version": 1,
-  "pending": {},
+  "pending": {
+    "0582d2ec5573d5ff80c5103dae73ad817b69fc307a7bc4ed0d5b3d6985a6ff76": {
+      "app_id": "aitd-series-engine-vita",
+      "identifier": "psvitaalive-aitd-series-engine-vita",
+      "filename": "media_c6ea1feec5c77c470d793af3e7a4c757488a11518b72ab7e46911a7ff3853294.png",
+      "source_url": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/aitd-series-engine-vita/c6ea1feec5c77c470d793af3e7a4c757488a11518b72ab7e46911a7ff3853294.png",
+      "info": {
+        "size": 14319,
+        "md5": "22da12342914ca371bb5517dc75d290a",
+        "sha256": "c6ea1feec5c77c470d793af3e7a4c757488a11518b72ab7e46911a7ff3853294"
+      },
+      "created_at": "2026-12-08T03:33:13+00:00"
+    }
+  },
   "completed": {
     "e47bea4d6998a23afd7ae2a479d192a5a78929993c1c68676fe5e5d77ebbcbfe": {
       "app_id": "crosscraft-classic",
