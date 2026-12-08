@@ -27,7 +27,7 @@
     "icon0.png",
     "SOURCES.txt"
   ],
-  "status": "CREATING",
+  "status": "PUBLISHED_VERIFIED",
   "created_at": "2026-12-08T03:31:59+00:00",
   "source_spec": {
     "automatic": true,
@@ -42,5 +42,6 @@
     "size": 7232112,
     "sha256": "c0540253750b32177acf63e53c8fb73a32473253ac5f25f8f95563c6fb5a63e2",
     "creator": "Fatih Doğan"
-  }
+  },
+  "completed_at": "2026-12-08T04:46:22+00:00"
 }
