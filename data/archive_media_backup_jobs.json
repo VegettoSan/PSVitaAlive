@@ -1,6 +1,19 @@
 {
   "schema_version": 1,
-  "pending": {},
+  "pending": {
+    "3208db0168c0be66f4fa70c6ce79d7a9b852dd2095aa1847270db4e98919c073": {
+      "app_id": "deblob-vita",
+      "identifier": "psvitaalive-deblob-vita",
+      "filename": "media_1b2b301976817309e50ea52942742edfb365d4b57eab4f5263bccd6551b8831f.png",
+      "source_url": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/deblob-vita/1b2b301976817309e50ea52942742edfb365d4b57eab4f5263bccd6551b8831f.png",
+      "info": {
+        "size": 13045,
+        "md5": "b3e3e9dfa82d629142e4f641dc4ad6f3",
+        "sha256": "1b2b301976817309e50ea52942742edfb365d4b57eab4f5263bccd6551b8831f"
+      },
+      "created_at": "2026-12-08T02:26:59+00:00"
+    }
+  },
   "completed": {
     "e47bea4d6998a23afd7ae2a479d192a5a78929993c1c68676fe5e5d77ebbcbfe": {
       "app_id": "crosscraft-classic",
