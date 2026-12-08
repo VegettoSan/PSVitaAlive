@@ -912,6 +912,9 @@
     "DEFD20485": {
       "version": "1.0"
     },
+    "DEMO20242": {
+      "version": "1.0"
+    },
     "DERA00002": {
       "version": "0.3"
     },
@@ -1085,6 +1088,9 @@
     },
     "DVLX00001": {
       "version": "v.1.5.5"
+    },
+    "DXGXM2000": {
+      "version": "1.02"
     },
     "DZZEETHP0": {
       "version": "v.1.2.0"
@@ -2271,6 +2277,9 @@
     "MSWEEPER1": {
       "version": "v.1.2.1"
     },
+    "MUSC00001": {
+      "version": "1.0"
+    },
     "MVC200002": {
       "version": "1.0.1"
     },
@@ -3146,6 +3155,9 @@
     },
     "RMTCLI001": {
       "version": "v.1.12"
+    },
+    "RNEGA3101": {
+      "version": "A3.5-dev134"
     },
     "RNPY03032": {
       "version": "v.1.11"
@@ -4160,6 +4172,9 @@
     },
     "VITALIERO": {
       "version": "v.1.2"
+    },
+    "VITALS001": {
+      "version": "2.4"
     },
     "VITAMIN00": {
       "version": "v.2.0"
