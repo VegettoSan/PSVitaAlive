@@ -13,17 +13,17 @@
     "strategy",
     "source-port"
   ],
-  "v": "1.3",
-  "vd": "2026-12-03",
+  "v": "1.3.1",
+  "vd": "2026-12-08",
   "req": "- libshacccg.suprx\n- About 3 GB free on the Vita's memory card (ux0:).",
-  "sz": 5623324,
+  "sz": 5646492,
   "st": "Verified",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/the-sims-ps-vita/the-sims%20v1.3.vpk",
-      "sz": 5623324,
+      "u": "https://github.com/marcocatena/TheSimsVita-release/releases/download/v1.3.1/TheSimsVita-v1.3.1.vpk",
+      "sz": 5646492,
       "rec": true
     },
     {

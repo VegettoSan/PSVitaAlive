@@ -13,9 +13,9 @@
   ],
   "req": "- Plugins: kubridge.skprx (0.3.1 hotfix) and libshacccg.suprx must be installed.\n- Game files: No copyrighted game assets are included. You must provide the decrypted contents of deathsmiles.app/ from your own copy of Bug Princess 1.0.9 for iOS (.ipa) and place them in ux0:data/mushihimesama/app/.\n- The port runs the original iOS game code on the Vita through a custom loader that recreates the parts of iOS the game needs. It runs at 60 FPS on a stock Vita, without overclocking or plugins. You can play in landscape (YOKO) with physical buttons and side wallpapers, or in portrait (TATE) with the touch screen, just like on the iPhone. It also includes a controls menu styled after the PC version and a LiveArea manual.\n- This project contains no game files. You need your own copy of the iOS game.\n- A PlayStation Vita with HENkaku / h-encore / Ensō. Tested on PCH-2000 and PCH-1000, both on firmware 3.60 with Ensō.\n- kubridge v0.3.1 Hotfix installed (ur0:tai/kubridge.skprx listed under KERNEL in ur0:tai/config.txt).\n- libshacccg.suprx extracted to ur0:data/ (required by vitaGL).\n- Copy the game data. Copy the whole contents of mushihime1AC.app/ to ux0:data/mushihimesama/app/ on your Vita (for example with VitaShell over USB or FTP).\n- The Vita needs a plugin to use a Bluetooth controller. In TATE, the port reads controllers that a plugin adds as an extra controller, such as ds34vita (DualShock 3 / DualShock 4 / DualSense), VitaControl or X1Vita (Xbox One). It also reads plugins that merge the controller into the Vita's own buttons.\n- The bezels are included in the VPK. To use your own artwork, place a PNG with the same name in ux0:data/mushihimesama/; it takes priority over the built-in one.\n- Save data. Saves are written atomically, with a backup copy, to ux0:data/mushihimesama/Documents/.",
   "st": "Archive",
-  "v": "1.0",
-  "vd": "2026-11-28",
-  "sz": 12868661,
+  "v": "1.01",
+  "vd": "2026-12-08",
+  "sz": 13090775,
   "ic": "https://archive.org/download/psvitaalive-mushihimesama-vita/icon0.png",
   "ss": [
     "https://archive.org/download/psvitaalive-mushihimesama-vita/shot_01.png",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-mushihimesama-vita/mushihimesama-vita%20v1.0.vpk",
+      "u": "https://github.com/nahucirujano/mushihimesama-vita/releases/download/v1.01/Mushihimesama_1.01.vpk",
       "rec": true
     }
   ]

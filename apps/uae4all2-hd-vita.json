@@ -14,9 +14,9 @@
   ],
   "req": "- Copy legally obtained Kickstart ROMs to:\n- Copy Amiga disk images to a folder on ux0: or uma0:.\n- For the CD32 preset, both ROMs are required:\n- Copy the .lha files to any accessible folder on your Vita (ux0: or uma0:).",
   "st": "Archive",
-  "v": "1.17",
-  "vd": "2026-12-07",
-  "sz": 8251463,
+  "v": "1.18",
+  "vd": "2026-12-08",
+  "sz": 8254980,
   "ic": "https://archive.org/download/psvitaalive-uae4all2-hd-vita/icon0.png",
   "ss": [
     "https://archive.org/download/psvitaalive-uae4all2-hd-vita/shot_01.png"
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-uae4all2-hd-vita/uae4all2-hd-vita%20v1.17.vpk",
+      "u": "https://github.com/theheroGAC/UAE4ALL2-HD-VITA/releases/download/1.18/uae4all2hd.vpk",
       "rec": true
     }
   ]

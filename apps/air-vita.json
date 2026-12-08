@@ -14,9 +14,9 @@
   ],
   "req": "- By hand: install AirVita.vpk with VitaShell, and replace ur0:tai/vita_ns_controller.skprx. Then restart the Vita.",
   "st": "Archive",
-  "v": "1.08",
-  "vd": "2026-12-07",
-  "sz": 3558909,
+  "v": "1.09",
+  "vd": "2026-12-08",
+  "sz": 3558908,
   "ic": "https://archive.org/download/psvitaalive-air-vita/icon0.png",
   "ss": [
     "https://archive.org/download/psvitaalive-air-vita/shot_01.png"
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-air-vita/air-vita%20v1.08.vpk",
+      "u": "https://github.com/hide1983/air-vita/releases/download/v1.09/AirVita.vpk",
       "rec": true
     }
   ]
