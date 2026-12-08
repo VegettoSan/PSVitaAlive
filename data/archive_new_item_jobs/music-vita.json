@@ -1,0 +1,44 @@
+{
+  "app_id": "music-vita",
+  "identifier": "psvitaalive-music-vita",
+  "source_url": "https://github.com/bvilleretro/music-vita/releases/download/v1.0/MusicVita-v1.0.vpk",
+  "files": {
+    "music-vita v1.0.vpk": {
+      "size": 1466555,
+      "md5": "bd56838656b09ae2034266d9074e4c02",
+      "sha256": "39309d749652a75b883051371f84649bcd867fc32b9fd503ce12171544f46e0b"
+    },
+    "icon0.png": {
+      "size": 8512,
+      "md5": "45d44719cee94cf39c24f4c45943069d",
+      "sha256": "c93893e0fdc753f3bc488be6d236834b756b33a79b6c68b9a19b86f01b9095a1"
+    },
+    "SOURCES.txt": {
+      "size": 482,
+      "md5": "a858d444a34642731b159608972bcf34",
+      "sha256": "b451450f82bee79cc224fb97aec0da833568b1e5b3ea6c7cfd1fae67c5929def"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/music-vita/c93893e0fdc753f3bc488be6d236834b756b33a79b6c68b9a19b86f01b9095a1.png": "icon0.png"
+  },
+  "attempted": [
+    "music-vita v1.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-08T02:33:04+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "MUSC00001",
+    "name": "Music Vita",
+    "search_title": "Music Vita",
+    "version": "1.0",
+    "repo": "bvilleretro/music-vita",
+    "tag": "v1.0",
+    "asset": "MusicVita-v1.0.vpk",
+    "url": "https://github.com/bvilleretro/music-vita/releases/download/v1.0/MusicVita-v1.0.vpk",
+    "size": 1466555,
+    "sha256": "39309d749652a75b883051371f84649bcd867fc32b9fd503ce12171544f46e0b",
+    "creator": "bvilleretro"
+  }
+}
