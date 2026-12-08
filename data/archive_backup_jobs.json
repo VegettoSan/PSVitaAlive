@@ -36,6 +36,18 @@
       "title_id": "VITAFORGE",
       "sha256": "86a29731f11c86f271088b9d9c0d1986a6bb99f4a6029be369e1ca4fe4f3156c",
       "md5": "9781b216f4b4f4962ceb6ab78b1ff9de"
+    },
+    "uae4all2-hd-vita": {
+      "version": "1.17",
+      "source_url": "https://github.com/theheroGAC/UAE4ALL2-HD-VITA/releases/download/1.17/uae4all2hd.vpk",
+      "archive_identifier": "psvitaalive-uae4all2-hd-vita",
+      "filename": "uae4all2-hd-vita v1.17.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-08T04:53:21+00:00",
+      "size_bytes": 8251463,
+      "title_id": "UAE4ALLHD",
+      "sha256": "c8e118659374328eb9a33d02faedc77c323d646bcdd60c095c0c9ba57bd221b7",
+      "md5": "772341fd5e76852af54d65e196c6be3d"
     }
   },
   "superseded": {
