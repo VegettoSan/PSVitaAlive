@@ -14,16 +14,16 @@
     "open-world"
   ],
   "v": "0.4.1",
-  "vd": "2026-12-07",
+  "vd": "2026-12-08",
   "req": "Homebrew-enabled PS Vita with VitaShell installed.\n\nCompatible original NFS Underground 2 PC game files must be placed in ux0:data/NFSU2/.\n\nInternet connection required for online multiplayer and automatic updates. Offline gameplay is supported.\n\nNo overclocking or fourth CPU core activation required.",
-  "sz": 14487749,
+  "sz": 14486501,
   "st": "Verified",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://pacmanics.com/ps-vita/nfs-underground-2/nfsu2-vita-v0.4.1-20261207.vpk",
-      "sz": 14487749,
+      "u": "https://pacmanics.com/ps-vita/nfs-underground-2/nfsu2-vita-v0.4.1-20261208.vpk",
+      "sz": 14486501,
       "rec": true
     },
     {
@@ -57,5 +57,5 @@
   "sn": "PacmanicS",
   "su": "https://pacmanics.com",
   "rp": "https://pacmanics.com/ps-vita/nfs-underground-2/",
-  "cl": "- Fixed missing bodywork, textures and wheels on other players' cars in Online Free Roam. Unavailable wheel geometry falls back to stock wheels on the affected axle.\n- Fixed cars staying behind after their drivers leave Free Roam. Players remain online while visiting shops or using menus.\n- Smoothed the vertical movement of remote cars and fixed wheels rotating while the cars are stopped.\n- Fixed a black screen when a new profile joined Free Roam. The mode uses the car and tuning selected under Online > Select Car, even before the profile owns a career car.\n- Added Free Roam chat and a configurable shortcut in Controls. Gameplay has a Chat channels setting, and chat uses the Vita keyboard layout, including German QWERTZ. Race-room messages are marked [LOBBY].\n- Fixed the EA Messenger shortcut interfering with customization previews and restored button prompts for hoods, doors and nitrous purge.\n- Fixed pause and map controls while a race room is minimized. Shop and garage entry are unavailable while the room is minimized.\n- Nearby players can appear on the minimap while their cars are loading. Other players have orange arrows aligned with their cars on both maps.\n- Fixed the Free Roam HUD staying hidden after closing an overlay.\n- Improved Free Roam spawn and return positions. First visits without a saved position use the garage.\n- Fixed button focus when opening player stats or leaving a race room from Free Roam.\n- Restored directional-pad navigation in the Free Roam race room after reopening a minimized room.\n- Returning to Free Roam no longer replays old chat notifications. The chat history remains available.\n- Online race loading now fills unresolved required parts from the same stock model. The native car decoder uses a stock 240SX when it receives an unknown model."
+  "cl": "- Fixed missing bodywork, textures and wheels on other players' cars in Online Free Roam. Unavailable wheel geometry falls back to stock wheels on the affected axle.\n- Fixed cars staying behind after their drivers leave Free Roam. Players remain online while visiting shops or using menus.\n- Smoothed the vertical movement of remote cars and fixed wheels rotating while the cars are stopped.\n- Fixed a black screen when a new profile joined Free Roam. The mode uses the car and tuning selected under Online > Select Car, even before the profile owns a career car.\n- Added Free Roam chat and a configurable shortcut in Controls. Gameplay has a Chat channels setting, and chat uses the Vita keyboard layout, including German QWERTZ. Race-room messages are marked [LOBBY].\n- Fixed the EA Messenger shortcut interfering with customization previews and restored button prompts for hoods, doors and nitrous purge.\n- Fixed pause and map controls while a race room is minimized. Shop and garage entry are unavailable while the room is minimized.\n- Nearby players can appear on the minimap while their cars are loading. Other players have orange arrows aligned with their cars on both maps.\n- Fixed the Free Roam HUD staying hidden after closing an overlay.\n- Improved Free Roam spawn and return positions. First visits without a saved position use the garage.\n- Fixed button focus when opening player stats or leaving a race room from Free Roam.\n- Restored directional-pad navigation in the Free Roam race room after reopening a minimized room.\n- Returning to Free Roam no longer replays old chat notifications. The chat history remains available.\n- Online race loading now fills unresolved required parts from the same stock model. The native car decoder uses a stock 240SX when it receives an unknown model.\n- Chat channels is also available under Gameplay in the pause menu.\n- The bundled update helper tolerates temporary status-query failures while waiting for the Vita system installer."
 }
