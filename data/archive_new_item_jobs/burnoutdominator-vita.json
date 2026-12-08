@@ -1,0 +1,74 @@
+{
+  "app_id": "burnoutdominator-vita",
+  "identifier": "psvitaalive-burnoutdominator-vita",
+  "source_url": "https://github.com/LAB0ULANGE/BurnoutDominator-Vita/releases/download/v0.0.1/BurnoutDominator-Vita-0.0.1.vpk",
+  "files": {
+    "burnoutdominator-vita v0.0.1.vpk": {
+      "size": 16473502,
+      "md5": "99c6eac29c204268fc3bfc4528cf59d4",
+      "sha256": "5ca04e8ad1d0e4949f53578a847a700817d7721c5544595a1701df453bde5ca4"
+    },
+    "icon0.png": {
+      "size": 10914,
+      "md5": "933c66c981efde2f821c05f09ab6c746",
+      "sha256": "cd2aa8d2193a4cb7eeeb7527d2d5e1fc6f603bb0d9d09507a6bcc648dbee3710"
+    },
+    "shot_01.png": {
+      "size": 627020,
+      "md5": "da3f10a0c27b6d187666e3e39e10b502",
+      "sha256": "a3ae9902d96f42482731b46da43a937e3bc7c6894a34218fce69fccfd876acef"
+    },
+    "shot_02.png": {
+      "size": 722256,
+      "md5": "e238ffefb4cc2829bc74436f6c66692a",
+      "sha256": "e18c492820c3ede9790052e4b7c6c7135a5e337156a679f196ddf74beb5ceae4"
+    },
+    "shot_03.jpg": {
+      "size": 158131,
+      "md5": "18b90a75aa7b7c5b1371e057868a2ea4",
+      "sha256": "1a585a795c8d5e5e6009a5d02037fe17a932048bcae460b2d0f39452dc447dbe"
+    },
+    "shot_04.jpg": {
+      "size": 121195,
+      "md5": "22ec15f642b806068c36fd0958c6c014",
+      "sha256": "58522b2ea49d70d96468ea09d58a032288c2d11a81a5c6966441c9d91df15e9f"
+    },
+    "shot_05.jpg": {
+      "size": 119737,
+      "md5": "e166581ca63f23e85b017b2d277c6923",
+      "sha256": "e25eb82d93cc2b6802586e9934f1dc1cb47d55835bd1cf947424b6fe517e424c"
+    },
+    "SOURCES.txt": {
+      "size": 1437,
+      "md5": "1d42c0f6fb20ed9de01a8571f9d90678",
+      "sha256": "65384a0550b173f790d631171ac8f2c7ca959d481314e20cebcf5e3dcf33ba71"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/burnoutdominator-vita/cd2aa8d2193a4cb7eeeb7527d2d5e1fc6f603bb0d9d09507a6bcc648dbee3710.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/burnoutdominator-vita/a3ae9902d96f42482731b46da43a937e3bc7c6894a34218fce69fccfd876acef.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/burnoutdominator-vita/e18c492820c3ede9790052e4b7c6c7135a5e337156a679f196ddf74beb5ceae4.png": "shot_02.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/burnoutdominator-vita/1a585a795c8d5e5e6009a5d02037fe17a932048bcae460b2d0f39452dc447dbe.jpg": "shot_03.jpg",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/burnoutdominator-vita/58522b2ea49d70d96468ea09d58a032288c2d11a81a5c6966441c9d91df15e9f.jpg": "shot_04.jpg",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/burnoutdominator-vita/e25eb82d93cc2b6802586e9934f1dc1cb47d55835bd1cf947424b6fe517e424c.jpg": "shot_05.jpg"
+  },
+  "attempted": [
+    "burnoutdominator-vita v0.0.1.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-08T01:58:25+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "BRND00001",
+    "name": "Burnout Dominator 2.0",
+    "search_title": "Burnout Dominator 2.0",
+    "version": "0.0.1",
+    "repo": "LAB0ULANGE/BurnoutDominator-Vita",
+    "tag": "v0.0.1",
+    "asset": "BurnoutDominator-Vita-0.0.1.vpk",
+    "url": "https://github.com/LAB0ULANGE/BurnoutDominator-Vita/releases/download/v0.0.1/BurnoutDominator-Vita-0.0.1.vpk",
+    "size": 16473502,
+    "sha256": "5ca04e8ad1d0e4949f53578a847a700817d7721c5544595a1701df453bde5ca4",
+    "creator": "LAB0ULANGE"
+  }
+}
