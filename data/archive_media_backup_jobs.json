@@ -1,18 +1,6 @@
 {
   "schema_version": 1,
   "pending": {
-    "b03ec69466b0ad4b6ad2502608d444610630b7096abfb67554842b0e957cd26d": {
-      "app_id": "achtung-die-kurve-vita",
-      "identifier": "psvitaalive-achtung-die-kurve-vita",
-      "filename": "media_2a69f9e43557951309989c93025cc31ba6d1d3c8da880a631e73643ad70ca12c.png",
-      "source_url": "https://raw.githubusercontent.com/rsn8887/AchtungDieKurve/5ef8d52dffa41c3552694c15614bd56766d9fd80/Screenshots/Achtung_Die_Kurve_Screenshot_1.png",
-      "info": {
-        "size": 362939,
-        "md5": "85ce5a6ff4f1bfdd8e2221841a7f85d8",
-        "sha256": "2a69f9e43557951309989c93025cc31ba6d1d3c8da880a631e73643ad70ca12c"
-      },
-      "created_at": "2026-12-08T13:29:57+00:00"
-    },
     "eb37f4c5cf941c07bfd76cb458d5751e1f5c41c90472cf3c5e398cc1a5b7f060": {
       "app_id": "achtung-die-kurve-vita",
       "identifier": "psvitaalive-achtung-die-kurve-vita",
@@ -82,6 +70,14 @@
       "source_url": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/aitd-series-engine-vita/c6ea1feec5c77c470d793af3e7a4c757488a11518b72ab7e46911a7ff3853294.png",
       "sha256": "c6ea1feec5c77c470d793af3e7a4c757488a11518b72ab7e46911a7ff3853294",
       "completed_at": "2026-12-08T03:49:19+00:00"
+    },
+    "b03ec69466b0ad4b6ad2502608d444610630b7096abfb67554842b0e957cd26d": {
+      "app_id": "achtung-die-kurve-vita",
+      "identifier": "psvitaalive-achtung-die-kurve-vita",
+      "filename": "media_2a69f9e43557951309989c93025cc31ba6d1d3c8da880a631e73643ad70ca12c.png",
+      "source_url": "https://raw.githubusercontent.com/rsn8887/AchtungDieKurve/5ef8d52dffa41c3552694c15614bd56766d9fd80/Screenshots/Achtung_Die_Kurve_Screenshot_1.png",
+      "sha256": "2a69f9e43557951309989c93025cc31ba6d1d3c8da880a631e73643ad70ca12c",
+      "completed_at": "2026-12-08T13:33:12+00:00"
     }
   }
 }
