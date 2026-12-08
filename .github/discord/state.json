@@ -2088,6 +2088,9 @@
     "LSDR00001": {
       "version": "1.0"
     },
+    "LSND00001": {
+      "version": "1.0.0"
+    },
     "LSWCS0000": {
       "version": "v.0.1"
     },
@@ -2372,6 +2375,9 @@
     },
     "NEOVITADB": {
       "version": "v.2.9.1"
+    },
+    "NESTF0001": {
+      "version": "1.0.3"
     },
     "NEVERBALL": {
       "version": "v.1.0"
@@ -4059,6 +4065,9 @@
     "VBRIGHTTL": {
       "version": "v.4.2"
     },
+    "VBRW00001": {
+      "version": "0.15"
+    },
     "VCAM00001": {
       "version": "0.1"
     },
@@ -4365,6 +4374,9 @@
     "VSPH00001": {
       "version": "1.2.1"
     },
+    "VSRF00001": {
+      "version": "0.0.5"
+    },
     "VSTA00001": {
       "version": "v.1.0.0"
     },
@@ -4400,6 +4412,9 @@
     },
     "VTHT52118": {
       "version": "v.1.07"
+    },
+    "VTIN00001": {
+      "version": "0.45"
     },
     "VTML00001": {
       "version": "1.0.2"
