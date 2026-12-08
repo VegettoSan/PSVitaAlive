@@ -34,6 +34,45 @@
     ]
   },
   {
+    "id": "devil-may-cry-3-special-edition-papilenote",
+    "tid": "DMCS00003",
+    "n": "Devil May Cry 3 Special Edition",
+    "d": "A PS Vita port of the 2006 PC Special Edition by papilenote.",
+    "ld": "This is a separate port and installation from Devil May Cry 3 SE (DMC300001). No original game data is included in the VPK.",
+    "aids": [
+      "papilenote"
+    ],
+    "cid": "ports",
+    "sids": [
+      "action",
+      "source-port"
+    ],
+    "req": "Requires a homebrew-enabled PS Vita with unsafe homebrew enabled, libshacccg.suprx, and your own Steam v1.3.0 copy of Devil May Cry 3 Special Edition. Follow the developer’s README to prepare the data on a PC and copy it to ux0:data/dmc3/.",
+    "st": "Verified",
+    "v": "1.00",
+    "vd": "2026-12-08",
+    "sz": 19547548,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/devil-may-cry-3-special-edition-papilenote/4d993b75cddecbb0303da81e92404cdaf046b9867c2891dca8918a3eef17d929.png",
+    "su": "https://github.com/papilenote/vita-ports/tree/main/Devil%20May%20Cry%203",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://raw.githubusercontent.com/papilenote/vita-ports/9b5a722c150d5380a1c7ba8dcec7a3c69b3cb0a7/Devil%20May%20Cry%203/dmc3.vpk",
+        "sz": 19547548,
+        "rec": true
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/papilenote/vita-ports/tree/main/Devil%20May%20Cry%203"
+      }
+    ],
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/devil-may-cry-3-special-edition-papilenote/4d993b75cddecbb0303da81e92404cdaf046b9867c2891dca8918a3eef17d929.png"
+    ]
+  },
+  {
     "id": "air-vita",
     "tid": "AIRV00001",
     "n": "AirVita",
@@ -274,45 +313,6 @@
     ],
     "ss": [
       "https://archive.org/download/psvitaalive-deblob-vita/media_1b2b301976817309e50ea52942742edfb365d4b57eab4f5263bccd6551b8831f.png"
-    ]
-  },
-  {
-    "id": "devil-may-cry-3-special-edition-papilenote",
-    "tid": "DMCS00003",
-    "n": "Devil May Cry 3 Special Edition",
-    "d": "A PS Vita port of the 2006 PC Special Edition by papilenote.",
-    "ld": "This is a separate port and installation from Devil May Cry 3 SE (DMC300001). No original game data is included in the VPK.",
-    "aids": [
-      "papilenote"
-    ],
-    "cid": "ports",
-    "sids": [
-      "action",
-      "source-port"
-    ],
-    "req": "Requires a homebrew-enabled PS Vita with unsafe homebrew enabled, libshacccg.suprx, and your own Steam v1.3.0 copy of Devil May Cry 3 Special Edition. Follow the developer’s README to prepare the data on a PC and copy it to ux0:data/dmc3/.",
-    "st": "Verified",
-    "v": "1.00",
-    "vd": "2026-12-08",
-    "sz": 19547548,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/devil-may-cry-3-special-edition-papilenote/4d993b75cddecbb0303da81e92404cdaf046b9867c2891dca8918a3eef17d929.png",
-    "su": "https://github.com/papilenote/vita-ports/tree/main/Devil%20May%20Cry%203",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://raw.githubusercontent.com/papilenote/vita-ports/9b5a722c150d5380a1c7ba8dcec7a3c69b3cb0a7/Devil%20May%20Cry%203/dmc3.vpk",
-        "sz": 19547548,
-        "rec": true
-      },
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/papilenote/vita-ports/tree/main/Devil%20May%20Cry%203"
-      }
-    ],
-    "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/devil-may-cry-3-special-edition-papilenote/4d993b75cddecbb0303da81e92404cdaf046b9867c2891dca8918a3eef17d929.png"
     ]
   },
   {
@@ -871,20 +871,20 @@
     "v": "2.4",
     "vd": "2026-12-07",
     "sz": 3910370,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitals-tls-vita/e7fcb97fea63f488d170b13db16aabcdcbd1c44c8bbf9b60535535d4bd788169.png",
+    "ic": "https://archive.org/download/psvitaalive-vitals-tls-vita/icon0.png",
     "su": "https://github.com/nyirsh/vitals",
     "rp": "https://github.com/nyirsh/vitals/releases/tag/2.4",
     "l": [
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/nyirsh/vitals/releases/download/2.4/psv-vitals-app.vpk",
+        "u": "https://archive.org/download/psvitaalive-vitals-tls-vita/vitals-tls-vita%20v2.4.vpk",
         "sz": 3910370,
         "rec": true
       }
     ],
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitals-tls-vita/e7fcb97fea63f488d170b13db16aabcdcbd1c44c8bbf9b60535535d4bd788169.png"
+      "https://archive.org/download/psvitaalive-vitals-tls-vita/icon0.png"
     ]
   },
   {
@@ -6849,20 +6849,20 @@
     "v": "0.4.3",
     "vd": "2026-11-27",
     "sz": 14248763,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/turbo-green-vita/icon0.png",
+    "ic": "https://archive.org/download/psvitaalive-turbo-green-vita/icon0.png",
     "su": "https://github.com/PoissMi/turbo-green-vita",
     "rp": "https://github.com/PoissMi/turbo-green-vita/releases/tag/v0.4.3",
     "l": [
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/PoissMi/turbo-green-vita/releases/download/v0.4.3/turbo-green-vita.vpk",
+        "u": "https://archive.org/download/psvitaalive-turbo-green-vita/turbo-green-vita%20v0.4.3.vpk",
         "sz": 14248763,
         "rec": true
       }
     ],
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/turbo-green-vita/icon0.png"
+      "https://archive.org/download/psvitaalive-turbo-green-vita/icon0.png"
     ]
   },
   {
