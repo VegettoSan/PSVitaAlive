@@ -48,6 +48,18 @@
       "title_id": "EMUS00001",
       "sha256": "1355f3c7029226ff38e9650386b2950a26c68e14b29d0e84add2cc93d151cec8",
       "md5": "c76e2e59fa2fa4287dd20683225c4df6"
+    },
+    "immortal-dusk-vita": {
+      "version": "1.1",
+      "source_url": "https://github.com/MetalSyntax/Inmortal-Dusk-vita/releases/download/1.1/immortal_dusk.vpk",
+      "archive_identifier": "psvitaalive-immortal-dusk-vita",
+      "filename": "immortal-dusk-vita v1.1.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-08T04:32:43+00:00",
+      "size_bytes": 1708764,
+      "title_id": "IMMDUSK01",
+      "sha256": "6a1989fbf8ea9bea6236c1160ea8734642fe9707b9bd87c297de4364523254de",
+      "md5": "78fb7e5654fff079d00f19a8b70c6abe"
     }
   },
   "superseded": {
