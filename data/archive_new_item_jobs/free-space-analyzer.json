@@ -1,0 +1,44 @@
+{
+  "app_id": "free-space-analyzer",
+  "identifier": "psvitaalive-free-space-analyzer",
+  "source_url": "https://github.com/theheroGAC/Free-Space-Analyzer/releases/download/1.05/FreeSpaceAnalyzer.vpk",
+  "files": {
+    "free-space-analyzer v1.05.vpk": {
+      "size": 117318,
+      "md5": "ab1540dda25135798cf1673f7af26ca9",
+      "sha256": "2b4299f0bc135268edf659f0a90b79d403e6399aeea4f1ae0c85919b69819e08"
+    },
+    "icon0.png": {
+      "size": 2539,
+      "md5": "98820eb35ea7d7789a6587cdbdb1634f",
+      "sha256": "434c76770b8f3d305912521a26fd75ebe74efc2f0c02df8e20b03c472287d4a9"
+    },
+    "SOURCES.txt": {
+      "size": 526,
+      "md5": "7c49f95ac4484cfac161d21349b13c0b",
+      "sha256": "6258c9a9ff4ce2129a4440becd8855483cb686ea4ddd64d8f6083762f6798b6b"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/free-space-analyzer/434c76770b8f3d305912521a26fd75ebe74efc2f0c02df8e20b03c472287d4a9.png": "icon0.png"
+  },
+  "attempted": [
+    "free-space-analyzer v1.05.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-08T04:13:52+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "FSA000001",
+    "name": "Free Space Analyzer",
+    "search_title": "Free Space Analyzer",
+    "version": "1.05",
+    "repo": "theheroGAC/Free-Space-Analyzer",
+    "tag": "1.05",
+    "asset": "FreeSpaceAnalyzer.vpk",
+    "url": "https://github.com/theheroGAC/Free-Space-Analyzer/releases/download/1.05/FreeSpaceAnalyzer.vpk",
+    "size": 117318,
+    "sha256": "2b4299f0bc135268edf659f0a90b79d403e6399aeea4f1ae0c85919b69819e08",
+    "creator": "theheroGAC"
+  }
+}
