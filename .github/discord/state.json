@@ -588,6 +588,9 @@
     "BUGP00001": {
       "version": "1.0"
     },
+    "BUGP00002": {
+      "version": "1.0"
+    },
     "BULLY0000": {
       "version": "v.1.01"
     },
@@ -962,6 +965,9 @@
     },
     "DMC300001": {
       "version": "2.0"
+    },
+    "DMST00001": {
+      "version": "1.0.4"
     },
     "DNMPIOS01": {
       "version": "0.1"
@@ -1784,6 +1790,9 @@
     },
     "JFTEKWAR1": {
       "version": "v.0.8"
+    },
+    "JHCV00001": {
+      "version": "1.1.0"
     },
     "JILLEX001": {
       "version": "1.01"
