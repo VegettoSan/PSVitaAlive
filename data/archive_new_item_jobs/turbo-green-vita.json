@@ -1,0 +1,44 @@
+{
+  "app_id": "turbo-green-vita",
+  "identifier": "psvitaalive-turbo-green-vita",
+  "source_url": "https://github.com/PoissMi/turbo-green-vita/releases/download/v0.4.3/turbo-green-vita.vpk",
+  "files": {
+    "turbo-green-vita v0.4.3.vpk": {
+      "size": 14248763,
+      "md5": "d9040387e87545fe3b99e732407d31db",
+      "sha256": "f1f2053d650120be8ae347f38360890ce9a66388138eaa84da84e4df608059bc"
+    },
+    "icon0.png": {
+      "size": 2048,
+      "md5": "f9e8ceb40221a40e95d6e207e1da4489",
+      "sha256": "ea02e84bddaca96d7b04b85f5cff3b164e9a9226fda39a3c0e3a16849383dd1b"
+    },
+    "SOURCES.txt": {
+      "size": 451,
+      "md5": "8614652dec3d14516dab590c875db84c",
+      "sha256": "dd978517947935faae1ffd83e315290bb92e2d9a282f4d29c5f70128ca8038e6"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/turbo-green-vita/icon0.png": "icon0.png"
+  },
+  "attempted": [
+    "turbo-green-vita v0.4.3.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-08T00:08:27+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "TURBOVITA",
+    "name": "Turbo GreenVita",
+    "search_title": "Turbo GreenVita",
+    "version": "0.4.3",
+    "repo": "PoissMi/turbo-green-vita",
+    "tag": "v0.4.3",
+    "asset": "turbo-green-vita.vpk",
+    "url": "https://github.com/PoissMi/turbo-green-vita/releases/download/v0.4.3/turbo-green-vita.vpk",
+    "size": 14248763,
+    "sha256": "f1f2053d650120be8ae347f38360890ce9a66388138eaa84da84e4df608059bc",
+    "creator": "PoissMi, DayOS"
+  }
+}
