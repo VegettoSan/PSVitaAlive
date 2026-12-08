@@ -1,0 +1,44 @@
+{
+  "app_id": "vitasurf",
+  "identifier": "psvitaalive-vitasurf",
+  "source_url": "https://github.com/Breezyslasher/VitaSurf/releases/download/Alpha-0.0.5/VitaSurf.Alpha-0.0.5.vpk",
+  "files": {
+    "vitasurf v0.0.5.vpk": {
+      "size": 14207329,
+      "md5": "770f8b66de2d822060803939f0afd000",
+      "sha256": "7170ac990f57428c2f84b7443e06c207f12213bf46b575c3215da7434955f951"
+    },
+    "icon0.png": {
+      "size": 515,
+      "md5": "79e3f907855ec199c716ce8c717a2c4b",
+      "sha256": "2f98db1108d5fa706b04252d6102c1789df46a82987afbc04fcccd092b6fb5c2"
+    },
+    "SOURCES.txt": {
+      "size": 436,
+      "md5": "9173aac545741bc1da85c011e4bf3377",
+      "sha256": "6e0ca78d6a6c5f77b1d1a5222a81179a8633adfa963819b7c9ed72e1734a070c"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/Breezyslasher/VitaSurf/main/sce_sys/icon0.png": "icon0.png"
+  },
+  "attempted": [
+    "vitasurf v0.0.5.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-08T13:22:26+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "VSRF00001",
+    "name": "VitaSurf",
+    "search_title": "VitaSurf",
+    "version": "0.0.5",
+    "repo": "Breezyslasher/VitaSurf",
+    "tag": "Alpha-0.0.5",
+    "asset": "VitaSurf.Alpha-0.0.5.vpk",
+    "url": "https://github.com/Breezyslasher/VitaSurf/releases/download/Alpha-0.0.5/VitaSurf.Alpha-0.0.5.vpk",
+    "size": 14207329,
+    "sha256": "7170ac990f57428c2f84b7443e06c207f12213bf46b575c3215da7434955f951",
+    "creator": "Breezyslasher"
+  }
+}
