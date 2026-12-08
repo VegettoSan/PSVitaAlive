@@ -48,6 +48,18 @@
       "title_id": "EMUS00001",
       "sha256": "1355f3c7029226ff38e9650386b2950a26c68e14b29d0e84add2cc93d151cec8",
       "md5": "c76e2e59fa2fa4287dd20683225c4df6"
+    },
+    "destinia-vita-destinia1": {
+      "version": "1.1.0",
+      "source_url": "https://github.com/MetalSyntax/Destinia-vita/releases/download/1.1.0/destinia.vpk",
+      "archive_identifier": "psvitaalive-destinia-vita-destinia1",
+      "filename": "destinia-vita-destinia1 v1.1.0.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-08T04:34:21+00:00",
+      "size_bytes": 1712768,
+      "title_id": "DESTINIA1",
+      "sha256": "78b2f95339af51406700d6357ff91b881e633fe82f909102800238a511e5ae34",
+      "md5": "2e76ce1168360db7f58b0f7514aff684"
     }
   },
   "superseded": {
