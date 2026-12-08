@@ -1793,20 +1793,20 @@
     "v": "1.3",
     "vd": "2026-12-06",
     "sz": 34328518,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/tux-paddle/fc49e6e79d07334fc594ef73f1321a56a603b93a24901ce1fb9e3fa46475f72a.png",
+    "ic": "https://archive.org/download/psvitaalive-tux-paddle/icon0.png",
     "su": "https://github.com/git-effl/Tux-Paddle",
     "rp": "https://github.com/git-effl/Tux-Paddle/releases/tag/v1.3",
     "l": [
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/git-effl/Tux-Paddle/releases/download/v1.3/tuxpaddle.vpk",
+        "u": "https://archive.org/download/psvitaalive-tux-paddle/tux-paddle%20v1.3.vpk",
         "sz": 34328518,
         "rec": true
       }
     ],
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/tux-paddle/fc49e6e79d07334fc594ef73f1321a56a603b93a24901ce1fb9e3fa46475f72a.png"
+      "https://archive.org/download/psvitaalive-tux-paddle/icon0.png"
     ]
   },
   {
@@ -3129,22 +3129,22 @@
     "v": "2.02",
     "vd": "2026-12-04",
     "sz": 78843598,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/star-swarm-vita/11e900ef1851d7697a7fe9960de80776100e84fca77e3f5e91dc6a37261b2611.png",
+    "ic": "https://archive.org/download/psvitaalive-star-swarm-vita/icon0.png",
     "su": "https://github.com/AnTaiCa/starswarm-vita",
     "rp": "https://github.com/AnTaiCa/starswarm-vita/releases/tag/v2.02",
     "l": [
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/AnTaiCa/starswarm-vita/releases/download/v2.02/StarSwarm.vpk",
+        "u": "https://archive.org/download/psvitaalive-star-swarm-vita/star-swarm-vita%20v2.02.vpk",
         "sz": 78843598,
         "rec": true
       }
     ],
     "ss": [
-      "https://raw.githubusercontent.com/AnTaiCa/starswarm-vita/refs/tags/v2.02/screenshots/02_iss.png",
-      "https://raw.githubusercontent.com/AnTaiCa/starswarm-vita/refs/tags/v2.02/screenshots/05_boss_omega_core.png",
-      "https://raw.githubusercontent.com/AnTaiCa/starswarm-vita/refs/tags/v2.02/screenshots/10_mars.png"
+      "https://archive.org/download/psvitaalive-star-swarm-vita/shot_01.png",
+      "https://archive.org/download/psvitaalive-star-swarm-vita/shot_02.png",
+      "https://archive.org/download/psvitaalive-star-swarm-vita/shot_03.png"
     ]
   },
   {
@@ -4333,20 +4333,20 @@
     "v": "1.0.1",
     "vd": "2026-12-02",
     "sz": 3858749,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-bible-reader/4424a2171934840acc87d03ae8e8e9fa2444acb55a4c875186a2eccd966703dd.png",
+    "ic": "https://archive.org/download/psvitaalive-vita-bible-reader/icon0.png",
     "su": "https://github.com/Eurycake/Vita-Bible-Reader",
     "rp": "https://github.com/Eurycake/Vita-Bible-Reader/releases/tag/v1.0.1",
     "l": [
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Eurycake/Vita-Bible-Reader/releases/download/v1.0.1/VitaBibleReader.vpk",
+        "u": "https://archive.org/download/psvitaalive-vita-bible-reader/vita-bible-reader%20v1.0.1.vpk",
         "sz": 3858749,
         "rec": true
       }
     ],
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-bible-reader/4424a2171934840acc87d03ae8e8e9fa2444acb55a4c875186a2eccd966703dd.png"
+      "https://archive.org/download/psvitaalive-vita-bible-reader/icon0.png"
     ]
   },
   {
