@@ -3099,6 +3099,16 @@
         ]
       },
       {
+        "t": "Plugin",
+        "n": "CapUnlocker 1.4 (Recommended)",
+        "u": "https://github.com/GrapheneCt/CapUnlocker/releases/download/v1.4/CapUnlocker.skprx",
+        "sz": 5256,
+        "xp": "ur0:tai/",
+        "sec": "*KERNEL",
+        "ln": "ur0:tai/CapUnlocker.skprx",
+        "rq": false
+      },
+      {
         "t": "Repository",
         "n": "Source",
         "u": "https://github.com/Arfatnaik0/CLN-Pokemon-HGSS-PSvita"
@@ -3148,6 +3158,16 @@
         "ips": [
           "PKMNSS"
         ]
+      },
+      {
+        "t": "Plugin",
+        "n": "CapUnlocker 1.4 (Recommended)",
+        "u": "https://github.com/GrapheneCt/CapUnlocker/releases/download/v1.4/CapUnlocker.skprx",
+        "sz": 5256,
+        "xp": "ur0:tai/",
+        "sec": "*KERNEL",
+        "ln": "ur0:tai/CapUnlocker.skprx",
+        "rq": false
       },
       {
         "t": "Repository",
