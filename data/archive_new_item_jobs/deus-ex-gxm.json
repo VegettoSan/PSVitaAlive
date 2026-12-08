@@ -1,0 +1,44 @@
+{
+  "app_id": "deus-ex-gxm",
+  "identifier": "psvitaalive-deus-ex-gxm",
+  "source_url": "https://github.com/Ater-Solis/Deus_Ex_GXM/releases/download/1.02/DXV.vpk",
+  "files": {
+    "deus-ex-gxm v1.02.vpk": {
+      "size": 2691905,
+      "md5": "94183014ac0adb44dba521bf77446d71",
+      "sha256": "ce44e3dd103a06a66ef563a200ecb09572cc463bbbddc56b840ef27876df1869"
+    },
+    "icon0.png": {
+      "size": 13092,
+      "md5": "726e994d3bf8efa88d8f9f0287648276",
+      "sha256": "92b7b38a355034aaed1fd6dae5b0411f3f60ca61c0b59dfd7e2eb7ac4f8dc67e"
+    },
+    "SOURCES.txt": {
+      "size": 472,
+      "md5": "545a5f70562cb0207bf546dddd1263c0",
+      "sha256": "cdcc3d8539fada7ebc9e8dc43e0419d6664749b19b1260cdeb275ec1f10024f0"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/deus-ex-gxm/92b7b38a355034aaed1fd6dae5b0411f3f60ca61c0b59dfd7e2eb7ac4f8dc67e.png": "icon0.png"
+  },
+  "attempted": [
+    "deus-ex-gxm v1.02.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-08T02:37:23+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "DXGXM2000",
+    "name": "Deus Ex GXM",
+    "search_title": "Deus Ex GXM",
+    "version": "1.02",
+    "repo": "Ater-Solis/Deus_Ex_GXM",
+    "tag": "1.02",
+    "asset": "DXV.vpk",
+    "url": "https://github.com/Ater-Solis/Deus_Ex_GXM/releases/download/1.02/DXV.vpk",
+    "size": 2691905,
+    "sha256": "ce44e3dd103a06a66ef563a200ecb09572cc463bbbddc56b840ef27876df1869",
+    "creator": "Ater-Solis"
+  }
+}
