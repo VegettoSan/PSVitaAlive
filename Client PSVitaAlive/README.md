@@ -15,13 +15,17 @@ Native catalog client for PlayStation Vita / PSTV (and Vita3K for testing).
 
 **Latest stable release:** [GitHub Releases](https://github.com/VegettoSan/PSVitaAlive/releases/latest) · Source `VITA_VERSION=02.21` · `PSVAS1178`. [Automated release rules](../docs/self-update-versioning.md) · [02.21 notes](../docs/releases/02.21.md).
 
+## Current implementation notes
+
+See the [8 December 2026 technical update](../docs/TECHNICAL_UPDATE_20261208.md) for the current refresh pipeline, filter grid, image scheduler and Community/Accounts behavior. Historical release sections below describe their original builds.
+
 ## Features (high level)
 
-- Catalogs: **Homebrew**, **Vita Games**, **PSP**, **PS1** (all four can stay cached in RAM after first load)
+- Catalogs: **Homebrew**, **Vita Games**, **PSP**, **PS1** (validated snapshots remain on disk; decoded in-memory catalogs are bounded)
 - Search, Settings (install method, **PSP/PS1 target**, **PSP media** Folder/ISO, **color theme**, **UI font**, **language** System/manual), touch + buttons
 - **Embedded keyboard** (no Sony IME for input): English QWERTY, 123/MORE symbols, sticky SHIFT, right-side SHIFT/DEL/CANCEL/OK, analog stick/D-pad/touch, touch-only hold-to-delete, themed modal, localized UI strings. Shared by catalog search and custom ZIP paths; [decision record](../docs/KEYBOARD_NATIVE_IME_REPLACEMENT_20261020.md).
 - **Battery indicator**: icon and percentage centred between filters/search and the clock, including when filters disappear. The OLED protector also shows battery level during long jobs. The VitaSDK sensor is polled every 15 s, with low-battery and charging states and `--%` fallback. Confirmed on real PS Vita hardware; see [OLED protection and battery guide](docs/OLED_PROTECTION_MODE.md).
-- **Full Catalog filter panel (□)**: localized, fixed-option menu; Homebrew **8 categories + Game Files or Data Files**, PS Vita **15 genres + DLC**, PSP **14 genres + DLC**, PS1 **12 genres**; combines with text search, resets on catalog change, and is unavailable in details/dialogs. Options use `static constexpr` tables to avoid dynamic menu allocations; the existing filtered `items_` vector remains unchanged. See [filter panel guide](docs/FILTER_PANEL_20261020.md) ([merged PR #40](https://github.com/VegettoSan/PSVitaAlive/pull/40)).
+- **Full Catalog filter panel (□)**: localized four-column grid with separate active and focused states; Homebrew **8 categories + Game Files or Data Files**, PS Vita **15 genres + DLC**, PSP **14 genres + DLC**, PS1 **12 genres**; combines with text search, resets on catalog change, and is unavailable in details/dialogs. Options use `static constexpr` tables to avoid dynamic menu allocations; the existing filtered `items_` vector remains unchanged. See [filter panel guide](docs/FILTER_PANEL_20261020.md) ([merged PR #40](https://github.com/VegettoSan/PSVitaAlive/pull/40)).
 - **Multilanguage UI** (`app0:lang/*.lang`): currently packaged **EN / ES / FR / DE / IT / PT-PT / PT-BR / RU**; missing keys fall back to English; catalog content stays original language
 - **News** from repo `news.txt` still displays automatically when a new announcement is available; the former footer News button is now a **Discord** button, with a QR invitation to [https://discord.gg/byn8FDuDrw](https://discord.gg/byn8FDuDrw). The button and dialog accents always use Discord purple. Optional Discord **Report** on real errors (and dedicated data-request webhook path) remain separate. See [Discord guide](../docs/DISCORD_COMMUNITY_QR_20261027.md).
 - **Expanded 25/75 application detail** with compact catalog, stacked animated screenshot gallery and modal viewer; visible screenshots also load during ordinary queued downloads. Accepted on physical PS Vita in build #1043; [technical reference](../docs/EXPANDED_APP_DETAIL_DESIGN_20261130.md).

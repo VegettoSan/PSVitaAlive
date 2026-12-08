@@ -16,7 +16,8 @@ Supplementary documentation for architecture, pipelines and client behaviour.
 
 | Location | Topic |
 |----------|--------|
-| [`docs/COMMUNITY_SYSTEM_DESIGN_20261204.md`](COMMUNITY_SYSTEM_DESIGN_20261204.md) | **Diseño V3 aprobado, no implementado:** comunidad a pantalla completa, métricas, comentarios, calificaciones, Pedir datos, escalas del gestor, arquitectura Cloudflare y matriz de validación |
+| [Technical update — 8 December 2026](TECHNICAL_UPDATE_20261208.md) | Current catalog performance, image scheduling, filters, Accounts, publication, and Vita test evidence |
+| [`docs/COMMUNITY_SYSTEM_DESIGN_20261204.md`](COMMUNITY_SYSTEM_DESIGN_20261204.md) | **Diseño V3 histórico (no describe el estado actual):** comunidad a pantalla completa, métricas, comentarios, calificaciones, Pedir datos, escalas del gestor, arquitectura Cloudflare y matriz de validación |
 | [`docs/SPACE_WARNING_UX_20261201.md`](SPACE_WARNING_UX_20261201.md) | **Avisos de almacenamiento vigentes:** modal individual, toast de cola, controles, traducciones, CI #1047 y matriz física pendiente |
 | [`docs/EXPANDED_APP_DETAIL_DESIGN_20261130.md`](EXPANDED_APP_DETAIL_DESIGN_20261130.md) | **Referencia técnica vigente; aceptada en PS Vita, build #1043:** ficha 25/75, carrusel apilado, visor, carga de capturas durante descargas, controles, memoria y evidencia de CI |
 | [`docs/NATIVE_NOTIFICATIONS_PROPOSAL_20261128.md`](NATIVE_NOTIFICATIONS_PROPOSAL_20261128.md) | **Propuesta pendiente de evaluación (no implementada):** notificaciones nativas de instalación/error, iconos, apertura desde LiveArea, alternativas VitaSDK/SceShell y validación futura |

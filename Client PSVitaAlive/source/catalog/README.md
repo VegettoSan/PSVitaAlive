@@ -2,11 +2,13 @@
 
 Loads public JSON catalogs from the PS Vita Alive Store repository (or configured URLs).
 
+See [the current refresh pipeline and hardware test scope](../../../docs/TECHNICAL_UPDATE_20261208.md#catalog-startup-and-refresh).
+
 ## Responsibilities
 
 - Download / validate cache (ETag / validators when available)
 - Parse application records for Homebrew and commercial catalogs
-- Keep **validated catalogs in RAM** after first successful load (fast tab switch)
+- Keep validated catalogs on disk, and retain the active and previous decoded views when memory allows
 - Download the separate **Vita zRIF index** when loading Vita Games
 - Expose ready state to UI and startup flow
 - Coordinate with startup update check ordering when enabled

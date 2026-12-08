@@ -4,6 +4,10 @@
 > **Scope:** icons, covers and screenshots used by the client UI. Catalog JSON files and remote image URLs are not rewritten on disk.
 > **Primary code:** `Client PSVitaAlive/source/ui/image_cache.cpp`, `Client PSVitaAlive/include/ui/image_cache.hpp`, `Client PSVitaAlive/source/catalog/catalog_parser.cpp`, and startup integration in `Client PSVitaAlive/source/main.cpp`.
 
+## Current scheduler (December 2026)
+
+The [technical update](TECHNICAL_UPDATE_20261208.md#image-scheduling) covers the current three-lane ceiling during idle browsing, gallery priority, independent disk reads and the no-reencode path for suitable PNGs. Protected transfers still use the more conservative policy. The older hardware and maintenance evidence below remains historical.
+
 ## Goals
 
 The image cache is designed around PS Vita constraints:
