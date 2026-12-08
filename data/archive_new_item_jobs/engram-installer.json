@@ -1,0 +1,68 @@
+{
+  "app_id": "engram-installer",
+  "identifier": "psvitaalive-engram-installer",
+  "source_url": "https://github.com/chazzarchibald-ops/engram-vita/releases/download/2.0/engram_installer.vpk",
+  "files": {
+    "engram-installer v2.0.vpk": {
+      "size": 1489973,
+      "md5": "28953896a45087c7e025b1788f55163a",
+      "sha256": "83115504c5a7d03e64dcc7649e513219e5d3477b95ab47234737c52a676e7466"
+    },
+    "icon0.png": {
+      "size": 7777,
+      "md5": "5e6a18107f9656f96a94f4cad64df0f0",
+      "sha256": "db8a38698b374274c1d7852874b059374f2d59c6f56d1a9d985def78646b3cb7"
+    },
+    "shot_01.png": {
+      "size": 151894,
+      "md5": "4b150e038fbc919fbf175f65c1fb02ee",
+      "sha256": "b1c09053add5a293cbefaa86c84b4dcbc1c02edcd0b883756a1b78bd2941bba1"
+    },
+    "shot_02.png": {
+      "size": 1046294,
+      "md5": "eb4489cab9cdfb1846ce853bde701b7c",
+      "sha256": "a03a0ffecd555de6533f82322a60a3357bfc195d4ebaa6fc3264e307cf1ca98d"
+    },
+    "shot_03.png": {
+      "size": 314960,
+      "md5": "0383eac5e1e06f4c1b1dfce5b1486568",
+      "sha256": "413e04106a4af77dc5c7ecb6b375dec2d15ca510972943f53e0a31912f85eed2"
+    },
+    "shot_04.png": {
+      "size": 305957,
+      "md5": "764770002dc4d0eac0fa2e1659567940",
+      "sha256": "64400dc38073318fe7debb8656390f7c0bfdca6caca8e7788fb1a887948d5e8b"
+    },
+    "SOURCES.txt": {
+      "size": 915,
+      "md5": "5f3827d03998eed12352057544490c47",
+      "sha256": "771ab806b9409fcce9b73888521f603a7e070d62332311d7c4c2cafe7a9b3f95"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/engram-installer/icon0.png": "icon0.png",
+    "https://raw.githubusercontent.com/chazzarchibald-ops/engram-vita/2.0/screenshots/music-player.png": "shot_01.png",
+    "https://raw.githubusercontent.com/chazzarchibald-ops/engram-vita/2.0/screenshots/home-screen.png": "shot_02.png",
+    "https://raw.githubusercontent.com/chazzarchibald-ops/engram-vita/2.0/screenshots/quick-menu.png": "shot_03.png",
+    "https://raw.githubusercontent.com/chazzarchibald-ops/engram-vita/2.0/screenshots/settings-music-player.png": "shot_04.png"
+  },
+  "attempted": [
+    "engram-installer v2.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-08T00:00:04+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "ENGR00001",
+    "name": "Engram Installer",
+    "search_title": "Engram Installer",
+    "version": "2.0",
+    "repo": "chazzarchibald-ops/engram-vita",
+    "tag": "2.0",
+    "asset": "engram_installer.vpk",
+    "url": "https://github.com/chazzarchibald-ops/engram-vita/releases/download/2.0/engram_installer.vpk",
+    "size": 1489973,
+    "sha256": "83115504c5a7d03e64dcc7649e513219e5d3477b95ab47234737c52a676e7466",
+    "creator": "chazzarchibald-ops"
+  }
+}
