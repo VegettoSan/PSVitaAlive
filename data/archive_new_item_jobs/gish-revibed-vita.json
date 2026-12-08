@@ -1,0 +1,44 @@
+{
+  "app_id": "gish-revibed-vita",
+  "identifier": "psvitaalive-gish-revibed-vita",
+  "source_url": "https://github.com/AGTS10k/Gish-vita-revibed/releases/download/vita-2.1.1-revibed/Gish.vpk",
+  "files": {
+    "gish-revibed-vita v2.1.1.vpk": {
+      "size": 3810252,
+      "md5": "49befa38fc2821c67724d389ff1cbd61",
+      "sha256": "1811e7b7a14fe30d86215c2676822ad5a1b6ca73480141a64ad16f736c25b38c"
+    },
+    "icon0.png": {
+      "size": 12391,
+      "md5": "1bd85d7bf9293b9e078060c0e0cfcb5a",
+      "sha256": "b70cc6432184f9845735478632c0b49de4954d981f0fe603f4a150d80b113dfd"
+    },
+    "SOURCES.txt": {
+      "size": 528,
+      "md5": "c522eb8b796e1ae2e08ff08eaececff5",
+      "sha256": "2c67d5dd943becefcbd77523aa1a78350cefbe2766655feb6bc224d03dc18969"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gish-revibed-vita/b70cc6432184f9845735478632c0b49de4954d981f0fe603f4a150d80b113dfd.png": "icon0.png"
+  },
+  "attempted": [
+    "gish-revibed-vita v2.1.1.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-08T02:57:54+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "GISH00001",
+    "name": "Gish ReVibed",
+    "search_title": "Gish ReVibed",
+    "version": "2.1.1",
+    "repo": "AGTS10k/Gish-vita-revibed",
+    "tag": "vita-2.1.1-revibed",
+    "asset": "Gish.vpk",
+    "url": "https://github.com/AGTS10k/Gish-vita-revibed/releases/download/vita-2.1.1-revibed/Gish.vpk",
+    "size": 3810252,
+    "sha256": "1811e7b7a14fe30d86215c2676822ad5a1b6ca73480141a64ad16f736c25b38c",
+    "creator": "AGTS10k"
+  }
+}
