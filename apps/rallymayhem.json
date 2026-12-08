@@ -1,0 +1,41 @@
+{
+  "id": "rallymayhem",
+  "tid": "RLYM00001",
+  "n": "Rally Mayhem",
+  "d": "A top-down racing game inspired by the classic Amiga game Rally Cross Challenge.",
+  "ld": "A tiny top-down racing game with 1-5 local players, inspired by Grand Prix Simulator on the Amstrad CPC and Rally Cross Challenge on the Amiga.",
+  "aids": [
+    "rsn8887"
+  ],
+  "cid": "games",
+  "sids": [
+    "racing"
+  ],
+  "req": "- no data",
+  "st": "Archive",
+  "v": "1.3.0",
+  "vd": "2026-11-17",
+  "sz": 2069264,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rallymayhem/f45ac11052d71b42d4d3c9cede2198ea9d382c0d2ad8a298c56e04ada10aa754.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rallymayhem/41b33fa2219c2b5e2714a1233de6ef519ef8180688ee02754ce1d9715cec1d64.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rallymayhem/a040570cef67c49c042b3f335b85f0867a35c21f4c7e10c004c542a6594ac449.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1453261000",
+  "su": "https://github.com/rsn8887/RallyMayhem",
+  "rp": "https://github.com/rsn8887/RallyMayhem/releases/tag/v1.3.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/rsn8887/RallyMayhem"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/rsn8887/RallyMayhem/releases/download/v1.3.0/RallyMayhem-1.3.0-Vita.vpk",
+      "rec": true
+    }
+  ]
+}

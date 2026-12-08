@@ -1,0 +1,44 @@
+{
+  "id": "breakoutmayhem",
+  "tid": "BRMA00001",
+  "n": "Breakout Mayhem",
+  "d": "A physics-driven bat-and-ball skill game",
+  "ld": "A physics-driven bat-and-ball skill game in the spirit of **Breakout** and **Arkanoid**, with the free-roaming bat and hole-riddled playfields of **Bolo** (Dongleware). It's written in C++17 with SDL2 and SDL2_ttf.",
+  "aids": [
+    "rsn8887"
+  ],
+  "cid": "games",
+  "sids": [
+    "arcade"
+  ],
+  "req": "- added Vita platform (requires ur0:data/libshacccg.suprx)",
+  "st": "Archive",
+  "v": "1.5.0",
+  "vd": "2026-11-28",
+  "sz": 2384877,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/breakoutmayhem/15adcc897e69adfcd00f858dc219b51f7268c5320ed0bda4e95ded8a82eea472.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/breakoutmayhem/c290f9cad0d3cf811ff7b0bd1451b094fb646bb44eb12a1db724e5e10b6daac3.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/breakoutmayhem/faa559d039667c76b2d9bbbe50fbab6ffa0bdeb9d7939f78a305e5a621dafe4b.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/breakoutmayhem/fc2721d74a1896336d10dce87a9563136c0a1cb94c3c37bb2983fa88a89a4d17.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/breakoutmayhem/772ccfc1b4b3ae070daaceb7937696d5e0b7fdd9726f86117d941e3a8ae3ac50.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/breakoutmayhem/fb09012a71c9b9a5a6df079b9d75b2f06cae079ba54055654914a063fa9ef7eb.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1450387961",
+  "su": "https://github.com/rsn8887/BreakoutMayhem",
+  "rp": "https://github.com/rsn8887/BreakoutMayhem/releases/tag/v1.5.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/rsn8887/BreakoutMayhem"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/rsn8887/BreakoutMayhem/releases/download/v1.5.0/BreakoutMayhem-1.5.0-Vita.vpk",
+      "rec": true
+    }
+  ]
+}
