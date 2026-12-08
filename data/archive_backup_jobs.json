@@ -48,18 +48,6 @@
       "title_id": "EMUS00001",
       "sha256": "1355f3c7029226ff38e9650386b2950a26c68e14b29d0e84add2cc93d151cec8",
       "md5": "c76e2e59fa2fa4287dd20683225c4df6"
-    },
-    "kingdom-hearts-re-coded": {
-      "version": "0.8.0",
-      "source_url": "https://github.com/ggdrn/kh-re-coded-vita/releases/download/0.8.0/recoded_v0.8.0.vpk",
-      "archive_identifier": "kingdom-hearts-recoded-khrc00001",
-      "filename": "kingdom-hearts-re-coded v0.8.0.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-08T04:38:50+00:00",
-      "size_bytes": 2811650,
-      "title_id": "KHRC00001",
-      "sha256": "d338d711aea264b77284accd77382fab03fd44e2a126b596cdb8724167fa9266",
-      "md5": "63b563ed505d14bd1f9943fb094ee8db"
     }
   },
   "superseded": {
