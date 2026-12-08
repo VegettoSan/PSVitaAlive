@@ -24,7 +24,8 @@
   },
   "attempted": [
     "demonstar-vita v1.0.4.vpk",
-    "icon0.png"
+    "icon0.png",
+    "SOURCES.txt"
   ],
   "status": "CREATING",
   "created_at": "2026-12-08T00:37:46+00:00",
