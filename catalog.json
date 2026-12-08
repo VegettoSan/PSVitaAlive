@@ -32064,20 +32064,20 @@
     "v": "1.05",
     "vd": "2025-11-04",
     "sz": 117318,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/free-space-analyzer/434c76770b8f3d305912521a26fd75ebe74efc2f0c02df8e20b03c472287d4a9.png",
+    "ic": "https://archive.org/download/psvitaalive-free-space-analyzer/icon0.png",
     "su": "https://github.com/theheroGAC/Free-Space-Analyzer",
     "rp": "https://github.com/theheroGAC/Free-Space-Analyzer/releases/tag/1.05",
     "l": [
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/theheroGAC/Free-Space-Analyzer/releases/download/1.05/FreeSpaceAnalyzer.vpk",
+        "u": "https://archive.org/download/psvitaalive-free-space-analyzer/free-space-analyzer%20v1.05.vpk",
         "sz": 117318,
         "rec": true
       }
     ],
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/free-space-analyzer/434c76770b8f3d305912521a26fd75ebe74efc2f0c02df8e20b03c472287d4a9.png"
+      "https://archive.org/download/psvitaalive-free-space-analyzer/icon0.png"
     ]
   },
   {
