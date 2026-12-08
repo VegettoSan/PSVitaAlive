@@ -41,7 +41,8 @@
     "https://raw.githubusercontent.com/AnTaiCa/starswarm-vita/refs/tags/v2.02/screenshots/10_mars.png": "shot_03.png"
   },
   "attempted": [
-    "star-swarm-vita v2.02.vpk"
+    "star-swarm-vita v2.02.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-08T03:26:44+00:00",
