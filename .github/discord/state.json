@@ -531,6 +531,9 @@
     "BREWW0001": {
       "version": "v.1.0"
     },
+    "BRND00001": {
+      "version": "0.0.1"
+    },
     "BRNG00001": {
       "version": "0.0.3"
     },
@@ -1250,6 +1253,9 @@
     },
     "FLARERPG1": {
       "version": "v.0.8"
+    },
+    "FLASHVITA": {
+      "version": "0.15.31-alpha.1"
     },
     "FLDT00001": {
       "version": "v.11.17.2016"
