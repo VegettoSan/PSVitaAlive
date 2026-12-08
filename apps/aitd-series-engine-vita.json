@@ -17,7 +17,7 @@
   "v": "0.7.0",
   "vd": "2026-12-07",
   "sz": 726616,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/aitd-series-engine-vita/c6ea1feec5c77c470d793af3e7a4c757488a11518b72ab7e46911a7ff3853294.png",
+  "ic": "https://archive.org/download/psvitaalive-aitd-series-engine-vita/media_c6ea1feec5c77c470d793af3e7a4c757488a11518b72ab7e46911a7ff3853294.png",
   "su": "https://github.com/xesf/aitd",
   "rp": "https://github.com/xesf/aitd/releases/tag/v0.7.0",
   "l": [
@@ -29,6 +29,6 @@
     }
   ],
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/aitd-series-engine-vita/c6ea1feec5c77c470d793af3e7a4c757488a11518b72ab7e46911a7ff3853294.png"
+    "https://archive.org/download/psvitaalive-aitd-series-engine-vita/media_c6ea1feec5c77c470d793af3e7a4c757488a11518b72ab7e46911a7ff3853294.png"
   ]
 }
