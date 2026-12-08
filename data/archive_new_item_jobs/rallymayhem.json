@@ -35,7 +35,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rallymayhem/a040570cef67c49c042b3f335b85f0867a35c21f4c7e10c004c542a6594ac449.png": "shot_02.png"
   },
   "attempted": [
-    "rallymayhem v1.3.0.vpk"
+    "rallymayhem v1.3.0.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-08T17:38:31+00:00",
