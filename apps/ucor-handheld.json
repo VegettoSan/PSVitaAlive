@@ -1,0 +1,37 @@
+{
+  "id": "ucor-handheld",
+  "tid": "UCOR00001",
+  "n": "μcor Handheld",
+  "d": "A synthesizer, drum machine, sequencer and sampler for PS Vita.",
+  "ld": "A synthesizer, drum machine, sequencer and sampler for PS Vita.",
+  "aids": [
+    "ucor"
+  ],
+  "cid": "media",
+  "sids": [
+    "audio"
+  ],
+  "req": "Offline music tools do not require an account or a plugin. Connecting to a μcor workstation requires Wi-Fi and an account.",
+  "st": "Verified",
+  "v": "1.0",
+  "vd": "2026-11-12",
+  "sz": 2839225,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ucor-handheld/cbea2b7f98b9f080b666af22ca9fb4fb84ca668379ff46fba61a277993b228d9.png",
+  "su": "https://ucor.net/downloads-vita.html",
+  "rp": "https://ucor.net/downloads-vita.html",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://downloads.ucor.net/vita/ucor-vita-1.0-a944c5af.vpk",
+      "sz": 2839225,
+      "rec": true
+    }
+  ],
+  "ss": [
+    "https://ucor.net/assets/site/downloads/vita-osc-960.jpg",
+    "https://ucor.net/assets/site/downloads/vita-steps-960.jpg",
+    "https://ucor.net/assets/site/downloads/vita-beat-960.jpg",
+    "https://ucor.net/assets/site/downloads/vita-keys-960.jpg"
+  ]
+}

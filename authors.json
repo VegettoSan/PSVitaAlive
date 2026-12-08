@@ -1706,6 +1706,21 @@
     "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
   },
   {
+    "id": "inigosui",
+    "n": "inigosui",
+    "b": "Developer of VitaCar for PS Vita.",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/inigosui",
+        "rec": true
+      }
+    ],
+    "av": "https://github.com/inigosui.png",
+    "ic": "https://github.com/inigosui.png"
+  },
+  {
     "id": "mgdldev-droid",
     "n": "Catchuru Preto",
     "av": "https://avatars.githubusercontent.com/u/362369958?v=4",
@@ -2534,6 +2549,21 @@
       }
     ],
     "ic": "https://github.com/davidcralph.png"
+  },
+  {
+    "id": "ninuzzomagno",
+    "n": "ninuzzomagno",
+    "b": "Developer of OmniBook for PS Vita.",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/ninuzzomagno",
+        "rec": true
+      }
+    ],
+    "av": "https://github.com/ninuzzomagno.png",
+    "ic": "https://github.com/ninuzzomagno.png"
   },
   {
     "id": "nyirsh",
@@ -5365,6 +5395,36 @@
       }
     ],
     "ic": "https://github.com/Daexxxx.png"
+  },
+  {
+    "id": "s1zzle5486",
+    "n": "s1zzle5486",
+    "b": "Developer of VitaDay for PS Vita.",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/s1zzle5486",
+        "rec": true
+      }
+    ],
+    "av": "https://github.com/s1zzle5486.png",
+    "ic": "https://github.com/s1zzle5486.png"
+  },
+  {
+    "id": "ucor",
+    "n": "μcor",
+    "b": "Developer of μcor Handheld for PS Vita.",
+    "l": [
+      {
+        "t": "Official Website",
+        "n": "Official Website",
+        "u": "https://ucor.net/about.html",
+        "rec": true
+      }
+    ],
+    "av": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png",
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
   },
   {
     "id": "unclejahjah",

@@ -1,0 +1,36 @@
+{
+  "id": "omnibook",
+  "tid": "OMBK00001",
+  "n": "OmniBook",
+  "d": "Read books on your PS Vita with built-in translation options.",
+  "ld": "Read books on your PS Vita with built-in translation options.",
+  "aids": [
+    "ninuzzomagno"
+  ],
+  "cid": "utilities",
+  "sids": [
+    "ebook-reader"
+  ],
+  "req": "Import your own reading material. Online features require Wi-Fi.",
+  "st": "Verified",
+  "v": "1.96",
+  "vd": "2026-09-17",
+  "sz": 35873988,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/omnibook/a5ab7709faf5be2688144ef847618a43a13be1844774414ba2e9878cd314bf6f.png",
+  "su": "https://github.com/ninuzzomagno/OmniBook",
+  "rp": "https://github.com/ninuzzomagno/OmniBook/releases/tag/v1.96",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/ninuzzomagno/OmniBook/releases/download/v1.96/OmniBook.vpk",
+      "sz": 35873988,
+      "rec": true
+    }
+  ],
+  "ss": [
+    "https://dlhb.gamebrew.org/vitahomebrews/images/OmniBookVita-01.png",
+    "https://dlhb.gamebrew.org/vitahomebrews/images/OmniBookVita-02.png",
+    "https://dlhb.gamebrew.org/vitahomebrews/images/OmniBookVita-03.png"
+  ]
+}

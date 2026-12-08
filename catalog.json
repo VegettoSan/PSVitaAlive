@@ -356,6 +356,40 @@
     ]
   },
   {
+    "id": "free-space-analyzer",
+    "tid": "FSA000001",
+    "n": "Free Space Analyzer",
+    "d": "Inspect storage usage across Vita partitions and identify large folders.",
+    "ld": "Inspect storage usage across Vita partitions and identify large folders.",
+    "aids": [
+      "theherogac"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "other"
+    ],
+    "req": "No additional files or plugins are required.",
+    "st": "Verified",
+    "v": "1.05",
+    "vd": "2025-11-04",
+    "sz": 117318,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/free-space-analyzer/434c76770b8f3d305912521a26fd75ebe74efc2f0c02df8e20b03c472287d4a9.png",
+    "su": "https://github.com/theheroGAC/Free-Space-Analyzer",
+    "rp": "https://github.com/theheroGAC/Free-Space-Analyzer/releases/tag/1.05",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/theheroGAC/Free-Space-Analyzer/releases/download/1.05/FreeSpaceAnalyzer.vpk",
+        "sz": 117318,
+        "rec": true
+      }
+    ],
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/free-space-analyzer/434c76770b8f3d305912521a26fd75ebe74efc2f0c02df8e20b03c472287d4a9.png"
+    ]
+  },
+  {
     "id": "inotia-3-children-of-carnia",
     "tid": "INOTIA3PV",
     "n": "Inotia 3: Children of Carnia",
@@ -582,6 +616,42 @@
         "u": "https://archive.org/download/psvitaalive-nfs3/nfs3%20v1.3.vpk",
         "rec": true
       }
+    ]
+  },
+  {
+    "id": "omnibook",
+    "tid": "OMBK00001",
+    "n": "OmniBook",
+    "d": "Read books on your PS Vita with built-in translation options.",
+    "ld": "Read books on your PS Vita with built-in translation options.",
+    "aids": [
+      "ninuzzomagno"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "ebook-reader"
+    ],
+    "req": "Import your own reading material. Online features require Wi-Fi.",
+    "st": "Verified",
+    "v": "1.96",
+    "vd": "2026-09-17",
+    "sz": 35873988,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/omnibook/a5ab7709faf5be2688144ef847618a43a13be1844774414ba2e9878cd314bf6f.png",
+    "su": "https://github.com/ninuzzomagno/OmniBook",
+    "rp": "https://github.com/ninuzzomagno/OmniBook/releases/tag/v1.96",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/ninuzzomagno/OmniBook/releases/download/v1.96/OmniBook.vpk",
+        "sz": 35873988,
+        "rec": true
+      }
+    ],
+    "ss": [
+      "https://dlhb.gamebrew.org/vitahomebrews/images/OmniBookVita-01.png",
+      "https://dlhb.gamebrew.org/vitahomebrews/images/OmniBookVita-02.png",
+      "https://dlhb.gamebrew.org/vitahomebrews/images/OmniBookVita-03.png"
     ]
   },
   {
@@ -816,6 +886,85 @@
         "sz": 134541294,
         "xp": "ux0:"
       }
+    ]
+  },
+  {
+    "id": "vitacar",
+    "tid": "VCAR00001",
+    "n": "VitaCar",
+    "d": "Use the Vita as a wireless companion display for a phone.",
+    "ld": "Use the Vita as a wireless companion display for a phone.",
+    "aids": [
+      "inigosui"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "other"
+    ],
+    "req": "Follow the developer’s setup instructions for your phone. Requires a shared 2.4 GHz network; iPhone setup can require the ESP32 bridge depending on the mode.",
+    "st": "Verified",
+    "v": "0.6.0",
+    "vd": "2026-10-11",
+    "sz": 2201427,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitacar/f170de6c36b1f5e6dfb8c324dc39630abeb63ad1ea5193c62bd30103755d8461.png",
+    "su": "https://github.com/inigosui/VitaCar",
+    "rp": "https://github.com/inigosui/VitaCar/releases/tag/v0.6.0",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/inigosui/VitaCar/releases/download/v0.6.0/VitaCar.vpk",
+        "sz": 2201427,
+        "rec": true
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/inigosui/VitaCar"
+      }
+    ],
+    "ss": [
+      "https://raw.githubusercontent.com/inigosui/VitaCar/refs/tags/v0.6.0/docs/capturas/agenda.png",
+      "https://raw.githubusercontent.com/inigosui/VitaCar/refs/tags/v0.6.0/docs/capturas/ajustes.png",
+      "https://raw.githubusercontent.com/inigosui/VitaCar/refs/tags/v0.6.0/docs/capturas/inicio-ingles.png",
+      "https://raw.githubusercontent.com/inigosui/VitaCar/refs/tags/v0.6.0/docs/capturas/inicio.png"
+    ]
+  },
+  {
+    "id": "vitaday",
+    "tid": "VDAY00001",
+    "n": "VitaDay",
+    "d": "A native clock, weather and calendar dashboard for Vita.",
+    "ld": "A native clock, weather and calendar dashboard for Vita.",
+    "aids": [
+      "s1zzle5486"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "clock"
+    ],
+    "req": "Weather features need Wi-Fi. The developer has not yet confirmed the fix for a reported issue launching other apps after closing VitaDay on affected hardware.",
+    "st": "Verified",
+    "v": "0.10.34",
+    "vd": "2026-10-11",
+    "sz": 35409698,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitaday/b0d50ce61015689e959154871efe39587bb2bfd3706ec967529a3dd6f92edf34.png",
+    "su": "https://github.com/s1zzle5486/VitaDay",
+    "rp": "https://github.com/s1zzle5486/VitaDay/releases/tag/v0.10.34",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/s1zzle5486/VitaDay/releases/download/v0.10.34/VitaDay-0.10.34.vpk",
+        "sz": 35409698,
+        "rec": true
+      }
+    ],
+    "ss": [
+      "https://dlhb.gamebrew.org/vitahomebrews/images/VitaDay5.png",
+      "https://dlhb.gamebrew.org/vitahomebrews/images/VitaDay2.png",
+      "https://dlhb.gamebrew.org/vitahomebrews/images/VitaDay3.png",
+      "https://dlhb.gamebrew.org/vitahomebrews/images/VitaDay4.png"
     ]
   },
   {
@@ -20252,6 +20401,43 @@
       "https://archive.org/download/psvitaalive-insaniquarium/shot_01.png"
     ],
     "su": "https://github.com/KartingSackboy06/insaniquarium-vita"
+  },
+  {
+    "id": "ucor-handheld",
+    "tid": "UCOR00001",
+    "n": "μcor Handheld",
+    "d": "A synthesizer, drum machine, sequencer and sampler for PS Vita.",
+    "ld": "A synthesizer, drum machine, sequencer and sampler for PS Vita.",
+    "aids": [
+      "ucor"
+    ],
+    "cid": "media",
+    "sids": [
+      "audio"
+    ],
+    "req": "Offline music tools do not require an account or a plugin. Connecting to a μcor workstation requires Wi-Fi and an account.",
+    "st": "Verified",
+    "v": "1.0",
+    "vd": "2026-11-12",
+    "sz": 2839225,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ucor-handheld/cbea2b7f98b9f080b666af22ca9fb4fb84ca668379ff46fba61a277993b228d9.png",
+    "su": "https://ucor.net/downloads-vita.html",
+    "rp": "https://ucor.net/downloads-vita.html",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://downloads.ucor.net/vita/ucor-vita-1.0-a944c5af.vpk",
+        "sz": 2839225,
+        "rec": true
+      }
+    ],
+    "ss": [
+      "https://ucor.net/assets/site/downloads/vita-osc-960.jpg",
+      "https://ucor.net/assets/site/downloads/vita-steps-960.jpg",
+      "https://ucor.net/assets/site/downloads/vita-beat-960.jpg",
+      "https://ucor.net/assets/site/downloads/vita-keys-960.jpg"
+    ]
   },
   {
     "id": "yunyin",

@@ -1,0 +1,37 @@
+{
+  "id": "vitaday",
+  "tid": "VDAY00001",
+  "n": "VitaDay",
+  "d": "A native clock, weather and calendar dashboard for Vita.",
+  "ld": "A native clock, weather and calendar dashboard for Vita.",
+  "aids": [
+    "s1zzle5486"
+  ],
+  "cid": "utilities",
+  "sids": [
+    "clock"
+  ],
+  "req": "Weather features need Wi-Fi. The developer has not yet confirmed the fix for a reported issue launching other apps after closing VitaDay on affected hardware.",
+  "st": "Verified",
+  "v": "0.10.34",
+  "vd": "2026-10-11",
+  "sz": 35409698,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitaday/b0d50ce61015689e959154871efe39587bb2bfd3706ec967529a3dd6f92edf34.png",
+  "su": "https://github.com/s1zzle5486/VitaDay",
+  "rp": "https://github.com/s1zzle5486/VitaDay/releases/tag/v0.10.34",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/s1zzle5486/VitaDay/releases/download/v0.10.34/VitaDay-0.10.34.vpk",
+      "sz": 35409698,
+      "rec": true
+    }
+  ],
+  "ss": [
+    "https://dlhb.gamebrew.org/vitahomebrews/images/VitaDay5.png",
+    "https://dlhb.gamebrew.org/vitahomebrews/images/VitaDay2.png",
+    "https://dlhb.gamebrew.org/vitahomebrews/images/VitaDay3.png",
+    "https://dlhb.gamebrew.org/vitahomebrews/images/VitaDay4.png"
+  ]
+}

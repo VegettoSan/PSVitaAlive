@@ -1,0 +1,15 @@
+{
+  "id": "ucor",
+  "n": "μcor",
+  "b": "Developer of μcor Handheld for PS Vita.",
+  "l": [
+    {
+      "t": "Official Website",
+      "n": "Official Website",
+      "u": "https://ucor.net/about.html",
+      "rec": true
+    }
+  ],
+  "av": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png",
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+}
