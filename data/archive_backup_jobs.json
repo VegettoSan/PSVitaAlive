@@ -48,18 +48,6 @@
       "title_id": "SILH00003",
       "sha256": "32b2543793512318360797f79703c822eda4a5e50a1e47f41be0550c4d81bf45",
       "md5": "df14c3cb5208ec9b090d554b413b584d"
-    },
-    "uae4all2-hd-vita": {
-      "version": "1.18",
-      "source_url": "https://github.com/theheroGAC/UAE4ALL2-HD-VITA/releases/download/1.18/uae4all2hd.vpk",
-      "archive_identifier": "psvitaalive-uae4all2-hd-vita",
-      "filename": "uae4all2-hd-vita v1.18.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-08T17:26:58+00:00",
-      "size_bytes": 8254980,
-      "title_id": "UAE4ALLHD",
-      "sha256": "ee64d1c7c508aa594e09bc1fa65f5e808a4f3c66adbeac0d5851ae69adf19ac3",
-      "md5": "d7597d0f20f00e8b3c81576ef96d718e"
     }
   },
   "superseded": {
