@@ -1706,21 +1706,6 @@
     "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
   },
   {
-    "id": "gavwalsh15",
-    "n": "Gavin Walsh",
-    "b": "Developer of Vita Auto for PS Vita.",
-    "av": "https://github.com/Gavwalsh15.png",
-    "ic": "https://github.com/Gavwalsh15.png",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/Gavwalsh15",
-        "rec": true
-      }
-    ]
-  },
-  {
     "id": "mgdldev-droid",
     "n": "Catchuru Preto",
     "av": "https://avatars.githubusercontent.com/u/362369958?v=4",
@@ -4096,6 +4081,21 @@
       }
     ],
     "ic": "https://github.com/gamblore.png"
+  },
+  {
+    "id": "gavwalsh15",
+    "n": "Gavin Walsh",
+    "b": "Developer of Vita Auto for PS Vita.",
+    "av": "https://github.com/Gavwalsh15.png",
+    "ic": "https://github.com/Gavwalsh15.png",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Gavwalsh15",
+        "rec": true
+      }
+    ]
   },
   {
     "id": "gears",
