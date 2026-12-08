@@ -163,6 +163,45 @@
     ]
   },
   {
+    "id": "vitatuner-installer",
+    "tid": "VTIN00001",
+    "n": "VitaTuner Installer",
+    "d": "Installs VitaTuner, a performance overlay with FPS, frame-time and optional clock profiles.",
+    "ld": "Installs VitaTuner, a performance overlay with FPS, frame-time and optional clock profiles.",
+    "aids": [
+      "wolff"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "installer"
+    ],
+    "req": "Required modules are bundled. Review the installer’s config preview and resolve any conflicts with existing clock plugins before applying changes.",
+    "st": "Verified",
+    "v": "0.45",
+    "vd": "2026-12-08",
+    "sz": 291962,
+    "su": "https://github.com/WolffsRoom/VitaTuner",
+    "rp": "https://github.com/WolffsRoom/VitaTuner/releases/tag/v0.45-alpha.1",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/WolffsRoom/VitaTuner/releases/download/v0.45-alpha.1/VitaTuner-Installer-v0.45.vpk",
+        "sz": 291962,
+        "rec": true
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/WolffsRoom/VitaTuner"
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/utilities.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/utilities.png"
+    ]
+  },
+  {
     "id": "immortal-dusk-vita",
     "tid": "IMMDUSK01",
     "n": "Immortal Dusk Vita",
@@ -3815,6 +3854,45 @@
         "u": "https://github.com/ChopNautilus/uDraw-GameTablet-Network-Bridge/releases/download/v1.0/uDraw-Vita-Sender-v1.0.vpk",
         "rec": true
       }
+    ]
+  },
+  {
+    "id": "vitabrowser",
+    "tid": "VBRW00001",
+    "n": "VitaBrowser",
+    "d": "Browse the web from a Vita through an Android companion.",
+    "ld": "Browse the web from a Vita through an Android companion.",
+    "aids": [
+      "kristyncredible"
+    ],
+    "cid": "networking",
+    "sids": [
+      "web-browser"
+    ],
+    "req": "For web browsing, install VitaBrowser Host 0.18 from the same official release on an Android 8+ phone and connect both devices to the same Wi-Fi network.",
+    "st": "Verified",
+    "v": "0.15",
+    "vd": "2026-12-04",
+    "sz": 2712750,
+    "su": "https://github.com/Kristyncredible/VitaBrowser",
+    "rp": "https://github.com/Kristyncredible/VitaBrowser/releases/tag/v0.15-beta.1",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Kristyncredible/VitaBrowser/releases/download/v0.15-beta.1/VitaBrowser-0.15.vpk",
+        "sz": 2712750,
+        "rec": true
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Kristyncredible/VitaBrowser"
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/networking.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/networking.png"
     ]
   },
   {
@@ -11460,6 +11538,45 @@
     ]
   },
   {
+    "id": "vitasend",
+    "tid": "LSND00001",
+    "n": "VitaSend",
+    "d": "Send and receive files on a local network with LocalSend.",
+    "ld": "Send and receive files on a local network with LocalSend.",
+    "aids": [
+      "trashman1111"
+    ],
+    "cid": "networking",
+    "sids": [
+      "file-sharing"
+    ],
+    "req": "Use a LocalSend peer on the same Wi-Fi network. Enable unsafe homebrew if using VitaSend’s built-in installer.",
+    "st": "Verified",
+    "v": "1.0.0",
+    "vd": "2026-11-15",
+    "sz": 818706,
+    "ic": "https://raw.githubusercontent.com/Trashman1111/VitaSend/main/sce_sys/icon0.png",
+    "su": "https://github.com/Trashman1111/VitaSend",
+    "rp": "https://github.com/Trashman1111/VitaSend/releases/tag/v1.0.0",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Trashman1111/VitaSend/releases/download/v1.0.0/VitaSend-v100.vpk",
+        "sz": 818706,
+        "rec": true
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Trashman1111/VitaSend"
+      }
+    ],
+    "ss": [
+      "https://raw.githubusercontent.com/Trashman1111/VitaSend/main/sce_sys/icon0.png"
+    ]
+  },
+  {
     "id": "kotor-ii",
     "tid": "KOTR00002",
     "n": "KOTOR II",
@@ -15839,6 +15956,45 @@
     "ss": [
       "https://archive.org/download/ff6-vita/shot0.png",
       "https://archive.org/download/ff6-vita/shot1.png"
+    ]
+  },
+  {
+    "id": "nestfolder",
+    "tid": "NESTF0001",
+    "n": "nestfolder",
+    "d": "Organize LiveArea bubbles in nested folders.",
+    "ld": "Organize LiveArea bubbles in nested folders.",
+    "aids": [
+      "emrhky"
+    ],
+    "cid": "customization",
+    "sids": [
+      "livearea"
+    ],
+    "req": "The installer includes the required shell plugin. Do not use it with livearea_nolimits.",
+    "st": "Verified",
+    "v": "1.0.3",
+    "vd": "2026-11-01",
+    "sz": 99169,
+    "ic": "https://raw.githubusercontent.com/emrhky/nestfolder/main/installer/sce_sys/icon0.png",
+    "su": "https://github.com/emrhky/nestfolder",
+    "rp": "https://github.com/emrhky/nestfolder/releases/tag/v1.0.3",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/emrhky/nestfolder/releases/download/v1.0.3/nestfolder.vpk",
+        "sz": 99169,
+        "rec": true
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/emrhky/nestfolder"
+      }
+    ],
+    "ss": [
+      "https://raw.githubusercontent.com/emrhky/nestfolder/main/installer/sce_sys/icon0.png"
     ]
   },
   {
@@ -20715,6 +20871,45 @@
         "u": "https://archive.org/download/psvitaalive-solatro/solatro%20v0.5.0-Alpha.vpk",
         "rec": true
       }
+    ]
+  },
+  {
+    "id": "vitasurf",
+    "tid": "VSRF00001",
+    "n": "VitaSurf",
+    "d": "A standalone web browser for the PS Vita.",
+    "ld": "A standalone web browser for the PS Vita.",
+    "aids": [
+      "breezyslasher"
+    ],
+    "cid": "networking",
+    "sids": [
+      "web-browser"
+    ],
+    "req": "No separate files are listed by the author.",
+    "st": "Verified",
+    "v": "0.0.5",
+    "vd": "2026-10-05",
+    "sz": 14207329,
+    "ic": "https://raw.githubusercontent.com/Breezyslasher/VitaSurf/main/sce_sys/icon0.png",
+    "su": "https://github.com/Breezyslasher/VitaSurf",
+    "rp": "https://github.com/Breezyslasher/VitaSurf/releases/tag/Alpha-0.0.5",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Breezyslasher/VitaSurf/releases/download/Alpha-0.0.5/VitaSurf.Alpha-0.0.5.vpk",
+        "sz": 14207329,
+        "rec": true
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Breezyslasher/VitaSurf"
+      }
+    ],
+    "ss": [
+      "https://raw.githubusercontent.com/Breezyslasher/VitaSurf/main/sce_sys/icon0.png"
     ]
   },
   {

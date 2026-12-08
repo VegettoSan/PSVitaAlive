@@ -6227,6 +6227,21 @@
     "ic": "https://github.com/krisskash.png"
   },
   {
+    "id": "kristyncredible",
+    "n": "Kristyncredible",
+    "b": "Developer of VitaBrowser for PS Vita.",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Kristyncredible",
+        "rec": true
+      }
+    ],
+    "av": "https://github.com/Kristyncredible.png",
+    "ic": "https://github.com/Kristyncredible.png"
+  },
+  {
     "id": "kruvyy",
     "n": "Kruvyy",
     "b": "Ports Ps vita",
@@ -11621,6 +11636,21 @@
       }
     ],
     "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
+    "id": "trashman1111",
+    "n": "Trashman1111",
+    "b": "Developer of VitaSend for PS Vita.",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Trashman1111",
+        "rec": true
+      }
+    ],
+    "av": "https://github.com/Trashman1111.png",
+    "ic": "https://github.com/Trashman1111.png"
   },
   {
     "id": "tt-team",
