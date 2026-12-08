@@ -1,0 +1,33 @@
+{
+  "id": "mushihimesama-futari-vita",
+  "tid": "BUGP00002",
+  "n": "Mushihimesama Futari",
+  "d": "PS Vita port of the iOS arcade shooter Bug Princess 2.",
+  "ld": "Vita port by nahucirujano of the CAVE shoot ’em up. It supports portrait and landscape display, customizable controls, and separate high scores.",
+  "aids": [
+    "nahucirujano"
+  ],
+  "cid": "ports",
+  "sids": [
+    "arcade",
+    "shooter"
+  ],
+  "req": "- Install the VPK with VitaShell on a homebrew-enabled Vita.\n- Requires kubridge 0.3.1 hotfix and ur0:data/libshacccg.suprx.\n- Use your own Bug Princess 2 for iOS (1.0.4). Copy the compatible mushi2AC.app contents into ux0:data/futari/app/. Original game files are not included.",
+  "st": "Verified",
+  "v": "1.0",
+  "vd": "2026-12-06",
+  "sz": 36855427,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mushihimesama-futari-vita/icon0.png",
+  "su": "https://github.com/nahucirujano/futari-vita",
+  "rp": "https://github.com/nahucirujano/futari-vita/releases/tag/v1.0",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/nahucirujano/futari-vita/releases/download/v1.0/MushihimesamaFutari_1.0.vpk",
+      "sz": 36855427,
+      "rec": true
+    }
+  ],
+  "ss": []
+}

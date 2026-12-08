@@ -1,0 +1,33 @@
+{
+  "id": "demonstar-vita",
+  "tid": "DMST00001",
+  "n": "DemonStar + Secret Missions 1",
+  "d": "PS Vita port of the PC vertical shooters DemonStar and DemonStar Secret Missions 1.",
+  "ld": "Vita port by disp06 with in-game selection between both titles. The port supports two consoles over ad hoc or shared Wi-Fi with matching game data.",
+  "aids": [
+    "disp06"
+  ],
+  "cid": "ports",
+  "sids": [
+    "arcade",
+    "shooter"
+  ],
+  "req": "- Install the VPK with VitaShell.\n- Copy the files from your own PC games to ux0:data/DemonStar/ds1/ or ux0:data/DemonStar/sm1/, according to the game. Original game files are not included.",
+  "st": "Verified",
+  "v": "1.0.4",
+  "vd": "2026-11-24",
+  "sz": 30480032,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/demonstar-vita/icon0.png",
+  "su": "https://github.com/disp06/ps-vita-recomp-demonstar",
+  "rp": "https://github.com/disp06/ps-vita-recomp-demonstar/releases/tag/v1.0.4",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/disp06/ps-vita-recomp-demonstar/releases/download/v1.0.4/DemonStar-v1.04.vpk",
+      "sz": 30480032,
+      "rec": true
+    }
+  ],
+  "ss": []
+}
