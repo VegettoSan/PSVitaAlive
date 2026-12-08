@@ -1,5 +1,51 @@
 [
   {
+    "id": "zenonia-4-vita",
+    "tid": "PSVZ00004",
+    "n": "Zenonia 4 Vita",
+    "d": "Port of Zenonia 4 for PSVita.",
+    "ld": "ZENONIA 4: Return of the Legend is an action RPG developed and published by Gamevil. This is a port of the Android version for PSVita.\n\n- PsVitaAlive -",
+    "aids": [
+      "metalsyntax"
+    ],
+    "cid": "ports",
+    "sids": [
+      "rpg"
+    ],
+    "v": "1.3.2",
+    "vd": "2026-12-08",
+    "req": "- libshacccg.suprx\n- kubridge.skprx\n- Game Data Files: Android",
+    "sz": 2317454,
+    "st": "Legacy",
+    "ic": "https://archive.org/download/psvitaalive-zenonia-4-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-zenonia-4-vita/shot_01.png"
+    ],
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/MetalSyntax/Zenonia4-psvita-port/releases/download/1.3.2/zenonia_4_pace.vpk",
+        "rec": true
+      },
+      {
+        "t": "Official Website",
+        "n": "Release Page",
+        "u": "https://github.com/MetalSyntax/Zenonia4-psvita-port/releases"
+      },
+      {
+        "t": "Repository",
+        "n": "Repositorio",
+        "u": "https://github.com/MetalSyntax/Zenonia4-psvita-port"
+      }
+    ],
+    "sn": "VitaDB",
+    "si": "1463",
+    "su": "https://github.com/MetalSyntax/Zenonia4-psvita-port",
+    "rp": "https://github.com/MetalSyntax/Zenonia4-psvita-port/releases",
+    "ua": "2026-08-15T09:57:03.725442+00:00"
+  },
+  {
     "id": "deus-ex-gxm",
     "tid": "DXGXM2000",
     "n": "Deus Ex GXM",
@@ -71,6 +117,142 @@
     "ss": [
       "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/devil-may-cry-3-special-edition-papilenote/4d993b75cddecbb0303da81e92404cdaf046b9867c2891dca8918a3eef17d929.png"
     ]
+  },
+  {
+    "id": "emustation",
+    "tid": "EMUS00001",
+    "n": "EmuStation",
+    "d": "A console-style emulator frontend for the PS Vita, built on libretro cores.",
+    "ld": "A modern retro-emulation frontend for the PlayStation Vita. Pick a system, pick a game, play. It has save states with thumbnails, resume-where-you-left-off, sharp pixel scaling, per-system settings, themes and accent colours. Everything on screen, the menus and the in-game quick menu, is built on Astro, the shared design system for these Vita apps.",
+    "aids": [
+      "dadcapgamer"
+    ],
+    "cid": "emulators",
+    "sids": [
+      "game-boy-advance",
+      "game-boy-color",
+      "snes",
+      "nes",
+      "genesis"
+    ],
+    "req": "- Copy your games to ux0:data/EmuStation/roms/<system>/ (folders: nes snes gb gbc gba sms gg md). ux0:roms/<system>/ is scanned too.\n- Copy your games to ux0:data/EmuStation/roms/<system>/, for example roms/gba/, roms/snes/,\n- BIOS files, where a core needs one (such as gba_bios.bin for accurate GBA), go in\n- the log, ux0:data/EmuStation/log.txt (VitaShell's FTP server is the quickest way to copy it).",
+    "st": "Archive",
+    "v": "0.9.2",
+    "vd": "2026-12-08",
+    "sz": 41516165,
+    "ic": "https://archive.org/download/psvitaalive-emustation/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-emustation/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1482848887",
+    "su": "https://github.com/dadcapgamer/EmuStation",
+    "rp": "https://github.com/dadcapgamer/EmuStation/releases/tag/v0.9.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/dadcapgamer/EmuStation"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/dadcapgamer/EmuStation/releases/download/v0.9.2/EmuStation.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "immortal-dusk-vita",
+    "tid": "IMMDUSK01",
+    "n": "Immortal Dusk Vita",
+    "d": "Port of Immortal Dusk for PSVita.",
+    "ld": "Native PlayStation Vita port of Gamevil's classic action RPG.\nPowered by dynamic ARM shared library loading (.so loader) and FalsoJNI.\n\n- PsVitaAlive -",
+    "aids": [
+      "metalsyntax"
+    ],
+    "cid": "ports",
+    "sids": [
+      "rpg"
+    ],
+    "v": "1.1",
+    "vd": "2026-12-07",
+    "req": "- libshacccg.suprx\n- kubridge.skprx\n- Game Data Files: Android",
+    "sz": 1708764,
+    "st": "Legacy",
+    "ic": "https://archive.org/download/psvitaalive-immortal-dusk-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-immortal-dusk-vita/shot_01.png"
+    ],
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/MetalSyntax/Inmortal-Dusk-vita/releases/download/1.1/immortal_dusk.vpk",
+        "rec": true
+      },
+      {
+        "t": "Official Website",
+        "n": "Release Page",
+        "u": "https://github.com/MetalSyntax/Inmortal-Dusk-vita/releases"
+      },
+      {
+        "t": "Repository",
+        "n": "Repositorio",
+        "u": "https://github.com/MetalSyntax/Inmortal-Dusk-vita"
+      }
+    ],
+    "sn": "VitaDB",
+    "si": "1478",
+    "su": "https://github.com/MetalSyntax/Inmortal-Dusk-vita",
+    "rp": "https://github.com/MetalSyntax/Inmortal-Dusk-vita/releases",
+    "ua": "2026-08-22T01:12:12.353955+00:00"
+  },
+  {
+    "id": "destinia-vita-destinia1",
+    "tid": "DESTINIA1",
+    "n": "DESTINIA Vita",
+    "d": "Port of Destinia for PSVita.",
+    "ld": "DESTINIA is an acclaimed 2D action-RPG originally released by Gamevil and Morisoft for mobile devices. This port runs the compiled C shared library (libdestinia_jni.so) from the Android version natively on the PlayStation Vita's ARM Cortex-A9 processor using a dynamic loader (soloader) and Android environment emulation (FalsoJNI).\n\n- PsVitaAlive -",
+    "aids": [
+      "metalsyntax"
+    ],
+    "cid": "ports",
+    "sids": [
+      "rpg"
+    ],
+    "v": "1.1.0",
+    "vd": "2026-12-07",
+    "req": "- libshacccg.suprx\n- kubridge.skprx\n- Game Data Files: Android",
+    "sz": 1712768,
+    "st": "Legacy",
+    "ic": "https://archive.org/download/psvitaalive-destinia-vita-destinia1/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-destinia-vita-destinia1/shot_01.png"
+    ],
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/MetalSyntax/Destinia-vita/releases/download/1.1.0/destinia.vpk",
+        "rec": true
+      },
+      {
+        "t": "Official Website",
+        "n": "Release Page",
+        "u": "https://github.com/MetalSyntax/Destinia-vita/releases"
+      },
+      {
+        "t": "Repository",
+        "n": "Repositorio",
+        "u": "https://github.com/MetalSyntax/Destinia-vita"
+      }
+    ],
+    "sn": "VitaDB",
+    "si": "1477",
+    "su": "https://github.com/MetalSyntax/Destinia-vita",
+    "rp": "https://github.com/MetalSyntax/Destinia-vita/releases",
+    "ua": "2026-08-21T23:38:25.795507+00:00"
   },
   {
     "id": "air-vita",
@@ -228,6 +410,56 @@
     ]
   },
   {
+    "id": "burnout-legends-vita",
+    "tid": "BRNG00001",
+    "n": "Burnout Legends 2.0",
+    "d": "Native PS Vita port of Burnout Legends (PSP), with new rewards and custom soundtracks.",
+    "ld": "A native PS Vita port of Burnout Legends (PSP). Not an emulator: the game's PSP executable is statically recompiled to ARM, with a vitaGL renderer, sound, movies and saves rebuilt for the Vita. Races run in HD (960x544) at 30 fps. Version 2.0 adds a BONUS 2.0 menu with new rewards to earn in the game: Collector cars for the Signature Takedowns, new car colours for the Takedown trophies, 10 visual filters for the Special Events, and Heavyweights in Single Event for the Crash Headlines. Custom soundtracks: MP3 files put in ux0:data/burnout/musique_perso/ appear in EA GAMES TRAX. PSP/Adrenaline saves are used directly. No game file is included: the first launch installs the game from the player's own ISO/CSO (European ULES00125 or US ULUS10025 version).",
+    "aids": [
+      "lab0ulange"
+    ],
+    "cid": "ports",
+    "sids": [
+      "racing"
+    ],
+    "v": "1.0.0",
+    "vd": "2026-12-07",
+    "req": "- libshacccg.suprx\n- Your own Burnout Legends ISO/CSO: EU (ULES00125) or US (ULUS10025) in ux0:pspemu/ISO/ (the first launch installs the game from it, about 10 minutes)\n- About 700 MB free on ux0:",
+    "sz": 39524440,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/LAB0ULANGE/BurnoutLegends-Vita/releases/download/v1.0.0/BurnoutLegends-Vita-1.0.0.vpk",
+        "sz": 39524440,
+        "rec": true
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/LAB0ULANGE/BurnoutLegends-Vita"
+      },
+      {
+        "t": "Documentation",
+        "n": "Installation and requirements",
+        "u": "https://github.com/LAB0ULANGE/BurnoutLegends-Vita#installation"
+      },
+      {
+        "t": "Issues",
+        "n": "Issues",
+        "u": "https://github.com/LAB0ULANGE/BurnoutLegends-Vita/issues"
+      }
+    ],
+    "ic": "https://archive.org/download/psvitaalive-burnout-legends-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-burnout-legends-vita/shot_01.jpg",
+      "https://archive.org/download/psvitaalive-burnout-legends-vita/shot_02.jpg",
+      "https://archive.org/download/psvitaalive-burnout-legends-vita/shot_03.jpg"
+    ],
+    "rp": "https://github.com/LAB0ULANGE/BurnoutLegends-Vita/releases"
+  },
+  {
     "id": "burnoutdominator-vita",
     "tid": "BRND00001",
     "n": "Burnout Dominator 2.0",
@@ -317,6 +549,55 @@
     ]
   },
   {
+    "id": "dungeon-hunter-2",
+    "tid": "PSVDH0002",
+    "n": "Dungeon Hunter 2",
+    "d": "Dungeon Hunter 2 native port for PS Vita via so-loader",
+    "ld": "A native port of Gameloft's Dungeon Hunter 2 (Android) to the PlayStation Vita, built on TheFloW's so-loader technique: the original Android .so libraries are relocated and run directly on the Vita, with a from-scratch FalsoJNI-based bridge standing in for the parts of the Android runtime the game calls into (rendering surface, touch input, asset loading, audio), rendering through vitaGL built from source.\n\n- PsVitaAlive -",
+    "aids": [
+      "metalsyntax"
+    ],
+    "cid": "ports",
+    "sids": [
+      "adventure",
+      "rpg",
+      "strategy"
+    ],
+    "v": "1.2.0",
+    "vd": "2026-12-07",
+    "req": "- No data",
+    "sz": 5091052,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/MetalSyntax/Dungeon-Hunter-2-vita/releases/download/v1.2.0/dungeon_hunter_2.vpk",
+        "sz": 5091052,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/dungeon-hunter-2-ps-vita/Game%20Files.zip",
+        "sz": 667523482,
+        "xp": "ux0:data/",
+        "ips": [
+          "dungeon-hunter-2"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/MetalSyntax/Dungeon-Hunter-2-vita"
+      }
+    ],
+    "ic": "https://archive.org/download/dungeon-hunter-2-ps-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/dungeon-hunter-2-ps-vita/shot0.png"
+    ]
+  },
+  {
     "id": "engram-installer",
     "tid": "ENGR00001",
     "n": "Engram Installer",
@@ -351,6 +632,139 @@
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-engram-installer/engram-installer%20v2.0.vpk",
         "sz": 1489973,
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "fnaf3-ps-vita",
+    "tid": "FNAF30003",
+    "n": "Five Nights at Freddy's 3",
+    "d": "Unofficial native PS Vita port of Five Nights at Freddy's 3 (Android 2.0.4).",
+    "ld": "An unofficial PS Vita port of **Five Nights at Freddy's 3** (Android version 2.0.4).",
+    "aids": [
+      "noxgp"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- This VPK contains no game files. You need your own copy of the FNaF 3 Android APK (version 2.0.4). If you already have ux0:data/fnaf3/game from v1.0.0, just install the new VPK over the old one.\n- Copy the folder fnaf3_data/game to ux0:data/fnaf3/, so you have ux0:data/fnaf3/game/game.ccn.\n- This repository contains no game files. You need your own legally obtained copy of the FNaF 3 Android APK.\n- You need a Vita with HENkaku/Ensō and VitaShell. You also need a PC with Python 3.8+.\n- Copy the data to the Vita. Copy the game folder to ux0:data/fnaf3/, so you end up with ux0:data/fnaf3/game/game.ccn.",
+    "st": "Archive",
+    "v": "1.0.3",
+    "vd": "2026-12-07",
+    "sz": 2450431,
+    "ic": "https://archive.org/download/psvitaalive-fnaf3-ps-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-fnaf3-ps-vita/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1464770260",
+    "su": "https://github.com/noxgp/fnaf3_ps_vita",
+    "rp": "https://github.com/noxgp/fnaf3_ps_vita/releases/tag/v1.0.1",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/noxgp/fnaf3_ps_vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/noxgp/fnaf3_ps_vita/releases/download/v1.0.3/FNaF3_Vita_v1.0.3.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "gangstar-miami-vindication",
+    "tid": "PSVGMV002",
+    "n": "Gangstar Miami Vindication",
+    "d": "Android to PS Vita port of Gameloft's Gangstar Miami Vindication",
+    "ld": "Gangstar Miami Vindication is Gameloft's open-world action game, originally released for Android as Gangstar-Miami-Vindication-HD.apk. This port runs the compiled native library (libGangster2.so) from the Android release directly on the PS Vita's ARM Cortex-A9 processor, using a dynamic loader (soloader) and an Android environment emulation layer (FalsoJNI), with vitaGL providing the GLES 1.1 fixed-function rendering backend. The .so has no JNI_OnLoad/RegisterNatives — every JNI entry point is resolved by symbol name and invoked by hand, following the exact lifecycle order of the real Android Activity/Renderer.",
+    "aids": [
+      "metalsyntax"
+    ],
+    "cid": "ports",
+    "sids": [
+      "open-world",
+      "action",
+      "shooter",
+      "simulation",
+      "strategy",
+      "source-port"
+    ],
+    "v": "0.5.0",
+    "vd": "2026-12-07",
+    "req": "- A PS Vita running Custom Firmware (HENkaku or Enso), firmware 3.60/3.65 or later recommended.\n- kubridge installed as a kernel plugin (ur0:tai/config.txt under *KERNEL).\n- libshacccg.suprx installed in ur0:data/.\n- A legally obtained copy of Gangstar Miami Vindication HD (Gangstar-Miami-Vindication-HD.apk, package com.gameloft.android.TBFV.GloftGMHP.ML).",
+    "sz": 6066351,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/MetalSyntax/Gangstar-Miami-Vindication-Vita/releases/download/v0.5.0/gangstarmiamivindication.vpk",
+        "sz": 6066351,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/gangstar-miami-vindication-ps-vita-port/Game%20Files%20for%20PSVA.zip",
+        "sz": 427609293,
+        "xp": "ux0:data/",
+        "ips": [
+          "gangstarmiamivindication"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/MetalSyntax/Gangstar-Miami-Vindication-Vita"
+      }
+    ],
+    "ic": "https://archive.org/download/gangstar-miami-vindication-ps-vita-port/icon0.png",
+    "ss": [
+      "https://archive.org/download/gangstar-miami-vindication-ps-vita-port/shot0.png"
+    ]
+  },
+  {
+    "id": "gran-turismo-3-vita",
+    "tid": "GTURISMO3",
+    "n": "Gran Turismo 3: A-Spec",
+    "d": "Port of GT3-Revisited, a engine reimplementation of Gran Turismo 3, for PSVita.",
+    "ld": "Port of Gran Turismo 3 A-Spec for PSVita based off GT3 Revisited, an open-source reimplementation of the PS2 game's engine.",
+    "aids": [
+      "rinnegatamante"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- Place the iso file of Gran Turismo 3 A-Spec (SCUS-97102 NTSC-U, or the PBPX-95503 bundle disc) for PS2 named as gt3.iso in ux0:data/gt3r.",
+    "st": "Archive",
+    "v": "1.2",
+    "vd": "2026-12-07",
+    "sz": 10957480,
+    "ic": "https://archive.org/download/psvitaalive-gran-turismo-3-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-gran-turismo-3-vita/shot_01.png",
+      "https://archive.org/download/psvitaalive-gran-turismo-3-vita/shot_02.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1474367297",
+    "su": "https://github.com/Rinnegatamante/Gran-Turismo-3-Vita",
+    "rp": "https://github.com/Rinnegatamante/Gran-Turismo-3-Vita/releases/tag/v.1.1",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Rinnegatamante/Gran-Turismo-3-Vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Rinnegatamante/Gran-Turismo-3-Vita/releases/download/v.1.2/GranTurismo3.vpk",
         "rec": true
       }
     ]
@@ -446,6 +860,56 @@
     ]
   },
   {
+    "id": "kingdom-hearts-re-coded",
+    "tid": "KHRC00001",
+    "n": "Kingdom Hearts RE:CODED",
+    "d": "Port of Decompilation of Kingdom Hearts - RE:CODED to PS VITA",
+    "ld": "An experimental native PS Vita port of the European Nintendo DS release. It recompiles the ARM9 game code from the Re:coded decompilation for Vita and provides a compatibility layer for DS graphics, audio, input, and cartridge access. vitaGL drives rendering on the Vita GPU. The port reads game data from your own cartridge dump at runtime.",
+    "aids": [
+      "ggdrn"
+    ],
+    "cid": "ports",
+    "sids": [
+      "adventure",
+      "strategy",
+      "source-port"
+    ],
+    "v": "0.8.0",
+    "vd": "2026-12-07",
+    "req": "- libshacccg.suprx\n- Create ux0:data/khrecoded/ and copy your own European Nintendo DS ROM dump into it as coded.nds\n- Launch Kingdom Hearts RE:CODED - VITA REMIX from the LiveArea bubble. Press L + R + Select to open the Port Menu.",
+    "sz": 2811650,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/ggdrn/kh-re-coded-vita/releases/download/0.8.0/recoded_v0.8.0.vpk",
+        "sz": 2811650,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/kingdom-hearts-recoded-khrc00001/Game%20Files%20for%20PSVA.zip",
+        "sz": 236453888,
+        "xp": "ux0:data/",
+        "ips": [
+          "khrecoded"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/ggdrn/kh-re-coded-vita"
+      }
+    ],
+    "ic": "https://archive.org/download/kingdom-hearts-recoded-khrc00001/icon0.png",
+    "ss": [
+      "https://archive.org/download/kingdom-hearts-recoded-khrc00001/shot0.png",
+      "https://archive.org/download/kingdom-hearts-recoded-khrc00001/shot1.png"
+    ]
+  },
+  {
     "id": "mkxp-z-vita",
     "tid": "HARDRPG01",
     "n": "HardRPG",
@@ -494,6 +958,65 @@
           "hardrpg/games/PSVitaAlive - EasyRPG TestGame 2000"
         ]
       }
+    ]
+  },
+  {
+    "id": "nfs-carbon",
+    "tid": "NFSCVITA0",
+    "n": "NFS Carbon",
+    "d": "Need for Speed Carbon, on the PS Vita",
+    "ld": "Need for Speed Carbon (PC v1.4) on the PS Vita: static recompilation of your own NFSC.exe with a sceGxm renderer. Unofficial fan port.",
+    "aids": [
+      "swisha33"
+    ],
+    "cid": "ports",
+    "sids": [
+      "racing",
+      "simulation",
+      "source-port"
+    ],
+    "v": "0.6.0",
+    "vd": "2026-12-07",
+    "req": "- PS Vita with HENkaku / Ensō and VitaShell\n- About 5.5 GB free on the memory card\n- CapUnlocker is strongly recommended: it lets the port use the Vita's fourth CPU core.",
+    "sz": 15783043,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Swisha33/NFSCVita/releases/download/v0.6.0/NFSCVita.vpk",
+        "sz": 15783043,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/NFSCVita/Game%20Files%20for%20PSVA.zip",
+        "sz": 4187593114,
+        "xp": "ux0:data/",
+        "ips": [
+          "NFSCVITA"
+        ]
+      },
+      {
+        "t": "Plugin",
+        "n": "CapUnlocker 1.4 (Recommended)",
+        "u": "https://archive.org/download/plugins-ps-vita/CapUnlocker.skprx",
+        "sz": 5222,
+        "xp": "ur0:tai/",
+        "sec": "*KERNEL",
+        "ln": "ur0:tai/CapUnlocker.skprx",
+        "rq": false
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/Swisha33/NFSCVita"
+      }
+    ],
+    "ic": "https://archive.org/download/NFSCVita/icon0.png",
+    "ss": [
+      "https://archive.org/download/NFSCVita/shot0.png"
     ]
   },
   {
@@ -559,9 +1082,9 @@
     ],
     "req": "- The downloads contain no game data. You need your own copy of the game (a PC disc) and the free\n- PS Vita: copy the same four to ux0:data/NFS3/GAME/.\n- NEEDS: a PS Vita or PlayStation TV with HENkaku/Enso and VitaShell, about 500 MB free on ux0:.\n- COPY THE GAME FILES (once)",
     "st": "Archive",
-    "v": "1.3",
+    "v": "1.3.1",
     "vd": "2026-12-07",
-    "sz": 5078134,
+    "sz": 5078291,
     "ic": "https://archive.org/download/psvitaalive-nfs3/icon0.png",
     "ss": [
       "https://archive.org/download/psvitaalive-nfs3/shot_01.png"
@@ -579,7 +1102,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-nfs3/nfs3%20v1.3.vpk",
+        "u": "https://github.com/Buyukcaglar/NFS3/releases/download/v1.3.1/NFS3-v1.3.1-PSVita-nodata.vpk",
         "rec": true
       }
     ]
@@ -622,6 +1145,57 @@
         "u": "https://archive.org/download/psvitaalive-nfsse/nfsse%20v1.6.5.vpk",
         "rec": true
       }
+    ]
+  },
+  {
+    "id": "nova-2-hd",
+    "tid": "PSVNOVA02",
+    "n": "NOVA 2 HD",
+    "d": "Android to PS Vita port of Gameloft's N.O.V.A 2",
+    "ld": "N.O.V.A. 2 is Gameloft's sci-fi first-person shooter, originally released for Android as NOVA-2-HD-v1-0-5.apk (package com.gameloft.android.GAND.GloftN2HP). This port runs the compiled native library (libnova2.so, armeabi-v7a) from the Android release directly on the PS Vita's ARM Cortex-A9 processor, using a dynamic loader (soloader) and an Android environment emulation layer (FalsoJNI), with vitaGL providing the GLES 2.0 rendering backend.",
+    "aids": [
+      "metalsyntax"
+    ],
+    "cid": "ports",
+    "sids": [
+      "action",
+      "fps",
+      "shooter",
+      "strategy",
+      "source-port"
+    ],
+    "v": "1.2.0",
+    "vd": "2026-12-07",
+    "req": "- A PS Vita / PS TV on Custom Firmware (HENkaku / h-encore / Enso), 3.60-3.74.\n- kubridge and FdFix installed as kernel plugins (ur0:tai/config.txt under *KERNEL).\n- libshacccg.suprx installed in ur0:data/ (extraction guide).",
+    "sz": 6113557,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/MetalSyntax/N.O.V.A-2-vita/releases/download/v1.2.0/nova2.vpk",
+        "sz": 6113557,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/n.o.v.a-2-ps-vita-port/Game%20Files%20for%20PSVA.zip",
+        "sz": 849031987,
+        "xp": "ux0:data/",
+        "ips": [
+          "nova2"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/MetalSyntax/N.O.V.A-2-vita"
+      }
+    ],
+    "ic": "https://archive.org/download/n.o.v.a-2-ps-vita-port/icon0.png",
+    "ss": [
+      "https://archive.org/download/n.o.v.a-2-ps-vita-port/shot0.png"
     ]
   },
   {
@@ -744,9 +1318,9 @@
     ],
     "req": "- No boot plugin changes: just install the VPK.\n- Install VitaRecovery_v1.2.3.vpk with VitaShell. No boot plugin changes, so you do not need to reinstall Boot Recovery. \"Enable Unsafe Homebrew\" must stay ticked in HENkaku Settings.\n- You have a basic understanding of PS Vita custom firmware and the risks involved in modifying system files.\n- Boot Recovery: installer for the boot plugins (Install / Update / Uninstall)\n- Safe Mode, Undo Safe Mode (puts back your exact config from before Safe Mode), View & Toggle, Re-enable All (turns on every plugin), Reset to Minimal (old config kept as config.txt.before_reset), Backup / Restore config.\n- Back Up Layout: copies ur0:shell/db/app.db to ux0:data/vita_recovery/layout/app.db and checks the copy before it replaces the old backup. The backup before it is kept too (\"Older\"). Nothing is rotated if the layout hasn't changed.\n- Restore Latest Backup / Restore Older Backup: builds the restored layout on a copy (the live database is never edited), shows what will happen, then restarts the Vita. Early in the next boot the boot plugin swaps it in and keeps the replaced database as ur0:shell/db/app.db.prelayout. Apps no longer installed are skipped; apps installed after the backup are added after the last bubble.\n- Requires Ensō and the current boot plugin. Uses the Vita's own SQLite module.\n- Checks this GitHub repository for the latest release and downloads the .vpk to ux0:downloads/ with a SHA-256 check. You install it yourself with VitaShell. Uses its own HTTPS client (mbedTLS with bundled root certificates) because the Vita's built-in SSL cannot connect to GitHub on older firmware.\n- Jailbreak required: HENkaku / h-encore / h-encore2 on firmware 3.60–3.74. Boot-time recovery (hold R), Rebuild Database and Home Screen Layout restore need Ensō.\n- Since v1.1.9 the app is \"unsafe\" homebrew: tick HENkaku Settings → Enable Unsafe Homebrew (VitaShell needs the same setting). It can then read every drive, but only writes to user storage; system drives (os0: vs0: sa0: pd0: tm0: ud0: vd0:) stay read-only.\n- sceAppMgrLaunchAppByUri needs SceShell to be running, so it cannot be called from the kernel plugin. The kernel plugin only checks the buttons early in boot and writes a flag file. The user plugin runs inside SceShell, reads the flag and launches the app.",
     "st": "Archive",
-    "v": "1.2.5",
+    "v": "1.2.6",
     "vd": "2026-12-07",
-    "sz": 609899,
+    "sz": 776426,
     "ic": "https://archive.org/download/psvitaalive-ps-vita-recovery-menu-project/icon0.png",
     "ss": [
       "https://archive.org/download/psvitaalive-ps-vita-recovery-menu-project/shot_01.png",
@@ -765,7 +1339,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-ps-vita-recovery-menu-project/ps-vita-recovery-menu-project%20v1.2.5.vpk",
+        "u": "https://github.com/DrinkingSubset/PS-Vita-Recovery-Menu-Project/releases/download/v1.2.6/VitaRecovery_v1.2.6.vpk",
         "rec": true
       }
     ]
@@ -815,6 +1389,138 @@
         "u": "https://archive.org/download/psvitaalive-rayman-fiesta-run-vita/29%20-%20Rayman-Fiesta-Run%201.2.3%20-%20Game%20Files%20for%20PSVA.zip",
         "sz": 134541294,
         "xp": "ux0:"
+      }
+    ]
+  },
+  {
+    "id": "retrovault-vita",
+    "tid": "RETROVLT1",
+    "n": "RetroVault Vita",
+    "d": "Native PS Vita game library with integrated emulation for nine classic systems, offline game information, optional cover search, save states, and local profiles. Bring your own games.",
+    "ld": "Browse a personal game library, customize covers, and launch supported games from RetroVault. It includes offline metadata, optional online lookup, screenshots, save states, and local profiles that do not require an account. Nintendo DS remains a preview backend. Version 1.23 includes the corrected native updater and profile-save handling.",
+    "aids": [
+      "humpelfunftel"
+    ],
+    "cid": "emulators",
+    "sids": [
+      "multi-system"
+    ],
+    "req": "- Homebrew-enabled PS Vita and your own legally obtained ROMs. No ROMs or dumped BIOS are included.\n- Before updating, fully close RetroVault and back up ux0:data/RetroVault/. Install the corrected VPK over the existing bubble with VitaShell; do not uninstall or erase your user data. The in-app updater does not offer a reinstall of the same version.\n- Nintendo DS is experimental and requires kubridge 0.3.1 or newer and libshacccg.suprx, installed separately.",
+    "st": "Verified",
+    "v": "1.24",
+    "vd": "2026-12-07",
+    "sz": 70831620,
+    "ic": "https://archive.org/download/psvitaalive-retrovault-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-retrovault-vita/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1480403266",
+    "su": "https://github.com/Humpelfunftel/RetroVault-Vita",
+    "rp": "https://github.com/Humpelfunftel/RetroVault-Vita/releases/tag/v1.23",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Humpelfunftel/RetroVault-Vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Humpelfunftel/RetroVault-Vita/releases/download/v1.24/RetroVaultBeta-1.24.vpk",
+        "rec": true,
+        "sz": 70831620
+      }
+    ]
+  },
+  {
+    "id": "sacred-odyssey",
+    "tid": "PSVSOTROA",
+    "n": "Sacred Odyssey",
+    "d": "Android to PS Vita port of Gameloft's Sacred Odyssey",
+    "ld": "Native port of Sacred Odyssey: Rise of Ayden (Android, com.gameloft.android.ANMP.GloftSOHP.ML, Gameloft Glitch engine) to the PS Vita. Runs the original libsacredodyssey.so unmodified through a SoLoader + FalsoJNI bridge — no game logic was reimplemented, only the Android/JNI/OpenGL ES layer underneath it.",
+    "aids": [
+      "metalsyntax"
+    ],
+    "cid": "ports",
+    "sids": [
+      "adventure",
+      "rpg",
+      "strategy",
+      "source-port"
+    ],
+    "v": "1.0.3",
+    "vd": "2026-12-07",
+    "req": "- A PS Vita or PSTV on Henkaku/Ensō (or h-encore²/rejuvenate on recent firmware).\n- kubridge installed (kubridge.skprx) — explicitly checked at boot, see source/utils/init.c.\n- libshacccg.suprx installed (required by any homebrew using vitaGL/SceShaccCg to compile GLSL shaders at runtime).",
+    "sz": 2235897,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/MetalSyntax/Sacred-Odyssey-vita/releases/download/v1.0.3/sacredodyssey.vpk",
+        "sz": 2235897,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/sacred-odyssey-rise-of-ayden-ps-vita-port/Game%20Files%20for%20PSVA.zip",
+        "sz": 670983782,
+        "xp": "ux0:data/",
+        "ips": [
+          "sacredodyssey"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/MetalSyntax/Sacred-Odyssey-vita"
+      }
+    ],
+    "ic": "https://archive.org/download/sacred-odyssey-rise-of-ayden-ps-vita-port/icon0.png",
+    "ss": [
+      "https://archive.org/download/sacred-odyssey-rise-of-ayden-ps-vita-port/shot0.png"
+    ]
+  },
+  {
+    "id": "uae4all2-hd-vita",
+    "tid": "UAE4ALLHD",
+    "n": "UAE4All2 HD",
+    "d": "A cleaned PlayStation Vita build of UAE4ALL2 HD, an Amiga emulator based on the UAE4ALL2 project.",
+    "ld": "A cleaned PlayStation Vita build of UAE4ALL2 HD, an Amiga emulator based on the UAE4ALL2 project.",
+    "aids": [
+      "theherogac"
+    ],
+    "cid": "emulators",
+    "sids": [
+      "amiga",
+      "commodore"
+    ],
+    "req": "- Copy legally obtained Kickstart ROMs to:\n- Copy Amiga disk images to a folder on ux0: or uma0:.\n- For the CD32 preset, both ROMs are required:\n- Copy the .lha files to any accessible folder on your Vita (ux0: or uma0:).",
+    "st": "Archive",
+    "v": "1.17",
+    "vd": "2026-12-07",
+    "sz": 8251463,
+    "ic": "https://archive.org/download/psvitaalive-uae4all2-hd-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-uae4all2-hd-vita/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1335918227",
+    "su": "https://github.com/theheroGAC/UAE4ALL2-HD-VITA",
+    "rp": "https://github.com/theheroGAC/UAE4ALL2-HD-VITA/releases/tag/1.14",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/theheroGAC/UAE4ALL2-HD-VITA"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/theheroGAC/UAE4ALL2-HD-VITA/releases/download/1.17/uae4all2hd.vpk",
+        "rec": true
       }
     ]
   },
@@ -1001,6 +1707,57 @@
     "ic": "https://archive.org/download/zenonia-3-psvita/icon0.png",
     "ss": [
       "https://archive.org/download/zenonia-3-psvita/pic0.png"
+    ]
+  },
+  {
+    "id": "zenonia5-psvita-port",
+    "tid": "PSVZ5I001",
+    "n": "Zenonia 5",
+    "d": "Unofficial iOS-to-PS Vita wrapper port of Zenonia 5: Wheel of Destiny (Mach-O loader)",
+    "ld": "Zenonia 5: Wheel of Destiny · PS Vita Port",
+    "aids": [
+      "metalsyntax"
+    ],
+    "cid": "ports",
+    "sids": [
+      "rpg"
+    ],
+    "req": "- Enso 3.60/3.65, kubridge.skprx in ur0:tai/config.txt (KERNEL), libshacccg.suprx in ur0:data/ (ShaRKBR33D).\n- Game Files: a decrypted Zenonia 5 1.1.3 IPA (cryptid 0). On a PC with Python 3 (+ capstone) and ffmpeg, clone this repo, extract Payload/Zenonia5.app/ and run:\n- Copy to the Vita (ux0:data/zenonia5ios/), plus extras/controls.txt:\n- This software does NOT contain original game code, binaries, copyrighted graphics, or game assets. The authors do not promote or condone piracy in any way. To play, you must provide your own legally obtained, decrypted copy of the iOS .ipa.\n- > Game files are never distributed. You always need your own legally obtained copy of the game.",
+    "st": "Archive",
+    "v": "0.3",
+    "vd": "2026-12-07",
+    "sz": 3522610,
+    "ic": "https://archive.org/download/psvitaalive-zenonia5-psvita-port/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-zenonia5-psvita-port/shot_01.png",
+      "https://archive.org/download/psvitaalive-zenonia5-psvita-port/shot_02.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1454641834",
+    "su": "https://github.com/MetalSyntax/Zenonia5-psvita-port",
+    "rp": "https://github.com/MetalSyntax/Zenonia5-psvita-port/releases/tag/v0.2",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/MetalSyntax/Zenonia5-psvita-port"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/MetalSyntax/Zenonia5-psvita-port/releases/download/v0.3/zenonia5ios.vpk",
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/psvitaalive-zenonia5-psvita-port/11%20-%20Zenonia5-psvita-port%201.1.3%20-%20Game%20Files%20for%20PSVA.zip",
+        "sz": 77043014,
+        "xp": "ux0:data/",
+        "ips": [
+          "zenonia5ios"
+        ]
+      }
     ]
   },
   {
@@ -1226,46 +1983,6 @@
     "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/ports.png",
     "ss": [
       "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/ports.png"
-    ]
-  },
-  {
-    "id": "fnaf3-ps-vita",
-    "tid": "FNAF30003",
-    "n": "Five Nights at Freddy's 3",
-    "d": "Unofficial native PS Vita port of Five Nights at Freddy's 3 (Android 2.0.4).",
-    "ld": "An unofficial PS Vita port of **Five Nights at Freddy's 3** (Android version 2.0.4).",
-    "aids": [
-      "noxgp"
-    ],
-    "cid": "ports",
-    "sids": [
-      "other"
-    ],
-    "req": "- This VPK contains no game files. You need your own copy of the FNaF 3 Android APK (version 2.0.4). If you already have ux0:data/fnaf3/game from v1.0.0, just install the new VPK over the old one.\n- Copy the folder fnaf3_data/game to ux0:data/fnaf3/, so you have ux0:data/fnaf3/game/game.ccn.\n- This repository contains no game files. You need your own legally obtained copy of the FNaF 3 Android APK.\n- You need a Vita with HENkaku/Ensō and VitaShell. You also need a PC with Python 3.8+.\n- Copy the data to the Vita. Copy the game folder to ux0:data/fnaf3/, so you end up with ux0:data/fnaf3/game/game.ccn.",
-    "st": "Archive",
-    "v": "1.0.2",
-    "vd": "2026-12-06",
-    "sz": 2449843,
-    "ic": "https://archive.org/download/psvitaalive-fnaf3-ps-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-fnaf3-ps-vita/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1464770260",
-    "su": "https://github.com/noxgp/fnaf3_ps_vita",
-    "rp": "https://github.com/noxgp/fnaf3_ps_vita/releases/tag/v1.0.1",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/noxgp/fnaf3_ps_vita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-fnaf3-ps-vita/fnaf3-ps-vita%20v1.0.2.vpk",
-        "rec": true
-      }
     ]
   },
   {
@@ -1810,47 +2527,6 @@
     ]
   },
   {
-    "id": "uae4all2-hd-vita",
-    "tid": "UAE4ALLHD",
-    "n": "UAE4All2 HD",
-    "d": "A cleaned PlayStation Vita build of UAE4ALL2 HD, an Amiga emulator based on the UAE4ALL2 project.",
-    "ld": "A cleaned PlayStation Vita build of UAE4ALL2 HD, an Amiga emulator based on the UAE4ALL2 project.",
-    "aids": [
-      "theherogac"
-    ],
-    "cid": "emulators",
-    "sids": [
-      "amiga",
-      "commodore"
-    ],
-    "req": "- Copy legally obtained Kickstart ROMs to:\n- Copy Amiga disk images to a folder on ux0: or uma0:.\n- For the CD32 preset, both ROMs are required:\n- Copy the .lha files to any accessible folder on your Vita (ux0: or uma0:).",
-    "st": "Archive",
-    "v": "1.15",
-    "vd": "2026-12-06",
-    "sz": 8241993,
-    "ic": "https://archive.org/download/psvitaalive-uae4all2-hd-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-uae4all2-hd-vita/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1335918227",
-    "su": "https://github.com/theheroGAC/UAE4ALL2-HD-VITA",
-    "rp": "https://github.com/theheroGAC/UAE4ALL2-HD-VITA/releases/tag/1.14",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/theheroGAC/UAE4ALL2-HD-VITA"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-uae4all2-hd-vita/uae4all2-hd-vita%20v1.15.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
     "id": "vitaflux",
     "tid": "VITAFLUX",
     "n": "vitaflux",
@@ -2156,50 +2832,6 @@
     "si": "gh:1482943402",
     "su": "https://github.com/arielxflores/DBZ-Infinite-World-Vita",
     "rp": "https://github.com/arielxflores/DBZ-Infinite-World-Vita/releases/tag/v1.1"
-  },
-  {
-    "id": "emustation",
-    "tid": "EMUS00001",
-    "n": "EmuStation",
-    "d": "A console-style emulator frontend for the PS Vita, built on libretro cores.",
-    "ld": "A modern retro-emulation frontend for the PlayStation Vita. Pick a system, pick a game, play. It has save states with thumbnails, resume-where-you-left-off, sharp pixel scaling, per-system settings, themes and accent colours. Everything on screen, the menus and the in-game quick menu, is built on Astro, the shared design system for these Vita apps.",
-    "aids": [
-      "dadcapgamer"
-    ],
-    "cid": "emulators",
-    "sids": [
-      "game-boy-advance",
-      "game-boy-color",
-      "snes",
-      "nes",
-      "genesis"
-    ],
-    "req": "- Copy your games to ux0:data/EmuStation/roms/<system>/ (folders: nes snes gb gbc gba sms gg md). ux0:roms/<system>/ is scanned too.\n- Copy your games to ux0:data/EmuStation/roms/<system>/, for example roms/gba/, roms/snes/,\n- BIOS files, where a core needs one (such as gba_bios.bin for accurate GBA), go in\n- the log, ux0:data/EmuStation/log.txt (VitaShell's FTP server is the quickest way to copy it).",
-    "st": "Archive",
-    "v": "0.9.1",
-    "vd": "2026-12-05",
-    "sz": 28033124,
-    "ic": "https://archive.org/download/psvitaalive-emustation/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-emustation/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1482848887",
-    "su": "https://github.com/dadcapgamer/EmuStation",
-    "rp": "https://github.com/dadcapgamer/EmuStation/releases/tag/v0.9.0",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/dadcapgamer/EmuStation"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-emustation/emustation%20v0.9.1.vpk",
-        "rec": true
-      }
-    ]
   },
   {
     "id": "engstrom",
@@ -2606,47 +3238,6 @@
     "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/ports.png"
   },
   {
-    "id": "retrovault-vita",
-    "tid": "RETROVLT1",
-    "n": "RetroVault Vita",
-    "d": "Native PS Vita game library with integrated emulation for nine classic systems, offline game information, optional cover search, save states, and local profiles. Bring your own games.",
-    "ld": "Browse a personal game library, customize covers, and launch supported games from RetroVault. It includes offline metadata, optional online lookup, screenshots, save states, and local profiles that do not require an account. Nintendo DS remains a preview backend. Version 1.23 includes the corrected native updater and profile-save handling.",
-    "aids": [
-      "humpelfunftel"
-    ],
-    "cid": "emulators",
-    "sids": [
-      "multi-system"
-    ],
-    "req": "- Homebrew-enabled PS Vita and your own legally obtained ROMs. No ROMs or dumped BIOS are included.\n- Before updating, fully close RetroVault and back up ux0:data/RetroVault/. Install the corrected VPK over the existing bubble with VitaShell; do not uninstall or erase your user data. The in-app updater does not offer a reinstall of the same version.\n- Nintendo DS is experimental and requires kubridge 0.3.1 or newer and libshacccg.suprx, installed separately.",
-    "st": "Verified",
-    "v": "1.23",
-    "vd": "2026-12-05",
-    "sz": 70771801,
-    "ic": "https://archive.org/download/psvitaalive-retrovault-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-retrovault-vita/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1480403266",
-    "su": "https://github.com/Humpelfunftel/RetroVault-Vita",
-    "rp": "https://github.com/Humpelfunftel/RetroVault-Vita/releases/tag/v1.23",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/Humpelfunftel/RetroVault-Vita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-retrovault-vita/retrovault-vita%20v1.23.vpk",
-        "rec": true,
-        "sz": 70771801
-      }
-    ]
-  },
-  {
     "id": "visincy",
     "tid": "VISN00001",
     "n": "Visincy",
@@ -2966,65 +3557,6 @@
     "ic": "https://archive.org/download/psvitaalive-metroid-prime-ps-vita/icon0.png",
     "ss": [
       "https://archive.org/download/psvitaalive-metroid-prime-ps-vita/shot0.png"
-    ]
-  },
-  {
-    "id": "nfs-carbon",
-    "tid": "NFSCVITA0",
-    "n": "NFS Carbon",
-    "d": "Need for Speed Carbon, on the PS Vita",
-    "ld": "Need for Speed Carbon (PC v1.4) on the PS Vita: static recompilation of your own NFSC.exe with a sceGxm renderer. Unofficial fan port.",
-    "aids": [
-      "swisha33"
-    ],
-    "cid": "ports",
-    "sids": [
-      "racing",
-      "simulation",
-      "source-port"
-    ],
-    "v": "0.5.0",
-    "vd": "2026-12-04",
-    "req": "- PS Vita with HENkaku / Ensō and VitaShell\n- About 5.5 GB free on the memory card\n- CapUnlocker is strongly recommended: it lets the port use the Vita's fourth CPU core.",
-    "sz": 15590349,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/NFSCVita/nfs-carbon%20v0.5.0.vpk",
-        "sz": 15590349,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/NFSCVita/Game%20Files%20for%20PSVA.zip",
-        "sz": 4187593114,
-        "xp": "ux0:data/",
-        "ips": [
-          "NFSCVITA"
-        ]
-      },
-      {
-        "t": "Plugin",
-        "n": "CapUnlocker 1.4 (Recommended)",
-        "u": "https://archive.org/download/plugins-ps-vita/CapUnlocker.skprx",
-        "sz": 5222,
-        "xp": "ur0:tai/",
-        "sec": "*KERNEL",
-        "ln": "ur0:tai/CapUnlocker.skprx",
-        "rq": false
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/Swisha33/NFSCVita"
-      }
-    ],
-    "ic": "https://archive.org/download/NFSCVita/icon0.png",
-    "ss": [
-      "https://archive.org/download/NFSCVita/shot0.png"
     ]
   },
   {
@@ -3970,97 +4502,6 @@
         "u": "https://archive.org/download/psvitaalive-fnaf2-ps-vita/fnaf2-ps-vita%20v1.0.4.vpk",
         "rec": true
       }
-    ]
-  },
-  {
-    "id": "gran-turismo-3-vita",
-    "tid": "GTURISMO3",
-    "n": "Gran Turismo 3: A-Spec",
-    "d": "Port of GT3-Revisited, a engine reimplementation of Gran Turismo 3, for PSVita.",
-    "ld": "Port of Gran Turismo 3 A-Spec for PSVita based off GT3 Revisited, an open-source reimplementation of the PS2 game's engine.",
-    "aids": [
-      "rinnegatamante"
-    ],
-    "cid": "ports",
-    "sids": [
-      "other"
-    ],
-    "req": "- Place the iso file of Gran Turismo 3 A-Spec (SCUS-97102 NTSC-U, or the PBPX-95503 bundle disc) for PS2 named as gt3.iso in ux0:data/gt3r.",
-    "st": "Archive",
-    "v": "v.1.1",
-    "vd": "2026-12-02",
-    "sz": 10837626,
-    "ic": "https://archive.org/download/psvitaalive-gran-turismo-3-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-gran-turismo-3-vita/shot_01.png",
-      "https://archive.org/download/psvitaalive-gran-turismo-3-vita/shot_02.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1474367297",
-    "su": "https://github.com/Rinnegatamante/Gran-Turismo-3-Vita",
-    "rp": "https://github.com/Rinnegatamante/Gran-Turismo-3-Vita/releases/tag/v.1.1",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/Rinnegatamante/Gran-Turismo-3-Vita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-gran-turismo-3-vita/gran-turismo-3-vita%20v.1.1.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
-    "id": "kingdom-hearts-re-coded",
-    "tid": "KHRC00001",
-    "n": "Kingdom Hearts RE:CODED",
-    "d": "Port of Decompilation of Kingdom Hearts - RE:CODED to PS VITA",
-    "ld": "An experimental native PS Vita port of the European Nintendo DS release. It recompiles the ARM9 game code from the Re:coded decompilation for Vita and provides a compatibility layer for DS graphics, audio, input, and cartridge access. vitaGL drives rendering on the Vita GPU. The port reads game data from your own cartridge dump at runtime.",
-    "aids": [
-      "ggdrn"
-    ],
-    "cid": "ports",
-    "sids": [
-      "adventure",
-      "strategy",
-      "source-port"
-    ],
-    "v": "0.7.1",
-    "vd": "2026-12-02",
-    "req": "- libshacccg.suprx\n- Create ux0:data/khrecoded/ and copy your own European Nintendo DS ROM dump into it as coded.nds\n- Launch Kingdom Hearts RE:CODED - VITA REMIX from the LiveArea bubble. Press L + R + Select to open the Port Menu.",
-    "sz": 2800074,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/kingdom-hearts-recoded-khrc00001/kingdom-hearts-re-coded%20v0.7.1.vpk",
-        "sz": 2800074,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/kingdom-hearts-recoded-khrc00001/Game%20Files%20for%20PSVA.zip",
-        "sz": 236453888,
-        "xp": "ux0:data/",
-        "ips": [
-          "khrecoded"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/ggdrn/kh-re-coded-vita"
-      }
-    ],
-    "ic": "https://archive.org/download/kingdom-hearts-recoded-khrc00001/icon0.png",
-    "ss": [
-      "https://archive.org/download/kingdom-hearts-recoded-khrc00001/shot0.png",
-      "https://archive.org/download/kingdom-hearts-recoded-khrc00001/shot1.png"
     ]
   },
   {
@@ -7954,109 +8395,6 @@
     ]
   },
   {
-    "id": "gangstar-miami-vindication",
-    "tid": "PSVGMV002",
-    "n": "Gangstar Miami Vindication",
-    "d": "Android to PS Vita port of Gameloft's Gangstar Miami Vindication",
-    "ld": "Gangstar Miami Vindication is Gameloft's open-world action game, originally released for Android as Gangstar-Miami-Vindication-HD.apk. This port runs the compiled native library (libGangster2.so) from the Android release directly on the PS Vita's ARM Cortex-A9 processor, using a dynamic loader (soloader) and an Android environment emulation layer (FalsoJNI), with vitaGL providing the GLES 1.1 fixed-function rendering backend. The .so has no JNI_OnLoad/RegisterNatives — every JNI entry point is resolved by symbol name and invoked by hand, following the exact lifecycle order of the real Android Activity/Renderer.",
-    "aids": [
-      "metalsyntax"
-    ],
-    "cid": "ports",
-    "sids": [
-      "open-world",
-      "action",
-      "shooter",
-      "simulation",
-      "strategy",
-      "source-port"
-    ],
-    "v": "0.4.0",
-    "vd": "2026-11-23",
-    "req": "- A PS Vita running Custom Firmware (HENkaku or Enso), firmware 3.60/3.65 or later recommended.\n- kubridge installed as a kernel plugin (ur0:tai/config.txt under *KERNEL).\n- libshacccg.suprx installed in ur0:data/.\n- A legally obtained copy of Gangstar Miami Vindication HD (Gangstar-Miami-Vindication-HD.apk, package com.gameloft.android.TBFV.GloftGMHP.ML).",
-    "sz": 2339815,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/gangstar-miami-vindication-ps-vita-port/gangstar-miami-vindication%20v0.4.0.vpk",
-        "sz": 2339815,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/gangstar-miami-vindication-ps-vita-port/Game%20Files%20for%20PSVA.zip",
-        "sz": 427609293,
-        "xp": "ux0:data/",
-        "ips": [
-          "gangstarmiamivindication"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/MetalSyntax/Gangstar-Miami-Vindication-Vita"
-      }
-    ],
-    "ic": "https://archive.org/download/gangstar-miami-vindication-ps-vita-port/icon0.png",
-    "ss": [
-      "https://archive.org/download/gangstar-miami-vindication-ps-vita-port/shot0.png"
-    ]
-  },
-  {
-    "id": "nova-2-hd",
-    "tid": "PSVNOVA02",
-    "n": "NOVA 2 HD",
-    "d": "Android to PS Vita port of Gameloft's N.O.V.A 2",
-    "ld": "N.O.V.A. 2 is Gameloft's sci-fi first-person shooter, originally released for Android as NOVA-2-HD-v1-0-5.apk (package com.gameloft.android.GAND.GloftN2HP). This port runs the compiled native library (libnova2.so, armeabi-v7a) from the Android release directly on the PS Vita's ARM Cortex-A9 processor, using a dynamic loader (soloader) and an Android environment emulation layer (FalsoJNI), with vitaGL providing the GLES 2.0 rendering backend.",
-    "aids": [
-      "metalsyntax"
-    ],
-    "cid": "ports",
-    "sids": [
-      "action",
-      "fps",
-      "shooter",
-      "strategy",
-      "source-port"
-    ],
-    "v": "1.1",
-    "vd": "2026-11-23",
-    "req": "- A PS Vita / PS TV on Custom Firmware (HENkaku / h-encore / Enso), 3.60-3.74.\n- kubridge and FdFix installed as kernel plugins (ur0:tai/config.txt under *KERNEL).\n- libshacccg.suprx installed in ur0:data/ (extraction guide).",
-    "sz": 2069864,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/n.o.v.a-2-ps-vita-port/nova-2-hd%20v1.1.vpk",
-        "sz": 2069864,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/n.o.v.a-2-ps-vita-port/Game%20Files%20for%20PSVA.zip",
-        "sz": 849031987,
-        "xp": "ux0:data/",
-        "ips": [
-          "nova2"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/MetalSyntax/N.O.V.A-2-vita"
-      }
-    ],
-    "ic": "https://archive.org/download/n.o.v.a-2-ps-vita-port/icon0.png",
-    "ss": [
-      "https://archive.org/download/n.o.v.a-2-ps-vita-port/shot0.png"
-    ]
-  },
-  {
     "id": "pes6-vita",
     "tid": "PESV00006",
     "n": "PES6 Vita",
@@ -10206,57 +10544,6 @@
     ]
   },
   {
-    "id": "zenonia5-psvita-port",
-    "tid": "PSVZ5I001",
-    "n": "Zenonia 5",
-    "d": "Unofficial iOS-to-PS Vita wrapper port of Zenonia 5: Wheel of Destiny (Mach-O loader)",
-    "ld": "Zenonia 5: Wheel of Destiny · PS Vita Port",
-    "aids": [
-      "metalsyntax"
-    ],
-    "cid": "ports",
-    "sids": [
-      "rpg"
-    ],
-    "req": "- Enso 3.60/3.65, kubridge.skprx in ur0:tai/config.txt (KERNEL), libshacccg.suprx in ur0:data/ (ShaRKBR33D).\n- Game Files: a decrypted Zenonia 5 1.1.3 IPA (cryptid 0). On a PC with Python 3 (+ capstone) and ffmpeg, clone this repo, extract Payload/Zenonia5.app/ and run:\n- Copy to the Vita (ux0:data/zenonia5ios/), plus extras/controls.txt:\n- This software does NOT contain original game code, binaries, copyrighted graphics, or game assets. The authors do not promote or condone piracy in any way. To play, you must provide your own legally obtained, decrypted copy of the iOS .ipa.\n- > Game files are never distributed. You always need your own legally obtained copy of the game.",
-    "st": "Archive",
-    "v": "0.2",
-    "vd": "2026-11-18",
-    "sz": 2904106,
-    "ic": "https://archive.org/download/psvitaalive-zenonia5-psvita-port/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-zenonia5-psvita-port/shot_01.png",
-      "https://archive.org/download/psvitaalive-zenonia5-psvita-port/shot_02.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1454641834",
-    "su": "https://github.com/MetalSyntax/Zenonia5-psvita-port",
-    "rp": "https://github.com/MetalSyntax/Zenonia5-psvita-port/releases/tag/v0.2",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/MetalSyntax/Zenonia5-psvita-port"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-zenonia5-psvita-port/zenonia5-psvita-port%20v0.2.vpk",
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/psvitaalive-zenonia5-psvita-port/11%20-%20Zenonia5-psvita-port%201.1.3%20-%20Game%20Files%20for%20PSVA.zip",
-        "sz": 77043014,
-        "xp": "ux0:data/",
-        "ips": [
-          "zenonia5ios"
-        ]
-      }
-    ]
-  },
-  {
     "id": "psv-cleaner",
     "tid": "CLEAN0000",
     "n": "Psv Cleaner",
@@ -11151,56 +11438,6 @@
         "rec": true
       }
     ]
-  },
-  {
-    "id": "burnout-legends-vita",
-    "tid": "BRNG00001",
-    "n": "Burnout Legends 2.0",
-    "d": "Native PS Vita port of Burnout Legends (PSP), with new rewards and custom soundtracks.",
-    "ld": "A native PS Vita port of Burnout Legends (PSP). Not an emulator: the game's PSP executable is statically recompiled to ARM, with a vitaGL renderer, sound, movies and saves rebuilt for the Vita. Races run in HD (960x544) at 30 fps. Version 2.0 adds a BONUS 2.0 menu with new rewards to earn in the game: Collector cars for the Signature Takedowns, new car colours for the Takedown trophies, 10 visual filters for the Special Events, and Heavyweights in Single Event for the Crash Headlines. Custom soundtracks: MP3 files put in ux0:data/burnout/musique_perso/ appear in EA GAMES TRAX. PSP/Adrenaline saves are used directly. No game file is included: the first launch installs the game from the player's own ISO/CSO (European ULES00125 or US ULUS10025 version).",
-    "aids": [
-      "lab0ulange"
-    ],
-    "cid": "ports",
-    "sids": [
-      "racing"
-    ],
-    "v": "0.0.3",
-    "vd": "2026-11-14",
-    "req": "- libshacccg.suprx\n- Your own Burnout Legends ISO/CSO: EU (ULES00125) or US (ULUS10025) in ux0:pspemu/ISO/ (the first launch installs the game from it, about 10 minutes)\n- About 700 MB free on ux0:",
-    "sz": 38469483,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-burnout-legends-vita/burnout-legends-vita%20v0.0.3.vpk",
-        "sz": 38469483,
-        "rec": true
-      },
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/LAB0ULANGE/BurnoutLegends-Vita"
-      },
-      {
-        "t": "Documentation",
-        "n": "Installation and requirements",
-        "u": "https://github.com/LAB0ULANGE/BurnoutLegends-Vita#installation"
-      },
-      {
-        "t": "Issues",
-        "n": "Issues",
-        "u": "https://github.com/LAB0ULANGE/BurnoutLegends-Vita/issues"
-      }
-    ],
-    "ic": "https://archive.org/download/psvitaalive-burnout-legends-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-burnout-legends-vita/shot_01.jpg",
-      "https://archive.org/download/psvitaalive-burnout-legends-vita/shot_02.jpg",
-      "https://archive.org/download/psvitaalive-burnout-legends-vita/shot_03.jpg"
-    ],
-    "rp": "https://github.com/LAB0ULANGE/BurnoutLegends-Vita/releases"
   },
   {
     "id": "kotor-ii",
@@ -13957,52 +14194,6 @@
       "https://archive.org/download/ultimate-spider-man-vita/shot0.png",
       "https://archive.org/download/ultimate-spider-man-vita/shot2.jpg"
     ]
-  },
-  {
-    "id": "zenonia-4-vita",
-    "tid": "PSVZ00004",
-    "n": "Zenonia 4 Vita",
-    "d": "Port of Zenonia 4 for PSVita.",
-    "ld": "ZENONIA 4: Return of the Legend is an action RPG developed and published by Gamevil. This is a port of the Android version for PSVita.\n\n- PsVitaAlive -",
-    "aids": [
-      "metalsyntax"
-    ],
-    "cid": "ports",
-    "sids": [
-      "rpg"
-    ],
-    "v": "1.2.0",
-    "vd": "2026-11-06",
-    "req": "- libshacccg.suprx\n- kubridge.skprx\n- Game Data Files: Android",
-    "sz": 1689263,
-    "st": "Legacy",
-    "ic": "https://archive.org/download/psvitaalive-zenonia-4-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-zenonia-4-vita/shot_01.png"
-    ],
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-zenonia-4-vita/zenonia-4-vita%20v1.2.0.vpk",
-        "rec": true
-      },
-      {
-        "t": "Official Website",
-        "n": "Release Page",
-        "u": "https://github.com/MetalSyntax/Zenonia4-psvita-port/releases"
-      },
-      {
-        "t": "Repository",
-        "n": "Repositorio",
-        "u": "https://github.com/MetalSyntax/Zenonia4-psvita-port"
-      }
-    ],
-    "sn": "VitaDB",
-    "si": "1463",
-    "su": "https://github.com/MetalSyntax/Zenonia4-psvita-port",
-    "rp": "https://github.com/MetalSyntax/Zenonia4-psvita-port/releases",
-    "ua": "2026-08-15T09:57:03.725442+00:00"
   },
   {
     "id": "asphalt-4-elite-racing-vita",
@@ -20824,56 +21015,6 @@
     ]
   },
   {
-    "id": "sacred-odyssey",
-    "tid": "PSVSOTROA",
-    "n": "Sacred Odyssey",
-    "d": "Android to PS Vita port of Gameloft's Sacred Odyssey",
-    "ld": "Native port of Sacred Odyssey: Rise of Ayden (Android, com.gameloft.android.ANMP.GloftSOHP.ML, Gameloft Glitch engine) to the PS Vita. Runs the original libsacredodyssey.so unmodified through a SoLoader + FalsoJNI bridge — no game logic was reimplemented, only the Android/JNI/OpenGL ES layer underneath it.",
-    "aids": [
-      "metalsyntax"
-    ],
-    "cid": "ports",
-    "sids": [
-      "adventure",
-      "rpg",
-      "strategy",
-      "source-port"
-    ],
-    "v": "1.0.2",
-    "vd": "2026-09-29",
-    "req": "- A PS Vita or PSTV on Henkaku/Ensō (or h-encore²/rejuvenate on recent firmware).\n- kubridge installed (kubridge.skprx) — explicitly checked at boot, see source/utils/init.c.\n- libshacccg.suprx installed (required by any homebrew using vitaGL/SceShaccCg to compile GLSL shaders at runtime).",
-    "sz": 1258291,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/sacred-odyssey-rise-of-ayden-ps-vita-port/sacredodyssey%20v1.0.2.vpk",
-        "sz": 1258291,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/sacred-odyssey-rise-of-ayden-ps-vita-port/Game%20Files%20for%20PSVA.zip",
-        "sz": 670983782,
-        "xp": "ux0:data/",
-        "ips": [
-          "sacredodyssey"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/MetalSyntax/Sacred-Odyssey-vita"
-      }
-    ],
-    "ic": "https://archive.org/download/sacred-odyssey-rise-of-ayden-ps-vita-port/icon0.png",
-    "ss": [
-      "https://archive.org/download/sacred-odyssey-rise-of-ayden-ps-vita-port/shot0.png"
-    ]
-  },
-  {
     "id": "asphalt-5",
     "tid": "ASPHALT05",
     "n": "Asphalt 5",
@@ -21646,55 +21787,6 @@
         "u": "https://archive.org/download/psvitaalive-caffeine-for-vita/caffeine-for-vita%20v1.0.1.vpk",
         "rec": true
       }
-    ]
-  },
-  {
-    "id": "dungeon-hunter-2",
-    "tid": "PSVDH0002",
-    "n": "Dungeon Hunter 2",
-    "d": "Dungeon Hunter 2 native port for PS Vita via so-loader",
-    "ld": "A native port of Gameloft's Dungeon Hunter 2 (Android) to the PlayStation Vita, built on TheFloW's so-loader technique: the original Android .so libraries are relocated and run directly on the Vita, with a from-scratch FalsoJNI-based bridge standing in for the parts of the Android runtime the game calls into (rendering surface, touch input, asset loading, audio), rendering through vitaGL built from source.\n\n- PsVitaAlive -",
-    "aids": [
-      "metalsyntax"
-    ],
-    "cid": "ports",
-    "sids": [
-      "adventure",
-      "rpg",
-      "strategy"
-    ],
-    "v": "1.1.0",
-    "vd": "2026-09-20",
-    "req": "- No data",
-    "sz": 1572864,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/dungeon-hunter-2-ps-vita/dungeon_hunter_2%20v1.1.0.vpk",
-        "sz": 1572864,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/dungeon-hunter-2-ps-vita/Game%20Files.zip",
-        "sz": 667523482,
-        "xp": "ux0:data/",
-        "ips": [
-          "dungeon-hunter-2"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/MetalSyntax/Dungeon-Hunter-2-vita"
-      }
-    ],
-    "ic": "https://archive.org/download/dungeon-hunter-2-ps-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/dungeon-hunter-2-ps-vita/shot0.png"
     ]
   },
   {
@@ -23717,98 +23809,6 @@
     "ss": [
       "https://archive.org/download/jazz-jackrabbit-2-resurrection-ps-vita/shot0.png"
     ]
-  },
-  {
-    "id": "immortal-dusk-vita",
-    "tid": "IMMDUSK01",
-    "n": "Immortal Dusk Vita",
-    "d": "Port of Immortal Dusk for PSVita.",
-    "ld": "Native PlayStation Vita port of Gamevil's classic action RPG.\nPowered by dynamic ARM shared library loading (.so loader) and FalsoJNI.\n\n- PsVitaAlive -",
-    "aids": [
-      "metalsyntax"
-    ],
-    "cid": "ports",
-    "sids": [
-      "rpg"
-    ],
-    "v": "v.1.0",
-    "vd": "2026-08-21",
-    "req": "- libshacccg.suprx\n- kubridge.skprx\n- Game Data Files: Android",
-    "sz": 1182617,
-    "st": "Legacy",
-    "ic": "https://archive.org/download/psvitaalive-immortal-dusk-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-immortal-dusk-vita/shot_01.png"
-    ],
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-immortal-dusk-vita/immortal-dusk-vita.vpk",
-        "rec": true
-      },
-      {
-        "t": "Official Website",
-        "n": "Release Page",
-        "u": "https://github.com/MetalSyntax/Inmortal-Dusk-vita/releases"
-      },
-      {
-        "t": "Repository",
-        "n": "Repositorio",
-        "u": "https://github.com/MetalSyntax/Inmortal-Dusk-vita"
-      }
-    ],
-    "sn": "VitaDB",
-    "si": "1478",
-    "su": "https://github.com/MetalSyntax/Inmortal-Dusk-vita",
-    "rp": "https://github.com/MetalSyntax/Inmortal-Dusk-vita/releases",
-    "ua": "2026-08-22T01:12:12.353955+00:00"
-  },
-  {
-    "id": "destinia-vita-destinia1",
-    "tid": "DESTINIA1",
-    "n": "DESTINIA Vita",
-    "d": "Port of Destinia for PSVita.",
-    "ld": "DESTINIA is an acclaimed 2D action-RPG originally released by Gamevil and Morisoft for mobile devices. This port runs the compiled C shared library (libdestinia_jni.so) from the Android version natively on the PlayStation Vita's ARM Cortex-A9 processor using a dynamic loader (soloader) and Android environment emulation (FalsoJNI).\n\n- PsVitaAlive -",
-    "aids": [
-      "metalsyntax"
-    ],
-    "cid": "ports",
-    "sids": [
-      "rpg"
-    ],
-    "v": "v.1.0",
-    "vd": "2026-08-21",
-    "req": "- libshacccg.suprx\n- kubridge.skprx\n- Game Data Files: Android",
-    "sz": 1206375,
-    "st": "Legacy",
-    "ic": "https://archive.org/download/psvitaalive-destinia-vita-destinia1/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-destinia-vita-destinia1/shot_01.png"
-    ],
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-destinia-vita-destinia1/destinia-vita-destinia1.vpk",
-        "rec": true
-      },
-      {
-        "t": "Official Website",
-        "n": "Release Page",
-        "u": "https://github.com/MetalSyntax/Destinia-vita/releases"
-      },
-      {
-        "t": "Repository",
-        "n": "Repositorio",
-        "u": "https://github.com/MetalSyntax/Destinia-vita"
-      }
-    ],
-    "sn": "VitaDB",
-    "si": "1477",
-    "su": "https://github.com/MetalSyntax/Destinia-vita",
-    "rp": "https://github.com/MetalSyntax/Destinia-vita/releases",
-    "ua": "2026-08-21T23:38:25.795507+00:00"
   },
   {
     "id": "gbvitaex",
