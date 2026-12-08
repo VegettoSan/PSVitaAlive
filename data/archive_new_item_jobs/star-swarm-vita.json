@@ -48,7 +48,7 @@
     "shot_03.png",
     "SOURCES.txt"
   ],
-  "status": "CREATING",
+  "status": "PUBLISHED_VERIFIED",
   "created_at": "2026-12-08T03:26:44+00:00",
   "source_spec": {
     "automatic": true,
@@ -63,5 +63,6 @@
     "size": 78843598,
     "sha256": "2b1e2a41065aa810632cd0be097bdf7c5eaaed2742fc3e2e304e1496d8ea5425",
     "creator": "AnTaiCa"
-  }
+  },
+  "completed_at": "2026-12-08T03:54:45+00:00"
 }
