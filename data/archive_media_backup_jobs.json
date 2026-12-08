@@ -1,19 +1,6 @@
 {
   "schema_version": 1,
-  "pending": {
-    "8896bb5404bbbef918fcbaf32aa8cae50d994d185b0866861aca184f6ede65a7": {
-      "app_id": "pokemon-soulsilver-vita",
-      "identifier": "psvitaalive-pokemon-soulsilver-vita",
-      "filename": "media_b7f299c39e5b5cc037c1f7481014d479febe6a232940165c5a609be7213aa344.png",
-      "source_url": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pokemon-soulsilver-vita/icon0-v0.9.2.png",
-      "info": {
-        "size": 15103,
-        "md5": "59a43da3e4c200ea858c636db749753d",
-        "sha256": "b7f299c39e5b5cc037c1f7481014d479febe6a232940165c5a609be7213aa344"
-      },
-      "created_at": "2026-12-07T23:48:52+00:00"
-    }
-  },
+  "pending": {},
   "completed": {
     "e47bea4d6998a23afd7ae2a479d192a5a78929993c1c68676fe5e5d77ebbcbfe": {
       "app_id": "crosscraft-classic",
@@ -46,6 +33,14 @@
       "source_url": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pokemon-heartgold-vita/icon0-v0.9.2.png",
       "sha256": "808001f784b442c5db59a71e7c793d45c0828a1223d418209451cadc306c9685",
       "completed_at": "2026-12-08T00:02:11+00:00"
+    },
+    "8896bb5404bbbef918fcbaf32aa8cae50d994d185b0866861aca184f6ede65a7": {
+      "app_id": "pokemon-soulsilver-vita",
+      "identifier": "psvitaalive-pokemon-soulsilver-vita",
+      "filename": "media_b7f299c39e5b5cc037c1f7481014d479febe6a232940165c5a609be7213aa344.png",
+      "source_url": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pokemon-soulsilver-vita/icon0-v0.9.2.png",
+      "sha256": "b7f299c39e5b5cc037c1f7481014d479febe6a232940165c5a609be7213aa344",
+      "completed_at": "2026-12-08T00:40:54+00:00"
     }
   }
 }
