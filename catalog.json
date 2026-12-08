@@ -748,6 +748,60 @@
     ]
   },
   {
+    "id": "valdis-story-psvita",
+    "tid": "VALDIS001",
+    "n": "Valdis Story PSVITA",
+    "d": "Native port of Valdis Story: Abyssal City to PlayStation Vita",
+    "ld": "ULTRA AI VIBECODED! Native port of Valdis Story: Abyssal City to PlayStation Vita: a custom GameMaker Studio 1.x runner written from scratch in C++17 (VM, events, rooms, rendering, particles, audio). It is not an emulator and does not use YoYo Loader.",
+    "aids": [
+      "botarguirix"
+    ],
+    "cid": "ports",
+    "sids": [
+      "adventure",
+      "platformer",
+      "strategy",
+      "source-port"
+    ],
+    "v": "1.1.0",
+    "vd": "2026-12-08",
+    "req": "- libshacccg.suprx\n- Launch the game. The first boot converts the data (a few minutes, with a progress bar).\n-",
+    "sz": 2758471,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Botarguirix/ValdisStoryVita/releases/download/v1.1.0/vsvita_1.1.0.vpk",
+        "sz": 2758471,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/valdis-story-psvita/Game%20Files%20for%20PSVA.zip",
+        "sz": 796183757,
+        "xp": "ux0:data/",
+        "ips": [
+          "valdis"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/Botarguirix/ValdisStoryVita"
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/Botarguirix/ValdisStoryVita/main/docs/arte/icon0.png",
+    "ss": [
+      "https://raw.githubusercontent.com/Botarguirix/ValdisStoryVita/main/docs/arte/image-1796183200178.jpg",
+      "https://raw.githubusercontent.com/Botarguirix/ValdisStoryVita/main/docs/arte/image-1796183133216.jpg",
+      "https://raw.githubusercontent.com/Botarguirix/ValdisStoryVita/main/docs/arte/bg.png",
+      "https://raw.githubusercontent.com/Botarguirix/ValdisStoryVita/main/docs/arte/image-1796183147896.jpg",
+      "https://raw.githubusercontent.com/Botarguirix/ValdisStoryVita/main/docs/arte/image-1796183192023.jpg"
+    ]
+  },
+  {
     "id": "vitaicontrol",
     "tid": "VICT00001",
     "n": "VitaIControl",
@@ -5903,60 +5957,6 @@
         "u": "https://archive.org/download/psvitaalive-soundshaper/soundshaper%20v1.60.vpk",
         "rec": true
       }
-    ]
-  },
-  {
-    "id": "valdis-story-psvita",
-    "tid": "VALDIS001",
-    "n": "Valdis Story PSVITA",
-    "d": "Native port of Valdis Story: Abyssal City to PlayStation Vita",
-    "ld": "ULTRA AI VIBECODED! Native port of Valdis Story: Abyssal City to PlayStation Vita: a custom GameMaker Studio 1.x runner written from scratch in C++17 (VM, events, rooms, rendering, particles, audio). It is not an emulator and does not use YoYo Loader.",
-    "aids": [
-      "botarguirix"
-    ],
-    "cid": "ports",
-    "sids": [
-      "adventure",
-      "platformer",
-      "strategy",
-      "source-port"
-    ],
-    "v": "1.0.0",
-    "vd": "2026-11-30",
-    "req": "- libshacccg.suprx\n- Launch the game. The first boot converts the data (a few minutes, with a progress bar).\n-",
-    "sz": 2177203,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/valdis-story-psvita/valdis-story-psvita%20v1.0.0.vpk",
-        "sz": 2177203,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/valdis-story-psvita/Game%20Files%20for%20PSVA.zip",
-        "sz": 796183757,
-        "xp": "ux0:data/",
-        "ips": [
-          "valdis"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/Botarguirix/ValdisStoryVita"
-      }
-    ],
-    "ic": "https://raw.githubusercontent.com/Botarguirix/ValdisStoryVita/main/docs/arte/icon0.png",
-    "ss": [
-      "https://raw.githubusercontent.com/Botarguirix/ValdisStoryVita/main/docs/arte/image-1796183200178.jpg",
-      "https://raw.githubusercontent.com/Botarguirix/ValdisStoryVita/main/docs/arte/image-1796183133216.jpg",
-      "https://raw.githubusercontent.com/Botarguirix/ValdisStoryVita/main/docs/arte/bg.png",
-      "https://raw.githubusercontent.com/Botarguirix/ValdisStoryVita/main/docs/arte/image-1796183147896.jpg",
-      "https://raw.githubusercontent.com/Botarguirix/ValdisStoryVita/main/docs/arte/image-1796183192023.jpg"
     ]
   },
   {
