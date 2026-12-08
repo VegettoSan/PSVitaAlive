@@ -1,0 +1,37 @@
+{
+  "app_id": "vitabrowser",
+  "identifier": "psvitaalive-vitabrowser",
+  "source_url": "https://github.com/Kristyncredible/VitaBrowser/releases/download/v0.15-beta.1/VitaBrowser-0.15.vpk",
+  "files": {
+    "vitabrowser v0.15.vpk": {
+      "size": 2712750,
+      "md5": "6efe542c9c0b47928e97948b0f924f56",
+      "sha256": "58eb81e016bc2df6c7393f180ef2db6625a783837b713b53ca3eab9ea7037c72"
+    },
+    "SOURCES.txt": {
+      "size": 364,
+      "md5": "28c0a4d2e939a8a03f4cc608a6d2a58e",
+      "sha256": "f46db219262329f63a371cafd8c43776f0b2ae259e1c3fec2c2a53f2e3930340"
+    }
+  },
+  "media": {},
+  "attempted": [
+    "vitabrowser v0.15.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-08T13:20:05+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "VBRW00001",
+    "name": "VitaBrowser",
+    "search_title": "VitaBrowser",
+    "version": "0.15",
+    "repo": "Kristyncredible/VitaBrowser",
+    "tag": "v0.15-beta.1",
+    "asset": "VitaBrowser-0.15.vpk",
+    "url": "https://github.com/Kristyncredible/VitaBrowser/releases/download/v0.15-beta.1/VitaBrowser-0.15.vpk",
+    "size": 2712750,
+    "sha256": "58eb81e016bc2df6c7393f180ef2db6625a783837b713b53ca3eab9ea7037c72",
+    "creator": "Kristyncredible"
+  }
+}
