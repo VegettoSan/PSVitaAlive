@@ -1161,6 +1161,9 @@
     "ENGR00001": {
       "version": "2.0"
     },
+    "ENGS00001": {
+      "version": "0.1.1"
+    },
     "ENIGMA000": {
       "version": "1.16"
     },
@@ -3057,6 +3060,9 @@
     "RBXV00001": {
       "version": "1.2"
     },
+    "RCHN00684": {
+      "version": "0.5"
+    },
     "RCHT00001": {
       "version": "v.1.1"
     },
@@ -3735,6 +3741,9 @@
     "STSV00001": {
       "version": "1.0.4"
     },
+    "STSW00001": {
+      "version": "2.02"
+    },
     "STTV00001": {
       "version": "0.0.1"
     },
@@ -3960,6 +3969,9 @@
     "TWVT00001": {
       "version": "0.9.1"
     },
+    "TXPDL0003": {
+      "version": "1.3"
+    },
     "TXTE00001": {
       "version": "v.1.1.1"
     },
@@ -4157,6 +4169,9 @@
     },
     "VITADL999": {
       "version": "v.0.1"
+    },
+    "VITADRIVE": {
+      "version": "0.1"
     },
     "VITAFBA01": {
       "version": "v.1.57"
