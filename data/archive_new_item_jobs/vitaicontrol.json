@@ -1,0 +1,44 @@
+{
+  "app_id": "vitaicontrol",
+  "identifier": "psvitaalive-vitaicontrol",
+  "source_url": "https://github.com/hide1983/vitaIcontrol/releases/download/v1.10/VitaIControl.vpk",
+  "files": {
+    "vitaicontrol v1.10.vpk": {
+      "size": 156187,
+      "md5": "c68359ac31d18774560dcf59d997722e",
+      "sha256": "6088867f41524355c05e46d898c4fe84f0fe2f450c75dc9df3184567bf1cd800"
+    },
+    "icon0.png": {
+      "size": 8175,
+      "md5": "f88d67597916bd48c063d9001038ab12",
+      "sha256": "a3ea1ab035eadf2381fcf4d596d62e1c066462368c9fd729f7a5fb428a5e596a"
+    },
+    "SOURCES.txt": {
+      "size": 481,
+      "md5": "858811be2540d366d7515700746d5d78",
+      "sha256": "b720c4fd63ea50064961e0d274958f3d5bec69573ad1665c4f4343f58051aeca"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitaicontrol/a3ea1ab035eadf2381fcf4d596d62e1c066462368c9fd729f7a5fb428a5e596a.png": "icon0.png"
+  },
+  "attempted": [
+    "vitaicontrol v1.10.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-08T02:59:54+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "VICT00001",
+    "name": "VitaIControl",
+    "search_title": "VitaIControl",
+    "version": "1.10",
+    "repo": "hide1983/vitaIcontrol",
+    "tag": "v1.10",
+    "asset": "VitaIControl.vpk",
+    "url": "https://github.com/hide1983/vitaIcontrol/releases/download/v1.10/VitaIControl.vpk",
+    "size": 156187,
+    "sha256": "6088867f41524355c05e46d898c4fe84f0fe2f450c75dc9df3184567bf1cd800",
+    "creator": "hide1983"
+  }
+}
