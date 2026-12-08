@@ -24,9 +24,10 @@ void appendStrings(const Value& value, std::vector<std::string>& out,
                    std::size_t limit = std::numeric_limits<std::size_t>::max()) {
     if (!value) return;
     const auto& array = value.getArray();
-    const auto count = array.size();
-    for (decltype(array.size()) i = 0; i < count && out.size() < limit; ++i) {
-        const auto& entry = value[i];
+    auto it = array.begin();
+    const auto end = array.end();
+    for (; out.size() < limit && it != end; ++it) {
+        const auto& entry = *it;
         if (entry) {
             std::string text = entry.getString().c_str();
             if (!text.empty()) out.push_back(std::move(text));

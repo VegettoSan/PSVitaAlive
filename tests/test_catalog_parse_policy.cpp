@@ -11,7 +11,7 @@ struct FakeValue {
     explicit operator bool() const { return present; }
     const std::string& getString() const { return text; }
     const auto& getArray() const { return entries; }
-    const FakeValue& operator[](std::size_t i) const { return entries[i]; }
+    // Iterator-only access: SDK arrays must not be re-indexed from the root.
 };
 struct FakeObject {
     std::map<std::string, FakeValue> fields;

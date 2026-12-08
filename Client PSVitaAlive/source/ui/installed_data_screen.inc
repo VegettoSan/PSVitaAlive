@@ -123,6 +123,10 @@ void FullCatalogScreen::openInstalledDataMenu(bool fromStorage,
         showToast(::psvitaalive::L("STORAGE_BUSY"), 2800);
         return;
     }
+    // Storage already prepares these candidates when opened. A direct detail
+    // action needs the current catalog too, but ordinary browsing does not.
+    if (!fromStorage && state_.catalog == CatalogType::Homebrew)
+        rebuildInstalledDataCandidates();
     // Scope only new GPU decodes. Textures shared with the catalog remain in
     // its existing app-icon LRU; no duplicate textures are created.
     installedDataIntroducedIconTextures_.clear();

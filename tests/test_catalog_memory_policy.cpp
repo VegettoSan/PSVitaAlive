@@ -47,6 +47,14 @@ int main() {
     // Actual update: inactive catalogs go away; UI remains independent.
     assert(releaseExcept(cache, valid, 1)==1);
     assert(valid[1] && !valid[2]);
+    std::vector<std::string> retired;
+    const auto* snapshot = cache[1].data();
+    assert(detachEntry(cache, valid, 1, retired)==1);
+    assert(retired.data()==snapshot && retired[0]=="Vita");
+    assert(!valid[1] && cache[1].capacity()==0);
+    assert(detachEntry(cache, valid, 4, retired)==0);
+    cache[1] = retired;
+    valid[1] = true;
     auto active = cache[1];
     releaseEntry(cache, valid, 1);
     assert(active[0]=="Vita");

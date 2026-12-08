@@ -174,8 +174,7 @@ void parseLinks(const sce::Json::Value& application, ui::CatalogItem& item, SceU
     std::string fallbackDownloadUrl;
     std::string fallbackDownloadName;
 
-    for (SceSize i = 0; i < links.size(); ++i) {
-        const sce::Json::Value& link = linksValue[i];
+    for (const sce::Json::Value& link : links) {
         const std::string type = getString(link, "type", "t");
         const std::string name = getString(link, "name", "n");
         const std::string url = getString(link, "url", "u");
@@ -328,14 +327,20 @@ bool CatalogParser::parseFile(const std::string& path, std::vector<ui::CatalogIt
         return false;
     }
 
+    // Values must be destroyed before terminating their allocator. The guard
+    // also covers malformed responses without changing cache recovery.
+    struct JsonLifetime {
+        sce::Json::Initializer& initializer;
+        ~JsonLifetime() { initializer.terminate(); }
+    } jsonLifetime{initializer};
     sce::Json::Value root;
     const uint64_t domStart=catalog_trace::nowUs();
     const int parseResult = sce::Json::Parser::parse(root, path.c_str());
+    const uint64_t domEnd=catalog_trace::nowUs();
     PSVA_TRACE_DURATION("parser_dom_end",domStart,
         "rc="+std::to_string(parseResult));
     if (parseResult < 0) {
         sceClibPrintf("[CatalogParser] JSON parse failed: 0x%08X\n", parseResult);
-        initializer.terminate();
         if (zrifIdxFd >= 0) sceIoClose(zrifIdxFd);
         return false;
     }
@@ -343,11 +348,14 @@ bool CatalogParser::parseFile(const std::string& path, std::vector<ui::CatalogIt
     const char* imagePrefix = imageCatalogPrefixForPath(path);
     const uint64_t conversionStart=catalog_trace::nowUs();
     const sce::Json::Array& applications = root.getArray();
-    const size_t initialReserve = catalog_parse::initialItemReserve(applications.size());
+    const auto applicationCount = applications.size();
+    const size_t initialReserve = catalog_parse::initialItemReserve(applicationCount);
     if (outItems.capacity() < initialReserve) outItems.reserve(initialReserve);
-    PSVA_TRACE_EVENT("parser_conversion_begin","entries="+std::to_string(applications.size()));
-    for (SceSize i = 0; i < applications.size(); ++i) {
-        const sce::Json::Value& app = root[i];
+    PSVA_TRACE_EVENT("parser_conversion_begin","entries="+std::to_string(applicationCount));
+    // Walk SDK arrays once rather than repeatedly indexing from the root.
+    SceSize index = 0;
+    for (const sce::Json::Value& app : applications) {
+        const auto i = index++;
         ui::CatalogItem item;
 
         item.id = getString(app, "id");
@@ -427,11 +435,17 @@ bool CatalogParser::parseFile(const std::string& path, std::vector<ui::CatalogIt
         outItems.push_back(std::move(item));
     }
 
+    const uint64_t conversionEnd = catalog_trace::nowUs();
     PSVA_TRACE_DURATION("parser_conversion_end",conversionStart,
         "loaded="+std::to_string(outItems.size())+
-        " entries="+std::to_string(applications.size()));
-    initializer.terminate();
+        " entries="+std::to_string(applicationCount));
+    root.clear();
     if (zrifIdxFd >= 0) sceIoClose(zrifIdxFd);
+    diagnostics::log(std::string("[CatalogPerf] parser catalog=") + imagePrefix +
+        " dom_ms=" + std::to_string((domEnd-domStart)/1000ULL) +
+        " convert_ms=" + std::to_string((conversionEnd-conversionStart)/1000ULL) +
+        " cleanup_ms=" + std::to_string((catalog_trace::nowUs()-conversionEnd)/1000ULL) +
+        " items=" + std::to_string(outItems.size()));
     PSVA_TRACE_DURATION("parser_complete",traceStarted,
         "loaded="+std::to_string(outItems.size()));
     sceClibPrintf("[CatalogParser] Loaded %u applications (zrif index entries=%u)\n",

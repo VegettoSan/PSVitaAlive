@@ -3210,7 +3210,6 @@ void FullCatalogScreen::setCatalogItems(std::vector<CatalogItem>items){
     resetUpdateScan(true);
     allItems_=std::move(items);
     if(queueVisible_ && queueHistoryMode())refreshQueueHistoryIcons();
-    if(state_.catalog==CatalogType::Homebrew && !installedDataVisible_ && !storageVisible_) rebuildInstalledDataCandidates();
     sortCatalogOrder();
     const uint64_t sorted=psvitaalive::catalog_trace::nowUs();
     PSVA_TRACE_DURATION("ui_sort_items",released,
@@ -3255,7 +3254,6 @@ void FullCatalogScreen::refreshCatalogItems(std::vector<CatalogItem> items) {
     resetUpdateScan(true);
     allItems_=std::move(items);
     if(queueVisible_ && queueHistoryMode())refreshQueueHistoryIcons();
-    if(state_.catalog==CatalogType::Homebrew && !installedDataVisible_ && !storageVisible_) rebuildInstalledDataCandidates();
     sortCatalogOrder();
     rebuildFilteredItems(); // unlike applySearch(), does not reset focus/scroll
     const auto& newView=catalogView();
@@ -4335,7 +4333,17 @@ float FullCatalogScreen::catalogScrollTarget() const {
 }
 
 int FullCatalogScreen::totalRows()const{return catalogView().empty()?0:(int(catalogView().size())+2)/3;}int FullCatalogScreen::visibleRowsFull()const{return 3;}int FullCatalogScreen::visibleRowsSplit()const{const int usable=SCREEN_H-HEADER_H-TABS_H-FOOTER_H-GRID_PAD*2;return std::max(1,(usable+CARD_GAP)/(SPLIT_CARD_H+CARD_GAP));}int FullCatalogScreen::selectedIndex()const{return catalogView().empty()?-1:std::max(0,std::min(state_.focusIndex,(int)catalogView().size()-1));}void FullCatalogScreen::clampCatalogFocus(){if(catalogView().empty())state_.focusIndex=0;else state_.focusIndex=std::max(0,std::min(state_.focusIndex,(int)catalogView().size()-1));}void FullCatalogScreen::clampCatalogScroll(){if(catalogView().empty()){state_.catalogScrollRow=0;return;}int v=state_.mode==UiMode::FULL_CATALOG?visibleRowsFull():visibleRowsSplit();if(state_.mode==UiMode::FULL_CATALOG){int r=state_.focusIndex/3;if(r<state_.catalogScrollRow)state_.catalogScrollRow=r;if(r>=state_.catalogScrollRow+v)state_.catalogScrollRow=r-v+1;state_.catalogScrollRow=std::max(0,std::min(state_.catalogScrollRow,std::max(0,totalRows()-v)));}else{int m=std::max(0,(int)catalogView().size()-v);if(state_.focusIndex<state_.catalogScrollRow)state_.catalogScrollRow=state_.focusIndex;if(state_.focusIndex>=state_.catalogScrollRow+v)state_.catalogScrollRow=state_.focusIndex-v+1;state_.catalogScrollRow=std::max(0,std::min(state_.catalogScrollRow,m));}}
-void FullCatalogScreen::sortItemsByDate(std::vector<CatalogItem>&v)const{std::stable_sort(v.begin(),v.end(),[](const CatalogItem&a,const CatalogItem&b){if(a.versionDate!=b.versionDate)return a.versionDate>b.versionDate;return lowerAscii(a.name)<lowerAscii(b.name);});}bool FullCatalogScreen::matchesSearch(const CatalogItem&i,const std::string&q)const{if(q.empty())return true;std::string x=lowerAscii(q),h=lowerAscii(i.name+"\n"+i.titleId+"\n"+i.author+"\n"+i.description+"\n"+i.longDescription+"\n"+i.category+"\n"+i.subcategory);return h.find(x)!=std::string::npos;}bool FullCatalogScreen::isInstallStateFilter() const {
+void FullCatalogScreen::sortItemsByDate(std::vector<CatalogItem>& v) const {
+    const auto before = [](const CatalogItem& a, const CatalogItem& b) {
+        if (a.versionDate != b.versionDate) return a.versionDate > b.versionDate;
+        return catalogNameCompare(a.name, b.name) < 0;
+    };
+    // Published catalogs are already largely ordered. Avoid allocating
+    // lowercase strings for comparisons or sorting an already-ordered list.
+    if (!std::is_sorted(v.begin(), v.end(), before))
+        std::stable_sort(v.begin(), v.end(), before);
+}
+bool FullCatalogScreen::matchesSearch(const CatalogItem&i,const std::string&q)const{if(q.empty())return true;std::string x=lowerAscii(q),h=lowerAscii(i.name+"\n"+i.titleId+"\n"+i.author+"\n"+i.description+"\n"+i.longDescription+"\n"+i.category+"\n"+i.subcategory);return h.find(x)!=std::string::npos;}bool FullCatalogScreen::isInstallStateFilter() const {
     return filterMode_ == ContentFilter::Installed ||
            filterMode_ == ContentFilter::Updates ||
            filterMode_ == ContentFilter::Unrecognized;

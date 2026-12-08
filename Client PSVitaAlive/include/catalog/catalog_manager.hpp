@@ -88,7 +88,8 @@ private:
                                unsigned generation);
     // Caller holds mutex_. Only evict decoded RAM copies, never disk cache.
     void releaseInactiveCachesLocked();
-    void releaseRefreshCopyLocked(ui::CatalogType catalog);
+    void detachRefreshCopyLocked(ui::CatalogType catalog,
+                                 std::vector<ui::CatalogItem>& retired);
     void publishReady(ui::CatalogType catalog, std::vector<ui::CatalogItem>& items,
                       const char* message, bool softRefresh, bool keepRamCopy = true);
     const char* fileName(ui::CatalogType catalog) const;

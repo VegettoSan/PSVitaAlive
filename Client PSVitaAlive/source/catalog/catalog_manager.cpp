@@ -22,6 +22,18 @@ namespace {
 constexpr const char* RAW_BASE = "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/";
 constexpr const char* CACHE_DIR = "ux0:data/psvitaalive/cache/catalog";
 constexpr int WORKER_PRIORITY = 0x10000100;
+// A warm catalog is already usable. Let input, drawing and the visible-image
+// workers run first while the next snapshot is being prepared.
+constexpr int SOFT_APPLY_PRIORITY = WORKER_PRIORITY + 0x20;
+struct SoftApplyPriority {
+    SceUID thread;
+    bool changed;
+    explicit SoftApplyPriority(SceUID id) : thread(id),
+        changed(sceKernelChangeThreadPriority(id, SOFT_APPLY_PRIORITY) >= 0) {}
+    ~SoftApplyPriority() {
+        if (changed) sceKernelChangeThreadPriority(thread, WORKER_PRIORITY);
+    }
+};
 constexpr int WORKER_STACK = 512 * 1024; // large JSON parse needs headroom on real Vita
 
 bool fileExists(const std::string& path) { SceIoStat stat={}; return sceIoGetstat(path.c_str(),&stat)>=0&&stat.st_size>0; }
@@ -360,14 +372,14 @@ void CatalogManager::releaseInactiveCachesLocked() {
                          std::to_string(released));
 }
 
-void CatalogManager::releaseRefreshCopyLocked(ui::CatalogType catalog) {
-    releaseInactiveCachesLocked();
+void CatalogManager::detachRefreshCopyLocked(ui::CatalogType catalog,
+                                              std::vector<ui::CatalogItem>& retired) {
     // Cache-first publication has already been consumed by the screen.
     // The old validated disk file stays intact until fresh parsing succeeds.
     // If the user switched tabs, never evict the new requested catalog.
     if (catalog == requestedCatalog_ && !readyPending_) {
         const auto idx = static_cast<size_t>(catalog);
-        const size_t released = catalog_memory::releaseEntry(cachedItems_, cachedValid_, idx);
+        const size_t released = catalog_memory::detachEntry(cachedItems_, cachedValid_, idx, retired);
         if (released)
             diagnostics::log("[CatalogManager] RAM eviction: redundant refresh entries=" +
                              std::to_string(released));
@@ -506,11 +518,16 @@ bool CatalogManager::trySoftNetworkRefresh(ui::CatalogType catalog,
             http.shutdown();
             return false;
         }
-        releaseRefreshCopyLocked(catalog);
+        std::vector<ui::CatalogItem> retired;
+        detachRefreshCopyLocked(catalog, retired);
         status_.message="Processing updated catalog...";
         status_.refreshPhase=RefreshPhase::Applying;
         status_.current=0;status_.total=0;
         sceKernelUnlockMutex(mutex_,1);
+        SoftApplyPriority applyPriority(workerThread_);
+        // Drop the redundant snapshot before allocating the next DOM, but
+        // never hold the state mutex (polled by the UI) during destruction.
+        std::vector<ui::CatalogItem>().swap(retired);
         std::vector<ui::CatalogItem> fresh;
         const uint64_t parseStart = catalog_trace::nowUs();
         if (CatalogParser::parseFile(temp, fresh) && !fresh.empty()) {

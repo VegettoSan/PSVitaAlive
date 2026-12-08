@@ -129,3 +129,28 @@ assert "if(stats&&stats->comments>0)" in ui and "std::to_string(stats->comments)
 assert "catalogRankOrderAvailable(pendingCatalogOrder_" in ui
 for label in ("FILTER_ORDER_RATED_ASC", "FILTER_ORDER_DOWNLOADS_ASC", "FILTER_ORDER_COMMENTS", "FILTER_ORDER_COMMENTS_ASC"):
     assert ui.count('"'+label+'"') == 4
+
+# Warm refresh lowers worker priority and destroys the obsolete decoded
+# snapshot only after unlocking. Keep cache-first navigation and validation.
+detach = soft.index("detachRefreshCopyLocked(catalog, retired)")
+unlock = soft.index("sceKernelUnlockMutex(mutex_,1)", detach)
+lower_priority = soft.index("SoftApplyPriority applyPriority", unlock)
+free_retired = soft.index("swap(retired)", lower_priority)
+parse = soft.index("CatalogParser::parseFile(temp, fresh)", free_retired)
+assert detach < unlock < lower_priority < free_retired < parse
+assert "sceKernelChangeThreadPriority(thread, WORKER_PRIORITY)" in manager
+parser = (root / "source/catalog/catalog_parser.cpp").read_text(encoding="utf-8")
+assert "for (const sce::Json::Value& app : applications)" in parser
+assert "for (const sce::Json::Value& link : links)" in parser
+assert "root[i]" not in parser
+assert "dom_ms=" in parser and "convert_ms=" in parser and "cleanup_ms=" in parser
+# Never rebuild install-path metadata during catalog publication. Both
+# storage and a direct detail action still prepare it before the worker.
+set_items = ui.split("void FullCatalogScreen::setCatalogItems(", 1)[1].split("void FullCatalogScreen::setActiveCatalog", 1)[0]
+assert "rebuildInstalledDataCandidates()" not in set_items
+storage = ui.split("void FullCatalogScreen::openStorageMenu(", 1)[1].split("void FullCatalogScreen::closeStorageMenu", 1)[0]
+assert storage.index("rebuildInstalledDataCandidates()") < storage.index("startStorageOperation(-1)")
+installed = (root / "source/ui/installed_data_screen.inc").read_text(encoding="utf-8")
+detail = installed.split("void FullCatalogScreen::openInstalledDataMenu(", 1)[1].split("void FullCatalogScreen::releaseInstalledDataExclusiveTextures", 1)[0]
+assert "if (!fromStorage && state_.catalog == CatalogType::Homebrew)" in detail
+assert detail.index("rebuildInstalledDataCandidates()") < detail.index("startInstalledDataOperation(-1)")
