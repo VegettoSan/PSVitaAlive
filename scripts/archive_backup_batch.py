@@ -42,6 +42,8 @@ MIB = 1024 * 1024
 HARD_MAX_FILE = 200 * MIB
 HARD_MAX_BATCH = 800 * MIB
 HARD_MAX_FILES = 12
+# Used only by the workflow wrapper; other callers retain the normal failure status.
+MAIN_MOVED_EXIT = 75
 HISTORICAL_RETRY_SECONDS = 6 * 3600
 HISTORICAL_MAX_CHECKS = 3
 VALID_ID = re.compile(r"^[a-z0-9][a-z0-9-]{0,90}$")
@@ -134,7 +136,7 @@ def git_publish(root: Path, paths: list[str], message: str, *, validate: bool) -
     # Catalog inputs, policy, scripts, workflows and backup state still require
     # a fresh run because the current batch may hold stale in-memory data.
     for attempt in range(4):
-        pushed = git("push", "origin", "HEAD:main")
+        pushed = git("push", "--porcelain", "origin", "HEAD:main")
         if pushed.returncode == 0:
             return
         if attempt == 3 or git("fetch", "origin", "main").returncode:
@@ -156,6 +158,17 @@ def git_publish(root: Path, paths: list[str], message: str, *, validate: bool) -
         blocked_paths = {path for path in remote_paths if not independent_concurrent_path(path)}
         if blocked_paths:
             print("Preservation: concurrent relevant paths: " + ", ".join(sorted(blocked_paths)[:20]), flush=True)
+            # Classify only a non-fast-forward rejection, not another push
+            # error that happened to coincide with concurrent changes.
+            remote_moved = any(
+                line.startswith("!\t") and line.rsplit("\t", 1)[-1] in
+                {"[rejected] (fetch first)", "[rejected] (non-fast-forward)"}
+                for line in pushed.stdout.splitlines()
+            )
+            if remote_moved and os.environ.get("PSVA_ARCHIVE_DEFER_MAIN_MOVED") == "1":
+                # Exit the entire lane, even where a caller would catch Deferred and
+                # continue. Earlier pushes remain the only durable checkpoints.
+                raise SystemExit(MAIN_MOVED_EXIT)
             break
         clean = git("status", "--porcelain", "--untracked-files=no")
         if clean.returncode or clean.stdout.strip():

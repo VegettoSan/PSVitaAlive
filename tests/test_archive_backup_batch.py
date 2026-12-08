@@ -2,6 +2,7 @@
 import io
 import hashlib
 import json
+import os
 import tempfile
 import subprocess
 import unittest
@@ -64,6 +65,25 @@ class DownloadFake:
 
 
 class GitPublicationTests(unittest.TestCase):
+    def test_workflow_defers_only_proven_main_movement(self):
+        from scripts.archive_workflow_step import main as workflow_lane
+
+        with tempfile.TemporaryDirectory() as tmp:
+            report = Path(tmp) / "main-moved.json"
+            env_file = Path(tmp) / "github-env"
+            env_file.touch()
+            with patch.dict(os.environ, {"GITHUB_ENV": str(env_file)}), \
+                 patch("scripts.archive_workflow_step.Path", return_value=report), \
+                 patch("scripts.archive_workflow_step.subprocess.run") as run:
+                run.return_value.returncode = 1
+                self.assertEqual(workflow_lane(["archive_backup_batch", "--execute"]), 1)
+                self.assertFalse(report.exists())
+                self.assertEqual(env_file.read_text(), "")
+                run.return_value.returncode = 75
+                self.assertEqual(workflow_lane(["archive_backup_batch", "--execute"]), 0)
+                self.assertEqual(json.loads(report.read_text())["status"], "DEFERRED_MAIN_MOVED")
+                self.assertEqual(env_file.read_text(), "PSVA_ARCHIVE_BATCH_DEFERRED=1\n")
+
     def test_transient_push_rejection_with_unchanged_main(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
@@ -158,6 +178,11 @@ class GitPublicationTests(unittest.TestCase):
                     with self.assertRaises(Deferred) as exc:
                         git_publish(worker, ["checkpoint.json"], "checkpoint", validate=False)
                     self.assertEqual(exc.exception.status, "CATALOG_PUSH_BLOCKED")
+                    (worker / "checkpoint.json").write_text('{"next": true}')
+                    with patch.dict(os.environ, {"PSVA_ARCHIVE_DEFER_MAIN_MOVED": "1"}), \
+                         self.assertRaises(SystemExit) as deferred:
+                        git_publish(worker, ["checkpoint.json"], "checkpoint retry", validate=False)
+                    self.assertEqual(deferred.exception.code, 75)
                     self.assertFalse((other / "checkpoint.json").exists())
                     self.assertEqual(git(other, "rev-parse", "HEAD"),
                                      git(other, "ls-remote", "origin", "refs/heads/main").split()[0])

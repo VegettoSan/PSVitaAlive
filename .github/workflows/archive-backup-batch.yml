@@ -12,6 +12,7 @@ on:
       - scripts/sync_release_updates.py
       - tests/test_sync_release_updates.py
       - scripts/archive_backup_batch.py
+      - scripts/archive_workflow_step.py
       - scripts/archive_backup_batch_preview.py
       - tests/test_archive_backup_batch.py
       - scripts/archive_new_items_batch.py
@@ -100,7 +101,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
       - name: Process approved owned-item VPK batch
-        if: github.event_name != 'push'
+        if: github.event_name != 'push' && env.PSVA_ARCHIVE_BATCH_DEFERRED != '1'
         env:
           IA_ACCESS_KEY: ${{ secrets.IA_ACCESS_KEY }}
           IA_SECRET_KEY: ${{ secrets.IA_SECRET_KEY }}
@@ -110,18 +111,20 @@ jobs:
         run: |
           set -euo pipefail
           mkdir -p archive-batch-report
-          python -m scripts.archive_backup_batch --execute \
+          python -m scripts.archive_workflow_step archive_backup_batch --execute \
             --max-files 12 --max-file-mib 200 \
             --max-batch-mib 800 --max-minutes 38 \
             --report archive-batch-report/run.json
       - name: Pilot new Archive.org item (VitaForge only)
+        if: env.PSVA_ARCHIVE_BATCH_DEFERRED != '1'
         timeout-minutes: 15
         env:
           IA_ACCESS_KEY: ${{ secrets.IA_ACCESS_KEY }}
           IA_SECRET_KEY: ${{ secrets.IA_SECRET_KEY }}
           IA_EXPECTED_UPLOADER: ${{ secrets.IA_EXPECTED_UPLOADER }}
-        run: python -m scripts.archive_item_creation --execute
+        run: python -m scripts.archive_workflow_step archive_item_creation --execute
       - name: Initial preservation batch (independent resume and creation lanes)
+        if: env.PSVA_ARCHIVE_BATCH_DEFERRED != '1'
         timeout-minutes: 55
         env:
           IA_ACCESS_KEY: ${{ secrets.IA_ACCESS_KEY }}
@@ -129,32 +132,36 @@ jobs:
           IA_EXPECTED_UPLOADER: ${{ secrets.IA_EXPECTED_UPLOADER }}
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           IMGUR_CLIENT_ID: ${{ secrets.IMGUR_CLIENT_ID }}
-        run: python -m scripts.archive_new_items_batch --execute --automatic
+        run: python -m scripts.archive_workflow_step archive_new_items_batch --execute --automatic
       - name: Publish verified ZIP-contained VPKs
+        if: env.PSVA_ARCHIVE_BATCH_DEFERRED != '1'
         timeout-minutes: 30
         env:
           IA_ACCESS_KEY: ${{ secrets.IA_ACCESS_KEY }}
           IA_SECRET_KEY: ${{ secrets.IA_SECRET_KEY }}
           IA_EXPECTED_UPLOADER: ${{ secrets.IA_EXPECTED_UPLOADER }}
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python -m scripts.archive_zip_publication --execute
+        run: python -m scripts.archive_workflow_step archive_zip_publication --execute
       - name: Preserve changed media in existing owned items
+        if: env.PSVA_ARCHIVE_BATCH_DEFERRED != '1'
         timeout-minutes: 8
         env:
           IA_ACCESS_KEY: ${{ secrets.IA_ACCESS_KEY }}
           IA_SECRET_KEY: ${{ secrets.IA_SECRET_KEY }}
           IA_EXPECTED_UPLOADER: ${{ secrets.IA_EXPECTED_UPLOADER }}
           IMGUR_CLIENT_ID: ${{ secrets.IMGUR_CLIENT_ID }}
-        run: python -m scripts.archive_media_backup --execute --max-images 3
+        run: python -m scripts.archive_workflow_step archive_media_backup --execute --max-images 3
       - name: Automatically preserve missing Data Files in existing owned items
+        if: env.PSVA_ARCHIVE_BATCH_DEFERRED != '1'
         timeout-minutes: 12
         env:
           IA_ACCESS_KEY: ${{ secrets.IA_ACCESS_KEY }}
           IA_SECRET_KEY: ${{ secrets.IA_SECRET_KEY }}
           IA_EXPECTED_UPLOADER: ${{ secrets.IA_EXPECTED_UPLOADER }}
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python -m scripts.archive_data_files --execute
+        run: python -m scripts.archive_workflow_step archive_data_files --execute
       - name: Preserve explicitly approved Daggerfall multilingual VPKs and artwork
+        if: env.PSVA_ARCHIVE_BATCH_DEFERRED != '1'
         timeout-minutes: 60
         env:
           IA_ACCESS_KEY: ${{ secrets.IA_ACCESS_KEY }}
@@ -162,7 +169,7 @@ jobs:
           IA_EXPECTED_UPLOADER: ${{ secrets.IA_EXPECTED_UPLOADER }}
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           IMGUR_CLIENT_ID: ${{ secrets.IMGUR_CLIENT_ID }}
-        run: python -m scripts.archive_daggerfall_multilingual
+        run: python -m scripts.archive_workflow_step archive_daggerfall_multilingual
       - name: Store diagnostic report
         if: always()
         uses: actions/upload-artifact@v4
