@@ -136,7 +136,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/hide1983/air-vita/releases/download/v1.09/AirVita.vpk",
+        "u": "https://archive.org/download/psvitaalive-air-vita/air-vita%20v1.09.vpk",
         "rec": true
       }
     ]
@@ -543,7 +543,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/AngeloGalav/sh2-vita/releases/download/v0.4.1/sh2vita.vpk",
+        "u": "https://archive.org/download/sh2-vita/silent-hill-2%20v0.4.1.vpk",
         "sz": 1333979,
         "rec": true
       },
@@ -643,7 +643,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/marcocatena/TheSimsVita-release/releases/download/v1.3.1/TheSimsVita-v1.3.1.vpk",
+        "u": "https://archive.org/download/the-sims-ps-vita/the-sims%20v1.3.1.vpk",
         "sz": 5646492,
         "rec": true
       },
@@ -738,7 +738,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/hide1983/vitaIcontrol/releases/download/v1.20/VitaIControl.vpk",
+        "u": "https://archive.org/download/psvitaalive-vitaicontrol/vitaicontrol%20v1.20.vpk",
         "sz": 156659,
         "rec": true
       }
@@ -1720,6 +1720,42 @@
     "ic": "https://archive.org/download/n.o.v.a-2-ps-vita-port/icon0.png",
     "ss": [
       "https://archive.org/download/n.o.v.a-2-ps-vita-port/shot0.png"
+    ]
+  },
+  {
+    "id": "phantasy-star-zero",
+    "tid": "PSZD00001",
+    "n": "Phantasy Star Zero",
+    "d": "Native PS Vita port of the Nintendo DS action RPG Phantasy Star Zero.",
+    "ld": "A native port with a redesigned single-screen interface, analog movement and camera controls, a live field map, and cross-platform cooperative play. Built on the decompilation project by Kion, with thanks to rozaline for the project's foundation.",
+    "aids": [
+      "kion-dgl"
+    ],
+    "cid": "ports",
+    "sids": [
+      "rpg"
+    ],
+    "v": "0.8.0",
+    "vd": "2026-12-07",
+    "req": "Install the VPK with VitaShell. Copy your own North American Phantasy Star 0 (USA) Nintendo DS ROM (game code C24E) to ux0:data/psz/psz-us.nds. European and Japanese ROMs are not supported. No Nintendo DS BIOS or libshacccg.suprx is required.",
+    "sz": 4496736,
+    "st": "Verified",
+    "su": "https://github.com/kion-dgl/psz-decomp",
+    "rp": "https://github.com/kion-dgl/psz-decomp/releases/tag/v0.8.0",
+    "ic": "https://raw.githubusercontent.com/kion-dgl/psz-decomp/c55803a37d7d4912150031c5841282ffe213097d/port/host_vita/livearea/icon0.png",
+    "ss": [
+      "https://raw.githubusercontent.com/kion-dgl/psz-decomp/c55803a37d7d4912150031c5841282ffe213097d/docs/screenshots/char_create.png",
+      "https://raw.githubusercontent.com/kion-dgl/psz-decomp/c55803a37d7d4912150031c5841282ffe213097d/docs/screenshots/field_hud.png",
+      "https://raw.githubusercontent.com/kion-dgl/psz-decomp/c55803a37d7d4912150031c5841282ffe213097d/docs/screenshots/city_hd.png"
+    ],
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/kion-dgl/psz-decomp/releases/download/v0.8.0/psz-decomp-v0.8.0-vita.vpk",
+        "sz": 4496736,
+        "rec": true
+      }
     ]
   },
   {
