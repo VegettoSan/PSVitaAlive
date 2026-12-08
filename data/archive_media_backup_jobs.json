@@ -1,19 +1,6 @@
 {
   "schema_version": 1,
-  "pending": {
-    "fc31169bac47da5a4831861f76b308dbeef8e0e48b02b7b16b00c6cf61a06000": {
-      "app_id": "drl-jupiter-hell-classic",
-      "identifier": "psvitaalive-drl-jupiter-hell-classic",
-      "filename": "media_3ce37d1807b19ad45fa066977e4a710f3ef216b199adb20cb335273106b9452e.jpg",
-      "source_url": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/drl-jupiter-hell-classic/catalog-pic0.jpg",
-      "info": {
-        "size": 34008,
-        "md5": "819b9465b83dd86217352729641495b4",
-        "sha256": "3ce37d1807b19ad45fa066977e4a710f3ef216b199adb20cb335273106b9452e"
-      },
-      "created_at": "2026-12-08T15:51:01+00:00"
-    }
-  },
+  "pending": {},
   "completed": {
     "e47bea4d6998a23afd7ae2a479d192a5a78929993c1c68676fe5e5d77ebbcbfe": {
       "app_id": "crosscraft-classic",
@@ -86,6 +73,14 @@
       "source_url": "https://raw.githubusercontent.com/rsn8887/AchtungDieKurve/5ef8d52dffa41c3552694c15614bd56766d9fd80/Screenshots/Achtung_Die_Kurve_Screenshot_2.png",
       "sha256": "97e0644252031c1a9aa1025c6e15a0cf098409afc625290d17fa785d3eb7866c",
       "completed_at": "2026-12-08T13:33:16+00:00"
+    },
+    "fc31169bac47da5a4831861f76b308dbeef8e0e48b02b7b16b00c6cf61a06000": {
+      "app_id": "drl-jupiter-hell-classic",
+      "identifier": "psvitaalive-drl-jupiter-hell-classic",
+      "filename": "media_3ce37d1807b19ad45fa066977e4a710f3ef216b199adb20cb335273106b9452e.jpg",
+      "source_url": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/drl-jupiter-hell-classic/catalog-pic0.jpg",
+      "sha256": "3ce37d1807b19ad45fa066977e4a710f3ef216b199adb20cb335273106b9452e",
+      "completed_at": "2026-12-08T17:12:41+00:00"
     }
   }
 }
