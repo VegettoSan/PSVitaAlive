@@ -1,0 +1,37 @@
+{
+  "app_id": "renegade-vita-demo",
+  "identifier": "psvitaalive-renegade-vita-demo",
+  "source_url": "https://github.com/TheGh0stShip/Renegade-Vita-Demo/releases/download/A3.5-dev134/RenegadeVita-A3.5-dev134.vpk",
+  "files": {
+    "renegade-vita-demo A3.5-dev134--4db25024949cc0431e642ab2.vpk": {
+      "size": 3604321,
+      "md5": "925078db13619bc6b1b652e2e656ba5a",
+      "sha256": "1f0b0fb569d47c6fff31504bd890cc2a8910a2d248e4c510155416d49b67002e"
+    },
+    "SOURCES.txt": {
+      "size": 385,
+      "md5": "448e10e983fbec9c256639144014beb1",
+      "sha256": "e7f46c97d8fb6f971f42cecf8cbc79227ffad82d0d8071efcf1d606acca2eeeb"
+    }
+  },
+  "media": {},
+  "attempted": [
+    "renegade-vita-demo A3.5-dev134--4db25024949cc0431e642ab2.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-08T02:34:12+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "RNEGA3101",
+    "name": "Renegade Vita Demo",
+    "search_title": "Renegade Vita Demo",
+    "version": "A3.5-dev134",
+    "repo": "TheGh0stShip/Renegade-Vita-Demo",
+    "tag": "A3.5-dev134",
+    "asset": "RenegadeVita-A3.5-dev134.vpk",
+    "url": "https://github.com/TheGh0stShip/Renegade-Vita-Demo/releases/download/A3.5-dev134/RenegadeVita-A3.5-dev134.vpk",
+    "size": 3604321,
+    "sha256": "1f0b0fb569d47c6fff31504bd890cc2a8910a2d248e4c510155416d49b67002e",
+    "creator": "TheGh0stShip"
+  }
+}
