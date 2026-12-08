@@ -16,19 +16,19 @@
   "v": "1.02",
   "vd": "2026-12-08",
   "sz": 2691905,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/deus-ex-gxm/92b7b38a355034aaed1fd6dae5b0411f3f60ca61c0b59dfd7e2eb7ac4f8dc67e.png",
+  "ic": "https://archive.org/download/psvitaalive-deus-ex-gxm/icon0.png",
   "su": "https://github.com/Ater-Solis/Deus_Ex_GXM",
   "rp": "https://github.com/Ater-Solis/Deus_Ex_GXM/releases/tag/1.02",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/Ater-Solis/Deus_Ex_GXM/releases/download/1.02/DXV.vpk",
+      "u": "https://archive.org/download/psvitaalive-deus-ex-gxm/deus-ex-gxm%20v1.02.vpk",
       "sz": 2691905,
       "rec": true
     }
   ],
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/deus-ex-gxm/92b7b38a355034aaed1fd6dae5b0411f3f60ca61c0b59dfd7e2eb7ac4f8dc67e.png"
+    "https://archive.org/download/psvitaalive-deus-ex-gxm/icon0.png"
   ]
 }

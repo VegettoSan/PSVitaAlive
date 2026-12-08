@@ -27,7 +27,7 @@
     "icon0.png",
     "SOURCES.txt"
   ],
-  "status": "CREATING",
+  "status": "PUBLISHED_VERIFIED",
   "created_at": "2026-12-08T02:37:23+00:00",
   "source_spec": {
     "automatic": true,
@@ -42,5 +42,6 @@
     "size": 2691905,
     "sha256": "ce44e3dd103a06a66ef563a200ecb09572cc463bbbddc56b840ef27876df1869",
     "creator": "Ater-Solis"
-  }
+  },
+  "completed_at": "2026-12-08T02:55:43+00:00"
 }
