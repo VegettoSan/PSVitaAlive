@@ -36,3 +36,27 @@ For a taiHEN plugin, preserve the author's required/recommended distinction and 
 ### Production support logs
 
 Regular builds keep the session log and error reports active, including failures in downloads, installs, storage, catalog recovery and community requests. Frame, catalog, image and ZIP performance probes and successful per-request community traces are disabled by default. Enable the CMake option above only when collecting dedicated performance measurements; no extra service calls are introduced.
+
+### Local catalog opens
+
+The Vita client keeps one active full catalog during normal navigation. It hands
+ownership from the loader to the UI without duplicating the full item vector,
+and the loader disposes of the previous tab before decoding the next one. A
+small Homebrew lookup remains for saved ZIP names and icons. A background
+refresh may temporarily keep both versions of the same tab so it can continue
+displaying valid data and recover from a bad update.
+
+Vita, PSP, and PS1 now use the same fast reader when within the platform file
+and parser allocation limits; oversized or unsupported snapshots still use
+the SDK reader. Keep the installed-content zRIF sidecar and each platform's
+existing image namespace intact. Visible cached covers can start independently
+of the input debounce, while protecting the GPU and preserving download priority.
+
+For on-device measurements, use the separately named catalog measurement CI
+artifact of the same `main` revision (`PSVITAALIVE_ENABLE_CATALOG_LOAD_METRICS`).
+The regular publishable CI artifact leaves the measurement flag off. Test with
+Wi-Fi off and existing caches, opening Homebrew and each game tab, then
+returning to Homebrew. Repeat online to check background updates. The bounded
+`[CatalogLoad]`, `[CatalogPerf]`, and `[CatalogOpen]` timings in `ux0:data/psvitaalive/logs/session.log` distinguish
+local parse/ready, visible grid, covers, and longest frame during opening; they
+do not log network payloads or per-frame activity.

@@ -22,8 +22,9 @@ assert "storageInstalledSectionKey(static_cast<CatalogType>(installedDataGameMod
 assert "InstalledDataManager::scanGames(" in manager
 assert "DirectoryCacheScope::Vita" in manager
 assert "readyItems_=std::move(items);" in catalog
-assert 'publishReady(catalog, fresh, "Catalog updated", false, false);' in catalog
-assert catalog.index("swap(retired);") < catalog.index("CatalogParser::parseFile(temp, fresh)")
+assert 'publishReady(catalog, fresh, "Catalog updated", false, display);' in catalog
+assert "cachedItems_" not in catalog and "cachedValid_" not in catalog
+assert "savedZipAppDisplay" in catalog and "StorageMaintenance::scan(true, homebrew)" in ui
 for lang in ("en","es","de","fr","it","pt-BR","pt-PT","ru"):
     lines = (root / "assets/lang" / (lang + ".lang")).read_text().splitlines()
     for key in ("ID_SECTION_VITA","ID_SECTION_PSP","ID_SECTION_PS1","STORAGE_VISIBLE_TOTAL","STORAGE_CONFIRM_TEMP_ONLY"):

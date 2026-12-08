@@ -214,6 +214,18 @@ if(PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS)
     PSVITAALIVE_ENABLE_CATALOG_TRACE=1)
 endif()
 
+# One-shot catalog timings for on-device measurements. Normal releases keep
+# these off independently of the general performance diagnostics setting.
+option(PSVITAALIVE_ENABLE_CATALOG_LOAD_METRICS "Measure local catalog opens on Vita" OFF)
+if(PSVITAALIVE_ENABLE_CATALOG_LOAD_METRICS)
+  set_property(SOURCE
+    source/main.cpp
+    source/catalog/catalog_manager.cpp
+    source/catalog/catalog_parser.cpp
+    source/ui/full_catalog_screen.cpp
+    APPEND PROPERTY COMPILE_DEFINITIONS PSVITAALIVE_ENABLE_CATALOG_LOAD_METRICS=1)
+endif()
+
 option(PSVITAALIVE_USE_MBEDTLS_CURL
   "Link curl against mbedTLS instead of the VitaSDK-bundled OpenSSL (requires curl-mbedtls package)"
   OFF)

@@ -97,6 +97,7 @@ public:
         installSpaceEstimate_=status.spaceFinalEstimate; installSpaceTemporary_=status.spaceTemporary;
     }
     bool updateAndDraw();
+    void beginCatalogLoadMeasurement(uint64_t beganUs=0);
     void finishInitialCatalogInput() { startupCatalogInputPending_ = false; }
 
     void setInstallCallbacks(InstallRequestFn requestInstall, InstallStatusFn statusText);
@@ -225,6 +226,15 @@ private:
     std::vector<CatalogItem> retiredFilteredItems_;
     uint64_t catalogHandoffAtUs_ = 0;
     uint64_t catalogSlowFrameLogAtUs_ = 0;
+    // Keep the class layout identical in regular and measured artifacts.
+    uint64_t catalogLoadBeganUs_ = 0;
+    uint64_t catalogLoadPreviousFrameUs_ = 0;
+    uint64_t catalogLoadWorstFrameUs_ = 0;
+    bool catalogLoadGridDrawn_ = false;
+    bool catalogLoadCoverDrawn_ = false;
+    bool catalogLoadGridThisFrame_ = false;
+    bool catalogLoadCoverThisFrame_ = false;
+    void reportCatalogLoadPresentation();
     enum class ContentFilter {
         All, Installed, Updates, Unrecognized, DataOrGame, Dlc, Category, Genre, Order, Heading
     };
@@ -850,9 +860,10 @@ private:
     void drawThemeSetupOverlay();
     void closeThemeSetup(bool save);
     void applyThemeSetupFocus();
-    bool prepareImageTexture(const std::string& url, const std::string& namespaceName, bool highPriority=false);
+    bool prepareImageTexture(const std::string& url, const std::string& namespaceName, bool highPriority=false, bool diskOnly=false);
+    bool canProbeCatalogCoversDuringDebounce() const;
     void prepareVisibleTextures();
-    void drawImage(const std::string& url, const std::string& namespaceName, int x, int y, int width, int height);
+    bool drawImage(const std::string& url, const std::string& namespaceName, int x, int y, int width, int height);
     void drawImageLoadingPlaceholder(const std::string& url, const std::string& namespaceName, int x, int y, int width, int height);
     void releaseTextures();
     void updateMediaTextureSuspension();

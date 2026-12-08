@@ -14,7 +14,8 @@ soft = manager.split("bool CatalogManager::trySoftNetworkRefresh(", 1)[1].split(
 promote = manager.split("bool promoteCatalogCache(", 1)[1].split("// Compare identical remote payload", 1)[0]
 
 # Recovery bypasses all shortcuts, not just the ETag comparison.
-assert "if (!forceNetwork && idx" in request
+assert "cachedItems_" not in manager and "cachedValid_" not in manager
+assert "readyItems_=std::move(items);" in manager
 assert "forceNetworkPending_ = forceNetwork" in request
 assert "if (!forceNetwork && tryLoadDiskCache" in worker
 assert "if (haveCache && !forceNetwork)" in hard
@@ -85,9 +86,9 @@ assert accept < switch.index("state_.catalog=n;")
 assert accept < switch.index("std::vector<CatalogItem>().swap(allItems_)")
 assert accept < switch.index("releaseTextures()")
 assert "catalog_memory::catalogSwitchBlocked(" in request
-assert request.index("catalog_memory::catalogSwitchBlocked(") < request.index("catalog_memory::retainForSelection(")
 assert request.index("catalog_memory::catalogSwitchBlocked(") < request.index("++requestGeneration_")
-assert soft.index("releaseInactiveCachesLocked();") < soft.index("http.downloadToFile(")
+assert "retainForSelection(" not in request
+assert "ensureZrifIndexDownloaded(catalog, http);" in soft
 assert 'L("CATALOG_ACTION_WAIT"), 5600' in ui
 assert "catalogPriorityToastUntilMs_" in ui
 for lang in ("en", "es", "fr", "de", "it", "pt-BR", "pt-PT", "ru"):
@@ -130,14 +131,13 @@ assert "catalogRankOrderAvailable(pendingCatalogOrder_" in ui
 for label in ("FILTER_ORDER_RATED_ASC", "FILTER_ORDER_DOWNLOADS_ASC", "FILTER_ORDER_COMMENTS", "FILTER_ORDER_COMMENTS_ASC"):
     assert ui.count('"'+label+'"') == 4
 
-# Warm refresh lowers worker priority and destroys the obsolete decoded
-# snapshot only after unlocking. Keep cache-first navigation and validation.
-detach = soft.index("detachRefreshCopyLocked(catalog, retired)")
-unlock = soft.index("sceKernelUnlockMutex(mutex_,1)", detach)
+# Warm refresh keeps the active view available while parsing a replacement
+# at lower priority, without holding the state mutex during the parse.
+phase = soft.index("status_.refreshPhase=RefreshPhase::Applying")
+unlock = soft.index("sceKernelUnlockMutex(mutex_,1)", phase)
 lower_priority = soft.index("SoftApplyPriority applyPriority", unlock)
-free_retired = soft.index("swap(retired)", lower_priority)
-parse = soft.index("CatalogParser::parseFile(temp, fresh)", free_retired)
-assert detach < unlock < lower_priority < free_retired < parse
+parse = soft.index("CatalogParser::parseFile(temp, fresh)", lower_priority)
+assert phase < unlock < lower_priority < parse
 assert "sceKernelChangeThreadPriority(thread, WORKER_PRIORITY)" in manager
 parser = (root / "source/catalog/catalog_parser.cpp").read_text(encoding="utf-8")
 assert "for (const auto& app : applications)" in parser
@@ -158,11 +158,12 @@ assert detail.index("rebuildInstalledDataCandidates()") < detail.index("startIns
 # The Vita still downloads the same source, now with adaptive ranges restored.
 assert "allowParallelRanges" not in http
 assert "ParallelArchiveOutcome::Segmented" in http
-# Fast validated decoding is restricted to Homebrew; SDK fallback remains.
-assert 'std::strcmp(imageCatalogPrefixForPath(path), "H") == 0' in parser
-assert "parseFastHomebrew(path, outItems)" in parser
+# All catalog profiles share the decoder and retain the SDK fallback.
+assert "parseFastCatalog(" in parser
+assert "imageCatalogPrefixForPath(path)" in parser
 assert "sce::Json::Parser::parse(root, path.c_str())" in parser
-assert "YYJSON_READ_INSITU" in parser and "kFastHomebrewMaxBytes" in parser
+assert "YYJSON_READ_INSITU" in parser
+assert "kFastVitaMaxBytes" in parser and "BoundedJsonAllocator" in parser
 assert parser.count("decodeApplications(")==3
 # The visible old data is finally released in bounded frame slices.
 assert "retiredCatalogItems_ = std::move(allItems_);" in ui
@@ -188,4 +189,4 @@ with tempfile.TemporaryDirectory() as work:
                     "-I", str(root / "include"), "-I", str(vendor),
                     "tests/test_catalog_fast_json.cpp", obj, "-o", exe], check=True)
     subprocess.run([exe], check=True)
-print("Fast Homebrew JSON compatibility fixtures passed")
+print("Fast catalog JSON compatibility fixtures passed")

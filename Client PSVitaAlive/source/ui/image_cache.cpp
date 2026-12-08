@@ -438,7 +438,7 @@ void ImageCache::cancelQueuedExcept(const std::unordered_set<std::string>& keep)
     (void)removed;
 }
 
-std::string ImageCache::request(const std::string&url,const std::string&ns,bool highPriority){
+std::string ImageCache::request(const std::string&url,const std::string&ns,bool highPriority,bool diskOnly){
     if(url.empty()||mutex_<0)return{};
     const TaggedImageUrl tagged=splitCacheTag(url);
     const std::string full=normalizeUrl(tagged.url);
@@ -448,7 +448,7 @@ std::string ImageCache::request(const std::string&url,const std::string&ns,bool 
 
     size_t supersededQueued=0;bool cancelledSupersededActive=false;
     sceKernelLockMutex(mutex_,1,nullptr);
-    if(!queuePathAllowed(path)){sceKernelUnlockMutex(mutex_,1);return path;}
+    if(!queuePathAllowed(path)||(diskOnly&&diskWorkerThread_<0)){sceKernelUnlockMutex(mutex_,1);return path;}
     if(!identityStem.empty()){
         for(size_t i=0;i<queue_.size();){
             if(queue_[i].path!=path&&pathMatchesIdentity(queue_[i].path,identityStem)){
@@ -466,7 +466,10 @@ std::string ImageCache::request(const std::string&url,const std::string&ns,bool 
     if(contains(ready_,path)){sceKernelUnlockMutex(mutex_,1);return path;}
     if(contains(pending_,path) || std::any_of(lanes_.begin(),lanes_.end(),
         [&](const TransferLane& lane){return lane.path==path;})){
-        if(highPriority)for(auto& job:queue_)if(job.path==path)job.highPriority=true;
+        for(auto& job:queue_)if(job.path==path){
+            if(highPriority)job.highPriority=true;
+            if(!diskOnly)job.diskOnly=false; // normal browsing may download after a local miss
+        }
         sceKernelUnlockMutex(mutex_,1);return path;
     }
     if(networkPaused_ && !(queueMode_ && allowCachedIcons_ && ns=="app")){sceKernelUnlockMutex(mutex_,1);return path;}
@@ -490,6 +493,7 @@ std::string ImageCache::request(const std::string&url,const std::string&ns,bool 
     pending_.push_back(path);
     queue_.push_back({full,path,0});
     queue_.back().highPriority=highPriority;
+    queue_.back().diskOnly=diskOnly;
     (void)supersededQueued;
     (void)cancelledSupersededActive;
     sceKernelUnlockMutex(mutex_,1);
@@ -770,7 +774,7 @@ int ImageCache::workerMain(unsigned index) {
         if((index==0 || (active>0&&allowParallel)) &&
            (!networkPaused_ || (queueMode_ && allowCachedIcons_))){
             const auto eligible=[&](const Job& candidate){
-                if(!queuePathAllowed(candidate.path) || candidate.path==diskProbePath_ ||
+                if(candidate.diskOnly || !queuePathAllowed(candidate.path) || candidate.path==diskProbePath_ ||
                    candidate.path==pruningPath_)return false;
                 for(const auto& other:lanes_)if(!other.path.empty()){
                     if(candidate.path==other.path)return false;

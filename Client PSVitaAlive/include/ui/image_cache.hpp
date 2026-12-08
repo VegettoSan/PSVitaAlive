@@ -29,7 +29,8 @@ public:
     bool init(const StartupMaintenanceProgressFn& startupProgress = StartupMaintenanceProgressFn());
     void shutdown();
 
-    std::string request(const std::string& url, const std::string& namespaceName, bool highPriority=false);
+    std::string request(const std::string& url, const std::string& namespaceName, bool highPriority=false,
+                        bool diskOnly=false);
     // History may only probe a validated local app key; never download from it.
     std::string requestHistoryIcon(const std::string& key);
     std::string historyIconPath(const std::string& key) const;
@@ -86,6 +87,7 @@ private:
         int attempt = 0;
         bool diskChecked = false;
         bool highPriority = false;
+        bool diskOnly = false; // parked after a miss until a normal request permits network
         bool diskProbeTried = false; // invalid hits are rechecked by the network worker before removal
     };
 

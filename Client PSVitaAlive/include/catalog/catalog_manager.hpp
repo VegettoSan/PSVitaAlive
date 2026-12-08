@@ -3,6 +3,7 @@
 #include "ui/ui_types.hpp"
 
 #include <atomic>
+#include <memory>
 #include <string>
 #include <vector>
 
@@ -51,14 +52,15 @@ public:
     bool actionBlockedByCatalog() const;
     Status status() const;
     bool takeReady(std::vector<ui::CatalogItem>& outItems, ui::CatalogType& catalog);
-    // Read only display fields from already-loaded catalogs. No new parsing/downloads.
+    // Resolve optional saved-ZIP decoration from the Homebrew display index. No I/O.
     bool savedZipAppDisplay(const std::string& appId, const std::string& titleId,
                             std::string& name, std::string& icon) const;
 
 private:
     SceUID mutex_ = -1;
     SceUID workerThread_ = -1;
-    volatile bool stopping_ = false;
+    SceUID requestWake_ = -1; // one pending wake; request data remains mutex-owned
+    std::atomic<bool> stopping_{false};
 
     ui::CatalogType requestedCatalog_ = ui::CatalogType::Homebrew;
     bool requestPending_ = false;
@@ -74,11 +76,15 @@ private:
     bool readyPending_ = false;
     ui::CatalogType readyCatalog_ = ui::CatalogType::Homebrew;
 
-    // In-memory cache of validated catalogs (zRIF lives in separate .zrifidx files).
-    std::vector<ui::CatalogItem> cachedItems_[static_cast<int>(ui::CatalogType::Count)];
-    bool cachedValid_[static_cast<int>(ui::CatalogType::Count)] = {};
-
-
+    // One full catalog is owned by the screen (or awaiting handoff above).
+    // After a tab switch the worker destroys this moved vector before parsing.
+    std::vector<ui::CatalogItem> retiredItems_;
+    struct SavedZipDisplayRow { std::string id, titleId, name, icon; };
+    using SavedZipDisplayIndex = std::vector<SavedZipDisplayRow>;
+    std::shared_ptr<const SavedZipDisplayIndex> savedZipDisplay_;
+    uint64_t requestStartedUs_ = 0; // opt-in timing, mutex-owned
+    static std::shared_ptr<const SavedZipDisplayIndex> makeSavedZipDisplay(
+        ui::CatalogType catalog, const std::vector<ui::CatalogItem>& items);
     static int workerEntry(SceSize args, void* argp);
     int workerMain();
     bool loadCatalog(ui::CatalogType catalog, std::vector<ui::CatalogItem>& outItems,
@@ -86,12 +92,10 @@ private:
     bool tryLoadDiskCache(ui::CatalogType catalog, std::vector<ui::CatalogItem>& outItems);
     bool trySoftNetworkRefresh(ui::CatalogType catalog, std::vector<ui::CatalogItem>& outItems,
                                unsigned generation);
-    // Caller holds mutex_. Only evict decoded RAM copies, never disk cache.
-    void releaseInactiveCachesLocked();
-    void detachRefreshCopyLocked(ui::CatalogType catalog,
-                                 std::vector<ui::CatalogItem>& retired);
+    // Caller holds mutex_. Index is built outside the lock, never full-sized.
     void publishReady(ui::CatalogType catalog, std::vector<ui::CatalogItem>& items,
-                      const char* message, bool softRefresh, bool keepRamCopy = true);
+                      const char* message, bool softRefresh,
+                      std::shared_ptr<const SavedZipDisplayIndex>& display);
     const char* fileName(ui::CatalogType catalog) const;
     const char* label(ui::CatalogType catalog) const;
     std::string cachePath(ui::CatalogType catalog) const;

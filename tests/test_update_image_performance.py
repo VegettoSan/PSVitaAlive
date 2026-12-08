@@ -65,7 +65,7 @@ print("Event-driven update scan, FIFO image handoff, immediate update admission 
 
 # Protected transfer screenshots: every admission/decoding/publication boundary
 # uses the shared namespace gate, and policy tightening clears pending results.
-assert "if(!queuePathAllowed(path))" in request
+assert "if(!queuePathAllowed(path)" in request
 assert "queuePathAllowed(path)" in take
 assert "queuePathAllowed(p)" in publish
 assert "queuePathAllowed(p)" in section(image, "bool ImageCache::serviceDecodedIcon()", "bool ImageCache::isReady(")
@@ -109,7 +109,9 @@ assert "!queueMode_&&!networkPaused_&&!bulkPreload_" in worker
 assert "if(index!=0 && (!connected || candidate.url.empty() || !visible))return false;" in worker
 assert "candidate.path==other.path" in worker and "candidate.path==pruningPath_" in worker
 assert "candidate.highPriority&&eligible(candidate)" in worker
-assert "if(highPriority)for(auto& job:queue_)" in request
+assert "if(highPriority)job.highPriority=true;" in request
+assert "if(!diskOnly)job.diskOnly=false;" in request
+assert "candidate.diskOnly || !queuePathAllowed(candidate.path)" in worker
 assert "contains(decodeWanted_,other.path)" in worker and "activeArchive>=2" in worker
 assert "(index!=0&&(queueMode_||bulkPreload_))" in worker
 assert "i!=0 || pauseStarted" in policy
@@ -135,4 +137,6 @@ print("Ready PNG icon passthrough, size guards and normalization fallback checke
 before_normalize = section(worker, "if(normalizeMutex_>=0)sceKernelLockMutex", "uint64_t sourceBytes=0;")
 assert "if(shouldCancel())" in before_normalize and "sceIoRemove(job.path.c_str())" in before_normalize
 assert 'prepareOne(visibleScreenshots.front(),"shot",true)' in ui
-assert "imageCache_->request(url,ns,highPriority)" in prepare
+assert "imageCache_->request(url,ns,highPriority,diskOnly)" in prepare
+assert "beginCatalogLoadMeasurement" in ui and "screen.beginCatalogLoadMeasurement();" in main
+assert "[CatalogOpen]" in ui

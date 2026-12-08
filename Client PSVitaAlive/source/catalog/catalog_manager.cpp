@@ -93,16 +93,30 @@ bool CatalogManager::init(){
     mutex_=sceKernelCreateMutex("PSVitaAliveCatalog",0,0,nullptr);
     if(mutex_<0)return false;
     stopping_=false;
+    requestWake_=sceKernelCreateSema("PSVitaAliveCatalogWake",0,0,1,nullptr);
+    if(requestWake_<0)
+        diagnostics::log("[CatalogManager] request wake unavailable; using idle polling");
 
+    const auto cleanupInit = [this] {
+        if(requestWake_>=0){sceKernelDeleteSema(requestWake_);requestWake_=-1;}
+        sceKernelDeleteMutex(mutex_);mutex_=-1;
+    };
     workerThread_=sceKernelCreateThread("PSVitaAliveCatalogWorker",&CatalogManager::workerEntry,WORKER_PRIORITY,WORKER_STACK,0,0,nullptr);
-    if(workerThread_<0){sceKernelDeleteMutex(mutex_);mutex_=-1;return false;}
+    if(workerThread_<0){cleanupInit();return false;}
     CatalogManager*self=this;
     const int result=sceKernelStartThread(workerThread_,sizeof(self),&self);
-    if(result<0){sceKernelDeleteThread(workerThread_);workerThread_=-1;sceKernelDeleteMutex(mutex_);mutex_=-1;return false;}
+    if(result<0){sceKernelDeleteThread(workerThread_);workerThread_=-1;cleanupInit();return false;}
     diagnostics::log("[CatalogManager] initialized");
     return true;
 }
-void CatalogManager::shutdown(){stopping_=true;if(workerThread_>=0){sceKernelWaitThreadEnd(workerThread_,nullptr,nullptr);sceKernelDeleteThread(workerThread_);workerThread_=-1;}if(mutex_>=0){sceKernelDeleteMutex(mutex_);mutex_=-1;}diagnostics::log("[CatalogManager] shutdown");}
+void CatalogManager::shutdown(){
+    stopping_=true;
+    if(requestWake_>=0)sceKernelSignalSema(requestWake_,1);
+    if(workerThread_>=0){sceKernelWaitThreadEnd(workerThread_,nullptr,nullptr);sceKernelDeleteThread(workerThread_);workerThread_=-1;}
+    if(requestWake_>=0){sceKernelDeleteSema(requestWake_);requestWake_=-1;}
+    if(mutex_>=0){sceKernelDeleteMutex(mutex_);mutex_=-1;}
+    diagnostics::log("[CatalogManager] shutdown");
+}
 const char* CatalogManager::fileName(ui::CatalogType catalog)const{switch(catalog){case ui::CatalogType::VitaGames:return"catalog_psvita_games.json";case ui::CatalogType::PspGames:return"catalog_psp_games.json";case ui::CatalogType::Ps1Games:return"catalog_ps1_games.json";default:return"catalog.json";}}
 const char* CatalogManager::label(ui::CatalogType catalog)const{return ui::catalogName(catalog);}
 std::string CatalogManager::cachePath(ui::CatalogType catalog)const{return std::string(CACHE_DIR)+"/"+fileName(catalog);}
@@ -174,59 +188,19 @@ bool CatalogManager::request(ui::CatalogType catalog, bool forceNetwork,
         return true;
     }
 
-    // Normal navigation retains only the selected and immediately previous
-    // catalogs. During an actual transfer/apply, never restore inactive data.
-    const bool updating = workerOperationActive_ &&
-        (status_.refreshPhase == RefreshPhase::Downloading ||
-         status_.refreshPhase == RefreshPhase::Applying);
-    const auto previous = outgoingItems ? outgoingCatalog : requestedCatalog_;
-    const size_t released = catalog_memory::retainForSelection(
-        cachedItems_, cachedValid_, static_cast<size_t>(catalog),
-        static_cast<size_t>(previous), outgoingItems, updating);
-    if (released)
-        diagnostics::log("[CatalogManager] navigation RAM eviction: entries=" +
-                         std::to_string(released));
-
-    // Mid-load retarget: keep Loading, only change what the worker should finish next.
-    if (status_.state == State::Loading) {
-        ++requestGeneration_;
-        requestedCatalog_ = catalog;
-        requestPending_ = true;
-        forceNetworkPending_ = forceNetwork;
-        status_.catalog = catalog;
-        status_.label = label(catalog);
-        status_.message = "Switching catalog — please wait...";
-        status_.error.clear();
-        status_.softRefresh = false;
-        status_.refreshPhase = RefreshPhase::None;
+    // A previous publication must be consumed before a new tab can own
+    // the mailbox. Do not reset focus or release outgoing data on rejection.
+    if (readyPending_ ||
+        (outgoingItems && catalog != outgoingCatalog &&
+         !catalog_memory::retireForSelection(*outgoingItems, retiredItems_))) {
         sceKernelUnlockMutex(mutex_, 1);
-        diagnostics::log(std::string("[CatalogManager] supersede in-flight load -> ") + label(catalog));
-        return true;
+        return false;
     }
 
-    const int idx = static_cast<int>(catalog);
-    if (!forceNetwork && idx >= 0 && idx < static_cast<int>(ui::CatalogType::Count) &&
-        cachedValid_[idx] && !cachedItems_[idx].empty()) {
-        ++requestGeneration_; // invalidate any older background validator
-        readyItems_ = cachedItems_[idx];
-        readyCatalog_ = catalog;
-        readyPending_ = true;
-        status_.state = State::Ready;
-        status_.catalog = catalog;
-        status_.current = 1;
-        status_.total = 1;
-        status_.label = label(catalog);
-        status_.message = "Ready (memory cache)";
-        status_.error.clear();
-        status_.softRefresh = false;
-        status_.refreshPhase = RefreshPhase::None;
-        requestedCatalog_ = catalog;
-        requestPending_ = false;
-        sceKernelUnlockMutex(mutex_, 1);
-        diagnostics::log(std::string("[CatalogManager] memory cache hit for ") + label(catalog));
-        return true;
-    }
-
+#if PSVITAALIVE_ENABLE_CATALOG_LOAD_METRICS
+    requestStartedUs_ = catalog_trace::nowUs();
+    const size_t retiredCount = retiredItems_.size();
+#endif
     ++requestGeneration_;
     status_.state = State::Loading;
     status_.catalog = catalog;
@@ -235,11 +209,18 @@ bool CatalogManager::request(ui::CatalogType catalog, bool forceNetwork,
     status_.label = label(catalog);
     status_.message = ::psvitaalive::L(::psvitaalive::TextId::LoadingCatalogLocalCache);
     status_.error.clear();
+    status_.softRefresh = false;
     status_.refreshPhase = RefreshPhase::None;
     requestPending_ = true;
     forceNetworkPending_ = forceNetwork;
     requestedCatalog_ = catalog;
     sceKernelUnlockMutex(mutex_, 1);
+    if(requestWake_>=0)sceKernelSignalSema(requestWake_,1);
+#if PSVITAALIVE_ENABLE_CATALOG_LOAD_METRICS
+    diagnostics::log(std::string("[CatalogLoad] stage=request catalog=") + label(catalog) +
+                     " retired_items=" + std::to_string(retiredCount) +
+                     " force_network=" + (forceNetwork ? "1" : "0"));
+#endif
     return true;
 }
 
@@ -247,23 +228,29 @@ bool CatalogManager::savedZipAppDisplay(const std::string& appId, const std::str
                                        std::string& name, std::string& icon) const {
     if (mutex_ < 0 || (appId.empty() && titleId.empty())) return false;
     if (sceKernelLockMutex(mutex_, 1, nullptr) < 0) return false;
-    const ui::CatalogItem* found = nullptr;
-    bool ambiguous = false;
-    for (int i = 0; i < static_cast<int>(ui::CatalogType::Count) && !ambiguous; ++i) {
-        if (!cachedValid_[i]) continue;
-        for (const auto& app : cachedItems_[i]) {
-            if (!storage::savedZipMatchesApp(appId, titleId, app.id, app.titleId)) continue;
-            if (found) { ambiguous = true; break; }
-            found = &app;
-        }
-    }
-    const bool matched = found && !ambiguous;
-    if (matched) {
-        name = found->name;
-        icon = found->icon.empty() ? found->cover : found->icon;
-    }
+    const auto index = savedZipDisplay_;
     sceKernelUnlockMutex(mutex_, 1);
-    return matched;
+    if (!index) return false;
+    const SavedZipDisplayRow* found = nullptr;
+    for (const auto& app : *index) {
+        if (!storage::savedZipMatchesApp(appId, titleId, app.id, app.titleId)) continue;
+        if (found) return false; // ambiguous: preserve the manifest/default name
+        found = &app;
+    }
+    if (!found) return false;
+    name = found->name;
+    icon = found->icon;
+    return true;
+}
+
+std::shared_ptr<const CatalogManager::SavedZipDisplayIndex> CatalogManager::makeSavedZipDisplay(
+    ui::CatalogType catalog, const std::vector<ui::CatalogItem>& items) {
+    if (catalog != ui::CatalogType::Homebrew) return {};
+    auto index = std::make_shared<SavedZipDisplayIndex>();
+    index->reserve(items.size());
+    for (const auto& app : items)
+        index->push_back({app.id, app.titleId, app.name, app.icon.empty() ? app.cover : app.icon});
+    return index;
 }
 
 CatalogManager::Status CatalogManager::status()const{Status result;if(mutex_<0)return result;sceKernelLockMutex(mutex_,1,nullptr);result=status_;sceKernelUnlockMutex(mutex_,1);return result;}
@@ -365,28 +352,6 @@ bool CatalogManager::tryLoadDiskCache(ui::CatalogType catalog, std::vector<ui::C
     return true;
 }
 
-void CatalogManager::releaseInactiveCachesLocked() {
-    const auto keep = static_cast<size_t>(requestedCatalog_);
-    const size_t released = catalog_memory::releaseExcept(cachedItems_, cachedValid_, keep);
-    if (released)
-        diagnostics::log("[CatalogManager] RAM eviction: inactive entries=" +
-                         std::to_string(released));
-}
-
-void CatalogManager::detachRefreshCopyLocked(ui::CatalogType catalog,
-                                              std::vector<ui::CatalogItem>& retired) {
-    // Cache-first publication has already been consumed by the screen.
-    // The old validated disk file stays intact until fresh parsing succeeds.
-    // If the user switched tabs, never evict the new requested catalog.
-    if (catalog == requestedCatalog_ && !readyPending_) {
-        const auto idx = static_cast<size_t>(catalog);
-        const size_t released = catalog_memory::detachEntry(cachedItems_, cachedValid_, idx, retired);
-        if (released)
-            diagnostics::log("[CatalogManager] RAM eviction: redundant refresh entries=" +
-                             std::to_string(released));
-    }
-}
-
 bool CatalogManager::trySoftNetworkRefresh(ui::CatalogType catalog,
                                            std::vector<ui::CatalogItem>& outItems,
                                            unsigned generation) {
@@ -466,7 +431,6 @@ bool CatalogManager::trySoftNetworkRefresh(ui::CatalogType catalog,
         http.shutdown();
         return false;
     }
-    releaseInactiveCachesLocked();
     status_.softRefresh = true;
     status_.state = State::Ready;
     status_.message = "Updating catalog from network — please wait...";
@@ -523,16 +487,11 @@ bool CatalogManager::trySoftNetworkRefresh(ui::CatalogType catalog,
             http.shutdown();
             return false;
         }
-        std::vector<ui::CatalogItem> retired;
-        detachRefreshCopyLocked(catalog, retired);
         status_.message="Processing updated catalog...";
         status_.refreshPhase=RefreshPhase::Applying;
         status_.current=0;status_.total=0;
         sceKernelUnlockMutex(mutex_,1);
         SoftApplyPriority applyPriority(workerThread_);
-        // Drop the redundant snapshot before allocating the next DOM, but
-        // never hold the state mutex (polled by the UI) during destruction.
-        std::vector<ui::CatalogItem>().swap(retired);
         std::vector<ui::CatalogItem> fresh;
 #if PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS
         const uint64_t parseStart = catalog_trace::nowUs();
@@ -626,7 +585,6 @@ bool CatalogManager::loadCatalog(ui::CatalogType catalog, std::vector<ui::Catalo
     // Never resume a previous incomplete catalog download.
     sceIoRemove(temp.c_str());
     sceKernelLockMutex(mutex_, 1, nullptr);
-    releaseInactiveCachesLocked();
     status_.refreshPhase = RefreshPhase::Downloading;
     ++status_.refreshSerial;
     status_.current = status_.total = 0;
@@ -644,7 +602,6 @@ bool CatalogManager::loadCatalog(ui::CatalogType catalog, std::vector<ui::Catalo
 
     if (result == HttpResult::Ok) {
         sceKernelLockMutex(mutex_,1,nullptr);
-        releaseInactiveCachesLocked();
         status_.message="Processing downloaded catalog...";
         status_.refreshPhase=RefreshPhase::Applying;
         status_.current=0;status_.total=0;
@@ -704,19 +661,11 @@ bool CatalogManager::loadCatalog(ui::CatalogType catalog, std::vector<ui::Catalo
 }
 
 void CatalogManager::publishReady(ui::CatalogType catalog, std::vector<ui::CatalogItem>& items,
-                                  const char* message, bool softRefresh, bool keepRamCopy) {
-    const int cidx = static_cast<int>(catalog);
+                                   const char* message, bool softRefresh,
+                                   std::shared_ptr<const SavedZipDisplayIndex>& display) {
     const size_t itemCount = items.size();
-    if (cidx >= 0 && cidx < static_cast<int>(ui::CatalogType::Count)) {
-        if (keepRamCopy) {
-            cachedItems_[cidx] = items;
-            cachedValid_[cidx] = true;
-        } else {
-            // A fresh network result is moved directly to the UI. Avoid a
-            // third decoded copy while the UI still owns the previous version.
-            catalog_memory::releaseEntry(cachedItems_, cachedValid_, static_cast<size_t>(cidx));
-        }
-    }
+    // Swap so the prior small decoration index is destroyed outside the lock.
+    if (display) savedZipDisplay_.swap(display);
     // Unexpected overwrite is relevant to catalog error reports even when CATTRACE is off.
     if(readyPending_)diagnostics::log(std::string("[CatalogManager] WARNING unconsumed ready overwrite old=")
         +label(readyCatalog_)+" new="+label(catalog));
@@ -749,6 +698,10 @@ int CatalogManager::workerMain() {
         bool haveRequest = false;
         bool forceNetwork = false;
         unsigned gen = 0;
+        std::vector<ui::CatalogItem> retired;
+#if PSVITAALIVE_ENABLE_CATALOG_LOAD_METRICS
+        uint64_t requestStartedUs = 0;
+#endif
 
         sceKernelLockMutex(mutex_, 1, nullptr);
         if (requestPending_) {
@@ -760,8 +713,10 @@ int CatalogManager::workerMain() {
             forceNetworkPending_ = false;
             haveRequest = true;
             workerOperationActive_ = true;
-            // request() already bounded normal browsing to current + previous.
-            // Actual network transfers evict inactive catalogs before allocation.
+            retired.swap(retiredItems_);
+#if PSVITAALIVE_ENABLE_CATALOG_LOAD_METRICS
+            requestStartedUs = requestStartedUs_;
+#endif
             status_.state = State::Loading;
             status_.catalog = catalog;
             status_.label = label(catalog);
@@ -775,7 +730,10 @@ int CatalogManager::workerMain() {
         sceKernelUnlockMutex(mutex_, 1);
 
         if (!haveRequest) {
-            sceKernelDelayThread(50 * 1000);
+            // A permit survives a request arriving between unlock and wait.
+            // If semaphore creation fails, retain the original polling fallback.
+            if(requestWake_<0 || sceKernelWaitSema(requestWake_,1,nullptr)<0)
+                sceKernelDelayThread(50 * 1000);
             continue;
         }
 
@@ -790,6 +748,17 @@ int CatalogManager::workerMain() {
                 sceKernelUnlockMutex(mutex, 1);
             }
         } operation{mutex_, workerOperationActive_};
+
+        // This is the previous UI catalog, not another cached snapshot.
+        // Free its strings before decoding the next catalog, outside the lock.
+        std::vector<ui::CatalogItem>().swap(retired);
+#if PSVITAALIVE_ENABLE_CATALOG_LOAD_METRICS
+        auto logReady = [&](const char* stage, size_t items) {
+            diagnostics::log(std::string("[CatalogLoad] stage=") + stage +
+                " catalog=" + label(catalog) + " items=" + std::to_string(items) +
+                " request_ms=" + std::to_string((catalog_trace::nowUs() - requestStartedUs) / 1000ULL));
+        };
+#endif
 
         PSVA_TRACE_EVENT("worker_request",std::string("catalog=")+label(catalog)+
             " gen="+std::to_string(gen));
@@ -814,11 +783,20 @@ int CatalogManager::workerMain() {
         if (!forceNetwork && tryLoadDiskCache(catalog, diskItems)) {
             diagnostics::log(std::string("[CatalogManager] cache-first show: ") + label(catalog) +
                              " items=" + std::to_string(diskItems.size()));
-            sceKernelLockMutex(mutex_, 1, nullptr);
-            if (!(requestPending_ || catalog != requestedCatalog_ || gen != requestGeneration_)) {
-                publishReady(catalog, diskItems, "Using cached catalog", true);
+            {
+                auto display = makeSavedZipDisplay(catalog, diskItems);
+#if PSVITAALIVE_ENABLE_CATALOG_LOAD_METRICS
+                const auto count = diskItems.size();
+#endif
+                sceKernelLockMutex(mutex_, 1, nullptr);
+                if (!(requestPending_ || catalog != requestedCatalog_ || gen != requestGeneration_)) {
+                    publishReady(catalog, diskItems, "Using cached catalog", true, display);
+                }
+                sceKernelUnlockMutex(mutex_, 1);
+#if PSVITAALIVE_ENABLE_CATALOG_LOAD_METRICS
+                if (diskItems.empty()) logReady("disk_ready", count);
+#endif
             }
-            sceKernelUnlockMutex(mutex_, 1);
 
             if (isStale()) continue;
             // Never overwrite a not-yet-consumed cache-first payload.
@@ -836,13 +814,20 @@ int CatalogManager::workerMain() {
             std::vector<ui::CatalogItem> fresh;
             if (trySoftNetworkRefresh(catalog, fresh, gen) && !fresh.empty()) {
                 if (isStale()) continue;
+                auto display = makeSavedZipDisplay(catalog, fresh);
+#if PSVITAALIVE_ENABLE_CATALOG_LOAD_METRICS
+                const auto count = fresh.size();
+#endif
                 sceKernelLockMutex(mutex_, 1, nullptr);
                 if (!(requestPending_ || catalog != requestedCatalog_ || gen != requestGeneration_)) {
-                    publishReady(catalog, fresh, "Catalog updated", false, false);
+                    publishReady(catalog, fresh, "Catalog updated", false, display);
                     diagnostics::log(std::string("[CatalogManager] hot-swap after soft refresh: ") +
                                      label(catalog));
                 }
                 sceKernelUnlockMutex(mutex_, 1);
+#if PSVITAALIVE_ENABLE_CATALOG_LOAD_METRICS
+                if (fresh.empty()) logReady("network_swap", count);
+#endif
             } else {
                 sceKernelLockMutex(mutex_, 1, nullptr);
                 if (!requestPending_ && catalog == requestedCatalog_ && gen == requestGeneration_) {
@@ -869,6 +854,10 @@ int CatalogManager::workerMain() {
                 ok = loadCatalog(catalog, loaded, true) && !loaded.empty();
         }
 
+        auto display = ok ? makeSavedZipDisplay(catalog, loaded) : nullptr;
+#if PSVITAALIVE_ENABLE_CATALOG_LOAD_METRICS
+        const auto count = loaded.size();
+#endif
         sceKernelLockMutex(mutex_, 1, nullptr);
         if (requestPending_ || catalog != requestedCatalog_ || gen != requestGeneration_) {
             diagnostics::log(std::string("[CatalogManager] discard stale result for ") + label(catalog));
@@ -882,9 +871,11 @@ int CatalogManager::workerMain() {
             continue;
         }
 
+#if PSVITAALIVE_ENABLE_CATALOG_LOAD_METRICS
+        const bool downloaded = status_.refreshPhase == RefreshPhase::Updated;
+#endif
         if (ok) {
-            const bool downloaded = status_.refreshPhase == RefreshPhase::Updated;
-            publishReady(catalog, loaded, ::psvitaalive::L(::psvitaalive::TextId::CatalogReadyMsg), false, !downloaded);
+            publishReady(catalog, loaded, ::psvitaalive::L(::psvitaalive::TextId::CatalogReadyMsg), false, display);
         } else {
             status_.state = State::Failed;
             status_.catalog = catalog;
@@ -894,6 +885,9 @@ int CatalogManager::workerMain() {
             status_.refreshPhase = RefreshPhase::None;
         }
         sceKernelUnlockMutex(mutex_, 1);
+#if PSVITAALIVE_ENABLE_CATALOG_LOAD_METRICS
+        logReady(ok ? (downloaded ? "network_ready" : "cache_fallback") : "failed", count);
+#endif
     }
     return 0;
 }
