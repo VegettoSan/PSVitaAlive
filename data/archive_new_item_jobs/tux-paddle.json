@@ -23,7 +23,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/tux-paddle/fc49e6e79d07334fc594ef73f1321a56a603b93a24901ce1fb9e3fa46475f72a.png": "icon0.png"
   },
   "attempted": [
-    "tux-paddle v1.3.vpk"
+    "tux-paddle v1.3.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-08T03:19:17+00:00",
