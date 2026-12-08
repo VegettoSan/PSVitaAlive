@@ -60,18 +60,6 @@
       "title_id": "NFS300001",
       "sha256": "f9ed6ce2a4b5498a4a8d40392b5017b573c56d1f7cdd0b57d71b4e45d84bbf49",
       "md5": "0e04c08bddf8553cbc7aa08ce90051f0"
-    },
-    "dungeon-hunter-2": {
-      "version": "1.2.0",
-      "source_url": "https://github.com/MetalSyntax/Dungeon-Hunter-2-vita/releases/download/v1.2.0/dungeon_hunter_2.vpk",
-      "archive_identifier": "dungeon-hunter-2-ps-vita",
-      "filename": "dungeon-hunter-2 v1.2.0.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-08T04:44:23+00:00",
-      "size_bytes": 5091052,
-      "title_id": "PSVDH0002",
-      "sha256": "55c15f87e333be591d0e7d7e6e16eef638ecea0ab44c7084c11d3024483e2e90",
-      "md5": "51599264b8419305cc8644612d274773"
     }
   },
   "superseded": {
