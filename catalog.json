@@ -127,7 +127,7 @@
       "horror",
       "source-port"
     ],
-    "req": "Extract aitd.vpk from the official ZIP and install it with VitaShell. Place each owned compatible PC game in a separate folder under ux0:data/aitd/.",
+    "req": "Place each owned compatible PC game in a separate folder under ux0:data/aitd/.",
     "st": "Verified",
     "v": "0.7.0",
     "vd": "2026-12-07",
@@ -136,11 +136,6 @@
     "su": "https://github.com/xesf/aitd",
     "rp": "https://github.com/xesf/aitd/releases/tag/v0.7.0",
     "l": [
-      {
-        "t": "Official Website",
-        "n": "Official ZIP (manual VPK install)",
-        "u": "https://github.com/xesf/aitd/releases/download/v0.7.0/aitd-vita-0.7.0.zip"
-      },
       {
         "t": "Download",
         "n": "VPK",
@@ -590,6 +585,40 @@
     ]
   },
   {
+    "id": "repohub",
+    "tid": "REPOHUB01",
+    "n": "RepoHub",
+    "d": "Browse GitHub repositories and download releases from PS Vita.",
+    "ld": "Browse GitHub repositories and download releases from PS Vita.",
+    "aids": [
+      "robdevs"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "downloader"
+    ],
+    "req": "Wi-Fi is required. Public browsing does not require a personal access token.",
+    "st": "Verified",
+    "v": "0.15",
+    "vd": "2020-01-08",
+    "sz": 2318041,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/repohub/5754fd760a0db60bdb5540050b8f63259987b4e0b251b399e02fbce248d06686.png",
+    "su": "https://github.com/robDevs/RepoHub",
+    "rp": "https://github.com/robDevs/RepoHub/releases/tag/v0.15",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/robDevs/RepoHub/releases/download/v0.15/RepoHub.vpk",
+        "sz": 2318041,
+        "rec": true
+      }
+    ],
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/repohub/9b1f359345ea57d084de02887278bdc9f97771a0dc68c3ad4cdf1ecbcbbe7591.png"
+    ]
+  },
+  {
     "id": "nfsse",
     "tid": "NFSSE0001",
     "n": "The Need for Speed: Special Edition",
@@ -821,6 +850,74 @@
         "sz": 134541294,
         "xp": "ux0:"
       }
+    ]
+  },
+  {
+    "id": "vita-bible-reader",
+    "tid": "VBIB00001",
+    "n": "Vita Bible Reader",
+    "d": "Read, search and annotate Bible translations on PS Vita.",
+    "ld": "Read, search and annotate Bible translations on PS Vita.",
+    "aids": [
+      "eurycake"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "ebook-reader"
+    ],
+    "req": "Download an open-licensed translation in the app or import a compatible XML or text file; no translations are bundled.",
+    "st": "Verified",
+    "v": "1.0.1",
+    "vd": "2026-12-02",
+    "sz": 3858749,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-bible-reader/4424a2171934840acc87d03ae8e8e9fa2444acb55a4c875186a2eccd966703dd.png",
+    "su": "https://github.com/Eurycake/Vita-Bible-Reader",
+    "rp": "https://github.com/Eurycake/Vita-Bible-Reader/releases/tag/v1.0.1",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Eurycake/Vita-Bible-Reader/releases/download/v1.0.1/VitaBibleReader.vpk",
+        "sz": 3858749,
+        "rec": true
+      }
+    ],
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-bible-reader/4424a2171934840acc87d03ae8e8e9fa2444acb55a4c875186a2eccd966703dd.png"
+    ]
+  },
+  {
+    "id": "vita-flight-radar",
+    "tid": "VFLR00001",
+    "n": "VitaFlightRadar",
+    "d": "Follow live aircraft and look up flights on an interactive map.",
+    "ld": "Follow live aircraft and look up flights on an interactive map.",
+    "aids": [
+      "1000660928-design"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "other"
+    ],
+    "req": "Wi-Fi is required for live flight and map data.",
+    "st": "Verified",
+    "v": "2.5",
+    "vd": "2026-10-11",
+    "sz": 1394254,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-flight-radar/7918a7a0f1323bfa5f00b529578a5d0594ab49c54f357c3170508e650a50023d.png",
+    "su": "https://github.com/1000660928-design/VitaFlightRadar",
+    "rp": "https://github.com/1000660928-design/VitaFlightRadar/releases/tag/v2.5",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/1000660928-design/VitaFlightRadar/releases/download/v2.5/VitaFlightRadar-v2.5.vpk",
+        "sz": 1394254,
+        "rec": true
+      }
+    ],
+    "ss": [
+      "https://i.redd.it/63lf2ja68xph1.jpeg"
     ]
   },
   {

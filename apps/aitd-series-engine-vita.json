@@ -12,7 +12,7 @@
     "horror",
     "source-port"
   ],
-  "req": "Extract aitd.vpk from the official ZIP and install it with VitaShell. Place each owned compatible PC game in a separate folder under ux0:data/aitd/.",
+  "req": "Place each owned compatible PC game in a separate folder under ux0:data/aitd/.",
   "st": "Verified",
   "v": "0.7.0",
   "vd": "2026-12-07",
@@ -21,11 +21,6 @@
   "su": "https://github.com/xesf/aitd",
   "rp": "https://github.com/xesf/aitd/releases/tag/v0.7.0",
   "l": [
-    {
-      "t": "Official Website",
-      "n": "Official ZIP (manual VPK install)",
-      "u": "https://github.com/xesf/aitd/releases/download/v0.7.0/aitd-vita-0.7.0.zip"
-    },
     {
       "t": "Download",
       "n": "VPK",

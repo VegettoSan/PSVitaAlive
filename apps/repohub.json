@@ -1,0 +1,34 @@
+{
+  "id": "repohub",
+  "tid": "REPOHUB01",
+  "n": "RepoHub",
+  "d": "Browse GitHub repositories and download releases from PS Vita.",
+  "ld": "Browse GitHub repositories and download releases from PS Vita.",
+  "aids": [
+    "robdevs"
+  ],
+  "cid": "utilities",
+  "sids": [
+    "downloader"
+  ],
+  "req": "Wi-Fi is required. Public browsing does not require a personal access token.",
+  "st": "Verified",
+  "v": "0.15",
+  "vd": "2020-01-08",
+  "sz": 2318041,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/repohub/5754fd760a0db60bdb5540050b8f63259987b4e0b251b399e02fbce248d06686.png",
+  "su": "https://github.com/robDevs/RepoHub",
+  "rp": "https://github.com/robDevs/RepoHub/releases/tag/v0.15",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/robDevs/RepoHub/releases/download/v0.15/RepoHub.vpk",
+      "sz": 2318041,
+      "rec": true
+    }
+  ],
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/repohub/9b1f359345ea57d084de02887278bdc9f97771a0dc68c3ad4cdf1ecbcbbe7591.png"
+  ]
+}

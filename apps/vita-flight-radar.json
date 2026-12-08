@@ -1,0 +1,34 @@
+{
+  "id": "vita-flight-radar",
+  "tid": "VFLR00001",
+  "n": "VitaFlightRadar",
+  "d": "Follow live aircraft and look up flights on an interactive map.",
+  "ld": "Follow live aircraft and look up flights on an interactive map.",
+  "aids": [
+    "1000660928-design"
+  ],
+  "cid": "utilities",
+  "sids": [
+    "other"
+  ],
+  "req": "Wi-Fi is required for live flight and map data.",
+  "st": "Verified",
+  "v": "2.5",
+  "vd": "2026-10-11",
+  "sz": 1394254,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-flight-radar/7918a7a0f1323bfa5f00b529578a5d0594ab49c54f357c3170508e650a50023d.png",
+  "su": "https://github.com/1000660928-design/VitaFlightRadar",
+  "rp": "https://github.com/1000660928-design/VitaFlightRadar/releases/tag/v2.5",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/1000660928-design/VitaFlightRadar/releases/download/v2.5/VitaFlightRadar-v2.5.vpk",
+      "sz": 1394254,
+      "rec": true
+    }
+  ],
+  "ss": [
+    "https://i.redd.it/63lf2ja68xph1.jpeg"
+  ]
+}

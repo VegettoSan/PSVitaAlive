@@ -1,0 +1,15 @@
+{
+  "id": "robdevs",
+  "n": "robDevs",
+  "b": "Developer of RepoHub for PS Vita.",
+  "av": "https://github.com/robDevs.png",
+  "ic": "https://github.com/robDevs.png",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/robDevs",
+      "rec": true
+    }
+  ]
+}

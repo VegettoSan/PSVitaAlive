@@ -45,6 +45,21 @@
     "ic": "https://avatars.githubusercontent.com/u/32419704?v=4"
   },
   {
+    "id": "1000660928-design",
+    "n": "1000660928-design",
+    "b": "Developer of VitaFlightRadar for PS Vita.",
+    "av": "https://github.com/1000660928-design.png",
+    "ic": "https://github.com/1000660928-design.png",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/1000660928-design",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "10tr-ll-on-percent",
     "n": "10TR!LL!ON Percent%",
     "av": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png",
@@ -5335,6 +5350,21 @@
       }
     ],
     "ic": "https://github.com/Daexxxx.png"
+  },
+  {
+    "id": "robdevs",
+    "n": "robDevs",
+    "b": "Developer of RepoHub for PS Vita.",
+    "av": "https://github.com/robDevs.png",
+    "ic": "https://github.com/robDevs.png",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/robDevs",
+        "rec": true
+      }
+    ]
   },
   {
     "id": "unclejahjah",

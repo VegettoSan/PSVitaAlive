@@ -1,0 +1,32 @@
+{
+  "id": "vita-bible-reader",
+  "tid": "VBIB00001",
+  "n": "Vita Bible Reader",
+  "d": "Read, search and annotate Bible translations on PS Vita.",
+  "ld": "Read, search and annotate Bible translations on PS Vita.",
+  "aids": [
+    "eurycake"
+  ],
+  "cid": "utilities",
+  "sids": [
+    "ebook-reader"
+  ],
+  "req": "Download an open-licensed translation in the app or import a compatible XML or text file; no translations are bundled.",
+  "st": "Verified",
+  "v": "1.0.1",
+  "vd": "2026-12-02",
+  "sz": 3858749,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-bible-reader/4424a2171934840acc87d03ae8e8e9fa2444acb55a4c875186a2eccd966703dd.png",
+  "su": "https://github.com/Eurycake/Vita-Bible-Reader",
+  "rp": "https://github.com/Eurycake/Vita-Bible-Reader/releases/tag/v1.0.1",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/Eurycake/Vita-Bible-Reader/releases/download/v1.0.1/VitaBibleReader.vpk",
+      "sz": 3858749,
+      "rec": true
+    }
+  ],
+  "ss": []
+}
