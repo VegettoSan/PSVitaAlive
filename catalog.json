@@ -41,6 +41,44 @@
     ]
   },
   {
+    "id": "aniwatch-vita",
+    "tid": "AVWA00001",
+    "n": "Aniwatch",
+    "d": "Video player for watching anime, TV and movies on PS Vita.",
+    "ld": "Play your local video library with subtitles, resume, intro and outro skipping, and automatic next episode. This version adds improved H.264 playback, expanded subtitle support and online viewing through supported services.",
+    "aids": [
+      "sadports102"
+    ],
+    "cid": "media",
+    "sids": [
+      "video-player"
+    ],
+    "req": "- Back up ux0:data/aniwatch/ and any Aniwatch savedata before updating. Allow the first-launch migration to finish before importing or moving files.\n- H.264 8-bit MP4 with AAC is recommended. Online features require Wi-Fi and depend on external services. Use media and services you have permission to access.",
+    "st": "Verified",
+    "v": "0.2.0",
+    "vd": "2026-12-07",
+    "sz": 21592148,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/aniwatch-vita/icon0.png",
+    "ss": [
+      "https://raw.githubusercontent.com/sadports102/aniwatch-vita/caf17f7558bb54d14e358393744941f1a557a4c4/photos/2026-12-08-092639.png",
+      "https://raw.githubusercontent.com/sadports102/aniwatch-vita/caf17f7558bb54d14e358393744941f1a557a4c4/photos/2026-12-08-092542.png",
+      "https://raw.githubusercontent.com/sadports102/aniwatch-vita/caf17f7558bb54d14e358393744941f1a557a4c4/photos/2026-12-08-092710.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1466243025",
+    "su": "https://github.com/sadports102/aniwatch-vita",
+    "rp": "https://github.com/sadports102/aniwatch-vita/releases/tag/V0.2.0",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/sadports102/aniwatch-vita/releases/download/V0.2.0/Aniwatch-0.2.0.vpk",
+        "sz": 21592148,
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "bbkemu-vita",
     "tid": "BBKE00001",
     "n": "BBKEmu",
@@ -6282,6 +6320,9 @@
         "sz": 14248763,
         "rec": true
       }
+    ],
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/turbo-green-vita/icon0.png"
     ]
   },
   {
@@ -7775,44 +7816,6 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://github.com/sadports102/anirread-vita/releases/download/V0.1.0/aniread.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
-    "id": "aniwatch-vita",
-    "tid": "AVWA00001",
-    "n": "Aniwatch",
-    "d": "Video player for watching anime, TV and movies on PS Vita.",
-    "ld": "Play your local video library with subtitles, resume, intro and outro skipping, and automatic next episode. This version adds improved H.264 playback, expanded subtitle support and online viewing through supported services.",
-    "aids": [
-      "sadports102"
-    ],
-    "cid": "media",
-    "sids": [
-      "video-player"
-    ],
-    "req": "- Back up ux0:data/aniwatch/ and any Aniwatch savedata before updating. Allow the first-launch migration to finish before importing or moving files.\n- H.264 8-bit MP4 with AAC is recommended. Online features require Wi-Fi and depend on external services. Use media and services you have permission to access.",
-    "st": "Verified",
-    "v": "0.2.0",
-    "vd": "2026-12-07",
-    "sz": 21592148,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/aniwatch-vita/icon0.png",
-    "ss": [
-      "https://raw.githubusercontent.com/sadports102/aniwatch-vita/caf17f7558bb54d14e358393744941f1a557a4c4/photos/2026-12-08-092639.png",
-      "https://raw.githubusercontent.com/sadports102/aniwatch-vita/caf17f7558bb54d14e358393744941f1a557a4c4/photos/2026-12-08-092542.png",
-      "https://raw.githubusercontent.com/sadports102/aniwatch-vita/caf17f7558bb54d14e358393744941f1a557a4c4/photos/2026-12-08-092710.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1466243025",
-    "su": "https://github.com/sadports102/aniwatch-vita",
-    "rp": "https://github.com/sadports102/aniwatch-vita/releases/tag/V0.2.0",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://github.com/sadports102/aniwatch-vita/releases/download/V0.2.0/Aniwatch-0.2.0.vpk",
-        "sz": 21592148,
         "rec": true
       }
     ]
