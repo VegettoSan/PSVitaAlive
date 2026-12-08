@@ -1,0 +1,68 @@
+{
+  "app_id": "vitacar",
+  "identifier": "psvitaalive-vitacar",
+  "source_url": "https://github.com/inigosui/VitaCar/releases/download/v0.6.0/VitaCar.vpk",
+  "files": {
+    "vitacar v0.6.0.vpk": {
+      "size": 2201427,
+      "md5": "3d05b07cfe504292d06f4e1c5abd7f38",
+      "sha256": "b17c9bd5fb3fdbeaf515b2e05afdbc0b4ce4290b8f39aff7d3055f9b5055c986"
+    },
+    "icon0.png": {
+      "size": 5246,
+      "md5": "5073947063d3761011eee0ded8c53303",
+      "sha256": "f170de6c36b1f5e6dfb8c324dc39630abeb63ad1ea5193c62bd30103755d8461"
+    },
+    "shot_01.png": {
+      "size": 47869,
+      "md5": "51e3b27324477d945ff76068f83d2f70",
+      "sha256": "4bbf02b4f7717484d6cbcc5c8b21e05a0e636fc66e950d9eff6ce2c047940b82"
+    },
+    "shot_02.png": {
+      "size": 41685,
+      "md5": "240ad22f8098ea17c4d42c41bb2261ba",
+      "sha256": "661408d4fce1b2b7a312a4714bbd949f90e865bc66b1a3692df571bd6dd6eadb"
+    },
+    "shot_03.png": {
+      "size": 23727,
+      "md5": "a9afd17e9ddcdc13c3f52c24cf1bf267",
+      "sha256": "be07f6d966803f509b91ad8885cd6a8e69b20e1291a8723c4aa572bed3043e74"
+    },
+    "shot_04.png": {
+      "size": 24183,
+      "md5": "75c20a6509ad899a9dc9244a12591cf2",
+      "sha256": "035a23c1a875cf64c9c821f1f51e15939694eef46e593abf5a123d3818e94eba"
+    },
+    "SOURCES.txt": {
+      "size": 886,
+      "md5": "ebf18664fac6befd4ea0bb6dcbcd5d87",
+      "sha256": "010ecd78451ba598569ca5d169c2e5b6a0102733a7f54f886d10e64ccb195e9c"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitacar/f170de6c36b1f5e6dfb8c324dc39630abeb63ad1ea5193c62bd30103755d8461.png": "icon0.png",
+    "https://raw.githubusercontent.com/inigosui/VitaCar/refs/tags/v0.6.0/docs/capturas/agenda.png": "shot_01.png",
+    "https://raw.githubusercontent.com/inigosui/VitaCar/refs/tags/v0.6.0/docs/capturas/ajustes.png": "shot_02.png",
+    "https://raw.githubusercontent.com/inigosui/VitaCar/refs/tags/v0.6.0/docs/capturas/inicio-ingles.png": "shot_03.png",
+    "https://raw.githubusercontent.com/inigosui/VitaCar/refs/tags/v0.6.0/docs/capturas/inicio.png": "shot_04.png"
+  },
+  "attempted": [
+    "vitacar v0.6.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-08T04:16:03+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "VCAR00001",
+    "name": "VitaCar",
+    "search_title": "VitaCar",
+    "version": "0.6.0",
+    "repo": "inigosui/VitaCar",
+    "tag": "v0.6.0",
+    "asset": "VitaCar.vpk",
+    "url": "https://github.com/inigosui/VitaCar/releases/download/v0.6.0/VitaCar.vpk",
+    "size": 2201427,
+    "sha256": "b17c9bd5fb3fdbeaf515b2e05afdbc0b4ce4290b8f39aff7d3055f9b5055c986",
+    "creator": "inigosui"
+  }
+}
