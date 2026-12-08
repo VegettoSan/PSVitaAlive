@@ -157,7 +157,7 @@
       "version": "v.1.0.0"
     },
     "AIRV00001": {
-      "version": "1.08"
+      "version": "1.09"
     },
     "AITD00001": {
       "version": "0.7.0"
@@ -598,7 +598,7 @@
       "version": "v.1.0"
     },
     "BUGP00001": {
-      "version": "1.0"
+      "version": "1.01"
     },
     "BUGP00002": {
       "version": "1.0"
@@ -2062,7 +2062,7 @@
       "version": "v.0.4.0.1"
     },
     "LNXONVITA": {
-      "version": "1.7.0"
+      "version": "1.8.0"
     },
     "LOADCOMP0": {
       "version": "1.0"
@@ -2395,7 +2395,7 @@
       "version": "1.0.0"
     },
     "NFSCVITA0": {
-      "version": "0.6.0"
+      "version": "0.7.0"
     },
     "NFSHP0000": {
       "version": "v.1.0"
@@ -2701,10 +2701,10 @@
       "version": "0.61-test0"
     },
     "PKMNHG001": {
-      "version": "0.9.2"
+      "version": "0.9.5"
     },
     "PKMNSS001": {
-      "version": "0.9.2"
+      "version": "0.9.5"
     },
     "PKRV00001": {
       "version": "1.1"
@@ -3439,7 +3439,7 @@
       "version": "v.1.2"
     },
     "SHIL00002": {
-      "version": "0.3.0"
+      "version": "0.4.1"
     },
     "SHIPOFHAR": {
       "version": "v.1.2"
@@ -3460,7 +3460,7 @@
       "version": "v.1.0"
     },
     "SILH00003": {
-      "version": "0.0.2"
+      "version": "0.1.0"
     },
     "SILH00004": {
       "version": "1.0.1"
@@ -3811,7 +3811,7 @@
       "version": "v.1.0"
     },
     "SWITCHFIN": {
-      "version": "0.9.6"
+      "version": "1.0.0"
     },
     "SWITCHSDV": {
       "version": "v.2.1"
@@ -3958,7 +3958,7 @@
       "version": "3.0"
     },
     "TSVITA001": {
-      "version": "1.3"
+      "version": "1.3.1"
     },
     "TSVT22824": {
       "version": "v.0.2"
@@ -4000,7 +4000,7 @@
       "version": "2.12"
     },
     "UAE4ALLHD": {
-      "version": "1.17"
+      "version": "1.18"
     },
     "UCOR00001": {
       "version": "1.0"
@@ -4147,7 +4147,7 @@
       "version": "1.1.0"
     },
     "VICT00001": {
-      "version": "1.10"
+      "version": "1.20"
     },
     "VID000016": {
       "version": "v.0.7.4"
