@@ -277,6 +277,45 @@
     ]
   },
   {
+    "id": "devil-may-cry-3-special-edition-papilenote",
+    "tid": "DMCS00003",
+    "n": "Devil May Cry 3 Special Edition",
+    "d": "A PS Vita port of the 2006 PC Special Edition by papilenote.",
+    "ld": "This is a separate port and installation from Devil May Cry 3 SE (DMC300001). No original game data is included in the VPK.",
+    "aids": [
+      "papilenote"
+    ],
+    "cid": "ports",
+    "sids": [
+      "action",
+      "source-port"
+    ],
+    "req": "Requires a homebrew-enabled PS Vita with unsafe homebrew enabled, libshacccg.suprx, and your own Steam v1.3.0 copy of Devil May Cry 3 Special Edition. Follow the developer’s README to prepare the data on a PC and copy it to ux0:data/dmc3/.",
+    "st": "Verified",
+    "v": "1.00",
+    "vd": "2026-12-08",
+    "sz": 19547548,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/devil-may-cry-3-special-edition-papilenote/4d993b75cddecbb0303da81e92404cdaf046b9867c2891dca8918a3eef17d929.png",
+    "su": "https://github.com/papilenote/vita-ports/tree/main/Devil%20May%20Cry%203",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://raw.githubusercontent.com/papilenote/vita-ports/9b5a722c150d5380a1c7ba8dcec7a3c69b3cb0a7/Devil%20May%20Cry%203/dmc3.vpk",
+        "sz": 19547548,
+        "rec": true
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/papilenote/vita-ports/tree/main/Devil%20May%20Cry%203"
+      }
+    ],
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/devil-may-cry-3-special-edition-papilenote/4d993b75cddecbb0303da81e92404cdaf046b9867c2891dca8918a3eef17d929.png"
+    ]
+  },
+  {
     "id": "engram-installer",
     "tid": "ENGR00001",
     "n": "Engram Installer",
