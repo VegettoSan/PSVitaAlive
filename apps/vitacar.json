@@ -16,14 +16,14 @@
   "v": "0.6.0",
   "vd": "2026-10-11",
   "sz": 2201427,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitacar/f170de6c36b1f5e6dfb8c324dc39630abeb63ad1ea5193c62bd30103755d8461.png",
+  "ic": "https://archive.org/download/psvitaalive-vitacar/icon0.png",
   "su": "https://github.com/inigosui/VitaCar",
   "rp": "https://github.com/inigosui/VitaCar/releases/tag/v0.6.0",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/inigosui/VitaCar/releases/download/v0.6.0/VitaCar.vpk",
+      "u": "https://archive.org/download/psvitaalive-vitacar/vitacar%20v0.6.0.vpk",
       "sz": 2201427,
       "rec": true
     },
@@ -34,9 +34,9 @@
     }
   ],
   "ss": [
-    "https://raw.githubusercontent.com/inigosui/VitaCar/refs/tags/v0.6.0/docs/capturas/agenda.png",
-    "https://raw.githubusercontent.com/inigosui/VitaCar/refs/tags/v0.6.0/docs/capturas/ajustes.png",
-    "https://raw.githubusercontent.com/inigosui/VitaCar/refs/tags/v0.6.0/docs/capturas/inicio-ingles.png",
-    "https://raw.githubusercontent.com/inigosui/VitaCar/refs/tags/v0.6.0/docs/capturas/inicio.png"
+    "https://archive.org/download/psvitaalive-vitacar/shot_01.png",
+    "https://archive.org/download/psvitaalive-vitacar/shot_02.png",
+    "https://archive.org/download/psvitaalive-vitacar/shot_03.png",
+    "https://archive.org/download/psvitaalive-vitacar/shot_04.png"
   ]
 }
