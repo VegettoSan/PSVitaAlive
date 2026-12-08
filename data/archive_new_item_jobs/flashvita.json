@@ -16,7 +16,8 @@
   },
   "media": {},
   "attempted": [
-    "flashvita v0.15.31-alpha.1.vpk"
+    "flashvita v0.15.31-alpha.1.vpk",
+    "SOURCES.txt"
   ],
   "status": "CREATING",
   "created_at": "2026-12-08T01:59:46+00:00",
