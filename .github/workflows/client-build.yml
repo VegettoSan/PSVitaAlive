@@ -472,6 +472,12 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      - name: Prepare and validate the approved UI skin
+        run: |
+          python3 -m venv /tmp/psvitaalive-skin
+          /tmp/psvitaalive-skin/bin/pip install Pillow==12.3.0 CairoSVG==2.8.2
+          /tmp/psvitaalive-skin/bin/python "Client PSVitaAlive/tools/prepare_skin.py"
+
       - name: Build VPK with local catalog measurements
         shell: bash
         run: |
@@ -493,6 +499,8 @@ jobs:
           import zlib
           with zipfile.ZipFile("Client PSVitaAlive/build-measurement/PSVitaAlive.vpk") as package:
               eboot = package.read("eboot.bin")
+              for atlas in ("ui_atlas", "icons_atlas", "controls_atlas"):
+                  package.getinfo(f"ui/skin/{atlas}.png")
           offset = struct.unpack_from("<Q", eboot, 16)[0]
           program = zlib.decompress(eboot[offset:])
           for marker in (b"[CatalogLoad]", b"[CatalogOpen]", b"[CatalogPerf] parser"):
