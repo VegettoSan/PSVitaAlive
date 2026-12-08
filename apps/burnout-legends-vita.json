@@ -11,17 +11,17 @@
   "sids": [
     "racing"
   ],
-  "v": "0.0.3",
-  "vd": "2026-11-14",
+  "v": "1.0.0",
+  "vd": "2026-12-07",
   "req": "- libshacccg.suprx\n- Your own Burnout Legends ISO/CSO: EU (ULES00125) or US (ULUS10025) in ux0:pspemu/ISO/ (the first launch installs the game from it, about 10 minutes)\n- About 700 MB free on ux0:",
-  "sz": 38469483,
+  "sz": 39524440,
   "st": "Verified",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-burnout-legends-vita/burnout-legends-vita%20v0.0.3.vpk",
-      "sz": 38469483,
+      "u": "https://github.com/LAB0ULANGE/BurnoutLegends-Vita/releases/download/v1.0.0/BurnoutLegends-Vita-1.0.0.vpk",
+      "sz": 39524440,
       "rec": true
     },
     {

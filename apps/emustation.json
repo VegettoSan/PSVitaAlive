@@ -17,9 +17,9 @@
   ],
   "req": "- Copy your games to ux0:data/EmuStation/roms/<system>/ (folders: nes snes gb gbc gba sms gg md). ux0:roms/<system>/ is scanned too.\n- Copy your games to ux0:data/EmuStation/roms/<system>/, for example roms/gba/, roms/snes/,\n- BIOS files, where a core needs one (such as gba_bios.bin for accurate GBA), go in\n- the log, ux0:data/EmuStation/log.txt (VitaShell's FTP server is the quickest way to copy it).",
   "st": "Archive",
-  "v": "0.9.1",
-  "vd": "2026-12-05",
-  "sz": 28033124,
+  "v": "0.9.2",
+  "vd": "2026-12-08",
+  "sz": 41516165,
   "ic": "https://archive.org/download/psvitaalive-emustation/icon0.png",
   "ss": [
     "https://archive.org/download/psvitaalive-emustation/shot_01.png"
@@ -37,7 +37,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-emustation/emustation%20v0.9.1.vpk",
+      "u": "https://github.com/dadcapgamer/EmuStation/releases/download/v0.9.2/EmuStation.vpk",
       "rec": true
     }
   ]

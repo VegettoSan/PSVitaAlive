@@ -13,9 +13,9 @@
   ],
   "req": "- Homebrew-enabled PS Vita and your own legally obtained ROMs. No ROMs or dumped BIOS are included.\n- Before updating, fully close RetroVault and back up ux0:data/RetroVault/. Install the corrected VPK over the existing bubble with VitaShell; do not uninstall or erase your user data. The in-app updater does not offer a reinstall of the same version.\n- Nintendo DS is experimental and requires kubridge 0.3.1 or newer and libshacccg.suprx, installed separately.",
   "st": "Verified",
-  "v": "1.23",
-  "vd": "2026-12-05",
-  "sz": 70771801,
+  "v": "1.24",
+  "vd": "2026-12-07",
+  "sz": 70831620,
   "ic": "https://archive.org/download/psvitaalive-retrovault-vita/icon0.png",
   "ss": [
     "https://archive.org/download/psvitaalive-retrovault-vita/shot_01.png"
@@ -33,9 +33,9 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-retrovault-vita/retrovault-vita%20v1.23.vpk",
+      "u": "https://github.com/Humpelfunftel/RetroVault-Vita/releases/download/v1.24/RetroVaultBeta-1.24.vpk",
       "rec": true,
-      "sz": 70771801
+      "sz": 70831620
     }
   ]
 }

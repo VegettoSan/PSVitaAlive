@@ -13,17 +13,17 @@
     "rpg",
     "strategy"
   ],
-  "v": "1.1.0",
-  "vd": "2026-09-20",
+  "v": "1.2.0",
+  "vd": "2026-12-07",
   "req": "- No data",
-  "sz": 1572864,
+  "sz": 5091052,
   "st": "Verified",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/dungeon-hunter-2-ps-vita/dungeon_hunter_2%20v1.1.0.vpk",
-      "sz": 1572864,
+      "u": "https://github.com/MetalSyntax/Dungeon-Hunter-2-vita/releases/download/v1.2.0/dungeon_hunter_2.vpk",
+      "sz": 5091052,
       "rec": true
     },
     {

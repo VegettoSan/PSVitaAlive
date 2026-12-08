@@ -15,17 +15,17 @@
     "strategy",
     "source-port"
   ],
-  "v": "1.1",
-  "vd": "2026-11-23",
+  "v": "1.2.0",
+  "vd": "2026-12-07",
   "req": "- A PS Vita / PS TV on Custom Firmware (HENkaku / h-encore / Enso), 3.60-3.74.\n- kubridge and FdFix installed as kernel plugins (ur0:tai/config.txt under *KERNEL).\n- libshacccg.suprx installed in ur0:data/ (extraction guide).",
-  "sz": 2069864,
+  "sz": 6113557,
   "st": "Verified",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/n.o.v.a-2-ps-vita-port/nova-2-hd%20v1.1.vpk",
-      "sz": 2069864,
+      "u": "https://github.com/MetalSyntax/N.O.V.A-2-vita/releases/download/v1.2.0/nova2.vpk",
+      "sz": 6113557,
       "rec": true
     },
     {

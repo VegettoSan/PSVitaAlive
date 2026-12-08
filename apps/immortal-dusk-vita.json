@@ -11,10 +11,10 @@
   "sids": [
     "rpg"
   ],
-  "v": "v.1.0",
-  "vd": "2026-08-21",
+  "v": "1.1",
+  "vd": "2026-12-07",
   "req": "- libshacccg.suprx\n- kubridge.skprx\n- Game Data Files: Android",
-  "sz": 1182617,
+  "sz": 1708764,
   "st": "Legacy",
   "ic": "https://archive.org/download/psvitaalive-immortal-dusk-vita/icon0.png",
   "ss": [
@@ -24,7 +24,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-immortal-dusk-vita/immortal-dusk-vita.vpk",
+      "u": "https://github.com/MetalSyntax/Inmortal-Dusk-vita/releases/download/1.1/immortal_dusk.vpk",
       "rec": true
     },
     {
