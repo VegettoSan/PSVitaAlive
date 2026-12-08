@@ -36,6 +36,18 @@
       "title_id": "VITAFORGE",
       "sha256": "86a29731f11c86f271088b9d9c0d1986a6bb99f4a6029be369e1ca4fe4f3156c",
       "md5": "9781b216f4b4f4962ceb6ab78b1ff9de"
+    },
+    "vitaicontrol": {
+      "version": "1.20",
+      "source_url": "https://github.com/hide1983/vitaIcontrol/releases/download/v1.20/VitaIControl.vpk",
+      "archive_identifier": "psvitaalive-vitaicontrol",
+      "filename": "vitaicontrol v1.20.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-08T17:16:14+00:00",
+      "size_bytes": 156659,
+      "title_id": "VICT00001",
+      "sha256": "1bccf1c413757522af7f5227e2f6a4dffa8924f8b768129bee36340c79f3b712",
+      "md5": "679728fc5fe53df4e246778a2697b9c9"
     }
   },
   "superseded": {
