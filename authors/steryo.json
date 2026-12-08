@@ -1,0 +1,15 @@
+{
+  "id": "steryo",
+  "n": "steryo",
+  "av": "https://github.com/steryo.png",
+  "ic": "https://github.com/steryo.png",
+  "b": "Developer of ReChanVita for PS Vita.",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/steryo",
+      "rec": true
+    }
+  ]
+}

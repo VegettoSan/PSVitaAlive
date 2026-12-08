@@ -180,6 +180,21 @@
     "ic": "https://github.com/TheOfficialFloW.png"
   },
   {
+    "id": "antaica",
+    "n": "AnTaiCa",
+    "av": "https://github.com/AnTaiCa.png",
+    "ic": "https://github.com/AnTaiCa.png",
+    "b": "Developer of Star Swarm for PS Vita.",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/AnTaiCa",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "basitalitech",
     "n": "Abdul Basit Ali",
     "b": "I break things until they work.",
@@ -1674,6 +1689,21 @@
       }
     ],
     "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
+    "id": "git-effl",
+    "n": "effL",
+    "av": "https://github.com/git-effl.png",
+    "ic": "https://github.com/git-effl.png",
+    "b": "Developer of Tux Paddle! for PS Vita.",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/git-effl",
+        "rec": true
+      }
+    ]
   },
   {
     "id": "mgdldev-droid",
@@ -5305,6 +5335,21 @@
       }
     ],
     "ic": "https://github.com/Daexxxx.png"
+  },
+  {
+    "id": "steryo",
+    "n": "steryo",
+    "av": "https://github.com/steryo.png",
+    "ic": "https://github.com/steryo.png",
+    "b": "Developer of ReChanVita for PS Vita.",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/steryo",
+        "rec": true
+      }
+    ]
   },
   {
     "id": "unclejahjah",
@@ -9939,6 +9984,21 @@
       }
     ],
     "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
+    "id": "v-man92-commits",
+    "n": "v-man92-commits",
+    "av": "https://github.com/v-man92-commits.png",
+    "ic": "https://github.com/v-man92-commits.png",
+    "b": "Developer of VitaDrive for PS Vita.",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/v-man92-commits",
+        "rec": true
+      }
+    ]
   },
   {
     "id": "zsamyman",

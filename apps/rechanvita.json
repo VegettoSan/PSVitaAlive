@@ -1,0 +1,37 @@
+{
+  "id": "rechanvita",
+  "tid": "RCHN00684",
+  "n": "ReChanVita",
+  "d": "A native reimplementation of Jackie Chan Stuntmaster.",
+  "ld": "The port builds its own game data on the Vita from your original disc dump. Original game assets are not included.",
+  "aids": [
+    "steryo"
+  ],
+  "cid": "ports",
+  "sids": [
+    "action",
+    "source-port"
+  ],
+  "req": "Requires libshacccg.suprx in ur0:data/ or ur0:data/external/. Copy your own NTSC-U disc dump (SLUS-00684, BIN and CUE) to ux0:data/rechan/discimage/.",
+  "st": "Verified",
+  "v": "0.5",
+  "vd": "2026-12-05",
+  "sz": 7157030,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rechanvita/759b81c76394dd2112138fd3a6a09f903ca019fb8f26182418ad29796411abaf.png",
+  "su": "https://github.com/steryo/ReChanVita",
+  "rp": "https://github.com/steryo/ReChanVita/releases/tag/v0.5",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/steryo/ReChanVita/releases/download/v0.5/ReChanVita.vpk",
+      "sz": 7157030,
+      "rec": true
+    }
+  ],
+  "ss": [
+    "https://raw.githubusercontent.com/steryo/ReChanVita/refs/tags/v0.5/res/screenshots/title.png",
+    "https://raw.githubusercontent.com/steryo/ReChanVita/refs/tags/v0.5/res/screenshots/hub.png",
+    "https://raw.githubusercontent.com/steryo/ReChanVita/refs/tags/v0.5/res/screenshots/level.png"
+  ]
+}

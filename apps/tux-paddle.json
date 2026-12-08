@@ -1,0 +1,33 @@
+{
+  "id": "tux-paddle",
+  "tid": "TXPDL0003",
+  "n": "Tux Paddle!",
+  "d": "Paddle game starring Tux and Konqi.",
+  "ld": "A port of the Scratch paddle game with a local match against the CPU. Based on the work of NateXS and Dogo2009.",
+  "aids": [
+    "git-effl"
+  ],
+  "cid": "games",
+  "sids": [
+    "arcade",
+    "sports"
+  ],
+  "req": "No external game data is required.",
+  "st": "Verified",
+  "v": "1.3",
+  "vd": "2026-12-06",
+  "sz": 34328518,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/tux-paddle/fc49e6e79d07334fc594ef73f1321a56a603b93a24901ce1fb9e3fa46475f72a.png",
+  "su": "https://github.com/git-effl/Tux-Paddle",
+  "rp": "https://github.com/git-effl/Tux-Paddle/releases/tag/v1.3",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/git-effl/Tux-Paddle/releases/download/v1.3/tuxpaddle.vpk",
+      "sz": 34328518,
+      "rec": true
+    }
+  ],
+  "ss": []
+}

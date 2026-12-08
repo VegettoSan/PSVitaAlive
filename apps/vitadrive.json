@@ -1,0 +1,37 @@
+{
+  "id": "vitadrive",
+  "tid": "VITADRIVE",
+  "n": "VitaDrive",
+  "d": "Mount disk images from your Vita as USB drives.",
+  "ld": "Expose a disk, ISO, or BIN/CUE image over USB without installing a permanent taiHEN configuration entry.",
+  "aids": [
+    "v-man92-commits"
+  ],
+  "cid": "system",
+  "sids": [
+    "mount",
+    "storage"
+  ],
+  "req": "Requires taiHEN on firmware 3.60–3.74. Put images in ux0:images/. Use read-only mode or a copy of any important image.",
+  "st": "Verified",
+  "v": "0.1",
+  "vd": "2026-12-04",
+  "sz": 65687,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitadrive/8622221dc2394b3e9e26de845ceda82586d9cd2cb532bde18f5165432683eaaf.png",
+  "su": "https://github.com/v-man92-commits/VitaDrive",
+  "rp": "https://github.com/v-man92-commits/VitaDrive/releases/tag/0.1",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/v-man92-commits/VitaDrive/releases/download/0.1/VitaDrive.vpk",
+      "sz": 65687,
+      "rec": true
+    }
+  ],
+  "ss": [
+    "https://raw.githubusercontent.com/v-man92-commits/VitaDrive/refs/tags/0.1/docs/screen_main.png",
+    "https://raw.githubusercontent.com/v-man92-commits/VitaDrive/refs/tags/0.1/docs/screen_mounted.png",
+    "https://raw.githubusercontent.com/v-man92-commits/VitaDrive/refs/tags/0.1/docs/screen_create.png"
+  ]
+}

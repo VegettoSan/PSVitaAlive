@@ -1,0 +1,15 @@
+{
+  "id": "antaica",
+  "n": "AnTaiCa",
+  "av": "https://github.com/AnTaiCa.png",
+  "ic": "https://github.com/AnTaiCa.png",
+  "b": "Developer of Star Swarm for PS Vita.",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/AnTaiCa",
+      "rec": true
+    }
+  ]
+}

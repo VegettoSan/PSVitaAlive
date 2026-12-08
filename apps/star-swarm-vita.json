@@ -1,0 +1,37 @@
+{
+  "id": "star-swarm-vita",
+  "tid": "STSW00001",
+  "n": "Star Swarm",
+  "d": "An arcade space shooter inspired by Galaga.",
+  "ld": "Fly through themed stages, fight bosses and unlock ships in this original Vita game. The VPK includes the game data.",
+  "aids": [
+    "antaica"
+  ],
+  "cid": "games",
+  "sids": [
+    "shooter",
+    "arcade"
+  ],
+  "req": "No additional files or plugins required. Online features require Wi-Fi.",
+  "st": "Verified",
+  "v": "2.02",
+  "vd": "2026-12-04",
+  "sz": 78843598,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/star-swarm-vita/11e900ef1851d7697a7fe9960de80776100e84fca77e3f5e91dc6a37261b2611.png",
+  "su": "https://github.com/AnTaiCa/starswarm-vita",
+  "rp": "https://github.com/AnTaiCa/starswarm-vita/releases/tag/v2.02",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/AnTaiCa/starswarm-vita/releases/download/v2.02/StarSwarm.vpk",
+      "sz": 78843598,
+      "rec": true
+    }
+  ],
+  "ss": [
+    "https://raw.githubusercontent.com/AnTaiCa/starswarm-vita/refs/tags/v2.02/screenshots/02_iss.png",
+    "https://raw.githubusercontent.com/AnTaiCa/starswarm-vita/refs/tags/v2.02/screenshots/05_boss_omega_core.png",
+    "https://raw.githubusercontent.com/AnTaiCa/starswarm-vita/refs/tags/v2.02/screenshots/10_mars.png"
+  ]
+}

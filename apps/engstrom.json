@@ -1,0 +1,33 @@
+{
+  "id": "engstrom",
+  "tid": "ENGS00001",
+  "n": "Engstrom",
+  "d": "A reimplementation of the PC racing game Juiced.",
+  "ld": "Race and tune street cars using the original PC game data, which is not included.",
+  "aids": [
+    "fthdgn-gh"
+  ],
+  "cid": "ports",
+  "sids": [
+    "racing",
+    "source-port"
+  ],
+  "req": "Requires your own PC copy of Juiced and libshacccg.suprx in ur0:data/. Copy the contents of the PC installation to ux0:data/Engstrom/.",
+  "st": "Verified",
+  "v": "0.1.1",
+  "vd": "2026-12-05",
+  "sz": 7232112,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/engstrom/042bb523b248ba2418a8018a31f874f0490434705b1463b0672574d9960d8d4c.png",
+  "su": "https://github.com/fthdgn-gh/Engstrom",
+  "rp": "https://github.com/fthdgn-gh/Engstrom/releases/tag/v0.1.1",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/fthdgn-gh/Engstrom/releases/download/v0.1.1/engstrom-0.1.1-vita.vpk",
+      "sz": 7232112,
+      "rec": true
+    }
+  ],
+  "ss": []
+}
