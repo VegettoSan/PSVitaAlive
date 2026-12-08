@@ -1,0 +1,44 @@
+{
+  "app_id": "achtung-die-kurve-vita",
+  "identifier": "psvitaalive-achtung-die-kurve-vita",
+  "source_url": "https://github.com/rsn8887/AchtungDieKurve/releases/download/v1.4.0/AchtungDieKurve-1.4.0-Vita.vpk",
+  "files": {
+    "achtung-die-kurve-vita v1.4.0.vpk": {
+      "size": 2489459,
+      "md5": "835f660f49107925c928a63b1a6cc31c",
+      "sha256": "a3a2704cdf18503938c67527657d835ad3617317133c2f9cdb8cbf4be8da2c43"
+    },
+    "icon0.png": {
+      "size": 20898,
+      "md5": "c3b6b847409fb0aefae1da6b6e4d6609",
+      "sha256": "ab52a90d1d0b05b6116465971e67adeac7a09f249382d7ca2b1219ecb0870c08"
+    },
+    "SOURCES.txt": {
+      "size": 520,
+      "md5": "6c501a6bf357ece9ad3ad9b22808cc84",
+      "sha256": "e5df9296cc494f10095a1814c1e79690c7cb68f382618948b0138f4c6a9615e9"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/achtung-die-kurve-vita/ab52a90d1d0b05b6116465971e67adeac7a09f249382d7ca2b1219ecb0870c08.png": "icon0.png"
+  },
+  "attempted": [
+    "achtung-die-kurve-vita v1.4.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-08T03:02:12+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "ACHT00001",
+    "name": "Achtung, die Kurve!",
+    "search_title": "Achtung  die Kurve",
+    "version": "1.4.0",
+    "repo": "rsn8887/AchtungDieKurve",
+    "tag": "v1.4.0",
+    "asset": "AchtungDieKurve-1.4.0-Vita.vpk",
+    "url": "https://github.com/rsn8887/AchtungDieKurve/releases/download/v1.4.0/AchtungDieKurve-1.4.0-Vita.vpk",
+    "size": 2489459,
+    "sha256": "a3a2704cdf18503938c67527657d835ad3617317133c2f9cdb8cbf4be8da2c43",
+    "creator": "rsn8887"
+  }
+}
