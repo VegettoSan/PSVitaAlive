@@ -1,0 +1,44 @@
+{
+  "app_id": "vitasend",
+  "identifier": "psvitaalive-vitasend",
+  "source_url": "https://github.com/Trashman1111/VitaSend/releases/download/v1.0.0/VitaSend-v100.vpk",
+  "files": {
+    "vitasend v1.0.0.vpk": {
+      "size": 818706,
+      "md5": "403bc5f829f3329d21d8f4e28b352daf",
+      "sha256": "f8abec111da8e7481e79f2f6ddbe4f60d83639737367cb47297431aa99681520"
+    },
+    "icon0.png": {
+      "size": 1826,
+      "md5": "5d8b78560bdccf04496aea7408067967",
+      "sha256": "2578c9aea9f71996cf19066d893d8f2d0935a82ff0f5ba988834580320f4470f"
+    },
+    "SOURCES.txt": {
+      "size": 409,
+      "md5": "babf084068a50d451c8f0715417779b0",
+      "sha256": "80cccf4bbde9110686a8399be3250587a3ae8aec30002da7cc06e3c61eb23763"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/Trashman1111/VitaSend/main/sce_sys/icon0.png": "icon0.png"
+  },
+  "attempted": [
+    "vitasend v1.0.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-08T13:21:10+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "LSND00001",
+    "name": "VitaSend",
+    "search_title": "VitaSend",
+    "version": "1.0.0",
+    "repo": "Trashman1111/VitaSend",
+    "tag": "v1.0.0",
+    "asset": "VitaSend-v100.vpk",
+    "url": "https://github.com/Trashman1111/VitaSend/releases/download/v1.0.0/VitaSend-v100.vpk",
+    "size": 818706,
+    "sha256": "f8abec111da8e7481e79f2f6ddbe4f60d83639737367cb47297431aa99681520",
+    "creator": "Trashman1111"
+  }
+}
