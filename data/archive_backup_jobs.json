@@ -48,6 +48,18 @@
       "title_id": "SILH00003",
       "sha256": "32b2543793512318360797f79703c822eda4a5e50a1e47f41be0550c4d81bf45",
       "md5": "df14c3cb5208ec9b090d554b413b584d"
+    },
+    "switchfin": {
+      "version": "1.0.0",
+      "source_url": "https://github.com/dragonflylee/switchfin/releases/download/1.0.0/Switchfin.vpk",
+      "archive_identifier": "psvitaalive-switchfin",
+      "filename": "switchfin v1.0.0.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-08T17:43:10+00:00",
+      "size_bytes": 17944495,
+      "title_id": "SWITCHFIN",
+      "sha256": "ef8f0ba3a1fa7336aeb70b890792c0dde490dd640ff30ee224951d3116d243e4",
+      "md5": "0cd5e8f1733685e3b7b5a48ad3a2db10"
     }
   },
   "superseded": {
