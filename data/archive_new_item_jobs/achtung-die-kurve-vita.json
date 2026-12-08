@@ -23,7 +23,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/achtung-die-kurve-vita/ab52a90d1d0b05b6116465971e67adeac7a09f249382d7ca2b1219ecb0870c08.png": "icon0.png"
   },
   "attempted": [
-    "achtung-die-kurve-vita v1.4.0.vpk"
+    "achtung-die-kurve-vita v1.4.0.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-08T03:02:12+00:00",
