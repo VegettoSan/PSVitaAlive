@@ -1,6 +1,6 @@
 """Upload the approved PSP, PS Vita and PS1 cover snapshot. Never writes catalog files."""
 from __future__ import annotations
-import argparse, concurrent.futures, gzip, hashlib, io, json, os, re, time, zipfile
+import argparse, base64, concurrent.futures, gzip, hashlib, io, json, os, re, time, zipfile
 from pathlib import Path
 from urllib.parse import quote, urljoin, urlparse
 import requests
@@ -21,6 +21,38 @@ HOSTS = {
 }
 EXT = {"PNG":"png", "JPEG":"jpg", "WEBP":"webp", "GIF":"gif"}
 MAX = 16_000_000
+STAGED = {}
+
+def load_staged():
+    path = Path("config/retro-cover-source-stash-20261208.json")
+    if not path.exists():
+        return
+    shards = json.loads(path.read_text("utf-8"))
+    token = os.environ.get("GITHUB_TOKEN", "").strip()
+    if not token or not isinstance(shards,list) or len(shards)>20:
+        raise ValueError("Missing read-only GitHub credential for verified source snapshots")
+    for shard in shards:
+        blob = shard["blob"]
+        if not re.fullmatch(r"[0-9a-f]{40}",blob):
+            raise ValueError("Invalid source snapshot identifier")
+        r = requests.get("https://api.github.com/repos/VegettoSan/PSVitaAlive/git/blobs/"+blob,
+             headers={"Authorization":"Bearer "+token,"Accept":"application/vnd.github+json"},timeout=30)
+        r.raise_for_status()
+        data = base64.b64decode("".join(r.json()["content"].split()),validate=True)
+        if len(data) != shard["size"] or len(data) > 900_000 or hashlib.sha256(data).hexdigest() != shard["sha256"]:
+            raise ValueError("Source snapshot integrity failed")
+        with zipfile.ZipFile(io.BytesIO(data)) as z:
+            if len(z.infolist()) != shard["files"]:
+                raise ValueError("Source snapshot file count failed")
+            for info in z.infolist():
+                name = info.filename
+                if not re.fullmatch(r"[0-9a-f]{64}",name) or name in STAGED or info.file_size > 900_000:
+                    raise ValueError("Unexpected source snapshot member")
+                body = z.read(info)
+                if hashlib.sha256(body).hexdigest() != name:
+                    raise ValueError("Source artwork digest failed")
+                STAGED[name] = body
+
 
 def artwork(url, sha, size):
     with requests.Session() as sess:
@@ -48,6 +80,16 @@ def artwork(url, sha, size):
     raise ValueError("Source redirect limit")
 
 def fetch(row):
+    if row["sha256"] in STAGED:
+        data = STAGED[row["sha256"]]
+        if len(data) != row["bytes"]:
+            raise ValueError("Staged source size does not match its catalog entry")
+        image = Image.open(io.BytesIO(data))
+        ext = EXT[image.format]
+        image.verify()
+        if not row["archive_path"].endswith("." + ext):
+            raise ValueError("Staged source format differs from manifest")
+        return data
     failure = None
     for u in dict.fromkeys((row["source"],row.get("original",row["source"]))):
         for attempt in range(2):
@@ -132,6 +174,7 @@ def main():
     folder.mkdir(exist_ok=True)
     name=f"PSVitaAlive-{platform}-Game-Covers.zip"
     dest=folder/name
+    load_staged()
     rows=pack(platform,plan,dest)
     size=dest.stat().st_size
     with dest.open("rb") as f:sha=hashlib.file_digest(f,"sha256").hexdigest()
