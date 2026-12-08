@@ -75,6 +75,39 @@
     ]
   },
   {
+    "id": "aitd-series-engine-vita",
+    "tid": "AITD00001",
+    "n": "AITD Series Engine",
+    "d": "An engine reimplementation for the original Alone in the Dark games.",
+    "ld": "One Vita launcher for compatible classic Alone in the Dark games and related titles. Original game files are not included.",
+    "aids": [
+      "xesf"
+    ],
+    "cid": "ports",
+    "sids": [
+      "horror",
+      "source-port"
+    ],
+    "req": "Extract aitd.vpk from the official ZIP and install it with VitaShell. Place each owned compatible PC game in a separate folder under ux0:data/aitd/.",
+    "st": "Verified",
+    "v": "0.7.0",
+    "vd": "2026-12-07",
+    "sz": 726616,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/aitd-series-engine-vita/c6ea1feec5c77c470d793af3e7a4c757488a11518b72ab7e46911a7ff3853294.png",
+    "su": "https://github.com/xesf/aitd",
+    "rp": "https://github.com/xesf/aitd/releases/tag/v0.7.0",
+    "l": [
+      {
+        "t": "Official Website",
+        "n": "Official ZIP (manual VPK install)",
+        "u": "https://github.com/xesf/aitd/releases/download/v0.7.0/aitd-vita-0.7.0.zip"
+      }
+    ],
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/aitd-series-engine-vita/c6ea1feec5c77c470d793af3e7a4c757488a11518b72ab7e46911a7ff3853294.png"
+    ]
+  },
+  {
     "id": "aniwatch-vita",
     "tid": "AVWA00001",
     "n": "Aniwatch",
@@ -746,6 +779,40 @@
     ]
   },
   {
+    "id": "vitaicontrol",
+    "tid": "VICT00001",
+    "n": "VitaIControl",
+    "d": "Use a PS Vita as a game controller through an ESP32.",
+    "ld": "Sends Vita inputs over Wi-Fi to an ESP32 board, which presents itself as a controller to a Mac, iPhone or iPad. Wired and Bluetooth options depend on the board.",
+    "aids": [
+      "hide1983"
+    ],
+    "cid": "networking",
+    "sids": [
+      "network-tools"
+    ],
+    "req": "Requires a supported ESP32 or ESP32-S3 and the matching firmware from the author. The Vita app alone does not provide controller input on the receiving device.",
+    "st": "Verified",
+    "v": "1.10",
+    "vd": "2026-12-07",
+    "sz": 156187,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitaicontrol/a3ea1ab035eadf2381fcf4d596d62e1c066462368c9fd729f7a5fb428a5e596a.png",
+    "su": "https://github.com/hide1983/vitaIcontrol",
+    "rp": "https://github.com/hide1983/vitaIcontrol/releases/tag/v1.10",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/hide1983/vitaIcontrol/releases/download/v1.10/VitaIControl.vpk",
+        "sz": 156187,
+        "rec": true
+      }
+    ],
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitaicontrol/a3ea1ab035eadf2381fcf4d596d62e1c066462368c9fd729f7a5fb428a5e596a.png"
+    ]
+  },
+  {
     "id": "vitals-tls-vita",
     "tid": "VITALS001",
     "n": "vitals",
@@ -897,70 +964,37 @@
     ]
   },
   {
-    "id": "aitd-series-engine-vita",
-    "tid": "AITD00001",
-    "n": "AITD Series Engine",
-    "d": "An engine reimplementation for the original Alone in the Dark games.",
-    "ld": "One Vita launcher for compatible classic Alone in the Dark games and related titles. Original game files are not included.",
+    "id": "achtung-die-kurve-vita",
+    "tid": "ACHT00001",
+    "n": "Achtung, die Kurve!",
+    "d": "Local multiplayer arcade game inspired by the Amiga classic.",
+    "ld": "Steer a growing line and outlast the other players without touching their trails or your own.",
     "aids": [
-      "xesf"
+      "rsn8887"
     ],
-    "cid": "ports",
+    "cid": "games",
     "sids": [
-      "horror",
-      "source-port"
+      "arcade"
     ],
-    "req": "Extract aitd.vpk from the official ZIP and install it with VitaShell. Place each owned compatible PC game in a separate folder under ux0:data/aitd/.",
+    "req": "Homebrew-enabled PS Vita or PS TV.",
     "st": "Verified",
-    "v": "0.7.0",
-    "vd": "2026-12-07",
-    "sz": 726616,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/aitd-series-engine-vita/c6ea1feec5c77c470d793af3e7a4c757488a11518b72ab7e46911a7ff3853294.png",
-    "su": "https://github.com/xesf/aitd",
-    "rp": "https://github.com/xesf/aitd/releases/tag/v0.7.0",
-    "l": [
-      {
-        "t": "Official Website",
-        "n": "Official ZIP (manual VPK install)",
-        "u": "https://github.com/xesf/aitd/releases/download/v0.7.0/aitd-vita-0.7.0.zip"
-      }
-    ],
-    "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/aitd-series-engine-vita/c6ea1feec5c77c470d793af3e7a4c757488a11518b72ab7e46911a7ff3853294.png"
-    ]
-  },
-  {
-    "id": "vitaicontrol",
-    "tid": "VICT00001",
-    "n": "VitaIControl",
-    "d": "Use a PS Vita as a game controller through an ESP32.",
-    "ld": "Sends Vita inputs over Wi-Fi to an ESP32 board, which presents itself as a controller to a Mac, iPhone or iPad. Wired and Bluetooth options depend on the board.",
-    "aids": [
-      "hide1983"
-    ],
-    "cid": "networking",
-    "sids": [
-      "network-tools"
-    ],
-    "req": "Requires a supported ESP32 or ESP32-S3 and the matching firmware from the author. The Vita app alone does not provide controller input on the receiving device.",
-    "st": "Verified",
-    "v": "1.10",
-    "vd": "2026-12-07",
-    "sz": 156187,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitaicontrol/a3ea1ab035eadf2381fcf4d596d62e1c066462368c9fd729f7a5fb428a5e596a.png",
-    "su": "https://github.com/hide1983/vitaIcontrol",
-    "rp": "https://github.com/hide1983/vitaIcontrol/releases/tag/v1.10",
+    "v": "1.4.0",
+    "vd": "2026-12-06",
+    "sz": 2489459,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/achtung-die-kurve-vita/ab52a90d1d0b05b6116465971e67adeac7a09f249382d7ca2b1219ecb0870c08.png",
+    "su": "https://github.com/rsn8887/AchtungDieKurve",
+    "rp": "https://github.com/rsn8887/AchtungDieKurve/releases/tag/v1.4.0",
     "l": [
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/hide1983/vitaIcontrol/releases/download/v1.10/VitaIControl.vpk",
-        "sz": 156187,
+        "u": "https://github.com/rsn8887/AchtungDieKurve/releases/download/v1.4.0/AchtungDieKurve-1.4.0-Vita.vpk",
+        "sz": 2489459,
         "rec": true
       }
     ],
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitaicontrol/a3ea1ab035eadf2381fcf4d596d62e1c066462368c9fd729f7a5fb428a5e596a.png"
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/achtung-die-kurve-vita/ab52a90d1d0b05b6116465971e67adeac7a09f249382d7ca2b1219ecb0870c08.png"
     ]
   },
   {
@@ -1192,6 +1226,41 @@
         "u": "https://archive.org/download/psvitaalive-fnaf3-ps-vita/fnaf3-ps-vita%20v1.0.2.vpk",
         "rec": true
       }
+    ]
+  },
+  {
+    "id": "gish-revibed-vita",
+    "tid": "GISH00001",
+    "n": "Gish ReVibed",
+    "d": "Physics-based platformer with Vita controls and custom levels.",
+    "ld": "AGTS10k revises isage’s Vita port with configurable input and local menus. Uses the original PC game data, not included.",
+    "aids": [
+      "agts10k"
+    ],
+    "cid": "ports",
+    "sids": [
+      "platformer",
+      "source-port"
+    ],
+    "req": "Copy the contents of your own PC installation into ux0:data/gish/. The VPK shares the original Vita port’s Title ID and installs over it.",
+    "st": "Verified",
+    "v": "2.1.1",
+    "vd": "2026-12-06",
+    "sz": 3810252,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gish-revibed-vita/b70cc6432184f9845735478632c0b49de4954d981f0fe603f4a150d80b113dfd.png",
+    "su": "https://github.com/AGTS10k/Gish-vita-revibed",
+    "rp": "https://github.com/AGTS10k/Gish-vita-revibed/releases/tag/vita-2.1.1-revibed",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/AGTS10k/Gish-vita-revibed/releases/download/vita-2.1.1-revibed/Gish.vpk",
+        "sz": 3810252,
+        "rec": true
+      }
+    ],
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gish-revibed-vita/b70cc6432184f9845735478632c0b49de4954d981f0fe603f4a150d80b113dfd.png"
     ]
   },
   {
@@ -1813,75 +1882,6 @@
         "u": "https://archive.org/download/psvitaalive-vitatube/vitatube%20v2.1.0.vpk",
         "rec": true
       }
-    ]
-  },
-  {
-    "id": "achtung-die-kurve-vita",
-    "tid": "ACHT00001",
-    "n": "Achtung, die Kurve!",
-    "d": "Local multiplayer arcade game inspired by the Amiga classic.",
-    "ld": "Steer a growing line and outlast the other players without touching their trails or your own.",
-    "aids": [
-      "rsn8887"
-    ],
-    "cid": "games",
-    "sids": [
-      "arcade"
-    ],
-    "req": "Homebrew-enabled PS Vita or PS TV.",
-    "st": "Verified",
-    "v": "1.4.0",
-    "vd": "2026-12-06",
-    "sz": 2489459,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/achtung-die-kurve-vita/ab52a90d1d0b05b6116465971e67adeac7a09f249382d7ca2b1219ecb0870c08.png",
-    "su": "https://github.com/rsn8887/AchtungDieKurve",
-    "rp": "https://github.com/rsn8887/AchtungDieKurve/releases/tag/v1.4.0",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://github.com/rsn8887/AchtungDieKurve/releases/download/v1.4.0/AchtungDieKurve-1.4.0-Vita.vpk",
-        "sz": 2489459,
-        "rec": true
-      }
-    ],
-    "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/achtung-die-kurve-vita/ab52a90d1d0b05b6116465971e67adeac7a09f249382d7ca2b1219ecb0870c08.png"
-    ]
-  },
-  {
-    "id": "gish-revibed-vita",
-    "tid": "GISH00001",
-    "n": "Gish ReVibed",
-    "d": "Physics-based platformer with Vita controls and custom levels.",
-    "ld": "AGTS10k revises isage’s Vita port with configurable input and local menus. Uses the original PC game data, not included.",
-    "aids": [
-      "agts10k"
-    ],
-    "cid": "ports",
-    "sids": [
-      "platformer",
-      "source-port"
-    ],
-    "req": "Copy the contents of your own PC installation into ux0:data/gish/. The VPK shares the original Vita port’s Title ID and installs over it.",
-    "st": "Verified",
-    "v": "2.1.1",
-    "vd": "2026-12-06",
-    "sz": 3810252,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gish-revibed-vita/b70cc6432184f9845735478632c0b49de4954d981f0fe603f4a150d80b113dfd.png",
-    "su": "https://github.com/AGTS10k/Gish-vita-revibed",
-    "rp": "https://github.com/AGTS10k/Gish-vita-revibed/releases/tag/vita-2.1.1-revibed",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://github.com/AGTS10k/Gish-vita-revibed/releases/download/vita-2.1.1-revibed/Gish.vpk",
-        "sz": 3810252,
-        "rec": true
-      }
-    ],
-    "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gish-revibed-vita/b70cc6432184f9845735478632c0b49de4954d981f0fe603f4a150d80b113dfd.png"
     ]
   },
   {
@@ -7941,6 +7941,42 @@
     ]
   },
   {
+    "id": "blobby-volley-2-vita",
+    "tid": "BLOB00001",
+    "n": "Blobby Volley 2",
+    "d": "Arcade beach volleyball for one or two players.",
+    "ld": "Play against the CPU or share one Vita for local versus. The VPK includes everything the game needs.",
+    "aids": [
+      "sanya-arbuz"
+    ],
+    "cid": "games",
+    "sids": [
+      "sports"
+    ],
+    "req": "Homebrew-enabled PS Vita or PS TV. No additional files or plugins required.",
+    "st": "Verified",
+    "v": "1.0",
+    "vd": "2026-11-22",
+    "sz": 3413284,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/blobby-volley-2-vita/65fa2c2dc7a0134cd740d8d90a26c010b76dabbd0d5ed08c2759466989441835.png",
+    "su": "https://github.com/Sanya-arbuz/blobbyvolley2",
+    "rp": "https://github.com/Sanya-arbuz/blobbyvolley2/releases/tag/v1.0",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Sanya-arbuz/blobbyvolley2/releases/download/v1.0/blobby.vpk",
+        "sz": 3413284,
+        "rec": true
+      }
+    ],
+    "ss": [
+      "https://raw.githubusercontent.com/Sanya-arbuz/blobbyvolley2/refs/tags/v1.0/screenshots/serve.png",
+      "https://raw.githubusercontent.com/Sanya-arbuz/blobbyvolley2/refs/tags/v1.0/screenshots/rally.png",
+      "https://raw.githubusercontent.com/Sanya-arbuz/blobbyvolley2/refs/tags/v1.0/screenshots/jump.png"
+    ]
+  },
+  {
     "id": "gta-3-vita",
     "tid": "GTA300000",
     "n": "GTA 3 Vita",
@@ -8078,42 +8114,6 @@
         "u": "https://archive.org/download/psvitaalive-pocket-shelf/pocket-shelf%20shelf-v0.6.1-beta.3--adb81321ba1d55955e7a498a.vpk",
         "rec": true
       }
-    ]
-  },
-  {
-    "id": "blobby-volley-2-vita",
-    "tid": "BLOB00001",
-    "n": "Blobby Volley 2",
-    "d": "Arcade beach volleyball for one or two players.",
-    "ld": "Play against the CPU or share one Vita for local versus. The VPK includes everything the game needs.",
-    "aids": [
-      "sanya-arbuz"
-    ],
-    "cid": "games",
-    "sids": [
-      "sports"
-    ],
-    "req": "Homebrew-enabled PS Vita or PS TV. No additional files or plugins required.",
-    "st": "Verified",
-    "v": "1.0",
-    "vd": "2026-11-22",
-    "sz": 3413284,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/blobby-volley-2-vita/65fa2c2dc7a0134cd740d8d90a26c010b76dabbd0d5ed08c2759466989441835.png",
-    "su": "https://github.com/Sanya-arbuz/blobbyvolley2",
-    "rp": "https://github.com/Sanya-arbuz/blobbyvolley2/releases/tag/v1.0",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://github.com/Sanya-arbuz/blobbyvolley2/releases/download/v1.0/blobby.vpk",
-        "sz": 3413284,
-        "rec": true
-      }
-    ],
-    "ss": [
-      "https://raw.githubusercontent.com/Sanya-arbuz/blobbyvolley2/refs/tags/v1.0/screenshots/serve.png",
-      "https://raw.githubusercontent.com/Sanya-arbuz/blobbyvolley2/refs/tags/v1.0/screenshots/rally.png",
-      "https://raw.githubusercontent.com/Sanya-arbuz/blobbyvolley2/refs/tags/v1.0/screenshots/jump.png"
     ]
   },
   {
