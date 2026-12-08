@@ -746,6 +746,42 @@
     ]
   },
   {
+    "id": "vitals-tls-vita",
+    "tid": "VITALS001",
+    "n": "vitals",
+    "d": "Modern TLS, HTTP and DNS support for PS Vita.",
+    "ld": "Updates the network libraries used by supported Vita software and adds an updated certificate store. The installer changes system networking; review the author's instructions before enabling its components.",
+    "aids": [
+      "nyirsh",
+      "devnoname120"
+    ],
+    "cid": "networking",
+    "sids": [
+      "http",
+      "dns"
+    ],
+    "req": "Requires a PS Vita on firmware 3.60 or 3.65 with taiHEN. Follow the developer's installation instructions.",
+    "st": "Verified",
+    "v": "2.4",
+    "vd": "2026-12-07",
+    "sz": 3910370,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitals-tls-vita/e7fcb97fea63f488d170b13db16aabcdcbd1c44c8bbf9b60535535d4bd788169.png",
+    "su": "https://github.com/nyirsh/vitals",
+    "rp": "https://github.com/nyirsh/vitals/releases/tag/2.4",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/nyirsh/vitals/releases/download/2.4/psv-vitals-app.vpk",
+        "sz": 3910370,
+        "rec": true
+      }
+    ],
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitals-tls-vita/e7fcb97fea63f488d170b13db16aabcdcbd1c44c8bbf9b60535535d4bd788169.png"
+    ]
+  },
+  {
     "id": "zenonia-2",
     "tid": "PSVZ00002",
     "n": "Zenonia 2",
@@ -858,42 +894,6 @@
     "ic": "https://archive.org/download/zenonia-3-psvita/icon0.png",
     "ss": [
       "https://archive.org/download/zenonia-3-psvita/pic0.png"
-    ]
-  },
-  {
-    "id": "vitals-tls-vita",
-    "tid": "VITALS001",
-    "n": "vitals",
-    "d": "Modern TLS, HTTP and DNS support for PS Vita.",
-    "ld": "Updates the network libraries used by supported Vita software and adds an updated certificate store. The installer changes system networking; review the author's instructions before enabling its components.",
-    "aids": [
-      "nyirsh",
-      "devnoname120"
-    ],
-    "cid": "networking",
-    "sids": [
-      "http",
-      "dns"
-    ],
-    "req": "Requires a PS Vita on firmware 3.60 or 3.65 with taiHEN. Follow the developer's installation instructions.",
-    "st": "Verified",
-    "v": "2.4",
-    "vd": "2026-12-07",
-    "sz": 3910370,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitals-tls-vita/e7fcb97fea63f488d170b13db16aabcdcbd1c44c8bbf9b60535535d4bd788169.png",
-    "su": "https://github.com/nyirsh/vitals",
-    "rp": "https://github.com/nyirsh/vitals/releases/tag/2.4",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://github.com/nyirsh/vitals/releases/download/2.4/psv-vitals-app.vpk",
-        "sz": 3910370,
-        "rec": true
-      }
-    ],
-    "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitals-tls-vita/e7fcb97fea63f488d170b13db16aabcdcbd1c44c8bbf9b60535535d4bd788169.png"
     ]
   },
   {
@@ -18806,6 +18806,40 @@
     "ua": "2026-08-13T15:34:48.459516+00:00"
   },
   {
+    "id": "music-vita",
+    "tid": "MUSC00001",
+    "n": "Music Vita",
+    "d": "Play local MP3 and WAV files on PS Vita.",
+    "ld": "A local music player with playlists, lyrics, and customizable themes.",
+    "aids": [
+      "bvilleretro"
+    ],
+    "cid": "media",
+    "sids": [
+      "music-player"
+    ],
+    "req": "Place your MP3 or WAV files in ux0:data/MusicVita/.",
+    "st": "Verified",
+    "v": "1.0",
+    "vd": "2026-10-10",
+    "sz": 1466555,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/music-vita/c93893e0fdc753f3bc488be6d236834b756b33a79b6c68b9a19b86f01b9095a1.png",
+    "su": "https://github.com/bvilleretro/music-vita",
+    "rp": "https://github.com/bvilleretro/music-vita/releases/tag/v1.0",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/bvilleretro/music-vita/releases/download/v1.0/MusicVita-v1.0.vpk",
+        "sz": 1466555,
+        "rec": true
+      }
+    ],
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/music-vita/c93893e0fdc753f3bc488be6d236834b756b33a79b6c68b9a19b86f01b9095a1.png"
+    ]
+  },
+  {
     "id": "predators",
     "tid": "PRED42069",
     "n": "PREDATORS",
@@ -18890,40 +18924,6 @@
         "u": "https://archive.org/download/psvitaalive-space-shooter-vita/space-shooter-vita%20v1.1.0.vpk",
         "rec": true
       }
-    ]
-  },
-  {
-    "id": "music-vita",
-    "tid": "MUSC00001",
-    "n": "Music Vita",
-    "d": "Play local MP3 and WAV files on PS Vita.",
-    "ld": "A local music player with playlists, lyrics, and customizable themes.",
-    "aids": [
-      "bvilleretro"
-    ],
-    "cid": "media",
-    "sids": [
-      "music-player"
-    ],
-    "req": "Place your MP3 or WAV files in ux0:data/MusicVita/.",
-    "st": "Verified",
-    "v": "1.0",
-    "vd": "2026-10-10",
-    "sz": 1466555,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/music-vita/c93893e0fdc753f3bc488be6d236834b756b33a79b6c68b9a19b86f01b9095a1.png",
-    "su": "https://github.com/bvilleretro/music-vita",
-    "rp": "https://github.com/bvilleretro/music-vita/releases/tag/v1.0",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://github.com/bvilleretro/music-vita/releases/download/v1.0/MusicVita-v1.0.vpk",
-        "sz": 1466555,
-        "rec": true
-      }
-    ],
-    "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/music-vita/c93893e0fdc753f3bc488be6d236834b756b33a79b6c68b9a19b86f01b9095a1.png"
     ]
   },
   {
@@ -21350,6 +21350,40 @@
     ]
   },
   {
+    "id": "renegade-vita-demo",
+    "tid": "RNEGA3101",
+    "n": "Renegade Vita Demo",
+    "d": "Play the M00 tutorial of Command & Conquer: Renegade on PS Vita.",
+    "ld": "Native Vita demo for the M00 tutorial. The VPK does not contain original retail game data.",
+    "aids": [
+      "thegh0stship"
+    ],
+    "cid": "demos",
+    "sids": [
+      "gameplay-demo"
+    ],
+    "req": "Copy the required files from your own installed PC copy to ux0:data/renegade/retail/, following the developer's file list. No taiHEN plugin is required.",
+    "st": "Verified",
+    "v": "A3.5-dev134",
+    "vd": "2026-09-15",
+    "sz": 3604321,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/demos.png",
+    "su": "https://github.com/TheGh0stShip/Renegade-Vita-Demo",
+    "rp": "https://github.com/TheGh0stShip/Renegade-Vita-Demo/releases/tag/A3.5-dev134",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/TheGh0stShip/Renegade-Vita-Demo/releases/download/A3.5-dev134/RenegadeVita-A3.5-dev134.vpk",
+        "sz": 3604321,
+        "rec": true
+      }
+    ],
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/demos.png"
+    ]
+  },
+  {
     "id": "vitube",
     "tid": "VTUB00001",
     "n": "ViTube",
@@ -21387,40 +21421,6 @@
     "ss": [
       "https://archive.org/download/vi-tube-psvita/shot0.png",
       "https://archive.org/download/vi-tube-psvita/shot1.png"
-    ]
-  },
-  {
-    "id": "renegade-vita-demo",
-    "tid": "RNEGA3101",
-    "n": "Renegade Vita Demo",
-    "d": "Play the M00 tutorial of Command & Conquer: Renegade on PS Vita.",
-    "ld": "Native Vita demo for the M00 tutorial. The VPK does not contain original retail game data.",
-    "aids": [
-      "thegh0stship"
-    ],
-    "cid": "demos",
-    "sids": [
-      "gameplay-demo"
-    ],
-    "req": "Copy the required files from your own installed PC copy to ux0:data/renegade/retail/, following the developer's file list. No taiHEN plugin is required.",
-    "st": "Verified",
-    "v": "A3.5-dev134",
-    "vd": "2026-09-15",
-    "sz": 3604321,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/demos.png",
-    "su": "https://github.com/TheGh0stShip/Renegade-Vita-Demo",
-    "rp": "https://github.com/TheGh0stShip/Renegade-Vita-Demo/releases/tag/A3.5-dev134",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://github.com/TheGh0stShip/Renegade-Vita-Demo/releases/download/A3.5-dev134/RenegadeVita-A3.5-dev134.vpk",
-        "sz": 3604321,
-        "rec": true
-      }
-    ],
-    "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/demos.png"
     ]
   },
   {

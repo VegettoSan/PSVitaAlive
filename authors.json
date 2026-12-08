@@ -881,6 +881,21 @@
     "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
   },
   {
+    "id": "ater-solis",
+    "n": "Ater-Solis",
+    "av": "https://github.com/Ater-Solis.png",
+    "b": "Developer of the Deus Ex GXM port for PS Vita.",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Ater-Solis",
+        "rec": true
+      }
+    ],
+    "ic": "https://github.com/Ater-Solis.png"
+  },
+  {
     "id": "atspwang618",
     "n": "ATSPwang618",
     "av": "https://avatars.githubusercontent.com/u/212236324?v=4",
@@ -1454,6 +1469,21 @@
       }
     ],
     "ic": "https://github.com/BurAndBY.png"
+  },
+  {
+    "id": "bvilleretro",
+    "n": "bvilleretro",
+    "av": "https://github.com/bvilleretro.png",
+    "b": "Developer of Music Vita.",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/bvilleretro",
+        "rec": true
+      }
+    ],
+    "ic": "https://github.com/bvilleretro.png"
   },
   {
     "id": "bytelett",
@@ -11218,6 +11248,21 @@
     "ic": "https://github.com/TheOfficialFloW.png"
   },
   {
+    "id": "thegh0stship",
+    "n": "TheGh0stShip",
+    "av": "https://github.com/TheGh0stShip.png",
+    "b": "Developer of the native Renegade Vita port.",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/TheGh0stShip",
+        "rec": true
+      }
+    ],
+    "ic": "https://github.com/TheGh0stShip.png"
+  },
+  {
     "id": "theherogac",
     "n": "theheroGAC",
     "av": "https://github.com/theheroGAC.png",
@@ -12686,50 +12731,5 @@
       }
     ],
     "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
-  },
-  {
-    "id": "ater-solis",
-    "n": "Ater-Solis",
-    "av": "https://github.com/Ater-Solis.png",
-    "b": "Developer of the Deus Ex GXM port for PS Vita.",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/Ater-Solis",
-        "rec": true
-      }
-    ],
-    "ic": "https://github.com/Ater-Solis.png"
-  },
-  {
-    "id": "bvilleretro",
-    "n": "bvilleretro",
-    "av": "https://github.com/bvilleretro.png",
-    "b": "Developer of Music Vita.",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/bvilleretro",
-        "rec": true
-      }
-    ],
-    "ic": "https://github.com/bvilleretro.png"
-  },
-  {
-    "id": "thegh0stship",
-    "n": "TheGh0stShip",
-    "av": "https://github.com/TheGh0stShip.png",
-    "b": "Developer of the native Renegade Vita port.",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/TheGh0stShip",
-        "rec": true
-      }
-    ],
-    "ic": "https://github.com/TheGh0stShip.png"
   }
 ]
