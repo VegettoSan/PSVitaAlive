@@ -115,7 +115,7 @@
       }
     ],
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/devil-may-cry-3-special-edition-papilenote/4d993b75cddecbb0303da81e92404cdaf046b9867c2891dca8918a3eef17d929.png"
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/devil-may-cry-3-special-edition-papilenote/catalog-pic0.jpg"
     ]
   },
   {
@@ -177,17 +177,17 @@
     ],
     "req": "Required modules are bundled. Review the installer’s config preview and resolve any conflicts with existing clock plugins before applying changes.",
     "st": "Verified",
-    "v": "0.45",
+    "v": "0.46.2",
     "vd": "2026-12-08",
-    "sz": 291962,
+    "sz": 297504,
     "su": "https://github.com/WolffsRoom/VitaTuner",
-    "rp": "https://github.com/WolffsRoom/VitaTuner/releases/tag/v0.45-alpha.1",
+    "rp": "https://github.com/WolffsRoom/VitaTuner/releases/tag/v0.46.2-alpha.2",
     "l": [
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/WolffsRoom/VitaTuner/releases/download/v0.45-alpha.1/VitaTuner-Installer-v0.45.vpk",
-        "sz": 291962,
+        "u": "https://github.com/WolffsRoom/VitaTuner/releases/download/v0.46.2-alpha.2/VitaTuner-Installer-v0.46.2.vpk",
+        "sz": 297504,
         "rec": true
       },
       {
@@ -1630,7 +1630,7 @@
       }
     ],
     "ss": [
-      "https://archive.org/download/psvitaalive-vitals-tls-vita/icon0.png"
+      "https://raw.githubusercontent.com/nyirsh/vitals/7c6fd76a5194ff43b753e2f85a638b9ee212cd9a/psv/vitals-app/sce_sys/pic0.png"
     ]
   },
   {
@@ -1830,7 +1830,8 @@
       }
     ],
     "ss": [
-      "https://archive.org/download/psvitaalive-achtung-die-kurve-vita/icon0.png"
+      "https://raw.githubusercontent.com/rsn8887/AchtungDieKurve/5ef8d52dffa41c3552694c15614bd56766d9fd80/Screenshots/Achtung_Die_Kurve_Screenshot_1.png",
+      "https://raw.githubusercontent.com/rsn8887/AchtungDieKurve/5ef8d52dffa41c3552694c15614bd56766d9fd80/Screenshots/Achtung_Die_Kurve_Screenshot_2.png"
     ]
   },
   {
@@ -1964,7 +1965,7 @@
       }
     ],
     "ss": [
-      "https://archive.org/download/psvitaalive-drl-jupiter-hell-classic/icon0.png"
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/drl-jupiter-hell-classic/catalog-pic0.jpg"
     ]
   },
   {
@@ -2056,7 +2057,10 @@
       }
     ],
     "ss": [
-      "https://archive.org/download/psvitaalive-gish-revibed-vita/icon0.png"
+      "https://github.com/user-attachments/assets/2cfcc314-420d-4a5a-b8c1-0f00e5f36515",
+      "https://github.com/user-attachments/assets/92f595f0-aa74-4131-a1b5-1810d8ebd356",
+      "https://github.com/user-attachments/assets/ef62848a-38da-45be-9a16-1aa2d05204b4",
+      "https://github.com/user-attachments/assets/9b66f224-905d-4f9a-b5ae-2686ec6abee6"
     ]
   },
   {
@@ -2273,7 +2277,9 @@
       }
     ],
     "ss": [
-      "https://archive.org/download/psvitaalive-mushihimesama-futari-vita/icon0.png"
+      "https://github.com/user-attachments/assets/7ee62aca-cc48-4a46-aef9-900c9bad112f",
+      "https://github.com/user-attachments/assets/87af78ac-654e-4ab6-b295-c89ae4c11047",
+      "https://github.com/user-attachments/assets/e4da031a-c378-4f57-b88e-e9d2ed05003d"
     ]
   },
   {
@@ -3239,22 +3245,22 @@
     "v": "0.5",
     "vd": "2026-12-05",
     "sz": 7157030,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rechanvita/759b81c76394dd2112138fd3a6a09f903ca019fb8f26182418ad29796411abaf.png",
+    "ic": "https://archive.org/download/psvitaalive-rechanvita/icon0.png",
     "su": "https://github.com/steryo/ReChanVita",
     "rp": "https://github.com/steryo/ReChanVita/releases/tag/v0.5",
     "l": [
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/steryo/ReChanVita/releases/download/v0.5/ReChanVita.vpk",
+        "u": "https://archive.org/download/psvitaalive-rechanvita/rechanvita%20v0.5.vpk",
         "sz": 7157030,
         "rec": true
       }
     ],
     "ss": [
-      "https://raw.githubusercontent.com/steryo/ReChanVita/refs/tags/v0.5/res/screenshots/title.png",
-      "https://raw.githubusercontent.com/steryo/ReChanVita/refs/tags/v0.5/res/screenshots/hub.png",
-      "https://raw.githubusercontent.com/steryo/ReChanVita/refs/tags/v0.5/res/screenshots/level.png"
+      "https://archive.org/download/psvitaalive-rechanvita/shot_01.png",
+      "https://archive.org/download/psvitaalive-rechanvita/shot_02.png",
+      "https://archive.org/download/psvitaalive-rechanvita/shot_03.png"
     ]
   },
   {
@@ -3698,7 +3704,7 @@
       }
     ],
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/sonic-triple-trouble-16-bit/icon0.png"
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/sonic-triple-trouble-16-bit/catalog-pic0.jpg"
     ]
   },
   {
@@ -3813,7 +3819,7 @@
       }
     ],
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/thepurplechat/icon0.png"
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/thepurplechat/catalog-pic0.jpg"
     ]
   },
   {
@@ -7485,7 +7491,7 @@
       }
     ],
     "ss": [
-      "https://archive.org/download/psvitaalive-turbo-green-vita/icon0.png"
+      "https://raw.githubusercontent.com/PoissMi/turbo-green-vita/f3f9827dd9f8a836835ac60ed20f69b8e3020d8d/static/sce_sys/livearea/contents/bg0.png"
     ]
   },
   {
@@ -11573,7 +11579,7 @@
       }
     ],
     "ss": [
-      "https://raw.githubusercontent.com/Trashman1111/VitaSend/main/sce_sys/icon0.png"
+      "https://raw.githubusercontent.com/Trashman1111/VitaSend/cc843f00d28d912eb94df0a6e4cd2ca8cfcdd7c6/sce_sys/livearea/contents/bg0.png"
     ]
   },
   {
@@ -19829,7 +19835,7 @@
       }
     ],
     "ss": [
-      "https://archive.org/download/psvitaalive-music-vita/icon0.png"
+      "https://raw.githubusercontent.com/bvilleretro/music-vita/ceccbb23f84f42a10e37d40c2196e53e0e4cf483/sce_sys/pic0.png"
     ]
   },
   {
@@ -20909,7 +20915,7 @@
       }
     ],
     "ss": [
-      "https://raw.githubusercontent.com/Breezyslasher/VitaSurf/main/sce_sys/icon0.png"
+      "https://raw.githubusercontent.com/Breezyslasher/VitaSurf/297b385369d862274793af37ce6fc928e4447c73/sce_sys/pic0.png"
     ]
   },
   {
@@ -63560,20 +63566,20 @@
     "v": "0.15",
     "vd": "2020-01-08",
     "sz": 2318041,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/repohub/5754fd760a0db60bdb5540050b8f63259987b4e0b251b399e02fbce248d06686.png",
+    "ic": "https://archive.org/download/psvitaalive-repohub/icon0.png",
     "su": "https://github.com/robDevs/RepoHub",
     "rp": "https://github.com/robDevs/RepoHub/releases/tag/v0.15",
     "l": [
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/robDevs/RepoHub/releases/download/v0.15/RepoHub.vpk",
+        "u": "https://archive.org/download/psvitaalive-repohub/repohub%20v0.15.vpk",
         "sz": 2318041,
         "rec": true
       }
     ],
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/repohub/9b1f359345ea57d084de02887278bdc9f97771a0dc68c3ad4cdf1ecbcbbe7591.png"
+      "https://archive.org/download/psvitaalive-repohub/shot_01.png"
     ]
   },
   {
