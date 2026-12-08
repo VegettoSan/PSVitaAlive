@@ -1,3 +1,4 @@
+#include "performance_diagnostics.hpp"
 #include "archive/zip_extractor.hpp"
 #include "archive/extraction_directory_cache.hpp"
 #include "archive/zip_existing_open_policy.hpp"
@@ -1118,10 +1119,12 @@ ZipResult ZipExtractor::extract(
     // between parents. Unverified parents still use the original stat/mkdir path.
     ExtractionDirectoryCache ensuredParents;
     std::string lastEnsuredParent;
+#if PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS
     uint64_t directoryCacheHits = 0, directoryCacheChecks = 0;
     uint64_t exclusiveCreated = 0, existingFiles = 0, exclusiveFallbacks = 0;
     uint64_t directExistingOpens = 0, directExistingMisses = 0;
     uint64_t fastExistingOpens = 0, checkedExistingOpens = 0;
+#endif
     ZipExistingOpenPolicy openPolicy;
     bool exclusiveCreationSupported = true;
 
@@ -1158,9 +1161,13 @@ ZipResult ZipExtractor::extract(
 
         if (isDir) {
             if (outPath == lastEnsuredParent || ensuredParents.contains(outPath)) {
+#if PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS
                 ++directoryCacheHits;
+#endif
             } else {
+#if PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS
                 ++directoryCacheChecks;
+#endif
                 if (!st.createDirectories(outPath) && !st.isDirectory(outPath)) {
                     setError(std::string("mkdir failed: ") + outPath);
                     outcome = ZipResult::IoError;
@@ -1178,9 +1185,13 @@ ZipResult ZipExtractor::extract(
         if (slash != std::string::npos) {
             const std::string parent = outPath.substr(0, slash);
             if (parent == lastEnsuredParent || ensuredParents.contains(parent)) {
+#if PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS
                 ++directoryCacheHits;
+#endif
             } else {
+#if PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS
                 ++directoryCacheChecks;
+#endif
                 if (!st.isDirectory(parent) && !st.createDirectories(parent)) {
                     setError(std::string("mkdir failed: ") + parent);
                     outcome = ZipResult::IoError;
@@ -1216,11 +1227,17 @@ ZipResult ZipExtractor::extract(
             fd = sceIoOpen(outPath.c_str(), SCE_O_WRONLY | SCE_O_TRUNC, 0777);
             if (fd >= 0) {
                 replacingExisting = true;
+#if PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS
                 ++existingFiles;
+#endif
+#if PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS
                 ++directExistingOpens;
+#endif
                 openPolicy.existingOpened();
             } else if (static_cast<uint32_t>(fd) == ZIP_VITA_FILE_MISSING) {
+#if PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS
                 ++directExistingMisses;
+#endif
                 openPolicy.existingMissing();
             }
         }
@@ -1231,15 +1248,21 @@ ZipResult ZipExtractor::extract(
 
             if (fd >= 0) {
                 definitelyNewFile = true;
+#if PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS
                 ++exclusiveCreated;
+#endif
                 openPolicy.newFileCreated();
             } else if (exclusiveCreationSupported &&
                        static_cast<uint32_t>(fd) == ZIP_VITA_FILE_EXISTS) {
                 // EXCL already established that this path exists.
                 // Avoid a redundant exists()+isDirectory() lookup.
                 replacingExisting = true;
+#if PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS
                 ++existingFiles;
+#endif
+#if PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS
                 ++fastExistingOpens;
+#endif
                 openPolicy.existingOpened();
                 fd = sceIoOpen(outPath.c_str(), SCE_O_WRONLY | SCE_O_TRUNC, 0777);
             } else {
@@ -1254,12 +1277,18 @@ ZipResult ZipExtractor::extract(
                 }
                 if (!replacingExisting && exclusiveCreationSupported) {
                     exclusiveCreationSupported = false;
+#if PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS
                     ++exclusiveFallbacks;
+#endif
                     diagnostics::log("[ZipExtractor] exclusive-create unsupported/failed for new file; using compatible checked create path");
                 }
                 if (replacingExisting) {
+#if PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS
                     ++existingFiles;
+#endif
+#if PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS
                     ++checkedExistingOpens;
+#endif
                     openPolicy.existingOpened();
                 }
                 fd = sceIoOpen(outPath.c_str(), SCE_O_WRONLY | SCE_O_CREAT | SCE_O_TRUNC, 0777);
@@ -1515,6 +1544,7 @@ ZipResult ZipExtractor::extract(
             diagnostics::log("[ZipExtractor] temporary staging will be reclaimed after extraction failure: " + stagingBase);
         }
     }
+#if PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS
     {
         char perf[320];
         sceClibSnprintf(perf, sizeof(perf),
@@ -1534,6 +1564,7 @@ ZipResult ZipExtractor::extract(
             toString(outcome));
         diagnostics::log(perf);
     }
+#endif
     if (outcome == ZipResult::Ok) {
         usedStagedMoves_ = !staged.empty();
         prog.currentEntry.clear();

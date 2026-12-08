@@ -206,6 +206,14 @@ target_compile_definitions(${PROJECT_NAME} PRIVATE
   PSVITAALIVE_VERSION="${VITA_VERSION}"
 )
 
+option(PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS
+  "Enable temporary client profiling traces (not needed for support reports)" OFF)
+if(PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS)
+  target_compile_definitions(${PROJECT_NAME} PRIVATE
+    PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS=1
+    PSVITAALIVE_ENABLE_CATALOG_TRACE=1)
+endif()
+
 option(PSVITAALIVE_USE_MBEDTLS_CURL
   "Link curl against mbedTLS instead of the VitaSDK-bundled OpenSSL (requires curl-mbedtls package)"
   OFF)

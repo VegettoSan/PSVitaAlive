@@ -1,3 +1,4 @@
+#include "performance_diagnostics.hpp"
 #include "installer/queue_history.hpp"
 #include "ui/image_cache.hpp"
 #include "ui/queue_image_policy.hpp"
@@ -870,7 +871,9 @@ int ImageCache::workerMain(unsigned index) {
         }
         if(!admitted)continue;
 
+#if PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS
         const auto httpStart=sceKernelGetSystemTimeWide();
+#endif
         HttpResult r=directoryReady?http.downloadToFile(job.url,job.path,0,onProgress,shouldCancel,attempts):HttpResult::IoError;
         lock();
         if(directoryReady&&archiveImage)
@@ -882,12 +885,14 @@ int ImageCache::workerMain(unsigned index) {
             lock();removePending(job.path);lane={};unlock();continue;
         }
 
+#if PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS
         if(directoryReady){
             const auto httpMs=(sceKernelGetSystemTimeWide()-httpStart)/1000ULL;
             diagnostics::log("[ImagePerf] http_lane="+std::to_string(index+1)+
                 " http_ms="+std::to_string(httpMs)+" status="+std::to_string(http.lastStatusCode())+
                 " path="+job.path);
         }
+#endif
 
         // Restrict working memory to a single large PNG/JPEG transformation;
         // libcurl can still receive the other visible image while we decode.
@@ -904,11 +909,15 @@ int ImageCache::workerMain(unsigned index) {
             SceIoStat st{};
             if(sceIoGetstat(job.path.c_str(),&st)>=0&&st.st_size>0)sourceBytes=static_cast<uint64_t>(st.st_size);
         }
+#if PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS
         const auto normalizeBegin=sceKernelGetSystemTimeWide();
+#endif
         DecodedIcon normalized;
         const bool valid=sourceBytes>0 && normalizeImageForVita(job.path,
             job.path.find("/app_")!=std::string::npos?APP_IMAGE_MAX_DIM:SCREENSHOT_IMAGE_MAX_DIM,sourceBytes,normalized);
+#if PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS
         const auto normalizeMs=(sceKernelGetSystemTimeWide()-normalizeBegin)/1000ULL;
+#endif
         lock();
         const bool cancelledAfterNormalize=lane.cancelled||stopping_;
         if(!cancelledAfterNormalize&&valid){
@@ -926,7 +935,9 @@ int ImageCache::workerMain(unsigned index) {
             lock();removePending(job.path);lane={};unlock();continue;
         }
         if(valid){
+#if PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS
             if(normalizeMs>=100)diagnostics::log("[ImagePerf] normalize_ms="+std::to_string(normalizeMs)+" path="+job.path);
+#endif
             if(index==0){
                 if(diskWorkerThread_<0)serviceDecodedIcon();
                 pruneSupersededVersions(job.path);

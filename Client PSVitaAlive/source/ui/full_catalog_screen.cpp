@@ -1,3 +1,4 @@
+#include "performance_diagnostics.hpp"
 #include "catalog/catalog_memory_policy.hpp"
 #include "ui/filter_grid.hpp"
 #include "network/community_stage.hpp"
@@ -121,6 +122,7 @@ struct SpaceWarningButtons {
 extern bool gQueueSessionProtection;
 void startAsyncInstallProbe();
 void stopAsyncInstallProbe();
+#if PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS
 struct QueueUiSpan {
     const char* label;
     uint64_t& lastLog;
@@ -135,6 +137,7 @@ struct QueueUiSpan {
         diagnostics::log(std::string(gQueueSessionProtection?"[QueueUiPerf] operation=":"[UiPerf] operation=")+label+" ms="+std::to_string((now-begin)/1000ULL));
     }
 };
+#endif
 // The catalog and its embedded keyboard render with vita2d only.
 inline void startSkinFrame() {
     // Preserve the verified GPU arena lifetime and scissor safety.
@@ -142,8 +145,10 @@ inline void startSkinFrame() {
     if (vita2d_get_clipping_enabled()) vita2d_disable_clipping();
 }
 inline void finishFrame() {
+#if PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS
     static uint64_t lastLog=0;
     QueueUiSpan perf("gpu_present",lastLog);
+#endif
     if (vita2d_get_clipping_enabled()) vita2d_disable_clipping();
     vita2d_end_drawing();
     vita2d_swap_buffers();
@@ -705,8 +710,10 @@ void protectionServiceMascot() {
         gProtectionMascotStopPending = false;
     }
     if (gProtectionMascotStartPending) {
+#if PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS
         static uint64_t lastLog=0;
         QueueUiSpan perf("mascot_start",lastLog);
+#endif
         if (gProtectionActive) gProtectionMascotManager.start(gProtectionMascotSelection, now);
         gProtectionMascotStartPending = false;
     }
@@ -3296,8 +3303,10 @@ void FullCatalogScreen::refreshCatalogItems(std::vector<CatalogItem> items) {
     catalogLoading_=false;
     catalogError_.clear();
     catalogHandoffAtUs_ = psvitaalive::catalog_trace::nowUs();
+#if PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS
     diagnostics::log(std::string("[CatalogPerf] ui_refresh items=") + std::to_string(allItems_.size()) +
         " ms=" + std::to_string((psvitaalive::catalog_trace::nowUs()-t)/1000ULL));
+#endif
     PSVA_TRACE_DURATION("ui_refresh_preserve_state",t,
         "items="+std::to_string(allItems_.size())+
         " selected_found="+std::to_string(found>=0?1:0));
@@ -3521,8 +3530,10 @@ bool FullCatalogScreen::init(){
 }
 void FullCatalogScreen::flushDeferredTextureFrees(){
     if(deferredFreeTextures_.empty())return;
+#if PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS
     static uint64_t lastLog=0;
     QueueUiSpan perf("gpu_free",lastLog);
+#endif
     // Previous frame has been presented; safe to return memory to vita2d.
     // Cap per frame so spam L/R cannot free dozens of textures in one shot (Vita3K crash).
     vita2d_wait_rendering_done();
@@ -8695,8 +8706,10 @@ bool FullCatalogScreen::prepareImageTexture(const std::string&url,const std::str
             diagnostics::log("[UI] texture load failed: invalid decoded pixels ns="+ns+" path="+path);
             failedTextureLoads.insert(path);return true;
         }
+#if PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS
         static uint64_t lastUploadLog=0;
         QueueUiSpan perf(shot?"screenshot_upload":"icon_upload",lastUploadLog);
+#endif
         auto* texture=vita2d_create_empty_texture(pixels.width,pixels.height);
         if(!texture){failedTextureLoads.insert(path);return true;}
         auto* dst=static_cast<unsigned char*>(vita2d_texture_get_datap(texture));
@@ -9799,7 +9812,9 @@ void logInstallProbeError(const char* operation, int rc) {
 
 int asyncInstallProbeWorker(SceSize, void*) {
     auto& p = gAsyncInstallProbe;
+#if PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS
     bool firstProbe = true;
+#endif
     while (!p.stop.load(std::memory_order_acquire)) {
         const int waitRc = sceKernelWaitSema(p.wake, 1, nullptr);
         if (waitRc < 0) {
@@ -9808,7 +9823,9 @@ int asyncInstallProbeWorker(SceSize, void*) {
         }
         if (p.stop.load(std::memory_order_acquire)) break;
         if (p.slot.load(std::memory_order_acquire) != InstallProbeSlot::Pending) continue;
+#if PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS
         const uint64_t begin = sceKernelGetProcessTimeWide();
+#endif
         if(p.scanDirectory) {
             p.directoryIds.clear();p.directoryOk=false;
             const SceUID fd=sceIoDopen("ux0:app");
@@ -9823,12 +9840,14 @@ int asyncInstallProbeWorker(SceSize, void*) {
             }
         } else p.result = readHomebrewInstallStatus(p.tid, p.originalTitleId, p.version, p.dataRevision);
         p.checkedMs = sceKernelGetProcessTimeWide() / 1000ULL;
+#if PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS
         const uint64_t elapsedMs = p.checkedMs - begin / 1000ULL;
         // Separate worker telemetry from QueueUiPerf (which measures UI stalls).
         if (!p.scanDirectory && (firstProbe || elapsedMs >= 100))
             diagnostics::log("[InstallStatusWorker] probe_ms=" + std::to_string(elapsedMs) +
                              " title_id=" + p.tid + (firstProbe ? " first=1" : ""));
         firstProbe = false;
+#endif
         p.slot.store(InstallProbeSlot::Ready, std::memory_order_release);
     }
     return 0;
@@ -9955,8 +9974,10 @@ LocalInstallInfo FullCatalogScreen::queryLocalInstall(const CatalogItem& item) {
         if (cached != cache.end() && cached->second.valid) return cached->second.info;
         return unknown;
     }
+#if PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS
     static uint64_t lastLog=0;
     QueueUiSpan perf("install_probe",lastLog);
+#endif
 
     if(!gAsyncInstallProbe.globalScan || gAsyncInstallProbe.slot.load(std::memory_order_acquire)==InstallProbeSlot::Empty)
         invalidateAsyncInstallProbe();
@@ -17013,8 +17034,11 @@ void FullCatalogScreen::draw(){
         prepareVisibleTextures();
         queuePassiveRead_=false;
     }
+#if PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS
     const uint64_t beforeDraw = psvitaalive::catalog_trace::nowUs();
+#endif
     draw();
+#if PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS
     if (afterHandoff || catalogSyncActive_) {
         const uint64_t end = psvitaalive::catalog_trace::nowUs();
         if (end - frameStartUs >= 100000ULL &&
@@ -17027,6 +17051,7 @@ void FullCatalogScreen::draw(){
                 " draw_ms=" + std::to_string((end-beforeDraw)/1000ULL));
         }
     }
+#endif
     if (installedDataProtected_) state_.requestExit = false;
     return queueProtected_ || installedDataProtected_ || !state_.requestExit;
 }

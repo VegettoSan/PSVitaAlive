@@ -1,3 +1,4 @@
+#include "performance_diagnostics.hpp"
 #include "ui/controller_input.hpp"
 #include "ui/skin_hints.hpp"
 namespace skin = psvitaalive::skin;
@@ -329,8 +330,10 @@ int main(){
     psvitaalive::diagnostics::init();
     psvitaalive::diagnostics::log("============================================================");
     psvitaalive::diagnostics::log("PSVitaAlive session BEGIN");
-    PSVA_TRACE_EVENT("build_marker","event-driven-ux0-space-20261012 main=untouched fix=1");
+    PSVA_TRACE_EVENT("build_marker", PSVITAALIVE_VERSION);
+#if PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS
     const uint64_t catTraceStarted=psvitaalive::catalog_trace::nowUs();
+#endif
     psvitaalive::diagnostics::log("TitleID=PSVAS1178");
 
     // AppUtil stays initialized for other console services, never for a Sony keyboard.
@@ -860,7 +863,9 @@ int main(){
 
     // Catalog and image workers do not exist until the startup update phase is finished.
     {
+#if PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS
         const uint64_t t=psvitaalive::catalog_trace::nowUs();
+#endif
         const bool ok=catalogs.init();
         PSVA_TRACE_DURATION("catalog_manager_init",t,std::string("ok=")+(ok?"1":"0"));
         if(!ok)psvitaalive::diagnostics::log("[System] CatalogManager init failed");
@@ -873,7 +878,9 @@ int main(){
         screen.updateAndDraw();
     };
     {
+#if PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS
         const uint64_t t=psvitaalive::catalog_trace::nowUs();
+#endif
         const bool ok=images.init(imageCacheStartupProgress);
         PSVA_TRACE_DURATION("image_cache_startup_init",t,std::string("ok=")+(ok?"1":"0"));
         if(!ok)psvitaalive::diagnostics::log("[System] ImageCache init failed");
@@ -915,6 +922,7 @@ int main(){
     uint64_t catalogHandoffStartupDueUs = 0;
     bool archiveProbeHandled = false;
     bool emptyCatalogRecoveryRequested[static_cast<int>(psvitaalive::ui::CatalogType::Count)] = {};
+#if PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS
     // Browsing and queue frame telemetry: bounded counters, at most one summary
     // every 10 seconds (or on a phase change), and only if slow frames occurred.
     // Keep UI draw time distinct from the rest of the main-loop interval.
@@ -929,7 +937,9 @@ int main(){
             " max_ui_ms="+std::to_string(frameStats.maxUi/1000)+" max_other_ms="+std::to_string(frameStats.maxOther/1000));
         frameStats.frames=frameStats.slow=frameStats.verySlow=frameStats.maxLoop=frameStats.maxUi=frameStats.maxOther=0;
     };
+#endif
 while(true){
+#if PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS
         const bool measureQueue=queue.protectedSession();
         const uint64_t frameBegin=sceKernelGetProcessTimeWide();
         if(frameStats.previous && frameBegin>=frameStats.previous) {
@@ -950,8 +960,11 @@ while(true){
             }
             frameStats.previous=frameBegin;
         }
+#endif
         if (!screen.updateAndDraw()) break;
+#if PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS
         frameStats.lastUi=sceKernelGetProcessTimeWide()-frameBegin;
+#endif
 
         // After a few frames, surface plugin warnings safely.        // After a few frames, surface plugin warnings safely.
         if (pluginWarnPending) {
@@ -972,6 +985,7 @@ while(true){
         }
         const uint64_t now=sceKernelGetSystemTimeWide();
         psvitaalive::CatalogManager::Status cs=catalogs.status();
+#if PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS
         {
             static uint64_t lastTraceUs=0;
             const uint64_t traceNow=psvitaalive::catalog_trace::nowUs();
@@ -986,6 +1000,7 @@ while(true){
                     " progress="+std::to_string(cs.current)+"/"+std::to_string(cs.total));
             }
         }
+#endif
         if(startupCatalogs&&cs.state==psvitaalive::CatalogManager::State::Loading){screen.setCatalogLoading(true,cs.label,cs.current,cs.total,progressMessage(cs.current,cs.total,catalogStatusText(cs.message),""));}
         else if(startupCatalogs&&cs.state==psvitaalive::CatalogManager::State::Failed){
             psvitaalive::diagnostics::log(std::string("[Startup] catalog failed: ")+cs.label+" error="+cs.error);
@@ -1014,10 +1029,14 @@ while(true){
                 std::string("catalog=")+psvitaalive::ui::catalogName(readyCatalog)+
                 " items="+std::to_string(ready.size())+
                 " startup="+std::to_string(startupCatalogs?1:0));
+#if PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS
             const size_t readyCount=ready.size();
+#endif
             if(startupCatalogs){
                 if(readyCatalog==psvitaalive::ui::CatalogType::Homebrew){
+#if PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS
                     const uint64_t uiBegan=psvitaalive::catalog_trace::nowUs();
+#endif
                     screen.setCatalogItems(std::move(ready));
                     screen.setActiveCatalog(psvitaalive::ui::CatalogType::Homebrew);
                     PSVA_TRACE_DURATION("startup_screen_first_set",uiBegan,

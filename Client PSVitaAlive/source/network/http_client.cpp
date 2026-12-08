@@ -1,3 +1,4 @@
+#include "performance_diagnostics.hpp"
 #include "network/http_client.hpp"
 #include "network/download_recovery_policy.hpp"
 #include "network/http_range_size_policy.hpp"
@@ -1688,9 +1689,10 @@ HttpResult HttpClient::downloadToFile(
         return HttpResult::InvalidArgument;
     }
 
-    const bool archiveImageRequest =
-        url.find("archive.org") != std::string::npos &&
+    const bool isImageCacheTransfer =
         destinationPath.find("/cache/images/v3/") != std::string::npos;
+    const bool archiveImageRequest = isImageCacheTransfer &&
+        url.find("archive.org") != std::string::npos;
     if (archiveImageRequest) {
         const uint32_t now = static_cast<uint32_t>(sceKernelGetProcessTimeWide() / 1000000ULL);
         if (gArchiveImagePauseUntilSec.load(std::memory_order_relaxed) > now) {
@@ -1701,9 +1703,11 @@ HttpResult HttpClient::downloadToFile(
         }
     }
 
-    char begin[900];
-    sceClibSnprintf(begin, sizeof(begin), "BEGIN url=%s destination=%s resume=%llu", url.c_str(), destinationPath.c_str(), (unsigned long long)resumeOffset);
-    httpDiagnostic(begin);
+    if (!isImageCacheTransfer || PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS) {
+        char begin[900];
+        sceClibSnprintf(begin, sizeof(begin), "BEGIN url=%s destination=%s resume=%llu", url.c_str(), destinationPath.c_str(), (unsigned long long)resumeOffset);
+        httpDiagnostic(begin);
+    }
 
     CURL* curl = curl_easy_init();
     if (!curl) {
@@ -1817,8 +1821,6 @@ HttpResult HttpClient::downloadToFile(
     const bool isGitlab = url.find("gitlab.com") != std::string::npos
         || url.find("gitlab.io") != std::string::npos;
     const bool isArchive = url.find("archive.org") != std::string::npos;
-    const bool isImageCacheTransfer =
-        destinationPath.find("/cache/images/v3/") != std::string::npos;
     const bool isIconTransfer =
         isImageCacheTransfer && destinationPath.find("/app_") != std::string::npos;
     const bool isGithub = url.find("github.com") != std::string::npos
@@ -2722,26 +2724,30 @@ HttpResult HttpClient::downloadToFile(
     ctx.fd = -1;
     curl_easy_cleanup(curl);
 
-    char resultMsg[1200];
-    sceClibSnprintf(
-        resultMsg,
-        sizeof(resultMsg),
-        "RESULT curl=%d status=%ld bytes=%llu absolute=%llu total=%llu speed=%llu range=%d restarted=%d redirects=%ld ssl_verify=%ld tls_like=%d effective_url=%s curl_detail=%s",
-        static_cast<int>(result),
-        responseCode,
-        (unsigned long long)ctx.downloaded,
-        (unsigned long long)(ctx.resumeOffset + ctx.downloaded),
-        (unsigned long long)ctx.total,
-        (unsigned long long)ctx.bytesPerSecond,
-        lastRangeAccepted_ ? 1 : 0,
-        ctx.restartedFromZero ? 1 : 0,
-        redirectCount,
-        lastSslVerifyResult,
-        lastTlsLikeFail ? 1 : 0,
-        effectiveUrlCopy[0] ? effectiveUrlCopy : "-",
-        curlError[0] ? curlError : "-");
-    httpDiagnostic(resultMsg);
-    if (isArchive) archiveNodeDiagnostic(std::string("FINAL_TRANSFER ") + resultMsg);
+    const bool imageSuccess = result == CURLE_OK && responseCode >= 200 && responseCode < 300;
+    if (!isImageCacheTransfer || PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS ||
+        (!imageSuccess && !ctx.cancelled && result != CURLE_ABORTED_BY_CALLBACK)) {
+        char resultMsg[1200];
+        sceClibSnprintf(
+            resultMsg,
+            sizeof(resultMsg),
+            "RESULT curl=%d status=%ld bytes=%llu absolute=%llu total=%llu speed=%llu range=%d restarted=%d redirects=%ld ssl_verify=%ld tls_like=%d effective_url=%s curl_detail=%s",
+            static_cast<int>(result),
+            responseCode,
+            (unsigned long long)ctx.downloaded,
+            (unsigned long long)(ctx.resumeOffset + ctx.downloaded),
+            (unsigned long long)ctx.total,
+            (unsigned long long)ctx.bytesPerSecond,
+            lastRangeAccepted_ ? 1 : 0,
+            ctx.restartedFromZero ? 1 : 0,
+            redirectCount,
+            lastSslVerifyResult,
+            lastTlsLikeFail ? 1 : 0,
+            effectiveUrlCopy[0] ? effectiveUrlCopy : "-",
+            curlError[0] ? curlError : "-");
+        httpDiagnostic(resultMsg);
+        if (isArchive) archiveNodeDiagnostic(std::string("FINAL_TRANSFER ") + resultMsg);
+    }
 
     if (ctx.cancelled) {
         if (isArchive) archiveNodeDiagnostic("OUTCOME cancelled_by_user_or_callback");

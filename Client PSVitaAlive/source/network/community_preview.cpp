@@ -1,3 +1,4 @@
+#include "performance_diagnostics.hpp"
 #include "network/community_preview.hpp"
 #include "diagnostic_logger.hpp"
 #include "network/community_stage.hpp"
@@ -254,9 +255,11 @@ void saveReplyHistory(std::string_view account,const reply_notices::History& his
   renamed=sceIoRename(temp.c_str(),path.c_str());
  if(renamed<0)sceIoRemove(temp.c_str());
 }
-// One line per actual HTTP attempt, not per UI action. Labels are fixed;
+// Profiling records every HTTP attempt; support logs only failures. Labels are fixed;
 // never write routes with IDs, request bodies, headers or session tokens.
 void logWorkerRequest(const char* kind,long status,int curl){
+ if(!PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS
+    && (curl==CURLE_ABORTED_BY_CALLBACK||(curl==CURLE_OK&&status>=200&&status<400)))return;
  diagnostics::log("[Community HTTP] "+std::string(kind)+" status="+std::to_string(status)+" curl="+std::to_string(curl));
 }
 struct Buffer{std::string body;std::atomic<bool>* cancel;size_t max;};
@@ -404,8 +407,10 @@ void CommunityPreview::tick(const std::string& id,bool allowed,bool loadPublicSt
   if(loadPublicRanking(rankingVisible_,saved)){
    rankingReady_=true;rankingSummary_=true;
    rankingStartupSatisfied_=rankingCacheFresh(saved,rankingWallTime(),rankFileExists(rankDirty));
+#if PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS
    diagnostics::log(rankingStartupSatisfied_?"[Community Cache] catalog-summary fresh; startup GET skipped":
     "[Community Cache] catalog-summary stale; retained while waiting for GET");
+#endif
   }
  }
  const bool trial=betaJob_==BetaJob::downloadTrial||betaJob_==BetaJob::replyNoticeSeen;
@@ -456,7 +461,7 @@ void CommunityPreview::tick(const std::string& id,bool allowed,bool loadPublicSt
     if(stage_)stageReady_=receivedPage_.valid&&code_==CURLE_OK&&http_==200;
     const bool loaded=receivedPage_.valid&&code_==CURLE_OK&&http_==200;
     finishCommentRead(now,loaded,!passiveCommentJob_&&!stage_&&allowed);
-    diagnostics::log("[Community] GET "+std::string(commentReplies_?"replies":"comments")+" curl="+std::to_string(code_)+" HTTP="+std::to_string(http_)+" parsed="+std::to_string(commentPage_.valid&&code_==0&&http_==200));
+    if(!loaded||PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS)diagnostics::log("[Community] GET "+std::string(commentReplies_?"replies":"comments")+" curl="+std::to_string(code_)+" HTTP="+std::to_string(http_)+" parsed="+std::to_string(commentPage_.valid&&code_==0&&http_==200));
    }else if(stage_){
     stageStats_=received_;
     diagnostics::log("[Community Stage] GET stats curl="+std::to_string(code_)+" HTTP="+std::to_string(http_));
@@ -963,7 +968,7 @@ void CommunityPreview::finishBeta(uint64_t now,bool good){
   }
   betaDownloadReply_.reset();
   betaDownloadId_.clear();
-  diagnostics::log(std::string("[Community Download] ")+(accepted?"count accepted":"waiting")+
+  if(!accepted||PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS)diagnostics::log(std::string("[Community Download] ")+(accepted?"count accepted":"waiting")+
    "; HTTP="+std::to_string(http_));
  }
  if(good){

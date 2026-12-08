@@ -1,3 +1,4 @@
+#include "performance_diagnostics.hpp"
 #include "catalog/catalog_manager.hpp"
 #include "catalog/catalog_memory_policy.hpp"
 #include "storage/saved_zip_metadata.hpp"
@@ -490,10 +491,14 @@ bool CatalogManager::trySoftNetworkRefresh(ui::CatalogType catalog,
         });
 
     if(result==HttpResult::Ok){
+#if PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS
         const uint64_t cmpStart=catalog_trace::nowUs();
+#endif
         const bool same=filesIdentical(path,temp);
+#if PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS
         diagnostics::log(std::string("[CatalogPerf] compare catalog=") + label(catalog) +
             " ms=" + std::to_string((catalog_trace::nowUs()-cmpStart)/1000ULL));
+#endif
         PSVA_TRACE_DURATION("catalog_content_compare",cmpStart,
             std::string("catalog=")+label(catalog)+" identical="+std::to_string(same?1:0));
         if(same){
@@ -529,14 +534,20 @@ bool CatalogManager::trySoftNetworkRefresh(ui::CatalogType catalog,
         // never hold the state mutex (polled by the UI) during destruction.
         std::vector<ui::CatalogItem>().swap(retired);
         std::vector<ui::CatalogItem> fresh;
+#if PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS
         const uint64_t parseStart = catalog_trace::nowUs();
+#endif
         if (CatalogParser::parseFile(temp, fresh) && !fresh.empty()) {
+#if PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS
             const uint64_t saveStart = catalog_trace::nowUs();
+#endif
             const bool saved = promoteCatalogCache(temp, path);
+#if PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS
             diagnostics::log(std::string("[CatalogPerf] apply catalog=") + label(catalog) +
                 " parse_ms=" + std::to_string((saveStart-parseStart)/1000ULL) +
                 " save_ms=" + std::to_string((catalog_trace::nowUs()-saveStart)/1000ULL) +
                 " items=" + std::to_string(fresh.size()));
+#endif
             if (saved) {
                 // Successful GET/range transfer already carries its resource validators.
                 // If missing, store empty metadata and recheck on a later launch;
@@ -639,14 +650,20 @@ bool CatalogManager::loadCatalog(ui::CatalogType catalog, std::vector<ui::Catalo
         status_.current=0;status_.total=0;
         sceKernelUnlockMutex(mutex_,1);
         std::vector<ui::CatalogItem> fresh;
+#if PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS
         const uint64_t parseStart = catalog_trace::nowUs();
+#endif
         if (CatalogParser::parseFile(temp, fresh) && !fresh.empty()) {
+#if PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS
             const uint64_t saveStart = catalog_trace::nowUs();
+#endif
             const bool saved = promoteCatalogCache(temp, path);
+#if PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS
             diagnostics::log(std::string("[CatalogPerf] apply catalog=") + label(catalog) +
                 " parse_ms=" + std::to_string((saveStart-parseStart)/1000ULL) +
                 " save_ms=" + std::to_string((catalog_trace::nowUs()-saveStart)/1000ULL) +
                 " items=" + std::to_string(fresh.size()));
+#endif
             if (saved) {
                 // Successful GET/range transfer already carries its resource validators.
                 // If missing, store empty metadata and recheck on a later launch;
