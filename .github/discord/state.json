@@ -313,7 +313,7 @@
       "version": "v.1.03"
     },
     "AVWA00001": {
-      "version": "0.1.0"
+      "version": "0.2.0"
     },
     "AZAHARPSV": {
       "version": "beta-1"
@@ -3902,6 +3902,9 @@
     },
     "TTWR00001": {
       "version": "0.4"
+    },
+    "TURBOVITA": {
+      "version": "0.4.3"
     },
     "TWEV00001": {
       "version": "0.9.3"
