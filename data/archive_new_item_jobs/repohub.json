@@ -31,7 +31,8 @@
   "attempted": [
     "repohub v0.15.vpk",
     "icon0.png",
-    "shot_01.png"
+    "shot_01.png",
+    "SOURCES.txt"
   ],
   "status": "CREATING",
   "created_at": "2026-12-08T03:46:46+00:00",
