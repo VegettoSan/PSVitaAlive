@@ -1,3 +1,4 @@
+#include "network/sony_psp_range_policy.hpp"
 #include "performance_diagnostics.hpp"
 #include "network/http_client.hpp"
 #include "network/download_recovery_policy.hpp"
@@ -580,7 +581,8 @@ static bool probeArchiveStorageUrl(
     const std::string& url,
     uint64_t requestedBytes,
     const HttpCancelFn& shouldCancel,
-    ArchiveProbeResult& out
+    ArchiveProbeResult& out,
+    bool pinnedSonyHttp = false
 ) {
     out = ArchiveProbeResult{};
     out.url = url;
@@ -610,7 +612,7 @@ static bool probeArchiveStorageUrl(
     curl_easy_setopt(p, CURLOPT_HTTP_VERSION, CURL_HTTP_VERSION_1_1);
     curl_easy_setopt(p, CURLOPT_CONNECTTIMEOUT, ARCHIVE_SELECTOR_CONNECT_TIMEOUT);
     curl_easy_setopt(p, CURLOPT_TIMEOUT, ARCHIVE_SELECTOR_TOTAL_TIMEOUT);
-    curl_easy_setopt(p, CURLOPT_FOLLOWLOCATION, 1L);
+    curl_easy_setopt(p, CURLOPT_FOLLOWLOCATION, pinnedSonyHttp ? 0L : 1L);
 #if LIBCURL_VERSION_NUM >= 0x075500
     curl_easy_setopt(p, CURLOPT_REDIR_PROTOCOLS_STR,
                      url.compare(0, 8, "https://") == 0 ? "https" : "http");
@@ -1665,7 +1667,8 @@ HttpResult HttpClient::downloadToFile(
     HttpCancelFn shouldPause,
     HttpStatusFn onStatus,
     bool preservePartial,
-    bool reportStaging
+    bool reportStaging,
+    bool allowSonyPspHttpRanges
 ) {
     lastStatus_ = 0;
     lastSegmentedZip_ = false;
@@ -1950,10 +1953,12 @@ HttpResult HttpClient::downloadToFile(
 
     // Adaptive range transfers apply to payloads of any format, not file
     // extensions. Small payloads use two connections; larger ones use four.
-    // Non-Archive HTTPS sources must prove byte-range support and provide a
-    // validator, or retain the existing resumable serial downloader.
+    // Generic sources must be HTTPS and have a validator. Only known Sony
+    // retro PKGs may use cleartext ranges, pinned with a strong ETag.
     // Leave cache images and explicit retry-override requests on their proven path.
-    if ((isArchive || (isHttps && !isImageCacheTransfer)) &&
+    const bool sonyPspHttp = allowSonyPspHttpRanges && !isArchive && !keepZipParts &&
+        !isImageCacheTransfer && sony_psp_ranges::eligibleUrl(url);
+    if ((isArchive || sonyPspHttp || (isHttps && !isImageCacheTransfer)) &&
         resumeOffset == 0 && maxAttemptsOverride == 0 &&
         (!ctx.shouldCancel || !ctx.shouldCancel()) &&
         (isArchive || archiveSelectionSizeHint == 0 ||
@@ -1970,11 +1975,15 @@ HttpResult HttpClient::downloadToFile(
         } else {
             if (onStatus) onStatus(savedParallel > 0
                 ? "HTTP_STAGE_VERIFYING_SAVED" : "HTTP_STAGE_VERIFYING_FILE");
-            rangeReady = probeArchiveStorageUrl(activeUrl, 1, ctx.shouldCancel, rangeProbe);
+            rangeReady = probeArchiveStorageUrl(activeUrl, 1, ctx.shouldCancel, rangeProbe, sonyPspHttp);
         }
         // Never use the fast path for generic URLs without stable content
         // identity: concurrent ranges may otherwise represent different files.
-        if (!isArchive) {
+        if (sonyPspHttp) {
+            rangeReady = rangeReady && rangeProbe.curlCode == CURLE_OK &&
+                !rangeProbe.redirectCount &&
+                sony_psp_ranges::acceptsProbe(url, rangeProbe.effectiveUrl, rangeProbe.etag);
+        } else if (!isArchive) {
             const bool haveValidator =
                 (!rangeProbe.etag.empty() && rangeProbe.etag.compare(0, 2, "W/") != 0) ||
                 !rangeProbe.lastModified.empty();
@@ -2035,7 +2044,7 @@ HttpResult HttpClient::downloadToFile(
                     httpDiagnostic("archive direct HTTP accepted by 206 size probe (no SHA-1)");
                 }
             }
-            if (parallelUrl.compare(0, 8, "https://") != 0 &&
+            if (!sonyPspHttp && parallelUrl.compare(0, 8, "https://") != 0 &&
                 !(isArchive && parallelUrl.compare(0, 7, "http://") == 0 &&
                   archiveEffectiveUrlUsable(parallelUrl))) {
                 rangeReady = false;
@@ -2064,16 +2073,25 @@ HttpResult HttpClient::downloadToFile(
                 parallelUrl, destinationPath, rangeProbe.total,
                 ctx.onProgress, ctx.shouldCancel,
                 isArchive ? std::string() : rangeProbe.etag,
-                isArchive ? std::string() : rangeProbe.lastModified,
+                isArchive || sonyPspHttp ? std::string() : rangeProbe.lastModified,
                 keepZipParts, shouldPause, url,
-                rangeProbe.etag, rangeProbe.lastModified) : ParallelArchiveOutcome::RetrySerial;
+                rangeProbe.etag, rangeProbe.lastModified,
+                0, sonyPspHttp) : ParallelArchiveOutcome::RetrySerial;
             resetHttpStaging(ctx.onProgress);
+            // A fresh exact probe identified Sony's current object, but the
+            // saved segment identity/layout did not match. Never join the
+            // old parts to the new object: restart as one clean transfer.
+            const bool restartSonySerial = sonyPspHttp && rangeReady &&
+                parallel == ParallelArchiveOutcome::CheckpointRejected &&
+                (!ctx.shouldCancel || !ctx.shouldCancel()) &&
+                (!shouldPause || !shouldPause());
+            if (restartSonySerial) discardParallelSavedRanges(destinationPath);
             if (parallel == ParallelArchiveOutcome::Complete ||
                 parallel == ParallelArchiveOutcome::Segmented ||
                 parallel == ParallelArchiveOutcome::Cancelled ||
                 parallel == ParallelArchiveOutcome::Paused ||
                 parallel == ParallelArchiveOutcome::NetworkInterrupted ||
-                parallel == ParallelArchiveOutcome::CheckpointRejected ||
+                (parallel == ParallelArchiveOutcome::CheckpointRejected && !restartSonySerial) ||
                 parallel == ParallelArchiveOutcome::IoError) {
                 if (isArchive && rangeReady &&
                     (parallel == ParallelArchiveOutcome::Paused ||

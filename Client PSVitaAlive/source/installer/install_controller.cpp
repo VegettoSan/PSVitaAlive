@@ -1,3 +1,5 @@
+#include "installer/queue_psp_format.hpp"
+#include "network/sony_psp_range_policy.hpp"
 #include "installer/install_controller.hpp"
 #if defined(PSVA_ACCOUNT_BETA_ENABLED) || defined(PSVA_COMMUNITY_RELEASE_CANDIDATE)
 #include <openssl/rand.h>
@@ -1218,7 +1220,9 @@ bool InstallController::requestInstall(
         isDataOrGameFilesLinkType(linkType),
         isZipExtraction, !zipDestination.empty());
     const std::string jobId = downloads_.enqueue(
-        url, fileName, expectedBytes, keepSegmented, budgetMode);
+        url, fileName, expectedBytes, keepSegmented, budgetMode,
+        pspPs1Adrenaline && sony_psp_ranges::retroContentId(contentId)
+            && sony_psp_ranges::eligibleUrl(url));
     diagnostics::log(std::string("[Installer] segmented container opt-in=") +
                      (keepSegmented ? "yes" : "no") + " file=" + fileName);
     if (jobId.empty()) {
@@ -1493,7 +1497,9 @@ InstallController::QueuePlan InstallController::prepareQueuedJob(queue::Job& job
     std::vector<Space> spaces;
     spaces.reserve(draft.steps.size());
     unsigned systemSteps=0;
+    const auto catalog=static_cast<ui::CatalogType>(draft.catalogType);
     for(auto& step:draft.steps) {
+        step.pspOutput=PspOutput::None;
         if(step.state!=State::Waiting) return QueuePlan::Invalid;
         if(!step.savedZipPath.empty()) {
             if(!step.url.empty() || draft.steps.size()!=1) return QueuePlan::Invalid;
@@ -1529,6 +1535,8 @@ InstallController::QueuePlan InstallController::prepareQueuedJob(queue::Job& job
             if(++systemSteps>1 || !step.destination.empty() || route.plugin ||
                isDataOrGameFilesLinkType(step.linkType)) return QueuePlan::UnsupportedRoute;
             step.component=Component::SystemPackage;
+            if (!route.vitaPkgByMetadata)
+                step.pspOutput=pspStepOutput(catalog,draft.routing,step.component,ext,step.linkType,false);
             step.space=systemHandoffSpace(step.expectedBytes);
             if(!validSpace(step.space))return QueuePlan::Invalid;
             draft.exclusiveTail=true; spaces.push_back(step.space);
@@ -1577,6 +1585,7 @@ InstallController::QueuePlan InstallController::prepareQueuedJob(queue::Job& job
             }
             targetPeak=saturatingSpaceAdd(payload,payload/10);
         }
+        step.pspOutput=pspStepOutput(catalog,draft.routing,step.component,ext,step.linkType,route.pspPs1Adrenaline);
         // Catalog size is only an estimate of retained bytes; actual HTTP
         // and extractor checks remain authoritative for compressed payloads.
         step.space=payload?(route.pspPs1Adrenaline?pspPackageSpace(payload,target):

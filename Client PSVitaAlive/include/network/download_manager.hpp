@@ -49,6 +49,7 @@ struct DownloadJob {
 
     DownloadState state = DownloadState::Queued;
     bool resumable = true;
+    bool allowSonyPspHttpRanges = false; // Only the retro Adrenaline PKG route opts in.
     bool preferSegmentedZip = false; // Opt-in: Game/Data ZIP or VPK direct extraction.
     bool segmentedZip = false; // Verified ZIP/VPK range parts ready for virtual reading.
     bool sourceUnavailable = false; // Failed before bytes or HTTP terminal response.
@@ -106,7 +107,7 @@ public:
     void setProgressCallback(DownloadProgressFn fn);
     void setStagingCallback(std::function<void(uint64_t,bool)> fn) { onStaging_=std::move(fn); }
 
-    std::string enqueue(const std::string& url, const std::string& finalFileName, uint64_t expectedSizeHint = 0, bool preferSegmentedZip = false, InstallSpaceMode spaceMode = InstallSpaceMode::DirectPackage);
+    std::string enqueue(const std::string& url, const std::string& finalFileName, uint64_t expectedSizeHint = 0, bool preferSegmentedZip = false, InstallSpaceMode spaceMode = InstallSpaceMode::DirectPackage, bool allowSonyPspHttpRanges = false);
     bool processQueue();
     void cancel(const std::string& jobId);
     bool pause(const std::string& jobId);

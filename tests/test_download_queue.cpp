@@ -1,4 +1,5 @@
 #include "installer/download_queue.hpp"
+#include "installer/queue_psp_format.hpp"
 #include "ui/queue_progress_policy.hpp"
 #include "ui/install_failure_presentation.hpp"
 #include <cassert>
@@ -24,6 +25,43 @@ static Snapshot snap(const Session& s,uint64_t free, Space remaining={}) {
     return x;
 }
 int main() {
+    {
+        using ui::CatalogType;
+        AppSettingsData settings;
+        settings.pspMediaFormat=PspMediaFormat::Iso;
+        const auto isoRouting=Routing::capture(settings);
+        settings.pspMediaFormat=PspMediaFormat::Folder;
+        const auto folderRouting=Routing::capture(settings);
+        const auto media=Component::PspMedia;
+        assert(pspStepOutput(CatalogType::PspGames,isoRouting,media,"pkg","PSP",true)==PspOutput::Iso);
+        assert(pspStepOutput(CatalogType::PspGames,folderRouting,media,"pkg","PSP",true)==PspOutput::Eboot);
+        assert(pspStepOutput(CatalogType::Ps1Games,isoRouting,media,"pkg","PS1",true)==PspOutput::Eboot);
+        assert(pspStepOutput(CatalogType::PspGames,isoRouting,media,"pkg"," dLc ",true)==PspOutput::None);
+        assert(pspStepOutput(CatalogType::PspGames,isoRouting,media,"pbp","Download",false)==PspOutput::Eboot);
+        assert(pspStepOutput(CatalogType::PspGames,folderRouting,media,"iso","Download",false)==PspOutput::Iso);
+        assert(pspStepOutput(CatalogType::PspGames,folderRouting,media,"cso","Download",false)==PspOutput::Cso);
+        assert(pspStepOutput(CatalogType::PspGames,folderRouting,Component::Other,"zip","Download",false)==PspOutput::None);
+        assert(pspStepOutput(CatalogType::Homebrew,isoRouting,media,"pkg","PSP",true)==PspOutput::None);
+        settings.pspTarget=PspTarget::LiveArea;
+        const auto liveRouting=Routing::capture(settings);
+        for (auto console : {CatalogType::PspGames,CatalogType::Ps1Games})
+            assert(pspStepOutput(console,liveRouting,Component::SystemPackage,"pkg","Download",false)==PspOutput::LiveArea);
+        assert(pspStepOutput(CatalogType::VitaGames,liveRouting,Component::SystemPackage,"pkg","Download",false)==PspOutput::None);
+        assert(pspStepOutput(CatalogType::Ps1Games,isoRouting,Component::SystemPackage,"pkg","Download",false)==PspOutput::None);
+        Job queued=job("4x4 Jam",GiB,2);
+        queued.routing=isoRouting;
+        queued.steps[0].pspOutput=PspOutput::Iso;
+        Session session;
+        assert(session.admit(queued,snap(session,5*GiB))==Admission::Accepted);
+        auto token=session.claim(snap(session,5*GiB),true).token;
+        assert(token.job && pspJobOutput(*session.find(token.job))==PspOutput::Iso);
+        assert(std::string_view(pspOutputSuffix(pspJobOutput(*session.find(token.job))))=="— ISO");
+        // Advancing to a non-image component must not present it as ISO.
+        queued.nextStep=1;
+        assert(pspJobOutput(queued)==PspOutput::None);
+        queued.state=State::Completed;
+        assert(pspJobOutput(queued)==PspOutput::Iso);
+    }
     {
         Job grouped;
         grouped.installAll=true;

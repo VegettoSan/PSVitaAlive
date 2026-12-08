@@ -228,6 +228,11 @@ jobs:
             -o /tmp/psvitaalive-install-archive-policy-test
           /tmp/psvitaalive-install-archive-policy-test
 
+      - name: Test PSP and PS1 cleartext CDN range admission
+        run: |
+          c++ -std=c++17 -Wall -Wextra -Werror -I"Client PSVitaAlive/include" tests/test_sony_psp_range_policy.cpp -o /tmp/psva-sony-psp-range-test
+          /tmp/psva-sony-psp-range-test
+
       - name: Test HTTP 206 resume size and Content-Range guard
         run: |
           c++ -std=c++17 -Wall -Wextra -Werror -I"Client PSVitaAlive/include" \

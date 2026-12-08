@@ -177,6 +177,7 @@ struct ResultDetails {
     uint32_t communityTransferGeneration=0; // Live only; never serialized.
 };
 enum class Component { App, GameFiles, DataFiles, Plugin, SavedZip, SystemPackage, PspMedia, Other };
+enum class PspOutput : uint8_t { None, Iso, Eboot, LiveArea, Cso };
 struct Step {
     Component component=Component::Other;
     std::string url, fileName, linkType, destination, contentId, zrif;
@@ -190,6 +191,7 @@ struct Step {
     State state=State::Waiting;
     std::string result;
     ResultDetails details;
+    PspOutput pspOutput=PspOutput::None; // display-only; recomputed when a plan is admitted
 };
 enum class UpdateKind : uint8_t { None, Vpk, Data, All };
 struct Job {

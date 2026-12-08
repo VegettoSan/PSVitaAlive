@@ -181,7 +181,7 @@ bool DownloadManager::loadMetadata(DownloadJob& job) const {
     return !job.url.empty();
 }
 
-std::string DownloadManager::enqueue(const std::string& url, const std::string& finalFileName, uint64_t expectedSizeHint, bool preferSegmentedZip, InstallSpaceMode spaceMode) {
+std::string DownloadManager::enqueue(const std::string& url, const std::string& finalFileName, uint64_t expectedSizeHint, bool preferSegmentedZip, InstallSpaceMode spaceMode, bool allowSonyPspHttpRanges) {
     DownloadJob job;
     job.id = makeJobId();
     job.url = url;
@@ -190,6 +190,7 @@ std::string DownloadManager::enqueue(const std::string& url, const std::string& 
     // authoritative remote total once Content-Length/Content-Range is observed.
     job.expectedSize = expectedSizeHint;
     job.preferSegmentedZip = preferSegmentedZip;
+    job.allowSonyPspHttpRanges = allowSonyPspHttpRanges;
     job.spaceMode = spaceMode;
     job.state = DownloadState::Queued;
     if (!ensureJobDirs(job)) return {};
@@ -639,7 +640,8 @@ bool DownloadManager::runJob(DownloadJob& job) {
             },
             statusFn,
             true,
-            static_cast<bool>(onStaging_)
+            static_cast<bool>(onStaging_),
+            job.allowSonyPspHttpRanges
         );
         if(onStaging_)onStaging_(0,true); // before promotion, deletion or retry
         if (hr == HttpResult::Ok) {

@@ -34,7 +34,8 @@ ParallelArchiveOutcome downloadArchiveRanges(
     const std::string& resourceIdentity = {},
     const std::string& probeEtag = {},
     const std::string& probeModified = {},
-    unsigned retryIndex = 0
+    unsigned retryIndex = 0,
+    bool allowSonyPspHttpRanges = false
 );
 
 // Delete only the staging range files and their own checkpoint. Never delete a completed install payload.

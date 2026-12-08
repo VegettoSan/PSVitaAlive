@@ -10,6 +10,7 @@
 #include "ui/community_sticker_grid.hpp"
 #include "ui/community_catalog_identity.hpp"
 #include "ui/queue_progress_policy.hpp"
+#include "installer/queue_psp_format.hpp"
 #include "ui/panel_reveal.hpp"
 #include "ui/queue_image_policy.hpp"
 #include <ctime>
@@ -16057,6 +16058,41 @@ void FullCatalogScreen::drawQueueScreen(bool updateView) {
     using namespace ::psvitaalive::queue;
     using I=::psvitaalive::InstallStatus::State;
     startSkinFrame(); vita2d_set_clear_color(BG); vita2d_clear_screen();
+    // Raw catalog text must never pass through the controller-token renderer.
+    const auto fitText=[&](float size,int w,const char* s) {
+        while(size>.56f && ::psvitaalive::ui::uiTextWidth(&font_,size,s)>w)size-=.04f;
+        return size;
+    };
+    const auto label=[&](int x,int y,int w,unsigned color,float size,const std::string& s) {
+        if(s.empty() || w<=0)return;
+        size=fitText(size,w,s.c_str());
+        const bool clipped=vita2d_get_clipping_enabled()!=0;
+        int l=0,t=0,r=SCREEN_W,b=SCREEN_H;
+        if(clipped)vita2d_get_clip_rectangle(&l,&t,&r,&b);
+        const int left=std::max(l,x),right=std::min(r,x+w),top=std::max(t,y-42),bottom=std::min(b,y+7);
+        if(left>=right || top>=bottom)return;
+        vita2d_enable_clipping();vita2d_set_clip_rectangle(left,top,right,bottom);
+        ::psvitaalive::ui::uiDrawText(&font_,x,y,color,size,s.c_str());
+        if(clipped)vita2d_set_clip_rectangle(l,t,r,b);else vita2d_disable_clipping();
+    };
+    const auto jobTitle=[&](int x,int y,int w,float size,const Job& job,bool centered=false) {
+        const char* suffix=pspOutputSuffix(pspJobOutput(job));
+        if (!*suffix && !centered) {
+            label(x,y,w,WHITE,size,job.name);
+            return;
+        }
+        constexpr int gap=8;
+        const float suffixSize=size*.90f;
+        const int suffixW=*suffix ? ::psvitaalive::ui::uiTextWidth(&font_,suffixSize,suffix)+2 : 0;
+        const int titleLimit=w-(suffixW ? gap+suffixW : 0);
+        if (titleLimit<=0) return;
+        const float titleSize=fitText(size,titleLimit,job.name.c_str());
+        const int titleW=std::min(titleLimit,::psvitaalive::ui::uiTextWidth(&font_,titleSize,job.name.c_str())+2);
+        const int total=titleW+(suffixW ? gap+suffixW : 0);
+        if (centered) x+=(w-total)/2;
+        label(x,y,titleLimit,WHITE,titleSize,job.name);
+        if (suffixW) label(x+titleW+gap,y,suffixW,ACCENT,suffixSize,suffix);
+    };
     if(!updateView && queueProtected_ && gProtectionActive) {
         vita2d_draw_rectangle(0,0,SCREEN_W,SCREEN_H,RGBA8(0,0,0,255));
         gProtectionMascotManager.render();
@@ -16072,7 +16108,8 @@ void FullCatalogScreen::drawQueueScreen(bool updateView) {
             skin::hint(&font_,gProtectionX,gProtectionY+y,kQueueProtectionBlockW,color,scale,text.c_str(),true);
         };
         line(24,ACCENT,.92f,"PSVitaAlive");
-        line(55,WHITE,1.04f,active?active->name: ::psvitaalive::L("QUEUE_TITLE"));
+        if (active) jobTitle(gProtectionX,gProtectionY+55,kQueueProtectionBlockW,1.04f,*active,true);
+        else line(55,WHITE,1.04f,::psvitaalive::L("QUEUE_TITLE"));
         const char* phase=queueWaitingSpace_?::psvitaalive::L("QUEUE_WAIT_SPACE"):
             queueWaitingNetwork_?::psvitaalive::L("QUEUE_WAIT_NETWORK"):
             queueGlobalPaused_ && !token.job?::psvitaalive::L("QUEUE_GLOBAL_PAUSED"):
@@ -16119,19 +16156,6 @@ void FullCatalogScreen::drawQueueScreen(bool updateView) {
         line(236,DIM,.68f,::psvitaalive::L("PROTECTION_PRESS_ANY_BUTTON"));
         finishFrame(); return;
     }
-    // Raw catalog text must never pass through the controller-token renderer.
-    const auto label=[&](int x,int y,int w,unsigned color,float size,const std::string& s) {
-        if(s.empty() || w<=0)return;
-        while(size>.56f && ::psvitaalive::ui::uiTextWidth(&font_,size,s.c_str())>w)size-=.04f;
-        const bool clipped=vita2d_get_clipping_enabled()!=0;
-        int l=0,t=0,r=SCREEN_W,b=SCREEN_H;
-        if(clipped)vita2d_get_clip_rectangle(&l,&t,&r,&b);
-        const int left=std::max(l,x),right=std::min(r,x+w),top=std::max(t,y-42),bottom=std::min(b,y+7);
-        if(left>=right || top>=bottom)return;
-        vita2d_enable_clipping();vita2d_set_clip_rectangle(left,top,right,bottom);
-        ::psvitaalive::ui::uiDrawText(&font_,x,y,color,size,s.c_str());
-        if(clipped)vita2d_set_clip_rectangle(l,t,r,b);else vita2d_disable_clipping();
-    };
     const auto btn=[&](int x,int y,int w,const char* key,bool focus=false,const skin::Sprite* glyph=nullptr,bool enabled=true) {
         skin::surface(!enabled?skin::ui_atlas::ui_button_disabled:focus?skin::ui_atlas::ui_button_primary:skin::ui_atlas::ui_button_secondary,x,y,w,44,focus&&enabled?ACCENT:SURFACE2);
         const char* text=::psvitaalive::L(key);
@@ -16381,7 +16405,7 @@ void FullCatalogScreen::drawQueueScreen(bool updateView) {
         skin::surface(skin::ui_atlas::ui_card,20,79,920,198,SURFACE);
         if(active)skin::focus(20,79,920,198,withAlpha(ACCENT,125));
         drawImage(selected->iconUrl,"app",36,91,92,92);
-        label(144,118,620,WHITE,1.30f,selected->name);
+        jobTitle(144,118,620,1.30f,*selected);
         const auto successful=std::count_if(selected->steps.begin(),selected->steps.end(),[](const auto& step){return step.state==State::Completed;});
         const auto count=active?std::min(selected->nextStep+1,selected->steps.size()):static_cast<size_t>(successful);
         label(780,118,144,DIM,1.02f,std::to_string(count)+" / "+std::to_string(selected->steps.size()));
@@ -16488,7 +16512,7 @@ void FullCatalogScreen::drawQueueScreen(bool updateView) {
             const bool focus=j.id==queueSelectedId_;
             rowCard(y,focus);
             drawImage(j.iconUrl,"app",36,y+12,84,84);
-            label(134,y+32,520,WHITE,1.22f,j.name);
+            jobTitle(134,y+32,520,1.22f,j);
             const bool running=queueSession_->activeToken().job==j.id;
             const std::string type=std::string(j.updateKind!=::psvitaalive::queue::UpdateKind::None?updateKindLabel(j.updateKind):j.installAll?"Install All":component(j.steps.front().component))+(j.provisionalSpace?"  (?)":"");
             const auto successful=std::count_if(j.steps.begin(),j.steps.end(),[](const auto& step){return step.state==State::Completed;});

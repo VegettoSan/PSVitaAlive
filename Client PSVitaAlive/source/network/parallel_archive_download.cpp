@@ -1,3 +1,4 @@
+#include "network/sony_psp_range_policy.hpp"
 #include "network/parallel_archive_download.hpp"
 #include "network/parallel_resume_policy.hpp"
 #include "network/transfer_speed_policy.hpp"
@@ -387,8 +388,8 @@ static bool joinParts(
 
 
 // Accept range responses only over HTTPS and from the expected Archive family.
-// Non-Archive downloads remain HTTPS only. Archive's direct HTTP path is
-// restricted to its storage hosts, validated Range offsets and exact lengths.
+// The separately pinned Sony HTTP route does not use this redirect policy.
+// Archive direct HTTP remains limited to its own validated storage hosts.
 static bool isDirectHttp(const std::string& url) {
     return url.compare(0, 7, "http://") == 0;
 }
@@ -452,15 +453,18 @@ ParallelArchiveOutcome downloadArchiveRanges(
     const std::string& resourceIdentity,
     const std::string& probeEtag,
     const std::string& probeModified,
-    unsigned retryIndex
+    unsigned retryIndex,
+    bool allowSonyPspHttpRanges
 ) {
     resetHttpStaging(onProgress);
     if (authoritativeSize < kMinimumBytes || url.empty()) return ParallelArchiveOutcome::Skipped;
-    const bool archiveOnly = url.find("archive.org/") != std::string::npos;
-    const size_t partCount = authoritativeSize < kFourWayBytes ? 2 : kParts;
-    // Only Archive.org's storage nodes are eligible for direct HTTP.
-    // The caller first validates them with an exact HTTP 206 Range probe.
-    if ((!archiveOnly && isDirectHttp(url)) ||
+    const bool sonyPspHttp = allowSonyPspHttpRanges && !keepZipParts &&
+        sony_psp_ranges::acceptsProbe(resourceIdentity, url, probeEtag) && expectedEtag == probeEtag;
+    const bool archiveOnly = !sonyPspHttp && url.find("archive.org/") != std::string::npos;
+    const size_t partCount = sonyPspHttp || authoritativeSize < kFourWayBytes ? 2 : kParts;
+    // On the retro CDN we use two connections to bound .pkg staging space,
+    // then join the verified ranges for the unchanged installer.
+    if ((!archiveOnly && !sonyPspHttp && isDirectHttp(url)) ||
         (url.compare(0, 8, "https://") != 0 && !isDirectHttp(url)))
         return ParallelArchiveOutcome::Skipped;
 
@@ -554,6 +558,12 @@ ParallelArchiveOutcome downloadArchiveRanges(
         p.headers = curl_slist_append(p.headers, "Accept: */*");
         p.headers = curl_slist_append(p.headers, "Accept-Encoding: identity");
         if (archiveOnly) p.headers = curl_slist_append(p.headers, "Referer: https://archive.org/");
+        if (sonyPspHttp) {
+            const std::string ifRange = "If-Range: " + expectedEtag;
+            auto* extraHeader = curl_slist_append(p.headers, ifRange.c_str());
+            if (!extraHeader) { setupOk = false; break; }
+            p.headers = extraHeader;
+        }
         if (!p.headers) { setupOk = false; break; }
         curl_easy_setopt(p.easy, CURLOPT_URL, url.c_str());
         curl_easy_setopt(p.easy, CURLOPT_HTTPGET, 1L);
@@ -568,7 +578,7 @@ ParallelArchiveOutcome downloadArchiveRanges(
         curl_easy_setopt(p.easy, CURLOPT_CONNECTTIMEOUT, 20L);
         curl_easy_setopt(p.easy, CURLOPT_LOW_SPEED_LIMIT, 1L);
         curl_easy_setopt(p.easy, CURLOPT_LOW_SPEED_TIME, 60L);
-        curl_easy_setopt(p.easy, CURLOPT_FOLLOWLOCATION, 1L);
+        curl_easy_setopt(p.easy, CURLOPT_FOLLOWLOCATION, sonyPspHttp ? 0L : 1L);
         curl_easy_setopt(p.easy, CURLOPT_MAXREDIRS, 5L);
         curl_easy_setopt(p.easy, CURLOPT_NOSIGNAL, 1L);
         curl_easy_setopt(p.easy, CURLOPT_BUFFERSIZE, 64L * 1024L);
@@ -623,7 +633,8 @@ ParallelArchiveOutcome downloadArchiveRanges(
                     p.code = msg->data.result;
                     const char* reached = nullptr;
                     curl_easy_getinfo(p.easy, CURLINFO_EFFECTIVE_URL, &reached);
-                    if (!usableArchiveFinalUrl(reached, isDirectHttp(url), archiveOnly))
+                    if (sonyPspHttp ? (!reached || url != reached) :
+                        !usableArchiveFinalUrl(reached, isDirectHttp(url), archiveOnly))
                         p.rangeError = true;
                     // Lightweight one-shot per-range telemetry. This runs AFTER
                     // curl_multi finishes; there is no logging inside onWrite()
@@ -687,7 +698,7 @@ ParallelArchiveOutcome downloadArchiveRanges(
         if (networkOk) {
             for (size_t i = 1; i < partCount; ++i) {
                 if (parts[i].etag != parts[0].etag ||
-                    parts[i].lastModified != parts[0].lastModified) {
+                    (!sonyPspHttp && parts[i].lastModified != parts[0].lastModified)) {
                     networkOk = false;
                     break;
                 }
@@ -793,7 +804,8 @@ ParallelArchiveOutcome downloadArchiveRanges(
             return downloadArchiveRanges(url, destination, authoritativeSize,
                 onProgress, shouldCancel, expectedEtag, expectedModified,
                 keepZipParts, shouldPause, resourceIdentity,
-                captureEtag, captureModified, retryIndex + 1);
+                captureEtag, captureModified,
+                retryIndex + 1, sonyPspHttp);
         }
         if (saved) {
             diagnostics::log("[HTTP] parallel network retries exhausted; valid checkpoint preserved for reconnection");
