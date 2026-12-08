@@ -48,18 +48,6 @@
       "title_id": "EMUS00001",
       "sha256": "1355f3c7029226ff38e9650386b2950a26c68e14b29d0e84add2cc93d151cec8",
       "md5": "c76e2e59fa2fa4287dd20683225c4df6"
-    },
-    "sacred-odyssey": {
-      "version": "1.0.3",
-      "source_url": "https://github.com/MetalSyntax/Sacred-Odyssey-vita/releases/download/v1.0.3/sacredodyssey.vpk",
-      "archive_identifier": "sacred-odyssey-rise-of-ayden-ps-vita-port",
-      "filename": "sacred-odyssey v1.0.3.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-08T04:35:47+00:00",
-      "size_bytes": 2235897,
-      "title_id": "PSVSOTROA",
-      "sha256": "3c3b5430be76d07ee9525749349a500c4e067709dba005b969a608cba2e0ccc4",
-      "md5": "bf9d663ec89ffd0e5b7a4a939a9b9881"
     }
   },
   "superseded": {
