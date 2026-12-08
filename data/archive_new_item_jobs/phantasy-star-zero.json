@@ -41,7 +41,8 @@
     "https://raw.githubusercontent.com/kion-dgl/psz-decomp/c55803a37d7d4912150031c5841282ffe213097d/docs/screenshots/city_hd.png": "shot_03.png"
   },
   "attempted": [
-    "phantasy-star-zero v0.8.0.vpk"
+    "phantasy-star-zero v0.8.0.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-08T17:35:47+00:00",
