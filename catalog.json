@@ -6253,6 +6253,38 @@
     ]
   },
   {
+    "id": "turbo-green-vita",
+    "tid": "TURBOVITA",
+    "n": "Turbo GreenVita",
+    "d": "Low-latency Xbox Cloud Gaming client for PS Vita.",
+    "ld": "A fork of GreenVita by Day-OS, with hardware video decoding and settings for streaming bitrate, frame rate, and diagnostics. This version supports Xbox Cloud Gaming, not streaming from your own Xbox console.",
+    "aids": [
+      "poissmi",
+      "dayos"
+    ],
+    "cid": "networking",
+    "sids": [
+      "game-streaming"
+    ],
+    "req": "- Requires a homebrew-enabled PS Vita with Unsafe Homebrew enabled in HENkaku Settings for hardware video decoding.\n- Sign in using the device code and an Xbox account with access to Xbox Cloud Gaming.",
+    "st": "Verified",
+    "v": "0.4.3",
+    "vd": "2026-11-27",
+    "sz": 14248763,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/turbo-green-vita/icon0.png",
+    "su": "https://github.com/PoissMi/turbo-green-vita",
+    "rp": "https://github.com/PoissMi/turbo-green-vita/releases/tag/v0.4.3",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/PoissMi/turbo-green-vita/releases/download/v0.4.3/turbo-green-vita.vpk",
+        "sz": 14248763,
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "opennow-vita",
     "tid": "OPENNOWV0",
     "n": "OpenNow Vita",
@@ -7750,9 +7782,9 @@
   {
     "id": "aniwatch-vita",
     "tid": "AVWA00001",
-    "n": "aniwatch",
-    "d": "anime/tv/movie player",
-    "ld": "A video player for the PS Vita, made for watching anime and movies. It has **intro/outro skip**, **auto next episode** (also across seasons),",
+    "n": "Aniwatch",
+    "d": "Video player for watching anime, TV and movies on PS Vita.",
+    "ld": "Play your local video library with subtitles, resume, intro and outro skipping, and automatic next episode. This version adds improved H.264 playback, expanded subtitle support and online viewing through supported services.",
     "aids": [
       "sadports102"
     ],
@@ -7760,29 +7792,27 @@
     "sids": [
       "video-player"
     ],
-    "req": "- Put your videos in ux0:data/aniwatch/anime/ and ux0:data/aniwatch/movies/\n- Online metadata needs Wi-Fi and depends on the metadata server being up\n- Copy your videos to ux0:data/aniwatch/ (see below).",
-    "st": "Archive",
-    "v": "0.1.0",
-    "vd": "2026-11-21",
-    "sz": 3503231,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/media.png",
+    "req": "- Back up ux0:data/aniwatch/ and any Aniwatch savedata before updating. Allow the first-launch migration to finish before importing or moving files.\n- H.264 8-bit MP4 with AAC is recommended. Online features require Wi-Fi and depend on external services. Use media and services you have permission to access.",
+    "st": "Verified",
+    "v": "0.2.0",
+    "vd": "2026-12-07",
+    "sz": 21592148,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/aniwatch-vita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/media.png"
+      "https://raw.githubusercontent.com/sadports102/aniwatch-vita/caf17f7558bb54d14e358393744941f1a557a4c4/photos/2026-12-08-092639.png",
+      "https://raw.githubusercontent.com/sadports102/aniwatch-vita/caf17f7558bb54d14e358393744941f1a557a4c4/photos/2026-12-08-092542.png",
+      "https://raw.githubusercontent.com/sadports102/aniwatch-vita/caf17f7558bb54d14e358393744941f1a557a4c4/photos/2026-12-08-092710.png"
     ],
     "sn": "Orbit",
     "si": "gh:1466243025",
     "su": "https://github.com/sadports102/aniwatch-vita",
-    "rp": "https://github.com/sadports102/aniwatch-vita/releases/tag/V0.1.0",
+    "rp": "https://github.com/sadports102/aniwatch-vita/releases/tag/V0.2.0",
     "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/sadports102/aniwatch-vita"
-      },
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/sadports102/aniwatch-vita/releases/download/V0.1.0/aniwatch.vpk",
+        "u": "https://github.com/sadports102/aniwatch-vita/releases/download/V0.2.0/Aniwatch-0.2.0.vpk",
+        "sz": 21592148,
         "rec": true
       }
     ]

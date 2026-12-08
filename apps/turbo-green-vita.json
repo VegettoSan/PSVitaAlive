@@ -1,0 +1,33 @@
+{
+  "id": "turbo-green-vita",
+  "tid": "TURBOVITA",
+  "n": "Turbo GreenVita",
+  "d": "Low-latency Xbox Cloud Gaming client for PS Vita.",
+  "ld": "A fork of GreenVita by Day-OS, with hardware video decoding and settings for streaming bitrate, frame rate, and diagnostics. This version supports Xbox Cloud Gaming, not streaming from your own Xbox console.",
+  "aids": [
+    "poissmi",
+    "dayos"
+  ],
+  "cid": "networking",
+  "sids": [
+    "game-streaming"
+  ],
+  "req": "- Requires a homebrew-enabled PS Vita with Unsafe Homebrew enabled in HENkaku Settings for hardware video decoding.\n- Sign in using the device code and an Xbox account with access to Xbox Cloud Gaming.",
+  "st": "Verified",
+  "v": "0.4.3",
+  "vd": "2026-11-27",
+  "sz": 14248763,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/turbo-green-vita/icon0.png",
+  "su": "https://github.com/PoissMi/turbo-green-vita",
+  "rp": "https://github.com/PoissMi/turbo-green-vita/releases/tag/v0.4.3",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/PoissMi/turbo-green-vita/releases/download/v0.4.3/turbo-green-vita.vpk",
+      "sz": 14248763,
+      "rec": true
+    }
+  ],
+  "ss": []
+}
