@@ -1368,6 +1368,9 @@
     "FRYM12345": {
       "version": "v.2.1"
     },
+    "FSA000001": {
+      "version": "1.05"
+    },
     "FTP200001": {
       "version": "v.0.1"
     },
@@ -2498,6 +2501,9 @@
     },
     "OHCL00001": {
       "version": "v2021.11.08"
+    },
+    "OMBK00001": {
+      "version": "1.96"
     },
     "OMEGAVITA": {
       "version": "v.1.0"
@@ -3990,6 +3996,9 @@
     "UAE4ALLHD": {
       "version": "1.15"
     },
+    "UCOR00001": {
+      "version": "1.0"
+    },
     "UDRW00001": {
       "version": "1.0"
     },
@@ -4053,6 +4062,9 @@
     "VCAM00001": {
       "version": "0.1"
     },
+    "VCAR00001": {
+      "version": "0.6.0"
+    },
     "VCEL00001": {
       "version": "0.3.0"
     },
@@ -4067,6 +4079,9 @@
     },
     "VCTR00001": {
       "version": "1.0.0"
+    },
+    "VDAY00001": {
+      "version": "0.10.34"
     },
     "VDRP00001": {
       "version": "v.1.0.0"
