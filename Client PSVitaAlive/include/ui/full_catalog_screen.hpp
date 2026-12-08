@@ -220,6 +220,11 @@ private:
     UiState state_;
     std::vector<CatalogItem> allItems_;
     std::vector<CatalogItem> items_; // existing filtered view (RAM optimization deferred)
+    // One obsolete snapshot at most; drain its strings over subsequent frames.
+    std::vector<CatalogItem> retiredCatalogItems_;
+    std::vector<CatalogItem> retiredFilteredItems_;
+    uint64_t catalogHandoffAtUs_ = 0;
+    uint64_t catalogSlowFrameLogAtUs_ = 0;
     enum class ContentFilter {
         All, Installed, Updates, Unrecognized, DataOrGame, Dlc, Category, Genre, Order, Heading
     };

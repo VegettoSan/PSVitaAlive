@@ -1664,7 +1664,8 @@ HttpResult HttpClient::downloadToFile(
     HttpCancelFn shouldPause,
     HttpStatusFn onStatus,
     bool preservePartial,
-    bool reportStaging
+    bool reportStaging,
+    bool allowParallelRanges
 ) {
     lastStatus_ = 0;
     lastSegmentedZip_ = false;
@@ -1951,7 +1952,7 @@ HttpResult HttpClient::downloadToFile(
     // Non-Archive HTTPS sources must prove byte-range support and provide a
     // validator, or retain the existing resumable serial downloader.
     // Leave cache images and explicit retry-override requests on their proven path.
-    if ((isArchive || (isHttps && !isImageCacheTransfer)) &&
+    if (allowParallelRanges && (isArchive || (isHttps && !isImageCacheTransfer)) &&
         resumeOffset == 0 && maxAttemptsOverride == 0 &&
         (!ctx.shouldCancel || !ctx.shouldCancel()) &&
         (isArchive || archiveSelectionSizeHint == 0 ||

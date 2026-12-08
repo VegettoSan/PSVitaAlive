@@ -65,7 +65,8 @@ public:
         HttpCancelFn shouldPause = nullptr, // used only to preserve range checkpoints
         HttpStatusFn onStatus = nullptr, // intermediate connection / recovery phase
         bool preservePartial = false,
-        bool reportStaging = false // queue-specific physical-write telemetry
+        bool reportStaging = false, // queue-specific physical-write telemetry
+        bool allowParallelRanges = true // small background snapshots can opt out
     );
 
     /**

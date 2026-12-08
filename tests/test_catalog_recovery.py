@@ -154,3 +154,15 @@ installed = (root / "source/ui/installed_data_screen.inc").read_text(encoding="u
 detail = installed.split("void FullCatalogScreen::openInstalledDataMenu(", 1)[1].split("void FullCatalogScreen::releaseInstalledDataExclusiveTextures", 1)[0]
 assert "if (!fromStorage && state_.catalog == CatalogType::Homebrew)" in detail
 assert detail.index("rebuildInstalledDataCandidates()") < detail.index("startInstalledDataOperation(-1)")
+
+# Only the warm Homebrew snapshot opts out of adaptive ranges; game
+# payloads/hard loading retain the previous default.
+assert "catalog != ui::CatalogType::Homebrew);" in soft
+assert "allowParallelRanges && (isArchive" in http
+assert "catalog != ui::CatalogType::Homebrew);" not in hard
+# The visible old data is finally released in bounded frame slices.
+assert "retiredCatalogItems_ = std::move(allItems_);" in ui
+assert "retiredFilteredItems_ = std::move(items_);" in ui
+assert "drainRetiredItems(retiredCatalogItems_, 96 - removed, withinBudget)" in ui
+assert "[CatalogPerf] slow_frame after_swap=" in ui
+assert "catalogHandoffStartupDueUs = sceKernelGetProcessTimeWide() + 900000ULL;" in main

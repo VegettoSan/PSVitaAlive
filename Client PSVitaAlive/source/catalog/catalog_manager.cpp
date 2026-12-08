@@ -487,7 +487,10 @@ bool CatalogManager::trySoftNetworkRefresh(ui::CatalogType catalog,
                 status_.state = State::Ready;
             }
             sceKernelUnlockMutex(mutex_, 1);
-        });
+        }, nullptr, 0, {}, 0, false, false, nullptr, nullptr, false, false,
+        // The small Homebrew catalog shares the connection with browsing.
+        // One direct transfer avoids range probing, two writers and a join.
+        catalog != ui::CatalogType::Homebrew);
 
     if(result==HttpResult::Ok){
         const uint64_t cmpStart=catalog_trace::nowUs();

@@ -896,6 +896,7 @@ int main(){
     StorageInstallState previousStorageInstallState = installer.status().state;
     psvitaalive::ArchiveServiceProbe archiveProbe;
     bool archiveProbeStarted = false;
+    uint64_t catalogHandoffStartupDueUs = 0;
     bool archiveProbeHandled = false;
     bool emptyCatalogRecoveryRequested[static_cast<int>(psvitaalive::ui::CatalogType::Count)] = {};
     // Browsing and queue frame telemetry: bounded counters, at most one summary
@@ -1025,6 +1026,8 @@ while(true){
                 const auto readyStatus=catalogs.status();
                 if(readyStatus.message=="Catalog updated" && readyCatalog==screen.activeCatalog()){
                     screen.refreshCatalogItems(std::move(ready));
+                    // Avoid stacking one-off startup checks on the swap frame.
+                    catalogHandoffStartupDueUs = sceKernelGetProcessTimeWide() + 900000ULL;
                 }else{
                     screen.setCatalogItems(std::move(ready));
                     screen.setActiveCatalog(readyCatalog);
@@ -1279,7 +1282,8 @@ const psvitaalive::InstallStatus cur=installer.status();using InstallState=psvit
             }
         }
         // After theme + news: recommend kubridge / fd_fix / libshacccg if missing
-        if(startupEssentialPending && !active && !catalogs.actionBlockedByCatalog()
+        if(startupEssentialPending && sceKernelGetProcessTimeWide() >= catalogHandoffStartupDueUs
+           && !active && !catalogs.actionBlockedByCatalog()
            && !screen.isNewsVisible() && !screen.isThemeSetupVisible()
            && !screen.isEssentialPluginsVisible() && !screen.isEssentialPluginsInstalling()
            && !screen.isPluginRebootModal()){
@@ -1306,7 +1310,8 @@ const psvitaalive::InstallStatus cur=installer.status();using InstallState=psvit
         // The gate also requires a released START sample before accepting it.
         if (startupDialogsFinished)
             ::psvitaalive::ui::finishClientControllerStartup();
-        if (startupDialogsFinished && !archiveProbeStarted) {
+        if (startupDialogsFinished && !archiveProbeStarted &&
+            sceKernelGetProcessTimeWide() >= catalogHandoffStartupDueUs) {
             archiveProbeStarted = true;
             if (archiveProbe.start())
                 psvitaalive::diagnostics::log("[ArchiveProbe] startup check launched");

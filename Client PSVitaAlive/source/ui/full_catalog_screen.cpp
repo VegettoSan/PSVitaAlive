@@ -1,3 +1,4 @@
+#include "catalog/catalog_memory_policy.hpp"
 #include "ui/filter_grid.hpp"
 #include "network/community_stage.hpp"
 #include "ui/community_comment_layout.hpp"
@@ -3252,7 +3253,11 @@ void FullCatalogScreen::refreshCatalogItems(std::vector<CatalogItem> items) {
     // Existing GPU textures stay cached: identical URLs remain visible.
     // prepareVisibleTextures() evicts textures that become off-screen.
     resetUpdateScan(true);
-    allItems_=std::move(items);
+    // Preserve one old snapshot without synchronously walking its strings in
+    // the swap frame. A second immediate publication still has a bounded slot.
+    retiredCatalogItems_ = std::move(allItems_);
+    retiredFilteredItems_ = std::move(items_);
+    allItems_ = std::move(items);
     if(queueVisible_ && queueHistoryMode())refreshQueueHistoryIcons();
     sortCatalogOrder();
     rebuildFilteredItems(); // unlike applySearch(), does not reset focus/scroll
@@ -3290,6 +3295,7 @@ void FullCatalogScreen::refreshCatalogItems(std::vector<CatalogItem> items) {
     installStatusWarmupUntilMs_=sceKernelGetProcessTimeWide()/1000ULL+1500ULL;
     catalogLoading_=false;
     catalogError_.clear();
+    catalogHandoffAtUs_ = psvitaalive::catalog_trace::nowUs();
     diagnostics::log(std::string("[CatalogPerf] ui_refresh items=") + std::to_string(allItems_.size()) +
         " ms=" + std::to_string((psvitaalive::catalog_trace::nowUs()-t)/1000ULL));
     PSVA_TRACE_DURATION("ui_refresh_preserve_state",t,
@@ -3580,6 +3586,9 @@ void FullCatalogScreen::prepareForHeavyWork(){
     // Called on the UI thread before starting a transfer, never by an install worker.
     // This includes icon, cover and screenshot GPU textures, but not on-disk files.
     if(mediaTexturesSuspended_)return;
+    // Give installs the same memory budget as before soft-refresh retirement.
+    std::vector<CatalogItem>().swap(retiredCatalogItems_);
+    std::vector<CatalogItem>().swap(retiredFilteredItems_);
     mediaTexturesSuspended_=true;
     const size_t resident=textures_.size();
     const size_t deferred=deferredFreeTextures_.size();
@@ -16790,6 +16799,15 @@ void FullCatalogScreen::draw(){
     }
     switch(state_.mode){case UiMode::FULL_CATALOG:drawFullCatalog();break;case UiMode::OPENING_DETAIL:drawOpeningDetail();break;case UiMode::SPLIT_DETAIL:drawSplitDetail();break;case UiMode::CLOSING_DETAIL:drawClosingDetail();break;case UiMode::SETTINGS:drawSettings();break;}}bool FullCatalogScreen::updateAndDraw(){
     if(!ready_)return false;
+    const uint64_t frameStartUs = psvitaalive::catalog_trace::nowUs();
+    if (!retiredCatalogItems_.empty() || !retiredFilteredItems_.empty()) {
+        const auto withinBudget = [&] {
+            return psvitaalive::catalog_trace::nowUs() - frameStartUs < 1000ULL;
+        };
+        const auto removed = catalog_memory::drainRetiredItems(retiredFilteredItems_, 96,
+                                                              withinBudget);
+        catalog_memory::drainRetiredItems(retiredCatalogItems_, 96 - removed, withinBudget);
+    }
     if(queueProtected_||queueVisible_||installProgressActive_||installedDataProtected_)communityStickerCache_.tick(false,false);
     // Poll destructive workers even while OLED protection owns the screen.
     // Completion releases shell protection and restores the result UI immediately.
@@ -16962,12 +16980,33 @@ void FullCatalogScreen::draw(){
     advanceUpdateBatch();
     // Settings is image-worker quiet except for its installed-data overlay,
     // which has its own bounded icon residency and no decodes during deletion.
-    if((state_.mode!=UiMode::SETTINGS || installedDataVisible_)&&catalogSwitchCooldownFrames_==0) {
+    const uint64_t beforeMedia = psvitaalive::catalog_trace::nowUs();
+    const bool afterHandoff = catalogHandoffAtUs_ != 0 &&
+        beforeMedia - catalogHandoffAtUs_ < 1800000ULL;
+    // Existing textures still draw. Give the replacement grid a few frames
+    // before starting optional thumbnail work, without touching the cache.
+    const bool handoffSettle = afterHandoff &&
+        beforeMedia - catalogHandoffAtUs_ < 160000ULL;
+    if (!handoffSettle && (state_.mode!=UiMode::SETTINGS || installedDataVisible_) &&
+        catalogSwitchCooldownFrames_==0) {
         queuePassiveRead_=true;
         prepareVisibleTextures();
         queuePassiveRead_=false;
     }
+    const uint64_t beforeDraw = psvitaalive::catalog_trace::nowUs();
     draw();
+    if (afterHandoff || catalogSyncActive_) {
+        const uint64_t end = psvitaalive::catalog_trace::nowUs();
+        if (end - frameStartUs >= 100000ULL &&
+            end - catalogSlowFrameLogAtUs_ >= 1000000ULL) {
+            catalogSlowFrameLogAtUs_ = end;
+            diagnostics::log(std::string("[CatalogPerf] slow_frame after_swap=") +
+                (afterHandoff ? "1" : "0") +
+                " update_ms=" + std::to_string((beforeMedia-frameStartUs)/1000ULL) +
+                " images_ms=" + std::to_string((beforeDraw-beforeMedia)/1000ULL) +
+                " draw_ms=" + std::to_string((end-beforeDraw)/1000ULL));
+        }
+    }
     if (installedDataProtected_) state_.requestExit = false;
     return queueProtected_ || installedDataProtected_ || !state_.requestExit;
 }

@@ -66,6 +66,13 @@ int main() {
     outgoing = {"PS1"};
     retainForSelection(cache, valid, 2, 3, &outgoing, true);
     assert(!valid[1] && !valid[3] && outgoing.capacity()==0);
+    std::vector<std::string> replaced{"a","b","c","d"};
+    int budget = 2;
+    assert(drainRetiredItems(replaced, 4, [&] { return budget-- > 0; }) == 2);
+    assert(replaced.size() == 2 && replaced.back() == "b");
+    assert(drainRetiredItems(replaced, 1, [] { return true; }) == 1);
+    assert(drainRetiredItems(replaced, 4, [] { return true; }) == 1);
+    assert(replaced.capacity() == 0);
     // Same-tab recovery must not accidentally retain a third catalog.
     cache[0] = {"old"}; valid[0] = true;
     cache[2] = {"PSP"}; valid[2] = true;
