@@ -17,7 +17,7 @@
   "v": "0.1.13",
   "vd": "2026-12-07",
   "sz": 3916914,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/deblob-vita/1b2b301976817309e50ea52942742edfb365d4b57eab4f5263bccd6551b8831f.png",
+  "ic": "https://archive.org/download/psvitaalive-deblob-vita/media_1b2b301976817309e50ea52942742edfb365d4b57eab4f5263bccd6551b8831f.png",
   "su": "https://github.com/DR34M1FY/deblob-vita",
   "rp": "https://github.com/DR34M1FY/deblob-vita/releases/tag/v.0.1.13",
   "l": [
@@ -40,6 +40,6 @@
     }
   ],
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/deblob-vita/1b2b301976817309e50ea52942742edfb365d4b57eab4f5263bccd6551b8831f.png"
+    "https://archive.org/download/psvitaalive-deblob-vita/media_1b2b301976817309e50ea52942742edfb365d4b57eab4f5263bccd6551b8831f.png"
   ]
 }
