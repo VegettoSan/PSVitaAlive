@@ -27,7 +27,7 @@
     "icon0.png",
     "SOURCES.txt"
   ],
-  "status": "CREATING",
+  "status": "PUBLISHED_VERIFIED",
   "created_at": "2026-12-08T03:48:36+00:00",
   "source_spec": {
     "automatic": true,
@@ -42,5 +42,6 @@
     "size": 3858749,
     "sha256": "0b560eb5e8e70b21dd14c92ba2c1d5b3860a1d8e822339b530f18adca2be2b50",
     "creator": "Eurycake"
-  }
+  },
+  "completed_at": "2026-12-08T03:54:57+00:00"
 }
