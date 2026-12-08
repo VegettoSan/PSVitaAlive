@@ -1,0 +1,62 @@
+{
+  "app_id": "phantasy-star-zero",
+  "identifier": "psvitaalive-phantasy-star-zero",
+  "source_url": "https://github.com/kion-dgl/psz-decomp/releases/download/v0.8.0/psz-decomp-v0.8.0-vita.vpk",
+  "files": {
+    "phantasy-star-zero v0.8.0.vpk": {
+      "size": 4496736,
+      "md5": "88d14427bcf92156608eee922edaf8f3",
+      "sha256": "5e2f540a9af9e67989b095039af3913f5fce09d026af4fed1962d43606edf682"
+    },
+    "icon0.png": {
+      "size": 12695,
+      "md5": "1099a1b81099215c951144fea1c46faa",
+      "sha256": "a10335ec999e73007c175e263c18dfdd2e6c52bed98703fc94f20a27cbeda17b"
+    },
+    "shot_01.png": {
+      "size": 97243,
+      "md5": "180e92969138f52c5e01163d015236ce",
+      "sha256": "32bc07a4b514b4d89dadd53cfdd5030711eaf871047e7c6993ed028179c89936"
+    },
+    "shot_02.png": {
+      "size": 278106,
+      "md5": "bfba5399abddfacd137c8334e1da6e24",
+      "sha256": "4875e66863511b550571aed784d22b5131ba35add06194310cda30aba6fdf3a8"
+    },
+    "shot_03.png": {
+      "size": 409913,
+      "md5": "ef441e99388af641f0afd89992d7622b",
+      "sha256": "66a8374ecc27eaef14a7412a9e315b600b5caed3d880833efdc29a40f8ce696c"
+    },
+    "SOURCES.txt": {
+      "size": 881,
+      "md5": "d46703c69ec92f70606dbe0048980df1",
+      "sha256": "30663e8419e055d2c62f87ec0828e667235015e19bf38046e37d151ef613ba52"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/kion-dgl/psz-decomp/c55803a37d7d4912150031c5841282ffe213097d/port/host_vita/livearea/icon0.png": "icon0.png",
+    "https://raw.githubusercontent.com/kion-dgl/psz-decomp/c55803a37d7d4912150031c5841282ffe213097d/docs/screenshots/char_create.png": "shot_01.png",
+    "https://raw.githubusercontent.com/kion-dgl/psz-decomp/c55803a37d7d4912150031c5841282ffe213097d/docs/screenshots/field_hud.png": "shot_02.png",
+    "https://raw.githubusercontent.com/kion-dgl/psz-decomp/c55803a37d7d4912150031c5841282ffe213097d/docs/screenshots/city_hd.png": "shot_03.png"
+  },
+  "attempted": [
+    "phantasy-star-zero v0.8.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-08T17:35:47+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "PSZD00001",
+    "name": "Phantasy Star Zero",
+    "search_title": "Phantasy Star Zero",
+    "version": "0.8.0",
+    "repo": "kion-dgl/psz-decomp",
+    "tag": "v0.8.0",
+    "asset": "psz-decomp-v0.8.0-vita.vpk",
+    "url": "https://github.com/kion-dgl/psz-decomp/releases/download/v0.8.0/psz-decomp-v0.8.0-vita.vpk",
+    "size": 4496736,
+    "sha256": "5e2f540a9af9e67989b095039af3913f5fce09d026af4fed1962d43606edf682",
+    "creator": "Kion"
+  }
+}
