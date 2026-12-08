@@ -1,0 +1,37 @@
+{
+  "app_id": "vitatuner-installer",
+  "identifier": "psvitaalive-vitatuner-installer",
+  "source_url": "https://github.com/WolffsRoom/VitaTuner/releases/download/v0.46.2-alpha.2/VitaTuner-Installer-v0.46.2.vpk",
+  "files": {
+    "vitatuner-installer v0.46.2.vpk": {
+      "size": 297504,
+      "md5": "41f338c0e44302dbabb9f3005c024ac0",
+      "sha256": "97646a39a277669309a55166938e3308fa4d8f6fb9d949761de8d56f068b9877"
+    },
+    "SOURCES.txt": {
+      "size": 366,
+      "md5": "5bc3be84e71db9a5bc295c91affc2a6a",
+      "sha256": "c6eee551d22eca7596784a8396ab650e7e311554636afe08df50faddcf0370c6"
+    }
+  },
+  "media": {},
+  "attempted": [
+    "vitatuner-installer v0.46.2.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-08T13:26:37+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "VTIN00001",
+    "name": "VitaTuner Installer",
+    "search_title": "VitaTuner Installer",
+    "version": "0.46.2",
+    "repo": "WolffsRoom/VitaTuner",
+    "tag": "v0.46.2-alpha.2",
+    "asset": "VitaTuner-Installer-v0.46.2.vpk",
+    "url": "https://github.com/WolffsRoom/VitaTuner/releases/download/v0.46.2-alpha.2/VitaTuner-Installer-v0.46.2.vpk",
+    "size": 297504,
+    "sha256": "97646a39a277669309a55166938e3308fa4d8f6fb9d949761de8d56f068b9877",
+    "creator": "WolffsRoom"
+  }
+}
