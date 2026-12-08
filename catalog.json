@@ -140,6 +140,12 @@
         "t": "Official Website",
         "n": "Official ZIP (manual VPK install)",
         "u": "https://github.com/xesf/aitd/releases/download/v0.7.0/aitd-vita-0.7.0.zip"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://archive.org/download/psvitaalive-aitd-series-engine-vita/aitd-series-engine-vita%20v0.7.0--zip-a2eeedcb997348c3.vpk",
+        "rec": true
       }
     ],
     "ss": [
