@@ -138,13 +138,13 @@
     "v": "0.0.1",
     "vd": "2026-12-07",
     "sz": 16473502,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/burnoutdominator-vita/cd2aa8d2193a4cb7eeeb7527d2d5e1fc6f603bb0d9d09507a6bcc648dbee3710.png",
+    "ic": "https://archive.org/download/psvitaalive-burnoutdominator-vita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/burnoutdominator-vita/a3ae9902d96f42482731b46da43a937e3bc7c6894a34218fce69fccfd876acef.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/burnoutdominator-vita/e18c492820c3ede9790052e4b7c6c7135a5e337156a679f196ddf74beb5ceae4.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/burnoutdominator-vita/1a585a795c8d5e5e6009a5d02037fe17a932048bcae460b2d0f39452dc447dbe.jpg",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/burnoutdominator-vita/58522b2ea49d70d96468ea09d58a032288c2d11a81a5c6966441c9d91df15e9f.jpg",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/burnoutdominator-vita/e25eb82d93cc2b6802586e9934f1dc1cb47d55835bd1cf947424b6fe517e424c.jpg"
+      "https://archive.org/download/psvitaalive-burnoutdominator-vita/shot_01.png",
+      "https://archive.org/download/psvitaalive-burnoutdominator-vita/shot_02.png",
+      "https://archive.org/download/psvitaalive-burnoutdominator-vita/shot_03.jpg",
+      "https://archive.org/download/psvitaalive-burnoutdominator-vita/shot_04.jpg",
+      "https://archive.org/download/psvitaalive-burnoutdominator-vita/shot_05.jpg"
     ],
     "sn": "Orbit",
     "si": "gh:1487595461",
@@ -159,7 +159,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/LAB0ULANGE/BurnoutDominator-Vita/releases/download/v0.0.1/BurnoutDominator-Vita-0.0.1.vpk",
+        "u": "https://archive.org/download/psvitaalive-burnoutdominator-vita/burnoutdominator-vita%20v0.0.1.vpk",
         "rec": true
       }
     ]
