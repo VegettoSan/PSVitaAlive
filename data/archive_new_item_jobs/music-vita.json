@@ -23,7 +23,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/music-vita/c93893e0fdc753f3bc488be6d236834b756b33a79b6c68b9a19b86f01b9095a1.png": "icon0.png"
   },
   "attempted": [
-    "music-vita v1.0.vpk"
+    "music-vita v1.0.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-08T02:33:04+00:00",
