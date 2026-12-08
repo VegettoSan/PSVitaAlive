@@ -1,6 +1,19 @@
 {
   "schema_version": 1,
-  "pending": {},
+  "pending": {
+    "fc31169bac47da5a4831861f76b308dbeef8e0e48b02b7b16b00c6cf61a06000": {
+      "app_id": "drl-jupiter-hell-classic",
+      "identifier": "psvitaalive-drl-jupiter-hell-classic",
+      "filename": "media_3ce37d1807b19ad45fa066977e4a710f3ef216b199adb20cb335273106b9452e.jpg",
+      "source_url": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/drl-jupiter-hell-classic/catalog-pic0.jpg",
+      "info": {
+        "size": 34008,
+        "md5": "819b9465b83dd86217352729641495b4",
+        "sha256": "3ce37d1807b19ad45fa066977e4a710f3ef216b199adb20cb335273106b9452e"
+      },
+      "created_at": "2026-12-08T15:51:01+00:00"
+    }
+  },
   "completed": {
     "e47bea4d6998a23afd7ae2a479d192a5a78929993c1c68676fe5e5d77ebbcbfe": {
       "app_id": "crosscraft-classic",
