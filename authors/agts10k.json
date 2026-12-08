@@ -1,0 +1,15 @@
+{
+  "id": "agts10k",
+  "n": "AGTS10k",
+  "av": "https://github.com/AGTS10k.png",
+  "ic": "https://github.com/AGTS10k.png",
+  "b": "Developer of Gish ReVibed for PS Vita.",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/AGTS10k",
+      "rec": true
+    }
+  ]
+}

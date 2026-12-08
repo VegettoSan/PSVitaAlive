@@ -1,0 +1,33 @@
+{
+  "id": "gish-revibed-vita",
+  "tid": "GISH00001",
+  "n": "Gish ReVibed",
+  "d": "Physics-based platformer with Vita controls and custom levels.",
+  "ld": "AGTS10k revises isage’s Vita port with configurable input and local menus. Uses the original PC game data, not included.",
+  "aids": [
+    "agts10k"
+  ],
+  "cid": "ports",
+  "sids": [
+    "platformer",
+    "source-port"
+  ],
+  "req": "Copy the contents of your own PC installation into ux0:data/gish/. The VPK shares the original Vita port’s Title ID and installs over it.",
+  "st": "Verified",
+  "v": "2.1.1",
+  "vd": "2026-12-06",
+  "sz": 3810252,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gish-revibed-vita/b70cc6432184f9845735478632c0b49de4954d981f0fe603f4a150d80b113dfd.png",
+  "su": "https://github.com/AGTS10k/Gish-vita-revibed",
+  "rp": "https://github.com/AGTS10k/Gish-vita-revibed/releases/tag/vita-2.1.1-revibed",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/AGTS10k/Gish-vita-revibed/releases/download/vita-2.1.1-revibed/Gish.vpk",
+      "sz": 3810252,
+      "rec": true
+    }
+  ],
+  "ss": []
+}

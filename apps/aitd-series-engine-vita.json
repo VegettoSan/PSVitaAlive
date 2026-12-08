@@ -1,0 +1,31 @@
+{
+  "id": "aitd-series-engine-vita",
+  "tid": "AITD00001",
+  "n": "AITD Series Engine",
+  "d": "An engine reimplementation for the original Alone in the Dark games.",
+  "ld": "One Vita launcher for compatible classic Alone in the Dark games and related titles. Original game files are not included.",
+  "aids": [
+    "xesf"
+  ],
+  "cid": "ports",
+  "sids": [
+    "horror",
+    "source-port"
+  ],
+  "req": "Extract aitd.vpk from the official ZIP and install it with VitaShell. Place each owned compatible PC game in a separate folder under ux0:data/aitd/.",
+  "st": "Verified",
+  "v": "0.7.0",
+  "vd": "2026-12-07",
+  "sz": 726616,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/aitd-series-engine-vita/c6ea1feec5c77c470d793af3e7a4c757488a11518b72ab7e46911a7ff3853294.png",
+  "su": "https://github.com/xesf/aitd",
+  "rp": "https://github.com/xesf/aitd/releases/tag/v0.7.0",
+  "l": [
+    {
+      "t": "Official Website",
+      "n": "Official ZIP (manual VPK install)",
+      "u": "https://github.com/xesf/aitd/releases/download/v0.7.0/aitd-vita-0.7.0.zip"
+    }
+  ],
+  "ss": []
+}

@@ -1,0 +1,32 @@
+{
+  "id": "achtung-die-kurve-vita",
+  "tid": "ACHT00001",
+  "n": "Achtung, die Kurve!",
+  "d": "Local multiplayer arcade game inspired by the Amiga classic.",
+  "ld": "Steer a growing line and outlast the other players without touching their trails or your own.",
+  "aids": [
+    "rsn8887"
+  ],
+  "cid": "games",
+  "sids": [
+    "arcade"
+  ],
+  "req": "Homebrew-enabled PS Vita or PS TV.",
+  "st": "Verified",
+  "v": "1.4.0",
+  "vd": "2026-12-06",
+  "sz": 2489459,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/achtung-die-kurve-vita/ab52a90d1d0b05b6116465971e67adeac7a09f249382d7ca2b1219ecb0870c08.png",
+  "su": "https://github.com/rsn8887/AchtungDieKurve",
+  "rp": "https://github.com/rsn8887/AchtungDieKurve/releases/tag/v1.4.0",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/rsn8887/AchtungDieKurve/releases/download/v1.4.0/AchtungDieKurve-1.4.0-Vita.vpk",
+      "sz": 2489459,
+      "rec": true
+    }
+  ],
+  "ss": []
+}

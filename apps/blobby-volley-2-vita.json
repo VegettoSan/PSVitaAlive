@@ -1,0 +1,36 @@
+{
+  "id": "blobby-volley-2-vita",
+  "tid": "BLOB00001",
+  "n": "Blobby Volley 2",
+  "d": "Arcade beach volleyball for one or two players.",
+  "ld": "Play against the CPU or share one Vita for local versus. The VPK includes everything the game needs.",
+  "aids": [
+    "sanya-arbuz"
+  ],
+  "cid": "games",
+  "sids": [
+    "sports"
+  ],
+  "req": "Homebrew-enabled PS Vita or PS TV. No additional files or plugins required.",
+  "st": "Verified",
+  "v": "1.0",
+  "vd": "2026-11-22",
+  "sz": 3413284,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/blobby-volley-2-vita/65fa2c2dc7a0134cd740d8d90a26c010b76dabbd0d5ed08c2759466989441835.png",
+  "su": "https://github.com/Sanya-arbuz/blobbyvolley2",
+  "rp": "https://github.com/Sanya-arbuz/blobbyvolley2/releases/tag/v1.0",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/Sanya-arbuz/blobbyvolley2/releases/download/v1.0/blobby.vpk",
+      "sz": 3413284,
+      "rec": true
+    }
+  ],
+  "ss": [
+    "https://raw.githubusercontent.com/Sanya-arbuz/blobbyvolley2/refs/tags/v1.0/screenshots/serve.png",
+    "https://raw.githubusercontent.com/Sanya-arbuz/blobbyvolley2/refs/tags/v1.0/screenshots/rally.png",
+    "https://raw.githubusercontent.com/Sanya-arbuz/blobbyvolley2/refs/tags/v1.0/screenshots/jump.png"
+  ]
+}

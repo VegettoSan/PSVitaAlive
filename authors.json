@@ -12731,5 +12731,35 @@
       }
     ],
     "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
+    "id": "agts10k",
+    "n": "AGTS10k",
+    "av": "https://github.com/AGTS10k.png",
+    "ic": "https://github.com/AGTS10k.png",
+    "b": "Developer of Gish ReVibed for PS Vita.",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/AGTS10k",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "sanya-arbuz",
+    "n": "Sanya-arbuz",
+    "av": "https://github.com/Sanya-arbuz.png",
+    "ic": "https://github.com/Sanya-arbuz.png",
+    "b": "Developer of the native Blobby Volley 2 port for PS Vita.",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Sanya-arbuz",
+        "rec": true
+      }
+    ]
   }
 ]

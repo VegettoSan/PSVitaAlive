@@ -1,0 +1,32 @@
+{
+  "id": "vitaicontrol",
+  "tid": "VICT00001",
+  "n": "VitaIControl",
+  "d": "Use a PS Vita as a game controller through an ESP32.",
+  "ld": "Sends Vita inputs over Wi-Fi to an ESP32 board, which presents itself as a controller to a Mac, iPhone or iPad. Wired and Bluetooth options depend on the board.",
+  "aids": [
+    "hide1983"
+  ],
+  "cid": "networking",
+  "sids": [
+    "network-tools"
+  ],
+  "req": "Requires a supported ESP32 or ESP32-S3 and the matching firmware from the author. The Vita app alone does not provide controller input on the receiving device.",
+  "st": "Verified",
+  "v": "1.10",
+  "vd": "2026-12-07",
+  "sz": 156187,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitaicontrol/a3ea1ab035eadf2381fcf4d596d62e1c066462368c9fd729f7a5fb428a5e596a.png",
+  "su": "https://github.com/hide1983/vitaIcontrol",
+  "rp": "https://github.com/hide1983/vitaIcontrol/releases/tag/v1.10",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/hide1983/vitaIcontrol/releases/download/v1.10/VitaIControl.vpk",
+      "sz": 156187,
+      "rec": true
+    }
+  ],
+  "ss": []
+}
