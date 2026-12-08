@@ -1,0 +1,44 @@
+{
+  "app_id": "mushihimesama-futari-vita",
+  "identifier": "psvitaalive-mushihimesama-futari-vita",
+  "source_url": "https://github.com/nahucirujano/futari-vita/releases/download/v1.0/MushihimesamaFutari_1.0.vpk",
+  "files": {
+    "mushihimesama-futari-vita v1.0.vpk": {
+      "size": 36855427,
+      "md5": "3fe3d56d2385409b934f20593aa9bcff",
+      "sha256": "c8a5e43e9c71d0c1d502e4c5c30c62ea695eac5047e285bf896fe345f22b8559"
+    },
+    "icon0.png": {
+      "size": 15330,
+      "md5": "6f9b010e743bef6dc7e9ed6286b4a5e4",
+      "sha256": "eeb9da7db08ad7b566a80a2caf55b2d5e58eb2bb854999677843a8e6805e617f"
+    },
+    "SOURCES.txt": {
+      "size": 464,
+      "md5": "d420b06b8c7019710281bae9489c8f8a",
+      "sha256": "f635f3e4b714f144f8da0f20e98f0ec2bcee44e4f0d3e805c1b3f83e0939e096"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mushihimesama-futari-vita/icon0.png": "icon0.png"
+  },
+  "attempted": [
+    "mushihimesama-futari-vita v1.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-08T00:35:23+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "BUGP00002",
+    "name": "Mushihimesama Futari",
+    "search_title": "Mushihimesama Futari",
+    "version": "1.0",
+    "repo": "nahucirujano/futari-vita",
+    "tag": "v1.0",
+    "asset": "MushihimesamaFutari_1.0.vpk",
+    "url": "https://github.com/nahucirujano/futari-vita/releases/download/v1.0/MushihimesamaFutari_1.0.vpk",
+    "size": 36855427,
+    "sha256": "c8a5e43e9c71d0c1d502e4c5c30c62ea695eac5047e285bf896fe345f22b8559",
+    "creator": "nahucirujano"
+  }
+}
