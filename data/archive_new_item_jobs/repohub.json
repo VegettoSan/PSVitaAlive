@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/repohub/9b1f359345ea57d084de02887278bdc9f97771a0dc68c3ad4cdf1ecbcbbe7591.png": "shot_01.png"
   },
   "attempted": [
-    "repohub v0.15.vpk"
+    "repohub v0.15.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-08T03:46:46+00:00",
