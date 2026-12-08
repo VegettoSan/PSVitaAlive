@@ -27,7 +27,7 @@
     "icon0.png",
     "SOURCES.txt"
   ],
-  "status": "CREATING",
+  "status": "PUBLISHED_VERIFIED",
   "created_at": "2026-12-08T02:35:16+00:00",
   "source_spec": {
     "automatic": true,
@@ -42,5 +42,6 @@
     "size": 3910370,
     "sha256": "ca702b8083bf5d719146c4a38de19c8aa60a9917d0f807f9ebc29ab822eb9343",
     "creator": "Davide Villa, devnoname120"
-  }
+  },
+  "completed_at": "2026-12-08T03:18:49+00:00"
 }

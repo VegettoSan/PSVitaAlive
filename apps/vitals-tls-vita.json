@@ -18,19 +18,19 @@
   "v": "2.4",
   "vd": "2026-12-07",
   "sz": 3910370,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitals-tls-vita/e7fcb97fea63f488d170b13db16aabcdcbd1c44c8bbf9b60535535d4bd788169.png",
+  "ic": "https://archive.org/download/psvitaalive-vitals-tls-vita/icon0.png",
   "su": "https://github.com/nyirsh/vitals",
   "rp": "https://github.com/nyirsh/vitals/releases/tag/2.4",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/nyirsh/vitals/releases/download/2.4/psv-vitals-app.vpk",
+      "u": "https://archive.org/download/psvitaalive-vitals-tls-vita/vitals-tls-vita%20v2.4.vpk",
       "sz": 3910370,
       "rec": true
     }
   ],
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitals-tls-vita/e7fcb97fea63f488d170b13db16aabcdcbd1c44c8bbf9b60535535d4bd788169.png"
+    "https://archive.org/download/psvitaalive-vitals-tls-vita/icon0.png"
   ]
 }
