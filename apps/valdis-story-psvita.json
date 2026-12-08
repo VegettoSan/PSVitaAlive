@@ -14,17 +14,17 @@
     "strategy",
     "source-port"
   ],
-  "v": "1.0.0",
-  "vd": "2026-11-30",
+  "v": "1.1.0",
+  "vd": "2026-12-08",
   "req": "- libshacccg.suprx\n- Launch the game. The first boot converts the data (a few minutes, with a progress bar).\n-",
-  "sz": 2177203,
+  "sz": 2758471,
   "st": "Verified",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/valdis-story-psvita/valdis-story-psvita%20v1.0.0.vpk",
-      "sz": 2177203,
+      "u": "https://github.com/Botarguirix/ValdisStoryVita/releases/download/v1.1.0/vsvita_1.1.0.vpk",
+      "sz": 2758471,
       "rec": true
     },
     {
