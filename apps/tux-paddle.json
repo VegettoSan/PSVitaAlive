@@ -17,19 +17,19 @@
   "v": "1.3",
   "vd": "2026-12-06",
   "sz": 34328518,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/tux-paddle/fc49e6e79d07334fc594ef73f1321a56a603b93a24901ce1fb9e3fa46475f72a.png",
+  "ic": "https://archive.org/download/psvitaalive-tux-paddle/icon0.png",
   "su": "https://github.com/git-effl/Tux-Paddle",
   "rp": "https://github.com/git-effl/Tux-Paddle/releases/tag/v1.3",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/git-effl/Tux-Paddle/releases/download/v1.3/tuxpaddle.vpk",
+      "u": "https://archive.org/download/psvitaalive-tux-paddle/tux-paddle%20v1.3.vpk",
       "sz": 34328518,
       "rec": true
     }
   ],
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/tux-paddle/fc49e6e79d07334fc594ef73f1321a56a603b93a24901ce1fb9e3fa46475f72a.png"
+    "https://archive.org/download/psvitaalive-tux-paddle/icon0.png"
   ]
 }
