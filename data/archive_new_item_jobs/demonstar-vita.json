@@ -23,7 +23,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/demonstar-vita/icon0.png": "icon0.png"
   },
   "attempted": [
-    "demonstar-vita v1.0.4.vpk"
+    "demonstar-vita v1.0.4.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-08T00:37:46+00:00",
