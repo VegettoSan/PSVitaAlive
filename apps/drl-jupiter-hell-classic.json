@@ -17,19 +17,19 @@
   "v": "1.1.0",
   "vd": "2026-12-06",
   "sz": 5521311,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/drl-jupiter-hell-classic/icon0.png",
+  "ic": "https://archive.org/download/psvitaalive-drl-jupiter-hell-classic/icon0.png",
   "su": "https://github.com/xob0t/drl-vita",
   "rp": "https://github.com/xob0t/drl-vita/releases/tag/v1.1.0",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/xob0t/drl-vita/releases/download/v1.1.0/jhcvita.vpk",
+      "u": "https://archive.org/download/psvitaalive-drl-jupiter-hell-classic/drl-jupiter-hell-classic%20v1.1.0.vpk",
       "sz": 5521311,
       "rec": true
     }
   ],
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/drl-jupiter-hell-classic/icon0.png"
+    "https://archive.org/download/psvitaalive-drl-jupiter-hell-classic/icon0.png"
   ]
 }
