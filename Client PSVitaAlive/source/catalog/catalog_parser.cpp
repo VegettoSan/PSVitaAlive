@@ -421,7 +421,7 @@ constexpr std::size_t kFastGameDomMaxBytes = 16 * 1024 * 1024;
 
 bool parseFastCatalog(const std::string& path, const char* imagePrefix,
                       std::vector<ui::CatalogItem>& outItems) {
-#if PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS || PSVITAALIVE_ENABLE_CATALOG_LOAD_METRICS
+#if PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS
     const auto began = catalog_trace::nowUs();
 #endif
     const auto inputCap = std::strcmp(imagePrefix, "PV") == 0
@@ -444,7 +444,7 @@ bool parseFastCatalog(const std::string& path, const char* imagePrefix,
     sceIoClose(fd);
     if (used != size) return false;
     std::memset(bytes.get()+size, 0, YYJSON_PADDING_SIZE);
-#if PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS || PSVITAALIVE_ENABLE_CATALOG_LOAD_METRICS
+#if PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS
     const auto readEnd = catalog_trace::nowUs();
 #endif
     // Keep the existing Homebrew allocation behavior. For games the budget
@@ -457,25 +457,23 @@ bool parseFastCatalog(const std::string& path, const char* imagePrefix,
         yyjson_read_opts(bytes.get(), size, YYJSON_READ_INSITU, allocator, &error), &yyjson_doc_free);
     auto* root = yyjson_doc_get_root(doc.get());
     if (!yyjson_is_arr(root)) return false;
-#if PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS || PSVITAALIVE_ENABLE_CATALOG_LOAD_METRICS
+#if PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS
     const auto parsed = catalog_trace::nowUs();
 #endif
     const auto index = openCatalogSidecar(path);
     uint32_t zrifWritten = 0;
     decodeApplications(catalog_parse::FastJsonValue(root), imagePrefix, outItems, index, zrifWritten);
-#if PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS || PSVITAALIVE_ENABLE_CATALOG_LOAD_METRICS
+#if PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS
     const auto decoded = catalog_trace::nowUs();
 #endif
     if (index >= 0) sceIoClose(index);
     doc.reset();
     bytes.reset();
-#if PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS || PSVITAALIVE_ENABLE_CATALOG_LOAD_METRICS
+#if PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS
     const auto done = catalog_trace::nowUs();
 
     if (!outItems.empty()) diagnostics::log(std::string("[CatalogPerf] parser catalog=") + imagePrefix +
-        " engine=fast bytes=" + std::to_string(size) +
-        " dom_peak_bound_bytes=" + std::to_string(budget.peakBytes()) +
-        " read_ms=" + std::to_string((readEnd-began)/1000ULL) +
+        " engine=fast read_ms=" + std::to_string((readEnd-began)/1000ULL) +
         " dom_ms=" + std::to_string((parsed-readEnd)/1000ULL) +
         " convert_ms=" + std::to_string((decoded-parsed)/1000ULL) +
         " cleanup_ms=" + std::to_string((done-decoded)/1000ULL) +
@@ -487,7 +485,7 @@ bool parseFastCatalog(const std::string& path, const char* imagePrefix,
 } // namespace
 
 bool CatalogParser::parseFile(const std::string& path, std::vector<ui::CatalogItem>& outItems) {
-#if PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS || PSVITAALIVE_ENABLE_CATALOG_LOAD_METRICS
+#if PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS
     const uint64_t traceStarted=catalog_trace::nowUs();
 #endif
     PSVA_TRACE_EVENT("parser_begin","path="+path);
@@ -530,11 +528,11 @@ bool CatalogParser::parseFile(const std::string& path, std::vector<ui::CatalogIt
         ~JsonLifetime() { initializer.terminate(); }
     } jsonLifetime{initializer};
     sce::Json::Value root;
-#if PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS || PSVITAALIVE_ENABLE_CATALOG_LOAD_METRICS
+#if PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS
     const uint64_t domStart=catalog_trace::nowUs();
 #endif
     const int parseResult = sce::Json::Parser::parse(root, path.c_str());
-#if PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS || PSVITAALIVE_ENABLE_CATALOG_LOAD_METRICS
+#if PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS
     const uint64_t domEnd=catalog_trace::nowUs();
 #endif
     PSVA_TRACE_DURATION("parser_dom_end",domStart,
@@ -545,11 +543,11 @@ bool CatalogParser::parseFile(const std::string& path, std::vector<ui::CatalogIt
         return false;
     }
 
-#if PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS || PSVITAALIVE_ENABLE_CATALOG_LOAD_METRICS
+#if PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS
     const uint64_t conversionStart = catalog_trace::nowUs();
 #endif
     decodeApplications(root, imagePrefix, outItems, zrifIdxFd, zrifWritten);
-#if PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS || PSVITAALIVE_ENABLE_CATALOG_LOAD_METRICS
+#if PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS
     const uint64_t conversionEnd = catalog_trace::nowUs();
 #endif
     PSVA_TRACE_DURATION("parser_conversion_end",conversionStart,
@@ -557,15 +555,10 @@ bool CatalogParser::parseFile(const std::string& path, std::vector<ui::CatalogIt
         " entries="+std::to_string(root.getArray().size()));
     root.clear();
     if (zrifIdxFd >= 0) sceIoClose(zrifIdxFd);
-#if PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS || PSVITAALIVE_ENABLE_CATALOG_LOAD_METRICS
+#if PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS
     const auto done = catalog_trace::nowUs();
-    SceIoStat parsedFile{};
-    const auto fileBytes = sceIoGetstat(path.c_str(), &parsedFile) >= 0
-        ? static_cast<uint64_t>(parsedFile.st_size) : 0ULL;
     diagnostics::log(std::string("[CatalogPerf] parser catalog=") + imagePrefix +
-        " engine=sdk bytes=" + std::to_string(fileBytes) +
-        " total_ms=" + std::to_string((done-traceStarted)/1000ULL) +
-        " dom_ms=" + std::to_string((domEnd-domStart)/1000ULL) +
+        " engine=sdk dom_ms=" + std::to_string((domEnd-domStart)/1000ULL) +
         " convert_ms=" + std::to_string((conversionEnd-conversionStart)/1000ULL) +
         " cleanup_ms=" + std::to_string((done-conversionEnd)/1000ULL) +
         " items=" + std::to_string(outItems.size()));

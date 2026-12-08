@@ -138,5 +138,3 @@ before_normalize = section(worker, "if(normalizeMutex_>=0)sceKernelLockMutex", "
 assert "if(shouldCancel())" in before_normalize and "sceIoRemove(job.path.c_str())" in before_normalize
 assert 'prepareOne(visibleScreenshots.front(),"shot",true)' in ui
 assert "imageCache_->request(url,ns,highPriority,diskOnly)" in prepare
-assert "beginCatalogLoadMeasurement" in ui and "screen.beginCatalogLoadMeasurement();" in main
-assert "[CatalogOpen]" in ui

@@ -1,18 +1,19 @@
 # PSVitaAlive · Technical update, December 8, 2026
 
-This records behavior in `main`, not a new public client release. The physical-device check used the **02.25 test VPK built from `6998404`**. The maintainer reported that downloading and applying the catalog were markedly faster than in the preceding builds, with one brief pause during application. That is an on-device observation, not a frame-time benchmark or a claim that stalls are impossible.
+This records behavior in `main`, not a new public client release. Two distinct physical-device checks used PSVitaAlive 02.25: `6998404` for downloading and applying updates, and `8062155` for opening existing local catalogs with Wi-Fi disabled. The maintainer reported a marked improvement in both. Only the second test has the timings recorded below; there is no matched baseline for a percentage speed-up.
 
 ## Catalog startup and refresh
 
 - The client starts from the validated local catalog when available; browsing can continue while a replacement downloads and is parsed. A failed replacement must not discard the last usable snapshot. The regular Homebrew background refresh uses a single transfer instead of a parallel-range probe; validators from that transfer can be reused without a redundant HEAD.
-- On supported Homebrew snapshots up to **5 MiB**, the native parser uses vendored yyjson in situ and the same application decoder for legacy and compact keys. Oversized or unreadable inputs and fast-path failures retain the SDK parser fallback. This does not change the published schema or replace the parser for the Vita, PSP or PS1 catalogs.
-- The handoff preserves focus and scroll where possible, skips unnecessary sorting of already-ordered records, and defers unrelated startup checks. It does not rebuild the installed-data list on each catalog swap. Navigation keeps the active and last-used decoded catalogs when practical; lower-memory refresh can release inactive vectors without removing the validated files on disk.
+- Homebrew, PSP, PS1 and Vita Games reuse the vendored yyjson in-situ reader with one decoder for legacy and compact keys. The input limits are **5 MiB** for Homebrew/PSP/PS1 and **6.5 MiB** for Vita Games. Games also cap temporary yyjson DOM allocations at **16 MiB**; that figure is not total client RAM. Oversized, unreadable or unsupported snapshots retain the SDK parser fallback. The published schema, platform cover keys, and content-ID zRIF index are unchanged.
+- The loader transfers ownership without copying the whole catalog. After a tab switch, it releases the outgoing payload before decoding the incoming one, leaving **one full catalog in RAM while browsing**. A small Homebrew lookup keeps names and icons available for saved ZIPs. A background refresh may briefly hold two versions of the **same** active catalog so a failed update cannot blank the current view.
+- The handoff preserves focus and scroll where possible, skips unnecessary sorting of already ordered records, and defers unrelated startup checks. It does not rebuild the installed-data list on every swap. An idle worker is woken when a tab requests a catalog, with the previous short polling interval retained as fallback.
 
-Reference commits: [background refresh](https://github.com/VegettoSan/PSVitaAlive/commit/895b620), [handoff](https://github.com/VegettoSan/PSVitaAlive/commit/43c6ab7), [fast parser](https://github.com/VegettoSan/PSVitaAlive/commit/6998404). For regression checks, use `tests/test_catalog_fast_json.cpp`, `tests/test_catalog_memory_policy.cpp`, and `tests/test_catalog_recovery.py`. On a Vita, compare cached and changed-catalog launches and capture `session.log` with `[CatalogPerf]` timing (requires a build configured with `-DPSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS=ON`). Distinguish transfer, parse/save and UI handoff from the visible total.
+Reference changes: [background refresh](https://github.com/VegettoSan/PSVitaAlive/commit/895b620), [handoff](https://github.com/VegettoSan/PSVitaAlive/commit/43c6ab7), [initial fast reader](https://github.com/VegettoSan/PSVitaAlive/commit/6998404), [single-catalog navigation and game readers](https://github.com/VegettoSan/PSVitaAlive/commit/c3bc7528ad599db6c133cd4b920d747e69b26d33). Regression checks: `tests/test_catalog_fast_json.cpp`, `tests/test_catalog_memory_policy.cpp`, `tests/test_catalog_recovery.py`, and `tests/test_update_image_performance.py`.
 
 ## Image scheduling
 
-Images load on demand instead of downloading the entire catalog artwork at startup. On-screen icons and the open detail gallery take priority. Idle browsing can use **up to three** concurrent image downloads; transfers competing with a user download or another protected phase use the more conservative queue policy. Disk-cache reads have their own work path, and normalization remains serialized. A valid icon PNG already within the 128-pixel bound is reused without re-encoding; larger images are reduced, and screenshots retain the separate 384-pixel bound. A changed source URL invalidates only that image slot, not the whole app/cache. See [Image cache](IMAGE_CACHE.md).
+Images load on demand instead of downloading the entire catalog artwork at startup. On-screen icons and the open detail gallery take priority. Idle browsing can use **up to three** concurrent image downloads; transfers competing with a user download or another protected phase use the more conservative queue policy. Disk-cache reads have their own work path, and normalization remains serialized. A valid icon PNG already within the 128-pixel bound is reused without re-encoding; larger images are reduced, and screenshots retain the separate 384-pixel bound. A changed source URL invalidates only that image slot, not the whole app/cache. After switching catalogs, the first visible covers may be read from disk before the L/R debounce expires, once the GPU is safe; misses cannot start HTTP during that early pass. The PS1 cover source migration and regional matching rules are documented in [PS1 cover sources](IMAGE_CACHE.md#ps1-cover-sources).
 
 ## Filters and list presentation
 
@@ -37,26 +38,17 @@ For a taiHEN plugin, preserve the author's required/recommended distinction and 
 
 Regular builds keep the session log and error reports active, including failures in downloads, installs, storage, catalog recovery and community requests. Frame, catalog, image and ZIP performance probes and successful per-request community traces are disabled by default. Enable the CMake option above only when collecting dedicated performance measurements; no extra service calls are introduced.
 
-### Local catalog opens
+### Physical Vita results: cached catalog opens
 
-The Vita client keeps one active full catalog during normal navigation. It hands
-ownership from the loader to the UI without duplicating the full item vector,
-and the loader disposes of the previous tab before decoding the next one. A
-small Homebrew lookup remains for saved ZIP names and icons. A background
-refresh may temporarily keep both versions of the same tab so it can continue
-displaying valid data and recover from a bad update.
+Caches were warmed in the preceding VPK; Wi-Fi was then turned off. Times start at the catalog request, not at the beginning of the app launch. The second observations are repeats after switching away and back.
 
-Vita, PSP, and PS1 now use the same fast reader when within the platform file
-and parser allocation limits; oversized or unsupported snapshots still use
-the SDK reader. Keep the installed-content zRIF sidecar and each platform's
-existing image namespace intact. Visible cached covers can start independently
-of the input debounce, while protecting the GPU and preserving download priority.
+| Catalog | Local data ready | Cards visible | First cached cover |
+| --- | ---: | ---: | --- |
+| Homebrew, startup / return | 0.848 / 0.959 s | 1.479 / 1.319 s | Same frame as the cards |
+| Vita Games, two opens | 1.914 / 1.894 s | 2.302 / 2.285 s | 25 / 67 ms after the cards |
+| PSP, two opens | 0.668 / 0.553 s | 1.000 / 0.872 s | Same frame as the cards |
+| PS1 | 0.350 s | 0.655 s | Not observed |
 
-For on-device measurements, use the separately named catalog measurement CI
-artifact of the same `main` revision (`PSVITAALIVE_ENABLE_CATALOG_LOAD_METRICS`).
-The regular publishable CI artifact leaves the measurement flag off. Test with
-Wi-Fi off and existing caches, opening Homebrew and each game tab, then
-returning to Homebrew. Repeat online to check background updates. The bounded
-`[CatalogLoad]`, `[CatalogPerf]`, and `[CatalogOpen]` timings in `ux0:data/psvitaalive/logs/session.log` distinguish
-local parse/ready, visible grid, covers, and longest frame during opening; they
-do not log network payloads or per-frame activity.
+Vita Games decoded 1,969 entries. Converting records into client items took approximately **1.06 s**; file read and JSON parse took about **0.52 s** and **0.26 s**, respectively. The device used the fast reader for all four catalogs. It did not need to download catalog data. These are absolute times from one device and session, not a before/after benchmark.
+
+The temporary timestamps used to collect this table and their special CI artifact were retired after the check. Regular support logs and the existing opt-in general performance diagnostics are unchanged.

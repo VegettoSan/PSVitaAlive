@@ -82,7 +82,6 @@ private:
     struct SavedZipDisplayRow { std::string id, titleId, name, icon; };
     using SavedZipDisplayIndex = std::vector<SavedZipDisplayRow>;
     std::shared_ptr<const SavedZipDisplayIndex> savedZipDisplay_;
-    uint64_t requestStartedUs_ = 0; // opt-in timing, mutex-owned
     static std::shared_ptr<const SavedZipDisplayIndex> makeSavedZipDisplay(
         ui::CatalogType catalog, const std::vector<ui::CatalogItem>& items);
     static int workerEntry(SceSize args, void* argp);

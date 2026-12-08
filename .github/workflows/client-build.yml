@@ -443,8 +443,7 @@ jobs:
               # -pthread through CMAKE_EXE_LINKER_FLAGS duplicates libpthread with
               # the current GCC 15 VitaSDK image and causes multiple definitions.
               cmake -S . -B build-ci \
-                -DCMAKE_BUILD_TYPE=Release \
-                -DPSVITAALIVE_ENABLE_CATALOG_LOAD_METRICS=OFF
+                -DCMAKE_BUILD_TYPE=Release
               cmake --build build-ci --parallel 2
               test -s build-ci/PSVitaAlive.vpk || {
                 echo "Expected build-ci/PSVitaAlive.vpk was not produced" >&2
@@ -460,58 +459,5 @@ jobs:
         with:
           name: ${{ github.ref == 'refs/heads/main' && 'PSVitaAlive-ui-redesign-' || 'PSVitaAlive-community-preview-' }}${{ github.sha }}
           path: Client PSVitaAlive/build-ci/PSVitaAlive.vpk
-          if-no-files-found: error
-          retention-days: 14
-
-  # Keep the measured VPK on a clean build, separate from the normal
-  # publishable artifact. The explicit marker does not alter release builds.
-  catalog-measurement:
-    if: github.ref == 'refs/heads/main' && contains(github.event.head_commit.message, '[catalog-metrics]')
-    runs-on: ubuntu-latest
-    steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-
-      - name: Prepare and validate the approved UI skin
-        run: |
-          python3 -m venv /tmp/psvitaalive-skin
-          /tmp/psvitaalive-skin/bin/pip install Pillow==12.3.0 CairoSVG==2.8.2
-          /tmp/psvitaalive-skin/bin/python "Client PSVitaAlive/tools/prepare_skin.py"
-
-      - name: Build VPK with local catalog measurements
-        shell: bash
-        run: |
-          set -euo pipefail
-          docker pull vitasdk/vitasdk:2026.08
-          docker run --rm -e GITHUB_REF \
-            -v "$PWD:/workspace" \
-            -w "/workspace/Client PSVitaAlive" \
-            vitasdk/vitasdk:2026.08 \
-            bash -lc '
-              set -euo pipefail
-              cmake -S . -B build-measurement -DCMAKE_BUILD_TYPE=Release -DPSVITAALIVE_ENABLE_CATALOG_LOAD_METRICS=ON
-              cmake --build build-measurement --parallel 2
-              test -s build-measurement/PSVitaAlive.vpk
-            '
-          python3 - <<'PYTHON'
-          import struct
-          import zipfile
-          import zlib
-          with zipfile.ZipFile("Client PSVitaAlive/build-measurement/PSVitaAlive.vpk") as package:
-              eboot = package.read("eboot.bin")
-              for atlas in ("ui_atlas", "icons_atlas", "controls_atlas"):
-                  package.getinfo(f"ui/skin/{atlas}.png")
-          offset = struct.unpack_from("<Q", eboot, 16)[0]
-          program = zlib.decompress(eboot[offset:])
-          for marker in (b"[CatalogLoad]", b"[CatalogOpen]", b"[CatalogPerf] parser"):
-              if marker not in program:
-                  raise SystemExit(f"Measurement engine missing from packaged VPK: {marker!r}")
-          PYTHON
-
-      - name: Upload catalog measurement VPK
-        uses: actions/upload-artifact@v4
-        with:
-          name: PSVitaAlive-catalog-metrics-${{ github.sha }}
-          path: Client PSVitaAlive/build-measurement/PSVitaAlive.vpk
           if-no-files-found: error
           retention-days: 14

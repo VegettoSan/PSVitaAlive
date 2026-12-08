@@ -3205,48 +3205,6 @@ bool FullCatalogScreen::promptTextBlocking(const std::string& initial,
     return true;
 }
 
-void FullCatalogScreen::beginCatalogLoadMeasurement(uint64_t beganUs) {
-#if PSVITAALIVE_ENABLE_CATALOG_LOAD_METRICS
-    catalogLoadBeganUs_ = beganUs ? beganUs : sceKernelGetProcessTimeWide();
-    catalogLoadPreviousFrameUs_ = catalogLoadWorstFrameUs_ = 0;
-    catalogLoadGridDrawn_ = catalogLoadCoverDrawn_ = catalogLoadGridThisFrame_ = catalogLoadCoverThisFrame_ = false;
-#else
-    (void)beganUs;
-#endif
-}
-
-#if PSVITAALIVE_ENABLE_CATALOG_LOAD_METRICS
-void FullCatalogScreen::reportCatalogLoadPresentation() {
-    if (!catalogLoadBeganUs_) return;
-    const auto time = sceKernelGetProcessTimeWide();
-    const bool unobscured = !catalogLoading_ && !startupCatalogInputPending_ &&
-        catalogSplashAlpha_ <= 0.01f && !panelRevealActive() && !installProgressActive_ &&
-        !newsVisible_ && !themeSetupVisible_ &&
-        !essentialPluginsModal_ && !pspSetupModal_ && !pluginRebootModal_ &&
-        !pluginChoiceModal_ && !filterModalOpen_ && !archiveWarningVisible_ &&
-        !reportConfirmVisible_ && !dataRequestConfirmVisible_ && !webQrVisible_ &&
-        !admissionSpaceNotice_.visible && !keyboard_.active() &&
-        installAllPhase_ == InstallAllPhase::Hidden;
-    const bool grid = !catalogLoadGridDrawn_ && unobscured && catalogLoadGridThisFrame_;
-    const bool cover = !catalogLoadCoverDrawn_ && unobscured && catalogLoadCoverThisFrame_;
-    if (catalogLoadPreviousFrameUs_)
-        catalogLoadWorstFrameUs_ = std::max(catalogLoadWorstFrameUs_, time - catalogLoadPreviousFrameUs_);
-    const bool timeout = time - catalogLoadBeganUs_ >= 12000000ULL;
-    if (!grid && !cover && !timeout && catalogError_.empty()) return;
-    const char* stage = grid && cover ? "grid_and_cover_presented" : grid ? "grid_presented" :
-        cover ? "cover_presented" : !catalogError_.empty() ? "catalog_failed" :
-        catalogLoadGridDrawn_ ? "cover_timeout" : "grid_timeout";
-    diagnostics::log(std::string("[CatalogOpen] phase=") + stage +
-        " catalog=" + catalogName(state_.catalog) +
-        " ms=" + std::to_string((time - catalogLoadBeganUs_) / 1000ULL) +
-        " worst_frame_ms=" + std::to_string(catalogLoadWorstFrameUs_ / 1000ULL));
-    catalogLoadGridDrawn_ |= grid;
-    catalogLoadCoverDrawn_ |= cover;
-    if (timeout || !catalogError_.empty() || (catalogLoadGridDrawn_ && catalogLoadCoverDrawn_))
-        catalogLoadBeganUs_ = 0;
-}
-#endif
-
 void FullCatalogScreen::setCatalogItems(std::vector<CatalogItem>items){
     const uint64_t traceBegin=psvitaalive::catalog_trace::nowUs();
     PSVA_TRACE_EVENT("ui_set_items_begin",
@@ -5483,8 +5441,6 @@ void FullCatalogScreen::changeCatalog(int d){
     if(catalogLoading_||installProgressActive_||isTransitioning())return;
     if(catalogSwitchCooldownFrames_>0)return;
 
-    const uint64_t switchStartedUs=sceKernelGetProcessTimeWide();
-
     // Drain any pending texture frees before switching (do not soft-skip the input).
     if(!deferredFreeTextures_.empty()){
         vita2d_wait_rendering_done();
@@ -5525,7 +5481,6 @@ void FullCatalogScreen::changeCatalog(int d){
     }
 
     // Accepted request: now update the visible navigation state.
-    beginCatalogLoadMeasurement(switchStartedUs);
     catalogLoadingLabel_=catalogName(n);
     catalogLoadingCurrent_=0;
     catalogLoadingTotal_=0;
@@ -9328,27 +9283,27 @@ void FullCatalogScreen::drawImageLoadingPlaceholder(const std::string& url, cons
     }
 }
 
-bool FullCatalogScreen::drawImage(const std::string& url, const std::string& ns, int x, int y, int w, int h) {
+void FullCatalogScreen::drawImage(const std::string& url, const std::string& ns, int x, int y, int w, int h) {
     if (!imageCache_ || url.empty()) {
         vita2d_draw_rectangle(x, y, w, h, SURFACE2);
-        return false;
+        return;
     }
     if (ns == "shot") {
         const int clipTop = HEADER_H + TABS_H + DETAIL_HEADER_H;
         const int clipBottom = SCREEN_H - FOOTER_H;
-        if (y + h <= clipTop || y >= clipBottom) return false;
+        if (y + h <= clipTop || y >= clipBottom) return;
     }
 
     if(mediaTexturesSuspended_){
         vita2d_draw_rectangle(x,y,w,h,SURFACE2);
-        return false;
+        return;
     }
 
     // Resolve path without enqueueing. Downloads are only started from prepareVisibleTextures.
     const std::string path = imageCache_->pathFor(url, ns);
     if (path.empty()) {
         vita2d_draw_rectangle(x, y, w, h, SURFACE2);
-        return false;
+        return;
     }
 
     // Fast path: once a GPU texture exists, draw it without locking ImageCache
@@ -9357,25 +9312,24 @@ bool FullCatalogScreen::drawImage(const std::string& url, const std::string& ns,
     if (it == textures_.end() || !it->second) {
         if (imageCache_->isFailed(path)) {
             vita2d_draw_rectangle(x, y, w, h, SURFACE2);
-            return false;
+            return;
         }
         if (!imageCache_->isReady(path)) {
             drawImageLoadingPlaceholder(url, ns, x, y, w, h);
-            return false;
+            return;
         }
         // The file is ready on disk; prepareVisibleTextures will decode at most
         // one new GPU texture per frame. Keep the placeholder until then.
         drawImageLoadingPlaceholder(url, ns, x, y, w, h);
-        return false;
+        return;
     }
     vita2d_draw_rectangle(x, y, w, h, SURFACE2);
     touchTexture(path);
     vita2d_texture* t = it->second;
     float tw = (float)vita2d_texture_get_width(t), th = (float)vita2d_texture_get_height(t);
-    if (tw <= 0 || th <= 0) return false;
+    if (tw <= 0 || th <= 0) return;
     float sc = std::min((float)w / tw, (float)h / th), dw = tw * sc, dh = th * sc;
     vita2d_draw_texture_scale(t, x + (w - dw) / 2.0f, y + (h - dh) / 2.0f, sc, sc);
-    return true;
 }
 
 float FullCatalogScreen::focusPulse() const {
@@ -10294,16 +10248,7 @@ void FullCatalogScreen::drawCatalogCard(const CatalogItem&it,int idx,int x,int y
     const bool compact = h < 125;
     int is = compact ? 64 : 80;
     const int imageX=x+10+ox, imageY=y+(compact?8:10)+oy;
-#if PSVITAALIVE_ENABLE_CATALOG_LOAD_METRICS
-    if(catalogLoadBeganUs_ && cardL<cardR && cardT<cardB)
-        catalogLoadGridThisFrame_=true;
-    const bool coverDrawn=drawImage(!it.icon.empty()?it.icon:it.cover,"app",imageX,imageY,is,is);
-    if(catalogLoadBeganUs_ && !catalogLoadCoverDrawn_ && coverDrawn &&
-       imageX < cardR && imageX+is > cardL && imageY < cardB && imageY+is > cardT)
-        catalogLoadCoverThisFrame_=true;
-#else
     drawImage(!it.icon.empty()?it.icon:it.cover,"app",imageX,imageY,is,is);
-#endif
 
     // Probe once per card and reserve the top-right status badge before drawing the title.
     // This keeps localized status text from ever covering the app name.
@@ -16907,24 +16852,11 @@ void FullCatalogScreen::draw(){
         return;
     }
     switch(state_.mode){case UiMode::FULL_CATALOG:
-#if PSVITAALIVE_ENABLE_CATALOG_LOAD_METRICS
-        catalogLoadGridThisFrame_=catalogLoadCoverThisFrame_=false;
-#endif
         drawFullCatalog();
-#if PSVITAALIVE_ENABLE_CATALOG_LOAD_METRICS
-        reportCatalogLoadPresentation();
-#endif
         break;
     case UiMode::OPENING_DETAIL:drawOpeningDetail();break;case UiMode::SPLIT_DETAIL:drawSplitDetail();break;case UiMode::CLOSING_DETAIL:drawClosingDetail();break;case UiMode::SETTINGS:drawSettings();break;}}bool FullCatalogScreen::updateAndDraw(){
     if(!ready_)return false;
     const uint64_t frameStartUs = psvitaalive::catalog_trace::nowUs();
-#if PSVITAALIVE_ENABLE_CATALOG_LOAD_METRICS
-    if(catalogLoadBeganUs_){
-        if(catalogLoadPreviousFrameUs_)
-            catalogLoadWorstFrameUs_=std::max(catalogLoadWorstFrameUs_,frameStartUs-catalogLoadPreviousFrameUs_);
-        catalogLoadPreviousFrameUs_=frameStartUs;
-    }
-#endif
     if (!retiredCatalogItems_.empty() || !retiredFilteredItems_.empty()) {
         const auto withinBudget = [&] {
             return psvitaalive::catalog_trace::nowUs() - frameStartUs < 1000ULL;

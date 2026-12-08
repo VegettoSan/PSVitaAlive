@@ -197,10 +197,6 @@ bool CatalogManager::request(ui::CatalogType catalog, bool forceNetwork,
         return false;
     }
 
-#if PSVITAALIVE_ENABLE_CATALOG_LOAD_METRICS
-    requestStartedUs_ = catalog_trace::nowUs();
-    const size_t retiredCount = retiredItems_.size();
-#endif
     ++requestGeneration_;
     status_.state = State::Loading;
     status_.catalog = catalog;
@@ -216,11 +212,6 @@ bool CatalogManager::request(ui::CatalogType catalog, bool forceNetwork,
     requestedCatalog_ = catalog;
     sceKernelUnlockMutex(mutex_, 1);
     if(requestWake_>=0)sceKernelSignalSema(requestWake_,1);
-#if PSVITAALIVE_ENABLE_CATALOG_LOAD_METRICS
-    diagnostics::log(std::string("[CatalogLoad] stage=request catalog=") + label(catalog) +
-                     " retired_items=" + std::to_string(retiredCount) +
-                     " force_network=" + (forceNetwork ? "1" : "0"));
-#endif
     return true;
 }
 
@@ -699,9 +690,6 @@ int CatalogManager::workerMain() {
         bool forceNetwork = false;
         unsigned gen = 0;
         std::vector<ui::CatalogItem> retired;
-#if PSVITAALIVE_ENABLE_CATALOG_LOAD_METRICS
-        uint64_t requestStartedUs = 0;
-#endif
 
         sceKernelLockMutex(mutex_, 1, nullptr);
         if (requestPending_) {
@@ -714,9 +702,6 @@ int CatalogManager::workerMain() {
             haveRequest = true;
             workerOperationActive_ = true;
             retired.swap(retiredItems_);
-#if PSVITAALIVE_ENABLE_CATALOG_LOAD_METRICS
-            requestStartedUs = requestStartedUs_;
-#endif
             status_.state = State::Loading;
             status_.catalog = catalog;
             status_.label = label(catalog);
@@ -752,13 +737,6 @@ int CatalogManager::workerMain() {
         // This is the previous UI catalog, not another cached snapshot.
         // Free its strings before decoding the next catalog, outside the lock.
         std::vector<ui::CatalogItem>().swap(retired);
-#if PSVITAALIVE_ENABLE_CATALOG_LOAD_METRICS
-        auto logReady = [&](const char* stage, size_t items) {
-            diagnostics::log(std::string("[CatalogLoad] stage=") + stage +
-                " catalog=" + label(catalog) + " items=" + std::to_string(items) +
-                " request_ms=" + std::to_string((catalog_trace::nowUs() - requestStartedUs) / 1000ULL));
-        };
-#endif
 
         PSVA_TRACE_EVENT("worker_request",std::string("catalog=")+label(catalog)+
             " gen="+std::to_string(gen));
@@ -785,17 +763,11 @@ int CatalogManager::workerMain() {
                              " items=" + std::to_string(diskItems.size()));
             {
                 auto display = makeSavedZipDisplay(catalog, diskItems);
-#if PSVITAALIVE_ENABLE_CATALOG_LOAD_METRICS
-                const auto count = diskItems.size();
-#endif
                 sceKernelLockMutex(mutex_, 1, nullptr);
                 if (!(requestPending_ || catalog != requestedCatalog_ || gen != requestGeneration_)) {
                     publishReady(catalog, diskItems, "Using cached catalog", true, display);
                 }
                 sceKernelUnlockMutex(mutex_, 1);
-#if PSVITAALIVE_ENABLE_CATALOG_LOAD_METRICS
-                if (diskItems.empty()) logReady("disk_ready", count);
-#endif
             }
 
             if (isStale()) continue;
@@ -815,9 +787,6 @@ int CatalogManager::workerMain() {
             if (trySoftNetworkRefresh(catalog, fresh, gen) && !fresh.empty()) {
                 if (isStale()) continue;
                 auto display = makeSavedZipDisplay(catalog, fresh);
-#if PSVITAALIVE_ENABLE_CATALOG_LOAD_METRICS
-                const auto count = fresh.size();
-#endif
                 sceKernelLockMutex(mutex_, 1, nullptr);
                 if (!(requestPending_ || catalog != requestedCatalog_ || gen != requestGeneration_)) {
                     publishReady(catalog, fresh, "Catalog updated", false, display);
@@ -825,9 +794,6 @@ int CatalogManager::workerMain() {
                                      label(catalog));
                 }
                 sceKernelUnlockMutex(mutex_, 1);
-#if PSVITAALIVE_ENABLE_CATALOG_LOAD_METRICS
-                if (fresh.empty()) logReady("network_swap", count);
-#endif
             } else {
                 sceKernelLockMutex(mutex_, 1, nullptr);
                 if (!requestPending_ && catalog == requestedCatalog_ && gen == requestGeneration_) {
@@ -855,9 +821,6 @@ int CatalogManager::workerMain() {
         }
 
         auto display = ok ? makeSavedZipDisplay(catalog, loaded) : nullptr;
-#if PSVITAALIVE_ENABLE_CATALOG_LOAD_METRICS
-        const auto count = loaded.size();
-#endif
         sceKernelLockMutex(mutex_, 1, nullptr);
         if (requestPending_ || catalog != requestedCatalog_ || gen != requestGeneration_) {
             diagnostics::log(std::string("[CatalogManager] discard stale result for ") + label(catalog));
@@ -871,9 +834,6 @@ int CatalogManager::workerMain() {
             continue;
         }
 
-#if PSVITAALIVE_ENABLE_CATALOG_LOAD_METRICS
-        const bool downloaded = status_.refreshPhase == RefreshPhase::Updated;
-#endif
         if (ok) {
             publishReady(catalog, loaded, ::psvitaalive::L(::psvitaalive::TextId::CatalogReadyMsg), false, display);
         } else {
@@ -885,9 +845,6 @@ int CatalogManager::workerMain() {
             status_.refreshPhase = RefreshPhase::None;
         }
         sceKernelUnlockMutex(mutex_, 1);
-#if PSVITAALIVE_ENABLE_CATALOG_LOAD_METRICS
-        logReady(ok ? (downloaded ? "network_ready" : "cache_fallback") : "failed", count);
-#endif
     }
     return 0;
 }

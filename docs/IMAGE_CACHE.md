@@ -8,6 +8,31 @@
 
 The [technical update](TECHNICAL_UPDATE_20261208.md#image-scheduling) covers the current three-lane ceiling during idle browsing, gallery priority, independent disk reads and the no-reencode path for suitable PNGs. Protected transfers still use the more conservative policy. The older hardware and maintenance evidence below remains historical.
 
+## PS1 cover sources
+
+The native Vita client reads PS1 covers from the `cv` fields in
+[`catalog_ps1_games.json`](../catalog_ps1_games.json). Most point straight to the
+[Libretro PlayStation box-art repository](https://github.com/libretro-thumbnails/Sony_-_PlayStation/tree/a92f384c16df4d022a4450c82847ef0d2dcd4175/Named_Boxarts),
+pinned to an exact revision. This avoids the old thumbnail endpoint that
+returned 404 for files still present upstream. Images remain on the upstream
+host; PSVitaAlive does not bundle or mirror the artwork.
+
+For an existing mapping, match the URL's decoded filename to an exact
+`Named_Boxarts/` path: punctuation, case, region and disc/edition suffixes
+matter. If the mapping itself is wrong, corroborate the catalog's regional
+Title ID and the game's name before selecting an alternative. An original
+disc serial and a digital store Title ID are not interchangeable. A
+multi-region card currently has one cover, so its image depicts one of its
+available editions, not every regional variant. Never change Title IDs or
+download/install metadata simply to match a cover.
+
+To check an update, verify the exact path in the upstream tree, download a
+sample over HTTPS, check that it is actually an image, and test a refreshed
+catalog on-device. To update the images in PSVitaAlive, refresh the PS1
+catalog online. Its existing `PS1` resource keys stay stable: only a cover
+whose URL changed gets a new cache path. No VPK or global cache reset is
+required for the source migration.
+
 ## Goals
 
 The image cache is designed around PS Vita constraints:
