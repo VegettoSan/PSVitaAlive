@@ -16,19 +16,19 @@
   "v": "1.27",
   "vd": "2026-09-17",
   "sz": 14587916,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-weather/icon0.png",
+  "ic": "https://archive.org/download/psvitaalive-vita-weather/icon0.png",
   "su": "https://github.com/reallootfury/vita-weather",
   "rp": "https://github.com/reallootfury/vita-weather/releases/tag/v1.27",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/reallootfury/vita-weather/releases/download/v1.27/vita-weather.vpk",
+      "u": "https://archive.org/download/psvitaalive-vita-weather/vita-weather%20v1.27.vpk",
       "sz": 14587916,
       "rec": true
     }
   ],
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-weather/icon0.png"
+    "https://archive.org/download/psvitaalive-vita-weather/icon0.png"
   ]
 }
