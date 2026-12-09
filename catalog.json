@@ -1,5 +1,87 @@
 [
   {
+    "id": "dementoforvita",
+    "tid": "HGRD00001",
+    "n": "Haunting Ground",
+    "d": "Unofficial PS Vita port of Haunting Ground (PS2), built on OpenHuey. No game data included: requires your own USA copy (DATA.CVM + SLUS_210.75). Beta.",
+    "ld": "Port experimental (beta) de Haunting Ground (PS2) para o PS Vita, feito sobre o OpenHuey (GPL-3). **Nenhum dado do jogo vem junto**: você precisa da sua própria cópia do jogo (versão americana, SLUS-21075).",
+    "aids": [
+      "fenixfelix"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- ⚠️ No game data included. You need your own copy of the game (USA, SLUS-21075).\n- From your own game ISO, copy to ux0:data/hg/:\n- No game data included. Put your own DATA.CVM and SLUS_210.75 (USA disc) in ux0:data/hg/,",
+    "st": "Archive",
+    "v": "0.1.1-beta",
+    "vd": "2026-12-09",
+    "sz": 2517262,
+    "ic": "https://archive.org/download/psvitaalive-dementoforvita/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-dementoforvita/shot_01.png",
+      "https://archive.org/download/psvitaalive-dementoforvita/shot_02.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1476210074",
+    "su": "https://github.com/fenixfelix/DEMENTOforVITA",
+    "rp": "https://github.com/fenixfelix/DEMENTOforVITA/releases/tag/v0.1.0-beta",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/fenixfelix/DEMENTOforVITA"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/fenixfelix/DEMENTOforVITA/releases/download/v0.1.1-beta/HauntingGround_Vita_v0.1.1-beta.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "novelreader",
+    "tid": "NVRD00001",
+    "n": "NovelReader",
+    "d": "A native PS Vita homebrew app for reading",
+    "ld": "NovelReader is a native PS Vita homebrew app for reading Unicode text, DRM-free EPUBs, and downloaded web novels. It supports offline reading, illustrations, saved progress, bookmarks, and English text-to-speech. The current source version is",
+    "aids": [
+      "basitalitech"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "ebook-reader"
+    ],
+    "req": "- Storage for the app, books, and downloads.\n- Wi-Fi for online browsing, chapter downloads, and update checks. Local reading and narration work offline.\n- Select the VPK in VitaShell and install it. The package requests extended filesystem access for reading and saving on user storage.\n- Copy supported books to ux0:data/NovelReader/books/, or another folder on ux0:.\n- Import saves references to files; it does not copy or move the originals. The browser currently exposes ux0: only and does not scan directories recursively.",
+    "st": "Archive",
+    "v": "0.9.0",
+    "vd": "2026-12-09",
+    "sz": 6906585,
+    "ic": "https://archive.org/download/psvitaalive-novelreader/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-novelreader/shot_01.png",
+      "https://archive.org/download/psvitaalive-novelreader/shot_02.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1449183753",
+    "su": "https://github.com/basitalitech/NovelReader",
+    "rp": "https://github.com/basitalitech/NovelReader/releases/tag/v0.8.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/basitalitech/NovelReader"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/basitalitech/NovelReader/releases/download/v0.9.0/NovelReader.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "phantasy-star-zero",
     "tid": "PSZD00001",
     "n": "Phantasy Star Zero",
@@ -31,6 +113,46 @@
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-phantasy-star-zero/phantasy-star-zero%20v0.9.0.vpk",
         "sz": 4509660,
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "psvitahub",
+    "tid": "PSVITAHUB",
+    "n": "PS Vita Hub",
+    "d": "PS Vita Hub — Modern PS5-inspired Homebrew & Store Client for PlayStation Vita",
+    "ld": "Cliente homebrew moderno de nueva generación para **PlayStation Vita** basado en los catálogos de **PSVitaAlive**, renderizado de forma nativa a **960×544 / 60 FPS** con aceleración por hardware (**VitaGL**).",
+    "aids": [
+      "gt5juanpiquer-star"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "homebrew-store"
+    ],
+    "req": "- After installing or updating to PS Vita Hub v1.0.0, you MUST reboot your PS Vita once so SceShell loads the updated 64-bit ur0:tai/psvitahub_daemon.suprx daemon (ZIP64 >2 GB extraction, LiveArea C2 error suppression, and SceShell uninstall fallback).",
+    "st": "Archive",
+    "v": "1.4.0",
+    "vd": "2026-12-09",
+    "sz": 3721600,
+    "ic": "https://archive.org/download/psvitaalive-psvitahub/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-psvitahub/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1475355096",
+    "su": "https://github.com/gt5juanpiquer-star/PSVitaHub",
+    "rp": "https://github.com/gt5juanpiquer-star/PSVitaHub/releases/tag/v1.0.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/gt5juanpiquer-star/PSVitaHub"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/gt5juanpiquer-star/PSVitaHub/releases/download/v1.4.0/PSVitaHub.vpk",
         "rec": true
       }
     ]
@@ -4616,46 +4738,6 @@
     ]
   },
   {
-    "id": "psvitahub",
-    "tid": "PSVITAHUB",
-    "n": "PS Vita Hub",
-    "d": "PS Vita Hub — Modern PS5-inspired Homebrew & Store Client for PlayStation Vita",
-    "ld": "Cliente homebrew moderno de nueva generación para **PlayStation Vita** basado en los catálogos de **PSVitaAlive**, renderizado de forma nativa a **960×544 / 60 FPS** con aceleración por hardware (**VitaGL**).",
-    "aids": [
-      "gt5juanpiquer-star"
-    ],
-    "cid": "utilities",
-    "sids": [
-      "homebrew-store"
-    ],
-    "req": "- After installing or updating to PS Vita Hub v1.0.0, you MUST reboot your PS Vita once so SceShell loads the updated 64-bit ur0:tai/psvitahub_daemon.suprx daemon (ZIP64 >2 GB extraction, LiveArea C2 error suppression, and SceShell uninstall fallback).",
-    "st": "Archive",
-    "v": "1.3.5",
-    "vd": "2026-12-03",
-    "sz": 3576686,
-    "ic": "https://archive.org/download/psvitaalive-psvitahub/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-psvitahub/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1475355096",
-    "su": "https://github.com/gt5juanpiquer-star/PSVitaHub",
-    "rp": "https://github.com/gt5juanpiquer-star/PSVitaHub/releases/tag/v1.0.0",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/gt5juanpiquer-star/PSVitaHub"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-psvitahub/psvitahub%20v1.3.5.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
     "id": "subahibi-psvita",
     "tid": "SHBI00001",
     "n": "Subahibi",
@@ -6237,47 +6319,6 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://github.com/joyrider3774/blockdude_embedded/releases/download/v1.0/Vita_Blockdude.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
-    "id": "dementoforvita",
-    "tid": "HGRD00001",
-    "n": "Haunting Ground",
-    "d": "Unofficial PS Vita port of Haunting Ground (PS2), built on OpenHuey. No game data included: requires your own USA copy (DATA.CVM + SLUS_210.75). Beta.",
-    "ld": "Port experimental (beta) de Haunting Ground (PS2) para o PS Vita, feito sobre o OpenHuey (GPL-3). **Nenhum dado do jogo vem junto**: você precisa da sua própria cópia do jogo (versão americana, SLUS-21075).",
-    "aids": [
-      "fenixfelix"
-    ],
-    "cid": "ports",
-    "sids": [
-      "other"
-    ],
-    "req": "- ⚠️ No game data included. You need your own copy of the game (USA, SLUS-21075).\n- From your own game ISO, copy to ux0:data/hg/:\n- No game data included. Put your own DATA.CVM and SLUS_210.75 (USA disc) in ux0:data/hg/,",
-    "st": "Archive",
-    "v": "0.1.0-beta",
-    "vd": "2026-11-29",
-    "sz": 2542962,
-    "ic": "https://archive.org/download/psvitaalive-dementoforvita/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-dementoforvita/shot_01.png",
-      "https://archive.org/download/psvitaalive-dementoforvita/shot_02.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1476210074",
-    "su": "https://github.com/fenixfelix/DEMENTOforVITA",
-    "rp": "https://github.com/fenixfelix/DEMENTOforVITA/releases/tag/v0.1.0-beta",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/fenixfelix/DEMENTOforVITA"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-dementoforvita/dementoforvita%20v0.1.0-beta.vpk",
         "rec": true
       }
     ]
@@ -11306,47 +11347,6 @@
     "ss": [
       "https://archive.org/download/meteor-vii-vita/shot_0.png",
       "https://archive.org/download/meteor-vii-vita/shot_1.png"
-    ]
-  },
-  {
-    "id": "novelreader",
-    "tid": "NVRD00001",
-    "n": "NovelReader",
-    "d": "A native PS Vita homebrew app for reading",
-    "ld": "NovelReader is a native PS Vita homebrew app for reading Unicode text, DRM-free EPUBs, and downloaded web novels. It supports offline reading, illustrations, saved progress, bookmarks, and English text-to-speech. The current source version is",
-    "aids": [
-      "basitalitech"
-    ],
-    "cid": "utilities",
-    "sids": [
-      "ebook-reader"
-    ],
-    "req": "- Storage for the app, books, and downloads.\n- Wi-Fi for online browsing, chapter downloads, and update checks. Local reading and narration work offline.\n- Select the VPK in VitaShell and install it. The package requests extended filesystem access for reading and saving on user storage.\n- Copy supported books to ux0:data/NovelReader/books/, or another folder on ux0:.\n- Import saves references to files; it does not copy or move the originals. The browser currently exposes ux0: only and does not scan directories recursively.",
-    "st": "Archive",
-    "v": "0.8.0",
-    "vd": "2026-11-16",
-    "sz": 6854887,
-    "ic": "https://archive.org/download/psvitaalive-novelreader/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-novelreader/shot_01.png",
-      "https://archive.org/download/psvitaalive-novelreader/shot_02.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1449183753",
-    "su": "https://github.com/basitalitech/NovelReader",
-    "rp": "https://github.com/basitalitech/NovelReader/releases/tag/v0.8.0",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/basitalitech/NovelReader"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-novelreader/novelreader%20v0.8.0.vpk",
-        "rec": true
-      }
     ]
   },
   {
