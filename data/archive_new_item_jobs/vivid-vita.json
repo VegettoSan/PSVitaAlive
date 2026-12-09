@@ -1,0 +1,44 @@
+{
+  "app_id": "vivid-vita",
+  "identifier": "psvitaalive-vivid-vita",
+  "source_url": "https://github.com/isage/vivid/releases/download/v1.1/vivid.vpk",
+  "files": {
+    "vivid-vita v1.1.vpk": {
+      "size": 779354,
+      "md5": "37b25256c892f712e52861ec0af77920",
+      "sha256": "e05f4f2c79c3971ee478d7da942acf774acc8c0b9aa43a25c19d81189cd9eb69"
+    },
+    "icon0.png": {
+      "size": 6686,
+      "md5": "e0549b29f5eb788b0177c063f0f07f02",
+      "sha256": "c01e574952c138b1493aaa86877e06cd554ed975dbd1c7e606deecb7437afde9"
+    },
+    "SOURCES.txt": {
+      "size": 370,
+      "md5": "14a7974525d40035d43f3c7f3365cbca",
+      "sha256": "cd089d8b364f3f2a9255cce9d346d0b09a66d999aff9dfb2b716f5439f268b44"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vivid-vita/icon0.png": "icon0.png"
+  },
+  "attempted": [
+    "vivid-vita v1.1.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-09T04:00:04+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "VVID00001",
+    "name": "ViViD",
+    "search_title": "ViViD",
+    "version": "1.1",
+    "repo": "isage/vivid",
+    "tag": "v1.1",
+    "asset": "vivid.vpk",
+    "url": "https://github.com/isage/vivid/releases/download/v1.1/vivid.vpk",
+    "size": 779354,
+    "sha256": "e05f4f2c79c3971ee478d7da942acf774acc8c0b9aa43a25c19d81189cd9eb69",
+    "creator": "isage"
+  }
+}
