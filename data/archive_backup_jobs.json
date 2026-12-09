@@ -36,18 +36,6 @@
       "title_id": "VITAFORGE",
       "sha256": "86a29731f11c86f271088b9d9c0d1986a6bb99f4a6029be369e1ca4fe4f3156c",
       "md5": "9781b216f4b4f4962ceb6ab78b1ff9de"
-    },
-    "psvitahub": {
-      "version": "1.4.0",
-      "source_url": "https://github.com/gt5juanpiquer-star/PSVitaHub/releases/download/v1.4.0/PSVitaHub.vpk",
-      "archive_identifier": "psvitaalive-psvitahub",
-      "filename": "psvitahub v1.4.0.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-09T17:28:39+00:00",
-      "size_bytes": 3721600,
-      "title_id": "PSVITAHUB",
-      "sha256": "f54fb25cff2385dda484f1da8a2e48afa6577ce2c754035ee1d3a7eb591008f6",
-      "md5": "17b15920bffe819ce06b264d5ef79d47"
     }
   },
   "superseded": {
