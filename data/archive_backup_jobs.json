@@ -36,18 +36,6 @@
       "title_id": "VITAFORGE",
       "sha256": "86a29731f11c86f271088b9d9c0d1986a6bb99f4a6029be369e1ca4fe4f3156c",
       "md5": "9781b216f4b4f4962ceb6ab78b1ff9de"
-    },
-    "dementoforvita": {
-      "version": "0.1.1-beta",
-      "source_url": "https://github.com/fenixfelix/DEMENTOforVITA/releases/download/v0.1.1-beta/HauntingGround_Vita_v0.1.1-beta.vpk",
-      "archive_identifier": "psvitaalive-dementoforvita",
-      "filename": "dementoforvita v0.1.1-beta.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-09T17:27:12+00:00",
-      "size_bytes": 2517262,
-      "title_id": "HGRD00001",
-      "sha256": "77dc666a15b2748dc5421b61598b91968ea62c4194cdf6ca4d78d1ac6fca1a0d",
-      "md5": "6473bcd120fffba43be3e83920b820d6"
     }
   },
   "superseded": {
