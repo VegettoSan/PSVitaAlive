@@ -16,10 +16,10 @@
   "v": "1.00",
   "vd": "2018-01-20",
   "sz": 2872597,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/yakzee-vita/icon0.png",
+  "ic": "https://archive.org/download/psvitaalive-yakzee-vita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/dragaron/Yakzee/v1.00/screenshot01.jpg",
-    "https://raw.githubusercontent.com/dragaron/Yakzee/v1.00/screenshot02.jpg"
+    "https://archive.org/download/psvitaalive-yakzee-vita/shot_01.jpg",
+    "https://archive.org/download/psvitaalive-yakzee-vita/shot_02.jpg"
   ],
   "su": "https://github.com/dragaron/Yakzee",
   "rp": "https://github.com/dragaron/Yakzee/releases/tag/v1.00",
@@ -27,7 +27,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/dragaron/Yakzee/releases/download/v1.00/Yakzee.vpk",
+      "u": "https://archive.org/download/psvitaalive-yakzee-vita/yakzee-vita%20v1.00.vpk",
       "sz": 2872597,
       "rec": true
     }
