@@ -1,0 +1,44 @@
+{
+  "app_id": "vita-weather",
+  "identifier": "psvitaalive-vita-weather",
+  "source_url": "https://github.com/reallootfury/vita-weather/releases/download/v1.27/vita-weather.vpk",
+  "files": {
+    "vita-weather v1.27.vpk": {
+      "size": 14587916,
+      "md5": "22382e4e8a2d151cefddf24ea6c3eb7c",
+      "sha256": "22f310c0ceb2da4330e1340ff05ddfaa4a7d650d98f422a3c637c1d428a5927d"
+    },
+    "icon0.png": {
+      "size": 4951,
+      "md5": "cde318f1239856576b4721221bd914ff",
+      "sha256": "35bc78ed195bd0a30ea46118c138351befb30d99bad83a1b07f38a364f5d207a"
+    },
+    "SOURCES.txt": {
+      "size": 438,
+      "md5": "062150c7943964cd6011348e1a4baa65",
+      "sha256": "f36dbb8af1c7306125465ae4eb790d55f73f116f0ac7b2e0e924fe7c9e68f2e3"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-weather/icon0.png": "icon0.png"
+  },
+  "attempted": [
+    "vita-weather v1.27.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-09T03:57:24+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "VWEA00001",
+    "name": "Vita Weather",
+    "search_title": "Vita Weather",
+    "version": "1.27",
+    "repo": "reallootfury/vita-weather",
+    "tag": "v1.27",
+    "asset": "vita-weather.vpk",
+    "url": "https://github.com/reallootfury/vita-weather/releases/download/v1.27/vita-weather.vpk",
+    "size": 14587916,
+    "sha256": "22f310c0ceb2da4330e1340ff05ddfaa4a7d650d98f422a3c637c1d428a5927d",
+    "creator": "reallootfury"
+  }
+}
