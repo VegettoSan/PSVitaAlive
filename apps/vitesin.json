@@ -1,0 +1,32 @@
+{
+  "id": "vitesin",
+  "tid": "VIT000001",
+  "n": "Vitesin",
+  "d": "Test the PS Vita's inputs.",
+  "ld": "Check controls and motion sensors, including gyroscope and accelerometer readings.",
+  "aids": [
+    "isage"
+  ],
+  "cid": "utilities",
+  "sids": [],
+  "req": "Install on a homebrew-enabled PS Vita.",
+  "st": "Verified",
+  "v": "1.1",
+  "vd": "2024-02-04",
+  "sz": 628530,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitesin/icon0.png",
+  "ss": [
+    "https://raw.githubusercontent.com/isage/vitesin/v1.1/2023-05-29-100621.png"
+  ],
+  "su": "https://github.com/isage/vitesin",
+  "rp": "https://github.com/isage/vitesin/releases/tag/v1.1",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/isage/vitesin/releases/download/v1.1/vitesin.vpk",
+      "sz": 628530,
+      "rec": true
+    }
+  ]
+}

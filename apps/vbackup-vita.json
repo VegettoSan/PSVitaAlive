@@ -1,0 +1,32 @@
+{
+  "id": "vbackup-vita",
+  "tid": "GRVA00020",
+  "n": "VBackup",
+  "d": "Back up Vita applications and saves.",
+  "ld": "Create and manage local application and save backups on PS Vita.",
+  "aids": [
+    "graphenect"
+  ],
+  "cid": "utilities",
+  "sids": [],
+  "req": "Install on a homebrew-enabled PS Vita.",
+  "st": "Verified",
+  "v": "1.03",
+  "vd": "2022-06-25",
+  "sz": 314428,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vbackup-vita/icon0.png",
+  "ss": [
+    "https://raw.githubusercontent.com/GrapheneCt/VBackup/v1.03/VBackup/CONTENTS/sce_sys/pic0.png"
+  ],
+  "su": "https://github.com/GrapheneCt/VBackup",
+  "rp": "https://github.com/GrapheneCt/VBackup/releases/tag/v1.03",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/GrapheneCt/VBackup/releases/download/v1.03/VBackup.vpk",
+      "sz": 314428,
+      "rec": true
+    }
+  ]
+}

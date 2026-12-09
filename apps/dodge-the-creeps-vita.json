@@ -1,0 +1,35 @@
+{
+  "id": "dodge-the-creeps-vita",
+  "tid": "GDDC40001",
+  "n": "Dodge the Creeps",
+  "d": "Godot's 2D dodge-and-survive demo on PS Vita.",
+  "ld": "Avoid waves of enemies and survive as long as possible in this Vita build of the Godot demo.",
+  "aids": [
+    "wolff"
+  ],
+  "cid": "games",
+  "sids": [],
+  "req": "Install on a homebrew-enabled PS Vita.",
+  "st": "Verified",
+  "v": "0.1.1",
+  "vd": "2026-10-13",
+  "sz": 32332444,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dodge-the-creeps-vita/icon0.png",
+  "ss": [
+    "https://raw.githubusercontent.com/WolffsRoom/DodgeTheCreeps-PSVita/v0.1.1/assets/prints/2026-10-13-030730-125858.png",
+    "https://raw.githubusercontent.com/WolffsRoom/DodgeTheCreeps-PSVita/v0.1.1/assets/prints/2026-10-13-030732-845114.png",
+    "https://raw.githubusercontent.com/WolffsRoom/DodgeTheCreeps-PSVita/v0.1.1/assets/prints/2026-10-13-030736-649110.png",
+    "https://raw.githubusercontent.com/WolffsRoom/DodgeTheCreeps-PSVita/v0.1.1/assets/prints/2026-10-13-030748-394306.png"
+  ],
+  "su": "https://github.com/WolffsRoom/DodgeTheCreeps-PSVita",
+  "rp": "https://github.com/WolffsRoom/DodgeTheCreeps-PSVita/releases/tag/v0.1.1",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/WolffsRoom/DodgeTheCreeps-PSVita/releases/download/v0.1.1/dodge_the_creeps_vita.vpk",
+      "sz": 32332444,
+      "rec": true
+    }
+  ]
+}

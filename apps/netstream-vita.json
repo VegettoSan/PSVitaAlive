@@ -1,0 +1,34 @@
+{
+  "id": "netstream-vita",
+  "tid": "GRVA00024",
+  "n": "NetStream",
+  "d": "Video player for streaming and local playback.",
+  "ld": "Play compatible online video or open media from HTTP, FTP or local storage.",
+  "aids": [
+    "graphenect"
+  ],
+  "cid": "media",
+  "sids": [
+    "streaming"
+  ],
+  "req": "Internet or local network access when streaming.",
+  "st": "Verified",
+  "v": "3.35",
+  "vd": "2026-04-23",
+  "sz": 4279238,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/netstream-vita/icon0.png",
+  "ss": [
+    "https://raw.githubusercontent.com/GrapheneCt/NetStream/v3.35/demo.png"
+  ],
+  "su": "https://github.com/GrapheneCt/NetStream",
+  "rp": "https://github.com/GrapheneCt/NetStream/releases/tag/v3.35",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/GrapheneCt/NetStream/releases/download/v3.35/NetStream.vpk",
+      "sz": 4279238,
+      "rec": true
+    }
+  ]
+}
