@@ -120,7 +120,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/dadcapgamer/EmuStation/releases/download/v0.9.3/EmuStation.vpk",
+        "u": "https://archive.org/download/psvitaalive-emustation/emustation%20v0.9.3.vpk",
         "rec": true
       }
     ]
@@ -151,7 +151,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/fthdgn-gh/Engstrom/releases/download/v0.2.0/engstrom-0.2.0-vita.vpk",
+        "u": "https://archive.org/download/psvitaalive-engstrom/engstrom%20v0.2.0.vpk",
         "sz": 7436356,
         "rec": true
       }
