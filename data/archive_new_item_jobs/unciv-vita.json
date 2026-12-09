@@ -1,0 +1,44 @@
+{
+  "app_id": "unciv-vita",
+  "identifier": "psvitaalive-unciv-vita",
+  "source_url": "https://github.com/JAKLI78/Unciv_ps_vita/releases/download/0.1/Unciv_0.1.vpk",
+  "files": {
+    "unciv-vita v0.1.vpk": {
+      "size": 78368580,
+      "md5": "9d2b1bcb7578a5391075508acd830c04",
+      "sha256": "2eecb2e44cd8b7899a32685327eda3071587aa66e6cb633e1165a158a6e817e5"
+    },
+    "icon0.png": {
+      "size": 5630,
+      "md5": "8a4635ada291fdaef57137cfa1d10bb2",
+      "sha256": "32a625ee97facfb61808af8af8b20c479e4e8f6f669f5fb6dd94b60f6758ead7"
+    },
+    "SOURCES.txt": {
+      "size": 403,
+      "md5": "b98097960c4ea938e96344c934f0ba07",
+      "sha256": "8ed451377330c3c9375f26d5778e8a40941b263362a5781cbbcc53a9f4afefab"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/unciv-vita/icon0.png": "icon0.png"
+  },
+  "attempted": [
+    "unciv-vita v0.1.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-09T03:53:26+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "UNCV00001",
+    "name": "Unciv",
+    "search_title": "Unciv",
+    "version": "0.1",
+    "repo": "JAKLI78/Unciv_ps_vita",
+    "tag": "0.1",
+    "asset": "Unciv_0.1.vpk",
+    "url": "https://github.com/JAKLI78/Unciv_ps_vita/releases/download/0.1/Unciv_0.1.vpk",
+    "size": 78368580,
+    "sha256": "2eecb2e44cd8b7899a32685327eda3071587aa66e6cb633e1165a158a6e817e5",
+    "creator": "JAKLI78"
+  }
+}
