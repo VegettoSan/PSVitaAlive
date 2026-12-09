@@ -16,19 +16,19 @@
   "v": "1.0.0",
   "vd": "2026-10-09",
   "sz": 1888949,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/trax-music-player/icon0.png",
+  "ic": "https://archive.org/download/psvitaalive-trax-music-player/icon0.png",
   "su": "https://github.com/traxpsp/traxpsp",
   "rp": "https://github.com/traxpsp/traxpsp/releases/tag/1.0.0",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/traxpsp/traxpsp/releases/download/1.0.0/TRAX.vpk",
+      "u": "https://archive.org/download/psvitaalive-trax-music-player/trax-music-player%20v1.0.0.vpk",
       "sz": 1888949,
       "rec": true
     }
   ],
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/trax-music-player/icon0.png"
+    "https://archive.org/download/psvitaalive-trax-music-player/icon0.png"
   ]
 }
