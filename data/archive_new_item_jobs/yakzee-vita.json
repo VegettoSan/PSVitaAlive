@@ -35,7 +35,8 @@
     "https://raw.githubusercontent.com/dragaron/Yakzee/v1.00/screenshot02.jpg": "shot_02.jpg"
   },
   "attempted": [
-    "yakzee-vita v1.00.vpk"
+    "yakzee-vita v1.00.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-09T05:54:09+00:00",
