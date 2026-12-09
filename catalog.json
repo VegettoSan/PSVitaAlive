@@ -35,7 +35,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/dadcapgamer/Cutscene/releases/download/v0.9.3/Cutscene.vpk",
+        "u": "https://archive.org/download/psvitaalive-cutscene/cutscene%20v0.9.3.vpk",
         "rec": true
       }
     ]
@@ -10372,20 +10372,20 @@
     "v": "0.1",
     "vd": "2026-11-19",
     "sz": 78368580,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/unciv-vita/icon0.png",
+    "ic": "https://archive.org/download/psvitaalive-unciv-vita/icon0.png",
     "su": "https://github.com/JAKLI78/Unciv_ps_vita",
     "rp": "https://github.com/JAKLI78/Unciv_ps_vita/releases/tag/0.1",
     "l": [
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/JAKLI78/Unciv_ps_vita/releases/download/0.1/Unciv_0.1.vpk",
+        "u": "https://archive.org/download/psvitaalive-unciv-vita/unciv-vita%20v0.1.vpk",
         "sz": 78368580,
         "rec": true
       }
     ],
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/unciv-vita/icon0.png"
+      "https://archive.org/download/psvitaalive-unciv-vita/icon0.png"
     ]
   },
   {
@@ -20489,20 +20489,20 @@
     "v": "1.0.0",
     "vd": "2026-10-09",
     "sz": 1888949,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/trax-music-player/icon0.png",
+    "ic": "https://archive.org/download/psvitaalive-trax-music-player/icon0.png",
     "su": "https://github.com/traxpsp/traxpsp",
     "rp": "https://github.com/traxpsp/traxpsp/releases/tag/1.0.0",
     "l": [
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/traxpsp/traxpsp/releases/download/1.0.0/TRAX.vpk",
+        "u": "https://archive.org/download/psvitaalive-trax-music-player/trax-music-player%20v1.0.0.vpk",
         "sz": 1888949,
         "rec": true
       }
     ],
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/trax-music-player/icon0.png"
+      "https://archive.org/download/psvitaalive-trax-music-player/icon0.png"
     ]
   },
   {
@@ -22440,20 +22440,20 @@
     "v": "1.27",
     "vd": "2026-09-17",
     "sz": 14587916,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-weather/icon0.png",
+    "ic": "https://archive.org/download/psvitaalive-vita-weather/icon0.png",
     "su": "https://github.com/reallootfury/vita-weather",
     "rp": "https://github.com/reallootfury/vita-weather/releases/tag/v1.27",
     "l": [
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/reallootfury/vita-weather/releases/download/v1.27/vita-weather.vpk",
+        "u": "https://archive.org/download/psvitaalive-vita-weather/vita-weather%20v1.27.vpk",
         "sz": 14587916,
         "rec": true
       }
     ],
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-weather/icon0.png"
+      "https://archive.org/download/psvitaalive-vita-weather/icon0.png"
     ]
   },
   {
