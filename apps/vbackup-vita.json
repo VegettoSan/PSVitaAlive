@@ -16,9 +16,9 @@
   "v": "1.03",
   "vd": "2022-06-25",
   "sz": 314428,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vbackup-vita/icon0.png",
+  "ic": "https://archive.org/download/psvitaalive-vbackup-vita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/GrapheneCt/VBackup/v1.03/VBackup/CONTENTS/sce_sys/pic0.png"
+    "https://archive.org/download/psvitaalive-vbackup-vita/shot_01.png"
   ],
   "su": "https://github.com/GrapheneCt/VBackup",
   "rp": "https://github.com/GrapheneCt/VBackup/releases/tag/v1.03",
@@ -26,7 +26,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/GrapheneCt/VBackup/releases/download/v1.03/VBackup.vpk",
+      "u": "https://archive.org/download/psvitaalive-vbackup-vita/vbackup-vita%20v1.03.vpk",
       "sz": 314428,
       "rec": true
     }
