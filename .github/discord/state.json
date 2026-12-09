@@ -1383,6 +1383,9 @@
     "FTPK07004": {
       "version": "v.0.9"
     },
+    "FTPSZILLA": {
+      "version": "0.90"
+    },
     "FTPV00001": {
       "version": "1.0.0"
     },
@@ -1421,6 +1424,9 @@
     },
     "GDBOYGXDM": {
       "version": "1.0"
+    },
+    "GDDC40001": {
+      "version": "0.1.1"
     },
     "GDOT00001": {
       "version": "3.5-rc5-vita1"
@@ -1541,6 +1547,12 @@
     },
     "GRILOK001": {
       "version": "v.1.0"
+    },
+    "GRVA00020": {
+      "version": "1.03"
+    },
+    "GRVA00024": {
+      "version": "3.35"
     },
     "GRVG00001": {
       "version": "1.1"
@@ -3945,6 +3957,9 @@
     "TRACPLAYR": {
       "version": "1"
     },
+    "TRAX00001": {
+      "version": "1.0.0"
+    },
     "TRBO00001": {
       "version": "v1.02"
     },
@@ -4028,6 +4043,9 @@
     },
     "UMKT00003": {
       "version": "1.0.0"
+    },
+    "UNCV00001": {
+      "version": "0.1"
     },
     "UNREALT99": {
       "version": "v.0.8"
@@ -4181,6 +4199,9 @@
     },
     "VISN00001": {
       "version": "build-19"
+    },
+    "VIT000001": {
+      "version": "1.1"
     },
     "VITABOOKS": {
       "version": "v.1.0"
@@ -4458,8 +4479,14 @@
     "VUSC00001": {
       "version": "01.30"
     },
+    "VVID00001": {
+      "version": "1.1"
+    },
     "VWAV00001": {
       "version": "v1.0.0-stable"
+    },
+    "VWEA00001": {
+      "version": "1.27"
     },
     "VXMB00001": {
       "version": "1.10.2"
@@ -4619,6 +4646,9 @@
     },
     "XYZZ00003": {
       "version": "v.1.0"
+    },
+    "YAKZEE000": {
+      "version": "1.00"
     },
     "YARDLINGS": {
       "version": "v.1.1"
