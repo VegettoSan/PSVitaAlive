@@ -35,7 +35,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/fenixfelix/DEMENTOforVITA/releases/download/v0.1.1-beta/HauntingGround_Vita_v0.1.1-beta.vpk",
+        "u": "https://archive.org/download/psvitaalive-dementoforvita/dementoforvita%20v0.1.1-beta.vpk",
         "rec": true
       }
     ]
@@ -76,7 +76,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/basitalitech/NovelReader/releases/download/v0.9.0/NovelReader.vpk",
+        "u": "https://archive.org/download/psvitaalive-novelreader/novelreader%20v0.9.0.vpk",
         "rec": true
       }
     ]
@@ -152,7 +152,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/gt5juanpiquer-star/PSVitaHub/releases/download/v1.4.0/PSVitaHub.vpk",
+        "u": "https://archive.org/download/psvitaalive-psvitahub/psvitahub%20v1.4.0.vpk",
         "rec": true
       }
     ]
