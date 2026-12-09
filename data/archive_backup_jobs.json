@@ -36,6 +36,18 @@
       "title_id": "VITAFORGE",
       "sha256": "86a29731f11c86f271088b9d9c0d1986a6bb99f4a6029be369e1ca4fe4f3156c",
       "md5": "9781b216f4b4f4962ceb6ab78b1ff9de"
+    },
+    "phantasy-star-zero": {
+      "version": "0.9.0",
+      "source_url": "https://github.com/kion-dgl/psz-decomp/releases/download/v0.9.0/psz-decomp-v0.9.0-vita.vpk",
+      "archive_identifier": "psvitaalive-phantasy-star-zero",
+      "filename": "phantasy-star-zero v0.9.0.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-09T05:44:33+00:00",
+      "size_bytes": 4509660,
+      "title_id": "PSZD00001",
+      "sha256": "ce12e23e9943ed2be04209995f22fe2361a1f43bcd59511c07f2a9e54ec0e909",
+      "md5": "0c6f174d7a981efd3e6360d63994158f"
     }
   },
   "superseded": {
