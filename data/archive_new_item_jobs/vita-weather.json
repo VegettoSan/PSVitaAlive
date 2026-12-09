@@ -23,7 +23,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-weather/icon0.png": "icon0.png"
   },
   "attempted": [
-    "vita-weather v1.27.vpk"
+    "vita-weather v1.27.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-09T03:57:24+00:00",
