@@ -36,18 +36,6 @@
       "title_id": "VITAFORGE",
       "sha256": "86a29731f11c86f271088b9d9c0d1986a6bb99f4a6029be369e1ca4fe4f3156c",
       "md5": "9781b216f4b4f4962ceb6ab78b1ff9de"
-    },
-    "novelreader": {
-      "version": "0.9.0",
-      "source_url": "https://github.com/basitalitech/NovelReader/releases/download/v0.9.0/NovelReader.vpk",
-      "archive_identifier": "psvitaalive-novelreader",
-      "filename": "novelreader v0.9.0.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-09T17:30:15+00:00",
-      "size_bytes": 6906585,
-      "title_id": "NVRD00001",
-      "sha256": "d19c36c37e4fe6afe1c217faa78136ca26619d6b398756ecaea79b155c6ff6ae",
-      "md5": "25be98cbab579e744568bd5ab70e2d54"
     }
   },
   "superseded": {
