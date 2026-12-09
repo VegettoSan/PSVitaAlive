@@ -37,18 +37,6 @@
       "sha256": "86a29731f11c86f271088b9d9c0d1986a6bb99f4a6029be369e1ca4fe4f3156c",
       "md5": "9781b216f4b4f4962ceb6ab78b1ff9de"
     },
-    "gh-vita": {
-      "version": "0.3.0",
-      "source_url": "https://github.com/irxd/guitar-hero-vita/releases/download/v0.3.0/ghvita-v0.3.0.vpk",
-      "archive_identifier": "guitar-hero-ps2-ps-vita",
-      "filename": "gh-vita v0.3.0.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-09T03:01:03+00:00",
-      "size_bytes": 4525605,
-      "title_id": "GHVT00001",
-      "sha256": "ed9f290c94136aefc960e5e770a0d24c20305bea69da897900198780e5f0a191",
-      "md5": "eaef11118a4c9c1b1dbefd5467f2172a"
-    },
     "nfs-underground-2": {
       "version": "0.9.6",
       "source_url": "https://github.com/danos-x5/NFSUG2_VITA/releases/download/v0.9.6/NFSU2VITA.vpk",
