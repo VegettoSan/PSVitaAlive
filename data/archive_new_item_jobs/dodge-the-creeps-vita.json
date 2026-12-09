@@ -1,0 +1,68 @@
+{
+  "app_id": "dodge-the-creeps-vita",
+  "identifier": "psvitaalive-dodge-the-creeps-vita",
+  "source_url": "https://github.com/WolffsRoom/DodgeTheCreeps-PSVita/releases/download/v0.1.1/dodge_the_creeps_vita.vpk",
+  "files": {
+    "dodge-the-creeps-vita v0.1.1.vpk": {
+      "size": 32332444,
+      "md5": "33ed07dfe74dcb1c9cb6dfd330ab2366",
+      "sha256": "35496534fe4cb86ee532d84ce533bf2ecb6e0a1217e8bcfa4531dca4ef77dea2"
+    },
+    "icon0.png": {
+      "size": 1765,
+      "md5": "4c811f1423887db3fb6d3a2445c7df19",
+      "sha256": "4355b50ec29aa15e2f3da80157073398349d14bf352c04699651a4745c3e7dcc"
+    },
+    "shot_01.png": {
+      "size": 10745,
+      "md5": "52adeb2cdedec703b87c6bd79b1a2f93",
+      "sha256": "0879d52bc0e760c2a87410433334aca858c4618fc19e257bbb7b8524c375fe2f"
+    },
+    "shot_02.png": {
+      "size": 14518,
+      "md5": "c7254ce5be470fb91afd9754bb3227c4",
+      "sha256": "a13884306d36d0afe75d565daee920e0e1d017883ee42bf00d2b1178ca4c06c9"
+    },
+    "shot_03.png": {
+      "size": 33739,
+      "md5": "ad00b2d3100a1ef550059b13b6406dec",
+      "sha256": "e6f882d266991a55b8e47006105408d494805b35da3a13f77a6ddec594cf44c3"
+    },
+    "shot_04.png": {
+      "size": 29429,
+      "md5": "13071b404585d6e0efc5051778481dd9",
+      "sha256": "29dffa21ad8942347f3abc1816f6be00e5ca7eab353c1c24c9b9e4f465a66c1d"
+    },
+    "SOURCES.txt": {
+      "size": 1002,
+      "md5": "1c3377f13eda01112b7f903a56edff71",
+      "sha256": "d29349db95223e5f618a41a765dc1fbf44f667839f12f1ae2c63c1da05fe4194"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dodge-the-creeps-vita/icon0.png": "icon0.png",
+    "https://raw.githubusercontent.com/WolffsRoom/DodgeTheCreeps-PSVita/v0.1.1/assets/prints/2026-10-13-030730-125858.png": "shot_01.png",
+    "https://raw.githubusercontent.com/WolffsRoom/DodgeTheCreeps-PSVita/v0.1.1/assets/prints/2026-10-13-030732-845114.png": "shot_02.png",
+    "https://raw.githubusercontent.com/WolffsRoom/DodgeTheCreeps-PSVita/v0.1.1/assets/prints/2026-10-13-030736-649110.png": "shot_03.png",
+    "https://raw.githubusercontent.com/WolffsRoom/DodgeTheCreeps-PSVita/v0.1.1/assets/prints/2026-10-13-030748-394306.png": "shot_04.png"
+  },
+  "attempted": [
+    "dodge-the-creeps-vita v0.1.1.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-09T05:48:02+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "GDDC40001",
+    "name": "Dodge the Creeps",
+    "search_title": "Dodge the Creeps",
+    "version": "0.1.1",
+    "repo": "WolffsRoom/DodgeTheCreeps-PSVita",
+    "tag": "v0.1.1",
+    "asset": "dodge_the_creeps_vita.vpk",
+    "url": "https://github.com/WolffsRoom/DodgeTheCreeps-PSVita/releases/download/v0.1.1/dodge_the_creeps_vita.vpk",
+    "size": 32332444,
+    "sha256": "35496534fe4cb86ee532d84ce533bf2ecb6e0a1217e8bcfa4531dca4ef77dea2",
+    "creator": "WolffsRoom"
+  }
+}
