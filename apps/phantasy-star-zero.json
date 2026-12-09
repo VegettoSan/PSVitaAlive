@@ -11,10 +11,10 @@
   "sids": [
     "rpg"
   ],
-  "v": "0.8.0",
-  "vd": "2026-12-07",
+  "v": "0.9.0",
+  "vd": "2026-12-09",
   "req": "Install the VPK with VitaShell. Copy your own North American Phantasy Star 0 (USA) Nintendo DS ROM (game code C24E) to ux0:data/psz/psz-us.nds. European and Japanese ROMs are not supported. No Nintendo DS BIOS or libshacccg.suprx is required.",
-  "sz": 4496736,
+  "sz": 4509660,
   "st": "Verified",
   "su": "https://github.com/kion-dgl/psz-decomp",
   "rp": "https://github.com/kion-dgl/psz-decomp/releases/tag/v0.8.0",
@@ -28,8 +28,8 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-phantasy-star-zero/phantasy-star-zero%20v0.8.0.vpk",
-      "sz": 4496736,
+      "u": "https://github.com/kion-dgl/psz-decomp/releases/download/v0.9.0/psz-decomp-v0.9.0-vita.vpk",
+      "sz": 4509660,
       "rec": true
     }
   ]
