@@ -13,9 +13,9 @@
   ],
   "req": "- ⚠️ No game data included. You need your own copy of the game (USA, SLUS-21075).\n- From your own game ISO, copy to ux0:data/hg/:\n- No game data included. Put your own DATA.CVM and SLUS_210.75 (USA disc) in ux0:data/hg/,",
   "st": "Archive",
-  "v": "0.1.0-beta",
-  "vd": "2026-11-29",
-  "sz": 2542962,
+  "v": "0.1.1-beta",
+  "vd": "2026-12-09",
+  "sz": 2517262,
   "ic": "https://archive.org/download/psvitaalive-dementoforvita/icon0.png",
   "ss": [
     "https://archive.org/download/psvitaalive-dementoforvita/shot_01.png",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-dementoforvita/dementoforvita%20v0.1.0-beta.vpk",
+      "u": "https://github.com/fenixfelix/DEMENTOforVITA/releases/download/v0.1.1-beta/HauntingGround_Vita_v0.1.1-beta.vpk",
       "rec": true
     }
   ]
