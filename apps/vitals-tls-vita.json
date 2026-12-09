@@ -15,9 +15,9 @@
   ],
   "req": "Requires a PS Vita on firmware 3.60 or 3.65 with taiHEN. Follow the developer's installation instructions.",
   "st": "Verified",
-  "v": "2.4",
-  "vd": "2026-12-07",
-  "sz": 3910370,
+  "v": "2.5",
+  "vd": "2026-12-08",
+  "sz": 3911529,
   "ic": "https://archive.org/download/psvitaalive-vitals-tls-vita/icon0.png",
   "su": "https://github.com/nyirsh/vitals",
   "rp": "https://github.com/nyirsh/vitals/releases/tag/2.4",
@@ -25,8 +25,8 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-vitals-tls-vita/vitals-tls-vita%20v2.4.vpk",
-      "sz": 3910370,
+      "u": "https://github.com/nyirsh/vitals/releases/download/2.5/psv-vitals-app.vpk",
+      "sz": 3911529,
       "rec": true
     }
   ],

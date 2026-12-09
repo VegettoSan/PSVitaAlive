@@ -14,17 +14,17 @@
     "strategy",
     "source-port"
   ],
-  "v": "1.1.0",
+  "v": "1.3.0",
   "vd": "2026-12-08",
   "req": "- libshacccg.suprx\n- Launch the game. The first boot converts the data (a few minutes, with a progress bar).\n-",
-  "sz": 2758471,
+  "sz": 2762753,
   "st": "Verified",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/Botarguirix/ValdisStoryVita/releases/download/v1.1.0/vsvita_1.1.0.vpk",
-      "sz": 2758471,
+      "u": "https://github.com/Botarguirix/ValdisStoryVita/releases/download/v1.3.0/vsvita_1.3.0.vpk",
+      "sz": 2762753,
       "rec": true
     },
     {
