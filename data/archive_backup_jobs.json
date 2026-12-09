@@ -36,18 +36,6 @@
       "title_id": "VITAFORGE",
       "sha256": "86a29731f11c86f271088b9d9c0d1986a6bb99f4a6029be369e1ca4fe4f3156c",
       "md5": "9781b216f4b4f4962ceb6ab78b1ff9de"
-    },
-    "emustation": {
-      "version": "0.9.3",
-      "source_url": "https://github.com/dadcapgamer/EmuStation/releases/download/v0.9.3/EmuStation.vpk",
-      "archive_identifier": "psvitaalive-emustation",
-      "filename": "emustation v0.9.3.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-09T20:58:39+00:00",
-      "size_bytes": 41525848,
-      "title_id": "EMUS00001",
-      "sha256": "aafb23642a3fa911b4c3a36ec26caaf796158e17e08c057fbd00cca325e2e0dc",
-      "md5": "1492887dea879eefe1249dd3ca1448f8"
     }
   },
   "superseded": {
