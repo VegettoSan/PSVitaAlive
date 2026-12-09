@@ -1,0 +1,46 @@
+{
+  "id": "kvita",
+  "tid": "KVIT00001",
+  "n": "KVita",
+  "d": "Unofficial Kick client: live streams up to 720p60, live chat, podcast mode, drops and predictions.",
+  "ld": "Cliente no oficial de Kick para PS Vita / Unofficial Kick client for PS Vita.\n\n- Directos en 360p / 480p / 720p (hasta 60 fps) con decodificación por hardware; calidad preferente y cambio rápido dentro de cada directo.\n- Chat en vivo con emotes, insignias y menciones resaltadas.\n- Modo podcast (solo audio) con chat opcional y temporizador.\n- Favoritos en lista o cuadrícula con miniaturas y avisos cuando un favorito entra en directo.\n- Cuenta de Kick opcional: escribir en el chat, drops (progreso y reclamar), predicciones e importar los canales que sigues.\n- Temas oscuro/claro, 5 colores de acento y 7 idiomas.\n\nProyecto de fans sin fines de lucro, no asociado a Kick. Fan-made, non-commercial, not affiliated with Kick.",
+  "aids": [
+    "daezepam"
+  ],
+  "cid": "media",
+  "sids": [
+    "streaming",
+    "video-player"
+  ],
+  "v": "1.2.0",
+  "vd": "2026-12-09",
+  "req": "- Homebrew-enabled PS Vita / PS TV (HENkaku / Ensō) and Wi-Fi.\n- Account features are optional and use your kick.com browser session (session_token); read the security notes in the README before linking. Use at your own risk.",
+  "sz": 3359550,
+  "st": "Verified",
+  "ic": "https://raw.githubusercontent.com/Daezepam/KVita/main/assets/sce_sys/icon0.png",
+  "ss": [
+    "https://raw.githubusercontent.com/Daezepam/KVita/main/docs/screenshots/favoritos.png"
+  ],
+  "su": "https://github.com/Daezepam/KVita",
+  "rp": "https://github.com/Daezepam/KVita/releases/tag/v1.2.0",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/Daezepam/KVita/releases/download/v1.2.0/KVita.vpk",
+      "sz": 3359550,
+      "rec": true
+    },
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/Daezepam/KVita"
+    },
+    {
+      "t": "Documentation",
+      "n": "README",
+      "u": "https://github.com/Daezepam/KVita#readme"
+    }
+  ],
+  "t": "homebrew"
+}

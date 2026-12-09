@@ -1,0 +1,15 @@
+{
+  "id": "daezepam",
+  "n": "Daezepam",
+  "av": "https://github.com/Daezepam.png",
+  "b": "Developer of KVita, an unofficial Kick client for PS Vita.",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/Daezepam",
+      "rec": true
+    }
+  ],
+  "ic": "https://github.com/Daezepam.png"
+}
