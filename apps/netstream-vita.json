@@ -16,9 +16,9 @@
   "v": "3.35",
   "vd": "2026-04-23",
   "sz": 4279238,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/netstream-vita/icon0.png",
+  "ic": "https://archive.org/download/psvitaalive-netstream-vita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/GrapheneCt/NetStream/v3.35/demo.png"
+    "https://archive.org/download/psvitaalive-netstream-vita/shot_01.png"
   ],
   "su": "https://github.com/GrapheneCt/NetStream",
   "rp": "https://github.com/GrapheneCt/NetStream/releases/tag/v3.35",
@@ -26,7 +26,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/GrapheneCt/NetStream/releases/download/v3.35/NetStream.vpk",
+      "u": "https://archive.org/download/psvitaalive-netstream-vita/netstream-vita%20v3.35.vpk",
       "sz": 4279238,
       "rec": true
     }
