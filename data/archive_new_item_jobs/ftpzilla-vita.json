@@ -1,0 +1,56 @@
+{
+  "app_id": "ftpzilla-vita",
+  "identifier": "psvitaalive-ftpzilla-vita",
+  "source_url": "https://github.com/DavisDev/FtpzillaVita/releases/download/0.90/FtpzillaVita.vpk",
+  "files": {
+    "ftpzilla-vita v0.90.vpk": {
+      "size": 2117248,
+      "md5": "a8f34bc7a38ed2d0c893d6c95fcdfe44",
+      "sha256": "c263e46c3c50002d37c821a4d468927d8ba44bcf7380755efc0ef452916c51b5"
+    },
+    "icon0.png": {
+      "size": 3441,
+      "md5": "c0036dc69bbf3457268bcbacd936ae8e",
+      "sha256": "eeef48c47fe6c5cfa59af3b6149b23fbaec793f82b5df0aa5995fd97572d760c"
+    },
+    "shot_01.png": {
+      "size": 154027,
+      "md5": "38ed79f2530c64e8b128e82e7a33e922",
+      "sha256": "0de60dd18a0768048d55932cb1bba2b6f07cc757b7265f634eef64351dd8aa3f"
+    },
+    "shot_02.png": {
+      "size": 116175,
+      "md5": "18eea1d8af38a7ea0c6f7d5cf2bb3852",
+      "sha256": "7fb036b5ef1be45084eddc21df84325fbfa252ccb2ca54e09c140ddc0ef3472f"
+    },
+    "SOURCES.txt": {
+      "size": 597,
+      "md5": "a04d122fe5744bf67089444131b7a324",
+      "sha256": "fc9691c954b3194c1a6b66f226bcf451fbc827f7ba6324572053ef49eb995dec"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ftpzilla-vita/icon0.png": "icon0.png",
+    "https://raw.githubusercontent.com/DavisDev/FtpzillaVita/0.90/preview_1.png": "shot_01.png",
+    "https://raw.githubusercontent.com/DavisDev/FtpzillaVita/0.90/preview_2.png": "shot_02.png"
+  },
+  "attempted": [
+    "ftpzilla-vita v0.90.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-09T05:50:49+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "FTPSZILLA",
+    "name": "FTPzilla Vita",
+    "search_title": "FTPzilla Vita",
+    "version": "0.90",
+    "repo": "DavisDev/FtpzillaVita",
+    "tag": "0.90",
+    "asset": "FtpzillaVita.vpk",
+    "url": "https://github.com/DavisDev/FtpzillaVita/releases/download/0.90/FtpzillaVita.vpk",
+    "size": 2117248,
+    "sha256": "c263e46c3c50002d37c821a4d468927d8ba44bcf7380755efc0ef452916c51b5",
+    "creator": "DavisDev"
+  }
+}
