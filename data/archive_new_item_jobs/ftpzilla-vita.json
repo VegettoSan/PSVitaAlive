@@ -36,7 +36,8 @@
   },
   "attempted": [
     "ftpzilla-vita v0.90.vpk",
-    "icon0.png"
+    "icon0.png",
+    "shot_01.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-09T05:50:49+00:00",
