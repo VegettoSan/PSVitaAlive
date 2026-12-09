@@ -11,6 +11,7 @@
 #include "psp_pkg_unpack.h"
 #include "storage/storage_manager.hpp"
 #include "diagnostic_logger.hpp"
+#include "performance_diagnostics.hpp"
 
 #include <psp2/kernel/clib.h>
 #include <psp2/io/fcntl.h>
@@ -219,14 +220,15 @@ InstallDispatchResult InstallDispatcher::installFile(
                 }
                 char installed[512];
                 installed[0] = 0;
+#if PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS
                 diagnostics::log(std::string("[InstallDispatcher] Adrenaline PKG unpack begin path=") + path);
+#endif
                 const int asIso = (pspMediaFormat_ == PspMediaFormat::Iso) ? 1 : 0;
                 // PKG unpacker chooses the final file name; expose its real target folder.
                 g_pkg2zipInstallPath = std::string(AppSettings::toString(directStorage))
                     + "pspemu/" + (asIso ? "ISO/" : "PSP/GAME/");
                 diagnostics::log(std::string("[InstallDispatcher] Adrenaline media format=") +
                     AppSettings::toString(pspMediaFormat_));
-                diagnostics::log("[InstallDispatcher] calling psp_pkg_unpack_to_pspemu");
                 g_pkg2zipProgressFn = onProgress;
                 pkg2zip_set_progress_callback(psvitaalive_pkg2zip_progress);
                 if (onProgress) {
@@ -244,7 +246,9 @@ InstallDispatchResult InstallDispatcher::installFile(
                 pkg2zip_set_progress_callback(nullptr);
                 g_pkg2zipProgressFn = InstallDispatchProgressFn();
                 g_pkg2zipInstallPath.clear();
+#if PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS
                 diagnostics::log(std::string("[InstallDispatcher] unpack returned ") + std::to_string(ur));
+#endif
                 if (ur != 0) {
                     const char* err = pkg2zip_last_error();
                     setError(err && err[0] ? err : ::psvitaalive::L(::psvitaalive::TextId::InstMsgInstallationFailed));

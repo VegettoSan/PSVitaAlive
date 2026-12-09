@@ -4,6 +4,7 @@
 #include "network/transfer_speed_policy.hpp"
 
 #include "diagnostic_logger.hpp"
+#include "performance_diagnostics.hpp"
 #include "storage/storage_manager.hpp"
 
 #include <curl/curl.h>
@@ -348,7 +349,9 @@ static bool joinParts(
     SceUID dst = sceIoOpen(base.c_str(), SCE_O_WRONLY | SCE_O_APPEND, 0777);
     if (dst < 0) return false;
     bool ok = true;
+#if PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS
     const uint64_t joinStartedUs = sceKernelGetProcessTimeWide();
+#endif
     uint64_t joinedSinceYield = 0;
     for (size_t i = 1; i < partCount && ok; ++i) {
         const std::string file = partPath(base, i);
@@ -372,8 +375,10 @@ static bool joinParts(
         if (ok && !preservePartsUntilComplete) sceIoRemove(file.c_str());
     }
     sceIoClose(dst);
+#if PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS
     diagnostics::log(std::string("[HTTP] ranges appended elapsed_ms=") +
                      std::to_string((sceKernelGetProcessTimeWide() - joinStartedUs) / 1000ULL));
+#endif
     SceIoStat stat{};
     if (!ok || sceIoGetstat(base.c_str(), &stat) < 0 ||
         static_cast<uint64_t>(stat.st_size) != total) return false;
@@ -636,29 +641,14 @@ ParallelArchiveOutcome downloadArchiveRanges(
                     if (sonyPspHttp ? (!reached || url != reached) :
                         !usableArchiveFinalUrl(reached, isDirectHttp(url), archiveOnly))
                         p.rangeError = true;
-                    // Lightweight one-shot per-range telemetry. This runs AFTER
-                    // curl_multi finishes; there is no logging inside onWrite()
-                    // or inside the network polling loop.
-                    const char* peerIp = nullptr;
-                    double elapsedSec = 0.0;
-                    double ttfbSec = 0.0;
-                    curl_easy_getinfo(p.easy, CURLINFO_PRIMARY_IP, &peerIp);
-                    curl_easy_getinfo(p.easy, CURLINFO_TOTAL_TIME, &elapsedSec);
-                    curl_easy_getinfo(p.easy, CURLINFO_STARTTRANSFER_TIME, &ttfbSec);
-                    const unsigned long long bps = elapsedSec > 0.0
-                        ? static_cast<unsigned long long>(p.received / elapsedSec) : 0ULL;
-                    char detail[650];
-                    sceClibSnprintf(detail, sizeof(detail),
-                        "[HTTP] range_diag part=%u bytes=%llu http=%ld curl=%d elapsed_ms=%llu ttfb_ms=%llu avg_Bps=%llu ip=%s effective=%.220s",
-                        static_cast<unsigned>(&p - parts.data()),
-                        (unsigned long long)p.received,
-                        p.status, static_cast<int>(p.code),
-                        (unsigned long long)(elapsedSec * 1000.0),
-                        (unsigned long long)(ttfbSec * 1000.0),
-                        bps,
-                        peerIp ? peerIp : "-",
-                        reached ? reached : "-");
-                    diagnostics::log(detail);
+                    // Keep failed-range status for support without logging the URL or peer IP.
+                    if (p.code != CURLE_OK || p.status != 206 || p.rangeError || p.ioError ||
+                        p.received != p.end - p.start + 1) {
+                        diagnostics::log("[HTTP] range incomplete part=" +
+                            std::to_string(&p - parts.data()) + " HTTP=" + std::to_string(p.status) +
+                            " curl=" + std::to_string(p.code) + " bytes=" + std::to_string(p.received) +
+                            " expected=" + std::to_string(p.end - p.start + 1));
+                    }
                     break;
                 }
             }
@@ -708,6 +698,7 @@ ParallelArchiveOutcome downloadArchiveRanges(
 
     // No credit while ranges are verified, discarded, retried or joined.
     resetHttpStaging(onProgress);
+#if PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS
     // Measure the real transfer phase separately from metadata selection,
     // post-download joining and extraction. No additional network requests.
     const uint64_t transferUs = monotonicUs() - session.startUs;
@@ -721,6 +712,7 @@ ParallelArchiveOutcome downloadArchiveRanges(
         (unsigned long long)(transferUs / 1000ULL),
         (unsigned long long)aggregateBps);
     diagnostics::log(totals);
+#endif
 
     bool ioError = setupIoError;
     for (const Part& p : parts) ioError = ioError || p.ioError;

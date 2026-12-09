@@ -215,7 +215,13 @@ jobs:
             exit 0
           fi
           # Do not overwrite a newer or unrelated announcement.
-          grep -Fxq 'id: 2026-11-26-0220-final' /tmp/psva-news-current.txt || {
+          previous_id="2026-11-26-0220-final"
+          previous_id_file="docs/releases/$RELEASE_VERSION.news.previous-id.txt"
+          if [[ -s "$previous_id_file" ]]; then
+            previous_id="$(cat "$previous_id_file")"
+            [[ "$previous_id" =~ ^[A-Za-z0-9][A-Za-z0-9._-]*$ ]]
+          fi
+          grep -Fxq "id: $previous_id" /tmp/psva-news-current.txt || {
             echo "::warning::Current news changed; publish the prepared announcement only after review."
             exit 0
           }

@@ -334,7 +334,7 @@ int main(){
 #if PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS
     const uint64_t catTraceStarted=psvitaalive::catalog_trace::nowUs();
 #endif
-    psvitaalive::diagnostics::log("TitleID=PSVAS1178");
+    psvitaalive::diagnostics::log("TitleID=PSVAS1178 Version=" PSVITAALIVE_VERSION);
 
     // AppUtil stays initialized for other console services, never for a Sony keyboard.
     {
