@@ -1,0 +1,50 @@
+{
+  "app_id": "vbackup-vita",
+  "identifier": "psvitaalive-vbackup-vita",
+  "source_url": "https://github.com/GrapheneCt/VBackup/releases/download/v1.03/VBackup.vpk",
+  "files": {
+    "vbackup-vita v1.03.vpk": {
+      "size": 314428,
+      "md5": "abc4588f7b23a215b497f31dcdbfc837",
+      "sha256": "420d457f88eb1dcb705e33eee0cccccc7a2c58991b255b627e7bc268e66abadb"
+    },
+    "icon0.png": {
+      "size": 160,
+      "md5": "71e808d482da0b07a8d7716626b02cc9",
+      "sha256": "0ce7107ba3069e932b08bc5969cd57e9eded042468094e58159bf04e02df6cb9"
+    },
+    "shot_01.png": {
+      "size": 129339,
+      "md5": "6a405816646c06b9ff40bc9ebe70ab89",
+      "sha256": "341eafd8043337236f6491d658dd8d93481377c41385ca43a29768b1620a539e"
+    },
+    "SOURCES.txt": {
+      "size": 511,
+      "md5": "51730ff0bacf8e51168c8f13be5d2f8a",
+      "sha256": "6d02b4c65fc8467ca09c4b24beb0090271feea4b6ddd68e41c7f0f312a0f54de"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vbackup-vita/icon0.png": "icon0.png",
+    "https://raw.githubusercontent.com/GrapheneCt/VBackup/v1.03/VBackup/CONTENTS/sce_sys/pic0.png": "shot_01.png"
+  },
+  "attempted": [
+    "vbackup-vita v1.03.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-09T03:55:54+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "GRVA00020",
+    "name": "VBackup",
+    "search_title": "VBackup",
+    "version": "1.03",
+    "repo": "GrapheneCt/VBackup",
+    "tag": "v1.03",
+    "asset": "VBackup.vpk",
+    "url": "https://github.com/GrapheneCt/VBackup/releases/download/v1.03/VBackup.vpk",
+    "size": 314428,
+    "sha256": "420d457f88eb1dcb705e33eee0cccccc7a2c58991b255b627e7bc268e66abadb",
+    "creator": "GrapheneCt"
+  }
+}
