@@ -48,6 +48,18 @@
       "title_id": "GHVT00001",
       "sha256": "ed9f290c94136aefc960e5e770a0d24c20305bea69da897900198780e5f0a191",
       "md5": "eaef11118a4c9c1b1dbefd5467f2172a"
+    },
+    "nfs-underground-2": {
+      "version": "0.9.6",
+      "source_url": "https://github.com/danos-x5/NFSUG2_VITA/releases/download/v0.9.6/NFSU2VITA.vpk",
+      "archive_identifier": "NFSUG2_VITA",
+      "filename": "nfs-underground-2 v0.9.6.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-09T03:02:24+00:00",
+      "size_bytes": 13051111,
+      "title_id": "NFSU2VITA",
+      "sha256": "d75ffad00f56143a6ccfd154db43f8938343d57e233a415b94a0e71e94d23cfd",
+      "md5": "4f54a89abfe99eb8b2d3ee23850028e3"
     }
   },
   "superseded": {
