@@ -293,6 +293,57 @@
     ]
   },
   {
+    "id": "gh-vita",
+    "tid": "GHVT00001",
+    "n": "GH Vita",
+    "d": "Guitar Hero Port for PS Vita",
+    "ld": "A homebrew PS Vita port of Guitar Dream Engine's reimplementation of Guitar Hero (PlayStation 2, 2005), the engine's gd-game-01.",
+    "aids": [
+      "irxd"
+    ],
+    "cid": "ports",
+    "sids": [
+      "arcade",
+      "simulation",
+      "strategy",
+      "game-engine"
+    ],
+    "v": "0.3.0",
+    "vd": "2026-12-08",
+    "req": "- libshacccg.suprx\n- Your own Guitar Hero PS2 disc, ripped to an .iso",
+    "sz": 4525605,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/irxd/guitar-hero-vita/releases/download/v0.3.0/ghvita-v0.3.0.vpk",
+        "sz": 4525605,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/guitar-hero-ps2-ps-vita/Game%20Files%20for%20PSVA.zip",
+        "sz": 2254857830,
+        "xp": "ux0:data/",
+        "ips": [
+          "ghvita"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/irxd/guitar-hero-vita"
+      }
+    ],
+    "apr": true,
+    "ic": "https://archive.org/download/guitar-hero-ps2-ps-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/guitar-hero-ps2-ps-vita/shot0.png"
+    ]
+  },
+  {
     "id": "linuxonvita",
     "tid": "LNXONVITA",
     "n": "LinuxOnVita",
@@ -430,6 +481,115 @@
     "ic": "https://archive.org/download/NFSCVita/icon0.png",
     "ss": [
       "https://archive.org/download/NFSCVita/shot0.png"
+    ]
+  },
+  {
+    "id": "nfs-hot-pursuit-2",
+    "tid": "NFSHP2002",
+    "n": "NFS Hot Pursuit 2",
+    "d": "A native port of Need for Speed: Hot Pursuit 2 (PS2) for the PlayStation Vita.",
+    "ld": "A native PlayStation Vita port of Need for Speed: Hot Pursuit 2, built on a C++ reimplementation of the PS2 game's engine and running the PS2 disc's own data on the console. That covers the front end, cars, tracks, cops, HUD, movies, speech, sound effects and music.\n\nThe goal is to play like the PS2 original. Gameplay, physics, AI and handling keep the retail behaviour; every Vita optimisation is checked against the reference code for identical results. There is no emulation and no recompiler: the game runs as native ARM code.",
+    "aids": [
+      "elmnt22"
+    ],
+    "cid": "ports",
+    "sids": [
+      "racing",
+      "simulation",
+      "source-port"
+    ],
+    "v": "0.1.4-alpha",
+    "vd": "2026-12-08",
+    "req": "- Need for Speed: Hot Pursuit 2 for PS2, PAL version 1.00 (SLES-50731). Other regions and versions are not supported.\n- libshacccg.suprx extracted to ur0:data/libshacccg.suprx. The renderer compiles some shaders on the console and needs it.\n- About 3.2 GB free on the memory card for the game data.",
+    "sz": 4272876,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/elmnt22/vita-nfshp2/releases/download/v0.1.4-alpha/NFSHP2.vpk",
+        "sz": 4272876,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/psva-need-for-speed-hot-pursuit-2-ps-vita/Game%20Files%20for%20PSVA.zip",
+        "sz": 3113851290,
+        "xp": "ux0:data/",
+        "ips": [
+          "NFSHP2"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/elmnt22/vita-nfshp2"
+      }
+    ],
+    "ic": "https://archive.org/download/psva-need-for-speed-hot-pursuit-2-ps-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/psva-need-for-speed-hot-pursuit-2-ps-vita/shot0.png"
+    ]
+  },
+  {
+    "id": "nfs-underground-2",
+    "tid": "NFSU2VITA",
+    "n": "NFS Underground 2",
+    "d": "Need for Speed Underground 2 port for the PS VITA",
+    "ld": "A fan project that enables you to play your own PC copy of Need For Speed Underground 2 (Version 1.2) on your PS VITA.",
+    "aids": [
+      "danos-x5"
+    ],
+    "cid": "ports",
+    "sids": [
+      "racing",
+      "simulation",
+      "strategy",
+      "source-port"
+    ],
+    "v": "0.9.6",
+    "vd": "2026-12-08",
+    "req": "- PS Vita with HENkaku / Ensō and VitaShell\n- About 2.5 GB free on the memory card\n- CapUnlocker is recommended: it lets the port use the Vita's fourth CPU core.\n- PSVshell is optional but recommended in this playtest state: overclocking the CPU to 500 MHz with it increases performance.",
+    "sz": 13051111,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/danos-x5/NFSUG2_VITA/releases/download/v0.9.6/NFSU2VITA.vpk",
+        "sz": 13051111,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/NFSUG2_VITA/Game%20Files%20for%20PSVA.zip",
+        "sz": 2899102925,
+        "xp": "ux0:data/",
+        "ips": [
+          "NeedForSpeedUnderground2"
+        ]
+      },
+      {
+        "t": "Plugin",
+        "n": "CapUnlocker 1.4 (Recommended)",
+        "u": "https://archive.org/download/plugins-ps-vita/CapUnlocker.skprx",
+        "sz": 5837,
+        "xp": "ur0:tai/",
+        "sec": "*KERNEL",
+        "ln": "ur0:tai/CapUnlocker.skprx",
+        "rq": false
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/danos-x5/NFSUG2_VITA"
+      }
+    ],
+    "ic": "https://archive.org/download/NFSUG2_VITA/icon0.png",
+    "ss": [
+      "https://archive.org/download/NFSUG2_VITA/shot0.png"
     ]
   },
   {
@@ -763,17 +923,17 @@
       "strategy",
       "source-port"
     ],
-    "v": "1.1.0",
+    "v": "1.3.0",
     "vd": "2026-12-08",
     "req": "- libshacccg.suprx\n- Launch the game. The first boot converts the data (a few minutes, with a progress bar).\n-",
-    "sz": 2758471,
+    "sz": 2762753,
     "st": "Verified",
     "l": [
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Botarguirix/ValdisStoryVita/releases/download/v1.1.0/vsvita_1.1.0.vpk",
-        "sz": 2758471,
+        "u": "https://github.com/Botarguirix/ValdisStoryVita/releases/download/v1.3.0/vsvita_1.3.0.vpk",
+        "sz": 2762753,
         "rec": true
       },
       {
@@ -833,6 +993,42 @@
     ],
     "ss": [
       "https://archive.org/download/psvitaalive-vitaicontrol/icon0.png"
+    ]
+  },
+  {
+    "id": "vitals-tls-vita",
+    "tid": "VITALS001",
+    "n": "vitals",
+    "d": "Modern TLS, HTTP and DNS support for PS Vita.",
+    "ld": "Updates the network libraries used by supported Vita software and adds an updated certificate store. The installer changes system networking; review the author's instructions before enabling its components.",
+    "aids": [
+      "nyirsh",
+      "devnoname120"
+    ],
+    "cid": "networking",
+    "sids": [
+      "http",
+      "dns"
+    ],
+    "req": "Requires a PS Vita on firmware 3.60 or 3.65 with taiHEN. Follow the developer's installation instructions.",
+    "st": "Verified",
+    "v": "2.5",
+    "vd": "2026-12-08",
+    "sz": 3911529,
+    "ic": "https://archive.org/download/psvitaalive-vitals-tls-vita/icon0.png",
+    "su": "https://github.com/nyirsh/vitals",
+    "rp": "https://github.com/nyirsh/vitals/releases/tag/2.4",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/nyirsh/vitals/releases/download/2.5/psv-vitals-app.vpk",
+        "sz": 3911529,
+        "rec": true
+      }
+    ],
+    "ss": [
+      "https://raw.githubusercontent.com/nyirsh/vitals/7c6fd76a5194ff43b753e2f85a638b9ee212cd9a/psv/vitals-app/sce_sys/pic0.png"
     ]
   },
   {
@@ -2095,42 +2291,6 @@
     "ic": "https://archive.org/download/sacred-odyssey-rise-of-ayden-ps-vita-port/icon0.png",
     "ss": [
       "https://archive.org/download/sacred-odyssey-rise-of-ayden-ps-vita-port/shot0.png"
-    ]
-  },
-  {
-    "id": "vitals-tls-vita",
-    "tid": "VITALS001",
-    "n": "vitals",
-    "d": "Modern TLS, HTTP and DNS support for PS Vita.",
-    "ld": "Updates the network libraries used by supported Vita software and adds an updated certificate store. The installer changes system networking; review the author's instructions before enabling its components.",
-    "aids": [
-      "nyirsh",
-      "devnoname120"
-    ],
-    "cid": "networking",
-    "sids": [
-      "http",
-      "dns"
-    ],
-    "req": "Requires a PS Vita on firmware 3.60 or 3.65 with taiHEN. Follow the developer's installation instructions.",
-    "st": "Verified",
-    "v": "2.4",
-    "vd": "2026-12-07",
-    "sz": 3910370,
-    "ic": "https://archive.org/download/psvitaalive-vitals-tls-vita/icon0.png",
-    "su": "https://github.com/nyirsh/vitals",
-    "rp": "https://github.com/nyirsh/vitals/releases/tag/2.4",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-vitals-tls-vita/vitals-tls-vita%20v2.4.vpk",
-        "sz": 3910370,
-        "rec": true
-      }
-    ],
-    "ss": [
-      "https://raw.githubusercontent.com/nyirsh/vitals/7c6fd76a5194ff43b753e2f85a638b9ee212cd9a/psv/vitals-app/sce_sys/pic0.png"
     ]
   },
   {
@@ -3544,66 +3704,6 @@
     "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/utilities.png",
     "ss": [
       "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/utilities.png"
-    ]
-  },
-  {
-    "id": "nfs-underground-2",
-    "tid": "NFSU2VITA",
-    "n": "NFS Underground 2",
-    "d": "Need for Speed Underground 2 port for the PS VITA",
-    "ld": "A fan project that enables you to play your own PC copy of Need For Speed Underground 2 (Version 1.2) on your PS VITA.",
-    "aids": [
-      "danos-x5"
-    ],
-    "cid": "ports",
-    "sids": [
-      "racing",
-      "simulation",
-      "strategy",
-      "source-port"
-    ],
-    "v": "0.9.5",
-    "vd": "2026-12-05",
-    "req": "- PS Vita with HENkaku / Ensō and VitaShell\n- About 2.5 GB free on the memory card\n- CapUnlocker is recommended: it lets the port use the Vita's fourth CPU core.\n- PSVshell is optional but recommended in this playtest state: overclocking the CPU to 500 MHz with it increases performance.",
-    "sz": 12740731,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/NFSUG2_VITA/nfs-underground-2%20v0.9.5.vpk",
-        "sz": 12740731,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/NFSUG2_VITA/Game%20Files%20for%20PSVA.zip",
-        "sz": 2899102925,
-        "xp": "ux0:data/",
-        "ips": [
-          "NeedForSpeedUnderground2"
-        ]
-      },
-      {
-        "t": "Plugin",
-        "n": "CapUnlocker 1.4 (Recommended)",
-        "u": "https://archive.org/download/plugins-ps-vita/CapUnlocker.skprx",
-        "sz": 5837,
-        "xp": "ur0:tai/",
-        "sec": "*KERNEL",
-        "ln": "ur0:tai/CapUnlocker.skprx",
-        "rq": false
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/danos-x5/NFSUG2_VITA"
-      }
-    ],
-    "ic": "https://archive.org/download/NFSUG2_VITA/icon0.png",
-    "ss": [
-      "https://archive.org/download/NFSUG2_VITA/shot0.png"
     ]
   },
   {
@@ -5491,55 +5591,6 @@
     "ss": [
       "https://archive.org/download/mario-strikers-charged-ps-vita/shot0.png",
       "https://archive.org/download/mario-strikers-charged-ps-vita/shot1.jpg"
-    ]
-  },
-  {
-    "id": "nfs-hot-pursuit-2",
-    "tid": "NFSHP2002",
-    "n": "NFS Hot Pursuit 2",
-    "d": "A native port of Need for Speed: Hot Pursuit 2 (PS2) for the PlayStation Vita.",
-    "ld": "A native PlayStation Vita port of Need for Speed: Hot Pursuit 2, built on a C++ reimplementation of the PS2 game's engine and running the PS2 disc's own data on the console. That covers the front end, cars, tracks, cops, HUD, movies, speech, sound effects and music.\n\nThe goal is to play like the PS2 original. Gameplay, physics, AI and handling keep the retail behaviour; every Vita optimisation is checked against the reference code for identical results. There is no emulation and no recompiler: the game runs as native ARM code.",
-    "aids": [
-      "elmnt22"
-    ],
-    "cid": "ports",
-    "sids": [
-      "racing",
-      "simulation",
-      "source-port"
-    ],
-    "v": "0.1.3-alpha",
-    "vd": "2026-12-01",
-    "req": "- Need for Speed: Hot Pursuit 2 for PS2, PAL version 1.00 (SLES-50731). Other regions and versions are not supported.\n- libshacccg.suprx extracted to ur0:data/libshacccg.suprx. The renderer compiles some shaders on the console and needs it.\n- About 3.2 GB free on the memory card for the game data.",
-    "sz": 4272956,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psva-need-for-speed-hot-pursuit-2-ps-vita/nfs-hot-pursuit-2%20v0.1.3-alpha.vpk",
-        "sz": 4272956,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/psva-need-for-speed-hot-pursuit-2-ps-vita/Game%20Files%20for%20PSVA.zip",
-        "sz": 3113851290,
-        "xp": "ux0:data/",
-        "ips": [
-          "NFSHP2"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/elmnt22/vita-nfshp2"
-      }
-    ],
-    "ic": "https://archive.org/download/psva-need-for-speed-hot-pursuit-2-ps-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/psva-need-for-speed-hot-pursuit-2-ps-vita/shot0.png"
     ]
   },
   {
@@ -8327,57 +8378,6 @@
     "ic": "https://archive.org/download/psva-gangstar-rio-ps-vita/icon0.png",
     "ss": [
       "https://archive.org/download/psva-gangstar-rio-ps-vita/shot0.png"
-    ]
-  },
-  {
-    "id": "gh-vita",
-    "tid": "GHVT00001",
-    "n": "GH Vita",
-    "d": "Guitar Hero Port for PS Vita",
-    "ld": "A homebrew PS Vita port of Guitar Dream Engine's reimplementation of Guitar Hero (PlayStation 2, 2005), the engine's gd-game-01.",
-    "aids": [
-      "irxd"
-    ],
-    "cid": "ports",
-    "sids": [
-      "arcade",
-      "simulation",
-      "strategy",
-      "game-engine"
-    ],
-    "v": "0.2.4",
-    "vd": "2026-11-24",
-    "req": "- libshacccg.suprx\n- Your own Guitar Hero PS2 disc, ripped to an .iso",
-    "sz": 4120169,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/guitar-hero-ps2-ps-vita/gh-vita%20v0.2.4.vpk",
-        "sz": 4120169,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/guitar-hero-ps2-ps-vita/Game%20Files%20for%20PSVA.zip",
-        "sz": 2254857830,
-        "xp": "ux0:data/",
-        "ips": [
-          "ghvita"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/irxd/guitar-hero-vita"
-      }
-    ],
-    "apr": true,
-    "ic": "https://archive.org/download/guitar-hero-ps2-ps-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/guitar-hero-ps2-ps-vita/shot0.png"
     ]
   },
   {
