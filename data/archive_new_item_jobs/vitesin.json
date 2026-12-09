@@ -1,0 +1,50 @@
+{
+  "app_id": "vitesin",
+  "identifier": "psvitaalive-vitesin",
+  "source_url": "https://github.com/isage/vitesin/releases/download/v1.1/vitesin.vpk",
+  "files": {
+    "vitesin v1.1.vpk": {
+      "size": 628530,
+      "md5": "fec0e7d293faec6fb59b219c85ae3431",
+      "sha256": "c9090fd9829a6a0daa2f4a15c6719f135a116fb5cf4535bca68467ef35825a10"
+    },
+    "icon0.png": {
+      "size": 5907,
+      "md5": "c20f68855b90b8cc1ecdfbe95c659e52",
+      "sha256": "72299aef58ffa3c2c6112b22fd351f7072879af759e187023d0d1da8ff764322"
+    },
+    "shot_01.png": {
+      "size": 111764,
+      "md5": "9356b019a65135a3333f7072da99c7a0",
+      "sha256": "ad6427f956328de1fff4644c744f048d472f03c57f06068d1f30235851d10a47"
+    },
+    "SOURCES.txt": {
+      "size": 465,
+      "md5": "379401c67f5e9c167b262e060c1f7278",
+      "sha256": "54bdb8a39a05739e4715dca1c359e5f03f5d114926a4894f1d51a44dea7a22ea"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitesin/icon0.png": "icon0.png",
+    "https://raw.githubusercontent.com/isage/vitesin/v1.1/2023-05-29-100621.png": "shot_01.png"
+  },
+  "attempted": [
+    "vitesin v1.1.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-09T03:58:41+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "VIT000001",
+    "name": "Vitesin",
+    "search_title": "Vitesin",
+    "version": "1.1",
+    "repo": "isage/vitesin",
+    "tag": "v1.1",
+    "asset": "vitesin.vpk",
+    "url": "https://github.com/isage/vitesin/releases/download/v1.1/vitesin.vpk",
+    "size": 628530,
+    "sha256": "c9090fd9829a6a0daa2f4a15c6719f135a116fb5cf4535bca68467ef35825a10",
+    "creator": "isage"
+  }
+}
