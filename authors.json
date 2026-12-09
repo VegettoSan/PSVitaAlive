@@ -2551,6 +2551,21 @@
     "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
   },
   {
+    "id": "davisdev",
+    "n": "DavisDev",
+    "av": "https://github.com/DavisDev.png",
+    "b": "",
+    "l": [
+      {
+        "t": "GitHub",
+        "n": "GitHub",
+        "u": "https://github.com/DavisDev",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "dayos",
     "n": "DayOS",
     "av": "https://github.com/Day-OS.png",
@@ -2975,6 +2990,21 @@
       }
     ],
     "ic": "https://avatars.githubusercontent.com/u/88392939?v=4"
+  },
+  {
+    "id": "dragaron",
+    "n": "dragaron",
+    "av": "https://github.com/dragaron.png",
+    "b": "",
+    "l": [
+      {
+        "t": "GitHub",
+        "n": "GitHub",
+        "u": "https://github.com/dragaron",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
   },
   {
     "id": "dragonflylee",
@@ -4383,6 +4413,21 @@
     "ic": "https://github.com/nn9dev.png"
   },
   {
+    "id": "graphenect",
+    "n": "GrapheneCt",
+    "av": "https://github.com/GrapheneCt.png",
+    "b": "",
+    "l": [
+      {
+        "t": "GitHub",
+        "n": "GitHub",
+        "u": "https://github.com/GrapheneCt",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "grarak",
     "n": "Grarak",
     "av": "https://github.com/Grarak.png",
@@ -5182,6 +5227,21 @@
     "ic": "https://avatars.githubusercontent.com/u/19938514?v=4"
   },
   {
+    "id": "isage",
+    "n": "isage",
+    "av": "https://github.com/isage.png",
+    "b": "",
+    "l": [
+      {
+        "t": "GitHub",
+        "n": "GitHub",
+        "u": "https://github.com/isage",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "isaque-sanches",
     "n": "Isaque Sanches",
     "av": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png",
@@ -5406,6 +5466,21 @@
         "t": "Other",
         "n": "Buscar autor",
         "u": "https://github.com/search?q=jakibaki&type=users",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
+    "id": "jakli78",
+    "n": "JAKLI78",
+    "av": "https://github.com/JAKLI78.png",
+    "b": "",
+    "l": [
+      {
+        "t": "GitHub",
+        "n": "GitHub",
+        "u": "https://github.com/JAKLI78",
         "rec": true
       }
     ],
@@ -11666,6 +11741,21 @@
     ],
     "av": "https://github.com/Trashman1111.png",
     "ic": "https://github.com/Trashman1111.png"
+  },
+  {
+    "id": "traxpsp",
+    "n": "traxpsp",
+    "av": "https://github.com/traxpsp.png",
+    "b": "",
+    "l": [
+      {
+        "t": "GitHub",
+        "n": "GitHub",
+        "u": "https://github.com/traxpsp",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
   },
   {
     "id": "tt-team",

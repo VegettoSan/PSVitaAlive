@@ -8,7 +8,9 @@
     "davisdev"
   ],
   "cid": "networking",
-  "sids": [],
+  "sids": [
+    "other"
+  ],
   "req": "Network connection and access to an FTP server.",
   "st": "Verified",
   "v": "0.90",

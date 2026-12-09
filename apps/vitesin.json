@@ -8,7 +8,9 @@
     "isage"
   ],
   "cid": "utilities",
-  "sids": [],
+  "sids": [
+    "other"
+  ],
   "req": "Install on a homebrew-enabled PS Vita.",
   "st": "Verified",
   "v": "1.1",

@@ -8,7 +8,9 @@
     "isage"
   ],
   "cid": "utilities",
-  "sids": [],
+  "sids": [
+    "other"
+  ],
   "req": "USB cable and a compatible PS3, PSTV or PC.",
   "st": "Verified",
   "v": "1.1",
@@ -25,5 +27,8 @@
       "sz": 779354,
       "rec": true
     }
+  ],
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vivid-vita/icon0.png"
   ]
 }

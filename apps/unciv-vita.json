@@ -8,7 +8,9 @@
     "jakli78"
   ],
   "cid": "games",
-  "sids": [],
+  "sids": [
+    "other"
+  ],
   "req": "Install on a homebrew-enabled PS Vita.",
   "st": "Verified",
   "v": "0.1",
@@ -25,5 +27,8 @@
       "sz": 78368580,
       "rec": true
     }
+  ],
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/unciv-vita/icon0.png"
   ]
 }

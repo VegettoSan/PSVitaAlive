@@ -8,7 +8,9 @@
     "wolff"
   ],
   "cid": "games",
-  "sids": [],
+  "sids": [
+    "other"
+  ],
   "req": "Install on a homebrew-enabled PS Vita.",
   "st": "Verified",
   "v": "0.1.1",

@@ -10314,6 +10314,40 @@
     ]
   },
   {
+    "id": "unciv-vita",
+    "tid": "UNCV00001",
+    "n": "Unciv",
+    "d": "Turn-based civilization strategy on PS Vita.",
+    "ld": "Build and expand a civilization in the Vita port of this open-source strategy game.",
+    "aids": [
+      "jakli78"
+    ],
+    "cid": "games",
+    "sids": [
+      "other"
+    ],
+    "req": "Install on a homebrew-enabled PS Vita.",
+    "st": "Verified",
+    "v": "0.1",
+    "vd": "2026-11-19",
+    "sz": 78368580,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/unciv-vita/icon0.png",
+    "su": "https://github.com/JAKLI78/Unciv_ps_vita",
+    "rp": "https://github.com/JAKLI78/Unciv_ps_vita/releases/tag/0.1",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/JAKLI78/Unciv_ps_vita/releases/download/0.1/Unciv_0.1.vpk",
+        "sz": 78368580,
+        "rec": true
+      }
+    ],
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/unciv-vita/icon0.png"
+    ]
+  },
+  {
     "id": "vitaiptv",
     "tid": "VIPTV0001",
     "n": "Vita IPTV",
@@ -19016,6 +19050,43 @@
     ]
   },
   {
+    "id": "dodge-the-creeps-vita",
+    "tid": "GDDC40001",
+    "n": "Dodge the Creeps",
+    "d": "Godot's 2D dodge-and-survive demo on PS Vita.",
+    "ld": "Avoid waves of enemies and survive as long as possible in this Vita build of the Godot demo.",
+    "aids": [
+      "wolff"
+    ],
+    "cid": "games",
+    "sids": [
+      "other"
+    ],
+    "req": "Install on a homebrew-enabled PS Vita.",
+    "st": "Verified",
+    "v": "0.1.1",
+    "vd": "2026-10-13",
+    "sz": 32332444,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dodge-the-creeps-vita/icon0.png",
+    "ss": [
+      "https://raw.githubusercontent.com/WolffsRoom/DodgeTheCreeps-PSVita/v0.1.1/assets/prints/2026-10-13-030730-125858.png",
+      "https://raw.githubusercontent.com/WolffsRoom/DodgeTheCreeps-PSVita/v0.1.1/assets/prints/2026-10-13-030732-845114.png",
+      "https://raw.githubusercontent.com/WolffsRoom/DodgeTheCreeps-PSVita/v0.1.1/assets/prints/2026-10-13-030736-649110.png",
+      "https://raw.githubusercontent.com/WolffsRoom/DodgeTheCreeps-PSVita/v0.1.1/assets/prints/2026-10-13-030748-394306.png"
+    ],
+    "su": "https://github.com/WolffsRoom/DodgeTheCreeps-PSVita",
+    "rp": "https://github.com/WolffsRoom/DodgeTheCreeps-PSVita/releases/tag/v0.1.1",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/WolffsRoom/DodgeTheCreeps-PSVita/releases/download/v0.1.1/dodge_the_creeps_vita.vpk",
+        "sz": 32332444,
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "hero-of-sparta",
     "tid": "PSVHOS001",
     "n": "Hero of Sparta",
@@ -20398,6 +20469,40 @@
     "ss": [
       "https://archive.org/download/smash-melee-port-ps-vita/Shot1.png",
       "https://archive.org/download/smash-melee-port-ps-vita/pic0.png"
+    ]
+  },
+  {
+    "id": "trax-music-player",
+    "tid": "TRAX00001",
+    "n": "TRAX",
+    "d": "Music player with support for FLAC, ALAC, AAC, MP3, Opus and ATRAC.",
+    "ld": "Browse music on the memory card, play cue-sheet albums and switch between the standard player and visualizers.",
+    "aids": [
+      "traxpsp"
+    ],
+    "cid": "media",
+    "sids": [
+      "music-player"
+    ],
+    "req": "Install on a homebrew-enabled PS Vita.",
+    "st": "Verified",
+    "v": "1.0.0",
+    "vd": "2026-10-09",
+    "sz": 1888949,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/trax-music-player/icon0.png",
+    "su": "https://github.com/traxpsp/traxpsp",
+    "rp": "https://github.com/traxpsp/traxpsp/releases/tag/1.0.0",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/traxpsp/traxpsp/releases/download/1.0.0/TRAX.vpk",
+        "sz": 1888949,
+        "rec": true
+      }
+    ],
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/trax-music-player/icon0.png"
     ]
   },
   {
@@ -22315,6 +22420,40 @@
       "https://dlhb.gamebrew.org/vitahomebrews/images/OmniBookVita-01.png",
       "https://dlhb.gamebrew.org/vitahomebrews/images/OmniBookVita-02.png",
       "https://dlhb.gamebrew.org/vitahomebrews/images/OmniBookVita-03.png"
+    ]
+  },
+  {
+    "id": "vita-weather",
+    "tid": "VWEA00001",
+    "n": "Vita Weather",
+    "d": "Weather forecasts on PS Vita.",
+    "ld": "View current conditions and forecasts, with cached data available after the initial online lookup.",
+    "aids": [
+      "reallootfury"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "other"
+    ],
+    "req": "Internet access for the first live forecast.",
+    "st": "Verified",
+    "v": "1.27",
+    "vd": "2026-09-17",
+    "sz": 14587916,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-weather/icon0.png",
+    "su": "https://github.com/reallootfury/vita-weather",
+    "rp": "https://github.com/reallootfury/vita-weather/releases/tag/v1.27",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/reallootfury/vita-weather/releases/download/v1.27/vita-weather.vpk",
+        "sz": 14587916,
+        "rec": true
+      }
+    ],
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-weather/icon0.png"
     ]
   },
   {
@@ -29911,6 +30050,40 @@
     "ua": "2026-08-13T15:34"
   },
   {
+    "id": "netstream-vita",
+    "tid": "GRVA00024",
+    "n": "NetStream",
+    "d": "Video player for streaming and local playback.",
+    "ld": "Play compatible online video or open media from HTTP, FTP or local storage.",
+    "aids": [
+      "graphenect"
+    ],
+    "cid": "media",
+    "sids": [
+      "streaming"
+    ],
+    "req": "Internet or local network access when streaming.",
+    "st": "Verified",
+    "v": "3.35",
+    "vd": "2026-04-23",
+    "sz": 4279238,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/netstream-vita/icon0.png",
+    "ss": [
+      "https://raw.githubusercontent.com/GrapheneCt/NetStream/v3.35/demo.png"
+    ],
+    "su": "https://github.com/GrapheneCt/NetStream",
+    "rp": "https://github.com/GrapheneCt/NetStream/releases/tag/v3.35",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/GrapheneCt/NetStream/releases/download/v3.35/NetStream.vpk",
+        "sz": 4279238,
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "star-warfare-alien-invasion",
     "tid": "STWF00001",
     "n": "Star Warfare: Alien Invasion",
@@ -36368,6 +36541,40 @@
     "ua": "2026-08-13T15:34:48.412923+00:00"
   },
   {
+    "id": "vivid-vita",
+    "tid": "VVID00001",
+    "n": "ViViD",
+    "d": "Use a PS Vita as a wired DualShock 3 controller.",
+    "ld": "Maps extra controller buttons to the rear touchpad. Supports wired USB connections to compatible hosts.",
+    "aids": [
+      "isage"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "other"
+    ],
+    "req": "USB cable and a compatible PS3, PSTV or PC.",
+    "st": "Verified",
+    "v": "1.1",
+    "vd": "2025-03-09",
+    "sz": 779354,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vivid-vita/icon0.png",
+    "su": "https://github.com/isage/vivid",
+    "rp": "https://github.com/isage/vivid/releases/tag/v1.1",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/isage/vivid/releases/download/v1.1/vivid.vpk",
+        "sz": 779354,
+        "rec": true
+      }
+    ],
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vivid-vita/icon0.png"
+    ]
+  },
+  {
     "id": "mgba",
     "tid": "MGBA00001",
     "n": "mGBA",
@@ -41255,6 +41462,40 @@
     "su": "https://github.com/nzp-team/nzportable",
     "rp": "https://github.com/nzp-team/nzportable/releases",
     "ua": "2026-08-13T15:34:48.451358+00:00"
+  },
+  {
+    "id": "vitesin",
+    "tid": "VIT000001",
+    "n": "Vitesin",
+    "d": "Test the PS Vita's inputs.",
+    "ld": "Check controls and motion sensors, including gyroscope and accelerometer readings.",
+    "aids": [
+      "isage"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "other"
+    ],
+    "req": "Install on a homebrew-enabled PS Vita.",
+    "st": "Verified",
+    "v": "1.1",
+    "vd": "2024-02-04",
+    "sz": 628530,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitesin/icon0.png",
+    "ss": [
+      "https://raw.githubusercontent.com/isage/vitesin/v1.1/2023-05-29-100621.png"
+    ],
+    "su": "https://github.com/isage/vitesin",
+    "rp": "https://github.com/isage/vitesin/releases/tag/v1.1",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/isage/vitesin/releases/download/v1.1/vitesin.vpk",
+        "sz": 628530,
+        "rec": true
+      }
+    ]
   },
   {
     "id": "desert-golfing-vita",
@@ -51568,6 +51809,40 @@
     "su": "https://betterwinds.itch.io/girls-are-weird-plus",
     "rp": "https://betterwinds.itch.io/girls-are-weird-plus",
     "ua": "2026-08-13T15:34:48.542639+00:00"
+  },
+  {
+    "id": "vbackup-vita",
+    "tid": "GRVA00020",
+    "n": "VBackup",
+    "d": "Back up Vita applications and saves.",
+    "ld": "Create and manage local application and save backups on PS Vita.",
+    "aids": [
+      "graphenect"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "other"
+    ],
+    "req": "Install on a homebrew-enabled PS Vita.",
+    "st": "Verified",
+    "v": "1.03",
+    "vd": "2022-06-25",
+    "sz": 314428,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vbackup-vita/icon0.png",
+    "ss": [
+      "https://raw.githubusercontent.com/GrapheneCt/VBackup/v1.03/VBackup/CONTENTS/sce_sys/pic0.png"
+    ],
+    "su": "https://github.com/GrapheneCt/VBackup",
+    "rp": "https://github.com/GrapheneCt/VBackup/releases/tag/v1.03",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/GrapheneCt/VBackup/releases/download/v1.03/VBackup.vpk",
+        "sz": 314428,
+        "rec": true
+      }
+    ]
   },
   {
     "id": "exult-vita",
@@ -68854,6 +69129,41 @@
     "ua": "2026-08-13T15:34:48.668998+00:00"
   },
   {
+    "id": "yakzee-vita",
+    "tid": "YAKZEE000",
+    "n": "Yakzee",
+    "d": "A dice and scorecard game for PS Vita.",
+    "ld": "Roll dice and choose scoring combinations on a Yahtzee-style scorecard.",
+    "aids": [
+      "dragaron"
+    ],
+    "cid": "games",
+    "sids": [
+      "other"
+    ],
+    "req": "Install on a homebrew-enabled PS Vita.",
+    "st": "Verified",
+    "v": "1.00",
+    "vd": "2018-01-20",
+    "sz": 2872597,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/yakzee-vita/icon0.png",
+    "ss": [
+      "https://raw.githubusercontent.com/dragaron/Yakzee/v1.00/screenshot01.jpg",
+      "https://raw.githubusercontent.com/dragaron/Yakzee/v1.00/screenshot02.jpg"
+    ],
+    "su": "https://github.com/dragaron/Yakzee",
+    "rp": "https://github.com/dragaron/Yakzee/releases/tag/v1.00",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/dragaron/Yakzee/releases/download/v1.00/Yakzee.vpk",
+        "sz": 2872597,
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "bermuda-vita",
     "tid": "BERM00001",
     "n": "Bermuda Vita",
@@ -70323,6 +70633,41 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://github.com/cxziaho/qrdemo/releases/download/v1.0/qrdemo.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "ftpzilla-vita",
+    "tid": "FTPSZILLA",
+    "n": "FTPzilla Vita",
+    "d": "FTP client for the PS Vita.",
+    "ld": "Connect to an FTP server, browse remote folders and download files to the Vita.",
+    "aids": [
+      "davisdev"
+    ],
+    "cid": "networking",
+    "sids": [
+      "other"
+    ],
+    "req": "Network connection and access to an FTP server.",
+    "st": "Verified",
+    "v": "0.90",
+    "vd": "2017-08-11",
+    "sz": 2117248,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ftpzilla-vita/icon0.png",
+    "ss": [
+      "https://raw.githubusercontent.com/DavisDev/FtpzillaVita/0.90/preview_1.png",
+      "https://raw.githubusercontent.com/DavisDev/FtpzillaVita/0.90/preview_2.png"
+    ],
+    "su": "https://github.com/DavisDev/FtpzillaVita",
+    "rp": "https://github.com/DavisDev/FtpzillaVita/releases/tag/0.90",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/DavisDev/FtpzillaVita/releases/download/0.90/FtpzillaVita.vpk",
+        "sz": 2117248,
         "rec": true
       }
     ]

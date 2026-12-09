@@ -8,7 +8,9 @@
     "reallootfury"
   ],
   "cid": "utilities",
-  "sids": [],
+  "sids": [
+    "other"
+  ],
   "req": "Internet access for the first live forecast.",
   "st": "Verified",
   "v": "1.27",
@@ -25,5 +27,8 @@
       "sz": 14587916,
       "rec": true
     }
+  ],
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-weather/icon0.png"
   ]
 }
