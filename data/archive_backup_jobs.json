@@ -36,18 +36,6 @@
       "title_id": "VITAFORGE",
       "sha256": "86a29731f11c86f271088b9d9c0d1986a6bb99f4a6029be369e1ca4fe4f3156c",
       "md5": "9781b216f4b4f4962ceb6ab78b1ff9de"
-    },
-    "vitals-tls-vita": {
-      "version": "2.5",
-      "source_url": "https://github.com/nyirsh/vitals/releases/download/2.5/psv-vitals-app.vpk",
-      "archive_identifier": "psvitaalive-vitals-tls-vita",
-      "filename": "vitals-tls-vita v2.5.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-09T02:58:01+00:00",
-      "size_bytes": 3911529,
-      "title_id": "VITALS001",
-      "sha256": "a8321d591b6d22b62e5c76d7e33f61299d9aa35ad3cfa8eb305525894ca30463",
-      "md5": "fb0adbc63eff80e987529509fa6ed1c7"
     }
   },
   "superseded": {
