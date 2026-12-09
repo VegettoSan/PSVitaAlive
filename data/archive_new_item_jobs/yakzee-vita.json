@@ -1,0 +1,56 @@
+{
+  "app_id": "yakzee-vita",
+  "identifier": "psvitaalive-yakzee-vita",
+  "source_url": "https://github.com/dragaron/Yakzee/releases/download/v1.00/Yakzee.vpk",
+  "files": {
+    "yakzee-vita v1.00.vpk": {
+      "size": 2872597,
+      "md5": "dcac936851a6270d655d813be60be5db",
+      "sha256": "b4eee7915e61166560a77752dbc99dd7ac6f03e47cb9ea82fd59e2f0792dceae"
+    },
+    "icon0.png": {
+      "size": 5464,
+      "md5": "0da29480ae0325ae454521e33e929a1c",
+      "sha256": "a185d4b33f9ac565e9189223ae2ed4d15a00effa656a3cecc74e90c85d5027b7"
+    },
+    "shot_01.jpg": {
+      "size": 149705,
+      "md5": "2bc97c60ffdae19fcfe2e73d49a3c2d2",
+      "sha256": "57dffac5e68aa0c4cd59d600370793dd8e4a5e4ca26f2f1b7356db39995af3be"
+    },
+    "shot_02.jpg": {
+      "size": 128482,
+      "md5": "8b885e0a1908338fd67b0f5d39d3dddb",
+      "sha256": "4e46db67dd8e023a6ae0a39f0fbbf677446a2449d620b6841ad952bd05091610"
+    },
+    "SOURCES.txt": {
+      "size": 563,
+      "md5": "550a339fa5fd822e439d5315bae803ae",
+      "sha256": "6fbff378ed665659836e65a243e4ea8d1a9ec84b8a1361fa595c74240b576a7f"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/yakzee-vita/icon0.png": "icon0.png",
+    "https://raw.githubusercontent.com/dragaron/Yakzee/v1.00/screenshot01.jpg": "shot_01.jpg",
+    "https://raw.githubusercontent.com/dragaron/Yakzee/v1.00/screenshot02.jpg": "shot_02.jpg"
+  },
+  "attempted": [
+    "yakzee-vita v1.00.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-09T05:54:09+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "YAKZEE000",
+    "name": "Yakzee",
+    "search_title": "Yakzee",
+    "version": "1.00",
+    "repo": "dragaron/Yakzee",
+    "tag": "v1.00",
+    "asset": "Yakzee.vpk",
+    "url": "https://github.com/dragaron/Yakzee/releases/download/v1.00/Yakzee.vpk",
+    "size": 2872597,
+    "sha256": "b4eee7915e61166560a77752dbc99dd7ac6f03e47cb9ea82fd59e2f0792dceae",
+    "creator": "dragaron"
+  }
+}
