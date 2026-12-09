@@ -31,7 +31,8 @@
   "attempted": [
     "netstream-vita v3.35.vpk",
     "icon0.png",
-    "shot_01.png"
+    "shot_01.png",
+    "SOURCES.txt"
   ],
   "status": "CREATING",
   "created_at": "2026-12-09T05:52:01+00:00",
