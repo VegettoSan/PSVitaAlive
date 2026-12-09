@@ -16,19 +16,19 @@
   "v": "0.1",
   "vd": "2026-11-19",
   "sz": 78368580,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/unciv-vita/icon0.png",
+  "ic": "https://archive.org/download/psvitaalive-unciv-vita/icon0.png",
   "su": "https://github.com/JAKLI78/Unciv_ps_vita",
   "rp": "https://github.com/JAKLI78/Unciv_ps_vita/releases/tag/0.1",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/JAKLI78/Unciv_ps_vita/releases/download/0.1/Unciv_0.1.vpk",
+      "u": "https://archive.org/download/psvitaalive-unciv-vita/unciv-vita%20v0.1.vpk",
       "sz": 78368580,
       "rec": true
     }
   ],
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/unciv-vita/icon0.png"
+    "https://archive.org/download/psvitaalive-unciv-vita/icon0.png"
   ]
 }
