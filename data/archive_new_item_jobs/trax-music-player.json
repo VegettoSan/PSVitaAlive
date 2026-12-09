@@ -1,0 +1,44 @@
+{
+  "app_id": "trax-music-player",
+  "identifier": "psvitaalive-trax-music-player",
+  "source_url": "https://github.com/traxpsp/traxpsp/releases/download/1.0.0/TRAX.vpk",
+  "files": {
+    "trax-music-player v1.0.0.vpk": {
+      "size": 1888949,
+      "md5": "822028024e44a071d8fcc5de0427b062",
+      "sha256": "f9c5454789ba4a83b5e7dd89ed6955c75894bc65e4a51fda9beb15c6ae6ce267"
+    },
+    "icon0.png": {
+      "size": 606,
+      "md5": "99005af76952f9009f3328752e88f997",
+      "sha256": "f89479b04923be6456dae384ea985af1fb4fedf4e5ca28fc534e487ef167a5a6"
+    },
+    "SOURCES.txt": {
+      "size": 392,
+      "md5": "607dd0201e969223ee15fffd7521ced6",
+      "sha256": "992891b84f575ba2093dd885dec55a1b85a512e71345405c61f486ae90f72f48"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/trax-music-player/icon0.png": "icon0.png"
+  },
+  "attempted": [
+    "trax-music-player v1.0.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-09T03:52:15+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "TRAX00001",
+    "name": "TRAX",
+    "search_title": "TRAX",
+    "version": "1.0.0",
+    "repo": "traxpsp/traxpsp",
+    "tag": "1.0.0",
+    "asset": "TRAX.vpk",
+    "url": "https://github.com/traxpsp/traxpsp/releases/download/1.0.0/TRAX.vpk",
+    "size": 1888949,
+    "sha256": "f9c5454789ba4a83b5e7dd89ed6955c75894bc65e4a51fda9beb15c6ae6ce267",
+    "creator": "traxpsp"
+  }
+}
