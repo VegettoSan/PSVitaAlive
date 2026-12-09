@@ -1,0 +1,50 @@
+{
+  "app_id": "netstream-vita",
+  "identifier": "psvitaalive-netstream-vita",
+  "source_url": "https://github.com/GrapheneCt/NetStream/releases/download/v3.35/NetStream.vpk",
+  "files": {
+    "netstream-vita v3.35.vpk": {
+      "size": 4279238,
+      "md5": "004ebfcf7f917c46a778472d6f87cf4c",
+      "sha256": "50938d4ebcb483a987af70b6ee374943f11200512e2586a4cf33cc5dbdc8ea75"
+    },
+    "icon0.png": {
+      "size": 7999,
+      "md5": "161735b2ff89f39aa65ad20efbf2963e",
+      "sha256": "5e9d2923c0fd01310605df5d0e356152912ac8cbf6afe8bee60be6ec1b6610ee"
+    },
+    "shot_01.png": {
+      "size": 748544,
+      "md5": "48923bc35bdc504a7f33554e8aaaea55",
+      "sha256": "f3dec8bb1b03512411699670e257bb508b88d0e1f9979d46157b0d7707c0e50d"
+    },
+    "SOURCES.txt": {
+      "size": 500,
+      "md5": "5e988b2c2ea8881eab071ada409b0633",
+      "sha256": "2d4eb63b9a4182e53d0bdb131899fc042b285451923bf988c1f68bd00d0bd732"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/netstream-vita/icon0.png": "icon0.png",
+    "https://raw.githubusercontent.com/GrapheneCt/NetStream/v3.35/demo.png": "shot_01.png"
+  },
+  "attempted": [
+    "netstream-vita v3.35.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-09T05:52:01+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "GRVA00024",
+    "name": "NetStream",
+    "search_title": "NetStream",
+    "version": "3.35",
+    "repo": "GrapheneCt/NetStream",
+    "tag": "v3.35",
+    "asset": "NetStream.vpk",
+    "url": "https://github.com/GrapheneCt/NetStream/releases/download/v3.35/NetStream.vpk",
+    "size": 4279238,
+    "sha256": "50938d4ebcb483a987af70b6ee374943f11200512e2586a4cf33cc5dbdc8ea75",
+    "creator": "GrapheneCt"
+  }
+}
