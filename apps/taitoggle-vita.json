@@ -16,9 +16,9 @@
   "v": "1.0.0",
   "vd": "2026-12-10",
   "sz": 282914,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/taitoggle-vita/2c560ab9b83008a636c15e07db85b85ed02a3e7a6e58a45a12bae44d666a8ffa.png",
+  "ic": "https://archive.org/download/psvitaalive-taitoggle-vita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/taitoggle-vita/1f535fb507bd9bcfbd760bf27e931c6de902563cfb5fd9e1bada6d0a449b4770.jpg"
+    "https://archive.org/download/psvitaalive-taitoggle-vita/shot_01.jpg"
   ],
   "sn": "Orbit",
   "si": "gh:1491395821",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/jimbob4000/taiToggle-Vita/releases/download/v1.0.0/taiToggle-1.0.0.vpk",
+      "u": "https://archive.org/download/psvitaalive-taitoggle-vita/taitoggle-vita%20v1.0.0.vpk",
       "rec": true
     }
   ]
