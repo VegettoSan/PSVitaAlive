@@ -36,18 +36,6 @@
       "title_id": "VITAFORGE",
       "sha256": "86a29731f11c86f271088b9d9c0d1986a6bb99f4a6029be369e1ca4fe4f3156c",
       "md5": "9781b216f4b4f4962ceb6ab78b1ff9de"
-    },
-    "minerdigdeep-vita": {
-      "version": "00.03",
-      "source_url": "https://github.com/vitaslop/MinerDigDeep-Vita/releases/download/v00.03/MinerDigDeepVita-00.03.vpk",
-      "archive_identifier": "psvitaalive-minerdigdeep-vita",
-      "filename": "minerdigdeep-vita v00.03.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-10T07:10:39+00:00",
-      "size_bytes": 2683916,
-      "title_id": "MINE00001",
-      "sha256": "9fc791332307597ccb491699a11dc34f854e5d42e37947b4fd4b9aa7bd70992f",
-      "md5": "9c690f96b7c1c4e7b82d5897df4def08"
     }
   },
   "superseded": {
