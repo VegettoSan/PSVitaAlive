@@ -36,6 +36,18 @@
       "title_id": "VITAFORGE",
       "sha256": "86a29731f11c86f271088b9d9c0d1986a6bb99f4a6029be369e1ca4fe4f3156c",
       "md5": "9781b216f4b4f4962ceb6ab78b1ff9de"
+    },
+    "black-vita": {
+      "version": "0.9.0",
+      "source_url": "https://github.com/HenryKun55/black-vita/releases/download/v0.9.0/black.vpk",
+      "archive_identifier": "psvitaalive-black-vita",
+      "filename": "black-vita v0.9.0.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-10T07:14:15+00:00",
+      "size_bytes": 10707153,
+      "title_id": "BLCK00001",
+      "sha256": "f483bdfd602a53c967a515228cc64dd2678981a3c7f46fbb35627485c8cf8bbb",
+      "md5": "d6404f8f78c468349ec85637c1dc2e41"
     }
   },
   "superseded": {
