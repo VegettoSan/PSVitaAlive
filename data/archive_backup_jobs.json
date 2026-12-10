@@ -36,6 +36,18 @@
       "title_id": "VITAFORGE",
       "sha256": "86a29731f11c86f271088b9d9c0d1986a6bb99f4a6029be369e1ca4fe4f3156c",
       "md5": "9781b216f4b4f4962ceb6ab78b1ff9de"
+    },
+    "mushihimesama-futari-vita": {
+      "version": "1.01",
+      "source_url": "https://github.com/nahucirujano/futari-vita/releases/download/v1.01/MushihimesamaFutari_1.01.vpk",
+      "archive_identifier": "psvitaalive-mushihimesama-futari-vita",
+      "filename": "mushihimesama-futari-vita v1.01.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-10T07:18:41+00:00",
+      "size_bytes": 36856396,
+      "title_id": "BUGP00002",
+      "sha256": "fab239260f7f952ff16f59fc9223f33232dbf5e7ea491ccf472bf49378670caf",
+      "md5": "a3f90b2445b3ff19991cc3d1f1d76be0"
     }
   },
   "superseded": {
