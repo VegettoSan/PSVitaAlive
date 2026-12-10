@@ -200,9 +200,9 @@
     "v": "1.0.0",
     "vd": "2026-12-10",
     "sz": 282914,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/taitoggle-vita/2c560ab9b83008a636c15e07db85b85ed02a3e7a6e58a45a12bae44d666a8ffa.png",
+    "ic": "https://archive.org/download/psvitaalive-taitoggle-vita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/taitoggle-vita/1f535fb507bd9bcfbd760bf27e931c6de902563cfb5fd9e1bada6d0a449b4770.jpg"
+      "https://archive.org/download/psvitaalive-taitoggle-vita/shot_01.jpg"
     ],
     "sn": "Orbit",
     "si": "gh:1491395821",
@@ -217,7 +217,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/jimbob4000/taiToggle-Vita/releases/download/v1.0.0/taiToggle-1.0.0.vpk",
+        "u": "https://archive.org/download/psvitaalive-taitoggle-vita/taitoggle-vita%20v1.0.0.vpk",
         "rec": true
       }
     ]
@@ -699,10 +699,10 @@
     "v": "1.0.0",
     "vd": "2026-12-09",
     "sz": 303336,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-return-to-launcher/695bed60ecbb6c094ae47905cd6ee0a425cad1bc91deeec40f532139584272d9.png",
+    "ic": "https://archive.org/download/psvitaalive-vita-return-to-launcher/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-return-to-launcher/25c209f0319fa6f91acac3bfb9a93412d970357c4dc5b6088706d68880f85e34.jpg",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-return-to-launcher/af5de53eb3b085a7d848da3bed711ef731336780e678f9f369d2a628479ae590.jpg"
+      "https://archive.org/download/psvitaalive-vita-return-to-launcher/shot_01.jpg",
+      "https://archive.org/download/psvitaalive-vita-return-to-launcher/shot_02.jpg"
     ],
     "sn": "Orbit",
     "si": "gh:1490311801",
@@ -717,7 +717,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/jimbob4000/Vita-Return-to-Launcher/releases/download/v1.0.0/ReturnToLauncher-1.0.0.vpk",
+        "u": "https://archive.org/download/psvitaalive-vita-return-to-launcher/vita-return-to-launcher%20v1.0.0.vpk",
         "rec": true
       }
     ]
