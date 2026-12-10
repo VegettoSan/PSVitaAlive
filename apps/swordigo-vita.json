@@ -32,6 +32,16 @@
       "rec": true
     },
     {
+      "type": "Game Files",
+      "name": "Game Files",
+      "url": "https://archive.org/download/psvitaalive-swordigo-vita/Swordigo_1.4.6_ARMv7_PSVita_Datos.zip",
+      "size": 82164316,
+      "extract_path": "ux0:data/",
+      "installed_paths": [
+        "swordigo"
+      ]
+    },
+    {
       "t": "Official Website",
       "n": "Release Page",
       "u": "https://github.com/Rinnegatamante/swordigo-vita/releases"

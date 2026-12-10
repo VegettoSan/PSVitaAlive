@@ -28,6 +28,16 @@
       "rec": true
     },
     {
+      "type": "Game Files",
+      "name": "Game Files",
+      "url": "https://archive.org/download/psvitaalive-immortal-dusk-vita/Immortal_Dusk_1.0.2_ARM_PSVita_Datos.zip",
+      "size": 26338547,
+      "extract_path": "ux0:data/",
+      "installed_paths": [
+        "immortaldusk"
+      ]
+    },
+    {
       "t": "Official Website",
       "n": "Release Page",
       "u": "https://github.com/MetalSyntax/Inmortal-Dusk-vita/releases"

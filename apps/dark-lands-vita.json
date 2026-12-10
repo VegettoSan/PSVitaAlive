@@ -32,6 +32,16 @@
       "rec": true
     },
     {
+      "type": "Game Files",
+      "name": "Game Files",
+      "url": "https://archive.org/download/psvitaalive-dark-lands-vita/Dark_Lands_1.5.6_ARMv7_PSVita_Datos.zip",
+      "size": 120961545,
+      "extract_path": "ux0:data/",
+      "installed_paths": [
+        "dla"
+      ]
+    },
+    {
       "t": "Official Website",
       "n": "Release Page",
       "u": "https://github.com/Rocroverss/Dark-Lands-psvita/releases"

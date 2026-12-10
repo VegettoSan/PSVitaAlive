@@ -31,6 +31,13 @@
       "rec": true
     },
     {
+      "type": "Game Files",
+      "name": "Game Files",
+      "url": "https://archive.org/download/psvitaalive-neighbours-from-hell/Neighbours_From_Hell_S1_1.1.5_Vita.zip",
+      "size": 466332950,
+      "extract_path": "ux0:app/HELL12345/"
+    },
+    {
       "t": "Official Website",
       "n": "Repository",
       "u": "https://github.com/malone46/NFH-PS-VITA/"

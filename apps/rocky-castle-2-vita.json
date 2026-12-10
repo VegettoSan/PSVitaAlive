@@ -32,6 +32,16 @@
       "rec": true
     },
     {
+      "type": "Game Files",
+      "name": "Game Files",
+      "url": "https://archive.org/download/psvitaalive-rocky-castle-2-vita/Rocky_Castle_2_1.0.21_ARMv7_PSVita_Datos.zip",
+      "size": 224436430,
+      "extract_path": "ux0:data/",
+      "installed_paths": [
+        "rocky2"
+      ]
+    },
+    {
       "t": "Official Website",
       "n": "Release Page",
       "u": "https://github.com/Rinnegatamante/rocky-castle-2-vita/releases"

@@ -32,6 +32,13 @@
       "rec": true
     },
     {
+      "type": "Game Files",
+      "name": "Game Files",
+      "url": "https://archive.org/download/psvitaalive-defender-ii-vita/Defender_II_1.4.6_PSVita_Datos.zip",
+      "size": 25989372,
+      "extract_path": "ux0:app/DDEF00001/"
+    },
+    {
       "t": "Official Website",
       "n": "Release Page",
       "u": "https://github.com/Rocroverss/Defender-II-PS-Vita-Port/releases"

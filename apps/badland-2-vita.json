@@ -36,6 +36,16 @@
       "n": "VPK",
       "u": "https://archive.org/download/psvitaalive-badland-2-vita/badland-2-vita%20v1.2.0.vpk",
       "rec": true
+    },
+    {
+      "type": "Game Files",
+      "name": "Game Files",
+      "url": "https://archive.org/download/psvitaalive-badland-2-vita/BADLAND_2_1.0.0.1062_ARMv7_PSVita_Datos.zip",
+      "size": 102976916,
+      "extract_path": "ux0:data/",
+      "installed_paths": [
+        "badland2"
+      ]
     }
   ]
 }

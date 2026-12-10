@@ -32,6 +32,16 @@
       "rec": true
     },
     {
+      "type": "Game Files",
+      "name": "Game Files",
+      "url": "https://archive.org/download/psvitaalive-rvgl-loader/RVGL_Loader_1.2_PSVita_Datos.zip",
+      "size": 253685522,
+      "extract_path": "ux0:data/",
+      "installed_paths": [
+        "rvgl"
+      ]
+    },
+    {
       "t": "Official Website",
       "n": "Release Page",
       "u": "https://github.com/Rinnegatamante/rvgl-vita/releases"

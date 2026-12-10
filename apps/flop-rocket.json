@@ -32,6 +32,13 @@
       "rec": true
     },
     {
+      "type": "Game Files",
+      "name": "Game Files",
+      "url": "https://archive.org/download/psvitaalive-flop-rocket/Flop_Rocket_100.0.33_PSVita_Datos.zip",
+      "size": 23284936,
+      "extract_path": "ux0:app/FLOPROCKE/"
+    },
+    {
       "t": "Official Website",
       "n": "Repository",
       "u": "https://github.com/MDashK/Flop-Rocket-Vita"

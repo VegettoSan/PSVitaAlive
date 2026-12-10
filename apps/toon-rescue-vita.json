@@ -32,6 +32,16 @@
       "rec": true
     },
     {
+      "type": "Game Files",
+      "name": "Game Files",
+      "url": "https://archive.org/download/psvitaalive-toon-rescue-vita/Toon_Rescue_1.2.17_ARMv7_PSVita_Datos.zip",
+      "size": 127373270,
+      "extract_path": "ux0:data/",
+      "installed_paths": [
+        "toon"
+      ]
+    },
+    {
       "t": "Official Website",
       "n": "Release Page",
       "u": "https://github.com/Rinnegatamante/toon-rescue-vita/releases"

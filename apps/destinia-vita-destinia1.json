@@ -28,6 +28,16 @@
       "rec": true
     },
     {
+      "type": "Game Files",
+      "name": "Game Files",
+      "url": "https://archive.org/download/psvitaalive-destinia-vita-destinia1/Destinia_MetalSyntax_1.0.6_ARM_PSVita_Datos.zip",
+      "size": 6867814,
+      "extract_path": "ux0:data/",
+      "installed_paths": [
+        "destinia"
+      ]
+    },
+    {
       "t": "Official Website",
       "n": "Release Page",
       "u": "https://github.com/MetalSyntax/Destinia-vita/releases"

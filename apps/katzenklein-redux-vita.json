@@ -32,6 +32,16 @@
       "rec": true
     },
     {
+      "type": "Game Files",
+      "name": "Game Files",
+      "url": "https://archive.org/download/psvitaalive-katzenklein-redux-vita/KatzenKlein_Redux_1.0.3_ARMv7_PSVita_Datos.zip",
+      "size": 9809288,
+      "extract_path": "ux0:data/",
+      "installed_paths": [
+        "kkr"
+      ]
+    },
+    {
       "t": "Official Website",
       "n": "Release Page",
       "u": "https://github.com/Rocroverss/katzenklein-redux-psvita-port/releases"

@@ -32,6 +32,16 @@
       "rec": true
     },
     {
+      "type": "Game Files",
+      "name": "Game Files",
+      "url": "https://archive.org/download/psvitaalive-pickleball-vita/Pickleball_Pro_0.4.0_PSVita_Datos.zip",
+      "size": 4636410,
+      "extract_path": "ux0:data/",
+      "installed_paths": [
+        "pickleball"
+      ]
+    },
+    {
       "t": "Official Website",
       "n": "Release Page",
       "u": "https://github.com/Rinnegatamante/pickleball_vita/releases"
