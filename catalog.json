@@ -21,7 +21,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/HenryKun55/black-vita/releases/download/v0.9.0/black.vpk",
+        "u": "https://archive.org/download/psvitaalive-black-vita/black-vita%20v0.9.0.vpk",
         "sz": 10707153,
         "rec": true
       },
@@ -86,7 +86,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/vitaslop/MinerDigDeep-Vita/releases/download/v00.03/MinerDigDeepVita-00.03.vpk",
+        "u": "https://archive.org/download/psvitaalive-minerdigdeep-vita/minerdigdeep-vita%20v00.03.vpk",
         "rec": true
       }
     ]
@@ -121,7 +121,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/kion-dgl/psz-decomp/releases/download/v0.9.1/psz-decomp-v0.9.1-vita.vpk",
+        "u": "https://archive.org/download/psvitaalive-phantasy-star-zero/phantasy-star-zero%20v0.9.1.vpk",
         "sz": 4517666,
         "rec": true
       }
@@ -390,7 +390,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/danos-x5/NFSUG2_VITA/releases/download/v0.9.7/NFSU2VITA.vpk",
+        "u": "https://archive.org/download/NFSUG2_VITA/nfs-underground-2%20v0.9.7.vpk",
         "sz": 13057169,
         "rec": true
       },
@@ -541,7 +541,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/xesf/umd-player/releases/download/v1.0.1/umdplayer-v1.0.1.vpk",
+        "u": "https://archive.org/download/psvitaalive-umd-player/umd-player%20v1.0.1.vpk",
         "rec": true
       }
     ]
