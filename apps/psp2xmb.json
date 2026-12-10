@@ -1,0 +1,58 @@
+{
+  "id": "psp2xmb",
+  "tid": "PSP2XMB",
+  "n": "psp2xmb",
+  "d": "The XMB as your PS Vita's home screen. A taiHEN plugin for 3.65 Enso.",
+  "ld": "psp2xmb is a taiHEN plugin that turns the LiveArea home screen into a full PS3-style XMB: categories across, your games and apps down, the wave rolling behind it all. It runs inside SceShell itself, so it's always there when you press PS, and Sony's system still runs everything under it.",
+  "aids": [
+    "originalflava"
+  ],
+  "cid": "customization",
+  "sids": [
+    "bubbles",
+    "livearea",
+    "interface"
+  ],
+  "v": "0.1",
+  "vd": "2026-12-10",
+  "req": "psp2xmb works nicely with NoLockScreen (ur0:tai/nolockscreen.suprx): wake the Vita and you land straight on the XMB.",
+  "sz": 179200,
+  "st": "Verified",
+  "l": [
+    {
+      "t": "Plugin",
+      "n": "psp2xmb.suprx",
+      "u": "https://github.com/originalflava/psp2xmb/releases/download/v0.1/psp2xmb.suprx",
+      "sz": 105077,
+      "xp": "ur0:tai/",
+      "sec": "*main",
+      "ln": "ur0:tai/psp2xmb.suprx",
+      "rq": true
+    },
+    {
+      "t": "Plugin",
+      "n": "psp2xmb.rco",
+      "u": "https://github.com/originalflava/psp2xmb/releases/download/v0.1/psp2xmb.rco",
+      "sz": 29984,
+      "xp": "ur0:tai",
+      "sec": "none",
+      "rq": true
+    },
+    {
+      "t": "Data Files",
+      "n": "Icons and Sounds",
+      "u": "https://github.com/originalflava/psp2xmb/releases/download/v0.1/psp2xmb-data-v0.1.zip",
+      "sz": 56912,
+      "xp": "ur0:data/",
+      "ips": [
+        "psp2xmb/icons",
+        "psp2xmb/sounds"
+      ]
+    }
+  ],
+  "ic": "https://github.com/originalflava/psp2xmb/blob/b940d9e40ac3b4b9957a885f2ab8ca2a775932ce/22068.png",
+  "ss": [
+    "https://github.com/originalflava/psp2xmb/blob/b940d9e40ac3b4b9957a885f2ab8ca2a775932ce/docs/screenshots/xmb_settings.png",
+    "https://github.com/originalflava/psp2xmb/blob/b940d9e40ac3b4b9957a885f2ab8ca2a775932ce/docs/screenshots/xmb_utilities.png"
+  ]
+}
