@@ -183,6 +183,46 @@
     ]
   },
   {
+    "id": "taitoggle-vita",
+    "tid": "TAITOGGLE",
+    "n": "taiToggle",
+    "d": "PS Vita app: switch taiHEN plugins on and off without editing config.txt by hand",
+    "ld": "A PS Vita app that lists the plugins in your taiHEN config and lets you switch each one on or off.",
+    "aids": [
+      "jimbob4000"
+    ],
+    "cid": "plugins",
+    "sids": [
+      "other"
+    ],
+    "req": "- Lists every plugin in your tai config (ux0:tai/config.txt if you have one, otherwise ur0:tai/config.txt), A to Z, with the section it's under: KERNEL, main, ALL or a title ID.\n- Install the VPK with VitaShell or any VPK installer, open taiToggle, switch plugins on or off, press Square to save, and restart the Vita.\n- If the Vita doesn't start properly after a change, hold L while powering on to start without plugins. Then switch the plugin back, or copy config_taiToggle_backup.txt over the tai config.\n- Test mode: create an empty ux0:data/taiToggle/test and put a copy of your config at ux0:data/taiToggle/taitest/config.txt. The app then edits only the copy.\n- Requires HENkaku/taiHEN. Tested on firmware 3.65.\n- Lists every plugin line in your tai config (ux0:tai/config.txt if you have one, otherwise ur0:tai/config.txt), A to Z, with the section it's under: KERNEL, main (LiveArea), ALL (every app) or a title ID.\n- Requires HENkaku/taiHEN.\n- Not listed at all: a switched-off line that would do nothing if switched on, because it's a kernel plugin (.skprx) outside KERNEL, a user plugin (.suprx) under it, or a second copy of a line that's already on in the same section.\n- If the Vita doesn't start properly after a change, hold L while powering on to start without plugins. Then switch the plugin back on or off, or copy config_taiToggle_backup.txt over the tai config.\n- Create an empty file ux0:data/taiToggle/test and put a copy of your tai config at ux0:data/taiToggle/taitest/config.txt. The app then shows TEST MODE and reads and writes only that copy. Delete the test file to go back to the real tai config.",
+    "st": "Archive",
+    "v": "1.0.0",
+    "vd": "2026-12-10",
+    "sz": 282914,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/taitoggle-vita/2c560ab9b83008a636c15e07db85b85ed02a3e7a6e58a45a12bae44d666a8ffa.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/taitoggle-vita/1f535fb507bd9bcfbd760bf27e931c6de902563cfb5fd9e1bada6d0a449b4770.jpg"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1491395821",
+    "su": "https://github.com/jimbob4000/taiToggle-Vita",
+    "rp": "https://github.com/jimbob4000/taiToggle-Vita/releases/tag/v1.0.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/jimbob4000/taiToggle-Vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/jimbob4000/taiToggle-Vita/releases/download/v1.0.0/taiToggle-1.0.0.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "cutscene",
     "tid": "REEL00001",
     "n": "Cutscene",
@@ -341,6 +381,46 @@
     ],
     "ss": [
       "https://archive.org/download/psvitaalive-engstrom/icon0.png"
+    ]
+  },
+  {
+    "id": "kvita",
+    "tid": "KVIT00001",
+    "n": "KVita",
+    "d": "Cliente no oficial de Kick para PS Vita (homebrew): Con directos hasta 720p60 con decodificación por hardware, chat en vivo, favoritos, modo podcast, drops y predicciones.",
+    "ld": "Cliente **no oficial** de Kick para **PS Vita** (homebrew): directos hasta 720p60 con decodificación por hardware, chat en vivo, favoritos, modo podcast, drops y predicciones con tu cuenta.",
+    "aids": [
+      "daezepam"
+    ],
+    "cid": "media",
+    "sids": [
+      "video-player"
+    ],
+    "req": "- no data",
+    "st": "Archive",
+    "v": "1.2.0",
+    "vd": "2026-12-09",
+    "sz": 3370158,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/kvita/c95331148a464f5af8d46d472fdbdda541ec7c18ab833d6085d0bc4f12a8cd92.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/kvita/43272b6b40411a1eca8a6062726bcc90573c7f459fab4217d93bb13700213cda.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1490219780",
+    "su": "https://github.com/Daezepam/KVita",
+    "rp": "https://github.com/Daezepam/KVita/releases/tag/v1.2.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Daezepam/KVita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Daezepam/KVita/releases/download/v1.2.0/KVita.vpk",
+        "rec": true
+      }
     ]
   },
   {
@@ -597,6 +677,47 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-umd-player/umd-player%20v1.0.1.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "vita-return-to-launcher",
+    "tid": "RTLCONFIG",
+    "n": "Return to Launcher",
+    "d": "PS Vita taiHEN plugin that reopens your launcher after a game closes, with a companion app for setup",
+    "ld": "A taiHEN plugin for the PS Vita to automatically re-open homebrew launcher apps once a game has been closed. Multiple launchers can be used at once and one app can be launched when the Vita boots up.",
+    "aids": [
+      "jimbob4000"
+    ],
+    "cid": "plugins",
+    "sids": [
+      "other"
+    ],
+    "req": "- Plugin for manual install (return-to-launcher.suprx).\n- App for easy install and configuration (Return to Launcher, RTLCONFIG): installs, updates and removes the plugin, changing only its own line in the tai config with a backup first. Picks your launchers and startup app from the apps on your Vita, and changes the other settings.\n- With the app: install the VPK, open Return to Launcher, choose Install plugin, pick your launchers, then restart the Vita.\n- By hand: copy return-to-launcher.suprx to ur0:tai/, add ur0:tai/return-to-launcher.suprx under main in your tai config, and restart. The plugin creates ux0:data/ReturnToLauncher/config.txt with a short guide; set launchers= there.\n- Requires HENkaku/taiHEN. Tested on firmware 3.65.\n- You can also install the standalone plugin by hand and edit its settings file yourself.\n- Open Return to Launcher and choose Install plugin. It copies the plugin to ur0:tai/return-to-launcher.suprx and adds one line under main in your tai config. A backup, config_rtl_backup.txt, is saved next to the tai config first.\n- Copy return-to-launcher.suprx to ur0:tai/ (another folder works, but keep the file name).\n- In your tai config (ux0:tai/config.txt if you have one, otherwise ur0:tai/config.txt), add the line under main:\n- With the app: install the new VPK and open the app. If its plugin is newer than the installed one, it offers to update it (only the plugin file is replaced). Then restart the Vita.",
+    "st": "Archive",
+    "v": "1.0.0",
+    "vd": "2026-12-09",
+    "sz": 303336,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-return-to-launcher/695bed60ecbb6c094ae47905cd6ee0a425cad1bc91deeec40f532139584272d9.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-return-to-launcher/25c209f0319fa6f91acac3bfb9a93412d970357c4dc5b6088706d68880f85e34.jpg",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-return-to-launcher/af5de53eb3b085a7d848da3bed711ef731336780e678f9f369d2a628479ae590.jpg"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1490311801",
+    "su": "https://github.com/jimbob4000/Vita-Return-to-Launcher",
+    "rp": "https://github.com/jimbob4000/Vita-Return-to-Launcher/releases/tag/v1.0.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/jimbob4000/Vita-Return-to-Launcher"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/jimbob4000/Vita-Return-to-Launcher/releases/download/v1.0.0/ReturnToLauncher-1.0.0.vpk",
         "rec": true
       }
     ]

@@ -1,0 +1,41 @@
+{
+  "id": "vita-return-to-launcher",
+  "tid": "RTLCONFIG",
+  "n": "Return to Launcher",
+  "d": "PS Vita taiHEN plugin that reopens your launcher after a game closes, with a companion app for setup",
+  "ld": "A taiHEN plugin for the PS Vita to automatically re-open homebrew launcher apps once a game has been closed. Multiple launchers can be used at once and one app can be launched when the Vita boots up.",
+  "aids": [
+    "jimbob4000"
+  ],
+  "cid": "plugins",
+  "sids": [
+    "other"
+  ],
+  "req": "- Plugin for manual install (return-to-launcher.suprx).\n- App for easy install and configuration (Return to Launcher, RTLCONFIG): installs, updates and removes the plugin, changing only its own line in the tai config with a backup first. Picks your launchers and startup app from the apps on your Vita, and changes the other settings.\n- With the app: install the VPK, open Return to Launcher, choose Install plugin, pick your launchers, then restart the Vita.\n- By hand: copy return-to-launcher.suprx to ur0:tai/, add ur0:tai/return-to-launcher.suprx under main in your tai config, and restart. The plugin creates ux0:data/ReturnToLauncher/config.txt with a short guide; set launchers= there.\n- Requires HENkaku/taiHEN. Tested on firmware 3.65.\n- You can also install the standalone plugin by hand and edit its settings file yourself.\n- Open Return to Launcher and choose Install plugin. It copies the plugin to ur0:tai/return-to-launcher.suprx and adds one line under main in your tai config. A backup, config_rtl_backup.txt, is saved next to the tai config first.\n- Copy return-to-launcher.suprx to ur0:tai/ (another folder works, but keep the file name).\n- In your tai config (ux0:tai/config.txt if you have one, otherwise ur0:tai/config.txt), add the line under main:\n- With the app: install the new VPK and open the app. If its plugin is newer than the installed one, it offers to update it (only the plugin file is replaced). Then restart the Vita.",
+  "st": "Archive",
+  "v": "1.0.0",
+  "vd": "2026-12-09",
+  "sz": 303336,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-return-to-launcher/695bed60ecbb6c094ae47905cd6ee0a425cad1bc91deeec40f532139584272d9.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-return-to-launcher/25c209f0319fa6f91acac3bfb9a93412d970357c4dc5b6088706d68880f85e34.jpg",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-return-to-launcher/af5de53eb3b085a7d848da3bed711ef731336780e678f9f369d2a628479ae590.jpg"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1490311801",
+  "su": "https://github.com/jimbob4000/Vita-Return-to-Launcher",
+  "rp": "https://github.com/jimbob4000/Vita-Return-to-Launcher/releases/tag/v1.0.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/jimbob4000/Vita-Return-to-Launcher"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/jimbob4000/Vita-Return-to-Launcher/releases/download/v1.0.0/ReturnToLauncher-1.0.0.vpk",
+      "rec": true
+    }
+  ]
+}

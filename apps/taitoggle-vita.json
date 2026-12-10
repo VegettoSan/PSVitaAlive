@@ -1,0 +1,40 @@
+{
+  "id": "taitoggle-vita",
+  "tid": "TAITOGGLE",
+  "n": "taiToggle",
+  "d": "PS Vita app: switch taiHEN plugins on and off without editing config.txt by hand",
+  "ld": "A PS Vita app that lists the plugins in your taiHEN config and lets you switch each one on or off.",
+  "aids": [
+    "jimbob4000"
+  ],
+  "cid": "plugins",
+  "sids": [
+    "other"
+  ],
+  "req": "- Lists every plugin in your tai config (ux0:tai/config.txt if you have one, otherwise ur0:tai/config.txt), A to Z, with the section it's under: KERNEL, main, ALL or a title ID.\n- Install the VPK with VitaShell or any VPK installer, open taiToggle, switch plugins on or off, press Square to save, and restart the Vita.\n- If the Vita doesn't start properly after a change, hold L while powering on to start without plugins. Then switch the plugin back, or copy config_taiToggle_backup.txt over the tai config.\n- Test mode: create an empty ux0:data/taiToggle/test and put a copy of your config at ux0:data/taiToggle/taitest/config.txt. The app then edits only the copy.\n- Requires HENkaku/taiHEN. Tested on firmware 3.65.\n- Lists every plugin line in your tai config (ux0:tai/config.txt if you have one, otherwise ur0:tai/config.txt), A to Z, with the section it's under: KERNEL, main (LiveArea), ALL (every app) or a title ID.\n- Requires HENkaku/taiHEN.\n- Not listed at all: a switched-off line that would do nothing if switched on, because it's a kernel plugin (.skprx) outside KERNEL, a user plugin (.suprx) under it, or a second copy of a line that's already on in the same section.\n- If the Vita doesn't start properly after a change, hold L while powering on to start without plugins. Then switch the plugin back on or off, or copy config_taiToggle_backup.txt over the tai config.\n- Create an empty file ux0:data/taiToggle/test and put a copy of your tai config at ux0:data/taiToggle/taitest/config.txt. The app then shows TEST MODE and reads and writes only that copy. Delete the test file to go back to the real tai config.",
+  "st": "Archive",
+  "v": "1.0.0",
+  "vd": "2026-12-10",
+  "sz": 282914,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/taitoggle-vita/2c560ab9b83008a636c15e07db85b85ed02a3e7a6e58a45a12bae44d666a8ffa.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/taitoggle-vita/1f535fb507bd9bcfbd760bf27e931c6de902563cfb5fd9e1bada6d0a449b4770.jpg"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1491395821",
+  "su": "https://github.com/jimbob4000/taiToggle-Vita",
+  "rp": "https://github.com/jimbob4000/taiToggle-Vita/releases/tag/v1.0.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/jimbob4000/taiToggle-Vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/jimbob4000/taiToggle-Vita/releases/download/v1.0.0/taiToggle-1.0.0.vpk",
+      "rec": true
+    }
+  ]
+}
