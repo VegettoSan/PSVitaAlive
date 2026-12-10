@@ -1974,6 +1974,9 @@
     "KUNI00002": {
       "version": "v.0.1"
     },
+    "KVIT00001": {
+      "version": "1.2.0"
+    },
     "L4D200001": {
       "version": "v.0.1.1"
     },
@@ -3336,6 +3339,9 @@
     "RTFD12345": {
       "version": "v.1.0"
     },
+    "RTLCONFIG": {
+      "version": "1.0.0"
+    },
     "RTRLVAREA": {
       "version": "v.1.0"
     },
@@ -3857,6 +3863,9 @@
     },
     "T64V00009": {
       "version": "1.0"
+    },
+    "TAITOGGLE": {
+      "version": "1.0.0"
     },
     "TAMA99999": {
       "version": "v.0.1"
