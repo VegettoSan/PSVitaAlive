@@ -1,0 +1,56 @@
+{
+  "app_id": "vita-return-to-launcher",
+  "identifier": "psvitaalive-vita-return-to-launcher",
+  "source_url": "https://github.com/jimbob4000/Vita-Return-to-Launcher/releases/download/v1.0.0/ReturnToLauncher-1.0.0.vpk",
+  "files": {
+    "vita-return-to-launcher v1.0.0.vpk": {
+      "size": 303336,
+      "md5": "619f2f364559d89feb4fc06f397d5dc5",
+      "sha256": "8d7153c742b184dabf021762dbe2305d39582974b3953fe89017c32a3a912de0"
+    },
+    "icon0.png": {
+      "size": 1937,
+      "md5": "cf6a28bb619b4e70568c8aeb07527456",
+      "sha256": "695bed60ecbb6c094ae47905cd6ee0a425cad1bc91deeec40f532139584272d9"
+    },
+    "shot_01.jpg": {
+      "size": 30872,
+      "md5": "9c8e4677877fa4e9ab521c13d9e4a5a4",
+      "sha256": "25c209f0319fa6f91acac3bfb9a93412d970357c4dc5b6088706d68880f85e34"
+    },
+    "shot_02.jpg": {
+      "size": 32069,
+      "md5": "984eb9c4e67de45f0f36536230436b08",
+      "sha256": "af5de53eb3b085a7d848da3bed711ef731336780e678f9f369d2a628479ae590"
+    },
+    "SOURCES.txt": {
+      "size": 910,
+      "md5": "5c59a4fd43061773231f0c2b590081b1",
+      "sha256": "11ee646693b3179b82346e95bb61b71ec9c39b29173017c4512021b4189f3b6f"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-return-to-launcher/695bed60ecbb6c094ae47905cd6ee0a425cad1bc91deeec40f532139584272d9.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-return-to-launcher/25c209f0319fa6f91acac3bfb9a93412d970357c4dc5b6088706d68880f85e34.jpg": "shot_01.jpg",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-return-to-launcher/af5de53eb3b085a7d848da3bed711ef731336780e678f9f369d2a628479ae590.jpg": "shot_02.jpg"
+  },
+  "attempted": [
+    "vita-return-to-launcher v1.0.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-10T16:56:25+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "RTLCONFIG",
+    "name": "Return to Launcher",
+    "search_title": "Return to Launcher",
+    "version": "1.0.0",
+    "repo": "jimbob4000/Vita-Return-to-Launcher",
+    "tag": "v1.0.0",
+    "asset": "ReturnToLauncher-1.0.0.vpk",
+    "url": "https://github.com/jimbob4000/Vita-Return-to-Launcher/releases/download/v1.0.0/ReturnToLauncher-1.0.0.vpk",
+    "size": 303336,
+    "sha256": "8d7153c742b184dabf021762dbe2305d39582974b3953fe89017c32a3a912de0",
+    "creator": "jimbob4000"
+  }
+}
