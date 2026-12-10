@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/taitoggle-vita/1f535fb507bd9bcfbd760bf27e931c6de902563cfb5fd9e1bada6d0a449b4770.jpg": "shot_01.jpg"
   },
   "attempted": [
-    "taitoggle-vita v1.0.0.vpk"
+    "taitoggle-vita v1.0.0.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-10T16:54:52+00:00",
