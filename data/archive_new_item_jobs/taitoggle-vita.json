@@ -1,0 +1,50 @@
+{
+  "app_id": "taitoggle-vita",
+  "identifier": "psvitaalive-taitoggle-vita",
+  "source_url": "https://github.com/jimbob4000/taiToggle-Vita/releases/download/v1.0.0/taiToggle-1.0.0.vpk",
+  "files": {
+    "taitoggle-vita v1.0.0.vpk": {
+      "size": 282914,
+      "md5": "0284d0859087af780c40ceae782d5f73",
+      "sha256": "11be507c8426091afbc7a8c9ac6b7c66cf9d8d2d75b43bf02d589a03a8a2f07e"
+    },
+    "icon0.png": {
+      "size": 1158,
+      "md5": "6a87e35ffb9a277b557078808c497a42",
+      "sha256": "2c560ab9b83008a636c15e07db85b85ed02a3e7a6e58a45a12bae44d666a8ffa"
+    },
+    "shot_01.jpg": {
+      "size": 51444,
+      "md5": "3d0271a862081c02c49600194e62791d",
+      "sha256": "1f535fb507bd9bcfbd760bf27e931c6de902563cfb5fd9e1bada6d0a449b4770"
+    },
+    "SOURCES.txt": {
+      "size": 670,
+      "md5": "cd8a7bea503c1ce9a4a84dde78f8add7",
+      "sha256": "742b970c9ee76acaebdbbd9a4611bb8f34aac37d284ac5613d3ae7d5d214db35"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/taitoggle-vita/2c560ab9b83008a636c15e07db85b85ed02a3e7a6e58a45a12bae44d666a8ffa.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/taitoggle-vita/1f535fb507bd9bcfbd760bf27e931c6de902563cfb5fd9e1bada6d0a449b4770.jpg": "shot_01.jpg"
+  },
+  "attempted": [
+    "taitoggle-vita v1.0.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-10T16:54:52+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "TAITOGGLE",
+    "name": "taiToggle",
+    "search_title": "taiToggle",
+    "version": "1.0.0",
+    "repo": "jimbob4000/taiToggle-Vita",
+    "tag": "v1.0.0",
+    "asset": "taiToggle-1.0.0.vpk",
+    "url": "https://github.com/jimbob4000/taiToggle-Vita/releases/download/v1.0.0/taiToggle-1.0.0.vpk",
+    "size": 282914,
+    "sha256": "11be507c8426091afbc7a8c9ac6b7c66cf9d8d2d75b43bf02d589a03a8a2f07e",
+    "creator": "jimbob4000"
+  }
+}
