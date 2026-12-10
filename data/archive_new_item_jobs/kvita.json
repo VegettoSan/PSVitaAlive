@@ -1,0 +1,50 @@
+{
+  "app_id": "kvita",
+  "identifier": "psvitaalive-kvita",
+  "source_url": "https://github.com/Daezepam/KVita/releases/download/v1.2.0/KVita.vpk",
+  "files": {
+    "kvita v1.2.0.vpk": {
+      "size": 3370158,
+      "md5": "a1517a35d09d360083360cf1b9d38b0d",
+      "sha256": "857b243fed9435fa77507e5a9af6fe0d1fea1b79d89d8e08e2a80299f2a2490f"
+    },
+    "icon0.png": {
+      "size": 7744,
+      "md5": "7996c048230cd83e4244059856a5e08f",
+      "sha256": "c95331148a464f5af8d46d472fdbdda541ec7c18ab833d6085d0bc4f12a8cd92"
+    },
+    "shot_01.png": {
+      "size": 203415,
+      "md5": "fc898f7a5f23136415dd896c45d8ba13",
+      "sha256": "43272b6b40411a1eca8a6062726bcc90573c7f459fab4217d93bb13700213cda"
+    },
+    "SOURCES.txt": {
+      "size": 603,
+      "md5": "724fbd8a36b4e919536b523e82526072",
+      "sha256": "bae9459666dd4c78fb6255c2ed0684329c0748d0794883c25aabfc11ed1054cb"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/kvita/c95331148a464f5af8d46d472fdbdda541ec7c18ab833d6085d0bc4f12a8cd92.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/kvita/43272b6b40411a1eca8a6062726bcc90573c7f459fab4217d93bb13700213cda.png": "shot_01.png"
+  },
+  "attempted": [
+    "kvita v1.2.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-10T16:52:38+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "KVIT00001",
+    "name": "KVita",
+    "search_title": "KVita",
+    "version": "1.2.0",
+    "repo": "Daezepam/KVita",
+    "tag": "v1.2.0",
+    "asset": "KVita.vpk",
+    "url": "https://github.com/Daezepam/KVita/releases/download/v1.2.0/KVita.vpk",
+    "size": 3370158,
+    "sha256": "857b243fed9435fa77507e5a9af6fe0d1fea1b79d89d8e08e2a80299f2a2490f",
+    "creator": "Daezepam"
+  }
+}
