@@ -38,12 +38,12 @@
       "rec": true
     },
     {
-      "type": "Game Files",
-      "name": "Game Files",
-      "url": "https://archive.org/download/psvitaalive-minigore2-vita/Minigore_2_Zombies_1.28_Vita_2.0.zip",
-      "size": 60956296,
-      "extract_path": "ux0:data/",
-      "installed_paths": [
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/psvitaalive-minigore2-vita/Minigore_2_Zombies_1.28_Vita_2.0.zip",
+      "sz": 60956296,
+      "xp": "ux0:data/",
+      "ips": [
         "minigore2"
       ]
     }

@@ -32,12 +32,12 @@
       "rec": true
     },
     {
-      "type": "Game Files",
-      "name": "Game Files",
-      "url": "https://archive.org/download/psvitaalive-pickleball-vita/Pickleball_Pro_0.4.0_PSVita_Datos.zip",
-      "size": 4636410,
-      "extract_path": "ux0:data/",
-      "installed_paths": [
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/psvitaalive-pickleball-vita/Pickleball_Pro_0.4.0_PSVita_Datos.zip",
+      "sz": 4636410,
+      "xp": "ux0:data/",
+      "ips": [
         "pickleball"
       ]
     },

@@ -28,12 +28,12 @@
       "rec": true
     },
     {
-      "type": "Game Files",
-      "name": "Game Files",
-      "url": "https://archive.org/download/psvitaalive-immortal-dusk-vita/Immortal_Dusk_1.0.2_ARM_PSVita_Datos.zip",
-      "size": 26338547,
-      "extract_path": "ux0:data/",
-      "installed_paths": [
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/psvitaalive-immortal-dusk-vita/Immortal_Dusk_1.0.2_ARM_PSVita_Datos.zip",
+      "sz": 26338547,
+      "xp": "ux0:data/",
+      "ips": [
         "immortaldusk"
       ]
     },

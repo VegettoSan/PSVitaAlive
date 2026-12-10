@@ -32,12 +32,12 @@
       "rec": true
     },
     {
-      "type": "Game Files",
-      "name": "Game Files",
-      "url": "https://archive.org/download/psvitaalive-jet-car-stunts-2-vita/Jet_Car_Stunts_2_1.0.19_ARMv7_PSVita_Datos.zip",
-      "size": 44034125,
-      "extract_path": "ux0:data/",
-      "installed_paths": [
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/psvitaalive-jet-car-stunts-2-vita/Jet_Car_Stunts_2_1.0.19_ARMv7_PSVita_Datos.zip",
+      "sz": 44034125,
+      "xp": "ux0:data/",
+      "ips": [
         "jetcarstunts"
       ]
     },

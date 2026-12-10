@@ -32,12 +32,12 @@
       "rec": true
     },
     {
-      "type": "Game Files",
-      "name": "Game Files",
-      "url": "https://archive.org/download/psvitaalive-hassey-collection/Hassey_Collection_Galcon_2_1.9.5_BREAKFINITY_1.7.0_ARMv7_PSVita_Datos.zip",
-      "size": 31798709,
-      "extract_path": "ux0:data/",
-      "installed_paths": [
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/psvitaalive-hassey-collection/Hassey_Collection_Galcon_2_1.9.5_BREAKFINITY_1.7.0_ARMv7_PSVita_Datos.zip",
+      "sz": 31798709,
+      "xp": "ux0:data/",
+      "ips": [
         "hassey"
       ]
     },

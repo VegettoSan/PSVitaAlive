@@ -32,12 +32,12 @@
       "rec": true
     },
     {
-      "type": "Game Files",
-      "name": "Game Files",
-      "url": "https://archive.org/download/psvitaalive-untitled50-vita/UNTITLED50_APK_Oficial_ARMv7_PSVita_Datos.zip",
-      "size": 3824035,
-      "extract_path": "ux0:data/",
-      "installed_paths": [
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/psvitaalive-untitled50-vita/UNTITLED50_APK_Oficial_ARMv7_PSVita_Datos.zip",
+      "sz": 3824035,
+      "xp": "ux0:data/",
+      "ips": [
         "UNTITLED50"
       ]
     },

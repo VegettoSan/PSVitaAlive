@@ -32,12 +32,12 @@
       "rec": true
     },
     {
-      "type": "Game Files",
-      "name": "Game Files",
-      "url": "https://archive.org/download/psvitaalive-real-time-racing-manager-vita/Real_Time_Racing_Manager_1.5_ARMv7_PSVita_Datos.zip",
-      "size": 42545517,
-      "extract_path": "ux0:data/",
-      "installed_paths": [
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/psvitaalive-real-time-racing-manager-vita/Real_Time_Racing_Manager_1.5_ARMv7_PSVita_Datos.zip",
+      "sz": 42545517,
+      "xp": "ux0:data/",
+      "ips": [
         "rrm"
       ]
     },

@@ -32,12 +32,12 @@
       "rec": true
     },
     {
-      "type": "Game Files",
-      "name": "Game Files",
-      "url": "https://archive.org/download/psvitaalive-flappy-nyan-vita/Flappy_Nyan_1.14_ARMv7_PSVita_Datos.zip",
-      "size": 20987762,
-      "extract_path": "ux0:data/",
-      "installed_paths": [
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/psvitaalive-flappy-nyan-vita/Flappy_Nyan_1.14_ARMv7_PSVita_Datos.zip",
+      "sz": 20987762,
+      "xp": "ux0:data/",
+      "ips": [
         "flappy"
       ]
     },

@@ -31,11 +31,11 @@
       "rec": true
     },
     {
-      "type": "Game Files",
-      "name": "Game Files",
-      "url": "https://archive.org/download/psvitaalive-neighbours-from-hell/Neighbours_From_Hell_S1_1.1.5_Vita.zip",
-      "size": 466332950,
-      "extract_path": "ux0:app/HELL12345/"
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/psvitaalive-neighbours-from-hell/Neighbours_From_Hell_S1_1.1.5_Vita.zip",
+      "sz": 466332950,
+      "xp": "ux0:app/HELL12345/"
     },
     {
       "t": "Official Website",

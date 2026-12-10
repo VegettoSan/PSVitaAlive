@@ -27,12 +27,12 @@
       "rec": true
     },
     {
-      "type": "Game Files",
-      "name": "Game Files",
-      "url": "https://archive.org/download/psvitaalive-inotia-3-children-of-carnia/Inotia_3_1.3.2_ARM_PSVita_Datos.zip",
-      "size": 19016722,
-      "extract_path": "ux0:data/",
-      "installed_paths": [
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/psvitaalive-inotia-3-children-of-carnia/Inotia_3_1.3.2_ARM_PSVita_Datos.zip",
+      "sz": 19016722,
+      "xp": "ux0:data/",
+      "ips": [
         "inotia3"
       ]
     },

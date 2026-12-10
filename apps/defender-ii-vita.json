@@ -32,11 +32,11 @@
       "rec": true
     },
     {
-      "type": "Game Files",
-      "name": "Game Files",
-      "url": "https://archive.org/download/psvitaalive-defender-ii-vita/Defender_II_1.4.6_PSVita_Datos.zip",
-      "size": 25989372,
-      "extract_path": "ux0:app/DDEF00001/"
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/psvitaalive-defender-ii-vita/Defender_II_1.4.6_PSVita_Datos.zip",
+      "sz": 25989372,
+      "xp": "ux0:app/DDEF00001/"
     },
     {
       "t": "Official Website",

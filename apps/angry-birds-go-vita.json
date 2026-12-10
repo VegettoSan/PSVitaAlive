@@ -25,12 +25,12 @@
       "rec": true
     },
     {
-      "type": "Game Files",
-      "name": "Game Files",
-      "url": "https://archive.org/download/psvitaalive-angry-birds-go-vita/Angry_Birds_Go_2.9.2_Datos_Vita_Prueba.zip",
-      "size": 472021925,
-      "extract_path": "ux0:data/",
-      "installed_paths": [
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/psvitaalive-angry-birds-go-vita/Angry_Birds_Go_2.9.2_Datos_Vita_Prueba.zip",
+      "sz": 472021925,
+      "xp": "ux0:data/",
+      "ips": [
         "abgo"
       ]
     },

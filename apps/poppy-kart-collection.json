@@ -32,12 +32,12 @@
       "rec": true
     },
     {
-      "type": "Game Files",
-      "name": "Game Files",
-      "url": "https://archive.org/download/psvitaalive-poppy-kart-collection/Poppy_Kart_Collection_1.5.0.5_1.6.0.0_ARMv7_PSVita_Datos.zip",
-      "size": 37665221,
-      "extract_path": "ux0:data/",
-      "installed_paths": [
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/psvitaalive-poppy-kart-collection/Poppy_Kart_Collection_1.5.0.5_1.6.0.0_ARMv7_PSVita_Datos.zip",
+      "sz": 37665221,
+      "xp": "ux0:data/",
+      "ips": [
         "poppykart"
       ]
     },

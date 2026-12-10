@@ -28,12 +28,12 @@
       "rec": true
     },
     {
-      "type": "Game Files",
-      "name": "Game Files",
-      "url": "https://archive.org/download/psvitaalive-zenonia-4-vita/Zenonia_4_1.2.3_PSVita_Datos.zip",
-      "size": 35477406,
-      "extract_path": "ux0:data/",
-      "installed_paths": [
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/psvitaalive-zenonia-4-vita/Zenonia_4_1.2.3_PSVita_Datos.zip",
+      "sz": 35477406,
+      "xp": "ux0:data/",
+      "ips": [
         "zenonia-4"
       ]
     },

@@ -32,12 +32,12 @@
       "rec": true
     },
     {
-      "type": "Game Files",
-      "name": "Game Files",
-      "url": "https://archive.org/download/psvitaalive-paper-train-rush-vita/Paper_Train_Rush_1.9.14_ARMv7_PSVita_Datos.zip",
-      "size": 79506153,
-      "extract_path": "ux0:data/",
-      "installed_paths": [
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/psvitaalive-paper-train-rush-vita/Paper_Train_Rush_1.9.14_ARMv7_PSVita_Datos.zip",
+      "sz": 79506153,
+      "xp": "ux0:data/",
+      "ips": [
         "papertrain_rush"
       ]
     },

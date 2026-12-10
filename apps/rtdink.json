@@ -29,12 +29,12 @@
       "rec": true
     },
     {
-      "type": "Game Files",
-      "name": "Game Files",
-      "url": "https://archive.org/download/psvitaalive-rtdink/Dink_Smallwood_HD_1.98_PSVita_Datos.zip",
-      "size": 148378328,
-      "extract_path": "ux0:data/",
-      "installed_paths": [
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/psvitaalive-rtdink/Dink_Smallwood_HD_1.98_PSVita_Datos.zip",
+      "sz": 148378328,
+      "xp": "ux0:data/",
+      "ips": [
         "Dink Smallwood HD"
       ]
     },

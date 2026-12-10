@@ -32,12 +32,12 @@
       "rec": true
     },
     {
-      "type": "Game Files",
-      "name": "Game Files",
-      "url": "https://archive.org/download/psvitaalive-paper-train-reloaded-vita/Paper_Train_Reloaded_1.5_ARMv7_PSVita_Datos.zip",
-      "size": 156428942,
-      "extract_path": "ux0:data/",
-      "installed_paths": [
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/psvitaalive-paper-train-reloaded-vita/Paper_Train_Reloaded_1.5_ARMv7_PSVita_Datos.zip",
+      "sz": 156428942,
+      "xp": "ux0:data/",
+      "ips": [
         "papertrain"
       ]
     },

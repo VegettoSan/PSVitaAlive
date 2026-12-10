@@ -32,12 +32,12 @@
       "rec": true
     },
     {
-      "type": "Game Files",
-      "name": "Game Files",
-      "url": "https://archive.org/download/psvitaalive-babel-rising-3d-vita/Babel_Rising_3D_2.5.0.30_ARMv7_PSVita_Datos.zip",
-      "size": 49900704,
-      "extract_path": "ux0:data/",
-      "installed_paths": [
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/psvitaalive-babel-rising-3d-vita/Babel_Rising_3D_2.5.0.30_ARMv7_PSVita_Datos.zip",
+      "sz": 49900704,
+      "xp": "ux0:data/",
+      "ips": [
         "babel"
       ]
     },

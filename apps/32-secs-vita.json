@@ -32,12 +32,12 @@
       "rec": true
     },
     {
-      "type": "Game Files",
-      "name": "Game Files",
-      "url": "https://archive.org/download/psvitaalive-32-secs-vita/32_Secs_1.15.20_ARMv7_PSVita_Datos.zip",
-      "size": 106521776,
-      "extract_path": "ux0:data/",
-      "installed_paths": [
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/psvitaalive-32-secs-vita/32_Secs_1.15.20_ARMv7_PSVita_Datos.zip",
+      "sz": 106521776,
+      "xp": "ux0:data/",
+      "ips": [
         "32secs"
       ]
     },

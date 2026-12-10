@@ -32,12 +32,12 @@
       "rec": true
     },
     {
-      "type": "Game Files",
-      "name": "Game Files",
-      "url": "https://archive.org/download/psvitaalive-smash-rush-vita/Smash_Rush_1.3.17_ARMv7_PSVita_Datos.zip",
-      "size": 165501268,
-      "extract_path": "ux0:data/",
-      "installed_paths": [
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/psvitaalive-smash-rush-vita/Smash_Rush_1.3.17_ARMv7_PSVita_Datos.zip",
+      "sz": 165501268,
+      "xp": "ux0:data/",
+      "ips": [
         "smashrush"
       ]
     },
