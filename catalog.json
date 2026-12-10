@@ -1,5 +1,133 @@
 [
   {
+    "id": "black-vita",
+    "tid": "BLCK00001",
+    "n": "BLACK",
+    "d": "BLACK for PS Vita: releases (bring your own copy of the game)",
+    "ld": "BLACK (2006) running natively on the PS Vita. No emulator.",
+    "aids": [
+      "henrykun55"
+    ],
+    "cid": "ports",
+    "sids": [
+      "fps"
+    ],
+    "v": "0.9.0",
+    "vd": "2026-12-10",
+    "req": "- You need your own copy of the game. No game files are included. See the README.\n- No game files are included. You need your own copy of BLACK for the original Xbox (USA or Europe).\n- To install CapUnlocker, copy CapUnlocker.skprx to ur0:tai/, add this line under KERNEL in ur0:tai/config.txt and\n- Copy everything to ux0:data/black/game/ on the Vita.\n- Something failed? The reason is in ux0:data/black/update/update.log. You can always install the new black.vpk",
+    "sz": 10707153,
+    "st": "Archive",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/HenryKun55/black-vita/releases/download/v0.9.0/black.vpk",
+        "sz": 10707153,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/psvitaalive-black-vita/Game%20Files%20for%20PSVA.zip",
+        "sz": 1717986918,
+        "xp": "ux0:data/",
+        "ips": [
+          "black"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/HenryKun55/black-vita"
+      }
+    ],
+    "ic": "https://archive.org/download/psvitaalive-black-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-black-vita/shot_01.png",
+      "https://archive.org/download/psvitaalive-black-vita/shot_02.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1482455286",
+    "su": "https://github.com/HenryKun55/black-vita",
+    "rp": "https://github.com/HenryKun55/black-vita/releases/tag/v0.3.1"
+  },
+  {
+    "id": "minerdigdeep-vita",
+    "tid": "MINE00001",
+    "n": "Miner Dig Deep",
+    "d": "Unofficial PS Vita port of Miner Dig Deep (XBLIG). Bring your own game file.",
+    "ld": "Unofficial, fan-made port of *Miner Dig Deep* (an Xbox Live Indie Game) to the PS Vita. It is hand-rewritten C++ on vitaGL, not an emulator and not the original code. **No game data is included**: you supply your own copy of the game, and the app converts it on the Vita on first boot. This project is not affiliated with or endorsed by the game's original developers.",
+    "aids": [
+      "vitaslop"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- Install MinerDigDeepVita.vpk with VitaShell on a HENkaku/taiHEN Vita (firmware 3.65 tested), copy your game file as above,\n- not an emulator and not the original code. No game data is included: you supply your own copy of the game, and the app\n- PS Vita with HENkaku and taiHEN (firmware 3.65 is the only one tested) and free space on ux0: for the converted data\n- Put the game file(s) in ux0:data/MinerDigDeepVita/ as above.",
+    "st": "Archive",
+    "v": "00.03",
+    "vd": "2026-12-10",
+    "sz": 2683916,
+    "ic": "https://archive.org/download/psvitaalive-minerdigdeep-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-minerdigdeep-vita/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1475947844",
+    "su": "https://github.com/vitaslop/MinerDigDeep-Vita",
+    "rp": "https://github.com/vitaslop/MinerDigDeep-Vita/releases/tag/v00.02",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/vitaslop/MinerDigDeep-Vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/vitaslop/MinerDigDeep-Vita/releases/download/v00.03/MinerDigDeepVita-00.03.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "phantasy-star-zero",
+    "tid": "PSZD00001",
+    "n": "Phantasy Star Zero",
+    "d": "Native PS Vita port of the Nintendo DS action RPG Phantasy Star Zero.",
+    "ld": "A native port with a redesigned single-screen interface, analog movement and camera controls, a live field map, and cross-platform cooperative play. Built on the decompilation project by Kion, with thanks to rozaline for the project's foundation.",
+    "aids": [
+      "kion-dgl"
+    ],
+    "cid": "ports",
+    "sids": [
+      "rpg"
+    ],
+    "v": "0.9.1",
+    "vd": "2026-12-10",
+    "req": "Install the VPK with VitaShell. Copy your own North American Phantasy Star 0 (USA) Nintendo DS ROM (game code C24E) to ux0:data/psz/psz-us.nds. European and Japanese ROMs are not supported. No Nintendo DS BIOS or libshacccg.suprx is required.",
+    "sz": 4517666,
+    "st": "Verified",
+    "su": "https://github.com/kion-dgl/psz-decomp",
+    "rp": "https://github.com/kion-dgl/psz-decomp/releases/tag/v0.8.0",
+    "ic": "https://archive.org/download/psvitaalive-phantasy-star-zero/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-phantasy-star-zero/shot_01.png",
+      "https://archive.org/download/psvitaalive-phantasy-star-zero/shot_02.png",
+      "https://archive.org/download/psvitaalive-phantasy-star-zero/shot_03.png"
+    ],
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/kion-dgl/psz-decomp/releases/download/v0.9.1/psz-decomp-v0.9.1-vita.vpk",
+        "sz": 4517666,
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "cutscene",
     "tid": "REEL00001",
     "n": "Cutscene",
@@ -201,6 +329,103 @@
     ]
   },
   {
+    "id": "mushihimesama-futari-vita",
+    "tid": "BUGP00002",
+    "n": "Mushihimesama Futari",
+    "d": "PS Vita port of the iOS arcade shooter Bug Princess 2.",
+    "ld": "Vita port by nahucirujano of the CAVE shoot ’em up. It supports portrait and landscape display, customizable controls, and separate high scores.",
+    "aids": [
+      "nahucirujano"
+    ],
+    "cid": "ports",
+    "sids": [
+      "arcade",
+      "shooter"
+    ],
+    "req": "- Install the VPK with VitaShell on a homebrew-enabled Vita.\n- Requires kubridge 0.3.1 hotfix and ur0:data/libshacccg.suprx.\n- Use your own Bug Princess 2 for iOS (1.0.4). Copy the compatible mushi2AC.app contents into ux0:data/futari/app/. Original game files are not included.",
+    "st": "Verified",
+    "v": "1.01",
+    "vd": "2026-12-09",
+    "sz": 36856396,
+    "ic": "https://archive.org/download/psvitaalive-mushihimesama-futari-vita/icon0.png",
+    "su": "https://github.com/nahucirujano/futari-vita",
+    "rp": "https://github.com/nahucirujano/futari-vita/releases/tag/v1.0",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/nahucirujano/futari-vita/releases/download/v1.01/MushihimesamaFutari_1.01.vpk",
+        "sz": 36856396,
+        "rec": true
+      }
+    ],
+    "ss": [
+      "https://github.com/user-attachments/assets/7ee62aca-cc48-4a46-aef9-900c9bad112f",
+      "https://github.com/user-attachments/assets/87af78ac-654e-4ab6-b295-c89ae4c11047",
+      "https://github.com/user-attachments/assets/e4da031a-c378-4f57-b88e-e9d2ed05003d"
+    ]
+  },
+  {
+    "id": "nfs-underground-2",
+    "tid": "NFSU2VITA",
+    "n": "NFS Underground 2",
+    "d": "Need for Speed Underground 2 port for the PS VITA",
+    "ld": "A fan project that enables you to play your own PC copy of Need For Speed Underground 2 (Version 1.2) on your PS VITA.",
+    "aids": [
+      "danos-x5"
+    ],
+    "cid": "ports",
+    "sids": [
+      "racing",
+      "simulation",
+      "strategy",
+      "source-port"
+    ],
+    "v": "0.9.7",
+    "vd": "2026-12-09",
+    "req": "- PS Vita with HENkaku / Ensō and VitaShell\n- About 2.5 GB free on the memory card\n- CapUnlocker is recommended: it lets the port use the Vita's fourth CPU core.\n- PSVshell is optional but recommended in this playtest state: overclocking the CPU to 500 MHz with it increases performance.",
+    "sz": 13057169,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/danos-x5/NFSUG2_VITA/releases/download/v0.9.7/NFSU2VITA.vpk",
+        "sz": 13057169,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/NFSUG2_VITA/Game%20Files%20for%20PSVA.zip",
+        "sz": 2899102925,
+        "xp": "ux0:data/",
+        "ips": [
+          "NeedForSpeedUnderground2"
+        ]
+      },
+      {
+        "t": "Plugin",
+        "n": "CapUnlocker 1.4 (Recommended)",
+        "u": "https://archive.org/download/plugins-ps-vita/CapUnlocker.skprx",
+        "sz": 5837,
+        "xp": "ur0:tai/",
+        "sec": "*KERNEL",
+        "ln": "ur0:tai/CapUnlocker.skprx",
+        "rq": false
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/danos-x5/NFSUG2_VITA"
+      }
+    ],
+    "ic": "https://archive.org/download/NFSUG2_VITA/icon0.png",
+    "ss": [
+      "https://archive.org/download/NFSUG2_VITA/shot0.png"
+    ]
+  },
+  {
     "id": "novelreader",
     "tid": "NVRD00001",
     "n": "NovelReader",
@@ -242,42 +467,6 @@
     ]
   },
   {
-    "id": "phantasy-star-zero",
-    "tid": "PSZD00001",
-    "n": "Phantasy Star Zero",
-    "d": "Native PS Vita port of the Nintendo DS action RPG Phantasy Star Zero.",
-    "ld": "A native port with a redesigned single-screen interface, analog movement and camera controls, a live field map, and cross-platform cooperative play. Built on the decompilation project by Kion, with thanks to rozaline for the project's foundation.",
-    "aids": [
-      "kion-dgl"
-    ],
-    "cid": "ports",
-    "sids": [
-      "rpg"
-    ],
-    "v": "0.9.0",
-    "vd": "2026-12-09",
-    "req": "Install the VPK with VitaShell. Copy your own North American Phantasy Star 0 (USA) Nintendo DS ROM (game code C24E) to ux0:data/psz/psz-us.nds. European and Japanese ROMs are not supported. No Nintendo DS BIOS or libshacccg.suprx is required.",
-    "sz": 4509660,
-    "st": "Verified",
-    "su": "https://github.com/kion-dgl/psz-decomp",
-    "rp": "https://github.com/kion-dgl/psz-decomp/releases/tag/v0.8.0",
-    "ic": "https://archive.org/download/psvitaalive-phantasy-star-zero/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-phantasy-star-zero/shot_01.png",
-      "https://archive.org/download/psvitaalive-phantasy-star-zero/shot_02.png",
-      "https://archive.org/download/psvitaalive-phantasy-star-zero/shot_03.png"
-    ],
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-phantasy-star-zero/phantasy-star-zero%20v0.9.0.vpk",
-        "sz": 4509660,
-        "rec": true
-      }
-    ]
-  },
-  {
     "id": "psvitahub",
     "tid": "PSVITAHUB",
     "n": "PS Vita Hub",
@@ -313,6 +502,46 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-psvitahub/psvitahub%20v1.4.0.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "umd-player",
+    "tid": "UMDP00001",
+    "n": "UMD Player",
+    "d": "A PS Vita UMD Player",
+    "ld": "A UMD Video player for the PS Vita, Windows, Linux (Steam Deck and Steam Machine included) and macOS. It plays the movies, TV episodes and concerts that Sony sold on UMD for the PSP, from `.iso`, `.cso` or `.zso` disc images. On the Vita it runs natively: no Adrenaline, no PSP firmware. It can also play a disc through its own menus, as a PSP does.",
+    "aids": [
+      "xesf"
+    ],
+    "cid": "media",
+    "sids": [
+      "video-player"
+    ],
+    "req": "- Turn on \"Enable unsafe homebrew\" in the HENkaku settings (Adrenaline needs it too).\n- Copy UMD Video disc images (and DVD images, if you like) to ux0:umd/ or ux0:pspemu/ISO/VIDEO/.",
+    "st": "Archive",
+    "v": "1.0.1",
+    "vd": "2026-12-09",
+    "sz": 1162195,
+    "ic": "https://archive.org/download/psvitaalive-umd-player/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-umd-player/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1420539122",
+    "su": "https://github.com/xesf/umd-player",
+    "rp": "https://github.com/xesf/umd-player/releases/tag/v0.9.15",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/xesf/umd-player"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/xesf/umd-player/releases/download/v1.0.1/umdplayer-v1.0.1.vpk",
         "rec": true
       }
     ]
@@ -804,66 +1033,6 @@
     "ic": "https://archive.org/download/psva-need-for-speed-hot-pursuit-2-ps-vita/icon0.png",
     "ss": [
       "https://archive.org/download/psva-need-for-speed-hot-pursuit-2-ps-vita/shot0.png"
-    ]
-  },
-  {
-    "id": "nfs-underground-2",
-    "tid": "NFSU2VITA",
-    "n": "NFS Underground 2",
-    "d": "Need for Speed Underground 2 port for the PS VITA",
-    "ld": "A fan project that enables you to play your own PC copy of Need For Speed Underground 2 (Version 1.2) on your PS VITA.",
-    "aids": [
-      "danos-x5"
-    ],
-    "cid": "ports",
-    "sids": [
-      "racing",
-      "simulation",
-      "strategy",
-      "source-port"
-    ],
-    "v": "0.9.6",
-    "vd": "2026-12-08",
-    "req": "- PS Vita with HENkaku / Ensō and VitaShell\n- About 2.5 GB free on the memory card\n- CapUnlocker is recommended: it lets the port use the Vita's fourth CPU core.\n- PSVshell is optional but recommended in this playtest state: overclocking the CPU to 500 MHz with it increases performance.",
-    "sz": 13051111,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/NFSUG2_VITA/nfs-underground-2%20v0.9.6.vpk",
-        "sz": 13051111,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/NFSUG2_VITA/Game%20Files%20for%20PSVA.zip",
-        "sz": 2899102925,
-        "xp": "ux0:data/",
-        "ips": [
-          "NeedForSpeedUnderground2"
-        ]
-      },
-      {
-        "t": "Plugin",
-        "n": "CapUnlocker 1.4 (Recommended)",
-        "u": "https://archive.org/download/plugins-ps-vita/CapUnlocker.skprx",
-        "sz": 5837,
-        "xp": "ur0:tai/",
-        "sec": "*KERNEL",
-        "ln": "ur0:tai/CapUnlocker.skprx",
-        "rq": false
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/danos-x5/NFSUG2_VITA"
-      }
-    ],
-    "ic": "https://archive.org/download/NFSUG2_VITA/icon0.png",
-    "ss": [
-      "https://archive.org/download/NFSUG2_VITA/shot0.png"
     ]
   },
   {
@@ -3144,43 +3313,6 @@
     ]
   },
   {
-    "id": "mushihimesama-futari-vita",
-    "tid": "BUGP00002",
-    "n": "Mushihimesama Futari",
-    "d": "PS Vita port of the iOS arcade shooter Bug Princess 2.",
-    "ld": "Vita port by nahucirujano of the CAVE shoot ’em up. It supports portrait and landscape display, customizable controls, and separate high scores.",
-    "aids": [
-      "nahucirujano"
-    ],
-    "cid": "ports",
-    "sids": [
-      "arcade",
-      "shooter"
-    ],
-    "req": "- Install the VPK with VitaShell on a homebrew-enabled Vita.\n- Requires kubridge 0.3.1 hotfix and ur0:data/libshacccg.suprx.\n- Use your own Bug Princess 2 for iOS (1.0.4). Copy the compatible mushi2AC.app contents into ux0:data/futari/app/. Original game files are not included.",
-    "st": "Verified",
-    "v": "1.0",
-    "vd": "2026-12-06",
-    "sz": 36855427,
-    "ic": "https://archive.org/download/psvitaalive-mushihimesama-futari-vita/icon0.png",
-    "su": "https://github.com/nahucirujano/futari-vita",
-    "rp": "https://github.com/nahucirujano/futari-vita/releases/tag/v1.0",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-mushihimesama-futari-vita/mushihimesama-futari-vita%20v1.0.vpk",
-        "sz": 36855427,
-        "rec": true
-      }
-    ],
-    "ss": [
-      "https://github.com/user-attachments/assets/7ee62aca-cc48-4a46-aef9-900c9bad112f",
-      "https://github.com/user-attachments/assets/87af78ac-654e-4ab6-b295-c89ae4c11047",
-      "https://github.com/user-attachments/assets/e4da031a-c378-4f57-b88e-e9d2ed05003d"
-    ]
-  },
-  {
     "id": "new-vitas",
     "tid": "NVTS00001",
     "n": "New Vitas",
@@ -3577,58 +3709,6 @@
         "rec": true
       }
     ]
-  },
-  {
-    "id": "black-vita",
-    "tid": "BLCK00001",
-    "n": "BLACK",
-    "d": "BLACK for PS Vita: releases (bring your own copy of the game)",
-    "ld": "BLACK (2006) running natively on the PS Vita. No emulator.",
-    "aids": [
-      "henrykun55"
-    ],
-    "cid": "ports",
-    "sids": [
-      "fps"
-    ],
-    "v": "0.8.0",
-    "vd": "2026-12-05",
-    "req": "- You need your own copy of the game. No game files are included. See the README.\n- No game files are included. You need your own copy of BLACK for the original Xbox (USA or Europe).\n- To install CapUnlocker, copy CapUnlocker.skprx to ur0:tai/, add this line under KERNEL in ur0:tai/config.txt and\n- Copy everything to ux0:data/black/game/ on the Vita.\n- Something failed? The reason is in ux0:data/black/update/update.log. You can always install the new black.vpk",
-    "sz": 9612401,
-    "st": "Archive",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-black-vita/black-vita%20v0.8.0.vpk",
-        "sz": 9612401,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/psvitaalive-black-vita/Game%20Files%20for%20PSVA.zip",
-        "sz": 1717986918,
-        "xp": "ux0:data/",
-        "ips": [
-          "black"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/HenryKun55/black-vita"
-      }
-    ],
-    "ic": "https://archive.org/download/psvitaalive-black-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-black-vita/shot_01.png",
-      "https://archive.org/download/psvitaalive-black-vita/shot_02.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1482455286",
-    "su": "https://github.com/HenryKun55/black-vita",
-    "rp": "https://github.com/HenryKun55/black-vita/releases/tag/v0.3.1"
   },
   {
     "id": "brewstorevita",
@@ -5676,46 +5756,6 @@
     ]
   },
   {
-    "id": "umd-player",
-    "tid": "UMDP00001",
-    "n": "UMD Player",
-    "d": "A PS Vita UMD Player",
-    "ld": "A UMD Video player for the PS Vita, Windows, Linux (Steam Deck and Steam Machine included) and macOS. It plays the movies, TV episodes and concerts that Sony sold on UMD for the PSP, from `.iso`, `.cso` or `.zso` disc images. On the Vita it runs natively: no Adrenaline, no PSP firmware. It can also play a disc through its own menus, as a PSP does.",
-    "aids": [
-      "xesf"
-    ],
-    "cid": "media",
-    "sids": [
-      "video-player"
-    ],
-    "req": "- Turn on \"Enable unsafe homebrew\" in the HENkaku settings (Adrenaline needs it too).\n- Copy UMD Video disc images (and DVD images, if you like) to ux0:umd/ or ux0:pspemu/ISO/VIDEO/.",
-    "st": "Archive",
-    "v": "1.0.0",
-    "vd": "2026-12-01",
-    "sz": 1155353,
-    "ic": "https://archive.org/download/psvitaalive-umd-player/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-umd-player/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1420539122",
-    "su": "https://github.com/xesf/umd-player",
-    "rp": "https://github.com/xesf/umd-player/releases/tag/v0.9.15",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/xesf/umd-player"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-umd-player/umd-player%20v1.0.0.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
     "id": "vita-nfsu2",
     "tid": "NFSU20001",
     "n": "NFS Underground 2",
@@ -6666,46 +6706,6 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://github.com/joyrider3774/mazethingie_embedded/releases/download/v1.0/Vita_Mazethingie.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
-    "id": "minerdigdeep-vita",
-    "tid": "MINE00001",
-    "n": "Miner Dig Deep",
-    "d": "Unofficial PS Vita port of Miner Dig Deep (XBLIG). Bring your own game file.",
-    "ld": "Unofficial, fan-made port of *Miner Dig Deep* (an Xbox Live Indie Game) to the PS Vita. It is hand-rewritten C++ on vitaGL, not an emulator and not the original code. **No game data is included**: you supply your own copy of the game, and the app converts it on the Vita on first boot. This project is not affiliated with or endorsed by the game's original developers.",
-    "aids": [
-      "vitaslop"
-    ],
-    "cid": "ports",
-    "sids": [
-      "other"
-    ],
-    "req": "- Install MinerDigDeepVita.vpk with VitaShell on a HENkaku/taiHEN Vita (firmware 3.65 tested), copy your game file as above,\n- not an emulator and not the original code. No game data is included: you supply your own copy of the game, and the app\n- PS Vita with HENkaku and taiHEN (firmware 3.65 is the only one tested) and free space on ux0: for the converted data\n- Put the game file(s) in ux0:data/MinerDigDeepVita/ as above.",
-    "st": "Archive",
-    "v": "00.02",
-    "vd": "2026-11-29",
-    "sz": 2342617,
-    "ic": "https://archive.org/download/psvitaalive-minerdigdeep-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-minerdigdeep-vita/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1475947844",
-    "su": "https://github.com/vitaslop/MinerDigDeep-Vita",
-    "rp": "https://github.com/vitaslop/MinerDigDeep-Vita/releases/tag/v00.02",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/vitaslop/MinerDigDeep-Vita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-minerdigdeep-vita/minerdigdeep-vita%20v00.02.vpk",
         "rec": true
       }
     ]
