@@ -35,7 +35,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-return-to-launcher/af5de53eb3b085a7d848da3bed711ef731336780e678f9f369d2a628479ae590.jpg": "shot_02.jpg"
   },
   "attempted": [
-    "vita-return-to-launcher v1.0.0.vpk"
+    "vita-return-to-launcher v1.0.0.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-10T16:56:25+00:00",
