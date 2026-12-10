@@ -27,6 +27,14 @@
       "sz": 19547548,
       "rec": true
     },
+{
+  "t": "Game Files",
+  "n": "Game Files",
+  "u": "https://archive.org/download/devil-may-cry-3-special-edition-ps-vita/Game%20Files%20for%20PSVA.zip",
+  "sz": 12800000000,
+  "xp": "ux0:data/",
+  "ips": ["dmc3"]
+},
     {
       "t": "Repository",
       "n": "GitHub",
