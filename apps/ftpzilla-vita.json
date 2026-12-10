@@ -16,10 +16,10 @@
   "v": "0.90",
   "vd": "2017-08-11",
   "sz": 2117248,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ftpzilla-vita/icon0.png",
+  "ic": "https://archive.org/download/psvitaalive-ftpzilla-vita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/DavisDev/FtpzillaVita/0.90/preview_1.png",
-    "https://raw.githubusercontent.com/DavisDev/FtpzillaVita/0.90/preview_2.png"
+    "https://archive.org/download/psvitaalive-ftpzilla-vita/shot_01.png",
+    "https://archive.org/download/psvitaalive-ftpzilla-vita/shot_02.png"
   ],
   "su": "https://github.com/DavisDev/FtpzillaVita",
   "rp": "https://github.com/DavisDev/FtpzillaVita/releases/tag/0.90",
@@ -27,7 +27,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/DavisDev/FtpzillaVita/releases/download/0.90/FtpzillaVita.vpk",
+      "u": "https://archive.org/download/psvitaalive-ftpzilla-vita/ftpzilla-vita%20v0.90.vpk",
       "sz": 2117248,
       "rec": true
     }
