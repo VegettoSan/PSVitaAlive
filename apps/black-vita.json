@@ -11,17 +11,17 @@
   "sids": [
     "fps"
   ],
-  "v": "0.8.0",
-  "vd": "2026-12-05",
+  "v": "0.9.0",
+  "vd": "2026-12-10",
   "req": "- You need your own copy of the game. No game files are included. See the README.\n- No game files are included. You need your own copy of BLACK for the original Xbox (USA or Europe).\n- To install CapUnlocker, copy CapUnlocker.skprx to ur0:tai/, add this line under KERNEL in ur0:tai/config.txt and\n- Copy everything to ux0:data/black/game/ on the Vita.\n- Something failed? The reason is in ux0:data/black/update/update.log. You can always install the new black.vpk",
-  "sz": 9612401,
+  "sz": 10707153,
   "st": "Archive",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-black-vita/black-vita%20v0.8.0.vpk",
-      "sz": 9612401,
+      "u": "https://github.com/HenryKun55/black-vita/releases/download/v0.9.0/black.vpk",
+      "sz": 10707153,
       "rec": true
     },
     {

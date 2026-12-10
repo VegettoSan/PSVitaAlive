@@ -14,9 +14,9 @@
   ],
   "req": "- Install the VPK with VitaShell on a homebrew-enabled Vita.\n- Requires kubridge 0.3.1 hotfix and ur0:data/libshacccg.suprx.\n- Use your own Bug Princess 2 for iOS (1.0.4). Copy the compatible mushi2AC.app contents into ux0:data/futari/app/. Original game files are not included.",
   "st": "Verified",
-  "v": "1.0",
-  "vd": "2026-12-06",
-  "sz": 36855427,
+  "v": "1.01",
+  "vd": "2026-12-09",
+  "sz": 36856396,
   "ic": "https://archive.org/download/psvitaalive-mushihimesama-futari-vita/icon0.png",
   "su": "https://github.com/nahucirujano/futari-vita",
   "rp": "https://github.com/nahucirujano/futari-vita/releases/tag/v1.0",
@@ -24,8 +24,8 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-mushihimesama-futari-vita/mushihimesama-futari-vita%20v1.0.vpk",
-      "sz": 36855427,
+      "u": "https://github.com/nahucirujano/futari-vita/releases/download/v1.01/MushihimesamaFutari_1.01.vpk",
+      "sz": 36856396,
       "rec": true
     }
   ],

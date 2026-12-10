@@ -14,17 +14,17 @@
     "strategy",
     "source-port"
   ],
-  "v": "0.9.6",
-  "vd": "2026-12-08",
+  "v": "0.9.7",
+  "vd": "2026-12-09",
   "req": "- PS Vita with HENkaku / Ensō and VitaShell\n- About 2.5 GB free on the memory card\n- CapUnlocker is recommended: it lets the port use the Vita's fourth CPU core.\n- PSVshell is optional but recommended in this playtest state: overclocking the CPU to 500 MHz with it increases performance.",
-  "sz": 13051111,
+  "sz": 13057169,
   "st": "Verified",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/NFSUG2_VITA/nfs-underground-2%20v0.9.6.vpk",
-      "sz": 13051111,
+      "u": "https://github.com/danos-x5/NFSUG2_VITA/releases/download/v0.9.7/NFSU2VITA.vpk",
+      "sz": 13057169,
       "rec": true
     },
     {

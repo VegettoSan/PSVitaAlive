@@ -13,9 +13,9 @@
   ],
   "req": "- Turn on \"Enable unsafe homebrew\" in the HENkaku settings (Adrenaline needs it too).\n- Copy UMD Video disc images (and DVD images, if you like) to ux0:umd/ or ux0:pspemu/ISO/VIDEO/.",
   "st": "Archive",
-  "v": "1.0.0",
-  "vd": "2026-12-01",
-  "sz": 1155353,
+  "v": "1.0.1",
+  "vd": "2026-12-09",
+  "sz": 1162195,
   "ic": "https://archive.org/download/psvitaalive-umd-player/icon0.png",
   "ss": [
     "https://archive.org/download/psvitaalive-umd-player/shot_01.png"
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-umd-player/umd-player%20v1.0.0.vpk",
+      "u": "https://github.com/xesf/umd-player/releases/download/v1.0.1/umdplayer-v1.0.1.vpk",
       "rec": true
     }
   ]
