@@ -459,9 +459,9 @@
     "v": "1.2.0",
     "vd": "2026-12-09",
     "sz": 3370158,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/kvita/c95331148a464f5af8d46d472fdbdda541ec7c18ab833d6085d0bc4f12a8cd92.png",
+    "ic": "https://archive.org/download/psvitaalive-kvita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/kvita/43272b6b40411a1eca8a6062726bcc90573c7f459fab4217d93bb13700213cda.png"
+      "https://archive.org/download/psvitaalive-kvita/shot_01.png"
     ],
     "sn": "Orbit",
     "si": "gh:1490219780",
@@ -476,7 +476,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Daezepam/KVita/releases/download/v1.2.0/KVita.vpk",
+        "u": "https://archive.org/download/psvitaalive-kvita/kvita%20v1.2.0.vpk",
         "rec": true
       }
     ]
