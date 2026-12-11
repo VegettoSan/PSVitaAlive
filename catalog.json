@@ -54,17 +54,17 @@
       "strategy",
       "game-engine"
     ],
-    "v": "0.3.3",
+    "v": "0.4.1",
     "vd": "2026-12-11",
     "req": "- libshacccg.suprx\n- Your own Guitar Hero PS2 disc, ripped to an .iso",
-    "sz": 4554854,
+    "sz": 4589136,
     "st": "Verified",
     "l": [
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://archive.org/download/guitar-hero-ps2-ps-vita/gh-vita%20v0.3.3.vpk",
-        "sz": 4554854,
+        "u": "https://github.com/irxd/guitar-hero-vita/releases/download/v0.4.1/ghvita-v0.4.1.vpk",
+        "sz": 4589136,
         "rec": true
       },
       {
@@ -125,6 +125,128 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-kh-com-vita/kh-com-vita%20v0.9.0.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "minerdigdeep-vita",
+    "tid": "MINE00001",
+    "n": "Miner Dig Deep",
+    "d": "Unofficial PS Vita port of Miner Dig Deep (XBLIG). Bring your own game file.",
+    "ld": "Unofficial, fan-made port of *Miner Dig Deep* (an Xbox Live Indie Game) to the PS Vita. It is hand-rewritten C++ on vitaGL, not an emulator and not the original code. **No game data is included**: you supply your own copy of the game, and the app converts it on the Vita on first boot. This project is not affiliated with or endorsed by the game's original developers.",
+    "aids": [
+      "vitaslop"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- Install MinerDigDeepVita.vpk with VitaShell on a HENkaku/taiHEN Vita (firmware 3.65 tested), copy your game file as above,\n- not an emulator and not the original code. No game data is included: you supply your own copy of the game, and the app\n- PS Vita with HENkaku and taiHEN (firmware 3.65 is the only one tested) and free space on ux0: for the converted data\n- Put the game file(s) in ux0:data/MinerDigDeepVita/ as above.",
+    "st": "Archive",
+    "v": "00.04",
+    "vd": "2026-12-11",
+    "sz": 2684113,
+    "ic": "https://archive.org/download/psvitaalive-minerdigdeep-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-minerdigdeep-vita/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1475947844",
+    "su": "https://github.com/vitaslop/MinerDigDeep-Vita",
+    "rp": "https://github.com/vitaslop/MinerDigDeep-Vita/releases/tag/v00.02",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/vitaslop/MinerDigDeep-Vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/vitaslop/MinerDigDeep-Vita/releases/download/v00.04/MinerDigDeepVita-00.04.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "retrovault-vita",
+    "tid": "RETROVLT1",
+    "n": "RetroVault Vita",
+    "d": "Native PS Vita game library with integrated emulation for nine classic systems, offline game information, optional cover search, save states, and local profiles. Bring your own games.",
+    "ld": "Browse a personal game library, customize covers, and launch supported games from RetroVault. It includes offline metadata, optional online lookup, screenshots, save states, and local profiles that do not require an account. Nintendo DS remains a preview backend. Version 1.23 includes the corrected native updater and profile-save handling.",
+    "aids": [
+      "humpelfunftel"
+    ],
+    "cid": "emulators",
+    "sids": [
+      "multi-system"
+    ],
+    "req": "- Homebrew-enabled PS Vita and your own legally obtained ROMs. No ROMs or dumped BIOS are included.\n- Before updating, fully close RetroVault and back up ux0:data/RetroVault/. Install the corrected VPK over the existing bubble with VitaShell; do not uninstall or erase your user data. The in-app updater does not offer a reinstall of the same version.\n- Nintendo DS is experimental and requires kubridge 0.3.1 or newer and libshacccg.suprx, installed separately.",
+    "st": "Verified",
+    "v": "1.25",
+    "vd": "2026-12-11",
+    "sz": 71130824,
+    "ic": "https://archive.org/download/psvitaalive-retrovault-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-retrovault-vita/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1480403266",
+    "su": "https://github.com/Humpelfunftel/RetroVault-Vita",
+    "rp": "https://github.com/Humpelfunftel/RetroVault-Vita/releases/tag/v1.23",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Humpelfunftel/RetroVault-Vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Humpelfunftel/RetroVault-Vita/releases/download/v1.25/RetroVaultBeta-1.25.vpk",
+        "rec": true,
+        "sz": 71130824
+      }
+    ]
+  },
+  {
+    "id": "syncthing-vita",
+    "tid": "SYNCTHING",
+    "n": "Syncthing",
+    "d": "Vita port of the syncthing utility",
+    "ld": "states, screenshots and music travel between your Vita, your computer, your Steam Deck or your phone, over your home Wi-Fi or across the Internet, with no cloud account and no USB cable.",
+    "aids": [
+      "geoffreymetais"
+    ],
+    "cid": "networking",
+    "sids": [
+      "file-sharing",
+      "client"
+    ],
+    "req": "- You need a PS Vita (or PS TV) running homebrew (HENkaku / Ensō), with Enable Unsafe\n- Homebrew turned on in HENkaku Settings: the app needs full homebrew permissions to read",
+    "st": "Archive",
+    "v": "0.3.0",
+    "vd": "2026-12-11",
+    "sz": 1441502,
+    "ic": "https://archive.org/download/psvitaalive-syncthing-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-syncthing-vita/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1449735770",
+    "su": "https://github.com/GeoffreyMetais/syncthing-vita",
+    "rp": "https://github.com/GeoffreyMetais/syncthing-vita/releases/tag/v0.2.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/GeoffreyMetais/syncthing-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/GeoffreyMetais/syncthing-vita/releases/download/v0.3.0/SYNCTHING.vpk",
         "rec": true
       }
     ]
@@ -374,46 +496,6 @@
     "ic": "https://archive.org/download/manhunt-1-2-ps-vita-port/icon0.png",
     "ss": [
       "https://archive.org/download/manhunt-1-2-ps-vita-port/shot.png"
-    ]
-  },
-  {
-    "id": "minerdigdeep-vita",
-    "tid": "MINE00001",
-    "n": "Miner Dig Deep",
-    "d": "Unofficial PS Vita port of Miner Dig Deep (XBLIG). Bring your own game file.",
-    "ld": "Unofficial, fan-made port of *Miner Dig Deep* (an Xbox Live Indie Game) to the PS Vita. It is hand-rewritten C++ on vitaGL, not an emulator and not the original code. **No game data is included**: you supply your own copy of the game, and the app converts it on the Vita on first boot. This project is not affiliated with or endorsed by the game's original developers.",
-    "aids": [
-      "vitaslop"
-    ],
-    "cid": "ports",
-    "sids": [
-      "other"
-    ],
-    "req": "- Install MinerDigDeepVita.vpk with VitaShell on a HENkaku/taiHEN Vita (firmware 3.65 tested), copy your game file as above,\n- not an emulator and not the original code. No game data is included: you supply your own copy of the game, and the app\n- PS Vita with HENkaku and taiHEN (firmware 3.65 is the only one tested) and free space on ux0: for the converted data\n- Put the game file(s) in ux0:data/MinerDigDeepVita/ as above.",
-    "st": "Archive",
-    "v": "00.03",
-    "vd": "2026-12-10",
-    "sz": 2683916,
-    "ic": "https://archive.org/download/psvitaalive-minerdigdeep-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-minerdigdeep-vita/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1475947844",
-    "su": "https://github.com/vitaslop/MinerDigDeep-Vita",
-    "rp": "https://github.com/vitaslop/MinerDigDeep-Vita/releases/tag/v00.02",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/vitaslop/MinerDigDeep-Vita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-minerdigdeep-vita/minerdigdeep-vita%20v00.03.vpk",
-        "rec": true
-      }
     ]
   },
   {
@@ -3297,47 +3379,6 @@
     "ic": "https://archive.org/download/resident-evil-1-remake-gc-ps-vita/icon0.png",
     "ss": [
       "https://archive.org/download/resident-evil-1-remake-gc-ps-vita/shot0.png"
-    ]
-  },
-  {
-    "id": "retrovault-vita",
-    "tid": "RETROVLT1",
-    "n": "RetroVault Vita",
-    "d": "Native PS Vita game library with integrated emulation for nine classic systems, offline game information, optional cover search, save states, and local profiles. Bring your own games.",
-    "ld": "Browse a personal game library, customize covers, and launch supported games from RetroVault. It includes offline metadata, optional online lookup, screenshots, save states, and local profiles that do not require an account. Nintendo DS remains a preview backend. Version 1.23 includes the corrected native updater and profile-save handling.",
-    "aids": [
-      "humpelfunftel"
-    ],
-    "cid": "emulators",
-    "sids": [
-      "multi-system"
-    ],
-    "req": "- Homebrew-enabled PS Vita and your own legally obtained ROMs. No ROMs or dumped BIOS are included.\n- Before updating, fully close RetroVault and back up ux0:data/RetroVault/. Install the corrected VPK over the existing bubble with VitaShell; do not uninstall or erase your user data. The in-app updater does not offer a reinstall of the same version.\n- Nintendo DS is experimental and requires kubridge 0.3.1 or newer and libshacccg.suprx, installed separately.",
-    "st": "Verified",
-    "v": "1.24",
-    "vd": "2026-12-07",
-    "sz": 70831620,
-    "ic": "https://archive.org/download/psvitaalive-retrovault-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-retrovault-vita/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1480403266",
-    "su": "https://github.com/Humpelfunftel/RetroVault-Vita",
-    "rp": "https://github.com/Humpelfunftel/RetroVault-Vita/releases/tag/v1.23",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/Humpelfunftel/RetroVault-Vita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-retrovault-vita/retrovault-vita%20v1.24.vpk",
-        "rec": true,
-        "sz": 70831620
-      }
     ]
   },
   {
@@ -9193,47 +9234,6 @@
     "su": "https://github.com/edgarlugo/stk-code",
     "rp": "https://github.com/edgarlugo/stk-code/releases",
     "cl": "- New default controls: cross accelerates and triangle looks back\n- The d-pad steers too, next to the left stick, and moves through the menus\n- Old default buttons are updated when the game starts; buttons changed in Options > Controls stay as they are"
-  },
-  {
-    "id": "syncthing-vita",
-    "tid": "SYNCTHING",
-    "n": "Syncthing",
-    "d": "Vita port of the syncthing utility",
-    "ld": "states, screenshots and music travel between your Vita, your computer, your Steam Deck or your phone, over your home Wi-Fi or across the Internet, with no cloud account and no USB cable.",
-    "aids": [
-      "geoffreymetais"
-    ],
-    "cid": "networking",
-    "sids": [
-      "file-sharing",
-      "client"
-    ],
-    "req": "- You need a PS Vita (or PS TV) running homebrew (HENkaku / Ensō), with Enable Unsafe\n- Homebrew turned on in HENkaku Settings: the app needs full homebrew permissions to read",
-    "st": "Archive",
-    "v": "0.2.0",
-    "vd": "2026-11-24",
-    "sz": 1444248,
-    "ic": "https://archive.org/download/psvitaalive-syncthing-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-syncthing-vita/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1449735770",
-    "su": "https://github.com/GeoffreyMetais/syncthing-vita",
-    "rp": "https://github.com/GeoffreyMetais/syncthing-vita/releases/tag/v0.2.0",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/GeoffreyMetais/syncthing-vita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-syncthing-vita/syncthing-vita%20v0.2.0.vpk",
-        "rec": true
-      }
-    ]
   },
   {
     "id": "dragon-ball-z-bt4",
