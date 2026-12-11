@@ -36,6 +36,18 @@
       "title_id": "VITAFORGE",
       "sha256": "86a29731f11c86f271088b9d9c0d1986a6bb99f4a6029be369e1ca4fe4f3156c",
       "md5": "9781b216f4b4f4962ceb6ab78b1ff9de"
+    },
+    "mushihimesama-vita": {
+      "version": "1.11",
+      "source_url": "https://github.com/nahucirujano/mushihimesama-vita/releases/download/v1.11/Mushihimesama_1.11.vpk",
+      "archive_identifier": "psvitaalive-mushihimesama-vita",
+      "filename": "mushihimesama-vita v1.11.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-11T23:37:10+00:00",
+      "size_bytes": 13170005,
+      "title_id": "BUGP00001",
+      "sha256": "e8c4f468bd58e25782df27792902044b04ca4481a472b40a11ea7c6ae6b2626c",
+      "md5": "c1f63717a447d2ffecbba3a18af168a8"
     }
   },
   "superseded": {
