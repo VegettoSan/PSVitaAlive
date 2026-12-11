@@ -52,6 +52,57 @@
     "rp": "https://github.com/HenryKun55/black-vita/releases/tag/v0.3.1"
   },
   {
+    "id": "gh-vita",
+    "tid": "GHVT00001",
+    "n": "GH Vita",
+    "d": "Guitar Hero Port for PS Vita",
+    "ld": "A homebrew PS Vita port of Guitar Dream Engine's reimplementation of Guitar Hero (PlayStation 2, 2005), the engine's gd-game-01.",
+    "aids": [
+      "irxd"
+    ],
+    "cid": "ports",
+    "sids": [
+      "arcade",
+      "simulation",
+      "strategy",
+      "game-engine"
+    ],
+    "v": "0.3.2",
+    "vd": "2026-12-10",
+    "req": "- libshacccg.suprx\n- Your own Guitar Hero PS2 disc, ripped to an .iso",
+    "sz": 4537367,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/irxd/guitar-hero-vita/releases/download/v0.3.2/ghvita-v0.3.2.vpk",
+        "sz": 4537367,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/guitar-hero-ps2-ps-vita/Game%20Files%20for%20PSVA.zip",
+        "sz": 2254857830,
+        "xp": "ux0:data/",
+        "ips": [
+          "ghvita"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/irxd/guitar-hero-vita"
+      }
+    ],
+    "apr": true,
+    "ic": "https://archive.org/download/guitar-hero-ps2-ps-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/guitar-hero-ps2-ps-vita/shot0.png"
+    ]
+  },
+  {
     "id": "gits-sac-first-assault",
     "tid": "GITS00001",
     "n": "GITS: SAC First Assault",
@@ -107,6 +158,106 @@
     ]
   },
   {
+    "id": "jill-ex",
+    "tid": "JILLEX001",
+    "n": "Jill-EX",
+    "d": "Jill of the Jungle \"Jill-EX\" Engine.",
+    "ld": "No game data or artwork is shipped on PC (PS4 Icon uses Jill portrait, see DISCLAIMER.txt) - supply your own legally obtained copy of the games (see Legal / trademarks).",
+    "aids": [
+      "jjxb"
+    ],
+    "cid": "ports",
+    "sids": [
+      "platformer",
+      "engine-port"
+    ],
+    "req": "- Install the VPK and the Data Files. This companion ZIP contains the PS Vita settings and profiles for the Jill trilogy only.\n- Copy your own Jill DOS game data to ux0:data/JillEX/jillt/. No original game data is included.\n- For Onesimus, follow the upstream release instructions and provide your own game data.",
+    "st": "Archive",
+    "v": "1.02",
+    "vd": "2026-12-10",
+    "sz": 1570876,
+    "ic": "https://archive.org/download/psvitaalive-jill-ex/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-jill-ex/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1451759736",
+    "su": "https://github.com/JJXB/Jill-EX",
+    "rp": "https://github.com/JJXB/Jill-EX/releases/tag/1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/JJXB/Jill-EX"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/JJXB/Jill-EX/releases/download/1.02/jill.vpk",
+        "rec": true
+      },
+      {
+        "t": "Data Files",
+        "n": "Settings & Profiles",
+        "u": "https://archive.org/download/psvitaalive-jill-ex/Data%20Files%20for%20PSVA.zip",
+        "sz": 27239,
+        "xp": "ux0:data/",
+        "ips": [
+          "JillEX"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "manhunt",
+    "tid": "MHRE00001",
+    "n": "Manhunt",
+    "d": "Builds of an unofficial, from-scratch reimplementation of the engine of Manhunt (2003) for macOS and the PS Vita.",
+    "ld": "Builds of an unofficial, from-scratch reimplementation of the engine of Manhunt (2003) for macOS and the PS Vita.",
+    "aids": [
+      "xesf"
+    ],
+    "cid": "ports",
+    "sids": [
+      "action",
+      "strategy",
+      "engine-port"
+    ],
+    "v": "0.12.0",
+    "vd": "2026-12-10",
+    "req": "- The first start compiles nothing if the shipped shaders match; otherwise it needs libshacccg.suprx in ur0:data/ (the same file other homebrew ports use).",
+    "sz": 1924455,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/xesf/manhunt-releases/releases/download/v0.12.0/manhunt-v0.12.0-vita.vpk",
+        "sz": 1924455,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/manhunt-1-2-ps-vita-port/Game%20Files%20for%20PSVA.zip",
+        "sz": 2040109466,
+        "xp": "ux0:data/",
+        "ips": [
+          "manhunt"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/xesf/manhunt-releases"
+      }
+    ],
+    "ic": "https://archive.org/download/manhunt-1-2-ps-vita-port/icon0.png",
+    "ss": [
+      "https://archive.org/download/manhunt-1-2-ps-vita-port/shot.png"
+    ]
+  },
+  {
     "id": "minerdigdeep-vita",
     "tid": "MINE00001",
     "n": "Miner Dig Deep",
@@ -144,6 +295,66 @@
         "u": "https://archive.org/download/psvitaalive-minerdigdeep-vita/minerdigdeep-vita%20v00.03.vpk",
         "rec": true
       }
+    ]
+  },
+  {
+    "id": "monster-hunter-tri",
+    "tid": "MH3WII001",
+    "n": "Monster Hunter Tri",
+    "d": "Monster Hunter Tri for the PS Vita.",
+    "ld": "A static recompilation of Monster Hunter Tri (Wii) to native ARM code. The game's PowerPC code is translated to C++ and linked with a native runtime that replaces the Wii's hardware and system software: there is no emulator, interpreter or JIT. Rendering goes through native GXM on the PS Vita and OpenGL ES 3.0 on Linux; a WebAssembly build draws through WebGPU.\n\nThe repository contains no game code or data. You need your own copy of the European disc (RMHP08, \"Monster Hunter Tri (Europe) (En,Fr,De,Es,It)\") as an ISO or RVZ image. WIA images are recognized too, but untested and possibly unstable. Other regions are not supported.\n\nHow the port reaches full speed on a 444 MHz Cortex-A9, written so that the techniques carry over to other Wii games: docs/optimizations.\n\n- PsVitaAlive -",
+    "aids": [
+      "grarak"
+    ],
+    "cid": "ports",
+    "sids": [
+      "action",
+      "adventure",
+      "strategy",
+      "source-port"
+    ],
+    "v": "0.4",
+    "vd": "2026-12-10",
+    "req": "- kubridge.skprx (0.3.1 or newer)\n- CapUnlocker.skprx",
+    "sz": 18883801,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Grarak/mh3-wii/releases/download/0.4/mh3-vita.vpk",
+        "sz": 18883801,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/monster-hunter-tri-ps-vita/Game%20Files.zip",
+        "sz": 2469606195,
+        "xp": "ux0:data/",
+        "ips": [
+          "mh3-wii"
+        ]
+      },
+      {
+        "t": "Plugin",
+        "n": "CapUnlocker 1.4",
+        "u": "https://archive.org/download/azahar-vita-/CapUnlocker.skprx",
+        "sz": 5222,
+        "xp": "ur0:tai/",
+        "sec": "*KERNEL",
+        "ln": "ur0:tai/CapUnlocker.skprx",
+        "rq": true
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/Grarak/mh3-wii"
+      }
+    ],
+    "ic": "https://archive.org/download/monster-hunter-tri-ps-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/monster-hunter-tri-ps-vita/shot0.png"
     ]
   },
   {
@@ -241,6 +452,51 @@
     ]
   },
   {
+    "id": "t64v",
+    "tid": "T64V00009",
+    "n": "T64V - Tetris 64",
+    "d": "Native PS Vita and PlayStation TV port of the Japan-only Nintendo 64 release of Tetris 64.",
+    "ld": "Play Regular Tetris in A-Type, B-Type or C-Type, plus Giga Tetris and Bio Tetris without the original sensor. PlayStation TV supports 2-4 local players in Regular Tetris and two in Bio Tetris. Single-player rankings save on both devices. This independent fan port was developed with substantial AI assistance and tested on both handheld Vita and PlayStation TV. It reads original game resources from a ROM supplied by the player.",
+    "aids": [
+      "t64ncollection"
+    ],
+    "cid": "ports",
+    "sids": [
+      "puzzle"
+    ],
+    "v": "1.1",
+    "vd": "2026-12-10",
+    "req": "Requires a homebrew-enabled Vita or PlayStation TV and a player-supplied compatible Japanese Tetris 64 ROM in ux0:/data/T64V/ (z64, v64 or n64). Multiplayer requires PlayStation TV and paired controllers.",
+    "sz": 474737,
+    "st": "Verified",
+    "ic": "https://archive.org/download/psvitaalive-t64v/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-t64v/shot_01.png",
+      "https://archive.org/download/psvitaalive-t64v/shot_02.png",
+      "https://archive.org/download/psvitaalive-t64v/shot_03.png"
+    ],
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/T64NCollection/T64V-Release/releases/download/v1.1/T64V_v1.1.vpk",
+        "rec": true,
+        "sz": 474737
+      },
+      {
+        "t": "Repository",
+        "n": "Source repository",
+        "u": "https://github.com/T64NCollection/T64V-Release"
+      },
+      {
+        "t": "Documentation",
+        "n": "Installation and requirements",
+        "u": "https://github.com/T64NCollection/T64V-Release/blob/main/INSTALLATION.md"
+      }
+    ],
+    "rp": "https://github.com/T64NCollection/T64V-Release/releases/tag/v1.0"
+  },
+  {
     "id": "taitoggle-vita",
     "tid": "TAITOGGLE",
     "n": "taiToggle",
@@ -276,6 +532,47 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-taitoggle-vita/taitoggle-vita%20v1.0.0.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "uae4all2-hd-vita",
+    "tid": "UAE4ALLHD",
+    "n": "UAE4All2 HD",
+    "d": "A cleaned PlayStation Vita build of UAE4ALL2 HD, an Amiga emulator based on the UAE4ALL2 project.",
+    "ld": "A cleaned PlayStation Vita build of UAE4ALL2 HD, an Amiga emulator based on the UAE4ALL2 project.",
+    "aids": [
+      "theherogac"
+    ],
+    "cid": "emulators",
+    "sids": [
+      "amiga",
+      "commodore"
+    ],
+    "req": "- Copy legally obtained Kickstart ROMs to:\n- Copy Amiga disk images to a folder on ux0: or uma0:.\n- For the CD32 preset, both ROMs are required:\n- Copy the .lha files to any accessible folder on your Vita (ux0: or uma0:).",
+    "st": "Archive",
+    "v": "1.19",
+    "vd": "2026-12-10",
+    "sz": 8270236,
+    "ic": "https://archive.org/download/psvitaalive-uae4all2-hd-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-uae4all2-hd-vita/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1335918227",
+    "su": "https://github.com/theheroGAC/UAE4ALL2-HD-VITA",
+    "rp": "https://github.com/theheroGAC/UAE4ALL2-HD-VITA/releases/tag/1.14",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/theheroGAC/UAE4ALL2-HD-VITA"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/theheroGAC/UAE4ALL2-HD-VITA/releases/download/1.19/uae4all2hd.vpk",
         "rec": true
       }
     ]
@@ -1050,57 +1347,6 @@
     ]
   },
   {
-    "id": "gh-vita",
-    "tid": "GHVT00001",
-    "n": "GH Vita",
-    "d": "Guitar Hero Port for PS Vita",
-    "ld": "A homebrew PS Vita port of Guitar Dream Engine's reimplementation of Guitar Hero (PlayStation 2, 2005), the engine's gd-game-01.",
-    "aids": [
-      "irxd"
-    ],
-    "cid": "ports",
-    "sids": [
-      "arcade",
-      "simulation",
-      "strategy",
-      "game-engine"
-    ],
-    "v": "0.3.0",
-    "vd": "2026-12-08",
-    "req": "- libshacccg.suprx\n- Your own Guitar Hero PS2 disc, ripped to an .iso",
-    "sz": 4525605,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/guitar-hero-ps2-ps-vita/gh-vita%20v0.3.0.vpk",
-        "sz": 4525605,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/guitar-hero-ps2-ps-vita/Game%20Files%20for%20PSVA.zip",
-        "sz": 2254857830,
-        "xp": "ux0:data/",
-        "ips": [
-          "ghvita"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/irxd/guitar-hero-vita"
-      }
-    ],
-    "apr": true,
-    "ic": "https://archive.org/download/guitar-hero-ps2-ps-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/guitar-hero-ps2-ps-vita/shot0.png"
-    ]
-  },
-  {
     "id": "linuxonvita",
     "tid": "LNXONVITA",
     "n": "LinuxOnVita",
@@ -1561,47 +1807,6 @@
       "https://archive.org/download/the-sims-ps-vita/shot1.jpg",
       "https://archive.org/download/the-sims-ps-vita/shot2.jpg",
       "https://archive.org/download/the-sims-ps-vita/shot3.jpg"
-    ]
-  },
-  {
-    "id": "uae4all2-hd-vita",
-    "tid": "UAE4ALLHD",
-    "n": "UAE4All2 HD",
-    "d": "A cleaned PlayStation Vita build of UAE4ALL2 HD, an Amiga emulator based on the UAE4ALL2 project.",
-    "ld": "A cleaned PlayStation Vita build of UAE4ALL2 HD, an Amiga emulator based on the UAE4ALL2 project.",
-    "aids": [
-      "theherogac"
-    ],
-    "cid": "emulators",
-    "sids": [
-      "amiga",
-      "commodore"
-    ],
-    "req": "- Copy legally obtained Kickstart ROMs to:\n- Copy Amiga disk images to a folder on ux0: or uma0:.\n- For the CD32 preset, both ROMs are required:\n- Copy the .lha files to any accessible folder on your Vita (ux0: or uma0:).",
-    "st": "Archive",
-    "v": "1.18",
-    "vd": "2026-12-08",
-    "sz": 8254980,
-    "ic": "https://archive.org/download/psvitaalive-uae4all2-hd-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-uae4all2-hd-vita/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1335918227",
-    "su": "https://github.com/theheroGAC/UAE4ALL2-HD-VITA",
-    "rp": "https://github.com/theheroGAC/UAE4ALL2-HD-VITA/releases/tag/1.14",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/theheroGAC/UAE4ALL2-HD-VITA"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-uae4all2-hd-vita/uae4all2-hd-vita%20v1.18.vpk",
-        "rec": true
-      }
     ]
   },
   {
@@ -3456,106 +3661,6 @@
     ]
   },
   {
-    "id": "jill-ex",
-    "tid": "JILLEX001",
-    "n": "Jill-EX",
-    "d": "Jill of the Jungle \"Jill-EX\" Engine.",
-    "ld": "No game data or artwork is shipped on PC (PS4 Icon uses Jill portrait, see DISCLAIMER.txt) - supply your own legally obtained copy of the games (see Legal / trademarks).",
-    "aids": [
-      "jjxb"
-    ],
-    "cid": "ports",
-    "sids": [
-      "platformer",
-      "engine-port"
-    ],
-    "req": "- Install the VPK and the Data Files. This companion ZIP contains the PS Vita settings and profiles for the Jill trilogy only.\n- Copy your own Jill DOS game data to ux0:data/JillEX/jillt/. No original game data is included.\n- For Onesimus, follow the upstream release instructions and provide your own game data.",
-    "st": "Archive",
-    "v": "1.01",
-    "vd": "2026-12-06",
-    "sz": 1556356,
-    "ic": "https://archive.org/download/psvitaalive-jill-ex/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-jill-ex/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1451759736",
-    "su": "https://github.com/JJXB/Jill-EX",
-    "rp": "https://github.com/JJXB/Jill-EX/releases/tag/1.0",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/JJXB/Jill-EX"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-jill-ex/jill-ex%20v1.01.vpk",
-        "rec": true
-      },
-      {
-        "t": "Data Files",
-        "n": "Settings & Profiles",
-        "u": "https://archive.org/download/psvitaalive-jill-ex/Data%20Files%20for%20PSVA.zip",
-        "sz": 27239,
-        "xp": "ux0:data/",
-        "ips": [
-          "JillEX"
-        ]
-      }
-    ]
-  },
-  {
-    "id": "manhunt",
-    "tid": "MHRE00001",
-    "n": "Manhunt",
-    "d": "Builds of an unofficial, from-scratch reimplementation of the engine of Manhunt (2003) for macOS and the PS Vita.",
-    "ld": "Builds of an unofficial, from-scratch reimplementation of the engine of Manhunt (2003) for macOS and the PS Vita.",
-    "aids": [
-      "xesf"
-    ],
-    "cid": "ports",
-    "sids": [
-      "action",
-      "strategy",
-      "engine-port"
-    ],
-    "v": "0.11.0",
-    "vd": "2026-12-06",
-    "req": "- The first start compiles nothing if the shipped shaders match; otherwise it needs libshacccg.suprx in ur0:data/ (the same file other homebrew ports use).",
-    "sz": 1925774,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/manhunt-1-2-ps-vita-port/manhunt%20v0.11.0.vpk",
-        "sz": 1925774,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/manhunt-1-2-ps-vita-port/Game%20Files%20for%20PSVA.zip",
-        "sz": 2040109466,
-        "xp": "ux0:data/",
-        "ips": [
-          "manhunt"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/xesf/manhunt-releases"
-      }
-    ],
-    "ic": "https://archive.org/download/manhunt-1-2-ps-vita-port/icon0.png",
-    "ss": [
-      "https://archive.org/download/manhunt-1-2-ps-vita-port/shot.png"
-    ]
-  },
-  {
     "id": "minigore2-vita",
     "tid": "MINZ00001",
     "n": "Minigore 2: Zombies",
@@ -4664,51 +4769,6 @@
       "https://archive.org/download/psvitaalive-star-swarm-vita/shot_02.png",
       "https://archive.org/download/psvitaalive-star-swarm-vita/shot_03.png"
     ]
-  },
-  {
-    "id": "t64v",
-    "tid": "T64V00009",
-    "n": "T64V - Tetris 64",
-    "d": "Native PS Vita and PlayStation TV port of the Japan-only Nintendo 64 release of Tetris 64.",
-    "ld": "Play Regular Tetris in A-Type, B-Type or C-Type, plus Giga Tetris and Bio Tetris without the original sensor. PlayStation TV supports 2-4 local players in Regular Tetris and two in Bio Tetris. Single-player rankings save on both devices. This independent fan port was developed with substantial AI assistance and tested on both handheld Vita and PlayStation TV. It reads original game resources from a ROM supplied by the player.",
-    "aids": [
-      "t64ncollection"
-    ],
-    "cid": "ports",
-    "sids": [
-      "puzzle"
-    ],
-    "v": "1.0",
-    "vd": "2026-12-04",
-    "req": "Requires a homebrew-enabled Vita or PlayStation TV and a player-supplied compatible Japanese Tetris 64 ROM in ux0:/data/T64V/ (z64, v64 or n64). Multiplayer requires PlayStation TV and paired controllers.",
-    "sz": 465202,
-    "st": "Verified",
-    "ic": "https://archive.org/download/psvitaalive-t64v/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-t64v/shot_01.png",
-      "https://archive.org/download/psvitaalive-t64v/shot_02.png",
-      "https://archive.org/download/psvitaalive-t64v/shot_03.png"
-    ],
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-t64v/t64v%20v1.0.vpk",
-        "rec": true,
-        "sz": 465202
-      },
-      {
-        "t": "Repository",
-        "n": "Source repository",
-        "u": "https://github.com/T64NCollection/T64V-Release"
-      },
-      {
-        "t": "Documentation",
-        "n": "Installation and requirements",
-        "u": "https://github.com/T64NCollection/T64V-Release/blob/main/INSTALLATION.md"
-      }
-    ],
-    "rp": "https://github.com/T64NCollection/T64V-Release/releases/tag/v1.0"
   },
   {
     "id": "thepurplechat",
@@ -13371,66 +13431,6 @@
       "https://archive.org/download/he-man-vita/shot1.jpg",
       "https://archive.org/download/he-man-vita/shot2.jpg",
       "https://archive.org/download/he-man-vita/shot3.jpg"
-    ]
-  },
-  {
-    "id": "monster-hunter-tri",
-    "tid": "MH3WII001",
-    "n": "Monster Hunter Tri",
-    "d": "Monster Hunter Tri for the PS Vita.",
-    "ld": "A static recompilation of Monster Hunter Tri (Wii) to native ARM code. The game's PowerPC code is translated to C++ and linked with a native runtime that replaces the Wii's hardware and system software: there is no emulator, interpreter or JIT. Rendering goes through native GXM on the PS Vita and OpenGL ES 3.0 on Linux; a WebAssembly build draws through WebGPU.\n\nThe repository contains no game code or data. You need your own copy of the European disc (RMHP08, \"Monster Hunter Tri (Europe) (En,Fr,De,Es,It)\") as an ISO or RVZ image. WIA images are recognized too, but untested and possibly unstable. Other regions are not supported.\n\nHow the port reaches full speed on a 444 MHz Cortex-A9, written so that the techniques carry over to other Wii games: docs/optimizations.\n\n- PsVitaAlive -",
-    "aids": [
-      "grarak"
-    ],
-    "cid": "ports",
-    "sids": [
-      "action",
-      "adventure",
-      "strategy",
-      "source-port"
-    ],
-    "v": "0.3.1",
-    "vd": "2026-11-11",
-    "req": "- kubridge.skprx (0.3.1 or newer)\n- CapUnlocker.skprx",
-    "sz": 19936277,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/monster-hunter-tri-ps-vita/monster-hunter-tri%20v0.3.1.vpk",
-        "sz": 19936277,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/monster-hunter-tri-ps-vita/Game%20Files.zip",
-        "sz": 2469606195,
-        "xp": "ux0:data/",
-        "ips": [
-          "mh3-wii"
-        ]
-      },
-      {
-        "t": "Plugin",
-        "n": "CapUnlocker 1.4",
-        "u": "https://archive.org/download/azahar-vita-/CapUnlocker.skprx",
-        "sz": 5222,
-        "xp": "ur0:tai/",
-        "sec": "*KERNEL",
-        "ln": "ur0:tai/CapUnlocker.skprx",
-        "rq": true
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/Grarak/mh3-wii"
-      }
-    ],
-    "ic": "https://archive.org/download/monster-hunter-tri-ps-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/monster-hunter-tri-ps-vita/shot0.png"
     ]
   },
   {
