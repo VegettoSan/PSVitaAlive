@@ -892,13 +892,38 @@
     ],
     "cid": "ports",
     "sids": [
+      "source-port",
+      "horror",
       "other"
     ],
-    "req": "- ⚠️ No game data included. You need your own copy of the game (USA, SLUS-21075).\n- From your own game ISO, copy to ux0:data/hg/:\n- No game data included. Put your own DATA.CVM and SLUS_210.75 (USA disc) in ux0:data/hg/,",
-    "st": "Archive",
     "v": "0.1.1-beta",
     "vd": "2026-12-09",
+    "req": "- ⚠️ No game data included. You need your own copy of the game (USA, SLUS-21075).\n- From your own game ISO, copy to ux0:data/hg/:\n- No game data included. Put your own DATA.CVM and SLUS_210.75 (USA disc) in ux0:data/hg/",
     "sz": 2517262,
+    "st": "Archive",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://archive.org/download/psvitaalive-dementoforvita/dementoforvita%20v0.1.1-beta.vpk",
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/psvitaalive-dementoforvita/Game%20Files%20for%20PSVA%20hg.zip",
+        "sz": 1610612736,
+        "xp": "ux0:data/",
+        "ips": [
+          "hg"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/fenixfelix/DEMENTOforVITA"
+      }
+    ],
     "ic": "https://archive.org/download/psvitaalive-dementoforvita/icon0.png",
     "ss": [
       "https://archive.org/download/psvitaalive-dementoforvita/shot_01.png",
@@ -907,20 +932,7 @@
     "sn": "Orbit",
     "si": "gh:1476210074",
     "su": "https://github.com/fenixfelix/DEMENTOforVITA",
-    "rp": "https://github.com/fenixfelix/DEMENTOforVITA/releases/tag/v0.1.0-beta",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/fenixfelix/DEMENTOforVITA"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-dementoforvita/dementoforvita%20v0.1.1-beta.vpk",
-        "rec": true
-      }
-    ]
+    "rp": "https://github.com/fenixfelix/DEMENTOforVITA/releases/tag/v0.1.0-beta"
   },
   {
     "id": "emustation",
