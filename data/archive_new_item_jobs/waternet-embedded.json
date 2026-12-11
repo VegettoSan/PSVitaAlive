@@ -1,37 +1,44 @@
 {
   "app_id": "waternet-embedded",
   "identifier": "psvitaalive-waternet-embedded",
-  "source_url": "https://github.com/joyrider3774/waternet_embedded/releases/download/v1.0/Vita_Waternet.vpk",
+  "source_url": "https://github.com/joyrider3774/waternet_embedded/releases/download/v1.1/Vita_Waternet.vpk",
   "files": {
-    "waternet-embedded v1.0.vpk": {
-      "size": 95663,
-      "md5": "8ca2cf42df7e7925aded8ded62cdc8f0",
-      "sha256": "6d7369b6b0ac46be33b0381fbfaa518aee8baca67485cb0c9d7b41037685f00c"
+    "waternet-embedded v1.1.vpk": {
+      "size": 95647,
+      "md5": "7b2f67505d5a7343cd882f4462964654",
+      "sha256": "0ed22733ef244aade2fc10528fdcf2ce6b3bfa416ee02f8e3535b03334a5ca33"
     },
     "SOURCES.txt": {
       "size": 340,
-      "md5": "34399cafb6f4833feccb450c14252817",
-      "sha256": "b1d16ba708d4b45f3d0afe6dbee8016d4731ddfecdd28b60185a7cd9fa6944f1"
+      "md5": "bea7c55db815629591d199883931707a",
+      "sha256": "ffe65788f2109439ecbacf9c043c73cb34cf0da007311fa040c6763c68ce34e8"
     }
   },
   "media": {},
   "attempted": [
-    "waternet-embedded v1.0.vpk"
+    "waternet-embedded v1.1.vpk"
   ],
   "status": "CREATING",
-  "created_at": "2026-12-02T05:14:53+00:00",
+  "created_at": "2026-12-11T23:38:56+00:00",
   "source_spec": {
     "automatic": true,
     "title_id": "JOYR00007",
     "name": "Waternet",
     "search_title": "Waternet",
-    "version": "1.0",
+    "version": "1.1",
     "repo": "joyrider3774/waternet_embedded",
-    "tag": "v1.0",
+    "tag": "v1.1",
     "asset": "Vita_Waternet.vpk",
-    "url": "https://github.com/joyrider3774/waternet_embedded/releases/download/v1.0/Vita_Waternet.vpk",
-    "size": 95663,
-    "sha256": "6d7369b6b0ac46be33b0381fbfaa518aee8baca67485cb0c9d7b41037685f00c",
+    "url": "https://github.com/joyrider3774/waternet_embedded/releases/download/v1.1/Vita_Waternet.vpk",
+    "size": 95647,
+    "sha256": "0ed22733ef244aade2fc10528fdcf2ce6b3bfa416ee02f8e3535b03334a5ca33",
     "creator": "Willems Davy"
+  },
+  "previous_first_uploads": {
+    "waternet-embedded v1.0.vpk": {
+      "size": 95663,
+      "md5": "8ca2cf42df7e7925aded8ded62cdc8f0",
+      "sha256": "6d7369b6b0ac46be33b0381fbfaa518aee8baca67485cb0c9d7b41037685f00c"
+    }
   }
 }
