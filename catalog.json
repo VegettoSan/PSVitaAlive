@@ -105,7 +105,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/DR34M1FY/deblob-vita/releases/download/v.0.1.14/de_blob_vita_v0.1.14.vpk",
+        "u": "https://archive.org/download/psvitaalive-deblob-vita/deblob-vita%20v0.1.14.vpk",
         "sz": 3919017,
         "rec": true
       },
@@ -148,7 +148,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/fenixfelix/DEMENTOforVITA/releases/download/v0.1.2-beta/HauntingGround_Vita.vpk",
+        "u": "https://archive.org/download/psvitaalive-dementoforvita/dementoforvita%20v0.1.2-beta.vpk",
         "rec": true
       },
       {
@@ -329,7 +329,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Rinnegatamante/Gran-Turismo-3-Vita/releases/download/v.1.3/GranTurismo3.vpk",
+        "u": "https://archive.org/download/psvitaalive-gran-turismo-3-vita/gran-turismo-3-vita%20v1.3.vpk",
         "sz": 11049306,
         "rec": true
       },
@@ -426,7 +426,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/ShayVD/kh1-vita/releases/download/v0.4.0/KH-Vita-0.4.0.vpk",
+        "u": "https://archive.org/download/kingdom-hearts-final-mix-ps2-ps-vita/kingdom-hearts-vita-remix%20v0.4.0.vpk",
         "sz": 4251241,
         "rec": true
       },
@@ -475,7 +475,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/xesf/manhunt-releases/releases/download/v0.13.0/manhunt-v0.13.0-vita.vpk",
+        "u": "https://archive.org/download/manhunt-1-2-ps-vita-port/manhunt%20v0.13.0.vpk",
         "sz": 1973900,
         "rec": true
       },
@@ -653,7 +653,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/nahucirujano/mushihimesama-vita/releases/download/v1.11/Mushihimesama_1.11.vpk",
+        "u": "https://archive.org/download/psvitaalive-mushihimesama-vita/mushihimesama-vita%20v1.11.vpk",
         "rec": true
       }
     ]
@@ -752,7 +752,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Buyukcaglar/NFS3/releases/download/v1.3.2/NFS3-v1.3.2-PSVita-nodata.vpk",
+        "u": "https://archive.org/download/psvitaalive-nfs3/nfs3%20v1.3.2.vpk",
         "rec": true
       }
     ]
