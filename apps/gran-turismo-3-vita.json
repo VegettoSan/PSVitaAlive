@@ -11,31 +11,44 @@
   "sids": [
     "other"
   ],
-  "req": "- Place the iso file of Gran Turismo 3 A-Spec (SCUS-97102 NTSC-U, or the PBPX-95503 bundle disc) for PS2 named as gt3.iso in ux0:data/gt3r.",
-  "st": "Archive",
   "v": "1.2",
   "vd": "2026-12-07",
+  "req": "- Place the iso file of Gran Turismo 3 A-Spec (SCUS-97102 NTSC-U, or the PBPX-95503 bundle disc) for PS2 named as gt3.iso in ux0:data/gt3r.",
   "sz": 10957480,
-  "ic": "https://archive.org/download/psvitaalive-gran-turismo-3-vita/icon0.png",
-  "ss": [
-    "https://archive.org/download/psvitaalive-gran-turismo-3-vita/shot_01.png",
-    "https://archive.org/download/psvitaalive-gran-turismo-3-vita/shot_02.png"
-  ],
-  "sn": "Orbit",
-  "si": "gh:1474367297",
-  "su": "https://github.com/Rinnegatamante/Gran-Turismo-3-Vita",
-  "rp": "https://github.com/Rinnegatamante/Gran-Turismo-3-Vita/releases/tag/v.1.1",
+  "st": "Archive",
   "l": [
-    {
-      "t": "Repository",
-      "n": "GitHub",
-      "u": "https://github.com/Rinnegatamante/Gran-Turismo-3-Vita"
-    },
     {
       "t": "Download",
       "n": "VPK",
       "u": "https://archive.org/download/psvitaalive-gran-turismo-3-vita/gran-turismo-3-vita%20v1.2.vpk",
+      "sz": 10957480,
       "rec": true
+    },
+    {
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/psvitaalive-gran-turismo-3-vita/Game%20Files%20for%20PSVA.zip",
+      "sz": 3865470566,
+      "xp": "ux0:data/",
+      "ips": [
+        "gt3r"
+      ]
+    },
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/Rinnegatamante/Gran-Turismo-3-Vita"
     }
-  ]
+  ],
+  "ic": "https://archive.org/download/psvitaalive-gran-turismo-3-vita/icon0.png",
+  "ss": [
+    "https://archive.org/download/psvitaalive-gran-turismo-3-vita/shot_01.png",
+    "https://archive.org/download/psvitaalive-gran-turismo-3-vita/shot0.png",
+    "https://archive.org/download/psvitaalive-gran-turismo-3-vita/shot2.png",
+    "https://archive.org/download/psvitaalive-gran-turismo-3-vita/shot3.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1474367297",
+  "su": "https://github.com/Rinnegatamante/Gran-Turismo-3-Vita",
+  "rp": "https://github.com/Rinnegatamante/Gran-Turismo-3-Vita/releases/tag/v.1.1"
 }

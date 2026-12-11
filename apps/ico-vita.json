@@ -9,33 +9,48 @@
   ],
   "cid": "ports",
   "sids": [
+    "adventure",
+    "source-port",
     "other"
   ],
-  "req": "- Copy the content of ico-data/contents in ux0:data/ico/ so that you have:",
-  "st": "Archive",
-  "v": "v.1.1",
+  "v": "1.1",
   "vd": "2026-12-06",
+  "req": "- Copy the content of ico-data/contents in ux0:data/ico/ so that you have:",
   "sz": 5896447,
-  "ic": "https://archive.org/download/psvitaalive-ico-vita/icon0.png",
-  "ss": [
-    "https://archive.org/download/psvitaalive-ico-vita/shot_01.png",
-    "https://archive.org/download/psvitaalive-ico-vita/shot_02.png"
-  ],
-  "sn": "Orbit",
-  "si": "gh:1481295024",
-  "su": "https://github.com/Rinnegatamante/ICO-Vita",
-  "rp": "https://github.com/Rinnegatamante/ICO-Vita/releases/tag/v.1.1",
+  "st": "Archive",
   "l": [
-    {
-      "t": "Repository",
-      "n": "GitHub",
-      "u": "https://github.com/Rinnegatamante/ICO-Vita"
-    },
     {
       "t": "Download",
       "n": "VPK",
       "u": "https://archive.org/download/psvitaalive-ico-vita/ico-vita%20v.1.1.vpk",
       "rec": true
+    },
+    {
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/psvitaalive-ico-vita/Game%20Files%20for%20PSVA.zip",
+      "sz": 1031693926,
+      "xp": "ux0:data/",
+      "ips": [
+        "ico"
+      ]
+    },
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/Rinnegatamante/ICO-Vita"
     }
-  ]
+  ],
+  "ic": "https://archive.org/download/psvitaalive-ico-vita/icon0.png",
+  "ss": [
+    "https://archive.org/download/psvitaalive-ico-vita/shot_01.png",
+    "https://archive.org/download/psvitaalive-ico-vita/shot_02.png",
+    "https://archive.org/download/psvitaalive-ico-vita/shot1.png",
+    "https://archive.org/download/psvitaalive-ico-vita/shot2.png",
+    "https://archive.org/download/psvitaalive-ico-vita/shot3.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1481295024",
+  "su": "https://github.com/Rinnegatamante/ICO-Vita",
+  "rp": "https://github.com/Rinnegatamante/ICO-Vita/releases/tag/v.1.1"
 }
