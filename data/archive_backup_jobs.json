@@ -36,6 +36,18 @@
       "title_id": "VITAFORGE",
       "sha256": "86a29731f11c86f271088b9d9c0d1986a6bb99f4a6029be369e1ca4fe4f3156c",
       "md5": "9781b216f4b4f4962ceb6ab78b1ff9de"
+    },
+    "gh-vita": {
+      "version": "0.4.1",
+      "source_url": "https://github.com/irxd/guitar-hero-vita/releases/download/v0.4.1/ghvita-v0.4.1.vpk",
+      "archive_identifier": "guitar-hero-ps2-ps-vita",
+      "filename": "gh-vita v0.4.1.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-11T15:58:30+00:00",
+      "size_bytes": 4589136,
+      "title_id": "GHVT00001",
+      "sha256": "07bd9bae811280db0976aa6868bdcda3848552f222794465156aa957d9659130",
+      "md5": "6d9cafe68ef71cc43ddf97143858342d"
     }
   },
   "superseded": {
