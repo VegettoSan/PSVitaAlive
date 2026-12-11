@@ -36,6 +36,18 @@
       "title_id": "VITAFORGE",
       "sha256": "86a29731f11c86f271088b9d9c0d1986a6bb99f4a6029be369e1ca4fe4f3156c",
       "md5": "9781b216f4b4f4962ceb6ab78b1ff9de"
+    },
+    "deblob-vita": {
+      "version": "0.1.14",
+      "source_url": "https://github.com/DR34M1FY/deblob-vita/releases/download/v.0.1.14/de_blob_vita_v0.1.14.vpk",
+      "archive_identifier": "psvitaalive-deblob-vita",
+      "filename": "deblob-vita v0.1.14.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-11T23:31:05+00:00",
+      "size_bytes": 3919017,
+      "title_id": "DEBL00001",
+      "sha256": "65a0109bc0ce99ae9917feb12151f84e25b6a403cf2bdd868fe68b32868e93d0",
+      "md5": "aac9e39e57ef490fa3eb24aba9d14a13"
     }
   },
   "superseded": {
