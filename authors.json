@@ -10555,6 +10555,21 @@
     "ic": "https://github.com/sharkwouter.png"
   },
   {
+    "id": "shayvd",
+    "n": "Shay van Dam",
+    "av": "https://avatars.githubusercontent.com/u/34581180?v=4",
+    "b": "Software Developer",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/ShayVD",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "shev0k",
     "n": "shev0k",
     "av": "https://github.com/shev0k.png",

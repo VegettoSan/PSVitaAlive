@@ -1466,6 +1466,56 @@
     ]
   },
   {
+    "id": "kingdom-hearts-vita-remix",
+    "tid": "KHDC00001",
+    "n": "Kingdom Hearts - VITA REMIX",
+    "d": "A native PS Vita port of Kingdom Hearts Final Mix (PS2)",
+    "ld": "A native PS Vita port of Kingdom Hearts Final Mix (PS2), built from the kh1-decomp matching decompilation.",
+    "aids": [
+      "ggdrn",
+      "shayvd"
+    ],
+    "cid": "ports",
+    "sids": [
+      "adventure",
+      "strategy",
+      "source-port"
+    ],
+    "v": "0.3.0",
+    "vd": "2026-12-08",
+    "req": "- libshacccg.suprx\n- Add your disc image. Copy your own ISO to ux0:data/kh1/kh1.iso. The EN VPK reads the English-patched ISO (or the Japanese one)\n-",
+    "sz": 4508877,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://archive.org/download/kingdom-hearts-final-mix-ps2-ps-vita/KH_VITA_REMIX_EN_v0.3.0.vpk",
+        "sz": 4508877,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/kingdom-hearts-final-mix-ps2-ps-vita/Game%20Files%20for%20PSVA.zip",
+        "sz": 3543348019,
+        "xp": "ux0:data/",
+        "ips": [
+          "kh1"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/ShayVD/kh1-vita"
+      }
+    ],
+    "ic": "https://archive.org/download/kingdom-hearts-final-mix-ps2-ps-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/kingdom-hearts-final-mix-ps2-ps-vita/shot0.png"
+    ]
+  },
+  {
     "id": "linuxonvita",
     "tid": "LNXONVITA",
     "n": "LinuxOnVita",
@@ -2576,33 +2626,46 @@
     "sids": [
       "other"
     ],
-    "req": "- Place the iso file of Gran Turismo 3 A-Spec (SCUS-97102 NTSC-U, or the PBPX-95503 bundle disc) for PS2 named as gt3.iso in ux0:data/gt3r.",
-    "st": "Archive",
     "v": "1.2",
     "vd": "2026-12-07",
+    "req": "- Place the iso file of Gran Turismo 3 A-Spec (SCUS-97102 NTSC-U, or the PBPX-95503 bundle disc) for PS2 named as gt3.iso in ux0:data/gt3r.",
     "sz": 10957480,
-    "ic": "https://archive.org/download/psvitaalive-gran-turismo-3-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-gran-turismo-3-vita/shot_01.png",
-      "https://archive.org/download/psvitaalive-gran-turismo-3-vita/shot_02.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1474367297",
-    "su": "https://github.com/Rinnegatamante/Gran-Turismo-3-Vita",
-    "rp": "https://github.com/Rinnegatamante/Gran-Turismo-3-Vita/releases/tag/v.1.1",
+    "st": "Archive",
     "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/Rinnegatamante/Gran-Turismo-3-Vita"
-      },
       {
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-gran-turismo-3-vita/gran-turismo-3-vita%20v1.2.vpk",
+        "sz": 10957480,
         "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/psvitaalive-gran-turismo-3-vita/Game%20Files%20for%20PSVA.zip",
+        "sz": 3865470566,
+        "xp": "ux0:data/",
+        "ips": [
+          "gt3r"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Rinnegatamante/Gran-Turismo-3-Vita"
       }
-    ]
+    ],
+    "ic": "https://archive.org/download/psvitaalive-gran-turismo-3-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-gran-turismo-3-vita/shot_01.png",
+      "https://archive.org/download/psvitaalive-gran-turismo-3-vita/shot0.png",
+      "https://archive.org/download/psvitaalive-gran-turismo-3-vita/shot2.png",
+      "https://archive.org/download/psvitaalive-gran-turismo-3-vita/shot3.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1474367297",
+    "su": "https://github.com/Rinnegatamante/Gran-Turismo-3-Vita",
+    "rp": "https://github.com/Rinnegatamante/Gran-Turismo-3-Vita/releases/tag/v.1.1"
   },
   {
     "id": "inotia-3-children-of-carnia",
@@ -3179,6 +3242,64 @@
     ]
   },
   {
+    "id": "resident-evil-remake",
+    "tid": "REDEC0001",
+    "n": "Resident Evil Remake",
+    "d": "Resident Evil Remake Ps Vita Port",
+    "ld": "Resident Evil Remake Ps Vita Port",
+    "aids": [
+      "capitanbarbacoa"
+    ],
+    "cid": "ports",
+    "sids": [
+      "action",
+      "shooter",
+      "strategy",
+      "source-port",
+      "horror"
+    ],
+    "v": "0.9.0beta",
+    "vd": "2026-12-07",
+    "req": "- libshacccg.suprx \n- Your own copy of ISO Resident Evil for GameCube, European version (PAL, GBIP08): Resident Evil (Europe) (En,Fr,De,Es,It), both discs.\n- About 2.9 GB free on ux0:, plus up to 1.4 GB more for the HD mods.",
+    "sz": 14575206,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://archive.org/download/resident-evil-1-remake-gc-ps-vita/REDEC-0.9.0-beta.vpk",
+        "sz": 14575206,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/resident-evil-1-remake-gc-ps-vita/Game%20Files%20for%20PSVA.zip",
+        "sz": 2899102925,
+        "xp": "ux0:data/",
+        "ips": [
+          "redec"
+        ]
+      },
+      {
+        "t": "Mod",
+        "n": "Videos HD",
+        "u": "https://archive.org/download/resident-evil-1-remake-gc-ps-vita/REDEC-mod-videos-HD.zip",
+        "sz": 163682714,
+        "xp": "ux0:data/"
+      },
+      {
+        "t": "Community",
+        "n": "itch.io",
+        "u": "https://capitanbarbacoa.itch.io/re1r"
+      }
+    ],
+    "ic": "https://archive.org/download/resident-evil-1-remake-gc-ps-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/resident-evil-1-remake-gc-ps-vita/shot0.png"
+    ]
+  },
+  {
     "id": "retrovault-vita",
     "tid": "RETROVLT1",
     "n": "RetroVault Vita",
@@ -3267,6 +3388,55 @@
     "ic": "https://archive.org/download/sacred-odyssey-rise-of-ayden-ps-vita-port/icon0.png",
     "ss": [
       "https://archive.org/download/sacred-odyssey-rise-of-ayden-ps-vita-port/shot0.png"
+    ]
+  },
+  {
+    "id": "tloz-wind-waker",
+    "tid": "ZWWV00001",
+    "n": "TLOZ Wind Waker",
+    "d": "The Legend of Zelda Wind Waker Ps Vita Port",
+    "ld": "The Legend of Zelda Wind Waker Ps Vita Port",
+    "aids": [
+      "capitanbarbacoa"
+    ],
+    "cid": "ports",
+    "sids": [
+      "adventure",
+      "puzzle",
+      "source-port"
+    ],
+    "v": "1.0.0",
+    "vd": "2026-12-07",
+    "req": "- libshacccg.suprx \n- Your own copy of ISO The Legend of Zelda: The Wind Waker de GameCube PAL :  (En,Fr,De,Es,It) (GZLP01).",
+    "sz": 11219763,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://archive.org/download/tloz-wind-waker-gc-ps-vita/WW-1-0-0.vpk",
+        "sz": 11219763,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/tloz-wind-waker-gc-ps-vita/Game%20Files%20for%20PSVA.zip",
+        "sz": 1503238554,
+        "xp": "ux0:data/",
+        "ips": [
+          "windwaker"
+        ]
+      },
+      {
+        "t": "Community",
+        "n": "itch.io",
+        "u": "https://capitanbarbacoa.itch.io/ww"
+      }
+    ],
+    "ic": "https://archive.org/download/tloz-wind-waker-gc-ps-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/tloz-wind-waker-gc-ps-vita/shot0.png"
     ]
   },
   {
@@ -3710,35 +3880,50 @@
     ],
     "cid": "ports",
     "sids": [
+      "adventure",
+      "source-port",
       "other"
     ],
-    "req": "- Copy the content of ico-data/contents in ux0:data/ico/ so that you have:",
-    "st": "Archive",
-    "v": "v.1.1",
+    "v": "1.1",
     "vd": "2026-12-06",
+    "req": "- Copy the content of ico-data/contents in ux0:data/ico/ so that you have:",
     "sz": 5896447,
-    "ic": "https://archive.org/download/psvitaalive-ico-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-ico-vita/shot_01.png",
-      "https://archive.org/download/psvitaalive-ico-vita/shot_02.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1481295024",
-    "su": "https://github.com/Rinnegatamante/ICO-Vita",
-    "rp": "https://github.com/Rinnegatamante/ICO-Vita/releases/tag/v.1.1",
+    "st": "Archive",
     "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/Rinnegatamante/ICO-Vita"
-      },
       {
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-ico-vita/ico-vita%20v.1.1.vpk",
         "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/psvitaalive-ico-vita/Game%20Files%20for%20PSVA.zip",
+        "sz": 1031693926,
+        "xp": "ux0:data/",
+        "ips": [
+          "ico"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Rinnegatamante/ICO-Vita"
       }
-    ]
+    ],
+    "ic": "https://archive.org/download/psvitaalive-ico-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-ico-vita/shot_01.png",
+      "https://archive.org/download/psvitaalive-ico-vita/shot_02.png",
+      "https://archive.org/download/psvitaalive-ico-vita/shot1.png",
+      "https://archive.org/download/psvitaalive-ico-vita/shot2.png",
+      "https://archive.org/download/psvitaalive-ico-vita/shot3.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1481295024",
+    "su": "https://github.com/Rinnegatamante/ICO-Vita",
+    "rp": "https://github.com/Rinnegatamante/ICO-Vita/releases/tag/v.1.1"
   },
   {
     "id": "minigore2-vita",
@@ -10529,6 +10714,66 @@
       "https://archive.org/download/delta-squad-ps-vita/shot0.png",
       "https://archive.org/download/delta-squad-ps-vita/shot1.png",
       "https://archive.org/download/delta-squad-ps-vita/shot2.png"
+    ]
+  },
+  {
+    "id": "duskligth",
+    "tid": "DUSKGXM01",
+    "n": "DuskLigth TLOZ:TLP",
+    "d": "Port The Legend of Zelda: Twilight Princess Ps Vita",
+    "ld": "Port The Legend of Zelda: Twilight Princess Ps Vita\n\n- PsVitaAlive -",
+    "aids": [
+      "capitanbarbacoa"
+    ],
+    "cid": "ports",
+    "sids": [
+      "action",
+      "adventure",
+      "strategy"
+    ],
+    "v": "1.1.5",
+    "vd": "2026-11-19",
+    "req": "- ISO The Legend of Zelda: Twilight Princess Region USA.",
+    "sz": 22020096,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://archive.org/download/duskligth-ps-vita/Dusklight-1-1-5.vpk",
+        "sz": 22020096,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files USA",
+        "u": "https://archive.org/download/duskligth-ps-vita/Game%20Files.zip",
+        "sz": 1395864371,
+        "xp": "ux0:data/",
+        "ips": [
+          "dusklight"
+        ]
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files Spanish",
+        "u": "https://archive.org/download/duskligth-ps-vita/Game%20Files%20ES.zip",
+        "sz": 1050148864,
+        "xp": "ux0:data/",
+        "ips": [
+          "dusklight"
+        ]
+      },
+      {
+        "t": "Official Website",
+        "n": "itch.io",
+        "u": "https://capitanbarbacoa.itch.io/duskgxm"
+      }
+    ],
+    "ic": "https://archive.org/download/duskligth-ps-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/duskligth-ps-vita/bg.png",
+      "https://archive.org/download/duskligth-ps-vita/0.jpg"
     ]
   },
   {
@@ -18500,66 +18745,6 @@
     "ic": "https://archive.org/download/wonder-boy-the-dragons-trap-on-ps-vita/icon0.png",
     "ss": [
       "https://archive.org/download/wonder-boy-the-dragons-trap-on-ps-vita/pic0.png"
-    ]
-  },
-  {
-    "id": "duskligth",
-    "tid": "DUSKGXM01",
-    "n": "DuskLigth TLOZ:TLP",
-    "d": "Port The Legend of Zelda: Twilight Princess Ps Vita",
-    "ld": "Port The Legend of Zelda: Twilight Princess Ps Vita\n\n- PsVitaAlive -",
-    "aids": [
-      "capitanbarbacoa"
-    ],
-    "cid": "ports",
-    "sids": [
-      "action",
-      "adventure",
-      "strategy"
-    ],
-    "v": "1.0.1",
-    "vd": "2026-10-22",
-    "req": "- ISO The Legend of Zelda: Twilight Princess Region USA.",
-    "sz": 21600666,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/duskligth-ps-vita/DuskGXM-1-0-1.vpk",
-        "sz": 21600666,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files USA",
-        "u": "https://archive.org/download/duskligth-ps-vita/Game%20Files.zip",
-        "sz": 1395864371,
-        "xp": "ux0:data/",
-        "ips": [
-          "dusklight"
-        ]
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files Spanish",
-        "u": "https://archive.org/download/duskligth-ps-vita/Game%20Files%20ES.zip",
-        "sz": 1050148864,
-        "xp": "ux0:data/",
-        "ips": [
-          "dusklight"
-        ]
-      },
-      {
-        "t": "Official Website",
-        "n": "itch.io",
-        "u": "https://capitanbarbacoa.itch.io/duskgxm?download"
-      }
-    ],
-    "ic": "https://archive.org/download/duskligth-ps-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/duskligth-ps-vita/bg.png",
-      "https://archive.org/download/duskligth-ps-vita/0.jpg"
     ]
   },
   {
