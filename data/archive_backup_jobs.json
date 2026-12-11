@@ -48,6 +48,18 @@
       "title_id": "NFSCVITA0",
       "sha256": "c82ee0e7ef9590a7234ceff25a6a2c071f18598856b089ff93650eb37ba67458",
       "md5": "d9766eceb0a7455d7bf030cb30a27f22"
+    },
+    "mushihimesama-futari-vita": {
+      "version": "1.02",
+      "source_url": "https://github.com/nahucirujano/futari-vita/releases/download/v1.02/MushihimesamaFutari_1.02.vpk",
+      "archive_identifier": "psvitaalive-mushihimesama-futari-vita",
+      "filename": "mushihimesama-futari-vita v1.02.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-11T23:44:08+00:00",
+      "size_bytes": 36857071,
+      "title_id": "BUGP00002",
+      "sha256": "9af1d95af4530f3b500786054be4dafeae147ba8b83c3b6cb38906fa222b0886",
+      "md5": "614c6c0fb763cab5e6fba4f718e2bf52"
     }
   },
   "superseded": {
