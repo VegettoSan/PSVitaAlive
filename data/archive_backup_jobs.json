@@ -36,6 +36,18 @@
       "title_id": "VITAFORGE",
       "sha256": "86a29731f11c86f271088b9d9c0d1986a6bb99f4a6029be369e1ca4fe4f3156c",
       "md5": "9781b216f4b4f4962ceb6ab78b1ff9de"
+    },
+    "t64v": {
+      "version": "1.1",
+      "source_url": "https://github.com/T64NCollection/T64V-Release/releases/download/v1.1/T64V_v1.1.vpk",
+      "archive_identifier": "psvitaalive-t64v",
+      "filename": "t64v v1.1.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-11T00:45:41+00:00",
+      "size_bytes": 474737,
+      "title_id": "T64V00009",
+      "sha256": "86fe40874222ab9368af84a1daa1ec7c4057b26ee1adfaf743201b95a538d915",
+      "md5": "b669e5cd7bc8db3467232523bfa9742f"
     }
   },
   "superseded": {
