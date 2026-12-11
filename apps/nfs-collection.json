@@ -3,7 +3,7 @@
   "tid": "NFSCOLHUB",
   "n": "NFS Collection",
   "d": "An unofficial PS Vita launcher and encyclopedia for Underground, Underground 2, Most Wanted (2005), and Carbon.",
-  "ld": "Browse vehicle profiles, release histories, race strategies and illustrated pursuit guides. Play music from your local collection. Install compatible Vita ports and supply any required game files separately.",
+  "ld": "NFS Collection is an unofficial PS Vita launcher and encyclopedia for Underground, Underground 2, Most Wanted (2005), and Carbon. Each game has four wallpapers, and the launcher remembers your selection for each game.\n\nSearch car profiles, compare stock in-game ratings, and browse Upgrade Unlocks by career progress or part. The encyclopedia also covers console releases, reported sales figures, racing strategies, and police pursuits. Use the touchscreen or controller, including left-stick fast scrolling and D-pad hold repeat. Play tracks from your local music library with per-game playlists.\n\nThe hub includes its reference material. Install compatible Vita ports separately to launch the games.",
   "aids": [
     "incidentelectron"
   ],
@@ -11,17 +11,17 @@
   "sids": [
     "launcher"
   ],
-  "v": "1.0.0",
-  "vd": "2026-12-05",
-  "sz": 12575114,
-  "rp": "https://github.com/tmorache/nfs-collection/releases/tag/v1.0.0",
+  "v": "1.1.0",
+  "vd": "2026-12-10",
+  "sz": 26433551,
+  "rp": "https://github.com/tmorache/nfs-collection/releases/tag/v1.1.0",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/tmorache/nfs-collection/releases/download/v1.0.0/NFS-Collection-1.0.vpk",
+      "u": "https://github.com/tmorache/nfs-collection/releases/download/v1.1.0/NFS-Collection-1.1.0.vpk",
       "rec": true,
-      "sz": 12575114
+      "sz": 26433551
     },
     {
       "t": "Official Website",
@@ -29,10 +29,15 @@
       "u": "https://github.com/tmorache/nfs-collection"
     }
   ],
-  "req": "Not specified",
+  "req": "You can browse the hub and encyclopedia without any game ports. To play a game, install its compatible Vita port separately and follow that port’s instructions for any required original files.\n\nRequires a homebrew-enabled PS Vita that can install VPKs. The project targets firmware 3.65. Local music is optional.",
   "st": "Legacy",
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/utilities.png",
+  "ic": "https://raw.githubusercontent.com/tmorache/PSVitaAlive/ae0c91bef231cd899a00ec5e0469493adfee2fe5/web/assets/nfs-collection-icon.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/utilities.png"
+    "https://raw.githubusercontent.com/tmorache/PSVitaAlive/b5c8b4f463423a902611b3b145760cbf53a861bc/web/assets/nfs-collection-06-eclipse-drift.jpg",
+    "https://raw.githubusercontent.com/tmorache/PSVitaAlive/b5c8b4f463423a902611b3b145760cbf53a861bc/web/assets/nfs-collection-07-upgrade-unlocks.jpg",
+    "https://raw.githubusercontent.com/tmorache/PSVitaAlive/ae0c91bef231cd899a00ec5e0469493adfee2fe5/web/assets/nfs-collection-02-underground-2-menu.jpg",
+    "https://raw.githubusercontent.com/tmorache/PSVitaAlive/ae0c91bef231cd899a00ec5e0469493adfee2fe5/web/assets/nfs-collection-03-most-wanted-menu.jpg",
+    "https://raw.githubusercontent.com/tmorache/PSVitaAlive/ae0c91bef231cd899a00ec5e0469493adfee2fe5/web/assets/nfs-collection-04-carbon-menu.jpg",
+    "https://raw.githubusercontent.com/tmorache/PSVitaAlive/ae0c91bef231cd899a00ec5e0469493adfee2fe5/web/assets/nfs-collection-05-encyclopedia-sales.jpg"
   ]
 }
