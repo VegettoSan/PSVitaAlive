@@ -1,5 +1,6 @@
 #include "ui/ui_font.hpp"
 #include "ui/ui_font_bundle.hpp"
+#include "ui/pgf_smoothing.h"
 
 #include <psp2/io/dirent.h>
 #include <psp2/io/fcntl.h>
@@ -91,6 +92,7 @@ UiFont tryLoadPath(const char* path, bool preferFt) {
 
     vita2d_pgf* pgf = vita2d_load_custom_pgf(path);
     if (pgf) {
+        psva_smooth_pgf_text(pgf);
         out.kind = UiFont::Kind::Pgf;
         out.pgf = pgf;
         sceClibPrintf("[UiFont] PGF loaded %s\n", path);
@@ -165,6 +167,7 @@ UiFont loadDefaultUiFont() {
     UiFont out;
     vita2d_pgf* def = vita2d_load_default_pgf();
     if (def) {
+        psva_smooth_pgf_text(def);
         out.kind = UiFont::Kind::Pgf;
         out.pgf = def;
     } else {
