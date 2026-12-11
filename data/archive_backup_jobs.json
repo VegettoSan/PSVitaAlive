@@ -48,6 +48,18 @@
       "title_id": "NFSCVITA0",
       "sha256": "c82ee0e7ef9590a7234ceff25a6a2c071f18598856b089ff93650eb37ba67458",
       "md5": "d9766eceb0a7455d7bf030cb30a27f22"
+    },
+    "resident-evil-code-veronica-x": {
+      "version": "1.5.1",
+      "source_url": "https://github.com/Rinnegatamante/recvx_vita/releases/download/v.1.5.1/RECVX.vpk",
+      "archive_identifier": "resident-evil-code-veronica-x-vita",
+      "filename": "resident-evil-code-veronica-x v1.5.1.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-11T23:42:44+00:00",
+      "size_bytes": 28870600,
+      "title_id": "RECVX0001",
+      "sha256": "8f9bc2f77367d687a688ba5973bfbc141dbedf228d7738c3e444e5139db7f34e",
+      "md5": "5febc0a60be634d17de24307e6222326"
     }
   },
   "superseded": {
