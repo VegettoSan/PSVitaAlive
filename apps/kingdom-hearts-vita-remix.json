@@ -1,0 +1,50 @@
+{
+  "id": "kingdom-hearts-vita-remix",
+  "tid": "KHDC00001",
+  "n": "Kingdom Hearts - VITA REMIX",
+  "d": "A native PS Vita port of Kingdom Hearts Final Mix (PS2)",
+  "ld": "A native PS Vita port of Kingdom Hearts Final Mix (PS2), built from the kh1-decomp matching decompilation.",
+  "aids": [
+    "ggdrn",
+    "shayvd"
+  ],
+  "cid": "ports",
+  "sids": [
+    "adventure",
+    "strategy",
+    "source-port"
+  ],
+  "v": "0.3.0",
+  "vd": "2026-12-08",
+  "req": "- libshacccg.suprx\n- Add your disc image. Copy your own ISO to ux0:data/kh1/kh1.iso. The EN VPK reads the English-patched ISO (or the Japanese one)\n-",
+  "sz": 4508877,
+  "st": "Verified",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/kingdom-hearts-final-mix-ps2-ps-vita/KH_VITA_REMIX_EN_v0.3.0.vpk",
+      "sz": 4508877,
+      "rec": true
+    },
+    {
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/kingdom-hearts-final-mix-ps2-ps-vita/Game%20Files%20for%20PSVA.zip",
+      "sz": 3543348019,
+      "xp": "ux0:data/",
+      "ips": [
+        "kh1"
+      ]
+    },
+    {
+      "t": "Repository",
+      "n": "Github",
+      "u": "https://github.com/ShayVD/kh1-vita"
+    }
+  ],
+  "ic": "https://archive.org/download/kingdom-hearts-final-mix-ps2-ps-vita/icon0.png",
+  "ss": [
+    "https://archive.org/download/kingdom-hearts-final-mix-ps2-ps-vita/shot0.png"
+  ]
+}

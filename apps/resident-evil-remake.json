@@ -1,0 +1,58 @@
+{
+  "id": "resident-evil-remake",
+  "tid": "REDEC0001",
+  "n": "Resident Evil Remake",
+  "d": "Resident Evil Remake Ps Vita Port",
+  "ld": "Resident Evil Remake Ps Vita Port",
+  "aids": [
+    "capitanbarbacoa"
+  ],
+  "cid": "ports",
+  "sids": [
+    "action",
+    "shooter",
+    "strategy",
+    "source-port",
+    "horror"
+  ],
+  "v": "0.9.0beta",
+  "vd": "2026-12-07",
+  "req": "- libshacccg.suprx \n- Your own copy of ISO Resident Evil for GameCube, European version (PAL, GBIP08): Resident Evil (Europe) (En,Fr,De,Es,It), both discs.\n- About 2.9 GB free on ux0:, plus up to 1.4 GB more for the HD mods.",
+  "sz": 14575206,
+  "st": "Verified",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/resident-evil-1-remake-gc-ps-vita/REDEC-0.9.0-beta.vpk",
+      "sz": 14575206,
+      "rec": true
+    },
+    {
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/resident-evil-1-remake-gc-ps-vita/Game%20Files%20for%20PSVA.zip",
+      "sz": 2899102925,
+      "xp": "ux0:data/",
+      "ips": [
+        "redec"
+      ]
+    },
+    {
+      "t": "Mod",
+      "n": "Videos HD",
+      "u": "https://archive.org/download/resident-evil-1-remake-gc-ps-vita/REDEC-mod-videos-HD.zip",
+      "sz": 163682714,
+      "xp": "ux0:data/"
+    },
+    {
+      "t": "Community",
+      "n": "itch.io",
+      "u": "https://capitanbarbacoa.itch.io/re1r"
+    }
+  ],
+  "ic": "https://archive.org/download/resident-evil-1-remake-gc-ps-vita/icon0.png",
+  "ss": [
+    "https://archive.org/download/resident-evil-1-remake-gc-ps-vita/shot0.png"
+  ]
+}

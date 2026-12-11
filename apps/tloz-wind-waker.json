@@ -1,0 +1,49 @@
+{
+  "id": "tloz-wind-waker",
+  "tid": "ZWWV00001",
+  "n": "TLOZ Wind Waker",
+  "d": "The Legend of Zelda Wind Waker Ps Vita Port",
+  "ld": "The Legend of Zelda Wind Waker Ps Vita Port",
+  "aids": [
+    "capitanbarbacoa"
+  ],
+  "cid": "ports",
+  "sids": [
+    "adventure",
+    "puzzle",
+    "source-port"
+  ],
+  "v": "1.0.0",
+  "vd": "2026-12-07",
+  "req": "- libshacccg.suprx \n- Your own copy of ISO The Legend of Zelda: The Wind Waker de GameCube PAL :  (En,Fr,De,Es,It) (GZLP01).",
+  "sz": 11219763,
+  "st": "Verified",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/tloz-wind-waker-gc-ps-vita/WW-1-0-0.vpk",
+      "sz": 11219763,
+      "rec": true
+    },
+    {
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/tloz-wind-waker-gc-ps-vita/Game%20Files%20for%20PSVA.zip",
+      "sz": 1503238554,
+      "xp": "ux0:data/",
+      "ips": [
+        "windwaker"
+      ]
+    },
+    {
+      "t": "Community",
+      "n": "itch.io",
+      "u": "https://capitanbarbacoa.itch.io/ww"
+    }
+  ],
+  "ic": "https://archive.org/download/tloz-wind-waker-gc-ps-vita/icon0.png",
+  "ss": [
+    "https://archive.org/download/tloz-wind-waker-gc-ps-vita/shot0.png"
+  ]
+}
