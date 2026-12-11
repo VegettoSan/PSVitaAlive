@@ -3,7 +3,7 @@
   "tid": "NFSCOLHUB",
   "n": "NFS Collection",
   "d": "An unofficial PS Vita launcher and encyclopedia for Underground, Underground 2, Most Wanted (2005), and Carbon.",
-  "ld": "NFS Collection is an unofficial PS Vita launcher and encyclopedia with distinct menus for Underground, Underground 2, Most Wanted (2005), and Carbon.\n\nSearch vehicle profiles and browse reference photography. Explore console release histories, regional editions, reported sales figures, race strategies, and illustrated police pursuit guides for Most Wanted and Carbon. Browse with touch or the controller and play tracks from your own music library with per-game playlists.\n\nThe hub includes its reference material. Install compatible Vita ports separately to launch the games.",
+  "ld": "NFS Collection is an unofficial PS Vita launcher and encyclopedia for Underground, Underground 2, Most Wanted (2005), and Carbon. Each game has four wallpapers, and the launcher remembers your selection for each game.\n\nSearch car profiles, compare stock in-game ratings, and browse Upgrade Unlocks by career progress or part. The encyclopedia also covers console releases, reported sales figures, racing strategies, and police pursuits. Use the touchscreen or controller, including left-stick fast scrolling and D-pad hold repeat. Play tracks from your local music library with per-game playlists.\n\nThe hub includes its reference material. Install compatible Vita ports separately to launch the games.",
   "aids": [
     "incidentelectron"
   ],
@@ -11,17 +11,17 @@
   "sids": [
     "launcher"
   ],
-  "v": "1.0.0",
-  "vd": "2026-12-05",
-  "sz": 12575114,
-  "rp": "https://github.com/tmorache/nfs-collection/releases/tag/v1.0.0",
+  "v": "1.1.0",
+  "vd": "2026-12-10",
+  "sz": 26433551,
+  "rp": "https://github.com/tmorache/nfs-collection/releases/tag/v1.1.0",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/tmorache/nfs-collection/releases/download/v1.0.0/NFS-Collection-1.0.vpk",
+      "u": "https://github.com/tmorache/nfs-collection/releases/download/v1.1.0/NFS-Collection-1.1.0.vpk",
       "rec": true,
-      "sz": 12575114
+      "sz": 26433551
     },
     {
       "t": "Official Website",
