@@ -13,17 +13,17 @@
     "racing",
     "open-world"
   ],
-  "v": "0.4",
-  "vd": "2026-12-06",
+  "v": "0.4.2",
+  "vd": "2026-12-11",
   "req": "Homebrew-enabled PS Vita with VitaShell installed.\n\nCompatible original NFS Underground 2 PC game files must be placed in ux0:data/NFSU2/.\n\nInternet connection required for online multiplayer and automatic updates. Offline gameplay is supported.\n\nNo overclocking or fourth CPU core activation required.",
-  "sz": 14445382,
+  "sz": 14492125,
   "st": "Verified",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://pacmanics.com/ps-vita/nfs-underground-2/vitaalive/nfsu2-vita-v0.4-20261206.vpk",
-      "sz": 14445382,
+      "u": "https://pacmanics.com/ps-vita/nfs-underground-2/nfsu2-vita-v0.4.2-20261211.vpk",
+      "sz": 14492125,
       "rec": true
     },
     {
@@ -57,5 +57,5 @@
   "sn": "PacmanicS",
   "su": "https://pacmanics.com",
   "rp": "https://pacmanics.com/ps-vita/nfs-underground-2/",
-  "cl": "- Added shared Online Free Roam in Bayview and one-on-one Outrun challenges.\n- Added Free Cam with HUD-free photos.\n- Eligible race lobbies can now be minimized while recent chat remains visible on the HUD.\n- New saves use ux0:data/NFSU2/SAVEGAMES; saves from other ports remain in their original folders."
+  "cl": "- Reduced Free Roam hitches when other players join. Vehicle materials are built across several frames, and the car appears once its materials are ready.\n- Fixed controller focus when closing or confirming a race room opened from Free Roam. Refresh, Filter and Create Game keep their own actions in the race browser.\n- Fixed directional navigation and Back in the race setup opened from the Free Roam lobby.\n- Start Race is available to the host once at least two players are in the room and everyone is ready. Until then, the room opens with the first player selected.\n- Restored the Select button hint when returning to the race room from a player’s stats.\n- Stopped analog driving input while the Free Roam race browser or room is open.\n- Moved Free Roam chat to the upper left beside the HUD and added line wrapping for long messages.\n- Added an orange chat icon with a hold prompt. Tap the chat binding to reopen recent messages or hold it to type.\n- Free Roam and minimized race-room chat show the original message time in the time zone configured on your Vita.\n- Moved Free Roam join and leave notices to the bottom center and aligned the minimized race-room status beneath the bank display.\n- Restored the original Outrun challenge icon and moved the invitation prompt and countdown to the bottom of the screen. The recipient has ten seconds to accept when both players use the updated protocol.\n- Muted audio from skipped intro videos and the brief menu transition when returning from a race to Free Roam.\n- Corrected unnecessary numbered suffixes on uncontested online names and preserved their ranking records.\n- Disabled the post-race Restart shortcut that could interrupt the connection."
 }
