@@ -32,7 +32,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/chazzarchibald-ops/engram-vita/releases/download/2.1/engram_installer.vpk",
+        "u": "https://archive.org/download/psvitaalive-engram-installer/engram-installer%20v2.1.vpk",
         "sz": 1516633,
         "rec": true
       }
@@ -63,7 +63,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/irxd/guitar-hero-vita/releases/download/v0.3.3/ghvita-v0.3.3.vpk",
+        "u": "https://archive.org/download/guitar-hero-ps2-ps-vita/gh-vita%20v0.3.3.vpk",
         "sz": 4554854,
         "rec": true
       },
@@ -124,7 +124,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/ggdrn/KH_COM_VITA/releases/download/v0.9.0/khcom_v0.9.0.vpk",
+        "u": "https://archive.org/download/psvitaalive-kh-com-vita/kh-com-vita%20v0.9.0.vpk",
         "rec": true
       }
     ]
@@ -164,7 +164,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/dekiller82/VitaXMB/releases/download/v1.11.0/VitaXMB-v1.11.0.vpk",
+        "u": "https://archive.org/download/psvitaalive-vitaxmb/vitaxmb%20v1.11.0.vpk",
         "rec": true
       }
     ]
