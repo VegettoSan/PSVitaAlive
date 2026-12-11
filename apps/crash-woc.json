@@ -1,37 +1,37 @@
 {
   "id": "crash-woc",
   "tid": "CRWC00001",
-  "n": "Crash WOC",
-  "d": "Unofficial native PS Vita port of Crash Bandicoot: The Wrath of Cortex",
-  "ld": "Unofficial native PS Vita port of Crash Bandicoot: The Wrath of Cortex (GameCube), built on the community decompilation.",
+  "n": "Crash Bandicoot: The Wrath of Cortex",
+  "d": "Unofficial PS Vita port of Crash Bandicoot: The Wrath of Cortex with faster loading, higher frame rates and no PC setup.",
+  "ld": "Unofficial native PS Vita port of Crash Bandicoot: The Wrath of Cortex, built on the community decompilation of the GameCube version. This fork of sebaz07's original port focuses on speed and easy installation.\n\n- Smoother: the opening areas of the hub, castle, jungle, earth and snow levels run at about 60 FPS on a PS Vita without overclock. Some later scenes run slower.\n- Shorter loading: a level loads in about 3 seconds instead of 10 or more.\n- Easy install: the PSVitaAlive client can download and extract the game data for you, or copy your own USA disc image (.iso, .gcm or .ciso) to ux0:data/crashwoc/ and the game installs the files itself.\n- Made for the Vita: screen mode, 30/60 FPS option, FPS counter, language selector for text and voices, PS Vita button prompts, and vibration on PS TV.\n- LiveArea bubble with its own icon, background and startup image.\n\nThis is a beta (v0.3.1-beta). The VPK does not include game files: install the Game Files package from this page, or use your own USA GameCube disc (GCBE7D). You also need HENkaku/Ensō, VitaShell and libshacccg.suprx (run ShaRKBR33D once). Installing this VPK over the original port keeps your game files and saves.\n\nBased on sebaz07's PS Vita port and the Crash Bandicoot: The Wrath of Cortex decompilation.",
   "aids": [
+    "greencalxtal",
     "sebaz07"
   ],
   "cid": "ports",
   "sids": [
-    "adventure",
     "platformer",
-    "strategy",
+    "adventure",
     "source-port"
   ],
-  "v": "0.1.0",
-  "vd": "2026-11-06",
-  "req": "- A PS Vita or PS TV with HENkaku / Enso and VitaShell.\n- libshacccg.suprx on the console (vitaGL compiles shaders at runtime).\n- Your own dump of the USA GameCube disc (game ID GCBE7D): .iso, .gcm, .nkit.iso or .ciso.\n- About 1 GB free on ux0:.",
-  "sz": 4404019,
+  "v": "0.3.1-beta",
+  "vd": "2026-12-07",
+  "req": "- A PS Vita or PS TV with HENkaku / Ensō and VitaShell.\n- Enable Unsafe Homebrew in HENkaku Settings.\n- libshacccg.suprx on the console (run ShaRKBR33D once).\n- Install the Game Files package from this page, or place your own USA GameCube disc image (GCBE7D) in .iso, .gcm or .ciso format directly in ux0:data/crashwoc/.\n- About 2.5 GB free on ux0: (1 GB after installation, once the disc image is deleted).",
+  "sz": 2731796,
   "st": "Verified",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/crash-bandicoot-the-wrath-of-cortex-ps-vita-port/crashwoc%20v0.1.0.vpk",
-      "sz": 4404019,
+      "u": "https://github.com/greencalxtal/crashwoc-vita/releases/download/v0.3.1-beta/crashwoc.vpk",
+      "sz": 2731796,
       "rec": true
     },
     {
       "t": "Game Files",
       "n": "Game Files USA",
       "u": "https://archive.org/download/crash-bandicoot-the-wrath-of-cortex-ps-vita-port/Game%20Files%20for%20PSVA.zip",
-      "sz": 936902656,
+      "sz": 936921166,
       "xp": "ux0:data/",
       "ips": [
         "crashwoc"
@@ -39,15 +39,27 @@
     },
     {
       "t": "Repository",
-      "n": "Github",
-      "u": "https://github.com/sebaz07/crashwoc-vita"
+      "n": "GitHub",
+      "u": "https://github.com/greencalxtal/crashwoc-vita"
+    },
+    {
+      "t": "Documentation",
+      "n": "Release notes",
+      "u": "https://github.com/greencalxtal/crashwoc-vita/blob/v0.3.1-beta/docs/RELEASE_NOTES.md"
+    },
+    {
+      "t": "Issues",
+      "n": "Issues",
+      "u": "https://github.com/greencalxtal/crashwoc-vita/issues"
     }
   ],
-  "ic": "https://archive.org/download/crash-bandicoot-the-wrath-of-cortex-ps-vita-port/icon0.png",
+  "apr": true,
+  "ic": "https://raw.githubusercontent.com/greencalxtal/crashwoc-vita/v0.3.1-beta/livearea/icon0.png",
   "ss": [
-    "https://archive.org/download/crash-bandicoot-the-wrath-of-cortex-ps-vita-port/shot0.png",
-    "https://archive.org/download/crash-bandicoot-the-wrath-of-cortex-ps-vita-port/shot1.png",
-    "https://archive.org/download/crash-bandicoot-the-wrath-of-cortex-ps-vita-port/shot2.png",
-    "https://archive.org/download/crash-bandicoot-the-wrath-of-cortex-ps-vita-port/shot3.png"
-  ]
+    "https://raw.githubusercontent.com/greencalxtal/crashwoc-vita/v0.3.1-beta/docs/images/hub.jpg",
+    "https://raw.githubusercontent.com/greencalxtal/crashwoc-vita/v0.3.1-beta/docs/images/snow.jpg",
+    "https://raw.githubusercontent.com/greencalxtal/crashwoc-vita/v0.3.1-beta/docs/images/menu.jpg",
+    "https://raw.githubusercontent.com/greencalxtal/crashwoc-vita/v0.3.1-beta/docs/images/options.jpg"
+  ],
+  "rp": "https://github.com/greencalxtal/crashwoc-vita/releases"
 }
