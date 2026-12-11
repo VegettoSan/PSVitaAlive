@@ -1,5 +1,175 @@
 [
   {
+    "id": "engram-installer",
+    "tid": "ENGR00001",
+    "n": "Engram Installer",
+    "d": "Customize the Vita home screen, lock screen, animations, and fonts.",
+    "ld": "Engram adds home-screen effects and custom fonts throughout the system, including the on-screen keyboard. It also brings a lock-screen music player with visualizer, album artwork in the quick menu, loading animations, and a Google Fonts browser in the installer.",
+    "aids": [
+      "chazzarchibald-ops"
+    ],
+    "cid": "customization",
+    "sids": [
+      "interface",
+      "livearea",
+      "fonts"
+    ],
+    "req": "- Supported by the developer on retail firmware 3.60 and 3.65 with HENkaku Ensō.\n- Install the VPK, open Engram Installer, select Install or update Engram, and restart. Both Engram plugins are included; the installer backs up the previous taiHEN configuration.",
+    "st": "Verified",
+    "v": "2.1",
+    "vd": "2026-12-11",
+    "sz": 1516633,
+    "ic": "https://archive.org/download/psvitaalive-engram-installer/icon0.png",
+    "su": "https://github.com/chazzarchibald-ops/engram-vita",
+    "rp": "https://github.com/chazzarchibald-ops/engram-vita/releases/tag/2.0",
+    "ss": [
+      "https://archive.org/download/psvitaalive-engram-installer/shot_01.png",
+      "https://archive.org/download/psvitaalive-engram-installer/shot_02.png",
+      "https://archive.org/download/psvitaalive-engram-installer/shot_03.png",
+      "https://archive.org/download/psvitaalive-engram-installer/shot_04.png"
+    ],
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/chazzarchibald-ops/engram-vita/releases/download/2.1/engram_installer.vpk",
+        "sz": 1516633,
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "gh-vita",
+    "tid": "GHVT00001",
+    "n": "GH Vita",
+    "d": "Guitar Hero Port for PS Vita",
+    "ld": "A homebrew PS Vita port of Guitar Dream Engine's reimplementation of Guitar Hero (PlayStation 2, 2005), the engine's gd-game-01.",
+    "aids": [
+      "irxd"
+    ],
+    "cid": "ports",
+    "sids": [
+      "arcade",
+      "simulation",
+      "strategy",
+      "game-engine"
+    ],
+    "v": "0.3.3",
+    "vd": "2026-12-11",
+    "req": "- libshacccg.suprx\n- Your own Guitar Hero PS2 disc, ripped to an .iso",
+    "sz": 4554854,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/irxd/guitar-hero-vita/releases/download/v0.3.3/ghvita-v0.3.3.vpk",
+        "sz": 4554854,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/guitar-hero-ps2-ps-vita/Game%20Files%20for%20PSVA.zip",
+        "sz": 2254857830,
+        "xp": "ux0:data/",
+        "ips": [
+          "ghvita"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/irxd/guitar-hero-vita"
+      }
+    ],
+    "apr": true,
+    "ic": "https://archive.org/download/guitar-hero-ps2-ps-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/guitar-hero-ps2-ps-vita/shot0.png"
+    ]
+  },
+  {
+    "id": "kh-com-vita",
+    "tid": "KHCOM0001",
+    "n": "Kingdom Hearts: Chain of Memories",
+    "d": "Kingdom Hearts: Chain of Memories decomp port to vita",
+    "ld": "A native **PS Vita port of *Kingdom Hearts: Chain of Memories* (Game Boy Advance)**, built on top of the community decompilation of the game (Pheenoh/khcom).",
+    "aids": [
+      "ggdrn"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- Copy your own ROM dump to ux0:data/khcom/ (rom.gba or any .gba name):\n- it must end up at ur0:data/libshacccg.suprx. It is Sony software and is not distributed here.\n- functions the port needs, and the handler stays off with them. If ux0:tai/config.txt exists, taiHEN\n- Copy your own ROM dump of Kingdom Hearts: Chain of Memories to ux0:data/khcom/rom.gba\n- Your own ROM dump: Kingdom Hearts: Chain of Memories (USA), B8CE, SHA-1",
+    "st": "Archive",
+    "v": "0.9.0",
+    "vd": "2026-12-11",
+    "sz": 5046264,
+    "ic": "https://archive.org/download/psvitaalive-kh-com-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-kh-com-vita/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1394062054",
+    "su": "https://github.com/ggdrn/KH_COM_VITA",
+    "rp": "https://github.com/ggdrn/KH_COM_VITA/releases/tag/v0.08.08",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/ggdrn/KH_COM_VITA"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/ggdrn/KH_COM_VITA/releases/download/v0.9.0/khcom_v0.9.0.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "vitaxmb",
+    "tid": "VXMB00001",
+    "n": "VitaXMB",
+    "d": "A PSP-style XMB launcher for the PlayStation Vita: games, music, settings and system apps in the original layout, motion and sound.",
+    "ld": "The cross media bar, rebuilt for the Vita: your games and homebrew, music, settings and system apps in the layout, motion and sound of the original.",
+    "aids": [
+      "dekiller82"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "launcher"
+    ],
+    "req": "- VitaXMB is an unsafe homebrew (it reads other apps' folders and launches other titles), so it needs a hacked Vita with HENkaku / Enso and Enable Unsafe Homebrew switched on.\n- 1. Install the plugins. The easiest way is AutoPlugin 2 (https://github.com/ONElua/AutoPlugin2), a plugin manager: install AutoBoot and NoLockScreen through it and it registers them for you, so you do not have to edit tai/config.txt. Both are also on VitaDB (https://www.rinnegatamante.eu/vitadb/#/).\n- VitaXMB must be installed (its bubble is on the LiveArea) and Enable Unsafe Homebrew must be on in the HENkaku settings.\n- A plugin that starts an app at boot can fire before the system is ready; some builds have a delay setting.\n- Starting a game without a bubble: Adrenaline 8 has no way to start an ISO by itself, so VitaXMB uses Adrenaline's Autorun: it puts a small PSP program (ux0:pspemu/PSP/GAME/BOOT/EBOOT.PBP) in place, sets Adrenaline's start-program option, and starts Adrenaline. The PSP program mounts the game and starts it. VitaXMB puts Adrenaline's option back the next time it starts. If you have the AdrBubbleBooter modules installed, VitaXMB uses a bubble for the games that have one.\n- Rows show the landscape gate image of the app's LiveArea and, on rest, its background. They are found in this order: the app's own sce_sys/livearea (homebrew), LiveArea's copy in ur0:appmeta/<id>/livearea, and the plain pic0.png copy in ur0:appmeta/<id>.\n- Retro games. VitaXMB can list the ROMs you already have and start them through RetroArch or Emu4Vita+, without the other launcher's own browser:\n- Way 1, RetroArch playlists: open RetroArch and scan your ROMs once (Import Content > Scan Directory). RetroArch then writes ux0:data/retroarch/playlists/<system>.lpl, and VitaXMB reads those. The ROMs can be anywhere on the card. A fresh RetroArch has empty playlists, so nothing shows until you have scanned.\n- Way 2, RetroFlow-style folders: put the ROMs in ux0:data/RetroFlow/ROMS/<system folder>/ (the exact folder names are in the table below). No scan and no RetroFlow Launcher needed, only the folders.\n- One folder per system inside ux0:data/RetroFlow/ROMS/, named exactly like the table below (the names are the libretro system names, with their  -  separators). Put the ROM files in it. One level of subfolders is read too (for example a folder per game or per letter); deeper ones are not.\n- Installing needs VitaShell's modules in ux0:VitaShell (the same ones VitaShell uses to install packages). If the system installer refuses the package, the downloaded .vpk is kept in ux0:data/VitaXMB/ so you can install it with VitaShell.\n- This is a beta. Please test it and tell me what you see. VitaXMB can load the PSP's custom themes (.ctf and .ptf, the 6.60 / 6.61 CXMB kind). Put theme files in ux0:data/VitaXMB/themes (or ux0:pspemu/PSP/THEME) and choose one under Settings > Theme Settings > Custom Theme (beta). Choosing Off returns to the stock look.",
+    "st": "Archive",
+    "v": "1.11.0",
+    "vd": "2026-12-11",
+    "sz": 12355347,
+    "ic": "https://archive.org/download/psvitaalive-vitaxmb/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-vitaxmb/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1404951197",
+    "su": "https://github.com/dekiller82/VitaXMB",
+    "rp": "https://github.com/dekiller82/VitaXMB/releases/tag/v1.10.2",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/dekiller82/VitaXMB"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/dekiller82/VitaXMB/releases/download/v1.11.0/VitaXMB-v1.11.0.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "black-vita",
     "tid": "BLCK00001",
     "n": "BLACK",
@@ -50,57 +220,6 @@
     "si": "gh:1482455286",
     "su": "https://github.com/HenryKun55/black-vita",
     "rp": "https://github.com/HenryKun55/black-vita/releases/tag/v0.3.1"
-  },
-  {
-    "id": "gh-vita",
-    "tid": "GHVT00001",
-    "n": "GH Vita",
-    "d": "Guitar Hero Port for PS Vita",
-    "ld": "A homebrew PS Vita port of Guitar Dream Engine's reimplementation of Guitar Hero (PlayStation 2, 2005), the engine's gd-game-01.",
-    "aids": [
-      "irxd"
-    ],
-    "cid": "ports",
-    "sids": [
-      "arcade",
-      "simulation",
-      "strategy",
-      "game-engine"
-    ],
-    "v": "0.3.2",
-    "vd": "2026-12-10",
-    "req": "- libshacccg.suprx\n- Your own Guitar Hero PS2 disc, ripped to an .iso",
-    "sz": 4537367,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/guitar-hero-ps2-ps-vita/gh-vita%20v0.3.2.vpk",
-        "sz": 4537367,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/guitar-hero-ps2-ps-vita/Game%20Files%20for%20PSVA.zip",
-        "sz": 2254857830,
-        "xp": "ux0:data/",
-        "ips": [
-          "ghvita"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/irxd/guitar-hero-vita"
-      }
-    ],
-    "apr": true,
-    "ic": "https://archive.org/download/guitar-hero-ps2-ps-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/guitar-hero-ps2-ps-vita/shot0.png"
-    ]
   },
   {
     "id": "gits-sac-first-assault",
@@ -2350,45 +2469,6 @@
     "ic": "https://archive.org/download/dungeon-hunter-2-ps-vita/icon0.png",
     "ss": [
       "https://archive.org/download/dungeon-hunter-2-ps-vita/shot0.png"
-    ]
-  },
-  {
-    "id": "engram-installer",
-    "tid": "ENGR00001",
-    "n": "Engram Installer",
-    "d": "Customize the Vita home screen, lock screen, animations, and fonts.",
-    "ld": "Engram adds home-screen effects and custom fonts throughout the system, including the on-screen keyboard. It also brings a lock-screen music player with visualizer, album artwork in the quick menu, loading animations, and a Google Fonts browser in the installer.",
-    "aids": [
-      "chazzarchibald-ops"
-    ],
-    "cid": "customization",
-    "sids": [
-      "interface",
-      "livearea",
-      "fonts"
-    ],
-    "req": "- Supported by the developer on retail firmware 3.60 and 3.65 with HENkaku Ensō.\n- Install the VPK, open Engram Installer, select Install or update Engram, and restart. Both Engram plugins are included; the installer backs up the previous taiHEN configuration.",
-    "st": "Verified",
-    "v": "2.0",
-    "vd": "2026-12-07",
-    "sz": 1489973,
-    "ic": "https://archive.org/download/psvitaalive-engram-installer/icon0.png",
-    "su": "https://github.com/chazzarchibald-ops/engram-vita",
-    "rp": "https://github.com/chazzarchibald-ops/engram-vita/releases/tag/2.0",
-    "ss": [
-      "https://archive.org/download/psvitaalive-engram-installer/shot_01.png",
-      "https://archive.org/download/psvitaalive-engram-installer/shot_02.png",
-      "https://archive.org/download/psvitaalive-engram-installer/shot_03.png",
-      "https://archive.org/download/psvitaalive-engram-installer/shot_04.png"
-    ],
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-engram-installer/engram-installer%20v2.0.vpk",
-        "sz": 1489973,
-        "rec": true
-      }
     ]
   },
   {
@@ -14524,46 +14604,6 @@
     ]
   },
   {
-    "id": "vitaxmb",
-    "tid": "VXMB00001",
-    "n": "VitaXMB",
-    "d": "A PSP-style XMB launcher for the PlayStation Vita: games, music, settings and system apps in the original layout, motion and sound.",
-    "ld": "The cross media bar, rebuilt for the Vita: your games and homebrew, music, settings and system apps in the layout, motion and sound of the original.",
-    "aids": [
-      "dekiller82"
-    ],
-    "cid": "utilities",
-    "sids": [
-      "launcher"
-    ],
-    "req": "- VitaXMB is an unsafe homebrew (it reads other apps' folders and launches other titles), so it needs a hacked Vita with HENkaku / Enso and Enable Unsafe Homebrew switched on.\n- 1. Install the plugins. The easiest way is AutoPlugin 2 (https://github.com/ONElua/AutoPlugin2), a plugin manager: install AutoBoot and NoLockScreen through it and it registers them for you, so you do not have to edit tai/config.txt. Both are also on VitaDB (https://www.rinnegatamante.eu/vitadb/#/).\n- VitaXMB must be installed (its bubble is on the LiveArea) and Enable Unsafe Homebrew must be on in the HENkaku settings.\n- A plugin that starts an app at boot can fire before the system is ready; some builds have a delay setting.\n- Starting a game without a bubble: Adrenaline 8 has no way to start an ISO by itself, so VitaXMB uses Adrenaline's Autorun: it puts a small PSP program (ux0:pspemu/PSP/GAME/BOOT/EBOOT.PBP) in place, sets Adrenaline's start-program option, and starts Adrenaline. The PSP program mounts the game and starts it. VitaXMB puts Adrenaline's option back the next time it starts. If you have the AdrBubbleBooter modules installed, VitaXMB uses a bubble for the games that have one.\n- Rows show the landscape gate image of the app's LiveArea and, on rest, its background. They are found in this order: the app's own sce_sys/livearea (homebrew), LiveArea's copy in ur0:appmeta/<id>/livearea, and the plain pic0.png copy in ur0:appmeta/<id>.\n- Retro games. VitaXMB can list the ROMs you already have and start them through RetroArch or Emu4Vita+, without the other launcher's own browser:\n- Way 1, RetroArch playlists: open RetroArch and scan your ROMs once (Import Content > Scan Directory). RetroArch then writes ux0:data/retroarch/playlists/<system>.lpl, and VitaXMB reads those. The ROMs can be anywhere on the card. A fresh RetroArch has empty playlists, so nothing shows until you have scanned.\n- Way 2, RetroFlow-style folders: put the ROMs in ux0:data/RetroFlow/ROMS/<system folder>/ (the exact folder names are in the table below). No scan and no RetroFlow Launcher needed, only the folders.\n- One folder per system inside ux0:data/RetroFlow/ROMS/, named exactly like the table below (the names are the libretro system names, with their  -  separators). Put the ROM files in it. One level of subfolders is read too (for example a folder per game or per letter); deeper ones are not.\n- Installing needs VitaShell's modules in ux0:VitaShell (the same ones VitaShell uses to install packages). If the system installer refuses the package, the downloaded .vpk is kept in ux0:data/VitaXMB/ so you can install it with VitaShell.\n- This is a beta. Please test it and tell me what you see. VitaXMB can load the PSP's custom themes (.ctf and .ptf, the 6.60 / 6.61 CXMB kind). Put theme files in ux0:data/VitaXMB/themes (or ux0:pspemu/PSP/THEME) and choose one under Settings > Theme Settings > Custom Theme (beta). Choosing Off returns to the stock look.",
-    "st": "Archive",
-    "v": "1.10.2",
-    "vd": "2026-11-08",
-    "sz": 12335016,
-    "ic": "https://archive.org/download/psvitaalive-vitaxmb/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-vitaxmb/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1404951197",
-    "su": "https://github.com/dekiller82/VitaXMB",
-    "rp": "https://github.com/dekiller82/VitaXMB/releases/tag/v1.10.2",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/dekiller82/VitaXMB"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-vitaxmb/vitaxmb%20v1.10.2.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
     "id": "autoplugin-2",
     "tid": "AUTOPLUG2",
     "n": "Autoplugin 2",
@@ -19099,46 +19139,6 @@
     "su": "https://github.com/bucanero/apollo-vita",
     "rp": "https://github.com/bucanero/apollo-vita/releases",
     "ua": "2026-08-13T15:34:48.352888+00:00"
-  },
-  {
-    "id": "kh-com-vita",
-    "tid": "KHCOM0001",
-    "n": "Kingdom Hearts: Chain of Memories",
-    "d": "Kingdom Hearts: Chain of Memories decomp port to vita",
-    "ld": "A native **PS Vita port of *Kingdom Hearts: Chain of Memories* (Game Boy Advance)**, built on top of the community decompilation of the game (Pheenoh/khcom).",
-    "aids": [
-      "ggdrn"
-    ],
-    "cid": "ports",
-    "sids": [
-      "other"
-    ],
-    "req": "- Copy your own ROM dump to ux0:data/khcom/ (rom.gba or any .gba name):\n- it must end up at ur0:data/libshacccg.suprx. It is Sony software and is not distributed here.\n- functions the port needs, and the handler stays off with them. If ux0:tai/config.txt exists, taiHEN\n- Copy your own ROM dump of Kingdom Hearts: Chain of Memories to ux0:data/khcom/rom.gba\n- Your own ROM dump: Kingdom Hearts: Chain of Memories (USA), B8CE, SHA-1",
-    "st": "Archive",
-    "v": "0.08.08-preview",
-    "vd": "2026-10-17",
-    "sz": 5055427,
-    "ic": "https://archive.org/download/psvitaalive-kh-com-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-kh-com-vita/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1394062054",
-    "su": "https://github.com/ggdrn/KH_COM_VITA",
-    "rp": "https://github.com/ggdrn/KH_COM_VITA/releases/tag/v0.08.08",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/ggdrn/KH_COM_VITA"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-kh-com-vita/kh-com-vita%20v0.08.08-preview.vpk",
-        "rec": true
-      }
-    ]
   },
   {
     "id": "link-s-awakening-dx-hd",
