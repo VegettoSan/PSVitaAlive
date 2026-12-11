@@ -35,6 +35,16 @@
       "n": "VPK",
       "u": "https://archive.org/download/psvitaalive-fnaf3-ps-vita/fnaf3-ps-vita%20v1.0.3.vpk",
       "rec": true
+    },
+    {
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/psvitaalive-fnaf3-ps-vita/Game%20Files%20for%20PSVA%20fnaf3.zip",
+      "sz": 174692762,
+      "xp": "ux0:data/",
+      "ips": [
+        "fnaf3"
+      ]
     }
   ]
 }
