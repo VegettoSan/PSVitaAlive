@@ -1,5 +1,183 @@
 [
   {
+    "id": "blips-embedded",
+    "tid": "JOYR00002",
+    "n": "Blips",
+    "d": "A Remake of the dos Bips, Bips Gold and Bips Platinum game from Bryant Brownell. It is a Puzzle game which is a variation of sokoban for embedded systems, consoles and handhelds",
+    "ld": "Blips is a remake of the dos bips game made by Bryant Brownell, its a sokoban style puzzle game but with exploding dynamite and collecting coins",
+    "aids": [
+      "joyrider3774"
+    ],
+    "cid": "games",
+    "sids": [
+      "puzzle"
+    ],
+    "req": "- no data",
+    "st": "Archive",
+    "v": "1.1",
+    "vd": "2026-12-11",
+    "sz": 90950,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/games.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/games.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1372431936",
+    "su": "https://github.com/joyrider3774/blips_embedded",
+    "rp": "https://github.com/joyrider3774/blips_embedded/releases/tag/v1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/joyrider3774/blips_embedded"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/joyrider3774/blips_embedded/releases/download/v1.1/Vita_Blips.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "blockdude-embedded",
+    "tid": "JOYR00003",
+    "n": "Blockdude",
+    "d": "Blokdude is a remake of the well known TI Caluculator game from Brandon Sterner as well as the blockman game from Soleau Software for embedded systems, consoles and handhelds",
+    "ld": "Blokdude is a remake of the well known TI Caluculator game from Brandon Sterner as well as the blockman game from Soleau Software. This version of the game is based on the GP2X port of blockdude i made over a decade ago.",
+    "aids": [
+      "joyrider3774"
+    ],
+    "cid": "games",
+    "sids": [
+      "puzzle"
+    ],
+    "req": "- no data",
+    "st": "Archive",
+    "v": "1.1",
+    "vd": "2026-12-11",
+    "sz": 136042,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/games.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/games.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1372456387",
+    "su": "https://github.com/joyrider3774/blockdude_embedded",
+    "rp": "https://github.com/joyrider3774/blockdude_embedded/releases/tag/v1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/joyrider3774/blockdude_embedded"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/joyrider3774/blockdude_embedded/releases/download/v1.1/Vita_Blockdude.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "deblob-vita",
+    "tid": "DEBL00001",
+    "n": "de Blob",
+    "d": "Paint Chroma City back to life in this PS Vita port of the PC game.",
+    "ld": "Roll, bounce and splash colour across Chroma City in ten story levels. The port supports saving and playback of converted movies. Vita port by DR34M1FY, based on OpenToshi by AdventureT and InfiniteC0re. Original game by Blue Tongue Entertainment and THQ (now THQ Nordic).",
+    "aids": [
+      "dr34m1fy"
+    ],
+    "cid": "ports",
+    "sids": [
+      "action",
+      "platformer"
+    ],
+    "req": "- Use a homebrew-enabled PS Vita or PS TV and install the VPK.\n- Install the shader compiler with ShaRKBR33D at ur0:data/libshacccg.suprx.\n- Copy the Data folder from your own PC copy of de Blob to ux0:data/deblob/Data. Allow about 8 GB. Original game data is not included.\n- Recommended: PSVshell or another CPU clock plugin at 500 MHz. CapUnlocker is optional.\n- Optional: convert movies to MP4 with ffmpeg on a PC. New effects may stutter once while the shader cache is built.",
+    "st": "Verified",
+    "v": "0.1.14",
+    "vd": "2026-12-11",
+    "sz": 3919017,
+    "ic": "https://archive.org/download/psvitaalive-deblob-vita/media_1b2b301976817309e50ea52942742edfb365d4b57eab4f5263bccd6551b8831f.png",
+    "su": "https://github.com/DR34M1FY/deblob-vita",
+    "rp": "https://github.com/DR34M1FY/deblob-vita/releases/tag/v.0.1.13",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/DR34M1FY/deblob-vita/releases/download/v.0.1.14/de_blob_vita_v0.1.14.vpk",
+        "sz": 3919017,
+        "rec": true
+      },
+      {
+        "t": "Plugin",
+        "n": "CapUnlocker 1.4 (Recommended)",
+        "u": "https://archive.org/download/plugins-ps-vita/CapUnlocker.skprx",
+        "sz": 5256,
+        "xp": "ur0:tai/",
+        "sec": "*KERNEL",
+        "ln": "ur0:tai/CapUnlocker.skprx",
+        "rq": false
+      }
+    ],
+    "ss": [
+      "https://archive.org/download/psvitaalive-deblob-vita/media_1b2b301976817309e50ea52942742edfb365d4b57eab4f5263bccd6551b8831f.png"
+    ]
+  },
+  {
+    "id": "dementoforvita",
+    "tid": "HGRD00001",
+    "n": "Haunting Ground",
+    "d": "Unofficial PS Vita port of Haunting Ground (PS2), built on OpenHuey. No game data included: requires your own USA copy (DATA.CVM + SLUS_210.75). Beta.",
+    "ld": "Port experimental (beta) de Haunting Ground (PS2) para o PS Vita, feito sobre o OpenHuey (GPL-3). **Nenhum dado do jogo vem junto**: você precisa da sua própria cópia do jogo (versão americana, SLUS-21075).",
+    "aids": [
+      "fenixfelix"
+    ],
+    "cid": "ports",
+    "sids": [
+      "source-port",
+      "horror",
+      "other"
+    ],
+    "v": "0.1.2-beta",
+    "vd": "2026-12-11",
+    "req": "- ⚠️ No game data included. You need your own copy of the game (USA, SLUS-21075).\n- From your own game ISO, copy to ux0:data/hg/:\n- No game data included. Put your own DATA.CVM and SLUS_210.75 (USA disc) in ux0:data/hg/",
+    "sz": 3151289,
+    "st": "Archive",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/fenixfelix/DEMENTOforVITA/releases/download/v0.1.2-beta/HauntingGround_Vita.vpk",
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/psvitaalive-dementoforvita/Game%20Files%20for%20PSVA%20hg.zip",
+        "sz": 1610612736,
+        "xp": "ux0:data/",
+        "ips": [
+          "hg"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/fenixfelix/DEMENTOforVITA"
+      }
+    ],
+    "ic": "https://archive.org/download/psvitaalive-dementoforvita/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-dementoforvita/shot_01.png",
+      "https://archive.org/download/psvitaalive-dementoforvita/shot_02.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1476210074",
+    "su": "https://github.com/fenixfelix/DEMENTOforVITA",
+    "rp": "https://github.com/fenixfelix/DEMENTOforVITA/releases/tag/v0.1.0-beta"
+  },
+  {
     "id": "engram-installer",
     "tid": "ENGR00001",
     "n": "Engram Installer",
@@ -34,6 +212,46 @@
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-engram-installer/engram-installer%20v2.1.vpk",
         "sz": 1516633,
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "formula1-embedded",
+    "tid": "JOYR00004",
+    "n": "Formula1",
+    "d": "Formula 1 Game & Watch is a small, fictive game & watch style lcd game with high score keeping for embedded systems, consoles and handhelds",
+    "ld": "Formula 1 Game & Watch is a small, fictive formula 1 game & watch style lcd game with high score keeping. The Game was initially created over a decade ago for a small retrogame competition, after which it got ported to the gp2x. This version is based on the gp2x version but with added high scoring.",
+    "aids": [
+      "joyrider3774"
+    ],
+    "cid": "games",
+    "sids": [
+      "racing"
+    ],
+    "req": "- no data",
+    "st": "Archive",
+    "v": "1.1",
+    "vd": "2026-12-11",
+    "sz": 53024,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/games.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/games.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1372459072",
+    "su": "https://github.com/joyrider3774/formula1_embedded",
+    "rp": "https://github.com/joyrider3774/formula1_embedded/releases/tag/v1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/joyrider3774/formula1_embedded"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/joyrider3774/formula1_embedded/releases/download/v1.1/Vita_Formula1.vpk",
         "rec": true
       }
     ]
@@ -90,6 +308,60 @@
     ]
   },
   {
+    "id": "gran-turismo-3-vita",
+    "tid": "GTURISMO3",
+    "n": "Gran Turismo 3: A-Spec",
+    "d": "Port of GT3-Revisited, a engine reimplementation of Gran Turismo 3, for PSVita.",
+    "ld": "Port of Gran Turismo 3 A-Spec for PSVita based off GT3 Revisited, an open-source reimplementation of the PS2 game's engine.",
+    "aids": [
+      "rinnegatamante"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "v": "1.3",
+    "vd": "2026-12-11",
+    "req": "- Place the iso file of Gran Turismo 3 A-Spec (SCUS-97102 NTSC-U, or the PBPX-95503 bundle disc) for PS2 named as gt3.iso in ux0:data/gt3r.",
+    "sz": 11049306,
+    "st": "Archive",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Rinnegatamante/Gran-Turismo-3-Vita/releases/download/v.1.3/GranTurismo3.vpk",
+        "sz": 11049306,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/psvitaalive-gran-turismo-3-vita/Game%20Files%20for%20PSVA.zip",
+        "sz": 3865470566,
+        "xp": "ux0:data/",
+        "ips": [
+          "gt3r"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Rinnegatamante/Gran-Turismo-3-Vita"
+      }
+    ],
+    "ic": "https://archive.org/download/psvitaalive-gran-turismo-3-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-gran-turismo-3-vita/shot_01.png",
+      "https://archive.org/download/psvitaalive-gran-turismo-3-vita/shot0.png",
+      "https://archive.org/download/psvitaalive-gran-turismo-3-vita/shot2.png",
+      "https://archive.org/download/psvitaalive-gran-turismo-3-vita/shot3.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1474367297",
+    "su": "https://github.com/Rinnegatamante/Gran-Turismo-3-Vita",
+    "rp": "https://github.com/Rinnegatamante/Gran-Turismo-3-Vita/releases/tag/v.1.1"
+  },
+  {
     "id": "kh-com-vita",
     "tid": "KHCOM0001",
     "n": "Kingdom Hearts: Chain of Memories",
@@ -130,6 +402,145 @@
     ]
   },
   {
+    "id": "kingdom-hearts-vita-remix",
+    "tid": "KHDC00001",
+    "n": "Kingdom Hearts - VITA REMIX",
+    "d": "A native PS Vita port of Kingdom Hearts Final Mix (PS2)",
+    "ld": "A native PS Vita port of Kingdom Hearts Final Mix (PS2), built from the kh1-decomp matching decompilation.",
+    "aids": [
+      "ggdrn",
+      "shayvd"
+    ],
+    "cid": "ports",
+    "sids": [
+      "adventure",
+      "strategy",
+      "source-port"
+    ],
+    "v": "0.4.0",
+    "vd": "2026-12-11",
+    "req": "- libshacccg.suprx\n- Add your disc image. Copy your own ISO to ux0:data/kh1/kh1.iso. The EN VPK reads the English-patched ISO (or the Japanese one)\n-",
+    "sz": 4251241,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/ShayVD/kh1-vita/releases/download/v0.4.0/KH-Vita-0.4.0.vpk",
+        "sz": 4251241,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/kingdom-hearts-final-mix-ps2-ps-vita/Game%20Files%20for%20PSVA.zip",
+        "sz": 3543348019,
+        "xp": "ux0:data/",
+        "ips": [
+          "kh1"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/ShayVD/kh1-vita"
+      }
+    ],
+    "ic": "https://archive.org/download/kingdom-hearts-final-mix-ps2-ps-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/kingdom-hearts-final-mix-ps2-ps-vita/shot0.png"
+    ]
+  },
+  {
+    "id": "manhunt",
+    "tid": "MHRE00001",
+    "n": "Manhunt",
+    "d": "Builds of an unofficial, from-scratch reimplementation of the engine of Manhunt (2003) for macOS and the PS Vita.",
+    "ld": "Builds of an unofficial, from-scratch reimplementation of the engine of Manhunt (2003) for macOS and the PS Vita.",
+    "aids": [
+      "xesf"
+    ],
+    "cid": "ports",
+    "sids": [
+      "action",
+      "strategy",
+      "engine-port"
+    ],
+    "v": "0.13.0",
+    "vd": "2026-12-11",
+    "req": "- The first start compiles nothing if the shipped shaders match; otherwise it needs libshacccg.suprx in ur0:data/ (the same file other homebrew ports use).",
+    "sz": 1973900,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/xesf/manhunt-releases/releases/download/v0.13.0/manhunt-v0.13.0-vita.vpk",
+        "sz": 1973900,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/manhunt-1-2-ps-vita-port/Game%20Files%20for%20PSVA.zip",
+        "sz": 2040109466,
+        "xp": "ux0:data/",
+        "ips": [
+          "manhunt"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/xesf/manhunt-releases"
+      }
+    ],
+    "ic": "https://archive.org/download/manhunt-1-2-ps-vita-port/icon0.png",
+    "ss": [
+      "https://archive.org/download/manhunt-1-2-ps-vita-port/shot.png"
+    ]
+  },
+  {
+    "id": "mazethingie-embedded",
+    "tid": "JOYR00009",
+    "n": "Mazethingie",
+    "d": "A maze generator and player for embedded systems, consoles and handhelds",
+    "ld": "Mazethingie is a maze generator / game. I initially developed it to learn how to generate mazes for the levels in Waternet.",
+    "aids": [
+      "joyrider3774"
+    ],
+    "cid": "games",
+    "sids": [
+      "puzzle"
+    ],
+    "req": "- no data",
+    "st": "Archive",
+    "v": "1.1",
+    "vd": "2026-12-11",
+    "sz": 47395,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/games.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/games.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1418563723",
+    "su": "https://github.com/joyrider3774/mazethingie_embedded",
+    "rp": "https://github.com/joyrider3774/mazethingie_embedded/releases/tag/v1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/joyrider3774/mazethingie_embedded"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/joyrider3774/mazethingie_embedded/releases/download/v1.1/Vita_Mazethingie.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "minerdigdeep-vita",
     "tid": "MINE00001",
     "n": "Miner Dig Deep",
@@ -165,6 +576,183 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-minerdigdeep-vita/minerdigdeep-vita%20v00.04.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "mushihimesama-futari-vita",
+    "tid": "BUGP00002",
+    "n": "Mushihimesama Futari",
+    "d": "PS Vita port of the iOS arcade shooter Bug Princess 2.",
+    "ld": "Vita port by nahucirujano of the CAVE shoot ’em up. It supports portrait and landscape display, customizable controls, and separate high scores.",
+    "aids": [
+      "nahucirujano"
+    ],
+    "cid": "ports",
+    "sids": [
+      "arcade",
+      "shooter"
+    ],
+    "req": "- Install the VPK with VitaShell on a homebrew-enabled Vita.\n- Requires kubridge 0.3.1 hotfix and ur0:data/libshacccg.suprx.\n- Use your own Bug Princess 2 for iOS (1.0.4). Copy the compatible mushi2AC.app contents into ux0:data/futari/app/. Original game files are not included.",
+    "st": "Verified",
+    "v": "1.02",
+    "vd": "2026-12-11",
+    "sz": 36857071,
+    "ic": "https://archive.org/download/psvitaalive-mushihimesama-futari-vita/icon0.png",
+    "su": "https://github.com/nahucirujano/futari-vita",
+    "rp": "https://github.com/nahucirujano/futari-vita/releases/tag/v1.0",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/nahucirujano/futari-vita/releases/download/v1.02/MushihimesamaFutari_1.02.vpk",
+        "sz": 36857071,
+        "rec": true
+      }
+    ],
+    "ss": [
+      "https://github.com/user-attachments/assets/7ee62aca-cc48-4a46-aef9-900c9bad112f",
+      "https://github.com/user-attachments/assets/87af78ac-654e-4ab6-b295-c89ae4c11047",
+      "https://github.com/user-attachments/assets/e4da031a-c378-4f57-b88e-e9d2ed05003d"
+    ]
+  },
+  {
+    "id": "mushihimesama-vita",
+    "tid": "BUGP00001",
+    "n": "Mushihimesama",
+    "d": "An unofficial PlayStation Vita port of iOS \"Bug Princess\" (CAVE).",
+    "ld": "An unofficial PlayStation Vita port of iOS **Mushihimesama** (Bug Princess, CAVE, 2011, version 1.0.8).",
+    "aids": [
+      "nahucirujano"
+    ],
+    "cid": "ports",
+    "sids": [
+      "shooter"
+    ],
+    "req": "- Plugins: kubridge.skprx (0.3.1 hotfix) and libshacccg.suprx must be installed.\n- Game files: No copyrighted game assets are included. You must provide the decrypted contents of deathsmiles.app/ from your own copy of Bug Princess 1.0.9 for iOS (.ipa) and place them in ux0:data/mushihimesama/app/.\n- The port runs the original iOS game code on the Vita through a custom loader that recreates the parts of iOS the game needs. It runs at 60 FPS on a stock Vita, without overclocking or plugins. You can play in landscape (YOKO) with physical buttons and side wallpapers, or in portrait (TATE) with the touch screen, just like on the iPhone. It also includes a controls menu styled after the PC version and a LiveArea manual.\n- This project contains no game files. You need your own copy of the iOS game.\n- A PlayStation Vita with HENkaku / h-encore / Ensō. Tested on PCH-2000 and PCH-1000, both on firmware 3.60 with Ensō.\n- kubridge v0.3.1 Hotfix installed (ur0:tai/kubridge.skprx listed under KERNEL in ur0:tai/config.txt).\n- libshacccg.suprx extracted to ur0:data/ (required by vitaGL).\n- Copy the game data. Copy the whole contents of mushihime1AC.app/ to ux0:data/mushihimesama/app/ on your Vita (for example with VitaShell over USB or FTP).\n- The Vita needs a plugin to use a Bluetooth controller. In TATE, the port reads controllers that a plugin adds as an extra controller, such as ds34vita (DualShock 3 / DualShock 4 / DualSense), VitaControl or X1Vita (Xbox One). It also reads plugins that merge the controller into the Vita's own buttons.\n- The bezels are included in the VPK. To use your own artwork, place a PNG with the same name in ux0:data/mushihimesama/; it takes priority over the built-in one.\n- Save data. Saves are written atomically, with a backup copy, to ux0:data/mushihimesama/Documents/.",
+    "st": "Archive",
+    "v": "1.11",
+    "vd": "2026-12-11",
+    "sz": 13170005,
+    "ic": "https://archive.org/download/psvitaalive-mushihimesama-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-mushihimesama-vita/shot_01.png",
+      "https://archive.org/download/psvitaalive-mushihimesama-vita/shot_02.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1475118279",
+    "su": "https://github.com/nahucirujano/mushihimesama-vita",
+    "rp": "https://github.com/nahucirujano/mushihimesama-vita/releases/tag/v1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/nahucirujano/mushihimesama-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/nahucirujano/mushihimesama-vita/releases/download/v1.11/Mushihimesama_1.11.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "nfs-carbon",
+    "tid": "NFSCVITA0",
+    "n": "NFS Carbon",
+    "d": "Need for Speed Carbon, on the PS Vita",
+    "ld": "Need for Speed Carbon (PC v1.4) on the PS Vita: static recompilation of your own NFSC.exe with a sceGxm renderer. Unofficial fan port.",
+    "aids": [
+      "swisha33"
+    ],
+    "cid": "ports",
+    "sids": [
+      "racing",
+      "simulation",
+      "source-port"
+    ],
+    "v": "0.7.1",
+    "vd": "2026-12-11",
+    "req": "- PS Vita with HENkaku / Ensō and VitaShell\n- About 5.5 GB free on the memory card\n- CapUnlocker is strongly recommended: it lets the port use the Vita's fourth CPU core.",
+    "sz": 16300488,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Swisha33/NFSCVita/releases/download/v0.7.1/NFSCVita.vpk",
+        "sz": 16300488,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/NFSCVita/Game%20Files%20for%20PSVA.zip",
+        "sz": 4187593114,
+        "xp": "ux0:data/",
+        "ips": [
+          "NFSCVITA"
+        ]
+      },
+      {
+        "t": "Plugin",
+        "n": "CapUnlocker 1.4 (Recommended)",
+        "u": "https://archive.org/download/plugins-ps-vita/CapUnlocker.skprx",
+        "sz": 5222,
+        "xp": "ur0:tai/",
+        "sec": "*KERNEL",
+        "ln": "ur0:tai/CapUnlocker.skprx",
+        "rq": false
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/Swisha33/NFSCVita"
+      }
+    ],
+    "ic": "https://archive.org/download/NFSCVita/icon0.png",
+    "ss": [
+      "https://archive.org/download/NFSCVita/shot0.png"
+    ]
+  },
+  {
+    "id": "nfs3",
+    "tid": "NFS300001",
+    "n": "Need for Speed III: Hot Pursuit",
+    "d": "Need for Speed III: Hot Pursuit native port for PS3, PS Vita and Windows (static recompilation; bring your own game)",
+    "ld": "A native port of **Need for Speed III: Hot Pursuit** (1998) with the community **Modern Patch v1.6.1**, for **PlayStation 3**, **PS Vita** and **Windows**. The game program is translated to C by this project's own static recompiler. It runs natively with its own renderer, sound and controls. There is no emulator and no Windows compatibility layer.",
+    "aids": [
+      "buyukcaglar"
+    ],
+    "cid": "ports",
+    "sids": [
+      "racing"
+    ],
+    "req": "- The downloads contain no game data. You need your own copy of the game (a PC disc) and the free\n- PS Vita: copy the same four to ux0:data/NFS3/GAME/.\n- NEEDS: a PS Vita or PlayStation TV with HENkaku/Enso and VitaShell, about 500 MB free on ux0:.\n- COPY THE GAME FILES (once)",
+    "st": "Archive",
+    "v": "1.3.2",
+    "vd": "2026-12-11",
+    "sz": 5077986,
+    "ic": "https://archive.org/download/psvitaalive-nfs3/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-nfs3/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1481446650",
+    "su": "https://github.com/Buyukcaglar/NFS3",
+    "rp": "https://github.com/Buyukcaglar/NFS3/releases/tag/v1.2",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Buyukcaglar/NFS3"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Buyukcaglar/NFS3/releases/download/v1.3.2/NFS3-v1.3.2-PSVita-nodata.vpk",
         "rec": true
       }
     ]
@@ -232,6 +820,101 @@
     "cl": "- [IMPROVED] Local profile names now support up to 15 characters. Existing profiles remain compatible. The new limit applies both offline and online.\n- [FIXED] Returning from an online race now checks that Bayview’s world sections are ready before revealing the street and loading other players’ cars.\n- [IMPROVED] Online Free Roam uses the original Outrun distance display and progress bar during an active challenge.\n- [FIXED] A pending Outrun invitation closes for both drivers if the challenger moves at least 20 metres ahead. The invite can only be accepted while the challenger is behind.\n- [FIXED] Restored the original Outrun challenge icon. The invitation and countdown appear at the bottom of the screen, with ten seconds to accept when both players use the updated protocol.\n- [IMPROVED] Reduced hitches when other players join Free Roam. Vehicle materials are built across several frames, and the car appears once its materials are ready.\n- [FIXED] Fixed controller focus when closing or confirming a race room opened from Free Roam. Refresh, Filter and Create Game keep their own actions.\n- [FIXED] Restored directional navigation and Back in race setup opened from the Free Roam lobby.\n- [CHANGED] Start Race unlocks once at least two players are in the room and everyone is ready. Until then, the room opens with the first player selected.\n- [FIXED] Restored the Select button hint when returning to the race room from a player’s stats.\n- [FIXED] Blocked analog driving input while the Free Roam race browser or room is open.\n- [IMPROVED] Aligned the minimized race-room status beneath the Bank panel.\n- [IMPROVED] Moved Free Roam chat to the upper left beside the HUD and made long messages wrap.\n- [ADDED] Added an orange chat icon with a hold prompt. Tap the chat binding to show recent messages or hold it to type.\n- [IMPROVED] Free Roam and minimized race-room chat show message times in the Vita’s configured time zone.\n- [CHANGED] Moved Free Roam join and leave notices to the bottom centre.\n- [FIXED] Muted audio from skipped intro videos and the brief menu transition on returning from a race to Free Roam.\n- [FIXED] Removed unnecessary numeric suffixes from uncontested online names and preserved their ranking records.\n- [CHANGED] Disabled the post-race Restart shortcut that could interrupt the connection."
   },
   {
+    "id": "puzzleland-embedded",
+    "tid": "JOYR00008",
+    "n": "Puzzleland",
+    "d": "Puzzle Land is a remake of the gameboy game Daedalian opus also known as puzzle road in japan for embedded systems, consoles and handhelds",
+    "ld": "Puzzle Land is a remake of the Game Boy game Daedalian Opus, known as Puzzle Road in Japan. The gameplay and the levels are the same, the graphics and the sounds are not. It is a tribute to a game I spent endless hours playing as a child. This version runs on the small handhelds and consoles listed below, and on Windows.",
+    "aids": [
+      "joyrider3774"
+    ],
+    "cid": "games",
+    "sids": [
+      "puzzle"
+    ],
+    "req": "- no data",
+    "st": "Archive",
+    "v": "1.1",
+    "vd": "2026-12-11",
+    "sz": 133287,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/games.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/games.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1396817142",
+    "su": "https://github.com/joyrider3774/puzzleland_embedded",
+    "rp": "https://github.com/joyrider3774/puzzleland_embedded/releases/tag/v1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/joyrider3774/puzzleland_embedded"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/joyrider3774/puzzleland_embedded/releases/download/v1.1/Vita_Puzzleland.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "resident-evil-code-veronica-x",
+    "tid": "RECVX0001",
+    "n": "Resident Evil Code: Veronica X",
+    "d": "Port of Resident Evil: Code Veronica X for PSVita based off the decompilation of the PS2 version.",
+    "ld": "Port of Resident Evil: Code Veronica X for PSVita based off the decompilation of the PS2 version.",
+    "aids": [
+      "rinnegatamante"
+    ],
+    "cid": "ports",
+    "sids": [
+      "horror",
+      "action",
+      "shooter",
+      "strategy",
+      "source-port"
+    ],
+    "v": "1.5.1",
+    "vd": "2026-12-11",
+    "req": "- Install libshacccg.suprx in ur0:data/ (shader compiler).\n- If the shader compiler is missing or the game fails to start, try ShaRKF00D to extract/install it. ShaRKF00D requires PSM Runtime 2.01; PSM Runtime is not required when libshacccg.suprx is already valid.\n- ISO file of Resident Evil: Code Veronica X NTSC-U for PS2.",
+    "sz": 28870600,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Rinnegatamante/recvx_vita/releases/download/v.1.5.1/RECVX.vpk",
+        "sz": 28870600,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files Fixed",
+        "u": "https://archive.org/download/resident-evil-code-veronica-x-vita/Game%20Files%20for%20PSVA.zip",
+        "sz": 2147483648,
+        "xp": "ux0:data/",
+        "ips": [
+          "recvx"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/Rinnegatamante/recvx_vita"
+      }
+    ],
+    "ic": "https://archive.org/download/resident-evil-code-veronica-x-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/resident-evil-code-veronica-x-vita/shot0.png",
+      "https://archive.org/download/resident-evil-code-veronica-x-vita/shot1.png",
+      "https://archive.org/download/resident-evil-code-veronica-x-vita/shot2.png",
+      "https://archive.org/download/resident-evil-code-veronica-x-vita/shot3.png",
+      "https://archive.org/download/resident-evil-code-veronica-x-vita/shot4.png"
+    ]
+  },
+  {
     "id": "retrovault-vita",
     "tid": "RETROVLT1",
     "n": "RetroVault Vita",
@@ -269,6 +952,86 @@
         "u": "https://archive.org/download/psvitaalive-retrovault-vita/retrovault-vita%20v1.25.vpk",
         "rec": true,
         "sz": 71130824
+      }
+    ]
+  },
+  {
+    "id": "rubido-embedded",
+    "tid": "JOYR00005",
+    "n": "Rubido",
+    "d": "A little chinese checkers or solitaire game with four difficulties for embedded systems, consoles and handhelds",
+    "ld": "Rubido is a little chinese checkers or solitaire game with four difficulties.",
+    "aids": [
+      "joyrider3774"
+    ],
+    "cid": "games",
+    "sids": [
+      "card"
+    ],
+    "req": "- no data",
+    "st": "Archive",
+    "v": "1.1",
+    "vd": "2026-12-11",
+    "sz": 104459,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/games.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/games.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1372460531",
+    "su": "https://github.com/joyrider3774/rubido_embedded",
+    "rp": "https://github.com/joyrider3774/rubido_embedded/releases/tag/v1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/joyrider3774/rubido_embedded"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/joyrider3774/rubido_embedded/releases/download/v1.1/Vita_Rubido.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "sokoban-embedded",
+    "tid": "JOYR00006",
+    "n": "Sokoban",
+    "d": "A Sokoban engine for embedded systems, consoles and handhelds",
+    "ld": "Sokoban is a remake of the classic sokoban game.",
+    "aids": [
+      "joyrider3774"
+    ],
+    "cid": "games",
+    "sids": [
+      "puzzle"
+    ],
+    "req": "- no data",
+    "st": "Archive",
+    "v": "1.1",
+    "vd": "2026-12-11",
+    "sz": 140968,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/games.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/games.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1372462127",
+    "su": "https://github.com/joyrider3774/sokoban_embedded",
+    "rp": "https://github.com/joyrider3774/sokoban_embedded/releases/tag/v1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/joyrider3774/sokoban_embedded"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/joyrider3774/sokoban_embedded/releases/download/v1.1/Vita_Sokoban.vpk",
+        "rec": true
       }
     ]
   },
@@ -349,6 +1112,86 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-vitaxmb/vitaxmb%20v1.11.0.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "waternet-embedded",
+    "tid": "JOYR00007",
+    "n": "Waternet",
+    "d": "A Port of my waternet game to embedded systems, consoles and handhelds",
+    "ld": "Waternet is a multiplatform puzzle game written for old consoles and handhelds like Game Boy (Color), Game Gear, Master System, Analogue Pocket and Mega Duck. This version runs on the small handhelds listed below and on Windows.",
+    "aids": [
+      "joyrider3774"
+    ],
+    "cid": "ports",
+    "sids": [
+      "puzzle"
+    ],
+    "req": "- no data",
+    "st": "Archive",
+    "v": "1.1",
+    "vd": "2026-12-11",
+    "sz": 95647,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/ports.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/ports.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1372463686",
+    "su": "https://github.com/joyrider3774/waternet_embedded",
+    "rp": "https://github.com/joyrider3774/waternet_embedded/releases/tag/v1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/joyrider3774/waternet_embedded"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/joyrider3774/waternet_embedded/releases/download/v1.1/Vita_Waternet.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "znax-embedded",
+    "tid": "JOYR00001",
+    "n": "Znax",
+    "d": "A Remake of the Znax flash game by Nick Kouvaris for embedded systems, consoles and handhelds",
+    "ld": "Znax is a remake of a game by Nick Kouvaris. It is a sort of puzzle / arcade game where you as the player need to select 4 blocks of the same color as the corners of rectangles as big as you can.",
+    "aids": [
+      "joyrider3774"
+    ],
+    "cid": "games",
+    "sids": [
+      "puzzle"
+    ],
+    "req": "- no data",
+    "st": "Archive",
+    "v": "1.1",
+    "vd": "2026-12-11",
+    "sz": 102985,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/games.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/games.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1372466293",
+    "su": "https://github.com/joyrider3774/znax_embedded",
+    "rp": "https://github.com/joyrider3774/znax_embedded/releases/tag/v1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/joyrider3774/znax_embedded"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/joyrider3774/znax_embedded/releases/download/v1.1/Vita_Znax.vpk",
         "rec": true
       }
     ]
@@ -509,55 +1352,6 @@
           "JillEX"
         ]
       }
-    ]
-  },
-  {
-    "id": "manhunt",
-    "tid": "MHRE00001",
-    "n": "Manhunt",
-    "d": "Builds of an unofficial, from-scratch reimplementation of the engine of Manhunt (2003) for macOS and the PS Vita.",
-    "ld": "Builds of an unofficial, from-scratch reimplementation of the engine of Manhunt (2003) for macOS and the PS Vita.",
-    "aids": [
-      "xesf"
-    ],
-    "cid": "ports",
-    "sids": [
-      "action",
-      "strategy",
-      "engine-port"
-    ],
-    "v": "0.12.0",
-    "vd": "2026-12-10",
-    "req": "- The first start compiles nothing if the shipped shaders match; otherwise it needs libshacccg.suprx in ur0:data/ (the same file other homebrew ports use).",
-    "sz": 1924455,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/manhunt-1-2-ps-vita-port/manhunt%20v0.12.0.vpk",
-        "sz": 1924455,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/manhunt-1-2-ps-vita-port/Game%20Files%20for%20PSVA.zip",
-        "sz": 2040109466,
-        "xp": "ux0:data/",
-        "ips": [
-          "manhunt"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/xesf/manhunt-releases"
-      }
-    ],
-    "ic": "https://archive.org/download/manhunt-1-2-ps-vita-port/icon0.png",
-    "ss": [
-      "https://archive.org/download/manhunt-1-2-ps-vita-port/shot.png"
     ]
   },
   {
@@ -882,59 +1676,6 @@
     ]
   },
   {
-    "id": "dementoforvita",
-    "tid": "HGRD00001",
-    "n": "Haunting Ground",
-    "d": "Unofficial PS Vita port of Haunting Ground (PS2), built on OpenHuey. No game data included: requires your own USA copy (DATA.CVM + SLUS_210.75). Beta.",
-    "ld": "Port experimental (beta) de Haunting Ground (PS2) para o PS Vita, feito sobre o OpenHuey (GPL-3). **Nenhum dado do jogo vem junto**: você precisa da sua própria cópia do jogo (versão americana, SLUS-21075).",
-    "aids": [
-      "fenixfelix"
-    ],
-    "cid": "ports",
-    "sids": [
-      "source-port",
-      "horror",
-      "other"
-    ],
-    "v": "0.1.1-beta",
-    "vd": "2026-12-09",
-    "req": "- ⚠️ No game data included. You need your own copy of the game (USA, SLUS-21075).\n- From your own game ISO, copy to ux0:data/hg/:\n- No game data included. Put your own DATA.CVM and SLUS_210.75 (USA disc) in ux0:data/hg/",
-    "sz": 2517262,
-    "st": "Archive",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-dementoforvita/dementoforvita%20v0.1.1-beta.vpk",
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/psvitaalive-dementoforvita/Game%20Files%20for%20PSVA%20hg.zip",
-        "sz": 1610612736,
-        "xp": "ux0:data/",
-        "ips": [
-          "hg"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/fenixfelix/DEMENTOforVITA"
-      }
-    ],
-    "ic": "https://archive.org/download/psvitaalive-dementoforvita/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-dementoforvita/shot_01.png",
-      "https://archive.org/download/psvitaalive-dementoforvita/shot_02.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1476210074",
-    "su": "https://github.com/fenixfelix/DEMENTOforVITA",
-    "rp": "https://github.com/fenixfelix/DEMENTOforVITA/releases/tag/v0.1.0-beta"
-  },
-  {
     "id": "emustation",
     "tid": "EMUS00001",
     "n": "EmuStation",
@@ -1091,43 +1832,6 @@
         "u": "https://github.com/dadcapgamer/Mixtape/releases/download/v0.9.2/Mixtape.vpk",
         "rec": true
       }
-    ]
-  },
-  {
-    "id": "mushihimesama-futari-vita",
-    "tid": "BUGP00002",
-    "n": "Mushihimesama Futari",
-    "d": "PS Vita port of the iOS arcade shooter Bug Princess 2.",
-    "ld": "Vita port by nahucirujano of the CAVE shoot ’em up. It supports portrait and landscape display, customizable controls, and separate high scores.",
-    "aids": [
-      "nahucirujano"
-    ],
-    "cid": "ports",
-    "sids": [
-      "arcade",
-      "shooter"
-    ],
-    "req": "- Install the VPK with VitaShell on a homebrew-enabled Vita.\n- Requires kubridge 0.3.1 hotfix and ur0:data/libshacccg.suprx.\n- Use your own Bug Princess 2 for iOS (1.0.4). Copy the compatible mushi2AC.app contents into ux0:data/futari/app/. Original game files are not included.",
-    "st": "Verified",
-    "v": "1.01",
-    "vd": "2026-12-09",
-    "sz": 36856396,
-    "ic": "https://archive.org/download/psvitaalive-mushihimesama-futari-vita/icon0.png",
-    "su": "https://github.com/nahucirujano/futari-vita",
-    "rp": "https://github.com/nahucirujano/futari-vita/releases/tag/v1.0",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-mushihimesama-futari-vita/mushihimesama-futari-vita%20v1.01.vpk",
-        "sz": 36856396,
-        "rec": true
-      }
-    ],
-    "ss": [
-      "https://github.com/user-attachments/assets/7ee62aca-cc48-4a46-aef9-900c9bad112f",
-      "https://github.com/user-attachments/assets/87af78ac-654e-4ab6-b295-c89ae4c11047",
-      "https://github.com/user-attachments/assets/e4da031a-c378-4f57-b88e-e9d2ed05003d"
     ]
   },
   {
@@ -1622,56 +2326,6 @@
     ]
   },
   {
-    "id": "kingdom-hearts-vita-remix",
-    "tid": "KHDC00001",
-    "n": "Kingdom Hearts - VITA REMIX",
-    "d": "A native PS Vita port of Kingdom Hearts Final Mix (PS2)",
-    "ld": "A native PS Vita port of Kingdom Hearts Final Mix (PS2), built from the kh1-decomp matching decompilation.",
-    "aids": [
-      "ggdrn",
-      "shayvd"
-    ],
-    "cid": "ports",
-    "sids": [
-      "adventure",
-      "strategy",
-      "source-port"
-    ],
-    "v": "0.3.0",
-    "vd": "2026-12-08",
-    "req": "- libshacccg.suprx\n- Add your disc image. Copy your own ISO to ux0:data/kh1/kh1.iso. The EN VPK reads the English-patched ISO (or the Japanese one)\n-",
-    "sz": 4508877,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/kingdom-hearts-final-mix-ps2-ps-vita/KH_VITA_REMIX_EN_v0.3.0.vpk",
-        "sz": 4508877,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/kingdom-hearts-final-mix-ps2-ps-vita/Game%20Files%20for%20PSVA.zip",
-        "sz": 3543348019,
-        "xp": "ux0:data/",
-        "ips": [
-          "kh1"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/ShayVD/kh1-vita"
-      }
-    ],
-    "ic": "https://archive.org/download/kingdom-hearts-final-mix-ps2-ps-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/kingdom-hearts-final-mix-ps2-ps-vita/shot0.png"
-    ]
-  },
-  {
     "id": "linuxonvita",
     "tid": "LNXONVITA",
     "n": "LinuxOnVita",
@@ -1709,106 +2363,6 @@
         "u": "https://archive.org/download/psvitaalive-linuxonvita/linuxonvita%20v1.8.0.vpk",
         "rec": true
       }
-    ]
-  },
-  {
-    "id": "mushihimesama-vita",
-    "tid": "BUGP00001",
-    "n": "Mushihimesama",
-    "d": "An unofficial PlayStation Vita port of iOS \"Bug Princess\" (CAVE).",
-    "ld": "An unofficial PlayStation Vita port of iOS **Mushihimesama** (Bug Princess, CAVE, 2011, version 1.0.8).",
-    "aids": [
-      "nahucirujano"
-    ],
-    "cid": "ports",
-    "sids": [
-      "shooter"
-    ],
-    "req": "- Plugins: kubridge.skprx (0.3.1 hotfix) and libshacccg.suprx must be installed.\n- Game files: No copyrighted game assets are included. You must provide the decrypted contents of deathsmiles.app/ from your own copy of Bug Princess 1.0.9 for iOS (.ipa) and place them in ux0:data/mushihimesama/app/.\n- The port runs the original iOS game code on the Vita through a custom loader that recreates the parts of iOS the game needs. It runs at 60 FPS on a stock Vita, without overclocking or plugins. You can play in landscape (YOKO) with physical buttons and side wallpapers, or in portrait (TATE) with the touch screen, just like on the iPhone. It also includes a controls menu styled after the PC version and a LiveArea manual.\n- This project contains no game files. You need your own copy of the iOS game.\n- A PlayStation Vita with HENkaku / h-encore / Ensō. Tested on PCH-2000 and PCH-1000, both on firmware 3.60 with Ensō.\n- kubridge v0.3.1 Hotfix installed (ur0:tai/kubridge.skprx listed under KERNEL in ur0:tai/config.txt).\n- libshacccg.suprx extracted to ur0:data/ (required by vitaGL).\n- Copy the game data. Copy the whole contents of mushihime1AC.app/ to ux0:data/mushihimesama/app/ on your Vita (for example with VitaShell over USB or FTP).\n- The Vita needs a plugin to use a Bluetooth controller. In TATE, the port reads controllers that a plugin adds as an extra controller, such as ds34vita (DualShock 3 / DualShock 4 / DualSense), VitaControl or X1Vita (Xbox One). It also reads plugins that merge the controller into the Vita's own buttons.\n- The bezels are included in the VPK. To use your own artwork, place a PNG with the same name in ux0:data/mushihimesama/; it takes priority over the built-in one.\n- Save data. Saves are written atomically, with a backup copy, to ux0:data/mushihimesama/Documents/.",
-    "st": "Archive",
-    "v": "1.01",
-    "vd": "2026-12-08",
-    "sz": 13090775,
-    "ic": "https://archive.org/download/psvitaalive-mushihimesama-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-mushihimesama-vita/shot_01.png",
-      "https://archive.org/download/psvitaalive-mushihimesama-vita/shot_02.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1475118279",
-    "su": "https://github.com/nahucirujano/mushihimesama-vita",
-    "rp": "https://github.com/nahucirujano/mushihimesama-vita/releases/tag/v1.0",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/nahucirujano/mushihimesama-vita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-mushihimesama-vita/mushihimesama-vita%20v1.01.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
-    "id": "nfs-carbon",
-    "tid": "NFSCVITA0",
-    "n": "NFS Carbon",
-    "d": "Need for Speed Carbon, on the PS Vita",
-    "ld": "Need for Speed Carbon (PC v1.4) on the PS Vita: static recompilation of your own NFSC.exe with a sceGxm renderer. Unofficial fan port.",
-    "aids": [
-      "swisha33"
-    ],
-    "cid": "ports",
-    "sids": [
-      "racing",
-      "simulation",
-      "source-port"
-    ],
-    "v": "0.7.0",
-    "vd": "2026-12-08",
-    "req": "- PS Vita with HENkaku / Ensō and VitaShell\n- About 5.5 GB free on the memory card\n- CapUnlocker is strongly recommended: it lets the port use the Vita's fourth CPU core.",
-    "sz": 16269034,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/NFSCVita/nfs-carbon%20v0.7.0.vpk",
-        "sz": 16269034,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/NFSCVita/Game%20Files%20for%20PSVA.zip",
-        "sz": 4187593114,
-        "xp": "ux0:data/",
-        "ips": [
-          "NFSCVITA"
-        ]
-      },
-      {
-        "t": "Plugin",
-        "n": "CapUnlocker 1.4 (Recommended)",
-        "u": "https://archive.org/download/plugins-ps-vita/CapUnlocker.skprx",
-        "sz": 5222,
-        "xp": "ur0:tai/",
-        "sec": "*KERNEL",
-        "ln": "ur0:tai/CapUnlocker.skprx",
-        "rq": false
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/Swisha33/NFSCVita"
-      }
-    ],
-    "ic": "https://archive.org/download/NFSCVita/icon0.png",
-    "ss": [
-      "https://archive.org/download/NFSCVita/shot0.png"
     ]
   },
   {
@@ -2584,51 +3138,6 @@
     ]
   },
   {
-    "id": "deblob-vita",
-    "tid": "DEBL00001",
-    "n": "de Blob",
-    "d": "Paint Chroma City back to life in this PS Vita port of the PC game.",
-    "ld": "Roll, bounce and splash colour across Chroma City in ten story levels. The port supports saving and playback of converted movies. Vita port by DR34M1FY, based on OpenToshi by AdventureT and InfiniteC0re. Original game by Blue Tongue Entertainment and THQ (now THQ Nordic).",
-    "aids": [
-      "dr34m1fy"
-    ],
-    "cid": "ports",
-    "sids": [
-      "action",
-      "platformer"
-    ],
-    "req": "- Use a homebrew-enabled PS Vita or PS TV and install the VPK.\n- Install the shader compiler with ShaRKBR33D at ur0:data/libshacccg.suprx.\n- Copy the Data folder from your own PC copy of de Blob to ux0:data/deblob/Data. Allow about 8 GB. Original game data is not included.\n- Recommended: PSVshell or another CPU clock plugin at 500 MHz. CapUnlocker is optional.\n- Optional: convert movies to MP4 with ffmpeg on a PC. New effects may stutter once while the shader cache is built.",
-    "st": "Verified",
-    "v": "0.1.13",
-    "vd": "2026-12-07",
-    "sz": 3916914,
-    "ic": "https://archive.org/download/psvitaalive-deblob-vita/media_1b2b301976817309e50ea52942742edfb365d4b57eab4f5263bccd6551b8831f.png",
-    "su": "https://github.com/DR34M1FY/deblob-vita",
-    "rp": "https://github.com/DR34M1FY/deblob-vita/releases/tag/v.0.1.13",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://github.com/DR34M1FY/deblob-vita/releases/download/v.0.1.13/de_blob_vita_v0.1.13.vpk",
-        "sz": 3916914,
-        "rec": true
-      },
-      {
-        "t": "Plugin",
-        "n": "CapUnlocker 1.4 (Recommended)",
-        "u": "https://archive.org/download/plugins-ps-vita/CapUnlocker.skprx",
-        "sz": 5256,
-        "xp": "ur0:tai/",
-        "sec": "*KERNEL",
-        "ln": "ur0:tai/CapUnlocker.skprx",
-        "rq": false
-      }
-    ],
-    "ss": [
-      "https://archive.org/download/psvitaalive-deblob-vita/media_1b2b301976817309e50ea52942742edfb365d4b57eab4f5263bccd6551b8831f.png"
-    ]
-  },
-  {
     "id": "dungeon-hunter-2",
     "tid": "PSVDH0002",
     "n": "Dungeon Hunter 2",
@@ -2778,60 +3287,6 @@
     "ss": [
       "https://archive.org/download/gangstar-miami-vindication-ps-vita-port/shot0.png"
     ]
-  },
-  {
-    "id": "gran-turismo-3-vita",
-    "tid": "GTURISMO3",
-    "n": "Gran Turismo 3: A-Spec",
-    "d": "Port of GT3-Revisited, a engine reimplementation of Gran Turismo 3, for PSVita.",
-    "ld": "Port of Gran Turismo 3 A-Spec for PSVita based off GT3 Revisited, an open-source reimplementation of the PS2 game's engine.",
-    "aids": [
-      "rinnegatamante"
-    ],
-    "cid": "ports",
-    "sids": [
-      "other"
-    ],
-    "v": "1.2",
-    "vd": "2026-12-07",
-    "req": "- Place the iso file of Gran Turismo 3 A-Spec (SCUS-97102 NTSC-U, or the PBPX-95503 bundle disc) for PS2 named as gt3.iso in ux0:data/gt3r.",
-    "sz": 10957480,
-    "st": "Archive",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-gran-turismo-3-vita/gran-turismo-3-vita%20v1.2.vpk",
-        "sz": 10957480,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/psvitaalive-gran-turismo-3-vita/Game%20Files%20for%20PSVA.zip",
-        "sz": 3865470566,
-        "xp": "ux0:data/",
-        "ips": [
-          "gt3r"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/Rinnegatamante/Gran-Turismo-3-Vita"
-      }
-    ],
-    "ic": "https://archive.org/download/psvitaalive-gran-turismo-3-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-gran-turismo-3-vita/shot_01.png",
-      "https://archive.org/download/psvitaalive-gran-turismo-3-vita/shot0.png",
-      "https://archive.org/download/psvitaalive-gran-turismo-3-vita/shot2.png",
-      "https://archive.org/download/psvitaalive-gran-turismo-3-vita/shot3.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1474367297",
-    "su": "https://github.com/Rinnegatamante/Gran-Turismo-3-Vita",
-    "rp": "https://github.com/Rinnegatamante/Gran-Turismo-3-Vita/releases/tag/v.1.1"
   },
   {
     "id": "inotia-3-children-of-carnia",
@@ -3080,46 +3535,6 @@
     "ic": "https://archive.org/download/nfsmw-vita/icon0.png",
     "ss": [
       "https://archive.org/download/nfsmw-vita/shot0.png"
-    ]
-  },
-  {
-    "id": "nfs3",
-    "tid": "NFS300001",
-    "n": "Need for Speed III: Hot Pursuit",
-    "d": "Need for Speed III: Hot Pursuit native port for PS3, PS Vita and Windows (static recompilation; bring your own game)",
-    "ld": "A native port of **Need for Speed III: Hot Pursuit** (1998) with the community **Modern Patch v1.6.1**, for **PlayStation 3**, **PS Vita** and **Windows**. The game program is translated to C by this project's own static recompiler. It runs natively with its own renderer, sound and controls. There is no emulator and no Windows compatibility layer.",
-    "aids": [
-      "buyukcaglar"
-    ],
-    "cid": "ports",
-    "sids": [
-      "racing"
-    ],
-    "req": "- The downloads contain no game data. You need your own copy of the game (a PC disc) and the free\n- PS Vita: copy the same four to ux0:data/NFS3/GAME/.\n- NEEDS: a PS Vita or PlayStation TV with HENkaku/Enso and VitaShell, about 500 MB free on ux0:.\n- COPY THE GAME FILES (once)",
-    "st": "Archive",
-    "v": "1.3.1",
-    "vd": "2026-12-07",
-    "sz": 5078291,
-    "ic": "https://archive.org/download/psvitaalive-nfs3/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-nfs3/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1481446650",
-    "su": "https://github.com/Buyukcaglar/NFS3",
-    "rp": "https://github.com/Buyukcaglar/NFS3/releases/tag/v1.2",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/Buyukcaglar/NFS3"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-nfs3/nfs3%20v1.3.1.vpk",
-        "rec": true
-      }
     ]
   },
   {
@@ -6932,86 +7347,6 @@
     ]
   },
   {
-    "id": "blips-embedded",
-    "tid": "JOYR00002",
-    "n": "Blips",
-    "d": "A Remake of the dos Bips, Bips Gold and Bips Platinum game from Bryant Brownell. It is a Puzzle game which is a variation of sokoban for embedded systems, consoles and handhelds",
-    "ld": "Blips is a remake of the dos bips game made by Bryant Brownell, its a sokoban style puzzle game but with exploding dynamite and collecting coins",
-    "aids": [
-      "joyrider3774"
-    ],
-    "cid": "games",
-    "sids": [
-      "puzzle"
-    ],
-    "req": "- no data",
-    "st": "Archive",
-    "v": "1.0",
-    "vd": "2026-11-29",
-    "sz": 90949,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/games.png",
-    "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/games.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1372431936",
-    "su": "https://github.com/joyrider3774/blips_embedded",
-    "rp": "https://github.com/joyrider3774/blips_embedded/releases/tag/v1.0",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/joyrider3774/blips_embedded"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://github.com/joyrider3774/blips_embedded/releases/download/v1.0/Vita_Blips.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
-    "id": "blockdude-embedded",
-    "tid": "JOYR00003",
-    "n": "Blockdude",
-    "d": "Blokdude is a remake of the well known TI Caluculator game from Brandon Sterner as well as the blockman game from Soleau Software for embedded systems, consoles and handhelds",
-    "ld": "Blokdude is a remake of the well known TI Caluculator game from Brandon Sterner as well as the blockman game from Soleau Software. This version of the game is based on the GP2X port of blockdude i made over a decade ago.",
-    "aids": [
-      "joyrider3774"
-    ],
-    "cid": "games",
-    "sids": [
-      "puzzle"
-    ],
-    "req": "- no data",
-    "st": "Archive",
-    "v": "1.0",
-    "vd": "2026-11-29",
-    "sz": 136043,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/games.png",
-    "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/games.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1372456387",
-    "su": "https://github.com/joyrider3774/blockdude_embedded",
-    "rp": "https://github.com/joyrider3774/blockdude_embedded/releases/tag/v1.0",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/joyrider3774/blockdude_embedded"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://github.com/joyrider3774/blockdude_embedded/releases/download/v1.0/Vita_Blockdude.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
     "id": "dqiv-vita",
     "tid": "DQIVN0001",
     "n": "Dragon Quest IV",
@@ -7089,46 +7424,6 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://github.com/Mattyelele/FluxVita/releases/download/Main/fluxvita-1.0.1.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
-    "id": "formula1-embedded",
-    "tid": "JOYR00004",
-    "n": "Formula1",
-    "d": "Formula 1 Game & Watch is a small, fictive game & watch style lcd game with high score keeping for embedded systems, consoles and handhelds",
-    "ld": "Formula 1 Game & Watch is a small, fictive formula 1 game & watch style lcd game with high score keeping. The Game was initially created over a decade ago for a small retrogame competition, after which it got ported to the gp2x. This version is based on the gp2x version but with added high scoring.",
-    "aids": [
-      "joyrider3774"
-    ],
-    "cid": "games",
-    "sids": [
-      "racing"
-    ],
-    "req": "- no data",
-    "st": "Archive",
-    "v": "1.0",
-    "vd": "2026-11-29",
-    "sz": 53014,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/games.png",
-    "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/games.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1372459072",
-    "su": "https://github.com/joyrider3774/formula1_embedded",
-    "rp": "https://github.com/joyrider3774/formula1_embedded/releases/tag/v1.0",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/joyrider3774/formula1_embedded"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://github.com/joyrider3774/formula1_embedded/releases/download/v1.0/Vita_Formula1.vpk",
         "rec": true
       }
     ]
@@ -7319,46 +7614,6 @@
     ]
   },
   {
-    "id": "mazethingie-embedded",
-    "tid": "JOYR00009",
-    "n": "Mazethingie",
-    "d": "A maze generator and player for embedded systems, consoles and handhelds",
-    "ld": "Mazethingie is a maze generator / game. I initially developed it to learn how to generate mazes for the levels in Waternet.",
-    "aids": [
-      "joyrider3774"
-    ],
-    "cid": "games",
-    "sids": [
-      "puzzle"
-    ],
-    "req": "- no data",
-    "st": "Archive",
-    "v": "1.0",
-    "vd": "2026-11-29",
-    "sz": 47407,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/games.png",
-    "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/games.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1418563723",
-    "su": "https://github.com/joyrider3774/mazethingie_embedded",
-    "rp": "https://github.com/joyrider3774/mazethingie_embedded/releases/tag/v1.0",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/joyrider3774/mazethingie_embedded"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://github.com/joyrider3774/mazethingie_embedded/releases/download/v1.0/Vita_Mazethingie.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
     "id": "mmmerge-vita",
     "tid": "MMVITA001",
     "n": "MMMerge Vita",
@@ -7507,46 +7762,6 @@
     ]
   },
   {
-    "id": "puzzleland-embedded",
-    "tid": "JOYR00008",
-    "n": "Puzzleland",
-    "d": "Puzzle Land is a remake of the gameboy game Daedalian opus also known as puzzle road in japan for embedded systems, consoles and handhelds",
-    "ld": "Puzzle Land is a remake of the Game Boy game Daedalian Opus, known as Puzzle Road in Japan. The gameplay and the levels are the same, the graphics and the sounds are not. It is a tribute to a game I spent endless hours playing as a child. This version runs on the small handhelds and consoles listed below, and on Windows.",
-    "aids": [
-      "joyrider3774"
-    ],
-    "cid": "games",
-    "sids": [
-      "puzzle"
-    ],
-    "req": "- no data",
-    "st": "Archive",
-    "v": "1.0",
-    "vd": "2026-11-29",
-    "sz": 133350,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/games.png",
-    "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/games.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1396817142",
-    "su": "https://github.com/joyrider3774/puzzleland_embedded",
-    "rp": "https://github.com/joyrider3774/puzzleland_embedded/releases/tag/v1.0",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/joyrider3774/puzzleland_embedded"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://github.com/joyrider3774/puzzleland_embedded/releases/download/v1.0/Vita_Puzzleland.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
     "id": "reckless-racing-2-android-port-for-psvita",
     "tid": "RRCK20001",
     "n": "Reckless Racing 2",
@@ -7624,86 +7839,6 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-reckless-racing-3-android-port-for-psvita/reckless-racing-3-android-port-for-psvita%20VPK--4f23b8dafecf9a8191049c12.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
-    "id": "rubido-embedded",
-    "tid": "JOYR00005",
-    "n": "Rubido",
-    "d": "A little chinese checkers or solitaire game with four difficulties for embedded systems, consoles and handhelds",
-    "ld": "Rubido is a little chinese checkers or solitaire game with four difficulties.",
-    "aids": [
-      "joyrider3774"
-    ],
-    "cid": "games",
-    "sids": [
-      "card"
-    ],
-    "req": "- no data",
-    "st": "Archive",
-    "v": "1.0",
-    "vd": "2026-11-29",
-    "sz": 104560,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/games.png",
-    "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/games.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1372460531",
-    "su": "https://github.com/joyrider3774/rubido_embedded",
-    "rp": "https://github.com/joyrider3774/rubido_embedded/releases/tag/v1.0",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/joyrider3774/rubido_embedded"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://github.com/joyrider3774/rubido_embedded/releases/download/v1.0/Vita_Rubido.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
-    "id": "sokoban-embedded",
-    "tid": "JOYR00006",
-    "n": "Sokoban",
-    "d": "A Sokoban engine for embedded systems, consoles and handhelds",
-    "ld": "Sokoban is a remake of the classic sokoban game.",
-    "aids": [
-      "joyrider3774"
-    ],
-    "cid": "games",
-    "sids": [
-      "puzzle"
-    ],
-    "req": "- no data",
-    "st": "Archive",
-    "v": "1.0",
-    "vd": "2026-11-29",
-    "sz": 140973,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/games.png",
-    "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/games.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1372462127",
-    "su": "https://github.com/joyrider3774/sokoban_embedded",
-    "rp": "https://github.com/joyrider3774/sokoban_embedded/releases/tag/v1.0",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/joyrider3774/sokoban_embedded"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://github.com/joyrider3774/sokoban_embedded/releases/download/v1.0/Vita_Sokoban.vpk",
         "rec": true
       }
     ]
@@ -7836,86 +7971,6 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-vitasim/vitasim%20v0.18.58.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
-    "id": "waternet-embedded",
-    "tid": "JOYR00007",
-    "n": "Waternet",
-    "d": "A Port of my waternet game to embedded systems, consoles and handhelds",
-    "ld": "Waternet is a multiplatform puzzle game written for old consoles and handhelds like Game Boy (Color), Game Gear, Master System, Analogue Pocket and Mega Duck. This version runs on the small handhelds listed below and on Windows.",
-    "aids": [
-      "joyrider3774"
-    ],
-    "cid": "ports",
-    "sids": [
-      "puzzle"
-    ],
-    "req": "- no data",
-    "st": "Archive",
-    "v": "1.0",
-    "vd": "2026-11-29",
-    "sz": 95663,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/ports.png",
-    "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/ports.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1372463686",
-    "su": "https://github.com/joyrider3774/waternet_embedded",
-    "rp": "https://github.com/joyrider3774/waternet_embedded/releases/tag/v1.0",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/joyrider3774/waternet_embedded"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://github.com/joyrider3774/waternet_embedded/releases/download/v1.0/Vita_Waternet.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
-    "id": "znax-embedded",
-    "tid": "JOYR00001",
-    "n": "Znax",
-    "d": "A Remake of the Znax flash game by Nick Kouvaris for embedded systems, consoles and handhelds",
-    "ld": "Znax is a remake of a game by Nick Kouvaris. It is a sort of puzzle / arcade game where you as the player need to select 4 blocks of the same color as the corners of rectangles as big as you can.",
-    "aids": [
-      "joyrider3774"
-    ],
-    "cid": "games",
-    "sids": [
-      "puzzle"
-    ],
-    "req": "- no data",
-    "st": "Archive",
-    "v": "1.0",
-    "vd": "2026-11-29",
-    "sz": 102995,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/games.png",
-    "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/games.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1372466293",
-    "su": "https://github.com/joyrider3774/znax_embedded",
-    "rp": "https://github.com/joyrider3774/znax_embedded/releases/tag/v1.0",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/joyrider3774/znax_embedded"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://github.com/joyrider3774/znax_embedded/releases/download/v1.0/Vita_Znax.vpk",
         "rec": true
       }
     ]
@@ -8339,61 +8394,6 @@
     "si": "gh:1455772587",
     "su": "https://github.com/Paxrisen/Raptor-Vita-Port",
     "rp": "https://github.com/Paxrisen/Raptor-Vita-Port/releases/tag/Raptor-Vita-Port-1.5"
-  },
-  {
-    "id": "resident-evil-code-veronica-x",
-    "tid": "RECVX0001",
-    "n": "Resident Evil Code: Veronica X",
-    "d": "Port of Resident Evil: Code Veronica X for PSVita based off the decompilation of the PS2 version.",
-    "ld": "Port of Resident Evil: Code Veronica X for PSVita based off the decompilation of the PS2 version.",
-    "aids": [
-      "rinnegatamante"
-    ],
-    "cid": "ports",
-    "sids": [
-      "horror",
-      "action",
-      "shooter",
-      "strategy",
-      "source-port"
-    ],
-    "v": "1.5",
-    "vd": "2026-11-27",
-    "req": "- Install libshacccg.suprx in ur0:data/ (shader compiler).\n- If the shader compiler is missing or the game fails to start, try ShaRKF00D to extract/install it. ShaRKF00D requires PSM Runtime 2.01; PSM Runtime is not required when libshacccg.suprx is already valid.\n- ISO file of Resident Evil: Code Veronica X NTSC-U for PS2.",
-    "sz": 28870168,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/resident-evil-code-veronica-x-vita/resident-evil-code-veronica-x%20v1.5.vpk",
-        "sz": 28870168,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files Fixed",
-        "u": "https://archive.org/download/resident-evil-code-veronica-x-vita/Game%20Files%20for%20PSVA.zip",
-        "sz": 2147483648,
-        "xp": "ux0:data/",
-        "ips": [
-          "recvx"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/Rinnegatamante/recvx_vita"
-      }
-    ],
-    "ic": "https://archive.org/download/resident-evil-code-veronica-x-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/resident-evil-code-veronica-x-vita/shot0.png",
-      "https://archive.org/download/resident-evil-code-veronica-x-vita/shot1.png",
-      "https://archive.org/download/resident-evil-code-veronica-x-vita/shot2.png",
-      "https://archive.org/download/resident-evil-code-veronica-x-vita/shot3.png",
-      "https://archive.org/download/resident-evil-code-veronica-x-vita/shot4.png"
-    ]
   },
   {
     "id": "tidewater",
