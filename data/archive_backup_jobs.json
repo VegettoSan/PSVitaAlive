@@ -36,6 +36,18 @@
       "title_id": "VITAFORGE",
       "sha256": "86a29731f11c86f271088b9d9c0d1986a6bb99f4a6029be369e1ca4fe4f3156c",
       "md5": "9781b216f4b4f4962ceb6ab78b1ff9de"
+    },
+    "jill-ex": {
+      "version": "1.02",
+      "source_url": "https://github.com/JJXB/Jill-EX/releases/download/1.02/jill.vpk",
+      "archive_identifier": "psvitaalive-jill-ex",
+      "filename": "jill-ex v1.02.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-11T00:47:04+00:00",
+      "size_bytes": 1570876,
+      "title_id": "JILLEX001",
+      "sha256": "c24f00fca88015de746d13bebdd086db6fc123c0d3c030163702f422c06e6e69",
+      "md5": "033d9f24efa50e0b57fee8929509d897"
     }
   },
   "superseded": {
