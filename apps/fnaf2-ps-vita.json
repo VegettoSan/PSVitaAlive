@@ -35,6 +35,16 @@
       "n": "VPK",
       "u": "https://archive.org/download/psvitaalive-fnaf2-ps-vita/fnaf2-ps-vita%20v1.0.4.vpk",
       "rec": true
+    },
+    {
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/psvitaalive-fnaf2-ps-vita/Game%20Files%20for%20PSVA%20fnaf2.zip",
+      "sz": 89653248,
+      "xp": "ux0:data/",
+      "ips": [
+        "fnaf2"
+      ]
     }
   ]
 }
