@@ -76,7 +76,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/irxd/guitar-hero-vita/releases/download/v0.3.2/ghvita-v0.3.2.vpk",
+        "u": "https://archive.org/download/guitar-hero-ps2-ps-vita/gh-vita%20v0.3.2.vpk",
         "sz": 4537367,
         "rec": true
       },
@@ -193,7 +193,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/JJXB/Jill-EX/releases/download/1.02/jill.vpk",
+        "u": "https://archive.org/download/psvitaalive-jill-ex/jill-ex%20v1.02.vpk",
         "rec": true
       },
       {
@@ -232,7 +232,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/xesf/manhunt-releases/releases/download/v0.12.0/manhunt-v0.12.0-vita.vpk",
+        "u": "https://archive.org/download/manhunt-1-2-ps-vita-port/manhunt%20v0.12.0.vpk",
         "sz": 1924455,
         "rec": true
       },
@@ -322,7 +322,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Grarak/mh3-wii/releases/download/0.4/mh3-vita.vpk",
+        "u": "https://archive.org/download/monster-hunter-tri-ps-vita/monster-hunter-tri%20v0.4.vpk",
         "sz": 18883801,
         "rec": true
       },
@@ -479,7 +479,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/T64NCollection/T64V-Release/releases/download/v1.1/T64V_v1.1.vpk",
+        "u": "https://archive.org/download/psvitaalive-t64v/t64v%20v1.1.vpk",
         "rec": true,
         "sz": 474737
       },
@@ -572,7 +572,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/theheroGAC/UAE4ALL2-HD-VITA/releases/download/1.19/uae4all2hd.vpk",
+        "u": "https://archive.org/download/psvitaalive-uae4all2-hd-vita/uae4all2-hd-vita%20v1.19.vpk",
         "rec": true
       }
     ]
