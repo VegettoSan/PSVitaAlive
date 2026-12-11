@@ -11,10 +11,10 @@
   "sids": [
     "puzzle"
   ],
-  "v": "1.0",
-  "vd": "2026-12-04",
+  "v": "1.1",
+  "vd": "2026-12-10",
   "req": "Requires a homebrew-enabled Vita or PlayStation TV and a player-supplied compatible Japanese Tetris 64 ROM in ux0:/data/T64V/ (z64, v64 or n64). Multiplayer requires PlayStation TV and paired controllers.",
-  "sz": 465202,
+  "sz": 474737,
   "st": "Verified",
   "ic": "https://archive.org/download/psvitaalive-t64v/icon0.png",
   "ss": [
@@ -26,9 +26,9 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-t64v/t64v%20v1.0.vpk",
+      "u": "https://github.com/T64NCollection/T64V-Release/releases/download/v1.1/T64V_v1.1.vpk",
       "rec": true,
-      "sz": 465202
+      "sz": 474737
     },
     {
       "t": "Repository",
