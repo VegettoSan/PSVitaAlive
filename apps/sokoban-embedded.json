@@ -13,9 +13,9 @@
   ],
   "req": "- no data",
   "st": "Archive",
-  "v": "1.0",
-  "vd": "2026-11-29",
-  "sz": 140973,
+  "v": "1.1",
+  "vd": "2026-12-11",
+  "sz": 140968,
   "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/games.png",
   "ss": [
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/games.png"
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/joyrider3774/sokoban_embedded/releases/download/v1.0/Vita_Sokoban.vpk",
+      "u": "https://github.com/joyrider3774/sokoban_embedded/releases/download/v1.1/Vita_Sokoban.vpk",
       "rec": true
     }
   ]

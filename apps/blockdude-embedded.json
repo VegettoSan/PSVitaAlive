@@ -13,9 +13,9 @@
   ],
   "req": "- no data",
   "st": "Archive",
-  "v": "1.0",
-  "vd": "2026-11-29",
-  "sz": 136043,
+  "v": "1.1",
+  "vd": "2026-12-11",
+  "sz": 136042,
   "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/games.png",
   "ss": [
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/games.png"
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/joyrider3774/blockdude_embedded/releases/download/v1.0/Vita_Blockdude.vpk",
+      "u": "https://github.com/joyrider3774/blockdude_embedded/releases/download/v1.1/Vita_Blockdude.vpk",
       "rec": true
     }
   ]

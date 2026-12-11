@@ -14,17 +14,17 @@
     "strategy",
     "source-port"
   ],
-  "v": "0.3.0",
-  "vd": "2026-12-08",
+  "v": "0.4.0",
+  "vd": "2026-12-11",
   "req": "- libshacccg.suprx\n- Add your disc image. Copy your own ISO to ux0:data/kh1/kh1.iso. The EN VPK reads the English-patched ISO (or the Japanese one)\n-",
-  "sz": 4508877,
+  "sz": 4251241,
   "st": "Verified",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/kingdom-hearts-final-mix-ps2-ps-vita/KH_VITA_REMIX_EN_v0.3.0.vpk",
-      "sz": 4508877,
+      "u": "https://github.com/ShayVD/kh1-vita/releases/download/v0.4.0/KH-Vita-0.4.0.vpk",
+      "sz": 4251241,
       "rec": true
     },
     {

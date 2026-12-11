@@ -13,9 +13,9 @@
   ],
   "req": "- no data",
   "st": "Archive",
-  "v": "1.0",
-  "vd": "2026-11-29",
-  "sz": 95663,
+  "v": "1.1",
+  "vd": "2026-12-11",
+  "sz": 95647,
   "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/ports.png",
   "ss": [
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/ports.png"
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/joyrider3774/waternet_embedded/releases/download/v1.0/Vita_Waternet.vpk",
+      "u": "https://github.com/joyrider3774/waternet_embedded/releases/download/v1.1/Vita_Waternet.vpk",
       "rec": true
     }
   ]

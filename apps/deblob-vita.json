@@ -14,9 +14,9 @@
   ],
   "req": "- Use a homebrew-enabled PS Vita or PS TV and install the VPK.\n- Install the shader compiler with ShaRKBR33D at ur0:data/libshacccg.suprx.\n- Copy the Data folder from your own PC copy of de Blob to ux0:data/deblob/Data. Allow about 8 GB. Original game data is not included.\n- Recommended: PSVshell or another CPU clock plugin at 500 MHz. CapUnlocker is optional.\n- Optional: convert movies to MP4 with ffmpeg on a PC. New effects may stutter once while the shader cache is built.",
   "st": "Verified",
-  "v": "0.1.13",
-  "vd": "2026-12-07",
-  "sz": 3916914,
+  "v": "0.1.14",
+  "vd": "2026-12-11",
+  "sz": 3919017,
   "ic": "https://archive.org/download/psvitaalive-deblob-vita/media_1b2b301976817309e50ea52942742edfb365d4b57eab4f5263bccd6551b8831f.png",
   "su": "https://github.com/DR34M1FY/deblob-vita",
   "rp": "https://github.com/DR34M1FY/deblob-vita/releases/tag/v.0.1.13",
@@ -24,8 +24,8 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/DR34M1FY/deblob-vita/releases/download/v.0.1.13/de_blob_vita_v0.1.13.vpk",
-      "sz": 3916914,
+      "u": "https://github.com/DR34M1FY/deblob-vita/releases/download/v.0.1.14/de_blob_vita_v0.1.14.vpk",
+      "sz": 3919017,
       "rec": true
     },
     {
