@@ -15,9 +15,9 @@
   ],
   "req": "- Supported by the developer on retail firmware 3.60 and 3.65 with HENkaku Ensō.\n- Install the VPK, open Engram Installer, select Install or update Engram, and restart. Both Engram plugins are included; the installer backs up the previous taiHEN configuration.",
   "st": "Verified",
-  "v": "2.0",
-  "vd": "2026-12-07",
-  "sz": 1489973,
+  "v": "2.1",
+  "vd": "2026-12-11",
+  "sz": 1516633,
   "ic": "https://archive.org/download/psvitaalive-engram-installer/icon0.png",
   "su": "https://github.com/chazzarchibald-ops/engram-vita",
   "rp": "https://github.com/chazzarchibald-ops/engram-vita/releases/tag/2.0",
@@ -31,8 +31,8 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-engram-installer/engram-installer%20v2.0.vpk",
-      "sz": 1489973,
+      "u": "https://github.com/chazzarchibald-ops/engram-vita/releases/download/2.1/engram_installer.vpk",
+      "sz": 1516633,
       "rec": true
     }
   ]

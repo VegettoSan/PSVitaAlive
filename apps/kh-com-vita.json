@@ -13,9 +13,9 @@
   ],
   "req": "- Copy your own ROM dump to ux0:data/khcom/ (rom.gba or any .gba name):\n- it must end up at ur0:data/libshacccg.suprx. It is Sony software and is not distributed here.\n- functions the port needs, and the handler stays off with them. If ux0:tai/config.txt exists, taiHEN\n- Copy your own ROM dump of Kingdom Hearts: Chain of Memories to ux0:data/khcom/rom.gba\n- Your own ROM dump: Kingdom Hearts: Chain of Memories (USA), B8CE, SHA-1",
   "st": "Archive",
-  "v": "0.08.08-preview",
-  "vd": "2026-10-17",
-  "sz": 5055427,
+  "v": "0.9.0",
+  "vd": "2026-12-11",
+  "sz": 5046264,
   "ic": "https://archive.org/download/psvitaalive-kh-com-vita/icon0.png",
   "ss": [
     "https://archive.org/download/psvitaalive-kh-com-vita/shot_01.png"
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-kh-com-vita/kh-com-vita%20v0.08.08-preview.vpk",
+      "u": "https://github.com/ggdrn/KH_COM_VITA/releases/download/v0.9.0/khcom_v0.9.0.vpk",
       "rec": true
     }
   ]
