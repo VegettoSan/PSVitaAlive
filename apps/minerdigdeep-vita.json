@@ -13,9 +13,9 @@
   ],
   "req": "- Install MinerDigDeepVita.vpk with VitaShell on a HENkaku/taiHEN Vita (firmware 3.65 tested), copy your game file as above,\n- not an emulator and not the original code. No game data is included: you supply your own copy of the game, and the app\n- PS Vita with HENkaku and taiHEN (firmware 3.65 is the only one tested) and free space on ux0: for the converted data\n- Put the game file(s) in ux0:data/MinerDigDeepVita/ as above.",
   "st": "Archive",
-  "v": "00.03",
-  "vd": "2026-12-10",
-  "sz": 2683916,
+  "v": "00.04",
+  "vd": "2026-12-11",
+  "sz": 2684113,
   "ic": "https://archive.org/download/psvitaalive-minerdigdeep-vita/icon0.png",
   "ss": [
     "https://archive.org/download/psvitaalive-minerdigdeep-vita/shot_01.png"
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-minerdigdeep-vita/minerdigdeep-vita%20v00.03.vpk",
+      "u": "https://github.com/vitaslop/MinerDigDeep-Vita/releases/download/v00.04/MinerDigDeepVita-00.04.vpk",
       "rec": true
     }
   ]

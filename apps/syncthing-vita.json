@@ -14,9 +14,9 @@
   ],
   "req": "- You need a PS Vita (or PS TV) running homebrew (HENkaku / Ensō), with Enable Unsafe\n- Homebrew turned on in HENkaku Settings: the app needs full homebrew permissions to read",
   "st": "Archive",
-  "v": "0.2.0",
-  "vd": "2026-11-24",
-  "sz": 1444248,
+  "v": "0.3.0",
+  "vd": "2026-12-11",
+  "sz": 1441502,
   "ic": "https://archive.org/download/psvitaalive-syncthing-vita/icon0.png",
   "ss": [
     "https://archive.org/download/psvitaalive-syncthing-vita/shot_01.png"
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-syncthing-vita/syncthing-vita%20v0.2.0.vpk",
+      "u": "https://github.com/GeoffreyMetais/syncthing-vita/releases/download/v0.3.0/SYNCTHING.vpk",
       "rec": true
     }
   ]
