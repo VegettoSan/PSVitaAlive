@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/duke-nukem-advance-tc-vita/99702dfbdaa8214634e331a05749b354807d760cc7e986b2c0119bd534a9bbb7.png": "shot_01.png"
   },
   "attempted": [
-    "duke-nukem-advance-tc-vita v1.0.vpk"
+    "duke-nukem-advance-tc-vita v1.0.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-12T02:34:41+00:00",
