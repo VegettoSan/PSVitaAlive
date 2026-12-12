@@ -13254,13 +13254,13 @@
     "v": "1.0.1",
     "vd": "2026-11-12",
     "sz": 5638624,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/chess-online-vita/c6479cc1ff72bf495a09b159535c797cdadf296c80cb198065b381ad30266250.png",
+    "ic": "https://archive.org/download/psvitaalive-chess-online-vita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/chess-online-vita/e0a39a63c46d095f9f830a5d4946f329947ae593f31f4e4b2b948992c5864547.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/chess-online-vita/18e6e1325154d07e22a1065980a4cfd16cb265958e94b99336899b72be9092ac.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/chess-online-vita/ac07799908c6fd0ae2d219332503cf71eeb946a0538bef4ecb3b5c87260e56fc.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/chess-online-vita/7f6ab31982defdb319457babeed7d7ac01d8bacf19da8906e8cfe99995f5d55c.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/chess-online-vita/98d03021eb55e9cc7481868d574448656db34b6f6e1f58a3561a6d23387f1ae2.png"
+      "https://archive.org/download/psvitaalive-chess-online-vita/shot_01.png",
+      "https://archive.org/download/psvitaalive-chess-online-vita/shot_02.png",
+      "https://archive.org/download/psvitaalive-chess-online-vita/shot_03.png",
+      "https://archive.org/download/psvitaalive-chess-online-vita/shot_04.png",
+      "https://archive.org/download/psvitaalive-chess-online-vita/shot_05.png"
     ],
     "sn": "Orbit",
     "si": "gh:1455671108",
@@ -13275,7 +13275,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/flowoverflow/chess-online-vita/releases/download/v1.0.1/ChessOnline-1.0.1.vpk",
+        "u": "https://archive.org/download/psvitaalive-chess-online-vita/chess-online-vita%20v1.0.1.vpk",
         "rec": true
       }
     ]
