@@ -159,10 +159,10 @@
     "v": "0.0.2",
     "vd": "2026-12-12",
     "sz": 7744533,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-dot-hack-imoq/b2d3bc06d27f72efa37015679889845c8db8f99edcda088876d934d398823d17.png",
+    "ic": "https://archive.org/download/psvitaalive-vita-dot-hack-imoq/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-dot-hack-imoq/367c07e891d5256d065f1e18b9cddececc9470e1f120d425201ed1d0770386ce.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-dot-hack-imoq/e190e32351069f7d40a664d237ddef119d28ace662770d3685391e0bdac7e703.png"
+      "https://archive.org/download/psvitaalive-vita-dot-hack-imoq/shot_01.png",
+      "https://archive.org/download/psvitaalive-vita-dot-hack-imoq/shot_02.png"
     ],
     "sn": "Orbit",
     "si": "gh:1488882206",
@@ -177,7 +177,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Palidino/vita-dot-hack-imoq/releases/download/v0.0.2/Infection.vpk",
+        "u": "https://archive.org/download/psvitaalive-vita-dot-hack-imoq/vita-dot-hack-imoq%20v0.0.2.vpk",
         "rec": true
       }
     ]
