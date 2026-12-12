@@ -48,6 +48,18 @@
       "title_id": "NFSCVITA0",
       "sha256": "c82ee0e7ef9590a7234ceff25a6a2c071f18598856b089ff93650eb37ba67458",
       "md5": "d9766eceb0a7455d7bf030cb30a27f22"
+    },
+    "brewstorevita": {
+      "version": "1.05",
+      "source_url": "https://github.com/theheroGAC/BrewStoreVita/releases/download/1.05/BrewStoreVita.vpk",
+      "archive_identifier": "psvitaalive-brewstorevita",
+      "filename": "brewstorevita v1.05.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-12T14:51:26+00:00",
+      "size_bytes": 5695738,
+      "title_id": "BREWSVITA",
+      "sha256": "b707f67a7bb2cd05a09de67640be84351bc20fe6e468343c750d837f7dd9899d",
+      "md5": "9264ac7f860f06f35f84043c5cdabcf2"
     }
   },
   "superseded": {
