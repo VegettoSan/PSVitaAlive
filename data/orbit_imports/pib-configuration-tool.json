@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "app_id": "pib-configuration-tool",
+  "candidate_key": "gh:308511903",
+  "repo": "SonicMastr/PIB-Configuration-Tool",
+  "tag": "1.10",
+  "sha256": "b280d4ccc154d024d7f4434f96cd9290d50481535c1056ff151553a0ea5d7611"
+}

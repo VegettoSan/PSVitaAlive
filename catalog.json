@@ -142,6 +142,47 @@
     ]
   },
   {
+    "id": "vita-dot-hack-imoq",
+    "tid": "DHACK0003",
+    "n": "Infection",
+    "d": ".Hack IMOQ series ported to PS Vita",
+    "ld": "A native PlayStation Vita port of **.hack//Infection** (PS2, 2002), played from your own copy of the game.",
+    "aids": [
+      "palidino"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- libshacccg.suprx at ur0:data/libshacccg.suprx, which vitaGL needs to\n- Copy your disc image to ux0:data/dothack/infection.iso with VitaShell",
+    "st": "Archive",
+    "v": "0.0.2",
+    "vd": "2026-12-12",
+    "sz": 7744533,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-dot-hack-imoq/b2d3bc06d27f72efa37015679889845c8db8f99edcda088876d934d398823d17.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-dot-hack-imoq/367c07e891d5256d065f1e18b9cddececc9470e1f120d425201ed1d0770386ce.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-dot-hack-imoq/e190e32351069f7d40a664d237ddef119d28ace662770d3685391e0bdac7e703.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1488882206",
+    "su": "https://github.com/Palidino/vita-dot-hack-imoq",
+    "rp": "https://github.com/Palidino/vita-dot-hack-imoq/releases/tag/v0.0.2",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Palidino/vita-dot-hack-imoq"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Palidino/vita-dot-hack-imoq/releases/download/v0.0.2/Infection.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "blips-embedded",
     "tid": "JOYR00002",
     "n": "Blips",
@@ -37480,6 +37521,46 @@
     "ua": "2026-08-13T15:34:48.413165+00:00"
   },
   {
+    "id": "tensy",
+    "tid": "OZXA00010",
+    "n": "Tensy",
+    "d": "Select numbers that sum to ten",
+    "ld": "A simple but addictive puzzle game. Your mission is to match numbers such that they add up to 10. Simply click and drag with your mouse or tap and drag on mobile to make a selection and make sure the numbers add up to 10!",
+    "aids": [
+      "rollerozxa"
+    ],
+    "cid": "games",
+    "sids": [
+      "puzzle"
+    ],
+    "req": "- no data",
+    "st": "Legacy",
+    "v": "rolling (pre-release)",
+    "vd": "2025-03-02",
+    "sz": 1506775,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/tensy/a142c4a41352dd3dc9745f63371504b398bd12206460f1491a7c300a028d8eaf.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/tensy/8d98dedde65ac5379854a6fe133fcfe620c8f27d047523fb189a596a98fd44f0.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:857137501",
+    "su": "https://github.com/rollerozxa/tensy",
+    "rp": "https://github.com/rollerozxa/tensy/releases/tag/rolling",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/rollerozxa/tensy"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/rollerozxa/tensy/releases/download/rolling/tensy-vita.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "bugdom",
     "tid": "BGDM00099",
     "n": "Bugdom",
@@ -40670,6 +40751,47 @@
     "su": "https://github.com/Grimiku/Cradle-Song-Vita",
     "rp": "https://github.com/Grimiku/Cradle-Song-Vita",
     "ua": "2026-08-13T15:34:48.438814+00:00"
+  },
+  {
+    "id": "funkynfrank-vita",
+    "tid": "FUNKNFRAN",
+    "n": "FunkynFrank-Vita",
+    "d": "Twin-stick shooter port for the PS Vita",
+    "ld": "This is a port of Funky n Frank for the PS Vita.",
+    "aids": [
+      "soultiegames"
+    ],
+    "cid": "ports",
+    "sids": [
+      "shooter"
+    ],
+    "req": "- no data",
+    "st": "Legacy",
+    "v": "psVita",
+    "vd": "2024-06-01",
+    "sz": 39111289,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/funkynfrank-vita/04dc5a1ab2e44bb6aeee7b0bdbceb9bfe04a73eed21c06ec4a0c95860c660e05.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/funkynfrank-vita/d7f44105e0af4580af08415b630a9c5593315d498b559f341e25a5a6ff6d3d06.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/funkynfrank-vita/d1bbc35de55002f27a2aa2b8e40073f96b01c48bbbb64d3cb31404006ddb8075.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:809093998",
+    "su": "https://github.com/SoulTieGames/FunkynFrank-Vita",
+    "rp": "https://github.com/SoulTieGames/FunkynFrank-Vita/releases/tag/psVita",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/SoulTieGames/FunkynFrank-Vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/SoulTieGames/FunkynFrank-Vita/releases/download/psVita/FunkynFrank_Vita1.0.VPK",
+        "rec": true
+      }
+    ]
   },
   {
     "id": "gnomopolis",
@@ -46156,6 +46278,46 @@
     "su": "https://github.com/Rinnegatamante/jftekwar",
     "rp": "https://www.psx-place.com/threads/release-jftekwar-vita-port-of-william-shatners-tekwar-for-psvita.41142/",
     "ua": "2026-08-13T15:34:48.485509+00:00"
+  },
+  {
+    "id": "psp2etoi",
+    "tid": "SKGPP2E2I",
+    "n": "psp2etoi",
+    "d": "A tool to manage PlayStation Vita/TV's Unique Device Identifiers",
+    "ld": "Unique Device Identifiers manager for PlayStation Vita/TV",
+    "aids": [
+      "skgleba"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "backup"
+    ],
+    "req": "- The target Playstation Vita/TV console should be running release firmware version 3.65 of type CEX/DEX/TOOL/CFT\n- The target Playstation Vita/TV console must be running firmware version between (including) 3.60 and 3.74\n- Copy out the backup files from ux0:data/psp2etoi/. Store them in multiple copies on separate storages\n- Place a configuration file as ux0:data/psp2etoi/input.req\n- Place the input configuration file as ux0:data/psp2etoi/input.cfg",
+    "st": "Legacy",
+    "v": "1.0.0",
+    "vd": "2023-07-13",
+    "sz": 69698,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/psp2etoi/507946ed64dd313f2127ae5254258e32df5ef5c24637d575ed9eaabb313ed381.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/psp2etoi/3c45f5ad0cc431b89833f82f7181953acaee5b4a3ab27671ea5a4d2723b0072c.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:532088720",
+    "su": "https://github.com/SKGleba/psp2etoi",
+    "rp": "https://github.com/SKGleba/psp2etoi/releases/tag/v1.0.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/SKGleba/psp2etoi"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/SKGleba/psp2etoi/releases/download/v1.0.0/psp2etoi.vpk",
+        "rec": true
+      }
+    ]
   },
   {
     "id": "prototype-vita",
@@ -60731,6 +60893,47 @@
     "su": "https://github.com/ammeir/hurrican",
     "rp": "https://github.com/ammeir/hurrican/releases",
     "ua": "2026-08-13T15:34:48.596156+00:00"
+  },
+  {
+    "id": "pib-configuration-tool",
+    "tid": "PIGS00001",
+    "n": "PIB Configuration Tool",
+    "d": "Installer and Configuration Tool for Pigs in a Blanket",
+    "ld": "Installer and Configuration Tool for Pigs in a Blanket on the PSVita",
+    "aids": [
+      "sonicmastr"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "installer"
+    ],
+    "req": "- no data",
+    "st": "Legacy",
+    "v": "1.10",
+    "vd": "2021-01-31",
+    "sz": 2011113,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pib-configuration-tool/3dadb19fd7555bf89c2d9e142e06092bef354fc791457a020a89c18c979d334b.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pib-configuration-tool/d2b8d5b1a7b99f8de1bde164f46469ae0312585ed36dc559d9180cd228e9558a.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pib-configuration-tool/39883a3d41c9b86d90ad628c6c1d310ce9685a28a9ad1d86c0084b76b0f0a9a7.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:308511903",
+    "su": "https://github.com/SonicMastr/PIB-Configuration-Tool",
+    "rp": "https://github.com/SonicMastr/PIB-Configuration-Tool/releases/tag/1.10",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/SonicMastr/PIB-Configuration-Tool"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/SonicMastr/PIB-Configuration-Tool/releases/download/1.10/PIBConfig.vpk",
+        "rec": true
+      }
+    ]
   },
   {
     "id": "lapy-games-collection",

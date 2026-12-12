@@ -1,0 +1,40 @@
+{
+  "id": "psp2etoi",
+  "tid": "SKGPP2E2I",
+  "n": "psp2etoi",
+  "d": "A tool to manage PlayStation Vita/TV's Unique Device Identifiers",
+  "ld": "Unique Device Identifiers manager for PlayStation Vita/TV",
+  "aids": [
+    "skgleba"
+  ],
+  "cid": "utilities",
+  "sids": [
+    "backup"
+  ],
+  "req": "- The target Playstation Vita/TV console should be running release firmware version 3.65 of type CEX/DEX/TOOL/CFT\n- The target Playstation Vita/TV console must be running firmware version between (including) 3.60 and 3.74\n- Copy out the backup files from ux0:data/psp2etoi/. Store them in multiple copies on separate storages\n- Place a configuration file as ux0:data/psp2etoi/input.req\n- Place the input configuration file as ux0:data/psp2etoi/input.cfg",
+  "st": "Legacy",
+  "v": "1.0.0",
+  "vd": "2023-07-13",
+  "sz": 69698,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/psp2etoi/507946ed64dd313f2127ae5254258e32df5ef5c24637d575ed9eaabb313ed381.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/psp2etoi/3c45f5ad0cc431b89833f82f7181953acaee5b4a3ab27671ea5a4d2723b0072c.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:532088720",
+  "su": "https://github.com/SKGleba/psp2etoi",
+  "rp": "https://github.com/SKGleba/psp2etoi/releases/tag/v1.0.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/SKGleba/psp2etoi"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/SKGleba/psp2etoi/releases/download/v1.0.0/psp2etoi.vpk",
+      "rec": true
+    }
+  ]
+}
