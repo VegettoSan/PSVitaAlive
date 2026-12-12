@@ -2,8 +2,8 @@
   "id": "vibe-ps-vita-music-player",
   "tid": "VIBE00001",
   "n": "Vibe",
-  "d": "A lightweight native homebrew music player for the PlayStation Vita (tuned for the PCH-1000 OLED), with three animated skins, portrait and landscape layouts, background playback and an aggressive battery policy.",
-  "ld": "A lightweight native homebrew music player for the PlayStation Vita (tuned for the PCH-1000 OLED), with three animated skins, portrait and landscape layouts, background playback and an aggressive battery policy.",
+  "d": "Offline music player with gapless playback, playlists, a 10-band equalizer and headphone crossfeed.",
+  "ld": "Play MP3, Ogg Vorbis, FLAC and WAV files in portrait or landscape. Browse CUE albums by track, open local M3U/M3U8 playlists and adjust bass, clarity and stereo width.\n\nUse SELECT to blank the display. With screen-off controls enabled, L/R skip tracks without waking the screen. Wake to see the current track and press START to unlock. With controls disabled, wake returns directly to your previous page.\n\nTap the Xeno eye to cycle six visualizations. In Settings, hold L + R + SELECT for three seconds for TPS-L2 mode, or tap the About version ten times for Engineering Mode and Analog Warmth.",
   "aids": [
     "disp06"
   ],
@@ -11,19 +11,21 @@
   "sids": [
     "music-player"
   ],
-  "req": "- Grab vibe.vpk from Releases (https://github.com/disp06/vibe-ps-vita-music-player/releases/latest), copy it to the Vita and install it with VitaShell (HENkaku/Enso).\n- Put music anywhere on ux0: or uma0: — ux0:music opens first.",
+  "req": "HENkaku or Enso. Put music on ux0: or uma0:. Vibe opens ux0:music first. No additional data files are required.",
   "st": "Archive",
-  "v": "1.1.0",
-  "vd": "2026-11-26",
-  "sz": 2161064,
+  "v": "1.45",
+  "vd": "2026-12-12",
+  "sz": 2159919,
   "ic": "https://archive.org/download/psvitaalive-vibe-ps-vita-music-player/icon0.png",
   "ss": [
-    "https://archive.org/download/psvitaalive-vibe-ps-vita-music-player/shot_01.png"
+    "https://archive.org/download/psvitaalive-vibe-ps-vita-music-player/shot_01.png",
+    "https://raw.githubusercontent.com/disp06/vibe-ps-vita-music-player/v1.45/docs/xeno_landscape_playing_dark.png",
+    "https://raw.githubusercontent.com/disp06/vibe-ps-vita-music-player/v1.45/docs/tape_landscape_playing_dark.png"
   ],
   "sn": "Orbit",
   "si": "gh:1462890324",
   "su": "https://github.com/disp06/vibe-ps-vita-music-player",
-  "rp": "https://github.com/disp06/vibe-ps-vita-music-player/releases/tag/v1.1.0",
+  "rp": "https://github.com/disp06/vibe-ps-vita-music-player/releases/tag/v1.45",
   "l": [
     {
       "t": "Repository",
@@ -33,7 +35,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-vibe-ps-vita-music-player/vibe-ps-vita-music-player%20v1.1.0.vpk",
+      "u": "https://github.com/disp06/vibe-ps-vita-music-player/releases/download/v1.45/vibe.vpk",
       "rec": true
     }
   ]
