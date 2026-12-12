@@ -1,0 +1,43 @@
+{
+  "id": "otakio",
+  "tid": "OTAK00001",
+  "n": "Otakio",
+  "d": "Manga reader for the PS Vita: library, reader, offline downloads, CBZ import and Lua source extensions",
+  "ld": "Sources are small Lua files published in an *extension repository* (an `index.json` plus `.lua` files). The project's repository is **Garryth69/otakio-extensions**, kept separate from the app.",
+  "aids": [
+    "garryth69"
+  ],
+  "cid": "utilities",
+  "sids": [
+    "ebook-reader"
+  ],
+  "req": "- Your data lives in ux0:data/otakio/ and is kept when you install a new version on top.\n- copy a .lua extension to ux0:data/otakio/extensions/manual/ and it loads on the next start, labelled Manual;\n- If the install can't be done inside the app, the VPK is left in ux0:data/otakio/vpk/ to install with VitaShell.",
+  "st": "Archive",
+  "v": "1.1.6",
+  "vd": "2026-11-24",
+  "sz": 12467147,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/otakio/0675496db5b9a7a6d78f19b4a372faf7b76787f0b223a5d3c2cdd4c2257ad3a2.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/otakio/3e468ad4f23f9e69e551b7a7e7d3315dd2a3401ab925f9a588e3062fe885f2a1.jpg",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/otakio/89023e92b0539fb90aa3c2d3bffc3aa80dc9faed0dfe709ace841f4a099b6136.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/otakio/2a095c64d49c584b23f18f532d97c424d3b4c69f7152beef29dac93f5c5a5b9b.jpg",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/otakio/06e542d730ae736e914476f5cf9164f8ea70e0d570d337d5549885f22fb87882.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1444796693",
+  "su": "https://github.com/Garryth69/otakio",
+  "rp": "https://github.com/Garryth69/otakio/releases/tag/v1.1.6",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/Garryth69/otakio"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/Garryth69/otakio/releases/download/v1.1.6/Otakio-1.1.6.vpk",
+      "rec": true
+    }
+  ]
+}

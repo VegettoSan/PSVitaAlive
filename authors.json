@@ -3862,6 +3862,21 @@
     "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
   },
   {
+    "id": "flowoverflow",
+    "n": "flowoverflow",
+    "b": "Developer",
+    "av": "https://avatars.githubusercontent.com/u/115596441?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/flowoverflow",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "fobti-interactive",
     "n": "FobTi interactive",
     "av": "https://avatars.fastly.steamstatic.com/6658c0f842deccf58cdd61da8f246812d5f89382_full.jpg",
@@ -4126,6 +4141,21 @@
       }
     ],
     "ic": "https://github.com/gamblore.png"
+  },
+  {
+    "id": "garryth69",
+    "n": "Garry69",
+    "b": "Developer",
+    "av": "https://avatars.githubusercontent.com/u/341015106?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Garryth69",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
   },
   {
     "id": "gavwalsh15",

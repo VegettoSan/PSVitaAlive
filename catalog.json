@@ -9132,6 +9132,49 @@
     ]
   },
   {
+    "id": "otakio",
+    "tid": "OTAK00001",
+    "n": "Otakio",
+    "d": "Manga reader for the PS Vita: library, reader, offline downloads, CBZ import and Lua source extensions",
+    "ld": "Sources are small Lua files published in an *extension repository* (an `index.json` plus `.lua` files). The project's repository is **Garryth69/otakio-extensions**, kept separate from the app.",
+    "aids": [
+      "garryth69"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "ebook-reader"
+    ],
+    "req": "- Your data lives in ux0:data/otakio/ and is kept when you install a new version on top.\n- copy a .lua extension to ux0:data/otakio/extensions/manual/ and it loads on the next start, labelled Manual;\n- If the install can't be done inside the app, the VPK is left in ux0:data/otakio/vpk/ to install with VitaShell.",
+    "st": "Archive",
+    "v": "1.1.6",
+    "vd": "2026-11-24",
+    "sz": 12467147,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/otakio/0675496db5b9a7a6d78f19b4a372faf7b76787f0b223a5d3c2cdd4c2257ad3a2.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/otakio/3e468ad4f23f9e69e551b7a7e7d3315dd2a3401ab925f9a588e3062fe885f2a1.jpg",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/otakio/89023e92b0539fb90aa3c2d3bffc3aa80dc9faed0dfe709ace841f4a099b6136.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/otakio/2a095c64d49c584b23f18f532d97c424d3b4c69f7152beef29dac93f5c5a5b9b.jpg",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/otakio/06e542d730ae736e914476f5cf9164f8ea70e0d570d337d5549885f22fb87882.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1444796693",
+    "su": "https://github.com/Garryth69/otakio",
+    "rp": "https://github.com/Garryth69/otakio/releases/tag/v1.1.6",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Garryth69/otakio"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Garryth69/otakio/releases/download/v1.1.6/Otakio-1.1.6.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "ps-rescue-app",
     "tid": "VBDG00001",
     "n": "VitaBootDiag",
@@ -13191,6 +13234,50 @@
       "https://archive.org/download/zombiewood-ps-vita-port/shot0.png",
       "https://archive.org/download/zombiewood-ps-vita-port/shot1.png",
       "https://archive.org/download/zombiewood-ps-vita-port/shot2.png"
+    ]
+  },
+  {
+    "id": "chess-online-vita",
+    "tid": "CHESSONL1",
+    "n": "Chess Online",
+    "d": "Unofficial PS Vita chess app: its own engine, guest games on the Coolmath Games chess server, lessons, statistics, 18 languages",
+    "ld": "An unofficial homebrew chess app for the PlayStation Vita. Play the computer offline, or play people online as a guest.",
+    "aids": [
+      "flowoverflow"
+    ],
+    "cid": "games",
+    "sids": [
+      "board"
+    ],
+    "req": "- no data",
+    "st": "Archive",
+    "v": "1.0.1",
+    "vd": "2026-11-12",
+    "sz": 5638624,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/chess-online-vita/c6479cc1ff72bf495a09b159535c797cdadf296c80cb198065b381ad30266250.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/chess-online-vita/e0a39a63c46d095f9f830a5d4946f329947ae593f31f4e4b2b948992c5864547.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/chess-online-vita/18e6e1325154d07e22a1065980a4cfd16cb265958e94b99336899b72be9092ac.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/chess-online-vita/ac07799908c6fd0ae2d219332503cf71eeb946a0538bef4ecb3b5c87260e56fc.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/chess-online-vita/7f6ab31982defdb319457babeed7d7ac01d8bacf19da8906e8cfe99995f5d55c.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/chess-online-vita/98d03021eb55e9cc7481868d574448656db34b6f6e1f58a3561a6d23387f1ae2.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1455671108",
+    "su": "https://github.com/flowoverflow/chess-online-vita",
+    "rp": "https://github.com/flowoverflow/chess-online-vita/releases/tag/v1.0.1",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/flowoverflow/chess-online-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/flowoverflow/chess-online-vita/releases/download/v1.0.1/ChessOnline-1.0.1.vpk",
+        "rec": true
+      }
     ]
   },
   {
@@ -17546,6 +17633,46 @@
       "https://archive.org/download/batman-arkham-city-lockdown-ps-vita/shot0.png",
       "https://archive.org/download/batman-arkham-city-lockdown-ps-vita/shot1.png",
       "https://archive.org/download/batman-arkham-city-lockdown-ps-vita/shot2.png"
+    ]
+  },
+  {
+    "id": "duke-nukem-advance-tc-vita",
+    "tid": "DNAV00001",
+    "n": "Duke Nukem Advance",
+    "d": "Play the whole Game Boy Advance campaign of Duke Nukem Advance on your PS Vita.",
+    "ld": "Play the whole Game Boy Advance campaign of Duke Nukem Advance on your PS Vita.",
+    "aids": [
+      "shayvd"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- No game data is included. You need:\n- Put DUKE3D.GRP and the DNA4PC folder in ux0:data/dna/, so that ux0:data/dna/DNA4PC/EDUKE.CON exists.\n- Put DUKE3D.GRP and the DNA4PC folder in ux0:data/dna/.\n- ux0:VPK/), open it in VitaShell and press Cross to install it. A\n- Copy the game data so the folder looks like this:\n- ux0:data/dna/DNA4PC/EDUKE.CON. If you have\n- still go to ux0:data/dna/, and anything you put in ux0:data/dna/DNA4PC/",
+    "st": "Archive",
+    "v": "1.0",
+    "vd": "2026-10-29",
+    "sz": 3189594,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/duke-nukem-advance-tc-vita/a17e10854f857cb76b3840b8d4a87554a39e2a974dce69f42a1cd912a2820fc3.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/duke-nukem-advance-tc-vita/99702dfbdaa8214634e331a05749b354807d760cc7e986b2c0119bd534a9bbb7.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1437167584",
+    "su": "https://github.com/ShayVD/duke-nukem-advance-tc-vita",
+    "rp": "https://github.com/ShayVD/duke-nukem-advance-tc-vita/releases/tag/v1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/ShayVD/duke-nukem-advance-tc-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/ShayVD/duke-nukem-advance-tc-vita/releases/download/v1.0/dna-vita.vpk",
+        "rec": true
+      }
     ]
   },
   {
