@@ -1,5 +1,147 @@
 [
   {
+    "id": "brewstorevita",
+    "tid": "BREWSVITA",
+    "n": "BrewStore",
+    "d": "A homebrew store front-end for the PlayStation Vita that browses the Brewology catalog directly on the console.",
+    "ld": "A homebrew store front-end for the PlayStation Vita that browses the Brewology catalog directly on the console.",
+    "aids": [
+      "theherogac"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "homebrew-store"
+    ],
+    "req": "- no data",
+    "st": "Archive",
+    "v": "1.05",
+    "vd": "2026-12-12",
+    "sz": 5695738,
+    "ic": "https://archive.org/download/psvitaalive-brewstorevita/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-brewstorevita/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1478153895",
+    "su": "https://github.com/theheroGAC/BrewStoreVita",
+    "rp": "https://github.com/theheroGAC/BrewStoreVita/releases/tag/1.02",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/theheroGAC/BrewStoreVita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/theheroGAC/BrewStoreVita/releases/download/1.05/BrewStoreVita.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "dementoforvita",
+    "tid": "HGRD00001",
+    "n": "Haunting Ground",
+    "d": "Unofficial PS Vita port of Haunting Ground (PS2), built on OpenHuey. No game data included: requires your own USA copy (DATA.CVM + SLUS_210.75). Beta.",
+    "ld": "Port experimental (beta) de Haunting Ground (PS2) para o PS Vita, feito sobre o OpenHuey (GPL-3). **Nenhum dado do jogo vem junto**: você precisa da sua própria cópia do jogo (versão americana, SLUS-21075).",
+    "aids": [
+      "fenixfelix"
+    ],
+    "cid": "ports",
+    "sids": [
+      "source-port",
+      "horror",
+      "other"
+    ],
+    "v": "0.2.0-beta",
+    "vd": "2026-12-12",
+    "req": "- ⚠️ No game data included. You need your own copy of the game (USA, SLUS-21075).\n- From your own game ISO, copy to ux0:data/hg/:\n- No game data included. Put your own DATA.CVM and SLUS_210.75 (USA disc) in ux0:data/hg/",
+    "sz": 3155571,
+    "st": "Archive",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/fenixfelix/DEMENTOforVITA/releases/download/v0.2.0-beta/HauntingGround_Vita_v0.2.0-beta.vpk",
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/psvitaalive-dementoforvita/Game%20Files%20for%20PSVA%20hg.zip",
+        "sz": 1610612736,
+        "xp": "ux0:data/",
+        "ips": [
+          "hg"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/fenixfelix/DEMENTOforVITA"
+      }
+    ],
+    "ic": "https://archive.org/download/psvitaalive-dementoforvita/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-dementoforvita/shot_01.png",
+      "https://archive.org/download/psvitaalive-dementoforvita/shot_02.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1476210074",
+    "su": "https://github.com/fenixfelix/DEMENTOforVITA",
+    "rp": "https://github.com/fenixfelix/DEMENTOforVITA/releases/tag/v0.1.0-beta"
+  },
+  {
+    "id": "manhunt",
+    "tid": "MHRE00001",
+    "n": "Manhunt",
+    "d": "Builds of an unofficial, from-scratch reimplementation of the engine of Manhunt (2003) for macOS and the PS Vita.",
+    "ld": "Builds of an unofficial, from-scratch reimplementation of the engine of Manhunt (2003) for macOS and the PS Vita.",
+    "aids": [
+      "xesf"
+    ],
+    "cid": "ports",
+    "sids": [
+      "action",
+      "strategy",
+      "engine-port"
+    ],
+    "v": "0.13.1",
+    "vd": "2026-12-12",
+    "req": "- The first start compiles nothing if the shipped shaders match; otherwise it needs libshacccg.suprx in ur0:data/ (the same file other homebrew ports use).",
+    "sz": 1973855,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/xesf/manhunt-releases/releases/download/v0.13.1/manhunt-v0.13.1-vita.vpk",
+        "sz": 1973855,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/manhunt-1-2-ps-vita-port/Game%20Files%20for%20PSVA.zip",
+        "sz": 2040109466,
+        "xp": "ux0:data/",
+        "ips": [
+          "manhunt"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/xesf/manhunt-releases"
+      }
+    ],
+    "ic": "https://archive.org/download/manhunt-1-2-ps-vita-port/icon0.png",
+    "ss": [
+      "https://archive.org/download/manhunt-1-2-ps-vita-port/shot.png"
+    ]
+  },
+  {
     "id": "blips-embedded",
     "tid": "JOYR00002",
     "n": "Blips",
@@ -123,59 +265,6 @@
     "ss": [
       "https://archive.org/download/psvitaalive-deblob-vita/media_1b2b301976817309e50ea52942742edfb365d4b57eab4f5263bccd6551b8831f.png"
     ]
-  },
-  {
-    "id": "dementoforvita",
-    "tid": "HGRD00001",
-    "n": "Haunting Ground",
-    "d": "Unofficial PS Vita port of Haunting Ground (PS2), built on OpenHuey. No game data included: requires your own USA copy (DATA.CVM + SLUS_210.75). Beta.",
-    "ld": "Port experimental (beta) de Haunting Ground (PS2) para o PS Vita, feito sobre o OpenHuey (GPL-3). **Nenhum dado do jogo vem junto**: você precisa da sua própria cópia do jogo (versão americana, SLUS-21075).",
-    "aids": [
-      "fenixfelix"
-    ],
-    "cid": "ports",
-    "sids": [
-      "source-port",
-      "horror",
-      "other"
-    ],
-    "v": "0.1.2-beta",
-    "vd": "2026-12-11",
-    "req": "- ⚠️ No game data included. You need your own copy of the game (USA, SLUS-21075).\n- From your own game ISO, copy to ux0:data/hg/:\n- No game data included. Put your own DATA.CVM and SLUS_210.75 (USA disc) in ux0:data/hg/",
-    "sz": 3151289,
-    "st": "Archive",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-dementoforvita/dementoforvita%20v0.1.2-beta.vpk",
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/psvitaalive-dementoforvita/Game%20Files%20for%20PSVA%20hg.zip",
-        "sz": 1610612736,
-        "xp": "ux0:data/",
-        "ips": [
-          "hg"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/fenixfelix/DEMENTOforVITA"
-      }
-    ],
-    "ic": "https://archive.org/download/psvitaalive-dementoforvita/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-dementoforvita/shot_01.png",
-      "https://archive.org/download/psvitaalive-dementoforvita/shot_02.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1476210074",
-    "su": "https://github.com/fenixfelix/DEMENTOforVITA",
-    "rp": "https://github.com/fenixfelix/DEMENTOforVITA/releases/tag/v0.1.0-beta"
   },
   {
     "id": "engram-installer",
@@ -500,55 +589,6 @@
     "ic": "https://archive.org/download/kingdom-hearts-final-mix-ps2-ps-vita/icon0.png",
     "ss": [
       "https://archive.org/download/kingdom-hearts-final-mix-ps2-ps-vita/shot0.png"
-    ]
-  },
-  {
-    "id": "manhunt",
-    "tid": "MHRE00001",
-    "n": "Manhunt",
-    "d": "Builds of an unofficial, from-scratch reimplementation of the engine of Manhunt (2003) for macOS and the PS Vita.",
-    "ld": "Builds of an unofficial, from-scratch reimplementation of the engine of Manhunt (2003) for macOS and the PS Vita.",
-    "aids": [
-      "xesf"
-    ],
-    "cid": "ports",
-    "sids": [
-      "action",
-      "strategy",
-      "engine-port"
-    ],
-    "v": "0.13.0",
-    "vd": "2026-12-11",
-    "req": "- The first start compiles nothing if the shipped shaders match; otherwise it needs libshacccg.suprx in ur0:data/ (the same file other homebrew ports use).",
-    "sz": 1973900,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/manhunt-1-2-ps-vita-port/manhunt%20v0.13.0.vpk",
-        "sz": 1973900,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/manhunt-1-2-ps-vita-port/Game%20Files%20for%20PSVA.zip",
-        "sz": 2040109466,
-        "xp": "ux0:data/",
-        "ips": [
-          "manhunt"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/xesf/manhunt-releases"
-      }
-    ],
-    "ic": "https://archive.org/download/manhunt-1-2-ps-vita-port/icon0.png",
-    "ss": [
-      "https://archive.org/download/manhunt-1-2-ps-vita-port/shot.png"
     ]
   },
   {
@@ -4900,46 +4940,6 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-vitatube/vitatube%20v2.1.0.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
-    "id": "brewstorevita",
-    "tid": "BREWSVITA",
-    "n": "BrewStore",
-    "d": "A homebrew store front-end for the PlayStation Vita that browses the Brewology catalog directly on the console.",
-    "ld": "A homebrew store front-end for the PlayStation Vita that browses the Brewology catalog directly on the console.",
-    "aids": [
-      "theherogac"
-    ],
-    "cid": "utilities",
-    "sids": [
-      "homebrew-store"
-    ],
-    "req": "- no data",
-    "st": "Archive",
-    "v": "1.04",
-    "vd": "2026-12-05",
-    "sz": 5678683,
-    "ic": "https://archive.org/download/psvitaalive-brewstorevita/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-brewstorevita/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1478153895",
-    "su": "https://github.com/theheroGAC/BrewStoreVita",
-    "rp": "https://github.com/theheroGAC/BrewStoreVita/releases/tag/1.02",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/theheroGAC/BrewStoreVita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-brewstorevita/brewstorevita%20v1.04.vpk",
         "rec": true
       }
     ]
