@@ -47,7 +47,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/otakio/06e542d730ae736e914476f5cf9164f8ea70e0d570d337d5549885f22fb87882.png": "shot_04.png"
   },
   "attempted": [
-    "otakio v1.1.6.vpk"
+    "otakio v1.1.6.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-12T02:29:40+00:00",
