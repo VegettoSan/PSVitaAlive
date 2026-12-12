@@ -1,0 +1,74 @@
+{
+  "app_id": "chess-online-vita",
+  "identifier": "psvitaalive-chess-online-vita",
+  "source_url": "https://github.com/flowoverflow/chess-online-vita/releases/download/v1.0.1/ChessOnline-1.0.1.vpk",
+  "files": {
+    "chess-online-vita v1.0.1.vpk": {
+      "size": 5638624,
+      "md5": "1e007ca59b343156bc803568df434c4c",
+      "sha256": "d2c6d8d7616532ef4544a1d92eeaed74992cf314900db4420adc4ed024a1029a"
+    },
+    "icon0.png": {
+      "size": 7178,
+      "md5": "589586dae99f122dfd313f0a8aa856ce",
+      "sha256": "c6479cc1ff72bf495a09b159535c797cdadf296c80cb198065b381ad30266250"
+    },
+    "shot_01.png": {
+      "size": 395690,
+      "md5": "b17e5a6f273ce67f1f84f4ec732722a9",
+      "sha256": "e0a39a63c46d095f9f830a5d4946f329947ae593f31f4e4b2b948992c5864547"
+    },
+    "shot_02.png": {
+      "size": 255537,
+      "md5": "c25fe91baf78fb69ba45102682bc58d5",
+      "sha256": "18e6e1325154d07e22a1065980a4cfd16cb265958e94b99336899b72be9092ac"
+    },
+    "shot_03.png": {
+      "size": 388769,
+      "md5": "61ac14ec13fc9d0de4b74676ccac79fc",
+      "sha256": "ac07799908c6fd0ae2d219332503cf71eeb946a0538bef4ecb3b5c87260e56fc"
+    },
+    "shot_04.png": {
+      "size": 479060,
+      "md5": "9acc31e799b7dea1aeb284df3ae68722",
+      "sha256": "7f6ab31982defdb319457babeed7d7ac01d8bacf19da8906e8cfe99995f5d55c"
+    },
+    "shot_05.png": {
+      "size": 137478,
+      "md5": "5313b0a83ef83f2a2b606b6f97500f49",
+      "sha256": "98d03021eb55e9cc7481868d574448656db34b6f6e1f58a3561a6d23387f1ae2"
+    },
+    "SOURCES.txt": {
+      "size": 1390,
+      "md5": "8e884a683d59d682c09470afd7d4ec4c",
+      "sha256": "9b97d916b731bc1954a3f82d5597272ea6945e9ca39e107770b4918a3910d82d"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/chess-online-vita/c6479cc1ff72bf495a09b159535c797cdadf296c80cb198065b381ad30266250.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/chess-online-vita/e0a39a63c46d095f9f830a5d4946f329947ae593f31f4e4b2b948992c5864547.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/chess-online-vita/18e6e1325154d07e22a1065980a4cfd16cb265958e94b99336899b72be9092ac.png": "shot_02.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/chess-online-vita/ac07799908c6fd0ae2d219332503cf71eeb946a0538bef4ecb3b5c87260e56fc.png": "shot_03.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/chess-online-vita/7f6ab31982defdb319457babeed7d7ac01d8bacf19da8906e8cfe99995f5d55c.png": "shot_04.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/chess-online-vita/98d03021eb55e9cc7481868d574448656db34b6f6e1f58a3561a6d23387f1ae2.png": "shot_05.png"
+  },
+  "attempted": [
+    "chess-online-vita v1.0.1.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-12T02:33:02+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "CHESSONL1",
+    "name": "Chess Online",
+    "search_title": "Chess Online",
+    "version": "1.0.1",
+    "repo": "flowoverflow/chess-online-vita",
+    "tag": "v1.0.1",
+    "asset": "ChessOnline-1.0.1.vpk",
+    "url": "https://github.com/flowoverflow/chess-online-vita/releases/download/v1.0.1/ChessOnline-1.0.1.vpk",
+    "size": 5638624,
+    "sha256": "d2c6d8d7616532ef4544a1d92eeaed74992cf314900db4420adc4ed024a1029a",
+    "creator": "flowoverflow"
+  }
+}
