@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/tensy/8d98dedde65ac5379854a6fe133fcfe620c8f27d047523fb189a596a98fd44f0.png": "shot_01.png"
   },
   "attempted": [
-    "tensy rolling -pre-release--f1273f1cdc71b97afb174a71.vpk"
+    "tensy rolling -pre-release--f1273f1cdc71b97afb174a71.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-12T18:11:15+00:00",
