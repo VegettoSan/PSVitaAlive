@@ -1,0 +1,50 @@
+{
+  "app_id": "tensy",
+  "identifier": "psvitaalive-tensy",
+  "source_url": "https://github.com/rollerozxa/tensy/releases/download/rolling/tensy-vita.vpk",
+  "files": {
+    "tensy rolling -pre-release--f1273f1cdc71b97afb174a71.vpk": {
+      "size": 1506775,
+      "md5": "ee0344a79ab86072a10a59b8ee0c308b",
+      "sha256": "fefb8ce3ea452c3556e3083a500e4d84d7cd5070d4b931ecb9c7b7143ae5f285"
+    },
+    "icon0.png": {
+      "size": 236,
+      "md5": "9bef1987e2f272d60182026a2b778cf3",
+      "sha256": "a142c4a41352dd3dc9745f63371504b398bd12206460f1491a7c300a028d8eaf"
+    },
+    "shot_01.png": {
+      "size": 519,
+      "md5": "ebdd7d70efa13727bbd77427fffd7b84",
+      "sha256": "8d98dedde65ac5379854a6fe133fcfe620c8f27d047523fb189a596a98fd44f0"
+    },
+    "SOURCES.txt": {
+      "size": 619,
+      "md5": "bc3ecf1bbe0e7666e462720ea017c100",
+      "sha256": "bd6dba8b2fc11f1351d184007d8a04c6b30503a9c3d317c8e029eb671336001f"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/tensy/a142c4a41352dd3dc9745f63371504b398bd12206460f1491a7c300a028d8eaf.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/tensy/8d98dedde65ac5379854a6fe133fcfe620c8f27d047523fb189a596a98fd44f0.png": "shot_01.png"
+  },
+  "attempted": [
+    "tensy rolling -pre-release--f1273f1cdc71b97afb174a71.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-12T18:11:15+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "OZXA00010",
+    "name": "Tensy",
+    "search_title": "Tensy",
+    "version": "rolling (pre-release)",
+    "repo": "rollerozxa/tensy",
+    "tag": "rolling",
+    "asset": "tensy-vita.vpk",
+    "url": "https://github.com/rollerozxa/tensy/releases/download/rolling/tensy-vita.vpk",
+    "size": 1506775,
+    "sha256": "fefb8ce3ea452c3556e3083a500e4d84d7cd5070d4b931ecb9c7b7143ae5f285",
+    "creator": "ROllerozxa"
+  }
+}
