@@ -53,7 +53,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/chess-online-vita/98d03021eb55e9cc7481868d574448656db34b6f6e1f58a3561a6d23387f1ae2.png": "shot_05.png"
   },
   "attempted": [
-    "chess-online-vita v1.0.1.vpk"
+    "chess-online-vita v1.0.1.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-12T02:33:02+00:00",
