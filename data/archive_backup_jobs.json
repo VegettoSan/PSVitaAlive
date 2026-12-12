@@ -48,18 +48,6 @@
       "title_id": "NFSCVITA0",
       "sha256": "c82ee0e7ef9590a7234ceff25a6a2c071f18598856b089ff93650eb37ba67458",
       "md5": "d9766eceb0a7455d7bf030cb30a27f22"
-    },
-    "hawx-vita": {
-      "version": "1.1.0",
-      "source_url": "https://github.com/MetalSyntax/HAWX-vita/releases/download/v1.1.0/hawx.vpk",
-      "archive_identifier": "psvitaalive-hawx-vita",
-      "filename": "hawx-vita v1.1.0.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-12T08:30:26+00:00",
-      "size_bytes": 2149867,
-      "title_id": "PSVHAWX01",
-      "sha256": "1352a628d8c3f2f061f69906929d70eeb26d9a76c147ec3c2776c1278ba7ac44",
-      "md5": "2667800ba8060c0be9a82c8f3b8e2800"
     }
   },
   "superseded": {
