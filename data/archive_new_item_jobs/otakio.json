@@ -1,0 +1,68 @@
+{
+  "app_id": "otakio",
+  "identifier": "psvitaalive-otakio",
+  "source_url": "https://github.com/Garryth69/otakio/releases/download/v1.1.6/Otakio-1.1.6.vpk",
+  "files": {
+    "otakio v1.1.6.vpk": {
+      "size": 12467147,
+      "md5": "023999f79c91482bfb55dc3fdab06edc",
+      "sha256": "a2905d4bf0379e655b88450f2525eb6cbfcde8e19f5d68b6737b21e922637360"
+    },
+    "icon0.png": {
+      "size": 3506,
+      "md5": "bbd0a3bc42a967e9d55ca69098588683",
+      "sha256": "0675496db5b9a7a6d78f19b4a372faf7b76787f0b223a5d3c2cdd4c2257ad3a2"
+    },
+    "shot_01.jpg": {
+      "size": 67754,
+      "md5": "d5a3eb5f4c936712f1cb5224e42856c4",
+      "sha256": "3e468ad4f23f9e69e551b7a7e7d3315dd2a3401ab925f9a588e3062fe885f2a1"
+    },
+    "shot_02.png": {
+      "size": 33844,
+      "md5": "a27f4cdff33535f52013a9f67aebb45b",
+      "sha256": "89023e92b0539fb90aa3c2d3bffc3aa80dc9faed0dfe709ace841f4a099b6136"
+    },
+    "shot_03.jpg": {
+      "size": 40610,
+      "md5": "58d126012d490ad6c1f473b474c70e6b",
+      "sha256": "2a095c64d49c584b23f18f532d97c424d3b4c69f7152beef29dac93f5c5a5b9b"
+    },
+    "shot_04.png": {
+      "size": 68631,
+      "md5": "f4c65959a45836fcefd9751a1a0e06c6",
+      "sha256": "06e542d730ae736e914476f5cf9164f8ea70e0d570d337d5549885f22fb87882"
+    },
+    "SOURCES.txt": {
+      "size": 1104,
+      "md5": "ef71a623c5b179fe26c518e41dd82d85",
+      "sha256": "875028e1dd2b59315e9bbd4c7cd6e34e0255e04cc1b4e27ac65fdfb302b2436e"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/otakio/0675496db5b9a7a6d78f19b4a372faf7b76787f0b223a5d3c2cdd4c2257ad3a2.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/otakio/3e468ad4f23f9e69e551b7a7e7d3315dd2a3401ab925f9a588e3062fe885f2a1.jpg": "shot_01.jpg",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/otakio/89023e92b0539fb90aa3c2d3bffc3aa80dc9faed0dfe709ace841f4a099b6136.png": "shot_02.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/otakio/2a095c64d49c584b23f18f532d97c424d3b4c69f7152beef29dac93f5c5a5b9b.jpg": "shot_03.jpg",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/otakio/06e542d730ae736e914476f5cf9164f8ea70e0d570d337d5549885f22fb87882.png": "shot_04.png"
+  },
+  "attempted": [
+    "otakio v1.1.6.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-12T02:29:40+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "OTAK00001",
+    "name": "Otakio",
+    "search_title": "Otakio",
+    "version": "1.1.6",
+    "repo": "Garryth69/otakio",
+    "tag": "v1.1.6",
+    "asset": "Otakio-1.1.6.vpk",
+    "url": "https://github.com/Garryth69/otakio/releases/download/v1.1.6/Otakio-1.1.6.vpk",
+    "size": 12467147,
+    "sha256": "a2905d4bf0379e655b88450f2525eb6cbfcde8e19f5d68b6737b21e922637360",
+    "creator": "Garry69"
+  }
+}
