@@ -48,18 +48,6 @@
       "title_id": "NFSCVITA0",
       "sha256": "c82ee0e7ef9590a7234ceff25a6a2c071f18598856b089ff93650eb37ba67458",
       "md5": "d9766eceb0a7455d7bf030cb30a27f22"
-    },
-    "manhunt": {
-      "version": "0.13.1",
-      "source_url": "https://github.com/xesf/manhunt-releases/releases/download/v0.13.1/manhunt-v0.13.1-vita.vpk",
-      "archive_identifier": "manhunt-1-2-ps-vita-port",
-      "filename": "manhunt v0.13.1.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-12T14:48:26+00:00",
-      "size_bytes": 1973855,
-      "title_id": "MHRE00001",
-      "sha256": "3ce836cb7ea69db95268fadea8d5f956e87c603d80c380cd8f154d36decf3a44",
-      "md5": "b007303dae40802bac4ed47fcf0543af"
     }
   },
   "superseded": {
