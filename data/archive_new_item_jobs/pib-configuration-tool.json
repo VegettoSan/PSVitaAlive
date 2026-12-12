@@ -1,0 +1,56 @@
+{
+  "app_id": "pib-configuration-tool",
+  "identifier": "psvitaalive-pib-configuration-tool",
+  "source_url": "https://github.com/SonicMastr/PIB-Configuration-Tool/releases/download/1.10/PIBConfig.vpk",
+  "files": {
+    "pib-configuration-tool v1.10.vpk": {
+      "size": 2011113,
+      "md5": "cdc8e92d552cdf388a9946777b98c63e",
+      "sha256": "b280d4ccc154d024d7f4434f96cd9290d50481535c1056ff151553a0ea5d7611"
+    },
+    "icon0.png": {
+      "size": 7414,
+      "md5": "bcc8744907730db8fa38af6d7cbfc1ac",
+      "sha256": "3dadb19fd7555bf89c2d9e142e06092bef354fc791457a020a89c18c979d334b"
+    },
+    "shot_01.png": {
+      "size": 1453,
+      "md5": "5588b028db478137aba7a49ce03e7f2c",
+      "sha256": "d2b8d5b1a7b99f8de1bde164f46469ae0312585ed36dc559d9180cd228e9558a"
+    },
+    "shot_02.png": {
+      "size": 7552,
+      "md5": "f3fa62b49ed79d11423be7d298f957c8",
+      "sha256": "39883a3d41c9b86d90ad628c6c1d310ce9685a28a9ad1d86c0084b76b0f0a9a7"
+    },
+    "SOURCES.txt": {
+      "size": 889,
+      "md5": "d289475d40caf935a975b649067a602f",
+      "sha256": "3d3f2f69b2db4a3e292e151459f70be0c3966580032efa07284cdb58343f557f"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pib-configuration-tool/3dadb19fd7555bf89c2d9e142e06092bef354fc791457a020a89c18c979d334b.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pib-configuration-tool/d2b8d5b1a7b99f8de1bde164f46469ae0312585ed36dc559d9180cd228e9558a.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pib-configuration-tool/39883a3d41c9b86d90ad628c6c1d310ce9685a28a9ad1d86c0084b76b0f0a9a7.png": "shot_02.png"
+  },
+  "attempted": [
+    "pib-configuration-tool v1.10.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-12T18:08:23+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "PIGS00001",
+    "name": "PIB Configuration Tool",
+    "search_title": "PIB Configuration Tool",
+    "version": "1.10",
+    "repo": "SonicMastr/PIB-Configuration-Tool",
+    "tag": "1.10",
+    "asset": "PIBConfig.vpk",
+    "url": "https://github.com/SonicMastr/PIB-Configuration-Tool/releases/download/1.10/PIBConfig.vpk",
+    "size": 2011113,
+    "sha256": "b280d4ccc154d024d7f4434f96cd9290d50481535c1056ff151553a0ea5d7611",
+    "creator": "SonicMastr"
+  }
+}
