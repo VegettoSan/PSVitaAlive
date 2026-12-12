@@ -16,9 +16,9 @@
   "v": "1.0",
   "vd": "2026-10-29",
   "sz": 3189594,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/duke-nukem-advance-tc-vita/a17e10854f857cb76b3840b8d4a87554a39e2a974dce69f42a1cd912a2820fc3.png",
+  "ic": "https://archive.org/download/psvitaalive-duke-nukem-advance-tc-vita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/duke-nukem-advance-tc-vita/99702dfbdaa8214634e331a05749b354807d760cc7e986b2c0119bd534a9bbb7.png"
+    "https://archive.org/download/psvitaalive-duke-nukem-advance-tc-vita/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:1437167584",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/ShayVD/duke-nukem-advance-tc-vita/releases/download/v1.0/dna-vita.vpk",
+      "u": "https://archive.org/download/psvitaalive-duke-nukem-advance-tc-vita/duke-nukem-advance-tc-vita%20v1.0.vpk",
       "rec": true
     }
   ]
