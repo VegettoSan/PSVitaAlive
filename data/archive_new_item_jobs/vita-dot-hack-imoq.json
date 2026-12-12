@@ -36,7 +36,8 @@
   },
   "attempted": [
     "vita-dot-hack-imoq v0.0.2.vpk",
-    "icon0.png"
+    "icon0.png",
+    "shot_01.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-12T18:12:56+00:00",
