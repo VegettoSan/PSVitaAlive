@@ -702,6 +702,9 @@
     "CHAI00001": {
       "version": "v.0.2"
     },
+    "CHESSONL1": {
+      "version": "1.0.1"
+    },
     "CHEX00001": {
       "version": "v.1.0"
     },
@@ -989,6 +992,9 @@
     },
     "DMST00001": {
       "version": "1.0.4"
+    },
+    "DNAV00001": {
+      "version": "1.0"
     },
     "DNMPIOS01": {
       "version": "0.1"
@@ -2591,6 +2597,9 @@
     },
     "OSU000001": {
       "version": "v.1.20"
+    },
+    "OTAK00001": {
+      "version": "1.1.6"
     },
     "OTTOMATIC": {
       "version": "v.1.0"
