@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/verdant-vita/dbd0dd823506b827a432e5ea9a32623c6f462909c106b33d3585b5e549c494e8.png": "shot_01.png"
   },
   "attempted": [
-    "verdant-vita v0.4.0.vpk"
+    "verdant-vita v0.4.0.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-13T00:10:03+00:00",
