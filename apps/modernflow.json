@@ -1,0 +1,42 @@
+{
+  "id": "modernflow",
+  "tid": "MODFLWC01",
+  "n": "ModernFlow",
+  "d": "Native game launcher for PS Vita with four view styles.",
+  "ld": "ModernFlow is a native launcher for the PlayStation Vita, written in C. It scans your games, shows them as a cover grid and launches them.\n\nViews: PSish (PS5 style row), Deckish (Steam Deck style row), Xish (grid with categories) and NSWish (carousel with top bar).\n\nFeatures: themes, cover shape and size, background transitions, artwork download, categories and collections, backup and restore of settings and artwork, and a plugin page for Return to Launcher, Vita Auto Launcher and AutoBoot.\n\nv0.5.2 fixes: Override Category and Add to Collection in the Details menu, real progress for Download All Artwork, RetroFlow Adrenaline Launcher install no longer hangs, backup now includes artwork, Swap X and O works everywhere.",
+  "aids": [
+    "eurycake"
+  ],
+  "cid": "utilities",
+  "sids": [
+    "launcher"
+  ],
+  "v": "0.5.2",
+  "rd": "2026-12-12",
+  "vd": "2026-12-12",
+  "req": "HENkaku / h-encore",
+  "sz": 10062722,
+  "ic": "https://raw.githubusercontent.com/Eurycake/Modernflow/main/assets/sce_sys/icon0.png",
+  "ss": [],
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/Eurycake/Modernflow/releases/download/v0.5.2/ModernFlow.v0.5.2.vpk",
+      "rec": true
+    },
+    {
+      "t": "Official Website",
+      "n": "Release Page",
+      "u": "https://github.com/Eurycake/Modernflow/releases"
+    },
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/Eurycake/Modernflow"
+    }
+  ],
+  "t": "homebrew",
+  "su": "https://github.com/Eurycake/Modernflow",
+  "rp": "https://github.com/Eurycake/Modernflow/releases"
+}
