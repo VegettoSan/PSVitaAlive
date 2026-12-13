@@ -1,0 +1,56 @@
+{
+  "app_id": "vitagdps-1p0",
+  "identifier": "psvitaalive-vitagdps-1p0",
+  "source_url": "https://github.com/OtterGamingGH/VitaGDPS-1p0/releases/download/VitaGDPS-1p0/VitaGDPS-1p0.vpk",
+  "files": {
+    "vitagdps-1p0 VitaGDPS-1p0 -pre-release--f78d2b2e3d98f6ccd52cd2a1.vpk": {
+      "size": 4261354,
+      "md5": "01663dd224cc232b7d01c67bbfc598c6",
+      "sha256": "9af621de596b40665b64296ee60a5f927bee88c3e2d6afbe2c0bd456df31ea39"
+    },
+    "icon0.png": {
+      "size": 8150,
+      "md5": "f10468a497865fac68a2755e90e648c3",
+      "sha256": "3d24aebef93a17f3c38988b29ffb27384cd7a06b0dfcdce506306b166f175098"
+    },
+    "shot_01.png": {
+      "size": 73606,
+      "md5": "d242d65d7263ea6d7840821ef4dbbec4",
+      "sha256": "11f06a55ee6e55ac35d23b4ab208645aad6a48be586d1c80bb5085b411079789"
+    },
+    "shot_02.png": {
+      "size": 112066,
+      "md5": "0519e1b1698ea47ad8fce0c8ea4206dc",
+      "sha256": "accb76affa585be2a2f10176f72bb1c8389bc5e585ef905c59ce43107bd3ae37"
+    },
+    "SOURCES.txt": {
+      "size": 858,
+      "md5": "05c68631dd2c2c3414e131c299b8a7b5",
+      "sha256": "f1e5a0c9570eace5322ec07245be4852744924afac3db52436d7a9691cb49356"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitagdps-1p0/3d24aebef93a17f3c38988b29ffb27384cd7a06b0dfcdce506306b166f175098.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitagdps-1p0/11f06a55ee6e55ac35d23b4ab208645aad6a48be586d1c80bb5085b411079789.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitagdps-1p0/accb76affa585be2a2f10176f72bb1c8389bc5e585ef905c59ce43107bd3ae37.png": "shot_02.png"
+  },
+  "attempted": [
+    "vitagdps-1p0 VitaGDPS-1p0 -pre-release--f78d2b2e3d98f6ccd52cd2a1.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-13T15:53:43+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "GDAS00001",
+    "name": "VitaGDPS-1p0",
+    "search_title": "VitaGDPS-1p0",
+    "version": "VitaGDPS-1p0 (pre-release)",
+    "repo": "OtterGamingGH/VitaGDPS-1p0",
+    "tag": "VitaGDPS-1p0",
+    "asset": "VitaGDPS-1p0.vpk",
+    "url": "https://github.com/OtterGamingGH/VitaGDPS-1p0/releases/download/VitaGDPS-1p0/VitaGDPS-1p0.vpk",
+    "size": 4261354,
+    "sha256": "9af621de596b40665b64296ee60a5f927bee88c3e2d6afbe2c0bd456df31ea39",
+    "creator": "OtterGamingGH"
+  }
+}
