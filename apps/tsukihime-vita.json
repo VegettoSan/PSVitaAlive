@@ -16,9 +16,9 @@
   "v": "1.07",
   "vd": "2026-12-08",
   "sz": 3188555,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/tsukihime-vita/27e62179134a693533ce0b0c90dd803dd3225a54180594a0cc7cded0b10f4bf5.png",
+  "ic": "https://archive.org/download/psvitaalive-tsukihime-vita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/tsukihime-vita/fe882210ccf164a9ea3522a73b423dc09a6d0d5285f2d52f8cb74abb26aec143.png"
+    "https://archive.org/download/psvitaalive-tsukihime-vita/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:1434612422",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/OZZ0AB/tsukihime-vita/releases/download/v1.07/TsukihimeVita-01.07.vpk",
+      "u": "https://archive.org/download/psvitaalive-tsukihime-vita/tsukihime-vita%20v1.07.vpk",
       "rec": true
     }
   ]
