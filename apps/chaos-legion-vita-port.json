@@ -1,0 +1,44 @@
+{
+  "id": "chaos-legion-vita-port",
+  "tid": "CHLG00002",
+  "n": "Chaos Legion Vita",
+  "d": "This is an unofficial native port of *Chaos Legion* (PC version, 2003) for the **PlayStation Vita / PS TV**.",
+  "ld": "This is an unofficial native port of *Chaos Legion* (PC version, 2003) for the **PlayStation Vita / PS TV**.",
+  "aids": [
+    "dtwnkhung"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- This repository does not contain any original Capcom game assets, executables, textures, audio, or video files. The authors do not promote or condone piracy in any way. To play this port on your PS Vita, you must provide game data from your own legally obtained PC copy of Chaos Legion.\n- Create ux0:data/chaos_legion/ on your PS Vita and copy the staged files and folders into it so the layout looks like:",
+  "st": "Archive",
+  "v": "1.2.3",
+  "vd": "2026-12-13",
+  "sz": 2212125,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/chaos-legion-vita-port/f0cca498dbbafaa41f5b2acdebd81d19dfd0dfa2e241fcf1a9834153497aaf41.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/chaos-legion-vita-port/21c6061be76fcc622564fd16a6adb049d2b77316c8930597b63fdb6ec52e520e.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/chaos-legion-vita-port/b2fc91f50c8051bba13e0693dcf78c7a7b92914a42d5871120ff29327bb1a646.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/chaos-legion-vita-port/e8658f2443bb5ca9e7f2766c62418f453ad270f9d0a94daae098e2d7fa7b96df.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/chaos-legion-vita-port/108b8e04138157dcad5232144725f014a49fe0cdf06235fdc388c7099d7912b6.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/chaos-legion-vita-port/f4a65943b4ea4fcc0a784c320ed538e05f331ea57dde55f1ab0fd869669c4292.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1466499594",
+  "su": "https://github.com/dtwnkhung/chaos-legion-vita-port",
+  "rp": "https://github.com/dtwnkhung/chaos-legion-vita-port/releases/tag/v1.2.3",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/dtwnkhung/chaos-legion-vita-port"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/dtwnkhung/chaos-legion-vita-port/releases/download/v1.2.3/ChaosLegion_CHLG00002.vpk",
+      "rec": true
+    }
+  ]
+}

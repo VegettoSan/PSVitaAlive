@@ -1,5 +1,49 @@
 [
   {
+    "id": "chaos-legion-vita-port",
+    "tid": "CHLG00002",
+    "n": "Chaos Legion Vita",
+    "d": "This is an unofficial native port of *Chaos Legion* (PC version, 2003) for the **PlayStation Vita / PS TV**.",
+    "ld": "This is an unofficial native port of *Chaos Legion* (PC version, 2003) for the **PlayStation Vita / PS TV**.",
+    "aids": [
+      "dtwnkhung"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- This repository does not contain any original Capcom game assets, executables, textures, audio, or video files. The authors do not promote or condone piracy in any way. To play this port on your PS Vita, you must provide game data from your own legally obtained PC copy of Chaos Legion.\n- Create ux0:data/chaos_legion/ on your PS Vita and copy the staged files and folders into it so the layout looks like:",
+    "st": "Archive",
+    "v": "1.2.3",
+    "vd": "2026-12-13",
+    "sz": 2212125,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/chaos-legion-vita-port/f0cca498dbbafaa41f5b2acdebd81d19dfd0dfa2e241fcf1a9834153497aaf41.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/chaos-legion-vita-port/21c6061be76fcc622564fd16a6adb049d2b77316c8930597b63fdb6ec52e520e.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/chaos-legion-vita-port/b2fc91f50c8051bba13e0693dcf78c7a7b92914a42d5871120ff29327bb1a646.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/chaos-legion-vita-port/e8658f2443bb5ca9e7f2766c62418f453ad270f9d0a94daae098e2d7fa7b96df.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/chaos-legion-vita-port/108b8e04138157dcad5232144725f014a49fe0cdf06235fdc388c7099d7912b6.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/chaos-legion-vita-port/f4a65943b4ea4fcc0a784c320ed538e05f331ea57dde55f1ab0fd869669c4292.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1466499594",
+    "su": "https://github.com/dtwnkhung/chaos-legion-vita-port",
+    "rp": "https://github.com/dtwnkhung/chaos-legion-vita-port/releases/tag/v1.2.3",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/dtwnkhung/chaos-legion-vita-port"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/dtwnkhung/chaos-legion-vita-port/releases/download/v1.2.3/ChaosLegion_CHLG00002.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "grabatron-vita",
     "tid": "GRABV0001",
     "n": "Grabatron Vita",
@@ -35,6 +79,46 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://github.com/SancioPanza88/grabatron-vita/releases/download/0.1/Grabatron-Vita-0.1.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "princesse-lila",
+    "tid": "PRLA00001",
+    "n": "Princesse Lila",
+    "d": "Jeu homebrew PS Vita pour apprendre les jeux de plateforme à un enfant de 4 ans qui ne sait pas encore lire.",
+    "ld": "Jeu homebrew PS Vita pour apprendre les jeux de plateforme à un enfant de 4 ans qui ne sait pas encore lire. Toutes les consignes sont vocales. Le jeu n'a ni mort, ni chrono, ni game over, et tous les boutons font sauter.",
+    "aids": [
+      "hoopshaker"
+    ],
+    "cid": "plugins",
+    "sids": [
+      "other"
+    ],
+    "req": "- no data",
+    "st": "Archive",
+    "v": "01.11",
+    "vd": "2026-12-13",
+    "sz": 3519890,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/princesse-lila/f57cb1286566b682b133dc013382d5dbdb4a2a52d5b436eaf0f31e6920935f58.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/princesse-lila/c8bf1677b40d832c5266f0624f52346bab4f466057a8cdc4eeaf907ae590c2ec.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1494718965",
+    "su": "https://github.com/Hoopshaker/princesse-lila",
+    "rp": "https://github.com/Hoopshaker/princesse-lila/releases/tag/v01.11",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Hoopshaker/princesse-lila"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Hoopshaker/princesse-lila/releases/download/v01.11/princesse-01.11.vpk",
         "rec": true
       }
     ]
@@ -309,6 +393,49 @@
     "ic": "https://archive.org/download/manhunt-1-2-ps-vita-port/icon0.png",
     "ss": [
       "https://archive.org/download/manhunt-1-2-ps-vita-port/shot.png"
+    ]
+  },
+  {
+    "id": "modernflow",
+    "tid": "MODFLWC01",
+    "n": "MODERNFLOW",
+    "d": "ModernFlow C is a native PS Vita game launcher based on RetroFlow and HexFlow. Title ID: MODFLWC01",
+    "ld": "ModernFlow is a native launcher for the PlayStation Vita. It scans your games, shows them as a cover grid with four view styles, and launches them.",
+    "aids": [
+      "eurycake"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "launcher"
+    ],
+    "req": "- Copy ModernFlow v0.5.2.vpk to the Vita (for example to ux0:).\n- The Vita must run HENkaku / h-encore. The app needs no other files.",
+    "st": "Archive",
+    "v": "0.5.2",
+    "vd": "2026-12-12",
+    "sz": 10062722,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/modernflow/f0a2d1fc944393b1deee29dc5f53b72efac3820459d9903b30a38e2cab1215e5.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/modernflow/ae6da55495bb435cd17a2df095e6ef20112a64212ae0500516e293d98954e087.jpg",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/modernflow/d42059b373b2f7e1c1f543c42330672e75c770a433b38cd76ae81a746c19eef7.jpg",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/modernflow/a187ffb9e7436d86f08bf663d6150ce44191770c8aa87225875628711bc21e02.jpg",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/modernflow/580ad1649b278eeed45e939da6f8fc8df938892cdb1e0adf046b748d4982d5e6.jpg"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1491681531",
+    "su": "https://github.com/Eurycake/Modernflow",
+    "rp": "https://github.com/Eurycake/Modernflow/releases/tag/v0.5.2",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Eurycake/Modernflow"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Eurycake/Modernflow/releases/download/v0.5.2/ModernFlow.v0.5.2.vpk",
+        "rec": true
+      }
     ]
   },
   {

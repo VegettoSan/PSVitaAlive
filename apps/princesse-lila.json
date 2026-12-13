@@ -1,0 +1,40 @@
+{
+  "id": "princesse-lila",
+  "tid": "PRLA00001",
+  "n": "Princesse Lila",
+  "d": "Jeu homebrew PS Vita pour apprendre les jeux de plateforme à un enfant de 4 ans qui ne sait pas encore lire.",
+  "ld": "Jeu homebrew PS Vita pour apprendre les jeux de plateforme à un enfant de 4 ans qui ne sait pas encore lire. Toutes les consignes sont vocales. Le jeu n'a ni mort, ni chrono, ni game over, et tous les boutons font sauter.",
+  "aids": [
+    "hoopshaker"
+  ],
+  "cid": "plugins",
+  "sids": [
+    "other"
+  ],
+  "req": "- no data",
+  "st": "Archive",
+  "v": "01.11",
+  "vd": "2026-12-13",
+  "sz": 3519890,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/princesse-lila/f57cb1286566b682b133dc013382d5dbdb4a2a52d5b436eaf0f31e6920935f58.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/princesse-lila/c8bf1677b40d832c5266f0624f52346bab4f466057a8cdc4eeaf907ae590c2ec.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1494718965",
+  "su": "https://github.com/Hoopshaker/princesse-lila",
+  "rp": "https://github.com/Hoopshaker/princesse-lila/releases/tag/v01.11",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/Hoopshaker/princesse-lila"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/Hoopshaker/princesse-lila/releases/download/v01.11/princesse-01.11.vpk",
+      "rec": true
+    }
+  ]
+}

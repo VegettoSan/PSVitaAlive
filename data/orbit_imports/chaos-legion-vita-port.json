@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "app_id": "chaos-legion-vita-port",
+  "candidate_key": "gh:1466499594",
+  "repo": "dtwnkhung/chaos-legion-vita-port",
+  "tag": "v1.2.3",
+  "sha256": "bc404109655b1f2f248b8f61a2d165df009ae0e78d7ce335e9717b24e8c7347e"
+}
