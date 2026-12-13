@@ -35,7 +35,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/easy-power-refresh/b0e670271796af268a14f571e108b1b681c46cbdc44a2fd7670512c8f3fbae5b.png": "shot_02.png"
   },
   "attempted": [
-    "easy-power-refresh v2.01.vpk"
+    "easy-power-refresh v2.01.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-13T01:55:12+00:00",
