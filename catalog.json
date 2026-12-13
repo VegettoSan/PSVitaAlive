@@ -366,9 +366,9 @@
     "v": "1.01",
     "vd": "2026-12-12",
     "sz": 12717498,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/santa-s-starlight-dash/f00b58184607d86973dba3046f80b77fd2035b00505eb6c11407d5e178838c17.png",
+    "ic": "https://archive.org/download/psvitaalive-santa-s-starlight-dash/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/santa-s-starlight-dash/8f19da67f2ab25d25f439b35761e059c92bd546494676f563c5bc3a640a1dcde.png"
+      "https://archive.org/download/psvitaalive-santa-s-starlight-dash/shot_01.png"
     ],
     "sn": "Orbit",
     "si": "gh:1488752284",
@@ -383,7 +383,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/theheroGAC/Santa-s-Starlight-Dash/releases/download/1.01/SantaStarlightDash.vpk",
+        "u": "https://archive.org/download/psvitaalive-santa-s-starlight-dash/santa-s-starlight-dash%20v1.01.vpk",
         "rec": true
       }
     ]
