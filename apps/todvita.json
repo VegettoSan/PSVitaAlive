@@ -13,9 +13,9 @@
   ],
   "req": "- Install TODR.vpk via VitaShell (the installed game title on PS Vita appears as Total Overdose) and place your game data files in the expected folder as explained in README.md.\n- You need the GOG PC version of Total Overdose. This repository and its releases contain no game data: the\n- On a PS Vita set up for homebrew (HENkaku/Ensō), copy TODR.vpk to the console and install it with VitaShell.\n- Create the folder ux0:data/tod_claude/ with an empty data/ folder in it. Copy these files from your GOG\n- Trophies need the NoTrpDrm plugin on custom firmware. Without it the game runs normally, without trophies; to opt out,",
   "st": "Archive",
-  "v": "1.0",
-  "vd": "2026-12-12",
-  "sz": 12691027,
+  "v": "1.0.1",
+  "vd": "2026-12-13",
+  "sz": 13285861,
   "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/ports.png",
   "ss": [
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/ports.png"
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/andry90120/TODVita/releases/download/v1.0/TODR.vpk",
+      "u": "https://github.com/andry90120/TODVita/releases/download/v1.0.1/TODR.vpk",
       "rec": true
     }
   ]
