@@ -1,0 +1,50 @@
+{
+  "app_id": "pbp-6-61-inserter",
+  "identifier": "psvitaalive-pbp-6-61-inserter",
+  "source_url": "https://github.com/theheroGAC/PBP-6.61-Inserter/releases/download/1.1/PSP_PBP_Inserter.vpk",
+  "files": {
+    "pbp-6-61-inserter v1.1.vpk": {
+      "size": 32634502,
+      "md5": "f06a2bbf97148e97bedbca6aef6442e2",
+      "sha256": "753b656a6e28c4f150a3e7742c2da1186c3ad5e3f55f268b274cf6bd880fb4bf"
+    },
+    "icon0.png": {
+      "size": 457,
+      "md5": "c6bb64442aec227dffac5c5133511c6a",
+      "sha256": "53e0935e56339f257c6a7ea46ab47cdc6164bab01fd387c2c2be83630d83d440"
+    },
+    "shot_01.png": {
+      "size": 48073,
+      "md5": "dd69e8abe3ee2a21e150ab17f7b0e0b1",
+      "sha256": "792aaf0162a8db9d745e848e16b4e31af3f4563083702d558fc5b80dd23d86d9"
+    },
+    "SOURCES.txt": {
+      "size": 685,
+      "md5": "2f7ab306dff2f8df283a80e63f9cbe18",
+      "sha256": "60d17f902b65d2e13c811ac59d2592261c654e76ba0f5a4dea111bb049404ab7"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pbp-6-61-inserter/53e0935e56339f257c6a7ea46ab47cdc6164bab01fd387c2c2be83630d83d440.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pbp-6-61-inserter/792aaf0162a8db9d745e848e16b4e31af3f4563083702d558fc5b80dd23d86d9.png": "shot_01.png"
+  },
+  "attempted": [
+    "pbp-6-61-inserter v1.1.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-13T00:33:25+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "PBPIN6610",
+    "name": "PBP 6.61 Inserter",
+    "search_title": "PBP 6.61 Inserter",
+    "version": "1.1",
+    "repo": "theheroGAC/PBP-6.61-Inserter",
+    "tag": "1.1",
+    "asset": "PSP_PBP_Inserter.vpk",
+    "url": "https://github.com/theheroGAC/PBP-6.61-Inserter/releases/download/1.1/PSP_PBP_Inserter.vpk",
+    "size": 32634502,
+    "sha256": "753b656a6e28c4f150a3e7742c2da1186c3ad5e3f55f268b274cf6bd880fb4bf",
+    "creator": "theheroGAC"
+  }
+}
