@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitachipschallenge/382eb20f77c093e0ea872ca3e241d776ddfd072fc45ab8bd1f95c6d85d226128.png": "shot_01.png"
   },
   "attempted": [
-    "vitachipschallenge v1.0.0.vpk"
+    "vitachipschallenge v1.0.0.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-13T00:27:34+00:00",
