@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-radio/9b6a061995fb92eb43fecb81a7f5330d547ddca1f53527add479d6b41e486199.png": "shot_01.png"
   },
   "attempted": [
-    "vita-radio v3.0.0.vpk"
+    "vita-radio v3.0.0.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-13T00:01:56+00:00",
