@@ -605,13 +605,38 @@
     ],
     "cid": "ports",
     "sids": [
+      "source-port",
+      "horror",
       "other"
     ],
-    "req": "- No game files are included. You need your own copy of the FNaF 4 Android APK (2.0.4).\n- Copy the resulting fnaf4_data/game folder to ux0:data/fnaf4/game/ on the Vita (VitaShell FTP or USB).\n- This repository contains no game files. You need your own legally obtained copy of the FNaF 4 Android APK.\n- Make the game data from your own APK (below) and copy the fnaf4_data/game folder to ux0:data/fnaf4/game/.\n- Saves go to ux0:data/fnaf4/. Updating the port only needs the new VPK; the data folder stays.\n- Then copy the resulting fnaf4_data/game folder to ux0:data/fnaf4/game/ on the Vita (VitaShell FTP / USB) and start the game.",
-    "st": "Archive",
     "v": "1.0.0",
     "vd": "2026-12-12",
+    "req": "- No game files are included. You need your own copy of the FNaF 4 Android APK (2.0.4).\n- Copy the resulting fnaf4_data/game folder to ux0:data/fnaf4/game/ on the Vita (VitaShell FTP or USB).\n- This repository contains no game files. You need your own legally obtained copy of the FNaF 4 Android APK.\n- Make the game data from your own APK (below) and copy the fnaf4_data/game folder to ux0:data/fnaf4/game/.\n- Saves go to ux0:data/fnaf4/. Updating the port only needs the new VPK; the data folder stays.\n- Then copy the resulting fnaf4_data/game folder to ux0:data/fnaf4/game/ on the Vita (VitaShell FTP / USB) and start the game.",
     "sz": 2538423,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://archive.org/download/psvitaalive-fnaf4-ps-vita/fnaf4-ps-vita%20v1.0.0.vpk",
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/psvitaalive-fnaf4-ps-vita/Game%20Files%20for%20PSVA%20fnaf4.zip",
+        "sz": 461058867,
+        "xp": "ux0:data/",
+        "ips": [
+          "fnaf4"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/noxgp/fnaf4_ps_vita"
+      }
+    ],
     "ic": "https://archive.org/download/psvitaalive-fnaf4-ps-vita/icon0.png",
     "ss": [
       "https://archive.org/download/psvitaalive-fnaf4-ps-vita/shot_01.png"
@@ -619,20 +644,7 @@
     "sn": "Orbit",
     "si": "gh:1494120170",
     "su": "https://github.com/noxgp/fnaf4_ps_vita",
-    "rp": "https://github.com/noxgp/fnaf4_ps_vita/releases/tag/v1.0.0",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/noxgp/fnaf4_ps_vita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-fnaf4-ps-vita/fnaf4-ps-vita%20v1.0.0.vpk",
-        "rec": true
-      }
-    ]
+    "rp": "https://github.com/noxgp/fnaf4_ps_vita/releases/tag/v1.0.0"
   },
   {
     "id": "manhunt",
