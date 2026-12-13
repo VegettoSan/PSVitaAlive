@@ -1319,6 +1319,47 @@
     "cl": "- [IMPROVED] Local profile names now support up to 15 characters. Existing profiles remain compatible. The new limit applies both offline and online.\n- [FIXED] Returning from an online race now checks that Bayview’s world sections are ready before revealing the street and loading other players’ cars.\n- [IMPROVED] Online Free Roam uses the original Outrun distance display and progress bar during an active challenge.\n- [FIXED] A pending Outrun invitation closes for both drivers if the challenger moves at least 20 metres ahead. The invite can only be accepted while the challenger is behind.\n- [FIXED] Restored the original Outrun challenge icon. The invitation and countdown appear at the bottom of the screen, with ten seconds to accept when both players use the updated protocol.\n- [IMPROVED] Reduced hitches when other players join Free Roam. Vehicle materials are built across several frames, and the car appears once its materials are ready.\n- [FIXED] Fixed controller focus when closing or confirming a race room opened from Free Roam. Refresh, Filter and Create Game keep their own actions.\n- [FIXED] Restored directional navigation and Back in race setup opened from the Free Roam lobby.\n- [CHANGED] Start Race unlocks once at least two players are in the room and everyone is ready. Until then, the room opens with the first player selected.\n- [FIXED] Restored the Select button hint when returning to the race room from a player’s stats.\n- [FIXED] Blocked analog driving input while the Free Roam race browser or room is open.\n- [IMPROVED] Aligned the minimized race-room status beneath the Bank panel.\n- [IMPROVED] Moved Free Roam chat to the upper left beside the HUD and made long messages wrap.\n- [ADDED] Added an orange chat icon with a hold prompt. Tap the chat binding to show recent messages or hold it to type.\n- [IMPROVED] Free Roam and minimized race-room chat show message times in the Vita’s configured time zone.\n- [CHANGED] Moved Free Roam join and leave notices to the bottom centre.\n- [FIXED] Muted audio from skipped intro videos and the brief menu transition on returning from a race to Free Roam.\n- [FIXED] Removed unnecessary numeric suffixes from uncontested online names and preserved their ranking records.\n- [CHANGED] Disabled the post-race Restart shortcut that could interrupt the connection."
   },
   {
+    "id": "oz",
+    "tid": "OZ0000001",
+    "n": "Castle of Illusion",
+    "d": "Castle of Illusion",
+    "ld": "This is a native port of Castle of Illusion Starring Mickey Mouse (2013) for the PSVita.",
+    "aids": [
+      "usineur"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- Copy the shaders in OZ0000001.zip to ux0:data/shader_cache (you should end up with ux0:data/shader_cache/OZ0000001/).",
+    "st": "Archive",
+    "v": "1.0",
+    "vd": "2026-12-11",
+    "sz": 4398732,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/oz/63ba1835e0d4d1372258fb957e6f956e15349fca16dfa1973e5e82c2cc140568.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/oz/8a1b3fc63019c6511b758c3e7526794eaad2764b00a38bbf28bd5471f70956ec.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/oz/f5a247c300180f0887c686a7de1f0963af122a730f7639f77266a72c7cfc478f.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1493097194",
+    "su": "https://github.com/usineur/oz",
+    "rp": "https://github.com/usineur/oz/releases/tag/v1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/usineur/oz"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/usineur/oz/releases/download/v1.0/oz.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "puzzleland-embedded",
     "tid": "JOYR00008",
     "n": "Puzzleland",
@@ -10155,6 +10196,50 @@
     ]
   },
   {
+    "id": "pizzatowernoiseshardoween",
+    "tid": "PTNHW0001",
+    "n": "Noise's Hardoween",
+    "d": "Pizza Tower (Noise's Hardoween Demo) port to PS Vita.",
+    "ld": "An unofficial port of Pizza Tower: Noise's Hardoween Demo for the PlayStation Vita. em>",
+    "aids": [
+      "wolff"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- This repository and its releases do not include Pizza Tower's proprietary game data. You must obtain the free demo from Noise's Hardoween by Pizza Tower Fan (https://pizza-t0w3rfan.itch.io/noises-hardoween). The VPK cannot run by itself: the user's data.win must be copied to the Vita.\n- A PlayStation Vita running HENkaku / Enso on firmware 3.60 or 3.65;\n- kubridge (https://github.com/bythos14/kubridge) plugin installed;\n- FdFix (https://github.com/TheOfficialFloW/FdFix) plugin installed (or equivalent rePatch file-descriptor handling);\n- You will need both the Vita port VPK and the original PC demo game files:",
+    "st": "Archive",
+    "v": "0.41",
+    "vd": "2026-11-22",
+    "sz": 17210652,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pizzatowernoiseshardoween/3c9331d99b7f3e032faf7a4a6ee9c41d2bcfa99108408f0246851360d56d906e.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pizzatowernoiseshardoween/cd5e5d2be63cb9934aa3a9e81fb4a56b8c3e94a38bc2c0a4cb1e410189c60159.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pizzatowernoiseshardoween/fb241917283b16cfe1d0388a8791499f25c89e64b77085865cd1b918355b8387.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pizzatowernoiseshardoween/b647f47de1b03ce77fac7783a4b1d69e128f6e94f4daf963bb43b8d43ef0e289.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pizzatowernoiseshardoween/171b62bf1ca97641576c01e250a24aa811eabce82041d1be67b98dfc682f03fd.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pizzatowernoiseshardoween/29a2f7af42b34b4d7f4872bf47332fcbe9c0c6257f238b4c081bafb5ac5e2b75.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1467906878",
+    "su": "https://github.com/WolffsRoom/PizzaTowerNoisesHardoween",
+    "rp": "https://github.com/WolffsRoom/PizzaTowerNoisesHardoween/releases/tag/v0.41",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/WolffsRoom/PizzaTowerNoisesHardoween"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/WolffsRoom/PizzaTowerNoisesHardoween/releases/download/v0.41/PizzaTowerHardoween-v0.41.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "pocket-shelf",
     "tid": "POCKTSHLF",
     "n": "Pocket Shelf",
@@ -18205,6 +18290,50 @@
     ]
   },
   {
+    "id": "deltarunelightnersvita",
+    "tid": "DLLP40001",
+    "n": "Lightners Live Plus Vita",
+    "d": "Deltarune: Lightners Live Plus by EzioEagle port to PSVita.",
+    "ld": "An unofficial port of Deltarune: Lightners Live Plus for PlayStation Vita.",
+    "aids": [
+      "wolff"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- Final power-effect timing and font memory use still need verification on Vita hardware. If you encounter an issue, include the files from ux0:data/deltalightplusvita/logs/ in your report.\n- Copy the generated deltalightplusvita folder to ux0:data/ on the Vita.\n- Put each custom map folder in ux0:data/deltalightplusvita/game_data/custom/ and open them from the café PC.\n- Install NoTrpDrm under main in the active taiHEN config.txt, following the plugin instructions (https://github.com/Rinnegatamante/NoTrpDrm#installation):\n- The songs, charts, scoring and save data are the original game's. The original was made for keyboard, mouse and a PC screen, and its interface relies on drawing features the Vita renderer does not have, so the port rebuilds those screens in a Deltarune style.",
+    "st": "Archive",
+    "v": "1.0",
+    "vd": "2026-10-29",
+    "sz": 23901128,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/deltarunelightnersvita/b464c66693d95476964c274fc0f19b1a35920d56e572bc416397373a46e925dc.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/deltarunelightnersvita/e693a9666e6aebd5e949a87ae284e7def8b5ce1824d0f99f2538c509e305b3d1.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/deltarunelightnersvita/a458ac9b72bc7b1f224222ad877425df38c39adc3cea22dad71710d281ba708d.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/deltarunelightnersvita/dde7366cf99660a95616729285b8efe084f1f2d6dbed274bfeb75c5a83da47d7.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/deltarunelightnersvita/8e875dc9268e646ebd41d6df18a40dfb6ba3c96a9831ee6d74aae7197cf6bc74.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/deltarunelightnersvita/478e3ea298ad5b99131135e7dd35e0db3d3a509db0fe602b722cb8d9b541fce1.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1434917771",
+    "su": "https://github.com/WolffsRoom/DeltaruneLightnersVita",
+    "rp": "https://github.com/WolffsRoom/DeltaruneLightnersVita/releases/tag/v1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/WolffsRoom/DeltaruneLightnersVita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/WolffsRoom/DeltaruneLightnersVita/releases/download/v1.0/deltalightplusvita.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "demonfront-vita",
     "tid": "DMFR00001",
     "n": "Demon Front",
@@ -20298,6 +20427,50 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-vreed/vreed%20v0.10.0-beta.1.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "ambidextro-vita",
+    "tid": "AMBX40001",
+    "n": "Ambidextro Vita",
+    "d": "Ambidextro port to PSVita.",
+    "ld": "An experimental, unofficial port of Ambidextro for PlayStation Vita.",
+    "aids": [
+      "wolff"
+    ],
+    "cid": "ports",
+    "sids": [
+      "platformer"
+    ],
+    "req": "- Other versions are rejected for safety. The release does not include commercial game data.\n- Copy the generated VitaFiles/ambidextrovita/ folder to ux0:data/ via VitaShell. Verify the final directory is ux0:data/ambidextrovita/game_data/. Do not nest an extra game_data directory.\n- Copy the generated VitaFiles/ambidextrovita/ folder into ux0:data/ using VitaShell.\n- Check that the result is ux0:data/ambidextrovita/game_data/, then install the lite VPK.\n- Copy VitaFiles/ambidextrovita/ to ux0:data/ with VitaShell; the resulting path must be ux0:data/ambidextrovita/game_data/.",
+    "st": "Archive",
+    "v": "0.1.0-beta.1",
+    "vd": "2026-10-14",
+    "sz": 23000674,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ambidextro-vita/5ae3df4f5cb3b1d27a9bfbc505bf81ba52b586fd35ddd5176a7bcefd0b7a3056.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ambidextro-vita/1d70cb4ef0ce59b3a30a18771e2055e4595cb4cedd2325ca25b232fda585b5e1.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ambidextro-vita/86c99b201ed305cc565c26dcae88c1b475b8d959c1cb5fce2ad10583b24e5d4e.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ambidextro-vita/bb3504828b4f48f5d1ba236f274a75df10fa8ae4df626d0b0fc54009c9100a22.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ambidextro-vita/634cd1e470596ef10f9c46bdc822c33c7c25d8b06d981d515bea56a690490e76.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ambidextro-vita/1b6851588bda090a5df7e973397ff2524cc9196513a5824e9dbc592b463c6eda.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1418411065",
+    "su": "https://github.com/WolffsRoom/Ambidextro-Vita",
+    "rp": "https://github.com/WolffsRoom/Ambidextro-Vita/releases/tag/v0.1.0-beta.1",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/WolffsRoom/Ambidextro-Vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/WolffsRoom/Ambidextro-Vita/releases/download/v0.1.0-beta.1/AmbidextroVita-v0.1.0-beta.1.vpk",
         "rec": true
       }
     ]
@@ -71556,6 +71729,47 @@
     "su": "http://wololo.net/talk/viewtopic.php?f=116&t=46845",
     "rp": "http://wololo.net/talk/viewtopic.php?f=116&t=46845",
     "ua": "2026-08-13T15:34:48.670908+00:00"
+  },
+  {
+    "id": "easy-power-refresh",
+    "tid": "APWRFRESH",
+    "n": "Easy Power Refresh",
+    "d": "Power options + NoNpDrm games loader all together in one app!",
+    "ld": "Power Options + NoNpDrm Games Installer all together in one app!.",
+    "aids": [
+      "onelua"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "installer"
+    ],
+    "req": "- Add Export Multimedia file : mp3, mp4, jpg, png (file must be in \"ux0:Multimedia\").<br>\n- To be able to use option \"NoNpDrm Games\" you must have correctly installed the  (NoNpDrm (https://github.com/TheOfficialFloW/NoNpDrm/releases/tag/v1.1)) by TheFloW!",
+    "st": "Legacy",
+    "v": "2.01",
+    "vd": "2017-12-06",
+    "sz": 2422281,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/easy-power-refresh/ebaaeae45c7b99bc9ddc417c0b241216416a1a966cb426b596bcace3082d7661.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/easy-power-refresh/7e38d782042abb7df404fdcdc54d45ef2e86d0a3d333e89f09426d59e876328f.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/easy-power-refresh/b0e670271796af268a14f571e108b1b681c46cbdc44a2fd7670512c8f3fbae5b.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:107440017",
+    "su": "https://github.com/ONElua/Easy-Power-Refresh",
+    "rp": "https://github.com/ONElua/Easy-Power-Refresh/releases/tag/2.01",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/ONElua/Easy-Power-Refresh"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/ONElua/Easy-Power-Refresh/releases/download/2.01/Easy-Power-Refresh.vpk",
+        "rec": true
+      }
+    ]
   },
   {
     "id": "vitamon-go",

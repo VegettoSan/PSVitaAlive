@@ -1,0 +1,44 @@
+{
+  "id": "pizzatowernoiseshardoween",
+  "tid": "PTNHW0001",
+  "n": "Noise's Hardoween",
+  "d": "Pizza Tower (Noise's Hardoween Demo) port to PS Vita.",
+  "ld": "An unofficial port of Pizza Tower: Noise's Hardoween Demo for the PlayStation Vita. em>",
+  "aids": [
+    "wolff"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- This repository and its releases do not include Pizza Tower's proprietary game data. You must obtain the free demo from Noise's Hardoween by Pizza Tower Fan (https://pizza-t0w3rfan.itch.io/noises-hardoween). The VPK cannot run by itself: the user's data.win must be copied to the Vita.\n- A PlayStation Vita running HENkaku / Enso on firmware 3.60 or 3.65;\n- kubridge (https://github.com/bythos14/kubridge) plugin installed;\n- FdFix (https://github.com/TheOfficialFloW/FdFix) plugin installed (or equivalent rePatch file-descriptor handling);\n- You will need both the Vita port VPK and the original PC demo game files:",
+  "st": "Archive",
+  "v": "0.41",
+  "vd": "2026-11-22",
+  "sz": 17210652,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pizzatowernoiseshardoween/3c9331d99b7f3e032faf7a4a6ee9c41d2bcfa99108408f0246851360d56d906e.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pizzatowernoiseshardoween/cd5e5d2be63cb9934aa3a9e81fb4a56b8c3e94a38bc2c0a4cb1e410189c60159.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pizzatowernoiseshardoween/fb241917283b16cfe1d0388a8791499f25c89e64b77085865cd1b918355b8387.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pizzatowernoiseshardoween/b647f47de1b03ce77fac7783a4b1d69e128f6e94f4daf963bb43b8d43ef0e289.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pizzatowernoiseshardoween/171b62bf1ca97641576c01e250a24aa811eabce82041d1be67b98dfc682f03fd.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pizzatowernoiseshardoween/29a2f7af42b34b4d7f4872bf47332fcbe9c0c6257f238b4c081bafb5ac5e2b75.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1467906878",
+  "su": "https://github.com/WolffsRoom/PizzaTowerNoisesHardoween",
+  "rp": "https://github.com/WolffsRoom/PizzaTowerNoisesHardoween/releases/tag/v0.41",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/WolffsRoom/PizzaTowerNoisesHardoween"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/WolffsRoom/PizzaTowerNoisesHardoween/releases/download/v0.41/PizzaTowerHardoween-v0.41.vpk",
+      "rec": true
+    }
+  ]
+}
