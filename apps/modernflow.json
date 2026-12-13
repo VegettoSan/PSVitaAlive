@@ -17,7 +17,12 @@
   "req": "HENkaku / h-encore",
   "sz": 10062722,
   "ic": "https://raw.githubusercontent.com/Eurycake/Modernflow/main/assets/sce_sys/icon0.png",
-  "ss": [],
+  "ss": [
+    "https://raw.githubusercontent.com/Eurycake/Modernflow/main/screenshots/psish.jpg",
+    "https://raw.githubusercontent.com/Eurycake/Modernflow/main/screenshots/deckish.jpg",
+    "https://raw.githubusercontent.com/Eurycake/Modernflow/main/screenshots/xish.jpg",
+    "https://raw.githubusercontent.com/Eurycake/Modernflow/main/screenshots/nswish.jpg"
+  ],
   "l": [
     {
       "t": "Download",
