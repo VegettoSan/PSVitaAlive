@@ -96,18 +96,6 @@
       "title_id": "SNTA00001",
       "sha256": "5e4b54a37c2f340fb0f14abc1de27c5a879cd9dbfc2924c6257ac86595e310c7",
       "md5": "f5808142717f450ac0e488f91a634798"
-    },
-    "vitasim": {
-      "version": "1.0.0",
-      "source_url": "https://github.com/Reyanon/VitaSim/releases/download/v1.0.0/VitaSim_v1.0.0.vpk",
-      "archive_identifier": "psvitaalive-vitasim",
-      "filename": "vitasim v1.0.0.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-13T21:33:31+00:00",
-      "size_bytes": 3627566,
-      "title_id": "SIMS00001",
-      "sha256": "0e3f65ae6d687102a934d9e7c1618da09debb50029101f14917d12eb24b80aff",
-      "md5": "d8b2527d0ae65cc3b954f28bca4ca27e"
     }
   },
   "superseded": {
