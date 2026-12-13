@@ -84,6 +84,192 @@
     ]
   },
   {
+    "id": "deus-ex-gxm",
+    "tid": "DXGXM2000",
+    "n": "Deus Ex GXM",
+    "d": "Native PS Vita port of Deus Ex with an sceGxm renderer.",
+    "ld": "Ater-Solis brings the original Deus Ex to Vita using OpenDE. The VPK does not include the PC game data.",
+    "aids": [
+      "ater-solis"
+    ],
+    "cid": "ports",
+    "sids": [
+      "fps"
+    ],
+    "req": "Requires your own Deus Ex GOTY 1112fm installation or the official 1002f demo. Copy System, Maps, Textures, Sounds and Music to ux0:data/DXV/game-data/. No kubridge or libshacccg plugin is required.",
+    "st": "Verified",
+    "v": "1.03",
+    "vd": "2026-12-13",
+    "sz": 2752411,
+    "ic": "https://archive.org/download/psvitaalive-deus-ex-gxm/icon0.png",
+    "su": "https://github.com/Ater-Solis/Deus_Ex_GXM",
+    "rp": "https://github.com/Ater-Solis/Deus_Ex_GXM/releases/tag/1.02",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Ater-Solis/Deus_Ex_GXM/releases/download/1.03/DXV.vpk",
+        "sz": 2752411,
+        "rec": true
+      }
+    ],
+    "ss": [
+      "https://archive.org/download/psvitaalive-deus-ex-gxm/icon0.png"
+    ]
+  },
+  {
+    "id": "fnaf2-ps-vita",
+    "tid": "FNAF20002",
+    "n": "Five Nights at Freddy's 2",
+    "d": "Unofficial PS Vita port of FNaF 2 (Android 2.0.6)",
+    "ld": "An unofficial PS Vita port of **Five Nights at Freddy's 2** (Android version 2.0.7, also works with 2.0.6).",
+    "aids": [
+      "noxgp"
+    ],
+    "cid": "ports",
+    "sids": [
+      "horror"
+    ],
+    "req": "- You need a Vita with HENkaku/Ensō and VitaShell, and a PC with Python 3.8+ and ffmpeg.\n- Prepare the game data. Download FNaF2_Vita_DataTool.zip and extract it.\n- Copy the data to the Vita. Copy the game folder to ux0:data/fnaf2/, so you have ux0:data/fnaf2/game/application.ccn. Watch out for a nested game/game folder.\n- This repository contains no game files. You need your own legally obtained copy of the FNaF 2 Android APK.\n- You need a Vita with HENkaku/Ensō and VitaShell, plus a PC with Python 3.8+ and ffmpeg. Windows, macOS and Linux all work.\n- Copy the data to the Vita. Copy the game folder to ux0:data/fnaf2/, so you end up with ux0:data/fnaf2/game/application.ccn. Watch out for a nested game/game folder.",
+    "st": "Archive",
+    "v": "1.0.5",
+    "vd": "2026-12-13",
+    "sz": 1046064,
+    "ic": "https://archive.org/download/psvitaalive-fnaf2-ps-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-fnaf2-ps-vita/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1467940122",
+    "su": "https://github.com/noxgp/fnaf2_ps_vita",
+    "rp": "https://github.com/noxgp/fnaf2_ps_vita/releases/tag/v1.0.2",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/noxgp/fnaf2_ps_vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/noxgp/fnaf2_ps_vita/releases/download/v1.0.5/FNaF2_Vita_v1.0.5.vpk",
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/psvitaalive-fnaf2-ps-vita/Game%20Files%20for%20PSVA%20fnaf2.zip",
+        "sz": 89653248,
+        "xp": "ux0:data/",
+        "ips": [
+          "fnaf2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fnaf3-ps-vita",
+    "tid": "FNAF30003",
+    "n": "Five Nights at Freddy's 3",
+    "d": "Unofficial native PS Vita port of Five Nights at Freddy's 3 (Android 2.0.4).",
+    "ld": "An unofficial PS Vita port of **Five Nights at Freddy's 3** (Android version 2.0.4).",
+    "aids": [
+      "noxgp"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- This VPK contains no game files. You need your own copy of the FNaF 3 Android APK (version 2.0.4). If you already have ux0:data/fnaf3/game from v1.0.0, just install the new VPK over the old one.\n- Copy the folder fnaf3_data/game to ux0:data/fnaf3/, so you have ux0:data/fnaf3/game/game.ccn.\n- This repository contains no game files. You need your own legally obtained copy of the FNaF 3 Android APK.\n- You need a Vita with HENkaku/Ensō and VitaShell. You also need a PC with Python 3.8+.\n- Copy the data to the Vita. Copy the game folder to ux0:data/fnaf3/, so you end up with ux0:data/fnaf3/game/game.ccn.",
+    "st": "Archive",
+    "v": "1.0.5",
+    "vd": "2026-12-13",
+    "sz": 2451265,
+    "ic": "https://archive.org/download/psvitaalive-fnaf3-ps-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-fnaf3-ps-vita/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1464770260",
+    "su": "https://github.com/noxgp/fnaf3_ps_vita",
+    "rp": "https://github.com/noxgp/fnaf3_ps_vita/releases/tag/v1.0.1",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/noxgp/fnaf3_ps_vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/noxgp/fnaf3_ps_vita/releases/download/v1.0.5/FNaF3_Vita_v1.0.5.vpk",
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/psvitaalive-fnaf3-ps-vita/Game%20Files%20for%20PSVA%20fnaf3.zip",
+        "sz": 174692762,
+        "xp": "ux0:data/",
+        "ips": [
+          "fnaf3"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fnaf4-ps-vita",
+    "tid": "FNAF40004",
+    "n": "Five Nights at Freddy's 4",
+    "d": "Unofficial PS Vita port of Five Nights at Freddy's 4 (Android 2.0.4) — native Clickteam Fusion runtime in C++/SDL2. Bring your own APK; no game files included.",
+    "ld": "An unofficial PS Vita port of **Five Nights at Freddy's 4** (Android version 2.0.4).",
+    "aids": [
+      "noxgp"
+    ],
+    "cid": "ports",
+    "sids": [
+      "source-port",
+      "horror",
+      "other"
+    ],
+    "v": "1.0.1",
+    "vd": "2026-12-13",
+    "req": "- No game files are included. You need your own copy of the FNaF 4 Android APK (2.0.4).\n- Copy the resulting fnaf4_data/game folder to ux0:data/fnaf4/game/ on the Vita (VitaShell FTP or USB).\n- This repository contains no game files. You need your own legally obtained copy of the FNaF 4 Android APK.\n- Make the game data from your own APK (below) and copy the fnaf4_data/game folder to ux0:data/fnaf4/game/.\n- Saves go to ux0:data/fnaf4/. Updating the port only needs the new VPK; the data folder stays.\n- Then copy the resulting fnaf4_data/game folder to ux0:data/fnaf4/game/ on the Vita (VitaShell FTP / USB) and start the game.",
+    "sz": 3002545,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/noxgp/fnaf4_ps_vita/releases/download/v1.0.1/FNaF4_Vita_v1.0.1.vpk",
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/psvitaalive-fnaf4-ps-vita/Game%20Files%20for%20PSVA%20fnaf4.zip",
+        "sz": 461058867,
+        "xp": "ux0:data/",
+        "ips": [
+          "fnaf4"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/noxgp/fnaf4_ps_vita"
+      }
+    ],
+    "ic": "https://archive.org/download/psvitaalive-fnaf4-ps-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-fnaf4-ps-vita/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1494120170",
+    "su": "https://github.com/noxgp/fnaf4_ps_vita",
+    "rp": "https://github.com/noxgp/fnaf4_ps_vita/releases/tag/v1.0.0"
+  },
+  {
     "id": "grabatron-vita",
     "tid": "GRABV0001",
     "n": "Grabatron Vita",
@@ -286,6 +472,65 @@
     ]
   },
   {
+    "id": "super-mario-galaxy",
+    "tid": "SMGV00001",
+    "n": "Super Mario Galaxy",
+    "d": "Super Mario Galaxy, running natively on PS Vita. Rear touch Star Bit aiming, touch and tilt controls.",
+    "ld": "This is Super Mario Galaxy running natively on a PS Vita. There's no emulator and no streaming involved: the game itself was rebuilt to run on the Vita's own processor and graphics chip.",
+    "aids": [
+      "cboc-vita-lab"
+    ],
+    "cid": "ports",
+    "sids": [
+      "adventure",
+      "platformer",
+      "puzzle",
+      "source-port"
+    ],
+    "v": "3.1.2",
+    "vd": "2026-12-13",
+    "req": "- ur0:data/libshacccg.suprx\n- You'll need your own copy of the game (Wii, USA, RMGE01).",
+    "sz": 13719893,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/CBOC-Vita-Lab/galaxy-vita/releases/download/v3.1.2/Galaxy-Vita.vpk",
+        "sz": 13719893,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files USA",
+        "u": "https://archive.org/download/smg-vita/Game%20Files%20for%20PSVA.zip",
+        "sz": 2469606195,
+        "xp": "ux0:data/",
+        "ips": [
+          "smg"
+        ]
+      },
+      {
+        "t": "Mod",
+        "n": "HD Textures",
+        "u": "https://archive.org/download/smg-vita/hdtex.pack",
+        "sz": 4718592,
+        "xp": "ux0:data/smg/"
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/CBOC-Vita-Lab/galaxy-vita"
+      }
+    ],
+    "ic": "https://archive.org/download/smg-vita/New%20icon0.png",
+    "ss": [
+      "https://archive.org/download/smg-vita/shot0.png",
+      "https://archive.org/download/smg-vita/shot.png",
+      "https://archive.org/download/smg-vita/shot1.png"
+    ]
+  },
+  {
     "id": "todvita",
     "tid": "TODR00002",
     "n": "Total Overdose",
@@ -361,6 +606,47 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://github.com/maxxieheart/towers-rebuilt-vita/releases/download/v1.5/LOTR.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "vita-return-to-launcher",
+    "tid": "RTLCONFIG",
+    "n": "Return to Launcher",
+    "d": "PS Vita taiHEN plugin that reopens your launcher after a game closes, with a companion app for setup",
+    "ld": "A taiHEN plugin for the PS Vita to automatically re-open homebrew launcher apps once a game has been closed. Multiple launchers can be used at once and one app can be launched when the Vita boots up.",
+    "aids": [
+      "jimbob4000"
+    ],
+    "cid": "plugins",
+    "sids": [
+      "other"
+    ],
+    "req": "- Plugin for manual install (return-to-launcher.suprx).\n- App for easy install and configuration (Return to Launcher, RTLCONFIG): installs, updates and removes the plugin, changing only its own line in the tai config with a backup first. Picks your launchers and startup app from the apps on your Vita, and changes the other settings.\n- With the app: install the VPK, open Return to Launcher, choose Install plugin, pick your launchers, then restart the Vita.\n- By hand: copy return-to-launcher.suprx to ur0:tai/, add ur0:tai/return-to-launcher.suprx under main in your tai config, and restart. The plugin creates ux0:data/ReturnToLauncher/config.txt with a short guide; set launchers= there.\n- Requires HENkaku/taiHEN. Tested on firmware 3.65.\n- You can also install the standalone plugin by hand and edit its settings file yourself.\n- Open Return to Launcher and choose Install plugin. It copies the plugin to ur0:tai/return-to-launcher.suprx and adds one line under main in your tai config. A backup, config_rtl_backup.txt, is saved next to the tai config first.\n- Copy return-to-launcher.suprx to ur0:tai/ (another folder works, but keep the file name).\n- In your tai config (ux0:tai/config.txt if you have one, otherwise ur0:tai/config.txt), add the line under main:\n- With the app: install the new VPK and open the app. If its plugin is newer than the installed one, it offers to update it (only the plugin file is replaced). Then restart the Vita.",
+    "st": "Archive",
+    "v": "1.2.0",
+    "vd": "2026-12-13",
+    "sz": 404744,
+    "ic": "https://archive.org/download/psvitaalive-vita-return-to-launcher/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-vita-return-to-launcher/shot_01.jpg",
+      "https://archive.org/download/psvitaalive-vita-return-to-launcher/shot_02.jpg"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1490311801",
+    "su": "https://github.com/jimbob4000/Vita-Return-to-Launcher",
+    "rp": "https://github.com/jimbob4000/Vita-Return-to-Launcher/releases/tag/v1.0.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/jimbob4000/Vita-Return-to-Launcher"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/jimbob4000/Vita-Return-to-Launcher/releases/download/v1.2.0/ReturnToLauncher-1.2.0.vpk",
         "rec": true
       }
     ]
@@ -543,108 +829,6 @@
         "rec": true
       }
     ]
-  },
-  {
-    "id": "fnaf3-ps-vita",
-    "tid": "FNAF30003",
-    "n": "Five Nights at Freddy's 3",
-    "d": "Unofficial native PS Vita port of Five Nights at Freddy's 3 (Android 2.0.4).",
-    "ld": "An unofficial PS Vita port of **Five Nights at Freddy's 3** (Android version 2.0.4).",
-    "aids": [
-      "noxgp"
-    ],
-    "cid": "ports",
-    "sids": [
-      "other"
-    ],
-    "req": "- This VPK contains no game files. You need your own copy of the FNaF 3 Android APK (version 2.0.4). If you already have ux0:data/fnaf3/game from v1.0.0, just install the new VPK over the old one.\n- Copy the folder fnaf3_data/game to ux0:data/fnaf3/, so you have ux0:data/fnaf3/game/game.ccn.\n- This repository contains no game files. You need your own legally obtained copy of the FNaF 3 Android APK.\n- You need a Vita with HENkaku/Ensō and VitaShell. You also need a PC with Python 3.8+.\n- Copy the data to the Vita. Copy the game folder to ux0:data/fnaf3/, so you end up with ux0:data/fnaf3/game/game.ccn.",
-    "st": "Archive",
-    "v": "1.0.4",
-    "vd": "2026-12-12",
-    "sz": 2450617,
-    "ic": "https://archive.org/download/psvitaalive-fnaf3-ps-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-fnaf3-ps-vita/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1464770260",
-    "su": "https://github.com/noxgp/fnaf3_ps_vita",
-    "rp": "https://github.com/noxgp/fnaf3_ps_vita/releases/tag/v1.0.1",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/noxgp/fnaf3_ps_vita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-fnaf3-ps-vita/fnaf3-ps-vita%20v1.0.4.vpk",
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/psvitaalive-fnaf3-ps-vita/Game%20Files%20for%20PSVA%20fnaf3.zip",
-        "sz": 174692762,
-        "xp": "ux0:data/",
-        "ips": [
-          "fnaf3"
-        ]
-      }
-    ]
-  },
-  {
-    "id": "fnaf4-ps-vita",
-    "tid": "FNAF40004",
-    "n": "Five Nights at Freddy's 4",
-    "d": "Unofficial PS Vita port of Five Nights at Freddy's 4 (Android 2.0.4) — native Clickteam Fusion runtime in C++/SDL2. Bring your own APK; no game files included.",
-    "ld": "An unofficial PS Vita port of **Five Nights at Freddy's 4** (Android version 2.0.4).",
-    "aids": [
-      "noxgp"
-    ],
-    "cid": "ports",
-    "sids": [
-      "source-port",
-      "horror",
-      "other"
-    ],
-    "v": "1.0.0",
-    "vd": "2026-12-12",
-    "req": "- No game files are included. You need your own copy of the FNaF 4 Android APK (2.0.4).\n- Copy the resulting fnaf4_data/game folder to ux0:data/fnaf4/game/ on the Vita (VitaShell FTP or USB).\n- This repository contains no game files. You need your own legally obtained copy of the FNaF 4 Android APK.\n- Make the game data from your own APK (below) and copy the fnaf4_data/game folder to ux0:data/fnaf4/game/.\n- Saves go to ux0:data/fnaf4/. Updating the port only needs the new VPK; the data folder stays.\n- Then copy the resulting fnaf4_data/game folder to ux0:data/fnaf4/game/ on the Vita (VitaShell FTP / USB) and start the game.",
-    "sz": 2538423,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-fnaf4-ps-vita/fnaf4-ps-vita%20v1.0.0.vpk",
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/psvitaalive-fnaf4-ps-vita/Game%20Files%20for%20PSVA%20fnaf4.zip",
-        "sz": 461058867,
-        "xp": "ux0:data/",
-        "ips": [
-          "fnaf4"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/noxgp/fnaf4_ps_vita"
-      }
-    ],
-    "ic": "https://archive.org/download/psvitaalive-fnaf4-ps-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-fnaf4-ps-vita/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1494120170",
-    "su": "https://github.com/noxgp/fnaf4_ps_vita",
-    "rp": "https://github.com/noxgp/fnaf4_ps_vita/releases/tag/v1.0.0"
   },
   {
     "id": "manhunt",
@@ -2910,47 +3094,6 @@
     ]
   },
   {
-    "id": "vita-return-to-launcher",
-    "tid": "RTLCONFIG",
-    "n": "Return to Launcher",
-    "d": "PS Vita taiHEN plugin that reopens your launcher after a game closes, with a companion app for setup",
-    "ld": "A taiHEN plugin for the PS Vita to automatically re-open homebrew launcher apps once a game has been closed. Multiple launchers can be used at once and one app can be launched when the Vita boots up.",
-    "aids": [
-      "jimbob4000"
-    ],
-    "cid": "plugins",
-    "sids": [
-      "other"
-    ],
-    "req": "- Plugin for manual install (return-to-launcher.suprx).\n- App for easy install and configuration (Return to Launcher, RTLCONFIG): installs, updates and removes the plugin, changing only its own line in the tai config with a backup first. Picks your launchers and startup app from the apps on your Vita, and changes the other settings.\n- With the app: install the VPK, open Return to Launcher, choose Install plugin, pick your launchers, then restart the Vita.\n- By hand: copy return-to-launcher.suprx to ur0:tai/, add ur0:tai/return-to-launcher.suprx under main in your tai config, and restart. The plugin creates ux0:data/ReturnToLauncher/config.txt with a short guide; set launchers= there.\n- Requires HENkaku/taiHEN. Tested on firmware 3.65.\n- You can also install the standalone plugin by hand and edit its settings file yourself.\n- Open Return to Launcher and choose Install plugin. It copies the plugin to ur0:tai/return-to-launcher.suprx and adds one line under main in your tai config. A backup, config_rtl_backup.txt, is saved next to the tai config first.\n- Copy return-to-launcher.suprx to ur0:tai/ (another folder works, but keep the file name).\n- In your tai config (ux0:tai/config.txt if you have one, otherwise ur0:tai/config.txt), add the line under main:\n- With the app: install the new VPK and open the app. If its plugin is newer than the installed one, it offers to update it (only the plugin file is replaced). Then restart the Vita.",
-    "st": "Archive",
-    "v": "1.0.0",
-    "vd": "2026-12-09",
-    "sz": 303336,
-    "ic": "https://archive.org/download/psvitaalive-vita-return-to-launcher/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-vita-return-to-launcher/shot_01.jpg",
-      "https://archive.org/download/psvitaalive-vita-return-to-launcher/shot_02.jpg"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1490311801",
-    "su": "https://github.com/jimbob4000/Vita-Return-to-Launcher",
-    "rp": "https://github.com/jimbob4000/Vita-Return-to-Launcher/releases/tag/v1.0.0",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/jimbob4000/Vita-Return-to-Launcher"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-vita-return-to-launcher/vita-return-to-launcher%20v1.0.0.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
     "id": "zenonia-4-vita",
     "tid": "PSVZ00004",
     "n": "Zenonia 4 Vita",
@@ -3134,40 +3277,6 @@
     ],
     "ss": [
       "https://archive.org/download/psvitaalive-aitd-series-engine-vita/media_c6ea1feec5c77c470d793af3e7a4c757488a11518b72ab7e46911a7ff3853294.png"
-    ]
-  },
-  {
-    "id": "deus-ex-gxm",
-    "tid": "DXGXM2000",
-    "n": "Deus Ex GXM",
-    "d": "Native PS Vita port of Deus Ex with an sceGxm renderer.",
-    "ld": "Ater-Solis brings the original Deus Ex to Vita using OpenDE. The VPK does not include the PC game data.",
-    "aids": [
-      "ater-solis"
-    ],
-    "cid": "ports",
-    "sids": [
-      "fps"
-    ],
-    "req": "Requires your own Deus Ex GOTY 1112fm installation or the official 1002f demo. Copy System, Maps, Textures, Sounds and Music to ux0:data/DXV/game-data/. No kubridge or libshacccg plugin is required.",
-    "st": "Verified",
-    "v": "1.02",
-    "vd": "2026-12-08",
-    "sz": 2691905,
-    "ic": "https://archive.org/download/psvitaalive-deus-ex-gxm/icon0.png",
-    "su": "https://github.com/Ater-Solis/Deus_Ex_GXM",
-    "rp": "https://github.com/Ater-Solis/Deus_Ex_GXM/releases/tag/1.02",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-deus-ex-gxm/deus-ex-gxm%20v1.02.vpk",
-        "sz": 2691905,
-        "rec": true
-      }
-    ],
-    "ss": [
-      "https://archive.org/download/psvitaalive-deus-ex-gxm/icon0.png"
     ]
   },
   {
@@ -7099,56 +7208,6 @@
     ]
   },
   {
-    "id": "fnaf2-ps-vita",
-    "tid": "FNAF20002",
-    "n": "Five Nights at Freddy's 2",
-    "d": "Unofficial PS Vita port of FNaF 2 (Android 2.0.6)",
-    "ld": "An unofficial PS Vita port of **Five Nights at Freddy's 2** (Android version 2.0.7, also works with 2.0.6).",
-    "aids": [
-      "noxgp"
-    ],
-    "cid": "ports",
-    "sids": [
-      "horror"
-    ],
-    "req": "- You need a Vita with HENkaku/Ensō and VitaShell, and a PC with Python 3.8+ and ffmpeg.\n- Prepare the game data. Download FNaF2_Vita_DataTool.zip and extract it.\n- Copy the data to the Vita. Copy the game folder to ux0:data/fnaf2/, so you have ux0:data/fnaf2/game/application.ccn. Watch out for a nested game/game folder.\n- This repository contains no game files. You need your own legally obtained copy of the FNaF 2 Android APK.\n- You need a Vita with HENkaku/Ensō and VitaShell, plus a PC with Python 3.8+ and ffmpeg. Windows, macOS and Linux all work.\n- Copy the data to the Vita. Copy the game folder to ux0:data/fnaf2/, so you end up with ux0:data/fnaf2/game/application.ccn. Watch out for a nested game/game folder.",
-    "st": "Archive",
-    "v": "1.0.4",
-    "vd": "2026-12-02",
-    "sz": 1045946,
-    "ic": "https://archive.org/download/psvitaalive-fnaf2-ps-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-fnaf2-ps-vita/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1467940122",
-    "su": "https://github.com/noxgp/fnaf2_ps_vita",
-    "rp": "https://github.com/noxgp/fnaf2_ps_vita/releases/tag/v1.0.2",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/noxgp/fnaf2_ps_vita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-fnaf2-ps-vita/fnaf2-ps-vita%20v1.0.4.vpk",
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/psvitaalive-fnaf2-ps-vita/Game%20Files%20for%20PSVA%20fnaf2.zip",
-        "sz": 89653248,
-        "xp": "ux0:data/",
-        "ips": [
-          "fnaf2"
-        ]
-      }
-    ]
-  },
-  {
     "id": "nba-2k16",
     "tid": "NBA2K1600",
     "n": "NBA 2K16",
@@ -7339,65 +7398,6 @@
     "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/games.png",
     "ss": [
       "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/games.png"
-    ]
-  },
-  {
-    "id": "super-mario-galaxy",
-    "tid": "SMGV00001",
-    "n": "Super Mario Galaxy",
-    "d": "Super Mario Galaxy, running natively on PS Vita. Rear touch Star Bit aiming, touch and tilt controls.",
-    "ld": "This is Super Mario Galaxy running natively on a PS Vita. There's no emulator and no streaming involved: the game itself was rebuilt to run on the Vita's own processor and graphics chip.",
-    "aids": [
-      "cboc-vita-lab"
-    ],
-    "cid": "ports",
-    "sids": [
-      "adventure",
-      "platformer",
-      "puzzle",
-      "source-port"
-    ],
-    "v": "3.0.4",
-    "vd": "2026-12-02",
-    "req": "- ur0:data/libshacccg.suprx\n- You'll need your own copy of the game (Wii, USA, RMGE01).",
-    "sz": 13347338,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/smg-vita/super-mario-galaxy%20v3.0.4.vpk",
-        "sz": 13347338,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files USA",
-        "u": "https://archive.org/download/smg-vita/Game%20Files%20for%20PSVA.zip",
-        "sz": 2469606195,
-        "xp": "ux0:data/",
-        "ips": [
-          "smg"
-        ]
-      },
-      {
-        "t": "Mod",
-        "n": "HD Textures",
-        "u": "https://archive.org/download/smg-vita/hdtex.pack",
-        "sz": 4718592,
-        "xp": "ux0:data/smg/"
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/CBOC-Vita-Lab/galaxy-vita"
-      }
-    ],
-    "ic": "https://archive.org/download/smg-vita/New%20icon0.png",
-    "ss": [
-      "https://archive.org/download/smg-vita/shot0.png",
-      "https://archive.org/download/smg-vita/shot.png",
-      "https://archive.org/download/smg-vita/shot1.png"
     ]
   },
   {
