@@ -16,9 +16,9 @@
   "v": "1.05",
   "vd": "2026-06-27",
   "sz": 1245825,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitavault-backup-utility/693000cbbcdc67b7dc456262526bba2e81ec925599feab24e0fb9acfc53c4f8b.png",
+  "ic": "https://archive.org/download/psvitaalive-vitavault-backup-utility/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitavault-backup-utility/bca740b096409f7dcb366839783b60154a78941ae1b74b003b397b44b1efced5.png"
+    "https://archive.org/download/psvitaalive-vitavault-backup-utility/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:1243382221",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/theheroGAC/VitaVault-Backup-utility/releases/download/1.05/VitaVault.vpk",
+      "u": "https://archive.org/download/psvitaalive-vitavault-backup-utility/vitavault-backup-utility%20v1.05.vpk",
       "rec": true
     }
   ]
