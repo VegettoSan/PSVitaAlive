@@ -47,7 +47,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/modernflow/580ad1649b278eeed45e939da6f8fc8df938892cdb1e0adf046b748d4982d5e6.jpg": "shot_04.jpg"
   },
   "attempted": [
-    "modernflow v0.5.2.vpk"
+    "modernflow v0.5.2.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-13T07:41:27+00:00",
