@@ -1,0 +1,50 @@
+{
+  "app_id": "verdant-vita",
+  "identifier": "psvitaalive-verdant-vita",
+  "source_url": "https://github.com/stevenjc2009-byte/verdant-vita/releases/download/v0.4.0/verdant.vpk",
+  "files": {
+    "verdant-vita v0.4.0.vpk": {
+      "size": 58546337,
+      "md5": "08f9c82e7aa7497881257e27a408c0a4",
+      "sha256": "42d69fd3aeb0c299b4905b9bd2631243bcf6b34ff07f8620b7e0599cb68f4783"
+    },
+    "icon0.png": {
+      "size": 1320,
+      "md5": "39bee811843db7fe34a4985715ea57cd",
+      "sha256": "382a077fe2646452fb40f6114aea1c3d7c4861987f44e268f3ebe22004bb8284"
+    },
+    "shot_01.png": {
+      "size": 6201,
+      "md5": "78052561539cecfa21a15393f3fe379d",
+      "sha256": "dbd0dd823506b827a432e5ea9a32623c6f462909c106b33d3585b5e549c494e8"
+    },
+    "SOURCES.txt": {
+      "size": 686,
+      "md5": "b7ff59671e5e2b4b2b233a72f57d237b",
+      "sha256": "432542d50ab4b228e10103406f1ca521cb5e013ff45a3fc1e062aa3f62a73c64"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/verdant-vita/382a077fe2646452fb40f6114aea1c3d7c4861987f44e268f3ebe22004bb8284.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/verdant-vita/dbd0dd823506b827a432e5ea9a32623c6f462909c106b33d3585b5e549c494e8.png": "shot_01.png"
+  },
+  "attempted": [
+    "verdant-vita v0.4.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-13T00:10:03+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "VRDT00001",
+    "name": "Verdant Desktop",
+    "search_title": "Verdant Desktop",
+    "version": "0.4.0",
+    "repo": "stevenjc2009-byte/verdant-vita",
+    "tag": "v0.4.0",
+    "asset": "verdant.vpk",
+    "url": "https://github.com/stevenjc2009-byte/verdant-vita/releases/download/v0.4.0/verdant.vpk",
+    "size": 58546337,
+    "sha256": "42d69fd3aeb0c299b4905b9bd2631243bcf6b34ff07f8620b7e0599cb68f4783",
+    "creator": "stevenjc2009-byte"
+  }
+}
