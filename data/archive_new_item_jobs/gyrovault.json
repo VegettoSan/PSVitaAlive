@@ -1,0 +1,50 @@
+{
+  "app_id": "gyrovault",
+  "identifier": "psvitaalive-gyrovault",
+  "source_url": "https://github.com/stevenjc2009-byte/gyrovault/releases/download/v3.0.0/gyrovault.vpk",
+  "files": {
+    "gyrovault v3.0.0.vpk": {
+      "size": 1909477,
+      "md5": "03a4cecadcca8e6c643d055176087806",
+      "sha256": "a9c1b3c14380f394acb720ecb1c9fa4f8e175b6c7b189cc409afd4f86a22e991"
+    },
+    "icon0.png": {
+      "size": 3958,
+      "md5": "92db007d26acc8dd61b56d1b5358e04c",
+      "sha256": "ad6e96241b5321fe175f64134a79d14cc644cb542238e8aba1e4bc621702486b"
+    },
+    "shot_01.png": {
+      "size": 31867,
+      "md5": "98eb99f1447e992bb5a48acef58664f8",
+      "sha256": "5aa843ff65463e114ec300f6c8bca061a07234e18320608a043fdc9c09e170d4"
+    },
+    "SOURCES.txt": {
+      "size": 667,
+      "md5": "5225e0971eb4c9a69bb65dfad8337dc6",
+      "sha256": "d724452313bbfd96b63dcae067dc6713775a58f3b9e2a93ff9a34133cc667d00"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gyrovault/ad6e96241b5321fe175f64134a79d14cc644cb542238e8aba1e4bc621702486b.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gyrovault/5aa843ff65463e114ec300f6c8bca061a07234e18320608a043fdc9c09e170d4.png": "shot_01.png"
+  },
+  "attempted": [
+    "gyrovault v3.0.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-13T00:04:57+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "GYRV00001",
+    "name": "Gyrovault",
+    "search_title": "Gyrovault",
+    "version": "3.0.0",
+    "repo": "stevenjc2009-byte/gyrovault",
+    "tag": "v3.0.0",
+    "asset": "gyrovault.vpk",
+    "url": "https://github.com/stevenjc2009-byte/gyrovault/releases/download/v3.0.0/gyrovault.vpk",
+    "size": 1909477,
+    "sha256": "a9c1b3c14380f394acb720ecb1c9fa4f8e175b6c7b189cc409afd4f86a22e991",
+    "creator": "stevenjc2009-byte"
+  }
+}
