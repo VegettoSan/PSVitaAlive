@@ -13,9 +13,9 @@
   ],
   "req": "- Install VitaCybiko.vpk, then follow model setup. No firmware, commercial",
   "st": "Archive",
-  "v": "0.1.17-preview",
-  "vd": "2026-09-20",
-  "sz": 966729,
+  "v": "0.1.19-preview",
+  "vd": "2026-09-27",
+  "sz": 1024204,
   "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitacybiko/3657ff9d47249bc3db3f07a1608a84799781de703df31667bca50af7dcadc182.png",
   "ss": [
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitacybiko/fb5ad904de29ade246dec0abb4832f57196f68a0ee54208ca5b9d9a847b35079.png"
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/TheGh0stShip/VitaCybiko/releases/download/v0.1.17-preview/VitaCybiko.vpk",
+      "u": "https://github.com/TheGh0stShip/VitaCybiko/releases/download/v0.1.19-preview/VitaCybiko.vpk",
       "rec": true
     }
   ]
