@@ -1,0 +1,37 @@
+{
+  "app_id": "demonfront-vita",
+  "identifier": "psvitaalive-demonfront-vita",
+  "source_url": "https://github.com/Tobic-99/demonfront-vita/releases/download/v0.1/demonfront.vpk",
+  "files": {
+    "demonfront-vita v0.1.vpk": {
+      "size": 2727830,
+      "md5": "ef188d0722878a0e7d6c7551b2043061",
+      "sha256": "2b46898de2c43ebac9b2a5c2c1cae5cf093e54095244a318f28e076860069973"
+    },
+    "SOURCES.txt": {
+      "size": 318,
+      "md5": "b9eac6d55261ef44fab3a7d83bb8789f",
+      "sha256": "6f1cf015f50518a1a6d7d1039b06fa2758b21228b9d5b35d34d094a433f4db7d"
+    }
+  },
+  "media": {},
+  "attempted": [
+    "demonfront-vita v0.1.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-13T00:59:03+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "DMFR00001",
+    "name": "Demon Front",
+    "search_title": "Demon Front",
+    "version": "0.1",
+    "repo": "Tobic-99/demonfront-vita",
+    "tag": "v0.1",
+    "asset": "demonfront.vpk",
+    "url": "https://github.com/Tobic-99/demonfront-vita/releases/download/v0.1/demonfront.vpk",
+    "size": 2727830,
+    "sha256": "2b46898de2c43ebac9b2a5c2c1cae5cf093e54095244a318f28e076860069973",
+    "creator": "Tobic-99"
+  }
+}
