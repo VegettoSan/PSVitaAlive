@@ -96,18 +96,6 @@
       "title_id": "SNTA00001",
       "sha256": "5e4b54a37c2f340fb0f14abc1de27c5a879cd9dbfc2924c6257ac86595e310c7",
       "md5": "f5808142717f450ac0e488f91a634798"
-    },
-    "deus-ex-gxm": {
-      "version": "1.03",
-      "source_url": "https://github.com/Ater-Solis/Deus_Ex_GXM/releases/download/1.03/DXV.vpk",
-      "archive_identifier": "psvitaalive-deus-ex-gxm",
-      "filename": "deus-ex-gxm v1.03.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-13T18:56:07+00:00",
-      "size_bytes": 2752411,
-      "title_id": "DXGXM2000",
-      "sha256": "eb9289336848be17363ec62467a16100de2516392967fff020578dd4a071f73f",
-      "md5": "77ae7cb8785dcdb9db875377b666552f"
     }
   },
   "superseded": {
