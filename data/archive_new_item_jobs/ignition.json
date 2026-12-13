@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ignition/4664697e5b0a7ffbbccbde2fbe588e95a7550c1fdcbcaed434b460e979fd899e.png": "shot_01.png"
   },
   "attempted": [
-    "ignition v0.6.2.vpk"
+    "ignition v0.6.2.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-13T21:08:50+00:00",
