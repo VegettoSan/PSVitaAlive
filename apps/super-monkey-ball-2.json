@@ -1,0 +1,68 @@
+{
+  "id": "super-monkey-ball-2",
+  "tid": "SVBL00001",
+  "n": "Super Monkey Ball 2",
+  "d": "Unofficial native PS Vita port of the Super Monkey Ball 2 Main Game (Story, Challenge, Practice, and Replays) with a custom sceGxm renderer.",
+  "ld": "Native ARMv7 PS Vita port of the Super Monkey Ball 2 Main Game from GameCube (Super Vita Ball 2), running with a custom native sceGxm + vitaShaRK renderer.\n\nIncludes Story Mode, Challenge Mode, Practice Mode, Rankings, and end-to-end Replays (save from Goal Replay pause and watch back in Options > Replay). The HUD and minimap render at native 960 x 544 while 3D stages use automatic per-stage resolution scaling with bounded 60 Hz gameplay catch-up and 1,084 precompiled GXP shaders bundled in the VPK.\n\nVita Options include Stick Feel profiles (Vita, Vita Soft, GC 1:1), a dedicated live Stick Deadzone tuning screen (0%-30% with real-time raw drift and output meter), front/rear touch steering, menu touchscreen taps, gameplay button remapping, Cross/Circle confirm swap, R Quick Restart, L+Start developer stage picker, and optional gameplay cheats.\n\nParty Games, Extras, and automatic title-screen Attract Mode are excluded. Works at stock 444 MHz; 500 MHz via PSVshell is recommended for the heaviest themes.\n\nUpstream credit to girlyoulookthebest and the SMB2 contributors (smb2-decomp and smb2-pc).",
+  "aids": [
+    "hypnomalice"
+  ],
+  "cid": "ports",
+  "sids": [
+    "arcade",
+    "platformer",
+    "puzzle",
+    "source-port"
+  ],
+  "v": "1.0",
+  "vd": "2026-12-13",
+  "st": "Verified",
+  "sz": 2667222,
+  "req": "Requires ur0:data/libshacccg.suprx (install once via ShaRKBR33D if missing) and the uncompressed USA (NTSC-U) Super Monkey Ball 2 GameCube ISO (GM2E8P, disc 0, rev 0; 1,459,978,240 bytes; SHA-1 36902d42ee1ecea8b2144f3aef2c0fc3a62b71da) at ux0:data/SMBITA/game.iso. Allow ~2.5 GB free if downloading and extracting Game Files directly on the Vita. Works at stock 444 MHz; 500 MHz via PSVshell recommended for the heaviest stages.",
+  "cl": "v1.0 release: Fixed Options > Replay crash (replays now save and play back end-to-end), eliminated Story Stage Select ball-scroll freezes (10x-21x faster), fixed teleporter/effect-capture stalls, added Stick Feel profiles and a live Stick Deadzone tuning screen, added optional Vita Cheats and Missing-ISO setup card, removed inaccessible Party Game/Extras entries from Mode Select and Ranking, and expanded the bundled shader bank to 1,084 precompiled GXP shaders. Heaviest stages can still dip below 60 FPS at stock 444 MHz, and automatic Attract Mode remains disabled.",
+  "ic": "https://raw.githubusercontent.com/hypnomalice/Super-Vita-Ball-2/v1.0/packaging/sce_sys/icon0.png",
+  "ss": [
+    "https://raw.githubusercontent.com/hypnomalice/Super-Vita-Ball-2/main/docs/screenshots/gameplay-simple.png",
+    "https://raw.githubusercontent.com/hypnomalice/Super-Vita-Ball-2/main/docs/screenshots/gameplay-hollow.png",
+    "https://raw.githubusercontent.com/hypnomalice/Super-Vita-Ball-2/main/docs/screenshots/mode-select.png",
+    "https://raw.githubusercontent.com/hypnomalice/Super-Vita-Ball-2/main/docs/screenshots/vita-options.png",
+    "https://raw.githubusercontent.com/hypnomalice/Super-Vita-Ball-2/main/docs/screenshots/replay-list.png"
+  ],
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/hypnomalice/Super-Vita-Ball-2/releases/download/v1.0/Super.Monkey.Ball.2.vpk",
+      "sz": 2667222,
+      "rec": true
+    },
+    {
+      "t": "Game Files",
+      "n": "Data Files",
+      "u": "https://archive.org/download/SMBITA/SMBITA.zip",
+      "sz": 1084849874,
+      "xp": "ux0:data/",
+      "ips": [
+        "SMBITA"
+      ]
+    },
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/hypnomalice/Super-Vita-Ball-2"
+    },
+    {
+      "t": "Documentation",
+      "n": "Installation guide",
+      "u": "https://github.com/hypnomalice/Super-Vita-Ball-2/blob/v1.0/README.md#installation-v10"
+    },
+    {
+      "t": "Issues",
+      "n": "Report a bug",
+      "u": "https://github.com/hypnomalice/Super-Vita-Ball-2/issues"
+    }
+  ],
+  "sn": "GitHub",
+  "su": "https://github.com/hypnomalice/Super-Vita-Ball-2",
+  "rp": "https://github.com/hypnomalice/Super-Vita-Ball-2/releases/tag/v1.0"
+}
