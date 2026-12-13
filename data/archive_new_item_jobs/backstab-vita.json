@@ -41,7 +41,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/backstab-vita/14b96a0203a7071869a60b79fc37e4cc3f82b17e682bfd13f8200c4e40a85295.png": "shot_03.png"
   },
   "attempted": [
-    "backstab-vita v1.0.vpk"
+    "backstab-vita v1.0.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-13T01:09:16+00:00",
