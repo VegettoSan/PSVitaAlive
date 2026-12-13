@@ -16,10 +16,10 @@
   "v": "psVita",
   "vd": "2024-06-01",
   "sz": 39111289,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/funkynfrank-vita/04dc5a1ab2e44bb6aeee7b0bdbceb9bfe04a73eed21c06ec4a0c95860c660e05.png",
+  "ic": "https://archive.org/download/psvitaalive-funkynfrank-vita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/funkynfrank-vita/d7f44105e0af4580af08415b630a9c5593315d498b559f341e25a5a6ff6d3d06.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/funkynfrank-vita/d1bbc35de55002f27a2aa2b8e40073f96b01c48bbbb64d3cb31404006ddb8075.png"
+    "https://archive.org/download/psvitaalive-funkynfrank-vita/shot_01.png",
+    "https://archive.org/download/psvitaalive-funkynfrank-vita/shot_02.png"
   ],
   "sn": "Orbit",
   "si": "gh:809093998",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/SoulTieGames/FunkynFrank-Vita/releases/download/psVita/FunkynFrank_Vita1.0.VPK",
+      "u": "https://archive.org/download/psvitaalive-funkynfrank-vita/funkynfrank-vita%20psVita--9169c17cbaa432e2aa898699.vpk",
       "rec": true
     }
   ]
