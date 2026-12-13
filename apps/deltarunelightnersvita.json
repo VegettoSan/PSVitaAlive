@@ -16,13 +16,13 @@
   "v": "1.0",
   "vd": "2026-10-29",
   "sz": 23901128,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/deltarunelightnersvita/b464c66693d95476964c274fc0f19b1a35920d56e572bc416397373a46e925dc.png",
+  "ic": "https://archive.org/download/psvitaalive-deltarunelightnersvita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/deltarunelightnersvita/e693a9666e6aebd5e949a87ae284e7def8b5ce1824d0f99f2538c509e305b3d1.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/deltarunelightnersvita/a458ac9b72bc7b1f224222ad877425df38c39adc3cea22dad71710d281ba708d.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/deltarunelightnersvita/dde7366cf99660a95616729285b8efe084f1f2d6dbed274bfeb75c5a83da47d7.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/deltarunelightnersvita/8e875dc9268e646ebd41d6df18a40dfb6ba3c96a9831ee6d74aae7197cf6bc74.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/deltarunelightnersvita/478e3ea298ad5b99131135e7dd35e0db3d3a509db0fe602b722cb8d9b541fce1.png"
+    "https://archive.org/download/psvitaalive-deltarunelightnersvita/shot_01.png",
+    "https://archive.org/download/psvitaalive-deltarunelightnersvita/shot_02.png",
+    "https://archive.org/download/psvitaalive-deltarunelightnersvita/shot_03.png",
+    "https://archive.org/download/psvitaalive-deltarunelightnersvita/shot_04.png",
+    "https://archive.org/download/psvitaalive-deltarunelightnersvita/shot_05.png"
   ],
   "sn": "Orbit",
   "si": "gh:1434917771",
@@ -37,7 +37,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/WolffsRoom/DeltaruneLightnersVita/releases/download/v1.0/deltalightplusvita.vpk",
+      "u": "https://archive.org/download/psvitaalive-deltarunelightnersvita/deltarunelightnersvita%20v1.0.vpk",
       "rec": true
     }
   ]
