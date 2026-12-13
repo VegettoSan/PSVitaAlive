@@ -1,0 +1,40 @@
+{
+  "id": "vita-radio",
+  "tid": "VRAD00001",
+  "n": "Vita Radio",
+  "d": "Internet radio player for the PlayStation Vita: browse and stream stations, with an in-app updater. VitaSDK + vita2d, written in C.",
+  "ld": "An internet radio player for the PlayStation Vita. Browse 90 built-in stations or search for your own, press X, and it streams — MP3, AAC and HLS over HTTP and HTTPS, with the ICY track title shown while it plays. Written in C with VitaSDK and vita2d.",
+  "aids": [
+    "stevenjc2009-byte"
+  ],
+  "cid": "utilities",
+  "sids": [
+    "updater"
+  ],
+  "req": "- Enable Unsafe Homebrew in HENkaku Settings — the built-in updater needs",
+  "st": "Archive",
+  "v": "3.0.0",
+  "vd": "2026-09-16",
+  "sz": 2824499,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-radio/494dddcb0b899c406a3a4a075e2729e1ee194fb79183418a2afd80529a0dfe48.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-radio/9b6a061995fb92eb43fecb81a7f5330d547ddca1f53527add479d6b41e486199.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1372283095",
+  "su": "https://github.com/stevenjc2009-byte/vita-radio",
+  "rp": "https://github.com/stevenjc2009-byte/vita-radio/releases/tag/v3.0.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/stevenjc2009-byte/vita-radio"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/stevenjc2009-byte/vita-radio/releases/download/v3.0.0/VitaRadio.vpk",
+      "rec": true
+    }
+  ]
+}

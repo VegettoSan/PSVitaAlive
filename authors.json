@@ -1261,6 +1261,21 @@
     "ic": "https://github.com/BlackSheepBoy69.png"
   },
   {
+    "id": "ozz0ab",
+    "n": "BLAMEBLAME",
+    "b": "Developer",
+    "av": "https://avatars.githubusercontent.com/u/210596987?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/OZZ0AB",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "blastrock",
     "n": "blastrock",
     "av": "https://github.com/blastrock.png",
@@ -9660,6 +9675,21 @@
         "t": "Other",
         "n": "Buscar autor",
         "u": "https://github.com/search?q=QTeam&type=users",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
+    "id": "dtwnkhung",
+    "n": "quangnhat249",
+    "b": "Developer",
+    "av": "https://avatars.githubusercontent.com/u/22347343?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/dtwnkhung",
         "rec": true
       }
     ],

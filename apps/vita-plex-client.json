@@ -1,0 +1,41 @@
+{
+  "id": "vita-plex-client",
+  "tid": "PLEX00001",
+  "n": "Plex Client",
+  "d": "01.42 adds Settings > Volume boost (100%, 125%, 150%, 200%, 300%).",
+  "ld": "01.42 adds Settings > Volume boost (100%, 125%, 150%, 200%, 300%). Boost applies to video, music and offline playback; high boosts can distort loud passages. The Vita volume buttons still control the system volume. Drag vertically through settings and choice menus; swipe up/down or left/right over library cards and media posters to turn pages. Tapping still opens an item; releasing a drag does not.",
+  "aids": [
+    "stevenjc2009-byte"
+  ],
+  "cid": "media",
+  "sids": [
+    "audio",
+    "video-player"
+  ],
+  "req": "- Install this VPK once using VitaShell if your older version cannot download GitHub releases. Launch Plex again after installation. Future matching GitHub releases can be installed through Settings > Check for app updates. Your configuration and saved progress are kept in ux0:data/plex-client.\n- The default requests 500 MHz CPU / 222 MHz GPU, with a 444 MHz CPU fallback when 500 is rejected. Settings also offers 444/222 and plugin/original clocks. The overclock plugin can override requests; Diagnostics displays clock readback. Save a Plex00001 profile in your installed PSVshellPlus if required. The app never modifies plugin configuration and attempts to restore captured clocks on normal exit.\n- Video conversion uses the main thread plus three row workers. The extra worker requests CPU3 through CapUnlocker's affinity mask and falls back if rejected. Audio and network/poster work have separate threads. Idle workers sleep on semaphores. No plugin is installed by this app. Hardware decoding and system threads remain controlled by the Vita SDK/OS.\n- Music tracks can request AAC stereo HLS and use the audio-only player. Photos use a bounded, server-resized JPEG viewer. Both additions require testing with real music/photo libraries and on the Vita. Fonts include supported Latin extensions, Greek, Cyrillic and punctuation; unavailable glyphs fall back. Actual decoding, clock/plugin behavior and frame rate must be tested on your Vita. Debug logs record conversion timings and decoder errors without playback URLs.",
+  "st": "Archive",
+  "v": "01.42",
+  "vd": "2026-10-10",
+  "sz": 877079,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-plex-client/dd9743615da3a2c1d8d58df1e536bce182086b1612764c313b542df750427cbe.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-plex-client/7deff2b45c3fed5ff8e7034ef4e43a3079b8398da8a6a794787b57ebb2654b72.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1407096849",
+  "su": "https://github.com/stevenjc2009-byte/vita-plex-client",
+  "rp": "https://github.com/stevenjc2009-byte/vita-plex-client/releases/tag/v01.42",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/stevenjc2009-byte/vita-plex-client"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/stevenjc2009-byte/vita-plex-client/releases/download/v01.42/vita-plex-client-01.42.vpk",
+      "rec": true
+    }
+  ]
+}

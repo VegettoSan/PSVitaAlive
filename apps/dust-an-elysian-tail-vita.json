@@ -1,0 +1,44 @@
+{
+  "id": "dust-an-elysian-tail-vita",
+  "tid": "DUST00001",
+  "n": "Dust: An Elysian Tail",
+  "d": "This is a wrapper/loader port of *Dust: An Elysian Tail* (iOS) for the **PS Vita**.",
+  "ld": "This is a wrapper/loader port of *Dust: An Elysian Tail* (iOS) for the **PS Vita**.",
+  "aids": [
+    "dtwnkhung"
+  ],
+  "cid": "plugins",
+  "sids": [
+    "other"
+  ],
+  "req": "- Legal / Compliance Notice: This VPK contains only the open-source loader binary and original custom LiveArea assets. It does not include any copyrighted game files, executables, or assets. You must supply your own legally obtained Dust: An Elysian Tail iOS v1.7 .ipa and follow the setup steps in the README (https://github.com/dtwnkhung/dust-an-elysian-tail-vita#setup-instructions-for-end-users).\n- Install kubridge.skprx, fd_fix.skprx (skip if using rePatch), and libshacccg.suprx.\n- Prepare your own iOS .ipa using python3 tools/prepare_dust_data.py --ipa /path/to/Dust.ipa --out dust_data and copy the output into ux0:data/dust/.\n- Install kubridge (https://github.com/bythos14/kubridge/releases) and\n- FdFix (https://github.com/TheOfficialFloW/FdFix/releases): copy kubridge.skprx\n- Note: Do not install fd_fix.skprx if you are already using rePatch (rePatch\n- Copy the contents of dust_data/ into ux0:data/dust/ on your PS Vita so you end up\n- Download dust_vita.vpk from the [Releases](../../releases) page, copy it to ux0:, and",
+  "st": "Archive",
+  "v": "0.1.0-alpha",
+  "vd": "2026-12-06",
+  "sz": 783243,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dust-an-elysian-tail-vita/cd8d09ab62f6c0723af48e419d68608a0ce27785efe8b752bfe1cd2e2ab33a78.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dust-an-elysian-tail-vita/ffc80ce3d32b7da37c38f69e8ef54c9773f49b1ada91a99b3f9fdc36dbfbfbdd.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dust-an-elysian-tail-vita/a656965020933f200d9f2631575fdffdd58a584b7b9bd249cea1d71c0fa84e54.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dust-an-elysian-tail-vita/9d8a1a5e2a62e292b90beefd99dd5d9de70c7ed677aafb02f5c068bd4c12a086.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dust-an-elysian-tail-vita/8a16ebe87021ffcc0afb1368d8950c5867d03a631952ad10d6aae4e426f2b08c.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dust-an-elysian-tail-vita/dd92c056e7e9f4cf029440a65c3b7217205a5bc5a7973bee69d042ea6ee1ed9c.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1485707701",
+  "su": "https://github.com/dtwnkhung/dust-an-elysian-tail-vita",
+  "rp": "https://github.com/dtwnkhung/dust-an-elysian-tail-vita/releases/tag/v0.1.0-alpha",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/dtwnkhung/dust-an-elysian-tail-vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/dtwnkhung/dust-an-elysian-tail-vita/releases/download/v0.1.0-alpha/dust_vita.vpk",
+      "rec": true
+    }
+  ]
+}
