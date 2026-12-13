@@ -1,0 +1,50 @@
+{
+  "app_id": "vita-plex-client",
+  "identifier": "psvitaalive-vita-plex-client",
+  "source_url": "https://github.com/stevenjc2009-byte/vita-plex-client/releases/download/v01.42/vita-plex-client-01.42.vpk",
+  "files": {
+    "vita-plex-client v01.42.vpk": {
+      "size": 877079,
+      "md5": "99ffe2190bcac9c1ee59bff5211eeacc",
+      "sha256": "b95f02235d1817e733cf68c8bf8d13da689a94e495af6f8227aec6749286b08d"
+    },
+    "icon0.png": {
+      "size": 6093,
+      "md5": "b83af2945f9e511c3844d8ef381310e3",
+      "sha256": "dd9743615da3a2c1d8d58df1e536bce182086b1612764c313b542df750427cbe"
+    },
+    "shot_01.png": {
+      "size": 17761,
+      "md5": "9e919f74fffed17f662add4410df07c2",
+      "sha256": "7deff2b45c3fed5ff8e7034ef4e43a3079b8398da8a6a794787b57ebb2654b72"
+    },
+    "SOURCES.txt": {
+      "size": 717,
+      "md5": "518a5c68004bcee15e899a5efa2a7051",
+      "sha256": "cca2eba665f2aac6b1606a0132014a4f74cf66635b29a8b38bb8dadf01469e21"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-plex-client/dd9743615da3a2c1d8d58df1e536bce182086b1612764c313b542df750427cbe.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-plex-client/7deff2b45c3fed5ff8e7034ef4e43a3079b8398da8a6a794787b57ebb2654b72.png": "shot_01.png"
+  },
+  "attempted": [
+    "vita-plex-client v01.42.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-13T00:18:33+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "PLEX00001",
+    "name": "Plex Client",
+    "search_title": "Plex Client",
+    "version": "01.42",
+    "repo": "stevenjc2009-byte/vita-plex-client",
+    "tag": "v01.42",
+    "asset": "vita-plex-client-01.42.vpk",
+    "url": "https://github.com/stevenjc2009-byte/vita-plex-client/releases/download/v01.42/vita-plex-client-01.42.vpk",
+    "size": 877079,
+    "sha256": "b95f02235d1817e733cf68c8bf8d13da689a94e495af6f8227aec6749286b08d",
+    "creator": "stevenjc2009-byte"
+  }
+}
