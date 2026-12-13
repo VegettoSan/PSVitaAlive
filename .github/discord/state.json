@@ -186,6 +186,9 @@
     "AMBX00001": {
       "version": "1.0"
     },
+    "AMBX40001": {
+      "version": "0.1.0-beta.1"
+    },
     "AMNE00001": {
       "version": "01.50"
     },
@@ -251,6 +254,9 @@
     },
     "APTR10007": {
       "version": "v.0.4.00"
+    },
+    "APWRFRESH": {
+      "version": "2.01"
     },
     "ARCA69420": {
       "version": "1.0"
@@ -986,6 +992,9 @@
     },
     "DLA000000": {
       "version": "v.1.0"
+    },
+    "DLLP40001": {
+      "version": "1.0"
     },
     "DLPB00001": {
       "version": "0.1"
@@ -2655,6 +2664,9 @@
     "OXCE00001": {
       "version": "v.7.10-vita.1"
     },
+    "OZ0000001": {
+      "version": "1.0"
+    },
     "OZXA00010": {
       "version": "rolling (pre-release)"
     },
@@ -3104,6 +3116,9 @@
     },
     "PSZD00001": {
       "version": "0.9.2"
+    },
+    "PTNHW0001": {
+      "version": "0.41"
     },
     "PTSAGE001": {
       "version": "0.64"
