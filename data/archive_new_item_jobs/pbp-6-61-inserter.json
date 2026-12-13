@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pbp-6-61-inserter/792aaf0162a8db9d745e848e16b4e31af3f4563083702d558fc5b80dd23d86d9.png": "shot_01.png"
   },
   "attempted": [
-    "pbp-6-61-inserter v1.1.vpk"
+    "pbp-6-61-inserter v1.1.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-13T00:33:25+00:00",
