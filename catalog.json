@@ -366,9 +366,9 @@
     "v": "1.0.0",
     "vd": "2026-12-12",
     "sz": 1474486,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/th10-vita-native/2dbc9985e1461944e01ddc9c04a678992c6df6eb07358102b39ff654aca162f9.png",
+    "ic": "https://archive.org/download/psvitaalive-th10-vita-native/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/th10-vita-native/2dbc9985e1461944e01ddc9c04a678992c6df6eb07358102b39ff654aca162f9.png"
+      "https://archive.org/download/psvitaalive-th10-vita-native/icon0.png"
     ],
     "sn": "Orbit",
     "si": "gh:1494432644",
@@ -383,7 +383,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/kan8223-dotcom/th10-vita-native/releases/download/v1.0.0/th10-vita-native.vpk",
+        "u": "https://archive.org/download/psvitaalive-th10-vita-native/th10-vita-native%20v1.0.0.vpk",
         "rec": true
       }
     ]
@@ -17081,9 +17081,9 @@
     "v": "1.0",
     "vd": "2026-11-02",
     "sz": 1425385,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nbbatman-vita/5a65ae8a6a2404e9e6baf0d1fe78ab5aba4fecb388dad856e5debf25f5ae1ccc.png",
+    "ic": "https://archive.org/download/psvitaalive-nbbatman-vita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nbbatman-vita/a4f27244e7967b1a87df670bc035440b483d1ff7ca12670751fd293d45ec3131.png"
+      "https://archive.org/download/psvitaalive-nbbatman-vita/shot_01.png"
     ],
     "sn": "Orbit",
     "si": "gh:1443160140",
@@ -17098,7 +17098,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Tobic-99/nbbatman-vita/releases/download/1.0/nbbatman.vpk",
+        "u": "https://archive.org/download/psvitaalive-nbbatman-vita/nbbatman-vita%20v1.0.vpk",
         "rec": true
       }
     ]
@@ -21389,9 +21389,9 @@
     "v": "01.42",
     "vd": "2026-10-10",
     "sz": 877079,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-plex-client/dd9743615da3a2c1d8d58df1e536bce182086b1612764c313b542df750427cbe.png",
+    "ic": "https://archive.org/download/psvitaalive-vita-plex-client/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-plex-client/7deff2b45c3fed5ff8e7034ef4e43a3079b8398da8a6a794787b57ebb2654b72.png"
+      "https://archive.org/download/psvitaalive-vita-plex-client/shot_01.png"
     ],
     "sn": "Orbit",
     "si": "gh:1407096849",
@@ -21406,7 +21406,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/stevenjc2009-byte/vita-plex-client/releases/download/v01.42/vita-plex-client-01.42.vpk",
+        "u": "https://archive.org/download/psvitaalive-vita-plex-client/vita-plex-client%20v01.42.vpk",
         "rec": true
       }
     ]
@@ -24059,9 +24059,9 @@
     "v": "3.0.0",
     "vd": "2026-09-16",
     "sz": 2824499,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-radio/494dddcb0b899c406a3a4a075e2729e1ee194fb79183418a2afd80529a0dfe48.png",
+    "ic": "https://archive.org/download/psvitaalive-vita-radio/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-radio/9b6a061995fb92eb43fecb81a7f5330d547ddca1f53527add479d6b41e486199.png"
+      "https://archive.org/download/psvitaalive-vita-radio/shot_01.png"
     ],
     "sn": "Orbit",
     "si": "gh:1372283095",
@@ -24076,7 +24076,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/stevenjc2009-byte/vita-radio/releases/download/v3.0.0/VitaRadio.vpk",
+        "u": "https://archive.org/download/psvitaalive-vita-radio/vita-radio%20v3.0.0.vpk",
         "rec": true
       }
     ]
@@ -47314,9 +47314,9 @@
     "v": "1.0.0",
     "vd": "2023-07-13",
     "sz": 69698,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/psp2etoi/507946ed64dd313f2127ae5254258e32df5ef5c24637d575ed9eaabb313ed381.png",
+    "ic": "https://archive.org/download/psvitaalive-psp2etoi/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/psp2etoi/3c45f5ad0cc431b89833f82f7181953acaee5b4a3ab27671ea5a4d2723b0072c.png"
+      "https://archive.org/download/psvitaalive-psp2etoi/shot_01.png"
     ],
     "sn": "Orbit",
     "si": "gh:532088720",
@@ -47331,7 +47331,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/SKGleba/psp2etoi/releases/download/v1.0.0/psp2etoi.vpk",
+        "u": "https://archive.org/download/psvitaalive-psp2etoi/psp2etoi%20v1.0.0.vpk",
         "rec": true
       }
     ]
@@ -61971,10 +61971,10 @@
     "v": "1.10",
     "vd": "2021-01-31",
     "sz": 2011113,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pib-configuration-tool/3dadb19fd7555bf89c2d9e142e06092bef354fc791457a020a89c18c979d334b.png",
+    "ic": "https://archive.org/download/psvitaalive-pib-configuration-tool/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pib-configuration-tool/d2b8d5b1a7b99f8de1bde164f46469ae0312585ed36dc559d9180cd228e9558a.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pib-configuration-tool/39883a3d41c9b86d90ad628c6c1d310ce9685a28a9ad1d86c0084b76b0f0a9a7.png"
+      "https://archive.org/download/psvitaalive-pib-configuration-tool/shot_01.png",
+      "https://archive.org/download/psvitaalive-pib-configuration-tool/shot_02.png"
     ],
     "sn": "Orbit",
     "si": "gh:308511903",
@@ -61989,7 +61989,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/SonicMastr/PIB-Configuration-Tool/releases/download/1.10/PIBConfig.vpk",
+        "u": "https://archive.org/download/psvitaalive-pib-configuration-tool/pib-configuration-tool%20v1.10.vpk",
         "rec": true
       }
     ]
