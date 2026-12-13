@@ -349,6 +349,86 @@
     ]
   },
   {
+    "id": "th10-vita-native",
+    "tid": "TH10V0000",
+    "n": "Touhou 10 Native Vita",
+    "d": "東方風神録 native PS Vita port (GXM, no extra runtime). No game data included.",
+    "ld": "PS Vita で東方風神録 ～ Mountain of Faith. を遊ぶための非公式の移植です。 PSP 版（th10-psp-native）と同じゲームロジックを、Vita の GPU（GXM）で直接描いています。",
+    "aids": [
+      "kan8223-dotcom"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- Copy th10.dat and thbgm.dat of the original game (Windows, 1.00a) to ux0:data/touhou/TH10V0000/.\n- No original game data is included. You need the files of your own copy of the original game (Windows, version 1.00a).\n- A PS Vita with custom firmware (HENkaku / Ensō) and VitaShell\n- The original game: 東方風神録 ～ Mountain of Faith. 1.00a (Windows)\n- Copy these files from the original game's folder to ux0:data/touhou/TH10V0000/ (create the folder if it is missing; starting the game once creates it).\n- Copy C:\\Windows\\Fonts\\msgothic.ttc from your Windows to ux0:data/touhou/TH10V0000/. At the next start the Vita makes the text table (th10_font32.bin, in the same folder) from it, and the text looks like the original (under a second on the device).\n- For the heavy scenes, three things are drawn in a smaller amount by default. The game's progress, hit detection, score and replays are not affected (checked on a PC: with two Lunatic replays the game state of 84,000 frames is the same as without the reduction). To get the original look, put a text file with the name and content below into ux0:data/touhou/TH10V0000/.",
+    "st": "Archive",
+    "v": "1.0.0",
+    "vd": "2026-12-12",
+    "sz": 1474486,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/th10-vita-native/2dbc9985e1461944e01ddc9c04a678992c6df6eb07358102b39ff654aca162f9.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/th10-vita-native/2dbc9985e1461944e01ddc9c04a678992c6df6eb07358102b39ff654aca162f9.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1494432644",
+    "su": "https://github.com/kan8223-dotcom/th10-vita-native",
+    "rp": "https://github.com/kan8223-dotcom/th10-vita-native/releases/tag/v1.0.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/kan8223-dotcom/th10-vita-native"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/kan8223-dotcom/th10-vita-native/releases/download/v1.0.0/th10-vita-native.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "todvita",
+    "tid": "TODR00002",
+    "n": "Total Overdose",
+    "d": "Homebrew port of Total Overdose for PS Vita (BYOF — GOG PC version required).",
+    "ld": "An unofficial, non-commercial PS Vita port of *Total Overdose: A Gunslinger's Tale in Mexico* (PC, 2005), made by static recompilation of the original PC executable: the game's own code and logic run natively on the Vita, at 960×544 and 30 fps, with PS2-style controls and native PS Vita trophies. On the console the installed game is called Total Overdose** (title ID `TODR00002`).",
+    "aids": [
+      "andry90120"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- Install TODR.vpk via VitaShell (the installed game title on PS Vita appears as Total Overdose) and place your game data files in the expected folder as explained in README.md.\n- You need the GOG PC version of Total Overdose. This repository and its releases contain no game data: the\n- On a PS Vita set up for homebrew (HENkaku/Ensō), copy TODR.vpk to the console and install it with VitaShell.\n- Create the folder ux0:data/tod_claude/ with an empty data/ folder in it. Copy these files from your GOG\n- Trophies need the NoTrpDrm plugin on custom firmware. Without it the game runs normally, without trophies; to opt out,",
+    "st": "Archive",
+    "v": "1.0",
+    "vd": "2026-12-12",
+    "sz": 12691027,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/ports.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/ports.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1494458123",
+    "su": "https://github.com/andry90120/TODVita",
+    "rp": "https://github.com/andry90120/TODVita/releases/tag/v1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/andry90120/TODVita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/andry90120/TODVita/releases/download/v1.0/TODR.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "umd-player",
     "tid": "UMDP00001",
     "n": "UMD Player",

@@ -150,6 +150,21 @@
     "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
   },
   {
+    "id": "andry90120",
+    "n": "a.ndelo",
+    "b": "Developer",
+    "av": "https://avatars.githubusercontent.com/u/149606695?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/andry90120",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "aagallag",
     "n": "aagallag",
     "av": "https://github.com/aagallag.png",
@@ -5980,6 +5995,21 @@
       }
     ],
     "ic": "https://github.com/Rocroverss.png"
+  },
+  {
+    "id": "kan8223-dotcom",
+    "n": "kan8223-dotcom",
+    "b": "Developer",
+    "av": "https://avatars.githubusercontent.com/u/263819521?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/kan8223-dotcom",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
   },
   {
     "id": "kanadeengel",
