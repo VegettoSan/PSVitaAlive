@@ -6072,6 +6072,21 @@
     "ic": "https://github.com/kaonkaon.png"
   },
   {
+    "id": "karloninis",
+    "n": "Karloninis",
+    "b": "Developer",
+    "av": "https://avatars.githubusercontent.com/u/259606767?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Karloninis",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "kartingsackboy06",
     "n": "KartingSackboy06",
     "av": "https://avatars.githubusercontent.com/u/43910882",
