@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/spanfall/3735294ee0debf76ffe64a85aded2e6cde2bc9c7c85f40da1dea79bff571f2b3.png": "shot_01.png"
   },
   "attempted": [
-    "spanfall v1.0.0.vpk"
+    "spanfall v1.0.0.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-13T00:07:54+00:00",
