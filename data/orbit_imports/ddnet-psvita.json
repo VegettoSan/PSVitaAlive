@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "app_id": "ddnet-psvita",
+  "candidate_key": "gh:1491824506",
+  "repo": "ilopiko/ddnet-psvita",
+  "tag": "v1.0",
+  "sha256": "aa3dd51879897cda002a2c2720662266c7b85cbaa5adbb51bc323214a66796c7"
+}
