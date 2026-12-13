@@ -1,0 +1,37 @@
+{
+  "app_id": "dolphinblue-vita",
+  "identifier": "psvitaalive-dolphinblue-vita",
+  "source_url": "https://github.com/Tobic-99/dolphinblue-vita/releases/download/0.1/dolphinblue.vpk",
+  "files": {
+    "dolphinblue-vita v0.1.vpk": {
+      "size": 9604548,
+      "md5": "0285bf1048937922489e1101aefbd47e",
+      "sha256": "315291b8a66a4339674ab953763a960a77608448f57c1986300648239a36fc04"
+    },
+    "SOURCES.txt": {
+      "size": 320,
+      "md5": "57b84682bb51f3bd31ac480dfb92d742",
+      "sha256": "1b36a058adab4b3f0f56f443b2b7a0e44c5584d59673df78e951491065f11b39"
+    }
+  },
+  "media": {},
+  "attempted": [
+    "dolphinblue-vita v0.1.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-13T00:59:55+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "DLPB00001",
+    "name": "Dolphin Blue",
+    "search_title": "Dolphin Blue",
+    "version": "0.1",
+    "repo": "Tobic-99/dolphinblue-vita",
+    "tag": "0.1",
+    "asset": "dolphinblue.vpk",
+    "url": "https://github.com/Tobic-99/dolphinblue-vita/releases/download/0.1/dolphinblue.vpk",
+    "size": 9604548,
+    "sha256": "315291b8a66a4339674ab953763a960a77608448f57c1986300648239a36fc04",
+    "creator": "Tobic-99"
+  }
+}
