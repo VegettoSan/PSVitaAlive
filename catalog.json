@@ -1,5 +1,45 @@
 [
   {
+    "id": "brewstorevita",
+    "tid": "BREWSVITA",
+    "n": "BrewStore",
+    "d": "A homebrew store front-end for the PlayStation Vita that browses the Brewology catalog directly on the console.",
+    "ld": "A homebrew store front-end for the PlayStation Vita that browses the Brewology catalog directly on the console.",
+    "aids": [
+      "theherogac"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "homebrew-store"
+    ],
+    "req": "- no data",
+    "st": "Archive",
+    "v": "1.06",
+    "vd": "2026-12-13",
+    "sz": 5711045,
+    "ic": "https://archive.org/download/psvitaalive-brewstorevita/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-brewstorevita/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1478153895",
+    "su": "https://github.com/theheroGAC/BrewStoreVita",
+    "rp": "https://github.com/theheroGAC/BrewStoreVita/releases/tag/1.02",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/theheroGAC/BrewStoreVita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/theheroGAC/BrewStoreVita/releases/download/1.06/BrewStoreVita.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "chaos-legion-vita-port",
     "tid": "CHLG00002",
     "n": "Chaos Legion Vita",
@@ -98,9 +138,9 @@
     ],
     "req": "- no data",
     "st": "Archive",
-    "v": "01.11",
+    "v": "02.00",
     "vd": "2026-12-13",
-    "sz": 3519890,
+    "sz": 10637283,
     "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/princesse-lila/f57cb1286566b682b133dc013382d5dbdb4a2a52d5b436eaf0f31e6920935f58.png",
     "ss": [
       "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/princesse-lila/c8bf1677b40d832c5266f0624f52346bab4f466057a8cdc4eeaf907ae590c2ec.png"
@@ -118,7 +158,48 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Hoopshaker/princesse-lila/releases/download/v01.11/princesse-01.11.vpk",
+        "u": "https://github.com/Hoopshaker/princesse-lila/releases/download/v02.00/princesse-02.00.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "santa-s-starlight-dash",
+    "tid": "SNTA00001",
+    "n": "Santa's Starlight Dash",
+    "d": "A festive 2D pixel-art action-platformer and sleigh-flight homebrew game for PlayStation Vita (SDL2 + VitaSDK).",
+    "ld": "A festive 2D pixel-art action-platformer and sleigh-flight homebrew game built for **PlayStation Vita** (`SDL2` + `VitaSDK`).",
+    "aids": [
+      "theherogac"
+    ],
+    "cid": "games",
+    "sids": [
+      "platformer",
+      "arcade"
+    ],
+    "req": "- Copy SantaStarlightDash.vpk to your PS Vita memory card (for example ux0:vpk/SantaStarlightDash.vpk).",
+    "st": "Archive",
+    "v": "1.02",
+    "vd": "2026-12-13",
+    "sz": 14537590,
+    "ic": "https://archive.org/download/psvitaalive-santa-s-starlight-dash/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-santa-s-starlight-dash/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1488752284",
+    "su": "https://github.com/theheroGAC/Santa-s-Starlight-Dash",
+    "rp": "https://github.com/theheroGAC/Santa-s-Starlight-Dash/releases/tag/1.01",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/theheroGAC/Santa-s-Starlight-Dash"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/theheroGAC/Santa-s-Starlight-Dash/releases/download/1.02/SantaStarlightDash.vpk",
         "rec": true
       }
     ]
@@ -164,41 +245,41 @@
     ]
   },
   {
-    "id": "brewstorevita",
-    "tid": "BREWSVITA",
-    "n": "BrewStore",
-    "d": "A homebrew store front-end for the PlayStation Vita that browses the Brewology catalog directly on the console.",
-    "ld": "A homebrew store front-end for the PlayStation Vita that browses the Brewology catalog directly on the console.",
+    "id": "towers-rebuilt-vita",
+    "tid": "LOTR00002",
+    "n": "The Towers Rebuilt",
+    "d": "Unofficial readable C rewrite of LOTR: The Two Towers, ported to the PS Vita from XBOX",
+    "ld": "An unofficial, non-commercial port of *The Lord of the Rings: The Two Towers* (2002) to the PS Vita**. The game's code has been rewritten by hand as readable C, function by function, using the PS2 and Xbox releases as references. The Vita runs the rewritten game natively, with its own renderer, sound mixer and controls. It is not an emulator, and it is not a recompilation.",
     "aids": [
-      "theherogac"
+      "maxxieheart"
     ],
-    "cid": "utilities",
+    "cid": "ports",
     "sids": [
-      "homebrew-store"
+      "other"
     ],
-    "req": "- no data",
+    "req": "- This download contains no game data. You need your own copy of the game (USA retail; the Xbox disc, and the PS2 disc for the Vita's button pictures) and the steps in the README (https://github.com/maxxieheart/towers-rebuilt-vita#download) to extract it and copy it to your Vita.\n- A trophy pack with 22 trophies and its own icons (needs the NoTrpDrm plugin)\n- No game data and no original code are in this repository. You need your own, legally\n- videos and texts from files you extract from your own disc. Please don't ask for game files\n- with its own icons: still no game data. You still need your own discs and the steps below,\n- Install the downloaded LOTR.vpk and copy for-vita\\lotr into ux0:data (step 3 below).\n- To install it, add CapUnlocker.skprx under KERNEL in ur0:tai/config.txt and reboot.\n- Copy for-vita\\LOTR.vpk to ux0: and the folder for-vita\\lotr into ux0:data.\n- In VitaShell, highlight ux0:LOTR.vpk, press CROSS and choose Install.",
     "st": "Archive",
-    "v": "1.05",
-    "vd": "2026-12-12",
-    "sz": 5695738,
-    "ic": "https://archive.org/download/psvitaalive-brewstorevita/icon0.png",
+    "v": "1.5",
+    "vd": "2026-12-13",
+    "sz": 9340986,
+    "ic": "https://archive.org/download/psvitaalive-towers-rebuilt-vita/icon0.png",
     "ss": [
-      "https://archive.org/download/psvitaalive-brewstorevita/shot_01.png"
+      "https://archive.org/download/psvitaalive-towers-rebuilt-vita/shot_01.png"
     ],
     "sn": "Orbit",
-    "si": "gh:1478153895",
-    "su": "https://github.com/theheroGAC/BrewStoreVita",
-    "rp": "https://github.com/theheroGAC/BrewStoreVita/releases/tag/1.02",
+    "si": "gh:1485837702",
+    "su": "https://github.com/maxxieheart/towers-rebuilt-vita",
+    "rp": "https://github.com/maxxieheart/towers-rebuilt-vita/releases/tag/v1.0",
     "l": [
       {
         "t": "Repository",
         "n": "GitHub",
-        "u": "https://github.com/theheroGAC/BrewStoreVita"
+        "u": "https://github.com/maxxieheart/towers-rebuilt-vita"
       },
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-brewstorevita/brewstorevita%20v1.05.vpk",
+        "u": "https://github.com/maxxieheart/towers-rebuilt-vita/releases/download/v1.5/LOTR.vpk",
         "rec": true
       }
     ]
@@ -470,47 +551,6 @@
         "n": "VPK",
         "u": "https://github.com/kion-dgl/psz-decomp/releases/download/v0.9.2/psz-decomp-v0.9.2-vita.vpk",
         "sz": 4533673,
-        "rec": true
-      }
-    ]
-  },
-  {
-    "id": "santa-s-starlight-dash",
-    "tid": "SNTA00001",
-    "n": "Santa's Starlight Dash",
-    "d": "A festive 2D pixel-art action-platformer and sleigh-flight homebrew game for PlayStation Vita (SDL2 + VitaSDK).",
-    "ld": "A festive 2D pixel-art action-platformer and sleigh-flight homebrew game built for **PlayStation Vita** (`SDL2` + `VitaSDK`).",
-    "aids": [
-      "theherogac"
-    ],
-    "cid": "games",
-    "sids": [
-      "platformer",
-      "arcade"
-    ],
-    "req": "- Copy SantaStarlightDash.vpk to your PS Vita memory card (for example ux0:vpk/SantaStarlightDash.vpk).",
-    "st": "Archive",
-    "v": "1.01",
-    "vd": "2026-12-12",
-    "sz": 12717498,
-    "ic": "https://archive.org/download/psvitaalive-santa-s-starlight-dash/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-santa-s-starlight-dash/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1488752284",
-    "su": "https://github.com/theheroGAC/Santa-s-Starlight-Dash",
-    "rp": "https://github.com/theheroGAC/Santa-s-Starlight-Dash/releases/tag/1.01",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/theheroGAC/Santa-s-Starlight-Dash"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-santa-s-starlight-dash/santa-s-starlight-dash%20v1.01.vpk",
         "rec": true
       }
     ]
@@ -5332,46 +5372,6 @@
       "https://archive.org/download/battle-for-bikini-bottom-vita/shot1.jpg",
       "https://archive.org/download/battle-for-bikini-bottom-vita/shot2.jpg",
       "https://archive.org/download/battle-for-bikini-bottom-vita/shot3.jpg"
-    ]
-  },
-  {
-    "id": "towers-rebuilt-vita",
-    "tid": "LOTR00002",
-    "n": "The Towers Rebuilt",
-    "d": "Unofficial readable C rewrite of LOTR: The Two Towers, ported to the PS Vita from XBOX",
-    "ld": "An unofficial, non-commercial port of *The Lord of the Rings: The Two Towers* (2002) to the PS Vita**. The game's code has been rewritten by hand as readable C, function by function, using the PS2 and Xbox releases as references. The Vita runs the rewritten game natively, with its own renderer, sound mixer and controls. It is not an emulator, and it is not a recompilation.",
-    "aids": [
-      "maxxieheart"
-    ],
-    "cid": "ports",
-    "sids": [
-      "other"
-    ],
-    "req": "- This download contains no game data. You need your own copy of the game (USA retail; the Xbox disc, and the PS2 disc for the Vita's button pictures) and the steps in the README (https://github.com/maxxieheart/towers-rebuilt-vita#download) to extract it and copy it to your Vita.\n- A trophy pack with 22 trophies and its own icons (needs the NoTrpDrm plugin)\n- No game data and no original code are in this repository. You need your own, legally\n- videos and texts from files you extract from your own disc. Please don't ask for game files\n- with its own icons: still no game data. You still need your own discs and the steps below,\n- Install the downloaded LOTR.vpk and copy for-vita\\lotr into ux0:data (step 3 below).\n- To install it, add CapUnlocker.skprx under KERNEL in ur0:tai/config.txt and reboot.\n- Copy for-vita\\LOTR.vpk to ux0: and the folder for-vita\\lotr into ux0:data.\n- In VitaShell, highlight ux0:LOTR.vpk, press CROSS and choose Install.",
-    "st": "Archive",
-    "v": "1.0",
-    "vd": "2026-12-06",
-    "sz": 1744705,
-    "ic": "https://archive.org/download/psvitaalive-towers-rebuilt-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-towers-rebuilt-vita/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1485837702",
-    "su": "https://github.com/maxxieheart/towers-rebuilt-vita",
-    "rp": "https://github.com/maxxieheart/towers-rebuilt-vita/releases/tag/v1.0",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/maxxieheart/towers-rebuilt-vita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-towers-rebuilt-vita/towers-rebuilt-vita%20v1.0.vpk",
-        "rec": true
-      }
     ]
   },
   {
@@ -10340,13 +10340,13 @@
     "v": "0.41",
     "vd": "2026-11-22",
     "sz": 17210652,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pizzatowernoiseshardoween/3c9331d99b7f3e032faf7a4a6ee9c41d2bcfa99108408f0246851360d56d906e.png",
+    "ic": "https://archive.org/download/psvitaalive-pizzatowernoiseshardoween/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pizzatowernoiseshardoween/cd5e5d2be63cb9934aa3a9e81fb4a56b8c3e94a38bc2c0a4cb1e410189c60159.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pizzatowernoiseshardoween/fb241917283b16cfe1d0388a8791499f25c89e64b77085865cd1b918355b8387.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pizzatowernoiseshardoween/b647f47de1b03ce77fac7783a4b1d69e128f6e94f4daf963bb43b8d43ef0e289.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pizzatowernoiseshardoween/171b62bf1ca97641576c01e250a24aa811eabce82041d1be67b98dfc682f03fd.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pizzatowernoiseshardoween/29a2f7af42b34b4d7f4872bf47332fcbe9c0c6257f238b4c081bafb5ac5e2b75.png"
+      "https://archive.org/download/psvitaalive-pizzatowernoiseshardoween/shot_01.png",
+      "https://archive.org/download/psvitaalive-pizzatowernoiseshardoween/shot_02.png",
+      "https://archive.org/download/psvitaalive-pizzatowernoiseshardoween/shot_03.png",
+      "https://archive.org/download/psvitaalive-pizzatowernoiseshardoween/shot_04.png",
+      "https://archive.org/download/psvitaalive-pizzatowernoiseshardoween/shot_05.png"
     ],
     "sn": "Orbit",
     "si": "gh:1467906878",
@@ -10361,7 +10361,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/WolffsRoom/PizzaTowerNoisesHardoween/releases/download/v0.41/PizzaTowerHardoween-v0.41.vpk",
+        "u": "https://archive.org/download/psvitaalive-pizzatowernoiseshardoween/pizzatowernoiseshardoween%20v0.41.vpk",
         "rec": true
       }
     ]
