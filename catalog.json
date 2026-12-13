@@ -93,6 +93,56 @@
     "rp": "https://github.com/fenixfelix/DEMENTOforVITA/releases/tag/v0.1.0-beta"
   },
   {
+    "id": "fnaf3-ps-vita",
+    "tid": "FNAF30003",
+    "n": "Five Nights at Freddy's 3",
+    "d": "Unofficial native PS Vita port of Five Nights at Freddy's 3 (Android 2.0.4).",
+    "ld": "An unofficial PS Vita port of **Five Nights at Freddy's 3** (Android version 2.0.4).",
+    "aids": [
+      "noxgp"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- This VPK contains no game files. You need your own copy of the FNaF 3 Android APK (version 2.0.4). If you already have ux0:data/fnaf3/game from v1.0.0, just install the new VPK over the old one.\n- Copy the folder fnaf3_data/game to ux0:data/fnaf3/, so you have ux0:data/fnaf3/game/game.ccn.\n- This repository contains no game files. You need your own legally obtained copy of the FNaF 3 Android APK.\n- You need a Vita with HENkaku/Ensō and VitaShell. You also need a PC with Python 3.8+.\n- Copy the data to the Vita. Copy the game folder to ux0:data/fnaf3/, so you end up with ux0:data/fnaf3/game/game.ccn.",
+    "st": "Archive",
+    "v": "1.0.4",
+    "vd": "2026-12-12",
+    "sz": 2450617,
+    "ic": "https://archive.org/download/psvitaalive-fnaf3-ps-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-fnaf3-ps-vita/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1464770260",
+    "su": "https://github.com/noxgp/fnaf3_ps_vita",
+    "rp": "https://github.com/noxgp/fnaf3_ps_vita/releases/tag/v1.0.1",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/noxgp/fnaf3_ps_vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/noxgp/fnaf3_ps_vita/releases/download/V1.0.4/FNaF3_Vita_v1.0.4.vpk",
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/psvitaalive-fnaf3-ps-vita/Game%20Files%20for%20PSVA%20fnaf3.zip",
+        "sz": 174692762,
+        "xp": "ux0:data/",
+        "ips": [
+          "fnaf3"
+        ]
+      }
+    ]
+  },
+  {
     "id": "fnaf4-ps-vita",
     "tid": "FNAF40004",
     "n": "Five Nights at Freddy's 4",
@@ -147,17 +197,17 @@
       "strategy",
       "engine-port"
     ],
-    "v": "0.13.1",
+    "v": "0.13.2",
     "vd": "2026-12-12",
     "req": "- The first start compiles nothing if the shipped shaders match; otherwise it needs libshacccg.suprx in ur0:data/ (the same file other homebrew ports use).",
-    "sz": 1973855,
+    "sz": 1974178,
     "st": "Verified",
     "l": [
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://archive.org/download/manhunt-1-2-ps-vita-port/manhunt%20v0.13.1.vpk",
-        "sz": 1973855,
+        "u": "https://github.com/xesf/manhunt-releases/releases/download/v0.13.2/manhunt-v0.13.2-vita.vpk",
+        "sz": 1974178,
         "rec": true
       },
       {
@@ -179,6 +229,42 @@
     "ic": "https://archive.org/download/manhunt-1-2-ps-vita-port/icon0.png",
     "ss": [
       "https://archive.org/download/manhunt-1-2-ps-vita-port/shot.png"
+    ]
+  },
+  {
+    "id": "phantasy-star-zero",
+    "tid": "PSZD00001",
+    "n": "Phantasy Star Zero",
+    "d": "Native PS Vita port of the Nintendo DS action RPG Phantasy Star Zero.",
+    "ld": "A native port with a redesigned single-screen interface, analog movement and camera controls, a live field map, and cross-platform cooperative play. Built on the decompilation project by Kion, with thanks to rozaline for the project's foundation.",
+    "aids": [
+      "kion-dgl"
+    ],
+    "cid": "ports",
+    "sids": [
+      "rpg"
+    ],
+    "v": "0.9.2",
+    "vd": "2026-12-12",
+    "req": "Install the VPK with VitaShell. Copy your own North American Phantasy Star 0 (USA) Nintendo DS ROM (game code C24E) to ux0:data/psz/psz-us.nds. European and Japanese ROMs are not supported. No Nintendo DS BIOS or libshacccg.suprx is required.",
+    "sz": 4533673,
+    "st": "Verified",
+    "su": "https://github.com/kion-dgl/psz-decomp",
+    "rp": "https://github.com/kion-dgl/psz-decomp/releases/tag/v0.8.0",
+    "ic": "https://archive.org/download/psvitaalive-phantasy-star-zero/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-phantasy-star-zero/shot_01.png",
+      "https://archive.org/download/psvitaalive-phantasy-star-zero/shot_02.png",
+      "https://archive.org/download/psvitaalive-phantasy-star-zero/shot_03.png"
+    ],
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/kion-dgl/psz-decomp/releases/download/v0.9.2/psz-decomp-v0.9.2-vita.vpk",
+        "sz": 4533673,
+        "rec": true
+      }
     ]
   },
   {
@@ -223,6 +309,86 @@
     ]
   },
   {
+    "id": "umd-player",
+    "tid": "UMDP00001",
+    "n": "UMD Player",
+    "d": "A PS Vita UMD Player",
+    "ld": "A UMD Video player for the PS Vita, Windows, Linux (Steam Deck and Steam Machine included) and macOS. It plays the movies, TV episodes and concerts that Sony sold on UMD for the PSP, from `.iso`, `.cso` or `.zso` disc images. On the Vita it runs natively: no Adrenaline, no PSP firmware. It can also play a disc through its own menus, as a PSP does.",
+    "aids": [
+      "xesf"
+    ],
+    "cid": "media",
+    "sids": [
+      "video-player"
+    ],
+    "req": "- Turn on \"Enable unsafe homebrew\" in the HENkaku settings (Adrenaline needs it too).\n- Copy UMD Video disc images (and DVD images, if you like) to ux0:umd/ or ux0:pspemu/ISO/VIDEO/.",
+    "st": "Archive",
+    "v": "1.1.0",
+    "vd": "2026-12-12",
+    "sz": 1162357,
+    "ic": "https://archive.org/download/psvitaalive-umd-player/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-umd-player/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1420539122",
+    "su": "https://github.com/xesf/umd-player",
+    "rp": "https://github.com/xesf/umd-player/releases/tag/v0.9.15",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/xesf/umd-player"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/xesf/umd-player/releases/download/v1.1.0/umdplayer-v1.1.0.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "vibe-ps-vita-music-player",
+    "tid": "VIBE00001",
+    "n": "Vibe",
+    "d": "A lightweight native homebrew music player for the PlayStation Vita (tuned for the PCH-1000 OLED), with three animated skins, portrait and landscape layouts, background playback and an aggressive battery policy.",
+    "ld": "A lightweight native homebrew music player for the PlayStation Vita (tuned for the PCH-1000 OLED), with three animated skins, portrait and landscape layouts, background playback and an aggressive battery policy.",
+    "aids": [
+      "disp06"
+    ],
+    "cid": "media",
+    "sids": [
+      "music-player"
+    ],
+    "req": "- Grab vibe.vpk from Releases (https://github.com/disp06/vibe-ps-vita-music-player/releases/latest), copy it to the Vita and install it with VitaShell (HENkaku/Enso).\n- Put music anywhere on ux0: or uma0: — ux0:music opens first.",
+    "st": "Archive",
+    "v": "1.45",
+    "vd": "2026-12-12",
+    "sz": 2159919,
+    "ic": "https://archive.org/download/psvitaalive-vibe-ps-vita-music-player/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-vibe-ps-vita-music-player/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1462890324",
+    "su": "https://github.com/disp06/vibe-ps-vita-music-player",
+    "rp": "https://github.com/disp06/vibe-ps-vita-music-player/releases/tag/v1.1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/disp06/vibe-ps-vita-music-player"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/disp06/vibe-ps-vita-music-player/releases/download/v1.45/vibe.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "vita-dot-hack-imoq",
     "tid": "DHACK0003",
     "n": "Infection",
@@ -237,9 +403,9 @@
     ],
     "req": "- libshacccg.suprx at ur0:data/libshacccg.suprx, which vitaGL needs to\n- Copy your disc image to ux0:data/dothack/infection.iso with VitaShell",
     "st": "Archive",
-    "v": "0.0.2",
+    "v": "0.0.4",
     "vd": "2026-12-12",
-    "sz": 7744533,
+    "sz": 7772265,
     "ic": "https://archive.org/download/psvitaalive-vita-dot-hack-imoq/icon0.png",
     "ss": [
       "https://archive.org/download/psvitaalive-vita-dot-hack-imoq/shot_01.png",
@@ -258,7 +424,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-vita-dot-hack-imoq/vita-dot-hack-imoq%20v0.0.2.vpk",
+        "u": "https://github.com/Palidino/vita-dot-hack-imoq/releases/download/v0.0.4/Infection.vpk",
         "rec": true
       }
     ]
@@ -1628,42 +1794,6 @@
     ]
   },
   {
-    "id": "phantasy-star-zero",
-    "tid": "PSZD00001",
-    "n": "Phantasy Star Zero",
-    "d": "Native PS Vita port of the Nintendo DS action RPG Phantasy Star Zero.",
-    "ld": "A native port with a redesigned single-screen interface, analog movement and camera controls, a live field map, and cross-platform cooperative play. Built on the decompilation project by Kion, with thanks to rozaline for the project's foundation.",
-    "aids": [
-      "kion-dgl"
-    ],
-    "cid": "ports",
-    "sids": [
-      "rpg"
-    ],
-    "v": "0.9.1",
-    "vd": "2026-12-10",
-    "req": "Install the VPK with VitaShell. Copy your own North American Phantasy Star 0 (USA) Nintendo DS ROM (game code C24E) to ux0:data/psz/psz-us.nds. European and Japanese ROMs are not supported. No Nintendo DS BIOS or libshacccg.suprx is required.",
-    "sz": 4517666,
-    "st": "Verified",
-    "su": "https://github.com/kion-dgl/psz-decomp",
-    "rp": "https://github.com/kion-dgl/psz-decomp/releases/tag/v0.8.0",
-    "ic": "https://archive.org/download/psvitaalive-phantasy-star-zero/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-phantasy-star-zero/shot_01.png",
-      "https://archive.org/download/psvitaalive-phantasy-star-zero/shot_02.png",
-      "https://archive.org/download/psvitaalive-phantasy-star-zero/shot_03.png"
-    ],
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-phantasy-star-zero/phantasy-star-zero%20v0.9.1.vpk",
-        "sz": 4517666,
-        "rec": true
-      }
-    ]
-  },
-  {
     "id": "psp2xmb",
     "tid": "PSP2XMB",
     "n": "psp2xmb",
@@ -2184,46 +2314,6 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-psvitahub/psvitahub%20v1.4.0.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
-    "id": "umd-player",
-    "tid": "UMDP00001",
-    "n": "UMD Player",
-    "d": "A PS Vita UMD Player",
-    "ld": "A UMD Video player for the PS Vita, Windows, Linux (Steam Deck and Steam Machine included) and macOS. It plays the movies, TV episodes and concerts that Sony sold on UMD for the PSP, from `.iso`, `.cso` or `.zso` disc images. On the Vita it runs natively: no Adrenaline, no PSP firmware. It can also play a disc through its own menus, as a PSP does.",
-    "aids": [
-      "xesf"
-    ],
-    "cid": "media",
-    "sids": [
-      "video-player"
-    ],
-    "req": "- Turn on \"Enable unsafe homebrew\" in the HENkaku settings (Adrenaline needs it too).\n- Copy UMD Video disc images (and DVD images, if you like) to ux0:umd/ or ux0:pspemu/ISO/VIDEO/.",
-    "st": "Archive",
-    "v": "1.0.1",
-    "vd": "2026-12-09",
-    "sz": 1162195,
-    "ic": "https://archive.org/download/psvitaalive-umd-player/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-umd-player/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1420539122",
-    "su": "https://github.com/xesf/umd-player",
-    "rp": "https://github.com/xesf/umd-player/releases/tag/v0.9.15",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/xesf/umd-player"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-umd-player/umd-player%20v1.0.1.vpk",
         "rec": true
       }
     ]
@@ -3437,56 +3527,6 @@
     "ic": "https://archive.org/download/dungeon-hunter-2-ps-vita/icon0.png",
     "ss": [
       "https://archive.org/download/dungeon-hunter-2-ps-vita/shot0.png"
-    ]
-  },
-  {
-    "id": "fnaf3-ps-vita",
-    "tid": "FNAF30003",
-    "n": "Five Nights at Freddy's 3",
-    "d": "Unofficial native PS Vita port of Five Nights at Freddy's 3 (Android 2.0.4).",
-    "ld": "An unofficial PS Vita port of **Five Nights at Freddy's 3** (Android version 2.0.4).",
-    "aids": [
-      "noxgp"
-    ],
-    "cid": "ports",
-    "sids": [
-      "other"
-    ],
-    "req": "- This VPK contains no game files. You need your own copy of the FNaF 3 Android APK (version 2.0.4). If you already have ux0:data/fnaf3/game from v1.0.0, just install the new VPK over the old one.\n- Copy the folder fnaf3_data/game to ux0:data/fnaf3/, so you have ux0:data/fnaf3/game/game.ccn.\n- This repository contains no game files. You need your own legally obtained copy of the FNaF 3 Android APK.\n- You need a Vita with HENkaku/Ensō and VitaShell. You also need a PC with Python 3.8+.\n- Copy the data to the Vita. Copy the game folder to ux0:data/fnaf3/, so you end up with ux0:data/fnaf3/game/game.ccn.",
-    "st": "Archive",
-    "v": "1.0.3",
-    "vd": "2026-12-07",
-    "sz": 2450431,
-    "ic": "https://archive.org/download/psvitaalive-fnaf3-ps-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-fnaf3-ps-vita/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1464770260",
-    "su": "https://github.com/noxgp/fnaf3_ps_vita",
-    "rp": "https://github.com/noxgp/fnaf3_ps_vita/releases/tag/v1.0.1",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/noxgp/fnaf3_ps_vita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-fnaf3-ps-vita/fnaf3-ps-vita%20v1.0.3.vpk",
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/psvitaalive-fnaf3-ps-vita/Game%20Files%20for%20PSVA%20fnaf3.zip",
-        "sz": 174692762,
-        "xp": "ux0:data/",
-        "ips": [
-          "fnaf3"
-        ]
-      }
     ]
   },
   {
@@ -8828,46 +8868,6 @@
         "ips": [
           "princeofpersiawarriorwithin"
         ]
-      }
-    ]
-  },
-  {
-    "id": "vibe-ps-vita-music-player",
-    "tid": "VIBE00001",
-    "n": "Vibe",
-    "d": "A lightweight native homebrew music player for the PlayStation Vita (tuned for the PCH-1000 OLED), with three animated skins, portrait and landscape layouts, background playback and an aggressive battery policy.",
-    "ld": "A lightweight native homebrew music player for the PlayStation Vita (tuned for the PCH-1000 OLED), with three animated skins, portrait and landscape layouts, background playback and an aggressive battery policy.",
-    "aids": [
-      "disp06"
-    ],
-    "cid": "media",
-    "sids": [
-      "music-player"
-    ],
-    "req": "- Grab vibe.vpk from Releases (https://github.com/disp06/vibe-ps-vita-music-player/releases/latest), copy it to the Vita and install it with VitaShell (HENkaku/Enso).\n- Put music anywhere on ux0: or uma0: — ux0:music opens first.",
-    "st": "Archive",
-    "v": "1.1.0",
-    "vd": "2026-11-26",
-    "sz": 2161064,
-    "ic": "https://archive.org/download/psvitaalive-vibe-ps-vita-music-player/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-vibe-ps-vita-music-player/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1462890324",
-    "su": "https://github.com/disp06/vibe-ps-vita-music-player",
-    "rp": "https://github.com/disp06/vibe-ps-vita-music-player/releases/tag/v1.1.0",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/disp06/vibe-ps-vita-music-player"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-vibe-ps-vita-music-player/vibe-ps-vita-music-player%20v1.1.0.vpk",
-        "rec": true
       }
     ]
   },
