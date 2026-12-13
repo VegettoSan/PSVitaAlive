@@ -14,9 +14,9 @@
   ],
   "req": "- Copy SantaStarlightDash.vpk to your PS Vita memory card (for example ux0:vpk/SantaStarlightDash.vpk).",
   "st": "Archive",
-  "v": "1.01",
-  "vd": "2026-12-12",
-  "sz": 12717498,
+  "v": "1.02",
+  "vd": "2026-12-13",
+  "sz": 14537590,
   "ic": "https://archive.org/download/psvitaalive-santa-s-starlight-dash/icon0.png",
   "ss": [
     "https://archive.org/download/psvitaalive-santa-s-starlight-dash/shot_01.png"
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-santa-s-starlight-dash/santa-s-starlight-dash%20v1.01.vpk",
+      "u": "https://github.com/theheroGAC/Santa-s-Starlight-Dash/releases/download/1.02/SantaStarlightDash.vpk",
       "rec": true
     }
   ]
