@@ -1,0 +1,42 @@
+{
+  "id": "backstab-vita",
+  "tid": "BACKSTAB0",
+  "n": "Backstab HD",
+  "d": "Loader of Backstab HD that allows to run the game on PSVita.",
+  "ld": "Backstab HD · PSVita Port",
+  "aids": [
+    "v-atamanenko"
+  ],
+  "cid": "ports",
+  "sids": [
+    "adventure"
+  ],
+  "req": "- (Recommended) Make sure that you are either on 3.60 enso or 3.65 enso firmware\n- Install or update [kubridge][kubridge] and [FdFix][fdfix] by copying\n- Make sure you have libshacccg.suprx in the ur0:/data/ folder on your",
+  "st": "Legacy",
+  "v": "1.0",
+  "vd": "2023-03-27",
+  "sz": 2810131,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/backstab-vita/dcdc6e580929d4a277dc36a632f8d9ec904b4f383f8b4d4d59755cac672d9cd8.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/backstab-vita/71763ab6458b9e2c58def1f39aab001b072ac81088acf990fb23ba2a54674406.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/backstab-vita/199d5456a77177942e02284280facc34c0332cebe73dfe0c3c1399285baadb64.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/backstab-vita/14b96a0203a7071869a60b79fc37e4cc3f82b17e682bfd13f8200c4e40a85295.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:614127198",
+  "su": "https://github.com/v-atamanenko/backstab-vita",
+  "rp": "https://github.com/v-atamanenko/backstab-vita/releases/tag/v1.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/v-atamanenko/backstab-vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/v-atamanenko/backstab-vita/releases/download/v1.0/BackstabHD_v1.0.vpk",
+      "rec": true
+    }
+  ]
+}
