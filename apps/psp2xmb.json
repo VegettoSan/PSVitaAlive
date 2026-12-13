@@ -13,17 +13,17 @@
     "livearea",
     "interface"
   ],
-  "v": "0.1",
-  "vd": "2026-12-10",
+  "v": "0.2",
+  "vd": "2026-12-13",
   "req": "psp2xmb works nicely with NoLockScreen (ur0:tai/nolockscreen.suprx): wake the Vita and you land straight on the XMB.",
-  "sz": 179200,
+  "sz": 162266,
   "st": "Verified",
   "l": [
     {
       "t": "Plugin",
       "n": "psp2xmb.suprx",
-      "u": "https://github.com/originalflava/psp2xmb/releases/download/v0.1/psp2xmb.suprx",
-      "sz": 105077,
+      "u": "https://github.com/originalflava/psp2xmb/releases/download/v0.2/psp2xmb.suprx",
+      "sz": 93389,
       "xp": "ur0:tai/",
       "sec": "*main",
       "ln": "ur0:tai/psp2xmb.suprx",
@@ -32,17 +32,17 @@
     {
       "t": "Plugin",
       "n": "psp2xmb.rco",
-      "u": "https://github.com/originalflava/psp2xmb/releases/download/v0.1/psp2xmb.rco",
-      "sz": 29984,
-      "xp": "ur0:tai",
+      "u": "https://github.com/originalflava/psp2xmb/releases/download/v0.2/psp2xmb.rco",
+      "sz": 104546,
+      "xp": "ur0:data/psp2xmb/",
       "sec": "none",
       "rq": true
     },
     {
       "t": "Data Files",
       "n": "Icons and Sounds",
-      "u": "https://github.com/originalflava/psp2xmb/releases/download/v0.1/psp2xmb-data-v0.1.zip",
-      "sz": 56912,
+      "u": "https://github.com/originalflava/psp2xmb/releases/download/v0.2/psp2xmb-data-v0.2.zip",
+      "sz": 57230,
       "xp": "ur0:data/",
       "ips": [
         "psp2xmb/icons",
