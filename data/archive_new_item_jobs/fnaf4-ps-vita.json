@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fnaf4-ps-vita/f838e85a29c687559920ef3a49579c2ebda775ebc437257b736742b8cb4c03e9.png": "shot_01.png"
   },
   "attempted": [
-    "fnaf4-ps-vita v1.0.0.vpk"
+    "fnaf4-ps-vita v1.0.0.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-13T00:31:38+00:00",
