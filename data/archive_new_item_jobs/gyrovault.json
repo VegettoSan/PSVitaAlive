@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gyrovault/5aa843ff65463e114ec300f6c8bca061a07234e18320608a043fdc9c09e170d4.png": "shot_01.png"
   },
   "attempted": [
-    "gyrovault v3.0.0.vpk"
+    "gyrovault v3.0.0.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-13T00:04:57+00:00",
