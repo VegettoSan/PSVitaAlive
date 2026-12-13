@@ -17,13 +17,13 @@
   "v": "3.22",
   "vd": "2025-09-07",
   "sz": 4743067,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/onemenu-for-psvita/e55aac0dedcd27f88fe5634a02cb80c4bec382c11e050e9ef3d16af45c1af947.png",
+  "ic": "https://archive.org/download/psvitaalive-onemenu-for-psvita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/onemenu-for-psvita/b65a5fb67548164c10439908bf844fe56adfdc7c067baf0478db3c825c53e187.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/onemenu-for-psvita/eac392c0edd317f6392cf9a7a5dd6efe7caea86c97957303aee793655242b415.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/onemenu-for-psvita/356a1e258e08ed87e116ba3dae9ef60bd64ca97f154e0e25fd0d5da343f5f7a7.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/onemenu-for-psvita/bbb404df1034a2ef60b990765c0bc8d4ccc93d3ed247ba53f1478d18214a1143.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/onemenu-for-psvita/d418f7e45a95b0a7ac9e0f88b382d98401f0aee1578ddb574163171e5bba77dd.png"
+    "https://archive.org/download/psvitaalive-onemenu-for-psvita/shot_01.png",
+    "https://archive.org/download/psvitaalive-onemenu-for-psvita/shot_02.png",
+    "https://archive.org/download/psvitaalive-onemenu-for-psvita/shot_03.png",
+    "https://archive.org/download/psvitaalive-onemenu-for-psvita/shot_04.png",
+    "https://archive.org/download/psvitaalive-onemenu-for-psvita/shot_05.png"
   ],
   "sn": "Orbit",
   "si": "gh:110575963",
@@ -38,7 +38,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/ONElua/ONEMenu-for-PSVita/releases/download/3.22/ONEMenuVita.vpk",
+      "u": "https://archive.org/download/psvitaalive-onemenu-for-psvita/onemenu-for-psvita%20v3.22.vpk",
       "rec": true
     }
   ]

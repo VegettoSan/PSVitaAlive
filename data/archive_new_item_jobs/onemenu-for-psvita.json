@@ -62,7 +62,7 @@
     "shot_05.png",
     "SOURCES.txt"
   ],
-  "status": "CREATING",
+  "status": "PUBLISHED_VERIFIED",
   "created_at": "2026-12-13T00:15:58+00:00",
   "source_spec": {
     "automatic": true,
@@ -77,5 +77,6 @@
     "size": 4743067,
     "sha256": "3d30515a0ec9f55c69bf633a5914fa0c7925045733e06d323445842017be7493",
     "creator": "OneLua"
-  }
+  },
+  "completed_at": "2026-12-13T00:45:53+00:00"
 }
