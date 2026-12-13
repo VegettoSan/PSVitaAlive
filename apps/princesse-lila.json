@@ -2,8 +2,8 @@
   "id": "princesse-lila",
   "tid": "PRLA00001",
   "n": "Princesse Lila",
-  "d": "A first platformer for 4-year-olds: spoken French hints, no death, 42 levels in 7 worlds.",
-  "ld": "Princesse Lila is an original platform game made for young children (around 4 years old) who cannot read yet. Every instruction is spoken in French, there is no text to read, no death, no timer and no game over: a fall simply puts the princess back a little earlier, and every button makes her jump.\n\n42 short levels in 7 worlds, picked on a world map: meadow, magic garden, beach, forest, snowy mountain, starry sky and night castle. Each level introduces one idea (jumping higher, gaps, enemies, moving and sinking platforms, slippery ice, low gravity, buttons that open doors). Progress is saved, with a crown for each finished level and a flag for each finished world. Runs at 60 fps.",
+  "d": "A first platformer for 4-year-olds: spoken hints in English, Spanish or French, no death, 42 levels in 7 worlds.",
+  "ld": "Princesse Lila is an original platform game made for young children (around 4 years old) who cannot read yet. Every instruction is spoken, in English, Spanish or French (the console language by default, changeable on a settings screen), there is no text to read, no death, no timer and no game over: a fall simply puts the princess back a little earlier, and every button makes her jump.\n\n42 short levels in 7 worlds, picked on a world map: meadow, magic garden, beach, forest, snowy mountain, starry sky and night castle. Each level introduces one idea (jumping higher, gaps, enemies, moving and sinking platforms, slippery ice, low gravity, buttons that open doors). Progress is saved, with a crown for each finished level and a flag for each finished world. Runs at 60 fps.",
   "aids": [
     "hoopshaker"
   ],
@@ -27,7 +27,7 @@
   "sn": "Orbit",
   "si": "gh:1494718965",
   "su": "https://github.com/Hoopshaker/princesse-lila",
-  "rp": "https://github.com/Hoopshaker/princesse-lila/releases/tag/v02.00",
+  "rp": "https://github.com/Hoopshaker/princesse-lila/releases/tag/v02.10",
   "l": [
     {
       "t": "Repository",
