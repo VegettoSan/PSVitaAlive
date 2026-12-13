@@ -1,0 +1,50 @@
+{
+  "app_id": "inthunt-vita",
+  "identifier": "psvitaalive-inthunt-vita",
+  "source_url": "https://github.com/Tobic-99/inthunt-vita/releases/download/1.0/inthunt.vpk",
+  "files": {
+    "inthunt-vita v1.0.vpk": {
+      "size": 1040107,
+      "md5": "5959a733eb7aa59b141b345a923f460d",
+      "sha256": "2bd97fb028f785d35d0b0bc221c610512667efa9ff4a6e457d2e94fc7234f508"
+    },
+    "icon0.png": {
+      "size": 12561,
+      "md5": "417c7c4c82e86a24120bffde59ea74f1",
+      "sha256": "10a3a1f125fec5cdb3c8c7c3f55a6210531fa522dccc42d3f545af7fe9c645d1"
+    },
+    "shot_01.png": {
+      "size": 170838,
+      "md5": "6743d482e123e1c7c3ad45e91fcbf884",
+      "sha256": "89d5180ae68e301eaf7f02cf5d2a1ffa20baf22c54a8224b4a28dca4f36dd134"
+    },
+    "SOURCES.txt": {
+      "size": 637,
+      "md5": "c4d616161d2bb8021136bc8ca0ab923d",
+      "sha256": "1c6d2a2fdfadba0541268c424e6cb303baea30c2256371ac71d53922c2c2b908"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/inthunt-vita/10a3a1f125fec5cdb3c8c7c3f55a6210531fa522dccc42d3f545af7fe9c645d1.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/inthunt-vita/89d5180ae68e301eaf7f02cf5d2a1ffa20baf22c54a8224b4a28dca4f36dd134.png": "shot_01.png"
+  },
+  "attempted": [
+    "inthunt-vita v1.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-13T00:52:15+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "ITHT00001",
+    "name": "In The Hunt",
+    "search_title": "In The Hunt",
+    "version": "1.0",
+    "repo": "Tobic-99/inthunt-vita",
+    "tag": "1.0",
+    "asset": "inthunt.vpk",
+    "url": "https://github.com/Tobic-99/inthunt-vita/releases/download/1.0/inthunt.vpk",
+    "size": 1040107,
+    "sha256": "2bd97fb028f785d35d0b0bc221c610512667efa9ff4a6e457d2e94fc7234f508",
+    "creator": "Tobic-99"
+  }
+}
