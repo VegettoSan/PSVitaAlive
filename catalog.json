@@ -101,9 +101,9 @@
     "v": "0.1",
     "vd": "2026-12-13",
     "sz": 38495574,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/grabatron-vita/94094c16edfb12e749d18e10f68a36895ff7818d3242770938bf1b3add54461b.png",
+    "ic": "https://archive.org/download/psvitaalive-grabatron-vita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/grabatron-vita/0dd2626c3d324555a6e093460ee7fea014989afc558816b3e0b402a24fa0a5f6.png"
+      "https://archive.org/download/psvitaalive-grabatron-vita/shot_01.png"
     ],
     "sn": "Orbit",
     "si": "gh:1494502538",
@@ -118,7 +118,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/SancioPanza88/grabatron-vita/releases/download/0.1/Grabatron-Vita-0.1.vpk",
+        "u": "https://archive.org/download/psvitaalive-grabatron-vita/grabatron-vita%20v0.1.vpk",
         "rec": true
       }
     ]
