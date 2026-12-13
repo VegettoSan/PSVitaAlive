@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/princesse-lila/c8bf1677b40d832c5266f0624f52346bab4f466057a8cdc4eeaf907ae590c2ec.png": "shot_01.png"
   },
   "attempted": [
-    "princesse-lila v01.11.vpk"
+    "princesse-lila v01.11.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-13T07:37:07+00:00",
