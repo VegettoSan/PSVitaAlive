@@ -48,6 +48,18 @@
       "title_id": "NFSCVITA0",
       "sha256": "c82ee0e7ef9590a7234ceff25a6a2c071f18598856b089ff93650eb37ba67458",
       "md5": "d9766eceb0a7455d7bf030cb30a27f22"
+    },
+    "phantasy-star-zero": {
+      "version": "0.9.2",
+      "source_url": "https://github.com/kion-dgl/psz-decomp/releases/download/v0.9.2/psz-decomp-v0.9.2-vita.vpk",
+      "archive_identifier": "psvitaalive-phantasy-star-zero",
+      "filename": "phantasy-star-zero v0.9.2.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-13T00:45:32+00:00",
+      "size_bytes": 4533673,
+      "title_id": "PSZD00001",
+      "sha256": "e5e53fdf632635d63482732e4020c8b96b3e5cfb0c0b60656deb7318e251fdcb",
+      "md5": "e609e1a580d1fd1dcce6f4bbffa997ad"
     }
   },
   "superseded": {
