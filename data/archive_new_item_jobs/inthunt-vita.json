@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/inthunt-vita/89d5180ae68e301eaf7f02cf5d2a1ffa20baf22c54a8224b4a28dca4f36dd134.png": "shot_01.png"
   },
   "attempted": [
-    "inthunt-vita v1.0.vpk"
+    "inthunt-vita v1.0.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-13T00:52:15+00:00",
