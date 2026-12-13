@@ -1,0 +1,40 @@
+{
+  "id": "vitachipschallenge",
+  "tid": "VITA00001",
+  "n": "Vita Chips Challenge",
+  "d": "Native PS Vita port of the Windows 3.x version of Chip's Challenge",
+  "ld": "A native PS Vita port of the Microsoft Windows 3.x version of Chip's Challenge**, rebuilt in C from the original 16-bit Windows program.",
+  "aids": [
+    "thegh0stship"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- The VPK contains no game data. You need your own copy of the Windows release of Chip's Challenge.\n- Copy the resulting VitaChipsChallenge folder to ux0:data/.\n- The VPK contains no Chip's Challenge game data. You need the Windows 3.x\n- Copy that VitaChipsChallenge folder to ux0:data/ on the Vita, for",
+  "st": "Archive",
+  "v": "1.0.0",
+  "vd": "2026-10-04",
+  "sz": 2038030,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitachipschallenge/abe811f86c3a94c3076886f450b54976edfe98fa14ea3ca24163d69408537cd0.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitachipschallenge/382eb20f77c093e0ea872ca3e241d776ddfd072fc45ab8bd1f95c6d85d226128.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1390037750",
+  "su": "https://github.com/TheGh0stShip/VitaChipsChallenge",
+  "rp": "https://github.com/TheGh0stShip/VitaChipsChallenge/releases/tag/v1.0.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/TheGh0stShip/VitaChipsChallenge"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/TheGh0stShip/VitaChipsChallenge/releases/download/v1.0.0/VitaChipsChallenge.vpk",
+      "rec": true
+    }
+  ]
+}

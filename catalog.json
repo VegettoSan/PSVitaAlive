@@ -93,6 +93,46 @@
     "rp": "https://github.com/fenixfelix/DEMENTOforVITA/releases/tag/v0.1.0-beta"
   },
   {
+    "id": "fnaf4-ps-vita",
+    "tid": "FNAF40004",
+    "n": "Five Nights at Freddy's 4",
+    "d": "Unofficial PS Vita port of Five Nights at Freddy's 4 (Android 2.0.4) — native Clickteam Fusion runtime in C++/SDL2. Bring your own APK; no game files included.",
+    "ld": "An unofficial PS Vita port of **Five Nights at Freddy's 4** (Android version 2.0.4).",
+    "aids": [
+      "noxgp"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- No game files are included. You need your own copy of the FNaF 4 Android APK (2.0.4).\n- Copy the resulting fnaf4_data/game folder to ux0:data/fnaf4/game/ on the Vita (VitaShell FTP or USB).\n- This repository contains no game files. You need your own legally obtained copy of the FNaF 4 Android APK.\n- Make the game data from your own APK (below) and copy the fnaf4_data/game folder to ux0:data/fnaf4/game/.\n- Saves go to ux0:data/fnaf4/. Updating the port only needs the new VPK; the data folder stays.\n- Then copy the resulting fnaf4_data/game folder to ux0:data/fnaf4/game/ on the Vita (VitaShell FTP / USB) and start the game.",
+    "st": "Archive",
+    "v": "1.0.0",
+    "vd": "2026-12-12",
+    "sz": 2538423,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fnaf4-ps-vita/33cb4751d7b489ae542447cb3dd6f70100ca4dc7bfada74e0fa014425338a2e7.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fnaf4-ps-vita/f838e85a29c687559920ef3a49579c2ebda775ebc437257b736742b8cb4c03e9.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1494120170",
+    "su": "https://github.com/noxgp/fnaf4_ps_vita",
+    "rp": "https://github.com/noxgp/fnaf4_ps_vita/releases/tag/v1.0.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/noxgp/fnaf4_ps_vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/noxgp/fnaf4_ps_vita/releases/download/v1.0.0/FNaF4_Vita_v1.0.0.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "manhunt",
     "tid": "MHRE00001",
     "n": "Manhunt",
@@ -139,6 +179,47 @@
     "ic": "https://archive.org/download/manhunt-1-2-ps-vita-port/icon0.png",
     "ss": [
       "https://archive.org/download/manhunt-1-2-ps-vita-port/shot.png"
+    ]
+  },
+  {
+    "id": "santa-s-starlight-dash",
+    "tid": "SNTA00001",
+    "n": "Santa's Starlight Dash",
+    "d": "A festive 2D pixel-art action-platformer and sleigh-flight homebrew game for PlayStation Vita (SDL2 + VitaSDK).",
+    "ld": "A festive 2D pixel-art action-platformer and sleigh-flight homebrew game built for **PlayStation Vita** (`SDL2` + `VitaSDK`).",
+    "aids": [
+      "theherogac"
+    ],
+    "cid": "games",
+    "sids": [
+      "platformer",
+      "arcade"
+    ],
+    "req": "- Copy SantaStarlightDash.vpk to your PS Vita memory card (for example ux0:vpk/SantaStarlightDash.vpk).",
+    "st": "Archive",
+    "v": "1.01",
+    "vd": "2026-12-12",
+    "sz": 12717498,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/santa-s-starlight-dash/f00b58184607d86973dba3046f80b77fd2035b00505eb6c11407d5e178838c17.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/santa-s-starlight-dash/8f19da67f2ab25d25f439b35761e059c92bd546494676f563c5bc3a640a1dcde.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1488752284",
+    "su": "https://github.com/theheroGAC/Santa-s-Starlight-Dash",
+    "rp": "https://github.com/theheroGAC/Santa-s-Starlight-Dash/releases/tag/1.01",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/theheroGAC/Santa-s-Starlight-Dash"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/theheroGAC/Santa-s-Starlight-Dash/releases/download/1.01/SantaStarlightDash.vpk",
+        "rec": true
+      }
     ]
   },
   {
@@ -22087,6 +22168,46 @@
     ]
   },
   {
+    "id": "vitachipschallenge",
+    "tid": "VITA00001",
+    "n": "Vita Chips Challenge",
+    "d": "Native PS Vita port of the Windows 3.x version of Chip's Challenge",
+    "ld": "A native PS Vita port of the Microsoft Windows 3.x version of Chip's Challenge**, rebuilt in C from the original 16-bit Windows program.",
+    "aids": [
+      "thegh0stship"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- The VPK contains no game data. You need your own copy of the Windows release of Chip's Challenge.\n- Copy the resulting VitaChipsChallenge folder to ux0:data/.\n- The VPK contains no Chip's Challenge game data. You need the Windows 3.x\n- Copy that VitaChipsChallenge folder to ux0:data/ on the Vita, for",
+    "st": "Archive",
+    "v": "1.0.0",
+    "vd": "2026-10-04",
+    "sz": 2038030,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitachipschallenge/abe811f86c3a94c3076886f450b54976edfe98fa14ea3ca24163d69408537cd0.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitachipschallenge/382eb20f77c093e0ea872ca3e241d776ddfd072fc45ab8bd1f95c6d85d226128.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1390037750",
+    "su": "https://github.com/TheGh0stShip/VitaChipsChallenge",
+    "rp": "https://github.com/TheGh0stShip/VitaChipsChallenge/releases/tag/v1.0.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/TheGh0stShip/VitaChipsChallenge"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/TheGh0stShip/VitaChipsChallenge/releases/download/v1.0.0/VitaChipsChallenge.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "scribblenauts-remix",
     "tid": "SCRB00001",
     "n": "Scribblenauts Remix",
@@ -23125,6 +23246,46 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-ftp-for-vita/ftp-for-vita%20v1.0.0.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "vitacybiko",
+    "tid": "VCYB00001",
+    "n": "VitaCybiko 01.17",
+    "d": "Cybiko Classic and Xtreme emulator for PS Vita. Classic V2 preview verified in Vita3K; other profiles remain experimental.",
+    "ld": "Cybiko handheld emulation for PlayStation Vita/PSTV, with selectable **Classic V1, Classic V2 and Xtreme** profiles.",
+    "aids": [
+      "thegh0stship"
+    ],
+    "cid": "emulators",
+    "sids": [
+      "other"
+    ],
+    "req": "- Install VitaCybiko.vpk, then follow model setup. No firmware, commercial",
+    "st": "Archive",
+    "v": "0.1.17-preview",
+    "vd": "2026-09-20",
+    "sz": 966729,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitacybiko/3657ff9d47249bc3db3f07a1608a84799781de703df31667bca50af7dcadc182.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitacybiko/fb5ad904de29ade246dec0abb4832f57196f68a0ee54208ca5b9d9a847b35079.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1377468699",
+    "su": "https://github.com/TheGh0stShip/VitaCybiko",
+    "rp": "https://github.com/TheGh0stShip/VitaCybiko/releases/tag/v0.1.17-preview",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/TheGh0stShip/VitaCybiko"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/TheGh0stShip/VitaCybiko/releases/download/v0.1.17-preview/VitaCybiko.vpk",
         "rec": true
       }
     ]
@@ -28985,6 +29146,46 @@
     "ss": [
       "https://archive.org/download/vita-mania-psvita/shot0.png",
       "https://archive.org/download/vita-mania-psvita/shot1.png"
+    ]
+  },
+  {
+    "id": "vitavault-backup-utility",
+    "tid": "VTBK00001",
+    "n": "VitaVault",
+    "d": "VitaVault is an all-in-one backup utility for the PlayStation Vita, designed to make data preservation simple, fast, and highly customizable.",
+    "ld": "VitaVault** is an all-in-one backup utility for the PlayStation Vita, designed to make data preservation simple, fast, and highly customizable. Whether you want to back up save games, trophies, licenses, or specific custom folders, VitaVault provides the tools you need with a native GPU-accelerated interface.",
+    "aids": [
+      "theherogac"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "backup"
+    ],
+    "req": "- VitaVault is installed as an UNSAFE homebrew and requires extended permissions to access system partitions (such as ur0:, vd0:, tm0:, etc.). Modifying or restoring system files carries a risk of bricking your console or losing sensitive data.",
+    "st": "Archive",
+    "v": "1.05",
+    "vd": "2026-06-27",
+    "sz": 1245825,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitavault-backup-utility/693000cbbcdc67b7dc456262526bba2e81ec925599feab24e0fb9acfc53c4f8b.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitavault-backup-utility/bca740b096409f7dcb366839783b60154a78941ae1b74b003b397b44b1efced5.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1243382221",
+    "su": "https://github.com/theheroGAC/VitaVault-Backup-utility",
+    "rp": "https://github.com/theheroGAC/VitaVault-Backup-utility/releases/tag/1.05",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/theheroGAC/VitaVault-Backup-utility"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/theheroGAC/VitaVault-Backup-utility/releases/download/1.05/VitaVault.vpk",
+        "rec": true
+      }
     ]
   },
   {
@@ -35467,6 +35668,46 @@
     "su": "https://github.com/PatnosDD/Cat-Quest-Ps-Vita",
     "rp": "https://github.com/PatnosDD/Cat-Quest-Ps-Vita",
     "ua": "2026-08-13T15:34:48.393728+00:00"
+  },
+  {
+    "id": "pbp-6-61-inserter",
+    "tid": "PBPIN6610",
+    "n": "PBP 6.61 Inserter",
+    "d": "Easily manage and install PSP EBOOT files on your PS Vita!",
+    "ld": "Easily manage and install PSP EBOOT files on your PS Vita! This homebrew tool allows you to quickly check for the presence of Adrenaline and automatically copy your 661.PBP file to the correct directory for PSP emulation. PSP PBP Inserter (v1.0)",
+    "aids": [
+      "theherogac"
+    ],
+    "cid": "system",
+    "sids": [
+      "firmware"
+    ],
+    "req": "- Automatic file copy: Copies 661.PBP from the app folder to ux0:app/PSPEMUCFW.\n- PS Vita running a custom firmware with Adrenaline installed.",
+    "st": "Legacy",
+    "v": "1.1",
+    "vd": "2025-08-15",
+    "sz": 32634502,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pbp-6-61-inserter/53e0935e56339f257c6a7ea46ab47cdc6164bab01fd387c2c2be83630d83d440.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pbp-6-61-inserter/792aaf0162a8db9d745e848e16b4e31af3f4563083702d558fc5b80dd23d86d9.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1038507310",
+    "su": "https://github.com/theheroGAC/PBP-6.61-Inserter",
+    "rp": "https://github.com/theheroGAC/PBP-6.61-Inserter/releases/tag/1.1",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/theheroGAC/PBP-6.61-Inserter"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/theheroGAC/PBP-6.61-Inserter/releases/download/1.1/PSP_PBP_Inserter.vpk",
+        "rec": true
+      }
+    ]
   },
   {
     "id": "assessment-examination-vita",

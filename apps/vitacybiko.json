@@ -1,0 +1,40 @@
+{
+  "id": "vitacybiko",
+  "tid": "VCYB00001",
+  "n": "VitaCybiko 01.17",
+  "d": "Cybiko Classic and Xtreme emulator for PS Vita. Classic V2 preview verified in Vita3K; other profiles remain experimental.",
+  "ld": "Cybiko handheld emulation for PlayStation Vita/PSTV, with selectable **Classic V1, Classic V2 and Xtreme** profiles.",
+  "aids": [
+    "thegh0stship"
+  ],
+  "cid": "emulators",
+  "sids": [
+    "other"
+  ],
+  "req": "- Install VitaCybiko.vpk, then follow model setup. No firmware, commercial",
+  "st": "Archive",
+  "v": "0.1.17-preview",
+  "vd": "2026-09-20",
+  "sz": 966729,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitacybiko/3657ff9d47249bc3db3f07a1608a84799781de703df31667bca50af7dcadc182.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitacybiko/fb5ad904de29ade246dec0abb4832f57196f68a0ee54208ca5b9d9a847b35079.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1377468699",
+  "su": "https://github.com/TheGh0stShip/VitaCybiko",
+  "rp": "https://github.com/TheGh0stShip/VitaCybiko/releases/tag/v0.1.17-preview",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/TheGh0stShip/VitaCybiko"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/TheGh0stShip/VitaCybiko/releases/download/v0.1.17-preview/VitaCybiko.vpk",
+      "rec": true
+    }
+  ]
+}

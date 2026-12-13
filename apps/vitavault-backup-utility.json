@@ -1,0 +1,40 @@
+{
+  "id": "vitavault-backup-utility",
+  "tid": "VTBK00001",
+  "n": "VitaVault",
+  "d": "VitaVault is an all-in-one backup utility for the PlayStation Vita, designed to make data preservation simple, fast, and highly customizable.",
+  "ld": "VitaVault** is an all-in-one backup utility for the PlayStation Vita, designed to make data preservation simple, fast, and highly customizable. Whether you want to back up save games, trophies, licenses, or specific custom folders, VitaVault provides the tools you need with a native GPU-accelerated interface.",
+  "aids": [
+    "theherogac"
+  ],
+  "cid": "utilities",
+  "sids": [
+    "backup"
+  ],
+  "req": "- VitaVault is installed as an UNSAFE homebrew and requires extended permissions to access system partitions (such as ur0:, vd0:, tm0:, etc.). Modifying or restoring system files carries a risk of bricking your console or losing sensitive data.",
+  "st": "Archive",
+  "v": "1.05",
+  "vd": "2026-06-27",
+  "sz": 1245825,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitavault-backup-utility/693000cbbcdc67b7dc456262526bba2e81ec925599feab24e0fb9acfc53c4f8b.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitavault-backup-utility/bca740b096409f7dcb366839783b60154a78941ae1b74b003b397b44b1efced5.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1243382221",
+  "su": "https://github.com/theheroGAC/VitaVault-Backup-utility",
+  "rp": "https://github.com/theheroGAC/VitaVault-Backup-utility/releases/tag/1.05",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/theheroGAC/VitaVault-Backup-utility"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/theheroGAC/VitaVault-Backup-utility/releases/download/1.05/VitaVault.vpk",
+      "rec": true
+    }
+  ]
+}
