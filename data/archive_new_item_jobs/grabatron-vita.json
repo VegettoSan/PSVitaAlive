@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/grabatron-vita/0dd2626c3d324555a6e093460ee7fea014989afc558816b3e0b402a24fa0a5f6.png": "shot_01.png"
   },
   "attempted": [
-    "grabatron-vita v0.1.vpk"
+    "grabatron-vita v0.1.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-13T01:24:50+00:00",
