@@ -35,7 +35,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/oz/f5a247c300180f0887c686a7de1f0963af122a730f7639f77266a72c7cfc478f.png": "shot_02.png"
   },
   "attempted": [
-    "oz v1.0.vpk"
+    "oz v1.0.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-13T01:56:33+00:00",
