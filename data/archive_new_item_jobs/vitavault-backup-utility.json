@@ -30,7 +30,8 @@
   },
   "attempted": [
     "vitavault-backup-utility v1.05.vpk",
-    "icon0.png"
+    "icon0.png",
+    "shot_01.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-13T00:30:33+00:00",
