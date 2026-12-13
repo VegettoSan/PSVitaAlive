@@ -16,9 +16,9 @@
   "v": "1.0.0",
   "vd": "2026-12-12",
   "sz": 1474486,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/th10-vita-native/2dbc9985e1461944e01ddc9c04a678992c6df6eb07358102b39ff654aca162f9.png",
+  "ic": "https://archive.org/download/psvitaalive-th10-vita-native/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/th10-vita-native/2dbc9985e1461944e01ddc9c04a678992c6df6eb07358102b39ff654aca162f9.png"
+    "https://archive.org/download/psvitaalive-th10-vita-native/icon0.png"
   ],
   "sn": "Orbit",
   "si": "gh:1494432644",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/kan8223-dotcom/th10-vita-native/releases/download/v1.0.0/th10-vita-native.vpk",
+      "u": "https://archive.org/download/psvitaalive-th10-vita-native/th10-vita-native%20v1.0.0.vpk",
       "rec": true
     }
   ]
