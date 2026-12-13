@@ -30,7 +30,8 @@
   },
   "attempted": [
     "tsukihime-vita v1.07.vpk",
-    "icon0.png"
+    "icon0.png",
+    "shot_01.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-13T00:08:48+00:00",
