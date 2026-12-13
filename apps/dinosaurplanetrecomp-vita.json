@@ -16,10 +16,10 @@
   "v": "0.8.0",
   "vd": "2026-11-21",
   "sz": 9648512,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dinosaurplanetrecomp-vita/40ab25907f3ee37a19c15c9fea09f32e7272d279bd8eaa2df8520809b1667971.png",
+  "ic": "https://archive.org/download/psvitaalive-dinosaurplanetrecomp-vita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dinosaurplanetrecomp-vita/d407077c1a1ee3c003f66e4fc0be2ef227aa708e097e99212019c2961a612696.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dinosaurplanetrecomp-vita/015aed10aac72ea22dcc260245a4414afc7baedd0b055dadefdce516dc13e594.png"
+    "https://archive.org/download/psvitaalive-dinosaurplanetrecomp-vita/shot_01.png",
+    "https://archive.org/download/psvitaalive-dinosaurplanetrecomp-vita/shot_02.png"
   ],
   "sn": "Orbit",
   "si": "gh:1467040855",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/vitaslop/DinosaurPlanetRecomp-Vita/releases/download/v0.8.0/DinosaurPlanetVita-v0.8.0.vpk",
+      "u": "https://archive.org/download/psvitaalive-dinosaurplanetrecomp-vita/dinosaurplanetrecomp-vita%20v0.8.0.vpk",
       "rec": true
     }
   ]
