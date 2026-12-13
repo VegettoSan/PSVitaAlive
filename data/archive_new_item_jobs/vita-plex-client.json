@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-plex-client/7deff2b45c3fed5ff8e7034ef4e43a3079b8398da8a6a794787b57ebb2654b72.png": "shot_01.png"
   },
   "attempted": [
-    "vita-plex-client v01.42.vpk"
+    "vita-plex-client v01.42.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-13T00:18:33+00:00",
