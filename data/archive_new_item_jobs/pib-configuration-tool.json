@@ -35,7 +35,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pib-configuration-tool/39883a3d41c9b86d90ad628c6c1d310ce9685a28a9ad1d86c0084b76b0f0a9a7.png": "shot_02.png"
   },
   "attempted": [
-    "pib-configuration-tool v1.10.vpk"
+    "pib-configuration-tool v1.10.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-12T18:08:23+00:00",
