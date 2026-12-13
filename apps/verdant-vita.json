@@ -18,9 +18,9 @@
   "v": "0.4.0",
   "vd": "2026-10-06",
   "sz": 58546337,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/verdant-vita/382a077fe2646452fb40f6114aea1c3d7c4861987f44e268f3ebe22004bb8284.png",
+  "ic": "https://archive.org/download/psvitaalive-verdant-vita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/verdant-vita/dbd0dd823506b827a432e5ea9a32623c6f462909c106b33d3585b5e549c494e8.png"
+    "https://archive.org/download/psvitaalive-verdant-vita/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:1407160271",
@@ -35,7 +35,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/stevenjc2009-byte/verdant-vita/releases/download/v0.4.0/verdant.vpk",
+      "u": "https://archive.org/download/psvitaalive-verdant-vita/verdant-vita%20v0.4.0.vpk",
       "rec": true
     }
   ]
