@@ -1,0 +1,56 @@
+{
+  "app_id": "dinosaurplanetrecomp-vita",
+  "identifier": "psvitaalive-dinosaurplanetrecomp-vita",
+  "source_url": "https://github.com/vitaslop/DinosaurPlanetRecomp-Vita/releases/download/v0.8.0/DinosaurPlanetVita-v0.8.0.vpk",
+  "files": {
+    "dinosaurplanetrecomp-vita v0.8.0.vpk": {
+      "size": 9648512,
+      "md5": "9049f72daa1d3ef2ab567d437706bcd5",
+      "sha256": "ad1f7797f18a3fd0ec147fb9f9130414c96f5160f9df66818424b13b204f139d"
+    },
+    "icon0.png": {
+      "size": 4305,
+      "md5": "95db52090b493d5eac53d41d1f88793d",
+      "sha256": "40ab25907f3ee37a19c15c9fea09f32e7272d279bd8eaa2df8520809b1667971"
+    },
+    "shot_01.png": {
+      "size": 235640,
+      "md5": "80085c8a8914f13944b3a113f09e3c97",
+      "sha256": "d407077c1a1ee3c003f66e4fc0be2ef227aa708e097e99212019c2961a612696"
+    },
+    "shot_02.png": {
+      "size": 136355,
+      "md5": "d0d12c5af9af4e0e1a2b62ec0aa7f422",
+      "sha256": "015aed10aac72ea22dcc260245a4414afc7baedd0b055dadefdce516dc13e594"
+    },
+    "SOURCES.txt": {
+      "size": 914,
+      "md5": "5a2e14943c1aae4e0693d2cc08155332",
+      "sha256": "7ac1106acf237ee2e6c75c412b1d344ece83eb2346c2a58c4e8fb8e0a1ce1586"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dinosaurplanetrecomp-vita/40ab25907f3ee37a19c15c9fea09f32e7272d279bd8eaa2df8520809b1667971.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dinosaurplanetrecomp-vita/d407077c1a1ee3c003f66e4fc0be2ef227aa708e097e99212019c2961a612696.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dinosaurplanetrecomp-vita/015aed10aac72ea22dcc260245a4414afc7baedd0b055dadefdce516dc13e594.png": "shot_02.png"
+  },
+  "attempted": [
+    "dinosaurplanetrecomp-vita v0.8.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-13T01:22:53+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "DPRC00001",
+    "name": "Dinosaur Planet",
+    "search_title": "Dinosaur Planet",
+    "version": "0.8.0",
+    "repo": "vitaslop/DinosaurPlanetRecomp-Vita",
+    "tag": "v0.8.0",
+    "asset": "DinosaurPlanetVita-v0.8.0.vpk",
+    "url": "https://github.com/vitaslop/DinosaurPlanetRecomp-Vita/releases/download/v0.8.0/DinosaurPlanetVita-v0.8.0.vpk",
+    "size": 9648512,
+    "sha256": "ad1f7797f18a3fd0ec147fb9f9130414c96f5160f9df66818424b13b204f139d",
+    "creator": "vitaslop"
+  }
+}
