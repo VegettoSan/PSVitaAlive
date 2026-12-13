@@ -686,6 +686,31 @@
     "ic": "https://github.com/andyvand.png"
   },
   {
+    "id": "anezium",
+    "n": "Anezium",
+    "av": "https://github.com/Anezium.png",
+    "b": "PS Vita homebrew developer behind the ports of American McGee’s Alice and Project Zero (Fatal Frame).",
+    "l": [
+      {
+        "t": "GitHub",
+        "n": "GitHub",
+        "u": "https://github.com/Anezium",
+        "rec": true
+      },
+      {
+        "t": "Web",
+        "n": "Ko-fi",
+        "u": "https://ko-fi.com/anezium"
+      },
+      {
+        "t": "Web",
+        "n": "GitHub Sponsors",
+        "u": "https://github.com/sponsors/Anezium"
+      }
+    ],
+    "ic": "https://github.com/Anezium.png"
+  },
+  {
     "id": "angelogalav",
     "n": "AngeloGalav",
     "av": "https://avatars.githubusercontent.com/u/30238671?v=4",

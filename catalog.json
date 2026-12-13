@@ -385,7 +385,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/ggdrn/KH_COM_VITA/releases/download/v1.0/khcom_v1.0.vpk",
+        "u": "https://archive.org/download/psvitaalive-kh-com-vita/kh-com-vita%20v1.0.vpk",
         "rec": true
       }
     ]
@@ -469,6 +469,89 @@
         "rec": true
       }
     ]
+  },
+  {
+    "id": "project-zero",
+    "tid": "PZEROEU01",
+    "n": "Project Zero (Fatal Frame)",
+    "d": "Explore Himuro Mansion and use the Camera Obscura to fight ghosts in this PS Vita port of the European PS2 game.",
+    "ld": "Miku Hinasaki enters Himuro Mansion to find her missing brother. Your only defense is the Camera Obscura. Let a spirit get close, line up the shot and release the shutter.\n\nThis 25th anniversary beta runs at the Vita’s native 960 × 544 resolution. Aim with the sticks or enable gyro aiming in Settings. The game targets 30 FPS by default and offers an experimental 60 FPS mode.\n\nChoose English, French, German, Italian or Spanish at startup. With the Japanese pack, you can switch to Japanese voices and cutscenes while keeping menus and subtitles in your chosen language.\n\nUnofficial PS Vita port by Anezium, based on MikuPan and Himuro by Mikompilation.",
+    "aids": [
+      "anezium"
+    ],
+    "cid": "ports",
+    "sids": [
+      "horror",
+      "survival",
+      "adventure",
+      "source-port"
+    ],
+    "v": "1.00-beta",
+    "vd": "2026-12-13",
+    "st": "Verified",
+    "sz": 10457729,
+    "req": "Requires Project Zero (Europe, SLES-50821) and Zero (Japan, SLPS-25074) for the Japanese pack. Install the VPK and choose ONE of the two identical EU + JP servers. Allow 11 GB free if downloading and extracting on the Vita. For manual installation, extract data.zip directly into ux0:data/MikuPan/ and check for IMG_HD.BIN there. For Japanese audio, go to Settings > Special > Japanese Disc > Search and restart the game. Existing compatible EU installations can update the VPK alone. Back up ux0:data/MikuPan/ before removing game data, including saves and albums.",
+    "cl": "First public beta for the 25th anniversary of Fatal Frame. Native 960 × 544 rendering, optional gyro aiming, experimental 60 FPS and optional Japanese audio. Tested on PS Vita hardware. The Night 1 hall mirror can slow the game down in both modes. A full playthrough is still pending.",
+    "ic": "https://raw.githubusercontent.com/Anezium/MikuPan-PSVita/media/icon.png",
+    "ss": [
+      "https://raw.githubusercontent.com/Anezium/MikuPan-PSVita/media/screenshots/camera-obscura.png",
+      "https://raw.githubusercontent.com/Anezium/MikuPan-PSVita/media/screenshots/himuro.png",
+      "https://raw.githubusercontent.com/Anezium/MikuPan-PSVita/media/screenshots/courtyard.png",
+      "https://raw.githubusercontent.com/Anezium/MikuPan-PSVita/media/screenshots/battle.png",
+      "https://raw.githubusercontent.com/Anezium/MikuPan-PSVita/media/screenshots/armor.png"
+    ],
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Anezium/MikuPan-PSVita/releases/download/v1.00-beta/Project-Zero-EU-25th.vpk",
+        "sz": 10457729,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "EU + JP (ATM.rip)",
+        "u": "https://atm.rip/62b3deb6b0ad8d9826d7803f9df39c98.zip",
+        "sz": 4553885259,
+        "xp": "ux0:data/MikuPan/",
+        "ips": [
+          "MikuPan"
+        ]
+      },
+      {
+        "t": "Game Files",
+        "n": "EU + JP (Linx)",
+        "u": "https://linx.sny.sh/selif/zrvk5byz.zip",
+        "sz": 4553885259,
+        "xp": "ux0:data/MikuPan/",
+        "ips": [
+          "MikuPan"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Anezium/MikuPan-PSVita"
+      },
+      {
+        "t": "Documentation",
+        "n": "Installation guide",
+        "u": "https://github.com/Anezium/MikuPan-PSVita/blob/v1.00-beta/README.md#installation"
+      },
+      {
+        "t": "Other",
+        "n": "VitaDataKit for PC and Mac",
+        "u": "https://github.com/Anezium/MikuPan-PSVita/releases/download/v1.00-beta/VitaDataKit-EU-25th.zip"
+      },
+      {
+        "t": "Issues",
+        "n": "Report a bug",
+        "u": "https://github.com/Anezium/MikuPan-PSVita/issues"
+      }
+    ],
+    "sn": "GitHub",
+    "su": "https://github.com/Anezium/MikuPan-PSVita",
+    "rp": "https://github.com/Anezium/MikuPan-PSVita/releases/tag/v1.00-beta"
   },
   {
     "id": "santa-s-starlight-dash",
