@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitacybiko/fb5ad904de29ade246dec0abb4832f57196f68a0ee54208ca5b9d9a847b35079.png": "shot_01.png"
   },
   "attempted": [
-    "vitacybiko v0.1.17-preview.vpk"
+    "vitacybiko v0.1.17-preview.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-13T00:28:57+00:00",
