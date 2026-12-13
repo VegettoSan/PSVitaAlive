@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "app_id": "nakedclusters",
+  "candidate_key": "gh:250679505",
+  "repo": "Yoti/NakedClusters",
+  "tag": "v0.1",
+  "sha256": "970847869cfaa3a462168505e32f37babeb3c57710f0a183c3b93ddffd6f618d"
+}

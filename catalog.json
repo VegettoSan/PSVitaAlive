@@ -124,6 +124,47 @@
     ]
   },
   {
+    "id": "interspecies-cave-vita",
+    "tid": "UDONGCAVE",
+    "n": "Interspecies Cave",
+    "d": "Native PS Vita port of Udonge in Interspecies Cave (v1.03). Source, PC data converter, and installable VPK. Game data is not included.",
+    "ld": "A split build of **Udonge in Interspecies Cave** for PS Vita. The VPK contains no playable game data**: the player must convert their own Steam copy on a PC and copy the result to the Vita. No Unity runtime and no Unity Player are redistributed, and the developer's \"Made with Unity\" splash is not packaged.",
+    "aids": [
+      "me11yb3an"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- DMR is required. Install DMR.skprx under KERNEL in ur0:tai/config.txt. See PLUGINS.txt.\n- The VPK contains no game data. Convert your own Steam copy before playing.\n- no playable game data: the player must convert their own Steam copy on a PC\n- README.md and PLUGINS.txt — description, install and plugin notes.\n- A PS Vita with HENkaku/Enso and VitaShell.\n- libshacccg.suprx extracted to ur0:/data/libshacccg.suprx (required by\n- ur0:tai/DMR.skprx under KERNEL in ur0:tai/config.txt. The port needs\n- The VPK and data folder contain no plugin files. DMR is required; install\n- in-game copy cannot drift. A per-launch plugin-status.txt report (requested",
+    "st": "Archive",
+    "v": "1.03",
+    "vd": "2026-12-13",
+    "sz": 4983300,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/interspecies-cave-vita/c819a86d13dfc9c84806a04ec4a7b3723cf744611d0d7548010160df8a5c1848.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/interspecies-cave-vita/4808a861c6e6e8d0fdad29a4624524d61ecd4abe836c973b9ec3285e5eff2d07.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/interspecies-cave-vita/3d34f713496d7d1d07098b42e5f62de5b9ea186f80ee7f61845cf1cc36aeab39.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1494765641",
+    "su": "https://github.com/me11yb3an/Interspecies-Cave-Vita",
+    "rp": "https://github.com/me11yb3an/Interspecies-Cave-Vita/releases/tag/v1.03",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/me11yb3an/Interspecies-Cave-Vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/me11yb3an/Interspecies-Cave-Vita/releases/download/v1.03/UDONGCAVE.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "princesse-lila",
     "tid": "PRLA00001",
     "n": "Princesse Lila",
@@ -285,6 +326,88 @@
     ]
   },
   {
+    "id": "vitagdps-1p0",
+    "tid": "GDAS00001",
+    "n": "VitaGDPS-1p0",
+    "d": "The first GDPS for the PS VITA..... EVER",
+    "ld": "Experimental soLoader build for the Android 1.0 APK. It executes the APK's original ARM library and reads its original assets. The VPK and source contain the loader only. The Android package and shader compiler are supplied separately.",
+    "aids": [
+      "ottergaminggh"
+    ],
+    "cid": "development",
+    "sids": [
+      "other"
+    ],
+    "req": "- Copy the resulting vitagdps folder into ux0:data/ and install the retail VPK. The files should be at ux0:data/vitagdps/game.apk and ux0:data/vitagdps/libgame.so.\n- Set up libshacccg.suprx on your Vita or PSTV. For Vita3K, put it in the emulator’s ur0/data/. Place the game data under the emulator’s configured ux0/data/vitagdps/ directory.\n- Existing saves work automatically. Keep CCGameManager.dat in ux0:data/vitagdps/save. When the game loads, the bridge checks all 25 earned achievements against the local trophy list and queues only missing unlocks. Leave the game running for the queue to finish. It checks again for late loads and resumes after a restart. Partial progress stays locked. No save rewriting or trophy database reset is required.\n- Five effects are decoded at startup, using about 1.9 MiB. The supported ARM binary uses VFP hardware for single-precision addition, subtraction, multiplication and division. To compare with the original arithmetic, create an empty ux0:data/vitagdps/disable-vfp.txt and restart. Remove it to re-enable VFP. The VPK requires no new game data.",
+    "st": "Archive",
+    "v": "VitaGDPS-1p0 (pre-release)",
+    "vd": "2026-12-13",
+    "sz": 4261354,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitagdps-1p0/3d24aebef93a17f3c38988b29ffb27384cd7a06b0dfcdce506306b166f175098.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitagdps-1p0/11f06a55ee6e55ac35d23b4ab208645aad6a48be586d1c80bb5085b411079789.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitagdps-1p0/accb76affa585be2a2f10176f72bb1c8389bc5e585ef905c59ce43107bd3ae37.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1494801571",
+    "su": "https://github.com/OtterGamingGH/VitaGDPS-1p0",
+    "rp": "https://github.com/OtterGamingGH/VitaGDPS-1p0/releases/tag/VitaGDPS-1p0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/OtterGamingGH/VitaGDPS-1p0"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/OtterGamingGH/VitaGDPS-1p0/releases/download/VitaGDPS-1p0/VitaGDPS-1p0.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "vitasubsonic",
+    "tid": "VSUB00001",
+    "n": "VitaSubsonic",
+    "d": "Navidrome / Subsonic music player for the PS Vita - offline albums, radio, podcasts, lyrics, visualizer",
+    "ld": "A music player for the PS Vita, for **Navidrome / Subsonic** servers, your **own music files**, **internet radio** and **podcasts**. Version 00.40. The Vita sibling of AmiSubsonic, with a look inspired by Feishin.",
+    "aids": [
+      "radi7777"
+    ],
+    "cid": "media",
+    "sids": [
+      "radio",
+      "music-player"
+    ],
+    "req": "- no data",
+    "st": "Archive",
+    "v": "00.40",
+    "vd": "2026-12-13",
+    "sz": 3119617,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitasubsonic/59d2c5441c718f3f9ddf83315785c892139b064657e91211b79743c409b9e34b.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitasubsonic/ae26c8a592766da54362929ca18f1ae2e1755c819faf44f6951ffe7c5edf1f05.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1494893352",
+    "su": "https://github.com/radi7777/VitaSubsonic",
+    "rp": "https://github.com/radi7777/VitaSubsonic/releases/tag/v00.40",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/radi7777/VitaSubsonic"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/radi7777/VitaSubsonic/releases/download/v00.40/VitaSubsonic.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "dementoforvita",
     "tid": "HGRD00001",
     "n": "Haunting Ground",
@@ -336,6 +459,50 @@
     "si": "gh:1476210074",
     "su": "https://github.com/fenixfelix/DEMENTOforVITA",
     "rp": "https://github.com/fenixfelix/DEMENTOforVITA/releases/tag/v0.1.0-beta"
+  },
+  {
+    "id": "fjones",
+    "tid": "FJNS00001",
+    "n": "Frankie Jones 3D",
+    "d": "Frankie Jones 3D",
+    "ld": "Frankie Jones 3D** is a first-person 3D game in 320x200 and 256 colors for MS-DOS, Windows, Linux (x86-64 and ARM64), macOS, FreeBSD, the web browser, Android, and the PSP, PS Vita and Nintendo 3DS, with a Doom-style BSP software renderer. The target machine is a 486DX with 8 MB of RAM and VLB graphics. In the code, files and executables it goes by the short name `fjones` (`FJONES.EXE` on DOS).",
+    "aids": [
+      "axelei"
+    ],
+    "cid": "networking",
+    "sids": [
+      "web-browser"
+    ],
+    "req": "- On the 3DS, sound needs the console's DSP firmware in sdmc:/3ds/dspfirm.cdc: without",
+    "st": "Archive",
+    "v": "0.4.1",
+    "vd": "2026-12-12",
+    "sz": 16617705,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fjones/c71856eb79d28a3af74747ec842e7d5530e42de6943fe221db0f2926cdd73007.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fjones/66528789d0b4b557c7f96c60e77fb8010e2faafa8c37e00f96a4343baae1d836.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fjones/b747c5113228a1cdce9f8bbdd5eeaa14ec9e4d92b5b162c806e373fe172749ce.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fjones/1d027c916feb3177525f743fd1986f429cbb3edffbcdd94a898a97d597e283cb.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fjones/ceb93604afa1ab1590242309e52fa62d4093f5ec09df7f89fa115bc4f734ef26.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fjones/9798c5b736c145264c693623b6835f58a129af105dc8561b6d376be7d59b3e44.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1485585661",
+    "su": "https://github.com/axelei/fjones",
+    "rp": "https://github.com/axelei/fjones/releases/tag/0.4.1",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/axelei/fjones"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/axelei/fjones/releases/download/0.4.1/fjones-0.4.1-vita.vpk",
+        "rec": true
+      }
+    ]
   },
   {
     "id": "fnaf3-ps-vita",
@@ -65818,6 +65985,47 @@
     "su": "https://github.com/Electric1447/Vita-DVD-Screensaver",
     "rp": "https://github.com/Electric1447/Vita-DVD-Screensaver/releases",
     "ua": "2026-08-13T15:34:48.622165+00:00"
+  },
+  {
+    "id": "nakedclusters",
+    "tid": "NKDCLSTRS",
+    "n": "Naked Clusters",
+    "d": "PS Vita memory card benchmark",
+    "ld": "PS Vita memory card benchmark",
+    "aids": [
+      "yoti"
+    ],
+    "cid": "demos",
+    "sids": [
+      "other"
+    ],
+    "req": "- no data",
+    "st": "Legacy",
+    "v": "0.1-preview",
+    "vd": "2020-03-28",
+    "sz": 824207,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nakedclusters/e984967703a478e61d67c80c0b13de01072dd0ba1fe606ef75b3e173012aeb7a.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nakedclusters/9de89ed208272a98e6de55ae778ae4d460d2b9efc5b6305f37897eded19aaff1.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nakedclusters/633cfd8ffeab282f8a423179741c221b010104e2efcf8f68ab72e7099dde3d70.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:250679505",
+    "su": "https://github.com/Yoti/NakedClusters",
+    "rp": "https://github.com/Yoti/NakedClusters/releases/tag/v0.1",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Yoti/NakedClusters"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Yoti/NakedClusters/releases/download/v0.1/Naked_Clusters.vpk",
+        "rec": true
+      }
+    ]
   },
   {
     "id": "vitahexenii",

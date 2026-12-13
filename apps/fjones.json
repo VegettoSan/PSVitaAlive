@@ -1,0 +1,44 @@
+{
+  "id": "fjones",
+  "tid": "FJNS00001",
+  "n": "Frankie Jones 3D",
+  "d": "Frankie Jones 3D",
+  "ld": "Frankie Jones 3D** is a first-person 3D game in 320x200 and 256 colors for MS-DOS, Windows, Linux (x86-64 and ARM64), macOS, FreeBSD, the web browser, Android, and the PSP, PS Vita and Nintendo 3DS, with a Doom-style BSP software renderer. The target machine is a 486DX with 8 MB of RAM and VLB graphics. In the code, files and executables it goes by the short name `fjones` (`FJONES.EXE` on DOS).",
+  "aids": [
+    "axelei"
+  ],
+  "cid": "networking",
+  "sids": [
+    "web-browser"
+  ],
+  "req": "- On the 3DS, sound needs the console's DSP firmware in sdmc:/3ds/dspfirm.cdc: without",
+  "st": "Archive",
+  "v": "0.4.1",
+  "vd": "2026-12-12",
+  "sz": 16617705,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fjones/c71856eb79d28a3af74747ec842e7d5530e42de6943fe221db0f2926cdd73007.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fjones/66528789d0b4b557c7f96c60e77fb8010e2faafa8c37e00f96a4343baae1d836.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fjones/b747c5113228a1cdce9f8bbdd5eeaa14ec9e4d92b5b162c806e373fe172749ce.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fjones/1d027c916feb3177525f743fd1986f429cbb3edffbcdd94a898a97d597e283cb.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fjones/ceb93604afa1ab1590242309e52fa62d4093f5ec09df7f89fa115bc4f734ef26.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fjones/9798c5b736c145264c693623b6835f58a129af105dc8561b6d376be7d59b3e44.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1485585661",
+  "su": "https://github.com/axelei/fjones",
+  "rp": "https://github.com/axelei/fjones/releases/tag/0.4.1",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/axelei/fjones"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/axelei/fjones/releases/download/0.4.1/fjones-0.4.1-vita.vpk",
+      "rec": true
+    }
+  ]
+}

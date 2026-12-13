@@ -6437,6 +6437,21 @@
     "ic": "https://github.com/Kristyncredible.png"
   },
   {
+    "id": "axelei",
+    "n": "Krusher",
+    "b": "The Marks on Your Head Look Like Stars in the Sky",
+    "av": "https://avatars.githubusercontent.com/u/29842836?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/axelei",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "kruvyy",
     "n": "Kruvyy",
     "b": "Ports Ps vita",
@@ -7711,6 +7726,21 @@
       }
     ],
     "ic": "https://github.com/MEGAgameBoy.png"
+  },
+  {
+    "id": "me11yb3an",
+    "n": "Melody Bessinger",
+    "b": "trans girl that recently got into modding/ coding.",
+    "av": "https://avatars.githubusercontent.com/u/351114983?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/me11yb3an",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
   },
   {
     "id": "memoryhunter",
@@ -11812,6 +11842,21 @@
         "t": "Repository",
         "n": "GitHub",
         "u": "https://github.com/DarthTigerson",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
+    "id": "radi7777",
+    "n": "Thomas Radeck",
+    "b": "Developer",
+    "av": "https://avatars.githubusercontent.com/u/67079476?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/radi7777",
         "rec": true
       }
     ],

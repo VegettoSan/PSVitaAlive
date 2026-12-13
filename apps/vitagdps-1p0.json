@@ -1,0 +1,41 @@
+{
+  "id": "vitagdps-1p0",
+  "tid": "GDAS00001",
+  "n": "VitaGDPS-1p0",
+  "d": "The first GDPS for the PS VITA..... EVER",
+  "ld": "Experimental soLoader build for the Android 1.0 APK. It executes the APK's original ARM library and reads its original assets. The VPK and source contain the loader only. The Android package and shader compiler are supplied separately.",
+  "aids": [
+    "ottergaminggh"
+  ],
+  "cid": "development",
+  "sids": [
+    "other"
+  ],
+  "req": "- Copy the resulting vitagdps folder into ux0:data/ and install the retail VPK. The files should be at ux0:data/vitagdps/game.apk and ux0:data/vitagdps/libgame.so.\n- Set up libshacccg.suprx on your Vita or PSTV. For Vita3K, put it in the emulator’s ur0/data/. Place the game data under the emulator’s configured ux0/data/vitagdps/ directory.\n- Existing saves work automatically. Keep CCGameManager.dat in ux0:data/vitagdps/save. When the game loads, the bridge checks all 25 earned achievements against the local trophy list and queues only missing unlocks. Leave the game running for the queue to finish. It checks again for late loads and resumes after a restart. Partial progress stays locked. No save rewriting or trophy database reset is required.\n- Five effects are decoded at startup, using about 1.9 MiB. The supported ARM binary uses VFP hardware for single-precision addition, subtraction, multiplication and division. To compare with the original arithmetic, create an empty ux0:data/vitagdps/disable-vfp.txt and restart. Remove it to re-enable VFP. The VPK requires no new game data.",
+  "st": "Archive",
+  "v": "VitaGDPS-1p0 (pre-release)",
+  "vd": "2026-12-13",
+  "sz": 4261354,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitagdps-1p0/3d24aebef93a17f3c38988b29ffb27384cd7a06b0dfcdce506306b166f175098.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitagdps-1p0/11f06a55ee6e55ac35d23b4ab208645aad6a48be586d1c80bb5085b411079789.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitagdps-1p0/accb76affa585be2a2f10176f72bb1c8389bc5e585ef905c59ce43107bd3ae37.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1494801571",
+  "su": "https://github.com/OtterGamingGH/VitaGDPS-1p0",
+  "rp": "https://github.com/OtterGamingGH/VitaGDPS-1p0/releases/tag/VitaGDPS-1p0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/OtterGamingGH/VitaGDPS-1p0"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/OtterGamingGH/VitaGDPS-1p0/releases/download/VitaGDPS-1p0/VitaGDPS-1p0.vpk",
+      "rec": true
+    }
+  ]
+}

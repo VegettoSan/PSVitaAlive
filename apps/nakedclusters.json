@@ -1,0 +1,41 @@
+{
+  "id": "nakedclusters",
+  "tid": "NKDCLSTRS",
+  "n": "Naked Clusters",
+  "d": "PS Vita memory card benchmark",
+  "ld": "PS Vita memory card benchmark",
+  "aids": [
+    "yoti"
+  ],
+  "cid": "demos",
+  "sids": [
+    "other"
+  ],
+  "req": "- no data",
+  "st": "Legacy",
+  "v": "0.1-preview",
+  "vd": "2020-03-28",
+  "sz": 824207,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nakedclusters/e984967703a478e61d67c80c0b13de01072dd0ba1fe606ef75b3e173012aeb7a.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nakedclusters/9de89ed208272a98e6de55ae778ae4d460d2b9efc5b6305f37897eded19aaff1.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nakedclusters/633cfd8ffeab282f8a423179741c221b010104e2efcf8f68ab72e7099dde3d70.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:250679505",
+  "su": "https://github.com/Yoti/NakedClusters",
+  "rp": "https://github.com/Yoti/NakedClusters/releases/tag/v0.1",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/Yoti/NakedClusters"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/Yoti/NakedClusters/releases/download/v0.1/Naked_Clusters.vpk",
+      "rec": true
+    }
+  ]
+}
