@@ -981,6 +981,9 @@
     "DLA000000": {
       "version": "v.1.0"
     },
+    "DLPB00001": {
+      "version": "0.1"
+    },
     "DLTA00001": {
       "version": "1.0"
     },
@@ -995,6 +998,9 @@
     },
     "DMCS00003": {
       "version": "1.00"
+    },
+    "DMFR00001": {
+      "version": "0.1"
     },
     "DMST00001": {
       "version": "1.0.4"
@@ -1827,6 +1833,9 @@
     "ISSY00001": {
       "version": "v.1.0"
     },
+    "ITHT00001": {
+      "version": "1.0"
+    },
     "IWBTDEMO1": {
       "version": "Demo"
     },
@@ -2367,6 +2376,9 @@
     "MYSR00000": {
       "version": "v.1.00"
     },
+    "MYSW00001": {
+      "version": "1.0"
+    },
     "NABO12345": {
       "version": "v.2"
     },
@@ -2395,6 +2407,9 @@
       "version": "v.1.00"
     },
     "NBAJ00171": {
+      "version": "1.0"
+    },
+    "NBBM00001": {
       "version": "1.0"
     },
     "NBDI56749": {
@@ -2513,6 +2528,9 @@
     },
     "NRSH00001": {
       "version": "1.1"
+    },
+    "NSYN00001": {
+      "version": "0.1.0"
     },
     "NTET00001": {
       "version": "1.05"
