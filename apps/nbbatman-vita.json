@@ -16,9 +16,9 @@
   "v": "1.0",
   "vd": "2026-11-02",
   "sz": 1425385,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nbbatman-vita/5a65ae8a6a2404e9e6baf0d1fe78ab5aba4fecb388dad856e5debf25f5ae1ccc.png",
+  "ic": "https://archive.org/download/psvitaalive-nbbatman-vita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nbbatman-vita/a4f27244e7967b1a87df670bc035440b483d1ff7ca12670751fd293d45ec3131.png"
+    "https://archive.org/download/psvitaalive-nbbatman-vita/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:1443160140",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/Tobic-99/nbbatman-vita/releases/download/1.0/nbbatman.vpk",
+      "u": "https://archive.org/download/psvitaalive-nbbatman-vita/nbbatman-vita%20v1.0.vpk",
       "rec": true
     }
   ]

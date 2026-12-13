@@ -34,7 +34,7 @@
     "shot_01.png",
     "SOURCES.txt"
   ],
-  "status": "CREATING",
+  "status": "PUBLISHED_VERIFIED",
   "created_at": "2026-12-13T00:56:26+00:00",
   "source_spec": {
     "automatic": true,
@@ -49,5 +49,6 @@
     "size": 1425385,
     "sha256": "02825cd4b2efacd6e4352cd28b9c7050ba235c929c9fc7ad4682beedcf82d503",
     "creator": "Tobic-99"
-  }
+  },
+  "completed_at": "2026-12-13T01:30:25+00:00"
 }
