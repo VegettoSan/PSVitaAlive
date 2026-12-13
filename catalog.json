@@ -351,6 +351,46 @@
     ]
   },
   {
+    "id": "kh-com-vita",
+    "tid": "KHCOM0001",
+    "n": "Kingdom Hearts: Chain of Memories",
+    "d": "Kingdom Hearts: Chain of Memories decomp port to vita",
+    "ld": "A native **PS Vita port of *Kingdom Hearts: Chain of Memories* (Game Boy Advance)**, built on top of the community decompilation of the game (Pheenoh/khcom).",
+    "aids": [
+      "ggdrn"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- Copy your own ROM dump to ux0:data/khcom/ (rom.gba or any .gba name):\n- it must end up at ur0:data/libshacccg.suprx. It is Sony software and is not distributed here.\n- functions the port needs, and the handler stays off with them. If ux0:tai/config.txt exists, taiHEN\n- Copy your own ROM dump of Kingdom Hearts: Chain of Memories to ux0:data/khcom/rom.gba\n- Your own ROM dump: Kingdom Hearts: Chain of Memories (USA), B8CE, SHA-1",
+    "st": "Archive",
+    "v": "1.0",
+    "vd": "2026-12-13",
+    "sz": 5046025,
+    "ic": "https://archive.org/download/psvitaalive-kh-com-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-kh-com-vita/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1394062054",
+    "su": "https://github.com/ggdrn/KH_COM_VITA",
+    "rp": "https://github.com/ggdrn/KH_COM_VITA/releases/tag/v0.08.08",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/ggdrn/KH_COM_VITA"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/ggdrn/KH_COM_VITA/releases/download/v1.0/khcom_v1.0.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "m-vave-fm1-psvita",
     "tid": "FMVT00001",
     "n": "FM-1 Vita",
@@ -405,9 +445,9 @@
     ],
     "req": "- no data",
     "st": "Archive",
-    "v": "02.00",
+    "v": "02.10",
     "vd": "2026-12-13",
-    "sz": 10637283,
+    "sz": 31774959,
     "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/princesse-lila/f57cb1286566b682b133dc013382d5dbdb4a2a52d5b436eaf0f31e6920935f58.png",
     "ss": [
       "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/princesse-lila/c8bf1677b40d832c5266f0624f52346bab4f466057a8cdc4eeaf907ae590c2ec.png"
@@ -425,7 +465,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Hoopshaker/princesse-lila/releases/download/v02.00/princesse-02.00.vpk",
+        "u": "https://github.com/Hoopshaker/princesse-lila/releases/download/v02.10/princesse-02.10.vpk",
         "rec": true
       }
     ]
@@ -611,6 +651,46 @@
     ]
   },
   {
+    "id": "umd-player",
+    "tid": "UMDP00001",
+    "n": "UMD Player",
+    "d": "A PS Vita UMD Player",
+    "ld": "A UMD Video player for the PS Vita, Windows, Linux (Steam Deck and Steam Machine included) and macOS. It plays the movies, TV episodes and concerts that Sony sold on UMD for the PSP, from `.iso`, `.cso` or `.zso` disc images. On the Vita it runs natively: no Adrenaline, no PSP firmware. It can also play a disc through its own menus, as a PSP does.",
+    "aids": [
+      "xesf"
+    ],
+    "cid": "media",
+    "sids": [
+      "video-player"
+    ],
+    "req": "- Turn on \"Enable unsafe homebrew\" in the HENkaku settings (Adrenaline needs it too).\n- Copy UMD Video disc images (and DVD images, if you like) to ux0:umd/ or ux0:pspemu/ISO/VIDEO/.",
+    "st": "Archive",
+    "v": "1.1.1",
+    "vd": "2026-12-13",
+    "sz": 1163306,
+    "ic": "https://archive.org/download/psvitaalive-umd-player/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-umd-player/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1420539122",
+    "su": "https://github.com/xesf/umd-player",
+    "rp": "https://github.com/xesf/umd-player/releases/tag/v0.9.15",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/xesf/umd-player"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/xesf/umd-player/releases/download/v1.1.1/umdplayer-v1.1.1.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "vita-return-to-launcher",
     "tid": "RTLCONFIG",
     "n": "Return to Launcher",
@@ -688,6 +768,48 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://github.com/OtterGamingGH/VitaGDPS-1p0/releases/download/VitaGDPS-1p0/VitaGDPS-1p0.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "vitasim",
+    "tid": "SIMS00001",
+    "n": "VitaSim",
+    "d": "The Sims Legacy Collection for PS Vita",
+    "ld": "VitaSim is a new engine, written from scratch for the PS Vita, that plays The Sims (2000) from the files of your own copy of The Sims Legacy Collection. It aims to look and behave as closely as possible to the original PC game.",
+    "aids": [
+      "reyanon"
+    ],
+    "cid": "ports",
+    "sids": [
+      "engine-port",
+      "simulation"
+    ],
+    "req": "- Custom objects, skins, walls and floors (CC) go into ux0:data/vitasim/Downloads/, as on the PC: copy your PC game's\n- bin). To bring a family over, copy its .FAM file into ux0:data/vitasim/UserData/Import/ (or from the PC's\n- You can also install the new VPK with VitaShell. Your saves and settings stay in ux0:data/vitasim/.",
+    "st": "Archive",
+    "v": "1.0.0",
+    "vd": "2026-12-13",
+    "sz": 3627566,
+    "ic": "https://archive.org/download/psvitaalive-vitasim/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-vitasim/shot_01.png",
+      "https://archive.org/download/psvitaalive-vitasim/shot_02.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1462745727",
+    "su": "https://github.com/Reyanon/VitaSim",
+    "rp": "https://github.com/Reyanon/VitaSim/releases/tag/v0.18.58",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Reyanon/VitaSim"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Reyanon/VitaSim/releases/download/v1.0.0/VitaSim_v1.0.0.vpk",
         "rec": true
       }
     ]
@@ -1079,46 +1201,6 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://github.com/Karloninis/tinheart-vita/releases/download/v1.0.5/TinHeart.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
-    "id": "umd-player",
-    "tid": "UMDP00001",
-    "n": "UMD Player",
-    "d": "A PS Vita UMD Player",
-    "ld": "A UMD Video player for the PS Vita, Windows, Linux (Steam Deck and Steam Machine included) and macOS. It plays the movies, TV episodes and concerts that Sony sold on UMD for the PSP, from `.iso`, `.cso` or `.zso` disc images. On the Vita it runs natively: no Adrenaline, no PSP firmware. It can also play a disc through its own menus, as a PSP does.",
-    "aids": [
-      "xesf"
-    ],
-    "cid": "media",
-    "sids": [
-      "video-player"
-    ],
-    "req": "- Turn on \"Enable unsafe homebrew\" in the HENkaku settings (Adrenaline needs it too).\n- Copy UMD Video disc images (and DVD images, if you like) to ux0:umd/ or ux0:pspemu/ISO/VIDEO/.",
-    "st": "Archive",
-    "v": "1.1.0",
-    "vd": "2026-12-12",
-    "sz": 1162357,
-    "ic": "https://archive.org/download/psvitaalive-umd-player/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-umd-player/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1420539122",
-    "su": "https://github.com/xesf/umd-player",
-    "rp": "https://github.com/xesf/umd-player/releases/tag/v0.9.15",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/xesf/umd-player"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-umd-player/umd-player%20v1.1.0.vpk",
         "rec": true
       }
     ]
@@ -1561,46 +1643,6 @@
         "ips": [
           "hawx"
         ]
-      }
-    ]
-  },
-  {
-    "id": "kh-com-vita",
-    "tid": "KHCOM0001",
-    "n": "Kingdom Hearts: Chain of Memories",
-    "d": "Kingdom Hearts: Chain of Memories decomp port to vita",
-    "ld": "A native **PS Vita port of *Kingdom Hearts: Chain of Memories* (Game Boy Advance)**, built on top of the community decompilation of the game (Pheenoh/khcom).",
-    "aids": [
-      "ggdrn"
-    ],
-    "cid": "ports",
-    "sids": [
-      "other"
-    ],
-    "req": "- Copy your own ROM dump to ux0:data/khcom/ (rom.gba or any .gba name):\n- it must end up at ur0:data/libshacccg.suprx. It is Sony software and is not distributed here.\n- functions the port needs, and the handler stays off with them. If ux0:tai/config.txt exists, taiHEN\n- Copy your own ROM dump of Kingdom Hearts: Chain of Memories to ux0:data/khcom/rom.gba\n- Your own ROM dump: Kingdom Hearts: Chain of Memories (USA), B8CE, SHA-1",
-    "st": "Archive",
-    "v": "0.9.0",
-    "vd": "2026-12-11",
-    "sz": 5046264,
-    "ic": "https://archive.org/download/psvitaalive-kh-com-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-kh-com-vita/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1394062054",
-    "su": "https://github.com/ggdrn/KH_COM_VITA",
-    "rp": "https://github.com/ggdrn/KH_COM_VITA/releases/tag/v0.08.08",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/ggdrn/KH_COM_VITA"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-kh-com-vita/kh-com-vita%20v0.9.0.vpk",
-        "rec": true
       }
     ]
   },
@@ -8940,48 +8982,6 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-vita-flash-emulator/vita-flash-emulator%20v1.4.0.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
-    "id": "vitasim",
-    "tid": "SIMS00001",
-    "n": "VitaSim",
-    "d": "The Sims Legacy Collection for PS Vita",
-    "ld": "VitaSim is a new engine, written from scratch for the PS Vita, that plays The Sims (2000) from the files of your own copy of The Sims Legacy Collection. It aims to look and behave as closely as possible to the original PC game.",
-    "aids": [
-      "reyanon"
-    ],
-    "cid": "ports",
-    "sids": [
-      "engine-port",
-      "simulation"
-    ],
-    "req": "- Custom objects, skins, walls and floors (CC) go into ux0:data/vitasim/Downloads/, as on the PC: copy your PC game's\n- bin). To bring a family over, copy its .FAM file into ux0:data/vitasim/UserData/Import/ (or from the PC's\n- You can also install the new VPK with VitaShell. Your saves and settings stay in ux0:data/vitasim/.",
-    "st": "Archive",
-    "v": "0.18.58",
-    "vd": "2026-11-29",
-    "sz": 3570209,
-    "ic": "https://archive.org/download/psvitaalive-vitasim/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-vitasim/shot_01.png",
-      "https://archive.org/download/psvitaalive-vitasim/shot_02.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1462745727",
-    "su": "https://github.com/Reyanon/VitaSim",
-    "rp": "https://github.com/Reyanon/VitaSim/releases/tag/v0.18.58",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/Reyanon/VitaSim"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-vitasim/vitasim%20v0.18.58.vpk",
         "rec": true
       }
     ]
