@@ -35,7 +35,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dinosaurplanetrecomp-vita/015aed10aac72ea22dcc260245a4414afc7baedd0b055dadefdce516dc13e594.png": "shot_02.png"
   },
   "attempted": [
-    "dinosaurplanetrecomp-vita v0.8.0.vpk"
+    "dinosaurplanetrecomp-vita v0.8.0.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-13T01:22:53+00:00",
