@@ -1,0 +1,50 @@
+{
+  "app_id": "santa-s-starlight-dash",
+  "identifier": "psvitaalive-santa-s-starlight-dash",
+  "source_url": "https://github.com/theheroGAC/Santa-s-Starlight-Dash/releases/download/1.01/SantaStarlightDash.vpk",
+  "files": {
+    "santa-s-starlight-dash v1.01.vpk": {
+      "size": 12717498,
+      "md5": "81491e762871701691d9ec3d9c66cae4",
+      "sha256": "d27aca282742ad9e50e0e6fbed91c4cd385a311525ae2bf64031d477d278b468"
+    },
+    "icon0.png": {
+      "size": 8717,
+      "md5": "1cad3b9aa1d08fa30c26b3d5df4e7897",
+      "sha256": "f00b58184607d86973dba3046f80b77fd2035b00505eb6c11407d5e178838c17"
+    },
+    "shot_01.png": {
+      "size": 17907,
+      "md5": "dc35b0b62b1473b5949c702d0560bdb6",
+      "sha256": "8f19da67f2ab25d25f439b35761e059c92bd546494676f563c5bc3a640a1dcde"
+    },
+    "SOURCES.txt": {
+      "size": 720,
+      "md5": "cb9a417f76624f90eaac1703ea6fe5e8",
+      "sha256": "c2097f1d1d0fe7351dc7cc30ff6b035bf52bd1146e1788607eaf5a85201e9367"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/santa-s-starlight-dash/f00b58184607d86973dba3046f80b77fd2035b00505eb6c11407d5e178838c17.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/santa-s-starlight-dash/8f19da67f2ab25d25f439b35761e059c92bd546494676f563c5bc3a640a1dcde.png": "shot_01.png"
+  },
+  "attempted": [
+    "santa-s-starlight-dash v1.01.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-13T00:26:00+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "SNTA00001",
+    "name": "Santa's Starlight Dash",
+    "search_title": "Santa s Starlight Dash",
+    "version": "1.01",
+    "repo": "theheroGAC/Santa-s-Starlight-Dash",
+    "tag": "1.01",
+    "asset": "SantaStarlightDash.vpk",
+    "url": "https://github.com/theheroGAC/Santa-s-Starlight-Dash/releases/download/1.01/SantaStarlightDash.vpk",
+    "size": 12717498,
+    "sha256": "d27aca282742ad9e50e0e6fbed91c4cd385a311525ae2bf64031d477d278b468",
+    "creator": "theheroGAC"
+  }
+}
