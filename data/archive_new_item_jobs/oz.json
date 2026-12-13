@@ -1,0 +1,56 @@
+{
+  "app_id": "oz",
+  "identifier": "psvitaalive-oz",
+  "source_url": "https://github.com/usineur/oz/releases/download/v1.0/oz.vpk",
+  "files": {
+    "oz v1.0.vpk": {
+      "size": 4398732,
+      "md5": "a7480853fe8388ce1b96bf3e8ace1b04",
+      "sha256": "c5fa70a43e0033e02519d04fadd687cfda337fe7ba664dc0ba527f7994b2984b"
+    },
+    "icon0.png": {
+      "size": 4384,
+      "md5": "26b1f473362304e306859ed73a0952cc",
+      "sha256": "63ba1835e0d4d1372258fb957e6f956e15349fca16dfa1973e5e82c2cc140568"
+    },
+    "shot_01.png": {
+      "size": 377572,
+      "md5": "829eede6f6f45efddc4d9f90a76cd569",
+      "sha256": "8a1b3fc63019c6511b758c3e7526794eaad2764b00a38bbf28bd5471f70956ec"
+    },
+    "shot_02.png": {
+      "size": 311479,
+      "md5": "5020a7068ae756f094526b67fe4ce903",
+      "sha256": "f5a247c300180f0887c686a7de1f0963af122a730f7639f77266a72c7cfc478f"
+    },
+    "SOURCES.txt": {
+      "size": 746,
+      "md5": "ccb8ad033d06e0115424398e41eb9273",
+      "sha256": "202061f81d44202a4718fe1cc8ef86b143e4af4a6ce2bebe588c7f01b860b408"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/oz/63ba1835e0d4d1372258fb957e6f956e15349fca16dfa1973e5e82c2cc140568.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/oz/8a1b3fc63019c6511b758c3e7526794eaad2764b00a38bbf28bd5471f70956ec.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/oz/f5a247c300180f0887c686a7de1f0963af122a730f7639f77266a72c7cfc478f.png": "shot_02.png"
+  },
+  "attempted": [
+    "oz v1.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-13T01:56:33+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "OZ0000001",
+    "name": "Castle of Illusion",
+    "search_title": "Castle of Illusion",
+    "version": "1.0",
+    "repo": "usineur/oz",
+    "tag": "v1.0",
+    "asset": "oz.vpk",
+    "url": "https://github.com/usineur/oz/releases/download/v1.0/oz.vpk",
+    "size": 4398732,
+    "sha256": "c5fa70a43e0033e02519d04fadd687cfda337fe7ba664dc0ba527f7994b2984b",
+    "creator": "usineur"
+  }
+}
