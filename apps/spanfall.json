@@ -16,9 +16,9 @@
   "v": "1.0.0",
   "vd": "2026-09-22",
   "sz": 1870878,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/spanfall/434c62dd4078913eb9e32bbef2295612b577f5af977d71afa4593911a75a1cef.png",
+  "ic": "https://archive.org/download/psvitaalive-spanfall/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/spanfall/3735294ee0debf76ffe64a85aded2e6cde2bc9c7c85f40da1dea79bff571f2b3.png"
+    "https://archive.org/download/psvitaalive-spanfall/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:1381363434",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/stevenjc2009-byte/spanfall/releases/download/v1.0.0/spanfall.vpk",
+      "u": "https://archive.org/download/psvitaalive-spanfall/spanfall%20v1.0.0.vpk",
       "rec": true
     }
   ]
