@@ -48,6 +48,18 @@
       "title_id": "NFSCVITA0",
       "sha256": "c82ee0e7ef9590a7234ceff25a6a2c071f18598856b089ff93650eb37ba67458",
       "md5": "d9766eceb0a7455d7bf030cb30a27f22"
+    },
+    "vibe-ps-vita-music-player": {
+      "version": "1.45",
+      "source_url": "https://github.com/disp06/vibe-ps-vita-music-player/releases/download/v1.45/vibe.vpk",
+      "archive_identifier": "psvitaalive-vibe-ps-vita-music-player",
+      "filename": "vibe-ps-vita-music-player v1.45.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-13T00:42:44+00:00",
+      "size_bytes": 2159919,
+      "title_id": "VIBE00001",
+      "sha256": "cc0a540a0bfbe80cba80954a106b11f308088dcd0294ddc99474abfc304f40b5",
+      "md5": "bd9ff8dd8c2a5e09dd8926408eee52ff"
     }
   },
   "superseded": {
