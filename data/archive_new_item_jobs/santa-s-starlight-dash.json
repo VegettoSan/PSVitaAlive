@@ -34,7 +34,7 @@
     "shot_01.png",
     "SOURCES.txt"
   ],
-  "status": "CREATING",
+  "status": "PUBLISHED_VERIFIED",
   "created_at": "2026-12-13T00:26:00+00:00",
   "source_spec": {
     "automatic": true,
@@ -49,5 +49,6 @@
     "size": 12717498,
     "sha256": "d27aca282742ad9e50e0e6fbed91c4cd385a311525ae2bf64031d477d278b468",
     "creator": "theheroGAC"
-  }
+  },
+  "completed_at": "2026-12-13T06:01:42+00:00"
 }
