@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ahhd-vita/706d388ad744378b5602a8e86c7817372de61e36c3f2a8c969a0b7b1ff721ed9.png": "shot_01.png"
   },
   "attempted": [
-    "ahhd-vita build-2026-11-05 -pre-release--b71a4614813dc48a4f79449b.vpk"
+    "ahhd-vita build-2026-11-05 -pre-release--b71a4614813dc48a4f79449b.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-13T01:11:17+00:00",
