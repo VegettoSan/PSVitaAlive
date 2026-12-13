@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "app_id": "onemenu-for-psvita",
+  "candidate_key": "gh:110575963",
+  "repo": "ONElua/ONEMenu-for-PSVita",
+  "tag": "3.22",
+  "sha256": "3d30515a0ec9f55c69bf633a5914fa0c7925045733e06d323445842017be7493"
+}
