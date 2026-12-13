@@ -735,6 +735,9 @@
     "CHIP00001": {
       "version": "v.1.0"
     },
+    "CHLG00002": {
+      "version": "1.2.3"
+    },
     "CHOC66666": {
       "version": "v.3.1"
     },
@@ -2349,6 +2352,9 @@
     "MOCO30000": {
       "version": "1.1"
     },
+    "MODFLWC01": {
+      "version": "0.5.2"
+    },
     "MODORU000": {
       "version": "v2.3"
     },
@@ -2885,6 +2891,9 @@
     },
     "PRINCEPER": {
       "version": "v.1.12"
+    },
+    "PRLA00001": {
+      "version": "01.11"
     },
     "PROTOTYPE": {
       "version": "v.1.0"
