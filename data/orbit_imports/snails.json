@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "app_id": "snails",
+  "candidate_key": "gh:1482525355",
+  "repo": "xesf/snails",
+  "tag": "v2.0.0",
+  "sha256": "025b64b81429c1061137252f259ae239a9f1a88b6d56249f8c5a4306285e7041"
+}

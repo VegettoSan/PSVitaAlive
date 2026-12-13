@@ -999,6 +999,47 @@
     ]
   },
   {
+    "id": "the-x-files-game",
+    "tid": "XFIL00001",
+    "n": "X-Files engine",
+    "d": "The X-Files Game Reimplementation (episode 3x99)",
+    "ld": "A portable C99 reimplementation of the VirtualCinema engine for The X-Files Game* (HyperBole Studios / Fox Interactive, 1998). It has no third-party dependencies. You need your own copy of the original game data: this project ships none of it.",
+    "aids": [
+      "xesf"
+    ],
+    "cid": "games",
+    "sids": [
+      "other"
+    ],
+    "req": "- third-party dependencies. You need your own copy of the original game\n- game folder. On the Vita, copy the game files to ux0:data/xfiles. The\n- On Android, install the APK, start it once, then copy the game files",
+    "st": "Archive",
+    "v": "0.5.0",
+    "vd": "2026-12-12",
+    "sz": 932056,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/the-x-files-game/814d8a0f635ec498a90ecfda59d8c13bdd1d3d86e4758b49bbd64f441584950b.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/the-x-files-game/578cf8de69949f5fb53e7c61de7068fadeb069cc0f8039fca20be96e6f13661b.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/the-x-files-game/bb21a143c4ec4ceebb10cccc799b9bba86edc1c710ce6178e9cb837b2c079353.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1420562222",
+    "su": "https://github.com/xesf/the-x-files-game",
+    "rp": "https://github.com/xesf/the-x-files-game/releases/tag/v0.5.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/xesf/the-x-files-game"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/xesf/the-x-files-game/releases/download/v0.5.0/xfiles-v0.5.0-vita.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "tinheart-vita",
     "tid": "TINH00001",
     "n": "Cafe Tin Heart",
@@ -3326,6 +3367,46 @@
     ],
     "ss": [
       "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/devil-may-cry-3-special-edition-papilenote/catalog-pic0.jpg"
+    ]
+  },
+  {
+    "id": "ignition",
+    "tid": "IGNT00001",
+    "n": "Ignition",
+    "d": "Ignition Game Reimplementation in C",
+    "ld": "A reimplementation of **Ignition**, the 1997 top-down racing game by Unique Development Studios, published by Virgin Interactive. The game's Windows 95 executable, `IGN_WIN.EXE`, is reverse engineered and rewritten in portable C99. The port runs the original game data, which you supply from your own copy of the game.",
+    "aids": [
+      "xesf"
+    ],
+    "cid": "games",
+    "sids": [
+      "racing"
+    ],
+    "req": "- The game data is not included: these builds need the files of your own Ignition CD.\n- The game data is not in this repository. You need a disc image (.cue and",
+    "st": "Archive",
+    "v": "0.6.2",
+    "vd": "2026-12-08",
+    "sz": 464079,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ignition/9a1cf14fe1b5d8c0355c32620ae38c1ebb22a37d166b3171b8de6cdbba57c626.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ignition/4664697e5b0a7ffbbccbde2fbe588e95a7550c1fdcbcaed434b460e979fd899e.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1431572867",
+    "su": "https://github.com/xesf/ignition",
+    "rp": "https://github.com/xesf/ignition/releases/tag/v0.6.2",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/xesf/ignition"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/xesf/ignition/releases/download/v0.6.2/ignition-vita-v0.6.2.vpk",
+        "rec": true
+      }
     ]
   },
   {
@@ -6430,6 +6511,48 @@
     "ic": "https://archive.org/download/re4-psvita/icon0.png",
     "ss": [
       "https://archive.org/download/re4-psvita/shot0.png"
+    ]
+  },
+  {
+    "id": "snails",
+    "tid": "SNAI00001",
+    "n": "Snails",
+    "d": "Snails is a 2D platformer and puzzle game where the main objective is to help the snails reach the level exit.",
+    "ld": "They are slow and dumb, and they sure need you!",
+    "aids": [
+      "xesf"
+    ],
+    "cid": "ports",
+    "sids": [
+      "platformer",
+      "puzzle"
+    ],
+    "req": "- The game's source assets (images, sounds and data files) are not GPL and are not in this repository. assets/src, assets/legacy and the legacy replays are git-ignored and must never be pushed to a public remote. [docs/ASSETS.md](docs/ASSETS.md) records where each file comes from.",
+    "st": "Archive",
+    "v": "2.0.0",
+    "vd": "2026-12-04",
+    "sz": 38743446,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/snails/ee48287ea36e42cd2e30857babe7d6f05fb87e05764dc5a279ac73d782d72fb1.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/snails/a5f8d0fce54c32226a2a7d0bea832f8cdecdc7eeb969d23d4b4f592a41d4c8f8.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/snails/979418d85d1acc78c592a5a041169ab17d527cb70057ec86e2611041e94866f1.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1482525355",
+    "su": "https://github.com/xesf/snails",
+    "rp": "https://github.com/xesf/snails/releases/tag/v2.0.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/xesf/snails"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/xesf/snails/releases/download/v2.0.0/snails-v2.0.0-vita.vpk",
+        "rec": true
+      }
     ]
   },
   {
