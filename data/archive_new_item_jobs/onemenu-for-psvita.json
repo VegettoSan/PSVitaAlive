@@ -54,7 +54,8 @@
   },
   "attempted": [
     "onemenu-for-psvita v3.22.vpk",
-    "icon0.png"
+    "icon0.png",
+    "shot_01.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-13T00:15:58+00:00",
