@@ -1,0 +1,40 @@
+{
+  "id": "dolphinblue-vita",
+  "tid": "DLPB00001",
+  "n": "Dolphin Blue",
+  "d": "Dolphin Blue (Atomiswave) static recompilation and native PS Vita port. No game data included.",
+  "ld": "A static recompilation of Dolphin Blue (Sammy, Atomiswave) to native ARM code. The game's SH-4 code is translated to C++ and linked with a native runtime that replaces the hardware: the PowerVR2 tile accelerator (rendered with GXM), the AICA sound chip (its ARM7 sound driver and DSP programs are translated as well), the GD-ROM and the BIOS calls. There is no emulator, interpreter or JIT on the hot paths.",
+  "aids": [
+    "tobic-99"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- Install: the VPK, then your disc image (.gdi + tracks) in ux0:data/dolphinblue/disc/ (see README)\n- You need a PS Vita with HENkaku/Ensō and VitaShell (https://github.com/TheOfficialFloW/VitaShell/releases).\n- Copy your disc image (the .gdi file and its tracks) to ux0:data/dolphinblue/disc/:",
+  "st": "Archive",
+  "v": "0.1",
+  "vd": "2026-10-29",
+  "sz": 9604548,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/ports.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/ports.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1438355898",
+  "su": "https://github.com/Tobic-99/dolphinblue-vita",
+  "rp": "https://github.com/Tobic-99/dolphinblue-vita/releases/tag/0.1",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/Tobic-99/dolphinblue-vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/Tobic-99/dolphinblue-vita/releases/download/0.1/dolphinblue.vpk",
+      "rec": true
+    }
+  ]
+}

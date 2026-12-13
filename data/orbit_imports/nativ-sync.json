@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "app_id": "nativ-sync",
+  "candidate_key": "gh:1465035852",
+  "repo": "TheLostPantheon/nativ-sync",
+  "tag": "v0.1.0",
+  "sha256": "c08cfe022159a797b4d93840c674bb13e0eaf99b4d54c6b9bf8a364ed4f4fe81"
+}

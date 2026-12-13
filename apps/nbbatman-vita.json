@@ -1,0 +1,40 @@
+{
+  "id": "nbbatman-vita",
+  "tid": "NBBM00001",
+  "n": "Ninja Baseball Bat Man",
+  "d": "Ninja Baseball Bat Man (Irem M92) static recompilation and native PS Vita port. No ROM data included.",
+  "ld": "A static recompilation of Ninja Baseball Bat Man (Irem, 1993, M92 arcade board) to native ARM code. The game's V33 main program is translated to C++ and linked with a native runtime that replaces the board: memory map, interrupt controller, DMA, a software video renderer, and the sound board (V35 with Irem's opcode encryption, YM2151 and GA20). The sound CPU runs in an interpreter.",
+  "aids": [
+    "tobic-99"
+  ],
+  "cid": "ports",
+  "sids": [
+    "arcade"
+  ],
+  "req": "- Install: the VPK, then your ROM files in ux0:data/nbbatman/rom/ (list in README). You need your own copy of the MAME ROM set nbbatmanu; no ROM data is included, and libshacccg.suprx must be on the Vita\n- The repository contains no game code, data or artwork. You need your own copy of the MAME ROM set nbbatmanu.\n- You need a PS Vita with HENkaku/Ensō, VitaShell (https://github.com/TheOfficialFloW/VitaShell/releases) and libshacccg.suprx\n- Copy your ROM files to ux0:data/nbbatman/rom/:",
+  "st": "Archive",
+  "v": "1.0",
+  "vd": "2026-11-02",
+  "sz": 1425385,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nbbatman-vita/5a65ae8a6a2404e9e6baf0d1fe78ab5aba4fecb388dad856e5debf25f5ae1ccc.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nbbatman-vita/a4f27244e7967b1a87df670bc035440b483d1ff7ca12670751fd293d45ec3131.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1443160140",
+  "su": "https://github.com/Tobic-99/nbbatman-vita",
+  "rp": "https://github.com/Tobic-99/nbbatman-vita/releases/tag/1.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/Tobic-99/nbbatman-vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/Tobic-99/nbbatman-vita/releases/download/1.0/nbbatman.vpk",
+      "rec": true
+    }
+  ]
+}

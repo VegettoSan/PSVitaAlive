@@ -1,0 +1,40 @@
+{
+  "id": "mystwarr-vita",
+  "tid": "MYSW00001",
+  "n": "Mystic Warriors",
+  "d": "Mystic Warriors (Konami GX128) static recompilation and native PS Vita port. No ROM data included.",
+  "ld": "A static recompilation of Mystic Warriors (Konami, 1993, GX128 arcade board) to native ARM code. The game's 68000 program is translated to C++ and linked with a native runtime that replaces the board: memory map, EEPROM, a software renderer (tile layers, sprites, shadows, blending) and the sound board (Z80 interpreter, two K054539).",
+  "aids": [
+    "tobic-99"
+  ],
+  "cid": "ports",
+  "sids": [
+    "arcade"
+  ],
+  "req": "- Install: install mystwarr.vpk with VitaShell, then copy your own ROM files to ux0:data/mystwarr/rom/. The ROM list is in the [README](../../blob/main/README.md#installing-on-the-ps-vita). You also need libshacccg.suprx.\n- No ROMs are included. You need your own copy of the MAME ROM set mystwarr.\n- The repository contains no game code, data or artwork. You need your own copy of the MAME ROM set mystwarr.\n- You need a PS Vita with HENkaku/Ensō, VitaShell (https://github.com/TheOfficialFloW/VitaShell/releases) and libshacccg.suprx\n- Copy your ROM files to ux0:data/mystwarr/rom/:",
+  "st": "Archive",
+  "v": "1.0",
+  "vd": "2026-11-03",
+  "sz": 5933539,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mystwarr-vita/15ae86d24ca09724daa514d4688da8ed690efd3247dbfacddcc2307e48dbfa76.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mystwarr-vita/134d692158f7defa95dc81692385a44e0edbe9de4a07bac304cd1b5b59dcdfa3.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1444858218",
+  "su": "https://github.com/Tobic-99/mystwarr-vita",
+  "rp": "https://github.com/Tobic-99/mystwarr-vita/releases/tag/1.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/Tobic-99/mystwarr-vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/Tobic-99/mystwarr-vita/releases/download/1.0/mystwarr.vpk",
+      "rec": true
+    }
+  ]
+}

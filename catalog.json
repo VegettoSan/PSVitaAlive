@@ -127,7 +127,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/noxgp/fnaf3_ps_vita/releases/download/V1.0.4/FNaF3_Vita_v1.0.4.vpk",
+        "u": "https://archive.org/download/psvitaalive-fnaf3-ps-vita/fnaf3-ps-vita%20v1.0.4.vpk",
         "rec": true
       },
       {
@@ -206,7 +206,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/xesf/manhunt-releases/releases/download/v0.13.2/manhunt-v0.13.2-vita.vpk",
+        "u": "https://archive.org/download/manhunt-1-2-ps-vita-port/manhunt%20v0.13.2.vpk",
         "sz": 1974178,
         "rec": true
       },
@@ -343,7 +343,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/xesf/umd-player/releases/download/v1.1.0/umdplayer-v1.1.0.vpk",
+        "u": "https://archive.org/download/psvitaalive-umd-player/umd-player%20v1.1.0.vpk",
         "rec": true
       }
     ]
@@ -383,7 +383,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/disp06/vibe-ps-vita-music-player/releases/download/v1.45/vibe.vpk",
+        "u": "https://archive.org/download/psvitaalive-vibe-ps-vita-music-player/vibe-ps-vita-music-player%20v1.45.vpk",
         "rec": true
       }
     ]
@@ -2626,6 +2626,46 @@
     ],
     "ss": [
       "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/devil-may-cry-3-special-edition-papilenote/catalog-pic0.jpg"
+    ]
+  },
+  {
+    "id": "inthunt-vita",
+    "tid": "ITHT00001",
+    "n": "In The Hunt",
+    "d": "In The Hunt (Irem M92) static recompilation and native PS Vita port. No ROM data included.",
+    "ld": "A static recompilation of In The Hunt (Irem, 1993, M92 arcade board) to native ARM code. The game's V33 main program is translated to C++ and linked with a native runtime that replaces the board: memory map, interrupt controller, DMA, a software video renderer, and the sound board (V35 with Irem's opcode encryption, YM2151 and GA20). The sound CPU runs in an interpreter.",
+    "aids": [
+      "tobic-99"
+    ],
+    "cid": "ports",
+    "sids": [
+      "arcade"
+    ],
+    "req": "- Install: the VPK, then your ROM files in ux0:data/inthunt/rom/ (list in README). You need your own copy of the MAME ROM set inthunt; no ROM data is included, and libshacccg.suprx must be on the Vita\n- The repository contains no game code, data or artwork. You need your own copy of the MAME ROM set inthunt.\n- You need a PS Vita with HENkaku/Ensō, VitaShell (https://github.com/TheOfficialFloW/VitaShell/releases) and libshacccg.suprx\n- Copy your ROM files to ux0:data/inthunt/rom/:",
+    "st": "Archive",
+    "v": "1.0",
+    "vd": "2026-12-08",
+    "sz": 1040107,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/inthunt-vita/10a3a1f125fec5cdb3c8c7c3f55a6210531fa522dccc42d3f545af7fe9c645d1.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/inthunt-vita/89d5180ae68e301eaf7f02cf5d2a1ffa20baf22c54a8224b4a28dca4f36dd134.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1488044783",
+    "su": "https://github.com/Tobic-99/inthunt-vita",
+    "rp": "https://github.com/Tobic-99/inthunt-vita/releases/tag/1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Tobic-99/inthunt-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Tobic-99/inthunt-vita/releases/download/1.0/inthunt.vpk",
+        "rec": true
+      }
     ]
   },
   {
@@ -9145,6 +9185,48 @@
     "ic": "https://archive.org/download/mario-kart-ds-vita/icon0.png",
     "ss": [
       "https://archive.org/download/mario-kart-ds-vita/shot0.png"
+    ]
+  },
+  {
+    "id": "nativ-sync",
+    "tid": "NSYN00001",
+    "n": "Nativ Sync",
+    "d": "Nativ's companion for the PS Vita: save sync with Project Nativ",
+    "ld": "The PlayStation Vita side of Project Nativ's save sync: play a game on your Vita, carry on in Nativ on your computer, and back again.",
+    "aids": [
+      "kingtorro"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "save-manager",
+      "launcher",
+      "backup"
+    ],
+    "req": "- no data",
+    "st": "Archive",
+    "v": "0.1.0",
+    "vd": "2026-11-25",
+    "sz": 378848,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/utilities.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/utilities.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1465035852",
+    "su": "https://github.com/TheLostPantheon/nativ-sync",
+    "rp": "https://github.com/TheLostPantheon/nativ-sync/releases/tag/v0.1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/TheLostPantheon/nativ-sync"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/TheLostPantheon/nativ-sync/releases/download/v0.1.0/nativ_sync.vpk",
+        "rec": true
+      }
     ]
   },
   {
@@ -16429,6 +16511,46 @@
     ]
   },
   {
+    "id": "mystwarr-vita",
+    "tid": "MYSW00001",
+    "n": "Mystic Warriors",
+    "d": "Mystic Warriors (Konami GX128) static recompilation and native PS Vita port. No ROM data included.",
+    "ld": "A static recompilation of Mystic Warriors (Konami, 1993, GX128 arcade board) to native ARM code. The game's 68000 program is translated to C++ and linked with a native runtime that replaces the board: memory map, EEPROM, a software renderer (tile layers, sprites, shadows, blending) and the sound board (Z80 interpreter, two K054539).",
+    "aids": [
+      "tobic-99"
+    ],
+    "cid": "ports",
+    "sids": [
+      "arcade"
+    ],
+    "req": "- Install: install mystwarr.vpk with VitaShell, then copy your own ROM files to ux0:data/mystwarr/rom/. The ROM list is in the [README](../../blob/main/README.md#installing-on-the-ps-vita). You also need libshacccg.suprx.\n- No ROMs are included. You need your own copy of the MAME ROM set mystwarr.\n- The repository contains no game code, data or artwork. You need your own copy of the MAME ROM set mystwarr.\n- You need a PS Vita with HENkaku/Ensō, VitaShell (https://github.com/TheOfficialFloW/VitaShell/releases) and libshacccg.suprx\n- Copy your ROM files to ux0:data/mystwarr/rom/:",
+    "st": "Archive",
+    "v": "1.0",
+    "vd": "2026-11-03",
+    "sz": 5933539,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mystwarr-vita/15ae86d24ca09724daa514d4688da8ed690efd3247dbfacddcc2307e48dbfa76.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mystwarr-vita/134d692158f7defa95dc81692385a44e0edbe9de4a07bac304cd1b5b59dcdfa3.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1444858218",
+    "su": "https://github.com/Tobic-99/mystwarr-vita",
+    "rp": "https://github.com/Tobic-99/mystwarr-vita/releases/tag/1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Tobic-99/mystwarr-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Tobic-99/mystwarr-vita/releases/download/1.0/mystwarr.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "better-homebrew-browser",
     "tid": "BHBB00001",
     "n": "Better Homebrew Browser",
@@ -16738,6 +16860,46 @@
     "ic": "https://archive.org/download/gunforce-2-for-the-ps-vita/icon0.png",
     "ss": [
       "https://archive.org/download/gunforce-2-for-the-ps-vita/shot0.png"
+    ]
+  },
+  {
+    "id": "nbbatman-vita",
+    "tid": "NBBM00001",
+    "n": "Ninja Baseball Bat Man",
+    "d": "Ninja Baseball Bat Man (Irem M92) static recompilation and native PS Vita port. No ROM data included.",
+    "ld": "A static recompilation of Ninja Baseball Bat Man (Irem, 1993, M92 arcade board) to native ARM code. The game's V33 main program is translated to C++ and linked with a native runtime that replaces the board: memory map, interrupt controller, DMA, a software video renderer, and the sound board (V35 with Irem's opcode encryption, YM2151 and GA20). The sound CPU runs in an interpreter.",
+    "aids": [
+      "tobic-99"
+    ],
+    "cid": "ports",
+    "sids": [
+      "arcade"
+    ],
+    "req": "- Install: the VPK, then your ROM files in ux0:data/nbbatman/rom/ (list in README). You need your own copy of the MAME ROM set nbbatmanu; no ROM data is included, and libshacccg.suprx must be on the Vita\n- The repository contains no game code, data or artwork. You need your own copy of the MAME ROM set nbbatmanu.\n- You need a PS Vita with HENkaku/Ensō, VitaShell (https://github.com/TheOfficialFloW/VitaShell/releases) and libshacccg.suprx\n- Copy your ROM files to ux0:data/nbbatman/rom/:",
+    "st": "Archive",
+    "v": "1.0",
+    "vd": "2026-11-02",
+    "sz": 1425385,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nbbatman-vita/5a65ae8a6a2404e9e6baf0d1fe78ab5aba4fecb388dad856e5debf25f5ae1ccc.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nbbatman-vita/a4f27244e7967b1a87df670bc035440b483d1ff7ca12670751fd293d45ec3131.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1443160140",
+    "su": "https://github.com/Tobic-99/nbbatman-vita",
+    "rp": "https://github.com/Tobic-99/nbbatman-vita/releases/tag/1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Tobic-99/nbbatman-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Tobic-99/nbbatman-vita/releases/download/1.0/nbbatman.vpk",
+        "rec": true
+      }
     ]
   },
   {
@@ -17839,6 +18001,86 @@
       "https://archive.org/download/batman-arkham-city-lockdown-ps-vita/shot0.png",
       "https://archive.org/download/batman-arkham-city-lockdown-ps-vita/shot1.png",
       "https://archive.org/download/batman-arkham-city-lockdown-ps-vita/shot2.png"
+    ]
+  },
+  {
+    "id": "demonfront-vita",
+    "tid": "DMFR00001",
+    "n": "Demon Front",
+    "d": "Demon Front (IGS PGM) static recompilation and native PS Vita port. No game data included.",
+    "ld": "A static recompilation of Demon Front (IGS, PGM arcade board) to native ARM code.",
+    "aids": [
+      "tobic-99"
+    ],
+    "cid": "ports",
+    "sids": [
+      "arcade"
+    ],
+    "req": "- Install: the VPK, then your ROM files in ux0:data/demonfront/rom/ (list in README)\n- The repository contains no game code or data. You need your own copy of the MAME ROM set dmnfrnt (Demon Front\n- You need a PS Vita with HENkaku/Ensō and VitaShell (https://github.com/TheOfficialFloW/VitaShell/releases).\n- Copy your ROM files to ux0:data/demonfront/rom/:",
+    "st": "Archive",
+    "v": "0.1",
+    "vd": "2026-10-29",
+    "sz": 2727830,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/ports.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/ports.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1438734894",
+    "su": "https://github.com/Tobic-99/demonfront-vita",
+    "rp": "https://github.com/Tobic-99/demonfront-vita/releases/tag/v0.1",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Tobic-99/demonfront-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Tobic-99/demonfront-vita/releases/download/v0.1/demonfront.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "dolphinblue-vita",
+    "tid": "DLPB00001",
+    "n": "Dolphin Blue",
+    "d": "Dolphin Blue (Atomiswave) static recompilation and native PS Vita port. No game data included.",
+    "ld": "A static recompilation of Dolphin Blue (Sammy, Atomiswave) to native ARM code. The game's SH-4 code is translated to C++ and linked with a native runtime that replaces the hardware: the PowerVR2 tile accelerator (rendered with GXM), the AICA sound chip (its ARM7 sound driver and DSP programs are translated as well), the GD-ROM and the BIOS calls. There is no emulator, interpreter or JIT on the hot paths.",
+    "aids": [
+      "tobic-99"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- Install: the VPK, then your disc image (.gdi + tracks) in ux0:data/dolphinblue/disc/ (see README)\n- You need a PS Vita with HENkaku/Ensō and VitaShell (https://github.com/TheOfficialFloW/VitaShell/releases).\n- Copy your disc image (the .gdi file and its tracks) to ux0:data/dolphinblue/disc/:",
+    "st": "Archive",
+    "v": "0.1",
+    "vd": "2026-10-29",
+    "sz": 9604548,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/ports.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/ports.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1438355898",
+    "su": "https://github.com/Tobic-99/dolphinblue-vita",
+    "rp": "https://github.com/Tobic-99/dolphinblue-vita/releases/tag/0.1",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Tobic-99/dolphinblue-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Tobic-99/dolphinblue-vita/releases/download/0.1/dolphinblue.vpk",
+        "rec": true
+      }
     ]
   },
   {
@@ -34868,13 +35110,13 @@
     "v": "3.22",
     "vd": "2025-09-07",
     "sz": 4743067,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/onemenu-for-psvita/e55aac0dedcd27f88fe5634a02cb80c4bec382c11e050e9ef3d16af45c1af947.png",
+    "ic": "https://archive.org/download/psvitaalive-onemenu-for-psvita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/onemenu-for-psvita/b65a5fb67548164c10439908bf844fe56adfdc7c067baf0478db3c825c53e187.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/onemenu-for-psvita/eac392c0edd317f6392cf9a7a5dd6efe7caea86c97957303aee793655242b415.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/onemenu-for-psvita/356a1e258e08ed87e116ba3dae9ef60bd64ca97f154e0e25fd0d5da343f5f7a7.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/onemenu-for-psvita/bbb404df1034a2ef60b990765c0bc8d4ccc93d3ed247ba53f1478d18214a1143.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/onemenu-for-psvita/d418f7e45a95b0a7ac9e0f88b382d98401f0aee1578ddb574163171e5bba77dd.png"
+      "https://archive.org/download/psvitaalive-onemenu-for-psvita/shot_01.png",
+      "https://archive.org/download/psvitaalive-onemenu-for-psvita/shot_02.png",
+      "https://archive.org/download/psvitaalive-onemenu-for-psvita/shot_03.png",
+      "https://archive.org/download/psvitaalive-onemenu-for-psvita/shot_04.png",
+      "https://archive.org/download/psvitaalive-onemenu-for-psvita/shot_05.png"
     ],
     "sn": "Orbit",
     "si": "gh:110575963",
@@ -34889,7 +35131,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/ONElua/ONEMenu-for-PSVita/releases/download/3.22/ONEMenuVita.vpk",
+        "u": "https://archive.org/download/psvitaalive-onemenu-for-psvita/onemenu-for-psvita%20v3.22.vpk",
         "rec": true
       }
     ]
@@ -35687,9 +35929,9 @@
     "v": "1.1",
     "vd": "2025-08-15",
     "sz": 32634502,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pbp-6-61-inserter/53e0935e56339f257c6a7ea46ab47cdc6164bab01fd387c2c2be83630d83d440.png",
+    "ic": "https://archive.org/download/psvitaalive-pbp-6-61-inserter/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pbp-6-61-inserter/792aaf0162a8db9d745e848e16b4e31af3f4563083702d558fc5b80dd23d86d9.png"
+      "https://archive.org/download/psvitaalive-pbp-6-61-inserter/shot_01.png"
     ],
     "sn": "Orbit",
     "si": "gh:1038507310",
@@ -35704,7 +35946,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/theheroGAC/PBP-6.61-Inserter/releases/download/1.1/PSP_PBP_Inserter.vpk",
+        "u": "https://archive.org/download/psvitaalive-pbp-6-61-inserter/pbp-6-61-inserter%20v1.1.vpk",
         "rec": true
       }
     ]
