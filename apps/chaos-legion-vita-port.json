@@ -16,13 +16,13 @@
   "v": "1.2.3",
   "vd": "2026-12-13",
   "sz": 2212125,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/chaos-legion-vita-port/f0cca498dbbafaa41f5b2acdebd81d19dfd0dfa2e241fcf1a9834153497aaf41.png",
+  "ic": "https://archive.org/download/psvitaalive-chaos-legion-vita-port/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/chaos-legion-vita-port/21c6061be76fcc622564fd16a6adb049d2b77316c8930597b63fdb6ec52e520e.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/chaos-legion-vita-port/b2fc91f50c8051bba13e0693dcf78c7a7b92914a42d5871120ff29327bb1a646.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/chaos-legion-vita-port/e8658f2443bb5ca9e7f2766c62418f453ad270f9d0a94daae098e2d7fa7b96df.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/chaos-legion-vita-port/108b8e04138157dcad5232144725f014a49fe0cdf06235fdc388c7099d7912b6.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/chaos-legion-vita-port/f4a65943b4ea4fcc0a784c320ed538e05f331ea57dde55f1ab0fd869669c4292.png"
+    "https://archive.org/download/psvitaalive-chaos-legion-vita-port/shot_01.png",
+    "https://archive.org/download/psvitaalive-chaos-legion-vita-port/shot_02.png",
+    "https://archive.org/download/psvitaalive-chaos-legion-vita-port/shot_03.png",
+    "https://archive.org/download/psvitaalive-chaos-legion-vita-port/shot_04.png",
+    "https://archive.org/download/psvitaalive-chaos-legion-vita-port/shot_05.png"
   ],
   "sn": "Orbit",
   "si": "gh:1466499594",
@@ -37,7 +37,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/dtwnkhung/chaos-legion-vita-port/releases/download/v1.2.3/ChaosLegion_CHLG00002.vpk",
+      "u": "https://archive.org/download/psvitaalive-chaos-legion-vita-port/chaos-legion-vita-port%20v1.2.3.vpk",
       "rec": true
     }
   ]
