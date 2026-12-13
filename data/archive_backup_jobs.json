@@ -96,18 +96,6 @@
       "title_id": "SNTA00001",
       "sha256": "5e4b54a37c2f340fb0f14abc1de27c5a879cd9dbfc2924c6257ac86595e310c7",
       "md5": "f5808142717f450ac0e488f91a634798"
-    },
-    "fnaf3-ps-vita": {
-      "version": "1.0.5",
-      "source_url": "https://github.com/noxgp/fnaf3_ps_vita/releases/download/v1.0.5/FNaF3_Vita_v1.0.5.vpk",
-      "archive_identifier": "psvitaalive-fnaf3-ps-vita",
-      "filename": "fnaf3-ps-vita v1.0.5.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-13T18:54:37+00:00",
-      "size_bytes": 2451265,
-      "title_id": "FNAF30003",
-      "sha256": "a20d75fe842dc62bd71c3f62551d5da983975edec71ea297dd5db8f025aeac19",
-      "md5": "a7227ce778d56188f0a77ccbdd205d1e"
     }
   },
   "superseded": {
