@@ -30,7 +30,8 @@
   },
   "attempted": [
     "nbbatman-vita v1.0.vpk",
-    "icon0.png"
+    "icon0.png",
+    "shot_01.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-13T00:56:26+00:00",
