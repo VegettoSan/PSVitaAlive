@@ -16,9 +16,9 @@
   "v": "3.0.0",
   "vd": "2026-09-16",
   "sz": 2824499,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-radio/494dddcb0b899c406a3a4a075e2729e1ee194fb79183418a2afd80529a0dfe48.png",
+  "ic": "https://archive.org/download/psvitaalive-vita-radio/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-radio/9b6a061995fb92eb43fecb81a7f5330d547ddca1f53527add479d6b41e486199.png"
+    "https://archive.org/download/psvitaalive-vita-radio/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:1372283095",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/stevenjc2009-byte/vita-radio/releases/download/v3.0.0/VitaRadio.vpk",
+      "u": "https://archive.org/download/psvitaalive-vita-radio/vita-radio%20v3.0.0.vpk",
       "rec": true
     }
   ]
