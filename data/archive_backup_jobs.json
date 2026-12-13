@@ -96,18 +96,6 @@
       "title_id": "SNTA00001",
       "sha256": "5e4b54a37c2f340fb0f14abc1de27c5a879cd9dbfc2924c6257ac86595e310c7",
       "md5": "f5808142717f450ac0e488f91a634798"
-    },
-    "kh-com-vita": {
-      "version": "1.0",
-      "source_url": "https://github.com/ggdrn/KH_COM_VITA/releases/download/v1.0/khcom_v1.0.vpk",
-      "archive_identifier": "psvitaalive-kh-com-vita",
-      "filename": "kh-com-vita v1.0.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-13T21:34:54+00:00",
-      "size_bytes": 5046025,
-      "title_id": "KHCOM0001",
-      "sha256": "61680b85f9334a059c43f70ff2b310ef08a973d61e36e3ba305c72728b7d504f",
-      "md5": "d1f724dc5acfc1d479e13cdf87a67b88"
     }
   },
   "superseded": {
