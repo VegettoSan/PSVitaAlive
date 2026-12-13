@@ -53,7 +53,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/deltarunelightnersvita/478e3ea298ad5b99131135e7dd35e0db3d3a509db0fe602b722cb8d9b541fce1.png": "shot_05.png"
   },
   "attempted": [
-    "deltarunelightnersvita v1.0.vpk"
+    "deltarunelightnersvita v1.0.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-13T01:52:19+00:00",
