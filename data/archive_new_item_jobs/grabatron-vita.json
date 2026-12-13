@@ -1,0 +1,50 @@
+{
+  "app_id": "grabatron-vita",
+  "identifier": "psvitaalive-grabatron-vita",
+  "source_url": "https://github.com/SancioPanza88/grabatron-vita/releases/download/0.1/Grabatron-Vita-0.1.vpk",
+  "files": {
+    "grabatron-vita v0.1.vpk": {
+      "size": 38495574,
+      "md5": "bdf5a7129a90bf0442e8f39bdb421e0d",
+      "sha256": "eb598ead691dd1834c97f7b23c98d0fc6a10f0c816b8c0c28a9787b758e6d0a2"
+    },
+    "icon0.png": {
+      "size": 8762,
+      "md5": "665ad499f71f7759967f92d43b641615",
+      "sha256": "94094c16edfb12e749d18e10f68a36895ff7818d3242770938bf1b3add54461b"
+    },
+    "shot_01.png": {
+      "size": 224409,
+      "md5": "9892750eaa45cf2fc8a67cd236530d0b",
+      "sha256": "0dd2626c3d324555a6e093460ee7fea014989afc558816b3e0b402a24fa0a5f6"
+    },
+    "SOURCES.txt": {
+      "size": 681,
+      "md5": "f8e3c80c384584074e5951cba8d23e45",
+      "sha256": "e42cd764e16280533455b1e6f646fe5030cee54c96dfed2578f55e41a2f724af"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/grabatron-vita/94094c16edfb12e749d18e10f68a36895ff7818d3242770938bf1b3add54461b.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/grabatron-vita/0dd2626c3d324555a6e093460ee7fea014989afc558816b3e0b402a24fa0a5f6.png": "shot_01.png"
+  },
+  "attempted": [
+    "grabatron-vita v0.1.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-13T01:24:50+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "GRABV0001",
+    "name": "Grabatron Vita",
+    "search_title": "Grabatron Vita",
+    "version": "0.1",
+    "repo": "SancioPanza88/grabatron-vita",
+    "tag": "0.1",
+    "asset": "Grabatron-Vita-0.1.vpk",
+    "url": "https://github.com/SancioPanza88/grabatron-vita/releases/download/0.1/Grabatron-Vita-0.1.vpk",
+    "size": 38495574,
+    "sha256": "eb598ead691dd1834c97f7b23c98d0fc6a10f0c816b8c0c28a9787b758e6d0a2",
+    "creator": "SancioPanza88"
+  }
+}
