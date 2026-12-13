@@ -558,6 +558,64 @@
     "rp": "https://github.com/Anezium/MikuPan-PSVita/releases/tag/v1.00-beta"
   },
   {
+    "id": "psp2xmb",
+    "tid": "PSP2XMB",
+    "n": "psp2xmb",
+    "d": "The XMB as your PS Vita's home screen. A taiHEN plugin for 3.65 Enso.",
+    "ld": "psp2xmb is a taiHEN plugin that turns the LiveArea home screen into a full PS3-style XMB: categories across, your games and apps down, the wave rolling behind it all. It runs inside SceShell itself, so it's always there when you press PS, and Sony's system still runs everything under it.",
+    "aids": [
+      "originalflava"
+    ],
+    "cid": "customization",
+    "sids": [
+      "bubbles",
+      "livearea",
+      "interface"
+    ],
+    "v": "0.2.2",
+    "vd": "2026-12-13",
+    "req": "psp2xmb works nicely with NoLockScreen (ur0:tai/nolockscreen.suprx): wake the Vita and you land straight on the XMB.",
+    "sz": 164510,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Plugin",
+        "n": "psp2xmb.suprx",
+        "u": "https://github.com/originalflava/psp2xmb/releases/download/v0.2.2/psp2xmb.suprx",
+        "sz": 95682,
+        "xp": "ur0:tai/",
+        "sec": "*main",
+        "ln": "ur0:tai/psp2xmb.suprx",
+        "rq": true
+      },
+      {
+        "t": "Plugin",
+        "n": "psp2xmb.rco",
+        "u": "https://github.com/originalflava/psp2xmb/releases/download/v0.2.2/psp2xmb.rco",
+        "sz": 104546,
+        "xp": "ur0:data/psp2xmb/",
+        "sec": "none",
+        "rq": true
+      },
+      {
+        "t": "Data Files",
+        "n": "Icons and Sounds",
+        "u": "https://github.com/originalflava/psp2xmb/releases/download/v0.2.2/psp2xmb-data-v0.2.2.zip",
+        "sz": 57230,
+        "xp": "ur0:data/",
+        "ips": [
+          "psp2xmb/icons",
+          "psp2xmb/sounds"
+        ]
+      }
+    ],
+    "ic": "https://github.com/originalflava/psp2xmb/blob/b940d9e40ac3b4b9957a885f2ab8ca2a775932ce/22068.png",
+    "ss": [
+      "https://github.com/originalflava/psp2xmb/blob/b940d9e40ac3b4b9957a885f2ab8ca2a775932ce/docs/screenshots/xmb_settings.png",
+      "https://github.com/originalflava/psp2xmb/blob/b940d9e40ac3b4b9957a885f2ab8ca2a775932ce/docs/screenshots/xmb_utilities.png"
+    ]
+  },
+  {
     "id": "santa-s-starlight-dash",
     "tid": "SNTA00001",
     "n": "Santa's Starlight Dash",
@@ -656,6 +714,74 @@
       "https://archive.org/download/smg-vita/shot.png",
       "https://archive.org/download/smg-vita/shot1.png"
     ]
+  },
+  {
+    "id": "super-monkey-ball-2",
+    "tid": "SVBL00001",
+    "n": "Super Monkey Ball 2",
+    "d": "Unofficial native PS Vita port of the Super Monkey Ball 2 Main Game (Story, Challenge, Practice, and Replays) with a custom sceGxm renderer.",
+    "ld": "Native ARMv7 PS Vita port of the Super Monkey Ball 2 Main Game from GameCube (Super Vita Ball 2), running with a custom native sceGxm + vitaShaRK renderer.\n\nIncludes Story Mode, Challenge Mode, Practice Mode, Rankings, and end-to-end Replays (save from Goal Replay pause and watch back in Options > Replay). The HUD and minimap render at native 960 x 544 while 3D stages use automatic per-stage resolution scaling with bounded 60 Hz gameplay catch-up and 1,084 precompiled GXP shaders bundled in the VPK.\n\nVita Options include Stick Feel profiles (Vita, Vita Soft, GC 1:1), a dedicated live Stick Deadzone tuning screen (0%-30% with real-time raw drift and output meter), front/rear touch steering, menu touchscreen taps, gameplay button remapping, Cross/Circle confirm swap, R Quick Restart, L+Start developer stage picker, and optional gameplay cheats.\n\nParty Games, Extras, and automatic title-screen Attract Mode are excluded. Works at stock 444 MHz; 500 MHz via PSVshell is recommended for the heaviest themes.\n\nUpstream credit to girlyoulookthebest and the SMB2 contributors (smb2-decomp and smb2-pc).",
+    "aids": [
+      "hypnomalice"
+    ],
+    "cid": "ports",
+    "sids": [
+      "arcade",
+      "platformer",
+      "puzzle",
+      "source-port"
+    ],
+    "v": "1.0",
+    "vd": "2026-12-13",
+    "st": "Verified",
+    "sz": 2667222,
+    "req": "Requires ur0:data/libshacccg.suprx (install once via ShaRKBR33D if missing) and the uncompressed USA (NTSC-U) Super Monkey Ball 2 GameCube ISO (GM2E8P, disc 0, rev 0; 1,459,978,240 bytes; SHA-1 36902d42ee1ecea8b2144f3aef2c0fc3a62b71da) at ux0:data/SMBITA/game.iso. Allow ~2.5 GB free if downloading and extracting Game Files directly on the Vita. Works at stock 444 MHz; 500 MHz via PSVshell recommended for the heaviest stages.",
+    "cl": "v1.0 release: Fixed Options > Replay crash (replays now save and play back end-to-end), eliminated Story Stage Select ball-scroll freezes (10x-21x faster), fixed teleporter/effect-capture stalls, added Stick Feel profiles and a live Stick Deadzone tuning screen, added optional Vita Cheats and Missing-ISO setup card, removed inaccessible Party Game/Extras entries from Mode Select and Ranking, and expanded the bundled shader bank to 1,084 precompiled GXP shaders. Heaviest stages can still dip below 60 FPS at stock 444 MHz, and automatic Attract Mode remains disabled.",
+    "ic": "https://raw.githubusercontent.com/hypnomalice/Super-Vita-Ball-2/v1.0/packaging/sce_sys/icon0.png",
+    "ss": [
+      "https://raw.githubusercontent.com/hypnomalice/Super-Vita-Ball-2/main/docs/screenshots/gameplay-simple.png",
+      "https://raw.githubusercontent.com/hypnomalice/Super-Vita-Ball-2/main/docs/screenshots/gameplay-hollow.png",
+      "https://raw.githubusercontent.com/hypnomalice/Super-Vita-Ball-2/main/docs/screenshots/mode-select.png",
+      "https://raw.githubusercontent.com/hypnomalice/Super-Vita-Ball-2/main/docs/screenshots/vita-options.png",
+      "https://raw.githubusercontent.com/hypnomalice/Super-Vita-Ball-2/main/docs/screenshots/replay-list.png"
+    ],
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/hypnomalice/Super-Vita-Ball-2/releases/download/v1.0/Super.Monkey.Ball.2.vpk",
+        "sz": 2667222,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Data Files",
+        "u": "https://archive.org/download/SMBITA/SMBITA.zip",
+        "sz": 1084849874,
+        "xp": "ux0:data/",
+        "ips": [
+          "SMBITA"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/hypnomalice/Super-Vita-Ball-2"
+      },
+      {
+        "t": "Documentation",
+        "n": "Installation guide",
+        "u": "https://github.com/hypnomalice/Super-Vita-Ball-2/blob/v1.0/README.md#installation-v10"
+      },
+      {
+        "t": "Issues",
+        "n": "Report a bug",
+        "u": "https://github.com/hypnomalice/Super-Vita-Ball-2/issues"
+      }
+    ],
+    "sn": "GitHub",
+    "su": "https://github.com/hypnomalice/Super-Vita-Ball-2",
+    "rp": "https://github.com/hypnomalice/Super-Vita-Ball-2/releases/tag/v1.0"
   },
   {
     "id": "todvita",
@@ -1130,6 +1256,68 @@
         "rec": true
       }
     ]
+  },
+  {
+    "id": "nfsu2-pacmanics",
+    "tid": "NFSU2PAC1",
+    "n": "NFSU2 PacmanicS",
+    "d": "Need for Speed Underground 2 port for PS Vita featuring near-locked 30 FPS, Online Free Roam, multiplayer rankings, an integrated auto-updater and the PacmanicS Trainer Menu.",
+    "ld": "Need for Speed Underground 2 returns to the PlayStation Vita with the PacmanicS port, based on the recompiled PC version and extensively optimized for a console-like handheld experience.\n\nFeatures:\n- Near-locked 30 FPS at stock clock speeds\n- Original offline career and Quick Race\n- Online multiplayer with a dedicated PacmanicS Master Server\n- Shared Online Free Roam in Bayview with one-on-one Outrun challenges\n- Free Cam with HUD-free photos\n- Eligible race lobbies can be minimized while recent chat remains visible\n- Online rankings and persistent player identities\n- No registration or EA account required\n- Integrated automatic updater\n- PacmanicS Trainer Menu with optional intro skipping\n- PlayStation-style controls and button prompts\n- Original soundtrack, videos and multilingual support\n\nThe project is actively maintained with ongoing performance improvements and new features.",
+    "aids": [
+      "pacmanics"
+    ],
+    "cid": "ports",
+    "sids": [
+      "arcade",
+      "racing",
+      "open-world"
+    ],
+    "v": "0.4.2-hotfix",
+    "vd": "2026-12-12",
+    "req": "Homebrew-enabled PS Vita with VitaShell installed.\n\nCompatible original NFS Underground 2 PC game files must be placed in ux0:data/NFSU2/.\n\nInternet connection required for online multiplayer and automatic updates. Offline gameplay is supported.\n\nNo overclocking or fourth CPU core activation required.",
+    "sz": 14499415,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://pacmanics.com/ps-vita/nfs-underground-2/nfsu2-vita-v0.4.2-20261212.vpk",
+        "sz": 14499415,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files (Multilingual + All Cars)",
+        "u": "https://archive.org/download/nfsu2-pc-game-data-for-pacmanics-vita-port-speed2.exe/NFSU2_Data_for_PacmanicS_Vita_Port.zip",
+        "sz": 5313751319,
+        "xp": "ux0:data/",
+        "ips": [
+          "NFSU2"
+        ]
+      },
+      {
+        "t": "Official Website",
+        "n": "Official PacmanicS Website",
+        "u": "https://pacmanics.com/ps-vita/nfs-underground-2/"
+      },
+      {
+        "t": "Community",
+        "n": "Instagram",
+        "u": "https://www.instagram.com/pacmanics/"
+      }
+    ],
+    "ic": "https://pacmanics.com/ps-vita/nfs-underground-2/NFSU2-PacmanicS-Bubble-128x128.png",
+    "ss": [
+      "https://pacmanics.com/ps-vita/nfs-underground-2/vitaalive/1.png",
+      "https://pacmanics.com/ps-vita/nfs-underground-2/vitaalive/2.png",
+      "https://pacmanics.com/ps-vita/nfs-underground-2/vitaalive/3.png",
+      "https://pacmanics.com/ps-vita/nfs-underground-2/vitaalive/4.png",
+      "https://pacmanics.com/ps-vita/nfs-underground-2/vitaalive/5.png"
+    ],
+    "sn": "PacmanicS",
+    "su": "https://pacmanics.com",
+    "rp": "https://pacmanics.com/ps-vita/nfs-underground-2/",
+    "cl": "- [HOTFIX] Restored acceleration and braking on the right stick. The left stick keeps its steering and menu navigation controls.\n- [HOTFIX] Fixed a Free Roam vehicle cache issue that could hide a nearby car while its minimap marker remained visible.\n- [IMPROVED] Local profile names now support up to 15 characters. Existing profiles remain compatible. The new limit applies both offline and online.\n- [FIXED] Returning from an online race now checks that Bayview’s world sections are ready before revealing the street and loading other players’ cars.\n- [IMPROVED] Online Free Roam uses the original Outrun distance display and progress bar during an active challenge.\n- [FIXED] A pending Outrun invitation closes for both drivers if the challenger moves at least 20 metres ahead. The invite can only be accepted while the challenger is behind.\n- [FIXED] Restored the original Outrun challenge icon. The invitation and countdown appear at the bottom of the screen, with ten seconds to accept when both players use the updated protocol.\n- [IMPROVED] Reduced hitches when other players join Free Roam. Vehicle materials are built across several frames, and the car appears once its materials are ready.\n- [FIXED] Fixed controller focus when closing or confirming a race room opened from Free Roam. Refresh, Filter and Create Game keep their own actions.\n- [FIXED] Restored directional navigation and Back in race setup opened from the Free Roam lobby.\n- [CHANGED] Start Race unlocks once at least two players are in the room and everyone is ready. Until then, the room opens with the first player selected.\n- [FIXED] Restored the Select button hint when returning to the race room from a player’s stats.\n- [FIXED] Blocked analog driving input while the Free Roam race browser or room is open.\n- [IMPROVED] Aligned the minimized race-room status beneath the Bank panel.\n- [IMPROVED] Moved Free Roam chat to the upper left beside the HUD and made long messages wrap.\n- [ADDED] Added an orange chat icon with a hold prompt. Tap the chat binding to show recent messages or hold it to type.\n- [IMPROVED] Free Roam and minimized race-room chat show message times in the Vita’s configured time zone.\n- [CHANGED] Moved Free Roam join and leave notices to the bottom centre.\n- [FIXED] Muted audio from skipped intro videos and the brief menu transition on returning from a race to Free Roam.\n- [FIXED] Removed unnecessary numeric suffixes from uncontested online names and preserved their ranking records.\n- [CHANGED] Disabled the post-race Restart shortcut that could interrupt the connection."
   },
   {
     "id": "phantasy-star-zero",
@@ -2041,68 +2229,6 @@
     ]
   },
   {
-    "id": "nfsu2-pacmanics",
-    "tid": "NFSU2PAC1",
-    "n": "NFSU2 PacmanicS",
-    "d": "Need for Speed Underground 2 port for PS Vita featuring near-locked 30 FPS, Online Free Roam, multiplayer rankings, an integrated auto-updater and the PacmanicS Trainer Menu.",
-    "ld": "Need for Speed Underground 2 returns to the PlayStation Vita with the PacmanicS port, based on the recompiled PC version and extensively optimized for a console-like handheld experience.\n\nFeatures:\n- Near-locked 30 FPS at stock clock speeds\n- Original offline career and Quick Race\n- Online multiplayer with a dedicated PacmanicS Master Server\n- Shared Online Free Roam in Bayview with one-on-one Outrun challenges\n- Free Cam with HUD-free photos\n- Eligible race lobbies can be minimized while recent chat remains visible\n- Online rankings and persistent player identities\n- No registration or EA account required\n- Integrated automatic updater\n- PacmanicS Trainer Menu with optional intro skipping\n- PlayStation-style controls and button prompts\n- Original soundtrack, videos and multilingual support\n\nThe project is actively maintained with ongoing performance improvements and new features.",
-    "aids": [
-      "pacmanics"
-    ],
-    "cid": "ports",
-    "sids": [
-      "arcade",
-      "racing",
-      "open-world"
-    ],
-    "v": "0.4.2",
-    "vd": "2026-12-11",
-    "req": "Homebrew-enabled PS Vita with VitaShell installed.\n\nCompatible original NFS Underground 2 PC game files must be placed in ux0:data/NFSU2/.\n\nInternet connection required for online multiplayer and automatic updates. Offline gameplay is supported.\n\nNo overclocking or fourth CPU core activation required.",
-    "sz": 14499384,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://pacmanics.com/ps-vita/nfs-underground-2/nfsu2-vita-v0.4.2-20261211.vpk",
-        "sz": 14499384,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files (Multilingual + All Cars)",
-        "u": "https://archive.org/download/nfsu2-pc-game-data-for-pacmanics-vita-port-speed2.exe/NFSU2_Data_for_PacmanicS_Vita_Port.zip",
-        "sz": 5313751319,
-        "xp": "ux0:data/",
-        "ips": [
-          "NFSU2"
-        ]
-      },
-      {
-        "t": "Official Website",
-        "n": "Official PacmanicS Website",
-        "u": "https://pacmanics.com/ps-vita/nfs-underground-2/"
-      },
-      {
-        "t": "Community",
-        "n": "Instagram",
-        "u": "https://www.instagram.com/pacmanics/"
-      }
-    ],
-    "ic": "https://pacmanics.com/ps-vita/nfs-underground-2/NFSU2-PacmanicS-Bubble-128x128.png",
-    "ss": [
-      "https://pacmanics.com/ps-vita/nfs-underground-2/vitaalive/1.png",
-      "https://pacmanics.com/ps-vita/nfs-underground-2/vitaalive/2.png",
-      "https://pacmanics.com/ps-vita/nfs-underground-2/vitaalive/3.png",
-      "https://pacmanics.com/ps-vita/nfs-underground-2/vitaalive/4.png",
-      "https://pacmanics.com/ps-vita/nfs-underground-2/vitaalive/5.png"
-    ],
-    "sn": "PacmanicS",
-    "su": "https://pacmanics.com",
-    "rp": "https://pacmanics.com/ps-vita/nfs-underground-2/",
-    "cl": "- [IMPROVED] Local profile names now support up to 15 characters. Existing profiles remain compatible. The new limit applies both offline and online.\n- [FIXED] Returning from an online race now checks that Bayview’s world sections are ready before revealing the street and loading other players’ cars.\n- [IMPROVED] Online Free Roam uses the original Outrun distance display and progress bar during an active challenge.\n- [FIXED] A pending Outrun invitation closes for both drivers if the challenger moves at least 20 metres ahead. The invite can only be accepted while the challenger is behind.\n- [FIXED] Restored the original Outrun challenge icon. The invitation and countdown appear at the bottom of the screen, with ten seconds to accept when both players use the updated protocol.\n- [IMPROVED] Reduced hitches when other players join Free Roam. Vehicle materials are built across several frames, and the car appears once its materials are ready.\n- [FIXED] Fixed controller focus when closing or confirming a race room opened from Free Roam. Refresh, Filter and Create Game keep their own actions.\n- [FIXED] Restored directional navigation and Back in race setup opened from the Free Roam lobby.\n- [CHANGED] Start Race unlocks once at least two players are in the room and everyone is ready. Until then, the room opens with the first player selected.\n- [FIXED] Restored the Select button hint when returning to the race room from a player’s stats.\n- [FIXED] Blocked analog driving input while the Free Roam race browser or room is open.\n- [IMPROVED] Aligned the minimized race-room status beneath the Bank panel.\n- [IMPROVED] Moved Free Roam chat to the upper left beside the HUD and made long messages wrap.\n- [ADDED] Added an orange chat icon with a hold prompt. Tap the chat binding to show recent messages or hold it to type.\n- [IMPROVED] Free Roam and minimized race-room chat show message times in the Vita’s configured time zone.\n- [CHANGED] Moved Free Roam join and leave notices to the bottom centre.\n- [FIXED] Muted audio from skipped intro videos and the brief menu transition on returning from a race to Free Roam.\n- [FIXED] Removed unnecessary numeric suffixes from uncontested online names and preserved their ranking records.\n- [CHANGED] Disabled the post-race Restart shortcut that could interrupt the connection."
-  },
-  {
     "id": "oz",
     "tid": "OZ0000001",
     "n": "Castle of Illusion",
@@ -2778,64 +2904,6 @@
     "ic": "https://archive.org/download/monster-hunter-tri-ps-vita/icon0.png",
     "ss": [
       "https://archive.org/download/monster-hunter-tri-ps-vita/shot0.png"
-    ]
-  },
-  {
-    "id": "psp2xmb",
-    "tid": "PSP2XMB",
-    "n": "psp2xmb",
-    "d": "The XMB as your PS Vita's home screen. A taiHEN plugin for 3.65 Enso.",
-    "ld": "psp2xmb is a taiHEN plugin that turns the LiveArea home screen into a full PS3-style XMB: categories across, your games and apps down, the wave rolling behind it all. It runs inside SceShell itself, so it's always there when you press PS, and Sony's system still runs everything under it.",
-    "aids": [
-      "originalflava"
-    ],
-    "cid": "customization",
-    "sids": [
-      "bubbles",
-      "livearea",
-      "interface"
-    ],
-    "v": "0.1",
-    "vd": "2026-12-10",
-    "req": "psp2xmb works nicely with NoLockScreen (ur0:tai/nolockscreen.suprx): wake the Vita and you land straight on the XMB.",
-    "sz": 179200,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Plugin",
-        "n": "psp2xmb.suprx",
-        "u": "https://github.com/originalflava/psp2xmb/releases/download/v0.1/psp2xmb.suprx",
-        "sz": 105077,
-        "xp": "ur0:tai/",
-        "sec": "*main",
-        "ln": "ur0:tai/psp2xmb.suprx",
-        "rq": true
-      },
-      {
-        "t": "Plugin",
-        "n": "psp2xmb.rco",
-        "u": "https://github.com/originalflava/psp2xmb/releases/download/v0.1/psp2xmb.rco",
-        "sz": 29984,
-        "xp": "ur0:tai",
-        "sec": "none",
-        "rq": true
-      },
-      {
-        "t": "Data Files",
-        "n": "Icons and Sounds",
-        "u": "https://github.com/originalflava/psp2xmb/releases/download/v0.1/psp2xmb-data-v0.1.zip",
-        "sz": 56912,
-        "xp": "ur0:data/",
-        "ips": [
-          "psp2xmb/icons",
-          "psp2xmb/sounds"
-        ]
-      }
-    ],
-    "ic": "https://github.com/originalflava/psp2xmb/blob/b940d9e40ac3b4b9957a885f2ab8ca2a775932ce/22068.png",
-    "ss": [
-      "https://github.com/originalflava/psp2xmb/blob/b940d9e40ac3b4b9957a885f2ab8ca2a775932ce/docs/screenshots/xmb_settings.png",
-      "https://github.com/originalflava/psp2xmb/blob/b940d9e40ac3b4b9957a885f2ab8ca2a775932ce/docs/screenshots/xmb_utilities.png"
     ]
   },
   {

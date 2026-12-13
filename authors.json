@@ -5118,6 +5118,21 @@
     "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
   },
   {
+    "id": "hypnomalice",
+    "n": "hypnomalice",
+    "av": "https://github.com/hypnomalice.png",
+    "b": "a loser who did some things",
+    "l": [
+      {
+        "t": "GitHub",
+        "n": "GitHub",
+        "u": "https://github.com/hypnomalice",
+        "rec": true
+      }
+    ],
+    "ic": "https://github.com/hypnomalice.png"
+  },
+  {
     "id": "iamcco",
     "n": "iamcco",
     "av": "https://github.com/unveroleone.png",
