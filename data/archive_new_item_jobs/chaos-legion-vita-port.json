@@ -1,0 +1,74 @@
+{
+  "app_id": "chaos-legion-vita-port",
+  "identifier": "psvitaalive-chaos-legion-vita-port",
+  "source_url": "https://github.com/dtwnkhung/chaos-legion-vita-port/releases/download/v1.2.3/ChaosLegion_CHLG00002.vpk",
+  "files": {
+    "chaos-legion-vita-port v1.2.3.vpk": {
+      "size": 2212125,
+      "md5": "e5f7d1a23f82400be7091bcbd3d84521",
+      "sha256": "bc404109655b1f2f248b8f61a2d165df009ae0e78d7ce335e9717b24e8c7347e"
+    },
+    "icon0.png": {
+      "size": 16872,
+      "md5": "88ce319e83eaf12838d9782d0e0fe29d",
+      "sha256": "f0cca498dbbafaa41f5b2acdebd81d19dfd0dfa2e241fcf1a9834153497aaf41"
+    },
+    "shot_01.png": {
+      "size": 129955,
+      "md5": "52f801540c97283531e19a042e46c639",
+      "sha256": "21c6061be76fcc622564fd16a6adb049d2b77316c8930597b63fdb6ec52e520e"
+    },
+    "shot_02.png": {
+      "size": 462331,
+      "md5": "5a95998a5de5a8db149af59cd4511b59",
+      "sha256": "b2fc91f50c8051bba13e0693dcf78c7a7b92914a42d5871120ff29327bb1a646"
+    },
+    "shot_03.png": {
+      "size": 1029740,
+      "md5": "c2192a38a8f450c4a8e4af211e62cf29",
+      "sha256": "e8658f2443bb5ca9e7f2766c62418f453ad270f9d0a94daae098e2d7fa7b96df"
+    },
+    "shot_04.png": {
+      "size": 672254,
+      "md5": "fece0a915d82d11a53530d38e6685ad3",
+      "sha256": "108b8e04138157dcad5232144725f014a49fe0cdf06235fdc388c7099d7912b6"
+    },
+    "shot_05.png": {
+      "size": 675800,
+      "md5": "e3c87c56c070fbd8df5b3fc0900ac58e",
+      "sha256": "f4a65943b4ea4fcc0a784c320ed538e05f331ea57dde55f1ab0fd869669c4292"
+    },
+    "SOURCES.txt": {
+      "size": 1435,
+      "md5": "89dab73a1626e4aaeaab35f73af724df",
+      "sha256": "2f181eb28fec33ec4128cf5962a586d0015223ea8fa68c820b70024de694d57a"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/chaos-legion-vita-port/f0cca498dbbafaa41f5b2acdebd81d19dfd0dfa2e241fcf1a9834153497aaf41.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/chaos-legion-vita-port/21c6061be76fcc622564fd16a6adb049d2b77316c8930597b63fdb6ec52e520e.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/chaos-legion-vita-port/b2fc91f50c8051bba13e0693dcf78c7a7b92914a42d5871120ff29327bb1a646.png": "shot_02.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/chaos-legion-vita-port/e8658f2443bb5ca9e7f2766c62418f453ad270f9d0a94daae098e2d7fa7b96df.png": "shot_03.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/chaos-legion-vita-port/108b8e04138157dcad5232144725f014a49fe0cdf06235fdc388c7099d7912b6.png": "shot_04.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/chaos-legion-vita-port/f4a65943b4ea4fcc0a784c320ed538e05f331ea57dde55f1ab0fd869669c4292.png": "shot_05.png"
+  },
+  "attempted": [
+    "chaos-legion-vita-port v1.2.3.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-13T07:39:34+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "CHLG00002",
+    "name": "Chaos Legion Vita",
+    "search_title": "Chaos Legion Vita",
+    "version": "1.2.3",
+    "repo": "dtwnkhung/chaos-legion-vita-port",
+    "tag": "v1.2.3",
+    "asset": "ChaosLegion_CHLG00002.vpk",
+    "url": "https://github.com/dtwnkhung/chaos-legion-vita-port/releases/download/v1.2.3/ChaosLegion_CHLG00002.vpk",
+    "size": 2212125,
+    "sha256": "bc404109655b1f2f248b8f61a2d165df009ae0e78d7ce335e9717b24e8c7347e",
+    "creator": "quangnhat249"
+  }
+}
