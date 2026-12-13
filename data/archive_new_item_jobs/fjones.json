@@ -1,0 +1,74 @@
+{
+  "app_id": "fjones",
+  "identifier": "psvitaalive-fjones",
+  "source_url": "https://github.com/axelei/fjones/releases/download/0.4.1/fjones-0.4.1-vita.vpk",
+  "files": {
+    "fjones v0.4.1.vpk": {
+      "size": 16617705,
+      "md5": "e6f4c5dce3cd0a0329a24c667106fb7f",
+      "sha256": "b6d74536d5727973cc353189658de4fa22f0c766cf28346db7192ed008bf96f3"
+    },
+    "icon0.png": {
+      "size": 8026,
+      "md5": "0813374657338ac8d31065b9aaa17cf1",
+      "sha256": "c71856eb79d28a3af74747ec842e7d5530e42de6943fe221db0f2926cdd73007"
+    },
+    "shot_01.png": {
+      "size": 271603,
+      "md5": "3b37087990f5d94926957e682a900f65",
+      "sha256": "66528789d0b4b557c7f96c60e77fb8010e2faafa8c37e00f96a4343baae1d836"
+    },
+    "shot_02.png": {
+      "size": 212070,
+      "md5": "58c36c930faca148aa2cfdcd2d9168f6",
+      "sha256": "b747c5113228a1cdce9f8bbdd5eeaa14ec9e4d92b5b162c806e373fe172749ce"
+    },
+    "shot_03.png": {
+      "size": 267948,
+      "md5": "a3dba9153ebcbc3e95eb10a9ee2d0dca",
+      "sha256": "1d027c916feb3177525f743fd1986f429cbb3edffbcdd94a898a97d597e283cb"
+    },
+    "shot_04.png": {
+      "size": 275133,
+      "md5": "d0c83bde5249ac16325b11245936d8d9",
+      "sha256": "ceb93604afa1ab1590242309e52fa62d4093f5ec09df7f89fa115bc4f734ef26"
+    },
+    "shot_05.png": {
+      "size": 372433,
+      "md5": "6b69c6088d4e1fb3f30a50f0d319f662",
+      "sha256": "9798c5b736c145264c693623b6835f58a129af105dc8561b6d376be7d59b3e44"
+    },
+    "SOURCES.txt": {
+      "size": 1269,
+      "md5": "f82cdb66995bb07d7e8dc59c9fc2277a",
+      "sha256": "6e6f84f36f69ecc73a2c1375ee5b386ce208bcef412240533fce0e6e944521bc"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fjones/c71856eb79d28a3af74747ec842e7d5530e42de6943fe221db0f2926cdd73007.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fjones/66528789d0b4b557c7f96c60e77fb8010e2faafa8c37e00f96a4343baae1d836.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fjones/b747c5113228a1cdce9f8bbdd5eeaa14ec9e4d92b5b162c806e373fe172749ce.png": "shot_02.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fjones/1d027c916feb3177525f743fd1986f429cbb3edffbcdd94a898a97d597e283cb.png": "shot_03.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fjones/ceb93604afa1ab1590242309e52fa62d4093f5ec09df7f89fa115bc4f734ef26.png": "shot_04.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fjones/9798c5b736c145264c693623b6835f58a129af105dc8561b6d376be7d59b3e44.png": "shot_05.png"
+  },
+  "attempted": [
+    "fjones v0.4.1.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-13T15:55:27+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "FJNS00001",
+    "name": "Frankie Jones 3D",
+    "search_title": "Frankie Jones 3D",
+    "version": "0.4.1",
+    "repo": "axelei/fjones",
+    "tag": "0.4.1",
+    "asset": "fjones-0.4.1-vita.vpk",
+    "url": "https://github.com/axelei/fjones/releases/download/0.4.1/fjones-0.4.1-vita.vpk",
+    "size": 16617705,
+    "sha256": "b6d74536d5727973cc353189658de4fa22f0c766cf28346db7192ed008bf96f3",
+    "creator": "Krusher"
+  }
+}
