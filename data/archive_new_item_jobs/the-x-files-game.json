@@ -35,7 +35,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/the-x-files-game/bb21a143c4ec4ceebb10cccc799b9bba86edc1c710ce6178e9cb837b2c079353.png": "shot_02.png"
   },
   "attempted": [
-    "the-x-files-game v0.5.0.vpk"
+    "the-x-files-game v0.5.0.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-13T21:14:10+00:00",
