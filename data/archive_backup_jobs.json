@@ -48,18 +48,6 @@
       "title_id": "NFSCVITA0",
       "sha256": "c82ee0e7ef9590a7234ceff25a6a2c071f18598856b089ff93650eb37ba67458",
       "md5": "d9766eceb0a7455d7bf030cb30a27f22"
-    },
-    "umd-player": {
-      "version": "1.1.0",
-      "source_url": "https://github.com/xesf/umd-player/releases/download/v1.1.0/umdplayer-v1.1.0.vpk",
-      "archive_identifier": "psvitaalive-umd-player",
-      "filename": "umd-player v1.1.0.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-13T00:39:44+00:00",
-      "size_bytes": 1162357,
-      "title_id": "UMDP00001",
-      "sha256": "8a3fa079a8df2958f6bcf76502fab06b6bb7d478bb1e067672375c8f0d52d9b1",
-      "md5": "f44631d88fdaab4c1e2ba6c38cac9315"
     }
   },
   "superseded": {
