@@ -1,0 +1,40 @@
+{
+  "id": "grabatron-vita",
+  "tid": "GRABV0001",
+  "n": "Grabatron Vita",
+  "d": "A native PS Vita port of Future Games of London’s *Grabatron* 1.5.5. Pilot the UFO with the left stick and use the claw to pick up and throw anything from farm animals to trucks.",
+  "ld": "A native PS Vita port of Future Games of London’s *Grabatron* 1.5.5. Pilot the UFO with the left stick and use the claw to pick up and throw anything from farm animals to trucks.",
+  "aids": [
+    "sanciopanza88"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- Install Grabatron-Vita-0.1.vpk with VitaShell. All game data is included. Select Touch at first launch. Use the left stick to fly, Cross to grab and R for the secondary action.\n- This package updates earlier GRABV0001 test builds in place. Saves stay in ux0:data/grabatron/. The port targets 60 FPS. Busy scenes can drop below that target.",
+  "st": "Archive",
+  "v": "0.1",
+  "vd": "2026-12-13",
+  "sz": 38495574,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/grabatron-vita/94094c16edfb12e749d18e10f68a36895ff7818d3242770938bf1b3add54461b.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/grabatron-vita/0dd2626c3d324555a6e093460ee7fea014989afc558816b3e0b402a24fa0a5f6.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1494502538",
+  "su": "https://github.com/SancioPanza88/grabatron-vita",
+  "rp": "https://github.com/SancioPanza88/grabatron-vita/releases/tag/0.1",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/SancioPanza88/grabatron-vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/SancioPanza88/grabatron-vita/releases/download/0.1/Grabatron-Vita-0.1.vpk",
+      "rec": true
+    }
+  ]
+}

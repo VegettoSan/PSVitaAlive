@@ -1,0 +1,41 @@
+{
+  "id": "dinosaurplanetrecomp-vita",
+  "tid": "DPRC00001",
+  "n": "Dinosaur Planet",
+  "d": "Unofficial PS Vita port of Dinosaur Planet: Recompiled, made with AI assistance; not affiliated with the upstream project",
+  "ld": "An unofficial PS Vita port of Dinosaur Planet: Recompiled, the static recompilation of Rare's unreleased Dinosaur Planet (the December 2000 Nintendo 64 prototype). It runs the game natively on the Vita at 960x544, with 60 fps output, PS Vita button prompts and controls made for the Vita.",
+  "aids": [
+    "vitaslop"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- included: you need your own ROM.\n- Install: install the VPK with VitaShell (unsafe homebrew on), have ur0:data/libshacccg.suprx (run ShaRKF00D once),\n- copy your ROM (the December 2000 prototype, unmodified) to ux0:data/DinosaurPlanetRecomp/baserom.z64, and start the\n- No game data is included. You need your own copy of the game's ROM.\n- A PS Vita that runs homebrew (HENkaku, h-encore or Enso), with VitaShell or another way to install VPKs. (PS TV and\n- Unsafe homebrew allowed: Settings > HENkaku Settings > Enable Unsafe Homebrew. The game loads the system's\n- extracts its own. Install and run ShaRKF00D once and it puts the file at ur0:data/libshacccg.suprx.\n- (ur0:data/external/libshacccg.suprx works too.) Many homebrew ports need it, so you may have it already.\n- Free space on ux0:: about 65 MB besides your ROM (the game keeps its own 64 MB copy of it; settings, saves and\n- Copy your ROM to ux0:data/DinosaurPlanetRecomp/baserom.z64. The name must be exactly baserom.z64, whatever\n- byte order the dump is in. If the ROM came zipped, extract it first. (The folder is made the first time the game\n- Couldn't store the ROM: the game couldn't write its copy of the ROM, or couldn't read it back intact (usually",
+  "st": "Archive",
+  "v": "0.8.0",
+  "vd": "2026-11-21",
+  "sz": 9648512,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dinosaurplanetrecomp-vita/40ab25907f3ee37a19c15c9fea09f32e7272d279bd8eaa2df8520809b1667971.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dinosaurplanetrecomp-vita/d407077c1a1ee3c003f66e4fc0be2ef227aa708e097e99212019c2961a612696.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dinosaurplanetrecomp-vita/015aed10aac72ea22dcc260245a4414afc7baedd0b055dadefdce516dc13e594.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1467040855",
+  "su": "https://github.com/vitaslop/DinosaurPlanetRecomp-Vita",
+  "rp": "https://github.com/vitaslop/DinosaurPlanetRecomp-Vita/releases/tag/v0.8.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/vitaslop/DinosaurPlanetRecomp-Vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/vitaslop/DinosaurPlanetRecomp-Vita/releases/download/v0.8.0/DinosaurPlanetVita-v0.8.0.vpk",
+      "rec": true
+    }
+  ]
+}
