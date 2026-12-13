@@ -13,9 +13,9 @@
   ],
   "req": "- libshacccg.suprx at ur0:data/libshacccg.suprx, which vitaGL needs to\n- Copy your disc image to ux0:data/dothack/infection.iso with VitaShell",
   "st": "Archive",
-  "v": "0.0.2",
+  "v": "0.0.4",
   "vd": "2026-12-12",
-  "sz": 7744533,
+  "sz": 7772265,
   "ic": "https://archive.org/download/psvitaalive-vita-dot-hack-imoq/icon0.png",
   "ss": [
     "https://archive.org/download/psvitaalive-vita-dot-hack-imoq/shot_01.png",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-vita-dot-hack-imoq/vita-dot-hack-imoq%20v0.0.2.vpk",
+      "u": "https://github.com/Palidino/vita-dot-hack-imoq/releases/download/v0.0.4/Infection.vpk",
       "rec": true
     }
   ]
