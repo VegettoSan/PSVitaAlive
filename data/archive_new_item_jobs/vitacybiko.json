@@ -1,0 +1,50 @@
+{
+  "app_id": "vitacybiko",
+  "identifier": "psvitaalive-vitacybiko",
+  "source_url": "https://github.com/TheGh0stShip/VitaCybiko/releases/download/v0.1.17-preview/VitaCybiko.vpk",
+  "files": {
+    "vitacybiko v0.1.17-preview.vpk": {
+      "size": 966729,
+      "md5": "f4dae8391a387e69068c29907d6e04f7",
+      "sha256": "dccacfd58ae84abd1dba5c236d6710bff2339aeeaa665b972c689dd586b1676b"
+    },
+    "icon0.png": {
+      "size": 12818,
+      "md5": "7146388bbb126721014cfab92f6878c8",
+      "sha256": "3657ff9d47249bc3db3f07a1608a84799781de703df31667bca50af7dcadc182"
+    },
+    "shot_01.png": {
+      "size": 128293,
+      "md5": "e124cd5696a7095fbce77737b072b289",
+      "sha256": "fb5ad904de29ade246dec0abb4832f57196f68a0ee54208ca5b9d9a847b35079"
+    },
+    "SOURCES.txt": {
+      "size": 687,
+      "md5": "f58cb41f36317ea34c5225154ff8a4ae",
+      "sha256": "9aae573422f2b8da40fea3ef7c1327facb655a735c47c0ccc56e95ea2b7d8950"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitacybiko/3657ff9d47249bc3db3f07a1608a84799781de703df31667bca50af7dcadc182.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitacybiko/fb5ad904de29ade246dec0abb4832f57196f68a0ee54208ca5b9d9a847b35079.png": "shot_01.png"
+  },
+  "attempted": [
+    "vitacybiko v0.1.17-preview.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-13T00:28:57+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "VCYB00001",
+    "name": "VitaCybiko 01.17",
+    "search_title": "VitaCybiko 01.17",
+    "version": "0.1.17-preview",
+    "repo": "TheGh0stShip/VitaCybiko",
+    "tag": "v0.1.17-preview",
+    "asset": "VitaCybiko.vpk",
+    "url": "https://github.com/TheGh0stShip/VitaCybiko/releases/download/v0.1.17-preview/VitaCybiko.vpk",
+    "size": 966729,
+    "sha256": "dccacfd58ae84abd1dba5c236d6710bff2339aeeaa665b972c689dd586b1676b",
+    "creator": "TheGh0stShip"
+  }
+}
