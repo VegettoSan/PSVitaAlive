@@ -16,12 +16,12 @@
   "v": "0.5.2",
   "vd": "2026-12-12",
   "sz": 10062722,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/modernflow/f0a2d1fc944393b1deee29dc5f53b72efac3820459d9903b30a38e2cab1215e5.png",
+  "ic": "https://archive.org/download/psvitaalive-modernflow/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/modernflow/ae6da55495bb435cd17a2df095e6ef20112a64212ae0500516e293d98954e087.jpg",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/modernflow/d42059b373b2f7e1c1f543c42330672e75c770a433b38cd76ae81a746c19eef7.jpg",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/modernflow/a187ffb9e7436d86f08bf663d6150ce44191770c8aa87225875628711bc21e02.jpg",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/modernflow/580ad1649b278eeed45e939da6f8fc8df938892cdb1e0adf046b748d4982d5e6.jpg"
+    "https://archive.org/download/psvitaalive-modernflow/shot_01.jpg",
+    "https://archive.org/download/psvitaalive-modernflow/shot_02.jpg",
+    "https://archive.org/download/psvitaalive-modernflow/shot_03.jpg",
+    "https://archive.org/download/psvitaalive-modernflow/shot_04.jpg"
   ],
   "sn": "Orbit",
   "si": "gh:1491681531",
@@ -36,7 +36,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/Eurycake/Modernflow/releases/download/v0.5.2/ModernFlow.v0.5.2.vpk",
+      "u": "https://archive.org/download/psvitaalive-modernflow/modernflow%20v0.5.2.vpk",
       "rec": true
     }
   ]
