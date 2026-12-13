@@ -1335,6 +1335,9 @@
     "FNAF40001": {
       "version": "v.0.1.0"
     },
+    "FNAF40004": {
+      "version": "1.0.0"
+    },
     "FNAFSCN01": {
       "version": "1.0.9"
     },
@@ -2652,6 +2655,9 @@
     "PAUSEGAME": {
       "version": "v.1.0"
     },
+    "PBPIN6610": {
+      "version": "1.1"
+    },
     "PCEXHUMED": {
       "version": "v.1.0"
     },
@@ -3657,6 +3663,9 @@
     "SNEK00001": {
       "version": "v.1.2.0"
     },
+    "SNTA00001": {
+      "version": "1.01"
+    },
     "SOCD00001": {
       "version": "v.0.2 Alpha"
     },
@@ -4176,6 +4185,9 @@
     "VCTR00001": {
       "version": "1.0.0"
     },
+    "VCYB00001": {
+      "version": "0.1.17-preview"
+    },
     "VDAY00001": {
       "version": "0.10.34"
     },
@@ -4262,6 +4274,9 @@
     },
     "VIT000001": {
       "version": "1.1"
+    },
+    "VITA00001": {
+      "version": "1.0.0"
     },
     "VITABOOKS": {
       "version": "v.1.0"
@@ -4484,6 +4499,9 @@
     },
     "VTASKETCH": {
       "version": "v.1.0"
+    },
+    "VTBK00001": {
+      "version": "1.05"
     },
     "VTBX00001": {
       "version": "03.10"
