@@ -1,0 +1,56 @@
+{
+  "app_id": "nakedclusters",
+  "identifier": "psvitaalive-nakedclusters",
+  "source_url": "https://github.com/Yoti/NakedClusters/releases/download/v0.1/Naked_Clusters.vpk",
+  "files": {
+    "nakedclusters v0.1-preview.vpk": {
+      "size": 824207,
+      "md5": "fddb43b5d1276337aaf954f0062fb8a9",
+      "sha256": "970847869cfaa3a462168505e32f37babeb3c57710f0a183c3b93ddffd6f618d"
+    },
+    "icon0.png": {
+      "size": 15781,
+      "md5": "535f46ea986d05f2ca4a7fc925597ebc",
+      "sha256": "e984967703a478e61d67c80c0b13de01072dd0ba1fe606ef75b3e173012aeb7a"
+    },
+    "shot_01.png": {
+      "size": 332158,
+      "md5": "10a5cdf5815a57da7368ba534062d4cb",
+      "sha256": "9de89ed208272a98e6de55ae778ae4d460d2b9efc5b6305f37897eded19aaff1"
+    },
+    "shot_02.png": {
+      "size": 268426,
+      "md5": "79348b7290629c99cdb4b42b1de4f016",
+      "sha256": "633cfd8ffeab282f8a423179741c221b010104e2efcf8f68ab72e7099dde3d70"
+    },
+    "SOURCES.txt": {
+      "size": 808,
+      "md5": "2d937f871d9d75d86e26ff26b862a2cc",
+      "sha256": "34f703827b16bca1890ee5bc763e6568c35c7288ff75c053a1b2cbecdcad68b5"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nakedclusters/e984967703a478e61d67c80c0b13de01072dd0ba1fe606ef75b3e173012aeb7a.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nakedclusters/9de89ed208272a98e6de55ae778ae4d460d2b9efc5b6305f37897eded19aaff1.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nakedclusters/633cfd8ffeab282f8a423179741c221b010104e2efcf8f68ab72e7099dde3d70.png": "shot_02.png"
+  },
+  "attempted": [
+    "nakedclusters v0.1-preview.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-13T15:57:05+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "NKDCLSTRS",
+    "name": "Naked Clusters",
+    "search_title": "Naked Clusters",
+    "version": "0.1-preview",
+    "repo": "Yoti/NakedClusters",
+    "tag": "v0.1",
+    "asset": "Naked_Clusters.vpk",
+    "url": "https://github.com/Yoti/NakedClusters/releases/download/v0.1/Naked_Clusters.vpk",
+    "size": 824207,
+    "sha256": "970847869cfaa3a462168505e32f37babeb3c57710f0a183c3b93ddffd6f618d",
+    "creator": "Yoti"
+  }
+}
