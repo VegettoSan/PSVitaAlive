@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitavault-backup-utility/bca740b096409f7dcb366839783b60154a78941ae1b74b003b397b44b1efced5.png": "shot_01.png"
   },
   "attempted": [
-    "vitavault-backup-utility v1.05.vpk"
+    "vitavault-backup-utility v1.05.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-13T00:30:33+00:00",
