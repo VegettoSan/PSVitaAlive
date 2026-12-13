@@ -13,9 +13,9 @@
   ],
   "req": "- no data",
   "st": "Archive",
-  "v": "02.00",
+  "v": "02.10",
   "vd": "2026-12-13",
-  "sz": 10637283,
+  "sz": 31774959,
   "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/princesse-lila/f57cb1286566b682b133dc013382d5dbdb4a2a52d5b436eaf0f31e6920935f58.png",
   "ss": [
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/princesse-lila/c8bf1677b40d832c5266f0624f52346bab4f466057a8cdc4eeaf907ae590c2ec.png"
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/Hoopshaker/princesse-lila/releases/download/v02.00/princesse-02.00.vpk",
+      "u": "https://github.com/Hoopshaker/princesse-lila/releases/download/v02.10/princesse-02.10.vpk",
       "rec": true
     }
   ]
