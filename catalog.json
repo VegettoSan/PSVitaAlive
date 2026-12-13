@@ -57,13 +57,13 @@
     "v": "1.2.3",
     "vd": "2026-12-13",
     "sz": 2212125,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/chaos-legion-vita-port/f0cca498dbbafaa41f5b2acdebd81d19dfd0dfa2e241fcf1a9834153497aaf41.png",
+    "ic": "https://archive.org/download/psvitaalive-chaos-legion-vita-port/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/chaos-legion-vita-port/21c6061be76fcc622564fd16a6adb049d2b77316c8930597b63fdb6ec52e520e.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/chaos-legion-vita-port/b2fc91f50c8051bba13e0693dcf78c7a7b92914a42d5871120ff29327bb1a646.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/chaos-legion-vita-port/e8658f2443bb5ca9e7f2766c62418f453ad270f9d0a94daae098e2d7fa7b96df.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/chaos-legion-vita-port/108b8e04138157dcad5232144725f014a49fe0cdf06235fdc388c7099d7912b6.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/chaos-legion-vita-port/f4a65943b4ea4fcc0a784c320ed538e05f331ea57dde55f1ab0fd869669c4292.png"
+      "https://archive.org/download/psvitaalive-chaos-legion-vita-port/shot_01.png",
+      "https://archive.org/download/psvitaalive-chaos-legion-vita-port/shot_02.png",
+      "https://archive.org/download/psvitaalive-chaos-legion-vita-port/shot_03.png",
+      "https://archive.org/download/psvitaalive-chaos-legion-vita-port/shot_04.png",
+      "https://archive.org/download/psvitaalive-chaos-legion-vita-port/shot_05.png"
     ],
     "sn": "Orbit",
     "si": "gh:1466499594",
@@ -78,7 +78,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/dtwnkhung/chaos-legion-vita-port/releases/download/v1.2.3/ChaosLegion_CHLG00002.vpk",
+        "u": "https://archive.org/download/psvitaalive-chaos-legion-vita-port/chaos-legion-vita-port%20v1.2.3.vpk",
         "rec": true
       }
     ]
@@ -108,7 +108,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Ater-Solis/Deus_Ex_GXM/releases/download/1.03/DXV.vpk",
+        "u": "https://archive.org/download/psvitaalive-deus-ex-gxm/deus-ex-gxm%20v1.03.vpk",
         "sz": 2752411,
         "rec": true
       }
@@ -152,7 +152,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/noxgp/fnaf2_ps_vita/releases/download/v1.0.5/FNaF2_Vita_v1.0.5.vpk",
+        "u": "https://archive.org/download/psvitaalive-fnaf2-ps-vita/fnaf2-ps-vita%20v1.0.5.vpk",
         "rec": true
       },
       {
@@ -202,7 +202,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/noxgp/fnaf3_ps_vita/releases/download/v1.0.5/FNaF3_Vita_v1.0.5.vpk",
+        "u": "https://archive.org/download/psvitaalive-fnaf3-ps-vita/fnaf3-ps-vita%20v1.0.5.vpk",
         "rec": true
       },
       {
@@ -241,7 +241,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/noxgp/fnaf4_ps_vita/releases/download/v1.0.1/FNaF4_Vita_v1.0.1.vpk",
+        "u": "https://archive.org/download/psvitaalive-fnaf4-ps-vita/fnaf4-ps-vita%20v1.0.1.vpk",
         "rec": true
       },
       {
@@ -496,7 +496,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/CBOC-Vita-Lab/galaxy-vita/releases/download/v3.1.2/Galaxy-Vita.vpk",
+        "u": "https://archive.org/download/smg-vita/super-mario-galaxy%20v3.1.2.vpk",
         "sz": 13719893,
         "rec": true
       },
@@ -646,7 +646,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/jimbob4000/Vita-Return-to-Launcher/releases/download/v1.2.0/ReturnToLauncher-1.2.0.vpk",
+        "u": "https://archive.org/download/psvitaalive-vita-return-to-launcher/vita-return-to-launcher%20v1.2.0.vpk",
         "rec": true
       }
     ]
