@@ -16,9 +16,9 @@
   "v": "1.0.0",
   "vd": "2026-10-04",
   "sz": 2038030,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitachipschallenge/abe811f86c3a94c3076886f450b54976edfe98fa14ea3ca24163d69408537cd0.png",
+  "ic": "https://archive.org/download/psvitaalive-vitachipschallenge/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitachipschallenge/382eb20f77c093e0ea872ca3e241d776ddfd072fc45ab8bd1f95c6d85d226128.png"
+    "https://archive.org/download/psvitaalive-vitachipschallenge/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:1390037750",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/TheGh0stShip/VitaChipsChallenge/releases/download/v1.0.0/VitaChipsChallenge.vpk",
+      "u": "https://archive.org/download/psvitaalive-vitachipschallenge/vitachipschallenge%20v1.0.0.vpk",
       "rec": true
     }
   ]
