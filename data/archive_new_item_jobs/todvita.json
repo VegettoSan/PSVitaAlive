@@ -1,0 +1,37 @@
+{
+  "app_id": "todvita",
+  "identifier": "psvitaalive-todvita",
+  "source_url": "https://github.com/andry90120/TODVita/releases/download/v1.0/TODR.vpk",
+  "files": {
+    "todvita v1.0.vpk": {
+      "size": 12691027,
+      "md5": "d1512b880413100ab579e6a460e109c1",
+      "sha256": "bc88fab19c3d437c34bdd3f944578947d6c40605ae92684f07365ee482988280"
+    },
+    "SOURCES.txt": {
+      "size": 296,
+      "md5": "a437246673a45d61b31a1365c5f45b41",
+      "sha256": "437a7aafc95b16234d09f1a60b101c42a2ce72d7789b47dcf7bfc185c886c1a9"
+    }
+  },
+  "media": {},
+  "attempted": [
+    "todvita v1.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-13T01:33:59+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "TODR00002",
+    "name": "Total Overdose",
+    "search_title": "Total Overdose",
+    "version": "1.0",
+    "repo": "andry90120/TODVita",
+    "tag": "v1.0",
+    "asset": "TODR.vpk",
+    "url": "https://github.com/andry90120/TODVita/releases/download/v1.0/TODR.vpk",
+    "size": 12691027,
+    "sha256": "bc88fab19c3d437c34bdd3f944578947d6c40605ae92684f07365ee482988280",
+    "creator": "a.ndelo"
+  }
+}
