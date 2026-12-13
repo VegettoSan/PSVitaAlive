@@ -16,9 +16,9 @@
   "v": "1.0",
   "vd": "2026-11-03",
   "sz": 5933539,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mystwarr-vita/15ae86d24ca09724daa514d4688da8ed690efd3247dbfacddcc2307e48dbfa76.png",
+  "ic": "https://archive.org/download/psvitaalive-mystwarr-vita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mystwarr-vita/134d692158f7defa95dc81692385a44e0edbe9de4a07bac304cd1b5b59dcdfa3.png"
+    "https://archive.org/download/psvitaalive-mystwarr-vita/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:1444858218",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/Tobic-99/mystwarr-vita/releases/download/1.0/mystwarr.vpk",
+      "u": "https://archive.org/download/psvitaalive-mystwarr-vita/mystwarr-vita%20v1.0.vpk",
       "rec": true
     }
   ]
