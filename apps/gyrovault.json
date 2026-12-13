@@ -17,9 +17,9 @@
   "v": "3.0.0",
   "vd": "2026-09-16",
   "sz": 1909477,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gyrovault/ad6e96241b5321fe175f64134a79d14cc644cb542238e8aba1e4bc621702486b.png",
+  "ic": "https://archive.org/download/psvitaalive-gyrovault/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gyrovault/5aa843ff65463e114ec300f6c8bca061a07234e18320608a043fdc9c09e170d4.png"
+    "https://archive.org/download/psvitaalive-gyrovault/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:1371565523",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/stevenjc2009-byte/gyrovault/releases/download/v3.0.0/gyrovault.vpk",
+      "u": "https://archive.org/download/psvitaalive-gyrovault/gyrovault%20v3.0.0.vpk",
       "rec": true
     }
   ]
