@@ -16,9 +16,9 @@
   "v": "1.0",
   "vd": "2026-12-08",
   "sz": 1040107,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/inthunt-vita/10a3a1f125fec5cdb3c8c7c3f55a6210531fa522dccc42d3f545af7fe9c645d1.png",
+  "ic": "https://archive.org/download/psvitaalive-inthunt-vita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/inthunt-vita/89d5180ae68e301eaf7f02cf5d2a1ffa20baf22c54a8224b4a28dca4f36dd134.png"
+    "https://archive.org/download/psvitaalive-inthunt-vita/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:1488044783",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/Tobic-99/inthunt-vita/releases/download/1.0/inthunt.vpk",
+      "u": "https://archive.org/download/psvitaalive-inthunt-vita/inthunt-vita%20v1.0.vpk",
       "rec": true
     }
   ]
