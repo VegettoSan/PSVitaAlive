@@ -1,0 +1,56 @@
+{
+  "app_id": "easy-power-refresh",
+  "identifier": "psvitaalive-easy-power-refresh",
+  "source_url": "https://github.com/ONElua/Easy-Power-Refresh/releases/download/2.01/Easy-Power-Refresh.vpk",
+  "files": {
+    "easy-power-refresh v2.01.vpk": {
+      "size": 2422281,
+      "md5": "59b3292c0e265e9612b9108c4db787ca",
+      "sha256": "d93a0ff5019a688c3d68be4f99b54b68a1cdf88a3b9f23893682f01e6f1391eb"
+    },
+    "icon0.png": {
+      "size": 6407,
+      "md5": "c335ff3c1f96e47a41c967084f72d5fa",
+      "sha256": "ebaaeae45c7b99bc9ddc417c0b241216416a1a966cb426b596bcace3082d7661"
+    },
+    "shot_01.png": {
+      "size": 104301,
+      "md5": "3e569f929f49fdee9d1be2b62043db3e",
+      "sha256": "7e38d782042abb7df404fdcdc54d45ef2e86d0a3d333e89f09426d59e876328f"
+    },
+    "shot_02.png": {
+      "size": 101785,
+      "md5": "c4aedf41f54fce697db74a0ada2ce269",
+      "sha256": "b0e670271796af268a14f571e108b1b681c46cbdc44a2fd7670512c8f3fbae5b"
+    },
+    "SOURCES.txt": {
+      "size": 854,
+      "md5": "0906a58715b4dfff499fef015a2589e6",
+      "sha256": "afa6865b9507e77e8f68560486060062dd939ee219a36cd38beb8f20824cafe3"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/easy-power-refresh/ebaaeae45c7b99bc9ddc417c0b241216416a1a966cb426b596bcace3082d7661.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/easy-power-refresh/7e38d782042abb7df404fdcdc54d45ef2e86d0a3d333e89f09426d59e876328f.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/easy-power-refresh/b0e670271796af268a14f571e108b1b681c46cbdc44a2fd7670512c8f3fbae5b.png": "shot_02.png"
+  },
+  "attempted": [
+    "easy-power-refresh v2.01.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-13T01:55:12+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "APWRFRESH",
+    "name": "Easy Power Refresh",
+    "search_title": "Easy Power Refresh",
+    "version": "2.01",
+    "repo": "ONElua/Easy-Power-Refresh",
+    "tag": "2.01",
+    "asset": "Easy-Power-Refresh.vpk",
+    "url": "https://github.com/ONElua/Easy-Power-Refresh/releases/download/2.01/Easy-Power-Refresh.vpk",
+    "size": 2422281,
+    "sha256": "d93a0ff5019a688c3d68be4f99b54b68a1cdf88a3b9f23893682f01e6f1391eb",
+    "creator": "OneLua"
+  }
+}
