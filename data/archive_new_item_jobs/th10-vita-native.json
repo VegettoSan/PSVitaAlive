@@ -23,7 +23,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/th10-vita-native/2dbc9985e1461944e01ddc9c04a678992c6df6eb07358102b39ff654aca162f9.png": "icon0.png"
   },
   "attempted": [
-    "th10-vita-native v1.0.0.vpk"
+    "th10-vita-native v1.0.0.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-13T01:32:44+00:00",
