@@ -1,37 +1,44 @@
 {
   "app_id": "todvita",
   "identifier": "psvitaalive-todvita",
-  "source_url": "https://github.com/andry90120/TODVita/releases/download/v1.0/TODR.vpk",
+  "source_url": "https://github.com/andry90120/TODVita/releases/download/v1.0.1/TODR.vpk",
   "files": {
-    "todvita v1.0.vpk": {
-      "size": 12691027,
-      "md5": "d1512b880413100ab579e6a460e109c1",
-      "sha256": "bc88fab19c3d437c34bdd3f944578947d6c40605ae92684f07365ee482988280"
+    "todvita v1.0.1.vpk": {
+      "size": 13285861,
+      "md5": "4d3525c94b367df6d23c38b38c939de6",
+      "sha256": "2305a5c082e6e195924dc8a7087bc921a55caf916fe86cbcb73efcea76508ec3"
     },
     "SOURCES.txt": {
-      "size": 296,
-      "md5": "a437246673a45d61b31a1365c5f45b41",
-      "sha256": "437a7aafc95b16234d09f1a60b101c42a2ce72d7789b47dcf7bfc185c886c1a9"
+      "size": 302,
+      "md5": "818db7333eb5d6b0a033d3a05a03e16c",
+      "sha256": "7d5074eb07c0212de19263ad7f3d6a3107fe090df6b1310924614fbcf44f94b1"
     }
   },
   "media": {},
   "attempted": [
-    "todvita v1.0.vpk"
+    "todvita v1.0.1.vpk"
   ],
   "status": "CREATING",
-  "created_at": "2026-12-13T01:33:59+00:00",
+  "created_at": "2026-12-13T06:00:59+00:00",
   "source_spec": {
     "automatic": true,
     "title_id": "TODR00002",
     "name": "Total Overdose",
     "search_title": "Total Overdose",
-    "version": "1.0",
+    "version": "1.0.1",
     "repo": "andry90120/TODVita",
-    "tag": "v1.0",
+    "tag": "v1.0.1",
     "asset": "TODR.vpk",
-    "url": "https://github.com/andry90120/TODVita/releases/download/v1.0/TODR.vpk",
-    "size": 12691027,
-    "sha256": "bc88fab19c3d437c34bdd3f944578947d6c40605ae92684f07365ee482988280",
+    "url": "https://github.com/andry90120/TODVita/releases/download/v1.0.1/TODR.vpk",
+    "size": 13285861,
+    "sha256": "2305a5c082e6e195924dc8a7087bc921a55caf916fe86cbcb73efcea76508ec3",
     "creator": "a.ndelo"
+  },
+  "previous_first_uploads": {
+    "todvita v1.0.vpk": {
+      "size": 12691027,
+      "md5": "d1512b880413100ab579e6a460e109c1",
+      "sha256": "bc88fab19c3d437c34bdd3f944578947d6c40605ae92684f07365ee482988280"
+    }
   }
 }
