@@ -685,7 +685,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/xesf/umd-player/releases/download/v1.1.1/umdplayer-v1.1.1.vpk",
+        "u": "https://archive.org/download/psvitaalive-umd-player/umd-player%20v1.1.1.vpk",
         "rec": true
       }
     ]
@@ -809,7 +809,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Reyanon/VitaSim/releases/download/v1.0.0/VitaSim_v1.0.0.vpk",
+        "u": "https://archive.org/download/psvitaalive-vitasim/vitasim%20v1.0.0.vpk",
         "rec": true
       }
     ]
@@ -3429,9 +3429,9 @@
     "v": "0.6.2",
     "vd": "2026-12-08",
     "sz": 464079,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ignition/9a1cf14fe1b5d8c0355c32620ae38c1ebb22a37d166b3171b8de6cdbba57c626.png",
+    "ic": "https://archive.org/download/psvitaalive-ignition/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ignition/4664697e5b0a7ffbbccbde2fbe588e95a7550c1fdcbcaed434b460e979fd899e.png"
+      "https://archive.org/download/psvitaalive-ignition/shot_01.png"
     ],
     "sn": "Orbit",
     "si": "gh:1431572867",
@@ -3446,7 +3446,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/xesf/ignition/releases/download/v0.6.2/ignition-vita-v0.6.2.vpk",
+        "u": "https://archive.org/download/psvitaalive-ignition/ignition%20v0.6.2.vpk",
         "rec": true
       }
     ]
