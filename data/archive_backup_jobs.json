@@ -84,6 +84,18 @@
       "title_id": "LOTR00002",
       "sha256": "0b32828723ff24c55de10a72975d12af78d82c23487a8f6e21b9b3ce682443c3",
       "md5": "a5e6247349c22b8f34d0aeabf3a7df48"
+    },
+    "santa-s-starlight-dash": {
+      "version": "1.02",
+      "source_url": "https://github.com/theheroGAC/Santa-s-Starlight-Dash/releases/download/1.02/SantaStarlightDash.vpk",
+      "archive_identifier": "psvitaalive-santa-s-starlight-dash",
+      "filename": "santa-s-starlight-dash v1.02.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-13T14:03:55+00:00",
+      "size_bytes": 14537590,
+      "title_id": "SNTA00001",
+      "sha256": "5e4b54a37c2f340fb0f14abc1de27c5a879cd9dbfc2924c6257ac86595e310c7",
+      "md5": "f5808142717f450ac0e488f91a634798"
     }
   },
   "superseded": {
