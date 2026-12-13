@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/tsukihime-vita/fe882210ccf164a9ea3522a73b423dc09a6d0d5285f2d52f8cb74abb26aec143.png": "shot_01.png"
   },
   "attempted": [
-    "tsukihime-vita v1.07.vpk"
+    "tsukihime-vita v1.07.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-13T00:08:48+00:00",
