@@ -17,9 +17,9 @@
   "v": "01.42",
   "vd": "2026-10-10",
   "sz": 877079,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-plex-client/dd9743615da3a2c1d8d58df1e536bce182086b1612764c313b542df750427cbe.png",
+  "ic": "https://archive.org/download/psvitaalive-vita-plex-client/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-plex-client/7deff2b45c3fed5ff8e7034ef4e43a3079b8398da8a6a794787b57ebb2654b72.png"
+    "https://archive.org/download/psvitaalive-vita-plex-client/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:1407096849",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/stevenjc2009-byte/vita-plex-client/releases/download/v01.42/vita-plex-client-01.42.vpk",
+      "u": "https://archive.org/download/psvitaalive-vita-plex-client/vita-plex-client%20v01.42.vpk",
       "rec": true
     }
   ]
