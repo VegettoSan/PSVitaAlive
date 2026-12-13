@@ -16,9 +16,9 @@
   "v": "1.1",
   "vd": "2025-08-15",
   "sz": 32634502,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pbp-6-61-inserter/53e0935e56339f257c6a7ea46ab47cdc6164bab01fd387c2c2be83630d83d440.png",
+  "ic": "https://archive.org/download/psvitaalive-pbp-6-61-inserter/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pbp-6-61-inserter/792aaf0162a8db9d745e848e16b4e31af3f4563083702d558fc5b80dd23d86d9.png"
+    "https://archive.org/download/psvitaalive-pbp-6-61-inserter/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:1038507310",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/theheroGAC/PBP-6.61-Inserter/releases/download/1.1/PSP_PBP_Inserter.vpk",
+      "u": "https://archive.org/download/psvitaalive-pbp-6-61-inserter/pbp-6-61-inserter%20v1.1.vpk",
       "rec": true
     }
   ]
