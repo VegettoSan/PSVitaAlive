@@ -165,6 +165,46 @@
     ]
   },
   {
+    "id": "m-vave-fm1-psvita",
+    "tid": "FMVT00001",
+    "n": "FM-1 Vita",
+    "d": "M-Vave FM-1",
+    "ld": "[]( [](LICENSE) [](docs/plugins.md)",
+    "aids": [
+      "jorgehontoriaj"
+    ],
+    "cid": "plugins",
+    "sids": [
+      "other"
+    ],
+    "req": "- Una PS Vita o PS TV con HENkaku o Ensō (firmware 3.60–3.74).",
+    "st": "Archive",
+    "v": "02.20-preview",
+    "vd": "2026-12-13",
+    "sz": 1073889,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/m-vave-fm1-psvita/9c2422dae66360096dfc51238caacfb3dbf7b1a459db94161f84b49e411a1ef7.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/m-vave-fm1-psvita/717cd5f313ec35a0f3c64631d148037dbd04c40d6cc18b110613424d3e238ed2.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1494823487",
+    "su": "https://github.com/jorgehontoriaj/m-vave-fm1-psvita",
+    "rp": "https://github.com/jorgehontoriaj/m-vave-fm1-psvita/releases/tag/v02.20",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/jorgehontoriaj/m-vave-fm1-psvita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/jorgehontoriaj/m-vave-fm1-psvita/releases/download/v02.20/fm1vita-02.20.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "princesse-lila",
     "tid": "PRLA00001",
     "n": "Princesse Lila",
