@@ -144,6 +144,7 @@ unsigned readPartCount(const std::string& info, std::string& data) {
     if(c=='1') return 1;
     if(c=='2') return 2;
     if(c=='4') return 4;
+    if(c=='6') return 6;
     return 0;
 }
 void scanSaved(UsageSnapshot& snap,bool measureSizes) {
@@ -156,7 +157,7 @@ void scanSaved(UsageSnapshot& snap,bool measureSizes) {
             const std::string info=dir+"/"+name;
             std::string metadata;
             const unsigned count=readPartCount(info, metadata);
-            if(count!=1 && count!=2 && count!=4) continue;
+            if(count!=1 && count!=2 && count!=4 && count!=6) continue;
             const std::string zip=dir+"/"+name.substr(0,name.size()-9);
             std::vector<std::string> paths;
             bool complete=true;
