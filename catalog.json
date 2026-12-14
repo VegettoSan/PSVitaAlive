@@ -496,19 +496,19 @@
     "sz": 10457729,
     "req": "Requires Project Zero (Europe, SLES-50821) and Zero (Japan, SLPS-25074) for the Japanese pack. Install the VPK and choose ONE of the two identical EU + JP servers. Allow 11 GB free if downloading and extracting on the Vita. For manual installation, extract data.zip directly into ux0:data/MikuPan/ and check for IMG_HD.BIN there. For Japanese audio, go to Settings > Special > Japanese Disc > Search and restart the game. Existing compatible EU installations can update the VPK alone. Back up ux0:data/MikuPan/ before removing game data, including saves and albums.",
     "cl": "First public beta for the 25th anniversary of Fatal Frame. Native 960 × 544 rendering, optional gyro aiming, experimental 60 FPS and optional Japanese audio. Tested on PS Vita hardware. The Night 1 hall mirror can slow the game down in both modes. A full playthrough is still pending.",
-    "ic": "https://raw.githubusercontent.com/Anezium/MikuPan-PSVita/media/icon.png",
+    "ic": "https://archive.org/download/psvitaalive-project-zero/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/Anezium/MikuPan-PSVita/media/screenshots/camera-obscura.png",
-      "https://raw.githubusercontent.com/Anezium/MikuPan-PSVita/media/screenshots/himuro.png",
-      "https://raw.githubusercontent.com/Anezium/MikuPan-PSVita/media/screenshots/courtyard.png",
-      "https://raw.githubusercontent.com/Anezium/MikuPan-PSVita/media/screenshots/battle.png",
-      "https://raw.githubusercontent.com/Anezium/MikuPan-PSVita/media/screenshots/armor.png"
+      "https://archive.org/download/psvitaalive-project-zero/shot_01.png",
+      "https://archive.org/download/psvitaalive-project-zero/shot_02.png",
+      "https://archive.org/download/psvitaalive-project-zero/shot_03.png",
+      "https://archive.org/download/psvitaalive-project-zero/shot_04.png",
+      "https://archive.org/download/psvitaalive-project-zero/shot_05.png"
     ],
     "l": [
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Anezium/MikuPan-PSVita/releases/download/v1.00-beta/Project-Zero-EU-25th.vpk",
+        "u": "https://archive.org/download/psvitaalive-project-zero/project-zero%20v1.00-beta.vpk",
         "sz": 10457729,
         "rec": true
       },
@@ -737,19 +737,19 @@
     "sz": 2667222,
     "req": "Requires ur0:data/libshacccg.suprx (install once via ShaRKBR33D if missing) and the uncompressed USA (NTSC-U) Super Monkey Ball 2 GameCube ISO (GM2E8P, disc 0, rev 0; 1,459,978,240 bytes; SHA-1 36902d42ee1ecea8b2144f3aef2c0fc3a62b71da) at ux0:data/SMBITA/game.iso. Allow ~2.5 GB free if downloading and extracting Game Files directly on the Vita. Works at stock 444 MHz; 500 MHz via PSVshell recommended for the heaviest stages.",
     "cl": "v1.0 release: Fixed Options > Replay crash (replays now save and play back end-to-end), eliminated Story Stage Select ball-scroll freezes (10x-21x faster), fixed teleporter/effect-capture stalls, added Stick Feel profiles and a live Stick Deadzone tuning screen, added optional Vita Cheats and Missing-ISO setup card, removed inaccessible Party Game/Extras entries from Mode Select and Ranking, and expanded the bundled shader bank to 1,084 precompiled GXP shaders. Heaviest stages can still dip below 60 FPS at stock 444 MHz, and automatic Attract Mode remains disabled.",
-    "ic": "https://raw.githubusercontent.com/hypnomalice/Super-Vita-Ball-2/v1.0/packaging/sce_sys/icon0.png",
+    "ic": "https://archive.org/download/psvitaalive-super-monkey-ball-2/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/hypnomalice/Super-Vita-Ball-2/main/docs/screenshots/gameplay-simple.png",
-      "https://raw.githubusercontent.com/hypnomalice/Super-Vita-Ball-2/main/docs/screenshots/gameplay-hollow.png",
-      "https://raw.githubusercontent.com/hypnomalice/Super-Vita-Ball-2/main/docs/screenshots/mode-select.png",
-      "https://raw.githubusercontent.com/hypnomalice/Super-Vita-Ball-2/main/docs/screenshots/vita-options.png",
-      "https://raw.githubusercontent.com/hypnomalice/Super-Vita-Ball-2/main/docs/screenshots/replay-list.png"
+      "https://archive.org/download/psvitaalive-super-monkey-ball-2/shot_01.png",
+      "https://archive.org/download/psvitaalive-super-monkey-ball-2/shot_02.png",
+      "https://archive.org/download/psvitaalive-super-monkey-ball-2/shot_03.png",
+      "https://archive.org/download/psvitaalive-super-monkey-ball-2/shot_04.png",
+      "https://archive.org/download/psvitaalive-super-monkey-ball-2/shot_05.png"
     ],
     "l": [
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/hypnomalice/Super-Vita-Ball-2/releases/download/v1.0/Super.Monkey.Ball.2.vpk",
+        "u": "https://archive.org/download/psvitaalive-super-monkey-ball-2/super-monkey-ball-2%20v1.0.vpk",
         "sz": 2667222,
         "rec": true
       },
@@ -1413,10 +1413,10 @@
     "v": "0.5.0",
     "vd": "2026-12-12",
     "sz": 932056,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/the-x-files-game/814d8a0f635ec498a90ecfda59d8c13bdd1d3d86e4758b49bbd64f441584950b.png",
+    "ic": "https://archive.org/download/psvitaalive-the-x-files-game/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/the-x-files-game/578cf8de69949f5fb53e7c61de7068fadeb069cc0f8039fca20be96e6f13661b.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/the-x-files-game/bb21a143c4ec4ceebb10cccc799b9bba86edc1c710ce6178e9cb837b2c079353.png"
+      "https://archive.org/download/psvitaalive-the-x-files-game/shot_01.png",
+      "https://archive.org/download/psvitaalive-the-x-files-game/shot_02.png"
     ],
     "sn": "Orbit",
     "si": "gh:1420562222",
@@ -1431,7 +1431,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/xesf/the-x-files-game/releases/download/v0.5.0/xfiles-v0.5.0-vita.vpk",
+        "u": "https://archive.org/download/psvitaalive-the-x-files-game/the-x-files-game%20v0.5.0.vpk",
         "rec": true
       }
     ]
