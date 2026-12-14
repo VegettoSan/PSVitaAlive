@@ -6,13 +6,13 @@ Detailed cross-module behaviour lives in:
 
 - [`../../../docs/DOWNLOAD_RESILIENCE.md`](../../../docs/DOWNLOAD_RESILIENCE.md) — HTTP/download/archive resilience
 - [`../../../docs/NETWORK_TLS.md`](../../../docs/NETWORK_TLS.md) — Vita libcurl/OpenSSL and Archive.org TLS/failover notes
-- [`../../../docs/ADAPTIVE_DOWNLOAD_PIPELINE_20261018.md`](../../../docs/ADAPTIVE_DOWNLOAD_PIPELINE_20261018.md) — adaptive two/four-range downloads, serial buffering, validator checks and real-Vita measurements
+- [`../../../docs/ADAPTIVE_DOWNLOAD_PIPELINE_20261018.md`](../../../docs/ADAPTIVE_DOWNLOAD_PIPELINE_20261018.md) — historical adaptive two/four-range baseline and the six-range experiment on this branch, serial buffering, validator checks and real-Vita measurements
 
 ## Main components
 
 | File | Role |
 |------|------|
-| `parallel_archive_download.cpp` | Bounded two/four-range downloads, ordered file assembly and SHA-1 checks |
+| `parallel_archive_download.cpp` | Bounded two/four/six-range downloads, ordered file assembly and SHA-1 checks |
 | `http_client.cpp` | libcurl lifecycle per request; redirects, retries, TLS settings, Range resume, header/body callbacks, progress/cancel, diagnostics |
 | `download_manager.cpp` | Job state, `.part`/final files, resume metadata, provider retries, size/free-space guards, progress events |
 | `mediafire_resolver.cpp` | Resolve MediaFire page URLs to short-lived direct CDN URLs and obtain size hints |
@@ -100,7 +100,7 @@ callback to notify `DownloadManager` of the authoritative size *before
 writing payload bytes*. `DownloadManager` applies the existing per-format
 `preflightRequiredSpaceBytes` using a new `ux0:` space reading.
 The adaptive downloader also checks the size from the successful 206 probe
-before launching 2/4 ranges. No new HEAD/GET roundtrip or network worker is
+before launching 2/6 ranges. No new HEAD/GET roundtrip or network worker is
 necessary. If the server omits size, the 32 MiB / 16 MiB runtime guard remains
 the fallback. For a resumed partial, only safely reusable bytes are credited.
 The actual uncompressed ZIP preflight still runs at extraction time.
