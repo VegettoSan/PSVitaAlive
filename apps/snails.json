@@ -17,10 +17,10 @@
   "v": "2.0.0",
   "vd": "2026-12-04",
   "sz": 38743446,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/snails/ee48287ea36e42cd2e30857babe7d6f05fb87e05764dc5a279ac73d782d72fb1.png",
+  "ic": "https://archive.org/download/psvitaalive-snails/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/snails/a5f8d0fce54c32226a2a7d0bea832f8cdecdc7eeb969d23d4b4f592a41d4c8f8.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/snails/979418d85d1acc78c592a5a041169ab17d527cb70057ec86e2611041e94866f1.png"
+    "https://archive.org/download/psvitaalive-snails/shot_01.png",
+    "https://archive.org/download/psvitaalive-snails/shot_02.png"
   ],
   "sn": "Orbit",
   "si": "gh:1482525355",
@@ -35,7 +35,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/xesf/snails/releases/download/v2.0.0/snails-v2.0.0-vita.vpk",
+      "u": "https://archive.org/download/psvitaalive-snails/snails%20v2.0.0.vpk",
       "rec": true
     }
   ]
