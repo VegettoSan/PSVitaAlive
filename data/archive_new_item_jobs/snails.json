@@ -35,7 +35,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/snails/979418d85d1acc78c592a5a041169ab17d527cb70057ec86e2611041e94866f1.png": "shot_02.png"
   },
   "attempted": [
-    "snails v2.0.0.vpk"
+    "snails v2.0.0.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-13T21:10:49+00:00",
