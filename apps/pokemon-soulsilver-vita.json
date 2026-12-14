@@ -12,17 +12,17 @@
     "adventure",
     "rpg"
   ],
-  "v": "0.9.5",
-  "vd": "2026-12-08",
+  "v": "1.0.0",
+  "vd": "2026-12-14",
   "req": "libshacccg.suprx (required), CapUnlocker (recommended for 4-core performance), Game Files in ux0:data/PKMNSS/",
-  "sz": 68136032,
+  "sz": 70875840,
   "st": "Verified",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-pokemon-soulsilver-vita/pokemon-soulsilver-vita%20v0.9.5.vpk",
-      "sz": 68136032,
+      "u": "https://github.com/Arfatnaik0/CLN-Pokemon-HGSS-PSvita/releases/download/v1.0.0/Pokemon-SoulSilver-v1.0.0.vpk",
+      "sz": 70875840,
       "rec": true
     },
     {
