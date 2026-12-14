@@ -467,15 +467,18 @@ static bool openSegmentLayout(const std::string& base,
                               std::string* detail) {
     parts.clear();
     total = 0;
-    // Only two- and four-range layouts are produced by our downloader.
+    // Current downloads use two or six ranges; four remains readable so
+    // older interrupted jobs and preserved recovery archives stay compatible.
     // Reject gaps, extra ranges, zero lengths and noncontiguous sizes.
-    for (size_t i = 0; i < 4; ++i) {
+    constexpr size_t kMaxSegmentedZipParts = 6;
+    for (size_t i = 0; i < kMaxSegmentedZipParts; ++i) {
         const std::string path = i == 0 ? base :
-            (savedZipIsFirstPart(base) ? savedZipPartPath(base, i) :
+            (savedZipIsFirstPart(base) ? savedZipPartPath(base, static_cast<unsigned>(i)) :
              base + ".range" + std::to_string(i));
         const SceUID fd = sceIoOpen(path.c_str(), SCE_O_RDONLY, 0);
         if (fd < 0) {
-            if (i == 2 && parts.size() == 2) break;
+            if ((i == 2 && parts.size() == 2) ||
+                (i == 4 && parts.size() == 4)) break;
             if (detail) *detail = "missing ZIP range " + std::to_string(i);
             return false;
         }
@@ -492,15 +495,18 @@ static bool openSegmentLayout(const std::string& base,
         total += part.size;
         parts.push_back(part);
     }
-    if (parts.size() != 2 && parts.size() != 4) {
-        if (detail) *detail = "expected exactly 2 or 4 ZIP ranges";
+    if (parts.size() != 2 && parts.size() != 4 && parts.size() != 6) {
+        if (detail) *detail = "expected exactly 2, 4 or 6 ZIP ranges";
         return false;
     }
-    if (parts.size() == 2) {
+    // Do not silently accept orphaned segments after a shorter valid layout.
+    for (size_t i = parts.size(); i < kMaxSegmentedZipParts; ++i) {
+        const std::string extraPath = savedZipIsFirstPart(base)
+            ? savedZipPartPath(base, static_cast<unsigned>(i))
+            : base + ".range" + std::to_string(i);
         SceIoStat extra{};
-        if (sceIoGetstat((savedZipIsFirstPart(base) ?
-                          savedZipPartPath(base, 3) : base + ".range3").c_str(), &extra) >= 0) {
-            if (detail) *detail = "unexpected fourth ZIP range";
+        if (!extraPath.empty() && sceIoGetstat(extraPath.c_str(), &extra) >= 0) {
+            if (detail) *detail = "unexpected extra ZIP range " + std::to_string(i);
             return false;
         }
     }
@@ -693,7 +699,7 @@ ZipResult ZipExtractor::extract(
     std::unordered_set<std::string> archiveSourcePaths;
     archiveSourcePaths.insert(comparableVitaPath(zipPath));
     if (segmentedZip) {
-        for (int n = 1; n <= 3; ++n)
+        for (int n = 1; n <= 5; ++n)
             archiveSourcePaths.insert(comparableVitaPath(
                 savedZipIsFirstPart(zipPath) ? savedZipPartPath(zipPath, n) :
                 zipPath + ".range" + std::to_string(n)));
