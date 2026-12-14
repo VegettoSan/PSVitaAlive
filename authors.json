@@ -4558,6 +4558,21 @@
     "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
   },
   {
+    "id": "greencalxtal",
+    "n": "greencalxtal",
+    "av": "https://avatars.githubusercontent.com/u/361285254?v=4",
+    "b": "Developer of the Crash WOC Vita fork.",
+    "l": [
+      {
+        "t": "GitHub",
+        "n": "GitHub",
+        "u": "https://github.com/greencalxtal",
+        "rec": true
+      }
+    ],
+    "ic": "https://avatars.githubusercontent.com/u/361285254?v=4"
+  },
+  {
     "id": "gremlin-software",
     "n": "Gremlin Software",
     "av": "https://github.com/softwaregremlin.png",
