@@ -4180,6 +4180,21 @@
     "ic": "https://avatars.githubusercontent.com/u/48078177?v=4"
   },
   {
+    "id": "fuxkhead",
+    "n": "Fuxkhead",
+    "av": "https://avatars.githubusercontent.com/u/355765560?v=4",
+    "b": "Developer",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Fuxkhead",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "g33",
     "n": "G33",
     "av": "https://github.com/G333333.png",

@@ -543,25 +543,16 @@
     ],
     "cid": "ports",
     "sids": [
-      "horror",
-      "survival",
       "adventure",
-      "source-port"
+      "source-port",
+      "horror",
+      "survival"
     ],
     "v": "1.00-beta",
     "vd": "2026-12-13",
-    "st": "Verified",
-    "sz": 10457729,
     "req": "Requires Project Zero (Europe, SLES-50821) and Zero (Japan, SLPS-25074) for the Japanese pack. Install the VPK and choose ONE of the two identical EU + JP servers. Allow 11 GB free if downloading and extracting on the Vita. For manual installation, extract data.zip directly into ux0:data/MikuPan/ and check for IMG_HD.BIN there. For Japanese audio, go to Settings > Special > Japanese Disc > Search and restart the game. Existing compatible EU installations can update the VPK alone. Back up ux0:data/MikuPan/ before removing game data, including saves and albums.",
-    "cl": "First public beta for the 25th anniversary of Fatal Frame. Native 960 × 544 rendering, optional gyro aiming, experimental 60 FPS and optional Japanese audio. Tested on PS Vita hardware. The Night 1 hall mirror can slow the game down in both modes. A full playthrough is still pending.",
-    "ic": "https://archive.org/download/psvitaalive-project-zero/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-project-zero/shot_01.png",
-      "https://archive.org/download/psvitaalive-project-zero/shot_02.png",
-      "https://archive.org/download/psvitaalive-project-zero/shot_03.png",
-      "https://archive.org/download/psvitaalive-project-zero/shot_04.png",
-      "https://archive.org/download/psvitaalive-project-zero/shot_05.png"
-    ],
+    "sz": 10457729,
+    "st": "Verified",
     "l": [
       {
         "t": "Download",
@@ -572,20 +563,10 @@
       },
       {
         "t": "Game Files",
-        "n": "EU + JP (ATM.rip)",
-        "u": "https://atm.rip/62b3deb6b0ad8d9826d7803f9df39c98.zip",
-        "sz": 4553885259,
-        "xp": "ux0:data/MikuPan/",
-        "ips": [
-          "MikuPan"
-        ]
-      },
-      {
-        "t": "Game Files",
-        "n": "EU + JP (Linx)",
-        "u": "https://linx.sny.sh/selif/zrvk5byz.zip",
-        "sz": 4553885259,
-        "xp": "ux0:data/MikuPan/",
+        "n": "Game Files EU + JP",
+        "u": "https://archive.org/download/psvitaalive-project-zero/Game%20Files%20for%20PSVA%20Fatal%20Frame.zip",
+        "sz": 5583457485,
+        "xp": "ux0:data/",
         "ips": [
           "MikuPan"
         ]
@@ -611,9 +592,18 @@
         "u": "https://github.com/Anezium/MikuPan-PSVita/issues"
       }
     ],
+    "ic": "https://archive.org/download/psvitaalive-project-zero/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-project-zero/shot_01.png",
+      "https://archive.org/download/psvitaalive-project-zero/shot_02.png",
+      "https://archive.org/download/psvitaalive-project-zero/shot_03.png",
+      "https://archive.org/download/psvitaalive-project-zero/shot_04.png",
+      "https://archive.org/download/psvitaalive-project-zero/shot_05.png"
+    ],
     "sn": "GitHub",
     "su": "https://github.com/Anezium/MikuPan-PSVita",
-    "rp": "https://github.com/Anezium/MikuPan-PSVita/releases/tag/v1.00-beta"
+    "rp": "https://github.com/Anezium/MikuPan-PSVita/releases/tag/v1.00-beta",
+    "cl": "First public beta for the 25th anniversary of Fatal Frame. Native 960 × 544 rendering, optional gyro aiming, experimental 60 FPS and optional Japanese audio. Tested on PS Vita hardware. The Night 1 hall mirror can slow the game down in both modes. A full playthrough is still pending."
   },
   {
     "id": "santa-s-starlight-dash",
@@ -10009,6 +9999,64 @@
     "ua": "2026-08-13T15:34:48.324387+00:00"
   },
   {
+    "id": "bloodbornepsx-v",
+    "tid": "BBPS00001",
+    "n": "bloodbornePSX-V",
+    "d": "BloodbornePSX-V Ps Vita Port",
+    "ld": "PS vita homebrew of BloodbornePSX but built to feel more like a bloodborne in your pocket. Early days so still doing some little updates regularly. Updated data files are here or can be found on reddit. Currently working on adding the waking world workshop and Spanish support.",
+    "aids": [
+      "maximum-programmer32",
+      "fuxkhead"
+    ],
+    "cid": "ports",
+    "sids": [
+      "adventure",
+      "strategy",
+      "source-port"
+    ],
+    "v": "01.10",
+    "vd": "2026-11-26",
+    "req": "- No Data",
+    "sz": 1468006,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://archive.org/download/bloodbornepsx-v-ps-vita/bbpsx%20v1.1.vpk",
+        "sz": 1468006,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/bloodbornepsx-v-ps-vita/Game%20Files%20for%20PSVA%20BloodbornePSX-V.zip",
+        "sz": 282381517,
+        "xp": "ux0:data/",
+        "ips": [
+          "bbpsx"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/Fuxkhead/bbpsx-vita"
+      },
+      {
+        "t": "Community",
+        "n": "Reddit",
+        "u": "https://www.reddit.com/r/VitaPiracy/comments/1xsfgok/comment/19sf9ymi1tkec/?force-legacy-sct=1"
+      }
+    ],
+    "dr": 3,
+    "ic": "https://archive.org/download/bloodbornepsx-v-ps-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/bloodbornepsx-v-ps-vita/shot0.png",
+      "https://archive.org/download/bloodbornepsx-v-ps-vita/shot1.png",
+      "https://archive.org/download/bloodbornepsx-v-ps-vita/shot2.png"
+    ]
+  },
+  {
     "id": "prince-of-persia-warrior-within-vita",
     "tid": "PSVPOPWW1",
     "n": "Prince of Persia Warrior Within",
@@ -15665,56 +15713,6 @@
         "u": "https://archive.org/download/psvitaalive-vitaray/vitaray%20v1.0.0.vpk",
         "rec": true
       }
-    ]
-  },
-  {
-    "id": "bloodbornepsx-v",
-    "tid": "BBPS00001",
-    "n": "bloodbornePSX-V",
-    "d": "BloodbornePSX-V Ps Vita Port",
-    "ld": "BloodbornePSX-V Ps Vita Port",
-    "aids": [
-      "maximum-programmer32"
-    ],
-    "cid": "ports",
-    "sids": [
-      "adventure",
-      "strategy",
-      "source-port"
-    ],
-    "v": "01.09",
-    "vd": "2026-11-10",
-    "req": "- No Data",
-    "sz": 1468006,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/bloodbornepsx-v-ps-vita/BloodBorne%20psx%20v01.09.vpk",
-        "sz": 1468006,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/bloodbornepsx-v-ps-vita/Game%20Files%20for%20PSVA.zip",
-        "sz": 196712858,
-        "xp": "ux0:data/",
-        "ips": [
-          "bbpsx"
-        ]
-      },
-      {
-        "t": "Community",
-        "n": "Reddit",
-        "u": "https://www.reddit.com/r/VitaPiracy/comments/1xsfgok/comment/19sf9ymi1tkec/?force-legacy-sct=1"
-      }
-    ],
-    "ic": "https://archive.org/download/bloodbornepsx-v-ps-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/bloodbornepsx-v-ps-vita/shot0.png",
-      "https://archive.org/download/bloodbornepsx-v-ps-vita/shot1.png"
     ]
   },
   {
