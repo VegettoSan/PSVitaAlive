@@ -1380,6 +1380,9 @@
     "FNAFW0RLD": {
       "version": "v.1.0"
     },
+    "FNHV00001": {
+      "version": "0.8.5"
+    },
     "FNKSMGLRS": {
       "version": "v.1.1"
     },
@@ -2198,6 +2201,9 @@
     },
     "LUMIVITA1": {
       "version": "01.01"
+    },
+    "LUMIVITA2": {
+      "version": "01.02"
     },
     "MADBULLET": {
       "version": "v.1.1"
