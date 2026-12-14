@@ -35,9 +35,9 @@ constexpr uint64_t kDiskReserve = 32ULL * 1024ULL * 1024ULL;
 // Larger sequential assembly batches reduce ux0 read/write syscalls for
 // multi-gigabyte archives. The file is never loaded fully into RAM.
 constexpr size_t kJoinBuffer = 1024 * 1024;
-// Sequential per-range writes with a bounded buffer reduce costly ux0 I/O.
-// Six active streams use at most 1.5 MiB for their write buffers.
-constexpr size_t kPartWriteBuffer = 256 * 1024;
+// 384 KiB per active range amortizes ux0 writes while keeping six
+// concurrent stream buffers bounded to 2.25 MiB total.
+constexpr size_t kPartWriteBuffer = 384 * 1024;
 // Tiny cooperative yields during sustained ux0 disk writes, without
 // reducing the parallel connection count or changing transfer integrity.
 constexpr uint64_t kIoYieldStep = 4ULL * 1024ULL * 1024ULL;
@@ -89,6 +89,22 @@ struct Part {
 
 static uint64_t monotonicUs() {
     return sceKernelGetProcessTimeWide();
+}
+
+// Wait for socket activity rather than sleeping at a fixed transfer cadence.
+// curl_multi_poll (7.66+) also waits when libcurl has no socket descriptor;
+// retain a bounded fallback for older VitaSDK libcurl builds.
+static CURLMcode waitForMultiActivity(CURLM* multi, int timeoutMs) {
+#if LIBCURL_VERSION_NUM >= 0x074200
+    int ready = 0;
+    return curl_multi_poll(multi, nullptr, 0, timeoutMs, &ready);
+#else
+    int ready = 0;
+    const CURLMcode result = curl_multi_wait(multi, nullptr, 0, timeoutMs, &ready);
+    if (result == CURLM_OK && ready == 0)
+        sceKernelDelayThread(static_cast<unsigned int>(timeoutMs) * 1000U);
+    return result;
+#endif
 }
 
 static bool isCancelled(const Session& s) {
@@ -594,7 +610,8 @@ ParallelArchiveOutcome downloadArchiveRanges(
         curl_easy_setopt(p.easy, CURLOPT_FOLLOWLOCATION, sonyPspHttp ? 0L : 1L);
         curl_easy_setopt(p.easy, CURLOPT_MAXREDIRS, 5L);
         curl_easy_setopt(p.easy, CURLOPT_NOSIGNAL, 1L);
-        curl_easy_setopt(p.easy, CURLOPT_BUFFERSIZE, 64L * 1024L);
+        // Larger receive chunks reduce callback overhead across six active ranges.
+        curl_easy_setopt(p.easy, CURLOPT_BUFFERSIZE, 128L * 1024L);
 #if LIBCURL_VERSION_NUM >= 0x075500
         curl_easy_setopt(p.easy, CURLOPT_PROTOCOLS_STR, isDirectHttp(url) ? "http" : "https");
         curl_easy_setopt(p.easy, CURLOPT_REDIR_PROTOCOLS_STR, isDirectHttp(url) ? "http" : "https");
@@ -628,9 +645,13 @@ ParallelArchiveOutcome downloadArchiveRanges(
 
         while (networkOk && active > 0) {
             if (isCancelled(session)) { session.stopped = true; break; }
-            // Short bounded sleeps keep cancellation responsive without a
-            // platform-specific select/poll assumption in VitaSDK's libcurl.
-            sceKernelDelayThread(25000);
+            // React to socket readiness instead of imposing a fixed 25 ms
+            // sleep. The 50 ms cap keeps cancellation responsive on quiet links.
+            mr = waitForMultiActivity(multi, 50);
+            if (mr != CURLM_OK) {
+                networkOk = false;
+                break;
+            }
             do { mr = curl_multi_perform(multi, &active); }
             while (mr == CURLM_CALL_MULTI_PERFORM);
             if (mr != CURLM_OK) networkOk = false;

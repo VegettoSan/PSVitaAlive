@@ -11,7 +11,13 @@
 - 8 MiB and above: six ranges.
 - The specifically validated Sony PSP HTTP route remains at two ranges.
 - Existing two- and four-range checkpoints remain supported. When a matching checkpoint exists for the same authoritative size and segmented mode, the downloader resumes using the checkpoint's original part count and boundaries.
-- New six-range segments use the same 256 KiB per-stream write buffer (up to 1.5 MiB total buffer memory).
+- New six-range segments use a 384 KiB per-stream write buffer (up to 2.25 MiB total buffer memory) and request 128 KiB libcurl receive chunks.
+
+## Throughput tuning (test-only)
+
+- The multi-transfer loop now waits for socket activity with `curl_multi_poll` (libcurl 7.66+) using a 50 ms maximum wait, instead of sleeping for a fixed 25 ms between `curl_multi_perform` calls. Older libcurl versions use `curl_multi_wait` with a bounded no-descriptor fallback.
+- The libcurl receive buffer request is 128 KiB; each active range uses a 384 KiB staging buffer. Six streams reserve at most 2.25 MiB for these staging buffers.
+- These changes target client-side scheduling and storage-write overhead. They do not alter segment count/boundaries, retry policy, range validation, checkpoint identity, or ZIP/VPK extraction/assembly behaviour. They cannot prevent throughput changes caused by Archive.org, Wi-Fi conditions, or the user's storage device.
 
 ## Compatibility surface
 

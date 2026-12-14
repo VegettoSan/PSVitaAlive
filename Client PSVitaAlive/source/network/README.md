@@ -51,6 +51,12 @@ A `4xx`/`5xx` HTML body, invalid Range response, cancelled transfer or failed si
 
 ## Core invariants
 
+### Parallel transfer scheduling and buffered writes
+
+- The multi-range downloader waits for socket readiness with `curl_multi_poll` when supported, rather than waking on a fixed 25 ms cadence. Older libcurl builds retain a bounded `curl_multi_wait` fallback.
+- Each range requests up to 128 KiB libcurl receive chunks and stages writes in a 384 KiB buffer. Six simultaneous ranges therefore reserve at most 2.25 MiB for these write buffers.
+- This reduces callback and storage-write overhead without changing range boundaries, connection count, HTTP 206 / validator checks, pause/resume, cancellation, or the segmented ZIP/VPK path.
+
 ### HTTP response isolation
 
 - Header callbacks use the explicit libcurl byte count; header buffers are not assumed to be NUL-terminated.
