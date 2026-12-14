@@ -53,7 +53,8 @@
     "https://raw.githubusercontent.com/Anezium/MikuPan-PSVita/media/screenshots/armor.png": "shot_05.png"
   },
   "attempted": [
-    "project-zero v1.00-beta.vpk"
+    "project-zero v1.00-beta.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-14T00:12:24+00:00",
