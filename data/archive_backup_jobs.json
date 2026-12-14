@@ -96,6 +96,18 @@
       "title_id": "SNTA00001",
       "sha256": "5e4b54a37c2f340fb0f14abc1de27c5a879cd9dbfc2924c6257ac86595e310c7",
       "md5": "f5808142717f450ac0e488f91a634798"
+    },
+    "lumivita-ui": {
+      "version": "2",
+      "source_url": "https://github.com/Shimakaze909/lumivita/releases/download/v2/LumiVitaUI.vpk",
+      "archive_identifier": "psvitaalive-lumivita-ui",
+      "filename": "lumivita-ui v2.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-14T04:14:19+00:00",
+      "size_bytes": 558844,
+      "title_id": "LUMIVITA2",
+      "sha256": "4ef006d7cf53ecc3c2c0deff02fe1c8f29c52413301ecbd1b2438388cf69ce47",
+      "md5": "07ffbdf24655882b53ecd12154277f05"
     }
   },
   "superseded": {
