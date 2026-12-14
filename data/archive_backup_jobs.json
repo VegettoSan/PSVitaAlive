@@ -96,6 +96,18 @@
       "title_id": "SNTA00001",
       "sha256": "5e4b54a37c2f340fb0f14abc1de27c5a879cd9dbfc2924c6257ac86595e310c7",
       "md5": "f5808142717f450ac0e488f91a634798"
+    },
+    "umd-player": {
+      "version": "1.2.1",
+      "source_url": "https://github.com/xesf/umd-player/releases/download/v1.2.1/umdplayer-v1.2.1.vpk",
+      "archive_identifier": "psvitaalive-umd-player",
+      "filename": "umd-player v1.2.1.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-14T05:23:38+00:00",
+      "size_bytes": 1227716,
+      "title_id": "UMDP00001",
+      "sha256": "9563c25ca0502d45ed913470afc81247eccdcf80cd5dfb58a4b9c3184683c751",
+      "md5": "55e27b04a7db046b23f54ccf4942aa90"
     }
   },
   "superseded": {
