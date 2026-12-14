@@ -6959,10 +6959,10 @@
     "v": "2.0.0",
     "vd": "2026-12-04",
     "sz": 38743446,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/snails/ee48287ea36e42cd2e30857babe7d6f05fb87e05764dc5a279ac73d782d72fb1.png",
+    "ic": "https://archive.org/download/psvitaalive-snails/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/snails/a5f8d0fce54c32226a2a7d0bea832f8cdecdc7eeb969d23d4b4f592a41d4c8f8.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/snails/979418d85d1acc78c592a5a041169ab17d527cb70057ec86e2611041e94866f1.png"
+      "https://archive.org/download/psvitaalive-snails/shot_01.png",
+      "https://archive.org/download/psvitaalive-snails/shot_02.png"
     ],
     "sn": "Orbit",
     "si": "gh:1482525355",
@@ -6977,7 +6977,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/xesf/snails/releases/download/v2.0.0/snails-v2.0.0-vita.vpk",
+        "u": "https://archive.org/download/psvitaalive-snails/snails%20v2.0.0.vpk",
         "rec": true
       }
     ]
@@ -16868,13 +16868,37 @@
     ],
     "cid": "ports",
     "sids": [
+      "platformer",
       "other"
     ],
-    "req": "- You need your own copy of Alien Hominid HD; see the README for the data files to copy.\n- No game data is included, and none may ever be committed (see .gitignore). You need your own copy of Alien Hominid HD. The app reads the data files from it at runtime.\n- You need a PS Vita with HENkaku or Ensō and VitaShell, plus your own copy of Alien Hominid HD on a PC. The Steam release is the one this was tested with.\n- Copy the VPK to the Vita, for example to ux0:downloads/.\n- What is sent: a random player ID made on your Vita (player_id.txt), your Vita account name (first 16 characters), the difficulty, the score and the time. To stay off the board, put an empty file named offline in ux0:data/AlienHominidHD/.",
-    "st": "Archive",
     "v": "build-2026-11-05 (pre-release)",
     "vd": "2026-11-05",
+    "req": "- You need your own copy of Alien Hominid HD; see the README for the data files to copy.\n- No game data is included, and none may ever be committed (see .gitignore). You need your own copy of Alien Hominid HD. The app reads the data files from it at runtime.\n- You need a PS Vita with HENkaku or Ensō and VitaShell, plus your own copy of Alien Hominid HD on a PC. The Steam release is the one this was tested with.\n- Copy the VPK to the Vita, for example to ux0:downloads/.\n- What is sent: a random player ID made on your Vita (player_id.txt), your Vita account name (first 16 characters), the difficulty, the score and the time. To stay off the board, put an empty file named offline in ux0:data/AlienHominidHD/.",
     "sz": 431286,
+    "st": "Archive",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://archive.org/download/psvitaalive-ahhd-vita/ahhd-vita%20build-2026-11-05%20-pre-release--b71a4614813dc48a4f79449b.vpk",
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/psvitaalive-ahhd-vita/Game%20Files%20for%20PSVA.zip",
+        "sz": 174902477,
+        "xp": "ux0:data/",
+        "ips": [
+          "AlienHominidHD"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/unclejahjah/ahhd-vita"
+      }
+    ],
     "ic": "https://archive.org/download/psvitaalive-ahhd-vita/icon0.png",
     "ss": [
       "https://archive.org/download/psvitaalive-ahhd-vita/shot_01.png"
@@ -16882,20 +16906,7 @@
     "sn": "Orbit",
     "si": "gh:1446969865",
     "su": "https://github.com/unclejahjah/ahhd-vita",
-    "rp": "https://github.com/unclejahjah/ahhd-vita/releases/tag/build-2026-11-05",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/unclejahjah/ahhd-vita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-ahhd-vita/ahhd-vita%20build-2026-11-05%20-pre-release--b71a4614813dc48a4f79449b.vpk",
-        "rec": true
-      }
-    ]
+    "rp": "https://github.com/unclejahjah/ahhd-vita/releases/tag/build-2026-11-05"
   },
   {
     "id": "bombsquad-vita-alpha-version",
