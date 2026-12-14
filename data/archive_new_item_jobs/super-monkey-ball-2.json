@@ -62,7 +62,7 @@
     "shot_05.png",
     "SOURCES.txt"
   ],
-  "status": "CREATING",
+  "status": "PUBLISHED_VERIFIED",
   "created_at": "2026-12-14T00:14:49+00:00",
   "source_spec": {
     "automatic": true,
@@ -77,5 +77,6 @@
     "size": 2667222,
     "sha256": "d9f59e887ed26b1a15155902bb26bdde95fb502d32cf270143ae470871ebf1ca",
     "creator": "hypnomalice"
-  }
+  },
+  "completed_at": "2026-12-14T00:25:14+00:00"
 }
