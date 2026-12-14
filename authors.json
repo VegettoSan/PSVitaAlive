@@ -828,6 +828,21 @@
     "ic": "https://github.com/AntHJ.png"
   },
   {
+    "id": "anvi097",
+    "n": "Anvi",
+    "av": "https://github.com/Anvi097.png",
+    "b": "PS Vita homebrew developer. Ported xsystem4 to the PS Vita to run Rance 01: Quest for Hikari.",
+    "l": [
+      {
+        "t": "GitHub",
+        "n": "GitHub",
+        "u": "https://github.com/Anvi097",
+        "rec": true
+      }
+    ],
+    "ic": "https://github.com/Anvi097.png"
+  },
+  {
     "id": "anweifeng",
     "n": "Anweifeng",
     "av": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png",

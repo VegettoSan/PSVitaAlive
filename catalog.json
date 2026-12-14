@@ -6170,6 +6170,48 @@
     "rp": "https://github.com/elpepi21/NVForever/releases/tag/v0.4.0"
   },
   {
+    "id": "rance-01-quest-for-hikari",
+    "tid": "XSRN00001",
+    "n": "Rance 01: Quest for Hikari",
+    "d": "18+ ONLY. Unofficial PS Vita port of xsystem4 (AliceSoft's System 4 engine) that runs Rance 01: Quest for Hikari. Requires your own copy of the game.",
+    "ld": "DISCLAIMER: This game is for adults only (18+). It includes explicit adult content.\n\nAn unofficial PS Vita port of xsystem4, the open-source reimplementation of AliceSoft's System 4 engine, adapted to run Rance 01: Quest for Hikari.\n\nNo game files are included: you need your own copy of the game (tested with the GOG English release). Copy the contents of the game's install folder (Rance01.ain, Rance01CG.afa, Rance01Font.fnl, ...) to ux0:data/rance01/.\n\nControls: D-pad moves between buttons and choices, left stick moves the cursor, Cross/Circle click, Triangle/Square right click, L/R scroll the message log (hold R to skip text), Start = Escape/menu, Select zooms in for small text. The touch screens are not used.\n\nSaves go to ux0:data/rance01/SaveData and are compatible with the PC version. The first start is about 15 s slower while shaders are compiled.\n\nOnly Rance 01 has been tested; other System 4 games will most likely not work. This is a fan project, not made or endorsed by AliceSoft or MangaGamer.",
+    "aids": [
+      "anvi097"
+    ],
+    "cid": "ports",
+    "sids": [
+      "rpg",
+      "engine-port",
+      "visual-novel"
+    ],
+    "v": "1.00",
+    "vd": "2026-12-06",
+    "req": "HENkaku/Enso\nYour own copy of Rance 01: Quest for Hikari (PC); copy its game files to ux0:data/rance01/",
+    "sz": 19492768,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Anvi097/xsystem4/releases/download/v1.00/Rance01-Vita-v1.00.vpk",
+        "sz": 19492768,
+        "rec": true
+      },
+      {
+        "t": "Repository",
+        "n": "Source code (GitHub)",
+        "u": "https://github.com/Anvi097/xsystem4/tree/vita-port"
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/Anvi097/xsystem4/store-assets/icon0.png",
+    "ss": [
+      "https://raw.githubusercontent.com/Anvi097/xsystem4/store-assets/screenshot2.jpg",
+      "https://raw.githubusercontent.com/Anvi097/xsystem4/store-assets/screenshot4.jpg",
+      "https://raw.githubusercontent.com/Anvi097/xsystem4/store-assets/screenshot1.jpg",
+      "https://raw.githubusercontent.com/Anvi097/xsystem4/store-assets/screenshot3.jpg"
+    ]
+  },
+  {
     "id": "renpy-vita",
     "tid": "RPVT00001",
     "n": "RenPy-Vita",
