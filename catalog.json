@@ -99,6 +99,40 @@
     ]
   },
   {
+    "id": "aitd-series-engine-vita",
+    "tid": "AITD00001",
+    "n": "AITD Series Engine",
+    "d": "An engine reimplementation for the original Alone in the Dark games.",
+    "ld": "One Vita launcher for compatible classic Alone in the Dark games and related titles. Original game files are not included.",
+    "aids": [
+      "xesf"
+    ],
+    "cid": "ports",
+    "sids": [
+      "horror",
+      "source-port"
+    ],
+    "req": "Place each owned compatible PC game in a separate folder under ux0:data/aitd/.",
+    "st": "Verified",
+    "v": "0.7.3",
+    "vd": "2026-12-13",
+    "sz": 743288,
+    "ic": "https://archive.org/download/psvitaalive-aitd-series-engine-vita/media_c6ea1feec5c77c470d793af3e7a4c757488a11518b72ab7e46911a7ff3853294.png",
+    "su": "https://github.com/xesf/aitd",
+    "rp": "https://github.com/xesf/aitd/releases/tag/v0.7.0",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://archive.org/download/psvitaalive-aitd-series-engine-vita/aitd-series-engine-vita%20v0.7.3--zip-2140774c4765c5e1.vpk",
+        "rec": true
+      }
+    ],
+    "ss": [
+      "https://archive.org/download/psvitaalive-aitd-series-engine-vita/media_c6ea1feec5c77c470d793af3e7a4c757488a11518b72ab7e46911a7ff3853294.png"
+    ]
+  },
+  {
     "id": "brewstorevita",
     "tid": "BREWSVITA",
     "n": "BrewStore",
@@ -936,7 +970,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/xesf/umd-player/releases/download/v1.2.1/umdplayer-v1.2.1.vpk",
+        "u": "https://archive.org/download/psvitaalive-umd-player/umd-player%20v1.2.1.vpk",
         "rec": true
       }
     ]
@@ -3692,40 +3726,6 @@
         "u": "https://archive.org/download/psvitaalive-air-vita/air-vita%20v1.09.vpk",
         "rec": true
       }
-    ]
-  },
-  {
-    "id": "aitd-series-engine-vita",
-    "tid": "AITD00001",
-    "n": "AITD Series Engine",
-    "d": "An engine reimplementation for the original Alone in the Dark games.",
-    "ld": "One Vita launcher for compatible classic Alone in the Dark games and related titles. Original game files are not included.",
-    "aids": [
-      "xesf"
-    ],
-    "cid": "ports",
-    "sids": [
-      "horror",
-      "source-port"
-    ],
-    "req": "Place each owned compatible PC game in a separate folder under ux0:data/aitd/.",
-    "st": "Verified",
-    "v": "0.7.2",
-    "vd": "2026-12-08",
-    "sz": 743251,
-    "ic": "https://archive.org/download/psvitaalive-aitd-series-engine-vita/media_c6ea1feec5c77c470d793af3e7a4c757488a11518b72ab7e46911a7ff3853294.png",
-    "su": "https://github.com/xesf/aitd",
-    "rp": "https://github.com/xesf/aitd/releases/tag/v0.7.0",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-aitd-series-engine-vita/aitd-series-engine-vita%20v0.7.2--zip-b459fbcbd08a2a37.vpk",
-        "rec": true
-      }
-    ],
-    "ss": [
-      "https://archive.org/download/psvitaalive-aitd-series-engine-vita/media_c6ea1feec5c77c470d793af3e7a4c757488a11518b72ab7e46911a7ff3853294.png"
     ]
   },
   {
