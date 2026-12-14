@@ -144,6 +144,9 @@
     "AF1A00001": {
       "version": "v.0010"
     },
+    "AFT3RST4G": {
+      "version": "1.0"
+    },
     "AFTBURCLI": {
       "version": "v.1.1"
     },
@@ -545,6 +548,9 @@
     },
     "BPREVIVAL": {
       "version": "v.1.2.1-fix1"
+    },
+    "BREE00001": {
+      "version": "1.1"
     },
     "BREW00001": {
       "version": "v.1.1"
@@ -3327,6 +3333,9 @@
     "RHYTHMROF": {
       "version": "1.0"
     },
+    "RION00002": {
+      "version": "1.0"
+    },
     "RKYCASTLE": {
       "version": "v.1.1"
     },
@@ -3896,6 +3905,9 @@
     },
     "STBB00002": {
       "version": "R1"
+    },
+    "STBC00001": {
+      "version": "1.0"
     },
     "STDV00001": {
       "version": "1.0"
