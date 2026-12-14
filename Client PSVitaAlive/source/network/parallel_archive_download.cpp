@@ -29,7 +29,6 @@ namespace {
 constexpr size_t kParts = 6;
 // Files under 1 MiB are cheaper to download serially than to split/join.
 constexpr uint64_t kMinimumBytes = 1ULL * 1024ULL * 1024ULL;
-constexpr uint64_t kSixWayBytes = 8ULL * 1024ULL * 1024ULL;
 constexpr uint64_t kDiskReserve = 32ULL * 1024ULL * 1024ULL;
 // Large files were spending extra time joining sequential range part files.
 // Larger sequential assembly batches reduce ux0 read/write syscalls for
@@ -482,11 +481,11 @@ ParallelArchiveOutcome downloadArchiveRanges(
     const bool sonyPspHttp = allowSonyPspHttpRanges && !keepZipParts &&
         sony_psp_ranges::acceptsProbe(resourceIdentity, url, probeEtag) && expectedEtag == probeEtag;
     const bool archiveOnly = !sonyPspHttp && url.find("archive.org/") != std::string::npos;
-    size_t partCount = sonyPspHttp || authoritativeSize < kSixWayBytes ? 2 : kParts;
+    size_t partCount = parallelSelectPartCount(authoritativeSize, sonyPspHttp);
     RangeCheckpoint checkpoint;
     const bool checkpointFound = readCheckpoint(destination, checkpoint);
-    // A download paused by the previous 2/4-range client must resume with its
-    // original boundaries. New eligible large downloads use six ranges.
+    // A paused download always resumes with its original range count and boundaries,
+    // even when the current size policy would choose a different count.
     if (!sonyPspHttp && checkpointFound &&
         checkpoint.total == authoritativeSize &&
         checkpoint.segmented == static_cast<unsigned>(keepZipParts ? 1 : 0) &&

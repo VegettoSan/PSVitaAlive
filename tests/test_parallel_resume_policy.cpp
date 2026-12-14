@@ -13,6 +13,15 @@ int main() {
     assert(!parallelRangePending(0, 3*MiB-1, 3*MiB));
     assert(!parallelSavedPrefixValid(0, 3*MiB-1, 3*MiB+1));
     assert(!parallelSavedPrefixValid(17, 15, 0));
+    // New-download selection: 2 through 8 MiB, 4 through 128 MiB, then 6.
+    assert(parallelSelectPartCount(1*MiB) == 2);
+    assert(parallelSelectPartCount(8*MiB) == 2);
+    assert(parallelSelectPartCount(8*MiB + 1) == 4);
+    assert(parallelSelectPartCount(64*MiB) == 4);
+    assert(parallelSelectPartCount(128*MiB) == 4);
+    assert(parallelSelectPartCount(128*MiB + 1) == 6);
+    assert(parallelSelectPartCount(1024*MiB) == 6);
+    assert(parallelSelectPartCount(1024*MiB, true) == 2); // Sony PSP HTTP route.
     assert(parallelPartCountSupported(2));
     assert(parallelPartCountSupported(4)); // Existing saved checkpoint compatibility.
     assert(parallelPartCountSupported(6));

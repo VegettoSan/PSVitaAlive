@@ -7,6 +7,14 @@ namespace psvitaalive {
 inline bool parallelPartCountSupported(unsigned count) {
     return count == 2 || count == 4 || count == 6;
 }
+// Keep small downloads light, use the proven four-range baseline for most
+// files, and reserve six concurrent connections for genuinely large payloads.
+inline unsigned parallelSelectPartCount(uint64_t size, bool forceTwo = false) {
+    constexpr uint64_t MiB = 1024ULL * 1024ULL;
+    if (forceTwo || size <= 8ULL * MiB) return 2;
+    if (size <= 128ULL * MiB) return 4;
+    return 6;
+}
 inline uint64_t parallelPartLength(uint64_t begin, uint64_t end) {
     return end >= begin ? end - begin + 1 : 0;
 }
