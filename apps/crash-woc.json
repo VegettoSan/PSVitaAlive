@@ -14,17 +14,17 @@
     "adventure",
     "source-port"
   ],
-  "v": "0.3.1-beta",
-  "vd": "2026-12-07",
+  "v": "0.4.0-beta",
+  "vd": "2026-12-08",
   "req": "- A PS Vita or PS TV with HENkaku / Ensō and VitaShell.\n- Enable Unsafe Homebrew in HENkaku Settings.\n- libshacccg.suprx on the console (run ShaRKBR33D once).\n- Install the Game Files package from this page, or place your own USA GameCube disc image (GCBE7D) in .iso, .gcm or .ciso format directly in ux0:data/crashwoc/.\n- About 2.5 GB free on ux0: (1 GB after installation, once the disc image is deleted).",
-  "sz": 2731796,
+  "sz": 4520466,
   "st": "Verified",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/greencalxtal/crashwoc-vita/releases/download/v0.3.1-beta/crashwoc.vpk",
-      "sz": 2731796,
+      "u": "https://github.com/greencalxtal/crashwoc-vita/releases/download/v0.4.0-beta/crashwoc.vpk",
+      "sz": 4520466,
       "rec": true
     },
     {
