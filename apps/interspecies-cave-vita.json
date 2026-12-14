@@ -13,9 +13,9 @@
   ],
   "req": "- DMR is required. Install DMR.skprx under KERNEL in ur0:tai/config.txt. See PLUGINS.txt.\n- The VPK contains no game data. Convert your own Steam copy before playing.\n- no playable game data: the player must convert their own Steam copy on a PC\n- README.md and PLUGINS.txt — description, install and plugin notes.\n- A PS Vita with HENkaku/Enso and VitaShell.\n- libshacccg.suprx extracted to ur0:/data/libshacccg.suprx (required by\n- ur0:tai/DMR.skprx under KERNEL in ur0:tai/config.txt. The port needs\n- The VPK and data folder contain no plugin files. DMR is required; install\n- in-game copy cannot drift. A per-launch plugin-status.txt report (requested",
   "st": "Archive",
-  "v": "1.03",
-  "vd": "2026-12-13",
-  "sz": 4983300,
+  "v": "1.04",
+  "vd": "2026-12-14",
+  "sz": 4985464,
   "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/interspecies-cave-vita/c819a86d13dfc9c84806a04ec4a7b3723cf744611d0d7548010160df8a5c1848.png",
   "ss": [
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/interspecies-cave-vita/4808a861c6e6e8d0fdad29a4624524d61ecd4abe836c973b9ec3285e5eff2d07.png",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/me11yb3an/Interspecies-Cave-Vita/releases/download/v1.03/UDONGCAVE.vpk",
+      "u": "https://github.com/me11yb3an/Interspecies-Cave-Vita/releases/download/v1.04/UDONGCAVE.vpk",
       "rec": true
     }
   ]
