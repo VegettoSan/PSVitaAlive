@@ -2,7 +2,7 @@ name: Build PS Vita Client
 
 on:
   push:
-    branches: [main, feature/community-client-preview, fix/storage-controller-edge-20261126, feature/download-queue-manager, feature/ui-redesign, diagnostics/catalog-startup-trace-20261012, fix/catalog-startup-nonblocking-20261012, fix/image-download-throughput-20261012, fix/async-image-buckets-20261012, fix/async-ux0-space-20261012, fix/event-driven-ux0-space-20261012]
+    branches: [main, feature/community-client-preview, fix/storage-controller-edge-20261126, feature/download-queue-manager, feature/ui-redesign, diagnostics/catalog-startup-trace-20261012, fix/catalog-startup-nonblocking-20261012, fix/image-download-throughput-20261012, fix/async-image-buckets-20261012, fix/async-ux0-space-20261012, fix/event-driven-ux0-space-20261012, test/parallel-download-6-parts]
     paths:
       - "Client PSVitaAlive/**"
       - "tests/test_*.cpp"
@@ -257,14 +257,14 @@ jobs:
             -o /tmp/psvitaalive-transfer-speed-test
           /tmp/psvitaalive-transfer-speed-test
 
-      - name: Test resumable 2/4-range segment offsets and 64-bit bounds
+      - name: Test resumable 2/4/6-range segment offsets and 64-bit bounds
         run: |
           c++ -std=c++17 -Wall -Wextra -Werror -I"Client PSVitaAlive/include" \
             tests/test_parallel_resume_policy.cpp \
             -o /tmp/psvitaalive-parallel-resume-test
           /tmp/psvitaalive-parallel-resume-test
 
-      - name: Test segmented ZIP 2/4-range layout and ZIP64 offsets
+      - name: Test segmented ZIP 2/4/6-range layout and ZIP64 offsets
         run: |
           c++ -std=c++17 -Wall -Wextra -Werror -I"Client PSVitaAlive/include" \
             tests/test_segmented_zip_layout.cpp \
@@ -477,7 +477,7 @@ jobs:
         if: success()
         uses: actions/upload-artifact@v4
         with:
-          name: ${{ github.ref == 'refs/heads/main' && 'PSVitaAlive-ui-redesign-' || 'PSVitaAlive-community-preview-' }}${{ github.sha }}
+          name: ${{ github.ref == 'refs/heads/main' && 'PSVitaAlive-ui-redesign-' || github.ref == 'refs/heads/test/parallel-download-6-parts' && 'PSVitaAlive-six-part-test-' || 'PSVitaAlive-community-preview-' }}${{ github.sha }}
           path: Client PSVitaAlive/build-ci/PSVitaAlive.vpk
           if-no-files-found: error
           retention-days: 14
