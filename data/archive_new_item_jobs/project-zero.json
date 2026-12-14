@@ -62,7 +62,7 @@
     "shot_05.png",
     "SOURCES.txt"
   ],
-  "status": "CREATING",
+  "status": "PUBLISHED_VERIFIED",
   "created_at": "2026-12-14T00:12:24+00:00",
   "source_spec": {
     "automatic": true,
@@ -77,5 +77,6 @@
     "size": 10457729,
     "sha256": "7757b4188e5e577c2e4557c97f905739ad8a2a57876cdd7d3fb83a07110adfe5",
     "creator": "Anezium"
-  }
+  },
+  "completed_at": "2026-12-14T00:21:09+00:00"
 }
