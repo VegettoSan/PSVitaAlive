@@ -18,7 +18,7 @@ inline bool buildZipRangeLayout(const std::vector<uint64_t>& sizes,
                                 uint64_t& total) {
     spans.clear();
     total = 0;
-    if (sizes.size() != 2 && sizes.size() != 4) return false;
+    if (sizes.size() != 2 && sizes.size() != 4 && sizes.size() != 6) return false;
     const uint64_t first = sizes[0];
     if (!first) return false;
     for (size_t i = 0; i < sizes.size(); ++i) {
