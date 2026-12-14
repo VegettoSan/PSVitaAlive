@@ -48,7 +48,7 @@
     "shot_03.jpg",
     "SOURCES.txt"
   ],
-  "status": "CREATING",
+  "status": "PUBLISHED_VERIFIED",
   "created_at": "2026-12-13T23:50:34+00:00",
   "source_spec": {
     "automatic": true,
@@ -63,5 +63,6 @@
     "size": 54108419,
     "sha256": "aa3dd51879897cda002a2c2720662266c7b85cbaa5adbb51bc323214a66796c7",
     "creator": "ilopiko"
-  }
+  },
+  "completed_at": "2026-12-14T04:16:21+00:00"
 }

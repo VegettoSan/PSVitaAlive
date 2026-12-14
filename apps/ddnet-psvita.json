@@ -16,11 +16,11 @@
   "v": "1.0",
   "vd": "2026-12-10",
   "sz": 54108419,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ddnet-psvita/47844dd5feda8107322c101bb2a214a80ce6ebbd2d342103e124311fe14db288.png",
+  "ic": "https://archive.org/download/psvitaalive-ddnet-psvita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ddnet-psvita/9d79d13b607dc695bb05c171cc7e9e33df95e2ac2a74c878b46b493068e35527.jpg",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ddnet-psvita/e88fec9f218485addb0382ce91b7a56e79a1ec12bfc2aca4047876815afd3988.jpg",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ddnet-psvita/e76eeea83dc0f7e97e6ad0a4c85d112f3df089e5e681ca2bd0feaf8953aeb324.jpg"
+    "https://archive.org/download/psvitaalive-ddnet-psvita/shot_01.jpg",
+    "https://archive.org/download/psvitaalive-ddnet-psvita/shot_02.jpg",
+    "https://archive.org/download/psvitaalive-ddnet-psvita/shot_03.jpg"
   ],
   "sn": "Orbit",
   "si": "gh:1491824506",
@@ -35,7 +35,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/ilopiko/ddnet-psvita/releases/download/v1.0/DDNet-PSVita-ilopiko.vpk",
+      "u": "https://archive.org/download/psvitaalive-ddnet-psvita/ddnet-psvita%20v1.0.vpk",
       "rec": true
     }
   ]
