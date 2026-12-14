@@ -17,7 +17,9 @@
   "vd": "2026-12-14",
   "sz": 2088910,
   "ic": "https://raw.githubusercontent.com/disp06/max_idinahuy/v.0.2.4/assets/icon0.png",
-  "ss": [],
+  "ss": [
+    "https://raw.githubusercontent.com/disp06/max_idinahuy/v.0.2.4/assets/icon0.png"
+  ],
   "sn": "GitHub",
   "si": "gh:1487040519",
   "su": "https://github.com/disp06/max_idinahuy",
