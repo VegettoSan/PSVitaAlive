@@ -6013,25 +6013,29 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/noxgp/fnaf1_ps_vita/releases/download/v1.0.9/FNAF1-Vita-v1.0.9.vpk",
+        "u": "https://archive.org/download/psvitaalive-five-nights-at-freddy-s-1/FNAF1-Vita-v1.0.9.vpk",
         "sz": 480601,
         "rec": true
       },
       {
-        "t": "Repository",
-        "n": "GitHub repository",
-        "u": "https://github.com/noxgp/fnaf1_ps_vita"
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/psvitaalive-five-nights-at-freddy-s-1/Game%20Files%20for%20PSVA%20fnaf1.zip",
+        "sz": 543267226,
+        "xp": "ux0:data/",
+        "ips": [
+          "fnaf1"
+        ]
       },
       {
-        "t": "Documentation",
-        "n": "Installation guide",
-        "u": "https://github.com/noxgp/fnaf1_ps_vita#installation"
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/noxgp/fnaf1_ps_vita"
       },
       {
         "t": "Other",
         "n": "Data Tool (PC)",
-        "u": "https://github.com/noxgp/fnaf1_ps_vita/releases/download/v1.0.8/FNAF1-Data-Tool-v1.0.8.zip",
-        "sz": 203199
+        "u": "https://github.com/noxgp/fnaf1_ps_vita/releases/download/v1.0.8/FNAF1-Data-Tool-v1.0.8.zip"
       },
       {
         "t": "Issues",
@@ -6039,14 +6043,14 @@
         "u": "https://github.com/noxgp/fnaf1_ps_vita/issues"
       }
     ],
+    "ic": "https://archive.org/download/psvitaalive-five-nights-at-freddy-s-1/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-five-nights-at-freddy-s-1/shot0.png"
+    ],
     "sn": "GitHub",
     "su": "https://github.com/noxgp/fnaf1_ps_vita",
     "rp": "https://github.com/noxgp/fnaf1_ps_vita/releases/tag/v1.0.8",
-    "cl": "Update 8 (Vita APP_VER 00.30). Faster office panning and revised panorama; full-resolution camera feeds are cached. Improved loading and transition timing, texture diagnostics, and Vita options.",
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/ports.png",
-    "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/ports.png"
-    ]
+    "cl": "Update 8 (Vita APP_VER 00.30). Faster office panning and revised panorama; full-resolution camera feeds are cached. Improved loading and transition timing, texture diagnostics, and Vita options."
   },
   {
     "id": "gish-revibed-vita",
