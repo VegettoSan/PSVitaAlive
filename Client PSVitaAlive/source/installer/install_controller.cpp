@@ -183,7 +183,7 @@ std::string uniqueRecoveryPath(StorageManager& st, const std::string& dir, const
 // After extraction succeeds, remove ZIP/ranges and the corresponding sidecar.
 // If a deletion fails, the remaining files stay available for manual cleanup.
 bool removeSavedZipArchive(const std::string& first, const std::string& info, unsigned parts) {
-    if (parts != 1 && parts != 2 && parts != 4) return false;
+    if (parts != 1 && parts != 2 && parts != 4 && parts != 6) return false;
     StorageManager st;
     bool ok = true;
     for (unsigned p=0; p<parts; ++p) {
@@ -659,7 +659,7 @@ bool InstallController::persistPendingZipRecovery() {
     if (!job || job->state != DownloadState::Completed) return false;
     StorageManager st;
     const unsigned parts = zipRecoveryPartCount_;
-    if ((parts != 1 && parts != 2 && parts != 4) ||
+    if ((parts != 1 && parts != 2 && parts != 4 && parts != 6) ||
         st.fileSize(job->finalPath) <= 0) return false;
     const std::string key = sanitizeRecoveryComponent(
         !pendingTitleId_.empty() ? pendingTitleId_ : pendingAppId_, "unknown");
@@ -688,7 +688,10 @@ bool InstallController::persistPendingZipRecovery() {
         moves.emplace_back(from, to);
     }
     if (parts > 1) {
-        if (parts == 2 && st.exists(job->finalPath + ".range2")) return false;
+        for (unsigned extra = parts; extra < 6; ++extra) {
+            if (st.exists(job->finalPath + ".range" + std::to_string(extra)))
+                return false;
+        }
         uint64_t size = 0;
         for (const auto& item : moves) {
             const int64_t n = st.fileSize(item.first);
@@ -852,7 +855,7 @@ std::vector<SavedZipArchive> InstallController::savedZips(
             const std::string countLabel = field("Archive parts: ");
             const unsigned partCount = countLabel.empty() ? 1u :
                 static_cast<unsigned>(std::strtoul(countLabel.c_str(), nullptr, 10));
-            if (partCount != 1 && partCount != 2 && partCount != 4) continue;
+            if (partCount != 1 && partCount != 2 && partCount != 4 && partCount != 6) continue;
             const std::string archive = partCount == 1 ? archiveBase : archiveBase + ".001";
             bool complete = true;
             for (unsigned p = 0; p < partCount; ++p) {
@@ -2625,7 +2628,8 @@ int InstallController::workerMain() {
     std::string installArchivePath=job->finalPath;
     const bool installArchiveSegmented=job->segmentedZip;
     const unsigned savedArchiveParts=installArchiveSegmented
-        ? (StorageManager().exists(job->finalPath+".range3") ? 4u : 2u) : 1u;
+        ? (StorageManager().exists(job->finalPath+".range5") ? 6u :
+           (StorageManager().exists(job->finalPath+".range3") ? 4u : 2u)) : 1u;
     bool savedBeforeExtraction=false;
     if (zipRecoveryCandidate) {
         zipRecoveryPath_=job->finalPath;
