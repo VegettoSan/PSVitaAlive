@@ -16,10 +16,10 @@
   "v": "0.5.0",
   "vd": "2026-12-12",
   "sz": 932056,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/the-x-files-game/814d8a0f635ec498a90ecfda59d8c13bdd1d3d86e4758b49bbd64f441584950b.png",
+  "ic": "https://archive.org/download/psvitaalive-the-x-files-game/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/the-x-files-game/578cf8de69949f5fb53e7c61de7068fadeb069cc0f8039fca20be96e6f13661b.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/the-x-files-game/bb21a143c4ec4ceebb10cccc799b9bba86edc1c710ce6178e9cb837b2c079353.png"
+    "https://archive.org/download/psvitaalive-the-x-files-game/shot_01.png",
+    "https://archive.org/download/psvitaalive-the-x-files-game/shot_02.png"
   ],
   "sn": "Orbit",
   "si": "gh:1420562222",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/xesf/the-x-files-game/releases/download/v0.5.0/xfiles-v0.5.0-vita.vpk",
+      "u": "https://archive.org/download/psvitaalive-the-x-files-game/the-x-files-game%20v0.5.0.vpk",
       "rec": true
     }
   ]
