@@ -41,7 +41,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ddnet-psvita/e76eeea83dc0f7e97e6ad0a4c85d112f3df089e5e681ca2bd0feaf8953aeb324.jpg": "shot_03.jpg"
   },
   "attempted": [
-    "ddnet-psvita v1.0.vpk"
+    "ddnet-psvita v1.0.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-13T23:50:34+00:00",
