@@ -767,9 +767,17 @@ bool DownloadManager::runJob(DownloadJob& job) {
         const int64_t headSize = st.fileSize(job.finalPath);
         uint64_t bytes = headSize > 0 ? static_cast<uint64_t>(headSize) : 0;
         unsigned partsFound = 1;
-        for (unsigned i = 1; i <= 3; ++i) {
+        bool missingPriorRange = false;
+        for (unsigned i = 1; i <= 5; ++i) {
             const std::string suffix = ".range" + std::to_string(i);
-            if (!st.exists(job.temporaryPath + suffix)) continue;
+            if (!st.exists(job.temporaryPath + suffix)) {
+                missingPriorRange = true;
+                continue;
+            }
+            if (missingPriorRange) {
+                moved = false; // segmented payloads must be contiguous and ordered
+                break;
+            }
             const int64_t partSize = st.fileSize(job.temporaryPath + suffix);
             if (partSize <= 0 || !st.rename(job.temporaryPath + suffix, job.finalPath + suffix)) {
                 moved = false;
@@ -778,12 +786,12 @@ bool DownloadManager::runJob(DownloadJob& job) {
             bytes += static_cast<uint64_t>(partSize);
             ++partsFound;
         }
-        if (!moved || (partsFound != 2 && partsFound != 4) ||
+        if (!moved || (partsFound != 2 && partsFound != 4 && partsFound != 6) ||
             bytes != job.expectedSize) {
             job.state = DownloadState::Failed;
             job.lastError = "segmented ZIP/VPK finalization failed";
             saveMetadata(job);
-            for (unsigned i = 1; i <= 3; ++i) {
+            for (unsigned i = 1; i <= 5; ++i) {
                 const std::string suffix = ".range" + std::to_string(i);
                 st.removeFile(job.temporaryPath + suffix);
                 st.removeFile(job.finalPath + suffix);
@@ -827,7 +835,7 @@ bool DownloadManager::cleanupCompletedJob(const std::string& jobId) {
     bool ok = true;
     if (st.exists(job->temporaryPath)) ok = st.removeFile(job->temporaryPath) && ok;
     if (st.exists(job->finalPath)) ok = st.removeFile(job->finalPath) && ok;
-    for (unsigned i = 1; i <= 3; ++i) {
+    for (unsigned i = 1; i <= 5; ++i) {
         const std::string suffix = ".range" + std::to_string(i);
         if (st.exists(job->temporaryPath + suffix)) ok = st.removeFile(job->temporaryPath + suffix) && ok;
         if (st.exists(job->finalPath + suffix)) ok = st.removeFile(job->finalPath + suffix) && ok;
