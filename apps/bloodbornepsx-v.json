@@ -3,9 +3,10 @@
   "tid": "BBPS00001",
   "n": "bloodbornePSX-V",
   "d": "BloodbornePSX-V Ps Vita Port",
-  "ld": "BloodbornePSX-V Ps Vita Port",
+  "ld": "PS vita homebrew of BloodbornePSX but built to feel more like a bloodborne in your pocket. Early days so still doing some little updates regularly. Updated data files are here or can be found on reddit. Currently working on adding the waking world workshop and Spanish support.",
   "aids": [
-    "maximum-programmer32"
+    "maximum-programmer32",
+    "fuxkhead"
   ],
   "cid": "ports",
   "sids": [
@@ -13,8 +14,8 @@
     "strategy",
     "source-port"
   ],
-  "v": "01.09",
-  "vd": "2026-11-10",
+  "v": "01.10",
+  "vd": "2026-11-26",
   "req": "- No Data",
   "sz": 1468006,
   "st": "Verified",
@@ -22,19 +23,24 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/bloodbornepsx-v-ps-vita/BloodBorne%20psx%20v01.09.vpk",
+      "u": "https://archive.org/download/bloodbornepsx-v-ps-vita/bbpsx%20v1.1.vpk",
       "sz": 1468006,
       "rec": true
     },
     {
       "t": "Game Files",
       "n": "Game Files",
-      "u": "https://archive.org/download/bloodbornepsx-v-ps-vita/Game%20Files%20for%20PSVA.zip",
-      "sz": 196712858,
+      "u": "https://archive.org/download/bloodbornepsx-v-ps-vita/Game%20Files%20for%20PSVA%20BloodbornePSX-V.zip",
+      "sz": 282381517,
       "xp": "ux0:data/",
       "ips": [
         "bbpsx"
       ]
+    },
+    {
+      "t": "Repository",
+      "n": "Github",
+      "u": "https://github.com/Fuxkhead/bbpsx-vita"
     },
     {
       "t": "Community",
@@ -42,9 +48,11 @@
       "u": "https://www.reddit.com/r/VitaPiracy/comments/1xsfgok/comment/19sf9ymi1tkec/?force-legacy-sct=1"
     }
   ],
+  "dr": 3,
   "ic": "https://archive.org/download/bloodbornepsx-v-ps-vita/icon0.png",
   "ss": [
     "https://archive.org/download/bloodbornepsx-v-ps-vita/shot0.png",
-    "https://archive.org/download/bloodbornepsx-v-ps-vita/shot1.png"
+    "https://archive.org/download/bloodbornepsx-v-ps-vita/shot1.png",
+    "https://archive.org/download/bloodbornepsx-v-ps-vita/shot2.png"
   ]
 }
