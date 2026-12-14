@@ -1,6 +1,6 @@
 # Archive.org — respaldos automáticos por lotes con GitHub Actions
 
-**Estado:** automatización probada con FMVita, VitaDB Downloader y Arx Libertatis. Ampliación a **todas las aplicaciones elegibles con ítem propio** y ejecución coordinada cada 3 horas. No utiliza Cloudflare, R2 ni servidores propios.
+**Estado:** automatización probada con FMVita, VitaDB Downloader y Arx Libertatis. Ampliación a **todas las aplicaciones elegibles con ítem propio**; ejecución inmediata tras una actualización verificada y respaldo programado diario. No utiliza Cloudflare, R2 ni servidores propios.
 
 ## Funcionamiento
 
@@ -71,7 +71,7 @@ El motor **no reintenta a ciegas** escrituras que podrían haber terminado corre
 | Tamaño del lote | 800 MiB | 800 MiB |
 | Tiempo de procesamiento | 38 minutos | 38 minutos |
 
-Se ejecuta con GitHub Actions cada **3 horas** (minuto 47 del bloque de 3 horas) y además escucha el evento `workflow_run` al terminar correctamente la sincronización oficial `Sync Verified Homebrew Releases` iniciada por Orbit. El monitor Orbit revisa releases al minuto 17 cada 3 horas. **No se sube simultáneamente con la sincronización**: el mismo `concurrency.group` serializa las escrituras para evitar conflictos. Si una ejecución coincide con otra, los pendientes se recalculan en la siguiente tanda.
+La sincronización de Orbit revisa releases cada **3 horas**. Cuando `Sync Verified Homebrew Releases` publica realmente cambios en `apps/`, envía el evento `orbit_catalog_preserve_ready` y esta tanda se inicia una sola vez para esos cambios. Una sincronización sin modificaciones no inicia una preservación innecesaria. Como recuperación ante eventos perdidos, GitHub Actions ejecuta además un respaldo diario (minuto 47, 05:47 UTC). **No se sube simultáneamente con la sincronización**: el mismo `concurrency.group` serializa las escrituras para evitar conflictos. Si una ejecución coincide con otra, los pendientes se recalculan en la siguiente tanda.
 
 Se puede iniciar manualmente en `Actions → Archive.org owned VPK backups (BATCH) → Run workflow`. En ejecución manual, `execute=false` permite previsualizar sin subir; marcar `execute=true` para usar los Secrets y transferir.
 
@@ -90,7 +90,7 @@ La página de cada ejecución muestra una tabla de `PUBLISHED_VERIFIED`, `DEFERR
 1. Revisar el PR y superar las pruebas offline, sin subir VPK.
 2. Primera ejecución con **tres aplicaciones aprobadas**, máximo 3 VPK. Revisar el reporte de Actions, la descarga pública y los cambios exactos de JSON.
 3. Solo tras comprobar esa ejecución, ampliar `enabled: true` a nuevos Homebrew con derechos y origen revisados.
-4. Mantener el workflow cada 6 horas para las futuras versiones detectadas; incorporar más apps gradualmente, sin revisar todos los VPK históricos.
+4. Mantener la preservación activada por cambios reales y el respaldo diario; incorporar más apps gradualmente, sin revisar todos los VPK históricos.
 
 Documentos relacionados: [selector de lotes](ARCHIVE_BACKUP_ACTIONS_BATCH_PILOT.md), [primer piloto exitoso](ARCHIVE_UPLOAD_FIRST_VPK_PILOT.md) y [plan general](AUTOMATIC_ARCHIVE_ORG_PRESERVATION_PLAN.md).
 
@@ -108,4 +108,4 @@ Documentos relacionados: [selector de lotes](ARCHIVE_BACKUP_ACTIONS_BATCH_PILOT.
 
 ## Ampliación a todos los candidatos elegibles (2026-11-23)
 
-El motor ya no usa una lista positiva de tres proyectos ni comprueba `license.spdx_id`. La prueba de aceptación incluye un proyecto sin campo SPDX, varios proyectos elegibles no nombrados en la configuración y una exclusión explícita que sí se respeta. Se mantienen los bloqueos de seguridad y coherencia: origen verificable, propiedad en Archive.org, no sobrescribir ningún nombre, comprobación de tamaño/hash y checkpoint durable antes de subir. **Los límites son 12 VPK, 200 MiB por VPK, 800 MiB por tanda y 38 minutos de procesamiento.** El resto queda para la siguiente ejecución de tres horas. Los proyectos fuera del alcance actual de detección segura (por ejemplo enlaces de terceros sin ítem propio, releases sin asset VPK único o alojamientos que no sean GitHub Releases) seguirán pendientes para revisión, no se publicarán como respaldados.
+El motor ya no usa una lista positiva de tres proyectos ni comprueba `license.spdx_id`. La prueba de aceptación incluye un proyecto sin campo SPDX, varios proyectos elegibles no nombrados en la configuración y una exclusión explícita que sí se respeta. Se mantienen los bloqueos de seguridad y coherencia: origen verificable, propiedad en Archive.org, no sobrescribir ningún nombre, comprobación de tamaño/hash y checkpoint durable antes de subir. **Los límites son 12 VPK, 200 MiB por VPK, 800 MiB por tanda y 38 minutos de procesamiento.** El resto queda para la siguiente ejecución programada o activada por una nueva actualización. Los proyectos fuera del alcance actual de detección segura (por ejemplo enlaces de terceros sin ítem propio, releases sin asset VPK único o alojamientos que no sean GitHub Releases) seguirán pendientes para revisión, no se publicarán como respaldados.
