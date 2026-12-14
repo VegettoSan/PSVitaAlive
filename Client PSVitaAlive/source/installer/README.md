@@ -326,8 +326,8 @@ ux0:data/psvitaalive/manual/<title_id-or-app_id>/<archive>.zip
 The move stays on `ux0:` and therefore uses `StorageManager::rename`
 rather than duplicating a potentially multi-GB archive. The failed-install UI
 exposes Keep/Delete/Report; the **Saved ZIP Files** detail menu now also
-supports complete `.zip` archives and 2/4 ordered raw-byte-range
-`.zip.001`...`.004` archives, with a separate **Retry extraction /
+supports complete `.zip` archives and 2/4/6 ordered raw-byte-range
+`.zip.001`...`.zip.006` archives, with a separate **Retry extraction /
 Delete / Cancel** menu and explicit delete confirmation. Offline retry does
 not concatenate the archive in RAM. Direct VPK, ZIP-as-VPK, PKG, plugin,
 cancelled and incomplete-download paths retain their own cleanup semantics.
@@ -359,7 +359,7 @@ and [safe ZIP overwrite](../../../docs/ZIP_SOBREESCRITURA_SEGURA_20261025.md).
 
 ## ZIP protegido antes de extraer (2026-10-27)
 
-Los ZIP de datos completos, incluso 2/4 rangos, se guardan usando
+Los ZIP de datos completos, incluso 2/4/6 rangos, se guardan usando
 `persistPendingZipRecovery()` **antes** del extractor. La extracción correcta
 elimina ZIP, partes y sidecar; error, cancelación o corte de energía conservan
 el archivo para un nuevo intento offline. Un journal en `.psva_keep_zip`
