@@ -11,8 +11,8 @@
   "sids": [
     "other"
   ],
-  "v": "01.02",
-  "vd": "2026-12-08",
+  "v": "2",
+  "vd": "2026-12-11",
   "req": "CFW (HENkaku) with taiHEN and the LumiVita kernel plugin",
   "sz": 558844,
   "st": "Legacy",
@@ -21,7 +21,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-lumivita-ui/lumivita-ui%20v01.02.vpk",
+      "u": "https://github.com/Shimakaze909/lumivita/releases/download/v2/LumiVitaUI.vpk",
       "rec": true
     },
     {
