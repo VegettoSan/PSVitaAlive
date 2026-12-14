@@ -425,6 +425,33 @@
     "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
   },
   {
+    "id": "akureyhaha",
+    "n": "akurey",
+    "av": "https://styles.redditmedia.com/t5_k7boho/styles/profileIcon_dn37bgkml8uh1.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=72674edf8227ab20c71cad617bf7eae064964788",
+    "b": "Focused on porting NSFW titles into the Vita.",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/akurey9",
+        "rec": true
+      },
+      {
+        "t": "Other",
+        "n": "Reddit Profile",
+        "u": "https://www.reddit.com/user/akureyhaha/",
+        "rec": false
+      },
+      {
+        "t": "Community",
+        "n": "Discord Community",
+        "u": "https://discord.gg/JrfUZcgWrn",
+        "rec": false
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "alamgbc",
     "n": "AlamGBC",
     "av": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png",

@@ -3374,6 +3374,47 @@
     ]
   },
   {
+    "id": "tag-after-school",
+    "tid": "AFT3RST4G",
+    "n": "Tag After School",
+    "d": "DISCLAIMER: This game includes explicit adult content.\n\nPS Vita port of Tag After School, the NSFW Side-Scroller made by DottoruGames.",
+    "ld": "Tag After School, originally created by Dottoru, running as a standalone app on the PlayStation Vita via Rinnegatamante's \"YoYoLoader\".\n\nTag After School is a pixel-art, side-scrolling survival horror game featuring mature themes where a student named \"Shota-kun\" must explore a haunted school at night and evade ghosts until 6:00 AM.\n\nDisclaimer: 18+ — Contains explicit adult content.\nOriginal game by DottoruGames.",
+    "aids": [
+      "akureyhaha"
+    ],
+    "cid": "ports",
+    "sids": [
+      "horror",
+      "other"
+    ],
+    "v": "1.0",
+    "vd": "2026-12-09",
+    "req": "Required kernel/user plugins:\n- kubridge.skprx (under *KERNEL in ur0:tai/config.txt)\n- fd_fix.skprx (under *KERNEL in ur0:tai/config.txt)\n- libshacccg.suprx (extracted via ShaRKBR33D)",
+    "sz": 12268339,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://archive.org/download/afterschool-tag-psvita/AfterschoolTag-PSVita.vpk",
+        "sz": 12268339,
+        "rec": true
+      },
+      {
+        "t": "Documentation",
+        "n": "README",
+        "u": "https://archive.org/download/afterschool-tag-psvita/READ%20BEFORE%20DOWNLOADING.txt"
+      }
+    ],
+    "ic": "https://i.ibb.co/5hMj5JXS/Screenshot-56.png",
+    "ss": [
+      "https://attachments.f95zone.to/2022/05/1829912_RJ385039_img_smp6.png",
+      "https://attachments.f95zone.to/2022/05/1829915_ef7e24d88e03ed3b00a8c238c6ed686d.jpg",
+      "https://attachments.f95zone.to/2022/05/1829907_RJ385039_img_smp1.png",
+      "https://attachments.f95zone.to/2022/05/1829923_1652360276800.png"
+    ]
+  },
+  {
     "id": "lumivita-ui",
     "tid": "LUMIVITA2",
     "n": "LumiVita UI",
@@ -15175,6 +15216,41 @@
     ]
   },
   {
+    "id": "breeding-log",
+    "tid": "BREE00001",
+    "n": "Breeding Log",
+    "d": "DISCLAIMER: This game includes explicit adult content\n\nPS Vita port of uotsuki's 2020 Side-Scroller \"Breeding Log\".",
+    "ld": "PS Vita port of Breeding Log (2020) by uotsuki for the PlayStation Vita.\n\nOriginal Description:\n\"A side-scrolling adventure game where the protagonist (you) gets to have lots of fun with your beloved childhood friend, Suzune.​\"\n\nDisclaimer: 18+ — Contains explicit sexual content (NSFW).\nCredits to Ibrahim778 for the UnityOC plugin.",
+    "aids": [
+      "akureyhaha"
+    ],
+    "cid": "ports",
+    "sids": [
+      "adventure",
+      "simulation",
+      "other"
+    ],
+    "v": "1.1",
+    "vd": "2026-11-11",
+    "req": "- Create folder \"ux0:data/BreedingLog\" if not created automatically on first boot (required for saving).\n- Overclocking (PSVshell / UnityOC) is highly recommended for 30-40 FPS and faster load times.",
+    "sz": 264136294,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://archive.org/download/breeding-log-psvita-v-1.1/BreedingLog-PSVita-v1.1.vpk",
+        "sz": 264136294,
+        "rec": true
+      }
+    ],
+    "ic": "https://cdn2.steamgriddb.com/icon/c612f7529f0108733e9574b101f568e2.ico",
+    "ss": [
+      "https://attachments.f95zone.to/2026/11/6711444_1794454154286.png",
+      "https://attachments.f95zone.to/2026/11/6711445_2026-11-11-033312-189824.png"
+    ]
+  },
+  {
     "id": "ddvita",
     "tid": "DDBV00001",
     "n": "Dungeon Deathball PSVITA",
@@ -17058,6 +17134,50 @@
         "u": "https://archive.org/download/psvitaalive-riptide-gp-vita/riptide-gp-vita%20v1.0.3.vpk",
         "rec": true
       }
+    ]
+  },
+  {
+    "id": "splatter-beach",
+    "tid": "STBC00001",
+    "n": "Splatter Beach",
+    "d": "DISCLAIMER: This game includes explicit adult content and heavy guro.\n\nPS Vita port of Ankoku Marimokan's 2013 side-scrolling action game \"Splatter Beach\".",
+    "ld": "PS Vita port of Splatter Beach (2013) by Ankoku Marimokan, ported using a custom build of NuclearRT. Japanese Only.\n\nVita-Exclusive Features:\n- Pause menu & Back to Menu (START)\n- Stretch to Full-Screen toggle (SELECT)\n- Quick Level Restart (L1)\n- Unlockable Cheats menu after beating the game (Infinite Health, Infinite Clash, Infinite Ammo, All Guns)\n\nOriginal Description:\n\"[Story]\nMutsuki was the member of a struggling idol group,\nand was on a photo shoot on an island with the other members.\nHowever, just as they started wrapping up, there was a zombie outbreak on the island.\nWill Mustuki be able to escape these monsters and safely return?\n\n[Overview]\nA 2D side scroll grotesque ryona action game.\nControl the micro bikini Mutsuki and defeat zombies and bosses to complete stages!\nA secret entrance to a hidden stage is included.\nThe captured idol members are violated by zombies and are enduring t*rture.\nIf you manage to escape you will get powerful items,\nand if you let them die you will see their pitiful ends!\"\n\nDisclaimer: 18+ NSFW/NSFL Warning — Contains heavy anime gore (guro) and explicit sexual content.",
+    "aids": [
+      "akureyhaha"
+    ],
+    "cid": "ports",
+    "sids": [
+      "action",
+      "other"
+    ],
+    "v": "1.0",
+    "vd": "2026-11-05",
+    "req": "Required Game Data:\n- Copy the game data folder into \"ux0:data/\".\n- Optional Full Save/Gallery Unlock: Copy \"save.ini\" into \"ux0:data/SplatterBeach/saves/\".",
+    "sz": 31352422,
+    "st": "Archive",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://archive.org/download/splatter-beach-vita-1.0/SplatterBeachVita1.0.vpk",
+        "sz": 31352422,
+        "rec": true
+      },
+      {
+        "t": "Data Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/splatter-beach-vita-1.0/SplatterBeach.rar",
+        "sz": 145752064,
+        "xp": "ux0:data/"
+      }
+    ],
+    "ic": "https://i.ibb.co/Xff5QHSC/Screenshot-58.png",
+    "ss": [
+      "https://i.ibb.co/4wb6y8pt/5jje88wjbrzh1.jpg",
+      "https://t.vndb.org/sf/69/223269.jpg",
+      "https://t.vndb.org/sf/65/223265.jpg",
+      "https://t.vndb.org/sf/64/223264.jpg",
+      "https://i.ibb.co/0yhWVXVM/5h15ojklbrzh1.jpg"
     ]
   },
   {
@@ -23812,6 +23932,42 @@
         "u": "https://archive.org/download/psvitaalive-eternal-legacy-vita/eternal-legacy-vita%20v1.0.0.vpk",
         "rec": true
       }
+    ]
+  },
+  {
+    "id": "riona-s-nightmare",
+    "tid": "RION00002",
+    "n": "Riona's Nightmare",
+    "d": "DISCLAIMER: This game includes explicit adult content.\n\nPS Vita port of E-made+'s 2017 Side-Scroller \"Riona's Nightmare\".",
+    "ld": "PS Vita port of Riona's Nightmare (2017) by E-made+. Fully Translated (English) and Uncensored.\n\nOriginal Description:\n\"Riona happens to be sent to a strange place all of a sudden.\n\"Where on earth am I?\"\n\nSandwiched between fear and anxiety, she tries to find her way back to home.\nHowever, awaiting her in this place are cruel monsters and dangerous traps...\n\nCan she find the passage back from this nightmare?!\nThe hidden fact will be told at the ending!​\"\n\nDisclaimer: 18+ NSFW Warning — Contains light anime gore (guro) and explicit adult content.",
+    "aids": [
+      "akureyhaha"
+    ],
+    "cid": "ports",
+    "sids": [
+      "action",
+      "other"
+    ],
+    "v": "1.0",
+    "vd": "2026-09-29",
+    "req": "Simply install the .vpk and enjoy!",
+    "sz": 81264640,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://archive.org/download/rionas-nightmare-vita-release-1.0/RionasNightmareVITA-Release1.0.vpk",
+        "sz": 81264640,
+        "rec": true
+      }
+    ],
+    "ic": "https://i.ibb.co/23Yy5V9d/Screenshot-57.png",
+    "ss": [
+      "https://attachments.f95zone.to/2021/02/1042028_a8bbc426adf15737914a02b5e28f7020.png",
+      "https://i.ibb.co/xtj82jRB/2026-12-13-202428-027994.png",
+      "https://i.ibb.co/nqnfS4fF/2026-12-13-202932-733057.png",
+      "https://i.ibb.co/TDb1yCCP/2026-12-13-202120-165602.png"
     ]
   },
   {
