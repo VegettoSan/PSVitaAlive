@@ -26,17 +26,17 @@
 namespace psvitaalive {
 namespace {
 
-constexpr size_t kParts = 4;
+constexpr size_t kParts = 6;
 // Files under 1 MiB are cheaper to download serially than to split/join.
 constexpr uint64_t kMinimumBytes = 1ULL * 1024ULL * 1024ULL;
-constexpr uint64_t kFourWayBytes = 8ULL * 1024ULL * 1024ULL;
+constexpr uint64_t kSixWayBytes = 8ULL * 1024ULL * 1024ULL;
 constexpr uint64_t kDiskReserve = 32ULL * 1024ULL * 1024ULL;
-// Large files were spending extra time joining four sequential part files.
+// Large files were spending extra time joining sequential range part files.
 // Larger sequential assembly batches reduce ux0 read/write syscalls for
 // multi-gigabyte archives. The file is never loaded fully into RAM.
 constexpr size_t kJoinBuffer = 1024 * 1024;
 // Sequential per-range writes with a bounded buffer reduce costly ux0 I/O.
-// A 256 KiB buffer per stream uses at most 1 MiB additional heap RAM.
+// Six active streams use at most 1.5 MiB for their write buffers.
 constexpr size_t kPartWriteBuffer = 256 * 1024;
 // Tiny cooperative yields during sustained ux0 disk writes, without
 // reducing the parallel connection count or changing transfer integrity.
@@ -270,7 +270,7 @@ static bool readCheckpoint(const std::string& base, RangeCheckpoint& meta) {
     unsigned count = 0, segmented = 0;
     if (n <= 0 || std::sscanf(data, "PSVARANGE2 %llu %u %u %llu",
         &total, &count, &segmented, &identity) != 4 ||
-        total < kMinimumBytes || (count != 2 && count != 4) ||
+        total < kMinimumBytes || !parallelPartCountSupported(count) ||
         segmented > 1 || identity == 0) return false;
     meta.total = static_cast<uint64_t>(total);
     meta.count = count;
@@ -298,7 +298,7 @@ static bool saveCheckpoint(const std::string& base, const RangeCheckpoint& meta)
 }
 static uint64_t savedPrefixes(const std::string& base, uint64_t total,
                               size_t partCount, bool& valid) {
-    valid = (total >= kMinimumBytes && (partCount == 2 || partCount == 4));
+    valid = (total >= kMinimumBytes && parallelPartCountSupported(static_cast<unsigned>(partCount)));
     if (!valid) return 0;
     const uint64_t chunk = total / partCount;
     uint64_t sum = 0;
@@ -466,7 +466,17 @@ ParallelArchiveOutcome downloadArchiveRanges(
     const bool sonyPspHttp = allowSonyPspHttpRanges && !keepZipParts &&
         sony_psp_ranges::acceptsProbe(resourceIdentity, url, probeEtag) && expectedEtag == probeEtag;
     const bool archiveOnly = !sonyPspHttp && url.find("archive.org/") != std::string::npos;
-    const size_t partCount = sonyPspHttp || authoritativeSize < kFourWayBytes ? 2 : kParts;
+    size_t partCount = sonyPspHttp || authoritativeSize < kSixWayBytes ? 2 : kParts;
+    RangeCheckpoint checkpoint;
+    const bool checkpointFound = readCheckpoint(destination, checkpoint);
+    // A download paused by the previous 2/4-range client must resume with its
+    // original boundaries. New eligible large downloads use six ranges.
+    if (!sonyPspHttp && checkpointFound &&
+        checkpoint.total == authoritativeSize &&
+        checkpoint.segmented == static_cast<unsigned>(keepZipParts ? 1 : 0) &&
+        parallelPartCountSupported(checkpoint.count)) {
+        partCount = checkpoint.count;
+    }
     // On the retro CDN we use two connections to bound .pkg staging space,
     // then join the verified ranges for the unchanged installer.
     if ((!archiveOnly && !sonyPspHttp && isDirectHttp(url)) ||
@@ -502,11 +512,9 @@ ParallelArchiveOutcome downloadArchiveRanges(
 
     // A checkpoint authorizes reuse only when a new, independently obtained
     // HTTP 206 probe proves the same resource size and strong validator.
-    RangeCheckpoint checkpoint;
     const std::string validator = strongValidator(probeEtag, probeModified);
     session.requiredValidator = validator; // also enforce known fresh-probe identity
     bool prefixesValid = false;
-    const bool checkpointFound = readCheckpoint(destination, checkpoint);
     const bool reuse = checkpointFound &&
         checkpoint.total == authoritativeSize && checkpoint.count == partCount &&
         checkpoint.segmented == static_cast<unsigned>(keepZipParts ? 1 : 0) &&
@@ -835,7 +843,8 @@ ParallelArchiveOutcome downloadArchiveRanges(
 
 bool materializeSegmentedZip(const std::string& base, uint64_t expectedSize) {
     SceIoStat stat{};
-    const size_t partCount = sceIoGetstat(partPath(base, 3).c_str(), &stat) >= 0 ? 4 : 2;
+    const size_t partCount = sceIoGetstat(partPath(base, 5).c_str(), &stat) >= 0
+        ? 6 : (sceIoGetstat(partPath(base, 3).c_str(), &stat) >= 0 ? 4 : 2);
     if (sceIoGetstat(partPath(base, 1).c_str(), &stat) < 0) return false;
     const bool ok = joinParts(base, expectedSize, partCount, true);
     diagnostics::log(ok ? "[HTTP] recovery ZIP materialized"
