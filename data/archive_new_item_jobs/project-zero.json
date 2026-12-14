@@ -54,7 +54,8 @@
   },
   "attempted": [
     "project-zero v1.00-beta.vpk",
-    "icon0.png"
+    "icon0.png",
+    "shot_01.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-14T00:12:24+00:00",
