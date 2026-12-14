@@ -1,5 +1,46 @@
 [
   {
+    "id": "interspecies-cave-vita",
+    "tid": "UDONGCAVE",
+    "n": "Interspecies Cave",
+    "d": "Native PS Vita port of Udonge in Interspecies Cave (v1.03). Source, PC data converter, and installable VPK. Game data is not included.",
+    "ld": "A split build of **Udonge in Interspecies Cave** for PS Vita. The VPK contains no playable game data**: the player must convert their own Steam copy on a PC and copy the result to the Vita. No Unity runtime and no Unity Player are redistributed, and the developer's \"Made with Unity\" splash is not packaged.",
+    "aids": [
+      "me11yb3an"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- DMR is required. Install DMR.skprx under KERNEL in ur0:tai/config.txt. See PLUGINS.txt.\n- The VPK contains no game data. Convert your own Steam copy before playing.\n- no playable game data: the player must convert their own Steam copy on a PC\n- README.md and PLUGINS.txt — description, install and plugin notes.\n- A PS Vita with HENkaku/Enso and VitaShell.\n- libshacccg.suprx extracted to ur0:/data/libshacccg.suprx (required by\n- ur0:tai/DMR.skprx under KERNEL in ur0:tai/config.txt. The port needs\n- The VPK and data folder contain no plugin files. DMR is required; install\n- in-game copy cannot drift. A per-launch plugin-status.txt report (requested",
+    "st": "Archive",
+    "v": "1.04",
+    "vd": "2026-12-14",
+    "sz": 4985464,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/interspecies-cave-vita/c819a86d13dfc9c84806a04ec4a7b3723cf744611d0d7548010160df8a5c1848.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/interspecies-cave-vita/4808a861c6e6e8d0fdad29a4624524d61ecd4abe836c973b9ec3285e5eff2d07.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/interspecies-cave-vita/3d34f713496d7d1d07098b42e5f62de5b9ea186f80ee7f61845cf1cc36aeab39.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1494765641",
+    "su": "https://github.com/me11yb3an/Interspecies-Cave-Vita",
+    "rp": "https://github.com/me11yb3an/Interspecies-Cave-Vita/releases/tag/v1.03",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/me11yb3an/Interspecies-Cave-Vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/me11yb3an/Interspecies-Cave-Vita/releases/download/v1.04/UDONGCAVE.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "psp2xmb",
     "tid": "PSP2XMB",
     "n": "psp2xmb",
@@ -363,47 +404,6 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-grabatron-vita/grabatron-vita%20v0.1.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
-    "id": "interspecies-cave-vita",
-    "tid": "UDONGCAVE",
-    "n": "Interspecies Cave",
-    "d": "Native PS Vita port of Udonge in Interspecies Cave (v1.03). Source, PC data converter, and installable VPK. Game data is not included.",
-    "ld": "A split build of **Udonge in Interspecies Cave** for PS Vita. The VPK contains no playable game data**: the player must convert their own Steam copy on a PC and copy the result to the Vita. No Unity runtime and no Unity Player are redistributed, and the developer's \"Made with Unity\" splash is not packaged.",
-    "aids": [
-      "me11yb3an"
-    ],
-    "cid": "ports",
-    "sids": [
-      "other"
-    ],
-    "req": "- DMR is required. Install DMR.skprx under KERNEL in ur0:tai/config.txt. See PLUGINS.txt.\n- The VPK contains no game data. Convert your own Steam copy before playing.\n- no playable game data: the player must convert their own Steam copy on a PC\n- README.md and PLUGINS.txt — description, install and plugin notes.\n- A PS Vita with HENkaku/Enso and VitaShell.\n- libshacccg.suprx extracted to ur0:/data/libshacccg.suprx (required by\n- ur0:tai/DMR.skprx under KERNEL in ur0:tai/config.txt. The port needs\n- The VPK and data folder contain no plugin files. DMR is required; install\n- in-game copy cannot drift. A per-launch plugin-status.txt report (requested",
-    "st": "Archive",
-    "v": "1.03",
-    "vd": "2026-12-13",
-    "sz": 4983300,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/interspecies-cave-vita/c819a86d13dfc9c84806a04ec4a7b3723cf744611d0d7548010160df8a5c1848.png",
-    "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/interspecies-cave-vita/4808a861c6e6e8d0fdad29a4624524d61ecd4abe836c973b9ec3285e5eff2d07.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/interspecies-cave-vita/3d34f713496d7d1d07098b42e5f62de5b9ea186f80ee7f61845cf1cc36aeab39.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1494765641",
-    "su": "https://github.com/me11yb3an/Interspecies-Cave-Vita",
-    "rp": "https://github.com/me11yb3an/Interspecies-Cave-Vita/releases/tag/v1.03",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/me11yb3an/Interspecies-Cave-Vita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://github.com/me11yb3an/Interspecies-Cave-Vita/releases/download/v1.03/UDONGCAVE.vpk",
         "rec": true
       }
     ]
@@ -916,9 +916,9 @@
     ],
     "req": "- Turn on \"Enable unsafe homebrew\" in the HENkaku settings (Adrenaline needs it too).\n- Copy UMD Video disc images (and DVD images, if you like) to ux0:umd/ or ux0:pspemu/ISO/VIDEO/.",
     "st": "Archive",
-    "v": "1.1.1",
+    "v": "1.2.1",
     "vd": "2026-12-13",
-    "sz": 1163306,
+    "sz": 1227716,
     "ic": "https://archive.org/download/psvitaalive-umd-player/icon0.png",
     "ss": [
       "https://archive.org/download/psvitaalive-umd-player/shot_01.png"
@@ -936,7 +936,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-umd-player/umd-player%20v1.1.1.vpk",
+        "u": "https://github.com/xesf/umd-player/releases/download/v1.2.1/umdplayer-v1.2.1.vpk",
         "rec": true
       }
     ]
