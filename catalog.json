@@ -301,6 +301,49 @@
     ]
   },
   {
+    "id": "soccer-physics",
+    "tid": "SOCP00001",
+    "n": "Soccer Physics",
+    "d": "A physics-based soccer game for one or two players on a single PS Vita.",
+    "ld": "Soccer Physics is a native PS Vita port of Otto-Ville Ojala’s soccer game. Each team uses one button to jump and kick. Play against the CPU or share the screen with a second player. Matches support first-to-five and endless play, with randomized rounds that change the pitch, ball or goals.",
+    "aids": [
+      "disp06"
+    ],
+    "cid": "ports",
+    "sids": [
+      "sports"
+    ],
+    "req": "All game data is included in the VPK.",
+    "st": "Archive",
+    "v": "1.01",
+    "vd": "2026-12-14",
+    "sz": 4829620,
+    "ic": "https://raw.githubusercontent.com/disp06/Soccer_Physics_ps_vita/v1.01/sce_sys/icon0.png",
+    "ss": [
+      "https://raw.githubusercontent.com/disp06/Soccer_Physics_ps_vita/v1.01/screenshots/menu.png",
+      "https://raw.githubusercontent.com/disp06/Soccer_Physics_ps_vita/v1.01/screenshots/match.png"
+    ],
+    "sn": "GitHub",
+    "si": "gh:1496755901",
+    "su": "https://github.com/disp06/Soccer_Physics_ps_vita",
+    "rp": "https://github.com/disp06/Soccer_Physics_ps_vita/releases/tag/v1.01",
+    "cl": "Bundled all 32 runtime files in the VPK. The game loads directly from app0 without an external data folder.",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/disp06/Soccer_Physics_ps_vita/releases/download/v1.01/SoccerPhysics-1.01.vpk",
+        "sz": 4829620,
+        "rec": true
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/disp06/Soccer_Physics_ps_vita"
+      }
+    ]
+  },
+  {
     "id": "aitd-series-engine-vita",
     "tid": "AITD00001",
     "n": "AITD Series Engine",
