@@ -4,6 +4,9 @@
 namespace psvitaalive {
 
 // One range owns [begin,end], inclusive. Only its contiguous prefix is reusable.
+inline bool parallelPartCountSupported(unsigned count) {
+    return count == 2 || count == 4 || count == 6;
+}
 inline uint64_t parallelPartLength(uint64_t begin, uint64_t end) {
     return end >= begin ? end - begin + 1 : 0;
 }
