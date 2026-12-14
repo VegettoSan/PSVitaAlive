@@ -71,7 +71,7 @@ struct SavedZipArchive {
     std::string archivePath; // exact validated path, not caller-supplied
     std::string target;
     std::string infoPath;
-    unsigned partCount = 1; // 1=complete ZIP, 2/4=raw byte ranges
+    unsigned partCount = 1; // 1=complete ZIP, 2/4/6=raw byte ranges
 };
 
 class InstallController {
