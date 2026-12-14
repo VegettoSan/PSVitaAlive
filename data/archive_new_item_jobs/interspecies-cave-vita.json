@@ -35,7 +35,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/interspecies-cave-vita/3d34f713496d7d1d07098b42e5f62de5b9ea186f80ee7f61845cf1cc36aeab39.png": "shot_02.png"
   },
   "attempted": [
-    "interspecies-cave-vita v1.04.vpk"
+    "interspecies-cave-vita v1.04.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-14T05:26:45+00:00",
