@@ -53,7 +53,8 @@
     "https://raw.githubusercontent.com/hypnomalice/Super-Vita-Ball-2/main/docs/screenshots/replay-list.png": "shot_05.png"
   },
   "attempted": [
-    "super-monkey-ball-2 v1.0.vpk"
+    "super-monkey-ball-2 v1.0.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-14T00:14:49+00:00",
