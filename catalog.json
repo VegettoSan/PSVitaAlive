@@ -41,6 +41,208 @@
     ]
   },
   {
+    "id": "novelreader",
+    "tid": "NVRD00001",
+    "n": "NovelReader",
+    "d": "A native PS Vita homebrew app for reading",
+    "ld": "NovelReader is a native PS Vita homebrew app for reading Unicode text, DRM-free EPUBs, and downloaded web novels. It supports offline reading, illustrations, saved progress, bookmarks, and English text-to-speech. The current source version is",
+    "aids": [
+      "basitalitech"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "ebook-reader"
+    ],
+    "req": "- Storage for the app, books, and downloads.\n- Wi-Fi for online browsing, chapter downloads, and update checks. Local reading and narration work offline.\n- Select the VPK in VitaShell and install it. The package requests extended filesystem access for reading and saving on user storage.\n- Copy supported books to ux0:data/NovelReader/books/, or another folder on ux0:.\n- Import saves references to files; it does not copy or move the originals. The browser currently exposes ux0: only and does not scan directories recursively.",
+    "st": "Archive",
+    "v": "1.0.0",
+    "vd": "2026-12-14",
+    "sz": 8042049,
+    "ic": "https://archive.org/download/psvitaalive-novelreader/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-novelreader/shot_01.png",
+      "https://archive.org/download/psvitaalive-novelreader/shot_02.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1449183753",
+    "su": "https://github.com/basitalitech/NovelReader",
+    "rp": "https://github.com/basitalitech/NovelReader/releases/tag/v0.8.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/basitalitech/NovelReader"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/basitalitech/NovelReader/releases/download/v1.0.0/NovelReader.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "pokemon-heartgold-vita",
+    "tid": "PKMNHG001",
+    "n": "Pokemon HeartGold",
+    "d": "Native single-screen 16:9 widescreen PS Vita port of Pokemon HeartGold.",
+    "ld": "Native-speed single-screen 16:9 widescreen (960x544) PlayStation Vita port of Pokemon HeartGold (PKMNHG001), powered by static AOT ARMv5->ARMv7-A recompilation, native ARM7 HLE, PlayStation button prompts, and hardware-accelerated vitaGL (SGX543MP4+) 3D rendering across all 4 Vita CPU cores.",
+    "aids": [
+      "arfatnaik0"
+    ],
+    "cid": "ports",
+    "sids": [
+      "adventure",
+      "rpg"
+    ],
+    "v": "1.0.0",
+    "vd": "2026-12-14",
+    "req": "libshacccg.suprx (required), CapUnlocker (recommended for 4-core performance), Game Files in ux0:data/PKMNHG/",
+    "sz": 70856158,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Arfatnaik0/CLN-Pokemon-HGSS-PSvita/releases/download/v1.0.0/Pokemon-HeartGold-v1.0.0.vpk",
+        "sz": 70856158,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/pokemon-soul-silver-data/Pokemon-HeartGold-Data.zip",
+        "sz": 60824519,
+        "xp": "ux0:data/",
+        "ips": [
+          "PKMNHG"
+        ]
+      },
+      {
+        "t": "Plugin",
+        "n": "CapUnlocker 1.4 (Recommended)",
+        "u": "https://github.com/GrapheneCt/CapUnlocker/releases/download/v1.4/CapUnlocker.skprx",
+        "sz": 5256,
+        "xp": "ur0:tai/",
+        "sec": "*KERNEL",
+        "ln": "ur0:tai/CapUnlocker.skprx",
+        "rq": false
+      },
+      {
+        "t": "Repository",
+        "n": "Source",
+        "u": "https://github.com/Arfatnaik0/CLN-Pokemon-HGSS-PSvita"
+      }
+    ],
+    "ic": "https://archive.org/download/psvitaalive-pokemon-heartgold-vita/media_808001f784b442c5db59a71e7c793d45c0828a1223d418209451cadc306c9685.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-pokemon-heartgold-vita/shot_01.png",
+      "https://archive.org/download/psvitaalive-pokemon-heartgold-vita/shot_02.png",
+      "https://archive.org/download/psvitaalive-pokemon-heartgold-vita/shot_03.png"
+    ],
+    "dsz": 60824519
+  },
+  {
+    "id": "pokemon-soulsilver-vita",
+    "tid": "PKMNSS001",
+    "n": "Pokemon SoulSilver",
+    "d": "Native single-screen 16:9 widescreen PS Vita port of Pokemon SoulSilver.",
+    "ld": "Native-speed single-screen 16:9 widescreen (960x544) PlayStation Vita port of Pokemon SoulSilver (PKMNSS001), powered by static AOT ARMv5->ARMv7-A recompilation, native ARM7 HLE, PlayStation button prompts, and hardware-accelerated vitaGL (SGX543MP4+) 3D rendering across all 4 Vita CPU cores.",
+    "aids": [
+      "arfatnaik0"
+    ],
+    "cid": "ports",
+    "sids": [
+      "adventure",
+      "rpg"
+    ],
+    "v": "1.0.0",
+    "vd": "2026-12-14",
+    "req": "libshacccg.suprx (required), CapUnlocker (recommended for 4-core performance), Game Files in ux0:data/PKMNSS/",
+    "sz": 70875840,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Arfatnaik0/CLN-Pokemon-HGSS-PSvita/releases/download/v1.0.0/Pokemon-SoulSilver-v1.0.0.vpk",
+        "sz": 70875840,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/pokemon-soul-silver-data/Pokemon-SoulSilver-Data.zip",
+        "sz": 60824927,
+        "xp": "ux0:data/",
+        "ips": [
+          "PKMNSS"
+        ]
+      },
+      {
+        "t": "Plugin",
+        "n": "CapUnlocker 1.4 (Recommended)",
+        "u": "https://github.com/GrapheneCt/CapUnlocker/releases/download/v1.4/CapUnlocker.skprx",
+        "sz": 5256,
+        "xp": "ur0:tai/",
+        "sec": "*KERNEL",
+        "ln": "ur0:tai/CapUnlocker.skprx",
+        "rq": false
+      },
+      {
+        "t": "Repository",
+        "n": "Source",
+        "u": "https://github.com/Arfatnaik0/CLN-Pokemon-HGSS-PSvita"
+      }
+    ],
+    "ic": "https://archive.org/download/psvitaalive-pokemon-soulsilver-vita/media_b7f299c39e5b5cc037c1f7481014d479febe6a232940165c5a609be7213aa344.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-pokemon-soulsilver-vita/shot_01.png"
+    ],
+    "dsz": 60824927
+  },
+  {
+    "id": "pokerogue-vita",
+    "tid": "PKRV00001",
+    "n": "PokeRogue",
+    "d": "Unofficial PS Vita homebrew client for PokeRogue (beta): plays the live game online with cloud saves, or offline, in an embedded QuickJS runtime with native rendering",
+    "ld": "An unofficial PlayStation Vita homebrew client for PokeRogue. It runs the **live pokerogue.net game**, which means automatic updates, online accounts and cloud saves, much like the online mode of Admiral-Billy's PokeRogue App on desktop and Android. It can also play an offline build of the game from the memory card.",
+    "aids": [
+      "krappau"
+    ],
+    "cid": "ports",
+    "sids": [
+      "roguelite",
+      "rpg"
+    ],
+    "req": "- Play online: the live game from pokerogue.net, so you always get the current version. You log in with your PokeRogue account and your saves are in the cloud, as in the browser. Needs Wi-Fi.\n- A hacked PS Vita (HENkaku, h-encore or Ensō). Tested on firmware 3.65.\n- Enable Unsafe Homebrew turned on in Settings → HENkaku Settings. The app is marked unsafe so it can raise the CPU clock.\n- Wi-Fi for online mode and for downloading the offline game.\n- For offline mode, about 550 MB free on ux0: (the app checks before downloading).",
+    "st": "Archive",
+    "v": "1.2",
+    "vd": "2026-12-14",
+    "sz": 3591853,
+    "ic": "https://archive.org/download/psvitaalive-pokerogue-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-pokerogue-vita/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1418706879",
+    "su": "https://github.com/krappaU/pokerogue-vita",
+    "rp": "https://github.com/krappaU/pokerogue-vita/releases/tag/v1.1",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/krappaU/pokerogue-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/krappaU/pokerogue-vita/releases/download/v1.2/pokerogue-1.2.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "psp2xmb",
     "tid": "PSP2XMB",
     "n": "psp2xmb",
@@ -3455,47 +3657,6 @@
     ]
   },
   {
-    "id": "novelreader",
-    "tid": "NVRD00001",
-    "n": "NovelReader",
-    "d": "A native PS Vita homebrew app for reading",
-    "ld": "NovelReader is a native PS Vita homebrew app for reading Unicode text, DRM-free EPUBs, and downloaded web novels. It supports offline reading, illustrations, saved progress, bookmarks, and English text-to-speech. The current source version is",
-    "aids": [
-      "basitalitech"
-    ],
-    "cid": "utilities",
-    "sids": [
-      "ebook-reader"
-    ],
-    "req": "- Storage for the app, books, and downloads.\n- Wi-Fi for online browsing, chapter downloads, and update checks. Local reading and narration work offline.\n- Select the VPK in VitaShell and install it. The package requests extended filesystem access for reading and saving on user storage.\n- Copy supported books to ux0:data/NovelReader/books/, or another folder on ux0:.\n- Import saves references to files; it does not copy or move the originals. The browser currently exposes ux0: only and does not scan directories recursively.",
-    "st": "Archive",
-    "v": "0.9.0",
-    "vd": "2026-12-09",
-    "sz": 6906585,
-    "ic": "https://archive.org/download/psvitaalive-novelreader/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-novelreader/shot_01.png",
-      "https://archive.org/download/psvitaalive-novelreader/shot_02.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1449183753",
-    "su": "https://github.com/basitalitech/NovelReader",
-    "rp": "https://github.com/basitalitech/NovelReader/releases/tag/v0.8.0",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/basitalitech/NovelReader"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-novelreader/novelreader%20v0.9.0.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
     "id": "psvitahub",
     "tid": "PSVITAHUB",
     "n": "PS Vita Hub",
@@ -3961,126 +4122,6 @@
     "ss": [
       "https://archive.org/download/psva-need-for-speed-hot-pursuit-2-ps-vita/shot0.png"
     ]
-  },
-  {
-    "id": "pokemon-heartgold-vita",
-    "tid": "PKMNHG001",
-    "n": "Pokemon HeartGold",
-    "d": "Native single-screen 16:9 widescreen PS Vita port of Pokemon HeartGold.",
-    "ld": "Native-speed single-screen 16:9 widescreen (960x544) PlayStation Vita port of Pokemon HeartGold (PKMNHG001), powered by static AOT ARMv5->ARMv7-A recompilation, native ARM7 HLE, PlayStation button prompts, and hardware-accelerated vitaGL (SGX543MP4+) 3D rendering across all 4 Vita CPU cores.",
-    "aids": [
-      "arfatnaik0"
-    ],
-    "cid": "ports",
-    "sids": [
-      "adventure",
-      "rpg"
-    ],
-    "v": "0.9.5",
-    "vd": "2026-12-08",
-    "req": "libshacccg.suprx (required), CapUnlocker (recommended for 4-core performance), Game Files in ux0:data/PKMNHG/",
-    "sz": 68122865,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-pokemon-heartgold-vita/pokemon-heartgold-vita%20v0.9.5.vpk",
-        "sz": 68122865,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/pokemon-soul-silver-data/Pokemon-HeartGold-Data.zip",
-        "sz": 60824519,
-        "xp": "ux0:data/",
-        "ips": [
-          "PKMNHG"
-        ]
-      },
-      {
-        "t": "Plugin",
-        "n": "CapUnlocker 1.4 (Recommended)",
-        "u": "https://github.com/GrapheneCt/CapUnlocker/releases/download/v1.4/CapUnlocker.skprx",
-        "sz": 5256,
-        "xp": "ur0:tai/",
-        "sec": "*KERNEL",
-        "ln": "ur0:tai/CapUnlocker.skprx",
-        "rq": false
-      },
-      {
-        "t": "Repository",
-        "n": "Source",
-        "u": "https://github.com/Arfatnaik0/CLN-Pokemon-HGSS-PSvita"
-      }
-    ],
-    "ic": "https://archive.org/download/psvitaalive-pokemon-heartgold-vita/media_808001f784b442c5db59a71e7c793d45c0828a1223d418209451cadc306c9685.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-pokemon-heartgold-vita/shot_01.png",
-      "https://archive.org/download/psvitaalive-pokemon-heartgold-vita/shot_02.png",
-      "https://archive.org/download/psvitaalive-pokemon-heartgold-vita/shot_03.png"
-    ],
-    "dsz": 60824519
-  },
-  {
-    "id": "pokemon-soulsilver-vita",
-    "tid": "PKMNSS001",
-    "n": "Pokemon SoulSilver",
-    "d": "Native single-screen 16:9 widescreen PS Vita port of Pokemon SoulSilver.",
-    "ld": "Native-speed single-screen 16:9 widescreen (960x544) PlayStation Vita port of Pokemon SoulSilver (PKMNSS001), powered by static AOT ARMv5->ARMv7-A recompilation, native ARM7 HLE, PlayStation button prompts, and hardware-accelerated vitaGL (SGX543MP4+) 3D rendering across all 4 Vita CPU cores.",
-    "aids": [
-      "arfatnaik0"
-    ],
-    "cid": "ports",
-    "sids": [
-      "adventure",
-      "rpg"
-    ],
-    "v": "0.9.5",
-    "vd": "2026-12-08",
-    "req": "libshacccg.suprx (required), CapUnlocker (recommended for 4-core performance), Game Files in ux0:data/PKMNSS/",
-    "sz": 68136032,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-pokemon-soulsilver-vita/pokemon-soulsilver-vita%20v0.9.5.vpk",
-        "sz": 68136032,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/pokemon-soul-silver-data/Pokemon-SoulSilver-Data.zip",
-        "sz": 60824927,
-        "xp": "ux0:data/",
-        "ips": [
-          "PKMNSS"
-        ]
-      },
-      {
-        "t": "Plugin",
-        "n": "CapUnlocker 1.4 (Recommended)",
-        "u": "https://github.com/GrapheneCt/CapUnlocker/releases/download/v1.4/CapUnlocker.skprx",
-        "sz": 5256,
-        "xp": "ur0:tai/",
-        "sec": "*KERNEL",
-        "ln": "ur0:tai/CapUnlocker.skprx",
-        "rq": false
-      },
-      {
-        "t": "Repository",
-        "n": "Source",
-        "u": "https://github.com/Arfatnaik0/CLN-Pokemon-HGSS-PSvita"
-      }
-    ],
-    "ic": "https://archive.org/download/psvitaalive-pokemon-soulsilver-vita/media_b7f299c39e5b5cc037c1f7481014d479febe6a232940165c5a609be7213aa344.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-pokemon-soulsilver-vita/shot_01.png"
-    ],
-    "dsz": 60824927
   },
   {
     "id": "silent-hill-2",
@@ -16675,47 +16716,6 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-bsky-vita/bsky-vita%20v1.0.1.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
-    "id": "pokerogue-vita",
-    "tid": "PKRV00001",
-    "n": "PokeRogue",
-    "d": "Unofficial PS Vita homebrew client for PokeRogue (beta): plays the live game online with cloud saves, or offline, in an embedded QuickJS runtime with native rendering",
-    "ld": "An unofficial PlayStation Vita homebrew client for PokeRogue. It runs the **live pokerogue.net game**, which means automatic updates, online accounts and cloud saves, much like the online mode of Admiral-Billy's PokeRogue App on desktop and Android. It can also play an offline build of the game from the memory card.",
-    "aids": [
-      "krappau"
-    ],
-    "cid": "ports",
-    "sids": [
-      "roguelite",
-      "rpg"
-    ],
-    "req": "- Play online: the live game from pokerogue.net, so you always get the current version. You log in with your PokeRogue account and your saves are in the cloud, as in the browser. Needs Wi-Fi.\n- A hacked PS Vita (HENkaku, h-encore or Ensō). Tested on firmware 3.65.\n- Enable Unsafe Homebrew turned on in Settings → HENkaku Settings. The app is marked unsafe so it can raise the CPU clock.\n- Wi-Fi for online mode and for downloading the offline game.\n- For offline mode, about 550 MB free on ux0: (the app checks before downloading).",
-    "st": "Archive",
-    "v": "1.1",
-    "vd": "2026-11-07",
-    "sz": 3568699,
-    "ic": "https://archive.org/download/psvitaalive-pokerogue-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-pokerogue-vita/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1418706879",
-    "su": "https://github.com/krappaU/pokerogue-vita",
-    "rp": "https://github.com/krappaU/pokerogue-vita/releases/tag/v1.1",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/krappaU/pokerogue-vita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-pokerogue-vita/pokerogue-vita%20v1.1.vpk",
         "rec": true
       }
     ]
