@@ -1,0 +1,54 @@
+{
+  "id": "implosion-never-lose-hope",
+  "tid": "IMPL00001",
+  "n": "Implosion: Never Lose Hope",
+  "d": "An Android → PS Vita loader port of Implosion: Never Lose Hope",
+  "ld": "An Android → PS Vita loader port of Implosion: Never Lose Hope (Rayark, Android v1.5.6, versionCode 200463000, Unity 2018.4.14f1 IL2CPP) using so_loader + vitaGL + FalsoJNI + kubridge.",
+  "aids": [
+    "dtwnkhung"
+  ],
+  "cid": "ports",
+  "sids": [
+    "platformer",
+    "shooter",
+    "strategy",
+    "source-port"
+  ],
+  "v": "1.0.0",
+  "vd": "2026-12-07",
+  "req": "- kubridge.skprx installed under *KERNEL in ur0:tai/config.txt.\n- libshacccg.suprx extracted to ur0:data/libshacccg.suprx (e.g., via ShaRKBR33D).\n- Legally owned Android v1.5.6 (versionCode 200463000, armeabi-v7a) of com.rayark.implosion (APK + main.200463000.com.rayark.implosion.obb).",
+  "sz": 1153434,
+  "st": "Verified",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/implosion-never-lose-hope-ps-vita/implosion_vita%20v1.0.0.vpk",
+      "sz": 1153434,
+      "rec": true
+    },
+    {
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/implosion-never-lose-hope-ps-vita/Game%20Files%20for%20PSVA%20Implosion%20Never%20Lose%20Hope.zip",
+      "sz": 3221225472,
+      "xp": "ux0:data/",
+      "ips": [
+        "implosion"
+      ]
+    },
+    {
+      "t": "Repository",
+      "n": "Github",
+      "u": "https://github.com/dtwnkhung/Implosion_psvita_port"
+    }
+  ],
+  "ic": "https://archive.org/download/implosion-never-lose-hope-ps-vita/icon0.png",
+  "ss": [
+    "https://archive.org/download/implosion-never-lose-hope-ps-vita/shot0.png",
+    "https://archive.org/download/implosion-never-lose-hope-ps-vita/shot1.png",
+    "https://archive.org/download/implosion-never-lose-hope-ps-vita/shot2.png",
+    "https://archive.org/download/implosion-never-lose-hope-ps-vita/shot3.png",
+    "https://archive.org/download/implosion-never-lose-hope-ps-vita/shot4.png"
+  ]
+}
