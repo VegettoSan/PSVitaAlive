@@ -1,0 +1,44 @@
+{
+  "app_id": "lumivita-ui",
+  "identifier": "psvitaalive-lumivita-ui",
+  "source_url": "https://github.com/Shimakaze909/lumivita/releases/download/v2/LumiVitaUI.vpk",
+  "files": {
+    "lumivita-ui v01.02.vpk": {
+      "size": 558844,
+      "md5": "07ffbdf24655882b53ecd12154277f05",
+      "sha256": "4ef006d7cf53ecc3c2c0deff02fe1c8f29c52413301ecbd1b2438388cf69ce47"
+    },
+    "icon0.png": {
+      "size": 1917,
+      "md5": "f3c8b033bb8f389bb761df74d596c580",
+      "sha256": "366ee4cef897859b79901e6beaad4a60368427187ec3e7b42cf0ec71667e7150"
+    },
+    "SOURCES.txt": {
+      "size": 390,
+      "md5": "b698565399d6433c270ce0a8489f7be1",
+      "sha256": "d1f68e72ac17212f91e5a441a3e8377c31c34f23b9c9c8470fc396885aa7aa30"
+    }
+  },
+  "media": {
+    "https://github.com/Shimakaze909/lumivita/releases/download/v2/icon0.png": "icon0.png"
+  },
+  "attempted": [
+    "lumivita-ui v01.02.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-14T00:10:50+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "LUMIVITA2",
+    "name": "LumiVita UI",
+    "search_title": "LumiVita UI",
+    "version": "01.02",
+    "repo": "Shimakaze909/lumivita",
+    "tag": "v2",
+    "asset": "LumiVitaUI.vpk",
+    "url": "https://github.com/Shimakaze909/lumivita/releases/download/v2/LumiVitaUI.vpk",
+    "size": 558844,
+    "sha256": "4ef006d7cf53ecc3c2c0deff02fe1c8f29c52413301ecbd1b2438388cf69ce47",
+    "creator": "Shimakaze909"
+  }
+}
