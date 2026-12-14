@@ -1,0 +1,48 @@
+{
+  "id": "sonic-riders",
+  "tid": "SNRD00001",
+  "n": "Sonic Riders",
+  "d": "Unofficial PS Vita port of Sonic Riders (PC 2006).",
+  "ld": "Unofficial PS Vita port of Sonic Riders (PC 2006).",
+  "aids": [
+    "papilenote"
+  ],
+  "cid": "ports",
+  "sids": [
+    "platformer",
+    "source-port"
+  ],
+  "v": "1.0",
+  "vd": "2026-12-13",
+  "req": "- libshacccg.suprx\n- About 1.4 GB free on ux0: (when packed with tools/prepare_data.py, down from ~3.07 GB).",
+  "sz": 11010048,
+  "st": "Verified",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/sonic-riders-ps-vita-port/sonicriders%201.0.vpk",
+      "sz": 11010048,
+      "rec": true
+    },
+    {
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/sonic-riders-ps-vita-port/Game%20Files%20for%20PSVA%20Sonic%20Riders.zip",
+      "sz": 1395864371,
+      "xp": "ux0:data/",
+      "ips": [
+        "sonicriders"
+      ]
+    },
+    {
+      "t": "Repository",
+      "n": "Github",
+      "u": "https://github.com/papilenote/vita-ports/tree/main/Sonic%20Riders"
+    }
+  ],
+  "ic": "https://archive.org/download/sonic-riders-ps-vita-port/icon0.png",
+  "ss": [
+    "https://archive.org/download/sonic-riders-ps-vita-port/shot0.png"
+  ]
+}
