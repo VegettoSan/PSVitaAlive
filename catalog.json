@@ -6285,7 +6285,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Anvi097/xsystem4/releases/download/v1.00/Rance01-Vita-v1.00.vpk",
+        "u": "https://archive.org/download/psvitaalive-rance-01-quest-for-hikari/rance-01-quest-for-hikari%20v1.00.vpk",
         "sz": 19492768,
         "rec": true
       },
@@ -6295,12 +6295,12 @@
         "u": "https://github.com/Anvi097/xsystem4/tree/vita-port"
       }
     ],
-    "ic": "https://raw.githubusercontent.com/Anvi097/xsystem4/store-assets/icon0.png",
+    "ic": "https://archive.org/download/psvitaalive-rance-01-quest-for-hikari/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/Anvi097/xsystem4/store-assets/screenshot2.jpg",
-      "https://raw.githubusercontent.com/Anvi097/xsystem4/store-assets/screenshot4.jpg",
-      "https://raw.githubusercontent.com/Anvi097/xsystem4/store-assets/screenshot1.jpg",
-      "https://raw.githubusercontent.com/Anvi097/xsystem4/store-assets/screenshot3.jpg"
+      "https://archive.org/download/psvitaalive-rance-01-quest-for-hikari/shot_01.jpg",
+      "https://archive.org/download/psvitaalive-rance-01-quest-for-hikari/shot_02.jpg",
+      "https://archive.org/download/psvitaalive-rance-01-quest-for-hikari/shot_03.jpg",
+      "https://archive.org/download/psvitaalive-rance-01-quest-for-hikari/shot_04.jpg"
     ]
   },
   {
@@ -9621,9 +9621,19 @@
       },
       {
         "t": "Game Files",
-        "n": "Game Files English",
-        "u": "https://archive.org/download/halo-ce-ps-vita-direct3d/Game%20Files%20English.zip",
-        "sz": 1857573356,
+        "n": "Game Files + Multiplayer English",
+        "u": "https://archive.org/download/halo-ce-ps-vita-direct3d/Game%20Files%20for%20PSVA%20Halo%20CE%20EN.zip",
+        "sz": 2147483648,
+        "xp": "ux0:data/",
+        "ips": [
+          "haloce-vita"
+        ]
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files + Multiplayer Spanish",
+        "u": "https://archive.org/download/halo-ce-ps-vita-direct3d/Game%20Files%20for%20PSVA%20Halo%20CE%20ES.zip",
+        "sz": 2040109466,
         "xp": "ux0:data/",
         "ips": [
           "haloce-vita"
@@ -9635,6 +9645,7 @@
         "u": "https://github.com/BirchWoodGod/halo-ce-vita"
       }
     ],
+    "dr": 1,
     "ic": "https://archive.org/download/halo-ce-ps-vita-direct3d/icon0.png",
     "ss": [
       "https://archive.org/download/halo-ce-ps-vita-direct3d/shot0.png",
