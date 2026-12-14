@@ -11486,6 +11486,21 @@
     "ic": "https://github.com/svennd.png"
   },
   {
+    "id": "sweetpalma",
+    "n": "SweetPalma",
+    "av": "https://avatars.githubusercontent.com/u/17027163?v=4",
+    "b": "",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/sweetpalma",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "swisha33",
     "n": "Swisha33",
     "av": "https://avatars.githubusercontent.com/u/96265569?v=4",
