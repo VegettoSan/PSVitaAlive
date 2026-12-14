@@ -24,6 +24,7 @@ inline bool parseZipRecoveryTransaction(const std::string& str, const std::strin
     if (count == "1") t.parts = 1;
     else if (count == "2") t.parts = 2;
     else if (count == "4") t.parts = 4;
+    else if (count == "6") t.parts = 6;
     else return false;
     t.info = str.substr(c+1);
     const std::string from = job + "/";
