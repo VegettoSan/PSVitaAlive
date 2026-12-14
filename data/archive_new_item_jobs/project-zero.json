@@ -1,0 +1,74 @@
+{
+  "app_id": "project-zero",
+  "identifier": "psvitaalive-project-zero",
+  "source_url": "https://github.com/Anezium/MikuPan-PSVita/releases/download/v1.00-beta/Project-Zero-EU-25th.vpk",
+  "files": {
+    "project-zero v1.00-beta.vpk": {
+      "size": 10457729,
+      "md5": "76e81481649655ed6ce62f0259020310",
+      "sha256": "7757b4188e5e577c2e4557c97f905739ad8a2a57876cdd7d3fb83a07110adfe5"
+    },
+    "icon0.png": {
+      "size": 12928,
+      "md5": "0589501a063a2ccdaec9d6999b1fb6e8",
+      "sha256": "0d73158e3350b0190134b99d6adb75abc4a86ff1329c6d81f91c9bf8f62071b1"
+    },
+    "shot_01.png": {
+      "size": 297147,
+      "md5": "6eb6082eec7fcca169aaab7be4cf51e5",
+      "sha256": "6da38b5e5566bdd6014de95d88c38ceac1b52cbdba3993086773ecd5beb31fa2"
+    },
+    "shot_02.png": {
+      "size": 425041,
+      "md5": "a82baf0d4ab57d5f0486ca812449243b",
+      "sha256": "4f01e4dac22f36c38b40c902a2945245694985e2546c8669323aa31755b864f1"
+    },
+    "shot_03.png": {
+      "size": 359107,
+      "md5": "12bdbd593ba328e60a6e5cd8bb2a6fa1",
+      "sha256": "cc7ac41692285a73dd74335d1493340d6be88bb8c8251841d3363074661d3cc0"
+    },
+    "shot_04.png": {
+      "size": 325534,
+      "md5": "f0c7ad6dcdd53e506b7ee58b921422e4",
+      "sha256": "a7560b1e976ffbf257548ed02cd99299141e62db837dbe79b52ce84218395891"
+    },
+    "shot_05.png": {
+      "size": 373210,
+      "md5": "86bfa31edd61cf7a270bcb2e322be762",
+      "sha256": "f68064ecc25c8f732ac3bb3a67fbee66d2c5107cd670efcc9d780e5ea29b8841"
+    },
+    "SOURCES.txt": {
+      "size": 942,
+      "md5": "5249fb51103d53b8694ded45e6fdfedd",
+      "sha256": "308a97b215b85010be3c36c6613bbcf396209be6bdb2893a3a4d0c8d956812ab"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/Anezium/MikuPan-PSVita/media/icon.png": "icon0.png",
+    "https://raw.githubusercontent.com/Anezium/MikuPan-PSVita/media/screenshots/camera-obscura.png": "shot_01.png",
+    "https://raw.githubusercontent.com/Anezium/MikuPan-PSVita/media/screenshots/himuro.png": "shot_02.png",
+    "https://raw.githubusercontent.com/Anezium/MikuPan-PSVita/media/screenshots/courtyard.png": "shot_03.png",
+    "https://raw.githubusercontent.com/Anezium/MikuPan-PSVita/media/screenshots/battle.png": "shot_04.png",
+    "https://raw.githubusercontent.com/Anezium/MikuPan-PSVita/media/screenshots/armor.png": "shot_05.png"
+  },
+  "attempted": [
+    "project-zero v1.00-beta.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-14T00:12:24+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "PZEROEU01",
+    "name": "Project Zero (Fatal Frame)",
+    "search_title": "Project Zero (Fatal Frame)",
+    "version": "1.00-beta",
+    "repo": "Anezium/MikuPan-PSVita",
+    "tag": "v1.00-beta",
+    "asset": "Project-Zero-EU-25th.vpk",
+    "url": "https://github.com/Anezium/MikuPan-PSVita/releases/download/v1.00-beta/Project-Zero-EU-25th.vpk",
+    "size": 10457729,
+    "sha256": "7757b4188e5e577c2e4557c97f905739ad8a2a57876cdd7d3fb83a07110adfe5",
+    "creator": "Anezium"
+  }
+}
