@@ -2208,6 +2208,214 @@
         "matches": [],
         "outer_sha256": "df106f6b4bfe666dace20f908862ecba4d7622a9b17fedf69802ef1fa8eafb8b"
       }
+    },
+    "a782a2ed6f2b17152a876b1c704ce5399c3fa8836564233fbf1a7cb4c7e31d59": {
+      "app_id": "aitd-series-engine-vita",
+      "title_id": "AITD00001",
+      "asset": {
+        "repo": "xesf/aitd",
+        "tag": "v0.7.3",
+        "release_id": 480841572,
+        "asset_id": 876548313,
+        "name": "aitd-vita-0.7.3.zip",
+        "url": "https://github.com/xesf/aitd/releases/download/v0.7.3/aitd-vita-0.7.3.zip",
+        "size": 767874,
+        "updated_at": "2026-12-13T21:47:18Z",
+        "digest": "sha256:76ae8f631ee18110718afc1ad69cdbe9b4b562ded9b82a8202a4e28433368106"
+      },
+      "result": {
+        "status": "VPK_FOUND",
+        "matches": [
+          {
+            "entry": "aitd.vpk",
+            "size": 743288,
+            "sha256": "2140774c4765c5e137485660732f0a1541640c3c6aa753a566caa2f8447ab86e",
+            "title_id": "AITD00001"
+          }
+        ],
+        "vpk_entries": 1,
+        "outer_sha256": "76ae8f631ee18110718afc1ad69cdbe9b4b562ded9b82a8202a4e28433368106"
+      }
+    },
+    "eda3ea61a572a1533f3ee3f0094546bfc54aa1e19ce149edbea259510612c26f": {
+      "app_id": "aitd-series-engine-vita",
+      "title_id": "AITD00001",
+      "asset": {
+        "repo": "xesf/aitd",
+        "tag": "v0.7.3",
+        "release_id": 480841572,
+        "asset_id": 876548316,
+        "name": "aitd-win9x-0.7.3.zip",
+        "url": "https://github.com/xesf/aitd/releases/download/v0.7.3/aitd-win9x-0.7.3.zip",
+        "size": 326856,
+        "updated_at": "2026-12-13T21:47:18Z",
+        "digest": "sha256:f0f7fc578059e76c35bfebd916f88ce07d38f8e14ee8821cccc38fc71d905569"
+      },
+      "result": {
+        "status": "NO_VPK",
+        "matches": [],
+        "outer_sha256": "f0f7fc578059e76c35bfebd916f88ce07d38f8e14ee8821cccc38fc71d905569"
+      }
+    },
+    "1eb31584ccd9ea62217bf1db6880c8a1272d038c9313209d6eb7f457620f11bf": {
+      "app_id": "aitd-series-engine-vita",
+      "title_id": "AITD00001",
+      "asset": {
+        "repo": "xesf/aitd",
+        "tag": "v0.7.3",
+        "release_id": 480841572,
+        "asset_id": 876548259,
+        "name": "aitd-macos-0.7.3.zip",
+        "url": "https://github.com/xesf/aitd/releases/download/v0.7.3/aitd-macos-0.7.3.zip",
+        "size": 367307,
+        "updated_at": "2026-12-13T21:47:17Z",
+        "digest": "sha256:19c884ea600f0cf6778116767fd0ae1cb6dd5beef1fe1e40c00f89db745e267e"
+      },
+      "result": {
+        "status": "NO_VPK",
+        "matches": [],
+        "outer_sha256": "19c884ea600f0cf6778116767fd0ae1cb6dd5beef1fe1e40c00f89db745e267e"
+      }
+    },
+    "b2142ca65fbd574d5f1165e7fc732819b98b535c643ce796c84c0962532628d4": {
+      "app_id": "aitd-series-engine-vita",
+      "title_id": "AITD00001",
+      "asset": {
+        "repo": "xesf/aitd",
+        "tag": "v0.7.3",
+        "release_id": 480841572,
+        "asset_id": 876548314,
+        "name": "aitd-web-0.7.3.zip",
+        "url": "https://github.com/xesf/aitd/releases/download/v0.7.3/aitd-web-0.7.3.zip",
+        "size": 367834,
+        "updated_at": "2026-12-13T21:47:18Z",
+        "digest": "sha256:9c0f7245303737efc6dad891bc4bf3337dd5fd827b8e410ddcf6b13200e987c4"
+      },
+      "result": {
+        "status": "NO_VPK",
+        "matches": [],
+        "outer_sha256": "9c0f7245303737efc6dad891bc4bf3337dd5fd827b8e410ddcf6b13200e987c4"
+      }
+    },
+    "758737292af6dcf8f1e36a061c085bc26ddb6e6b9c1e97de430c502bc48d0bf0": {
+      "app_id": "aitd-series-engine-vita",
+      "title_id": "AITD00001",
+      "asset": {
+        "repo": "xesf/aitd",
+        "tag": "v0.7.3",
+        "release_id": 480841572,
+        "asset_id": 876548261,
+        "name": "aitd-dos-0.7.3.zip",
+        "url": "https://github.com/xesf/aitd/releases/download/v0.7.3/aitd-dos-0.7.3.zip",
+        "size": 381332,
+        "updated_at": "2026-12-13T21:47:17Z",
+        "digest": "sha256:ed8d23ac4eddb256cb255de9a4258bb1dae3de4014c98b2701bf2b0c0407e95b"
+      },
+      "result": {
+        "status": "NO_VPK",
+        "matches": [],
+        "outer_sha256": "ed8d23ac4eddb256cb255de9a4258bb1dae3de4014c98b2701bf2b0c0407e95b"
+      }
+    },
+    "709c997957e98cfa22ca46d8e67aefa49783aa0de932910c2d14d10595f78e8c": {
+      "app_id": "aitd-series-engine-vita",
+      "title_id": "AITD00001",
+      "asset": {
+        "repo": "xesf/aitd",
+        "tag": "v0.7.3",
+        "release_id": 480841572,
+        "asset_id": 876548260,
+        "name": "aitd-ios-0.7.3.zip",
+        "url": "https://github.com/xesf/aitd/releases/download/v0.7.3/aitd-ios-0.7.3.zip",
+        "size": 399461,
+        "updated_at": "2026-12-13T21:47:17Z",
+        "digest": "sha256:706bfe5d31d552185cd8f71065285e9edd3ab00ca95b92390d32eeca2dca4218"
+      },
+      "result": {
+        "status": "NO_VPK",
+        "matches": [],
+        "outer_sha256": "706bfe5d31d552185cd8f71065285e9edd3ab00ca95b92390d32eeca2dca4218"
+      }
+    },
+    "46e5ea595d815669869b0424bd02044e3b6ae3879acee7905096d06b4cdecb25": {
+      "app_id": "aitd-series-engine-vita",
+      "title_id": "AITD00001",
+      "asset": {
+        "repo": "xesf/aitd",
+        "tag": "v0.7.3",
+        "release_id": 480841572,
+        "asset_id": 876548387,
+        "name": "aitd-windows-0.7.3.zip",
+        "url": "https://github.com/xesf/aitd/releases/download/v0.7.3/aitd-windows-0.7.3.zip",
+        "size": 574220,
+        "updated_at": "2026-12-13T21:47:18Z",
+        "digest": "sha256:025eceb3d05423280c2904a0281161a7a75f925a0d20bd2db9c72a6fee9d80b0"
+      },
+      "result": {
+        "status": "NO_VPK",
+        "matches": [],
+        "outer_sha256": "025eceb3d05423280c2904a0281161a7a75f925a0d20bd2db9c72a6fee9d80b0"
+      }
+    },
+    "fe84426bd2678f3251190b7c2a4b477ed38bd4775cbe11efffe3ce1db79daa64": {
+      "app_id": "aitd-series-engine-vita",
+      "title_id": "AITD00001",
+      "asset": {
+        "repo": "xesf/aitd",
+        "tag": "v0.7.3",
+        "release_id": 480841572,
+        "asset_id": 876548266,
+        "name": "aitd-android-0.7.3.zip",
+        "url": "https://github.com/xesf/aitd/releases/download/v0.7.3/aitd-android-0.7.3.zip",
+        "size": 1181256,
+        "updated_at": "2026-12-13T21:47:17Z",
+        "digest": "sha256:52f925ce8ecd1e7e99333a4a255a3a369f543f2301f6fdbcf90647837e4e2bdf"
+      },
+      "result": {
+        "status": "NO_VPK",
+        "matches": [],
+        "outer_sha256": "52f925ce8ecd1e7e99333a4a255a3a369f543f2301f6fdbcf90647837e4e2bdf"
+      }
+    },
+    "1f18c43a2b7a0c7c190d9cac5cea83f8f9cb850bad09a61d7fce8dd399eaf413": {
+      "app_id": "aitd-series-engine-vita",
+      "title_id": "AITD00001",
+      "asset": {
+        "repo": "xesf/aitd",
+        "tag": "v0.7.3",
+        "release_id": 480841572,
+        "asset_id": 876548263,
+        "name": "aitd-linux-0.7.3.zip",
+        "url": "https://github.com/xesf/aitd/releases/download/v0.7.3/aitd-linux-0.7.3.zip",
+        "size": 1428181,
+        "updated_at": "2026-12-13T21:47:17Z",
+        "digest": "sha256:a84e76f85697c71d9441c92f615927840dfc3529ad6c5b3e89cd6e6c4fa547bb"
+      },
+      "result": {
+        "status": "NO_VPK",
+        "matches": [],
+        "outer_sha256": "a84e76f85697c71d9441c92f615927840dfc3529ad6c5b3e89cd6e6c4fa547bb"
+      }
+    },
+    "e3f72d411623a889b3f40560d7cced1bb365cf37f22d8454e2c0a065084161c0": {
+      "app_id": "aitd-series-engine-vita",
+      "title_id": "AITD00001",
+      "asset": {
+        "repo": "xesf/aitd",
+        "tag": "v0.7.3",
+        "release_id": 480841572,
+        "asset_id": 876548311,
+        "name": "aitd-psp-0.7.3.zip",
+        "url": "https://github.com/xesf/aitd/releases/download/v0.7.3/aitd-psp-0.7.3.zip",
+        "size": 2721668,
+        "updated_at": "2026-12-13T21:47:18Z",
+        "digest": "sha256:9707f9cc7ec1dcdf3d663928bfdb4516d107097b4894ba5db5d3cc569e824b20"
+      },
+      "result": {
+        "status": "NO_VPK",
+        "matches": [],
+        "outer_sha256": "9707f9cc7ec1dcdf3d663928bfdb4516d107097b4894ba5db5d3cc569e824b20"
+      }
     }
   }
 }
