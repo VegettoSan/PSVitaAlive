@@ -21,15 +21,15 @@
     {
       "t": "Download",
       "n": ".vpk",
-      "u": "https://drive.google.com/file/d/1fECNJQXjBbIEMA3nCsxu6JYuWFx6F9Ka/view?usp=sharing",
+      "u": "https://archive.org/download/splatter-beach-vita-1.0/SplatterBeachVita1.0.vpk",
       "sz": 31352422,
       "rec": true
     },
     {
       "t": "Data Files",
       "n": "Game Files",
-      "u": "https://drive.google.com/drive/folders/157jtinPs6ECwGHzfMMNZYrmT1_unE--G?usp=sharing",
-      "sz": 207618048,
+      "u": "https://archive.org/download/splatter-beach-vita-1.0/SplatterBeach.rar",
+      "sz": 145752064,
       "xp": "ux0:data/"
     }
   ],
