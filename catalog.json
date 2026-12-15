@@ -25,7 +25,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/josephinoo/vitaForge/releases/download/v0.1.20/vitaforge.vpk",
+        "u": "https://archive.org/download/psvitaalive-vitaforge/vitaforge%20v0.1.20.vpk",
         "rec": true
       },
       {
@@ -120,7 +120,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/HenryKun55/conker-vita/releases/download/v1.4.0/conker.vpk",
+        "u": "https://archive.org/download/conker-vita/conker-s-bad-fur-day%20v1.4.0.vpk",
         "sz": 9095478,
         "rec": true
       },
@@ -255,7 +255,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/noxgp/fnaf4_ps_vita/releases/download/v1.0.2/fnaf4_Vita_v1.0.2.vpk",
+        "u": "https://archive.org/download/psvitaalive-fnaf4-ps-vita/fnaf4-ps-vita%20v1.0.2.vpk",
         "rec": true
       },
       {
@@ -308,7 +308,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/dtwnkhung/Implosion_psvita_port/releases/download/v1.0.1/implosion_vita.vpk",
+        "u": "https://archive.org/download/implosion-never-lose-hope-ps-vita/implosion-never-lose-hope%20v1.0.1.vpk",
         "sz": 1161832,
         "rec": true
       },
@@ -372,7 +372,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/devwithzachary/LinuxOnVita/releases/download/v2.0.0-BETA-4/LinuxOnVita.vpk",
+        "u": "https://archive.org/download/psvitaalive-linuxonvita/linuxonvita%20v2.0.0-BETA-4.vpk",
         "rec": true
       }
     ]
@@ -529,7 +529,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Botarguirix/ShotgunK2Vita/releases/download/v00.91-alpha/ShotgunKing2Vita-steam.vpk",
+        "u": "https://archive.org/download/ShotgunKing2Vita/shotgunk2vita%20v00.91-alpha.vpk",
         "sz": 947823,
         "rec": true
       },
@@ -1423,10 +1423,10 @@
     "v": "1.01",
     "vd": "2026-12-14",
     "sz": 4829620,
-    "ic": "https://raw.githubusercontent.com/disp06/Soccer_Physics_ps_vita/v1.01/sce_sys/icon0.png",
+    "ic": "https://archive.org/download/psvitaalive-soccer-physics/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/disp06/Soccer_Physics_ps_vita/v1.01/screenshots/menu.png",
-      "https://raw.githubusercontent.com/disp06/Soccer_Physics_ps_vita/v1.01/screenshots/match.png"
+      "https://archive.org/download/psvitaalive-soccer-physics/shot_01.png",
+      "https://archive.org/download/psvitaalive-soccer-physics/shot_02.png"
     ],
     "sn": "GitHub",
     "si": "gh:1496755901",
@@ -1437,7 +1437,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/disp06/Soccer_Physics_ps_vita/releases/download/v1.01/SoccerPhysics-1.01.vpk",
+        "u": "https://archive.org/download/psvitaalive-soccer-physics/soccer-physics%20v1.01.vpk",
         "sz": 4829620,
         "rec": true
       },
@@ -2757,7 +2757,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/joyrider3774/blockdude_embedded/releases/download/v1.1/Vita_Blockdude.vpk",
+        "u": "https://archive.org/download/psvitaalive-blockdude-embedded/blockdude-embedded%20v1.1.vpk",
         "rec": true
       }
     ]
@@ -7221,7 +7221,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/SennaBrady/retrobowl-vita/releases/download/v1.0/RetroBowl-BYO.vpk",
+        "u": "https://archive.org/download/psvitaalive-retro-bowl/retro-bowl%20v1.0.vpk",
         "sz": 3079949,
         "rec": true
       },
@@ -7232,7 +7232,7 @@
       }
     ],
     "ss": [
-      "https://github.com/SennaBrady/retrobowl-vita/releases/download/v1.0/screenshot-gameplay.png"
+      "https://archive.org/download/psvitaalive-retro-bowl/shot_01.png"
     ],
     "rp": "https://github.com/SennaBrady/retrobowl-vita/releases/tag/v1.0",
     "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/ports.png"
@@ -8356,7 +8356,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/xmoezzz/ethornell-rs/releases/download/pre-release/ethornell-psvita.vpk",
+        "u": "https://archive.org/download/psvitaalive-ethornell-rs/ethornell-rs%20pre-release--edb240e72ac9293bdfd0459a.vpk",
         "rec": true
       }
     ]
@@ -19771,7 +19771,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Tobic-99/dolphinblue-vita/releases/download/0.1/dolphinblue.vpk",
+        "u": "https://archive.org/download/psvitaalive-dolphinblue-vita/dolphinblue-vita%20v0.1.vpk",
         "rec": true
       }
     ]
@@ -34001,7 +34001,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/irolup/baltrogue_engine/releases/download/v1.0.0/first_game_demo.vpk",
+        "u": "https://archive.org/download/psvitaalive-baltrogue-engine/baltrogue-engine%20v1.0.0.vpk",
         "rec": true
       }
     ]
@@ -58266,7 +58266,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/LiEnby/ruby-vita/releases/download/0.1/ruby.vpk",
+        "u": "https://archive.org/download/psvitaalive-ruby-vita/ruby-vita%20v0.1.vpk",
         "rec": true
       }
     ]
@@ -74279,7 +74279,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/cxziaho/qrdemo/releases/download/v1.0/qrdemo.vpk",
+        "u": "https://archive.org/download/psvitaalive-qrdemo/qrdemo%20v1.0.vpk",
         "rec": true
       }
     ]
