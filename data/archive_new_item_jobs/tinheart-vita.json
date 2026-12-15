@@ -54,7 +54,8 @@
   },
   "attempted": [
     "tinheart-vita v1.0.6.vpk",
-    "icon0.png"
+    "icon0.png",
+    "shot_01.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-15T17:14:50+00:00",
