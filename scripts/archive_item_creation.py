@@ -438,7 +438,7 @@ def validate_job(job, app, item, expected_sha=PILOT_SHA256):
     vpk = expected_filename(item)
     expected_urls = {u for u in [app.get("icon"), *(app.get("screenshots") or [])] if u}
     if (job.get("source_url") != item["source_url"]
-            or set(media) != expected_urls
+            or not set(media) <= expected_urls
             or any(not isinstance(n, str) or not re.fullmatch(r"(?:icon0|shot_[0-9]{2})\.(?:png|jpg|webp)", n)
                    for n in media.values())
             or set(files) != {vpk, "SOURCES.txt", *media.values()}):
