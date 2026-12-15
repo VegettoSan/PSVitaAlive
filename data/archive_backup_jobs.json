@@ -84,18 +84,6 @@
       "title_id": "SGKV00002",
       "sha256": "a557fa0af846c89452a37278b30d4cda5ff751414140a0038920389a6de2917d",
       "md5": "7ace8e7720a3836582071c9bda4d728d"
-    },
-    "linuxonvita": {
-      "version": "2.0.0-BETA-4",
-      "source_url": "https://github.com/devwithzachary/LinuxOnVita/releases/download/v2.0.0-BETA-4/LinuxOnVita.vpk",
-      "archive_identifier": "psvitaalive-linuxonvita",
-      "filename": "linuxonvita v2.0.0-BETA-4.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-15T17:12:18+00:00",
-      "size_bytes": 27936286,
-      "title_id": "LNXONVITA",
-      "sha256": "d54e897e74cc58111b9aee522cbb9b6aeb404e549c15b7aaafb83947810c26b3",
-      "md5": "d2d4cf632b90f5bcc84e3640a8bc926a"
     }
   },
   "superseded": {
