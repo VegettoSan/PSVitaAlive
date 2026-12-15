@@ -36,7 +36,8 @@
   },
   "attempted": [
     "soccer-physics v1.01.vpk",
-    "icon0.png"
+    "icon0.png",
+    "shot_01.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-14T21:37:34+00:00",
