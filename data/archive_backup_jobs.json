@@ -49,18 +49,6 @@
       "sha256": "e5e53fdf632635d63482732e4020c8b96b3e5cfb0c0b60656deb7318e251fdcb",
       "md5": "e609e1a580d1fd1dcce6f4bbffa997ad"
     },
-    "brewstorevita": {
-      "version": "1.06",
-      "source_url": "https://github.com/theheroGAC/BrewStoreVita/releases/download/1.06/BrewStoreVita.vpk",
-      "archive_identifier": "psvitaalive-brewstorevita",
-      "filename": "brewstorevita v1.06.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-13T13:57:02+00:00",
-      "size_bytes": 5711045,
-      "title_id": "BREWSVITA",
-      "sha256": "9cae93664ed75218aba1cb8d240491b4c7eadd63d3bb93611b995264f784d2f6",
-      "md5": "995ae98a3a51f0f846c68191dffe1520"
-    },
     "towers-rebuilt-vita": {
       "version": "1.5",
       "source_url": "https://github.com/maxxieheart/towers-rebuilt-vita/releases/download/v1.5/LOTR.vpk",
@@ -175,6 +163,24 @@
         "checks": 0,
         "superseded_at": "2026-12-15T00:09:14+00:00",
         "superseded_by": "0.1.19"
+      }
+    },
+    "brewstorevita": {
+      "brewstorevita v1.06.vpk": {
+        "version": "1.06",
+        "source_url": "https://github.com/theheroGAC/BrewStoreVita/releases/download/1.06/BrewStoreVita.vpk",
+        "archive_identifier": "psvitaalive-brewstorevita",
+        "filename": "brewstorevita v1.06.vpk",
+        "status": "TRANSFER_PREPARED",
+        "created_at": "2026-12-13T13:57:02+00:00",
+        "size_bytes": 5711045,
+        "title_id": "BREWSVITA",
+        "sha256": "9cae93664ed75218aba1cb8d240491b4c7eadd63d3bb93611b995264f784d2f6",
+        "md5": "995ae98a3a51f0f846c68191dffe1520",
+        "recovery_status": "NOT_VISIBLE",
+        "checks": 0,
+        "superseded_at": "2026-12-15T12:12:12+00:00",
+        "superseded_by": "1.07"
       }
     }
   }
