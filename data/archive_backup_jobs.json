@@ -108,6 +108,18 @@
       "title_id": "SWITCHFIN",
       "sha256": "8dd971e20ac94e24f50a9ee7e52524f2fa026ad0ff1fe6f03d87ccd6e3ef93aa",
       "md5": "583562b23ba22d257a4effe55ac40407"
+    },
+    "manhunt": {
+      "version": "0.13.3",
+      "source_url": "https://github.com/xesf/manhunt-releases/releases/download/v0.13.3/manhunt-v0.13.3-vita.vpk",
+      "archive_identifier": "manhunt-1-2-ps-vita-port",
+      "filename": "manhunt v0.13.3.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-15T12:04:25+00:00",
+      "size_bytes": 1980078,
+      "title_id": "MHRE00001",
+      "sha256": "3fb27a07f9c51ddbacd7249248efaccab5e1ec9310819a7a1ca244e972e5937f",
+      "md5": "ac2bbbb599b9a627c9a8ed3e863ad995"
     }
   },
   "superseded": {
