@@ -90,7 +90,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/theheroGAC/BrewStoreVita/releases/download/1.07/BrewStoreVita.vpk",
+        "u": "https://archive.org/download/psvitaalive-brewstorevita/brewstorevita%20v1.07.vpk",
         "rec": true
       }
     ]
@@ -171,7 +171,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/DR34M1FY/deblob-vita/releases/download/v0.1.15/de_blob_vita_v0.1.15.vpk",
+        "u": "https://archive.org/download/psvitaalive-deblob-vita/deblob-vita%20v0.1.15.vpk",
         "sz": 3923497,
         "rec": true
       },
@@ -226,7 +226,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/NathanKneT/DuskOnVita/releases/download/v0.9.2/DuskOnVita.vpk",
+        "u": "https://archive.org/download/psvitaalive-duskonvita/duskonvita%20v0.9.2.vpk",
         "rec": true
       }
     ]
@@ -307,7 +307,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/xesf/manhunt-releases/releases/download/v0.13.3/manhunt-v0.13.3-vita.vpk",
+        "u": "https://archive.org/download/manhunt-1-2-ps-vita-port/manhunt%20v0.13.3.vpk",
         "sz": 1980078,
         "rec": true
       },
@@ -367,7 +367,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Buyukcaglar/NFS3/releases/download/v1.3.3/NFS3-v1.3.3-PSVita-nodata.vpk",
+        "u": "https://archive.org/download/psvitaalive-nfs3/nfs3%20v1.3.3.vpk",
         "rec": true
       }
     ]
@@ -407,7 +407,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Buyukcaglar/NFSSE/releases/download/v1.6.6/NFSSE-v1.6.6-PSVita-nodata.vpk",
+        "u": "https://archive.org/download/psvitaalive-nfsse/nfsse%20v1.6.6.vpk",
         "rec": true
       }
     ]
@@ -448,7 +448,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Palidino/vita-dot-hack-imoq/releases/download/v0.0.5/Infection.vpk",
+        "u": "https://archive.org/download/psvitaalive-vita-dot-hack-imoq/vita-dot-hack-imoq%20v0.0.5.vpk",
         "rec": true
       }
     ]
@@ -529,7 +529,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/dragonflylee/switchfin/releases/download/1.0.1/Switchfin.vpk",
+        "u": "https://archive.org/download/psvitaalive-switchfin/switchfin%20v1.0.1.vpk",
         "rec": true
       },
       {
@@ -779,7 +779,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/CBOC-Vita-Lab/strikers-charged-vita/releases/download/v2.1/Strikers-Charged-Vita.vpk",
+        "u": "https://archive.org/download/mario-strikers-charged-ps-vita/mario-strikers-charged%20v2.1.vpk",
         "sz": 8976674,
         "rec": true
       },
