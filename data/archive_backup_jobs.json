@@ -73,18 +73,6 @@
       "sha256": "5e4b54a37c2f340fb0f14abc1de27c5a879cd9dbfc2924c6257ac86595e310c7",
       "md5": "f5808142717f450ac0e488f91a634798"
     },
-    "conker-s-bad-fur-day": {
-      "version": "1.4.0",
-      "source_url": "https://github.com/HenryKun55/conker-vita/releases/download/v1.4.0/conker.vpk",
-      "archive_identifier": "conker-vita",
-      "filename": "conker-s-bad-fur-day v1.4.0.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-15T12:17:50+00:00",
-      "size_bytes": 9095478,
-      "title_id": "CBFD00064",
-      "sha256": "126d02d4e0649f2c766d83242b33b0d02d733afb1675f579edfbef916158dc5b",
-      "md5": "190fc6d63e7f2cd2a7815f7d7ec0fc7b"
-    },
     "shotgunk2vita": {
       "version": "00.91-alpha",
       "source_url": "https://github.com/Botarguirix/ShotgunK2Vita/releases/download/v00.91-alpha/ShotgunKing2Vita-steam.vpk",
