@@ -28,9 +28,9 @@ on:
       - tests/test_archive_data_files.py
       - config/archive_data_files_approved.json
       - .github/workflows/archive-backup-batch.yml
-  # Run after a verified catalog update; daily schedule is the recovery fallback.
+  # Orbit scans every 3 hours; this independent scan also catches older catalog gaps.
   schedule:
-    - cron: '47 5 * * *'
+    - cron: '47 */3 * * *'
   workflow_dispatch:
   repository_dispatch:
     types: [orbit_catalog_preserve_ready]
