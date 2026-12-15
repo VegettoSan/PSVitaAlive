@@ -16,10 +16,10 @@
   "v": "1.01",
   "vd": "2026-12-14",
   "sz": 4829620,
-  "ic": "https://raw.githubusercontent.com/disp06/Soccer_Physics_ps_vita/v1.01/sce_sys/icon0.png",
+  "ic": "https://archive.org/download/psvitaalive-soccer-physics/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/disp06/Soccer_Physics_ps_vita/v1.01/screenshots/menu.png",
-    "https://raw.githubusercontent.com/disp06/Soccer_Physics_ps_vita/v1.01/screenshots/match.png"
+    "https://archive.org/download/psvitaalive-soccer-physics/shot_01.png",
+    "https://archive.org/download/psvitaalive-soccer-physics/shot_02.png"
   ],
   "sn": "GitHub",
   "si": "gh:1496755901",
@@ -30,7 +30,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/disp06/Soccer_Physics_ps_vita/releases/download/v1.01/SoccerPhysics-1.01.vpk",
+      "u": "https://archive.org/download/psvitaalive-soccer-physics/soccer-physics%20v1.01.vpk",
       "sz": 4829620,
       "rec": true
     },
