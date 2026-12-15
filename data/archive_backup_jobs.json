@@ -96,18 +96,6 @@
       "title_id": "SNTA00001",
       "sha256": "5e4b54a37c2f340fb0f14abc1de27c5a879cd9dbfc2924c6257ac86595e310c7",
       "md5": "f5808142717f450ac0e488f91a634798"
-    },
-    "jill-ex": {
-      "version": "1.03",
-      "source_url": "https://github.com/JJXB/Jill-EX/releases/download/1.03/jill.vpk",
-      "archive_identifier": "psvitaalive-jill-ex",
-      "filename": "jill-ex v1.03.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-15T00:07:39+00:00",
-      "size_bytes": 1576872,
-      "title_id": "JILLEX001",
-      "sha256": "18e8a663ff89d9b92d8306a9c87d9c809febb2c99a0c86f7e40d70e86095848b",
-      "md5": "2ca26a9103a727acebec612210a5f15e"
     }
   },
   "superseded": {
