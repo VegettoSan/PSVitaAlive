@@ -939,6 +939,10 @@ def main() -> int:
         if not args.execute:
             results.append({"app_id": app_id, "status": "SELECTED_PREVIEW", "bytes": size})
             continue
+        # Keep the queue in the same state object as transfer checkpoints.
+        # A checkpoint commit made inside run_one() then also preserves all
+        # deferrals discovered earlier in this batch if the runner is interrupted.
+        state["deferred"] = list(deferred_queue.values())
         try:
             status, detail = run_one(root, item, proposal_map, state, creds,
                                      max_file=min(args.max_file_mib * MIB, size))
