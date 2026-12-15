@@ -35,7 +35,8 @@
     "https://raw.githubusercontent.com/disp06/Soccer_Physics_ps_vita/v1.01/screenshots/match.png": "shot_02.png"
   },
   "attempted": [
-    "soccer-physics v1.01.vpk"
+    "soccer-physics v1.01.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-14T21:37:34+00:00",
