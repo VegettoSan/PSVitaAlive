@@ -23,7 +23,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/omnibus-demo-vita/b58e3f56fd8cf9cbb1300dfc27e924d0117febf676167829a933da0f2bc707d7.png": "icon0.png"
   },
   "attempted": [
-    "omnibus-demo-vita v1.0.vpk"
+    "omnibus-demo-vita v1.0.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-15T17:32:17+00:00",
