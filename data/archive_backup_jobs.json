@@ -132,18 +132,6 @@
       "title_id": "CBFD00064",
       "sha256": "126d02d4e0649f2c766d83242b33b0d02d733afb1675f579edfbef916158dc5b",
       "md5": "190fc6d63e7f2cd2a7815f7d7ec0fc7b"
-    },
-    "duskonvita": {
-      "version": "0.9.2",
-      "source_url": "https://github.com/NathanKneT/DuskOnVita/releases/download/v0.9.2/DuskOnVita.vpk",
-      "archive_identifier": "psvitaalive-duskonvita",
-      "filename": "duskonvita v0.9.2.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-15T12:19:33+00:00",
-      "size_bytes": 11894878,
-      "title_id": "TWVT00001",
-      "sha256": "ea10bad41348ade9e1fd6df1c3a5d0fbfb712e1bbf82a0f65a615307855b7d3a",
-      "md5": "b7d10cfd3399cffc3a2a275a617e1d81"
     }
   },
   "superseded": {
