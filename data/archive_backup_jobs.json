@@ -96,6 +96,18 @@
       "title_id": "MSCN00003",
       "sha256": "35e62082a569d8b2bb0b3225cfcba90adc0aecc8398e9446ddc14eb87546f83e",
       "md5": "07a06301a1c34a3f23cbded94f5fd383"
+    },
+    "opennow-vita": {
+      "version": "0.3.6",
+      "source_url": "https://github.com/OpenCloudGaming/OpenNOW-vita/releases/download/v0.3.6/opennow-vita.vpk",
+      "archive_identifier": "psvitaalive-opennow-vita",
+      "filename": "opennow-vita v0.3.6.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-15T00:12:15+00:00",
+      "size_bytes": 9672016,
+      "title_id": "OPENNOWV0",
+      "sha256": "d96c6d7b950f59a9f7794a57c4612edce76848266db51bceb97985c9a326aeb9",
+      "md5": "8b8430b3ce5d81cb7dc0d67feacbee3f"
     }
   },
   "superseded": {
