@@ -53,7 +53,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/tinheart-vita/e5c45108991a2113b82e85c3dce13e6136cfe4912c9768abf3e5711cdb513972.png": "shot_05.png"
   },
   "attempted": [
-    "tinheart-vita v1.0.6.vpk"
+    "tinheart-vita v1.0.6.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-15T17:14:50+00:00",
