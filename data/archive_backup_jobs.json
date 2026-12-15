@@ -108,6 +108,18 @@
       "title_id": "FNAF40004",
       "sha256": "6fc519c44347aeadb1f8a9a9b248c620273b42f745b31ff9700d77b762f92277",
       "md5": "8d72fc1ce3a71958756a41113706af86"
+    },
+    "brewstorevita": {
+      "version": "1.07",
+      "source_url": "https://github.com/theheroGAC/BrewStoreVita/releases/download/1.07/BrewStoreVita.vpk",
+      "archive_identifier": "psvitaalive-brewstorevita",
+      "filename": "brewstorevita v1.07.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-15T12:12:18+00:00",
+      "size_bytes": 5723965,
+      "title_id": "BREWSVITA",
+      "sha256": "81dc6c4304e1ed57c09cd6bcf6edc1d51b59621d461c1cd693b9e54a7aa0aaff",
+      "md5": "05088cf3868382efb20a8756979cb214"
     }
   },
   "superseded": {
