@@ -108,6 +108,18 @@
       "title_id": "CBFD00064",
       "sha256": "126d02d4e0649f2c766d83242b33b0d02d733afb1675f579edfbef916158dc5b",
       "md5": "190fc6d63e7f2cd2a7815f7d7ec0fc7b"
+    },
+    "shotgunk2vita": {
+      "version": "00.91-alpha",
+      "source_url": "https://github.com/Botarguirix/ShotgunK2Vita/releases/download/v00.91-alpha/ShotgunKing2Vita-steam.vpk",
+      "archive_identifier": "ShotgunKing2Vita",
+      "filename": "shotgunk2vita v00.91-alpha.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-15T17:07:49+00:00",
+      "size_bytes": 947823,
+      "title_id": "SGKV00002",
+      "sha256": "a557fa0af846c89452a37278b30d4cda5ff751414140a0038920389a6de2917d",
+      "md5": "7ace8e7720a3836582071c9bda4d728d"
     }
   },
   "superseded": {
