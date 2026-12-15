@@ -11,10 +11,10 @@
   "sids": [
     "game-streaming"
   ],
-  "v": "0.3.5",
-  "vd": "2026-11-26",
+  "v": "0.3.6",
+  "vd": "2026-12-14",
   "req": "Not specified",
-  "sz": 9459807,
+  "sz": 9672016,
   "st": "Legacy",
   "ic": "https://archive.org/download/psvitaalive-opennow-vita/icon0.png",
   "ss": [
@@ -25,7 +25,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-opennow-vita/opennow-vita%20v0.3.5.vpk",
+      "u": "https://github.com/OpenCloudGaming/OpenNOW-vita/releases/download/v0.3.6/opennow-vita.vpk",
       "rec": true
     },
     {
