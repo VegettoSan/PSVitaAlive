@@ -373,6 +373,44 @@ class NewItemsBatchTests(unittest.TestCase):
         self.assertTrue(safe_media_url(urls[1]))
         self.assertFalse(safe_media_url("https://www.rinnegatamante.eu/other/image.png"))
 
+    def test_unsupported_optional_artwork_does_not_block_vpk_candidate(self):
+        app = self.app("tntv")
+        app["icon"] = "https://dlhb.gamebrew.org/vitahomebrews/images/icon.png"
+        app["screenshots"] = ["https://i.redd.it/example.jpeg"]
+        with tempfile.TemporaryDirectory() as td, \
+                patch.object(b, "official_asset_metadata", return_value=(123, "a" * 64)), \
+                patch.object(b, "author_credit", return_value="Author"):
+            spec = b.auto_spec(Path(td), app, "tntv", Counter({"NTET00001": 1}))
+        self.assertEqual(spec["url"], b.source_url(b.APPROVED["tntv"]))
+        self.assertEqual(spec["size"], 123)
+
+    def test_stage_skips_unsupported_optional_artwork_and_records_sources(self):
+        app = self.app("tntv")
+        app.update(id="optional-artwork", name="Optional Artwork",
+                   icon="https://unsupported.example/icon.png",
+                   screenshots=["https://unsupported.example/shot.png"])
+        item = {"app_id": app["id"], "version": "1.0",
+                "source_url": "https://github.com/owner/repo/releases/download/v1/app.vpk",
+                "size_bytes": 123}
+        spec = {"automatic": False, "sha256": None, "repo": "owner/repo",
+                "tag": "v1", "creator": "Author"}
+        def fake_download(_item, target, max_file):
+            with zipfile.ZipFile(target, "w") as archive:
+                archive.writestr("sce_sys/param.sfo", b"stub")
+                archive.writestr("eboot.bin", b"stub")
+            data = target.read_bytes()
+            return hashlib.md5(data).hexdigest(), hashlib.sha256(data).hexdigest()
+        with tempfile.TemporaryDirectory() as td, \
+                patch.object(b, "download_source", side_effect=fake_download), \
+                patch.object(b, "resolve_image", side_effect=AssertionError("unsupported image fetched")):
+            folder = Path(td)
+            files, media = b.stage(app, item, folder, spec, root=folder)
+            self.assertEqual(media, {})
+            self.assertEqual(set(files), {b.expected_filename(item), "SOURCES.txt"})
+            sources = (folder / "SOURCES.txt").read_text(encoding="utf-8")
+            self.assertIn("Artwork not mirrored (optional): https://unsupported.example/icon.png", sources)
+            self.assertIn("Artwork not mirrored (optional): https://unsupported.example/shot.png", sources)
+
     def test_stale_creation_checkpoint_keeps_original_identifier_and_never_retries(self):
         job = {"created_at": "2026-11-27T20:00:00+00:00", "attempted": ["app.vpk"]}
         now = datetime(2026, 11, 27, 23, 0, tzinfo=timezone.utc)
