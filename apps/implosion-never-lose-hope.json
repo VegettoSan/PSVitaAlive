@@ -14,17 +14,17 @@
     "strategy",
     "source-port"
   ],
-  "v": "1.0.0",
-  "vd": "2026-12-07",
+  "v": "1.0.1",
+  "vd": "2026-12-15",
   "req": "- kubridge.skprx installed under *KERNEL in ur0:tai/config.txt.\n- libshacccg.suprx extracted to ur0:data/libshacccg.suprx (e.g., via ShaRKBR33D).\n- Legally owned Android v1.5.6 (versionCode 200463000, armeabi-v7a) of com.rayark.implosion (APK + main.200463000.com.rayark.implosion.obb).",
-  "sz": 1153434,
+  "sz": 1161832,
   "st": "Verified",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/implosion-never-lose-hope-ps-vita/implosion_vita%20v1.0.0.vpk",
-      "sz": 1153434,
+      "u": "https://github.com/dtwnkhung/Implosion_psvita_port/releases/download/v1.0.1/implosion_vita.vpk",
+      "sz": 1161832,
       "rec": true
     },
     {
