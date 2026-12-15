@@ -84,6 +84,18 @@
       "title_id": "SNTA00001",
       "sha256": "5e4b54a37c2f340fb0f14abc1de27c5a879cd9dbfc2924c6257ac86595e310c7",
       "md5": "f5808142717f450ac0e488f91a634798"
+    },
+    "vitaforge": {
+      "version": "0.1.19",
+      "source_url": "https://github.com/josephinoo/vitaForge/releases/download/v0.1.19/vitaforge.vpk",
+      "archive_identifier": "psvitaalive-vitaforge",
+      "filename": "vitaforge v0.1.19.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-15T00:09:16+00:00",
+      "size_bytes": 8141348,
+      "title_id": "VITAFORGE",
+      "sha256": "81ee8f139969ca5e08fef83b0558f90498b9b11e61442b3310321332422e42a0",
+      "md5": "af9e3fbdde2947fc0fda088e0e720bdf"
     }
   },
   "superseded": {
