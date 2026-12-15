@@ -1,5 +1,51 @@
 [
   {
+    "id": "modernflow",
+    "tid": "MODFLWC01",
+    "n": "ModernFlow",
+    "d": "Native C PS Vita game launcher with PSish, DECKish, Xish, and NSWish views.",
+    "ld": "ModernFlow is a native C game launcher for PlayStation Vita with four customizable view styles (PSish, DECKish, Xish, and NSWish), direct Vita/emulator/Adrenaline launching, SteamGridDB artwork downloading, and built-in plugin management.",
+    "aids": [
+      "eurycake"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "launcher"
+    ],
+    "v": "0.5.3",
+    "vd": "2026-12-14",
+    "req": "Not specified",
+    "sz": 10551107,
+    "st": "Verified",
+    "ic": "https://raw.githubusercontent.com/Eurycake/Modernflow/main/assets/sce_sys/icon0.png",
+    "ss": [
+      "https://raw.githubusercontent.com/Eurycake/Modernflow/main/screenshots/psish.jpg",
+      "https://raw.githubusercontent.com/Eurycake/Modernflow/main/screenshots/deckish.jpg",
+      "https://raw.githubusercontent.com/Eurycake/Modernflow/main/screenshots/xish.jpg",
+      "https://raw.githubusercontent.com/Eurycake/Modernflow/main/screenshots/nswish.jpg"
+    ],
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Eurycake/Modernflow/releases/download/v0.5.3/ModernFlow.v0.5.3.vpk",
+        "rec": true
+      },
+      {
+        "t": "Official Website",
+        "n": "Release Page",
+        "u": "https://github.com/Eurycake/Modernflow/releases/tag/v0.5.3"
+      },
+      {
+        "t": "Repository",
+        "n": "Repository",
+        "u": "https://github.com/Eurycake/Modernflow"
+      }
+    ],
+    "rp": "https://github.com/Eurycake/Modernflow/releases",
+    "ua": "2026-12-14T14:34:22+00:00"
+  },
+  {
     "id": "interspecies-cave-vita",
     "tid": "UDONGCAVE",
     "n": "Interspecies Cave",
@@ -85,6 +131,40 @@
         "n": "Reader guide",
         "u": "https://github.com/disp06/max_idinahuy#readme"
       }
+    ]
+  },
+  {
+    "id": "movie-tv",
+    "tid": "MTVV00001",
+    "n": "Movie TV",
+    "d": "Watch movies and TV shows on PS Vita with selectable quality, subtitles, Continue Watching and offline downloads.",
+    "ld": "Movie TV is an independent media app for PlayStation Vita. Browse movies and TV shows with posters and metadata, navigate seasons and episodes, and resume titles from Continue Watching.\n\nChoose 360p, 480p or 720p playback where available, select subtitles supplied by the source, and use Next Episode. Downloads support a persistent queue, pause/resume and offline playback. The blue and black interface supports English, French, Spanish, Portuguese and German.\n\nVersion 0.7.3 improves stream-segment authorization to address playback pauses and HTTP 401 failures, preserves download quality when resuming, and improves interrupted-download recovery.\n\nMovie TV does not host media and is not affiliated with third-party websites or content owners. Only stream or download content you are authorized to access. Availability, quality and subtitles depend on third-party sources. Downloads use internet data and device storage.",
+    "aids": [
+      "kario360"
+    ],
+    "cid": "media",
+    "sids": [
+      "video",
+      "animation",
+      "streaming"
+    ],
+    "v": "0.7.3",
+    "vd": "2026-12-14",
+    "req": "Homebrew-enabled PS Vita and VitaShell for installation. Internet connection for browsing and streaming; sufficient storage for downloads. No separate metadata key file is required.",
+    "sz": 5561276,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Kario360/Movie-TV-Vita/releases/download/v0.7.3/MovieTV-Vita-0.7.3.vpk",
+        "sz": 5561276,
+        "rec": true
+      }
+    ],
+    "ic": "https://github.com/Kario360/Movie-TV-Vita/releases/download/v0.7.3/icon0.png",
+    "ss": [
+      "https://github.com/Kario360/Movie-TV-Vita/releases/download/v0.7.3/icon0.png"
     ]
   },
   {
@@ -1576,49 +1656,6 @@
     "ic": "https://archive.org/download/manhunt-1-2-ps-vita-port/icon0.png",
     "ss": [
       "https://archive.org/download/manhunt-1-2-ps-vita-port/shot.png"
-    ]
-  },
-  {
-    "id": "modernflow",
-    "tid": "MODFLWC01",
-    "n": "MODERNFLOW",
-    "d": "ModernFlow C is a native PS Vita game launcher based on RetroFlow and HexFlow. Title ID: MODFLWC01",
-    "ld": "ModernFlow is a native launcher for the PlayStation Vita. It scans your games, shows them as a cover grid with four view styles, and launches them.",
-    "aids": [
-      "eurycake"
-    ],
-    "cid": "utilities",
-    "sids": [
-      "launcher"
-    ],
-    "req": "- Copy ModernFlow v0.5.2.vpk to the Vita (for example to ux0:).\n- The Vita must run HENkaku / h-encore. The app needs no other files.",
-    "st": "Archive",
-    "v": "0.5.2",
-    "vd": "2026-12-12",
-    "sz": 10062722,
-    "ic": "https://archive.org/download/psvitaalive-modernflow/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-modernflow/shot_01.jpg",
-      "https://archive.org/download/psvitaalive-modernflow/shot_02.jpg",
-      "https://archive.org/download/psvitaalive-modernflow/shot_03.jpg",
-      "https://archive.org/download/psvitaalive-modernflow/shot_04.jpg"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1491681531",
-    "su": "https://github.com/Eurycake/Modernflow",
-    "rp": "https://github.com/Eurycake/Modernflow/releases/tag/v0.5.2",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/Eurycake/Modernflow"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-modernflow/modernflow%20v0.5.2.vpk",
-        "rec": true
-      }
     ]
   },
   {

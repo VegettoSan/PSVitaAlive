@@ -27,5 +27,8 @@
       "rec": true
     }
   ],
-  "ic": "https://github.com/Kario360/Movie-TV-Vita/releases/download/v0.7.3/icon0.png"
+  "ic": "https://github.com/Kario360/Movie-TV-Vita/releases/download/v0.7.3/icon0.png",
+  "ss": [
+    "https://github.com/Kario360/Movie-TV-Vita/releases/download/v0.7.3/icon0.png"
+  ]
 }
