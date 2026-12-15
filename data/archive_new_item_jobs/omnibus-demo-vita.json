@@ -24,7 +24,8 @@
   },
   "attempted": [
     "omnibus-demo-vita v1.0.vpk",
-    "icon0.png"
+    "icon0.png",
+    "SOURCES.txt"
   ],
   "status": "CREATING",
   "created_at": "2026-12-15T17:32:17+00:00",
