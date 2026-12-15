@@ -24,7 +24,8 @@
   },
   "attempted": [
     "omnibook v1.96.vpk",
-    "icon0.png"
+    "icon0.png",
+    "SOURCES.txt"
   ],
   "status": "CREATING",
   "created_at": "2026-12-15T17:30:26+00:00",
