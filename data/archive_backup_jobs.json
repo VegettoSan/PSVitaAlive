@@ -120,6 +120,18 @@
       "title_id": "FNAF40004",
       "sha256": "6fc519c44347aeadb1f8a9a9b248c620273b42f745b31ff9700d77b762f92277",
       "md5": "8d72fc1ce3a71958756a41113706af86"
+    },
+    "deblob-vita": {
+      "version": "0.1.15",
+      "source_url": "https://github.com/DR34M1FY/deblob-vita/releases/download/v0.1.15/de_blob_vita_v0.1.15.vpk",
+      "archive_identifier": "psvitaalive-deblob-vita",
+      "filename": "deblob-vita v0.1.15.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-15T12:07:15+00:00",
+      "size_bytes": 3923497,
+      "title_id": "DEBL00001",
+      "sha256": "534b8d23f8c076117a5457df447bd7bef6adfc530f80e34a2c690265bb3f56fb",
+      "md5": "a484069a20ab1f8c3c22c333ff8eccde"
     }
   },
   "superseded": {
