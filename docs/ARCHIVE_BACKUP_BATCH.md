@@ -1,6 +1,6 @@
 # Archive.org — respaldos automáticos por lotes con GitHub Actions
 
-**Estado:** automatización probada con FMVita, VitaDB Downloader y Arx Libertatis. Ampliación a **todas las aplicaciones elegibles con ítem propio**; ejecución inmediata tras una actualización verificada y respaldo programado diario. No utiliza Cloudflare, R2 ni servidores propios.
+**Estado:** automatización probada con FMVita, VitaDB Downloader y Arx Libertatis. Ampliación a **todas las aplicaciones elegibles con ítem propio**; revisión periódica cada 3 horas y ejecución adicional tras una actualización verificada. No utiliza Cloudflare, R2 ni servidores propios.
 
 ## Funcionamiento
 
@@ -71,7 +71,7 @@ El motor **no reintenta a ciegas** escrituras que podrían haber terminado corre
 | Tamaño del lote | 800 MiB | 800 MiB |
 | Tiempo de procesamiento | 38 minutos | 38 minutos |
 
-La sincronización de Orbit revisa releases cada **3 horas**. Cuando `Sync Verified Homebrew Releases` publica realmente cambios en `apps/`, envía el evento `orbit_catalog_preserve_ready` y esta tanda se inicia una sola vez para esos cambios. Una sincronización sin modificaciones no inicia una preservación innecesaria. Como recuperación ante eventos perdidos, GitHub Actions ejecuta además un respaldo diario (minuto 47, 05:47 UTC). **No se sube simultáneamente con la sincronización**: el mismo `concurrency.group` serializa las escrituras para evitar conflictos. Si una ejecución coincide con otra, los pendientes se recalculan en la siguiente tanda.
+La sincronización de Orbit revisa releases cada **3 horas**. La preservación también realiza un barrido independiente cada 3 horas (minuto 47 del bloque), para encontrar pendientes del catálogo existente aunque Orbit no haya publicado nada nuevo. Además, cuando `Sync Verified Homebrew Releases` publica realmente cambios en `apps/`, envía el evento `orbit_catalog_preserve_ready` y esta tanda se inicia para atender las novedades sin esperar al siguiente barrido. Una sincronización sin modificaciones no inicia una preservación adicional. **No se sube simultáneamente con la sincronización**: el mismo `concurrency.group` serializa las escrituras para evitar conflictos. Si una ejecución coincide con otra, los pendientes se recalculan en la siguiente tanda.
 
 Se puede iniciar manualmente en `Actions → Archive.org owned VPK backups (BATCH) → Run workflow`. En ejecución manual, `execute=false` permite previsualizar sin subir; marcar `execute=true` para usar los Secrets y transferir.
 
@@ -90,7 +90,7 @@ La página de cada ejecución muestra una tabla de `PUBLISHED_VERIFIED`, `DEFERR
 1. Revisar el PR y superar las pruebas offline, sin subir VPK.
 2. Primera ejecución con **tres aplicaciones aprobadas**, máximo 3 VPK. Revisar el reporte de Actions, la descarga pública y los cambios exactos de JSON.
 3. Solo tras comprobar esa ejecución, ampliar `enabled: true` a nuevos Homebrew con derechos y origen revisados.
-4. Mantener la preservación activada por cambios reales y el respaldo diario; incorporar más apps gradualmente, sin revisar todos los VPK históricos.
+4. Mantener la preservación activada por cambios reales y el barrido periódico cada 3 horas; incorporar más apps gradualmente, sin revisar todos los VPK históricos.
 
 Documentos relacionados: [selector de lotes](ARCHIVE_BACKUP_ACTIONS_BATCH_PILOT.md), [primer piloto exitoso](ARCHIVE_UPLOAD_FIRST_VPK_PILOT.md) y [plan general](AUTOMATIC_ARCHIVE_ORG_PRESERVATION_PLAN.md).
 
