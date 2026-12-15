@@ -96,18 +96,6 @@
       "title_id": "MSCN00003",
       "sha256": "35e62082a569d8b2bb0b3225cfcba90adc0aecc8398e9446ddc14eb87546f83e",
       "md5": "07a06301a1c34a3f23cbded94f5fd383"
-    },
-    "retroflow-launcher": {
-      "version": "8.6.0",
-      "source_url": "https://github.com/jimbob4000/RetroFlow-Launcher/releases/download/v8.6.0/RetroFlow_v8.6.0.vpk",
-      "archive_identifier": "psvitaalive-retroflow-launcher",
-      "filename": "retroflow-launcher v8.6.0.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-15T00:18:13+00:00",
-      "size_bytes": 14108623,
-      "title_id": "RETROFLOW",
-      "sha256": "f072c7b2ef2d4e65fda39c1e20522f1884a10f89b13b5ea1d699c3825fe4240f",
-      "md5": "793ff0d169ecbe56369c7463fe21ce16"
     }
   },
   "superseded": {
