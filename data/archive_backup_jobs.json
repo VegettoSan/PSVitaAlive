@@ -24,7 +24,7 @@
       "title_id": "VTRP00001",
       "sha256": "fad470c9d06a52f0efbec1bc0f463b099cdc30b871d08a14db5b09ab1369360c",
       "md5": "05543cd109e15263499130f76006fbc0",
-      "last_checked_at": "2026-12-15T17:26:02+00:00"
+      "last_checked_at": "2026-12-15T19:52:32+00:00"
     },
     "nfs-carbon": {
       "version": "0.7.1",
@@ -37,7 +37,7 @@
       "title_id": "NFSCVITA0",
       "sha256": "c82ee0e7ef9590a7234ceff25a6a2c071f18598856b089ff93650eb37ba67458",
       "md5": "d9766eceb0a7455d7bf030cb30a27f22",
-      "last_checked_at": "2026-12-15T17:26:02+00:00"
+      "last_checked_at": "2026-12-15T19:52:33+00:00"
     },
     "phantasy-star-zero": {
       "version": "0.9.2",
@@ -50,7 +50,7 @@
       "title_id": "PSZD00001",
       "sha256": "e5e53fdf632635d63482732e4020c8b96b3e5cfb0c0b60656deb7318e251fdcb",
       "md5": "e609e1a580d1fd1dcce6f4bbffa997ad",
-      "last_checked_at": "2026-12-15T17:26:11+00:00"
+      "last_checked_at": "2026-12-15T19:52:41+00:00"
     },
     "towers-rebuilt-vita": {
       "version": "1.5",
@@ -63,7 +63,7 @@
       "title_id": "LOTR00002",
       "sha256": "0b32828723ff24c55de10a72975d12af78d82c23487a8f6e21b9b3ce682443c3",
       "md5": "a5e6247349c22b8f34d0aeabf3a7df48",
-      "last_checked_at": "2026-12-15T17:26:19+00:00"
+      "last_checked_at": "2026-12-15T19:52:50+00:00"
     },
     "santa-s-starlight-dash": {
       "version": "1.02",
@@ -76,7 +76,7 @@
       "title_id": "SNTA00001",
       "sha256": "5e4b54a37c2f340fb0f14abc1de27c5a879cd9dbfc2924c6257ac86595e310c7",
       "md5": "f5808142717f450ac0e488f91a634798",
-      "last_checked_at": "2026-12-15T17:25:53+00:00"
+      "last_checked_at": "2026-12-15T19:52:24+00:00"
     }
   },
   "superseded": {
@@ -163,7 +163,7 @@
       "version": "1.02",
       "source_url": "https://github.com/theheroGAC/Santa-s-Starlight-Dash/releases/download/1.02/SantaStarlightDash.vpk",
       "queued_at": "2026-12-15T17:25:53+00:00",
-      "last_deferred_at": "2026-12-15T17:25:53+00:00",
+      "last_deferred_at": "2026-12-15T19:52:24+00:00",
       "last_status": "VERIFYING"
     },
     {
@@ -171,7 +171,7 @@
       "version": "0.3.0",
       "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
       "queued_at": "2026-12-15T17:26:02+00:00",
-      "last_deferred_at": "2026-12-15T17:26:02+00:00",
+      "last_deferred_at": "2026-12-15T19:52:32+00:00",
       "last_status": "WAITING_SOURCE"
     },
     {
@@ -179,7 +179,7 @@
       "version": "0.7.1",
       "source_url": "https://github.com/Swisha33/NFSCVita/releases/download/v0.7.1/NFSCVita.vpk",
       "queued_at": "2026-12-15T17:26:02+00:00",
-      "last_deferred_at": "2026-12-15T17:26:02+00:00",
+      "last_deferred_at": "2026-12-15T19:52:33+00:00",
       "last_status": "VERIFYING"
     },
     {
@@ -187,7 +187,7 @@
       "version": "0.9.2",
       "source_url": "https://github.com/kion-dgl/psz-decomp/releases/download/v0.9.2/psz-decomp-v0.9.2-vita.vpk",
       "queued_at": "2026-12-15T17:26:11+00:00",
-      "last_deferred_at": "2026-12-15T17:26:11+00:00",
+      "last_deferred_at": "2026-12-15T19:52:41+00:00",
       "last_status": "VERIFYING"
     },
     {
@@ -195,7 +195,7 @@
       "version": "1.5",
       "source_url": "https://github.com/maxxieheart/towers-rebuilt-vita/releases/download/v1.5/LOTR.vpk",
       "queued_at": "2026-12-15T17:26:19+00:00",
-      "last_deferred_at": "2026-12-15T17:26:19+00:00",
+      "last_deferred_at": "2026-12-15T19:52:50+00:00",
       "last_status": "VERIFYING"
     }
   ]
