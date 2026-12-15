@@ -45,6 +45,23 @@ class CreationTests(unittest.TestCase):
         app["icon"] = "https://archive.org/download/vitaforge/icon.png"
         self.assertEqual(a.archive_hints(app, {}), {"vitaforge"})
 
+    def test_checkpoint_allows_optional_artwork_to_be_omitted(self):
+        app = {"id": "optional-artwork", "icon": "https://unsupported.example/icon.png",
+               "screenshots": ["https://unsupported.example/shot.png"]}
+        item = {"app_id": app["id"], "version": "1.0",
+                "source_url": "https://github.com/owner/repo/releases/download/v1/app.vpk",
+                "size_bytes": 123, "archive_identifier": "psvitaalive-optional-artwork"}
+        vpk = a.expected_filename(item)
+        files = {
+            vpk: {"size": 123, "md5": "b" * 32, "sha256": "a" * 64},
+            "SOURCES.txt": {"size": 20, "md5": "c" * 32, "sha256": "d" * 64},
+        }
+        job = {"source_url": item["source_url"], "files": files,
+               "media": {}, "attempted": []}
+        validated_files, media = a.validate_job(job, app, item, expected_sha="a" * 64)
+        self.assertEqual(validated_files, files)
+        self.assertEqual(media, {})
+
     def test_history_prevents_creation(self):
         self.assertEqual(a.archive_hints({"id": "vitaforge"}, {"vitaforge": {"old-item"}}),
                          {"old-item"})
