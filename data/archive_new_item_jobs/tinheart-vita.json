@@ -1,12 +1,12 @@
 {
   "app_id": "tinheart-vita",
   "identifier": "psvitaalive-tinheart-vita",
-  "source_url": "https://github.com/Karloninis/tinheart-vita/releases/download/v1.0.5/TinHeart.vpk",
+  "source_url": "https://github.com/Karloninis/tinheart-vita/releases/download/v1.0.6/TinHeart.vpk",
   "files": {
-    "tinheart-vita v1.0.5.vpk": {
-      "size": 10503518,
-      "md5": "4d661b52e9e454da1b5d3ca5f8ce01e2",
-      "sha256": "b5ea47c6eb0e3aeb26ea150e4b335d6636c3bb5182c9b7828141fcb0b3061c15"
+    "tinheart-vita v1.0.6.vpk": {
+      "size": 10512123,
+      "md5": "6979a9ecbb50c11d6b0ac74bb1e6f745",
+      "sha256": "618f9d60c8259b69422fbb26df5aff03faab2780a7185db2b6b7c48b6fbe74a2"
     },
     "icon0.png": {
       "size": 4128,
@@ -40,8 +40,8 @@
     },
     "SOURCES.txt": {
       "size": 1339,
-      "md5": "0e39cb19bd31d38e16c73b4dac1934f3",
-      "sha256": "3a5d311af5d05d0219e8c72ae6d604ecb3a4d76cede8af774345b938c8ca2e22"
+      "md5": "2116a3d210f9660930954cf9487457d8",
+      "sha256": "4f8d70724f2de5e427dd095928d9ffd1278be9d5490b54cda770f8696ab9e89c"
     }
   },
   "media": {
@@ -53,22 +53,29 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/tinheart-vita/e5c45108991a2113b82e85c3dce13e6136cfe4912c9768abf3e5711cdb513972.png": "shot_05.png"
   },
   "attempted": [
-    "tinheart-vita v1.0.5.vpk"
+    "tinheart-vita v1.0.6.vpk"
   ],
   "status": "CREATING",
-  "created_at": "2026-12-13T16:08:33+00:00",
+  "created_at": "2026-12-15T17:14:50+00:00",
   "source_spec": {
     "automatic": true,
     "title_id": "TINH00001",
     "name": "Cafe Tin Heart",
     "search_title": "Cafe Tin Heart",
-    "version": "1.0.5",
+    "version": "1.0.6",
     "repo": "Karloninis/tinheart-vita",
-    "tag": "v1.0.5",
+    "tag": "v1.0.6",
     "asset": "TinHeart.vpk",
-    "url": "https://github.com/Karloninis/tinheart-vita/releases/download/v1.0.5/TinHeart.vpk",
-    "size": 10503518,
-    "sha256": "b5ea47c6eb0e3aeb26ea150e4b335d6636c3bb5182c9b7828141fcb0b3061c15",
+    "url": "https://github.com/Karloninis/tinheart-vita/releases/download/v1.0.6/TinHeart.vpk",
+    "size": 10512123,
+    "sha256": "618f9d60c8259b69422fbb26df5aff03faab2780a7185db2b6b7c48b6fbe74a2",
     "creator": "Karloninis"
+  },
+  "previous_first_uploads": {
+    "tinheart-vita v1.0.5.vpk": {
+      "size": 10503518,
+      "md5": "4d661b52e9e454da1b5d3ca5f8ce01e2",
+      "sha256": "b5ea47c6eb0e3aeb26ea150e4b335d6636c3bb5182c9b7828141fcb0b3061c15"
+    }
   }
 }
