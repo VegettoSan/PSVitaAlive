@@ -23,7 +23,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/omnibook/a5ab7709faf5be2688144ef847618a43a13be1844774414ba2e9878cd314bf6f.png": "icon0.png"
   },
   "attempted": [
-    "omnibook v1.96.vpk"
+    "omnibook v1.96.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-15T17:30:26+00:00",
