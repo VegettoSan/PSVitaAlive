@@ -153,10 +153,12 @@
         "title_id": "BREWSVITA",
         "sha256": "9cae93664ed75218aba1cb8d240491b4c7eadd63d3bb93611b995264f784d2f6",
         "md5": "995ae98a3a51f0f846c68191dffe1520",
-        "recovery_status": "NOT_VISIBLE",
-        "checks": 0,
+        "recovery_status": "VERIFYING",
+        "checks": 1,
         "superseded_at": "2026-12-15T12:12:12+00:00",
-        "superseded_by": "1.07"
+        "superseded_by": "1.07",
+        "last_checked_at": "2026-12-15T17:14:23+00:00",
+        "recovery_detail": "Historical file not visible; no repeat PUT"
       }
     }
   }
