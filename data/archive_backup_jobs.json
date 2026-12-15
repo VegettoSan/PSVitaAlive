@@ -96,18 +96,6 @@
       "title_id": "MSCN00003",
       "sha256": "35e62082a569d8b2bb0b3225cfcba90adc0aecc8398e9446ddc14eb87546f83e",
       "md5": "07a06301a1c34a3f23cbded94f5fd383"
-    },
-    "super-mario-galaxy": {
-      "version": "3.1.4",
-      "source_url": "https://github.com/CBOC-Vita-Lab/galaxy-vita/releases/download/v3.1.4/Galaxy-Vita.vpk",
-      "archive_identifier": "smg-vita",
-      "filename": "super-mario-galaxy v3.1.4.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-15T00:16:40+00:00",
-      "size_bytes": 13723121,
-      "title_id": "SMGV00001",
-      "sha256": "23cb8d2170fe267aaa11b5c2148ba7cb5c384bd4333349ca5323282322f708f9",
-      "md5": "ae0bf044310b4dc8d8a5aa3a51eb8fa2"
     }
   },
   "superseded": {
