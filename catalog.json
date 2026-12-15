@@ -28,7 +28,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Eurycake/Modernflow/releases/download/v0.5.3/ModernFlow.v0.5.3.vpk",
+        "u": "https://archive.org/download/psvitaalive-modernflow/modernflow%20v0.5.3.vpk",
         "rec": true
       },
       {
@@ -131,7 +131,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/jimbob4000/RetroFlow-Launcher/releases/download/v8.6.0/RetroFlow_v8.6.0.vpk",
+        "u": "https://archive.org/download/psvitaalive-retroflow-launcher/retroflow-launcher%20v8.6.0.vpk",
         "rec": true
       },
       {
@@ -183,7 +183,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/OpenCloudGaming/OpenNOW-vita/releases/download/v0.3.6/opennow-vita.vpk",
+        "u": "https://archive.org/download/psvitaalive-opennow-vita/opennow-vita%20v0.3.6.vpk",
         "rec": true
       },
       {
@@ -234,7 +234,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/josephinoo/vitaForge/releases/download/v0.1.19/vitaforge.vpk",
+        "u": "https://archive.org/download/psvitaalive-vitaforge/vitaforge%20v0.1.19.vpk",
         "rec": true
       },
       {
@@ -341,7 +341,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/JJXB/Jill-EX/releases/download/1.03/jill.vpk",
+        "u": "https://archive.org/download/psvitaalive-jill-ex/jill-ex%20v1.03.vpk",
         "rec": true
       },
       {
@@ -715,7 +715,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Anezium/MikuPan-PSVita/releases/download/v1.1.1-beta/Project-Zero-EU-25th.vpk",
+        "u": "https://archive.org/download/psvitaalive-project-zero/project-zero%20v1.1.1-beta.vpk",
         "sz": 11464573,
         "rec": true
       },
@@ -889,7 +889,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/CBOC-Vita-Lab/galaxy-vita/releases/download/v3.1.4/Galaxy-Vita.vpk",
+        "u": "https://archive.org/download/smg-vita/super-mario-galaxy%20v3.1.4.vpk",
         "sz": 13723121,
         "rec": true
       },
@@ -958,7 +958,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/xesf/umd-player/releases/download/v1.2.2/umdplayer-v1.2.2.vpk",
+        "u": "https://archive.org/download/psvitaalive-umd-player/umd-player%20v1.2.2.vpk",
         "rec": true
       }
     ]
