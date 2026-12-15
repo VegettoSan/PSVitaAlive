@@ -1009,9 +1009,9 @@
     "v": "0.2.4",
     "vd": "2026-12-14",
     "sz": 2088910,
-    "ic": "https://raw.githubusercontent.com/disp06/max_idinahuy/v.0.2.4/assets/icon0.png",
+    "ic": "https://archive.org/download/psvitaalive-maxim-vita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/disp06/max_idinahuy/v.0.2.4/assets/icon0.png"
+      "https://archive.org/download/psvitaalive-maxim-vita/icon0.png"
     ],
     "sn": "GitHub",
     "si": "gh:1487040519",
@@ -1022,7 +1022,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/disp06/max_idinahuy/releases/download/v.0.2.4/MaximVita-0.2.4-reader.vpk",
+        "u": "https://archive.org/download/psvitaalive-maxim-vita/maxim-vita%20v0.2.4.vpk",
         "sz": 2088910,
         "rec": true
       },
@@ -14839,7 +14839,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Kruvyy/naruto-storm2-vita/releases/download/storm2vita/storm2_vita.vpk",
+        "u": "https://archive.org/download/psvitaalive-naruto-storm2-vita/naruto-storm2-vita%20storm2vita--aaad3772b2c489d3a88777ed.vpk",
         "rec": true
       }
     ]
@@ -25278,14 +25278,14 @@
     "v": "1.96",
     "vd": "2026-09-17",
     "sz": 35873988,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/omnibook/a5ab7709faf5be2688144ef847618a43a13be1844774414ba2e9878cd314bf6f.png",
+    "ic": "https://archive.org/download/psvitaalive-omnibook/icon0.png",
     "su": "https://github.com/ninuzzomagno/OmniBook",
     "rp": "https://github.com/ninuzzomagno/OmniBook/releases/tag/v1.96",
     "l": [
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/ninuzzomagno/OmniBook/releases/download/v1.96/OmniBook.vpk",
+        "u": "https://archive.org/download/psvitaalive-omnibook/omnibook%20v1.96.vpk",
         "sz": 35873988,
         "rec": true
       }
