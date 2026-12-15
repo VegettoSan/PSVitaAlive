@@ -23,7 +23,8 @@
       "size_bytes": 2445339,
       "title_id": "VTRP00001",
       "sha256": "fad470c9d06a52f0efbec1bc0f463b099cdc30b871d08a14db5b09ab1369360c",
-      "md5": "05543cd109e15263499130f76006fbc0"
+      "md5": "05543cd109e15263499130f76006fbc0",
+      "last_checked_at": "2026-12-15T17:24:35+00:00"
     },
     "nfs-carbon": {
       "version": "0.7.1",
@@ -35,7 +36,8 @@
       "size_bytes": 16300488,
       "title_id": "NFSCVITA0",
       "sha256": "c82ee0e7ef9590a7234ceff25a6a2c071f18598856b089ff93650eb37ba67458",
-      "md5": "d9766eceb0a7455d7bf030cb30a27f22"
+      "md5": "d9766eceb0a7455d7bf030cb30a27f22",
+      "last_checked_at": "2026-12-15T17:24:36+00:00"
     },
     "phantasy-star-zero": {
       "version": "0.9.2",
@@ -47,7 +49,8 @@
       "size_bytes": 4533673,
       "title_id": "PSZD00001",
       "sha256": "e5e53fdf632635d63482732e4020c8b96b3e5cfb0c0b60656deb7318e251fdcb",
-      "md5": "e609e1a580d1fd1dcce6f4bbffa997ad"
+      "md5": "e609e1a580d1fd1dcce6f4bbffa997ad",
+      "last_checked_at": "2026-12-15T17:24:45+00:00"
     },
     "towers-rebuilt-vita": {
       "version": "1.5",
@@ -59,7 +62,8 @@
       "size_bytes": 9340986,
       "title_id": "LOTR00002",
       "sha256": "0b32828723ff24c55de10a72975d12af78d82c23487a8f6e21b9b3ce682443c3",
-      "md5": "a5e6247349c22b8f34d0aeabf3a7df48"
+      "md5": "a5e6247349c22b8f34d0aeabf3a7df48",
+      "last_checked_at": "2026-12-15T17:24:53+00:00"
     },
     "santa-s-starlight-dash": {
       "version": "1.02",
@@ -72,18 +76,6 @@
       "title_id": "SNTA00001",
       "sha256": "5e4b54a37c2f340fb0f14abc1de27c5a879cd9dbfc2924c6257ac86595e310c7",
       "md5": "f5808142717f450ac0e488f91a634798"
-    },
-    "shotgunk2vita": {
-      "version": "00.91-alpha",
-      "source_url": "https://github.com/Botarguirix/ShotgunK2Vita/releases/download/v00.91-alpha/ShotgunKing2Vita-steam.vpk",
-      "archive_identifier": "ShotgunKing2Vita",
-      "filename": "shotgunk2vita v00.91-alpha.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-15T17:07:49+00:00",
-      "size_bytes": 947823,
-      "title_id": "SGKV00002",
-      "sha256": "a557fa0af846c89452a37278b30d4cda5ff751414140a0038920389a6de2917d",
-      "md5": "7ace8e7720a3836582071c9bda4d728d"
     }
   },
   "superseded": {
@@ -161,5 +153,6 @@
         "recovery_detail": "Historical file not visible; no repeat PUT"
       }
     }
-  }
+  },
+  "deferred": []
 }
