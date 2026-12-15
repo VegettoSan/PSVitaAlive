@@ -25,18 +25,6 @@
       "sha256": "fad470c9d06a52f0efbec1bc0f463b099cdc30b871d08a14db5b09ab1369360c",
       "md5": "05543cd109e15263499130f76006fbc0"
     },
-    "vitaforge": {
-      "version": "0.1.18",
-      "source_url": "https://github.com/josephinoo/vitaForge/releases/download/v0.1.18/vitaforge.vpk",
-      "archive_identifier": "psvitaalive-vitaforge",
-      "filename": "vitaforge v0.1.18.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-04T17:34:13+00:00",
-      "size_bytes": 7174447,
-      "title_id": "VITAFORGE",
-      "sha256": "86a29731f11c86f271088b9d9c0d1986a6bb99f4a6029be369e1ca4fe4f3156c",
-      "md5": "9781b216f4b4f4962ceb6ab78b1ff9de"
-    },
     "nfs-carbon": {
       "version": "0.7.1",
       "source_url": "https://github.com/Swisha33/NFSCVita/releases/download/v0.7.1/NFSCVita.vpk",
@@ -133,6 +121,24 @@
         "superseded_by": "1.05",
         "last_checked_at": "2026-12-06T10:20:08+00:00",
         "recovery_detail": "Historical retry limit reached: Historical file not visible; no repeat PUT"
+      }
+    },
+    "vitaforge": {
+      "vitaforge v0.1.18.vpk": {
+        "version": "0.1.18",
+        "source_url": "https://github.com/josephinoo/vitaForge/releases/download/v0.1.18/vitaforge.vpk",
+        "archive_identifier": "psvitaalive-vitaforge",
+        "filename": "vitaforge v0.1.18.vpk",
+        "status": "TRANSFER_PREPARED",
+        "created_at": "2026-12-04T17:34:13+00:00",
+        "size_bytes": 7174447,
+        "title_id": "VITAFORGE",
+        "sha256": "86a29731f11c86f271088b9d9c0d1986a6bb99f4a6029be369e1ca4fe4f3156c",
+        "md5": "9781b216f4b4f4962ceb6ab78b1ff9de",
+        "recovery_status": "NOT_VISIBLE",
+        "checks": 0,
+        "superseded_at": "2026-12-15T00:09:14+00:00",
+        "superseded_by": "0.1.19"
       }
     }
   }
