@@ -108,6 +108,18 @@
       "title_id": "FNAF40004",
       "sha256": "6fc519c44347aeadb1f8a9a9b248c620273b42f745b31ff9700d77b762f92277",
       "md5": "8d72fc1ce3a71958756a41113706af86"
+    },
+    "vita-dot-hack-imoq": {
+      "version": "0.0.5",
+      "source_url": "https://github.com/Palidino/vita-dot-hack-imoq/releases/download/v0.0.5/Infection.vpk",
+      "archive_identifier": "psvitaalive-vita-dot-hack-imoq",
+      "filename": "vita-dot-hack-imoq v0.0.5.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-15T12:13:46+00:00",
+      "size_bytes": 8058346,
+      "title_id": "DHACK0003",
+      "sha256": "26119303d4675a384c28f48e8fd2f31d9597823e1d180a996b304c30c63e94d8",
+      "md5": "e5108f74c8ea9ce08577a9078bd55c60"
     }
   },
   "superseded": {
