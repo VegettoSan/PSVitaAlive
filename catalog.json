@@ -284,6 +284,100 @@
     "rp": "https://github.com/noxgp/fnaf4_ps_vita/releases/tag/v1.0.0"
   },
   {
+    "id": "implosion-never-lose-hope",
+    "tid": "IMPL00001",
+    "n": "Implosion: Never Lose Hope",
+    "d": "An Android → PS Vita loader port of Implosion: Never Lose Hope",
+    "ld": "An Android → PS Vita loader port of Implosion: Never Lose Hope (Rayark, Android v1.5.6, versionCode 200463000, Unity 2018.4.14f1 IL2CPP) using so_loader + vitaGL + FalsoJNI + kubridge.",
+    "aids": [
+      "dtwnkhung"
+    ],
+    "cid": "ports",
+    "sids": [
+      "platformer",
+      "shooter",
+      "strategy",
+      "source-port"
+    ],
+    "v": "1.0.1",
+    "vd": "2026-12-15",
+    "req": "- kubridge.skprx installed under *KERNEL in ur0:tai/config.txt.\n- libshacccg.suprx extracted to ur0:data/libshacccg.suprx (e.g., via ShaRKBR33D).\n- Legally owned Android v1.5.6 (versionCode 200463000, armeabi-v7a) of com.rayark.implosion (APK + main.200463000.com.rayark.implosion.obb).",
+    "sz": 1161832,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/dtwnkhung/Implosion_psvita_port/releases/download/v1.0.1/implosion_vita.vpk",
+        "sz": 1161832,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/implosion-never-lose-hope-ps-vita/Game%20Files%20for%20PSVA%20Implosion%20Never%20Lose%20Hope.zip",
+        "sz": 3221225472,
+        "xp": "ux0:data/",
+        "ips": [
+          "implosion"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/dtwnkhung/Implosion_psvita_port"
+      }
+    ],
+    "ic": "https://archive.org/download/implosion-never-lose-hope-ps-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/implosion-never-lose-hope-ps-vita/shot0.png",
+      "https://archive.org/download/implosion-never-lose-hope-ps-vita/shot1.png",
+      "https://archive.org/download/implosion-never-lose-hope-ps-vita/shot2.png",
+      "https://archive.org/download/implosion-never-lose-hope-ps-vita/shot3.png",
+      "https://archive.org/download/implosion-never-lose-hope-ps-vita/shot4.png"
+    ]
+  },
+  {
+    "id": "linuxonvita",
+    "tid": "LNXONVITA",
+    "n": "LinuxOnVita",
+    "d": "Linux... on the PS Vita!",
+    "ld": "A complete distribution, automated build environment, and handheld userland for running **Linux 6.12** on hacked PlayStation Vita consoles (HENlo / HENkaku / Ensō 3.60 & 3.65).",
+    "aids": [
+      "devwithzachary"
+    ],
+    "cid": "demos",
+    "sids": [
+      "proof-of-concept"
+    ],
+    "req": "- Recommended (VPK only): Download LinuxOnVita.vpk, install it via VitaShell, and launch LinuxOnVita to automatically deploy ux0:/linux/ and boot Linux.\n- Custom Firmware: Any PS Vita (1000 OLED, 2000 Slim, or PlayStation TV) running 3.60 or 3.65 with HENkaku / Ensō (see vita.hacks.guide (https://vita.hacks.guide)).\n- Open Settings -> HENkaku Settings -> check Enable Unsafe Homebrew [✓]. If unchecked, the loader plugin will fail with error 0x8002D003.\n- Supported Storage (SD2Vita or Internal eMMC):\n- No Sony memory card required! Linux boot files and runtime storage can be installed directly to your SD2Vita (ux0:) or internal system storage (ur0:).\n- Note on Sony Memory Cards: The proprietary Sony memory card interface (MSIF) cannot be detected or accessed by Linux at runtime. You do not need an official Sony memory card to install or boot Linux.\n- > Kernel Plugin Compatibility - Read Before Installing\n- > LinuxOnVita is developed and tested on a PS Vita 1000 (OLED) running 3.65 Ensō with no additional plugins or mods installed. Behaviour on other configurations is not guaranteed.\n- > Several users have reported boot loops on return to VitaOS after running Linux when USB streaming, storage remapping, or other kernel-level plugins are active. Known problematic plugins include:\n- > - VitaUSBStream (and related streaming plugins)\n- > - Any other KERNEL section plugin that hooks USB, storage, or partition remapping\n- > These plugins re-initialise hardware at startup. Because the baremetal loader reconfigures the MSIF memory card controller and USB subsystem directly during Linux boot, some plugins can encounter unexpected hardware state on the return reboot and crash.",
+    "st": "Archive",
+    "v": "2.0.0-BETA-4",
+    "vd": "2026-12-15",
+    "sz": 27936286,
+    "ic": "https://archive.org/download/psvitaalive-linuxonvita/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-linuxonvita/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1380273847",
+    "su": "https://github.com/devwithzachary/LinuxOnVita",
+    "rp": "https://github.com/devwithzachary/LinuxOnVita/releases/tag/1.6.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/devwithzachary/LinuxOnVita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/devwithzachary/LinuxOnVita/releases/download/v2.0.0-BETA-4/LinuxOnVita.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "manhunt",
     "tid": "MHRE00001",
     "n": "Manhunt",
@@ -408,6 +502,98 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-nfsse/nfsse%20v1.6.6.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "shotgunk2vita",
+    "tid": "SGKV00002",
+    "n": "ShotgunK2Vita",
+    "d": "Experimental Shotgun King port for PS Vita.",
+    "ld": "Shotgun King Vita+ is an experimental homebrew project adapting Shotgun King to PlayStation Vita through a custom C runtime and a partial implementation of the SUGAR API. It runs Lua scripts and assets prepared from the user's own game files; it does not load the original Android or Windows binaries.",
+    "aids": [
+      "botarguirix"
+    ],
+    "cid": "ports",
+    "sids": [
+      "strategy",
+      "source-port"
+    ],
+    "v": "00.91-alpha",
+    "vd": "2026-12-15",
+    "req": "- No Data",
+    "sz": 947823,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Botarguirix/ShotgunK2Vita/releases/download/v00.91-alpha/ShotgunKing2Vita-steam.vpk",
+        "sz": 947823,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/ShotgunKing2Vita/Game%20Files%20for%20PSVA.zip",
+        "sz": 82837504,
+        "xp": "ux0:data/",
+        "ips": [
+          "shotgunk2vita_steam"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/Botarguirix/ShotgunK2Vita"
+      }
+    ],
+    "ic": "https://archive.org/download/ShotgunKing2Vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/ShotgunKing2Vita/shot0.png"
+    ]
+  },
+  {
+    "id": "tinheart-vita",
+    "tid": "TINH00001",
+    "n": "Cafe Tin Heart",
+    "d": "An original night-guard survival horror game by Karlo, with PS1-style graphics, running natively on hacked PS Vitas.",
+    "ld": "An original night-guard survival horror game by Karlo, with PS1-style graphics, running natively on hacked PS Vitas.",
+    "aids": [
+      "karloninis"
+    ],
+    "cid": "plugins",
+    "sids": [
+      "graphics"
+    ],
+    "req": "- no data",
+    "st": "Archive",
+    "v": "1.0.6",
+    "vd": "2026-12-15",
+    "sz": 10512123,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/tinheart-vita/be7e030ae930ee8cb9b4526f436c7cfa29ce5a6b954c236edbaa490692b84e41.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/tinheart-vita/eea286e33c46d58635c6ab5f1c8e1d89f0ab61e149504b8d53e982e2df54aa7e.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/tinheart-vita/4415e3c5c9eef023b2be2706580be4c44c46280d07c41cc87d4c2c1ba9a0031f.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/tinheart-vita/79cfab125e0e9dc7053084f866b43272fa2ebfce8a1038aecfd10f0b3c4d8297.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/tinheart-vita/5d1c6b53786fedad85ac098b3bb8cb5b77489f8bb8131118651b9ec73ecb9fab.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/tinheart-vita/e5c45108991a2113b82e85c3dce13e6136cfe4912c9768abf3e5711cdb513972.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1493757327",
+    "su": "https://github.com/Karloninis/tinheart-vita",
+    "rp": "https://github.com/Karloninis/tinheart-vita/releases/tag/v1.0.5",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Karloninis/tinheart-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Karloninis/tinheart-vita/releases/download/v1.0.6/TinHeart.vpk",
         "rec": true
       }
     ]
@@ -2411,50 +2597,6 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-the-x-files-game/the-x-files-game%20v0.5.0.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
-    "id": "tinheart-vita",
-    "tid": "TINH00001",
-    "n": "Cafe Tin Heart",
-    "d": "An original night-guard survival horror game by Karlo, with PS1-style graphics, running natively on hacked PS Vitas.",
-    "ld": "An original night-guard survival horror game by Karlo, with PS1-style graphics, running natively on hacked PS Vitas.",
-    "aids": [
-      "karloninis"
-    ],
-    "cid": "plugins",
-    "sids": [
-      "graphics"
-    ],
-    "req": "- no data",
-    "st": "Archive",
-    "v": "1.0.5",
-    "vd": "2026-12-12",
-    "sz": 10503518,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/tinheart-vita/be7e030ae930ee8cb9b4526f436c7cfa29ce5a6b954c236edbaa490692b84e41.png",
-    "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/tinheart-vita/eea286e33c46d58635c6ab5f1c8e1d89f0ab61e149504b8d53e982e2df54aa7e.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/tinheart-vita/4415e3c5c9eef023b2be2706580be4c44c46280d07c41cc87d4c2c1ba9a0031f.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/tinheart-vita/79cfab125e0e9dc7053084f866b43272fa2ebfce8a1038aecfd10f0b3c4d8297.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/tinheart-vita/5d1c6b53786fedad85ac098b3bb8cb5b77489f8bb8131118651b9ec73ecb9fab.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/tinheart-vita/e5c45108991a2113b82e85c3dce13e6136cfe4912c9768abf3e5711cdb513972.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1493757327",
-    "su": "https://github.com/Karloninis/tinheart-vita",
-    "rp": "https://github.com/Karloninis/tinheart-vita/releases/tag/v1.0.5",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/Karloninis/tinheart-vita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://github.com/Karloninis/tinheart-vita/releases/download/v1.0.5/TinHeart.vpk",
         "rec": true
       }
     ]
@@ -4508,46 +4650,6 @@
     ]
   },
   {
-    "id": "linuxonvita",
-    "tid": "LNXONVITA",
-    "n": "LinuxOnVita",
-    "d": "Linux... on the PS Vita!",
-    "ld": "A complete distribution, automated build environment, and handheld userland for running **Linux 6.12** on hacked PlayStation Vita consoles (HENlo / HENkaku / Ensō 3.60 & 3.65).",
-    "aids": [
-      "devwithzachary"
-    ],
-    "cid": "demos",
-    "sids": [
-      "proof-of-concept"
-    ],
-    "req": "- Recommended (VPK only): Download LinuxOnVita.vpk, install it via VitaShell, and launch LinuxOnVita to automatically deploy ux0:/linux/ and boot Linux.\n- Custom Firmware: Any PS Vita (1000 OLED, 2000 Slim, or PlayStation TV) running 3.60 or 3.65 with HENkaku / Ensō (see vita.hacks.guide (https://vita.hacks.guide)).\n- Open Settings -> HENkaku Settings -> check Enable Unsafe Homebrew [✓]. If unchecked, the loader plugin will fail with error 0x8002D003.\n- Supported Storage (SD2Vita or Internal eMMC):\n- No Sony memory card required! Linux boot files and runtime storage can be installed directly to your SD2Vita (ux0:) or internal system storage (ur0:).\n- Note on Sony Memory Cards: The proprietary Sony memory card interface (MSIF) cannot be detected or accessed by Linux at runtime. You do not need an official Sony memory card to install or boot Linux.\n- > Kernel Plugin Compatibility - Read Before Installing\n- > LinuxOnVita is developed and tested on a PS Vita 1000 (OLED) running 3.65 Ensō with no additional plugins or mods installed. Behaviour on other configurations is not guaranteed.\n- > Several users have reported boot loops on return to VitaOS after running Linux when USB streaming, storage remapping, or other kernel-level plugins are active. Known problematic plugins include:\n- > - VitaUSBStream (and related streaming plugins)\n- > - Any other KERNEL section plugin that hooks USB, storage, or partition remapping\n- > These plugins re-initialise hardware at startup. Because the baremetal loader reconfigures the MSIF memory card controller and USB subsystem directly during Linux boot, some plugins can encounter unexpected hardware state on the return reboot and crash.",
-    "st": "Archive",
-    "v": "1.8.0",
-    "vd": "2026-12-08",
-    "sz": 25857312,
-    "ic": "https://archive.org/download/psvitaalive-linuxonvita/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-linuxonvita/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1380273847",
-    "su": "https://github.com/devwithzachary/LinuxOnVita",
-    "rp": "https://github.com/devwithzachary/LinuxOnVita/releases/tag/1.6.0",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/devwithzachary/LinuxOnVita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-linuxonvita/linuxonvita%20v1.8.0.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
     "id": "nfs-hot-pursuit-2",
     "tid": "NFSHP2002",
     "n": "NFS Hot Pursuit 2",
@@ -5379,60 +5481,6 @@
     "ic": "https://archive.org/download/gangstar-miami-vindication-ps-vita-port/icon0.png",
     "ss": [
       "https://archive.org/download/gangstar-miami-vindication-ps-vita-port/shot0.png"
-    ]
-  },
-  {
-    "id": "implosion-never-lose-hope",
-    "tid": "IMPL00001",
-    "n": "Implosion: Never Lose Hope",
-    "d": "An Android → PS Vita loader port of Implosion: Never Lose Hope",
-    "ld": "An Android → PS Vita loader port of Implosion: Never Lose Hope (Rayark, Android v1.5.6, versionCode 200463000, Unity 2018.4.14f1 IL2CPP) using so_loader + vitaGL + FalsoJNI + kubridge.",
-    "aids": [
-      "dtwnkhung"
-    ],
-    "cid": "ports",
-    "sids": [
-      "platformer",
-      "shooter",
-      "strategy",
-      "source-port"
-    ],
-    "v": "1.0.0",
-    "vd": "2026-12-07",
-    "req": "- kubridge.skprx installed under *KERNEL in ur0:tai/config.txt.\n- libshacccg.suprx extracted to ur0:data/libshacccg.suprx (e.g., via ShaRKBR33D).\n- Legally owned Android v1.5.6 (versionCode 200463000, armeabi-v7a) of com.rayark.implosion (APK + main.200463000.com.rayark.implosion.obb).",
-    "sz": 1153434,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/implosion-never-lose-hope-ps-vita/implosion_vita%20v1.0.0.vpk",
-        "sz": 1153434,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/implosion-never-lose-hope-ps-vita/Game%20Files%20for%20PSVA%20Implosion%20Never%20Lose%20Hope.zip",
-        "sz": 3221225472,
-        "xp": "ux0:data/",
-        "ips": [
-          "implosion"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/dtwnkhung/Implosion_psvita_port"
-      }
-    ],
-    "ic": "https://archive.org/download/implosion-never-lose-hope-ps-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/implosion-never-lose-hope-ps-vita/shot0.png",
-      "https://archive.org/download/implosion-never-lose-hope-ps-vita/shot1.png",
-      "https://archive.org/download/implosion-never-lose-hope-ps-vita/shot2.png",
-      "https://archive.org/download/implosion-never-lose-hope-ps-vita/shot3.png",
-      "https://archive.org/download/implosion-never-lose-hope-ps-vita/shot4.png"
     ]
   },
   {
@@ -19816,54 +19864,6 @@
       "https://archive.org/download/open-nectar/shot.png",
       "https://archive.org/download/open-nectar/shot0.png",
       "https://archive.org/download/open-nectar/shot1.png"
-    ]
-  },
-  {
-    "id": "shotgunk2vita",
-    "tid": "SGKV00002",
-    "n": "ShotgunK2Vita",
-    "d": "Experimental Shotgun King port for PS Vita.",
-    "ld": "Shotgun King Vita+ is an experimental homebrew project adapting Shotgun King to PlayStation Vita through a custom C runtime and a partial implementation of the SUGAR API. It runs Lua scripts and assets prepared from the user's own game files; it does not load the original Android or Windows binaries.",
-    "aids": [
-      "botarguirix"
-    ],
-    "cid": "ports",
-    "sids": [
-      "strategy",
-      "source-port"
-    ],
-    "v": "00.78",
-    "vd": "2026-10-29",
-    "req": "- No Data",
-    "sz": 942899,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/ShotgunKing2Vita/ShotgunKing2Vita-steam.vpk",
-        "sz": 942899,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/ShotgunKing2Vita/Game%20Files%20for%20PSVA.zip",
-        "sz": 82837504,
-        "xp": "ux0:data/",
-        "ips": [
-          "shotgunk2vita_steam"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/Botarguirix/ShotgunK2Vita"
-      }
-    ],
-    "ic": "https://archive.org/download/ShotgunKing2Vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/ShotgunKing2Vita/shot0.png"
     ]
   },
   {
