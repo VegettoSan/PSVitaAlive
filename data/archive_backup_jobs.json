@@ -96,18 +96,6 @@
       "title_id": "MSCN00003",
       "sha256": "35e62082a569d8b2bb0b3225cfcba90adc0aecc8398e9446ddc14eb87546f83e",
       "md5": "07a06301a1c34a3f23cbded94f5fd383"
-    },
-    "project-zero": {
-      "version": "1.1.1-beta",
-      "source_url": "https://github.com/Anezium/MikuPan-PSVita/releases/download/v1.1.1-beta/Project-Zero-EU-25th.vpk",
-      "archive_identifier": "psvitaalive-project-zero",
-      "filename": "project-zero v1.1.1-beta.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-15T00:15:14+00:00",
-      "size_bytes": 11464573,
-      "title_id": "PZEROEU01",
-      "sha256": "6b26ecfa93f32f60bd7372d98802dfefb9cb40e325d1ea1b37fdd39c309a06a2",
-      "md5": "e4c226d0da88f12cd22501cd27a457aa"
     }
   },
   "superseded": {
