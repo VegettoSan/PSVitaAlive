@@ -16,9 +16,9 @@
   "v": "0.2.4",
   "vd": "2026-12-14",
   "sz": 2088910,
-  "ic": "https://raw.githubusercontent.com/disp06/max_idinahuy/v.0.2.4/assets/icon0.png",
+  "ic": "https://archive.org/download/psvitaalive-maxim-vita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/disp06/max_idinahuy/v.0.2.4/assets/icon0.png"
+    "https://archive.org/download/psvitaalive-maxim-vita/icon0.png"
   ],
   "sn": "GitHub",
   "si": "gh:1487040519",
@@ -29,7 +29,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/disp06/max_idinahuy/releases/download/v.0.2.4/MaximVita-0.2.4-reader.vpk",
+      "u": "https://archive.org/download/psvitaalive-maxim-vita/maxim-vita%20v0.2.4.vpk",
       "sz": 2088910,
       "rec": true
     },
