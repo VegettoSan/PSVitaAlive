@@ -1,0 +1,44 @@
+{
+  "app_id": "vita-flight-radar",
+  "identifier": "psvitaalive-vita-flight-radar",
+  "source_url": "https://github.com/1000660928-design/VitaFlightRadar/releases/download/v2.5/VitaFlightRadar-v2.5.vpk",
+  "files": {
+    "vita-flight-radar v2.5.vpk": {
+      "size": 1394254,
+      "md5": "80daf21149022d6910b81a9b7fb98f6b",
+      "sha256": "57e4b8a4239c7601017868b5fb961885fc1cb8abbe1e14916329d5279b24bf7b"
+    },
+    "icon0.png": {
+      "size": 1486,
+      "md5": "35e0feabd7d4116cfea4f1cd8546c209",
+      "sha256": "7918a7a0f1323bfa5f00b529578a5d0594ab49c54f357c3170508e650a50023d"
+    },
+    "SOURCES.txt": {
+      "size": 609,
+      "md5": "488a0712472106084fb5f9c2aca782f2",
+      "sha256": "da19cef13a43d62559ffda8f04f3d5213028ca16c844acf23188f2807eaea17b"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-flight-radar/7918a7a0f1323bfa5f00b529578a5d0594ab49c54f357c3170508e650a50023d.png": "icon0.png"
+  },
+  "attempted": [
+    "vita-flight-radar v2.5.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-15T17:21:30+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "VFLR00001",
+    "name": "VitaFlightRadar",
+    "search_title": "VitaFlightRadar",
+    "version": "2.5",
+    "repo": "1000660928-design/VitaFlightRadar",
+    "tag": "v2.5",
+    "asset": "VitaFlightRadar-v2.5.vpk",
+    "url": "https://github.com/1000660928-design/VitaFlightRadar/releases/download/v2.5/VitaFlightRadar-v2.5.vpk",
+    "size": 1394254,
+    "sha256": "57e4b8a4239c7601017868b5fb961885fc1cb8abbe1e14916329d5279b24bf7b",
+    "creator": "1000660928-design"
+  }
+}
