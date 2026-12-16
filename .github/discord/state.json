@@ -1572,6 +1572,9 @@
     "GLCH00004": {
       "version": "1.1"
     },
+    "GLMD00001": {
+      "version": "1.10.3r1"
+    },
     "GMCA00001": {
       "version": "1.5.0"
     },
@@ -4172,6 +4175,9 @@
     },
     "TRPB00001": {
       "version": "3.0"
+    },
+    "TRSV00001": {
+      "version": "0.1-prealpha (pre-release)"
     },
     "TSUKI0001": {
       "version": "1.07"
