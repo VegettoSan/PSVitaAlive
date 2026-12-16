@@ -1,6 +1,19 @@
 {
   "schema_version": 1,
-  "pending": {},
+  "pending": {
+    "667fc44f57be535712daf158d246589c6b59c8bcfb2af47056b4d1ecc53b9897": {
+      "app_id": "aniwatch-vita",
+      "identifier": "psvitaalive-aniwatch-vita",
+      "filename": "media_f9005ee08eb977ee8d9482ddc6a935f666869ee2fc2daf777424bc7cc602e7ea.png",
+      "source_url": "https://raw.githubusercontent.com/sadports102/aniwatch-vita/caf17f7558bb54d14e358393744941f1a557a4c4/photos/2026-12-08-092710.png",
+      "info": {
+        "size": 20932,
+        "md5": "6571f98745171f2a8d086abe4ca7c904",
+        "sha256": "f9005ee08eb977ee8d9482ddc6a935f666869ee2fc2daf777424bc7cc602e7ea"
+      },
+      "created_at": "2026-12-16T21:51:01+00:00"
+    }
+  },
   "completed": {
     "e47bea4d6998a23afd7ae2a479d192a5a78929993c1c68676fe5e5d77ebbcbfe": {
       "app_id": "crosscraft-classic",
