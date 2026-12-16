@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/glimmerdeep-psvita/496270760cf75a643b7c47a3ea627a6004948058b793258c1ea845eb09c29fbe.png": "shot_01.png"
   },
   "attempted": [
-    "glimmerdeep-psvita 1.10.3r1--0b7d1cb8b4077b71abddde90.vpk"
+    "glimmerdeep-psvita 1.10.3r1--0b7d1cb8b4077b71abddde90.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-16T17:13:04+00:00",
