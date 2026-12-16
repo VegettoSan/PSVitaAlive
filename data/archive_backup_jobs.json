@@ -133,12 +133,12 @@
         "title_id": "VITAFORGE",
         "sha256": "86a29731f11c86f271088b9d9c0d1986a6bb99f4a6029be369e1ca4fe4f3156c",
         "md5": "9781b216f4b4f4962ceb6ab78b1ff9de",
-        "recovery_status": "VERIFYING",
-        "checks": 2,
+        "recovery_status": "PENDING_MANUAL",
+        "checks": 3,
         "superseded_at": "2026-12-15T00:09:14+00:00",
         "superseded_by": "0.1.19",
-        "last_checked_at": "2026-12-16T01:03:19+00:00",
-        "recovery_detail": "Historical file not visible; no repeat PUT"
+        "last_checked_at": "2026-12-16T13:40:06+00:00",
+        "recovery_detail": "Historical retry limit reached: Historical file not visible; no repeat PUT"
       }
     },
     "brewstorevita": {
