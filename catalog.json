@@ -912,13 +912,13 @@
     "v": "1.0.6",
     "vd": "2026-12-15",
     "sz": 10512123,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/tinheart-vita/be7e030ae930ee8cb9b4526f436c7cfa29ce5a6b954c236edbaa490692b84e41.png",
+    "ic": "https://archive.org/download/psvitaalive-tinheart-vita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/tinheart-vita/eea286e33c46d58635c6ab5f1c8e1d89f0ab61e149504b8d53e982e2df54aa7e.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/tinheart-vita/4415e3c5c9eef023b2be2706580be4c44c46280d07c41cc87d4c2c1ba9a0031f.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/tinheart-vita/79cfab125e0e9dc7053084f866b43272fa2ebfce8a1038aecfd10f0b3c4d8297.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/tinheart-vita/5d1c6b53786fedad85ac098b3bb8cb5b77489f8bb8131118651b9ec73ecb9fab.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/tinheart-vita/e5c45108991a2113b82e85c3dce13e6136cfe4912c9768abf3e5711cdb513972.png"
+      "https://archive.org/download/psvitaalive-tinheart-vita/shot_01.png",
+      "https://archive.org/download/psvitaalive-tinheart-vita/shot_02.png",
+      "https://archive.org/download/psvitaalive-tinheart-vita/shot_03.png",
+      "https://archive.org/download/psvitaalive-tinheart-vita/shot_04.png",
+      "https://archive.org/download/psvitaalive-tinheart-vita/shot_05.png"
     ],
     "sn": "Orbit",
     "si": "gh:1493757327",
@@ -933,7 +933,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Karloninis/tinheart-vita/releases/download/v1.0.6/TinHeart.vpk",
+        "u": "https://archive.org/download/psvitaalive-tinheart-vita/tinheart-vita%20v1.0.6.vpk",
         "rec": true
       }
     ]
@@ -2360,7 +2360,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/andry90120/TODVita/releases/download/v1.0.1/TODR.vpk",
+        "u": "https://archive.org/download/psvitaalive-todvita/todvita%20v1.0.1.vpk",
         "rec": true
       }
     ]
@@ -5043,7 +5043,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Botarguirix/ValdisStoryVita/releases/download/v1.3.0/vsvita_1.3.0.vpk",
+        "u": "https://archive.org/download/valdis-story-psvita/valdis-story-psvita%20v1.3.0.vpk",
         "sz": 2762753,
         "rec": true
       },
@@ -15147,7 +15147,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/iwannagooutside/thug2-vita/releases/download/v1.0.2/thug2_vita.vpk",
+        "u": "https://archive.org/download/thug2-vita/thug2-vita%20v1.0.2.vpk",
         "sz": 8218504,
         "rec": true
       },
@@ -21957,7 +21957,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/jmverges/surf-vita/releases/download/v0.1.0/SurfVita-0.1.0.vpk",
+        "u": "https://archive.org/download/psvitaalive-surf-vita/surf-vita%20v0.1.0.vpk",
         "rec": true
       }
     ]
