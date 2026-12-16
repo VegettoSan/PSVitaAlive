@@ -7259,6 +7259,21 @@
     "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
   },
   {
+    "id": "lordmagmoon",
+    "n": "lordMagmoon",
+    "b": "Developer",
+    "av": "https://avatars.githubusercontent.com/u/178796083?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/lordMagmoon",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "lp1",
     "n": "lp1",
     "av": "https://github.com/lp1dev.png",
@@ -11235,6 +11250,21 @@
       }
     ],
     "ic": "https://github.com/mauricio-gg.png"
+  },
+  {
+    "id": "jannygat",
+    "n": "somanygames",
+    "b": "vita porter!",
+    "av": "https://avatars.githubusercontent.com/u/62958184?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/jannygat",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
   },
   {
     "id": "some1",

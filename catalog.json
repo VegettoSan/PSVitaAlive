@@ -1480,6 +1480,46 @@
     "ua": "2026-08-13T15:34:48.324387+00:00"
   },
   {
+    "id": "expvita",
+    "tid": "EXPV00001",
+    "n": "EXP VITA",
+    "d": "Gerenciador de arquivos para PS Vita com transferência por Wi-Fi arrastando arquivos para uma página web, downloads por link, instalador de VPK e Auto Organizar.",
+    "ld": "Gerenciador de arquivos para PS Vita com transferência por Wi-Fi arrastando arquivos para uma página web, downloads por link, instalador de VPK e Auto Organizar.",
+    "aids": [
+      "lordmagmoon"
+    ],
+    "cid": "plugins",
+    "sids": [
+      "other"
+    ],
+    "req": "- Em Configurações → HENkaku Settings, deixe \"Enable Unsafe Homebrew\" ligado (necessário para instalar VPKs).",
+    "st": "Archive",
+    "v": "0.6.1",
+    "vd": "2026-12-14",
+    "sz": 6672607,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/expvita/9e0a92d218e8a1423cc05b890d3055e158dae75cb3d58cd6dad2f805dac74129.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/expvita/dae4fa7c21ebed484726a3e2cb867dcdbca656bfc61db65ec00d335f3a17b4a1.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1470403061",
+    "su": "https://github.com/lordMagmoon/EXPVITA",
+    "rp": "https://github.com/lordMagmoon/EXPVITA/releases/tag/v0.6.1",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/lordMagmoon/EXPVITA"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/lordMagmoon/EXPVITA/releases/download/v0.6.1/EXPVITA.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "interspecies-cave-vita",
     "tid": "UDONGCAVE",
     "n": "Interspecies Cave",
@@ -2461,6 +2501,46 @@
     ]
   },
   {
+    "id": "skald-vita",
+    "tid": "SKLD00001",
+    "n": "Skald Vita",
+    "d": "non-official ps vita port of SKALD",
+    "ld": "Port no oficial de *SKALD: Against the Black Priory* para PlayStation Vita (homebrew) y PC.",
+    "aids": [
+      "jannygat"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- no data",
+    "st": "Archive",
+    "v": "v.0.5",
+    "vd": "2026-12-13",
+    "sz": 3137232,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/skald-vita/2f044589045a173f18205f8473c531c6b7c74604624036193b6e693ab8125181.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/skald-vita/670122f6bb8d4f384f8dd1b48b4b8979d9bcf8090f22531e0ee158579a467578.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1495109714",
+    "su": "https://github.com/jannygat/skald-vita",
+    "rp": "https://github.com/jannygat/skald-vita/releases/tag/v.0.5",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/jannygat/skald-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/jannygat/skald-vita/releases/download/v.0.5/skald.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "sonic-riders",
     "tid": "SNRD00001",
     "n": "Sonic Riders",
@@ -3334,7 +3414,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/joyrider3774/formula1_embedded/releases/download/v1.1/Vita_Formula1.vpk",
+        "u": "https://archive.org/download/psvitaalive-formula1-embedded/formula1-embedded%20v1.1.vpk",
         "rec": true
       }
     ]
@@ -27219,6 +27299,48 @@
       "https://archive.org/download/jet-set-knights/2.png",
       "https://archive.org/download/jet-set-knights/3.png",
       "https://archive.org/download/jet-set-knights/4.png"
+    ]
+  },
+  {
+    "id": "vita-abs",
+    "tid": "VABS00001",
+    "n": "VitaABS",
+    "d": "A native Audiobookshelf client for PlayStation Vita enabling audiobook and podcast playback from your Audiobookshelf server with full controller support.",
+    "ld": "A native Audiobookshelf client for PlayStation Vita enabling audiobook and podcast playback from your Audiobookshelf server with full controller support.",
+    "aids": [
+      "breezyslasher"
+    ],
+    "cid": "media",
+    "sids": [
+      "audiobooks",
+      "audio"
+    ],
+    "req": "- PlayStation Vita with HENkaku/Enso",
+    "st": "Archive",
+    "v": "Beta-0.4.2",
+    "vd": "2026-08-23",
+    "sz": 9952081,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-abs/c6feab0a398d87d65512d477a20ca53334cbe3ded06b42c69c4d9ea23f115eea.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-abs/5e2b7b5f69f8729aba68ef7314d5c3377c04cd8685d7f3a5749f375f0c19efaf.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-abs/c8155d2b431ea566b7f6639d88e51c4475835b5d8a23030b23c94820e5457378.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1129952216",
+    "su": "https://github.com/Breezyslasher/Vita_abs",
+    "rp": "https://github.com/Breezyslasher/Vita_abs/releases/tag/Beta-0.4.2",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Breezyslasher/Vita_abs"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Breezyslasher/Vita_abs/releases/download/Beta-0.4.2/VitaABS.Beta-0.4.2.vpk",
+        "rec": true
+      }
     ]
   },
   {
