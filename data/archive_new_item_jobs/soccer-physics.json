@@ -1,0 +1,61 @@
+{
+  "app_id": "soccer-physics",
+  "identifier": "psvitaalive-soccer-physics",
+  "source_url": "https://github.com/disp06/Soccer_Physics_ps_vita/releases/download/v1.01/SoccerPhysics-1.01.vpk",
+  "files": {
+    "soccer-physics v1.01.vpk": {
+      "size": 4829620,
+      "md5": "52a54f81456da1a588733d58fea4e473",
+      "sha256": "8f3655d8e704369ea336678b0d5cad226643067508551ee0779c7a2356412cbe"
+    },
+    "icon0.png": {
+      "size": 12733,
+      "md5": "e6a7e5f60be566e9033840532ceeb28e",
+      "sha256": "f5faf5637cf6b2f863ba4504d67bf9d9a70a9bfc3b3d9e793361240e303db91d"
+    },
+    "shot_01.png": {
+      "size": 141722,
+      "md5": "33621b8288f81bf6a41535b253eb5d89",
+      "sha256": "cc35798926022ce3d27835bfa47becd756796f4c8ffd2fbd6f981c7af2e3e59d"
+    },
+    "shot_02.png": {
+      "size": 168036,
+      "md5": "3f6fcf18b9e5985d74285eecc9af1d92",
+      "sha256": "846e6dbd22662c7c10ae0e7dbaa7be53b781b94ccf9086e811b501084c634601"
+    },
+    "SOURCES.txt": {
+      "size": 653,
+      "md5": "2f1484ca423dcf83d344d6ea55f05a4d",
+      "sha256": "22340b0da3af13048a44dbafa88cc1c6b9a1f8f11233a652a5de74a524ef948b"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/disp06/Soccer_Physics_ps_vita/v1.01/sce_sys/icon0.png": "icon0.png",
+    "https://raw.githubusercontent.com/disp06/Soccer_Physics_ps_vita/v1.01/screenshots/menu.png": "shot_01.png",
+    "https://raw.githubusercontent.com/disp06/Soccer_Physics_ps_vita/v1.01/screenshots/match.png": "shot_02.png"
+  },
+  "attempted": [
+    "soccer-physics v1.01.vpk",
+    "icon0.png",
+    "shot_01.png",
+    "shot_02.png",
+    "SOURCES.txt"
+  ],
+  "status": "PUBLISHED_VERIFIED",
+  "created_at": "2026-12-14T21:37:34+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "SOCP00001",
+    "name": "Soccer Physics",
+    "search_title": "Soccer Physics",
+    "version": "1.01",
+    "repo": "disp06/Soccer_Physics_ps_vita",
+    "tag": "v1.01",
+    "asset": "SoccerPhysics-1.01.vpk",
+    "url": "https://github.com/disp06/Soccer_Physics_ps_vita/releases/download/v1.01/SoccerPhysics-1.01.vpk",
+    "size": 4829620,
+    "sha256": "8f3655d8e704369ea336678b0d5cad226643067508551ee0779c7a2356412cbe",
+    "creator": "disp06"
+  },
+  "completed_at": "2026-12-15T17:17:32+00:00"
+}

@@ -28,13 +28,8 @@ on:
       - tests/test_archive_data_files.py
       - config/archive_data_files_approved.json
       - .github/workflows/archive-backup-batch.yml
-  # Follow Orbit's normal release-monitor dispatch, but do not write at
-  # the same moment as the catalog synchronization: shared lock serializes.
-  workflow_run:
-    workflows: ['Sync Verified Homebrew Releases']
-    types: [completed]
+  # Orbit scans every 3 hours; this independent scan also catches older catalog gaps.
   schedule:
-    # Orbit scans at 17 */3; backup scan at minute 47 is the safe fallback.
     - cron: '47 */3 * * *'
   workflow_dispatch:
   repository_dispatch:
@@ -51,15 +46,9 @@ jobs:
       github.repository == 'VegettoSan/PSVitaAlive' &&
       github.ref == 'refs/heads/main' &&
       (
-        github.event_name == 'schedule' ||
         github.event_name == 'push' ||
+        github.event_name == 'schedule' ||
         (github.event_name == 'repository_dispatch' && github.event.action == 'orbit_catalog_preserve_ready') ||
-        (github.event_name == 'workflow_run' &&
-         github.event.workflow_run.conclusion == 'success' &&
-         github.event.workflow_run.event == 'repository_dispatch' &&
-         github.event.workflow_run.name == 'Sync Verified Homebrew Releases' &&
-         github.event.workflow_run.head_branch == 'main' &&
-         github.event.workflow_run.head_repository.full_name == 'VegettoSan/PSVitaAlive') ||
         (github.event_name == 'workflow_dispatch' &&
          github.actor == 'VegettoSan')
       )
@@ -101,7 +90,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
       - name: Process approved owned-item VPK batch
-        if: github.event_name != 'push' && env.PSVA_ARCHIVE_BATCH_DEFERRED != '1'
+        if: env.PSVA_ARCHIVE_BATCH_DEFERRED != '1'
         env:
           IA_ACCESS_KEY: ${{ secrets.IA_ACCESS_KEY }}
           IA_SECRET_KEY: ${{ secrets.IA_SECRET_KEY }}

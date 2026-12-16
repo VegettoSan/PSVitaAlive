@@ -1,0 +1,60 @@
+{
+  "app_id": "halo-2d",
+  "identifier": "psvitaalive-halo-2d",
+  "source_url": "https://github.com/VegettoSan/Halo2D_PsVita/releases/download/1.76/Halo2D.vpk",
+  "files": {
+    "halo-2d v.1.76.vpk": {
+      "size": 52679023,
+      "md5": "dd56a56083273e4d04a7c6c146f27056",
+      "sha256": "d617c16c86d09d01c8d93fe745227923ec22857d382c20f83a00c7d802a24b33"
+    },
+    "icon0.png": {
+      "size": 3367,
+      "md5": "6a2298b11fe44ffc4e53bc6cb4007b36",
+      "sha256": "c1a9b602a037256dc544307c5b7cdba0ab14b7775aa259f2bc39b88cad36e81c"
+    },
+    "shot_04.jpg": {
+      "size": 173317,
+      "md5": "54e6ed682e57f334862dafaa2cd5c0fc",
+      "sha256": "200856e35d9c9d4fecda853a6a3f8fe3bd67ba2a7597aa246b1fa22ea61e2e99"
+    },
+    "shot_05.jpg": {
+      "size": 195076,
+      "md5": "ca692cc726bbea564c8441f5dfb91ebc",
+      "sha256": "d6369d786e7c85759161d2dac1e16dda97fa3d256107be15de386a55899d8e0e"
+    },
+    "SOURCES.txt": {
+      "size": 1204,
+      "md5": "dd2de128db13471976f88bda29b73b53",
+      "sha256": "536bf414b69b65d4def692d2117e56973e20274501ff46ec458a9a65c05bc363"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/robin994/NeoVitaDB-Catalog/main/icons_vita/1095-halo-2d.png": "icon0.png",
+    "https://www.rinnegatamante.eu/vitadb/screenshots/0bbc47faf85d6e59ca5f14c7460c56226ae2f79c308c9f2600849bae71a6559f.png": "shot_04.jpg",
+    "https://www.rinnegatamante.eu/vitadb/screenshots/f435b8a5df4b7ba2ad82ff3c5574fd9b9500b46356c1004b122bc410dcb9eeee.png": "shot_05.jpg"
+  },
+  "attempted": [
+    "halo-2d v.1.76.vpk",
+    "icon0.png",
+    "shot_04.jpg",
+    "shot_05.jpg",
+    "SOURCES.txt"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-15T17:28:07+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "HALO01172",
+    "name": "Halo 2D",
+    "search_title": "Halo 2D",
+    "version": "v.1.76",
+    "repo": "VegettoSan/Halo2D_PsVita",
+    "tag": "1.76",
+    "asset": "Halo2D.vpk",
+    "url": "https://github.com/VegettoSan/Halo2D_PsVita/releases/download/1.76/Halo2D.vpk",
+    "size": 52679023,
+    "sha256": "d617c16c86d09d01c8d93fe745227923ec22857d382c20f83a00c7d802a24b33",
+    "creator": "VegettoSanDev"
+  }
+}

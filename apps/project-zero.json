@@ -14,17 +14,17 @@
     "horror",
     "survival"
   ],
-  "v": "1.00-beta",
-  "vd": "2026-12-13",
+  "v": "1.1.1-beta",
+  "vd": "2026-12-14",
   "req": "Requires Project Zero (Europe, SLES-50821) and Zero (Japan, SLPS-25074) for the Japanese pack. Install the VPK and choose ONE of the two identical EU + JP servers. Allow 11 GB free if downloading and extracting on the Vita. For manual installation, extract data.zip directly into ux0:data/MikuPan/ and check for IMG_HD.BIN there. For Japanese audio, go to Settings > Special > Japanese Disc > Search and restart the game. Existing compatible EU installations can update the VPK alone. Back up ux0:data/MikuPan/ before removing game data, including saves and albums.",
-  "sz": 10457729,
+  "sz": 11464573,
   "st": "Verified",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-project-zero/project-zero%20v1.00-beta.vpk",
-      "sz": 10457729,
+      "u": "https://archive.org/download/psvitaalive-project-zero/project-zero%20v1.1.1-beta.vpk",
+      "sz": 11464573,
       "rec": true
     },
     {

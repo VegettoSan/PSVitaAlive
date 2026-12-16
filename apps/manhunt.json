@@ -13,17 +13,17 @@
     "strategy",
     "engine-port"
   ],
-  "v": "0.13.2",
-  "vd": "2026-12-12",
+  "v": "0.13.3",
+  "vd": "2026-12-15",
   "req": "- The first start compiles nothing if the shipped shaders match; otherwise it needs libshacccg.suprx in ur0:data/ (the same file other homebrew ports use).",
-  "sz": 1974178,
+  "sz": 1980078,
   "st": "Verified",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/manhunt-1-2-ps-vita-port/manhunt%20v0.13.2.vpk",
-      "sz": 1974178,
+      "u": "https://archive.org/download/manhunt-1-2-ps-vita-port/manhunt%20v0.13.3.vpk",
+      "sz": 1980078,
       "rec": true
     },
     {

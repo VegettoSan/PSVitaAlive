@@ -23,19 +23,8 @@
       "size_bytes": 2445339,
       "title_id": "VTRP00001",
       "sha256": "fad470c9d06a52f0efbec1bc0f463b099cdc30b871d08a14db5b09ab1369360c",
-      "md5": "05543cd109e15263499130f76006fbc0"
-    },
-    "vitaforge": {
-      "version": "0.1.18",
-      "source_url": "https://github.com/josephinoo/vitaForge/releases/download/v0.1.18/vitaforge.vpk",
-      "archive_identifier": "psvitaalive-vitaforge",
-      "filename": "vitaforge v0.1.18.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-04T17:34:13+00:00",
-      "size_bytes": 7174447,
-      "title_id": "VITAFORGE",
-      "sha256": "86a29731f11c86f271088b9d9c0d1986a6bb99f4a6029be369e1ca4fe4f3156c",
-      "md5": "9781b216f4b4f4962ceb6ab78b1ff9de"
+      "md5": "05543cd109e15263499130f76006fbc0",
+      "last_checked_at": "2026-12-16T01:02:43+00:00"
     },
     "nfs-carbon": {
       "version": "0.7.1",
@@ -47,7 +36,8 @@
       "size_bytes": 16300488,
       "title_id": "NFSCVITA0",
       "sha256": "c82ee0e7ef9590a7234ceff25a6a2c071f18598856b089ff93650eb37ba67458",
-      "md5": "d9766eceb0a7455d7bf030cb30a27f22"
+      "md5": "d9766eceb0a7455d7bf030cb30a27f22",
+      "last_checked_at": "2026-12-16T01:02:43+00:00"
     },
     "phantasy-star-zero": {
       "version": "0.9.2",
@@ -59,19 +49,8 @@
       "size_bytes": 4533673,
       "title_id": "PSZD00001",
       "sha256": "e5e53fdf632635d63482732e4020c8b96b3e5cfb0c0b60656deb7318e251fdcb",
-      "md5": "e609e1a580d1fd1dcce6f4bbffa997ad"
-    },
-    "brewstorevita": {
-      "version": "1.06",
-      "source_url": "https://github.com/theheroGAC/BrewStoreVita/releases/download/1.06/BrewStoreVita.vpk",
-      "archive_identifier": "psvitaalive-brewstorevita",
-      "filename": "brewstorevita v1.06.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-13T13:57:02+00:00",
-      "size_bytes": 5711045,
-      "title_id": "BREWSVITA",
-      "sha256": "9cae93664ed75218aba1cb8d240491b4c7eadd63d3bb93611b995264f784d2f6",
-      "md5": "995ae98a3a51f0f846c68191dffe1520"
+      "md5": "e609e1a580d1fd1dcce6f4bbffa997ad",
+      "last_checked_at": "2026-12-16T01:02:52+00:00"
     },
     "towers-rebuilt-vita": {
       "version": "1.5",
@@ -83,7 +62,8 @@
       "size_bytes": 9340986,
       "title_id": "LOTR00002",
       "sha256": "0b32828723ff24c55de10a72975d12af78d82c23487a8f6e21b9b3ce682443c3",
-      "md5": "a5e6247349c22b8f34d0aeabf3a7df48"
+      "md5": "a5e6247349c22b8f34d0aeabf3a7df48",
+      "last_checked_at": "2026-12-16T01:03:00+00:00"
     },
     "santa-s-starlight-dash": {
       "version": "1.02",
@@ -95,7 +75,8 @@
       "size_bytes": 14537590,
       "title_id": "SNTA00001",
       "sha256": "5e4b54a37c2f340fb0f14abc1de27c5a879cd9dbfc2924c6257ac86595e310c7",
-      "md5": "f5808142717f450ac0e488f91a634798"
+      "md5": "f5808142717f450ac0e488f91a634798",
+      "last_checked_at": "2026-12-16T01:02:35+00:00"
     }
   },
   "superseded": {
@@ -134,6 +115,88 @@
         "last_checked_at": "2026-12-06T10:20:08+00:00",
         "recovery_detail": "Historical retry limit reached: Historical file not visible; no repeat PUT"
       }
+    },
+    "vitaforge": {
+      "vitaforge v0.1.18.vpk": {
+        "version": "0.1.18",
+        "source_url": "https://github.com/josephinoo/vitaForge/releases/download/v0.1.18/vitaforge.vpk",
+        "archive_identifier": "psvitaalive-vitaforge",
+        "filename": "vitaforge v0.1.18.vpk",
+        "status": "TRANSFER_PREPARED",
+        "created_at": "2026-12-04T17:34:13+00:00",
+        "size_bytes": 7174447,
+        "title_id": "VITAFORGE",
+        "sha256": "86a29731f11c86f271088b9d9c0d1986a6bb99f4a6029be369e1ca4fe4f3156c",
+        "md5": "9781b216f4b4f4962ceb6ab78b1ff9de",
+        "recovery_status": "VERIFYING",
+        "checks": 2,
+        "superseded_at": "2026-12-15T00:09:14+00:00",
+        "superseded_by": "0.1.19",
+        "last_checked_at": "2026-12-16T01:03:19+00:00",
+        "recovery_detail": "Historical file not visible; no repeat PUT"
+      }
+    },
+    "brewstorevita": {
+      "brewstorevita v1.06.vpk": {
+        "version": "1.06",
+        "source_url": "https://github.com/theheroGAC/BrewStoreVita/releases/download/1.06/BrewStoreVita.vpk",
+        "archive_identifier": "psvitaalive-brewstorevita",
+        "filename": "brewstorevita v1.06.vpk",
+        "status": "TRANSFER_PREPARED",
+        "created_at": "2026-12-13T13:57:02+00:00",
+        "size_bytes": 5711045,
+        "title_id": "BREWSVITA",
+        "sha256": "9cae93664ed75218aba1cb8d240491b4c7eadd63d3bb93611b995264f784d2f6",
+        "md5": "995ae98a3a51f0f846c68191dffe1520",
+        "recovery_status": "VERIFYING",
+        "checks": 2,
+        "superseded_at": "2026-12-15T12:12:12+00:00",
+        "superseded_by": "1.07",
+        "last_checked_at": "2026-12-16T00:21:57+00:00",
+        "recovery_detail": "Historical file not visible; no repeat PUT"
+      }
     }
-  }
+  },
+  "deferred": [
+    {
+      "app_id": "santa-s-starlight-dash",
+      "version": "1.02",
+      "source_url": "https://github.com/theheroGAC/Santa-s-Starlight-Dash/releases/download/1.02/SantaStarlightDash.vpk",
+      "queued_at": "2026-12-15T17:25:53+00:00",
+      "last_deferred_at": "2026-12-16T01:02:35+00:00",
+      "last_status": "VERIFYING"
+    },
+    {
+      "app_id": "vitatrophy",
+      "version": "0.3.0",
+      "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
+      "queued_at": "2026-12-15T17:26:02+00:00",
+      "last_deferred_at": "2026-12-16T01:02:43+00:00",
+      "last_status": "WAITING_SOURCE"
+    },
+    {
+      "app_id": "nfs-carbon",
+      "version": "0.7.1",
+      "source_url": "https://github.com/Swisha33/NFSCVita/releases/download/v0.7.1/NFSCVita.vpk",
+      "queued_at": "2026-12-15T17:26:02+00:00",
+      "last_deferred_at": "2026-12-16T01:02:43+00:00",
+      "last_status": "VERIFYING"
+    },
+    {
+      "app_id": "phantasy-star-zero",
+      "version": "0.9.2",
+      "source_url": "https://github.com/kion-dgl/psz-decomp/releases/download/v0.9.2/psz-decomp-v0.9.2-vita.vpk",
+      "queued_at": "2026-12-15T17:26:11+00:00",
+      "last_deferred_at": "2026-12-16T01:02:52+00:00",
+      "last_status": "VERIFYING"
+    },
+    {
+      "app_id": "towers-rebuilt-vita",
+      "version": "1.5",
+      "source_url": "https://github.com/maxxieheart/towers-rebuilt-vita/releases/download/v1.5/LOTR.vpk",
+      "queued_at": "2026-12-15T17:26:19+00:00",
+      "last_deferred_at": "2026-12-16T01:03:00+00:00",
+      "last_status": "VERIFYING"
+    }
+  ]
 }

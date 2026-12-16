@@ -16,10 +16,10 @@
   "v": "1.04",
   "vd": "2026-12-14",
   "sz": 4985464,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/interspecies-cave-vita/c819a86d13dfc9c84806a04ec4a7b3723cf744611d0d7548010160df8a5c1848.png",
+  "ic": "https://archive.org/download/psvitaalive-interspecies-cave-vita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/interspecies-cave-vita/4808a861c6e6e8d0fdad29a4624524d61ecd4abe836c973b9ec3285e5eff2d07.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/interspecies-cave-vita/3d34f713496d7d1d07098b42e5f62de5b9ea186f80ee7f61845cf1cc36aeab39.png"
+    "https://archive.org/download/psvitaalive-interspecies-cave-vita/shot_01.png",
+    "https://archive.org/download/psvitaalive-interspecies-cave-vita/shot_02.png"
   ],
   "sn": "Orbit",
   "si": "gh:1494765641",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/me11yb3an/Interspecies-Cave-Vita/releases/download/v1.04/UDONGCAVE.vpk",
+      "u": "https://archive.org/download/psvitaalive-interspecies-cave-vita/interspecies-cave-vita%20v1.04.vpk",
       "rec": true
     }
   ]

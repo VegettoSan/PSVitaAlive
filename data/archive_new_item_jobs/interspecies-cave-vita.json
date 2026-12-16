@@ -41,7 +41,7 @@
     "shot_02.png",
     "SOURCES.txt"
   ],
-  "status": "CREATING",
+  "status": "PUBLISHED_VERIFIED",
   "created_at": "2026-12-14T05:26:45+00:00",
   "source_spec": {
     "automatic": true,
@@ -63,5 +63,6 @@
       "md5": "74e3715604d4ed3afed45a282b648cf3",
       "sha256": "b63a190dedb8fdc30ff4a75951c2eaf5459160781aa5908eb4d5bbdcc6f17ad8"
     }
-  }
+  },
+  "completed_at": "2026-12-14T14:12:26+00:00"
 }

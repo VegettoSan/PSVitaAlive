@@ -355,9 +355,8 @@ def auto_spec(root, app, app_id, counts, job=None):
                 spec["license_notice"] = reviewed_license(root, app_id, identity["repo"], identity["tag"])
             except Exception:
                 pass
-    for url in [app.get("icon"), *(app.get("screenshots") or [])]:
-        if url and artwork_download_url(url, spec) is None:
-            raise Deferred("SOURCE_REVIEW", "Artwork requires a provider-specific adapter")
+    # Artwork is optional. Unsupported image hosts must not prevent preserving
+    # an otherwise verified VPK; stage() records omitted artwork in SOURCES.txt.
     return spec
 
 
@@ -379,7 +378,7 @@ def stage(app, item, folder, spec, *, root=ROOT):
     except (ValueError, zipfile.BadZipFile):
         raise Deferred("PENDING_MANUAL", "Source is not a complete VPK") from None
     files = {name: {"size": item["size_bytes"], "md5": md5, "sha256": sha}}
-    media, by_hash = {}, {}
+    media, by_hash, skipped_artwork = {}, {}, []
     entries = [("icon0", app.get("icon"))] + [
         (f"shot_{i:02}", u) for i, u in enumerate(app.get("screenshots") or [], 1)]
     if len(entries) > 6:
@@ -389,9 +388,17 @@ def stage(app, item, folder, spec, *, root=ROOT):
             continue
         download_url = artwork_download_url(url, spec)
         if download_url is None:
-            raise Deferred("SOURCE_REVIEW", "Artwork not in reviewed upstream repository")
+            skipped_artwork.append(url)
+            continue
         local = folder / "artwork.tmp"
-        info, ext = resolve_image(root, app['id'], url, local, download_url=download_url)
+        try:
+            info, ext = resolve_image(root, app['id'], url, local, download_url=download_url)
+        except Deferred:
+            # A failed optional image is not a reason to lose the verified VPK.
+            skipped_artwork.append(url)
+            if local.exists():
+                local.unlink()
+            continue
         if info["sha256"] in by_hash:
             media[url] = by_hash[info["sha256"]]
             local.unlink()
@@ -410,6 +417,7 @@ def stage(app, item, folder, spec, *, root=ROOT):
         f"Upstream release: {repo}/releases/tag/{spec['tag']}\n"
         f"Upstream source: {repo}/tree/{spec['tag']}\n"
         + "".join(f"{filename}: {url}\n" for url, filename in media.items())
+        + "".join(f"Artwork not mirrored (optional): {url}\n" for url in skipped_artwork)
         + ("\nOriginal license notice:\n" + spec["license_notice"] + "\n" if spec.get("license_notice") else ""), "utf-8")
     files[source.name] = initial.digest(source)
     return files, media

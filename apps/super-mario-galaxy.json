@@ -14,17 +14,17 @@
     "puzzle",
     "source-port"
   ],
-  "v": "3.1.2",
-  "vd": "2026-12-13",
+  "v": "3.1.4",
+  "vd": "2026-12-14",
   "req": "- ur0:data/libshacccg.suprx\n- You'll need your own copy of the game (Wii, USA, RMGE01).",
-  "sz": 13719893,
+  "sz": 13723121,
   "st": "Verified",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/smg-vita/super-mario-galaxy%20v3.1.2.vpk",
-      "sz": 13719893,
+      "u": "https://archive.org/download/smg-vita/super-mario-galaxy%20v3.1.4.vpk",
+      "sz": 13723121,
       "rec": true
     },
     {

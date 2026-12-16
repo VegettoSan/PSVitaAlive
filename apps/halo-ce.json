@@ -38,16 +38,6 @@
       ]
     },
     {
-      "t": "Game Files",
-      "n": "Game Files + Multiplayer Spanish",
-      "u": "https://archive.org/download/halo-ce-ps-vita-direct3d/Game%20Files%20for%20PSVA%20Halo%20CE%20ES.zip",
-      "sz": 2040109466,
-      "xp": "ux0:data/",
-      "ips": [
-        "haloce-vita"
-      ]
-    },
-    {
       "t": "Repository",
       "n": "GitHub",
       "u": "https://github.com/BirchWoodGod/halo-ce-vita"

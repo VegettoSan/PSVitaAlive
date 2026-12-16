@@ -14,7 +14,9 @@ from scripts.archive_backup_batch import (
     Deferred, expected_filename, source_matches_approved, candidate_proposal,
     save_canonical, existing_file, safe_host, stream_download, run_one, load_state, MIB,
     git_publish, write_state, public_url, verify_public_download, load_policy, policy_entry, should_stop_batch,
+    enqueue_deferred, persist_deferred_queue, mark_checkpoint_checked,
 )
+from scripts.archive_backup_batch_preview import prioritize_deferred
 
 
 def release_app():
@@ -62,6 +64,69 @@ class DownloadFake:
 
     def close(self):
         self.closed = True
+
+
+class DeferredQueuePriorityTests(unittest.TestCase):
+    def test_fifo_deferrals_persist_and_precede_newer_candidates(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            state = load_state(root)
+            queue = {}
+            older = dict(candidate(), app_id="older-deferred", version="0.1")
+            newer = dict(candidate(), app_id="newer-deferred", version="0.2")
+            fresh = dict(candidate(), app_id="fresh-release", version="9.0")
+            enqueue_deferred(queue, older, "DEFERRED")
+            enqueue_deferred(queue, newer, "TIME_BUDGET_PENDING")
+            persist_deferred_queue(root, state, queue, publish=lambda *a, **k: None)
+            restored = load_state(root)
+            ordered = prioritize_deferred([fresh, newer, older], restored)
+            self.assertEqual([row["app_id"] for row in ordered],
+                             ["older-deferred", "newer-deferred", "fresh-release"])
+            self.assertEqual([row["app_id"] for row in restored["deferred"]],
+                             ["older-deferred", "newer-deferred"])
+
+    def test_transient_failure_rotates_to_fifo_tail_without_losing_age(self):
+        first = dict(candidate(), app_id="first-pending")
+        second = dict(candidate(), app_id="second-pending")
+        queue = {}
+        enqueue_deferred(queue, first, "DEFERRED")
+        enqueue_deferred(queue, second, "DEFERRED")
+        original_queued_at = queue["first-pending"]["queued_at"]
+        enqueue_deferred(queue, first, "VERIFYING", move_to_end=True)
+        self.assertEqual(list(queue), ["second-pending", "first-pending"])
+        self.assertEqual(queue["first-pending"]["queued_at"], original_queued_at)
+        self.assertEqual(queue["first-pending"]["last_status"], "VERIFYING")
+
+    def test_stale_queue_entries_are_ignored_and_inflight_checks_rotate(self):
+        fresh = dict(candidate(), app_id="fresh-release")
+        pending = [dict(candidate(), app_id=f"checkpoint-{index}") for index in range(6)]
+        state = {
+            "deferred": [{
+                "app_id": "no-longer-eligible", "version": "1",
+                "source_url": "https://github.com/owner/repo/releases/download/v1/app.vpk",
+                "queued_at": "2026-12-01T00:00:00+00:00", "last_status": "DEFERRED",
+            }],
+            "inflight": {
+                row["app_id"]: {"created_at": f"2026-12-{index + 1:02d}T00:00:00+00:00"}
+                for index, row in enumerate(pending)
+            },
+        }
+        items = [fresh, *pending]
+        first = prioritize_deferred(items, state)
+        self.assertEqual([row["app_id"] for row in first[:4]],
+                         ["checkpoint-0", "checkpoint-1", "checkpoint-2", "checkpoint-3"])
+        for index in range(4):
+            state["inflight"][f"checkpoint-{index}"]["last_checked_at"] = "2026-12-15T12:00:00+00:00"
+        second = prioritize_deferred(items, state)
+        self.assertEqual([row["app_id"] for row in second[:2]],
+                         ["checkpoint-4", "checkpoint-5"])
+        self.assertNotIn("no-longer-eligible", [row["app_id"] for row in second])
+
+    def test_checkpoint_reconciliation_timestamp_is_recorded(self):
+        state = {"inflight": {"fmvita": {"version": "0.6.2"}}}
+        self.assertTrue(mark_checkpoint_checked(state, "fmvita"))
+        self.assertTrue(state["inflight"]["fmvita"]["last_checked_at"])
+        self.assertFalse(mark_checkpoint_checked(state, "missing"))
 
 
 class GitPublicationTests(unittest.TestCase):

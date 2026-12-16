@@ -13,9 +13,9 @@
   ],
   "req": "- no data",
   "st": "Archive",
-  "v": "1.0.5",
-  "vd": "2026-12-12",
-  "sz": 10503518,
+  "v": "1.0.6",
+  "vd": "2026-12-15",
+  "sz": 10512123,
   "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/tinheart-vita/be7e030ae930ee8cb9b4526f436c7cfa29ce5a6b954c236edbaa490692b84e41.png",
   "ss": [
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/tinheart-vita/eea286e33c46d58635c6ab5f1c8e1d89f0ab61e149504b8d53e982e2df54aa7e.png",
@@ -37,7 +37,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/Karloninis/tinheart-vita/releases/download/v1.0.5/TinHeart.vpk",
+      "u": "https://github.com/Karloninis/tinheart-vita/releases/download/v1.0.6/TinHeart.vpk",
       "rec": true
     }
   ]

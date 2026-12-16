@@ -13,9 +13,9 @@
   ],
   "req": "- no data",
   "st": "Archive",
-  "v": "1.06",
-  "vd": "2026-12-13",
-  "sz": 5711045,
+  "v": "1.07",
+  "vd": "2026-12-15",
+  "sz": 5723965,
   "ic": "https://archive.org/download/psvitaalive-brewstorevita/icon0.png",
   "ss": [
     "https://archive.org/download/psvitaalive-brewstorevita/shot_01.png"
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/theheroGAC/BrewStoreVita/releases/download/1.06/BrewStoreVita.vpk",
+      "u": "https://archive.org/download/psvitaalive-brewstorevita/brewstorevita%20v1.07.vpk",
       "rec": true
     }
   ]

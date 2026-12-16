@@ -27,6 +27,7 @@ import requests
 
 from scripts.archive_backup_batch_preview import (
     candidates, item_owned_by_account, resolve_item, upload_map, archive_id,
+    prioritize_deferred,
 )
 from scripts.archive_owner_preflight import fetch_item_metadata
 from scripts.archive_upload_one_pilot import has_remote_name, safe_redirect
@@ -83,14 +84,41 @@ def load_policy(root: Path) -> dict:
 def load_state(root: Path) -> dict:
     path = root / STATE
     if not path.exists():
-        return {"schema_version": 1, "inflight": {}}
+        return {"schema_version": 1, "inflight": {}, "deferred": []}
     obj = json.loads(path.read_text("utf-8"))
-    if (obj.get("schema_version") != 1 or not isinstance(obj.get("inflight"), dict)
+    if (not isinstance(obj, dict) or obj.get("schema_version") != 1
+            or not isinstance(obj.get("inflight"), dict)
             or not isinstance(obj.get("superseded", {}), dict)
             or any(not isinstance(entries, dict) or any(not isinstance(record, dict)
                        for record in entries.values())
                    for entries in obj.get("superseded", {}).values())):
         raise ValueError("Corrupt backup checkpoint. Stop without uploads.")
+    deferred = obj.setdefault("deferred", [])
+    if not isinstance(deferred, list) or len(deferred) > 5000:
+        raise ValueError("Corrupt deferred backup queue. Stop without uploads.")
+    seen = set()
+    for record in deferred:
+        if not isinstance(record, dict):
+            raise ValueError("Corrupt deferred backup queue. Stop without uploads.")
+        app_id = record.get("app_id")
+        version = record.get("version")
+        source_url = record.get("source_url")
+        queued_at = record.get("queued_at")
+        last_status = record.get("last_status")
+        try:
+            stamp = datetime.fromisoformat(queued_at)
+            parsed_url = urlparse(source_url)
+        except (TypeError, ValueError):
+            raise ValueError("Corrupt deferred backup queue. Stop without uploads.") from None
+        if (not isinstance(app_id, str) or not VALID_ID.fullmatch(app_id)
+                or app_id in seen
+                or not isinstance(version, str) or not version.strip()
+                or not isinstance(source_url, str) or parsed_url.scheme != "https"
+                or not parsed_url.hostname
+                or stamp.tzinfo is None
+                or not isinstance(last_status, str) or not last_status.strip()):
+            raise ValueError("Corrupt deferred backup queue. Stop without uploads.")
+        seen.add(app_id)
     return obj
 
 
@@ -98,6 +126,50 @@ def write_state(root: Path, obj: dict) -> None:
     path = root / STATE
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(obj, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+
+def enqueue_deferred(queue: dict, item: dict, status: str, *, move_to_end: bool = False) -> None:
+    """Persist unfinished work in FIFO order; rotate attempted transient failures."""
+    app_id = item["app_id"]
+    previous = queue.get(app_id)
+    if (previous and not move_to_end
+            and previous.get("version") == item["version"]
+            and previous.get("source_url") == item["source_url"]
+            and previous.get("last_status") == status):
+        return
+    if move_to_end and previous is not None:
+        queue.pop(app_id)
+    queued_at = previous.get("queued_at") if previous else now_utc()
+    queue[app_id] = {
+        "app_id": app_id,
+        "version": item["version"],
+        "source_url": item["source_url"],
+        "queued_at": queued_at,
+        "last_deferred_at": now_utc(),
+        "last_status": status,
+    }
+
+
+def mark_checkpoint_checked(state: dict, app_id: str) -> bool:
+    """Record a read-only reconciliation so older checkpoints rotate fairly."""
+    checkpoint = state.get("inflight", {}).get(app_id)
+    if not isinstance(checkpoint, dict):
+        return False
+    checkpoint["last_checked_at"] = now_utc()
+    return True
+
+
+def persist_deferred_queue(root: Path, state: dict, queue: dict, *,
+                           force: bool = False, publish=None) -> bool:
+    """Commit queue/checkpoint scheduling state to main without touching catalogs."""
+    records = list(queue.values())
+    if not force and records == state.get("deferred", []):
+        return False
+    state["deferred"] = records
+    write_state(root, state)
+    (publish or git_publish)(
+        root, [str(STATE)], "chore: persist deferred Archive.org VPK queue", validate=False)
+    return True
 
 
 def independent_concurrent_path(path: str) -> bool:
@@ -795,12 +867,23 @@ def main() -> int:
     # Read the canonical apps/ files directly; Orbit is useful for update
     # detection, not a prerequisite for preserving the current catalog VPK.
     candidates_list, reviews = candidates(root)
+    active_ids = {item["app_id"] for item in candidates_list}
+    deferred_queue = {
+        record["app_id"]: dict(record)
+        for record in state.get("deferred", [])
+        if record["app_id"] in active_ids
+        and policy_entry(policy, record["app_id"]).get("enabled") is True
+    }
+    priority_state = dict(state, deferred=list(deferred_queue.values()))
+    candidates_list = prioritize_deferred(candidates_list, priority_state)
     proposal_map = {}
     deadline = time.monotonic() + args.max_minutes * 60
     results = []
     historical = None
     stopped = False
     attempts, total = 0, 0
+    checkpoint_state_dirty = False
+    queue_persist_allowed = True
     uploads_ready = (os.environ.get("GITHUB_REPOSITORY") == "VegettoSan/PSVitaAlive"
                      and os.environ.get("GITHUB_REF") == "refs/heads/main")
     if args.execute and not uploads_ready:
@@ -809,18 +892,21 @@ def main() -> int:
                   ("IA_ACCESS_KEY", "IA_SECRET_KEY", "IA_EXPECTED_UPLOADER"))
     if args.execute and not all(x.strip() for x in creds):
         parser.error("Missing Archive.org secrets for real upload")
-    for item in candidates_list:
+    for candidate_index, item in enumerate(candidates_list):
         app_id = item["app_id"]
         if policy_entry(policy, app_id).get("enabled") is not True:
+            deferred_queue.pop(app_id, None)
             continue
         # An estimate is useful for preview/order, never a transfer gate.
         size = item["size_bytes"]
         if args.execute:
             if attempts >= args.max_files or total >= args.max_batch_mib * MIB:
                 results.append({"app_id": app_id, "status": "DEFERRED", "bytes": size, "estimated": True})
+                enqueue_deferred(deferred_queue, item, "DEFERRED")
                 continue
             if time.monotonic() + 180 >= deadline:
                 results.append({"app_id": app_id, "status": "TIME_BUDGET_PENDING", "bytes": size, "estimated": True})
+                enqueue_deferred(deferred_queue, item, "TIME_BUDGET_PENDING")
                 continue
             try:
                 size, digest = official_asset_metadata(item)
@@ -829,21 +915,34 @@ def main() -> int:
                 results.append({"app_id": app_id, "status": err.status, "bytes": size,
                                 "estimated": True, "detail": err.reason})
                 print(f"{app_id}: {err.status} — {err.reason}", flush=True)
+                if err.status in {"WAITING_SOURCE", "WAITING_ARCHIVE"}:
+                    enqueue_deferred(deferred_queue, item, err.status, move_to_end=True)
+                else:
+                    deferred_queue.pop(app_id, None)
+                if mark_checkpoint_checked(state, app_id):
+                    checkpoint_state_dirty = True
                 continue
         if size > args.max_file_mib * MIB:
             results.append({"app_id": app_id, "status": "TOO_LARGE_PENDING", "bytes": size})
+            deferred_queue.pop(app_id, None)
             continue
         if attempts >= args.max_files or total + size > args.max_batch_mib * MIB:
             results.append({"app_id": app_id, "status": "DEFERRED", "bytes": size})
+            enqueue_deferred(deferred_queue, item, "DEFERRED")
             continue
         if time.monotonic() + 180 >= deadline:
             results.append({"app_id": app_id, "status": "TIME_BUDGET_PENDING", "bytes": size})
+            enqueue_deferred(deferred_queue, item, "TIME_BUDGET_PENDING")
             continue
         attempts += 1
         total += size
         if not args.execute:
             results.append({"app_id": app_id, "status": "SELECTED_PREVIEW", "bytes": size})
             continue
+        # Keep the queue in the same state object as transfer checkpoints.
+        # A checkpoint commit made inside run_one() then also preserves all
+        # deferrals discovered earlier in this batch if the runner is interrupted.
+        state["deferred"] = list(deferred_queue.values())
         try:
             status, detail = run_one(root, item, proposal_map, state, creds,
                                      max_file=min(args.max_file_mib * MIB, size))
@@ -853,15 +952,30 @@ def main() -> int:
             status, detail = "PENDING_MANUAL", "Unexpected error; no automatic retry"
         results.append({"app_id": app_id, "status": status, "bytes": size, "detail": detail})
         print(f"{app_id}: {status} — {detail}", flush=True)
+        if mark_checkpoint_checked(state, app_id):
+            checkpoint_state_dirty = True
+        if status in {"WAITING_SOURCE", "WAITING_ARCHIVE", "VERIFYING",
+                      "UPLOAD_RESULT_UNCERTAIN", "REVIEW"}:
+            enqueue_deferred(deferred_queue, item, status, move_to_end=True)
+        elif status != "CATALOG_PUSH_BLOCKED":
+            deferred_queue.pop(app_id, None)
         # validate.yml is triggered by workflow_run only after this batch finishes.
         # Its publisher lock then sees all successfully committed apps at once.
         if should_stop_batch(status):
-            # Only systemic outages or uncertain PUTs stop the whole batch.
-            # VERIFYING (public 404 during Archive.org processing) is per-file:
-            # keep its checkpoint and continue to the next approved candidate.
             stopped = True
+            if status == "CATALOG_PUSH_BLOCKED":
+                queue_persist_allowed = False
+            else:
+                # Preserve candidates not reached after this per-app interruption.
+                for pending_item in candidates_list[candidate_index + 1:]:
+                    pending_id = pending_item["app_id"]
+                    if policy_entry(policy, pending_id).get("enabled") is True:
+                        enqueue_deferred(deferred_queue, pending_item, "BATCH_INTERRUPTED")
             break
         time.sleep(8)
+    if args.execute and queue_persist_allowed:
+        persist_deferred_queue(root, state, deferred_queue,
+                               force=checkpoint_state_dirty)
     # Latest versions take priority. Historical reads never consume the budget
     # reserved for current VPKs, and do not run after a systemic error.
     if (args.execute and not stopped and attempts < args.max_files
@@ -880,6 +994,7 @@ def main() -> int:
         "reviews": reviews, "generated_at": now_utc(),
         "historical_recovery": historical,
         "historical_checkpoints": state.get("superseded", {}),
+        "deferred_queue_next_run": state.get("deferred", []),
     }
     args.report.parent.mkdir(parents=True, exist_ok=True)
     args.report.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", "utf-8")
@@ -894,6 +1009,7 @@ def main() -> int:
         summary += ["", f"Historical check: **{historical['app_id']} "
                     f"{historical['version']} — {historical['status']}**"]
     summary += ["", f"Historical checkpoints retained: **{sum(len(entries) for entries in state.get('superseded', {}).values())}**",
+                f"Deferred FIFO queue for next run: **{len(state.get('deferred', []))} applications**",
                 f"Current-catalog backup review notices: **{len(reviews)}**",
                 f"By reason class: **{', '.join(f'{name}={amount}' for name, amount in sorted(tally.items())) or 'none'}**",
                 f"Already hosted, ownership not confirmed: **{ownership_audit['eligible']}**; "

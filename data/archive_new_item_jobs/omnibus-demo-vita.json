@@ -1,0 +1,46 @@
+{
+  "app_id": "omnibus-demo-vita",
+  "identifier": "psvitaalive-omnibus-demo-vita",
+  "source_url": "https://github.com/MaloneCZSD/OmnibusVita/releases/download/Abandonned/OmnibusDemoBuild.vpk",
+  "files": {
+    "omnibus-demo-vita v1.0.vpk": {
+      "size": 36169909,
+      "md5": "51e853a75f0e8d04f4b177112fc4eeaa",
+      "sha256": "9c12e805f86a519f65532ffebd7bda6b7b5494f51f11bb74d4ad632434f7b00a"
+    },
+    "icon0.png": {
+      "size": 9634,
+      "md5": "273cad873ebc0b3bdc12b0252bf05e45",
+      "sha256": "b58e3f56fd8cf9cbb1300dfc27e924d0117febf676167829a933da0f2bc707d7"
+    },
+    "SOURCES.txt": {
+      "size": 736,
+      "md5": "72ef2c3f5c603f8d6deb279143d86599",
+      "sha256": "58c570c26c915010816f92e1f29d1d63959792f95ab0ff6cc1ba693c4cb03c34"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/omnibus-demo-vita/b58e3f56fd8cf9cbb1300dfc27e924d0117febf676167829a933da0f2bc707d7.png": "icon0.png"
+  },
+  "attempted": [
+    "omnibus-demo-vita v1.0.vpk",
+    "icon0.png",
+    "SOURCES.txt"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-15T17:32:17+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "DEMO20242",
+    "name": "OmniBus Demo",
+    "search_title": "OmniBus Demo",
+    "version": "1.0",
+    "repo": "MaloneCZSD/OmnibusVita",
+    "tag": "Abandonned",
+    "asset": "OmnibusDemoBuild.vpk",
+    "url": "https://github.com/MaloneCZSD/OmnibusVita/releases/download/Abandonned/OmnibusDemoBuild.vpk",
+    "size": 36169909,
+    "sha256": "9c12e805f86a519f65532ffebd7bda6b7b5494f51f11bb74d4ad632434f7b00a",
+    "creator": "MaloneCZSD"
+  }
+}

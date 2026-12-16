@@ -1,0 +1,47 @@
+{
+  "app_id": "vitaday",
+  "identifier": "psvitaalive-vitaday",
+  "source_url": "https://github.com/s1zzle5486/VitaDay/releases/download/v0.10.34/VitaDay-0.10.34.vpk",
+  "files": {
+    "vitaday v0.10.34.vpk": {
+      "size": 35409698,
+      "md5": "c988e283736e71d6d0e686a4869b0b94",
+      "sha256": "3e5c122b059b8163fcc92abbb95b63f51174db205295b98626d52560ed9e7217"
+    },
+    "icon0.png": {
+      "size": 1297,
+      "md5": "7301fd1e5b82211186aeb30b4694cf31",
+      "sha256": "b0d50ce61015689e959154871efe39587bb2bfd3706ec967529a3dd6f92edf34"
+    },
+    "SOURCES.txt": {
+      "size": 848,
+      "md5": "fcab3d3f1fd974bce5711d2db85bc680",
+      "sha256": "1f545a7a3e131c31fb67f0c02e09c450278d67b5129493381c578212d1564560"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitaday/b0d50ce61015689e959154871efe39587bb2bfd3706ec967529a3dd6f92edf34.png": "icon0.png"
+  },
+  "attempted": [
+    "vitaday v0.10.34.vpk",
+    "icon0.png",
+    "SOURCES.txt"
+  ],
+  "status": "PUBLISHED_VERIFIED",
+  "created_at": "2026-12-15T17:33:36+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "VDAY00001",
+    "name": "VitaDay",
+    "search_title": "VitaDay",
+    "version": "0.10.34",
+    "repo": "s1zzle5486/VitaDay",
+    "tag": "v0.10.34",
+    "asset": "VitaDay-0.10.34.vpk",
+    "url": "https://github.com/s1zzle5486/VitaDay/releases/download/v0.10.34/VitaDay-0.10.34.vpk",
+    "size": 35409698,
+    "sha256": "3e5c122b059b8163fcc92abbb95b63f51174db205295b98626d52560ed9e7217",
+    "creator": "s1zzle5486"
+  },
+  "completed_at": "2026-12-16T01:03:34+00:00"
+}

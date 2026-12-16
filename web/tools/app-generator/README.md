@@ -5,7 +5,7 @@
 > app/author records use compact V2 keys. Main uses V2 for canonical homebrew
 > sources and generated public homebrew catalogs.
 >
-> [Open the live generator](https://vegettosan.github.io/PSVitaAlive/tools/app-generator/) · [Submission guide](../../../apps/README.md)
+> [Open the live generator](https://vegettosan.github.io/PSVitaAlive/tools/app-generator/) · [Submission guide](../../../apps/README.md) · [Homebrew distribution guide](../../../docs/HOMEBREW_DISTRIBUTION_GUIDE.md)
 
 Static helper to draft homebrew `apps/*.json` records for PS Vita Alive Store.
 
@@ -27,6 +27,7 @@ Open [`index.html`](index.html) (GitHub Pages or local). Choose **Create** or **
 
 - **Types:** Download, PKG, DLC, Update, Patch, Mod, Mod Pack, Data Files, Game Files, Mirror, Repository, Official Website, Documentation, Issues, Community, **Plugin**, Other.
 - **Recommended main VPK name:** when adding the primary `.vpk` download, choose `Download` and set **Link name** to exactly `VPK` (not `App v1.0 VPK`). This enables the existing GitHub/GitLab release synchronizer to identify that button when all its other safety requirements pass. Other downloads, variants and mirrors may keep descriptive names; this is a recommendation, not a JSON validation requirement.
+- **Project/source link:** add a `Repository` link when a public repository exists. GitHub or GitLab is preferred for supported release synchronization. A repository is recommended, never mandatory; if the project has no repository, link its official website, original public announcement or primary download page with the appropriate link type.
 - **Plugin** links: `extract_path` (default `ur0:tai/`), `section` (`*main` / `*KERNEL` / `*ALL` / custom / `none`), and `line` (exact config.txt entry to append).
 - **`extract_path`** is shown only for Data Files, Game Files, Mod, Mod Pack, Patch (default `ux0:data/`).
 - **Size:** enter a number + unit (B / KB / MB / GB); JSON stores **integer bytes**.
@@ -35,7 +36,11 @@ Open [`index.html`](index.html) (GitHub Pages or local). Choose **Create** or **
 
 ## Media
 
-Use **direct** image URLs only (PNG preferred): GitHub `raw.githubusercontent.com`, Archive.org file links, Imgur direct links — not HTML gallery pages.
+Use **direct** public image-file URLs only, not HTML gallery or item pages. Prefer GitHub RAW URLs (`raw.githubusercontent.com`) or direct Archive.org file URLs. Other image hosts may not be supported consistently by the PSVitaAlive client and website, even when they work in a desktop browser. Verify that each URL returns the image itself without authentication or an intermediate HTML page. See the [Homebrew Distribution Guide](../../../docs/HOMEBREW_DISTRIBUTION_GUIDE.md).
+
+## Distribution guidance
+
+The generator's form and export behavior are unchanged. Before submitting, read the [Homebrew Distribution Guide](../../../docs/HOMEBREW_DISTRIBUTION_GUIDE.md) for VPK naming, optional repository/source links, Game Files versus Data Files, ZIP Store recommendations, `installed_paths` root-folder rules and supported image URL guidance.
 
 ## Notes
 
