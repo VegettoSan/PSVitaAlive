@@ -170,14 +170,6 @@
   },
   "deferred": [
     {
-      "app_id": "linuxonvita",
-      "version": "2.0.0-BETA-6",
-      "source_url": "https://github.com/devwithzachary/LinuxOnVita/releases/download/v2.0.0-BETA-6/LinuxOnVita.vpk",
-      "queued_at": "2026-12-16T17:29:41+00:00",
-      "last_deferred_at": "2026-12-16T17:29:41+00:00",
-      "last_status": "VERIFYING"
-    },
-    {
       "app_id": "santa-s-starlight-dash",
       "version": "1.02",
       "source_url": "https://github.com/theheroGAC/Santa-s-Starlight-Dash/releases/download/1.02/SantaStarlightDash.vpk",
