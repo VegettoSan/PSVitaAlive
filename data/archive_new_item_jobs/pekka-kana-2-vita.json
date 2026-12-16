@@ -13,7 +13,7 @@
   "attempted": [
     "pekka-kana-2-vita v.1.0.vpk"
   ],
-  "status": "CREATING",
+  "status": "PUBLISHED_VERIFIED",
   "created_at": "2026-12-16T13:41:10+00:00",
   "existing_item": true,
   "source_spec": {
@@ -29,5 +29,6 @@
     "size": 1761732,
     "sha256": "82ebcc96568ac083a1ce11e1b16058a5981316da7363003ea0ade6a75520cd04",
     "creator": "Rinnegatamante"
-  }
+  },
+  "completed_at": "2026-12-16T17:12:31+00:00"
 }
