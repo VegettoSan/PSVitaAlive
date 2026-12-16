@@ -82,7 +82,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/theheroGAC/BrewStoreVita/releases/download/1.08/BrewStoreVita.vpk",
+        "u": "https://archive.org/download/psvitaalive-brewstorevita/brewstorevita%20v1.08.vpk",
         "rec": true
       }
     ]
@@ -163,7 +163,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Asukate/mkxp-z-vita/releases/download/v0.7.5-alpha/HardRPG-0.7.5.vpk",
+        "u": "https://archive.org/download/psvitaalive-mkxp-z-vita/mkxp-z-vita%20v0.7.5-alpha.vpk",
         "rec": true
       },
       {
@@ -272,7 +272,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/maxxieheart/towers-rebuilt-vita/releases/download/v1.8/LOTR.vpk",
+        "u": "https://archive.org/download/psvitaalive-towers-rebuilt-vita/towers-rebuilt-vita%20v1.8.vpk",
         "rec": true
       }
     ]
@@ -314,7 +314,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Reyanon/VitaSim/releases/download/v1.1.0/VitaSim_v1.1.0.vpk",
+        "u": "https://archive.org/download/psvitaalive-vitasim/vitasim%20v1.1.0.vpk",
         "rec": true
       }
     ]
@@ -5492,7 +5492,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/sadports102/aniwatch-vita/releases/download/V0.2.0/Aniwatch-0.2.0.vpk",
+        "u": "https://archive.org/download/psvitaalive-aniwatch-vita/aniwatch-vita%20v0.2.0.vpk",
         "sz": 21592148,
         "rec": true
       }
