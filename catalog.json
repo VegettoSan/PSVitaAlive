@@ -191,6 +191,42 @@
     ]
   },
   {
+    "id": "demonstar-vita",
+    "tid": "DMST00001",
+    "n": "DemonStar + Secret Missions 1",
+    "d": "Two vertical shooters in one VPK with two-player ad hoc co-op on two PS Vitas.",
+    "ld": "Play DemonStar and DemonStar Secret Missions 1 by Mountain King Studios from one launcher. Fly solo or team up on two PS Vitas over direct ad hoc wireless without a router. Select HOST on one Vita and JOIN on the other. Shared Wi-Fi is also supported. Both games are included.",
+    "aids": [
+      "disp06"
+    ],
+    "cid": "ports",
+    "sids": [
+      "arcade",
+      "shooter"
+    ],
+    "req": "Install the standalone VPK on each Vita. Enable Wi-Fi for two-player co-op. No separate game data is needed.",
+    "st": "Verified",
+    "v": "1.05",
+    "vd": "2026-12-15",
+    "sz": 39787920,
+    "ic": "https://archive.org/download/psvitaalive-demonstar-vita/icon0.png",
+    "su": "https://github.com/disp06/ps-vita-recomp-demonstar",
+    "rp": "https://github.com/disp06/ps-vita-recomp-demonstar/releases/tag/v1.05",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/disp06/ps-vita-recomp-demonstar/releases/download/v1.05/DemonStar-1.05.vpk",
+        "sz": 39787920,
+        "rec": true
+      }
+    ],
+    "ss": [
+      "https://archive.org/download/psvitaalive-demonstar-vita/icon0.png"
+    ],
+    "cl": "Both games now load directly from the VPK. Existing saves and settings are preserved. Updated two-Vita multiplayer instructions."
+  },
+  {
     "id": "duskonvita",
     "tid": "TWVT00001",
     "n": "DuskOnVita",
@@ -540,6 +576,64 @@
         "u": "https://archive.org/download/psvitaalive-nfsse/nfsse%20v1.6.6.vpk",
         "rec": true
       }
+    ]
+  },
+  {
+    "id": "psp2xmb",
+    "tid": "PSP2XMB",
+    "n": "psp2xmb",
+    "d": "The XMB as your PS Vita's home screen. A taiHEN plugin for 3.65 Enso.",
+    "ld": "psp2xmb is a taiHEN plugin that turns the LiveArea home screen into a full PS3-style XMB: categories across, your games and apps down, the wave rolling behind it all. It runs inside SceShell itself, so it's always there when you press PS, and Sony's system still runs everything under it.",
+    "aids": [
+      "originalflava"
+    ],
+    "cid": "customization",
+    "sids": [
+      "bubbles",
+      "livearea",
+      "interface"
+    ],
+    "v": "0.2.4",
+    "vd": "2026-12-15",
+    "req": "psp2xmb works nicely with NoLockScreen (ur0:tai/nolockscreen.suprx): wake the Vita and you land straight on the XMB.",
+    "sz": 180969,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Plugin",
+        "n": "psp2xmb.suprx",
+        "u": "https://github.com/originalflava/psp2xmb/releases/download/v0.2.4/psp2xmb.suprx",
+        "sz": 100327,
+        "xp": "ur0:tai/",
+        "sec": "*main",
+        "ln": "ur0:tai/psp2xmb.suprx",
+        "rq": true
+      },
+      {
+        "t": "Plugin",
+        "n": "psp2xmb.rco",
+        "u": "https://github.com/originalflava/psp2xmb/releases/download/v0.2.4/psp2xmb.rco",
+        "sz": 106253,
+        "xp": "ur0:data/psp2xmb/",
+        "sec": "none",
+        "rq": true
+      },
+      {
+        "t": "Data Files",
+        "n": "Icons and Sounds",
+        "u": "https://github.com/originalflava/psp2xmb/releases/download/v0.2.4/psp2xmb-data-v0.2.4.zip",
+        "sz": 67796,
+        "xp": "ur0:data/",
+        "ips": [
+          "psp2xmb/icons",
+          "psp2xmb/sounds"
+        ]
+      }
+    ],
+    "ic": "https://github.com/originalflava/psp2xmb/blob/b940d9e40ac3b4b9957a885f2ab8ca2a775932ce/22068.png",
+    "ss": [
+      "https://github.com/originalflava/psp2xmb/blob/b940d9e40ac3b4b9957a885f2ab8ca2a775932ce/docs/screenshots/xmb_settings.png",
+      "https://github.com/originalflava/psp2xmb/blob/b940d9e40ac3b4b9957a885f2ab8ca2a775932ce/docs/screenshots/xmb_utilities.png"
     ]
   },
   {
@@ -1391,64 +1485,6 @@
     "su": "https://github.com/Anezium/MikuPan-PSVita",
     "rp": "https://github.com/Anezium/MikuPan-PSVita/releases/tag/v1.00-beta",
     "cl": "First public beta for the 25th anniversary of Fatal Frame. Native 960 × 544 rendering, optional gyro aiming, experimental 60 FPS and optional Japanese audio. Tested on PS Vita hardware. The Night 1 hall mirror can slow the game down in both modes. A full playthrough is still pending."
-  },
-  {
-    "id": "psp2xmb",
-    "tid": "PSP2XMB",
-    "n": "psp2xmb",
-    "d": "The XMB as your PS Vita's home screen. A taiHEN plugin for 3.65 Enso.",
-    "ld": "psp2xmb is a taiHEN plugin that turns the LiveArea home screen into a full PS3-style XMB: categories across, your games and apps down, the wave rolling behind it all. It runs inside SceShell itself, so it's always there when you press PS, and Sony's system still runs everything under it.",
-    "aids": [
-      "originalflava"
-    ],
-    "cid": "customization",
-    "sids": [
-      "bubbles",
-      "livearea",
-      "interface"
-    ],
-    "v": "0.2.3",
-    "vd": "2026-12-14",
-    "req": "psp2xmb works nicely with NoLockScreen (ur0:tai/nolockscreen.suprx): wake the Vita and you land straight on the XMB.",
-    "sz": 176051,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Plugin",
-        "n": "psp2xmb.suprx",
-        "u": "https://github.com/originalflava/psp2xmb/releases/download/v0.2.3/psp2xmb.suprx",
-        "sz": 96614,
-        "xp": "ur0:tai/",
-        "sec": "*main",
-        "ln": "ur0:tai/psp2xmb.suprx",
-        "rq": true
-      },
-      {
-        "t": "Plugin",
-        "n": "psp2xmb.rco",
-        "u": "https://github.com/originalflava/psp2xmb/releases/download/v0.2.3/psp2xmb.rco",
-        "sz": 104546,
-        "xp": "ur0:data/psp2xmb/",
-        "sec": "none",
-        "rq": true
-      },
-      {
-        "t": "Data Files",
-        "n": "Icons and Sounds",
-        "u": "https://github.com/originalflava/psp2xmb/releases/download/v0.2.3/psp2xmb-data-v0.2.3.zip",
-        "sz": 67796,
-        "xp": "ur0:data/",
-        "ips": [
-          "psp2xmb/icons",
-          "psp2xmb/sounds"
-        ]
-      }
-    ],
-    "ic": "https://github.com/originalflava/psp2xmb/blob/b940d9e40ac3b4b9957a885f2ab8ca2a775932ce/22068.png",
-    "ss": [
-      "https://github.com/originalflava/psp2xmb/blob/b940d9e40ac3b4b9957a885f2ab8ca2a775932ce/docs/screenshots/xmb_settings.png",
-      "https://github.com/originalflava/psp2xmb/blob/b940d9e40ac3b4b9957a885f2ab8ca2a775932ce/docs/screenshots/xmb_utilities.png"
-    ]
   },
   {
     "id": "super-mario-galaxy",
@@ -10899,41 +10935,6 @@
         "u": "https://archive.org/download/psvitaalive-poke-survivors-vita/poke-survivors-vita%20v0.9.2.vpk",
         "rec": true
       }
-    ]
-  },
-  {
-    "id": "demonstar-vita",
-    "tid": "DMST00001",
-    "n": "DemonStar + Secret Missions 1",
-    "d": "PS Vita port of the PC vertical shooters DemonStar and DemonStar Secret Missions 1.",
-    "ld": "Vita port by disp06 with in-game selection between both titles. The port supports two consoles over ad hoc or shared Wi-Fi with matching game data.",
-    "aids": [
-      "disp06"
-    ],
-    "cid": "ports",
-    "sids": [
-      "arcade",
-      "shooter"
-    ],
-    "req": "- Install the VPK with VitaShell.\n- Copy the files from your own PC games to ux0:data/DemonStar/ds1/ or ux0:data/DemonStar/sm1/, according to the game. Original game files are not included.",
-    "st": "Verified",
-    "v": "1.0.4",
-    "vd": "2026-11-24",
-    "sz": 30480032,
-    "ic": "https://archive.org/download/psvitaalive-demonstar-vita/icon0.png",
-    "su": "https://github.com/disp06/ps-vita-recomp-demonstar",
-    "rp": "https://github.com/disp06/ps-vita-recomp-demonstar/releases/tag/v1.0.4",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-demonstar-vita/demonstar-vita%20v1.0.4.vpk",
-        "sz": 30480032,
-        "rec": true
-      }
-    ],
-    "ss": [
-      "https://archive.org/download/psvitaalive-demonstar-vita/icon0.png"
     ]
   },
   {
