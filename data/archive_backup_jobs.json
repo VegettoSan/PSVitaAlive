@@ -64,20 +64,6 @@
       "sha256": "17b0f75c3868f79007322c489e9e34e10ed23bf9e042643dd5e4aa12c4d7c661",
       "md5": "423799d02041b97c397d425af20175b7",
       "last_checked_at": "2026-12-16T23:01:21+00:00"
-    },
-    "nfs-most-wanted": {
-      "version": "1.7.1-beta1",
-      "source_url": "https://github.com/germanalvarez15/nfsmw-vita/releases/download/1.7.1-beta1/nfsmw.vpk",
-      "archive_identifier": "nfsmw-vita",
-      "filename": "nfs-most-wanted v1.7.1-beta1.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-16T23:32:16+00:00",
-      "size_bytes": 4802268,
-      "title_id": "NFSMWVITA",
-      "sha256": "856c7deed79fe615fda090f572f8e532f29565a6e7bc067486167e21e0854d69",
-      "md5": "e971df9706ee9ea8924be6feb0549711",
-      "reconcile_checks": 0,
-      "retry_uploads": 0
     }
   },
   "superseded": {
