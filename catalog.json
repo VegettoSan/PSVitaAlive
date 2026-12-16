@@ -7800,7 +7800,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Kristyncredible/VitaBrowser/releases/download/v0.15-beta.1/VitaBrowser-0.15.vpk",
+        "u": "https://archive.org/download/psvitaalive-vitabrowser/vitabrowser%20v0.15.vpk",
         "sz": 2712750,
         "rec": true
       },
@@ -22481,14 +22481,14 @@
     "v": "0.10.34",
     "vd": "2026-10-11",
     "sz": 35409698,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitaday/b0d50ce61015689e959154871efe39587bb2bfd3706ec967529a3dd6f92edf34.png",
+    "ic": "https://archive.org/download/psvitaalive-vitaday/icon0.png",
     "su": "https://github.com/s1zzle5486/VitaDay",
     "rp": "https://github.com/s1zzle5486/VitaDay/releases/tag/v0.10.34",
     "l": [
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/s1zzle5486/VitaDay/releases/download/v0.10.34/VitaDay-0.10.34.vpk",
+        "u": "https://archive.org/download/psvitaalive-vitaday/vitaday%20v0.10.34.vpk",
         "sz": 35409698,
         "rec": true
       }
@@ -59312,7 +59312,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Ibrahim778/VitaMic/releases/download/V1.1/VitaMic.vpk",
+        "u": "https://archive.org/download/psvitaalive-vitamic/vitamic%20v1.1.vpk",
         "rec": true
       }
     ]
