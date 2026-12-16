@@ -600,7 +600,7 @@ class BatchTests(unittest.TestCase):
             path = root / "apps/fmvita.json"
             path.write_text(json.dumps(release_app()), encoding="utf-8")
             (root / "scripts/archive_upload_log.csv").write_text(
-                "app_id,identifier,status,files,error,url\\n"
+                "app_id,identifier,status,files,error,url\n"
                 "fmvita,psvitaalive-fmvita,ok,old.vpk,,\n", encoding="utf-8")
             checkpoint = {
                 "version": "0.6.2", "filename": name,
