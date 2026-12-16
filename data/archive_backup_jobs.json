@@ -77,6 +77,18 @@
       "sha256": "5e4b54a37c2f340fb0f14abc1de27c5a879cd9dbfc2924c6257ac86595e310c7",
       "md5": "f5808142717f450ac0e488f91a634798",
       "last_checked_at": "2026-12-16T00:12:16+00:00"
+    },
+    "demonstar-vita": {
+      "version": "1.05",
+      "source_url": "https://github.com/disp06/ps-vita-recomp-demonstar/releases/download/v1.05/DemonStar-1.05.vpk",
+      "archive_identifier": "psvitaalive-demonstar-vita",
+      "filename": "demonstar-vita v1.05.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-16T00:14:14+00:00",
+      "size_bytes": 39787920,
+      "title_id": "DMST00001",
+      "sha256": "ec85a02cafc604b17aa587aee4d80f2bb08e957985504364cd99965d4184ff79",
+      "md5": "7873eca4a46e81f85857d1b3d05b034f"
     }
   },
   "superseded": {
