@@ -1,0 +1,74 @@
+{
+  "app_id": "warband-vita",
+  "identifier": "psvitaalive-warband-vita",
+  "source_url": "https://github.com/ShadowKingPSV/warband-vita/releases/download/v1.0/warband.vpk",
+  "files": {
+    "warband-vita v1.0.vpk": {
+      "size": 3397673,
+      "md5": "1608eb3f9484bb6024307baf709ccbff",
+      "sha256": "e10b308dbf546b29ff9e6e4f38b47db115dc888224d5f762a77118b4520172f3"
+    },
+    "icon0.png": {
+      "size": 10151,
+      "md5": "5bd731b5493fbb3ff869058ae9e92789",
+      "sha256": "67e15a1294fba4b64e9e2ef384f32744e1203a71a0be3566e267338b8dbe5464"
+    },
+    "shot_01.png": {
+      "size": 896231,
+      "md5": "82556e3a84a9f87f76ae62e7f55a9127",
+      "sha256": "296e185bec4955f68db77a218eea6de83468d9a92256a1c70a29e01f54418019"
+    },
+    "shot_02.png": {
+      "size": 554983,
+      "md5": "27a85dcbee9fec6820e8d5b7dde09add",
+      "sha256": "7b7c2b3bd156f3ed35487770fb13a72bc5afa4cfe6e1b54f9c04b7585b51eb0b"
+    },
+    "shot_03.png": {
+      "size": 528550,
+      "md5": "69f092a042d27c9ea883aeb9ed282e8d",
+      "sha256": "eabb220133d90ad331476700a2e37361bcd76bb993754c297f404eb6aaf3111e"
+    },
+    "shot_04.png": {
+      "size": 577039,
+      "md5": "ad75ca9f9663452577a37b81d108c7b4",
+      "sha256": "6d14db0153a1d877bb68e0bdeaaa0574e14484c5989feb196cfd7d840ee0da11"
+    },
+    "shot_05.png": {
+      "size": 788330,
+      "md5": "f5ffdac9562a9c33bb6ae123c17191f5",
+      "sha256": "e1139d2643a754eb69179a3418dec9d50323f0e8fc0698e08e0e4e27eb4268a2"
+    },
+    "SOURCES.txt": {
+      "size": 1343,
+      "md5": "a55104c56ddbe582dfc01dc51ae3d5ce",
+      "sha256": "4e9e1adb6baff88786a18aa1e46ecc0efbb1f93ab122064f80d8a3bb2d1a5be3"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/warband-vita/67e15a1294fba4b64e9e2ef384f32744e1203a71a0be3566e267338b8dbe5464.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/warband-vita/296e185bec4955f68db77a218eea6de83468d9a92256a1c70a29e01f54418019.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/warband-vita/7b7c2b3bd156f3ed35487770fb13a72bc5afa4cfe6e1b54f9c04b7585b51eb0b.png": "shot_02.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/warband-vita/eabb220133d90ad331476700a2e37361bcd76bb993754c297f404eb6aaf3111e.png": "shot_03.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/warband-vita/6d14db0153a1d877bb68e0bdeaaa0574e14484c5989feb196cfd7d840ee0da11.png": "shot_04.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/warband-vita/e1139d2643a754eb69179a3418dec9d50323f0e8fc0698e08e0e4e27eb4268a2.png": "shot_05.png"
+  },
+  "attempted": [
+    "warband-vita v1.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-16T22:19:48+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "MBWB00001",
+    "name": "Mount & Blade: Warband",
+    "search_title": "Mount   Blade  Warband",
+    "version": "1.0",
+    "repo": "ShadowKingPSV/warband-vita",
+    "tag": "v1.0",
+    "asset": "warband.vpk",
+    "url": "https://github.com/ShadowKingPSV/warband-vita/releases/download/v1.0/warband.vpk",
+    "size": 3397673,
+    "sha256": "e10b308dbf546b29ff9e6e4f38b47db115dc888224d5f762a77118b4520172f3",
+    "creator": "ShadowKingPSV"
+  }
+}
