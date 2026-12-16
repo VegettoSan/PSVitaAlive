@@ -24,20 +24,7 @@
       "title_id": "VTRP00001",
       "sha256": "fad470c9d06a52f0efbec1bc0f463b099cdc30b871d08a14db5b09ab1369360c",
       "md5": "05543cd109e15263499130f76006fbc0",
-      "last_checked_at": "2026-12-16T01:02:43+00:00"
-    },
-    "nfs-carbon": {
-      "version": "0.7.1",
-      "source_url": "https://github.com/Swisha33/NFSCVita/releases/download/v0.7.1/NFSCVita.vpk",
-      "archive_identifier": "NFSCVita",
-      "filename": "nfs-carbon v0.7.1.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-11T23:38:44+00:00",
-      "size_bytes": 16300488,
-      "title_id": "NFSCVITA0",
-      "sha256": "c82ee0e7ef9590a7234ceff25a6a2c071f18598856b089ff93650eb37ba67458",
-      "md5": "d9766eceb0a7455d7bf030cb30a27f22",
-      "last_checked_at": "2026-12-16T01:02:43+00:00"
+      "last_checked_at": "2026-12-16T05:59:23+00:00"
     },
     "phantasy-star-zero": {
       "version": "0.9.2",
@@ -76,7 +63,7 @@
       "title_id": "SNTA00001",
       "sha256": "5e4b54a37c2f340fb0f14abc1de27c5a879cd9dbfc2924c6257ac86595e310c7",
       "md5": "f5808142717f450ac0e488f91a634798",
-      "last_checked_at": "2026-12-16T01:02:35+00:00"
+      "last_checked_at": "2026-12-16T05:59:15+00:00"
     }
   },
   "superseded": {
@@ -94,6 +81,23 @@
         "superseded_by": "0.1.8",
         "last_checked_at": "2026-11-25T04:46:29+00:00",
         "recovery_detail": "Historical VPK verified; current catalog unchanged"
+      },
+      "nfs-carbon v0.7.1.vpk": {
+        "version": "0.7.1",
+        "source_url": "https://github.com/Swisha33/NFSCVita/releases/download/v0.7.1/NFSCVita.vpk",
+        "archive_identifier": "NFSCVita",
+        "filename": "nfs-carbon v0.7.1.vpk",
+        "status": "TRANSFER_PREPARED",
+        "created_at": "2026-12-11T23:38:44+00:00",
+        "size_bytes": 16300488,
+        "title_id": "NFSCVITA0",
+        "sha256": "c82ee0e7ef9590a7234ceff25a6a2c071f18598856b089ff93650eb37ba67458",
+        "md5": "d9766eceb0a7455d7bf030cb30a27f22",
+        "last_checked_at": "2026-12-16T01:02:43+00:00",
+        "recovery_status": "NOT_VISIBLE",
+        "checks": 0,
+        "superseded_at": "2026-12-16T05:59:30+00:00",
+        "superseded_by": "0.8.0"
       }
     },
     "air-vita": {
@@ -159,22 +163,6 @@
   },
   "deferred": [
     {
-      "app_id": "santa-s-starlight-dash",
-      "version": "1.02",
-      "source_url": "https://github.com/theheroGAC/Santa-s-Starlight-Dash/releases/download/1.02/SantaStarlightDash.vpk",
-      "queued_at": "2026-12-15T17:25:53+00:00",
-      "last_deferred_at": "2026-12-16T01:02:35+00:00",
-      "last_status": "VERIFYING"
-    },
-    {
-      "app_id": "vitatrophy",
-      "version": "0.3.0",
-      "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
-      "queued_at": "2026-12-15T17:26:02+00:00",
-      "last_deferred_at": "2026-12-16T01:02:43+00:00",
-      "last_status": "WAITING_SOURCE"
-    },
-    {
       "app_id": "nfs-carbon",
       "version": "0.7.1",
       "source_url": "https://github.com/Swisha33/NFSCVita/releases/download/v0.7.1/NFSCVita.vpk",
@@ -197,6 +185,22 @@
       "queued_at": "2026-12-15T17:26:19+00:00",
       "last_deferred_at": "2026-12-16T01:03:00+00:00",
       "last_status": "VERIFYING"
+    },
+    {
+      "app_id": "santa-s-starlight-dash",
+      "version": "1.02",
+      "source_url": "https://github.com/theheroGAC/Santa-s-Starlight-Dash/releases/download/1.02/SantaStarlightDash.vpk",
+      "queued_at": "2026-12-15T17:25:53+00:00",
+      "last_deferred_at": "2026-12-16T05:59:15+00:00",
+      "last_status": "VERIFYING"
+    },
+    {
+      "app_id": "vitatrophy",
+      "version": "0.3.0",
+      "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
+      "queued_at": "2026-12-15T17:26:02+00:00",
+      "last_deferred_at": "2026-12-16T05:59:23+00:00",
+      "last_status": "WAITING_SOURCE"
     }
   ]
 }
