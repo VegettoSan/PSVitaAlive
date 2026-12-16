@@ -13,7 +13,7 @@
   "attempted": [
     "sokoban-embedded v1.1.vpk"
   ],
-  "status": "CREATING",
+  "status": "PUBLISHED_VERIFIED",
   "created_at": "2026-12-16T14:51:45+00:00",
   "source_spec": {
     "automatic": true,
@@ -41,5 +41,6 @@
       "sha256": "c8ea83b531372592d1c105aa2fa957d372ec70b6b7288c29e621841126ef33a3"
     }
   },
-  "existing_item": true
+  "existing_item": true,
+  "completed_at": "2026-12-16T19:41:21+00:00"
 }
