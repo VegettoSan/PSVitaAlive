@@ -80,9 +80,9 @@
         "title_id": "NFSCVITA0",
         "sha256": "c82ee0e7ef9590a7234ceff25a6a2c071f18598856b089ff93650eb37ba67458",
         "md5": "d9766eceb0a7455d7bf030cb30a27f22",
-        "last_checked_at": "2026-12-16T12:24:52+00:00",
+        "last_checked_at": "2026-12-16T19:41:12+00:00",
         "recovery_status": "VERIFYING",
-        "checks": 1,
+        "checks": 2,
         "superseded_at": "2026-12-16T05:59:30+00:00",
         "superseded_by": "0.8.0",
         "recovery_detail": "Historical file not visible; no repeat PUT"
