@@ -1,0 +1,50 @@
+{
+  "app_id": "expvita",
+  "identifier": "psvitaalive-expvita",
+  "source_url": "https://github.com/lordMagmoon/EXPVITA/releases/download/v0.6.1/EXPVITA.vpk",
+  "files": {
+    "expvita v0.6.1.vpk": {
+      "size": 6672607,
+      "md5": "a74c763b3e09ccdd5a0f777612dae3ed",
+      "sha256": "2b597d46da4a55f07d9318302ddb4d4f111977c10fc2c8255bf1bf82f2186213"
+    },
+    "icon0.png": {
+      "size": 14337,
+      "md5": "e50ee8e251f8633417e6d66969b36863",
+      "sha256": "9e0a92d218e8a1423cc05b890d3055e158dae75cb3d58cd6dad2f805dac74129"
+    },
+    "shot_01.png": {
+      "size": 111398,
+      "md5": "ce4a7cda152777c7729632b21cab4182",
+      "sha256": "dae4fa7c21ebed484726a3e2cb867dcdbca656bfc61db65ec00d335f3a17b4a1"
+    },
+    "SOURCES.txt": {
+      "size": 630,
+      "md5": "6cc166ca1e8829f330ea3e79e900b189",
+      "sha256": "0d43dafb2f0ab0788f35886ab6b73ae33334544809c7306c319bf73409ef1c9a"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/expvita/9e0a92d218e8a1423cc05b890d3055e158dae75cb3d58cd6dad2f805dac74129.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/expvita/dae4fa7c21ebed484726a3e2cb867dcdbca656bfc61db65ec00d335f3a17b4a1.png": "shot_01.png"
+  },
+  "attempted": [
+    "expvita v0.6.1.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-16T22:12:11+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "EXPV00001",
+    "name": "EXP VITA",
+    "search_title": "EXP VITA",
+    "version": "0.6.1",
+    "repo": "lordMagmoon/EXPVITA",
+    "tag": "v0.6.1",
+    "asset": "EXPVITA.vpk",
+    "url": "https://github.com/lordMagmoon/EXPVITA/releases/download/v0.6.1/EXPVITA.vpk",
+    "size": 6672607,
+    "sha256": "2b597d46da4a55f07d9318302ddb4d4f111977c10fc2c8255bf1bf82f2186213",
+    "creator": "lordMagmoon"
+  }
+}
