@@ -248,19 +248,52 @@ MAX_CHECKPOINT_RECONCILIATIONS = 4
 
 
 def prioritize_deferred(items: list[dict], state: dict) -> list[dict]:
-    """Put persistent FIFO deferrals and a rotating checkpoint slice ahead of fresh work."""
-    by_id = {item.get("app_id"): item for item in items}
-    ordered = []
+    """Prioritize untouched/current work; rotate uncertain checkpoints afterward.
+
+    A checkpoint is a verification task, not a reason to put that app ahead
+    of Homebrew which has never been backed up. A newer catalog version is
+    always treated as current work, even when an older version has a checkpoint.
+    """
+    deferred_by_id = {
+        record.get("app_id"): record for record in state.get("deferred", [])
+        if isinstance(record, dict)
+    }
+    deferred_order = {
+        record.get("app_id"): index for index, record in enumerate(state.get("deferred", []))
+        if isinstance(record, dict)
+    }
+    inflight = state.get("inflight", {})
+    fresh, retry_ready, deferred, checkpointed = [], [], [], []
     seen = set()
-    for record in state.get("deferred", []):
-        app_id = record.get("app_id") if isinstance(record, dict) else None
-        item = by_id.get(app_id)
-        if item is not None and app_id not in seen:
-            ordered.append(item)
-            seen.add(app_id)
+
+    for item in items:
+        app_id = item.get("app_id")
+        if app_id in seen:
+            continue
+        seen.add(app_id)
+        checkpoint = inflight.get(app_id) if isinstance(inflight, dict) else None
+        same_checkpoint = (
+            isinstance(checkpoint, dict)
+            and checkpoint.get("version") == item.get("version")
+            and checkpoint.get("source_url") == item.get("source_url")
+            and checkpoint.get("archive_identifier") == item.get("archive_identifier")
+        )
+        if same_checkpoint and checkpoint.get("recovery_status") == "RETRY_READY":
+            retry_ready.append(item)
+        elif same_checkpoint:
+            checkpointed.append((app_id, checkpoint, item))
+            continue
+        else:
+            record = deferred_by_id.get(app_id)
+            same_deferred = (
+                isinstance(record, dict)
+                and record.get("version") == item.get("version")
+                and record.get("source_url") == item.get("source_url")
+            )
+            (deferred if same_deferred else fresh).append(item)
 
     def checkpoint_priority(entry):
-        app_id, record = entry
+        app_id, record, _item = entry
         stamp = record.get("last_checked_at") or record.get("created_at") or ""
         try:
             parsed = datetime.fromisoformat(stamp.replace("Z", "+00:00"))
@@ -270,15 +303,13 @@ def prioritize_deferred(items: list[dict], state: dict) -> list[dict]:
         except (AttributeError, TypeError, ValueError, OSError):
             return (0, app_id)
 
-    checkpointed = sorted(
-        ((app_id, record) for app_id, record in state.get("inflight", {}).items()
-         if isinstance(record, dict) and app_id in by_id and app_id not in seen),
-        key=checkpoint_priority,
-    )
-    for app_id, _record in checkpointed[:MAX_CHECKPOINT_RECONCILIATIONS]:
-        ordered.append(by_id[app_id])
-        seen.add(app_id)
-    ordered.extend(item for item in items if item.get("app_id") not in seen)
+    checkpointed.sort(key=checkpoint_priority)
+    deferred.sort(key=lambda item: deferred_order.get(item.get("app_id"), 10**9))
+    ordered = fresh + retry_ready + deferred
+    ordered.extend(item for _app_id, _record, item
+                   in checkpointed[:MAX_CHECKPOINT_RECONCILIATIONS])
+    selected = {item.get("app_id") for item in ordered}
+    ordered.extend(item for item in items if item.get("app_id") not in selected)
     return ordered
 
 
