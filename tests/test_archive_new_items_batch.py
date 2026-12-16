@@ -320,7 +320,7 @@ class NewItemsBatchTests(unittest.TestCase):
             self.assertEqual(transfer.call_args.args[5]["attempted"], [])
             self.assertEqual(transfer.call_args.args[5]["previous_first_uploads"], job["files"])
             self.assertNotIn(old_name, transfer.call_args.args[3])
-            self.assertFalse(transfer.call_args.kwargs["existing_item"])
+            self.assertTrue(transfer.call_args.kwargs["existing_item"])
 
     def test_rollover_blocks_recent_multiple_attempts_and_changes_of_identity(self):
         app, counts, job, old_name = self.rollover_fixture()
