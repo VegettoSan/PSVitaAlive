@@ -264,38 +264,52 @@ def first_upload_rollover(job, identity, app_id, *, now=None):
             return None
         old_name = expected_filename({"app_id": app_id, "version": saved["version"]})
         new_name = expected_filename({"app_id": app_id, "version": identity["version"]})
-        # No new upload when other old filenames might still arrive, or
-        # when a new version would overwrite a previous first PUT.
-        if job.get("attempted") != [old_name] or old_name.casefold() == new_name.casefold():
-            return None
-        old_info = job["files"][old_name]
-        if (type(old_info["size"]) is not int or not 0 < old_info["size"] <= HARD_MAX_FILE
-                or old_info["size"] != saved["size"] or old_info["sha256"] != saved["sha256"]
-                or not re.fullmatch(r"[0-9a-f]{32}", old_info["md5"])
-                or not re.fullmatch(r"[0-9a-f]{64}", old_info["sha256"])):
+        attempted = job.get("attempted")
+        # The VPK and optional SOURCES.txt may both have uncertain PUTs.
+        # Never roll over unknown filenames or a name reused by the new VPK.
+        if (not isinstance(attempted, list) or old_name not in attempted
+                or len(set(attempted)) != len(attempted)
+                or any(n not in {old_name, "SOURCES.txt"} for n in attempted)
+                or old_name.casefold() == new_name.casefold()):
             return None
         prior = job.get("previous_first_uploads", {})
         if not isinstance(prior, dict) or any(
                 n.casefold() in {old_name.casefold(), new_name.casefold()} for n in prior):
             return None
-        return {**prior, old_name: {k: old_info[k] for k in ("size", "md5", "sha256")}}
+        retained = dict(prior)
+        for name in attempted:
+            info = job["files"][name]
+            if (not isinstance(info, dict) or type(info.get("size")) is not int
+                    or not 0 < info["size"] <= (HARD_MAX_FILE if name == old_name else initial.MAX_MEDIA)
+                    or not re.fullmatch(r"[0-9a-f]{32}", str(info.get("md5", "")))
+                    or not re.fullmatch(r"[0-9a-f]{64}", str(info.get("sha256", "")))):
+                return None
+            if name == old_name and (info["size"] != saved["size"]
+                                     or info["sha256"] != saved["sha256"]):
+                return None
+            retained[name] = {k: info[k] for k in ("size", "md5", "sha256")}
+        return retained
     except (Deferred, KeyError, TypeError, ValueError):
         return None
 
 
 def rolled_item_exists(identifier, owner, old_uploads, new_files, folder):
-    """Existing destination must be ours and contain independently verified old bytes."""
+    """Reuse only our item after verifying the previous VPK and every visible old PUT."""
     public = initial.lookup(identifier)
     if public is None:
         return False
     initial.require_owner(public, owner)
     if any(initial.existing_file(public, name) is not None for name in new_files):
         raise Deferred("PENDING_MANUAL", "New manifest would overwrite an existing Archive filename")
+    verified_old_vpk = False
     for name, info in old_uploads.items():
         if initial.existing_file(public, name) is not None:
             initial.verify_remote(identifier, name, info, public, folder)
-            return True
-    raise Deferred("WAITING_ARCHIVE", "Reserved item exists but no previous VPK is publicly verifiable")
+            if name.casefold().endswith(".vpk"):
+                verified_old_vpk = True
+    if not verified_old_vpk:
+        raise Deferred("WAITING_ARCHIVE", "Reserved item exists but previous VPK is not publicly verifiable")
+    return True
 
 
 def auto_spec(root, app, app_id, counts, job=None):
@@ -463,8 +477,9 @@ def publish(root, path, raw, app, item, files, media, job):
     identifier = item["archive_identifier"]
     if json.loads(path.read_text("utf-8")) != raw:
         raise Deferred("PENDING_MANUAL", "Canonical record changed")
-    if initial.archive_hints(app, upload_map(root / LOG)):
-        raise Deferred("PENDING_MANUAL", "Existing archive reference appeared")
+    linked = initial.archive_link_candidates(app)
+    if linked["vpk"] and linked["vpk"] != {identifier}:
+        raise Deferred("PENDING_MANUAL", "A different Archive.org VPK item appeared during publication")
     link, _ = select_current_download(app["links"])
     if not link or link["url"] != item["source_url"]:
         raise Deferred("PENDING_MANUAL", "Primary source changed")
@@ -523,8 +538,19 @@ def run_one(root, app_id, spec, creds, counts):
         return "ALREADY_PUBLISHED"
     if policy_entry(load_policy(root), app_id).get("enabled") is not True:
         raise Deferred("EXCLUDED", "Existing exclusion policy")
-    if initial.archive_hints(app, upload_map(root / LOG)):
-        raise Deferred("PENDING_MANUAL", "Existing archive reference; no new item")
+    linked = initial.archive_link_candidates(app)
+    vpk_ids, game_ids, data_ids = linked["vpk"], linked["game"], linked["data"]
+    linked_ids = vpk_ids if vpk_ids else (game_ids if game_ids else data_ids)
+    if len(linked_ids) > 1:
+        raise Deferred("PENDING_MANUAL", "Multiple linked Archive.org items at the same priority; destination is ambiguous")
+    linked_identifier = next(iter(linked_ids), None)
+    existing_item = bool(job.get("existing_item") is True)
+    if not job and linked_identifier:
+        linked_metadata = initial.lookup(linked_identifier)
+        if linked_metadata is None:
+            raise Deferred("WAITING_ARCHIVE", "Linked Archive.org item not visible; no duplicate creation")
+        initial.require_owner(linked_metadata, creds[2])
+        existing_item = True
     if spec.get("automatic"):
         identity = automatic_identity(app, app_id, counts)
         if any(spec.get(k) != v for k, v in identity.items()):
@@ -540,9 +566,10 @@ def run_one(root, app_id, spec, creds, counts):
         if candidate.casefold() in reserved:
             raise Deferred("PENDING_MANUAL", "Identifier reserved by another app checkpoint")
         return candidate
-    identifier = job.get("identifier") if job else choose()
-    if identifier not in initial.identifier_options(app_id) or identifier.casefold() in reserved:
-        raise Deferred("PENDING_MANUAL", "Invalid checkpoint identifier")
+    identifier = job.get("identifier") if job else (linked_identifier if existing_item else choose())
+    if ((not existing_item and identifier not in initial.identifier_options(app_id))
+            or not isinstance(identifier, str) or identifier.casefold() in reserved):
+        raise Deferred("PENDING_MANUAL", "Invalid or reserved checkpoint identifier")
     item = {"app_id": app_id, "version": asset["version"], "source_url": asset["url"],
             "size_bytes": spec["size"], "archive_identifier": identifier}
     old_uploads = None
@@ -562,8 +589,32 @@ def run_one(root, app_id, spec, creds, counts):
     with tempfile.TemporaryDirectory(prefix="psva_new_") as td:
         folder = Path(td)
         staged_files, staged_media = stage(app, item, folder, spec, root=root)
-        existing_item = False
+        if existing_item:
+            # Reuse the owned item but add/reconcile only the VPK. Existing
+            # Game Files, Data Files and their filenames are never overwritten.
+            vpk_name = expected_filename(item)
+            staged_files = {vpk_name: staged_files[vpk_name]}
+            staged_media = {}
+            remote_md = initial.lookup(identifier)
+            if remote_md is None:
+                raise Deferred("WAITING_ARCHIVE", "Owned linked item disappeared before VPK reconciliation")
+            initial.require_owner(remote_md, creds[2])
+            if initial.existing_file(remote_md, vpk_name) is not None:
+                initial.verify_remote(identifier, vpk_name, staged_files[vpk_name], remote_md, folder)
+                files, media = staged_files, {}
+                job = {"app_id": app_id, "identifier": identifier, "source_url": asset["url"],
+                       "files": files, "media": media, "attempted": [vpk_name],
+                       "status": "CREATING", "created_at": now_utc(), "existing_item": True}
+                checkpoint(root, app_id, job)
+                initial.verify_batch(identifier, files, folder, job, creds[2])
+                publish(root, path, raw, app, item, files, media, job)
+                return "PUBLISHED_VERIFIED"
         if old_uploads is not None:
+            # A rollover reuses the old item but adds only the new VPK. The old
+            # SOURCES.txt and previous VPK remain intact and are never replaced.
+            vpk_name = expected_filename(item)
+            staged_files = {vpk_name: staged_files[vpk_name]}
+            staged_media = {}
             files, media = staged_files, staged_media
             existing_item = rolled_item_exists(identifier, creds[2], old_uploads, files, folder)
             if not existing_item and choose() != identifier:
@@ -571,23 +622,27 @@ def run_one(root, app_id, spec, creds, counts):
             job = {"app_id": app_id, "identifier": identifier, "source_url": asset["url"],
                    "files": files, "media": media, "attempted": [], "status": "CREATING",
                    "created_at": now_utc(), "source_spec": dict(spec),
-                   "previous_first_uploads": old_uploads}
+                   "previous_first_uploads": old_uploads, "existing_item": True}
             print(f"Creation rollover: {app_id} now targets {asset['version']}; old first PUT retained", flush=True)
         elif job:
             if files != staged_files or media != staged_media:
                 raise Deferred("PENDING_MANUAL", "Source bytes changed since checkpoint")
         else:
-            identifier = choose()
+            if not existing_item:
+                identifier = choose()
             item["archive_identifier"] = identifier
             files, media = staged_files, staged_media
             job = {"app_id": app_id, "identifier": identifier, "source_url": asset["url"],
                    "files": files, "media": media, "attempted": [], "status": "CREATING",
                    "created_at": now_utc()}
+            if existing_item:
+                job["existing_item"] = True
             if spec.get("automatic"):
                 job["source_spec"] = dict(spec)
         initial.transfer_batch(root, app, identifier, files, folder, job, creds,
             checkpoint=lambda r, j: checkpoint(r, app_id, j),
-            metadata_factory=lambda a: metadata(a, spec), existing_item=existing_item)
+            metadata_factory=lambda a: metadata(a, spec),
+            existing_item=existing_item or job.get("existing_item") is True)
         initial.verify_batch(identifier, files, folder, job, creds[2])
         publish(root, path, raw, app, item, files, media, job)
     return "PUBLISHED_VERIFIED"
@@ -612,7 +667,8 @@ def automatic_queue(root, creds, counts, *, execute):
             job = read_job(root, app_id)
             if job.get("status") == "PUBLISHED_VERIFIED":
                 continue
-            if not job and initial.archive_hints(app, known):
+            linked = initial.archive_link_candidates(app)
+            if not job and (known.get(app_id) or linked["vpk"]):
                 continue
             if policy_entry(policy, app_id).get("enabled") is not True:
                 raise Deferred("EXCLUDED", "Existing exclusion policy")

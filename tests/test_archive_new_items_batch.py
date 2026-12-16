@@ -329,8 +329,13 @@ class NewItemsBatchTests(unittest.TestCase):
         self.assertIsNone(b.first_upload_rollover(job, identity, app["id"], now=recent))
         for change in ({"repo": "other/repo"}, {"tag": "v1.03"}, {"title_id": "OTHER0001"}):
             self.assertIsNone(b.first_upload_rollover(job, {**identity, **change}, app["id"]))
-        self.assertIsNone(b.first_upload_rollover(
-            {**job, "attempted": [old_name, "SOURCES.txt"]}, identity, app["id"]))
+        with_sources = {**job, "attempted": [old_name, "SOURCES.txt"],
+                        "files": {**job["files"], "SOURCES.txt": {
+                            "size": 20, "md5": "c" * 32, "sha256": "d" * 64}}}
+        retained = b.first_upload_rollover(with_sources, identity, app["id"])
+        self.assertEqual(set(retained), {old_name, "SOURCES.txt"})
+        unsafe = {**with_sources, "attempted": [old_name, "unexpected.bin"]}
+        self.assertIsNone(b.first_upload_rollover(unsafe, identity, app["id"]))
 
     def test_public_previous_vpk_requires_owner_hash_and_no_overwrite(self):
         app, counts, job, old_name = self.rollover_fixture()
