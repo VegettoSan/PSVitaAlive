@@ -38944,7 +38944,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/HarommelRabbid/LifeJavaScript/releases/download/08-06-2025/lifejs.vpk",
+        "u": "https://archive.org/download/psvitaalive-lifejavascript/lifejavascript%2008-06-2025%20-pre-release--a3a320e1c897cf461a936dda.vpk",
         "rec": true
       }
     ]
@@ -73322,16 +73322,16 @@
     "req": "Not specified",
     "sz": 159126,
     "st": "Legacy",
-    "ic": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/786c9e9cc7bf0d4332e09c0280c8623b9d44f9673474b39d64b440c754120e3f.png",
+    "ic": "https://archive.org/download/psvitaalive-pkgi/icon0.png",
     "ss": [
       "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/screenshots/50b7fb19aff9d881ef507103d90c2a3d4416c3208cf72893a52b19f39b9ca7f4.png",
-      "https://www.rinnegatamante.eu/vitadb/screenshots/50b7fb19aff9d881ef507103d90c2a3d4416c3208cf72893a52b19f39b9ca7f4.png"
+      "https://archive.org/download/psvitaalive-pkgi/shot_02.jpg"
     ],
     "l": [
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/mmozeiko/pkgi/releases/download/v0.05/pkgi-v0.05.vpk",
+        "u": "https://archive.org/download/psvitaalive-pkgi/pkgi%20v.0.05.vpk",
         "sz": 159126,
         "rec": true
       },
