@@ -238,6 +238,43 @@
     ]
   },
   {
+    "id": "star-swarm-vita",
+    "tid": "STSW00001",
+    "n": "Star Swarm",
+    "d": "An arcade space shooter inspired by Galaga.",
+    "ld": "Fly through themed stages, fight bosses and unlock ships in this original Vita game. The VPK includes the game data.",
+    "aids": [
+      "antaica"
+    ],
+    "cid": "games",
+    "sids": [
+      "shooter",
+      "arcade"
+    ],
+    "req": "No additional files or plugins required. Online features require Wi-Fi.",
+    "st": "Verified",
+    "v": "2.03",
+    "vd": "2026-12-16",
+    "sz": 78801982,
+    "ic": "https://archive.org/download/psvitaalive-star-swarm-vita/icon0.png",
+    "su": "https://github.com/AnTaiCa/starswarm-vita",
+    "rp": "https://github.com/AnTaiCa/starswarm-vita/releases/tag/v2.02",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/AnTaiCa/starswarm-vita/releases/download/v2.03/StarSwarm.vpk",
+        "sz": 78801982,
+        "rec": true
+      }
+    ],
+    "ss": [
+      "https://archive.org/download/psvitaalive-star-swarm-vita/shot_01.png",
+      "https://archive.org/download/psvitaalive-star-swarm-vita/shot_02.png",
+      "https://archive.org/download/psvitaalive-star-swarm-vita/shot_03.png"
+    ]
+  },
+  {
     "id": "towers-rebuilt-vita",
     "tid": "LOTR00002",
     "n": "The Towers Rebuilt",
@@ -7828,43 +7865,6 @@
     ],
     "ss": [
       "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/sonic-triple-trouble-16-bit/catalog-pic0.jpg"
-    ]
-  },
-  {
-    "id": "star-swarm-vita",
-    "tid": "STSW00001",
-    "n": "Star Swarm",
-    "d": "An arcade space shooter inspired by Galaga.",
-    "ld": "Fly through themed stages, fight bosses and unlock ships in this original Vita game. The VPK includes the game data.",
-    "aids": [
-      "antaica"
-    ],
-    "cid": "games",
-    "sids": [
-      "shooter",
-      "arcade"
-    ],
-    "req": "No additional files or plugins required. Online features require Wi-Fi.",
-    "st": "Verified",
-    "v": "2.02",
-    "vd": "2026-12-04",
-    "sz": 78843598,
-    "ic": "https://archive.org/download/psvitaalive-star-swarm-vita/icon0.png",
-    "su": "https://github.com/AnTaiCa/starswarm-vita",
-    "rp": "https://github.com/AnTaiCa/starswarm-vita/releases/tag/v2.02",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-star-swarm-vita/star-swarm-vita%20v2.02.vpk",
-        "sz": 78843598,
-        "rec": true
-      }
-    ],
-    "ss": [
-      "https://archive.org/download/psvitaalive-star-swarm-vita/shot_01.png",
-      "https://archive.org/download/psvitaalive-star-swarm-vita/shot_02.png",
-      "https://archive.org/download/psvitaalive-star-swarm-vita/shot_03.png"
     ]
   },
   {
