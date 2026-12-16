@@ -529,8 +529,8 @@ class BatchTests(unittest.TestCase):
             path = root / "apps/fmvita.json"
             path.write_text(json.dumps(release_app()), encoding="utf-8")
             (root / "scripts/archive_upload_log.csv").write_text(
-                "app_id,identifier,status,files,error,url\\n"
-                "fmvita,psvitaalive-fmvita,ok,old.vpk,,\\n", encoding="utf-8")
+                "app_id,identifier,status,files,error,url\n"
+                "fmvita,psvitaalive-fmvita,ok,old.vpk,,\n", encoding="utf-8")
             state = {"schema_version": 1, "inflight": {"fmvita": {
                 "version": "0.6.2", "filename": name,
                 "source_url": candidate()["source_url"],
@@ -566,8 +566,8 @@ class BatchTests(unittest.TestCase):
             (root / "scripts").mkdir()
             (root / "apps/fmvita.json").write_text(json.dumps(release_app()), encoding="utf-8")
             (root / "scripts/archive_upload_log.csv").write_text(
-                "app_id,identifier,status,files,error,url\\n"
-                "fmvita,psvitaalive-fmvita,ok,old.vpk,,\\n", encoding="utf-8")
+                "app_id,identifier,status,files,error,url\n"
+                "fmvita,psvitaalive-fmvita,ok,old.vpk,,\n", encoding="utf-8")
             checkpoint = {
                 "version": "0.6.2", "filename": "fmvita v0.6.2.vpk",
                 "source_url": candidate()["source_url"],
@@ -590,6 +590,55 @@ class BatchTests(unittest.TestCase):
             self.assertEqual(caught.exception.status, "VERIFYING")
             self.assertEqual(checkpoint["reconcile_checks"], 3)
             self.assertEqual(checkpoint["recovery_status"], "RETRY_READY")
+
+    def test_retry_ready_reuploads_only_the_same_checkpointed_version_and_bytes(self):
+        name = "fmvita v0.6.2.vpk"
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "apps").mkdir()
+            (root / "scripts").mkdir()
+            path = root / "apps/fmvita.json"
+            path.write_text(json.dumps(release_app()), encoding="utf-8")
+            (root / "scripts/archive_upload_log.csv").write_text(
+                "app_id,identifier,status,files,error,url\\n"
+                "fmvita,psvitaalive-fmvita,ok,old.vpk,,\\n", encoding="utf-8")
+            checkpoint = {
+                "version": "0.6.2", "filename": name,
+                "source_url": candidate()["source_url"],
+                "archive_identifier": "psvitaalive-fmvita",
+                "status": "TRANSFER_PREPARED", "size_bytes": 2071824,
+                "title_id": "FMVITA001", "sha256": "b" * 64, "md5": "a" * 32,
+                "reconcile_checks": 3, "retry_uploads": 0,
+                "recovery_status": "RETRY_READY",
+            }
+            state = {"schema_version": 1, "inflight": {"fmvita": checkpoint}}
+            md = {"metadata": {"uploader": "owner@example.test"}, "files": []}
+            uploaded = []
+            def upload(item, *_args):
+                uploaded.append((item["version"], item["source_url"]))
+                self.assertEqual(state["inflight"]["fmvita"]["retry_uploads"], 1)
+            persisted = []
+            def publish(*args, **kwargs):
+                persisted.append(json.loads(json.dumps(state)))
+            with (
+                patch("scripts.archive_backup_batch.load_policy", return_value=policy()),
+                patch("scripts.archive_backup_batch.owned_metadata", return_value=md),
+                patch("scripts.archive_backup_batch.download_source",
+                      return_value=("a" * 32, "b" * 64)) as download,
+                patch("scripts.archive_backup_batch.verify_file_metadata"),
+                patch("scripts.archive_backup_batch.verify_public_download"),
+                patch("scripts.archive_backup_batch.attempt_upload", side_effect=upload) as attempt,
+            ):
+                status, _ = run_one(
+                    root, candidate(), {}, state, ("ACCESS", "SECRET", "owner@example.test"),
+                    max_file=10 * MIB, publish=publish)
+            self.assertEqual(status, "PUBLISHED_VERIFIED")
+            self.assertEqual(uploaded, [("0.6.2", candidate()["source_url"])])
+            download.assert_called_once()
+            attempt.assert_called_once()
+            self.assertTrue(persisted)
+            self.assertEqual(persisted[0]["inflight"]["fmvita"]["retry_uploads"], 1)
+            self.assertNotIn("fmvita", state["inflight"])
 
     def test_existing_checkpoint_verifies_remote_and_publishes_without_second_put(self):
         app = release_app()
@@ -684,7 +733,7 @@ class BatchTests(unittest.TestCase):
             self.assertEqual(len(snapshots), 3)
             self.assertNotIn("fmvita", snapshots[0]["inflight"])
             self.assertEqual(snapshots[0]["superseded"]["fmvita"][old["filename"]]["recovery_status"],
-                             "NOT_VISIBLE")
+                             "SUPERSEDED_ABANDONED")
             self.assertNotIn("fmvita", state["inflight"])
             self.assertEqual(json.loads(path.read_text())["version"], "0.6.2")
 
