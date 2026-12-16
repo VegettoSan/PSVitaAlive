@@ -246,7 +246,7 @@ def verify_archive_search_vpks(identifier, entries, other_title_id, *, download=
 
 
 def first_upload_rollover(job, identity, app_id, *, now=None):
-    """Keep an uncertain first PUT reserved, but allow a different, newer VPK."""
+    """Retain every uncertain first upload while safely advancing a newer VPK."""
     saved = job.get("source_spec")
     if (job.get("status") != "CREATING" or not isinstance(saved, dict)
             or saved.get("automatic") is not True
@@ -617,8 +617,8 @@ def run_one(root, app_id, spec, creds, counts):
             staged_media = {}
             files, media = staged_files, staged_media
             existing_item = rolled_item_exists(identifier, creds[2], old_uploads, files, folder)
-            if not existing_item and choose() != identifier:
-                raise Deferred("PENDING_MANUAL", "Reserved identifier changed during rollover")
+            if not existing_item:
+                raise Deferred("WAITING_ARCHIVE", "Previous checkpoint item is not visible; no replacement item will be created")
             job = {"app_id": app_id, "identifier": identifier, "source_url": asset["url"],
                    "files": files, "media": media, "attempted": [], "status": "CREATING",
                    "created_at": now_utc(), "source_spec": dict(spec),
