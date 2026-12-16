@@ -8622,7 +8622,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/omegamix475689-bot/Tien-Len-Mien-Nam-PSVITA-/releases/download/V1.0/TienLen-V1.0.vpk",
+        "u": "https://archive.org/download/psvitaalive-southern-poker/southern-poker%20v1.0.vpk",
         "sz": 11612665,
         "rec": true
       },
@@ -25567,7 +25567,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/TheGh0stShip/Renegade-Vita-Demo/releases/download/A3.5-dev134/RenegadeVita-A3.5-dev134.vpk",
+        "u": "https://archive.org/download/psvitaalive-renegade-vita-demo/renegade-vita-demo%20A3.5-dev134--4db25024949cc0431e642ab2.vpk",
         "sz": 3604321,
         "rec": true
       }
@@ -65329,19 +65329,19 @@
     "req": "Not specified",
     "sz": 645999,
     "st": "Legacy",
-    "ic": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/27e53b470b66ab033c7f8f8cb125c0a018edc095187ebfbc3d31bc66ed20406f.png",
+    "ic": "https://archive.org/download/psvitaalive-snake/icon0.png",
     "ss": [
       "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/screenshots/c5f0867464400e02d768941712f05094c6bea282fc9519bc9ced91d89292c5ca.png",
       "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/screenshots/aa83a3dba2ad89b1cbc314bd800fd93c1e93ab4362f255ddd058a1027c26c372.png",
       "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/screenshots/84598c8624f6f1993e286d231fcb4176c088e1b41273a8cf78569e3e6e1ebef8.png",
       "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/screenshots/7b856a9b43ef12cccedcc976d63d14856dbe00311e12a493b20852f11ef3a096.png",
-      "https://www.rinnegatamante.eu/vitadb/screenshots/c5f0867464400e02d768941712f05094c6bea282fc9519bc9ced91d89292c5ca.png"
+      "https://archive.org/download/psvitaalive-snake/shot_05.png"
     ],
     "l": [
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/JJH47E/snake/releases/download/0.9/Snake.vpk",
+        "u": "https://archive.org/download/psvitaalive-snake/snake%20v.0.9.vpk",
         "sz": 645999,
         "rec": true
       },
@@ -66123,7 +66123,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Princess-of-Sleeping/PSP2-HTTP-Server/releases/download/v1.10/PSP2-HTTP-Server.vpk",
+        "u": "https://archive.org/download/psvitaalive-psp2-http-server/psp2-http-server%20v1.10.vpk",
         "rec": true
       }
     ]
