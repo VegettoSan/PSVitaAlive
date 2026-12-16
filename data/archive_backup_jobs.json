@@ -64,18 +64,6 @@
       "sha256": "5e4b54a37c2f340fb0f14abc1de27c5a879cd9dbfc2924c6257ac86595e310c7",
       "md5": "f5808142717f450ac0e488f91a634798",
       "last_checked_at": "2026-12-16T05:59:15+00:00"
-    },
-    "vitatube": {
-      "version": "2.2.0",
-      "source_url": "https://github.com/DIGP1/VitaTube/releases/download/v2.2.0/VitaTube.vpk",
-      "archive_identifier": "psvitaalive-vitatube",
-      "filename": "vitatube v2.2.0.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-16T06:05:07+00:00",
-      "size_bytes": 7649796,
-      "title_id": "VTTB00001",
-      "sha256": "4919a616c108baca4d6bae712f85087058bfa48ccdfe238cd2d002eb396e776e",
-      "md5": "d18749d420de2a549f985622c5ee0dcd"
     }
   },
   "superseded": {
