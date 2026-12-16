@@ -1,8 +1,35 @@
 {
   "app_id": "aniwatch-vita",
   "identifier": "psvitaalive-aniwatch-vita",
-  "source_url": "https://github.com/sadports102/aniwatch-vita/releases/download/V0.1.0/aniwatch.vpk",
+  "source_url": "https://github.com/sadports102/aniwatch-vita/releases/download/V0.2.0/Aniwatch-0.2.0.vpk",
   "files": {
+    "aniwatch-vita v0.2.0.vpk": {
+      "size": 21592148,
+      "md5": "250d66072b4f4c539fc0a4e3dd9d1d39",
+      "sha256": "1368cd5e17d6557a64d484937678c295eeb638adc2a6d7c9b3dda28f97e28318"
+    }
+  },
+  "media": {},
+  "attempted": [
+    "aniwatch-vita v0.2.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-16T15:02:41+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "AVWA00001",
+    "name": "Aniwatch",
+    "search_title": "Aniwatch",
+    "version": "0.2.0",
+    "repo": "sadports102/aniwatch-vita",
+    "tag": "V0.2.0",
+    "asset": "Aniwatch-0.2.0.vpk",
+    "url": "https://github.com/sadports102/aniwatch-vita/releases/download/V0.2.0/Aniwatch-0.2.0.vpk",
+    "size": 21592148,
+    "sha256": "1368cd5e17d6557a64d484937678c295eeb638adc2a6d7c9b3dda28f97e28318",
+    "creator": "sadports102"
+  },
+  "previous_first_uploads": {
     "aniwatch-vita v0.1.0.vpk": {
       "size": 3503231,
       "md5": "47f22637af67cafe7d9c803ab36c65fc",
@@ -14,25 +41,5 @@
       "sha256": "c8db30f1c04b540f46042bab93618fa59c02025322911166ec1985ee1bf2660a"
     }
   },
-  "media": {},
-  "attempted": [
-    "aniwatch-vita v0.1.0.vpk",
-    "SOURCES.txt"
-  ],
-  "status": "CREATING",
-  "created_at": "2026-12-02T04:50:49+00:00",
-  "source_spec": {
-    "automatic": true,
-    "title_id": "AVWA00001",
-    "name": "aniwatch",
-    "search_title": "aniwatch",
-    "version": "0.1.0",
-    "repo": "sadports102/aniwatch-vita",
-    "tag": "V0.1.0",
-    "asset": "aniwatch.vpk",
-    "url": "https://github.com/sadports102/aniwatch-vita/releases/download/V0.1.0/aniwatch.vpk",
-    "size": 3503231,
-    "sha256": "1809c62b2ca36a76c111a540593f0aee0f499b64a4905a9034911cf017e2b724",
-    "creator": "sadports102"
-  }
+  "existing_item": true
 }
