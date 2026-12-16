@@ -216,7 +216,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/disp06/ps-vita-recomp-demonstar/releases/download/v1.05/DemonStar-1.05.vpk",
+        "u": "https://archive.org/download/psvitaalive-demonstar-vita/demonstar-vita%20v1.05.vpk",
         "sz": 39787920,
         "rec": true
       }
@@ -716,7 +716,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/disp06/Soccer_Physics_ps_vita/releases/download/v1.02/SoccerPhysics-1.02.vpk",
+        "u": "https://archive.org/download/psvitaalive-soccer-physics/soccer-physics%20v1.02.vpk",
         "sz": 4831297,
         "rec": true
       },
@@ -3724,7 +3724,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/joyrider3774/waternet_embedded/releases/download/v1.1/Vita_Waternet.vpk",
+        "u": "https://archive.org/download/psvitaalive-waternet-embedded/waternet-embedded%20v1.1.vpk",
         "rec": true
       }
     ]
@@ -5078,7 +5078,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/WolffsRoom/VitaTuner/releases/download/v0.46.2-alpha.2/VitaTuner-Installer-v0.46.2.vpk",
+        "u": "https://archive.org/download/psvitaalive-vitatuner-installer/vitatuner-installer%20v0.46.2.vpk",
         "sz": 297504,
         "rec": true
       },
@@ -11738,7 +11738,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/sadports102/anirread-vita/releases/download/V0.1.0/aniread.vpk",
+        "u": "https://archive.org/download/psvitaalive-anirread-vita/anirread-vita%20v0.1.0.vpk",
         "rec": true
       }
     ]
