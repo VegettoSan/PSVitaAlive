@@ -13,7 +13,7 @@
   "attempted": [
     "znax-embedded v1.1.vpk"
   ],
-  "status": "CREATING",
+  "status": "PUBLISHED_VERIFIED",
   "created_at": "2026-12-16T14:41:16+00:00",
   "source_spec": {
     "automatic": true,
@@ -41,5 +41,6 @@
       "sha256": "c6883003527ffc6efc87200cbfcdf6452cd57ea819beade2ebccb18855023471"
     }
   },
-  "existing_item": true
+  "existing_item": true,
+  "completed_at": "2026-12-16T15:03:25+00:00"
 }
