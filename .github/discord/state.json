@@ -1251,6 +1251,9 @@
     "EVS000010": {
       "version": "v.1.10"
     },
+    "EXPV00001": {
+      "version": "0.6.1"
+    },
     "EXULT0042": {
       "version": "v.1.9.vita.2"
     },
@@ -3687,6 +3690,9 @@
     "SKHL18433": {
       "version": "v.1.1"
     },
+    "SKLD00001": {
+      "version": "v.0.5"
+    },
     "SKOG00001": {
       "version": "v.1.1-HENkaku"
     },
@@ -4274,6 +4280,9 @@
     },
     "USMR00001": {
       "version": "1.1"
+    },
+    "VABS00001": {
+      "version": "Beta-0.4.2"
     },
     "VAGROUTE1": {
       "version": "Alpha 0.1.0"
