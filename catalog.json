@@ -591,6 +591,49 @@
     ]
   },
   {
+    "id": "soccer-physics",
+    "tid": "SOCP00001",
+    "n": "Soccer Physics",
+    "d": "One-button soccer for two players or solo against an adaptive Nightmare CPU.",
+    "ld": "Jump and kick with one button in this PS Vita port of Otto-Ville Ojala’s Soccer Physics. Share a Vita with a friend or face the CPU in first-to-five or endless matches. Pitches, balls and goals change between rounds. Press Square in the menu to cycle through Normal, Godlike and Nightmare. Nightmare anticipates the ball’s path and saves which interception timings work best across offline matches.",
+    "aids": [
+      "disp06"
+    ],
+    "cid": "ports",
+    "sids": [
+      "sports"
+    ],
+    "req": "All game data is included in the VPK.",
+    "st": "Archive",
+    "v": "1.02",
+    "vd": "2026-12-15",
+    "sz": 4831297,
+    "ic": "https://archive.org/download/psvitaalive-soccer-physics/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-soccer-physics/shot_01.png",
+      "https://archive.org/download/psvitaalive-soccer-physics/shot_02.png"
+    ],
+    "sn": "GitHub",
+    "si": "gh:1496755901",
+    "su": "https://github.com/disp06/Soccer_Physics_ps_vita",
+    "rp": "https://github.com/disp06/Soccer_Physics_ps_vita/releases/tag/v1.02",
+    "cl": "Springier rebounds, less drag and a fix for dead bounces after player contact. Added Nightmare difficulty with predictive interceptions, quicker goalkeeper recovery and offline learning across matches.",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/disp06/Soccer_Physics_ps_vita/releases/download/v1.02/SoccerPhysics-1.02.vpk",
+        "sz": 4831297,
+        "rec": true
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/disp06/Soccer_Physics_ps_vita"
+      }
+    ]
+  },
+  {
     "id": "tinheart-vita",
     "tid": "TINH00001",
     "n": "Cafe Tin Heart",
@@ -1405,49 +1448,6 @@
     "ss": [
       "https://github.com/originalflava/psp2xmb/blob/b940d9e40ac3b4b9957a885f2ab8ca2a775932ce/docs/screenshots/xmb_settings.png",
       "https://github.com/originalflava/psp2xmb/blob/b940d9e40ac3b4b9957a885f2ab8ca2a775932ce/docs/screenshots/xmb_utilities.png"
-    ]
-  },
-  {
-    "id": "soccer-physics",
-    "tid": "SOCP00001",
-    "n": "Soccer Physics",
-    "d": "A physics-based soccer game for one or two players on a single PS Vita.",
-    "ld": "Soccer Physics is a native PS Vita port of Otto-Ville Ojala’s soccer game. Each team uses one button to jump and kick. Play against the CPU or share the screen with a second player. Matches support first-to-five and endless play, with randomized rounds that change the pitch, ball or goals.",
-    "aids": [
-      "disp06"
-    ],
-    "cid": "ports",
-    "sids": [
-      "sports"
-    ],
-    "req": "All game data is included in the VPK.",
-    "st": "Archive",
-    "v": "1.01",
-    "vd": "2026-12-14",
-    "sz": 4829620,
-    "ic": "https://archive.org/download/psvitaalive-soccer-physics/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-soccer-physics/shot_01.png",
-      "https://archive.org/download/psvitaalive-soccer-physics/shot_02.png"
-    ],
-    "sn": "GitHub",
-    "si": "gh:1496755901",
-    "su": "https://github.com/disp06/Soccer_Physics_ps_vita",
-    "rp": "https://github.com/disp06/Soccer_Physics_ps_vita/releases/tag/v1.01",
-    "cl": "Bundled all 32 runtime files in the VPK. The game loads directly from app0 without an external data folder.",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-soccer-physics/soccer-physics%20v1.01.vpk",
-        "sz": 4829620,
-        "rec": true
-      },
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/disp06/Soccer_Physics_ps_vita"
-      }
     ]
   },
   {
