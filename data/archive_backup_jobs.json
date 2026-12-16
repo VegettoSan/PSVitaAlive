@@ -77,18 +77,6 @@
       "sha256": "5e4b54a37c2f340fb0f14abc1de27c5a879cd9dbfc2924c6257ac86595e310c7",
       "md5": "f5808142717f450ac0e488f91a634798",
       "last_checked_at": "2026-12-16T00:12:16+00:00"
-    },
-    "soccer-physics": {
-      "version": "1.02",
-      "source_url": "https://github.com/disp06/Soccer_Physics_ps_vita/releases/download/v1.02/SoccerPhysics-1.02.vpk",
-      "archive_identifier": "psvitaalive-soccer-physics",
-      "filename": "soccer-physics v1.02.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-16T00:12:51+00:00",
-      "size_bytes": 4831297,
-      "title_id": "SOCP00001",
-      "sha256": "c84af6ca4ec7adcd8512de75829b51bb7bcf00210cbedce15e0edd71cb73ff0c",
-      "md5": "742276849a10fa987d031b572e5d0ec5"
     }
   },
   "superseded": {
