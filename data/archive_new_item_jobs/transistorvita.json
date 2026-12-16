@@ -35,7 +35,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/transistorvita/e851543849a7e18846a2293bae91cad90131fe61aaeb31e0c294d580936138f6.png": "shot_02.png"
   },
   "attempted": [
-    "transistorvita 0.1-prealpha -pre-release--a6c9079bdbafe187477ec3bd.vpk"
+    "transistorvita 0.1-prealpha -pre-release--a6c9079bdbafe187477ec3bd.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-16T17:15:08+00:00",
