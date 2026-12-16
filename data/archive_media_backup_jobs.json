@@ -1,18 +1,6 @@
 {
   "schema_version": 1,
   "pending": {
-    "9b19eacd2b9b2dca1615d72103827524925d668aa06663d4f41859de3ad2acf8": {
-      "app_id": "aniwatch-vita",
-      "identifier": "psvitaalive-aniwatch-vita",
-      "filename": "media_6fe5014e0a601d95eb8235cff3bf05e9a42060c6aad0beee6a36b914079d7a8f.png",
-      "source_url": "https://raw.githubusercontent.com/sadports102/aniwatch-vita/caf17f7558bb54d14e358393744941f1a557a4c4/photos/2026-12-08-092542.png",
-      "info": {
-        "size": 102376,
-        "md5": "430285ff6c1090ecb22078293bcd9fae",
-        "sha256": "6fe5014e0a601d95eb8235cff3bf05e9a42060c6aad0beee6a36b914079d7a8f"
-      },
-      "created_at": "2026-12-16T17:45:20+00:00"
-    },
     "dd377b9cca2239f6f456d27a6b2a67dc843fa6569ac3cffb6e24f30f3907befa": {
       "app_id": "aniwatch-vita",
       "identifier": "psvitaalive-aniwatch-vita",
@@ -114,6 +102,14 @@
       "source_url": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/aniwatch-vita/icon0.png",
       "sha256": "b184bfa93e455ee3554fcbd0b99c90a4b3d4d90f2ca8ab9d98b930cc625b6cf1",
       "completed_at": "2026-12-16T19:42:03+00:00"
+    },
+    "9b19eacd2b9b2dca1615d72103827524925d668aa06663d4f41859de3ad2acf8": {
+      "app_id": "aniwatch-vita",
+      "identifier": "psvitaalive-aniwatch-vita",
+      "filename": "media_6fe5014e0a601d95eb8235cff3bf05e9a42060c6aad0beee6a36b914079d7a8f.png",
+      "source_url": "https://raw.githubusercontent.com/sadports102/aniwatch-vita/caf17f7558bb54d14e358393744941f1a557a4c4/photos/2026-12-08-092542.png",
+      "sha256": "6fe5014e0a601d95eb8235cff3bf05e9a42060c6aad0beee6a36b914079d7a8f",
+      "completed_at": "2026-12-16T19:42:05+00:00"
     }
   }
 }
