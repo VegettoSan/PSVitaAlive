@@ -13,7 +13,7 @@
   "attempted": [
     "crash-woc v0.4.0-beta.vpk"
   ],
-  "status": "CREATING",
+  "status": "PUBLISHED_VERIFIED",
   "created_at": "2026-12-16T13:44:04+00:00",
   "existing_item": true,
   "source_spec": {
@@ -29,5 +29,6 @@
     "size": 4520466,
     "sha256": "10e873cd18be4ac10f94c361d37c4ebaaf15cb397413eee111071ef14613a812",
     "creator": "greencalxtal, sebaz07"
-  }
+  },
+  "completed_at": "2026-12-16T22:10:24+00:00"
 }
