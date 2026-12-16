@@ -51,6 +51,18 @@
       "sha256": "5e4b54a37c2f340fb0f14abc1de27c5a879cd9dbfc2924c6257ac86595e310c7",
       "md5": "f5808142717f450ac0e488f91a634798",
       "last_checked_at": "2026-12-16T17:18:47+00:00"
+    },
+    "vitasim": {
+      "version": "1.1.0",
+      "source_url": "https://github.com/Reyanon/VitaSim/releases/download/v1.1.0/VitaSim_v1.1.0.vpk",
+      "archive_identifier": "psvitaalive-vitasim",
+      "filename": "vitasim v1.1.0.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-16T17:22:32+00:00",
+      "size_bytes": 3673680,
+      "title_id": "SIMS00001",
+      "sha256": "126d559a44f1efb8b11ee91a3fcf648ac8a7b93c55f1d1c1dd51ed0af27b0e1f",
+      "md5": "b63859adfd757291def29497ab68ab10"
     }
   },
   "superseded": {
@@ -169,14 +181,6 @@
     }
   },
   "deferred": [
-    {
-      "app_id": "towers-rebuilt-vita",
-      "version": "1.5",
-      "source_url": "https://github.com/maxxieheart/towers-rebuilt-vita/releases/download/v1.5/LOTR.vpk",
-      "queued_at": "2026-12-15T17:26:19+00:00",
-      "last_deferred_at": "2026-12-16T17:10:09+00:00",
-      "last_status": "VERIFYING"
-    },
     {
       "app_id": "santa-s-starlight-dash",
       "version": "1.02",
