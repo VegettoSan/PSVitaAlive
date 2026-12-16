@@ -309,7 +309,9 @@ class NewItemsBatchTests(unittest.TestCase):
                  patch.object(b, "load_policy", return_value={}), patch.object(b, "policy_entry", return_value={"enabled": True}), \
                  patch.object(b, "reserved_identifiers", return_value=set()), \
                  patch.object(b.initial, "select_destination", return_value=job["identifier"]), \
-                 patch.object(b.initial, "lookup", return_value=None), \
+                 patch.object(b.initial, "lookup", return_value={"metadata": {"uploader": "o"},
+                     "files": [{"name": old_name}]}), \
+                 patch.object(b.initial, "verify_remote"), \
                  patch.object(b.initial, "catalog_search_exclusions", return_value=None), \
                  patch.object(b.initial, "transfer_batch") as transfer, \
                  patch.object(b.initial, "verify_batch"), patch.object(b, "publish"):
