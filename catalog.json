@@ -427,6 +427,46 @@
     "rp": "https://github.com/noxgp/fnaf4_ps_vita/releases/tag/v1.0.0"
   },
   {
+    "id": "glimmerdeep-psvita",
+    "tid": "GLMD00001",
+    "n": "Glimmerdeep",
+    "d": "A PlayStation Vita homebrew port of **Glimmerdeep** (16-bit top-down action roguelike), built with VitaSDK and Wiistero for cross-play online co-op with the Phaser/browser version.",
+    "ld": "A PlayStation Vita homebrew port of **Glimmerdeep** (16-bit top-down action roguelike), built with VitaSDK and Wiistero for cross-play online co-op with the Phaser/browser version.",
+    "aids": [
+      "faqro"
+    ],
+    "cid": "ports",
+    "sids": [
+      "roguelike"
+    ],
+    "req": "- PS Vita / PS TV: install glimmerdeep.vpk with VitaShell (custom firmware required).\n- Not yet tested on real hardware; online play needs Wi-Fi and the PS button (suspend) drops the room connection, so rejoin after resuming.",
+    "st": "Archive",
+    "v": "1.10.3r1",
+    "vd": "2026-12-15",
+    "sz": 8151854,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/glimmerdeep-psvita/696bf8ffa80ef1dc83ee4b844171e20b3468b2f38bd1282c6a6e0fc3e02e7bea.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/glimmerdeep-psvita/496270760cf75a643b7c47a3ea627a6004948058b793258c1ea845eb09c29fbe.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1497163910",
+    "su": "https://github.com/faqro/glimmerdeep-psvita",
+    "rp": "https://github.com/faqro/glimmerdeep-psvita/releases/tag/v1.10.3r1",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/faqro/glimmerdeep-psvita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/faqro/glimmerdeep-psvita/releases/download/v1.10.3r1/glimmerdeep-psvita.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "implosion-never-lose-hope",
     "tid": "IMPL00001",
     "n": "Implosion: Never Lose Hope",
@@ -934,6 +974,47 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-tinheart-vita/tinheart-vita%20v1.0.6.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "transistorvita",
+    "tid": "TRSV00001",
+    "n": "Transistor (port)",
+    "d": "Port a PSVITA del juego Transistor - por ahora solo esta el primer mapa de 26",
+    "ld": "Port no oficial de **Transistor** (Supergiant Games, 2014) para **PlayStation Vita**, hecho por aficionados.",
+    "aids": [
+      "botarguirix"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- no data",
+    "st": "Archive",
+    "v": "0.1-prealpha (pre-release)",
+    "vd": "2026-12-15",
+    "sz": 2222143,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/transistorvita/e325f81e4bd2324a15c20b0653bd4af07e8a554c9d75b19ca57c14ef71ef0ada.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/transistorvita/c4a26827e5f4e9e8eeb94cdc7418ac1796a7b40faadd78c9e7b8d334413245ba.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/transistorvita/e851543849a7e18846a2293bae91cad90131fe61aaeb31e0c294d580936138f6.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1496830824",
+    "su": "https://github.com/Botarguirix/TransistorVita",
+    "rp": "https://github.com/Botarguirix/TransistorVita/releases/tag/v0.1-prealpha",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Botarguirix/TransistorVita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Botarguirix/TransistorVita/releases/download/v0.1-prealpha/TransistorVita-v0.1-prealpha.vpk",
         "rec": true
       }
     ]

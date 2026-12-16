@@ -3779,6 +3779,21 @@
     "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
   },
   {
+    "id": "faqro",
+    "n": "Faraaz Jan",
+    "b": "Hey, I'm Faraaz. I am a Computer Science student at Carleton University.",
+    "av": "https://avatars.githubusercontent.com/u/17254195?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/faqro",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "fargusjunja",
     "n": "FARGUSJUNJA",
     "av": "https://github.com/rerulon.png",

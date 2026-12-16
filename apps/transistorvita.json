@@ -1,0 +1,41 @@
+{
+  "id": "transistorvita",
+  "tid": "TRSV00001",
+  "n": "Transistor (port)",
+  "d": "Port a PSVITA del juego Transistor - por ahora solo esta el primer mapa de 26",
+  "ld": "Port no oficial de **Transistor** (Supergiant Games, 2014) para **PlayStation Vita**, hecho por aficionados.",
+  "aids": [
+    "botarguirix"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- no data",
+  "st": "Archive",
+  "v": "0.1-prealpha (pre-release)",
+  "vd": "2026-12-15",
+  "sz": 2222143,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/transistorvita/e325f81e4bd2324a15c20b0653bd4af07e8a554c9d75b19ca57c14ef71ef0ada.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/transistorvita/c4a26827e5f4e9e8eeb94cdc7418ac1796a7b40faadd78c9e7b8d334413245ba.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/transistorvita/e851543849a7e18846a2293bae91cad90131fe61aaeb31e0c294d580936138f6.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1496830824",
+  "su": "https://github.com/Botarguirix/TransistorVita",
+  "rp": "https://github.com/Botarguirix/TransistorVita/releases/tag/v0.1-prealpha",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/Botarguirix/TransistorVita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/Botarguirix/TransistorVita/releases/download/v0.1-prealpha/TransistorVita-v0.1-prealpha.vpk",
+      "rec": true
+    }
+  ]
+}
