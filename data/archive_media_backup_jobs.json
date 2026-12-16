@@ -1,18 +1,6 @@
 {
   "schema_version": 1,
   "pending": {
-    "79d182cc1521e6958fe0640075e8cf7eca582d71f5c9f33bee10c3fa44f076d7": {
-      "app_id": "crash-woc",
-      "identifier": "crash-bandicoot-the-wrath-of-cortex-ps-vita-port",
-      "filename": "media_3af5152e8819677adbe76baebba051b20cae77d928bab8b071cb942215cccfac.jpg",
-      "source_url": "https://raw.githubusercontent.com/greencalxtal/crashwoc-vita/v0.3.1-beta/docs/images/hub.jpg",
-      "info": {
-        "size": 120175,
-        "md5": "177ff2356de443f809b9da5a91c09d8a",
-        "sha256": "3af5152e8819677adbe76baebba051b20cae77d928bab8b071cb942215cccfac"
-      },
-      "created_at": "2026-12-16T22:13:01+00:00"
-    },
     "5bf8e31a4b2255271605a7f376861ed2da4941d996cde5da3c50b7e8c8e9bd00": {
       "app_id": "crash-woc",
       "identifier": "crash-bandicoot-the-wrath-of-cortex-ps-vita-port",
@@ -138,6 +126,14 @@
       "source_url": "https://raw.githubusercontent.com/sadports102/aniwatch-vita/caf17f7558bb54d14e358393744941f1a557a4c4/photos/2026-12-08-092710.png",
       "sha256": "f9005ee08eb977ee8d9482ddc6a935f666869ee2fc2daf777424bc7cc602e7ea",
       "completed_at": "2026-12-16T22:12:58+00:00"
+    },
+    "79d182cc1521e6958fe0640075e8cf7eca582d71f5c9f33bee10c3fa44f076d7": {
+      "app_id": "crash-woc",
+      "identifier": "crash-bandicoot-the-wrath-of-cortex-ps-vita-port",
+      "filename": "media_3af5152e8819677adbe76baebba051b20cae77d928bab8b071cb942215cccfac.jpg",
+      "source_url": "https://raw.githubusercontent.com/greencalxtal/crashwoc-vita/v0.3.1-beta/docs/images/hub.jpg",
+      "sha256": "3af5152e8819677adbe76baebba051b20cae77d928bab8b071cb942215cccfac",
+      "completed_at": "2026-12-16T22:20:10+00:00"
     }
   }
 }
