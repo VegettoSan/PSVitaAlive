@@ -34,7 +34,7 @@
     "shot_01.png",
     "SOURCES.txt"
   ],
-  "status": "CREATING",
+  "status": "PUBLISHED_VERIFIED",
   "created_at": "2026-12-16T17:13:04+00:00",
   "source_spec": {
     "automatic": true,
@@ -49,5 +49,6 @@
     "size": 8151854,
     "sha256": "74966f5462931b88591fc4c874ad18e2d001567fe95ce4ea8a98fac6f2c8ae9a",
     "creator": "Faraaz Jan"
-  }
+  },
+  "completed_at": "2026-12-16T22:10:43+00:00"
 }

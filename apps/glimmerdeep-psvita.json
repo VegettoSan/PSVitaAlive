@@ -16,9 +16,9 @@
   "v": "1.10.3r1",
   "vd": "2026-12-15",
   "sz": 8151854,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/glimmerdeep-psvita/696bf8ffa80ef1dc83ee4b844171e20b3468b2f38bd1282c6a6e0fc3e02e7bea.png",
+  "ic": "https://archive.org/download/psvitaalive-glimmerdeep-psvita/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/glimmerdeep-psvita/496270760cf75a643b7c47a3ea627a6004948058b793258c1ea845eb09c29fbe.png"
+    "https://archive.org/download/psvitaalive-glimmerdeep-psvita/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:1497163910",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/faqro/glimmerdeep-psvita/releases/download/v1.10.3r1/glimmerdeep-psvita.vpk",
+      "u": "https://archive.org/download/psvitaalive-glimmerdeep-psvita/glimmerdeep-psvita%201.10.3r1--0b7d1cb8b4077b71abddde90.vpk",
       "rec": true
     }
   ]
