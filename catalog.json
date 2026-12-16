@@ -122,7 +122,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/devwithzachary/LinuxOnVita/releases/download/v2.0.0-BETA-6/LinuxOnVita.vpk",
+        "u": "https://archive.org/download/psvitaalive-linuxonvita/linuxonvita%20v2.0.0-BETA-6.vpk",
         "rec": true
       }
     ]
@@ -202,7 +202,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Swisha33/NFSCVita/releases/download/v0.8.1/NFSCVita.vpk",
+        "u": "https://archive.org/download/NFSCVita/nfs-carbon%20v0.8.1.vpk",
         "sz": 16047381,
         "rec": true
       },
@@ -1129,10 +1129,10 @@
     "v": "0.1-prealpha (pre-release)",
     "vd": "2026-12-15",
     "sz": 2222143,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/transistorvita/e325f81e4bd2324a15c20b0653bd4af07e8a554c9d75b19ca57c14ef71ef0ada.png",
+    "ic": "https://archive.org/download/psvitaalive-transistorvita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/transistorvita/c4a26827e5f4e9e8eeb94cdc7418ac1796a7b40faadd78c9e7b8d334413245ba.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/transistorvita/e851543849a7e18846a2293bae91cad90131fe61aaeb31e0c294d580936138f6.png"
+      "https://archive.org/download/psvitaalive-transistorvita/shot_01.png",
+      "https://archive.org/download/psvitaalive-transistorvita/shot_02.png"
     ],
     "sn": "Orbit",
     "si": "gh:1496830824",
@@ -1147,7 +1147,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Botarguirix/TransistorVita/releases/download/v0.1-prealpha/TransistorVita-v0.1-prealpha.vpk",
+        "u": "https://archive.org/download/psvitaalive-transistorvita/transistorvita%200.1-prealpha%20-pre-release--a6c9079bdbafe187477ec3bd.vpk",
         "rec": true
       }
     ]
@@ -3878,7 +3878,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/joyrider3774/rubido_embedded/releases/download/v1.1/Vita_Rubido.vpk",
+        "u": "https://archive.org/download/psvitaalive-rubido-embedded/rubido-embedded%20v1.1.vpk",
         "rec": true
       }
     ]
@@ -3918,7 +3918,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/joyrider3774/sokoban_embedded/releases/download/v1.1/Vita_Sokoban.vpk",
+        "u": "https://archive.org/download/psvitaalive-sokoban-embedded/sokoban-embedded%20v1.1.vpk",
         "rec": true
       }
     ]
@@ -5478,10 +5478,10 @@
     "v": "0.2.0",
     "vd": "2026-12-07",
     "sz": 21592148,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/aniwatch-vita/icon0.png",
+    "ic": "https://archive.org/download/psvitaalive-aniwatch-vita/media_b184bfa93e455ee3554fcbd0b99c90a4b3d4d90f2ca8ab9d98b930cc625b6cf1.png",
     "ss": [
-      "https://raw.githubusercontent.com/sadports102/aniwatch-vita/caf17f7558bb54d14e358393744941f1a557a4c4/photos/2026-12-08-092639.png",
-      "https://raw.githubusercontent.com/sadports102/aniwatch-vita/caf17f7558bb54d14e358393744941f1a557a4c4/photos/2026-12-08-092542.png",
+      "https://archive.org/download/psvitaalive-aniwatch-vita/media_1b2bacdbdf3eefe7a99f76a411be9010c77644700a58e8dc681176d998166435.png",
+      "https://archive.org/download/psvitaalive-aniwatch-vita/media_6fe5014e0a601d95eb8235cff3bf05e9a42060c6aad0beee6a36b914079d7a8f.png",
       "https://raw.githubusercontent.com/sadports102/aniwatch-vita/caf17f7558bb54d14e358393744941f1a557a4c4/photos/2026-12-08-092710.png"
     ],
     "sn": "Orbit",
@@ -22569,14 +22569,14 @@
     "v": "2.5",
     "vd": "2026-10-11",
     "sz": 1394254,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-flight-radar/7918a7a0f1323bfa5f00b529578a5d0594ab49c54f357c3170508e650a50023d.png",
+    "ic": "https://archive.org/download/psvitaalive-vita-flight-radar/icon0.png",
     "su": "https://github.com/1000660928-design/VitaFlightRadar",
     "rp": "https://github.com/1000660928-design/VitaFlightRadar/releases/tag/v2.5",
     "l": [
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/1000660928-design/VitaFlightRadar/releases/download/v2.5/VitaFlightRadar-v2.5.vpk",
+        "u": "https://archive.org/download/psvitaalive-vita-flight-radar/vita-flight-radar%20v2.5.vpk",
         "sz": 1394254,
         "rec": true
       }
