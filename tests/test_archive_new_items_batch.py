@@ -59,8 +59,8 @@ class NewItemsBatchTests(unittest.TestCase):
                 return {b.expected_filename(item): info, "SOURCES.txt": info}, {}
             with patch.object(b, "load_policy", return_value={}), \
                  patch.object(b, "policy_entry", return_value={"enabled": True}), \
-                 patch.object(b, "catalog_current_asset", return_value={
-                     "version": "1.05", "url": b.source_url(b.APPROVED["tntv"])}), \
+                 patch.object(b, "catalog_current_asset", return_value=({
+                     "version": "1.05", "url": b.source_url(b.APPROVED["tntv"])}, "catalog Download/VPK")), \
                  patch.object(b, "reserved_identifiers", return_value=set()), \
                  patch.object(b.initial, "lookup", return_value=remote), \
                  patch.object(b.initial, "require_owner"), \
