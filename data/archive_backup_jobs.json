@@ -64,18 +64,6 @@
       "sha256": "5e4b54a37c2f340fb0f14abc1de27c5a879cd9dbfc2924c6257ac86595e310c7",
       "md5": "f5808142717f450ac0e488f91a634798",
       "last_checked_at": "2026-12-16T05:59:15+00:00"
-    },
-    "asphalt-5": {
-      "version": "1.3.0",
-      "source_url": "https://github.com/MetalSyntax/Asphalt-5-Vita/releases/download/v1.3.0/asphalt5.vpk",
-      "archive_identifier": "asphalt-5-ps-vita",
-      "filename": "asphalt-5 v1.3.0.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-16T06:01:42+00:00",
-      "size_bytes": 2757096,
-      "title_id": "ASPHALT05",
-      "sha256": "56fbeaab10fe1b53f709e7ada0b6f61a8b17637b51cac023b0d4e7f00502d88d",
-      "md5": "a0c4a730ae771090434def17f4d81cfd"
     }
   },
   "superseded": {
