@@ -1,0 +1,84 @@
+{
+  "id": "american-mcgees-alice",
+  "tid": "ALICE1001",
+  "n": "American McGee's Alice",
+  "d": "Return to a twisted Wonderland in this native 960 × 544 SCE GXM PS Vita port of American McGee's Alice (2000), running up to 60 FPS with 7 languages and no libshacccg requirement.",
+  "ld": "Return to a dark, corrupted Wonderland in this unofficial native PlayStation Vita port of American McGee's Alice (2000). Version 2.0 (Title ID ALICE1001) is a ground-up C/C++ rewrite built directly on Wemino's Alice1-decomp source reconstruction, replacing the earlier Looking Glass Rust port (ALICELG01).\n\nEngineered around a custom Sony SCE GXM renderer and 3-core SMP pipeline, the port runs at the Vita's native 960 × 544 resolution at up to 60 FPS with a live 60 / 30 FPS toggle in Options and automatic 444/222/222/166 MHz clocks. All 18 vertex and fragment shaders are precompiled and embedded in eboot.bin, so neither vitaGL, vitaShaRK, nor libshacccg.suprx is required. Level loads take ~3–4 seconds (down from 20–40 seconds in v1.x), with real-time mirrors and portals, hardware fragment gamma, and preloaded burst audio.\n\nIncludes native PlayStation Vita button prompts, right-stick camera with aim-assist / L-target, cutscene skip, reliable ledge pull-up, scissored 2D dialog subtitles, a built-in GitHub auto-updater (TLS 1.2 + SHA-256 verification, toggleable in Options), and a Select-triggered 36-map Level & Difficulty Selector on the Main Menu with authentic per-chapter weapon loadouts.\n\nSupports 7 verified languages and dubs in ux0:data/Alice1/base/loc/: English, French, German, Spanish, Dutch, official Japanese (full EA Square dub, Japanese menus, and native j00font–j16font subtitles), and Russian SoftClub Cheshire28 (full dub, Cyrillic menus, font & subtitles), plus community UTF-8 / Windows-1250 / Windows-1251 / Windows-1252 fansubs and automatic PS Vita system language detection.\n\nUnofficial PS Vita port by Anezium, built on Wemino/Alice1-decomp (GNU GPL v2.0).",
+  "aids": [
+    "anezium"
+  ],
+  "cid": "ports",
+  "sids": [
+    "action",
+    "adventure",
+    "platformer",
+    "horror",
+    "source-port"
+  ],
+  "v": "2.0",
+  "vd": "2026-12-16",
+  "req": "Requires the 2011 PC edition files of American McGee's Alice. Install the VPK and choose ONE of the two identical Multi-7 servers (or stage from your own PC copy using vita/stage_data.py). No libshacccg.suprx, vitaGL, or vitaShaRK required. Allow ~2.5 GB free on ux0: when downloading and extracting psv-Alice1-data.zip (1.14 GiB) on the Vita. For manual installation, extract psv-Alice1-data.zip directly into ux0:data/ so ux0:data/Alice1/base/pak0.pk3 exists. Optional language/dub packs live in ux0:data/Alice1/base/loc/ and are selectable under Options > Game > Language (or Auto). Accept the VitaShell extended permissions prompt when installing the VPK (used by the optional native auto-updater). Installs separately from legacy Looking Glass builds (ALICELG01 / ux0:data/alice/); saves live in ux0:data/Alice1/save/. Back up ux0:data/Alice1/save/ before removing game data.",
+  "sz": 4714689,
+  "st": "Verified",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/Anezium/American-McGees-Alice-PSVita-Port/releases/download/v2.0/AmericanMcGeesAlice.vpk",
+      "sz": 4714689,
+      "rec": true
+    },
+    {
+      "t": "Game Files",
+      "n": "Multi-7 (ATM.rip)",
+      "u": "https://atm.rip/4fdccdd011e0c9fb07e6707abbc484e3.zip",
+      "sz": 1195065959,
+      "xp": "ux0:data/",
+      "ips": [
+        "Alice1"
+      ]
+    },
+    {
+      "t": "Game Files",
+      "n": "Multi-7 (Linx)",
+      "u": "https://linx.sny.sh/selif/psv-alice1-data.zip",
+      "sz": 1195065959,
+      "xp": "ux0:data/",
+      "ips": [
+        "Alice1"
+      ]
+    },
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/Anezium/American-McGees-Alice-PSVita-Port"
+    },
+    {
+      "t": "Documentation",
+      "n": "Installation & file checksums",
+      "u": "https://github.com/Anezium/American-McGees-Alice-PSVita-Port/blob/v2.0/INSTALL-CHECK.md"
+    },
+    {
+      "t": "Other",
+      "n": "PC Data Staging Script (stage_data.py)",
+      "u": "https://github.com/Anezium/American-McGees-Alice-PSVita-Port/blob/v2.0/vita/stage_data.py"
+    },
+    {
+      "t": "Issues",
+      "n": "Report a bug",
+      "u": "https://github.com/Anezium/American-McGees-Alice-PSVita-Port/issues"
+    }
+  ],
+  "ic": "https://raw.githubusercontent.com/Anezium/American-McGees-Alice-PSVita-Port/main/media/livearea-icon.png",
+  "ss": [
+    "https://raw.githubusercontent.com/Anezium/American-McGees-Alice-PSVita-Port/main/media/screenshot-01-fortress-of-doors.png",
+    "https://raw.githubusercontent.com/Anezium/American-McGees-Alice-PSVita-Port/main/media/screenshot-03-about-face-mirror.png",
+    "https://raw.githubusercontent.com/Anezium/American-McGees-Alice-PSVita-Port/main/media/screenshot-04-royal-grounds-combat.png",
+    "https://raw.githubusercontent.com/Anezium/American-McGees-Alice-PSVita-Port/main/media/screenshot-05-pool-of-tears.png",
+    "https://raw.githubusercontent.com/Anezium/American-McGees-Alice-PSVita-Port/main/media/screenshot-06-level-select.png"
+  ],
+  "sn": "GitHub",
+  "su": "https://github.com/Anezium/American-McGees-Alice-PSVita-Port",
+  "rp": "https://github.com/Anezium/American-McGees-Alice-PSVita-Port/releases/tag/v2.0",
+  "cl": "v2.0 native SCE GXM rewrite (ALICE1001) replacing the v1.x Looking Glass Rust port (ALICELG01). Native 960 × 544 up to 60 FPS with live 60/30 FPS toggle, ~3–4 s map loads, zero libshacccg.suprx requirement, hardware gamma, real-time mirrors/portals, native PS Vita auto-updater, Select-triggered 36-map Level & Difficulty Selector, and 7 verified languages/dubs (EN, FR, DE, ES, NL, official JP with native j00font–j16font subtitles, and RU SoftClub Cheshire28) plus community fansub support."
+}
