@@ -1,5 +1,112 @@
 [
   {
+    "id": "asphalt-5",
+    "tid": "ASPHALT05",
+    "n": "Asphalt 5",
+    "d": "Native PS Vita wrapper/port of Asphalt 5, originally published by Gameloft for Android, built on soloader-boilerplate.",
+    "ld": "Asphalt 5 is Gameloft's arcade racing game, originally released for Android as Asphalt-5-HD-v3.4.1.apk. This port runs the compiled native library (libasphalt5.so) from the Android release directly on the PS Vita's ARM Cortex-A9 processor, using a dynamic loader (soloader) and an Android environment emulation layer (FalsoJNI), with vitaGL providing the GLES 1.1 fixed-function rendering backend.\n\n- PsVitaAlive -",
+    "aids": [
+      "metalsyntax"
+    ],
+    "cid": "ports",
+    "sids": [
+      "arcade",
+      "racing"
+    ],
+    "v": "1.3.0",
+    "vd": "2026-12-16",
+    "req": "- kubridge and FdFix installed as kernel plugins (ur0:tai/config.txt under *KERNEL).\n- libshacccg.suprx installed in ur0:data/.",
+    "sz": 2757096,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/MetalSyntax/Asphalt-5-Vita/releases/download/v1.3.0/asphalt5.vpk",
+        "sz": 2757096,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/asphalt-5-ps-vita/Game%20Files.zip",
+        "sz": 166199296,
+        "xp": "ux0:data/",
+        "ips": [
+          "asphalt5"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/MetalSyntax/Asphalt-5-Vita"
+      }
+    ],
+    "ic": "https://archive.org/download/asphalt-5-ps-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/asphalt-5-ps-vita/shot0.png"
+    ]
+  },
+  {
+    "id": "nfs-carbon",
+    "tid": "NFSCVITA0",
+    "n": "NFS Carbon",
+    "d": "Need for Speed Carbon, on the PS Vita",
+    "ld": "Need for Speed Carbon (PC v1.4) on the PS Vita: static recompilation of your own NFSC.exe with a sceGxm renderer. Unofficial fan port.",
+    "aids": [
+      "swisha33"
+    ],
+    "cid": "ports",
+    "sids": [
+      "racing",
+      "simulation",
+      "source-port"
+    ],
+    "v": "0.8.0",
+    "vd": "2026-12-16",
+    "req": "- PS Vita with HENkaku / Ensō and VitaShell\n- About 5.5 GB free on the memory card\n- CapUnlocker is strongly recommended: it lets the port use the Vita's fourth CPU core.",
+    "sz": 16083071,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Swisha33/NFSCVita/releases/download/v0.8.0/NFSCVita.vpk",
+        "sz": 16083071,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/NFSCVita/Game%20Files%20for%20PSVA.zip",
+        "sz": 4187593114,
+        "xp": "ux0:data/",
+        "ips": [
+          "NFSCVITA"
+        ]
+      },
+      {
+        "t": "Plugin",
+        "n": "CapUnlocker 1.4 (Recommended)",
+        "u": "https://archive.org/download/plugins-ps-vita/CapUnlocker.skprx",
+        "sz": 5222,
+        "xp": "ur0:tai/",
+        "sec": "*KERNEL",
+        "ln": "ur0:tai/CapUnlocker.skprx",
+        "rq": false
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/Swisha33/NFSCVita"
+      }
+    ],
+    "ic": "https://archive.org/download/NFSCVita/icon0.png",
+    "ss": [
+      "https://archive.org/download/NFSCVita/shot0.png"
+    ]
+  },
+  {
     "id": "vitaforge",
     "tid": "VITAFORGE",
     "n": "VitaForge",
@@ -499,6 +606,66 @@
     ]
   },
   {
+    "id": "nfs-underground-2",
+    "tid": "NFSU2VITA",
+    "n": "NFS Underground 2",
+    "d": "Need for Speed Underground 2 port for the PS VITA",
+    "ld": "A fan project that enables you to play your own PC copy of Need For Speed Underground 2 (Version 1.2) on your PS VITA.",
+    "aids": [
+      "danos-x5"
+    ],
+    "cid": "ports",
+    "sids": [
+      "racing",
+      "simulation",
+      "strategy",
+      "source-port"
+    ],
+    "v": "0.9.8",
+    "vd": "2026-12-15",
+    "req": "- PS Vita with HENkaku / Ensō and VitaShell\n- About 2.5 GB free on the memory card\n- CapUnlocker is recommended: it lets the port use the Vita's fourth CPU core.\n- PSVshell is optional but recommended in this playtest state: overclocking the CPU to 500 MHz with it increases performance.",
+    "sz": 13731019,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/danos-x5/NFSUG2_VITA/releases/download/v0.9.8/NFSU2VITA.vpk",
+        "sz": 13731019,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/NFSUG2_VITA/Game%20Files%20for%20PSVA.zip",
+        "sz": 2899102925,
+        "xp": "ux0:data/",
+        "ips": [
+          "NeedForSpeedUnderground2"
+        ]
+      },
+      {
+        "t": "Plugin",
+        "n": "CapUnlocker 1.4 (Recommended)",
+        "u": "https://archive.org/download/plugins-ps-vita/CapUnlocker.skprx",
+        "sz": 5837,
+        "xp": "ur0:tai/",
+        "sec": "*KERNEL",
+        "ln": "ur0:tai/CapUnlocker.skprx",
+        "rq": false
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/danos-x5/NFSUG2_VITA"
+      }
+    ],
+    "ic": "https://archive.org/download/NFSUG2_VITA/icon0.png",
+    "ss": [
+      "https://archive.org/download/NFSUG2_VITA/shot0.png"
+    ]
+  },
+  {
     "id": "nfs3",
     "tid": "NFS300001",
     "n": "Need for Speed III: Hot Pursuit",
@@ -650,17 +817,17 @@
       "strategy",
       "source-port"
     ],
-    "v": "00.91-alpha",
+    "v": "1.0.1",
     "vd": "2026-12-15",
     "req": "- No Data",
-    "sz": 947823,
+    "sz": 948661,
     "st": "Verified",
     "l": [
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://archive.org/download/ShotgunKing2Vita/shotgunk2vita%20v00.91-alpha.vpk",
-        "sz": 947823,
+        "u": "https://github.com/Botarguirix/ShotgunK2Vita/releases/download/v1.0.1/ShotgunKing2Vita-steam.vpk",
+        "sz": 948661,
         "rec": true
       },
       {
@@ -808,6 +975,46 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-vita-dot-hack-imoq/vita-dot-hack-imoq%20v0.0.5.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "vitatube",
+    "tid": "VTTB00001",
+    "n": "VitaTube",
+    "d": "Unofficial YouTube homebrew client for PS Vita written in C, featuring video & live stream playback via libmpv/FFmpeg, search, and touch controls.",
+    "ld": "Un cliente homebrew de YouTube para PlayStation Vita escrito en C. Permite explorar tendencias, realizar búsquedas con sugerencias en vivo y reproducir tanto videos bajo demanda como transmisiones en directo directamente en la consola mediante `libmpv` y `FFmpeg` acelerados por GXM sobre `vita2d`.",
+    "aids": [
+      "digp1"
+    ],
+    "cid": "media",
+    "sids": [
+      "video-player"
+    ],
+    "req": "- no data",
+    "st": "Archive",
+    "v": "2.2.0",
+    "vd": "2026-12-15",
+    "sz": 7649796,
+    "ic": "https://archive.org/download/psvitaalive-vitatube/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-vitatube/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1454638217",
+    "su": "https://github.com/DIGP1/VitaTube",
+    "rp": "https://github.com/DIGP1/VitaTube/releases/tag/v1.0.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/DIGP1/VitaTube"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/DIGP1/VitaTube/releases/download/v2.2.0/VitaTube.vpk",
         "rec": true
       }
     ]
@@ -3293,65 +3500,6 @@
     ]
   },
   {
-    "id": "nfs-carbon",
-    "tid": "NFSCVITA0",
-    "n": "NFS Carbon",
-    "d": "Need for Speed Carbon, on the PS Vita",
-    "ld": "Need for Speed Carbon (PC v1.4) on the PS Vita: static recompilation of your own NFSC.exe with a sceGxm renderer. Unofficial fan port.",
-    "aids": [
-      "swisha33"
-    ],
-    "cid": "ports",
-    "sids": [
-      "racing",
-      "simulation",
-      "source-port"
-    ],
-    "v": "0.7.1",
-    "vd": "2026-12-11",
-    "req": "- PS Vita with HENkaku / Ensō and VitaShell\n- About 5.5 GB free on the memory card\n- CapUnlocker is strongly recommended: it lets the port use the Vita's fourth CPU core.",
-    "sz": 16300488,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://github.com/Swisha33/NFSCVita/releases/download/v0.7.1/NFSCVita.vpk",
-        "sz": 16300488,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/NFSCVita/Game%20Files%20for%20PSVA.zip",
-        "sz": 4187593114,
-        "xp": "ux0:data/",
-        "ips": [
-          "NFSCVITA"
-        ]
-      },
-      {
-        "t": "Plugin",
-        "n": "CapUnlocker 1.4 (Recommended)",
-        "u": "https://archive.org/download/plugins-ps-vita/CapUnlocker.skprx",
-        "sz": 5222,
-        "xp": "ur0:tai/",
-        "sec": "*KERNEL",
-        "ln": "ur0:tai/CapUnlocker.skprx",
-        "rq": false
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/Swisha33/NFSCVita"
-      }
-    ],
-    "ic": "https://archive.org/download/NFSCVita/icon0.png",
-    "ss": [
-      "https://archive.org/download/NFSCVita/shot0.png"
-    ]
-  },
-  {
     "id": "oz",
     "tid": "OZ0000001",
     "n": "Castle of Illusion",
@@ -4302,66 +4450,6 @@
         "u": "https://github.com/dadcapgamer/Mixtape/releases/download/v0.9.2/Mixtape.vpk",
         "rec": true
       }
-    ]
-  },
-  {
-    "id": "nfs-underground-2",
-    "tid": "NFSU2VITA",
-    "n": "NFS Underground 2",
-    "d": "Need for Speed Underground 2 port for the PS VITA",
-    "ld": "A fan project that enables you to play your own PC copy of Need For Speed Underground 2 (Version 1.2) on your PS VITA.",
-    "aids": [
-      "danos-x5"
-    ],
-    "cid": "ports",
-    "sids": [
-      "racing",
-      "simulation",
-      "strategy",
-      "source-port"
-    ],
-    "v": "0.9.7",
-    "vd": "2026-12-09",
-    "req": "- PS Vita with HENkaku / Ensō and VitaShell\n- About 2.5 GB free on the memory card\n- CapUnlocker is recommended: it lets the port use the Vita's fourth CPU core.\n- PSVshell is optional but recommended in this playtest state: overclocking the CPU to 500 MHz with it increases performance.",
-    "sz": 13057169,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/NFSUG2_VITA/nfs-underground-2%20v0.9.7.vpk",
-        "sz": 13057169,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/NFSUG2_VITA/Game%20Files%20for%20PSVA.zip",
-        "sz": 2899102925,
-        "xp": "ux0:data/",
-        "ips": [
-          "NeedForSpeedUnderground2"
-        ]
-      },
-      {
-        "t": "Plugin",
-        "n": "CapUnlocker 1.4 (Recommended)",
-        "u": "https://archive.org/download/plugins-ps-vita/CapUnlocker.skprx",
-        "sz": 5837,
-        "xp": "ur0:tai/",
-        "sec": "*KERNEL",
-        "ln": "ur0:tai/CapUnlocker.skprx",
-        "rq": false
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/danos-x5/NFSUG2_VITA"
-      }
-    ],
-    "ic": "https://archive.org/download/NFSUG2_VITA/icon0.png",
-    "ss": [
-      "https://archive.org/download/NFSUG2_VITA/shot0.png"
     ]
   },
   {
@@ -7055,46 +7143,6 @@
       "https://raw.githubusercontent.com/originalflava/vitaflux/main/docs/2026-12-04-020101.png"
     ],
     "rp": "https://github.com/originalflava/vitaflux/releases/tag/v0.0.5"
-  },
-  {
-    "id": "vitatube",
-    "tid": "VTTB00001",
-    "n": "VitaTube",
-    "d": "Unofficial YouTube homebrew client for PS Vita written in C, featuring video & live stream playback via libmpv/FFmpeg, search, and touch controls.",
-    "ld": "Un cliente homebrew de YouTube para PlayStation Vita escrito en C. Permite explorar tendencias, realizar búsquedas con sugerencias en vivo y reproducir tanto videos bajo demanda como transmisiones en directo directamente en la consola mediante `libmpv` y `FFmpeg` acelerados por GXM sobre `vita2d`.",
-    "aids": [
-      "digp1"
-    ],
-    "cid": "media",
-    "sids": [
-      "video-player"
-    ],
-    "req": "- no data",
-    "st": "Archive",
-    "v": "2.1.0",
-    "vd": "2026-12-06",
-    "sz": 7620389,
-    "ic": "https://archive.org/download/psvitaalive-vitatube/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-vitatube/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1454638217",
-    "su": "https://github.com/DIGP1/VitaTube",
-    "rp": "https://github.com/DIGP1/VitaTube/releases/tag/v1.0.0",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/DIGP1/VitaTube"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-vitatube/vitatube%20v2.1.0.vpk",
-        "rec": true
-      }
-    ]
   },
   {
     "id": "dbz-infinite-world-vita",
@@ -24256,54 +24304,6 @@
       "https://i.ibb.co/xtj82jRB/2026-12-13-202428-027994.png",
       "https://i.ibb.co/nqnfS4fF/2026-12-13-202932-733057.png",
       "https://i.ibb.co/TDb1yCCP/2026-12-13-202120-165602.png"
-    ]
-  },
-  {
-    "id": "asphalt-5",
-    "tid": "ASPHALT05",
-    "n": "Asphalt 5",
-    "d": "Native PS Vita wrapper/port of Asphalt 5, originally published by Gameloft for Android, built on soloader-boilerplate.",
-    "ld": "Asphalt 5 is Gameloft's arcade racing game, originally released for Android as Asphalt-5-HD-v3.4.1.apk. This port runs the compiled native library (libasphalt5.so) from the Android release directly on the PS Vita's ARM Cortex-A9 processor, using a dynamic loader (soloader) and an Android environment emulation layer (FalsoJNI), with vitaGL providing the GLES 1.1 fixed-function rendering backend.\n\n- PsVitaAlive -",
-    "aids": [
-      "metalsyntax"
-    ],
-    "cid": "ports",
-    "sids": [
-      "arcade",
-      "racing"
-    ],
-    "v": "1.2.0",
-    "vd": "2026-09-28",
-    "req": "- kubridge and FdFix installed as kernel plugins (ur0:tai/config.txt under *KERNEL).\n- libshacccg.suprx installed in ur0:data/.",
-    "sz": 1992294,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/asphalt-5-ps-vita/asphalt5%20v1.2.0.vpk",
-        "sz": 1992294,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/asphalt-5-ps-vita/Game%20Files.zip",
-        "sz": 166199296,
-        "xp": "ux0:data/",
-        "ips": [
-          "asphalt5"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/MetalSyntax/Asphalt-5-Vita"
-      }
-    ],
-    "ic": "https://archive.org/download/asphalt-5-ps-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/asphalt-5-ps-vita/shot0.png"
     ]
   },
   {
