@@ -62,7 +62,8 @@
       "size_bytes": 78801982,
       "title_id": "STSW00001",
       "sha256": "17b0f75c3868f79007322c489e9e34e10ed23bf9e042643dd5e4aa12c4d7c661",
-      "md5": "423799d02041b97c397d425af20175b7"
+      "md5": "423799d02041b97c397d425af20175b7",
+      "last_checked_at": "2026-12-16T21:38:54+00:00"
     }
   },
   "superseded": {
@@ -204,6 +205,22 @@
       "queued_at": "2026-12-15T17:26:11+00:00",
       "last_deferred_at": "2026-12-16T21:38:36+00:00",
       "last_status": "VERIFYING"
+    },
+    {
+      "app_id": "star-swarm-vita",
+      "version": "2.03",
+      "source_url": "https://github.com/AnTaiCa/starswarm-vita/releases/download/v2.03/StarSwarm.vpk",
+      "queued_at": "2026-12-16T21:38:54+00:00",
+      "last_deferred_at": "2026-12-16T21:38:54+00:00",
+      "last_status": "UPLOAD_RESULT_UNCERTAIN"
+    },
+    {
+      "app_id": "fear-and-hunger",
+      "version": "0.8.5",
+      "source_url": "https://github.com/sweetpalma/fear-and-hunger-vita/releases/download/v0.8.5/funger.vpk",
+      "queued_at": "2026-12-16T21:38:54+00:00",
+      "last_deferred_at": "2026-12-16T21:38:54+00:00",
+      "last_status": "BATCH_INTERRUPTED"
     }
   ]
 }
