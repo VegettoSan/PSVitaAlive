@@ -7144,6 +7144,21 @@
     "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
   },
   {
+    "id": "liujianhang0712-afk",
+    "n": "LK.Alerdate",
+    "b": "Developer",
+    "av": "https://avatars.githubusercontent.com/u/294433981?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/liujianhang0712-afk",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "lkclip",
     "n": "lkclip",
     "av": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png",
@@ -10901,6 +10916,21 @@
         "t": "Other",
         "n": "Buscar autor",
         "u": "https://github.com/search?q=SG57&type=users",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
+    "id": "shadowkingpsv",
+    "n": "ShadowKingPSV",
+    "b": "Developer",
+    "av": "https://avatars.githubusercontent.com/u/367843500?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/ShadowKingPSV",
         "rec": true
       }
     ],
