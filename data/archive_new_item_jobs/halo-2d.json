@@ -41,7 +41,7 @@
     "shot_05.jpg",
     "SOURCES.txt"
   ],
-  "status": "CREATING",
+  "status": "PUBLISHED_VERIFIED",
   "created_at": "2026-12-15T17:28:07+00:00",
   "source_spec": {
     "automatic": true,
@@ -56,5 +56,6 @@
     "size": 52679023,
     "sha256": "d617c16c86d09d01c8d93fe745227923ec22857d382c20f83a00c7d802a24b33",
     "creator": "VegettoSanDev"
-  }
+  },
+  "completed_at": "2026-12-16T13:40:38+00:00"
 }
