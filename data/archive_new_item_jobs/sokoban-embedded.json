@@ -1,8 +1,35 @@
 {
   "app_id": "sokoban-embedded",
   "identifier": "psvitaalive-sokoban-embedded",
-  "source_url": "https://github.com/joyrider3774/sokoban_embedded/releases/download/v1.0/Vita_Sokoban.vpk",
+  "source_url": "https://github.com/joyrider3774/sokoban_embedded/releases/download/v1.1/Vita_Sokoban.vpk",
   "files": {
+    "sokoban-embedded v1.1.vpk": {
+      "size": 140968,
+      "md5": "cedaf63ad963c057253fc3ffef0bcaed",
+      "sha256": "df7eda641bc3d1d52741d7aa62d324f53dbf6f7b6e0e65c49fe719da9afab723"
+    }
+  },
+  "media": {},
+  "attempted": [
+    "sokoban-embedded v1.1.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-16T14:51:45+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "JOYR00006",
+    "name": "Sokoban",
+    "search_title": "Sokoban",
+    "version": "1.1",
+    "repo": "joyrider3774/sokoban_embedded",
+    "tag": "v1.1",
+    "asset": "Vita_Sokoban.vpk",
+    "url": "https://github.com/joyrider3774/sokoban_embedded/releases/download/v1.1/Vita_Sokoban.vpk",
+    "size": 140968,
+    "sha256": "df7eda641bc3d1d52741d7aa62d324f53dbf6f7b6e0e65c49fe719da9afab723",
+    "creator": "Willems Davy"
+  },
+  "previous_first_uploads": {
     "sokoban-embedded v1.0.vpk": {
       "size": 140973,
       "md5": "9d81aa598b0b5ab5c149f2056e4d281c",
@@ -14,25 +41,5 @@
       "sha256": "c8ea83b531372592d1c105aa2fa957d372ec70b6b7288c29e621841126ef33a3"
     }
   },
-  "media": {},
-  "attempted": [
-    "sokoban-embedded v1.0.vpk",
-    "SOURCES.txt"
-  ],
-  "status": "CREATING",
-  "created_at": "2026-12-02T06:12:51+00:00",
-  "source_spec": {
-    "automatic": true,
-    "title_id": "JOYR00006",
-    "name": "Sokoban",
-    "search_title": "Sokoban",
-    "version": "1.0",
-    "repo": "joyrider3774/sokoban_embedded",
-    "tag": "v1.0",
-    "asset": "Vita_Sokoban.vpk",
-    "url": "https://github.com/joyrider3774/sokoban_embedded/releases/download/v1.0/Vita_Sokoban.vpk",
-    "size": 140973,
-    "sha256": "c793d08203fee7f09c4c40d1fc4f496b314c7b963e3ae3d68532fd1f3a95ef3e",
-    "creator": "Willems Davy"
-  }
+  "existing_item": true
 }
