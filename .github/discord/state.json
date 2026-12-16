@@ -675,6 +675,9 @@
     "CAST00011": {
       "version": "v.1.0"
     },
+    "CATLADY01": {
+      "version": "0.2"
+    },
     "CATS11111": {
       "version": "v.1.0"
     },
@@ -2255,6 +2258,9 @@
     },
     "MAXP00000": {
       "version": "r4"
+    },
+    "MBWB00001": {
+      "version": "1.0"
     },
     "MC2V00001": {
       "version": "1.0"
