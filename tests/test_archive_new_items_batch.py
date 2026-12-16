@@ -44,6 +44,43 @@ class NewItemsBatchTests(unittest.TestCase):
         self.assertFalse(b.source_artwork("https://github.com/other/stk-code/releases/download/vita-1.0/screenshot-1.png", s))
         self.assertFalse(b.source_artwork("https://github.com/edgarlugo/stk-code/releases/download/vita-1.0/game.zip", s))
 
+    def test_reuses_owned_game_files_item_for_missing_vpk(self):
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            (root / "apps").mkdir()
+            app = self.app("tntv")
+            app["links"].append({"type": "Game Files", "name": "Game Files",
+                                 "url": "https://archive.org/download/psvitaalive-tntv/Game%20Files.zip"})
+            (root / "apps" / "tntv.json").write_text(json.dumps(app), encoding="utf-8")
+            counts = Counter({"NTET00001": 1})
+            remote = {"metadata": {"uploader": "owner@example.org"}, "files": []}
+            info = {"size": 123, "md5": "b" * 32, "sha256": "a" * 64}
+            def fake_stage(current_app, item, folder, spec, root):
+                return {b.expected_filename(item): info, "SOURCES.txt": info}, {}
+            with patch.object(b, "load_policy", return_value={}), \
+                 patch.object(b, "policy_entry", return_value={"enabled": True}), \
+                 patch.object(b, "catalog_current_asset", return_value={
+                     "version": "1.05", "url": b.source_url(b.APPROVED["tntv"])}), \
+                 patch.object(b, "reserved_identifiers", return_value=set()), \
+                 patch.object(b.initial, "lookup", return_value=remote), \
+                 patch.object(b.initial, "require_owner"), \
+                 patch.object(b.initial, "existing_file", return_value=None), \
+                 patch.object(b, "stage", side_effect=fake_stage), \
+                 patch.object(b, "checkpoint"), \
+                 patch.object(b.initial, "transfer_batch") as transfer, \
+                 patch.object(b.initial, "verify_batch"), \
+                 patch.object(b, "publish"), \
+                 patch("scripts.archive_zip_publication.pending_creation", return_value=False), \
+                 patch.object(b.initial, "select_destination") as select:
+                outcome = b.run_one(root, "tntv", b.APPROVED["tntv"],
+                                    ("access", "secret", "owner@example.org"), counts)
+            self.assertEqual(outcome, "PUBLISHED_VERIFIED")
+            self.assertEqual(transfer.call_args.args[2], "psvitaalive-tntv")
+            self.assertEqual(set(transfer.call_args.args[3]), {b.expected_filename({
+                "app_id": "tntv", "version": "1.05"})})
+            self.assertTrue(transfer.call_args.kwargs["existing_item"])
+            select.assert_not_called()
+
     def test_duplicate_title_id_blocks(self):
         s = b.APPROVED["tntv"]
         with self.assertRaises(Deferred):
