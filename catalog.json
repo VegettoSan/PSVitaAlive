@@ -48,6 +48,137 @@
     ]
   },
   {
+    "id": "brewstorevita",
+    "tid": "BREWSVITA",
+    "n": "BrewStore",
+    "d": "A homebrew store front-end for the PlayStation Vita that browses the Brewology catalog directly on the console.",
+    "ld": "A homebrew store front-end for the PlayStation Vita that browses the Brewology catalog directly on the console.",
+    "aids": [
+      "theherogac"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "homebrew-store"
+    ],
+    "req": "- no data",
+    "st": "Archive",
+    "v": "1.08",
+    "vd": "2026-12-16",
+    "sz": 5727429,
+    "ic": "https://archive.org/download/psvitaalive-brewstorevita/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-brewstorevita/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1478153895",
+    "su": "https://github.com/theheroGAC/BrewStoreVita",
+    "rp": "https://github.com/theheroGAC/BrewStoreVita/releases/tag/1.02",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/theheroGAC/BrewStoreVita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/theheroGAC/BrewStoreVita/releases/download/1.08/BrewStoreVita.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "linuxonvita",
+    "tid": "LNXONVITA",
+    "n": "LinuxOnVita",
+    "d": "Linux... on the PS Vita!",
+    "ld": "A complete distribution, automated build environment, and handheld userland for running **Linux 6.12** on hacked PlayStation Vita consoles (HENlo / HENkaku / Ensō 3.60 & 3.65).",
+    "aids": [
+      "devwithzachary"
+    ],
+    "cid": "demos",
+    "sids": [
+      "proof-of-concept"
+    ],
+    "req": "- Recommended (VPK only): Download LinuxOnVita.vpk, install it via VitaShell, and launch LinuxOnVita to automatically deploy ux0:/linux/ and boot Linux.\n- Custom Firmware: Any PS Vita (1000 OLED, 2000 Slim, or PlayStation TV) running 3.60 or 3.65 with HENkaku / Ensō (see vita.hacks.guide (https://vita.hacks.guide)).\n- Open Settings -> HENkaku Settings -> check Enable Unsafe Homebrew [✓]. If unchecked, the loader plugin will fail with error 0x8002D003.\n- Supported Storage (SD2Vita or Internal eMMC):\n- No Sony memory card required! Linux boot files and runtime storage can be installed directly to your SD2Vita (ux0:) or internal system storage (ur0:).\n- Note on Sony Memory Cards: The proprietary Sony memory card interface (MSIF) cannot be detected or accessed by Linux at runtime. You do not need an official Sony memory card to install or boot Linux.\n- > Kernel Plugin Compatibility - Read Before Installing\n- > LinuxOnVita is developed and tested on a PS Vita 1000 (OLED) running 3.65 Ensō with no additional plugins or mods installed. Behaviour on other configurations is not guaranteed.\n- > Several users have reported boot loops on return to VitaOS after running Linux when USB streaming, storage remapping, or other kernel-level plugins are active. Known problematic plugins include:\n- > - VitaUSBStream (and related streaming plugins)\n- > - Any other KERNEL section plugin that hooks USB, storage, or partition remapping\n- > These plugins re-initialise hardware at startup. Because the baremetal loader reconfigures the MSIF memory card controller and USB subsystem directly during Linux boot, some plugins can encounter unexpected hardware state on the return reboot and crash.",
+    "st": "Archive",
+    "v": "2.0.0-BETA-6",
+    "vd": "2026-12-16",
+    "sz": 22197541,
+    "ic": "https://archive.org/download/psvitaalive-linuxonvita/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-linuxonvita/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1380273847",
+    "su": "https://github.com/devwithzachary/LinuxOnVita",
+    "rp": "https://github.com/devwithzachary/LinuxOnVita/releases/tag/1.6.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/devwithzachary/LinuxOnVita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/devwithzachary/LinuxOnVita/releases/download/v2.0.0-BETA-6/LinuxOnVita.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "mkxp-z-vita",
+    "tid": "HARDRPG01",
+    "n": "HardRPG",
+    "d": "HardRPG: play RPG Maker XP, VX, VX Ace, 2000 and 2003 games on PS Vita.",
+    "ld": "Copy your games to the Vita and play them from a game library with covers. XP, VX and VX Ace games run natively on mkxp-z-vita, this repository's Vita port of mkxp-z. RPG Maker 2000 and 2003 games run on the EasyRPG Player that comes built in. RPG Maker Dante 98 and Dante 98 II games (the PC-98 RPG Makers) run natively on a built-in port of OpenDT. It is free, open source homebrew for any Vita with HENkaku or Ensō.",
+    "aids": [
+      "asukate"
+    ],
+    "cid": "ports",
+    "sids": [
+      "rpg"
+    ],
+    "req": "- Copy each game's folder into ux0:/data/hardrpg/games/.\n- Copy everything inside app/ to ux0:/data/hardrpg/rtp/Standard/.\n- Copy everything inside app/ to ux0:/data/hardrpg/rtp/RPGVX/.\n- Copy everything inside app/ to ux0:/data/hardrpg/rtp/RPGVXAce/.\n- Copy everything inside RTP2000/ to ux0:/data/hardrpg/rtp/2000/.\n- Copy everything inside RTP2003/ to ux0:/data/hardrpg/rtp/2003/.\n- start. The copy is kept in ux0:/data/hardrpg/rescue/ and never replaces your\n- [Original game fonts](#original-game-fonts) to use your own copy.\n- Optional EasyRPG TestGame 2000: playable RPG Maker test rooms, not a full campaign. The sample appears in HardRPG after installing the Game Files. Use your own copies for other games.",
+    "st": "Archive",
+    "v": "0.7.5-alpha",
+    "vd": "2026-12-16",
+    "sz": 45653103,
+    "ic": "https://archive.org/download/psvitaalive-mkxp-z-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-mkxp-z-vita/shot_01.png",
+      "https://archive.org/download/psvitaalive-mkxp-z-vita/shot_02.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1400262917",
+    "su": "https://github.com/Asukate/mkxp-z-vita",
+    "rp": "https://github.com/Asukate/mkxp-z-vita/releases/tag/v0.6.1-alpha",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Asukate/mkxp-z-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Asukate/mkxp-z-vita/releases/download/v0.7.5-alpha/HardRPG-0.7.5.vpk",
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files (EasyRPG Test Demo)",
+        "u": "https://archive.org/download/psvitaalive-mkxp-z-vita/Game%20Files%20for%20PSVA.zip",
+        "sz": 36400559,
+        "xp": "ux0:data/",
+        "ips": [
+          "hardrpg/games/PSVitaAlive - EasyRPG TestGame 2000"
+        ]
+      }
+    ]
+  },
+  {
     "id": "nfs-carbon",
     "tid": "NFSCVITA0",
     "n": "NFS Carbon",
@@ -62,17 +193,17 @@
       "simulation",
       "source-port"
     ],
-    "v": "0.8.0",
+    "v": "0.8.1",
     "vd": "2026-12-16",
     "req": "- PS Vita with HENkaku / Ensō and VitaShell\n- About 5.5 GB free on the memory card\n- CapUnlocker is strongly recommended: it lets the port use the Vita's fourth CPU core.",
-    "sz": 16083071,
+    "sz": 16047381,
     "st": "Verified",
     "l": [
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://archive.org/download/NFSCVita/nfs-carbon%20v0.8.0.vpk",
-        "sz": 16083071,
+        "u": "https://github.com/Swisha33/NFSCVita/releases/download/v0.8.1/NFSCVita.vpk",
+        "sz": 16047381,
         "rec": true
       },
       {
@@ -104,6 +235,88 @@
     "ic": "https://archive.org/download/NFSCVita/icon0.png",
     "ss": [
       "https://archive.org/download/NFSCVita/shot0.png"
+    ]
+  },
+  {
+    "id": "towers-rebuilt-vita",
+    "tid": "LOTR00002",
+    "n": "The Towers Rebuilt",
+    "d": "Unofficial readable C rewrite of LOTR: The Two Towers, ported to the PS Vita from XBOX",
+    "ld": "An unofficial, non-commercial port of *The Lord of the Rings: The Two Towers* (2002) to the PS Vita**. The game's code has been rewritten by hand as readable C, function by function, using the PS2 and Xbox releases as references. The Vita runs the rewritten game natively, with its own renderer, sound mixer and controls. It is not an emulator, and it is not a recompilation.",
+    "aids": [
+      "maxxieheart"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- This download contains no game data. You need your own copy of the game (USA retail; the Xbox disc, and the PS2 disc for the Vita's button pictures) and the steps in the README (https://github.com/maxxieheart/towers-rebuilt-vita#download) to extract it and copy it to your Vita.\n- A trophy pack with 22 trophies and its own icons (needs the NoTrpDrm plugin)\n- No game data and no original code are in this repository. You need your own, legally\n- videos and texts from files you extract from your own disc. Please don't ask for game files\n- with its own icons: still no game data. You still need your own discs and the steps below,\n- Install the downloaded LOTR.vpk and copy for-vita\\lotr into ux0:data (step 3 below).\n- To install it, add CapUnlocker.skprx under KERNEL in ur0:tai/config.txt and reboot.\n- Copy for-vita\\LOTR.vpk to ux0: and the folder for-vita\\lotr into ux0:data.\n- In VitaShell, highlight ux0:LOTR.vpk, press CROSS and choose Install.",
+    "st": "Archive",
+    "v": "1.8",
+    "vd": "2026-12-16",
+    "sz": 9343484,
+    "ic": "https://archive.org/download/psvitaalive-towers-rebuilt-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-towers-rebuilt-vita/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1485837702",
+    "su": "https://github.com/maxxieheart/towers-rebuilt-vita",
+    "rp": "https://github.com/maxxieheart/towers-rebuilt-vita/releases/tag/v1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/maxxieheart/towers-rebuilt-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/maxxieheart/towers-rebuilt-vita/releases/download/v1.8/LOTR.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "vitasim",
+    "tid": "SIMS00001",
+    "n": "VitaSim",
+    "d": "The Sims Legacy Collection for PS Vita",
+    "ld": "VitaSim is a new engine, written from scratch for the PS Vita, that plays The Sims (2000) from the files of your own copy of The Sims Legacy Collection. It aims to look and behave as closely as possible to the original PC game.",
+    "aids": [
+      "reyanon"
+    ],
+    "cid": "ports",
+    "sids": [
+      "engine-port",
+      "simulation"
+    ],
+    "req": "- Custom objects, skins, walls and floors (CC) go into ux0:data/vitasim/Downloads/, as on the PC: copy your PC game's\n- bin). To bring a family over, copy its .FAM file into ux0:data/vitasim/UserData/Import/ (or from the PC's\n- You can also install the new VPK with VitaShell. Your saves and settings stay in ux0:data/vitasim/.",
+    "st": "Archive",
+    "v": "1.1.0",
+    "vd": "2026-12-16",
+    "sz": 3673680,
+    "ic": "https://archive.org/download/psvitaalive-vitasim/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-vitasim/shot_01.png",
+      "https://archive.org/download/psvitaalive-vitasim/shot_02.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1462745727",
+    "su": "https://github.com/Reyanon/VitaSim",
+    "rp": "https://github.com/Reyanon/VitaSim/releases/tag/v0.18.58",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Reyanon/VitaSim"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Reyanon/VitaSim/releases/download/v1.1.0/VitaSim_v1.1.0.vpk",
+        "rec": true
+      }
     ]
   },
   {
@@ -161,46 +374,6 @@
     "su": "https://github.com/josephinoo/vitaForge",
     "rp": "https://github.com/josephinoo/vitaForge/releases",
     "ua": "2026-08-13T15:34:48.323857+00:00"
-  },
-  {
-    "id": "brewstorevita",
-    "tid": "BREWSVITA",
-    "n": "BrewStore",
-    "d": "A homebrew store front-end for the PlayStation Vita that browses the Brewology catalog directly on the console.",
-    "ld": "A homebrew store front-end for the PlayStation Vita that browses the Brewology catalog directly on the console.",
-    "aids": [
-      "theherogac"
-    ],
-    "cid": "utilities",
-    "sids": [
-      "homebrew-store"
-    ],
-    "req": "- no data",
-    "st": "Archive",
-    "v": "1.07",
-    "vd": "2026-12-15",
-    "sz": 5723965,
-    "ic": "https://archive.org/download/psvitaalive-brewstorevita/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-brewstorevita/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1478153895",
-    "su": "https://github.com/theheroGAC/BrewStoreVita",
-    "rp": "https://github.com/theheroGAC/BrewStoreVita/releases/tag/1.02",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/theheroGAC/BrewStoreVita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-brewstorevita/brewstorevita%20v1.07.vpk",
-        "rec": true
-      }
-    ]
   },
   {
     "id": "conker-s-bad-fur-day",
@@ -518,46 +691,6 @@
       "https://archive.org/download/implosion-never-lose-hope-ps-vita/shot2.png",
       "https://archive.org/download/implosion-never-lose-hope-ps-vita/shot3.png",
       "https://archive.org/download/implosion-never-lose-hope-ps-vita/shot4.png"
-    ]
-  },
-  {
-    "id": "linuxonvita",
-    "tid": "LNXONVITA",
-    "n": "LinuxOnVita",
-    "d": "Linux... on the PS Vita!",
-    "ld": "A complete distribution, automated build environment, and handheld userland for running **Linux 6.12** on hacked PlayStation Vita consoles (HENlo / HENkaku / Ensō 3.60 & 3.65).",
-    "aids": [
-      "devwithzachary"
-    ],
-    "cid": "demos",
-    "sids": [
-      "proof-of-concept"
-    ],
-    "req": "- Recommended (VPK only): Download LinuxOnVita.vpk, install it via VitaShell, and launch LinuxOnVita to automatically deploy ux0:/linux/ and boot Linux.\n- Custom Firmware: Any PS Vita (1000 OLED, 2000 Slim, or PlayStation TV) running 3.60 or 3.65 with HENkaku / Ensō (see vita.hacks.guide (https://vita.hacks.guide)).\n- Open Settings -> HENkaku Settings -> check Enable Unsafe Homebrew [✓]. If unchecked, the loader plugin will fail with error 0x8002D003.\n- Supported Storage (SD2Vita or Internal eMMC):\n- No Sony memory card required! Linux boot files and runtime storage can be installed directly to your SD2Vita (ux0:) or internal system storage (ur0:).\n- Note on Sony Memory Cards: The proprietary Sony memory card interface (MSIF) cannot be detected or accessed by Linux at runtime. You do not need an official Sony memory card to install or boot Linux.\n- > Kernel Plugin Compatibility - Read Before Installing\n- > LinuxOnVita is developed and tested on a PS Vita 1000 (OLED) running 3.65 Ensō with no additional plugins or mods installed. Behaviour on other configurations is not guaranteed.\n- > Several users have reported boot loops on return to VitaOS after running Linux when USB streaming, storage remapping, or other kernel-level plugins are active. Known problematic plugins include:\n- > - VitaUSBStream (and related streaming plugins)\n- > - Any other KERNEL section plugin that hooks USB, storage, or partition remapping\n- > These plugins re-initialise hardware at startup. Because the baremetal loader reconfigures the MSIF memory card controller and USB subsystem directly during Linux boot, some plugins can encounter unexpected hardware state on the return reboot and crash.",
-    "st": "Archive",
-    "v": "2.0.0-BETA-4",
-    "vd": "2026-12-15",
-    "sz": 27936286,
-    "ic": "https://archive.org/download/psvitaalive-linuxonvita/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-linuxonvita/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1380273847",
-    "su": "https://github.com/devwithzachary/LinuxOnVita",
-    "rp": "https://github.com/devwithzachary/LinuxOnVita/releases/tag/1.6.0",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/devwithzachary/LinuxOnVita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-linuxonvita/linuxonvita%20v2.0.0-BETA-4.vpk",
-        "rec": true
-      }
     ]
   },
   {
@@ -2447,46 +2580,6 @@
     ]
   },
   {
-    "id": "towers-rebuilt-vita",
-    "tid": "LOTR00002",
-    "n": "The Towers Rebuilt",
-    "d": "Unofficial readable C rewrite of LOTR: The Two Towers, ported to the PS Vita from XBOX",
-    "ld": "An unofficial, non-commercial port of *The Lord of the Rings: The Two Towers* (2002) to the PS Vita**. The game's code has been rewritten by hand as readable C, function by function, using the PS2 and Xbox releases as references. The Vita runs the rewritten game natively, with its own renderer, sound mixer and controls. It is not an emulator, and it is not a recompilation.",
-    "aids": [
-      "maxxieheart"
-    ],
-    "cid": "ports",
-    "sids": [
-      "other"
-    ],
-    "req": "- This download contains no game data. You need your own copy of the game (USA retail; the Xbox disc, and the PS2 disc for the Vita's button pictures) and the steps in the README (https://github.com/maxxieheart/towers-rebuilt-vita#download) to extract it and copy it to your Vita.\n- A trophy pack with 22 trophies and its own icons (needs the NoTrpDrm plugin)\n- No game data and no original code are in this repository. You need your own, legally\n- videos and texts from files you extract from your own disc. Please don't ask for game files\n- with its own icons: still no game data. You still need your own discs and the steps below,\n- Install the downloaded LOTR.vpk and copy for-vita\\lotr into ux0:data (step 3 below).\n- To install it, add CapUnlocker.skprx under KERNEL in ur0:tai/config.txt and reboot.\n- Copy for-vita\\LOTR.vpk to ux0: and the folder for-vita\\lotr into ux0:data.\n- In VitaShell, highlight ux0:LOTR.vpk, press CROSS and choose Install.",
-    "st": "Archive",
-    "v": "1.5",
-    "vd": "2026-12-13",
-    "sz": 9340986,
-    "ic": "https://archive.org/download/psvitaalive-towers-rebuilt-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-towers-rebuilt-vita/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1485837702",
-    "su": "https://github.com/maxxieheart/towers-rebuilt-vita",
-    "rp": "https://github.com/maxxieheart/towers-rebuilt-vita/releases/tag/v1.0",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/maxxieheart/towers-rebuilt-vita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://github.com/maxxieheart/towers-rebuilt-vita/releases/download/v1.5/LOTR.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
     "id": "vita-return-to-launcher",
     "tid": "RTLCONFIG",
     "n": "Return to Launcher",
@@ -2564,48 +2657,6 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://github.com/OtterGamingGH/VitaGDPS-1p0/releases/download/VitaGDPS-1p0/VitaGDPS-1p0.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
-    "id": "vitasim",
-    "tid": "SIMS00001",
-    "n": "VitaSim",
-    "d": "The Sims Legacy Collection for PS Vita",
-    "ld": "VitaSim is a new engine, written from scratch for the PS Vita, that plays The Sims (2000) from the files of your own copy of The Sims Legacy Collection. It aims to look and behave as closely as possible to the original PC game.",
-    "aids": [
-      "reyanon"
-    ],
-    "cid": "ports",
-    "sids": [
-      "engine-port",
-      "simulation"
-    ],
-    "req": "- Custom objects, skins, walls and floors (CC) go into ux0:data/vitasim/Downloads/, as on the PC: copy your PC game's\n- bin). To bring a family over, copy its .FAM file into ux0:data/vitasim/UserData/Import/ (or from the PC's\n- You can also install the new VPK with VitaShell. Your saves and settings stay in ux0:data/vitasim/.",
-    "st": "Archive",
-    "v": "1.0.0",
-    "vd": "2026-12-13",
-    "sz": 3627566,
-    "ic": "https://archive.org/download/psvitaalive-vitasim/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-vitasim/shot_01.png",
-      "https://archive.org/download/psvitaalive-vitasim/shot_02.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1462745727",
-    "su": "https://github.com/Reyanon/VitaSim",
-    "rp": "https://github.com/Reyanon/VitaSim/releases/tag/v0.18.58",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/Reyanon/VitaSim"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-vitasim/vitasim%20v1.0.0.vpk",
         "rec": true
       }
     ]
@@ -3492,7 +3543,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/joyrider3774/mazethingie_embedded/releases/download/v1.1/Vita_Mazethingie.vpk",
+        "u": "https://archive.org/download/psvitaalive-mazethingie-embedded/mazethingie-embedded%20v1.1.vpk",
         "rec": true
       }
     ]
@@ -3691,7 +3742,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/joyrider3774/puzzleland_embedded/releases/download/v1.1/Vita_Puzzleland.vpk",
+        "u": "https://archive.org/download/psvitaalive-puzzleland-embedded/puzzleland-embedded%20v1.1.vpk",
         "rec": true
       }
     ]
@@ -5873,57 +5924,6 @@
     "ss": [
       "https://archive.org/download/kingdom-hearts-recoded-khrc00001/shot0.png",
       "https://archive.org/download/kingdom-hearts-recoded-khrc00001/shot1.png"
-    ]
-  },
-  {
-    "id": "mkxp-z-vita",
-    "tid": "HARDRPG01",
-    "n": "HardRPG",
-    "d": "HardRPG: play RPG Maker XP, VX, VX Ace, 2000 and 2003 games on PS Vita.",
-    "ld": "Copy your games to the Vita and play them from a game library with covers. XP, VX and VX Ace games run natively on mkxp-z-vita, this repository's Vita port of mkxp-z. RPG Maker 2000 and 2003 games run on the EasyRPG Player that comes built in. RPG Maker Dante 98 and Dante 98 II games (the PC-98 RPG Makers) run natively on a built-in port of OpenDT. It is free, open source homebrew for any Vita with HENkaku or Ensō.",
-    "aids": [
-      "asukate"
-    ],
-    "cid": "ports",
-    "sids": [
-      "rpg"
-    ],
-    "req": "- Copy each game's folder into ux0:/data/hardrpg/games/.\n- Copy everything inside app/ to ux0:/data/hardrpg/rtp/Standard/.\n- Copy everything inside app/ to ux0:/data/hardrpg/rtp/RPGVX/.\n- Copy everything inside app/ to ux0:/data/hardrpg/rtp/RPGVXAce/.\n- Copy everything inside RTP2000/ to ux0:/data/hardrpg/rtp/2000/.\n- Copy everything inside RTP2003/ to ux0:/data/hardrpg/rtp/2003/.\n- start. The copy is kept in ux0:/data/hardrpg/rescue/ and never replaces your\n- [Original game fonts](#original-game-fonts) to use your own copy.\n- Optional EasyRPG TestGame 2000: playable RPG Maker test rooms, not a full campaign. The sample appears in HardRPG after installing the Game Files. Use your own copies for other games.",
-    "st": "Archive",
-    "v": "0.7.0-alpha",
-    "vd": "2026-12-07",
-    "sz": 43101054,
-    "ic": "https://archive.org/download/psvitaalive-mkxp-z-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-mkxp-z-vita/shot_01.png",
-      "https://archive.org/download/psvitaalive-mkxp-z-vita/shot_02.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1400262917",
-    "su": "https://github.com/Asukate/mkxp-z-vita",
-    "rp": "https://github.com/Asukate/mkxp-z-vita/releases/tag/v0.6.1-alpha",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/Asukate/mkxp-z-vita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-mkxp-z-vita/mkxp-z-vita%20v0.7.0-alpha.vpk",
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files (EasyRPG Test Demo)",
-        "u": "https://archive.org/download/psvitaalive-mkxp-z-vita/Game%20Files%20for%20PSVA.zip",
-        "sz": 36400559,
-        "xp": "ux0:data/",
-        "ips": [
-          "hardrpg/games/PSVitaAlive - EasyRPG TestGame 2000"
-        ]
-      }
     ]
   },
   {
@@ -54969,7 +54969,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Rinnegatamante/Pekka-Kana-2-Vita/releases/download/v.1.0/Pekka2.vpk",
+        "u": "https://archive.org/download/psvitaalive-pekka-kana-2-vita/pekka-kana-2-vita%20v.1.0.vpk",
         "sz": 1761732,
         "rec": true
       },
