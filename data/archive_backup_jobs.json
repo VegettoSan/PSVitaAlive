@@ -24,7 +24,7 @@
       "title_id": "VTRP00001",
       "sha256": "fad470c9d06a52f0efbec1bc0f463b099cdc30b871d08a14db5b09ab1369360c",
       "md5": "05543cd109e15263499130f76006fbc0",
-      "last_checked_at": "2026-12-16T17:18:55+00:00"
+      "last_checked_at": "2026-12-16T19:40:21+00:00"
     },
     "phantasy-star-zero": {
       "version": "0.9.2",
@@ -37,7 +37,7 @@
       "title_id": "PSZD00001",
       "sha256": "e5e53fdf632635d63482732e4020c8b96b3e5cfb0c0b60656deb7318e251fdcb",
       "md5": "e609e1a580d1fd1dcce6f4bbffa997ad",
-      "last_checked_at": "2026-12-16T17:18:55+00:00"
+      "last_checked_at": "2026-12-16T19:40:21+00:00"
     },
     "santa-s-starlight-dash": {
       "version": "1.02",
@@ -50,20 +50,7 @@
       "title_id": "SNTA00001",
       "sha256": "5e4b54a37c2f340fb0f14abc1de27c5a879cd9dbfc2924c6257ac86595e310c7",
       "md5": "f5808142717f450ac0e488f91a634798",
-      "last_checked_at": "2026-12-16T17:18:47+00:00"
-    },
-    "nfs-carbon": {
-      "version": "0.8.1",
-      "source_url": "https://github.com/Swisha33/NFSCVita/releases/download/v0.8.1/NFSCVita.vpk",
-      "archive_identifier": "NFSCVita",
-      "filename": "nfs-carbon v0.8.1.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-16T17:25:21+00:00",
-      "size_bytes": 16047381,
-      "title_id": "NFSCVITA0",
-      "sha256": "316b23095bf80f2118f8efd41e9b3a52782ed89706159609b0ee4fa1f1ae25b1",
-      "md5": "12b72e6a95d552873d81b0ed96bb4fa6",
-      "last_checked_at": "2026-12-16T17:26:39+00:00"
+      "last_checked_at": "2026-12-16T19:40:13+00:00"
     },
     "linuxonvita": {
       "version": "2.0.0-BETA-6",
@@ -196,30 +183,6 @@
   },
   "deferred": [
     {
-      "app_id": "santa-s-starlight-dash",
-      "version": "1.02",
-      "source_url": "https://github.com/theheroGAC/Santa-s-Starlight-Dash/releases/download/1.02/SantaStarlightDash.vpk",
-      "queued_at": "2026-12-15T17:25:53+00:00",
-      "last_deferred_at": "2026-12-16T17:18:47+00:00",
-      "last_status": "VERIFYING"
-    },
-    {
-      "app_id": "vitatrophy",
-      "version": "0.3.0",
-      "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
-      "queued_at": "2026-12-15T17:26:02+00:00",
-      "last_deferred_at": "2026-12-16T17:18:55+00:00",
-      "last_status": "WAITING_SOURCE"
-    },
-    {
-      "app_id": "phantasy-star-zero",
-      "version": "0.9.2",
-      "source_url": "https://github.com/kion-dgl/psz-decomp/releases/download/v0.9.2/psz-decomp-v0.9.2-vita.vpk",
-      "queued_at": "2026-12-15T17:26:11+00:00",
-      "last_deferred_at": "2026-12-16T17:18:55+00:00",
-      "last_status": "VERIFYING"
-    },
-    {
       "app_id": "nfs-carbon",
       "version": "0.8.1",
       "source_url": "https://github.com/Swisha33/NFSCVita/releases/download/v0.8.1/NFSCVita.vpk",
@@ -233,6 +196,30 @@
       "source_url": "https://github.com/devwithzachary/LinuxOnVita/releases/download/v2.0.0-BETA-6/LinuxOnVita.vpk",
       "queued_at": "2026-12-16T17:29:41+00:00",
       "last_deferred_at": "2026-12-16T17:29:41+00:00",
+      "last_status": "VERIFYING"
+    },
+    {
+      "app_id": "santa-s-starlight-dash",
+      "version": "1.02",
+      "source_url": "https://github.com/theheroGAC/Santa-s-Starlight-Dash/releases/download/1.02/SantaStarlightDash.vpk",
+      "queued_at": "2026-12-15T17:25:53+00:00",
+      "last_deferred_at": "2026-12-16T19:40:13+00:00",
+      "last_status": "VERIFYING"
+    },
+    {
+      "app_id": "vitatrophy",
+      "version": "0.3.0",
+      "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
+      "queued_at": "2026-12-15T17:26:02+00:00",
+      "last_deferred_at": "2026-12-16T19:40:21+00:00",
+      "last_status": "WAITING_SOURCE"
+    },
+    {
+      "app_id": "phantasy-star-zero",
+      "version": "0.9.2",
+      "source_url": "https://github.com/kion-dgl/psz-decomp/releases/download/v0.9.2/psz-decomp-v0.9.2-vita.vpk",
+      "queued_at": "2026-12-15T17:26:11+00:00",
+      "last_deferred_at": "2026-12-16T19:40:21+00:00",
       "last_status": "VERIFYING"
     }
   ]
