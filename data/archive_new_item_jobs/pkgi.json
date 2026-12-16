@@ -29,7 +29,8 @@
     "https://www.rinnegatamante.eu/vitadb/screenshots/50b7fb19aff9d881ef507103d90c2a3d4416c3208cf72893a52b19f39b9ca7f4.png": "shot_02.jpg"
   },
   "attempted": [
-    "pkgi v.0.05.vpk"
+    "pkgi v.0.05.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-15T17:18:12+00:00",
