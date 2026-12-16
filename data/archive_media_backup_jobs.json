@@ -1,6 +1,19 @@
 {
   "schema_version": 1,
-  "pending": {},
+  "pending": {
+    "79d182cc1521e6958fe0640075e8cf7eca582d71f5c9f33bee10c3fa44f076d7": {
+      "app_id": "crash-woc",
+      "identifier": "crash-bandicoot-the-wrath-of-cortex-ps-vita-port",
+      "filename": "media_3af5152e8819677adbe76baebba051b20cae77d928bab8b071cb942215cccfac.jpg",
+      "source_url": "https://raw.githubusercontent.com/greencalxtal/crashwoc-vita/v0.3.1-beta/docs/images/hub.jpg",
+      "info": {
+        "size": 120175,
+        "md5": "177ff2356de443f809b9da5a91c09d8a",
+        "sha256": "3af5152e8819677adbe76baebba051b20cae77d928bab8b071cb942215cccfac"
+      },
+      "created_at": "2026-12-16T22:13:01+00:00"
+    }
+  },
   "completed": {
     "e47bea4d6998a23afd7ae2a479d192a5a78929993c1c68676fe5e5d77ebbcbfe": {
       "app_id": "crosscraft-classic",
