@@ -12,17 +12,17 @@
     "strategy",
     "source-port"
   ],
-  "v": "00.91-alpha",
+  "v": "1.0.1",
   "vd": "2026-12-15",
   "req": "- No Data",
-  "sz": 947823,
+  "sz": 948661,
   "st": "Verified",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/ShotgunKing2Vita/shotgunk2vita%20v00.91-alpha.vpk",
-      "sz": 947823,
+      "u": "https://github.com/Botarguirix/ShotgunK2Vita/releases/download/v1.0.1/ShotgunKing2Vita-steam.vpk",
+      "sz": 948661,
       "rec": true
     },
     {

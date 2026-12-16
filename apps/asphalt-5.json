@@ -12,17 +12,17 @@
     "arcade",
     "racing"
   ],
-  "v": "1.2.0",
-  "vd": "2026-09-28",
+  "v": "1.3.0",
+  "vd": "2026-12-16",
   "req": "- kubridge and FdFix installed as kernel plugins (ur0:tai/config.txt under *KERNEL).\n- libshacccg.suprx installed in ur0:data/.",
-  "sz": 1992294,
+  "sz": 2757096,
   "st": "Verified",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/asphalt-5-ps-vita/asphalt5%20v1.2.0.vpk",
-      "sz": 1992294,
+      "u": "https://github.com/MetalSyntax/Asphalt-5-Vita/releases/download/v1.3.0/asphalt5.vpk",
+      "sz": 2757096,
       "rec": true
     },
     {
