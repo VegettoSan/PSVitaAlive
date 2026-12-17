@@ -16,9 +16,9 @@
   "v": "0.4.4",
   "vd": "2026-12-17",
   "sz": 5950013,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nova-launcher/309f092cd9dd84037a701b518e3503bc24811b420346a07b93d528f4e78d34f3.png",
+  "ic": "https://archive.org/download/psvitaalive-nova-launcher-nova00001/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nova-launcher/5572b1dd2c087433d985724f7466bad556fe0a1eef70d5e2820a91195716db1c.png"
+    "https://archive.org/download/psvitaalive-nova-launcher-nova00001/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:1496936322",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/michaeldev9910/Nova-Launcher/releases/download/v0.4.4/Nova.vpk",
+      "u": "https://archive.org/download/psvitaalive-nova-launcher-nova00001/nova-launcher%20v0.4.4.vpk",
       "rec": true
     }
   ]
