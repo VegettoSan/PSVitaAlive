@@ -13505,6 +13505,21 @@
     "ic": "https://avatars.githubusercontent.com/u/75732633?v=4"
   },
   {
+    "id": "zenaror",
+    "n": "Zenaror",
+    "av": "https://avatars.githubusercontent.com/u/23667886?v=4",
+    "b": "Developer",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/zenaror",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "zenoarrows",
     "n": "ZenoArrows",
     "av": "https://avatars.githubusercontent.com/u/129334871?v=4",
