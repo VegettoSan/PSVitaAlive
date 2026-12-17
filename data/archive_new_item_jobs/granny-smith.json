@@ -1,0 +1,56 @@
+{
+  "app_id": "granny-smith",
+  "identifier": "psvitaalive-granny-smith-grsm00001",
+  "source_url": "https://github.com/PKpro4/granny-smith/releases/download/v0.1.0/granny_smith_vita.vpk",
+  "files": {
+    "granny-smith v0.1.0-preview.vpk": {
+      "size": 986437,
+      "md5": "d0d3cd4d65f4ce2decfb3bd66270db3e",
+      "sha256": "228d58f6ada9c4b8702d9d8d3484707db365b9d4cce102a92b67ba0e1d549475"
+    },
+    "icon0.png": {
+      "size": 9712,
+      "md5": "82dff957c4551c57448e4c9c5c78e250",
+      "sha256": "2812ff327316f3f221a15c67b229bd5695aabfd170e994fa86d7c6a9737c46b5"
+    },
+    "shot_01.png": {
+      "size": 151640,
+      "md5": "17b17435fbe1eafe82cfac525a07a275",
+      "sha256": "d3a2cbee093f71c9f3540cee71c29a4bdabc34c561a4899d839240ec33d76ef4"
+    },
+    "shot_02.png": {
+      "size": 119811,
+      "md5": "b86839009db04c9780c5a063e184878b",
+      "sha256": "05be46487c72df544db9b9fea82de5d66e8cf6e23c022fcba965e4c267e2af46"
+    },
+    "SOURCES.txt": {
+      "size": 817,
+      "md5": "a7186af6bb37c7b0cd5a56e21c3cfbfe",
+      "sha256": "1ad4cb4e66d76d7019adfc63ef8c51caa5618fd6ddd009fd12ebeb08b815283f"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/granny-smith/2812ff327316f3f221a15c67b229bd5695aabfd170e994fa86d7c6a9737c46b5.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/granny-smith/d3a2cbee093f71c9f3540cee71c29a4bdabc34c561a4899d839240ec33d76ef4.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/granny-smith/05be46487c72df544db9b9fea82de5d66e8cf6e23c022fcba965e4c267e2af46.png": "shot_02.png"
+  },
+  "attempted": [
+    "granny-smith v0.1.0-preview.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-17T18:32:40+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "GRSM00001",
+    "name": "Granny Smith",
+    "search_title": "Granny Smith",
+    "version": "0.1.0-preview",
+    "repo": "PKpro4/granny-smith",
+    "tag": "v0.1.0",
+    "asset": "granny_smith_vita.vpk",
+    "url": "https://github.com/PKpro4/granny-smith/releases/download/v0.1.0/granny_smith_vita.vpk",
+    "size": 986437,
+    "sha256": "228d58f6ada9c4b8702d9d8d3484707db365b9d4cce102a92b67ba0e1d549475",
+    "creator": "PKpro4"
+  }
+}
