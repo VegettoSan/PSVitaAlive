@@ -53,7 +53,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/horizon-launcher/f62859f9c92a9d26e7ce1a89348dcd20e586b7558e8c356dfe9179198c72fce1.png": "shot_05.png"
   },
   "attempted": [
-    "horizon-launcher v0.8.5.vpk"
+    "horizon-launcher v0.8.5.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-17T05:52:09+00:00",
