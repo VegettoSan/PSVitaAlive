@@ -176,8 +176,8 @@ def artwork_download_url(url, spec):
     return None
 
 
-def validate_vpk_title(path, expected):
-    """Read the bounded SFO without extracting or executing any archive entry."""
+def read_vpk_title_id(path):
+    """Read and validate the embedded Title ID without extracting archive entries."""
     try:
         with zipfile.ZipFile(path) as z:
             if z.namelist().count("sce_sys/param.sfo") != 1 or z.namelist().count("eboot.bin") != 1:
@@ -206,10 +206,17 @@ def validate_vpk_title(path, expected):
             if fmt != 0x0204 or not 1 <= length <= maximum or values + offset + length > len(data):
                 raise ValueError()
             ids.append(data[values+offset:values+offset+length].rstrip(b"\x00").decode("ascii"))
-        if len(ids) != 1 or ids[0].upper() != expected.upper():
+        if (len(ids) != 1
+                or not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9._-]{0,31}", ids[0])):
             raise ValueError()
+        return ids[0]
     except (ValueError, UnicodeError, struct.error, OSError, RuntimeError, zipfile.BadZipFile, NotImplementedError):
         raise Deferred("PENDING_MANUAL", "VPK Title ID/structure does not match canonical record") from None
+
+
+def validate_vpk_title(path, expected):
+    if read_vpk_title_id(path).upper() != expected.upper():
+        raise Deferred("PENDING_MANUAL", "VPK Title ID/structure does not match canonical record")
 
 
 def verify_archive_search_vpks(identifier, entries, other_title_id, *, download=None):
@@ -219,6 +226,11 @@ def verify_archive_search_vpks(identifier, entries, other_title_id, *, download=
     per_file = 32 * 1024 * 1024
     if not 1 <= len(entries) <= 8:
         return False
+    different_target = other_title_id.startswith("!different:")
+    expected_title_id = other_title_id.split(":", 1)[1] if different_target else other_title_id
+    if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9._-]{0,31}", expected_title_id):
+        return False
+    observed_title_ids = set()
     files = {}
     for row in entries:
         name, size, md5 = row.get("name"), str(row.get("size")), row.get("md5")
@@ -239,10 +251,18 @@ def verify_archive_search_vpks(identifier, entries, other_title_id, *, download=
                                                 archive=True, deadline=deadline)
                 if (got_size, got_md5) != (size, md5):
                     return False
-                validate_vpk_title(local, other_title_id)
+                actual_title_id = read_vpk_title_id(local).upper()
+                if different_target:
+                    if actual_title_id == expected_title_id.upper():
+                        return False
+                    observed_title_ids.add(actual_title_id)
+                elif actual_title_id != expected_title_id.upper():
+                    return False
     except (Deferred, OSError):
         return False
-    return True
+    # A multi-version item is considered one distinct package only when all
+    # of its VPKs agree on the same non-target Title ID.
+    return not different_target or len(observed_title_ids) == 1
 
 
 def first_upload_rollover(job, identity, app_id, *, now=None):
