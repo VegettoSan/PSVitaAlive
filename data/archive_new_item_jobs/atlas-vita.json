@@ -34,7 +34,7 @@
     "shot_01.png",
     "SOURCES.txt"
   ],
-  "status": "CREATING",
+  "status": "PUBLISHED_VERIFIED",
   "created_at": "2026-12-17T05:49:54+00:00",
   "source_spec": {
     "automatic": true,
@@ -49,5 +49,6 @@
     "size": 2176717,
     "sha256": "634ea619c70942927472fdf93dd4745002e4f3f8c463c21efe8b25f944ffb17e",
     "creator": "João Paulo Leandro Teodoro Luz"
-  }
+  },
+  "completed_at": "2026-12-17T17:05:22+00:00"
 }
