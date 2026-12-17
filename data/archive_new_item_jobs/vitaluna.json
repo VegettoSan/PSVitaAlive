@@ -1,0 +1,50 @@
+{
+  "app_id": "vitaluna",
+  "identifier": "psvitaalive-vitaluna",
+  "source_url": "https://github.com/Arterious/VitaLuna/releases/download/v0.63/VitaLuna.vpk",
+  "files": {
+    "vitaluna v0.63-preview.vpk": {
+      "size": 3556081,
+      "md5": "1b5b4d90b44912d00924c7e0c49daeac",
+      "sha256": "eb70184c9d3bee411be1e96f6e42056c26cd2bb8cc968bb5d249465effb8f444"
+    },
+    "icon0.png": {
+      "size": 7252,
+      "md5": "9e7cbea31466e193f850b9af1b1e18f5",
+      "sha256": "68d944b47f8e47b67031b5370f507671547ffd5479525953eec4bcfaff2f5e49"
+    },
+    "shot_01.png": {
+      "size": 44467,
+      "md5": "ea030adae2c41d33fb91aa049ad1f841",
+      "sha256": "693c910cc076a0fcc2f95a8f0df38b2a9fa8658aa1800069c70f55f01ab0480a"
+    },
+    "SOURCES.txt": {
+      "size": 625,
+      "md5": "a75eb2f6a7d3dc138c21adc6a057e1c4",
+      "sha256": "8014c391f0b6eba340e6118493300acdf3f8079478263b0ba63d3381f2ea8a28"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitaluna/68d944b47f8e47b67031b5370f507671547ffd5479525953eec4bcfaff2f5e49.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitaluna/693c910cc076a0fcc2f95a8f0df38b2a9fa8658aa1800069c70f55f01ab0480a.png": "shot_01.png"
+  },
+  "attempted": [
+    "vitaluna v0.63-preview.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-17T05:54:26+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "VLUN00001",
+    "name": "VitaLuna",
+    "search_title": "VitaLuna",
+    "version": "0.63-preview",
+    "repo": "Arterious/VitaLuna",
+    "tag": "v0.63",
+    "asset": "VitaLuna.vpk",
+    "url": "https://github.com/Arterious/VitaLuna/releases/download/v0.63/VitaLuna.vpk",
+    "size": 3556081,
+    "sha256": "eb70184c9d3bee411be1e96f6e42056c26cd2bb8cc968bb5d249465effb8f444",
+    "creator": "Arterious"
+  }
+}
