@@ -89,7 +89,9 @@ class NewItemsBatchTests(unittest.TestCase):
             (root / "apps" / "tntv.json").write_text(json.dumps(app), encoding="utf-8")
             counts = Counter({"NTET00001": 1})
             identifier = "legacy-tntv-same-title-id"
-            remote = {"metadata": {"uploader": "owner@example.org"},
+            remote = {"metadata": {"uploader": "owner@example.org",
+                                         "title_id": "OLD000001",
+                                         "source": "https://github.com/T64NCollection/TNTV"},
                       "files": [{"name": "TNTV-old.vpk", "size": "123",
                                  "md5": "a" * 32}]}
             info = {"size": 123, "md5": "b" * 32, "sha256": "c" * 64}
