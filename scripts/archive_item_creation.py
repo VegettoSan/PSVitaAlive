@@ -249,7 +249,30 @@ def catalog_search_exclusions(root, app, *, verify_other_vpks=None):
     def unrelated(identifier, md):
         records = indexed.get(identifier, [])
         if len(records) != 1:
-            return False
+            # A broad account-search hit may be an older, separate PS Vita
+            # port that is no longer represented in apps/. Do not infer that
+            # it is the current package from a matching display title. Require
+            # every VPK in the owned item to have the same embedded Title ID,
+            # and prove that ID differs from the current catalog Title ID.
+            if records or verify_other_vpks is None or not target_tid:
+                return False
+            metadata = md.get("metadata", {})
+            for field in ("title_id", "titleid", "psvita_title_id"):
+                value = metadata.get(field)
+                values = value if isinstance(value, list) else [value]
+                if any(str(v or "").casefold() == target_tid for v in values):
+                    return False
+            source = metadata.get("source")
+            sources = source if isinstance(source, list) else [source]
+            if any(normalized_repo(v) in target_repos for v in sources):
+                return False
+            files = md.get("files", [])
+            if not isinstance(files, list):
+                return False
+            entries = [f for f in files if isinstance(f, dict)
+                       and isinstance(f.get("name"), str)
+                       and f["name"].casefold().endswith(".vpk")]
+            return verify_other_vpks(identifier, entries, "!different:" + target_tid)
         other, name = records[0]
         other_tid = str(other.get("title_id") or "").casefold()
         if (not target_tid or not other_tid or target_tid == other_tid
