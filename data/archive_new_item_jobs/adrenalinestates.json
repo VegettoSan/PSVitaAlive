@@ -1,0 +1,50 @@
+{
+  "app_id": "adrenalinestates",
+  "identifier": "psvitaalive-adrenalinestates",
+  "source_url": "https://github.com/DavisDev/AdrenalineStates/releases/download/1.20/AdrenalineStates.vpk",
+  "files": {
+    "adrenalinestates v1.20.vpk": {
+      "size": 2745413,
+      "md5": "bae751f2e56cb36a8293af3fc2fdf27d",
+      "sha256": "d25cf2dc2d48dddda0ebc7ff1619b42b537a456a3f4b6a3bbf9cc6fd06bb08fb"
+    },
+    "icon0.png": {
+      "size": 19514,
+      "md5": "f2acfbd0a4ec3c523733a07700944a74",
+      "sha256": "40d8df8f57d3bd83ffac44ea056bd22bd60a76182915c78577f4925ba07d8bdf"
+    },
+    "shot_01.png": {
+      "size": 53593,
+      "md5": "2dbba75a234b61cbf5d7a6d10341b5de",
+      "sha256": "954cdd2a678ab4858799bbc0f65711c5ae883930dd9b869de8ff1a30bd9f5570"
+    },
+    "SOURCES.txt": {
+      "size": 683,
+      "md5": "5c25496bfab3e4311d81fe4e801a3bc4",
+      "sha256": "491969a84db83351b729e09bb73bc35fc765608ecfc9de39f21bdd940cbbfd2f"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/adrenalinestates/40d8df8f57d3bd83ffac44ea056bd22bd60a76182915c78577f4925ba07d8bdf.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/adrenalinestates/954cdd2a678ab4858799bbc0f65711c5ae883930dd9b869de8ff1a30bd9f5570.png": "shot_01.png"
+  },
+  "attempted": [
+    "adrenalinestates v1.20.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-17T05:48:13+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "ADRSTAMGR",
+    "name": "Adrenaline States Manager",
+    "search_title": "Adrenaline States Manager",
+    "version": "1.20",
+    "repo": "DavisDev/AdrenalineStates",
+    "tag": "1.20",
+    "asset": "AdrenalineStates.vpk",
+    "url": "https://github.com/DavisDev/AdrenalineStates/releases/download/1.20/AdrenalineStates.vpk",
+    "size": 2745413,
+    "sha256": "d25cf2dc2d48dddda0ebc7ff1619b42b537a456a3f4b6a3bbf9cc6fd06bb08fb",
+    "creator": "DavisDev"
+  }
+}
