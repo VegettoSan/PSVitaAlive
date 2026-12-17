@@ -525,6 +525,9 @@
     "BLUES0002": {
       "version": "v.1.0"
     },
+    "BMMI00001": {
+      "version": "1.2"
+    },
     "BNCE00001": {
       "version": "Main"
     },
@@ -1647,6 +1650,9 @@
     "GRILOK001": {
       "version": "v.1.0"
     },
+    "GRSM00001": {
+      "version": "0.1.0-preview"
+    },
     "GRVA00020": {
       "version": "1.03"
     },
@@ -2612,6 +2618,9 @@
     },
     "NOTE00001": {
       "version": "v.1.0"
+    },
+    "NOVA00001": {
+      "version": "0.4.4"
     },
     "NOVA30001": {
       "version": "0.1f"
