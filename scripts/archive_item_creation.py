@@ -220,20 +220,14 @@ def vpk_name_family(name):
 
 
 def catalog_search_exclusions(root, app, *, verify_other_vpks=None):
-    """Recognize search hits already assigned to a different canonical VPK.
+    """Ignore a conflicting owned search hit only after proving its VPKs are another package.
 
-    A title substring or an uploader match alone is not identity. Require an
-    unambiguous canonical Download/VPK reference and its actual remote file.
-    Unknown, shared, conflicting or multi-package items stay under review.
-    This never authorizes reuse of the other item's identifier.
+    The VPK's embedded Title ID is authoritative. Archive.org title/source metadata
+    and filenames may be stale or shared by separate ports, so they never override
+    a verified binary identity. Ambiguous or unverifiable items remain manual.
     """
     indexed = {}
-    target_tid = str(app.get("title_id") or "").casefold()
-    target_repos = app_repositories(app)
-    target_link, _ = select_current_download(app.get("links"))
-    target_file = unquote(urlparse(target_link["url"]).path.rsplit("/", 1)[-1]).casefold() if target_link and isinstance(target_link.get("url"), str) else ""
-    def title_key(value):
-        return " ".join(re.findall(r"\w+", str(value or "").casefold()))
+    target_tid = str(app.get("title_id") or "").strip()
     for path in sorted((root / "apps").glob("*.json")):
         other = to_v1(json.loads(path.read_text("utf-8")))
         link, _ = select_current_download(other.get("links"))
@@ -242,70 +236,35 @@ def catalog_search_exclusions(root, app, *, verify_other_vpks=None):
         if not ident:
             continue
         name = unquote(urlparse(url).path.rsplit("/", 1)[-1])
-        if not name.casefold().endswith(".vpk"):
-            continue
-        indexed.setdefault(ident, []).append((other, name))
+        if name.casefold().endswith(".vpk"):
+            indexed.setdefault(ident, []).append((other, name))
 
     def unrelated(identifier, md):
+        if (verify_other_vpks is None
+                or not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9._-]{0,31}", target_tid)):
+            return False
         records = indexed.get(identifier, [])
-        if len(records) != 1:
-            # A broad account-search hit may be an older, separate PS Vita
-            # port that is no longer represented in apps/. Do not infer that
-            # it is the current package from a matching display title. Require
-            # every VPK in the owned item to have the same embedded Title ID,
-            # and prove that ID differs from the current catalog Title ID.
-            if records or verify_other_vpks is None or not target_tid:
-                return False
-            metadata = md.get("metadata", {})
-            for field in ("title_id", "titleid", "psvita_title_id"):
-                value = metadata.get(field)
-                values = value if isinstance(value, list) else [value]
-                if any(str(v or "").casefold() == target_tid for v in values):
-                    return False
-            source = metadata.get("source")
-            sources = source if isinstance(source, list) else [source]
-            if any(normalized_repo(v) in target_repos for v in sources):
-                return False
-            files = md.get("files", [])
-            if not isinstance(files, list):
-                return False
-            entries = [f for f in files if isinstance(f, dict)
-                       and isinstance(f.get("name"), str)
-                       and f["name"].casefold().endswith(".vpk")]
-            return verify_other_vpks(identifier, entries, "!different:" + target_tid)
-        other, name = records[0]
-        other_tid = str(other.get("title_id") or "").casefold()
-        if (not target_tid or not other_tid or target_tid == other_tid
-                or other.get("id") == app.get("id")
-                or target_repos & app_repositories(other)):
+        if len(records) > 1:
             return False
-        metadata = md.get("metadata", {})
-        if title_key(metadata.get("title")) == title_key(app.get("name")):
-            return False
-        for field in ("title_id", "titleid", "psvita_title_id"):
-            value = metadata.get(field)
-            values = value if isinstance(value, list) else [value]
-            if any(str(v or "").casefold() == target_tid for v in values):
-                return False
-        source = metadata.get("source")
-        sources = source if isinstance(source, list) else [source]
-        if any(normalized_repo(v) in target_repos for v in sources):
-            return False
-        files = md.get("files", [])
+        files = md.get("files", []) if isinstance(md, dict) else []
         if not isinstance(files, list):
             return False
-        vpks = [f["name"] for f in files if isinstance(f, dict)
-                and isinstance(f.get("name"), str) and f["name"].casefold().endswith(".vpk")]
-        if name not in vpks or any(target_tid in v.casefold() for v in vpks):
-            return False
-        if all(v.casefold() != target_file and vpk_name_family(v) == vpk_name_family(name) for v in vpks):
-            return True
-        # Older and newer builds can have different filenames. Treat the
-        # candidate as unrelated only after checking every embedded Title ID.
-        if verify_other_vpks is None:
-            return False
-        entries = [f for f in files if isinstance(f, dict) and f.get("name") in vpks]
-        return verify_other_vpks(identifier, entries, other_tid)
+        entries = [row for row in files if isinstance(row, dict)
+                   and isinstance(row.get("name"), str)
+                   and row["name"].casefold().endswith(".vpk")]
+        if len(records) == 1:
+            other, canonical_name = records[0]
+            other_tid = str(other.get("title_id") or "").strip()
+            names = {row["name"] for row in entries}
+            if (not other_tid or other_tid.casefold() == target_tid.casefold()
+                    or other.get("id") == app.get("id")
+                    or canonical_name not in names):
+                return False
+            # Verify every VPK against the other canonical record's Title ID.
+            return verify_other_vpks(identifier, entries, other_tid)
+        # An unindexed legacy item is another app only if all its VPKs prove
+        # one consistent embedded Title ID different from the requested app.
+        return verify_other_vpks(identifier, entries, "!different:" + target_tid)
 
     return unrelated
 
@@ -322,15 +281,9 @@ def catalog_search_matches(app, *, verify_vpks=None):
         return lambda _identifier, _md: False
 
     def matches(identifier, md):
-        metadata = md.get("metadata", {})
-        if not isinstance(metadata, dict):
+        if not isinstance(md, dict):
             return False
-        for field in ("title_id", "titleid", "psvita_title_id"):
-            value = metadata.get(field)
-            values = value if isinstance(value, list) else [value]
-            if any(str(v or "").strip().casefold() != target_tid.casefold()
-                   for v in values if v not in (None, "")):
-                return False
+        # Archive.org metadata can be stale; the embedded VPK Title ID decides.
         files = md.get("files", [])
         if not isinstance(files, list):
             return False
