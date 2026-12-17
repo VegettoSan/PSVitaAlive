@@ -53,7 +53,8 @@
     "https://raw.githubusercontent.com/ATSPwang618/tsik-vita/31c1b042ce6c0056dad889c9ad70e17e5dec0fc0/%E9%A1%B9%E7%9B%AE%E6%88%AA%E5%9B%BE/2026-12-16-183652.jpg": "shot_05.jpg"
   },
   "attempted": [
-    "tsik-vita v0.13.vpk"
+    "tsik-vita v0.13.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-17T22:33:13+00:00",
