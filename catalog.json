@@ -25,7 +25,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Anezium/American-McGees-Alice-PSVita-Port/releases/download/v2.0.2/AmericanMcGeesAlice.vpk",
+        "u": "https://archive.org/download/psvitaalive-american-mcgees-alice-alice1001/american-mcgees-alice%20v2.0.2.vpk",
         "sz": 4719446,
         "rec": true
       },
@@ -70,13 +70,13 @@
         "u": "https://github.com/Anezium/American-McGees-Alice-PSVita-Port/issues"
       }
     ],
-    "ic": "https://raw.githubusercontent.com/Anezium/American-McGees-Alice-PSVita-Port/main/media/livearea-icon.png",
+    "ic": "https://archive.org/download/psvitaalive-american-mcgees-alice-alice1001/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/Anezium/American-McGees-Alice-PSVita-Port/main/media/screenshot-01-fortress-of-doors.png",
-      "https://raw.githubusercontent.com/Anezium/American-McGees-Alice-PSVita-Port/main/media/screenshot-03-about-face-mirror.png",
-      "https://raw.githubusercontent.com/Anezium/American-McGees-Alice-PSVita-Port/main/media/screenshot-04-royal-grounds-combat.png",
-      "https://raw.githubusercontent.com/Anezium/American-McGees-Alice-PSVita-Port/main/media/screenshot-05-pool-of-tears.png",
-      "https://raw.githubusercontent.com/Anezium/American-McGees-Alice-PSVita-Port/main/media/screenshot-06-level-select.png"
+      "https://archive.org/download/psvitaalive-american-mcgees-alice-alice1001/shot_01.png",
+      "https://archive.org/download/psvitaalive-american-mcgees-alice-alice1001/shot_02.png",
+      "https://archive.org/download/psvitaalive-american-mcgees-alice-alice1001/shot_03.png",
+      "https://archive.org/download/psvitaalive-american-mcgees-alice-alice1001/shot_04.png",
+      "https://archive.org/download/psvitaalive-american-mcgees-alice-alice1001/shot_05.png"
     ],
     "sn": "GitHub",
     "su": "https://github.com/Anezium/American-McGees-Alice-PSVita-Port",
@@ -101,9 +101,9 @@
     "v": "1.0",
     "vd": "2026-12-17",
     "sz": 2176717,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/atlas-vita/1fadeb6fbb2cc9783a2fa2122e0e1a583e21fbce65f52e36bed5ce1d5925005f.png",
+    "ic": "https://archive.org/download/psvitaalive-atlas-vita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/atlas-vita/3e5ea0390c2c863880e9be19128bfda75703ab7c8ca8bf637ee7c5c193fdd3e9.png"
+      "https://archive.org/download/psvitaalive-atlas-vita/shot_01.png"
     ],
     "sn": "Orbit",
     "si": "gh:1500017267",
@@ -118,7 +118,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Pauloxzak/atlas-vita/releases/download/v1.0/AtlasVita.vpk",
+        "u": "https://archive.org/download/psvitaalive-atlas-vita/atlas-vita%20v1.0.vpk",
         "rec": true
       }
     ]
