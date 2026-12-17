@@ -17,8 +17,8 @@ ARCHIVE_HOSTS = {"archive.org", "www.archive.org"}
 MAX_VPK_BYTES = 400 * 1024 * 1024
 MAX_IMAGE_BYTES = 8 * 1024 * 1024
 MAX_IMAGE_PIXELS = 4096 * 4096
-IDENTIFIER_RE = re.compile(r"[A-Za-z0-9][A-Za-z0-9._-]{0,99}\\Z")
-FILENAME_RE = re.compile(r"[^/\\\\\\x00-\\x1f\\x7f]{1,180}\\Z")
+IDENTIFIER_RE = re.compile(r"[A-Za-z0-9][A-Za-z0-9._-]{0,99}\Z")
+FILENAME_RE = re.compile(r"[^/\\\x00-\x1f\x7f]{1,180}\Z")
 
 
 class ExternalArchiveSourceError(ValueError):
@@ -39,7 +39,7 @@ def parse_direct_download_url(url: object, *, kind: str) -> dict:
         if len(raw_parts) != 4 or raw_parts[0] or raw_parts[1] != "download":
             raise ExternalArchiveSourceError("Only direct /download/item/file URLs are supported")
         identifier, filename = unquote(raw_parts[2]), unquote(raw_parts[3])
-        if ("/" in identifier or "\\\\" in identifier or "/" in filename or "\\\\" in filename
+        if ("/" in identifier or "\\" in identifier or "/" in filename or "\\" in filename
                 or "%2f" in identifier.lower() or "%2f" in filename.lower()
                 or "%5c" in identifier.lower() or "%5c" in filename.lower()
                 or not IDENTIFIER_RE.fullmatch(identifier)
@@ -93,7 +93,7 @@ def inspect_external_item(metadata: object, source: dict, *, expected_uploader: 
 
 
 def _sfo_title_id(data: bytes) -> str:
-    if len(data) < 36 or data[:4] != b"\\x00PSF":
+    if len(data) < 36 or data[:4] != b"\x00PSF":
         raise ExternalArchiveSourceError("VPK param.sfo is malformed")
     try:
         _, _, key_start, value_start, count = struct.unpack_from("<4sIIII", data)
@@ -105,7 +105,7 @@ def _sfo_title_id(data: bytes) -> str:
             start = key_start + key_offset
             if not key_start <= start < value_start:
                 raise ValueError
-            end = data.find(b"\\0", start, value_start)
+            end = data.find(b"\0", start, value_start)
             if end < 0:
                 raise ValueError
             if data[start:end] != b"TITLE_ID":
@@ -113,7 +113,7 @@ def _sfo_title_id(data: bytes) -> str:
             value_start_abs = value_start + value_offset
             if fmt != 0x0204 or not 1 <= length <= maximum or value_start_abs + length > len(data):
                 raise ValueError
-            found.append(data[value_start_abs:value_start_abs + length].rstrip(b"\\0").decode("ascii"))
+            found.append(data[value_start_abs:value_start_abs + length].rstrip(b"\0").decode("ascii"))
         if len(found) != 1 or not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9._-]{0,31}", found[0]):
             raise ValueError
         return found[0]
@@ -190,4 +190,4 @@ def redistribution_is_approved(app_id: str, source_url: str, approvals: object) 
             and bool(record["authorization_evidence"].strip())
             and isinstance(record.get("reviewed_by"), str) and bool(record["reviewed_by"].strip())
             and isinstance(record.get("reviewed_at"), str)
-            and bool(re.fullmatch(r"\\d{4}-\\d{2}-\\d{2}", record["reviewed_at"])))
+            and bool(re.fullmatch(r"\d{4}-\d{2}-\d{2}", record["reviewed_at"])))

@@ -43,9 +43,9 @@ class ExternalArchiveSourceTests(unittest.TestCase):
                                       expected_uploader="ours@example.org")
 
     def make_vpk(self, title_id="TEST00001"):
-        value = title_id.encode("ascii") + b"\\0"
-        keys = b"TITLE_ID\\0"
-        sfo = struct.pack("<4sIIII", b"\\0PSF", 0x101, 36, 36 + len(keys), 1)
+        value = title_id.encode("ascii") + b"\0"
+        keys = b"TITLE_ID\0"
+        sfo = struct.pack("<4sIIII", b"\0PSF", 0x101, 36, 36 + len(keys), 1)
         sfo += struct.pack("<HHIII", 0, 0x0204, len(value), len(value), 0) + keys + value
         output = io.BytesIO()
         with zipfile.ZipFile(output, "w") as archive:
@@ -70,8 +70,8 @@ class ExternalArchiveSourceTests(unittest.TestCase):
         image.save(output, format="PNG")
         data = output.getvalue()
         manifest = {"size": len(data), "md5": hashlib.md5(data).hexdigest()}
-        self.assertEqual((verify_image_bytes(data, manifest, filename="icon.png")["width"],
-                          verify_image_bytes(data, manifest, filename="icon.png")["height"]), (16, 12))
+        result = verify_image_bytes(data, manifest, filename="icon.png")
+        self.assertEqual((result["width"], result["height"]), (16, 12))
         with self.assertRaises(ExternalArchiveSourceError):
             verify_image_bytes(data, manifest, filename="icon.jpg")
 
