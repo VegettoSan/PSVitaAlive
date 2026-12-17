@@ -16,10 +16,10 @@
   "v": "0.1.0-preview",
   "vd": "2026-12-17",
   "sz": 986437,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/granny-smith/2812ff327316f3f221a15c67b229bd5695aabfd170e994fa86d7c6a9737c46b5.png",
+  "ic": "https://archive.org/download/psvitaalive-granny-smith-grsm00001/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/granny-smith/d3a2cbee093f71c9f3540cee71c29a4bdabc34c561a4899d839240ec33d76ef4.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/granny-smith/05be46487c72df544db9b9fea82de5d66e8cf6e23c022fcba965e4c267e2af46.png"
+    "https://archive.org/download/psvitaalive-granny-smith-grsm00001/shot_01.png",
+    "https://archive.org/download/psvitaalive-granny-smith-grsm00001/shot_02.png"
   ],
   "sn": "Orbit",
   "si": "gh:1500913553",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/PKpro4/granny-smith/releases/download/v0.1.0/granny_smith_vita.vpk",
+      "u": "https://archive.org/download/psvitaalive-granny-smith-grsm00001/granny-smith%20v0.1.0-preview.vpk",
       "rec": true
     }
   ]

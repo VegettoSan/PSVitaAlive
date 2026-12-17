@@ -41,7 +41,7 @@
     "shot_02.png",
     "SOURCES.txt"
   ],
-  "status": "CREATING",
+  "status": "PUBLISHED_VERIFIED",
   "created_at": "2026-12-17T18:32:40+00:00",
   "source_spec": {
     "automatic": true,
@@ -56,5 +56,6 @@
     "size": 986437,
     "sha256": "228d58f6ada9c4b8702d9d8d3484707db365b9d4cce102a92b67ba0e1d549475",
     "creator": "PKpro4"
-  }
+  },
+  "completed_at": "2026-12-17T19:55:18+00:00"
 }
