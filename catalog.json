@@ -271,10 +271,10 @@
     "v": "0.1.0-preview",
     "vd": "2026-12-17",
     "sz": 986437,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/granny-smith/2812ff327316f3f221a15c67b229bd5695aabfd170e994fa86d7c6a9737c46b5.png",
+    "ic": "https://archive.org/download/psvitaalive-granny-smith-grsm00001/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/granny-smith/d3a2cbee093f71c9f3540cee71c29a4bdabc34c561a4899d839240ec33d76ef4.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/granny-smith/05be46487c72df544db9b9fea82de5d66e8cf6e23c022fcba965e4c267e2af46.png"
+      "https://archive.org/download/psvitaalive-granny-smith-grsm00001/shot_01.png",
+      "https://archive.org/download/psvitaalive-granny-smith-grsm00001/shot_02.png"
     ],
     "sn": "Orbit",
     "si": "gh:1500913553",
@@ -289,7 +289,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/PKpro4/granny-smith/releases/download/v0.1.0/granny_smith_vita.vpk",
+        "u": "https://archive.org/download/psvitaalive-granny-smith-grsm00001/granny-smith%20v0.1.0-preview.vpk",
         "rec": true
       }
     ]
@@ -512,10 +512,72 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Buyukcaglar/NFS3/releases/download/v1.3.4/NFS3-v1.3.4-PSVita-nodata.vpk",
+        "u": "https://archive.org/download/psvitaalive-nfs3/nfs3%20v1.3.4.vpk",
         "rec": true
       }
     ]
+  },
+  {
+    "id": "nfsu2-pacmanics",
+    "tid": "NFSU2PAC1",
+    "n": "NFSU2 PacmanicS",
+    "d": "Need for Speed Underground 2 port for PS Vita featuring near-locked 30 FPS, Online Free Roam, multiplayer rankings, an integrated auto-updater and the PacmanicS Trainer Menu.",
+    "ld": "Need for Speed Underground 2 returns to the PlayStation Vita with the PacmanicS port, based on the recompiled PC version and extensively optimized for a console-like handheld experience.\n\nFeatures:\n- Near-locked 30 FPS at stock clock speeds\n- Original offline career and Quick Race\n- Online multiplayer with a dedicated PacmanicS Master Server\n- Shared Online Free Roam in Bayview with one-on-one Outrun challenges\n- Free Cam with HUD-free photos\n- Eligible race lobbies can be minimized while recent chat remains visible\n- Online rankings and persistent player identities\n- No registration or EA account required\n- Integrated automatic updater\n- PacmanicS Trainer Menu with optional intro skipping\n- PlayStation-style controls and button prompts\n- Original soundtrack, videos and multilingual support\n\nThe project is actively maintained with ongoing performance improvements and new features.",
+    "aids": [
+      "pacmanics"
+    ],
+    "cid": "ports",
+    "sids": [
+      "arcade",
+      "racing",
+      "open-world"
+    ],
+    "v": "0.4.3",
+    "vd": "2026-12-17",
+    "req": "Homebrew-enabled PS Vita with VitaShell installed.\n\nCompatible original NFS Underground 2 PC game files must be placed in ux0:data/NFSU2/.\n\nInternet connection required for online multiplayer and automatic updates. Offline gameplay is supported.\n\nNo overclocking or fourth CPU core activation required.",
+    "sz": 14516667,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://pacmanics.com/ps-vita/nfs-underground-2/nfsu2-vita-v0.4.3-20261217.vpk",
+        "sz": 14516667,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files (Multilingual + All Cars)",
+        "u": "https://archive.org/download/nfsu2-pc-game-data-for-pacmanics-vita-port-speed2.exe/NFSU2_Data_for_PacmanicS_Vita_Port.zip",
+        "sz": 5313751319,
+        "xp": "ux0:data/",
+        "ips": [
+          "NFSU2"
+        ]
+      },
+      {
+        "t": "Official Website",
+        "n": "Official PacmanicS Website",
+        "u": "https://pacmanics.com/ps-vita/nfs-underground-2/"
+      },
+      {
+        "t": "Community",
+        "n": "Instagram",
+        "u": "https://www.instagram.com/pacmanics/"
+      }
+    ],
+    "ic": "https://pacmanics.com/ps-vita/nfs-underground-2/NFSU2-PacmanicS-Bubble-128x128.png",
+    "ss": [
+      "https://pacmanics.com/ps-vita/nfs-underground-2/vitaalive/1.png",
+      "https://pacmanics.com/ps-vita/nfs-underground-2/vitaalive/2.png",
+      "https://pacmanics.com/ps-vita/nfs-underground-2/vitaalive/3.png",
+      "https://pacmanics.com/ps-vita/nfs-underground-2/vitaalive/4.png",
+      "https://pacmanics.com/ps-vita/nfs-underground-2/vitaalive/5.png"
+    ],
+    "sn": "PacmanicS",
+    "su": "https://pacmanics.com",
+    "rp": "https://pacmanics.com/ps-vita/nfs-underground-2/",
+    "cl": "- [ADDED] Added two independent trainer options for experimental Display settings and FPS uncapping. Both are off by default, take effect immediately, and remember your choice.\n- [ADDED] Added direct access to supported graphics settings from Display in the main and pause menus. Turning the option off restores the optimized defaults. The render resolution stays at 960x544.\n- [IMPROVED] The trainer now uses its original bitmap lettering and shows all seven options without scrolling.\n- [FIXED] The start screen now tells you when original game files are missing from ux0:data/NFSU2 and separately reports an incompatible or unreadable SPEED2.EXE.\n- [FIXED] Pressing Triangle in the Online main menu returns directly to the main menu without a confirmation prompt.\n- [FIXED] Closing the trainer while touching the rear touchpad no longer blocks controller input."
   },
   {
     "id": "nova-launcher",
@@ -535,9 +597,9 @@
     "v": "0.4.4",
     "vd": "2026-12-17",
     "sz": 5950013,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nova-launcher/309f092cd9dd84037a701b518e3503bc24811b420346a07b93d528f4e78d34f3.png",
+    "ic": "https://archive.org/download/psvitaalive-nova-launcher-nova00001/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nova-launcher/5572b1dd2c087433d985724f7466bad556fe0a1eef70d5e2820a91195716db1c.png"
+      "https://archive.org/download/psvitaalive-nova-launcher-nova00001/shot_01.png"
     ],
     "sn": "Orbit",
     "si": "gh:1496936322",
@@ -552,7 +614,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/michaeldev9910/Nova-Launcher/releases/download/v0.4.4/Nova.vpk",
+        "u": "https://archive.org/download/psvitaalive-nova-launcher-nova00001/nova-launcher%20v0.4.4.vpk",
         "rec": true
       }
     ]
@@ -720,7 +782,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/marcocatena/TheSimsVita-release/releases/download/v1.3.2/TheSimsVita-v1.3.2.vpk",
+        "u": "https://archive.org/download/the-sims-ps-vita/the-sims%20v1.3.2.vpk",
         "sz": 5651091,
         "rec": true
       },
@@ -3645,68 +3707,6 @@
     "rp": "https://github.com/fenixfelix/DEMENTOforVITA/releases/tag/v0.1.0-beta"
   },
   {
-    "id": "nfsu2-pacmanics",
-    "tid": "NFSU2PAC1",
-    "n": "NFSU2 PacmanicS",
-    "d": "Need for Speed Underground 2 port for PS Vita featuring near-locked 30 FPS, Online Free Roam, multiplayer rankings, an integrated auto-updater and the PacmanicS Trainer Menu.",
-    "ld": "Need for Speed Underground 2 returns to the PlayStation Vita with the PacmanicS port, based on the recompiled PC version and extensively optimized for a console-like handheld experience.\n\nFeatures:\n- Near-locked 30 FPS at stock clock speeds\n- Original offline career and Quick Race\n- Online multiplayer with a dedicated PacmanicS Master Server\n- Shared Online Free Roam in Bayview with one-on-one Outrun challenges\n- Free Cam with HUD-free photos\n- Eligible race lobbies can be minimized while recent chat remains visible\n- Online rankings and persistent player identities\n- No registration or EA account required\n- Integrated automatic updater\n- PacmanicS Trainer Menu with optional intro skipping\n- PlayStation-style controls and button prompts\n- Original soundtrack, videos and multilingual support\n\nThe project is actively maintained with ongoing performance improvements and new features.",
-    "aids": [
-      "pacmanics"
-    ],
-    "cid": "ports",
-    "sids": [
-      "arcade",
-      "racing",
-      "open-world"
-    ],
-    "v": "0.4.2-hotfix",
-    "vd": "2026-12-12",
-    "req": "Homebrew-enabled PS Vita with VitaShell installed.\n\nCompatible original NFS Underground 2 PC game files must be placed in ux0:data/NFSU2/.\n\nInternet connection required for online multiplayer and automatic updates. Offline gameplay is supported.\n\nNo overclocking or fourth CPU core activation required.",
-    "sz": 14499415,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://pacmanics.com/ps-vita/nfs-underground-2/nfsu2-vita-v0.4.2-20261212.vpk",
-        "sz": 14499415,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files (Multilingual + All Cars)",
-        "u": "https://archive.org/download/nfsu2-pc-game-data-for-pacmanics-vita-port-speed2.exe/NFSU2_Data_for_PacmanicS_Vita_Port.zip",
-        "sz": 5313751319,
-        "xp": "ux0:data/",
-        "ips": [
-          "NFSU2"
-        ]
-      },
-      {
-        "t": "Official Website",
-        "n": "Official PacmanicS Website",
-        "u": "https://pacmanics.com/ps-vita/nfs-underground-2/"
-      },
-      {
-        "t": "Community",
-        "n": "Instagram",
-        "u": "https://www.instagram.com/pacmanics/"
-      }
-    ],
-    "ic": "https://pacmanics.com/ps-vita/nfs-underground-2/NFSU2-PacmanicS-Bubble-128x128.png",
-    "ss": [
-      "https://pacmanics.com/ps-vita/nfs-underground-2/vitaalive/1.png",
-      "https://pacmanics.com/ps-vita/nfs-underground-2/vitaalive/2.png",
-      "https://pacmanics.com/ps-vita/nfs-underground-2/vitaalive/3.png",
-      "https://pacmanics.com/ps-vita/nfs-underground-2/vitaalive/4.png",
-      "https://pacmanics.com/ps-vita/nfs-underground-2/vitaalive/5.png"
-    ],
-    "sn": "PacmanicS",
-    "su": "https://pacmanics.com",
-    "rp": "https://pacmanics.com/ps-vita/nfs-underground-2/",
-    "cl": "- [HOTFIX] Restored acceleration and braking on the right stick. The left stick keeps its steering and menu navigation controls.\n- [HOTFIX] Fixed a Free Roam vehicle cache issue that could hide a nearby car while its minimap marker remained visible.\n- [IMPROVED] Local profile names now support up to 15 characters. Existing profiles remain compatible. The new limit applies both offline and online.\n- [FIXED] Returning from an online race now checks that Bayview’s world sections are ready before revealing the street and loading other players’ cars.\n- [IMPROVED] Online Free Roam uses the original Outrun distance display and progress bar during an active challenge.\n- [FIXED] A pending Outrun invitation closes for both drivers if the challenger moves at least 20 metres ahead. The invite can only be accepted while the challenger is behind.\n- [FIXED] Restored the original Outrun challenge icon. The invitation and countdown appear at the bottom of the screen, with ten seconds to accept when both players use the updated protocol.\n- [IMPROVED] Reduced hitches when other players join Free Roam. Vehicle materials are built across several frames, and the car appears once its materials are ready.\n- [FIXED] Fixed controller focus when closing or confirming a race room opened from Free Roam. Refresh, Filter and Create Game keep their own actions.\n- [FIXED] Restored directional navigation and Back in race setup opened from the Free Roam lobby.\n- [CHANGED] Start Race unlocks once at least two players are in the room and everyone is ready. Until then, the room opens with the first player selected.\n- [FIXED] Restored the Select button hint when returning to the race room from a player’s stats.\n- [FIXED] Blocked analog driving input while the Free Roam race browser or room is open.\n- [IMPROVED] Aligned the minimized race-room status beneath the Bank panel.\n- [IMPROVED] Moved Free Roam chat to the upper left beside the HUD and made long messages wrap.\n- [ADDED] Added an orange chat icon with a hold prompt. Tap the chat binding to show recent messages or hold it to type.\n- [IMPROVED] Free Roam and minimized race-room chat show message times in the Vita’s configured time zone.\n- [CHANGED] Moved Free Roam join and leave notices to the bottom centre.\n- [FIXED] Muted audio from skipped intro videos and the brief menu transition on returning from a race to Free Roam.\n- [FIXED] Removed unnecessary numeric suffixes from uncontested online names and preserved their ranking records.\n- [CHANGED] Disabled the post-race Restart shortcut that could interrupt the connection."
-  },
-  {
     "id": "opendollhouse",
     "tid": "ODH000001",
     "n": "OpenDollhouse",
@@ -3788,7 +3788,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/kion-dgl/psz-decomp/releases/download/v0.9.2/psz-decomp-v0.9.2-vita.vpk",
+        "u": "https://archive.org/download/psvitaalive-phantasy-star-zero/phantasy-star-zero%20v0.9.2.vpk",
         "sz": 4533673,
         "rec": true
       }
