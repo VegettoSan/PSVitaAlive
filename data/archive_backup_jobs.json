@@ -56,10 +56,11 @@
       "title_id": "SNTA00001",
       "sha256": "5e4b54a37c2f340fb0f14abc1de27c5a879cd9dbfc2924c6257ac86595e310c7",
       "md5": "f5808142717f450ac0e488f91a634798",
-      "last_checked_at": "2026-12-17T14:56:12+00:00",
-      "reconcile_checks": 3,
-      "recovery_status": "RETRY_READY",
-      "recovery_detail": "Manifest and public URL still absent after spaced checks; identical source bytes may be retried in a later upload slot"
+      "last_checked_at": "2026-12-17T15:50:21+00:00",
+      "reconcile_checks": 0,
+      "recovery_status": "VERIFYING",
+      "recovery_detail": "Identical checkpoint bytes re-uploaded after spaced absence checks",
+      "retry_uploads": 1
     }
   },
   "superseded": {
@@ -200,14 +201,6 @@
       "source_url": "https://github.com/kion-dgl/psz-decomp/releases/download/v0.9.2/psz-decomp-v0.9.2-vita.vpk",
       "queued_at": "2026-12-15T17:26:11+00:00",
       "last_deferred_at": "2026-12-17T15:00:04+00:00",
-      "last_status": "VERIFYING"
-    },
-    {
-      "app_id": "star-swarm-vita",
-      "version": "2.03",
-      "source_url": "https://github.com/AnTaiCa/starswarm-vita/releases/download/v2.03/StarSwarm.vpk",
-      "queued_at": "2026-12-16T21:38:54+00:00",
-      "last_deferred_at": "2026-12-17T15:01:59+00:00",
       "last_status": "VERIFYING"
     }
   ]
