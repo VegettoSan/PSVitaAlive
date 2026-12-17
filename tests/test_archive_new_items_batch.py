@@ -534,6 +534,40 @@ class NewItemsBatchTests(unittest.TestCase):
         self.assertFalse(b.verify_archive_search_vpks("kart", [{**entries()[0], "md5": "0"*32}],
                                                     "SRB2KART0", download=download))
 
+    def test_archive_search_proves_legacy_title_id_is_distinct(self):
+        def make_vpk(tid):
+            value = tid.encode() + b"\\x00"
+            keys = b"TITLE_ID\\x00"
+            sfo = struct.pack("<4sIIII", b"\\x00PSF", 0x101, 36, 36+len(keys), 1)
+            sfo += struct.pack("<HHIII", 0, 0x0204, len(value), len(value), 0) + keys + value
+            buf = io.BytesIO()
+            with zipfile.ZipFile(buf, "w") as z:
+                z.writestr("sce_sys/param.sfo", sfo)
+                z.writestr("eboot.bin", b"binary")
+            return buf.getvalue()
+
+        files = {"Alice-old.vpk": make_vpk("ALICELG01")}
+        def manifest():
+            return [{"name": name, "size": str(len(data)),
+                     "md5": hashlib.md5(data).hexdigest()}
+                    for name, data in files.items()]
+        def download(url, path, maximum, *, archive, deadline):
+            data = files[url.rsplit("/", 1)[-1]]
+            self.assertTrue(archive)
+            self.assertEqual(maximum, len(data))
+            path.write_bytes(data)
+            return len(data), hashlib.md5(data).hexdigest(), None
+
+        self.assertTrue(b.verify_archive_search_vpks(
+            "alice-legacy", manifest(), "!different:ALICE1001", download=download))
+        files["Alice-old.vpk"] = make_vpk("ALICE1001")
+        self.assertFalse(b.verify_archive_search_vpks(
+            "alice-legacy", manifest(), "!different:ALICE1001", download=download))
+        files["Alice-old.vpk"] = make_vpk("OTHER0001")
+        files["Alice-another.vpk"] = make_vpk("THIRD0001")
+        self.assertFalse(b.verify_archive_search_vpks(
+            "alice-legacy", manifest(), "!different:ALICE1001", download=download))
+
     def test_dynamic_checkpoint_paths_safe(self):
         self.assertEqual(b.job_path("new-app").name, "new-app.json")
         for app_id in ("../escape", "a/b", "vitaforge"):
