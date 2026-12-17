@@ -1,5 +1,51 @@
 [
   {
+    "id": "modernflow",
+    "tid": "MODFLWC01",
+    "n": "ModernFlow",
+    "d": "Native C PS Vita game launcher with PSish, DECKish, Xish, and NSWish views.",
+    "ld": "ModernFlow is a native C game launcher for PlayStation Vita with four customizable view styles (PSish, DECKish, Xish, and NSWish), direct Vita/emulator/Adrenaline launching, SteamGridDB artwork downloading, and built-in plugin management.",
+    "aids": [
+      "eurycake"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "launcher"
+    ],
+    "v": "0.5.4",
+    "vd": "2026-12-17",
+    "req": "Not specified",
+    "sz": 15294881,
+    "st": "Verified",
+    "ic": "https://raw.githubusercontent.com/Eurycake/Modernflow/main/assets/sce_sys/icon0.png",
+    "ss": [
+      "https://raw.githubusercontent.com/Eurycake/Modernflow/main/screenshots/psish.jpg",
+      "https://raw.githubusercontent.com/Eurycake/Modernflow/main/screenshots/deckish.jpg",
+      "https://raw.githubusercontent.com/Eurycake/Modernflow/main/screenshots/xish.jpg",
+      "https://raw.githubusercontent.com/Eurycake/Modernflow/main/screenshots/nswish.jpg"
+    ],
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Eurycake/Modernflow/releases/download/v0.5.4/modernflow_v0.5.4.vpk",
+        "rec": true
+      },
+      {
+        "t": "Official Website",
+        "n": "Release Page",
+        "u": "https://github.com/Eurycake/Modernflow/releases/tag/v0.5.3"
+      },
+      {
+        "t": "Repository",
+        "n": "Repository",
+        "u": "https://github.com/Eurycake/Modernflow"
+      }
+    ],
+    "rp": "https://github.com/Eurycake/Modernflow/releases",
+    "ua": "2026-12-14T14:34:22+00:00"
+  },
+  {
     "id": "american-mcgees-alice",
     "tid": "ALICE1001",
     "n": "American McGee's Alice",
@@ -164,6 +210,50 @@
     ]
   },
   {
+    "id": "fjones",
+    "tid": "FJNS00001",
+    "n": "Frankie Jones 3D",
+    "d": "Frankie Jones 3D",
+    "ld": "Frankie Jones 3D** is a first-person 3D game in 320x200 and 256 colors for MS-DOS, Windows, Linux (x86-64 and ARM64), macOS, FreeBSD, the web browser, Android, and the PSP, PS Vita and Nintendo 3DS, with a Doom-style BSP software renderer. The target machine is a 486DX with 8 MB of RAM and VLB graphics. In the code, files and executables it goes by the short name `fjones` (`FJONES.EXE` on DOS).",
+    "aids": [
+      "axelei"
+    ],
+    "cid": "networking",
+    "sids": [
+      "web-browser"
+    ],
+    "req": "- On the 3DS, sound needs the console's DSP firmware in sdmc:/3ds/dspfirm.cdc: without",
+    "st": "Archive",
+    "v": "0.5.0",
+    "vd": "2026-12-17",
+    "sz": 16673292,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fjones/c71856eb79d28a3af74747ec842e7d5530e42de6943fe221db0f2926cdd73007.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fjones/66528789d0b4b557c7f96c60e77fb8010e2faafa8c37e00f96a4343baae1d836.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fjones/b747c5113228a1cdce9f8bbdd5eeaa14ec9e4d92b5b162c806e373fe172749ce.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fjones/1d027c916feb3177525f743fd1986f429cbb3edffbcdd94a898a97d597e283cb.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fjones/ceb93604afa1ab1590242309e52fa62d4093f5ec09df7f89fa115bc4f734ef26.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fjones/9798c5b736c145264c693623b6835f58a129af105dc8561b6d376be7d59b3e44.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1485585661",
+    "su": "https://github.com/axelei/fjones",
+    "rp": "https://github.com/axelei/fjones/releases/tag/0.4.1",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/axelei/fjones"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/axelei/fjones/releases/download/0.5.0/fjones-0.5.0-vita.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "granny-smith",
     "tid": "GRSM00001",
     "n": "Granny Smith",
@@ -289,6 +379,46 @@
     ]
   },
   {
+    "id": "m-vave-fm1-psvita",
+    "tid": "FMVT00001",
+    "n": "FM-1 Vita",
+    "d": "M-Vave FM-1",
+    "ld": "[]( [](LICENSE) [](docs/plugins.md)",
+    "aids": [
+      "jorgehontoriaj"
+    ],
+    "cid": "plugins",
+    "sids": [
+      "other"
+    ],
+    "req": "- Una PS Vita o PS TV con HENkaku o Ensō (firmware 3.60–3.74).",
+    "st": "Archive",
+    "v": "02.21",
+    "vd": "2026-12-17",
+    "sz": 1073891,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/m-vave-fm1-psvita/9c2422dae66360096dfc51238caacfb3dbf7b1a459db94161f84b49e411a1ef7.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/m-vave-fm1-psvita/717cd5f313ec35a0f3c64631d148037dbd04c40d6cc18b110613424d3e238ed2.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1494823487",
+    "su": "https://github.com/jorgehontoriaj/m-vave-fm1-psvita",
+    "rp": "https://github.com/jorgehontoriaj/m-vave-fm1-psvita/releases/tag/v02.20",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/jorgehontoriaj/m-vave-fm1-psvita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/jorgehontoriaj/m-vave-fm1-psvita/releases/download/v02.21/fm1vita-02.21.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "nfs-carbon",
     "tid": "NFSCVITA0",
     "n": "NFS Carbon",
@@ -345,6 +475,46 @@
     "ic": "https://archive.org/download/NFSCVita/icon0.png",
     "ss": [
       "https://archive.org/download/NFSCVita/shot0.png"
+    ]
+  },
+  {
+    "id": "nfs3",
+    "tid": "NFS300001",
+    "n": "Need for Speed III: Hot Pursuit",
+    "d": "Need for Speed III: Hot Pursuit native port for PS3, PS Vita and Windows (static recompilation; bring your own game)",
+    "ld": "A native port of **Need for Speed III: Hot Pursuit** (1998) with the community **Modern Patch v1.6.1**, for **PlayStation 3**, **PS Vita** and **Windows**. The game program is translated to C by this project's own static recompiler. It runs natively with its own renderer, sound and controls. There is no emulator and no Windows compatibility layer.",
+    "aids": [
+      "buyukcaglar"
+    ],
+    "cid": "ports",
+    "sids": [
+      "racing"
+    ],
+    "req": "- The downloads contain no game data. You need your own copy of the game (a PC disc) and the free\n- PS Vita: copy the same four to ux0:data/NFS3/GAME/.\n- NEEDS: a PS Vita or PlayStation TV with HENkaku/Enso and VitaShell, about 500 MB free on ux0:.\n- COPY THE GAME FILES (once)",
+    "st": "Archive",
+    "v": "1.3.4",
+    "vd": "2026-12-17",
+    "sz": 5078074,
+    "ic": "https://archive.org/download/psvitaalive-nfs3/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-nfs3/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1481446650",
+    "su": "https://github.com/Buyukcaglar/NFS3",
+    "rp": "https://github.com/Buyukcaglar/NFS3/releases/tag/v1.2",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Buyukcaglar/NFS3"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Buyukcaglar/NFS3/releases/download/v1.3.4/NFS3-v1.3.4-PSVita-nodata.vpk",
+        "rec": true
+      }
     ]
   },
   {
@@ -428,6 +598,46 @@
     ]
   },
   {
+    "id": "subahibi-psvita",
+    "tid": "SHBI00001",
+    "n": "Subahibi",
+    "d": "Wonderful Everyday PS Vita fan port",
+    "ld": "PS Vita port of *Wonderful Everyday Down the Rabbit-Hole* using the prebuilt RenPy-Vita 7 runtime. The port includes editable English compatibility sources, Vita UI, controller mappings and LiveArea files.",
+    "aids": [
+      "haskou"
+    ],
+    "cid": "ports",
+    "sids": [
+      "visual-novel"
+    ],
+    "req": "- Create ux0:data/Subahibi/ and copy these files into it:\n- Copy Subahibi.vpk to ux0:data/.\n- Do not place the RPA files inside ux0:app/SHBI00001/; reinstalling the VPK\n- Then copy the approximately 44 MB VPK to ux0:data/ and install it with\n- Copy all three RPA files into ux0:data/Subahibi/ by USB or FTP.\n- Copy Subahibi.vpk to ux0:data/. Do not install it directly from\n- uma0:; first copy it onto ux0: so VitaShell reads and extracts it from\n- Do not copy the RPA files into ux0:app/SHBI00001/game/. That application\n- from ux0:data/Subahibi/, so an update requires installing only the new VPK\n- plus any RPA file whose hash in SHA256SUMS differs from the copy on ux0:.",
+    "st": "Archive",
+    "v": "1.2.2",
+    "vd": "2026-12-17",
+    "sz": 44274539,
+    "ic": "https://archive.org/download/psvitaalive-subahibi-psvita/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-subahibi-psvita/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1335962126",
+    "su": "https://github.com/haskou/subahibi-psvita",
+    "rp": "https://github.com/haskou/subahibi-psvita/releases/tag/v1.1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/haskou/subahibi-psvita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/haskou/subahibi-psvita/releases/download/v1.2.2/Subahibi.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "super-mario-galaxy",
     "tid": "SMGV00001",
     "n": "Super Mario Galaxy",
@@ -484,6 +694,59 @@
       "https://archive.org/download/smg-vita/shot0.png",
       "https://archive.org/download/smg-vita/shot.png",
       "https://archive.org/download/smg-vita/shot1.png"
+    ]
+  },
+  {
+    "id": "the-sims",
+    "tid": "TSVITA001",
+    "n": "The Sims",
+    "d": "The Sims (2000) on PS Vita: an unofficial native port that plays from your own Legacy Collection files",
+    "ld": "A native PS Vita engine that plays The Sims (2000), with all seven expansion packs, from your own copy of the game's files. It isn't an emulator and not a PC port: a new engine, written for the Vita, that reads the original game's data and runs the game's own code for the Sims and their objects.",
+    "aids": [
+      "marcocatena"
+    ],
+    "cid": "ports",
+    "sids": [
+      "simulation",
+      "strategy",
+      "source-port"
+    ],
+    "v": "1.3.2",
+    "vd": "2026-12-17",
+    "req": "- libshacccg.suprx\n- About 3 GB free on the Vita's memory card (ux0:).",
+    "sz": 5651091,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/marcocatena/TheSimsVita-release/releases/download/v1.3.2/TheSimsVita-v1.3.2.vpk",
+        "sz": 5651091,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/the-sims-ps-vita/Game%20Files%20for%20PSVA.zip",
+        "sz": 3650722202,
+        "xp": "ux0:data/",
+        "ips": [
+          "TheSims"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/marcocatena/TheSimsVita-release"
+      }
+    ],
+    "ic": "https://archive.org/download/the-sims-ps-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/the-sims-ps-vita/shot.png",
+      "https://archive.org/download/the-sims-ps-vita/shot0.jpg",
+      "https://archive.org/download/the-sims-ps-vita/shot1.jpg",
+      "https://archive.org/download/the-sims-ps-vita/shot2.jpg",
+      "https://archive.org/download/the-sims-ps-vita/shot3.jpg"
     ]
   },
   {
@@ -607,6 +870,50 @@
     ]
   },
   {
+    "id": "warband-vita",
+    "tid": "MBWB00001",
+    "n": "Mount & Blade: Warband",
+    "d": "Unofficial native PS Vita port of Mount & Blade: Warband, based on the original Android version (1.071). Calradia is calling...",
+    "ld": "Click the image to watch the release trailer on YouTube.",
+    "aids": [
+      "shadowkingpsv"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- kubridge by bythos14 (https://github.com/bythos14/kubridge/releases), v0.3.1_hotfix or newer.\n- Approximately 1.3 GB of free storage, with additional temporary space if installing from a ZIP archive.\n- The built-in installer prepares the game files directly on the Vita. No manual asset conversion on a PC is required.\n- Original game files are not included. PC, Steam and GOG game files are not supported.\n- This project does not distribute the original game executable, libraries or assets. You must\n- kubridge v0.1 by TheFloW does not work: it lacks kuKernelMemProtect, which the port needs.\n- Copy kubridge.skprx to ur0:tai/ and add its path under the KERNEL line that is already in\n- Your game files, from your own copy of Mount & Blade: Warband 1.071 for Android:\n- Free space on ux0: about 1.3 GB in total. If you copy the zip, it needs about 513 MB more\n- Set up kubridge and libshacccg.suprx first (see [What you need](#what-you-need)). After that, all\n- Start the game once. It creates the folder ux0:data/warband/install/ and shows\n- Copy your game files into ux0:data/warband/install/ with VitaShell (FTP or USB): the APK,",
+    "st": "Archive",
+    "v": "1.0.1",
+    "vd": "2026-12-17",
+    "sz": 3396553,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/warband-vita/67e15a1294fba4b64e9e2ef384f32744e1203a71a0be3566e267338b8dbe5464.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/warband-vita/296e185bec4955f68db77a218eea6de83468d9a92256a1c70a29e01f54418019.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/warband-vita/7b7c2b3bd156f3ed35487770fb13a72bc5afa4cfe6e1b54f9c04b7585b51eb0b.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/warband-vita/eabb220133d90ad331476700a2e37361bcd76bb993754c297f404eb6aaf3111e.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/warband-vita/6d14db0153a1d877bb68e0bdeaaa0574e14484c5989feb196cfd7d840ee0da11.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/warband-vita/e1139d2643a754eb69179a3418dec9d50323f0e8fc0698e08e0e4e27eb4268a2.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1492684064",
+    "su": "https://github.com/ShadowKingPSV/warband-vita",
+    "rp": "https://github.com/ShadowKingPSV/warband-vita/releases/tag/v1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/ShadowKingPSV/warband-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/ShadowKingPSV/warband-vita/releases/download/v1.0.1/warband.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "worms-armageddon-vita",
     "tid": "WAVT00005",
     "n": "Worms Armageddon Vita",
@@ -619,17 +926,17 @@
     "sids": [
       "strategy"
     ],
-    "v": "v0.0.1",
+    "v": "0.0.1.1",
     "vd": "2026-12-17",
     "req": "Requires a homebrew-enabled PS Vita and files from your own Worms Armageddon GOG v3.8.1 PC installation. Copy the installation contents to ux0:data/WormsArmageddon/game/, retaining WA.exe and original subdirectories. No additional plugins are known to be required; a plugin-free hardware test is pending.",
-    "sz": 13067166,
+    "sz": 13075527,
     "st": "Verified",
     "l": [
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/zenaror/minhocas-armagedom/releases/download/v0.0.1/Worms-Armageddon-02.68.vpk",
-        "sz": 13067166,
+        "u": "https://github.com/zenaror/minhocas-armagedom/releases/download/v0.0.1.1/Worms-Armageddon.vpk",
+        "sz": 13075527,
         "rec": true
       },
       {
@@ -1042,50 +1349,6 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-vitasim/vitasim%20v1.1.0.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
-    "id": "warband-vita",
-    "tid": "MBWB00001",
-    "n": "Mount & Blade: Warband",
-    "d": "Unofficial native PS Vita port of Mount & Blade: Warband, based on the original Android version (1.071). Calradia is calling...",
-    "ld": "Click the image to watch the release trailer on YouTube.",
-    "aids": [
-      "shadowkingpsv"
-    ],
-    "cid": "ports",
-    "sids": [
-      "other"
-    ],
-    "req": "- kubridge by bythos14 (https://github.com/bythos14/kubridge/releases), v0.3.1_hotfix or newer.\n- Approximately 1.3 GB of free storage, with additional temporary space if installing from a ZIP archive.\n- The built-in installer prepares the game files directly on the Vita. No manual asset conversion on a PC is required.\n- Original game files are not included. PC, Steam and GOG game files are not supported.\n- This project does not distribute the original game executable, libraries or assets. You must\n- kubridge v0.1 by TheFloW does not work: it lacks kuKernelMemProtect, which the port needs.\n- Copy kubridge.skprx to ur0:tai/ and add its path under the KERNEL line that is already in\n- Your game files, from your own copy of Mount & Blade: Warband 1.071 for Android:\n- Free space on ux0: about 1.3 GB in total. If you copy the zip, it needs about 513 MB more\n- Set up kubridge and libshacccg.suprx first (see [What you need](#what-you-need)). After that, all\n- Start the game once. It creates the folder ux0:data/warband/install/ and shows\n- Copy your game files into ux0:data/warband/install/ with VitaShell (FTP or USB): the APK,",
-    "st": "Archive",
-    "v": "1.0",
-    "vd": "2026-12-16",
-    "sz": 3397673,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/warband-vita/67e15a1294fba4b64e9e2ef384f32744e1203a71a0be3566e267338b8dbe5464.png",
-    "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/warband-vita/296e185bec4955f68db77a218eea6de83468d9a92256a1c70a29e01f54418019.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/warband-vita/7b7c2b3bd156f3ed35487770fb13a72bc5afa4cfe6e1b54f9c04b7585b51eb0b.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/warband-vita/eabb220133d90ad331476700a2e37361bcd76bb993754c297f404eb6aaf3111e.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/warband-vita/6d14db0153a1d877bb68e0bdeaaa0574e14484c5989feb196cfd7d840ee0da11.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/warband-vita/e1139d2643a754eb69179a3418dec9d50323f0e8fc0698e08e0e4e27eb4268a2.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1492684064",
-    "su": "https://github.com/ShadowKingPSV/warband-vita",
-    "rp": "https://github.com/ShadowKingPSV/warband-vita/releases/tag/v1.0",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/ShadowKingPSV/warband-vita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://github.com/ShadowKingPSV/warband-vita/releases/download/v1.0/warband.vpk",
         "rec": true
       }
     ]
@@ -1610,46 +1873,6 @@
     ]
   },
   {
-    "id": "nfs3",
-    "tid": "NFS300001",
-    "n": "Need for Speed III: Hot Pursuit",
-    "d": "Need for Speed III: Hot Pursuit native port for PS3, PS Vita and Windows (static recompilation; bring your own game)",
-    "ld": "A native port of **Need for Speed III: Hot Pursuit** (1998) with the community **Modern Patch v1.6.1**, for **PlayStation 3**, **PS Vita** and **Windows**. The game program is translated to C by this project's own static recompiler. It runs natively with its own renderer, sound and controls. There is no emulator and no Windows compatibility layer.",
-    "aids": [
-      "buyukcaglar"
-    ],
-    "cid": "ports",
-    "sids": [
-      "racing"
-    ],
-    "req": "- The downloads contain no game data. You need your own copy of the game (a PC disc) and the free\n- PS Vita: copy the same four to ux0:data/NFS3/GAME/.\n- NEEDS: a PS Vita or PlayStation TV with HENkaku/Enso and VitaShell, about 500 MB free on ux0:.\n- COPY THE GAME FILES (once)",
-    "st": "Archive",
-    "v": "1.3.3",
-    "vd": "2026-12-15",
-    "sz": 5077446,
-    "ic": "https://archive.org/download/psvitaalive-nfs3/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-nfs3/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1481446650",
-    "su": "https://github.com/Buyukcaglar/NFS3",
-    "rp": "https://github.com/Buyukcaglar/NFS3/releases/tag/v1.2",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/Buyukcaglar/NFS3"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-nfs3/nfs3%20v1.3.3.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
     "id": "nfsse",
     "tid": "NFSSE0001",
     "n": "The Need for Speed: Special Edition",
@@ -1963,52 +2186,6 @@
         "rec": true
       }
     ]
-  },
-  {
-    "id": "modernflow",
-    "tid": "MODFLWC01",
-    "n": "ModernFlow",
-    "d": "Native C PS Vita game launcher with PSish, DECKish, Xish, and NSWish views.",
-    "ld": "ModernFlow is a native C game launcher for PlayStation Vita with four customizable view styles (PSish, DECKish, Xish, and NSWish), direct Vita/emulator/Adrenaline launching, SteamGridDB artwork downloading, and built-in plugin management.",
-    "aids": [
-      "eurycake"
-    ],
-    "cid": "utilities",
-    "sids": [
-      "launcher"
-    ],
-    "v": "0.5.3",
-    "vd": "2026-12-14",
-    "req": "Not specified",
-    "sz": 10551107,
-    "st": "Verified",
-    "ic": "https://raw.githubusercontent.com/Eurycake/Modernflow/main/assets/sce_sys/icon0.png",
-    "ss": [
-      "https://raw.githubusercontent.com/Eurycake/Modernflow/main/screenshots/psish.jpg",
-      "https://raw.githubusercontent.com/Eurycake/Modernflow/main/screenshots/deckish.jpg",
-      "https://raw.githubusercontent.com/Eurycake/Modernflow/main/screenshots/xish.jpg",
-      "https://raw.githubusercontent.com/Eurycake/Modernflow/main/screenshots/nswish.jpg"
-    ],
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-modernflow/modernflow%20v0.5.3.vpk",
-        "rec": true
-      },
-      {
-        "t": "Official Website",
-        "n": "Release Page",
-        "u": "https://github.com/Eurycake/Modernflow/releases/tag/v0.5.3"
-      },
-      {
-        "t": "Repository",
-        "n": "Repository",
-        "u": "https://github.com/Eurycake/Modernflow"
-      }
-    ],
-    "rp": "https://github.com/Eurycake/Modernflow/releases",
-    "ua": "2026-12-14T14:34:22+00:00"
   },
   {
     "id": "switchfin",
@@ -3011,46 +3188,6 @@
     ]
   },
   {
-    "id": "m-vave-fm1-psvita",
-    "tid": "FMVT00001",
-    "n": "FM-1 Vita",
-    "d": "M-Vave FM-1",
-    "ld": "[]( [](LICENSE) [](docs/plugins.md)",
-    "aids": [
-      "jorgehontoriaj"
-    ],
-    "cid": "plugins",
-    "sids": [
-      "other"
-    ],
-    "req": "- Una PS Vita o PS TV con HENkaku o Ensō (firmware 3.60–3.74).",
-    "st": "Archive",
-    "v": "02.20-preview",
-    "vd": "2026-12-13",
-    "sz": 1073889,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/m-vave-fm1-psvita/9c2422dae66360096dfc51238caacfb3dbf7b1a459db94161f84b49e411a1ef7.png",
-    "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/m-vave-fm1-psvita/717cd5f313ec35a0f3c64631d148037dbd04c40d6cc18b110613424d3e238ed2.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1494823487",
-    "su": "https://github.com/jorgehontoriaj/m-vave-fm1-psvita",
-    "rp": "https://github.com/jorgehontoriaj/m-vave-fm1-psvita/releases/tag/v02.20",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/jorgehontoriaj/m-vave-fm1-psvita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://github.com/jorgehontoriaj/m-vave-fm1-psvita/releases/download/v02.20/fm1vita-02.20.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
     "id": "princesse-lila",
     "tid": "PRLA00001",
     "n": "Princesse Lila",
@@ -3506,50 +3643,6 @@
     "si": "gh:1476210074",
     "su": "https://github.com/fenixfelix/DEMENTOforVITA",
     "rp": "https://github.com/fenixfelix/DEMENTOforVITA/releases/tag/v0.1.0-beta"
-  },
-  {
-    "id": "fjones",
-    "tid": "FJNS00001",
-    "n": "Frankie Jones 3D",
-    "d": "Frankie Jones 3D",
-    "ld": "Frankie Jones 3D** is a first-person 3D game in 320x200 and 256 colors for MS-DOS, Windows, Linux (x86-64 and ARM64), macOS, FreeBSD, the web browser, Android, and the PSP, PS Vita and Nintendo 3DS, with a Doom-style BSP software renderer. The target machine is a 486DX with 8 MB of RAM and VLB graphics. In the code, files and executables it goes by the short name `fjones` (`FJONES.EXE` on DOS).",
-    "aids": [
-      "axelei"
-    ],
-    "cid": "networking",
-    "sids": [
-      "web-browser"
-    ],
-    "req": "- On the 3DS, sound needs the console's DSP firmware in sdmc:/3ds/dspfirm.cdc: without",
-    "st": "Archive",
-    "v": "0.4.1",
-    "vd": "2026-12-12",
-    "sz": 16617705,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fjones/c71856eb79d28a3af74747ec842e7d5530e42de6943fe221db0f2926cdd73007.png",
-    "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fjones/66528789d0b4b557c7f96c60e77fb8010e2faafa8c37e00f96a4343baae1d836.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fjones/b747c5113228a1cdce9f8bbdd5eeaa14ec9e4d92b5b162c806e373fe172749ce.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fjones/1d027c916feb3177525f743fd1986f429cbb3edffbcdd94a898a97d597e283cb.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fjones/ceb93604afa1ab1590242309e52fa62d4093f5ec09df7f89fa115bc4f734ef26.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fjones/9798c5b736c145264c693623b6835f58a129af105dc8561b6d376be7d59b3e44.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1485585661",
-    "su": "https://github.com/axelei/fjones",
-    "rp": "https://github.com/axelei/fjones/releases/tag/0.4.1",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/axelei/fjones"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://github.com/axelei/fjones/releases/download/0.4.1/fjones-0.4.1-vita.vpk",
-        "rec": true
-      }
-    ]
   },
   {
     "id": "nfsu2-pacmanics",
@@ -5942,59 +6035,6 @@
     "ic": "https://archive.org/download/sh3-vita/icon0.png",
     "ss": [
       "https://archive.org/download/sh3-vita/shot0.png"
-    ]
-  },
-  {
-    "id": "the-sims",
-    "tid": "TSVITA001",
-    "n": "The Sims",
-    "d": "The Sims (2000) on PS Vita: an unofficial native port that plays from your own Legacy Collection files",
-    "ld": "A native PS Vita engine that plays The Sims (2000), with all seven expansion packs, from your own copy of the game's files. It isn't an emulator and not a PC port: a new engine, written for the Vita, that reads the original game's data and runs the game's own code for the Sims and their objects.",
-    "aids": [
-      "marcocatena"
-    ],
-    "cid": "ports",
-    "sids": [
-      "simulation",
-      "strategy",
-      "source-port"
-    ],
-    "v": "1.3.1",
-    "vd": "2026-12-08",
-    "req": "- libshacccg.suprx\n- About 3 GB free on the Vita's memory card (ux0:).",
-    "sz": 5646492,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/the-sims-ps-vita/the-sims%20v1.3.1.vpk",
-        "sz": 5646492,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/the-sims-ps-vita/Game%20Files%20for%20PSVA.zip",
-        "sz": 3650722202,
-        "xp": "ux0:data/",
-        "ips": [
-          "TheSims"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/marcocatena/TheSimsVita-release"
-      }
-    ],
-    "ic": "https://archive.org/download/the-sims-ps-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/the-sims-ps-vita/shot.png",
-      "https://archive.org/download/the-sims-ps-vita/shot0.jpg",
-      "https://archive.org/download/the-sims-ps-vita/shot1.jpg",
-      "https://archive.org/download/the-sims-ps-vita/shot2.jpg",
-      "https://archive.org/download/the-sims-ps-vita/shot3.jpg"
     ]
   },
   {
@@ -8897,46 +8937,6 @@
         "ips": [
           "pes2012ios"
         ]
-      }
-    ]
-  },
-  {
-    "id": "subahibi-psvita",
-    "tid": "SHBI00001",
-    "n": "Subahibi",
-    "d": "Wonderful Everyday PS Vita fan port",
-    "ld": "PS Vita port of *Wonderful Everyday Down the Rabbit-Hole* using the prebuilt RenPy-Vita 7 runtime. The port includes editable English compatibility sources, Vita UI, controller mappings and LiveArea files.",
-    "aids": [
-      "haskou"
-    ],
-    "cid": "ports",
-    "sids": [
-      "visual-novel"
-    ],
-    "req": "- Create ux0:data/Subahibi/ and copy these files into it:\n- Copy Subahibi.vpk to ux0:data/.\n- Do not place the RPA files inside ux0:app/SHBI00001/; reinstalling the VPK\n- Then copy the approximately 44 MB VPK to ux0:data/ and install it with\n- Copy all three RPA files into ux0:data/Subahibi/ by USB or FTP.\n- Copy Subahibi.vpk to ux0:data/. Do not install it directly from\n- uma0:; first copy it onto ux0: so VitaShell reads and extracts it from\n- Do not copy the RPA files into ux0:app/SHBI00001/game/. That application\n- from ux0:data/Subahibi/, so an update requires installing only the new VPK\n- plus any RPA file whose hash in SHA256SUMS differs from the copy on ux0:.",
-    "st": "Archive",
-    "v": "1.2.0",
-    "vd": "2026-12-03",
-    "sz": 44272547,
-    "ic": "https://archive.org/download/psvitaalive-subahibi-psvita/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-subahibi-psvita/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1335962126",
-    "su": "https://github.com/haskou/subahibi-psvita",
-    "rp": "https://github.com/haskou/subahibi-psvita/releases/tag/v1.1.0",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/haskou/subahibi-psvita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-subahibi-psvita/subahibi-psvita%20v1.2.0.vpk",
-        "rec": true
       }
     ]
   },
