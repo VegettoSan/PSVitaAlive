@@ -29,7 +29,7 @@ from scripts.archive_backup_batch import (
 from scripts.archive_backup_batch_preview import (
     archive_id, media_archive_id, upload_map, resolve_item,
 )
-from scripts.archive_item_creation import put_file, verify_remote, identifier_options
+from scripts.archive_item_creation import put_file, verify_remote, recognized_identifier_options
 from scripts.catalog_schema_v2 import to_v1
 from scripts.sync_release_updates import select_current_download
 
@@ -127,7 +127,7 @@ def resolve_target(app, known):
     primary = archive_id(link.get("url")) if link else None
     refs = {i for u in media_urls(app) if (i := media_archive_id(u))}
     if primary and (refs == {primary} or
-                    (not refs and primary in identifier_options(app["id"]))):
+                    (not refs and primary in recognized_identifier_options(app["id"], app.get("title_id")))):
         return primary, "primary-vpk-corroborated"
     return None, "No unambiguous managed item; review required"
 

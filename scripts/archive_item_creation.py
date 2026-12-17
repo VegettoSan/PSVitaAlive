@@ -117,9 +117,36 @@ def lookup(identifier):
     return data
 
 
-def identifier_options(app_id):
+def legacy_identifier_options(app_id):
+    """Read-only compatibility names used before Title ID was added."""
+    if not re.fullmatch(r"[a-z0-9][a-z0-9-]{0,70}", str(app_id or "")):
+        raise Deferred("PENDING_MANUAL", "Invalid application ID for Archive.org identifier")
     base = "psvitaalive-" + app_id
     return (base, base + "-psvita", base + "-homebrew", base + "-archive")
+
+
+def identifier_options(app_id, title_id):
+    """New Archive.org destinations always include the canonical PS Vita Title ID."""
+    if not re.fullmatch(r"[a-z0-9][a-z0-9-]{0,70}", str(app_id or "")):
+        raise Deferred("PENDING_MANUAL", "Invalid application ID for Archive.org identifier")
+    if (not isinstance(title_id, str)
+            or not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9._-]{0,31}", title_id.strip())):
+        raise Deferred("PENDING_MANUAL", "Missing or unsafe Title ID for new Archive.org item")
+    base = "psvitaalive-" + app_id + "-" + title_id.strip().lower()
+    options = [base] if len(base) <= 100 else []
+    for suffix in ("-psvita", "-homebrew", "-archive"):
+        candidate = base + suffix
+        if len(candidate) <= 100:
+            options.append(candidate)
+    if not options:
+        raise Deferred("PENDING_MANUAL", "Application and Title ID exceed Archive.org identifier limit")
+    return tuple(options)
+
+
+def recognized_identifier_options(app_id, title_id=None):
+    """Accept both generations when locating/resuming; only the modern set is creatable."""
+    modern = identifier_options(app_id, title_id) if title_id is not None else ()
+    return tuple(dict.fromkeys((*modern, *legacy_identifier_options(app_id))))
 
 
 def safe_search_title(name):
@@ -138,7 +165,7 @@ def safe_search_title(name):
     return title if any(c.isalnum() for c in title) else ""
 
 
-def search_pilot(owner, app_id=PILOT, title="VitaForge"):
+def search_pilot(owner, app_id=PILOT, title="VitaForge", title_id=None):
     # Scope search to configured account; check exact identifier occupancy separately.
     owner = owner.strip()
     if not re.fullmatch(r"[a-z0-9][a-z0-9-]{0,90}", app_id) or not title or safe_search_title(title) != title:
@@ -151,7 +178,13 @@ def search_pilot(owner, app_id=PILOT, title="VitaForge"):
     legacy = re.sub(r"[^A-Za-z0-9 ._()-]", " ", title).strip()[:100].strip()
     if legacy != title and any(c.isalnum() for c in legacy):
         phrases.append(legacy)
-    terms = " OR ".join([f'title:"{phrase}"' for phrase in phrases] + [f"identifier:*{app_id}*"])
+    identity_terms = [f"identifier:*{app_id}*"]
+    if title_id is not None:
+        if (not isinstance(title_id, str)
+                or not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9._-]{0,31}", title_id.strip())):
+            raise Deferred("PENDING_MANUAL", "Unsafe Title ID search identity")
+        identity_terms.append(f"identifier:*{title_id.strip().lower()}*")
+    terms = " OR ".join([f'title:"{phrase}"' for phrase in phrases] + identity_terms)
     try:
         r = requests.get("https://archive.org/advancedsearch.php", params={
             "q": f'uploader:"{owner}" AND ({terms})',
@@ -254,21 +287,24 @@ def catalog_search_exclusions(root, app, *, verify_other_vpks=None):
     return unrelated
 
 
-def select_destination(app_id, owner, *, fetch=lookup, search=search_pilot, unrelated=None):
-    """First free stable identifier; never duplicate a known owned item.
+def select_destination(app_id, owner, *, title_id, fetch=lookup, search=None, unrelated=None):
+    """Choose a free Title-ID-qualified item; previous names remain lookup-only.
 
-    Check all four options for ownership before selecting a free one.
-    Alternatives are allowed only before any upload checkpoint exists.
+    Legacy identifiers are inspected before a new item is created. An old item
+    owned by this account stops creation so it can be reconciled explicitly
+    instead of silently creating a second copy.
     """
-    options = identifier_options(app_id)
-    free = []
+    options = identifier_options(app_id, title_id)
+    legacy_options = legacy_identifier_options(app_id)
     checked = {}
-    for candidate in options:
+    free = []
+    for candidate in (*options, *legacy_options):
         md = fetch(candidate)
         checked[candidate] = md
         if md is None:
-            print(f"Archive discovery: {candidate} available", flush=True)
-            free.append(candidate)
+            if candidate in options:
+                print(f"Archive discovery: {candidate} available", flush=True)
+                free.append(candidate)
             continue
         if item_owned_by_account(md, owner)[0]:
             raise Deferred("PENDING_MANUAL", f"Existing own candidate: {candidate}")
@@ -276,8 +312,10 @@ def select_destination(app_id, owner, *, fetch=lookup, search=search_pilot, unre
         if not isinstance(uploader, str) or not uploader.strip():
             raise Deferred("PENDING_MANUAL", f"Unknown owner: {candidate}")
         print(f"Archive discovery: {candidate} occupied by another account", flush=True)
-    matches = search(owner)
+    matches = (search(owner) if search is not None
+               else search_pilot(owner, app_id, title_id=title_id))
     print(f"Archive discovery: {len(matches)} account search identifiers: {', '.join(matches) or 'none'}", flush=True)
+    exact_options = set(options) | set(legacy_options)
     for candidate in matches:
         md = checked[candidate] if candidate in checked else fetch(candidate)
         if md is None:
@@ -286,15 +324,15 @@ def select_destination(app_id, owner, *, fetch=lookup, search=search_pilot, unre
         if not isinstance(uploader, str) or not uploader.strip():
             raise Deferred("PENDING_MANUAL", f"Unknown owner: {candidate}")
         if item_owned_by_account(md, owner)[0]:
-            # Only broad search hits may be ruled out. Occupied exact
-            # destination options remain protected, regardless of metadata.
-            if candidate not in options and unrelated is not None and unrelated(candidate, md):
+            # Only unrelated broad-search hits may be ignored. Exact modern
+            # and legacy identities are always protected from duplication.
+            if candidate not in exact_options and unrelated is not None and unrelated(candidate, md):
                 print(f"Archive discovery: {candidate} belongs to a different canonical VPK; ignoring search hit", flush=True)
                 continue
             raise Deferred("PENDING_MANUAL", f"Existing own candidate: {candidate}")
         print(f"Archive discovery: {candidate} belongs to another account", flush=True)
     if not free:
-        raise Deferred("PENDING_MANUAL", "All four identifier options are occupied")
+        raise Deferred("PENDING_MANUAL", "All Title-ID-qualified identifier options are occupied")
     print(f"Archive discovery: selected {free[0]}", flush=True)
     return free[0]
 
@@ -620,8 +658,10 @@ def run_pilot(root, creds):
         raise Deferred("SOURCE_REVIEW", reason)
     if asset["version"] != "0.1.15":
         raise Deferred("PENDING_MANUAL", "Pilot is pinned to reviewed release 0.1.15")
-    identifier = job.get("identifier") if job else select_destination(PILOT, creds[2])
-    if identifier not in identifier_options(PILOT):
+    identifier = job.get("identifier") if job else select_destination(
+        PILOT, creds[2], title_id=app["title_id"],
+        search=lambda owner: search_pilot(owner, PILOT, app["name"], title_id=app["title_id"]))
+    if identifier not in recognized_identifier_options(PILOT, app["title_id"]):
         raise Deferred("PENDING_MANUAL", "Invalid creation checkpoint identifier")
     item = {"app_id": PILOT, "version": asset["version"], "source_url": asset["url"],
             "size_bytes": 6353031, "archive_identifier": identifier}  # pinned official VitaForge bytes
@@ -643,7 +683,9 @@ def run_pilot(root, creds):
             if files != staged_files or media != staged_media:
                 raise Deferred("PENDING_MANUAL", "Source payload changed since checkpoint")
         else:
-            identifier = select_destination(PILOT, creds[2])
+            identifier = select_destination(
+                PILOT, creds[2], title_id=app["title_id"],
+                search=lambda owner: search_pilot(owner, PILOT, app["name"], title_id=app["title_id"]))
             item["archive_identifier"] = identifier
             files, media = staged_files, staged_media
             job = {"identifier": identifier, "source_url": asset["url"],

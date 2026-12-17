@@ -8,6 +8,15 @@ from scripts.archive_backup_batch import Deferred
 
 
 class CreationTests(unittest.TestCase):
+    def test_search_also_uses_title_id_for_discovery(self):
+        with patch.object(a.requests, "get") as get:
+            get.return_value.status_code = 200
+            get.return_value.json.return_value = {"response": {"numFound": 0, "docs": []}}
+            self.assertEqual(a.search_pilot("owner@example.org", "alice-app", "Alice", title_id="ALICE1001"), [])
+            query = get.call_args.kwargs["params"]["q"]
+            self.assertIn("identifier:*alice-app*", query)
+            self.assertIn("identifier:*alice1001*", query)
+
     def test_unicode_account_search_is_scoped_and_safe(self):
         for title in ("云音", "日本語ゲーム", "테스트 게임", "Музыкальный плеер", "Música", "العربية", "Descent ディセント"):
             with self.subTest(title=title), patch.object(a.requests, "get") as get:
@@ -83,6 +92,35 @@ class CreationTests(unittest.TestCase):
         self.assertEqual(validated_files, files)
         self.assertEqual(media, {})
 
+    def test_new_identifiers_include_title_id_and_legacy_names_are_lookup_only(self):
+        modern = a.identifier_options("american-mcgees-alice", "ALICE1001")
+        self.assertEqual(modern[0], "psvitaalive-american-mcgees-alice-alice1001")
+        self.assertTrue(all("alice1001" in item for item in modern))
+        self.assertEqual(a.legacy_identifier_options("american-mcgees-alice"), (
+            "psvitaalive-american-mcgees-alice",
+            "psvitaalive-american-mcgees-alice-psvita",
+            "psvitaalive-american-mcgees-alice-homebrew",
+            "psvitaalive-american-mcgees-alice-archive"))
+        self.assertTrue(set(a.legacy_identifier_options("american-mcgees-alice")).issubset(
+            a.recognized_identifier_options("american-mcgees-alice", "ALICE1001")))
+        with self.assertRaises(Deferred):
+            a.identifier_options("american-mcgees-alice", "../ALICE1001")
+
+    def test_owned_legacy_identifier_blocks_duplicate_new_creation(self):
+        legacy = a.legacy_identifier_options("vitaforge")[0]
+        own = {"metadata": {"uploader": "expected"}, "files": []}
+        with self.assertRaisesRegex(Deferred, "Existing own candidate"):
+            a.select_destination("vitaforge", "expected", title_id="VITAFORGE",
+                fetch=lambda item: own if item == legacy else None,
+                search=lambda _: [])
+
+    def test_legacy_names_are_never_selected_for_new_items(self):
+        third_party = {"metadata": {"uploader": "another-account"}, "files": []}
+        selected = a.select_destination("vitaforge", "expected", title_id="VITAFORGE",
+            fetch=lambda item: third_party if item in a.legacy_identifier_options("vitaforge") else None,
+            search=lambda _: [])
+        self.assertEqual(selected, a.identifier_options("vitaforge", "VITAFORGE")[0])
+
     def test_history_prevents_creation(self):
         self.assertEqual(a.archive_hints({"id": "vitaforge"}, {"vitaforge": {"old-item"}}),
                          {"old-item"})
@@ -99,8 +137,8 @@ class CreationTests(unittest.TestCase):
 
     def test_third_party_match_does_not_block_free_identifier(self):
         data = {"metadata": {"uploader": "other"}, "files": []}
-        options = a.identifier_options("vitaforge")
-        selected = a.select_destination("vitaforge", "expected",
+        options = a.identifier_options("vitaforge", "VITAFORGE")
+        selected = a.select_destination("vitaforge", "expected", title_id="VITAFORGE",
             fetch=lambda i: data if i == "unrelated-vitaforge" else None,
             search=lambda owner: ["unrelated-vitaforge"])
         self.assertEqual(selected, options[0])
@@ -108,7 +146,7 @@ class CreationTests(unittest.TestCase):
     def test_owned_alternate_identifier_blocks_creation(self):
         data = {"metadata": {"uploader": "expected"}, "files": []}
         with self.assertRaisesRegex(Deferred, "Existing own candidate: old-vitaforge"):
-            a.select_destination("vitaforge", "expected",
+            a.select_destination("vitaforge", "expected", title_id="VITAFORGE",
                 fetch=lambda i: data if i == "old-vitaforge" else None,
                 search=lambda owner: ["old-vitaforge"])
 
@@ -126,10 +164,10 @@ class CreationTests(unittest.TestCase):
             (root / "apps" / "amnesia.json").write_text(json.dumps(other), encoding="utf-8")
             unrelated = a.catalog_search_exclusions(root, app)
             def select(candidate_md):
-                return a.select_destination(app["id"], "expected",
+                return a.select_destination(app["id"], "expected", title_id=app["title_id"],
                     fetch=lambda i: candidate_md if i == ident else None,
                     search=lambda owner: [ident], unrelated=unrelated)
-            self.assertEqual(select(md), "psvitaalive-descent-vita")
+            self.assertEqual(select(md), "psvitaalive-descent-vita-dsct00001")
             for ambiguous in (
                 {**md, "files": []},
                 {**md, "files": md["files"] + [{"name": "Descent1.0.3.vpk"}]},
@@ -164,9 +202,9 @@ class CreationTests(unittest.TestCase):
                 seen.append((identifier, files, title_id))
                 return True
             checker = a.catalog_search_exclusions(root, target, verify_other_vpks=verify)
-            self.assertEqual(a.select_destination("srb2-vita", "expected",
+            self.assertEqual(a.select_destination("srb2-vita", "expected", title_id="SRBV00001",
                 fetch=lambda x: md if x == ident else None, search=lambda _: [ident],
-                unrelated=checker), "psvitaalive-srb2-vita")
+                unrelated=checker), "psvitaalive-srb2-vita-srbv00001")
             self.assertEqual(seen, [(ident, entries, "srb2kart0")])
             self.assertFalse(checker(ident, {**md, "metadata": {**md["metadata"], "title_id": "SRBV00001"}}))
             self.assertFalse(a.catalog_search_exclusions(root, target,
@@ -174,39 +212,39 @@ class CreationTests(unittest.TestCase):
 
     def test_exact_destination_never_ignored_by_search_exclusion(self):
         with self.assertRaisesRegex(Deferred, "Existing own candidate"):
-            a.select_destination("descent-vita", "expected",
-                fetch=lambda i: {"metadata": {"uploader": "expected"}, "files": []} if i == "psvitaalive-descent-vita" else None,
+            a.select_destination("descent-vita", "expected", title_id="DSCT00001",
+                fetch=lambda i: {"metadata": {"uploader": "expected"}, "files": []} if i == "psvitaalive-descent-vita-dsct00001" else None,
                 search=lambda owner: [], unrelated=lambda candidate, md: True)
 
     def test_three_occupied_options_select_fourth(self):
         data = {"metadata": {"uploader": "other"}, "files": []}
-        options = a.identifier_options("vitaforge")
-        self.assertEqual(a.select_destination("vitaforge", "expected",
+        options = a.identifier_options("vitaforge", "VITAFORGE")
+        self.assertEqual(a.select_destination("vitaforge", "expected", title_id="VITAFORGE",
             fetch=lambda i: data if i in options[:3] else None,
             search=lambda owner: []), options[3])
 
     def test_all_four_occupied_stop(self):
         data = {"metadata": {"uploader": "other"}, "files": []}
-        with self.assertRaisesRegex(Deferred, "All four"):
-            a.select_destination("vitaforge", "expected",
+        with self.assertRaisesRegex(Deferred, "All Title-ID-qualified"):
+            a.select_destination("vitaforge", "expected", title_id="VITAFORGE",
                 fetch=lambda i: data, search=lambda owner: [])
 
     def test_owned_later_option_blocks_even_if_first_free(self):
         data = {"metadata": {"uploader": "expected"}, "files": []}
-        last = a.identifier_options("vitaforge")[-1]
+        last = a.identifier_options("vitaforge", "VITAFORGE")[-1]
         with self.assertRaisesRegex(Deferred, "Existing own candidate"):
-            a.select_destination("vitaforge", "expected",
+            a.select_destination("vitaforge", "expected", title_id="VITAFORGE",
                 fetch=lambda i: data if i == last else None, search=lambda owner: [])
 
     def test_unknown_owner_blocks_creation(self):
         with self.assertRaisesRegex(Deferred, "Unknown owner"):
-            a.select_destination("vitaforge", "expected",
+            a.select_destination("vitaforge", "expected", title_id="VITAFORGE",
                 fetch=lambda i: {"metadata": {}, "files": []} if i == "other-vitaforge" else None,
                 search=lambda owner: ["other-vitaforge"])
 
     def test_metadata_outage_does_not_choose_other_identifier(self):
         with self.assertRaisesRegex(Deferred, "unavailable"):
-            a.select_destination("vitaforge", "expected",
+            a.select_destination("vitaforge", "expected", title_id="VITAFORGE",
                 fetch=lambda i: (_ for _ in ()).throw(Deferred("WAITING_ARCHIVE", "unavailable")),
                 search=lambda owner: [])
 

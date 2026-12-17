@@ -560,14 +560,15 @@ def run_one(root, app_id, spec, creds, counts):
         asset = check_candidate(app, app_id, spec, counts)
     reserved = reserved_identifiers(root, app_id)
     def choose():
-        candidate = initial.select_destination(app_id, creds[2],
-            search=lambda owner: initial.search_pilot(owner, app_id, spec["search_title"]),
+        candidate = initial.select_destination(app_id, creds[2], title_id=app["title_id"],
+            search=lambda owner: initial.search_pilot(
+                owner, app_id, spec["search_title"], title_id=app["title_id"]),
             unrelated=initial.catalog_search_exclusions(root, app, verify_other_vpks=verify_archive_search_vpks))
         if candidate.casefold() in reserved:
             raise Deferred("PENDING_MANUAL", "Identifier reserved by another app checkpoint")
         return candidate
     identifier = job.get("identifier") if job else (linked_identifier if existing_item else choose())
-    if ((not existing_item and identifier not in initial.identifier_options(app_id))
+    if ((not existing_item and identifier not in initial.recognized_identifier_options(app_id, app["title_id"]))
             or not isinstance(identifier, str) or identifier.casefold() in reserved):
         raise Deferred("PENDING_MANUAL", "Invalid or reserved checkpoint identifier")
     item = {"app_id": app_id, "version": asset["version"], "source_url": asset["url"],

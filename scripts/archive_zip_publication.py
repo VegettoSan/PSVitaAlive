@@ -201,8 +201,8 @@ def destination(root, app, state, owner):
     if any(j["app_id"] == app_id and j.get("create") and j.get("status") != FINAL for j in state["jobs"].values()):
         raise Deferred("VERIFYING", "Earlier ZIP first creation is still pending")
     title = re.sub(r"[^A-Za-z0-9 ._()-]", " ", app["name"]).strip()[:100].strip()
-    identifier = initial.select_destination(app_id, owner,
-        search=lambda o: initial.search_pilot(o, app_id, title),
+    identifier = initial.select_destination(app_id, owner, title_id=app["title_id"],
+        search=lambda o: initial.search_pilot(o, app_id, title, title_id=app["title_id"]),
         unrelated=initial.catalog_search_exclusions(root, app))
     if identifier.casefold() in fresh.reserved_identifiers(root, app_id):
         raise Deferred("SOURCE_REVIEW", "Destination reserved by another app")
@@ -263,7 +263,7 @@ def run_one(root, state, app, repo, tag, release, proof, creds, *, publish=git_p
             raise Deferred("SOURCE_REVIEW", "Checkpoint VPK digest mismatch")
         identifier, create = job["identifier"], job["create"]
         if create:
-            if identifier not in initial.identifier_options(app_id):
+            if identifier not in initial.recognized_identifier_options(app_id, app["title_id"]):
                 raise Deferred("SOURCE_REVIEW", "Invalid first creation identifier")
             hints = initial.archive_hints(app, upload_map(root / initial.LOG))
             if hints - {identifier}:
