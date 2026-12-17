@@ -3,7 +3,7 @@
   "tid": "PKMNSS001",
   "n": "Pokemon SoulSilver",
   "d": "Native single-screen 16:9 widescreen PS Vita port of Pokemon SoulSilver.",
-  "ld": "Native-speed single-screen 16:9 widescreen (960x544) PlayStation Vita port of Pokemon SoulSilver (PKMNSS001), powered by static AOT ARMv5->ARMv7-A recompilation, native ARM7 HLE, PlayStation button prompts, and hardware-accelerated vitaGL (SGX543MP4+) 3D rendering across all 4 Vita CPU cores.",
+  "ld": "Native-speed single-screen 16:9 widescreen (960x544) PlayStation Vita port of Pokemon SoulSilver (PKMNSS001), powered by static AOT ARMv5->ARMv7-A recompilation, native ARM7 HLE, PlayStation button prompts, hardware-accelerated vitaGL (SGX543MP4+) 3D rendering across all 4 Vita CPU cores, LiveArea dynamic language switching (EN/ES/FR), Fulldex pause menu, RetroAchievements, Action Replay cheats, Display filters, and 60 FPS Companion HUD.",
   "aids": [
     "arfatnaik0"
   ],
@@ -28,8 +28,8 @@
     {
       "t": "Game Files",
       "n": "Game Files",
-      "u": "https://archive.org/download/pokemon-soul-silver-data/Pokemon-SoulSilver-Data.zip",
-      "sz": 60824927,
+      "u": "https://archive.org/download/pokemon-soul-silver-data/PKMNSS-data-v1.0.0.zip",
+      "sz": 182430513,
       "xp": "ux0:data/",
       "ips": [
         "PKMNSS"
@@ -55,5 +55,5 @@
   "ss": [
     "https://archive.org/download/psvitaalive-pokemon-soulsilver-vita/shot_01.png"
   ],
-  "dsz": 60824927
+  "dsz": 182430513
 }

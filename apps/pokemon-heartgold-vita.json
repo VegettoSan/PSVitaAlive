@@ -3,7 +3,7 @@
   "tid": "PKMNHG001",
   "n": "Pokemon HeartGold",
   "d": "Native single-screen 16:9 widescreen PS Vita port of Pokemon HeartGold.",
-  "ld": "Native-speed single-screen 16:9 widescreen (960x544) PlayStation Vita port of Pokemon HeartGold (PKMNHG001), powered by static AOT ARMv5->ARMv7-A recompilation, native ARM7 HLE, PlayStation button prompts, and hardware-accelerated vitaGL (SGX543MP4+) 3D rendering across all 4 Vita CPU cores.",
+  "ld": "Native-speed single-screen 16:9 widescreen (960x544) PlayStation Vita port of Pokemon HeartGold (PKMNHG001), powered by static AOT ARMv5->ARMv7-A recompilation, native ARM7 HLE, PlayStation button prompts, hardware-accelerated vitaGL (SGX543MP4+) 3D rendering across all 4 Vita CPU cores, LiveArea dynamic language switching (EN/ES/FR), Fulldex pause menu, RetroAchievements, Action Replay cheats, Display filters, and 60 FPS Companion HUD.",
   "aids": [
     "arfatnaik0"
   ],
@@ -28,8 +28,8 @@
     {
       "t": "Game Files",
       "n": "Game Files",
-      "u": "https://archive.org/download/pokemon-soul-silver-data/Pokemon-HeartGold-Data.zip",
-      "sz": 60824519,
+      "u": "https://archive.org/download/pokemon-soul-silver-data/PKMNHG-data-v1.0.0.zip",
+      "sz": 182427247,
       "xp": "ux0:data/",
       "ips": [
         "PKMNHG"
@@ -57,5 +57,5 @@
     "https://archive.org/download/psvitaalive-pokemon-heartgold-vita/shot_02.png",
     "https://archive.org/download/psvitaalive-pokemon-heartgold-vita/shot_03.png"
   ],
-  "dsz": 60824519
+  "dsz": 182427247
 }
