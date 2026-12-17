@@ -81,6 +81,52 @@ class NewItemsBatchTests(unittest.TestCase):
             self.assertTrue(transfer.call_args.kwargs["existing_item"])
             select.assert_not_called()
 
+    def test_matching_title_id_search_hit_is_reused_for_initial_preservation(self):
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            (root / "apps").mkdir()
+            app = self.app("tntv")
+            (root / "apps" / "tntv.json").write_text(json.dumps(app), encoding="utf-8")
+            counts = Counter({"NTET00001": 1})
+            identifier = "legacy-tntv-same-title-id"
+            remote = {"metadata": {"uploader": "owner@example.org"},
+                      "files": [{"name": "TNTV-old.vpk", "size": "123",
+                                 "md5": "a" * 32}]}
+            info = {"size": 123, "md5": "b" * 32, "sha256": "c" * 64}
+
+            def fetch_metadata(candidate):
+                return remote if candidate == identifier else {}
+
+            def fake_stage(current_app, item, folder, spec, root):
+                return {b.expected_filename(item): info, "SOURCES.txt": info}, {}
+
+            with patch.object(b, "load_policy", return_value={}), \
+                 patch.object(b, "policy_entry", return_value={"enabled": True}), \
+                 patch.object(b, "catalog_current_asset", return_value=({
+                     "version": "1.05", "url": b.source_url(b.APPROVED["tntv"])}, "catalog Download/VPK")), \
+                 patch.object(b, "reserved_identifiers", return_value=set()), \
+                 patch.object(b.initial, "fetch_item_metadata", side_effect=fetch_metadata), \
+                 patch.object(b.initial, "search_pilot", return_value=[identifier]), \
+                 patch.object(b, "verify_archive_search_vpks", return_value=True) as verify_vpks, \
+                 patch.object(b.initial, "require_owner"), \
+                 patch.object(b.initial, "existing_file", return_value=None), \
+                 patch.object(b, "stage", side_effect=fake_stage), \
+                 patch.object(b, "checkpoint"), \
+                 patch.object(b.initial, "transfer_batch") as transfer, \
+                 patch.object(b.initial, "verify_batch"), \
+                 patch.object(b, "publish"), \
+                 patch("scripts.archive_zip_publication.pending_creation", return_value=False):
+                outcome = b.run_one(root, "tntv", b.APPROVED["tntv"],
+                                    ("access", "secret", "owner@example.org"), counts)
+
+            self.assertEqual(outcome, "PUBLISHED_VERIFIED")
+            self.assertEqual(verify_vpks.call_args.args[0], identifier)
+            self.assertEqual(verify_vpks.call_args.args[2], "NTET00001")
+            self.assertEqual(transfer.call_args.args[2], identifier)
+            self.assertEqual(set(transfer.call_args.args[3]), {
+                b.expected_filename({"app_id": "tntv", "version": "1.05"})})
+            self.assertTrue(transfer.call_args.kwargs["existing_item"])
+
     def test_duplicate_title_id_blocks(self):
         s = b.APPROVED["tntv"]
         with self.assertRaises(Deferred):
