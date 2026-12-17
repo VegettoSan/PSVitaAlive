@@ -21,7 +21,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/zenaror/opendollhouse/releases/download/v0.0.2/OpenDollhouse.vpk",
+      "u": "https://archive.org/download/psvitaalive-opendollhouse-odh000001/opendollhouse%20v0.0.2.vpk",
       "sz": 10826396,
       "rec": true
     },
@@ -41,12 +41,12 @@
       "u": "https://github.com/zenaror/opendollhouse/issues"
     }
   ],
-  "ic": "https://raw.githubusercontent.com/zenaror/opendollhouse/main/engine/platform/vita/livearea-art/icon0.png",
+  "ic": "https://archive.org/download/psvitaalive-opendollhouse-odh000001/icon0.png",
   "sn": "GitHub",
   "su": "https://github.com/zenaror/opendollhouse",
   "rp": "https://github.com/zenaror/opendollhouse/releases/tag/v0.0.2",
   "cl": "Milestone 2.1 experimental build. The Vita package was updated on 2026-12-17 to include new LiveArea artwork without changing the engine binary.",
   "ss": [
-    "https://raw.githubusercontent.com/zenaror/opendollhouse/main/engine/platform/vita/livearea-art/icon0.png"
+    "https://archive.org/download/psvitaalive-opendollhouse-odh000001/icon0.png"
   ]
 }
