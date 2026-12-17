@@ -141,13 +141,13 @@
     "v": "0.8.5",
     "vd": "2026-12-17",
     "sz": 3828078,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/horizon-launcher/653e74bf40588dee5fd1d09094fea1df64ba4f282e64f422ec7218cf5f74a8cd.png",
+    "ic": "https://archive.org/download/psvitaalive-horizon-launcher/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/horizon-launcher/4ec0d375a3d3b3d4fb638012ea1627f3154aedec4813869dbba9450dfc915954.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/horizon-launcher/e26ea7e0768c84eda006008c730abe0577a43c9b3e97169cfee5a3806a57598e.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/horizon-launcher/3e56be022ed38c4632da7d3940d629326c6c5e0fa6375bc6afe7f6c5f9ecf071.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/horizon-launcher/6c1c1aba30b6704125e9d3872bed0f5d44818b8f83178fad687244a5362cf366.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/horizon-launcher/f62859f9c92a9d26e7ce1a89348dcd20e586b7558e8c356dfe9179198c72fce1.png"
+      "https://archive.org/download/psvitaalive-horizon-launcher/shot_01.png",
+      "https://archive.org/download/psvitaalive-horizon-launcher/shot_02.png",
+      "https://archive.org/download/psvitaalive-horizon-launcher/shot_03.png",
+      "https://archive.org/download/psvitaalive-horizon-launcher/shot_04.png",
+      "https://archive.org/download/psvitaalive-horizon-launcher/shot_05.png"
     ],
     "sn": "Orbit",
     "si": "gh:1499473143",
@@ -162,7 +162,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/iamkuper/horizon-launcher/releases/download/v0.8.5/Horizon.vpk",
+        "u": "https://archive.org/download/psvitaalive-horizon-launcher/horizon-launcher%20v0.8.5.vpk",
         "rec": true
       }
     ]
@@ -192,7 +192,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/CBOC-Vita-Lab/galaxy-vita/releases/download/v3.2/Galaxy-Vita.vpk",
+        "u": "https://archive.org/download/smg-vita/super-mario-galaxy%20v3.2.vpk",
         "sz": 13977364,
         "rec": true
       },
@@ -301,7 +301,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/DIGP1/VitaTube/releases/download/v2.3.0/VitaTube.vpk",
+        "u": "https://archive.org/download/psvitaalive-vitatube/vitatube%20v2.3.0.vpk",
         "rec": true
       }
     ]
