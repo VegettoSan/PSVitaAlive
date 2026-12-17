@@ -5,6 +5,9 @@ on:
     branches: [main]
     paths:
       - scripts/archive_item_creation.py
+      - scripts/archive_external_source.py
+      - tests/test_archive_external_source.py
+      - config/archive_external_sources_approved.json
       - scripts/audit_zip_vpks.py
       - scripts/archive_zip_publication.py
       - tests/test_archive_zip_publication.py
@@ -76,6 +79,7 @@ jobs:
           python -m unittest discover -s tests -p 'test_archive_data_files.py' -v
           python -m unittest discover -s tests -p 'test_archive_daggerfall_multilingual.py' -v
           python -m unittest discover -s tests -p 'test_archive_item_creation.py' -v
+          python -m unittest discover -s tests -p 'test_archive_external_source.py' -v
           python -m unittest discover -s tests -p 'test_archive_new_items_batch.py' -v
           python -m unittest discover -s tests -p 'test_archive_backup_batch.py' -v
           python -m unittest discover -s tests -p 'test_archive_owner_preflight.py' -v
