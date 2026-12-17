@@ -40,10 +40,11 @@
       "title_id": "PSZD00001",
       "sha256": "e5e53fdf632635d63482732e4020c8b96b3e5cfb0c0b60656deb7318e251fdcb",
       "md5": "e609e1a580d1fd1dcce6f4bbffa997ad",
-      "last_checked_at": "2026-12-17T15:00:04+00:00",
-      "reconcile_checks": 3,
-      "recovery_status": "RETRY_READY",
-      "recovery_detail": "Manifest and public URL still absent after spaced checks; identical source bytes may be retried in a later upload slot"
+      "last_checked_at": "2026-12-17T15:51:58+00:00",
+      "reconcile_checks": 0,
+      "recovery_status": "VERIFYING",
+      "recovery_detail": "Identical checkpoint bytes re-uploaded after spaced absence checks",
+      "retry_uploads": 1
     }
   },
   "superseded": {
@@ -162,14 +163,6 @@
     }
   },
   "deferred": [
-    {
-      "app_id": "santa-s-starlight-dash",
-      "version": "1.02",
-      "source_url": "https://github.com/theheroGAC/Santa-s-Starlight-Dash/releases/download/1.02/SantaStarlightDash.vpk",
-      "queued_at": "2026-12-15T17:25:53+00:00",
-      "last_deferred_at": "2026-12-17T14:56:12+00:00",
-      "last_status": "VERIFYING"
-    },
     {
       "app_id": "vitatrophy",
       "version": "0.3.0",
