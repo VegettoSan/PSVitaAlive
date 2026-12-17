@@ -150,6 +150,27 @@ class CreationTests(unittest.TestCase):
                 fetch=lambda i: data if i == "old-vitaforge" else None,
                 search=lambda owner: ["old-vitaforge"])
 
+    def test_verified_matching_title_id_search_hit_reuses_owned_item(self):
+        app = {"id": "target-app", "title_id": "TARG00001", "name": "Target App"}
+        identifier = "legacy-similar-item"
+        remote = {"metadata": {"uploader": "expected"},
+                  "files": [{"name": "Target-App-old.vpk", "size": "123", "md5": "a" * 32}]}
+        checked = []
+        selected = a.select_destination(
+            app["id"], "expected", title_id=app["title_id"],
+            fetch=lambda candidate: remote if candidate == identifier else None,
+            search=lambda _owner: [identifier],
+            same_package=lambda candidate, metadata: checked.append((candidate, metadata)) or True)
+        self.assertEqual(selected, identifier)
+        self.assertEqual(checked, [(identifier, remote)])
+
+        with self.assertRaisesRegex(Deferred, "Existing own candidate"):
+            a.select_destination(
+                app["id"], "expected", title_id=app["title_id"],
+                fetch=lambda candidate: remote if candidate == identifier else None,
+                search=lambda _owner: [identifier],
+                same_package=lambda *_: False)
+
     def test_distinct_canonical_vpk_ignores_false_title_match(self):
         app = {"id": "descent-vita", "title_id": "DSCT00001", "name": "Descent ディセント",
                "links": [{"type": "Download", "name": "VPK", "url": "https://github.com/dev/descent/releases/download/1.0.3/Descent1.0.3.vpk"}]}
