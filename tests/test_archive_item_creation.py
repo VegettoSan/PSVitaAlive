@@ -164,6 +164,13 @@ class CreationTests(unittest.TestCase):
         self.assertEqual(selected, identifier)
         self.assertEqual(checked, [(identifier, remote)])
 
+        exact = a.identifier_options(app["id"], app["title_id"])[0]
+        self.assertEqual(a.select_destination(
+            app["id"], "expected", title_id=app["title_id"],
+            fetch=lambda candidate: remote if candidate == exact else None,
+            search=lambda _owner: [],
+            same_package=lambda _candidate, _metadata: True), exact)
+
         with self.assertRaisesRegex(Deferred, "Existing own candidate"):
             a.select_destination(
                 app["id"], "expected", title_id=app["title_id"],
