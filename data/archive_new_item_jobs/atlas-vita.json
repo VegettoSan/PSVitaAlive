@@ -1,0 +1,50 @@
+{
+  "app_id": "atlas-vita",
+  "identifier": "psvitaalive-atlas-vita",
+  "source_url": "https://github.com/Pauloxzak/atlas-vita/releases/download/v1.0/AtlasVita.vpk",
+  "files": {
+    "atlas-vita v1.0.vpk": {
+      "size": 2176717,
+      "md5": "39ba59b0b31bb0ce5503ff5608d6eab4",
+      "sha256": "634ea619c70942927472fdf93dd4745002e4f3f8c463c21efe8b25f944ffb17e"
+    },
+    "icon0.png": {
+      "size": 7794,
+      "md5": "e4903a1bb51f26c1b62a8d4e831e8784",
+      "sha256": "1fadeb6fbb2cc9783a2fa2122e0e1a583e21fbce65f52e36bed5ce1d5925005f"
+    },
+    "shot_01.png": {
+      "size": 211632,
+      "md5": "965f0019c62a4c62d8742239fe37444c",
+      "sha256": "3e5ea0390c2c863880e9be19128bfda75703ab7c8ca8bf637ee7c5c193fdd3e9"
+    },
+    "SOURCES.txt": {
+      "size": 657,
+      "md5": "1f0fa609c7940effa8abc76f63287b1d",
+      "sha256": "61673778f549ec45c34674b75a46b229f76772ecf4dbf91ebc091e8d6bea93c6"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/atlas-vita/1fadeb6fbb2cc9783a2fa2122e0e1a583e21fbce65f52e36bed5ce1d5925005f.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/atlas-vita/3e5ea0390c2c863880e9be19128bfda75703ab7c8ca8bf637ee7c5c193fdd3e9.png": "shot_01.png"
+  },
+  "attempted": [
+    "atlas-vita v1.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-17T05:49:54+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "ATLSVITA1",
+    "name": "Atlas Vita",
+    "search_title": "Atlas Vita",
+    "version": "1.0",
+    "repo": "Pauloxzak/atlas-vita",
+    "tag": "v1.0",
+    "asset": "AtlasVita.vpk",
+    "url": "https://github.com/Pauloxzak/atlas-vita/releases/download/v1.0/AtlasVita.vpk",
+    "size": 2176717,
+    "sha256": "634ea619c70942927472fdf93dd4745002e4f3f8c463c21efe8b25f944ffb17e",
+    "creator": "João Paulo Leandro Teodoro Luz"
+  }
+}
