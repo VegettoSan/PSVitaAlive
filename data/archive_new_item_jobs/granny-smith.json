@@ -35,7 +35,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/granny-smith/05be46487c72df544db9b9fea82de5d66e8cf6e23c022fcba965e4c267e2af46.png": "shot_02.png"
   },
   "attempted": [
-    "granny-smith v0.1.0-preview.vpk"
+    "granny-smith v0.1.0-preview.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-17T18:32:40+00:00",
