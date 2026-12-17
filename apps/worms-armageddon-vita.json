@@ -1,0 +1,48 @@
+{
+  "id": "worms-armageddon-vita",
+  "tid": "WAVT00005",
+  "n": "Worms Armageddon Vita",
+  "d": "Native PS Vita port of Worms Armageddon using static x86 recompilation.",
+  "ld": "An unofficial, open-source native port of the PC version of Worms Armageddon for PlayStation Vita, using static x86 recompilation. The project builds on wa-web by dogukanduran and uses recomp-kit by veritr1x for executable translation and Win32 compatibility.\n\nThe current experimental version supports offline Quick Play against AI opponents, custom matches, missions and replay playback, with fullscreen gameplay and touchscreen support. A complete Quick Play match has been tested on physical Vita hardware. Busy scenes may drop below 30 FPS. Online and ad hoc multiplayer are not supported yet.\n\nDevelopment is AI assisted. Original commercial game files are not included.",
+  "aids": [
+    "zenaror"
+  ],
+  "cid": "ports",
+  "sids": [
+    "strategy"
+  ],
+  "v": "v0.0.1",
+  "vd": "2026-12-17",
+  "req": "Requires a homebrew-enabled PS Vita and files from your own Worms Armageddon GOG v3.8.1 PC installation. Copy the installation contents to ux0:data/WormsArmageddon/game/, retaining WA.exe and original subdirectories. No additional plugins are known to be required; a plugin-free hardware test is pending.",
+  "sz": 13067166,
+  "st": "Verified",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/zenaror/minhocas-armagedom/releases/download/v0.0.1/Worms-Armageddon-02.68.vpk",
+      "sz": 13067166,
+      "rec": true
+    },
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/zenaror/minhocas-armagedom"
+    },
+    {
+      "t": "Documentation",
+      "n": "Installation guide",
+      "u": "https://github.com/zenaror/minhocas-armagedom/blob/main/vita/README.md"
+    },
+    {
+      "t": "Issues",
+      "n": "Report a bug",
+      "u": "https://github.com/zenaror/minhocas-armagedom/issues"
+    }
+  ],
+  "ic": "https://raw.githubusercontent.com/zenaror/minhocas-armagedom/v0.0.1/vita/livearea/art/icon0.png",
+  "sn": "GitHub",
+  "su": "https://github.com/zenaror/minhocas-armagedom",
+  "rp": "https://github.com/zenaror/minhocas-armagedom/releases/tag/v0.0.1",
+  "cl": "First public release (VPK build 02.68). Includes offline gameplay, fullscreen rendering, touchscreen support and LiveArea artwork."
+}
