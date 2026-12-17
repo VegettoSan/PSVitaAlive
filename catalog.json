@@ -3,8 +3,8 @@
     "id": "modernflow",
     "tid": "MODFLWC01",
     "n": "ModernFlow",
-    "d": "Native C PS Vita game launcher with PSish, DECKish, Xish, and NSWish views.",
-    "ld": "ModernFlow is a native C game launcher for PlayStation Vita with four customizable view styles (PSish, DECKish, Xish, and NSWish), direct Vita/emulator/Adrenaline launching, SteamGridDB artwork downloading, and built-in plugin management.",
+    "d": "Native C PS Vita game launcher with PSish, DECKish, Flixish, Cartridge, Xish, and NSWish views.",
+    "ld": "ModernFlow is a native C game launcher for PlayStation Vita with six customizable view styles (PSish, DECKish, Flixish, Cartridge, Xish, and NSWish), custom-made 3D cartridges and discs, direct Vita/emulator/Adrenaline launching, SteamGridDB and LaunchBox artwork downloading, Crop & Adjust, and built-in plugin management.",
     "aids": [
       "eurycake"
     ],
@@ -34,7 +34,7 @@
       {
         "t": "Official Website",
         "n": "Release Page",
-        "u": "https://github.com/Eurycake/Modernflow/releases/tag/v0.5.3"
+        "u": "https://github.com/Eurycake/Modernflow/releases/tag/v0.5.4"
       },
       {
         "t": "Repository",
@@ -64,7 +64,7 @@
     ],
     "v": "2.0.2",
     "vd": "2026-12-17",
-    "req": "Requires the 2011 PC edition files of American McGee's Alice. Install the VPK and choose ONE of the two identical Multi-7 servers (or stage from your own PC copy using vita/stage_data.py). No libshacccg.suprx, vitaGL, or vitaShaRK required. Allow ~2.5 GB free on ux0: when downloading and extracting psv-Alice1-data.zip (1.14 GiB) on the Vita. For manual installation, extract psv-Alice1-data.zip directly into ux0:data/ so ux0:data/Alice1/base/pak0.pk3 exists. Optional language/dub packs live in ux0:data/Alice1/base/loc/ and are selectable under Options > Game > Language (or Auto). Accept the VitaShell extended permissions prompt when installing the VPK (used by the optional native auto-updater). Installs separately from legacy Looking Glass builds (ALICELG01 / ux0:data/alice/); saves live in ux0:data/Alice1/save/. Back up ux0:data/Alice1/save/ before removing game data.",
+    "req": "Requires the 2011 PC edition files of American McGee's Alice. Install the VPK and choose ONE of the two identical Multi-7 servers (ATM.rip or Linx), or stage from your own PC copy using vita/stage_data.py. No libshacccg.suprx, vitaGL, or vitaShaRK required. Allow ~2.5 GB free on ux0: when downloading and extracting psv-Alice1-data.zip (1.14 GiB) on the Vita. For manual installation, extract psv-Alice1-data.zip directly into ux0:data/ so ux0:data/Alice1/base/pak0.pk3 exists. Optional language/dub packs live in ux0:data/Alice1/base/loc/ and are selectable under Options > Game > Language (or Auto). Accept the VitaShell extended permissions prompt when installing the VPK (used by the optional native auto-updater). Installs separately from legacy Looking Glass builds (ALICELG01 / ux0:data/alice/); saves live in ux0:data/Alice1/save/. Back up ux0:data/Alice1/save/ before removing game data.",
     "sz": 4719446,
     "st": "Verified",
     "l": [
@@ -126,8 +126,8 @@
     ],
     "sn": "GitHub",
     "su": "https://github.com/Anezium/American-McGees-Alice-PSVita-Port",
-    "rp": "https://github.com/Anezium/American-McGees-Alice-PSVita-Port/releases/tag/v2.0.1",
-    "cl": "v2.0.1 hotfix (ALICE1001, APP_VER=02.01): fixes PS Vita hardware audio crackling/static by triple-buffering sceAudioOutOutput DMA buffers with clean suspend/shutdown drain. Builds on the v2.0 native SCE GXM rewrite replacing the v1.x Looking Glass Rust port (ALICELG01): native 960 × 544 up to 60 FPS with live 60/30 FPS toggle, ~3–4 s map loads, zero libshacccg.suprx requirement, hardware gamma, real-time mirrors/portals, native PS Vita auto-updater, Select-triggered 36-map Level & Difficulty Selector, and 7 verified languages/dubs (EN, FR, DE, ES, NL, official JP with native j00font–j16font subtitles, and RU SoftClub Cheshire28) plus community fansub support."
+    "rp": "https://github.com/Anezium/American-McGees-Alice-PSVita-Port/releases/tag/v2.0.2",
+    "cl": "v2.0.2 hotfix (ALICE1001, APP_VER=02.02): fixes Save/Load menu freezes, wrong save slot placement (persistent numbered slots with true in-place overwrites), broken Load/Delete actions and touch-to-controller transition, disappearing PlayStation button icons, and manual-save 3D thumbnails on native SCE GXM. Includes the v2.0.1 triple-buffered sceAudioOutOutput fix for PS Vita audio crackling, on top of the v2.0 native SCE GXM rewrite (native 960 × 544 up to 60 FPS with live 60/30 FPS toggle, ~3–4 s map loads, zero libshacccg.suprx requirement, hardware gamma, real-time mirrors/portals, native PS Vita auto-updater, Select-triggered 36-map Level & Difficulty Selector, and 7 verified languages/dubs plus community fansubs)."
   },
   {
     "id": "atlas-vita",
@@ -1009,7 +1009,7 @@
       {
         "t": "Documentation",
         "n": "Installation guide",
-        "u": "https://github.com/zenaror/minhocas-armagedom/blob/main/vita/README.md"
+        "u": "https://github.com/zenaror/minhocas-armagedom/blob/v0.0.1.1/vita/README.md"
       },
       {
         "t": "Issues",
@@ -1020,8 +1020,8 @@
     "ic": "https://raw.githubusercontent.com/zenaror/minhocas-armagedom/v0.0.1/vita/livearea/art/icon0.png",
     "sn": "GitHub",
     "su": "https://github.com/zenaror/minhocas-armagedom",
-    "rp": "https://github.com/zenaror/minhocas-armagedom/releases/tag/v0.0.1",
-    "cl": "First public release (VPK build 02.68). Includes offline gameplay, fullscreen rendering, touchscreen support and LiveArea artwork.",
+    "rp": "https://github.com/zenaror/minhocas-armagedom/releases/tag/v0.0.1.1",
+    "cl": "Fixed slow gameplay on clean installations. New profiles now apply the video settings and performance profile required for accelerated presentation by default (VPK build 02.71).",
     "ss": [
       "https://raw.githubusercontent.com/zenaror/minhocas-armagedom/v0.0.1/vita/livearea/art/icon0.png"
     ]
