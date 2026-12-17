@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/autobootconf/03fd8938079dfc7411c3b4238d1f246ffeafb1eaca34f4fa3feb031b6a840d4d.png": "shot_01.png"
   },
   "attempted": [
-    "autobootconf v1.20.vpk"
+    "autobootconf v1.20.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-17T05:51:02+00:00",
