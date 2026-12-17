@@ -1,0 +1,35 @@
+{
+  "id": "sinisistar",
+  "tid": "SIN1S1STR",
+  "n": "SiNiSistar",
+  "d": "Native port of the adult side-scroller \"SiNiSistar\" by Uu. Full Ver. based on v3.0.1 (latest).",
+  "ld": "DISCLAIMER: This game includes explicit adult content.\n\nSiNiSistar is an R-action side-scroller developed by \"Uu\", published in 2019.\n\n~ Based off: 3.0.1 PC - 2025/10/08\n\n-\n\nSave Files: \"ux0:data/SiNiSistar/savadata\"\n\n-\n\nOriginal Description:\n\"This is a simple 2D action game featuring Rabiane, a sister sent by the Church to exorcise monsters in a cursed land.\n\nThe game is centered on themes of masochistic tendencies, yearning for death, as well as despair at being attacked by terrifying beings.\n\nModern, elaborate pixel art inspired by nostalgic pixel-art games depict every scene, including some post-ending scenes.​\"\n\n-\n\nPorted by *Akurey* > Brought to you by *Ducksonquack*",
+  "aids": [
+    "akureyhaha"
+  ],
+  "cid": "ports",
+  "sids": [
+    "action",
+    "other"
+  ],
+  "v": "0.9 Vita - 3.0.1 PC",
+  "vd": "2026-12-17",
+  "req": "The whole game is already included inside the .vpk.",
+  "sz": 461897728,
+  "st": "Verified",
+  "l": [
+    {
+      "t": "Download",
+      "n": ".vpk",
+      "u": "https://www.mediafire.com/file/gocfg2b48ug2uyu/SiNiSistar-PSVita.v0.9.vpk/file",
+      "sz": 461373440,
+      "rec": true
+    }
+  ],
+  "ic": "https://i.ibb.co/Gf19pdQ8/icon0.png",
+  "ss": [
+    "https://i.ibb.co/5pXXyhh/gbwvod2ht58i1.png",
+    "https://i.ibb.co/R4cjXGHJ/0o2xdsavt58i1.png",
+    "https://i.ibb.co/JRnx5r2m/p6mi8v2ys58i1.png"
+  ]
+}
