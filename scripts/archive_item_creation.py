@@ -264,7 +264,7 @@ def catalog_search_exclusions(root, app, *, verify_other_vpks=None):
             return verify_other_vpks(identifier, entries, other_tid)
         # An unindexed legacy item is another app only if all its VPKs prove
         # one consistent embedded Title ID different from the requested app.
-        return verify_other_vpks(identifier, entries, "!different:" + target_tid)
+        return verify_other_vpks(identifier, entries, "!different:" + target_tid.casefold())
 
     return unrelated
 
@@ -318,6 +318,14 @@ def select_destination(app_id, owner, *, title_id, fetch=lookup, search=None, un
             if same_package is not None and same_package(candidate, md):
                 print(f"Archive discovery: {candidate} contains the requested Title ID; reusing owned item", flush=True)
                 return candidate
+            # Legacy identifiers are lookup-only, but an old owned item must
+            # not block a new Title-ID destination when its VPKs prove that it
+            # belongs to a different application. Exact modern identifiers
+            # remain protected and unverifiable legacy items stay manual.
+            if (candidate in legacy_options and unrelated is not None
+                    and unrelated(candidate, md)):
+                print(f"Archive discovery: {candidate} is a verified different legacy package; ignoring", flush=True)
+                continue
             raise Deferred("PENDING_MANUAL", f"Existing own candidate: {candidate}")
         uploader = md.get("metadata", {}).get("uploader")
         if not isinstance(uploader, str) or not uploader.strip():
