@@ -190,7 +190,11 @@ class CreationTests(unittest.TestCase):
             root = Path(folder)
             (root / "apps").mkdir()
             (root / "apps" / "amnesia.json").write_text(json.dumps(other), encoding="utf-8")
-            unrelated = a.catalog_search_exclusions(root, app)
+            def verify_other(identifier, entries, title_id):
+                return (title_id == "AMNE00001"
+                        and {entry["name"] for entry in entries} == {
+                            "Amnesia-Vita-01.50.vpk", "Amnesia-Vita-01.00.vpk"})
+            unrelated = a.catalog_search_exclusions(root, app, verify_other_vpks=verify_other)
             def select(candidate_md):
                 return a.select_destination(app["id"], "expected", title_id=app["title_id"],
                     fetch=lambda i: candidate_md if i == ident else None,
@@ -200,12 +204,17 @@ class CreationTests(unittest.TestCase):
                 {**md, "files": []},
                 {**md, "files": md["files"] + [{"name": "Descent1.0.3.vpk"}]},
                 {**md, "files": md["files"] + [{"name": "unidentified.vpk"}]},
-                {**md, "metadata": {**md["metadata"], "title_id": app["title_id"]}},
-                {**md, "metadata": {**md["metadata"], "title": app["name"]}},
             ):
                 with self.subTest(ambiguous=ambiguous):
                     with self.assertRaisesRegex(Deferred, "Existing own candidate"):
                         select(ambiguous)
+            # Stale Archive.org title metadata cannot override the verified VPK identity.
+            for stale_metadata in (
+                {**md, "metadata": {**md["metadata"], "title_id": app["title_id"]}},
+                {**md, "metadata": {**md["metadata"], "title": app["name"],
+                                    "source": "https://github.com/dev/descent"}},
+            ):
+                self.assertEqual(select(stale_metadata), "psvitaalive-descent-vita-dsct00001")
             # A second canonical VPK reference makes the association ambiguous.
             (root / "apps" / "shared.json").write_text(json.dumps({**other, "id": "shared", "title_id": "OTHER0001"}), encoding="utf-8")
             unrelated = a.catalog_search_exclusions(root, app)
@@ -234,7 +243,7 @@ class CreationTests(unittest.TestCase):
                 fetch=lambda x: md if x == ident else None, search=lambda _: [ident],
                 unrelated=checker), "psvitaalive-srb2-vita-srbv00001")
             self.assertEqual(seen, [(ident, entries, "srb2kart0")])
-            self.assertFalse(checker(ident, {**md, "metadata": {**md["metadata"], "title_id": "SRBV00001"}}))
+            self.assertTrue(checker(ident, {**md, "metadata": {**md["metadata"], "title_id": "SRBV00001"}}))
             self.assertFalse(a.catalog_search_exclusions(root, target,
                 verify_other_vpks=lambda *_: False)(ident, md))
 
@@ -244,7 +253,8 @@ class CreationTests(unittest.TestCase):
                "links": [{"type": "Download", "name": "VPK",
                           "url": "https://github.com/Anezium/Alice/releases/download/v2/Alice.vpk"}]}
         identifier = "american-mcgees-alice-psvita-aliceru01"
-        md = {"metadata": {"uploader": "expected", "title": app["name"]},
+        md = {"metadata": {"uploader": "expected", "title": app["name"],
+                           "source": "https://github.com/Anezium/Alice"},
               "files": [{"name": "Alice-old.vpk", "size": "123", "md5": "a" * 32}]}
         with tempfile.TemporaryDirectory() as td:
             root = Path(td)
