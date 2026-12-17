@@ -1,0 +1,49 @@
+{
+  "id": "opendollhouse",
+  "tid": "ODH000001",
+  "n": "OpenDollhouse",
+  "d": "Open-source C/C++ engine for playing The Sims Complete Collection on PS Vita.",
+  "ld": "OpenDollhouse is an independent, open-source C/C++ engine for the original The Sims and its seven expansion packs. It aims to preserve the gameplay and presentation of the PC game across desktop and portable platforms.\n\nThe experimental PS Vita build supports neighborhood exploration, household simulation, Buy and Build modes, object interactions, saving and loading. Compatibility is incomplete, and some lots may exhibit slow gameplay and extended loading times.\n\nThe engine incorporates C++ code from Sims3DS, with origins in FreeSims and FreeSO, and uses Simitone as a behavioral reference. Development is AI assisted. Commercial game files are not distributed with the engine.",
+  "aids": [
+    "zenaror"
+  ],
+  "cid": "ports",
+  "sids": [
+    "simulation",
+    "game-engine"
+  ],
+  "v": "v0.0.2",
+  "vd": "2026-12-12",
+  "req": "Requires a homebrew-enabled PS Vita and game files from your own PC installation of The Sims Complete Collection. Copy the complete game folder contents to ux0:data/OpenDollhouse/game/. No additional plugins are known to be required; a plugin-free hardware test is pending.",
+  "sz": 10826396,
+  "st": "Verified",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/zenaror/opendollhouse/releases/download/v0.0.2/OpenDollhouse.vpk",
+      "sz": 10826396,
+      "rec": true
+    },
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/zenaror/opendollhouse"
+    },
+    {
+      "t": "Documentation",
+      "n": "Installation guide",
+      "u": "https://github.com/zenaror/opendollhouse/blob/main/docs/installation.md#playstation-vita"
+    },
+    {
+      "t": "Issues",
+      "n": "Report a bug",
+      "u": "https://github.com/zenaror/opendollhouse/issues"
+    }
+  ],
+  "ic": "https://raw.githubusercontent.com/zenaror/opendollhouse/main/engine/platform/vita/livearea-art/icon0.png",
+  "sn": "GitHub",
+  "su": "https://github.com/zenaror/opendollhouse",
+  "rp": "https://github.com/zenaror/opendollhouse/releases/tag/v0.0.2",
+  "cl": "Milestone 2.1 experimental build. The Vita package was updated on 2026-12-17 to include new LiveArea artwork without changing the engine binary."
+}
