@@ -1,0 +1,44 @@
+{
+  "app_id": "worms-armageddon-vita",
+  "identifier": "psvitaalive-worms-armageddon-vita-wavt00005",
+  "source_url": "https://github.com/zenaror/minhocas-armagedom/releases/download/v0.0.1/Worms-Armageddon-02.68.vpk",
+  "files": {
+    "worms-armageddon-vita v0.0.1.vpk": {
+      "size": 13067166,
+      "md5": "1256f207fed78832cb025246594846ae",
+      "sha256": "427820a13416414e4e23d72289ff940f847c006bfce5d1a2e25ef666ccf13705"
+    },
+    "icon0.png": {
+      "size": 4151,
+      "md5": "3b49cf22eb5113757ff9ece463dbd414",
+      "sha256": "aa3a0bf75b2f33463d56b0ac4f272fa19a9cc23fa9d5174c3eb6e15c6f44b455"
+    },
+    "SOURCES.txt": {
+      "size": 458,
+      "md5": "f6766e2e424cea895d7595a427dce6fa",
+      "sha256": "4189dd658803211db988e75a948f34f5fab2632a2827bd48345ba4c3f86c76f4"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/zenaror/minhocas-armagedom/v0.0.1/vita/livearea/art/icon0.png": "icon0.png"
+  },
+  "attempted": [
+    "worms-armageddon-vita v0.0.1.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-17T16:43:53+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "WAVT00005",
+    "name": "Worms Armageddon Vita",
+    "search_title": "Worms Armageddon Vita",
+    "version": "v0.0.1",
+    "repo": "zenaror/minhocas-armagedom",
+    "tag": "v0.0.1",
+    "asset": "Worms-Armageddon-02.68.vpk",
+    "url": "https://github.com/zenaror/minhocas-armagedom/releases/download/v0.0.1/Worms-Armageddon-02.68.vpk",
+    "size": 13067166,
+    "sha256": "427820a13416414e4e23d72289ff940f847c006bfce5d1a2e25ef666ccf13705",
+    "creator": "Zenaror"
+  }
+}
