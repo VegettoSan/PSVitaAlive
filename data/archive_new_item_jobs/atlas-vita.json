@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/atlas-vita/3e5ea0390c2c863880e9be19128bfda75703ab7c8ca8bf637ee7c5c193fdd3e9.png": "shot_01.png"
   },
   "attempted": [
-    "atlas-vita v1.0.vpk"
+    "atlas-vita v1.0.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-17T05:49:54+00:00",
