@@ -54,7 +54,8 @@
   },
   "attempted": [
     "tsik-vita v0.13.vpk",
-    "icon0.png"
+    "icon0.png",
+    "shot_01.jpg"
   ],
   "status": "CREATING",
   "created_at": "2026-12-17T22:33:13+00:00",
