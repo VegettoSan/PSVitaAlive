@@ -13,9 +13,9 @@
   ],
   "req": "- On the 3DS, sound needs the console's DSP firmware in sdmc:/3ds/dspfirm.cdc: without",
   "st": "Archive",
-  "v": "0.4.1",
-  "vd": "2026-12-12",
-  "sz": 16617705,
+  "v": "0.5.0",
+  "vd": "2026-12-17",
+  "sz": 16673292,
   "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fjones/c71856eb79d28a3af74747ec842e7d5530e42de6943fe221db0f2926cdd73007.png",
   "ss": [
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fjones/66528789d0b4b557c7f96c60e77fb8010e2faafa8c37e00f96a4343baae1d836.png",
@@ -37,7 +37,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/axelei/fjones/releases/download/0.4.1/fjones-0.4.1-vita.vpk",
+      "u": "https://github.com/axelei/fjones/releases/download/0.5.0/fjones-0.5.0-vita.vpk",
       "rec": true
     }
   ]

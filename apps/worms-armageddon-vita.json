@@ -11,17 +11,17 @@
   "sids": [
     "strategy"
   ],
-  "v": "v0.0.1",
+  "v": "0.0.1.1",
   "vd": "2026-12-17",
   "req": "Requires a homebrew-enabled PS Vita and files from your own Worms Armageddon GOG v3.8.1 PC installation. Copy the installation contents to ux0:data/WormsArmageddon/game/, retaining WA.exe and original subdirectories. No additional plugins are known to be required; a plugin-free hardware test is pending.",
-  "sz": 13067166,
+  "sz": 13075527,
   "st": "Verified",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/zenaror/minhocas-armagedom/releases/download/v0.0.1/Worms-Armageddon-02.68.vpk",
-      "sz": 13067166,
+      "u": "https://github.com/zenaror/minhocas-armagedom/releases/download/v0.0.1.1/Worms-Armageddon.vpk",
+      "sz": 13075527,
       "rec": true
     },
     {
