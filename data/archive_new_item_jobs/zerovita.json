@@ -1,0 +1,56 @@
+{
+  "app_id": "zerovita",
+  "identifier": "psvitaalive-zerovita",
+  "source_url": "https://github.com/ArchUserDesu/ZeroVita/releases/download/v0.1.0/ZeroVita.vpk",
+  "files": {
+    "zerovita v0.1.0.vpk": {
+      "size": 1356626,
+      "md5": "2ae5e70537b7de3656f365d1443b6954",
+      "sha256": "b5493124f18704cdd945170a24a26134413eb86658c2ffca1962ec617a60be6e"
+    },
+    "icon0.png": {
+      "size": 12609,
+      "md5": "2fe3a059dad418357fa23de898ee53e3",
+      "sha256": "3e49fcc6854b65bcd51247d61dcc784e72f598c4e7ab7b58e4c061f1fcb56c0c"
+    },
+    "shot_01.png": {
+      "size": 427848,
+      "md5": "bf0b79b3c5a9099a2a8d7e7ffcd61d8f",
+      "sha256": "fb51d701ecb3cb69f110543128a5815dfcf60d57c0fb7c238a0b534335f29f3b"
+    },
+    "shot_02.png": {
+      "size": 346431,
+      "md5": "7e9ca5cb74a3953f00f195ee2561d873",
+      "sha256": "e042850ae511aa873bedaec17c85de4cbecfb80e170f95050faf26dfae47310a"
+    },
+    "SOURCES.txt": {
+      "size": 804,
+      "md5": "43a3737b49ea8743084e60fd627ba302",
+      "sha256": "17fc8829a0e408a2a7582e6eb9de6ad3ac777a41fcbc8d3067221bd80a91f800"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/zerovita/3e49fcc6854b65bcd51247d61dcc784e72f598c4e7ab7b58e4c061f1fcb56c0c.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/zerovita/fb51d701ecb3cb69f110543128a5815dfcf60d57c0fb7c238a0b534335f29f3b.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/zerovita/e042850ae511aa873bedaec17c85de4cbecfb80e170f95050faf26dfae47310a.png": "shot_02.png"
+  },
+  "attempted": [
+    "zerovita v0.1.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-17T05:47:25+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "DSDSZT003",
+    "name": "ZeroVita",
+    "search_title": "ZeroVita",
+    "version": "0.1.0",
+    "repo": "ArchUserDesu/ZeroVita",
+    "tag": "v0.1.0",
+    "asset": "ZeroVita.vpk",
+    "url": "https://github.com/ArchUserDesu/ZeroVita/releases/download/v0.1.0/ZeroVita.vpk",
+    "size": 1356626,
+    "sha256": "b5493124f18704cdd945170a24a26134413eb86658c2ffca1962ec617a60be6e",
+    "creator": "ArchUserDesu"
+  }
+}
