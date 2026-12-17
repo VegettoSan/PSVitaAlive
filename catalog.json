@@ -168,6 +168,65 @@
     ]
   },
   {
+    "id": "super-mario-galaxy",
+    "tid": "SMGV00001",
+    "n": "Super Mario Galaxy",
+    "d": "Super Mario Galaxy, running natively on PS Vita. Rear touch Star Bit aiming, touch and tilt controls.",
+    "ld": "This is Super Mario Galaxy running natively on a PS Vita. There's no emulator and no streaming involved: the game itself was rebuilt to run on the Vita's own processor and graphics chip.",
+    "aids": [
+      "cboc-vita-lab"
+    ],
+    "cid": "ports",
+    "sids": [
+      "adventure",
+      "platformer",
+      "puzzle",
+      "source-port"
+    ],
+    "v": "3.2",
+    "vd": "2026-12-17",
+    "req": "- ur0:data/libshacccg.suprx\n- You'll need your own copy of the game (Wii, USA, RMGE01).",
+    "sz": 13977364,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/CBOC-Vita-Lab/galaxy-vita/releases/download/v3.2/Galaxy-Vita.vpk",
+        "sz": 13977364,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files USA",
+        "u": "https://archive.org/download/smg-vita/Game%20Files%20for%20PSVA.zip",
+        "sz": 2469606195,
+        "xp": "ux0:data/",
+        "ips": [
+          "smg"
+        ]
+      },
+      {
+        "t": "Mod",
+        "n": "HD Textures",
+        "u": "https://archive.org/download/smg-vita/hdtex.pack",
+        "sz": 4718592,
+        "xp": "ux0:data/smg/"
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/CBOC-Vita-Lab/galaxy-vita"
+      }
+    ],
+    "ic": "https://archive.org/download/smg-vita/New%20icon0.png",
+    "ss": [
+      "https://archive.org/download/smg-vita/shot0.png",
+      "https://archive.org/download/smg-vita/shot.png",
+      "https://archive.org/download/smg-vita/shot1.png"
+    ]
+  },
+  {
     "id": "vitaluna",
     "tid": "VLUN00001",
     "n": "VitaLuna",
@@ -203,6 +262,46 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://github.com/Arterious/VitaLuna/releases/download/v0.63/VitaLuna.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "vitatube",
+    "tid": "VTTB00001",
+    "n": "VitaTube",
+    "d": "Unofficial YouTube homebrew client for PS Vita written in C, featuring video & live stream playback via libmpv/FFmpeg, search, and touch controls.",
+    "ld": "Un cliente homebrew de YouTube para PlayStation Vita escrito en C. Permite explorar tendencias, realizar búsquedas con sugerencias en vivo y reproducir tanto videos bajo demanda como transmisiones en directo directamente en la consola mediante `libmpv` y `FFmpeg` acelerados por GXM sobre `vita2d`.",
+    "aids": [
+      "digp1"
+    ],
+    "cid": "media",
+    "sids": [
+      "video-player"
+    ],
+    "req": "- no data",
+    "st": "Archive",
+    "v": "2.3.0",
+    "vd": "2026-12-17",
+    "sz": 7702766,
+    "ic": "https://archive.org/download/psvitaalive-vitatube/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-vitatube/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1454638217",
+    "su": "https://github.com/DIGP1/VitaTube",
+    "rp": "https://github.com/DIGP1/VitaTube/releases/tag/v1.0.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/DIGP1/VitaTube"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/DIGP1/VitaTube/releases/download/v2.3.0/VitaTube.vpk",
         "rec": true
       }
     ]
@@ -1614,46 +1713,6 @@
     ]
   },
   {
-    "id": "vitatube",
-    "tid": "VTTB00001",
-    "n": "VitaTube",
-    "d": "Unofficial YouTube homebrew client for PS Vita written in C, featuring video & live stream playback via libmpv/FFmpeg, search, and touch controls.",
-    "ld": "Un cliente homebrew de YouTube para PlayStation Vita escrito en C. Permite explorar tendencias, realizar búsquedas con sugerencias en vivo y reproducir tanto videos bajo demanda como transmisiones en directo directamente en la consola mediante `libmpv` y `FFmpeg` acelerados por GXM sobre `vita2d`.",
-    "aids": [
-      "digp1"
-    ],
-    "cid": "media",
-    "sids": [
-      "video-player"
-    ],
-    "req": "- no data",
-    "st": "Archive",
-    "v": "2.2.0",
-    "vd": "2026-12-15",
-    "sz": 7649796,
-    "ic": "https://archive.org/download/psvitaalive-vitatube/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-vitatube/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1454638217",
-    "su": "https://github.com/DIGP1/VitaTube",
-    "rp": "https://github.com/DIGP1/VitaTube/releases/tag/v1.0.0",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/DIGP1/VitaTube"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-vitatube/vitatube%20v2.2.0.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
     "id": "modernflow",
     "tid": "MODFLWC01",
     "n": "ModernFlow",
@@ -2366,65 +2425,6 @@
     "su": "https://github.com/Anezium/MikuPan-PSVita",
     "rp": "https://github.com/Anezium/MikuPan-PSVita/releases/tag/v1.00-beta",
     "cl": "First public beta for the 25th anniversary of Fatal Frame. Native 960 × 544 rendering, optional gyro aiming, experimental 60 FPS and optional Japanese audio. Tested on PS Vita hardware. The Night 1 hall mirror can slow the game down in both modes. A full playthrough is still pending."
-  },
-  {
-    "id": "super-mario-galaxy",
-    "tid": "SMGV00001",
-    "n": "Super Mario Galaxy",
-    "d": "Super Mario Galaxy, running natively on PS Vita. Rear touch Star Bit aiming, touch and tilt controls.",
-    "ld": "This is Super Mario Galaxy running natively on a PS Vita. There's no emulator and no streaming involved: the game itself was rebuilt to run on the Vita's own processor and graphics chip.",
-    "aids": [
-      "cboc-vita-lab"
-    ],
-    "cid": "ports",
-    "sids": [
-      "adventure",
-      "platformer",
-      "puzzle",
-      "source-port"
-    ],
-    "v": "3.1.4",
-    "vd": "2026-12-14",
-    "req": "- ur0:data/libshacccg.suprx\n- You'll need your own copy of the game (Wii, USA, RMGE01).",
-    "sz": 13723121,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/smg-vita/super-mario-galaxy%20v3.1.4.vpk",
-        "sz": 13723121,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files USA",
-        "u": "https://archive.org/download/smg-vita/Game%20Files%20for%20PSVA.zip",
-        "sz": 2469606195,
-        "xp": "ux0:data/",
-        "ips": [
-          "smg"
-        ]
-      },
-      {
-        "t": "Mod",
-        "n": "HD Textures",
-        "u": "https://archive.org/download/smg-vita/hdtex.pack",
-        "sz": 4718592,
-        "xp": "ux0:data/smg/"
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/CBOC-Vita-Lab/galaxy-vita"
-      }
-    ],
-    "ic": "https://archive.org/download/smg-vita/New%20icon0.png",
-    "ss": [
-      "https://archive.org/download/smg-vita/shot0.png",
-      "https://archive.org/download/smg-vita/shot.png",
-      "https://archive.org/download/smg-vita/shot1.png"
-    ]
   },
   {
     "id": "umd-player",
