@@ -32,7 +32,7 @@
     {
       "t": "Documentation",
       "n": "Installation guide",
-      "u": "https://github.com/zenaror/minhocas-armagedom/blob/main/vita/README.md"
+      "u": "https://github.com/zenaror/minhocas-armagedom/blob/v0.0.1.1/vita/README.md"
     },
     {
       "t": "Issues",
@@ -43,8 +43,8 @@
   "ic": "https://raw.githubusercontent.com/zenaror/minhocas-armagedom/v0.0.1/vita/livearea/art/icon0.png",
   "sn": "GitHub",
   "su": "https://github.com/zenaror/minhocas-armagedom",
-  "rp": "https://github.com/zenaror/minhocas-armagedom/releases/tag/v0.0.1",
-  "cl": "First public release (VPK build 02.68). Includes offline gameplay, fullscreen rendering, touchscreen support and LiveArea artwork.",
+  "rp": "https://github.com/zenaror/minhocas-armagedom/releases/tag/v0.0.1.1",
+  "cl": "Fixed slow gameplay on clean installations. New profiles now apply the video settings and performance profile required for accelerated presentation by default (VPK build 02.71).",
   "ss": [
     "https://raw.githubusercontent.com/zenaror/minhocas-armagedom/v0.0.1/vita/livearea/art/icon0.png"
   ]
