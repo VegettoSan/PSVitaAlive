@@ -537,8 +537,8 @@ class NewItemsBatchTests(unittest.TestCase):
     def test_archive_search_proves_legacy_title_id_is_distinct(self):
         def make_vpk(tid):
             value = tid.encode() + b"\x00"
-            keys = b"TITLE_ID\\x00"
-            sfo = struct.pack("<4sIIII", b"\\x00PSF", 0x101, 36, 36+len(keys), 1)
+            keys = b"TITLE_ID\x00"
+            sfo = struct.pack("<4sIIII", b"\x00PSF", 0x101, 36, 36+len(keys), 1)
             sfo += struct.pack("<HHIII", 0, 0x0204, len(value), len(value), 0) + keys + value
             buf = io.BytesIO()
             with zipfile.ZipFile(buf, "w") as z:
