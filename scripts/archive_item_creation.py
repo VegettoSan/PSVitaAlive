@@ -306,6 +306,7 @@ def select_destination(app_id, owner, *, title_id, fetch=lookup, search=None, un
     legacy_options = legacy_identifier_options(app_id)
     checked = {}
     free = []
+    verified_different_legacy = set()
     for candidate in (*options, *legacy_options):
         md = fetch(candidate)
         checked[candidate] = md
@@ -324,6 +325,7 @@ def select_destination(app_id, owner, *, title_id, fetch=lookup, search=None, un
             # remain protected and unverifiable legacy items stay manual.
             if (candidate in legacy_options and unrelated is not None
                     and unrelated(candidate, md)):
+                verified_different_legacy.add(candidate)
                 print(f"Archive discovery: {candidate} is a verified different legacy package; ignoring", flush=True)
                 continue
             raise Deferred("PENDING_MANUAL", f"Existing own candidate: {candidate}")
@@ -336,6 +338,10 @@ def select_destination(app_id, owner, *, title_id, fetch=lookup, search=None, un
     print(f"Archive discovery: {len(matches)} account search identifiers: {', '.join(matches) or 'none'}", flush=True)
     exact_options = set(options) | set(legacy_options)
     for candidate in matches:
+        # A legacy candidate already proven unrelated during the lookup pass
+        # must not be reconsidered as a search collision.
+        if candidate in verified_different_legacy:
+            continue
         md = checked[candidate] if candidate in checked else fetch(candidate)
         if md is None:
             raise Deferred("WAITING_ARCHIVE", f"Search metadata not visible: {candidate}")
