@@ -13,9 +13,9 @@
   ],
   "req": "Requires your own Deus Ex GOTY 1112fm installation or the official 1002f demo. Copy System, Maps, Textures, Sounds and Music to ux0:data/DXV/game-data/. No kubridge or libshacccg plugin is required.",
   "st": "Verified",
-  "v": "1.02",
-  "vd": "2026-12-08",
-  "sz": 2691905,
+  "v": "1.03",
+  "vd": "2026-12-13",
+  "sz": 2752411,
   "ic": "https://archive.org/download/psvitaalive-deus-ex-gxm/icon0.png",
   "su": "https://github.com/Ater-Solis/Deus_Ex_GXM",
   "rp": "https://github.com/Ater-Solis/Deus_Ex_GXM/releases/tag/1.02",
@@ -23,8 +23,8 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-deus-ex-gxm/deus-ex-gxm%20v1.02.vpk",
-      "sz": 2691905,
+      "u": "https://archive.org/download/psvitaalive-deus-ex-gxm/deus-ex-gxm%20v1.03.vpk",
+      "sz": 2752411,
       "rec": true
     }
   ],

@@ -28,6 +28,16 @@
       "rec": true
     },
     {
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/psvitaalive-soda-dungeon-vita/Soda_Dungeon_1.2.44_PSVita_Datos.zip",
+      "sz": 77248694,
+      "xp": "ux0:data/",
+      "ips": [
+        "soda"
+      ]
+    },
+    {
       "t": "Official Website",
       "n": "Release Page",
       "u": "https://github.com/reallootfury/soda-dungeon-vita/releases"

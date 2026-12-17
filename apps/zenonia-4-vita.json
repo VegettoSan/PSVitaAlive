@@ -28,6 +28,16 @@
       "rec": true
     },
     {
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/psvitaalive-zenonia-4-vita/Zenonia_4_1.2.3_PSVita_Datos.zip",
+      "sz": 35477406,
+      "xp": "ux0:data/",
+      "ips": [
+        "zenonia-4"
+      ]
+    },
+    {
       "t": "Official Website",
       "n": "Release Page",
       "u": "https://github.com/MetalSyntax/Zenonia4-psvita-port/releases"

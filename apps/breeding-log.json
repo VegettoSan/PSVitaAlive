@@ -1,0 +1,35 @@
+{
+  "id": "breeding-log",
+  "tid": "BREE00001",
+  "n": "Breeding Log",
+  "d": "DISCLAIMER: This game includes explicit adult content\n\nPS Vita port of uotsuki's 2020 Side-Scroller \"Breeding Log\".",
+  "ld": "PS Vita port of Breeding Log (2020) by uotsuki for the PlayStation Vita.\n\nOriginal Description:\n\"A side-scrolling adventure game where the protagonist (you) gets to have lots of fun with your beloved childhood friend, Suzune.​\"\n\nDisclaimer: 18+ — Contains explicit sexual content (NSFW).\nCredits to Ibrahim778 for the UnityOC plugin.",
+  "aids": [
+    "akureyhaha"
+  ],
+  "cid": "ports",
+  "sids": [
+    "adventure",
+    "simulation",
+    "other"
+  ],
+  "v": "1.1",
+  "vd": "2026-11-11",
+  "req": "- Create folder \"ux0:data/BreedingLog\" if not created automatically on first boot (required for saving).\n- Overclocking (PSVshell / UnityOC) is highly recommended for 30-40 FPS and faster load times.",
+  "sz": 264136294,
+  "st": "Verified",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/breeding-log-psvita-v-1.1/BreedingLog-PSVita-v1.1.vpk",
+      "sz": 264136294,
+      "rec": true
+    }
+  ],
+  "ic": "https://cdn2.steamgriddb.com/icon/c612f7529f0108733e9574b101f568e2.ico",
+  "ss": [
+    "https://attachments.f95zone.to/2026/11/6711444_1794454154286.png",
+    "https://attachments.f95zone.to/2026/11/6711445_2026-11-11-033312-189824.png"
+  ]
+}

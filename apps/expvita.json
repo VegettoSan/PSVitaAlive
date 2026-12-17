@@ -1,0 +1,40 @@
+{
+  "id": "expvita",
+  "tid": "EXPV00001",
+  "n": "EXP VITA",
+  "d": "Gerenciador de arquivos para PS Vita com transferência por Wi-Fi arrastando arquivos para uma página web, downloads por link, instalador de VPK e Auto Organizar.",
+  "ld": "Gerenciador de arquivos para PS Vita com transferência por Wi-Fi arrastando arquivos para uma página web, downloads por link, instalador de VPK e Auto Organizar.",
+  "aids": [
+    "lordmagmoon"
+  ],
+  "cid": "plugins",
+  "sids": [
+    "other"
+  ],
+  "req": "- Em Configurações → HENkaku Settings, deixe \"Enable Unsafe Homebrew\" ligado (necessário para instalar VPKs).",
+  "st": "Archive",
+  "v": "0.6.1",
+  "vd": "2026-12-14",
+  "sz": 6672607,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/expvita/9e0a92d218e8a1423cc05b890d3055e158dae75cb3d58cd6dad2f805dac74129.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/expvita/dae4fa7c21ebed484726a3e2cb867dcdbca656bfc61db65ec00d335f3a17b4a1.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1470403061",
+  "su": "https://github.com/lordMagmoon/EXPVITA",
+  "rp": "https://github.com/lordMagmoon/EXPVITA/releases/tag/v0.6.1",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/lordMagmoon/EXPVITA"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/lordMagmoon/EXPVITA/releases/download/v0.6.1/EXPVITA.vpk",
+      "rec": true
+    }
+  ]
+}

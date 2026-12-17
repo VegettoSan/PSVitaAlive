@@ -27,6 +27,16 @@
       "rec": true
     },
     {
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/psvitaalive-inotia-3-children-of-carnia/Inotia_3_1.3.2_ARM_PSVita_Datos.zip",
+      "sz": 19016722,
+      "xp": "ux0:data/",
+      "ips": [
+        "inotia3"
+      ]
+    },
+    {
       "t": "Repository",
       "n": "Repositorio",
       "u": "https://github.com/MetalSyntax/Inotia3-vita"

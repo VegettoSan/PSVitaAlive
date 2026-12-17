@@ -1,0 +1,61 @@
+{
+  "app_id": "funkynfrank-vita",
+  "identifier": "psvitaalive-funkynfrank-vita",
+  "source_url": "https://github.com/SoulTieGames/FunkynFrank-Vita/releases/download/psVita/FunkynFrank_Vita1.0.VPK",
+  "files": {
+    "funkynfrank-vita psVita--9169c17cbaa432e2aa898699.vpk": {
+      "size": 39111289,
+      "md5": "6ceb8b34ab6bd78aa6a3162e589669b6",
+      "sha256": "11e66a821c3088b017b59111f2502cef0222d94e713de43919a7384da9c43da7"
+    },
+    "icon0.png": {
+      "size": 2917,
+      "md5": "12d5491e732b3951d3e646e39aba7a9d",
+      "sha256": "04dc5a1ab2e44bb6aeee7b0bdbceb9bfe04a73eed21c06ec4a0c95860c660e05"
+    },
+    "shot_01.png": {
+      "size": 17483,
+      "md5": "25bf1c4b3e47f96a9b26afd02f894649",
+      "sha256": "d7f44105e0af4580af08415b630a9c5593315d498b559f341e25a5a6ff6d3d06"
+    },
+    "shot_02.png": {
+      "size": 54937,
+      "md5": "3dc5ab08c09acc38315bd4a07c9233c2",
+      "sha256": "d1bbc35de55002f27a2aa2b8e40073f96b01c48bbbb64d3cb31404006ddb8075"
+    },
+    "SOURCES.txt": {
+      "size": 871,
+      "md5": "4b55da2521783f3a565287f4fb67ec47",
+      "sha256": "a4019f9439f01a63647c7db316f35fd0e6d96dacc8936e56674c5c00b4360758"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/funkynfrank-vita/04dc5a1ab2e44bb6aeee7b0bdbceb9bfe04a73eed21c06ec4a0c95860c660e05.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/funkynfrank-vita/d7f44105e0af4580af08415b630a9c5593315d498b559f341e25a5a6ff6d3d06.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/funkynfrank-vita/d1bbc35de55002f27a2aa2b8e40073f96b01c48bbbb64d3cb31404006ddb8075.png": "shot_02.png"
+  },
+  "attempted": [
+    "funkynfrank-vita psVita--9169c17cbaa432e2aa898699.vpk",
+    "icon0.png",
+    "shot_01.png",
+    "shot_02.png",
+    "SOURCES.txt"
+  ],
+  "status": "PUBLISHED_VERIFIED",
+  "created_at": "2026-12-12T18:06:23+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "FUNKNFRAN",
+    "name": "FunkynFrank-Vita",
+    "search_title": "FunkynFrank-Vita",
+    "version": "psVita",
+    "repo": "SoulTieGames/FunkynFrank-Vita",
+    "tag": "psVita",
+    "asset": "FunkynFrank_Vita1.0.VPK",
+    "url": "https://github.com/SoulTieGames/FunkynFrank-Vita/releases/download/psVita/FunkynFrank_Vita1.0.VPK",
+    "size": 39111289,
+    "sha256": "11e66a821c3088b017b59111f2502cef0222d94e713de43919a7384da9c43da7",
+    "creator": "SoulTieGames"
+  },
+  "completed_at": "2026-12-13T01:08:28+00:00"
+}

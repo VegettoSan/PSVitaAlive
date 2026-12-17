@@ -1,0 +1,54 @@
+{
+  "app_id": "pkgi",
+  "identifier": "psvitaalive-pkgi",
+  "source_url": "https://github.com/mmozeiko/pkgi/releases/download/v0.05/pkgi-v0.05.vpk",
+  "files": {
+    "pkgi v.0.05.vpk": {
+      "size": 159126,
+      "md5": "6089e846f8cb37f596c275d4c490fdf4",
+      "sha256": "c596bce071ab2887c29ff84c697a1bbd9dab0722ce0e1fb663766ceb3019d4e9"
+    },
+    "icon0.png": {
+      "size": 1158,
+      "md5": "87b4771786657ed232e0f5b00cac5c1a",
+      "sha256": "0888586b10f3dc4ad6fc52b8d1b13d15a0d50816ffb525f2b2004352ccfddffe"
+    },
+    "shot_02.jpg": {
+      "size": 56678,
+      "md5": "502fe8efaffa300b20ce1fd65f400d90",
+      "sha256": "5ad7feb2d78a98a986b41b2ba4772f104b87b21647e19f950615d10367f46468"
+    },
+    "SOURCES.txt": {
+      "size": 732,
+      "md5": "7a7064a327715c36e3cce3e82492bbf2",
+      "sha256": "ffc5f439ae7ec2544d36549ffb3d8c89d8c9580b3b35f5f68fbdd1678bce1305"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/786c9e9cc7bf0d4332e09c0280c8623b9d44f9673474b39d64b440c754120e3f.png": "icon0.png",
+    "https://www.rinnegatamante.eu/vitadb/screenshots/50b7fb19aff9d881ef507103d90c2a3d4416c3208cf72893a52b19f39b9ca7f4.png": "shot_02.jpg"
+  },
+  "attempted": [
+    "pkgi v.0.05.vpk",
+    "icon0.png",
+    "shot_02.jpg",
+    "SOURCES.txt"
+  ],
+  "status": "PUBLISHED_VERIFIED",
+  "created_at": "2026-12-15T17:18:12+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "PKGI00000",
+    "name": "PKGi",
+    "search_title": "PKGi",
+    "version": "v.0.05",
+    "repo": "mmozeiko/pkgi",
+    "tag": "v0.05",
+    "asset": "pkgi-v0.05.vpk",
+    "url": "https://github.com/mmozeiko/pkgi/releases/download/v0.05/pkgi-v0.05.vpk",
+    "size": 159126,
+    "sha256": "c596bce071ab2887c29ff84c697a1bbd9dab0722ce0e1fb663766ceb3019d4e9",
+    "creator": "mmozeiko"
+  },
+  "completed_at": "2026-12-16T09:38:44+00:00"
+}

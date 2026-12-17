@@ -1,0 +1,40 @@
+{
+  "id": "ignition",
+  "tid": "IGNT00001",
+  "n": "Ignition",
+  "d": "Ignition Game Reimplementation in C",
+  "ld": "A reimplementation of **Ignition**, the 1997 top-down racing game by Unique Development Studios, published by Virgin Interactive. The game's Windows 95 executable, `IGN_WIN.EXE`, is reverse engineered and rewritten in portable C99. The port runs the original game data, which you supply from your own copy of the game.",
+  "aids": [
+    "xesf"
+  ],
+  "cid": "games",
+  "sids": [
+    "racing"
+  ],
+  "req": "- The game data is not included: these builds need the files of your own Ignition CD.\n- The game data is not in this repository. You need a disc image (.cue and",
+  "st": "Archive",
+  "v": "0.6.2",
+  "vd": "2026-12-08",
+  "sz": 464079,
+  "ic": "https://archive.org/download/psvitaalive-ignition/icon0.png",
+  "ss": [
+    "https://archive.org/download/psvitaalive-ignition/shot_01.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1431572867",
+  "su": "https://github.com/xesf/ignition",
+  "rp": "https://github.com/xesf/ignition/releases/tag/v0.6.2",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/xesf/ignition"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/psvitaalive-ignition/ignition%20v0.6.2.vpk",
+      "rec": true
+    }
+  ]
+}

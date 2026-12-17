@@ -1,0 +1,24 @@
+id: 2026-12-08-0226-release
+title: PSVitaAlive 02.26
+enabled: true
+
+---
+
+# PSVitaAlive 02.26 is available!
+
+## Faster catalogs and artwork
+- Open cached catalogs faster and keep browsing while a catalog update downloads.
+- On-screen icons and the open gallery load first. More covers now use archived sources.
+
+## Filters and Community
+- Browse filters in a grouped grid. Game Files and Data Files are next to Show all on Homebrew.
+- See new reply notifications in Account and open the relevant thread. Comments scroll in one list, even as a guest.
+
+## PSP and PS1
+- The installation selector is clearer, and the queue shows the format you chose.
+- Compatible downloads can use two connections. Other downloads still work with one.
+
+## Get version 02.26
+Install the official PSVitaAlive.vpk over your existing installation with VitaShell, or use the in-app updater.
+
+https://github.com/VegettoSan/PSVitaAlive/releases/tag/02.26

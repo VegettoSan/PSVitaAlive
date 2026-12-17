@@ -1,0 +1,54 @@
+{
+  "app_id": "glimmerdeep-psvita",
+  "identifier": "psvitaalive-glimmerdeep-psvita",
+  "source_url": "https://github.com/faqro/glimmerdeep-psvita/releases/download/v1.10.3r1/glimmerdeep-psvita.vpk",
+  "files": {
+    "glimmerdeep-psvita 1.10.3r1--0b7d1cb8b4077b71abddde90.vpk": {
+      "size": 8151854,
+      "md5": "57975154ab75bf1bcefe7c018e51b7a0",
+      "sha256": "74966f5462931b88591fc4c874ad18e2d001567fe95ce4ea8a98fac6f2c8ae9a"
+    },
+    "icon0.png": {
+      "size": 5671,
+      "md5": "3a9f7287a00a535aab2cea1fb14cc4bd",
+      "sha256": "696bf8ffa80ef1dc83ee4b844171e20b3468b2f38bd1282c6a6e0fc3e02e7bea"
+    },
+    "shot_01.png": {
+      "size": 188336,
+      "md5": "8e94db031e96690cbd3055ecda49648e",
+      "sha256": "496270760cf75a643b7c47a3ea627a6004948058b793258c1ea845eb09c29fbe"
+    },
+    "SOURCES.txt": {
+      "size": 689,
+      "md5": "96632045e9962e5d0280b03eaad5f122",
+      "sha256": "1867c1d82baedca12f8188cb2c5fd9eb891bb387322a67ac811bd03fcb244cbe"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/glimmerdeep-psvita/696bf8ffa80ef1dc83ee4b844171e20b3468b2f38bd1282c6a6e0fc3e02e7bea.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/glimmerdeep-psvita/496270760cf75a643b7c47a3ea627a6004948058b793258c1ea845eb09c29fbe.png": "shot_01.png"
+  },
+  "attempted": [
+    "glimmerdeep-psvita 1.10.3r1--0b7d1cb8b4077b71abddde90.vpk",
+    "icon0.png",
+    "shot_01.png",
+    "SOURCES.txt"
+  ],
+  "status": "PUBLISHED_VERIFIED",
+  "created_at": "2026-12-16T17:13:04+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "GLMD00001",
+    "name": "Glimmerdeep",
+    "search_title": "Glimmerdeep",
+    "version": "1.10.3r1",
+    "repo": "faqro/glimmerdeep-psvita",
+    "tag": "v1.10.3r1",
+    "asset": "glimmerdeep-psvita.vpk",
+    "url": "https://github.com/faqro/glimmerdeep-psvita/releases/download/v1.10.3r1/glimmerdeep-psvita.vpk",
+    "size": 8151854,
+    "sha256": "74966f5462931b88591fc4c874ad18e2d001567fe95ce4ea8a98fac6f2c8ae9a",
+    "creator": "Faraaz Jan"
+  },
+  "completed_at": "2026-12-16T22:10:43+00:00"
+}

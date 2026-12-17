@@ -1,0 +1,47 @@
+{
+  "app_id": "maxim-vita",
+  "identifier": "psvitaalive-maxim-vita",
+  "source_url": "https://github.com/disp06/max_idinahuy/releases/download/v.0.2.4/MaximVita-0.2.4-reader.vpk",
+  "files": {
+    "maxim-vita v0.2.4.vpk": {
+      "size": 2088910,
+      "md5": "07246ea0f2828019fcae7a225548e2b8",
+      "sha256": "669eccd6cc06f2d5479d50841583d7a386527c738918ea91d1fd762e56ac3b36"
+    },
+    "icon0.png": {
+      "size": 13734,
+      "md5": "24fe5acf8957ea5d8af845b9524b08f8",
+      "sha256": "99df23a960f57c0e05497ff9828c0624adee28af2835577269bc024c27eaf4e4"
+    },
+    "SOURCES.txt": {
+      "size": 411,
+      "md5": "0fd910a11373084b9dc9d5a32a0e6e3f",
+      "sha256": "efbe8b549b5f9e41c81715c8d19a4e7241df5f321346ee9d5a274677582d3c73"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/disp06/max_idinahuy/v.0.2.4/assets/icon0.png": "icon0.png"
+  },
+  "attempted": [
+    "maxim-vita v0.2.4.vpk",
+    "icon0.png",
+    "SOURCES.txt"
+  ],
+  "status": "PUBLISHED_VERIFIED",
+  "created_at": "2026-12-14T21:35:43+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "MAXM00001",
+    "name": "Maxim Vita",
+    "search_title": "Maxim Vita",
+    "version": "0.2.4",
+    "repo": "disp06/max_idinahuy",
+    "tag": "v.0.2.4",
+    "asset": "MaximVita-0.2.4-reader.vpk",
+    "url": "https://github.com/disp06/max_idinahuy/releases/download/v.0.2.4/MaximVita-0.2.4-reader.vpk",
+    "size": 2088910,
+    "sha256": "669eccd6cc06f2d5479d50841583d7a386527c738918ea91d1fd762e56ac3b36",
+    "creator": "disp06"
+  },
+  "completed_at": "2026-12-15T19:53:21+00:00"
+}

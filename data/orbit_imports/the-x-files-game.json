@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "app_id": "the-x-files-game",
+  "candidate_key": "gh:1420562222",
+  "repo": "xesf/the-x-files-game",
+  "tag": "v0.5.0",
+  "sha256": "e2228226bdeb5cb5f4c3452aa2fae9d267c9d2ada75958ae248ffeb1782aa4d3"
+}

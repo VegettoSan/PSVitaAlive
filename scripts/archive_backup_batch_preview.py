@@ -12,7 +12,7 @@ import argparse
 import csv
 import json
 from collections import Counter, defaultdict
-from datetime import date
+from datetime import date, datetime
 from pathlib import Path
 from urllib.parse import unquote, urlparse
 
@@ -244,6 +244,75 @@ def candidates(root: Path, snapshot: dict | None = None) -> tuple[list[dict], li
     result.sort(key=priority)
     return result, report
 
+MAX_CHECKPOINT_RECONCILIATIONS = 4
+
+
+def prioritize_deferred(items: list[dict], state: dict) -> list[dict]:
+    """Prioritize untouched/current work; rotate uncertain checkpoints afterward.
+
+    A checkpoint is a verification task, not a reason to put that app ahead
+    of Homebrew which has never been backed up. A newer catalog version is
+    always treated as current work, even when an older version has a checkpoint.
+    """
+    deferred_by_id = {
+        record.get("app_id"): record for record in state.get("deferred", [])
+        if isinstance(record, dict)
+    }
+    deferred_order = {
+        record.get("app_id"): index for index, record in enumerate(state.get("deferred", []))
+        if isinstance(record, dict)
+    }
+    inflight = state.get("inflight", {})
+    fresh, retry_ready, deferred, checkpointed = [], [], [], []
+    seen = set()
+
+    for item in items:
+        app_id = item.get("app_id")
+        if app_id in seen:
+            continue
+        seen.add(app_id)
+        checkpoint = inflight.get(app_id) if isinstance(inflight, dict) else None
+        same_checkpoint = (
+            isinstance(checkpoint, dict)
+            and checkpoint.get("version") == item.get("version")
+            and checkpoint.get("source_url") == item.get("source_url")
+            and checkpoint.get("archive_identifier") == item.get("archive_identifier")
+        )
+        if same_checkpoint and checkpoint.get("recovery_status") == "RETRY_READY":
+            retry_ready.append(item)
+        elif same_checkpoint:
+            checkpointed.append((app_id, checkpoint, item))
+            continue
+        else:
+            record = deferred_by_id.get(app_id)
+            same_deferred = (
+                isinstance(record, dict)
+                and record.get("version") == item.get("version")
+                and record.get("source_url") == item.get("source_url")
+            )
+            (deferred if same_deferred else fresh).append(item)
+
+    def checkpoint_priority(entry):
+        app_id, record, _item = entry
+        stamp = record.get("last_checked_at") or record.get("created_at") or ""
+        try:
+            parsed = datetime.fromisoformat(stamp.replace("Z", "+00:00"))
+            if parsed.tzinfo is None:
+                return (0, app_id)
+            return (parsed.timestamp(), app_id)
+        except (AttributeError, TypeError, ValueError, OSError):
+            return (0, app_id)
+
+    checkpointed.sort(key=checkpoint_priority)
+    deferred.sort(key=lambda item: deferred_order.get(item.get("app_id"), 10**9))
+    ordered = fresh + retry_ready + deferred
+    ordered.extend(item for _app_id, _record, item
+                   in checkpointed[:MAX_CHECKPOINT_RECONCILIATIONS])
+    selected = {item.get("app_id") for item in ordered}
+    ordered.extend(item for item in items if item.get("app_id") not in selected)
+    return ordered
+
+
 def select_batch(items: list[dict], *, max_files: int, max_file_bytes: int, max_total_bytes: int) -> list[dict]:
     used = 0
     selected = 0
@@ -294,6 +363,11 @@ def main() -> int:
     if any(n <= 0 for n in (args.max_files, args.max_file_mb, args.max_total_mb, args.max_minutes)):
         p.error("all limits must be positive")
     queue, reviews = candidates(args.root)
+    state_path = args.root / "data" / "archive_backup_jobs.json"
+    state = json.loads(state_path.read_text("utf-8")) if state_path.is_file() else {}
+    if not isinstance(state, dict):
+        raise ValueError("Invalid Archive.org backup checkpoint")
+    queue = prioritize_deferred(queue, state)
     items = select_batch(queue, max_files=args.max_files, max_file_bytes=args.max_file_mb*1024*1024,
                          max_total_bytes=args.max_total_mb*1024*1024)
     limits = {"max_files": args.max_files, "max_file_mb": args.max_file_mb,

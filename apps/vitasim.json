@@ -14,9 +14,9 @@
   ],
   "req": "- Custom objects, skins, walls and floors (CC) go into ux0:data/vitasim/Downloads/, as on the PC: copy your PC game's\n- bin). To bring a family over, copy its .FAM file into ux0:data/vitasim/UserData/Import/ (or from the PC's\n- You can also install the new VPK with VitaShell. Your saves and settings stay in ux0:data/vitasim/.",
   "st": "Archive",
-  "v": "0.18.58",
-  "vd": "2026-11-29",
-  "sz": 3570209,
+  "v": "1.1.0",
+  "vd": "2026-12-16",
+  "sz": 3673680,
   "ic": "https://archive.org/download/psvitaalive-vitasim/icon0.png",
   "ss": [
     "https://archive.org/download/psvitaalive-vitasim/shot_01.png",
@@ -35,7 +35,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-vitasim/vitasim%20v0.18.58.vpk",
+      "u": "https://archive.org/download/psvitaalive-vitasim/vitasim%20v1.1.0.vpk",
       "rec": true
     }
   ]

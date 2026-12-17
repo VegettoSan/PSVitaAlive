@@ -1,0 +1,44 @@
+{
+  "id": "pizzatowernoiseshardoween",
+  "tid": "PTNHW0001",
+  "n": "Noise's Hardoween",
+  "d": "Pizza Tower (Noise's Hardoween Demo) port to PS Vita.",
+  "ld": "An unofficial port of Pizza Tower: Noise's Hardoween Demo for the PlayStation Vita. em>",
+  "aids": [
+    "wolff"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- This repository and its releases do not include Pizza Tower's proprietary game data. You must obtain the free demo from Noise's Hardoween by Pizza Tower Fan (https://pizza-t0w3rfan.itch.io/noises-hardoween). The VPK cannot run by itself: the user's data.win must be copied to the Vita.\n- A PlayStation Vita running HENkaku / Enso on firmware 3.60 or 3.65;\n- kubridge (https://github.com/bythos14/kubridge) plugin installed;\n- FdFix (https://github.com/TheOfficialFloW/FdFix) plugin installed (or equivalent rePatch file-descriptor handling);\n- You will need both the Vita port VPK and the original PC demo game files:",
+  "st": "Archive",
+  "v": "0.41",
+  "vd": "2026-11-22",
+  "sz": 17210652,
+  "ic": "https://archive.org/download/psvitaalive-pizzatowernoiseshardoween/icon0.png",
+  "ss": [
+    "https://archive.org/download/psvitaalive-pizzatowernoiseshardoween/shot_01.png",
+    "https://archive.org/download/psvitaalive-pizzatowernoiseshardoween/shot_02.png",
+    "https://archive.org/download/psvitaalive-pizzatowernoiseshardoween/shot_03.png",
+    "https://archive.org/download/psvitaalive-pizzatowernoiseshardoween/shot_04.png",
+    "https://archive.org/download/psvitaalive-pizzatowernoiseshardoween/shot_05.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1467906878",
+  "su": "https://github.com/WolffsRoom/PizzaTowerNoisesHardoween",
+  "rp": "https://github.com/WolffsRoom/PizzaTowerNoisesHardoween/releases/tag/v0.41",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/WolffsRoom/PizzaTowerNoisesHardoween"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/psvitaalive-pizzatowernoiseshardoween/pizzatowernoiseshardoween%20v0.41.vpk",
+      "rec": true
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "unciv-vita",
+  "tid": "UNCV00001",
+  "n": "Unciv",
+  "d": "Turn-based civilization strategy on PS Vita.",
+  "ld": "Build and expand a civilization in the Vita port of this open-source strategy game.",
+  "aids": [
+    "jakli78"
+  ],
+  "cid": "games",
+  "sids": [
+    "other"
+  ],
+  "req": "Install on a homebrew-enabled PS Vita.",
+  "st": "Verified",
+  "v": "0.1",
+  "vd": "2026-11-19",
+  "sz": 78368580,
+  "ic": "https://archive.org/download/psvitaalive-unciv-vita/icon0.png",
+  "su": "https://github.com/JAKLI78/Unciv_ps_vita",
+  "rp": "https://github.com/JAKLI78/Unciv_ps_vita/releases/tag/0.1",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/psvitaalive-unciv-vita/unciv-vita%20v0.1.vpk",
+      "sz": 78368580,
+      "rec": true
+    }
+  ],
+  "ss": [
+    "https://archive.org/download/psvitaalive-unciv-vita/icon0.png"
+  ]
+}

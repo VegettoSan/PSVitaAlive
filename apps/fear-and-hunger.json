@@ -1,0 +1,41 @@
+{
+  "id": "fear-and-hunger",
+  "tid": "FNHV00001",
+  "n": "Fear & Hunger",
+  "d": "Unofficial port of PC version of Fear & Hunger to PS Vita.",
+  "ld": "Unofficial port of PC version of Fear & Hunger to PS Vita.",
+  "aids": [
+    "sweetpalma"
+  ],
+  "cid": "ports",
+  "sids": [
+    "rpg",
+    "horror"
+  ],
+  "v": "0.8.5",
+  "vd": "2026-12-07",
+  "req": "- HENkaku 3.65.\n- About 180mb free space on memory card.",
+  "sz": 7549747,
+  "st": "Verified",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/sweetpalma/fear-and-hunger-vita/releases/download/v0.8.5/funger.vpk",
+      "sz": 7549747
+    },
+    {
+      "t": "Data Files",
+      "n": "Game Data",
+      "u": "https://archive.org/download/fear-and-hunger-vita/game.pak.zip",
+      "sz": 157286400,
+      "xp": "ux0:data/funger/",
+      "rec": true
+    }
+  ],
+  "ic": "https://archive.org/download/fear-and-hunger-vita/icon0.png",
+  "ss": [
+    "https://archive.org/download/fear-and-hunger-vita/screenshot.png"
+  ],
+  "su": "https://github.com/sweetpalma/fear-and-hunger-vita"
+}

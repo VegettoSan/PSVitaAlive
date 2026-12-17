@@ -1,0 +1,50 @@
+{
+  "app_id": "vitasubsonic",
+  "identifier": "psvitaalive-vitasubsonic",
+  "source_url": "https://github.com/radi7777/VitaSubsonic/releases/download/v00.40/VitaSubsonic.vpk",
+  "files": {
+    "vitasubsonic v00.40.vpk": {
+      "size": 3119617,
+      "md5": "351030c86be92565b7752c43fa3e0cd4",
+      "sha256": "ff5d0c4ad8dee78cb7efd0324e3717d843184e4b864c256fb2b38751c8e2d67d"
+    },
+    "icon0.png": {
+      "size": 11363,
+      "md5": "2e61ee068baae5ec9256bf1d08e5674b",
+      "sha256": "59d2c5441c718f3f9ddf83315785c892139b064657e91211b79743c409b9e34b"
+    },
+    "shot_01.png": {
+      "size": 2411,
+      "md5": "8cbaa352ef60a02aa2875c6b01ddf506",
+      "sha256": "ae26c8a592766da54362929ca18f1ae2e1755c819faf44f6951ffe7c5edf1f05"
+    },
+    "SOURCES.txt": {
+      "size": 657,
+      "md5": "4ca317c9b981b75d7870607803253c5c",
+      "sha256": "c65d7fb161925f9bccca6cc847bb3b575728eab314d938c9937128d75c4542a2"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitasubsonic/59d2c5441c718f3f9ddf83315785c892139b064657e91211b79743c409b9e34b.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitasubsonic/ae26c8a592766da54362929ca18f1ae2e1755c819faf44f6951ffe7c5edf1f05.png": "shot_01.png"
+  },
+  "attempted": [
+    "vitasubsonic v00.40.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-13T15:54:23+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "VSUB00001",
+    "name": "VitaSubsonic",
+    "search_title": "VitaSubsonic",
+    "version": "00.40",
+    "repo": "radi7777/VitaSubsonic",
+    "tag": "v00.40",
+    "asset": "VitaSubsonic.vpk",
+    "url": "https://github.com/radi7777/VitaSubsonic/releases/download/v00.40/VitaSubsonic.vpk",
+    "size": 3119617,
+    "sha256": "ff5d0c4ad8dee78cb7efd0324e3717d843184e4b864c256fb2b38751c8e2d67d",
+    "creator": "Thomas Radeck"
+  }
+}

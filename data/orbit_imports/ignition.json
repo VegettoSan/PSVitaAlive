@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "app_id": "ignition",
+  "candidate_key": "gh:1431572867",
+  "repo": "xesf/ignition",
+  "tag": "v0.6.2",
+  "sha256": "c7d06a3a61833c03d525bf8bff018fa0222d9ecb53ec25031d9b55269dd07589"
+}

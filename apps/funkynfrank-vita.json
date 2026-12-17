@@ -1,0 +1,41 @@
+{
+  "id": "funkynfrank-vita",
+  "tid": "FUNKNFRAN",
+  "n": "FunkynFrank-Vita",
+  "d": "Twin-stick shooter port for the PS Vita",
+  "ld": "This is a port of Funky n Frank for the PS Vita.",
+  "aids": [
+    "soultiegames"
+  ],
+  "cid": "ports",
+  "sids": [
+    "shooter"
+  ],
+  "req": "- no data",
+  "st": "Legacy",
+  "v": "psVita",
+  "vd": "2024-06-01",
+  "sz": 39111289,
+  "ic": "https://archive.org/download/psvitaalive-funkynfrank-vita/icon0.png",
+  "ss": [
+    "https://archive.org/download/psvitaalive-funkynfrank-vita/shot_01.png",
+    "https://archive.org/download/psvitaalive-funkynfrank-vita/shot_02.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:809093998",
+  "su": "https://github.com/SoulTieGames/FunkynFrank-Vita",
+  "rp": "https://github.com/SoulTieGames/FunkynFrank-Vita/releases/tag/psVita",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/SoulTieGames/FunkynFrank-Vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/psvitaalive-funkynfrank-vita/funkynfrank-vita%20psVita--9169c17cbaa432e2aa898699.vpk",
+      "rec": true
+    }
+  ]
+}

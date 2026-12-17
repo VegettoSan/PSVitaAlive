@@ -27,6 +27,7 @@ import requests
 
 from scripts.archive_backup_batch_preview import (
     candidates, item_owned_by_account, resolve_item, upload_map, archive_id,
+    prioritize_deferred, MAX_CHECKPOINT_RECONCILIATIONS,
 )
 from scripts.archive_owner_preflight import fetch_item_metadata
 from scripts.archive_upload_one_pilot import has_remote_name, safe_redirect
@@ -46,6 +47,9 @@ HARD_MAX_FILES = 12
 MAIN_MOVED_EXIT = 75
 HISTORICAL_RETRY_SECONDS = 6 * 3600
 HISTORICAL_MAX_CHECKS = 3
+CHECKPOINT_RECHECK_SECONDS = 3 * 3600
+CHECKPOINT_RETRY_AFTER_CHECKS = 3
+CHECKPOINT_MAX_UPLOAD_RETRIES = 2
 VALID_ID = re.compile(r"^[a-z0-9][a-z0-9-]{0,90}$")
 VALID_VERSION = re.compile(r"^(?:v\.?)?[0-9]+(?:\.[0-9]+){0,3}(?:[-._]?(?:dev|test|alpha|beta|pre|preview|rc)[-._]?[0-9]*)?$", re.I)
 REPO_PATH = re.compile(r"^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$")
@@ -83,14 +87,41 @@ def load_policy(root: Path) -> dict:
 def load_state(root: Path) -> dict:
     path = root / STATE
     if not path.exists():
-        return {"schema_version": 1, "inflight": {}}
+        return {"schema_version": 1, "inflight": {}, "deferred": []}
     obj = json.loads(path.read_text("utf-8"))
-    if (obj.get("schema_version") != 1 or not isinstance(obj.get("inflight"), dict)
+    if (not isinstance(obj, dict) or obj.get("schema_version") != 1
+            or not isinstance(obj.get("inflight"), dict)
             or not isinstance(obj.get("superseded", {}), dict)
             or any(not isinstance(entries, dict) or any(not isinstance(record, dict)
                        for record in entries.values())
                    for entries in obj.get("superseded", {}).values())):
         raise ValueError("Corrupt backup checkpoint. Stop without uploads.")
+    deferred = obj.setdefault("deferred", [])
+    if not isinstance(deferred, list) or len(deferred) > 5000:
+        raise ValueError("Corrupt deferred backup queue. Stop without uploads.")
+    seen = set()
+    for record in deferred:
+        if not isinstance(record, dict):
+            raise ValueError("Corrupt deferred backup queue. Stop without uploads.")
+        app_id = record.get("app_id")
+        version = record.get("version")
+        source_url = record.get("source_url")
+        queued_at = record.get("queued_at")
+        last_status = record.get("last_status")
+        try:
+            stamp = datetime.fromisoformat(queued_at)
+            parsed_url = urlparse(source_url)
+        except (TypeError, ValueError):
+            raise ValueError("Corrupt deferred backup queue. Stop without uploads.") from None
+        if (not isinstance(app_id, str) or not VALID_ID.fullmatch(app_id)
+                or app_id in seen
+                or not isinstance(version, str) or not version.strip()
+                or not isinstance(source_url, str) or parsed_url.scheme != "https"
+                or not parsed_url.hostname
+                or stamp.tzinfo is None
+                or not isinstance(last_status, str) or not last_status.strip()):
+            raise ValueError("Corrupt deferred backup queue. Stop without uploads.")
+        seen.add(app_id)
     return obj
 
 
@@ -98,6 +129,77 @@ def write_state(root: Path, obj: dict) -> None:
     path = root / STATE
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(obj, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+
+def enqueue_deferred(queue: dict, item: dict, status: str, *, move_to_end: bool = False) -> None:
+    """Persist unfinished work in FIFO order; rotate attempted transient failures."""
+    app_id = item["app_id"]
+    previous = queue.get(app_id)
+    if (previous and not move_to_end
+            and previous.get("version") == item["version"]
+            and previous.get("source_url") == item["source_url"]
+            and previous.get("last_status") == status):
+        return
+    if move_to_end and previous is not None:
+        queue.pop(app_id)
+    queued_at = previous.get("queued_at") if previous else now_utc()
+    queue[app_id] = {
+        "app_id": app_id,
+        "version": item["version"],
+        "source_url": item["source_url"],
+        "queued_at": queued_at,
+        "last_deferred_at": now_utc(),
+        "last_status": status,
+    }
+
+
+def checkpoint_matches_item(checkpoint: object, item: dict) -> bool:
+    """True only when the active checkpoint belongs to this exact catalog release."""
+    return (
+        isinstance(checkpoint, dict)
+        and checkpoint.get("version") == item.get("version")
+        and checkpoint.get("source_url") == item.get("source_url")
+        and checkpoint.get("archive_identifier") == item.get("archive_identifier")
+        and (checkpoint.get("title_id") is None
+             or checkpoint.get("title_id") == item.get("title_id"))
+    )
+
+
+def checkpoint_recheck_due(checkpoint: dict, *, now=None) -> bool:
+    """Space read-only checks across workflow runs instead of polling every batch."""
+    now = now or datetime.now(timezone.utc)
+    stamp = checkpoint.get("last_checked_at")
+    if not stamp:
+        return True
+    try:
+        last = datetime.fromisoformat(stamp.replace("Z", "+00:00"))
+        if last.tzinfo is None:
+            return True
+        return (now - last).total_seconds() >= CHECKPOINT_RECHECK_SECONDS
+    except (AttributeError, TypeError, ValueError, OSError):
+        return True
+
+
+def mark_checkpoint_checked(state: dict, app_id: str) -> bool:
+    """Record a completed checkpoint check so it is not repeated in each batch."""
+    checkpoint = state.get("inflight", {}).get(app_id)
+    if not isinstance(checkpoint, dict):
+        return False
+    checkpoint["last_checked_at"] = now_utc()
+    return True
+
+
+def persist_deferred_queue(root: Path, state: dict, queue: dict, *,
+                           force: bool = False, publish=None) -> bool:
+    """Commit queue/checkpoint scheduling state to main without touching catalogs."""
+    records = list(queue.values())
+    if not force and records == state.get("deferred", []):
+        return False
+    state["deferred"] = records
+    write_state(root, state)
+    (publish or git_publish)(
+        root, [str(STATE)], "chore: persist deferred Archive.org VPK queue", validate=False)
+    return True
 
 
 def independent_concurrent_path(path: str) -> bool:
@@ -438,7 +540,9 @@ def verify_public_download(identifier: str, name: str, size: int, sha256: str,
             except Deferred as err:
                 if err.status == "WAITING_ARCHIVE" and i < 4:
                     continue
-                raise Deferred("VERIFYING", "Archive.org VPK public download unavailable") from None
+                if err.status == "WAITING_ARCHIVE":
+                    raise Deferred("VERIFYING", "Archive.org VPK public download unavailable") from None
+                raise
             if received != size or final_sha != sha256:
                 raise Deferred("PENDING_MANUAL", "Public VPK bytes or SHA256 do not match upstream")
             with target.open("rb") as stream:
@@ -521,13 +625,14 @@ def retire_older_checkpoint(root: Path, item: dict, state: dict, metadata: dict,
     history = state.setdefault("superseded", {}).setdefault(app_id, {})
     if old_name in history:
         raise Deferred("PENDING_MANUAL", "Historical checkpoint already exists")
-    try:
-        visible = existing_file(metadata, old_name) is not None
-        recovery_status = "VISIBLE" if visible else "NOT_VISIBLE"
-    except Deferred:
-        recovery_status = "PENDING_MANUAL"
-    history[old_name] = dict(old, recovery_status=recovery_status, checks=0,
-                             superseded_at=now_utc(), superseded_by=item["version"])
+    # The active preservation target is the current catalog version. Retain
+    # the old uncertain transfer for audit, but stop spending future batches
+    # trying to recover a version the catalog has already superseded.
+    history[old_name] = dict(
+        old, recovery_status="SUPERSEDED_ABANDONED", checks=0,
+        superseded_at=now_utc(), superseded_by=item["version"],
+        recovery_detail="Superseded by a newer current version; no historical retry",
+    )
     del state["inflight"][app_id]
     write_state(root, state)
     publish(root, [str(STATE)],
@@ -649,51 +754,121 @@ def run_one(root: Path, item: dict, proposals: dict, state: dict,
     if checkpoint and (checkpoint.get("version") != item["version"]
                        or checkpoint.get("filename") != name
                        or checkpoint.get("source_url") != item["source_url"]
-                       or checkpoint.get("archive_identifier") != archive):
+                       or checkpoint.get("archive_identifier") != archive
+                       or (checkpoint.get("title_id") is not None
+                           and checkpoint.get("title_id") != item["title_id"])):
         retire_older_checkpoint(root, item, state, md, publish=publish)
         checkpoint = None
     historical_names = state.get("superseded", {}).get(item_id, {})
     if remote is None and any(old_name.casefold() == name.casefold()
                               for old_name in historical_names):
         raise Deferred("VERIFYING", "Historical filename is still protected; no repeat PUT")
+    checkpoint_verified = False
+    retry_ready = bool(checkpoint and checkpoint.get("recovery_status") == "RETRY_READY")
     if checkpoint:
-        if checkpoint.get("size_bytes") is not None and checkpoint["size_bytes"] != item["size_bytes"]:
-            raise Deferred("PENDING_MANUAL", "Official asset size differs from historical transfer checkpoint")
-        if remote is None:
-            # Previous IA-S3 PUT may have been accepted. The file has not
-            # appeared in the owned item yet, so NEVER send another PUT.
-            # Do not re-download the origin VPK either: there is nothing to
-            # compare until Archive.org advertises the uploaded filename.
-            # VERIFYING is per-file and must not block other catalog updates.
-            raise Deferred("VERIFYING",
-                           "Checkpoint exists; Archive.org file not visible yet; read-only reconciliation only")
+        checkpoint_size = checkpoint.get("size_bytes")
+        checkpoint_md5 = str(checkpoint.get("md5") or "").lower()
+        checkpoint_sha256 = str(checkpoint.get("sha256") or "").lower()
+        if (type(checkpoint_size) is not int or checkpoint_size <= 0
+                or not re.fullmatch(r"[0-9a-f]{32}", checkpoint_md5)
+                or not re.fullmatch(r"[0-9a-f]{64}", checkpoint_sha256)):
+            checkpoint["recovery_status"] = "PENDING_MANUAL"
+            checkpoint["recovery_detail"] = "Checkpoint lacks the original verified size/digests"
+            raise Deferred("PENDING_MANUAL", checkpoint["recovery_detail"])
+        if checkpoint_size != item["size_bytes"]:
+            checkpoint["recovery_status"] = "PENDING_MANUAL"
+            checkpoint["recovery_detail"] = "Official asset size differs from historical transfer checkpoint"
+            raise Deferred("PENDING_MANUAL", checkpoint["recovery_detail"])
+        if remote is not None:
+            if (str(remote.get("size")) != str(checkpoint_size)
+                    or str(remote.get("md5") or "").lower() != checkpoint_md5):
+                checkpoint["recovery_status"] = "PENDING_MANUAL"
+                checkpoint["recovery_detail"] = "Archive.org manifest conflicts with the original transfer checkpoint"
+                raise Deferred("PENDING_MANUAL", checkpoint["recovery_detail"])
+            try:
+                verify_public_download(archive, name, checkpoint_size, checkpoint_sha256)
+            except Deferred as err:
+                if err.status != "VERIFYING":
+                    checkpoint["recovery_status"] = "PENDING_MANUAL"
+                    checkpoint["recovery_detail"] = err.reason
+                raise
+            checkpoint_verified = True
+        elif not retry_ready:
+            # The manifest may lag behind the public download endpoint. A
+            # matching public file is sufficient evidence to finish safely.
+            try:
+                verify_public_download(archive, name, checkpoint_size, checkpoint_sha256)
+                checkpoint_verified = True
+            except Deferred as err:
+                if err.status != "VERIFYING":
+                    checkpoint["recovery_status"] = "PENDING_MANUAL"
+                    checkpoint["recovery_detail"] = err.reason
+                    raise
+                checks = int(checkpoint.get("reconcile_checks", 0)) + 1
+                checkpoint["reconcile_checks"] = checks
+                checkpoint["last_checked_at"] = now_utc()
+                retries = int(checkpoint.get("retry_uploads", 0))
+                if checks >= CHECKPOINT_RETRY_AFTER_CHECKS:
+                    if retries >= CHECKPOINT_MAX_UPLOAD_RETRIES:
+                        checkpoint["recovery_status"] = "PENDING_MANUAL"
+                        checkpoint["recovery_detail"] = (
+                            "Public file stayed unavailable after bounded identical-byte retries"
+                        )
+                        raise Deferred("PENDING_MANUAL", checkpoint["recovery_detail"])
+                    checkpoint["recovery_status"] = "RETRY_READY"
+                    checkpoint["recovery_detail"] = (
+                        "Manifest and public URL still absent after spaced checks; "
+                        "identical source bytes may be retried in a later upload slot"
+                    )
+                else:
+                    checkpoint["recovery_status"] = "VERIFYING"
+                    checkpoint["recovery_detail"] = err.reason
+                raise Deferred("VERIFYING", checkpoint["recovery_detail"])
 
-    with tempfile.TemporaryDirectory(prefix="psva_batch_") as td:
-        local = Path(td) / "origin.vpk"
-        md5, sha256 = download_source(item, local, max_file=max_file)
-        if checkpoint and checkpoint.get("sha256") and checkpoint["sha256"] != sha256:
-            raise Deferred("PENDING_MANUAL", "Official asset differs from historical transfer digest")
-        if remote is None:
-            owned_metadata(archive, owner)  # Ensure Archive.org still responds.
-            final_md = owned_metadata(archive, owner)
-            if existing_file(final_md, name) is not None:
-                raise Deferred("REVIEW", "Target appeared during transfer; rerun to verify safely")
-            state["inflight"][item_id] = {
-                "version": item["version"], "source_url": item["source_url"],
-                "archive_identifier": archive, "filename": name,
-                "status": "TRANSFER_PREPARED", "created_at": now_utc(),
-                "size_bytes": item["size_bytes"], "title_id": item["title_id"], "sha256": sha256, "md5": md5,
-            }
-            write_state(root, state)
-            publish(root, [str(STATE)], f"chore: checkpoint Archive.org transfer for {item_id}", validate=False)
-            # Checkpoint is now durably in GitHub. Even if the runner dies,
-            # next run will not blindly upload another copy.
-            attempt_upload(item, local, access, secret)
-            remote = None
-        # One of: upload accepted now; or remote file already existed from a
-        # previous uncertain run. In both cases require strong checks.
-        verify_file_metadata(archive, name, item["size_bytes"], md5, owner)
-        verify_public_download(archive, name, item["size_bytes"], sha256)
+    if not checkpoint_verified:
+        with tempfile.TemporaryDirectory(prefix="psva_batch_") as td:
+            local = Path(td) / "origin.vpk"
+            md5, sha256 = download_source(item, local, max_file=max_file)
+            if checkpoint and (checkpoint.get("sha256") != sha256
+                               or str(checkpoint.get("md5") or "").lower() != md5.lower()):
+                checkpoint["recovery_status"] = "PENDING_MANUAL"
+                checkpoint["recovery_detail"] = "Official asset differs from historical transfer digests"
+                raise Deferred("PENDING_MANUAL", checkpoint["recovery_detail"])
+            if remote is None:
+                owned_metadata(archive, owner)
+                final_md = owned_metadata(archive, owner)
+                if existing_file(final_md, name) is not None:
+                    raise Deferred("REVIEW", "Target appeared during transfer; rerun to verify safely")
+                if checkpoint:
+                    retries = int(checkpoint.get("retry_uploads", 0)) + 1
+                    if retries > CHECKPOINT_MAX_UPLOAD_RETRIES:
+                        checkpoint["recovery_status"] = "PENDING_MANUAL"
+                        checkpoint["recovery_detail"] = "Automatic identical-byte retry limit reached"
+                        raise Deferred("PENDING_MANUAL", checkpoint["recovery_detail"])
+                    checkpoint["retry_uploads"] = retries
+                    checkpoint["reconcile_checks"] = 0
+                    checkpoint["recovery_status"] = "VERIFYING"
+                    checkpoint["recovery_detail"] = "Identical checkpoint bytes re-uploaded after spaced absence checks"
+                    checkpoint["last_checked_at"] = now_utc()
+                else:
+                    state["inflight"][item_id] = {
+                        "version": item["version"], "source_url": item["source_url"],
+                        "archive_identifier": archive, "filename": name,
+                        "status": "TRANSFER_PREPARED", "created_at": now_utc(),
+                        "size_bytes": item["size_bytes"], "title_id": item["title_id"],
+                        "sha256": sha256, "md5": md5,
+                        "reconcile_checks": 0, "retry_uploads": 0,
+                    }
+                write_state(root, state)
+                publish(root, [str(STATE)],
+                        f"chore: checkpoint Archive.org {'retry ' if checkpoint else ''}transfer for {item_id}",
+                        validate=False)
+                # Same filename + exact bytes make this an idempotent retry
+                # after spaced checks found neither manifest nor public file.
+                attempt_upload(item, local, access, secret)
+                remote = None
+            verify_file_metadata(archive, name, item["size_bytes"], md5, owner)
+            verify_public_download(archive, name, item["size_bytes"], sha256)
     path, updated, compact = candidate_proposal(root, item, proposals)
     save_canonical(path, updated, compact)
     state["inflight"].pop(item_id, None)
@@ -706,7 +881,7 @@ def run_one(root: Path, item: dict, proposals: dict, state: dict,
 
 def should_stop_batch(status: str) -> bool:
     """A not-yet-public VPK does not block unrelated uploads."""
-    return status in {"WAITING_ARCHIVE", "UPLOAD_RESULT_UNCERTAIN", "CATALOG_PUSH_BLOCKED"}
+    return status in {"UPLOAD_RESULT_UNCERTAIN", "CATALOG_PUSH_BLOCKED"}
 
 
 def audit_existing_hosted(root, reviews, owner, *, fetch=None, max_items=12,
@@ -795,12 +970,23 @@ def main() -> int:
     # Read the canonical apps/ files directly; Orbit is useful for update
     # detection, not a prerequisite for preserving the current catalog VPK.
     candidates_list, reviews = candidates(root)
+    active_ids = {item["app_id"] for item in candidates_list}
+    deferred_queue = {
+        record["app_id"]: dict(record)
+        for record in state.get("deferred", [])
+        if record["app_id"] in active_ids
+        and policy_entry(policy, record["app_id"]).get("enabled") is True
+    }
+    priority_state = dict(state, deferred=list(deferred_queue.values()))
+    candidates_list = prioritize_deferred(candidates_list, priority_state)
     proposal_map = {}
     deadline = time.monotonic() + args.max_minutes * 60
     results = []
     historical = None
     stopped = False
     attempts, total = 0, 0
+    checkpoint_state_dirty = False
+    queue_persist_allowed = True
     uploads_ready = (os.environ.get("GITHUB_REPOSITORY") == "VegettoSan/PSVitaAlive"
                      and os.environ.get("GITHUB_REF") == "refs/heads/main")
     if args.execute and not uploads_ready:
@@ -809,18 +995,60 @@ def main() -> int:
                   ("IA_ACCESS_KEY", "IA_SECRET_KEY", "IA_EXPECTED_UPLOADER"))
     if args.execute and not all(x.strip() for x in creds):
         parser.error("Missing Archive.org secrets for real upload")
-    for item in candidates_list:
+    checkpoint_reconciliations = 0
+    for candidate_index, item in enumerate(candidates_list):
         app_id = item["app_id"]
         if policy_entry(policy, app_id).get("enabled") is not True:
+            deferred_queue.pop(app_id, None)
             continue
-        # An estimate is useful for preview/order, never a transfer gate.
+
+        checkpoint = state.get("inflight", {}).get(app_id) if args.execute else None
+        matching_checkpoint = checkpoint_matches_item(checkpoint, item)
+        retry_ready = bool(matching_checkpoint and checkpoint.get("recovery_status") == "RETRY_READY")
+        checkpoint_reconcile = bool(matching_checkpoint and not retry_ready)
+        if matching_checkpoint and checkpoint.get("recovery_status") == "PENDING_MANUAL":
+            results.append({"app_id": app_id, "status": "PENDING_MANUAL",
+                            "bytes": checkpoint.get("size_bytes", item["size_bytes"]),
+                            "detail": checkpoint.get("recovery_detail", "Checkpoint requires manual review")})
+            deferred_queue.pop(app_id, None)
+            continue
+
         size = item["size_bytes"]
-        if args.execute:
+        if args.execute and checkpoint_reconcile:
+            if not checkpoint_recheck_due(checkpoint):
+                results.append({"app_id": app_id, "status": "VERIFYING", "bytes": checkpoint.get("size_bytes", size),
+                                "detail": "Checkpoint verification is cooling down until the next scheduled check"})
+                enqueue_deferred(deferred_queue, item, "VERIFYING")
+                continue
+            if checkpoint_reconciliations >= MAX_CHECKPOINT_RECONCILIATIONS:
+                results.append({"app_id": app_id, "status": "VERIFYING", "bytes": checkpoint.get("size_bytes", size),
+                                "detail": "Checkpoint verification deferred; fresh preservation has priority"})
+                enqueue_deferred(deferred_queue, item, "VERIFYING")
+                continue
+            try:
+                size = checkpoint["size_bytes"]
+                if type(size) is not int or size <= 0:
+                    raise ValueError()
+                item = dict(item, size_bytes=size, source_sha256=checkpoint.get("sha256"))
+            except (KeyError, TypeError, ValueError):
+                results.append({"app_id": app_id, "status": "PENDING_MANUAL", "bytes": size,
+                                "detail": "Checkpoint has no valid original VPK size"})
+                deferred_queue.pop(app_id, None)
+                continue
+            if time.monotonic() + 180 >= deadline:
+                results.append({"app_id": app_id, "status": "VERIFYING", "bytes": size,
+                                "detail": "Time budget reserved for current preservation work"})
+                enqueue_deferred(deferred_queue, item, "VERIFYING")
+                continue
+            checkpoint_reconciliations += 1
+        elif args.execute:
             if attempts >= args.max_files or total >= args.max_batch_mib * MIB:
                 results.append({"app_id": app_id, "status": "DEFERRED", "bytes": size, "estimated": True})
+                enqueue_deferred(deferred_queue, item, "DEFERRED")
                 continue
             if time.monotonic() + 180 >= deadline:
                 results.append({"app_id": app_id, "status": "TIME_BUDGET_PENDING", "bytes": size, "estimated": True})
+                enqueue_deferred(deferred_queue, item, "TIME_BUDGET_PENDING")
                 continue
             try:
                 size, digest = official_asset_metadata(item)
@@ -829,46 +1057,71 @@ def main() -> int:
                 results.append({"app_id": app_id, "status": err.status, "bytes": size,
                                 "estimated": True, "detail": err.reason})
                 print(f"{app_id}: {err.status} — {err.reason}", flush=True)
+                if err.status in {"WAITING_SOURCE", "WAITING_ARCHIVE"}:
+                    enqueue_deferred(deferred_queue, item, err.status, move_to_end=True)
+                else:
+                    deferred_queue.pop(app_id, None)
                 continue
+
         if size > args.max_file_mib * MIB:
-            results.append({"app_id": app_id, "status": "TOO_LARGE_PENDING", "bytes": size})
+            status = "PENDING_MANUAL" if checkpoint_reconcile else "TOO_LARGE_PENDING"
+            results.append({"app_id": app_id, "status": status, "bytes": size})
+            deferred_queue.pop(app_id, None)
             continue
-        if attempts >= args.max_files or total + size > args.max_batch_mib * MIB:
-            results.append({"app_id": app_id, "status": "DEFERRED", "bytes": size})
-            continue
-        if time.monotonic() + 180 >= deadline:
-            results.append({"app_id": app_id, "status": "TIME_BUDGET_PENDING", "bytes": size})
-            continue
-        attempts += 1
-        total += size
+        if not checkpoint_reconcile:
+            if attempts >= args.max_files or total + size > args.max_batch_mib * MIB:
+                results.append({"app_id": app_id, "status": "DEFERRED", "bytes": size})
+                enqueue_deferred(deferred_queue, item, "DEFERRED")
+                continue
+            if time.monotonic() + 180 >= deadline:
+                results.append({"app_id": app_id, "status": "TIME_BUDGET_PENDING", "bytes": size})
+                enqueue_deferred(deferred_queue, item, "TIME_BUDGET_PENDING")
+                continue
+            attempts += 1
+            total += size
         if not args.execute:
             results.append({"app_id": app_id, "status": "SELECTED_PREVIEW", "bytes": size})
             continue
+
+        state["deferred"] = list(deferred_queue.values())
         try:
             status, detail = run_one(root, item, proposal_map, state, creds,
                                      max_file=min(args.max_file_mib * MIB, size))
         except Deferred as err:
             status, detail = err.status, err.reason
+            if matching_checkpoint and status == "PENDING_MANUAL":
+                checkpoint["recovery_status"] = "PENDING_MANUAL"
+                checkpoint["recovery_detail"] = detail
         except Exception:
             status, detail = "PENDING_MANUAL", "Unexpected error; no automatic retry"
+            if matching_checkpoint:
+                checkpoint["recovery_status"] = "PENDING_MANUAL"
+                checkpoint["recovery_detail"] = detail
         results.append({"app_id": app_id, "status": status, "bytes": size, "detail": detail})
         print(f"{app_id}: {status} — {detail}", flush=True)
-        # validate.yml is triggered by workflow_run only after this batch finishes.
-        # Its publisher lock then sees all successfully committed apps at once.
+        if mark_checkpoint_checked(state, app_id):
+            checkpoint_state_dirty = True
+        if status in {"WAITING_SOURCE", "WAITING_ARCHIVE", "VERIFYING",
+                      "UPLOAD_RESULT_UNCERTAIN", "REVIEW"}:
+            enqueue_deferred(deferred_queue, item, status, move_to_end=True)
+        elif status != "CATALOG_PUSH_BLOCKED":
+            deferred_queue.pop(app_id, None)
         if should_stop_batch(status):
-            # Only systemic outages or uncertain PUTs stop the whole batch.
-            # VERIFYING (public 404 during Archive.org processing) is per-file:
-            # keep its checkpoint and continue to the next approved candidate.
             stopped = True
+            if status == "CATALOG_PUSH_BLOCKED":
+                queue_persist_allowed = False
+            else:
+                for pending_item in candidates_list[candidate_index + 1:]:
+                    pending_id = pending_item["app_id"]
+                    if policy_entry(policy, pending_id).get("enabled") is True:
+                        enqueue_deferred(deferred_queue, pending_item, "BATCH_INTERRUPTED")
             break
         time.sleep(8)
-    # Latest versions take priority. Historical reads never consume the budget
-    # reserved for current VPKs, and do not run after a systemic error.
-    if (args.execute and not stopped and attempts < args.max_files
-            and total < args.max_batch_mib * MIB and time.monotonic() + 180 < deadline):
-        historical = recover_one_historical(
-            root, state, creds[2], max_file=min(args.max_file_mib * MIB,
-                                               args.max_batch_mib * MIB - total))
+    if args.execute and queue_persist_allowed:
+        persist_deferred_queue(root, state, deferred_queue,
+                               force=checkpoint_state_dirty)
+    # Superseded versions remain in the checkpoint file for audit, but do
+    # not consume verification or upload time reserved for current catalog VPKs.
     ownership_audit = audit_existing_hosted(root, reviews, creds[2] if args.execute else "",
                                             deadline=deadline)
     report = {
@@ -880,6 +1133,7 @@ def main() -> int:
         "reviews": reviews, "generated_at": now_utc(),
         "historical_recovery": historical,
         "historical_checkpoints": state.get("superseded", {}),
+        "deferred_queue_next_run": state.get("deferred", []),
     }
     args.report.parent.mkdir(parents=True, exist_ok=True)
     args.report.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", "utf-8")
@@ -894,6 +1148,7 @@ def main() -> int:
         summary += ["", f"Historical check: **{historical['app_id']} "
                     f"{historical['version']} — {historical['status']}**"]
     summary += ["", f"Historical checkpoints retained: **{sum(len(entries) for entries in state.get('superseded', {}).values())}**",
+                f"Deferred FIFO queue for next run: **{len(state.get('deferred', []))} applications**",
                 f"Current-catalog backup review notices: **{len(reviews)}**",
                 f"By reason class: **{', '.join(f'{name}={amount}' for name, amount in sorted(tally.items())) or 'none'}**",
                 f"Already hosted, ownership not confirmed: **{ownership_audit['eligible']}**; "

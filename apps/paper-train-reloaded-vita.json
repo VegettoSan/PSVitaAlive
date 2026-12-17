@@ -32,6 +32,16 @@
       "rec": true
     },
     {
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/psvitaalive-paper-train-reloaded-vita/Paper_Train_Reloaded_1.5_ARMv7_PSVita_Datos.zip",
+      "sz": 156428942,
+      "xp": "ux0:data/",
+      "ips": [
+        "papertrain"
+      ]
+    },
+    {
       "t": "Official Website",
       "n": "Release Page",
       "u": "https://github.com/Rinnegatamante/paper-train-vita/releases"

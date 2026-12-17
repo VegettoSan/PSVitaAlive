@@ -1,0 +1,36 @@
+{
+  "id": "movie-tv",
+  "tid": "MTVV00001",
+  "n": "Movie TV",
+  "d": "Watch movies and TV shows on PS Vita with selectable quality, subtitles, Continue Watching and offline downloads.",
+  "ld": "Movie TV is an independent media app for PlayStation Vita. Browse movies and TV shows with posters, metadata, seasons and episodes. Features include Continue Watching, selectable 360p/720p quality, subtitles with timing adjustment, persistent downloads and offline playback.\n\nVersion 0.8.4 includes the redesigned movie details and Similar Titles shelf, fixes large-season metadata parsing, improves seek/resume buffering recovery and expands offline subtitle saving.\n\nMovie TV does not host media and is not affiliated with third-party websites or content owners. Only access content you are authorized to use. Availability depends on third-party services. Downloads use internet data and device storage.",
+  "aids": [
+    "kario360"
+  ],
+  "cid": "media",
+  "sids": [
+    "video",
+    "animation",
+    "streaming"
+  ],
+  "v": "0.8.4",
+  "vd": "2026-12-15",
+  "req": "Homebrew-enabled PS Vita and VitaShell for installation. Internet connection for browsing and streaming; sufficient storage for downloads. No separate metadata key file is required.",
+  "sz": 5561426,
+  "st": "Verified",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/Kario360/Movie-TV-Vita/releases/download/v0.8.4/MovieTV-Vita-0.8.4.vpk",
+      "sz": 5561426,
+      "rec": true
+    }
+  ],
+  "ic": "https://github.com/Kario360/Movie-TV-Vita/releases/download/v0.8.4/icon0.png",
+  "ss": [
+    "https://user76006.na.imgto.link/public/20261215/70cacedac1fde4a1f0cda9b2-2026-12-15-084353.avif",
+    "https://user76006.na.imgto.link/public/20261215/487dfad34fa4955f6ccf252b-2026-12-15-084409.avif",
+    "https://user76006.na.imgto.link/public/20261215/24f76c3a99b7af56191c57da-2026-12-15-085100.avif"
+  ]
+}

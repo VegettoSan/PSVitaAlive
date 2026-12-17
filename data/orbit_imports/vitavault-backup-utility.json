@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "app_id": "vitavault-backup-utility",
+  "candidate_key": "gh:1243382221",
+  "repo": "theheroGAC/VitaVault-Backup-utility",
+  "tag": "1.05",
+  "sha256": "d2b248c1e9b06242ae49c19630e2508c421cddaf5d04d5dedf6230d63f101815"
+}

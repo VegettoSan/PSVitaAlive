@@ -1,0 +1,41 @@
+{
+  "id": "gyrovault",
+  "tid": "GYRV00001",
+  "n": "Gyrovault",
+  "d": "Gyrovault - tilt the PS Vita to roll a steel ball out of the maze. Two levels, saved progress, in-app updater. VitaSDK + vita2d, written in C.",
+  "ld": "A PS Vita homebrew tilt maze. Tilt the console to roll a steel ball through the maze and drop it into the glowing vault hole. Avoid the other holes.",
+  "aids": [
+    "stevenjc2009-byte"
+  ],
+  "cid": "utilities",
+  "sids": [
+    "installer",
+    "updater"
+  ],
+  "req": "- For the built-in updater to install updates, enable Unsafe Homebrew in HENkaku Settings.\n- If VitaShell fails on it — it has known (https://github.com/TheOfficialFloW/VitaShell/issues/280) trouble (https://github.com/TheOfficialFloW/VitaShell/issues/414) with GitHub release links — scan it with Vita VPK Installer Direct (https://github.com/theheroGAC/Vita-VPKInstaller-Direct) instead, which handles the redirect with libcurl. On firmware without TLS 1.2, downloads from GitHub need iTLS-Enso.",
+  "st": "Archive",
+  "v": "3.0.0",
+  "vd": "2026-09-16",
+  "sz": 1909477,
+  "ic": "https://archive.org/download/psvitaalive-gyrovault/icon0.png",
+  "ss": [
+    "https://archive.org/download/psvitaalive-gyrovault/shot_01.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1371565523",
+  "su": "https://github.com/stevenjc2009-byte/gyrovault",
+  "rp": "https://github.com/stevenjc2009-byte/gyrovault/releases/tag/v3.0.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/stevenjc2009-byte/gyrovault"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/psvitaalive-gyrovault/gyrovault%20v3.0.0.vpk",
+      "rec": true
+    }
+  ]
+}

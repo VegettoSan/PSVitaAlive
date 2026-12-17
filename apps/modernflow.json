@@ -1,0 +1,46 @@
+{
+  "id": "modernflow",
+  "tid": "MODFLWC01",
+  "n": "ModernFlow",
+  "d": "Native C PS Vita game launcher with PSish, DECKish, Xish, and NSWish views.",
+  "ld": "ModernFlow is a native C game launcher for PlayStation Vita with four customizable view styles (PSish, DECKish, Xish, and NSWish), direct Vita/emulator/Adrenaline launching, SteamGridDB artwork downloading, and built-in plugin management.",
+  "aids": [
+    "eurycake"
+  ],
+  "cid": "utilities",
+  "sids": [
+    "launcher"
+  ],
+  "v": "0.5.3",
+  "vd": "2026-12-14",
+  "req": "Not specified",
+  "sz": 10551107,
+  "st": "Verified",
+  "ic": "https://raw.githubusercontent.com/Eurycake/Modernflow/main/assets/sce_sys/icon0.png",
+  "ss": [
+    "https://raw.githubusercontent.com/Eurycake/Modernflow/main/screenshots/psish.jpg",
+    "https://raw.githubusercontent.com/Eurycake/Modernflow/main/screenshots/deckish.jpg",
+    "https://raw.githubusercontent.com/Eurycake/Modernflow/main/screenshots/xish.jpg",
+    "https://raw.githubusercontent.com/Eurycake/Modernflow/main/screenshots/nswish.jpg"
+  ],
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/psvitaalive-modernflow/modernflow%20v0.5.3.vpk",
+      "rec": true
+    },
+    {
+      "t": "Official Website",
+      "n": "Release Page",
+      "u": "https://github.com/Eurycake/Modernflow/releases/tag/v0.5.3"
+    },
+    {
+      "t": "Repository",
+      "n": "Repository",
+      "u": "https://github.com/Eurycake/Modernflow"
+    }
+  ],
+  "rp": "https://github.com/Eurycake/Modernflow/releases",
+  "ua": "2026-12-14T14:34:22+00:00"
+}

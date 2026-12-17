@@ -1,0 +1,40 @@
+{
+  "id": "duke-nukem-advance-tc-vita",
+  "tid": "DNAV00001",
+  "n": "Duke Nukem Advance",
+  "d": "Play the whole Game Boy Advance campaign of Duke Nukem Advance on your PS Vita.",
+  "ld": "Play the whole Game Boy Advance campaign of Duke Nukem Advance on your PS Vita.",
+  "aids": [
+    "shayvd"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- No game data is included. You need:\n- Put DUKE3D.GRP and the DNA4PC folder in ux0:data/dna/, so that ux0:data/dna/DNA4PC/EDUKE.CON exists.\n- Put DUKE3D.GRP and the DNA4PC folder in ux0:data/dna/.\n- ux0:VPK/), open it in VitaShell and press Cross to install it. A\n- Copy the game data so the folder looks like this:\n- ux0:data/dna/DNA4PC/EDUKE.CON. If you have\n- still go to ux0:data/dna/, and anything you put in ux0:data/dna/DNA4PC/",
+  "st": "Archive",
+  "v": "1.0",
+  "vd": "2026-10-29",
+  "sz": 3189594,
+  "ic": "https://archive.org/download/psvitaalive-duke-nukem-advance-tc-vita/icon0.png",
+  "ss": [
+    "https://archive.org/download/psvitaalive-duke-nukem-advance-tc-vita/shot_01.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1437167584",
+  "su": "https://github.com/ShayVD/duke-nukem-advance-tc-vita",
+  "rp": "https://github.com/ShayVD/duke-nukem-advance-tc-vita/releases/tag/v1.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/ShayVD/duke-nukem-advance-tc-vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/psvitaalive-duke-nukem-advance-tc-vita/duke-nukem-advance-tc-vita%20v1.0.vpk",
+      "rec": true
+    }
+  ]
+}

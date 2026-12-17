@@ -1,8 +1,35 @@
 {
   "app_id": "znax-embedded",
   "identifier": "psvitaalive-znax-embedded",
-  "source_url": "https://github.com/joyrider3774/znax_embedded/releases/download/v1.0/Vita_Znax.vpk",
+  "source_url": "https://github.com/joyrider3774/znax_embedded/releases/download/v1.1/Vita_Znax.vpk",
   "files": {
+    "znax-embedded v1.1.vpk": {
+      "size": 102985,
+      "md5": "afd5457f75806c145ce5784540b1e7be",
+      "sha256": "dedd7361f96495bf1dca77315c12c4c387a40e1d72d180c0b73c2ebe4cf043b9"
+    }
+  },
+  "media": {},
+  "attempted": [
+    "znax-embedded v1.1.vpk"
+  ],
+  "status": "PUBLISHED_VERIFIED",
+  "created_at": "2026-12-16T14:41:16+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "JOYR00001",
+    "name": "Znax",
+    "search_title": "Znax",
+    "version": "1.1",
+    "repo": "joyrider3774/znax_embedded",
+    "tag": "v1.1",
+    "asset": "Vita_Znax.vpk",
+    "url": "https://github.com/joyrider3774/znax_embedded/releases/download/v1.1/Vita_Znax.vpk",
+    "size": 102985,
+    "sha256": "dedd7361f96495bf1dca77315c12c4c387a40e1d72d180c0b73c2ebe4cf043b9",
+    "creator": "Willems Davy"
+  },
+  "previous_first_uploads": {
     "znax-embedded v1.0.vpk": {
       "size": 102995,
       "md5": "cedf1901314011fc2de381efc5bd90bd",
@@ -14,25 +41,6 @@
       "sha256": "c6883003527ffc6efc87200cbfcdf6452cd57ea819beade2ebccb18855023471"
     }
   },
-  "media": {},
-  "attempted": [
-    "znax-embedded v1.0.vpk",
-    "SOURCES.txt"
-  ],
-  "status": "CREATING",
-  "created_at": "2026-12-02T06:14:18+00:00",
-  "source_spec": {
-    "automatic": true,
-    "title_id": "JOYR00001",
-    "name": "Znax",
-    "search_title": "Znax",
-    "version": "1.0",
-    "repo": "joyrider3774/znax_embedded",
-    "tag": "v1.0",
-    "asset": "Vita_Znax.vpk",
-    "url": "https://github.com/joyrider3774/znax_embedded/releases/download/v1.0/Vita_Znax.vpk",
-    "size": 102995,
-    "sha256": "c489140a94bc5d9bf2f8a391bcd552aa310f793101be0a76e6d1bf609d9c896a",
-    "creator": "Willems Davy"
-  }
+  "existing_item": true,
+  "completed_at": "2026-12-16T15:03:25+00:00"
 }

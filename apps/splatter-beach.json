@@ -1,0 +1,44 @@
+{
+  "id": "splatter-beach",
+  "tid": "STBC00001",
+  "n": "Splatter Beach",
+  "d": "DISCLAIMER: This game includes explicit adult content and heavy guro.\n\nPS Vita port of Ankoku Marimokan's 2013 side-scrolling action game \"Splatter Beach\".",
+  "ld": "PS Vita port of Splatter Beach (2013) by Ankoku Marimokan, ported using a custom build of NuclearRT. Japanese Only.\n\nVita-Exclusive Features:\n- Pause menu & Back to Menu (START)\n- Stretch to Full-Screen toggle (SELECT)\n- Quick Level Restart (L1)\n- Unlockable Cheats menu after beating the game (Infinite Health, Infinite Clash, Infinite Ammo, All Guns)\n\nOriginal Description:\n\"[Story]\nMutsuki was the member of a struggling idol group,\nand was on a photo shoot on an island with the other members.\nHowever, just as they started wrapping up, there was a zombie outbreak on the island.\nWill Mustuki be able to escape these monsters and safely return?\n\n[Overview]\nA 2D side scroll grotesque ryona action game.\nControl the micro bikini Mutsuki and defeat zombies and bosses to complete stages!\nA secret entrance to a hidden stage is included.\nThe captured idol members are violated by zombies and are enduring t*rture.\nIf you manage to escape you will get powerful items,\nand if you let them die you will see their pitiful ends!\"\n\nDisclaimer: 18+ NSFW/NSFL Warning — Contains heavy anime gore (guro) and explicit sexual content.",
+  "aids": [
+    "akureyhaha"
+  ],
+  "cid": "ports",
+  "sids": [
+    "action",
+    "other"
+  ],
+  "v": "1.0",
+  "vd": "2026-11-05",
+  "req": "Required Game Data:\n- Copy the game data folder into \"ux0:data/\".\n- Optional Full Save/Gallery Unlock: Copy \"save.ini\" into \"ux0:data/SplatterBeach/saves/\".",
+  "sz": 31352422,
+  "st": "Archive",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/splatter-beach-vita-1.0/SplatterBeachVita1.0.vpk",
+      "sz": 31352422,
+      "rec": true
+    },
+    {
+      "t": "Data Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/splatter-beach-vita-1.0/SplatterBeach.rar",
+      "sz": 145752064,
+      "xp": "ux0:data/"
+    }
+  ],
+  "ic": "https://i.ibb.co/Xff5QHSC/Screenshot-58.png",
+  "ss": [
+    "https://i.ibb.co/4wb6y8pt/5jje88wjbrzh1.jpg",
+    "https://t.vndb.org/sf/69/223269.jpg",
+    "https://t.vndb.org/sf/65/223265.jpg",
+    "https://t.vndb.org/sf/64/223264.jpg",
+    "https://i.ibb.co/0yhWVXVM/5h15ojklbrzh1.jpg"
+  ]
+}

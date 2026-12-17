@@ -32,6 +32,16 @@
       "rec": true
     },
     {
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/psvitaalive-rolling-down-vita/Rolling_Down_1.2.17_ARMv7_PSVita_Datos.zip",
+      "sz": 49836920,
+      "xp": "ux0:data/",
+      "ips": [
+        "rolling"
+      ]
+    },
+    {
       "t": "Official Website",
       "n": "Release Page",
       "u": "https://github.com/Rinnegatamante/rolling-down-vita/releases"

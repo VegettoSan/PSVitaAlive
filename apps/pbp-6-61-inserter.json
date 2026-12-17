@@ -1,0 +1,40 @@
+{
+  "id": "pbp-6-61-inserter",
+  "tid": "PBPIN6610",
+  "n": "PBP 6.61 Inserter",
+  "d": "Easily manage and install PSP EBOOT files on your PS Vita!",
+  "ld": "Easily manage and install PSP EBOOT files on your PS Vita! This homebrew tool allows you to quickly check for the presence of Adrenaline and automatically copy your 661.PBP file to the correct directory for PSP emulation. PSP PBP Inserter (v1.0)",
+  "aids": [
+    "theherogac"
+  ],
+  "cid": "system",
+  "sids": [
+    "firmware"
+  ],
+  "req": "- Automatic file copy: Copies 661.PBP from the app folder to ux0:app/PSPEMUCFW.\n- PS Vita running a custom firmware with Adrenaline installed.",
+  "st": "Legacy",
+  "v": "1.1",
+  "vd": "2025-08-15",
+  "sz": 32634502,
+  "ic": "https://archive.org/download/psvitaalive-pbp-6-61-inserter/icon0.png",
+  "ss": [
+    "https://archive.org/download/psvitaalive-pbp-6-61-inserter/shot_01.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1038507310",
+  "su": "https://github.com/theheroGAC/PBP-6.61-Inserter",
+  "rp": "https://github.com/theheroGAC/PBP-6.61-Inserter/releases/tag/1.1",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/theheroGAC/PBP-6.61-Inserter"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/psvitaalive-pbp-6-61-inserter/pbp-6-61-inserter%20v1.1.vpk",
+      "rec": true
+    }
+  ]
+}

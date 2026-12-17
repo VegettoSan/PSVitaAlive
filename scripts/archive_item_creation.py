@@ -38,13 +38,37 @@ MAX_MEDIA = 8 * 1024 * 1024
 PILOT_SHA256 = "fa5a0990bd6858c0cf6d40714f74d520ebc20967ce4820efcfbb23df62c80504"
 
 
-def archive_hints(app, known):
-    urls = [app.get("icon"), *(app.get("screenshots") or [])]
+def archive_link_candidates(app):
+    """Return linked Archive.org VPK, Game Files and Data Files identifiers.
+
+    VPK links take priority, followed by Game Files and then Data Files.
+    Artwork references are recorded separately and never used as VPK targets.
+    """
+    vpks, game_items, data_items = set(), set(), set()
     for link in app.get("links", []):
-        if str(link.get("type", "")).casefold() not in {
-            "game files", "data files", "plugin", "plugins", "dlc", "update"
-        }:
-            urls.append(link.get("url"))
+        if not isinstance(link, dict):
+            continue
+        url = link.get("url")
+        if not isinstance(url, str):
+            continue
+        identifier = archive_id(url)
+        if not identifier:
+            continue
+        kind = str(link.get("type", "")).strip().casefold()
+        filename = unquote(urlparse(url).path.rsplit("/", 1)[-1]).casefold()
+        if kind == "download" and filename.endswith(".vpk"):
+            vpks.add(identifier)
+        elif kind == "game files":
+            game_items.add(identifier)
+        elif kind == "data files":
+            data_items.add(identifier)
+    return {"vpk": vpks, "game": game_items, "data": data_items}
+
+
+def archive_hints(app, known):
+    """All Archive.org references count, including Game Files and Data Files."""
+    urls = [app.get("icon"), *(app.get("screenshots") or [])]
+    urls.extend(link.get("url") for link in app.get("links", []) if isinstance(link, dict))
     hints = set(known.get(app["id"], set()))
     for url in urls:
         if not isinstance(url, str):
@@ -65,7 +89,9 @@ def inventory(root):
     for app in apps:
         if app.get("status") not in {"Verified", "Legacy", "Archive"}:
             continue
-        if archive_hints(app, known):
+        linked = archive_link_candidates(app)
+        # Game/Data Files and artwork do not prove that the VPK is preserved.
+        if known.get(app["id"]) or linked["vpk"]:
             continue
         asset, reason = catalog_current_asset(app)
         status = "DISCOVERY_REQUIRED" if asset else "SOURCE_REVIEW"
@@ -437,11 +463,14 @@ def validate_job(job, app, item, expected_sha=PILOT_SHA256):
         raise Deferred("PENDING_MANUAL", "Invalid creation checkpoint manifest")
     vpk = expected_filename(item)
     expected_urls = {u for u in [app.get("icon"), *(app.get("screenshots") or [])] if u}
+    existing_item = job.get("existing_item") is True
+    expected_files = {vpk} if existing_item else {vpk, "SOURCES.txt", *media.values()}
     if (job.get("source_url") != item["source_url"]
-            or set(media) != expected_urls
+            or not set(media) <= expected_urls
+            or (existing_item and media)
             or any(not isinstance(n, str) or not re.fullmatch(r"(?:icon0|shot_[0-9]{2})\.(?:png|jpg|webp)", n)
                    for n in media.values())
-            or set(files) != {vpk, "SOURCES.txt", *media.values()}):
+            or set(files) != expected_files):
         raise Deferred("PENDING_MANUAL", "Creation checkpoint does not match current source")
     for name, info in files.items():
         if (not isinstance(info, dict) or type(info.get("size")) is not int

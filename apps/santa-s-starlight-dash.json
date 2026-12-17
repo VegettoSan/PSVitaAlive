@@ -1,0 +1,41 @@
+{
+  "id": "santa-s-starlight-dash",
+  "tid": "SNTA00001",
+  "n": "Santa's Starlight Dash",
+  "d": "A festive 2D pixel-art action-platformer and sleigh-flight homebrew game for PlayStation Vita (SDL2 + VitaSDK).",
+  "ld": "A festive 2D pixel-art action-platformer and sleigh-flight homebrew game built for **PlayStation Vita** (`SDL2` + `VitaSDK`).",
+  "aids": [
+    "theherogac"
+  ],
+  "cid": "games",
+  "sids": [
+    "platformer",
+    "arcade"
+  ],
+  "req": "- Copy SantaStarlightDash.vpk to your PS Vita memory card (for example ux0:vpk/SantaStarlightDash.vpk).",
+  "st": "Archive",
+  "v": "1.02",
+  "vd": "2026-12-13",
+  "sz": 14537590,
+  "ic": "https://archive.org/download/psvitaalive-santa-s-starlight-dash/icon0.png",
+  "ss": [
+    "https://archive.org/download/psvitaalive-santa-s-starlight-dash/shot_01.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1488752284",
+  "su": "https://github.com/theheroGAC/Santa-s-Starlight-Dash",
+  "rp": "https://github.com/theheroGAC/Santa-s-Starlight-Dash/releases/tag/1.01",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/theheroGAC/Santa-s-Starlight-Dash"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/theheroGAC/Santa-s-Starlight-Dash/releases/download/1.02/SantaStarlightDash.vpk",
+      "rec": true
+    }
+  ]
+}

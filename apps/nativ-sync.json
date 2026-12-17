@@ -1,0 +1,42 @@
+{
+  "id": "nativ-sync",
+  "tid": "NSYN00001",
+  "n": "Nativ Sync",
+  "d": "Nativ's companion for the PS Vita: save sync with Project Nativ",
+  "ld": "The PlayStation Vita side of Project Nativ's save sync: play a game on your Vita, carry on in Nativ on your computer, and back again.",
+  "aids": [
+    "kingtorro"
+  ],
+  "cid": "utilities",
+  "sids": [
+    "save-manager",
+    "launcher",
+    "backup"
+  ],
+  "req": "- no data",
+  "st": "Archive",
+  "v": "0.1.0",
+  "vd": "2026-11-25",
+  "sz": 378848,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/utilities.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/utilities.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1465035852",
+  "su": "https://github.com/TheLostPantheon/nativ-sync",
+  "rp": "https://github.com/TheLostPantheon/nativ-sync/releases/tag/v0.1.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/TheLostPantheon/nativ-sync"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/psvitaalive-nativ-sync/nativ-sync%20v0.1.0.vpk",
+      "rec": true
+    }
+  ]
+}

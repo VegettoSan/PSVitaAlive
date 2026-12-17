@@ -1,0 +1,41 @@
+{
+  "id": "oz",
+  "tid": "OZ0000001",
+  "n": "Castle of Illusion",
+  "d": "Castle of Illusion",
+  "ld": "This is a native port of Castle of Illusion Starring Mickey Mouse (2013) for the PSVita.",
+  "aids": [
+    "usineur"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- Copy the shaders in OZ0000001.zip to ux0:data/shader_cache (you should end up with ux0:data/shader_cache/OZ0000001/).",
+  "st": "Archive",
+  "v": "1.0",
+  "vd": "2026-12-11",
+  "sz": 4398732,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/oz/63ba1835e0d4d1372258fb957e6f956e15349fca16dfa1973e5e82c2cc140568.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/oz/8a1b3fc63019c6511b758c3e7526794eaad2764b00a38bbf28bd5471f70956ec.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/oz/f5a247c300180f0887c686a7de1f0963af122a730f7639f77266a72c7cfc478f.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1493097194",
+  "su": "https://github.com/usineur/oz",
+  "rp": "https://github.com/usineur/oz/releases/tag/v1.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/usineur/oz"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/usineur/oz/releases/download/v1.0/oz.vpk",
+      "rec": true
+    }
+  ]
+}

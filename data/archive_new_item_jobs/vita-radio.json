@@ -1,0 +1,54 @@
+{
+  "app_id": "vita-radio",
+  "identifier": "psvitaalive-vita-radio",
+  "source_url": "https://github.com/stevenjc2009-byte/vita-radio/releases/download/v3.0.0/VitaRadio.vpk",
+  "files": {
+    "vita-radio v3.0.0.vpk": {
+      "size": 2824499,
+      "md5": "3698cbd5b3be18b71bfc8ff76d646de9",
+      "sha256": "6b6a6b65545fc2c5207aac1d0dfeea00037234a0df2f2609aaaa3c6958bf28f4"
+    },
+    "icon0.png": {
+      "size": 338,
+      "md5": "be48c42479233e00bfc5ea2a99018fd3",
+      "sha256": "494dddcb0b899c406a3a4a075e2729e1ee194fb79183418a2afd80529a0dfe48"
+    },
+    "shot_01.png": {
+      "size": 2094,
+      "md5": "576c733e3d1849d4496b7ee0a3d96a58",
+      "sha256": "9b6a061995fb92eb43fecb81a7f5330d547ddca1f53527add479d6b41e486199"
+    },
+    "SOURCES.txt": {
+      "size": 673,
+      "md5": "3668ea599e727bdbd1d81584fa1bc99b",
+      "sha256": "1e8f2382c9652f430e64beea54bf3293bd2e28aaf82ba12fde48200c20dd0ada"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-radio/494dddcb0b899c406a3a4a075e2729e1ee194fb79183418a2afd80529a0dfe48.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-radio/9b6a061995fb92eb43fecb81a7f5330d547ddca1f53527add479d6b41e486199.png": "shot_01.png"
+  },
+  "attempted": [
+    "vita-radio v3.0.0.vpk",
+    "icon0.png",
+    "shot_01.png",
+    "SOURCES.txt"
+  ],
+  "status": "PUBLISHED_VERIFIED",
+  "created_at": "2026-12-13T00:01:56+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "VRAD00001",
+    "name": "Vita Radio",
+    "search_title": "Vita Radio",
+    "version": "3.0.0",
+    "repo": "stevenjc2009-byte/vita-radio",
+    "tag": "v3.0.0",
+    "asset": "VitaRadio.vpk",
+    "url": "https://github.com/stevenjc2009-byte/vita-radio/releases/download/v3.0.0/VitaRadio.vpk",
+    "size": 2824499,
+    "sha256": "6b6a6b65545fc2c5207aac1d0dfeea00037234a0df2f2609aaaa3c6958bf28f4",
+    "creator": "stevenjc2009-byte"
+  },
+  "completed_at": "2026-12-13T01:35:44+00:00"
+}

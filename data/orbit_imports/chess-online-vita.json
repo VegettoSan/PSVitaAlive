@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "app_id": "chess-online-vita",
+  "candidate_key": "gh:1455671108",
+  "repo": "flowoverflow/chess-online-vita",
+  "tag": "v1.0.1",
+  "sha256": "d2c6d8d7616532ef4544a1d92eeaed74992cf314900db4420adc4ed024a1029a"
+}

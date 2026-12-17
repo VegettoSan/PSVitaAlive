@@ -1,0 +1,41 @@
+{
+  "id": "easy-power-refresh",
+  "tid": "APWRFRESH",
+  "n": "Easy Power Refresh",
+  "d": "Power options + NoNpDrm games loader all together in one app!",
+  "ld": "Power Options + NoNpDrm Games Installer all together in one app!.",
+  "aids": [
+    "onelua"
+  ],
+  "cid": "utilities",
+  "sids": [
+    "installer"
+  ],
+  "req": "- Add Export Multimedia file : mp3, mp4, jpg, png (file must be in \"ux0:Multimedia\").<br>\n- To be able to use option \"NoNpDrm Games\" you must have correctly installed the  (NoNpDrm (https://github.com/TheOfficialFloW/NoNpDrm/releases/tag/v1.1)) by TheFloW!",
+  "st": "Legacy",
+  "v": "2.01",
+  "vd": "2017-12-06",
+  "sz": 2422281,
+  "ic": "https://archive.org/download/psvitaalive-easy-power-refresh/icon0.png",
+  "ss": [
+    "https://archive.org/download/psvitaalive-easy-power-refresh/shot_01.png",
+    "https://archive.org/download/psvitaalive-easy-power-refresh/shot_02.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:107440017",
+  "su": "https://github.com/ONElua/Easy-Power-Refresh",
+  "rp": "https://github.com/ONElua/Easy-Power-Refresh/releases/tag/2.01",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/ONElua/Easy-Power-Refresh"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/psvitaalive-easy-power-refresh/easy-power-refresh%20v2.01.vpk",
+      "rec": true
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "app_id": "vitavault-backup-utility",
+  "identifier": "psvitaalive-vitavault-backup-utility",
+  "source_url": "https://github.com/theheroGAC/VitaVault-Backup-utility/releases/download/1.05/VitaVault.vpk",
+  "files": {
+    "vitavault-backup-utility v1.05.vpk": {
+      "size": 1245825,
+      "md5": "61d34f7472253dcff9560c80b41894fe",
+      "sha256": "d2b248c1e9b06242ae49c19630e2508c421cddaf5d04d5dedf6230d63f101815"
+    },
+    "icon0.png": {
+      "size": 5981,
+      "md5": "65e51ca3c9b02529b46299d43728d1c7",
+      "sha256": "693000cbbcdc67b7dc456262526bba2e81ec925599feab24e0fb9acfc53c4f8b"
+    },
+    "shot_01.png": {
+      "size": 53617,
+      "md5": "aa0a07ae3e0a31919b67fe9ccea4901e",
+      "sha256": "bca740b096409f7dcb366839783b60154a78941ae1b74b003b397b44b1efced5"
+    },
+    "SOURCES.txt": {
+      "size": 708,
+      "md5": "727cad0fa785613f1c5bfb67f0d6016f",
+      "sha256": "2ce6b1ee5df62b21c0eca31b148d45dc13ef2bd3b95c80cd83246a0803f7fd25"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitavault-backup-utility/693000cbbcdc67b7dc456262526bba2e81ec925599feab24e0fb9acfc53c4f8b.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitavault-backup-utility/bca740b096409f7dcb366839783b60154a78941ae1b74b003b397b44b1efced5.png": "shot_01.png"
+  },
+  "attempted": [
+    "vitavault-backup-utility v1.05.vpk",
+    "icon0.png",
+    "shot_01.png",
+    "SOURCES.txt"
+  ],
+  "status": "PUBLISHED_VERIFIED",
+  "created_at": "2026-12-13T00:30:33+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "VTBK00001",
+    "name": "VitaVault",
+    "search_title": "VitaVault",
+    "version": "1.05",
+    "repo": "theheroGAC/VitaVault-Backup-utility",
+    "tag": "1.05",
+    "asset": "VitaVault.vpk",
+    "url": "https://github.com/theheroGAC/VitaVault-Backup-utility/releases/download/1.05/VitaVault.vpk",
+    "size": 1245825,
+    "sha256": "d2b248c1e9b06242ae49c19630e2508c421cddaf5d04d5dedf6230d63f101815",
+    "creator": "theheroGAC"
+  },
+  "completed_at": "2026-12-13T07:36:07+00:00"
+}

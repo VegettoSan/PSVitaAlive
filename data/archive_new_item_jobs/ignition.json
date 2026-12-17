@@ -1,0 +1,54 @@
+{
+  "app_id": "ignition",
+  "identifier": "psvitaalive-ignition",
+  "source_url": "https://github.com/xesf/ignition/releases/download/v0.6.2/ignition-vita-v0.6.2.vpk",
+  "files": {
+    "ignition v0.6.2.vpk": {
+      "size": 464079,
+      "md5": "07718203283a9612af940f27309f2eef",
+      "sha256": "c7d06a3a61833c03d525bf8bff018fa0222d9ecb53ec25031d9b55269dd07589"
+    },
+    "icon0.png": {
+      "size": 556,
+      "md5": "9c59c158e354e3e205da3e911f623500",
+      "sha256": "9a1cf14fe1b5d8c0355c32620ae38c1ebb22a37d166b3171b8de6cdbba57c626"
+    },
+    "shot_01.png": {
+      "size": 2440,
+      "md5": "3381bb5f7308f9946a6c8ee9b53b8959",
+      "sha256": "4664697e5b0a7ffbbccbde2fbe588e95a7550c1fdcbcaed434b460e979fd899e"
+    },
+    "SOURCES.txt": {
+      "size": 620,
+      "md5": "2c648cc0637f9ccae8ff6108277e8cb7",
+      "sha256": "3a4689422174113cae43c49fd121943515bfb82cb3eceea8f35bc4fb3c89e953"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ignition/9a1cf14fe1b5d8c0355c32620ae38c1ebb22a37d166b3171b8de6cdbba57c626.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ignition/4664697e5b0a7ffbbccbde2fbe588e95a7550c1fdcbcaed434b460e979fd899e.png": "shot_01.png"
+  },
+  "attempted": [
+    "ignition v0.6.2.vpk",
+    "icon0.png",
+    "shot_01.png",
+    "SOURCES.txt"
+  ],
+  "status": "PUBLISHED_VERIFIED",
+  "created_at": "2026-12-13T21:08:50+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "IGNT00001",
+    "name": "Ignition",
+    "search_title": "Ignition",
+    "version": "0.6.2",
+    "repo": "xesf/ignition",
+    "tag": "v0.6.2",
+    "asset": "ignition-vita-v0.6.2.vpk",
+    "url": "https://github.com/xesf/ignition/releases/download/v0.6.2/ignition-vita-v0.6.2.vpk",
+    "size": 464079,
+    "sha256": "c7d06a3a61833c03d525bf8bff018fa0222d9ecb53ec25031d9b55269dd07589",
+    "creator": "xesf"
+  },
+  "completed_at": "2026-12-13T21:37:17+00:00"
+}

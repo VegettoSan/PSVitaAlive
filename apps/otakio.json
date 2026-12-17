@@ -1,0 +1,43 @@
+{
+  "id": "otakio",
+  "tid": "OTAK00001",
+  "n": "Otakio",
+  "d": "Manga reader for the PS Vita: library, reader, offline downloads, CBZ import and Lua source extensions",
+  "ld": "Sources are small Lua files published in an *extension repository* (an `index.json` plus `.lua` files). The project's repository is **Garryth69/otakio-extensions**, kept separate from the app.",
+  "aids": [
+    "garryth69"
+  ],
+  "cid": "utilities",
+  "sids": [
+    "ebook-reader"
+  ],
+  "req": "- Your data lives in ux0:data/otakio/ and is kept when you install a new version on top.\n- copy a .lua extension to ux0:data/otakio/extensions/manual/ and it loads on the next start, labelled Manual;\n- If the install can't be done inside the app, the VPK is left in ux0:data/otakio/vpk/ to install with VitaShell.",
+  "st": "Archive",
+  "v": "1.1.6",
+  "vd": "2026-11-24",
+  "sz": 12467147,
+  "ic": "https://archive.org/download/psvitaalive-otakio/icon0.png",
+  "ss": [
+    "https://archive.org/download/psvitaalive-otakio/shot_01.jpg",
+    "https://archive.org/download/psvitaalive-otakio/shot_02.png",
+    "https://archive.org/download/psvitaalive-otakio/shot_03.jpg",
+    "https://archive.org/download/psvitaalive-otakio/shot_04.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1444796693",
+  "su": "https://github.com/Garryth69/otakio",
+  "rp": "https://github.com/Garryth69/otakio/releases/tag/v1.1.6",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/Garryth69/otakio"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/psvitaalive-otakio/otakio%20v1.1.6.vpk",
+      "rec": true
+    }
+  ]
+}

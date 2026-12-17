@@ -13,9 +13,9 @@
   ],
   "req": "- Grab vibe.vpk from Releases (https://github.com/disp06/vibe-ps-vita-music-player/releases/latest), copy it to the Vita and install it with VitaShell (HENkaku/Enso).\n- Put music anywhere on ux0: or uma0: — ux0:music opens first.",
   "st": "Archive",
-  "v": "1.1.0",
-  "vd": "2026-11-26",
-  "sz": 2161064,
+  "v": "1.45",
+  "vd": "2026-12-12",
+  "sz": 2159919,
   "ic": "https://archive.org/download/psvitaalive-vibe-ps-vita-music-player/icon0.png",
   "ss": [
     "https://archive.org/download/psvitaalive-vibe-ps-vita-music-player/shot_01.png"
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-vibe-ps-vita-music-player/vibe-ps-vita-music-player%20v1.1.0.vpk",
+      "u": "https://archive.org/download/psvitaalive-vibe-ps-vita-music-player/vibe-ps-vita-music-player%20v1.45.vpk",
       "rec": true
     }
   ]

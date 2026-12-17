@@ -1,0 +1,40 @@
+{
+  "id": "tsukihime-vita",
+  "tid": "TSUKI0001",
+  "n": "Tsukihime",
+  "d": "Native PS Vita port of the original Tsukihime English release, with working saves and custom LiveArea artwork. Game data is supplied separately.",
+  "ld": "A native PS Vita homebrew port for the original Tsukihime English release. It runs ONScripter game data directly, using a VitaSDK build of ONScripter-JH.",
+  "aids": [
+    "ozz0ab"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- Install TsukihimeVita-01.07.vpk with VitaShell over the existing Tsukihime bubble. The title ID remains TSUKI0001; existing game data and saves remain in ux0:data/tsukihime/.\n- The original Tsukihime game data prepared for the mirror moon English patch, version 1.2.\n- Sufficient free storage for the game files and saves.\n- The port checks the required game files at startup. When reporting a problem, include the release version, Vita model, steps to reproduce, and the relevant log:",
+  "st": "Archive",
+  "v": "1.07",
+  "vd": "2026-12-08",
+  "sz": 3188555,
+  "ic": "https://archive.org/download/psvitaalive-tsukihime-vita/icon0.png",
+  "ss": [
+    "https://archive.org/download/psvitaalive-tsukihime-vita/shot_01.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1434612422",
+  "su": "https://github.com/OZZ0AB/tsukihime-vita",
+  "rp": "https://github.com/OZZ0AB/tsukihime-vita/releases/tag/v1.07",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/OZZ0AB/tsukihime-vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/psvitaalive-tsukihime-vita/tsukihime-vita%20v1.07.vpk",
+      "rec": true
+    }
+  ]
+}

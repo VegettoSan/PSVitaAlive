@@ -36,6 +36,16 @@
       "n": "VPK",
       "u": "https://archive.org/download/psvitaalive-minigore2-vita/minigore2-vita%20v2.0.vpk",
       "rec": true
+    },
+    {
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/psvitaalive-minigore2-vita/Minigore_2_Zombies_1.28_Vita_2.0.zip",
+      "sz": 60956296,
+      "xp": "ux0:data/",
+      "ips": [
+        "minigore2"
+      ]
     }
   ]
 }

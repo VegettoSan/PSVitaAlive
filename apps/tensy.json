@@ -1,0 +1,40 @@
+{
+  "id": "tensy",
+  "tid": "OZXA00010",
+  "n": "Tensy",
+  "d": "Select numbers that sum to ten",
+  "ld": "A simple but addictive puzzle game. Your mission is to match numbers such that they add up to 10. Simply click and drag with your mouse or tap and drag on mobile to make a selection and make sure the numbers add up to 10!",
+  "aids": [
+    "rollerozxa"
+  ],
+  "cid": "games",
+  "sids": [
+    "puzzle"
+  ],
+  "req": "- no data",
+  "st": "Legacy",
+  "v": "rolling (pre-release)",
+  "vd": "2025-03-02",
+  "sz": 1506775,
+  "ic": "https://archive.org/download/psvitaalive-tensy/icon0.png",
+  "ss": [
+    "https://archive.org/download/psvitaalive-tensy/shot_01.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:857137501",
+  "su": "https://github.com/rollerozxa/tensy",
+  "rp": "https://github.com/rollerozxa/tensy/releases/tag/rolling",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/rollerozxa/tensy"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/psvitaalive-tensy/tensy%20rolling%20-pre-release--f1273f1cdc71b97afb174a71.vpk",
+      "rec": true
+    }
+  ]
+}

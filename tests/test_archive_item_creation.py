@@ -38,12 +38,50 @@ class CreationTests(unittest.TestCase):
             with self.assertRaises(Deferred):
                 a.lookup("psvitaalive-vitaforge")
 
-    def test_archive_hints_ignore_game_data(self):
+    def test_archive_hints_include_game_and_data_files(self):
         app = {"id": "vitaforge", "links": [
-            {"type": "Game Files", "url": "https://archive.org/download/other/game.zip"}]}
-        self.assertFalse(a.archive_hints(app, {}))
-        app["icon"] = "https://archive.org/download/vitaforge/icon.png"
-        self.assertEqual(a.archive_hints(app, {}), {"vitaforge"})
+            {"type": "Game Files", "url": "https://archive.org/download/game-item/game.zip"},
+            {"type": "Data Files", "url": "https://archive.org/download/data-item/data.zip"}]}
+        self.assertEqual(a.archive_hints(app, {}), {"game-item", "data-item"})
+        self.assertEqual(a.archive_link_candidates(app), {
+            "vpk": set(), "game": {"game-item"}, "data": {"data-item"}})
+        app["links"].append({"type": "Download", "name": "VPK",
+                             "url": "https://archive.org/download/vpk-item/app.vpk"})
+        self.assertEqual(a.archive_link_candidates(app), {
+            "vpk": {"vpk-item"}, "game": {"game-item"}, "data": {"data-item"}})
+        app["icon"] = "https://archive.org/download/media-item/icon.png"
+        self.assertEqual(a.archive_hints(app, {}), {
+            "game-item", "data-item", "vpk-item", "media-item"})
+
+    def test_existing_item_checkpoint_manifest_contains_only_vpk(self):
+        item = {"app_id": "demo", "version": "1.0",
+                "source_url": "https://github.com/owner/repo/releases/download/v1/app.vpk",
+                "size_bytes": 123}
+        vpk = a.expected_filename(item)
+        info = {"size": 123, "md5": "b" * 32, "sha256": "a" * 64}
+        job = {"source_url": item["source_url"], "files": {vpk: info},
+               "media": {}, "attempted": [], "existing_item": True}
+        files, media = a.validate_job(job, {"icon": None, "screenshots": []},
+                                      item, expected_sha="a" * 64)
+        self.assertEqual(files, {vpk: info})
+        self.assertEqual(media, {})
+
+    def test_checkpoint_allows_optional_artwork_to_be_omitted(self):
+        app = {"id": "optional-artwork", "icon": "https://unsupported.example/icon.png",
+               "screenshots": ["https://unsupported.example/shot.png"]}
+        item = {"app_id": app["id"], "version": "1.0",
+                "source_url": "https://github.com/owner/repo/releases/download/v1/app.vpk",
+                "size_bytes": 123, "archive_identifier": "psvitaalive-optional-artwork"}
+        vpk = a.expected_filename(item)
+        files = {
+            vpk: {"size": 123, "md5": "b" * 32, "sha256": "a" * 64},
+            "SOURCES.txt": {"size": 20, "md5": "c" * 32, "sha256": "d" * 64},
+        }
+        job = {"source_url": item["source_url"], "files": files,
+               "media": {}, "attempted": []}
+        validated_files, media = a.validate_job(job, app, item, expected_sha="a" * 64)
+        self.assertEqual(validated_files, files)
+        self.assertEqual(media, {})
 
     def test_history_prevents_creation(self):
         self.assertEqual(a.archive_hints({"id": "vitaforge"}, {"vitaforge": {"old-item"}}),

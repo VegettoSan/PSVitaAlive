@@ -1,0 +1,41 @@
+{
+  "id": "tag-after-school",
+  "tid": "AFT3RST4G",
+  "n": "Tag After School",
+  "d": "DISCLAIMER: This game includes explicit adult content.\n\nPS Vita port of Tag After School, the NSFW Side-Scroller made by DottoruGames.",
+  "ld": "Tag After School, originally created by Dottoru, running as a standalone app on the PlayStation Vita via Rinnegatamante's \"YoYoLoader\".\n\nTag After School is a pixel-art, side-scrolling survival horror game featuring mature themes where a student named \"Shota-kun\" must explore a haunted school at night and evade ghosts until 6:00 AM.\n\nDisclaimer: 18+ — Contains explicit adult content.\nOriginal game by DottoruGames.",
+  "aids": [
+    "akureyhaha"
+  ],
+  "cid": "ports",
+  "sids": [
+    "horror",
+    "other"
+  ],
+  "v": "1.0",
+  "vd": "2026-12-09",
+  "req": "Required kernel/user plugins:\n- kubridge.skprx (under *KERNEL in ur0:tai/config.txt)\n- fd_fix.skprx (under *KERNEL in ur0:tai/config.txt)\n- libshacccg.suprx (extracted via ShaRKBR33D)",
+  "sz": 12268339,
+  "st": "Verified",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/afterschool-tag-psvita/AfterschoolTag-PSVita.vpk",
+      "sz": 12268339,
+      "rec": true
+    },
+    {
+      "t": "Documentation",
+      "n": "README",
+      "u": "https://archive.org/download/afterschool-tag-psvita/READ%20BEFORE%20DOWNLOADING.txt"
+    }
+  ],
+  "ic": "https://i.ibb.co/5hMj5JXS/Screenshot-56.png",
+  "ss": [
+    "https://attachments.f95zone.to/2022/05/1829912_RJ385039_img_smp6.png",
+    "https://attachments.f95zone.to/2022/05/1829915_ef7e24d88e03ed3b00a8c238c6ed686d.jpg",
+    "https://attachments.f95zone.to/2022/05/1829907_RJ385039_img_smp1.png",
+    "https://attachments.f95zone.to/2022/05/1829923_1652360276800.png"
+  ]
+}

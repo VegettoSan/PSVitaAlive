@@ -1,0 +1,41 @@
+{
+  "id": "pib-configuration-tool",
+  "tid": "PIGS00001",
+  "n": "PIB Configuration Tool",
+  "d": "Installer and Configuration Tool for Pigs in a Blanket",
+  "ld": "Installer and Configuration Tool for Pigs in a Blanket on the PSVita",
+  "aids": [
+    "sonicmastr"
+  ],
+  "cid": "utilities",
+  "sids": [
+    "installer"
+  ],
+  "req": "- no data",
+  "st": "Legacy",
+  "v": "1.10",
+  "vd": "2021-01-31",
+  "sz": 2011113,
+  "ic": "https://archive.org/download/psvitaalive-pib-configuration-tool/icon0.png",
+  "ss": [
+    "https://archive.org/download/psvitaalive-pib-configuration-tool/shot_01.png",
+    "https://archive.org/download/psvitaalive-pib-configuration-tool/shot_02.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:308511903",
+  "su": "https://github.com/SonicMastr/PIB-Configuration-Tool",
+  "rp": "https://github.com/SonicMastr/PIB-Configuration-Tool/releases/tag/1.10",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/SonicMastr/PIB-Configuration-Tool"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/psvitaalive-pib-configuration-tool/pib-configuration-tool%20v1.10.vpk",
+      "rec": true
+    }
+  ]
+}

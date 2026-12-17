@@ -1,0 +1,47 @@
+{
+  "app_id": "th10-vita-native",
+  "identifier": "psvitaalive-th10-vita-native",
+  "source_url": "https://github.com/kan8223-dotcom/th10-vita-native/releases/download/v1.0.0/th10-vita-native.vpk",
+  "files": {
+    "th10-vita-native v1.0.0.vpk": {
+      "size": 1474486,
+      "md5": "629da5f1a2001cfd5a06404cb2610d45",
+      "sha256": "cccbf90e5476dd37653959d3fc9da69431e4587d95347aeaf0ac9a00e1ac7a20"
+    },
+    "icon0.png": {
+      "size": 1257,
+      "md5": "e25dabcd3645eb03f009b6aeac440903",
+      "sha256": "2dbc9985e1461944e01ddc9c04a678992c6df6eb07358102b39ff654aca162f9"
+    },
+    "SOURCES.txt": {
+      "size": 537,
+      "md5": "5f3b0b40763459d0d1996ed12363a262",
+      "sha256": "96bfdf7d7032a4293f80c15e7f4ddcb90e5b2412f376863a830beb2bc7715999"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/th10-vita-native/2dbc9985e1461944e01ddc9c04a678992c6df6eb07358102b39ff654aca162f9.png": "icon0.png"
+  },
+  "attempted": [
+    "th10-vita-native v1.0.0.vpk",
+    "icon0.png",
+    "SOURCES.txt"
+  ],
+  "status": "PUBLISHED_VERIFIED",
+  "created_at": "2026-12-13T01:32:44+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "TH10V0000",
+    "name": "Touhou 10 Native Vita",
+    "search_title": "Touhou 10 Native Vita",
+    "version": "1.0.0",
+    "repo": "kan8223-dotcom/th10-vita-native",
+    "tag": "v1.0.0",
+    "asset": "th10-vita-native.vpk",
+    "url": "https://github.com/kan8223-dotcom/th10-vita-native/releases/download/v1.0.0/th10-vita-native.vpk",
+    "size": 1474486,
+    "sha256": "cccbf90e5476dd37653959d3fc9da69431e4587d95347aeaf0ac9a00e1ac7a20",
+    "creator": "kan8223-dotcom"
+  },
+  "completed_at": "2026-12-13T01:35:35+00:00"
+}

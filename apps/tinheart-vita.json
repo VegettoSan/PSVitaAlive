@@ -1,0 +1,44 @@
+{
+  "id": "tinheart-vita",
+  "tid": "TINH00001",
+  "n": "Cafe Tin Heart",
+  "d": "An original night-guard survival horror game by Karlo, with PS1-style graphics, running natively on hacked PS Vitas.",
+  "ld": "An original night-guard survival horror game by Karlo, with PS1-style graphics, running natively on hacked PS Vitas.",
+  "aids": [
+    "karloninis"
+  ],
+  "cid": "plugins",
+  "sids": [
+    "graphics"
+  ],
+  "req": "- no data",
+  "st": "Archive",
+  "v": "1.0.6",
+  "vd": "2026-12-15",
+  "sz": 10512123,
+  "ic": "https://archive.org/download/psvitaalive-tinheart-vita/icon0.png",
+  "ss": [
+    "https://archive.org/download/psvitaalive-tinheart-vita/shot_01.png",
+    "https://archive.org/download/psvitaalive-tinheart-vita/shot_02.png",
+    "https://archive.org/download/psvitaalive-tinheart-vita/shot_03.png",
+    "https://archive.org/download/psvitaalive-tinheart-vita/shot_04.png",
+    "https://archive.org/download/psvitaalive-tinheart-vita/shot_05.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1493757327",
+  "su": "https://github.com/Karloninis/tinheart-vita",
+  "rp": "https://github.com/Karloninis/tinheart-vita/releases/tag/v1.0.5",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/Karloninis/tinheart-vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/psvitaalive-tinheart-vita/tinheart-vita%20v1.0.6.vpk",
+      "rec": true
+    }
+  ]
+}

@@ -44,6 +44,43 @@ class NewItemsBatchTests(unittest.TestCase):
         self.assertFalse(b.source_artwork("https://github.com/other/stk-code/releases/download/vita-1.0/screenshot-1.png", s))
         self.assertFalse(b.source_artwork("https://github.com/edgarlugo/stk-code/releases/download/vita-1.0/game.zip", s))
 
+    def test_reuses_owned_game_files_item_for_missing_vpk(self):
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            (root / "apps").mkdir()
+            app = self.app("tntv")
+            app["links"].append({"type": "Game Files", "name": "Game Files",
+                                 "url": "https://archive.org/download/psvitaalive-tntv/Game%20Files.zip"})
+            (root / "apps" / "tntv.json").write_text(json.dumps(app), encoding="utf-8")
+            counts = Counter({"NTET00001": 1})
+            remote = {"metadata": {"uploader": "owner@example.org"}, "files": []}
+            info = {"size": 123, "md5": "b" * 32, "sha256": "a" * 64}
+            def fake_stage(current_app, item, folder, spec, root):
+                return {b.expected_filename(item): info, "SOURCES.txt": info}, {}
+            with patch.object(b, "load_policy", return_value={}), \
+                 patch.object(b, "policy_entry", return_value={"enabled": True}), \
+                 patch.object(b, "catalog_current_asset", return_value=({
+                     "version": "1.05", "url": b.source_url(b.APPROVED["tntv"])}, "catalog Download/VPK")), \
+                 patch.object(b, "reserved_identifiers", return_value=set()), \
+                 patch.object(b.initial, "lookup", return_value=remote), \
+                 patch.object(b.initial, "require_owner"), \
+                 patch.object(b.initial, "existing_file", return_value=None), \
+                 patch.object(b, "stage", side_effect=fake_stage), \
+                 patch.object(b, "checkpoint"), \
+                 patch.object(b.initial, "transfer_batch") as transfer, \
+                 patch.object(b.initial, "verify_batch"), \
+                 patch.object(b, "publish"), \
+                 patch("scripts.archive_zip_publication.pending_creation", return_value=False), \
+                 patch.object(b.initial, "select_destination") as select:
+                outcome = b.run_one(root, "tntv", b.APPROVED["tntv"],
+                                    ("access", "secret", "owner@example.org"), counts)
+            self.assertEqual(outcome, "PUBLISHED_VERIFIED")
+            self.assertEqual(transfer.call_args.args[2], "psvitaalive-tntv")
+            self.assertEqual(set(transfer.call_args.args[3]), {b.expected_filename({
+                "app_id": "tntv", "version": "1.05"})})
+            self.assertTrue(transfer.call_args.kwargs["existing_item"])
+            select.assert_not_called()
+
     def test_duplicate_title_id_blocks(self):
         s = b.APPROVED["tntv"]
         with self.assertRaises(Deferred):
@@ -309,7 +346,9 @@ class NewItemsBatchTests(unittest.TestCase):
                  patch.object(b, "load_policy", return_value={}), patch.object(b, "policy_entry", return_value={"enabled": True}), \
                  patch.object(b, "reserved_identifiers", return_value=set()), \
                  patch.object(b.initial, "select_destination", return_value=job["identifier"]), \
-                 patch.object(b.initial, "lookup", return_value=None), \
+                 patch.object(b.initial, "lookup", return_value={"metadata": {"uploader": "o"},
+                     "files": [{"name": old_name}]}), \
+                 patch.object(b.initial, "verify_remote"), \
                  patch.object(b.initial, "catalog_search_exclusions", return_value=None), \
                  patch.object(b.initial, "transfer_batch") as transfer, \
                  patch.object(b.initial, "verify_batch"), patch.object(b, "publish"):
@@ -320,7 +359,7 @@ class NewItemsBatchTests(unittest.TestCase):
             self.assertEqual(transfer.call_args.args[5]["attempted"], [])
             self.assertEqual(transfer.call_args.args[5]["previous_first_uploads"], job["files"])
             self.assertNotIn(old_name, transfer.call_args.args[3])
-            self.assertFalse(transfer.call_args.kwargs["existing_item"])
+            self.assertTrue(transfer.call_args.kwargs["existing_item"])
 
     def test_rollover_blocks_recent_multiple_attempts_and_changes_of_identity(self):
         app, counts, job, old_name = self.rollover_fixture()
@@ -329,8 +368,13 @@ class NewItemsBatchTests(unittest.TestCase):
         self.assertIsNone(b.first_upload_rollover(job, identity, app["id"], now=recent))
         for change in ({"repo": "other/repo"}, {"tag": "v1.03"}, {"title_id": "OTHER0001"}):
             self.assertIsNone(b.first_upload_rollover(job, {**identity, **change}, app["id"]))
-        self.assertIsNone(b.first_upload_rollover(
-            {**job, "attempted": [old_name, "SOURCES.txt"]}, identity, app["id"]))
+        with_sources = {**job, "attempted": [old_name, "SOURCES.txt"],
+                        "files": {**job["files"], "SOURCES.txt": {
+                            "size": 20, "md5": "c" * 32, "sha256": "d" * 64}}}
+        retained = b.first_upload_rollover(with_sources, identity, app["id"])
+        self.assertEqual(set(retained), {old_name, "SOURCES.txt"})
+        unsafe = {**with_sources, "attempted": [old_name, "unexpected.bin"]}
+        self.assertIsNone(b.first_upload_rollover(unsafe, identity, app["id"]))
 
     def test_public_previous_vpk_requires_owner_hash_and_no_overwrite(self):
         app, counts, job, old_name = self.rollover_fixture()
@@ -372,6 +416,44 @@ class NewItemsBatchTests(unittest.TestCase):
             self.assertIsNone(b.artwork_download_url(url, spec))
         self.assertTrue(safe_media_url(urls[1]))
         self.assertFalse(safe_media_url("https://www.rinnegatamante.eu/other/image.png"))
+
+    def test_unsupported_optional_artwork_does_not_block_vpk_candidate(self):
+        app = self.app("tntv")
+        app["icon"] = "https://dlhb.gamebrew.org/vitahomebrews/images/icon.png"
+        app["screenshots"] = ["https://i.redd.it/example.jpeg"]
+        with tempfile.TemporaryDirectory() as td, \
+                patch.object(b, "official_asset_metadata", return_value=(123, "a" * 64)), \
+                patch.object(b, "author_credit", return_value="Author"):
+            spec = b.auto_spec(Path(td), app, "tntv", Counter({"NTET00001": 1}))
+        self.assertEqual(spec["url"], b.source_url(b.APPROVED["tntv"]))
+        self.assertEqual(spec["size"], 123)
+
+    def test_stage_skips_unsupported_optional_artwork_and_records_sources(self):
+        app = self.app("tntv")
+        app.update(id="optional-artwork", name="Optional Artwork",
+                   icon="https://unsupported.example/icon.png",
+                   screenshots=["https://unsupported.example/shot.png"])
+        item = {"app_id": app["id"], "version": "1.0",
+                "source_url": "https://github.com/owner/repo/releases/download/v1/app.vpk",
+                "size_bytes": 123}
+        spec = {"automatic": False, "sha256": None, "repo": "owner/repo",
+                "tag": "v1", "creator": "Author"}
+        def fake_download(_item, target, max_file):
+            with zipfile.ZipFile(target, "w") as archive:
+                archive.writestr("sce_sys/param.sfo", b"stub")
+                archive.writestr("eboot.bin", b"stub")
+            data = target.read_bytes()
+            return hashlib.md5(data).hexdigest(), hashlib.sha256(data).hexdigest()
+        with tempfile.TemporaryDirectory() as td, \
+                patch.object(b, "download_source", side_effect=fake_download), \
+                patch.object(b, "resolve_image", side_effect=AssertionError("unsupported image fetched")):
+            folder = Path(td)
+            files, media = b.stage(app, item, folder, spec, root=folder)
+            self.assertEqual(media, {})
+            self.assertEqual(set(files), {b.expected_filename(item), "SOURCES.txt"})
+            sources = (folder / "SOURCES.txt").read_text(encoding="utf-8")
+            self.assertIn("Artwork not mirrored (optional): https://unsupported.example/icon.png", sources)
+            self.assertIn("Artwork not mirrored (optional): https://unsupported.example/shot.png", sources)
 
     def test_stale_creation_checkpoint_keeps_original_identifier_and_never_retries(self):
         job = {"created_at": "2026-11-27T20:00:00+00:00", "attempted": ["app.vpk"]}

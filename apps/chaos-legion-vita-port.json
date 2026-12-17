@@ -1,0 +1,44 @@
+{
+  "id": "chaos-legion-vita-port",
+  "tid": "CHLG00002",
+  "n": "Chaos Legion Vita",
+  "d": "This is an unofficial native port of *Chaos Legion* (PC version, 2003) for the **PlayStation Vita / PS TV**.",
+  "ld": "This is an unofficial native port of *Chaos Legion* (PC version, 2003) for the **PlayStation Vita / PS TV**.",
+  "aids": [
+    "dtwnkhung"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- This repository does not contain any original Capcom game assets, executables, textures, audio, or video files. The authors do not promote or condone piracy in any way. To play this port on your PS Vita, you must provide game data from your own legally obtained PC copy of Chaos Legion.\n- Create ux0:data/chaos_legion/ on your PS Vita and copy the staged files and folders into it so the layout looks like:",
+  "st": "Archive",
+  "v": "1.2.3",
+  "vd": "2026-12-13",
+  "sz": 2212125,
+  "ic": "https://archive.org/download/psvitaalive-chaos-legion-vita-port/icon0.png",
+  "ss": [
+    "https://archive.org/download/psvitaalive-chaos-legion-vita-port/shot_01.png",
+    "https://archive.org/download/psvitaalive-chaos-legion-vita-port/shot_02.png",
+    "https://archive.org/download/psvitaalive-chaos-legion-vita-port/shot_03.png",
+    "https://archive.org/download/psvitaalive-chaos-legion-vita-port/shot_04.png",
+    "https://archive.org/download/psvitaalive-chaos-legion-vita-port/shot_05.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1466499594",
+  "su": "https://github.com/dtwnkhung/chaos-legion-vita-port",
+  "rp": "https://github.com/dtwnkhung/chaos-legion-vita-port/releases/tag/v1.2.3",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/dtwnkhung/chaos-legion-vita-port"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/psvitaalive-chaos-legion-vita-port/chaos-legion-vita-port%20v1.2.3.vpk",
+      "rec": true
+    }
+  ]
+}

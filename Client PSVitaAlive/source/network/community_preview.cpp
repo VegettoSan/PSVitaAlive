@@ -467,7 +467,8 @@ void CommunityPreview::tick(const std::string& id,bool allowed,bool loadPublicSt
     diagnostics::log("[Community Stage] GET stats curl="+std::to_string(code_)+" HTTP="+std::to_string(http_));
    }else if(sending_)status_=code_==0&&http_==405?"COMM_STATUS_POST_OK":code_==CURLE_SSL_CONNECT_ERROR?"COMM_STATUS_TLS":"COMM_STATUS_POST_FAIL";
    else{visible_=received_;if(candidate){catalogFacts_.remember(active_,visible_,now);publicStatsCache_.remember(active_,visible_);}status_=visible_.valid?"COMM_STATUS_LIVE":http_==404?"COMM_STATUS_MISSING":code_==CURLE_SSL_CONNECT_ERROR?"COMM_STATUS_TLS":"COMM_STATUS_UNAVAILABLE";}
-   if(!fetchingComments_&&!stage_)diagnostics::log("[Community] "+active_+" "+(sending_?"POST":"GET")+" curl="+std::to_string(code_)+" HTTP="+std::to_string(http_)+(sending_?std::string(" expected405=")+std::to_string(code_==0&&http_==405):std::string(" parsed=")+std::to_string(received_.valid)));
+   const bool requestOk=sending_?(code_==CURLE_OK&&http_==405):received_.valid;
+   if(!fetchingComments_&&!stage_&&(!requestOk||PSVITAALIVE_ENABLE_PERFORMANCE_DIAGNOSTICS))diagnostics::log("[Community] "+active_+" "+(sending_?"POST":"GET")+" curl="+std::to_string(code_)+" HTTP="+std::to_string(http_)+(sending_?std::string(" expected405=")+std::to_string(code_==0&&http_==405):std::string(" parsed=")+std::to_string(received_.valid)));
   }else if(active_==wanted_&&!sending_&&!fetchingComments_&&!stage_){attempted_=false;due_=now+650000;}
   // The detail card reads visible_ (the public aggregate), not the modal's
   // isolated stageStats_. Schedule one fresh GET for this same app after a

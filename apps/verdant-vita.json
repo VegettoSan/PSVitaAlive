@@ -1,0 +1,42 @@
+{
+  "id": "verdant-vita",
+  "tid": "VRDT00001",
+  "n": "Verdant Desktop",
+  "d": "Experimental Verdant desktop and Linux runtime for vita with built-in GitHub updates",
+  "ld": "Older Linux disks mount a shared internal 9p transport under /mnt/3ds. A real bind mount gives Vita its own paths without resetting the disk. Existing scripts using the old paths continue to work, and saved bookmarks migrate to the Vita path. The filename and internal transport are compatibility details of the shared RV32 Linux runtime.",
+  "aids": [
+    "stevenjc2009-byte"
+  ],
+  "cid": "utilities",
+  "sids": [
+    "calculator",
+    "installer",
+    "updater"
+  ],
+  "req": "- no data",
+  "st": "Archive",
+  "v": "0.4.0",
+  "vd": "2026-10-06",
+  "sz": 58546337,
+  "ic": "https://archive.org/download/psvitaalive-verdant-vita/icon0.png",
+  "ss": [
+    "https://archive.org/download/psvitaalive-verdant-vita/shot_01.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1407160271",
+  "su": "https://github.com/stevenjc2009-byte/verdant-vita",
+  "rp": "https://github.com/stevenjc2009-byte/verdant-vita/releases/tag/v0.4.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/stevenjc2009-byte/verdant-vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/psvitaalive-verdant-vita/verdant-vita%20v0.4.0.vpk",
+      "rec": true
+    }
+  ]
+}

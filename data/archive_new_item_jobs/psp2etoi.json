@@ -1,0 +1,54 @@
+{
+  "app_id": "psp2etoi",
+  "identifier": "psvitaalive-psp2etoi",
+  "source_url": "https://github.com/SKGleba/psp2etoi/releases/download/v1.0.0/psp2etoi.vpk",
+  "files": {
+    "psp2etoi v1.0.0.vpk": {
+      "size": 69698,
+      "md5": "a2aec7fb98963af4d43d1ee3111768cb",
+      "sha256": "40abaa47ca542a2df0e80481b96e594c0d7a8fcc9cd47d1500644fb7d768d3e9"
+    },
+    "icon0.png": {
+      "size": 2266,
+      "md5": "756d4fcc8b4d34adf36e03b4b4d46a99",
+      "sha256": "507946ed64dd313f2127ae5254258e32df5ef5c24637d575ed9eaabb313ed381"
+    },
+    "shot_01.png": {
+      "size": 531,
+      "md5": "143d92d69b98ca334fc27a95210a0ef3",
+      "sha256": "3c45f5ad0cc431b89833f82f7181953acaee5b4a3ab27671ea5a4d2723b0072c"
+    },
+    "SOURCES.txt": {
+      "size": 620,
+      "md5": "caf42f67b6401c69f4a31d2372836c12",
+      "sha256": "445b9fa516a19c11d487020afea04ba8e0065feb00b12adffeb6a6923960df10"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/psp2etoi/507946ed64dd313f2127ae5254258e32df5ef5c24637d575ed9eaabb313ed381.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/psp2etoi/3c45f5ad0cc431b89833f82f7181953acaee5b4a3ab27671ea5a4d2723b0072c.png": "shot_01.png"
+  },
+  "attempted": [
+    "psp2etoi v1.0.0.vpk",
+    "icon0.png",
+    "shot_01.png",
+    "SOURCES.txt"
+  ],
+  "status": "PUBLISHED_VERIFIED",
+  "created_at": "2026-12-12T18:09:44+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "SKGPP2E2I",
+    "name": "psp2etoi",
+    "search_title": "psp2etoi",
+    "version": "1.0.0",
+    "repo": "SKGleba/psp2etoi",
+    "tag": "v1.0.0",
+    "asset": "psp2etoi.vpk",
+    "url": "https://github.com/SKGleba/psp2etoi/releases/download/v1.0.0/psp2etoi.vpk",
+    "size": 69698,
+    "sha256": "40abaa47ca542a2df0e80481b96e594c0d7a8fcc9cd47d1500644fb7d768d3e9",
+    "creator": "SKGleba"
+  },
+  "completed_at": "2026-12-13T01:30:36+00:00"
+}

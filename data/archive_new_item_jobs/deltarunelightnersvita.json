@@ -1,0 +1,82 @@
+{
+  "app_id": "deltarunelightnersvita",
+  "identifier": "psvitaalive-deltarunelightnersvita",
+  "source_url": "https://github.com/WolffsRoom/DeltaruneLightnersVita/releases/download/v1.0/deltalightplusvita.vpk",
+  "files": {
+    "deltarunelightnersvita v1.0.vpk": {
+      "size": 23901128,
+      "md5": "5a15d122f4887264ac2a7399c738e7b5",
+      "sha256": "2725d95046d0720a4d9c515ea3c29c7480934807c64943e5ac8475b583c0d330"
+    },
+    "icon0.png": {
+      "size": 2285,
+      "md5": "8d94a691a0e3b94bd387141b7760ae6b",
+      "sha256": "b464c66693d95476964c274fc0f19b1a35920d56e572bc416397373a46e925dc"
+    },
+    "shot_01.png": {
+      "size": 46294,
+      "md5": "26e10dc669c7c429e350a483f4583b8f",
+      "sha256": "e693a9666e6aebd5e949a87ae284e7def8b5ce1824d0f99f2538c509e305b3d1"
+    },
+    "shot_02.png": {
+      "size": 41073,
+      "md5": "733dafce9a3d1bd5784d09d9a9cd9de4",
+      "sha256": "a458ac9b72bc7b1f224222ad877425df38c39adc3cea22dad71710d281ba708d"
+    },
+    "shot_03.png": {
+      "size": 41881,
+      "md5": "b5ca13d2e10de96d7aa18048a12c6b4c",
+      "sha256": "dde7366cf99660a95616729285b8efe084f1f2d6dbed274bfeb75c5a83da47d7"
+    },
+    "shot_04.png": {
+      "size": 37250,
+      "md5": "044067ffaccfd5535b455e04372db374",
+      "sha256": "8e875dc9268e646ebd41d6df18a40dfb6ba3c96a9831ee6d74aae7197cf6bc74"
+    },
+    "shot_05.png": {
+      "size": 56579,
+      "md5": "4cc244cdfde6c67f38f7b77ae4be82de",
+      "sha256": "478e3ea298ad5b99131135e7dd35e0db3d3a509db0fe602b722cb8d9b541fce1"
+    },
+    "SOURCES.txt": {
+      "size": 1434,
+      "md5": "b6eddd76ce7fb6bdbd33bf40d2b0c8ca",
+      "sha256": "c528726b0527b6c0c1349ee42d36690f6283cc5790cc36d2ec0bafebe61f9183"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/deltarunelightnersvita/b464c66693d95476964c274fc0f19b1a35920d56e572bc416397373a46e925dc.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/deltarunelightnersvita/e693a9666e6aebd5e949a87ae284e7def8b5ce1824d0f99f2538c509e305b3d1.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/deltarunelightnersvita/a458ac9b72bc7b1f224222ad877425df38c39adc3cea22dad71710d281ba708d.png": "shot_02.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/deltarunelightnersvita/dde7366cf99660a95616729285b8efe084f1f2d6dbed274bfeb75c5a83da47d7.png": "shot_03.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/deltarunelightnersvita/8e875dc9268e646ebd41d6df18a40dfb6ba3c96a9831ee6d74aae7197cf6bc74.png": "shot_04.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/deltarunelightnersvita/478e3ea298ad5b99131135e7dd35e0db3d3a509db0fe602b722cb8d9b541fce1.png": "shot_05.png"
+  },
+  "attempted": [
+    "deltarunelightnersvita v1.0.vpk",
+    "icon0.png",
+    "shot_01.png",
+    "shot_02.png",
+    "shot_03.png",
+    "shot_04.png",
+    "shot_05.png",
+    "SOURCES.txt"
+  ],
+  "status": "PUBLISHED_VERIFIED",
+  "created_at": "2026-12-13T01:52:19+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "DLLP40001",
+    "name": "Lightners Live Plus Vita",
+    "search_title": "Lightners Live Plus Vita",
+    "version": "1.0",
+    "repo": "WolffsRoom/DeltaruneLightnersVita",
+    "tag": "v1.0",
+    "asset": "deltalightplusvita.vpk",
+    "url": "https://github.com/WolffsRoom/DeltaruneLightnersVita/releases/download/v1.0/deltalightplusvita.vpk",
+    "size": 23901128,
+    "sha256": "2725d95046d0720a4d9c515ea3c29c7480934807c64943e5ac8475b583c0d330",
+    "creator": "WolffsRoom"
+  },
+  "completed_at": "2026-12-13T18:08:45+00:00"
+}

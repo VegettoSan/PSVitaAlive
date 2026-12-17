@@ -1,0 +1,40 @@
+{
+  "id": "th10-vita-native",
+  "tid": "TH10V0000",
+  "n": "Touhou 10 Native Vita",
+  "d": "東方風神録 native PS Vita port (GXM, no extra runtime). No game data included.",
+  "ld": "PS Vita で東方風神録 ～ Mountain of Faith. を遊ぶための非公式の移植です。 PSP 版（th10-psp-native）と同じゲームロジックを、Vita の GPU（GXM）で直接描いています。",
+  "aids": [
+    "kan8223-dotcom"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- Copy th10.dat and thbgm.dat of the original game (Windows, 1.00a) to ux0:data/touhou/TH10V0000/.\n- No original game data is included. You need the files of your own copy of the original game (Windows, version 1.00a).\n- A PS Vita with custom firmware (HENkaku / Ensō) and VitaShell\n- The original game: 東方風神録 ～ Mountain of Faith. 1.00a (Windows)\n- Copy these files from the original game's folder to ux0:data/touhou/TH10V0000/ (create the folder if it is missing; starting the game once creates it).\n- Copy C:\\Windows\\Fonts\\msgothic.ttc from your Windows to ux0:data/touhou/TH10V0000/. At the next start the Vita makes the text table (th10_font32.bin, in the same folder) from it, and the text looks like the original (under a second on the device).\n- For the heavy scenes, three things are drawn in a smaller amount by default. The game's progress, hit detection, score and replays are not affected (checked on a PC: with two Lunatic replays the game state of 84,000 frames is the same as without the reduction). To get the original look, put a text file with the name and content below into ux0:data/touhou/TH10V0000/.",
+  "st": "Archive",
+  "v": "1.0.0",
+  "vd": "2026-12-12",
+  "sz": 1474486,
+  "ic": "https://archive.org/download/psvitaalive-th10-vita-native/icon0.png",
+  "ss": [
+    "https://archive.org/download/psvitaalive-th10-vita-native/icon0.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1494432644",
+  "su": "https://github.com/kan8223-dotcom/th10-vita-native",
+  "rp": "https://github.com/kan8223-dotcom/th10-vita-native/releases/tag/v1.0.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/kan8223-dotcom/th10-vita-native"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/psvitaalive-th10-vita-native/th10-vita-native%20v1.0.0.vpk",
+      "rec": true
+    }
+  ]
+}

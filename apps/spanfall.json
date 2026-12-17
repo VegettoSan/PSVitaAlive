@@ -1,0 +1,40 @@
+{
+  "id": "spanfall",
+  "tid": "SPNF00001",
+  "n": "Spanfall",
+  "d": "Falling-sand block puzzler for the PS Vita, with an in-game updater. Inspired by Sandtrix.",
+  "ld": "A falling-sand block puzzler for the PlayStation Vita. Blocks land and crumble into sand. Join one colour of sand from the left wall to the right wall and that whole region clears.",
+  "aids": [
+    "stevenjc2009-byte"
+  ],
+  "cid": "utilities",
+  "sids": [
+    "updater"
+  ],
+  "req": "- Install spanfall.vpk with VitaShell. Enable unsafe homebrew first (Settings > HENkaku Settings > Enable Unsafe Homebrew): the updater writes into its own app folder and restarts itself, which a safe homebrew may not do.\n- Settings > HENkaku Settings > Enable Unsafe Homebrew. Without it the game will not start.\n- Pick Check for updates on the title menu. It needs Wi-Fi.\n- Each file is written into ux0:app/SPNF00001 beside the old one, then renamed into place.",
+  "st": "Archive",
+  "v": "1.0.0",
+  "vd": "2026-09-22",
+  "sz": 1870878,
+  "ic": "https://archive.org/download/psvitaalive-spanfall/icon0.png",
+  "ss": [
+    "https://archive.org/download/psvitaalive-spanfall/shot_01.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1381363434",
+  "su": "https://github.com/stevenjc2009-byte/spanfall",
+  "rp": "https://github.com/stevenjc2009-byte/spanfall/releases/tag/v1.0.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/stevenjc2009-byte/spanfall"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/psvitaalive-spanfall/spanfall%20v1.0.0.vpk",
+      "rec": true
+    }
+  ]
+}

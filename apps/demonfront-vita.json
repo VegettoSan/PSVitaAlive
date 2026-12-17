@@ -1,0 +1,40 @@
+{
+  "id": "demonfront-vita",
+  "tid": "DMFR00001",
+  "n": "Demon Front",
+  "d": "Demon Front (IGS PGM) static recompilation and native PS Vita port. No game data included.",
+  "ld": "A static recompilation of Demon Front (IGS, PGM arcade board) to native ARM code.",
+  "aids": [
+    "tobic-99"
+  ],
+  "cid": "ports",
+  "sids": [
+    "arcade"
+  ],
+  "req": "- Install: the VPK, then your ROM files in ux0:data/demonfront/rom/ (list in README)\n- The repository contains no game code or data. You need your own copy of the MAME ROM set dmnfrnt (Demon Front\n- You need a PS Vita with HENkaku/Ensō and VitaShell (https://github.com/TheOfficialFloW/VitaShell/releases).\n- Copy your ROM files to ux0:data/demonfront/rom/:",
+  "st": "Archive",
+  "v": "0.1",
+  "vd": "2026-10-29",
+  "sz": 2727830,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/ports.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/ports.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1438734894",
+  "su": "https://github.com/Tobic-99/demonfront-vita",
+  "rp": "https://github.com/Tobic-99/demonfront-vita/releases/tag/v0.1",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/Tobic-99/demonfront-vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/psvitaalive-demonfront-vita/demonfront-vita%20v0.1.vpk",
+      "rec": true
+    }
+  ]
+}

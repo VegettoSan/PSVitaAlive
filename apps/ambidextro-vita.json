@@ -1,0 +1,44 @@
+{
+  "id": "ambidextro-vita",
+  "tid": "AMBX40001",
+  "n": "Ambidextro Vita",
+  "d": "Ambidextro port to PSVita.",
+  "ld": "An experimental, unofficial port of Ambidextro for PlayStation Vita.",
+  "aids": [
+    "wolff"
+  ],
+  "cid": "ports",
+  "sids": [
+    "platformer"
+  ],
+  "req": "- Other versions are rejected for safety. The release does not include commercial game data.\n- Copy the generated VitaFiles/ambidextrovita/ folder to ux0:data/ via VitaShell. Verify the final directory is ux0:data/ambidextrovita/game_data/. Do not nest an extra game_data directory.\n- Copy the generated VitaFiles/ambidextrovita/ folder into ux0:data/ using VitaShell.\n- Check that the result is ux0:data/ambidextrovita/game_data/, then install the lite VPK.\n- Copy VitaFiles/ambidextrovita/ to ux0:data/ with VitaShell; the resulting path must be ux0:data/ambidextrovita/game_data/.",
+  "st": "Archive",
+  "v": "0.1.0-beta.1",
+  "vd": "2026-10-14",
+  "sz": 23000674,
+  "ic": "https://archive.org/download/psvitaalive-ambidextro-vita/icon0.png",
+  "ss": [
+    "https://archive.org/download/psvitaalive-ambidextro-vita/shot_01.png",
+    "https://archive.org/download/psvitaalive-ambidextro-vita/shot_02.png",
+    "https://archive.org/download/psvitaalive-ambidextro-vita/shot_03.png",
+    "https://archive.org/download/psvitaalive-ambidextro-vita/shot_04.png",
+    "https://archive.org/download/psvitaalive-ambidextro-vita/shot_05.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1418411065",
+  "su": "https://github.com/WolffsRoom/Ambidextro-Vita",
+  "rp": "https://github.com/WolffsRoom/Ambidextro-Vita/releases/tag/v0.1.0-beta.1",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/WolffsRoom/Ambidextro-Vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/psvitaalive-ambidextro-vita/ambidextro-vita%20v0.1.0-beta.1.vpk",
+      "rec": true
+    }
+  ]
+}

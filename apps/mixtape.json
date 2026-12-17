@@ -13,9 +13,9 @@
   ],
   "req": "- Put your music in ux0:data/music/ (Mixtape creates it on first launch). Folders inside are fine; tags and cover art are read. You can pick another folder in Settings → Library.\n- Mixtape is a music player for the PS Vita. Copy music to the memory card (ux0:data/music by default) and play it: by playlist, artist, album and song, or straight from your folders.\n- Put your music in ux0:data/music/. Mixtape creates this folder the first time it runs. Folders inside it are fine, and Mixtape reads the tags. You can pick a different folder in Settings → Library.\n- ux0:music belongs to the system's Music app. On some boots the Vita refuses that folder to homebrew, with error 0x80010001, even for apps like Mixtape that have full access to the memory card. Then Mixtape finds no music, and on the next boot it may read the folder again. Folders you create yourself haven't been blocked. That's why ux0:data/music is the default, but any folder of your own works, such as ux0:Music Library or ux0:data/songs.\n- Copy mixtapeshell.suprx to ur0:tai/ in VitaShell. (ur0 isn't reachable over USB. Keep the plugin on ur0, not ux0: with a storage plugin like YAMT, a plugin loaded from ux0 can leave apps unable to read ux0:music.)\n- Remove: delete the line from ur0:tai/config.txt (or put # in front of it) and reboot. You can then delete the .suprx.\n- the log, ux0:data/Mixtape/log.txt. It's rewritten each launch, so copy it right after the problem (VitaShell's FTP server is the quickest way).",
   "st": "Archive",
-  "v": "0.9.1",
-  "vd": "2026-12-05",
-  "sz": 2196286,
+  "v": "0.9.2",
+  "vd": "2026-12-09",
+  "sz": 15628719,
   "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mixtape/805025f9a822b9fc1bb36dbd088080e5d82fee1461dc4ce838454896fc420e8f.png",
   "ss": [
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mixtape/91a4085526d75a6757622ac41f7084a5896ec55495f97cdc77b474d4ff64908b.png"
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/dadcapgamer/Mixtape/releases/download/v0.9.1/Mixtape.vpk",
+      "u": "https://github.com/dadcapgamer/Mixtape/releases/download/v0.9.2/Mixtape.vpk",
       "rec": true
     }
   ]

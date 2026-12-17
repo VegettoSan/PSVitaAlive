@@ -1,0 +1,53 @@
+{
+  "app_id": "princesse-lila",
+  "identifier": "psvitaalive-princesse-lila",
+  "source_url": "https://github.com/Hoopshaker/princesse-lila/releases/download/v01.11/princesse-01.11.vpk",
+  "files": {
+    "princesse-lila v01.11.vpk": {
+      "size": 3519890,
+      "md5": "55ea152d0413345a86eeababc009c42f",
+      "sha256": "7fc98565e31f32caf92ac7922a51f909da8abf6505fddf949e3159503af0dc60"
+    },
+    "icon0.png": {
+      "size": 1314,
+      "md5": "8396db38197b52226a0e8083c85ecb35",
+      "sha256": "f57cb1286566b682b133dc013382d5dbdb4a2a52d5b436eaf0f31e6920935f58"
+    },
+    "shot_01.png": {
+      "size": 5739,
+      "md5": "cee9f3237b48807b8890ba9647399b21",
+      "sha256": "c8bf1677b40d832c5266f0624f52346bab4f466057a8cdc4eeaf907ae590c2ec"
+    },
+    "SOURCES.txt": {
+      "size": 669,
+      "md5": "ae76251b4ae3cf85385a356426cd7be6",
+      "sha256": "56085a9011812aec55bdfdf3b74e6b4a5a35b117290e757e7e6604dd4ed80ddf"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/princesse-lila/f57cb1286566b682b133dc013382d5dbdb4a2a52d5b436eaf0f31e6920935f58.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/princesse-lila/c8bf1677b40d832c5266f0624f52346bab4f466057a8cdc4eeaf907ae590c2ec.png": "shot_01.png"
+  },
+  "attempted": [
+    "princesse-lila v01.11.vpk",
+    "icon0.png",
+    "shot_01.png",
+    "SOURCES.txt"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-13T07:37:07+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "PRLA00001",
+    "name": "Princesse Lila",
+    "search_title": "Princesse Lila",
+    "version": "01.11",
+    "repo": "Hoopshaker/princesse-lila",
+    "tag": "v01.11",
+    "asset": "princesse-01.11.vpk",
+    "url": "https://github.com/Hoopshaker/princesse-lila/releases/download/v01.11/princesse-01.11.vpk",
+    "size": 3519890,
+    "sha256": "7fc98565e31f32caf92ac7922a51f909da8abf6505fddf949e3159503af0dc60",
+    "creator": "Hoop"
+  }
+}

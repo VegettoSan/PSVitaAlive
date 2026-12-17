@@ -1,0 +1,82 @@
+{
+  "app_id": "dust-an-elysian-tail-vita",
+  "identifier": "psvitaalive-dust-an-elysian-tail-vita",
+  "source_url": "https://github.com/dtwnkhung/dust-an-elysian-tail-vita/releases/download/v0.1.0-alpha/dust_vita.vpk",
+  "files": {
+    "dust-an-elysian-tail-vita v0.1.0-alpha.vpk": {
+      "size": 783243,
+      "md5": "d7741fa5a144e0abedb35e469200ac0f",
+      "sha256": "3589120831e53b89bd50821b36a550b020e19e38215b413ef2b2f1e8afae6d58"
+    },
+    "icon0.png": {
+      "size": 6717,
+      "md5": "f355cf9f3bc9a8832326e3961aaee361",
+      "sha256": "cd8d09ab62f6c0723af48e419d68608a0ce27785efe8b752bfe1cd2e2ab33a78"
+    },
+    "shot_01.png": {
+      "size": 240594,
+      "md5": "b094ecb9ece451f1e1923a73455e60b3",
+      "sha256": "ffc80ce3d32b7da37c38f69e8ef54c9773f49b1ada91a99b3f9fdc36dbfbfbdd"
+    },
+    "shot_02.png": {
+      "size": 246847,
+      "md5": "00e03801d1d0918eb9119c2f237b6a8a",
+      "sha256": "a656965020933f200d9f2631575fdffdd58a584b7b9bd249cea1d71c0fa84e54"
+    },
+    "shot_03.png": {
+      "size": 255231,
+      "md5": "41027fffbb67b8d67aa9103ca55fb75b",
+      "sha256": "9d8a1a5e2a62e292b90beefd99dd5d9de70c7ed677aafb02f5c068bd4c12a086"
+    },
+    "shot_04.png": {
+      "size": 206937,
+      "md5": "59e99af2c04126658f8aa37f5a1bee12",
+      "sha256": "8a16ebe87021ffcc0afb1368d8950c5867d03a631952ad10d6aae4e426f2b08c"
+    },
+    "shot_05.png": {
+      "size": 192046,
+      "md5": "dbf624ab3a6114ccec830b61935e04cc",
+      "sha256": "dd92c056e7e9f4cf029440a65c3b7217205a5bc5a7973bee69d042ea6ee1ed9c"
+    },
+    "SOURCES.txt": {
+      "size": 1472,
+      "md5": "22d77c460a4e9ab51a0f1823d21316d3",
+      "sha256": "a04247fb0073104f55d5684d51507b3b74ac2ad4f8929df35964f80d536d68c2"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dust-an-elysian-tail-vita/cd8d09ab62f6c0723af48e419d68608a0ce27785efe8b752bfe1cd2e2ab33a78.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dust-an-elysian-tail-vita/ffc80ce3d32b7da37c38f69e8ef54c9773f49b1ada91a99b3f9fdc36dbfbfbdd.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dust-an-elysian-tail-vita/a656965020933f200d9f2631575fdffdd58a584b7b9bd249cea1d71c0fa84e54.png": "shot_02.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dust-an-elysian-tail-vita/9d8a1a5e2a62e292b90beefd99dd5d9de70c7ed677aafb02f5c068bd4c12a086.png": "shot_03.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dust-an-elysian-tail-vita/8a16ebe87021ffcc0afb1368d8950c5867d03a631952ad10d6aae4e426f2b08c.png": "shot_04.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dust-an-elysian-tail-vita/dd92c056e7e9f4cf029440a65c3b7217205a5bc5a7973bee69d042ea6ee1ed9c.png": "shot_05.png"
+  },
+  "attempted": [
+    "dust-an-elysian-tail-vita v0.1.0-alpha.vpk",
+    "icon0.png",
+    "shot_01.png",
+    "shot_02.png",
+    "shot_03.png",
+    "shot_04.png",
+    "shot_05.png",
+    "SOURCES.txt"
+  ],
+  "status": "PUBLISHED_VERIFIED",
+  "created_at": "2026-12-13T00:03:52+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "DUST00001",
+    "name": "Dust: An Elysian Tail",
+    "search_title": "Dust  An Elysian Tail",
+    "version": "0.1.0-alpha",
+    "repo": "dtwnkhung/dust-an-elysian-tail-vita",
+    "tag": "v0.1.0-alpha",
+    "asset": "dust_vita.vpk",
+    "url": "https://github.com/dtwnkhung/dust-an-elysian-tail-vita/releases/download/v0.1.0-alpha/dust_vita.vpk",
+    "size": 783243,
+    "sha256": "3589120831e53b89bd50821b36a550b020e19e38215b413ef2b2f1e8afae6d58",
+    "creator": "quangnhat249"
+  },
+  "completed_at": "2026-12-13T00:51:46+00:00"
+}

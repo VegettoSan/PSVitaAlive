@@ -1,0 +1,41 @@
+{
+  "id": "vita-dot-hack-imoq",
+  "tid": "DHACK0003",
+  "n": "Infection",
+  "d": ".Hack IMOQ series ported to PS Vita",
+  "ld": "A native PlayStation Vita port of **.hack//Infection** (PS2, 2002), played from your own copy of the game.",
+  "aids": [
+    "palidino"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- libshacccg.suprx at ur0:data/libshacccg.suprx, which vitaGL needs to\n- Copy your disc image to ux0:data/dothack/infection.iso with VitaShell",
+  "st": "Archive",
+  "v": "0.0.5",
+  "vd": "2026-12-15",
+  "sz": 8058346,
+  "ic": "https://archive.org/download/psvitaalive-vita-dot-hack-imoq/icon0.png",
+  "ss": [
+    "https://archive.org/download/psvitaalive-vita-dot-hack-imoq/shot_01.png",
+    "https://archive.org/download/psvitaalive-vita-dot-hack-imoq/shot_02.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1488882206",
+  "su": "https://github.com/Palidino/vita-dot-hack-imoq",
+  "rp": "https://github.com/Palidino/vita-dot-hack-imoq/releases/tag/v0.0.2",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/Palidino/vita-dot-hack-imoq"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/psvitaalive-vita-dot-hack-imoq/vita-dot-hack-imoq%20v0.0.5.vpk",
+      "rec": true
+    }
+  ]
+}

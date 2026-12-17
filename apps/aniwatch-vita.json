@@ -16,11 +16,11 @@
   "v": "0.2.0",
   "vd": "2026-12-07",
   "sz": 21592148,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/aniwatch-vita/icon0.png",
+  "ic": "https://archive.org/download/psvitaalive-aniwatch-vita/media_b184bfa93e455ee3554fcbd0b99c90a4b3d4d90f2ca8ab9d98b930cc625b6cf1.png",
   "ss": [
-    "https://raw.githubusercontent.com/sadports102/aniwatch-vita/caf17f7558bb54d14e358393744941f1a557a4c4/photos/2026-12-08-092639.png",
-    "https://raw.githubusercontent.com/sadports102/aniwatch-vita/caf17f7558bb54d14e358393744941f1a557a4c4/photos/2026-12-08-092542.png",
-    "https://raw.githubusercontent.com/sadports102/aniwatch-vita/caf17f7558bb54d14e358393744941f1a557a4c4/photos/2026-12-08-092710.png"
+    "https://archive.org/download/psvitaalive-aniwatch-vita/media_1b2bacdbdf3eefe7a99f76a411be9010c77644700a58e8dc681176d998166435.png",
+    "https://archive.org/download/psvitaalive-aniwatch-vita/media_6fe5014e0a601d95eb8235cff3bf05e9a42060c6aad0beee6a36b914079d7a8f.png",
+    "https://archive.org/download/psvitaalive-aniwatch-vita/media_f9005ee08eb977ee8d9482ddc6a935f666869ee2fc2daf777424bc7cc602e7ea.png"
   ],
   "sn": "Orbit",
   "si": "gh:1466243025",
@@ -30,7 +30,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/sadports102/aniwatch-vita/releases/download/V0.2.0/Aniwatch-0.2.0.vpk",
+      "u": "https://archive.org/download/psvitaalive-aniwatch-vita/aniwatch-vita%20v0.2.0.vpk",
       "sz": 21592148,
       "rec": true
     }

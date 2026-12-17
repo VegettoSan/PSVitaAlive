@@ -1,0 +1,56 @@
+{
+  "app_id": "the-cat-lady-psvita",
+  "identifier": "psvitaalive-the-cat-lady-psvita",
+  "source_url": "https://github.com/liujianhang0712-afk/the-cat-lady-psvita/releases/download/v0.2/TheCatLady.vpk",
+  "files": {
+    "the-cat-lady-psvita v0.2.vpk": {
+      "size": 4174778,
+      "md5": "c95fbb92dd4897a6f6312fe91faaf985",
+      "sha256": "a596f6ab8ecfb048ec62f19e4b4d43e0571805d0152d75967e7678a4c4d6e928"
+    },
+    "icon0.png": {
+      "size": 754,
+      "md5": "b1e5b204122933d4b81a594d49506ff7",
+      "sha256": "1293de031c36db8a139875295787707eedcf2bfe1a74d3bdee5963fe5591ba42"
+    },
+    "shot_01.png": {
+      "size": 6776,
+      "md5": "77d2d8f34e3b4d7ffd5f664980aa1ae5",
+      "sha256": "b2df021a55d5d0e1a5f42bde8578077d7a5c45255f160a5ff0285658181f33a5"
+    },
+    "shot_02.png": {
+      "size": 1177,
+      "md5": "2df9ddb7db42280a5d9dc9a8b9794fcd",
+      "sha256": "cfcc5c399851bb04ed2d737967a78dfd35757d22230b596ace4675ffef67bc3b"
+    },
+    "SOURCES.txt": {
+      "size": 890,
+      "md5": "67ae5e8f50d685152fd72750eed1c359",
+      "sha256": "6b12611e0ffed51bb29f778cbb376c80cc8d07d7c251018676cff8ab03dade51"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/the-cat-lady-psvita/1293de031c36db8a139875295787707eedcf2bfe1a74d3bdee5963fe5591ba42.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/the-cat-lady-psvita/b2df021a55d5d0e1a5f42bde8578077d7a5c45255f160a5ff0285658181f33a5.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/the-cat-lady-psvita/cfcc5c399851bb04ed2d737967a78dfd35757d22230b596ace4675ffef67bc3b.png": "shot_02.png"
+  },
+  "attempted": [
+    "the-cat-lady-psvita v0.2.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-16T22:19:11+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "CATLADY01",
+    "name": "The Cat Lady",
+    "search_title": "The Cat Lady",
+    "version": "0.2",
+    "repo": "liujianhang0712-afk/the-cat-lady-psvita",
+    "tag": "v0.2",
+    "asset": "TheCatLady.vpk",
+    "url": "https://github.com/liujianhang0712-afk/the-cat-lady-psvita/releases/download/v0.2/TheCatLady.vpk",
+    "size": 4174778,
+    "sha256": "a596f6ab8ecfb048ec62f19e4b4d43e0571805d0152d75967e7678a4c4d6e928",
+    "creator": "LK.Alerdate"
+  }
+}

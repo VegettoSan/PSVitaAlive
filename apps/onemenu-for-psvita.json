@@ -1,0 +1,45 @@
+{
+  "id": "onemenu-for-psvita",
+  "tid": "1MENUVITA",
+  "n": "Onemenu for Psvita",
+  "d": "OneMenu for PSVita is a simple to use UI which separates the installed games and apps into categories, Onemenu comes with a built in file explorer",
+  "ld": "OneMenu for PSVita** is a simple to use UI which separates the installed games and apps into categories.",
+  "aids": [
+    "onelua"
+  ],
+  "cid": "utilities",
+  "sids": [
+    "installer",
+    "text-editor"
+  ],
+  "req": "- Installing/uninstalling apps/games, vpks (Including Nonpdrm content, you have to install the plugin Nonpdrm).\n- Update the database without lose the IconLayout, very usefull to install PSM games (You have to install the plugins nopsdrm and nonpdrm).\n- Reload Content: Allows to install games in ux0:app (Thanks the plugin Nonpdrm from TheFloW)\n- Reload Content: Allows to install games in ux0:app (Thanks the plugin Nonpdrm from TheFloW)<br>",
+  "st": "Legacy",
+  "v": "3.22",
+  "vd": "2025-09-07",
+  "sz": 4743067,
+  "ic": "https://archive.org/download/psvitaalive-onemenu-for-psvita/icon0.png",
+  "ss": [
+    "https://archive.org/download/psvitaalive-onemenu-for-psvita/shot_01.png",
+    "https://archive.org/download/psvitaalive-onemenu-for-psvita/shot_02.png",
+    "https://archive.org/download/psvitaalive-onemenu-for-psvita/shot_03.png",
+    "https://archive.org/download/psvitaalive-onemenu-for-psvita/shot_04.png",
+    "https://archive.org/download/psvitaalive-onemenu-for-psvita/shot_05.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:110575963",
+  "su": "https://github.com/ONElua/ONEMenu-for-PSVita",
+  "rp": "https://github.com/ONElua/ONEMenu-for-PSVita/releases/tag/3.22",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/ONElua/ONEMenu-for-PSVita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/psvitaalive-onemenu-for-psvita/onemenu-for-psvita%20v3.22.vpk",
+      "rec": true
+    }
+  ]
+}

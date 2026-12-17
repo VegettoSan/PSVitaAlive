@@ -1,0 +1,50 @@
+{
+  "app_id": "m-vave-fm1-psvita",
+  "identifier": "psvitaalive-m-vave-fm1-psvita",
+  "source_url": "https://github.com/jorgehontoriaj/m-vave-fm1-psvita/releases/download/v02.20/fm1vita-02.20.vpk",
+  "files": {
+    "m-vave-fm1-psvita v02.20-preview.vpk": {
+      "size": 1073889,
+      "md5": "273632be2c60b8c21d53d8e5b186afd0",
+      "sha256": "3a5021f4b41c8c61185b230fa2e27a3060dfc8d096bd8b14d6f43d9ddec78734"
+    },
+    "icon0.png": {
+      "size": 1441,
+      "md5": "ba43b05052800594679487c573a03b04",
+      "sha256": "9c2422dae66360096dfc51238caacfb3dbf7b1a459db94161f84b49e411a1ef7"
+    },
+    "shot_01.png": {
+      "size": 6473,
+      "md5": "25d75d0f543722deb7a7c5e998d798ad",
+      "sha256": "717cd5f313ec35a0f3c64631d148037dbd04c40d6cc18b110613424d3e238ed2"
+    },
+    "SOURCES.txt": {
+      "size": 699,
+      "md5": "9af06535ec2a08c547e1d1a5176a67a6",
+      "sha256": "af94da238beb0c58dd5a19bc21ae34f3371f2efa11b6aefb16ed8853a0de14ce"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/m-vave-fm1-psvita/9c2422dae66360096dfc51238caacfb3dbf7b1a459db94161f84b49e411a1ef7.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/m-vave-fm1-psvita/717cd5f313ec35a0f3c64631d148037dbd04c40d6cc18b110613424d3e238ed2.png": "shot_01.png"
+  },
+  "attempted": [
+    "m-vave-fm1-psvita v02.20-preview.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-13T16:13:55+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "FMVT00001",
+    "name": "FM-1 Vita",
+    "search_title": "FM-1 Vita",
+    "version": "02.20-preview",
+    "repo": "jorgehontoriaj/m-vave-fm1-psvita",
+    "tag": "v02.20",
+    "asset": "fm1vita-02.20.vpk",
+    "url": "https://github.com/jorgehontoriaj/m-vave-fm1-psvita/releases/download/v02.20/fm1vita-02.20.vpk",
+    "size": 1073889,
+    "sha256": "3a5021f4b41c8c61185b230fa2e27a3060dfc8d096bd8b14d6f43d9ddec78734",
+    "creator": "jorgehontoriaj"
+  }
+}

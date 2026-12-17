@@ -1,0 +1,40 @@
+{
+  "id": "vitachipschallenge",
+  "tid": "VITA00001",
+  "n": "Vita Chips Challenge",
+  "d": "Native PS Vita port of the Windows 3.x version of Chip's Challenge",
+  "ld": "A native PS Vita port of the Microsoft Windows 3.x version of Chip's Challenge**, rebuilt in C from the original 16-bit Windows program.",
+  "aids": [
+    "thegh0stship"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- The VPK contains no game data. You need your own copy of the Windows release of Chip's Challenge.\n- Copy the resulting VitaChipsChallenge folder to ux0:data/.\n- The VPK contains no Chip's Challenge game data. You need the Windows 3.x\n- Copy that VitaChipsChallenge folder to ux0:data/ on the Vita, for",
+  "st": "Archive",
+  "v": "1.0.0",
+  "vd": "2026-10-04",
+  "sz": 2038030,
+  "ic": "https://archive.org/download/psvitaalive-vitachipschallenge/icon0.png",
+  "ss": [
+    "https://archive.org/download/psvitaalive-vitachipschallenge/shot_01.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1390037750",
+  "su": "https://github.com/TheGh0stShip/VitaChipsChallenge",
+  "rp": "https://github.com/TheGh0stShip/VitaChipsChallenge/releases/tag/v1.0.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/TheGh0stShip/VitaChipsChallenge"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/psvitaalive-vitachipschallenge/vitachipschallenge%20v1.0.0.vpk",
+      "rec": true
+    }
+  ]
+}

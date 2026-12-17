@@ -12,17 +12,17 @@
     "adventure",
     "rpg"
   ],
-  "v": "0.9.5",
-  "vd": "2026-12-08",
+  "v": "1.0.0",
+  "vd": "2026-12-14",
   "req": "libshacccg.suprx (required), CapUnlocker (recommended for 4-core performance), Game Files in ux0:data/PKMNHG/",
-  "sz": 68122865,
+  "sz": 70856158,
   "st": "Verified",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-pokemon-heartgold-vita/pokemon-heartgold-vita%20v0.9.5.vpk",
-      "sz": 68122865,
+      "u": "https://archive.org/download/psvitaalive-pokemon-heartgold-vita/pokemon-heartgold-vita%20v1.0.0.vpk",
+      "sz": 70856158,
       "rec": true
     },
     {

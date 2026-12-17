@@ -1,0 +1,41 @@
+{
+  "id": "transistorvita",
+  "tid": "TRSV00001",
+  "n": "Transistor (port)",
+  "d": "Port a PSVITA del juego Transistor - por ahora solo esta el primer mapa de 26",
+  "ld": "Port no oficial de **Transistor** (Supergiant Games, 2014) para **PlayStation Vita**, hecho por aficionados.",
+  "aids": [
+    "botarguirix"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- no data",
+  "st": "Archive",
+  "v": "0.1-prealpha (pre-release)",
+  "vd": "2026-12-15",
+  "sz": 2222143,
+  "ic": "https://archive.org/download/psvitaalive-transistorvita/icon0.png",
+  "ss": [
+    "https://archive.org/download/psvitaalive-transistorvita/shot_01.png",
+    "https://archive.org/download/psvitaalive-transistorvita/shot_02.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1496830824",
+  "su": "https://github.com/Botarguirix/TransistorVita",
+  "rp": "https://github.com/Botarguirix/TransistorVita/releases/tag/v0.1-prealpha",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/Botarguirix/TransistorVita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/psvitaalive-transistorvita/transistorvita%200.1-prealpha%20-pre-release--a6c9079bdbafe187477ec3bd.vpk",
+      "rec": true
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "ftpzilla-vita",
+  "tid": "FTPSZILLA",
+  "n": "FTPzilla Vita",
+  "d": "FTP client for the PS Vita.",
+  "ld": "Connect to an FTP server, browse remote folders and download files to the Vita.",
+  "aids": [
+    "davisdev"
+  ],
+  "cid": "networking",
+  "sids": [
+    "other"
+  ],
+  "req": "Network connection and access to an FTP server.",
+  "st": "Verified",
+  "v": "0.90",
+  "vd": "2017-08-11",
+  "sz": 2117248,
+  "ic": "https://archive.org/download/psvitaalive-ftpzilla-vita/icon0.png",
+  "ss": [
+    "https://archive.org/download/psvitaalive-ftpzilla-vita/shot_01.png",
+    "https://archive.org/download/psvitaalive-ftpzilla-vita/shot_02.png"
+  ],
+  "su": "https://github.com/DavisDev/FtpzillaVita",
+  "rp": "https://github.com/DavisDev/FtpzillaVita/releases/tag/0.90",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/psvitaalive-ftpzilla-vita/ftpzilla-vita%20v0.90.vpk",
+      "sz": 2117248,
+      "rec": true
+    }
+  ]
+}

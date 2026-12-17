@@ -19,7 +19,7 @@
     "lifejavascript 08-06-2025 -pre-release--a3a320e1c897cf461a936dda.vpk",
     "SOURCES.txt"
   ],
-  "status": "CREATING",
+  "status": "PUBLISHED_VERIFIED",
   "created_at": "2026-12-02T20:49:19+00:00",
   "source_spec": {
     "automatic": true,
@@ -34,5 +34,6 @@
     "size": 248997,
     "sha256": "89c04ba990bb9a0738cc8c7a9aad388b93b67bcc59041d7116cefe64c7f29cb3",
     "creator": "Harommel Rabbid"
-  }
+  },
+  "completed_at": "2026-12-16T09:38:26+00:00"
 }

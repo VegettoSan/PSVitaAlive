@@ -1,0 +1,40 @@
+{
+  "id": "skald-vita",
+  "tid": "SKLD00001",
+  "n": "Skald Vita",
+  "d": "non-official ps vita port of SKALD",
+  "ld": "Port no oficial de *SKALD: Against the Black Priory* para PlayStation Vita (homebrew) y PC.",
+  "aids": [
+    "jannygat"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- no data",
+  "st": "Archive",
+  "v": "v.0.5",
+  "vd": "2026-12-13",
+  "sz": 3137232,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/skald-vita/2f044589045a173f18205f8473c531c6b7c74604624036193b6e693ab8125181.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/skald-vita/670122f6bb8d4f384f8dd1b48b4b8979d9bcf8090f22531e0ee158579a467578.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1495109714",
+  "su": "https://github.com/jannygat/skald-vita",
+  "rp": "https://github.com/jannygat/skald-vita/releases/tag/v.0.5",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/jannygat/skald-vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/jannygat/skald-vita/releases/download/v.0.5/skald.vpk",
+      "rec": true
+    }
+  ]
+}

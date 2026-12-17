@@ -1,0 +1,54 @@
+{
+  "app_id": "ahhd-vita",
+  "identifier": "psvitaalive-ahhd-vita",
+  "source_url": "https://github.com/unclejahjah/ahhd-vita/releases/download/build-2026-11-05/ahhd_vita.vpk",
+  "files": {
+    "ahhd-vita build-2026-11-05 -pre-release--b71a4614813dc48a4f79449b.vpk": {
+      "size": 431286,
+      "md5": "67b06a99720fd01abefbe3db0ca2d9b9",
+      "sha256": "2e9b2f59e1603f10ede32d74e5d1ce3a8f66f0d834d86b5f2cbdf309158b1d86"
+    },
+    "icon0.png": {
+      "size": 9290,
+      "md5": "fce84f61922c36f77cd65fcc1e56263c",
+      "sha256": "1f824082330fb2e373dc6469d3e39c08d7a049860dfd2b18a947c18c3cfe832b"
+    },
+    "shot_01.png": {
+      "size": 67445,
+      "md5": "22fdfc206a7aec2711d777b88a2285f2",
+      "sha256": "706d388ad744378b5602a8e86c7817372de61e36c3f2a8c969a0b7b1ff721ed9"
+    },
+    "SOURCES.txt": {
+      "size": 673,
+      "md5": "b64c3be336eac22cc171cdd9f275a402",
+      "sha256": "e94983c61203186465aceaec43c0a537c5b3db910a3a2a924676bf5b15fe5b18"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ahhd-vita/1f824082330fb2e373dc6469d3e39c08d7a049860dfd2b18a947c18c3cfe832b.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ahhd-vita/706d388ad744378b5602a8e86c7817372de61e36c3f2a8c969a0b7b1ff721ed9.png": "shot_01.png"
+  },
+  "attempted": [
+    "ahhd-vita build-2026-11-05 -pre-release--b71a4614813dc48a4f79449b.vpk",
+    "icon0.png",
+    "shot_01.png",
+    "SOURCES.txt"
+  ],
+  "status": "PUBLISHED_VERIFIED",
+  "created_at": "2026-12-13T01:11:17+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "AHHD00001",
+    "name": "Alien Hominid",
+    "search_title": "Alien Hominid",
+    "version": "build-2026-11-05 (pre-release)",
+    "repo": "unclejahjah/ahhd-vita",
+    "tag": "build-2026-11-05",
+    "asset": "ahhd_vita.vpk",
+    "url": "https://github.com/unclejahjah/ahhd-vita/releases/download/build-2026-11-05/ahhd_vita.vpk",
+    "size": 431286,
+    "sha256": "2e9b2f59e1603f10ede32d74e5d1ce3a8f66f0d834d86b5f2cbdf309158b1d86",
+    "creator": "Jah Jah"
+  },
+  "completed_at": "2026-12-13T01:14:05+00:00"
+}

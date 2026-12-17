@@ -14,17 +14,17 @@
     "platformer",
     "other"
   ],
-  "v": "1.3.0",
-  "vd": "2026-10-24",
+  "v": "1.4.0",
+  "vd": "2026-12-15",
   "req": "- A PS Vita or PS TV with HENkaku/Ensō and VitaShell.\n- libshacccg.suprx (the runtime shader compiler) in ur0:data/. If you already play other ports you have it. Otherwise, extract it with ShaRKBR33D.\n- The US ROM of Conker's Bad Fur Day",
-  "sz": 8598323,
+  "sz": 9095478,
   "st": "Verified",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/conker-vita/conker%20v1.3.0.vpk",
-      "sz": 8598323,
+      "u": "https://archive.org/download/conker-vita/conker-s-bad-fur-day%20v1.4.0.vpk",
+      "sz": 9095478,
       "rec": true
     },
     {

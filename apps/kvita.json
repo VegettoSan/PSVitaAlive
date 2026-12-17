@@ -1,0 +1,40 @@
+{
+  "id": "kvita",
+  "tid": "KVIT00001",
+  "n": "KVita",
+  "d": "Cliente no oficial de Kick para PS Vita (homebrew): Con directos hasta 720p60 con decodificación por hardware, chat en vivo, favoritos, modo podcast, drops y predicciones.",
+  "ld": "Cliente **no oficial** de Kick para **PS Vita** (homebrew): directos hasta 720p60 con decodificación por hardware, chat en vivo, favoritos, modo podcast, drops y predicciones con tu cuenta.",
+  "aids": [
+    "daezepam"
+  ],
+  "cid": "media",
+  "sids": [
+    "video-player"
+  ],
+  "req": "- no data",
+  "st": "Archive",
+  "v": "1.2.0",
+  "vd": "2026-12-09",
+  "sz": 3370158,
+  "ic": "https://archive.org/download/psvitaalive-kvita/icon0.png",
+  "ss": [
+    "https://archive.org/download/psvitaalive-kvita/shot_01.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1490219780",
+  "su": "https://github.com/Daezepam/KVita",
+  "rp": "https://github.com/Daezepam/KVita/releases/tag/v1.2.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/Daezepam/KVita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/psvitaalive-kvita/kvita%20v1.2.0.vpk",
+      "rec": true
+    }
+  ]
+}

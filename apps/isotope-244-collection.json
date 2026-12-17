@@ -32,6 +32,16 @@
       "rec": true
     },
     {
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/psvitaalive-isotope-244-collection/Land_Air_Sea_Warfare_1.0.21_Vita.zip",
+      "sz": 112973748,
+      "xp": "ux0:data/",
+      "ips": [
+        "isotope"
+      ]
+    },
+    {
       "t": "Official Website",
       "n": "Release Page",
       "u": "https://github.com/Rinnegatamante/Isotope-244-Collection/releases"

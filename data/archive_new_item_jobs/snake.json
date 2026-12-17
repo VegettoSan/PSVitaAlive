@@ -1,0 +1,54 @@
+{
+  "app_id": "snake",
+  "identifier": "psvitaalive-snake",
+  "source_url": "https://github.com/JJH47E/snake/releases/download/0.9/Snake.vpk",
+  "files": {
+    "snake v.0.9.vpk": {
+      "size": 645999,
+      "md5": "22b678e0e27aa4845832fc0c2a3493de",
+      "sha256": "cfd4d0b1158023caa9addc46bdf4103568bab12999f0431cc5293af7e102b4a8"
+    },
+    "icon0.png": {
+      "size": 1033,
+      "md5": "04a3697cdb9301795e4299253ee2932e",
+      "sha256": "60ec9c94c665252b058591bb39bc9f487d83673d4b335ec910dbec33b1b779fe"
+    },
+    "shot_05.png": {
+      "size": 4095,
+      "md5": "2da25a55779b74cd716ddee4a2798447",
+      "sha256": "cf73a4ac99d4be995cd2eb66ebd1fbdc26601114febeac824d93a99cd0621f1d"
+    },
+    "SOURCES.txt": {
+      "size": 1236,
+      "md5": "5793757b1cf35f28e84f7c0e13ca09f7",
+      "sha256": "69e384c1b0705451e179d5d277ffb95e5ec7adbc8b310a560fba25158d256122"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/27e53b470b66ab033c7f8f8cb125c0a018edc095187ebfbc3d31bc66ed20406f.png": "icon0.png",
+    "https://www.rinnegatamante.eu/vitadb/screenshots/c5f0867464400e02d768941712f05094c6bea282fc9519bc9ced91d89292c5ca.png": "shot_05.png"
+  },
+  "attempted": [
+    "snake v.0.9.vpk",
+    "icon0.png",
+    "shot_05.png",
+    "SOURCES.txt"
+  ],
+  "status": "PUBLISHED_VERIFIED",
+  "created_at": "2026-12-15T17:19:27+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "JJH000002",
+    "name": "Snake",
+    "search_title": "Snake",
+    "version": "v.0.9",
+    "repo": "JJH47E/snake",
+    "tag": "0.9",
+    "asset": "Snake.vpk",
+    "url": "https://github.com/JJH47E/snake/releases/download/0.9/Snake.vpk",
+    "size": 645999,
+    "sha256": "cfd4d0b1158023caa9addc46bdf4103568bab12999f0431cc5293af7e102b4a8",
+    "creator": "JJH"
+  },
+  "completed_at": "2026-12-16T14:51:38+00:00"
+}

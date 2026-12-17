@@ -1,0 +1,54 @@
+{
+  "app_id": "spanfall",
+  "identifier": "psvitaalive-spanfall",
+  "source_url": "https://github.com/stevenjc2009-byte/spanfall/releases/download/v1.0.0/spanfall.vpk",
+  "files": {
+    "spanfall v1.0.0.vpk": {
+      "size": 1870878,
+      "md5": "8bcefc7cb256ab1aa16cdd05bdfdeba3",
+      "sha256": "bdbc0ba75597c21945882a771e6bbb2e38c7973db1cad8a3d31c00e8e5365aa2"
+    },
+    "icon0.png": {
+      "size": 675,
+      "md5": "7dbc4182cdc3f9d97c90dd1944ddb666",
+      "sha256": "434c62dd4078913eb9e32bbef2295612b577f5af977d71afa4593911a75a1cef"
+    },
+    "shot_01.png": {
+      "size": 4094,
+      "md5": "8ac28bb99ae4b37d72e4a9adf90844d5",
+      "sha256": "3735294ee0debf76ffe64a85aded2e6cde2bc9c7c85f40da1dea79bff571f2b3"
+    },
+    "SOURCES.txt": {
+      "size": 660,
+      "md5": "b7586a75d4f55038490d456f0dd9801e",
+      "sha256": "ca74b9fb14c9c525338f1aaf879af51f8dba9cc871d619511dfca2a7b6134a19"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/spanfall/434c62dd4078913eb9e32bbef2295612b577f5af977d71afa4593911a75a1cef.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/spanfall/3735294ee0debf76ffe64a85aded2e6cde2bc9c7c85f40da1dea79bff571f2b3.png": "shot_01.png"
+  },
+  "attempted": [
+    "spanfall v1.0.0.vpk",
+    "icon0.png",
+    "shot_01.png",
+    "SOURCES.txt"
+  ],
+  "status": "PUBLISHED_VERIFIED",
+  "created_at": "2026-12-13T00:07:54+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "SPNF00001",
+    "name": "Spanfall",
+    "search_title": "Spanfall",
+    "version": "1.0.0",
+    "repo": "stevenjc2009-byte/spanfall",
+    "tag": "v1.0.0",
+    "asset": "spanfall.vpk",
+    "url": "https://github.com/stevenjc2009-byte/spanfall/releases/download/v1.0.0/spanfall.vpk",
+    "size": 1870878,
+    "sha256": "bdbc0ba75597c21945882a771e6bbb2e38c7973db1cad8a3d31c00e8e5365aa2",
+    "creator": "stevenjc2009-byte"
+  },
+  "completed_at": "2026-12-13T00:35:26+00:00"
+}

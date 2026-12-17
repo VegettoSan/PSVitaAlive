@@ -1,0 +1,82 @@
+{
+  "app_id": "ambidextro-vita",
+  "identifier": "psvitaalive-ambidextro-vita",
+  "source_url": "https://github.com/WolffsRoom/Ambidextro-Vita/releases/download/v0.1.0-beta.1/AmbidextroVita-v0.1.0-beta.1.vpk",
+  "files": {
+    "ambidextro-vita v0.1.0-beta.1.vpk": {
+      "size": 23000674,
+      "md5": "429674881408bdf2e4c378db6e57cbf8",
+      "sha256": "c923dbf59def6d1c998343e8d5421b0ca6672b48c9b697532e617a2ccbdd2df3"
+    },
+    "icon0.png": {
+      "size": 6948,
+      "md5": "3842125b9627656c65cd182b4891f7ff",
+      "sha256": "5ae3df4f5cb3b1d27a9bfbc505bf81ba52b586fd35ddd5176a7bcefd0b7a3056"
+    },
+    "shot_01.png": {
+      "size": 247556,
+      "md5": "9e488e4a0464dc5ae8007dc6a062d463",
+      "sha256": "1d70cb4ef0ce59b3a30a18771e2055e4595cb4cedd2325ca25b232fda585b5e1"
+    },
+    "shot_02.png": {
+      "size": 80863,
+      "md5": "1173b3d7f08c97d6ffe4b839bbb8d1eb",
+      "sha256": "86c99b201ed305cc565c26dcae88c1b475b8d959c1cb5fce2ad10583b24e5d4e"
+    },
+    "shot_03.png": {
+      "size": 77127,
+      "md5": "45a742d8ad9b69945cb871cfb6a5e6ea",
+      "sha256": "bb3504828b4f48f5d1ba236f274a75df10fa8ae4df626d0b0fc54009c9100a22"
+    },
+    "shot_04.png": {
+      "size": 145560,
+      "md5": "566ec2c1a89206bc49f0ac97c0952450",
+      "sha256": "634cd1e470596ef10f9c46bdc822c33c7c25d8b06d981d515bea56a690490e76"
+    },
+    "shot_05.png": {
+      "size": 19641,
+      "md5": "70350d74fd7393b747080273dd760b7d",
+      "sha256": "1b6851588bda090a5df7e973397ff2524cc9196513a5824e9dbc592b463c6eda"
+    },
+    "SOURCES.txt": {
+      "size": 1399,
+      "md5": "dbce02c0ba035fe112de529db8c9effd",
+      "sha256": "8db87a60164bf6d39f73233ecc970be7ba7976fdca9b46d07da534a851342d85"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ambidextro-vita/5ae3df4f5cb3b1d27a9bfbc505bf81ba52b586fd35ddd5176a7bcefd0b7a3056.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ambidextro-vita/1d70cb4ef0ce59b3a30a18771e2055e4595cb4cedd2325ca25b232fda585b5e1.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ambidextro-vita/86c99b201ed305cc565c26dcae88c1b475b8d959c1cb5fce2ad10583b24e5d4e.png": "shot_02.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ambidextro-vita/bb3504828b4f48f5d1ba236f274a75df10fa8ae4df626d0b0fc54009c9100a22.png": "shot_03.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ambidextro-vita/634cd1e470596ef10f9c46bdc822c33c7c25d8b06d981d515bea56a690490e76.png": "shot_04.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ambidextro-vita/1b6851588bda090a5df7e973397ff2524cc9196513a5824e9dbc592b463c6eda.png": "shot_05.png"
+  },
+  "attempted": [
+    "ambidextro-vita v0.1.0-beta.1.vpk",
+    "icon0.png",
+    "shot_01.png",
+    "shot_02.png",
+    "shot_03.png",
+    "shot_04.png",
+    "shot_05.png",
+    "SOURCES.txt"
+  ],
+  "status": "PUBLISHED_VERIFIED",
+  "created_at": "2026-12-13T01:59:11+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "AMBX40001",
+    "name": "Ambidextro Vita",
+    "search_title": "Ambidextro Vita",
+    "version": "0.1.0-beta.1",
+    "repo": "WolffsRoom/Ambidextro-Vita",
+    "tag": "v0.1.0-beta.1",
+    "asset": "AmbidextroVita-v0.1.0-beta.1.vpk",
+    "url": "https://github.com/WolffsRoom/Ambidextro-Vita/releases/download/v0.1.0-beta.1/AmbidextroVita-v0.1.0-beta.1.vpk",
+    "size": 23000674,
+    "sha256": "c923dbf59def6d1c998343e8d5421b0ca6672b48c9b697532e617a2ccbdd2df3",
+    "creator": "WolffsRoom"
+  },
+  "completed_at": "2026-12-13T07:36:18+00:00"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "vitasubsonic",
+  "tid": "VSUB00001",
+  "n": "VitaSubsonic",
+  "d": "Navidrome / Subsonic music player for the PS Vita - offline albums, radio, podcasts, lyrics, visualizer",
+  "ld": "A music player for the PS Vita, for **Navidrome / Subsonic** servers, your **own music files**, **internet radio** and **podcasts**. Version 00.40. The Vita sibling of AmiSubsonic, with a look inspired by Feishin.",
+  "aids": [
+    "radi7777"
+  ],
+  "cid": "media",
+  "sids": [
+    "radio",
+    "music-player"
+  ],
+  "req": "- no data",
+  "st": "Archive",
+  "v": "00.40",
+  "vd": "2026-12-13",
+  "sz": 3119617,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitasubsonic/59d2c5441c718f3f9ddf83315785c892139b064657e91211b79743c409b9e34b.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitasubsonic/ae26c8a592766da54362929ca18f1ae2e1755c819faf44f6951ffe7c5edf1f05.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1494893352",
+  "su": "https://github.com/radi7777/VitaSubsonic",
+  "rp": "https://github.com/radi7777/VitaSubsonic/releases/tag/v00.40",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/radi7777/VitaSubsonic"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/radi7777/VitaSubsonic/releases/download/v00.40/VitaSubsonic.vpk",
+      "rec": true
+    }
+  ]
+}

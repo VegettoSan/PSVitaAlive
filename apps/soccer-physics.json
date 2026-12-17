@@ -1,0 +1,43 @@
+{
+  "id": "soccer-physics",
+  "tid": "SOCP00001",
+  "n": "Soccer Physics",
+  "d": "One-button soccer for two players or solo against an adaptive Nightmare CPU.",
+  "ld": "Jump and kick with one button in this PS Vita port of Otto-Ville Ojala’s Soccer Physics. Share a Vita with a friend or face the CPU in first-to-five or endless matches. Pitches, balls and goals change between rounds. Press Square in the menu to cycle through Normal, Godlike and Nightmare. Nightmare anticipates the ball’s path and saves which interception timings work best across offline matches.",
+  "aids": [
+    "disp06"
+  ],
+  "cid": "ports",
+  "sids": [
+    "sports"
+  ],
+  "req": "All game data is included in the VPK.",
+  "st": "Archive",
+  "v": "1.02",
+  "vd": "2026-12-15",
+  "sz": 4831297,
+  "ic": "https://archive.org/download/psvitaalive-soccer-physics/icon0.png",
+  "ss": [
+    "https://archive.org/download/psvitaalive-soccer-physics/shot_01.png",
+    "https://archive.org/download/psvitaalive-soccer-physics/shot_02.png"
+  ],
+  "sn": "GitHub",
+  "si": "gh:1496755901",
+  "su": "https://github.com/disp06/Soccer_Physics_ps_vita",
+  "rp": "https://github.com/disp06/Soccer_Physics_ps_vita/releases/tag/v1.02",
+  "cl": "Springier rebounds, less drag and a fix for dead bounces after player contact. Added Nightmare difficulty with predictive interceptions, quicker goalkeeper recovery and offline learning across matches.",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/psvitaalive-soccer-physics/soccer-physics%20v1.02.vpk",
+      "sz": 4831297,
+      "rec": true
+    },
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/disp06/Soccer_Physics_ps_vita"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "deltarunelightnersvita",
+  "tid": "DLLP40001",
+  "n": "Lightners Live Plus Vita",
+  "d": "Deltarune: Lightners Live Plus by EzioEagle port to PSVita.",
+  "ld": "An unofficial port of Deltarune: Lightners Live Plus for PlayStation Vita.",
+  "aids": [
+    "wolff"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- Final power-effect timing and font memory use still need verification on Vita hardware. If you encounter an issue, include the files from ux0:data/deltalightplusvita/logs/ in your report.\n- Copy the generated deltalightplusvita folder to ux0:data/ on the Vita.\n- Put each custom map folder in ux0:data/deltalightplusvita/game_data/custom/ and open them from the café PC.\n- Install NoTrpDrm under main in the active taiHEN config.txt, following the plugin instructions (https://github.com/Rinnegatamante/NoTrpDrm#installation):\n- The songs, charts, scoring and save data are the original game's. The original was made for keyboard, mouse and a PC screen, and its interface relies on drawing features the Vita renderer does not have, so the port rebuilds those screens in a Deltarune style.",
+  "st": "Archive",
+  "v": "1.0",
+  "vd": "2026-10-29",
+  "sz": 23901128,
+  "ic": "https://archive.org/download/psvitaalive-deltarunelightnersvita/icon0.png",
+  "ss": [
+    "https://archive.org/download/psvitaalive-deltarunelightnersvita/shot_01.png",
+    "https://archive.org/download/psvitaalive-deltarunelightnersvita/shot_02.png",
+    "https://archive.org/download/psvitaalive-deltarunelightnersvita/shot_03.png",
+    "https://archive.org/download/psvitaalive-deltarunelightnersvita/shot_04.png",
+    "https://archive.org/download/psvitaalive-deltarunelightnersvita/shot_05.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1434917771",
+  "su": "https://github.com/WolffsRoom/DeltaruneLightnersVita",
+  "rp": "https://github.com/WolffsRoom/DeltaruneLightnersVita/releases/tag/v1.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/WolffsRoom/DeltaruneLightnersVita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/psvitaalive-deltarunelightnersvita/deltarunelightnersvita%20v1.0.vpk",
+      "rec": true
+    }
+  ]
+}

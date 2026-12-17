@@ -1,0 +1,41 @@
+{
+  "id": "the-x-files-game",
+  "tid": "XFIL00001",
+  "n": "X-Files engine",
+  "d": "The X-Files Game Reimplementation (episode 3x99)",
+  "ld": "A portable C99 reimplementation of the VirtualCinema engine for The X-Files Game* (HyperBole Studios / Fox Interactive, 1998). It has no third-party dependencies. You need your own copy of the original game data: this project ships none of it.",
+  "aids": [
+    "xesf"
+  ],
+  "cid": "games",
+  "sids": [
+    "other"
+  ],
+  "req": "- third-party dependencies. You need your own copy of the original game\n- game folder. On the Vita, copy the game files to ux0:data/xfiles. The\n- On Android, install the APK, start it once, then copy the game files",
+  "st": "Archive",
+  "v": "0.5.0",
+  "vd": "2026-12-12",
+  "sz": 932056,
+  "ic": "https://archive.org/download/psvitaalive-the-x-files-game/icon0.png",
+  "ss": [
+    "https://archive.org/download/psvitaalive-the-x-files-game/shot_01.png",
+    "https://archive.org/download/psvitaalive-the-x-files-game/shot_02.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1420562222",
+  "su": "https://github.com/xesf/the-x-files-game",
+  "rp": "https://github.com/xesf/the-x-files-game/releases/tag/v0.5.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/xesf/the-x-files-game"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/psvitaalive-the-x-files-game/the-x-files-game%20v0.5.0.vpk",
+      "rec": true
+    }
+  ]
+}

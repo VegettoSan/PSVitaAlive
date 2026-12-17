@@ -1,0 +1,34 @@
+{
+  "app_id": "crash-woc",
+  "identifier": "crash-bandicoot-the-wrath-of-cortex-ps-vita-port",
+  "source_url": "https://github.com/greencalxtal/crashwoc-vita/releases/download/v0.4.0-beta/crashwoc.vpk",
+  "files": {
+    "crash-woc v0.4.0-beta.vpk": {
+      "size": 4520466,
+      "md5": "229f1cce5118b5a490ad46d8b7185f35",
+      "sha256": "10e873cd18be4ac10f94c361d37c4ebaaf15cb397413eee111071ef14613a812"
+    }
+  },
+  "media": {},
+  "attempted": [
+    "crash-woc v0.4.0-beta.vpk"
+  ],
+  "status": "PUBLISHED_VERIFIED",
+  "created_at": "2026-12-16T13:44:04+00:00",
+  "existing_item": true,
+  "source_spec": {
+    "automatic": true,
+    "title_id": "CRWC00001",
+    "name": "Crash Bandicoot: The Wrath of Cortex",
+    "search_title": "Crash Bandicoot  The Wrath of Cortex",
+    "version": "0.4.0-beta",
+    "repo": "greencalxtal/crashwoc-vita",
+    "tag": "v0.4.0-beta",
+    "asset": "crashwoc.vpk",
+    "url": "https://github.com/greencalxtal/crashwoc-vita/releases/download/v0.4.0-beta/crashwoc.vpk",
+    "size": 4520466,
+    "sha256": "10e873cd18be4ac10f94c361d37c4ebaaf15cb397413eee111071ef14613a812",
+    "creator": "greencalxtal, sebaz07"
+  },
+  "completed_at": "2026-12-16T22:10:24+00:00"
+}

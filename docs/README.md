@@ -11,6 +11,10 @@ Supplementary documentation for architecture, pipelines and client behaviour.
 
 ## Documentation map
 
+| Location | Topic |
+|----------|--------|
+| [Homebrew distribution guide](HOMEBREW_DISTRIBUTION_GUIDE.md) | **Contributor-facing guide:** primary VPK naming, optional repository/source links, Game Files vs Data Files, `installed_paths` root folders, ZIP Store recommendation and direct image URLs |
+
 [02.21 release notes](releases/02.21.md) — Smart Management & Interface Update; maintainer approval 2026-12-01.
 
 
