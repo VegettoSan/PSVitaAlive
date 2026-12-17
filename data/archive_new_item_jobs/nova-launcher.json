@@ -1,0 +1,50 @@
+{
+  "app_id": "nova-launcher",
+  "identifier": "psvitaalive-nova-launcher-nova00001",
+  "source_url": "https://github.com/michaeldev9910/Nova-Launcher/releases/download/v0.4.4/Nova.vpk",
+  "files": {
+    "nova-launcher v0.4.4.vpk": {
+      "size": 5950013,
+      "md5": "dc1bb95d7b5fae7cfe3f6e9155fef08e",
+      "sha256": "230a91189931d28cd8d684a8e13497d4391413b6645357368ac0ac04486e5f9c"
+    },
+    "icon0.png": {
+      "size": 7371,
+      "md5": "cff1be55183d1ea1d4f27597dfe59dcb",
+      "sha256": "309f092cd9dd84037a701b518e3503bc24811b420346a07b93d528f4e78d34f3"
+    },
+    "shot_01.png": {
+      "size": 53716,
+      "md5": "eae30168013ea342c6f2017869760bd6",
+      "sha256": "5572b1dd2c087433d985724f7466bad556fe0a1eef70d5e2820a91195716db1c"
+    },
+    "SOURCES.txt": {
+      "size": 669,
+      "md5": "60af087914a5eaff2ef1a271f88a1db0",
+      "sha256": "651f12e4329b19abb02465c4c99ff327c50c4cb41391abb08d9590901fe4bdcd"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nova-launcher/309f092cd9dd84037a701b518e3503bc24811b420346a07b93d528f4e78d34f3.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nova-launcher/5572b1dd2c087433d985724f7466bad556fe0a1eef70d5e2820a91195716db1c.png": "shot_01.png"
+  },
+  "attempted": [
+    "nova-launcher v0.4.4.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-17T18:28:18+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "NOVA00001",
+    "name": "Nova",
+    "search_title": "Nova",
+    "version": "0.4.4",
+    "repo": "michaeldev9910/Nova-Launcher",
+    "tag": "v0.4.4",
+    "asset": "Nova.vpk",
+    "url": "https://github.com/michaeldev9910/Nova-Launcher/releases/download/v0.4.4/Nova.vpk",
+    "size": 5950013,
+    "sha256": "230a91189931d28cd8d684a8e13497d4391413b6645357368ac0ac04486e5f9c",
+    "creator": "Michael Leguizamon"
+  }
+}
