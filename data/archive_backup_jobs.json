@@ -76,20 +76,6 @@
       "reconcile_checks": 1,
       "recovery_status": "VERIFYING",
       "recovery_detail": "Archive.org VPK public download unavailable"
-    },
-    "super-mario-galaxy": {
-      "version": "3.2",
-      "source_url": "https://github.com/CBOC-Vita-Lab/galaxy-vita/releases/download/v3.2/Galaxy-Vita.vpk",
-      "archive_identifier": "smg-vita",
-      "filename": "super-mario-galaxy v3.2.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-17T05:58:12+00:00",
-      "size_bytes": 13977364,
-      "title_id": "SMGV00001",
-      "sha256": "0a09394b44bc86e6c64ee2db089203607299d6e892b74fbbcdeaffcaf85ecd11",
-      "md5": "38964605f8b5bd4f1b9b4624f49f222d",
-      "reconcile_checks": 0,
-      "retry_uploads": 0
     }
   },
   "superseded": {
