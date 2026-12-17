@@ -1256,6 +1256,53 @@
     ]
   },
   {
+    "id": "nfs-collection",
+    "tid": "NFSCOLHUB",
+    "n": "NFS Collection",
+    "d": "An unofficial PS Vita launcher and encyclopedia for Underground, Underground 2, Most Wanted (2005), and Carbon.",
+    "ld": "NFS Collection is an unofficial PS Vita launcher and offline encyclopedia for Underground, Underground 2, Most Wanted (2005), and Carbon. Each game has four wallpapers, with saved selections. Visible Games controls the main pages and encyclopedia.\n\nBrowse career unlocks, stock car comparisons, Upgrade Unlocks, console releases, sales, and racing strategies. Underground includes a searchable Tracks section. Listen to a local music library or play compatible soundtracks directly from installed game files.\n\nTo play, install the compatible Vita ports and provide the required original game files separately.",
+    "aids": [
+      "incidentelectron"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "launcher"
+    ],
+    "v": "1.2.0",
+    "vd": "2026-12-16",
+    "sz": 27362932,
+    "rp": "https://github.com/tmorache/nfs-collection/releases/tag/v1.2.0",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/tmorache/nfs-collection/releases/download/v1.2.0/NFS-Collection-1.2.0.vpk",
+        "rec": true,
+        "sz": 27362932
+      },
+      {
+        "t": "Official Website",
+        "n": "Project and release notes",
+        "u": "https://github.com/tmorache/nfs-collection"
+      },
+      {
+        "t": "Official Website",
+        "n": "Full screenshot gallery",
+        "u": "https://github.com/tmorache/PSVitaAlive/blob/4f197400adbe90c8a4be89e9747405e480d71179/web/assets/nfs-collection-1.2.0-gallery.md"
+      }
+    ],
+    "req": "You can browse the hub and encyclopedia without any game ports. To play a game, install its compatible Vita port separately and follow that port’s instructions for any required original files.\n\nRequires a homebrew-enabled PS Vita that can install VPKs. The project targets firmware 3.65. Local music is optional.",
+    "st": "Legacy",
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/artwork/nfs-collection/icon.png",
+    "ss": [
+      "https://raw.githubusercontent.com/tmorache/PSVitaAlive/0a6fca6b1c2e42c30742cd228ec8ad99d9e1c5fb/web/assets/nfs-collection-08-carbon-canyon-duel.jpg",
+      "https://raw.githubusercontent.com/tmorache/PSVitaAlive/0a6fca6b1c2e42c30742cd228ec8ad99d9e1c5fb/web/assets/nfs-collection-09-underground-2-120.jpg",
+      "https://raw.githubusercontent.com/tmorache/PSVitaAlive/0a6fca6b1c2e42c30742cd228ec8ad99d9e1c5fb/web/assets/nfs-collection-10-visible-games.jpg",
+      "https://raw.githubusercontent.com/tmorache/PSVitaAlive/4f197400adbe90c8a4be89e9747405e480d71179/web/assets/nfs-collection-11-music-setup.jpg",
+      "https://raw.githubusercontent.com/tmorache/PSVitaAlive/4f197400adbe90c8a4be89e9747405e480d71179/web/assets/nfs-collection-12-most-wanted-music-controls.jpg"
+    ]
+  },
+  {
     "id": "star-swarm-vita",
     "tid": "STSW00001",
     "n": "Star Swarm",
@@ -2688,7 +2735,7 @@
     "tid": "PKMNHG001",
     "n": "Pokemon HeartGold",
     "d": "Native single-screen 16:9 widescreen PS Vita port of Pokemon HeartGold.",
-    "ld": "Native-speed single-screen 16:9 widescreen (960x544) PlayStation Vita port of Pokemon HeartGold (PKMNHG001), powered by static AOT ARMv5->ARMv7-A recompilation, native ARM7 HLE, PlayStation button prompts, and hardware-accelerated vitaGL (SGX543MP4+) 3D rendering across all 4 Vita CPU cores.",
+    "ld": "Native-speed single-screen 16:9 widescreen (960x544) PlayStation Vita port of Pokemon HeartGold (PKMNHG001), powered by static AOT ARMv5->ARMv7-A recompilation, native ARM7 HLE, PlayStation button prompts, hardware-accelerated vitaGL (SGX543MP4+) 3D rendering across all 4 Vita CPU cores, LiveArea dynamic language switching (EN/ES/FR), Fulldex pause menu, RetroAchievements, Action Replay cheats, Display filters, and 60 FPS Companion HUD.",
     "aids": [
       "arfatnaik0"
     ],
@@ -2713,8 +2760,8 @@
       {
         "t": "Game Files",
         "n": "Game Files",
-        "u": "https://archive.org/download/pokemon-soul-silver-data/Pokemon-HeartGold-Data.zip",
-        "sz": 60824519,
+        "u": "https://archive.org/download/pokemon-soul-silver-data/PKMNHG-data-v1.0.0.zip",
+        "sz": 182427247,
         "xp": "ux0:data/",
         "ips": [
           "PKMNHG"
@@ -2742,14 +2789,14 @@
       "https://archive.org/download/psvitaalive-pokemon-heartgold-vita/shot_02.png",
       "https://archive.org/download/psvitaalive-pokemon-heartgold-vita/shot_03.png"
     ],
-    "dsz": 60824519
+    "dsz": 182427247
   },
   {
     "id": "pokemon-soulsilver-vita",
     "tid": "PKMNSS001",
     "n": "Pokemon SoulSilver",
     "d": "Native single-screen 16:9 widescreen PS Vita port of Pokemon SoulSilver.",
-    "ld": "Native-speed single-screen 16:9 widescreen (960x544) PlayStation Vita port of Pokemon SoulSilver (PKMNSS001), powered by static AOT ARMv5->ARMv7-A recompilation, native ARM7 HLE, PlayStation button prompts, and hardware-accelerated vitaGL (SGX543MP4+) 3D rendering across all 4 Vita CPU cores.",
+    "ld": "Native-speed single-screen 16:9 widescreen (960x544) PlayStation Vita port of Pokemon SoulSilver (PKMNSS001), powered by static AOT ARMv5->ARMv7-A recompilation, native ARM7 HLE, PlayStation button prompts, hardware-accelerated vitaGL (SGX543MP4+) 3D rendering across all 4 Vita CPU cores, LiveArea dynamic language switching (EN/ES/FR), Fulldex pause menu, RetroAchievements, Action Replay cheats, Display filters, and 60 FPS Companion HUD.",
     "aids": [
       "arfatnaik0"
     ],
@@ -2774,8 +2821,8 @@
       {
         "t": "Game Files",
         "n": "Game Files",
-        "u": "https://archive.org/download/pokemon-soul-silver-data/Pokemon-SoulSilver-Data.zip",
-        "sz": 60824927,
+        "u": "https://archive.org/download/pokemon-soul-silver-data/PKMNSS-data-v1.0.0.zip",
+        "sz": 182430513,
         "xp": "ux0:data/",
         "ips": [
           "PKMNSS"
@@ -2801,7 +2848,7 @@
     "ss": [
       "https://archive.org/download/psvitaalive-pokemon-soulsilver-vita/shot_01.png"
     ],
-    "dsz": 60824927
+    "dsz": 182430513
   },
   {
     "id": "pokerogue-vita",
@@ -8194,44 +8241,6 @@
     "si": "gh:1482943402",
     "su": "https://github.com/arielxflores/DBZ-Infinite-World-Vita",
     "rp": "https://github.com/arielxflores/DBZ-Infinite-World-Vita/releases/tag/v1.1"
-  },
-  {
-    "id": "nfs-collection",
-    "tid": "NFSCOLHUB",
-    "n": "NFS Collection",
-    "d": "An unofficial PS Vita launcher and encyclopedia for Underground, Underground 2, Most Wanted (2005), and Carbon.",
-    "ld": "Browse vehicle profiles, release histories, race strategies and illustrated pursuit guides. Play music from your local collection. Install compatible Vita ports and supply any required game files separately.",
-    "aids": [
-      "incidentelectron"
-    ],
-    "cid": "utilities",
-    "sids": [
-      "launcher"
-    ],
-    "v": "1.0.0",
-    "vd": "2026-12-05",
-    "sz": 12575114,
-    "rp": "https://github.com/tmorache/nfs-collection/releases/tag/v1.0.0",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://github.com/tmorache/nfs-collection/releases/download/v1.0.0/NFS-Collection-1.0.vpk",
-        "rec": true,
-        "sz": 12575114
-      },
-      {
-        "t": "Official Website",
-        "n": "Project and release notes",
-        "u": "https://github.com/tmorache/nfs-collection"
-      }
-    ],
-    "req": "Not specified",
-    "st": "Legacy",
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/artwork/nfs-collection/icon.png",
-    "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/artwork/nfs-collection/launch-screen.jpg"
-    ]
   },
   {
     "id": "rechanvita",
