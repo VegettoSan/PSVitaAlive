@@ -76,20 +76,6 @@
       "reconcile_checks": 2,
       "recovery_status": "VERIFYING",
       "recovery_detail": "Archive.org VPK public download unavailable"
-    },
-    "linuxonvita": {
-      "version": "2.0.0",
-      "source_url": "https://github.com/devwithzachary/LinuxOnVita/releases/download/v2.0.0/LinuxOnVita.vpk",
-      "archive_identifier": "psvitaalive-linuxonvita",
-      "filename": "linuxonvita v2.0.0.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-17T13:09:10+00:00",
-      "size_bytes": 22197392,
-      "title_id": "LNXONVITA",
-      "sha256": "d4730561e0ef6c6a91dd1a680e47bfecda1775fb386a5a84d9c092c65f71262a",
-      "md5": "b6b584f2f99951b686172a5a518dbbf4",
-      "reconcile_checks": 0,
-      "retry_uploads": 0
     }
   },
   "superseded": {
