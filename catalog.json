@@ -309,9 +309,9 @@
     ],
     "req": "- If game data was not extracted, the Install button repeats the extraction.",
     "st": "Archive",
-    "v": "0.8.8",
+    "v": "0.8.9",
     "vd": "2026-12-17",
-    "sz": 4356926,
+    "sz": 4870407,
     "ic": "https://archive.org/download/psvitaalive-horizon-launcher/icon0.png",
     "ss": [
       "https://archive.org/download/psvitaalive-horizon-launcher/shot_01.png",
@@ -333,7 +333,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-horizon-launcher/horizon-launcher%20v0.8.8.vpk",
+        "u": "https://github.com/iamkuper/horizon-launcher/releases/download/v0.8.9/Horizon.vpk",
         "rec": true
       }
     ]
