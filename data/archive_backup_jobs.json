@@ -28,21 +28,6 @@
       "reconcile_checks": 3,
       "recovery_status": "RETRY_READY",
       "recovery_detail": "Manifest and public URL still absent after spaced checks; identical source bytes may be retried in a later upload slot"
-    },
-    "subahibi-psvita": {
-      "version": "1.2.2",
-      "source_url": "https://github.com/haskou/subahibi-psvita/releases/download/v1.2.2/Subahibi.vpk",
-      "archive_identifier": "psvitaalive-subahibi-psvita",
-      "filename": "subahibi-psvita v1.2.2.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-17T19:52:30+00:00",
-      "size_bytes": 44274539,
-      "title_id": "SHBI00001",
-      "sha256": "1aa8d701c51a2a8aec32cb30b181c344262fe614a71c7dd2f43b13635a65cdc4",
-      "md5": "5f3a28f0c11b93a3e8a2038782774945",
-      "reconcile_checks": 0,
-      "retry_uploads": 0,
-      "last_checked_at": "2026-12-17T19:54:33+00:00"
     }
   },
   "superseded": {
@@ -161,14 +146,6 @@
     }
   },
   "deferred": [
-    {
-      "app_id": "modernflow",
-      "version": "0.5.4",
-      "source_url": "https://github.com/Eurycake/Modernflow/releases/download/v0.5.4/modernflow_v0.5.4.vpk",
-      "queued_at": "2026-12-17T19:52:20+00:00",
-      "last_deferred_at": "2026-12-17T19:52:20+00:00",
-      "last_status": "VERIFYING"
-    },
     {
       "app_id": "subahibi-psvita",
       "version": "1.2.2",
