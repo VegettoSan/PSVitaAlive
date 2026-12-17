@@ -35,7 +35,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/zerovita/e042850ae511aa873bedaec17c85de4cbecfb80e170f95050faf26dfae47310a.png": "shot_02.png"
   },
   "attempted": [
-    "zerovita v0.1.0.vpk"
+    "zerovita v0.1.0.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-17T05:47:25+00:00",
