@@ -88,6 +88,55 @@
     ]
   },
   {
+    "id": "kotor",
+    "tid": "KOTR00001",
+    "n": "KOTOR",
+    "d": "Star Wars: Knights of the Old Republic on the PlayStation Vita.",
+    "ld": "A native Vita port of the Android release of KOTOR, built with the so-loader technique: rather than reimplementing the game, the loader loads Aspyr's own ARM libraries straight from your copy of the Android build, resolves everything they import against Vita equivalents, and hands control to the game's real entry point. Graphics run through vitaGL, with a from-scratch FMOD audio implementation over sceAudiodec and sceAudioOut underneath.\n\n- PsVitaAlive -",
+    "aids": [
+      "scoobydouche"
+    ],
+    "cid": "ports",
+    "sids": [
+      "action",
+      "adventure",
+      "strategy"
+    ],
+    "v": "0.5.3",
+    "vd": "2026-12-16",
+    "req": "- A Vita or PS TV on firmware that can run HENkaku / taiHEN\n- kubridge.skprx installed as a taiHEN plugin\n- libshacccg.suprx in ur0:data/ — the runtime shader compiler. Use this installer if you don't have it. Without it the game hangs on a black screen at the first shader compile, with no error message.\n- Roughly 2.7 GB free on ux0:",
+    "sz": 2793759,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/ScoobyDouche/VitaKotor/releases/download/v0.5.3/KOTOR.vpk",
+        "sz": 2793759,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/VitaKotor/Game%20Files.zip",
+        "sz": 2576980378,
+        "xp": "ux0:data/",
+        "ips": [
+          "kotor"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/ScoobyDouche/VitaKotor"
+      }
+    ],
+    "ic": "https://archive.org/download/VitaKotor/icon0.png",
+    "ss": [
+      "https://archive.org/download/VitaKotor/shot0.png"
+    ]
+  },
+  {
     "id": "linuxonvita",
     "tid": "LNXONVITA",
     "n": "LinuxOnVita",
@@ -4844,7 +4893,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/germanalvarez15/nfsmw-vita/releases/download/1.7.1-beta1/nfsmw.vpk",
+        "u": "https://archive.org/download/nfsmw-vita/nfs-most-wanted%20v1.7.1-beta1.vpk",
         "sz": 4802268,
         "rec": true
       },
@@ -12587,55 +12636,6 @@
         "u": "https://archive.org/download/psvitaalive-hometidy-vita/hometidy-vita%20v1.0.4.vpk",
         "rec": true
       }
-    ]
-  },
-  {
-    "id": "kotor",
-    "tid": "KOTR00001",
-    "n": "KOTOR",
-    "d": "Star Wars: Knights of the Old Republic on the PlayStation Vita.",
-    "ld": "A native Vita port of the Android release of KOTOR, built with the so-loader technique: rather than reimplementing the game, the loader loads Aspyr's own ARM libraries straight from your copy of the Android build, resolves everything they import against Vita equivalents, and hands control to the game's real entry point. Graphics run through vitaGL, with a from-scratch FMOD audio implementation over sceAudiodec and sceAudioOut underneath.\n\n- PsVitaAlive -",
-    "aids": [
-      "scoobydouche"
-    ],
-    "cid": "ports",
-    "sids": [
-      "action",
-      "adventure",
-      "strategy"
-    ],
-    "v": "0.5.2",
-    "vd": "2026-11-20",
-    "req": "- A Vita or PS TV on firmware that can run HENkaku / taiHEN\n- kubridge.skprx installed as a taiHEN plugin\n- libshacccg.suprx in ur0:data/ — the runtime shader compiler. Use this installer if you don't have it. Without it the game hangs on a black screen at the first shader compile, with no error message.\n- Roughly 2.7 GB free on ux0:",
-    "sz": 2759766,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/VitaKotor/kotor%20v0.5.2.vpk",
-        "sz": 2759766,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/VitaKotor/Game%20Files.zip",
-        "sz": 2576980378,
-        "xp": "ux0:data/",
-        "ips": [
-          "kotor"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/ScoobyDouche/VitaKotor"
-      }
-    ],
-    "ic": "https://archive.org/download/VitaKotor/icon0.png",
-    "ss": [
-      "https://archive.org/download/VitaKotor/shot0.png"
     ]
   },
   {
