@@ -1,0 +1,40 @@
+{
+  "id": "bully-vitamodmenu",
+  "tid": "BMMI00001",
+  "n": "Bully Mod Menu",
+  "d": "An in-game mod menu for the PS Vita port of Bully: Anniversary Edition: fast travel, weapons, cars, cheats, unlocks, fighting styles, a money multiplier, time and weather, plus a minimap with the real town map, waypoints with directions on the map, and car stealing.",
+  "ld": "An in-game mod menu for the PS Vita port of **Bully: Anniversary Edition**: fast travel, weapons, cars, cheats, unlocks, fighting styles, a money multiplier, time and weather, plus a minimap with the real town map, waypoints with directions on the map, and car stealing. Hold **D-pad Down** in free roam to open it.",
+  "aids": [
+    "dustinbeckford"
+  ],
+  "cid": "plugins",
+  "sids": [
+    "other"
+  ],
+  "req": "- This repository contains no game files. The installer builds what it needs from your own copy of the game.\n- You need a PS Vita with HENkaku/Ensō, taiHEN and VitaShell, and the Bully Vita port with its game data in\n- opacity. The overlay plugin corrects that when the game starts; nothing needs to be switched on.\n- Settings: the same way back. string.format(\"BM?k\", place) goes through the library's sprintf pointer, where the plugin answers with a",
+  "st": "Archive",
+  "v": "1.2",
+  "vd": "2026-12-17",
+  "sz": 97300,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bully-vitamodmenu/88f896a5d2ca8ebf671f0bf410ddd1c27dbdf41146ecc6ceafaf4ccfd139eddb.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bully-vitamodmenu/88f896a5d2ca8ebf671f0bf410ddd1c27dbdf41146ecc6ceafaf4ccfd139eddb.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1497130710",
+  "su": "https://github.com/dustinbeckford/bully-vitamodmenu",
+  "rp": "https://github.com/dustinbeckford/bully-vitamodmenu/releases/tag/v1.2",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/dustinbeckford/bully-vitamodmenu"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/dustinbeckford/bully-vitamodmenu/releases/download/v1.2/BullyModMenu.vpk",
+      "rec": true
+    }
+  ]
+}

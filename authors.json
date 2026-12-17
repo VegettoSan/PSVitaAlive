@@ -3274,6 +3274,21 @@
     "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
   },
   {
+    "id": "dustinbeckford",
+    "n": "Dustin",
+    "b": "Developer",
+    "av": "https://avatars.githubusercontent.com/u/61157341?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/dustinbeckford",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "easyrpg-team",
     "n": "EasyRPG Team",
     "av": "https://github.com/EasyRPG.png",
@@ -8131,6 +8146,21 @@
         "t": "Other",
         "n": "Buscar autor",
         "u": "https://github.com/search?q=Mia&type=users",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
+    "id": "michaeldev9910",
+    "n": "Michael Leguizamon",
+    "b": "Estudiante Full Stack Junior | React · Laravel · PHP · Java · MySQL · Git | 2º DAW en Xtart FP | Buscando prácticas | Valencia",
+    "av": "https://avatars.githubusercontent.com/u/338566214?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/michaeldev9910",
         "rec": true
       }
     ],

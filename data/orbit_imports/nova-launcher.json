@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "app_id": "nova-launcher",
+  "candidate_key": "gh:1496936322",
+  "repo": "michaeldev9910/Nova-Launcher",
+  "tag": "v0.4.4",
+  "sha256": "230a91189931d28cd8d684a8e13497d4391413b6645357368ac0ac04486e5f9c"
+}
