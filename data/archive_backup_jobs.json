@@ -58,6 +58,20 @@
       "reconcile_checks": 0,
       "retry_uploads": 0,
       "last_checked_at": "2026-12-17T19:54:33+00:00"
+    },
+    "horizon-launcher": {
+      "version": "0.8.9",
+      "source_url": "https://github.com/iamkuper/horizon-launcher/releases/download/v0.8.9/Horizon.vpk",
+      "archive_identifier": "psvitaalive-horizon-launcher",
+      "filename": "horizon-launcher v0.8.9.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-17T23:58:12+00:00",
+      "size_bytes": 4870407,
+      "title_id": "VLCH00001",
+      "sha256": "783d705b52679a031d3742d2f046a9a95a4afb9268ecb63721a8cea44fbe1bfd",
+      "md5": "f1954779ca2d82d92c4c4ba47d7e8d67",
+      "reconcile_checks": 0,
+      "retry_uploads": 0
     }
   },
   "superseded": {
