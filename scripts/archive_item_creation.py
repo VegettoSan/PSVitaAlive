@@ -362,6 +362,9 @@ def select_destination(app_id, owner, *, title_id, fetch=lookup, search=None, un
                 free.append(candidate)
             continue
         if item_owned_by_account(md, owner)[0]:
+            if same_package is not None and same_package(candidate, md):
+                print(f"Archive discovery: {candidate} contains the requested Title ID; reusing owned item", flush=True)
+                return candidate
             raise Deferred("PENDING_MANUAL", f"Existing own candidate: {candidate}")
         uploader = md.get("metadata", {}).get("uploader")
         if not isinstance(uploader, str) or not uploader.strip():
