@@ -36,7 +36,8 @@
   },
   "attempted": [
     "granny-smith v0.1.0-preview.vpk",
-    "icon0.png"
+    "icon0.png",
+    "shot_01.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-17T18:32:40+00:00",
