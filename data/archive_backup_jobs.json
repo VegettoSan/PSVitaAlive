@@ -76,20 +76,6 @@
       "reconcile_checks": 2,
       "recovery_status": "VERIFYING",
       "recovery_detail": "Archive.org VPK public download unavailable"
-    },
-    "pijava-vita": {
-      "version": "0.88",
-      "source_url": "https://github.com/KoWming/PiJava-Vita/releases/download/v0.88/PiJava-Vita-v0.88.vpk",
-      "archive_identifier": "psvitaalive-pijava-vita",
-      "filename": "pijava-vita v0.88.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-17T13:03:12+00:00",
-      "size_bytes": 10023975,
-      "title_id": "PJAV00001",
-      "sha256": "66697926cb976823b9446e8f7837d79e21632f486b9ee6ad00fe070b12211b31",
-      "md5": "35f2a303e90b584540d19a0b6e4017cd",
-      "reconcile_checks": 0,
-      "retry_uploads": 0
     }
   },
   "superseded": {
