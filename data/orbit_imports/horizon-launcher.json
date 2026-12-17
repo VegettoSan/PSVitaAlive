@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "app_id": "horizon-launcher",
+  "candidate_key": "gh:1499473143",
+  "repo": "iamkuper/horizon-launcher",
+  "tag": "v0.8.5",
+  "sha256": "cfe14cf274965a00ea93bbe340d469d47eb9351e2650ff49fa79e5608bf05491"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "atlas-vita",
+  "tid": "ATLSVITA1",
+  "n": "Atlas Vita",
+  "d": "Atlas Vita is a PS Vita homebrew app based on TropHAXSE.",
+  "ld": "Atlas Vita is a PS Vita homebrew app based on TropHAXSE.",
+  "aids": [
+    "pauloxzak"
+  ],
+  "cid": "development",
+  "sids": [
+    "other"
+  ],
+  "req": "- The kernel component uses firmware-specific internal offsets and privileged interfaces inherited from the upstream project. Compatibility and runtime behavior have not yet been validated for this Atlas package.",
+  "st": "Archive",
+  "v": "1.0",
+  "vd": "2026-12-17",
+  "sz": 2176717,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/atlas-vita/1fadeb6fbb2cc9783a2fa2122e0e1a583e21fbce65f52e36bed5ce1d5925005f.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/atlas-vita/3e5ea0390c2c863880e9be19128bfda75703ab7c8ca8bf637ee7c5c193fdd3e9.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1500017267",
+  "su": "https://github.com/Pauloxzak/atlas-vita",
+  "rp": "https://github.com/Pauloxzak/atlas-vita/releases/tag/v1.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/Pauloxzak/atlas-vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/Pauloxzak/atlas-vita/releases/download/v1.0/AtlasVita.vpk",
+      "rec": true
+    }
+  ]
+}

@@ -918,6 +918,21 @@
     "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
   },
   {
+    "id": "archuserdesu",
+    "n": "ArchUserDesu",
+    "b": "Developer",
+    "av": "https://avatars.githubusercontent.com/u/236656926?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/ArchUserDesu",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "arfatnaik0",
     "n": "Arfatnaik0",
     "av": "https://avatars.githubusercontent.com/u/174252222?v=4",
@@ -972,6 +987,21 @@
         "t": "Other",
         "n": "Buscar autor",
         "u": "https://github.com/search?q=Arkanite&type=users",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
+    "id": "arterious",
+    "n": "Arterious",
+    "b": "Developer",
+    "av": "https://avatars.githubusercontent.com/u/360039234?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Arterious",
         "rec": true
       }
     ],
@@ -5250,6 +5280,21 @@
     "ic": "https://github.com/unveroleone.png"
   },
   {
+    "id": "iamkuper",
+    "n": "iamkuper",
+    "b": "Developer",
+    "av": "https://avatars.githubusercontent.com/u/3396921?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/iamkuper",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "ianfrombailey",
     "n": "Ian Garnett",
     "av": "https://avatars.githubusercontent.com/u/343399067?v=4",
@@ -6028,6 +6073,21 @@
         "t": "GitHub",
         "n": "GitHub",
         "u": "https://github.com/joshaxey",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
+    "id": "pauloxzak",
+    "n": "João Paulo Leandro Teodoro Luz",
+    "b": "Developer",
+    "av": "https://avatars.githubusercontent.com/u/8161560?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Pauloxzak",
         "rec": true
       }
     ],

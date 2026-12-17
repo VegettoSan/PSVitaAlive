@@ -1,0 +1,41 @@
+{
+  "id": "zerovita",
+  "tid": "DSDSZT003",
+  "n": "ZeroVita",
+  "d": "ZeroTier background client for PS Vita",
+  "ld": "ZeroTier for PS Vita. Join a network from LiveArea and leave the connection running in a background service while you use other apps.",
+  "aids": [
+    "archuserdesu"
+  ],
+  "cid": "plugins",
+  "sids": [
+    "display"
+  ],
+  "req": "- After a reboot, opening ZeroVita starts the saved network again unless you previously chose Disconnect. ZeroVita uses a user-mode background application and needs no taiHEN plugin. The Vita must stay powered on, and manually putting it to sleep pauses networking. The app uses libzt's userspace networking stack. To reach a separately installed VitaAgentBridge, connect your client to the Vita's ZeroTier IPv4 address on TCP port 1348 with your existing Bridge token.",
+  "st": "Archive",
+  "v": "0.1.0",
+  "vd": "2026-12-17",
+  "sz": 1356626,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/zerovita/3e49fcc6854b65bcd51247d61dcc784e72f598c4e7ab7b58e4c061f1fcb56c0c.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/zerovita/fb51d701ecb3cb69f110543128a5815dfcf60d57c0fb7c238a0b534335f29f3b.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/zerovita/e042850ae511aa873bedaec17c85de4cbecfb80e170f95050faf26dfae47310a.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1500077335",
+  "su": "https://github.com/ArchUserDesu/ZeroVita",
+  "rp": "https://github.com/ArchUserDesu/ZeroVita/releases/tag/v0.1.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/ArchUserDesu/ZeroVita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/ArchUserDesu/ZeroVita/releases/download/v0.1.0/ZeroVita.vpk",
+      "rec": true
+    }
+  ]
+}

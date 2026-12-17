@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "app_id": "autobootconf",
+  "candidate_key": "gh:92431965",
+  "repo": "DavisDev/AutobootConf",
+  "tag": "1.20",
+  "sha256": "846ee3f68fd1ac489b60c6143b7f54dddd9d2ecdd8200f24103de521cae7e268"
+}

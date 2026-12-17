@@ -1,0 +1,40 @@
+{
+  "id": "adrenalinestates",
+  "tid": "ADRSTAMGR",
+  "n": "Adrenaline States Manager",
+  "d": "Adrenaline States Manager.",
+  "ld": "Adrenaline States Manager.",
+  "aids": [
+    "davisdev"
+  ],
+  "cid": "utilities",
+  "sids": [
+    "other"
+  ],
+  "req": "- no data",
+  "st": "Legacy",
+  "v": "1.20",
+  "vd": "2018-03-11",
+  "sz": 2745413,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/adrenalinestates/40d8df8f57d3bd83ffac44ea056bd22bd60a76182915c78577f4925ba07d8bdf.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/adrenalinestates/954cdd2a678ab4858799bbc0f65711c5ae883930dd9b869de8ff1a30bd9f5570.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:92958808",
+  "su": "https://github.com/DavisDev/AdrenalineStates",
+  "rp": "https://github.com/DavisDev/AdrenalineStates/releases/tag/1.20",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/DavisDev/AdrenalineStates"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/DavisDev/AdrenalineStates/releases/download/1.20/AdrenalineStates.vpk",
+      "rec": true
+    }
+  ]
+}

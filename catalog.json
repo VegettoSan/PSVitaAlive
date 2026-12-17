@@ -84,6 +84,171 @@
     "cl": "v2.0.1 hotfix (ALICE1001, APP_VER=02.01): fixes PS Vita hardware audio crackling/static by triple-buffering sceAudioOutOutput DMA buffers with clean suspend/shutdown drain. Builds on the v2.0 native SCE GXM rewrite replacing the v1.x Looking Glass Rust port (ALICELG01): native 960 × 544 up to 60 FPS with live 60/30 FPS toggle, ~3–4 s map loads, zero libshacccg.suprx requirement, hardware gamma, real-time mirrors/portals, native PS Vita auto-updater, Select-triggered 36-map Level & Difficulty Selector, and 7 verified languages/dubs (EN, FR, DE, ES, NL, official JP with native j00font–j16font subtitles, and RU SoftClub Cheshire28) plus community fansub support."
   },
   {
+    "id": "atlas-vita",
+    "tid": "ATLSVITA1",
+    "n": "Atlas Vita",
+    "d": "Atlas Vita is a PS Vita homebrew app based on TropHAXSE.",
+    "ld": "Atlas Vita is a PS Vita homebrew app based on TropHAXSE.",
+    "aids": [
+      "pauloxzak"
+    ],
+    "cid": "development",
+    "sids": [
+      "other"
+    ],
+    "req": "- The kernel component uses firmware-specific internal offsets and privileged interfaces inherited from the upstream project. Compatibility and runtime behavior have not yet been validated for this Atlas package.",
+    "st": "Archive",
+    "v": "1.0",
+    "vd": "2026-12-17",
+    "sz": 2176717,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/atlas-vita/1fadeb6fbb2cc9783a2fa2122e0e1a583e21fbce65f52e36bed5ce1d5925005f.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/atlas-vita/3e5ea0390c2c863880e9be19128bfda75703ab7c8ca8bf637ee7c5c193fdd3e9.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1500017267",
+    "su": "https://github.com/Pauloxzak/atlas-vita",
+    "rp": "https://github.com/Pauloxzak/atlas-vita/releases/tag/v1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Pauloxzak/atlas-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Pauloxzak/atlas-vita/releases/download/v1.0/AtlasVita.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "horizon-launcher",
+    "tid": "VLCH00001",
+    "n": "Horizon",
+    "d": "Horizon is a custom PS Vita launcher featuring a unified game library, homebrew store, background downloads, automatic updates, and built-in FTP.",
+    "ld": "A custom launcher for PlayStation Vita with a unified library, a homebrew store, and background package management.",
+    "aids": [
+      "iamkuper"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "homebrew-store"
+    ],
+    "req": "- If game data was not extracted, the Install button repeats the extraction.",
+    "st": "Archive",
+    "v": "0.8.5",
+    "vd": "2026-12-17",
+    "sz": 3828078,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/horizon-launcher/653e74bf40588dee5fd1d09094fea1df64ba4f282e64f422ec7218cf5f74a8cd.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/horizon-launcher/4ec0d375a3d3b3d4fb638012ea1627f3154aedec4813869dbba9450dfc915954.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/horizon-launcher/e26ea7e0768c84eda006008c730abe0577a43c9b3e97169cfee5a3806a57598e.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/horizon-launcher/3e56be022ed38c4632da7d3940d629326c6c5e0fa6375bc6afe7f6c5f9ecf071.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/horizon-launcher/6c1c1aba30b6704125e9d3872bed0f5d44818b8f83178fad687244a5362cf366.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/horizon-launcher/f62859f9c92a9d26e7ce1a89348dcd20e586b7558e8c356dfe9179198c72fce1.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1499473143",
+    "su": "https://github.com/iamkuper/horizon-launcher",
+    "rp": "https://github.com/iamkuper/horizon-launcher/releases/tag/v0.8.5",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/iamkuper/horizon-launcher"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/iamkuper/horizon-launcher/releases/download/v0.8.5/Horizon.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "vitaluna",
+    "tid": "VLUN00001",
+    "n": "VitaLuna",
+    "d": "Unofficial Amazon Luna cloud gaming client for the PS Vita (pre-alpha)",
+    "ld": "VitaLuna is my unofficial Amazon Luna client for the PS Vita. It signs in with a code on your phone, lists your Luna games, and streams them to the Vita over WebRTC with the Vita's hardware H.264 decoder doing the heavy lifting.",
+    "aids": [
+      "arterious"
+    ],
+    "cid": "networking",
+    "sids": [
+      "client"
+    ],
+    "req": "- A PS Vita on HENkaku or Ensō\n- Decent 2.4 GHz Wi-Fi. The Vita doesn't do 5 GHz, so being close to the router makes a real difference\n- To upgrade, install the new VPK over the old one. Settings and logs live in ux0:data/VitaLuna/.\n- Login lives in memory by default. Close the app and it's gone. Saved login is opt-in, needs a hold-to-confirm, and stores only an AES-256-GCM encrypted refresh token. The key is kept in the Vita's Safe Memory, never in a file. If that storage fails, it refuses to save rather than falling back to plaintext.",
+    "st": "Archive",
+    "v": "0.63-preview",
+    "vd": "2026-12-17",
+    "sz": 3556081,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitaluna/68d944b47f8e47b67031b5370f507671547ffd5479525953eec4bcfaff2f5e49.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitaluna/693c910cc076a0fcc2f95a8f0df38b2a9fa8658aa1800069c70f55f01ab0480a.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1499461770",
+    "su": "https://github.com/Arterious/VitaLuna",
+    "rp": "https://github.com/Arterious/VitaLuna/releases/tag/v0.63",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Arterious/VitaLuna"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Arterious/VitaLuna/releases/download/v0.63/VitaLuna.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "zerovita",
+    "tid": "DSDSZT003",
+    "n": "ZeroVita",
+    "d": "ZeroTier background client for PS Vita",
+    "ld": "ZeroTier for PS Vita. Join a network from LiveArea and leave the connection running in a background service while you use other apps.",
+    "aids": [
+      "archuserdesu"
+    ],
+    "cid": "plugins",
+    "sids": [
+      "display"
+    ],
+    "req": "- After a reboot, opening ZeroVita starts the saved network again unless you previously chose Disconnect. ZeroVita uses a user-mode background application and needs no taiHEN plugin. The Vita must stay powered on, and manually putting it to sleep pauses networking. The app uses libzt's userspace networking stack. To reach a separately installed VitaAgentBridge, connect your client to the Vita's ZeroTier IPv4 address on TCP port 1348 with your existing Bridge token.",
+    "st": "Archive",
+    "v": "0.1.0",
+    "vd": "2026-12-17",
+    "sz": 1356626,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/zerovita/3e49fcc6854b65bcd51247d61dcc784e72f598c4e7ab7b58e4c061f1fcb56c0c.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/zerovita/fb51d701ecb3cb69f110543128a5815dfcf60d57c0fb7c238a0b534335f29f3b.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/zerovita/e042850ae511aa873bedaec17c85de4cbecfb80e170f95050faf26dfae47310a.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1500077335",
+    "su": "https://github.com/ArchUserDesu/ZeroVita",
+    "rp": "https://github.com/ArchUserDesu/ZeroVita/releases/tag/v0.1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/ArchUserDesu/ZeroVita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/ArchUserDesu/ZeroVita/releases/download/v0.1.0/ZeroVita.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "asphalt-5",
     "tid": "ASPHALT05",
     "n": "Asphalt 5",
@@ -72860,6 +73025,46 @@
     "ua": "2026-08-13T15:34:48.666846+00:00"
   },
   {
+    "id": "adrenalinestates",
+    "tid": "ADRSTAMGR",
+    "n": "Adrenaline States Manager",
+    "d": "Adrenaline States Manager.",
+    "ld": "Adrenaline States Manager.",
+    "aids": [
+      "davisdev"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "other"
+    ],
+    "req": "- no data",
+    "st": "Legacy",
+    "v": "1.20",
+    "vd": "2018-03-11",
+    "sz": 2745413,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/adrenalinestates/40d8df8f57d3bd83ffac44ea056bd22bd60a76182915c78577f4925ba07d8bdf.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/adrenalinestates/954cdd2a678ab4858799bbc0f65711c5ae883930dd9b869de8ff1a30bd9f5570.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:92958808",
+    "su": "https://github.com/DavisDev/AdrenalineStates",
+    "rp": "https://github.com/DavisDev/AdrenalineStates/releases/tag/1.20",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/DavisDev/AdrenalineStates"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/DavisDev/AdrenalineStates/releases/download/1.20/AdrenalineStates.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "hcl-vita",
     "tid": "HYDCASLAB",
     "n": "HCL-Vita",
@@ -74658,6 +74863,46 @@
     "su": "http://wololo.net/2017/08/14/mltactivator-activate-ps-vita-offline/",
     "rp": "http://wololo.net/2017/08/14/mltactivator-activate-ps-vita-offline/",
     "ua": "2026-08-13T15:34:48.679107+00:00"
+  },
+  {
+    "id": "autobootconf",
+    "tid": "AUTOBOOTC",
+    "n": "Autoboot Config",
+    "d": "Easy Configurator for AutoBoot Plugin.",
+    "ld": "Easy Configurator for AutoBoot Plugin.",
+    "aids": [
+      "davisdev"
+    ],
+    "cid": "plugins",
+    "sids": [
+      "other"
+    ],
+    "req": "- [l]/[r]: Disable/Enable the plugin.\n- Added support to install last version of plugin.\n- Added suport to enable/disable plugin.",
+    "st": "Legacy",
+    "v": "1.20",
+    "vd": "2017-08-13",
+    "sz": 2649539,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/autobootconf/00a0dab1a5ce0cb3dab2759582280fe96e11398d4a27c5756b02709463239eb1.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/autobootconf/03fd8938079dfc7411c3b4238d1f246ffeafb1eaca34f4fa3feb031b6a840d4d.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:92431965",
+    "su": "https://github.com/DavisDev/AutobootConf",
+    "rp": "https://github.com/DavisDev/AutobootConf/releases/tag/1.20",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/DavisDev/AutobootConf"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/DavisDev/AutobootConf/releases/download/1.20/AutobootConf.vpk",
+        "rec": true
+      }
+    ]
   },
   {
     "id": "qrdemo",
