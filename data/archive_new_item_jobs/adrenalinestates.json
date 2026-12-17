@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/adrenalinestates/954cdd2a678ab4858799bbc0f65711c5ae883930dd9b869de8ff1a30bd9f5570.png": "shot_01.png"
   },
   "attempted": [
-    "adrenalinestates v1.20.vpk"
+    "adrenalinestates v1.20.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-17T05:48:13+00:00",
