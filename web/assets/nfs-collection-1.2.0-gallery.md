@@ -14,6 +14,14 @@
 
 ![Visible Games settings](nfs-collection-10-visible-games.jpg)
 
+### Music Setup
+
+![Music Setup](nfs-collection-11-music-setup.jpg)
+
+### Most Wanted Music Controls
+
+![Most Wanted Music Controls](nfs-collection-12-most-wanted-music-controls.jpg)
+
 ## Version 1.1.0
 
 ### Green Eclipse drift wallpaper
