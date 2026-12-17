@@ -177,14 +177,6 @@
   },
   "deferred": [
     {
-      "app_id": "phantasy-star-zero",
-      "version": "0.9.2",
-      "source_url": "https://github.com/kion-dgl/psz-decomp/releases/download/v0.9.2/psz-decomp-v0.9.2-vita.vpk",
-      "queued_at": "2026-12-15T17:26:11+00:00",
-      "last_deferred_at": "2026-12-17T15:00:04+00:00",
-      "last_status": "VERIFYING"
-    },
-    {
       "app_id": "modernflow",
       "version": "0.5.4",
       "source_url": "https://github.com/Eurycake/Modernflow/releases/download/v0.5.4/modernflow_v0.5.4.vpk",
