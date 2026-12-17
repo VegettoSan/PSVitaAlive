@@ -24,7 +24,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/Anezium/American-McGees-Alice-PSVita-Port/releases/download/v2.0.2/AmericanMcGeesAlice.vpk",
+      "u": "https://archive.org/download/psvitaalive-american-mcgees-alice-alice1001/american-mcgees-alice%20v2.0.2.vpk",
       "sz": 4719446,
       "rec": true
     },
@@ -69,13 +69,13 @@
       "u": "https://github.com/Anezium/American-McGees-Alice-PSVita-Port/issues"
     }
   ],
-  "ic": "https://raw.githubusercontent.com/Anezium/American-McGees-Alice-PSVita-Port/main/media/livearea-icon.png",
+  "ic": "https://archive.org/download/psvitaalive-american-mcgees-alice-alice1001/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/Anezium/American-McGees-Alice-PSVita-Port/main/media/screenshot-01-fortress-of-doors.png",
-    "https://raw.githubusercontent.com/Anezium/American-McGees-Alice-PSVita-Port/main/media/screenshot-03-about-face-mirror.png",
-    "https://raw.githubusercontent.com/Anezium/American-McGees-Alice-PSVita-Port/main/media/screenshot-04-royal-grounds-combat.png",
-    "https://raw.githubusercontent.com/Anezium/American-McGees-Alice-PSVita-Port/main/media/screenshot-05-pool-of-tears.png",
-    "https://raw.githubusercontent.com/Anezium/American-McGees-Alice-PSVita-Port/main/media/screenshot-06-level-select.png"
+    "https://archive.org/download/psvitaalive-american-mcgees-alice-alice1001/shot_01.png",
+    "https://archive.org/download/psvitaalive-american-mcgees-alice-alice1001/shot_02.png",
+    "https://archive.org/download/psvitaalive-american-mcgees-alice-alice1001/shot_03.png",
+    "https://archive.org/download/psvitaalive-american-mcgees-alice-alice1001/shot_04.png",
+    "https://archive.org/download/psvitaalive-american-mcgees-alice-alice1001/shot_05.png"
   ],
   "sn": "GitHub",
   "su": "https://github.com/Anezium/American-McGees-Alice-PSVita-Port",
