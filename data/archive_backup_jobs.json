@@ -45,6 +45,20 @@
       "recovery_status": "VERIFYING",
       "recovery_detail": "Identical checkpoint bytes re-uploaded after spaced absence checks",
       "retry_uploads": 1
+    },
+    "modernflow": {
+      "version": "0.5.4",
+      "source_url": "https://github.com/Eurycake/Modernflow/releases/download/v0.5.4/modernflow_v0.5.4.vpk",
+      "archive_identifier": "psvitaalive-modernflow",
+      "filename": "modernflow v0.5.4.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-17T19:51:01+00:00",
+      "size_bytes": 15294881,
+      "title_id": "MODFLWC01",
+      "sha256": "f0a45944f3155bdb97f9a7ed19d6b707029fb33b9adaad23c223a796b703d654",
+      "md5": "f479ec7f6be7b10488cf3c783ea511d2",
+      "reconcile_checks": 0,
+      "retry_uploads": 0
     }
   },
   "superseded": {
