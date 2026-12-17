@@ -1,0 +1,50 @@
+{
+  "app_id": "autobootconf",
+  "identifier": "psvitaalive-autobootconf",
+  "source_url": "https://github.com/DavisDev/AutobootConf/releases/download/1.20/AutobootConf.vpk",
+  "files": {
+    "autobootconf v1.20.vpk": {
+      "size": 2649539,
+      "md5": "8c913af001ae593222d85c2ec04f933b",
+      "sha256": "846ee3f68fd1ac489b60c6143b7f54dddd9d2ecdd8200f24103de521cae7e268"
+    },
+    "icon0.png": {
+      "size": 3086,
+      "md5": "4e2e79b72da9ba0385b62e676fadd8b1",
+      "sha256": "00a0dab1a5ce0cb3dab2759582280fe96e11398d4a27c5756b02709463239eb1"
+    },
+    "shot_01.png": {
+      "size": 186641,
+      "md5": "bc9b4a21ce3da15ab06a3e2da66970ce",
+      "sha256": "03fd8938079dfc7411c3b4238d1f246ffeafb1eaca34f4fa3feb031b6a840d4d"
+    },
+    "SOURCES.txt": {
+      "size": 649,
+      "md5": "0c4737d59a2d344de61f9b1d21c69a77",
+      "sha256": "6d4b78fd207c090c2a0a3fc5af79ca1d3b7fa31d02c5ec5ffbc9f53741901751"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/autobootconf/00a0dab1a5ce0cb3dab2759582280fe96e11398d4a27c5756b02709463239eb1.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/autobootconf/03fd8938079dfc7411c3b4238d1f246ffeafb1eaca34f4fa3feb031b6a840d4d.png": "shot_01.png"
+  },
+  "attempted": [
+    "autobootconf v1.20.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-17T05:51:02+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "AUTOBOOTC",
+    "name": "Autoboot Config",
+    "search_title": "Autoboot Config",
+    "version": "1.20",
+    "repo": "DavisDev/AutobootConf",
+    "tag": "1.20",
+    "asset": "AutobootConf.vpk",
+    "url": "https://github.com/DavisDev/AutobootConf/releases/download/1.20/AutobootConf.vpk",
+    "size": 2649539,
+    "sha256": "846ee3f68fd1ac489b60c6143b7f54dddd9d2ecdd8200f24103de521cae7e268",
+    "creator": "DavisDev"
+  }
+}
