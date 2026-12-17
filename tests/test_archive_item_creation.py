@@ -191,7 +191,7 @@ class CreationTests(unittest.TestCase):
             (root / "apps").mkdir()
             (root / "apps" / "amnesia.json").write_text(json.dumps(other), encoding="utf-8")
             def verify_other(identifier, entries, title_id):
-                return (title_id == "AMNE00001"
+                return (title_id == "amne00001"
                         and {entry["name"] for entry in entries} == {
                             "Amnesia-Vita-01.50.vpk", "Amnesia-Vita-01.00.vpk"})
             unrelated = a.catalog_search_exclusions(root, app, verify_other_vpks=verify_other)
