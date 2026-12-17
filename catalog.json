@@ -16,17 +16,17 @@
       "horror",
       "source-port"
     ],
-    "v": "2.0.1",
+    "v": "2.0.2",
     "vd": "2026-12-17",
     "req": "Requires the 2011 PC edition files of American McGee's Alice. Install the VPK and choose ONE of the two identical Multi-7 servers (or stage from your own PC copy using vita/stage_data.py). No libshacccg.suprx, vitaGL, or vitaShaRK required. Allow ~2.5 GB free on ux0: when downloading and extracting psv-Alice1-data.zip (1.14 GiB) on the Vita. For manual installation, extract psv-Alice1-data.zip directly into ux0:data/ so ux0:data/Alice1/base/pak0.pk3 exists. Optional language/dub packs live in ux0:data/Alice1/base/loc/ and are selectable under Options > Game > Language (or Auto). Accept the VitaShell extended permissions prompt when installing the VPK (used by the optional native auto-updater). Installs separately from legacy Looking Glass builds (ALICELG01 / ux0:data/alice/); saves live in ux0:data/Alice1/save/. Back up ux0:data/Alice1/save/ before removing game data.",
-    "sz": 4714544,
+    "sz": 4719446,
     "st": "Verified",
     "l": [
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Anezium/American-McGees-Alice-PSVita-Port/releases/download/v2.0.1/AmericanMcGeesAlice.vpk",
-        "sz": 4714544,
+        "u": "https://github.com/Anezium/American-McGees-Alice-PSVita-Port/releases/download/v2.0.2/AmericanMcGeesAlice.vpk",
+        "sz": 4719446,
         "rec": true
       },
       {
@@ -138,9 +138,9 @@
     ],
     "req": "- If game data was not extracted, the Install button repeats the extraction.",
     "st": "Archive",
-    "v": "0.8.5",
+    "v": "0.8.8",
     "vd": "2026-12-17",
-    "sz": 3828078,
+    "sz": 4356926,
     "ic": "https://archive.org/download/psvitaalive-horizon-launcher/icon0.png",
     "ss": [
       "https://archive.org/download/psvitaalive-horizon-launcher/shot_01.png",
@@ -162,7 +162,146 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-horizon-launcher/horizon-launcher%20v0.8.5.vpk",
+        "u": "https://github.com/iamkuper/horizon-launcher/releases/download/v0.8.8/Horizon.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "linuxonvita",
+    "tid": "LNXONVITA",
+    "n": "LinuxOnVita",
+    "d": "Linux... on the PS Vita!",
+    "ld": "A complete distribution, automated build environment, and handheld userland for running **Linux 6.12** on hacked PlayStation Vita consoles (HENlo / HENkaku / Ensō 3.60 & 3.65).",
+    "aids": [
+      "devwithzachary"
+    ],
+    "cid": "demos",
+    "sids": [
+      "proof-of-concept"
+    ],
+    "req": "- Recommended (VPK only): Download LinuxOnVita.vpk, install it via VitaShell, and launch LinuxOnVita to automatically deploy ux0:/linux/ and boot Linux.\n- Custom Firmware: Any PS Vita (1000 OLED, 2000 Slim, or PlayStation TV) running 3.60 or 3.65 with HENkaku / Ensō (see vita.hacks.guide (https://vita.hacks.guide)).\n- Open Settings -> HENkaku Settings -> check Enable Unsafe Homebrew [✓]. If unchecked, the loader plugin will fail with error 0x8002D003.\n- Supported Storage (SD2Vita or Internal eMMC):\n- No Sony memory card required! Linux boot files and runtime storage can be installed directly to your SD2Vita (ux0:) or internal system storage (ur0:).\n- Note on Sony Memory Cards: The proprietary Sony memory card interface (MSIF) cannot be detected or accessed by Linux at runtime. You do not need an official Sony memory card to install or boot Linux.\n- > Kernel Plugin Compatibility - Read Before Installing\n- > LinuxOnVita is developed and tested on a PS Vita 1000 (OLED) running 3.65 Ensō with no additional plugins or mods installed. Behaviour on other configurations is not guaranteed.\n- > Several users have reported boot loops on return to VitaOS after running Linux when USB streaming, storage remapping, or other kernel-level plugins are active. Known problematic plugins include:\n- > - VitaUSBStream (and related streaming plugins)\n- > - Any other KERNEL section plugin that hooks USB, storage, or partition remapping\n- > These plugins re-initialise hardware at startup. Because the baremetal loader reconfigures the MSIF memory card controller and USB subsystem directly during Linux boot, some plugins can encounter unexpected hardware state on the return reboot and crash.",
+    "st": "Archive",
+    "v": "2.0.0",
+    "vd": "2026-12-17",
+    "sz": 22197392,
+    "ic": "https://archive.org/download/psvitaalive-linuxonvita/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-linuxonvita/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1380273847",
+    "su": "https://github.com/devwithzachary/LinuxOnVita",
+    "rp": "https://github.com/devwithzachary/LinuxOnVita/releases/tag/1.6.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/devwithzachary/LinuxOnVita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/devwithzachary/LinuxOnVita/releases/download/v2.0.0/LinuxOnVita.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "nfs-carbon",
+    "tid": "NFSCVITA0",
+    "n": "NFS Carbon",
+    "d": "Need for Speed Carbon, on the PS Vita",
+    "ld": "Need for Speed Carbon (PC v1.4) on the PS Vita: static recompilation of your own NFSC.exe with a sceGxm renderer. Unofficial fan port.",
+    "aids": [
+      "swisha33"
+    ],
+    "cid": "ports",
+    "sids": [
+      "racing",
+      "simulation",
+      "source-port"
+    ],
+    "v": "0.8.2",
+    "vd": "2026-12-17",
+    "req": "- PS Vita with HENkaku / Ensō and VitaShell\n- About 5.5 GB free on the memory card\n- CapUnlocker is strongly recommended: it lets the port use the Vita's fourth CPU core.",
+    "sz": 16184734,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Swisha33/NFSCVita/releases/download/v0.8.2/NFSCVita.vpk",
+        "sz": 16184734,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/NFSCVita/Game%20Files%20for%20PSVA.zip",
+        "sz": 4187593114,
+        "xp": "ux0:data/",
+        "ips": [
+          "NFSCVITA"
+        ]
+      },
+      {
+        "t": "Plugin",
+        "n": "CapUnlocker 1.4 (Recommended)",
+        "u": "https://archive.org/download/plugins-ps-vita/CapUnlocker.skprx",
+        "sz": 5222,
+        "xp": "ur0:tai/",
+        "sec": "*KERNEL",
+        "ln": "ur0:tai/CapUnlocker.skprx",
+        "rq": false
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/Swisha33/NFSCVita"
+      }
+    ],
+    "ic": "https://archive.org/download/NFSCVita/icon0.png",
+    "ss": [
+      "https://archive.org/download/NFSCVita/shot0.png"
+    ]
+  },
+  {
+    "id": "pijava-vita",
+    "tid": "PJAV00001",
+    "n": "Pi Java Vita",
+    "d": "Pi Java Vita — 面向 PlayStation Vita 的 J2ME / MIDP 手机游戏模拟器原生中文移植版 (C++17 + 三核 Cortex-A9 SMP + ARMv7 NEON 3D 加速 + vita2d/SceGxm)",
+    "ld": "面向 PlayStation Vita 自制软件环境的原生 C++17 J2ME / MIDP 手机游戏模拟器 移植自上游项目 incuryou/PiJava · 由 AI 辅助完成移植与运行说明编写",
+    "aids": [
+      "kowming"
+    ],
+    "cid": "emulators",
+    "sids": [
+      "java-me"
+    ],
+    "req": "- No Bundled Game ROMs / JARs: Neither this repository nor the automated GitHub Release .vpk packages contain any commercial or copyrighted J2ME game files (.jar / .jad). Copy your legally obtained games to ux0:data/PiJava/games/.",
+    "st": "Archive",
+    "v": "0.88",
+    "vd": "2026-12-17",
+    "sz": 10023975,
+    "ic": "https://archive.org/download/psvitaalive-pijava-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-pijava-vita/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1486581855",
+    "su": "https://github.com/KoWming/PiJava-Vita",
+    "rp": "https://github.com/KoWming/PiJava-Vita/releases/tag/v0.86",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/KoWming/PiJava-Vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/KoWming/PiJava-Vita/releases/download/v0.88/PiJava-Vita-v0.88.vpk",
         "rec": true
       }
     ]
@@ -224,6 +363,46 @@
       "https://archive.org/download/smg-vita/shot0.png",
       "https://archive.org/download/smg-vita/shot.png",
       "https://archive.org/download/smg-vita/shot1.png"
+    ]
+  },
+  {
+    "id": "udraw-gametablet-network-bridge",
+    "tid": "UDRW00001",
+    "n": "uDraw Vita Sender",
+    "d": "Wireless uDraw GameTablet bridge useing Raspberry Pi Pico 2 W, with PC or PS Vita sernders.",
+    "ld": "An open-source project that brings a THQ uDraw GameTablet for PlayStation 3 back to life by using a Raspberry Pi Pico 2 W as a USB HID receiver and either a Windows PC or a PlayStation Vita as the network input device.",
+    "aids": [
+      "chopnautilus"
+    ],
+    "cid": "networking",
+    "sids": [
+      "network-tools"
+    ],
+    "req": "- no data",
+    "st": "Archive",
+    "v": "1.3",
+    "vd": "2026-12-17",
+    "sz": 510502,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/udraw-gametablet-network-bridge/3666f2e980d987736bd5b3cf53a5bd730a771fab4564fc82105fcf2f53b5593e.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/udraw-gametablet-network-bridge/d1c4061a1b77306bf7a4185658f9f950acea3b7aa7b97a5de1fbdce19c1a25b6.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1483188593",
+    "su": "https://github.com/ChopNautilus/uDraw-GameTablet-Network-Bridge",
+    "rp": "https://github.com/ChopNautilus/uDraw-GameTablet-Network-Bridge/releases/tag/v1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/ChopNautilus/uDraw-GameTablet-Network-Bridge"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/ChopNautilus/uDraw-GameTablet-Network-Bridge/releases/download/v1.3/udraw-vita-sender.vpk",
+        "rec": true
+      }
     ]
   },
   {
@@ -485,46 +664,6 @@
     ]
   },
   {
-    "id": "linuxonvita",
-    "tid": "LNXONVITA",
-    "n": "LinuxOnVita",
-    "d": "Linux... on the PS Vita!",
-    "ld": "A complete distribution, automated build environment, and handheld userland for running **Linux 6.12** on hacked PlayStation Vita consoles (HENlo / HENkaku / Ensō 3.60 & 3.65).",
-    "aids": [
-      "devwithzachary"
-    ],
-    "cid": "demos",
-    "sids": [
-      "proof-of-concept"
-    ],
-    "req": "- Recommended (VPK only): Download LinuxOnVita.vpk, install it via VitaShell, and launch LinuxOnVita to automatically deploy ux0:/linux/ and boot Linux.\n- Custom Firmware: Any PS Vita (1000 OLED, 2000 Slim, or PlayStation TV) running 3.60 or 3.65 with HENkaku / Ensō (see vita.hacks.guide (https://vita.hacks.guide)).\n- Open Settings -> HENkaku Settings -> check Enable Unsafe Homebrew [✓]. If unchecked, the loader plugin will fail with error 0x8002D003.\n- Supported Storage (SD2Vita or Internal eMMC):\n- No Sony memory card required! Linux boot files and runtime storage can be installed directly to your SD2Vita (ux0:) or internal system storage (ur0:).\n- Note on Sony Memory Cards: The proprietary Sony memory card interface (MSIF) cannot be detected or accessed by Linux at runtime. You do not need an official Sony memory card to install or boot Linux.\n- > Kernel Plugin Compatibility - Read Before Installing\n- > LinuxOnVita is developed and tested on a PS Vita 1000 (OLED) running 3.65 Ensō with no additional plugins or mods installed. Behaviour on other configurations is not guaranteed.\n- > Several users have reported boot loops on return to VitaOS after running Linux when USB streaming, storage remapping, or other kernel-level plugins are active. Known problematic plugins include:\n- > - VitaUSBStream (and related streaming plugins)\n- > - Any other KERNEL section plugin that hooks USB, storage, or partition remapping\n- > These plugins re-initialise hardware at startup. Because the baremetal loader reconfigures the MSIF memory card controller and USB subsystem directly during Linux boot, some plugins can encounter unexpected hardware state on the return reboot and crash.",
-    "st": "Archive",
-    "v": "2.0.0-BETA-6",
-    "vd": "2026-12-16",
-    "sz": 22197541,
-    "ic": "https://archive.org/download/psvitaalive-linuxonvita/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-linuxonvita/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1380273847",
-    "su": "https://github.com/devwithzachary/LinuxOnVita",
-    "rp": "https://github.com/devwithzachary/LinuxOnVita/releases/tag/1.6.0",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/devwithzachary/LinuxOnVita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-linuxonvita/linuxonvita%20v2.0.0-BETA-6.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
     "id": "mkxp-z-vita",
     "tid": "HARDRPG01",
     "n": "HardRPG",
@@ -573,65 +712,6 @@
           "hardrpg/games/PSVitaAlive - EasyRPG TestGame 2000"
         ]
       }
-    ]
-  },
-  {
-    "id": "nfs-carbon",
-    "tid": "NFSCVITA0",
-    "n": "NFS Carbon",
-    "d": "Need for Speed Carbon, on the PS Vita",
-    "ld": "Need for Speed Carbon (PC v1.4) on the PS Vita: static recompilation of your own NFSC.exe with a sceGxm renderer. Unofficial fan port.",
-    "aids": [
-      "swisha33"
-    ],
-    "cid": "ports",
-    "sids": [
-      "racing",
-      "simulation",
-      "source-port"
-    ],
-    "v": "0.8.1",
-    "vd": "2026-12-16",
-    "req": "- PS Vita with HENkaku / Ensō and VitaShell\n- About 5.5 GB free on the memory card\n- CapUnlocker is strongly recommended: it lets the port use the Vita's fourth CPU core.",
-    "sz": 16047381,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/NFSCVita/nfs-carbon%20v0.8.1.vpk",
-        "sz": 16047381,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/NFSCVita/Game%20Files%20for%20PSVA.zip",
-        "sz": 4187593114,
-        "xp": "ux0:data/",
-        "ips": [
-          "NFSCVITA"
-        ]
-      },
-      {
-        "t": "Plugin",
-        "n": "CapUnlocker 1.4 (Recommended)",
-        "u": "https://archive.org/download/plugins-ps-vita/CapUnlocker.skprx",
-        "sz": 5222,
-        "xp": "ur0:tai/",
-        "sec": "*KERNEL",
-        "ln": "ur0:tai/CapUnlocker.skprx",
-        "rq": false
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/Swisha33/NFSCVita"
-      }
-    ],
-    "ic": "https://archive.org/download/NFSCVita/icon0.png",
-    "ss": [
-      "https://archive.org/download/NFSCVita/shot0.png"
     ]
   },
   {
@@ -6526,46 +6606,6 @@
     ]
   },
   {
-    "id": "pijava-vita",
-    "tid": "PJAV00001",
-    "n": "Pi Java Vita",
-    "d": "Pi Java Vita — 面向 PlayStation Vita 的 J2ME / MIDP 手机游戏模拟器原生中文移植版 (C++17 + 三核 Cortex-A9 SMP + ARMv7 NEON 3D 加速 + vita2d/SceGxm)",
-    "ld": "面向 PlayStation Vita 自制软件环境的原生 C++17 J2ME / MIDP 手机游戏模拟器 移植自上游项目 incuryou/PiJava · 由 AI 辅助完成移植与运行说明编写",
-    "aids": [
-      "kowming"
-    ],
-    "cid": "emulators",
-    "sids": [
-      "java-me"
-    ],
-    "req": "- No Bundled Game ROMs / JARs: Neither this repository nor the automated GitHub Release .vpk packages contain any commercial or copyrighted J2ME game files (.jar / .jad). Copy your legally obtained games to ux0:data/PiJava/games/.",
-    "st": "Archive",
-    "v": "0.86",
-    "vd": "2026-12-07",
-    "sz": 9773631,
-    "ic": "https://archive.org/download/psvitaalive-pijava-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-pijava-vita/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1486581855",
-    "su": "https://github.com/KoWming/PiJava-Vita",
-    "rp": "https://github.com/KoWming/PiJava-Vita/releases/tag/v0.86",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/KoWming/PiJava-Vita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-pijava-vita/pijava-vita%20v0.86.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
     "id": "prince-of-persia-classic",
     "tid": "POPC00001",
     "n": "Prince of Persia Classic",
@@ -8361,46 +8401,6 @@
     ],
     "ss": [
       "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/thepurplechat/catalog-pic0.jpg"
-    ]
-  },
-  {
-    "id": "udraw-gametablet-network-bridge",
-    "tid": "UDRW00001",
-    "n": "uDraw Vita Sender",
-    "d": "Wireless uDraw GameTablet bridge useing Raspberry Pi Pico 2 W, with PC or PS Vita sernders.",
-    "ld": "An open-source project that brings a THQ uDraw GameTablet for PlayStation 3 back to life by using a Raspberry Pi Pico 2 W as a USB HID receiver and either a Windows PC or a PlayStation Vita as the network input device.",
-    "aids": [
-      "chopnautilus"
-    ],
-    "cid": "networking",
-    "sids": [
-      "network-tools"
-    ],
-    "req": "- no data",
-    "st": "Archive",
-    "v": "1.0",
-    "vd": "2026-12-04",
-    "sz": 509355,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/udraw-gametablet-network-bridge/3666f2e980d987736bd5b3cf53a5bd730a771fab4564fc82105fcf2f53b5593e.png",
-    "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/udraw-gametablet-network-bridge/d1c4061a1b77306bf7a4185658f9f950acea3b7aa7b97a5de1fbdce19c1a25b6.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1483188593",
-    "su": "https://github.com/ChopNautilus/uDraw-GameTablet-Network-Bridge",
-    "rp": "https://github.com/ChopNautilus/uDraw-GameTablet-Network-Bridge/releases/tag/v1.0",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/ChopNautilus/uDraw-GameTablet-Network-Bridge"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://github.com/ChopNautilus/uDraw-GameTablet-Network-Bridge/releases/download/v1.0/uDraw-Vita-Sender-v1.0.vpk",
-        "rec": true
-      }
     ]
   },
   {
