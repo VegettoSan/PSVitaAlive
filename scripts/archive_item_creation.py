@@ -296,11 +296,11 @@ def catalog_search_matches(app, *, verify_vpks=None):
 
 
 def select_destination(app_id, owner, *, title_id, fetch=lookup, search=None, unrelated=None, same_package=None):
-    """Choose a free Title-ID-qualified item; previous names remain lookup-only.
+    """Choose a new destination or reuse one owned item after binary identity verification.
 
-    Legacy identifiers are inspected before a new item is created. An old item
-    owned by this account stops creation so it can be reconciled explicitly
-    instead of silently creating a second copy.
+    Legacy identifiers remain lookup-only. A similar search hit is reused only
+    when every VPK proves the requested embedded Title ID; a different package
+    is ignored, while an unverifiable collision remains under manual review.
     """
     options = identifier_options(app_id, title_id)
     legacy_options = legacy_identifier_options(app_id)
