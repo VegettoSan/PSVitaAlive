@@ -1,0 +1,74 @@
+{
+  "app_id": "horizon-launcher",
+  "identifier": "psvitaalive-horizon-launcher",
+  "source_url": "https://github.com/iamkuper/horizon-launcher/releases/download/v0.8.5/Horizon.vpk",
+  "files": {
+    "horizon-launcher v0.8.5.vpk": {
+      "size": 3828078,
+      "md5": "38c484fb5b0ab9cd43b3d6fa9e4add19",
+      "sha256": "cfe14cf274965a00ea93bbe340d469d47eb9351e2650ff49fa79e5608bf05491"
+    },
+    "icon0.png": {
+      "size": 3841,
+      "md5": "a86d7bf155640e30ac4c0b822366a895",
+      "sha256": "653e74bf40588dee5fd1d09094fea1df64ba4f282e64f422ec7218cf5f74a8cd"
+    },
+    "shot_01.png": {
+      "size": 80001,
+      "md5": "2bd9e5f2280ce6837a02362312be97f1",
+      "sha256": "4ec0d375a3d3b3d4fb638012ea1627f3154aedec4813869dbba9450dfc915954"
+    },
+    "shot_02.png": {
+      "size": 87594,
+      "md5": "7fb5fdd6a60659e12e81cca3fb814d91",
+      "sha256": "e26ea7e0768c84eda006008c730abe0577a43c9b3e97169cfee5a3806a57598e"
+    },
+    "shot_03.png": {
+      "size": 118338,
+      "md5": "b02cbe1eff80b64b37dc64159c45f22c",
+      "sha256": "3e56be022ed38c4632da7d3940d629326c6c5e0fa6375bc6afe7f6c5f9ecf071"
+    },
+    "shot_04.png": {
+      "size": 35950,
+      "md5": "2a09af1bc0488f61e20829a80a2f25cf",
+      "sha256": "6c1c1aba30b6704125e9d3872bed0f5d44818b8f83178fad687244a5362cf366"
+    },
+    "shot_05.png": {
+      "size": 52765,
+      "md5": "1ab67919c5dfaddbb58b3f8b3c2f521c",
+      "sha256": "f62859f9c92a9d26e7ce1a89348dcd20e586b7558e8c356dfe9179198c72fce1"
+    },
+    "SOURCES.txt": {
+      "size": 1350,
+      "md5": "cadd3da1eb3eced91f9fc25a51f23111",
+      "sha256": "2fcb77b5ddfa6464d930ce235dbfe839d96f58d3afd49969018562a5921de83a"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/horizon-launcher/653e74bf40588dee5fd1d09094fea1df64ba4f282e64f422ec7218cf5f74a8cd.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/horizon-launcher/4ec0d375a3d3b3d4fb638012ea1627f3154aedec4813869dbba9450dfc915954.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/horizon-launcher/e26ea7e0768c84eda006008c730abe0577a43c9b3e97169cfee5a3806a57598e.png": "shot_02.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/horizon-launcher/3e56be022ed38c4632da7d3940d629326c6c5e0fa6375bc6afe7f6c5f9ecf071.png": "shot_03.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/horizon-launcher/6c1c1aba30b6704125e9d3872bed0f5d44818b8f83178fad687244a5362cf366.png": "shot_04.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/horizon-launcher/f62859f9c92a9d26e7ce1a89348dcd20e586b7558e8c356dfe9179198c72fce1.png": "shot_05.png"
+  },
+  "attempted": [
+    "horizon-launcher v0.8.5.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-17T05:52:09+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "VLCH00001",
+    "name": "Horizon",
+    "search_title": "Horizon",
+    "version": "0.8.5",
+    "repo": "iamkuper/horizon-launcher",
+    "tag": "v0.8.5",
+    "asset": "Horizon.vpk",
+    "url": "https://github.com/iamkuper/horizon-launcher/releases/download/v0.8.5/Horizon.vpk",
+    "size": 3828078,
+    "sha256": "cfe14cf274965a00ea93bbe340d469d47eb9351e2650ff49fa79e5608bf05491",
+    "creator": "iamkuper"
+  }
+}
