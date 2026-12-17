@@ -1,0 +1,74 @@
+{
+  "app_id": "american-mcgees-alice",
+  "identifier": "psvitaalive-american-mcgees-alice-alice1001",
+  "source_url": "https://github.com/Anezium/American-McGees-Alice-PSVita-Port/releases/download/v2.0.2/AmericanMcGeesAlice.vpk",
+  "files": {
+    "american-mcgees-alice v2.0.2.vpk": {
+      "size": 4719446,
+      "md5": "38ef2a72bb8e1b94cbf13f0a2ff9f151",
+      "sha256": "fadc4a7017b805d18c5b397ea57ec72aeec2f98c5085617c59b1c7a4ea4bc4a7"
+    },
+    "icon0.png": {
+      "size": 14855,
+      "md5": "4b9780a85c4b368551f1a5070479ca0f",
+      "sha256": "8660337978b701aaff95cf75280c5aa92d6ee81146215976710e7bff3ee8acec"
+    },
+    "shot_01.png": {
+      "size": 549216,
+      "md5": "6c44e825d63924b7fc8f298b38fcdabb",
+      "sha256": "d6570f4e2194709f90862484ec2e00b3bd3146379f8e647a9770aeb9c478a4ba"
+    },
+    "shot_02.png": {
+      "size": 597679,
+      "md5": "042139072318e7d84f33aa6e9f80f835",
+      "sha256": "54d40a283ba5bd3af4c97b232af1567b5a1504749e81fe0077c7c5869fb637b6"
+    },
+    "shot_03.png": {
+      "size": 446087,
+      "md5": "424414432b4fca8e6ecf574ca65636f3",
+      "sha256": "05e77202f85063d4a4a8a8096be6ed9c6ac03385b210b255b655bf0f283c24db"
+    },
+    "shot_04.png": {
+      "size": 396278,
+      "md5": "fca27d443b4f95cc842e2e64607417e6",
+      "sha256": "cb20029b94bd91ac8bbf2693521ad978b630183de373af619afc1e4016bc72da"
+    },
+    "shot_05.png": {
+      "size": 690732,
+      "md5": "e903365c665ba0cb1db01bb02fdf379c",
+      "sha256": "679221bf350600075eb6437802b06af790a7e788cdd9724c0530490ce1694fe2"
+    },
+    "SOURCES.txt": {
+      "size": 1184,
+      "md5": "2982faa38d4446c87ad13230cdb0e741",
+      "sha256": "45d5b0fc0897109796888aa03cb2c432bc57ca80342330171cd2cd72e00eab5c"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/Anezium/American-McGees-Alice-PSVita-Port/main/media/livearea-icon.png": "icon0.png",
+    "https://raw.githubusercontent.com/Anezium/American-McGees-Alice-PSVita-Port/main/media/screenshot-01-fortress-of-doors.png": "shot_01.png",
+    "https://raw.githubusercontent.com/Anezium/American-McGees-Alice-PSVita-Port/main/media/screenshot-03-about-face-mirror.png": "shot_02.png",
+    "https://raw.githubusercontent.com/Anezium/American-McGees-Alice-PSVita-Port/main/media/screenshot-04-royal-grounds-combat.png": "shot_03.png",
+    "https://raw.githubusercontent.com/Anezium/American-McGees-Alice-PSVita-Port/main/media/screenshot-05-pool-of-tears.png": "shot_04.png",
+    "https://raw.githubusercontent.com/Anezium/American-McGees-Alice-PSVita-Port/main/media/screenshot-06-level-select.png": "shot_05.png"
+  },
+  "attempted": [
+    "american-mcgees-alice v2.0.2.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-17T16:14:22+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "ALICE1001",
+    "name": "American McGee's Alice",
+    "search_title": "American McGee s Alice",
+    "version": "2.0.2",
+    "repo": "Anezium/American-McGees-Alice-PSVita-Port",
+    "tag": "v2.0.2",
+    "asset": "AmericanMcGeesAlice.vpk",
+    "url": "https://github.com/Anezium/American-McGees-Alice-PSVita-Port/releases/download/v2.0.2/AmericanMcGeesAlice.vpk",
+    "size": 4719446,
+    "sha256": "fadc4a7017b805d18c5b397ea57ec72aeec2f98c5085617c59b1c7a4ea4bc4a7",
+    "creator": "Anezium"
+  }
+}
