@@ -76,20 +76,6 @@
       "reconcile_checks": 2,
       "recovery_status": "VERIFYING",
       "recovery_detail": "Archive.org VPK public download unavailable"
-    },
-    "horizon-launcher": {
-      "version": "0.8.8",
-      "source_url": "https://github.com/iamkuper/horizon-launcher/releases/download/v0.8.8/Horizon.vpk",
-      "archive_identifier": "psvitaalive-horizon-launcher",
-      "filename": "horizon-launcher v0.8.8.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-17T13:01:43+00:00",
-      "size_bytes": 4356926,
-      "title_id": "VLCH00001",
-      "sha256": "fc01ebe16027bf38b982833c83a10409dc7b7b1acf0c168b38bfceb850c4d03c",
-      "md5": "49697136be2a9dc010dba26d9dadc1e1",
-      "reconcile_checks": 0,
-      "retry_uploads": 0
     }
   },
   "superseded": {
