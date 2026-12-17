@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nova-launcher/5572b1dd2c087433d985724f7466bad556fe0a1eef70d5e2820a91195716db1c.png": "shot_01.png"
   },
   "attempted": [
-    "nova-launcher v0.4.4.vpk"
+    "nova-launcher v0.4.4.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-17T18:28:18+00:00",
