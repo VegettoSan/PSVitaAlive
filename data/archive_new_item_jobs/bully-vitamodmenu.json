@@ -1,0 +1,44 @@
+{
+  "app_id": "bully-vitamodmenu",
+  "identifier": "psvitaalive-bully-vitamodmenu-bmmi00001",
+  "source_url": "https://github.com/dustinbeckford/bully-vitamodmenu/releases/download/v1.2/BullyModMenu.vpk",
+  "files": {
+    "bully-vitamodmenu v1.2.vpk": {
+      "size": 97300,
+      "md5": "28b3d5d086c3daa6ec0765563cc14b92",
+      "sha256": "72db4009c580637be887f3a6e06f2da0504e470948f8a5d38fb18e54ff0e17b2"
+    },
+    "icon0.png": {
+      "size": 1528,
+      "md5": "775422eb566459b5182ff28f432fae21",
+      "sha256": "88f896a5d2ca8ebf671f0bf410ddd1c27dbdf41146ecc6ceafaf4ccfd139eddb"
+    },
+    "SOURCES.txt": {
+      "size": 516,
+      "md5": "ad4168e263c3bc3eb32950ee89950c45",
+      "sha256": "543d3731c543bef49dff185fbe65b0f856789a884d7d58ee5f7a997c2b3e34d2"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bully-vitamodmenu/88f896a5d2ca8ebf671f0bf410ddd1c27dbdf41146ecc6ceafaf4ccfd139eddb.png": "icon0.png"
+  },
+  "attempted": [
+    "bully-vitamodmenu v1.2.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-17T18:30:50+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "BMMI00001",
+    "name": "Bully Mod Menu",
+    "search_title": "Bully Mod Menu",
+    "version": "1.2",
+    "repo": "dustinbeckford/bully-vitamodmenu",
+    "tag": "v1.2",
+    "asset": "BullyModMenu.vpk",
+    "url": "https://github.com/dustinbeckford/bully-vitamodmenu/releases/download/v1.2/BullyModMenu.vpk",
+    "size": 97300,
+    "sha256": "72db4009c580637be887f3a6e06f2da0504e470948f8a5d38fb18e54ff0e17b2",
+    "creator": "Dustin"
+  }
+}
