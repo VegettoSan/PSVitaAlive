@@ -53,7 +53,8 @@
     "https://raw.githubusercontent.com/Anezium/American-McGees-Alice-PSVita-Port/main/media/screenshot-06-level-select.png": "shot_05.png"
   },
   "attempted": [
-    "american-mcgees-alice v2.0.2.vpk"
+    "american-mcgees-alice v2.0.2.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-17T16:14:22+00:00",
