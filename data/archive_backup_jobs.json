@@ -29,21 +29,6 @@
       "recovery_status": "RETRY_READY",
       "recovery_detail": "Manifest and public URL still absent after spaced checks; identical source bytes may be retried in a later upload slot"
     },
-    "modernflow": {
-      "version": "0.5.4",
-      "source_url": "https://github.com/Eurycake/Modernflow/releases/download/v0.5.4/modernflow_v0.5.4.vpk",
-      "archive_identifier": "psvitaalive-modernflow",
-      "filename": "modernflow v0.5.4.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-17T19:51:01+00:00",
-      "size_bytes": 15294881,
-      "title_id": "MODFLWC01",
-      "sha256": "f0a45944f3155bdb97f9a7ed19d6b707029fb33b9adaad23c223a796b703d654",
-      "md5": "f479ec7f6be7b10488cf3c783ea511d2",
-      "reconcile_checks": 0,
-      "retry_uploads": 0,
-      "last_checked_at": "2026-12-17T19:52:20+00:00"
-    },
     "subahibi-psvita": {
       "version": "1.2.2",
       "source_url": "https://github.com/haskou/subahibi-psvita/releases/download/v1.2.2/Subahibi.vpk",
@@ -197,7 +182,7 @@
       "version": "0.3.0",
       "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
       "queued_at": "2026-12-15T17:26:02+00:00",
-      "last_deferred_at": "2026-12-17T22:29:58+00:00",
+      "last_deferred_at": "2026-12-17T23:59:41+00:00",
       "last_status": "WAITING_SOURCE"
     }
   ]
