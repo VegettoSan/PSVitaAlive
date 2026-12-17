@@ -310,7 +310,39 @@ def catalog_search_exclusions(root, app, *, verify_other_vpks=None):
     return unrelated
 
 
-def select_destination(app_id, owner, *, title_id, fetch=lookup, search=None, unrelated=None):
+def catalog_search_matches(app, *, verify_vpks=None):
+    """Recognize an owned search hit as the same package only from every VPK's embedded Title ID.
+
+    This is called only for account-scoped search hits that would otherwise block
+    creation; it never scans the account inventory.
+    """
+    target_tid = str(app.get("title_id") or "").strip()
+    if (verify_vpks is None
+            or not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9._-]{0,31}", target_tid)):
+        return lambda _identifier, _md: False
+
+    def matches(identifier, md):
+        metadata = md.get("metadata", {})
+        if not isinstance(metadata, dict):
+            return False
+        for field in ("title_id", "titleid", "psvita_title_id"):
+            value = metadata.get(field)
+            values = value if isinstance(value, list) else [value]
+            if any(str(v or "").strip().casefold() != target_tid.casefold()
+                   for v in values if v not in (None, "")):
+                return False
+        files = md.get("files", [])
+        if not isinstance(files, list):
+            return False
+        entries = [row for row in files if isinstance(row, dict)
+                   and isinstance(row.get("name"), str)
+                   and row["name"].casefold().endswith(".vpk")]
+        return verify_vpks(identifier, entries, target_tid)
+
+    return matches
+
+
+def select_destination(app_id, owner, *, title_id, fetch=lookup, search=None, unrelated=None, same_package=None):
     """Choose a free Title-ID-qualified item; previous names remain lookup-only.
 
     Legacy identifiers are inspected before a new item is created. An old item
@@ -347,8 +379,14 @@ def select_destination(app_id, owner, *, title_id, fetch=lookup, search=None, un
         if not isinstance(uploader, str) or not uploader.strip():
             raise Deferred("PENDING_MANUAL", f"Unknown owner: {candidate}")
         if item_owned_by_account(md, owner)[0]:
-            # Only unrelated broad-search hits may be ignored. Exact modern
-            # and legacy identities are always protected from duplication.
+            # Reuse only after every VPK in this one conflicting search hit
+            # has been downloaded, integrity-checked and matched by embedded
+            # Title ID. This also safely handles an occupied exact identifier.
+            if same_package is not None and same_package(candidate, md):
+                print(f"Archive discovery: {candidate} contains the requested Title ID; reusing owned item", flush=True)
+                return candidate
+            # A verified different package may be ignored only for broad
+            # search hits; exact modern and legacy identities stay protected.
             if candidate not in exact_options and unrelated is not None and unrelated(candidate, md):
                 print(f"Archive discovery: {candidate} belongs to a different canonical VPK; ignoring search hit", flush=True)
                 continue
