@@ -791,7 +791,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/AnTaiCa/starswarm-vita/releases/download/v2.03/StarSwarm.vpk",
+        "u": "https://archive.org/download/psvitaalive-star-swarm-vita/star-swarm-vita%20v2.03.vpk",
         "sz": 78801982,
         "rec": true
       }
@@ -3009,7 +3009,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/theheroGAC/Santa-s-Starlight-Dash/releases/download/1.02/SantaStarlightDash.vpk",
+        "u": "https://archive.org/download/psvitaalive-santa-s-starlight-dash/santa-s-starlight-dash%20v1.02.vpk",
         "rec": true
       }
     ]
