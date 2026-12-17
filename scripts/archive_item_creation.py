@@ -261,7 +261,7 @@ def catalog_search_exclusions(root, app, *, verify_other_vpks=None):
                     or canonical_name not in names):
                 return False
             # Verify every VPK against the other canonical record's Title ID.
-            return verify_other_vpks(identifier, entries, other_tid)
+            return verify_other_vpks(identifier, entries, other_tid.casefold())
         # An unindexed legacy item is another app only if all its VPKs prove
         # one consistent embedded Title ID different from the requested app.
         return verify_other_vpks(identifier, entries, "!different:" + target_tid.casefold())
