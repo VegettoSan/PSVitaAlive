@@ -210,6 +210,38 @@ class CreationTests(unittest.TestCase):
             self.assertFalse(a.catalog_search_exclusions(root, target,
                 verify_other_vpks=lambda *_: False)(ident, md))
 
+    def test_unindexed_owned_legacy_vpk_can_be_excluded_by_embedded_title_id(self):
+        app = {"id": "american-mcgees-alice", "title_id": "ALICE1001",
+               "name": "American McGee's Alice",
+               "links": [{"type": "Download", "name": "VPK",
+                          "url": "https://github.com/Anezium/Alice/releases/download/v2/Alice.vpk"}]}
+        identifier = "american-mcgees-alice-psvita-aliceru01"
+        md = {"metadata": {"uploader": "expected", "title": app["name"]},
+              "files": [{"name": "Alice-old.vpk", "size": "123", "md5": "a" * 32}]}
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            (root / "apps").mkdir()
+            seen = []
+            def verify(candidate, entries, title_id):
+                seen.append((candidate, entries, title_id))
+                return title_id == "!different:alice1001"
+            unrelated = a.catalog_search_exclusions(root, app, verify_other_vpks=verify)
+            selected = a.select_destination(
+                app["id"], "expected", title_id=app["title_id"],
+                fetch=lambda candidate: md if candidate == identifier else None,
+                search=lambda _: [identifier], unrelated=unrelated)
+            self.assertEqual(selected, a.identifier_options(app["id"], app["title_id"])[0])
+            self.assertEqual(seen[0][0], identifier)
+            self.assertEqual(seen[0][2], "!different:alice1001")
+
+            with self.assertRaisesRegex(Deferred, "Existing own candidate"):
+                a.select_destination(
+                    app["id"], "expected", title_id=app["title_id"],
+                    fetch=lambda candidate: md if candidate == identifier else None,
+                    search=lambda _: [identifier],
+                    unrelated=a.catalog_search_exclusions(
+                        root, app, verify_other_vpks=lambda *_: False))
+
     def test_exact_destination_never_ignored_by_search_exclusion(self):
         with self.assertRaisesRegex(Deferred, "Existing own candidate"):
             a.select_destination("descent-vita", "expected", title_id="DSCT00001",
