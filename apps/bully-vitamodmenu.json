@@ -16,9 +16,9 @@
   "v": "1.2",
   "vd": "2026-12-17",
   "sz": 97300,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bully-vitamodmenu/88f896a5d2ca8ebf671f0bf410ddd1c27dbdf41146ecc6ceafaf4ccfd139eddb.png",
+  "ic": "https://archive.org/download/psvitaalive-bully-vitamodmenu-bmmi00001/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bully-vitamodmenu/88f896a5d2ca8ebf671f0bf410ddd1c27dbdf41146ecc6ceafaf4ccfd139eddb.png"
+    "https://archive.org/download/psvitaalive-bully-vitamodmenu-bmmi00001/icon0.png"
   ],
   "sn": "Orbit",
   "si": "gh:1497130710",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/dustinbeckford/bully-vitamodmenu/releases/download/v1.2/BullyModMenu.vpk",
+      "u": "https://archive.org/download/psvitaalive-bully-vitamodmenu-bmmi00001/bully-vitamodmenu%20v1.2.vpk",
       "rec": true
     }
   ]
