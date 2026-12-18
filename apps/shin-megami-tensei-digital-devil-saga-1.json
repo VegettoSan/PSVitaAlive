@@ -9,11 +9,10 @@
   ],
   "cid": "ports",
   "sids": [
-    "action",
     "rpg"
   ],
-  "v": "rp417",
-  "vd": "2026-12-12",
+  "v": "rp418",
+  "vd": "2026-12-18",
   "req": "- HENkaku (or similar) with \"Enable Unsafe Homebrew\" turned on.\n- libshacccg.suprx extracted once on your Vita (the shader compiler).\n- Your own Digital Devil Saga (USA) disc image, renamed disc.iso, in ux0:data/dds1.\n- Two folders made from your own disc with the included script (needs Python 3.8+ and ffmpeg on a PC): at3 (music) and movies. Put them in ux0:data/dds1 too.\n- Free space on ux0: about the size of your disc image plus the converted music and movies (several GB).\n- No game files are included in the VPK.",
   "sz": 5465957,
   "st": "Verified",
@@ -21,15 +20,22 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/zilla416/DDS-port-releases/releases/download/rp417/dds1_rp417.vpk",
+      "u": "https://github.com/zilla416/DDS-port-releases/releases/download/rp418/dds1_rp418.vpk",
       "sz": 5465957,
       "rec": true
+    },
+    {
+      "t": "Data Files",
+      "n": "DATA + ISO",
+      "u": "https://archive.org/download/dds1zipp/dds1.zip",
+      "sz": 4509715661,
+      "xp": "ux0:data/"
     }
   ],
-  "rp": "https://github.com/zilla416/DDS-port-releases/releases",
   "ic": "https://archive.org/download/dds1_title_16x9/dds1_icon.png",
   "ss": [
     "https://archive.org/download/dds1_title_16x9/dds1_title_4x3.png",
     "https://archive.org/download/dds1_title_16x9/dds1_title_16x9.png"
-  ]
+  ],
+  "rp": "https://github.com/zilla416/DDS-port-releases/releases"
 }
