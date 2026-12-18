@@ -1,0 +1,37 @@
+{
+  "app_id": "p3fes-recompiled",
+  "identifier": "psvitaalive-p3fes-recompiled-p3fes0001",
+  "source_url": "https://github.com/frangarcj/p3fes-recompiled/releases/download/v0.1.0-beta.2/P3FES-Vita-v0.1.0-beta.2.vpk",
+  "files": {
+    "p3fes-recompiled v0.1.0-beta.2.vpk": {
+      "size": 27538788,
+      "md5": "d62a6ed9cc2219ab8fbce493b3cfeb1a",
+      "sha256": "0470014564941aab0a92769b84544730b98296fde367363dae720e12e1696392"
+    },
+    "SOURCES.txt": {
+      "size": 368,
+      "md5": "4a4edaf92272e6f137372e2289185428",
+      "sha256": "28e2b0a382f32e4e08ba99b0bc989e22528beaa51c67d8cc7ddf3a9c09832249"
+    }
+  },
+  "media": {},
+  "attempted": [
+    "p3fes-recompiled v0.1.0-beta.2.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-18T23:45:00+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "P3FES0001",
+    "name": "Persona 3 FES",
+    "search_title": "Persona 3 FES",
+    "version": "0.1.0-beta.2",
+    "repo": "frangarcj/p3fes-recompiled",
+    "tag": "v0.1.0-beta.2",
+    "asset": "P3FES-Vita-v0.1.0-beta.2.vpk",
+    "url": "https://github.com/frangarcj/p3fes-recompiled/releases/download/v0.1.0-beta.2/P3FES-Vita-v0.1.0-beta.2.vpk",
+    "size": 27538788,
+    "sha256": "0470014564941aab0a92769b84544730b98296fde367363dae720e12e1696392",
+    "creator": "frangarcj"
+  }
+}
