@@ -1044,9 +1044,6 @@
     "DLTVITA01": {
       "version": "0.84"
     },
-    "DMC300001": {
-      "version": "2.0"
-    },
     "DMCS00003": {
       "version": "01.10"
     },
@@ -2030,6 +2027,9 @@
     },
     "JYSDLLUA1": {
       "version": "v.1.02"
+    },
+    "KAMR00001": {
+      "version": "0.16"
     },
     "KANA00001": {
       "version": "v.2.0"
@@ -4184,6 +4184,9 @@
     },
     "TOONCUBE1": {
       "version": "v.0.8"
+    },
+    "TOPT00001": {
+      "version": "1.4"
     },
     "TORN12345": {
       "version": "v.1.0"
