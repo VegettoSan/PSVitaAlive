@@ -90,6 +90,90 @@
     ]
   },
   {
+    "id": "american-mcgees-alice",
+    "tid": "ALICE1001",
+    "n": "American McGee's Alice",
+    "d": "Return to a twisted Wonderland in this native 960 × 544 SCE GXM PS Vita port of American McGee's Alice (2000), running up to 60 FPS with 7 languages and no libshacccg requirement.",
+    "ld": "Return to a dark, corrupted Wonderland in this unofficial native PlayStation Vita port of American McGee's Alice (2000). Version 2.0 (Title ID ALICE1001) is a ground-up C/C++ rewrite built directly on Wemino's Alice1-decomp source reconstruction, replacing the earlier Looking Glass Rust port (ALICELG01).\n\nEngineered around a custom Sony SCE GXM renderer and 3-core SMP pipeline, the port runs at the Vita's native 960 × 544 resolution at up to 60 FPS with a live 60 / 30 FPS toggle in Options and automatic 444/222/222/166 MHz clocks. All 18 vertex and fragment shaders are precompiled and embedded in eboot.bin, so neither vitaGL, vitaShaRK, nor libshacccg.suprx is required. Level loads take ~3–4 seconds (down from 20–40 seconds in v1.x), with real-time mirrors and portals, hardware fragment gamma, and preloaded burst audio.\n\nIncludes native PlayStation Vita button prompts, right-stick camera with aim-assist / L-target, cutscene skip, reliable ledge pull-up, scissored 2D dialog subtitles, a built-in GitHub auto-updater (TLS 1.2 + SHA-256 verification, toggleable in Options), and a Select-triggered 36-map Level & Difficulty Selector on the Main Menu with authentic per-chapter weapon loadouts.\n\nSupports 7 verified languages and dubs in ux0:data/Alice1/base/loc/: English, French, German, Spanish, Dutch, official Japanese (full EA Square dub, Japanese menus, and native j00font–j16font subtitles), and Russian SoftClub Cheshire28 (full dub, Cyrillic menus, font & subtitles), plus community UTF-8 / Windows-1250 / Windows-1251 / Windows-1252 fansubs and automatic PS Vita system language detection.\n\nUnofficial PS Vita port by Anezium, built on Wemino/Alice1-decomp (GNU GPL v2.0).",
+    "aids": [
+      "anezium"
+    ],
+    "cid": "ports",
+    "sids": [
+      "action",
+      "adventure",
+      "platformer",
+      "horror",
+      "source-port"
+    ],
+    "v": "2.0.3",
+    "vd": "2026-12-18",
+    "req": "Requires the 2011 PC edition files of American McGee's Alice. Install the VPK and choose ONE of the two identical Multi-7 servers (ATM.rip or Linx), or stage from your own PC copy using vita/stage_data.py. No libshacccg.suprx, vitaGL, or vitaShaRK required. Allow ~2.5 GB free on ux0: when downloading and extracting psv-Alice1-data.zip (1.14 GiB) on the Vita. For manual installation, extract psv-Alice1-data.zip directly into ux0:data/ so ux0:data/Alice1/base/pak0.pk3 exists. Optional language/dub packs live in ux0:data/Alice1/base/loc/ and are selectable under Options > Game > Language (or Auto). Accept the VitaShell extended permissions prompt when installing the VPK (used by the optional native auto-updater). Installs separately from legacy Looking Glass builds (ALICELG01 / ux0:data/alice/); saves live in ux0:data/Alice1/save/. Back up ux0:data/Alice1/save/ before removing game data.",
+    "sz": 4722581,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Anezium/American-McGees-Alice-PSVita-Port/releases/download/v2.0.3/AmericanMcGeesAlice.vpk",
+        "sz": 4722581,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Multi-7 (ATM.rip)",
+        "u": "https://atm.rip/4fdccdd011e0c9fb07e6707abbc484e3.zip",
+        "sz": 1195065959,
+        "xp": "ux0:data/",
+        "ips": [
+          "Alice1"
+        ]
+      },
+      {
+        "t": "Game Files",
+        "n": "Multi-7 (Linx)",
+        "u": "https://linx.sny.sh/selif/psv-alice1-data.zip",
+        "sz": 1195065959,
+        "xp": "ux0:data/",
+        "ips": [
+          "Alice1"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Anezium/American-McGees-Alice-PSVita-Port"
+      },
+      {
+        "t": "Documentation",
+        "n": "Installation & file checksums",
+        "u": "https://github.com/Anezium/American-McGees-Alice-PSVita-Port/blob/v2.0/INSTALL-CHECK.md"
+      },
+      {
+        "t": "Other",
+        "n": "PC Data Staging Script (stage_data.py)",
+        "u": "https://github.com/Anezium/American-McGees-Alice-PSVita-Port/blob/v2.0/vita/stage_data.py"
+      },
+      {
+        "t": "Issues",
+        "n": "Report a bug",
+        "u": "https://github.com/Anezium/American-McGees-Alice-PSVita-Port/issues"
+      }
+    ],
+    "ic": "https://archive.org/download/psvitaalive-american-mcgees-alice-alice1001/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-american-mcgees-alice-alice1001/shot_01.png",
+      "https://archive.org/download/psvitaalive-american-mcgees-alice-alice1001/shot_02.png",
+      "https://archive.org/download/psvitaalive-american-mcgees-alice-alice1001/shot_03.png",
+      "https://archive.org/download/psvitaalive-american-mcgees-alice-alice1001/shot_04.png",
+      "https://archive.org/download/psvitaalive-american-mcgees-alice-alice1001/shot_05.png"
+    ],
+    "sn": "GitHub",
+    "su": "https://github.com/Anezium/American-McGees-Alice-PSVita-Port",
+    "rp": "https://github.com/Anezium/American-McGees-Alice-PSVita-Port/releases/tag/v2.0.2",
+    "cl": "v2.0.2 hotfix (ALICE1001, APP_VER=02.02): fixes Save/Load menu freezes, wrong save slot placement (persistent numbered slots with true in-place overwrites), broken Load/Delete actions and touch-to-controller transition, disappearing PlayStation button icons, and manual-save 3D thumbnails on native SCE GXM. Includes the v2.0.1 triple-buffered sceAudioOutOutput fix for PS Vita audio crackling, on top of the v2.0 native SCE GXM rewrite (native 960 × 544 up to 60 FPS with live 60/30 FPS toggle, ~3–4 s map loads, zero libshacccg.suprx requirement, hardware gamma, real-time mirrors/portals, native PS Vita auto-updater, Select-triggered 36-map Level & Difficulty Selector, and 7 verified languages/dubs plus community fansubs)."
+  },
+  {
     "id": "bully-vitamodmenu",
     "tid": "BMMI00001",
     "n": "Bully Mod Menu",
@@ -224,6 +308,56 @@
     ]
   },
   {
+    "id": "kingdom-hearts-vita-remix",
+    "tid": "KHDC00001",
+    "n": "Kingdom Hearts - VITA REMIX",
+    "d": "A native PS Vita port of Kingdom Hearts Final Mix (PS2)",
+    "ld": "A native PS Vita port of Kingdom Hearts Final Mix (PS2), built from the kh1-decomp matching decompilation.",
+    "aids": [
+      "ggdrn",
+      "shayvd"
+    ],
+    "cid": "ports",
+    "sids": [
+      "adventure",
+      "strategy",
+      "source-port"
+    ],
+    "v": "0.4.5",
+    "vd": "2026-12-18",
+    "req": "- libshacccg.suprx\n- Add your disc image. Copy your own ISO to ux0:data/kh1/kh1.iso. The EN VPK reads the English-patched ISO (or the Japanese one)\n-",
+    "sz": 4491084,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/ShayVD/kh1-vita/releases/download/v0.4.5/KH_VITA_REMIX_v0.4.5.vpk",
+        "sz": 4491084,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/kingdom-hearts-final-mix-ps2-ps-vita/Game%20Files%20for%20PSVA.zip",
+        "sz": 3543348019,
+        "xp": "ux0:data/",
+        "ips": [
+          "kh1"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/ShayVD/kh1-vita"
+      }
+    ],
+    "ic": "https://archive.org/download/kingdom-hearts-final-mix-ps2-ps-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/kingdom-hearts-final-mix-ps2-ps-vita/shot0.png"
+    ]
+  },
+  {
     "id": "kinghts-and-merchants-psvita",
     "tid": "KAMR00001",
     "n": "Knights and Merchants",
@@ -278,17 +412,17 @@
       "simulation",
       "source-port"
     ],
-    "v": "0.8.3",
+    "v": "0.8.4",
     "vd": "2026-12-18",
     "req": "- PS Vita with HENkaku / Ensō and VitaShell\n- About 5.5 GB free on the memory card\n- CapUnlocker is strongly recommended: it lets the port use the Vita's fourth CPU core.",
-    "sz": 16180948,
+    "sz": 16187572,
     "st": "Verified",
     "l": [
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://archive.org/download/NFSCVita/nfs-carbon%20v0.8.3.vpk",
-        "sz": 16180948,
+        "u": "https://github.com/Swisha33/NFSCVita/releases/download/v0.8.4/NFSCVita.vpk",
+        "sz": 16187572,
         "rec": true
       },
       {
@@ -337,9 +471,9 @@
     ],
     "req": "- The downloads contain no game data. You need your own copy of the game (a PC disc) and the free\n- PS Vita: copy the same four to ux0:data/NFS3/GAME/.\n- NEEDS: a PS Vita or PlayStation TV with HENkaku/Enso and VitaShell, about 500 MB free on ux0:.\n- COPY THE GAME FILES (once)",
     "st": "Archive",
-    "v": "1.3.5",
+    "v": "1.3.6",
     "vd": "2026-12-18",
-    "sz": 5078104,
+    "sz": 5078040,
     "ic": "https://archive.org/download/psvitaalive-nfs3/icon0.png",
     "ss": [
       "https://archive.org/download/psvitaalive-nfs3/shot_01.png"
@@ -357,7 +491,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-nfs3/nfs3%20v1.3.5.vpk",
+        "u": "https://github.com/Buyukcaglar/NFS3/releases/download/v1.3.6/NFS3-v1.3.6-PSVita-nodata.vpk",
         "rec": true
       }
     ]
@@ -401,6 +535,79 @@
         "rec": true
       }
     ]
+  },
+  {
+    "id": "project-zero",
+    "tid": "PZEROEU01",
+    "n": "Project Zero (Fatal Frame)",
+    "d": "Explore Himuro Mansion and use the Camera Obscura to fight ghosts in this PS Vita port of the European PS2 game.",
+    "ld": "Miku Hinasaki enters Himuro Mansion to find her missing brother. Your only defense is the Camera Obscura. Let a spirit get close, line up the shot and release the shutter.\n\nThis 25th anniversary beta runs at the Vita’s native 960 × 544 resolution. Aim with the sticks or enable gyro aiming in Settings. The game targets 30 FPS by default and offers an experimental 60 FPS mode.\n\nChoose English, French, German, Italian or Spanish at startup. With the Japanese pack, you can switch to Japanese voices and cutscenes while keeping menus and subtitles in your chosen language.\n\nUnofficial PS Vita port by Anezium, based on MikuPan and Himuro by Mikompilation.",
+    "aids": [
+      "anezium"
+    ],
+    "cid": "ports",
+    "sids": [
+      "adventure",
+      "source-port",
+      "horror",
+      "survival"
+    ],
+    "v": "1.2.0-beta",
+    "vd": "2026-12-18",
+    "req": "Requires Project Zero (Europe, SLES-50821) and Zero (Japan, SLPS-25074) for the Japanese pack. Install the VPK and choose ONE of the two identical EU + JP servers. Allow 11 GB free if downloading and extracting on the Vita. For manual installation, extract data.zip directly into ux0:data/MikuPan/ and check for IMG_HD.BIN there. For Japanese audio, go to Settings > Special > Japanese Disc > Search and restart the game. Existing compatible EU installations can update the VPK alone. Back up ux0:data/MikuPan/ before removing game data, including saves and albums.",
+    "sz": 11488536,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Anezium/MikuPan-PSVita/releases/download/v1.2.0-beta/Project-Zero-EU-25th.vpk",
+        "sz": 11488536,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files EU + JP",
+        "u": "https://archive.org/download/psvitaalive-project-zero/Game%20Files%20for%20PSVA%20Fatal%20Frame.zip",
+        "sz": 5583457485,
+        "xp": "ux0:data/",
+        "ips": [
+          "MikuPan"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Anezium/MikuPan-PSVita"
+      },
+      {
+        "t": "Documentation",
+        "n": "Installation guide",
+        "u": "https://github.com/Anezium/MikuPan-PSVita/blob/v1.00-beta/README.md#installation"
+      },
+      {
+        "t": "Other",
+        "n": "VitaDataKit for PC and Mac",
+        "u": "https://github.com/Anezium/MikuPan-PSVita/releases/download/v1.00-beta/VitaDataKit-EU-25th.zip"
+      },
+      {
+        "t": "Issues",
+        "n": "Report a bug",
+        "u": "https://github.com/Anezium/MikuPan-PSVita/issues"
+      }
+    ],
+    "ic": "https://archive.org/download/psvitaalive-project-zero/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-project-zero/shot_01.png",
+      "https://archive.org/download/psvitaalive-project-zero/shot_02.png",
+      "https://archive.org/download/psvitaalive-project-zero/shot_03.png",
+      "https://archive.org/download/psvitaalive-project-zero/shot_04.png",
+      "https://archive.org/download/psvitaalive-project-zero/shot_05.png"
+    ],
+    "sn": "GitHub",
+    "su": "https://github.com/Anezium/MikuPan-PSVita",
+    "rp": "https://github.com/Anezium/MikuPan-PSVita/releases/tag/v1.00-beta",
+    "cl": "First public beta for the 25th anniversary of Fatal Frame. Native 960 × 544 rendering, optional gyro aiming, experimental 60 FPS and optional Japanese audio. Tested on PS Vita hardware. The Night 1 hall mirror can slow the game down in both modes. A full playthrough is still pending."
   },
   {
     "id": "psp2xmb",
@@ -496,6 +703,65 @@
     "rp": "https://github.com/zilla416/DDS-port-releases/releases"
   },
   {
+    "id": "super-mario-galaxy",
+    "tid": "SMGV00001",
+    "n": "Super Mario Galaxy",
+    "d": "Super Mario Galaxy, running natively on PS Vita. Rear touch Star Bit aiming, touch and tilt controls.",
+    "ld": "This is Super Mario Galaxy running natively on a PS Vita. There's no emulator and no streaming involved: the game itself was rebuilt to run on the Vita's own processor and graphics chip.",
+    "aids": [
+      "cboc-vita-lab"
+    ],
+    "cid": "ports",
+    "sids": [
+      "adventure",
+      "platformer",
+      "puzzle",
+      "source-port"
+    ],
+    "v": "3.2.1",
+    "vd": "2026-12-18",
+    "req": "- ur0:data/libshacccg.suprx\n- You'll need your own copy of the game (Wii, USA, RMGE01).",
+    "sz": 13908613,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/CBOC-Vita-Lab/galaxy-vita/releases/download/v3.2.1/Galaxy-Vita.vpk",
+        "sz": 13908613,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files USA",
+        "u": "https://archive.org/download/smg-vita/Game%20Files%20for%20PSVA.zip",
+        "sz": 2469606195,
+        "xp": "ux0:data/",
+        "ips": [
+          "smg"
+        ]
+      },
+      {
+        "t": "Mod",
+        "n": "HD Textures",
+        "u": "https://archive.org/download/smg-vita/hdtex.pack",
+        "sz": 4718592,
+        "xp": "ux0:data/smg/"
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/CBOC-Vita-Lab/galaxy-vita"
+      }
+    ],
+    "ic": "https://archive.org/download/smg-vita/New%20icon0.png",
+    "ss": [
+      "https://archive.org/download/smg-vita/shot0.png",
+      "https://archive.org/download/smg-vita/shot.png",
+      "https://archive.org/download/smg-vita/shot1.png"
+    ]
+  },
+  {
     "id": "vitasim",
     "tid": "SIMS00001",
     "n": "VitaSim",
@@ -536,90 +802,6 @@
         "rec": true
       }
     ]
-  },
-  {
-    "id": "american-mcgees-alice",
-    "tid": "ALICE1001",
-    "n": "American McGee's Alice",
-    "d": "Return to a twisted Wonderland in this native 960 × 544 SCE GXM PS Vita port of American McGee's Alice (2000), running up to 60 FPS with 7 languages and no libshacccg requirement.",
-    "ld": "Return to a dark, corrupted Wonderland in this unofficial native PlayStation Vita port of American McGee's Alice (2000). Version 2.0 (Title ID ALICE1001) is a ground-up C/C++ rewrite built directly on Wemino's Alice1-decomp source reconstruction, replacing the earlier Looking Glass Rust port (ALICELG01).\n\nEngineered around a custom Sony SCE GXM renderer and 3-core SMP pipeline, the port runs at the Vita's native 960 × 544 resolution at up to 60 FPS with a live 60 / 30 FPS toggle in Options and automatic 444/222/222/166 MHz clocks. All 18 vertex and fragment shaders are precompiled and embedded in eboot.bin, so neither vitaGL, vitaShaRK, nor libshacccg.suprx is required. Level loads take ~3–4 seconds (down from 20–40 seconds in v1.x), with real-time mirrors and portals, hardware fragment gamma, and preloaded burst audio.\n\nIncludes native PlayStation Vita button prompts, right-stick camera with aim-assist / L-target, cutscene skip, reliable ledge pull-up, scissored 2D dialog subtitles, a built-in GitHub auto-updater (TLS 1.2 + SHA-256 verification, toggleable in Options), and a Select-triggered 36-map Level & Difficulty Selector on the Main Menu with authentic per-chapter weapon loadouts.\n\nSupports 7 verified languages and dubs in ux0:data/Alice1/base/loc/: English, French, German, Spanish, Dutch, official Japanese (full EA Square dub, Japanese menus, and native j00font–j16font subtitles), and Russian SoftClub Cheshire28 (full dub, Cyrillic menus, font & subtitles), plus community UTF-8 / Windows-1250 / Windows-1251 / Windows-1252 fansubs and automatic PS Vita system language detection.\n\nUnofficial PS Vita port by Anezium, built on Wemino/Alice1-decomp (GNU GPL v2.0).",
-    "aids": [
-      "anezium"
-    ],
-    "cid": "ports",
-    "sids": [
-      "action",
-      "adventure",
-      "platformer",
-      "horror",
-      "source-port"
-    ],
-    "v": "2.0.2",
-    "vd": "2026-12-17",
-    "req": "Requires the 2011 PC edition files of American McGee's Alice. Install the VPK and choose ONE of the two identical Multi-7 servers (ATM.rip or Linx), or stage from your own PC copy using vita/stage_data.py. No libshacccg.suprx, vitaGL, or vitaShaRK required. Allow ~2.5 GB free on ux0: when downloading and extracting psv-Alice1-data.zip (1.14 GiB) on the Vita. For manual installation, extract psv-Alice1-data.zip directly into ux0:data/ so ux0:data/Alice1/base/pak0.pk3 exists. Optional language/dub packs live in ux0:data/Alice1/base/loc/ and are selectable under Options > Game > Language (or Auto). Accept the VitaShell extended permissions prompt when installing the VPK (used by the optional native auto-updater). Installs separately from legacy Looking Glass builds (ALICELG01 / ux0:data/alice/); saves live in ux0:data/Alice1/save/. Back up ux0:data/Alice1/save/ before removing game data.",
-    "sz": 4719446,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-american-mcgees-alice-alice1001/american-mcgees-alice%20v2.0.2.vpk",
-        "sz": 4719446,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Multi-7 (ATM.rip)",
-        "u": "https://atm.rip/4fdccdd011e0c9fb07e6707abbc484e3.zip",
-        "sz": 1195065959,
-        "xp": "ux0:data/",
-        "ips": [
-          "Alice1"
-        ]
-      },
-      {
-        "t": "Game Files",
-        "n": "Multi-7 (Linx)",
-        "u": "https://linx.sny.sh/selif/psv-alice1-data.zip",
-        "sz": 1195065959,
-        "xp": "ux0:data/",
-        "ips": [
-          "Alice1"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/Anezium/American-McGees-Alice-PSVita-Port"
-      },
-      {
-        "t": "Documentation",
-        "n": "Installation & file checksums",
-        "u": "https://github.com/Anezium/American-McGees-Alice-PSVita-Port/blob/v2.0/INSTALL-CHECK.md"
-      },
-      {
-        "t": "Other",
-        "n": "PC Data Staging Script (stage_data.py)",
-        "u": "https://github.com/Anezium/American-McGees-Alice-PSVita-Port/blob/v2.0/vita/stage_data.py"
-      },
-      {
-        "t": "Issues",
-        "n": "Report a bug",
-        "u": "https://github.com/Anezium/American-McGees-Alice-PSVita-Port/issues"
-      }
-    ],
-    "ic": "https://archive.org/download/psvitaalive-american-mcgees-alice-alice1001/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-american-mcgees-alice-alice1001/shot_01.png",
-      "https://archive.org/download/psvitaalive-american-mcgees-alice-alice1001/shot_02.png",
-      "https://archive.org/download/psvitaalive-american-mcgees-alice-alice1001/shot_03.png",
-      "https://archive.org/download/psvitaalive-american-mcgees-alice-alice1001/shot_04.png",
-      "https://archive.org/download/psvitaalive-american-mcgees-alice-alice1001/shot_05.png"
-    ],
-    "sn": "GitHub",
-    "su": "https://github.com/Anezium/American-McGees-Alice-PSVita-Port",
-    "rp": "https://github.com/Anezium/American-McGees-Alice-PSVita-Port/releases/tag/v2.0.2",
-    "cl": "v2.0.2 hotfix (ALICE1001, APP_VER=02.02): fixes Save/Load menu freezes, wrong save slot placement (persistent numbered slots with true in-place overwrites), broken Load/Delete actions and touch-to-controller transition, disappearing PlayStation button icons, and manual-save 3D thumbnails on native SCE GXM. Includes the v2.0.1 triple-buffered sceAudioOutOutput fix for PS Vita audio crackling, on top of the v2.0 native SCE GXM rewrite (native 960 × 544 up to 60 FPS with live 60/30 FPS toggle, ~3–4 s map loads, zero libshacccg.suprx requirement, hardware gamma, real-time mirrors/portals, native PS Vita auto-updater, Select-triggered 36-map Level & Difficulty Selector, and 7 verified languages/dubs plus community fansubs)."
   },
   {
     "id": "atlas-vita",
@@ -966,65 +1148,6 @@
         "u": "https://archive.org/download/psvitaalive-subahibi-psvita/subahibi-psvita%20v1.2.2.vpk",
         "rec": true
       }
-    ]
-  },
-  {
-    "id": "super-mario-galaxy",
-    "tid": "SMGV00001",
-    "n": "Super Mario Galaxy",
-    "d": "Super Mario Galaxy, running natively on PS Vita. Rear touch Star Bit aiming, touch and tilt controls.",
-    "ld": "This is Super Mario Galaxy running natively on a PS Vita. There's no emulator and no streaming involved: the game itself was rebuilt to run on the Vita's own processor and graphics chip.",
-    "aids": [
-      "cboc-vita-lab"
-    ],
-    "cid": "ports",
-    "sids": [
-      "adventure",
-      "platformer",
-      "puzzle",
-      "source-port"
-    ],
-    "v": "3.2",
-    "vd": "2026-12-17",
-    "req": "- ur0:data/libshacccg.suprx\n- You'll need your own copy of the game (Wii, USA, RMGE01).",
-    "sz": 13977364,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/smg-vita/super-mario-galaxy%20v3.2.vpk",
-        "sz": 13977364,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files USA",
-        "u": "https://archive.org/download/smg-vita/Game%20Files%20for%20PSVA.zip",
-        "sz": 2469606195,
-        "xp": "ux0:data/",
-        "ips": [
-          "smg"
-        ]
-      },
-      {
-        "t": "Mod",
-        "n": "HD Textures",
-        "u": "https://archive.org/download/smg-vita/hdtex.pack",
-        "sz": 4718592,
-        "xp": "ux0:data/smg/"
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/CBOC-Vita-Lab/galaxy-vita"
-      }
-    ],
-    "ic": "https://archive.org/download/smg-vita/New%20icon0.png",
-    "ss": [
-      "https://archive.org/download/smg-vita/shot0.png",
-      "https://archive.org/download/smg-vita/shot.png",
-      "https://archive.org/download/smg-vita/shot1.png"
     ]
   },
   {
@@ -3101,79 +3224,6 @@
     ]
   },
   {
-    "id": "project-zero",
-    "tid": "PZEROEU01",
-    "n": "Project Zero (Fatal Frame)",
-    "d": "Explore Himuro Mansion and use the Camera Obscura to fight ghosts in this PS Vita port of the European PS2 game.",
-    "ld": "Miku Hinasaki enters Himuro Mansion to find her missing brother. Your only defense is the Camera Obscura. Let a spirit get close, line up the shot and release the shutter.\n\nThis 25th anniversary beta runs at the Vita’s native 960 × 544 resolution. Aim with the sticks or enable gyro aiming in Settings. The game targets 30 FPS by default and offers an experimental 60 FPS mode.\n\nChoose English, French, German, Italian or Spanish at startup. With the Japanese pack, you can switch to Japanese voices and cutscenes while keeping menus and subtitles in your chosen language.\n\nUnofficial PS Vita port by Anezium, based on MikuPan and Himuro by Mikompilation.",
-    "aids": [
-      "anezium"
-    ],
-    "cid": "ports",
-    "sids": [
-      "adventure",
-      "source-port",
-      "horror",
-      "survival"
-    ],
-    "v": "1.1.1-beta",
-    "vd": "2026-12-14",
-    "req": "Requires Project Zero (Europe, SLES-50821) and Zero (Japan, SLPS-25074) for the Japanese pack. Install the VPK and choose ONE of the two identical EU + JP servers. Allow 11 GB free if downloading and extracting on the Vita. For manual installation, extract data.zip directly into ux0:data/MikuPan/ and check for IMG_HD.BIN there. For Japanese audio, go to Settings > Special > Japanese Disc > Search and restart the game. Existing compatible EU installations can update the VPK alone. Back up ux0:data/MikuPan/ before removing game data, including saves and albums.",
-    "sz": 11464573,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-project-zero/project-zero%20v1.1.1-beta.vpk",
-        "sz": 11464573,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files EU + JP",
-        "u": "https://archive.org/download/psvitaalive-project-zero/Game%20Files%20for%20PSVA%20Fatal%20Frame.zip",
-        "sz": 5583457485,
-        "xp": "ux0:data/",
-        "ips": [
-          "MikuPan"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/Anezium/MikuPan-PSVita"
-      },
-      {
-        "t": "Documentation",
-        "n": "Installation guide",
-        "u": "https://github.com/Anezium/MikuPan-PSVita/blob/v1.00-beta/README.md#installation"
-      },
-      {
-        "t": "Other",
-        "n": "VitaDataKit for PC and Mac",
-        "u": "https://github.com/Anezium/MikuPan-PSVita/releases/download/v1.00-beta/VitaDataKit-EU-25th.zip"
-      },
-      {
-        "t": "Issues",
-        "n": "Report a bug",
-        "u": "https://github.com/Anezium/MikuPan-PSVita/issues"
-      }
-    ],
-    "ic": "https://archive.org/download/psvitaalive-project-zero/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-project-zero/shot_01.png",
-      "https://archive.org/download/psvitaalive-project-zero/shot_02.png",
-      "https://archive.org/download/psvitaalive-project-zero/shot_03.png",
-      "https://archive.org/download/psvitaalive-project-zero/shot_04.png",
-      "https://archive.org/download/psvitaalive-project-zero/shot_05.png"
-    ],
-    "sn": "GitHub",
-    "su": "https://github.com/Anezium/MikuPan-PSVita",
-    "rp": "https://github.com/Anezium/MikuPan-PSVita/releases/tag/v1.00-beta",
-    "cl": "First public beta for the 25th anniversary of Fatal Frame. Native 960 × 544 rendering, optional gyro aiming, experimental 60 FPS and optional Japanese audio. Tested on PS Vita hardware. The Night 1 hall mirror can slow the game down in both modes. A full playthrough is still pending."
-  },
-  {
     "id": "tsik-vita",
     "tid": "KNIF00541",
     "n": "TSUKIHIME -A piece of blue glass moon- (PS Vita Port)",
@@ -4675,56 +4725,6 @@
           "hawx"
         ]
       }
-    ]
-  },
-  {
-    "id": "kingdom-hearts-vita-remix",
-    "tid": "KHDC00001",
-    "n": "Kingdom Hearts - VITA REMIX",
-    "d": "A native PS Vita port of Kingdom Hearts Final Mix (PS2)",
-    "ld": "A native PS Vita port of Kingdom Hearts Final Mix (PS2), built from the kh1-decomp matching decompilation.",
-    "aids": [
-      "ggdrn",
-      "shayvd"
-    ],
-    "cid": "ports",
-    "sids": [
-      "adventure",
-      "strategy",
-      "source-port"
-    ],
-    "v": "0.4.0",
-    "vd": "2026-12-11",
-    "req": "- libshacccg.suprx\n- Add your disc image. Copy your own ISO to ux0:data/kh1/kh1.iso. The EN VPK reads the English-patched ISO (or the Japanese one)\n-",
-    "sz": 4251241,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/kingdom-hearts-final-mix-ps2-ps-vita/kingdom-hearts-vita-remix%20v0.4.0.vpk",
-        "sz": 4251241,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/kingdom-hearts-final-mix-ps2-ps-vita/Game%20Files%20for%20PSVA.zip",
-        "sz": 3543348019,
-        "xp": "ux0:data/",
-        "ips": [
-          "kh1"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/ShayVD/kh1-vita"
-      }
-    ],
-    "ic": "https://archive.org/download/kingdom-hearts-final-mix-ps2-ps-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/kingdom-hearts-final-mix-ps2-ps-vita/shot0.png"
     ]
   },
   {
