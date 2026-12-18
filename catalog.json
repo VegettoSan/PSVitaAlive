@@ -279,6 +279,46 @@
     ]
   },
   {
+    "id": "pijava-vita",
+    "tid": "PJAV00001",
+    "n": "Pi Java Vita",
+    "d": "Pi Java Vita — 面向 PlayStation Vita 的 J2ME / MIDP 手机游戏模拟器原生中文移植版 (C++17 + 三核 Cortex-A9 SMP + ARMv7 NEON 3D 加速 + vita2d/SceGxm)",
+    "ld": "面向 PlayStation Vita 自制软件环境的原生 C++17 J2ME / MIDP 手机游戏模拟器 移植自上游项目 incuryou/PiJava · 由 AI 辅助完成移植与运行说明编写",
+    "aids": [
+      "kowming"
+    ],
+    "cid": "emulators",
+    "sids": [
+      "java-me"
+    ],
+    "req": "- No Bundled Game ROMs / JARs: Neither this repository nor the automated GitHub Release .vpk packages contain any commercial or copyrighted J2ME game files (.jar / .jad). Copy your legally obtained games to ux0:data/PiJava/games/.",
+    "st": "Archive",
+    "v": "0.89",
+    "vd": "2026-12-18",
+    "sz": 16022669,
+    "ic": "https://archive.org/download/psvitaalive-pijava-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-pijava-vita/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1486581855",
+    "su": "https://github.com/KoWming/PiJava-Vita",
+    "rp": "https://github.com/KoWming/PiJava-Vita/releases/tag/v0.86",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/KoWming/PiJava-Vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/KoWming/PiJava-Vita/releases/download/v0.89/PiJava-Vita-v0.89.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "psp2xmb",
     "tid": "PSP2XMB",
     "n": "psp2xmb",
@@ -802,46 +842,6 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-nova-launcher-nova00001/nova-launcher%20v0.4.4.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
-    "id": "pijava-vita",
-    "tid": "PJAV00001",
-    "n": "Pi Java Vita",
-    "d": "Pi Java Vita — 面向 PlayStation Vita 的 J2ME / MIDP 手机游戏模拟器原生中文移植版 (C++17 + 三核 Cortex-A9 SMP + ARMv7 NEON 3D 加速 + vita2d/SceGxm)",
-    "ld": "面向 PlayStation Vita 自制软件环境的原生 C++17 J2ME / MIDP 手机游戏模拟器 移植自上游项目 incuryou/PiJava · 由 AI 辅助完成移植与运行说明编写",
-    "aids": [
-      "kowming"
-    ],
-    "cid": "emulators",
-    "sids": [
-      "java-me"
-    ],
-    "req": "- No Bundled Game ROMs / JARs: Neither this repository nor the automated GitHub Release .vpk packages contain any commercial or copyrighted J2ME game files (.jar / .jad). Copy your legally obtained games to ux0:data/PiJava/games/.",
-    "st": "Archive",
-    "v": "0.88",
-    "vd": "2026-12-17",
-    "sz": 10023975,
-    "ic": "https://archive.org/download/psvitaalive-pijava-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-pijava-vita/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1486581855",
-    "su": "https://github.com/KoWming/PiJava-Vita",
-    "rp": "https://github.com/KoWming/PiJava-Vita/releases/tag/v0.86",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/KoWming/PiJava-Vita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-pijava-vita/pijava-vita%20v0.88.vpk",
         "rec": true
       }
     ]
