@@ -12,10 +12,10 @@
     "sids": [
       "launcher"
     ],
-    "v": "0.5.4",
-    "vd": "2026-12-17",
+    "v": "0.5.5",
+    "vd": "2026-12-18",
     "req": "Not specified",
-    "sz": 15294881,
+    "sz": 15296294,
     "st": "Verified",
     "ic": "https://raw.githubusercontent.com/Eurycake/Modernflow/main/assets/sce_sys/icon0.png",
     "ss": [
@@ -28,7 +28,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-modernflow/modernflow%20v0.5.4.vpk",
+        "u": "https://github.com/Eurycake/Modernflow/releases/download/v0.5.5/modernflow_v0.5.5.vpk",
         "rec": true
       },
       {
@@ -44,6 +44,115 @@
     ],
     "rp": "https://github.com/Eurycake/Modernflow/releases",
     "ua": "2026-12-14T14:34:22+00:00"
+  },
+  {
+    "id": "kingdom-hearts-re-coded",
+    "tid": "KHRC00001",
+    "n": "Kingdom Hearts RE:CODED",
+    "d": "Port of Decompilation of Kingdom Hearts - RE:CODED to PS VITA",
+    "ld": "An experimental native PS Vita port of the European Nintendo DS release. It recompiles the ARM9 game code from the Re:coded decompilation for Vita and provides a compatibility layer for DS graphics, audio, input, and cartridge access. vitaGL drives rendering on the Vita GPU. The port reads game data from your own cartridge dump at runtime.",
+    "aids": [
+      "ggdrn"
+    ],
+    "cid": "ports",
+    "sids": [
+      "adventure",
+      "strategy",
+      "source-port"
+    ],
+    "v": "1.0.0",
+    "vd": "2026-12-18",
+    "req": "- libshacccg.suprx\n- Create ux0:data/khrecoded/ and copy your own European Nintendo DS ROM dump into it as coded.nds\n- Launch Kingdom Hearts RE:CODED - VITA REMIX from the LiveArea bubble. Press L + R + Select to open the Port Menu.",
+    "sz": 2805312,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/ggdrn/kh-re-coded-vita/releases/download/1.0.0/recoded_v1.0.0.vpk",
+        "sz": 2805312,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/kingdom-hearts-recoded-khrc00001/Game%20Files%20for%20PSVA.zip",
+        "sz": 236453888,
+        "xp": "ux0:data/",
+        "ips": [
+          "khrecoded"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/ggdrn/kh-re-coded-vita"
+      }
+    ],
+    "ic": "https://archive.org/download/kingdom-hearts-recoded-khrc00001/icon0.png",
+    "ss": [
+      "https://archive.org/download/kingdom-hearts-recoded-khrc00001/shot0.png",
+      "https://archive.org/download/kingdom-hearts-recoded-khrc00001/shot1.png"
+    ]
+  },
+  {
+    "id": "nfs-carbon",
+    "tid": "NFSCVITA0",
+    "n": "NFS Carbon",
+    "d": "Need for Speed Carbon, on the PS Vita",
+    "ld": "Need for Speed Carbon (PC v1.4) on the PS Vita: static recompilation of your own NFSC.exe with a sceGxm renderer. Unofficial fan port.",
+    "aids": [
+      "swisha33"
+    ],
+    "cid": "ports",
+    "sids": [
+      "racing",
+      "simulation",
+      "source-port"
+    ],
+    "v": "0.8.3",
+    "vd": "2026-12-18",
+    "req": "- PS Vita with HENkaku / Ensō and VitaShell\n- About 5.5 GB free on the memory card\n- CapUnlocker is strongly recommended: it lets the port use the Vita's fourth CPU core.",
+    "sz": 16180948,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Swisha33/NFSCVita/releases/download/v0.8.3/NFSCVita.vpk",
+        "sz": 16180948,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/NFSCVita/Game%20Files%20for%20PSVA.zip",
+        "sz": 4187593114,
+        "xp": "ux0:data/",
+        "ips": [
+          "NFSCVITA"
+        ]
+      },
+      {
+        "t": "Plugin",
+        "n": "CapUnlocker 1.4 (Recommended)",
+        "u": "https://archive.org/download/plugins-ps-vita/CapUnlocker.skprx",
+        "sz": 5222,
+        "xp": "ur0:tai/",
+        "sec": "*KERNEL",
+        "ln": "ur0:tai/CapUnlocker.skprx",
+        "rq": false
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/Swisha33/NFSCVita"
+      }
+    ],
+    "ic": "https://archive.org/download/NFSCVita/icon0.png",
+    "ss": [
+      "https://archive.org/download/NFSCVita/shot0.png"
+    ]
   },
   {
     "id": "american-mcgees-alice",
@@ -416,65 +525,6 @@
         "u": "https://github.com/jorgehontoriaj/m-vave-fm1-psvita/releases/download/v02.21/fm1vita-02.21.vpk",
         "rec": true
       }
-    ]
-  },
-  {
-    "id": "nfs-carbon",
-    "tid": "NFSCVITA0",
-    "n": "NFS Carbon",
-    "d": "Need for Speed Carbon, on the PS Vita",
-    "ld": "Need for Speed Carbon (PC v1.4) on the PS Vita: static recompilation of your own NFSC.exe with a sceGxm renderer. Unofficial fan port.",
-    "aids": [
-      "swisha33"
-    ],
-    "cid": "ports",
-    "sids": [
-      "racing",
-      "simulation",
-      "source-port"
-    ],
-    "v": "0.8.2",
-    "vd": "2026-12-17",
-    "req": "- PS Vita with HENkaku / Ensō and VitaShell\n- About 5.5 GB free on the memory card\n- CapUnlocker is strongly recommended: it lets the port use the Vita's fourth CPU core.",
-    "sz": 16184734,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/NFSCVita/nfs-carbon%20v0.8.2.vpk",
-        "sz": 16184734,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/NFSCVita/Game%20Files%20for%20PSVA.zip",
-        "sz": 4187593114,
-        "xp": "ux0:data/",
-        "ips": [
-          "NFSCVITA"
-        ]
-      },
-      {
-        "t": "Plugin",
-        "n": "CapUnlocker 1.4 (Recommended)",
-        "u": "https://archive.org/download/plugins-ps-vita/CapUnlocker.skprx",
-        "sz": 5222,
-        "xp": "ur0:tai/",
-        "sec": "*KERNEL",
-        "ln": "ur0:tai/CapUnlocker.skprx",
-        "rq": false
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/Swisha33/NFSCVita"
-      }
-    ],
-    "ic": "https://archive.org/download/NFSCVita/icon0.png",
-    "ss": [
-      "https://archive.org/download/NFSCVita/shot0.png"
     ]
   },
   {
@@ -6879,56 +6929,6 @@
     "ic": "https://archive.org/download/kh-days-vita/icon0.png",
     "ss": [
       "https://archive.org/download/kh-days-vita/shot0.png"
-    ]
-  },
-  {
-    "id": "kingdom-hearts-re-coded",
-    "tid": "KHRC00001",
-    "n": "Kingdom Hearts RE:CODED",
-    "d": "Port of Decompilation of Kingdom Hearts - RE:CODED to PS VITA",
-    "ld": "An experimental native PS Vita port of the European Nintendo DS release. It recompiles the ARM9 game code from the Re:coded decompilation for Vita and provides a compatibility layer for DS graphics, audio, input, and cartridge access. vitaGL drives rendering on the Vita GPU. The port reads game data from your own cartridge dump at runtime.",
-    "aids": [
-      "ggdrn"
-    ],
-    "cid": "ports",
-    "sids": [
-      "adventure",
-      "strategy",
-      "source-port"
-    ],
-    "v": "0.8.0",
-    "vd": "2026-12-07",
-    "req": "- libshacccg.suprx\n- Create ux0:data/khrecoded/ and copy your own European Nintendo DS ROM dump into it as coded.nds\n- Launch Kingdom Hearts RE:CODED - VITA REMIX from the LiveArea bubble. Press L + R + Select to open the Port Menu.",
-    "sz": 2811650,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/kingdom-hearts-recoded-khrc00001/kingdom-hearts-re-coded%20v0.8.0.vpk",
-        "sz": 2811650,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/kingdom-hearts-recoded-khrc00001/Game%20Files%20for%20PSVA.zip",
-        "sz": 236453888,
-        "xp": "ux0:data/",
-        "ips": [
-          "khrecoded"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/ggdrn/kh-re-coded-vita"
-      }
-    ],
-    "ic": "https://archive.org/download/kingdom-hearts-recoded-khrc00001/icon0.png",
-    "ss": [
-      "https://archive.org/download/kingdom-hearts-recoded-khrc00001/shot0.png",
-      "https://archive.org/download/kingdom-hearts-recoded-khrc00001/shot1.png"
     ]
   },
   {
