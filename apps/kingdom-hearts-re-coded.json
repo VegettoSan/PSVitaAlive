@@ -13,17 +13,17 @@
     "strategy",
     "source-port"
   ],
-  "v": "0.8.0",
-  "vd": "2026-12-07",
+  "v": "1.0.0",
+  "vd": "2026-12-18",
   "req": "- libshacccg.suprx\n- Create ux0:data/khrecoded/ and copy your own European Nintendo DS ROM dump into it as coded.nds\n- Launch Kingdom Hearts RE:CODED - VITA REMIX from the LiveArea bubble. Press L + R + Select to open the Port Menu.",
-  "sz": 2811650,
+  "sz": 2805312,
   "st": "Verified",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/kingdom-hearts-recoded-khrc00001/kingdom-hearts-re-coded%20v0.8.0.vpk",
-      "sz": 2811650,
+      "u": "https://github.com/ggdrn/kh-re-coded-vita/releases/download/1.0.0/recoded_v1.0.0.vpk",
+      "sz": 2805312,
       "rec": true
     },
     {
