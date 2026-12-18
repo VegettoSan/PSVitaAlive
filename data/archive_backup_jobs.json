@@ -58,20 +58,6 @@
       "reconcile_checks": 0,
       "retry_uploads": 0,
       "last_checked_at": "2026-12-18T06:04:20+00:00"
-    },
-    "bully-vitamodmenu": {
-      "version": "1.5",
-      "source_url": "https://github.com/dustinbeckford/bully-vitamodmenu/releases/download/v1.5/BullyModMenu.vpk",
-      "archive_identifier": "psvitaalive-bully-vitamodmenu-bmmi00001",
-      "filename": "bully-vitamodmenu v1.5.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-18T09:35:09+00:00",
-      "size_bytes": 242322,
-      "title_id": "BMMI00001",
-      "sha256": "d312d14746ee4429dfd5190e6c4a5cfdb7e0822bf4a6098331b52973c42cb6ec",
-      "md5": "115c4e5a64580207299e35336e547e7b",
-      "reconcile_checks": 0,
-      "retry_uploads": 0
     }
   },
   "superseded": {
