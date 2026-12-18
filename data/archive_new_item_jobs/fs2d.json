@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fs2d/a47e22dee207a32c711b1817054340721ad316080fe3e68eb1a0134211b70c96.png": "shot_01.png"
   },
   "attempted": [
-    "fs2d v0.2.vpk"
+    "fs2d v0.2.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-18T15:05:47+00:00",
