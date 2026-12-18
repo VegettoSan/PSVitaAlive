@@ -1,0 +1,50 @@
+{
+  "app_id": "fs2d",
+  "identifier": "psvitaalive-fs2d-fstd00001",
+  "source_url": "https://github.com/erinthegato/fs2d/releases/download/v0.2/fs2d.vpk",
+  "files": {
+    "fs2d v0.2.vpk": {
+      "size": 1859718,
+      "md5": "affbd222650206af1d47095e78bb3679",
+      "sha256": "941ce2545f27fb17c740b3ae106541e9049fd73aab0ee4f3a93dec8ef181a015"
+    },
+    "icon0.png": {
+      "size": 2405,
+      "md5": "0930951d2399196592a25ad6d87edaea",
+      "sha256": "785404692d55bd36992696708c398e9787c9969dbbc8aaf0c5944dc550c884e3"
+    },
+    "shot_01.png": {
+      "size": 8435,
+      "md5": "7240582e5207ac1ee77545da00c49c32",
+      "sha256": "a47e22dee207a32c711b1817054340721ad316080fe3e68eb1a0134211b70c96"
+    },
+    "SOURCES.txt": {
+      "size": 613,
+      "md5": "c22fcbe1f8fb358a1c0f3bdfb1881869",
+      "sha256": "a1fc3b31141a0de312b7409b3963392cc5918031b7292c7d2261c96b32776fdf"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fs2d/785404692d55bd36992696708c398e9787c9969dbbc8aaf0c5944dc550c884e3.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fs2d/a47e22dee207a32c711b1817054340721ad316080fe3e68eb1a0134211b70c96.png": "shot_01.png"
+  },
+  "attempted": [
+    "fs2d v0.2.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-18T15:05:47+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "FSTD00001",
+    "name": "FS2D Open Skies",
+    "search_title": "FS2D Open Skies",
+    "version": "0.2",
+    "repo": "erinthegato/fs2d",
+    "tag": "v0.2",
+    "asset": "fs2d.vpk",
+    "url": "https://github.com/erinthegato/fs2d/releases/download/v0.2/fs2d.vpk",
+    "size": 1859718,
+    "sha256": "941ce2545f27fb17c740b3ae106541e9049fd73aab0ee4f3a93dec8ef181a015",
+    "creator": "erinthegato"
+  }
+}
