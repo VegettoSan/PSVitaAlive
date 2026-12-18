@@ -1,0 +1,68 @@
+{
+  "app_id": "dqvi-vita",
+  "identifier": "psvitaalive-dqvi-vita-dqvin0001",
+  "source_url": "https://github.com/frangarcj/dqvi_vita/releases/download/v1.0.0/dqvin.vpk",
+  "files": {
+    "dqvi-vita v1.0.0.vpk": {
+      "size": 1673887,
+      "md5": "b4ab52b4d9fad43db7ef945b18b0415c",
+      "sha256": "86b8364fd5594b7c05f61e5cb8f665a2a46cee75b7a893e5b03a4830b3ab3156"
+    },
+    "icon0.png": {
+      "size": 15730,
+      "md5": "18d1466ddb5299787e88fd915005d9ad",
+      "sha256": "5440362f66db2fcd4d8562dd81e00b3866f1048f48fd6f40726d1a2e79130236"
+    },
+    "shot_01.jpg": {
+      "size": 146716,
+      "md5": "7bce2604f724b2d27a0691f2988eec2b",
+      "sha256": "f70d16b4eaf5c130d77540a9bef26448cdd8b069528365b83a863c33f1868a84"
+    },
+    "shot_02.jpg": {
+      "size": 147688,
+      "md5": "4905d5428edcb2bd49c01b8f88ca920f",
+      "sha256": "6d19f55021a116e9670871d7a6ca7d1cfab3906e64294d29d4239dddc2f4b187"
+    },
+    "shot_03.jpg": {
+      "size": 182468,
+      "md5": "a3e78f5ec4f47ee4c0628e6226fb4db1",
+      "sha256": "a738b6dc9ba4f0b07914ad0288bffea04a060fc5dece147e37904b1644f5db09"
+    },
+    "shot_04.jpg": {
+      "size": 202265,
+      "md5": "d62b30c318a00f8a36c577577ca7e437",
+      "sha256": "b9859035ceb83b9bb941e6b3be381fd55af8ed45fc5d56dec06c6897bac3951d"
+    },
+    "SOURCES.txt": {
+      "size": 1132,
+      "md5": "ce97e9cbea0569c120ae6f3aa3eefd68",
+      "sha256": "df83560bbe8207ee7a953ed3e39ecc74010762f99a25f5f03dec2f7de34c2c31"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dqvi-vita/5440362f66db2fcd4d8562dd81e00b3866f1048f48fd6f40726d1a2e79130236.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dqvi-vita/f70d16b4eaf5c130d77540a9bef26448cdd8b069528365b83a863c33f1868a84.jpg": "shot_01.jpg",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dqvi-vita/6d19f55021a116e9670871d7a6ca7d1cfab3906e64294d29d4239dddc2f4b187.jpg": "shot_02.jpg",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dqvi-vita/a738b6dc9ba4f0b07914ad0288bffea04a060fc5dece147e37904b1644f5db09.jpg": "shot_03.jpg",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dqvi-vita/b9859035ceb83b9bb941e6b3be381fd55af8ed45fc5d56dec06c6897bac3951d.jpg": "shot_04.jpg"
+  },
+  "attempted": [
+    "dqvi-vita v1.0.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-18T23:48:25+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "DQVIN0001",
+    "name": "Dragon Quest VI",
+    "search_title": "Dragon Quest VI",
+    "version": "1.0.0",
+    "repo": "frangarcj/dqvi_vita",
+    "tag": "v1.0.0",
+    "asset": "dqvin.vpk",
+    "url": "https://github.com/frangarcj/dqvi_vita/releases/download/v1.0.0/dqvin.vpk",
+    "size": 1673887,
+    "sha256": "86b8364fd5594b7c05f61e5cb8f665a2a46cee75b7a893e5b03a4830b3ab3156",
+    "creator": "frangarcj"
+  }
+}
