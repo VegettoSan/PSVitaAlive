@@ -313,7 +313,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/KoWming/PiJava-Vita/releases/download/v0.89/PiJava-Vita-v0.89.vpk",
+        "u": "https://archive.org/download/psvitaalive-pijava-vita/pijava-vita%20v0.89.vpk",
         "rec": true
       }
     ]
@@ -1928,6 +1928,46 @@
     "si": "gh:1494120170",
     "su": "https://github.com/noxgp/fnaf4_ps_vita",
     "rp": "https://github.com/noxgp/fnaf4_ps_vita/releases/tag/v1.0.0"
+  },
+  {
+    "id": "fs2d",
+    "tid": "FSTD00001",
+    "n": "FS2D Open Skies",
+    "d": "Side-scrolling vector flight simulator for PS Vita",
+    "ld": "A 3D flight simulator for the PS Vita with a PS1 look: chunky low-poly planes and hills, wobbly textures, shaky corners and dithered colours. You fly from inside a cockpit you can touch, or pick a cinematic camera.",
+    "aids": [
+      "erinthegato"
+    ],
+    "cid": "games",
+    "sids": [
+      "simulation"
+    ],
+    "req": "- go to ux0:data/VitaDrop/, select fs2d.vpk and press X to install.\n- Your Vita needs HENkaku/Ensō with VitaShell, and VitaDrop (https://github.com/erinthegato/VitaDrop) installed.\n- On the Vita, open VitaShell, go to ux0:data/VitaDrop/, select fs2d.vpk and press X to install.",
+    "st": "Archive",
+    "v": "0.2",
+    "vd": "2026-12-15",
+    "sz": 1859718,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fs2d/785404692d55bd36992696708c398e9787c9969dbbc8aaf0c5944dc550c884e3.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fs2d/a47e22dee207a32c711b1817054340721ad316080fe3e68eb1a0134211b70c96.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1494563790",
+    "su": "https://github.com/erinthegato/fs2d",
+    "rp": "https://github.com/erinthegato/fs2d/releases/tag/v0.2",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/erinthegato/fs2d"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/erinthegato/fs2d/releases/download/v0.2/fs2d.vpk",
+        "rec": true
+      }
+    ]
   },
   {
     "id": "glimmerdeep-psvita",
