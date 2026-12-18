@@ -28,7 +28,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Eurycake/Modernflow/releases/download/v0.5.5/modernflow_v0.5.5.vpk",
+        "u": "https://archive.org/download/psvitaalive-modernflow/modernflow%20v0.5.5.vpk",
         "rec": true
       },
       {
@@ -124,7 +124,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/dustinbeckford/bully-vitamodmenu/releases/download/v1.5/BullyModMenu.vpk",
+        "u": "https://archive.org/download/psvitaalive-bully-vitamodmenu-bmmi00001/bully-vitamodmenu%20v1.5.vpk",
         "rec": true
       }
     ]
@@ -273,7 +273,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Buyukcaglar/NFS3/releases/download/v1.3.5/NFS3-v1.3.5-PSVita-nodata.vpk",
+        "u": "https://archive.org/download/psvitaalive-nfs3/nfs3%20v1.3.5.vpk",
         "rec": true
       }
     ]
@@ -6356,10 +6356,10 @@
     "v": "0.1.0-alpha",
     "vd": "2026-12-08",
     "sz": 2267707,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-roadrage/8d8f8489d8d797af1980dc3c2fe72139ffd8e1268aae83a804b0b29c7ce3fe1c.png",
+    "ic": "https://archive.org/download/psvitaalive-vita-roadrage-smrr00001/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-roadrage/83c673224e66aac90630435e57552e0c787734f59a2e54853debd2d83a0cb30a.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-roadrage/b0543ec430638c472a6a8755f3a7f64ff0b24333ffb5c085c41b6ffd8584b582.png"
+      "https://archive.org/download/psvitaalive-vita-roadrage-smrr00001/shot_01.png",
+      "https://archive.org/download/psvitaalive-vita-roadrage-smrr00001/shot_02.png"
     ],
     "sn": "Orbit",
     "si": "gh:1481581767",
@@ -6374,7 +6374,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/elmnt22/vita-roadrage/releases/download/v0.1.0-alpha/roadrage.vpk",
+        "u": "https://archive.org/download/psvitaalive-vita-roadrage-smrr00001/vita-roadrage%20v0.1.0-alpha.vpk",
         "rec": true
       }
     ]
