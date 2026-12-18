@@ -62,7 +62,7 @@
     "shot_05.jpg",
     "SOURCES.txt"
   ],
-  "status": "CREATING",
+  "status": "PUBLISHED_VERIFIED",
   "created_at": "2026-12-17T22:33:13+00:00",
   "source_spec": {
     "automatic": true,
@@ -77,5 +77,6 @@
     "size": 15142906,
     "sha256": "512cf8b2ee32139ebe3c1e88a118922a3c67a95c80fc380eac7673e371e758d8",
     "creator": "ATSPwang618, lisen (SpriteLisen)"
-  }
+  },
+  "completed_at": "2026-12-18T05:56:05+00:00"
 }
