@@ -25,11 +25,14 @@
       "rec": true
     },
     {
-      "t": "Data Files",
-      "n": "DATA + ISO",
+      "t": "Game Files",
+      "n": "Game Files",
       "u": "https://archive.org/download/dds1zipp/dds1.zip",
       "sz": 4509715661,
-      "xp": "ux0:data/"
+      "xp": "ux0:data/",
+      "ip": [
+        "dds1"
+      ]
     }
   ],
   "ic": "https://archive.org/download/dds1_title_16x9/dds1_icon.png",
