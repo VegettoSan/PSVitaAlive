@@ -2984,19 +2984,19 @@
     "req": "A homebrew-enabled PS Vita or PS TV, the VPK, and compatible game assets. The VPK alone cannot run the game. Download the separate 7z asset pack on a computer, extract it, and copy its assets directory to ux0:data/TSUKIHIME-RE/assets/. Keep the sibling saves/ directory when upgrading. PSVitaAlive does not install the asset pack automatically.",
     "sz": 15142906,
     "st": "Verified",
-    "ic": "https://raw.githubusercontent.com/ATSPwang618/tsik-vita/31c1b042ce6c0056dad889c9ad70e17e5dec0fc0/knife/vita/sce_sys/icon0.png",
+    "ic": "https://archive.org/download/psvitaalive-tsik-vita-knif00541/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/ATSPwang618/tsik-vita/31c1b042ce6c0056dad889c9ad70e17e5dec0fc0/%E9%A1%B9%E7%9B%AE%E6%88%AA%E5%9B%BE/2026-12-16-183359.jpg",
-      "https://raw.githubusercontent.com/ATSPwang618/tsik-vita/31c1b042ce6c0056dad889c9ad70e17e5dec0fc0/%E9%A1%B9%E7%9B%AE%E6%88%AA%E5%9B%BE/2026-12-16-183414.jpg",
-      "https://raw.githubusercontent.com/ATSPwang618/tsik-vita/31c1b042ce6c0056dad889c9ad70e17e5dec0fc0/%E9%A1%B9%E7%9B%AE%E6%88%AA%E5%9B%BE/2026-12-16-183509.jpg",
-      "https://raw.githubusercontent.com/ATSPwang618/tsik-vita/31c1b042ce6c0056dad889c9ad70e17e5dec0fc0/%E9%A1%B9%E7%9B%AE%E6%88%AA%E5%9B%BE/2026-12-16-183630.jpg",
-      "https://raw.githubusercontent.com/ATSPwang618/tsik-vita/31c1b042ce6c0056dad889c9ad70e17e5dec0fc0/%E9%A1%B9%E7%9B%AE%E6%88%AA%E5%9B%BE/2026-12-16-183652.jpg"
+      "https://archive.org/download/psvitaalive-tsik-vita-knif00541/shot_01.jpg",
+      "https://archive.org/download/psvitaalive-tsik-vita-knif00541/shot_02.jpg",
+      "https://archive.org/download/psvitaalive-tsik-vita-knif00541/shot_03.jpg",
+      "https://archive.org/download/psvitaalive-tsik-vita-knif00541/shot_04.jpg",
+      "https://archive.org/download/psvitaalive-tsik-vita-knif00541/shot_05.jpg"
     ],
     "l": [
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/ATSPwang618/tsik-vita/releases/download/0.13/tsuk-vita-0.13.vpk",
+        "u": "https://archive.org/download/psvitaalive-tsik-vita-knif00541/tsik-vita%20v0.13.vpk",
         "sz": 15142906,
         "rec": true
       },
