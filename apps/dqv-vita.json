@@ -1,0 +1,43 @@
+{
+  "id": "dqv-vita",
+  "tid": "DQVN00001",
+  "n": "Dragon Quest V",
+  "d": "Dragon Quest V (Android) native Unity-free port for PS Vita",
+  "ld": "A native PS Vita port of the Android version of *Dragon Quest V: Hand of the Heavenly Bride* (Square Enix, v1.0.3).",
+  "aids": [
+    "frangarcj"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- Install dqvn.vpk, kubridge (https://github.com/bythos14/kubridge/releases/) and FdFix (https://github.com/TheOfficialFloW/FdFix/releases/) (skip FdFix if you already use rePatch).\n- Convert your own Google Play v1.0.3 APK and OBB main.105 with the web converter (https://frangarcj.github.io/dqv_vita/) or tools/make_data.py, then copy the result to ux0:data/dqv/. See the README (https://github.com/frangarcj/dqv_vita#setup-end-users) for the full steps.\n- No Unity runtime is involved and no game data is included: you convert your own copy of the game once, on a PC.\n- A hacked PS Vita with taiHEN (https://github.com/yifanlu/taiHEN). Install kubridge: copy kubridge.skprx (releases (https://github.com/bythos14/kubridge/releases/)) to ux0:tai/ and add it under KERNEL in ux0:tai/config.txt:\n- Install FdFix (https://github.com/TheOfficialFloW/FdFix/releases/) (not needed if you use rePatch) so the game files stay open across a console suspend; the port also reopens them itself when a read fails.\n- Copy the contents of dqv_data/ (or of the folder you chose in the web page; or the dqv folder of dqv.zip) to ux0:data/dqv/ on the Vita (FTP via VitaShell, or USB). Total size ~400 MB.",
+  "st": "Archive",
+  "v": "1.0.0",
+  "vd": "2026-12-09",
+  "sz": 1621263,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dqv-vita/d78ead768a119bdd2358aef0c056176de458dfa9c9e7d0f39a266c0f6bb2fade.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dqv-vita/8c6060c915d0bf833d9c21695e85e6465cec09e17a2c620cc304367d11fdf83e.jpg",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dqv-vita/713c68a65b7e19e7c7516b8735d27da93a0bbc5badcc7fbbd2c55861571a1723.jpg",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dqv-vita/c08b1d01cdca76d95b25331158f353c95b429922ce9fbb6999cf9e61355ec01d.jpg",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dqv-vita/48d5eb2262f849d0a36391ad4ef753fb0b0b17638e2cf574d9a67c79309b049c.jpg"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1436275648",
+  "su": "https://github.com/frangarcj/dqv_vita",
+  "rp": "https://github.com/frangarcj/dqv_vita/releases/tag/v1.0.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/frangarcj/dqv_vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/frangarcj/dqv_vita/releases/download/v1.0.0/dqvn.vpk",
+      "rec": true
+    }
+  ]
+}

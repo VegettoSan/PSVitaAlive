@@ -1,0 +1,40 @@
+{
+  "id": "p3fes-recompiled",
+  "tid": "P3FES0001",
+  "n": "Persona 3 FES",
+  "d": "AI-Powered Static Recompilation of Persona 3 FES (USA)",
+  "ld": "An attempt at a static recompilation of *Shin Megami Tensei: Persona 3 FES* (NTSC-U `SLUS-21621`) The game's MIPS R5900 code is statically recompiled to C++ and run on a reimplementation of the PS2 hardware. No emulator is involved.",
+  "aids": [
+    "frangarcj"
+  ],
+  "cid": "emulators",
+  "sids": [
+    "other"
+  ],
+  "req": "- USA PS2 executable (SLUS-21621), so it contains no game data: you need your own copy of the disc.\n- A PS Vita or PS TV with HENkaku/Ensō and taiHEN installed (the app imports taiHEN).\n- About 6 GB free on ux0: for the game data, plus the VPK itself.\n- Extract the zip into the root of ux0: (it creates ux0:data/p3fes/).\n- Install the new VPK over the old one. Saves and the data in ux0:data/p3fes/ are kept; you do not need to\n- Attach ux0:data/p3fes/runtime.log (it is rewritten on every launch, so copy it before starting the game again) and\n- You need a PS Vita or PS TV with HENkaku/Ensō and taiHEN, and about 6 GB free on ux0:.\n- Extract the zip at the root of ux0: (it creates ux0:data/p3fes/) and start the game.\n- Updates only need the new VPK; saves (ux0:data/p3fes/memcards/) are kept. For bug reports attach",
+  "st": "Archive",
+  "v": "0.1.0-beta.2",
+  "vd": "2026-11-25",
+  "sz": 27538788,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/emulators.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/emulators.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1468949891",
+  "su": "https://github.com/frangarcj/p3fes-recompiled",
+  "rp": "https://github.com/frangarcj/p3fes-recompiled/releases/tag/v0.1.0-beta.2",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/frangarcj/p3fes-recompiled"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/frangarcj/p3fes-recompiled/releases/download/v0.1.0-beta.2/P3FES-Vita-v0.1.0-beta.2.vpk",
+      "rec": true
+    }
+  ]
+}
