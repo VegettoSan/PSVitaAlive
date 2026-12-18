@@ -1,0 +1,35 @@
+{
+  "id": "shin-megami-tensei-iii-nocturne",
+  "tid": "SMT3PORT1",
+  "n": "Shin Megami Tensei III: Nocturne",
+  "d": "Native PS Vita port of Shin Megami Tensei III: Nocturne (USA), built from the game's decompiled code.",
+  "ld": "A native PS Vita port of Shin Megami Tensei III: Nocturne (USA). It does not run an emulator. The game's own code, rebuilt from the community decompilation, is compiled for the Vita and draws with the Vita's GPU.\n\nYou need your own disc image of Shin Megami Tensei III: Nocturne (USA), a plain .iso. Nothing from the game is included. Put it in ux0:data/smt3 as disc.iso, together with the movies folder made from the same disc with tools/player_data.py (see the README on the releases page). The game makes its other folders, including the memory card, by itself.\n\nPort extras (hold L + R and press Select):\n- Widescreen: shows more of the scene; ON 2D 4:3 keeps menus and text in their 4:3 shape.\n- Upscaling at 1.5x or 2x for sharper edges and text (slower).\n- FPS counter, 4x screenshots, Random encounters on or off, Music on or off, Soft reset.\n- Debug switches for testing: Invincible party, Enemies at 1 HP, Skip movies and more.\n\nThis is a test build. Only the start of the game has been played; known problems are listed with each release.\n\nNeeds libshacccg.suprx extracted once (as for other vitaGL ports).",
+  "aids": [
+    "zilla416"
+  ],
+  "cid": "ports",
+  "sids": [
+    "rpg"
+  ],
+  "v": "rp50",
+  "vd": "2026-12-18",
+  "req": "- HENkaku (or similar) with \"Enable Unsafe Homebrew\" turned on.\n- libshacccg.suprx extracted once on your Vita (the shader compiler).\n- Your own Nocturne (USA) disc image, renamed disc.iso, in ux0:data/dds1.\n- Two folders made from your own disc with the included script (needs Python 3.8+ and ffmpeg on a PC): at3 (music) and movies. Put them in ux0:data/dds1 too.\n- Free space on ux0: about the size of your disc image plus the converted music and movies (several GB).\n- No game files are included in the VPK.",
+  "sz": 7025459,
+  "st": "Verified",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/zilla416/SMT3-port-releases/releases/download/rp50/smt3_rp50.vpk",
+      "sz": 7025459,
+      "rec": true
+    }
+  ],
+  "ic": "https://archive.org/download/nocturne_icon/nocturne_icon.png",
+  "ss": [
+    "https://archive.org/download/nocturne_title/nocturne_title.png"
+  ],
+  "sn": "GitHub",
+  "su": "https://github.com/zilla416/DDS-port-releases",
+  "rp": "https://github.com/zilla416/DDS-port-releases/releases"
+}
