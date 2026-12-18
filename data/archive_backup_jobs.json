@@ -58,20 +58,6 @@
       "reconcile_checks": 0,
       "retry_uploads": 0,
       "last_checked_at": "2026-12-18T17:49:37+00:00"
-    },
-    "kingdom-hearts-vita-remix": {
-      "version": "0.4.5",
-      "source_url": "https://github.com/ShayVD/kh1-vita/releases/download/v0.4.5/KH_VITA_REMIX_v0.4.5.vpk",
-      "archive_identifier": "kingdom-hearts-final-mix-ps2-ps-vita",
-      "filename": "kingdom-hearts-vita-remix v0.4.5.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-18T22:00:02+00:00",
-      "size_bytes": 4491084,
-      "title_id": "KHDC00001",
-      "sha256": "d52604f110eec9b19b8fc3e690d80a85c718838af1f13f2ea6f8ffd25d3bb71e",
-      "md5": "898831c7f713a2eab15491f3f493f577",
-      "reconcile_checks": 0,
-      "retry_uploads": 0
     }
   },
   "superseded": {
