@@ -1,0 +1,19 @@
+{
+  "app_id": "nfs-carbon",
+  "identifier": "NFSCVita",
+  "source_url": "https://github.com/Swisha33/NFSCVita/releases/download/v0.8.3/NFSCVita.vpk",
+  "files": {
+    "nfs-carbon v0.8.3.vpk": {
+      "size": 16180948,
+      "md5": "cf05a1e2beaca14e182e29b1ecb9e0ac",
+      "sha256": "7375de077450b80b52a54f19663e32f90040c9cd0810687ebec8c5fd7c0f7012"
+    }
+  },
+  "media": {},
+  "attempted": [
+    "nfs-carbon v0.8.3.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-18T06:05:07+00:00",
+  "existing_item": true
+}
