@@ -43,6 +43,20 @@
       "reconcile_checks": 0,
       "retry_uploads": 0,
       "last_checked_at": "2026-12-18T06:04:20+00:00"
+    },
+    "pijava-vita": {
+      "version": "0.89",
+      "source_url": "https://github.com/KoWming/PiJava-Vita/releases/download/v0.89/PiJava-Vita-v0.89.vpk",
+      "archive_identifier": "psvitaalive-pijava-vita",
+      "filename": "pijava-vita v0.89.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-18T13:28:56+00:00",
+      "size_bytes": 16022669,
+      "title_id": "PJAV00001",
+      "sha256": "78832ae2e107f3fedf09b6c9e2a4878932bbc05d52cc61de65f52c24f4466a4b",
+      "md5": "c6e4e060de968bf6cb4b7d35d02c3cc5",
+      "reconcile_checks": 0,
+      "retry_uploads": 0
     }
   },
   "superseded": {
