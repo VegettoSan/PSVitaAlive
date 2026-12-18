@@ -1104,6 +1104,12 @@
     "DQIVN0001": {
       "version": "1.0.0"
     },
+    "DQVIN0001": {
+      "version": "1.0.0"
+    },
+    "DQVN00001": {
+      "version": "1.0.0"
+    },
     "DRFINKLAB": {
       "version": "v.1.0"
     },
@@ -2765,6 +2771,9 @@
     },
     "OZXA00010": {
       "version": "rolling (pre-release)"
+    },
+    "P3FES0001": {
+      "version": "0.1.0-beta.2"
     },
     "PANG00001": {
       "version": "v.1.1"
