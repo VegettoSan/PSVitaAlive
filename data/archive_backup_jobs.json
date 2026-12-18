@@ -162,14 +162,6 @@
   },
   "deferred": [
     {
-      "app_id": "modernflow",
-      "version": "0.5.5",
-      "source_url": "https://github.com/Eurycake/Modernflow/releases/download/v0.5.5/modernflow_v0.5.5.vpk",
-      "queued_at": "2026-12-18T06:03:01+00:00",
-      "last_deferred_at": "2026-12-18T06:03:01+00:00",
-      "last_status": "VERIFYING"
-    },
-    {
       "app_id": "vitatrophy",
       "version": "0.3.0",
       "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
