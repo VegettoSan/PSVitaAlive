@@ -1,0 +1,19 @@
+{
+  "app_id": "super-mario-galaxy",
+  "identifier": "smg-vita",
+  "source_url": "https://github.com/CBOC-Vita-Lab/galaxy-vita/releases/download/v3.2.1/Galaxy-Vita.vpk",
+  "files": {
+    "super-mario-galaxy v3.2.1.vpk": {
+      "size": 13908613,
+      "md5": "513623ed722fca98ec97531d678ed7ca",
+      "sha256": "550b40a4c67e9ee1c805da2032eeeef14fd5d7c0300a07c60f7b74bcdf82e156"
+    }
+  },
+  "media": {},
+  "attempted": [
+    "super-mario-galaxy v3.2.1.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-18T22:11:01+00:00",
+  "existing_item": true
+}
