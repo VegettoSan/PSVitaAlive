@@ -28,7 +28,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Eurycake/Modernflow/releases/download/v0.5.4/modernflow_v0.5.4.vpk",
+        "u": "https://archive.org/download/psvitaalive-modernflow/modernflow%20v0.5.4.vpk",
         "rec": true
       },
       {
@@ -333,7 +333,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/iamkuper/horizon-launcher/releases/download/v0.8.9/Horizon.vpk",
+        "u": "https://archive.org/download/psvitaalive-horizon-launcher/horizon-launcher%20v0.8.9.vpk",
         "rec": true
       }
     ]
@@ -694,7 +694,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/haskou/subahibi-psvita/releases/download/v1.2.2/Subahibi.vpk",
+        "u": "https://archive.org/download/psvitaalive-subahibi-psvita/subahibi-psvita%20v1.2.2.vpk",
         "rec": true
       }
     ]
