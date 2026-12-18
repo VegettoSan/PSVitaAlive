@@ -46,6 +46,50 @@
     "ua": "2026-12-14T14:34:22+00:00"
   },
   {
+    "id": "alicehub",
+    "tid": "ALHB00001",
+    "n": "AliceHub",
+    "d": "开源跨平台 AliceSoft System 1–4 游戏原生运行环境",
+    "ld": "开源跨平台 AliceSoft System 1–4 游戏原生运行环境",
+    "aids": [
+      "tomorrowx6"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "launcher"
+    ],
+    "req": "- Android: Install the APK, tap the + FAB (or a catalog entry) to import a game, and tap Start Game. Storage can be switched between app-private and shared (Internal Storage → AliceHub) in Settings.",
+    "st": "Archive",
+    "v": "2cfff7c",
+    "vd": "2026-12-18",
+    "sz": 39310551,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/alicehub/19b0847f63020dcd34cf62140f31014ab6adfc51fa1a1d418b877ca35f00dd01.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/alicehub/092a9f07b742caa4b539040a18900f6e1e43938c041efbd4ea0fbcd57349205f.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/alicehub/33d6bac84508aafc78b706c47faac89f230772f46999e999f389819abb5ad812.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/alicehub/1ff09a079684eb9af54c732e385fc0e173b8c2d0dcf9047b9cf4990284dc5ce8.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/alicehub/6151b5d6d00066f0717f10ddec528b2aeaeb21de7e991b66b67a94839b71ce38.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/alicehub/312e105c6dba95fa07de5862f2930f50d1d3b185024cb1451840683b0c210ec3.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1450405552",
+    "su": "https://github.com/TomorrowX6/AliceHub",
+    "rp": "https://github.com/TomorrowX6/AliceHub/releases/tag/2cfff7c",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/TomorrowX6/AliceHub"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/TomorrowX6/AliceHub/releases/download/2cfff7c/AliceHub-2cfff7c-psvita.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "kingdom-hearts-re-coded",
     "tid": "KHRC00001",
     "n": "Kingdom Hearts RE:CODED",
@@ -69,7 +113,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/ggdrn/kh-re-coded-vita/releases/download/1.0.0/recoded_v1.0.0.vpk",
+        "u": "https://archive.org/download/kingdom-hearts-recoded-khrc00001/kingdom-hearts-re-coded%20v1.0.0.vpk",
         "sz": 2805312,
         "rec": true
       },
@@ -119,7 +163,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Swisha33/NFSCVita/releases/download/v0.8.3/NFSCVita.vpk",
+        "u": "https://archive.org/download/NFSCVita/nfs-carbon%20v0.8.3.vpk",
         "sz": 16180948,
         "rec": true
       },
@@ -6292,6 +6336,47 @@
       "https://raw.githubusercontent.com/Botarguirix/ValdisStoryVita/main/docs/arte/bg.png",
       "https://raw.githubusercontent.com/Botarguirix/ValdisStoryVita/main/docs/arte/image-1796183147896.jpg",
       "https://raw.githubusercontent.com/Botarguirix/ValdisStoryVita/main/docs/arte/image-1796183192023.jpg"
+    ]
+  },
+  {
+    "id": "vita-roadrage",
+    "tid": "SMRR00001",
+    "n": "Simpsons Road Rage",
+    "d": "A native port of The Simpsons Road Rage for the PlayStation Vita.",
+    "ld": "A native PlayStation Vita port of **The Simpsons Road Rage**, built on a C++ decompilation of the GameCube release and running the GameCube disc's own data on the console. That covers the front end, all six starting locations, passengers, traffic, pedestrians, the HUD, movies, sound and music, and saving.",
+    "aids": [
+      "elmnt22"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- You need your own copy of the game: The Simpsons Road Rage for GameCube, PAL (GSPP69). No game data is included.\n- Install roadrage.vpk with VitaShell (title ID SMRR00001). libshacccg.suprx must be at ur0:data/external/libshacccg.suprx.\n- Copy your disc image (.rvz, .iso or .gcm) to ux0:data/roadrage/. On the first start the game installs itself from it (a few minutes, about 800 MB free needed) and checks every file. Or copy the disc's extracted files to ux0:data/roadrage/data/ yourself.\n- This repository does not contain any game assets or assembly whatsoever. An existing copy of the game is required.\n- No game data is included. This repository has no game assets. You need\n- HENkaku / Ensō by TheFloW and contributors. Players need them to run",
+    "st": "Archive",
+    "v": "0.1.0-alpha",
+    "vd": "2026-12-08",
+    "sz": 2267707,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-roadrage/8d8f8489d8d797af1980dc3c2fe72139ffd8e1268aae83a804b0b29c7ce3fe1c.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-roadrage/83c673224e66aac90630435e57552e0c787734f59a2e54853debd2d83a0cb30a.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-roadrage/b0543ec430638c472a6a8755f3a7f64ff0b24333ffb5c085c41b6ffd8584b582.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1481581767",
+    "su": "https://github.com/elmnt22/vita-roadrage",
+    "rp": "https://github.com/elmnt22/vita-roadrage/releases/tag/v0.1.0-alpha",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/elmnt22/vita-roadrage"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/elmnt22/vita-roadrage/releases/download/v0.1.0-alpha/roadrage.vpk",
+        "rec": true
+      }
     ]
   },
   {

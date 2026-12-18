@@ -1,0 +1,41 @@
+{
+  "id": "vita-roadrage",
+  "tid": "SMRR00001",
+  "n": "Simpsons Road Rage",
+  "d": "A native port of The Simpsons Road Rage for the PlayStation Vita.",
+  "ld": "A native PlayStation Vita port of **The Simpsons Road Rage**, built on a C++ decompilation of the GameCube release and running the GameCube disc's own data on the console. That covers the front end, all six starting locations, passengers, traffic, pedestrians, the HUD, movies, sound and music, and saving.",
+  "aids": [
+    "elmnt22"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- You need your own copy of the game: The Simpsons Road Rage for GameCube, PAL (GSPP69). No game data is included.\n- Install roadrage.vpk with VitaShell (title ID SMRR00001). libshacccg.suprx must be at ur0:data/external/libshacccg.suprx.\n- Copy your disc image (.rvz, .iso or .gcm) to ux0:data/roadrage/. On the first start the game installs itself from it (a few minutes, about 800 MB free needed) and checks every file. Or copy the disc's extracted files to ux0:data/roadrage/data/ yourself.\n- This repository does not contain any game assets or assembly whatsoever. An existing copy of the game is required.\n- No game data is included. This repository has no game assets. You need\n- HENkaku / Ensō by TheFloW and contributors. Players need them to run",
+  "st": "Archive",
+  "v": "0.1.0-alpha",
+  "vd": "2026-12-08",
+  "sz": 2267707,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-roadrage/8d8f8489d8d797af1980dc3c2fe72139ffd8e1268aae83a804b0b29c7ce3fe1c.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-roadrage/83c673224e66aac90630435e57552e0c787734f59a2e54853debd2d83a0cb30a.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-roadrage/b0543ec430638c472a6a8755f3a7f64ff0b24333ffb5c085c41b6ffd8584b582.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1481581767",
+  "su": "https://github.com/elmnt22/vita-roadrage",
+  "rp": "https://github.com/elmnt22/vita-roadrage/releases/tag/v0.1.0-alpha",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/elmnt22/vita-roadrage"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/elmnt22/vita-roadrage/releases/download/v0.1.0-alpha/roadrage.vpk",
+      "rec": true
+    }
+  ]
+}
