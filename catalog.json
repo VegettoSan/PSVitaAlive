@@ -130,6 +130,50 @@
     ]
   },
   {
+    "id": "horizon-launcher",
+    "tid": "VLCH00001",
+    "n": "Horizon",
+    "d": "Horizon is a custom PS Vita launcher featuring a unified game library, homebrew store, background downloads, automatic updates, and built-in FTP.",
+    "ld": "A custom launcher for PlayStation Vita with a unified library, a homebrew store, and background package management.",
+    "aids": [
+      "iamkuper"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "homebrew-store"
+    ],
+    "req": "- If game data was not extracted, the Install button repeats the extraction.",
+    "st": "Archive",
+    "v": "0.9.0",
+    "vd": "2026-12-18",
+    "sz": 4881262,
+    "ic": "https://archive.org/download/psvitaalive-horizon-launcher/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-horizon-launcher/shot_01.png",
+      "https://archive.org/download/psvitaalive-horizon-launcher/shot_02.png",
+      "https://archive.org/download/psvitaalive-horizon-launcher/shot_03.png",
+      "https://archive.org/download/psvitaalive-horizon-launcher/shot_04.png",
+      "https://archive.org/download/psvitaalive-horizon-launcher/shot_05.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1499473143",
+    "su": "https://github.com/iamkuper/horizon-launcher",
+    "rp": "https://github.com/iamkuper/horizon-launcher/releases/tag/v0.8.5",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/iamkuper/horizon-launcher"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/iamkuper/horizon-launcher/releases/download/v0.9.0/Horizon.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "kingdom-hearts-re-coded",
     "tid": "KHRC00001",
     "n": "Kingdom Hearts RE:CODED",
@@ -412,6 +456,48 @@
     "rp": "https://github.com/zilla416/DDS-port-releases/releases"
   },
   {
+    "id": "vitasim",
+    "tid": "SIMS00001",
+    "n": "VitaSim",
+    "d": "The Sims Legacy Collection for PS Vita",
+    "ld": "VitaSim is a new engine, written from scratch for the PS Vita, that plays The Sims (2000) from the files of your own copy of The Sims Legacy Collection. It aims to look and behave as closely as possible to the original PC game.",
+    "aids": [
+      "reyanon"
+    ],
+    "cid": "ports",
+    "sids": [
+      "engine-port",
+      "simulation"
+    ],
+    "req": "- Custom objects, skins, walls and floors (CC) go into ux0:data/vitasim/Downloads/, as on the PC: copy your PC game's\n- bin). To bring a family over, copy its .FAM file into ux0:data/vitasim/UserData/Import/ (or from the PC's\n- You can also install the new VPK with VitaShell. Your saves and settings stay in ux0:data/vitasim/.",
+    "st": "Archive",
+    "v": "1.2.0",
+    "vd": "2026-12-18",
+    "sz": 3778368,
+    "ic": "https://archive.org/download/psvitaalive-vitasim/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-vitasim/shot_01.png",
+      "https://archive.org/download/psvitaalive-vitasim/shot_02.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1462745727",
+    "su": "https://github.com/Reyanon/VitaSim",
+    "rp": "https://github.com/Reyanon/VitaSim/releases/tag/v0.18.58",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Reyanon/VitaSim"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Reyanon/VitaSim/releases/download/v1.2.0/VitaSim_v1.2.0.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "american-mcgees-alice",
     "tid": "ALICE1001",
     "n": "American McGee's Alice",
@@ -616,50 +702,6 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-granny-smith-grsm00001/granny-smith%20v0.1.0-preview.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
-    "id": "horizon-launcher",
-    "tid": "VLCH00001",
-    "n": "Horizon",
-    "d": "Horizon is a custom PS Vita launcher featuring a unified game library, homebrew store, background downloads, automatic updates, and built-in FTP.",
-    "ld": "A custom launcher for PlayStation Vita with a unified library, a homebrew store, and background package management.",
-    "aids": [
-      "iamkuper"
-    ],
-    "cid": "utilities",
-    "sids": [
-      "homebrew-store"
-    ],
-    "req": "- If game data was not extracted, the Install button repeats the extraction.",
-    "st": "Archive",
-    "v": "0.8.9",
-    "vd": "2026-12-17",
-    "sz": 4870407,
-    "ic": "https://archive.org/download/psvitaalive-horizon-launcher/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-horizon-launcher/shot_01.png",
-      "https://archive.org/download/psvitaalive-horizon-launcher/shot_02.png",
-      "https://archive.org/download/psvitaalive-horizon-launcher/shot_03.png",
-      "https://archive.org/download/psvitaalive-horizon-launcher/shot_04.png",
-      "https://archive.org/download/psvitaalive-horizon-launcher/shot_05.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1499473143",
-    "su": "https://github.com/iamkuper/horizon-launcher",
-    "rp": "https://github.com/iamkuper/horizon-launcher/releases/tag/v0.8.5",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/iamkuper/horizon-launcher"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-horizon-launcher/horizon-launcher%20v0.8.9.vpk",
         "rec": true
       }
     ]
@@ -1603,48 +1645,6 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-towers-rebuilt-vita/towers-rebuilt-vita%20v1.8.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
-    "id": "vitasim",
-    "tid": "SIMS00001",
-    "n": "VitaSim",
-    "d": "The Sims Legacy Collection for PS Vita",
-    "ld": "VitaSim is a new engine, written from scratch for the PS Vita, that plays The Sims (2000) from the files of your own copy of The Sims Legacy Collection. It aims to look and behave as closely as possible to the original PC game.",
-    "aids": [
-      "reyanon"
-    ],
-    "cid": "ports",
-    "sids": [
-      "engine-port",
-      "simulation"
-    ],
-    "req": "- Custom objects, skins, walls and floors (CC) go into ux0:data/vitasim/Downloads/, as on the PC: copy your PC game's\n- bin). To bring a family over, copy its .FAM file into ux0:data/vitasim/UserData/Import/ (or from the PC's\n- You can also install the new VPK with VitaShell. Your saves and settings stay in ux0:data/vitasim/.",
-    "st": "Archive",
-    "v": "1.1.0",
-    "vd": "2026-12-16",
-    "sz": 3673680,
-    "ic": "https://archive.org/download/psvitaalive-vitasim/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-vitasim/shot_01.png",
-      "https://archive.org/download/psvitaalive-vitasim/shot_02.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1462745727",
-    "su": "https://github.com/Reyanon/VitaSim",
-    "rp": "https://github.com/Reyanon/VitaSim/releases/tag/v0.18.58",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/Reyanon/VitaSim"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-vitasim/vitasim%20v1.1.0.vpk",
         "rec": true
       }
     ]
