@@ -1,0 +1,68 @@
+{
+  "app_id": "dqv-vita",
+  "identifier": "psvitaalive-dqv-vita-dqvn00001",
+  "source_url": "https://github.com/frangarcj/dqv_vita/releases/download/v1.0.0/dqvn.vpk",
+  "files": {
+    "dqv-vita v1.0.0.vpk": {
+      "size": 1621263,
+      "md5": "0638bc23f0fd4aa6a5cda26c5b5a2a61",
+      "sha256": "747cf6273f84a0c582e27efec35459ce574f8469816d7273daf8890e91b40ffd"
+    },
+    "icon0.png": {
+      "size": 15511,
+      "md5": "c565d7d13c7f3dcdb0e70fbe03b2d1ce",
+      "sha256": "d78ead768a119bdd2358aef0c056176de458dfa9c9e7d0f39a266c0f6bb2fade"
+    },
+    "shot_01.jpg": {
+      "size": 133118,
+      "md5": "5773dc052d92379dd0efac41017c3a0c",
+      "sha256": "8c6060c915d0bf833d9c21695e85e6465cec09e17a2c620cc304367d11fdf83e"
+    },
+    "shot_02.jpg": {
+      "size": 73069,
+      "md5": "34bf8e3b755f95efd9121a5b6031bf68",
+      "sha256": "713c68a65b7e19e7c7516b8735d27da93a0bbc5badcc7fbbd2c55861571a1723"
+    },
+    "shot_03.jpg": {
+      "size": 60540,
+      "md5": "88f4adb5e5ac438e44e1949f5f627018",
+      "sha256": "c08b1d01cdca76d95b25331158f353c95b429922ce9fbb6999cf9e61355ec01d"
+    },
+    "shot_04.jpg": {
+      "size": 188097,
+      "md5": "5a6b157802382d451559da569da57db5",
+      "sha256": "48d5eb2262f849d0a36391ad4ef753fb0b0b17638e2cf574d9a67c79309b049c"
+    },
+    "SOURCES.txt": {
+      "size": 1122,
+      "md5": "40bd79ab14900998d9d3d1fcdf71004e",
+      "sha256": "9bae849abc8318512dbc59be5aef60d1ecaeede3c970198a849f7fda54faeadd"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dqv-vita/d78ead768a119bdd2358aef0c056176de458dfa9c9e7d0f39a266c0f6bb2fade.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dqv-vita/8c6060c915d0bf833d9c21695e85e6465cec09e17a2c620cc304367d11fdf83e.jpg": "shot_01.jpg",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dqv-vita/713c68a65b7e19e7c7516b8735d27da93a0bbc5badcc7fbbd2c55861571a1723.jpg": "shot_02.jpg",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dqv-vita/c08b1d01cdca76d95b25331158f353c95b429922ce9fbb6999cf9e61355ec01d.jpg": "shot_03.jpg",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dqv-vita/48d5eb2262f849d0a36391ad4ef753fb0b0b17638e2cf574d9a67c79309b049c.jpg": "shot_04.jpg"
+  },
+  "attempted": [
+    "dqv-vita v1.0.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-18T23:47:06+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "DQVN00001",
+    "name": "Dragon Quest V",
+    "search_title": "Dragon Quest V",
+    "version": "1.0.0",
+    "repo": "frangarcj/dqv_vita",
+    "tag": "v1.0.0",
+    "asset": "dqvn.vpk",
+    "url": "https://github.com/frangarcj/dqv_vita/releases/download/v1.0.0/dqvn.vpk",
+    "size": 1621263,
+    "sha256": "747cf6273f84a0c582e27efec35459ce574f8469816d7273daf8890e91b40ffd",
+    "creator": "frangarcj"
+  }
+}
