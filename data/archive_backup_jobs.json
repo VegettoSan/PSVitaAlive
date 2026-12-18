@@ -242,14 +242,6 @@
   },
   "deferred": [
     {
-      "app_id": "horizon-launcher",
-      "version": "0.9.0",
-      "source_url": "https://github.com/iamkuper/horizon-launcher/releases/download/v0.9.0/Horizon.vpk",
-      "queued_at": "2026-12-18T17:49:37+00:00",
-      "last_deferred_at": "2026-12-18T17:49:37+00:00",
-      "last_status": "VERIFYING"
-    },
-    {
       "app_id": "american-mcgees-alice",
       "version": "2.0.3",
       "source_url": "https://github.com/Anezium/American-McGees-Alice-PSVita-Port/releases/download/v2.0.3/AmericanMcGeesAlice.vpk",
