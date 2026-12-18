@@ -15,17 +15,17 @@
     "horror",
     "source-port"
   ],
-  "v": "2.0.2",
-  "vd": "2026-12-17",
+  "v": "2.0.3",
+  "vd": "2026-12-18",
   "req": "Requires the 2011 PC edition files of American McGee's Alice. Install the VPK and choose ONE of the two identical Multi-7 servers (ATM.rip or Linx), or stage from your own PC copy using vita/stage_data.py. No libshacccg.suprx, vitaGL, or vitaShaRK required. Allow ~2.5 GB free on ux0: when downloading and extracting psv-Alice1-data.zip (1.14 GiB) on the Vita. For manual installation, extract psv-Alice1-data.zip directly into ux0:data/ so ux0:data/Alice1/base/pak0.pk3 exists. Optional language/dub packs live in ux0:data/Alice1/base/loc/ and are selectable under Options > Game > Language (or Auto). Accept the VitaShell extended permissions prompt when installing the VPK (used by the optional native auto-updater). Installs separately from legacy Looking Glass builds (ALICELG01 / ux0:data/alice/); saves live in ux0:data/Alice1/save/. Back up ux0:data/Alice1/save/ before removing game data.",
-  "sz": 4719446,
+  "sz": 4722581,
   "st": "Verified",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-american-mcgees-alice-alice1001/american-mcgees-alice%20v2.0.2.vpk",
-      "sz": 4719446,
+      "u": "https://github.com/Anezium/American-McGees-Alice-PSVita-Port/releases/download/v2.0.3/AmericanMcGeesAlice.vpk",
+      "sz": 4722581,
       "rec": true
     },
     {
