@@ -23,7 +23,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/top-tennis-game-factory/f6d398bf5803bf52c1ccd54eaa9363f74899a24626a4d9cccf7f934565dfbe68.png": "icon0.png"
   },
   "attempted": [
-    "top-tennis-game-factory v1.4.vpk"
+    "top-tennis-game-factory v1.4.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-18T19:49:18+00:00",
