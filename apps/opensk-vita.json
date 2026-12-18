@@ -1,0 +1,76 @@
+{
+  "id": "opensk-vita",
+  "tid": "OSKV00001",
+  "n": "OpenSK-Vita",
+  "d": "Native SceGxm Skyrim (2011 / Legendary Edition) engine recreation for PS Vita and PSTV, targeting 60 FPS.",
+  "ld": "OpenSK-Vita is a clean-room, native SceGxm recreation of The Elder Scrolls V: Skyrim (2011 / Legendary Edition) for PlayStation Vita and PlayStation TV, written from scratch in C and C++ with offline-compiled Cg shaders (no vitaGL or OpenGL).\n\nFeatures:\n- Native 960x544 SceGxm renderer with normal/specular mapping, real-time EVSM shadows, dynamic weather, rain/snow, water, grass, and a 60 FPS performance target on PS Vita hardware.\n- Skyrim Legendary Edition gameplay parity across melee/ranged combat, dual-wielding, magic & dual-casting, all 18 skill trees with 251 perk ranks, stealth, crime & bounty, pickpocketing, lockpicking, crafting/smithing/enchanting/alchemy, standing stones, shrines & blessings, dialogue, quests, and Papyrus VM.\n- Streaming worldspaces and interiors, Havok physics & ragdolls, navmesh NPC pathing & schedules, mounts, full Skyrim SWF menus, and 3D positional audio/soundscapes.\n\nNo game files are included. You need your own legally acquired PC copy of Skyrim (2011 / Legendary Edition on Steam; Special Edition is not supported). Run the included Windows or macOS installer on your computer to convert your game data and copy it to ux0:data/opensk/.",
+  "aids": [
+    "j-w-i"
+  ],
+  "cid": "ports",
+  "sids": [
+    "rpg",
+    "engine-port",
+    "open-world"
+  ],
+  "v": "0.5.1-beta",
+  "vd": "2026-12-18",
+  "req": "- No plugins required (native SceGxm renderer — no vitaGL or libshacccg.suprx)\n- Legally acquired PC copy of The Elder Scrolls V: Skyrim (2011 / Legendary Edition on Steam; Special Edition is not supported)\n- Windows (x64) or macOS (Apple Silicon / Intel) PC to convert your game data using the OpenSK-Vita installer and copy converted files to ux0:data/opensk/",
+  "sz": 1777662,
+  "st": "Verified",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/j-w-i/OpenSK-Vita/releases/download/v0.5.1-beta/OpenSKVita-0.5.1-beta.vpk",
+      "sz": 1777662,
+      "rec": true
+    },
+    {
+      "t": "Data Files",
+      "n": "Data Files",
+      "u": "https://drive.usercontent.google.com/download?id=1JQ_vloUXOgWa1zIgLLekEumSBF3giSXi&export=download&confirm=t",
+      "sz": 2860832605,
+      "xp": "ux0:data/",
+      "ips": [
+        "opensk"
+      ]
+    },
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/j-w-i/OpenSK-Vita"
+    },
+    {
+      "t": "Other",
+      "n": "Windows Installer & Converter (x64)",
+      "u": "https://github.com/j-w-i/OpenSK-Vita/releases/download/v0.5.1-beta/OpenSK-Vita-0.5.1-beta-windows.zip"
+    },
+    {
+      "t": "Other",
+      "n": "macOS Installer & Converter (Universal)",
+      "u": "https://github.com/j-w-i/OpenSK-Vita/releases/download/v0.5.1-beta/OpenSK-Vita-0.5.1-beta-macos.zip"
+    },
+    {
+      "t": "Documentation",
+      "n": "Install Guide",
+      "u": "https://github.com/j-w-i/OpenSK-Vita/blob/main/docs/INSTALL.md"
+    },
+    {
+      "t": "Community",
+      "n": "Discord",
+      "u": "https://discord.gg/ezXdKug9Uj"
+    },
+    {
+      "t": "Issues",
+      "n": "Issue Tracker",
+      "u": "https://github.com/j-w-i/OpenSK-Vita/issues"
+    }
+  ],
+  "apr": true,
+  "ic": "https://raw.githubusercontent.com/j-w-i/OpenSK-Vita/main/engine/app/sce_sys/icon0.png",
+  "sn": "GitHub",
+  "su": "https://github.com/j-w-i/OpenSK-Vita",
+  "rp": "https://github.com/j-w-i/OpenSK-Vita/releases",
+  "cl": "- 0.5.1-beta: Fixed missing startup and in-game menus on PS Vita hardware (T-RT serial-frame ownership in gfx_rt_render_side) and hardened render-thread guards.\n- 0.5.0-beta: Full Skyrim LE decompilation parity audit across combat, magic, stealth, crafting, quests, Papyrus VM, world streaming, physics, actors, and audio; PS Vita GXM/NEON optimizations; ~20x faster Vulkan/SIMD osk-pvs."
+}
