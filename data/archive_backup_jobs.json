@@ -41,6 +41,21 @@
       "sha256": "dafe7a3469009e8d9f2a7531e52566e226600d12da38b13b4fb1030b0ac876c5",
       "md5": "fa096693fc1af256e49901d2285b06a5",
       "reconcile_checks": 0,
+      "retry_uploads": 0,
+      "last_checked_at": "2026-12-18T06:03:01+00:00"
+    },
+    "nfs-carbon": {
+      "version": "0.8.3",
+      "source_url": "https://github.com/Swisha33/NFSCVita/releases/download/v0.8.3/NFSCVita.vpk",
+      "archive_identifier": "NFSCVita",
+      "filename": "nfs-carbon v0.8.3.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-18T06:03:10+00:00",
+      "size_bytes": 16180948,
+      "title_id": "NFSCVITA0",
+      "sha256": "7375de077450b80b52a54f19663e32f90040c9cd0810687ebec8c5fd7c0f7012",
+      "md5": "cf05a1e2beaca14e182e29b1ecb9e0ac",
+      "reconcile_checks": 0,
       "retry_uploads": 0
     }
   },
@@ -167,6 +182,14 @@
       "queued_at": "2026-12-15T17:26:02+00:00",
       "last_deferred_at": "2026-12-18T05:55:43+00:00",
       "last_status": "WAITING_SOURCE"
+    },
+    {
+      "app_id": "modernflow",
+      "version": "0.5.5",
+      "source_url": "https://github.com/Eurycake/Modernflow/releases/download/v0.5.5/modernflow_v0.5.5.vpk",
+      "queued_at": "2026-12-18T06:03:01+00:00",
+      "last_deferred_at": "2026-12-18T06:03:01+00:00",
+      "last_status": "VERIFYING"
     }
   ]
 }
