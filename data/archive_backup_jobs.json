@@ -29,21 +29,6 @@
       "recovery_status": "RETRY_READY",
       "recovery_detail": "Manifest and public URL still absent after spaced checks; identical source bytes may be retried in a later upload slot"
     },
-    "nfs-carbon": {
-      "version": "0.8.3",
-      "source_url": "https://github.com/Swisha33/NFSCVita/releases/download/v0.8.3/NFSCVita.vpk",
-      "archive_identifier": "NFSCVita",
-      "filename": "nfs-carbon v0.8.3.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-18T06:03:10+00:00",
-      "size_bytes": 16180948,
-      "title_id": "NFSCVITA0",
-      "sha256": "7375de077450b80b52a54f19663e32f90040c9cd0810687ebec8c5fd7c0f7012",
-      "md5": "cf05a1e2beaca14e182e29b1ecb9e0ac",
-      "reconcile_checks": 0,
-      "retry_uploads": 0,
-      "last_checked_at": "2026-12-18T06:04:20+00:00"
-    },
     "horizon-launcher": {
       "version": "0.9.0",
       "source_url": "https://github.com/iamkuper/horizon-launcher/releases/download/v0.9.0/Horizon.vpk",
@@ -116,7 +101,8 @@
       "sha256": "550b40a4c67e9ee1c805da2032eeeef14fd5d7c0300a07c60f7b74bcdf82e156",
       "md5": "513623ed722fca98ec97531d678ed7ca",
       "reconcile_checks": 0,
-      "retry_uploads": 0
+      "retry_uploads": 0,
+      "last_checked_at": "2026-12-18T22:06:56+00:00"
     }
   },
   "superseded": {
@@ -152,6 +138,26 @@
         "superseded_at": "2026-12-16T05:59:30+00:00",
         "superseded_by": "0.8.0",
         "recovery_detail": "Historical file not visible; no repeat PUT"
+      },
+      "nfs-carbon v0.8.3.vpk": {
+        "version": "0.8.3",
+        "source_url": "https://github.com/Swisha33/NFSCVita/releases/download/v0.8.3/NFSCVita.vpk",
+        "archive_identifier": "NFSCVita",
+        "filename": "nfs-carbon v0.8.3.vpk",
+        "status": "TRANSFER_PREPARED",
+        "created_at": "2026-12-18T06:03:10+00:00",
+        "size_bytes": 16180948,
+        "title_id": "NFSCVITA0",
+        "sha256": "7375de077450b80b52a54f19663e32f90040c9cd0810687ebec8c5fd7c0f7012",
+        "md5": "cf05a1e2beaca14e182e29b1ecb9e0ac",
+        "reconcile_checks": 0,
+        "retry_uploads": 0,
+        "last_checked_at": "2026-12-18T06:04:20+00:00",
+        "recovery_status": "SUPERSEDED_ABANDONED",
+        "checks": 0,
+        "superseded_at": "2026-12-18T22:07:04+00:00",
+        "superseded_by": "0.8.4",
+        "recovery_detail": "Superseded by a newer current version; no historical retry"
       }
     },
     "air-vita": {
@@ -273,6 +279,14 @@
       "source_url": "https://github.com/Anezium/MikuPan-PSVita/releases/download/v1.2.0-beta/Project-Zero-EU-25th.vpk",
       "queued_at": "2026-12-18T22:05:29+00:00",
       "last_deferred_at": "2026-12-18T22:05:29+00:00",
+      "last_status": "VERIFYING"
+    },
+    {
+      "app_id": "super-mario-galaxy",
+      "version": "3.2.1",
+      "source_url": "https://github.com/CBOC-Vita-Lab/galaxy-vita/releases/download/v3.2.1/Galaxy-Vita.vpk",
+      "queued_at": "2026-12-18T22:06:56+00:00",
+      "last_deferred_at": "2026-12-18T22:06:56+00:00",
       "last_status": "VERIFYING"
     }
   ]
