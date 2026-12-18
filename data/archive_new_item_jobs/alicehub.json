@@ -1,0 +1,74 @@
+{
+  "app_id": "alicehub",
+  "identifier": "psvitaalive-alicehub-alhb00001",
+  "source_url": "https://github.com/TomorrowX6/AliceHub/releases/download/2cfff7c/AliceHub-2cfff7c-psvita.vpk",
+  "files": {
+    "alicehub 2cfff7c--021922fa910fb8d975d0c7df.vpk": {
+      "size": 39310551,
+      "md5": "9fd1aaa0fb7bf612a3b642446f65c6af",
+      "sha256": "34323299da0ed87e71607ee3bb918991a68acab83e3cf84dde454d7910126784"
+    },
+    "icon0.png": {
+      "size": 3697,
+      "md5": "07675ca88e3c1600da59062a9bb30cf1",
+      "sha256": "19b0847f63020dcd34cf62140f31014ab6adfc51fa1a1d418b877ca35f00dd01"
+    },
+    "shot_01.png": {
+      "size": 128989,
+      "md5": "caf6555686af76476126807ac20b81fb",
+      "sha256": "092a9f07b742caa4b539040a18900f6e1e43938c041efbd4ea0fbcd57349205f"
+    },
+    "shot_02.png": {
+      "size": 93942,
+      "md5": "2dd68a6621d1f6f672e4e759be312515",
+      "sha256": "33d6bac84508aafc78b706c47faac89f230772f46999e999f389819abb5ad812"
+    },
+    "shot_03.png": {
+      "size": 286557,
+      "md5": "7b7b237552e8a9e8b4112310b056a998",
+      "sha256": "1ff09a079684eb9af54c732e385fc0e173b8c2d0dcf9047b9cf4990284dc5ce8"
+    },
+    "shot_04.png": {
+      "size": 98327,
+      "md5": "9ba3ab5c36445d24f3c2dcfa80a85370",
+      "sha256": "6151b5d6d00066f0717f10ddec528b2aeaeb21de7e991b66b67a94839b71ce38"
+    },
+    "shot_05.png": {
+      "size": 309470,
+      "md5": "b593a8f9c2b1e5ea692dcf562e883d2a",
+      "sha256": "312e105c6dba95fa07de5862f2930f50d1d3b185024cb1451840683b0c210ec3"
+    },
+    "SOURCES.txt": {
+      "size": 1304,
+      "md5": "2ae9e798038c3ccf271b64bdc0de8883",
+      "sha256": "bedde0e425b9f6dccaa4a71e2dc2c9caa3d35c5b88959373e7fde2c104e31e65"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/alicehub/19b0847f63020dcd34cf62140f31014ab6adfc51fa1a1d418b877ca35f00dd01.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/alicehub/092a9f07b742caa4b539040a18900f6e1e43938c041efbd4ea0fbcd57349205f.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/alicehub/33d6bac84508aafc78b706c47faac89f230772f46999e999f389819abb5ad812.png": "shot_02.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/alicehub/1ff09a079684eb9af54c732e385fc0e173b8c2d0dcf9047b9cf4990284dc5ce8.png": "shot_03.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/alicehub/6151b5d6d00066f0717f10ddec528b2aeaeb21de7e991b66b67a94839b71ce38.png": "shot_04.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/alicehub/312e105c6dba95fa07de5862f2930f50d1d3b185024cb1451840683b0c210ec3.png": "shot_05.png"
+  },
+  "attempted": [
+    "alicehub 2cfff7c--021922fa910fb8d975d0c7df.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-18T08:15:32+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "ALHB00001",
+    "name": "AliceHub",
+    "search_title": "AliceHub",
+    "version": "2cfff7c",
+    "repo": "TomorrowX6/AliceHub",
+    "tag": "2cfff7c",
+    "asset": "AliceHub-2cfff7c-psvita.vpk",
+    "url": "https://github.com/TomorrowX6/AliceHub/releases/download/2cfff7c/AliceHub-2cfff7c-psvita.vpk",
+    "size": 39310551,
+    "sha256": "34323299da0ed87e71607ee3bb918991a68acab83e3cf84dde454d7910126784",
+    "creator": "AzusaMoe"
+  }
+}
