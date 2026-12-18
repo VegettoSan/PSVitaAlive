@@ -16,9 +16,9 @@
   "v": "0.2",
   "vd": "2026-12-15",
   "sz": 1859718,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fs2d/785404692d55bd36992696708c398e9787c9969dbbc8aaf0c5944dc550c884e3.png",
+  "ic": "https://archive.org/download/psvitaalive-fs2d-fstd00001/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fs2d/a47e22dee207a32c711b1817054340721ad316080fe3e68eb1a0134211b70c96.png"
+    "https://archive.org/download/psvitaalive-fs2d-fstd00001/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:1494563790",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/erinthegato/fs2d/releases/download/v0.2/fs2d.vpk",
+      "u": "https://archive.org/download/psvitaalive-fs2d-fstd00001/fs2d%20v0.2.vpk",
       "rec": true
     }
   ]
