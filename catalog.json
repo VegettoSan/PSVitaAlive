@@ -492,7 +492,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Reyanon/VitaSim/releases/download/v1.2.0/VitaSim_v1.2.0.vpk",
+        "u": "https://archive.org/download/psvitaalive-vitasim/vitasim%20v1.2.0.vpk",
         "rec": true
       }
     ]
@@ -1947,9 +1947,9 @@
     "v": "0.2",
     "vd": "2026-12-15",
     "sz": 1859718,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fs2d/785404692d55bd36992696708c398e9787c9969dbbc8aaf0c5944dc550c884e3.png",
+    "ic": "https://archive.org/download/psvitaalive-fs2d-fstd00001/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fs2d/a47e22dee207a32c711b1817054340721ad316080fe3e68eb1a0134211b70c96.png"
+      "https://archive.org/download/psvitaalive-fs2d-fstd00001/shot_01.png"
     ],
     "sn": "Orbit",
     "si": "gh:1494563790",
@@ -1964,7 +1964,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/erinthegato/fs2d/releases/download/v0.2/fs2d.vpk",
+        "u": "https://archive.org/download/psvitaalive-fs2d-fstd00001/fs2d%20v0.2.vpk",
         "rec": true
       }
     ]
@@ -15002,57 +15002,6 @@
         "u": "https://archive.org/download/psvitaalive-combo-peel-vita/combo-peel-vita%20v1.1.vpk",
         "rec": true
       }
-    ]
-  },
-  {
-    "id": "devil-may-cry-3-se",
-    "tid": "DMC300001",
-    "n": "Devil May Cry 3 SE",
-    "d": "Devil May Cry 3 SE Ps Vita Port",
-    "ld": "Devil May Cry 3 SE Ps Vita Port",
-    "aids": [
-      "vitagamer-vg"
-    ],
-    "cid": "ports",
-    "sids": [
-      "action",
-      "adventure",
-      "strategy",
-      "source-port"
-    ],
-    "v": "2.0",
-    "vd": "2026-11-16",
-    "req": "- No Data",
-    "sz": 29884416,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/devil-may-cry-3-ps-vita/dmc3_vita.vpk",
-        "sz": 29884416,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/devil-may-cry-3-ps-vita/Game%20Files%20for%20PSVA.zip",
-        "sz": 1610612736,
-        "xp": "ux0:data/",
-        "ips": [
-          "dmc3se"
-        ]
-      },
-      {
-        "t": "Community",
-        "n": "Youtube",
-        "u": "https://www.youtube.com/watch?v=UvdsBickj-E"
-      }
-    ],
-    "ic": "https://archive.org/download/devil-may-cry-3-ps-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/devil-may-cry-3-ps-vita/shot0.png",
-      "https://archive.org/download/devil-may-cry-3-ps-vita/shot1.png"
     ]
   },
   {
