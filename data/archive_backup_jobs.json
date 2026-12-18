@@ -101,6 +101,21 @@
       "sha256": "d9be5b4c4f1da6472b2da1de5b7c3f623ae7d05e80b7ab211c09656a44eec83d",
       "md5": "1d7b3408dff110f92ca18adb8fc395e6",
       "reconcile_checks": 0,
+      "retry_uploads": 0,
+      "last_checked_at": "2026-12-18T22:05:29+00:00"
+    },
+    "super-mario-galaxy": {
+      "version": "3.2.1",
+      "source_url": "https://github.com/CBOC-Vita-Lab/galaxy-vita/releases/download/v3.2.1/Galaxy-Vita.vpk",
+      "archive_identifier": "smg-vita",
+      "filename": "super-mario-galaxy v3.2.1.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-18T22:05:38+00:00",
+      "size_bytes": 13908613,
+      "title_id": "SMGV00001",
+      "sha256": "550b40a4c67e9ee1c805da2032eeeef14fd5d7c0300a07c60f7b74bcdf82e156",
+      "md5": "513623ed722fca98ec97531d678ed7ca",
+      "reconcile_checks": 0,
       "retry_uploads": 0
     }
   },
@@ -250,6 +265,14 @@
       "source_url": "https://github.com/Buyukcaglar/NFS3/releases/download/v1.3.6/NFS3-v1.3.6-PSVita-nodata.vpk",
       "queued_at": "2026-12-18T22:04:09+00:00",
       "last_deferred_at": "2026-12-18T22:04:09+00:00",
+      "last_status": "VERIFYING"
+    },
+    {
+      "app_id": "project-zero",
+      "version": "1.2.0-beta",
+      "source_url": "https://github.com/Anezium/MikuPan-PSVita/releases/download/v1.2.0-beta/Project-Zero-EU-25th.vpk",
+      "queued_at": "2026-12-18T22:05:29+00:00",
+      "last_deferred_at": "2026-12-18T22:05:29+00:00",
       "last_status": "VERIFYING"
     }
   ]
