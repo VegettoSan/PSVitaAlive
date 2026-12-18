@@ -1,0 +1,56 @@
+{
+  "app_id": "vita-roadrage",
+  "identifier": "psvitaalive-vita-roadrage-smrr00001",
+  "source_url": "https://github.com/elmnt22/vita-roadrage/releases/download/v0.1.0-alpha/roadrage.vpk",
+  "files": {
+    "vita-roadrage v0.1.0-alpha.vpk": {
+      "size": 2267707,
+      "md5": "79baf2b889c64e8550363e8fe2a7d413",
+      "sha256": "3e3b4b97d875534e7af5b3b6e5563b4a1576f683aec6d23b2726eab43d88653e"
+    },
+    "icon0.png": {
+      "size": 7241,
+      "md5": "01673b4fcb26f6beba5bea21f5a70905",
+      "sha256": "8d8f8489d8d797af1980dc3c2fe72139ffd8e1268aae83a804b0b29c7ce3fe1c"
+    },
+    "shot_01.png": {
+      "size": 62552,
+      "md5": "91afb43cdb07f246fea9273f289e3480",
+      "sha256": "83c673224e66aac90630435e57552e0c787734f59a2e54853debd2d83a0cb30a"
+    },
+    "shot_02.png": {
+      "size": 177100,
+      "md5": "40837765d2d9f7f39338574f169a16d7",
+      "sha256": "b0543ec430638c472a6a8755f3a7f64ff0b24333ffb5c085c41b6ffd8584b582"
+    },
+    "SOURCES.txt": {
+      "size": 845,
+      "md5": "c3fd67a6dd5209aa0108a8c00525f65a",
+      "sha256": "5ec9fa2cfe41a7fe717c10d3c00888cdd4252817ac271a26a732bb7473c0d2ee"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-roadrage/8d8f8489d8d797af1980dc3c2fe72139ffd8e1268aae83a804b0b29c7ce3fe1c.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-roadrage/83c673224e66aac90630435e57552e0c787734f59a2e54853debd2d83a0cb30a.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-roadrage/b0543ec430638c472a6a8755f3a7f64ff0b24333ffb5c085c41b6ffd8584b582.png": "shot_02.png"
+  },
+  "attempted": [
+    "vita-roadrage v0.1.0-alpha.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-18T08:21:23+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "SMRR00001",
+    "name": "Simpsons Road Rage",
+    "search_title": "Simpsons Road Rage",
+    "version": "0.1.0-alpha",
+    "repo": "elmnt22/vita-roadrage",
+    "tag": "v0.1.0-alpha",
+    "asset": "roadrage.vpk",
+    "url": "https://github.com/elmnt22/vita-roadrage/releases/download/v0.1.0-alpha/roadrage.vpk",
+    "size": 2267707,
+    "sha256": "3e3b4b97d875534e7af5b3b6e5563b4a1576f683aec6d23b2726eab43d88653e",
+    "creator": "Element 22"
+  }
+}
