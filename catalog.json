@@ -63,13 +63,13 @@
     "v": "2cfff7c",
     "vd": "2026-12-18",
     "sz": 39310551,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/alicehub/19b0847f63020dcd34cf62140f31014ab6adfc51fa1a1d418b877ca35f00dd01.png",
+    "ic": "https://archive.org/download/psvitaalive-alicehub-alhb00001/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/alicehub/092a9f07b742caa4b539040a18900f6e1e43938c041efbd4ea0fbcd57349205f.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/alicehub/33d6bac84508aafc78b706c47faac89f230772f46999e999f389819abb5ad812.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/alicehub/1ff09a079684eb9af54c732e385fc0e173b8c2d0dcf9047b9cf4990284dc5ce8.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/alicehub/6151b5d6d00066f0717f10ddec528b2aeaeb21de7e991b66b67a94839b71ce38.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/alicehub/312e105c6dba95fa07de5862f2930f50d1d3b185024cb1451840683b0c210ec3.png"
+      "https://archive.org/download/psvitaalive-alicehub-alhb00001/shot_01.png",
+      "https://archive.org/download/psvitaalive-alicehub-alhb00001/shot_02.png",
+      "https://archive.org/download/psvitaalive-alicehub-alhb00001/shot_03.png",
+      "https://archive.org/download/psvitaalive-alicehub-alhb00001/shot_04.png",
+      "https://archive.org/download/psvitaalive-alicehub-alhb00001/shot_05.png"
     ],
     "sn": "Orbit",
     "si": "gh:1450405552",
@@ -84,7 +84,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/TomorrowX6/AliceHub/releases/download/2cfff7c/AliceHub-2cfff7c-psvita.vpk",
+        "u": "https://archive.org/download/psvitaalive-alicehub-alhb00001/alicehub%202cfff7c--021922fa910fb8d975d0c7df.vpk",
         "rec": true
       }
     ]
