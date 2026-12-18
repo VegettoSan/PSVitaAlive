@@ -47,7 +47,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dqvi-vita/b9859035ceb83b9bb941e6b3be381fd55af8ed45fc5d56dec06c6897bac3951d.jpg": "shot_04.jpg"
   },
   "attempted": [
-    "dqvi-vita v1.0.0.vpk"
+    "dqvi-vita v1.0.0.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-18T23:48:25+00:00",
