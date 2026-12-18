@@ -266,14 +266,6 @@
       "last_status": "VERIFYING"
     },
     {
-      "app_id": "super-mario-galaxy",
-      "version": "3.2.1",
-      "source_url": "https://github.com/CBOC-Vita-Lab/galaxy-vita/releases/download/v3.2.1/Galaxy-Vita.vpk",
-      "queued_at": "2026-12-18T22:06:56+00:00",
-      "last_deferred_at": "2026-12-18T22:06:56+00:00",
-      "last_status": "VERIFYING"
-    },
-    {
       "app_id": "nfs-carbon",
       "version": "0.8.4",
       "source_url": "https://github.com/Swisha33/NFSCVita/releases/download/v0.8.4/NFSCVita.vpk",
@@ -286,7 +278,7 @@
       "version": "0.3.0",
       "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
       "queued_at": "2026-12-15T17:26:02+00:00",
-      "last_deferred_at": "2026-12-18T22:08:43+00:00",
+      "last_deferred_at": "2026-12-18T23:43:48+00:00",
       "last_status": "WAITING_SOURCE"
     }
   ]
