@@ -1,0 +1,40 @@
+{
+  "id": "kinghts-and-merchants-psvita",
+  "tid": "KAMR00001",
+  "n": "Knights and Merchants",
+  "d": "Knights and Merchants for the PS Vita (and a PC build that plays with it)",
+  "ld": "Releases of the PS Vita port (and its PC build). The game finds them by itself: Settings > Game > Online update. No game data is published here: the game needs your own copy of Knights and Merchants or the KaM Remake.",
+  "aids": [
+    "podlezlpetzr"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- Settings > Game > Online update. No game data is published here: the game needs your own",
+  "st": "Archive",
+  "v": "0.16",
+  "vd": "2026-12-18",
+  "sz": 4022087,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/kinghts-and-merchants-psvita/f26a8d098bb9accb01c3426f8eba7ec598066b647b79f43d7e4202ad9842daa8.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/kinghts-and-merchants-psvita/4f0a1f8f42bb8196703a205e8308bd066bb5ee6a8c255b74d5a54d969c54c8f3.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1501156053",
+  "su": "https://github.com/podlezlpetzr/Kinghts-and-Merchants-PSVita",
+  "rp": "https://github.com/podlezlpetzr/Kinghts-and-Merchants-PSVita/releases/tag/v0.16",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/podlezlpetzr/Kinghts-and-Merchants-PSVita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/podlezlpetzr/Kinghts-and-Merchants-PSVita/releases/download/v0.16/kam_vita.vpk",
+      "rec": true
+    }
+  ]
+}
