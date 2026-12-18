@@ -1,0 +1,50 @@
+{
+  "app_id": "kinghts-and-merchants-psvita",
+  "identifier": "psvitaalive-kinghts-and-merchants-psvita-kamr00001",
+  "source_url": "https://github.com/podlezlpetzr/Kinghts-and-Merchants-PSVita/releases/download/v0.16/kam_vita.vpk",
+  "files": {
+    "kinghts-and-merchants-psvita v0.16.vpk": {
+      "size": 4022087,
+      "md5": "122d640dcb202274a98030a3061755c9",
+      "sha256": "9904f46c6c72655d9e0b24a3034bd3479d47146752875571970276608c903942"
+    },
+    "icon0.png": {
+      "size": 7627,
+      "md5": "88207a18bf09d250b4676a49e560ab72",
+      "sha256": "f26a8d098bb9accb01c3426f8eba7ec598066b647b79f43d7e4202ad9842daa8"
+    },
+    "shot_01.png": {
+      "size": 401850,
+      "md5": "fba43bd40c88c14295e43e47bc2578f3",
+      "sha256": "4f0a1f8f42bb8196703a205e8308bd066bb5ee6a8c255b74d5a54d969c54c8f3"
+    },
+    "SOURCES.txt": {
+      "size": 750,
+      "md5": "e6985495a6e3e761e39d83af109016c3",
+      "sha256": "148ba8d94f4a8ff64b24e3d55d6d1605f5ad27c1c7f54275e56a1db679453931"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/kinghts-and-merchants-psvita/f26a8d098bb9accb01c3426f8eba7ec598066b647b79f43d7e4202ad9842daa8.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/kinghts-and-merchants-psvita/4f0a1f8f42bb8196703a205e8308bd066bb5ee6a8c255b74d5a54d969c54c8f3.png": "shot_01.png"
+  },
+  "attempted": [
+    "kinghts-and-merchants-psvita v0.16.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-18T19:52:20+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "KAMR00001",
+    "name": "Knights and Merchants",
+    "search_title": "Knights and Merchants",
+    "version": "0.16",
+    "repo": "podlezlpetzr/Kinghts-and-Merchants-PSVita",
+    "tag": "v0.16",
+    "asset": "kam_vita.vpk",
+    "url": "https://github.com/podlezlpetzr/Kinghts-and-Merchants-PSVita/releases/download/v0.16/kam_vita.vpk",
+    "size": 4022087,
+    "sha256": "9904f46c6c72655d9e0b24a3034bd3479d47146752875571970276608c903942",
+    "creator": "podlezlpetzr"
+  }
+}
