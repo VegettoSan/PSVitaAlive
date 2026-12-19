@@ -1,0 +1,40 @@
+{
+  "id": "kingdomrush-origins-vita",
+  "tid": "KROR00001",
+  "n": "Kingdom Rush Origins",
+  "d": "Unofficial native PS Vita port of **Kingdom Rush Origins** (Android version **6.5.04**, Ironhide Game Studio).",
+  "ld": "Unofficial native PS Vita port of **Kingdom Rush Origins** (Android version **6.5.04**, Ironhide Game Studio).",
+  "aids": [
+    "przemek031"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- Install KingdomRushOrigins.vpk over the old version with VitaShell. Game data in ux0:data/KingdomRushOrigins and saves stay as they are.\n- Requires ur0:data/libshacccg.suprx (run ShaRKF00D once).\n- Copy the created KingdomRushOrigins folder to ux0:data/.\n- taken from your own copy of the game. No game files are included.\n- PS Vita with HENkaku / h-encore / Enso and VitaShell\n- ur0:data/libshacccg.suprx (install and run ShaRKF00D from VitaDB once)\n- About 240 MB free on ux0:\n- Extract the game data on a PC:\n- Copy the KingdomRushOrigins folder to ux0:data/. This file must exist:\n- If the game shows \"game data not found\", the files are not in the right place.\n- Ironhide. No game assets or code are distributed here; you must own the game.",
+  "st": "Archive",
+  "v": "1.1",
+  "vd": "2026-12-16",
+  "sz": 4180842,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/kingdomrush-origins-vita/7e6300ec582a994e4cfdd6681969979a0bcc4b01479362b62cbe82e3794864e9.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/kingdomrush-origins-vita/91345bff0b0cae7762417c0ea8cc069366ca8d78708631e9e1b7bf36124a5428.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1498075937",
+  "su": "https://github.com/Przemek031/kingdomrush-origins-vita",
+  "rp": "https://github.com/Przemek031/kingdomrush-origins-vita/releases/tag/v1.1",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/Przemek031/kingdomrush-origins-vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/Przemek031/kingdomrush-origins-vita/releases/download/v1.1/KingdomRushOrigins.vpk",
+      "rec": true
+    }
+  ]
+}

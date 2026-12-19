@@ -1,0 +1,40 @@
+{
+  "id": "kingdomrush-frontiers-vita",
+  "tid": "KRFR00001",
+  "n": "Kingdom Rush Frontiers",
+  "d": "Unofficial native PS Vita port of **Kingdom Rush Frontiers** (Android version **6.4.18**, Ironhide Game Studio).",
+  "ld": "Unofficial native PS Vita port of **Kingdom Rush Frontiers** (Android version **6.4.18**, Ironhide Game Studio).",
+  "aids": [
+    "przemek031"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- Install KingdomRushFrontiers.vpk over the old version with VitaShell. Game data in ux0:data/KingdomRushFrontiers and saves stay as they are.\n- Requires ur0:data/libshacccg.suprx (run ShaRKF00D once).\n- Copy the created KingdomRushFrontiers folder to ux0:data/.\n- taken from your own copy of the game. No game files are included.\n- PS Vita with HENkaku / h-encore / Enso and VitaShell\n- ur0:data/libshacccg.suprx (install and run ShaRKF00D from VitaDB once)\n- About 210 MB free on ux0:\n- Extract the game data on a PC:\n- Copy the KingdomRushFrontiers folder to ux0:data/. This file must exist:\n- If the game shows \"game data not found\", the files are not in the right place.\n- Ironhide. No game assets or code are distributed here; you must own the game.",
+  "st": "Archive",
+  "v": "1.1",
+  "vd": "2026-12-16",
+  "sz": 4148808,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/kingdomrush-frontiers-vita/ba6374c52d4b9de5d5e83a413a44a9d2f8d3b8b7677013ff026e5678af6ad53b.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/kingdomrush-frontiers-vita/b5f90052c835ee99743816e70b33ea0f54bf046c860b1d376dabe1ebf5b394e2.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1497791036",
+  "su": "https://github.com/Przemek031/kingdomrush-frontiers-vita",
+  "rp": "https://github.com/Przemek031/kingdomrush-frontiers-vita/releases/tag/v1.1",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/Przemek031/kingdomrush-frontiers-vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/Przemek031/kingdomrush-frontiers-vita/releases/download/v1.1/KingdomRushFrontiers.vpk",
+      "rec": true
+    }
+  ]
+}
