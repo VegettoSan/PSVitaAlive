@@ -30,7 +30,8 @@
   },
   "attempted": [
     "kinghts-and-merchants-psvita v0.16.vpk",
-    "icon0.png"
+    "icon0.png",
+    "shot_01.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-18T19:52:20+00:00",
