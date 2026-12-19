@@ -13,7 +13,7 @@
   ],
   "v": "rp50",
   "vd": "2026-12-18",
-  "req": "- HENkaku (or similar) with \"Enable Unsafe Homebrew\" turned on.\n- libshacccg.suprx extracted once on your Vita (the shader compiler).\n- Your own Nocturne (USA) disc image, renamed disc.iso, in ux0:data/dds1.\n- Two folders made from your own disc with the included script (needs Python 3.8+ and ffmpeg on a PC): at3 (music) and movies. Put them in ux0:data/dds1 too.\n- Free space on ux0: about the size of your disc image plus the converted music and movies (several GB).\n- No game files are included in the VPK.",
+  "req": "- HENkaku (or similar) with \"Enable Unsafe Homebrew\" turned on.\n- libshacccg.suprx extracted once on your Vita (the shader compiler).\n- Your own Nocturne (USA) disc image, renamed disc.iso, in ux0:data/smt3.\n- Two folders made from your own disc with the included script (needs Python 3.8+ and ffmpeg on a PC): at3 (music) and movies. Put them in ux0:data/smt3 too.\n- Free space on ux0: about the size of your disc image plus the converted music and movies (several GB).\n- No game files are included in the VPK.",
   "sz": 7025459,
   "st": "Verified",
   "l": [
@@ -23,6 +23,16 @@
       "u": "https://github.com/zilla416/SMT3-port-releases/releases/download/rp50/smt3_rp50.vpk",
       "sz": 7025459,
       "rec": true
+    },
+    {
+      "t": "Data Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/smt3psvita/smt3.zip",
+      "sz": 2469606195,
+      "xp": "ux0:data/",
+      "ips": [
+        "smt3"
+      ]
     }
   ],
   "ic": "https://archive.org/download/nocturne_icon/nocturne_icon.png",
@@ -30,6 +40,7 @@
     "https://archive.org/download/nocturne_title/nocturne_title.png"
   ],
   "sn": "GitHub",
-  "su": "https://github.com/zilla416/DDS-port-releases",
-  "rp": "https://github.com/zilla416/DDS-port-releases/releases"
+  "su": "https://github.com/zilla416/SMT3-port-releases",
+  "rp": "https://github.com/zilla416/SMT3-port-releases/releases",
+  "ua": "2026-12-19T05:33"
 }
