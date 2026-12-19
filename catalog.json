@@ -47,6 +47,90 @@
     "ua": "2026-12-14T14:34:22+00:00"
   },
   {
+    "id": "american-mcgees-alice",
+    "tid": "ALICE1001",
+    "n": "American McGee's Alice",
+    "d": "Return to a twisted Wonderland in this native 960 × 544 SCE GXM PS Vita port of American McGee's Alice (2000), running up to 60 FPS with 7 languages and no libshacccg requirement.",
+    "ld": "Return to a dark, corrupted Wonderland in this unofficial native PlayStation Vita port of American McGee's Alice (2000). Version 2.0 (Title ID ALICE1001) is a ground-up C/C++ rewrite built directly on Wemino's Alice1-decomp source reconstruction, replacing the earlier Looking Glass Rust port (ALICELG01).\n\nEngineered around a custom Sony SCE GXM renderer and 3-core SMP pipeline, the port runs at the Vita's native 960 × 544 resolution at up to 60 FPS with a live 60 / 30 FPS toggle in Options and automatic 444/222/222/166 MHz clocks. All 18 vertex and fragment shaders are precompiled and embedded in eboot.bin, so neither vitaGL, vitaShaRK, nor libshacccg.suprx is required. Level loads take ~3–4 seconds (down from 20–40 seconds in v1.x), with real-time mirrors and portals, hardware fragment gamma, and preloaded burst audio.\n\nIncludes native PlayStation Vita button prompts, right-stick camera with aim-assist / L-target, cutscene skip, reliable ledge pull-up, scissored 2D dialog subtitles, a built-in GitHub auto-updater (TLS 1.2 + SHA-256 verification, toggleable in Options), and a Select-triggered 36-map Level & Difficulty Selector on the Main Menu with authentic per-chapter weapon loadouts.\n\nSupports 7 verified languages and dubs in ux0:data/Alice1/base/loc/: English, French, German, Spanish, Dutch, official Japanese (full EA Square dub, Japanese menus, and native j00font–j16font subtitles), and Russian SoftClub Cheshire28 (full dub, Cyrillic menus, font & subtitles), plus community UTF-8 / Windows-1250 / Windows-1251 / Windows-1252 fansubs and automatic PS Vita system language detection.\n\nUnofficial PS Vita port by Anezium, built on Wemino/Alice1-decomp (GNU GPL v2.0).",
+    "aids": [
+      "anezium"
+    ],
+    "cid": "ports",
+    "sids": [
+      "action",
+      "adventure",
+      "platformer",
+      "horror",
+      "source-port"
+    ],
+    "v": "2.0.4",
+    "vd": "2026-12-19",
+    "req": "Requires the 2011 PC edition files of American McGee's Alice. Install the VPK and choose ONE of the two identical Multi-7 servers (ATM.rip or Linx), or stage from your own PC copy using vita/stage_data.py. No libshacccg.suprx, vitaGL, or vitaShaRK required. Allow ~2.5 GB free on ux0: when downloading and extracting psv-Alice1-data.zip (1.14 GiB) on the Vita. For manual installation, extract psv-Alice1-data.zip directly into ux0:data/ so ux0:data/Alice1/base/pak0.pk3 exists. Optional language/dub packs live in ux0:data/Alice1/base/loc/ and are selectable under Options > Game > Language (or Auto). Accept the VitaShell extended permissions prompt when installing the VPK (used by the optional native auto-updater). Installs separately from legacy Looking Glass builds (ALICELG01 / ux0:data/alice/); saves live in ux0:data/Alice1/save/. Back up ux0:data/Alice1/save/ before removing game data.",
+    "sz": 4780115,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Anezium/American-McGees-Alice-PSVita-Port/releases/download/v2.0.4/AmericanMcGeesAlice.vpk",
+        "sz": 4780115,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Multi-7 (ATM.rip)",
+        "u": "https://atm.rip/4fdccdd011e0c9fb07e6707abbc484e3.zip",
+        "sz": 1195065959,
+        "xp": "ux0:data/",
+        "ips": [
+          "Alice1"
+        ]
+      },
+      {
+        "t": "Game Files",
+        "n": "Multi-7 (Linx)",
+        "u": "https://linx.sny.sh/selif/psv-alice1-data.zip",
+        "sz": 1195065959,
+        "xp": "ux0:data/",
+        "ips": [
+          "Alice1"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Anezium/American-McGees-Alice-PSVita-Port"
+      },
+      {
+        "t": "Documentation",
+        "n": "Installation & file checksums",
+        "u": "https://github.com/Anezium/American-McGees-Alice-PSVita-Port/blob/v2.0/INSTALL-CHECK.md"
+      },
+      {
+        "t": "Other",
+        "n": "PC Data Staging Script (stage_data.py)",
+        "u": "https://github.com/Anezium/American-McGees-Alice-PSVita-Port/blob/v2.0/vita/stage_data.py"
+      },
+      {
+        "t": "Issues",
+        "n": "Report a bug",
+        "u": "https://github.com/Anezium/American-McGees-Alice-PSVita-Port/issues"
+      }
+    ],
+    "ic": "https://archive.org/download/psvitaalive-american-mcgees-alice-alice1001/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-american-mcgees-alice-alice1001/shot_01.png",
+      "https://archive.org/download/psvitaalive-american-mcgees-alice-alice1001/shot_02.png",
+      "https://archive.org/download/psvitaalive-american-mcgees-alice-alice1001/shot_03.png",
+      "https://archive.org/download/psvitaalive-american-mcgees-alice-alice1001/shot_04.png",
+      "https://archive.org/download/psvitaalive-american-mcgees-alice-alice1001/shot_05.png"
+    ],
+    "sn": "GitHub",
+    "su": "https://github.com/Anezium/American-McGees-Alice-PSVita-Port",
+    "rp": "https://github.com/Anezium/American-McGees-Alice-PSVita-Port/releases/tag/v2.0.2",
+    "cl": "v2.0.2 hotfix (ALICE1001, APP_VER=02.02): fixes Save/Load menu freezes, wrong save slot placement (persistent numbered slots with true in-place overwrites), broken Load/Delete actions and touch-to-controller transition, disappearing PlayStation button icons, and manual-save 3D thumbnails on native SCE GXM. Includes the v2.0.1 triple-buffered sceAudioOutOutput fix for PS Vita audio crackling, on top of the v2.0 native SCE GXM rewrite (native 960 × 544 up to 60 FPS with live 60/30 FPS toggle, ~3–4 s map loads, zero libshacccg.suprx requirement, hardware gamma, real-time mirrors/portals, native PS Vita auto-updater, Select-triggered 36-map Level & Difficulty Selector, and 7 verified languages/dubs plus community fansubs)."
+  },
+  {
     "id": "bully-vitamodmenu",
     "tid": "BMMI00001",
     "n": "Bully Mod Menu",
@@ -209,6 +293,142 @@
     ]
   },
   {
+    "id": "nfs-carbon",
+    "tid": "NFSCVITA0",
+    "n": "NFS Carbon",
+    "d": "Need for Speed Carbon, on the PS Vita",
+    "ld": "Need for Speed Carbon (PC v1.4) on the PS Vita: static recompilation of your own NFSC.exe with a sceGxm renderer. Unofficial fan port.",
+    "aids": [
+      "swisha33"
+    ],
+    "cid": "ports",
+    "sids": [
+      "racing",
+      "simulation",
+      "source-port"
+    ],
+    "v": "0.8.5",
+    "vd": "2026-12-19",
+    "req": "- PS Vita with HENkaku / Ensō and VitaShell\n- About 5.5 GB free on the memory card\n- CapUnlocker is strongly recommended: it lets the port use the Vita's fourth CPU core.",
+    "sz": 16187065,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Swisha33/NFSCVita/releases/download/v0.8.5/NFSCVita.vpk",
+        "sz": 16187065,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/NFSCVita/Game%20Files%20for%20PSVA.zip",
+        "sz": 4187593114,
+        "xp": "ux0:data/",
+        "ips": [
+          "NFSCVITA"
+        ]
+      },
+      {
+        "t": "Plugin",
+        "n": "CapUnlocker 1.4 (Recommended)",
+        "u": "https://archive.org/download/plugins-ps-vita/CapUnlocker.skprx",
+        "sz": 5222,
+        "xp": "ur0:tai/",
+        "sec": "*KERNEL",
+        "ln": "ur0:tai/CapUnlocker.skprx",
+        "rq": false
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/Swisha33/NFSCVita"
+      }
+    ],
+    "ic": "https://archive.org/download/NFSCVita/icon0.png",
+    "ss": [
+      "https://archive.org/download/NFSCVita/shot0.png"
+    ]
+  },
+  {
+    "id": "phantasy-star-zero",
+    "tid": "PSZD00001",
+    "n": "Phantasy Star Zero",
+    "d": "Native PS Vita port of the Nintendo DS action RPG Phantasy Star Zero.",
+    "ld": "A native port with a redesigned single-screen interface, analog movement and camera controls, a live field map, and cross-platform cooperative play. Built on the decompilation project by Kion, with thanks to rozaline for the project's foundation.",
+    "aids": [
+      "kion-dgl"
+    ],
+    "cid": "ports",
+    "sids": [
+      "rpg"
+    ],
+    "v": "0.9.3",
+    "vd": "2026-12-19",
+    "req": "Install the VPK with VitaShell. Copy your own North American Phantasy Star 0 (USA) Nintendo DS ROM (game code C24E) to ux0:data/psz/psz-us.nds. European and Japanese ROMs are not supported. No Nintendo DS BIOS or libshacccg.suprx is required.",
+    "sz": 4547011,
+    "st": "Verified",
+    "su": "https://github.com/kion-dgl/psz-decomp",
+    "rp": "https://github.com/kion-dgl/psz-decomp/releases/tag/v0.8.0",
+    "ic": "https://archive.org/download/psvitaalive-phantasy-star-zero/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-phantasy-star-zero/shot_01.png",
+      "https://archive.org/download/psvitaalive-phantasy-star-zero/shot_02.png",
+      "https://archive.org/download/psvitaalive-phantasy-star-zero/shot_03.png"
+    ],
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/kion-dgl/psz-decomp/releases/download/v0.9.3/psz-decomp-v0.9.3-vita.vpk",
+        "sz": 4547011,
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "pokerogue-vita",
+    "tid": "PKRV00001",
+    "n": "PokeRogue",
+    "d": "Unofficial PS Vita homebrew client for PokeRogue (beta): plays the live game online with cloud saves, or offline, in an embedded QuickJS runtime with native rendering",
+    "ld": "An unofficial PlayStation Vita homebrew client for PokeRogue. It runs the **live pokerogue.net game**, which means automatic updates, online accounts and cloud saves, much like the online mode of Admiral-Billy's PokeRogue App on desktop and Android. It can also play an offline build of the game from the memory card.",
+    "aids": [
+      "krappau"
+    ],
+    "cid": "ports",
+    "sids": [
+      "roguelite",
+      "rpg"
+    ],
+    "req": "- Play online: the live game from pokerogue.net, so you always get the current version. You log in with your PokeRogue account and your saves are in the cloud, as in the browser. Needs Wi-Fi.\n- A hacked PS Vita (HENkaku, h-encore or Ensō). Tested on firmware 3.65.\n- Enable Unsafe Homebrew turned on in Settings → HENkaku Settings. The app is marked unsafe so it can raise the CPU clock.\n- Wi-Fi for online mode and for downloading the offline game.\n- For offline mode, about 550 MB free on ux0: (the app checks before downloading).",
+    "st": "Archive",
+    "v": "1.3",
+    "vd": "2026-12-19",
+    "sz": 3606241,
+    "ic": "https://archive.org/download/psvitaalive-pokerogue-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-pokerogue-vita/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1418706879",
+    "su": "https://github.com/krappaU/pokerogue-vita",
+    "rp": "https://github.com/krappaU/pokerogue-vita/releases/tag/v1.1",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/krappaU/pokerogue-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/krappaU/pokerogue-vita/releases/download/v1.3/pokerogue-1.3.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "psp2xmb",
     "tid": "PSP2XMB",
     "n": "psp2xmb",
@@ -267,6 +487,65 @@
     ]
   },
   {
+    "id": "super-mario-galaxy",
+    "tid": "SMGV00001",
+    "n": "Super Mario Galaxy",
+    "d": "Super Mario Galaxy, running natively on PS Vita. Rear touch Star Bit aiming, touch and tilt controls.",
+    "ld": "This is Super Mario Galaxy running natively on a PS Vita. There's no emulator and no streaming involved: the game itself was rebuilt to run on the Vita's own processor and graphics chip.",
+    "aids": [
+      "cboc-vita-lab"
+    ],
+    "cid": "ports",
+    "sids": [
+      "adventure",
+      "platformer",
+      "puzzle",
+      "source-port"
+    ],
+    "v": "3.2.2",
+    "vd": "2026-12-19",
+    "req": "- ur0:data/libshacccg.suprx\n- You'll need your own copy of the game (Wii, USA, RMGE01).",
+    "sz": 13917692,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/CBOC-Vita-Lab/galaxy-vita/releases/download/v3.2.2/Galaxy-Vita.vpk",
+        "sz": 13917692,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files USA",
+        "u": "https://archive.org/download/smg-vita/Game%20Files%20for%20PSVA.zip",
+        "sz": 2469606195,
+        "xp": "ux0:data/",
+        "ips": [
+          "smg"
+        ]
+      },
+      {
+        "t": "Mod",
+        "n": "HD Textures",
+        "u": "https://archive.org/download/smg-vita/hdtex.pack",
+        "sz": 4718592,
+        "xp": "ux0:data/smg/"
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/CBOC-Vita-Lab/galaxy-vita"
+      }
+    ],
+    "ic": "https://archive.org/download/smg-vita/New%20icon0.png",
+    "ss": [
+      "https://archive.org/download/smg-vita/shot0.png",
+      "https://archive.org/download/smg-vita/shot.png",
+      "https://archive.org/download/smg-vita/shot1.png"
+    ]
+  },
+  {
     "id": "vibe-ps-vita-music-player",
     "tid": "VIBE00001",
     "n": "Vibe",
@@ -302,6 +581,47 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://github.com/disp06/vibe-ps-vita-music-player/releases/download/v1.47/vibe.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "vita-return-to-launcher",
+    "tid": "RTLCONFIG",
+    "n": "Return to Launcher",
+    "d": "PS Vita taiHEN plugin that reopens your launcher after a game closes, with a companion app for setup",
+    "ld": "A taiHEN plugin for the PS Vita to automatically re-open homebrew launcher apps once a game has been closed. Multiple launchers can be used at once and one app can be launched when the Vita boots up.",
+    "aids": [
+      "jimbob4000"
+    ],
+    "cid": "plugins",
+    "sids": [
+      "other"
+    ],
+    "req": "- Plugin for manual install (return-to-launcher.suprx).\n- App for easy install and configuration (Return to Launcher, RTLCONFIG): installs, updates and removes the plugin, changing only its own line in the tai config with a backup first. Picks your launchers and startup app from the apps on your Vita, and changes the other settings.\n- With the app: install the VPK, open Return to Launcher, choose Install plugin, pick your launchers, then restart the Vita.\n- By hand: copy return-to-launcher.suprx to ur0:tai/, add ur0:tai/return-to-launcher.suprx under main in your tai config, and restart. The plugin creates ux0:data/ReturnToLauncher/config.txt with a short guide; set launchers= there.\n- Requires HENkaku/taiHEN. Tested on firmware 3.65.\n- You can also install the standalone plugin by hand and edit its settings file yourself.\n- Open Return to Launcher and choose Install plugin. It copies the plugin to ur0:tai/return-to-launcher.suprx and adds one line under main in your tai config. A backup, config_rtl_backup.txt, is saved next to the tai config first.\n- Copy return-to-launcher.suprx to ur0:tai/ (another folder works, but keep the file name).\n- In your tai config (ux0:tai/config.txt if you have one, otherwise ur0:tai/config.txt), add the line under main:\n- With the app: install the new VPK and open the app. If its plugin is newer than the installed one, it offers to update it (only the plugin file is replaced). Then restart the Vita.",
+    "st": "Archive",
+    "v": "1.2.1",
+    "vd": "2026-12-19",
+    "sz": 404680,
+    "ic": "https://archive.org/download/psvitaalive-vita-return-to-launcher/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-vita-return-to-launcher/shot_01.jpg",
+      "https://archive.org/download/psvitaalive-vita-return-to-launcher/shot_02.jpg"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1490311801",
+    "su": "https://github.com/jimbob4000/Vita-Return-to-Launcher",
+    "rp": "https://github.com/jimbob4000/Vita-Return-to-Launcher/releases/tag/v1.0.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/jimbob4000/Vita-Return-to-Launcher"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/jimbob4000/Vita-Return-to-Launcher/releases/download/v1.2.1/ReturnToLauncher-1.2.1.vpk",
         "rec": true
       }
     ]
@@ -395,90 +715,6 @@
         "rec": true
       }
     ]
-  },
-  {
-    "id": "american-mcgees-alice",
-    "tid": "ALICE1001",
-    "n": "American McGee's Alice",
-    "d": "Return to a twisted Wonderland in this native 960 × 544 SCE GXM PS Vita port of American McGee's Alice (2000), running up to 60 FPS with 7 languages and no libshacccg requirement.",
-    "ld": "Return to a dark, corrupted Wonderland in this unofficial native PlayStation Vita port of American McGee's Alice (2000). Version 2.0 (Title ID ALICE1001) is a ground-up C/C++ rewrite built directly on Wemino's Alice1-decomp source reconstruction, replacing the earlier Looking Glass Rust port (ALICELG01).\n\nEngineered around a custom Sony SCE GXM renderer and 3-core SMP pipeline, the port runs at the Vita's native 960 × 544 resolution at up to 60 FPS with a live 60 / 30 FPS toggle in Options and automatic 444/222/222/166 MHz clocks. All 18 vertex and fragment shaders are precompiled and embedded in eboot.bin, so neither vitaGL, vitaShaRK, nor libshacccg.suprx is required. Level loads take ~3–4 seconds (down from 20–40 seconds in v1.x), with real-time mirrors and portals, hardware fragment gamma, and preloaded burst audio.\n\nIncludes native PlayStation Vita button prompts, right-stick camera with aim-assist / L-target, cutscene skip, reliable ledge pull-up, scissored 2D dialog subtitles, a built-in GitHub auto-updater (TLS 1.2 + SHA-256 verification, toggleable in Options), and a Select-triggered 36-map Level & Difficulty Selector on the Main Menu with authentic per-chapter weapon loadouts.\n\nSupports 7 verified languages and dubs in ux0:data/Alice1/base/loc/: English, French, German, Spanish, Dutch, official Japanese (full EA Square dub, Japanese menus, and native j00font–j16font subtitles), and Russian SoftClub Cheshire28 (full dub, Cyrillic menus, font & subtitles), plus community UTF-8 / Windows-1250 / Windows-1251 / Windows-1252 fansubs and automatic PS Vita system language detection.\n\nUnofficial PS Vita port by Anezium, built on Wemino/Alice1-decomp (GNU GPL v2.0).",
-    "aids": [
-      "anezium"
-    ],
-    "cid": "ports",
-    "sids": [
-      "action",
-      "adventure",
-      "platformer",
-      "horror",
-      "source-port"
-    ],
-    "v": "2.0.3",
-    "vd": "2026-12-18",
-    "req": "Requires the 2011 PC edition files of American McGee's Alice. Install the VPK and choose ONE of the two identical Multi-7 servers (ATM.rip or Linx), or stage from your own PC copy using vita/stage_data.py. No libshacccg.suprx, vitaGL, or vitaShaRK required. Allow ~2.5 GB free on ux0: when downloading and extracting psv-Alice1-data.zip (1.14 GiB) on the Vita. For manual installation, extract psv-Alice1-data.zip directly into ux0:data/ so ux0:data/Alice1/base/pak0.pk3 exists. Optional language/dub packs live in ux0:data/Alice1/base/loc/ and are selectable under Options > Game > Language (or Auto). Accept the VitaShell extended permissions prompt when installing the VPK (used by the optional native auto-updater). Installs separately from legacy Looking Glass builds (ALICELG01 / ux0:data/alice/); saves live in ux0:data/Alice1/save/. Back up ux0:data/Alice1/save/ before removing game data.",
-    "sz": 4722581,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-american-mcgees-alice-alice1001/american-mcgees-alice%20v2.0.3.vpk",
-        "sz": 4722581,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Multi-7 (ATM.rip)",
-        "u": "https://atm.rip/4fdccdd011e0c9fb07e6707abbc484e3.zip",
-        "sz": 1195065959,
-        "xp": "ux0:data/",
-        "ips": [
-          "Alice1"
-        ]
-      },
-      {
-        "t": "Game Files",
-        "n": "Multi-7 (Linx)",
-        "u": "https://linx.sny.sh/selif/psv-alice1-data.zip",
-        "sz": 1195065959,
-        "xp": "ux0:data/",
-        "ips": [
-          "Alice1"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/Anezium/American-McGees-Alice-PSVita-Port"
-      },
-      {
-        "t": "Documentation",
-        "n": "Installation & file checksums",
-        "u": "https://github.com/Anezium/American-McGees-Alice-PSVita-Port/blob/v2.0/INSTALL-CHECK.md"
-      },
-      {
-        "t": "Other",
-        "n": "PC Data Staging Script (stage_data.py)",
-        "u": "https://github.com/Anezium/American-McGees-Alice-PSVita-Port/blob/v2.0/vita/stage_data.py"
-      },
-      {
-        "t": "Issues",
-        "n": "Report a bug",
-        "u": "https://github.com/Anezium/American-McGees-Alice-PSVita-Port/issues"
-      }
-    ],
-    "ic": "https://archive.org/download/psvitaalive-american-mcgees-alice-alice1001/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-american-mcgees-alice-alice1001/shot_01.png",
-      "https://archive.org/download/psvitaalive-american-mcgees-alice-alice1001/shot_02.png",
-      "https://archive.org/download/psvitaalive-american-mcgees-alice-alice1001/shot_03.png",
-      "https://archive.org/download/psvitaalive-american-mcgees-alice-alice1001/shot_04.png",
-      "https://archive.org/download/psvitaalive-american-mcgees-alice-alice1001/shot_05.png"
-    ],
-    "sn": "GitHub",
-    "su": "https://github.com/Anezium/American-McGees-Alice-PSVita-Port",
-    "rp": "https://github.com/Anezium/American-McGees-Alice-PSVita-Port/releases/tag/v2.0.2",
-    "cl": "v2.0.2 hotfix (ALICE1001, APP_VER=02.02): fixes Save/Load menu freezes, wrong save slot placement (persistent numbered slots with true in-place overwrites), broken Load/Delete actions and touch-to-controller transition, disappearing PlayStation button icons, and manual-save 3D thumbnails on native SCE GXM. Includes the v2.0.1 triple-buffered sceAudioOutOutput fix for PS Vita audio crackling, on top of the v2.0 native SCE GXM rewrite (native 960 × 544 up to 60 FPS with live 60/30 FPS toggle, ~3–4 s map loads, zero libshacccg.suprx requirement, hardware gamma, real-time mirrors/portals, native PS Vita auto-updater, Select-triggered 36-map Level & Difficulty Selector, and 7 verified languages/dubs plus community fansubs)."
   },
   {
     "id": "daggerfall-unity-vita",
@@ -817,65 +1053,6 @@
     ]
   },
   {
-    "id": "nfs-carbon",
-    "tid": "NFSCVITA0",
-    "n": "NFS Carbon",
-    "d": "Need for Speed Carbon, on the PS Vita",
-    "ld": "Need for Speed Carbon (PC v1.4) on the PS Vita: static recompilation of your own NFSC.exe with a sceGxm renderer. Unofficial fan port.",
-    "aids": [
-      "swisha33"
-    ],
-    "cid": "ports",
-    "sids": [
-      "racing",
-      "simulation",
-      "source-port"
-    ],
-    "v": "0.8.4",
-    "vd": "2026-12-18",
-    "req": "- PS Vita with HENkaku / Ensō and VitaShell\n- About 5.5 GB free on the memory card\n- CapUnlocker is strongly recommended: it lets the port use the Vita's fourth CPU core.",
-    "sz": 16187572,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/NFSCVita/nfs-carbon%20v0.8.4.vpk",
-        "sz": 16187572,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/NFSCVita/Game%20Files%20for%20PSVA.zip",
-        "sz": 4187593114,
-        "xp": "ux0:data/",
-        "ips": [
-          "NFSCVITA"
-        ]
-      },
-      {
-        "t": "Plugin",
-        "n": "CapUnlocker 1.4 (Recommended)",
-        "u": "https://archive.org/download/plugins-ps-vita/CapUnlocker.skprx",
-        "sz": 5222,
-        "xp": "ur0:tai/",
-        "sec": "*KERNEL",
-        "ln": "ur0:tai/CapUnlocker.skprx",
-        "rq": false
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/Swisha33/NFSCVita"
-      }
-    ],
-    "ic": "https://archive.org/download/NFSCVita/icon0.png",
-    "ss": [
-      "https://archive.org/download/NFSCVita/shot0.png"
-    ]
-  },
-  {
     "id": "nfs3",
     "tid": "NFS300001",
     "n": "Need for Speed III: Hot Pursuit",
@@ -1071,65 +1248,6 @@
       "https://archive.org/download/dds1_title_16x9/dds1_title_16x9.png"
     ],
     "rp": "https://github.com/zilla416/DDS-port-releases/releases"
-  },
-  {
-    "id": "super-mario-galaxy",
-    "tid": "SMGV00001",
-    "n": "Super Mario Galaxy",
-    "d": "Super Mario Galaxy, running natively on PS Vita. Rear touch Star Bit aiming, touch and tilt controls.",
-    "ld": "This is Super Mario Galaxy running natively on a PS Vita. There's no emulator and no streaming involved: the game itself was rebuilt to run on the Vita's own processor and graphics chip.",
-    "aids": [
-      "cboc-vita-lab"
-    ],
-    "cid": "ports",
-    "sids": [
-      "adventure",
-      "platformer",
-      "puzzle",
-      "source-port"
-    ],
-    "v": "3.2.1",
-    "vd": "2026-12-18",
-    "req": "- ur0:data/libshacccg.suprx\n- You'll need your own copy of the game (Wii, USA, RMGE01).",
-    "sz": 13908613,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/smg-vita/super-mario-galaxy%20v3.2.1.vpk",
-        "sz": 13908613,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files USA",
-        "u": "https://archive.org/download/smg-vita/Game%20Files%20for%20PSVA.zip",
-        "sz": 2469606195,
-        "xp": "ux0:data/",
-        "ips": [
-          "smg"
-        ]
-      },
-      {
-        "t": "Mod",
-        "n": "HD Textures",
-        "u": "https://archive.org/download/smg-vita/hdtex.pack",
-        "sz": 4718592,
-        "xp": "ux0:data/smg/"
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/CBOC-Vita-Lab/galaxy-vita"
-      }
-    ],
-    "ic": "https://archive.org/download/smg-vita/New%20icon0.png",
-    "ss": [
-      "https://archive.org/download/smg-vita/shot0.png",
-      "https://archive.org/download/smg-vita/shot.png",
-      "https://archive.org/download/smg-vita/shot1.png"
-    ]
   },
   {
     "id": "vitasim",
@@ -3553,47 +3671,6 @@
     "dsz": 182430513
   },
   {
-    "id": "pokerogue-vita",
-    "tid": "PKRV00001",
-    "n": "PokeRogue",
-    "d": "Unofficial PS Vita homebrew client for PokeRogue (beta): plays the live game online with cloud saves, or offline, in an embedded QuickJS runtime with native rendering",
-    "ld": "An unofficial PlayStation Vita homebrew client for PokeRogue. It runs the **live pokerogue.net game**, which means automatic updates, online accounts and cloud saves, much like the online mode of Admiral-Billy's PokeRogue App on desktop and Android. It can also play an offline build of the game from the memory card.",
-    "aids": [
-      "krappau"
-    ],
-    "cid": "ports",
-    "sids": [
-      "roguelite",
-      "rpg"
-    ],
-    "req": "- Play online: the live game from pokerogue.net, so you always get the current version. You log in with your PokeRogue account and your saves are in the cloud, as in the browser. Needs Wi-Fi.\n- A hacked PS Vita (HENkaku, h-encore or Ensō). Tested on firmware 3.65.\n- Enable Unsafe Homebrew turned on in Settings → HENkaku Settings. The app is marked unsafe so it can raise the CPU clock.\n- Wi-Fi for online mode and for downloading the offline game.\n- For offline mode, about 550 MB free on ux0: (the app checks before downloading).",
-    "st": "Archive",
-    "v": "1.2",
-    "vd": "2026-12-14",
-    "sz": 3591853,
-    "ic": "https://archive.org/download/psvitaalive-pokerogue-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-pokerogue-vita/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1418706879",
-    "su": "https://github.com/krappaU/pokerogue-vita",
-    "rp": "https://github.com/krappaU/pokerogue-vita/releases/tag/v1.1",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/krappaU/pokerogue-vita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-pokerogue-vita/pokerogue-vita%20v1.2.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
     "id": "tsik-vita",
     "tid": "KNIF00541",
     "n": "TSUKIHIME -A piece of blue glass moon- (PS Vita Port)",
@@ -4273,47 +4350,6 @@
     ]
   },
   {
-    "id": "vita-return-to-launcher",
-    "tid": "RTLCONFIG",
-    "n": "Return to Launcher",
-    "d": "PS Vita taiHEN plugin that reopens your launcher after a game closes, with a companion app for setup",
-    "ld": "A taiHEN plugin for the PS Vita to automatically re-open homebrew launcher apps once a game has been closed. Multiple launchers can be used at once and one app can be launched when the Vita boots up.",
-    "aids": [
-      "jimbob4000"
-    ],
-    "cid": "plugins",
-    "sids": [
-      "other"
-    ],
-    "req": "- Plugin for manual install (return-to-launcher.suprx).\n- App for easy install and configuration (Return to Launcher, RTLCONFIG): installs, updates and removes the plugin, changing only its own line in the tai config with a backup first. Picks your launchers and startup app from the apps on your Vita, and changes the other settings.\n- With the app: install the VPK, open Return to Launcher, choose Install plugin, pick your launchers, then restart the Vita.\n- By hand: copy return-to-launcher.suprx to ur0:tai/, add ur0:tai/return-to-launcher.suprx under main in your tai config, and restart. The plugin creates ux0:data/ReturnToLauncher/config.txt with a short guide; set launchers= there.\n- Requires HENkaku/taiHEN. Tested on firmware 3.65.\n- You can also install the standalone plugin by hand and edit its settings file yourself.\n- Open Return to Launcher and choose Install plugin. It copies the plugin to ur0:tai/return-to-launcher.suprx and adds one line under main in your tai config. A backup, config_rtl_backup.txt, is saved next to the tai config first.\n- Copy return-to-launcher.suprx to ur0:tai/ (another folder works, but keep the file name).\n- In your tai config (ux0:tai/config.txt if you have one, otherwise ur0:tai/config.txt), add the line under main:\n- With the app: install the new VPK and open the app. If its plugin is newer than the installed one, it offers to update it (only the plugin file is replaced). Then restart the Vita.",
-    "st": "Archive",
-    "v": "1.2.0",
-    "vd": "2026-12-13",
-    "sz": 404744,
-    "ic": "https://archive.org/download/psvitaalive-vita-return-to-launcher/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-vita-return-to-launcher/shot_01.jpg",
-      "https://archive.org/download/psvitaalive-vita-return-to-launcher/shot_02.jpg"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1490311801",
-    "su": "https://github.com/jimbob4000/Vita-Return-to-Launcher",
-    "rp": "https://github.com/jimbob4000/Vita-Return-to-Launcher/releases/tag/v1.0.0",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/jimbob4000/Vita-Return-to-Launcher"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-vita-return-to-launcher/vita-return-to-launcher%20v1.2.0.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
     "id": "vitagdps-1p0",
     "tid": "GDAS00001",
     "n": "VitaGDPS-1p0",
@@ -4498,42 +4534,6 @@
     "cl": "Milestone 2.1 experimental build. The Vita package was updated on 2026-12-17 to include new LiveArea artwork without changing the engine binary.",
     "ss": [
       "https://archive.org/download/psvitaalive-opendollhouse-odh000001/icon0.png"
-    ]
-  },
-  {
-    "id": "phantasy-star-zero",
-    "tid": "PSZD00001",
-    "n": "Phantasy Star Zero",
-    "d": "Native PS Vita port of the Nintendo DS action RPG Phantasy Star Zero.",
-    "ld": "A native port with a redesigned single-screen interface, analog movement and camera controls, a live field map, and cross-platform cooperative play. Built on the decompilation project by Kion, with thanks to rozaline for the project's foundation.",
-    "aids": [
-      "kion-dgl"
-    ],
-    "cid": "ports",
-    "sids": [
-      "rpg"
-    ],
-    "v": "0.9.2",
-    "vd": "2026-12-12",
-    "req": "Install the VPK with VitaShell. Copy your own North American Phantasy Star 0 (USA) Nintendo DS ROM (game code C24E) to ux0:data/psz/psz-us.nds. European and Japanese ROMs are not supported. No Nintendo DS BIOS or libshacccg.suprx is required.",
-    "sz": 4533673,
-    "st": "Verified",
-    "su": "https://github.com/kion-dgl/psz-decomp",
-    "rp": "https://github.com/kion-dgl/psz-decomp/releases/tag/v0.8.0",
-    "ic": "https://archive.org/download/psvitaalive-phantasy-star-zero/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-phantasy-star-zero/shot_01.png",
-      "https://archive.org/download/psvitaalive-phantasy-star-zero/shot_02.png",
-      "https://archive.org/download/psvitaalive-phantasy-star-zero/shot_03.png"
-    ],
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-phantasy-star-zero/phantasy-star-zero%20v0.9.2.vpk",
-        "sz": 4533673,
-        "rec": true
-      }
     ]
   },
   {
