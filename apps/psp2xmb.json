@@ -13,17 +13,17 @@
     "livearea",
     "interface"
   ],
-  "v": "0.3.3",
+  "v": "0.3.4",
   "vd": "2026-12-19",
   "req": "Tested on PS Vita firmware 3.65 with Enso. If anything goes wrong, hold L while booting to skip plugins. Works nicely with NoLockScreen (ur0:tai/nolockscreen.suprx): wake the Vita and you land straight on the XMB.",
-  "sz": 198585,
+  "sz": 200292,
   "st": "Verified",
   "l": [
     {
       "t": "Plugin",
       "n": "psp2xmb.suprx",
-      "u": "https://github.com/originalflava/psp2xmb/releases/download/v0.3.3/psp2xmb.suprx",
-      "sz": 114515,
+      "u": "https://github.com/originalflava/psp2xmb/releases/download/v0.3.4/psp2xmb.suprx",
+      "sz": 116214,
       "xp": "ur0:tai/",
       "sec": "*main",
       "ln": "ur0:tai/psp2xmb.suprx",
@@ -32,7 +32,7 @@
     {
       "t": "Plugin",
       "n": "psp2xmb.rco",
-      "u": "https://github.com/originalflava/psp2xmb/releases/download/v0.3.3/psp2xmb.rco",
+      "u": "https://github.com/originalflava/psp2xmb/releases/download/v0.3.4/psp2xmb.rco",
       "sz": 106474,
       "xp": "ur0:data/psp2xmb/",
       "sec": "none",
@@ -41,7 +41,7 @@
     {
       "t": "Data Files",
       "n": "Icons and Sounds",
-      "u": "https://github.com/originalflava/psp2xmb/releases/download/v0.3.3/psp2xmb-data-v0.3.3.zip",
+      "u": "https://github.com/originalflava/psp2xmb/releases/download/v0.3.4/psp2xmb-data-v0.3.4.zip",
       "sz": 67796,
       "xp": "ur0:data/",
       "ips": [
