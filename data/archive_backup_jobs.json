@@ -60,20 +60,6 @@
       "last_checked_at": "2026-12-19T15:15:38+00:00",
       "recovery_status": "VERIFYING",
       "recovery_detail": "Archive.org VPK public download unavailable"
-    },
-    "phantasy-star-zero": {
-      "version": "0.9.3",
-      "source_url": "https://github.com/kion-dgl/psz-decomp/releases/download/v0.9.3/psz-decomp-v0.9.3-vita.vpk",
-      "archive_identifier": "psvitaalive-phantasy-star-zero",
-      "filename": "phantasy-star-zero v0.9.3.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-19T17:06:41+00:00",
-      "size_bytes": 4547011,
-      "title_id": "PSZD00001",
-      "sha256": "b3ece9737516f5fe00064e6c0338a4300798fc211c30d726afdda3ed11395bc8",
-      "md5": "f56d037ab547279e4faa7336ffcf169f",
-      "reconcile_checks": 0,
-      "retry_uploads": 0
     }
   },
   "superseded": {
