@@ -44,21 +44,6 @@
       "retry_uploads": 0,
       "last_checked_at": "2026-12-18T22:06:56+00:00"
     },
-    "nfs-carbon": {
-      "version": "0.8.4",
-      "source_url": "https://github.com/Swisha33/NFSCVita/releases/download/v0.8.4/NFSCVita.vpk",
-      "archive_identifier": "NFSCVita",
-      "filename": "nfs-carbon v0.8.4.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-18T22:07:06+00:00",
-      "size_bytes": 16187572,
-      "title_id": "NFSCVITA0",
-      "sha256": "865b656b4c98dfb55a070082a223118fe825ddc5c0175ecae3b52e1cb2e133ec",
-      "md5": "42aea3a69b796037611668bba1330a78",
-      "reconcile_checks": 0,
-      "retry_uploads": 0,
-      "last_checked_at": "2026-12-18T22:08:26+00:00"
-    },
     "emustation": {
       "version": "0.9.4",
       "source_url": "https://github.com/dadcapgamer/EmuStation/releases/download/v0.9.4/EmuStation.vpk",
@@ -211,14 +196,6 @@
     }
   },
   "deferred": [
-    {
-      "app_id": "project-zero",
-      "version": "1.2.0-beta",
-      "source_url": "https://github.com/Anezium/MikuPan-PSVita/releases/download/v1.2.0-beta/Project-Zero-EU-25th.vpk",
-      "queued_at": "2026-12-18T22:05:29+00:00",
-      "last_deferred_at": "2026-12-18T22:05:29+00:00",
-      "last_status": "VERIFYING"
-    },
     {
       "app_id": "nfs-carbon",
       "version": "0.8.4",
