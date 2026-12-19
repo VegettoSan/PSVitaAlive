@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/kingdomrush-origins-vita/91345bff0b0cae7762417c0ea8cc069366ca8d78708631e9e1b7bf36124a5428.png": "shot_01.png"
   },
   "attempted": [
-    "kingdomrush-origins-vita v1.1.vpk"
+    "kingdomrush-origins-vita v1.1.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-19T19:56:50+00:00",
