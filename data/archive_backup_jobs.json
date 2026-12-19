@@ -60,6 +60,20 @@
       "last_checked_at": "2026-12-19T15:15:38+00:00",
       "recovery_status": "VERIFYING",
       "recovery_detail": "Archive.org VPK public download unavailable"
+    },
+    "american-mcgees-alice": {
+      "version": "2.0.4",
+      "source_url": "https://github.com/Anezium/American-McGees-Alice-PSVita-Port/releases/download/v2.0.4/AmericanMcGeesAlice.vpk",
+      "archive_identifier": "psvitaalive-american-mcgees-alice-alice1001",
+      "filename": "american-mcgees-alice v2.0.4.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-19T17:08:09+00:00",
+      "size_bytes": 4780115,
+      "title_id": "ALICE1001",
+      "sha256": "c57ac4ffd4819191c9348d349f88a74830b3b4bd0f9cc2e67fea968f0c2d722d",
+      "md5": "7330e46334f28e132bd4086d70cedeb9",
+      "reconcile_checks": 0,
+      "retry_uploads": 0
     }
   },
   "superseded": {
