@@ -13,9 +13,9 @@
   ],
   "req": "- Plugin for manual install (return-to-launcher.suprx).\n- App for easy install and configuration (Return to Launcher, RTLCONFIG): installs, updates and removes the plugin, changing only its own line in the tai config with a backup first. Picks your launchers and startup app from the apps on your Vita, and changes the other settings.\n- With the app: install the VPK, open Return to Launcher, choose Install plugin, pick your launchers, then restart the Vita.\n- By hand: copy return-to-launcher.suprx to ur0:tai/, add ur0:tai/return-to-launcher.suprx under main in your tai config, and restart. The plugin creates ux0:data/ReturnToLauncher/config.txt with a short guide; set launchers= there.\n- Requires HENkaku/taiHEN. Tested on firmware 3.65.\n- You can also install the standalone plugin by hand and edit its settings file yourself.\n- Open Return to Launcher and choose Install plugin. It copies the plugin to ur0:tai/return-to-launcher.suprx and adds one line under main in your tai config. A backup, config_rtl_backup.txt, is saved next to the tai config first.\n- Copy return-to-launcher.suprx to ur0:tai/ (another folder works, but keep the file name).\n- In your tai config (ux0:tai/config.txt if you have one, otherwise ur0:tai/config.txt), add the line under main:\n- With the app: install the new VPK and open the app. If its plugin is newer than the installed one, it offers to update it (only the plugin file is replaced). Then restart the Vita.",
   "st": "Archive",
-  "v": "1.2.0",
-  "vd": "2026-12-13",
-  "sz": 404744,
+  "v": "1.2.1",
+  "vd": "2026-12-19",
+  "sz": 404680,
   "ic": "https://archive.org/download/psvitaalive-vita-return-to-launcher/icon0.png",
   "ss": [
     "https://archive.org/download/psvitaalive-vita-return-to-launcher/shot_01.jpg",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-vita-return-to-launcher/vita-return-to-launcher%20v1.2.0.vpk",
+      "u": "https://github.com/jimbob4000/Vita-Return-to-Launcher/releases/download/v1.2.1/ReturnToLauncher-1.2.1.vpk",
       "rec": true
     }
   ]
