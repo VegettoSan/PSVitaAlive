@@ -1,0 +1,42 @@
+{
+  "id": "bgftp",
+  "tid": "GRVA00001",
+  "n": "BGFTP",
+  "d": "Background FTP server for PS Vita",
+  "ld": "Background FTP server for PS Vita.",
+  "aids": [
+    "graphenect"
+  ],
+  "cid": "networking",
+  "sids": [
+    "ftp",
+    "server"
+  ],
+  "req": "- Enlarged memory mode game is started. BGFTP can be relaunched afterwards if you have LowMemMode plugin (https://github.com/GrapheneCt/LowMemMode) installed.",
+  "st": "Legacy",
+  "v": "3.24",
+  "vd": "2024-08-17",
+  "sz": 32488,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bgftp/0c4db597a0a90707f30896ec4e4429588f5cc41fe14ffb300a6ec8035d58f1a5.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bgftp/7c31b5e73ed0fde6e8ecdef1f574507923016cd6653d588f3acad57e3559c237.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bgftp/e8f292afc916104657d2fbc45bcd48a9299dff24a5297c2abe283281f8f0321e.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:242259306",
+  "su": "https://github.com/GrapheneCt/BGFTP",
+  "rp": "https://github.com/GrapheneCt/BGFTP/releases/tag/v3.24",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/GrapheneCt/BGFTP"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/GrapheneCt/BGFTP/releases/download/v3.24/BGFTP.vpk",
+      "rec": true
+    }
+  ]
+}

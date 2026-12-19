@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "app_id": "bgftp",
+  "candidate_key": "gh:242259306",
+  "repo": "GrapheneCt/BGFTP",
+  "tag": "v3.24",
+  "sha256": "9358819478f6445a0c23e78062c2f27b1d434af1da06371f5e2a50ba8f9753c6"
+}

@@ -477,6 +477,47 @@
     ]
   },
   {
+    "id": "futaribl-vita",
+    "tid": "BUGP00003",
+    "n": "Mushihimesama Futari BL",
+    "d": "An unofficial PlayStation Vita port of iOS \"Bug Princess 2 Black Label\" (CAVE).",
+    "ld": "An unofficial PlayStation Vita port of iOS **Mushihimesama Futari Black Label** (Bug Princess 2 Black Label, CAVE, version 1.0.2).",
+    "aids": [
+      "nahucirujano"
+    ],
+    "cid": "ports",
+    "sids": [
+      "shooter"
+    ],
+    "req": "- Plugins: kubridge.skprx (0.3.1 hotfix) and libshacccg.suprx must be installed.\n- Game files: No copyrighted game assets are included. You must provide the decrypted contents of Mushi2BL.app/ from your own copy of Bug Princess 2 1.0.2 for iOS (.ipa) and place them in ux0:data/futaribl/app/.\n- This project contains no game files. You need your own copy of the iOS game.\n- A PlayStation Vita with HENkaku / h-encore / Ensō. Tested on PCH-2000 and PCH-1000, both on firmware 3.60 with Ensō.\n- kubridge v0.3.1 Hotfix installed (ur0:tai/kubridge.skprx listed under KERNEL in ur0:tai/config.txt).\n- libshacccg.suprx extracted to ur0:data/ (required by vitaGL).\n- Copy the game data. Copy the whole contents of Mushi2BL.app/ to ux0:data/futaribl/app/ on your Vita (for example with VitaShell over USB or FTP). Important: if using FTP with apps like FileZilla go to Transfer → Transfer type → Binary (or Settings → Transfers → File Types → uncheck \"Treat files without extension as ASCII file\").\n- The bezels are included in the VPK. To use your own artwork, place a PNG with the same name in ux0:data/futaribl/; it takes priority over the built-in one.\n- Save data. Saves are written atomically, with a backup copy, to ux0:data/futaribl/Documents/, and pass the game's own integrity check as on iOS.",
+    "st": "Archive",
+    "v": "1.0",
+    "vd": "2026-12-18",
+    "sz": 26307369,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/futaribl-vita/f89dcf6d592fc08454c2a3e9eb128b6995ad8977e79245ce9e5b1fa4c31bb270.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/futaribl-vita/eb7449b6fa942f0e9784e1abbbe3d6ab5cae1654311c676ebe0e78023ae58a4f.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/futaribl-vita/8bb835b1142fc9f5f24e9a45882ca9317a738853a1abbb5f2a4e162d8f5d4f55.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1501587316",
+    "su": "https://github.com/nahucirujano/futaribl-vita",
+    "rp": "https://github.com/nahucirujano/futaribl-vita/releases/tag/v1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/nahucirujano/futaribl-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/nahucirujano/futaribl-vita/releases/download/v1.0/MushihimesamaFutariBL_1.0.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "gran-turismo-3-vita",
     "tid": "GTURISMO3",
     "n": "Gran Turismo 3: A-Spec",
@@ -43424,6 +43465,48 @@
     "ua": "2026-08-13T15:34:48.433265+00:00"
   },
   {
+    "id": "bgftp",
+    "tid": "GRVA00001",
+    "n": "BGFTP",
+    "d": "Background FTP server for PS Vita",
+    "ld": "Background FTP server for PS Vita.",
+    "aids": [
+      "graphenect"
+    ],
+    "cid": "networking",
+    "sids": [
+      "ftp",
+      "server"
+    ],
+    "req": "- Enlarged memory mode game is started. BGFTP can be relaunched afterwards if you have LowMemMode plugin (https://github.com/GrapheneCt/LowMemMode) installed.",
+    "st": "Legacy",
+    "v": "3.24",
+    "vd": "2024-08-17",
+    "sz": 32488,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bgftp/0c4db597a0a90707f30896ec4e4429588f5cc41fe14ffb300a6ec8035d58f1a5.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bgftp/7c31b5e73ed0fde6e8ecdef1f574507923016cd6653d588f3acad57e3559c237.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bgftp/e8f292afc916104657d2fbc45bcd48a9299dff24a5297c2abe283281f8f0321e.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:242259306",
+    "su": "https://github.com/GrapheneCt/BGFTP",
+    "rp": "https://github.com/GrapheneCt/BGFTP/releases/tag/v3.24",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/GrapheneCt/BGFTP"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/GrapheneCt/BGFTP/releases/download/v3.24/BGFTP.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "pickleball-vita",
     "tid": "PIKLEBALL",
     "n": "Pickleball Vita",
@@ -52988,6 +53071,47 @@
     "su": "https://github.com/SKGleba/iTLS-Enso",
     "rp": "https://github.com/SKGleba/iTLS-Enso/releases",
     "ua": "2026-08-13T15:34:48.519139+00:00"
+  },
+  {
+    "id": "liverig",
+    "tid": "L2DC00001",
+    "n": "Live2D Cubism Sample",
+    "d": "Live2D face tracking software PoC for PS Vita",
+    "ld": "Live2D face tracking software PoC for PS Vita",
+    "aids": [
+      "graphenect"
+    ],
+    "cid": "demos",
+    "sids": [
+      "proof-of-concept"
+    ],
+    "req": "- no data",
+    "st": "Legacy",
+    "v": "0",
+    "vd": "2023-01-17",
+    "sz": 9258566,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/liverig/3dadb19fd7555bf89c2d9e142e06092bef354fc791457a020a89c18c979d334b.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/liverig/d2b8d5b1a7b99f8de1bde164f46469ae0312585ed36dc559d9180cd228e9558a.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/liverig/39883a3d41c9b86d90ad628c6c1d310ce9685a28a9ad1d86c0084b76b0f0a9a7.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:590223470",
+    "su": "https://github.com/GrapheneCt/LiveRig",
+    "rp": "https://github.com/GrapheneCt/LiveRig/releases/tag/v0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/GrapheneCt/LiveRig"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/GrapheneCt/LiveRig/releases/download/v0/app.vpk",
+        "rec": true
+      }
+    ]
   },
   {
     "id": "quakespasm-spiked",
