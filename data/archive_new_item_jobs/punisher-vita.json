@@ -35,7 +35,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/punisher-vita/6d72d11361a22d870d44b52a35e2c70bb00acf8f7f51534a4a0a9bedaea17951.png": "shot_02.png"
   },
   "attempted": [
-    "punisher-vita v0.3.1.vpk"
+    "punisher-vita v0.3.1.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-19T23:06:23+00:00",
