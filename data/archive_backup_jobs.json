@@ -73,7 +73,8 @@
       "sha256": "94644287c0272d71e11e9fbe7d1ad72d1a8daf6a1aca0e010c311f7f4ce78fe8",
       "md5": "ca06ff7f23a97a65b19b6a54a2f9eb1d",
       "reconcile_checks": 0,
-      "retry_uploads": 0
+      "retry_uploads": 0,
+      "last_checked_at": "2026-12-19T17:09:37+00:00"
     }
   },
   "superseded": {
@@ -239,16 +240,16 @@
       "version": "1.47",
       "source_url": "https://github.com/disp06/vibe-ps-vita-music-player/releases/download/v1.47/vibe.vpk",
       "queued_at": "2026-12-19T12:04:15+00:00",
-      "last_deferred_at": "2026-12-19T15:15:38+00:00",
-      "last_status": "VERIFYING"
+      "last_deferred_at": "2026-12-19T17:09:37+00:00",
+      "last_status": "BATCH_INTERRUPTED"
     },
     {
       "app_id": "vitatrophy",
       "version": "0.3.0",
       "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
       "queued_at": "2026-12-15T17:26:02+00:00",
-      "last_deferred_at": "2026-12-19T15:56:21+00:00",
-      "last_status": "WAITING_SOURCE"
+      "last_deferred_at": "2026-12-19T17:09:37+00:00",
+      "last_status": "BATCH_INTERRUPTED"
     },
     {
       "app_id": "american-mcgees-alice",
@@ -257,6 +258,38 @@
       "queued_at": "2026-12-19T17:09:21+00:00",
       "last_deferred_at": "2026-12-19T17:09:21+00:00",
       "last_status": "VERIFYING"
+    },
+    {
+      "app_id": "super-mario-galaxy",
+      "version": "3.2.2",
+      "source_url": "https://github.com/CBOC-Vita-Lab/galaxy-vita/releases/download/v3.2.2/Galaxy-Vita.vpk",
+      "queued_at": "2026-12-19T17:09:37+00:00",
+      "last_deferred_at": "2026-12-19T17:09:37+00:00",
+      "last_status": "UPLOAD_RESULT_UNCERTAIN"
+    },
+    {
+      "app_id": "modernflow",
+      "version": "0.5.7",
+      "source_url": "https://github.com/Eurycake/Modernflow/releases/download/v0.5.7/modernflow_v0.5.7.vpk",
+      "queued_at": "2026-12-19T17:09:37+00:00",
+      "last_deferred_at": "2026-12-19T17:09:37+00:00",
+      "last_status": "BATCH_INTERRUPTED"
+    },
+    {
+      "app_id": "nfs-carbon",
+      "version": "0.8.5",
+      "source_url": "https://github.com/Swisha33/NFSCVita/releases/download/v0.8.5/NFSCVita.vpk",
+      "queued_at": "2026-12-19T17:09:37+00:00",
+      "last_deferred_at": "2026-12-19T17:09:37+00:00",
+      "last_status": "BATCH_INTERRUPTED"
+    },
+    {
+      "app_id": "fear-and-hunger",
+      "version": "0.8.5",
+      "source_url": "https://github.com/sweetpalma/fear-and-hunger-vita/releases/download/v0.8.5/funger.vpk",
+      "queued_at": "2026-12-19T17:09:37+00:00",
+      "last_deferred_at": "2026-12-19T17:09:37+00:00",
+      "last_status": "BATCH_INTERRUPTED"
     }
   ]
 }
