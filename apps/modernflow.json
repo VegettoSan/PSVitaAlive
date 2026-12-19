@@ -11,15 +11,17 @@
   "sids": [
     "launcher"
   ],
-  "v": "0.5.6",
+  "v": "0.5.7",
   "vd": "2026-12-19",
   "req": "Not specified",
-  "sz": 19422113,
+  "sz": 14254639,
   "st": "Verified",
   "ic": "https://raw.githubusercontent.com/Eurycake/Modernflow/main/assets/sce_sys/icon0.png",
   "ss": [
+    "https://raw.githubusercontent.com/Eurycake/Modernflow/main/screenshots/cartridge.jpg",
     "https://raw.githubusercontent.com/Eurycake/Modernflow/main/screenshots/psish.jpg",
     "https://raw.githubusercontent.com/Eurycake/Modernflow/main/screenshots/deckish.jpg",
+    "https://raw.githubusercontent.com/Eurycake/Modernflow/main/screenshots/flixish.jpg",
     "https://raw.githubusercontent.com/Eurycake/Modernflow/main/screenshots/xish.jpg",
     "https://raw.githubusercontent.com/Eurycake/Modernflow/main/screenshots/nswish.jpg"
   ],
@@ -27,13 +29,13 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-modernflow/modernflow%20v0.5.6.vpk",
+      "u": "https://github.com/Eurycake/Modernflow/releases/download/v0.5.7/modernflow_v0.5.7.vpk",
       "rec": true
     },
     {
       "t": "Official Website",
       "n": "Release Page",
-      "u": "https://github.com/Eurycake/Modernflow/releases/tag/v0.5.4"
+      "u": "https://github.com/Eurycake/Modernflow/releases/tag/v0.5.7"
     },
     {
       "t": "Repository",
