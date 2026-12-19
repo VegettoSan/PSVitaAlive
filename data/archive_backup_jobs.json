@@ -62,21 +62,6 @@
       "last_checked_at": "2026-12-19T21:21:23+00:00",
       "recovery_status": "VERIFYING",
       "recovery_detail": "Archive.org VPK public download unavailable"
-    },
-    "modernflow": {
-      "version": "0.5.7",
-      "source_url": "https://github.com/Eurycake/Modernflow/releases/download/v0.5.7/modernflow_v0.5.7.vpk",
-      "archive_identifier": "psvitaalive-modernflow",
-      "filename": "modernflow v0.5.7.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-19T19:18:58+00:00",
-      "size_bytes": 14254639,
-      "title_id": "MODFLWC01",
-      "sha256": "5bdc6f6120b5208449cb89215af3e4c9f88a9615336379ad715655530811cb1a",
-      "md5": "6634fd2310095fc33a65cd801a150726",
-      "reconcile_checks": 0,
-      "retry_uploads": 0,
-      "last_checked_at": "2026-12-19T19:20:39+00:00"
     }
   },
   "superseded": {
@@ -254,20 +239,20 @@
       "last_status": "VERIFYING"
     },
     {
-      "app_id": "vitatrophy",
-      "version": "0.3.0",
-      "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
-      "queued_at": "2026-12-15T17:26:02+00:00",
-      "last_deferred_at": "2026-12-19T21:19:22+00:00",
-      "last_status": "WAITING_SOURCE"
-    },
-    {
       "app_id": "super-mario-galaxy",
       "version": "3.2.2",
       "source_url": "https://github.com/CBOC-Vita-Lab/galaxy-vita/releases/download/v3.2.2/Galaxy-Vita.vpk",
       "queued_at": "2026-12-19T17:09:37+00:00",
       "last_deferred_at": "2026-12-19T21:21:23+00:00",
       "last_status": "VERIFYING"
+    },
+    {
+      "app_id": "vitatrophy",
+      "version": "0.3.0",
+      "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
+      "queued_at": "2026-12-15T17:26:02+00:00",
+      "last_deferred_at": "2026-12-19T23:02:19+00:00",
+      "last_status": "WAITING_SOURCE"
     }
   ]
 }
