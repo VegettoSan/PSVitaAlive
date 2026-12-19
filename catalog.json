@@ -12,29 +12,30 @@
     "sids": [
       "launcher"
     ],
-    "v": "0.5.6",
+    "v": "0.5.7",
     "vd": "2026-12-19",
     "req": "Not specified",
-    "sz": 19422113,
+    "sz": 14254639,
     "st": "Verified",
     "ic": "https://raw.githubusercontent.com/Eurycake/Modernflow/main/assets/sce_sys/icon0.png",
     "ss": [
+      "https://raw.githubusercontent.com/Eurycake/Modernflow/main/screenshots/cartridge.jpg",
       "https://raw.githubusercontent.com/Eurycake/Modernflow/main/screenshots/psish.jpg",
       "https://raw.githubusercontent.com/Eurycake/Modernflow/main/screenshots/deckish.jpg",
-      "https://raw.githubusercontent.com/Eurycake/Modernflow/main/screenshots/xish.jpg",
-      "https://raw.githubusercontent.com/Eurycake/Modernflow/main/screenshots/nswish.jpg"
+      "https://raw.githubusercontent.com/Eurycake/Modernflow/main/screenshots/flixish.jpg",
+      "https://raw.githubusercontent.com/Eurycake/Modernflow/main/screenshots/xish.jpg"
     ],
     "l": [
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-modernflow/modernflow%20v0.5.6.vpk",
+        "u": "https://github.com/Eurycake/Modernflow/releases/download/v0.5.7/modernflow_v0.5.7.vpk",
         "rec": true
       },
       {
         "t": "Official Website",
         "n": "Release Page",
-        "u": "https://github.com/Eurycake/Modernflow/releases/tag/v0.5.4"
+        "u": "https://github.com/Eurycake/Modernflow/releases/tag/v0.5.7"
       },
       {
         "t": "Repository",
@@ -269,8 +270,8 @@
     "id": "vibe-ps-vita-music-player",
     "tid": "VIBE00001",
     "n": "Vibe",
-    "d": "A lightweight native homebrew music player for the PlayStation Vita (tuned for the PCH-1000 OLED), with three animated skins, portrait and landscape layouts, background playback and an aggressive battery policy.",
-    "ld": "A lightweight native homebrew music player for the PlayStation Vita (tuned for the PCH-1000 OLED), with three animated skins, portrait and landscape layouts, background playback and an aggressive battery policy.",
+    "d": "Offline music player with background playback, four skins, six audio-reactive screensavers and a sleep timer.",
+    "ld": "A lightweight native homebrew music player for the PlayStation Vita (tuned for the PCH-1000 OLED), with four skins, portrait and landscape layouts, background playback and an aggressive battery policy. Six audio-reactive screensavers, a sleep timer with system suspend, and double-press shortcuts for visualizations and playlists.",
     "aids": [
       "disp06"
     ],
@@ -290,7 +291,7 @@
     "sn": "Orbit",
     "si": "gh:1462890324",
     "su": "https://github.com/disp06/vibe-ps-vita-music-player",
-    "rp": "https://github.com/disp06/vibe-ps-vita-music-player/releases/tag/v1.1.0",
+    "rp": "https://github.com/disp06/vibe-ps-vita-music-player/releases/tag/v1.47",
     "l": [
       {
         "t": "Repository",
