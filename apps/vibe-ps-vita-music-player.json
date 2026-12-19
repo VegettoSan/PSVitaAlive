@@ -2,8 +2,8 @@
   "id": "vibe-ps-vita-music-player",
   "tid": "VIBE00001",
   "n": "Vibe",
-  "d": "A lightweight native homebrew music player for the PlayStation Vita (tuned for the PCH-1000 OLED), with three animated skins, portrait and landscape layouts, background playback and an aggressive battery policy.",
-  "ld": "A lightweight native homebrew music player for the PlayStation Vita (tuned for the PCH-1000 OLED), with three animated skins, portrait and landscape layouts, background playback and an aggressive battery policy.",
+  "d": "Offline music player with background playback, four skins, six audio-reactive screensavers and a sleep timer.",
+  "ld": "A lightweight native homebrew music player for the PlayStation Vita (tuned for the PCH-1000 OLED), with four skins, portrait and landscape layouts, background playback and an aggressive battery policy. Six audio-reactive screensavers, a sleep timer with system suspend, and double-press shortcuts for visualizations and playlists.",
   "aids": [
     "disp06"
   ],
@@ -23,7 +23,7 @@
   "sn": "Orbit",
   "si": "gh:1462890324",
   "su": "https://github.com/disp06/vibe-ps-vita-music-player",
-  "rp": "https://github.com/disp06/vibe-ps-vita-music-player/releases/tag/v1.1.0",
+  "rp": "https://github.com/disp06/vibe-ps-vita-music-player/releases/tag/v1.47",
   "l": [
     {
       "t": "Repository",
