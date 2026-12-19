@@ -16,12 +16,12 @@
   "v": "1.0.0",
   "vd": "2026-12-09",
   "sz": 1673887,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dqvi-vita/5440362f66db2fcd4d8562dd81e00b3866f1048f48fd6f40726d1a2e79130236.png",
+  "ic": "https://archive.org/download/psvitaalive-dqvi-vita-dqvin0001/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dqvi-vita/f70d16b4eaf5c130d77540a9bef26448cdd8b069528365b83a863c33f1868a84.jpg",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dqvi-vita/6d19f55021a116e9670871d7a6ca7d1cfab3906e64294d29d4239dddc2f4b187.jpg",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dqvi-vita/a738b6dc9ba4f0b07914ad0288bffea04a060fc5dece147e37904b1644f5db09.jpg",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dqvi-vita/b9859035ceb83b9bb941e6b3be381fd55af8ed45fc5d56dec06c6897bac3951d.jpg"
+    "https://archive.org/download/psvitaalive-dqvi-vita-dqvin0001/shot_01.jpg",
+    "https://archive.org/download/psvitaalive-dqvi-vita-dqvin0001/shot_02.jpg",
+    "https://archive.org/download/psvitaalive-dqvi-vita-dqvin0001/shot_03.jpg",
+    "https://archive.org/download/psvitaalive-dqvi-vita-dqvin0001/shot_04.jpg"
   ],
   "sn": "Orbit",
   "si": "gh:1441049860",
@@ -36,7 +36,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/frangarcj/dqvi_vita/releases/download/v1.0.0/dqvin.vpk",
+      "u": "https://archive.org/download/psvitaalive-dqvi-vita-dqvin0001/dqvi-vita%20v1.0.0.vpk",
       "rec": true
     }
   ]
