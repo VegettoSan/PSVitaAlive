@@ -60,6 +60,20 @@
       "last_checked_at": "2026-12-19T15:15:38+00:00",
       "recovery_status": "VERIFYING",
       "recovery_detail": "Archive.org VPK public download unavailable"
+    },
+    "vita-return-to-launcher": {
+      "version": "1.2.1",
+      "source_url": "https://github.com/jimbob4000/Vita-Return-to-Launcher/releases/download/v1.2.1/ReturnToLauncher-1.2.1.vpk",
+      "archive_identifier": "psvitaalive-vita-return-to-launcher",
+      "filename": "vita-return-to-launcher v1.2.1.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-19T17:03:35+00:00",
+      "size_bytes": 404680,
+      "title_id": "RTLCONFIG",
+      "sha256": "a382dfc11d888cf967a2515ae822de410b681b1fff892d120289c3d0d0f75f05",
+      "md5": "2d95f7b0f2ae2cecfd3a2c4ba6923ad3",
+      "reconcile_checks": 0,
+      "retry_uploads": 0
     }
   },
   "superseded": {
