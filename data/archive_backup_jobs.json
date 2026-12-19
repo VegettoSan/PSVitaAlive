@@ -60,20 +60,6 @@
       "last_checked_at": "2026-12-19T15:15:38+00:00",
       "recovery_status": "VERIFYING",
       "recovery_detail": "Archive.org VPK public download unavailable"
-    },
-    "pokerogue-vita": {
-      "version": "1.3",
-      "source_url": "https://github.com/krappaU/pokerogue-vita/releases/download/v1.3/pokerogue-1.3.vpk",
-      "archive_identifier": "psvitaalive-pokerogue-vita",
-      "filename": "pokerogue-vita v1.3.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-19T17:05:13+00:00",
-      "size_bytes": 3606241,
-      "title_id": "PKRV00001",
-      "sha256": "5ab57e716c15db38fbec6de7b932889bd0fd13522251676220a02b84e06746d7",
-      "md5": "d67102b08a50ae7654ebb56fbfca0a29",
-      "reconcile_checks": 0,
-      "retry_uploads": 0
     }
   },
   "superseded": {
