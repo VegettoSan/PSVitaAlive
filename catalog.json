@@ -522,6 +522,47 @@
     ]
   },
   {
+    "id": "punisher-vita",
+    "tid": "PUNR00001",
+    "n": "The Punisher",
+    "d": "The Punisher (PC, 2005) native PS Vita port - releases (bring your own copy of the game)",
+    "ld": "The Punisher (PC, 2005) running natively on the PS Vita. No emulator.",
+    "aids": [
+      "henrykun55"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- No game files are included. You need your own copy of The Punisher for PC.\n- To install CapUnlocker, copy CapUnlocker.skprx to ur0:tai/, add this line under KERNEL in ur0:tai/config.txt and restart the Vita:\n- Copy your game folder (the PC installation, the folder that has pun.exe and dvd_pc) to ux0:data/punisher/pc/ over USB or FTP with VitaShell.",
+    "st": "Archive",
+    "v": "0.3.1",
+    "vd": "2026-12-19",
+    "sz": 11069939,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/punisher-vita/0e62e48ee932a3d5fe0d0c94278184e81ec665cbf5d3545a05c4c6a1cd05ce61.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/punisher-vita/0d9fba18b44743bab7dd05dd48d75f1c47df21160214eeedc3002a46a2aea310.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/punisher-vita/6d72d11361a22d870d44b52a35e2c70bb00acf8f7f51534a4a0a9bedaea17951.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1502482790",
+    "su": "https://github.com/HenryKun55/punisher-vita",
+    "rp": "https://github.com/HenryKun55/punisher-vita/releases/tag/v0.3.1",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/HenryKun55/punisher-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/HenryKun55/punisher-vita/releases/download/v0.3.1/punisher.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "super-mario-galaxy",
     "tid": "SMGV00001",
     "n": "Super Mario Galaxy",
