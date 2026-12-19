@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/kinghts-and-merchants-psvita/4f0a1f8f42bb8196703a205e8308bd066bb5ee6a8c255b74d5a54d969c54c8f3.png": "shot_01.png"
   },
   "attempted": [
-    "kinghts-and-merchants-psvita v0.16.vpk"
+    "kinghts-and-merchants-psvita v0.16.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-18T19:52:20+00:00",
