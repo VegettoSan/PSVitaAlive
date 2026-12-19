@@ -14,9 +14,9 @@
   ],
   "req": "Requires your own PC copy of Juiced and libshacccg.suprx in ur0:data/. Copy the contents of the PC installation to ux0:data/Engstrom/.",
   "st": "Verified",
-  "v": "0.2.0",
-  "vd": "2026-12-09",
-  "sz": 7436356,
+  "v": "0.2.2",
+  "vd": "2026-12-19",
+  "sz": 8726703,
   "ic": "https://archive.org/download/psvitaalive-engstrom/icon0.png",
   "su": "https://github.com/fthdgn-gh/Engstrom",
   "rp": "https://github.com/fthdgn-gh/Engstrom/releases/tag/v0.1.1",
@@ -24,8 +24,8 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-engstrom/engstrom%20v0.2.0.vpk",
-      "sz": 7436356,
+      "u": "https://github.com/fthdgn-gh/Engstrom/releases/download/v0.2.2/engstrom-0.2.2-vita.vpk",
+      "sz": 8726703,
       "rec": true
     }
   ],
