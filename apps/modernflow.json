@@ -1,46 +1,48 @@
 {
-  "id": "modernflow",
-  "tid": "MODFLWC01",
-  "n": "ModernFlow",
-  "d": "Native C PS Vita game launcher with PSish, DECKish, Flixish, Cartridge, Xish, and NSWish views.",
-  "ld": "ModernFlow is a native C game launcher for PlayStation Vita with six customizable view styles (PSish, DECKish, Flixish, Cartridge, Xish, and NSWish), custom-made 3D cartridges and discs, direct Vita/emulator/Adrenaline launching, SteamGridDB and LaunchBox artwork downloading, Crop & Adjust, and built-in plugin management.",
-  "aids": [
-    "eurycake"
-  ],
-  "cid": "utilities",
-  "sids": [
-    "launcher"
-  ],
-  "v": "0.5.5",
-  "vd": "2026-12-18",
-  "req": "Not specified",
-  "sz": 15296294,
-  "st": "Verified",
-  "ic": "https://raw.githubusercontent.com/Eurycake/Modernflow/main/assets/sce_sys/icon0.png",
-  "ss": [
-    "https://raw.githubusercontent.com/Eurycake/Modernflow/main/screenshots/psish.jpg",
-    "https://raw.githubusercontent.com/Eurycake/Modernflow/main/screenshots/deckish.jpg",
-    "https://raw.githubusercontent.com/Eurycake/Modernflow/main/screenshots/xish.jpg",
-    "https://raw.githubusercontent.com/Eurycake/Modernflow/main/screenshots/nswish.jpg"
-  ],
-  "l": [
-    {
-      "t": "Download",
-      "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-modernflow/modernflow%20v0.5.5.vpk",
-      "rec": true
-    },
-    {
-      "t": "Official Website",
-      "n": "Release Page",
-      "u": "https://github.com/Eurycake/Modernflow/releases/tag/v0.5.4"
-    },
-    {
-      "t": "Repository",
-      "n": "Repository",
-      "u": "https://github.com/Eurycake/Modernflow"
-    }
-  ],
-  "rp": "https://github.com/Eurycake/Modernflow/releases",
-  "ua": "2026-12-14T14:34:22+00:00"
+    "id":  "modernflow",
+    "tid":  "MODFLWC01",
+    "n":  "ModernFlow",
+    "d":  "Native C PS Vita game launcher with PSish, DECKish, Flixish, Cartridge, Xish, and NSWish views.",
+    "ld":  "ModernFlow is a native C game launcher for PlayStation Vita with six customizable view styles (PSish, DECKish, Flixish, Cartridge, Xish, and NSWish), custom-made 3D cartridges and discs, direct Vita/emulator/Adrenaline launching, SteamGridDB and LaunchBox artwork downloading, Crop \u0026 Adjust, and built-in plugin management.",
+    "aids":  [
+                 "eurycake"
+             ],
+    "cid":  "utilities",
+    "sids":  [
+                 "launcher"
+             ],
+    "v":  "0.5.6",
+    "vd":  "2026-12-19",
+    "req":  "Not specified",
+    "sz":  19422113,
+    "st":  "Verified",
+    "ic":  "https://raw.githubusercontent.com/Eurycake/Modernflow/main/assets/sce_sys/icon0.png",
+    "ss":  [
+               "https://raw.githubusercontent.com/Eurycake/Modernflow/main/screenshots/cartridge.jpg",
+               "https://raw.githubusercontent.com/Eurycake/Modernflow/main/screenshots/psish.jpg",
+               "https://raw.githubusercontent.com/Eurycake/Modernflow/main/screenshots/deckish.jpg",
+               "https://raw.githubusercontent.com/Eurycake/Modernflow/main/screenshots/flixish.jpg",
+               "https://raw.githubusercontent.com/Eurycake/Modernflow/main/screenshots/xish.jpg",
+               "https://raw.githubusercontent.com/Eurycake/Modernflow/main/screenshots/nswish.jpg"
+           ],
+    "l":  [
+              {
+                  "t":  "Download",
+                  "n":  "VPK",
+                  "u":  "https://github.com/Eurycake/Modernflow/releases/download/v0.5.6/modernflow_v0.5.6.vpk",
+                  "rec":  true
+              },
+              {
+                  "t":  "Official Website",
+                  "n":  "Release Page",
+                  "u":  "https://github.com/Eurycake/Modernflow/releases/tag/v0.5.6"
+              },
+              {
+                  "t":  "Repository",
+                  "n":  "Repository",
+                  "u":  "https://github.com/Eurycake/Modernflow"
+              }
+          ],
+    "rp":  "https://github.com/Eurycake/Modernflow/releases",
+    "ua":  "2026-12-19T11:46:52+00:00"
 }
