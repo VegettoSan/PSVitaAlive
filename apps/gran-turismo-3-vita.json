@@ -11,17 +11,17 @@
   "sids": [
     "other"
   ],
-  "v": "1.3",
-  "vd": "2026-12-11",
+  "v": "1.4",
+  "vd": "2026-12-18",
   "req": "- Place the iso file of Gran Turismo 3 A-Spec (SCUS-97102 NTSC-U, or the PBPX-95503 bundle disc) for PS2 named as gt3.iso in ux0:data/gt3r.",
-  "sz": 11049306,
+  "sz": 11068132,
   "st": "Archive",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-gran-turismo-3-vita/gran-turismo-3-vita%20v1.3.vpk",
-      "sz": 11049306,
+      "u": "https://github.com/Rinnegatamante/Gran-Turismo-3-Vita/releases/download/v.1.4/GranTurismo3.vpk",
+      "sz": 11068132,
       "rec": true
     },
     {
