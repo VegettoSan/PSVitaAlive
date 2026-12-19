@@ -13,9 +13,9 @@
   ],
   "req": "- This repository contains no game files. The installer builds what it needs from your own copy of the game.\n- You need a PS Vita with HENkaku/Ensō, taiHEN and VitaShell, and the Bully Vita port with its game data in\n- opacity. The overlay plugin corrects that when the game starts; nothing needs to be switched on.\n- Settings: the same way back. string.format(\"BM?k\", place) goes through the library's sprintf pointer, where the plugin answers with a",
   "st": "Archive",
-  "v": "1.5",
-  "vd": "2026-12-18",
-  "sz": 242322,
+  "v": "1.6",
+  "vd": "2026-12-19",
+  "sz": 286884,
   "ic": "https://archive.org/download/psvitaalive-bully-vitamodmenu-bmmi00001/icon0.png",
   "ss": [
     "https://archive.org/download/psvitaalive-bully-vitamodmenu-bmmi00001/icon0.png"
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-bully-vitamodmenu-bmmi00001/bully-vitamodmenu%20v1.5.vpk",
+      "u": "https://github.com/dustinbeckford/bully-vitamodmenu/releases/download/v1.6/BullyModMenu.vpk",
       "rec": true
     }
   ]
