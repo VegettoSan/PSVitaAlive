@@ -35,7 +35,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/futaribl-vita/8bb835b1142fc9f5f24e9a45882ca9317a738853a1abbb5f2a4e162d8f5d4f55.png": "shot_02.png"
   },
   "attempted": [
-    "futaribl-vita v1.0.vpk"
+    "futaribl-vita v1.0.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-19T16:03:59+00:00",
