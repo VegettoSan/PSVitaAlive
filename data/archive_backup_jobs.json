@@ -90,6 +90,20 @@
       "reconcile_checks": 0,
       "retry_uploads": 0,
       "last_checked_at": "2026-12-19T19:20:39+00:00"
+    },
+    "engstrom": {
+      "version": "0.2.2",
+      "source_url": "https://github.com/fthdgn-gh/Engstrom/releases/download/v0.2.2/engstrom-0.2.2-vita.vpk",
+      "archive_identifier": "psvitaalive-engstrom",
+      "filename": "engstrom v0.2.2.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-19T21:17:18+00:00",
+      "size_bytes": 8726703,
+      "title_id": "ENGS00001",
+      "sha256": "e2398fca440b020ad8055448f84ea7b77212c639b1ea49bf20fdbf6865f80ad6",
+      "md5": "5d23658df995c55c9fba9863c4f4bdbf",
+      "reconcile_checks": 0,
+      "retry_uploads": 0
     }
   },
   "superseded": {
