@@ -51,13 +51,13 @@ Example link (compact V2):
   "n": "Game Files",
   "u": "https://example.org/game-files.zip",
   "xp": "ux0:data/",
-  "ip": ["juego"]
+  "ips": ["juego"]
 }
 ```
 
 ### Choose the correct installed root
 
-The `extract_path` (`xp`) and `installed_paths` (`ip`) fields have different purposes:
+The `extract_path` (`xp`) and `installed_paths` (`ips` in compact V2) fields have different purposes. The readable V1 field is `installed_paths`; the compact V2 key is **`ips`**. Never use `ip`—it is not a recognized schema key:
 
 - `extract_path` tells the client where to extract the ZIP.
 - `installed_paths` tells the installed-data manager which external root folder belongs to this Homebrew. It does not change the extraction destination.
@@ -78,7 +78,7 @@ juego/
 and it is extracted to `ux0:data/`, the installed root is:
 
 ```json
-"ip": ["juego"]
+"ips": ["juego"]
 ```
 
 Do not enter `juego/data`, `juego/data/maps`, `juego/music` and `juego/config` as separate paths. They are contents inside the same root folder, not separate installed roots.
