@@ -28,7 +28,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Eurycake/Modernflow/releases/download/v0.5.6/modernflow_v0.5.6.vpk",
+        "u": "https://archive.org/download/psvitaalive-modernflow/modernflow%20v0.5.6.vpk",
         "rec": true
       },
       {
@@ -648,9 +648,9 @@
     "v": "0.16",
     "vd": "2026-12-18",
     "sz": 4022087,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/kinghts-and-merchants-psvita/f26a8d098bb9accb01c3426f8eba7ec598066b647b79f43d7e4202ad9842daa8.png",
+    "ic": "https://archive.org/download/psvitaalive-kinghts-and-merchants-psvita-kamr00001/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/kinghts-and-merchants-psvita/4f0a1f8f42bb8196703a205e8308bd066bb5ee6a8c255b74d5a54d969c54c8f3.png"
+      "https://archive.org/download/psvitaalive-kinghts-and-merchants-psvita-kamr00001/shot_01.png"
     ],
     "sn": "Orbit",
     "si": "gh:1501156053",
@@ -665,7 +665,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/podlezlpetzr/Kinghts-and-Merchants-PSVita/releases/download/v0.16/kam_vita.vpk",
+        "u": "https://archive.org/download/psvitaalive-kinghts-and-merchants-psvita-kamr00001/kinghts-and-merchants-psvita%20v0.16.vpk",
         "rec": true
       }
     ]
