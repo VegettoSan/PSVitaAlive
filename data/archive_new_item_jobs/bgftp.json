@@ -1,0 +1,56 @@
+{
+  "app_id": "bgftp",
+  "identifier": "psvitaalive-bgftp-grva00001",
+  "source_url": "https://github.com/GrapheneCt/BGFTP/releases/download/v3.24/BGFTP.vpk",
+  "files": {
+    "bgftp v3.24.vpk": {
+      "size": 32488,
+      "md5": "5a69f6230be06cd2bd73277c999cda73",
+      "sha256": "9358819478f6445a0c23e78062c2f27b1d434af1da06371f5e2a50ba8f9753c6"
+    },
+    "icon0.png": {
+      "size": 3356,
+      "md5": "98feddea0d7c6e241ba5229a3f9ff797",
+      "sha256": "0c4db597a0a90707f30896ec4e4429588f5cc41fe14ffb300a6ec8035d58f1a5"
+    },
+    "shot_01.png": {
+      "size": 3725,
+      "md5": "2b6ab1800f98cd8cafba97d4a1dd6963",
+      "sha256": "7c31b5e73ed0fde6e8ecdef1f574507923016cd6653d588f3acad57e3559c237"
+    },
+    "shot_02.png": {
+      "size": 4005,
+      "md5": "ddb644129c55acf061bb532316d04e2f",
+      "sha256": "e8f292afc916104657d2fbc45bcd48a9299dff24a5297c2abe283281f8f0321e"
+    },
+    "SOURCES.txt": {
+      "size": 769,
+      "md5": "7a50398fa3aae4f66bddbdfb9b08b98b",
+      "sha256": "41217062d69e27f96bb5249ed75ee5ee9cb17e91c166a3ecc16491c4de1073f1"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bgftp/0c4db597a0a90707f30896ec4e4429588f5cc41fe14ffb300a6ec8035d58f1a5.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bgftp/7c31b5e73ed0fde6e8ecdef1f574507923016cd6653d588f3acad57e3559c237.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bgftp/e8f292afc916104657d2fbc45bcd48a9299dff24a5297c2abe283281f8f0321e.png": "shot_02.png"
+  },
+  "attempted": [
+    "bgftp v3.24.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-19T16:00:03+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "GRVA00001",
+    "name": "BGFTP",
+    "search_title": "BGFTP",
+    "version": "3.24",
+    "repo": "GrapheneCt/BGFTP",
+    "tag": "v3.24",
+    "asset": "BGFTP.vpk",
+    "url": "https://github.com/GrapheneCt/BGFTP/releases/download/v3.24/BGFTP.vpk",
+    "size": 32488,
+    "sha256": "9358819478f6445a0c23e78062c2f27b1d434af1da06371f5e2a50ba8f9753c6",
+    "creator": "GrapheneCt"
+  }
+}
