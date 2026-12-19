@@ -199,20 +199,20 @@
   },
   "deferred": [
     {
-      "app_id": "vitatrophy",
-      "version": "0.3.0",
-      "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
-      "queued_at": "2026-12-15T17:26:02+00:00",
-      "last_deferred_at": "2026-12-19T15:11:41+00:00",
-      "last_status": "WAITING_SOURCE"
-    },
-    {
       "app_id": "vibe-ps-vita-music-player",
       "version": "1.47",
       "source_url": "https://github.com/disp06/vibe-ps-vita-music-player/releases/download/v1.47/vibe.vpk",
       "queued_at": "2026-12-19T12:04:15+00:00",
       "last_deferred_at": "2026-12-19T15:15:38+00:00",
       "last_status": "VERIFYING"
+    },
+    {
+      "app_id": "vitatrophy",
+      "version": "0.3.0",
+      "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
+      "queued_at": "2026-12-15T17:26:02+00:00",
+      "last_deferred_at": "2026-12-19T15:56:21+00:00",
+      "last_status": "WAITING_SOURCE"
     }
   ]
 }
