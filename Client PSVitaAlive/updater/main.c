@@ -26,6 +26,8 @@
 
 #include <vita2d.h>
 
+#include "../include/ui/pgf_smoothing.h"
+
 #include <stdio.h>
 #include <string.h>
 #include <stdint.h>
@@ -361,6 +363,7 @@ int main(int argc, char* argv[]) {
     vita2d_init();
     vita2d_set_clear_color(RGBA8(0x12, 0x12, 0x12, 255));
     vita2d_pgf* font = vita2d_load_default_pgf();
+    psva_smooth_pgf_text(font);
     vita2d_texture* bg = vita2d_load_PNG_file("app0:ui/catalog_loading.png");
     { char _lb[480]; sceClibSnprintf(_lb, sizeof(_lb), "ui font=%p bg=%p", (void*)font, (void*)bg); logLine(_lb); };
 
