@@ -56,7 +56,8 @@
       "sha256": "41b6935ac63ce95b681c56ece6cd109462ee99a01ebac4689a59091df7c050fa",
       "md5": "db95b6db0651d45b5c50f80a178402e7",
       "reconcile_checks": 0,
-      "retry_uploads": 0
+      "retry_uploads": 0,
+      "last_checked_at": "2026-12-19T12:04:15+00:00"
     }
   },
   "superseded": {
@@ -200,8 +201,32 @@
       "version": "0.3.0",
       "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
       "queued_at": "2026-12-15T17:26:02+00:00",
-      "last_deferred_at": "2026-12-19T09:39:15+00:00",
-      "last_status": "WAITING_SOURCE"
+      "last_deferred_at": "2026-12-19T12:04:15+00:00",
+      "last_status": "BATCH_INTERRUPTED"
+    },
+    {
+      "app_id": "vibe-ps-vita-music-player",
+      "version": "1.47",
+      "source_url": "https://github.com/disp06/vibe-ps-vita-music-player/releases/download/v1.47/vibe.vpk",
+      "queued_at": "2026-12-19T12:04:15+00:00",
+      "last_deferred_at": "2026-12-19T12:04:15+00:00",
+      "last_status": "UPLOAD_RESULT_UNCERTAIN"
+    },
+    {
+      "app_id": "modernflow",
+      "version": "0.5.6",
+      "source_url": "https://github.com/Eurycake/Modernflow/releases/download/v0.5.6/modernflow_v0.5.6.vpk",
+      "queued_at": "2026-12-19T12:04:15+00:00",
+      "last_deferred_at": "2026-12-19T12:04:15+00:00",
+      "last_status": "BATCH_INTERRUPTED"
+    },
+    {
+      "app_id": "fear-and-hunger",
+      "version": "0.8.5",
+      "source_url": "https://github.com/sweetpalma/fear-and-hunger-vita/releases/download/v0.8.5/funger.vpk",
+      "queued_at": "2026-12-19T12:04:15+00:00",
+      "last_deferred_at": "2026-12-19T12:04:15+00:00",
+      "last_status": "BATCH_INTERRUPTED"
     }
   ]
 }
