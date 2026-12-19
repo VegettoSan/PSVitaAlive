@@ -171,6 +171,41 @@
     ]
   },
   {
+    "id": "engstrom",
+    "tid": "ENGS00001",
+    "n": "Engstrom",
+    "d": "A reimplementation of the PC racing game Juiced.",
+    "ld": "Race and tune street cars using the original PC game data, which is not included.",
+    "aids": [
+      "fthdgn-gh"
+    ],
+    "cid": "ports",
+    "sids": [
+      "racing",
+      "source-port"
+    ],
+    "req": "Requires your own PC copy of Juiced and libshacccg.suprx in ur0:data/. Copy the contents of the PC installation to ux0:data/Engstrom/.",
+    "st": "Verified",
+    "v": "0.2.2",
+    "vd": "2026-12-19",
+    "sz": 8726703,
+    "ic": "https://archive.org/download/psvitaalive-engstrom/icon0.png",
+    "su": "https://github.com/fthdgn-gh/Engstrom",
+    "rp": "https://github.com/fthdgn-gh/Engstrom/releases/tag/v0.1.1",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/fthdgn-gh/Engstrom/releases/download/v0.2.2/engstrom-0.2.2-vita.vpk",
+        "sz": 8726703,
+        "rec": true
+      }
+    ],
+    "ss": [
+      "https://archive.org/download/psvitaalive-engstrom/icon0.png"
+    ]
+  },
+  {
     "id": "horizon-launcher",
     "tid": "VLCH00001",
     "n": "Horizon",
@@ -6081,41 +6116,6 @@
         "u": "https://archive.org/download/psvitaalive-dqvi-vita-dqvin0001/dqvi-vita%20v1.0.0.vpk",
         "rec": true
       }
-    ]
-  },
-  {
-    "id": "engstrom",
-    "tid": "ENGS00001",
-    "n": "Engstrom",
-    "d": "A reimplementation of the PC racing game Juiced.",
-    "ld": "Race and tune street cars using the original PC game data, which is not included.",
-    "aids": [
-      "fthdgn-gh"
-    ],
-    "cid": "ports",
-    "sids": [
-      "racing",
-      "source-port"
-    ],
-    "req": "Requires your own PC copy of Juiced and libshacccg.suprx in ur0:data/. Copy the contents of the PC installation to ux0:data/Engstrom/.",
-    "st": "Verified",
-    "v": "0.2.0",
-    "vd": "2026-12-09",
-    "sz": 7436356,
-    "ic": "https://archive.org/download/psvitaalive-engstrom/icon0.png",
-    "su": "https://github.com/fthdgn-gh/Engstrom",
-    "rp": "https://github.com/fthdgn-gh/Engstrom/releases/tag/v0.1.1",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-engstrom/engstrom%20v0.2.0.vpk",
-        "sz": 7436356,
-        "rec": true
-      }
-    ],
-    "ss": [
-      "https://archive.org/download/psvitaalive-engstrom/icon0.png"
     ]
   },
   {
