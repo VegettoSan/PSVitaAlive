@@ -381,7 +381,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/kion-dgl/psz-decomp/releases/download/v0.9.3/psz-decomp-v0.9.3-vita.vpk",
+        "u": "https://archive.org/download/psvitaalive-phantasy-star-zero/phantasy-star-zero%20v0.9.3.vpk",
         "sz": 4547011,
         "rec": true
       }
@@ -423,7 +423,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/krappaU/pokerogue-vita/releases/download/v1.3/pokerogue-1.3.vpk",
+        "u": "https://archive.org/download/psvitaalive-pokerogue-vita/pokerogue-vita%20v1.3.vpk",
         "rec": true
       }
     ]
@@ -621,7 +621,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/jimbob4000/Vita-Return-to-Launcher/releases/download/v1.2.1/ReturnToLauncher-1.2.1.vpk",
+        "u": "https://archive.org/download/psvitaalive-vita-return-to-launcher/vita-return-to-launcher%20v1.2.1.vpk",
         "rec": true
       }
     ]
@@ -53102,10 +53102,10 @@
     "v": "0",
     "vd": "2023-01-17",
     "sz": 9258566,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/liverig/3dadb19fd7555bf89c2d9e142e06092bef354fc791457a020a89c18c979d334b.png",
+    "ic": "https://archive.org/download/psvitaalive-liverig-l2dc00001/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/liverig/d2b8d5b1a7b99f8de1bde164f46469ae0312585ed36dc559d9180cd228e9558a.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/liverig/39883a3d41c9b86d90ad628c6c1d310ce9685a28a9ad1d86c0084b76b0f0a9a7.png"
+      "https://archive.org/download/psvitaalive-liverig-l2dc00001/shot_01.png",
+      "https://archive.org/download/psvitaalive-liverig-l2dc00001/shot_02.png"
     ],
     "sn": "Orbit",
     "si": "gh:590223470",
@@ -53120,7 +53120,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/GrapheneCt/LiveRig/releases/download/v0/app.vpk",
+        "u": "https://archive.org/download/psvitaalive-liverig-l2dc00001/liverig%20v0.vpk",
         "rec": true
       }
     ]
