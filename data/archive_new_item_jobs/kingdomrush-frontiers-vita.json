@@ -1,0 +1,50 @@
+{
+  "app_id": "kingdomrush-frontiers-vita",
+  "identifier": "psvitaalive-kingdomrush-frontiers-vita-krfr00001",
+  "source_url": "https://github.com/Przemek031/kingdomrush-frontiers-vita/releases/download/v1.1/KingdomRushFrontiers.vpk",
+  "files": {
+    "kingdomrush-frontiers-vita v1.1.vpk": {
+      "size": 4148808,
+      "md5": "a6bff48d4cb8b380291161ba8e0801be",
+      "sha256": "41c282f4f48801272c803642cad9791be236fa1aedf6d5ffde82a93126962330"
+    },
+    "icon0.png": {
+      "size": 9647,
+      "md5": "93f191f0d5932285471432e3cd9fa9ed",
+      "sha256": "ba6374c52d4b9de5d5e83a413a44a9d2f8d3b8b7677013ff026e5678af6ad53b"
+    },
+    "shot_01.png": {
+      "size": 163743,
+      "md5": "01fd1d9f433ba500ae5ab7a33d8b1d8e",
+      "sha256": "b5f90052c835ee99743816e70b33ea0f54bf046c860b1d376dabe1ebf5b394e2"
+    },
+    "SOURCES.txt": {
+      "size": 742,
+      "md5": "41a165668de218efec0b439115ff86a4",
+      "sha256": "cc66abab60e5223044cd63237c0814165ebb02946c9550e747ad5c15435b4d97"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/kingdomrush-frontiers-vita/ba6374c52d4b9de5d5e83a413a44a9d2f8d3b8b7677013ff026e5678af6ad53b.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/kingdomrush-frontiers-vita/b5f90052c835ee99743816e70b33ea0f54bf046c860b1d376dabe1ebf5b394e2.png": "shot_01.png"
+  },
+  "attempted": [
+    "kingdomrush-frontiers-vita v1.1.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-19T19:55:05+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "KRFR00001",
+    "name": "Kingdom Rush Frontiers",
+    "search_title": "Kingdom Rush Frontiers",
+    "version": "1.1",
+    "repo": "Przemek031/kingdomrush-frontiers-vita",
+    "tag": "v1.1",
+    "asset": "KingdomRushFrontiers.vpk",
+    "url": "https://github.com/Przemek031/kingdomrush-frontiers-vita/releases/download/v1.1/KingdomRushFrontiers.vpk",
+    "size": 4148808,
+    "sha256": "41c282f4f48801272c803642cad9791be236fa1aedf6d5ffde82a93126962330",
+    "creator": "Przemek031"
+  }
+}
