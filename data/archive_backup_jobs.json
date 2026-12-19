@@ -267,14 +267,6 @@
       "last_status": "VERIFYING"
     },
     {
-      "app_id": "vitatrophy",
-      "version": "0.3.0",
-      "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
-      "queued_at": "2026-12-15T17:26:02+00:00",
-      "last_deferred_at": "2026-12-19T19:18:57+00:00",
-      "last_status": "WAITING_SOURCE"
-    },
-    {
       "app_id": "modernflow",
       "version": "0.5.7",
       "source_url": "https://github.com/Eurycake/Modernflow/releases/download/v0.5.7/modernflow_v0.5.7.vpk",
@@ -289,6 +281,14 @@
       "queued_at": "2026-12-19T12:04:15+00:00",
       "last_deferred_at": "2026-12-19T19:25:13+00:00",
       "last_status": "VERIFYING"
+    },
+    {
+      "app_id": "vitatrophy",
+      "version": "0.3.0",
+      "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
+      "queued_at": "2026-12-15T17:26:02+00:00",
+      "last_deferred_at": "2026-12-19T19:52:07+00:00",
+      "last_status": "WAITING_SOURCE"
     }
   ]
 }
