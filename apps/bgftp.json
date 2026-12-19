@@ -17,10 +17,10 @@
   "v": "3.24",
   "vd": "2024-08-17",
   "sz": 32488,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bgftp/0c4db597a0a90707f30896ec4e4429588f5cc41fe14ffb300a6ec8035d58f1a5.png",
+  "ic": "https://archive.org/download/psvitaalive-bgftp-grva00001/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bgftp/7c31b5e73ed0fde6e8ecdef1f574507923016cd6653d588f3acad57e3559c237.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bgftp/e8f292afc916104657d2fbc45bcd48a9299dff24a5297c2abe283281f8f0321e.png"
+    "https://archive.org/download/psvitaalive-bgftp-grva00001/shot_01.png",
+    "https://archive.org/download/psvitaalive-bgftp-grva00001/shot_02.png"
   ],
   "sn": "Orbit",
   "si": "gh:242259306",
@@ -35,7 +35,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/GrapheneCt/BGFTP/releases/download/v3.24/BGFTP.vpk",
+      "u": "https://archive.org/download/psvitaalive-bgftp-grva00001/bgftp%20v3.24.vpk",
       "rec": true
     }
   ]
