@@ -1,0 +1,50 @@
+{
+  "app_id": "kingdomrush-vita",
+  "identifier": "psvitaalive-kingdomrush-vita-krsh00001",
+  "source_url": "https://github.com/Przemek031/kingdomrush-vita/releases/download/v1.1/KingdomRush.vpk",
+  "files": {
+    "kingdomrush-vita v1.1.vpk": {
+      "size": 4078823,
+      "md5": "f7c8c20c274db7854b0fc94692641186",
+      "sha256": "3e7dcb606fd8668fd837ba4e4b8729b185ab99f7c8755c5be929a8ef40c9547b"
+    },
+    "icon0.png": {
+      "size": 8903,
+      "md5": "fb59ebba730ba0fba97124118ce1298d",
+      "sha256": "35e4a082a7f69d238f63cf287dfce16e64af1bc1db00f5655193efed2784b940"
+    },
+    "shot_01.png": {
+      "size": 104273,
+      "md5": "1c01e08c43a3f3650389ec66e5778aa6",
+      "sha256": "c61feba552a0251cacd4afb7da8f436039b0ba15721b5484dbc24e41020000d1"
+    },
+    "SOURCES.txt": {
+      "size": 673,
+      "md5": "b7825fa571a3dd2f1089bcb8edc26c0e",
+      "sha256": "b788db45e82bb254e450e10cbc6de0bb78c36f0f9583a18bbe8d3c4fc7df8392"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/kingdomrush-vita/35e4a082a7f69d238f63cf287dfce16e64af1bc1db00f5655193efed2784b940.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/kingdomrush-vita/c61feba552a0251cacd4afb7da8f436039b0ba15721b5484dbc24e41020000d1.png": "shot_01.png"
+  },
+  "attempted": [
+    "kingdomrush-vita v1.1.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-19T19:58:28+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "KRSH00001",
+    "name": "Kingdom Rush",
+    "search_title": "Kingdom Rush",
+    "version": "1.1",
+    "repo": "Przemek031/kingdomrush-vita",
+    "tag": "v1.1",
+    "asset": "KingdomRush.vpk",
+    "url": "https://github.com/Przemek031/kingdomrush-vita/releases/download/v1.1/KingdomRush.vpk",
+    "size": 4078823,
+    "sha256": "3e7dcb606fd8668fd837ba4e4b8729b185ab99f7c8755c5be929a8ef40c9547b",
+    "creator": "Przemek031"
+  }
+}
