@@ -1599,6 +1599,41 @@
     ]
   },
   {
+    "id": "sinisistar",
+    "tid": "SIN1S1STR",
+    "n": "SiNiSistar",
+    "d": "Native port of the adult side-scroller \"SiNiSistar\" by Uu. Full Ver. based on v3.0.1 (latest).",
+    "ld": "DISCLAIMER: This game includes explicit adult content.\n\nSiNiSistar is an R-action side-scroller developed by \"Uu\", published in 2019.\n\n~ Based off: 3.0.1 PC - 2025/10/08\n\n-\n\nSave Files: \"ux0:data/SiNiSistar/savadata\"\n\n-\n\nOriginal Description:\n\"This is a simple 2D action game featuring Rabiane, a sister sent by the Church to exorcise monsters in a cursed land.\n\nThe game is centered on themes of masochistic tendencies, yearning for death, as well as despair at being attacked by terrifying beings.\n\nModern, elaborate pixel art inspired by nostalgic pixel-art games depict every scene, including some post-ending scenes.​\"\n\n-\n\nPorted by *Akurey* > Brought to you by *Ducksonquack*",
+    "aids": [
+      "akureyhaha"
+    ],
+    "cid": "ports",
+    "sids": [
+      "action",
+      "other"
+    ],
+    "v": "0.9 Vita - 3.0.1 PC",
+    "vd": "2026-12-17",
+    "req": "The whole game is already included inside the .vpk.",
+    "sz": 461897728,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": ".vpk",
+        "u": "https://www.mediafire.com/file/gocfg2b48ug2uyu/SiNiSistar-PSVita.v0.9.vpk/file",
+        "sz": 461373440,
+        "rec": true
+      }
+    ],
+    "ic": "https://archive.org/download/icon0_20261218/icon0.png",
+    "ss": [
+      "https://archive.org/download/gbwvod2ht58i1/gbwvod2ht58i1.png",
+      "https://archive.org/download/0o-2xdsavt-58i-1/0o2xdsavt58i1.png",
+      "https://archive.org/download/p6mi8v2ys58i1/p6mi8v2ys58i1.png"
+    ]
+  },
+  {
     "id": "subahibi-psvita",
     "tid": "SHBI00001",
     "n": "Subahibi",
@@ -6164,12 +6199,12 @@
         "u": "https://archive.org/download/afterschool-tag-psvita/READ%20BEFORE%20DOWNLOADING.txt"
       }
     ],
-    "ic": "https://i.ibb.co/5hMj5JXS/Screenshot-56.png",
+    "ic": "https://archive.org/download/screenshot-56_202612/Screenshot-56.png",
     "ss": [
-      "https://attachments.f95zone.to/2022/05/1829912_RJ385039_img_smp6.png",
-      "https://attachments.f95zone.to/2022/05/1829915_ef7e24d88e03ed3b00a8c238c6ed686d.jpg",
-      "https://attachments.f95zone.to/2022/05/1829907_RJ385039_img_smp1.png",
-      "https://attachments.f95zone.to/2022/05/1829923_1652360276800.png"
+      "https://archive.org/download/9aohjdloyl-6i-1/9aohjdloyl6i1.png",
+      "https://archive.org/download/screenshot-55_202612/Screenshot_55.png",
+      "https://archive.org/download/yhajbeloyl6i1/yhajbeloyl6i1.png",
+      "https://archive.org/download/xn8btdloyl6i1/xn8btdloyl6i1.png"
     ]
   },
   {
@@ -16943,9 +16978,9 @@
         "rec": true
       }
     ],
-    "ic": "https://cdn2.steamgriddb.com/icon/c612f7529f0108733e9574b101f568e2.ico",
+    "ic": "https://archive.org/download/c612f7529f0108733e9574b101f568e2-8/c612f7529f0108733e9574b101f568e2-8.png",
     "ss": [
-      "https://attachments.f95zone.to/2026/11/6711444_1794454154286.png",
+      "https://archive.org/download/957152635-1952648115716895-1549286411356004739-n/957152635_1952648115716895_1549286411356004739_n.jpg",
       "https://attachments.f95zone.to/2026/11/6711445_2026-11-11-033312-189824.png"
     ]
   },
@@ -18790,13 +18825,13 @@
         "xp": "ux0:data/"
       }
     ],
-    "ic": "https://i.ibb.co/Xff5QHSC/Screenshot-58.png",
+    "ic": "https://archive.org/download/screenshot-58_202612/Screenshot-58.png",
     "ss": [
-      "https://i.ibb.co/4wb6y8pt/5jje88wjbrzh1.jpg",
-      "https://t.vndb.org/sf/69/223269.jpg",
-      "https://t.vndb.org/sf/65/223265.jpg",
-      "https://t.vndb.org/sf/64/223264.jpg",
-      "https://i.ibb.co/0yhWVXVM/5h15ojklbrzh1.jpg"
+      "https://archive.org/download/5jje-88wjbrzh-1/5jje88wjbrzh1.jpg",
+      "https://archive.org/download/5h-15ojklbrzh-1/5h15ojklbrzh1.jpg",
+      "https://archive.org/download/223269/223269.jpg",
+      "https://archive.org/download/223265/223265.jpg",
+      "https://archive.org/download/223264/223264.jpg"
     ]
   },
   {
@@ -25467,12 +25502,12 @@
         "rec": true
       }
     ],
-    "ic": "https://i.ibb.co/23Yy5V9d/Screenshot-57.png",
+    "ic": "https://archive.org/download/screenshot-57_202612/Screenshot-57.png",
     "ss": [
-      "https://attachments.f95zone.to/2021/02/1042028_a8bbc426adf15737914a02b5e28f7020.png",
-      "https://i.ibb.co/xtj82jRB/2026-12-13-202428-027994.png",
-      "https://i.ibb.co/nqnfS4fF/2026-12-13-202932-733057.png",
-      "https://i.ibb.co/TDb1yCCP/2026-12-13-202120-165602.png"
+      "https://archive.org/download/scre-t-4/Scre_t_4.png",
+      "https://archive.org/download/2026-12-13-202120-165602/2026-12-13-202120-165602.png",
+      "https://archive.org/download/2026-12-13-202932-733057/2026-12-13-202932-733057.png",
+      "https://archive.org/download/2026-12-13-202428-027994/2026-12-13-202428-027994.png"
     ]
   },
   {
