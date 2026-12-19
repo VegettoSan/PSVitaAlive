@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/kingdomrush-frontiers-vita/b5f90052c835ee99743816e70b33ea0f54bf046c860b1d376dabe1ebf5b394e2.png": "shot_01.png"
   },
   "attempted": [
-    "kingdomrush-frontiers-vita v1.1.vpk"
+    "kingdomrush-frontiers-vita v1.1.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-19T19:55:05+00:00",
