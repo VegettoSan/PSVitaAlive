@@ -58,20 +58,6 @@
       "reconcile_checks": 0,
       "retry_uploads": 0,
       "last_checked_at": "2026-12-19T01:59:19+00:00"
-    },
-    "mushihimesama-vita": {
-      "version": "1.12",
-      "source_url": "https://github.com/nahucirujano/mushihimesama-vita/releases/download/v1.12/Mushihimesama_1.12.vpk",
-      "archive_identifier": "psvitaalive-mushihimesama-vita",
-      "filename": "mushihimesama-vita v1.12.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-19T05:08:56+00:00",
-      "size_bytes": 13170941,
-      "title_id": "BUGP00001",
-      "sha256": "909ee1b99ba9b7d873c346a27e67a16ec4250d89aefcd9a527ed9b86062f4ff9",
-      "md5": "4e92622d0b49765235332e2261e35e12",
-      "reconcile_checks": 0,
-      "retry_uploads": 0
     }
   },
   "superseded": {
