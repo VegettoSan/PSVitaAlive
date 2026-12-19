@@ -27,7 +27,7 @@
     "icon0.png",
     "SOURCES.txt"
   ],
-  "status": "CREATING",
+  "status": "PUBLISHED_VERIFIED",
   "created_at": "2026-12-18T19:49:18+00:00",
   "source_spec": {
     "automatic": true,
@@ -42,5 +42,6 @@
     "size": 752984,
     "sha256": "c1fae46d92174e527907ed0337deac708b1115c18eff95eff8f4c21a2e90bc01",
     "creator": "figarocool"
-  }
+  },
+  "completed_at": "2026-12-19T05:11:06+00:00"
 }

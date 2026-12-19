@@ -1,0 +1,60 @@
+{
+  "app_id": "liverig",
+  "identifier": "psvitaalive-liverig-l2dc00001",
+  "source_url": "https://github.com/GrapheneCt/LiveRig/releases/download/v0/app.vpk",
+  "files": {
+    "liverig v0.vpk": {
+      "size": 9258566,
+      "md5": "065f8e2a4539cf8014df1d867600dd6a",
+      "sha256": "0fa160e9d94918b9993f7cf83105610c0185fe844dba4ae60cfdc1852049e07c"
+    },
+    "icon0.png": {
+      "size": 7414,
+      "md5": "bcc8744907730db8fa38af6d7cbfc1ac",
+      "sha256": "3dadb19fd7555bf89c2d9e142e06092bef354fc791457a020a89c18c979d334b"
+    },
+    "shot_01.png": {
+      "size": 1453,
+      "md5": "5588b028db478137aba7a49ce03e7f2c",
+      "sha256": "d2b8d5b1a7b99f8de1bde164f46469ae0312585ed36dc559d9180cd228e9558a"
+    },
+    "shot_02.png": {
+      "size": 7552,
+      "md5": "f3fa62b49ed79d11423be7d298f957c8",
+      "sha256": "39883a3d41c9b86d90ad628c6c1d310ce9685a28a9ad1d86c0084b76b0f0a9a7"
+    },
+    "SOURCES.txt": {
+      "size": 785,
+      "md5": "344c69dd3c4d4d5a7a5298a264de553f",
+      "sha256": "04e9e9e63ada2ac51e3eb81e40d3ad2d8b56b63be2bc331decf2f11b71ce2a39"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/liverig/3dadb19fd7555bf89c2d9e142e06092bef354fc791457a020a89c18c979d334b.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/liverig/d2b8d5b1a7b99f8de1bde164f46469ae0312585ed36dc559d9180cd228e9558a.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/liverig/39883a3d41c9b86d90ad628c6c1d310ce9685a28a9ad1d86c0084b76b0f0a9a7.png": "shot_02.png"
+  },
+  "attempted": [
+    "liverig v0.vpk",
+    "icon0.png",
+    "shot_01.png",
+    "shot_02.png",
+    "SOURCES.txt"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-19T15:57:42+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "L2DC00001",
+    "name": "Live2D Cubism Sample",
+    "search_title": "Live2D Cubism Sample",
+    "version": "0",
+    "repo": "GrapheneCt/LiveRig",
+    "tag": "v0",
+    "asset": "app.vpk",
+    "url": "https://github.com/GrapheneCt/LiveRig/releases/download/v0/app.vpk",
+    "size": 9258566,
+    "sha256": "0fa160e9d94918b9993f7cf83105610c0185fe844dba4ae60cfdc1852049e07c",
+    "creator": "GrapheneCt"
+  }
+}

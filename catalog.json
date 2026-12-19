@@ -12,10 +12,10 @@
     "sids": [
       "launcher"
     ],
-    "v": "0.5.5",
-    "vd": "2026-12-18",
+    "v": "0.5.6",
+    "vd": "2026-12-19",
     "req": "Not specified",
-    "sz": 15296294,
+    "sz": 19422113,
     "st": "Verified",
     "ic": "https://raw.githubusercontent.com/Eurycake/Modernflow/main/assets/sce_sys/icon0.png",
     "ss": [
@@ -28,7 +28,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-modernflow/modernflow%20v0.5.5.vpk",
+        "u": "https://archive.org/download/psvitaalive-modernflow/modernflow%20v0.5.6.vpk",
         "rec": true
       },
       {
@@ -44,6 +44,266 @@
     ],
     "rp": "https://github.com/Eurycake/Modernflow/releases",
     "ua": "2026-12-14T14:34:22+00:00"
+  },
+  {
+    "id": "bully-vitamodmenu",
+    "tid": "BMMI00001",
+    "n": "Bully Mod Menu",
+    "d": "An in-game mod menu for the PS Vita port of Bully: Anniversary Edition: fast travel, weapons, cars, cheats, unlocks, fighting styles, a money multiplier, time and weather, plus a minimap with the real town map, waypoints with directions on the map, and car stealing.",
+    "ld": "An in-game mod menu for the PS Vita port of **Bully: Anniversary Edition**: fast travel, weapons, cars, cheats, unlocks, fighting styles, a money multiplier, time and weather, plus a minimap with the real town map, waypoints with directions on the map, and car stealing. Hold **D-pad Down** in free roam to open it.",
+    "aids": [
+      "dustinbeckford"
+    ],
+    "cid": "plugins",
+    "sids": [
+      "other"
+    ],
+    "req": "- This repository contains no game files. The installer builds what it needs from your own copy of the game.\n- You need a PS Vita with HENkaku/Ensō, taiHEN and VitaShell, and the Bully Vita port with its game data in\n- opacity. The overlay plugin corrects that when the game starts; nothing needs to be switched on.\n- Settings: the same way back. string.format(\"BM?k\", place) goes through the library's sprintf pointer, where the plugin answers with a",
+    "st": "Archive",
+    "v": "1.6",
+    "vd": "2026-12-19",
+    "sz": 286884,
+    "ic": "https://archive.org/download/psvitaalive-bully-vitamodmenu-bmmi00001/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-bully-vitamodmenu-bmmi00001/icon0.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1497130710",
+    "su": "https://github.com/dustinbeckford/bully-vitamodmenu",
+    "rp": "https://github.com/dustinbeckford/bully-vitamodmenu/releases/tag/v1.2",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/dustinbeckford/bully-vitamodmenu"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://archive.org/download/psvitaalive-bully-vitamodmenu-bmmi00001/bully-vitamodmenu%20v1.6.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "horizon-launcher",
+    "tid": "VLCH00001",
+    "n": "Horizon",
+    "d": "Horizon is a custom PS Vita launcher featuring a unified game library, homebrew store, background downloads, automatic updates, and built-in FTP.",
+    "ld": "A custom launcher for PlayStation Vita with a unified library, a homebrew store, and background package management.",
+    "aids": [
+      "iamkuper"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "homebrew-store"
+    ],
+    "req": "- If game data was not extracted, the Install button repeats the extraction.",
+    "st": "Archive",
+    "v": "0.9.2",
+    "vd": "2026-12-19",
+    "sz": 4886936,
+    "ic": "https://archive.org/download/psvitaalive-horizon-launcher/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-horizon-launcher/shot_01.png",
+      "https://archive.org/download/psvitaalive-horizon-launcher/shot_02.png",
+      "https://archive.org/download/psvitaalive-horizon-launcher/shot_03.png",
+      "https://archive.org/download/psvitaalive-horizon-launcher/shot_04.png",
+      "https://archive.org/download/psvitaalive-horizon-launcher/shot_05.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1499473143",
+    "su": "https://github.com/iamkuper/horizon-launcher",
+    "rp": "https://github.com/iamkuper/horizon-launcher/releases/tag/v0.8.5",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/iamkuper/horizon-launcher"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://archive.org/download/psvitaalive-horizon-launcher/horizon-launcher%20v0.9.2.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "mushihimesama-futari-vita",
+    "tid": "BUGP00002",
+    "n": "Mushihimesama Futari",
+    "d": "PS Vita port of the iOS arcade shooter Bug Princess 2.",
+    "ld": "Vita port by nahucirujano of the CAVE shoot ’em up. It supports portrait and landscape display, customizable controls, and separate high scores.",
+    "aids": [
+      "nahucirujano"
+    ],
+    "cid": "ports",
+    "sids": [
+      "arcade",
+      "shooter"
+    ],
+    "req": "- Install the VPK with VitaShell on a homebrew-enabled Vita.\n- Requires kubridge 0.3.1 hotfix and ur0:data/libshacccg.suprx.\n- Use your own Bug Princess 2 for iOS (1.0.4). Copy the compatible mushi2AC.app contents into ux0:data/futari/app/. Original game files are not included.",
+    "st": "Verified",
+    "v": "1.03",
+    "vd": "2026-12-19",
+    "sz": 36857810,
+    "ic": "https://archive.org/download/psvitaalive-mushihimesama-futari-vita/icon0.png",
+    "su": "https://github.com/nahucirujano/futari-vita",
+    "rp": "https://github.com/nahucirujano/futari-vita/releases/tag/v1.0",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://archive.org/download/psvitaalive-mushihimesama-futari-vita/mushihimesama-futari-vita%20v1.03.vpk",
+        "sz": 36857810,
+        "rec": true
+      }
+    ],
+    "ss": [
+      "https://github.com/user-attachments/assets/7ee62aca-cc48-4a46-aef9-900c9bad112f",
+      "https://github.com/user-attachments/assets/87af78ac-654e-4ab6-b295-c89ae4c11047",
+      "https://github.com/user-attachments/assets/e4da031a-c378-4f57-b88e-e9d2ed05003d"
+    ]
+  },
+  {
+    "id": "mushihimesama-vita",
+    "tid": "BUGP00001",
+    "n": "Mushihimesama",
+    "d": "An unofficial PlayStation Vita port of iOS \"Bug Princess\" (CAVE).",
+    "ld": "An unofficial PlayStation Vita port of iOS **Mushihimesama** (Bug Princess, CAVE, 2011, version 1.0.8).",
+    "aids": [
+      "nahucirujano"
+    ],
+    "cid": "ports",
+    "sids": [
+      "shooter"
+    ],
+    "req": "- Plugins: kubridge.skprx (0.3.1 hotfix) and libshacccg.suprx must be installed.\n- Game files: No copyrighted game assets are included. You must provide the decrypted contents of deathsmiles.app/ from your own copy of Bug Princess 1.0.9 for iOS (.ipa) and place them in ux0:data/mushihimesama/app/.\n- The port runs the original iOS game code on the Vita through a custom loader that recreates the parts of iOS the game needs. It runs at 60 FPS on a stock Vita, without overclocking or plugins. You can play in landscape (YOKO) with physical buttons and side wallpapers, or in portrait (TATE) with the touch screen, just like on the iPhone. It also includes a controls menu styled after the PC version and a LiveArea manual.\n- This project contains no game files. You need your own copy of the iOS game.\n- A PlayStation Vita with HENkaku / h-encore / Ensō. Tested on PCH-2000 and PCH-1000, both on firmware 3.60 with Ensō.\n- kubridge v0.3.1 Hotfix installed (ur0:tai/kubridge.skprx listed under KERNEL in ur0:tai/config.txt).\n- libshacccg.suprx extracted to ur0:data/ (required by vitaGL).\n- Copy the game data. Copy the whole contents of mushihime1AC.app/ to ux0:data/mushihimesama/app/ on your Vita (for example with VitaShell over USB or FTP).\n- The Vita needs a plugin to use a Bluetooth controller. In TATE, the port reads controllers that a plugin adds as an extra controller, such as ds34vita (DualShock 3 / DualShock 4 / DualSense), VitaControl or X1Vita (Xbox One). It also reads plugins that merge the controller into the Vita's own buttons.\n- The bezels are included in the VPK. To use your own artwork, place a PNG with the same name in ux0:data/mushihimesama/; it takes priority over the built-in one.\n- Save data. Saves are written atomically, with a backup copy, to ux0:data/mushihimesama/Documents/.",
+    "st": "Archive",
+    "v": "1.12",
+    "vd": "2026-12-19",
+    "sz": 13170941,
+    "ic": "https://archive.org/download/psvitaalive-mushihimesama-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-mushihimesama-vita/shot_01.png",
+      "https://archive.org/download/psvitaalive-mushihimesama-vita/shot_02.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1475118279",
+    "su": "https://github.com/nahucirujano/mushihimesama-vita",
+    "rp": "https://github.com/nahucirujano/mushihimesama-vita/releases/tag/v1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/nahucirujano/mushihimesama-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://archive.org/download/psvitaalive-mushihimesama-vita/mushihimesama-vita%20v1.12.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "psp2xmb",
+    "tid": "PSP2XMB",
+    "n": "psp2xmb",
+    "d": "The XMB as your PS Vita's home screen. A taiHEN plugin for 3.65 Enso.",
+    "ld": "psp2xmb is a taiHEN plugin that turns the LiveArea home screen into a full PS3-style XMB: categories across, your games and apps down, the wave rolling behind it all. It runs inside SceShell itself, so it's always there when you press PS, and Sony's system still runs everything under it.",
+    "aids": [
+      "originalflava"
+    ],
+    "cid": "customization",
+    "sids": [
+      "bubbles",
+      "livearea",
+      "interface"
+    ],
+    "v": "0.3.4",
+    "vd": "2026-12-19",
+    "req": "Tested on PS Vita firmware 3.65 with Enso. If anything goes wrong, hold L while booting to skip plugins. Works nicely with NoLockScreen (ur0:tai/nolockscreen.suprx): wake the Vita and you land straight on the XMB.",
+    "sz": 200292,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Plugin",
+        "n": "psp2xmb.suprx",
+        "u": "https://github.com/originalflava/psp2xmb/releases/download/v0.3.4/psp2xmb.suprx",
+        "sz": 116214,
+        "xp": "ur0:tai/",
+        "sec": "*main",
+        "ln": "ur0:tai/psp2xmb.suprx",
+        "rq": true
+      },
+      {
+        "t": "Plugin",
+        "n": "psp2xmb.rco",
+        "u": "https://github.com/originalflava/psp2xmb/releases/download/v0.3.4/psp2xmb.rco",
+        "sz": 106474,
+        "xp": "ur0:data/psp2xmb/",
+        "sec": "none",
+        "rq": true
+      },
+      {
+        "t": "Data Files",
+        "n": "Icons and Sounds",
+        "u": "https://github.com/originalflava/psp2xmb/releases/download/v0.3.4/psp2xmb-data-v0.3.4.zip",
+        "sz": 67796,
+        "xp": "ur0:data/",
+        "ips": [
+          "psp2xmb/icons",
+          "psp2xmb/sounds"
+        ]
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/originalflava/psp2xmb/0651640d5bcc675ae263fdfc3331206ce6be8f08/22068.png",
+    "ss": [
+      "https://raw.githubusercontent.com/originalflava/psp2xmb/0651640d5bcc675ae263fdfc3331206ce6be8f08/docs/screenshots/xmb_game.png",
+      "https://raw.githubusercontent.com/originalflava/psp2xmb/0651640d5bcc675ae263fdfc3331206ce6be8f08/docs/screenshots/xmb_sunset.png"
+    ]
+  },
+  {
+    "id": "vibe-ps-vita-music-player",
+    "tid": "VIBE00001",
+    "n": "Vibe",
+    "d": "A lightweight native homebrew music player for the PlayStation Vita (tuned for the PCH-1000 OLED), with three animated skins, portrait and landscape layouts, background playback and an aggressive battery policy.",
+    "ld": "A lightweight native homebrew music player for the PlayStation Vita (tuned for the PCH-1000 OLED), with three animated skins, portrait and landscape layouts, background playback and an aggressive battery policy.",
+    "aids": [
+      "disp06"
+    ],
+    "cid": "media",
+    "sids": [
+      "music-player"
+    ],
+    "req": "- Grab vibe.vpk from Releases (https://github.com/disp06/vibe-ps-vita-music-player/releases/latest), copy it to the Vita and install it with VitaShell (HENkaku/Enso).\n- Put music anywhere on ux0: or uma0: — ux0:music opens first.",
+    "st": "Archive",
+    "v": "1.47",
+    "vd": "2026-12-19",
+    "sz": 2168649,
+    "ic": "https://archive.org/download/psvitaalive-vibe-ps-vita-music-player/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-vibe-ps-vita-music-player/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1462890324",
+    "su": "https://github.com/disp06/vibe-ps-vita-music-player",
+    "rp": "https://github.com/disp06/vibe-ps-vita-music-player/releases/tag/v1.1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/disp06/vibe-ps-vita-music-player"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/disp06/vibe-ps-vita-music-player/releases/download/v1.47/vibe.vpk",
+        "rec": true
+      }
+    ]
   },
   {
     "id": "alicehub",
@@ -115,7 +375,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Anezium/American-McGees-Alice-PSVita-Port/releases/download/v2.0.3/AmericanMcGeesAlice.vpk",
+        "u": "https://archive.org/download/psvitaalive-american-mcgees-alice-alice1001/american-mcgees-alice%20v2.0.3.vpk",
         "sz": 4722581,
         "rec": true
       },
@@ -174,88 +434,200 @@
     "cl": "v2.0.2 hotfix (ALICE1001, APP_VER=02.02): fixes Save/Load menu freezes, wrong save slot placement (persistent numbered slots with true in-place overwrites), broken Load/Delete actions and touch-to-controller transition, disappearing PlayStation button icons, and manual-save 3D thumbnails on native SCE GXM. Includes the v2.0.1 triple-buffered sceAudioOutOutput fix for PS Vita audio crackling, on top of the v2.0 native SCE GXM rewrite (native 960 × 544 up to 60 FPS with live 60/30 FPS toggle, ~3–4 s map loads, zero libshacccg.suprx requirement, hardware gamma, real-time mirrors/portals, native PS Vita auto-updater, Select-triggered 36-map Level & Difficulty Selector, and 7 verified languages/dubs plus community fansubs)."
   },
   {
-    "id": "bully-vitamodmenu",
-    "tid": "BMMI00001",
-    "n": "Bully Mod Menu",
-    "d": "An in-game mod menu for the PS Vita port of Bully: Anniversary Edition: fast travel, weapons, cars, cheats, unlocks, fighting styles, a money multiplier, time and weather, plus a minimap with the real town map, waypoints with directions on the map, and car stealing.",
-    "ld": "An in-game mod menu for the PS Vita port of **Bully: Anniversary Edition**: fast travel, weapons, cars, cheats, unlocks, fighting styles, a money multiplier, time and weather, plus a minimap with the real town map, waypoints with directions on the map, and car stealing. Hold **D-pad Down** in free roam to open it.",
+    "id": "daggerfall-unity-vita",
+    "tid": "DFUV00001",
+    "n": "Daggerfall Unity Vita",
+    "d": "Play The Elder Scrolls II: Daggerfall on your Vita with this native port of Daggerfall Unity. All eight languages come in one VPK, with optional mods built in. Manual is included with game.",
+    "ld": "Daggerfall Unity Vita is a port of Daggerfall Unity, the open source recreation of The Elder Scrolls II: Daggerfall. It runs on the Vita's own Unity player, so nothing is emulated, and it renders at the native 960x544. On my PCH-1000 it averages 59 FPS without mods and 55 FPS with all of them on.\n\nFEATURES\n- The controls are made for the Vita. Hold L for a quick menu of your weapons, spells and items, or hold D-pad Down for an action ring. You can also put your favorites on four D-pad hotkeys.\n- There are 24 mods built in, including World of Daggerfall, Dynamic Skies, Beautiful Cities, Dragon Rider and Dungeon Variety. They're all off until you turn them on from the Mods button on the setup screen.\n- It comes in English, French, German, Italian, Spanish, Portuguese (Brazil), Russian and Chinese, all in one VPK. The first start asks for your language, and you can change it later from the launcher or the pause menu.\n- The game's LiveArea screen has a manual with the port's own pages in every language, plus the original 1996 manual.\n\nWHAT YOU NEED\n- A Vita with HENkaku or Enso, and VitaShell.\n- About 1 GB free on ux0: for the install.\n- The Daggerfall game files (ARENA2). You can download them from this page or copy them from the free Steam version. The GOG and CD versions don't work.\n\nINSTALL\n1. Install DFU.vpk with VitaShell.\n2. Download \"Daggerfall Game Files\" from this page. They go to ux0:data/DaggerfallUnity/ARENA2\n3. If you'd rather use your own copy, install Daggerfall from Steam on your PC and copy the whole DF/DAGGER/ARENA2 folder to that same place.\n4. Start the game. The engine can take about a minute to load.\n\nUPDATING AND UNINSTALLING\n- To update from any earlier version, in any language, install DFU.vpk over it. Your saves and settings stay.\n- Your saves are in ux0:data/DaggerfallUnity/UserData. Uninstalling from the store doesn't delete them, so remove that folder yourself if you don't want them anymore.\n\nThis is an alpha, so expect bugs. Back up your saves before updating. If something breaks, please report it on this port's GitHub page, not to the Daggerfall Unity team or the mod authors.\n\nThank you to the Daggerfall Unity team, to the translators, and to the mod authors who let me include their work.\n\nThis is an unofficial fan project. It is not affiliated with or endorsed by Bethesda Softworks, Sony or Unity.",
     "aids": [
-      "dustinbeckford"
+      "galvarinodev"
     ],
-    "cid": "plugins",
+    "cid": "ports",
     "sids": [
-      "other"
+      "action",
+      "adventure",
+      "rpg"
     ],
-    "req": "- This repository contains no game files. The installer builds what it needs from your own copy of the game.\n- You need a PS Vita with HENkaku/Ensō, taiHEN and VitaShell, and the Bully Vita port with its game data in\n- opacity. The overlay plugin corrects that when the game starts; nothing needs to be switched on.\n- Settings: the same way back. string.format(\"BM?k\", place) goes through the library's sprintf pointer, where the plugin answers with a",
-    "st": "Archive",
-    "v": "1.5",
+    "v": "0.5.0",
     "vd": "2026-12-18",
-    "sz": 242322,
-    "ic": "https://archive.org/download/psvitaalive-bully-vitamodmenu-bmmi00001/icon0.png",
+    "req": "- A Vita with HENkaku or Enso. I test on firmware 3.65.\n- About 1 GB free on ux0: for the install. The game and its data take about 0.8 GB once you delete the VPK.\n- No extra plugins needed.",
+    "sz": 130649050,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Game Files",
+        "n": "Daggerfall Game Files",
+        "u": "https://archive.org/download/arena-2_202612/DaggerfallGameFiles.zip",
+        "sz": 151675914,
+        "xp": "ux0:data/",
+        "ips": [
+          "DaggerfallUnity/ARENA2"
+        ]
+      },
+      {
+        "t": "Download",
+        "n": "Daggerfall Unity (all languages)",
+        "u": "https://github.com/GalvarinoDev/daggerfall-unity-vita/releases/download/v0.5.0/DFU.vpk",
+        "sz": 130649050,
+        "rec": true
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/GalvarinoDev/daggerfall-unity-vita"
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/GalvarinoDev/daggerfall-unity-vita/master/Assets/Resources/DFUIcon.png",
     "ss": [
-      "https://archive.org/download/psvitaalive-bully-vitamodmenu-bmmi00001/icon0.png"
+      "https://i.imgur.com/C6yFEvb.jpeg",
+      "https://i.imgur.com/lpTJaLS.jpeg",
+      "https://i.imgur.com/8gP2bIF.jpeg",
+      "https://i.imgur.com/ZSSOew6.jpeg",
+      "https://i.imgur.com/OUN90oC.jpeg"
+    ],
+    "sn": "Github",
+    "su": "https://github.com/GalvarinoDev/daggerfall-unity-vita/",
+    "rp": "https://github.com/GalvarinoDev/daggerfall-unity-vita/releases/tag/v0.5.0",
+    "dl": 0
+  },
+  {
+    "id": "emustation",
+    "tid": "EMUS00001",
+    "n": "EmuStation",
+    "d": "A console-style emulator frontend for the PS Vita, built on libretro cores.",
+    "ld": "A modern retro-emulation frontend for the PlayStation Vita. Pick a system, pick a game, play. It has save states with thumbnails, resume-where-you-left-off, sharp pixel scaling, per-system settings, themes and accent colours. Everything on screen, the menus and the in-game quick menu, is built on Astro, the shared design system for these Vita apps.",
+    "aids": [
+      "dadcapgamer"
+    ],
+    "cid": "emulators",
+    "sids": [
+      "game-boy-advance",
+      "game-boy-color",
+      "snes",
+      "nes",
+      "genesis"
+    ],
+    "req": "- Copy your games to ux0:data/EmuStation/roms/<system>/ (folders: nes snes gb gbc gba sms gg md). ux0:roms/<system>/ is scanned too.\n- Copy your games to ux0:data/EmuStation/roms/<system>/, for example roms/gba/, roms/snes/,\n- BIOS files, where a core needs one (such as gba_bios.bin for accurate GBA), go in\n- the log, ux0:data/EmuStation/log.txt (VitaShell's FTP server is the quickest way to copy it).",
+    "st": "Archive",
+    "v": "0.9.4",
+    "vd": "2026-12-18",
+    "sz": 41625545,
+    "ic": "https://archive.org/download/psvitaalive-emustation/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-emustation/shot_01.png"
     ],
     "sn": "Orbit",
-    "si": "gh:1497130710",
-    "su": "https://github.com/dustinbeckford/bully-vitamodmenu",
-    "rp": "https://github.com/dustinbeckford/bully-vitamodmenu/releases/tag/v1.2",
+    "si": "gh:1482848887",
+    "su": "https://github.com/dadcapgamer/EmuStation",
+    "rp": "https://github.com/dadcapgamer/EmuStation/releases/tag/v0.9.0",
     "l": [
       {
         "t": "Repository",
         "n": "GitHub",
-        "u": "https://github.com/dustinbeckford/bully-vitamodmenu"
+        "u": "https://github.com/dadcapgamer/EmuStation"
       },
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-bully-vitamodmenu-bmmi00001/bully-vitamodmenu%20v1.5.vpk",
+        "u": "https://archive.org/download/psvitaalive-emustation/emustation%20v0.9.4.vpk",
         "rec": true
       }
     ]
   },
   {
-    "id": "horizon-launcher",
-    "tid": "VLCH00001",
-    "n": "Horizon",
-    "d": "Horizon is a custom PS Vita launcher featuring a unified game library, homebrew store, background downloads, automatic updates, and built-in FTP.",
-    "ld": "A custom launcher for PlayStation Vita with a unified library, a homebrew store, and background package management.",
+    "id": "futaribl-vita",
+    "tid": "BUGP00003",
+    "n": "Mushihimesama Futari BL",
+    "d": "An unofficial PlayStation Vita port of iOS \"Bug Princess 2 Black Label\" (CAVE).",
+    "ld": "An unofficial PlayStation Vita port of iOS **Mushihimesama Futari Black Label** (Bug Princess 2 Black Label, CAVE, version 1.0.2).",
     "aids": [
-      "iamkuper"
+      "nahucirujano"
     ],
-    "cid": "utilities",
+    "cid": "ports",
     "sids": [
-      "homebrew-store"
+      "shooter"
     ],
-    "req": "- If game data was not extracted, the Install button repeats the extraction.",
+    "req": "- Plugins: kubridge.skprx (0.3.1 hotfix) and libshacccg.suprx must be installed.\n- Game files: No copyrighted game assets are included. You must provide the decrypted contents of Mushi2BL.app/ from your own copy of Bug Princess 2 1.0.2 for iOS (.ipa) and place them in ux0:data/futaribl/app/.\n- This project contains no game files. You need your own copy of the iOS game.\n- A PlayStation Vita with HENkaku / h-encore / Ensō. Tested on PCH-2000 and PCH-1000, both on firmware 3.60 with Ensō.\n- kubridge v0.3.1 Hotfix installed (ur0:tai/kubridge.skprx listed under KERNEL in ur0:tai/config.txt).\n- libshacccg.suprx extracted to ur0:data/ (required by vitaGL).\n- Copy the game data. Copy the whole contents of Mushi2BL.app/ to ux0:data/futaribl/app/ on your Vita (for example with VitaShell over USB or FTP). Important: if using FTP with apps like FileZilla go to Transfer → Transfer type → Binary (or Settings → Transfers → File Types → uncheck \"Treat files without extension as ASCII file\").\n- The bezels are included in the VPK. To use your own artwork, place a PNG with the same name in ux0:data/futaribl/; it takes priority over the built-in one.\n- Save data. Saves are written atomically, with a backup copy, to ux0:data/futaribl/Documents/, and pass the game's own integrity check as on iOS.",
     "st": "Archive",
-    "v": "0.9.0",
+    "v": "1.0",
     "vd": "2026-12-18",
-    "sz": 4881262,
-    "ic": "https://archive.org/download/psvitaalive-horizon-launcher/icon0.png",
+    "sz": 26307369,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/futaribl-vita/f89dcf6d592fc08454c2a3e9eb128b6995ad8977e79245ce9e5b1fa4c31bb270.png",
     "ss": [
-      "https://archive.org/download/psvitaalive-horizon-launcher/shot_01.png",
-      "https://archive.org/download/psvitaalive-horizon-launcher/shot_02.png",
-      "https://archive.org/download/psvitaalive-horizon-launcher/shot_03.png",
-      "https://archive.org/download/psvitaalive-horizon-launcher/shot_04.png",
-      "https://archive.org/download/psvitaalive-horizon-launcher/shot_05.png"
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/futaribl-vita/eb7449b6fa942f0e9784e1abbbe3d6ab5cae1654311c676ebe0e78023ae58a4f.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/futaribl-vita/8bb835b1142fc9f5f24e9a45882ca9317a738853a1abbb5f2a4e162d8f5d4f55.png"
     ],
     "sn": "Orbit",
-    "si": "gh:1499473143",
-    "su": "https://github.com/iamkuper/horizon-launcher",
-    "rp": "https://github.com/iamkuper/horizon-launcher/releases/tag/v0.8.5",
+    "si": "gh:1501587316",
+    "su": "https://github.com/nahucirujano/futaribl-vita",
+    "rp": "https://github.com/nahucirujano/futaribl-vita/releases/tag/v1.0",
     "l": [
       {
         "t": "Repository",
         "n": "GitHub",
-        "u": "https://github.com/iamkuper/horizon-launcher"
+        "u": "https://github.com/nahucirujano/futaribl-vita"
       },
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-horizon-launcher/horizon-launcher%20v0.9.0.vpk",
+        "u": "https://github.com/nahucirujano/futaribl-vita/releases/download/v1.0/MushihimesamaFutariBL_1.0.vpk",
         "rec": true
       }
     ]
+  },
+  {
+    "id": "gran-turismo-3-vita",
+    "tid": "GTURISMO3",
+    "n": "Gran Turismo 3: A-Spec",
+    "d": "Port of GT3-Revisited, a engine reimplementation of Gran Turismo 3, for PSVita.",
+    "ld": "Port of Gran Turismo 3 A-Spec for PSVita based off GT3 Revisited, an open-source reimplementation of the PS2 game's engine.",
+    "aids": [
+      "rinnegatamante"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "v": "1.4",
+    "vd": "2026-12-18",
+    "req": "- Place the iso file of Gran Turismo 3 A-Spec (SCUS-97102 NTSC-U, or the PBPX-95503 bundle disc) for PS2 named as gt3.iso in ux0:data/gt3r.",
+    "sz": 11068132,
+    "st": "Archive",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://archive.org/download/psvitaalive-gran-turismo-3-vita/gran-turismo-3-vita%20v1.4.vpk",
+        "sz": 11068132,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/psvitaalive-gran-turismo-3-vita/Game%20Files%20for%20PSVA.zip",
+        "sz": 3865470566,
+        "xp": "ux0:data/",
+        "ips": [
+          "gt3r"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Rinnegatamante/Gran-Turismo-3-Vita"
+      }
+    ],
+    "ic": "https://archive.org/download/psvitaalive-gran-turismo-3-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-gran-turismo-3-vita/shot_01.png",
+      "https://archive.org/download/psvitaalive-gran-turismo-3-vita/shot0.png",
+      "https://archive.org/download/psvitaalive-gran-turismo-3-vita/shot2.png",
+      "https://archive.org/download/psvitaalive-gran-turismo-3-vita/shot3.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1474367297",
+    "su": "https://github.com/Rinnegatamante/Gran-Turismo-3-Vita",
+    "rp": "https://github.com/Rinnegatamante/Gran-Turismo-3-Vita/releases/tag/v.1.1"
   },
   {
     "id": "kingdom-hearts-re-coded",
@@ -375,9 +747,9 @@
     "v": "0.16",
     "vd": "2026-12-18",
     "sz": 4022087,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/kinghts-and-merchants-psvita/f26a8d098bb9accb01c3426f8eba7ec598066b647b79f43d7e4202ad9842daa8.png",
+    "ic": "https://archive.org/download/psvitaalive-kinghts-and-merchants-psvita-kamr00001/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/kinghts-and-merchants-psvita/4f0a1f8f42bb8196703a205e8308bd066bb5ee6a8c255b74d5a54d969c54c8f3.png"
+      "https://archive.org/download/psvitaalive-kinghts-and-merchants-psvita-kamr00001/shot_01.png"
     ],
     "sn": "Orbit",
     "si": "gh:1501156053",
@@ -392,7 +764,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/podlezlpetzr/Kinghts-and-Merchants-PSVita/releases/download/v0.16/kam_vita.vpk",
+        "u": "https://archive.org/download/psvitaalive-kinghts-and-merchants-psvita-kamr00001/kinghts-and-merchants-psvita%20v0.16.vpk",
         "rec": true
       }
     ]
@@ -421,7 +793,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Swisha33/NFSCVita/releases/download/v0.8.4/NFSCVita.vpk",
+        "u": "https://archive.org/download/NFSCVita/nfs-carbon%20v0.8.4.vpk",
         "sz": 16187572,
         "rec": true
       },
@@ -491,7 +863,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Buyukcaglar/NFS3/releases/download/v1.3.6/NFS3-v1.3.6-PSVita-nodata.vpk",
+        "u": "https://archive.org/download/psvitaalive-nfs3/nfs3%20v1.3.6.vpk",
         "rec": true
       }
     ]
@@ -561,7 +933,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Anezium/MikuPan-PSVita/releases/download/v1.2.0-beta/Project-Zero-EU-25th.vpk",
+        "u": "https://archive.org/download/psvitaalive-project-zero/project-zero%20v1.2.0-beta.vpk",
         "sz": 11488536,
         "rec": true
       },
@@ -610,62 +982,48 @@
     "cl": "First public beta for the 25th anniversary of Fatal Frame. Native 960 × 544 rendering, optional gyro aiming, experimental 60 FPS and optional Japanese audio. Tested on PS Vita hardware. The Night 1 hall mirror can slow the game down in both modes. A full playthrough is still pending."
   },
   {
-    "id": "psp2xmb",
-    "tid": "PSP2XMB",
-    "n": "psp2xmb",
-    "d": "The XMB as your PS Vita's home screen. A taiHEN plugin for 3.65 Enso.",
-    "ld": "psp2xmb is a taiHEN plugin that turns the LiveArea home screen into a full PS3-style XMB: categories across, your games and apps down, the wave rolling behind it all. It runs inside SceShell itself, so it's always there when you press PS, and Sony's system still runs everything under it.",
+    "id": "shin-megami-tensei-digital-devil-saga-1",
+    "tid": "DDSPORT01",
+    "n": "Shin Megami Tensei: Digital Devil Saga 1",
+    "d": "Native PS Vita port of Shin Megami Tensei: Digital Devil Saga (USA), built from the game's decompiled code. Bring your own disc image. Test build with GPU drawing, widescreen and 2x upscaling.",
+    "ld": "A native PS Vita port of Shin Megami Tensei: Digital Devil Saga (USA). It does not run an emulator. The game's own code, rebuilt from the community decompilation, is compiled for the Vita.\n\nWhat it does\n- Draws on the Vita's GPU, including the characters.\n- Widescreen and 2x Upscaling options in the port menu, both on by default.\n- Saves and the memory card work like the original.\n- Many scenes run near full speed. Heavy scenes, such as some battles and effects, are slower.\n\nThis is a test build. Bugs are expected. Known issue: with Widescreen on, some menus and text can look stretched sideways.\n\nYou need\n- HENkaku with \"Enable Unsafe Homebrew\" turned on.\n- libshacccg.suprx extracted once on your Vita.\n- Your own Digital Devil Saga (USA) disc image, renamed disc.iso, in ux0:data/dds1.\n- The at3 (music) and movies folders, made from your own disc with the included script (Python 3.8 or newer and ffmpeg on a PC).\n\nNo game files are included. The VPK contains only the app.\n\nSetup steps, updates and the script are in the README of the releases page. To report a problem, say what happened, where in the game, and which build (rp417), and send ux0:data/dds1/log.txt from right after it happens.\n\nCredits: the Megami-Decomps Digital Devil Saga decompilation, vitaGL by Rinnegatamante, and VitaSDK.",
     "aids": [
-      "originalflava"
+      "zilla416"
     ],
-    "cid": "customization",
+    "cid": "ports",
     "sids": [
-      "bubbles",
-      "livearea",
-      "interface"
+      "rpg"
     ],
-    "v": "0.3.1",
+    "v": "rp418",
     "vd": "2026-12-18",
-    "req": "Tested on PS Vita firmware 3.65 with Enso. If anything goes wrong, hold L while booting to skip plugins. Works nicely with NoLockScreen (ur0:tai/nolockscreen.suprx): wake the Vita and you land straight on the XMB.",
-    "sz": 194231,
+    "req": "- HENkaku (or similar) with \"Enable Unsafe Homebrew\" turned on.\n- libshacccg.suprx extracted once on your Vita (the shader compiler).\n- Your own Digital Devil Saga (USA) disc image, renamed disc.iso, in ux0:data/dds1.\n- Two folders made from your own disc with the included script (needs Python 3.8+ and ffmpeg on a PC): at3 (music) and movies. Put them in ux0:data/dds1 too.\n- Free space on ux0: about the size of your disc image plus the converted music and movies (several GB).\n- No game files are included in the VPK.",
+    "sz": 5465957,
     "st": "Verified",
     "l": [
       {
-        "t": "Plugin",
-        "n": "psp2xmb.suprx",
-        "u": "https://github.com/originalflava/psp2xmb/releases/download/v0.3.1/psp2xmb.suprx",
-        "sz": 110641,
-        "xp": "ur0:tai/",
-        "sec": "*main",
-        "ln": "ur0:tai/psp2xmb.suprx",
-        "rq": true
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/zilla416/DDS-port-releases/releases/download/rp418/dds1_rp418.vpk",
+        "sz": 5465957,
+        "rec": true
       },
       {
-        "t": "Plugin",
-        "n": "psp2xmb.rco",
-        "u": "https://github.com/originalflava/psp2xmb/releases/download/v0.3.1/psp2xmb.rco",
-        "sz": 106288,
-        "xp": "ur0:data/psp2xmb/",
-        "sec": "none",
-        "rq": true
-      },
-      {
-        "t": "Data Files",
-        "n": "Icons and Sounds",
-        "u": "https://github.com/originalflava/psp2xmb/releases/download/v0.3.1/psp2xmb-data-v0.3.1.zip",
-        "sz": 67796,
-        "xp": "ur0:data/",
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/dds1zipp/dds1.zip",
+        "sz": 4509715661,
+        "xp": "ux0:data/",
         "ips": [
-          "psp2xmb/icons",
-          "psp2xmb/sounds"
+          "dds1"
         ]
       }
     ],
-    "ic": "https://raw.githubusercontent.com/originalflava/psp2xmb/0651640d5bcc675ae263fdfc3331206ce6be8f08/22068.png",
+    "ic": "https://archive.org/download/dds1_title_16x9/dds1_icon.png",
     "ss": [
-      "https://raw.githubusercontent.com/originalflava/psp2xmb/0651640d5bcc675ae263fdfc3331206ce6be8f08/docs/screenshots/xmb_game.png",
-      "https://raw.githubusercontent.com/originalflava/psp2xmb/0651640d5bcc675ae263fdfc3331206ce6be8f08/docs/screenshots/xmb_sunset.png"
-    ]
+      "https://archive.org/download/dds1_title_16x9/dds1_title_4x3.png",
+      "https://archive.org/download/dds1_title_16x9/dds1_title_16x9.png"
+    ],
+    "rp": "https://github.com/zilla416/DDS-port-releases/releases"
   },
   {
     "id": "shin-megami-tensei-iii-nocturne",
@@ -4167,41 +4525,6 @@
     ]
   },
   {
-    "id": "shin-megami-tensei-digital-devil-saga-1",
-    "tid": "DDSPORT01",
-    "n": "Shin Megami Tensei: Digital Devil Saga 1",
-    "d": "Native PS Vita port of Shin Megami Tensei: Digital Devil Saga (USA), built from the game's decompiled code. Bring your own disc image. Test build with GPU drawing, widescreen and 2x upscaling.",
-    "ld": "A native PS Vita port of Shin Megami Tensei: Digital Devil Saga (USA). It does not run an emulator. The game's own code, rebuilt from the community decompilation, is compiled for the Vita.\n\nWhat it does\n- Draws on the Vita's GPU, including the characters.\n- Widescreen and 2x Upscaling options in the port menu, both on by default.\n- Saves and the memory card work like the original.\n- Many scenes run near full speed. Heavy scenes, such as some battles and effects, are slower.\n\nThis is a test build. Bugs are expected. Known issue: with Widescreen on, some menus and text can look stretched sideways.\n\nYou need\n- HENkaku with \"Enable Unsafe Homebrew\" turned on.\n- libshacccg.suprx extracted once on your Vita.\n- Your own Digital Devil Saga (USA) disc image, renamed disc.iso, in ux0:data/dds1.\n- The at3 (music) and movies folders, made from your own disc with the included script (Python 3.8 or newer and ffmpeg on a PC).\n\nNo game files are included. The VPK contains only the app.\n\nSetup steps, updates and the script are in the README of the releases page. To report a problem, say what happened, where in the game, and which build (rp417), and send ux0:data/dds1/log.txt from right after it happens.\n\nCredits: the Megami-Decomps Digital Devil Saga decompilation, vitaGL by Rinnegatamante, and VitaSDK.",
-    "aids": [
-      "zilla416"
-    ],
-    "cid": "ports",
-    "sids": [
-      "action",
-      "rpg"
-    ],
-    "v": "rp417",
-    "vd": "2026-12-12",
-    "req": "- HENkaku (or similar) with \"Enable Unsafe Homebrew\" turned on.\n- libshacccg.suprx extracted once on your Vita (the shader compiler).\n- Your own Digital Devil Saga (USA) disc image, renamed disc.iso, in ux0:data/dds1.\n- Two folders made from your own disc with the included script (needs Python 3.8+ and ffmpeg on a PC): at3 (music) and movies. Put them in ux0:data/dds1 too.\n- Free space on ux0: about the size of your disc image plus the converted music and movies (several GB).\n- No game files are included in the VPK.",
-    "sz": 5465957,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://github.com/zilla416/DDS-port-releases/releases/download/rp417/dds1_rp417.vpk",
-        "sz": 5465957,
-        "rec": true
-      }
-    ],
-    "rp": "https://github.com/zilla416/DDS-port-releases/releases",
-    "ic": "https://archive.org/download/dds1_title_16x9/dds1_icon.png",
-    "ss": [
-      "https://archive.org/download/dds1_title_16x9/dds1_title_4x3.png",
-      "https://archive.org/download/dds1_title_16x9/dds1_title_16x9.png"
-    ]
-  },
-  {
     "id": "th10-vita-native",
     "tid": "TH10V0000",
     "n": "Touhou 10 Native Vita",
@@ -4278,46 +4601,6 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-the-x-files-game/the-x-files-game%20v0.5.0.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
-    "id": "vibe-ps-vita-music-player",
-    "tid": "VIBE00001",
-    "n": "Vibe",
-    "d": "A lightweight native homebrew music player for the PlayStation Vita (tuned for the PCH-1000 OLED), with three animated skins, portrait and landscape layouts, background playback and an aggressive battery policy.",
-    "ld": "A lightweight native homebrew music player for the PlayStation Vita (tuned for the PCH-1000 OLED), with three animated skins, portrait and landscape layouts, background playback and an aggressive battery policy.",
-    "aids": [
-      "disp06"
-    ],
-    "cid": "media",
-    "sids": [
-      "music-player"
-    ],
-    "req": "- Grab vibe.vpk from Releases (https://github.com/disp06/vibe-ps-vita-music-player/releases/latest), copy it to the Vita and install it with VitaShell (HENkaku/Enso).\n- Put music anywhere on ux0: or uma0: — ux0:music opens first.",
-    "st": "Archive",
-    "v": "1.45",
-    "vd": "2026-12-12",
-    "sz": 2159919,
-    "ic": "https://archive.org/download/psvitaalive-vibe-ps-vita-music-player/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-vibe-ps-vita-music-player/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1462890324",
-    "su": "https://github.com/disp06/vibe-ps-vita-music-player",
-    "rp": "https://github.com/disp06/vibe-ps-vita-music-player/releases/tag/v1.1.0",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/disp06/vibe-ps-vita-music-player"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-vibe-ps-vita-music-player/vibe-ps-vita-music-player%20v1.45.vpk",
         "rec": true
       }
     ]
@@ -4623,60 +4906,6 @@
     ]
   },
   {
-    "id": "gran-turismo-3-vita",
-    "tid": "GTURISMO3",
-    "n": "Gran Turismo 3: A-Spec",
-    "d": "Port of GT3-Revisited, a engine reimplementation of Gran Turismo 3, for PSVita.",
-    "ld": "Port of Gran Turismo 3 A-Spec for PSVita based off GT3 Revisited, an open-source reimplementation of the PS2 game's engine.",
-    "aids": [
-      "rinnegatamante"
-    ],
-    "cid": "ports",
-    "sids": [
-      "other"
-    ],
-    "v": "1.3",
-    "vd": "2026-12-11",
-    "req": "- Place the iso file of Gran Turismo 3 A-Spec (SCUS-97102 NTSC-U, or the PBPX-95503 bundle disc) for PS2 named as gt3.iso in ux0:data/gt3r.",
-    "sz": 11049306,
-    "st": "Archive",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-gran-turismo-3-vita/gran-turismo-3-vita%20v1.3.vpk",
-        "sz": 11049306,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/psvitaalive-gran-turismo-3-vita/Game%20Files%20for%20PSVA.zip",
-        "sz": 3865470566,
-        "xp": "ux0:data/",
-        "ips": [
-          "gt3r"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/Rinnegatamante/Gran-Turismo-3-Vita"
-      }
-    ],
-    "ic": "https://archive.org/download/psvitaalive-gran-turismo-3-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-gran-turismo-3-vita/shot_01.png",
-      "https://archive.org/download/psvitaalive-gran-turismo-3-vita/shot0.png",
-      "https://archive.org/download/psvitaalive-gran-turismo-3-vita/shot2.png",
-      "https://archive.org/download/psvitaalive-gran-turismo-3-vita/shot3.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1474367297",
-    "su": "https://github.com/Rinnegatamante/Gran-Turismo-3-Vita",
-    "rp": "https://github.com/Rinnegatamante/Gran-Turismo-3-Vita/releases/tag/v.1.1"
-  },
-  {
     "id": "hawx-vita",
     "tid": "PSVHAWX01",
     "n": "Tom Clancy's H.A.W.X",
@@ -4803,84 +5032,6 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-minerdigdeep-vita/minerdigdeep-vita%20v00.04.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
-    "id": "mushihimesama-futari-vita",
-    "tid": "BUGP00002",
-    "n": "Mushihimesama Futari",
-    "d": "PS Vita port of the iOS arcade shooter Bug Princess 2.",
-    "ld": "Vita port by nahucirujano of the CAVE shoot ’em up. It supports portrait and landscape display, customizable controls, and separate high scores.",
-    "aids": [
-      "nahucirujano"
-    ],
-    "cid": "ports",
-    "sids": [
-      "arcade",
-      "shooter"
-    ],
-    "req": "- Install the VPK with VitaShell on a homebrew-enabled Vita.\n- Requires kubridge 0.3.1 hotfix and ur0:data/libshacccg.suprx.\n- Use your own Bug Princess 2 for iOS (1.0.4). Copy the compatible mushi2AC.app contents into ux0:data/futari/app/. Original game files are not included.",
-    "st": "Verified",
-    "v": "1.02",
-    "vd": "2026-12-11",
-    "sz": 36857071,
-    "ic": "https://archive.org/download/psvitaalive-mushihimesama-futari-vita/icon0.png",
-    "su": "https://github.com/nahucirujano/futari-vita",
-    "rp": "https://github.com/nahucirujano/futari-vita/releases/tag/v1.0",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-mushihimesama-futari-vita/mushihimesama-futari-vita%20v1.02.vpk",
-        "sz": 36857071,
-        "rec": true
-      }
-    ],
-    "ss": [
-      "https://github.com/user-attachments/assets/7ee62aca-cc48-4a46-aef9-900c9bad112f",
-      "https://github.com/user-attachments/assets/87af78ac-654e-4ab6-b295-c89ae4c11047",
-      "https://github.com/user-attachments/assets/e4da031a-c378-4f57-b88e-e9d2ed05003d"
-    ]
-  },
-  {
-    "id": "mushihimesama-vita",
-    "tid": "BUGP00001",
-    "n": "Mushihimesama",
-    "d": "An unofficial PlayStation Vita port of iOS \"Bug Princess\" (CAVE).",
-    "ld": "An unofficial PlayStation Vita port of iOS **Mushihimesama** (Bug Princess, CAVE, 2011, version 1.0.8).",
-    "aids": [
-      "nahucirujano"
-    ],
-    "cid": "ports",
-    "sids": [
-      "shooter"
-    ],
-    "req": "- Plugins: kubridge.skprx (0.3.1 hotfix) and libshacccg.suprx must be installed.\n- Game files: No copyrighted game assets are included. You must provide the decrypted contents of deathsmiles.app/ from your own copy of Bug Princess 1.0.9 for iOS (.ipa) and place them in ux0:data/mushihimesama/app/.\n- The port runs the original iOS game code on the Vita through a custom loader that recreates the parts of iOS the game needs. It runs at 60 FPS on a stock Vita, without overclocking or plugins. You can play in landscape (YOKO) with physical buttons and side wallpapers, or in portrait (TATE) with the touch screen, just like on the iPhone. It also includes a controls menu styled after the PC version and a LiveArea manual.\n- This project contains no game files. You need your own copy of the iOS game.\n- A PlayStation Vita with HENkaku / h-encore / Ensō. Tested on PCH-2000 and PCH-1000, both on firmware 3.60 with Ensō.\n- kubridge v0.3.1 Hotfix installed (ur0:tai/kubridge.skprx listed under KERNEL in ur0:tai/config.txt).\n- libshacccg.suprx extracted to ur0:data/ (required by vitaGL).\n- Copy the game data. Copy the whole contents of mushihime1AC.app/ to ux0:data/mushihimesama/app/ on your Vita (for example with VitaShell over USB or FTP).\n- The Vita needs a plugin to use a Bluetooth controller. In TATE, the port reads controllers that a plugin adds as an extra controller, such as ds34vita (DualShock 3 / DualShock 4 / DualSense), VitaControl or X1Vita (Xbox One). It also reads plugins that merge the controller into the Vita's own buttons.\n- The bezels are included in the VPK. To use your own artwork, place a PNG with the same name in ux0:data/mushihimesama/; it takes priority over the built-in one.\n- Save data. Saves are written atomically, with a backup copy, to ux0:data/mushihimesama/Documents/.",
-    "st": "Archive",
-    "v": "1.11",
-    "vd": "2026-12-11",
-    "sz": 13170005,
-    "ic": "https://archive.org/download/psvitaalive-mushihimesama-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-mushihimesama-vita/shot_01.png",
-      "https://archive.org/download/psvitaalive-mushihimesama-vita/shot_02.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1475118279",
-    "su": "https://github.com/nahucirujano/mushihimesama-vita",
-    "rp": "https://github.com/nahucirujano/mushihimesama-vita/releases/tag/v1.0",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/nahucirujano/mushihimesama-vita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-mushihimesama-vita/mushihimesama-vita%20v1.11.vpk",
         "rec": true
       }
     ]
@@ -5740,12 +5891,12 @@
     "v": "1.0.0",
     "vd": "2026-12-09",
     "sz": 1673887,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dqvi-vita/5440362f66db2fcd4d8562dd81e00b3866f1048f48fd6f40726d1a2e79130236.png",
+    "ic": "https://archive.org/download/psvitaalive-dqvi-vita-dqvin0001/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dqvi-vita/f70d16b4eaf5c130d77540a9bef26448cdd8b069528365b83a863c33f1868a84.jpg",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dqvi-vita/6d19f55021a116e9670871d7a6ca7d1cfab3906e64294d29d4239dddc2f4b187.jpg",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dqvi-vita/a738b6dc9ba4f0b07914ad0288bffea04a060fc5dece147e37904b1644f5db09.jpg",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dqvi-vita/b9859035ceb83b9bb941e6b3be381fd55af8ed45fc5d56dec06c6897bac3951d.jpg"
+      "https://archive.org/download/psvitaalive-dqvi-vita-dqvin0001/shot_01.jpg",
+      "https://archive.org/download/psvitaalive-dqvi-vita-dqvin0001/shot_02.jpg",
+      "https://archive.org/download/psvitaalive-dqvi-vita-dqvin0001/shot_03.jpg",
+      "https://archive.org/download/psvitaalive-dqvi-vita-dqvin0001/shot_04.jpg"
     ],
     "sn": "Orbit",
     "si": "gh:1441049860",
@@ -5760,51 +5911,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/frangarcj/dqvi_vita/releases/download/v1.0.0/dqvin.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
-    "id": "emustation",
-    "tid": "EMUS00001",
-    "n": "EmuStation",
-    "d": "A console-style emulator frontend for the PS Vita, built on libretro cores.",
-    "ld": "A modern retro-emulation frontend for the PlayStation Vita. Pick a system, pick a game, play. It has save states with thumbnails, resume-where-you-left-off, sharp pixel scaling, per-system settings, themes and accent colours. Everything on screen, the menus and the in-game quick menu, is built on Astro, the shared design system for these Vita apps.",
-    "aids": [
-      "dadcapgamer"
-    ],
-    "cid": "emulators",
-    "sids": [
-      "game-boy-advance",
-      "game-boy-color",
-      "snes",
-      "nes",
-      "genesis"
-    ],
-    "req": "- Copy your games to ux0:data/EmuStation/roms/<system>/ (folders: nes snes gb gbc gba sms gg md). ux0:roms/<system>/ is scanned too.\n- Copy your games to ux0:data/EmuStation/roms/<system>/, for example roms/gba/, roms/snes/,\n- BIOS files, where a core needs one (such as gba_bios.bin for accurate GBA), go in\n- the log, ux0:data/EmuStation/log.txt (VitaShell's FTP server is the quickest way to copy it).",
-    "st": "Archive",
-    "v": "0.9.3",
-    "vd": "2026-12-09",
-    "sz": 41525848,
-    "ic": "https://archive.org/download/psvitaalive-emustation/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-emustation/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1482848887",
-    "su": "https://github.com/dadcapgamer/EmuStation",
-    "rp": "https://github.com/dadcapgamer/EmuStation/releases/tag/v0.9.0",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/dadcapgamer/EmuStation"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-emustation/emustation%20v0.9.3.vpk",
+        "u": "https://archive.org/download/psvitaalive-dqvi-vita-dqvin0001/dqvi-vita%20v1.0.0.vpk",
         "rec": true
       }
     ]
@@ -7779,105 +7886,6 @@
       "https://archive.org/download/psvitaalive-achtung-die-kurve-vita/media_2a69f9e43557951309989c93025cc31ba6d1d3c8da880a631e73643ad70ca12c.png",
       "https://archive.org/download/psvitaalive-achtung-die-kurve-vita/media_97e0644252031c1a9aa1025c6e15a0cf098409afc625290d17fa785d3eb7866c.png"
     ]
-  },
-  {
-    "id": "daggerfall-unity-vita",
-    "tid": "DFUV00001",
-    "n": "Daggerfall Unity Vita",
-    "d": "Play The Elder Scrolls II: Daggerfall on your Vita with this native port of Daggerfall Unity. It comes in seven languages with optional mods built in. Manual is included with game.",
-    "ld": "Daggerfall Unity Vita is a port of Daggerfall Unity, the open source recreation of The Elder Scrolls II: Daggerfall. It runs on the Vita's own Unity player, so nothing is emulated, and it renders at the native 960x544. On my PCH-1000 it averages 59 FPS without mods and 55 FPS with all of them on.\n\nFEATURES\n- The controls are made for the Vita. Hold L for a quick menu of your weapons, spells and items, or hold D-pad Down for an action ring. You can also put your favorites on four D-pad hotkeys.\n- There are 23 mods built in, including World of Daggerfall, Dynamic Skies, Beautiful Cities and Dragon Rider. They're all off until you turn them on from the Mods button on the setup screen.\n- It comes in English, French, German, Italian, Spanish, Portuguese (Brazil) and Chinese, with one VPK per language.\n- You can read the original 1996 manual from the game's LiveArea screen.\n\nWHAT YOU NEED\n- A Vita with HENkaku or Enso, and VitaShell.\n- About 2 GB free on ux0: for the install.\n- The Daggerfall game files (ARENA2). You can download them from this page or copy them from the free Steam version. The GOG and CD versions don't work.\n\nINSTALL\n1. Install the VPK for your language with VitaShell.\n2. Download \"Daggerfall Game Files\" from this page. They go to ux0:data/DaggerfallUnity/ARENA2\n3. If you'd rather use your own copy, install Daggerfall from Steam on your PC and copy the whole DF/DAGGER/ARENA2 folder to that same place.\n4. Start the game. The engine can take about a minute to load.\n\nUPDATING AND UNINSTALLING\n- When you update, pick the VPK for your language from the list. The Update button may install the English one.\n- Your saves are in ux0:data/DaggerfallUnity/UserData. Uninstalling from the store doesn't delete them, so remove that folder yourself if you don't want them anymore.\n\nThis is an alpha, so expect bugs. Back up your saves before updating. If something breaks, please report it on this port's GitHub page, not to the Daggerfall Unity team or the mod authors.\n\nThank you to the Daggerfall Unity team, to the translators, and to the mod authors who let me include their work.\n\nThis is an unofficial fan project. It is not affiliated with or endorsed by Bethesda Softworks, Sony or Unity.",
-    "aids": [
-      "galvarinodev"
-    ],
-    "cid": "ports",
-    "sids": [
-      "action",
-      "adventure",
-      "rpg"
-    ],
-    "v": "0.4.3",
-    "vd": "2026-12-06",
-    "req": "- A Vita with HENkaku or Enso. I test on firmware 3.65.\n- About 2 GB free on ux0: for the install. The game and its data take about 1.4 GB once you delete the VPK.\n- No extra plugins needed.",
-    "sz": 523239424,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Game Files",
-        "n": "Daggerfall Game Files",
-        "u": "https://archive.org/download/arena-2_202612/DaggerfallGameFiles.zip",
-        "sz": 151675914,
-        "xp": "ux0:data/",
-        "ips": [
-          "DaggerfallUnity/ARENA2"
-        ]
-      },
-      {
-        "t": "Download",
-        "n": "Daggerfall Unity - English",
-        "u": "https://github.com/GalvarinoDev/daggerfall-unity-vita/releases/download/v.0.4.3/DFU-en.vpk",
-        "sz": 523239424,
-        "rec": true
-      },
-      {
-        "t": "Download",
-        "n": "Daggerfall Unity - Spanish",
-        "u": "https://github.com/GalvarinoDev/daggerfall-unity-vita/releases/download/v.0.4.3/DFU-es.vpk",
-        "sz": 523239424,
-        "rec": false
-      },
-      {
-        "t": "Download",
-        "n": "Daggerfall Unity - Portuguese",
-        "u": "https://github.com/GalvarinoDev/daggerfall-unity-vita/releases/download/v.0.4.3/DFU-pt.vpk",
-        "sz": 523239424,
-        "rec": false
-      },
-      {
-        "t": "Download",
-        "n": "Daggerfall Unity - Italian",
-        "u": "https://github.com/GalvarinoDev/daggerfall-unity-vita/releases/download/v.0.4.3/DFU-it.vpk",
-        "sz": 546308096,
-        "rec": false
-      },
-      {
-        "t": "Download",
-        "n": "Daggerfall Unity - French",
-        "u": "https://github.com/GalvarinoDev/daggerfall-unity-vita/releases/download/v.0.4.3/DFU-fr.vpk",
-        "sz": 523239424,
-        "rec": false
-      },
-      {
-        "t": "Download",
-        "n": "Daggerfall Unity - German",
-        "u": "https://github.com/GalvarinoDev/daggerfall-unity-vita/releases/download/v.0.4.3/DFU-de.vpk",
-        "sz": 523239424,
-        "rec": false
-      },
-      {
-        "t": "Download",
-        "n": "Daggerfall Unity - Chinese",
-        "u": "https://github.com/GalvarinoDev/daggerfall-unity-vita/releases/download/v.0.4.3/DFU-zh.vpk",
-        "sz": 523239424,
-        "rec": false
-      },
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/GalvarinoDev/daggerfall-unity-vita"
-      }
-    ],
-    "ic": "https://raw.githubusercontent.com/GalvarinoDev/daggerfall-unity-vita/master/Assets/Resources/DFUIcon.png",
-    "ss": [
-      "https://i.imgur.com/C6yFEvb.jpeg",
-      "https://i.imgur.com/lpTJaLS.jpeg",
-      "https://i.imgur.com/8gP2bIF.jpeg",
-      "https://i.imgur.com/ZSSOew6.jpeg",
-      "https://i.imgur.com/OUN90oC.jpeg"
-    ],
-    "sn": "Github",
-    "su": "https://github.com/GalvarinoDev/daggerfall-unity-vita/",
-    "rp": "https://github.com/GalvarinoDev/daggerfall-unity-vita/releases/tag/v.0.4.3",
-    "dl": 0
   },
   {
     "id": "drl-jupiter-hell-classic",
@@ -12148,7 +12156,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/frangarcj/p3fes-recompiled/releases/download/v0.1.0-beta.2/P3FES-Vita-v0.1.0-beta.2.vpk",
+        "u": "https://archive.org/download/psvitaalive-p3fes-recompiled-p3fes0001/p3fes-recompiled%20v0.1.0-beta.2.vpk",
         "rec": true
       }
     ]
@@ -25131,9 +25139,9 @@
     "v": "1.4",
     "vd": "2026-10-04",
     "sz": 752984,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/top-tennis-game-factory/f6d398bf5803bf52c1ccd54eaa9363f74899a24626a4d9cccf7f934565dfbe68.png",
+    "ic": "https://archive.org/download/psvitaalive-top-tennis-game-factory-topt00001/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/top-tennis-game-factory/f6d398bf5803bf52c1ccd54eaa9363f74899a24626a4d9cccf7f934565dfbe68.png"
+      "https://archive.org/download/psvitaalive-top-tennis-game-factory-topt00001/icon0.png"
     ],
     "sn": "Orbit",
     "si": "gh:1399782780",
@@ -25148,7 +25156,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/figarocool/Top-Tennis-game-Factory/releases/download/v1.4/TopTennis.vpk",
+        "u": "https://archive.org/download/psvitaalive-top-tennis-game-factory-topt00001/top-tennis-game-factory%20v1.4.vpk",
         "rec": true
       }
     ]
@@ -43457,6 +43465,48 @@
     "ua": "2026-08-13T15:34:48.433265+00:00"
   },
   {
+    "id": "bgftp",
+    "tid": "GRVA00001",
+    "n": "BGFTP",
+    "d": "Background FTP server for PS Vita",
+    "ld": "Background FTP server for PS Vita.",
+    "aids": [
+      "graphenect"
+    ],
+    "cid": "networking",
+    "sids": [
+      "ftp",
+      "server"
+    ],
+    "req": "- Enlarged memory mode game is started. BGFTP can be relaunched afterwards if you have LowMemMode plugin (https://github.com/GrapheneCt/LowMemMode) installed.",
+    "st": "Legacy",
+    "v": "3.24",
+    "vd": "2024-08-17",
+    "sz": 32488,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bgftp/0c4db597a0a90707f30896ec4e4429588f5cc41fe14ffb300a6ec8035d58f1a5.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bgftp/7c31b5e73ed0fde6e8ecdef1f574507923016cd6653d588f3acad57e3559c237.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bgftp/e8f292afc916104657d2fbc45bcd48a9299dff24a5297c2abe283281f8f0321e.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:242259306",
+    "su": "https://github.com/GrapheneCt/BGFTP",
+    "rp": "https://github.com/GrapheneCt/BGFTP/releases/tag/v3.24",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/GrapheneCt/BGFTP"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/GrapheneCt/BGFTP/releases/download/v3.24/BGFTP.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "pickleball-vita",
     "tid": "PIKLEBALL",
     "n": "Pickleball Vita",
@@ -53021,6 +53071,47 @@
     "su": "https://github.com/SKGleba/iTLS-Enso",
     "rp": "https://github.com/SKGleba/iTLS-Enso/releases",
     "ua": "2026-08-13T15:34:48.519139+00:00"
+  },
+  {
+    "id": "liverig",
+    "tid": "L2DC00001",
+    "n": "Live2D Cubism Sample",
+    "d": "Live2D face tracking software PoC for PS Vita",
+    "ld": "Live2D face tracking software PoC for PS Vita",
+    "aids": [
+      "graphenect"
+    ],
+    "cid": "demos",
+    "sids": [
+      "proof-of-concept"
+    ],
+    "req": "- no data",
+    "st": "Legacy",
+    "v": "0",
+    "vd": "2023-01-17",
+    "sz": 9258566,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/liverig/3dadb19fd7555bf89c2d9e142e06092bef354fc791457a020a89c18c979d334b.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/liverig/d2b8d5b1a7b99f8de1bde164f46469ae0312585ed36dc559d9180cd228e9558a.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/liverig/39883a3d41c9b86d90ad628c6c1d310ce9685a28a9ad1d86c0084b76b0f0a9a7.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:590223470",
+    "su": "https://github.com/GrapheneCt/LiveRig",
+    "rp": "https://github.com/GrapheneCt/LiveRig/releases/tag/v0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/GrapheneCt/LiveRig"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/GrapheneCt/LiveRig/releases/download/v0/app.vpk",
+        "rec": true
+      }
+    ]
   },
   {
     "id": "quakespasm-spiked",

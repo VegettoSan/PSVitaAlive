@@ -44,20 +44,22 @@
       "retry_uploads": 0,
       "last_checked_at": "2026-12-18T22:06:56+00:00"
     },
-    "emustation": {
-      "version": "0.9.4",
-      "source_url": "https://github.com/dadcapgamer/EmuStation/releases/download/v0.9.4/EmuStation.vpk",
-      "archive_identifier": "psvitaalive-emustation",
-      "filename": "emustation v0.9.4.vpk",
+    "vibe-ps-vita-music-player": {
+      "version": "1.47",
+      "source_url": "https://github.com/disp06/vibe-ps-vita-music-player/releases/download/v1.47/vibe.vpk",
+      "archive_identifier": "psvitaalive-vibe-ps-vita-music-player",
+      "filename": "vibe-ps-vita-music-player v1.47.vpk",
       "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-19T01:55:51+00:00",
-      "size_bytes": 41625545,
-      "title_id": "EMUS00001",
-      "sha256": "2125660b29480d286aa6460bbfadc7de3f11e6770356fbfd47f7fec3e24b66ba",
-      "md5": "b388eb6b66b8ce895002b9fa39054d29",
-      "reconcile_checks": 0,
+      "created_at": "2026-12-19T12:04:12+00:00",
+      "size_bytes": 2168649,
+      "title_id": "VIBE00001",
+      "sha256": "41b6935ac63ce95b681c56ece6cd109462ee99a01ebac4689a59091df7c050fa",
+      "md5": "db95b6db0651d45b5c50f80a178402e7",
+      "reconcile_checks": 1,
       "retry_uploads": 0,
-      "last_checked_at": "2026-12-19T01:59:19+00:00"
+      "last_checked_at": "2026-12-19T15:15:38+00:00",
+      "recovery_status": "VERIFYING",
+      "recovery_detail": "Archive.org VPK public download unavailable"
     }
   },
   "superseded": {
@@ -197,11 +199,11 @@
   },
   "deferred": [
     {
-      "app_id": "emustation",
-      "version": "0.9.4",
-      "source_url": "https://github.com/dadcapgamer/EmuStation/releases/download/v0.9.4/EmuStation.vpk",
-      "queued_at": "2026-12-19T01:59:19+00:00",
-      "last_deferred_at": "2026-12-19T01:59:19+00:00",
+      "app_id": "vibe-ps-vita-music-player",
+      "version": "1.47",
+      "source_url": "https://github.com/disp06/vibe-ps-vita-music-player/releases/download/v1.47/vibe.vpk",
+      "queued_at": "2026-12-19T12:04:15+00:00",
+      "last_deferred_at": "2026-12-19T15:15:38+00:00",
       "last_status": "VERIFYING"
     },
     {
@@ -209,7 +211,7 @@
       "version": "0.3.0",
       "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
       "queued_at": "2026-12-15T17:26:02+00:00",
-      "last_deferred_at": "2026-12-19T01:59:36+00:00",
+      "last_deferred_at": "2026-12-19T15:56:21+00:00",
       "last_status": "WAITING_SOURCE"
     }
   ]
