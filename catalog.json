@@ -1,5 +1,91 @@
 [
   {
+    "id": "modernflow",
+    "tid": "MODFLWC01",
+    "n": "ModernFlow",
+    "d": "Native C PS Vita game launcher with PSish, DECKish, Flixish, Cartridge, Xish, and NSWish views.",
+    "ld": "ModernFlow is a native C game launcher for PlayStation Vita with six customizable view styles (PSish, DECKish, Flixish, Cartridge, Xish, and NSWish), custom-made 3D cartridges and discs, direct Vita/emulator/Adrenaline launching, SteamGridDB and LaunchBox artwork downloading, Crop & Adjust, and built-in plugin management.",
+    "aids": [
+      "eurycake"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "launcher"
+    ],
+    "v": "0.5.6",
+    "vd": "2026-12-19",
+    "req": "Not specified",
+    "sz": 19422113,
+    "st": "Verified",
+    "ic": "https://raw.githubusercontent.com/Eurycake/Modernflow/main/assets/sce_sys/icon0.png",
+    "ss": [
+      "https://raw.githubusercontent.com/Eurycake/Modernflow/main/screenshots/psish.jpg",
+      "https://raw.githubusercontent.com/Eurycake/Modernflow/main/screenshots/deckish.jpg",
+      "https://raw.githubusercontent.com/Eurycake/Modernflow/main/screenshots/xish.jpg",
+      "https://raw.githubusercontent.com/Eurycake/Modernflow/main/screenshots/nswish.jpg"
+    ],
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Eurycake/Modernflow/releases/download/v0.5.6/modernflow_v0.5.6.vpk",
+        "rec": true
+      },
+      {
+        "t": "Official Website",
+        "n": "Release Page",
+        "u": "https://github.com/Eurycake/Modernflow/releases/tag/v0.5.4"
+      },
+      {
+        "t": "Repository",
+        "n": "Repository",
+        "u": "https://github.com/Eurycake/Modernflow"
+      }
+    ],
+    "rp": "https://github.com/Eurycake/Modernflow/releases",
+    "ua": "2026-12-14T14:34:22+00:00"
+  },
+  {
+    "id": "bully-vitamodmenu",
+    "tid": "BMMI00001",
+    "n": "Bully Mod Menu",
+    "d": "An in-game mod menu for the PS Vita port of Bully: Anniversary Edition: fast travel, weapons, cars, cheats, unlocks, fighting styles, a money multiplier, time and weather, plus a minimap with the real town map, waypoints with directions on the map, and car stealing.",
+    "ld": "An in-game mod menu for the PS Vita port of **Bully: Anniversary Edition**: fast travel, weapons, cars, cheats, unlocks, fighting styles, a money multiplier, time and weather, plus a minimap with the real town map, waypoints with directions on the map, and car stealing. Hold **D-pad Down** in free roam to open it.",
+    "aids": [
+      "dustinbeckford"
+    ],
+    "cid": "plugins",
+    "sids": [
+      "other"
+    ],
+    "req": "- This repository contains no game files. The installer builds what it needs from your own copy of the game.\n- You need a PS Vita with HENkaku/Ensō, taiHEN and VitaShell, and the Bully Vita port with its game data in\n- opacity. The overlay plugin corrects that when the game starts; nothing needs to be switched on.\n- Settings: the same way back. string.format(\"BM?k\", place) goes through the library's sprintf pointer, where the plugin answers with a",
+    "st": "Archive",
+    "v": "1.6",
+    "vd": "2026-12-19",
+    "sz": 286884,
+    "ic": "https://archive.org/download/psvitaalive-bully-vitamodmenu-bmmi00001/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-bully-vitamodmenu-bmmi00001/icon0.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1497130710",
+    "su": "https://github.com/dustinbeckford/bully-vitamodmenu",
+    "rp": "https://github.com/dustinbeckford/bully-vitamodmenu/releases/tag/v1.2",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/dustinbeckford/bully-vitamodmenu"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/dustinbeckford/bully-vitamodmenu/releases/download/v1.6/BullyModMenu.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "horizon-launcher",
     "tid": "VLCH00001",
     "n": "Horizon",
@@ -122,50 +208,44 @@
     ]
   },
   {
-    "id": "modernflow",
-    "tid": "MODFLWC01",
-    "n": "ModernFlow",
-    "d": "Native C PS Vita game launcher with PSish, DECKish, Flixish, Cartridge, Xish, and NSWish views.",
-    "ld": "ModernFlow is a native C game launcher for PlayStation Vita with six customizable view styles (PSish, DECKish, Flixish, Cartridge, Xish, and NSWish), custom-made 3D cartridges and discs, direct Vita/emulator/Adrenaline launching, SteamGridDB and LaunchBox artwork downloading, Crop & Adjust, and built-in plugin management.",
+    "id": "vibe-ps-vita-music-player",
+    "tid": "VIBE00001",
+    "n": "Vibe",
+    "d": "A lightweight native homebrew music player for the PlayStation Vita (tuned for the PCH-1000 OLED), with three animated skins, portrait and landscape layouts, background playback and an aggressive battery policy.",
+    "ld": "A lightweight native homebrew music player for the PlayStation Vita (tuned for the PCH-1000 OLED), with three animated skins, portrait and landscape layouts, background playback and an aggressive battery policy.",
     "aids": [
-      "eurycake"
+      "disp06"
     ],
-    "cid": "utilities",
+    "cid": "media",
     "sids": [
-      "launcher"
+      "music-player"
     ],
-    "v": "0.5.5",
-    "vd": "2026-12-18",
-    "req": "Not specified",
-    "sz": 15296294,
-    "st": "Verified",
-    "ic": "https://raw.githubusercontent.com/Eurycake/Modernflow/main/assets/sce_sys/icon0.png",
+    "req": "- Grab vibe.vpk from Releases (https://github.com/disp06/vibe-ps-vita-music-player/releases/latest), copy it to the Vita and install it with VitaShell (HENkaku/Enso).\n- Put music anywhere on ux0: or uma0: — ux0:music opens first.",
+    "st": "Archive",
+    "v": "1.47",
+    "vd": "2026-12-19",
+    "sz": 2168649,
+    "ic": "https://archive.org/download/psvitaalive-vibe-ps-vita-music-player/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/Eurycake/Modernflow/main/screenshots/psish.jpg",
-      "https://raw.githubusercontent.com/Eurycake/Modernflow/main/screenshots/deckish.jpg",
-      "https://raw.githubusercontent.com/Eurycake/Modernflow/main/screenshots/xish.jpg",
-      "https://raw.githubusercontent.com/Eurycake/Modernflow/main/screenshots/nswish.jpg"
+      "https://archive.org/download/psvitaalive-vibe-ps-vita-music-player/shot_01.png"
     ],
+    "sn": "Orbit",
+    "si": "gh:1462890324",
+    "su": "https://github.com/disp06/vibe-ps-vita-music-player",
+    "rp": "https://github.com/disp06/vibe-ps-vita-music-player/releases/tag/v1.1.0",
     "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/disp06/vibe-ps-vita-music-player"
+      },
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-modernflow/modernflow%20v0.5.5.vpk",
+        "u": "https://github.com/disp06/vibe-ps-vita-music-player/releases/download/v1.47/vibe.vpk",
         "rec": true
-      },
-      {
-        "t": "Official Website",
-        "n": "Release Page",
-        "u": "https://github.com/Eurycake/Modernflow/releases/tag/v0.5.4"
-      },
-      {
-        "t": "Repository",
-        "n": "Repository",
-        "u": "https://github.com/Eurycake/Modernflow"
       }
-    ],
-    "rp": "https://github.com/Eurycake/Modernflow/releases",
-    "ua": "2026-12-14T14:34:22+00:00"
+    ]
   },
   {
     "id": "alicehub",
@@ -294,46 +374,6 @@
     "su": "https://github.com/Anezium/American-McGees-Alice-PSVita-Port",
     "rp": "https://github.com/Anezium/American-McGees-Alice-PSVita-Port/releases/tag/v2.0.2",
     "cl": "v2.0.2 hotfix (ALICE1001, APP_VER=02.02): fixes Save/Load menu freezes, wrong save slot placement (persistent numbered slots with true in-place overwrites), broken Load/Delete actions and touch-to-controller transition, disappearing PlayStation button icons, and manual-save 3D thumbnails on native SCE GXM. Includes the v2.0.1 triple-buffered sceAudioOutOutput fix for PS Vita audio crackling, on top of the v2.0 native SCE GXM rewrite (native 960 × 544 up to 60 FPS with live 60/30 FPS toggle, ~3–4 s map loads, zero libshacccg.suprx requirement, hardware gamma, real-time mirrors/portals, native PS Vita auto-updater, Select-triggered 36-map Level & Difficulty Selector, and 7 verified languages/dubs plus community fansubs)."
-  },
-  {
-    "id": "bully-vitamodmenu",
-    "tid": "BMMI00001",
-    "n": "Bully Mod Menu",
-    "d": "An in-game mod menu for the PS Vita port of Bully: Anniversary Edition: fast travel, weapons, cars, cheats, unlocks, fighting styles, a money multiplier, time and weather, plus a minimap with the real town map, waypoints with directions on the map, and car stealing.",
-    "ld": "An in-game mod menu for the PS Vita port of **Bully: Anniversary Edition**: fast travel, weapons, cars, cheats, unlocks, fighting styles, a money multiplier, time and weather, plus a minimap with the real town map, waypoints with directions on the map, and car stealing. Hold **D-pad Down** in free roam to open it.",
-    "aids": [
-      "dustinbeckford"
-    ],
-    "cid": "plugins",
-    "sids": [
-      "other"
-    ],
-    "req": "- This repository contains no game files. The installer builds what it needs from your own copy of the game.\n- You need a PS Vita with HENkaku/Ensō, taiHEN and VitaShell, and the Bully Vita port with its game data in\n- opacity. The overlay plugin corrects that when the game starts; nothing needs to be switched on.\n- Settings: the same way back. string.format(\"BM?k\", place) goes through the library's sprintf pointer, where the plugin answers with a",
-    "st": "Archive",
-    "v": "1.5",
-    "vd": "2026-12-18",
-    "sz": 242322,
-    "ic": "https://archive.org/download/psvitaalive-bully-vitamodmenu-bmmi00001/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-bully-vitamodmenu-bmmi00001/icon0.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1497130710",
-    "su": "https://github.com/dustinbeckford/bully-vitamodmenu",
-    "rp": "https://github.com/dustinbeckford/bully-vitamodmenu/releases/tag/v1.2",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/dustinbeckford/bully-vitamodmenu"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-bully-vitamodmenu-bmmi00001/bully-vitamodmenu%20v1.5.vpk",
-        "rec": true
-      }
-    ]
   },
   {
     "id": "daggerfall-unity-vita",
@@ -4520,46 +4560,6 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-the-x-files-game/the-x-files-game%20v0.5.0.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
-    "id": "vibe-ps-vita-music-player",
-    "tid": "VIBE00001",
-    "n": "Vibe",
-    "d": "A lightweight native homebrew music player for the PlayStation Vita (tuned for the PCH-1000 OLED), with three animated skins, portrait and landscape layouts, background playback and an aggressive battery policy.",
-    "ld": "A lightweight native homebrew music player for the PlayStation Vita (tuned for the PCH-1000 OLED), with three animated skins, portrait and landscape layouts, background playback and an aggressive battery policy.",
-    "aids": [
-      "disp06"
-    ],
-    "cid": "media",
-    "sids": [
-      "music-player"
-    ],
-    "req": "- Grab vibe.vpk from Releases (https://github.com/disp06/vibe-ps-vita-music-player/releases/latest), copy it to the Vita and install it with VitaShell (HENkaku/Enso).\n- Put music anywhere on ux0: or uma0: — ux0:music opens first.",
-    "st": "Archive",
-    "v": "1.45",
-    "vd": "2026-12-12",
-    "sz": 2159919,
-    "ic": "https://archive.org/download/psvitaalive-vibe-ps-vita-music-player/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-vibe-ps-vita-music-player/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1462890324",
-    "su": "https://github.com/disp06/vibe-ps-vita-music-player",
-    "rp": "https://github.com/disp06/vibe-ps-vita-music-player/releases/tag/v1.1.0",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/disp06/vibe-ps-vita-music-player"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-vibe-ps-vita-music-player/vibe-ps-vita-music-player%20v1.45.vpk",
         "rec": true
       }
     ]
