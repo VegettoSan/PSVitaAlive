@@ -58,6 +58,20 @@
       "reconcile_checks": 0,
       "retry_uploads": 0,
       "last_checked_at": "2026-12-19T12:04:15+00:00"
+    },
+    "modernflow": {
+      "version": "0.5.6",
+      "source_url": "https://github.com/Eurycake/Modernflow/releases/download/v0.5.6/modernflow_v0.5.6.vpk",
+      "archive_identifier": "psvitaalive-modernflow",
+      "filename": "modernflow v0.5.6.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-19T15:11:46+00:00",
+      "size_bytes": 19422113,
+      "title_id": "MODFLWC01",
+      "sha256": "ce8624efc97c4685e4c876b97183df803d079fe6e2407ccc0989c496dc3d39eb",
+      "md5": "e63bd8bb4d2e2cd60410e138447ff62d",
+      "reconcile_checks": 0,
+      "retry_uploads": 0
     }
   },
   "superseded": {
@@ -197,14 +211,6 @@
   },
   "deferred": [
     {
-      "app_id": "vitatrophy",
-      "version": "0.3.0",
-      "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
-      "queued_at": "2026-12-15T17:26:02+00:00",
-      "last_deferred_at": "2026-12-19T12:04:15+00:00",
-      "last_status": "BATCH_INTERRUPTED"
-    },
-    {
       "app_id": "vibe-ps-vita-music-player",
       "version": "1.47",
       "source_url": "https://github.com/disp06/vibe-ps-vita-music-player/releases/download/v1.47/vibe.vpk",
@@ -227,6 +233,14 @@
       "queued_at": "2026-12-19T12:04:15+00:00",
       "last_deferred_at": "2026-12-19T12:04:15+00:00",
       "last_status": "BATCH_INTERRUPTED"
+    },
+    {
+      "app_id": "vitatrophy",
+      "version": "0.3.0",
+      "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
+      "queued_at": "2026-12-15T17:26:02+00:00",
+      "last_deferred_at": "2026-12-19T15:11:41+00:00",
+      "last_status": "WAITING_SOURCE"
     }
   ]
 }
