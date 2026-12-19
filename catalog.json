@@ -208,6 +208,64 @@
     ]
   },
   {
+    "id": "psp2xmb",
+    "tid": "PSP2XMB",
+    "n": "psp2xmb",
+    "d": "The XMB as your PS Vita's home screen. A taiHEN plugin for 3.65 Enso.",
+    "ld": "psp2xmb is a taiHEN plugin that turns the LiveArea home screen into a full PS3-style XMB: categories across, your games and apps down, the wave rolling behind it all. It runs inside SceShell itself, so it's always there when you press PS, and Sony's system still runs everything under it.",
+    "aids": [
+      "originalflava"
+    ],
+    "cid": "customization",
+    "sids": [
+      "bubbles",
+      "livearea",
+      "interface"
+    ],
+    "v": "0.3.4",
+    "vd": "2026-12-19",
+    "req": "Tested on PS Vita firmware 3.65 with Enso. If anything goes wrong, hold L while booting to skip plugins. Works nicely with NoLockScreen (ur0:tai/nolockscreen.suprx): wake the Vita and you land straight on the XMB.",
+    "sz": 200292,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Plugin",
+        "n": "psp2xmb.suprx",
+        "u": "https://github.com/originalflava/psp2xmb/releases/download/v0.3.4/psp2xmb.suprx",
+        "sz": 116214,
+        "xp": "ur0:tai/",
+        "sec": "*main",
+        "ln": "ur0:tai/psp2xmb.suprx",
+        "rq": true
+      },
+      {
+        "t": "Plugin",
+        "n": "psp2xmb.rco",
+        "u": "https://github.com/originalflava/psp2xmb/releases/download/v0.3.4/psp2xmb.rco",
+        "sz": 106474,
+        "xp": "ur0:data/psp2xmb/",
+        "sec": "none",
+        "rq": true
+      },
+      {
+        "t": "Data Files",
+        "n": "Icons and Sounds",
+        "u": "https://github.com/originalflava/psp2xmb/releases/download/v0.3.4/psp2xmb-data-v0.3.4.zip",
+        "sz": 67796,
+        "xp": "ur0:data/",
+        "ips": [
+          "psp2xmb/icons",
+          "psp2xmb/sounds"
+        ]
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/originalflava/psp2xmb/0651640d5bcc675ae263fdfc3331206ce6be8f08/22068.png",
+    "ss": [
+      "https://raw.githubusercontent.com/originalflava/psp2xmb/0651640d5bcc675ae263fdfc3331206ce6be8f08/docs/screenshots/xmb_game.png",
+      "https://raw.githubusercontent.com/originalflava/psp2xmb/0651640d5bcc675ae263fdfc3331206ce6be8f08/docs/screenshots/xmb_sunset.png"
+    ]
+  },
+  {
     "id": "vibe-ps-vita-music-player",
     "tid": "VIBE00001",
     "n": "Vibe",
@@ -922,64 +980,6 @@
     "su": "https://github.com/Anezium/MikuPan-PSVita",
     "rp": "https://github.com/Anezium/MikuPan-PSVita/releases/tag/v1.00-beta",
     "cl": "First public beta for the 25th anniversary of Fatal Frame. Native 960 × 544 rendering, optional gyro aiming, experimental 60 FPS and optional Japanese audio. Tested on PS Vita hardware. The Night 1 hall mirror can slow the game down in both modes. A full playthrough is still pending."
-  },
-  {
-    "id": "psp2xmb",
-    "tid": "PSP2XMB",
-    "n": "psp2xmb",
-    "d": "The XMB as your PS Vita's home screen. A taiHEN plugin for 3.65 Enso.",
-    "ld": "psp2xmb is a taiHEN plugin that turns the LiveArea home screen into a full PS3-style XMB: categories across, your games and apps down, the wave rolling behind it all. It runs inside SceShell itself, so it's always there when you press PS, and Sony's system still runs everything under it.",
-    "aids": [
-      "originalflava"
-    ],
-    "cid": "customization",
-    "sids": [
-      "bubbles",
-      "livearea",
-      "interface"
-    ],
-    "v": "0.3.2",
-    "vd": "2026-12-18",
-    "req": "Tested on PS Vita firmware 3.65 with Enso. If anything goes wrong, hold L while booting to skip plugins. Works nicely with NoLockScreen (ur0:tai/nolockscreen.suprx): wake the Vita and you land straight on the XMB.",
-    "sz": 197206,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Plugin",
-        "n": "psp2xmb.suprx",
-        "u": "https://github.com/originalflava/psp2xmb/releases/download/v0.3.2/psp2xmb.suprx",
-        "sz": 113272,
-        "xp": "ur0:tai/",
-        "sec": "*main",
-        "ln": "ur0:tai/psp2xmb.suprx",
-        "rq": true
-      },
-      {
-        "t": "Plugin",
-        "n": "psp2xmb.rco",
-        "u": "https://github.com/originalflava/psp2xmb/releases/download/v0.3.2/psp2xmb.rco",
-        "sz": 106474,
-        "xp": "ur0:data/psp2xmb/",
-        "sec": "none",
-        "rq": true
-      },
-      {
-        "t": "Data Files",
-        "n": "Icons and Sounds",
-        "u": "https://github.com/originalflava/psp2xmb/releases/download/v0.3.2/psp2xmb-data-v0.3.2.zip",
-        "sz": 67796,
-        "xp": "ur0:data/",
-        "ips": [
-          "psp2xmb/icons",
-          "psp2xmb/sounds"
-        ]
-      }
-    ],
-    "ic": "https://raw.githubusercontent.com/originalflava/psp2xmb/0651640d5bcc675ae263fdfc3331206ce6be8f08/22068.png",
-    "ss": [
-      "https://raw.githubusercontent.com/originalflava/psp2xmb/0651640d5bcc675ae263fdfc3331206ce6be8f08/docs/screenshots/xmb_game.png",
-      "https://raw.githubusercontent.com/originalflava/psp2xmb/0651640d5bcc675ae263fdfc3331206ce6be8f08/docs/screenshots/xmb_sunset.png"
-    ]
   },
   {
     "id": "shin-megami-tensei-digital-devil-saga-1",
