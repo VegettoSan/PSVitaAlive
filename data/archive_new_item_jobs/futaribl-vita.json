@@ -1,0 +1,56 @@
+{
+  "app_id": "futaribl-vita",
+  "identifier": "psvitaalive-futaribl-vita-bugp00003",
+  "source_url": "https://github.com/nahucirujano/futaribl-vita/releases/download/v1.0/MushihimesamaFutariBL_1.0.vpk",
+  "files": {
+    "futaribl-vita v1.0.vpk": {
+      "size": 26307369,
+      "md5": "560032e7df43bae47b1688522c983f46",
+      "sha256": "2e4db3be77e2aa0e25e15484982525d0db44eb0437913ed99f259f7a78588f29"
+    },
+    "icon0.png": {
+      "size": 15763,
+      "md5": "e13806546e2e75516574c86711841745",
+      "sha256": "f89dcf6d592fc08454c2a3e9eb128b6995ad8977e79245ce9e5b1fa4c31bb270"
+    },
+    "shot_01.png": {
+      "size": 179437,
+      "md5": "37c71b00ae25853693ba2edb867c494b",
+      "sha256": "eb7449b6fa942f0e9784e1abbbe3d6ab5cae1654311c676ebe0e78023ae58a4f"
+    },
+    "shot_02.png": {
+      "size": 274926,
+      "md5": "729339a68083e457f1d26760c7cbd394",
+      "sha256": "8bb835b1142fc9f5f24e9a45882ca9317a738853a1abbb5f2a4e162d8f5d4f55"
+    },
+    "SOURCES.txt": {
+      "size": 860,
+      "md5": "23bde874e3403983820f5167d853697f",
+      "sha256": "3acec49c629274f4aa83655a3d1c7711f60140a385f3c6df59b8c3297fdf6ce0"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/futaribl-vita/f89dcf6d592fc08454c2a3e9eb128b6995ad8977e79245ce9e5b1fa4c31bb270.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/futaribl-vita/eb7449b6fa942f0e9784e1abbbe3d6ab5cae1654311c676ebe0e78023ae58a4f.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/futaribl-vita/8bb835b1142fc9f5f24e9a45882ca9317a738853a1abbb5f2a4e162d8f5d4f55.png": "shot_02.png"
+  },
+  "attempted": [
+    "futaribl-vita v1.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-19T16:03:59+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "BUGP00003",
+    "name": "Mushihimesama Futari BL",
+    "search_title": "Mushihimesama Futari BL",
+    "version": "1.0",
+    "repo": "nahucirujano/futaribl-vita",
+    "tag": "v1.0",
+    "asset": "MushihimesamaFutariBL_1.0.vpk",
+    "url": "https://github.com/nahucirujano/futaribl-vita/releases/download/v1.0/MushihimesamaFutariBL_1.0.vpk",
+    "size": 26307369,
+    "sha256": "2e4db3be77e2aa0e25e15484982525d0db44eb0437913ed99f259f7a78588f29",
+    "creator": "nahucirujano"
+  }
+}
