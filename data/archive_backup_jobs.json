@@ -103,20 +103,6 @@
       "reconcile_checks": 0,
       "retry_uploads": 0,
       "last_checked_at": "2026-12-18T22:08:26+00:00"
-    },
-    "mushihimesama-futari-vita": {
-      "version": "1.03",
-      "source_url": "https://github.com/nahucirujano/futari-vita/releases/download/v1.03/MushihimesamaFutari_1.03.vpk",
-      "archive_identifier": "psvitaalive-mushihimesama-futari-vita",
-      "filename": "mushihimesama-futari-vita v1.03.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-19T01:52:19+00:00",
-      "size_bytes": 36857810,
-      "title_id": "BUGP00002",
-      "sha256": "fe99360311677ed005dd21e13659c284f6b291c2d898505c30e47b490e39f4fe",
-      "md5": "ddd2fddd475f960718ea88f8a0eab62b",
-      "reconcile_checks": 0,
-      "retry_uploads": 0
     }
   },
   "superseded": {
