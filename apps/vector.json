@@ -9,8 +9,8 @@
   ],
   "cid": "ports",
   "sids": [
-    "platformer",
     "arcade",
+    "platformer",
     "source-port"
   ],
   "v": "1.0",
@@ -18,12 +18,6 @@
   "req": "- kubridge.skprx\n- libshacccg.suprx\n- Game Data Files: Android (Vector 1.2.0 APK, prepared with make_game_data.py into ux0:data/vector/)\n- About 180 MB free on ux0:",
   "sz": 1138641,
   "st": "Verified",
-  "ic": "https://raw.githubusercontent.com/franciscoclou/vector-vita/v1.0/sce_sys/icon0.png",
-  "ss": [
-    "https://raw.githubusercontent.com/franciscoclou/vector-vita/v1.0/docs/shots/run.jpg",
-    "https://raw.githubusercontent.com/franciscoclou/vector-vita/v1.0/docs/shots/menu.jpg",
-    "https://raw.githubusercontent.com/franciscoclou/vector-vita/v1.0/docs/shots/controls.jpg"
-  ],
   "l": [
     {
       "t": "Download",
@@ -31,16 +25,6 @@
       "u": "https://github.com/franciscoclou/vector-vita/releases/download/v1.0/Vector.vpk",
       "sz": 1138641,
       "rec": true
-    },
-    {
-      "t": "Game Files",
-      "n": "Game Files",
-      "u": "https://archive.org/download/vector-full-data/vector-full-data.zip",
-      "sz": 0,
-      "xp": "ux0:data/",
-      "ips": [
-        "vector"
-      ]
     },
     {
       "t": "Official Website",
@@ -51,6 +35,23 @@
       "t": "Repository",
       "n": "Github",
       "u": "https://github.com/franciscoclou/vector-vita"
+    },
+    {
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/vector-full-data/vector-full-data.zip",
+      "sz": 260990566,
+      "xp": "ux0:data/",
+      "ips": [
+        "vector"
+      ]
     }
+  ],
+  "dr": 1,
+  "ic": "https://raw.githubusercontent.com/franciscoclou/vector-vita/v1.0/sce_sys/icon0.png",
+  "ss": [
+    "https://raw.githubusercontent.com/franciscoclou/vector-vita/v1.0/docs/shots/run.jpg",
+    "https://raw.githubusercontent.com/franciscoclou/vector-vita/v1.0/docs/shots/menu.jpg",
+    "https://raw.githubusercontent.com/franciscoclou/vector-vita/v1.0/docs/shots/controls.jpg"
   ]
 }
