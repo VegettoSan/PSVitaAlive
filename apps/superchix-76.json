@@ -23,6 +23,11 @@
       "u": "https://github.com/mctery/superchix76-vita/releases/download/v0.1-build2/SuperChix76.vpk",
       "sz": 4304738,
       "rec": true
+    },
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/mctery/superchix76-vita"
     }
   ]
 }
