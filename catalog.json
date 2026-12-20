@@ -245,6 +245,50 @@
     ]
   },
   {
+    "id": "fjones",
+    "tid": "FJNS00001",
+    "n": "Frankie Jones 3D",
+    "d": "Frankie Jones 3D",
+    "ld": "Frankie Jones 3D** is a first-person 3D game in 320x200 and 256 colors for MS-DOS, Windows, Linux (x86-64 and ARM64), macOS, FreeBSD, the web browser, Android, and the PSP, PS Vita and Nintendo 3DS, with a Doom-style BSP software renderer. The target machine is a 486DX with 8 MB of RAM and VLB graphics. In the code, files and executables it goes by the short name `fjones` (`FJONES.EXE` on DOS).",
+    "aids": [
+      "axelei"
+    ],
+    "cid": "networking",
+    "sids": [
+      "web-browser"
+    ],
+    "req": "- On the 3DS, sound needs the console's DSP firmware in sdmc:/3ds/dspfirm.cdc: without",
+    "st": "Archive",
+    "v": "0.6.1",
+    "vd": "2026-12-20",
+    "sz": 16988323,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fjones/c71856eb79d28a3af74747ec842e7d5530e42de6943fe221db0f2926cdd73007.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fjones/66528789d0b4b557c7f96c60e77fb8010e2faafa8c37e00f96a4343baae1d836.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fjones/b747c5113228a1cdce9f8bbdd5eeaa14ec9e4d92b5b162c806e373fe172749ce.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fjones/1d027c916feb3177525f743fd1986f429cbb3edffbcdd94a898a97d597e283cb.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fjones/ceb93604afa1ab1590242309e52fa62d4093f5ec09df7f89fa115bc4f734ef26.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fjones/9798c5b736c145264c693623b6835f58a129af105dc8561b6d376be7d59b3e44.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1485585661",
+    "su": "https://github.com/axelei/fjones",
+    "rp": "https://github.com/axelei/fjones/releases/tag/0.4.1",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/axelei/fjones"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/axelei/fjones/releases/download/0.6.1/fjones-0.6.1-vita.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "kotor",
     "tid": "KOTR00001",
     "n": "KOTOR",
@@ -353,6 +397,54 @@
     ]
   },
   {
+    "id": "nfs-most-wanted",
+    "tid": "NFSMWVITA",
+    "n": "NFS Most Wanted",
+    "d": "An unofficial port of Need for Speed: Most Wanted (PS2, Black Edition, SLUS-21351) to the PS Vita.",
+    "ld": "An unofficial port of Need for Speed: Most Wanted (PS2, Black Edition, SLUS-21351) to the PS Vita.\n\n- PsVitaAlive -",
+    "aids": [
+      "germanalvarez15"
+    ],
+    "cid": "ports",
+    "sids": [
+      "racing",
+      "source-port"
+    ],
+    "v": "1.7.1",
+    "vd": "2026-12-20",
+    "req": "- No Data",
+    "sz": 4802268,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/germanalvarez15/nfsmw-vita/releases/download/1.7.1/nfsmw.vpk",
+        "sz": 4802268,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files Fix",
+        "u": "https://archive.org/download/nfsmw-vita/Game%20Files%20Fix%20for%20PSVA.zip",
+        "sz": 1610612736,
+        "xp": "ux0:data/",
+        "ips": [
+          "nfsmw"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "Gihub",
+        "u": "https://github.com/germanalvarez15/nfsmw-vita"
+      }
+    ],
+    "ic": "https://archive.org/download/nfsmw-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/nfsmw-vita/shot0.png"
+    ]
+  },
+  {
     "id": "nfs-underground-2",
     "tid": "NFSU2VITA",
     "n": "NFS Underground 2",
@@ -410,6 +502,46 @@
     "ic": "https://archive.org/download/NFSUG2_VITA/icon0.png",
     "ss": [
       "https://archive.org/download/NFSUG2_VITA/shot0.png"
+    ]
+  },
+  {
+    "id": "nfs3",
+    "tid": "NFS300001",
+    "n": "Need for Speed III: Hot Pursuit",
+    "d": "Need for Speed III: Hot Pursuit native port for PS3, PS Vita and Windows (static recompilation; bring your own game)",
+    "ld": "A native port of **Need for Speed III: Hot Pursuit** (1998) with the community **Modern Patch v1.6.1**, for **PlayStation 3**, **PS Vita** and **Windows**. The game program is translated to C by this project's own static recompiler. It runs natively with its own renderer, sound and controls. There is no emulator and no Windows compatibility layer.",
+    "aids": [
+      "buyukcaglar"
+    ],
+    "cid": "ports",
+    "sids": [
+      "racing"
+    ],
+    "req": "- The downloads contain no game data. You need your own copy of the game (a PC disc) and the free\n- PS Vita: copy the same four to ux0:data/NFS3/GAME/.\n- NEEDS: a PS Vita or PlayStation TV with HENkaku/Enso and VitaShell, about 500 MB free on ux0:.\n- COPY THE GAME FILES (once)",
+    "st": "Archive",
+    "v": "1.3.7",
+    "vd": "2026-12-20",
+    "sz": 5086693,
+    "ic": "https://archive.org/download/psvitaalive-nfs3/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-nfs3/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1481446650",
+    "su": "https://github.com/Buyukcaglar/NFS3",
+    "rp": "https://github.com/Buyukcaglar/NFS3/releases/tag/v1.2",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Buyukcaglar/NFS3"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Buyukcaglar/NFS3/releases/download/v1.3.7/NFS3-v1.3.7-PSVita-nodata.vpk",
+        "rec": true
+      }
     ]
   },
   {
@@ -697,6 +829,46 @@
       "https://raw.githubusercontent.com/mctery/superchix76-vita/main/psvitaalive/media/cop-chase.png",
       "https://raw.githubusercontent.com/mctery/superchix76-vita/main/psvitaalive/media/amazon.png",
       "https://raw.githubusercontent.com/mctery/superchix76-vita/main/psvitaalive/media/england.png"
+    ]
+  },
+  {
+    "id": "towers-rebuilt-vita",
+    "tid": "LOTR00002",
+    "n": "The Towers Rebuilt",
+    "d": "Unofficial readable C rewrite of LOTR: The Two Towers, ported to the PS Vita from XBOX",
+    "ld": "An unofficial, non-commercial port of *The Lord of the Rings: The Two Towers* (2002) to the PS Vita**. The game's code has been rewritten by hand as readable C, function by function, using the PS2 and Xbox releases as references. The Vita runs the rewritten game natively, with its own renderer, sound mixer and controls. It is not an emulator, and it is not a recompilation.",
+    "aids": [
+      "maxxieheart"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- This download contains no game data. You need your own copy of the game (USA retail; the Xbox disc, and the PS2 disc for the Vita's button pictures) and the steps in the README (https://github.com/maxxieheart/towers-rebuilt-vita#download) to extract it and copy it to your Vita.\n- A trophy pack with 22 trophies and its own icons (needs the NoTrpDrm plugin)\n- No game data and no original code are in this repository. You need your own, legally\n- videos and texts from files you extract from your own disc. Please don't ask for game files\n- with its own icons: still no game data. You still need your own discs and the steps below,\n- Install the downloaded LOTR.vpk and copy for-vita\\lotr into ux0:data (step 3 below).\n- To install it, add CapUnlocker.skprx under KERNEL in ur0:tai/config.txt and reboot.\n- Copy for-vita\\LOTR.vpk to ux0: and the folder for-vita\\lotr into ux0:data.\n- In VitaShell, highlight ux0:LOTR.vpk, press CROSS and choose Install.",
+    "st": "Archive",
+    "v": "1.9",
+    "vd": "2026-12-20",
+    "sz": 9344170,
+    "ic": "https://archive.org/download/psvitaalive-towers-rebuilt-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-towers-rebuilt-vita/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1485837702",
+    "su": "https://github.com/maxxieheart/towers-rebuilt-vita",
+    "rp": "https://github.com/maxxieheart/towers-rebuilt-vita/releases/tag/v1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/maxxieheart/towers-rebuilt-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/maxxieheart/towers-rebuilt-vita/releases/download/v1.9/LOTR.vpk",
+        "rec": true
+      }
     ]
   },
   {
@@ -1833,46 +2005,6 @@
     ]
   },
   {
-    "id": "nfs3",
-    "tid": "NFS300001",
-    "n": "Need for Speed III: Hot Pursuit",
-    "d": "Need for Speed III: Hot Pursuit native port for PS3, PS Vita and Windows (static recompilation; bring your own game)",
-    "ld": "A native port of **Need for Speed III: Hot Pursuit** (1998) with the community **Modern Patch v1.6.1**, for **PlayStation 3**, **PS Vita** and **Windows**. The game program is translated to C by this project's own static recompiler. It runs natively with its own renderer, sound and controls. There is no emulator and no Windows compatibility layer.",
-    "aids": [
-      "buyukcaglar"
-    ],
-    "cid": "ports",
-    "sids": [
-      "racing"
-    ],
-    "req": "- The downloads contain no game data. You need your own copy of the game (a PC disc) and the free\n- PS Vita: copy the same four to ux0:data/NFS3/GAME/.\n- NEEDS: a PS Vita or PlayStation TV with HENkaku/Enso and VitaShell, about 500 MB free on ux0:.\n- COPY THE GAME FILES (once)",
-    "st": "Archive",
-    "v": "1.3.6",
-    "vd": "2026-12-18",
-    "sz": 5078040,
-    "ic": "https://archive.org/download/psvitaalive-nfs3/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-nfs3/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1481446650",
-    "su": "https://github.com/Buyukcaglar/NFS3",
-    "rp": "https://github.com/Buyukcaglar/NFS3/releases/tag/v1.2",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/Buyukcaglar/NFS3"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-nfs3/nfs3%20v1.3.6.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
     "id": "pijava-vita",
     "tid": "PJAV00001",
     "n": "Pi Java Vita",
@@ -1992,50 +2124,6 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-atlas-vita/atlas-vita%20v1.0.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
-    "id": "fjones",
-    "tid": "FJNS00001",
-    "n": "Frankie Jones 3D",
-    "d": "Frankie Jones 3D",
-    "ld": "Frankie Jones 3D** is a first-person 3D game in 320x200 and 256 colors for MS-DOS, Windows, Linux (x86-64 and ARM64), macOS, FreeBSD, the web browser, Android, and the PSP, PS Vita and Nintendo 3DS, with a Doom-style BSP software renderer. The target machine is a 486DX with 8 MB of RAM and VLB graphics. In the code, files and executables it goes by the short name `fjones` (`FJONES.EXE` on DOS).",
-    "aids": [
-      "axelei"
-    ],
-    "cid": "networking",
-    "sids": [
-      "web-browser"
-    ],
-    "req": "- On the 3DS, sound needs the console's DSP firmware in sdmc:/3ds/dspfirm.cdc: without",
-    "st": "Archive",
-    "v": "0.5.0",
-    "vd": "2026-12-17",
-    "sz": 16673292,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fjones/c71856eb79d28a3af74747ec842e7d5530e42de6943fe221db0f2926cdd73007.png",
-    "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fjones/66528789d0b4b557c7f96c60e77fb8010e2faafa8c37e00f96a4343baae1d836.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fjones/b747c5113228a1cdce9f8bbdd5eeaa14ec9e4d92b5b162c806e373fe172749ce.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fjones/1d027c916feb3177525f743fd1986f429cbb3edffbcdd94a898a97d597e283cb.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fjones/ceb93604afa1ab1590242309e52fa62d4093f5ec09df7f89fa115bc4f734ef26.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fjones/9798c5b736c145264c693623b6835f58a129af105dc8561b6d376be7d59b3e44.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1485585661",
-    "su": "https://github.com/axelei/fjones",
-    "rp": "https://github.com/axelei/fjones/releases/tag/0.4.1",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/axelei/fjones"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://github.com/axelei/fjones/releases/download/0.5.0/fjones-0.5.0-vita.vpk",
         "rec": true
       }
     ]
@@ -3027,46 +3115,6 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://github.com/liujianhang0712-afk/the-cat-lady-psvita/releases/download/v0.2/TheCatLady.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
-    "id": "towers-rebuilt-vita",
-    "tid": "LOTR00002",
-    "n": "The Towers Rebuilt",
-    "d": "Unofficial readable C rewrite of LOTR: The Two Towers, ported to the PS Vita from XBOX",
-    "ld": "An unofficial, non-commercial port of *The Lord of the Rings: The Two Towers* (2002) to the PS Vita**. The game's code has been rewritten by hand as readable C, function by function, using the PS2 and Xbox releases as references. The Vita runs the rewritten game natively, with its own renderer, sound mixer and controls. It is not an emulator, and it is not a recompilation.",
-    "aids": [
-      "maxxieheart"
-    ],
-    "cid": "ports",
-    "sids": [
-      "other"
-    ],
-    "req": "- This download contains no game data. You need your own copy of the game (USA retail; the Xbox disc, and the PS2 disc for the Vita's button pictures) and the steps in the README (https://github.com/maxxieheart/towers-rebuilt-vita#download) to extract it and copy it to your Vita.\n- A trophy pack with 22 trophies and its own icons (needs the NoTrpDrm plugin)\n- No game data and no original code are in this repository. You need your own, legally\n- videos and texts from files you extract from your own disc. Please don't ask for game files\n- with its own icons: still no game data. You still need your own discs and the steps below,\n- Install the downloaded LOTR.vpk and copy for-vita\\lotr into ux0:data (step 3 below).\n- To install it, add CapUnlocker.skprx under KERNEL in ur0:tai/config.txt and reboot.\n- Copy for-vita\\LOTR.vpk to ux0: and the folder for-vita\\lotr into ux0:data.\n- In VitaShell, highlight ux0:LOTR.vpk, press CROSS and choose Install.",
-    "st": "Archive",
-    "v": "1.8",
-    "vd": "2026-12-16",
-    "sz": 9343484,
-    "ic": "https://archive.org/download/psvitaalive-towers-rebuilt-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-towers-rebuilt-vita/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1485837702",
-    "su": "https://github.com/maxxieheart/towers-rebuilt-vita",
-    "rp": "https://github.com/maxxieheart/towers-rebuilt-vita/releases/tag/v1.0",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/maxxieheart/towers-rebuilt-vita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-towers-rebuilt-vita/towers-rebuilt-vita%20v1.8.vpk",
         "rec": true
       }
     ]
@@ -6591,54 +6639,6 @@
         "u": "https://github.com/dadcapgamer/Mixtape/releases/download/v0.9.2/Mixtape.vpk",
         "rec": true
       }
-    ]
-  },
-  {
-    "id": "nfs-most-wanted",
-    "tid": "NFSMWVITA",
-    "n": "NFS Most Wanted",
-    "d": "An unofficial port of Need for Speed: Most Wanted (PS2, Black Edition, SLUS-21351) to the PS Vita.",
-    "ld": "An unofficial port of Need for Speed: Most Wanted (PS2, Black Edition, SLUS-21351) to the PS Vita.\n\n- PsVitaAlive -",
-    "aids": [
-      "germanalvarez15"
-    ],
-    "cid": "ports",
-    "sids": [
-      "racing",
-      "source-port"
-    ],
-    "v": "1.7.1-beta1",
-    "vd": "2026-12-09",
-    "req": "- No Data",
-    "sz": 4802268,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/nfsmw-vita/nfs-most-wanted%20v1.7.1-beta1.vpk",
-        "sz": 4802268,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files Fix",
-        "u": "https://archive.org/download/nfsmw-vita/Game%20Files%20Fix%20for%20PSVA.zip",
-        "sz": 1610612736,
-        "xp": "ux0:data/",
-        "ips": [
-          "nfsmw"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "Gihub",
-        "u": "https://github.com/germanalvarez15/nfsmw-vita"
-      }
-    ],
-    "ic": "https://archive.org/download/nfsmw-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/nfsmw-vita/shot0.png"
     ]
   },
   {
