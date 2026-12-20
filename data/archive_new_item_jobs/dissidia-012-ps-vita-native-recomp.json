@@ -1,0 +1,56 @@
+{
+  "app_id": "dissidia-012-ps-vita-native-recomp",
+  "identifier": "psvitaalive-dissidia-012-ps-vita-native-recomp-diss00012",
+  "source_url": "https://github.com/masterrite/Dissidia-012-PS-Vita-Native-Recomp/releases/download/dev-build-296/D012Native.vpk",
+  "files": {
+    "dissidia-012-ps-vita-native-recomp dev-build-296--2c1bd8d94a96497376bd6365.vpk": {
+      "size": 24136127,
+      "md5": "7cb17e2218215bf408bb27a248dac380",
+      "sha256": "fb8626df1174d2340660858ec19253f53f333b08b32ed8633d8563d578b28157"
+    },
+    "icon0.png": {
+      "size": 10961,
+      "md5": "610ff6fcd9f24525f3a87d65cb191c00",
+      "sha256": "f4ec794bd66191e25ff596b6e1da0593ada1d790a224eb018eaab9c30e074ef3"
+    },
+    "shot_01.png": {
+      "size": 242146,
+      "md5": "21924185c3541ad2c9d966eac962c1d1",
+      "sha256": "c5174f301ecf705f4b6fd54c7c3aa1f01af8a4f5b10e3a4294d021a76e87409f"
+    },
+    "shot_02.png": {
+      "size": 234085,
+      "md5": "19c565f39889de8f8eea58aeda8a27f6",
+      "sha256": "32d9462392aad6e32823bed35bce7cd85c814a37ec8a536df1d0ba203555ff71"
+    },
+    "SOURCES.txt": {
+      "size": 986,
+      "md5": "7f7c6f64a552d5c05af4e4035950e6d7",
+      "sha256": "b1020758210175a097eac829e1896ae95d31eae8db12d504d2303c337504b180"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dissidia-012-ps-vita-native-recomp/f4ec794bd66191e25ff596b6e1da0593ada1d790a224eb018eaab9c30e074ef3.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dissidia-012-ps-vita-native-recomp/c5174f301ecf705f4b6fd54c7c3aa1f01af8a4f5b10e3a4294d021a76e87409f.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dissidia-012-ps-vita-native-recomp/32d9462392aad6e32823bed35bce7cd85c814a37ec8a536df1d0ba203555ff71.png": "shot_02.png"
+  },
+  "attempted": [
+    "dissidia-012-ps-vita-native-recomp dev-build-296--2c1bd8d94a96497376bd6365.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-20T19:25:05+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "DISS00012",
+    "name": "Dissidia 012 Native",
+    "search_title": "Dissidia 012 Native",
+    "version": "dev-build-296",
+    "repo": "masterrite/Dissidia-012-PS-Vita-Native-Recomp",
+    "tag": "dev-build-296",
+    "asset": "D012Native.vpk",
+    "url": "https://github.com/masterrite/Dissidia-012-PS-Vita-Native-Recomp/releases/download/dev-build-296/D012Native.vpk",
+    "size": 24136127,
+    "sha256": "fb8626df1174d2340660858ec19253f53f333b08b32ed8633d8563d578b28157",
+    "creator": "masterrite"
+  }
+}
