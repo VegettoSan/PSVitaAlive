@@ -72,6 +72,41 @@
     ]
   },
   {
+    "id": "engstrom",
+    "tid": "ENGS00001",
+    "n": "Engstrom",
+    "d": "A reimplementation of the PC racing game Juiced.",
+    "ld": "Race and tune street cars using the original PC game data, which is not included.",
+    "aids": [
+      "fthdgn-gh"
+    ],
+    "cid": "ports",
+    "sids": [
+      "racing",
+      "source-port"
+    ],
+    "req": "Requires your own PC copy of Juiced and libshacccg.suprx in ur0:data/. Copy the contents of the PC installation to ux0:data/Engstrom/.",
+    "st": "Verified",
+    "v": "0.2.4",
+    "vd": "2026-12-20",
+    "sz": 8737844,
+    "ic": "https://archive.org/download/psvitaalive-engstrom/icon0.png",
+    "su": "https://github.com/fthdgn-gh/Engstrom",
+    "rp": "https://github.com/fthdgn-gh/Engstrom/releases/tag/v0.1.1",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/fthdgn-gh/Engstrom/releases/download/v0.2.4/engstrom-0.2.4-vita.vpk",
+        "sz": 8737844,
+        "rec": true
+      }
+    ],
+    "ss": [
+      "https://archive.org/download/psvitaalive-engstrom/icon0.png"
+    ]
+  },
+  {
     "id": "kotor",
     "tid": "KOTR00001",
     "n": "KOTOR",
@@ -418,6 +453,47 @@
     ]
   },
   {
+    "id": "vita-nfsu2",
+    "tid": "NFSU20001",
+    "n": "NFS Underground 2",
+    "d": "Native PS Vita port of Need for Speed Underground 2.",
+    "ld": "A native PlayStation Vita port of **Need for Speed Underground 2**, rebuilt in C and runs the PC game's own data on the console. That covers the city, cars, menus, HUD, speech, music and movies.",
+    "aids": [
+      "elmnt22"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- No game data is included. You need your own copy of NFSU2 for PC, patched to v1.2. For the World Expansion and the add-on cars, you also need your own PC copy of Need for Speed Most Wanted (2005) and/or Need for Speed Carbon. This project is not affiliated with or endorsed by Electronic Arts.\n- your game files and puts them on the Vita. You can also copy them yourself.\n- it checks your game files, then sends only the ones the Vita needs over\n- Checks your game files. Every file the Vita needs is compared with the\n- Put It on Your Vita. Leave Game files too ticked the first time\n- and connect the Vita. Click Copy to Memory Card... and pick the\n- Send to Vita or Copy to Memory Card.... Files already there are\n- HENkaku / Ensō by TheFloW and contributors. Players need them to run",
+    "st": "Archive",
+    "v": "0.3.2-alpha",
+    "vd": "2026-12-20",
+    "sz": 5312721,
+    "ic": "https://archive.org/download/psvitaalive-vita-nfsu2/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-vita-nfsu2/shot_01.png",
+      "https://archive.org/download/psvitaalive-vita-nfsu2/shot_02.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1451442664",
+    "su": "https://github.com/elmnt22/vita-nfsu2",
+    "rp": "https://github.com/elmnt22/vita-nfsu2/releases/tag/v0.3.1-alpha",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/elmnt22/vita-nfsu2"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/elmnt22/vita-nfsu2/releases/download/v0.3.2-alpha/NFSU2Vita.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "modernflow",
     "tid": "MODFLWC01",
     "n": "ModernFlow",
@@ -586,41 +662,6 @@
         "u": "https://archive.org/download/psvitaalive-bully-vitamodmenu-bmmi00001/bully-vitamodmenu%20v1.6.vpk",
         "rec": true
       }
-    ]
-  },
-  {
-    "id": "engstrom",
-    "tid": "ENGS00001",
-    "n": "Engstrom",
-    "d": "A reimplementation of the PC racing game Juiced.",
-    "ld": "Race and tune street cars using the original PC game data, which is not included.",
-    "aids": [
-      "fthdgn-gh"
-    ],
-    "cid": "ports",
-    "sids": [
-      "racing",
-      "source-port"
-    ],
-    "req": "Requires your own PC copy of Juiced and libshacccg.suprx in ur0:data/. Copy the contents of the PC installation to ux0:data/Engstrom/.",
-    "st": "Verified",
-    "v": "0.2.2",
-    "vd": "2026-12-19",
-    "sz": 8726703,
-    "ic": "https://archive.org/download/psvitaalive-engstrom/icon0.png",
-    "su": "https://github.com/fthdgn-gh/Engstrom",
-    "rp": "https://github.com/fthdgn-gh/Engstrom/releases/tag/v0.1.1",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-engstrom/engstrom%20v0.2.2.vpk",
-        "sz": 8726703,
-        "rec": true
-      }
-    ],
-    "ss": [
-      "https://archive.org/download/psvitaalive-engstrom/icon0.png"
     ]
   },
   {
@@ -10440,47 +10481,6 @@
     "si": "gh:1460036012",
     "su": "https://github.com/federicopellegrino994/lotr-two-towers-vita",
     "rp": "https://github.com/federicopellegrino994/lotr-two-towers-vita/releases/tag/v0.3"
-  },
-  {
-    "id": "vita-nfsu2",
-    "tid": "NFSU20001",
-    "n": "NFS Underground 2",
-    "d": "Native PS Vita port of Need for Speed Underground 2.",
-    "ld": "A native PlayStation Vita port of **Need for Speed Underground 2**, rebuilt in C and runs the PC game's own data on the console. That covers the city, cars, menus, HUD, speech, music and movies.",
-    "aids": [
-      "elmnt22"
-    ],
-    "cid": "ports",
-    "sids": [
-      "other"
-    ],
-    "req": "- No game data is included. You need your own copy of NFSU2 for PC, patched to v1.2. For the World Expansion and the add-on cars, you also need your own PC copy of Need for Speed Most Wanted (2005) and/or Need for Speed Carbon. This project is not affiliated with or endorsed by Electronic Arts.\n- your game files and puts them on the Vita. You can also copy them yourself.\n- it checks your game files, then sends only the ones the Vita needs over\n- Checks your game files. Every file the Vita needs is compared with the\n- Put It on Your Vita. Leave Game files too ticked the first time\n- and connect the Vita. Click Copy to Memory Card... and pick the\n- Send to Vita or Copy to Memory Card.... Files already there are\n- HENkaku / Ensō by TheFloW and contributors. Players need them to run",
-    "st": "Archive",
-    "v": "0.3.1-alpha",
-    "vd": "2026-12-01",
-    "sz": 5226855,
-    "ic": "https://archive.org/download/psvitaalive-vita-nfsu2/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-vita-nfsu2/shot_01.png",
-      "https://archive.org/download/psvitaalive-vita-nfsu2/shot_02.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1451442664",
-    "su": "https://github.com/elmnt22/vita-nfsu2",
-    "rp": "https://github.com/elmnt22/vita-nfsu2/releases/tag/v0.3.1-alpha",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/elmnt22/vita-nfsu2"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-vita-nfsu2/vita-nfsu2%20v0.3.1-alpha.vpk",
-        "rec": true
-      }
-    ]
   },
   {
     "id": "block-breaker-deluxe-2-ios-vita",
