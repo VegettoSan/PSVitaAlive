@@ -35,7 +35,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/waddlevita/8b476c4b9d3fbdc2fe983546a0338e29178ac826ef0075e46c8c50c922c4f349.png": "shot_02.png"
   },
   "attempted": [
-    "waddlevita v0.2.0.vpk"
+    "waddlevita v0.2.0.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-20T01:59:15+00:00",
