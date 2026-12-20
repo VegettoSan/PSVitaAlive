@@ -36,7 +36,8 @@
   },
   "attempted": [
     "dissidia-012-ps-vita-native-recomp dev-build-296--2c1bd8d94a96497376bd6365.vpk",
-    "icon0.png"
+    "icon0.png",
+    "shot_01.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-20T19:25:05+00:00",
