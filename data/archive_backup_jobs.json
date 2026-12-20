@@ -40,11 +40,11 @@
       "title_id": "NFSCVITA0",
       "sha256": "b56ff4695c7f14caf181c897224fbcca5b70dad0ea6b963a32dde735e89945ee",
       "md5": "5b669c028b1c8175d84b44ccbc4782a3",
-      "reconcile_checks": 3,
-      "retry_uploads": 0,
-      "last_checked_at": "2026-12-20T14:31:51+00:00",
-      "recovery_status": "RETRY_READY",
-      "recovery_detail": "Manifest and public URL still absent after spaced checks; identical source bytes may be retried in a later upload slot"
+      "reconcile_checks": 0,
+      "retry_uploads": 1,
+      "last_checked_at": "2026-12-20T16:27:11+00:00",
+      "recovery_status": "VERIFYING",
+      "recovery_detail": "Identical checkpoint bytes re-uploaded after spaced absence checks"
     },
     "kotor": {
       "version": "0.5.4",
@@ -88,7 +88,8 @@
       "sha256": "04c8108f4ab90b75eb194082b8318061e350748db99c67e5997d8b5e5eafbc28",
       "md5": "f2ccd9c377da14f6e5a60c2a48826985",
       "reconcile_checks": 0,
-      "retry_uploads": 0
+      "retry_uploads": 0,
+      "last_checked_at": "2026-12-20T16:26:51+00:00"
     }
   },
   "superseded": {
@@ -263,6 +264,14 @@
       "source_url": "https://github.com/Swisha33/NFSCVita/releases/download/v0.8.6/NFSCVita.vpk",
       "queued_at": "2026-12-19T23:59:04+00:00",
       "last_deferred_at": "2026-12-20T14:31:51+00:00",
+      "last_status": "VERIFYING"
+    },
+    {
+      "app_id": "engstrom",
+      "version": "0.2.4",
+      "source_url": "https://github.com/fthdgn-gh/Engstrom/releases/download/v0.2.4/engstrom-0.2.4-vita.vpk",
+      "queued_at": "2026-12-20T16:26:51+00:00",
+      "last_deferred_at": "2026-12-20T16:26:51+00:00",
       "last_status": "VERIFYING"
     }
   ]
