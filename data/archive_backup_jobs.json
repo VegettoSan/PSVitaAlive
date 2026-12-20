@@ -221,14 +221,6 @@
   },
   "deferred": [
     {
-      "app_id": "super-mario-galaxy",
-      "version": "3.2.2",
-      "source_url": "https://github.com/CBOC-Vita-Lab/galaxy-vita/releases/download/v3.2.2/Galaxy-Vita.vpk",
-      "queued_at": "2026-12-19T17:09:37+00:00",
-      "last_deferred_at": "2026-12-20T05:41:44+00:00",
-      "last_status": "VERIFYING"
-    },
-    {
       "app_id": "vitatrophy",
       "version": "0.3.0",
       "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
