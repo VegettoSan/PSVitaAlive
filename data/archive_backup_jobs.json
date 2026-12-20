@@ -254,14 +254,6 @@
   },
   "deferred": [
     {
-      "app_id": "nfs-carbon",
-      "version": "0.8.7",
-      "source_url": "https://github.com/Swisha33/NFSCVita/releases/download/v0.8.7/NFSCVita.vpk",
-      "queued_at": "2026-12-19T23:59:04+00:00",
-      "last_deferred_at": "2026-12-20T17:25:03+00:00",
-      "last_status": "VERIFYING"
-    },
-    {
       "app_id": "nfs-most-wanted",
       "version": "1.7.1",
       "source_url": "https://github.com/germanalvarez15/nfsmw-vita/releases/download/1.7.1/nfsmw.vpk",
