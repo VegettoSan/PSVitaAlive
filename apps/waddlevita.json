@@ -1,0 +1,41 @@
+{
+  "id": "waddlevita",
+  "tid": "WADDLEVIT",
+  "n": "WaddleVita",
+  "d": "Waddle Around on The Vita!",
+  "ld": "Play Club Penguin on a PS Vita, from your own PC server.",
+  "aids": [
+    "holoflix"
+  ],
+  "cid": "utilities",
+  "sids": [
+    "installer"
+  ],
+  "req": "- Download WaddleVita-0.2.0.zip (about 10 MB). It holds the Vita app, the PC server helper, the offline pack tool and the documents. It does not hold any Club Penguin game files: you bring your own Waddle Forever (https://github.com/nhaar/Waddle-Forever) install.\n- Do I have to move files around? No. Install Waddle Forever normally, start it once so it downloads its game files, close it, and\n- run the WaddleVita start script. The script finds Waddle Forever where the installer put it and uses its server and game files in place;\n- A PS Vita or PS TV with HENkaku / Ensō and VitaShell (to install a VPK). \"Enable Unsafe Homebrew\" is not needed.\n- Copy WaddleVita.vpk to the Vita (USB, FTP with VitaShell, or Wi-Fi) and install it with VitaShell.\n- The first start downloads the game from your PC, so it takes a little while. Later starts are faster: the Vita keeps a copy on its memory card.\n- You need a PC with Waddle Forever installed and started once (so it has downloaded its game files), the Vita with WaddleVita installed (see Install above),\n- Make the folder ux0:data/WaddleVita/offline/ if it is not there and copy offline.pack into it, so the full path is ux0:data/WaddleVita/offline/offline.pack.",
+  "st": "Archive",
+  "v": "0.2.0",
+  "vd": "2026-10-17",
+  "sz": 10449696,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/waddlevita/4b2375de01c33a6381036ef90cc735f2d2cfc9f7ec1b73792fa2e24904e6a0b1.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/waddlevita/d6bb562b98ea32a16efbe375bdbfa7d5841fac67668828869fa22dd2556a6992.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/waddlevita/8b476c4b9d3fbdc2fe983546a0338e29178ac826ef0075e46c8c50c922c4f349.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1423516200",
+  "su": "https://github.com/HoloFlix/WaddleVita",
+  "rp": "https://github.com/HoloFlix/WaddleVita/releases/tag/0.2.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/HoloFlix/WaddleVita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/HoloFlix/WaddleVita/releases/download/0.2.0/WaddleVita.vpk",
+      "rec": true
+    }
+  ]
+}
