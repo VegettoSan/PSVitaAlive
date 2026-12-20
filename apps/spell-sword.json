@@ -1,0 +1,45 @@
+{
+  "id": "spell-sword",
+  "tid": "SPELL0110",
+  "n": "Spell Sword",
+  "d": "Unofficial PS Vita port of Spell Sword, a pixel-art action platformer featuring arena combat, magic swords, missions and Endless mode.",
+  "ld": "Spell Sword is a pixel-art action platformer featuring fast-paced arena combat, magic swords, missions and Endless mode.\n\nThis unofficial PS Vita port by Boggy features native physical controls, controller-friendly menus, audio and performance improvements, working shop and saves, optional cheats and debug logging.\n\nOriginal game files are not included. Users must supply their own legally obtained Spell Sword 1.0.5 armeabi APK and prepare the required data using the instructions on GitHub. Tested on real PS Vita hardware.\n\nThe port is open source under GPL-3.0-only. Original game assets retain their respective copyrights.",
+  "aids": [
+    "enzobognar"
+  ],
+  "cid": "ports",
+  "sids": [
+    "action",
+    "platformer",
+    "engine-port"
+  ],
+  "v": "1.0.0",
+  "vd": "2026-12-20",
+  "req": "Modded PS Vita with kubridge and libshacccg.suprx installed.\n\nA legally obtained Spell Sword 1.0.5 armeabi APK, Python 3.8+ and FFmpeg are required for manual data preparation. See the GitHub README.\n\nAt least 300 MB of free storage is recommended for installation.",
+  "sz": 833253,
+  "st": "Verified",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/EnzoBognar/SpellSword-Vita/releases/download/v1.0.0/Spell-Sword-1.0.0.vpk",
+      "sz": 833253,
+      "rec": true
+    },
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/EnzoBognar/SpellSword-Vita"
+    },
+    {
+      "t": "Issues",
+      "n": "Bug Reports",
+      "u": "https://github.com/EnzoBognar/SpellSword-Vita/issues"
+    }
+  ],
+  "ic": "https://raw.githubusercontent.com/EnzoBognar/SpellSword-Vita/main/sce_sys/icon0.png",
+  "sn": "GitHub",
+  "su": "https://github.com/EnzoBognar/SpellSword-Vita",
+  "rp": "https://github.com/EnzoBognar/SpellSword-Vita/releases/tag/v1.0.0",
+  "cl": "First stable PS Vita release. Native controls, controller-friendly menus, missions and Endless mode, audio and performance improvements, working shop, saves, optional cheats and debug logging."
+}

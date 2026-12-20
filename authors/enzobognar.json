@@ -1,0 +1,20 @@
+{
+  "id": "enzobognar",
+  "n": "Boggy",
+  "av": "https://avatars.githubusercontent.com/u/110871103?v=4",
+  "b": "Homebrew Developer",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "Project repository",
+      "u": "https://github.com/EnzoBognar/SpellSword-Vita",
+      "rec": true
+    },
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/EnzoBognar",
+      "rec": false
+    }
+  ]
+}
