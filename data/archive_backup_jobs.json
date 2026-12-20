@@ -75,20 +75,6 @@
       "reconcile_checks": 0,
       "retry_uploads": 0,
       "last_checked_at": "2026-12-20T12:15:26+00:00"
-    },
-    "vita-nfsu2": {
-      "version": "0.3.2-alpha",
-      "source_url": "https://github.com/elmnt22/vita-nfsu2/releases/download/v0.3.2-alpha/NFSU2Vita.vpk",
-      "archive_identifier": "psvitaalive-vita-nfsu2",
-      "filename": "vita-nfsu2 v0.3.2-alpha.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-20T16:23:53+00:00",
-      "size_bytes": 5312721,
-      "title_id": "NFSU20001",
-      "sha256": "f1a1bc8911bb2fabd5d0db008b49ca770d018310ee2336965666fc5663af8248",
-      "md5": "557709dffdb86397b9b5e4cb54315bf3",
-      "reconcile_checks": 0,
-      "retry_uploads": 0
     }
   },
   "superseded": {
