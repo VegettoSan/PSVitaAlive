@@ -1,0 +1,56 @@
+{
+  "app_id": "block-puzzle-torture",
+  "identifier": "psvitaalive-block-puzzle-torture-blkpuzpac",
+  "source_url": "https://github.com/pacmanics/Block-Puzzle-Torture-PSVita/releases/download/v1.0.0/block-puzzle-torture-vita-v1.0.0.vpk",
+  "files": {
+    "block-puzzle-torture v1.0.0.vpk": {
+      "size": 23865037,
+      "md5": "d142d5af33a192e4ff2b8ee6a5bae3f4",
+      "sha256": "a6fb4e54740a9d6572e0b437c37cfe1b4f5b855b014d6a78f3383d209f8fafe4"
+    },
+    "shot_01.png": {
+      "size": 398452,
+      "md5": "41a4d136296b3bc4df468eb61829d2e3",
+      "sha256": "cd61109b70de080fee3c0c28770ce6c807780f056e357a5abdbaec8441e366c4"
+    },
+    "shot_02.png": {
+      "size": 546213,
+      "md5": "44b2c61b5331497eb4ebb19c2859c4ac",
+      "sha256": "0a9c7816f694fb7a1de75964fda244531e3ef6e09a86acc8c28297ae13de3db1"
+    },
+    "shot_03.png": {
+      "size": 140086,
+      "md5": "b578ba176fb92d06d2d5415378814c9f",
+      "sha256": "dbe3885d87a7e432f399b73896b5905afd7a034382a929e20af5bb73cc63de0a"
+    },
+    "SOURCES.txt": {
+      "size": 894,
+      "md5": "39b655d1ec281dd49f1d02f549031364",
+      "sha256": "cf570e15779069608ec03096adb54d32dbdd84042f23f659a4dd25d37b9ee5e2"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/pacmanics/Block-Puzzle-Torture-PSVita/v1.0.0/docs/screenshots/level3.png": "shot_01.png",
+    "https://raw.githubusercontent.com/pacmanics/Block-Puzzle-Torture-PSVita/v1.0.0/docs/screenshots/bin-hint.png": "shot_02.png",
+    "https://raw.githubusercontent.com/pacmanics/Block-Puzzle-Torture-PSVita/v1.0.0/docs/screenshots/vita-menu.png": "shot_03.png"
+  },
+  "attempted": [
+    "block-puzzle-torture v1.0.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-20T17:26:46+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "BLKPUZPAC",
+    "name": "Block Puzzle Torture",
+    "search_title": "Block Puzzle Torture",
+    "version": "1.0.0",
+    "repo": "pacmanics/Block-Puzzle-Torture-PSVita",
+    "tag": "v1.0.0",
+    "asset": "block-puzzle-torture-vita-v1.0.0.vpk",
+    "url": "https://github.com/pacmanics/Block-Puzzle-Torture-PSVita/releases/download/v1.0.0/block-puzzle-torture-vita-v1.0.0.vpk",
+    "size": 23865037,
+    "sha256": "a6fb4e54740a9d6572e0b437c37cfe1b4f5b855b014d6a78f3383d209f8fafe4",
+    "creator": "PacmanicS"
+  }
+}
