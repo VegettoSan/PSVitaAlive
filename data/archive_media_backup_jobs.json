@@ -158,6 +158,14 @@
       "source_url": "https://raw.githubusercontent.com/greencalxtal/crashwoc-vita/v0.3.1-beta/docs/images/hub.jpg",
       "sha256": "3af5152e8819677adbe76baebba051b20cae77d928bab8b071cb942215cccfac",
       "completed_at": "2026-12-16T22:20:10+00:00"
+    },
+    "2ea1ab1b2b2347093d87232e40ca0483dc59c40137a2da195a4bed60171ff952": {
+      "app_id": "modernflow",
+      "identifier": "psvitaalive-modernflow",
+      "filename": "icon0.png",
+      "source_url": "https://raw.githubusercontent.com/Eurycake/Modernflow/main/assets/sce_sys/icon0.png",
+      "sha256": "f0a2d1fc944393b1deee29dc5f53b72efac3820459d9903b30a38e2cab1215e5",
+      "completed_at": "2026-12-20T22:14:36+00:00"
     }
   }
 }
