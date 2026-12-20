@@ -35,7 +35,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nfs4/a22aa303b5935832368167f9e5aadac197aff9e47fc6c084669bf2ce998e5aff.png": "shot_02.png"
   },
   "attempted": [
-    "nfs4 v1.0.vpk"
+    "nfs4 v1.0.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-20T23:33:38+00:00",
