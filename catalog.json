@@ -1,5 +1,133 @@
 [
   {
+    "id": "kotor",
+    "tid": "KOTR00001",
+    "n": "KOTOR",
+    "d": "Star Wars: Knights of the Old Republic on the PlayStation Vita.",
+    "ld": "A native Vita port of the Android release of KOTOR, built with the so-loader technique: rather than reimplementing the game, the loader loads Aspyr's own ARM libraries straight from your copy of the Android build, resolves everything they import against Vita equivalents, and hands control to the game's real entry point. Graphics run through vitaGL, with a from-scratch FMOD audio implementation over sceAudiodec and sceAudioOut underneath.\n\n- PsVitaAlive -",
+    "aids": [
+      "scoobydouche"
+    ],
+    "cid": "ports",
+    "sids": [
+      "action",
+      "adventure",
+      "strategy"
+    ],
+    "v": "0.5.4",
+    "vd": "2026-12-20",
+    "req": "- A Vita or PS TV on firmware that can run HENkaku / taiHEN\n- kubridge.skprx installed as a taiHEN plugin\n- libshacccg.suprx in ur0:data/ — the runtime shader compiler. Use this installer if you don't have it. Without it the game hangs on a black screen at the first shader compile, with no error message.\n- Roughly 2.7 GB free on ux0:",
+    "sz": 2804145,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/ScoobyDouche/VitaKotor/releases/download/v0.5.4/KOTOR.vpk",
+        "sz": 2804145,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/VitaKotor/Game%20Files.zip",
+        "sz": 2576980378,
+        "xp": "ux0:data/",
+        "ips": [
+          "kotor"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/ScoobyDouche/VitaKotor"
+      }
+    ],
+    "ic": "https://archive.org/download/VitaKotor/icon0.png",
+    "ss": [
+      "https://archive.org/download/VitaKotor/shot0.png"
+    ]
+  },
+  {
+    "id": "otakio",
+    "tid": "OTAK00001",
+    "n": "Otakio",
+    "d": "Manga reader for the PS Vita: library, reader, offline downloads, CBZ import and Lua source extensions",
+    "ld": "Sources are small Lua files published in an *extension repository* (an `index.json` plus `.lua` files). The project's repository is **Garryth69/otakio-extensions**, kept separate from the app.",
+    "aids": [
+      "garryth69"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "ebook-reader"
+    ],
+    "req": "- Your data lives in ux0:data/otakio/ and is kept when you install a new version on top.\n- copy a .lua extension to ux0:data/otakio/extensions/manual/ and it loads on the next start, labelled Manual;\n- If the install can't be done inside the app, the VPK is left in ux0:data/otakio/vpk/ to install with VitaShell.",
+    "st": "Archive",
+    "v": "1.1.7",
+    "vd": "2026-12-20",
+    "sz": 12522755,
+    "ic": "https://archive.org/download/psvitaalive-otakio/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-otakio/shot_01.jpg",
+      "https://archive.org/download/psvitaalive-otakio/shot_02.png",
+      "https://archive.org/download/psvitaalive-otakio/shot_03.jpg",
+      "https://archive.org/download/psvitaalive-otakio/shot_04.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1444796693",
+    "su": "https://github.com/Garryth69/otakio",
+    "rp": "https://github.com/Garryth69/otakio/releases/tag/v1.1.6",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Garryth69/otakio"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Garryth69/otakio/releases/download/v1.1.7/Otakio-1.1.7.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "phantasy-star-zero",
+    "tid": "PSZD00001",
+    "n": "Phantasy Star Zero",
+    "d": "Native PS Vita port of the Nintendo DS action RPG Phantasy Star Zero.",
+    "ld": "A native port with a redesigned single-screen interface, analog movement and camera controls, a live field map, and cross-platform cooperative play. Built on the decompilation project by Kion, with thanks to rozaline for the project's foundation.",
+    "aids": [
+      "kion-dgl"
+    ],
+    "cid": "ports",
+    "sids": [
+      "rpg"
+    ],
+    "v": "0.9.4",
+    "vd": "2026-12-20",
+    "req": "Install the VPK with VitaShell. Copy your own North American Phantasy Star 0 (USA) Nintendo DS ROM (game code C24E) to ux0:data/psz/psz-us.nds. European and Japanese ROMs are not supported. No Nintendo DS BIOS or libshacccg.suprx is required.",
+    "sz": 4556506,
+    "st": "Verified",
+    "su": "https://github.com/kion-dgl/psz-decomp",
+    "rp": "https://github.com/kion-dgl/psz-decomp/releases/tag/v0.8.0",
+    "ic": "https://archive.org/download/psvitaalive-phantasy-star-zero/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-phantasy-star-zero/shot_01.png",
+      "https://archive.org/download/psvitaalive-phantasy-star-zero/shot_02.png",
+      "https://archive.org/download/psvitaalive-phantasy-star-zero/shot_03.png"
+    ],
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/kion-dgl/psz-decomp/releases/download/v0.9.4/psz-decomp-v0.9.4-vita.vpk",
+        "sz": 4556506,
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "modernflow",
     "tid": "MODFLWC01",
     "n": "ModernFlow",
@@ -435,42 +563,6 @@
     "ic": "https://archive.org/download/NFSCVita/icon0.png",
     "ss": [
       "https://archive.org/download/NFSCVita/shot0.png"
-    ]
-  },
-  {
-    "id": "phantasy-star-zero",
-    "tid": "PSZD00001",
-    "n": "Phantasy Star Zero",
-    "d": "Native PS Vita port of the Nintendo DS action RPG Phantasy Star Zero.",
-    "ld": "A native port with a redesigned single-screen interface, analog movement and camera controls, a live field map, and cross-platform cooperative play. Built on the decompilation project by Kion, with thanks to rozaline for the project's foundation.",
-    "aids": [
-      "kion-dgl"
-    ],
-    "cid": "ports",
-    "sids": [
-      "rpg"
-    ],
-    "v": "0.9.3",
-    "vd": "2026-12-19",
-    "req": "Install the VPK with VitaShell. Copy your own North American Phantasy Star 0 (USA) Nintendo DS ROM (game code C24E) to ux0:data/psz/psz-us.nds. European and Japanese ROMs are not supported. No Nintendo DS BIOS or libshacccg.suprx is required.",
-    "sz": 4547011,
-    "st": "Verified",
-    "su": "https://github.com/kion-dgl/psz-decomp",
-    "rp": "https://github.com/kion-dgl/psz-decomp/releases/tag/v0.8.0",
-    "ic": "https://archive.org/download/psvitaalive-phantasy-star-zero/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-phantasy-star-zero/shot_01.png",
-      "https://archive.org/download/psvitaalive-phantasy-star-zero/shot_02.png",
-      "https://archive.org/download/psvitaalive-phantasy-star-zero/shot_03.png"
-    ],
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-phantasy-star-zero/phantasy-star-zero%20v0.9.3.vpk",
-        "sz": 4547011,
-        "rec": true
-      }
     ]
   },
   {
@@ -2315,55 +2407,6 @@
         "u": "https://github.com/Przemek031/kingdomrush-vita/releases/download/v1.1/KingdomRush.vpk",
         "rec": true
       }
-    ]
-  },
-  {
-    "id": "kotor",
-    "tid": "KOTR00001",
-    "n": "KOTOR",
-    "d": "Star Wars: Knights of the Old Republic on the PlayStation Vita.",
-    "ld": "A native Vita port of the Android release of KOTOR, built with the so-loader technique: rather than reimplementing the game, the loader loads Aspyr's own ARM libraries straight from your copy of the Android build, resolves everything they import against Vita equivalents, and hands control to the game's real entry point. Graphics run through vitaGL, with a from-scratch FMOD audio implementation over sceAudiodec and sceAudioOut underneath.\n\n- PsVitaAlive -",
-    "aids": [
-      "scoobydouche"
-    ],
-    "cid": "ports",
-    "sids": [
-      "action",
-      "adventure",
-      "strategy"
-    ],
-    "v": "0.5.3",
-    "vd": "2026-12-16",
-    "req": "- A Vita or PS TV on firmware that can run HENkaku / taiHEN\n- kubridge.skprx installed as a taiHEN plugin\n- libshacccg.suprx in ur0:data/ — the runtime shader compiler. Use this installer if you don't have it. Without it the game hangs on a black screen at the first shader compile, with no error message.\n- Roughly 2.7 GB free on ux0:",
-    "sz": 2793759,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/VitaKotor/kotor%20v0.5.3.vpk",
-        "sz": 2793759,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/VitaKotor/Game%20Files.zip",
-        "sz": 2576980378,
-        "xp": "ux0:data/",
-        "ips": [
-          "kotor"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/ScoobyDouche/VitaKotor"
-      }
-    ],
-    "ic": "https://archive.org/download/VitaKotor/icon0.png",
-    "ss": [
-      "https://archive.org/download/VitaKotor/shot0.png"
     ]
   },
   {
@@ -12522,49 +12565,6 @@
       "https://archive.org/download/nitronic-rush-for-the-ps-vita/shot2.jpg",
       "https://archive.org/download/nitronic-rush-for-the-ps-vita/shot3.jpg",
       "https://archive.org/download/nitronic-rush-for-the-ps-vita/shot4.jpg"
-    ]
-  },
-  {
-    "id": "otakio",
-    "tid": "OTAK00001",
-    "n": "Otakio",
-    "d": "Manga reader for the PS Vita: library, reader, offline downloads, CBZ import and Lua source extensions",
-    "ld": "Sources are small Lua files published in an *extension repository* (an `index.json` plus `.lua` files). The project's repository is **Garryth69/otakio-extensions**, kept separate from the app.",
-    "aids": [
-      "garryth69"
-    ],
-    "cid": "utilities",
-    "sids": [
-      "ebook-reader"
-    ],
-    "req": "- Your data lives in ux0:data/otakio/ and is kept when you install a new version on top.\n- copy a .lua extension to ux0:data/otakio/extensions/manual/ and it loads on the next start, labelled Manual;\n- If the install can't be done inside the app, the VPK is left in ux0:data/otakio/vpk/ to install with VitaShell.",
-    "st": "Archive",
-    "v": "1.1.6",
-    "vd": "2026-11-24",
-    "sz": 12467147,
-    "ic": "https://archive.org/download/psvitaalive-otakio/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-otakio/shot_01.jpg",
-      "https://archive.org/download/psvitaalive-otakio/shot_02.png",
-      "https://archive.org/download/psvitaalive-otakio/shot_03.jpg",
-      "https://archive.org/download/psvitaalive-otakio/shot_04.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1444796693",
-    "su": "https://github.com/Garryth69/otakio",
-    "rp": "https://github.com/Garryth69/otakio/releases/tag/v1.1.6",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/Garryth69/otakio"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-otakio/otakio%20v1.1.6.vpk",
-        "rec": true
-      }
     ]
   },
   {
