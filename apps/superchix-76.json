@@ -1,0 +1,28 @@
+{
+  "id": "superchix-76",
+  "tid": "SCHIX0076",
+  "n": "SuperChix '76",
+  "d": "An unofficial native port of SuperChix '76, a rally-style racing game released for Windows in 2000. The game files from the original CD edition are required.",
+  "ld": "SuperChix '76 is a racing game for Windows that was developed by Fiendish Games and published by Small Rockets in 2000. The player selects one of eight drivers and one of eight American muscle cars, and competes on circuits set in the Amazon jungle, a desert, England and San Francisco at night. Each circuit can be raced in both directions.\n\nThe game has two modes. In Rally Race, eight cars compete in three championships of three races each. Points are awarded in every race, and the driver with the highest total wins the championship. Winning a championship opens the next one and makes further circuits available. In Cop Chase, the player races against a single opponent while police cars try to slow down both drivers. The circuits in this mode are unlocked by winning championships in Rally Race.\n\nControlled slides are an important part of the driving. The handbrake reduces speed, but it also turns the car into a bend much sooner than steering alone. Some circuits contain shortcuts that can be quicker than the main road.\n\nThis version is an unofficial port for PlayStation Vita. The original program code was translated to C++ and compiled for the console, so the game runs natively and without emulation. A new renderer draws the races at 960x544. On a PS Vita, races on the Amazon and Desert circuits ran at an average of 42 to 47 frames per second and loaded in approximately two to three seconds. The original game limits races to 50 frames per second. The England and San Francisco circuits and the Cop Chase mode have so far been tested only in an emulator on a computer.\n\nThe car is steered with the left stick or the directional buttons. Cross or R accelerates, Square or L brakes and reverses, and Circle applies the handbrake. Triangle changes the camera, Select sounds the horn and Start pauses the race. The menus can be operated with the buttons or the touch screen. Music is played from the user's own disc image, and options and progress are saved automatically.\n\nThe game files and the disc image are not included in the download. Only the CD edition is supported, and the original disc check remains in place. This port is a fan project and is not affiliated with or endorsed by the developer or the publisher of the original game.",
+  "aids": [
+    "mctery"
+  ],
+  "cid": "ports",
+  "sids": [
+    "racing"
+  ],
+  "v": "0.1",
+  "vd": "2026-12-20",
+  "req": "A PS Vita with HENkaku or Enso, and VitaShell.\nYour own copy of the CD edition of SuperChix '76. The online edition is not supported.\nThe installed game folder and the disc image (.cue and .bin files) must be copied to ux0:data/SuperChix76/. After copying, the file ux0:data/SuperChix76/HotChix2.exe must exist.\nApproximately 220 MB of free space on the memory card.\nCapUnlocker is optional. It allows the port to use the fourth CPU core.",
+  "sz": 4304738,
+  "st": "Verified",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/mctery/superchix76-vita/releases/download/v0.1-build2/SuperChix76.vpk",
+      "sz": 4304738,
+      "rec": true
+    }
+  ]
+}
