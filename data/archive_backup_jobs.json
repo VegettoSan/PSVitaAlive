@@ -46,21 +46,6 @@
       "recovery_status": "VERIFYING",
       "recovery_detail": "Archive.org VPK public download unavailable"
     },
-    "american-mcgees-alice": {
-      "version": "2.0.5",
-      "source_url": "https://github.com/Anezium/American-McGees-Alice-PSVita-Port/releases/download/v2.0.5/AmericanMcGeesAlice.vpk",
-      "archive_identifier": "psvitaalive-american-mcgees-alice-alice1001",
-      "filename": "american-mcgees-alice v2.0.5.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-19T23:56:50+00:00",
-      "size_bytes": 4779634,
-      "title_id": "ALICE1001",
-      "sha256": "7d7a7647cb23626800a37dc18e7ed8bc001b5f2faf96c0f10e5c4fd82dd24064",
-      "md5": "4e785e98e57284fd0065465ff36a6754",
-      "reconcile_checks": 0,
-      "retry_uploads": 0,
-      "last_checked_at": "2026-12-19T23:58:51+00:00"
-    },
     "nfs-carbon": {
       "version": "0.8.6",
       "source_url": "https://github.com/Swisha33/NFSCVita/releases/download/v0.8.6/NFSCVita.vpk",
@@ -250,14 +235,6 @@
     }
   },
   "deferred": [
-    {
-      "app_id": "jill-ex",
-      "version": "1.04",
-      "source_url": "https://github.com/JJXB/Jill-EX/releases/download/1.04/jill.vpk",
-      "queued_at": "2026-12-19T23:56:40+00:00",
-      "last_deferred_at": "2026-12-19T23:56:40+00:00",
-      "last_status": "VERIFYING"
-    },
     {
       "app_id": "american-mcgees-alice",
       "version": "2.0.5",
