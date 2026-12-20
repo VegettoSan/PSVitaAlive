@@ -1,0 +1,74 @@
+{
+  "app_id": "coverflow-vita",
+  "identifier": "psvitaalive-coverflow-vita-cfvita001",
+  "source_url": "https://github.com/Swaggheavyy/CoverFlowVita/releases/download/v1.0/CoverFlowVita.vpk",
+  "files": {
+    "coverflow-vita v1.0.vpk": {
+      "size": 12663426,
+      "md5": "728d109da3d5d9c87bcf4146db05e983",
+      "sha256": "3ab9e314e65aea6a4797de05961b797103cd04067b56021bdad1744c1ea60eec"
+    },
+    "icon0.png": {
+      "size": 5507,
+      "md5": "5af203d92cceaf2dbab9fd7bd3077a2f",
+      "sha256": "340535aab79d53579fc9896aa0c08a0766b102397fc929fa4874a6e72ad3632d"
+    },
+    "shot_01.png": {
+      "size": 680504,
+      "md5": "881e540589165df9f13f10175f5a2ec1",
+      "sha256": "b01fa79c4fbe9fa3b073e31c1967931d30a9a451c846653541bae31ebfde997a"
+    },
+    "shot_02.png": {
+      "size": 641981,
+      "md5": "51ef71a35c6e605f46340eef086fd99f",
+      "sha256": "471f28df348efb3e264e7d853fc33ca98ee1e330e9b5a84c09f38208dae119b5"
+    },
+    "shot_03.png": {
+      "size": 344990,
+      "md5": "76f853a59e6ec828442959a8b6f7c845",
+      "sha256": "1c244b4a2412448aa4544a063fba4b777312f0ca496e7f26c6a232266d5598ed"
+    },
+    "shot_04.png": {
+      "size": 348513,
+      "md5": "8dcd4be288fb85a4124e9d9ef95e265d",
+      "sha256": "31f31bcb51461cdcf61d19690167df71b47688f2d76f1d99cbfb25f61065003c"
+    },
+    "shot_05.png": {
+      "size": 172912,
+      "md5": "3043e0fcae1c36d62a8c63ab1aa793c8",
+      "sha256": "e3450014763a5355dab1452121a2f905846b97e9a800c7081fc018fa771d4e37"
+    },
+    "SOURCES.txt": {
+      "size": 983,
+      "md5": "078ac9eda4d575da61c24685e834136f",
+      "sha256": "b99b48391f39279d66cdc22229a995a67d1deca5aec3101b27ce2e8034ac79a5"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/sce_sys/icon0.png": "icon0.png",
+    "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/liquid-glass.png": "shot_01.png",
+    "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/crossbar.png": "shot_02.png",
+    "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/case-open.png": "shot_03.png",
+    "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/background-picker.png": "shot_04.png",
+    "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/colour-picker.png": "shot_05.png"
+  },
+  "attempted": [
+    "coverflow-vita v1.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-20T17:28:35+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "CFVITA001",
+    "name": "CoverFlow Vita",
+    "search_title": "CoverFlow Vita",
+    "version": "1.0",
+    "repo": "Swaggheavyy/CoverFlowVita",
+    "tag": "v1.0",
+    "asset": "CoverFlowVita.vpk",
+    "url": "https://github.com/Swaggheavyy/CoverFlowVita/releases/download/v1.0/CoverFlowVita.vpk",
+    "size": 12663426,
+    "sha256": "3ab9e314e65aea6a4797de05961b797103cd04067b56021bdad1744c1ea60eec",
+    "creator": "SwaggHeavyy"
+  }
+}
