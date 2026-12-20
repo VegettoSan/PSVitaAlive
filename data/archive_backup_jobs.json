@@ -40,11 +40,11 @@
       "title_id": "NFSCVITA0",
       "sha256": "b56ff4695c7f14caf181c897224fbcca5b70dad0ea6b963a32dde735e89945ee",
       "md5": "5b669c028b1c8175d84b44ccbc4782a3",
-      "reconcile_checks": 2,
+      "reconcile_checks": 3,
       "retry_uploads": 0,
-      "last_checked_at": "2026-12-20T11:18:52+00:00",
-      "recovery_status": "VERIFYING",
-      "recovery_detail": "Archive.org VPK public download unavailable"
+      "last_checked_at": "2026-12-20T14:31:51+00:00",
+      "recovery_status": "RETRY_READY",
+      "recovery_detail": "Manifest and public URL still absent after spaced checks; identical source bytes may be retried in a later upload slot"
     },
     "kotor": {
       "version": "0.5.4",
@@ -236,28 +236,20 @@
   },
   "deferred": [
     {
-      "app_id": "nfs-carbon",
-      "version": "0.8.6",
-      "source_url": "https://github.com/Swisha33/NFSCVita/releases/download/v0.8.6/NFSCVita.vpk",
-      "queued_at": "2026-12-19T23:59:04+00:00",
-      "last_deferred_at": "2026-12-20T11:18:52+00:00",
-      "last_status": "VERIFYING"
-    },
-    {
-      "app_id": "nfs-underground-2",
-      "version": "0.9.9",
-      "source_url": "https://github.com/danos-x5/NFSUG2_VITA/releases/download/v0.9.9/NFSU2VITA.vpk",
-      "queued_at": "2026-12-20T12:15:26+00:00",
-      "last_deferred_at": "2026-12-20T12:15:26+00:00",
-      "last_status": "VERIFYING"
-    },
-    {
       "app_id": "vitatrophy",
       "version": "0.3.0",
       "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
       "queued_at": "2026-12-15T17:26:02+00:00",
-      "last_deferred_at": "2026-12-20T12:52:57+00:00",
+      "last_deferred_at": "2026-12-20T14:30:01+00:00",
       "last_status": "WAITING_SOURCE"
+    },
+    {
+      "app_id": "nfs-carbon",
+      "version": "0.8.6",
+      "source_url": "https://github.com/Swisha33/NFSCVita/releases/download/v0.8.6/NFSCVita.vpk",
+      "queued_at": "2026-12-19T23:59:04+00:00",
+      "last_deferred_at": "2026-12-20T14:31:51+00:00",
+      "last_status": "VERIFYING"
     }
   ]
 }
