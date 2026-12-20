@@ -35,7 +35,8 @@
     "https://raw.githubusercontent.com/pacmanics/Block-Puzzle-Torture-PSVita/v1.0.0/docs/screenshots/vita-menu.png": "shot_03.png"
   },
   "attempted": [
-    "block-puzzle-torture v1.0.0.vpk"
+    "block-puzzle-torture v1.0.0.vpk",
+    "shot_01.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-20T17:26:46+00:00",
