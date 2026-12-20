@@ -2595,6 +2595,9 @@
     "NFS3VITA1": {
       "version": "release-1.0"
     },
+    "NFS400001": {
+      "version": "1.0"
+    },
     "NFSCOLHUB": {
       "version": "1.2.0"
     },
@@ -3668,6 +3671,9 @@
     },
     "SDLSAND01": {
       "version": "v.1.0"
+    },
+    "SDWR00001": {
+      "version": "1.0"
     },
     "SEGA12345": {
       "version": "v.1.0"
