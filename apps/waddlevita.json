@@ -16,10 +16,10 @@
   "v": "0.2.0",
   "vd": "2026-10-17",
   "sz": 10449696,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/waddlevita/4b2375de01c33a6381036ef90cc735f2d2cfc9f7ec1b73792fa2e24904e6a0b1.png",
+  "ic": "https://archive.org/download/psvitaalive-waddlevita-waddlevit/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/waddlevita/d6bb562b98ea32a16efbe375bdbfa7d5841fac67668828869fa22dd2556a6992.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/waddlevita/8b476c4b9d3fbdc2fe983546a0338e29178ac826ef0075e46c8c50c922c4f349.png"
+    "https://archive.org/download/psvitaalive-waddlevita-waddlevit/shot_01.png",
+    "https://archive.org/download/psvitaalive-waddlevita-waddlevit/shot_02.png"
   ],
   "sn": "Orbit",
   "si": "gh:1423516200",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/HoloFlix/WaddleVita/releases/download/0.2.0/WaddleVita.vpk",
+      "u": "https://archive.org/download/psvitaalive-waddlevita-waddlevit/waddlevita%20v0.2.0.vpk",
       "rec": true
     }
   ]
