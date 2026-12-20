@@ -40,11 +40,11 @@
       "title_id": "SMGV00001",
       "sha256": "94644287c0272d71e11e9fbe7d1ad72d1a8daf6a1aca0e010c311f7f4ce78fe8",
       "md5": "ca06ff7f23a97a65b19b6a54a2f9eb1d",
-      "reconcile_checks": 3,
-      "retry_uploads": 0,
-      "last_checked_at": "2026-12-20T05:09:09+00:00",
-      "recovery_status": "RETRY_READY",
-      "recovery_detail": "Manifest and public URL still absent after spaced checks; identical source bytes may be retried in a later upload slot"
+      "reconcile_checks": 0,
+      "retry_uploads": 1,
+      "last_checked_at": "2026-12-20T05:40:09+00:00",
+      "recovery_status": "VERIFYING",
+      "recovery_detail": "Identical checkpoint bytes re-uploaded after spaced absence checks"
     },
     "nfs-carbon": {
       "version": "0.8.6",
@@ -237,14 +237,6 @@
     }
   },
   "deferred": [
-    {
-      "app_id": "kotor",
-      "version": "0.5.4",
-      "source_url": "https://github.com/ScoobyDouche/VitaKotor/releases/download/v0.5.4/KOTOR.vpk",
-      "queued_at": "2026-12-20T05:01:17+00:00",
-      "last_deferred_at": "2026-12-20T05:01:17+00:00",
-      "last_status": "VERIFYING"
-    },
     {
       "app_id": "vitatrophy",
       "version": "0.3.0",
