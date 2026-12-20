@@ -73,7 +73,8 @@
       "sha256": "aa64cb2023d283def2c35c9c6950c45464233e926dd78fcedb0af07a15fabbb4",
       "md5": "d950b25b9b1879d5c151c5e790a091c8",
       "reconcile_checks": 0,
-      "retry_uploads": 0
+      "retry_uploads": 0,
+      "last_checked_at": "2026-12-20T12:15:26+00:00"
     }
   },
   "superseded": {
@@ -235,20 +236,28 @@
   },
   "deferred": [
     {
-      "app_id": "vitatrophy",
-      "version": "0.3.0",
-      "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
-      "queued_at": "2026-12-15T17:26:02+00:00",
-      "last_deferred_at": "2026-12-20T11:17:03+00:00",
-      "last_status": "WAITING_SOURCE"
-    },
-    {
       "app_id": "nfs-carbon",
       "version": "0.8.6",
       "source_url": "https://github.com/Swisha33/NFSCVita/releases/download/v0.8.6/NFSCVita.vpk",
       "queued_at": "2026-12-19T23:59:04+00:00",
       "last_deferred_at": "2026-12-20T11:18:52+00:00",
       "last_status": "VERIFYING"
+    },
+    {
+      "app_id": "nfs-underground-2",
+      "version": "0.9.9",
+      "source_url": "https://github.com/danos-x5/NFSUG2_VITA/releases/download/v0.9.9/NFSU2VITA.vpk",
+      "queued_at": "2026-12-20T12:15:26+00:00",
+      "last_deferred_at": "2026-12-20T12:15:26+00:00",
+      "last_status": "VERIFYING"
+    },
+    {
+      "app_id": "vitatrophy",
+      "version": "0.3.0",
+      "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
+      "queued_at": "2026-12-15T17:26:02+00:00",
+      "last_deferred_at": "2026-12-20T12:15:43+00:00",
+      "last_status": "WAITING_SOURCE"
     }
   ]
 }
