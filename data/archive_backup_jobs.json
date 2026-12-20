@@ -254,19 +254,11 @@
   },
   "deferred": [
     {
-      "app_id": "nfs-most-wanted",
-      "version": "1.7.1",
-      "source_url": "https://github.com/germanalvarez15/nfsmw-vita/releases/download/1.7.1/nfsmw.vpk",
-      "queued_at": "2026-12-20T21:39:58+00:00",
-      "last_deferred_at": "2026-12-20T21:39:58+00:00",
-      "last_status": "VERIFYING"
-    },
-    {
       "app_id": "vitatrophy",
       "version": "0.3.0",
       "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
       "queued_at": "2026-12-15T17:26:02+00:00",
-      "last_deferred_at": "2026-12-20T21:47:13+00:00",
+      "last_deferred_at": "2026-12-20T22:12:28+00:00",
       "last_status": "WAITING_SOURCE"
     }
   ]
