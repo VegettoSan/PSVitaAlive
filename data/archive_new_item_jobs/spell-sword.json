@@ -1,0 +1,44 @@
+{
+  "app_id": "spell-sword",
+  "identifier": "psvitaalive-spell-sword-spell0110",
+  "source_url": "https://github.com/EnzoBognar/SpellSword-Vita/releases/download/v1.0.0/Spell-Sword-1.0.0.vpk",
+  "files": {
+    "spell-sword v1.0.0.vpk": {
+      "size": 833253,
+      "md5": "66580dfcbff1c40f7b1cc2a4d38b1517",
+      "sha256": "b9a4ec281fc7aca28b575e6660348e3953335443660582b47d598cac00855f91"
+    },
+    "icon0.png": {
+      "size": 12485,
+      "md5": "c571576365463081340e84ce81ee3b70",
+      "sha256": "d685bf79c200c3fe85841a34dfb98ea8675769e9cdb7739a33e2290b642b2c7d"
+    },
+    "SOURCES.txt": {
+      "size": 429,
+      "md5": "eda518dca81e1587a80bae51c53d7c0b",
+      "sha256": "f12c1a2cefee16217006630acfbaa9e999180f9e448d0f7dd9fb38f91bcb6513"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/EnzoBognar/SpellSword-Vita/main/sce_sys/icon0.png": "icon0.png"
+  },
+  "attempted": [
+    "spell-sword v1.0.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-20T12:54:33+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "SPELL0110",
+    "name": "Spell Sword",
+    "search_title": "Spell Sword",
+    "version": "1.0.0",
+    "repo": "EnzoBognar/SpellSword-Vita",
+    "tag": "v1.0.0",
+    "asset": "Spell-Sword-1.0.0.vpk",
+    "url": "https://github.com/EnzoBognar/SpellSword-Vita/releases/download/v1.0.0/Spell-Sword-1.0.0.vpk",
+    "size": 833253,
+    "sha256": "b9a4ec281fc7aca28b575e6660348e3953335443660582b47d598cac00855f91",
+    "creator": "Boggy"
+  }
+}
