@@ -361,7 +361,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Swisha33/NFSCVita/releases/download/v0.8.7/NFSCVita.vpk",
+        "u": "https://archive.org/download/NFSCVita/nfs-carbon%20v0.8.7.vpk",
         "sz": 16318277,
         "rec": true
       },
@@ -419,7 +419,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/germanalvarez15/nfsmw-vita/releases/download/1.7.1/nfsmw.vpk",
+        "u": "https://archive.org/download/nfsmw-vita/nfs-most-wanted%20v1.7.1.vpk",
         "sz": 4802268,
         "rec": true
       },
@@ -539,7 +539,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Buyukcaglar/NFS3/releases/download/v1.3.7/NFS3-v1.3.7-PSVita-nodata.vpk",
+        "u": "https://archive.org/download/psvitaalive-nfs3/nfs3%20v1.3.7.vpk",
         "rec": true
       }
     ]
@@ -736,7 +736,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Humpelfunftel/RetroVault-Vita/releases/download/v2.18/RetroVaultBeta-2.18.vpk",
+        "u": "https://archive.org/download/psvitaalive-retrovault-vita/retrovault-vita%20v2.18.vpk",
         "rec": true,
         "sz": 97670791
       }
@@ -766,7 +766,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/EnzoBognar/SpellSword-Vita/releases/download/v1.0.0/Spell-Sword-1.0.0.vpk",
+        "u": "https://archive.org/download/psvitaalive-spell-sword-spell0110/spell-sword%20v1.0.0.vpk",
         "sz": 833253,
         "rec": true
       },
@@ -781,13 +781,13 @@
         "u": "https://github.com/EnzoBognar/SpellSword-Vita/issues"
       }
     ],
-    "ic": "https://raw.githubusercontent.com/EnzoBognar/SpellSword-Vita/main/sce_sys/icon0.png",
+    "ic": "https://archive.org/download/psvitaalive-spell-sword-spell0110/icon0.png",
     "sn": "GitHub",
     "su": "https://github.com/EnzoBognar/SpellSword-Vita",
     "rp": "https://github.com/EnzoBognar/SpellSword-Vita/releases/tag/v1.0.0",
     "cl": "First stable PS Vita release. Native controls, controller-friendly menus, missions and Endless mode, audio and performance improvements, working shop, saves, optional cheats and debug logging.",
     "ss": [
-      "https://raw.githubusercontent.com/EnzoBognar/SpellSword-Vita/main/sce_sys/icon0.png"
+      "https://archive.org/download/psvitaalive-spell-sword-spell0110/icon0.png"
     ]
   },
   {
@@ -812,7 +812,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/mctery/superchix76-vita/releases/download/v0.1-build2/SuperChix76.vpk",
+        "u": "https://archive.org/download/psvitaalive-superchix-76-schix0076/superchix-76%20v0.1.vpk",
         "sz": 4304738,
         "rec": true
       },
@@ -866,9 +866,66 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/maxxieheart/towers-rebuilt-vita/releases/download/v1.9/LOTR.vpk",
+        "u": "https://archive.org/download/psvitaalive-towers-rebuilt-vita/towers-rebuilt-vita%20v1.9.vpk",
         "rec": true
       }
+    ]
+  },
+  {
+    "id": "vector",
+    "tid": "VECT00001",
+    "n": "Vector",
+    "d": "Loader port of Vector (Android, 1.2.0) to the PS Vita.",
+    "ld": "An unofficial port of Vector 1.2.0 (Nekki) to the PlayStation Vita.\n\nThis isn't a remake. The game's original ARM code runs unmodified on the Vita, and this project supplies everything underneath it: a loader for the game's Marmalade executable and a replacement for the runtime it was built on.\n\n- The whole single-player game: Story, Bonus levels and Hunter mode, at 60 fps.\n- The full edition, with no ads.\n- Button controls in runs and in the menus. The touchscreen works everywhere too.\n- The intro and ending videos, if you have ffmpeg when you prepare the game data.\n- Offline only.",
+    "aids": [
+      "franciscoclou"
+    ],
+    "cid": "ports",
+    "sids": [
+      "arcade",
+      "platformer",
+      "source-port"
+    ],
+    "v": "1.0",
+    "vd": "2026-12-20",
+    "req": "- kubridge.skprx\n- libshacccg.suprx\n- Game Data Files: Android (Vector 1.2.0 APK, prepared with make_game_data.py into ux0:data/vector/)\n- About 180 MB free on ux0:",
+    "sz": 1138641,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/franciscoclou/vector-vita/releases/download/v1.0/Vector.vpk",
+        "sz": 1138641,
+        "rec": true
+      },
+      {
+        "t": "Official Website",
+        "n": "Release Page",
+        "u": "https://github.com/franciscoclou/vector-vita/releases/tag/v1.0"
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/franciscoclou/vector-vita"
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/vector-full-data/vector-full-data.zip",
+        "sz": 260990566,
+        "xp": "ux0:data/",
+        "ips": [
+          "vector"
+        ]
+      }
+    ],
+    "dr": 1,
+    "ic": "https://raw.githubusercontent.com/franciscoclou/vector-vita/v1.0/sce_sys/icon0.png",
+    "ss": [
+      "https://raw.githubusercontent.com/franciscoclou/vector-vita/v1.0/docs/shots/run.jpg",
+      "https://raw.githubusercontent.com/franciscoclou/vector-vita/v1.0/docs/shots/menu.jpg",
+      "https://raw.githubusercontent.com/franciscoclou/vector-vita/v1.0/docs/shots/controls.jpg"
     ]
   },
   {
