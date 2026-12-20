@@ -447,9 +447,13 @@
         "u": "https://github.com/mctery/superchix76-vita"
       }
     ],
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/ports.png",
+    "ic": "https://raw.githubusercontent.com/mctery/superchix76-vita/main/psvitaalive/media/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/ports.png"
+      "https://raw.githubusercontent.com/mctery/superchix76-vita/main/psvitaalive/media/desert.png",
+      "https://raw.githubusercontent.com/mctery/superchix76-vita/main/psvitaalive/media/san-francisco.png",
+      "https://raw.githubusercontent.com/mctery/superchix76-vita/main/psvitaalive/media/cop-chase.png",
+      "https://raw.githubusercontent.com/mctery/superchix76-vita/main/psvitaalive/media/amazon.png",
+      "https://raw.githubusercontent.com/mctery/superchix76-vita/main/psvitaalive/media/england.png"
     ]
   },
   {
@@ -488,7 +492,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/elmnt22/vita-nfsu2/releases/download/v0.3.2-alpha/NFSU2Vita.vpk",
+        "u": "https://archive.org/download/psvitaalive-vita-nfsu2/vita-nfsu2%20v0.3.2-alpha.vpk",
         "rec": true
       }
     ]
