@@ -23,7 +23,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/ScoobyDouche/VitaKotor/releases/download/v0.5.4/KOTOR.vpk",
+        "u": "https://archive.org/download/VitaKotor/kotor%20v0.5.4.vpk",
         "sz": 2804145,
         "rec": true
       },
@@ -86,7 +86,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Garryth69/otakio/releases/download/v1.1.7/Otakio-1.1.7.vpk",
+        "u": "https://archive.org/download/psvitaalive-otakio/otakio%20v1.1.7.vpk",
         "rec": true
       }
     ]
@@ -121,7 +121,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/kion-dgl/psz-decomp/releases/download/v0.9.4/psz-decomp-v0.9.4-vita.vpk",
+        "u": "https://archive.org/download/psvitaalive-phantasy-star-zero/phantasy-star-zero%20v0.9.4.vpk",
         "sz": 4556506,
         "rec": true
       }
@@ -200,7 +200,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Anezium/American-McGees-Alice-PSVita-Port/releases/download/v2.0.5/AmericanMcGeesAlice.vpk",
+        "u": "https://archive.org/download/psvitaalive-american-mcgees-alice-alice1001/american-mcgees-alice%20v2.0.5.vpk",
         "sz": 4779634,
         "rec": true
       },
@@ -413,7 +413,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/JJXB/Jill-EX/releases/download/1.04/jill.vpk",
+        "u": "https://archive.org/download/psvitaalive-jill-ex/jill-ex%20v1.04.vpk",
         "rec": true
       },
       {
@@ -2347,9 +2347,9 @@
     "v": "1.1",
     "vd": "2026-12-16",
     "sz": 4180842,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/kingdomrush-origins-vita/7e6300ec582a994e4cfdd6681969979a0bcc4b01479362b62cbe82e3794864e9.png",
+    "ic": "https://archive.org/download/psvitaalive-kingdomrush-origins-vita-kror00001/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/kingdomrush-origins-vita/91345bff0b0cae7762417c0ea8cc069366ca8d78708631e9e1b7bf36124a5428.png"
+      "https://archive.org/download/psvitaalive-kingdomrush-origins-vita-kror00001/shot_01.png"
     ],
     "sn": "Orbit",
     "si": "gh:1498075937",
@@ -2364,7 +2364,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Przemek031/kingdomrush-origins-vita/releases/download/v1.1/KingdomRushOrigins.vpk",
+        "u": "https://archive.org/download/psvitaalive-kingdomrush-origins-vita-kror00001/kingdomrush-origins-vita%20v1.1.vpk",
         "rec": true
       }
     ]
@@ -2387,9 +2387,9 @@
     "v": "1.1",
     "vd": "2026-12-16",
     "sz": 4078823,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/kingdomrush-vita/35e4a082a7f69d238f63cf287dfce16e64af1bc1db00f5655193efed2784b940.png",
+    "ic": "https://archive.org/download/psvitaalive-kingdomrush-vita-krsh00001/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/kingdomrush-vita/c61feba552a0251cacd4afb7da8f436039b0ba15721b5484dbc24e41020000d1.png"
+      "https://archive.org/download/psvitaalive-kingdomrush-vita-krsh00001/shot_01.png"
     ],
     "sn": "Orbit",
     "si": "gh:1496805761",
@@ -2404,7 +2404,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Przemek031/kingdomrush-vita/releases/download/v1.1/KingdomRush.vpk",
+        "u": "https://archive.org/download/psvitaalive-kingdomrush-vita-krsh00001/kingdomrush-vita%20v1.1.vpk",
         "rec": true
       }
     ]
