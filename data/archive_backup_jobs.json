@@ -42,7 +42,7 @@
       "md5": "5b669c028b1c8175d84b44ccbc4782a3",
       "reconcile_checks": 0,
       "retry_uploads": 1,
-      "last_checked_at": "2026-12-20T16:27:11+00:00",
+      "last_checked_at": "2026-12-20T16:29:24+00:00",
       "recovery_status": "VERIFYING",
       "recovery_detail": "Identical checkpoint bytes re-uploaded after spaced absence checks"
     },
@@ -251,28 +251,28 @@
   },
   "deferred": [
     {
-      "app_id": "vitatrophy",
-      "version": "0.3.0",
-      "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
-      "queued_at": "2026-12-15T17:26:02+00:00",
-      "last_deferred_at": "2026-12-20T14:30:01+00:00",
-      "last_status": "WAITING_SOURCE"
-    },
-    {
-      "app_id": "nfs-carbon",
-      "version": "0.8.6",
-      "source_url": "https://github.com/Swisha33/NFSCVita/releases/download/v0.8.6/NFSCVita.vpk",
-      "queued_at": "2026-12-19T23:59:04+00:00",
-      "last_deferred_at": "2026-12-20T14:31:51+00:00",
-      "last_status": "VERIFYING"
-    },
-    {
       "app_id": "engstrom",
       "version": "0.2.4",
       "source_url": "https://github.com/fthdgn-gh/Engstrom/releases/download/v0.2.4/engstrom-0.2.4-vita.vpk",
       "queued_at": "2026-12-20T16:26:51+00:00",
       "last_deferred_at": "2026-12-20T16:26:51+00:00",
       "last_status": "VERIFYING"
+    },
+    {
+      "app_id": "nfs-carbon",
+      "version": "0.8.6",
+      "source_url": "https://github.com/Swisha33/NFSCVita/releases/download/v0.8.6/NFSCVita.vpk",
+      "queued_at": "2026-12-19T23:59:04+00:00",
+      "last_deferred_at": "2026-12-20T16:29:24+00:00",
+      "last_status": "VERIFYING"
+    },
+    {
+      "app_id": "vitatrophy",
+      "version": "0.3.0",
+      "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
+      "queued_at": "2026-12-15T17:26:02+00:00",
+      "last_deferred_at": "2026-12-20T16:29:32+00:00",
+      "last_status": "WAITING_SOURCE"
     }
   ]
 }
