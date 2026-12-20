@@ -1,0 +1,56 @@
+{
+  "app_id": "waddlevita",
+  "identifier": "psvitaalive-waddlevita-waddlevit",
+  "source_url": "https://github.com/HoloFlix/WaddleVita/releases/download/0.2.0/WaddleVita.vpk",
+  "files": {
+    "waddlevita v0.2.0.vpk": {
+      "size": 10449696,
+      "md5": "8f5d0c040503c53611aac38789be412e",
+      "sha256": "90ab5019e9ea09f58fb4ed096dc15b4d96679163793d09b94d7514889ca0f898"
+    },
+    "icon0.png": {
+      "size": 2228,
+      "md5": "86bd120d7dba149f67003e8da50bd9f2",
+      "sha256": "4b2375de01c33a6381036ef90cc735f2d2cfc9f7ec1b73792fa2e24904e6a0b1"
+    },
+    "shot_01.png": {
+      "size": 16636,
+      "md5": "b6323f684f16600b0e8f7525f6417f5f",
+      "sha256": "d6bb562b98ea32a16efbe375bdbfa7d5841fac67668828869fa22dd2556a6992"
+    },
+    "shot_02.png": {
+      "size": 5360,
+      "md5": "9f91cf4d50cc1eddfbea098a8f241c1d",
+      "sha256": "8b476c4b9d3fbdc2fe983546a0338e29178ac826ef0075e46c8c50c922c4f349"
+    },
+    "SOURCES.txt": {
+      "size": 801,
+      "md5": "0371a35017077524c6ca47dcfcdef6de",
+      "sha256": "437bec2e46c423af325162d7b6a2903b6b82b9b205d044949c5d7070adb91f8f"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/waddlevita/4b2375de01c33a6381036ef90cc735f2d2cfc9f7ec1b73792fa2e24904e6a0b1.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/waddlevita/d6bb562b98ea32a16efbe375bdbfa7d5841fac67668828869fa22dd2556a6992.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/waddlevita/8b476c4b9d3fbdc2fe983546a0338e29178ac826ef0075e46c8c50c922c4f349.png": "shot_02.png"
+  },
+  "attempted": [
+    "waddlevita v0.2.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-20T01:59:15+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "WADDLEVIT",
+    "name": "WaddleVita",
+    "search_title": "WaddleVita",
+    "version": "0.2.0",
+    "repo": "HoloFlix/WaddleVita",
+    "tag": "0.2.0",
+    "asset": "WaddleVita.vpk",
+    "url": "https://github.com/HoloFlix/WaddleVita/releases/download/0.2.0/WaddleVita.vpk",
+    "size": 10449696,
+    "sha256": "90ab5019e9ea09f58fb4ed096dc15b4d96679163793d09b94d7514889ca0f898",
+    "creator": "HoloFlix"
+  }
+}
