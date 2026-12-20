@@ -13,9 +13,9 @@
   ],
   "req": "- No game data is included. You need your own copy of NFSU2 for PC, patched to v1.2. For the World Expansion and the add-on cars, you also need your own PC copy of Need for Speed Most Wanted (2005) and/or Need for Speed Carbon. This project is not affiliated with or endorsed by Electronic Arts.\n- your game files and puts them on the Vita. You can also copy them yourself.\n- it checks your game files, then sends only the ones the Vita needs over\n- Checks your game files. Every file the Vita needs is compared with the\n- Put It on Your Vita. Leave Game files too ticked the first time\n- and connect the Vita. Click Copy to Memory Card... and pick the\n- Send to Vita or Copy to Memory Card.... Files already there are\n- HENkaku / Ensō by TheFloW and contributors. Players need them to run",
   "st": "Archive",
-  "v": "0.3.1-alpha",
-  "vd": "2026-12-01",
-  "sz": 5226855,
+  "v": "0.3.2-alpha",
+  "vd": "2026-12-20",
+  "sz": 5312721,
   "ic": "https://archive.org/download/psvitaalive-vita-nfsu2/icon0.png",
   "ss": [
     "https://archive.org/download/psvitaalive-vita-nfsu2/shot_01.png",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-vita-nfsu2/vita-nfsu2%20v0.3.1-alpha.vpk",
+      "u": "https://github.com/elmnt22/vita-nfsu2/releases/download/v0.3.2-alpha/NFSU2Vita.vpk",
       "rec": true
     }
   ]
