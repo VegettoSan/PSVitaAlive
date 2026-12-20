@@ -90,6 +90,20 @@
       "reconcile_checks": 0,
       "retry_uploads": 0,
       "last_checked_at": "2026-12-19T23:59:04+00:00"
+    },
+    "kotor": {
+      "version": "0.5.4",
+      "source_url": "https://github.com/ScoobyDouche/VitaKotor/releases/download/v0.5.4/KOTOR.vpk",
+      "archive_identifier": "VitaKotor",
+      "filename": "kotor v0.5.4.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-20T04:58:57+00:00",
+      "size_bytes": 2804145,
+      "title_id": "KOTR00001",
+      "sha256": "b495cb529d6773a39c11abe4969f2365137c734bd90764d3639f2a405c978943",
+      "md5": "afa37b953b7a00e900153b2c39de89c4",
+      "reconcile_checks": 0,
+      "retry_uploads": 0
     }
   },
   "superseded": {
