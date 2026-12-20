@@ -253,6 +253,65 @@
     ]
   },
   {
+    "id": "nfs-carbon",
+    "tid": "NFSCVITA0",
+    "n": "NFS Carbon",
+    "d": "Need for Speed Carbon, on the PS Vita",
+    "ld": "Need for Speed Carbon (PC v1.4) on the PS Vita: static recompilation of your own NFSC.exe with a sceGxm renderer. Unofficial fan port.",
+    "aids": [
+      "swisha33"
+    ],
+    "cid": "ports",
+    "sids": [
+      "racing",
+      "simulation",
+      "source-port"
+    ],
+    "v": "0.8.7",
+    "vd": "2026-12-20",
+    "req": "- PS Vita with HENkaku / Ensō and VitaShell\n- About 5.5 GB free on the memory card\n- CapUnlocker is strongly recommended: it lets the port use the Vita's fourth CPU core.",
+    "sz": 16318277,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Swisha33/NFSCVita/releases/download/v0.8.7/NFSCVita.vpk",
+        "sz": 16318277,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/NFSCVita/Game%20Files%20for%20PSVA.zip",
+        "sz": 4187593114,
+        "xp": "ux0:data/",
+        "ips": [
+          "NFSCVITA"
+        ]
+      },
+      {
+        "t": "Plugin",
+        "n": "CapUnlocker 1.4 (Recommended)",
+        "u": "https://archive.org/download/plugins-ps-vita/CapUnlocker.skprx",
+        "sz": 5222,
+        "xp": "ur0:tai/",
+        "sec": "*KERNEL",
+        "ln": "ur0:tai/CapUnlocker.skprx",
+        "rq": false
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/Swisha33/NFSCVita"
+      }
+    ],
+    "ic": "https://archive.org/download/NFSCVita/icon0.png",
+    "ss": [
+      "https://archive.org/download/NFSCVita/shot0.png"
+    ]
+  },
+  {
     "id": "nfs-underground-2",
     "tid": "NFSU2VITA",
     "n": "NFS Underground 2",
@@ -590,6 +649,48 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-vita-nfsu2/vita-nfsu2%20v0.3.2-alpha.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "vitasim",
+    "tid": "SIMS00001",
+    "n": "VitaSim",
+    "d": "The Sims Legacy Collection for PS Vita",
+    "ld": "VitaSim is a new engine, written from scratch for the PS Vita, that plays The Sims (2000) from the files of your own copy of The Sims Legacy Collection. It aims to look and behave as closely as possible to the original PC game.",
+    "aids": [
+      "reyanon"
+    ],
+    "cid": "ports",
+    "sids": [
+      "engine-port",
+      "simulation"
+    ],
+    "req": "- Custom objects, skins, walls and floors (CC) go into ux0:data/vitasim/Downloads/, as on the PC: copy your PC game's\n- bin). To bring a family over, copy its .FAM file into ux0:data/vitasim/UserData/Import/ (or from the PC's\n- You can also install the new VPK with VitaShell. Your saves and settings stay in ux0:data/vitasim/.",
+    "st": "Archive",
+    "v": "1.3.0",
+    "vd": "2026-12-20",
+    "sz": 3780212,
+    "ic": "https://archive.org/download/psvitaalive-vitasim/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-vitasim/shot_01.png",
+      "https://archive.org/download/psvitaalive-vitasim/shot_02.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1462745727",
+    "su": "https://github.com/Reyanon/VitaSim",
+    "rp": "https://github.com/Reyanon/VitaSim/releases/tag/v0.18.58",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Reyanon/VitaSim"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Reyanon/VitaSim/releases/download/v1.3.0/VitaSim_v1.3.0.vpk",
         "rec": true
       }
     ]
@@ -936,65 +1037,6 @@
         "u": "https://archive.org/download/psvitaalive-mushihimesama-vita/mushihimesama-vita%20v1.12.vpk",
         "rec": true
       }
-    ]
-  },
-  {
-    "id": "nfs-carbon",
-    "tid": "NFSCVITA0",
-    "n": "NFS Carbon",
-    "d": "Need for Speed Carbon, on the PS Vita",
-    "ld": "Need for Speed Carbon (PC v1.4) on the PS Vita: static recompilation of your own NFSC.exe with a sceGxm renderer. Unofficial fan port.",
-    "aids": [
-      "swisha33"
-    ],
-    "cid": "ports",
-    "sids": [
-      "racing",
-      "simulation",
-      "source-port"
-    ],
-    "v": "0.8.6",
-    "vd": "2026-12-19",
-    "req": "- PS Vita with HENkaku / Ensō and VitaShell\n- About 5.5 GB free on the memory card\n- CapUnlocker is strongly recommended: it lets the port use the Vita's fourth CPU core.",
-    "sz": 16191586,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://github.com/Swisha33/NFSCVita/releases/download/v0.8.6/NFSCVita.vpk",
-        "sz": 16191586,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/NFSCVita/Game%20Files%20for%20PSVA.zip",
-        "sz": 4187593114,
-        "xp": "ux0:data/",
-        "ips": [
-          "NFSCVITA"
-        ]
-      },
-      {
-        "t": "Plugin",
-        "n": "CapUnlocker 1.4 (Recommended)",
-        "u": "https://archive.org/download/plugins-ps-vita/CapUnlocker.skprx",
-        "sz": 5222,
-        "xp": "ur0:tai/",
-        "sec": "*KERNEL",
-        "ln": "ur0:tai/CapUnlocker.skprx",
-        "rq": false
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/Swisha33/NFSCVita"
-      }
-    ],
-    "ic": "https://archive.org/download/NFSCVita/icon0.png",
-    "ss": [
-      "https://archive.org/download/NFSCVita/shot0.png"
     ]
   },
   {
@@ -1826,48 +1868,6 @@
       "https://archive.org/download/dds1_title_16x9/dds1_title_16x9.png"
     ],
     "rp": "https://github.com/zilla416/DDS-port-releases/releases"
-  },
-  {
-    "id": "vitasim",
-    "tid": "SIMS00001",
-    "n": "VitaSim",
-    "d": "The Sims Legacy Collection for PS Vita",
-    "ld": "VitaSim is a new engine, written from scratch for the PS Vita, that plays The Sims (2000) from the files of your own copy of The Sims Legacy Collection. It aims to look and behave as closely as possible to the original PC game.",
-    "aids": [
-      "reyanon"
-    ],
-    "cid": "ports",
-    "sids": [
-      "engine-port",
-      "simulation"
-    ],
-    "req": "- Custom objects, skins, walls and floors (CC) go into ux0:data/vitasim/Downloads/, as on the PC: copy your PC game's\n- bin). To bring a family over, copy its .FAM file into ux0:data/vitasim/UserData/Import/ (or from the PC's\n- You can also install the new VPK with VitaShell. Your saves and settings stay in ux0:data/vitasim/.",
-    "st": "Archive",
-    "v": "1.2.0",
-    "vd": "2026-12-18",
-    "sz": 3778368,
-    "ic": "https://archive.org/download/psvitaalive-vitasim/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-vitasim/shot_01.png",
-      "https://archive.org/download/psvitaalive-vitasim/shot_02.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1462745727",
-    "su": "https://github.com/Reyanon/VitaSim",
-    "rp": "https://github.com/Reyanon/VitaSim/releases/tag/v0.18.58",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/Reyanon/VitaSim"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-vitasim/vitasim%20v1.2.0.vpk",
-        "rec": true
-      }
-    ]
   },
   {
     "id": "atlas-vita",
