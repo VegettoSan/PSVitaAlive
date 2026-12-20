@@ -1,5 +1,43 @@
 [
   {
+    "id": "age-of-empires-gold-edition",
+    "tid": "RISE00001",
+    "n": "Age of Empires - Gold Edition",
+    "d": "Play Age of Empires - Gold Edition on PS Vita. A Win32/x86 runtime runs the real EMPIRESX.EXE. You must supply your own game files.",
+    "ld": "Age of Empires - Gold Edition running natively on PlayStation Vita.\n\nThis port runs the genuine Win32 EMPIRESX.EXE through an x86-to-ARM runtime (based on D2Vita and winx86). Only the Windows layer is replaced: PE loader, import bridge and dynarec. The game itself is not rewritten.\n\nYou need your own copy of Age of Empires - Gold Edition. No game file is inside this app. Copy EMPIRESX.EXE, EMPIRES.EXE, language.dll, languagex.dll, DATA/, DATA2/, SYSTEM/FONTS/, sound/ and avi/ to ux0:data/AOERO/ on your Vita. See the README for the full file list.\n\nFeatures:\n- Solo play, saves in ux0:data/AOERO/save/.\n- MIDI background music and game sound through a built-in synthesizer. Optional: use the E-mu 8MBGSFX soundfont, renamed to soundfont.sf2 in ux0:data/AOERO/sound/, for richer music.\n- Pre-game RasterKid cracktro with built-in arpeggio music. X or START ends it at once; D2_CRACKTRO=0 in env.txt skips it.\n- Remappable physical controls via controls.txt (seeded on first boot from controls.reference.txt).\n- Settings and diagnostics via ux0:data/AOERO/env.txt.\n- Optional: the kubridge kernel plugin, which lets the JIT pool grow and gives better crash reports.\n\nNotes:\n- Intro and logo AVI movies are stubbed out by default to keep load times short. The game's AVI files use an old Indeo format the port cannot read.\n- The app is called \"Age of Empires - Gold Edition\" on the LiveArea and uses the title ID RISE00001.",
+    "aids": [
+      "rasterkid"
+    ],
+    "cid": "ports",
+    "sids": [
+      "source-port",
+      "strategy"
+    ],
+    "v": "1.0.0",
+    "vd": "2026-12-20",
+    "req": "PS Vita with HENkaku/enso and VitaShell. Your own copy of Age of Empires - Gold Edition files in ux0:data/AOERO/",
+    "sz": 8722569,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/RasterKid/aoe-gold-vita/releases/download/v1.0.0/aoe.ror.vpk",
+        "sz": 8722569,
+        "rec": true
+      },
+      {
+        "t": "Repository",
+        "n": "Age of Empires - Gold",
+        "u": "https://github.com/RasterKid/aoe-gold-vita"
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/ports.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/ports.png"
+    ]
+  },
+  {
     "id": "deus-ex-gxm",
     "tid": "DXGXM2000",
     "n": "Deus Ex GXM",
@@ -24,7 +62,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Ater-Solis/Deus_Ex_GXM/releases/download/1.04/DXV.vpk",
+        "u": "https://archive.org/download/psvitaalive-deus-ex-gxm/deus-ex-gxm%20v1.04.vpk",
         "sz": 2832989,
         "rec": true
       }
@@ -293,6 +331,54 @@
     "su": "https://github.com/Anezium/MikuPan-PSVita",
     "rp": "https://github.com/Anezium/MikuPan-PSVita/releases/tag/v1.00-beta",
     "cl": "First public beta for the 25th anniversary of Fatal Frame. Native 960 × 544 rendering, optional gyro aiming, experimental 60 FPS and optional Japanese audio. Tested on PS Vita hardware. The Night 1 hall mirror can slow the game down in both modes. A full playthrough is still pending."
+  },
+  {
+    "id": "spell-sword",
+    "tid": "SPELL0110",
+    "n": "Spell Sword",
+    "d": "Unofficial PS Vita port of Spell Sword, a pixel-art action platformer featuring arena combat, magic swords, missions and Endless mode.",
+    "ld": "Spell Sword is a pixel-art action platformer featuring fast-paced arena combat, magic swords, missions and Endless mode.\n\nThis unofficial PS Vita port by Boggy features native physical controls, controller-friendly menus, audio and performance improvements, working shop and saves, optional cheats and debug logging.\n\nOriginal game files are not included. Users must supply their own legally obtained Spell Sword 1.0.5 armeabi APK and prepare the required data using the instructions on GitHub. Tested on real PS Vita hardware.\n\nThe port is open source under GPL-3.0-only. Original game assets retain their respective copyrights.",
+    "aids": [
+      "enzobognar"
+    ],
+    "cid": "ports",
+    "sids": [
+      "action",
+      "platformer",
+      "engine-port"
+    ],
+    "v": "1.0.0",
+    "vd": "2026-12-20",
+    "req": "Modded PS Vita with kubridge and libshacccg.suprx installed.\n\nA legally obtained Spell Sword 1.0.5 armeabi APK, Python 3.8+ and FFmpeg are required for manual data preparation. See the GitHub README.\n\nAt least 300 MB of free storage is recommended for installation.",
+    "sz": 833253,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/EnzoBognar/SpellSword-Vita/releases/download/v1.0.0/Spell-Sword-1.0.0.vpk",
+        "sz": 833253,
+        "rec": true
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/EnzoBognar/SpellSword-Vita"
+      },
+      {
+        "t": "Issues",
+        "n": "Bug Reports",
+        "u": "https://github.com/EnzoBognar/SpellSword-Vita/issues"
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/EnzoBognar/SpellSword-Vita/main/sce_sys/icon0.png",
+    "sn": "GitHub",
+    "su": "https://github.com/EnzoBognar/SpellSword-Vita",
+    "rp": "https://github.com/EnzoBognar/SpellSword-Vita/releases/tag/v1.0.0",
+    "cl": "First stable PS Vita release. Native controls, controller-friendly menus, missions and Endless mode, audio and performance improvements, working shop, saves, optional cheats and debug logging.",
+    "ss": [
+      "https://raw.githubusercontent.com/EnzoBognar/SpellSword-Vita/main/sce_sys/icon0.png"
+    ]
   },
   {
     "id": "modernflow",

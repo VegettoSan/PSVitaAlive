@@ -1448,6 +1448,27 @@
     "ic": "https://avatars.githubusercontent.com/u/32636738?v=4"
   },
   {
+    "id": "enzobognar",
+    "n": "Boggy",
+    "av": "https://avatars.githubusercontent.com/u/110871103?v=4",
+    "b": "Homebrew Developer",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "Project repository",
+        "u": "https://github.com/EnzoBognar/SpellSword-Vita",
+        "rec": true
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/EnzoBognar",
+        "rec": false
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "bokoyoss",
     "n": "bokoyoss",
     "av": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png",
@@ -10192,6 +10213,21 @@
         "t": "Other",
         "n": "Buscar autor",
         "u": "https://github.com/search?q=Randall+Spychalla&type=users",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
+    "id": "rasterkid",
+    "n": "RasterKid",
+    "av": "https://avatars.githubusercontent.com/u/371258274?v=4",
+    "b": "Developer",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/RasterKid",
         "rec": true
       }
     ],
