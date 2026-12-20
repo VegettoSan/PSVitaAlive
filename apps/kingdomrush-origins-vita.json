@@ -16,9 +16,9 @@
   "v": "1.1",
   "vd": "2026-12-16",
   "sz": 4180842,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/kingdomrush-origins-vita/7e6300ec582a994e4cfdd6681969979a0bcc4b01479362b62cbe82e3794864e9.png",
+  "ic": "https://archive.org/download/psvitaalive-kingdomrush-origins-vita-kror00001/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/kingdomrush-origins-vita/91345bff0b0cae7762417c0ea8cc069366ca8d78708631e9e1b7bf36124a5428.png"
+    "https://archive.org/download/psvitaalive-kingdomrush-origins-vita-kror00001/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:1498075937",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/Przemek031/kingdomrush-origins-vita/releases/download/v1.1/KingdomRushOrigins.vpk",
+      "u": "https://archive.org/download/psvitaalive-kingdomrush-origins-vita-kror00001/kingdomrush-origins-vita%20v1.1.vpk",
       "rec": true
     }
   ]
