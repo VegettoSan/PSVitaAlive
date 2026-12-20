@@ -13,9 +13,9 @@
   ],
   "req": "- This download contains no game data. You need your own copy of the game (USA retail; the Xbox disc, and the PS2 disc for the Vita's button pictures) and the steps in the README (https://github.com/maxxieheart/towers-rebuilt-vita#download) to extract it and copy it to your Vita.\n- A trophy pack with 22 trophies and its own icons (needs the NoTrpDrm plugin)\n- No game data and no original code are in this repository. You need your own, legally\n- videos and texts from files you extract from your own disc. Please don't ask for game files\n- with its own icons: still no game data. You still need your own discs and the steps below,\n- Install the downloaded LOTR.vpk and copy for-vita\\lotr into ux0:data (step 3 below).\n- To install it, add CapUnlocker.skprx under KERNEL in ur0:tai/config.txt and reboot.\n- Copy for-vita\\LOTR.vpk to ux0: and the folder for-vita\\lotr into ux0:data.\n- In VitaShell, highlight ux0:LOTR.vpk, press CROSS and choose Install.",
   "st": "Archive",
-  "v": "1.8",
-  "vd": "2026-12-16",
-  "sz": 9343484,
+  "v": "1.9",
+  "vd": "2026-12-20",
+  "sz": 9344170,
   "ic": "https://archive.org/download/psvitaalive-towers-rebuilt-vita/icon0.png",
   "ss": [
     "https://archive.org/download/psvitaalive-towers-rebuilt-vita/shot_01.png"
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-towers-rebuilt-vita/towers-rebuilt-vita%20v1.8.vpk",
+      "u": "https://github.com/maxxieheart/towers-rebuilt-vita/releases/download/v1.9/LOTR.vpk",
       "rec": true
     }
   ]

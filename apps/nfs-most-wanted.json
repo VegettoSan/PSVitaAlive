@@ -12,8 +12,8 @@
     "racing",
     "source-port"
   ],
-  "v": "1.7.1-beta1",
-  "vd": "2026-12-09",
+  "v": "1.7.1",
+  "vd": "2026-12-20",
   "req": "- No Data",
   "sz": 4802268,
   "st": "Verified",
@@ -21,7 +21,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/nfsmw-vita/nfs-most-wanted%20v1.7.1-beta1.vpk",
+      "u": "https://github.com/germanalvarez15/nfsmw-vita/releases/download/1.7.1/nfsmw.vpk",
       "sz": 4802268,
       "rec": true
     },
