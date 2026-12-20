@@ -1,9 +1,9 @@
 {
   "id": "retrovault-vita",
   "tid": "RETROVLT1",
-  "n": "RetroVault Vita",
-  "d": "Native PS Vita game library with integrated emulation for nine classic systems, offline game information, optional cover search, save states, and local profiles. Bring your own games.",
-  "ld": "Browse a personal game library, customize covers, and launch supported games from RetroVault. It includes offline metadata, optional online lookup, screenshots, save states, and local profiles that do not require an account. Nintendo DS remains a preview backend. Version 1.23 includes the corrected native updater and profile-save handling.",
+  "n": "RetroVault",
+  "d": "Open-source retro gaming frontend for PS Vita supporting 11 systems, customizable profiles, achievements and integrated content updates.",
+  "ld": "Project Eclipse introduces a redesigned interface, animated companions, seasonal themes, customizable avatars, 24 achievements, local profiles, game artwork, multilingual descriptions, save states, an illustrated News Hub and optional moderated World Chat. The integrated Update Center supports application, database, cover, translation and customization updates. No games or BIOS files are included.",
   "aids": [
     "humpelfunftel"
   ],
@@ -11,19 +11,24 @@
   "sids": [
     "multi-system"
   ],
-  "req": "- Homebrew-enabled PS Vita and your own legally obtained ROMs. No ROMs or dumped BIOS are included.\n- Before updating, fully close RetroVault and back up ux0:data/RetroVault/. Install the corrected VPK over the existing bubble with VitaShell; do not uninstall or erase your user data. The in-app updater does not offer a reinstall of the same version.\n- Nintendo DS is experimental and requires kubridge 0.3.1 or newer and libshacccg.suprx, installed separately.",
+  "req": "Homebrew-enabled PS Vita. Use your own legally obtained game files. Back up ux0:data/RetroVault/ before updating. Nintendo DS support remains experimental and requires kubridge 0.3.1 or newer and libshacccg.suprx.",
   "st": "Verified",
-  "v": "1.25",
-  "vd": "2026-12-11",
-  "sz": 71130824,
-  "ic": "https://archive.org/download/psvitaalive-retrovault-vita/icon0.png",
+  "v": "2.18",
+  "vd": "2026-12-20",
+  "sz": 97670791,
+  "ic": "https://raw.githubusercontent.com/Humpelfunftel/RetroVault-Vita/main/release-media/v2.18/RetroVault-Eclipse-Icon-HD.png",
   "ss": [
-    "https://archive.org/download/psvitaalive-retrovault-vita/shot_01.png"
+    "https://raw.githubusercontent.com/Humpelfunftel/RetroVault-Vita/main/release-media/v2.18/11-main-page-christmas.png",
+    "https://raw.githubusercontent.com/Humpelfunftel/RetroVault-Vita/main/release-media/v2.18/12-game-library.png",
+    "https://raw.githubusercontent.com/Humpelfunftel/RetroVault-Vita/main/release-media/v2.18/04-player-profiles.png",
+    "https://raw.githubusercontent.com/Humpelfunftel/RetroVault-Vita/main/release-media/v2.18/06-community.png",
+    "https://raw.githubusercontent.com/Humpelfunftel/RetroVault-Vita/main/release-media/v2.18/07-news-hub.png"
   ],
+  "cl": "Project Eclipse 2.18: Complete interface redesign, 11 supported systems, optional World Chat, integrated updates, 24 achievements, animated companions, customization, Christmas theme, News Hub, improved performance and stability.",
   "sn": "Orbit",
   "si": "gh:1480403266",
   "su": "https://github.com/Humpelfunftel/RetroVault-Vita",
-  "rp": "https://github.com/Humpelfunftel/RetroVault-Vita/releases/tag/v1.23",
+  "rp": "https://github.com/Humpelfunftel/RetroVault-Vita/releases/tag/v2.18",
   "l": [
     {
       "t": "Repository",
@@ -33,9 +38,9 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-retrovault-vita/retrovault-vita%20v1.25.vpk",
+      "u": "https://github.com/Humpelfunftel/RetroVault-Vita/releases/download/v2.18/RetroVaultBeta-2.18.vpk",
       "rec": true,
-      "sz": 71130824
+      "sz": 97670791
     }
   ]
 }
