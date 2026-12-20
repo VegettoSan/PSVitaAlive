@@ -105,20 +105,6 @@
       "reconcile_checks": 0,
       "retry_uploads": 0,
       "last_checked_at": "2026-12-20T05:01:17+00:00"
-    },
-    "phantasy-star-zero": {
-      "version": "0.9.4",
-      "source_url": "https://github.com/kion-dgl/psz-decomp/releases/download/v0.9.4/psz-decomp-v0.9.4-vita.vpk",
-      "archive_identifier": "psvitaalive-phantasy-star-zero",
-      "filename": "phantasy-star-zero v0.9.4.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-20T05:01:26+00:00",
-      "size_bytes": 4556506,
-      "title_id": "PSZD00001",
-      "sha256": "0e22d31836a43a66c6a73c1624e487bf4fdb4227adc6c55c01408150c90f9b69",
-      "md5": "e5aa18206f4a669a39b39c5b5e1a5f5e",
-      "reconcile_checks": 0,
-      "retry_uploads": 0
     }
   },
   "superseded": {
