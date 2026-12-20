@@ -1,0 +1,37 @@
+{
+  "app_id": "age-of-empires-gold-edition",
+  "identifier": "psvitaalive-age-of-empires-gold-edition-rise00001",
+  "source_url": "https://github.com/RasterKid/aoe-gold-vita/releases/download/v1.0.0/aoe.ror.vpk",
+  "files": {
+    "age-of-empires-gold-edition v1.0.0.vpk": {
+      "size": 8722569,
+      "md5": "e38bd087008368e5cb978819c287e849",
+      "sha256": "d9aa289ac210f019411b447f5fe18e20697214ce2321bde2bc6480fa2ff870b8"
+    },
+    "SOURCES.txt": {
+      "size": 337,
+      "md5": "9f5b0871dc9892e1c0f6689107b24aeb",
+      "sha256": "b47f7a039fcae4dd17e1004c4cf3f00e95461bf585adfdcfc0489b9fcd60d54d"
+    }
+  },
+  "media": {},
+  "attempted": [
+    "age-of-empires-gold-edition v1.0.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-20T12:57:13+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "RISE00001",
+    "name": "Age of Empires - Gold Edition",
+    "search_title": "Age of Empires - Gold Edition",
+    "version": "1.0.0",
+    "repo": "RasterKid/aoe-gold-vita",
+    "tag": "v1.0.0",
+    "asset": "aoe.ror.vpk",
+    "url": "https://github.com/RasterKid/aoe-gold-vita/releases/download/v1.0.0/aoe.ror.vpk",
+    "size": 8722569,
+    "sha256": "d9aa289ac210f019411b447f5fe18e20697214ce2321bde2bc6480fa2ff870b8",
+    "creator": "RasterKid"
+  }
+}
