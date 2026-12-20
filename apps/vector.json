@@ -1,0 +1,46 @@
+{
+  "id": "vector",
+  "tid": "VECT00001",
+  "n": "Vector",
+  "d": "Loader port of Vector (Android, 1.2.0) to the PS Vita.",
+  "ld": "An unofficial port of Vector 1.2.0 (Nekki) to the PlayStation Vita.\n\nThis isn't a remake. The game's original ARM code runs unmodified on the Vita, and this project supplies everything underneath it: a loader for the game's Marmalade executable and a replacement for the runtime it was built on.\n\n- The whole single-player game: Story, Bonus levels and Hunter mode, at 60 fps.\n- The full edition, with no ads.\n- Button controls in runs and in the menus. The touchscreen works everywhere too.\n- The intro and ending videos, if you have ffmpeg when you prepare the game data.\n- Offline only.\n\nYou provide the game from your own copy of the APK: run make_game_data.py (from the release page) on it and copy the result to ux0:data/vector/. Nothing here runs without it.",
+  "aids": [
+    "franciscoclou"
+  ],
+  "cid": "ports",
+  "sids": [
+    "platformer",
+    "arcade",
+    "source-port"
+  ],
+  "v": "1.0",
+  "vd": "2026-12-20",
+  "req": "- kubridge.skprx\n- libshacccg.suprx\n- Game Data Files: Android (Vector 1.2.0 APK, prepared with make_game_data.py into ux0:data/vector/)\n- About 180 MB free on ux0:",
+  "sz": 1138641,
+  "st": "Verified",
+  "ic": "https://raw.githubusercontent.com/franciscoclou/vector-vita/v1.0/sce_sys/icon0.png",
+  "ss": [
+    "https://raw.githubusercontent.com/franciscoclou/vector-vita/v1.0/docs/shots/run.jpg",
+    "https://raw.githubusercontent.com/franciscoclou/vector-vita/v1.0/docs/shots/menu.jpg",
+    "https://raw.githubusercontent.com/franciscoclou/vector-vita/v1.0/docs/shots/controls.jpg"
+  ],
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/franciscoclou/vector-vita/releases/download/v1.0/Vector.vpk",
+      "sz": 1138641,
+      "rec": true
+    },
+    {
+      "t": "Official Website",
+      "n": "Release Page",
+      "u": "https://github.com/franciscoclou/vector-vita/releases/tag/v1.0"
+    },
+    {
+      "t": "Repository",
+      "n": "Github",
+      "u": "https://github.com/franciscoclou/vector-vita"
+    }
+  ]
+}
