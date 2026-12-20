@@ -13,17 +13,17 @@
     "simulation",
     "source-port"
   ],
-  "v": "0.8.6",
-  "vd": "2026-12-19",
+  "v": "0.8.7",
+  "vd": "2026-12-20",
   "req": "- PS Vita with HENkaku / Ensō and VitaShell\n- About 5.5 GB free on the memory card\n- CapUnlocker is strongly recommended: it lets the port use the Vita's fourth CPU core.",
-  "sz": 16191586,
+  "sz": 16318277,
   "st": "Verified",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/Swisha33/NFSCVita/releases/download/v0.8.6/NFSCVita.vpk",
-      "sz": 16191586,
+      "u": "https://github.com/Swisha33/NFSCVita/releases/download/v0.8.7/NFSCVita.vpk",
+      "sz": 16318277,
       "rec": true
     },
     {
