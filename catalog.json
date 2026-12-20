@@ -1,5 +1,39 @@
 [
   {
+    "id": "deus-ex-gxm",
+    "tid": "DXGXM2000",
+    "n": "Deus Ex GXM",
+    "d": "Native PS Vita port of Deus Ex with an sceGxm renderer.",
+    "ld": "Ater-Solis brings the original Deus Ex to Vita using OpenDE. The VPK does not include the PC game data.",
+    "aids": [
+      "ater-solis"
+    ],
+    "cid": "ports",
+    "sids": [
+      "fps"
+    ],
+    "req": "Requires your own Deus Ex GOTY 1112fm installation or the official 1002f demo. Copy System, Maps, Textures, Sounds and Music to ux0:data/DXV/game-data/. No kubridge or libshacccg plugin is required.",
+    "st": "Verified",
+    "v": "1.04",
+    "vd": "2026-12-20",
+    "sz": 2832989,
+    "ic": "https://archive.org/download/psvitaalive-deus-ex-gxm/icon0.png",
+    "su": "https://github.com/Ater-Solis/Deus_Ex_GXM",
+    "rp": "https://github.com/Ater-Solis/Deus_Ex_GXM/releases/tag/1.02",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Ater-Solis/Deus_Ex_GXM/releases/download/1.04/DXV.vpk",
+        "sz": 2832989,
+        "rec": true
+      }
+    ],
+    "ss": [
+      "https://archive.org/download/psvitaalive-deus-ex-gxm/icon0.png"
+    ]
+  },
+  {
     "id": "kotor",
     "tid": "KOTR00001",
     "n": "KOTOR",
@@ -46,6 +80,66 @@
     "ic": "https://archive.org/download/VitaKotor/icon0.png",
     "ss": [
       "https://archive.org/download/VitaKotor/shot0.png"
+    ]
+  },
+  {
+    "id": "nfs-underground-2",
+    "tid": "NFSU2VITA",
+    "n": "NFS Underground 2",
+    "d": "Need for Speed Underground 2 port for the PS VITA",
+    "ld": "A fan project that enables you to play your own PC copy of Need For Speed Underground 2 (Version 1.2) on your PS VITA.",
+    "aids": [
+      "danos-x5"
+    ],
+    "cid": "ports",
+    "sids": [
+      "racing",
+      "simulation",
+      "strategy",
+      "source-port"
+    ],
+    "v": "0.9.9",
+    "vd": "2026-12-20",
+    "req": "- PS Vita with HENkaku / Ensō and VitaShell\n- About 2.5 GB free on the memory card\n- CapUnlocker is recommended: it lets the port use the Vita's fourth CPU core.\n- PSVshell is optional but recommended in this playtest state: overclocking the CPU to 500 MHz with it increases performance.",
+    "sz": 15393514,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/danos-x5/NFSUG2_VITA/releases/download/v0.9.9/NFSU2VITA.vpk",
+        "sz": 15393514,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/NFSUG2_VITA/Game%20Files%20for%20PSVA.zip",
+        "sz": 2899102925,
+        "xp": "ux0:data/",
+        "ips": [
+          "NeedForSpeedUnderground2"
+        ]
+      },
+      {
+        "t": "Plugin",
+        "n": "CapUnlocker 1.4 (Recommended)",
+        "u": "https://archive.org/download/plugins-ps-vita/CapUnlocker.skprx",
+        "sz": 5837,
+        "xp": "ur0:tai/",
+        "sec": "*KERNEL",
+        "ln": "ur0:tai/CapUnlocker.skprx",
+        "rq": false
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/danos-x5/NFSUG2_VITA"
+      }
+    ],
+    "ic": "https://archive.org/download/NFSUG2_VITA/icon0.png",
+    "ss": [
+      "https://archive.org/download/NFSUG2_VITA/shot0.png"
     ]
   },
   {
@@ -152,7 +246,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Anezium/MikuPan-PSVita/releases/download/v1.2.1-beta/Project-Zero-EU-25th.vpk",
+        "u": "https://archive.org/download/psvitaalive-project-zero/project-zero%20v1.2.1-beta.vpk",
         "sz": 11802093,
         "rec": true
       },
@@ -803,7 +897,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/CBOC-Vita-Lab/galaxy-vita/releases/download/v3.2.2/Galaxy-Vita.vpk",
+        "u": "https://archive.org/download/smg-vita/super-mario-galaxy%20v3.2.2.vpk",
         "sz": 13917692,
         "rec": true
       },
@@ -3125,66 +3219,6 @@
     ]
   },
   {
-    "id": "nfs-underground-2",
-    "tid": "NFSU2VITA",
-    "n": "NFS Underground 2",
-    "d": "Need for Speed Underground 2 port for the PS VITA",
-    "ld": "A fan project that enables you to play your own PC copy of Need For Speed Underground 2 (Version 1.2) on your PS VITA.",
-    "aids": [
-      "danos-x5"
-    ],
-    "cid": "ports",
-    "sids": [
-      "racing",
-      "simulation",
-      "strategy",
-      "source-port"
-    ],
-    "v": "0.9.8",
-    "vd": "2026-12-15",
-    "req": "- PS Vita with HENkaku / Ensō and VitaShell\n- About 2.5 GB free on the memory card\n- CapUnlocker is recommended: it lets the port use the Vita's fourth CPU core.\n- PSVshell is optional but recommended in this playtest state: overclocking the CPU to 500 MHz with it increases performance.",
-    "sz": 13731019,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/NFSUG2_VITA/nfs-underground-2%20v0.9.8.vpk",
-        "sz": 13731019,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/NFSUG2_VITA/Game%20Files%20for%20PSVA.zip",
-        "sz": 2899102925,
-        "xp": "ux0:data/",
-        "ips": [
-          "NeedForSpeedUnderground2"
-        ]
-      },
-      {
-        "t": "Plugin",
-        "n": "CapUnlocker 1.4 (Recommended)",
-        "u": "https://archive.org/download/plugins-ps-vita/CapUnlocker.skprx",
-        "sz": 5837,
-        "xp": "ur0:tai/",
-        "sec": "*KERNEL",
-        "ln": "ur0:tai/CapUnlocker.skprx",
-        "rq": false
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/danos-x5/NFSUG2_VITA"
-      }
-    ],
-    "ic": "https://archive.org/download/NFSUG2_VITA/icon0.png",
-    "ss": [
-      "https://archive.org/download/NFSUG2_VITA/shot0.png"
-    ]
-  },
-  {
     "id": "nfsse",
     "tid": "NFSSE0001",
     "n": "The Need for Speed: Special Edition",
@@ -4126,40 +4160,6 @@
         "u": "https://archive.org/download/psvitaalive-chaos-legion-vita-port/chaos-legion-vita-port%20v1.2.3.vpk",
         "rec": true
       }
-    ]
-  },
-  {
-    "id": "deus-ex-gxm",
-    "tid": "DXGXM2000",
-    "n": "Deus Ex GXM",
-    "d": "Native PS Vita port of Deus Ex with an sceGxm renderer.",
-    "ld": "Ater-Solis brings the original Deus Ex to Vita using OpenDE. The VPK does not include the PC game data.",
-    "aids": [
-      "ater-solis"
-    ],
-    "cid": "ports",
-    "sids": [
-      "fps"
-    ],
-    "req": "Requires your own Deus Ex GOTY 1112fm installation or the official 1002f demo. Copy System, Maps, Textures, Sounds and Music to ux0:data/DXV/game-data/. No kubridge or libshacccg plugin is required.",
-    "st": "Verified",
-    "v": "1.03",
-    "vd": "2026-12-13",
-    "sz": 2752411,
-    "ic": "https://archive.org/download/psvitaalive-deus-ex-gxm/icon0.png",
-    "su": "https://github.com/Ater-Solis/Deus_Ex_GXM",
-    "rp": "https://github.com/Ater-Solis/Deus_Ex_GXM/releases/tag/1.02",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-deus-ex-gxm/deus-ex-gxm%20v1.03.vpk",
-        "sz": 2752411,
-        "rec": true
-      }
-    ],
-    "ss": [
-      "https://archive.org/download/psvitaalive-deus-ex-gxm/icon0.png"
     ]
   },
   {
