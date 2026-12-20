@@ -1,0 +1,34 @@
+{
+  "id": "age-of-empires-gold-edition",
+  "tid": "RISE00001",
+  "n": "Age of Empires - Gold Edition",
+  "d": "Play Age of Empires - Gold Edition on PS Vita. A Win32/x86 runtime runs the real EMPIRESX.EXE. You must supply your own game files.",
+  "ld": "Age of Empires - Gold Edition running natively on PlayStation Vita.\n\nThis port runs the genuine Win32 EMPIRESX.EXE through an x86-to-ARM runtime (based on D2Vita and winx86). Only the Windows layer is replaced: PE loader, import bridge and dynarec. The game itself is not rewritten.\n\nYou need your own copy of Age of Empires - Gold Edition. No game file is inside this app. Copy EMPIRESX.EXE, EMPIRES.EXE, language.dll, languagex.dll, DATA/, DATA2/, SYSTEM/FONTS/, sound/ and avi/ to ux0:data/AOERO/ on your Vita. See the README for the full file list.\n\nFeatures:\n- Solo play, saves in ux0:data/AOERO/save/.\n- MIDI background music and game sound through a built-in synthesizer. Optional: use the E-mu 8MBGSFX soundfont, renamed to soundfont.sf2 in ux0:data/AOERO/sound/, for richer music.\n- Pre-game RasterKid cracktro with built-in arpeggio music. X or START ends it at once; D2_CRACKTRO=0 in env.txt skips it.\n- Remappable physical controls via controls.txt (seeded on first boot from controls.reference.txt).\n- Settings and diagnostics via ux0:data/AOERO/env.txt.\n- Optional: the kubridge kernel plugin, which lets the JIT pool grow and gives better crash reports.\n\nNotes:\n- Intro and logo AVI movies are stubbed out by default to keep load times short. The game's AVI files use an old Indeo format the port cannot read.\n- The app is called \"Age of Empires - Gold Edition\" on the LiveArea and uses the title ID RISE00001.",
+  "aids": [
+    "rasterkid"
+  ],
+  "cid": "ports",
+  "sids": [
+    "source-port",
+    "strategy"
+  ],
+  "v": "1.0.0",
+  "vd": "2026-12-20",
+  "req": "PS Vita with HENkaku/enso and VitaShell. Your own copy of Age of Empires - Gold Edition files in ux0:data/AOERO/",
+  "sz": 8722569,
+  "st": "Verified",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/RasterKid/aoe-gold-vita/releases/download/v1.0.0/aoe.ror.vpk",
+      "sz": 8722569,
+      "rec": true
+    },
+    {
+      "t": "Repository",
+      "n": "Age of Empires - Gold",
+      "u": "https://github.com/RasterKid/aoe-gold-vita"
+    }
+  ]
+}
