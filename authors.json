@@ -7960,6 +7960,21 @@
     "ic": "https://github.com/McCallum99.png"
   },
   {
+    "id": "mctery",
+    "n": "mctery",
+    "av": "https://avatars.githubusercontent.com/u/17191361?v=4",
+    "b": "Developer",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/mctery",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "mdashk",
     "n": "MDashK",
     "av": "https://github.com/MDashK.png",
