@@ -59,21 +59,6 @@
       "retry_uploads": 0,
       "last_checked_at": "2026-12-20T12:15:26+00:00"
     },
-    "engstrom": {
-      "version": "0.2.4",
-      "source_url": "https://github.com/fthdgn-gh/Engstrom/releases/download/v0.2.4/engstrom-0.2.4-vita.vpk",
-      "archive_identifier": "psvitaalive-engstrom",
-      "filename": "engstrom v0.2.4.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-20T16:25:31+00:00",
-      "size_bytes": 8737844,
-      "title_id": "ENGS00001",
-      "sha256": "04c8108f4ab90b75eb194082b8318061e350748db99c67e5997d8b5e5eafbc28",
-      "md5": "f2ccd9c377da14f6e5a60c2a48826985",
-      "reconcile_checks": 0,
-      "retry_uploads": 0,
-      "last_checked_at": "2026-12-20T16:26:51+00:00"
-    },
     "nfs-carbon": {
       "version": "0.8.7",
       "source_url": "https://github.com/Swisha33/NFSCVita/releases/download/v0.8.7/NFSCVita.vpk",
@@ -289,7 +274,7 @@
       "version": "0.3.0",
       "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
       "queued_at": "2026-12-15T17:26:02+00:00",
-      "last_deferred_at": "2026-12-20T19:20:58+00:00",
+      "last_deferred_at": "2026-12-20T19:36:08+00:00",
       "last_status": "WAITING_SOURCE"
     }
   ]
