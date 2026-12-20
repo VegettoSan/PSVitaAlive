@@ -88,20 +88,6 @@
       "reconcile_checks": 0,
       "retry_uploads": 0,
       "last_checked_at": "2026-12-20T21:39:58+00:00"
-    },
-    "towers-rebuilt-vita": {
-      "version": "1.9",
-      "source_url": "https://github.com/maxxieheart/towers-rebuilt-vita/releases/download/v1.9/LOTR.vpk",
-      "archive_identifier": "psvitaalive-towers-rebuilt-vita",
-      "filename": "towers-rebuilt-vita v1.9.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-20T21:41:32+00:00",
-      "size_bytes": 9344170,
-      "title_id": "LOTR00002",
-      "sha256": "ad4347a684b74bbc8ce19cabbfa35067554a7b1109f0232cb96fff72ea06a85d",
-      "md5": "8e3e96c6d51024abd7cdf93490cff446",
-      "reconcile_checks": 0,
-      "retry_uploads": 0
     }
   },
   "superseded": {
