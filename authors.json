@@ -11849,6 +11849,31 @@
     "ic": "https://github.com/svennd.png"
   },
   {
+    "id": "swaggheavyy",
+    "n": "SwaggHeavyy",
+    "av": "https://github.com/Swaggheavyy.png",
+    "b": "Maker of the Cover Flow launchers for PS Vita, PSP, PS3, PS4 and PS5. Free forever.",
+    "l": [
+      {
+        "t": "GitHub",
+        "n": "GitHub",
+        "u": "https://github.com/Swaggheavyy",
+        "rec": true
+      },
+      {
+        "t": "Other",
+        "n": "YouTube",
+        "u": "https://www.youtube.com/@SwaggHeavyy"
+      },
+      {
+        "t": "Other",
+        "n": "Ko-fi",
+        "u": "https://ko-fi.com/swaggheavyy"
+      }
+    ],
+    "ic": "https://github.com/Swaggheavyy.png"
+  },
+  {
     "id": "sweetpalma",
     "n": "SweetPalma",
     "av": "https://avatars.githubusercontent.com/u/17027163?v=4",
