@@ -590,10 +590,10 @@
     "v": "0.3.1",
     "vd": "2026-12-19",
     "sz": 11069939,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/punisher-vita/0e62e48ee932a3d5fe0d0c94278184e81ec665cbf5d3545a05c4c6a1cd05ce61.png",
+    "ic": "https://archive.org/download/psvitaalive-punisher-vita-punr00001/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/punisher-vita/0d9fba18b44743bab7dd05dd48d75f1c47df21160214eeedc3002a46a2aea310.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/punisher-vita/6d72d11361a22d870d44b52a35e2c70bb00acf8f7f51534a4a0a9bedaea17951.png"
+      "https://archive.org/download/psvitaalive-punisher-vita-punr00001/shot_01.png",
+      "https://archive.org/download/psvitaalive-punisher-vita-punr00001/shot_02.png"
     ],
     "sn": "Orbit",
     "si": "gh:1502482790",
@@ -608,7 +608,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/HenryKun55/punisher-vita/releases/download/v0.3.1/punisher.vpk",
+        "u": "https://archive.org/download/psvitaalive-punisher-vita-punr00001/punisher-vita%20v0.3.1.vpk",
         "rec": true
       }
     ]
@@ -707,7 +707,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/disp06/vibe-ps-vita-music-player/releases/download/v1.47/vibe.vpk",
+        "u": "https://archive.org/download/psvitaalive-vibe-ps-vita-music-player/vibe-ps-vita-music-player%20v1.47.vpk",
         "rec": true
       }
     ]
@@ -2215,9 +2215,9 @@
     "v": "1.1",
     "vd": "2026-12-16",
     "sz": 4148808,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/kingdomrush-frontiers-vita/ba6374c52d4b9de5d5e83a413a44a9d2f8d3b8b7677013ff026e5678af6ad53b.png",
+    "ic": "https://archive.org/download/psvitaalive-kingdomrush-frontiers-vita-krfr00001/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/kingdomrush-frontiers-vita/b5f90052c835ee99743816e70b33ea0f54bf046c860b1d376dabe1ebf5b394e2.png"
+      "https://archive.org/download/psvitaalive-kingdomrush-frontiers-vita-krfr00001/shot_01.png"
     ],
     "sn": "Orbit",
     "si": "gh:1497791036",
@@ -2232,7 +2232,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Przemek031/kingdomrush-frontiers-vita/releases/download/v1.1/KingdomRushFrontiers.vpk",
+        "u": "https://archive.org/download/psvitaalive-kingdomrush-frontiers-vita-krfr00001/kingdomrush-frontiers-vita%20v1.1.vpk",
         "rec": true
       }
     ]
