@@ -1,0 +1,56 @@
+{
+  "app_id": "nfs4",
+  "identifier": "psvitaalive-nfs4-nfs400001",
+  "source_url": "https://github.com/Buyukcaglar/nfs4/releases/download/v1.0/NFS4-v1.0-PSVita-nodata.vpk",
+  "files": {
+    "nfs4 v1.0.vpk": {
+      "size": 4580761,
+      "md5": "dc669e42939c1b30c2b7a9e1d4b5bd02",
+      "sha256": "2bd30c38aa1389adb1eeb0143bfc45d05be2ab3fda83a3b7dabec7d36169754a"
+    },
+    "icon0.png": {
+      "size": 12592,
+      "md5": "5e855bbe23a0606812f6871e46622c9b",
+      "sha256": "922018577f8cb582fe52d7354c69a0a031802663d6742b8bc119baa5774a9e97"
+    },
+    "shot_01.jpg": {
+      "size": 91261,
+      "md5": "6bfa96921c1c28e4f23253d726849980",
+      "sha256": "062eeff8e8462bc2b9599a630c92839cfd38a77c58539133c692756480708223"
+    },
+    "shot_02.png": {
+      "size": 400806,
+      "md5": "631bdbb2677ceac7132def094d1d9c60",
+      "sha256": "a22aa303b5935832368167f9e5aadac197aff9e47fc6c084669bf2ce998e5aff"
+    },
+    "SOURCES.txt": {
+      "size": 813,
+      "md5": "c4d523b3c4315a07f67b9eb0293405f5",
+      "sha256": "ba91f2c2d45ea877526aaca86243b1e02b3c8fe8c64d0097e94d332bad58f5b3"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nfs4/922018577f8cb582fe52d7354c69a0a031802663d6742b8bc119baa5774a9e97.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nfs4/062eeff8e8462bc2b9599a630c92839cfd38a77c58539133c692756480708223.jpg": "shot_01.jpg",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nfs4/a22aa303b5935832368167f9e5aadac197aff9e47fc6c084669bf2ce998e5aff.png": "shot_02.png"
+  },
+  "attempted": [
+    "nfs4 v1.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-20T23:33:38+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "NFS400001",
+    "name": "Need for Speed: High Stakes",
+    "search_title": "Need for Speed  High Stakes",
+    "version": "1.0",
+    "repo": "Buyukcaglar/nfs4",
+    "tag": "v1.0",
+    "asset": "NFS4-v1.0-PSVita-nodata.vpk",
+    "url": "https://github.com/Buyukcaglar/nfs4/releases/download/v1.0/NFS4-v1.0-PSVita-nodata.vpk",
+    "size": 4580761,
+    "sha256": "2bd30c38aa1389adb1eeb0143bfc45d05be2ab3fda83a3b7dabec7d36169754a",
+    "creator": "Onur Büyükçağlar"
+  }
+}
