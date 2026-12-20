@@ -62,7 +62,7 @@
     "shot_05.png",
     "SOURCES.txt"
   ],
-  "status": "CREATING",
+  "status": "PUBLISHED_VERIFIED",
   "created_at": "2026-12-20T17:28:35+00:00",
   "source_spec": {
     "automatic": true,
@@ -77,5 +77,6 @@
     "size": 12663426,
     "sha256": "3ab9e314e65aea6a4797de05961b797103cd04067b56021bdad1744c1ea60eec",
     "creator": "SwaggHeavyy"
-  }
+  },
+  "completed_at": "2026-12-20T19:22:23+00:00"
 }

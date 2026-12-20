@@ -21,7 +21,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/Swaggheavyy/CoverFlowVita/releases/download/v1.0/CoverFlowVita.vpk",
+      "u": "https://archive.org/download/psvitaalive-coverflow-vita-cfvita001/coverflow-vita%20v1.0.vpk",
       "sz": 12663426,
       "rec": true
     },
@@ -36,13 +36,13 @@
       "u": "https://github.com/Swaggheavyy/CoverFlowVita/issues"
     }
   ],
-  "ic": "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/sce_sys/icon0.png",
+  "ic": "https://archive.org/download/psvitaalive-coverflow-vita-cfvita001/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/liquid-glass.png",
-    "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/crossbar.png",
-    "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/case-open.png",
-    "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/background-picker.png",
-    "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/colour-picker.png"
+    "https://archive.org/download/psvitaalive-coverflow-vita-cfvita001/shot_01.png",
+    "https://archive.org/download/psvitaalive-coverflow-vita-cfvita001/shot_02.png",
+    "https://archive.org/download/psvitaalive-coverflow-vita-cfvita001/shot_03.png",
+    "https://archive.org/download/psvitaalive-coverflow-vita-cfvita001/shot_04.png",
+    "https://archive.org/download/psvitaalive-coverflow-vita-cfvita001/shot_05.png"
   ],
   "sn": "GitHub",
   "su": "https://github.com/Swaggheavyy/CoverFlowVita",
