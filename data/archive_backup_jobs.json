@@ -86,7 +86,8 @@
       "sha256": "291a87120bb368485d96306d26e6dc3742f55f5c631a8408588e1d87d4535ede",
       "md5": "c46aadbde4defa49e112274f05aee660",
       "reconcile_checks": 0,
-      "retry_uploads": 0
+      "retry_uploads": 0,
+      "last_checked_at": "2026-12-20T17:25:03+00:00"
     }
   },
   "superseded": {
@@ -277,10 +278,10 @@
     },
     {
       "app_id": "nfs-carbon",
-      "version": "0.8.6",
-      "source_url": "https://github.com/Swisha33/NFSCVita/releases/download/v0.8.6/NFSCVita.vpk",
+      "version": "0.8.7",
+      "source_url": "https://github.com/Swisha33/NFSCVita/releases/download/v0.8.7/NFSCVita.vpk",
       "queued_at": "2026-12-19T23:59:04+00:00",
-      "last_deferred_at": "2026-12-20T16:29:24+00:00",
+      "last_deferred_at": "2026-12-20T17:25:03+00:00",
       "last_status": "VERIFYING"
     },
     {
@@ -288,7 +289,7 @@
       "version": "0.3.0",
       "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
       "queued_at": "2026-12-15T17:26:02+00:00",
-      "last_deferred_at": "2026-12-20T16:29:32+00:00",
+      "last_deferred_at": "2026-12-20T17:25:20+00:00",
       "last_status": "WAITING_SOURCE"
     }
   ]
