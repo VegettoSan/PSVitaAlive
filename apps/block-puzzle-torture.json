@@ -17,9 +17,9 @@
   "sz": 23865037,
   "ic": "https://pacmanics.com/ps-vita/block-puzzle-torture/Block-Puzzle-Torture-PacmanicS-Bubble-128x128.png",
   "ss": [
-    "https://raw.githubusercontent.com/pacmanics/Block-Puzzle-Torture-PSVita/v1.0.0/docs/screenshots/level3.png",
-    "https://raw.githubusercontent.com/pacmanics/Block-Puzzle-Torture-PSVita/v1.0.0/docs/screenshots/bin-hint.png",
-    "https://raw.githubusercontent.com/pacmanics/Block-Puzzle-Torture-PSVita/v1.0.0/docs/screenshots/vita-menu.png"
+    "https://archive.org/download/psvitaalive-block-puzzle-torture-blkpuzpac/shot_01.png",
+    "https://archive.org/download/psvitaalive-block-puzzle-torture-blkpuzpac/shot_02.png",
+    "https://archive.org/download/psvitaalive-block-puzzle-torture-blkpuzpac/shot_03.png"
   ],
   "req": "Homebrew-enabled PS Vita. No separate game data required.",
   "rp": "https://github.com/pacmanics/Block-Puzzle-Torture-PSVita/releases/tag/v1.0.0",
@@ -27,7 +27,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/pacmanics/Block-Puzzle-Torture-PSVita/releases/download/v1.0.0/block-puzzle-torture-vita-v1.0.0.vpk",
+      "u": "https://archive.org/download/psvitaalive-block-puzzle-torture-blkpuzpac/block-puzzle-torture%20v1.0.0.vpk",
       "sz": 23865037,
       "rec": true
     },
