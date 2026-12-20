@@ -35,7 +35,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dissidia-012-ps-vita-native-recomp/32d9462392aad6e32823bed35bce7cd85c814a37ec8a536df1d0ba203555ff71.png": "shot_02.png"
   },
   "attempted": [
-    "dissidia-012-ps-vita-native-recomp dev-build-296--2c1bd8d94a96497376bd6365.vpk"
+    "dissidia-012-ps-vita-native-recomp dev-build-296--2c1bd8d94a96497376bd6365.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-20T19:25:05+00:00",
