@@ -1,0 +1,50 @@
+{
+  "app_id": "sheep-dog-n-wolf-revitalized",
+  "identifier": "psvitaalive-sheep-dog-n-wolf-revitalized-sdwr00001",
+  "source_url": "https://github.com/maxxieheart/Sheep-Dog-n-Wolf-reVITAlized/releases/download/v1.0/SheepD3D.vpk",
+  "files": {
+    "sheep-dog-n-wolf-revitalized v1.0.vpk": {
+      "size": 2518646,
+      "md5": "6da6f7f52dc9c7d6bf3af2e5c118fac2",
+      "sha256": "4dc01ebb50ab7dfeb64adfd81753740cd5df18ec91083904a919b61c2fb920b7"
+    },
+    "icon0.png": {
+      "size": 3002,
+      "md5": "5d522c57baf35e8e4193c78ee20831f8",
+      "sha256": "66caf56812ab68e93561a45e53582ad075dcabe758f55f25f2ba82faa6106e38"
+    },
+    "shot_01.png": {
+      "size": 25058,
+      "md5": "a504f13417110b43df42563fae1add64",
+      "sha256": "a4f5fb3dc1d4cd0da0f26223565102160cc3d79b3cdee25d3ebe998c8e810d1f"
+    },
+    "SOURCES.txt": {
+      "size": 753,
+      "md5": "825b8fba25ad1219a5c9cd752c2d3e6b",
+      "sha256": "3ebe6002f9753ed2f69150448b6b46317aacad56fc400a0dfd38f927b85bbf77"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/sheep-dog-n-wolf-revitalized/66caf56812ab68e93561a45e53582ad075dcabe758f55f25f2ba82faa6106e38.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/sheep-dog-n-wolf-revitalized/a4f5fb3dc1d4cd0da0f26223565102160cc3d79b3cdee25d3ebe998c8e810d1f.png": "shot_01.png"
+  },
+  "attempted": [
+    "sheep-dog-n-wolf-revitalized v1.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-20T23:35:44+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "SDWR00001",
+    "name": "Sheep, Dog 'n' Wolf reVITAlized",
+    "search_title": "Sheep  Dog  n  Wolf reVITAlized",
+    "version": "1.0",
+    "repo": "maxxieheart/Sheep-Dog-n-Wolf-reVITAlized",
+    "tag": "v1.0",
+    "asset": "SheepD3D.vpk",
+    "url": "https://github.com/maxxieheart/Sheep-Dog-n-Wolf-reVITAlized/releases/download/v1.0/SheepD3D.vpk",
+    "size": 2518646,
+    "sha256": "4dc01ebb50ab7dfeb64adfd81753740cd5df18ec91083904a919b61c2fb920b7",
+    "creator": "maxxieheart"
+  }
+}
