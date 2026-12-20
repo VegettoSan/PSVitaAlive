@@ -105,20 +105,6 @@
       "reconcile_checks": 0,
       "retry_uploads": 0,
       "last_checked_at": "2026-12-20T05:01:17+00:00"
-    },
-    "otakio": {
-      "version": "1.1.7",
-      "source_url": "https://github.com/Garryth69/otakio/releases/download/v1.1.7/Otakio-1.1.7.vpk",
-      "archive_identifier": "psvitaalive-otakio",
-      "filename": "otakio v1.1.7.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-20T05:03:02+00:00",
-      "size_bytes": 12522755,
-      "title_id": "OTAK00001",
-      "sha256": "4701902a7eeef85df5bfaf76a6ca24941919da4ce61ccc4cde38428e3306939a",
-      "md5": "7dd059fd2c66f16ac9cb92f0ef6b0f56",
-      "reconcile_checks": 0,
-      "retry_uploads": 0
     }
   },
   "superseded": {
