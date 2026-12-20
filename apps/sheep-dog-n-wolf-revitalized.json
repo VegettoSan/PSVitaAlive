@@ -1,0 +1,40 @@
+{
+  "id": "sheep-dog-n-wolf-revitalized",
+  "tid": "SDWR00001",
+  "n": "Sheep, Dog 'n' Wolf reVITAlized",
+  "d": "Unofficial PS Vita port of Sheep, Dog 'n' Wolf, built on Rewooled. No game data included: you need your own copy of the PC game.",
+  "ld": "Sheep, Dog 'n' Wolf reVITAlized** is an unofficial, non-commercial port of *Sheep, Dog 'n' Wolf* (*Sheep Raider*, 1999), the PC game, to the **PS Vita**.",
+  "aids": [
+    "maxxieheart"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- No game data is included. You need your own copy of the PC game. SheepD3D.vpk holds only the port's own program, its own bubble and LiveArea pictures (no game art) and a trophy pack with its own badges. SheepDogWolfVitaInstaller.exe holds only the installer's own code, two of the repository's tools, Python and one open font.\n- Make sure ur0:data/libshacccg.suprx is on the Vita.\n- No game data is in this repository. You need your own, legally owned copy of the PC game. The port reads all\n- levels, pictures, sounds, music and movies from your copy's files. Please don't ask for game files or open issues\n- its own badges: still no game data. You need your own copy of the PC game, copied to the Vita as the wiki's\n- Copy the sheepdogwolf folder it made into ux0:data/ on the Vita, and install SheepD3D.vpk with VitaShell.\n- You need to provide your own files from the original game version, this project does not include any assets",
+  "st": "Archive",
+  "v": "1.0",
+  "vd": "2026-12-20",
+  "sz": 2518646,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/sheep-dog-n-wolf-revitalized/66caf56812ab68e93561a45e53582ad075dcabe758f55f25f2ba82faa6106e38.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/sheep-dog-n-wolf-revitalized/a4f5fb3dc1d4cd0da0f26223565102160cc3d79b3cdee25d3ebe998c8e810d1f.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1504833794",
+  "su": "https://github.com/maxxieheart/Sheep-Dog-n-Wolf-reVITAlized",
+  "rp": "https://github.com/maxxieheart/Sheep-Dog-n-Wolf-reVITAlized/releases/tag/v1.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/maxxieheart/Sheep-Dog-n-Wolf-reVITAlized"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/maxxieheart/Sheep-Dog-n-Wolf-reVITAlized/releases/download/v1.0/SheepD3D.vpk",
+      "rec": true
+    }
+  ]
+}

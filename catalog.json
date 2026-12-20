@@ -545,6 +545,47 @@
     ]
   },
   {
+    "id": "nfs4",
+    "tid": "NFS400001",
+    "n": "Need for Speed: High Stakes",
+    "d": "Need for Speed: High Stakes native port for PS3, PS Vita and Windows (static recompilation; bring your own game)",
+    "ld": "A native port of **Need for Speed: High Stakes** (1999; Road Challenge in Europe) with the community Modern Patch v0.1.0**, for **PlayStation 3**, **PS Vita** and **Windows**. The game program is translated to C by this project's own static recompiler. It runs natively with its own renderer, sound and controls. There is no emulator and no Windows compatibility layer.",
+    "aids": [
+      "buyukcaglar"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- The downloads contain no game data. You need your own copy of the game (a PC disc) and the free\n- PS Vita: copy the same four to ux0:data/NFS4/GAME/.\n- NEEDS: a PS Vita or PlayStation TV with HENkaku/Enso and VitaShell, about 550 MB free on ux0:.\n- COPY THE GAME FILES (once)\n- ur0:data/libshacccg.suprx (the usual ShaRKF00D install).",
+    "st": "Archive",
+    "v": "1.0",
+    "vd": "2026-12-20",
+    "sz": 4580761,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nfs4/922018577f8cb582fe52d7354c69a0a031802663d6742b8bc119baa5774a9e97.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nfs4/062eeff8e8462bc2b9599a630c92839cfd38a77c58539133c692756480708223.jpg",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nfs4/a22aa303b5935832368167f9e5aadac197aff9e47fc6c084669bf2ce998e5aff.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1504867795",
+    "su": "https://github.com/Buyukcaglar/nfs4",
+    "rp": "https://github.com/Buyukcaglar/nfs4/releases/tag/v1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Buyukcaglar/nfs4"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Buyukcaglar/nfs4/releases/download/v1.0/NFS4-v1.0-PSVita-nodata.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "otakio",
     "tid": "OTAK00001",
     "n": "Otakio",
@@ -739,6 +780,46 @@
         "u": "https://archive.org/download/psvitaalive-retrovault-vita/retrovault-vita%20v2.18.vpk",
         "rec": true,
         "sz": 97670791
+      }
+    ]
+  },
+  {
+    "id": "sheep-dog-n-wolf-revitalized",
+    "tid": "SDWR00001",
+    "n": "Sheep, Dog 'n' Wolf reVITAlized",
+    "d": "Unofficial PS Vita port of Sheep, Dog 'n' Wolf, built on Rewooled. No game data included: you need your own copy of the PC game.",
+    "ld": "Sheep, Dog 'n' Wolf reVITAlized** is an unofficial, non-commercial port of *Sheep, Dog 'n' Wolf* (*Sheep Raider*, 1999), the PC game, to the **PS Vita**.",
+    "aids": [
+      "maxxieheart"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- No game data is included. You need your own copy of the PC game. SheepD3D.vpk holds only the port's own program, its own bubble and LiveArea pictures (no game art) and a trophy pack with its own badges. SheepDogWolfVitaInstaller.exe holds only the installer's own code, two of the repository's tools, Python and one open font.\n- Make sure ur0:data/libshacccg.suprx is on the Vita.\n- No game data is in this repository. You need your own, legally owned copy of the PC game. The port reads all\n- levels, pictures, sounds, music and movies from your copy's files. Please don't ask for game files or open issues\n- its own badges: still no game data. You need your own copy of the PC game, copied to the Vita as the wiki's\n- Copy the sheepdogwolf folder it made into ux0:data/ on the Vita, and install SheepD3D.vpk with VitaShell.\n- You need to provide your own files from the original game version, this project does not include any assets",
+    "st": "Archive",
+    "v": "1.0",
+    "vd": "2026-12-20",
+    "sz": 2518646,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/sheep-dog-n-wolf-revitalized/66caf56812ab68e93561a45e53582ad075dcabe758f55f25f2ba82faa6106e38.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/sheep-dog-n-wolf-revitalized/a4f5fb3dc1d4cd0da0f26223565102160cc3d79b3cdee25d3ebe998c8e810d1f.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1504833794",
+    "su": "https://github.com/maxxieheart/Sheep-Dog-n-Wolf-reVITAlized",
+    "rp": "https://github.com/maxxieheart/Sheep-Dog-n-Wolf-reVITAlized/releases/tag/v1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/maxxieheart/Sheep-Dog-n-Wolf-reVITAlized"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/maxxieheart/Sheep-Dog-n-Wolf-reVITAlized/releases/download/v1.0/SheepD3D.vpk",
+        "rec": true
       }
     ]
   },
