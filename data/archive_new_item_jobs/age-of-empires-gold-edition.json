@@ -19,7 +19,7 @@
     "age-of-empires-gold-edition v1.0.0.vpk",
     "SOURCES.txt"
   ],
-  "status": "CREATING",
+  "status": "PUBLISHED_VERIFIED",
   "created_at": "2026-12-20T12:57:13+00:00",
   "source_spec": {
     "automatic": true,
@@ -34,5 +34,6 @@
     "size": 8722569,
     "sha256": "d9aa289ac210f019411b447f5fe18e20697214ce2321bde2bc6480fa2ff870b8",
     "creator": "RasterKid"
-  }
+  },
+  "completed_at": "2026-12-20T14:32:32+00:00"
 }
