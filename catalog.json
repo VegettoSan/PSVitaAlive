@@ -38,6 +38,52 @@
     ]
   },
   {
+    "id": "block-puzzle-torture",
+    "tid": "BLKPUZPAC",
+    "n": "Block Puzzle Torture",
+    "d": "A native PS Vita port of a browser puzzle game about filling the board without gaps.",
+    "ld": "Fit blocks into the board without leaving gaps. Cut pieces when you need a different shape, and unlock Bin puzzles at level 20. Play with touch or physical controls. Original game by Hyeomgyu; PS Vita edition by PacmanicS. Free to download and play.",
+    "aids": [
+      "pacmanics"
+    ],
+    "cid": "ports",
+    "sids": [
+      "puzzle",
+      "source-port"
+    ],
+    "v": "1.0.0",
+    "vd": "2026-12-20",
+    "sz": 23865037,
+    "ic": "https://pacmanics.com/ps-vita/block-puzzle-torture/Block-Puzzle-Torture-PacmanicS-Bubble-128x128.png",
+    "ss": [
+      "https://raw.githubusercontent.com/pacmanics/Block-Puzzle-Torture-PSVita/v1.0.0/docs/screenshots/level3.png",
+      "https://raw.githubusercontent.com/pacmanics/Block-Puzzle-Torture-PSVita/v1.0.0/docs/screenshots/bin-hint.png",
+      "https://raw.githubusercontent.com/pacmanics/Block-Puzzle-Torture-PSVita/v1.0.0/docs/screenshots/vita-menu.png"
+    ],
+    "req": "Homebrew-enabled PS Vita. No separate game data required.",
+    "rp": "https://github.com/pacmanics/Block-Puzzle-Torture-PSVita/releases/tag/v1.0.0",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/pacmanics/Block-Puzzle-Torture-PSVita/releases/download/v1.0.0/block-puzzle-torture-vita-v1.0.0.vpk",
+        "sz": 23865037,
+        "rec": true
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/pacmanics/Block-Puzzle-Torture-PSVita"
+      },
+      {
+        "t": "Official Website",
+        "n": "Official Website",
+        "u": "https://pacmanics.com/ps-vita/block-puzzle-torture/"
+      }
+    ],
+    "st": "Verified"
+  },
+  {
     "id": "deus-ex-gxm",
     "tid": "DXGXM2000",
     "n": "Deus Ex GXM",
