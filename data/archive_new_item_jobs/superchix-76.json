@@ -1,0 +1,37 @@
+{
+  "app_id": "superchix-76",
+  "identifier": "psvitaalive-superchix-76-schix0076",
+  "source_url": "https://github.com/mctery/superchix76-vita/releases/download/v0.1-build2/SuperChix76.vpk",
+  "files": {
+    "superchix-76 v0.1.vpk": {
+      "size": 4304738,
+      "md5": "7926358921b4858e587e6786d3da7526",
+      "sha256": "1776f965df1f5159ac1f8b6d7be7b31928a24638e7e3b4c4fd7e061dd723891a"
+    },
+    "SOURCES.txt": {
+      "size": 337,
+      "md5": "1bd8716601474d1384cad86d931ce94d",
+      "sha256": "fbe8d96fbd47d2aab42836442a92086f02995e7a2233d3dd0e9839bce6bbd20f"
+    }
+  },
+  "media": {},
+  "attempted": [
+    "superchix-76 v0.1.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-20T14:34:20+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "SCHIX0076",
+    "name": "SuperChix '76",
+    "search_title": "SuperChix  76",
+    "version": "0.1",
+    "repo": "mctery/superchix76-vita",
+    "tag": "v0.1-build2",
+    "asset": "SuperChix76.vpk",
+    "url": "https://github.com/mctery/superchix76-vita/releases/download/v0.1-build2/SuperChix76.vpk",
+    "size": 4304738,
+    "sha256": "1776f965df1f5159ac1f8b6d7be7b31928a24638e7e3b4c4fd7e061dd723891a",
+    "creator": "mctery"
+  }
+}
