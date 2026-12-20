@@ -30,8 +30,12 @@
       "u": "https://github.com/mctery/superchix76-vita"
     }
   ],
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/ports.png",
+  "ic": "https://raw.githubusercontent.com/mctery/superchix76-vita/main/psvitaalive/media/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/ports.png"
+    "https://raw.githubusercontent.com/mctery/superchix76-vita/main/psvitaalive/media/desert.png",
+    "https://raw.githubusercontent.com/mctery/superchix76-vita/main/psvitaalive/media/san-francisco.png",
+    "https://raw.githubusercontent.com/mctery/superchix76-vita/main/psvitaalive/media/cop-chase.png",
+    "https://raw.githubusercontent.com/mctery/superchix76-vita/main/psvitaalive/media/amazon.png",
+    "https://raw.githubusercontent.com/mctery/superchix76-vita/main/psvitaalive/media/england.png"
   ]
 }
