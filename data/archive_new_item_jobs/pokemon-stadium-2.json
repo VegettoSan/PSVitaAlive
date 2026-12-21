@@ -23,7 +23,8 @@
     "https://raw.githubusercontent.com/AkikoKumagara/GSBall/refs/heads/main/windows/res/GSBall.png": "icon0.png"
   },
   "attempted": [
-    "pokemon-stadium-2 v0.1.1.vpk"
+    "pokemon-stadium-2 v0.1.1.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-21T15:21:24+00:00",
