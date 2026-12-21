@@ -1,0 +1,56 @@
+{
+  "app_id": "pvita",
+  "identifier": "psvitaalive-pvita-vhom00001",
+  "source_url": "https://github.com/nockkyJR/PVITA/releases/download/v0.5.0/PVITA_v0.5.0.vpk",
+  "files": {
+    "pvita v0.5.0.vpk": {
+      "size": 5141434,
+      "md5": "018c73187c0e21e859de4049db0acc6b",
+      "sha256": "576c9d7f4b0663f465b4f0c22a4fc4927afab86b0a5f841f91ca0aed838187a3"
+    },
+    "icon0.png": {
+      "size": 9548,
+      "md5": "919d3e3a0d04450c7b80e0eed23b6320",
+      "sha256": "94b9f3e81274133efc82687133f43a91b672bbe3e727b5528d7a6944eb8d39a5"
+    },
+    "shot_01.png": {
+      "size": 167233,
+      "md5": "814ff527b6eb6507bf131a28bdb89980",
+      "sha256": "8db4a39049e48bea09db197f7c25906072a4a493d4222396938d7051168a469b"
+    },
+    "shot_02.png": {
+      "size": 133486,
+      "md5": "c02e4f57cd6bc3fbb4f62d89b8516d61",
+      "sha256": "ed7c8cb21b14a08338c7b9c4fc9d20d2144831cc0b1249f998b05672c792c8ae"
+    },
+    "SOURCES.txt": {
+      "size": 771,
+      "md5": "a55773f219dd97dfb9b65952a43932f8",
+      "sha256": "8c8c911d57c170769981774257a68eb4565cca1f9601e89d9133e24a0ee3475a"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pvita/94b9f3e81274133efc82687133f43a91b672bbe3e727b5528d7a6944eb8d39a5.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pvita/8db4a39049e48bea09db197f7c25906072a4a493d4222396938d7051168a469b.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pvita/ed7c8cb21b14a08338c7b9c4fc9d20d2144831cc0b1249f998b05672c792c8ae.png": "shot_02.png"
+  },
+  "attempted": [
+    "pvita v0.5.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-21T15:23:37+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "VHOM00001",
+    "name": "PVITA",
+    "search_title": "PVITA",
+    "version": "0.5.0",
+    "repo": "nockkyJR/PVITA",
+    "tag": "v0.5.0",
+    "asset": "PVITA_v0.5.0.vpk",
+    "url": "https://github.com/nockkyJR/PVITA/releases/download/v0.5.0/PVITA_v0.5.0.vpk",
+    "size": 5141434,
+    "sha256": "576c9d7f4b0663f465b4f0c22a4fc4927afab86b0a5f841f91ca0aed838187a3",
+    "creator": "nockkyJR"
+  }
+}
