@@ -1,5 +1,289 @@
 [
   {
+    "id": "modernflow",
+    "tid": "MODFLWC01",
+    "n": "ModernFlow",
+    "d": "Native C PS Vita game launcher with PSish, DECKish, Flixish, Cartridge, Xish, and NSWish views.",
+    "ld": "ModernFlow is a native C game launcher for PlayStation Vita with six customizable view styles (PSish, DECKish, Flixish, Cartridge, Xish, and NSWish), custom-made 3D cartridges and discs, direct Vita/emulator/Adrenaline launching, SteamGridDB and LaunchBox artwork downloading, Crop & Adjust, and built-in plugin management.",
+    "aids": [
+      "eurycake"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "launcher"
+    ],
+    "v": "0.6.0",
+    "vd": "2026-12-21",
+    "req": "Not specified",
+    "sz": 14624189,
+    "st": "Verified",
+    "ic": "https://archive.org/download/psvitaalive-modernflow/icon0.png",
+    "ss": [
+      "https://raw.githubusercontent.com/Eurycake/Modernflow/main/screenshots/cartridge.jpg",
+      "https://raw.githubusercontent.com/Eurycake/Modernflow/main/screenshots/psish.jpg",
+      "https://raw.githubusercontent.com/Eurycake/Modernflow/main/screenshots/deckish.jpg",
+      "https://raw.githubusercontent.com/Eurycake/Modernflow/main/screenshots/flixish.jpg",
+      "https://raw.githubusercontent.com/Eurycake/Modernflow/main/screenshots/xish.jpg"
+    ],
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://archive.org/download/psvitaalive-modernflow/modernflow%20v0.6.0.vpk",
+        "rec": true
+      },
+      {
+        "t": "Official Website",
+        "n": "Release Page",
+        "u": "https://github.com/Eurycake/Modernflow/releases/tag/v0.5.7"
+      },
+      {
+        "t": "Repository",
+        "n": "Repository",
+        "u": "https://github.com/Eurycake/Modernflow"
+      }
+    ],
+    "rp": "https://github.com/Eurycake/Modernflow/releases",
+    "ua": "2026-12-14T14:34:22+00:00"
+  },
+  {
+    "id": "american-mcgees-alice",
+    "tid": "ALICE1001",
+    "n": "American McGee's Alice",
+    "d": "Return to a twisted Wonderland in this native 960 × 544 SCE GXM PS Vita port of American McGee's Alice (2000), running up to 60 FPS with 7 languages and no libshacccg requirement.",
+    "ld": "Return to a dark, corrupted Wonderland in this unofficial native PlayStation Vita port of American McGee's Alice (2000). Version 2.0 (Title ID ALICE1001) is a ground-up C/C++ rewrite built directly on Wemino's Alice1-decomp source reconstruction, replacing the earlier Looking Glass Rust port (ALICELG01).\n\nEngineered around a custom Sony SCE GXM renderer and 3-core SMP pipeline, the port runs at the Vita's native 960 × 544 resolution at up to 60 FPS with a live 60 / 30 FPS toggle in Options and automatic 444/222/222/166 MHz clocks. All 18 vertex and fragment shaders are precompiled and embedded in eboot.bin, so neither vitaGL, vitaShaRK, nor libshacccg.suprx is required. Level loads take ~3–4 seconds (down from 20–40 seconds in v1.x), with real-time mirrors and portals, hardware fragment gamma, and preloaded burst audio.\n\nIncludes native PlayStation Vita button prompts, right-stick camera with aim-assist / L-target, cutscene skip, reliable ledge pull-up, scissored 2D dialog subtitles, a built-in GitHub auto-updater (TLS 1.2 + SHA-256 verification, toggleable in Options), and a Select-triggered 36-map Level & Difficulty Selector on the Main Menu with authentic per-chapter weapon loadouts.\n\nSupports 7 verified languages and dubs in ux0:data/Alice1/base/loc/: English, French, German, Spanish, Dutch, official Japanese (full EA Square dub, Japanese menus, and native j00font–j16font subtitles), and Russian SoftClub Cheshire28 (full dub, Cyrillic menus, font & subtitles), plus community UTF-8 / Windows-1250 / Windows-1251 / Windows-1252 fansubs and automatic PS Vita system language detection.\n\nUnofficial PS Vita port by Anezium, built on Wemino/Alice1-decomp (GNU GPL v2.0).",
+    "aids": [
+      "anezium"
+    ],
+    "cid": "ports",
+    "sids": [
+      "action",
+      "adventure",
+      "platformer",
+      "horror",
+      "source-port"
+    ],
+    "v": "2.0.6",
+    "vd": "2026-12-21",
+    "req": "Requires the 2011 PC edition files of American McGee's Alice. Install the VPK and choose ONE of the two identical Multi-7 servers (ATM.rip or Linx), or stage from your own PC copy using vita/stage_data.py. No libshacccg.suprx, vitaGL, or vitaShaRK required. Allow ~2.5 GB free on ux0: when downloading and extracting psv-Alice1-data.zip (1.14 GiB) on the Vita. For manual installation, extract psv-Alice1-data.zip directly into ux0:data/ so ux0:data/Alice1/base/pak0.pk3 exists. Optional language/dub packs live in ux0:data/Alice1/base/loc/ and are selectable under Options > Game > Language (or Auto). Accept the VitaShell extended permissions prompt when installing the VPK (used by the optional native auto-updater). Installs separately from legacy Looking Glass builds (ALICELG01 / ux0:data/alice/); saves live in ux0:data/Alice1/save/. Back up ux0:data/Alice1/save/ before removing game data.",
+    "sz": 4779465,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Anezium/American-McGees-Alice-PSVita-Port/releases/download/v2.0.6/AmericanMcGeesAlice.vpk",
+        "sz": 4779465,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Multi-7 (ATM.rip)",
+        "u": "https://atm.rip/4fdccdd011e0c9fb07e6707abbc484e3.zip",
+        "sz": 1195065959,
+        "xp": "ux0:data/",
+        "ips": [
+          "Alice1"
+        ]
+      },
+      {
+        "t": "Game Files",
+        "n": "Multi-7 (Linx)",
+        "u": "https://linx.sny.sh/selif/psv-alice1-data.zip",
+        "sz": 1195065959,
+        "xp": "ux0:data/",
+        "ips": [
+          "Alice1"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Anezium/American-McGees-Alice-PSVita-Port"
+      },
+      {
+        "t": "Documentation",
+        "n": "Installation & file checksums",
+        "u": "https://github.com/Anezium/American-McGees-Alice-PSVita-Port/blob/v2.0/INSTALL-CHECK.md"
+      },
+      {
+        "t": "Other",
+        "n": "PC Data Staging Script (stage_data.py)",
+        "u": "https://github.com/Anezium/American-McGees-Alice-PSVita-Port/blob/v2.0/vita/stage_data.py"
+      },
+      {
+        "t": "Issues",
+        "n": "Report a bug",
+        "u": "https://github.com/Anezium/American-McGees-Alice-PSVita-Port/issues"
+      }
+    ],
+    "ic": "https://archive.org/download/psvitaalive-american-mcgees-alice-alice1001/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-american-mcgees-alice-alice1001/shot_01.png",
+      "https://archive.org/download/psvitaalive-american-mcgees-alice-alice1001/shot_02.png",
+      "https://archive.org/download/psvitaalive-american-mcgees-alice-alice1001/shot_03.png",
+      "https://archive.org/download/psvitaalive-american-mcgees-alice-alice1001/shot_04.png",
+      "https://archive.org/download/psvitaalive-american-mcgees-alice-alice1001/shot_05.png"
+    ],
+    "sn": "GitHub",
+    "su": "https://github.com/Anezium/American-McGees-Alice-PSVita-Port",
+    "rp": "https://github.com/Anezium/American-McGees-Alice-PSVita-Port/releases/tag/v2.0.2",
+    "cl": "v2.0.2 hotfix (ALICE1001, APP_VER=02.02): fixes Save/Load menu freezes, wrong save slot placement (persistent numbered slots with true in-place overwrites), broken Load/Delete actions and touch-to-controller transition, disappearing PlayStation button icons, and manual-save 3D thumbnails on native SCE GXM. Includes the v2.0.1 triple-buffered sceAudioOutOutput fix for PS Vita audio crackling, on top of the v2.0 native SCE GXM rewrite (native 960 × 544 up to 60 FPS with live 60/30 FPS toggle, ~3–4 s map loads, zero libshacccg.suprx requirement, hardware gamma, real-time mirrors/portals, native PS Vita auto-updater, Select-triggered 36-map Level & Difficulty Selector, and 7 verified languages/dubs plus community fansubs)."
+  },
+  {
+    "id": "deus-ex-gxm",
+    "tid": "DXGXM2000",
+    "n": "Deus Ex GXM",
+    "d": "Native PS Vita port of Deus Ex with an sceGxm renderer.",
+    "ld": "Ater-Solis brings the original Deus Ex to Vita using OpenDE. The VPK does not include the PC game data.",
+    "aids": [
+      "ater-solis"
+    ],
+    "cid": "ports",
+    "sids": [
+      "fps"
+    ],
+    "req": "Requires your own Deus Ex GOTY 1112fm installation or the official 1002f demo. Copy System, Maps, Textures, Sounds and Music to ux0:data/DXV/game-data/. No kubridge or libshacccg plugin is required.",
+    "st": "Verified",
+    "v": "1.05",
+    "vd": "2026-12-21",
+    "sz": 2832800,
+    "ic": "https://archive.org/download/psvitaalive-deus-ex-gxm/icon0.png",
+    "su": "https://github.com/Ater-Solis/Deus_Ex_GXM",
+    "rp": "https://github.com/Ater-Solis/Deus_Ex_GXM/releases/tag/1.02",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://archive.org/download/psvitaalive-deus-ex-gxm/deus-ex-gxm%20v1.05.vpk",
+        "sz": 2832800,
+        "rec": true
+      }
+    ],
+    "ss": [
+      "https://archive.org/download/psvitaalive-deus-ex-gxm/icon0.png"
+    ]
+  },
+  {
+    "id": "nfs-carbon",
+    "tid": "NFSCVITA0",
+    "n": "NFS Carbon",
+    "d": "Need for Speed Carbon, on the PS Vita",
+    "ld": "Need for Speed Carbon (PC v1.4) on the PS Vita: static recompilation of your own NFSC.exe with a sceGxm renderer. Unofficial fan port.",
+    "aids": [
+      "swisha33"
+    ],
+    "cid": "ports",
+    "sids": [
+      "racing",
+      "simulation",
+      "source-port"
+    ],
+    "v": "0.8.9",
+    "vd": "2026-12-21",
+    "req": "- PS Vita with HENkaku / Ensō and VitaShell\n- About 5.5 GB free on the memory card\n- CapUnlocker is strongly recommended: it lets the port use the Vita's fourth CPU core.",
+    "sz": 16318624,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://archive.org/download/NFSCVita/nfs-carbon%20v0.8.9.vpk",
+        "sz": 16318624,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/NFSCVita/Game%20Files%20for%20PSVA.zip",
+        "sz": 4187593114,
+        "xp": "ux0:data/",
+        "ips": [
+          "NFSCVITA"
+        ]
+      },
+      {
+        "t": "Plugin",
+        "n": "CapUnlocker 1.4 (Recommended)",
+        "u": "https://archive.org/download/plugins-ps-vita/CapUnlocker.skprx",
+        "sz": 5222,
+        "xp": "ur0:tai/",
+        "sec": "*KERNEL",
+        "ln": "ur0:tai/CapUnlocker.skprx",
+        "rq": false
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/Swisha33/NFSCVita"
+      }
+    ],
+    "ic": "https://archive.org/download/NFSCVita/icon0.png",
+    "ss": [
+      "https://archive.org/download/NFSCVita/shot0.png"
+    ]
+  },
+  {
+    "id": "nfs-underground-2",
+    "tid": "NFSU2VITA",
+    "n": "NFS Underground 2",
+    "d": "Need for Speed Underground 2 port for the PS VITA",
+    "ld": "A fan project that enables you to play your own PC copy of Need For Speed Underground 2 (Version 1.2) on your PS VITA.",
+    "aids": [
+      "danos-x5"
+    ],
+    "cid": "ports",
+    "sids": [
+      "racing",
+      "simulation",
+      "strategy",
+      "source-port"
+    ],
+    "v": "0.9.10",
+    "vd": "2026-12-21",
+    "req": "- PS Vita with HENkaku / Ensō and VitaShell\n- About 2.5 GB free on the memory card\n- CapUnlocker is recommended: it lets the port use the Vita's fourth CPU core.\n- PSVshell is optional but recommended in this playtest state: overclocking the CPU to 500 MHz with it increases performance.",
+    "sz": 15402049,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://archive.org/download/NFSUG2_VITA/nfs-underground-2%20v0.9.10.vpk",
+        "sz": 15402049,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/NFSUG2_VITA/Game%20Files%20for%20PSVA.zip",
+        "sz": 2899102925,
+        "xp": "ux0:data/",
+        "ips": [
+          "NeedForSpeedUnderground2"
+        ]
+      },
+      {
+        "t": "Plugin",
+        "n": "CapUnlocker 1.4 (Recommended)",
+        "u": "https://archive.org/download/plugins-ps-vita/CapUnlocker.skprx",
+        "sz": 5837,
+        "xp": "ur0:tai/",
+        "sec": "*KERNEL",
+        "ln": "ur0:tai/CapUnlocker.skprx",
+        "rq": false
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/danos-x5/NFSUG2_VITA"
+      }
+    ],
+    "ic": "https://archive.org/download/NFSUG2_VITA/icon0.png",
+    "ss": [
+      "https://archive.org/download/NFSUG2_VITA/shot0.png"
+    ]
+  },
+  {
     "id": "project-zero",
     "tid": "PZEROEU01",
     "n": "Project Zero (Fatal Frame)",
@@ -84,6 +368,54 @@
     "cl": "v2.0.0 Stable (PZEROEU01, APP_VER=02.00): full MikuPan v1.0.0+ (5a11cd66) parity including flashlight starbursts/halos, ghost glow/trails/fade-out, depth focus, cutscene fade fixes, pond clipping, courtyard rope shadows, enlarged 16:9 mini map, and Original Title Screen option. Fixes Nights 2–4 out-of-bounds and pointer crashes (including Night 4 R023_IKESU and Magatoki animation release), repairs multi-slot EU photo album loading/saving with exported PNGs, and delivers hardware-verified locked 30 FPS at native 960 × 544 across all 5 chapters, rooms, and 20 Battle Mode stages (including the fixed Night 1 mirror). Includes optional Japanese voices/movies + Japanese game text (JapaneseText.bin in the updated data pack), runtime 3D resolution scaling, GPU YUV420p FMVs, gyro aiming, borderless ad0 LiveArea, and native PS Vita auto-updater."
   },
   {
+    "id": "shotgunk2vita",
+    "tid": "SGKV00002",
+    "n": "ShotgunK2Vita",
+    "d": "Experimental Shotgun King port for PS Vita.",
+    "ld": "Shotgun King Vita+ is an experimental homebrew project adapting Shotgun King to PlayStation Vita through a custom C runtime and a partial implementation of the SUGAR API. It runs Lua scripts and assets prepared from the user's own game files; it does not load the original Android or Windows binaries.",
+    "aids": [
+      "botarguirix"
+    ],
+    "cid": "ports",
+    "sids": [
+      "strategy",
+      "source-port"
+    ],
+    "v": "1.0.2",
+    "vd": "2026-12-21",
+    "req": "- No Data",
+    "sz": 949031,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://archive.org/download/ShotgunKing2Vita/shotgunk2vita%20v1.0.2.vpk",
+        "sz": 949031,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/ShotgunKing2Vita/Game%20Files%20for%20PSVA.zip",
+        "sz": 82837504,
+        "xp": "ux0:data/",
+        "ips": [
+          "shotgunk2vita_steam"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/Botarguirix/ShotgunK2Vita"
+      }
+    ],
+    "ic": "https://archive.org/download/ShotgunKing2Vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/ShotgunKing2Vita/shot0.png"
+    ]
+  },
+  {
     "id": "super-monkey-ball-2",
     "tid": "SVBL00001",
     "n": "Super Monkey Ball 2",
@@ -150,6 +482,46 @@
     "sn": "GitHub",
     "su": "https://github.com/hypnomalice/Super-Vita-Ball-2",
     "rp": "https://github.com/hypnomalice/Super-Vita-Ball-2/releases/tag/v1.1"
+  },
+  {
+    "id": "wolffsstore",
+    "tid": "WFFS00042",
+    "n": "Wolff's Store",
+    "d": "Official Wolff's Room client for PSVITA/PSTV.",
+    "ld": "on their existing feed to avoid showing installs without plugin advisories.",
+    "aids": [
+      "wolff"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "homebrew-store"
+    ],
+    "req": "- no data",
+    "st": "Archive",
+    "v": "1.3.29",
+    "vd": "2026-12-21",
+    "sz": 12000179,
+    "ic": "https://archive.org/download/psvitaalive-wolffsstore/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-wolffsstore/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1457798769",
+    "su": "https://github.com/WolffsRoom/WolffsStore",
+    "rp": "https://github.com/WolffsRoom/WolffsStore/releases/tag/v1.1.9",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/WolffsRoom/WolffsStore"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://archive.org/download/psvitaalive-wolffsstore/wolffsstore%20v1.3.29.vpk",
+        "rec": true
+      }
+    ]
   },
   {
     "id": "age-of-empires-gold-edition",
@@ -285,40 +657,6 @@
     "su": "https://github.com/Swaggheavyy/CoverFlowVita",
     "rp": "https://github.com/Swaggheavyy/CoverFlowVita/releases/tag/v1.0",
     "cl": "First release: real 3D cases for every console, covers downloaded on the Vita, Liquid Glass and Crossbar interfaces, a file manager with VPK installs and FTP, backgrounds, colours, sound styles and music, 21 languages."
-  },
-  {
-    "id": "deus-ex-gxm",
-    "tid": "DXGXM2000",
-    "n": "Deus Ex GXM",
-    "d": "Native PS Vita port of Deus Ex with an sceGxm renderer.",
-    "ld": "Ater-Solis brings the original Deus Ex to Vita using OpenDE. The VPK does not include the PC game data.",
-    "aids": [
-      "ater-solis"
-    ],
-    "cid": "ports",
-    "sids": [
-      "fps"
-    ],
-    "req": "Requires your own Deus Ex GOTY 1112fm installation or the official 1002f demo. Copy System, Maps, Textures, Sounds and Music to ux0:data/DXV/game-data/. No kubridge or libshacccg plugin is required.",
-    "st": "Verified",
-    "v": "1.04",
-    "vd": "2026-12-20",
-    "sz": 2832989,
-    "ic": "https://archive.org/download/psvitaalive-deus-ex-gxm/icon0.png",
-    "su": "https://github.com/Ater-Solis/Deus_Ex_GXM",
-    "rp": "https://github.com/Ater-Solis/Deus_Ex_GXM/releases/tag/1.02",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-deus-ex-gxm/deus-ex-gxm%20v1.04.vpk",
-        "sz": 2832989,
-        "rec": true
-      }
-    ],
-    "ss": [
-      "https://archive.org/download/psvitaalive-deus-ex-gxm/icon0.png"
-    ]
   },
   {
     "id": "dissidia-012-ps-vita-native-recomp",
@@ -490,65 +828,6 @@
     ]
   },
   {
-    "id": "nfs-carbon",
-    "tid": "NFSCVITA0",
-    "n": "NFS Carbon",
-    "d": "Need for Speed Carbon, on the PS Vita",
-    "ld": "Need for Speed Carbon (PC v1.4) on the PS Vita: static recompilation of your own NFSC.exe with a sceGxm renderer. Unofficial fan port.",
-    "aids": [
-      "swisha33"
-    ],
-    "cid": "ports",
-    "sids": [
-      "racing",
-      "simulation",
-      "source-port"
-    ],
-    "v": "0.8.7",
-    "vd": "2026-12-20",
-    "req": "- PS Vita with HENkaku / Ensō and VitaShell\n- About 5.5 GB free on the memory card\n- CapUnlocker is strongly recommended: it lets the port use the Vita's fourth CPU core.",
-    "sz": 16318277,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/NFSCVita/nfs-carbon%20v0.8.7.vpk",
-        "sz": 16318277,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/NFSCVita/Game%20Files%20for%20PSVA.zip",
-        "sz": 4187593114,
-        "xp": "ux0:data/",
-        "ips": [
-          "NFSCVITA"
-        ]
-      },
-      {
-        "t": "Plugin",
-        "n": "CapUnlocker 1.4 (Recommended)",
-        "u": "https://archive.org/download/plugins-ps-vita/CapUnlocker.skprx",
-        "sz": 5222,
-        "xp": "ur0:tai/",
-        "sec": "*KERNEL",
-        "ln": "ur0:tai/CapUnlocker.skprx",
-        "rq": false
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/Swisha33/NFSCVita"
-      }
-    ],
-    "ic": "https://archive.org/download/NFSCVita/icon0.png",
-    "ss": [
-      "https://archive.org/download/NFSCVita/shot0.png"
-    ]
-  },
-  {
     "id": "nfs-most-wanted",
     "tid": "NFSMWVITA",
     "n": "NFS Most Wanted",
@@ -594,66 +873,6 @@
     "ic": "https://archive.org/download/nfsmw-vita/icon0.png",
     "ss": [
       "https://archive.org/download/nfsmw-vita/shot0.png"
-    ]
-  },
-  {
-    "id": "nfs-underground-2",
-    "tid": "NFSU2VITA",
-    "n": "NFS Underground 2",
-    "d": "Need for Speed Underground 2 port for the PS VITA",
-    "ld": "A fan project that enables you to play your own PC copy of Need For Speed Underground 2 (Version 1.2) on your PS VITA.",
-    "aids": [
-      "danos-x5"
-    ],
-    "cid": "ports",
-    "sids": [
-      "racing",
-      "simulation",
-      "strategy",
-      "source-port"
-    ],
-    "v": "0.9.9",
-    "vd": "2026-12-20",
-    "req": "- PS Vita with HENkaku / Ensō and VitaShell\n- About 2.5 GB free on the memory card\n- CapUnlocker is recommended: it lets the port use the Vita's fourth CPU core.\n- PSVshell is optional but recommended in this playtest state: overclocking the CPU to 500 MHz with it increases performance.",
-    "sz": 15393514,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/NFSUG2_VITA/nfs-underground-2%20v0.9.9.vpk",
-        "sz": 15393514,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/NFSUG2_VITA/Game%20Files%20for%20PSVA.zip",
-        "sz": 2899102925,
-        "xp": "ux0:data/",
-        "ips": [
-          "NeedForSpeedUnderground2"
-        ]
-      },
-      {
-        "t": "Plugin",
-        "n": "CapUnlocker 1.4 (Recommended)",
-        "u": "https://archive.org/download/plugins-ps-vita/CapUnlocker.skprx",
-        "sz": 5837,
-        "xp": "ur0:tai/",
-        "sec": "*KERNEL",
-        "ln": "ur0:tai/CapUnlocker.skprx",
-        "rq": false
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/danos-x5/NFSUG2_VITA"
-      }
-    ],
-    "ic": "https://archive.org/download/NFSUG2_VITA/icon0.png",
-    "ss": [
-      "https://archive.org/download/NFSUG2_VITA/shot0.png"
     ]
   },
   {
@@ -1218,137 +1437,6 @@
         "rec": true
       }
     ]
-  },
-  {
-    "id": "modernflow",
-    "tid": "MODFLWC01",
-    "n": "ModernFlow",
-    "d": "Native C PS Vita game launcher with PSish, DECKish, Flixish, Cartridge, Xish, and NSWish views.",
-    "ld": "ModernFlow is a native C game launcher for PlayStation Vita with six customizable view styles (PSish, DECKish, Flixish, Cartridge, Xish, and NSWish), custom-made 3D cartridges and discs, direct Vita/emulator/Adrenaline launching, SteamGridDB and LaunchBox artwork downloading, Crop & Adjust, and built-in plugin management.",
-    "aids": [
-      "eurycake"
-    ],
-    "cid": "utilities",
-    "sids": [
-      "launcher"
-    ],
-    "v": "0.5.7",
-    "vd": "2026-12-19",
-    "req": "Not specified",
-    "sz": 14254639,
-    "st": "Verified",
-    "ic": "https://archive.org/download/psvitaalive-modernflow/icon0.png",
-    "ss": [
-      "https://raw.githubusercontent.com/Eurycake/Modernflow/main/screenshots/cartridge.jpg",
-      "https://raw.githubusercontent.com/Eurycake/Modernflow/main/screenshots/psish.jpg",
-      "https://raw.githubusercontent.com/Eurycake/Modernflow/main/screenshots/deckish.jpg",
-      "https://raw.githubusercontent.com/Eurycake/Modernflow/main/screenshots/flixish.jpg",
-      "https://raw.githubusercontent.com/Eurycake/Modernflow/main/screenshots/xish.jpg"
-    ],
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-modernflow/modernflow%20v0.5.7.vpk",
-        "rec": true
-      },
-      {
-        "t": "Official Website",
-        "n": "Release Page",
-        "u": "https://github.com/Eurycake/Modernflow/releases/tag/v0.5.7"
-      },
-      {
-        "t": "Repository",
-        "n": "Repository",
-        "u": "https://github.com/Eurycake/Modernflow"
-      }
-    ],
-    "rp": "https://github.com/Eurycake/Modernflow/releases",
-    "ua": "2026-12-14T14:34:22+00:00"
-  },
-  {
-    "id": "american-mcgees-alice",
-    "tid": "ALICE1001",
-    "n": "American McGee's Alice",
-    "d": "Return to a twisted Wonderland in this native 960 × 544 SCE GXM PS Vita port of American McGee's Alice (2000), running up to 60 FPS with 7 languages and no libshacccg requirement.",
-    "ld": "Return to a dark, corrupted Wonderland in this unofficial native PlayStation Vita port of American McGee's Alice (2000). Version 2.0 (Title ID ALICE1001) is a ground-up C/C++ rewrite built directly on Wemino's Alice1-decomp source reconstruction, replacing the earlier Looking Glass Rust port (ALICELG01).\n\nEngineered around a custom Sony SCE GXM renderer and 3-core SMP pipeline, the port runs at the Vita's native 960 × 544 resolution at up to 60 FPS with a live 60 / 30 FPS toggle in Options and automatic 444/222/222/166 MHz clocks. All 18 vertex and fragment shaders are precompiled and embedded in eboot.bin, so neither vitaGL, vitaShaRK, nor libshacccg.suprx is required. Level loads take ~3–4 seconds (down from 20–40 seconds in v1.x), with real-time mirrors and portals, hardware fragment gamma, and preloaded burst audio.\n\nIncludes native PlayStation Vita button prompts, right-stick camera with aim-assist / L-target, cutscene skip, reliable ledge pull-up, scissored 2D dialog subtitles, a built-in GitHub auto-updater (TLS 1.2 + SHA-256 verification, toggleable in Options), and a Select-triggered 36-map Level & Difficulty Selector on the Main Menu with authentic per-chapter weapon loadouts.\n\nSupports 7 verified languages and dubs in ux0:data/Alice1/base/loc/: English, French, German, Spanish, Dutch, official Japanese (full EA Square dub, Japanese menus, and native j00font–j16font subtitles), and Russian SoftClub Cheshire28 (full dub, Cyrillic menus, font & subtitles), plus community UTF-8 / Windows-1250 / Windows-1251 / Windows-1252 fansubs and automatic PS Vita system language detection.\n\nUnofficial PS Vita port by Anezium, built on Wemino/Alice1-decomp (GNU GPL v2.0).",
-    "aids": [
-      "anezium"
-    ],
-    "cid": "ports",
-    "sids": [
-      "action",
-      "adventure",
-      "platformer",
-      "horror",
-      "source-port"
-    ],
-    "v": "2.0.5",
-    "vd": "2026-12-19",
-    "req": "Requires the 2011 PC edition files of American McGee's Alice. Install the VPK and choose ONE of the two identical Multi-7 servers (ATM.rip or Linx), or stage from your own PC copy using vita/stage_data.py. No libshacccg.suprx, vitaGL, or vitaShaRK required. Allow ~2.5 GB free on ux0: when downloading and extracting psv-Alice1-data.zip (1.14 GiB) on the Vita. For manual installation, extract psv-Alice1-data.zip directly into ux0:data/ so ux0:data/Alice1/base/pak0.pk3 exists. Optional language/dub packs live in ux0:data/Alice1/base/loc/ and are selectable under Options > Game > Language (or Auto). Accept the VitaShell extended permissions prompt when installing the VPK (used by the optional native auto-updater). Installs separately from legacy Looking Glass builds (ALICELG01 / ux0:data/alice/); saves live in ux0:data/Alice1/save/. Back up ux0:data/Alice1/save/ before removing game data.",
-    "sz": 4779634,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-american-mcgees-alice-alice1001/american-mcgees-alice%20v2.0.5.vpk",
-        "sz": 4779634,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Multi-7 (ATM.rip)",
-        "u": "https://atm.rip/4fdccdd011e0c9fb07e6707abbc484e3.zip",
-        "sz": 1195065959,
-        "xp": "ux0:data/",
-        "ips": [
-          "Alice1"
-        ]
-      },
-      {
-        "t": "Game Files",
-        "n": "Multi-7 (Linx)",
-        "u": "https://linx.sny.sh/selif/psv-alice1-data.zip",
-        "sz": 1195065959,
-        "xp": "ux0:data/",
-        "ips": [
-          "Alice1"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/Anezium/American-McGees-Alice-PSVita-Port"
-      },
-      {
-        "t": "Documentation",
-        "n": "Installation & file checksums",
-        "u": "https://github.com/Anezium/American-McGees-Alice-PSVita-Port/blob/v2.0/INSTALL-CHECK.md"
-      },
-      {
-        "t": "Other",
-        "n": "PC Data Staging Script (stage_data.py)",
-        "u": "https://github.com/Anezium/American-McGees-Alice-PSVita-Port/blob/v2.0/vita/stage_data.py"
-      },
-      {
-        "t": "Issues",
-        "n": "Report a bug",
-        "u": "https://github.com/Anezium/American-McGees-Alice-PSVita-Port/issues"
-      }
-    ],
-    "ic": "https://archive.org/download/psvitaalive-american-mcgees-alice-alice1001/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-american-mcgees-alice-alice1001/shot_01.png",
-      "https://archive.org/download/psvitaalive-american-mcgees-alice-alice1001/shot_02.png",
-      "https://archive.org/download/psvitaalive-american-mcgees-alice-alice1001/shot_03.png",
-      "https://archive.org/download/psvitaalive-american-mcgees-alice-alice1001/shot_04.png",
-      "https://archive.org/download/psvitaalive-american-mcgees-alice-alice1001/shot_05.png"
-    ],
-    "sn": "GitHub",
-    "su": "https://github.com/Anezium/American-McGees-Alice-PSVita-Port",
-    "rp": "https://github.com/Anezium/American-McGees-Alice-PSVita-Port/releases/tag/v2.0.2",
-    "cl": "v2.0.2 hotfix (ALICE1001, APP_VER=02.02): fixes Save/Load menu freezes, wrong save slot placement (persistent numbered slots with true in-place overwrites), broken Load/Delete actions and touch-to-controller transition, disappearing PlayStation button icons, and manual-save 3D thumbnails on native SCE GXM. Includes the v2.0.1 triple-buffered sceAudioOutOutput fix for PS Vita audio crackling, on top of the v2.0 native SCE GXM rewrite (native 960 × 544 up to 60 FPS with live 60/30 FPS toggle, ~3–4 s map loads, zero libshacccg.suprx requirement, hardware gamma, real-time mirrors/portals, native PS Vita auto-updater, Select-triggered 36-map Level & Difficulty Selector, and 7 verified languages/dubs plus community fansubs)."
   },
   {
     "id": "bully-vitamodmenu",
@@ -3921,54 +4009,6 @@
         "u": "https://archive.org/download/psvitaalive-nfsse/nfsse%20v1.6.6.vpk",
         "rec": true
       }
-    ]
-  },
-  {
-    "id": "shotgunk2vita",
-    "tid": "SGKV00002",
-    "n": "ShotgunK2Vita",
-    "d": "Experimental Shotgun King port for PS Vita.",
-    "ld": "Shotgun King Vita+ is an experimental homebrew project adapting Shotgun King to PlayStation Vita through a custom C runtime and a partial implementation of the SUGAR API. It runs Lua scripts and assets prepared from the user's own game files; it does not load the original Android or Windows binaries.",
-    "aids": [
-      "botarguirix"
-    ],
-    "cid": "ports",
-    "sids": [
-      "strategy",
-      "source-port"
-    ],
-    "v": "1.0.1",
-    "vd": "2026-12-15",
-    "req": "- No Data",
-    "sz": 948661,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/ShotgunKing2Vita/shotgunk2vita%20v1.0.1.vpk",
-        "sz": 948661,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/ShotgunKing2Vita/Game%20Files%20for%20PSVA.zip",
-        "sz": 82837504,
-        "xp": "ux0:data/",
-        "ips": [
-          "shotgunk2vita_steam"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/Botarguirix/ShotgunK2Vita"
-      }
-    ],
-    "ic": "https://archive.org/download/ShotgunKing2Vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/ShotgunKing2Vita/shot0.png"
     ]
   },
   {
@@ -9394,46 +9434,6 @@
     ],
     "ss": [
       "https://raw.githubusercontent.com/Israel-SQlr/vitanuvio/v1.0.2/docs/screenshots/01_home.png"
-    ]
-  },
-  {
-    "id": "wolffsstore",
-    "tid": "WFFS00042",
-    "n": "Wolff's Store",
-    "d": "Official Wolff's Room client for PSVITA/PSTV.",
-    "ld": "on their existing feed to avoid showing installs without plugin advisories.",
-    "aids": [
-      "wolff"
-    ],
-    "cid": "utilities",
-    "sids": [
-      "homebrew-store"
-    ],
-    "req": "- no data",
-    "st": "Archive",
-    "v": "1.1.9",
-    "vd": "2026-12-05",
-    "sz": 7351172,
-    "ic": "https://archive.org/download/psvitaalive-wolffsstore/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-wolffsstore/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1457798769",
-    "su": "https://github.com/WolffsRoom/WolffsStore",
-    "rp": "https://github.com/WolffsRoom/WolffsStore/releases/tag/v1.1.9",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/WolffsRoom/WolffsStore"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-wolffsstore/wolffsstore%20v1.1.9.vpk",
-        "rec": true
-      }
     ]
   },
   {
