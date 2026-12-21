@@ -48,6 +48,18 @@
         "sha256": "ba2084faf150e6806ef04cda60ffcacdf1892a2c5255cd8476cbd8f3e154ecf7"
       },
       "created_at": "2026-12-21T02:18:45+00:00"
+    },
+    "c429d3d668ab370ae859450b019a617f77ac7c578e2dd73c435b6c40e3a3bbcc": {
+      "app_id": "valdis-story-psvita",
+      "identifier": "valdis-story-psvita",
+      "filename": "media_4d832e368dde49a78326e83403230259adc713841c85e078e65e58aa1e9d4b05.jpg",
+      "source_url": "https://raw.githubusercontent.com/Botarguirix/ValdisStoryVita/main/docs/arte/image-1796183192023.jpg",
+      "info": {
+        "size": 83190,
+        "md5": "45d9c136db390b86d00b912e11f22d03",
+        "sha256": "4d832e368dde49a78326e83403230259adc713841c85e078e65e58aa1e9d4b05"
+      },
+      "created_at": "2026-12-21T12:16:57+00:00"
     }
   },
   "completed": {
