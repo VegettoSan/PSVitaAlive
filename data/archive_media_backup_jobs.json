@@ -60,6 +60,18 @@
         "sha256": "304e5dec8958cbd6f132c7d0fcbf8891bc6139c1a45e6afaf622dc53c0f824f3"
       },
       "created_at": "2026-12-21T15:30:48+00:00"
+    },
+    "469aeeae57abc6a2cec2f537161badc4e2e4a58df0bd4d28462c2946fa7c26e1": {
+      "app_id": "crash-woc",
+      "identifier": "crash-bandicoot-the-wrath-of-cortex-ps-vita-port",
+      "filename": "media_16667f4f406bda016e559b39ffc5e674ba147ef0445a45717a78ec331e4ea8ae.png",
+      "source_url": "https://raw.githubusercontent.com/greencalxtal/crashwoc-vita/v0.3.1-beta/livearea/icon0.png",
+      "info": {
+        "size": 8290,
+        "md5": "f1c1ba387963dc5a09089ea12548164a",
+        "sha256": "16667f4f406bda016e559b39ffc5e674ba147ef0445a45717a78ec331e4ea8ae"
+      },
+      "created_at": "2026-12-21T16:17:08+00:00"
     }
   },
   "completed": {
