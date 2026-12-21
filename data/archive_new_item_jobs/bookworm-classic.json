@@ -1,0 +1,56 @@
+{
+  "app_id": "bookworm-classic",
+  "identifier": "psvitaalive-bookworm-classic-bkwmclsic",
+  "source_url": "https://github.com/KartingSackboy06/bookworm-classic/releases/download/v1.00/BookwormClassic.vpk",
+  "files": {
+    "bookworm-classic v1.00.vpk": {
+      "size": 4996895,
+      "md5": "8c8b3b0d4a13a446910237359f45d8e2",
+      "sha256": "58aaae242320ebed6ea29508fab608e93d48fa74b54414805643d1f6e045e061"
+    },
+    "icon0.png": {
+      "size": 9581,
+      "md5": "7f69cf8caa271c8aafe3081e27050d2e",
+      "sha256": "49504772523bee15a6f693c7f94e891787eef4b4cebe2e0f2ddb9517ed49d283"
+    },
+    "shot_01.png": {
+      "size": 6755,
+      "md5": "2526fa3309391408f1853f41ece7e05f",
+      "sha256": "ea88cfa5735f7e3a41d42443ccb2e2e6105777f0c9cc47389c8cdfa2360e5ce2"
+    },
+    "shot_02.png": {
+      "size": 115335,
+      "md5": "8e1af7a723a5eb55cc5dfd52e47c7b3b",
+      "sha256": "4000954c1dc277617435ee51e9eacb2cf319e32b80bb8c3a6dc5342c0a765eae"
+    },
+    "SOURCES.txt": {
+      "size": 880,
+      "md5": "a5343d675eb1ed3d8842c853881bb5bf",
+      "sha256": "0c15e40f98a4821e8f65aac2555f3d1fa31f93846adb7705590e3fba7e01c242"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bookworm-classic/49504772523bee15a6f693c7f94e891787eef4b4cebe2e0f2ddb9517ed49d283.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bookworm-classic/ea88cfa5735f7e3a41d42443ccb2e2e6105777f0c9cc47389c8cdfa2360e5ce2.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bookworm-classic/4000954c1dc277617435ee51e9eacb2cf319e32b80bb8c3a6dc5342c0a765eae.png": "shot_02.png"
+  },
+  "attempted": [
+    "bookworm-classic v1.00.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-21T15:26:20+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "BKWMCLSIC",
+    "name": "Bookworm Classic",
+    "search_title": "Bookworm Classic",
+    "version": "1.00",
+    "repo": "KartingSackboy06/bookworm-classic",
+    "tag": "v1.00",
+    "asset": "BookwormClassic.vpk",
+    "url": "https://github.com/KartingSackboy06/bookworm-classic/releases/download/v1.00/BookwormClassic.vpk",
+    "size": 4996895,
+    "sha256": "58aaae242320ebed6ea29508fab608e93d48fa74b54414805643d1f6e045e061",
+    "creator": "KartingSackboy06"
+  }
+}
