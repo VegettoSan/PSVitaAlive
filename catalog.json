@@ -19,7 +19,7 @@
     "st": "Verified",
     "ic": "https://archive.org/download/psvitaalive-modernflow/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/Eurycake/Modernflow/main/screenshots/cartridge.jpg",
+      "https://archive.org/download/psvitaalive-modernflow/media_ba2084faf150e6806ef04cda60ffcacdf1892a2c5255cd8476cbd8f3e154ecf7.jpg",
       "https://raw.githubusercontent.com/Eurycake/Modernflow/main/screenshots/psish.jpg",
       "https://raw.githubusercontent.com/Eurycake/Modernflow/main/screenshots/deckish.jpg",
       "https://raw.githubusercontent.com/Eurycake/Modernflow/main/screenshots/flixish.jpg",
@@ -162,6 +162,57 @@
     ],
     "ss": [
       "https://archive.org/download/psvitaalive-deus-ex-gxm/icon0.png"
+    ]
+  },
+  {
+    "id": "mario-strikers-charged",
+    "tid": "MSCN00003",
+    "n": "Mario Strikers Charged",
+    "d": "Mario Strikers Charged for PS Vita.",
+    "ld": "A native PS Vita port of Mario Strikers Charged, with Vita controls, audio and graphics support.\n\n- PsVitaAlive -",
+    "aids": [
+      "cboc-vita-lab"
+    ],
+    "cid": "ports",
+    "sids": [
+      "sports",
+      "arcade",
+      "strategy",
+      "source-port"
+    ],
+    "v": "2.2",
+    "vd": "2026-12-21",
+    "req": "You need a homebrew-enabled Vita, VitaShell, about 3 GB free, your own Wii USA Rev 1 (R4QE01) game dump and a legitimately obtained libshacccg.suprx.",
+    "sz": 8940887,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/CBOC-Vita-Lab/strikers-charged-vita/releases/download/v2.2/Strikers-Charged-Vita.vpk",
+        "sz": 8940887,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/mario-strikers-charged-ps-vita/Game%20Files%20for%20PSVA.zip",
+        "sz": 1932735283,
+        "xp": "ux0:data/",
+        "ips": [
+          "mscharged"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/CBOC-Vita-Lab/strikers-charged-vita"
+      }
+    ],
+    "ic": "https://archive.org/download/mario-strikers-charged-ps-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/mario-strikers-charged-ps-vita/shot0.png",
+      "https://archive.org/download/mario-strikers-charged-ps-vita/shot1.jpg"
     ]
   },
   {
@@ -332,6 +383,47 @@
       "https://i.imgur.com/jRdB9Ql.png",
       "https://i.imgur.com/VIQZWn2.png",
       "https://i.imgur.com/7kP9MkV.png"
+    ]
+  },
+  {
+    "id": "pokerogue-vita",
+    "tid": "PKRV00001",
+    "n": "PokeRogue",
+    "d": "Unofficial PS Vita homebrew client for PokeRogue (beta): plays the live game online with cloud saves, or offline, in an embedded QuickJS runtime with native rendering",
+    "ld": "An unofficial PlayStation Vita homebrew client for PokeRogue. It runs the **live pokerogue.net game**, which means automatic updates, online accounts and cloud saves, much like the online mode of Admiral-Billy's PokeRogue App on desktop and Android. It can also play an offline build of the game from the memory card.",
+    "aids": [
+      "krappau"
+    ],
+    "cid": "ports",
+    "sids": [
+      "roguelite",
+      "rpg"
+    ],
+    "req": "- Play online: the live game from pokerogue.net, so you always get the current version. You log in with your PokeRogue account and your saves are in the cloud, as in the browser. Needs Wi-Fi.\n- A hacked PS Vita (HENkaku, h-encore or Ensō). Tested on firmware 3.65.\n- Enable Unsafe Homebrew turned on in Settings → HENkaku Settings. The app is marked unsafe so it can raise the CPU clock.\n- Wi-Fi for online mode and for downloading the offline game.\n- For offline mode, about 550 MB free on ux0: (the app checks before downloading).",
+    "st": "Archive",
+    "v": "1.4",
+    "vd": "2026-12-21",
+    "sz": 3607889,
+    "ic": "https://archive.org/download/psvitaalive-pokerogue-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-pokerogue-vita/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1418706879",
+    "su": "https://github.com/krappaU/pokerogue-vita",
+    "rp": "https://github.com/krappaU/pokerogue-vita/releases/tag/v1.1",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/krappaU/pokerogue-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/krappaU/pokerogue-vita/releases/download/v1.4/pokerogue-1.4.vpk",
+        "rec": true
+      }
     ]
   },
   {
@@ -508,6 +600,65 @@
     ]
   },
   {
+    "id": "super-mario-galaxy",
+    "tid": "SMGV00001",
+    "n": "Super Mario Galaxy",
+    "d": "Super Mario Galaxy, running natively on PS Vita. Rear touch Star Bit aiming, touch and tilt controls.",
+    "ld": "This is Super Mario Galaxy running natively on a PS Vita. There's no emulator and no streaming involved: the game itself was rebuilt to run on the Vita's own processor and graphics chip.",
+    "aids": [
+      "cboc-vita-lab"
+    ],
+    "cid": "ports",
+    "sids": [
+      "adventure",
+      "platformer",
+      "puzzle",
+      "source-port"
+    ],
+    "v": "3.2.3",
+    "vd": "2026-12-21",
+    "req": "- ur0:data/libshacccg.suprx\n- You'll need your own copy of the game (Wii, USA, RMGE01).",
+    "sz": 14022717,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/CBOC-Vita-Lab/galaxy-vita/releases/download/v3.2.3/Galaxy-Vita.vpk",
+        "sz": 14022717,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files USA",
+        "u": "https://archive.org/download/smg-vita/Game%20Files%20for%20PSVA.zip",
+        "sz": 2469606195,
+        "xp": "ux0:data/",
+        "ips": [
+          "smg"
+        ]
+      },
+      {
+        "t": "Mod",
+        "n": "HD Textures",
+        "u": "https://archive.org/download/smg-vita/hdtex.pack",
+        "sz": 4718592,
+        "xp": "ux0:data/smg/"
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/CBOC-Vita-Lab/galaxy-vita"
+      }
+    ],
+    "ic": "https://archive.org/download/smg-vita/New%20icon0.png",
+    "ss": [
+      "https://archive.org/download/smg-vita/shot0.png",
+      "https://archive.org/download/smg-vita/shot.png",
+      "https://archive.org/download/smg-vita/shot1.png"
+    ]
+  },
+  {
     "id": "super-monkey-ball-2",
     "tid": "SVBL00001",
     "n": "Super Monkey Ball 2",
@@ -574,6 +725,91 @@
     "sn": "GitHub",
     "su": "https://github.com/hypnomalice/Super-Vita-Ball-2",
     "rp": "https://github.com/hypnomalice/Super-Vita-Ball-2/releases/tag/v1.1"
+  },
+  {
+    "id": "superchix-76",
+    "tid": "SCHIX0076",
+    "n": "SuperChix '76",
+    "d": "An unofficial native port of SuperChix '76, a rally-style racing game released for Windows in 2000. The game files from the original CD edition are required.",
+    "ld": "SuperChix '76 is a racing game for Windows that was developed by Fiendish Games and published by Small Rockets in 2000. The player selects one of eight drivers and one of eight American muscle cars, and competes on circuits set in the Amazon jungle, a desert, England and San Francisco at night. Each circuit can be raced in both directions.\n\nThe game has two modes. In Rally Race, eight cars compete in three championships of three races each. Points are awarded in every race, and the driver with the highest total wins the championship. Winning a championship opens the next one and makes further circuits available. In Cop Chase, the player races against a single opponent while police cars try to slow down both drivers. The circuits in this mode are unlocked by winning championships in Rally Race.\n\nControlled slides are an important part of the driving. The handbrake reduces speed, but it also turns the car into a bend much sooner than steering alone. Some circuits contain shortcuts that can be quicker than the main road.\n\nThis version is an unofficial port for PlayStation Vita. The original program code was translated to C++ and compiled for the console, so the game runs natively and without emulation. A new renderer draws the races at 960x544. On a PS Vita, races on the Amazon and Desert circuits ran at an average of 42 to 47 frames per second and loaded in approximately two to three seconds. The original game limits races to 50 frames per second. The England and San Francisco circuits and the Cop Chase mode have so far been tested only in an emulator on a computer.\n\nThe car is steered with the left stick or the directional buttons. Cross or R accelerates, Square or L brakes and reverses, and Circle applies the handbrake. Triangle changes the camera, Select sounds the horn and Start pauses the race. The menus can be operated with the buttons or the touch screen. Music is played from the user's own disc image, and options and progress are saved automatically.\n\nThe game files and the disc image are not included in the download. Only the CD edition is supported, and the original disc check remains in place. This port is a fan project and is not affiliated with or endorsed by the developer or the publisher of the original game.",
+    "aids": [
+      "mctery"
+    ],
+    "cid": "ports",
+    "sids": [
+      "racing"
+    ],
+    "v": "0.4",
+    "vd": "2026-12-21",
+    "req": "A PS Vita with HENkaku or Enso, and VitaShell.\nYour own copy of the CD edition of SuperChix '76. The online edition is not supported.\nThe installed game folder and the disc image (.cue and .bin files) must be copied to ux0:data/SuperChix76/. After copying, the file ux0:data/SuperChix76/HotChix2.exe must exist.\nApproximately 220 MB of free space on the memory card.\nCapUnlocker is optional. It allows the port to use the fourth CPU core.",
+    "sz": 4771891,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/mctery/superchix76-vita/releases/download/v0.4/SuperChix76.vpk",
+        "sz": 4771891,
+        "rec": true
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/mctery/superchix76-vita"
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/mctery/superchix76-vita/main/psvitaalive/media/icon0.png",
+    "ss": [
+      "https://raw.githubusercontent.com/mctery/superchix76-vita/main/psvitaalive/media/desert.png",
+      "https://raw.githubusercontent.com/mctery/superchix76-vita/main/psvitaalive/media/san-francisco.png",
+      "https://raw.githubusercontent.com/mctery/superchix76-vita/main/psvitaalive/media/cop-chase.png",
+      "https://raw.githubusercontent.com/mctery/superchix76-vita/main/psvitaalive/media/amazon.png",
+      "https://raw.githubusercontent.com/mctery/superchix76-vita/main/psvitaalive/media/england.png"
+    ]
+  },
+  {
+    "id": "warband-vita",
+    "tid": "MBWB00001",
+    "n": "Mount & Blade: Warband",
+    "d": "Unofficial native PS Vita port of Mount & Blade: Warband, based on the original Android version (1.071). Calradia is calling...",
+    "ld": "Click the image to watch the release trailer on YouTube.",
+    "aids": [
+      "shadowkingpsv"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- kubridge by bythos14 (https://github.com/bythos14/kubridge/releases), v0.3.1_hotfix or newer.\n- Approximately 1.3 GB of free storage, with additional temporary space if installing from a ZIP archive.\n- The built-in installer prepares the game files directly on the Vita. No manual asset conversion on a PC is required.\n- Original game files are not included. PC, Steam and GOG game files are not supported.\n- This project does not distribute the original game executable, libraries or assets. You must\n- kubridge v0.1 by TheFloW does not work: it lacks kuKernelMemProtect, which the port needs.\n- Copy kubridge.skprx to ur0:tai/ and add its path under the KERNEL line that is already in\n- Your game files, from your own copy of Mount & Blade: Warband 1.071 for Android:\n- Free space on ux0: about 1.3 GB in total. If you copy the zip, it needs about 513 MB more\n- Set up kubridge and libshacccg.suprx first (see [What you need](#what-you-need)). After that, all\n- Start the game once. It creates the folder ux0:data/warband/install/ and shows\n- Copy your game files into ux0:data/warband/install/ with VitaShell (FTP or USB): the APK,",
+    "st": "Archive",
+    "v": "1.0.2",
+    "vd": "2026-12-21",
+    "sz": 3401591,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/warband-vita/67e15a1294fba4b64e9e2ef384f32744e1203a71a0be3566e267338b8dbe5464.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/warband-vita/296e185bec4955f68db77a218eea6de83468d9a92256a1c70a29e01f54418019.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/warband-vita/7b7c2b3bd156f3ed35487770fb13a72bc5afa4cfe6e1b54f9c04b7585b51eb0b.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/warband-vita/eabb220133d90ad331476700a2e37361bcd76bb993754c297f404eb6aaf3111e.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/warband-vita/6d14db0153a1d877bb68e0bdeaaa0574e14484c5989feb196cfd7d840ee0da11.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/warband-vita/e1139d2643a754eb69179a3418dec9d50323f0e8fc0698e08e0e4e27eb4268a2.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1492684064",
+    "su": "https://github.com/ShadowKingPSV/warband-vita",
+    "rp": "https://github.com/ShadowKingPSV/warband-vita/releases/tag/v1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/ShadowKingPSV/warband-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/ShadowKingPSV/warband-vita/releases/download/v1.0.2/warband.vpk",
+        "rec": true
+      }
+    ]
   },
   {
     "id": "wolffsstore",
@@ -1232,9 +1468,9 @@
     "v": "1.0",
     "vd": "2026-12-20",
     "sz": 2518646,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/sheep-dog-n-wolf-revitalized/66caf56812ab68e93561a45e53582ad075dcabe758f55f25f2ba82faa6106e38.png",
+    "ic": "https://archive.org/download/psvitaalive-sheep-dog-n-wolf-revitalized-sdwr00001/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/sheep-dog-n-wolf-revitalized/a4f5fb3dc1d4cd0da0f26223565102160cc3d79b3cdee25d3ebe998c8e810d1f.png"
+      "https://archive.org/download/psvitaalive-sheep-dog-n-wolf-revitalized-sdwr00001/shot_01.png"
     ],
     "sn": "Orbit",
     "si": "gh:1504833794",
@@ -1249,7 +1485,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/maxxieheart/Sheep-Dog-n-Wolf-reVITAlized/releases/download/v1.0/SheepD3D.vpk",
+        "u": "https://archive.org/download/psvitaalive-sheep-dog-n-wolf-revitalized-sdwr00001/sheep-dog-n-wolf-revitalized%20v1.0.vpk",
         "rec": true
       }
     ]
@@ -1348,47 +1584,6 @@
     "cl": "First stable PS Vita release. Native controls, controller-friendly menus, missions and Endless mode, audio and performance improvements, working shop, saves, optional cheats and debug logging.",
     "ss": [
       "https://archive.org/download/psvitaalive-spell-sword-spell0110/icon0.png"
-    ]
-  },
-  {
-    "id": "superchix-76",
-    "tid": "SCHIX0076",
-    "n": "SuperChix '76",
-    "d": "An unofficial native port of SuperChix '76, a rally-style racing game released for Windows in 2000. The game files from the original CD edition are required.",
-    "ld": "SuperChix '76 is a racing game for Windows that was developed by Fiendish Games and published by Small Rockets in 2000. The player selects one of eight drivers and one of eight American muscle cars, and competes on circuits set in the Amazon jungle, a desert, England and San Francisco at night. Each circuit can be raced in both directions.\n\nThe game has two modes. In Rally Race, eight cars compete in three championships of three races each. Points are awarded in every race, and the driver with the highest total wins the championship. Winning a championship opens the next one and makes further circuits available. In Cop Chase, the player races against a single opponent while police cars try to slow down both drivers. The circuits in this mode are unlocked by winning championships in Rally Race.\n\nControlled slides are an important part of the driving. The handbrake reduces speed, but it also turns the car into a bend much sooner than steering alone. Some circuits contain shortcuts that can be quicker than the main road.\n\nThis version is an unofficial port for PlayStation Vita. The original program code was translated to C++ and compiled for the console, so the game runs natively and without emulation. A new renderer draws the races at 960x544. On a PS Vita, races on the Amazon and Desert circuits ran at an average of 42 to 47 frames per second and loaded in approximately two to three seconds. The original game limits races to 50 frames per second. The England and San Francisco circuits and the Cop Chase mode have so far been tested only in an emulator on a computer.\n\nThe car is steered with the left stick or the directional buttons. Cross or R accelerates, Square or L brakes and reverses, and Circle applies the handbrake. Triangle changes the camera, Select sounds the horn and Start pauses the race. The menus can be operated with the buttons or the touch screen. Music is played from the user's own disc image, and options and progress are saved automatically.\n\nThe game files and the disc image are not included in the download. Only the CD edition is supported, and the original disc check remains in place. This port is a fan project and is not affiliated with or endorsed by the developer or the publisher of the original game.",
-    "aids": [
-      "mctery"
-    ],
-    "cid": "ports",
-    "sids": [
-      "racing"
-    ],
-    "v": "0.1",
-    "vd": "2026-12-20",
-    "req": "A PS Vita with HENkaku or Enso, and VitaShell.\nYour own copy of the CD edition of SuperChix '76. The online edition is not supported.\nThe installed game folder and the disc image (.cue and .bin files) must be copied to ux0:data/SuperChix76/. After copying, the file ux0:data/SuperChix76/HotChix2.exe must exist.\nApproximately 220 MB of free space on the memory card.\nCapUnlocker is optional. It allows the port to use the fourth CPU core.",
-    "sz": 4304738,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-superchix-76-schix0076/superchix-76%20v0.1.vpk",
-        "sz": 4304738,
-        "rec": true
-      },
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/mctery/superchix76-vita"
-      }
-    ],
-    "ic": "https://raw.githubusercontent.com/mctery/superchix76-vita/main/psvitaalive/media/icon0.png",
-    "ss": [
-      "https://raw.githubusercontent.com/mctery/superchix76-vita/main/psvitaalive/media/desert.png",
-      "https://raw.githubusercontent.com/mctery/superchix76-vita/main/psvitaalive/media/san-francisco.png",
-      "https://raw.githubusercontent.com/mctery/superchix76-vita/main/psvitaalive/media/cop-chase.png",
-      "https://raw.githubusercontent.com/mctery/superchix76-vita/main/psvitaalive/media/amazon.png",
-      "https://raw.githubusercontent.com/mctery/superchix76-vita/main/psvitaalive/media/england.png"
     ]
   },
   {
@@ -1785,47 +1980,6 @@
     ]
   },
   {
-    "id": "pokerogue-vita",
-    "tid": "PKRV00001",
-    "n": "PokeRogue",
-    "d": "Unofficial PS Vita homebrew client for PokeRogue (beta): plays the live game online with cloud saves, or offline, in an embedded QuickJS runtime with native rendering",
-    "ld": "An unofficial PlayStation Vita homebrew client for PokeRogue. It runs the **live pokerogue.net game**, which means automatic updates, online accounts and cloud saves, much like the online mode of Admiral-Billy's PokeRogue App on desktop and Android. It can also play an offline build of the game from the memory card.",
-    "aids": [
-      "krappau"
-    ],
-    "cid": "ports",
-    "sids": [
-      "roguelite",
-      "rpg"
-    ],
-    "req": "- Play online: the live game from pokerogue.net, so you always get the current version. You log in with your PokeRogue account and your saves are in the cloud, as in the browser. Needs Wi-Fi.\n- A hacked PS Vita (HENkaku, h-encore or Ensō). Tested on firmware 3.65.\n- Enable Unsafe Homebrew turned on in Settings → HENkaku Settings. The app is marked unsafe so it can raise the CPU clock.\n- Wi-Fi for online mode and for downloading the offline game.\n- For offline mode, about 550 MB free on ux0: (the app checks before downloading).",
-    "st": "Archive",
-    "v": "1.3",
-    "vd": "2026-12-19",
-    "sz": 3606241,
-    "ic": "https://archive.org/download/psvitaalive-pokerogue-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-pokerogue-vita/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1418706879",
-    "su": "https://github.com/krappaU/pokerogue-vita",
-    "rp": "https://github.com/krappaU/pokerogue-vita/releases/tag/v1.1",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/krappaU/pokerogue-vita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-pokerogue-vita/pokerogue-vita%20v1.3.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
     "id": "psp2xmb",
     "tid": "PSP2XMB",
     "n": "psp2xmb",
@@ -1922,65 +2076,6 @@
         "u": "https://archive.org/download/psvitaalive-punisher-vita-punr00001/punisher-vita%20v0.3.1.vpk",
         "rec": true
       }
-    ]
-  },
-  {
-    "id": "super-mario-galaxy",
-    "tid": "SMGV00001",
-    "n": "Super Mario Galaxy",
-    "d": "Super Mario Galaxy, running natively on PS Vita. Rear touch Star Bit aiming, touch and tilt controls.",
-    "ld": "This is Super Mario Galaxy running natively on a PS Vita. There's no emulator and no streaming involved: the game itself was rebuilt to run on the Vita's own processor and graphics chip.",
-    "aids": [
-      "cboc-vita-lab"
-    ],
-    "cid": "ports",
-    "sids": [
-      "adventure",
-      "platformer",
-      "puzzle",
-      "source-port"
-    ],
-    "v": "3.2.2",
-    "vd": "2026-12-19",
-    "req": "- ur0:data/libshacccg.suprx\n- You'll need your own copy of the game (Wii, USA, RMGE01).",
-    "sz": 13917692,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/smg-vita/super-mario-galaxy%20v3.2.2.vpk",
-        "sz": 13917692,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files USA",
-        "u": "https://archive.org/download/smg-vita/Game%20Files%20for%20PSVA.zip",
-        "sz": 2469606195,
-        "xp": "ux0:data/",
-        "ips": [
-          "smg"
-        ]
-      },
-      {
-        "t": "Mod",
-        "n": "HD Textures",
-        "u": "https://archive.org/download/smg-vita/hdtex.pack",
-        "sz": 4718592,
-        "xp": "ux0:data/smg/"
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/CBOC-Vita-Lab/galaxy-vita"
-      }
-    ],
-    "ic": "https://archive.org/download/smg-vita/New%20icon0.png",
-    "ss": [
-      "https://archive.org/download/smg-vita/shot0.png",
-      "https://archive.org/download/smg-vita/shot.png",
-      "https://archive.org/download/smg-vita/shot1.png"
     ]
   },
   {
@@ -3081,50 +3176,6 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-vitatube/vitatube%20v2.3.0.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
-    "id": "warband-vita",
-    "tid": "MBWB00001",
-    "n": "Mount & Blade: Warband",
-    "d": "Unofficial native PS Vita port of Mount & Blade: Warband, based on the original Android version (1.071). Calradia is calling...",
-    "ld": "Click the image to watch the release trailer on YouTube.",
-    "aids": [
-      "shadowkingpsv"
-    ],
-    "cid": "ports",
-    "sids": [
-      "other"
-    ],
-    "req": "- kubridge by bythos14 (https://github.com/bythos14/kubridge/releases), v0.3.1_hotfix or newer.\n- Approximately 1.3 GB of free storage, with additional temporary space if installing from a ZIP archive.\n- The built-in installer prepares the game files directly on the Vita. No manual asset conversion on a PC is required.\n- Original game files are not included. PC, Steam and GOG game files are not supported.\n- This project does not distribute the original game executable, libraries or assets. You must\n- kubridge v0.1 by TheFloW does not work: it lacks kuKernelMemProtect, which the port needs.\n- Copy kubridge.skprx to ur0:tai/ and add its path under the KERNEL line that is already in\n- Your game files, from your own copy of Mount & Blade: Warband 1.071 for Android:\n- Free space on ux0: about 1.3 GB in total. If you copy the zip, it needs about 513 MB more\n- Set up kubridge and libshacccg.suprx first (see [What you need](#what-you-need)). After that, all\n- Start the game once. It creates the folder ux0:data/warband/install/ and shows\n- Copy your game files into ux0:data/warband/install/ with VitaShell (FTP or USB): the APK,",
-    "st": "Archive",
-    "v": "1.0.1",
-    "vd": "2026-12-17",
-    "sz": 3396553,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/warband-vita/67e15a1294fba4b64e9e2ef384f32744e1203a71a0be3566e267338b8dbe5464.png",
-    "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/warband-vita/296e185bec4955f68db77a218eea6de83468d9a92256a1c70a29e01f54418019.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/warband-vita/7b7c2b3bd156f3ed35487770fb13a72bc5afa4cfe6e1b54f9c04b7585b51eb0b.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/warband-vita/eabb220133d90ad331476700a2e37361bcd76bb993754c297f404eb6aaf3111e.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/warband-vita/6d14db0153a1d877bb68e0bdeaaa0574e14484c5989feb196cfd7d840ee0da11.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/warband-vita/e1139d2643a754eb69179a3418dec9d50323f0e8fc0698e08e0e4e27eb4268a2.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1492684064",
-    "su": "https://github.com/ShadowKingPSV/warband-vita",
-    "rp": "https://github.com/ShadowKingPSV/warband-vita/releases/tag/v1.0",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/ShadowKingPSV/warband-vita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://github.com/ShadowKingPSV/warband-vita/releases/download/v1.0.1/warband.vpk",
         "rec": true
       }
     ]
@@ -4555,57 +4606,6 @@
         "u": "https://archive.org/download/psvitaalive-interspecies-cave-vita/interspecies-cave-vita%20v1.04.vpk",
         "rec": true
       }
-    ]
-  },
-  {
-    "id": "mario-strikers-charged",
-    "tid": "MSCN00003",
-    "n": "Mario Strikers Charged",
-    "d": "Mario Strikers Charged for PS Vita.",
-    "ld": "A native PS Vita port of Mario Strikers Charged, with Vita controls, audio and graphics support.\n\n- PsVitaAlive -",
-    "aids": [
-      "cboc-vita-lab"
-    ],
-    "cid": "ports",
-    "sids": [
-      "sports",
-      "arcade",
-      "strategy",
-      "source-port"
-    ],
-    "v": "2.1",
-    "vd": "2026-12-14",
-    "req": "You need a homebrew-enabled Vita, VitaShell, about 3 GB free, your own Wii USA Rev 1 (R4QE01) game dump and a legitimately obtained libshacccg.suprx.",
-    "sz": 8976674,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/mario-strikers-charged-ps-vita/mario-strikers-charged%20v2.1.vpk",
-        "sz": 8976674,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/mario-strikers-charged-ps-vita/Game%20Files%20for%20PSVA.zip",
-        "sz": 1932735283,
-        "xp": "ux0:data/",
-        "ips": [
-          "mscharged"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/CBOC-Vita-Lab/strikers-charged-vita"
-      }
-    ],
-    "ic": "https://archive.org/download/mario-strikers-charged-ps-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/mario-strikers-charged-ps-vita/shot0.png",
-      "https://archive.org/download/mario-strikers-charged-ps-vita/shot1.jpg"
     ]
   },
   {
