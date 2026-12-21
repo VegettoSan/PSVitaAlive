@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/sheep-dog-n-wolf-revitalized/a4f5fb3dc1d4cd0da0f26223565102160cc3d79b3cdee25d3ebe998c8e810d1f.png": "shot_01.png"
   },
   "attempted": [
-    "sheep-dog-n-wolf-revitalized v1.0.vpk"
+    "sheep-dog-n-wolf-revitalized v1.0.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-20T23:35:44+00:00",
