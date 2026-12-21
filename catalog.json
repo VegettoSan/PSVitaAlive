@@ -22,7 +22,7 @@
       "https://archive.org/download/psvitaalive-modernflow/media_ba2084faf150e6806ef04cda60ffcacdf1892a2c5255cd8476cbd8f3e154ecf7.jpg",
       "https://raw.githubusercontent.com/Eurycake/Modernflow/main/screenshots/psish.jpg",
       "https://archive.org/download/psvitaalive-modernflow/shot_01.jpg",
-      "https://raw.githubusercontent.com/Eurycake/Modernflow/main/screenshots/flixish.jpg",
+      "https://archive.org/download/psvitaalive-modernflow/media_304e5dec8958cbd6f132c7d0fcbf8891bc6139c1a45e6afaf622dc53c0f824f3.jpg",
       "https://raw.githubusercontent.com/Eurycake/Modernflow/main/screenshots/xish.jpg"
     ],
     "l": [
@@ -172,6 +172,97 @@
     ]
   },
   {
+    "id": "brewstorevita",
+    "tid": "BREWSVITA",
+    "n": "BrewStore",
+    "d": "A homebrew store front-end for the PlayStation Vita that browses the Brewology catalog directly on the console.",
+    "ld": "A homebrew store front-end for the PlayStation Vita that browses the Brewology catalog directly on the console.",
+    "aids": [
+      "theherogac"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "homebrew-store"
+    ],
+    "req": "- no data",
+    "st": "Archive",
+    "v": "1.09",
+    "vd": "2026-12-21",
+    "sz": 5742849,
+    "ic": "https://archive.org/download/psvitaalive-brewstorevita/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-brewstorevita/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1478153895",
+    "su": "https://github.com/theheroGAC/BrewStoreVita",
+    "rp": "https://github.com/theheroGAC/BrewStoreVita/releases/tag/1.02",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/theheroGAC/BrewStoreVita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/theheroGAC/BrewStoreVita/releases/download/1.09/BrewStoreVita.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "coverflow-vita",
+    "tid": "CFVITA001",
+    "n": "CoverFlow Vita",
+    "d": "The coolest thing on your PS Vita: a cover flow launcher and all-in-one hub, your whole library as real 3D cases with covers downloaded on the Vita.",
+    "ld": "CoverFlow Vita turns your whole library into real 3D cases: PS Vita, PSP, PS1, PS2, PS3, DS, 3DS, Game Boy, SNES, N64, homebrew and more, each in the case it came in, with its cover downloaded right on your Vita. Open a case and the lid swings back to show the game card, UMD, disc or cartridge inside.\n\nIt's an all-in-one hub too: games start straight in RetroArch, Adrenaline, DSVita and other emulators; a file manager copies, moves and deletes files, installs VPKs and runs an FTP server; and you can make it yours with 14 backgrounds, 12 UI colours, 8 sound styles, ambient music stations or your own MP3s.\n\nTwo interfaces: Liquid Glass, made for your finger, and Crossbar, like the PS3's menus. Nine flow styles, Performance / Balanced / Battery Saver, tooltips for new users, 21 languages, 60 fps. And something hidden in the Apps tab.\n\nFree forever. Made by SwaggHeavyy.",
+    "aids": [
+      "swaggheavyy"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "launcher",
+      "file-manager"
+    ],
+    "v": "1.1",
+    "vd": "2026-12-21",
+    "req": "A homebrew-enabled PS Vita or PS TV (HENkaku / Enso) with libshacccg.suprx installed (ShaRKF00D). Wi-Fi to download covers.",
+    "sz": 12821303,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Swaggheavyy/CoverFlowVita/releases/download/v1.1/CoverFlowVita.vpk",
+        "sz": 12821303,
+        "rec": true
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Swaggheavyy/CoverFlowVita"
+      },
+      {
+        "t": "Issues",
+        "n": "Bug Reports",
+        "u": "https://github.com/Swaggheavyy/CoverFlowVita/issues"
+      }
+    ],
+    "ic": "https://archive.org/download/psvitaalive-coverflow-vita-cfvita001/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-coverflow-vita-cfvita001/shot_01.png",
+      "https://archive.org/download/psvitaalive-coverflow-vita-cfvita001/shot_02.png",
+      "https://archive.org/download/psvitaalive-coverflow-vita-cfvita001/shot_03.png",
+      "https://archive.org/download/psvitaalive-coverflow-vita-cfvita001/shot_04.png",
+      "https://archive.org/download/psvitaalive-coverflow-vita-cfvita001/shot_05.png"
+    ],
+    "sn": "GitHub",
+    "su": "https://github.com/Swaggheavyy/CoverFlowVita",
+    "rp": "https://github.com/Swaggheavyy/CoverFlowVita/releases/tag/v1.0",
+    "cl": "First release: real 3D cases for every console, covers downloaded on the Vita, Liquid Glass and Crossbar interfaces, a file manager with VPK installs and FTP, backgrounds, colours, sound styles and music, 21 languages."
+  },
+  {
     "id": "deus-ex-gxm",
     "tid": "DXGXM2000",
     "n": "Deus Ex GXM",
@@ -203,6 +294,55 @@
     ],
     "ss": [
       "https://archive.org/download/psvitaalive-deus-ex-gxm/icon0.png"
+    ]
+  },
+  {
+    "id": "kotor",
+    "tid": "KOTR00001",
+    "n": "KOTOR",
+    "d": "Star Wars: Knights of the Old Republic on the PlayStation Vita.",
+    "ld": "A native Vita port of the Android release of KOTOR, built with the so-loader technique: rather than reimplementing the game, the loader loads Aspyr's own ARM libraries straight from your copy of the Android build, resolves everything they import against Vita equivalents, and hands control to the game's real entry point. Graphics run through vitaGL, with a from-scratch FMOD audio implementation over sceAudiodec and sceAudioOut underneath.\n\n- PsVitaAlive -",
+    "aids": [
+      "scoobydouche"
+    ],
+    "cid": "ports",
+    "sids": [
+      "action",
+      "adventure",
+      "strategy"
+    ],
+    "v": "0.5.5",
+    "vd": "2026-12-21",
+    "req": "- A Vita or PS TV on firmware that can run HENkaku / taiHEN\n- kubridge.skprx installed as a taiHEN plugin\n- libshacccg.suprx in ur0:data/ — the runtime shader compiler. Use this installer if you don't have it. Without it the game hangs on a black screen at the first shader compile, with no error message.\n- Roughly 2.7 GB free on ux0:",
+    "sz": 2804900,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/ScoobyDouche/VitaKotor/releases/download/v0.5.5/KOTOR.vpk",
+        "sz": 2804900,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/VitaKotor/Game%20Files.zip",
+        "sz": 2576980378,
+        "xp": "ux0:data/",
+        "ips": [
+          "kotor"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/ScoobyDouche/VitaKotor"
+      }
+    ],
+    "ic": "https://archive.org/download/VitaKotor/icon0.png",
+    "ss": [
+      "https://archive.org/download/VitaKotor/shot0.png"
     ]
   },
   {
@@ -313,6 +453,54 @@
     "ic": "https://archive.org/download/NFSCVita/icon0.png",
     "ss": [
       "https://archive.org/download/NFSCVita/shot0.png"
+    ]
+  },
+  {
+    "id": "nfs-most-wanted",
+    "tid": "NFSMWVITA",
+    "n": "NFS Most Wanted",
+    "d": "An unofficial port of Need for Speed: Most Wanted (PS2, Black Edition, SLUS-21351) to the PS Vita.",
+    "ld": "An unofficial port of Need for Speed: Most Wanted (PS2, Black Edition, SLUS-21351) to the PS Vita.\n\n- PsVitaAlive -",
+    "aids": [
+      "germanalvarez15"
+    ],
+    "cid": "ports",
+    "sids": [
+      "racing",
+      "source-port"
+    ],
+    "v": "1.7.2",
+    "vd": "2026-12-21",
+    "req": "- No Data",
+    "sz": 4803080,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/germanalvarez15/nfsmw-vita/releases/download/1.7.2/nfsmw.vpk",
+        "sz": 4803080,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files Fix",
+        "u": "https://archive.org/download/nfsmw-vita/Game%20Files%20Fix%20for%20PSVA.zip",
+        "sz": 1610612736,
+        "xp": "ux0:data/",
+        "ips": [
+          "nfsmw"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "Gihub",
+        "u": "https://github.com/germanalvarez15/nfsmw-vita"
+      }
+    ],
+    "ic": "https://archive.org/download/nfsmw-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/nfsmw-vita/shot0.png"
     ]
   },
   {
@@ -809,6 +997,245 @@
     ]
   },
   {
+    "id": "the-x-files-game",
+    "tid": "XFIL00001",
+    "n": "X-Files engine",
+    "d": "The X-Files Game Reimplementation (episode 3x99)",
+    "ld": "A portable C99 reimplementation of the VirtualCinema engine for The X-Files Game* (HyperBole Studios / Fox Interactive, 1998). It has no third-party dependencies. You need your own copy of the original game data: this project ships none of it.",
+    "aids": [
+      "xesf"
+    ],
+    "cid": "games",
+    "sids": [
+      "other"
+    ],
+    "req": "- third-party dependencies. You need your own copy of the original game\n- game folder. On the Vita, copy the game files to ux0:data/xfiles. The\n- On Android, install the APK, start it once, then copy the game files",
+    "st": "Archive",
+    "v": "0.5.1",
+    "vd": "2026-12-21",
+    "sz": 932198,
+    "ic": "https://archive.org/download/psvitaalive-the-x-files-game/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-the-x-files-game/shot_01.png",
+      "https://archive.org/download/psvitaalive-the-x-files-game/shot_02.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1420562222",
+    "su": "https://github.com/xesf/the-x-files-game",
+    "rp": "https://github.com/xesf/the-x-files-game/releases/tag/v0.5.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/xesf/the-x-files-game"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/xesf/the-x-files-game/releases/download/v0.5.1/xfiles-v0.5.1-vita.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "touhou12-3vita-hisoutensoku",
+    "tid": "THSV12302",
+    "n": "Touhou12.3Vita Hisoutensoku",
+    "d": "Experimental native PS Vita port research and practice prototype for Touhou 12.3",
+    "ld": "Experimental native PS Vita port research and practice prototype for Touhou 12.3",
+    "aids": [
+      "botarguirix"
+    ],
+    "cid": "ports",
+    "sids": [
+      "fighting",
+      "puzzle",
+      "strategy",
+      "source-port"
+    ],
+    "v": "0.3.1-beta",
+    "vd": "2026-12-21",
+    "req": "- Verify your shader compiler is at ur0:data/libshacccg.suprx (ur0:, not ux0:).\n- Create ux0:data/touhou123vita/ and copy the four required files from your lawful game installation directly into it. Do not put them in an extra subfolder or ZIP archive.",
+    "sz": 26080396,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Botarguirix/Touhou123Vita/releases/download/v0.3.1-beta/Touhou123Vita-beta-0.3.1.vpk",
+        "sz": 26080396,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/touhou-12-3-vita/Game%20Files%20for%20PSVA.zip",
+        "sz": 2147483648,
+        "xp": "ux0:data/",
+        "ips": [
+          "touhou123vita"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/Botarguirix/Touhou123Vita"
+      }
+    ],
+    "ic": "https://archive.org/download/touhou-12-3-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/touhou-12-3-vita/Shot0.png"
+    ]
+  },
+  {
+    "id": "tsik-vita",
+    "tid": "KNIF00541",
+    "n": "TSUKIHIME -A piece of blue glass moon- (PS Vita Port)",
+    "d": "Unofficial PS Vita port of the Tsukihime remake, with Simplified Chinese and Japanese. A separate asset pack is required.",
+    "ld": "An unofficial PS Vita port of the Tsukihime remake by ATSPwang618 and SpriteLisen, based on AuroraWright/knife and mofa-vita. It uses assets converted from the overseas Nintendo Switch release. Simplified Chinese is selected by default; Japanese is also supported.\n\nDownload the separate 7z asset pack on a computer, extract it, and copy its assets directory to ux0:data/TSUKIHIME-RE/assets/. Keep the sibling saves/ directory when upgrading. PSVitaAlive does not install the asset pack automatically.",
+    "aids": [
+      "atspwang618",
+      "spritelisen"
+    ],
+    "cid": "ports",
+    "sids": [
+      "visual-novel",
+      "engine-port"
+    ],
+    "v": "0.14",
+    "vd": "2026-12-21",
+    "req": "A homebrew-enabled PS Vita or PS TV, the VPK, and compatible game assets. The VPK alone cannot run the game. Download the separate 7z asset pack on a computer, extract it, and copy its assets directory to ux0:data/TSUKIHIME-RE/assets/. Keep the sibling saves/ directory when upgrading. PSVitaAlive does not install the asset pack automatically.",
+    "sz": 15137701,
+    "st": "Verified",
+    "ic": "https://archive.org/download/psvitaalive-tsik-vita-knif00541/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-tsik-vita-knif00541/shot_01.jpg",
+      "https://archive.org/download/psvitaalive-tsik-vita-knif00541/shot_02.jpg",
+      "https://archive.org/download/psvitaalive-tsik-vita-knif00541/shot_03.jpg",
+      "https://archive.org/download/psvitaalive-tsik-vita-knif00541/shot_04.jpg",
+      "https://archive.org/download/psvitaalive-tsik-vita-knif00541/shot_05.jpg"
+    ],
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/ATSPwang618/tsik-vita/releases/download/0.14/tsuk-vita-0.14.vpk",
+        "sz": 15137701,
+        "rec": true
+      },
+      {
+        "t": "Other",
+        "n": "Asset pack (Archive.org, manual installation)",
+        "u": "https://archive.org/details/tsukihime-re.7z"
+      },
+      {
+        "t": "Repository",
+        "n": "Source code",
+        "u": "https://github.com/ATSPwang618/tsik-vita"
+      },
+      {
+        "t": "Official Website",
+        "n": "Project website (unofficial port)",
+        "u": "https://atspwang618.github.io/myvita.github.io/tsik-vita/"
+      },
+      {
+        "t": "Documentation",
+        "n": "Installation and asset preparation (English)",
+        "u": "https://github.com/ATSPwang618/tsik-vita/blob/main/README.en.md"
+      },
+      {
+        "t": "Issues",
+        "n": "Report an issue",
+        "u": "https://github.com/ATSPwang618/tsik-vita/issues"
+      }
+    ],
+    "rp": "https://github.com/ATSPwang618/tsik-vita/releases/tag/0.13",
+    "su": "https://github.com/ATSPwang618/tsik-vita",
+    "sn": "GitHub"
+  },
+  {
+    "id": "vita-dot-hack-imoq",
+    "tid": "DHACK0003",
+    "n": "Infection",
+    "d": ".Hack IMOQ series ported to PS Vita",
+    "ld": "A native PlayStation Vita port of **.hack//Infection** (PS2, 2002), played from your own copy of the game.",
+    "aids": [
+      "palidino"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- libshacccg.suprx at ur0:data/libshacccg.suprx, which vitaGL needs to\n- Copy your disc image to ux0:data/dothack/infection.iso with VitaShell",
+    "st": "Archive",
+    "v": "0.0.7",
+    "vd": "2026-12-21",
+    "sz": 9061550,
+    "ic": "https://archive.org/download/psvitaalive-vita-dot-hack-imoq/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-vita-dot-hack-imoq/shot_01.png",
+      "https://archive.org/download/psvitaalive-vita-dot-hack-imoq/shot_02.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1488882206",
+    "su": "https://github.com/Palidino/vita-dot-hack-imoq",
+    "rp": "https://github.com/Palidino/vita-dot-hack-imoq/releases/tag/v0.0.2",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Palidino/vita-dot-hack-imoq"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Palidino/vita-dot-hack-imoq/releases/download/v0.0.7/Infection.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "vita-return-to-launcher",
+    "tid": "RTLCONFIG",
+    "n": "Return to Launcher",
+    "d": "PS Vita taiHEN plugin that reopens your launcher after a game closes, with a companion app for setup",
+    "ld": "A taiHEN plugin for the PS Vita to automatically re-open homebrew launcher apps once a game has been closed. Multiple launchers can be used at once and one app can be launched when the Vita boots up.",
+    "aids": [
+      "jimbob4000"
+    ],
+    "cid": "plugins",
+    "sids": [
+      "other"
+    ],
+    "req": "- Plugin for manual install (return-to-launcher.suprx).\n- App for easy install and configuration (Return to Launcher, RTLCONFIG): installs, updates and removes the plugin, changing only its own line in the tai config with a backup first. Picks your launchers and startup app from the apps on your Vita, and changes the other settings.\n- With the app: install the VPK, open Return to Launcher, choose Install plugin, pick your launchers, then restart the Vita.\n- By hand: copy return-to-launcher.suprx to ur0:tai/, add ur0:tai/return-to-launcher.suprx under main in your tai config, and restart. The plugin creates ux0:data/ReturnToLauncher/config.txt with a short guide; set launchers= there.\n- Requires HENkaku/taiHEN. Tested on firmware 3.65.\n- You can also install the standalone plugin by hand and edit its settings file yourself.\n- Open Return to Launcher and choose Install plugin. It copies the plugin to ur0:tai/return-to-launcher.suprx and adds one line under main in your tai config. A backup, config_rtl_backup.txt, is saved next to the tai config first.\n- Copy return-to-launcher.suprx to ur0:tai/ (another folder works, but keep the file name).\n- In your tai config (ux0:tai/config.txt if you have one, otherwise ur0:tai/config.txt), add the line under main:\n- With the app: install the new VPK and open the app. If its plugin is newer than the installed one, it offers to update it (only the plugin file is replaced). Then restart the Vita.",
+    "st": "Archive",
+    "v": "1.3.0",
+    "vd": "2026-12-21",
+    "sz": 668151,
+    "ic": "https://archive.org/download/psvitaalive-vita-return-to-launcher/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-vita-return-to-launcher/shot_01.jpg",
+      "https://archive.org/download/psvitaalive-vita-return-to-launcher/shot_02.jpg"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1490311801",
+    "su": "https://github.com/jimbob4000/Vita-Return-to-Launcher",
+    "rp": "https://github.com/jimbob4000/Vita-Return-to-Launcher/releases/tag/v1.0.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/jimbob4000/Vita-Return-to-Launcher"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/jimbob4000/Vita-Return-to-Launcher/releases/download/v1.3.0/ReturnToLauncher-1.3.0.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "warband-vita",
     "tid": "MBWB00001",
     "n": "Mount & Blade: Warband",
@@ -994,10 +1421,10 @@
     "v": "1.00",
     "vd": "2026-12-20",
     "sz": 4996895,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bookworm-classic/49504772523bee15a6f693c7f94e891787eef4b4cebe2e0f2ddb9517ed49d283.png",
+    "ic": "https://archive.org/download/psvitaalive-bookworm-classic-bkwmclsic/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bookworm-classic/ea88cfa5735f7e3a41d42443ccb2e2e6105777f0c9cc47389c8cdfa2360e5ce2.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bookworm-classic/4000954c1dc277617435ee51e9eacb2cf319e32b80bb8c3a6dc5342c0a765eae.png"
+      "https://archive.org/download/psvitaalive-bookworm-classic-bkwmclsic/shot_01.png",
+      "https://archive.org/download/psvitaalive-bookworm-classic-bkwmclsic/shot_02.png"
     ],
     "sn": "Orbit",
     "si": "gh:1504032956",
@@ -1012,61 +1439,10 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/KartingSackboy06/bookworm-classic/releases/download/v1.00/BookwormClassic.vpk",
+        "u": "https://archive.org/download/psvitaalive-bookworm-classic-bkwmclsic/bookworm-classic%20v1.00.vpk",
         "rec": true
       }
     ]
-  },
-  {
-    "id": "coverflow-vita",
-    "tid": "CFVITA001",
-    "n": "CoverFlow Vita",
-    "d": "The coolest thing on your PS Vita: a cover flow launcher and all-in-one hub, your whole library as real 3D cases with covers downloaded on the Vita.",
-    "ld": "CoverFlow Vita turns your whole library into real 3D cases: PS Vita, PSP, PS1, PS2, PS3, DS, 3DS, Game Boy, SNES, N64, homebrew and more, each in the case it came in, with its cover downloaded right on your Vita. Open a case and the lid swings back to show the game card, UMD, disc or cartridge inside.\n\nIt's an all-in-one hub too: games start straight in RetroArch, Adrenaline, DSVita and other emulators; a file manager copies, moves and deletes files, installs VPKs and runs an FTP server; and you can make it yours with 14 backgrounds, 12 UI colours, 8 sound styles, ambient music stations or your own MP3s.\n\nTwo interfaces: Liquid Glass, made for your finger, and Crossbar, like the PS3's menus. Nine flow styles, Performance / Balanced / Battery Saver, tooltips for new users, 21 languages, 60 fps. And something hidden in the Apps tab.\n\nFree forever. Made by SwaggHeavyy.",
-    "aids": [
-      "swaggheavyy"
-    ],
-    "cid": "utilities",
-    "sids": [
-      "launcher",
-      "file-manager"
-    ],
-    "v": "1.0",
-    "vd": "2026-12-20",
-    "req": "A homebrew-enabled PS Vita or PS TV (HENkaku / Enso) with libshacccg.suprx installed (ShaRKF00D). Wi-Fi to download covers.",
-    "sz": 12663426,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-coverflow-vita-cfvita001/coverflow-vita%20v1.0.vpk",
-        "sz": 12663426,
-        "rec": true
-      },
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/Swaggheavyy/CoverFlowVita"
-      },
-      {
-        "t": "Issues",
-        "n": "Bug Reports",
-        "u": "https://github.com/Swaggheavyy/CoverFlowVita/issues"
-      }
-    ],
-    "ic": "https://archive.org/download/psvitaalive-coverflow-vita-cfvita001/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-coverflow-vita-cfvita001/shot_01.png",
-      "https://archive.org/download/psvitaalive-coverflow-vita-cfvita001/shot_02.png",
-      "https://archive.org/download/psvitaalive-coverflow-vita-cfvita001/shot_03.png",
-      "https://archive.org/download/psvitaalive-coverflow-vita-cfvita001/shot_04.png",
-      "https://archive.org/download/psvitaalive-coverflow-vita-cfvita001/shot_05.png"
-    ],
-    "sn": "GitHub",
-    "su": "https://github.com/Swaggheavyy/CoverFlowVita",
-    "rp": "https://github.com/Swaggheavyy/CoverFlowVita/releases/tag/v1.0",
-    "cl": "First release: real 3D cases for every console, covers downloaded on the Vita, Liquid Glass and Crossbar interfaces, a file manager with VPK installs and FTP, backgrounds, colours, sound styles and music, 21 languages."
   },
   {
     "id": "dissidia-012-ps-vita-native-recomp",
@@ -1186,103 +1562,6 @@
         "u": "https://github.com/axelei/fjones/releases/download/0.6.1/fjones-0.6.1-vita.vpk",
         "rec": true
       }
-    ]
-  },
-  {
-    "id": "kotor",
-    "tid": "KOTR00001",
-    "n": "KOTOR",
-    "d": "Star Wars: Knights of the Old Republic on the PlayStation Vita.",
-    "ld": "A native Vita port of the Android release of KOTOR, built with the so-loader technique: rather than reimplementing the game, the loader loads Aspyr's own ARM libraries straight from your copy of the Android build, resolves everything they import against Vita equivalents, and hands control to the game's real entry point. Graphics run through vitaGL, with a from-scratch FMOD audio implementation over sceAudiodec and sceAudioOut underneath.\n\n- PsVitaAlive -",
-    "aids": [
-      "scoobydouche"
-    ],
-    "cid": "ports",
-    "sids": [
-      "action",
-      "adventure",
-      "strategy"
-    ],
-    "v": "0.5.4",
-    "vd": "2026-12-20",
-    "req": "- A Vita or PS TV on firmware that can run HENkaku / taiHEN\n- kubridge.skprx installed as a taiHEN plugin\n- libshacccg.suprx in ur0:data/ — the runtime shader compiler. Use this installer if you don't have it. Without it the game hangs on a black screen at the first shader compile, with no error message.\n- Roughly 2.7 GB free on ux0:",
-    "sz": 2804145,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/VitaKotor/kotor%20v0.5.4.vpk",
-        "sz": 2804145,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/VitaKotor/Game%20Files.zip",
-        "sz": 2576980378,
-        "xp": "ux0:data/",
-        "ips": [
-          "kotor"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/ScoobyDouche/VitaKotor"
-      }
-    ],
-    "ic": "https://archive.org/download/VitaKotor/icon0.png",
-    "ss": [
-      "https://archive.org/download/VitaKotor/shot0.png"
-    ]
-  },
-  {
-    "id": "nfs-most-wanted",
-    "tid": "NFSMWVITA",
-    "n": "NFS Most Wanted",
-    "d": "An unofficial port of Need for Speed: Most Wanted (PS2, Black Edition, SLUS-21351) to the PS Vita.",
-    "ld": "An unofficial port of Need for Speed: Most Wanted (PS2, Black Edition, SLUS-21351) to the PS Vita.\n\n- PsVitaAlive -",
-    "aids": [
-      "germanalvarez15"
-    ],
-    "cid": "ports",
-    "sids": [
-      "racing",
-      "source-port"
-    ],
-    "v": "1.7.1",
-    "vd": "2026-12-20",
-    "req": "- No Data",
-    "sz": 4802268,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/nfsmw-vita/nfs-most-wanted%20v1.7.1.vpk",
-        "sz": 4802268,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files Fix",
-        "u": "https://archive.org/download/nfsmw-vita/Game%20Files%20Fix%20for%20PSVA.zip",
-        "sz": 1610612736,
-        "xp": "ux0:data/",
-        "ips": [
-          "nfsmw"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "Gihub",
-        "u": "https://github.com/germanalvarez15/nfsmw-vita"
-      }
-    ],
-    "ic": "https://archive.org/download/nfsmw-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/nfsmw-vita/shot0.png"
     ]
   },
   {
@@ -2155,47 +2434,6 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-vibe-ps-vita-music-player/vibe-ps-vita-music-player%20v1.47.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
-    "id": "vita-return-to-launcher",
-    "tid": "RTLCONFIG",
-    "n": "Return to Launcher",
-    "d": "PS Vita taiHEN plugin that reopens your launcher after a game closes, with a companion app for setup",
-    "ld": "A taiHEN plugin for the PS Vita to automatically re-open homebrew launcher apps once a game has been closed. Multiple launchers can be used at once and one app can be launched when the Vita boots up.",
-    "aids": [
-      "jimbob4000"
-    ],
-    "cid": "plugins",
-    "sids": [
-      "other"
-    ],
-    "req": "- Plugin for manual install (return-to-launcher.suprx).\n- App for easy install and configuration (Return to Launcher, RTLCONFIG): installs, updates and removes the plugin, changing only its own line in the tai config with a backup first. Picks your launchers and startup app from the apps on your Vita, and changes the other settings.\n- With the app: install the VPK, open Return to Launcher, choose Install plugin, pick your launchers, then restart the Vita.\n- By hand: copy return-to-launcher.suprx to ur0:tai/, add ur0:tai/return-to-launcher.suprx under main in your tai config, and restart. The plugin creates ux0:data/ReturnToLauncher/config.txt with a short guide; set launchers= there.\n- Requires HENkaku/taiHEN. Tested on firmware 3.65.\n- You can also install the standalone plugin by hand and edit its settings file yourself.\n- Open Return to Launcher and choose Install plugin. It copies the plugin to ur0:tai/return-to-launcher.suprx and adds one line under main in your tai config. A backup, config_rtl_backup.txt, is saved next to the tai config first.\n- Copy return-to-launcher.suprx to ur0:tai/ (another folder works, but keep the file name).\n- In your tai config (ux0:tai/config.txt if you have one, otherwise ur0:tai/config.txt), add the line under main:\n- With the app: install the new VPK and open the app. If its plugin is newer than the installed one, it offers to update it (only the plugin file is replaced). Then restart the Vita.",
-    "st": "Archive",
-    "v": "1.2.1",
-    "vd": "2026-12-19",
-    "sz": 404680,
-    "ic": "https://archive.org/download/psvitaalive-vita-return-to-launcher/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-vita-return-to-launcher/shot_01.jpg",
-      "https://archive.org/download/psvitaalive-vita-return-to-launcher/shot_02.jpg"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1490311801",
-    "su": "https://github.com/jimbob4000/Vita-Return-to-Launcher",
-    "rp": "https://github.com/jimbob4000/Vita-Return-to-Launcher/releases/tag/v1.0.0",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/jimbob4000/Vita-Return-to-Launcher"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-vita-return-to-launcher/vita-return-to-launcher%20v1.2.1.vpk",
         "rec": true
       }
     ]
@@ -3362,46 +3600,6 @@
     ]
   },
   {
-    "id": "brewstorevita",
-    "tid": "BREWSVITA",
-    "n": "BrewStore",
-    "d": "A homebrew store front-end for the PlayStation Vita that browses the Brewology catalog directly on the console.",
-    "ld": "A homebrew store front-end for the PlayStation Vita that browses the Brewology catalog directly on the console.",
-    "aids": [
-      "theherogac"
-    ],
-    "cid": "utilities",
-    "sids": [
-      "homebrew-store"
-    ],
-    "req": "- no data",
-    "st": "Archive",
-    "v": "1.08",
-    "vd": "2026-12-16",
-    "sz": 5727429,
-    "ic": "https://archive.org/download/psvitaalive-brewstorevita/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-brewstorevita/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1478153895",
-    "su": "https://github.com/theheroGAC/BrewStoreVita",
-    "rp": "https://github.com/theheroGAC/BrewStoreVita/releases/tag/1.02",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/theheroGAC/BrewStoreVita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-brewstorevita/brewstorevita%20v1.08.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
     "id": "kingdomrush-frontiers-vita",
     "tid": "KRFR00001",
     "n": "Kingdom Rush Frontiers",
@@ -4365,47 +4563,6 @@
     ]
   },
   {
-    "id": "vita-dot-hack-imoq",
-    "tid": "DHACK0003",
-    "n": "Infection",
-    "d": ".Hack IMOQ series ported to PS Vita",
-    "ld": "A native PlayStation Vita port of **.hack//Infection** (PS2, 2002), played from your own copy of the game.",
-    "aids": [
-      "palidino"
-    ],
-    "cid": "ports",
-    "sids": [
-      "other"
-    ],
-    "req": "- libshacccg.suprx at ur0:data/libshacccg.suprx, which vitaGL needs to\n- Copy your disc image to ux0:data/dothack/infection.iso with VitaShell",
-    "st": "Archive",
-    "v": "0.0.5",
-    "vd": "2026-12-15",
-    "sz": 8058346,
-    "ic": "https://archive.org/download/psvitaalive-vita-dot-hack-imoq/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-vita-dot-hack-imoq/shot_01.png",
-      "https://archive.org/download/psvitaalive-vita-dot-hack-imoq/shot_02.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1488882206",
-    "su": "https://github.com/Palidino/vita-dot-hack-imoq",
-    "rp": "https://github.com/Palidino/vita-dot-hack-imoq/releases/tag/v0.0.2",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/Palidino/vita-dot-hack-imoq"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-vita-dot-hack-imoq/vita-dot-hack-imoq%20v0.0.5.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
     "id": "switchfin",
     "tid": "SWITCHFIN",
     "n": "Switchfin",
@@ -4856,72 +5013,6 @@
       "https://archive.org/download/psvitaalive-pokemon-soulsilver-vita/shot_01.png"
     ],
     "dsz": 182430513
-  },
-  {
-    "id": "tsik-vita",
-    "tid": "KNIF00541",
-    "n": "TSUKIHIME -A piece of blue glass moon- (PS Vita Port)",
-    "d": "Unofficial PS Vita port of the Tsukihime remake, with Simplified Chinese and Japanese. A separate asset pack is required.",
-    "ld": "An unofficial PS Vita port of the Tsukihime remake by ATSPwang618 and SpriteLisen, based on AuroraWright/knife and mofa-vita. It uses assets converted from the overseas Nintendo Switch release. Simplified Chinese is selected by default; Japanese is also supported.\n\nDownload the separate 7z asset pack on a computer, extract it, and copy its assets directory to ux0:data/TSUKIHIME-RE/assets/. Keep the sibling saves/ directory when upgrading. PSVitaAlive does not install the asset pack automatically.",
-    "aids": [
-      "atspwang618",
-      "spritelisen"
-    ],
-    "cid": "ports",
-    "sids": [
-      "visual-novel",
-      "engine-port"
-    ],
-    "v": "0.13",
-    "vd": "2026-12-14",
-    "req": "A homebrew-enabled PS Vita or PS TV, the VPK, and compatible game assets. The VPK alone cannot run the game. Download the separate 7z asset pack on a computer, extract it, and copy its assets directory to ux0:data/TSUKIHIME-RE/assets/. Keep the sibling saves/ directory when upgrading. PSVitaAlive does not install the asset pack automatically.",
-    "sz": 15142906,
-    "st": "Verified",
-    "ic": "https://archive.org/download/psvitaalive-tsik-vita-knif00541/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-tsik-vita-knif00541/shot_01.jpg",
-      "https://archive.org/download/psvitaalive-tsik-vita-knif00541/shot_02.jpg",
-      "https://archive.org/download/psvitaalive-tsik-vita-knif00541/shot_03.jpg",
-      "https://archive.org/download/psvitaalive-tsik-vita-knif00541/shot_04.jpg",
-      "https://archive.org/download/psvitaalive-tsik-vita-knif00541/shot_05.jpg"
-    ],
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-tsik-vita-knif00541/tsik-vita%20v0.13.vpk",
-        "sz": 15142906,
-        "rec": true
-      },
-      {
-        "t": "Other",
-        "n": "Asset pack (Archive.org, manual installation)",
-        "u": "https://archive.org/details/tsukihime-re.7z"
-      },
-      {
-        "t": "Repository",
-        "n": "Source code",
-        "u": "https://github.com/ATSPwang618/tsik-vita"
-      },
-      {
-        "t": "Official Website",
-        "n": "Project website (unofficial port)",
-        "u": "https://atspwang618.github.io/myvita.github.io/tsik-vita/"
-      },
-      {
-        "t": "Documentation",
-        "n": "Installation and asset preparation (English)",
-        "u": "https://github.com/ATSPwang618/tsik-vita/blob/main/README.en.md"
-      },
-      {
-        "t": "Issues",
-        "n": "Report an issue",
-        "u": "https://github.com/ATSPwang618/tsik-vita/issues"
-      }
-    ],
-    "rp": "https://github.com/ATSPwang618/tsik-vita/releases/tag/0.13",
-    "su": "https://github.com/ATSPwang618/tsik-vita",
-    "sn": "GitHub"
   },
   {
     "id": "umd-player",
@@ -5609,47 +5700,6 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-th10-vita-native/th10-vita-native%20v1.0.0.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
-    "id": "the-x-files-game",
-    "tid": "XFIL00001",
-    "n": "X-Files engine",
-    "d": "The X-Files Game Reimplementation (episode 3x99)",
-    "ld": "A portable C99 reimplementation of the VirtualCinema engine for The X-Files Game* (HyperBole Studios / Fox Interactive, 1998). It has no third-party dependencies. You need your own copy of the original game data: this project ships none of it.",
-    "aids": [
-      "xesf"
-    ],
-    "cid": "games",
-    "sids": [
-      "other"
-    ],
-    "req": "- third-party dependencies. You need your own copy of the original game\n- game folder. On the Vita, copy the game files to ux0:data/xfiles. The\n- On Android, install the APK, start it once, then copy the game files",
-    "st": "Archive",
-    "v": "0.5.0",
-    "vd": "2026-12-12",
-    "sz": 932056,
-    "ic": "https://archive.org/download/psvitaalive-the-x-files-game/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-the-x-files-game/shot_01.png",
-      "https://archive.org/download/psvitaalive-the-x-files-game/shot_02.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1420562222",
-    "su": "https://github.com/xesf/the-x-files-game",
-    "rp": "https://github.com/xesf/the-x-files-game/releases/tag/v0.5.0",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/xesf/the-x-files-game"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-the-x-files-game/the-x-files-game%20v0.5.0.vpk",
         "rec": true
       }
     ]
@@ -17933,56 +17983,6 @@
           "rayman2thegreatescape"
         ]
       }
-    ]
-  },
-  {
-    "id": "touhou12-3vita-hisoutensoku",
-    "tid": "THSV12302",
-    "n": "Touhou12.3Vita Hisoutensoku",
-    "d": "Experimental native PS Vita port research and practice prototype for Touhou 12.3",
-    "ld": "Experimental native PS Vita port research and practice prototype for Touhou 12.3",
-    "aids": [
-      "botarguirix"
-    ],
-    "cid": "ports",
-    "sids": [
-      "fighting",
-      "puzzle",
-      "strategy",
-      "source-port"
-    ],
-    "v": "0.2.0",
-    "vd": "2026-11-11",
-    "req": "- Verify your shader compiler is at ur0:data/libshacccg.suprx (ur0:, not ux0:).\n- Create ux0:data/touhou123vita/ and copy the four required files from your lawful game installation directly into it. Do not put them in an extra subfolder or ZIP archive.",
-    "sz": 24851251,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/touhou-12-3-vita/Touhou123Vita-beta-0.2.0.vpk",
-        "sz": 24326963,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/touhou-12-3-vita/Game%20Files%20for%20PSVA.zip",
-        "sz": 2147483648,
-        "xp": "ux0:data/",
-        "ips": [
-          "touhou123vita"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/Botarguirix/Touhou123Vita"
-      }
-    ],
-    "ic": "https://archive.org/download/touhou-12-3-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/touhou-12-3-vita/Shot0.png"
     ]
   },
   {
