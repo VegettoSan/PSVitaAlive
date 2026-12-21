@@ -13,10 +13,10 @@
     "visual-novel",
     "engine-port"
   ],
-  "v": "0.13",
-  "vd": "2026-12-14",
+  "v": "0.14",
+  "vd": "2026-12-21",
   "req": "A homebrew-enabled PS Vita or PS TV, the VPK, and compatible game assets. The VPK alone cannot run the game. Download the separate 7z asset pack on a computer, extract it, and copy its assets directory to ux0:data/TSUKIHIME-RE/assets/. Keep the sibling saves/ directory when upgrading. PSVitaAlive does not install the asset pack automatically.",
-  "sz": 15142906,
+  "sz": 15137701,
   "st": "Verified",
   "ic": "https://archive.org/download/psvitaalive-tsik-vita-knif00541/icon0.png",
   "ss": [
@@ -30,8 +30,8 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-tsik-vita-knif00541/tsik-vita%20v0.13.vpk",
-      "sz": 15142906,
+      "u": "https://github.com/ATSPwang618/tsik-vita/releases/download/0.14/tsuk-vita-0.14.vpk",
+      "sz": 15137701,
       "rec": true
     },
     {

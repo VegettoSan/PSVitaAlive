@@ -13,9 +13,9 @@
   ],
   "req": "- third-party dependencies. You need your own copy of the original game\n- game folder. On the Vita, copy the game files to ux0:data/xfiles. The\n- On Android, install the APK, start it once, then copy the game files",
   "st": "Archive",
-  "v": "0.5.0",
-  "vd": "2026-12-12",
-  "sz": 932056,
+  "v": "0.5.1",
+  "vd": "2026-12-21",
+  "sz": 932198,
   "ic": "https://archive.org/download/psvitaalive-the-x-files-game/icon0.png",
   "ss": [
     "https://archive.org/download/psvitaalive-the-x-files-game/shot_01.png",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-the-x-files-game/the-x-files-game%20v0.5.0.vpk",
+      "u": "https://github.com/xesf/the-x-files-game/releases/download/v0.5.1/xfiles-v0.5.1-vita.vpk",
       "rec": true
     }
   ]

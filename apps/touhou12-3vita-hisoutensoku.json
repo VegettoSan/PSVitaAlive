@@ -14,17 +14,17 @@
     "strategy",
     "source-port"
   ],
-  "v": "0.2.0",
-  "vd": "2026-11-11",
+  "v": "0.3.1-beta",
+  "vd": "2026-12-21",
   "req": "- Verify your shader compiler is at ur0:data/libshacccg.suprx (ur0:, not ux0:).\n- Create ux0:data/touhou123vita/ and copy the four required files from your lawful game installation directly into it. Do not put them in an extra subfolder or ZIP archive.",
-  "sz": 24851251,
+  "sz": 26080396,
   "st": "Verified",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/touhou-12-3-vita/Touhou123Vita-beta-0.2.0.vpk",
-      "sz": 24326963,
+      "u": "https://github.com/Botarguirix/Touhou123Vita/releases/download/v0.3.1-beta/Touhou123Vita-beta-0.3.1.vpk",
+      "sz": 26080396,
       "rec": true
     },
     {
