@@ -35,7 +35,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bookworm-classic/4000954c1dc277617435ee51e9eacb2cf319e32b80bb8c3a6dc5342c0a765eae.png": "shot_02.png"
   },
   "attempted": [
-    "bookworm-classic v1.00.vpk"
+    "bookworm-classic v1.00.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-21T15:26:20+00:00",
