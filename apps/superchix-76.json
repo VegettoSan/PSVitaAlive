@@ -11,17 +11,17 @@
   "sids": [
     "racing"
   ],
-  "v": "0.1",
-  "vd": "2026-12-20",
+  "v": "0.4",
+  "vd": "2026-12-21",
   "req": "A PS Vita with HENkaku or Enso, and VitaShell.\nYour own copy of the CD edition of SuperChix '76. The online edition is not supported.\nThe installed game folder and the disc image (.cue and .bin files) must be copied to ux0:data/SuperChix76/. After copying, the file ux0:data/SuperChix76/HotChix2.exe must exist.\nApproximately 220 MB of free space on the memory card.\nCapUnlocker is optional. It allows the port to use the fourth CPU core.",
-  "sz": 4304738,
+  "sz": 4771891,
   "st": "Verified",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-superchix-76-schix0076/superchix-76%20v0.1.vpk",
-      "sz": 4304738,
+      "u": "https://github.com/mctery/superchix76-vita/releases/download/v0.4/SuperChix76.vpk",
+      "sz": 4771891,
       "rec": true
     },
     {
