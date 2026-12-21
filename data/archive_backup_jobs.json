@@ -29,21 +29,6 @@
       "recovery_status": "RETRY_READY",
       "recovery_detail": "Manifest and public URL still absent after spaced checks; identical source bytes may be retried in a later upload slot"
     },
-    "kotor": {
-      "version": "0.5.4",
-      "source_url": "https://github.com/ScoobyDouche/VitaKotor/releases/download/v0.5.4/KOTOR.vpk",
-      "archive_identifier": "VitaKotor",
-      "filename": "kotor v0.5.4.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-20T04:58:57+00:00",
-      "size_bytes": 2804145,
-      "title_id": "KOTR00001",
-      "sha256": "b495cb529d6773a39c11abe4969f2365137c734bd90764d3639f2a405c978943",
-      "md5": "afa37b953b7a00e900153b2c39de89c4",
-      "reconcile_checks": 0,
-      "retry_uploads": 0,
-      "last_checked_at": "2026-12-20T05:01:17+00:00"
-    },
     "nfs-most-wanted": {
       "version": "1.7.1",
       "source_url": "https://github.com/germanalvarez15/nfsmw-vita/releases/download/1.7.1/nfsmw.vpk",
@@ -270,6 +255,28 @@
         "checks": 0,
         "superseded_at": "2026-12-21T05:46:16+00:00",
         "superseded_by": "0.9.10",
+        "recovery_detail": "Superseded by a newer current version; no historical retry"
+      }
+    },
+    "kotor": {
+      "kotor v0.5.4.vpk": {
+        "version": "0.5.4",
+        "source_url": "https://github.com/ScoobyDouche/VitaKotor/releases/download/v0.5.4/KOTOR.vpk",
+        "archive_identifier": "VitaKotor",
+        "filename": "kotor v0.5.4.vpk",
+        "status": "TRANSFER_PREPARED",
+        "created_at": "2026-12-20T04:58:57+00:00",
+        "size_bytes": 2804145,
+        "title_id": "KOTR00001",
+        "sha256": "b495cb529d6773a39c11abe4969f2365137c734bd90764d3639f2a405c978943",
+        "md5": "afa37b953b7a00e900153b2c39de89c4",
+        "reconcile_checks": 0,
+        "retry_uploads": 0,
+        "last_checked_at": "2026-12-20T05:01:17+00:00",
+        "recovery_status": "SUPERSEDED_ABANDONED",
+        "checks": 0,
+        "superseded_at": "2026-12-21T22:53:32+00:00",
+        "superseded_by": "0.5.5",
         "recovery_detail": "Superseded by a newer current version; no historical retry"
       }
     }
