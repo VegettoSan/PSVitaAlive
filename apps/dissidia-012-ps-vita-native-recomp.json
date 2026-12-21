@@ -16,10 +16,10 @@
   "v": "dev-build-296",
   "vd": "2026-12-20",
   "sz": 24136127,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dissidia-012-ps-vita-native-recomp/f4ec794bd66191e25ff596b6e1da0593ada1d790a224eb018eaab9c30e074ef3.png",
+  "ic": "https://archive.org/download/psvitaalive-dissidia-012-ps-vita-native-recomp-diss00012/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dissidia-012-ps-vita-native-recomp/c5174f301ecf705f4b6fd54c7c3aa1f01af8a4f5b10e3a4294d021a76e87409f.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dissidia-012-ps-vita-native-recomp/32d9462392aad6e32823bed35bce7cd85c814a37ec8a536df1d0ba203555ff71.png"
+    "https://archive.org/download/psvitaalive-dissidia-012-ps-vita-native-recomp-diss00012/shot_01.png",
+    "https://archive.org/download/psvitaalive-dissidia-012-ps-vita-native-recomp-diss00012/shot_02.png"
   ],
   "sn": "Orbit",
   "si": "gh:1488852944",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/masterrite/Dissidia-012-PS-Vita-Native-Recomp/releases/download/dev-build-296/D012Native.vpk",
+      "u": "https://archive.org/download/psvitaalive-dissidia-012-ps-vita-native-recomp-diss00012/dissidia-012-ps-vita-native-recomp%20dev-build-296--2c1bd8d94a96497376bd6365.vpk",
       "rec": true
     }
   ]
