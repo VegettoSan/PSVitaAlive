@@ -29,7 +29,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Eurycake/Modernflow/releases/download/v0.6.0/modernflow_v0.6.0.vpk",
+        "u": "https://archive.org/download/psvitaalive-modernflow/modernflow%20v0.6.0.vpk",
         "rec": true
       },
       {
@@ -155,7 +155,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Ater-Solis/Deus_Ex_GXM/releases/download/1.05/DXV.vpk",
+        "u": "https://archive.org/download/psvitaalive-deus-ex-gxm/deus-ex-gxm%20v1.05.vpk",
         "sz": 2832800,
         "rec": true
       }
@@ -188,7 +188,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Swisha33/NFSCVita/releases/download/v0.8.9/NFSCVita.vpk",
+        "u": "https://archive.org/download/NFSCVita/nfs-carbon%20v0.8.9.vpk",
         "sz": 16318624,
         "rec": true
       },
@@ -248,7 +248,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/danos-x5/NFSUG2_VITA/releases/download/v0.9.10/NFSU2VITA.vpk",
+        "u": "https://archive.org/download/NFSUG2_VITA/nfs-underground-2%20v0.9.10.vpk",
         "sz": 15402049,
         "rec": true
       },
@@ -390,7 +390,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Botarguirix/ShotgunK2Vita/releases/download/v1.0.2/ShotgunKing2Vita-steam.vpk",
+        "u": "https://archive.org/download/ShotgunKing2Vita/shotgunk2vita%20v1.0.2.vpk",
         "sz": 949031,
         "rec": true
       },
@@ -518,7 +518,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/WolffsRoom/WolffsStore/releases/download/v1.3.29/WolffsStore.vpk",
+        "u": "https://archive.org/download/psvitaalive-wolffsstore/wolffsstore%20v1.3.29.vpk",
         "rec": true
       }
     ]
