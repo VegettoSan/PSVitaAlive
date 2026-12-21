@@ -1,0 +1,44 @@
+{
+  "app_id": "pokemon-stadium-2",
+  "identifier": "psvitaalive-pokemon-stadium-2-ps2p00001",
+  "source_url": "https://github.com/AkikoKumagara/GSBall/releases/download/0.1.1/GSBall-Vita.vpk",
+  "files": {
+    "pokemon-stadium-2 v0.1.1.vpk": {
+      "size": 9046045,
+      "md5": "87bd354013a362282d20d49915353e34",
+      "sha256": "5e77e29768435e613cb90b0c21bf4b535525eb60542f7a71f3d95c0f808fb0a7"
+    },
+    "icon0.png": {
+      "size": 142919,
+      "md5": "fc5b356f6b2420c2504aa0bbcbfad1b6",
+      "sha256": "6909201498d0184d0c2242d8b1dc7044e88ed1df72d3cd5649a8bc64f0c6268a"
+    },
+    "SOURCES.txt": {
+      "size": 623,
+      "md5": "0973d2496120a34c1cb727d4451df1e6",
+      "sha256": "5a931aac08c20ca700f98e7dc2e42348b477e6532eab1b6c741fd5eb488ccd98"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/AkikoKumagara/GSBall/refs/heads/main/windows/res/GSBall.png": "icon0.png"
+  },
+  "attempted": [
+    "pokemon-stadium-2 v0.1.1.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-21T15:21:24+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "PS2P00001",
+    "name": "Pokémon Stadium 2",
+    "search_title": "Pokémon Stadium 2",
+    "version": "0.1.1",
+    "repo": "AkikoKumagara/GSBall",
+    "tag": "0.1.1",
+    "asset": "GSBall-Vita.vpk",
+    "url": "https://github.com/AkikoKumagara/GSBall/releases/download/0.1.1/GSBall-Vita.vpk",
+    "size": 9046045,
+    "sha256": "5e77e29768435e613cb90b0c21bf4b535525eb60542f7a71f3d95c0f808fb0a7",
+    "creator": "Akiko Kumagara"
+  }
+}
