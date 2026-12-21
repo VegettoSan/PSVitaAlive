@@ -12,8 +12,8 @@
     "platformer",
     "source-port"
   ],
-  "v": "1.0",
-  "vd": "2026-12-13",
+  "v": "1.10",
+  "vd": "2026-12-20",
   "req": "- libshacccg.suprx\n- About 1.4 GB free on ux0: (when packed with tools/prepare_data.py, down from ~3.07 GB).",
   "sz": 11010048,
   "st": "Verified",
@@ -21,7 +21,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/sonic-riders-ps-vita-port/sonicriders%201.0.vpk",
+      "u": "https://archive.org/download/sonic-riders-ps-vita-port/sonicriders%20v01.10.vpk",
       "sz": 11010048,
       "rec": true
     },
