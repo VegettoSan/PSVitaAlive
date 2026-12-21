@@ -276,20 +276,20 @@
   },
   "deferred": [
     {
-      "app_id": "vitatrophy",
-      "version": "0.3.0",
-      "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
-      "queued_at": "2026-12-15T17:26:02+00:00",
-      "last_deferred_at": "2026-12-21T15:02:45+00:00",
-      "last_status": "WAITING_SOURCE"
-    },
-    {
       "app_id": "mario-strikers-charged",
       "version": "2.2",
       "source_url": "https://github.com/CBOC-Vita-Lab/strikers-charged-vita/releases/download/v2.2/Strikers-Charged-Vita.vpk",
       "queued_at": "2026-12-21T15:18:19+00:00",
       "last_deferred_at": "2026-12-21T15:18:19+00:00",
       "last_status": "VERIFYING"
+    },
+    {
+      "app_id": "vitatrophy",
+      "version": "0.3.0",
+      "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
+      "queued_at": "2026-12-15T17:26:02+00:00",
+      "last_deferred_at": "2026-12-21T15:20:15+00:00",
+      "last_status": "WAITING_SOURCE"
     }
   ]
 }
