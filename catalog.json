@@ -398,7 +398,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/AkikoKumagara/GSBall/releases/download/0.1.1/GSBall-Vita.vpk",
+        "u": "https://archive.org/download/psvitaalive-pokemon-stadium-2-ps2p00001/pokemon-stadium-2%20v0.1.1.vpk",
         "sz": 9046045
       },
       {
@@ -419,7 +419,7 @@
       }
     ],
     "dr": 1,
-    "ic": "https://raw.githubusercontent.com/AkikoKumagara/GSBall/refs/heads/main/windows/res/GSBall.png",
+    "ic": "https://archive.org/download/psvitaalive-pokemon-stadium-2-ps2p00001/icon0.png",
     "ss": [
       "https://i.imgur.com/jRdB9Ql.png",
       "https://i.imgur.com/VIQZWn2.png",
@@ -57005,7 +57005,7 @@
     "req": "- libshacccg.suprx\n- kubridge.skprx\n- fd_fix.skprx OR repatch_ex.skprx\n- Game Data Files: Android",
     "sz": 1761732,
     "st": "Legacy",
-    "ic": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/b1653a96dab6ffe0b676c7335752145805a3ef64b50746b254c9efc8662a19bb.png",
+    "ic": "https://archive.org/download/psvitaalive-pekka-kana-2-vita/icon0.png",
     "ss": [
       "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/screenshots/bf48e3a477464d62a164bbbbed2873a9e2b803fd8b27f64f86d95396485bc0b8.png",
       "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/screenshots/f559d536b3c3b11eaf38536023f049ea22e017eb6fab846421c4514a4403e692.png",
