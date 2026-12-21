@@ -21,7 +21,7 @@
     "ss": [
       "https://archive.org/download/psvitaalive-modernflow/media_ba2084faf150e6806ef04cda60ffcacdf1892a2c5255cd8476cbd8f3e154ecf7.jpg",
       "https://raw.githubusercontent.com/Eurycake/Modernflow/main/screenshots/psish.jpg",
-      "https://raw.githubusercontent.com/Eurycake/Modernflow/main/screenshots/deckish.jpg",
+      "https://archive.org/download/psvitaalive-modernflow/shot_01.jpg",
       "https://raw.githubusercontent.com/Eurycake/Modernflow/main/screenshots/flixish.jpg",
       "https://raw.githubusercontent.com/Eurycake/Modernflow/main/screenshots/xish.jpg"
     ],
@@ -189,7 +189,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/CBOC-Vita-Lab/strikers-charged-vita/releases/download/v2.2/Strikers-Charged-Vita.vpk",
+        "u": "https://archive.org/download/mario-strikers-charged-ps-vita/mario-strikers-charged%20v2.2.vpk",
         "sz": 8940887,
         "rec": true
       },
@@ -421,7 +421,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/krappaU/pokerogue-vita/releases/download/v1.4/pokerogue-1.4.vpk",
+        "u": "https://archive.org/download/psvitaalive-pokerogue-vita/pokerogue-vita%20v1.4.vpk",
         "rec": true
       }
     ]
@@ -624,7 +624,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/CBOC-Vita-Lab/galaxy-vita/releases/download/v3.2.3/Galaxy-Vita.vpk",
+        "u": "https://archive.org/download/smg-vita/super-mario-galaxy%20v3.2.3.vpk",
         "sz": 14022717,
         "rec": true
       },
@@ -748,7 +748,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/mctery/superchix76-vita/releases/download/v0.4/SuperChix76.vpk",
+        "u": "https://archive.org/download/psvitaalive-superchix-76-schix0076/superchix-76%20v0.4.vpk",
         "sz": 4771891,
         "rec": true
       },
@@ -7527,7 +7527,7 @@
       "https://raw.githubusercontent.com/Botarguirix/ValdisStoryVita/main/docs/arte/image-1796183133216.jpg",
       "https://raw.githubusercontent.com/Botarguirix/ValdisStoryVita/main/docs/arte/bg.png",
       "https://raw.githubusercontent.com/Botarguirix/ValdisStoryVita/main/docs/arte/image-1796183147896.jpg",
-      "https://raw.githubusercontent.com/Botarguirix/ValdisStoryVita/main/docs/arte/image-1796183192023.jpg"
+      "https://archive.org/download/valdis-story-psvita/media_4d832e368dde49a78326e83403230259adc713841c85e078e65e58aa1e9d4b05.jpg"
     ]
   },
   {
