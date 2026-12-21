@@ -25,7 +25,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Anezium/MikuPan-PSVita/releases/download/v2.0.0/Project-Zero-EU-25th.vpk",
+        "u": "https://archive.org/download/psvitaalive-project-zero/project-zero%20v2.0.0.vpk",
         "sz": 11539675,
         "rec": true
       },
@@ -714,10 +714,10 @@
     "v": "1.0",
     "vd": "2026-12-20",
     "sz": 4580761,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nfs4/922018577f8cb582fe52d7354c69a0a031802663d6742b8bc119baa5774a9e97.png",
+    "ic": "https://archive.org/download/psvitaalive-nfs4-nfs400001/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nfs4/062eeff8e8462bc2b9599a630c92839cfd38a77c58539133c692756480708223.jpg",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nfs4/a22aa303b5935832368167f9e5aadac197aff9e47fc6c084669bf2ce998e5aff.png"
+      "https://archive.org/download/psvitaalive-nfs4-nfs400001/shot_01.jpg",
+      "https://archive.org/download/psvitaalive-nfs4-nfs400001/shot_02.png"
     ],
     "sn": "Orbit",
     "si": "gh:1504867795",
@@ -732,7 +732,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Buyukcaglar/nfs4/releases/download/v1.0/NFS4-v1.0-PSVita-nodata.vpk",
+        "u": "https://archive.org/download/psvitaalive-nfs4-nfs400001/nfs4%20v1.0.vpk",
         "rec": true
       }
     ]
