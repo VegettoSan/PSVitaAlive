@@ -1,0 +1,19 @@
+{
+  "app_id": "mario-strikers-charged",
+  "identifier": "mario-strikers-charged-ps-vita",
+  "source_url": "https://github.com/CBOC-Vita-Lab/strikers-charged-vita/releases/download/v2.2/Strikers-Charged-Vita.vpk",
+  "files": {
+    "mario-strikers-charged v2.2.vpk": {
+      "size": 8940887,
+      "md5": "5939dda8d5359561096d95caee15f6a3",
+      "sha256": "9bd3efbae4d242270270744303f3f69e2e80b004e0c92e8009435de52a6f0dcc"
+    }
+  },
+  "media": {},
+  "attempted": [
+    "mario-strikers-charged v2.2.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-21T15:28:53+00:00",
+  "existing_item": true
+}
