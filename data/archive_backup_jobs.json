@@ -87,6 +87,20 @@
       "md5": "3c0b031b83cfa5274fe00f5d4c182e39",
       "reconcile_checks": 0,
       "retry_uploads": 0
+    },
+    "super-monkey-ball-2": {
+      "version": "1.1",
+      "source_url": "https://github.com/hypnomalice/Super-Vita-Ball-2/releases/download/v1.1/Super.Monkey.Ball.2.vpk",
+      "archive_identifier": "psvitaalive-super-monkey-ball-2",
+      "filename": "super-monkey-ball-2 v1.1.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-21T01:30:14+00:00",
+      "size_bytes": 2663402,
+      "title_id": "SVBL00001",
+      "sha256": "70e08d739d435b91909f926132076a83af7acface44355002b9c102ec39147fe",
+      "md5": "55e0edc53b107dce7f647abdeaf877f6",
+      "reconcile_checks": 0,
+      "retry_uploads": 0
     }
   },
   "superseded": {
