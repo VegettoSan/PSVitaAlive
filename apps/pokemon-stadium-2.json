@@ -1,0 +1,51 @@
+{
+  "id": "pokemon-stadium-2",
+  "tid": "PS2P00001",
+  "n": "Pokémon Stadium 2",
+  "d": "Port of the Nintendo 64 classic to PS Vita hardware.",
+  "ld": "Experience the Nintendo 64 classic game on your PS Vita hardware for the first time with upscaled 3D graphics, native rendering, and native code!\n\nFeatures include: Functional Game Boy (Transfer Pak) support, multiplayer (LAN/AD-HOC/ONLINE), and much more!",
+  "aids": [
+    "akikokumagara"
+  ],
+  "cid": "ports",
+  "sids": [
+    "simulation",
+    "strategy"
+  ],
+  "v": "0.1.1",
+  "vd": "2026-12-21",
+  "req": "libshacccg.suprx (required), Game Files in ux0:data/GSBall-Vita/",
+  "sz": 9046045,
+  "st": "Verified",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/AkikoKumagara/GSBall/releases/download/0.1.1/GSBall-Vita.vpk",
+      "sz": 9046045
+    },
+    {
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://akiko.social/files/GSBall-data.zip",
+      "sz": 52287256,
+      "xp": "ux0:data/",
+      "ips": [
+        "GSBall-Vita"
+      ],
+      "rec": true
+    },
+    {
+      "t": "Repository",
+      "n": "Source",
+      "u": "https://github.com/AkikoKumagara/GSBall"
+    }
+  ],
+  "dr": 1,
+  "ic": "https://raw.githubusercontent.com/AkikoKumagara/GSBall/refs/heads/main/windows/res/GSBall.png",
+  "ss": [
+    "https://i.imgur.com/jRdB9Ql.png",
+    "https://i.imgur.com/VIQZWn2.png",
+    "https://i.imgur.com/7kP9MkV.png"
+  ]
+}
