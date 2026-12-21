@@ -29,21 +29,6 @@
       "recovery_status": "RETRY_READY",
       "recovery_detail": "Manifest and public URL still absent after spaced checks; identical source bytes may be retried in a later upload slot"
     },
-    "nfs-most-wanted": {
-      "version": "1.7.1",
-      "source_url": "https://github.com/germanalvarez15/nfsmw-vita/releases/download/1.7.1/nfsmw.vpk",
-      "archive_identifier": "nfsmw-vita",
-      "filename": "nfs-most-wanted v1.7.1.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-20T21:36:51+00:00",
-      "size_bytes": 4802268,
-      "title_id": "NFSMWVITA",
-      "sha256": "856c7deed79fe615fda090f572f8e532f29565a6e7bc067486167e21e0854d69",
-      "md5": "e971df9706ee9ea8924be6feb0549711",
-      "reconcile_checks": 0,
-      "retry_uploads": 0,
-      "last_checked_at": "2026-12-20T21:39:58+00:00"
-    },
     "mario-strikers-charged": {
       "version": "2.2",
       "source_url": "https://github.com/CBOC-Vita-Lab/strikers-charged-vita/releases/download/v2.2/Strikers-Charged-Vita.vpk",
@@ -71,7 +56,8 @@
       "sha256": "a681bc3db2fcaed51f1fd5b4b52583e32db06469c71ed58d3c5476cbfed3a0d4",
       "md5": "646e5962427c0562f5eb3d9c77ced0ba",
       "reconcile_checks": 0,
-      "retry_uploads": 0
+      "retry_uploads": 0,
+      "last_checked_at": "2026-12-21T22:55:10+00:00"
     }
   },
   "superseded": {
@@ -293,6 +279,28 @@
         "superseded_by": "0.5.5",
         "recovery_detail": "Superseded by a newer current version; no historical retry"
       }
+    },
+    "nfs-most-wanted": {
+      "nfs-most-wanted v1.7.1.vpk": {
+        "version": "1.7.1",
+        "source_url": "https://github.com/germanalvarez15/nfsmw-vita/releases/download/1.7.1/nfsmw.vpk",
+        "archive_identifier": "nfsmw-vita",
+        "filename": "nfs-most-wanted v1.7.1.vpk",
+        "status": "TRANSFER_PREPARED",
+        "created_at": "2026-12-20T21:36:51+00:00",
+        "size_bytes": 4802268,
+        "title_id": "NFSMWVITA",
+        "sha256": "856c7deed79fe615fda090f572f8e532f29565a6e7bc067486167e21e0854d69",
+        "md5": "e971df9706ee9ea8924be6feb0549711",
+        "reconcile_checks": 0,
+        "retry_uploads": 0,
+        "last_checked_at": "2026-12-20T21:39:58+00:00",
+        "recovery_status": "SUPERSEDED_ABANDONED",
+        "checks": 0,
+        "superseded_at": "2026-12-21T22:55:20+00:00",
+        "superseded_by": "1.7.2",
+        "recovery_detail": "Superseded by a newer current version; no historical retry"
+      }
     }
   },
   "deferred": [
@@ -303,6 +311,14 @@
       "queued_at": "2026-12-15T17:26:02+00:00",
       "last_deferred_at": "2026-12-21T22:38:53+00:00",
       "last_status": "WAITING_SOURCE"
+    },
+    {
+      "app_id": "kotor",
+      "version": "0.5.5",
+      "source_url": "https://github.com/ScoobyDouche/VitaKotor/releases/download/v0.5.5/KOTOR.vpk",
+      "queued_at": "2026-12-21T22:55:10+00:00",
+      "last_deferred_at": "2026-12-21T22:55:10+00:00",
+      "last_status": "VERIFYING"
     }
   ]
 }
