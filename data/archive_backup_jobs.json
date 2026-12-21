@@ -73,6 +73,20 @@
       "reconcile_checks": 0,
       "retry_uploads": 0,
       "last_checked_at": "2026-12-21T15:18:19+00:00"
+    },
+    "the-x-files-game": {
+      "version": "0.5.1",
+      "source_url": "https://github.com/xesf/the-x-files-game/releases/download/v0.5.1/xfiles-v0.5.1-vita.vpk",
+      "archive_identifier": "psvitaalive-the-x-files-game",
+      "filename": "the-x-files-game v0.5.1.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-21T22:51:48+00:00",
+      "size_bytes": 932198,
+      "title_id": "XFIL00001",
+      "sha256": "0f9fc8b3261962a7b9eb56fa0cce5815f5a2f1ef717fc4c35bfb073587ef28ea",
+      "md5": "e6ea44904140e301f14e8f9d356a936f",
+      "reconcile_checks": 0,
+      "retry_uploads": 0
     }
   },
   "superseded": {
