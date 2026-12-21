@@ -234,6 +234,14 @@
       "source_url": "https://raw.githubusercontent.com/Botarguirix/ValdisStoryVita/main/docs/arte/image-1796183192023.jpg",
       "sha256": "4d832e368dde49a78326e83403230259adc713841c85e078e65e58aa1e9d4b05",
       "completed_at": "2026-12-21T16:17:06+00:00"
+    },
+    "12be42c40ad759e09385a1b7eef0717ab58e21d611296ad5998a8a458e9992cc": {
+      "app_id": "pekka-kana-2-vita",
+      "identifier": "psvitaalive-pekka-kana-2-vita",
+      "filename": "icon0.png",
+      "source_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/b1653a96dab6ffe0b676c7335752145805a3ef64b50746b254c9efc8662a19bb.png",
+      "sha256": "169ef1669e0a8d02da2bb451c14a073e1a369964828d9fabed3eaff2e773c120",
+      "completed_at": "2026-12-21T20:33:58+00:00"
     }
   }
 }
