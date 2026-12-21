@@ -21,7 +21,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/AkikoKumagara/GSBall/releases/download/0.1.1/GSBall-Vita.vpk",
+      "u": "https://archive.org/download/psvitaalive-pokemon-stadium-2-ps2p00001/pokemon-stadium-2%20v0.1.1.vpk",
       "sz": 9046045
     },
     {
@@ -42,7 +42,7 @@
     }
   ],
   "dr": 1,
-  "ic": "https://raw.githubusercontent.com/AkikoKumagara/GSBall/refs/heads/main/windows/res/GSBall.png",
+  "ic": "https://archive.org/download/psvitaalive-pokemon-stadium-2-ps2p00001/icon0.png",
   "ss": [
     "https://i.imgur.com/jRdB9Ql.png",
     "https://i.imgur.com/VIQZWn2.png",

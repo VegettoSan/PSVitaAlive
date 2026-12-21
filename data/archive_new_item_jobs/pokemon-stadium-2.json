@@ -27,7 +27,7 @@
     "icon0.png",
     "SOURCES.txt"
   ],
-  "status": "CREATING",
+  "status": "PUBLISHED_VERIFIED",
   "created_at": "2026-12-21T15:21:24+00:00",
   "source_spec": {
     "automatic": true,
@@ -42,5 +42,6 @@
     "size": 9046045,
     "sha256": "5e77e29768435e613cb90b0c21bf4b535525eb60542f7a71f3d95c0f808fb0a7",
     "creator": "Akiko Kumagara"
-  }
+  },
+  "completed_at": "2026-12-21T20:30:58+00:00"
 }
