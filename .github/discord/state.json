@@ -495,6 +495,9 @@
     "BKRM80522": {
       "version": "v.1.5.2"
     },
+    "BKWMCLSIC": {
+      "version": "1.00"
+    },
     "BKYS00001": {
       "version": "v.1.1"
     },
@@ -4490,6 +4493,9 @@
     },
     "VHCR93675": {
       "version": "v.0.70"
+    },
+    "VHOM00001": {
+      "version": "0.5.0"
     },
     "VHPT64830": {
       "version": "Beta"
