@@ -86,6 +86,21 @@
       "sha256": "f1bea2074e85217995de9eb407552c4a6159e0541df44e9f1c296680ecfd350c",
       "md5": "ea8cfff53a319913f3b1926f905ea641",
       "reconcile_checks": 0,
+      "retry_uploads": 0,
+      "last_checked_at": "2026-12-21T05:42:22+00:00"
+    },
+    "wolffsstore": {
+      "version": "1.3.29",
+      "source_url": "https://github.com/WolffsRoom/WolffsStore/releases/download/v1.3.29/WolffsStore.vpk",
+      "archive_identifier": "psvitaalive-wolffsstore",
+      "filename": "wolffsstore v1.3.29.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-21T05:42:32+00:00",
+      "size_bytes": 12000179,
+      "title_id": "WFFS00042",
+      "sha256": "f811e280980eb5fb19f06158da051cf162ff5f7b49969944d79d8f5c3da5030c",
+      "md5": "0ee88e8d5f96cfb35783a7d8da396718",
+      "reconcile_checks": 0,
       "retry_uploads": 0
     }
   },
@@ -274,6 +289,14 @@
       "queued_at": "2026-12-15T17:26:02+00:00",
       "last_deferred_at": "2026-12-21T02:16:35+00:00",
       "last_status": "WAITING_SOURCE"
+    },
+    {
+      "app_id": "american-mcgees-alice",
+      "version": "2.0.6",
+      "source_url": "https://github.com/Anezium/American-McGees-Alice-PSVita-Port/releases/download/v2.0.6/AmericanMcGeesAlice.vpk",
+      "queued_at": "2026-12-21T05:42:22+00:00",
+      "last_deferred_at": "2026-12-21T05:42:22+00:00",
+      "last_status": "VERIFYING"
     }
   ]
 }
