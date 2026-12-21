@@ -19,8 +19,14 @@
   "st": "Verified",
   "l": [
     {
-      "t": "Data Files",
-      "n": "Data Files",
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/AkikoKumagara/GSBall/releases/download/0.1.1/GSBall-Vita.vpk",
+      "sz": 9046045
+    },
+    {
+      "t": "Game Files",
+      "n": "Game Files",
       "u": "https://akiko.social/files/GSBall-data.zip",
       "sz": 52287468,
       "xp": "ux0:",
