@@ -17,6 +17,7 @@
     ],
     "v": "2.0.0",
     "vd": "2026-12-21",
+    "dr": 1,
     "req": "Requires Project Zero (Europe, SLES-50821) and Zero (Japan, SLPS-25074) for the Japanese pack. Install the VPK and choose ONE of the two identical EU + JP + JP Text servers (ATM.rip or Linx — both include JapaneseText.bin for optional Japanese game text). Allow 11 GB free if downloading and extracting on the Vita. For manual installation, extract psv-project-zero-data.zip directly into ux0:data/MikuPan/ and check for IMG_HD.BIN there. For Japanese audio, go to Settings > Special > Japanese Disc > Search and restart the game; for Japanese text, enable Japanese Text in Settings > Game > Interface. Existing compatible EU installations can update the VPK alone (or use the built-in updater from v1.1.0+). Back up ux0:data/MikuPan/ before removing game data, including saves and albums.",
     "sz": 11539675,
     "st": "Verified",
@@ -116,7 +117,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/hypnomalice/Super-Vita-Ball-2/releases/download/v1.1/Super.Monkey.Ball.2.vpk",
+        "u": "https://archive.org/download/psvitaalive-super-monkey-ball-2/super-monkey-ball-2%20v1.1.vpk",
         "sz": 2663402,
         "rec": true
       },
