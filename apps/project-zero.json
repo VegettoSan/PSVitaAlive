@@ -2,8 +2,8 @@
   "id": "project-zero",
   "tid": "PZEROEU01",
   "n": "Project Zero (Fatal Frame)",
-  "d": "Explore Himuro Mansion and use the Camera Obscura to fight ghosts in this PS Vita port of the European PS2 game.",
-  "ld": "Miku Hinasaki enters Himuro Mansion to find her missing brother. Your only defense is the Camera Obscura. Let a spirit get close, line up the shot and release the shutter.\n\nThis 25th anniversary beta runs at the Vita’s native 960 × 544 resolution. Aim with the sticks or enable gyro aiming in Settings. The game targets 30 FPS by default and offers an experimental 60 FPS mode.\n\nChoose English, French, German, Italian or Spanish at startup. With the Japanese pack, you can switch to Japanese voices and cutscenes while keeping menus and subtitles in your chosen language.\n\nUnofficial PS Vita port by Anezium, based on MikuPan and Himuro by Mikompilation.",
+  "d": "Explore Himuro Mansion and use the Camera Obscura to fight ghosts in this native 960 × 544 PS Vita port of the European PS2 game.",
+  "ld": "Miku Hinasaki enters Himuro Mansion to find her missing brother. Your only defense is the Camera Obscura. Let a spirit get close, line up the shot and release the shutter.\n\nThis native PS Vita port runs at 960 × 544 via a custom SCE GXM renderer (71 precompiled shaders) with full MikuPan v1.0.0+ parity, locked 30 FPS across all Story chapters and Battle Mode stages, runtime 3D resolution scaling, GPU-accelerated FMVs, optional gyro aiming, an experimental 60 FPS mode, and an in-game auto-updater.\n\nChoose English, French, German, Italian or Spanish at startup. With the full EU + JP data pack, you can also enable Japanese voices, Japanese cutscenes, and original PS2 Japanese game text while keeping menus or subtitles in your chosen language.\n\nUnofficial PS Vita port by Anezium, based on MikuPan and Himuro by Mikompilation.",
   "aids": [
     "anezium"
   ],
@@ -14,25 +14,35 @@
     "horror",
     "survival"
   ],
-  "v": "1.2.1-beta",
-  "vd": "2026-12-20",
-  "req": "Requires Project Zero (Europe, SLES-50821) and Zero (Japan, SLPS-25074) for the Japanese pack. Install the VPK and choose ONE of the two identical EU + JP servers. Allow 11 GB free if downloading and extracting on the Vita. For manual installation, extract data.zip directly into ux0:data/MikuPan/ and check for IMG_HD.BIN there. For Japanese audio, go to Settings > Special > Japanese Disc > Search and restart the game. Existing compatible EU installations can update the VPK alone. Back up ux0:data/MikuPan/ before removing game data, including saves and albums.",
-  "sz": 11802093,
+  "v": "2.0.0",
+  "vd": "2026-12-21",
+  "req": "Requires Project Zero (Europe, SLES-50821) and Zero (Japan, SLPS-25074) for the Japanese pack. Install the VPK and choose ONE of the two identical EU + JP + JP Text servers (ATM.rip or Linx — both include JapaneseText.bin for optional Japanese game text). Allow 11 GB free if downloading and extracting on the Vita. For manual installation, extract psv-project-zero-data.zip directly into ux0:data/MikuPan/ and check for IMG_HD.BIN there. For Japanese audio, go to Settings > Special > Japanese Disc > Search and restart the game; for Japanese text, enable Japanese Text in Settings > Game > Interface. Existing compatible EU installations can update the VPK alone (or use the built-in updater from v1.1.0+). Back up ux0:data/MikuPan/ before removing game data, including saves and albums.",
+  "sz": 11539675,
   "st": "Verified",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-project-zero/project-zero%20v1.2.1-beta.vpk",
-      "sz": 11802093,
+      "u": "https://github.com/Anezium/MikuPan-PSVita/releases/download/v2.0.0/Project-Zero-EU-25th.vpk",
+      "sz": 11539675,
       "rec": true
     },
     {
       "t": "Game Files",
-      "n": "Game Files EU + JP",
-      "u": "https://archive.org/download/psvitaalive-project-zero/Game%20Files%20for%20PSVA%20Fatal%20Frame.zip",
-      "sz": 5583457485,
-      "xp": "ux0:data/",
+      "n": "EU + JP + JP Text (ATM.rip)",
+      "u": "https://atm.rip/99495dd3ad09d583c449619eb9c9306e.zip",
+      "sz": 4554159503,
+      "xp": "ux0:data/MikuPan/",
+      "ips": [
+        "MikuPan"
+      ]
+    },
+    {
+      "t": "Game Files",
+      "n": "EU + JP + JP Text (Linx)",
+      "u": "https://linx.sny.sh/selif/psv-project-zero-data.zip",
+      "sz": 4554159503,
+      "xp": "ux0:data/MikuPan/",
       "ips": [
         "MikuPan"
       ]
@@ -45,12 +55,12 @@
     {
       "t": "Documentation",
       "n": "Installation guide",
-      "u": "https://github.com/Anezium/MikuPan-PSVita/blob/v1.00-beta/README.md#installation"
+      "u": "https://github.com/Anezium/MikuPan-PSVita/blob/v2.0.0/README.md#installation--updating"
     },
     {
       "t": "Other",
       "n": "VitaDataKit for PC and Mac",
-      "u": "https://github.com/Anezium/MikuPan-PSVita/releases/download/v1.00-beta/VitaDataKit-EU-25th.zip"
+      "u": "https://github.com/Anezium/MikuPan-PSVita/releases/download/v2.0.0/VitaDataKit-EU-v2.0.0.zip"
     },
     {
       "t": "Issues",
@@ -68,6 +78,6 @@
   ],
   "sn": "GitHub",
   "su": "https://github.com/Anezium/MikuPan-PSVita",
-  "rp": "https://github.com/Anezium/MikuPan-PSVita/releases/tag/v1.00-beta",
-  "cl": "First public beta for the 25th anniversary of Fatal Frame. Native 960 × 544 rendering, optional gyro aiming, experimental 60 FPS and optional Japanese audio. Tested on PS Vita hardware. The Night 1 hall mirror can slow the game down in both modes. A full playthrough is still pending."
+  "rp": "https://github.com/Anezium/MikuPan-PSVita/releases/tag/v2.0.0",
+  "cl": "v2.0.0 Stable (PZEROEU01, APP_VER=02.00): full MikuPan v1.0.0+ (5a11cd66) parity including flashlight starbursts/halos, ghost glow/trails/fade-out, depth focus, cutscene fade fixes, pond clipping, courtyard rope shadows, enlarged 16:9 mini map, and Original Title Screen option. Fixes Nights 2–4 out-of-bounds and pointer crashes (including Night 4 R023_IKESU and Magatoki animation release), repairs multi-slot EU photo album loading/saving with exported PNGs, and delivers hardware-verified locked 30 FPS at native 960 × 544 across all 5 chapters, rooms, and 20 Battle Mode stages (including the fixed Night 1 mirror). Includes optional Japanese voices/movies + Japanese game text (JapaneseText.bin in the updated data pack), runtime 3D resolution scaling, GPU YUV420p FMVs, gyro aiming, borderless ad0 LiveArea, and native PS Vita auto-updater."
 }
