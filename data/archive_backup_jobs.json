@@ -58,6 +58,20 @@
       "reconcile_checks": 0,
       "retry_uploads": 0,
       "last_checked_at": "2026-12-20T21:39:58+00:00"
+    },
+    "superchix-76": {
+      "version": "0.4",
+      "source_url": "https://github.com/mctery/superchix76-vita/releases/download/v0.4/SuperChix76.vpk",
+      "archive_identifier": "psvitaalive-superchix-76-schix0076",
+      "filename": "superchix-76 v0.4.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-21T15:15:40+00:00",
+      "size_bytes": 4771891,
+      "title_id": "SCHIX0076",
+      "sha256": "ea626285f8ae0618157fd9435fb6fa0581608f193fab6c72e933539760b06013",
+      "md5": "a79371a8ec8733abce8bfb5c76d721d3",
+      "reconcile_checks": 0,
+      "retry_uploads": 0
     }
   },
   "superseded": {
