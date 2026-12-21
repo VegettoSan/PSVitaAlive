@@ -44,21 +44,6 @@
       "retry_uploads": 0,
       "last_checked_at": "2026-12-20T05:01:17+00:00"
     },
-    "nfs-underground-2": {
-      "version": "0.9.9",
-      "source_url": "https://github.com/danos-x5/NFSUG2_VITA/releases/download/v0.9.9/NFSU2VITA.vpk",
-      "archive_identifier": "NFSUG2_VITA",
-      "filename": "nfs-underground-2 v0.9.9.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-20T12:14:04+00:00",
-      "size_bytes": 15393514,
-      "title_id": "NFSU2VITA",
-      "sha256": "aa64cb2023d283def2c35c9c6950c45464233e926dd78fcedb0af07a15fabbb4",
-      "md5": "d950b25b9b1879d5c151c5e790a091c8",
-      "reconcile_checks": 0,
-      "retry_uploads": 0,
-      "last_checked_at": "2026-12-20T12:15:26+00:00"
-    },
     "nfs-most-wanted": {
       "version": "1.7.1",
       "source_url": "https://github.com/germanalvarez15/nfsmw-vita/releases/download/1.7.1/nfsmw.vpk",
@@ -263,6 +248,28 @@
         "checks": 0,
         "superseded_at": "2026-12-19T17:09:29+00:00",
         "superseded_by": "3.2.2",
+        "recovery_detail": "Superseded by a newer current version; no historical retry"
+      }
+    },
+    "nfs-underground-2": {
+      "nfs-underground-2 v0.9.9.vpk": {
+        "version": "0.9.9",
+        "source_url": "https://github.com/danos-x5/NFSUG2_VITA/releases/download/v0.9.9/NFSU2VITA.vpk",
+        "archive_identifier": "NFSUG2_VITA",
+        "filename": "nfs-underground-2 v0.9.9.vpk",
+        "status": "TRANSFER_PREPARED",
+        "created_at": "2026-12-20T12:14:04+00:00",
+        "size_bytes": 15393514,
+        "title_id": "NFSU2VITA",
+        "sha256": "aa64cb2023d283def2c35c9c6950c45464233e926dd78fcedb0af07a15fabbb4",
+        "md5": "d950b25b9b1879d5c151c5e790a091c8",
+        "reconcile_checks": 0,
+        "retry_uploads": 0,
+        "last_checked_at": "2026-12-20T12:15:26+00:00",
+        "recovery_status": "SUPERSEDED_ABANDONED",
+        "checks": 0,
+        "superseded_at": "2026-12-21T05:46:16+00:00",
+        "superseded_by": "0.9.10",
         "recovery_detail": "Superseded by a newer current version; no historical retry"
       }
     }
