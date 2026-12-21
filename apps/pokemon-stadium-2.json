@@ -28,9 +28,17 @@
       "t": "Game Files",
       "n": "Game Files",
       "u": "https://akiko.social/files/GSBall-data.zip",
-      "sz": 52287468,
-      "xp": "ux0:",
+      "sz": 52287256,
+      "xp": "ux0:data/",
+      "ips": [
+        "GSBall-Vita"
+      ],
       "rec": true
+    },
+    {
+      "t": "Repository",
+      "n": "Source",
+      "u": "https://github.com/AkikoKumagara/GSBall"
     }
   ],
   "dr": 1,
