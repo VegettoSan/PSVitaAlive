@@ -261,14 +261,6 @@
   },
   "deferred": [
     {
-      "app_id": "american-mcgees-alice",
-      "version": "2.0.6",
-      "source_url": "https://github.com/Anezium/American-McGees-Alice-PSVita-Port/releases/download/v2.0.6/AmericanMcGeesAlice.vpk",
-      "queued_at": "2026-12-21T05:42:22+00:00",
-      "last_deferred_at": "2026-12-21T05:42:22+00:00",
-      "last_status": "VERIFYING"
-    },
-    {
       "app_id": "vitatrophy",
       "version": "0.3.0",
       "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
