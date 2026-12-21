@@ -16,9 +16,9 @@
   "v": "1.0",
   "vd": "2026-12-20",
   "sz": 2518646,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/sheep-dog-n-wolf-revitalized/66caf56812ab68e93561a45e53582ad075dcabe758f55f25f2ba82faa6106e38.png",
+  "ic": "https://archive.org/download/psvitaalive-sheep-dog-n-wolf-revitalized-sdwr00001/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/sheep-dog-n-wolf-revitalized/a4f5fb3dc1d4cd0da0f26223565102160cc3d79b3cdee25d3ebe998c8e810d1f.png"
+    "https://archive.org/download/psvitaalive-sheep-dog-n-wolf-revitalized-sdwr00001/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:1504833794",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/maxxieheart/Sheep-Dog-n-Wolf-reVITAlized/releases/download/v1.0/SheepD3D.vpk",
+      "u": "https://archive.org/download/psvitaalive-sheep-dog-n-wolf-revitalized-sdwr00001/sheep-dog-n-wolf-revitalized%20v1.0.vpk",
       "rec": true
     }
   ]
