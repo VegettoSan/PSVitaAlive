@@ -1,0 +1,37 @@
+{
+  "app_id": "vitabreak",
+  "identifier": "psvitaalive-vitabreak-brkout001",
+  "source_url": "https://github.com/kion-dgl/VitaBreak/releases/download/v0.4.0/BreakOut.vpk",
+  "files": {
+    "vitabreak v0.4.0.vpk": {
+      "size": 1048241,
+      "md5": "720973bd95339bf09ea04a41e0548cd4",
+      "sha256": "c044f2a446f0ae135a34455d18b01308132548f746c46fbbd2e470437978d7b1"
+    },
+    "SOURCES.txt": {
+      "size": 297,
+      "md5": "136a8b91b986be3d5d95b9cdd537b743",
+      "sha256": "71ae496870bc0fc9d50c9870ba0c7fb9ce9efdb5c7e107eeef14d6743ed810de"
+    }
+  },
+  "media": {},
+  "attempted": [
+    "vitabreak v0.4.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-21T22:42:13+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "BRKOUT001",
+    "name": "BreakOut",
+    "search_title": "BreakOut",
+    "version": "0.4.0",
+    "repo": "kion-dgl/VitaBreak",
+    "tag": "v0.4.0",
+    "asset": "BreakOut.vpk",
+    "url": "https://github.com/kion-dgl/VitaBreak/releases/download/v0.4.0/BreakOut.vpk",
+    "size": 1048241,
+    "sha256": "c044f2a446f0ae135a34455d18b01308132548f746c46fbbd2e470437978d7b1",
+    "creator": "Kion"
+  }
+}
