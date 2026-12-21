@@ -1,0 +1,33 @@
+{
+  "app_id": "touhou12-3vita-hisoutensoku",
+  "identifier": "touhou-12-3-vita",
+  "source_url": "https://github.com/Botarguirix/Touhou123Vita/releases/download/v0.3.1-beta/Touhou123Vita-beta-0.3.1.vpk",
+  "files": {
+    "touhou12-3vita-hisoutensoku v0.3.1-beta.vpk": {
+      "size": 26080396,
+      "md5": "9e392414045aedb7c3db9c663bb80319",
+      "sha256": "70572544c3fdab77eff916039a171d63e16feb3239de8189e3d82a459c331597"
+    }
+  },
+  "media": {},
+  "attempted": [
+    "touhou12-3vita-hisoutensoku v0.3.1-beta.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-21T23:02:50+00:00",
+  "existing_item": true,
+  "source_spec": {
+    "automatic": true,
+    "title_id": "THSV12302",
+    "name": "Touhou12.3Vita Hisoutensoku",
+    "search_title": "Touhou12.3Vita Hisoutensoku",
+    "version": "0.3.1-beta",
+    "repo": "Botarguirix/Touhou123Vita",
+    "tag": "v0.3.1-beta",
+    "asset": "Touhou123Vita-beta-0.3.1.vpk",
+    "url": "https://github.com/Botarguirix/Touhou123Vita/releases/download/v0.3.1-beta/Touhou123Vita-beta-0.3.1.vpk",
+    "size": 26080396,
+    "sha256": "70572544c3fdab77eff916039a171d63e16feb3239de8189e3d82a459c331597",
+    "creator": "Botarguirix"
+  }
+}
