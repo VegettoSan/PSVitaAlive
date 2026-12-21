@@ -1,0 +1,41 @@
+{
+  "id": "pvita",
+  "tid": "VHOM00001",
+  "n": "PVITA",
+  "d": "PVITA: a console-style home screen launcher for JB PS Vita (Lua Player Plus)",
+  "ld": "Your Vita games, PSP and PS1 games, retro ROMs, apps and a homebrew store, in one big-art home screen that you can make your own.",
+  "aids": [
+    "nockkyjr"
+  ],
+  "cid": "utilities",
+  "sids": [
+    "homebrew-store"
+  ],
+  "req": "- PVITA needs Enable Unsafe Homebrew turned on in HENkaku Settings. Without it, game icons and\n- A PS Vita or PS TV jailbroken with HENkaku-family homebrew (HENkaku / Ensō, h-encore², or HENlo).\n- This is a beta, tested on firmware 3.60 so far.\n- You need a PC and your Vita on the same Wi-Fi network (or a USB cable).\n- Copy PVITA_v0.5.0.vpk to a folder on ux0:, for example ux0:VPK/. Create the folder if\n- Choose Install plugin and confirm.\n- Put your games where Adrenaline finds them, on ux0:pspemu, uma0:pspemu or imc0:pspemu:\n- Copy your ROMs to one of these places:\n- Put the game files directly in that folder. For disc-based systems (PS1, Dreamcast, Mega-CD,\n- PVITA can download box art from libretro-thumbnails. You need an internet connection. Downloads\n- Copy it to ux0:data/VitaHome/roms/covers/<folder>/, using the folder name from the table\n- Copy it to ux0:data/VitaHome/.",
+  "st": "Archive",
+  "v": "0.5.0",
+  "vd": "2026-12-21",
+  "sz": 5141434,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pvita/94b9f3e81274133efc82687133f43a91b672bbe3e727b5528d7a6944eb8d39a5.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pvita/8db4a39049e48bea09db197f7c25906072a4a493d4222396938d7051168a469b.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pvita/ed7c8cb21b14a08338c7b9c4fc9d20d2144831cc0b1249f998b05672c792c8ae.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1505572535",
+  "su": "https://github.com/nockkyJR/PVITA",
+  "rp": "https://github.com/nockkyJR/PVITA/releases/tag/v0.5.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/nockkyJR/PVITA"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/nockkyJR/PVITA/releases/download/v0.5.0/PVITA_v0.5.0.vpk",
+      "rec": true
+    }
+  ]
+}
