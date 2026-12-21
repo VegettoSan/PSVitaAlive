@@ -73,6 +73,20 @@
       "reconcile_checks": 0,
       "retry_uploads": 0,
       "last_checked_at": "2026-12-20T21:39:58+00:00"
+    },
+    "american-mcgees-alice": {
+      "version": "2.0.6",
+      "source_url": "https://github.com/Anezium/American-McGees-Alice-PSVita-Port/releases/download/v2.0.6/AmericanMcGeesAlice.vpk",
+      "archive_identifier": "psvitaalive-american-mcgees-alice-alice1001",
+      "filename": "american-mcgees-alice v2.0.6.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-21T05:40:37+00:00",
+      "size_bytes": 4779465,
+      "title_id": "ALICE1001",
+      "sha256": "f1bea2074e85217995de9eb407552c4a6159e0541df44e9f1c296680ecfd350c",
+      "md5": "ea8cfff53a319913f3b1926f905ea641",
+      "reconcile_checks": 0,
+      "retry_uploads": 0
     }
   },
   "superseded": {
