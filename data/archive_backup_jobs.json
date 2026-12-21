@@ -71,7 +71,8 @@
       "sha256": "7504590c428b3e30a23f732c4ec686425fa59b5cae5bb7c8dc9e761fea966d14",
       "md5": "89bd7b9686c38c0fc37075112bbfae26",
       "reconcile_checks": 0,
-      "retry_uploads": 0
+      "retry_uploads": 0,
+      "last_checked_at": "2026-12-21T22:59:09+00:00"
     }
   },
   "superseded": {
@@ -323,8 +324,8 @@
       "version": "0.3.0",
       "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
       "queued_at": "2026-12-15T17:26:02+00:00",
-      "last_deferred_at": "2026-12-21T22:38:53+00:00",
-      "last_status": "WAITING_SOURCE"
+      "last_deferred_at": "2026-12-21T22:59:09+00:00",
+      "last_status": "BATCH_INTERRUPTED"
     },
     {
       "app_id": "kotor",
@@ -333,6 +334,46 @@
       "queued_at": "2026-12-21T22:55:10+00:00",
       "last_deferred_at": "2026-12-21T22:55:10+00:00",
       "last_status": "VERIFYING"
+    },
+    {
+      "app_id": "vita-dot-hack-imoq",
+      "version": "0.0.7",
+      "source_url": "https://github.com/Palidino/vita-dot-hack-imoq/releases/download/v0.0.7/Infection.vpk",
+      "queued_at": "2026-12-21T22:59:09+00:00",
+      "last_deferred_at": "2026-12-21T22:59:09+00:00",
+      "last_status": "UPLOAD_RESULT_UNCERTAIN"
+    },
+    {
+      "app_id": "coverflow-vita",
+      "version": "1.1",
+      "source_url": "https://github.com/Swaggheavyy/CoverFlowVita/releases/download/v1.1/CoverFlowVita.vpk",
+      "queued_at": "2026-12-21T22:59:09+00:00",
+      "last_deferred_at": "2026-12-21T22:59:09+00:00",
+      "last_status": "BATCH_INTERRUPTED"
+    },
+    {
+      "app_id": "tsik-vita",
+      "version": "0.14",
+      "source_url": "https://github.com/ATSPwang618/tsik-vita/releases/download/0.14/tsuk-vita-0.14.vpk",
+      "queued_at": "2026-12-21T22:59:09+00:00",
+      "last_deferred_at": "2026-12-21T22:59:09+00:00",
+      "last_status": "BATCH_INTERRUPTED"
+    },
+    {
+      "app_id": "touhou12-3vita-hisoutensoku",
+      "version": "0.3.1-beta",
+      "source_url": "https://github.com/Botarguirix/Touhou123Vita/releases/download/v0.3.1-beta/Touhou123Vita-beta-0.3.1.vpk",
+      "queued_at": "2026-12-21T22:59:09+00:00",
+      "last_deferred_at": "2026-12-21T22:59:09+00:00",
+      "last_status": "BATCH_INTERRUPTED"
+    },
+    {
+      "app_id": "fear-and-hunger",
+      "version": "0.8.5",
+      "source_url": "https://github.com/sweetpalma/fear-and-hunger-vita/releases/download/v0.8.5/funger.vpk",
+      "queued_at": "2026-12-21T22:59:09+00:00",
+      "last_deferred_at": "2026-12-21T22:59:09+00:00",
+      "last_status": "BATCH_INTERRUPTED"
     }
   ]
 }
