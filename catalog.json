@@ -12,10 +12,10 @@
     "sids": [
       "launcher"
     ],
-    "v": "0.6.0",
+    "v": "0.6.1",
     "vd": "2026-12-21",
     "req": "Not specified",
-    "sz": 14624189,
+    "sz": 14624341,
     "st": "Verified",
     "ic": "https://archive.org/download/psvitaalive-modernflow/icon0.png",
     "ss": [
@@ -29,13 +29,13 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-modernflow/modernflow%20v0.6.0.vpk",
+        "u": "https://archive.org/download/psvitaalive-modernflow/modernflow%20v0.6.1.vpk",
         "rec": true
       },
       {
         "t": "Official Website",
         "n": "Release Page",
-        "u": "https://github.com/Eurycake/Modernflow/releases/tag/v0.5.7"
+        "u": "https://github.com/Eurycake/Modernflow/releases/tag/v0.6.1"
       },
       {
         "t": "Repository",
@@ -72,7 +72,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Anezium/American-McGees-Alice-PSVita-Port/releases/download/v2.0.6/AmericanMcGeesAlice.vpk",
+        "u": "https://archive.org/download/psvitaalive-american-mcgees-alice-alice1001/american-mcgees-alice%20v2.0.6.vpk",
         "sz": 4779465,
         "rec": true
       },
@@ -24498,7 +24498,7 @@
       }
     ],
     "ss": [
-      "https://raw.githubusercontent.com/bvilleretro/music-vita/ceccbb23f84f42a10e37d40c2196e53e0e4cf483/sce_sys/pic0.png"
+      "https://archive.org/download/psvitaalive-music-vita/media_c0055c56450525eb14aab3980d036ad4fe71f10d4dc0cf5daa2da5bb3e38fb61.png"
     ]
   },
   {
