@@ -425,6 +425,21 @@
     "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
   },
   {
+    "id": "akikokumagara",
+    "n": "Akiko Kumagara",
+    "av": "https://avatars.githubusercontent.com/u/15231336?v=4",
+    "b": "",
+    "l": [
+      {
+        "t": "Official Website",
+        "n": "Official Website",
+        "u": "https://akiko.social",
+        "rec": false
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "akureyhaha",
     "n": "akurey",
     "av": "https://styles.redditmedia.com/t5_k7boho/styles/profileIcon_dn37bgkml8uh1.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=72674edf8227ab20c71cad617bf7eae064964788",
