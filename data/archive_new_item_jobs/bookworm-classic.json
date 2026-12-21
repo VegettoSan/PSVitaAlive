@@ -38,7 +38,8 @@
     "bookworm-classic v1.00.vpk",
     "icon0.png",
     "shot_01.png",
-    "shot_02.png"
+    "shot_02.png",
+    "SOURCES.txt"
   ],
   "status": "CREATING",
   "created_at": "2026-12-21T15:26:20+00:00",
