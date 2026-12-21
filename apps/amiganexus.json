@@ -1,0 +1,41 @@
+{
+  "id": "amiganexus",
+  "tid": "AMGNXS001",
+  "n": "AmigaNexus",
+  "d": "AmigaNexus is an exclusive PlayStation Vita Amiga emulator and game launcher featuring an **Amiga Vision-inspired dual-pane interface without tabs",
+  "ld": "AmigaNexus** is an exclusive PlayStation Vita Amiga emulator and game launcher featuring an **Amiga Vision-inspired dual-pane interface without tabs**, built on the UAE4ALL2 HD Vita core.",
+  "aids": [
+    "theherogac"
+  ],
+  "cid": "emulators",
+  "sids": [
+    "amiga",
+    "commodore"
+  ],
+  "req": "- Important: No copyrighted Amiga Kickstart ROMs or games are included with AmigaNexus. You must provide your own legally dumped Kickstart ROMs (or Amiga Forever ROMs + rom.key).\n- In order to use UAE4ARM you need an Amiga Bios image (kickstart rom). Place all your roms and the keyfiles (if required)\n- Select the required kickstart ROM for the Amiga you want to emulate.\n- \"Extended ROM File\" is required for CD32 and Cardridge ROM is required for CD32fmv and Action Replay.",
+  "st": "Archive",
+  "v": "1.01",
+  "vd": "2026-12-21",
+  "sz": 5880427,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/amiganexus/cc731e30f3eddd7789e5c3f9ad6bcbda0271a2dfe36ab548076b3714097ccd40.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/amiganexus/1ee5c32e7dc5cce1e3444dce6cce9cc5dac2fa3411cdcad6e0b312db961a40e2.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1493024320",
+  "su": "https://github.com/theheroGAC/AmigaNexus",
+  "rp": "https://github.com/theheroGAC/AmigaNexus/releases/tag/1.01",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/theheroGAC/AmigaNexus"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/theheroGAC/AmigaNexus/releases/download/1.01/AmigaNexus.vpk",
+      "rec": true
+    }
+  ]
+}
