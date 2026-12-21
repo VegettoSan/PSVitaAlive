@@ -13,9 +13,9 @@
   ],
   "req": "- no data",
   "st": "Archive",
-  "v": "1.1.9",
-  "vd": "2026-12-05",
-  "sz": 7351172,
+  "v": "1.3.29",
+  "vd": "2026-12-21",
+  "sz": 12000179,
   "ic": "https://archive.org/download/psvitaalive-wolffsstore/icon0.png",
   "ss": [
     "https://archive.org/download/psvitaalive-wolffsstore/shot_01.png"
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-wolffsstore/wolffsstore%20v1.1.9.vpk",
+      "u": "https://github.com/WolffsRoom/WolffsStore/releases/download/v1.3.29/WolffsStore.vpk",
       "rec": true
     }
   ]
