@@ -41,7 +41,7 @@
     "shot_02.png",
     "SOURCES.txt"
   ],
-  "status": "CREATING",
+  "status": "PUBLISHED_VERIFIED",
   "created_at": "2026-12-21T15:26:20+00:00",
   "source_spec": {
     "automatic": true,
@@ -56,5 +56,6 @@
     "size": 4996895,
     "sha256": "58aaae242320ebed6ea29508fab608e93d48fa74b54414805643d1f6e045e061",
     "creator": "KartingSackboy06"
-  }
+  },
+  "completed_at": "2026-12-21T22:39:55+00:00"
 }
