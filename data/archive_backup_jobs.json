@@ -88,6 +88,20 @@
       "reconcile_checks": 0,
       "retry_uploads": 0,
       "last_checked_at": "2026-12-21T05:42:22+00:00"
+    },
+    "modernflow": {
+      "version": "0.6.0",
+      "source_url": "https://github.com/Eurycake/Modernflow/releases/download/v0.6.0/modernflow_v0.6.0.vpk",
+      "archive_identifier": "psvitaalive-modernflow",
+      "filename": "modernflow v0.6.0.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-21T05:43:57+00:00",
+      "size_bytes": 14624189,
+      "title_id": "MODFLWC01",
+      "sha256": "c6c0ba57f03a4fd72e9535ad925248a2921f594745cbe240643b327d856be5b8",
+      "md5": "3f5753a90ba07a4ea6d1ede1e25f1c43",
+      "reconcile_checks": 0,
+      "retry_uploads": 0
     }
   },
   "superseded": {
