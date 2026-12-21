@@ -73,6 +73,20 @@
       "reconcile_checks": 0,
       "retry_uploads": 0,
       "last_checked_at": "2026-12-20T21:39:58+00:00"
+    },
+    "shotgunk2vita": {
+      "version": "1.0.2",
+      "source_url": "https://github.com/Botarguirix/ShotgunK2Vita/releases/download/v1.0.2/ShotgunKing2Vita-steam.vpk",
+      "archive_identifier": "ShotgunKing2Vita",
+      "filename": "shotgunk2vita v1.0.2.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-21T05:37:47+00:00",
+      "size_bytes": 949031,
+      "title_id": "SGKV00002",
+      "sha256": "ff79d10c95fda0b97acc9e5c88ec28a7dec9c3fb68b33b49cc08a64dd5e1a255",
+      "md5": "557c17fc7ce8130a3ecf6a568af56b70",
+      "reconcile_checks": 0,
+      "retry_uploads": 0
     }
   },
   "superseded": {
