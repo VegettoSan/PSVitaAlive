@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "app_id": "vitabreak",
+  "candidate_key": "gh:1068226273",
+  "repo": "kion-dgl/VitaBreak",
+  "tag": "v0.4.0",
+  "sha256": "c044f2a446f0ae135a34455d18b01308132548f746c46fbbd2e470437978d7b1"
+}

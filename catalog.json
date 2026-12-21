@@ -38337,6 +38337,46 @@
     "ua": "2026-08-13T15:34:48.380973+00:00"
   },
   {
+    "id": "vitabreak",
+    "tid": "BRKOUT001",
+    "n": "BreakOut",
+    "d": "A classic Breakout game built in C with SDL2, targeting PS Vita, Linux, Windows, WebAssembly, and PortMaster (Anbernic/handheld devices).",
+    "ld": "A classic Breakout game built in C with SDL2, targeting PS Vita, Linux, Windows, WebAssembly, and PortMaster (Anbernic/handheld devices).",
+    "aids": [
+      "kion-dgl"
+    ],
+    "cid": "games",
+    "sids": [
+      "other"
+    ],
+    "req": "- no data",
+    "st": "Legacy",
+    "v": "0.4.0",
+    "vd": "2025-10-07",
+    "sz": 1048241,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/games.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/games.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1068226273",
+    "su": "https://github.com/kion-dgl/VitaBreak",
+    "rp": "https://github.com/kion-dgl/VitaBreak/releases/tag/v0.4.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/kion-dgl/VitaBreak"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/kion-dgl/VitaBreak/releases/download/v0.4.0/BreakOut.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "vx7-vita-fm-synthesizer",
     "tid": "VFMF00001",
     "n": "VX7 Vita FM Synthesizer",
