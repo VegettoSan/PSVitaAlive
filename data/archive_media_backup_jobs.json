@@ -48,6 +48,18 @@
         "sha256": "ba2084faf150e6806ef04cda60ffcacdf1892a2c5255cd8476cbd8f3e154ecf7"
       },
       "created_at": "2026-12-21T02:18:45+00:00"
+    },
+    "98cf59daf055dd48bee0bf00cfacc917909641db5ffb2ec06a17cf4cb9e84712": {
+      "app_id": "music-vita",
+      "identifier": "psvitaalive-music-vita",
+      "filename": "media_c0055c56450525eb14aab3980d036ad4fe71f10d4dc0cf5daa2da5bb3e38fb61.png",
+      "source_url": "https://raw.githubusercontent.com/bvilleretro/music-vita/ceccbb23f84f42a10e37d40c2196e53e0e4cf483/sce_sys/pic0.png",
+      "info": {
+        "size": 26324,
+        "md5": "958eb26063ad34f2484f32484d752e80",
+        "sha256": "c0055c56450525eb14aab3980d036ad4fe71f10d4dc0cf5daa2da5bb3e38fb61"
+      },
+      "created_at": "2026-12-21T06:24:47+00:00"
     }
   },
   "completed": {
