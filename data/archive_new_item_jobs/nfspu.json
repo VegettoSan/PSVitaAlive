@@ -47,7 +47,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nfspu/0cf3a932edcab237d0ec9c4c06b3aedef71052dd59060928f7f82d251b013443.jpg": "shot_04.jpg"
   },
   "attempted": [
-    "nfspu v1.0.1.vpk"
+    "nfspu v1.0.1.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-22T19:29:45+00:00",
