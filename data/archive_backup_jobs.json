@@ -103,6 +103,21 @@
       "sha256": "dbd1849970ecf7c41f9f07f61f0373fd4f72e4a6376a0c57feda6f41db286028",
       "md5": "c4f418bb07f2522183377a49314798c6",
       "reconcile_checks": 0,
+      "retry_uploads": 0,
+      "last_checked_at": "2026-12-22T23:06:56+00:00"
+    },
+    "umd-player": {
+      "version": "1.3.0",
+      "source_url": "https://github.com/xesf/umd-player/releases/download/v1.3.0/umdplayer-v1.3.0.vpk",
+      "archive_identifier": "psvitaalive-umd-player",
+      "filename": "umd-player v1.3.0.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-22T23:07:06+00:00",
+      "size_bytes": 1233481,
+      "title_id": "UMDP00001",
+      "sha256": "10cff8ae4da69b171c24a8c4be32c3d10ccac76c7bec98c3389807805e4388bd",
+      "md5": "06498adea56b61521b5f0b763e8e51e6",
+      "reconcile_checks": 0,
       "retry_uploads": 0
     }
   },
@@ -395,6 +410,14 @@
       "queued_at": "2026-12-15T17:26:02+00:00",
       "last_deferred_at": "2026-12-22T22:42:01+00:00",
       "last_status": "WAITING_SOURCE"
+    },
+    {
+      "app_id": "bully-vitamodmenu",
+      "version": "1.7",
+      "source_url": "https://github.com/dustinbeckford/bully-vitamodmenu/releases/download/v1.7/BullyModMenu.vpk",
+      "queued_at": "2026-12-22T23:06:56+00:00",
+      "last_deferred_at": "2026-12-22T23:06:56+00:00",
+      "last_status": "VERIFYING"
     }
   ]
 }
