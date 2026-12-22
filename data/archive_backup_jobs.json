@@ -73,7 +73,8 @@
       "sha256": "e0447ab24d30f2de30a3302d72f881cdced400925d56a5076b5268702f9d61d4",
       "md5": "ff2dd6da83f9f53a2b09784648755403",
       "reconcile_checks": 0,
-      "retry_uploads": 0
+      "retry_uploads": 0,
+      "last_checked_at": "2026-12-22T03:39:51+00:00"
     }
   },
   "superseded": {
@@ -321,20 +322,28 @@
   },
   "deferred": [
     {
-      "app_id": "vitatrophy",
-      "version": "0.3.0",
-      "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
-      "queued_at": "2026-12-15T17:26:02+00:00",
-      "last_deferred_at": "2026-12-22T02:26:04+00:00",
-      "last_status": "WAITING_SOURCE"
-    },
-    {
       "app_id": "vita-dot-hack-imoq",
       "version": "0.0.7",
       "source_url": "https://github.com/Palidino/vita-dot-hack-imoq/releases/download/v0.0.7/Infection.vpk",
       "queued_at": "2026-12-21T22:59:09+00:00",
       "last_deferred_at": "2026-12-22T02:28:08+00:00",
       "last_status": "VERIFYING"
+    },
+    {
+      "app_id": "tsik-vita",
+      "version": "0.15",
+      "source_url": "https://github.com/ATSPwang618/tsik-vita/releases/download/0.15/tsuk-vita-0.15.vpk",
+      "queued_at": "2026-12-22T03:39:51+00:00",
+      "last_deferred_at": "2026-12-22T03:39:51+00:00",
+      "last_status": "VERIFYING"
+    },
+    {
+      "app_id": "vitatrophy",
+      "version": "0.3.0",
+      "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
+      "queued_at": "2026-12-15T17:26:02+00:00",
+      "last_deferred_at": "2026-12-22T03:40:08+00:00",
+      "last_status": "WAITING_SOURCE"
     }
   ]
 }
