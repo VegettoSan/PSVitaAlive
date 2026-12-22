@@ -105,6 +105,20 @@
       "reconcile_checks": 0,
       "retry_uploads": 0,
       "last_checked_at": "2026-12-22T19:24:34+00:00"
+    },
+    "mofa-vita": {
+      "version": "1.22",
+      "source_url": "https://github.com/ATSPwang618/mofa-vita/releases/download/1.22/mofa-vita-1.22.vpk",
+      "archive_identifier": "psvitaalive-mofa-vita",
+      "filename": "mofa-vita v1.22.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-22T22:27:19+00:00",
+      "size_bytes": 4949431,
+      "title_id": "KNIF00540",
+      "sha256": "9510723a1522e208608ebf5212cd6af1abccb47a9fe7b498a1ccccfe828783a4",
+      "md5": "037522fb47ec436b222451c68448e49a",
+      "reconcile_checks": 0,
+      "retry_uploads": 0
     }
   },
   "superseded": {
@@ -373,14 +387,6 @@
     }
   },
   "deferred": [
-    {
-      "app_id": "implosion-never-lose-hope",
-      "version": "1.0.2",
-      "source_url": "https://github.com/dtwnkhung/Implosion_psvita_port/releases/download/v1.0.2/implosion_vita.vpk",
-      "queued_at": "2026-12-22T16:47:43+00:00",
-      "last_deferred_at": "2026-12-22T19:27:28+00:00",
-      "last_status": "VERIFYING"
-    },
     {
       "app_id": "area-play",
       "version": "1.3",
