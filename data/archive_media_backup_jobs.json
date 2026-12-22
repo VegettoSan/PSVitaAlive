@@ -60,18 +60,6 @@
         "sha256": "74184cbecea9ca8fe780e99225be143690d340bd8b4921ec82c1369cd32013fb"
       },
       "created_at": "2026-12-22T22:34:41+00:00"
-    },
-    "39332b1fefb16f6b2d941597306fea9419d11c8a8cb97daeb646e37b3b616c5e": {
-      "app_id": "retrovault-vita",
-      "identifier": "psvitaalive-retrovault-vita",
-      "filename": "media_9d0b54b2d558d95f3b173c691fb374f86351a918c774ebc3bdbd46dd1a809e2a.png",
-      "source_url": "https://raw.githubusercontent.com/Humpelfunftel/RetroVault-Vita/main/release-media/v2.18/11-main-page-christmas.png",
-      "info": {
-        "size": 1115533,
-        "md5": "68ff1acd57c9dc0f8512288195e7c972",
-        "sha256": "9d0b54b2d558d95f3b173c691fb374f86351a918c774ebc3bdbd46dd1a809e2a"
-      },
-      "created_at": "2026-12-22T22:34:55+00:00"
     }
   },
   "completed": {
@@ -330,6 +318,14 @@
       "source_url": "https://raw.githubusercontent.com/Humpelfunftel/RetroVault-Vita/main/release-media/v2.18/04-player-profiles.png",
       "sha256": "acb440bb743807654df40774b820d8528f5da48caf2decaf16f403a2a1663757",
       "completed_at": "2026-12-22T22:34:38+00:00"
+    },
+    "39332b1fefb16f6b2d941597306fea9419d11c8a8cb97daeb646e37b3b616c5e": {
+      "app_id": "retrovault-vita",
+      "identifier": "psvitaalive-retrovault-vita",
+      "filename": "media_9d0b54b2d558d95f3b173c691fb374f86351a918c774ebc3bdbd46dd1a809e2a.png",
+      "source_url": "https://raw.githubusercontent.com/Humpelfunftel/RetroVault-Vita/main/release-media/v2.18/11-main-page-christmas.png",
+      "sha256": "9d0b54b2d558d95f3b173c691fb374f86351a918c774ebc3bdbd46dd1a809e2a",
+      "completed_at": "2026-12-22T22:41:18+00:00"
     }
   }
 }
