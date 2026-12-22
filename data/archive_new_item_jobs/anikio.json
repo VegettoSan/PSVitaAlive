@@ -34,7 +34,7 @@
     "shot_01.jpg",
     "SOURCES.txt"
   ],
-  "status": "CREATING",
+  "status": "PUBLISHED_VERIFIED",
   "created_at": "2026-12-22T03:58:39+00:00",
   "source_spec": {
     "automatic": true,
@@ -49,5 +49,6 @@
     "size": 13404379,
     "sha256": "a7b85be18feab22ea259eec6272b4a57418deb29e9d86b008a3ba9043e4e7455",
     "creator": "Abdul Basit Ali"
-  }
+  },
+  "completed_at": "2026-12-22T06:46:40+00:00"
 }

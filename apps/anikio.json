@@ -16,9 +16,9 @@
   "v": "1.0.0",
   "vd": "2026-12-21",
   "sz": 13404379,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/anikio/126ca9dcdd573ee08a65b53209d7f7eaed51b73cee33f989cdd52afd4f089d0d.png",
+  "ic": "https://archive.org/download/psvitaalive-anikio-anik00001/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/anikio/75a2511b68da0cb3f8c4b75ba7768976e51e9eaf4072efc7e71a0a044b56d9e5.jpg"
+    "https://archive.org/download/psvitaalive-anikio-anik00001/shot_01.jpg"
   ],
   "sn": "Orbit",
   "si": "gh:1504460390",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/basitalitech/anikio/releases/download/v1.0.0/Anikio-1.0.0.vpk",
+      "u": "https://archive.org/download/psvitaalive-anikio-anik00001/anikio%20v1.0.0.vpk",
       "rec": true
     }
   ]
