@@ -74,20 +74,6 @@
       "retry_uploads": 0,
       "last_checked_at": "2026-12-21T22:59:09+00:00"
     },
-    "coverflow-vita": {
-      "version": "1.1",
-      "source_url": "https://github.com/Swaggheavyy/CoverFlowVita/releases/download/v1.1/CoverFlowVita.vpk",
-      "archive_identifier": "psvitaalive-coverflow-vita-cfvita001",
-      "filename": "coverflow-vita v1.1.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-22T00:05:49+00:00",
-      "size_bytes": 12821303,
-      "title_id": "CFVITA001",
-      "sha256": "eb08aa61a3240936c18c9468bd052d0eee09915795fc5f521a33c6b72b91364e",
-      "md5": "2e1560c7b656b599fd4d14f7e3d9af3e",
-      "reconcile_checks": 0,
-      "retry_uploads": 0
-    },
     "tsik-vita": {
       "version": "0.14",
       "source_url": "https://github.com/ATSPwang618/tsik-vita/releases/download/0.14/tsuk-vita-0.14.vpk",
@@ -360,8 +346,8 @@
       "version": "0.0.7",
       "source_url": "https://github.com/Palidino/vita-dot-hack-imoq/releases/download/v0.0.7/Infection.vpk",
       "queued_at": "2026-12-21T22:59:09+00:00",
-      "last_deferred_at": "2026-12-21T22:59:09+00:00",
-      "last_status": "UPLOAD_RESULT_UNCERTAIN"
+      "last_deferred_at": "2026-12-22T00:16:58+00:00",
+      "last_status": "VERIFYING"
     },
     {
       "app_id": "coverflow-vita",
@@ -375,22 +361,6 @@
       "app_id": "tsik-vita",
       "version": "0.14",
       "source_url": "https://github.com/ATSPwang618/tsik-vita/releases/download/0.14/tsuk-vita-0.14.vpk",
-      "queued_at": "2026-12-21T22:59:09+00:00",
-      "last_deferred_at": "2026-12-21T22:59:09+00:00",
-      "last_status": "BATCH_INTERRUPTED"
-    },
-    {
-      "app_id": "touhou12-3vita-hisoutensoku",
-      "version": "0.3.1-beta",
-      "source_url": "https://github.com/Botarguirix/Touhou123Vita/releases/download/v0.3.1-beta/Touhou123Vita-beta-0.3.1.vpk",
-      "queued_at": "2026-12-21T22:59:09+00:00",
-      "last_deferred_at": "2026-12-21T22:59:09+00:00",
-      "last_status": "BATCH_INTERRUPTED"
-    },
-    {
-      "app_id": "fear-and-hunger",
-      "version": "0.8.5",
-      "source_url": "https://github.com/sweetpalma/fear-and-hunger-vita/releases/download/v0.8.5/funger.vpk",
       "queued_at": "2026-12-21T22:59:09+00:00",
       "last_deferred_at": "2026-12-21T22:59:09+00:00",
       "last_status": "BATCH_INTERRUPTED"
