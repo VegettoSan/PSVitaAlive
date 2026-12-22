@@ -86,7 +86,8 @@
       "sha256": "2a6a6918a6a7bbdc786e31333879759bdfda8a6d9efcbbbf2cdf015f16222ca2",
       "md5": "eead36c1cf41d568a6c7c5e3e57e13b8",
       "reconcile_checks": 0,
-      "retry_uploads": 0
+      "retry_uploads": 0,
+      "last_checked_at": "2026-12-22T06:46:20+00:00"
     }
   },
   "superseded": {
@@ -360,24 +361,40 @@
       "version": "0.15",
       "source_url": "https://github.com/ATSPwang618/tsik-vita/releases/download/0.15/tsuk-vita-0.15.vpk",
       "queued_at": "2026-12-22T03:39:51+00:00",
-      "last_deferred_at": "2026-12-22T03:39:51+00:00",
-      "last_status": "VERIFYING"
+      "last_deferred_at": "2026-12-22T06:46:20+00:00",
+      "last_status": "BATCH_INTERRUPTED"
     },
     {
       "app_id": "vita-dot-hack-imoq",
       "version": "0.1.0",
       "source_url": "https://github.com/Palidino/vita-dot-hack-imoq/releases/download/v0.1.0/dothack-imoq.vpk",
       "queued_at": "2026-12-21T22:59:09+00:00",
-      "last_deferred_at": "2026-12-22T04:22:17+00:00",
-      "last_status": "VERIFYING"
+      "last_deferred_at": "2026-12-22T06:46:20+00:00",
+      "last_status": "BATCH_INTERRUPTED"
     },
     {
       "app_id": "vitatrophy",
       "version": "0.3.0",
       "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
       "queued_at": "2026-12-15T17:26:02+00:00",
-      "last_deferred_at": "2026-12-22T04:24:11+00:00",
-      "last_status": "WAITING_SOURCE"
+      "last_deferred_at": "2026-12-22T06:46:20+00:00",
+      "last_status": "BATCH_INTERRUPTED"
+    },
+    {
+      "app_id": "j2vita",
+      "version": "0.9.3",
+      "source_url": "https://github.com/KiddRwxSsj/j2vita/releases/download/v0.9.3/j2vita.vpk",
+      "queued_at": "2026-12-22T06:46:20+00:00",
+      "last_deferred_at": "2026-12-22T06:46:20+00:00",
+      "last_status": "UPLOAD_RESULT_UNCERTAIN"
+    },
+    {
+      "app_id": "fear-and-hunger",
+      "version": "0.8.5",
+      "source_url": "https://github.com/sweetpalma/fear-and-hunger-vita/releases/download/v0.8.5/funger.vpk",
+      "queued_at": "2026-12-22T06:46:20+00:00",
+      "last_deferred_at": "2026-12-22T06:46:20+00:00",
+      "last_status": "BATCH_INTERRUPTED"
     }
   ]
 }
