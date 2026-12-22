@@ -135,20 +135,6 @@
       "reconcile_checks": 0,
       "retry_uploads": 0,
       "last_checked_at": "2026-12-22T19:21:09+00:00"
-    },
-    "vitaforge": {
-      "version": "0.1.21",
-      "source_url": "https://github.com/josephinoo/vitaForge/releases/download/v0.1.21/vitaforge.vpk",
-      "archive_identifier": "psvitaalive-vitaforge",
-      "filename": "vitaforge v0.1.21.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-22T19:21:18+00:00",
-      "size_bytes": 8170365,
-      "title_id": "VITAFORGE",
-      "sha256": "d67d40a5cbb3a02002535aef4c8bd6c18436d7a81399042a846bc4c1b316c460",
-      "md5": "62c4b58413232f7c007afcf39d457098",
-      "reconcile_checks": 0,
-      "retry_uploads": 0
     }
   },
   "superseded": {
