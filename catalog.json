@@ -210,7 +210,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/ATSPwang618/tsik-vita/releases/download/0.15/tsuk-vita-0.15.vpk",
+        "u": "https://archive.org/download/psvitaalive-tsik-vita-knif00541/tsik-vita%20v0.15.vpk",
         "sz": 15155450,
         "rec": true
       },
@@ -280,7 +280,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Palidino/vita-dot-hack-imoq/releases/download/v0.1.0/dothack-imoq.vpk",
+        "u": "https://archive.org/download/psvitaalive-vita-dot-hack-imoq/vita-dot-hack-imoq%20v0.1.0.vpk",
         "rec": true
       }
     ]
@@ -2119,7 +2119,7 @@
       "https://raw.githubusercontent.com/Humpelfunftel/RetroVault-Vita/main/release-media/v2.18/11-main-page-christmas.png",
       "https://raw.githubusercontent.com/Humpelfunftel/RetroVault-Vita/main/release-media/v2.18/12-game-library.png",
       "https://raw.githubusercontent.com/Humpelfunftel/RetroVault-Vita/main/release-media/v2.18/04-player-profiles.png",
-      "https://raw.githubusercontent.com/Humpelfunftel/RetroVault-Vita/main/release-media/v2.18/06-community.png",
+      "https://archive.org/download/psvitaalive-retrovault-vita/media_18747402380817d1a21041c1108f611a291d89a6e050d88d96af168d1415a927.png",
       "https://raw.githubusercontent.com/Humpelfunftel/RetroVault-Vita/main/release-media/v2.18/07-news-hub.png"
     ],
     "cl": "Project Eclipse 2.18: Complete interface redesign, 11 supported systems, optional World Chat, integrated updates, 24 achievements, animated companions, customization, Christmas theme, News Hub, improved performance and stability.",
