@@ -73,20 +73,6 @@
       "reconcile_checks": 0,
       "retry_uploads": 0,
       "last_checked_at": "2026-12-22T04:22:17+00:00"
-    },
-    "touhou12-3vita-hisoutensoku": {
-      "version": "0.3.3-beta",
-      "source_url": "https://github.com/Botarguirix/Touhou123Vita/releases/download/v0.3.3-beta/Touhou123Vita-beta-0.3.3.vpk",
-      "archive_identifier": "touhou-12-3-vita",
-      "filename": "touhou12-3vita-hisoutensoku v0.3.3-beta.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-22T06:44:32+00:00",
-      "size_bytes": 26081682,
-      "title_id": "THSV12302",
-      "sha256": "559db8538bacee1ec87abeb97653656e4bab6683f825546b2de3a7ffeb928ca9",
-      "md5": "2ffe2d6b59df5b483d56bf36d699e2ec",
-      "reconcile_checks": 0,
-      "retry_uploads": 0
     }
   },
   "superseded": {
