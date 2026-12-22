@@ -81,6 +81,55 @@
     ]
   },
   {
+    "id": "pac-n-jump",
+    "tid": "PNJN00001",
+    "n": "Pac'N-Jump",
+    "d": "Native port of Pac'N-Jump (Namco, 2011) for Ps Vita",
+    "ld": "A fan port of Pac'N-Jump, Namco's 2011 phone game that has since been pulled from the Android and iOS app stores. It plays like the original, with all 8 stages, the menus, Help pages and achievements, and it runs on Windows, macOS, Linux, Android, Nintendo 3DS, PS Vita, and Sega Dreamcast.",
+    "aids": [
+      "heyjonanderson"
+    ],
+    "cid": "ports",
+    "sids": [
+      "arcade",
+      "strategy",
+      "source-port"
+    ],
+    "v": "0.9.2",
+    "vd": "2026-12-22",
+    "req": "- No Data",
+    "sz": 1188060,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://archive.org/download/pacn-jump-ps-vita/pac-n-jump%20v0.9.2--zip-d71b2d9f7a8ff79d.vpk",
+        "sz": 1188060,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/pacn-jump-ps-vita/Game%20Files%20for%20PSVA.zip",
+        "sz": 20237517,
+        "xp": "ux0:data/",
+        "ips": [
+          "jon"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/heyjonanderson/PacNJumpNative"
+      }
+    ],
+    "ic": "https://archive.org/download/pacn-jump-ps-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/pacn-jump-ps-vita/Shot0.png"
+    ]
+  },
+  {
     "id": "touhou12-3vita-hisoutensoku",
     "tid": "THSV12302",
     "n": "Touhou12.3Vita Hisoutensoku",
@@ -105,7 +154,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Botarguirix/Touhou123Vita/releases/download/v0.3.3-beta/Touhou123Vita-beta-0.3.3.vpk",
+        "u": "https://archive.org/download/touhou-12-3-vita/touhou12-3vita-hisoutensoku%20v0.3.3-beta.vpk",
         "sz": 26081682,
         "rec": true
       },
@@ -426,9 +475,9 @@
     "v": "1.0.0",
     "vd": "2026-12-21",
     "sz": 13404379,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/anikio/126ca9dcdd573ee08a65b53209d7f7eaed51b73cee33f989cdd52afd4f089d0d.png",
+    "ic": "https://archive.org/download/psvitaalive-anikio-anik00001/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/anikio/75a2511b68da0cb3f8c4b75ba7768976e51e9eaf4072efc7e71a0a044b56d9e5.jpg"
+      "https://archive.org/download/psvitaalive-anikio-anik00001/shot_01.jpg"
     ],
     "sn": "Orbit",
     "si": "gh:1504460390",
@@ -443,7 +492,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/basitalitech/anikio/releases/download/v1.0.0/Anikio-1.0.0.vpk",
+        "u": "https://archive.org/download/psvitaalive-anikio-anik00001/anikio%20v1.0.0.vpk",
         "rec": true
       }
     ]
@@ -624,7 +673,7 @@
     "ss": [
       "https://archive.org/download/psvitaalive-coverflow-vita-cfvita001/media_aef9b7aaf2ace01649af19ab874c9426ddcbe5dfb59b56844366146725b2971a.png",
       "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/v1.1-quick-menu.png",
-      "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/v1.1-3ds.png",
+      "https://archive.org/download/psvitaalive-coverflow-vita-cfvita001/media_56dc5974cb3824e3e57a9db53d5617a1fa520b96dcd5aff050df738a48e3c65c.png",
       "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/v1.1-psp.png",
       "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/v1.1-settings.png"
     ],
@@ -19087,55 +19136,6 @@
     "ic": "https://archive.org/download/minecraft-modern-legacy-ps-vita/icon0.png",
     "ss": [
       "https://archive.org/download/minecraft-modern-legacy-ps-vita/shot0.png"
-    ]
-  },
-  {
-    "id": "pac-n-jump",
-    "tid": "PNJN00001",
-    "n": "Pac'N-Jump",
-    "d": "Native port of Pac'N-Jump (Namco, 2011) for Ps Vita",
-    "ld": "A fan port of Pac'N-Jump, Namco's 2011 phone game that has since been pulled from the Android and iOS app stores. It plays like the original, with all 8 stages, the menus, Help pages and achievements, and it runs on Windows, macOS, Linux, Android, Nintendo 3DS, PS Vita, and Sega Dreamcast.",
-    "aids": [
-      "heyjonanderson"
-    ],
-    "cid": "ports",
-    "sids": [
-      "arcade",
-      "strategy",
-      "source-port"
-    ],
-    "v": "0.9.1",
-    "vd": "2026-11-08",
-    "req": "- No Data",
-    "sz": 1153434,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/pacn-jump-ps-vita/pacnjump%20v0.9.1.vpk",
-        "sz": 1153434,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/pacn-jump-ps-vita/Game%20Files%20for%20PSVA.zip",
-        "sz": 20237517,
-        "xp": "ux0:data/",
-        "ips": [
-          "jon"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/heyjonanderson/PacNJumpNative"
-      }
-    ],
-    "ic": "https://archive.org/download/pacn-jump-ps-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/pacn-jump-ps-vita/Shot0.png"
     ]
   },
   {
