@@ -76,21 +76,6 @@
       "retry_uploads": 0,
       "last_checked_at": "2026-12-22T16:47:43+00:00"
     },
-    "area-play": {
-      "version": "1.3",
-      "source_url": "https://github.com/NexArea-Official/AreaPlay/releases/download/V1.3/AreaPlay.vpk",
-      "archive_identifier": "psvitaalive-area-play",
-      "filename": "area-play v1.3.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-22T19:19:46+00:00",
-      "size_bytes": 7312416,
-      "title_id": "ARPL00001",
-      "sha256": "dd46bb218570bd79eac6a87c551f2107b0fa674c98f12a87cfae1e93c7cdfc10",
-      "md5": "77e427098a66e1bcb68cacc40e40a92b",
-      "reconcile_checks": 0,
-      "retry_uploads": 0,
-      "last_checked_at": "2026-12-22T19:21:09+00:00"
-    },
     "linuxonvita": {
       "version": "2.1.0",
       "source_url": "https://github.com/devwithzachary/LinuxOnVita/releases/download/2.1.0/LinuxOnVita.vpk",
@@ -118,7 +103,8 @@
       "sha256": "9510723a1522e208608ebf5212cd6af1abccb47a9fe7b498a1ccccfe828783a4",
       "md5": "037522fb47ec436b222451c68448e49a",
       "reconcile_checks": 0,
-      "retry_uploads": 0
+      "retry_uploads": 0,
+      "last_checked_at": "2026-12-22T22:28:47+00:00"
     }
   },
   "superseded": {
@@ -412,11 +398,19 @@
       "last_status": "VERIFYING"
     },
     {
+      "app_id": "mofa-vita",
+      "version": "1.22",
+      "source_url": "https://github.com/ATSPwang618/mofa-vita/releases/download/1.22/mofa-vita-1.22.vpk",
+      "queued_at": "2026-12-22T22:28:47+00:00",
+      "last_deferred_at": "2026-12-22T22:28:47+00:00",
+      "last_status": "VERIFYING"
+    },
+    {
       "app_id": "vitatrophy",
       "version": "0.3.0",
       "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
       "queued_at": "2026-12-15T17:26:02+00:00",
-      "last_deferred_at": "2026-12-22T19:39:33+00:00",
+      "last_deferred_at": "2026-12-22T22:29:05+00:00",
       "last_status": "WAITING_SOURCE"
     }
   ]
