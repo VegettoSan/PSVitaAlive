@@ -73,18 +73,6 @@
       },
       "created_at": "2026-12-21T22:47:39+00:00"
     },
-    "ec618e39165e0c84b4ed8d9f3820be32410fbbe6319b9a4b3edccd6f84cb8c4f": {
-      "app_id": "fheroes2",
-      "identifier": "psvitaalive-fheroes2",
-      "filename": "media_3c5226edb9e0e6d2f076745dbccb3f89c2c6fd87f0adca96b04fbea48c0f4186.png",
-      "source_url": "https://raw.githubusercontent.com/robin994/NeoVitaDB-Catalog/main/icons_vita/0354-fheroes2.png",
-      "info": {
-        "size": 27398,
-        "md5": "fbe68339a0cba890177fb85059945123",
-        "sha256": "3c5226edb9e0e6d2f076745dbccb3f89c2c6fd87f0adca96b04fbea48c0f4186"
-      },
-      "created_at": "2026-12-22T01:04:04+00:00"
-    },
     "c3cf8f439b913654eac9360dcd53e4b78e0cb7c67b95443695a032b038646d74": {
       "app_id": "coverflow-vita",
       "identifier": "psvitaalive-coverflow-vita-cfvita001",
@@ -306,6 +294,14 @@
       "source_url": "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/v1.1-ps-vita.png",
       "sha256": "aef9b7aaf2ace01649af19ab874c9426ddcbe5dfb59b56844366146725b2971a",
       "completed_at": "2026-12-22T04:01:37+00:00"
+    },
+    "ec618e39165e0c84b4ed8d9f3820be32410fbbe6319b9a4b3edccd6f84cb8c4f": {
+      "app_id": "fheroes2",
+      "identifier": "psvitaalive-fheroes2",
+      "filename": "media_3c5226edb9e0e6d2f076745dbccb3f89c2c6fd87f0adca96b04fbea48c0f4186.png",
+      "source_url": "https://raw.githubusercontent.com/robin994/NeoVitaDB-Catalog/main/icons_vita/0354-fheroes2.png",
+      "sha256": "3c5226edb9e0e6d2f076745dbccb3f89c2c6fd87f0adca96b04fbea48c0f4186",
+      "completed_at": "2026-12-22T04:05:39+00:00"
     }
   }
 }
