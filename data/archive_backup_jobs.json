@@ -374,20 +374,12 @@
   },
   "deferred": [
     {
-      "app_id": "nfs-carbon",
-      "version": "0.9.0",
-      "source_url": "https://github.com/Swisha33/NFSCVita/releases/download/v0.9.0/NFSCVita.vpk",
-      "queued_at": "2026-12-22T12:16:01+00:00",
-      "last_deferred_at": "2026-12-22T16:47:43+00:00",
-      "last_status": "BATCH_INTERRUPTED"
-    },
-    {
       "app_id": "implosion-never-lose-hope",
       "version": "1.0.2",
       "source_url": "https://github.com/dtwnkhung/Implosion_psvita_port/releases/download/v1.0.2/implosion_vita.vpk",
       "queued_at": "2026-12-22T16:47:43+00:00",
-      "last_deferred_at": "2026-12-22T16:47:43+00:00",
-      "last_status": "UPLOAD_RESULT_UNCERTAIN"
+      "last_deferred_at": "2026-12-22T19:27:28+00:00",
+      "last_status": "VERIFYING"
     },
     {
       "app_id": "vitatrophy",
