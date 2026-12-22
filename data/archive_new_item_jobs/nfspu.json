@@ -1,0 +1,68 @@
+{
+  "app_id": "nfspu",
+  "identifier": "psvitaalive-nfspu-nfspu0001",
+  "source_url": "https://github.com/Buyukcaglar/nfspu/releases/download/v1.0.1/NFSPU-v1.0.1-PSVita-nodata.vpk",
+  "files": {
+    "nfspu v1.0.1.vpk": {
+      "size": 5140365,
+      "md5": "acb7f8852a0de5ded7cb6ea5385fece8",
+      "sha256": "a3443043689bcaf4cd55f5e810ef95cf2b35c25fc7828efcac975cb97a045b07"
+    },
+    "icon0.png": {
+      "size": 12032,
+      "md5": "6decdd624b135c7e484cdc506a3ab192",
+      "sha256": "84e2cf5c5e0c2bec2e1340662f7577e26b27902520a58bbee49008e92b07521b"
+    },
+    "shot_01.jpg": {
+      "size": 359869,
+      "md5": "50178b439e9c85b2a01ac2005acd2e37",
+      "sha256": "101b77b4b4c3d5f7a53bd85cf2861f88af558da8aca930624f3b0987a0a141af"
+    },
+    "shot_02.png": {
+      "size": 693075,
+      "md5": "b5beff49f56babbb00c3831ea5d7607f",
+      "sha256": "b92b59c38085c7444a0aa00dbbfce13aecfbf35f2a442cd753904add80adc576"
+    },
+    "shot_03.jpg": {
+      "size": 279760,
+      "md5": "b939d404fc2b6893115ec1d19c147f80",
+      "sha256": "0721c4284f83c81ac83a616ff2a12c926b0422b514f1e3397c42f3baf27cdc9f"
+    },
+    "shot_04.jpg": {
+      "size": 314655,
+      "md5": "268acba8f3adbab2cb5a1d8e178ce414",
+      "sha256": "0cf3a932edcab237d0ec9c4c06b3aedef71052dd59060928f7f82d251b013443"
+    },
+    "SOURCES.txt": {
+      "size": 1156,
+      "md5": "0f3030621d7f74e8b55f7f795e025992",
+      "sha256": "a3aa812fff94917e3d0860d138627f63731fa341a2dd7cbe6e062fae7487afd5"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nfspu/84e2cf5c5e0c2bec2e1340662f7577e26b27902520a58bbee49008e92b07521b.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nfspu/101b77b4b4c3d5f7a53bd85cf2861f88af558da8aca930624f3b0987a0a141af.jpg": "shot_01.jpg",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nfspu/b92b59c38085c7444a0aa00dbbfce13aecfbf35f2a442cd753904add80adc576.png": "shot_02.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nfspu/0721c4284f83c81ac83a616ff2a12c926b0422b514f1e3397c42f3baf27cdc9f.jpg": "shot_03.jpg",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nfspu/0cf3a932edcab237d0ec9c4c06b3aedef71052dd59060928f7f82d251b013443.jpg": "shot_04.jpg"
+  },
+  "attempted": [
+    "nfspu v1.0.1.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-22T19:29:45+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "NFSPU0001",
+    "name": "Need for Speed: Porsche Unleashed",
+    "search_title": "Need for Speed  Porsche Unleashed",
+    "version": "1.0.1",
+    "repo": "Buyukcaglar/nfspu",
+    "tag": "v1.0.1",
+    "asset": "NFSPU-v1.0.1-PSVita-nodata.vpk",
+    "url": "https://github.com/Buyukcaglar/nfspu/releases/download/v1.0.1/NFSPU-v1.0.1-PSVita-nodata.vpk",
+    "size": 5140365,
+    "sha256": "a3443043689bcaf4cd55f5e810ef95cf2b35c25fc7828efcac975cb97a045b07",
+    "creator": "Onur Büyükçağlar"
+  }
+}
