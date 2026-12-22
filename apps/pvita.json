@@ -16,10 +16,10 @@
   "v": "0.5.0",
   "vd": "2026-12-21",
   "sz": 5141434,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pvita/94b9f3e81274133efc82687133f43a91b672bbe3e727b5528d7a6944eb8d39a5.png",
+  "ic": "https://archive.org/download/psvitaalive-pvita-vhom00001/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pvita/8db4a39049e48bea09db197f7c25906072a4a493d4222396938d7051168a469b.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pvita/ed7c8cb21b14a08338c7b9c4fc9d20d2144831cc0b1249f998b05672c792c8ae.png"
+    "https://archive.org/download/psvitaalive-pvita-vhom00001/shot_01.png",
+    "https://archive.org/download/psvitaalive-pvita-vhom00001/shot_02.png"
   ],
   "sn": "Orbit",
   "si": "gh:1505572535",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/nockkyJR/PVITA/releases/download/v0.5.0/PVITA_v0.5.0.vpk",
+      "u": "https://archive.org/download/psvitaalive-pvita-vhom00001/pvita%20v0.5.0.vpk",
       "rec": true
     }
   ]
