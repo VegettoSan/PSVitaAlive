@@ -149,9 +149,9 @@
     "v": "1.01",
     "vd": "2026-12-21",
     "sz": 5880427,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/amiganexus/cc731e30f3eddd7789e5c3f9ad6bcbda0271a2dfe36ab548076b3714097ccd40.png",
+    "ic": "https://archive.org/download/psvitaalive-amiganexus-amgnxs001/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/amiganexus/1ee5c32e7dc5cce1e3444dce6cce9cc5dac2fa3411cdcad6e0b312db961a40e2.png"
+      "https://archive.org/download/psvitaalive-amiganexus-amgnxs001/shot_01.png"
     ],
     "sn": "Orbit",
     "si": "gh:1493024320",
@@ -166,7 +166,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/theheroGAC/AmigaNexus/releases/download/1.01/AmigaNexus.vpk",
+        "u": "https://archive.org/download/psvitaalive-amiganexus-amgnxs001/amiganexus%20v1.01.vpk",
         "rec": true
       }
     ]
@@ -284,7 +284,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Swaggheavyy/CoverFlowVita/releases/download/v1.1/CoverFlowVita.vpk",
+        "u": "https://archive.org/download/psvitaalive-coverflow-vita-cfvita001/coverflow-vita%20v1.1.vpk",
         "sz": 12821303,
         "rec": true
       },
@@ -1221,7 +1221,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Botarguirix/Touhou123Vita/releases/download/v0.3.1-beta/Touhou123Vita-beta-0.3.1.vpk",
+        "u": "https://archive.org/download/touhou-12-3-vita/touhou12-3vita-hisoutensoku%20v0.3.1-beta.vpk",
         "sz": 26080396,
         "rec": true
       },
@@ -1278,7 +1278,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/ATSPwang618/tsik-vita/releases/download/0.14/tsuk-vita-0.14.vpk",
+        "u": "https://archive.org/download/psvitaalive-tsik-vita-knif00541/tsik-vita%20v0.14.vpk",
         "sz": 15137701,
         "rec": true
       },
