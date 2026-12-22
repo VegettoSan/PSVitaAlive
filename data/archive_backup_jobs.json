@@ -163,7 +163,8 @@
       "sha256": "76ed9e98eb651e2e74ab3e6388aeecf958db28a4b16566e283f6e79db87a9830",
       "md5": "8e1712459a8541608a805dff25f3b020",
       "reconcile_checks": 0,
-      "retry_uploads": 0
+      "retry_uploads": 0,
+      "last_checked_at": "2026-12-22T23:12:10+00:00"
     }
   },
   "superseded": {
@@ -437,24 +438,24 @@
       "version": "1.22",
       "source_url": "https://github.com/ATSPwang618/mofa-vita/releases/download/1.22/mofa-vita-1.22.vpk",
       "queued_at": "2026-12-22T22:28:47+00:00",
-      "last_deferred_at": "2026-12-22T22:28:47+00:00",
-      "last_status": "VERIFYING"
+      "last_deferred_at": "2026-12-22T23:12:10+00:00",
+      "last_status": "BATCH_INTERRUPTED"
     },
     {
       "app_id": "j2vita",
       "version": "0.9.3",
       "source_url": "https://github.com/KiddRwxSsj/j2vita/releases/download/v0.9.3/j2vita.vpk",
       "queued_at": "2026-12-22T06:46:20+00:00",
-      "last_deferred_at": "2026-12-22T22:38:55+00:00",
-      "last_status": "VERIFYING"
+      "last_deferred_at": "2026-12-22T23:12:10+00:00",
+      "last_status": "BATCH_INTERRUPTED"
     },
     {
       "app_id": "vitatrophy",
       "version": "0.3.0",
       "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
       "queued_at": "2026-12-15T17:26:02+00:00",
-      "last_deferred_at": "2026-12-22T22:42:01+00:00",
-      "last_status": "WAITING_SOURCE"
+      "last_deferred_at": "2026-12-22T23:12:10+00:00",
+      "last_status": "BATCH_INTERRUPTED"
     },
     {
       "app_id": "bully-vitamodmenu",
@@ -487,6 +488,30 @@
       "queued_at": "2026-12-22T23:11:53+00:00",
       "last_deferred_at": "2026-12-22T23:11:53+00:00",
       "last_status": "VERIFYING"
+    },
+    {
+      "app_id": "fifa-street-2-vita",
+      "version": "1.0.1",
+      "source_url": "https://github.com/vitarchy/fifa-street-2-vita/releases/download/v1.0.1/fifa-street-2-vita-1.0.1.vpk",
+      "queued_at": "2026-12-22T23:12:10+00:00",
+      "last_deferred_at": "2026-12-22T23:12:10+00:00",
+      "last_status": "UPLOAD_RESULT_UNCERTAIN"
+    },
+    {
+      "app_id": "bejeweled3-xbox360ver-vita-port",
+      "version": "1.2.0",
+      "source_url": "https://github.com/creeperhat4-del/bejeweled3-xbox360ver-vita-port/releases/download/v1.2.0/bejeweled3.vpk",
+      "queued_at": "2026-12-22T23:12:10+00:00",
+      "last_deferred_at": "2026-12-22T23:12:10+00:00",
+      "last_status": "BATCH_INTERRUPTED"
+    },
+    {
+      "app_id": "fear-and-hunger",
+      "version": "0.8.5",
+      "source_url": "https://github.com/sweetpalma/fear-and-hunger-vita/releases/download/v0.8.5/funger.vpk",
+      "queued_at": "2026-12-22T23:12:10+00:00",
+      "last_deferred_at": "2026-12-22T23:12:10+00:00",
+      "last_status": "BATCH_INTERRUPTED"
     }
   ]
 }
