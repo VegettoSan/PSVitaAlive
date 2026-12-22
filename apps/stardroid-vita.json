@@ -1,0 +1,33 @@
+{
+  "id": "stardroid-vita",
+  "tid": "STDR00001",
+  "n": "StarDroid Vita",
+  "d": "Unofficial PS Vita port of StarDroid (OpenBW engine) to play classic StarCraft and Brood War. Your own original PC game files are required.",
+  "ld": "StarDroid Vita runs classic StarCraft and Brood War on the PS Vita with the open source OpenBW engine. It is a port of StarDroid for Android.\n\nNo game data is included: you need the files of your own PC copy (see Requirements).\n\nFeatures:\n- StarCraft and Brood War campaigns, with briefings and saves\n- Custom games against the computer, on the original maps\n- Local Wi-Fi multiplayer, up to 8 players, computers included\n- Replays\n- Classic console with animated unit portraits, sound and music\n- Button and touch controls, with quick unit selection\n- Interface in English, French, German and Spanish\n\nCredits: OpenBW and its contributors (engine), ToadWarrior (StarDroid), libsmacker by Greg Kennedy (LGPL 2.1+), Weave map by Alexandre Coderre-Chabot (CC BY 4.0).\n\nUnofficial fan project, not affiliated with or endorsed by Blizzard Entertainment. StarCraft and Brood War are trademarks of Blizzard Entertainment.",
+  "aids": [
+    "azrunrce"
+  ],
+  "cid": "ports",
+  "sids": [
+    "strategy",
+    "engine-port"
+  ],
+  "v": "0.01",
+  "vd": "2026-12-22",
+  "req": "- HENkaku or Enso, with unsafe homebrew enabled, and VitaShell\n- Your own PC copy of StarCraft and Brood War, classic version patched to 1.16.x (StarCraft: Remastered files do not work)\n- Copy StarDat.mpq, BrooDat.mpq and Patch_rt.mpq to ux0:data/StarDroid/\n- Optional, original maps: copy the game's Maps folder to ux0:data/StarDroid/maps/\n- Optional, campaign and music: copy the INSTALL.EXE of each CD to ux0:data/StarDroid/starcraft/ and ux0:data/StarDroid/broodwar/",
+  "sz": 1873771,
+  "st": "Verified",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/AzRunRCE/stardroid-vita/raw/main/download/StarDroid-Vita.vpk",
+      "rec": true
+    },
+    {
+      "t": "Repository",
+      "n": "Source code",
+      "u": "https://github.com/AzRunRCE/stardroid-vita"
+    }
+  ]
+}
