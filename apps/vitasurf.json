@@ -13,9 +13,9 @@
   ],
   "req": "No separate files are listed by the author.",
   "st": "Verified",
-  "v": "0.0.5",
-  "vd": "2026-10-05",
-  "sz": 14207329,
+  "v": "Alpha-0.0.6",
+  "vd": "2026-12-22",
+  "sz": 15217303,
   "ic": "https://raw.githubusercontent.com/Breezyslasher/VitaSurf/main/sce_sys/icon0.png",
   "su": "https://github.com/Breezyslasher/VitaSurf",
   "rp": "https://github.com/Breezyslasher/VitaSurf/releases/tag/Alpha-0.0.5",
@@ -23,8 +23,8 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/Breezyslasher/VitaSurf/releases/download/Alpha-0.0.5/VitaSurf.Alpha-0.0.5.vpk",
-      "sz": 14207329,
+      "u": "https://github.com/Breezyslasher/VitaSurf/releases/download/Alpha-0.0.6/VitaSurf.Alpha-0.0.6.vpk",
+      "sz": 15217303,
       "rec": true
     },
     {

@@ -13,9 +13,9 @@
   ],
   "req": "- The game's data files are not included. You need your own copy of the Xbox 360 version. The script in this repository makes the game data from it, see Installing (https://github.com/creeperhat4-del/bejeweled3-xbox360ver-vita-port/blob/main/README.md#installing).\n- kubridge.skprx\n- Updating from 1.0.0: install the new VPK over the old one. Your saves and the game data in ux0:data/bejeweled3/ stay; nothing else to copy.\n- is a platinum trophy. This needs the NoTrpDrm plugin, see [Trophies](#trophies).\n- A PS Vita or PS TV on HENkaku/Ensō.\n- kubridge (https://github.com/bythos14/kubridge), the stock release, loaded as a kernel plugin.\n- libshacccg.suprx at ur0:data/libshacccg.suprx. The port uses it once, on the first launch, to prepare the game's\n- About 300 MB of free space on ux0:.\n- To make the game data: a Linux PC with Python 3 (with NumPy and Pillow), ffmpeg and rsvg-convert (from librsvg).\n- Make the game data from your own copy of the game on a Linux PC:\n- Copy the folder release/bejeweled3/ to ux0:data/ on the Vita. Never share it: it is made from your copy of the",
   "st": "Archive",
-  "v": "1.1.0",
-  "vd": "2026-12-21",
-  "sz": 37450007,
+  "v": "1.2.0",
+  "vd": "2026-12-22",
+  "sz": 37633250,
   "ic": "https://archive.org/download/psvitaalive-bejeweled3-xbox360ver-vita-port-bjwl00003/icon0.png",
   "ss": [
     "https://archive.org/download/psvitaalive-bejeweled3-xbox360ver-vita-port-bjwl00003/shot_01.png",
@@ -37,7 +37,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-bejeweled3-xbox360ver-vita-port-bjwl00003/bejeweled3-xbox360ver-vita-port%20v1.1.0.vpk",
+      "u": "https://github.com/creeperhat4-del/bejeweled3-xbox360ver-vita-port/releases/download/v1.2.0/bejeweled3.vpk",
       "rec": true
     }
   ]

@@ -11,17 +11,17 @@
   "sids": [
     "sports"
   ],
-  "v": "1.0",
-  "vd": "2026-12-21",
+  "v": "1.0.1",
+  "vd": "2026-12-22",
   "req": "- Your own FIFA Street 2 ISO, Europe (ULES-00264) version 1.01, uncompressed, in ux0:data/fifast/ or ux0:pspemu/ISO/\n- libshacccg.suprx in ur0:data/ (extract it with ShaRKBR33D)\n- About 1 GB free on ux0:",
-  "sz": 16618453,
+  "sz": 16623657,
   "st": "Verified",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-fifa-street-2-vita-fifs00264/fifa-street-2-vita%20v1.0.vpk",
-      "sz": 16618453,
+      "u": "https://github.com/vitarchy/fifa-street-2-vita/releases/download/v1.0.1/fifa-street-2-vita-1.0.1.vpk",
+      "sz": 16623657,
       "rec": true
     },
     {
