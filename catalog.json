@@ -254,13 +254,13 @@
     "v": "1.1.0",
     "vd": "2026-12-21",
     "sz": 37450007,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bejeweled3-xbox360ver-vita-port/03d06957fa76a67485336d8f607dc88d83f41105550ff6bae0211f52ab518f94.png",
+    "ic": "https://archive.org/download/psvitaalive-bejeweled3-xbox360ver-vita-port-bjwl00003/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bejeweled3-xbox360ver-vita-port/ebaba60ad696c68746242851c34529858d56aec73c6567df59dcb13640a00ed3.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bejeweled3-xbox360ver-vita-port/312e5ac60bf30b1abd19feb569f0ef2ba4afe6d4ed42e9c09fe90b7be366e380.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bejeweled3-xbox360ver-vita-port/b6f3beb5035150f5daf5af33991a8f4e4a8e02acfeef07d0340e1de955fe3933.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bejeweled3-xbox360ver-vita-port/14b89f15832b989b253d6585734e1be63463f58286aab2aad265067641888e80.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bejeweled3-xbox360ver-vita-port/7aab08edd43f8f715e62565b224c8db96b22821cc010ab682797a2b2b7e9a25b.png"
+      "https://archive.org/download/psvitaalive-bejeweled3-xbox360ver-vita-port-bjwl00003/shot_01.png",
+      "https://archive.org/download/psvitaalive-bejeweled3-xbox360ver-vita-port-bjwl00003/shot_02.png",
+      "https://archive.org/download/psvitaalive-bejeweled3-xbox360ver-vita-port-bjwl00003/shot_03.png",
+      "https://archive.org/download/psvitaalive-bejeweled3-xbox360ver-vita-port-bjwl00003/shot_04.png",
+      "https://archive.org/download/psvitaalive-bejeweled3-xbox360ver-vita-port-bjwl00003/shot_05.png"
     ],
     "sn": "Orbit",
     "si": "gh:1499082045",
@@ -275,7 +275,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/creeperhat4-del/bejeweled3-xbox360ver-vita-port/releases/download/v1.1.0/bejeweled3.vpk",
+        "u": "https://archive.org/download/psvitaalive-bejeweled3-xbox360ver-vita-port-bjwl00003/bejeweled3-xbox360ver-vita-port%20v1.1.0.vpk",
         "rec": true
       }
     ]
@@ -342,7 +342,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/gt5juanpiquer-star/Burnout-3-Takedown-Vita/releases/download/v0.9.5/Burnout3_Takedown_Vita_0.9.5.vpk",
+        "u": "https://archive.org/download/psvitaalive-burnout3-takedown-vita-brnv00003/burnout3-takedown-vita%20v0.9.5.vpk",
         "sz": 20050504,
         "rec": true
       },
@@ -362,11 +362,11 @@
         "u": "https://github.com/gt5juanpiquer-star/Burnout-3-Takedown-Vita/issues"
       }
     ],
-    "ic": "https://raw.githubusercontent.com/gt5juanpiquer-star/Burnout-3-Takedown-Vita/main/src/platform/vita/sce_sys/icon0.png",
+    "ic": "https://archive.org/download/psvitaalive-burnout3-takedown-vita-brnv00003/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/gt5juanpiquer-star/Burnout-3-Takedown-Vita/main/screenshots/carrera_tunel.jpg",
-      "https://raw.githubusercontent.com/gt5juanpiquer-star/Burnout-3-Takedown-Vita/main/screenshots/carrera_montana.jpg",
-      "https://raw.githubusercontent.com/gt5juanpiquer-star/Burnout-3-Takedown-Vita/main/screenshots/pausa.jpg"
+      "https://archive.org/download/psvitaalive-burnout3-takedown-vita-brnv00003/shot_01.jpg",
+      "https://archive.org/download/psvitaalive-burnout3-takedown-vita-brnv00003/shot_02.jpg",
+      "https://archive.org/download/psvitaalive-burnout3-takedown-vita-brnv00003/shot_03.jpg"
     ],
     "rp": "https://github.com/gt5juanpiquer-star/Burnout-3-Takedown-Vita/releases"
   },
@@ -7432,7 +7432,7 @@
       }
     ],
     "apr": true,
-    "ic": "https://raw.githubusercontent.com/greencalxtal/crashwoc-vita/v0.3.1-beta/livearea/icon0.png",
+    "ic": "https://archive.org/download/crash-bandicoot-the-wrath-of-cortex-ps-vita-port/media_16667f4f406bda016e559b39ffc5e674ba147ef0445a45717a78ec331e4ea8ae.png",
     "ss": [
       "https://archive.org/download/crash-bandicoot-the-wrath-of-cortex-ps-vita-port/media_3af5152e8819677adbe76baebba051b20cae77d928bab8b071cb942215cccfac.jpg",
       "https://raw.githubusercontent.com/greencalxtal/crashwoc-vita/v0.3.1-beta/docs/images/snow.jpg",
