@@ -1,0 +1,50 @@
+{
+  "app_id": "anikio",
+  "identifier": "psvitaalive-anikio-anik00001",
+  "source_url": "https://github.com/basitalitech/anikio/releases/download/v1.0.0/Anikio-1.0.0.vpk",
+  "files": {
+    "anikio v1.0.0.vpk": {
+      "size": 13404379,
+      "md5": "3d215925edd2790b8df6bb0a363dbac2",
+      "sha256": "a7b85be18feab22ea259eec6272b4a57418deb29e9d86b008a3ba9043e4e7455"
+    },
+    "icon0.png": {
+      "size": 2405,
+      "md5": "03c510b43ab00ddf35fe9bc8c807ef75",
+      "sha256": "126ca9dcdd573ee08a65b53209d7f7eaed51b73cee33f989cdd52afd4f089d0d"
+    },
+    "shot_01.jpg": {
+      "size": 16893,
+      "md5": "03e0ff3ebc4301dbd62cf873f6ef8a90",
+      "sha256": "75a2511b68da0cb3f8c4b75ba7768976e51e9eaf4072efc7e71a0a044b56d9e5"
+    },
+    "SOURCES.txt": {
+      "size": 635,
+      "md5": "1dc2d1d2dbeb56b3d6f38da088a2b2b9",
+      "sha256": "c14d97d262cb14e630e38967082203a247bc7f0930f182aff5bcfcb5de4f5c85"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/anikio/126ca9dcdd573ee08a65b53209d7f7eaed51b73cee33f989cdd52afd4f089d0d.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/anikio/75a2511b68da0cb3f8c4b75ba7768976e51e9eaf4072efc7e71a0a044b56d9e5.jpg": "shot_01.jpg"
+  },
+  "attempted": [
+    "anikio v1.0.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-22T03:58:39+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "ANIK00001",
+    "name": "Anikio",
+    "search_title": "Anikio",
+    "version": "1.0.0",
+    "repo": "basitalitech/anikio",
+    "tag": "v1.0.0",
+    "asset": "Anikio-1.0.0.vpk",
+    "url": "https://github.com/basitalitech/anikio/releases/download/v1.0.0/Anikio-1.0.0.vpk",
+    "size": 13404379,
+    "sha256": "a7b85be18feab22ea259eec6272b4a57418deb29e9d86b008a3ba9043e4e7455",
+    "creator": "Abdul Basit Ali"
+  }
+}
