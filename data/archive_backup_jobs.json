@@ -148,6 +148,21 @@
       "sha256": "6cf2a9160677004e147d26a570ad6779033303b4d75b54bbffb137a088aa8967",
       "md5": "89ed3b06ff78603909489ba5e86b72fe",
       "reconcile_checks": 0,
+      "retry_uploads": 0,
+      "last_checked_at": "2026-12-22T23:11:53+00:00"
+    },
+    "fifa-street-2-vita": {
+      "version": "1.0.1",
+      "source_url": "https://github.com/vitarchy/fifa-street-2-vita/releases/download/v1.0.1/fifa-street-2-vita-1.0.1.vpk",
+      "archive_identifier": "psvitaalive-fifa-street-2-vita-fifs00264",
+      "filename": "fifa-street-2-vita v1.0.1.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-22T23:12:03+00:00",
+      "size_bytes": 16623657,
+      "title_id": "FIFS00264",
+      "sha256": "76ed9e98eb651e2e74ab3e6388aeecf958db28a4b16566e283f6e79db87a9830",
+      "md5": "8e1712459a8541608a805dff25f3b020",
+      "reconcile_checks": 0,
       "retry_uploads": 0
     }
   },
@@ -463,6 +478,14 @@
       "source_url": "https://github.com/xesf/manhunt-releases/releases/download/v0.14.0/manhunt-v0.14.0-vita.vpk",
       "queued_at": "2026-12-22T23:09:36+00:00",
       "last_deferred_at": "2026-12-22T23:09:36+00:00",
+      "last_status": "VERIFYING"
+    },
+    {
+      "app_id": "punisher-vita",
+      "version": "0.3.2",
+      "source_url": "https://github.com/HenryKun55/punisher-vita/releases/download/v0.3.2/punisher.vpk",
+      "queued_at": "2026-12-22T23:11:53+00:00",
+      "last_deferred_at": "2026-12-22T23:11:53+00:00",
       "last_status": "VERIFYING"
     }
   ]
