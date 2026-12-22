@@ -96,18 +96,6 @@
         "sha256": "56dc5974cb3824e3e57a9db53d5617a1fa520b96dcd5aff050df738a48e3c65c"
       },
       "created_at": "2026-12-22T03:42:05+00:00"
-    },
-    "6f40d46647944cd8628a83026a7a39e65f5396b616db73d49530577a2f01c2a3": {
-      "app_id": "coverflow-vita",
-      "identifier": "psvitaalive-coverflow-vita-cfvita001",
-      "filename": "media_aef9b7aaf2ace01649af19ab874c9426ddcbe5dfb59b56844366146725b2971a.png",
-      "source_url": "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/v1.1-ps-vita.png",
-      "info": {
-        "size": 677993,
-        "md5": "9d31aee999d5ba19c0c37e6e21a6fb74",
-        "sha256": "aef9b7aaf2ace01649af19ab874c9426ddcbe5dfb59b56844366146725b2971a"
-      },
-      "created_at": "2026-12-22T03:42:17+00:00"
     }
   },
   "completed": {
@@ -310,6 +298,14 @@
       "source_url": "https://raw.githubusercontent.com/greencalxtal/crashwoc-vita/v0.3.1-beta/livearea/icon0.png",
       "sha256": "16667f4f406bda016e559b39ffc5e674ba147ef0445a45717a78ec331e4ea8ae",
       "completed_at": "2026-12-22T03:42:03+00:00"
+    },
+    "6f40d46647944cd8628a83026a7a39e65f5396b616db73d49530577a2f01c2a3": {
+      "app_id": "coverflow-vita",
+      "identifier": "psvitaalive-coverflow-vita-cfvita001",
+      "filename": "media_aef9b7aaf2ace01649af19ab874c9426ddcbe5dfb59b56844366146725b2971a.png",
+      "source_url": "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/v1.1-ps-vita.png",
+      "sha256": "aef9b7aaf2ace01649af19ab874c9426ddcbe5dfb59b56844366146725b2971a",
+      "completed_at": "2026-12-22T04:01:37+00:00"
     }
   }
 }
