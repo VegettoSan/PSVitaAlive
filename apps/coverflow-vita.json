@@ -3,7 +3,7 @@
   "tid": "CFVITA001",
   "n": "CoverFlow Vita",
   "d": "The coolest thing on your PS Vita: a cover flow launcher and all-in-one hub, your whole library as real 3D cases with covers downloaded on the Vita.",
-  "ld": "CoverFlow Vita turns your whole library into real 3D cases: PS Vita, PSP, PS1, PS2, PS3, DS, 3DS, Game Boy, SNES, N64, homebrew and more, each in the case it came in, with its cover downloaded right on your Vita. Open a case and the lid swings back to show the game card, UMD, disc or cartridge inside.\n\nIt's an all-in-one hub too: games start straight in RetroArch, Adrenaline, DSVita and other emulators; a file manager copies, moves and deletes files, installs VPKs and runs an FTP server; and you can make it yours with 14 backgrounds, 12 UI colours, 8 sound styles, ambient music stations or your own MP3s.\n\nTwo interfaces: Liquid Glass, made for your finger, and Crossbar, like the PS3's menus. Nine flow styles, Performance / Balanced / Battery Saver, tooltips for new users, 21 languages, 60 fps. And something hidden in the Apps tab.\n\nFree forever. Made by SwaggHeavyy.",
+  "ld": "CoverFlow Vita turns your whole library into real 3D cases: PS Vita, PSP, PS1, PS2, PS3, DS, 3DS, Game Boy, SNES, N64, homebrew and more, each in the case it came in, with its cover downloaded right on your Vita. Open a case and the lid swings back to show the game card, UMD, disc or cartridge inside.\n\nLauncher Mode replaces the LiveArea: games start straight from CoverFlow Vita with no LiveArea pages in between, the PS button brings you back (or opens a quick menu with Wi-Fi, Bluetooth, brightness, music and your battery when you hold it), and it has its own lock screen. It starts in about a second.\n\nIt's an all-in-one hub too: games start straight in RetroArch, Adrenaline, DSVita and other emulators; a built-in web browser; a file manager copies, moves and deletes files, installs VPKs and runs an FTP server; and you can make it yours with 14 backgrounds, 12 UI colours, 8 sound styles, ambient music stations or your own MP3s.\n\nTwo interfaces: Liquid Glass, made for your finger, and Crossbar, like the PS3's menus. Nine flow styles, Performance / Balanced / Battery Saver, tooltips for new users, 21 languages, 60 fps. And something hidden in the Apps tab.\n\nFree forever. Made by SwaggHeavyy.",
   "aids": [
     "swaggheavyy"
   ],
@@ -14,7 +14,7 @@
   ],
   "v": "1.1",
   "vd": "2026-12-21",
-  "req": "A homebrew-enabled PS Vita or PS TV (HENkaku / Enso) with libshacccg.suprx installed (ShaRKF00D). Wi-Fi to download covers.",
+  "req": "A homebrew-enabled PS Vita or PS TV (HENkaku / Enso). Nothing else: since 1.1 no shader compiler (libshacccg.suprx) is needed. Wi-Fi to download covers.",
   "sz": 12821303,
   "st": "Verified",
   "l": [
@@ -38,14 +38,14 @@
   ],
   "ic": "https://archive.org/download/psvitaalive-coverflow-vita-cfvita001/icon0.png",
   "ss": [
-    "https://archive.org/download/psvitaalive-coverflow-vita-cfvita001/shot_01.png",
-    "https://archive.org/download/psvitaalive-coverflow-vita-cfvita001/shot_02.png",
-    "https://archive.org/download/psvitaalive-coverflow-vita-cfvita001/shot_03.png",
-    "https://archive.org/download/psvitaalive-coverflow-vita-cfvita001/shot_04.png",
-    "https://archive.org/download/psvitaalive-coverflow-vita-cfvita001/shot_05.png"
+    "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/v1.1-ps-vita.png",
+    "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/v1.1-quick-menu.png",
+    "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/v1.1-3ds.png",
+    "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/v1.1-psp.png",
+    "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/v1.1-settings.png"
   ],
   "sn": "GitHub",
   "su": "https://github.com/Swaggheavyy/CoverFlowVita",
   "rp": "https://github.com/Swaggheavyy/CoverFlowVita/releases/tag/v1.0",
-  "cl": "First release: real 3D cases for every console, covers downloaded on the Vita, Liquid Glass and Crossbar interfaces, a file manager with VPK installs and FTP, backgrounds, colours, sound styles and music, 21 languages."
+  "cl": "1.1: Launcher Mode replaces the LiveArea (games start straight from CoverFlow Vita, the PS button brings you back); starts in about a second; a quick menu on the PS button (Wi-Fi, Bluetooth, brightness, music, battery); its own lock screen; a built-in web browser and web search; a battery ring in the top bar; tooltips that point at what they mean; NEW stickers on what's new; libshacccg.suprx no longer needed."
 }
