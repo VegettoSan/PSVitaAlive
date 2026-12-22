@@ -1,0 +1,50 @@
+{
+  "id": "burnout3-takedown-vita",
+  "tid": "BRNV00003",
+  "n": "Burnout 3: Takedown",
+  "d": "Unofficial PS Vita port of Burnout 3: Takedown (Xbox PAL), built from a decompilation.",
+  "ld": "An unofficial PS Vita port of Burnout 3: Takedown (Xbox PAL), built from a decompilation of the game, with its own renderer written for the Vita GPU. Races run at a steady 30 fps in Fidelity mode (4x MSAA, anisotropic filtering, more particles) or close to 50 fps on average in Performance mode. A GRAPHICS OPTIONS menu offers Fidelity, Performance and Custom settings (MSAA, fps cap, bloom, motion blur, detail, shadows, particles, 4:3). Right-stick orbit camera, digital manual and trophies included. No game data is included: you need your own PAL Xbox ISO (Europe En,Es,Nl,Sv edition) copied to ux0:data/burnout3/, with the XMV videos converted to MP4 (see the README). No Xbox Live.",
+  "aids": [
+    "gt5juanpiquer-star"
+  ],
+  "cid": "ports",
+  "sids": [
+    "racing"
+  ],
+  "v": "0.9.5",
+  "vd": "2026-12-21",
+  "req": "- Your own PAL Xbox ISO of Burnout 3: Takedown, Europe (En,Es,Nl,Sv) edition (default.xbe SHA-1 0c1a7e6fa5b8ab75178c428cbe3443903715836d)\n- default.xbe, Data, Graphics, Sound, ovid, pveh and tracks copied to ux0:data/burnout3/, with the XMV videos converted to MP4 (steps in the README)\n- About 4 GB free on ux0:\n- Optional: libshacccg.suprx (shaders come precompiled; only used if one is missing)",
+  "sz": 20050504,
+  "st": "Verified",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/gt5juanpiquer-star/Burnout-3-Takedown-Vita/releases/download/v0.9.5/Burnout3_Takedown_Vita_0.9.5.vpk",
+      "sz": 20050504,
+      "rec": true
+    },
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/gt5juanpiquer-star/Burnout-3-Takedown-Vita"
+    },
+    {
+      "t": "Documentation",
+      "n": "Installation and requirements",
+      "u": "https://github.com/gt5juanpiquer-star/Burnout-3-Takedown-Vita#english"
+    },
+    {
+      "t": "Issues",
+      "n": "Issues",
+      "u": "https://github.com/gt5juanpiquer-star/Burnout-3-Takedown-Vita/issues"
+    }
+  ],
+  "ic": "https://raw.githubusercontent.com/gt5juanpiquer-star/Burnout-3-Takedown-Vita/main/src/platform/vita/sce_sys/icon0.png",
+  "ss": [
+    "https://raw.githubusercontent.com/gt5juanpiquer-star/Burnout-3-Takedown-Vita/main/screenshots/carrera_tunel.jpg",
+    "https://raw.githubusercontent.com/gt5juanpiquer-star/Burnout-3-Takedown-Vita/main/screenshots/carrera_montana.jpg",
+    "https://raw.githubusercontent.com/gt5juanpiquer-star/Burnout-3-Takedown-Vita/main/screenshots/pausa.jpg"
+  ],
+  "rp": "https://github.com/gt5juanpiquer-star/Burnout-3-Takedown-Vita/releases"
+}
