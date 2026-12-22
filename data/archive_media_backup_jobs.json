@@ -49,18 +49,6 @@
       },
       "created_at": "2026-12-21T12:17:21+00:00"
     },
-    "a6610ef489773328854200be96afd71a74d340eec887ac9cd4d393f44b3a313e": {
-      "app_id": "valdis-story-psvita",
-      "identifier": "valdis-story-psvita",
-      "filename": "media_8e266fe58b1de7a70bbc17614f0ff2047d17862f66d93522cf57ae52759d709b.png",
-      "source_url": "https://raw.githubusercontent.com/Botarguirix/ValdisStoryVita/main/docs/arte/icon0.png",
-      "info": {
-        "size": 10155,
-        "md5": "ccd1a5947f356420556fb4338aa719a3",
-        "sha256": "8e266fe58b1de7a70bbc17614f0ff2047d17862f66d93522cf57ae52759d709b"
-      },
-      "created_at": "2026-12-21T22:47:28+00:00"
-    },
     "3cee9592e6b4cbcf4aaaf694d9130a2312dcd1862df143f370eb295c1580c4dc": {
       "app_id": "retrovault-vita",
       "identifier": "psvitaalive-retrovault-vita",
@@ -314,6 +302,14 @@
       "source_url": "https://raw.githubusercontent.com/Humpelfunftel/RetroVault-Vita/main/release-media/v2.18/06-community.png",
       "sha256": "18747402380817d1a21041c1108f611a291d89a6e050d88d96af168d1415a927",
       "completed_at": "2026-12-22T10:52:50+00:00"
+    },
+    "a6610ef489773328854200be96afd71a74d340eec887ac9cd4d393f44b3a313e": {
+      "app_id": "valdis-story-psvita",
+      "identifier": "valdis-story-psvita",
+      "filename": "media_8e266fe58b1de7a70bbc17614f0ff2047d17862f66d93522cf57ae52759d709b.png",
+      "source_url": "https://raw.githubusercontent.com/Botarguirix/ValdisStoryVita/main/docs/arte/icon0.png",
+      "sha256": "8e266fe58b1de7a70bbc17614f0ff2047d17862f66d93522cf57ae52759d709b",
+      "completed_at": "2026-12-22T16:50:22+00:00"
     }
   }
 }
