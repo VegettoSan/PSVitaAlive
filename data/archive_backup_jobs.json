@@ -55,9 +55,11 @@
       "title_id": "DHACK0003",
       "sha256": "7504590c428b3e30a23f732c4ec686425fa59b5cae5bb7c8dc9e761fea966d14",
       "md5": "89bd7b9686c38c0fc37075112bbfae26",
-      "reconcile_checks": 0,
+      "reconcile_checks": 1,
       "retry_uploads": 0,
-      "last_checked_at": "2026-12-21T22:59:09+00:00"
+      "last_checked_at": "2026-12-22T02:28:08+00:00",
+      "recovery_status": "VERIFYING",
+      "recovery_detail": "Archive.org VPK public download unavailable"
     }
   },
   "superseded": {
@@ -305,28 +307,20 @@
   },
   "deferred": [
     {
-      "app_id": "kotor",
-      "version": "0.5.5",
-      "source_url": "https://github.com/ScoobyDouche/VitaKotor/releases/download/v0.5.5/KOTOR.vpk",
-      "queued_at": "2026-12-21T22:55:10+00:00",
-      "last_deferred_at": "2026-12-21T22:55:10+00:00",
-      "last_status": "VERIFYING"
-    },
-    {
-      "app_id": "vita-dot-hack-imoq",
-      "version": "0.0.7",
-      "source_url": "https://github.com/Palidino/vita-dot-hack-imoq/releases/download/v0.0.7/Infection.vpk",
-      "queued_at": "2026-12-21T22:59:09+00:00",
-      "last_deferred_at": "2026-12-22T00:16:58+00:00",
-      "last_status": "VERIFYING"
-    },
-    {
       "app_id": "vitatrophy",
       "version": "0.3.0",
       "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
       "queued_at": "2026-12-15T17:26:02+00:00",
       "last_deferred_at": "2026-12-22T02:26:04+00:00",
       "last_status": "WAITING_SOURCE"
+    },
+    {
+      "app_id": "vita-dot-hack-imoq",
+      "version": "0.0.7",
+      "source_url": "https://github.com/Palidino/vita-dot-hack-imoq/releases/download/v0.0.7/Infection.vpk",
+      "queued_at": "2026-12-21T22:59:09+00:00",
+      "last_deferred_at": "2026-12-22T02:28:08+00:00",
+      "last_status": "VERIFYING"
     }
   ]
 }
