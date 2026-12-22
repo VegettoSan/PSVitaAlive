@@ -206,10 +206,60 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/theheroGAC/BrewStoreVita/releases/download/1.09/BrewStoreVita.vpk",
+        "u": "https://archive.org/download/psvitaalive-brewstorevita/brewstorevita%20v1.09.vpk",
         "rec": true
       }
     ]
+  },
+  {
+    "id": "burnout3-takedown-vita",
+    "tid": "BRNV00003",
+    "n": "Burnout 3: Takedown",
+    "d": "Unofficial PS Vita port of Burnout 3: Takedown (Xbox PAL), built from a decompilation.",
+    "ld": "An unofficial PS Vita port of Burnout 3: Takedown (Xbox PAL), built from a decompilation of the game, with its own renderer written for the Vita GPU. Races run at a steady 30 fps in Fidelity mode (4x MSAA, anisotropic filtering, more particles) or close to 50 fps on average in Performance mode. A GRAPHICS OPTIONS menu offers Fidelity, Performance and Custom settings (MSAA, fps cap, bloom, motion blur, detail, shadows, particles, 4:3). Right-stick orbit camera, digital manual and trophies included. No game data is included: you need your own PAL Xbox ISO (Europe En,Es,Nl,Sv edition) copied to ux0:data/burnout3/, with the XMV videos converted to MP4 (see the README). No Xbox Live.",
+    "aids": [
+      "gt5juanpiquer-star"
+    ],
+    "cid": "ports",
+    "sids": [
+      "racing"
+    ],
+    "v": "0.9.5",
+    "vd": "2026-12-21",
+    "req": "- Your own PAL Xbox ISO of Burnout 3: Takedown, Europe (En,Es,Nl,Sv) edition (default.xbe SHA-1 0c1a7e6fa5b8ab75178c428cbe3443903715836d)\n- default.xbe, Data, Graphics, Sound, ovid, pveh and tracks copied to ux0:data/burnout3/, with the XMV videos converted to MP4 (steps in the README)\n- About 4 GB free on ux0:\n- Optional: libshacccg.suprx (shaders come precompiled; only used if one is missing)",
+    "sz": 20050504,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/gt5juanpiquer-star/Burnout-3-Takedown-Vita/releases/download/v0.9.5/Burnout3_Takedown_Vita_0.9.5.vpk",
+        "sz": 20050504,
+        "rec": true
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/gt5juanpiquer-star/Burnout-3-Takedown-Vita"
+      },
+      {
+        "t": "Documentation",
+        "n": "Installation and requirements",
+        "u": "https://github.com/gt5juanpiquer-star/Burnout-3-Takedown-Vita#english"
+      },
+      {
+        "t": "Issues",
+        "n": "Issues",
+        "u": "https://github.com/gt5juanpiquer-star/Burnout-3-Takedown-Vita/issues"
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/gt5juanpiquer-star/Burnout-3-Takedown-Vita/main/src/platform/vita/sce_sys/icon0.png",
+    "ss": [
+      "https://raw.githubusercontent.com/gt5juanpiquer-star/Burnout-3-Takedown-Vita/main/screenshots/carrera_tunel.jpg",
+      "https://raw.githubusercontent.com/gt5juanpiquer-star/Burnout-3-Takedown-Vita/main/screenshots/carrera_montana.jpg",
+      "https://raw.githubusercontent.com/gt5juanpiquer-star/Burnout-3-Takedown-Vita/main/screenshots/pausa.jpg"
+    ],
+    "rp": "https://github.com/gt5juanpiquer-star/Burnout-3-Takedown-Vita/releases"
   },
   {
     "id": "coverflow-vita",
@@ -478,7 +528,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/germanalvarez15/nfsmw-vita/releases/download/1.7.2/nfsmw.vpk",
+        "u": "https://archive.org/download/nfsmw-vita/nfs-most-wanted%20v1.7.2.vpk",
         "sz": 4803080,
         "rec": true
       },
@@ -738,6 +788,64 @@
     "su": "https://github.com/Anezium/MikuPan-PSVita",
     "rp": "https://github.com/Anezium/MikuPan-PSVita/releases/tag/v2.0.0",
     "cl": "v2.0.0 Stable (PZEROEU01, APP_VER=02.00): full MikuPan v1.0.0+ (5a11cd66) parity including flashlight starbursts/halos, ghost glow/trails/fade-out, depth focus, cutscene fade fixes, pond clipping, courtyard rope shadows, enlarged 16:9 mini map, and Original Title Screen option. Fixes Nights 2–4 out-of-bounds and pointer crashes (including Night 4 R023_IKESU and Magatoki animation release), repairs multi-slot EU photo album loading/saving with exported PNGs, and delivers hardware-verified locked 30 FPS at native 960 × 544 across all 5 chapters, rooms, and 20 Battle Mode stages (including the fixed Night 1 mirror). Includes optional Japanese voices/movies + Japanese game text (JapaneseText.bin in the updated data pack), runtime 3D resolution scaling, GPU YUV420p FMVs, gyro aiming, borderless ad0 LiveArea, and native PS Vita auto-updater."
+  },
+  {
+    "id": "psp2xmb",
+    "tid": "PSP2XMB",
+    "n": "psp2xmb",
+    "d": "The XMB as your PS Vita's home screen. A taiHEN plugin for 3.65 Enso.",
+    "ld": "psp2xmb is a taiHEN plugin that turns the LiveArea home screen into a full PS3-style XMB: categories across, your games and apps down, the wave rolling behind it all. It runs inside SceShell itself, so it's always there when you press PS, and Sony's system still runs everything under it.",
+    "aids": [
+      "originalflava"
+    ],
+    "cid": "customization",
+    "sids": [
+      "bubbles",
+      "livearea",
+      "interface"
+    ],
+    "v": "0.4.1",
+    "vd": "2026-12-21",
+    "req": "Tested on PS Vita firmware 3.65 with Enso. If anything goes wrong, hold L while booting to skip plugins. Works nicely with NoLockScreen (ur0:tai/nolockscreen.suprx): wake the Vita and you land straight on the XMB.",
+    "sz": 203644,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Plugin",
+        "n": "psp2xmb.suprx",
+        "u": "https://github.com/originalflava/psp2xmb/releases/download/v0.4.1/psp2xmb.suprx",
+        "sz": 119361,
+        "xp": "ur0:tai/",
+        "sec": "*main",
+        "ln": "ur0:tai/psp2xmb.suprx",
+        "rq": true
+      },
+      {
+        "t": "Plugin",
+        "n": "psp2xmb.rco",
+        "u": "https://github.com/originalflava/psp2xmb/releases/download/v0.4.1/psp2xmb.rco",
+        "sz": 106474,
+        "xp": "ur0:data/psp2xmb/",
+        "sec": "none",
+        "rq": true
+      },
+      {
+        "t": "Data Files",
+        "n": "Icons and Sounds",
+        "u": "https://github.com/originalflava/psp2xmb/releases/download/v0.4.1/psp2xmb-data-v0.4.1.zip",
+        "sz": 67796,
+        "xp": "ur0:data/",
+        "ips": [
+          "psp2xmb/icons",
+          "psp2xmb/sounds"
+        ]
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/originalflava/psp2xmb/0651640d5bcc675ae263fdfc3331206ce6be8f08/22068.png",
+    "ss": [
+      "https://raw.githubusercontent.com/originalflava/psp2xmb/0651640d5bcc675ae263fdfc3331206ce6be8f08/docs/screenshots/xmb_game.png",
+      "https://raw.githubusercontent.com/originalflava/psp2xmb/0651640d5bcc675ae263fdfc3331206ce6be8f08/docs/screenshots/xmb_sunset.png"
+    ]
   },
   {
     "id": "pvita",
@@ -1032,7 +1140,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/xesf/the-x-files-game/releases/download/v0.5.1/xfiles-v0.5.1-vita.vpk",
+        "u": "https://archive.org/download/psvitaalive-the-x-files-game/the-x-files-game%20v0.5.1.vpk",
         "rec": true
       }
     ]
@@ -1230,7 +1338,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/jimbob4000/Vita-Return-to-Launcher/releases/download/v1.3.0/ReturnToLauncher-1.3.0.vpk",
+        "u": "https://archive.org/download/psvitaalive-vita-return-to-launcher/vita-return-to-launcher%20v1.3.0.vpk",
         "rec": true
       }
     ]
@@ -2297,64 +2405,6 @@
         "u": "https://archive.org/download/psvitaalive-mushihimesama-vita/mushihimesama-vita%20v1.12.vpk",
         "rec": true
       }
-    ]
-  },
-  {
-    "id": "psp2xmb",
-    "tid": "PSP2XMB",
-    "n": "psp2xmb",
-    "d": "The XMB as your PS Vita's home screen. A taiHEN plugin for 3.65 Enso.",
-    "ld": "psp2xmb is a taiHEN plugin that turns the LiveArea home screen into a full PS3-style XMB: categories across, your games and apps down, the wave rolling behind it all. It runs inside SceShell itself, so it's always there when you press PS, and Sony's system still runs everything under it.",
-    "aids": [
-      "originalflava"
-    ],
-    "cid": "customization",
-    "sids": [
-      "bubbles",
-      "livearea",
-      "interface"
-    ],
-    "v": "0.3.4",
-    "vd": "2026-12-19",
-    "req": "Tested on PS Vita firmware 3.65 with Enso. If anything goes wrong, hold L while booting to skip plugins. Works nicely with NoLockScreen (ur0:tai/nolockscreen.suprx): wake the Vita and you land straight on the XMB.",
-    "sz": 200292,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Plugin",
-        "n": "psp2xmb.suprx",
-        "u": "https://github.com/originalflava/psp2xmb/releases/download/v0.3.4/psp2xmb.suprx",
-        "sz": 116214,
-        "xp": "ur0:tai/",
-        "sec": "*main",
-        "ln": "ur0:tai/psp2xmb.suprx",
-        "rq": true
-      },
-      {
-        "t": "Plugin",
-        "n": "psp2xmb.rco",
-        "u": "https://github.com/originalflava/psp2xmb/releases/download/v0.3.4/psp2xmb.rco",
-        "sz": 106474,
-        "xp": "ur0:data/psp2xmb/",
-        "sec": "none",
-        "rq": true
-      },
-      {
-        "t": "Data Files",
-        "n": "Icons and Sounds",
-        "u": "https://github.com/originalflava/psp2xmb/releases/download/v0.3.4/psp2xmb-data-v0.3.4.zip",
-        "sz": 67796,
-        "xp": "ur0:data/",
-        "ips": [
-          "psp2xmb/icons",
-          "psp2xmb/sounds"
-        ]
-      }
-    ],
-    "ic": "https://raw.githubusercontent.com/originalflava/psp2xmb/0651640d5bcc675ae263fdfc3331206ce6be8f08/22068.png",
-    "ss": [
-      "https://raw.githubusercontent.com/originalflava/psp2xmb/0651640d5bcc675ae263fdfc3331206ce6be8f08/docs/screenshots/xmb_game.png",
-      "https://raw.githubusercontent.com/originalflava/psp2xmb/0651640d5bcc675ae263fdfc3331206ce6be8f08/docs/screenshots/xmb_sunset.png"
     ]
   },
   {
