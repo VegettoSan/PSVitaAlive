@@ -103,7 +103,8 @@
       "sha256": "64382fd562a7eb1ec377e8ef1adabee03c02c776dfc0650c641641f12a8ac5e7",
       "md5": "d2130a68afc311476894a71ed90f7098",
       "reconcile_checks": 0,
-      "retry_uploads": 0
+      "retry_uploads": 0,
+      "last_checked_at": "2026-12-22T12:16:01+00:00"
     }
   },
   "superseded": {
@@ -389,20 +390,28 @@
       "last_status": "VERIFYING"
     },
     {
-      "app_id": "vitatrophy",
-      "version": "0.3.0",
-      "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
-      "queued_at": "2026-12-15T17:26:02+00:00",
-      "last_deferred_at": "2026-12-22T12:02:37+00:00",
-      "last_status": "WAITING_SOURCE"
-    },
-    {
       "app_id": "amiganexus",
       "version": "1.02",
       "source_url": "https://github.com/theheroGAC/AmigaNexus/releases/download/1.02/AmigaNexus.vpk",
       "queued_at": "2026-12-22T12:14:37+00:00",
       "last_deferred_at": "2026-12-22T12:14:37+00:00",
       "last_status": "VERIFYING"
+    },
+    {
+      "app_id": "nfs-carbon",
+      "version": "0.9.0",
+      "source_url": "https://github.com/Swisha33/NFSCVita/releases/download/v0.9.0/NFSCVita.vpk",
+      "queued_at": "2026-12-22T12:16:01+00:00",
+      "last_deferred_at": "2026-12-22T12:16:01+00:00",
+      "last_status": "VERIFYING"
+    },
+    {
+      "app_id": "vitatrophy",
+      "version": "0.3.0",
+      "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
+      "queued_at": "2026-12-15T17:26:02+00:00",
+      "last_deferred_at": "2026-12-22T12:16:18+00:00",
+      "last_status": "WAITING_SOURCE"
     }
   ]
 }
