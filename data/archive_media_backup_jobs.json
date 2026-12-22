@@ -72,6 +72,18 @@
         "sha256": "acb440bb743807654df40774b820d8528f5da48caf2decaf16f403a2a1663757"
       },
       "created_at": "2026-12-22T06:48:16+00:00"
+    },
+    "042bf9ca763eeda9b63683fb7460e33a6f7221901ce4ff174d3f3a125abf57f4": {
+      "app_id": "retrovault-vita",
+      "identifier": "psvitaalive-retrovault-vita",
+      "filename": "media_18747402380817d1a21041c1108f611a291d89a6e050d88d96af168d1415a927.png",
+      "source_url": "https://raw.githubusercontent.com/Humpelfunftel/RetroVault-Vita/main/release-media/v2.18/06-community.png",
+      "info": {
+        "size": 862138,
+        "md5": "995cf6215ac2b8a7931edc50df7cbe3a",
+        "sha256": "18747402380817d1a21041c1108f611a291d89a6e050d88d96af168d1415a927"
+      },
+      "created_at": "2026-12-22T06:48:21+00:00"
     }
   },
   "completed": {
