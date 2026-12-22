@@ -57,7 +57,7 @@
       "md5": "eead36c1cf41d568a6c7c5e3e57e13b8",
       "reconcile_checks": 0,
       "retry_uploads": 1,
-      "last_checked_at": "2026-12-22T22:37:30+00:00",
+      "last_checked_at": "2026-12-22T22:38:55+00:00",
       "recovery_status": "VERIFYING",
       "recovery_detail": "Identical checkpoint bytes re-uploaded after spaced absence checks"
     },
@@ -367,20 +367,20 @@
       "last_status": "VERIFYING"
     },
     {
-      "app_id": "vitatrophy",
-      "version": "0.3.0",
-      "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
-      "queued_at": "2026-12-15T17:26:02+00:00",
-      "last_deferred_at": "2026-12-22T22:29:05+00:00",
-      "last_status": "WAITING_SOURCE"
-    },
-    {
       "app_id": "j2vita",
       "version": "0.9.3",
       "source_url": "https://github.com/KiddRwxSsj/j2vita/releases/download/v0.9.3/j2vita.vpk",
       "queued_at": "2026-12-22T06:46:20+00:00",
-      "last_deferred_at": "2026-12-22T22:31:46+00:00",
+      "last_deferred_at": "2026-12-22T22:38:55+00:00",
       "last_status": "VERIFYING"
+    },
+    {
+      "app_id": "vitatrophy",
+      "version": "0.3.0",
+      "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
+      "queued_at": "2026-12-15T17:26:02+00:00",
+      "last_deferred_at": "2026-12-22T22:39:03+00:00",
+      "last_status": "WAITING_SOURCE"
     }
   ]
 }
