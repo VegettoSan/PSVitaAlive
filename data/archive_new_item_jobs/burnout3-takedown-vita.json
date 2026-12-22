@@ -1,0 +1,62 @@
+{
+  "app_id": "burnout3-takedown-vita",
+  "identifier": "psvitaalive-burnout3-takedown-vita-brnv00003",
+  "source_url": "https://github.com/gt5juanpiquer-star/Burnout-3-Takedown-Vita/releases/download/v0.9.5/Burnout3_Takedown_Vita_0.9.5.vpk",
+  "files": {
+    "burnout3-takedown-vita v0.9.5.vpk": {
+      "size": 20050504,
+      "md5": "ba2cdf25214cbc6f40c6c02b440200ae",
+      "sha256": "5e8ec5cfed89775ace161957dae09dccfa2cec06cd2c1eceae9618f695ce85d1"
+    },
+    "icon0.png": {
+      "size": 5382,
+      "md5": "d4badcdb0d40dbd94b0ad64af4a13020",
+      "sha256": "1d3d93295902ac2916a9e2c1ad04fc4f5c12feec4bfed6e51814d0b9a00de1ea"
+    },
+    "shot_01.jpg": {
+      "size": 141239,
+      "md5": "ee53ad33a4f62f9f70a968cf93042f2a",
+      "sha256": "cbed29ca0219abde5aaa222e01441a1cacfc8d9a64946ad898eee0b2a70b2b72"
+    },
+    "shot_02.jpg": {
+      "size": 156946,
+      "md5": "03b65130a2c8173b91c17a3b0642e49f",
+      "sha256": "5fed9306747f8b603e09efcf01ed001d5956034dd84572de6c45792875daca55"
+    },
+    "shot_03.jpg": {
+      "size": 140479,
+      "md5": "e8a93630197afe906895e9a4ac35675d",
+      "sha256": "9dbf2a1fa858b131283396127a6ce8780a3b55dff4ec3aaef01d3dc016ed3220"
+    },
+    "SOURCES.txt": {
+      "size": 912,
+      "md5": "d5ecb5a787390ea11360c2c2db39cd58",
+      "sha256": "943adee0318d7fe7cf7d6951caeef82d32fac31b80fcfdc510fe1fa2c97e30da"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/gt5juanpiquer-star/Burnout-3-Takedown-Vita/main/src/platform/vita/sce_sys/icon0.png": "icon0.png",
+    "https://raw.githubusercontent.com/gt5juanpiquer-star/Burnout-3-Takedown-Vita/main/screenshots/carrera_tunel.jpg": "shot_01.jpg",
+    "https://raw.githubusercontent.com/gt5juanpiquer-star/Burnout-3-Takedown-Vita/main/screenshots/carrera_montana.jpg": "shot_02.jpg",
+    "https://raw.githubusercontent.com/gt5juanpiquer-star/Burnout-3-Takedown-Vita/main/screenshots/pausa.jpg": "shot_03.jpg"
+  },
+  "attempted": [
+    "burnout3-takedown-vita v0.9.5.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-22T00:22:07+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "BRNV00003",
+    "name": "Burnout 3: Takedown",
+    "search_title": "Burnout 3  Takedown",
+    "version": "0.9.5",
+    "repo": "gt5juanpiquer-star/Burnout-3-Takedown-Vita",
+    "tag": "v0.9.5",
+    "asset": "Burnout3_Takedown_Vita_0.9.5.vpk",
+    "url": "https://github.com/gt5juanpiquer-star/Burnout-3-Takedown-Vita/releases/download/v0.9.5/Burnout3_Takedown_Vita_0.9.5.vpk",
+    "size": 20050504,
+    "sha256": "5e8ec5cfed89775ace161957dae09dccfa2cec06cd2c1eceae9618f695ce85d1",
+    "creator": "gt5juanpiquer-star"
+  }
+}
