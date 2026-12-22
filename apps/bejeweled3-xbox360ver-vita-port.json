@@ -16,13 +16,13 @@
   "v": "1.1.0",
   "vd": "2026-12-21",
   "sz": 37450007,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bejeweled3-xbox360ver-vita-port/03d06957fa76a67485336d8f607dc88d83f41105550ff6bae0211f52ab518f94.png",
+  "ic": "https://archive.org/download/psvitaalive-bejeweled3-xbox360ver-vita-port-bjwl00003/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bejeweled3-xbox360ver-vita-port/ebaba60ad696c68746242851c34529858d56aec73c6567df59dcb13640a00ed3.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bejeweled3-xbox360ver-vita-port/312e5ac60bf30b1abd19feb569f0ef2ba4afe6d4ed42e9c09fe90b7be366e380.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bejeweled3-xbox360ver-vita-port/b6f3beb5035150f5daf5af33991a8f4e4a8e02acfeef07d0340e1de955fe3933.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bejeweled3-xbox360ver-vita-port/14b89f15832b989b253d6585734e1be63463f58286aab2aad265067641888e80.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bejeweled3-xbox360ver-vita-port/7aab08edd43f8f715e62565b224c8db96b22821cc010ab682797a2b2b7e9a25b.png"
+    "https://archive.org/download/psvitaalive-bejeweled3-xbox360ver-vita-port-bjwl00003/shot_01.png",
+    "https://archive.org/download/psvitaalive-bejeweled3-xbox360ver-vita-port-bjwl00003/shot_02.png",
+    "https://archive.org/download/psvitaalive-bejeweled3-xbox360ver-vita-port-bjwl00003/shot_03.png",
+    "https://archive.org/download/psvitaalive-bejeweled3-xbox360ver-vita-port-bjwl00003/shot_04.png",
+    "https://archive.org/download/psvitaalive-bejeweled3-xbox360ver-vita-port-bjwl00003/shot_05.png"
   ],
   "sn": "Orbit",
   "si": "gh:1499082045",
@@ -37,7 +37,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/creeperhat4-del/bejeweled3-xbox360ver-vita-port/releases/download/v1.1.0/bejeweled3.vpk",
+      "u": "https://archive.org/download/psvitaalive-bejeweled3-xbox360ver-vita-port-bjwl00003/bejeweled3-xbox360ver-vita-port%20v1.1.0.vpk",
       "rec": true
     }
   ]
