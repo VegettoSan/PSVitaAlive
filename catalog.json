@@ -1,5 +1,86 @@
 [
   {
+    "id": "biohazard-vita",
+    "tid": "RESI00001",
+    "n": "Resident Evil",
+    "d": "A PS Vita port of Resident Evil 1 PC based on the Decompilation",
+    "ld": "A PS Vita port of the Resident Evil 1 PC decompilation. It's the 1997 PC game's own code, rebuilt from the decomp with a new platform layer for the Vita: vitaGL for the renderer, sceCtrl and the touch panel for input, SceAudio for sound, ffmpeg and SceAvPlayer for the movies.",
+    "aids": [
+      "kiddrwxssj"
+    ],
+    "cid": "ports",
+    "sids": [
+      "horror"
+    ],
+    "req": "- No game files are included here or in the release. You need your own copy of the PC\n- Then the game files. Copy the folder of your PC install that has Stage1, Movie, Sound and\n- A mod is a folder in ux0:data/RE1/mods/ holding a copy of the parts of the game tree it changes,",
+    "st": "Archive",
+    "v": "1.1.1",
+    "vd": "2026-12-22",
+    "sz": 5854380,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/biohazard-vita/e03739176d4328a1a1f849ad02e5acf9e54ca39c9eeeb2f1a30903ff916b03f9.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/biohazard-vita/319b02bff846bbfded1728e4aab3fed3551bdb501012899db26610a6f1056100.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/biohazard-vita/b5076179ab9d300a61b603d5d4202e705c643d52db963863df1301edfacd640f.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1424449020",
+    "su": "https://github.com/KiddRwxSsj/biohazard-vita",
+    "rp": "https://github.com/KiddRwxSsj/biohazard-vita/releases/tag/1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/KiddRwxSsj/biohazard-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/KiddRwxSsj/biohazard-vita/releases/download/1.1.1/biohazard-vita.1.1.1.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "j2vita",
+    "tid": "JTVA00001",
+    "n": "J2Vita",
+    "d": "Play your old Java ME (J2ME) phone games on the PS Vita.",
+    "ld": "Play your old Java ME (J2ME) phone games on the PS Vita.",
+    "aids": [
+      "kiddrwxssj"
+    ],
+    "cid": "emulators",
+    "sids": [
+      "java-me"
+    ],
+    "req": "- need a Vita on HENkaku/Ensō and libshacccg.suprx, which most homebrew already needs (install it\n- Copy your .jar files to ux0:data/j2vita/games/. Subfolders work too, and .zip files\n- you need either a PSP with version 1.5 firmware, or a PSP with custom firmware,",
+    "st": "Archive",
+    "v": "0.9.3",
+    "vd": "2026-12-22",
+    "sz": 38434414,
+    "ic": "https://archive.org/download/psvitaalive-j2vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-j2vita/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1439949090",
+    "su": "https://github.com/KiddRwxSsj/j2vita",
+    "rp": "https://github.com/KiddRwxSsj/j2vita/releases/tag/v0.9.2",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/KiddRwxSsj/j2vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/KiddRwxSsj/j2vita/releases/download/v0.9.3/j2vita.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "touhou12-3vita-hisoutensoku",
     "tid": "THSV12302",
     "n": "Touhou12.3Vita Hisoutensoku",
@@ -15,17 +96,17 @@
       "strategy",
       "source-port"
     ],
-    "v": "0.3.2-beta",
+    "v": "0.3.3-beta",
     "vd": "2026-12-22",
     "req": "- Verify your shader compiler is at ur0:data/libshacccg.suprx (ur0:, not ux0:).\n- Create ux0:data/touhou123vita/ and copy the four required files from your lawful game installation directly into it. Do not put them in an extra subfolder or ZIP archive.",
-    "sz": 26081252,
+    "sz": 26081682,
     "st": "Verified",
     "l": [
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Botarguirix/Touhou123Vita/releases/download/v0.3.2-beta/Touhou123Vita-beta-0.3.2.vpk",
-        "sz": 26081252,
+        "u": "https://github.com/Botarguirix/Touhou123Vita/releases/download/v0.3.3-beta/Touhou123Vita-beta-0.3.3.vpk",
+        "sz": 26081682,
         "rec": true
       },
       {
@@ -407,47 +488,6 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-bejeweled3-xbox360ver-vita-port-bjwl00003/bejeweled3-xbox360ver-vita-port%20v1.1.0.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
-    "id": "biohazard-vita",
-    "tid": "RESI00001",
-    "n": "Resident Evil",
-    "d": "A PS Vita port of Resident Evil 1 PC based on the Decompilation",
-    "ld": "A PS Vita port of the Resident Evil 1 PC decompilation. It's the 1997 PC game's own code, rebuilt from the decomp with a new platform layer for the Vita: vitaGL for the renderer, sceCtrl and the touch panel for input, SceAudio for sound, ffmpeg and SceAvPlayer for the movies.",
-    "aids": [
-      "kiddrwxssj"
-    ],
-    "cid": "ports",
-    "sids": [
-      "horror"
-    ],
-    "req": "- No game files are included here or in the release. You need your own copy of the PC\n- Then the game files. Copy the folder of your PC install that has Stage1, Movie, Sound and\n- A mod is a folder in ux0:data/RE1/mods/ holding a copy of the parts of the game tree it changes,",
-    "st": "Archive",
-    "v": "1.1",
-    "vd": "2026-12-21",
-    "sz": 5856372,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/biohazard-vita/e03739176d4328a1a1f849ad02e5acf9e54ca39c9eeeb2f1a30903ff916b03f9.png",
-    "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/biohazard-vita/319b02bff846bbfded1728e4aab3fed3551bdb501012899db26610a6f1056100.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/biohazard-vita/b5076179ab9d300a61b603d5d4202e705c643d52db963863df1301edfacd640f.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1424449020",
-    "su": "https://github.com/KiddRwxSsj/biohazard-vita",
-    "rp": "https://github.com/KiddRwxSsj/biohazard-vita/releases/tag/1.0",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/KiddRwxSsj/biohazard-vita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://github.com/KiddRwxSsj/biohazard-vita/releases/download/1.1/biohazard-vita.1.1.vpk",
         "rec": true
       }
     ]
@@ -7840,7 +7880,7 @@
     "ic": "https://raw.githubusercontent.com/Botarguirix/ValdisStoryVita/main/docs/arte/icon0.png",
     "ss": [
       "https://raw.githubusercontent.com/Botarguirix/ValdisStoryVita/main/docs/arte/image-1796183200178.jpg",
-      "https://raw.githubusercontent.com/Botarguirix/ValdisStoryVita/main/docs/arte/image-1796183133216.jpg",
+      "https://archive.org/download/valdis-story-psvita/media_185697eb72ca75e8de833a0daef7baf97a6193831c836d7698872eabe7fdeea6.jpg",
       "https://raw.githubusercontent.com/Botarguirix/ValdisStoryVita/main/docs/arte/bg.png",
       "https://raw.githubusercontent.com/Botarguirix/ValdisStoryVita/main/docs/arte/image-1796183147896.jpg",
       "https://archive.org/download/valdis-story-psvita/media_4d832e368dde49a78326e83403230259adc713841c85e078e65e58aa1e9d4b05.jpg"
@@ -20090,46 +20130,6 @@
       "https://archive.org/download/insurgency-vita/shot0.png",
       "https://archive.org/download/insurgency-vita/shot1.png",
       "https://archive.org/download/insurgency-vita/shot2.png"
-    ]
-  },
-  {
-    "id": "j2vita",
-    "tid": "JTVA00001",
-    "n": "J2Vita",
-    "d": "Play your old Java ME (J2ME) phone games on the PS Vita.",
-    "ld": "Play your old Java ME (J2ME) phone games on the PS Vita.",
-    "aids": [
-      "kiddrwxssj"
-    ],
-    "cid": "emulators",
-    "sids": [
-      "java-me"
-    ],
-    "req": "- need a Vita on HENkaku/Ensō and libshacccg.suprx, which most homebrew already needs (install it\n- Copy your .jar files to ux0:data/j2vita/games/. Subfolders work too, and .zip files\n- you need either a PSP with version 1.5 firmware, or a PSP with custom firmware,",
-    "st": "Archive",
-    "v": "0.9.2",
-    "vd": "2026-11-04",
-    "sz": 38416280,
-    "ic": "https://archive.org/download/psvitaalive-j2vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-j2vita/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1439949090",
-    "su": "https://github.com/KiddRwxSsj/j2vita",
-    "rp": "https://github.com/KiddRwxSsj/j2vita/releases/tag/v0.9.2",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/KiddRwxSsj/j2vita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-j2vita/j2vita%20v0.9.2.vpk",
-        "rec": true
-      }
     ]
   },
   {
