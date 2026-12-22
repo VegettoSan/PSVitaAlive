@@ -382,14 +382,6 @@
       "last_status": "VERIFYING"
     },
     {
-      "app_id": "vitatrophy",
-      "version": "0.3.0",
-      "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
-      "queued_at": "2026-12-15T17:26:02+00:00",
-      "last_deferred_at": "2026-12-22T19:18:11+00:00",
-      "last_status": "WAITING_SOURCE"
-    },
-    {
       "app_id": "area-play",
       "version": "1.3",
       "source_url": "https://github.com/NexArea-Official/AreaPlay/releases/download/V1.3/AreaPlay.vpk",
@@ -412,6 +404,14 @@
       "queued_at": "2026-12-22T06:46:20+00:00",
       "last_deferred_at": "2026-12-22T19:26:47+00:00",
       "last_status": "VERIFYING"
+    },
+    {
+      "app_id": "vitatrophy",
+      "version": "0.3.0",
+      "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
+      "queued_at": "2026-12-15T17:26:02+00:00",
+      "last_deferred_at": "2026-12-22T19:39:33+00:00",
+      "last_status": "WAITING_SOURCE"
     }
   ]
 }
