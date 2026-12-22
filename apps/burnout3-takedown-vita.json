@@ -20,7 +20,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/gt5juanpiquer-star/Burnout-3-Takedown-Vita/releases/download/v0.9.5/Burnout3_Takedown_Vita_0.9.5.vpk",
+      "u": "https://archive.org/download/psvitaalive-burnout3-takedown-vita-brnv00003/burnout3-takedown-vita%20v0.9.5.vpk",
       "sz": 20050504,
       "rec": true
     },
@@ -40,11 +40,11 @@
       "u": "https://github.com/gt5juanpiquer-star/Burnout-3-Takedown-Vita/issues"
     }
   ],
-  "ic": "https://raw.githubusercontent.com/gt5juanpiquer-star/Burnout-3-Takedown-Vita/main/src/platform/vita/sce_sys/icon0.png",
+  "ic": "https://archive.org/download/psvitaalive-burnout3-takedown-vita-brnv00003/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/gt5juanpiquer-star/Burnout-3-Takedown-Vita/main/screenshots/carrera_tunel.jpg",
-    "https://raw.githubusercontent.com/gt5juanpiquer-star/Burnout-3-Takedown-Vita/main/screenshots/carrera_montana.jpg",
-    "https://raw.githubusercontent.com/gt5juanpiquer-star/Burnout-3-Takedown-Vita/main/screenshots/pausa.jpg"
+    "https://archive.org/download/psvitaalive-burnout3-takedown-vita-brnv00003/shot_01.jpg",
+    "https://archive.org/download/psvitaalive-burnout3-takedown-vita-brnv00003/shot_02.jpg",
+    "https://archive.org/download/psvitaalive-burnout3-takedown-vita-brnv00003/shot_03.jpg"
   ],
   "rp": "https://github.com/gt5juanpiquer-star/Burnout-3-Takedown-Vita/releases"
 }
