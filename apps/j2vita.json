@@ -13,9 +13,9 @@
   ],
   "req": "- need a Vita on HENkaku/Ensō and libshacccg.suprx, which most homebrew already needs (install it\n- Copy your .jar files to ux0:data/j2vita/games/. Subfolders work too, and .zip files\n- you need either a PSP with version 1.5 firmware, or a PSP with custom firmware,",
   "st": "Archive",
-  "v": "0.9.2",
-  "vd": "2026-11-04",
-  "sz": 38416280,
+  "v": "0.9.3",
+  "vd": "2026-12-22",
+  "sz": 38434414,
   "ic": "https://archive.org/download/psvitaalive-j2vita/icon0.png",
   "ss": [
     "https://archive.org/download/psvitaalive-j2vita/shot_01.png"
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-j2vita/j2vita%20v0.9.2.vpk",
+      "u": "https://github.com/KiddRwxSsj/j2vita/releases/download/v0.9.3/j2vita.vpk",
       "rec": true
     }
   ]
