@@ -55,26 +55,11 @@
       "title_id": "JTVA00001",
       "sha256": "2a6a6918a6a7bbdc786e31333879759bdfda8a6d9efcbbbf2cdf015f16222ca2",
       "md5": "eead36c1cf41d568a6c7c5e3e57e13b8",
-      "reconcile_checks": 1,
+      "reconcile_checks": 2,
       "retry_uploads": 0,
-      "last_checked_at": "2026-12-22T10:50:54+00:00",
+      "last_checked_at": "2026-12-22T19:26:47+00:00",
       "recovery_status": "VERIFYING",
       "recovery_detail": "Archive.org VPK public download unavailable"
-    },
-    "modernflow": {
-      "version": "0.6.2",
-      "source_url": "https://github.com/Eurycake/Modernflow/releases/download/v0.6.2/modernflow_v0.6.2.vpk",
-      "archive_identifier": "psvitaalive-modernflow",
-      "filename": "modernflow v0.6.2.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-22T12:01:07+00:00",
-      "size_bytes": 14651951,
-      "title_id": "MODFLWC01",
-      "sha256": "b64aff3934dff03e1ff508ff1488638956c9f48cc88904481aae483b05b5c018",
-      "md5": "6f7bcd12b1975d863613e6c09c0b0151",
-      "reconcile_checks": 0,
-      "retry_uploads": 0,
-      "last_checked_at": "2026-12-22T12:02:20+00:00"
     },
     "amiganexus": {
       "version": "1.02",
@@ -419,14 +404,6 @@
   },
   "deferred": [
     {
-      "app_id": "j2vita",
-      "version": "0.9.3",
-      "source_url": "https://github.com/KiddRwxSsj/j2vita/releases/download/v0.9.3/j2vita.vpk",
-      "queued_at": "2026-12-22T06:46:20+00:00",
-      "last_deferred_at": "2026-12-22T16:47:43+00:00",
-      "last_status": "BATCH_INTERRUPTED"
-    },
-    {
       "app_id": "modernflow",
       "version": "0.6.2",
       "source_url": "https://github.com/Eurycake/Modernflow/releases/download/v0.6.2/modernflow_v0.6.2.vpk",
@@ -459,22 +436,6 @@
       "last_status": "UPLOAD_RESULT_UNCERTAIN"
     },
     {
-      "app_id": "touhou12-3vita-hisoutensoku",
-      "version": "0.3.4-beta",
-      "source_url": "https://github.com/Botarguirix/Touhou123Vita/releases/download/v0.3.4-beta/Touhou123Vita-beta-0.3.4.vpk",
-      "queued_at": "2026-12-22T16:47:43+00:00",
-      "last_deferred_at": "2026-12-22T16:47:43+00:00",
-      "last_status": "BATCH_INTERRUPTED"
-    },
-    {
-      "app_id": "fear-and-hunger",
-      "version": "0.8.5",
-      "source_url": "https://github.com/sweetpalma/fear-and-hunger-vita/releases/download/v0.8.5/funger.vpk",
-      "queued_at": "2026-12-22T16:47:43+00:00",
-      "last_deferred_at": "2026-12-22T16:47:43+00:00",
-      "last_status": "BATCH_INTERRUPTED"
-    },
-    {
       "app_id": "vitatrophy",
       "version": "0.3.0",
       "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
@@ -496,6 +457,14 @@
       "source_url": "https://github.com/devwithzachary/LinuxOnVita/releases/download/2.1.0/LinuxOnVita.vpk",
       "queued_at": "2026-12-22T16:47:43+00:00",
       "last_deferred_at": "2026-12-22T19:24:34+00:00",
+      "last_status": "VERIFYING"
+    },
+    {
+      "app_id": "j2vita",
+      "version": "0.9.3",
+      "source_url": "https://github.com/KiddRwxSsj/j2vita/releases/download/v0.9.3/j2vita.vpk",
+      "queued_at": "2026-12-22T06:46:20+00:00",
+      "last_deferred_at": "2026-12-22T19:26:47+00:00",
       "last_status": "VERIFYING"
     }
   ]
