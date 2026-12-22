@@ -1,0 +1,32 @@
+{
+  "id": "vita-gb-3d",
+  "tid": "VTGB00001",
+  "n": "Vita-GB-3D",
+  "d": "Real-time 60 FPS 3D voxel Game Boy (.gb) emulator for PS Vita with gyroscope tilt, 10 palettes, rewind, and save states.",
+  "ld": "Vita-GB 3D transforms classic Game Boy (.gb) games into tilted, real-time 60 FPS 3D voxel dioramas on physical PS Vita hardware. Powered by Peanut-GB and vitaGL, it features an 8x8 spatial mesh cache, PS Vita gyroscope parallax, 10 color palettes, 2 backdrop modes (Pure Black Diorama / 3D Handheld), 3 save state slots, automatic battery .sav persistence, smooth rewind (Hold L), 3x fast-forward (Hold R), and stereo audio. Requires libshacccg.suprx. Place ROMs in ux0:data/peanutgb/roms/.",
+  "aids": [
+    "blobhead89"
+  ],
+  "cid": "emulators",
+  "sids": [
+    "game-boy"
+  ],
+  "v": "1.0.0",
+  "vd": "2026-12-22",
+  "req": "1.libshacccg.suprx\n 2.Legally dumped Game Boy (.gb) or Game Boy Color (.gbc) ROM files placed in ux0:data/peanutgb/roms/",
+  "sz": 1426063,
+  "st": "Verified",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/Blobhead89/Vita-GB-3D/releases/download/v1.0/Vita-GB-3D_v1.0.vpk",
+      "sz": 1426063,
+      "rec": true
+    }
+  ],
+  "ic": "https://raw.githubusercontent.com/Blobhead89/Vita-GB-3D/main/icon0.png",
+  "ss": [
+    "https://raw.githubusercontent.com/Blobhead89/Vita-GB-3D/main/2026-12-22-162631.png"
+  ]
+}
