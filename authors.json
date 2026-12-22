@@ -1208,6 +1208,20 @@
     "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
   },
   {
+    "id": "azrunrce",
+    "n": "AzRunRCE",
+    "b": "Developer",
+    "av": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/AzRunRCE"
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "aztorius",
     "n": "Aztorius",
     "av": "https://github.com/Aztorius.png",
@@ -1431,6 +1445,21 @@
       }
     ],
     "ic": "https://github.com/blastrock.png"
+  },
+  {
+    "id": "blobhead89",
+    "n": "Blobhead89",
+    "av": "https://avatars.githubusercontent.com/u/370401374?v=4",
+    "b": "Developer",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Blobhead89",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
   },
   {
     "id": "bmk-studio",

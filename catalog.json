@@ -148,7 +148,7 @@
     "tid": "ARPL00001",
     "n": "Area Play",
     "d": "A new, modern interface for your Vita: PS Vita, PSP, PS1, homebrews, ports and many more systems in one launcher, customized your way.",
-    "ld": "A new, modern interface for your PS Vita. Area Play brings every system together in one launcher: PS Vita, PSP, PS1, homebrews, ports and many more, whichever ones you choose. Covers and backgrounds are downloaded for you.\n\nMake it yours: pick how your library looks (carousel, grid, list or catalogue), and customize themes, colours, wallpapers and your systems to your taste.\n\nArea Play is an app you launch from its bubble, not a LiveArea replacement.\n\n- Retro games launched directly with RetroArch, Emu4Vita++ or standalone emulators (DaedalusX64, Flycast, DSVita, Azahar, EasyRPG).\n- Automatic covers and backgrounds, preferred region, other versions to choose from.\n- Favourites, collections, recently played, instant search, rename games.\n- Saves: copies of PSP, PS1, PS Vita and RetroArch saves, one-press restore, automatic copy after each game.\n- Storage view, quick menu, Wi-Fi transfer from a PC, updates from inside the app.\n- Touch screen and buttons; English and French.\n\nNo games, BIOS or emulators are included.\nDesigned, drawn and tested by its author on a real PS Vita, developed with the help of an AI. Free, noncommercial licence (PolyForm Noncommercial 1.0.0).",
+    "ld": "A new, modern interface for your PS Vita. Area Play brings every system together in one launcher: PS Vita, PSP, PS1, homebrews, ports and many more, whichever ones you choose. Covers and backgrounds are downloaded for you.\n\nMake it yours: pick how your library looks (carousel, grid, list, catalogue or Showcase with SteamGridDB banners and logos), and customize themes, colours, wallpapers and your systems to your taste.\n\nArea Play is an app you launch from its bubble, not a LiveArea replacement.\n\n- Retro games launched directly with RetroArch, Emu4Vita++ or standalone emulators (DaedalusX64, Flycast, DSVita, Azahar, EasyRPG).\n- Automatic covers and backgrounds, preferred region, other versions to choose from.\n- Favourites, collections, recently played, instant search, rename games.\n- Saves: copies of PSP, PS1, PS Vita and RetroArch saves, one-press restore, automatic copy after each game.\n- My stats: play time, top games, trophies and a year in review.\n- Game transfer between Area Play devices over Wi-Fi.\n- Storage view, quick menu, Wi-Fi transfer from a PC, updates from inside the app.\n- Touch screen and buttons; English, French, Spanish, German, Italian and Portuguese.\n\nNo games, BIOS or emulators are included.\nDesigned, drawn and tested by its author on a real PS Vita, developed with the help of an AI. Free, noncommercial licence (PolyForm Noncommercial 1.0.0).",
     "aids": [
       "nexarea"
     ],
@@ -165,7 +165,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/NexArea-Official/AreaPlay/releases/download/V1.3/AreaPlay.vpk",
+        "u": "https://archive.org/download/psvitaalive-area-play/area-play%20v1.3.vpk",
         "sz": 7312416,
         "rec": true
       },
@@ -187,7 +187,7 @@
       "https://archive.org/download/psvitaalive-area-play/shot_03.png",
       "https://archive.org/download/psvitaalive-area-play/shot_04.png"
     ],
-    "rp": "https://github.com/NexArea-Official/AreaPlay/releases/tag/V1.2"
+    "rp": "https://github.com/NexArea-Official/AreaPlay/releases/tag/V1.3"
   },
   {
     "id": "biohazard-vita",
@@ -359,7 +359,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/devwithzachary/LinuxOnVita/releases/download/2.1.0/LinuxOnVita.vpk",
+        "u": "https://archive.org/download/psvitaalive-linuxonvita/linuxonvita%20v2.1.0.vpk",
         "rec": true
       }
     ]
@@ -674,6 +674,47 @@
     ]
   },
   {
+    "id": "stardroid-vita",
+    "tid": "STDR00001",
+    "n": "StarDroid Vita",
+    "d": "Unofficial PS Vita port of StarDroid (OpenBW engine) to play classic StarCraft and Brood War. Your own original PC game files are required.",
+    "ld": "StarDroid Vita runs classic StarCraft and Brood War on the PS Vita with the open source OpenBW engine. It is a port of StarDroid for Android.\n\nNo game data is included: you need the files of your own PC copy (see Requirements).\n\nFeatures:\n- StarCraft and Brood War campaigns, with briefings and saves\n- Custom games against the computer, on the original maps\n- Local Wi-Fi multiplayer, up to 8 players, computers included\n- Replays\n- Classic console with animated unit portraits, sound and music\n- Button and touch controls, with quick unit selection\n- Interface in English, French, German and Spanish\n\nCredits: OpenBW and its contributors (engine), ToadWarrior (StarDroid), libsmacker by Greg Kennedy (LGPL 2.1+), Weave map by Alexandre Coderre-Chabot (CC BY 4.0).\n\nUnofficial fan project, not affiliated with or endorsed by Blizzard Entertainment. StarCraft and Brood War are trademarks of Blizzard Entertainment.",
+    "aids": [
+      "azrunrce"
+    ],
+    "cid": "ports",
+    "sids": [
+      "strategy",
+      "engine-port"
+    ],
+    "v": "0.01",
+    "vd": "2026-12-22",
+    "req": "- HENkaku or Enso, with unsafe homebrew enabled, and VitaShell\n- Your own PC copy of StarCraft and Brood War, classic version patched to 1.16.x (StarCraft: Remastered files do not work)\n- Copy StarDat.mpq, BrooDat.mpq and Patch_rt.mpq to ux0:data/StarDroid/\n- Optional, original maps: copy the game's Maps folder to ux0:data/StarDroid/maps/\n- Optional, campaign and music: copy the INSTALL.EXE of each CD to ux0:data/StarDroid/starcraft/ and ux0:data/StarDroid/broodwar/",
+    "sz": 1873771,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/AzRunRCE/stardroid-vita/raw/main/download/StarDroid-Vita.vpk",
+        "rec": true
+      },
+      {
+        "t": "Repository",
+        "n": "Source code",
+        "u": "https://github.com/AzRunRCE/stardroid-vita"
+      }
+    ],
+    "ss": [
+      "https://raw.githubusercontent.com/AzRunRCE/stardroid-vita/main/screenshots/1-protoss.png",
+      "https://raw.githubusercontent.com/AzRunRCE/stardroid-vita/main/screenshots/2-terran.png",
+      "https://raw.githubusercontent.com/AzRunRCE/stardroid-vita/main/screenshots/3-zerg.png",
+      "https://raw.githubusercontent.com/AzRunRCE/stardroid-vita/main/screenshots/4-campaign-briefing.png",
+      "https://raw.githubusercontent.com/AzRunRCE/stardroid-vita/main/screenshots/5-map-selection.png"
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/ports.png"
+  },
+  {
     "id": "touhou12-3vita-hisoutensoku",
     "tid": "THSV12302",
     "n": "Touhou12.3Vita Hisoutensoku",
@@ -827,6 +868,38 @@
         "u": "https://archive.org/download/psvitaalive-vita-dot-hack-imoq/vita-dot-hack-imoq%20v0.1.0.vpk",
         "rec": true
       }
+    ]
+  },
+  {
+    "id": "vita-gb-3d",
+    "tid": "VTGB00001",
+    "n": "Vita-GB-3D",
+    "d": "Real-time 60 FPS 3D voxel Game Boy (.gb) emulator for PS Vita with gyroscope tilt, 10 palettes, rewind, and save states.",
+    "ld": "Vita-GB 3D transforms classic Game Boy (.gb) games into tilted, real-time 60 FPS 3D voxel dioramas on physical PS Vita hardware. Powered by Peanut-GB and vitaGL, it features an 8x8 spatial mesh cache, PS Vita gyroscope parallax, 10 color palettes, 2 backdrop modes (Pure Black Diorama / 3D Handheld), 3 save state slots, automatic battery .sav persistence, smooth rewind (Hold L), 3x fast-forward (Hold R), and stereo audio. Requires libshacccg.suprx. Place ROMs in ux0:data/peanutgb/roms/.",
+    "aids": [
+      "blobhead89"
+    ],
+    "cid": "emulators",
+    "sids": [
+      "game-boy"
+    ],
+    "v": "1.0.0",
+    "vd": "2026-12-22",
+    "req": "1.libshacccg.suprx\n 2.Legally dumped Game Boy (.gb) or Game Boy Color (.gbc) ROM files placed in ux0:data/peanutgb/roms/",
+    "sz": 1426063,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Blobhead89/Vita-GB-3D/releases/download/v1.0/Vita-GB-3D_v1.0.vpk",
+        "sz": 1426063,
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/Blobhead89/Vita-GB-3D/main/icon0.png",
+    "ss": [
+      "https://raw.githubusercontent.com/Blobhead89/Vita-GB-3D/main/2026-12-22-162631.png"
     ]
   },
   {
@@ -2468,7 +2541,7 @@
     "ss": [
       "https://raw.githubusercontent.com/Humpelfunftel/RetroVault-Vita/main/release-media/v2.18/11-main-page-christmas.png",
       "https://raw.githubusercontent.com/Humpelfunftel/RetroVault-Vita/main/release-media/v2.18/12-game-library.png",
-      "https://raw.githubusercontent.com/Humpelfunftel/RetroVault-Vita/main/release-media/v2.18/04-player-profiles.png",
+      "https://archive.org/download/psvitaalive-retrovault-vita/media_acb440bb743807654df40774b820d8528f5da48caf2decaf16f403a2a1663757.png",
       "https://archive.org/download/psvitaalive-retrovault-vita/media_18747402380817d1a21041c1108f611a291d89a6e050d88d96af168d1415a927.png",
       "https://raw.githubusercontent.com/Humpelfunftel/RetroVault-Vita/main/release-media/v2.18/07-news-hub.png"
     ],
