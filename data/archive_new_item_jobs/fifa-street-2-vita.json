@@ -1,0 +1,68 @@
+{
+  "app_id": "fifa-street-2-vita",
+  "identifier": "psvitaalive-fifa-street-2-vita-fifs00264",
+  "source_url": "https://github.com/vitarchy/fifa-street-2-vita/releases/download/v1.0/fifa-street-2-vita-1.0.vpk",
+  "files": {
+    "fifa-street-2-vita v1.0.vpk": {
+      "size": 16618453,
+      "md5": "6c451f46a93cdd4aed51e1a6223a4fd8",
+      "sha256": "ddef39455097d50dc9ba781e7728617710bae028981fdb3730bfb6855ec0d8a0"
+    },
+    "icon0.png": {
+      "size": 10528,
+      "md5": "973ddcd11c0f73138ee8e1636667fbcc",
+      "sha256": "a02652e00d151e22d808f9b1239478c673efea726c4707d27986fe333c93add6"
+    },
+    "shot_01.jpg": {
+      "size": 140788,
+      "md5": "df7f752f4c640e7dad782139c7239efe",
+      "sha256": "ad22b13ae6cf9d3268cd51b70b20ea2c3b99c491f9b8b335a7ba0c2c93659fd1"
+    },
+    "shot_02.jpg": {
+      "size": 142162,
+      "md5": "a4f5ec64980f2320fdb9453dce53cdbf",
+      "sha256": "5a510f129425e876979881571ce4b5a72281e98f2dbf9b110803b73fa4919dea"
+    },
+    "shot_03.jpg": {
+      "size": 129051,
+      "md5": "dbe94a77d0814895089997203dc4e1c6",
+      "sha256": "ce8759cb313cc69002703c06d6a48f303d2a856d5ccafd0738fe46578fcc9a44"
+    },
+    "shot_04.jpg": {
+      "size": 91099,
+      "md5": "c393a8884f7ea72eef60ea9407dc65e3",
+      "sha256": "99da896392a44f09395f214c3b924155ff5b6e25b4b2bedb9d0680e8a6c9cfbd"
+    },
+    "SOURCES.txt": {
+      "size": 860,
+      "md5": "5687f1edaa3e38019bdc7694fb123450",
+      "sha256": "90082649b9fc0d36b2422132ec1396fb5030786c918d076fc75d5272b5caba3c"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/vitarchy/fifa-street-2-vita/main/profile/vita/icon0.png": "icon0.png",
+    "https://raw.githubusercontent.com/vitarchy/fifa-street-2-vita/main/screenshots/main-menu.jpg": "shot_01.jpg",
+    "https://raw.githubusercontent.com/vitarchy/fifa-street-2-vita/main/screenshots/match.jpg": "shot_02.jpg",
+    "https://raw.githubusercontent.com/vitarchy/fifa-street-2-vita/main/screenshots/skill.jpg": "shot_03.jpg",
+    "https://raw.githubusercontent.com/vitarchy/fifa-street-2-vita/main/screenshots/select-team.jpg": "shot_04.jpg"
+  },
+  "attempted": [
+    "fifa-street-2-vita v1.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-22T00:19:13+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "FIFS00264",
+    "name": "FIFA Street 2",
+    "search_title": "FIFA Street 2",
+    "version": "1.0",
+    "repo": "vitarchy/fifa-street-2-vita",
+    "tag": "v1.0",
+    "asset": "fifa-street-2-vita-1.0.vpk",
+    "url": "https://github.com/vitarchy/fifa-street-2-vita/releases/download/v1.0/fifa-street-2-vita-1.0.vpk",
+    "size": 16618453,
+    "sha256": "ddef39455097d50dc9ba781e7728617710bae028981fdb3730bfb6855ec0d8a0",
+    "creator": "vitarchy"
+  }
+}
