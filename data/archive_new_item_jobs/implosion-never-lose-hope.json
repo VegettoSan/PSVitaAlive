@@ -1,0 +1,33 @@
+{
+  "app_id": "implosion-never-lose-hope",
+  "identifier": "implosion-never-lose-hope-ps-vita",
+  "source_url": "https://github.com/dtwnkhung/Implosion_psvita_port/releases/download/v1.0.2/implosion_vita.vpk",
+  "files": {
+    "implosion-never-lose-hope v1.0.2.vpk": {
+      "size": 1162892,
+      "md5": "e89ed88a8d889deeb8f268a376396de3",
+      "sha256": "b0ee4e63ef92c6e2360853440a48ad0beda0271d333f913bf7aea8ff3961f0e3"
+    }
+  },
+  "media": {},
+  "attempted": [
+    "implosion-never-lose-hope v1.0.2.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-22T16:48:22+00:00",
+  "existing_item": true,
+  "source_spec": {
+    "automatic": true,
+    "title_id": "IMPL00001",
+    "name": "Implosion: Never Lose Hope",
+    "search_title": "Implosion  Never Lose Hope",
+    "version": "1.0.2",
+    "repo": "dtwnkhung/Implosion_psvita_port",
+    "tag": "v1.0.2",
+    "asset": "implosion_vita.vpk",
+    "url": "https://github.com/dtwnkhung/Implosion_psvita_port/releases/download/v1.0.2/implosion_vita.vpk",
+    "size": 1162892,
+    "sha256": "b0ee4e63ef92c6e2360853440a48ad0beda0271d333f913bf7aea8ff3961f0e3",
+    "creator": "quangnhat249"
+  }
+}
