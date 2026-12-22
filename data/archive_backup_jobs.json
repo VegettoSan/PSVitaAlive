@@ -71,6 +71,21 @@
       "sha256": "7c211d9dfac0a84053d39f237c77faaf3e6ef87e180559f6c1e5cce97d08488a",
       "md5": "c30cfbd8a6a663e70225ae005eea02ee",
       "reconcile_checks": 0,
+      "retry_uploads": 0,
+      "last_checked_at": "2026-12-22T04:22:17+00:00"
+    },
+    "touhou12-3vita-hisoutensoku": {
+      "version": "0.3.2-beta",
+      "source_url": "https://github.com/Botarguirix/Touhou123Vita/releases/download/v0.3.2-beta/Touhou123Vita-beta-0.3.2.vpk",
+      "archive_identifier": "touhou-12-3-vita",
+      "filename": "touhou12-3vita-hisoutensoku v0.3.2-beta.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-22T04:22:27+00:00",
+      "size_bytes": 26081252,
+      "title_id": "THSV12302",
+      "sha256": "dfd4469d01c1289b06862f098ad090462f4c71e4971ecd82fcd8ae7c415bf372",
+      "md5": "38cbd5d587da8697a89a944cea9d962e",
+      "reconcile_checks": 0,
       "retry_uploads": 0
     }
   },
@@ -341,14 +356,6 @@
   },
   "deferred": [
     {
-      "app_id": "vita-dot-hack-imoq",
-      "version": "0.0.7",
-      "source_url": "https://github.com/Palidino/vita-dot-hack-imoq/releases/download/v0.0.7/Infection.vpk",
-      "queued_at": "2026-12-21T22:59:09+00:00",
-      "last_deferred_at": "2026-12-22T02:28:08+00:00",
-      "last_status": "VERIFYING"
-    },
-    {
       "app_id": "tsik-vita",
       "version": "0.15",
       "source_url": "https://github.com/ATSPwang618/tsik-vita/releases/download/0.15/tsuk-vita-0.15.vpk",
@@ -363,6 +370,14 @@
       "queued_at": "2026-12-15T17:26:02+00:00",
       "last_deferred_at": "2026-12-22T04:04:10+00:00",
       "last_status": "WAITING_SOURCE"
+    },
+    {
+      "app_id": "vita-dot-hack-imoq",
+      "version": "0.1.0",
+      "source_url": "https://github.com/Palidino/vita-dot-hack-imoq/releases/download/v0.1.0/dothack-imoq.vpk",
+      "queued_at": "2026-12-21T22:59:09+00:00",
+      "last_deferred_at": "2026-12-22T04:22:17+00:00",
+      "last_status": "VERIFYING"
     }
   ]
 }
