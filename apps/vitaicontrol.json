@@ -13,9 +13,9 @@
   ],
   "req": "Requires a supported ESP32 or ESP32-S3 and the matching firmware from the author. The Vita app alone does not provide controller input on the receiving device.",
   "st": "Verified",
-  "v": "1.20",
-  "vd": "2026-12-08",
-  "sz": 156659,
+  "v": "1.21",
+  "vd": "2026-12-22",
+  "sz": 156656,
   "ic": "https://archive.org/download/psvitaalive-vitaicontrol/icon0.png",
   "su": "https://github.com/hide1983/vitaIcontrol",
   "rp": "https://github.com/hide1983/vitaIcontrol/releases/tag/v1.10",
@@ -23,8 +23,8 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-vitaicontrol/vitaicontrol%20v1.20.vpk",
-      "sz": 156659,
+      "u": "https://github.com/hide1983/vitaIcontrol/releases/download/v1.21/VitaIControl.vpk",
+      "sz": 156656,
       "rec": true
     }
   ],

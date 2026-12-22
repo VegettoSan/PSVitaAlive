@@ -13,9 +13,9 @@
   ],
   "req": "- The downloads contain no game data. You need your own copy of the game (a PC disc) and the free\n- PS Vita: copy the same four to ux0:data/NFS4/GAME/.\n- NEEDS: a PS Vita or PlayStation TV with HENkaku/Enso and VitaShell, about 550 MB free on ux0:.\n- COPY THE GAME FILES (once)\n- ur0:data/libshacccg.suprx (the usual ShaRKF00D install).",
   "st": "Archive",
-  "v": "1.0",
-  "vd": "2026-12-20",
-  "sz": 4580761,
+  "v": "1.0.1",
+  "vd": "2026-12-22",
+  "sz": 4580769,
   "ic": "https://archive.org/download/psvitaalive-nfs4-nfs400001/icon0.png",
   "ss": [
     "https://archive.org/download/psvitaalive-nfs4-nfs400001/shot_01.jpg",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-nfs4-nfs400001/nfs4%20v1.0.vpk",
+      "u": "https://github.com/Buyukcaglar/nfs4/releases/download/v1.0.1/NFS4-v1.0.1-PSVita-nodata.vpk",
       "rec": true
     }
   ]
