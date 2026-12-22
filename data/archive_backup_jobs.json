@@ -135,6 +135,20 @@
       "reconcile_checks": 0,
       "retry_uploads": 0,
       "last_checked_at": "2026-12-22T19:21:09+00:00"
+    },
+    "linuxonvita": {
+      "version": "2.1.0",
+      "source_url": "https://github.com/devwithzachary/LinuxOnVita/releases/download/2.1.0/LinuxOnVita.vpk",
+      "archive_identifier": "psvitaalive-linuxonvita",
+      "filename": "linuxonvita v2.1.0.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-22T19:22:47+00:00",
+      "size_bytes": 22935942,
+      "title_id": "LNXONVITA",
+      "sha256": "dfcd268f9b4552b9bee4d53282fdfc4ff01e09d7672d62d645bb4600dca63273",
+      "md5": "108885ea8922717b123afba3d24330a3",
+      "reconcile_checks": 0,
+      "retry_uploads": 0
     }
   },
   "superseded": {
@@ -442,14 +456,6 @@
       "queued_at": "2026-12-22T16:47:43+00:00",
       "last_deferred_at": "2026-12-22T16:47:43+00:00",
       "last_status": "UPLOAD_RESULT_UNCERTAIN"
-    },
-    {
-      "app_id": "vitaforge",
-      "version": "0.1.21",
-      "source_url": "https://github.com/josephinoo/vitaForge/releases/download/v0.1.21/vitaforge.vpk",
-      "queued_at": "2026-12-22T16:47:43+00:00",
-      "last_deferred_at": "2026-12-22T16:47:43+00:00",
-      "last_status": "BATCH_INTERRUPTED"
     },
     {
       "app_id": "linuxonvita",
