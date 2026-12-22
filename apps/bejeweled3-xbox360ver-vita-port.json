@@ -1,0 +1,44 @@
+{
+  "id": "bejeweled3-xbox360ver-vita-port",
+  "tid": "BJWL00003",
+  "n": "Bejeweled 3",
+  "d": "An unofficial, work-in-progress port of the Xbox 360 (XBLA) release of Bejeweled 3 to the PlayStation Vita.",
+  "ld": "An unofficial, work-in-progress port of the Xbox 360 (XBLA) release of Bejeweled 3 to the PlayStation Vita. It uses static recompilation. The game's PowerPC code is translated to C++ ahead of time and built for the Vita's ARM CPU. It is not emulation.",
+  "aids": [
+    "creeperhat4-del"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- The game's data files are not included. You need your own copy of the Xbox 360 version. The script in this repository makes the game data from it, see Installing (https://github.com/creeperhat4-del/bejeweled3-xbox360ver-vita-port/blob/main/README.md#installing).\n- kubridge.skprx\n- Updating from 1.0.0: install the new VPK over the old one. Your saves and the game data in ux0:data/bejeweled3/ stay; nothing else to copy.\n- is a platinum trophy. This needs the NoTrpDrm plugin, see [Trophies](#trophies).\n- A PS Vita or PS TV on HENkaku/Ensō.\n- kubridge (https://github.com/bythos14/kubridge), the stock release, loaded as a kernel plugin.\n- libshacccg.suprx at ur0:data/libshacccg.suprx. The port uses it once, on the first launch, to prepare the game's\n- About 300 MB of free space on ux0:.\n- To make the game data: a Linux PC with Python 3 (with NumPy and Pillow), ffmpeg and rsvg-convert (from librsvg).\n- Make the game data from your own copy of the game on a Linux PC:\n- Copy the folder release/bejeweled3/ to ux0:data/ on the Vita. Never share it: it is made from your copy of the",
+  "st": "Archive",
+  "v": "1.1.0",
+  "vd": "2026-12-21",
+  "sz": 37450007,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bejeweled3-xbox360ver-vita-port/03d06957fa76a67485336d8f607dc88d83f41105550ff6bae0211f52ab518f94.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bejeweled3-xbox360ver-vita-port/ebaba60ad696c68746242851c34529858d56aec73c6567df59dcb13640a00ed3.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bejeweled3-xbox360ver-vita-port/312e5ac60bf30b1abd19feb569f0ef2ba4afe6d4ed42e9c09fe90b7be366e380.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bejeweled3-xbox360ver-vita-port/b6f3beb5035150f5daf5af33991a8f4e4a8e02acfeef07d0340e1de955fe3933.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bejeweled3-xbox360ver-vita-port/14b89f15832b989b253d6585734e1be63463f58286aab2aad265067641888e80.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bejeweled3-xbox360ver-vita-port/7aab08edd43f8f715e62565b224c8db96b22821cc010ab682797a2b2b7e9a25b.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1499082045",
+  "su": "https://github.com/creeperhat4-del/bejeweled3-xbox360ver-vita-port",
+  "rp": "https://github.com/creeperhat4-del/bejeweled3-xbox360ver-vita-port/releases/tag/v1.1.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/creeperhat4-del/bejeweled3-xbox360ver-vita-port"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/creeperhat4-del/bejeweled3-xbox360ver-vita-port/releases/download/v1.1.0/bejeweled3.vpk",
+      "rec": true
+    }
+  ]
+}

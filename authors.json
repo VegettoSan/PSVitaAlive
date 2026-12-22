@@ -2324,6 +2324,21 @@
     "ic": "https://github.com/Creckeryop.png"
   },
   {
+    "id": "creeperhat4-del",
+    "n": "creeperhat4-del",
+    "b": "Developer",
+    "av": "https://avatars.githubusercontent.com/u/258135071?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/creeperhat4-del",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "cristopher-bowron",
     "n": "Cristopher Bowron",
     "av": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png",
