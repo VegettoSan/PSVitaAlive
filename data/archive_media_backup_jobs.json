@@ -61,18 +61,6 @@
       },
       "created_at": "2026-12-21T22:47:28+00:00"
     },
-    "2c8bc415f01c7e70f43f653a924b9e4e0ffbcc03dc04a8edce3ab4d7cf7c1c0a": {
-      "app_id": "valdis-story-psvita",
-      "identifier": "valdis-story-psvita",
-      "filename": "media_185697eb72ca75e8de833a0daef7baf97a6193831c836d7698872eabe7fdeea6.jpg",
-      "source_url": "https://raw.githubusercontent.com/Botarguirix/ValdisStoryVita/main/docs/arte/image-1796183133216.jpg",
-      "info": {
-        "size": 79119,
-        "md5": "55984a21ace981f3ae9bc13179ad69b4",
-        "sha256": "185697eb72ca75e8de833a0daef7baf97a6193831c836d7698872eabe7fdeea6"
-      },
-      "created_at": "2026-12-21T22:47:39+00:00"
-    },
     "c3cf8f439b913654eac9360dcd53e4b78e0cb7c67b95443695a032b038646d74": {
       "app_id": "coverflow-vita",
       "identifier": "psvitaalive-coverflow-vita-cfvita001",
@@ -302,6 +290,14 @@
       "source_url": "https://raw.githubusercontent.com/robin994/NeoVitaDB-Catalog/main/icons_vita/0354-fheroes2.png",
       "sha256": "3c5226edb9e0e6d2f076745dbccb3f89c2c6fd87f0adca96b04fbea48c0f4186",
       "completed_at": "2026-12-22T04:05:39+00:00"
+    },
+    "2c8bc415f01c7e70f43f653a924b9e4e0ffbcc03dc04a8edce3ab4d7cf7c1c0a": {
+      "app_id": "valdis-story-psvita",
+      "identifier": "valdis-story-psvita",
+      "filename": "media_185697eb72ca75e8de833a0daef7baf97a6193831c836d7698872eabe7fdeea6.jpg",
+      "source_url": "https://raw.githubusercontent.com/Botarguirix/ValdisStoryVita/main/docs/arte/image-1796183133216.jpg",
+      "sha256": "185697eb72ca75e8de833a0daef7baf97a6193831c836d7698872eabe7fdeea6",
+      "completed_at": "2026-12-22T04:26:36+00:00"
     }
   }
 }
