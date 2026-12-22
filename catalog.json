@@ -190,6 +190,50 @@
     "rp": "https://github.com/NexArea-Official/AreaPlay/releases/tag/V1.3"
   },
   {
+    "id": "bejeweled3-xbox360ver-vita-port",
+    "tid": "BJWL00003",
+    "n": "Bejeweled 3",
+    "d": "An unofficial, work-in-progress port of the Xbox 360 (XBLA) release of Bejeweled 3 to the PlayStation Vita.",
+    "ld": "An unofficial, work-in-progress port of the Xbox 360 (XBLA) release of Bejeweled 3 to the PlayStation Vita. It uses static recompilation. The game's PowerPC code is translated to C++ ahead of time and built for the Vita's ARM CPU. It is not emulation.",
+    "aids": [
+      "creeperhat4-del"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- The game's data files are not included. You need your own copy of the Xbox 360 version. The script in this repository makes the game data from it, see Installing (https://github.com/creeperhat4-del/bejeweled3-xbox360ver-vita-port/blob/main/README.md#installing).\n- kubridge.skprx\n- Updating from 1.0.0: install the new VPK over the old one. Your saves and the game data in ux0:data/bejeweled3/ stay; nothing else to copy.\n- is a platinum trophy. This needs the NoTrpDrm plugin, see [Trophies](#trophies).\n- A PS Vita or PS TV on HENkaku/Ensō.\n- kubridge (https://github.com/bythos14/kubridge), the stock release, loaded as a kernel plugin.\n- libshacccg.suprx at ur0:data/libshacccg.suprx. The port uses it once, on the first launch, to prepare the game's\n- About 300 MB of free space on ux0:.\n- To make the game data: a Linux PC with Python 3 (with NumPy and Pillow), ffmpeg and rsvg-convert (from librsvg).\n- Make the game data from your own copy of the game on a Linux PC:\n- Copy the folder release/bejeweled3/ to ux0:data/ on the Vita. Never share it: it is made from your copy of the",
+    "st": "Archive",
+    "v": "1.2.0",
+    "vd": "2026-12-22",
+    "sz": 37633250,
+    "ic": "https://archive.org/download/psvitaalive-bejeweled3-xbox360ver-vita-port-bjwl00003/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-bejeweled3-xbox360ver-vita-port-bjwl00003/shot_01.png",
+      "https://archive.org/download/psvitaalive-bejeweled3-xbox360ver-vita-port-bjwl00003/shot_02.png",
+      "https://archive.org/download/psvitaalive-bejeweled3-xbox360ver-vita-port-bjwl00003/shot_03.png",
+      "https://archive.org/download/psvitaalive-bejeweled3-xbox360ver-vita-port-bjwl00003/shot_04.png",
+      "https://archive.org/download/psvitaalive-bejeweled3-xbox360ver-vita-port-bjwl00003/shot_05.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1499082045",
+    "su": "https://github.com/creeperhat4-del/bejeweled3-xbox360ver-vita-port",
+    "rp": "https://github.com/creeperhat4-del/bejeweled3-xbox360ver-vita-port/releases/tag/v1.1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/creeperhat4-del/bejeweled3-xbox360ver-vita-port"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/creeperhat4-del/bejeweled3-xbox360ver-vita-port/releases/download/v1.2.0/bejeweled3.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "biohazard-vita",
     "tid": "RESI00001",
     "n": "Resident Evil",
@@ -229,6 +273,97 @@
         "rec": true
       }
     ]
+  },
+  {
+    "id": "bully-vitamodmenu",
+    "tid": "BMMI00001",
+    "n": "Bully Mod Menu",
+    "d": "An in-game mod menu for the PS Vita port of Bully: Anniversary Edition: fast travel, weapons, cars, cheats, unlocks, fighting styles, a money multiplier, time and weather, plus a minimap with the real town map, waypoints with directions on the map, and car stealing.",
+    "ld": "An in-game mod menu for the PS Vita port of **Bully: Anniversary Edition**: fast travel, weapons, cars, cheats, unlocks, fighting styles, a money multiplier, time and weather, plus a minimap with the real town map, waypoints with directions on the map, and car stealing. Hold **D-pad Down** in free roam to open it.",
+    "aids": [
+      "dustinbeckford"
+    ],
+    "cid": "plugins",
+    "sids": [
+      "other"
+    ],
+    "req": "- This repository contains no game files. The installer builds what it needs from your own copy of the game.\n- You need a PS Vita with HENkaku/Ensō, taiHEN and VitaShell, and the Bully Vita port with its game data in\n- opacity. The overlay plugin corrects that when the game starts; nothing needs to be switched on.\n- Settings: the same way back. string.format(\"BM?k\", place) goes through the library's sprintf pointer, where the plugin answers with a",
+    "st": "Archive",
+    "v": "1.7",
+    "vd": "2026-12-22",
+    "sz": 306145,
+    "ic": "https://archive.org/download/psvitaalive-bully-vitamodmenu-bmmi00001/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-bully-vitamodmenu-bmmi00001/icon0.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1497130710",
+    "su": "https://github.com/dustinbeckford/bully-vitamodmenu",
+    "rp": "https://github.com/dustinbeckford/bully-vitamodmenu/releases/tag/v1.2",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/dustinbeckford/bully-vitamodmenu"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/dustinbeckford/bully-vitamodmenu/releases/download/v1.7/BullyModMenu.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "fifa-street-2-vita",
+    "tid": "FIFS00264",
+    "n": "FIFA Street 2",
+    "d": "Native PS Vita port of FIFA Street 2 (PSP), statically recompiled: matches at a locked 60 fps.",
+    "ld": "A native PS Vita port of FIFA Street 2 (PSP). It is not an emulator: the PSP executable is statically recompiled to ARM with PSPRecomp, the approach behind Burnout Legends Vita. Matches run at a locked 60 fps (30 on the PSP) at native 960x544 with 2x MSAA, with music, sound effects, the intro movie and saves working. A new ALL VENUES row in the main menu opens every venue for quick matches without playing through the game first. No game data is included: you need your own European ISO (ULES-00264, version 1.01). The port was written with the help of an AI assistant (Claude Code) and every build was tested on a real PS Vita 1000.",
+    "aids": [
+      "vitarchy"
+    ],
+    "cid": "ports",
+    "sids": [
+      "sports"
+    ],
+    "v": "1.0.1",
+    "vd": "2026-12-22",
+    "req": "- Your own FIFA Street 2 ISO, Europe (ULES-00264) version 1.01, uncompressed, in ux0:data/fifast/ or ux0:pspemu/ISO/\n- libshacccg.suprx in ur0:data/ (extract it with ShaRKBR33D)\n- About 1 GB free on ux0:",
+    "sz": 16623657,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/vitarchy/fifa-street-2-vita/releases/download/v1.0.1/fifa-street-2-vita-1.0.1.vpk",
+        "sz": 16623657,
+        "rec": true
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/vitarchy/fifa-street-2-vita"
+      },
+      {
+        "t": "Documentation",
+        "n": "Installation and requirements",
+        "u": "https://github.com/vitarchy/fifa-street-2-vita#installation"
+      },
+      {
+        "t": "Issues",
+        "n": "Issues",
+        "u": "https://github.com/vitarchy/fifa-street-2-vita/issues"
+      }
+    ],
+    "ic": "https://archive.org/download/psvitaalive-fifa-street-2-vita-fifs00264/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-fifa-street-2-vita-fifs00264/shot_01.jpg",
+      "https://archive.org/download/psvitaalive-fifa-street-2-vita-fifs00264/shot_02.jpg",
+      "https://archive.org/download/psvitaalive-fifa-street-2-vita-fifs00264/shot_03.jpg",
+      "https://archive.org/download/psvitaalive-fifa-street-2-vita-fifs00264/shot_04.jpg"
+    ],
+    "rp": "https://github.com/vitarchy/fifa-street-2-vita/releases"
   },
   {
     "id": "implosion-never-lose-hope",
@@ -362,6 +497,55 @@
         "u": "https://archive.org/download/psvitaalive-linuxonvita/linuxonvita%20v2.1.0.vpk",
         "rec": true
       }
+    ]
+  },
+  {
+    "id": "manhunt",
+    "tid": "MHRE00001",
+    "n": "Manhunt",
+    "d": "Builds of an unofficial, from-scratch reimplementation of the engine of Manhunt (2003) for macOS and the PS Vita.",
+    "ld": "Builds of an unofficial, from-scratch reimplementation of the engine of Manhunt (2003) for macOS and the PS Vita.",
+    "aids": [
+      "xesf"
+    ],
+    "cid": "ports",
+    "sids": [
+      "action",
+      "strategy",
+      "engine-port"
+    ],
+    "v": "0.14.0",
+    "vd": "2026-12-22",
+    "req": "- The first start compiles nothing if the shipped shaders match; otherwise it needs libshacccg.suprx in ur0:data/ (the same file other homebrew ports use).",
+    "sz": 1995665,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/xesf/manhunt-releases/releases/download/v0.14.0/manhunt-v0.14.0-vita.vpk",
+        "sz": 1995665,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/manhunt-1-2-ps-vita-port/Game%20Files%20for%20PSVA.zip",
+        "sz": 2040109466,
+        "xp": "ux0:data/",
+        "ips": [
+          "manhunt"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/xesf/manhunt-releases"
+      }
+    ],
+    "ic": "https://archive.org/download/manhunt-1-2-ps-vita-port/icon0.png",
+    "ss": [
+      "https://archive.org/download/manhunt-1-2-ps-vita-port/shot.png"
     ]
   },
   {
@@ -674,6 +858,47 @@
     ]
   },
   {
+    "id": "punisher-vita",
+    "tid": "PUNR00001",
+    "n": "The Punisher",
+    "d": "The Punisher (PC, 2005) native PS Vita port - releases (bring your own copy of the game)",
+    "ld": "The Punisher (PC, 2005) running natively on the PS Vita. No emulator.",
+    "aids": [
+      "henrykun55"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- No game files are included. You need your own copy of The Punisher for PC.\n- To install CapUnlocker, copy CapUnlocker.skprx to ur0:tai/, add this line under KERNEL in ur0:tai/config.txt and restart the Vita:\n- Copy your game folder (the PC installation, the folder that has pun.exe and dvd_pc) to ux0:data/punisher/pc/ over USB or FTP with VitaShell.",
+    "st": "Archive",
+    "v": "0.3.2",
+    "vd": "2026-12-22",
+    "sz": 11101943,
+    "ic": "https://archive.org/download/psvitaalive-punisher-vita-punr00001/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-punisher-vita-punr00001/shot_01.png",
+      "https://archive.org/download/psvitaalive-punisher-vita-punr00001/shot_02.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1502482790",
+    "su": "https://github.com/HenryKun55/punisher-vita",
+    "rp": "https://github.com/HenryKun55/punisher-vita/releases/tag/v0.3.1",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/HenryKun55/punisher-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/HenryKun55/punisher-vita/releases/download/v0.3.2/punisher.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "stardroid-vita",
     "tid": "STDR00001",
     "n": "StarDroid Vita",
@@ -830,6 +1055,46 @@
     "sn": "GitHub"
   },
   {
+    "id": "umd-player",
+    "tid": "UMDP00001",
+    "n": "UMD Player",
+    "d": "A PS Vita UMD Player",
+    "ld": "A UMD Video player for the PS Vita, Windows, Linux (Steam Deck and Steam Machine included) and macOS. It plays the movies, TV episodes and concerts that Sony sold on UMD for the PSP, from `.iso`, `.cso` or `.zso` disc images. On the Vita it runs natively: no Adrenaline, no PSP firmware. It can also play a disc through its own menus, as a PSP does.",
+    "aids": [
+      "xesf"
+    ],
+    "cid": "media",
+    "sids": [
+      "video-player"
+    ],
+    "req": "- Turn on \"Enable unsafe homebrew\" in the HENkaku settings (Adrenaline needs it too).\n- Copy UMD Video disc images (and DVD images, if you like) to ux0:umd/ or ux0:pspemu/ISO/VIDEO/.",
+    "st": "Archive",
+    "v": "1.3.0",
+    "vd": "2026-12-22",
+    "sz": 1233481,
+    "ic": "https://archive.org/download/psvitaalive-umd-player/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-umd-player/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1420539122",
+    "su": "https://github.com/xesf/umd-player",
+    "rp": "https://github.com/xesf/umd-player/releases/tag/v0.9.15",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/xesf/umd-player"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/xesf/umd-player/releases/download/v1.3.0/umdplayer-v1.3.0.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "vita-dot-hack-imoq",
     "tid": "DHACK0003",
     "n": "Infection",
@@ -934,6 +1199,45 @@
     ],
     "ss": [
       "https://archive.org/download/psvitaalive-vitaicontrol/icon0.png"
+    ]
+  },
+  {
+    "id": "vitasurf",
+    "tid": "VSRF00001",
+    "n": "VitaSurf",
+    "d": "A standalone web browser for the PS Vita.",
+    "ld": "A standalone web browser for the PS Vita.",
+    "aids": [
+      "breezyslasher"
+    ],
+    "cid": "networking",
+    "sids": [
+      "web-browser"
+    ],
+    "req": "No separate files are listed by the author.",
+    "st": "Verified",
+    "v": "Alpha-0.0.6",
+    "vd": "2026-12-22",
+    "sz": 15217303,
+    "ic": "https://raw.githubusercontent.com/Breezyslasher/VitaSurf/main/sce_sys/icon0.png",
+    "su": "https://github.com/Breezyslasher/VitaSurf",
+    "rp": "https://github.com/Breezyslasher/VitaSurf/releases/tag/Alpha-0.0.5",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Breezyslasher/VitaSurf/releases/download/Alpha-0.0.6/VitaSurf.Alpha-0.0.6.vpk",
+        "sz": 15217303,
+        "rec": true
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Breezyslasher/VitaSurf"
+      }
+    ],
+    "ss": [
+      "https://raw.githubusercontent.com/Breezyslasher/VitaSurf/297b385369d862274793af37ce6fc928e4447c73/sce_sys/pic0.png"
     ]
   },
   {
@@ -1056,50 +1360,6 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-anikio-anik00001/anikio%20v1.0.0.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
-    "id": "bejeweled3-xbox360ver-vita-port",
-    "tid": "BJWL00003",
-    "n": "Bejeweled 3",
-    "d": "An unofficial, work-in-progress port of the Xbox 360 (XBLA) release of Bejeweled 3 to the PlayStation Vita.",
-    "ld": "An unofficial, work-in-progress port of the Xbox 360 (XBLA) release of Bejeweled 3 to the PlayStation Vita. It uses static recompilation. The game's PowerPC code is translated to C++ ahead of time and built for the Vita's ARM CPU. It is not emulation.",
-    "aids": [
-      "creeperhat4-del"
-    ],
-    "cid": "ports",
-    "sids": [
-      "other"
-    ],
-    "req": "- The game's data files are not included. You need your own copy of the Xbox 360 version. The script in this repository makes the game data from it, see Installing (https://github.com/creeperhat4-del/bejeweled3-xbox360ver-vita-port/blob/main/README.md#installing).\n- kubridge.skprx\n- Updating from 1.0.0: install the new VPK over the old one. Your saves and the game data in ux0:data/bejeweled3/ stay; nothing else to copy.\n- is a platinum trophy. This needs the NoTrpDrm plugin, see [Trophies](#trophies).\n- A PS Vita or PS TV on HENkaku/Ensō.\n- kubridge (https://github.com/bythos14/kubridge), the stock release, loaded as a kernel plugin.\n- libshacccg.suprx at ur0:data/libshacccg.suprx. The port uses it once, on the first launch, to prepare the game's\n- About 300 MB of free space on ux0:.\n- To make the game data: a Linux PC with Python 3 (with NumPy and Pillow), ffmpeg and rsvg-convert (from librsvg).\n- Make the game data from your own copy of the game on a Linux PC:\n- Copy the folder release/bejeweled3/ to ux0:data/ on the Vita. Never share it: it is made from your copy of the",
-    "st": "Archive",
-    "v": "1.1.0",
-    "vd": "2026-12-21",
-    "sz": 37450007,
-    "ic": "https://archive.org/download/psvitaalive-bejeweled3-xbox360ver-vita-port-bjwl00003/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-bejeweled3-xbox360ver-vita-port-bjwl00003/shot_01.png",
-      "https://archive.org/download/psvitaalive-bejeweled3-xbox360ver-vita-port-bjwl00003/shot_02.png",
-      "https://archive.org/download/psvitaalive-bejeweled3-xbox360ver-vita-port-bjwl00003/shot_03.png",
-      "https://archive.org/download/psvitaalive-bejeweled3-xbox360ver-vita-port-bjwl00003/shot_04.png",
-      "https://archive.org/download/psvitaalive-bejeweled3-xbox360ver-vita-port-bjwl00003/shot_05.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1499082045",
-    "su": "https://github.com/creeperhat4-del/bejeweled3-xbox360ver-vita-port",
-    "rp": "https://github.com/creeperhat4-del/bejeweled3-xbox360ver-vita-port/releases/tag/v1.1.0",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/creeperhat4-del/bejeweled3-xbox360ver-vita-port"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-bejeweled3-xbox360ver-vita-port-bjwl00003/bejeweled3-xbox360ver-vita-port%20v1.1.0.vpk",
         "rec": true
       }
     ]
@@ -1278,57 +1538,6 @@
     "ss": [
       "https://archive.org/download/psvitaalive-deus-ex-gxm/icon0.png"
     ]
-  },
-  {
-    "id": "fifa-street-2-vita",
-    "tid": "FIFS00264",
-    "n": "FIFA Street 2",
-    "d": "Native PS Vita port of FIFA Street 2 (PSP), statically recompiled: matches at a locked 60 fps.",
-    "ld": "A native PS Vita port of FIFA Street 2 (PSP). It is not an emulator: the PSP executable is statically recompiled to ARM with PSPRecomp, the approach behind Burnout Legends Vita. Matches run at a locked 60 fps (30 on the PSP) at native 960x544 with 2x MSAA, with music, sound effects, the intro movie and saves working. A new ALL VENUES row in the main menu opens every venue for quick matches without playing through the game first. No game data is included: you need your own European ISO (ULES-00264, version 1.01). The port was written with the help of an AI assistant (Claude Code) and every build was tested on a real PS Vita 1000.",
-    "aids": [
-      "vitarchy"
-    ],
-    "cid": "ports",
-    "sids": [
-      "sports"
-    ],
-    "v": "1.0",
-    "vd": "2026-12-21",
-    "req": "- Your own FIFA Street 2 ISO, Europe (ULES-00264) version 1.01, uncompressed, in ux0:data/fifast/ or ux0:pspemu/ISO/\n- libshacccg.suprx in ur0:data/ (extract it with ShaRKBR33D)\n- About 1 GB free on ux0:",
-    "sz": 16618453,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-fifa-street-2-vita-fifs00264/fifa-street-2-vita%20v1.0.vpk",
-        "sz": 16618453,
-        "rec": true
-      },
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/vitarchy/fifa-street-2-vita"
-      },
-      {
-        "t": "Documentation",
-        "n": "Installation and requirements",
-        "u": "https://github.com/vitarchy/fifa-street-2-vita#installation"
-      },
-      {
-        "t": "Issues",
-        "n": "Issues",
-        "u": "https://github.com/vitarchy/fifa-street-2-vita/issues"
-      }
-    ],
-    "ic": "https://archive.org/download/psvitaalive-fifa-street-2-vita-fifs00264/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-fifa-street-2-vita-fifs00264/shot_01.jpg",
-      "https://archive.org/download/psvitaalive-fifa-street-2-vita-fifs00264/shot_02.jpg",
-      "https://archive.org/download/psvitaalive-fifa-street-2-vita-fifs00264/shot_03.jpg",
-      "https://archive.org/download/psvitaalive-fifa-street-2-vita-fifs00264/shot_04.jpg"
-    ],
-    "rp": "https://github.com/vitarchy/fifa-street-2-vita/releases"
   },
   {
     "id": "kotor",
@@ -2882,46 +3091,6 @@
     ]
   },
   {
-    "id": "bully-vitamodmenu",
-    "tid": "BMMI00001",
-    "n": "Bully Mod Menu",
-    "d": "An in-game mod menu for the PS Vita port of Bully: Anniversary Edition: fast travel, weapons, cars, cheats, unlocks, fighting styles, a money multiplier, time and weather, plus a minimap with the real town map, waypoints with directions on the map, and car stealing.",
-    "ld": "An in-game mod menu for the PS Vita port of **Bully: Anniversary Edition**: fast travel, weapons, cars, cheats, unlocks, fighting styles, a money multiplier, time and weather, plus a minimap with the real town map, waypoints with directions on the map, and car stealing. Hold **D-pad Down** in free roam to open it.",
-    "aids": [
-      "dustinbeckford"
-    ],
-    "cid": "plugins",
-    "sids": [
-      "other"
-    ],
-    "req": "- This repository contains no game files. The installer builds what it needs from your own copy of the game.\n- You need a PS Vita with HENkaku/Ensō, taiHEN and VitaShell, and the Bully Vita port with its game data in\n- opacity. The overlay plugin corrects that when the game starts; nothing needs to be switched on.\n- Settings: the same way back. string.format(\"BM?k\", place) goes through the library's sprintf pointer, where the plugin answers with a",
-    "st": "Archive",
-    "v": "1.6",
-    "vd": "2026-12-19",
-    "sz": 286884,
-    "ic": "https://archive.org/download/psvitaalive-bully-vitamodmenu-bmmi00001/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-bully-vitamodmenu-bmmi00001/icon0.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1497130710",
-    "su": "https://github.com/dustinbeckford/bully-vitamodmenu",
-    "rp": "https://github.com/dustinbeckford/bully-vitamodmenu/releases/tag/v1.2",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/dustinbeckford/bully-vitamodmenu"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-bully-vitamodmenu-bmmi00001/bully-vitamodmenu%20v1.6.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
     "id": "horizon-launcher",
     "tid": "VLCH00001",
     "n": "Horizon",
@@ -3090,47 +3259,6 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-mushihimesama-vita/mushihimesama-vita%20v1.12.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
-    "id": "punisher-vita",
-    "tid": "PUNR00001",
-    "n": "The Punisher",
-    "d": "The Punisher (PC, 2005) native PS Vita port - releases (bring your own copy of the game)",
-    "ld": "The Punisher (PC, 2005) running natively on the PS Vita. No emulator.",
-    "aids": [
-      "henrykun55"
-    ],
-    "cid": "ports",
-    "sids": [
-      "other"
-    ],
-    "req": "- No game files are included. You need your own copy of The Punisher for PC.\n- To install CapUnlocker, copy CapUnlocker.skprx to ur0:tai/, add this line under KERNEL in ur0:tai/config.txt and restart the Vita:\n- Copy your game folder (the PC installation, the folder that has pun.exe and dvd_pc) to ux0:data/punisher/pc/ over USB or FTP with VitaShell.",
-    "st": "Archive",
-    "v": "0.3.1",
-    "vd": "2026-12-19",
-    "sz": 11069939,
-    "ic": "https://archive.org/download/psvitaalive-punisher-vita-punr00001/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-punisher-vita-punr00001/shot_01.png",
-      "https://archive.org/download/psvitaalive-punisher-vita-punr00001/shot_02.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1502482790",
-    "su": "https://github.com/HenryKun55/punisher-vita",
-    "rp": "https://github.com/HenryKun55/punisher-vita/releases/tag/v0.3.1",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/HenryKun55/punisher-vita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-punisher-vita-punr00001/punisher-vita%20v0.3.1.vpk",
         "rec": true
       }
     ]
@@ -4897,55 +5025,6 @@
     ]
   },
   {
-    "id": "manhunt",
-    "tid": "MHRE00001",
-    "n": "Manhunt",
-    "d": "Builds of an unofficial, from-scratch reimplementation of the engine of Manhunt (2003) for macOS and the PS Vita.",
-    "ld": "Builds of an unofficial, from-scratch reimplementation of the engine of Manhunt (2003) for macOS and the PS Vita.",
-    "aids": [
-      "xesf"
-    ],
-    "cid": "ports",
-    "sids": [
-      "action",
-      "strategy",
-      "engine-port"
-    ],
-    "v": "0.13.3",
-    "vd": "2026-12-15",
-    "req": "- The first start compiles nothing if the shipped shaders match; otherwise it needs libshacccg.suprx in ur0:data/ (the same file other homebrew ports use).",
-    "sz": 1980078,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/manhunt-1-2-ps-vita-port/manhunt%20v0.13.3.vpk",
-        "sz": 1980078,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/manhunt-1-2-ps-vita-port/Game%20Files%20for%20PSVA.zip",
-        "sz": 2040109466,
-        "xp": "ux0:data/",
-        "ips": [
-          "manhunt"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/xesf/manhunt-releases"
-      }
-    ],
-    "ic": "https://archive.org/download/manhunt-1-2-ps-vita-port/icon0.png",
-    "ss": [
-      "https://archive.org/download/manhunt-1-2-ps-vita-port/shot.png"
-    ]
-  },
-  {
     "id": "movie-tv",
     "tid": "MTVV00001",
     "n": "Movie TV",
@@ -5600,46 +5679,6 @@
       "https://archive.org/download/psvitaalive-pokemon-soulsilver-vita/shot_01.png"
     ],
     "dsz": 182430513
-  },
-  {
-    "id": "umd-player",
-    "tid": "UMDP00001",
-    "n": "UMD Player",
-    "d": "A PS Vita UMD Player",
-    "ld": "A UMD Video player for the PS Vita, Windows, Linux (Steam Deck and Steam Machine included) and macOS. It plays the movies, TV episodes and concerts that Sony sold on UMD for the PSP, from `.iso`, `.cso` or `.zso` disc images. On the Vita it runs natively: no Adrenaline, no PSP firmware. It can also play a disc through its own menus, as a PSP does.",
-    "aids": [
-      "xesf"
-    ],
-    "cid": "media",
-    "sids": [
-      "video-player"
-    ],
-    "req": "- Turn on \"Enable unsafe homebrew\" in the HENkaku settings (Adrenaline needs it too).\n- Copy UMD Video disc images (and DVD images, if you like) to ux0:umd/ or ux0:pspemu/ISO/VIDEO/.",
-    "st": "Archive",
-    "v": "1.2.2",
-    "vd": "2026-12-14",
-    "sz": 1227684,
-    "ic": "https://archive.org/download/psvitaalive-umd-player/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-umd-player/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1420539122",
-    "su": "https://github.com/xesf/umd-player",
-    "rp": "https://github.com/xesf/umd-player/releases/tag/v0.9.15",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/xesf/umd-player"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-umd-player/umd-player%20v1.2.2.vpk",
-        "rec": true
-      }
-    ]
   },
   {
     "id": "aitd-series-engine-vita",
@@ -26136,45 +26175,6 @@
         "u": "https://archive.org/download/psvitaalive-solatro/solatro%20v0.5.0-Alpha.vpk",
         "rec": true
       }
-    ]
-  },
-  {
-    "id": "vitasurf",
-    "tid": "VSRF00001",
-    "n": "VitaSurf",
-    "d": "A standalone web browser for the PS Vita.",
-    "ld": "A standalone web browser for the PS Vita.",
-    "aids": [
-      "breezyslasher"
-    ],
-    "cid": "networking",
-    "sids": [
-      "web-browser"
-    ],
-    "req": "No separate files are listed by the author.",
-    "st": "Verified",
-    "v": "0.0.5",
-    "vd": "2026-10-05",
-    "sz": 14207329,
-    "ic": "https://raw.githubusercontent.com/Breezyslasher/VitaSurf/main/sce_sys/icon0.png",
-    "su": "https://github.com/Breezyslasher/VitaSurf",
-    "rp": "https://github.com/Breezyslasher/VitaSurf/releases/tag/Alpha-0.0.5",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://github.com/Breezyslasher/VitaSurf/releases/download/Alpha-0.0.5/VitaSurf.Alpha-0.0.5.vpk",
-        "sz": 14207329,
-        "rec": true
-      },
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/Breezyslasher/VitaSurf"
-      }
-    ],
-    "ss": [
-      "https://raw.githubusercontent.com/Breezyslasher/VitaSurf/297b385369d862274793af37ce6fc928e4447c73/sce_sys/pic0.png"
     ]
   },
   {
