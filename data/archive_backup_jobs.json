@@ -336,14 +336,6 @@
       "last_status": "VERIFYING"
     },
     {
-      "app_id": "tsik-vita",
-      "version": "0.14",
-      "source_url": "https://github.com/ATSPwang618/tsik-vita/releases/download/0.14/tsuk-vita-0.14.vpk",
-      "queued_at": "2026-12-21T22:59:09+00:00",
-      "last_deferred_at": "2026-12-21T22:59:09+00:00",
-      "last_status": "BATCH_INTERRUPTED"
-    },
-    {
       "app_id": "vitatrophy",
       "version": "0.3.0",
       "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
