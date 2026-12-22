@@ -73,20 +73,6 @@
       "reconcile_checks": 0,
       "retry_uploads": 0,
       "last_checked_at": "2026-12-21T22:59:09+00:00"
-    },
-    "tsik-vita": {
-      "version": "0.14",
-      "source_url": "https://github.com/ATSPwang618/tsik-vita/releases/download/0.14/tsuk-vita-0.14.vpk",
-      "archive_identifier": "psvitaalive-tsik-vita-knif00541",
-      "filename": "tsik-vita v0.14.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-22T00:11:14+00:00",
-      "size_bytes": 15137701,
-      "title_id": "KNIF00541",
-      "sha256": "e4ed713994421096092373c6bb33131620ce6bc313d0f0ce43c195a606560aaa",
-      "md5": "6f7a5ba8f70d1a7d071262d502dc33ca",
-      "reconcile_checks": 0,
-      "retry_uploads": 0
     }
   },
   "superseded": {
@@ -348,14 +334,6 @@
       "queued_at": "2026-12-21T22:59:09+00:00",
       "last_deferred_at": "2026-12-22T00:16:58+00:00",
       "last_status": "VERIFYING"
-    },
-    {
-      "app_id": "coverflow-vita",
-      "version": "1.1",
-      "source_url": "https://github.com/Swaggheavyy/CoverFlowVita/releases/download/v1.1/CoverFlowVita.vpk",
-      "queued_at": "2026-12-21T22:59:09+00:00",
-      "last_deferred_at": "2026-12-21T22:59:09+00:00",
-      "last_status": "BATCH_INTERRUPTED"
     },
     {
       "app_id": "tsik-vita",
