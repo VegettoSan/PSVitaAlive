@@ -1,5 +1,55 @@
 [
   {
+    "id": "touhou12-3vita-hisoutensoku",
+    "tid": "THSV12302",
+    "n": "Touhou12.3Vita Hisoutensoku",
+    "d": "Experimental native PS Vita port research and practice prototype for Touhou 12.3",
+    "ld": "Experimental native PS Vita port research and practice prototype for Touhou 12.3",
+    "aids": [
+      "botarguirix"
+    ],
+    "cid": "ports",
+    "sids": [
+      "fighting",
+      "puzzle",
+      "strategy",
+      "source-port"
+    ],
+    "v": "0.3.2-beta",
+    "vd": "2026-12-22",
+    "req": "- Verify your shader compiler is at ur0:data/libshacccg.suprx (ur0:, not ux0:).\n- Create ux0:data/touhou123vita/ and copy the four required files from your lawful game installation directly into it. Do not put them in an extra subfolder or ZIP archive.",
+    "sz": 26081252,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Botarguirix/Touhou123Vita/releases/download/v0.3.2-beta/Touhou123Vita-beta-0.3.2.vpk",
+        "sz": 26081252,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/touhou-12-3-vita/Game%20Files%20for%20PSVA.zip",
+        "sz": 2147483648,
+        "xp": "ux0:data/",
+        "ips": [
+          "touhou123vita"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/Botarguirix/Touhou123Vita"
+      }
+    ],
+    "ic": "https://archive.org/download/touhou-12-3-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/touhou-12-3-vita/Shot0.png"
+    ]
+  },
+  {
     "id": "tsik-vita",
     "tid": "KNIF00541",
     "n": "TSUKIHIME -A piece of blue glass moon- (PS Vita Port)",
@@ -63,6 +113,47 @@
     "rp": "https://github.com/ATSPwang618/tsik-vita/releases/tag/0.15",
     "su": "https://github.com/ATSPwang618/tsik-vita",
     "sn": "GitHub"
+  },
+  {
+    "id": "vita-dot-hack-imoq",
+    "tid": "DHACK0003",
+    "n": "Infection",
+    "d": ".Hack IMOQ series ported to PS Vita",
+    "ld": "A native PlayStation Vita port of **.hack//Infection** (PS2, 2002), played from your own copy of the game.",
+    "aids": [
+      "palidino"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- libshacccg.suprx at ur0:data/libshacccg.suprx, which vitaGL needs to\n- Copy your disc image to ux0:data/dothack/infection.iso with VitaShell",
+    "st": "Archive",
+    "v": "0.1.0",
+    "vd": "2026-12-22",
+    "sz": 9873755,
+    "ic": "https://archive.org/download/psvitaalive-vita-dot-hack-imoq/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-vita-dot-hack-imoq/shot_01.png",
+      "https://archive.org/download/psvitaalive-vita-dot-hack-imoq/shot_02.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1488882206",
+    "su": "https://github.com/Palidino/vita-dot-hack-imoq",
+    "rp": "https://github.com/Palidino/vita-dot-hack-imoq/releases/tag/v0.0.2",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Palidino/vita-dot-hack-imoq"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Palidino/vita-dot-hack-imoq/releases/download/v0.1.0/dothack-imoq.vpk",
+        "rec": true
+      }
+    ]
   },
   {
     "id": "modernflow",
@@ -316,6 +407,47 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-bejeweled3-xbox360ver-vita-port-bjwl00003/bejeweled3-xbox360ver-vita-port%20v1.1.0.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "biohazard-vita",
+    "tid": "RESI00001",
+    "n": "Resident Evil",
+    "d": "A PS Vita port of Resident Evil 1 PC based on the Decompilation",
+    "ld": "A PS Vita port of the Resident Evil 1 PC decompilation. It's the 1997 PC game's own code, rebuilt from the decomp with a new platform layer for the Vita: vitaGL for the renderer, sceCtrl and the touch panel for input, SceAudio for sound, ffmpeg and SceAvPlayer for the movies.",
+    "aids": [
+      "kiddrwxssj"
+    ],
+    "cid": "ports",
+    "sids": [
+      "horror"
+    ],
+    "req": "- No game files are included here or in the release. You need your own copy of the PC\n- Then the game files. Copy the folder of your PC install that has Stage1, Movie, Sound and\n- A mod is a folder in ux0:data/RE1/mods/ holding a copy of the parts of the game tree it changes,",
+    "st": "Archive",
+    "v": "1.1",
+    "vd": "2026-12-21",
+    "sz": 5856372,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/biohazard-vita/e03739176d4328a1a1f849ad02e5acf9e54ca39c9eeeb2f1a30903ff916b03f9.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/biohazard-vita/319b02bff846bbfded1728e4aab3fed3551bdb501012899db26610a6f1056100.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/biohazard-vita/b5076179ab9d300a61b603d5d4202e705c643d52db963863df1301edfacd640f.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1424449020",
+    "su": "https://github.com/KiddRwxSsj/biohazard-vita",
+    "rp": "https://github.com/KiddRwxSsj/biohazard-vita/releases/tag/1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/KiddRwxSsj/biohazard-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/KiddRwxSsj/biohazard-vita/releases/download/1.1/biohazard-vita.1.1.vpk",
         "rec": true
       }
     ]
@@ -1341,97 +1473,6 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-the-x-files-game/the-x-files-game%20v0.5.1.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
-    "id": "touhou12-3vita-hisoutensoku",
-    "tid": "THSV12302",
-    "n": "Touhou12.3Vita Hisoutensoku",
-    "d": "Experimental native PS Vita port research and practice prototype for Touhou 12.3",
-    "ld": "Experimental native PS Vita port research and practice prototype for Touhou 12.3",
-    "aids": [
-      "botarguirix"
-    ],
-    "cid": "ports",
-    "sids": [
-      "fighting",
-      "puzzle",
-      "strategy",
-      "source-port"
-    ],
-    "v": "0.3.1-beta",
-    "vd": "2026-12-21",
-    "req": "- Verify your shader compiler is at ur0:data/libshacccg.suprx (ur0:, not ux0:).\n- Create ux0:data/touhou123vita/ and copy the four required files from your lawful game installation directly into it. Do not put them in an extra subfolder or ZIP archive.",
-    "sz": 26080396,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/touhou-12-3-vita/touhou12-3vita-hisoutensoku%20v0.3.1-beta.vpk",
-        "sz": 26080396,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/touhou-12-3-vita/Game%20Files%20for%20PSVA.zip",
-        "sz": 2147483648,
-        "xp": "ux0:data/",
-        "ips": [
-          "touhou123vita"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/Botarguirix/Touhou123Vita"
-      }
-    ],
-    "ic": "https://archive.org/download/touhou-12-3-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/touhou-12-3-vita/Shot0.png"
-    ]
-  },
-  {
-    "id": "vita-dot-hack-imoq",
-    "tid": "DHACK0003",
-    "n": "Infection",
-    "d": ".Hack IMOQ series ported to PS Vita",
-    "ld": "A native PlayStation Vita port of **.hack//Infection** (PS2, 2002), played from your own copy of the game.",
-    "aids": [
-      "palidino"
-    ],
-    "cid": "ports",
-    "sids": [
-      "other"
-    ],
-    "req": "- libshacccg.suprx at ur0:data/libshacccg.suprx, which vitaGL needs to\n- Copy your disc image to ux0:data/dothack/infection.iso with VitaShell",
-    "st": "Archive",
-    "v": "0.0.7",
-    "vd": "2026-12-21",
-    "sz": 9061550,
-    "ic": "https://archive.org/download/psvitaalive-vita-dot-hack-imoq/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-vita-dot-hack-imoq/shot_01.png",
-      "https://archive.org/download/psvitaalive-vita-dot-hack-imoq/shot_02.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1488882206",
-    "su": "https://github.com/Palidino/vita-dot-hack-imoq",
-    "rp": "https://github.com/Palidino/vita-dot-hack-imoq/releases/tag/v0.0.2",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/Palidino/vita-dot-hack-imoq"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://github.com/Palidino/vita-dot-hack-imoq/releases/download/v0.0.7/Infection.vpk",
         "rec": true
       }
     ]
@@ -23360,47 +23401,6 @@
         "ips": [
           "skaternation"
         ]
-      }
-    ]
-  },
-  {
-    "id": "biohazard-vita",
-    "tid": "RESI00001",
-    "n": "Resident Evil",
-    "d": "A PS Vita port of Resident Evil 1 PC based on the Decompilation",
-    "ld": "A PS Vita port of the Resident Evil 1 PC decompilation. It's the 1997 PC game's own code, rebuilt from the decomp with a new platform layer for the Vita: vitaGL for the renderer, sceCtrl and the touch panel for input, SceAudio for sound, ffmpeg and SceAvPlayer for the movies.",
-    "aids": [
-      "kiddrwxssj"
-    ],
-    "cid": "ports",
-    "sids": [
-      "horror"
-    ],
-    "req": "- No game files are included here or in the release. You need your own copy of the PC\n- Then the game files. Copy the folder of your PC install that has Stage1, Movie, Sound and\n- A mod is a folder in ux0:data/RE1/mods/ holding a copy of the parts of the game tree it changes,",
-    "st": "Archive",
-    "v": "1.0",
-    "vd": "2026-10-19",
-    "sz": 5631889,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/biohazard-vita/e03739176d4328a1a1f849ad02e5acf9e54ca39c9eeeb2f1a30903ff916b03f9.png",
-    "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/biohazard-vita/319b02bff846bbfded1728e4aab3fed3551bdb501012899db26610a6f1056100.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/biohazard-vita/b5076179ab9d300a61b603d5d4202e705c643d52db963863df1301edfacd640f.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1424449020",
-    "su": "https://github.com/KiddRwxSsj/biohazard-vita",
-    "rp": "https://github.com/KiddRwxSsj/biohazard-vita/releases/tag/1.0",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/KiddRwxSsj/biohazard-vita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://github.com/KiddRwxSsj/biohazard-vita/releases/download/1.0/biohazard-vita.1.0.vpk",
-        "rec": true
       }
     ]
   },
