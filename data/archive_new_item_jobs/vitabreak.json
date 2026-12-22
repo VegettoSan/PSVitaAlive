@@ -19,7 +19,7 @@
     "vitabreak v0.4.0.vpk",
     "SOURCES.txt"
   ],
-  "status": "CREATING",
+  "status": "PUBLISHED_VERIFIED",
   "created_at": "2026-12-21T22:42:13+00:00",
   "source_spec": {
     "automatic": true,
@@ -34,5 +34,6 @@
     "size": 1048241,
     "sha256": "c044f2a446f0ae135a34455d18b01308132548f746c46fbbd2e470437978d7b1",
     "creator": "Kion"
-  }
+  },
+  "completed_at": "2026-12-22T02:28:37+00:00"
 }
