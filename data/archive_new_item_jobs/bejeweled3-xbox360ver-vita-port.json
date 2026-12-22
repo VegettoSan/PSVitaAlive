@@ -1,0 +1,74 @@
+{
+  "app_id": "bejeweled3-xbox360ver-vita-port",
+  "identifier": "psvitaalive-bejeweled3-xbox360ver-vita-port-bjwl00003",
+  "source_url": "https://github.com/creeperhat4-del/bejeweled3-xbox360ver-vita-port/releases/download/v1.1.0/bejeweled3.vpk",
+  "files": {
+    "bejeweled3-xbox360ver-vita-port v1.1.0.vpk": {
+      "size": 37450007,
+      "md5": "f13c89b11d71c2510490fd0f5a92cff9",
+      "sha256": "300ed09aaf84add018cca422848353d02064aa78b69334a0342599ba60254d7b"
+    },
+    "icon0.png": {
+      "size": 10818,
+      "md5": "577bc901ae054d709145901aeeeed423",
+      "sha256": "03d06957fa76a67485336d8f607dc88d83f41105550ff6bae0211f52ab518f94"
+    },
+    "shot_01.png": {
+      "size": 623429,
+      "md5": "080ea017666fd075c5c1e3b2b94ea587",
+      "sha256": "ebaba60ad696c68746242851c34529858d56aec73c6567df59dcb13640a00ed3"
+    },
+    "shot_02.png": {
+      "size": 266930,
+      "md5": "931e7012976257792c485241bb540e62",
+      "sha256": "312e5ac60bf30b1abd19feb569f0ef2ba4afe6d4ed42e9c09fe90b7be366e380"
+    },
+    "shot_03.png": {
+      "size": 425727,
+      "md5": "173e457c01d309a9d9d34e0b25345994",
+      "sha256": "b6f3beb5035150f5daf5af33991a8f4e4a8e02acfeef07d0340e1de955fe3933"
+    },
+    "shot_04.png": {
+      "size": 676827,
+      "md5": "4ec167599d23ecf45e76978e6f46f400",
+      "sha256": "14b89f15832b989b253d6585734e1be63463f58286aab2aad265067641888e80"
+    },
+    "shot_05.png": {
+      "size": 552773,
+      "md5": "6c8cb60549c356f553aabbd0e048f847",
+      "sha256": "7aab08edd43f8f715e62565b224c8db96b22821cc010ab682797a2b2b7e9a25b"
+    },
+    "SOURCES.txt": {
+      "size": 1520,
+      "md5": "2b1bd7320dcc6f346fc043b601c6a513",
+      "sha256": "71848922e9d4408e1867cafc2b6fdf02a519426fb81d04e8519e9cf38a44cb2a"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bejeweled3-xbox360ver-vita-port/03d06957fa76a67485336d8f607dc88d83f41105550ff6bae0211f52ab518f94.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bejeweled3-xbox360ver-vita-port/ebaba60ad696c68746242851c34529858d56aec73c6567df59dcb13640a00ed3.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bejeweled3-xbox360ver-vita-port/312e5ac60bf30b1abd19feb569f0ef2ba4afe6d4ed42e9c09fe90b7be366e380.png": "shot_02.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bejeweled3-xbox360ver-vita-port/b6f3beb5035150f5daf5af33991a8f4e4a8e02acfeef07d0340e1de955fe3933.png": "shot_03.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bejeweled3-xbox360ver-vita-port/14b89f15832b989b253d6585734e1be63463f58286aab2aad265067641888e80.png": "shot_04.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bejeweled3-xbox360ver-vita-port/7aab08edd43f8f715e62565b224c8db96b22821cc010ab682797a2b2b7e9a25b.png": "shot_05.png"
+  },
+  "attempted": [
+    "bejeweled3-xbox360ver-vita-port v1.1.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-22T02:29:30+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "BJWL00003",
+    "name": "Bejeweled 3",
+    "search_title": "Bejeweled 3",
+    "version": "1.1.0",
+    "repo": "creeperhat4-del/bejeweled3-xbox360ver-vita-port",
+    "tag": "v1.1.0",
+    "asset": "bejeweled3.vpk",
+    "url": "https://github.com/creeperhat4-del/bejeweled3-xbox360ver-vita-port/releases/download/v1.1.0/bejeweled3.vpk",
+    "size": 37450007,
+    "sha256": "300ed09aaf84add018cca422848353d02064aa78b69334a0342599ba60254d7b",
+    "creator": "creeperhat4-del"
+  }
+}
