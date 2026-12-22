@@ -55,11 +55,11 @@
       "title_id": "JTVA00001",
       "sha256": "2a6a6918a6a7bbdc786e31333879759bdfda8a6d9efcbbbf2cdf015f16222ca2",
       "md5": "eead36c1cf41d568a6c7c5e3e57e13b8",
-      "reconcile_checks": 3,
-      "retry_uploads": 0,
-      "last_checked_at": "2026-12-22T22:31:46+00:00",
-      "recovery_status": "RETRY_READY",
-      "recovery_detail": "Manifest and public URL still absent after spaced checks; identical source bytes may be retried in a later upload slot"
+      "reconcile_checks": 0,
+      "retry_uploads": 1,
+      "last_checked_at": "2026-12-22T22:37:30+00:00",
+      "recovery_status": "VERIFYING",
+      "recovery_detail": "Identical checkpoint bytes re-uploaded after spaced absence checks"
     },
     "implosion-never-lose-hope": {
       "version": "1.0.2",
