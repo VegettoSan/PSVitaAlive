@@ -450,7 +450,7 @@
     ],
     "ic": "https://archive.org/download/psvitaalive-coverflow-vita-cfvita001/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/v1.1-ps-vita.png",
+      "https://archive.org/download/psvitaalive-coverflow-vita-cfvita001/media_aef9b7aaf2ace01649af19ab874c9426ddcbe5dfb59b56844366146725b2971a.png",
       "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/v1.1-quick-menu.png",
       "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/v1.1-3ds.png",
       "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/v1.1-psp.png",
@@ -17969,7 +17969,7 @@
     "ic": "https://archive.org/download/c612f7529f0108733e9574b101f568e2-8/c612f7529f0108733e9574b101f568e2-8.png",
     "ss": [
       "https://archive.org/download/957152635-1952648115716895-1549286411356004739-n/957152635_1952648115716895_1549286411356004739_n.jpg",
-      "https://attachments.f95zone.to/2026/11/6711445_2026-11-11-033312-189824.png"
+      "https://archive.org/download/957152655-1715317070132100-2041478377387197683-n/957152655_1715317070132100_2041478377387197683_n.jpg"
     ]
   },
   {
@@ -19732,7 +19732,7 @@
     "id": "splatter-beach",
     "tid": "STBC00001",
     "n": "Splatter Beach",
-    "d": "DISCLAIMER: This game includes explicit adult content and heavy guro.\n\nPS Vita port of Ankoku Marimokan's 2013 side-scrolling action game \"Splatter Beach\".",
+    "d": "PS Vita port of Ankoku Marimokan's 2013 adult side-scroller \"Splatter Beach\".\n\nDISCLAIMER: This game includes explicit adult content and heavy guro.",
     "ld": "PS Vita port of Splatter Beach (2013) by Ankoku Marimokan, ported using a custom build of NuclearRT. Japanese Only.\n\nVita-Exclusive Features:\n- Pause menu & Back to Menu (START)\n- Stretch to Full-Screen toggle (SELECT)\n- Quick Level Restart (L1)\n- Unlockable Cheats menu after beating the game (Infinite Health, Infinite Clash, Infinite Ammo, All Guns)\n\nOriginal Description:\n\"[Story]\nMutsuki was the member of a struggling idol group,\nand was on a photo shoot on an island with the other members.\nHowever, just as they started wrapping up, there was a zombie outbreak on the island.\nWill Mustuki be able to escape these monsters and safely return?\n\n[Overview]\nA 2D side scroll grotesque ryona action game.\nControl the micro bikini Mutsuki and defeat zombies and bosses to complete stages!\nA secret entrance to a hidden stage is included.\nThe captured idol members are violated by zombies and are enduring t*rture.\nIf you manage to escape you will get powerful items,\nand if you let them die you will see their pitiful ends!\"\n\nDisclaimer: 18+ NSFW/NSFL Warning — Contains heavy anime gore (guro) and explicit sexual content.",
     "aids": [
       "akureyhaha"
@@ -19758,8 +19758,8 @@
       {
         "t": "Data Files",
         "n": "Game Files",
-        "u": "https://archive.org/download/splatter-beach-vita-1.0/SplatterBeach.rar",
-        "sz": 145752064,
+        "u": "https://www.mediafire.com/folder/ino4z1ydmsqbh/SplatterBeach",
+        "sz": 178887066,
         "xp": "ux0:data/"
       }
     ],
