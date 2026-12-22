@@ -3,20 +3,19 @@
   "tid": "KNIF00541",
   "n": "TSUKIHIME -A piece of blue glass moon- (PS Vita Port)",
   "d": "Unofficial PS Vita port of the Tsukihime remake, with Simplified Chinese and Japanese. A separate asset pack is required.",
-  "ld": "An unofficial PS Vita port of the Tsukihime remake by ATSPwang618 and SpriteLisen, based on AuroraWright/knife and mofa-vita. It uses assets converted from the overseas Nintendo Switch release. Simplified Chinese is selected by default; Japanese is also supported.\n\nDownload the separate 7z asset pack on a computer, extract it, and copy its assets directory to ux0:data/TSUKIHIME-RE/assets/. Keep the sibling saves/ directory when upgrading. PSVitaAlive does not install the asset pack automatically.",
+  "ld": "An unofficial PS Vita port of the Tsukihime remake by ATSPwang618 and SpriteLisen, based on AuroraWright/knife and mofa-vita. It uses assets converted from the overseas Nintendo Switch release. Simplified Chinese is selected by default; Japanese is also supported.\n\nDownload the separate 7z asset pack on a computer, extract it, and copy its assets directory to ux0:data/TSUKIHIME-RE/assets/. Keep the sibling saves/ directory when upgrading. PSVitaAlive does not install the asset pack automatically.\n\nVersion 0.15 improves battle-layer reuse, masked rendering and RGB ghost-effect rendering; adds bounded block decoding for large sound effects; and improves large-texture prefetch and lightweight performance diagnostics. Existing compatible assets and saves can be kept. Back up saves before upgrading. No new save files or asset conversion are required.",
   "aids": [
     "atspwang618",
     "spritelisen"
   ],
   "cid": "ports",
   "sids": [
-    "visual-novel",
     "engine-port"
   ],
-  "v": "0.14",
-  "vd": "2026-12-21",
+  "v": "0.15",
+  "vd": "2026-12-22",
   "req": "A homebrew-enabled PS Vita or PS TV, the VPK, and compatible game assets. The VPK alone cannot run the game. Download the separate 7z asset pack on a computer, extract it, and copy its assets directory to ux0:data/TSUKIHIME-RE/assets/. Keep the sibling saves/ directory when upgrading. PSVitaAlive does not install the asset pack automatically.",
-  "sz": 15137701,
+  "sz": 15155450,
   "st": "Verified",
   "ic": "https://archive.org/download/psvitaalive-tsik-vita-knif00541/icon0.png",
   "ss": [
@@ -30,8 +29,8 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-tsik-vita-knif00541/tsik-vita%20v0.14.vpk",
-      "sz": 15137701,
+      "u": "https://github.com/ATSPwang618/tsik-vita/releases/download/0.15/tsuk-vita-0.15.vpk",
+      "sz": 15155450,
       "rec": true
     },
     {
@@ -60,7 +59,7 @@
       "u": "https://github.com/ATSPwang618/tsik-vita/issues"
     }
   ],
-  "rp": "https://github.com/ATSPwang618/tsik-vita/releases/tag/0.13",
+  "rp": "https://github.com/ATSPwang618/tsik-vita/releases/tag/0.15",
   "su": "https://github.com/ATSPwang618/tsik-vita",
   "sn": "GitHub"
 }
