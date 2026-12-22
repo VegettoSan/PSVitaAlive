@@ -1,0 +1,40 @@
+{
+  "id": "anikio",
+  "tid": "ANIK00001",
+  "n": "Anikio",
+  "d": "Anime player and streaming client for the PlayStation Vita",
+  "ld": "Anime player and streaming client for the PlayStation Vita Based on Otakio (forked from NOBORU ), inspired by Aniyomi.",
+  "aids": [
+    "basitalitech"
+  ],
+  "cid": "media",
+  "sids": [
+    "other"
+  ],
+  "req": "- Install the .vpk using VitaShell on a PS Vita running HENkaku / Ensō.\n- Your library, settings, and backups are stored in ux0:data/anikio/ and remain intact when updating over an older install.\n- Local Videos: Copy video files (alongside matching .srt, .vtt, or .ass subtitles) into ux0:data/anikio/import/ or uma0:data/anikio/import/ via VitaShell FTP/USB, then open the Import tab.\n- AniList & MyAnimeList: Configure in More → Trackers, or run python3 tools/tracker_auth.py on a PC to generate a token file (anilist_token.txt / mal_token.txt) and copy it to ux0:data/anikio/.",
+  "st": "Archive",
+  "v": "1.0.0",
+  "vd": "2026-12-21",
+  "sz": 13404379,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/anikio/126ca9dcdd573ee08a65b53209d7f7eaed51b73cee33f989cdd52afd4f089d0d.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/anikio/75a2511b68da0cb3f8c4b75ba7768976e51e9eaf4072efc7e71a0a044b56d9e5.jpg"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1504460390",
+  "su": "https://github.com/basitalitech/anikio",
+  "rp": "https://github.com/basitalitech/anikio/releases/tag/v1.0.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/basitalitech/anikio"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/basitalitech/anikio/releases/download/v1.0.0/Anikio-1.0.0.vpk",
+      "rec": true
+    }
+  ]
+}
