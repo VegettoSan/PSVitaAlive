@@ -84,6 +84,18 @@
         "sha256": "185697eb72ca75e8de833a0daef7baf97a6193831c836d7698872eabe7fdeea6"
       },
       "created_at": "2026-12-21T22:47:39+00:00"
+    },
+    "ec618e39165e0c84b4ed8d9f3820be32410fbbe6319b9a4b3edccd6f84cb8c4f": {
+      "app_id": "fheroes2",
+      "identifier": "psvitaalive-fheroes2",
+      "filename": "media_3c5226edb9e0e6d2f076745dbccb3f89c2c6fd87f0adca96b04fbea48c0f4186.png",
+      "source_url": "https://raw.githubusercontent.com/robin994/NeoVitaDB-Catalog/main/icons_vita/0354-fheroes2.png",
+      "info": {
+        "size": 27398,
+        "md5": "fbe68339a0cba890177fb85059945123",
+        "sha256": "3c5226edb9e0e6d2f076745dbccb3f89c2c6fd87f0adca96b04fbea48c0f4186"
+      },
+      "created_at": "2026-12-22T01:04:04+00:00"
     }
   },
   "completed": {
