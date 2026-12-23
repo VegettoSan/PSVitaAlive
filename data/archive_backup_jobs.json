@@ -91,21 +91,6 @@
       "recovery_status": "VERIFYING",
       "recovery_detail": "Archive.org VPK public download unavailable"
     },
-    "retrovault-vita": {
-      "version": "2.19",
-      "source_url": "https://github.com/Humpelfunftel/RetroVault-Vita/releases/download/v2.19/RetroVaultBeta-2.19.vpk",
-      "archive_identifier": "psvitaalive-retrovault-vita",
-      "filename": "retrovault-vita v2.19.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-23T00:37:23+00:00",
-      "size_bytes": 100452757,
-      "title_id": "RETROVLT1",
-      "sha256": "594b2a2e52dc3c43964f70e9ca2a60811f4bc558c4a193a1ea05cd74924bd657",
-      "md5": "8b8296e87c346579147ce430fd740b2f",
-      "reconcile_checks": 0,
-      "retry_uploads": 0,
-      "last_checked_at": "2026-12-23T00:39:54+00:00"
-    },
     "amiganexus": {
       "version": "1.03",
       "source_url": "https://github.com/theheroGAC/AmigaNexus/releases/download/1.03/AmigaNexus.vpk",
@@ -405,20 +390,20 @@
       "last_status": "VERIFYING"
     },
     {
-      "app_id": "vitatrophy",
-      "version": "0.3.0",
-      "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
-      "queued_at": "2026-12-15T17:26:02+00:00",
-      "last_deferred_at": "2026-12-23T06:05:16+00:00",
-      "last_status": "WAITING_SOURCE"
-    },
-    {
       "app_id": "fifa-street-2-vita",
       "version": "1.0.1",
       "source_url": "https://github.com/vitarchy/fifa-street-2-vita/releases/download/v1.0.1/fifa-street-2-vita-1.0.1.vpk",
       "queued_at": "2026-12-22T23:12:10+00:00",
       "last_deferred_at": "2026-12-23T06:07:36+00:00",
       "last_status": "VERIFYING"
+    },
+    {
+      "app_id": "vitatrophy",
+      "version": "0.3.0",
+      "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
+      "queued_at": "2026-12-15T17:26:02+00:00",
+      "last_deferred_at": "2026-12-23T07:15:19+00:00",
+      "last_status": "WAITING_SOURCE"
     }
   ]
 }
