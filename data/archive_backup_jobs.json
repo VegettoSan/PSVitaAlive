@@ -161,6 +161,21 @@
       "sha256": "8fde39a559d146447bce3033b43a9203f47b72c9122c034011affaacbc89b867",
       "md5": "ccaab54421d6b99d14f31a0976793b27",
       "reconcile_checks": 0,
+      "retry_uploads": 0,
+      "last_checked_at": "2026-12-23T06:03:00+00:00"
+    },
+    "touhou12-3vita-hisoutensoku": {
+      "version": "0.3.5-beta",
+      "source_url": "https://github.com/Botarguirix/Touhou123Vita/releases/download/v0.3.5-beta/Touhou123Vita-beta-0.3.5.vpk",
+      "archive_identifier": "touhou-12-3-vita",
+      "filename": "touhou12-3vita-hisoutensoku v0.3.5-beta.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-23T06:03:09+00:00",
+      "size_bytes": 26656173,
+      "title_id": "THSV12302",
+      "sha256": "e3835ad2080a055d62f85134dade9c96f4cc920fcc91a92ab13cedfe254a7ba3",
+      "md5": "8aa149b292cf19d7c15c5c264680dad3",
+      "reconcile_checks": 0,
       "retry_uploads": 0
     }
   },
@@ -477,6 +492,14 @@
       "queued_at": "2026-12-15T17:26:02+00:00",
       "last_deferred_at": "2026-12-23T01:45:46+00:00",
       "last_status": "WAITING_SOURCE"
+    },
+    {
+      "app_id": "amiganexus",
+      "version": "1.03",
+      "source_url": "https://github.com/theheroGAC/AmigaNexus/releases/download/1.03/AmigaNexus.vpk",
+      "queued_at": "2026-12-23T06:03:00+00:00",
+      "last_deferred_at": "2026-12-23T06:03:00+00:00",
+      "last_status": "VERIFYING"
     }
   ]
 }
