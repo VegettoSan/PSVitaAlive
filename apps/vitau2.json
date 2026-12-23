@@ -16,9 +16,9 @@
   "v": "0.91.4-preview",
   "vd": "2026-12-21",
   "sz": 6500632,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitau2/2c69bb65410434e820b08fd94eec63e2c469c08c3204ba06c829050a0f6f69d1.png",
+  "ic": "https://archive.org/download/psvitaalive-vitau2-nfsu2port/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitau2/0515c220ae9be218f3a4fd52c81f7f35350c62f908ed544673d440e3a34acac2.png"
+    "https://archive.org/download/psvitaalive-vitau2-nfsu2port/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:1506302543",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/badgerfromhell/VitaU2/releases/download/v0.91.4/VitaU2-0.91.4.vpk",
+      "u": "https://archive.org/download/psvitaalive-vitau2-nfsu2port/vitau2%20v0.91.4-preview.vpk",
       "rec": true
     }
   ]
