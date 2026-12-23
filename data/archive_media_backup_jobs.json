@@ -48,18 +48,6 @@
         "sha256": "c2192e9e7fb7315544cccdc1c35eb519cda94455666c86488561cfa0bbb0e081"
       },
       "created_at": "2026-12-23T11:52:56+00:00"
-    },
-    "b70eda693f475c07215234e60b185875a94c9258897f2626dd30b2b9b4229229": {
-      "app_id": "coverflow-vita",
-      "identifier": "psvitaalive-coverflow-vita-cfvita001",
-      "filename": "media_6efe7d8a580dd64421b20af04d5ecf86fb9d76507dc046bfdcb09443202a9c7f.png",
-      "source_url": "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/v1.1-settings.png",
-      "info": {
-        "size": 154975,
-        "md5": "9568fbfcd87582fd7532885748ca5d04",
-        "sha256": "6efe7d8a580dd64421b20af04d5ecf86fb9d76507dc046bfdcb09443202a9c7f"
-      },
-      "created_at": "2026-12-23T11:53:01+00:00"
     }
   },
   "completed": {
@@ -350,6 +338,14 @@
       "source_url": "https://www.rinnegatamante.eu/vitadb/screenshots/dfd827eb465a9950e018754abf794bc1decabee6f7d7cb6848884a386d72f510.png",
       "sha256": "b40c4132bde59f0def9e6a668f39ef35b3a221a3a184f1b6622cba8847a6b1cd",
       "completed_at": "2026-12-23T11:52:53+00:00"
+    },
+    "b70eda693f475c07215234e60b185875a94c9258897f2626dd30b2b9b4229229": {
+      "app_id": "coverflow-vita",
+      "identifier": "psvitaalive-coverflow-vita-cfvita001",
+      "filename": "media_6efe7d8a580dd64421b20af04d5ecf86fb9d76507dc046bfdcb09443202a9c7f.png",
+      "source_url": "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/v1.1-settings.png",
+      "sha256": "6efe7d8a580dd64421b20af04d5ecf86fb9d76507dc046bfdcb09443202a9c7f",
+      "completed_at": "2026-12-23T11:59:02+00:00"
     }
   }
 }
