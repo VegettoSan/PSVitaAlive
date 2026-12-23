@@ -42,7 +42,8 @@
   },
   "attempted": [
     "autoplugin-rt3 v3.0.5.vpk",
-    "icon0.png"
+    "icon0.png",
+    "shot_01.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-23T11:44:40+00:00",
