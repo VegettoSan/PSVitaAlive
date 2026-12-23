@@ -1,5 +1,98 @@
 [
   {
+    "id": "amiganexus",
+    "tid": "AMGNXS001",
+    "n": "AmigaNexus",
+    "d": "AmigaNexus is an exclusive PlayStation Vita Amiga emulator and game launcher featuring an **Amiga Vision-inspired dual-pane interface without tabs",
+    "ld": "AmigaNexus** is an exclusive PlayStation Vita Amiga emulator and game launcher featuring an **Amiga Vision-inspired dual-pane interface without tabs**, built on the UAE4ALL2 HD Vita core.",
+    "aids": [
+      "theherogac"
+    ],
+    "cid": "emulators",
+    "sids": [
+      "amiga",
+      "commodore"
+    ],
+    "req": "- Important: No copyrighted Amiga Kickstart ROMs or games are included with AmigaNexus. You must provide your own legally dumped Kickstart ROMs (or Amiga Forever ROMs + rom.key).\n- In order to use UAE4ARM you need an Amiga Bios image (kickstart rom). Place all your roms and the keyfiles (if required)\n- Select the required kickstart ROM for the Amiga you want to emulate.\n- \"Extended ROM File\" is required for CD32 and Cardridge ROM is required for CD32fmv and Action Replay.",
+    "st": "Archive",
+    "v": "1.03",
+    "vd": "2026-12-23",
+    "sz": 7519923,
+    "ic": "https://archive.org/download/psvitaalive-amiganexus-amgnxs001/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-amiganexus-amgnxs001/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1493024320",
+    "su": "https://github.com/theheroGAC/AmigaNexus",
+    "rp": "https://github.com/theheroGAC/AmigaNexus/releases/tag/1.01",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/theheroGAC/AmigaNexus"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/theheroGAC/AmigaNexus/releases/download/1.03/AmigaNexus.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "gangstar-rio",
+    "tid": "G4HM00001",
+    "n": "Gangstar Rio",
+    "d": "Gangstar Rio: City of Saints for PlayStation Vita, using the Android ARMv7 version of the game.",
+    "ld": "Gangstar Rio: City of Saints for PlayStation Vita, using the Android ARMv7 version of the game.",
+    "aids": [
+      "brenu"
+    ],
+    "cid": "ports",
+    "sids": [
+      "open-world",
+      "action",
+      "shooter",
+      "simulation",
+      "strategy",
+      "source-port"
+    ],
+    "v": "1.0.2",
+    "vd": "2026-12-23",
+    "req": "- no data",
+    "sz": 2308836,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/brenu/gangstar-rio-vita/releases/download/v1.0.2/grio-vita-v1.0.2.vpk",
+        "sz": 2308836,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/psva-gangstar-rio-ps-vita/Game%20Files%20for%20PSVA.zip",
+        "sz": 2147483648,
+        "xp": "ux0:data/",
+        "ips": [
+          "gangstarrio"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/brenu/gangstar-rio-vita"
+      }
+    ],
+    "ic": "https://archive.org/download/psva-gangstar-rio-ps-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/psva-gangstar-rio-ps-vita/shot0.png"
+    ]
+  },
+  {
     "id": "modernflow",
     "tid": "MODFLWC01",
     "n": "ModernFlow",
@@ -101,47 +194,6 @@
     "su": "https://github.com/josephinoo/vitaForge",
     "rp": "https://github.com/josephinoo/vitaForge/releases",
     "ua": "2026-08-13T15:34:48.323857+00:00"
-  },
-  {
-    "id": "amiganexus",
-    "tid": "AMGNXS001",
-    "n": "AmigaNexus",
-    "d": "AmigaNexus is an exclusive PlayStation Vita Amiga emulator and game launcher featuring an **Amiga Vision-inspired dual-pane interface without tabs",
-    "ld": "AmigaNexus** is an exclusive PlayStation Vita Amiga emulator and game launcher featuring an **Amiga Vision-inspired dual-pane interface without tabs**, built on the UAE4ALL2 HD Vita core.",
-    "aids": [
-      "theherogac"
-    ],
-    "cid": "emulators",
-    "sids": [
-      "amiga",
-      "commodore"
-    ],
-    "req": "- Important: No copyrighted Amiga Kickstart ROMs or games are included with AmigaNexus. You must provide your own legally dumped Kickstart ROMs (or Amiga Forever ROMs + rom.key).\n- In order to use UAE4ARM you need an Amiga Bios image (kickstart rom). Place all your roms and the keyfiles (if required)\n- Select the required kickstart ROM for the Amiga you want to emulate.\n- \"Extended ROM File\" is required for CD32 and Cardridge ROM is required for CD32fmv and Action Replay.",
-    "st": "Archive",
-    "v": "1.02",
-    "vd": "2026-12-22",
-    "sz": 5886527,
-    "ic": "https://archive.org/download/psvitaalive-amiganexus-amgnxs001/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-amiganexus-amgnxs001/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1493024320",
-    "su": "https://github.com/theheroGAC/AmigaNexus",
-    "rp": "https://github.com/theheroGAC/AmigaNexus/releases/tag/1.01",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/theheroGAC/AmigaNexus"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-amiganexus-amgnxs001/amiganexus%20v1.02.vpk",
-        "rec": true
-      }
-    ]
   },
   {
     "id": "area-play",
@@ -1001,17 +1053,17 @@
       "strategy",
       "source-port"
     ],
-    "v": "0.3.4-beta",
+    "v": "0.3.5-beta",
     "vd": "2026-12-22",
     "req": "- Verify your shader compiler is at ur0:data/libshacccg.suprx (ur0:, not ux0:).\n- Create ux0:data/touhou123vita/ and copy the four required files from your lawful game installation directly into it. Do not put them in an extra subfolder or ZIP archive.",
-    "sz": 26651214,
+    "sz": 26656173,
     "st": "Verified",
     "l": [
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://archive.org/download/touhou-12-3-vita/touhou12-3vita-hisoutensoku%20v0.3.4-beta.vpk",
-        "sz": 26651214,
+        "u": "https://github.com/Botarguirix/Touhou123Vita/releases/download/v0.3.5-beta/Touhou123Vita-beta-0.3.5.vpk",
+        "sz": 26656173,
         "rec": true
       },
       {
@@ -13568,58 +13620,6 @@
         "u": "https://archive.org/download/psvitaalive-poke-survivors-vita/poke-survivors-vita%20v0.9.2.vpk",
         "rec": true
       }
-    ]
-  },
-  {
-    "id": "gangstar-rio",
-    "tid": "G4HM00001",
-    "n": "Gangstar Rio",
-    "d": "Gangstar Rio: City of Saints for PlayStation Vita, using the Android ARMv7 version of the game.",
-    "ld": "Gangstar Rio: City of Saints for PlayStation Vita, using the Android ARMv7 version of the game.",
-    "aids": [
-      "brenu"
-    ],
-    "cid": "ports",
-    "sids": [
-      "open-world",
-      "action",
-      "shooter",
-      "simulation",
-      "strategy",
-      "source-port"
-    ],
-    "v": "1.0.1",
-    "vd": "2026-11-24",
-    "req": "- no data",
-    "sz": 2306867,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psva-gangstar-rio-ps-vita/grio-vita-v1.0.1.vpk",
-        "sz": 2306867,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/psva-gangstar-rio-ps-vita/Game%20Files%20for%20PSVA.zip",
-        "sz": 2147483648,
-        "xp": "ux0:data/",
-        "ips": [
-          "gangstarrio"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/brenu/gangstar-rio-vita"
-      }
-    ],
-    "ic": "https://archive.org/download/psva-gangstar-rio-ps-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/psva-gangstar-rio-ps-vita/shot0.png"
     ]
   },
   {
