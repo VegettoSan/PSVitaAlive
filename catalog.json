@@ -130,6 +130,47 @@
     "rp": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/releases/tag/v3.0.5"
   },
   {
+    "id": "duskonvita",
+    "tid": "TWVT00001",
+    "n": "DuskOnVita",
+    "d": "Independent, unofficial PS Vita port built on Dusklight.",
+    "ld": "A fan port of **The Legend of Zelda: Twilight Princess** to the PlayStation Vita. Unofficial, and very much a work in progress.",
+    "aids": [
+      "nathanknet"
+    ],
+    "cid": "ports",
+    "sids": [
+      "action",
+      "adventure"
+    ],
+    "req": "- to the PS Vita, built on Dusklight. No game data is included: you need your own dump of the\n- No game data in here. You bring your own legally obtained copy of the game.\n- Copy your disc image into ux0:data/twilight-vita/ (the game creates the folder the first time",
+    "st": "Archive",
+    "v": "0.9.5",
+    "vd": "2026-12-23",
+    "sz": 13263881,
+    "ic": "https://archive.org/download/psvitaalive-duskonvita/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-duskonvita/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1430483889",
+    "su": "https://github.com/NathanKneT/DuskOnVita",
+    "rp": "https://github.com/NathanKneT/DuskOnVita/releases/tag/v0.9.1",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/NathanKneT/DuskOnVita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/NathanKneT/DuskOnVita/releases/download/v0.9.5/DuskOnVita.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "dust-an-elysian-tail-vita",
     "tid": "DUST00001",
     "n": "Dust: An Elysian Tail",
@@ -303,6 +344,94 @@
     "cl": "1.23: added English and Japanese language switching and Japanese UI/story add-on support; fixes language-change and save-operation wait dialogs. Japanese requires the separate language-ja.mrg and language-ja-ui add-ons. Install the matching three-volume PAK set."
   },
   {
+    "id": "nestfolder",
+    "tid": "NESTF0001",
+    "n": "nestfolder",
+    "d": "Organize LiveArea bubbles in nested folders.",
+    "ld": "Organize LiveArea bubbles in nested folders.",
+    "aids": [
+      "emrhky"
+    ],
+    "cid": "customization",
+    "sids": [
+      "livearea"
+    ],
+    "req": "The installer includes the required shell plugin. Do not use it with livearea_nolimits.",
+    "st": "Verified",
+    "v": "1.1.0",
+    "vd": "2026-12-23",
+    "sz": 97256,
+    "ic": "https://archive.org/download/psvitaalive-nestfolder/icon0.png",
+    "su": "https://github.com/emrhky/nestfolder",
+    "rp": "https://github.com/emrhky/nestfolder/releases/tag/v1.0.3",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/emrhky/nestfolder/releases/download/v1.1.0/nestfolder.vpk",
+        "sz": 97256,
+        "rec": true
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/emrhky/nestfolder"
+      }
+    ],
+    "ss": [
+      "https://archive.org/download/psvitaalive-nestfolder/icon0.png"
+    ]
+  },
+  {
+    "id": "nfs-hot-pursuit-2",
+    "tid": "NFSHP2002",
+    "n": "NFS Hot Pursuit 2",
+    "d": "A native port of Need for Speed: Hot Pursuit 2 (PS2) for the PlayStation Vita.",
+    "ld": "A native PlayStation Vita port of Need for Speed: Hot Pursuit 2, built on a C++ reimplementation of the PS2 game's engine and running the PS2 disc's own data on the console. That covers the front end, cars, tracks, cops, HUD, movies, speech, sound effects and music.\n\nThe goal is to play like the PS2 original. Gameplay, physics, AI and handling keep the retail behaviour; every Vita optimisation is checked against the reference code for identical results. There is no emulation and no recompiler: the game runs as native ARM code.",
+    "aids": [
+      "elmnt22"
+    ],
+    "cid": "ports",
+    "sids": [
+      "racing",
+      "simulation",
+      "source-port"
+    ],
+    "v": "0.2.0-beta",
+    "vd": "2026-12-23",
+    "req": "- Need for Speed: Hot Pursuit 2 for PS2, PAL version 1.00 (SLES-50731). Other regions and versions are not supported.\n- libshacccg.suprx extracted to ur0:data/libshacccg.suprx. The renderer compiles some shaders on the console and needs it.\n- About 3.2 GB free on the memory card for the game data.",
+    "sz": 12602687,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/elmnt22/vita-nfshp2/releases/download/v0.2.0-beta/NFSHP2.vpk",
+        "sz": 12602687,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/psva-need-for-speed-hot-pursuit-2-ps-vita/Game%20Files%20for%20PSVA.zip",
+        "sz": 3113851290,
+        "xp": "ux0:data/",
+        "ips": [
+          "NFSHP2"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/elmnt22/vita-nfshp2"
+      }
+    ],
+    "ic": "https://archive.org/download/psva-need-for-speed-hot-pursuit-2-ps-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/psva-need-for-speed-hot-pursuit-2-ps-vita/shot0.png"
+    ]
+  },
+  {
     "id": "oldtsik-vita",
     "tid": "BGHD00001",
     "n": "Tsukihime Classic (PS Vita Port)",
@@ -408,6 +537,47 @@
     "ic": "https://archive.org/download/pacn-jump-ps-vita/icon0.png",
     "ss": [
       "https://archive.org/download/pacn-jump-ps-vita/Shot0.png"
+    ]
+  },
+  {
+    "id": "punisher-vita",
+    "tid": "PUNR00001",
+    "n": "The Punisher",
+    "d": "The Punisher (PC, 2005) native PS Vita port - releases (bring your own copy of the game)",
+    "ld": "The Punisher (PC, 2005) running natively on the PS Vita. No emulator.",
+    "aids": [
+      "henrykun55"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- No game files are included. You need your own copy of The Punisher for PC.\n- To install CapUnlocker, copy CapUnlocker.skprx to ur0:tai/, add this line under KERNEL in ur0:tai/config.txt and restart the Vita:\n- Copy your game folder (the PC installation, the folder that has pun.exe and dvd_pc) to ux0:data/punisher/pc/ over USB or FTP with VitaShell.",
+    "st": "Archive",
+    "v": "0.5.0",
+    "vd": "2026-12-23",
+    "sz": 11130522,
+    "ic": "https://archive.org/download/psvitaalive-punisher-vita-punr00001/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-punisher-vita-punr00001/shot_01.png",
+      "https://archive.org/download/psvitaalive-punisher-vita-punr00001/shot_02.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1502482790",
+    "su": "https://github.com/HenryKun55/punisher-vita",
+    "rp": "https://github.com/HenryKun55/punisher-vita/releases/tag/v0.3.1",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/HenryKun55/punisher-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/HenryKun55/punisher-vita/releases/download/v0.5.0/punisher.vpk",
+        "rec": true
+      }
     ]
   },
   {
@@ -669,6 +839,136 @@
       }
     ],
     "rp": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/releases/tag/taizeppelin-v1.2"
+  },
+  {
+    "id": "todvita",
+    "tid": "TODR00002",
+    "n": "Total Overdose",
+    "d": "Homebrew port of Total Overdose for PS Vita (BYOF — GOG PC version required).",
+    "ld": "An unofficial, non-commercial PS Vita port of *Total Overdose: A Gunslinger's Tale in Mexico* (PC, 2005), made by static recompilation of the original PC executable: the game's own code and logic run natively on the Vita, at 960×544 and 30 fps, with PS2-style controls and native PS Vita trophies. On the console the installed game is called Total Overdose** (title ID `TODR00002`).",
+    "aids": [
+      "andry90120"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- Install TODR.vpk via VitaShell (the installed game title on PS Vita appears as Total Overdose) and place your game data files in the expected folder as explained in README.md.\n- You need the GOG PC version of Total Overdose. This repository and its releases contain no game data: the\n- On a PS Vita set up for homebrew (HENkaku/Ensō), copy TODR.vpk to the console and install it with VitaShell.\n- Create the folder ux0:data/tod_claude/ with an empty data/ folder in it. Copy these files from your GOG\n- Trophies need the NoTrpDrm plugin on custom firmware. Without it the game runs normally, without trophies; to opt out,",
+    "st": "Archive",
+    "v": "1.2",
+    "vd": "2026-12-23",
+    "sz": 14501614,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/ports.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/ports.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1494458123",
+    "su": "https://github.com/andry90120/TODVita",
+    "rp": "https://github.com/andry90120/TODVita/releases/tag/v1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/andry90120/TODVita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/andry90120/TODVita/releases/download/v1.2/TODVita.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "touhou12-3vita-hisoutensoku",
+    "tid": "THSV12302",
+    "n": "Touhou12.3Vita Hisoutensoku",
+    "d": "Experimental native PS Vita port research and practice prototype for Touhou 12.3",
+    "ld": "Experimental native PS Vita port research and practice prototype for Touhou 12.3",
+    "aids": [
+      "botarguirix"
+    ],
+    "cid": "ports",
+    "sids": [
+      "fighting",
+      "puzzle",
+      "strategy",
+      "source-port"
+    ],
+    "v": "0.3.6-beta",
+    "vd": "2026-12-23",
+    "req": "- Verify your shader compiler is at ur0:data/libshacccg.suprx (ur0:, not ux0:).\n- Create ux0:data/touhou123vita/ and copy the four required files from your lawful game installation directly into it. Do not put them in an extra subfolder or ZIP archive.",
+    "sz": 26659456,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Botarguirix/Touhou123Vita/releases/download/v0.3.6-beta/Touhou123Vita-beta-0.3.6.vpk",
+        "sz": 26659456,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/touhou-12-3-vita/Game%20Files%20for%20PSVA.zip",
+        "sz": 2147483648,
+        "xp": "ux0:data/",
+        "ips": [
+          "touhou123vita"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/Botarguirix/Touhou123Vita"
+      }
+    ],
+    "ic": "https://archive.org/download/touhou-12-3-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/touhou-12-3-vita/Shot0.png"
+    ]
+  },
+  {
+    "id": "towers-rebuilt-vita",
+    "tid": "LOTR00002",
+    "n": "The Towers Rebuilt",
+    "d": "Unofficial readable C rewrite of LOTR: The Two Towers, ported to the PS Vita from XBOX",
+    "ld": "An unofficial, non-commercial port of *The Lord of the Rings: The Two Towers* (2002) to the PS Vita**. The game's code has been rewritten by hand as readable C, function by function, using the PS2 and Xbox releases as references. The Vita runs the rewritten game natively, with its own renderer, sound mixer and controls. It is not an emulator, and it is not a recompilation.",
+    "aids": [
+      "maxxieheart"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- This download contains no game data. You need your own copy of the game (USA retail; the Xbox disc, and the PS2 disc for the Vita's button pictures) and the steps in the README (https://github.com/maxxieheart/towers-rebuilt-vita#download) to extract it and copy it to your Vita.\n- A trophy pack with 22 trophies and its own icons (needs the NoTrpDrm plugin)\n- No game data and no original code are in this repository. You need your own, legally\n- videos and texts from files you extract from your own disc. Please don't ask for game files\n- with its own icons: still no game data. You still need your own discs and the steps below,\n- Install the downloaded LOTR.vpk and copy for-vita\\lotr into ux0:data (step 3 below).\n- To install it, add CapUnlocker.skprx under KERNEL in ur0:tai/config.txt and reboot.\n- Copy for-vita\\LOTR.vpk to ux0: and the folder for-vita\\lotr into ux0:data.\n- In VitaShell, highlight ux0:LOTR.vpk, press CROSS and choose Install.",
+    "st": "Archive",
+    "v": "2.0",
+    "vd": "2026-12-23",
+    "sz": 9351516,
+    "ic": "https://archive.org/download/psvitaalive-towers-rebuilt-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-towers-rebuilt-vita/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1485837702",
+    "su": "https://github.com/maxxieheart/towers-rebuilt-vita",
+    "rp": "https://github.com/maxxieheart/towers-rebuilt-vita/releases/tag/v1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/maxxieheart/towers-rebuilt-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/maxxieheart/towers-rebuilt-vita/releases/download/v2.0/LOTR.vpk",
+        "rec": true
+      }
+    ]
   },
   {
     "id": "tsik-vita",
@@ -1569,47 +1869,6 @@
     ]
   },
   {
-    "id": "punisher-vita",
-    "tid": "PUNR00001",
-    "n": "The Punisher",
-    "d": "The Punisher (PC, 2005) native PS Vita port - releases (bring your own copy of the game)",
-    "ld": "The Punisher (PC, 2005) running natively on the PS Vita. No emulator.",
-    "aids": [
-      "henrykun55"
-    ],
-    "cid": "ports",
-    "sids": [
-      "other"
-    ],
-    "req": "- No game files are included. You need your own copy of The Punisher for PC.\n- To install CapUnlocker, copy CapUnlocker.skprx to ur0:tai/, add this line under KERNEL in ur0:tai/config.txt and restart the Vita:\n- Copy your game folder (the PC installation, the folder that has pun.exe and dvd_pc) to ux0:data/punisher/pc/ over USB or FTP with VitaShell.",
-    "st": "Archive",
-    "v": "0.3.2",
-    "vd": "2026-12-22",
-    "sz": 11101943,
-    "ic": "https://archive.org/download/psvitaalive-punisher-vita-punr00001/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-punisher-vita-punr00001/shot_01.png",
-      "https://archive.org/download/psvitaalive-punisher-vita-punr00001/shot_02.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1502482790",
-    "su": "https://github.com/HenryKun55/punisher-vita",
-    "rp": "https://github.com/HenryKun55/punisher-vita/releases/tag/v0.3.1",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/HenryKun55/punisher-vita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-punisher-vita-punr00001/punisher-vita%20v0.3.2.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
     "id": "stardroid-vita",
     "tid": "STDR00001",
     "n": "StarDroid Vita",
@@ -1649,56 +1908,6 @@
       "https://raw.githubusercontent.com/AzRunRCE/stardroid-vita/main/screenshots/5-map-selection.png"
     ],
     "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/ports.png"
-  },
-  {
-    "id": "touhou12-3vita-hisoutensoku",
-    "tid": "THSV12302",
-    "n": "Touhou12.3Vita Hisoutensoku",
-    "d": "Experimental native PS Vita port research and practice prototype for Touhou 12.3",
-    "ld": "Experimental native PS Vita port research and practice prototype for Touhou 12.3",
-    "aids": [
-      "botarguirix"
-    ],
-    "cid": "ports",
-    "sids": [
-      "fighting",
-      "puzzle",
-      "strategy",
-      "source-port"
-    ],
-    "v": "0.3.5-beta",
-    "vd": "2026-12-22",
-    "req": "- Verify your shader compiler is at ur0:data/libshacccg.suprx (ur0:, not ux0:).\n- Create ux0:data/touhou123vita/ and copy the four required files from your lawful game installation directly into it. Do not put them in an extra subfolder or ZIP archive.",
-    "sz": 26656173,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/touhou-12-3-vita/touhou12-3vita-hisoutensoku%20v0.3.5-beta.vpk",
-        "sz": 26656173,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/touhou-12-3-vita/Game%20Files%20for%20PSVA.zip",
-        "sz": 2147483648,
-        "xp": "ux0:data/",
-        "ips": [
-          "touhou123vita"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/Botarguirix/Touhou123Vita"
-      }
-    ],
-    "ic": "https://archive.org/download/touhou-12-3-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/touhou-12-3-vita/Shot0.png"
-    ]
   },
   {
     "id": "umd-player",
@@ -3548,46 +3757,6 @@
     "cl": "First stable PS Vita release. Native controls, controller-friendly menus, missions and Endless mode, audio and performance improvements, working shop, saves, optional cheats and debug logging.",
     "ss": [
       "https://archive.org/download/psvitaalive-spell-sword-spell0110/icon0.png"
-    ]
-  },
-  {
-    "id": "towers-rebuilt-vita",
-    "tid": "LOTR00002",
-    "n": "The Towers Rebuilt",
-    "d": "Unofficial readable C rewrite of LOTR: The Two Towers, ported to the PS Vita from XBOX",
-    "ld": "An unofficial, non-commercial port of *The Lord of the Rings: The Two Towers* (2002) to the PS Vita**. The game's code has been rewritten by hand as readable C, function by function, using the PS2 and Xbox releases as references. The Vita runs the rewritten game natively, with its own renderer, sound mixer and controls. It is not an emulator, and it is not a recompilation.",
-    "aids": [
-      "maxxieheart"
-    ],
-    "cid": "ports",
-    "sids": [
-      "other"
-    ],
-    "req": "- This download contains no game data. You need your own copy of the game (USA retail; the Xbox disc, and the PS2 disc for the Vita's button pictures) and the steps in the README (https://github.com/maxxieheart/towers-rebuilt-vita#download) to extract it and copy it to your Vita.\n- A trophy pack with 22 trophies and its own icons (needs the NoTrpDrm plugin)\n- No game data and no original code are in this repository. You need your own, legally\n- videos and texts from files you extract from your own disc. Please don't ask for game files\n- with its own icons: still no game data. You still need your own discs and the steps below,\n- Install the downloaded LOTR.vpk and copy for-vita\\lotr into ux0:data (step 3 below).\n- To install it, add CapUnlocker.skprx under KERNEL in ur0:tai/config.txt and reboot.\n- Copy for-vita\\LOTR.vpk to ux0: and the folder for-vita\\lotr into ux0:data.\n- In VitaShell, highlight ux0:LOTR.vpk, press CROSS and choose Install.",
-    "st": "Archive",
-    "v": "1.9",
-    "vd": "2026-12-20",
-    "sz": 9344170,
-    "ic": "https://archive.org/download/psvitaalive-towers-rebuilt-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-towers-rebuilt-vita/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1485837702",
-    "su": "https://github.com/maxxieheart/towers-rebuilt-vita",
-    "rp": "https://github.com/maxxieheart/towers-rebuilt-vita/releases/tag/v1.0",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/maxxieheart/towers-rebuilt-vita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-towers-rebuilt-vita/towers-rebuilt-vita%20v1.9.vpk",
-        "rec": true
-      }
     ]
   },
   {
@@ -5452,47 +5621,6 @@
     "cl": "Both games now load directly from the VPK. Existing saves and settings are preserved. Updated two-Vita multiplayer instructions."
   },
   {
-    "id": "duskonvita",
-    "tid": "TWVT00001",
-    "n": "DuskOnVita",
-    "d": "Independent, unofficial PS Vita port built on Dusklight.",
-    "ld": "A fan port of **The Legend of Zelda: Twilight Princess** to the PlayStation Vita. Unofficial, and very much a work in progress.",
-    "aids": [
-      "nathanknet"
-    ],
-    "cid": "ports",
-    "sids": [
-      "action",
-      "adventure"
-    ],
-    "req": "- to the PS Vita, built on Dusklight. No game data is included: you need your own dump of the\n- No game data in here. You bring your own legally obtained copy of the game.\n- Copy your disc image into ux0:data/twilight-vita/ (the game creates the folder the first time",
-    "st": "Archive",
-    "v": "0.9.2",
-    "vd": "2026-12-15",
-    "sz": 11894878,
-    "ic": "https://archive.org/download/psvitaalive-duskonvita/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-duskonvita/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1430483889",
-    "su": "https://github.com/NathanKneT/DuskOnVita",
-    "rp": "https://github.com/NathanKneT/DuskOnVita/releases/tag/v0.9.1",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/NathanKneT/DuskOnVita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-duskonvita/duskonvita%20v0.9.2.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
     "id": "egg-of-time-vita",
     "tid": "EGGT00001",
     "n": "Egg of Time (Chrono Trigger)",
@@ -6742,46 +6870,6 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://github.com/jannygat/skald-vita/releases/download/v.0.5/skald.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
-    "id": "todvita",
-    "tid": "TODR00002",
-    "n": "Total Overdose",
-    "d": "Homebrew port of Total Overdose for PS Vita (BYOF — GOG PC version required).",
-    "ld": "An unofficial, non-commercial PS Vita port of *Total Overdose: A Gunslinger's Tale in Mexico* (PC, 2005), made by static recompilation of the original PC executable: the game's own code and logic run natively on the Vita, at 960×544 and 30 fps, with PS2-style controls and native PS Vita trophies. On the console the installed game is called Total Overdose** (title ID `TODR00002`).",
-    "aids": [
-      "andry90120"
-    ],
-    "cid": "ports",
-    "sids": [
-      "other"
-    ],
-    "req": "- Install TODR.vpk via VitaShell (the installed game title on PS Vita appears as Total Overdose) and place your game data files in the expected folder as explained in README.md.\n- You need the GOG PC version of Total Overdose. This repository and its releases contain no game data: the\n- On a PS Vita set up for homebrew (HENkaku/Ensō), copy TODR.vpk to the console and install it with VitaShell.\n- Create the folder ux0:data/tod_claude/ with an empty data/ folder in it. Copy these files from your GOG\n- Trophies need the NoTrpDrm plugin on custom firmware. Without it the game runs normally, without trophies; to opt out,",
-    "st": "Archive",
-    "v": "1.0.1",
-    "vd": "2026-12-13",
-    "sz": 13285861,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/ports.png",
-    "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/ports.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1494458123",
-    "su": "https://github.com/andry90120/TODVita",
-    "rp": "https://github.com/andry90120/TODVita/releases/tag/v1.0",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/andry90120/TODVita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-todvita/todvita%20v1.0.1.vpk",
         "rec": true
       }
     ]
@@ -8726,55 +8814,6 @@
         "u": "https://archive.org/download/psvitaalive-inthunt-vita/inthunt-vita%20v1.0.vpk",
         "rec": true
       }
-    ]
-  },
-  {
-    "id": "nfs-hot-pursuit-2",
-    "tid": "NFSHP2002",
-    "n": "NFS Hot Pursuit 2",
-    "d": "A native port of Need for Speed: Hot Pursuit 2 (PS2) for the PlayStation Vita.",
-    "ld": "A native PlayStation Vita port of Need for Speed: Hot Pursuit 2, built on a C++ reimplementation of the PS2 game's engine and running the PS2 disc's own data on the console. That covers the front end, cars, tracks, cops, HUD, movies, speech, sound effects and music.\n\nThe goal is to play like the PS2 original. Gameplay, physics, AI and handling keep the retail behaviour; every Vita optimisation is checked against the reference code for identical results. There is no emulation and no recompiler: the game runs as native ARM code.",
-    "aids": [
-      "elmnt22"
-    ],
-    "cid": "ports",
-    "sids": [
-      "racing",
-      "simulation",
-      "source-port"
-    ],
-    "v": "0.1.4-alpha",
-    "vd": "2026-12-08",
-    "req": "- Need for Speed: Hot Pursuit 2 for PS2, PAL version 1.00 (SLES-50731). Other regions and versions are not supported.\n- libshacccg.suprx extracted to ur0:data/libshacccg.suprx. The renderer compiles some shaders on the console and needs it.\n- About 3.2 GB free on the memory card for the game data.",
-    "sz": 4272876,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psva-need-for-speed-hot-pursuit-2-ps-vita/nfs-hot-pursuit-2%20v0.1.4-alpha.vpk",
-        "sz": 4272876,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/psva-need-for-speed-hot-pursuit-2-ps-vita/Game%20Files%20for%20PSVA.zip",
-        "sz": 3113851290,
-        "xp": "ux0:data/",
-        "ips": [
-          "NFSHP2"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/elmnt22/vita-nfshp2"
-      }
-    ],
-    "ic": "https://archive.org/download/psva-need-for-speed-hot-pursuit-2-ps-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/psva-need-for-speed-hot-pursuit-2-ps-vita/shot0.png"
     ]
   },
   {
@@ -21840,45 +21879,6 @@
     "ss": [
       "https://archive.org/download/ff6-vita/shot0.png",
       "https://archive.org/download/ff6-vita/shot1.png"
-    ]
-  },
-  {
-    "id": "nestfolder",
-    "tid": "NESTF0001",
-    "n": "nestfolder",
-    "d": "Organize LiveArea bubbles in nested folders.",
-    "ld": "Organize LiveArea bubbles in nested folders.",
-    "aids": [
-      "emrhky"
-    ],
-    "cid": "customization",
-    "sids": [
-      "livearea"
-    ],
-    "req": "The installer includes the required shell plugin. Do not use it with livearea_nolimits.",
-    "st": "Verified",
-    "v": "1.0.3",
-    "vd": "2026-11-01",
-    "sz": 99169,
-    "ic": "https://archive.org/download/psvitaalive-nestfolder/icon0.png",
-    "su": "https://github.com/emrhky/nestfolder",
-    "rp": "https://github.com/emrhky/nestfolder/releases/tag/v1.0.3",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-nestfolder/nestfolder%20v1.0.3.vpk",
-        "sz": 99169,
-        "rec": true
-      },
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/emrhky/nestfolder"
-      }
-    ],
-    "ss": [
-      "https://archive.org/download/psvitaalive-nestfolder/icon0.png"
     ]
   },
   {
