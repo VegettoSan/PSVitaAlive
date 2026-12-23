@@ -48,7 +48,7 @@
     "shot_03.png",
     "SOURCES.txt"
   ],
-  "status": "CREATING",
+  "status": "PUBLISHED_VERIFIED",
   "created_at": "2026-12-23T15:00:29+00:00",
   "source_spec": {
     "automatic": true,
@@ -63,5 +63,6 @@
     "size": 102453,
     "sha256": "913b027fd857a2acd6b995fc620acc1741d3db1d44842efd2aa3bff6b13ed62b",
     "creator": "Willems Davy"
-  }
+  },
+  "completed_at": "2026-12-23T16:49:35+00:00"
 }

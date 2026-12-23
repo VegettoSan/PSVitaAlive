@@ -16,11 +16,11 @@
   "v": "1.1",
   "vd": "2026-12-11",
   "sz": 102453,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/puztrix-embedded/cf001ac49639b0902c0b92d2c64e032bd5e561b417135c4762d976157f5bfbce.png",
+  "ic": "https://archive.org/download/psvitaalive-puztrix-embedded-joyr00010/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/puztrix-embedded/cbc5db3168d203548bb51ac23f1ac6e2cb306142c499090f59aed26e45230b01.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/puztrix-embedded/602ad732b08d2aa13a623b7d9416e7d0c95cd87c887df8864ac4f264e66bd576.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/puztrix-embedded/ebf17057ffdf4fc1c3786f132b00c80989aec789115a09d9881a68e9a69d87cc.png"
+    "https://archive.org/download/psvitaalive-puztrix-embedded-joyr00010/shot_01.png",
+    "https://archive.org/download/psvitaalive-puztrix-embedded-joyr00010/shot_02.png",
+    "https://archive.org/download/psvitaalive-puztrix-embedded-joyr00010/shot_03.png"
   ],
   "sn": "Orbit",
   "si": "gh:1489322084",
@@ -35,7 +35,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/joyrider3774/puztrix_embedded/releases/download/v1.1/Vita_Puztrix.vpk",
+      "u": "https://archive.org/download/psvitaalive-puztrix-embedded-joyr00010/puztrix-embedded%20v1.1.vpk",
       "rec": true
     }
   ]
