@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/angry-birds-epic-vita/7b2481ff35f951104f8d1db0780565443b9708dd11d397d5f129654842091bc7.png": "shot_01.png"
   },
   "attempted": [
-    "angry-birds-epic-vita v1.0.vpk"
+    "angry-birds-epic-vita v1.0.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-23T07:19:13+00:00",
