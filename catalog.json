@@ -896,9 +896,9 @@
     "v": "1.0",
     "vd": "2026-12-22",
     "sz": 1701095,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/angry-birds-epic-vita/d24c06dcdf3bcd907af919de120a25442dec000c3cb2aa3ff10639db52be7e58.png",
+    "ic": "https://archive.org/download/psvitaalive-angry-birds-epic-vita-epic00001/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/angry-birds-epic-vita/7b2481ff35f951104f8d1db0780565443b9708dd11d397d5f129654842091bc7.png"
+      "https://archive.org/download/psvitaalive-angry-birds-epic-vita-epic00001/shot_01.png"
     ],
     "sn": "Orbit",
     "si": "gh:1507542812",
@@ -913,7 +913,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/DDGLyt/angry-birds-epic-vita/releases/download/v1.0/epic.vpk",
+        "u": "https://archive.org/download/psvitaalive-angry-birds-epic-vita-epic00001/angry-birds-epic-vita%20v1.0.vpk",
         "rec": true
       }
     ]
