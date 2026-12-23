@@ -16,12 +16,12 @@
   "v": "1.0.1",
   "vd": "2026-12-22",
   "sz": 5140365,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nfspu/84e2cf5c5e0c2bec2e1340662f7577e26b27902520a58bbee49008e92b07521b.png",
+  "ic": "https://archive.org/download/psvitaalive-nfspu-nfspu0001/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nfspu/101b77b4b4c3d5f7a53bd85cf2861f88af558da8aca930624f3b0987a0a141af.jpg",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nfspu/b92b59c38085c7444a0aa00dbbfce13aecfbf35f2a442cd753904add80adc576.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nfspu/0721c4284f83c81ac83a616ff2a12c926b0422b514f1e3397c42f3baf27cdc9f.jpg",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nfspu/0cf3a932edcab237d0ec9c4c06b3aedef71052dd59060928f7f82d251b013443.jpg"
+    "https://archive.org/download/psvitaalive-nfspu-nfspu0001/shot_01.jpg",
+    "https://archive.org/download/psvitaalive-nfspu-nfspu0001/shot_02.png",
+    "https://archive.org/download/psvitaalive-nfspu-nfspu0001/shot_03.jpg",
+    "https://archive.org/download/psvitaalive-nfspu-nfspu0001/shot_04.jpg"
   ],
   "sn": "Orbit",
   "si": "gh:1504792155",
@@ -36,7 +36,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/Buyukcaglar/nfspu/releases/download/v1.0.1/NFSPU-v1.0.1-PSVita-nodata.vpk",
+      "u": "https://archive.org/download/psvitaalive-nfspu-nfspu0001/nfspu%20v1.0.1.vpk",
       "rec": true
     }
   ]
