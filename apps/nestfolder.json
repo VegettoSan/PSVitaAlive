@@ -13,9 +13,9 @@
   ],
   "req": "The installer includes the required shell plugin. Do not use it with livearea_nolimits.",
   "st": "Verified",
-  "v": "1.0.3",
-  "vd": "2026-11-01",
-  "sz": 99169,
+  "v": "1.1.0",
+  "vd": "2026-12-23",
+  "sz": 97256,
   "ic": "https://archive.org/download/psvitaalive-nestfolder/icon0.png",
   "su": "https://github.com/emrhky/nestfolder",
   "rp": "https://github.com/emrhky/nestfolder/releases/tag/v1.0.3",
@@ -23,8 +23,8 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-nestfolder/nestfolder%20v1.0.3.vpk",
-      "sz": 99169,
+      "u": "https://github.com/emrhky/nestfolder/releases/download/v1.1.0/nestfolder.vpk",
+      "sz": 97256,
       "rec": true
     },
     {
