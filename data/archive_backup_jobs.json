@@ -178,6 +178,21 @@
       "sha256": "594b2a2e52dc3c43964f70e9ca2a60811f4bc558c4a193a1ea05cd74924bd657",
       "md5": "8b8296e87c346579147ce430fd740b2f",
       "reconcile_checks": 0,
+      "retry_uploads": 0,
+      "last_checked_at": "2026-12-23T00:39:54+00:00"
+    },
+    "bejeweled3-xbox360ver-vita-port": {
+      "version": "1.2.0",
+      "source_url": "https://github.com/creeperhat4-del/bejeweled3-xbox360ver-vita-port/releases/download/v1.2.0/bejeweled3.vpk",
+      "archive_identifier": "psvitaalive-bejeweled3-xbox360ver-vita-port-bjwl00003",
+      "filename": "bejeweled3-xbox360ver-vita-port v1.2.0.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-23T00:40:04+00:00",
+      "size_bytes": 37633250,
+      "title_id": "BJWL00003",
+      "sha256": "bff41840843040a8877aea4fe4e37bea44acc40461f846ce4646064c34d0904e",
+      "md5": "b6edb77620f85aaf32d4886dc210282a",
+      "reconcile_checks": 0,
       "retry_uploads": 0
     }
   },
@@ -464,14 +479,6 @@
       "last_status": "BATCH_INTERRUPTED"
     },
     {
-      "app_id": "vitatrophy",
-      "version": "0.3.0",
-      "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
-      "queued_at": "2026-12-15T17:26:02+00:00",
-      "last_deferred_at": "2026-12-22T23:12:10+00:00",
-      "last_status": "BATCH_INTERRUPTED"
-    },
-    {
       "app_id": "bully-vitamodmenu",
       "version": "1.7",
       "source_url": "https://github.com/dustinbeckford/bully-vitamodmenu/releases/download/v1.7/BullyModMenu.vpk",
@@ -518,6 +525,22 @@
       "queued_at": "2026-12-22T23:12:10+00:00",
       "last_deferred_at": "2026-12-22T23:12:10+00:00",
       "last_status": "BATCH_INTERRUPTED"
+    },
+    {
+      "app_id": "retrovault-vita",
+      "version": "2.19",
+      "source_url": "https://github.com/Humpelfunftel/RetroVault-Vita/releases/download/v2.19/RetroVaultBeta-2.19.vpk",
+      "queued_at": "2026-12-23T00:39:54+00:00",
+      "last_deferred_at": "2026-12-23T00:39:54+00:00",
+      "last_status": "VERIFYING"
+    },
+    {
+      "app_id": "vitatrophy",
+      "version": "0.3.0",
+      "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
+      "queued_at": "2026-12-15T17:26:02+00:00",
+      "last_deferred_at": "2026-12-23T00:40:02+00:00",
+      "last_status": "WAITING_SOURCE"
     }
   ]
 }
