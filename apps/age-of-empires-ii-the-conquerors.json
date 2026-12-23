@@ -1,0 +1,34 @@
+{
+  "id": "age-of-empires-ii-the-conquerors",
+  "tid": "AOE200002",
+  "n": "Age of Empires II - The Conquerors",
+  "d": "Play Age of Empires II - The Conquerors on PS Vita. A Win32/x86 runtime runs the real AGE2_X1.EXE. You must supply your own game files.",
+  "ld": "Age of Empires II - The Conquerors running natively on PlayStation Vita.\n\nThis port runs the genuine Win32 AGE2_X1.EXE through an x86-to-ARM runtime (based on D2Vita and winx86). Only the Windows layer is replaced: PE loader, import bridge and dynarec. The game itself is not rewritten.\n\nYou need your own copy of Age of Empires II - The Conquerors and the base Age of Kings files. No game file is inside this app. Keep the base game files in ux0:data/AOE2/ and copy the Conquerors CD folder to ux0:data/AOE2/CONQUERORS/ (rename EMPIRE_1.DAT to empires2_x1.dat). See the README for the full file list.\n\nFeatures:\n- Solo play, saves in ux0:data/AOE2/save/.\n- Game sound and music: MP3 music through a built-in decoder, and MIDI through a built-in synthesizer. Optional: put music1.mp3, music2.mp3, ... in ux0:data/AOE2/music/ for your own in-game music.\n- Remappable physical controls via controls.txt (seeded on first boot from controls.reference.txt), plus an on-screen keyboard for text fields.\n- Settings and diagnostics via ux0:data/AOE2/env.txt.\n- Optional: the kubridge kernel plugin, which lets the JIT pool grow and gives better crash reports.\n\nNotes:\n- Intro and logo AVI movies are stubbed out by default to keep load times short. The game's AVI files use an old Indeo format the port cannot read.\n- The app is called \"Age of Empires II - The Conquerors\" on the LiveArea and uses the title ID AOE200002. It installs beside the Age of Empires II - The Age of Kings package (AOE200001).",
+  "aids": [
+    "rasterkid"
+  ],
+  "cid": "ports",
+  "sids": [
+    "source-port",
+    "strategy"
+  ],
+  "v": "1.0.0",
+  "vd": "2026-12-23",
+  "req": "PS Vita on custom firmware (HENkaku/enso) with VitaShell. Your own copy of Age of Empires II - The Conquerors (AGE2_X1.EXE and the CONQUERORS folder) plus the base Age of Kings files in ux0:data/AOE2/. Optional: kubridge.skprx v0.2 or later.",
+  "sz": 8718172,
+  "st": "Verified",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/RasterKid/aoe2-conquerors-vita/releases/download/v1.0.0/aoe2.conq.vpk",
+      "sz": 8718172,
+      "rec": true
+    },
+    {
+      "t": "Repository",
+      "n": "Age of Empires II - The Conquerors",
+      "u": "https://github.com/RasterKid/aoe2-conquerors-vita"
+    }
+  ]
+}
