@@ -1,0 +1,51 @@
+{
+  "id": "autoplugin-rt3",
+  "tid": "RTAP00001",
+  "n": "AutoPlugin Rt:3rd",
+  "d": "Installs and manages PS Vita plugins, homebrew and boot settings from one place. Based on AutoPlugin II.",
+  "ld": "Based on AutoPlugin II by theheroGAC and ONElua (CC BY-SA 4.0).\n\n- Plugins by category and by game, with parts, conflicts and firmware checked before config.txt is written\n- Backup and profiles of config.txt, and an undo for updates that go wrong\n- SD2Vita drivers, boot animations and sounds with preview, Quick Menu\n- Apps, saves and useless files\n- 11 languages\n\nIt comes with Tai Zeppelin, a recovery menu at start, and RtLiveArea, another home screen (experimental). Written with the help of AI.",
+  "aids": [
+    "silvercrow"
+  ],
+  "cid": "plugins",
+  "sids": [
+    "system",
+    "quality-of-life"
+  ],
+  "v": "3.0.5",
+  "vd": "2026-12-23",
+  "req": "- Ensō or HENkaku, with unsafe homebrew enabled\n- Plugin files are downloaded when you install them\n- Plugins can stop the console from starting: keep a copy of config.txt, and hold L at start to skip them",
+  "sz": 8448100,
+  "st": "Verified",
+  "ic": "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/master/AUTOPLUG2/sce_sys/icon0.png",
+  "ss": [
+    "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/master/docs/images/home-rt.png",
+    "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/master/docs/images/plugins.png",
+    "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/master/docs/images/config.png"
+  ],
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/releases/download/v3.0.5/AutoPluginRt3-v3.0.5-standard.vpk",
+      "sz": 8448100,
+      "rec": true
+    },
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/SilverCrow2323/AutoPlugin-Rt3"
+    },
+    {
+      "t": "Documentation",
+      "n": "User guide",
+      "u": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/blob/master/docs/GUIDE.md"
+    },
+    {
+      "t": "Issues",
+      "n": "Issues",
+      "u": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/issues"
+    }
+  ],
+  "rp": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/releases/tag/v3.0.5"
+}
