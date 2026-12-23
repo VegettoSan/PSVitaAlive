@@ -90,20 +90,6 @@
       "last_checked_at": "2026-12-23T10:57:27+00:00",
       "recovery_status": "VERIFYING",
       "recovery_detail": "Archive.org VPK public download unavailable"
-    },
-    "soccer-physics": {
-      "version": "1.04",
-      "source_url": "https://github.com/disp06/Soccer_Physics_ps_vita/releases/download/v1.04/SP104.vpk",
-      "archive_identifier": "psvitaalive-soccer-physics",
-      "filename": "soccer-physics v1.04.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-23T11:37:33+00:00",
-      "size_bytes": 7547569,
-      "title_id": "SOCP00001",
-      "sha256": "a673e581dedcb8f012aff8d091cc7c8699eaec705c8c238530542fb2d8989549",
-      "md5": "ba1c1979add7a79b6f3b3e30a02f5be9",
-      "reconcile_checks": 0,
-      "retry_uploads": 0
     }
   },
   "superseded": {
@@ -373,20 +359,20 @@
   },
   "deferred": [
     {
-      "app_id": "vitatrophy",
-      "version": "0.3.0",
-      "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
-      "queued_at": "2026-12-15T17:26:02+00:00",
-      "last_deferred_at": "2026-12-23T10:55:27+00:00",
-      "last_status": "WAITING_SOURCE"
-    },
-    {
       "app_id": "fifa-street-2-vita",
       "version": "1.0.1",
       "source_url": "https://github.com/vitarchy/fifa-street-2-vita/releases/download/v1.0.1/fifa-street-2-vita-1.0.1.vpk",
       "queued_at": "2026-12-22T23:12:10+00:00",
       "last_deferred_at": "2026-12-23T10:57:27+00:00",
       "last_status": "VERIFYING"
+    },
+    {
+      "app_id": "vitatrophy",
+      "version": "0.3.0",
+      "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
+      "queued_at": "2026-12-15T17:26:02+00:00",
+      "last_deferred_at": "2026-12-23T11:41:37+00:00",
+      "last_status": "WAITING_SOURCE"
     }
   ]
 }
