@@ -59,21 +59,6 @@
       "retry_uploads": 0,
       "last_checked_at": "2026-12-22T16:47:43+00:00"
     },
-    "bully-vitamodmenu": {
-      "version": "1.7",
-      "source_url": "https://github.com/dustinbeckford/bully-vitamodmenu/releases/download/v1.7/BullyModMenu.vpk",
-      "archive_identifier": "psvitaalive-bully-vitamodmenu-bmmi00001",
-      "filename": "bully-vitamodmenu v1.7.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-22T23:05:41+00:00",
-      "size_bytes": 306145,
-      "title_id": "BMMI00001",
-      "sha256": "dbd1849970ecf7c41f9f07f61f0373fd4f72e4a6376a0c57feda6f41db286028",
-      "md5": "c4f418bb07f2522183377a49314798c6",
-      "reconcile_checks": 0,
-      "retry_uploads": 0,
-      "last_checked_at": "2026-12-22T23:06:56+00:00"
-    },
     "umd-player": {
       "version": "1.3.0",
       "source_url": "https://github.com/xesf/umd-player/releases/download/v1.3.0/umdplayer-v1.3.0.vpk",
@@ -472,20 +457,20 @@
       "last_status": "VERIFYING"
     },
     {
-      "app_id": "vitatrophy",
-      "version": "0.3.0",
-      "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
-      "queued_at": "2026-12-15T17:26:02+00:00",
-      "last_deferred_at": "2026-12-23T01:45:46+00:00",
-      "last_status": "WAITING_SOURCE"
-    },
-    {
       "app_id": "amiganexus",
       "version": "1.03",
       "source_url": "https://github.com/theheroGAC/AmigaNexus/releases/download/1.03/AmigaNexus.vpk",
       "queued_at": "2026-12-23T06:03:00+00:00",
       "last_deferred_at": "2026-12-23T06:03:00+00:00",
       "last_status": "VERIFYING"
+    },
+    {
+      "app_id": "vitatrophy",
+      "version": "0.3.0",
+      "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
+      "queued_at": "2026-12-15T17:26:02+00:00",
+      "last_deferred_at": "2026-12-23T06:05:16+00:00",
+      "last_status": "WAITING_SOURCE"
     }
   ]
 }
