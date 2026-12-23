@@ -105,6 +105,20 @@
       "reconcile_checks": 0,
       "retry_uploads": 0,
       "last_checked_at": "2026-12-23T13:50:09+00:00"
+    },
+    "vibe-ps-vita-music-player": {
+      "version": "1.57",
+      "source_url": "https://github.com/disp06/vibe-ps-vita-music-player/releases/download/v1.57/vibe.vpk",
+      "archive_identifier": "psvitaalive-vibe-ps-vita-music-player",
+      "filename": "vibe-ps-vita-music-player v1.57.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-23T16:25:33+00:00",
+      "size_bytes": 3774434,
+      "title_id": "VIBE00001",
+      "sha256": "92354d5a4a8610967d629496ec3c56c65995a0a08b0ab374f15d8f43f3902e32",
+      "md5": "2b06ee6c37bb995288b166f011777f23",
+      "reconcile_checks": 0,
+      "retry_uploads": 0
     }
   },
   "superseded": {
