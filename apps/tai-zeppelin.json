@@ -1,0 +1,52 @@
+{
+  "id": "tai-zeppelin",
+  "tid": "TAIZEPPELIN",
+  "n": "Tai Zeppelin",
+  "d": "A recovery menu at start for taiHEN plugins, with a log of what loads. Experimental.",
+  "ld": "Hold Square (text) or R + Square (graphics) while the Vita starts. From the menu you can start without plugins, leave one out, turn it off in config.txt, choose what goes on ux0: for that start, read the last logs, restart or turn off. If a plugin stops the start, the menu opens by itself the next time.\n\nExperimental: 1.1 has run on a PS Vita 1000 with firmware 3.65 Ensō. Version 1.2 has only passed tests on a PC and has not been tried on a console yet. Written with the help of AI.",
+  "aids": [
+    "silvercrow"
+  ],
+  "cid": "system",
+  "sids": [
+    "recovery",
+    "boot"
+  ],
+  "v": "1.2",
+  "vd": "2026-12-23",
+  "req": "- This link only copies the file. Add the line ur0:tai/taizeppelin.skprx by hand in ur0:tai/config.txt, as the FIRST line under *KERNEL: it sees only the plugins that come after it\n- It does not see the plugins of boot_config.txt\n- On PlayStation TV there is no menu\n- Restart after installing, and keep a copy of config.txt on a PC. If the Vita does not start, turn it on holding L: plugins are skipped.",
+  "sz": 44672,
+  "st": "Verified",
+  "ic": "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/master/AUTOPLUG2/sce_sys/icon0.png",
+  "ss": [
+    "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/master/screenshots/TAIZEPPELIN.png",
+    "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/master/screenshots/TAIZEPPELIN2.png"
+  ],
+  "l": [
+    {
+      "t": "Plugin",
+      "n": "taizeppelin.skprx",
+      "u": "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/v3.0.5/AUTOPLUG2/resources/plugins/taizeppelin.skprx",
+      "sz": 44672,
+      "xp": "ur0:tai/",
+      "sec": "none",
+      "rq": true
+    },
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/SilverCrow2323/AutoPlugin-Rt3"
+    },
+    {
+      "t": "Documentation",
+      "n": "README",
+      "u": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/blob/master/zeppelin/README.md"
+    },
+    {
+      "t": "Issues",
+      "n": "Issues",
+      "u": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/issues"
+    }
+  ],
+  "rp": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/releases/tag/taizeppelin-v1.2"
+}
