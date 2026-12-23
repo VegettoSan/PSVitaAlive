@@ -74,21 +74,6 @@
       "retry_uploads": 0,
       "last_checked_at": "2026-12-22T23:09:36+00:00"
     },
-    "tsik-vita": {
-      "version": "0.16",
-      "source_url": "https://github.com/ATSPwang618/tsik-vita/releases/download/0.16/tsuk-vita-0.16.vpk",
-      "archive_identifier": "psvitaalive-tsik-vita-knif00541",
-      "filename": "tsik-vita v0.16.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-23T13:48:54+00:00",
-      "size_bytes": 15155381,
-      "title_id": "KNIF00541",
-      "sha256": "a72110991124c043a856144190d882517dfdb46d4e0f9b77c7f65a8710a10271",
-      "md5": "0d4891f9d985fb29d7b47ced2ffc05ad",
-      "reconcile_checks": 0,
-      "retry_uploads": 0,
-      "last_checked_at": "2026-12-23T13:50:09+00:00"
-    },
     "vibe-ps-vita-music-player": {
       "version": "1.57",
       "source_url": "https://github.com/disp06/vibe-ps-vita-music-player/releases/download/v1.57/vibe.vpk",
@@ -415,7 +400,7 @@
       "version": "0.3.0",
       "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
       "queued_at": "2026-12-15T17:26:02+00:00",
-      "last_deferred_at": "2026-12-23T16:49:13+00:00",
+      "last_deferred_at": "2026-12-23T16:52:32+00:00",
       "last_status": "WAITING_SOURCE"
     }
   ]
