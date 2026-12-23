@@ -1252,6 +1252,21 @@
     "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
   },
   {
+    "id": "badgerfromhell",
+    "n": "badgerfromhell",
+    "b": "Developer",
+    "av": "https://avatars.githubusercontent.com/u/78120547?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/badgerfromhell",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "balder",
     "n": "Balder",
     "av": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png",
@@ -2816,6 +2831,21 @@
       }
     ],
     "ic": "https://github.com/Day-OS.png"
+  },
+  {
+    "id": "ddglyt",
+    "n": "DDGL",
+    "b": "sup",
+    "av": "https://avatars.githubusercontent.com/u/67487414?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/DDGLyt",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
   },
   {
     "id": "deathkiller",

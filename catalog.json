@@ -67,7 +67,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/brenu/gangstar-rio-vita/releases/download/v1.0.2/grio-vita-v1.0.2.vpk",
+        "u": "https://archive.org/download/psva-gangstar-rio-ps-vita/gangstar-rio%20v1.0.2.vpk",
         "sz": 2308836,
         "rec": true
       },
@@ -194,6 +194,46 @@
     "su": "https://github.com/josephinoo/vitaForge",
     "rp": "https://github.com/josephinoo/vitaForge/releases",
     "ua": "2026-08-13T15:34:48.323857+00:00"
+  },
+  {
+    "id": "angry-birds-epic-vita",
+    "tid": "EPIC00001",
+    "n": "Angry Birds Epic",
+    "d": "Unofficial PS Vita port of Angry Birds Epic (All Stars 1.2.8.1). Game files not included.",
+    "ld": "Unofficial fan-made port of Angry Birds Epic (All Stars 1.2.8.1, Android) to the PS Vita. The game's original C# code (`libil2cpp.so`) runs natively on the console. The Unity engine has been replaced by a custom C++ engine written for this port: scenes, animation, particles, audio, UI and GXM graphics.",
+    "aids": [
+      "ddglyt"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- Install the kubridge (https://github.com/bythos14/kubridge) 0.3.1 plugin: copy kubridge.skprx to ur0:tai/, add ur0:tai/kubridge.skprx under KERNEL in ur0:tai/config.txt and reboot.\n- Copy your APK to ux0:data/epic/base.apk.\n- Tested on real hardware: startup, world map and battles. Arena, events and the later areas of the map have not been tested yet, and videos are skipped. If something breaks, please open an issue and attach ux0:data/epic/log.txt.\n- Install the kubridge (https://github.com/bythos14/kubridge) 0.3.1 plugin: copy kubridge.skprx to ur0:tai/ and add ur0:tai/kubridge.skprx under KERNEL in ur0:tai/config.txt. Reboot the console.\n- Copy your All Stars 1.2.8.1 APK to ux0:data/epic/base.apk.",
+    "st": "Archive",
+    "v": "1.0",
+    "vd": "2026-12-22",
+    "sz": 1701095,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/angry-birds-epic-vita/d24c06dcdf3bcd907af919de120a25442dec000c3cb2aa3ff10639db52be7e58.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/angry-birds-epic-vita/7b2481ff35f951104f8d1db0780565443b9708dd11d397d5f129654842091bc7.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1507542812",
+    "su": "https://github.com/DDGLyt/angry-birds-epic-vita",
+    "rp": "https://github.com/DDGLyt/angry-birds-epic-vita/releases/tag/v1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/DDGLyt/angry-birds-epic-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/DDGLyt/angry-birds-epic-vita/releases/download/v1.0/epic.vpk",
+        "rec": true
+      }
+    ]
   },
   {
     "id": "area-play",
@@ -361,7 +401,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/dustinbeckford/bully-vitamodmenu/releases/download/v1.7/BullyModMenu.vpk",
+        "u": "https://archive.org/download/psvitaalive-bully-vitamodmenu-bmmi00001/bully-vitamodmenu%20v1.7.vpk",
         "rec": true
       }
     ]
@@ -945,7 +985,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/HenryKun55/punisher-vita/releases/download/v0.3.2/punisher.vpk",
+        "u": "https://archive.org/download/psvitaalive-punisher-vita-punr00001/punisher-vita%20v0.3.2.vpk",
         "rec": true
       }
     ]
@@ -1062,7 +1102,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Botarguirix/Touhou123Vita/releases/download/v0.3.5-beta/Touhou123Vita-beta-0.3.5.vpk",
+        "u": "https://archive.org/download/touhou-12-3-vita/touhou12-3vita-hisoutensoku%20v0.3.5-beta.vpk",
         "sz": 26656173,
         "rec": true
       },
@@ -1187,7 +1227,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/xesf/umd-player/releases/download/v1.3.0/umdplayer-v1.3.0.vpk",
+        "u": "https://archive.org/download/psvitaalive-umd-player/umd-player%20v1.3.0.vpk",
         "rec": true
       }
     ]
@@ -2414,6 +2454,46 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-vita-return-to-launcher/vita-return-to-launcher%20v1.3.0.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "vitau2",
+    "tid": "NFSU2PORT",
+    "n": "VitaU2",
+    "d": "A PS Vita version of Need for Speed: Underground 2, made from the PC game you own.",
+    "ld": "A PS Vita version of Need for Speed: Underground 2, made from the PC game you own.",
+    "aids": [
+      "badgerfromhell"
+    ],
+    "cid": "ports",
+    "sids": [
+      "engine-port"
+    ],
+    "req": "- You need your own PC copy of Need for Speed Underground 2, patched to 1.2. No game files are included in this release.\n- A PS Vita or PS TV with HENkaku Enso, on any firmware. The guide at\n- \"Enable Unsafe Homebrew\" ticked in HENkaku Settings (Settings on the home\n- run it once on Wi-Fi; it works in stages, asks to be started again between\n- Space on the memory card (ux0:): about 3 GB. The game's files take about\n- 1.2 GB (ux0:data/nfsu2/) and the port's folder about 1.7 GB\n- (ux0:data/NFSU2PORT/), plus a few MB for the app, its saves and its log.\n- memory card shows on the PC as a drive. Copy the contents of the output",
+    "st": "Archive",
+    "v": "0.91.4-preview",
+    "vd": "2026-12-21",
+    "sz": 6500632,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitau2/2c69bb65410434e820b08fd94eec63e2c469c08c3204ba06c829050a0f6f69d1.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitau2/0515c220ae9be218f3a4fd52c81f7f35350c62f908ed544673d440e3a34acac2.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1506302543",
+    "su": "https://github.com/badgerfromhell/VitaU2",
+    "rp": "https://github.com/badgerfromhell/VitaU2/releases/tag/v0.91.4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/badgerfromhell/VitaU2"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/badgerfromhell/VitaU2/releases/download/v0.91.4/VitaU2-0.91.4.vpk",
         "rec": true
       }
     ]
