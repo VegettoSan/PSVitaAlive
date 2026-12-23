@@ -9,11 +9,10 @@
   ],
   "cid": "ports",
   "sids": [
-    "visual-novel",
     "engine-port"
   ],
   "v": "1.01",
-  "vd": "2026-12-22",
+  "vd": "2026-12-23",
   "req": "A homebrew-enabled PS Vita or PS TV, this VPK, and a locally generated Tsukihime-classic.pak. The VPK does not include game data. On a computer, users must provide legally obtained BlueGlassHD 2.2.1 Windows files and original ONS Tsukihime v1.4 files, then follow the repository guide to build the data pack. Copy it to ux0:data/Tsukihime-classic/Tsukihime-classic.pak. PSVitaAlive does not download or install game data automatically.",
   "sz": 33681794,
   "st": "Verified",
