@@ -1,32 +1,32 @@
 {
   "app_id": "touhou12-3vita-hisoutensoku",
   "identifier": "touhou-12-3-vita",
-  "source_url": "https://github.com/Botarguirix/Touhou123Vita/releases/download/v0.3.4-beta/Touhou123Vita-beta-0.3.4.vpk",
+  "source_url": "https://github.com/Botarguirix/Touhou123Vita/releases/download/v0.3.6-beta/Touhou123Vita-beta-0.3.6.vpk",
   "files": {
-    "touhou12-3vita-hisoutensoku v0.3.4-beta.vpk": {
-      "size": 26651214,
-      "md5": "2b1006072a53e3f792cd0289fcc4a9a2",
-      "sha256": "d64c0a16b8dccb3aa00e3c12f29093648fa8f895540ebf337bfffc68e3e32673"
+    "touhou12-3vita-hisoutensoku v0.3.6-beta.vpk": {
+      "size": 26659456,
+      "md5": "19ff95ee30826a9eaf04d717968d7b8e",
+      "sha256": "3a7c37046d27cb6dfb0534bc9a2597d60943383d84169b1b4f89602dcc62f3a8"
     }
   },
   "media": {},
   "attempted": [
-    "touhou12-3vita-hisoutensoku v0.3.4-beta.vpk"
+    "touhou12-3vita-hisoutensoku v0.3.6-beta.vpk"
   ],
   "status": "CREATING",
-  "created_at": "2026-12-22T16:47:52+00:00",
+  "created_at": "2026-12-23T20:27:48+00:00",
   "source_spec": {
     "automatic": true,
     "title_id": "THSV12302",
     "name": "Touhou12.3Vita Hisoutensoku",
     "search_title": "Touhou12.3Vita Hisoutensoku",
-    "version": "0.3.4-beta",
+    "version": "0.3.6-beta",
     "repo": "Botarguirix/Touhou123Vita",
-    "tag": "v0.3.4-beta",
-    "asset": "Touhou123Vita-beta-0.3.4.vpk",
-    "url": "https://github.com/Botarguirix/Touhou123Vita/releases/download/v0.3.4-beta/Touhou123Vita-beta-0.3.4.vpk",
-    "size": 26651214,
-    "sha256": "d64c0a16b8dccb3aa00e3c12f29093648fa8f895540ebf337bfffc68e3e32673",
+    "tag": "v0.3.6-beta",
+    "asset": "Touhou123Vita-beta-0.3.6.vpk",
+    "url": "https://github.com/Botarguirix/Touhou123Vita/releases/download/v0.3.6-beta/Touhou123Vita-beta-0.3.6.vpk",
+    "size": 26659456,
+    "sha256": "3a7c37046d27cb6dfb0534bc9a2597d60943383d84169b1b4f89602dcc62f3a8",
     "creator": "Botarguirix"
   },
   "previous_first_uploads": {
@@ -34,6 +34,11 @@
       "size": 26080396,
       "md5": "9e392414045aedb7c3db9c663bb80319",
       "sha256": "70572544c3fdab77eff916039a171d63e16feb3239de8189e3d82a459c331597"
+    },
+    "touhou12-3vita-hisoutensoku v0.3.4-beta.vpk": {
+      "size": 26651214,
+      "md5": "2b1006072a53e3f792cd0289fcc4a9a2",
+      "sha256": "d64c0a16b8dccb3aa00e3c12f29093648fa8f895540ebf337bfffc68e3e32673"
     }
   },
   "existing_item": true
