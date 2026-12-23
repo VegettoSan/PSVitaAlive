@@ -2564,6 +2564,134 @@
         "matches": [],
         "outer_sha256": "c5ae7daca59e477da82428b3c18ced68ef2e30a8317bf6b6bbe658e14e99cfc9"
       }
+    },
+    "056c6d3fc22ddeda59cbb06ed4f13e91a84c4dea4e3c268e765873f2f79fa9f6": {
+      "app_id": "pac-n-jump",
+      "title_id": "PNJN00001",
+      "asset": {
+        "repo": "heyjonanderson/pacnjumpnative",
+        "tag": "v0.9.4",
+        "release_id": 494132836,
+        "asset_id": 926318972,
+        "name": "PacNJump-v0.9.4-Vita.zip",
+        "url": "https://github.com/heyjonanderson/PacNJumpNative/releases/download/v0.9.4/PacNJump-v0.9.4-Vita.zip",
+        "size": 1188605,
+        "updated_at": "2026-12-23T06:46:08Z",
+        "digest": "sha256:e784152ebf0a6341d12fc9dce05e5c7154d6139e7a2aaaee2b91319d407f6baa"
+      },
+      "result": {
+        "status": "VPK_FOUND",
+        "matches": [
+          {
+            "entry": "pacnjump-vita/pacnjump.vpk",
+            "size": 1187519,
+            "sha256": "3390bba7ed3f88cad4f6317ba13b9d29cfde66316bc0e249a2146436cbee0067",
+            "title_id": "PNJN00001"
+          }
+        ],
+        "vpk_entries": 1,
+        "outer_sha256": "e784152ebf0a6341d12fc9dce05e5c7154d6139e7a2aaaee2b91319d407f6baa"
+      }
+    },
+    "ed8572e4a567615a98bd4616858f395a881af82f5834d10a81e6525e556d8d10": {
+      "app_id": "pac-n-jump",
+      "title_id": "PNJN00001",
+      "asset": {
+        "repo": "heyjonanderson/pacnjumpnative",
+        "tag": "v0.9.4",
+        "release_id": 494132836,
+        "asset_id": 926306333,
+        "name": "PacNJump-v0.9.4-DS.zip",
+        "url": "https://github.com/heyjonanderson/PacNJumpNative/releases/download/v0.9.4/PacNJump-v0.9.4-DS.zip",
+        "size": 214975,
+        "updated_at": "2026-12-23T06:43:00Z",
+        "digest": "sha256:c410353ca164e9029095a9326a51b35665839e5867e3acd0145882c7d2d9086d"
+      },
+      "result": {
+        "status": "NO_VPK",
+        "matches": [],
+        "outer_sha256": "c410353ca164e9029095a9326a51b35665839e5867e3acd0145882c7d2d9086d"
+      }
+    },
+    "ef7956d55f0998656281ec56f62a86ba493b4aee1e7d861021d4c0a2eb41c340": {
+      "app_id": "pac-n-jump",
+      "title_id": "PNJN00001",
+      "asset": {
+        "repo": "heyjonanderson/pacnjumpnative",
+        "tag": "v0.9.4",
+        "release_id": 494132836,
+        "asset_id": 926307978,
+        "name": "PacNJump-v0.9.4-3DS.zip",
+        "url": "https://github.com/heyjonanderson/PacNJumpNative/releases/download/v0.9.4/PacNJump-v0.9.4-3DS.zip",
+        "size": 673761,
+        "updated_at": "2026-12-23T06:43:24Z",
+        "digest": "sha256:edef355fd1c17399cf01e4ede2e4c1a67218586ed562b2eddfb0ed0350b55937"
+      },
+      "result": {
+        "status": "NO_VPK",
+        "matches": [],
+        "outer_sha256": "edef355fd1c17399cf01e4ede2e4c1a67218586ed562b2eddfb0ed0350b55937"
+      }
+    },
+    "e737ec8dfa1dbfaadbd92dcc38d96a251225661e5ed03de1d248ef91a2023066": {
+      "app_id": "pac-n-jump",
+      "title_id": "PNJN00001",
+      "asset": {
+        "repo": "heyjonanderson/pacnjumpnative",
+        "tag": "v0.9.4",
+        "release_id": 494132836,
+        "asset_id": 926305905,
+        "name": "PacNJump-v0.9.4-WiiU.zip",
+        "url": "https://github.com/heyjonanderson/PacNJumpNative/releases/download/v0.9.4/PacNJump-v0.9.4-WiiU.zip",
+        "size": 865526,
+        "updated_at": "2026-12-23T06:42:53Z",
+        "digest": "sha256:42be6592ff978c93b79d6c59805dc1aa48671039abebf8932aae009ffb42ad25"
+      },
+      "result": {
+        "status": "NO_VPK",
+        "matches": [],
+        "outer_sha256": "42be6592ff978c93b79d6c59805dc1aa48671039abebf8932aae009ffb42ad25"
+      }
+    },
+    "24093ed8d1a96898b16c952aa89c4e276a8b00e3b72cdc003211eb3861637231": {
+      "app_id": "pac-n-jump",
+      "title_id": "PNJN00001",
+      "asset": {
+        "repo": "heyjonanderson/pacnjumpnative",
+        "tag": "v0.9.4",
+        "release_id": 494132836,
+        "asset_id": 926470758,
+        "name": "PacNJump-v0.9.4-Windows-x64.zip",
+        "url": "https://github.com/heyjonanderson/PacNJumpNative/releases/download/v0.9.4/PacNJump-v0.9.4-Windows-x64.zip",
+        "size": 1856968,
+        "updated_at": "2026-12-23T07:21:14Z",
+        "digest": "sha256:7b1bab86308e1f46e4006dfe7b82c375cdc26b0804f5729e1fb058b7f86839d0"
+      },
+      "result": {
+        "status": "NO_VPK",
+        "matches": [],
+        "outer_sha256": "7b1bab86308e1f46e4006dfe7b82c375cdc26b0804f5729e1fb058b7f86839d0"
+      }
+    },
+    "48c78cc706883f087dd01e1edc5c332d087687940aabde5ee71d9e12f90cd1ed": {
+      "app_id": "pac-n-jump",
+      "title_id": "PNJN00001",
+      "asset": {
+        "repo": "heyjonanderson/pacnjumpnative",
+        "tag": "v0.9.4",
+        "release_id": 494132836,
+        "asset_id": 926470760,
+        "name": "PacNJump-v0.9.4-macOS-universal.zip",
+        "url": "https://github.com/heyjonanderson/PacNJumpNative/releases/download/v0.9.4/PacNJump-v0.9.4-macOS-universal.zip",
+        "size": 2762278,
+        "updated_at": "2026-12-23T07:21:14Z",
+        "digest": "sha256:8e47a0e672fe6c02a763054f0260fde7ca6217a50ee7e8c76a27eb06d84355c8"
+      },
+      "result": {
+        "status": "NO_VPK",
+        "matches": [],
+        "outer_sha256": "8e47a0e672fe6c02a763054f0260fde7ca6217a50ee7e8c76a27eb06d84355c8"
+      }
     }
   }
 }
