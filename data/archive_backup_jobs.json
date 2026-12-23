@@ -165,6 +165,20 @@
       "reconcile_checks": 0,
       "retry_uploads": 0,
       "last_checked_at": "2026-12-22T23:12:10+00:00"
+    },
+    "retrovault-vita": {
+      "version": "2.19",
+      "source_url": "https://github.com/Humpelfunftel/RetroVault-Vita/releases/download/v2.19/RetroVaultBeta-2.19.vpk",
+      "archive_identifier": "psvitaalive-retrovault-vita",
+      "filename": "retrovault-vita v2.19.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-23T00:37:23+00:00",
+      "size_bytes": 100452757,
+      "title_id": "RETROVLT1",
+      "sha256": "594b2a2e52dc3c43964f70e9ca2a60811f4bc558c4a193a1ea05cd74924bd657",
+      "md5": "8b8296e87c346579147ce430fd740b2f",
+      "reconcile_checks": 0,
+      "retry_uploads": 0
     }
   },
   "superseded": {
@@ -471,14 +485,6 @@
       "source_url": "https://github.com/xesf/umd-player/releases/download/v1.3.0/umdplayer-v1.3.0.vpk",
       "queued_at": "2026-12-22T23:08:15+00:00",
       "last_deferred_at": "2026-12-22T23:08:15+00:00",
-      "last_status": "VERIFYING"
-    },
-    {
-      "app_id": "manhunt",
-      "version": "0.14.0",
-      "source_url": "https://github.com/xesf/manhunt-releases/releases/download/v0.14.0/manhunt-v0.14.0-vita.vpk",
-      "queued_at": "2026-12-22T23:09:36+00:00",
-      "last_deferred_at": "2026-12-22T23:09:36+00:00",
       "last_status": "VERIFYING"
     },
     {
