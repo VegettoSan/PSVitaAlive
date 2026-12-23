@@ -116,6 +116,21 @@
       "sha256": "a9f1074bec74cc980c70a0f049804149eb3a583f113c3584334401e2b802eefb",
       "md5": "344cb152139485eefd43bd92a1ec0d2d",
       "reconcile_checks": 0,
+      "retry_uploads": 0,
+      "last_checked_at": "2026-12-23T20:17:59+00:00"
+    },
+    "towers-rebuilt-vita": {
+      "version": "2.0",
+      "source_url": "https://github.com/maxxieheart/towers-rebuilt-vita/releases/download/v2.0/LOTR.vpk",
+      "archive_identifier": "psvitaalive-towers-rebuilt-vita",
+      "filename": "towers-rebuilt-vita v2.0.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-23T20:18:08+00:00",
+      "size_bytes": 9351516,
+      "title_id": "LOTR00002",
+      "sha256": "007e6bcf023fc38d27cb40b52766bc5b9c181fe36a1b9a124caaa3da48d117a2",
+      "md5": "e3c7ce4540e3cd18d12dd953c4ee560f",
+      "reconcile_checks": 0,
       "retry_uploads": 0
     }
   },
@@ -408,6 +423,14 @@
       "queued_at": "2026-12-15T17:26:02+00:00",
       "last_deferred_at": "2026-12-23T19:19:06+00:00",
       "last_status": "WAITING_SOURCE"
+    },
+    {
+      "app_id": "nestfolder",
+      "version": "1.1.0",
+      "source_url": "https://github.com/emrhky/nestfolder/releases/download/v1.1.0/nestfolder.vpk",
+      "queued_at": "2026-12-23T20:17:59+00:00",
+      "last_deferred_at": "2026-12-23T20:17:59+00:00",
+      "last_status": "VERIFYING"
     }
   ]
 }
