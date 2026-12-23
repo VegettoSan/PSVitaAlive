@@ -2,8 +2,8 @@
   "id": "mofa-vita",
   "tid": "KNIF00540",
   "n": "mofa-vita - Witch on the Holy Night",
-  "d": "Unofficial PS Vita port of Witch on the Holy Night. Version 1.22 requires a new three-file PAK set. Updating the VPK alone is not enough.",
-  "ld": "mofa-vita is an unofficial PS Vita port of Witch on the Holy Night (Mahoutsukai no Yoru / 魔法使之夜), based on AuroraWright/knife 0.9.4. Its Rust engine uses a native GXM renderer to display 960x540 scenes centered on the Vita's 960x544 screen.\n\nProject contributors: ATSPwang618, lisen (SpriteLisen), and DeQxJ00. Upstream engine credit: AuroraWright and knife contributors.\n\nUpgrading to 1.22? Replace the previous asset pack. Download the matching 1.22 pack from the MEGA link on a computer, or repack your own assets using the linked PAK guide. The store installs only the engine.\n\nExtract the outer archive on your computer. Copy data00.pak, data01.pak and data02.pak together to ux0:data/WitchontheHolyNight/assets/. The game reads the PAK files directly. Do not unpack them or mix files from different sets.\n\nPress L + Square to adjust story text size from 50% to 150% in 5% steps. Long passages scroll as the text appears. Rear touch L2/R2 controls are off by default.\n\nScreenshots are from earlier hardware runs. This is an unofficial fan port, not a TYPE-MOON release.",
+  "d": "Unofficial PS Vita port of Witch on the Holy Night. Version 1.23 adds English and Japanese language switching. English is included with the main assets; Japanese requires separate story and UI add-ons. Requires the matching three-volume PAK set.",
+  "ld": "mofa-vita is an unofficial PS Vita port of Witch on the Holy Night (Mahoutsukai no Yoru / 魔法使之夜), based on AuroraWright/knife 0.9.4. Its Rust engine uses a native GXM renderer to display 960x540 scenes centered on the Vita's 960x544 screen.\n\nProject contributors: ATSPwang618, lisen (SpriteLisen), and DeQxJ00. Upstream engine credit: AuroraWright and knife contributors.\n\nVersion 1.23 supports switching between Simplified Chinese, English and Japanese. The matching three-volume PAK asset set is installed separately from the VPK. English is included in the main asset set. Japanese story/font data and Japanese UI archives are separate add-ons; follow the asset preparation guide linked below to build and install them beside the assets directory.\n\nInstall the VPK and the matching three PAK files (data00.pak, data01.pak and data02.pak) under ux0:data/WitchontheHolyNight/assets/. Do not unpack the PAK files or mix files from different asset sets. Back up saves before upgrading and keep the parent directory, which contains saves and settings. The VPK does not include game data or Sony's shader compiler module; ur0:data/libshacccg.suprx must already be installed.\n\nThis is an unofficial fan port, not a TYPE-MOON release. Historical screenshots show earlier hardware runs and do not establish complete-game or universal device compatibility.",
   "aids": [
     "atspwang618",
     "spritelisen",
@@ -14,10 +14,10 @@
     "adventure",
     "engine-port"
   ],
-  "v": "1.22",
-  "vd": "2026-12-22",
-  "req": "A homebrew-enabled PS Vita with ur0:data/libshacccg.suprx already installed. The VPK does not include this module or the game data.\nInstall the 1.22 VPK and the matching 1.22 PAK set (about 4.69 GiB installed). Download the asset pack from MEGA on a computer and extract the outer archive only.\nClose the game and back up your saves. Replace only the contents of ux0:data/WitchontheHolyNight/assets/ with data00.pak, data01.pak and data02.pak. Keep the parent directory, which contains saves and settings.",
-  "sz": 4949431,
+  "v": "1.23",
+  "vd": "2026-12-23",
+  "req": "A homebrew-enabled PS Vita with ur0:data/libshacccg.suprx already installed. Install the 1.23 VPK and the matching three-volume PAK asset set (data00.pak, data01.pak and data02.pak) under ux0:data/WitchontheHolyNight/assets/. Installing the VPK alone is not sufficient.\nThe main asset set includes Simplified Chinese and English. Japanese language switching also requires the separately built language-ja.mrg and language-ja-ui add-ons beside assets/. See the linked asset preparation guide. Back up saves before replacing assets and keep the parent directory, which contains saves and settings.",
+  "sz": 6721132,
   "st": "Verified",
   "ic": "https://archive.org/download/psvitaalive-mofa-vita/icon0.png",
   "ss": [
@@ -30,14 +30,14 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-mofa-vita/mofa-vita%20v1.22.vpk",
-      "sz": 4949431,
+      "u": "https://github.com/ATSPwang618/mofa-vita/releases/download/1.23/mofa-vita-1.23.vpk",
+      "sz": 6721132,
       "rec": true
     },
     {
       "t": "Other",
-      "n": "1.22 asset pack (MEGA, manual install)",
-      "u": "https://mega.nz/file/Hb5inYoY#gWDpxdkEluu_JWrn4Hpkixz2njkLS2S5BqrbIHKkX1Q"
+      "n": "Matching 1.23 asset set (MEGA, manual install)",
+      "u": "https://mega.nz/file/XCxClKwI#0HTTra2aLPnXwM8Up81myqgqgJnONx9iM0CN9Z_nYqk"
     },
     {
       "t": "Documentation",
@@ -70,8 +70,8 @@
       "u": "https://github.com/ATSPwang618/mofa-vita/issues"
     }
   ],
-  "rp": "https://github.com/ATSPwang618/mofa-vita/releases/tag/1.22",
+  "rp": "https://github.com/ATSPwang618/mofa-vita/releases/tag/1.23",
   "su": "https://github.com/ATSPwang618/mofa-vita",
   "sn": "GitHub",
-  "cl": "1.22: Native three-volume PAK support. Download or rebuild the 1.22 asset pack before playing. Updated reading and input settings, adjustable text size, automatic scrolling for long passages, and PlayStation button prompts."
+  "cl": "1.23: added English and Japanese language switching and Japanese UI/story add-on support; fixes language-change and save-operation wait dialogs. Japanese requires the separate language-ja.mrg and language-ja-ui add-ons. Install the matching three-volume PAK set."
 }
