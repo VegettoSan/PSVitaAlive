@@ -12,10 +12,10 @@
     "strategy",
     "engine-port"
   ],
-  "v": "0.01",
-  "vd": "2026-12-22",
+  "v": "0.02",
+  "vd": "2026-12-23",
   "req": "- HENkaku or Enso, with unsafe homebrew enabled, and VitaShell\n- Your own PC copy of StarCraft and Brood War, classic version patched to 1.16.x (StarCraft: Remastered files do not work)\n- Copy StarDat.mpq, BrooDat.mpq and Patch_rt.mpq to ux0:data/StarDroid/\n- Optional, original maps: copy the game's Maps folder to ux0:data/StarDroid/maps/\n- Optional, campaign and music: copy the INSTALL.EXE of each CD to ux0:data/StarDroid/starcraft/ and ux0:data/StarDroid/broodwar/",
-  "sz": 1873771,
+  "sz": 2304754,
   "st": "Verified",
   "l": [
     {
@@ -37,5 +37,6 @@
     "https://raw.githubusercontent.com/AzRunRCE/stardroid-vita/main/screenshots/4-campaign-briefing.png",
     "https://raw.githubusercontent.com/AzRunRCE/stardroid-vita/main/screenshots/5-map-selection.png"
   ],
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/ports.png"
+  "ic": "https://raw.githubusercontent.com/AzRunRCE/stardroid-vita/main/vita/art/icon0.png",
+  "cl": "0.02: the Zerg mission \"The New Dominion\" starts with the English CDs (its briefing stopped with an error); new icon and LiveArea pictures."
 }
