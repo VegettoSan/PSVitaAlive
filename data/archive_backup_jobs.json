@@ -146,6 +146,21 @@
       "sha256": "2b26caf79b778b9fb64faeb7eadc652b66b53bca3b5718079242526b83aea740",
       "md5": "9d73e82be845ec9c1555870a389cf05e",
       "reconcile_checks": 0,
+      "retry_uploads": 0,
+      "last_checked_at": "2026-12-23T20:22:08+00:00"
+    },
+    "nfs-hot-pursuit-2": {
+      "version": "0.2.0-beta",
+      "source_url": "https://github.com/elmnt22/vita-nfshp2/releases/download/v0.2.0-beta/NFSHP2.vpk",
+      "archive_identifier": "psva-need-for-speed-hot-pursuit-2-ps-vita",
+      "filename": "nfs-hot-pursuit-2 v0.2.0-beta.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-23T20:22:17+00:00",
+      "size_bytes": 12602687,
+      "title_id": "NFSHP2002",
+      "sha256": "2b4e8cb8c428095fe331d5621bd68412175bdbc5e25d9046d7ace15059155eed",
+      "md5": "b3a6dd7908c15ac6c275a8038ba61000",
+      "reconcile_checks": 0,
       "retry_uploads": 0
     }
   },
@@ -453,6 +468,14 @@
       "source_url": "https://github.com/maxxieheart/towers-rebuilt-vita/releases/download/v2.0/LOTR.vpk",
       "queued_at": "2026-12-23T20:19:20+00:00",
       "last_deferred_at": "2026-12-23T20:19:20+00:00",
+      "last_status": "VERIFYING"
+    },
+    {
+      "app_id": "punisher-vita",
+      "version": "0.5.0",
+      "source_url": "https://github.com/HenryKun55/punisher-vita/releases/download/v0.5.0/punisher.vpk",
+      "queued_at": "2026-12-23T20:22:08+00:00",
+      "last_deferred_at": "2026-12-23T20:22:08+00:00",
       "last_status": "VERIFYING"
     }
   ]
