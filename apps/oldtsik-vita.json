@@ -1,0 +1,59 @@
+{
+  "id": "oldtsik-vita",
+  "tid": "BGHD00001",
+  "n": "Tsukihime Classic (PS Vita Port)",
+  "d": "A handheld-focused modernization of the classic 2000 Type-Moon Tsukihime UI, with new features and Japanese, Chinese, and English support. Original story routes are retained; this project does not rewrite the story.",
+  "ld": "作者：ATSPwang618。An unofficial PS Vita adaptation of the classic 2000 Type-Moon Tsukihime, based on the BlueGlassHD project. The interface has been modernized for handheld play and the port adds new system features while retaining the original story routes and content. Japanese, Simplified Chinese, and English are supported.\n\nThe VPK does not include game data. Users must provide their own legally obtained BlueGlassHD 2.2.1 Windows files and original ONS Tsukihime v1.4 files, then use the repository's vita_asset_pipeline on a computer to create Tsukihime-classic.pak. Copy that generated file to ux0:data/Tsukihime-classic/Tsukihime-classic.pak",
+  "aids": [
+    "ATSPwang618"
+  ],
+  "cid": "ports",
+  "sids": [
+    "engine-port"
+  ],
+  "v": "1.01",
+  "vd": "2026-12-23",
+  "req": "A homebrew-enabled PS Vita or PS TV, this VPK, and a locally generated Tsukihime-classic.pak. The VPK does not include game data. On a computer, users must provide legally obtained BlueGlassHD 2.2.1 Windows files and original ONS Tsukihime v1.4 files, then follow the repository guide to build the data pack. Copy it to ux0:data/Tsukihime-classic/Tsukihime-classic.pak. PSVitaAlive does not download or install game data automatically.",
+  "sz": 33681794,
+  "st": "Verified",
+  "ic": "https://raw.githubusercontent.com/ATSPwang618/oldtsik-vita/e5e30dbb04155d4ac2c5a8cfdd811c19175128b1/native/platform/livearea/icon0.png",
+  "ss": [
+    "https://raw.githubusercontent.com/ATSPwang618/oldtsik-vita/e5e30dbb04155d4ac2c5a8cfdd811c19175128b1/docs/images/vita-title-menu.jpg",
+    "https://raw.githubusercontent.com/ATSPwang618/oldtsik-vita/e5e30dbb04155d4ac2c5a8cfdd811c19175128b1/docs/images/vita-reading.jpg",
+    "https://raw.githubusercontent.com/ATSPwang618/oldtsik-vita/e5e30dbb04155d4ac2c5a8cfdd811c19175128b1/docs/images/vita-story-menu.jpg",
+    "https://raw.githubusercontent.com/ATSPwang618/oldtsik-vita/e5e30dbb04155d4ac2c5a8cfdd811c19175128b1/docs/images/vita-cg-gallery.jpg",
+    "https://raw.githubusercontent.com/ATSPwang618/oldtsik-vita/e5e30dbb04155d4ac2c5a8cfdd811c19175128b1/docs/images/vita-music-room.jpg"
+  ],
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/ATSPwang618/oldtsik-vita/releases/download/1.01/oldtsik-vita-1.01.vpk",
+      "sz": 33681794,
+      "rec": true
+    },
+    {
+      "t": "Other",
+      "n": "asset pack (MEGA, manual install)",
+      "u": "https://mega.nz/file/6LQ1WKBT#6X0buqjC1X8SzXLlY5Ji8XeuPqIUBWJFFfW-hVnzI9Q"
+    },
+    {
+      "t": "Repository",
+      "n": "Source code and project files",
+      "u": "https://github.com/ATSPwang618/oldtsik-vita"
+    },
+    {
+      "t": "Documentation",
+      "n": "Data preparation and installation guide",
+      "u": "https://github.com/ATSPwang618/oldtsik-vita/blob/main/docs/user-data-and-release.md"
+    },
+    {
+      "t": "Issues",
+      "n": "Report an issue",
+      "u": "https://github.com/ATSPwang618/oldtsik-vita/issues"
+    }
+  ],
+  "rp": "https://github.com/ATSPwang618/oldtsik-vita/releases/tag/1.01",
+  "su": "https://github.com/ATSPwang618/oldtsik-vita",
+  "sn": "GitHub"
+}
