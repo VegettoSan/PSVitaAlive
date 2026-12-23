@@ -372,14 +372,6 @@
   },
   "deferred": [
     {
-      "app_id": "tsik-vita",
-      "version": "0.16",
-      "source_url": "https://github.com/ATSPwang618/tsik-vita/releases/download/0.16/tsuk-vita-0.16.vpk",
-      "queued_at": "2026-12-23T13:50:09+00:00",
-      "last_deferred_at": "2026-12-23T13:50:09+00:00",
-      "last_status": "VERIFYING"
-    },
-    {
       "app_id": "vibe-ps-vita-music-player",
       "version": "1.57",
       "source_url": "https://github.com/disp06/vibe-ps-vita-music-player/releases/download/v1.57/vibe.vpk",
