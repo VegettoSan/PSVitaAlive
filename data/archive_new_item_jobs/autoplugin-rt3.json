@@ -1,0 +1,62 @@
+{
+  "app_id": "autoplugin-rt3",
+  "identifier": "psvitaalive-autoplugin-rt3-rtap00001",
+  "source_url": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/releases/download/v3.0.5/AutoPluginRt3-v3.0.5-standard.vpk",
+  "files": {
+    "autoplugin-rt3 v3.0.5.vpk": {
+      "size": 8448100,
+      "md5": "d716496c1243cfcc26f97146a179ecd1",
+      "sha256": "0c6c5c1e7faf606fac336740b1bdf85d5f5b22e5e569c9b5d8fc778871237193"
+    },
+    "icon0.png": {
+      "size": 7892,
+      "md5": "c23c1cdfdc6a9ab4c8612d6e521b57bc",
+      "sha256": "40fb1df1154ccb52f100eea977040c9846e4579600f7949a7fbcf43e2476a479"
+    },
+    "shot_01.png": {
+      "size": 139364,
+      "md5": "1ae3878e4f5e0873ab1f176b1ccfe273",
+      "sha256": "ec37b41306b8ecb358b42d8f6234771076b502d8626eeb68efd60558572e68bf"
+    },
+    "shot_02.png": {
+      "size": 104850,
+      "md5": "9d123e72265c035d9c47849e0233b938",
+      "sha256": "efbe2f6963fcd9dd048077064b2fa4ee875ec292ba0768f94c7bb3aa6a3a3cb5"
+    },
+    "shot_03.png": {
+      "size": 86284,
+      "md5": "44b9c769fc4b0ef7a3ba55a62e0de610",
+      "sha256": "16891173012770ee970f3468dd3655ae6f92d3a4e0531803246e575d9ccb49fe"
+    },
+    "SOURCES.txt": {
+      "size": 799,
+      "md5": "ccfd21177220c1d46d485a0afb968567",
+      "sha256": "c6145bd0747ae7b9e3f36b9eba7834b648aaaabe41cef502b1b4d89bf88d9eae"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/master/AUTOPLUG2/sce_sys/icon0.png": "icon0.png",
+    "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/master/docs/images/home-rt.png": "shot_01.png",
+    "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/master/docs/images/plugins.png": "shot_02.png",
+    "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/master/docs/images/config.png": "shot_03.png"
+  },
+  "attempted": [
+    "autoplugin-rt3 v3.0.5.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-23T11:44:40+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "RTAP00001",
+    "name": "AutoPlugin Rt:3rd",
+    "search_title": "AutoPlugin Rt 3rd",
+    "version": "3.0.5",
+    "repo": "SilverCrow2323/AutoPlugin-Rt3",
+    "tag": "v3.0.5",
+    "asset": "AutoPluginRt3-v3.0.5-standard.vpk",
+    "url": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/releases/download/v3.0.5/AutoPluginRt3-v3.0.5-standard.vpk",
+    "size": 8448100,
+    "sha256": "0c6c5c1e7faf606fac336740b1bdf85d5f5b22e5e569c9b5d8fc778871237193",
+    "creator": "SilverCrow"
+  }
+}
