@@ -102,9 +102,11 @@
       "title_id": "THSV12302",
       "sha256": "3a7c37046d27cb6dfb0534bc9a2597d60943383d84169b1b4f89602dcc62f3a8",
       "md5": "19ff95ee30826a9eaf04d717968d7b8e",
-      "reconcile_checks": 0,
+      "reconcile_checks": 1,
       "retry_uploads": 0,
-      "last_checked_at": "2026-12-23T20:27:02+00:00"
+      "last_checked_at": "2026-12-23T23:36:47+00:00",
+      "recovery_status": "VERIFYING",
+      "recovery_detail": "Archive.org VPK public download unavailable"
     }
   },
   "superseded": {
@@ -374,22 +376,6 @@
   },
   "deferred": [
     {
-      "app_id": "punisher-vita",
-      "version": "0.5.0",
-      "source_url": "https://github.com/HenryKun55/punisher-vita/releases/download/v0.5.0/punisher.vpk",
-      "queued_at": "2026-12-23T20:22:08+00:00",
-      "last_deferred_at": "2026-12-23T20:22:08+00:00",
-      "last_status": "VERIFYING"
-    },
-    {
-      "app_id": "touhou12-3vita-hisoutensoku",
-      "version": "0.3.6-beta",
-      "source_url": "https://github.com/Botarguirix/Touhou123Vita/releases/download/v0.3.6-beta/Touhou123Vita-beta-0.3.6.vpk",
-      "queued_at": "2026-12-23T20:27:02+00:00",
-      "last_deferred_at": "2026-12-23T20:42:20+00:00",
-      "last_status": "VERIFYING"
-    },
-    {
       "app_id": "vitatrophy",
       "version": "0.3.0",
       "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
@@ -403,6 +389,14 @@
       "source_url": "https://github.com/maxxieheart/towers-rebuilt-vita/releases/download/v2.0/LOTR.vpk",
       "queued_at": "2026-12-23T20:19:20+00:00",
       "last_deferred_at": "2026-12-23T23:34:40+00:00",
+      "last_status": "VERIFYING"
+    },
+    {
+      "app_id": "touhou12-3vita-hisoutensoku",
+      "version": "0.3.6-beta",
+      "source_url": "https://github.com/Botarguirix/Touhou123Vita/releases/download/v0.3.6-beta/Touhou123Vita-beta-0.3.6.vpk",
+      "queued_at": "2026-12-23T20:27:02+00:00",
+      "last_deferred_at": "2026-12-23T23:36:47+00:00",
       "last_status": "VERIFYING"
     }
   ]
