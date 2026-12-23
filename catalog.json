@@ -454,7 +454,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/KiddRwxSsj/j2vita/releases/download/v0.9.3/j2vita.vpk",
+        "u": "https://archive.org/download/psvitaalive-j2vita/j2vita%20v0.9.3.vpk",
         "rec": true
       }
     ]
@@ -580,7 +580,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/ATSPwang618/mofa-vita/releases/download/1.22/mofa-vita-1.22.vpk",
+        "u": "https://archive.org/download/psvitaalive-mofa-vita/mofa-vita%20v1.22.vpk",
         "sz": 4949431,
         "rec": true
       },
