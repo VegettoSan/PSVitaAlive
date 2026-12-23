@@ -148,20 +148,6 @@
       "reconcile_checks": 0,
       "retry_uploads": 0,
       "last_checked_at": "2026-12-23T00:39:54+00:00"
-    },
-    "gangstar-rio": {
-      "version": "1.0.2",
-      "source_url": "https://github.com/brenu/gangstar-rio-vita/releases/download/v1.0.2/grio-vita-v1.0.2.vpk",
-      "archive_identifier": "psva-gangstar-rio-ps-vita",
-      "filename": "gangstar-rio v1.0.2.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-23T06:00:17+00:00",
-      "size_bytes": 2308836,
-      "title_id": "G4HM00001",
-      "sha256": "26629b2ce25a82fc663a2ae0c6ee3d493c7502cdd2c99de4cce3dce01081132a",
-      "md5": "3458755f59fe6822a7811b5cfd356972",
-      "reconcile_checks": 0,
-      "retry_uploads": 0
     }
   },
   "superseded": {
