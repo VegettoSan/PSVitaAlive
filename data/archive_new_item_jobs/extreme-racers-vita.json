@@ -1,0 +1,50 @@
+{
+  "app_id": "extreme-racers-vita",
+  "identifier": "psvitaalive-extreme-racers-vita-eracers01",
+  "source_url": "https://github.com/mctery/extreme-racers-vita/releases/download/v0.6/ExtremeRacers.vpk",
+  "files": {
+    "extreme-racers-vita v0.6.vpk": {
+      "size": 3153549,
+      "md5": "aaec465617c0d33bf0580b33da5b59bd",
+      "sha256": "8b00fb8e72974f5bcc4d18a006b52753ebdd632d8d28d90aa155adcba8dbf7f9"
+    },
+    "icon0.png": {
+      "size": 3720,
+      "md5": "a46a951757a3fe21902e18a6be84aa82",
+      "sha256": "47d1195883dff7db5c66faaac11c750408db00dd84342c30bf587a5e1444ceca"
+    },
+    "shot_01.png": {
+      "size": 14457,
+      "md5": "2c4d6a6235a42ce03034dd7455c62f86",
+      "sha256": "a53a0c61dae932b0303b12a528bcc6bebb9f27aac783fae68ef21a109cd056b5"
+    },
+    "SOURCES.txt": {
+      "size": 676,
+      "md5": "f6925e80f95b80c827d5fe9e53530aa9",
+      "sha256": "18c7580582175a227247c138349836e8e0e9b71d0cba0b8ab3575603f2b2fd49"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/extreme-racers-vita/47d1195883dff7db5c66faaac11c750408db00dd84342c30bf587a5e1444ceca.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/extreme-racers-vita/a53a0c61dae932b0303b12a528bcc6bebb9f27aac783fae68ef21a109cd056b5.png": "shot_01.png"
+  },
+  "attempted": [
+    "extreme-racers-vita v0.6.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-23T20:44:22+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "ERACERS01",
+    "name": "Extreme Racers",
+    "search_title": "Extreme Racers",
+    "version": "0.6",
+    "repo": "mctery/extreme-racers-vita",
+    "tag": "v0.6",
+    "asset": "ExtremeRacers.vpk",
+    "url": "https://github.com/mctery/extreme-racers-vita/releases/download/v0.6/ExtremeRacers.vpk",
+    "size": 3153549,
+    "sha256": "8b00fb8e72974f5bcc4d18a006b52753ebdd632d8d28d90aa155adcba8dbf7f9",
+    "creator": "mctery"
+  }
+}
