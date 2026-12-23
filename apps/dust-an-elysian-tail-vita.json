@@ -13,9 +13,9 @@
   ],
   "req": "- Legal / Compliance Notice: This VPK contains only the open-source loader binary and original custom LiveArea assets. It does not include any copyrighted game files, executables, or assets. You must supply your own legally obtained Dust: An Elysian Tail iOS v1.7 .ipa and follow the setup steps in the README (https://github.com/dtwnkhung/dust-an-elysian-tail-vita#setup-instructions-for-end-users).\n- Install kubridge.skprx, fd_fix.skprx (skip if using rePatch), and libshacccg.suprx.\n- Prepare your own iOS .ipa using python3 tools/prepare_dust_data.py --ipa /path/to/Dust.ipa --out dust_data and copy the output into ux0:data/dust/.\n- Install kubridge (https://github.com/bythos14/kubridge/releases) and\n- FdFix (https://github.com/TheOfficialFloW/FdFix/releases): copy kubridge.skprx\n- Note: Do not install fd_fix.skprx if you are already using rePatch (rePatch\n- Copy the contents of dust_data/ into ux0:data/dust/ on your PS Vita so you end up\n- Download dust_vita.vpk from the [Releases](../../releases) page, copy it to ux0:, and",
   "st": "Archive",
-  "v": "0.1.0-alpha",
-  "vd": "2026-12-06",
-  "sz": 783243,
+  "v": "0.1.1-alpha",
+  "vd": "2026-12-23",
+  "sz": 868221,
   "ic": "https://archive.org/download/psvitaalive-dust-an-elysian-tail-vita/icon0.png",
   "ss": [
     "https://archive.org/download/psvitaalive-dust-an-elysian-tail-vita/shot_01.png",
@@ -37,7 +37,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-dust-an-elysian-tail-vita/dust-an-elysian-tail-vita%20v0.1.0-alpha.vpk",
+      "u": "https://github.com/dtwnkhung/dust-an-elysian-tail-vita/releases/download/v0.1.1-alpha/dust_vita.vpk",
       "rec": true
     }
   ]
