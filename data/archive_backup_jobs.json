@@ -74,23 +74,6 @@
       "retry_uploads": 0,
       "last_checked_at": "2026-12-22T23:09:36+00:00"
     },
-    "fifa-street-2-vita": {
-      "version": "1.0.1",
-      "source_url": "https://github.com/vitarchy/fifa-street-2-vita/releases/download/v1.0.1/fifa-street-2-vita-1.0.1.vpk",
-      "archive_identifier": "psvitaalive-fifa-street-2-vita-fifs00264",
-      "filename": "fifa-street-2-vita v1.0.1.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-22T23:12:03+00:00",
-      "size_bytes": 16623657,
-      "title_id": "FIFS00264",
-      "sha256": "76ed9e98eb651e2e74ab3e6388aeecf958db28a4b16566e283f6e79db87a9830",
-      "md5": "8e1712459a8541608a805dff25f3b020",
-      "reconcile_checks": 0,
-      "retry_uploads": 1,
-      "last_checked_at": "2026-12-23T16:34:38+00:00",
-      "recovery_status": "VERIFYING",
-      "recovery_detail": "Identical checkpoint bytes re-uploaded after spaced absence checks"
-    },
     "tsik-vita": {
       "version": "0.16",
       "source_url": "https://github.com/ATSPwang618/tsik-vita/releases/download/0.16/tsuk-vita-0.16.vpk",
