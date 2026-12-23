@@ -33,6 +33,11 @@
       "rec": true
     },
     {
+      "t": "Other",
+      "n": "asset pack (MEGA, manual install)",
+      "u": "https://mega.nz/file/6LQ1WKBT#6X0buqjC1X8SzXLlY5Ji8XeuPqIUBWJFFfW-hVnzI9Q"
+    },
+    {
       "t": "Repository",
       "n": "Source code and project files",
       "u": "https://github.com/ATSPwang618/oldtsik-vita"
