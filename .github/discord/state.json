@@ -991,7 +991,7 @@
       "version": "1.0"
     },
     "DDSPORT01": {
-      "version": "rp418"
+      "version": "rp420"
     },
     "DEADKNI01": {
       "version": "v.1.0"
@@ -1244,6 +1244,9 @@
     },
     "EDUKE0032": {
       "version": "v.1.6"
+    },
+    "EGGT00001": {
+      "version": "0.5.1"
     },
     "ELDRITCH1": {
       "version": "v.1.2"
@@ -2967,8 +2970,14 @@
     "PJAV00001": {
       "version": "0.89"
     },
+    "PKEM00001": {
+      "version": "0.7"
+    },
     "PKEV00001": {
       "version": "1.01"
+    },
+    "PKFR00001": {
+      "version": "0.1"
     },
     "PKGENABLE": {
       "version": "1.00"
@@ -3913,7 +3922,7 @@
       "version": "1.5.0"
     },
     "SMT3PORT1": {
-      "version": "rp50"
+      "version": "rp52"
     },
     "SMTV00001": {
       "version": "v.1.0"
