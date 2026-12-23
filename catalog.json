@@ -3916,7 +3916,7 @@
     "sids": [
       "rpg"
     ],
-    "v": "rp50",
+    "v": "rp52",
     "vd": "2026-12-18",
     "req": "- HENkaku (or similar) with \"Enable Unsafe Homebrew\" turned on.\n- libshacccg.suprx extracted once on your Vita (the shader compiler).\n- Your own Nocturne (USA) disc image, renamed disc.iso, in ux0:data/smt3.\n- Two folders made from your own disc with the included script (needs Python 3.8+ and ffmpeg on a PC): at3 (music) and movies. Put them in ux0:data/smt3 too.\n- Free space on ux0: about the size of your disc image plus the converted music and movies (several GB).\n- No game files are included in the VPK.",
     "sz": 7025459,
@@ -3925,7 +3925,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/zilla416/SMT3-port-releases/releases/download/rp50/smt3_rp50.vpk",
+        "u": "https://github.com/zilla416/SMT3-port-releases/releases/download/rp52/smt3_rp52.vpk",
         "sz": 7025459,
         "rec": true
       },
@@ -4382,7 +4382,7 @@
     "sids": [
       "rpg"
     ],
-    "v": "rp418",
+    "v": "rp420",
     "vd": "2026-12-18",
     "req": "- HENkaku (or similar) with \"Enable Unsafe Homebrew\" turned on.\n- libshacccg.suprx extracted once on your Vita (the shader compiler).\n- Your own Digital Devil Saga (USA) disc image, renamed disc.iso, in ux0:data/dds1.\n- Two folders made from your own disc with the included script (needs Python 3.8+ and ffmpeg on a PC): at3 (music) and movies. Put them in ux0:data/dds1 too.\n- Free space on ux0: about the size of your disc image plus the converted music and movies (several GB).\n- No game files are included in the VPK.",
     "sz": 5465957,
@@ -4391,7 +4391,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/zilla416/DDS-port-releases/releases/download/rp418/dds1_rp418.vpk",
+        "u": "https://github.com/zilla416/DDS-port-releases/releases/download/rp420/dds1_rp420.vpk",
         "sz": 5465957,
         "rec": true
       },
@@ -5493,6 +5493,63 @@
     ]
   },
   {
+    "id": "egg-of-time-vita",
+    "tid": "EGGT00001",
+    "n": "Egg of Time (Chrono Trigger)",
+    "d": "Native PS Vita static recompilation of Chrono Trigger (Nintendo DS). No ROM or VPK included; build locally with the Windows Portable Builder or VitaSDK.",
+    "ld": "PlayStation Vita port of Egg of Time — a native static recompilation of Chrono Trigger for Nintendo DS, based on power-pudu/egg-of-time (MIT License).\n\n- Not an emulator: ARM/Thumb game code is statically recompiled into C and compiled natively for the PS Vita's Cortex-A9 + NEON CPU.\n- Direct SceGxm renderer, 16-bit ARM NEON pipeline, 3-core SMP PPU/SPU scheduling, and 16 MiB Clock-paged NitroROM cache.\n- Native SceCtrlData + right analog stick controls, front touchscreen support, widescreen 16:9 presentation, and Pixel Perfect 3x gameplay.\n- Experimental Fusion Pixel fonts for Chinese, Japanese, and Korean; supports up to 9 languages when paired with your own Steam resources.bin.\n\nNO ROM, STEAM ASSETS, OR VPK IS INCLUDED. Because recompiled game code is statically linked into the executable, you build your own eggoftime.vpk locally from your own unmodified NDS dump using the zero-install Windows x64 Portable Builder or from source with VitaSDK. The listed size corresponds to the Windows Portable Builder archive (EggOfTime-Vita-Builder-v0.5.1-win64.zip).",
+    "aids": [
+      "hctrrb"
+    ],
+    "cid": "ports",
+    "sids": [
+      "rpg",
+      "source-port"
+    ],
+    "v": "0.5.1",
+    "vd": "2026-12-15",
+    "req": "- Homebrew-enabled PS Vita (HENkaku / Ensō)\n- Your own unmodified Chrono Trigger (Nintendo DS) ROM dump: YQUP (EU), YQUE (USA), or YQUJ (JP), copied to ux0:data/eggoftime/CT.nds\n- Windows x64 PC for the zero-install Portable Builder (or VitaSDK to build from source)\n- Optional: resources.bin from your Steam copy (or trimmed via the Web Hub) for Spanish and 8 more languages",
+    "sz": 91013809,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Official Website",
+        "n": "Web Hub & Builder",
+        "u": "https://hctrrb.github.io/egg-of-time-vita/"
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/HctrRB/egg-of-time-vita"
+      },
+      {
+        "t": "Official Website",
+        "n": "Release Page",
+        "u": "https://github.com/HctrRB/egg-of-time-vita/releases/tag/v0.5.1"
+      },
+      {
+        "t": "Documentation",
+        "n": "Vita Documentation",
+        "u": "https://github.com/HctrRB/egg-of-time-vita/blob/main/docs/VITA.md"
+      },
+      {
+        "t": "Issues",
+        "n": "Issues",
+        "u": "https://github.com/HctrRB/egg-of-time-vita/issues"
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/HctrRB/egg-of-time-vita/main/res/vita/sce_sys/icon0.png",
+    "ss": [
+      "https://raw.githubusercontent.com/HctrRB/egg-of-time-vita/main/web/assets/screenshots/01-title-screen.jpg",
+      "https://raw.githubusercontent.com/HctrRB/egg-of-time-vita/main/web/assets/screenshots/02-millennial-fair.jpg",
+      "https://raw.githubusercontent.com/HctrRB/egg-of-time-vita/main/web/assets/screenshots/03-guardia-battle.jpg"
+    ],
+    "cl": "0.5.1: Experimental Fusion Pixel fonts at native size for Chinese (Traditional/Simplified), Japanese, and Korean dialogue and small text, with Noto Sans CJK fallback.",
+    "sn": "GitHub",
+    "su": "https://github.com/HctrRB/egg-of-time-vita",
+    "rp": "https://github.com/HctrRB/egg-of-time-vita/releases/tag/v0.5.1"
+  },
+  {
     "id": "fnaf4-ps-vita",
     "tid": "FNAF40004",
     "n": "Five Nights at Freddy's 4",
@@ -5699,6 +5756,75 @@
         "rec": true
       }
     ]
+  },
+  {
+    "id": "pokeemerald-vita-3ds",
+    "tid": "PKEM00001",
+    "n": "Pokémon Emerald Vita 3DS",
+    "d": "Native PS Vita port of pret/pokeemerald with 3D voxel/HD-2D rendering and touch UI. No ROM or VPK included; build your own VPK in the browser.",
+    "ld": "Unofficial native PS Vita port of Pokémon Emerald built from the pret/pokeemerald decompilation with Emerald 3DS features, vitaGL rendering, and an optional HD-2D visual mode.\n\n- 3D voxel overworld built live from the game's maps with sun/shadows, day/night cycle, lit windows, street lamps, weather, water reflections, and 30/60 FPS or classic 2D mode.\n- Optional HD-2D mode with tilt-shift depth of field, bloom, light shafts, fireflies, swaying foliage, and adjustable camera angle.\n- 3D battles, visible wild Pokémon in the overworld, HGSS follower Pokémon, accelerated clock, and time-based encounters.\n- Native 960x544 16:9 touch UI replacing GBA menus, Pokédex, Party, Bag, PokéNav, Fly map, PC boxes, and battle HUD with six menu themes.\n- Supports English (BPEE), Spanish (BPES), French (BPEF), Italian (BPEI), and Brazilian Portuguese (from an English BPEE dump).\n\nNO ROM OR VPK IS INCLUDED. Built VPK files contain copyrighted game data and are not distributed. Build your own VPK 100% locally in your browser using the Web VPK Builder (nothing is uploaded) or from source on Windows using your own cartridge dump. The listed size corresponds to the Web Builder payload archive (EmeraldVita-WebPayload.zip).",
+    "aids": [
+      "hctrrb"
+    ],
+    "cid": "ports",
+    "sids": [
+      "rpg",
+      "source-port"
+    ],
+    "v": "0.7",
+    "vd": "2026-12-15",
+    "req": "- Homebrew-enabled PS Vita (HENkaku / Ensō)\n- ur0:data/libshacccg.suprx (shader compiler)\n- Your own 16 MiB Pokémon Emerald (.gba) dump: BPEE (EN / PT-BR), BPES (ES), BPEF (FR), or BPEI (IT)\n- Build your own VPK via the Web VPK Builder (100% local in browser) or from source on Windows\n- Saves and settings are stored in ux0:data/POKEVITA/ (back it up before upgrading)",
+    "sz": 29893507,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Official Website",
+        "n": "Web VPK Builder",
+        "u": "https://hctrrb.github.io/pokeemerald-vita-3ds/"
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/HctrRB/pokeemerald-vita-3ds"
+      },
+      {
+        "t": "Official Website",
+        "n": "Release Page",
+        "u": "https://github.com/HctrRB/pokeemerald-vita-3ds/releases/tag/v0.7"
+      },
+      {
+        "t": "Documentation",
+        "n": "Player Wiki (EN / ES)",
+        "u": "https://hctrrb.github.io/pokeemerald-vita-3ds/wiki/"
+      },
+      {
+        "t": "Documentation",
+        "n": "Build Guide (English)",
+        "u": "https://github.com/HctrRB/pokeemerald-vita-3ds/blob/v0.7/docs/guides/BUILD_YOUR_OWN.md"
+      },
+      {
+        "t": "Documentation",
+        "n": "Guía de compilación (Español)",
+        "u": "https://github.com/HctrRB/pokeemerald-vita-3ds/blob/v0.7/docs/guides/BUILD_YOUR_OWN.es.md"
+      },
+      {
+        "t": "Issues",
+        "n": "Issues",
+        "u": "https://github.com/HctrRB/pokeemerald-vita-3ds/issues"
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/HctrRB/pokeemerald-vita-3ds/main/vita/sce_sys/icon0.png",
+    "ss": [
+      "https://raw.githubusercontent.com/HctrRB/pokeemerald-vita-3ds/main/docs/screenshots/mode_3d_hd2d.jpg",
+      "https://raw.githubusercontent.com/HctrRB/pokeemerald-vita-3ds/main/docs/screenshots/mode_3d_normal.jpg",
+      "https://raw.githubusercontent.com/HctrRB/pokeemerald-vita-3ds/main/docs/screenshots/mode_2d_classic.jpg",
+      "https://raw.githubusercontent.com/HctrRB/pokeemerald-vita-3ds/main/docs/screenshots/ui_gba_hub.jpg",
+      "https://raw.githubusercontent.com/HctrRB/pokeemerald-vita-3ds/main/docs/screenshots/ui_gba_pokedex.jpg"
+    ],
+    "cl": "0.7: Added EN/ES Player Wiki, updated 3D buildings/bridges/vegetation/caves, improved Fly transition, water reflections, slope shadows, weather visibility, animated battle sprites, remote storage, Balanced EXP, pursuit for visible wild Pokémon, postgame event guides, and safer flash saves.",
+    "sn": "GitHub",
+    "su": "https://github.com/HctrRB/pokeemerald-vita-3ds",
+    "rp": "https://github.com/HctrRB/pokeemerald-vita-3ds/releases/tag/v0.7"
   },
   {
     "id": "tinheart-vita",
@@ -11750,6 +11876,65 @@
     "ss": [
       "https://archive.org/download/nba-2k16-android-port-for-playstation-vita/shot0.png"
     ]
+  },
+  {
+    "id": "pokefirered-vita",
+    "tid": "PKFR00001",
+    "n": "Pokémon FireRed Vita",
+    "d": "Early Alpha native PS Vita port of pret/pokefirered with 3D voxel/HD-2D rendering and touch UI. No ROM or VPK included; build locally in the browser.",
+    "ld": "Unofficial native PS Vita port of Pokémon FireRed (v1.1 / REVISION=1) built from the pret/pokefirered decompilation, combining Kanto gameplay patches and 3D world/room generators from Pokemon-FireRed-3DS with the multicore Vita engine, 5-target HD-2D pipeline, and native 960x544 16:9 touch UI from pokeemerald-vita-3ds.\n\n- 3D Kanto & Sevii voxel overworld and walkable 3D interior rooms with day/night cycle, lit windows, street lamps, water reflections, weather, 30/60 FPS, and classic 2D mode.\n- Optional 5-target HD-2D pipeline with tilt-shift depth of field, bloom, light shafts, fireflies, foliage sway, Sobel tile relief, and 25°/35° camera angles.\n- 3D battles with 48 Mega Evolutions, Physical/Special move split, Renewed Trainer Teams, 260 visible wild species (full 386 National Dex completable solo), and 419 optional HGSS follower sprites.\n- Native 960x544 16:9 touch UI with 6 menu themes (GBA, RED, EMERALD, CRYSTAL, TROPICAL, ROYAL) and 3 save slots.\n- Supports English (BPRE) and Spanish (BPRS) v1.1 dumps.\n\nEARLY ALPHA (v0.1): expect bugs and visual glitches. Real PS Vita hardware is required (Vita3K shows a black screen).\n\nNO ROM OR VPK IS INCLUDED. Built VPK files contain copyrighted game data and are not distributed. Build your own VPK 100% locally in your browser using the Web VPK Builder (nothing is uploaded) or from source on Windows. The listed size corresponds to the Web Builder payload archive (FireRedVita-WebPayload.zip).",
+    "aids": [
+      "hctrrb"
+    ],
+    "cid": "ports",
+    "sids": [
+      "rpg",
+      "source-port"
+    ],
+    "v": "0.1",
+    "vd": "2026-12-02",
+    "req": "- Real homebrew-enabled PS Vita (HENkaku / Ensō); Vita3K is not supported\n- ur0:data/libshacccg.suprx (extract with ShaRKBR33D)\n- Disable overclock plugins (PSVshell, LOLIcon, etc.) for PKFR00001\n- Your own 16 MiB Pokémon FireRed v1.1 (.gba) dump: BPRE (English) or BPRS (Spanish)\n- Build your own VPK via the Web VPK Builder (100% local in browser) or from source on Windows\n- Saves and logs are stored in ux0:data/FRVITA/",
+    "sz": 9194815,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Official Website",
+        "n": "Web VPK Builder",
+        "u": "https://hctrrb.github.io/pokefirered-vita/"
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/HctrRB/pokefirered-vita"
+      },
+      {
+        "t": "Official Website",
+        "n": "Release Page",
+        "u": "https://github.com/HctrRB/pokefirered-vita/releases/tag/v0.1"
+      },
+      {
+        "t": "Documentation",
+        "n": "Build Guide",
+        "u": "https://github.com/HctrRB/pokefirered-vita/blob/main/docs/guides/BUILD_YOUR_OWN.md"
+      },
+      {
+        "t": "Issues",
+        "n": "Issues",
+        "u": "https://github.com/HctrRB/pokefirered-vita/issues"
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/HctrRB/pokefirered-vita/main/vita/sce_sys/icon0.png",
+    "ss": [
+      "https://raw.githubusercontent.com/HctrRB/pokefirered-vita/main/web/assets/web/captures/01-mode-3d-hd2d.jpg",
+      "https://raw.githubusercontent.com/HctrRB/pokefirered-vita/main/web/assets/web/captures/02-mode-3d-normal.jpg",
+      "https://raw.githubusercontent.com/HctrRB/pokefirered-vita/main/web/assets/web/captures/04-world-pewter-night.jpg",
+      "https://raw.githubusercontent.com/HctrRB/pokefirered-vita/main/web/assets/web/captures/05-world-3d-battle.jpg",
+      "https://raw.githubusercontent.com/HctrRB/pokefirered-vita/main/web/assets/web/captures/06-ui-hub-pewter.jpg"
+    ],
+    "cl": "0.1 (Early Alpha): First public release with 3D voxel Kanto & Sevii, walkable 3D interiors, 5-target HD-2D pipeline, 48 Mega Evolutions, visible wild Pokémon, HGSS followers, native 960x544 touch UI, 6 menu themes, and EN/ES Web VPK Builder.",
+    "sn": "GitHub",
+    "su": "https://github.com/HctrRB/pokefirered-vita",
+    "rp": "https://github.com/HctrRB/pokefirered-vita/releases/tag/v0.1"
   },
   {
     "id": "rota",
