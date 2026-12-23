@@ -1,0 +1,65 @@
+{
+  "id": "rtlivearea",
+  "tid": "RTLIVEAREA",
+  "n": "RtLiveArea",
+  "d": "Another home screen for the PS Vita: Android, VitaFlix, PSVBBN, OSDPS2 styles and more. Experimental.",
+  "ld": "A taiHEN plugin that changes the whole home screen. Styles: Android, VitaFlix, PSVBBN, OSDPS2, PSP2XMB (needs that plugin) and Custom LiveArea, an app of yours in place of the home screen. Each style has its own options. There is a start animation and sound for some styles, a quick panel from the top of the screen, also in games, and a page of news.\n\nIts options are in the Vita's Settings: Theme & Background > Home Screen.\n\nExperimental: 1.2 has run on a PS Vita 1000 with firmware 3.65. Version 1.4 has only passed tests on a PC and has not been tried on a console yet. Written with the help of AI.",
+  "aids": [
+    "silvercrow"
+  ],
+  "cid": "customization",
+  "sids": [
+    "livearea",
+    "interface"
+  ],
+  "v": "1.4",
+  "vd": "2026-12-23",
+  "req": "- Firmware 3.65 only, with Ensō or HENkaku\n- Both links install the same file: the first adds it to *main, the second to *NPXS10015 (Settings)\n- Do not use it together with the line of psp2xmb.suprx or VitaShade in config.txt\n- Restart after installing, and keep a copy of config.txt on a PC. If the Vita does not start, turn it on holding L: plugins are skipped.",
+  "sz": 151852,
+  "st": "Verified",
+  "ic": "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/master/AUTOPLUG2/sce_sys/icon0.png",
+  "ss": [
+    "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/master/screenshots/RTLIVEAREA.png",
+    "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/master/screenshots/RTLIVEAREA2.png",
+    "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/master/screenshots/RTLIVEAREA3.png",
+    "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/master/screenshots/RTLIVEAREA5.png"
+  ],
+  "l": [
+    {
+      "t": "Plugin",
+      "n": "rtlivearea.suprx (*main)",
+      "u": "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/v3.0.5/AUTOPLUG2/resources/plugins/rtlivearea.suprx",
+      "sz": 151852,
+      "xp": "ur0:tai/",
+      "sec": "*main",
+      "ln": "ur0:tai/rtlivearea.suprx",
+      "rq": true
+    },
+    {
+      "t": "Plugin",
+      "n": "rtlivearea.suprx (*NPXS10015)",
+      "u": "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/v3.0.5/AUTOPLUG2/resources/plugins/rtlivearea.suprx",
+      "sz": 151852,
+      "xp": "ur0:tai/",
+      "sec": "*NPXS10015",
+      "ln": "ur0:/tai/rtlivearea.suprx",
+      "rq": true
+    },
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/SilverCrow2323/AutoPlugin-Rt3"
+    },
+    {
+      "t": "Documentation",
+      "n": "README",
+      "u": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/blob/master/rtlivearea/README.md"
+    },
+    {
+      "t": "Issues",
+      "n": "Issues",
+      "u": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/issues"
+    }
+  ],
+  "rp": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/releases/tag/rtlivearea-v1.4"
+}
