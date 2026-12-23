@@ -1284,6 +1284,9 @@
     "ENIGMA000": {
       "version": "1.16"
     },
+    "EPIC00001": {
+      "version": "1.0"
+    },
     "EPSPINSTA": {
       "version": "v.3.1"
     },
@@ -2648,6 +2651,9 @@
     },
     "NFSU2PAC1": {
       "version": "0.4.3"
+    },
+    "NFSU2PORT": {
+      "version": "0.91.4-preview"
     },
     "NFSU2VITA": {
       "version": "0.9.10"
