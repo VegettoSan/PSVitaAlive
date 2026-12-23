@@ -148,20 +148,6 @@
       "reconcile_checks": 0,
       "retry_uploads": 0,
       "last_checked_at": "2026-12-23T20:22:08+00:00"
-    },
-    "todvita": {
-      "version": "1.2",
-      "source_url": "https://github.com/andry90120/TODVita/releases/download/v1.2/TODVita.vpk",
-      "archive_identifier": "psvitaalive-todvita",
-      "filename": "todvita v1.2.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-23T20:25:26+00:00",
-      "size_bytes": 14501614,
-      "title_id": "TODR00002",
-      "sha256": "ab05d38124c41641a0c0a542a083fdf34e394d530d7261dfae288f0fa1240f70",
-      "md5": "163c0302b35c5fc02f8760975050a383",
-      "reconcile_checks": 0,
-      "retry_uploads": 0
     }
   },
   "superseded": {
