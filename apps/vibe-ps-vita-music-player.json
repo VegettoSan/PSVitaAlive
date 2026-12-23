@@ -2,8 +2,8 @@
   "id": "vibe-ps-vita-music-player",
   "tid": "VIBE00001",
   "n": "Vibe",
-  "d": "Offline music player with background playback, four skins, six audio-reactive screensavers and a sleep timer.",
-  "ld": "A lightweight native homebrew music player for the PlayStation Vita (tuned for the PCH-1000 OLED), with four skins, portrait and landscape layouts, background playback and an aggressive battery policy. Six audio-reactive screensavers, a sleep timer with system suspend, and double-press shortcuts for visualizations and playlists.",
+  "d": "Offline music player with background playback, a sleep timer, audio-reactive screensavers and an optional Extensions Store.",
+  "ld": "Vibe plays local music and playlists in landscape or portrait mode, with four built-in skins and six audio-reactive screensavers. Version 1.57 adds six downloadable skins and the Geiss screensaver, fixes startup and missing-text issues, and supports nine interface languages. Installed extensions work offline.",
   "aids": [
     "disp06"
   ],
@@ -11,11 +11,11 @@
   "sids": [
     "music-player"
   ],
-  "req": "- Grab vibe.vpk from Releases (https://github.com/disp06/vibe-ps-vita-music-player/releases/latest), copy it to the Vita and install it with VitaShell (HENkaku/Enso).\n- Put music anywhere on ux0: or uma0: — ux0:music opens first.",
+  "req": "- Grab vibe.vpk from Releases (https://github.com/disp06/vibe-ps-vita-music-player/releases/latest), copy it to the Vita and install it with VitaShell (HENkaku/Enso).\n- Put music anywhere on ux0: or uma0: — ux0:music opens first.\n- Optional downloads require Wi-Fi. Open Settings → Extensions Store → Update repo, then Add/Del extensions.",
   "st": "Archive",
-  "v": "1.47",
-  "vd": "2026-12-19",
-  "sz": 2168649,
+  "v": "1.57",
+  "vd": "2026-12-23",
+  "sz": 3774434,
   "ic": "https://archive.org/download/psvitaalive-vibe-ps-vita-music-player/icon0.png",
   "ss": [
     "https://archive.org/download/psvitaalive-vibe-ps-vita-music-player/shot_01.png"
@@ -23,7 +23,7 @@
   "sn": "Orbit",
   "si": "gh:1462890324",
   "su": "https://github.com/disp06/vibe-ps-vita-music-player",
-  "rp": "https://github.com/disp06/vibe-ps-vita-music-player/releases/tag/v1.47",
+  "rp": "https://github.com/disp06/vibe-ps-vita-music-player/releases/tag/v1.57",
   "l": [
     {
       "t": "Repository",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-vibe-ps-vita-music-player/vibe-ps-vita-music-player%20v1.47.vpk",
+      "u": "https://github.com/disp06/vibe-ps-vita-music-player/releases/download/v1.57/vibe.vpk",
       "rec": true
     }
   ]
