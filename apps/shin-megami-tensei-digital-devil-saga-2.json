@@ -1,0 +1,44 @@
+{
+  "id": "shin-megami-tensei-digital-devil-saga-2",
+  "tid": "DDSPORT02",
+  "n": "Shin Megami Tensei: Digital Devil Saga 2",
+  "d": "Native PS Vita port of Shin Megami Tensei: Digital Devil Saga 2 (USA), built from the game's decompiled code. Bring your own disc image. Test build with GPU drawing, widescreen and 2x upscaling.",
+  "ld": "A native PS Vita port of Shin Megami Tensei: Digital Devil Saga 2 (USA). It does not run an emulator. The game's own code, rebuilt from the community decompilation, is compiled for the Vita.\n\nWhat it does\n- Draws on the Vita's GPU, including the characters.\n- Widescreen and 2x Upscaling options in the port menu, both on by default.\n- Saves and the memory card work like the original.\n- Many scenes run near full speed. Heavy scenes, such as some battles and effects, are slower.\n\nThis is a test build. Bugs are expected. Known issue: with Widescreen on, some menus and text can look stretched sideways.\n\nYou need\n- HENkaku with \"Enable Unsafe Homebrew\" turned on.\n- libshacccg.suprx extracted once on your Vita.\n- Your own Digital Devil Saga (USA) disc image, renamed disc.iso, in ux0:data/dds2.\n- The at3 (music) and movies folders, made from your own disc with the included script (Python 3.8 or newer and ffmpeg on a PC).\n\nNo game files are included. The VPK contains only the app.\n\nSetup steps, updates and the script are in the README of the releases page. To report a problem, say what happened, where in the game, and which build (rp417), and send ux0:data/dds2/log.txt from right after it happens.\n\nCredits: the Megami-Decomps Digital Devil Saga decompilation, vitaGL by Rinnegatamante, and VitaSDK.",
+  "aids": [
+    "zilla416"
+  ],
+  "cid": "ports",
+  "sids": [
+    "rpg"
+  ],
+  "v": "d2g005",
+  "vd": "2026-12-22",
+  "req": "- HENkaku (or similar) with \"Enable Unsafe Homebrew\" turned on.\n- libshacccg.suprx extracted once on your Vita (the shader compiler).\n- Your own Digital Devil Saga (USA) disc image, renamed disc.iso, in ux0:data/dds2.\n- Two folders made from your own disc with the included script (needs Python 3.8+ and ffmpeg on a PC): at3 (music) and movies. Put them in ux0:data/dds2 too.\n- Free space on ux0: about the size of your disc image plus the converted music and movies (several GB).\n- No game files are included in the VPK.",
+  "sz": 7539261,
+  "st": "Verified",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/zilla416/DDS2-port-releases/releases/download/d2g005/dds2_d2g005.vpk",
+      "sz": 7539261,
+      "rec": true
+    },
+    {
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/dds2zipppie/dds2.zip",
+      "sz": 4939212390,
+      "xp": "ux0:data/",
+      "ips": [
+        "dds2"
+      ]
+    }
+  ],
+  "apr": true,
+  "ic": "https://archive.org/download/dds2_icon/dds2_icon.png",
+  "ss": [
+    "https://archive.org/download/dds2_title_16x9/dds2_title_16x9.png"
+  ],
+  "rp": "https://github.com/zilla416/DDS2-port-releases/releases"
+}
