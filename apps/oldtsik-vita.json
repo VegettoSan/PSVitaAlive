@@ -5,7 +5,7 @@
   "d": "A handheld-focused modernization of the classic 2000 Type-Moon Tsukihime UI, with new features and Japanese, Chinese, and English support. Original story routes are retained; this project does not rewrite the story.",
   "ld": "作者：ATSPwang618。An unofficial PS Vita adaptation of the classic 2000 Type-Moon Tsukihime, based on the BlueGlassHD project. The interface has been modernized for handheld play and the port adds new system features while retaining the original story routes and content. Japanese, Simplified Chinese, and English are supported.\n\nThe VPK does not include game data. Users must provide their own legally obtained BlueGlassHD 2.2.1 Windows files and original ONS Tsukihime v1.4 files, then use the repository's vita_asset_pipeline on a computer to create Tsukihime-classic.pak. Copy that generated file to ux0:data/Tsukihime-classic/Tsukihime-classic.pak",
   "aids": [
-    "ATSPwang618"
+    "atspwang618"
   ],
   "cid": "ports",
   "sids": [
