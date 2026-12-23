@@ -228,7 +228,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/creeperhat4-del/bejeweled3-xbox360ver-vita-port/releases/download/v1.2.0/bejeweled3.vpk",
+        "u": "https://archive.org/download/psvitaalive-bejeweled3-xbox360ver-vita-port-bjwl00003/bejeweled3-xbox360ver-vita-port%20v1.2.0.vpk",
         "rec": true
       }
     ]
@@ -783,12 +783,12 @@
     "v": "1.0.1",
     "vd": "2026-12-22",
     "sz": 5140365,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nfspu/84e2cf5c5e0c2bec2e1340662f7577e26b27902520a58bbee49008e92b07521b.png",
+    "ic": "https://archive.org/download/psvitaalive-nfspu-nfspu0001/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nfspu/101b77b4b4c3d5f7a53bd85cf2861f88af558da8aca930624f3b0987a0a141af.jpg",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nfspu/b92b59c38085c7444a0aa00dbbfce13aecfbf35f2a442cd753904add80adc576.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nfspu/0721c4284f83c81ac83a616ff2a12c926b0422b514f1e3397c42f3baf27cdc9f.jpg",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nfspu/0cf3a932edcab237d0ec9c4c06b3aedef71052dd59060928f7f82d251b013443.jpg"
+      "https://archive.org/download/psvitaalive-nfspu-nfspu0001/shot_01.jpg",
+      "https://archive.org/download/psvitaalive-nfspu-nfspu0001/shot_02.png",
+      "https://archive.org/download/psvitaalive-nfspu-nfspu0001/shot_03.jpg",
+      "https://archive.org/download/psvitaalive-nfspu-nfspu0001/shot_04.jpg"
     ],
     "sn": "Orbit",
     "si": "gh:1504792155",
@@ -803,7 +803,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Buyukcaglar/nfspu/releases/download/v1.0.1/NFSPU-v1.0.1-PSVita-nodata.vpk",
+        "u": "https://archive.org/download/psvitaalive-nfspu-nfspu0001/nfspu%20v1.0.1.vpk",
         "rec": true
       }
     ]
@@ -895,6 +895,52 @@
         "n": "VPK",
         "u": "https://github.com/HenryKun55/punisher-vita/releases/download/v0.3.2/punisher.vpk",
         "rec": true
+      }
+    ]
+  },
+  {
+    "id": "retrovault-vita",
+    "tid": "RETROVLT1",
+    "n": "RetroVault",
+    "d": "Open-source retro gaming frontend for PS Vita supporting 12 systems, including PlayStation, with customizable profiles, achievements and content updates.",
+    "ld": "Project Eclipse 2.19 introduces PlayStation emulation, improved Community features, redesigned animated companions, unique Living Artifacts, dynamic lighting, expanded achievements, multilingual game descriptions and HD News Hub artwork. The integrated Update Center supports application, database, cover, translation and customization updates. No games or BIOS files are included.",
+    "aids": [
+      "humpelfunftel"
+    ],
+    "cid": "emulators",
+    "sids": [
+      "multi-system"
+    ],
+    "req": "Homebrew-enabled PS Vita. Use your own legally obtained game files. Back up ux0:data/RetroVault/ before updating. Nintendo DS support remains experimental and requires kubridge 0.3.1 or newer and libshacccg.suprx.",
+    "st": "Verified",
+    "v": "2.19",
+    "vd": "2026-12-22",
+    "sz": 100452757,
+    "ic": "https://raw.githubusercontent.com/Humpelfunftel/RetroVault-Vita/main/release-media/v2.18/RetroVault-Eclipse-Icon-HD.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-retrovault-vita/media_9d0b54b2d558d95f3b173c691fb374f86351a918c774ebc3bdbd46dd1a809e2a.png",
+      "https://raw.githubusercontent.com/Humpelfunftel/RetroVault-Vita/main/release-media/v2.18/12-game-library.png",
+      "https://archive.org/download/psvitaalive-retrovault-vita/media_acb440bb743807654df40774b820d8528f5da48caf2decaf16f403a2a1663757.png",
+      "https://archive.org/download/psvitaalive-retrovault-vita/media_18747402380817d1a21041c1108f611a291d89a6e050d88d96af168d1415a927.png",
+      "https://archive.org/download/psvitaalive-retrovault-vita/media_74184cbecea9ca8fe780e99225be143690d340bd8b4921ec82c1369cd32013fb.png"
+    ],
+    "cl": "Project Eclipse 2.19: PlayStation support, optimized emulation, faster automatic login, improved World Chat, redesigned companions, unique Living Artifacts, dynamic lighting, expanded achievements, HD News Hub artwork, new game databases and performance improvements.",
+    "sn": "Orbit",
+    "si": "gh:1480403266",
+    "su": "https://github.com/Humpelfunftel/RetroVault-Vita",
+    "rp": "https://github.com/Humpelfunftel/RetroVault-Vita/releases/tag/v2.19",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Humpelfunftel/RetroVault-Vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Humpelfunftel/RetroVault-Vita/releases/download/v2.19/RetroVaultBeta-2.19.vpk",
+        "rec": true,
+        "sz": 100452757
       }
     ]
   },
@@ -2725,52 +2771,6 @@
         "u": "https://archive.org/download/psvitaalive-phantasy-star-zero/phantasy-star-zero%20v0.9.4.vpk",
         "sz": 4556506,
         "rec": true
-      }
-    ]
-  },
-  {
-    "id": "retrovault-vita",
-    "tid": "RETROVLT1",
-    "n": "RetroVault",
-    "d": "Open-source retro gaming frontend for PS Vita supporting 11 systems, customizable profiles, achievements and integrated content updates.",
-    "ld": "Project Eclipse introduces a redesigned interface, animated companions, seasonal themes, customizable avatars, 24 achievements, local profiles, game artwork, multilingual descriptions, save states, an illustrated News Hub and optional moderated World Chat. The integrated Update Center supports application, database, cover, translation and customization updates. No games or BIOS files are included.",
-    "aids": [
-      "humpelfunftel"
-    ],
-    "cid": "emulators",
-    "sids": [
-      "multi-system"
-    ],
-    "req": "Homebrew-enabled PS Vita. Use your own legally obtained game files. Back up ux0:data/RetroVault/ before updating. Nintendo DS support remains experimental and requires kubridge 0.3.1 or newer and libshacccg.suprx.",
-    "st": "Verified",
-    "v": "2.18",
-    "vd": "2026-12-20",
-    "sz": 97670791,
-    "ic": "https://raw.githubusercontent.com/Humpelfunftel/RetroVault-Vita/main/release-media/v2.18/RetroVault-Eclipse-Icon-HD.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-retrovault-vita/media_9d0b54b2d558d95f3b173c691fb374f86351a918c774ebc3bdbd46dd1a809e2a.png",
-      "https://raw.githubusercontent.com/Humpelfunftel/RetroVault-Vita/main/release-media/v2.18/12-game-library.png",
-      "https://archive.org/download/psvitaalive-retrovault-vita/media_acb440bb743807654df40774b820d8528f5da48caf2decaf16f403a2a1663757.png",
-      "https://archive.org/download/psvitaalive-retrovault-vita/media_18747402380817d1a21041c1108f611a291d89a6e050d88d96af168d1415a927.png",
-      "https://archive.org/download/psvitaalive-retrovault-vita/media_74184cbecea9ca8fe780e99225be143690d340bd8b4921ec82c1369cd32013fb.png"
-    ],
-    "cl": "Project Eclipse 2.18: Complete interface redesign, 11 supported systems, optional World Chat, integrated updates, 24 achievements, animated companions, customization, Christmas theme, News Hub, improved performance and stability.",
-    "sn": "Orbit",
-    "si": "gh:1480403266",
-    "su": "https://github.com/Humpelfunftel/RetroVault-Vita",
-    "rp": "https://github.com/Humpelfunftel/RetroVault-Vita/releases/tag/v2.18",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/Humpelfunftel/RetroVault-Vita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-retrovault-vita/retrovault-vita%20v2.18.vpk",
-        "rec": true,
-        "sz": 97670791
       }
     ]
   },

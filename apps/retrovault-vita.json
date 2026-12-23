@@ -4,9 +4,13 @@
   "n": "RetroVault",
   "d": "Open-source retro gaming frontend for PS Vita supporting 12 systems, including PlayStation, with customizable profiles, achievements and content updates.",
   "ld": "Project Eclipse 2.19 introduces PlayStation emulation, improved Community features, redesigned animated companions, unique Living Artifacts, dynamic lighting, expanded achievements, multilingual game descriptions and HD News Hub artwork. The integrated Update Center supports application, database, cover, translation and customization updates. No games or BIOS files are included.",
-  "aids": ["humpelfunftel"],
+  "aids": [
+    "humpelfunftel"
+  ],
   "cid": "emulators",
-  "sids": ["multi-system"],
+  "sids": [
+    "multi-system"
+  ],
   "req": "Homebrew-enabled PS Vita. Use your own legally obtained game files. Back up ux0:data/RetroVault/ before updating. Nintendo DS support remains experimental and requires kubridge 0.3.1 or newer and libshacccg.suprx.",
   "st": "Verified",
   "v": "2.19",
