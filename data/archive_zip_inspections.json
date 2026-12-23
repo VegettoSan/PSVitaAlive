@@ -2692,6 +2692,66 @@
         "matches": [],
         "outer_sha256": "8e47a0e672fe6c02a763054f0260fde7ca6217a50ee7e8c76a27eb06d84355c8"
       }
+    },
+    "19785b1ceaddf6a643bc58b681ec4e144197c843a43c7336f619ee0c43f964ab": {
+      "app_id": "egg-of-time-vita",
+      "title_id": "EGGT00001",
+      "asset": {
+        "repo": "hctrrb/egg-of-time-vita",
+        "tag": "v0.5.1",
+        "release_id": 482975917,
+        "asset_id": 884407121,
+        "name": "EggOfTime-Vita-Builder-v0.5.1-win64.zip",
+        "url": "https://github.com/HctrRB/egg-of-time-vita/releases/download/v0.5.1/EggOfTime-Vita-Builder-v0.5.1-win64.zip",
+        "size": 91013809,
+        "updated_at": "2026-12-15T09:47:16Z",
+        "digest": "sha256:332d74f30954aed26ce35ca0ce4ff82798ce35a8f9239ca1a22765e8042f79d7"
+      },
+      "result": {
+        "status": "NO_VPK",
+        "matches": [],
+        "outer_sha256": "332d74f30954aed26ce35ca0ce4ff82798ce35a8f9239ca1a22765e8042f79d7"
+      }
+    },
+    "ecc18dcfb38431241923d10d5df9754503d4868b9537765773fe349c5f8b7479": {
+      "app_id": "pokeemerald-vita-3ds",
+      "title_id": "PKEM00001",
+      "asset": {
+        "repo": "hctrrb/pokeemerald-vita-3ds",
+        "tag": "v0.7",
+        "release_id": 483740808,
+        "asset_id": 886677458,
+        "name": "EmeraldVita-WebPayload.zip",
+        "url": "https://github.com/HctrRB/pokeemerald-vita-3ds/releases/download/v0.7/EmeraldVita-WebPayload.zip",
+        "size": 29893507,
+        "updated_at": "2026-12-15T19:05:19Z",
+        "digest": "sha256:7ca02bc4d87f113658e90ef82091713197c379c54e5bfeedb53f3ddfe5ddfc7c"
+      },
+      "result": {
+        "status": "NO_VPK",
+        "matches": [],
+        "outer_sha256": "7ca02bc4d87f113658e90ef82091713197c379c54e5bfeedb53f3ddfe5ddfc7c"
+      }
+    },
+    "d650d72099a775a03a7d88474fe5ea5fd953f925afe948bd3241db9fdd740ffc": {
+      "app_id": "pokefirered-vita",
+      "title_id": "PKFR00001",
+      "asset": {
+        "repo": "hctrrb/pokefirered-vita",
+        "tag": "v0.1",
+        "release_id": 466520818,
+        "asset_id": 823501825,
+        "name": "FireRedVita-WebPayload.zip",
+        "url": "https://github.com/HctrRB/pokefirered-vita/releases/download/v0.1/FireRedVita-WebPayload.zip",
+        "size": 9194815,
+        "updated_at": "2026-12-02T18:21:40Z",
+        "digest": "sha256:eab7ce3e2deb91b55a777a5b23504b6fb86561dbcdea23acf4c1629f9c13a09e"
+      },
+      "result": {
+        "status": "NO_VPK",
+        "matches": [],
+        "outer_sha256": "eab7ce3e2deb91b55a777a5b23504b6fb86561dbcdea23acf4c1629f9c13a09e"
+      }
     }
   }
 }
