@@ -103,7 +103,8 @@
       "sha256": "a72110991124c043a856144190d882517dfdb46d4e0f9b77c7f65a8710a10271",
       "md5": "0d4891f9d985fb29d7b47ced2ffc05ad",
       "reconcile_checks": 0,
-      "retry_uploads": 0
+      "retry_uploads": 0,
+      "last_checked_at": "2026-12-23T13:50:09+00:00"
     }
   },
   "superseded": {
@@ -381,11 +382,19 @@
       "last_status": "VERIFYING"
     },
     {
+      "app_id": "tsik-vita",
+      "version": "0.16",
+      "source_url": "https://github.com/ATSPwang618/tsik-vita/releases/download/0.16/tsuk-vita-0.16.vpk",
+      "queued_at": "2026-12-23T13:50:09+00:00",
+      "last_deferred_at": "2026-12-23T13:50:09+00:00",
+      "last_status": "VERIFYING"
+    },
+    {
       "app_id": "vitatrophy",
       "version": "0.3.0",
       "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
       "queued_at": "2026-12-15T17:26:02+00:00",
-      "last_deferred_at": "2026-12-23T11:59:48+00:00",
+      "last_deferred_at": "2026-12-23T13:50:25+00:00",
       "last_status": "WAITING_SOURCE"
     }
   ]
