@@ -133,6 +133,21 @@
       "sha256": "b97fbd21453e66dc15cc19b62a95ec73a1a52539221bbcf25c26954e1f1b42b1",
       "md5": "86ec646bc447b715d85ba948b4067d3a",
       "reconcile_checks": 0,
+      "retry_uploads": 0,
+      "last_checked_at": "2026-12-23T16:28:26+00:00"
+    },
+    "retrovault-vita": {
+      "version": "2.20",
+      "source_url": "https://github.com/Humpelfunftel/RetroVault-Vita/releases/download/v2.20/RetroVaultBeta-2.20.vpk",
+      "archive_identifier": "psvitaalive-retrovault-vita",
+      "filename": "retrovault-vita v2.20.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-23T16:28:38+00:00",
+      "size_bytes": 100522624,
+      "title_id": "RETROVLT1",
+      "sha256": "91cb986075a133bfc0bfc1a0c2fc2aeeca27f66ae4035fe95dcf75ee276f60af",
+      "md5": "f6cfd887a4904d5c8924d443a3ee1f3f",
+      "reconcile_checks": 0,
       "retry_uploads": 0
     }
   },
@@ -432,6 +447,14 @@
       "source_url": "https://github.com/disp06/vibe-ps-vita-music-player/releases/download/v1.57/vibe.vpk",
       "queued_at": "2026-12-23T16:26:52+00:00",
       "last_deferred_at": "2026-12-23T16:26:52+00:00",
+      "last_status": "VERIFYING"
+    },
+    {
+      "app_id": "mofa-vita",
+      "version": "1.23",
+      "source_url": "https://github.com/ATSPwang618/mofa-vita/releases/download/1.23/mofa-vita-1.23.vpk",
+      "queued_at": "2026-12-23T16:28:26+00:00",
+      "last_deferred_at": "2026-12-23T16:28:26+00:00",
       "last_status": "VERIFYING"
     }
   ]
