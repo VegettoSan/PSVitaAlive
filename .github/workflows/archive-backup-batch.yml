@@ -22,6 +22,7 @@ on:
       - tests/test_archive_new_items_batch.py
       - tests/test_archive_item_creation.py
       - config/archive_artwork_sources.json
+      - apps/*.json
       - preservation/media/**
       - scripts/archive_media_backup.py
       - tests/test_archive_media_backup.py

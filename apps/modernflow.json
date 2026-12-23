@@ -11,30 +11,30 @@
   "sids": [
     "launcher"
   ],
-  "v": "0.5.7",
-  "vd": "2026-12-19",
+  "v": "0.6.2",
+  "vd": "2026-12-22",
   "req": "Not specified",
-  "sz": 14254639,
+  "sz": 14651951,
   "st": "Verified",
-  "ic": "https://raw.githubusercontent.com/Eurycake/Modernflow/main/assets/sce_sys/icon0.png",
+  "ic": "https://archive.org/download/psvitaalive-modernflow/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/Eurycake/Modernflow/main/screenshots/cartridge.jpg",
-    "https://raw.githubusercontent.com/Eurycake/Modernflow/main/screenshots/psish.jpg",
-    "https://raw.githubusercontent.com/Eurycake/Modernflow/main/screenshots/deckish.jpg",
-    "https://raw.githubusercontent.com/Eurycake/Modernflow/main/screenshots/flixish.jpg",
-    "https://raw.githubusercontent.com/Eurycake/Modernflow/main/screenshots/xish.jpg"
+    "https://archive.org/download/psvitaalive-modernflow/media_ba2084faf150e6806ef04cda60ffcacdf1892a2c5255cd8476cbd8f3e154ecf7.jpg",
+    "https://archive.org/download/psvitaalive-modernflow/shot_03.jpg",
+    "https://archive.org/download/psvitaalive-modernflow/shot_01.jpg",
+    "https://archive.org/download/psvitaalive-modernflow/media_304e5dec8958cbd6f132c7d0fcbf8891bc6139c1a45e6afaf622dc53c0f824f3.jpg",
+    "https://archive.org/download/psvitaalive-modernflow/shot_04.jpg"
   ],
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-modernflow/modernflow%20v0.5.7.vpk",
+      "u": "https://archive.org/download/psvitaalive-modernflow/modernflow%20v0.6.2.vpk",
       "rec": true
     },
     {
       "t": "Official Website",
       "n": "Release Page",
-      "u": "https://github.com/Eurycake/Modernflow/releases/tag/v0.5.7"
+      "u": "https://github.com/Eurycake/Modernflow/releases/tag/v0.6.2"
     },
     {
       "t": "Repository",

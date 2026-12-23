@@ -1,0 +1,40 @@
+{
+  "id": "extreme-racers-vita",
+  "tid": "ERACERS01",
+  "n": "Extreme Racers",
+  "d": "Unofficial PS Vita port of Extreme Racers (GameTop, 2008): the game's x86 code translated to C++ and built for the Vita. Source only: build it from your own copy of the game.",
+  "ld": "An unofficial port of Extreme Racers to the PS Vita.",
+  "aids": [
+    "mctery"
+  ],
+  "cid": "ports",
+  "sids": [
+    "racing"
+  ],
+  "req": "- Copy the game's folder to the Vita as ux0:data/ExtremeRacers/, so that ux0:data/ExtremeRacers/game.exe exists.\n- You need a PS Vita with HENkaku or Enso and VitaShell, and your own copy of the game: GameTop's installer extreme_racers.exe, SHA-256 31f4f1565d4c21dd30fac82d5ad2ca62d4ec282a5b720b749ea0819b3b97b089. GameTop no longer offers it.",
+  "st": "Archive",
+  "v": "0.6",
+  "vd": "2026-12-21",
+  "sz": 3153549,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/extreme-racers-vita/47d1195883dff7db5c66faaac11c750408db00dd84342c30bf587a5e1444ceca.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/extreme-racers-vita/a53a0c61dae932b0303b12a528bcc6bebb9f27aac783fae68ef21a109cd056b5.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1505279744",
+  "su": "https://github.com/mctery/extreme-racers-vita",
+  "rp": "https://github.com/mctery/extreme-racers-vita/releases/tag/v0.6",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/mctery/extreme-racers-vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/mctery/extreme-racers-vita/releases/download/v0.6/ExtremeRacers.vpk",
+      "rec": true
+    }
+  ]
+}

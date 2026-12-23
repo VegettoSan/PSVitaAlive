@@ -1,0 +1,41 @@
+{
+  "id": "bookworm-classic",
+  "tid": "BKWMCLSIC",
+  "n": "Bookworm Classic",
+  "d": "A PlayStation Vita port of Bookworm Classic.",
+  "ld": "A PlayStation Vita port of Bookworm Classic. Not affiliated with PopCap, EA or Sony.",
+  "aids": [
+    "kartingsackboy06"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- Copy the folder to your PS Vita using a FTP or USB transfer into ux0:data/",
+  "st": "Archive",
+  "v": "1.00",
+  "vd": "2026-12-20",
+  "sz": 4996895,
+  "ic": "https://archive.org/download/psvitaalive-bookworm-classic-bkwmclsic/icon0.png",
+  "ss": [
+    "https://archive.org/download/psvitaalive-bookworm-classic-bkwmclsic/shot_01.png",
+    "https://archive.org/download/psvitaalive-bookworm-classic-bkwmclsic/shot_02.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1504032956",
+  "su": "https://github.com/KartingSackboy06/bookworm-classic",
+  "rp": "https://github.com/KartingSackboy06/bookworm-classic/releases/tag/v1.00",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/KartingSackboy06/bookworm-classic"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/psvitaalive-bookworm-classic-bkwmclsic/bookworm-classic%20v1.00.vpk",
+      "rec": true
+    }
+  ]
+}

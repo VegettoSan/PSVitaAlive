@@ -14,9 +14,9 @@
   ],
   "req": "- to the PS Vita, built on Dusklight. No game data is included: you need your own dump of the\n- No game data in here. You bring your own legally obtained copy of the game.\n- Copy your disc image into ux0:data/twilight-vita/ (the game creates the folder the first time",
   "st": "Archive",
-  "v": "0.9.2",
-  "vd": "2026-12-15",
-  "sz": 11894878,
+  "v": "0.9.5",
+  "vd": "2026-12-23",
+  "sz": 13263881,
   "ic": "https://archive.org/download/psvitaalive-duskonvita/icon0.png",
   "ss": [
     "https://archive.org/download/psvitaalive-duskonvita/shot_01.png"
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-duskonvita/duskonvita%20v0.9.2.vpk",
+      "u": "https://archive.org/download/psvitaalive-duskonvita/duskonvita%20v0.9.5.vpk",
       "rec": true
     }
   ]

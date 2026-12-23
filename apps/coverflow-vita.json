@@ -2,8 +2,8 @@
   "id": "coverflow-vita",
   "tid": "CFVITA001",
   "n": "CoverFlow Vita",
-  "d": "Your whole PS Vita library as real 3D cases, in one app. New: Flow Park, a game of its own with a story, boss fights and mini games.",
-  "ld": "CoverFlow Vita turns your library into real 3D cases: PS Vita, PSP, PS1, DS, 3DS, Game Boy, N64, SNES and around 100 consoles and computers, each in the case it came in. Covers are downloaded right on your Vita.\n\nNEW IN 1.11: FLOW PARK\nThere's a whole game in your launcher now. Make your own character, live on an island, find out who tore it away from Flow State, and fight five bosses. Jet skis, golf, table tennis, arm wrestling, an arcade, two arenas, an old mine, and secrets to find.\n\nALSO NEW\n- Two skins that change everything: Overworld and Desktop 98\n- Emulator Store: emulators, plugins and free homebrew games, installed for you\n- Your own covers, and rename any game\n- Flow Store: optional skins, flow styles, intros and music\n- An optional account that keeps your things\n\nAND\n- Launcher Mode replaces the LiveArea: games start straight from CoverFlow Vita, the PS button brings you back\n- Web browser, file manager with VPK installs and FTP, music, a quick menu on the PS button\n- Twelve flow styles, 21 languages, 60 fps\n\nOnce a week the app sends a few anonymous counts (no names, no accounts, not which games). Settings > System > Share Statistics turns it off.\n\nFree forever. Made by SwaggHeavyy.",
+  "d": "The coolest thing on your PS Vita: a cover flow launcher and all-in-one hub, your whole library as real 3D cases with covers downloaded on the Vita.",
+  "ld": "CoverFlow Vita turns your whole library into real 3D cases: PS Vita, PSP, PS1, PS2, PS3, DS, 3DS, Game Boy, SNES, N64, homebrew and more, each in the case it came in, with its cover downloaded right on your Vita. Open a case and the lid swings back to show the game card, UMD, disc or cartridge inside.\n\nLauncher Mode replaces the LiveArea: games start straight from CoverFlow Vita with no LiveArea pages in between, the PS button brings you back (or opens a quick menu with Wi-Fi, Bluetooth, brightness, music and your battery when you hold it), and it has its own lock screen. It starts in about a second.\n\nIt's an all-in-one hub too: games start straight in RetroArch, Adrenaline, DSVita and other emulators; a built-in web browser; a file manager copies, moves and deletes files, installs VPKs and runs an FTP server; and you can make it yours with 14 backgrounds, 12 UI colours, 8 sound styles, ambient music stations or your own MP3s.\n\nTwo interfaces: Liquid Glass, made for your finger, and Crossbar, like the PS3's menus. Nine flow styles, Performance / Balanced / Battery Saver, tooltips for new users, 21 languages, 60 fps. And something hidden in the Apps tab.\n\nFree forever. Made by SwaggHeavyy.",
   "aids": [
     "swaggheavyy"
   ],
@@ -14,7 +14,7 @@
   ],
   "v": "1.1",
   "vd": "2026-12-21",
-  "req": "A homebrew-enabled PS Vita or PS TV (HENkaku / Enso). Nothing else. Wi-Fi to download covers.",
+  "req": "A homebrew-enabled PS Vita or PS TV (HENkaku / Enso). Nothing else: since 1.1 no shader compiler (libshacccg.suprx) is needed. Wi-Fi to download covers.",
   "sz": 12821303,
   "st": "Verified",
   "l": [
@@ -38,13 +38,14 @@
   ],
   "ic": "https://archive.org/download/psvitaalive-coverflow-vita-cfvita001/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/v1.11-coverflow.png",
-    "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/v1.11-skins.png",
-    "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/v1.11-flow-park-boss.png",
-    "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/v1.11-character.png"
+    "https://archive.org/download/psvitaalive-coverflow-vita-cfvita001/media_aef9b7aaf2ace01649af19ab874c9426ddcbe5dfb59b56844366146725b2971a.png",
+    "https://archive.org/download/psvitaalive-coverflow-vita-cfvita001/media_c2192e9e7fb7315544cccdc1c35eb519cda94455666c86488561cfa0bbb0e081.png",
+    "https://archive.org/download/psvitaalive-coverflow-vita-cfvita001/media_56dc5974cb3824e3e57a9db53d5617a1fa520b96dcd5aff050df738a48e3c65c.png",
+    "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/v1.1-psp.png",
+    "https://archive.org/download/psvitaalive-coverflow-vita-cfvita001/media_6efe7d8a580dd64421b20af04d5ecf86fb9d76507dc046bfdcb09443202a9c7f.png"
   ],
   "sn": "GitHub",
   "su": "https://github.com/Swaggheavyy/CoverFlowVita",
   "rp": "https://github.com/Swaggheavyy/CoverFlowVita/releases/tag/v1.0",
-  "cl": "1.11: Flow Park, an island for your own character with a story, five bosses, mini games and two arenas; the skins Overworld and Desktop 98; the Emulator Store and the Flow Store; around 100 consoles and computers; your own covers; rename games; accounts; better cover finding; all sounds and music mixed anew."
+  "cl": "1.1: Launcher Mode replaces the LiveArea (games start straight from CoverFlow Vita, the PS button brings you back); starts in about a second; a quick menu on the PS button (Wi-Fi, Bluetooth, brightness, music, battery); its own lock screen; a built-in web browser and web search; a battery ring in the top bar; tooltips that point at what they mean; NEW stickers on what's new; libshacccg.suprx no longer needed."
 }

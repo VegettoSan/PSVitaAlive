@@ -150,6 +150,21 @@
     "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
   },
   {
+    "id": "hctrrb",
+    "n": "999K",
+    "av": "https://avatars.githubusercontent.com/u/113767870?v=4",
+    "b": "Developer",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/HctrRB",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "andry90120",
     "n": "a.ndelo",
     "b": "Developer",
@@ -420,6 +435,21 @@
         "n": "Buscar autor",
         "u": "https://github.com/search?q=Akabane87&type=users",
         "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
+    "id": "akikokumagara",
+    "n": "Akiko Kumagara",
+    "av": "https://avatars.githubusercontent.com/u/15231336?v=4",
+    "b": "",
+    "l": [
+      {
+        "t": "Official Website",
+        "n": "Official Website",
+        "u": "https://akiko.social",
+        "rec": false
       }
     ],
     "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
@@ -1193,6 +1223,20 @@
     "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
   },
   {
+    "id": "azrunrce",
+    "n": "AzRunRCE",
+    "b": "Developer",
+    "av": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/AzRunRCE"
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "aztorius",
     "n": "Aztorius",
     "av": "https://github.com/Aztorius.png",
@@ -1217,6 +1261,21 @@
         "t": "Repository",
         "n": "GitHub",
         "u": "https://github.com/TomorrowX6",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
+    "id": "badgerfromhell",
+    "n": "badgerfromhell",
+    "b": "Developer",
+    "av": "https://avatars.githubusercontent.com/u/78120547?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/badgerfromhell",
         "rec": true
       }
     ],
@@ -1416,6 +1475,21 @@
       }
     ],
     "ic": "https://github.com/blastrock.png"
+  },
+  {
+    "id": "blobhead89",
+    "n": "Blobhead89",
+    "av": "https://avatars.githubusercontent.com/u/370401374?v=4",
+    "b": "Developer",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Blobhead89",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
   },
   {
     "id": "bmk-studio",
@@ -2309,6 +2383,21 @@
     "ic": "https://github.com/Creckeryop.png"
   },
   {
+    "id": "creeperhat4-del",
+    "n": "creeperhat4-del",
+    "b": "Developer",
+    "av": "https://avatars.githubusercontent.com/u/258135071?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/creeperhat4-del",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "cristopher-bowron",
     "n": "Cristopher Bowron",
     "av": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png",
@@ -2757,6 +2846,21 @@
       }
     ],
     "ic": "https://github.com/Day-OS.png"
+  },
+  {
+    "id": "ddglyt",
+    "n": "DDGL",
+    "b": "sup",
+    "av": "https://avatars.githubusercontent.com/u/67487414?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/DDGLyt",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
   },
   {
     "id": "deathkiller",
@@ -7795,6 +7899,21 @@
     "ic": "https://github.com/masteroga101.png"
   },
   {
+    "id": "masterrite",
+    "n": "masterrite",
+    "b": "Developer",
+    "av": "https://avatars.githubusercontent.com/u/20837366?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/masterrite",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "masturbeto",
     "n": "Masturbeto",
     "av": "https://github.com/Masturbeto.png",
@@ -9047,6 +9166,21 @@
         "t": "Other",
         "n": "Buscar autor",
         "u": "https://github.com/search?q=Noah+Vawter&type=users",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
+    "id": "nockkyjr",
+    "n": "nockkyJR",
+    "b": "Developer",
+    "av": "https://avatars.githubusercontent.com/u/371300106?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/nockkyJR",
         "rec": true
       }
     ],
@@ -10794,6 +10928,21 @@
     "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
   },
   {
+    "id": "samicocm12",
+    "n": "SamTheDev",
+    "av": "https://avatars.githubusercontent.com/u/140352342?v=4",
+    "b": "PS Vita ports.",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/samicocm12",
+        "rec": true
+      }
+    ],
+    "ic": "https://avatars.githubusercontent.com/u/140352342?v=4"
+  },
+  {
     "id": "samuel85",
     "n": "Samuel85",
     "av": "https://github.com/Samuel85.png",
@@ -11849,6 +11998,31 @@
     "ic": "https://github.com/svennd.png"
   },
   {
+    "id": "swaggheavyy",
+    "n": "SwaggHeavyy",
+    "av": "https://github.com/Swaggheavyy.png",
+    "b": "Maker of the Cover Flow launchers for PS Vita, PSP, PS3, PS4 and PS5. Free forever.",
+    "l": [
+      {
+        "t": "GitHub",
+        "n": "GitHub",
+        "u": "https://github.com/Swaggheavyy",
+        "rec": true
+      },
+      {
+        "t": "Other",
+        "n": "YouTube",
+        "u": "https://www.youtube.com/@SwaggHeavyy"
+      },
+      {
+        "t": "Other",
+        "n": "Ko-fi",
+        "u": "https://ko-fi.com/swaggheavyy"
+      }
+    ],
+    "ic": "https://github.com/Swaggheavyy.png"
+  },
+  {
     "id": "sweetpalma",
     "n": "SweetPalma",
     "av": "https://avatars.githubusercontent.com/u/17027163?v=4",
@@ -12768,6 +12942,21 @@
       }
     ],
     "ic": "https://github.com/BlackSheepBoy69.png"
+  },
+  {
+    "id": "vitarchy",
+    "n": "vitarchy",
+    "b": "Developer",
+    "av": "https://avatars.githubusercontent.com/u/370300658?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/vitarchy",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
   },
   {
     "id": "vitaslop",

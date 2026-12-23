@@ -13,9 +13,9 @@
   ],
   "req": "- kubridge by bythos14 (https://github.com/bythos14/kubridge/releases), v0.3.1_hotfix or newer.\n- Approximately 1.3 GB of free storage, with additional temporary space if installing from a ZIP archive.\n- The built-in installer prepares the game files directly on the Vita. No manual asset conversion on a PC is required.\n- Original game files are not included. PC, Steam and GOG game files are not supported.\n- This project does not distribute the original game executable, libraries or assets. You must\n- kubridge v0.1 by TheFloW does not work: it lacks kuKernelMemProtect, which the port needs.\n- Copy kubridge.skprx to ur0:tai/ and add its path under the KERNEL line that is already in\n- Your game files, from your own copy of Mount & Blade: Warband 1.071 for Android:\n- Free space on ux0: about 1.3 GB in total. If you copy the zip, it needs about 513 MB more\n- Set up kubridge and libshacccg.suprx first (see [What you need](#what-you-need)). After that, all\n- Start the game once. It creates the folder ux0:data/warband/install/ and shows\n- Copy your game files into ux0:data/warband/install/ with VitaShell (FTP or USB): the APK,",
   "st": "Archive",
-  "v": "1.0.1",
-  "vd": "2026-12-17",
-  "sz": 3396553,
+  "v": "1.0.2",
+  "vd": "2026-12-21",
+  "sz": 3401591,
   "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/warband-vita/67e15a1294fba4b64e9e2ef384f32744e1203a71a0be3566e267338b8dbe5464.png",
   "ss": [
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/warband-vita/296e185bec4955f68db77a218eea6de83468d9a92256a1c70a29e01f54418019.png",
@@ -37,7 +37,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/ShadowKingPSV/warband-vita/releases/download/v1.0.1/warband.vpk",
+      "u": "https://github.com/ShadowKingPSV/warband-vita/releases/download/v1.0.2/warband.vpk",
       "rec": true
     }
   ]

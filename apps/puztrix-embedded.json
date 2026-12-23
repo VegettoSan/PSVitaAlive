@@ -1,0 +1,42 @@
+{
+  "id": "puztrix-embedded",
+  "tid": "JOYR00010",
+  "n": "Puztrix",
+  "d": "A Remake of the gravnic game from inside the NES puzznic game for embedded systems, consoles and handhelds",
+  "ld": "Puztrix is a remake of the Gravnic game from inside the NES Puzznic game. This version runs on the small handhelds and consoles listed below, and on Windows.",
+  "aids": [
+    "joyrider3774"
+  ],
+  "cid": "emulators",
+  "sids": [
+    "nes"
+  ],
+  "req": "- no data",
+  "st": "Archive",
+  "v": "1.1",
+  "vd": "2026-12-11",
+  "sz": 102453,
+  "ic": "https://archive.org/download/psvitaalive-puztrix-embedded-joyr00010/icon0.png",
+  "ss": [
+    "https://archive.org/download/psvitaalive-puztrix-embedded-joyr00010/shot_01.png",
+    "https://archive.org/download/psvitaalive-puztrix-embedded-joyr00010/shot_02.png",
+    "https://archive.org/download/psvitaalive-puztrix-embedded-joyr00010/shot_03.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1489322084",
+  "su": "https://github.com/joyrider3774/puztrix_embedded",
+  "rp": "https://github.com/joyrider3774/puztrix_embedded/releases/tag/v1.1",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/joyrider3774/puztrix_embedded"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/psvitaalive-puztrix-embedded-joyr00010/puztrix-embedded%20v1.1.vpk",
+      "rec": true
+    }
+  ]
+}

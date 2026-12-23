@@ -1,0 +1,39 @@
+{
+  "app_id": "age-of-empires-ii-the-conquerors",
+  "identifier": "psvitaalive-age-of-empires-ii-the-conquerors-aoe200002",
+  "source_url": "https://github.com/RasterKid/aoe2-conquerors-vita/releases/download/v1.0.0/aoe2.conq.vpk",
+  "files": {
+    "age-of-empires-ii-the-conquerors v1.0.0.vpk": {
+      "size": 8718172,
+      "md5": "8283d89f0a2df65808ed526ddaf42c29",
+      "sha256": "d100f842d64988e4da512a79f0df80fa8ada3b6306799d8090e0d5fea43766ca"
+    },
+    "SOURCES.txt": {
+      "size": 365,
+      "md5": "01be227808b3002bdacec010c5b0ee90",
+      "sha256": "3c15855f6600c9f0d3dc628ab214a5c2d00cd7cc343babb91c010d093c4120c5"
+    }
+  },
+  "media": {},
+  "attempted": [
+    "age-of-empires-ii-the-conquerors v1.0.0.vpk",
+    "SOURCES.txt"
+  ],
+  "status": "PUBLISHED_VERIFIED",
+  "created_at": "2026-12-23T11:42:59+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "AOE200002",
+    "name": "Age of Empires II - The Conquerors",
+    "search_title": "Age of Empires II - The Conquerors",
+    "version": "1.0.0",
+    "repo": "RasterKid/aoe2-conquerors-vita",
+    "tag": "v1.0.0",
+    "asset": "aoe2.conq.vpk",
+    "url": "https://github.com/RasterKid/aoe2-conquerors-vita/releases/download/v1.0.0/aoe2.conq.vpk",
+    "size": 8718172,
+    "sha256": "d100f842d64988e4da512a79f0df80fa8ada3b6306799d8090e0d5fea43766ca",
+    "creator": "RasterKid"
+  },
+  "completed_at": "2026-12-23T14:58:47+00:00"
+}

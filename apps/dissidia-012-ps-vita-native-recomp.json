@@ -1,0 +1,41 @@
+{
+  "id": "dissidia-012-ps-vita-native-recomp",
+  "tid": "DISS00012",
+  "n": "Dissidia 012 Native",
+  "d": "A recompiled version of Dissidia 012 running at native resolution on PS Vita, with a couple QoL additions",
+  "ld": "A native PS Vita port of *Dissidia 012 Duodecim Final Fantasy* (PSP, USA ULUS10566 v1.00). This project is based on Dissidia012-pc by VCKing101 (in `port-src/`) and on PortableKit (in `PortableKit/`) by TeamGDB. The original MIPS code is statically recompiled into C++. Claude wrote a new GE-to-GXM renderer.",
+  "aids": [
+    "masterrite"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- no data",
+  "st": "Archive",
+  "v": "dev-build-296",
+  "vd": "2026-12-20",
+  "sz": 24136127,
+  "ic": "https://archive.org/download/psvitaalive-dissidia-012-ps-vita-native-recomp-diss00012/icon0.png",
+  "ss": [
+    "https://archive.org/download/psvitaalive-dissidia-012-ps-vita-native-recomp-diss00012/shot_01.png",
+    "https://archive.org/download/psvitaalive-dissidia-012-ps-vita-native-recomp-diss00012/shot_02.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1488852944",
+  "su": "https://github.com/masterrite/Dissidia-012-PS-Vita-Native-Recomp",
+  "rp": "https://github.com/masterrite/Dissidia-012-PS-Vita-Native-Recomp/releases/tag/dev-build-296",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/masterrite/Dissidia-012-PS-Vita-Native-Recomp"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/psvitaalive-dissidia-012-ps-vita-native-recomp-diss00012/dissidia-012-ps-vita-native-recomp%20dev-build-296--2c1bd8d94a96497376bd6365.vpk",
+      "rec": true
+    }
+  ]
+}
