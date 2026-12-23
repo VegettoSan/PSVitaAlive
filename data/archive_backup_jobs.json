@@ -85,9 +85,11 @@
       "title_id": "FIFS00264",
       "sha256": "76ed9e98eb651e2e74ab3e6388aeecf958db28a4b16566e283f6e79db87a9830",
       "md5": "8e1712459a8541608a805dff25f3b020",
-      "reconcile_checks": 0,
+      "reconcile_checks": 1,
       "retry_uploads": 0,
-      "last_checked_at": "2026-12-22T23:12:10+00:00"
+      "last_checked_at": "2026-12-23T06:07:36+00:00",
+      "recovery_status": "VERIFYING",
+      "recovery_detail": "Archive.org VPK public download unavailable"
     },
     "retrovault-vita": {
       "version": "2.19",
@@ -387,22 +389,6 @@
   },
   "deferred": [
     {
-      "app_id": "punisher-vita",
-      "version": "0.3.2",
-      "source_url": "https://github.com/HenryKun55/punisher-vita/releases/download/v0.3.2/punisher.vpk",
-      "queued_at": "2026-12-22T23:11:53+00:00",
-      "last_deferred_at": "2026-12-22T23:11:53+00:00",
-      "last_status": "VERIFYING"
-    },
-    {
-      "app_id": "fifa-street-2-vita",
-      "version": "1.0.1",
-      "source_url": "https://github.com/vitarchy/fifa-street-2-vita/releases/download/v1.0.1/fifa-street-2-vita-1.0.1.vpk",
-      "queued_at": "2026-12-22T23:12:10+00:00",
-      "last_deferred_at": "2026-12-23T00:42:02+00:00",
-      "last_status": "VERIFYING"
-    },
-    {
       "app_id": "retrovault-vita",
       "version": "2.19",
       "source_url": "https://github.com/Humpelfunftel/RetroVault-Vita/releases/download/v2.19/RetroVaultBeta-2.19.vpk",
@@ -425,6 +411,14 @@
       "queued_at": "2026-12-15T17:26:02+00:00",
       "last_deferred_at": "2026-12-23T06:05:16+00:00",
       "last_status": "WAITING_SOURCE"
+    },
+    {
+      "app_id": "fifa-street-2-vita",
+      "version": "1.0.1",
+      "source_url": "https://github.com/vitarchy/fifa-street-2-vita/releases/download/v1.0.1/fifa-street-2-vita-1.0.1.vpk",
+      "queued_at": "2026-12-22T23:12:10+00:00",
+      "last_deferred_at": "2026-12-23T06:07:36+00:00",
+      "last_status": "VERIFYING"
     }
   ]
 }
