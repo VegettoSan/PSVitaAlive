@@ -2,8 +2,8 @@
   "id": "soccer-physics",
   "tid": "SOCP00001",
   "n": "Soccer Physics",
-  "d": "One-button soccer for two players or solo against an adaptive Nightmare CPU.",
-  "ld": "Jump and kick with one button in this PS Vita port of Otto-Ville Ojala’s Soccer Physics. Share a Vita with a friend or face the CPU in first-to-five or endless matches. Pitches, balls and goals change between rounds. Press Square in the menu to cycle through Normal, Godlike and Nightmare. Nightmare anticipates the ball’s path and saves which interception timings work best across offline matches.",
+  "d": "Christmas soccer with snowdrifts, keeper controls and local two-player matches.",
+  "ld": "Share a Vita with a friend or play solo against Normal, Godlike or adaptive Nightmare CPU opponents. In the Christmas Edition, snow builds up between goals, reduces grip and forms drifts. Toggle snow or choose a series to five or ten match wins in Settings. Press Up or Triangle for the whole team, or use Left, Square or the on-screen GK buttons for keeper-only jumps. Includes Endless mode and a local Nightmare win-streak record.",
   "aids": [
     "disp06"
   ],
@@ -13,25 +13,27 @@
   ],
   "req": "All game data is included in the VPK.",
   "st": "Archive",
-  "v": "1.02",
-  "vd": "2026-12-15",
-  "sz": 4831297,
+  "v": "1.04",
+  "vd": "2026-12-23",
+  "sz": 7547569,
   "ic": "https://archive.org/download/psvitaalive-soccer-physics/icon0.png",
   "ss": [
-    "https://archive.org/download/psvitaalive-soccer-physics/shot_01.png",
-    "https://archive.org/download/psvitaalive-soccer-physics/shot_02.png"
+    "https://raw.githubusercontent.com/disp06/Soccer_Physics_ps_vita/6dc2c3b24ed125380808a8ab150bb1ea509d4395/screenshots/menu.png",
+    "https://raw.githubusercontent.com/disp06/Soccer_Physics_ps_vita/6dc2c3b24ed125380808a8ab150bb1ea509d4395/screenshots/match.png",
+    "https://raw.githubusercontent.com/disp06/Soccer_Physics_ps_vita/6dc2c3b24ed125380808a8ab150bb1ea509d4395/screenshots/settings.png",
+    "https://raw.githubusercontent.com/disp06/Soccer_Physics_ps_vita/6dc2c3b24ed125380808a8ab150bb1ea509d4395/screenshots/win.png"
   ],
   "sn": "GitHub",
   "si": "gh:1496755901",
   "su": "https://github.com/disp06/Soccer_Physics_ps_vita",
-  "rp": "https://github.com/disp06/Soccer_Physics_ps_vita/releases/tag/v1.02",
-  "cl": "Springier rebounds, less drag and a fix for dead bounces after player contact. Added Nightmare difficulty with predictive interceptions, quicker goalkeeper recovery and offline learning across matches.",
+  "rp": "https://github.com/disp06/Soccer_Physics_ps_vita/releases/tag/v1.04",
+  "cl": "Christmas Edition adds snow and blizzards, keeper-only controls, match series and Nightmare streaks. Smaller touch controls and a compact series banner leave more of the pitch visible. Includes revised ball rebounds and automatic pause after sleep.",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-soccer-physics/soccer-physics%20v1.02.vpk",
-      "sz": 4831297,
+      "u": "https://github.com/disp06/Soccer_Physics_ps_vita/releases/download/v1.04/SP104.vpk",
+      "sz": 7547569,
       "rec": true
     },
     {
