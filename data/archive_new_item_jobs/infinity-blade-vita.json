@@ -1,0 +1,74 @@
+{
+  "app_id": "infinity-blade-vita",
+  "identifier": "psvitaalive-infinity-blade-vita-infb00001",
+  "source_url": "https://github.com/samicocm12/infinity-blade-vita/releases/download/v1.02/InfinityBlade.vpk",
+  "files": {
+    "infinity-blade-vita v1.02.vpk": {
+      "size": 2417438,
+      "md5": "7092a8b65d2dd4537938a18a3f947a62",
+      "sha256": "267c96670f6d1510be8223923c20300b312ba9ca8ad6c08a760011a7a0b275e5"
+    },
+    "icon0.png": {
+      "size": 6303,
+      "md5": "89610813652aa87687d02742a9fb6de1",
+      "sha256": "a3fc096116fd3189943e4e9e8c52bbf37db8b7ace70dbb930ba466f8c0303f95"
+    },
+    "shot_01.jpg": {
+      "size": 85278,
+      "md5": "d036b5a4e46750c3333ff9c05a5a559b",
+      "sha256": "ba6306c9985da1f557ba535befb990cd438118f6fbe370144e54a02443f551c1"
+    },
+    "shot_02.jpg": {
+      "size": 79529,
+      "md5": "186d28a50bfd568e672c726c46578f0c",
+      "sha256": "19a8bb8a079372e88235cc58383b4a548ffebe5d100d1eb52044111ed4e1394f"
+    },
+    "shot_03.jpg": {
+      "size": 128289,
+      "md5": "cec32e4b06d0d9849fc75f00fabbf43f",
+      "sha256": "6b09d6540f911530de3a72c7677028eec488b7ee5bfdaa99e32b6f64c2b6a92b"
+    },
+    "shot_04.jpg": {
+      "size": 136370,
+      "md5": "50d07051d964a9877e4d8b6f6f36766e",
+      "sha256": "daaa21542d0e02e038e090672b1339fb78f4ec200c7e287c2f396aa85de01047"
+    },
+    "shot_05.jpg": {
+      "size": 153807,
+      "md5": "345d549a3f8606d032376e3000f0ec82",
+      "sha256": "48565976774d545deb712fd470a8b3732045924d476c190e9e13f7447e2be2dd"
+    },
+    "SOURCES.txt": {
+      "size": 990,
+      "md5": "21e09ae8b927da6cfbb305266892bfcd",
+      "sha256": "6048d7a093e84f8f4f1d3bfe1b54f4a46f5473edbc438350406db338be046dfc"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/samicocm12/infinity-blade-vita/main/assets/livearea/icon0.png": "icon0.png",
+    "https://raw.githubusercontent.com/samicocm12/infinity-blade-vita/main/docs/images/game-vita.jpg": "shot_01.jpg",
+    "https://raw.githubusercontent.com/samicocm12/infinity-blade-vita/main/docs/images/controls-vita.jpg": "shot_02.jpg",
+    "https://raw.githubusercontent.com/samicocm12/infinity-blade-vita/main/docs/images/fight.jpg": "shot_03.jpg",
+    "https://raw.githubusercontent.com/samicocm12/infinity-blade-vita/main/docs/images/magic.jpg": "shot_04.jpg",
+    "https://raw.githubusercontent.com/samicocm12/infinity-blade-vita/main/docs/images/giant.jpg": "shot_05.jpg"
+  },
+  "attempted": [
+    "infinity-blade-vita v1.02.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-23T11:47:03+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "INFB00001",
+    "name": "Infinity Blade",
+    "search_title": "Infinity Blade",
+    "version": "1.02",
+    "repo": "samicocm12/infinity-blade-vita",
+    "tag": "v1.02",
+    "asset": "InfinityBlade.vpk",
+    "url": "https://github.com/samicocm12/infinity-blade-vita/releases/download/v1.02/InfinityBlade.vpk",
+    "size": 2417438,
+    "sha256": "267c96670f6d1510be8223923c20300b312ba9ca8ad6c08a760011a7a0b275e5",
+    "creator": "SamTheDev"
+  }
+}
