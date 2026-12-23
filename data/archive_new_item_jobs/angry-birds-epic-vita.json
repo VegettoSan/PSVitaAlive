@@ -1,0 +1,50 @@
+{
+  "app_id": "angry-birds-epic-vita",
+  "identifier": "psvitaalive-angry-birds-epic-vita-epic00001",
+  "source_url": "https://github.com/DDGLyt/angry-birds-epic-vita/releases/download/v1.0/epic.vpk",
+  "files": {
+    "angry-birds-epic-vita v1.0.vpk": {
+      "size": 1701095,
+      "md5": "84d7d4d2aac3d85c5a4e45d40b75992f",
+      "sha256": "77ded38a4fe8e04c293fd8c496c9626cf31b603b88abd9a7691fd4e06c3b7c8c"
+    },
+    "icon0.png": {
+      "size": 3699,
+      "md5": "b82170519ba5b8692cf09bb0d03b00fd",
+      "sha256": "d24c06dcdf3bcd907af919de120a25442dec000c3cb2aa3ff10639db52be7e58"
+    },
+    "shot_01.png": {
+      "size": 13036,
+      "md5": "d476d8f8ce777f857bdc736c630b6568",
+      "sha256": "7b2481ff35f951104f8d1db0780565443b9708dd11d397d5f129654842091bc7"
+    },
+    "SOURCES.txt": {
+      "size": 677,
+      "md5": "7f14c32d19d18bd7394b06389c3f2ead",
+      "sha256": "9c642aed1e977777455e61db073f876712d98b45a076701fef54cf91485a8e5c"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/angry-birds-epic-vita/d24c06dcdf3bcd907af919de120a25442dec000c3cb2aa3ff10639db52be7e58.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/angry-birds-epic-vita/7b2481ff35f951104f8d1db0780565443b9708dd11d397d5f129654842091bc7.png": "shot_01.png"
+  },
+  "attempted": [
+    "angry-birds-epic-vita v1.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-23T07:19:13+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "EPIC00001",
+    "name": "Angry Birds Epic",
+    "search_title": "Angry Birds Epic",
+    "version": "1.0",
+    "repo": "DDGLyt/angry-birds-epic-vita",
+    "tag": "v1.0",
+    "asset": "epic.vpk",
+    "url": "https://github.com/DDGLyt/angry-birds-epic-vita/releases/download/v1.0/epic.vpk",
+    "size": 1701095,
+    "sha256": "77ded38a4fe8e04c293fd8c496c9626cf31b603b88abd9a7691fd4e06c3b7c8c",
+    "creator": "DDGL"
+  }
+}
