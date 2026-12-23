@@ -148,20 +148,6 @@
       "reconcile_checks": 0,
       "retry_uploads": 0,
       "last_checked_at": "2026-12-23T20:22:08+00:00"
-    },
-    "duskonvita": {
-      "version": "0.9.5",
-      "source_url": "https://github.com/NathanKneT/DuskOnVita/releases/download/v0.9.5/DuskOnVita.vpk",
-      "archive_identifier": "psvitaalive-duskonvita",
-      "filename": "duskonvita v0.9.5.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-23T20:24:01+00:00",
-      "size_bytes": 13263881,
-      "title_id": "TWVT00001",
-      "sha256": "329ed4ca87be6785ada68cbaad83a971a7a61bd6e53d73f9e02cc8a5d9272f54",
-      "md5": "a508d5ff2947c2cc99104f77f5829c38",
-      "reconcile_checks": 0,
-      "retry_uploads": 0
     }
   },
   "superseded": {
