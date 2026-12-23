@@ -90,6 +90,20 @@
       "last_checked_at": "2026-12-23T10:57:27+00:00",
       "recovery_status": "VERIFYING",
       "recovery_detail": "Archive.org VPK public download unavailable"
+    },
+    "tsik-vita": {
+      "version": "0.16",
+      "source_url": "https://github.com/ATSPwang618/tsik-vita/releases/download/0.16/tsuk-vita-0.16.vpk",
+      "archive_identifier": "psvitaalive-tsik-vita-knif00541",
+      "filename": "tsik-vita v0.16.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-23T13:48:54+00:00",
+      "size_bytes": 15155381,
+      "title_id": "KNIF00541",
+      "sha256": "a72110991124c043a856144190d882517dfdb46d4e0f9b77c7f65a8710a10271",
+      "md5": "0d4891f9d985fb29d7b47ced2ffc05ad",
+      "reconcile_checks": 0,
+      "retry_uploads": 0
     }
   },
   "superseded": {
