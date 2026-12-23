@@ -1729,7 +1729,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Breezyslasher/VitaSurf/releases/download/Alpha-0.0.6/VitaSurf.Alpha-0.0.6.vpk",
+        "u": "https://archive.org/download/psvitaalive-vitasurf/vitasurf%20Alpha-0.0.6--cc286dafbad57a7b1f82e7ba.vpk",
         "sz": 15217303,
         "rec": true
       },
@@ -1998,10 +1998,10 @@
     "ic": "https://archive.org/download/psvitaalive-coverflow-vita-cfvita001/icon0.png",
     "ss": [
       "https://archive.org/download/psvitaalive-coverflow-vita-cfvita001/media_aef9b7aaf2ace01649af19ab874c9426ddcbe5dfb59b56844366146725b2971a.png",
-      "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/v1.1-quick-menu.png",
+      "https://archive.org/download/psvitaalive-coverflow-vita-cfvita001/media_c2192e9e7fb7315544cccdc1c35eb519cda94455666c86488561cfa0bbb0e081.png",
       "https://archive.org/download/psvitaalive-coverflow-vita-cfvita001/media_56dc5974cb3824e3e57a9db53d5617a1fa520b96dcd5aff050df738a48e3c65c.png",
       "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/v1.1-psp.png",
-      "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/v1.1-settings.png"
+      "https://archive.org/download/psvitaalive-coverflow-vita-cfvita001/media_6efe7d8a580dd64421b20af04d5ecf86fb9d76507dc046bfdcb09443202a9c7f.png"
     ],
     "sn": "GitHub",
     "su": "https://github.com/Swaggheavyy/CoverFlowVita",
@@ -2841,9 +2841,9 @@
     "v": "0.91.4-preview",
     "vd": "2026-12-21",
     "sz": 6500632,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitau2/2c69bb65410434e820b08fd94eec63e2c469c08c3204ba06c829050a0f6f69d1.png",
+    "ic": "https://archive.org/download/psvitaalive-vitau2-nfsu2port/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitau2/0515c220ae9be218f3a4fd52c81f7f35350c62f908ed544673d440e3a34acac2.png"
+      "https://archive.org/download/psvitaalive-vitau2-nfsu2port/shot_01.png"
     ],
     "sn": "Orbit",
     "si": "gh:1506302543",
@@ -2858,7 +2858,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/badgerfromhell/VitaU2/releases/download/v0.91.4/VitaU2-0.91.4.vpk",
+        "u": "https://archive.org/download/psvitaalive-vitau2-nfsu2port/vitau2%20v0.91.4-preview.vpk",
         "rec": true
       }
     ]
