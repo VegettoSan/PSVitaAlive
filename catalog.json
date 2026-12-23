@@ -838,7 +838,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/samicocm12/infinity-blade-vita/releases/download/v1.02/InfinityBlade.vpk",
+        "u": "https://archive.org/download/psvitaalive-infinity-blade-vita-infb00001/infinity-blade-vita%20v1.02.vpk",
         "sz": 2417438,
         "rec": true
       },
@@ -863,13 +863,13 @@
         "u": "https://github.com/samicocm12/infinity-blade-vita/issues"
       }
     ],
-    "ic": "https://raw.githubusercontent.com/samicocm12/infinity-blade-vita/main/assets/livearea/icon0.png",
+    "ic": "https://archive.org/download/psvitaalive-infinity-blade-vita-infb00001/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/samicocm12/infinity-blade-vita/main/docs/images/game-vita.jpg",
-      "https://raw.githubusercontent.com/samicocm12/infinity-blade-vita/main/docs/images/controls-vita.jpg",
-      "https://raw.githubusercontent.com/samicocm12/infinity-blade-vita/main/docs/images/fight.jpg",
-      "https://raw.githubusercontent.com/samicocm12/infinity-blade-vita/main/docs/images/magic.jpg",
-      "https://raw.githubusercontent.com/samicocm12/infinity-blade-vita/main/docs/images/giant.jpg"
+      "https://archive.org/download/psvitaalive-infinity-blade-vita-infb00001/shot_01.jpg",
+      "https://archive.org/download/psvitaalive-infinity-blade-vita-infb00001/shot_02.jpg",
+      "https://archive.org/download/psvitaalive-infinity-blade-vita-infb00001/shot_03.jpg",
+      "https://archive.org/download/psvitaalive-infinity-blade-vita-infb00001/shot_04.jpg",
+      "https://archive.org/download/psvitaalive-infinity-blade-vita-infb00001/shot_05.jpg"
     ],
     "cl": "1.02: less to load at start (115 MB read from the memory card instead of 271 MB up to the castle). From 1.00 or 1.01, install the VPK over the old one: the save and settings are kept.",
     "sn": "GitHub",
@@ -19501,7 +19501,7 @@
       "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/screenshots/7941ace420beacf6b182d8e944aad8e2b79ecc02b88d93de1d52f94d61d96dc3.png",
       "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/screenshots/735ab339bfe29a9007061b7b7afbf248dec1c565ce2723a56abee5a01c16bf40.png",
       "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/screenshots/a36b55e36258a3e00fde42f5af08ff751e683046a995219b0539b9e47440b4e0.png",
-      "https://www.rinnegatamante.eu/vitadb/screenshots/dfd827eb465a9950e018754abf794bc1decabee6f7d7cb6848884a386d72f510.png"
+      "https://archive.org/download/psvitaalive-fheroes2/media_b40c4132bde59f0def9e6a668f39ef35b3a221a3a184f1b6622cba8847a6b1cd.jpg"
     ],
     "l": [
       {
