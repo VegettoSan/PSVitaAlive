@@ -2,20 +2,16 @@
   "id": "retrovault-vita",
   "tid": "RETROVLT1",
   "n": "RetroVault",
-  "d": "Open-source retro gaming frontend for PS Vita supporting 11 systems, customizable profiles, achievements and integrated content updates.",
-  "ld": "Project Eclipse introduces a redesigned interface, animated companions, seasonal themes, customizable avatars, 24 achievements, local profiles, game artwork, multilingual descriptions, save states, an illustrated News Hub and optional moderated World Chat. The integrated Update Center supports application, database, cover, translation and customization updates. No games or BIOS files are included.",
-  "aids": [
-    "humpelfunftel"
-  ],
+  "d": "Open-source retro gaming frontend for PS Vita supporting 12 systems, including PlayStation, with customizable profiles, achievements and content updates.",
+  "ld": "Project Eclipse 2.19 introduces PlayStation emulation, improved Community features, redesigned animated companions, unique Living Artifacts, dynamic lighting, expanded achievements, multilingual game descriptions and HD News Hub artwork. The integrated Update Center supports application, database, cover, translation and customization updates. No games or BIOS files are included.",
+  "aids": ["humpelfunftel"],
   "cid": "emulators",
-  "sids": [
-    "multi-system"
-  ],
+  "sids": ["multi-system"],
   "req": "Homebrew-enabled PS Vita. Use your own legally obtained game files. Back up ux0:data/RetroVault/ before updating. Nintendo DS support remains experimental and requires kubridge 0.3.1 or newer and libshacccg.suprx.",
   "st": "Verified",
-  "v": "2.18",
-  "vd": "2026-12-20",
-  "sz": 97670791,
+  "v": "2.19",
+  "vd": "2026-12-22",
+  "sz": 100452757,
   "ic": "https://raw.githubusercontent.com/Humpelfunftel/RetroVault-Vita/main/release-media/v2.18/RetroVault-Eclipse-Icon-HD.png",
   "ss": [
     "https://archive.org/download/psvitaalive-retrovault-vita/media_9d0b54b2d558d95f3b173c691fb374f86351a918c774ebc3bdbd46dd1a809e2a.png",
@@ -24,11 +20,11 @@
     "https://archive.org/download/psvitaalive-retrovault-vita/media_18747402380817d1a21041c1108f611a291d89a6e050d88d96af168d1415a927.png",
     "https://archive.org/download/psvitaalive-retrovault-vita/media_74184cbecea9ca8fe780e99225be143690d340bd8b4921ec82c1369cd32013fb.png"
   ],
-  "cl": "Project Eclipse 2.18: Complete interface redesign, 11 supported systems, optional World Chat, integrated updates, 24 achievements, animated companions, customization, Christmas theme, News Hub, improved performance and stability.",
+  "cl": "Project Eclipse 2.19: PlayStation support, optimized emulation, faster automatic login, improved World Chat, redesigned companions, unique Living Artifacts, dynamic lighting, expanded achievements, HD News Hub artwork, new game databases and performance improvements.",
   "sn": "Orbit",
   "si": "gh:1480403266",
   "su": "https://github.com/Humpelfunftel/RetroVault-Vita",
-  "rp": "https://github.com/Humpelfunftel/RetroVault-Vita/releases/tag/v2.18",
+  "rp": "https://github.com/Humpelfunftel/RetroVault-Vita/releases/tag/v2.19",
   "l": [
     {
       "t": "Repository",
@@ -38,9 +34,9 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-retrovault-vita/retrovault-vita%20v2.18.vpk",
+      "u": "https://github.com/Humpelfunftel/RetroVault-Vita/releases/download/v2.19/RetroVaultBeta-2.19.vpk",
       "rec": true,
-      "sz": 97670791
+      "sz": 100452757
     }
   ]
 }
