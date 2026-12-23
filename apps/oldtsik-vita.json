@@ -16,19 +16,19 @@
   "req": "A homebrew-enabled PS Vita or PS TV, this VPK, and a locally generated Tsukihime-classic.pak. The VPK does not include game data. On a computer, users must provide legally obtained BlueGlassHD 2.2.1 Windows files and original ONS Tsukihime v1.4 files, then follow the repository guide to build the data pack. Copy it to ux0:data/Tsukihime-classic/Tsukihime-classic.pak. PSVitaAlive does not download or install game data automatically.",
   "sz": 33681794,
   "st": "Verified",
-  "ic": "https://raw.githubusercontent.com/ATSPwang618/oldtsik-vita/e5e30dbb04155d4ac2c5a8cfdd811c19175128b1/native/platform/livearea/icon0.png",
+  "ic": "https://archive.org/download/psvitaalive-oldtsik-vita-bghd00001/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/ATSPwang618/oldtsik-vita/e5e30dbb04155d4ac2c5a8cfdd811c19175128b1/docs/images/vita-title-menu.jpg",
-    "https://raw.githubusercontent.com/ATSPwang618/oldtsik-vita/e5e30dbb04155d4ac2c5a8cfdd811c19175128b1/docs/images/vita-reading.jpg",
-    "https://raw.githubusercontent.com/ATSPwang618/oldtsik-vita/e5e30dbb04155d4ac2c5a8cfdd811c19175128b1/docs/images/vita-story-menu.jpg",
-    "https://raw.githubusercontent.com/ATSPwang618/oldtsik-vita/e5e30dbb04155d4ac2c5a8cfdd811c19175128b1/docs/images/vita-cg-gallery.jpg",
-    "https://raw.githubusercontent.com/ATSPwang618/oldtsik-vita/e5e30dbb04155d4ac2c5a8cfdd811c19175128b1/docs/images/vita-music-room.jpg"
+    "https://archive.org/download/psvitaalive-oldtsik-vita-bghd00001/shot_01.jpg",
+    "https://archive.org/download/psvitaalive-oldtsik-vita-bghd00001/shot_02.jpg",
+    "https://archive.org/download/psvitaalive-oldtsik-vita-bghd00001/shot_03.jpg",
+    "https://archive.org/download/psvitaalive-oldtsik-vita-bghd00001/shot_04.jpg",
+    "https://archive.org/download/psvitaalive-oldtsik-vita-bghd00001/shot_05.jpg"
   ],
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/ATSPwang618/oldtsik-vita/releases/download/1.01/oldtsik-vita-1.01.vpk",
+      "u": "https://archive.org/download/psvitaalive-oldtsik-vita-bghd00001/oldtsik-vita%20v1.01.vpk",
       "sz": 33681794,
       "rec": true
     },
