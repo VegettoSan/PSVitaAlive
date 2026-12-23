@@ -26,13 +26,13 @@
   "sn": "GitHub",
   "si": "gh:1496755901",
   "su": "https://github.com/disp06/Soccer_Physics_ps_vita",
-  "rp": "https://github.com/disp06/Soccer_Physics_ps_vita/tree/f3f7a47b0b4c1b3b97767f07edc9f9f140435425",
+  "rp": "https://github.com/disp06/Soccer_Physics_ps_vita/releases/tag/v1.04",
   "cl": "Christmas Edition adds snow and blizzards, keeper-only controls, match series and Nightmare streaks. Smaller touch controls and a compact series banner leave more of the pitch visible. Includes revised ball rebounds and automatic pause after sleep.",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://raw.githubusercontent.com/disp06/Soccer_Physics_ps_vita/f3f7a47b0b4c1b3b97767f07edc9f9f140435425/SP104.vpk",
+      "u": "https://github.com/disp06/Soccer_Physics_ps_vita/releases/download/v1.04/SP104.vpk",
       "sz": 7547569,
       "rec": true
     },
