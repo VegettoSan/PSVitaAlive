@@ -993,6 +993,9 @@
     "DDSPORT01": {
       "version": "rp420"
     },
+    "DDSPORT02": {
+      "version": "d2g005"
+    },
     "DEADKNI01": {
       "version": "v.1.0"
     },
@@ -2601,6 +2604,9 @@
     "NBDI56749": {
       "version": "v.1.0.1"
     },
+    "NBSS10010": {
+      "version": "1.0"
+    },
     "NEAT00001": {
       "version": "build-23"
     },
@@ -4111,7 +4117,7 @@
       "version": "1.0"
     },
     "STDR00001": {
-      "version": "0.01"
+      "version": "0.02"
     },
     "STDV00001": {
       "version": "1.0"
