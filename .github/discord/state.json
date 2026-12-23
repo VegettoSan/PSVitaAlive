@@ -249,6 +249,9 @@
     "AODD00001": {
       "version": "1.1.1"
     },
+    "AOE200002": {
+      "version": "1.0.0"
+    },
     "AOTLMC001": {
       "version": "v.1.0"
     },
@@ -1919,6 +1922,9 @@
     },
     "IMSCARED0": {
       "version": "1.2"
+    },
+    "INFB00001": {
+      "version": "1.02"
     },
     "INKV00000": {
       "version": "v.1.0.0"
@@ -3925,7 +3931,7 @@
       "version": "v.0.2 Alpha"
     },
     "SOCP00001": {
-      "version": "1.02"
+      "version": "1.04"
     },
     "SODA00001": {
       "version": "v.1.0.0"
