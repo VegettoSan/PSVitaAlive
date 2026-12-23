@@ -1,0 +1,74 @@
+{
+  "app_id": "oldtsik-vita",
+  "identifier": "psvitaalive-oldtsik-vita-bghd00001",
+  "source_url": "https://github.com/ATSPwang618/oldtsik-vita/releases/download/1.01/oldtsik-vita-1.01.vpk",
+  "files": {
+    "oldtsik-vita v1.01.vpk": {
+      "size": 33681794,
+      "md5": "4aa18227d60e721bef6bde9ccadfa8f5",
+      "sha256": "cce0db4fffc752c14d18904a6ee20561224584b59c9a7a1589e9c0970619f58a"
+    },
+    "icon0.png": {
+      "size": 7784,
+      "md5": "248fb300f5129d64f905b65f346873c2",
+      "sha256": "0cd02e478aa66e57671c63abad31b8755f80cdd804594f31e625fa64bac4c5a0"
+    },
+    "shot_01.jpg": {
+      "size": 63430,
+      "md5": "c56b1b1008b9a0efc27809391c8ec547",
+      "sha256": "c97817df4c6127d1d43798da64de128e5df7675b91230f8bf4e1a6b3863de344"
+    },
+    "shot_02.jpg": {
+      "size": 43288,
+      "md5": "df0ab3285d398710a47111dafea969b5",
+      "sha256": "615af05cffd463ab8b631b4c85526fa86b0ab59da89e6b12846355016635f15e"
+    },
+    "shot_03.jpg": {
+      "size": 52283,
+      "md5": "44c25150720fe496b29fb48498b98352",
+      "sha256": "90901eef8ee70fd1796fd913b317bfeb60fbb7966e6d8cc86815df8fb900c7f4"
+    },
+    "shot_04.jpg": {
+      "size": 73812,
+      "md5": "96bf0597c42f798ba53b62b4b640ba99",
+      "sha256": "bc421811caa46ff32431cf5bf0fcee30d86b7c2ff1a9a8d3a2a925c6c1cfdb39"
+    },
+    "shot_05.jpg": {
+      "size": 65172,
+      "md5": "cd3535b724302933404453951127b202",
+      "sha256": "ac4d360d84d9c2d729ab6602879212fdabb4525a36c074f3793a2a0d0f61ed7b"
+    },
+    "SOURCES.txt": {
+      "size": 1217,
+      "md5": "080f61d67c464d52f27ed560a38930bd",
+      "sha256": "f412dba0a5c924e0d82a48f6986115774eac8c71c22999c94d64a5e02463bc6e"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/ATSPwang618/oldtsik-vita/e5e30dbb04155d4ac2c5a8cfdd811c19175128b1/native/platform/livearea/icon0.png": "icon0.png",
+    "https://raw.githubusercontent.com/ATSPwang618/oldtsik-vita/e5e30dbb04155d4ac2c5a8cfdd811c19175128b1/docs/images/vita-title-menu.jpg": "shot_01.jpg",
+    "https://raw.githubusercontent.com/ATSPwang618/oldtsik-vita/e5e30dbb04155d4ac2c5a8cfdd811c19175128b1/docs/images/vita-reading.jpg": "shot_02.jpg",
+    "https://raw.githubusercontent.com/ATSPwang618/oldtsik-vita/e5e30dbb04155d4ac2c5a8cfdd811c19175128b1/docs/images/vita-story-menu.jpg": "shot_03.jpg",
+    "https://raw.githubusercontent.com/ATSPwang618/oldtsik-vita/e5e30dbb04155d4ac2c5a8cfdd811c19175128b1/docs/images/vita-cg-gallery.jpg": "shot_04.jpg",
+    "https://raw.githubusercontent.com/ATSPwang618/oldtsik-vita/e5e30dbb04155d4ac2c5a8cfdd811c19175128b1/docs/images/vita-music-room.jpg": "shot_05.jpg"
+  },
+  "attempted": [
+    "oldtsik-vita v1.01.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-23T16:39:59+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "BGHD00001",
+    "name": "Tsukihime Classic (PS Vita Port)",
+    "search_title": "Tsukihime Classic (PS Vita Port)",
+    "version": "1.01",
+    "repo": "ATSPwang618/oldtsik-vita",
+    "tag": "1.01",
+    "asset": "oldtsik-vita-1.01.vpk",
+    "url": "https://github.com/ATSPwang618/oldtsik-vita/releases/download/1.01/oldtsik-vita-1.01.vpk",
+    "size": 33681794,
+    "sha256": "cce0db4fffc752c14d18904a6ee20561224584b59c9a7a1589e9c0970619f58a",
+    "creator": "ATSPwang618"
+  }
+}
