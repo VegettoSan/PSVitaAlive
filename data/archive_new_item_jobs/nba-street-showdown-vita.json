@@ -1,0 +1,68 @@
+{
+  "app_id": "nba-street-showdown-vita",
+  "identifier": "psvitaalive-nba-street-showdown-vita-nbss10010",
+  "source_url": "https://github.com/vitarchy/nba-street-showdown-vita/releases/download/v1.0/nba-street-showdown-vita-1.0.vpk",
+  "files": {
+    "nba-street-showdown-vita v1.0.vpk": {
+      "size": 18674209,
+      "md5": "54dbb086aa3a7f7cff4b34c1ca82a10e",
+      "sha256": "19cb56a7e596dabd55af8767cc3e323306f70614486fca9b3a86e9316126865d"
+    },
+    "icon0.png": {
+      "size": 10468,
+      "md5": "32cfdc76b44dcf32fa272d2b07ec474e",
+      "sha256": "dcdb458c7479f57ea8045df7da13565e919be858f9d459126d0dd5f61ae343f9"
+    },
+    "shot_01.jpg": {
+      "size": 290803,
+      "md5": "ad10a1c12b1dc216d4febf3d1dda83bd",
+      "sha256": "9bcaa318343f1397c970c4ade22c3f4dffe1027c4b29408d8da2cd65b14d2c3c"
+    },
+    "shot_02.jpg": {
+      "size": 175998,
+      "md5": "b3df01d4281435e8df7ca9c72e87f48c",
+      "sha256": "2263a72c5745b29b249bdeae2fc4ed6cabb157f2a54a16ecb0c54fa6e19f948f"
+    },
+    "shot_03.jpg": {
+      "size": 168946,
+      "md5": "784c0553bd943de59040ff029d4f5e6a",
+      "sha256": "b08b4dda4b8ac54ad7015b83e99e8545a408b25bc74e60cd6e7416ccf9f52eb1"
+    },
+    "shot_04.jpg": {
+      "size": 207507,
+      "md5": "742603cc0c11a18ff8846565d97f65ae",
+      "sha256": "4de45803058557531a40d09bb32f434f4bb8c908910521552cc9f197b1db6373"
+    },
+    "SOURCES.txt": {
+      "size": 912,
+      "md5": "f2e324874a383dc81b0bcc6479d8fb7d",
+      "sha256": "2dd0179d08171f46791a5e256117e027c13ff222fdbceb0f32014e89f3c6c95f"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/vitarchy/nba-street-showdown-vita/main/profile/vita/icon0.png": "icon0.png",
+    "https://raw.githubusercontent.com/vitarchy/nba-street-showdown-vita/main/screenshots/dunk.jpg": "shot_01.jpg",
+    "https://raw.githubusercontent.com/vitarchy/nba-street-showdown-vita/main/screenshots/alley-oop.jpg": "shot_02.jpg",
+    "https://raw.githubusercontent.com/vitarchy/nba-street-showdown-vita/main/screenshots/gym.jpg": "shot_03.jpg",
+    "https://raw.githubusercontent.com/vitarchy/nba-street-showdown-vita/main/screenshots/sunset.jpg": "shot_04.jpg"
+  },
+  "attempted": [
+    "nba-street-showdown-vita v1.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-23T23:38:18+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "NBSS10010",
+    "name": "NBA Street Showdown",
+    "search_title": "NBA Street Showdown",
+    "version": "1.0",
+    "repo": "vitarchy/nba-street-showdown-vita",
+    "tag": "v1.0",
+    "asset": "nba-street-showdown-vita-1.0.vpk",
+    "url": "https://github.com/vitarchy/nba-street-showdown-vita/releases/download/v1.0/nba-street-showdown-vita-1.0.vpk",
+    "size": 18674209,
+    "sha256": "19cb56a7e596dabd55af8767cc3e323306f70614486fca9b3a86e9316126865d",
+    "creator": "vitarchy"
+  }
+}
