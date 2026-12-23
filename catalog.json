@@ -79,6 +79,57 @@
     ]
   },
   {
+    "id": "autoplugin-rt3",
+    "tid": "RTAP00001",
+    "n": "AutoPlugin Rt:3rd",
+    "d": "Installs and manages PS Vita plugins, homebrew and boot settings from one place. Based on AutoPlugin II.",
+    "ld": "Based on AutoPlugin II by theheroGAC and ONElua (CC BY-SA 4.0).\n\n- Plugins by category and by game, with parts, conflicts and firmware checked before config.txt is written\n- Backup and profiles of config.txt, and an undo for updates that go wrong\n- SD2Vita drivers, boot animations and sounds with preview, Quick Menu\n- Apps, saves and useless files\n- 11 languages\n\nIt comes with Tai Zeppelin, a recovery menu at start, and RtLiveArea, another home screen (experimental). Written with the help of AI.",
+    "aids": [
+      "silvercrow"
+    ],
+    "cid": "plugins",
+    "sids": [
+      "system",
+      "quality-of-life"
+    ],
+    "v": "3.0.5",
+    "vd": "2026-12-23",
+    "req": "- Ensō or HENkaku, with unsafe homebrew enabled\n- Plugin files are downloaded when you install them\n- Plugins can stop the console from starting: keep a copy of config.txt, and hold L at start to skip them",
+    "sz": 8448100,
+    "st": "Verified",
+    "ic": "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/master/AUTOPLUG2/sce_sys/icon0.png",
+    "ss": [
+      "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/master/docs/images/home-rt.png",
+      "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/master/docs/images/plugins.png",
+      "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/master/docs/images/config.png"
+    ],
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/releases/download/v3.0.5/AutoPluginRt3-v3.0.5-standard.vpk",
+        "sz": 8448100,
+        "rec": true
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/SilverCrow2323/AutoPlugin-Rt3"
+      },
+      {
+        "t": "Documentation",
+        "n": "User guide",
+        "u": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/blob/master/docs/GUIDE.md"
+      },
+      {
+        "t": "Issues",
+        "n": "Issues",
+        "u": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/issues"
+      }
+    ],
+    "rp": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/releases/tag/v3.0.5"
+  },
+  {
     "id": "gangstar-rio",
     "tid": "G4HM00001",
     "n": "Gangstar Rio",
@@ -131,6 +182,123 @@
     ]
   },
   {
+    "id": "rtlivearea",
+    "tid": "RTLIVEAREA",
+    "n": "RtLiveArea",
+    "d": "Another home screen for the PS Vita: Android, VitaFlix, PSVBBN, OSDPS2 styles and more. Experimental.",
+    "ld": "A taiHEN plugin that changes the whole home screen. Styles: Android, VitaFlix, PSVBBN, OSDPS2, PSP2XMB (needs that plugin) and Custom LiveArea, an app of yours in place of the home screen. Each style has its own options. There is a start animation and sound for some styles, a quick panel from the top of the screen, also in games, and a page of news.\n\nIts options are in the Vita's Settings: Theme & Background > Home Screen.\n\nExperimental: 1.2 has run on a PS Vita 1000 with firmware 3.65. Version 1.4 has only passed tests on a PC and has not been tried on a console yet. Written with the help of AI.",
+    "aids": [
+      "silvercrow"
+    ],
+    "cid": "customization",
+    "sids": [
+      "livearea",
+      "interface"
+    ],
+    "v": "1.4",
+    "vd": "2026-12-23",
+    "req": "- Firmware 3.65 only, with Ensō or HENkaku\n- Both links install the same file: the first adds it to *main, the second to *NPXS10015 (Settings)\n- Do not use it together with the line of psp2xmb.suprx or VitaShade in config.txt\n- Restart after installing, and keep a copy of config.txt on a PC. If the Vita does not start, turn it on holding L: plugins are skipped.",
+    "sz": 151852,
+    "st": "Verified",
+    "ic": "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/master/AUTOPLUG2/sce_sys/icon0.png",
+    "ss": [
+      "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/master/screenshots/RTLIVEAREA.png",
+      "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/master/screenshots/RTLIVEAREA2.png",
+      "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/master/screenshots/RTLIVEAREA3.png",
+      "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/master/screenshots/RTLIVEAREA5.png"
+    ],
+    "l": [
+      {
+        "t": "Plugin",
+        "n": "rtlivearea.suprx (*main)",
+        "u": "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/v3.0.5/AUTOPLUG2/resources/plugins/rtlivearea.suprx",
+        "sz": 151852,
+        "xp": "ur0:tai/",
+        "sec": "*main",
+        "ln": "ur0:tai/rtlivearea.suprx",
+        "rq": true
+      },
+      {
+        "t": "Plugin",
+        "n": "rtlivearea.suprx (*NPXS10015)",
+        "u": "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/v3.0.5/AUTOPLUG2/resources/plugins/rtlivearea.suprx",
+        "sz": 151852,
+        "xp": "ur0:tai/",
+        "sec": "*NPXS10015",
+        "ln": "ur0:/tai/rtlivearea.suprx",
+        "rq": true
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/SilverCrow2323/AutoPlugin-Rt3"
+      },
+      {
+        "t": "Documentation",
+        "n": "README",
+        "u": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/blob/master/rtlivearea/README.md"
+      },
+      {
+        "t": "Issues",
+        "n": "Issues",
+        "u": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/issues"
+      }
+    ],
+    "rp": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/releases/tag/rtlivearea-v1.4"
+  },
+  {
+    "id": "settingsdeploy",
+    "tid": "SETTINGSDEPLOY",
+    "n": "SettingsDeploy",
+    "d": "The menu of VitaDeploy inside the Vita's Settings. Experimental, not tried on a console yet.",
+    "ld": "Adds the menu of VitaDeploy (by SKGleba, MIT) as the last entry of the Vita's Settings: file manager, install a different OS, app downloader, SD2Vita, formatting, battery, volume limit and more. Install HENkaku opens the browser at jailbreak.psp2.dev.\n\nEntries marked with ! can erase memories or change the firmware. They work only after turning on I Know What I Am Doing, which goes off after each one.\n\nExperimental: it has only passed tests on a PC and on an emulated ARM CPU, and has not been tried on a console yet. Written with the help of AI.",
+    "aids": [
+      "silvercrow"
+    ],
+    "cid": "system",
+    "sids": [
+      "firmware-tools",
+      "system-manager"
+    ],
+    "v": "1.0",
+    "vd": "2026-12-23",
+    "req": "- Firmware 3.60 or 3.65, with Ensō or HENkaku\n- Most entries need the VitaDeploy app\n- If you use yamt.suprx, its line has to stay last under *NPXS10015: move this one above it\n- Restart after installing, and keep a copy of config.txt on a PC. If the Vita does not start, turn it on holding L: plugins are skipped.",
+    "sz": 15224,
+    "st": "Verified",
+    "ic": "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/master/AUTOPLUG2/sce_sys/icon0.png",
+    "ss": [
+      "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/master/screenshots/SETTINGSDEPLOY.png"
+    ],
+    "l": [
+      {
+        "t": "Plugin",
+        "n": "settingsdeploy.suprx",
+        "u": "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/v3.0.5/AUTOPLUG2/resources/plugins/settingsdeploy.suprx",
+        "sz": 15224,
+        "xp": "ur0:tai/",
+        "sec": "*NPXS10015",
+        "ln": "ur0:tai/settingsdeploy.suprx",
+        "rq": true
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/SilverCrow2323/AutoPlugin-Rt3"
+      },
+      {
+        "t": "Documentation",
+        "n": "README",
+        "u": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/blob/master/settingsdeploy/README.md"
+      },
+      {
+        "t": "Issues",
+        "n": "Issues",
+        "u": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/issues"
+      }
+    ],
+    "rp": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/releases/tag/settingsdeploy-v1.0"
+  },
+  {
     "id": "soccer-physics",
     "tid": "SOCP00001",
     "n": "Soccer Physics",
@@ -164,7 +332,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/disp06/Soccer_Physics_ps_vita/releases/download/v1.04/SP104.vpk",
+        "u": "https://archive.org/download/psvitaalive-soccer-physics/soccer-physics%20v1.04.vpk",
         "sz": 7547569,
         "rec": true
       },
@@ -174,6 +342,58 @@
         "u": "https://github.com/disp06/Soccer_Physics_ps_vita"
       }
     ]
+  },
+  {
+    "id": "tai-zeppelin",
+    "tid": "TAIZEPPELIN",
+    "n": "Tai Zeppelin",
+    "d": "A recovery menu at start for taiHEN plugins, with a log of what loads. Experimental.",
+    "ld": "Hold Square (text) or R + Square (graphics) while the Vita starts. From the menu you can start without plugins, leave one out, turn it off in config.txt, choose what goes on ux0: for that start, read the last logs, restart or turn off. If a plugin stops the start, the menu opens by itself the next time.\n\nExperimental: 1.1 has run on a PS Vita 1000 with firmware 3.65 Ensō. Version 1.2 has only passed tests on a PC and has not been tried on a console yet. Written with the help of AI.",
+    "aids": [
+      "silvercrow"
+    ],
+    "cid": "system",
+    "sids": [
+      "recovery",
+      "boot"
+    ],
+    "v": "1.2",
+    "vd": "2026-12-23",
+    "req": "- This link only copies the file. Add the line ur0:tai/taizeppelin.skprx by hand in ur0:tai/config.txt, as the FIRST line under *KERNEL: it sees only the plugins that come after it\n- It does not see the plugins of boot_config.txt\n- On PlayStation TV there is no menu\n- Restart after installing, and keep a copy of config.txt on a PC. If the Vita does not start, turn it on holding L: plugins are skipped.",
+    "sz": 44672,
+    "st": "Verified",
+    "ic": "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/master/AUTOPLUG2/sce_sys/icon0.png",
+    "ss": [
+      "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/master/screenshots/TAIZEPPELIN.png",
+      "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/master/screenshots/TAIZEPPELIN2.png"
+    ],
+    "l": [
+      {
+        "t": "Plugin",
+        "n": "taizeppelin.skprx",
+        "u": "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/v3.0.5/AUTOPLUG2/resources/plugins/taizeppelin.skprx",
+        "sz": 44672,
+        "xp": "ur0:tai/",
+        "sec": "none",
+        "rq": true
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/SilverCrow2323/AutoPlugin-Rt3"
+      },
+      {
+        "t": "Documentation",
+        "n": "README",
+        "u": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/blob/master/zeppelin/README.md"
+      },
+      {
+        "t": "Issues",
+        "n": "Issues",
+        "u": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/issues"
+      }
+    ],
+    "rp": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/releases/tag/taizeppelin-v1.2"
   },
   {
     "id": "modernflow",
