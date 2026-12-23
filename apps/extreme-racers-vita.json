@@ -16,9 +16,9 @@
   "v": "0.6",
   "vd": "2026-12-21",
   "sz": 3153549,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/extreme-racers-vita/47d1195883dff7db5c66faaac11c750408db00dd84342c30bf587a5e1444ceca.png",
+  "ic": "https://archive.org/download/psvitaalive-extreme-racers-vita-eracers01/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/extreme-racers-vita/a53a0c61dae932b0303b12a528bcc6bebb9f27aac783fae68ef21a109cd056b5.png"
+    "https://archive.org/download/psvitaalive-extreme-racers-vita-eracers01/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:1505279744",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/mctery/extreme-racers-vita/releases/download/v0.6/ExtremeRacers.vpk",
+      "u": "https://archive.org/download/psvitaalive-extreme-racers-vita-eracers01/extreme-racers-vita%20v0.6.vpk",
       "rec": true
     }
   ]
