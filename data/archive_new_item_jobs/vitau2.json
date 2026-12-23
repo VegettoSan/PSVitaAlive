@@ -31,7 +31,8 @@
   "attempted": [
     "vitau2 v0.91.4-preview.vpk",
     "icon0.png",
-    "shot_01.png"
+    "shot_01.png",
+    "SOURCES.txt"
   ],
   "status": "CREATING",
   "created_at": "2026-12-23T07:16:58+00:00",
