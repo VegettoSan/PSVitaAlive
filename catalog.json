@@ -344,6 +344,57 @@
     "cl": "1.23: added English and Japanese language switching and Japanese UI/story add-on support; fixes language-change and save-operation wait dialogs. Japanese requires the separate language-ja.mrg and language-ja-ui add-ons. Install the matching three-volume PAK set."
   },
   {
+    "id": "nba-street-showdown-vita",
+    "tid": "NBSS10010",
+    "n": "NBA Street Showdown",
+    "d": "Native PS Vita port of NBA Street Showdown (PSP), statically recompiled: matches shown at 60 fps.",
+    "ld": "A native PS Vita port of NBA Street Showdown (PSP). It is not an emulator: the PSP executable is statically recompiled to ARM with PSPRecomp, the approach behind Burnout Legends Vita. Matches are shown at 60 fps (30 on the PSP; the port draws a picture in between every two of the game's) at native 960x544 with 4x MSAA, with music, sound effects, movies and saves working. A new UNLOCK EVERYTHING row in EA Extras opens every court, legend and reward. No game data is included: you need your own USA ISO (ULUS-10010, version 1.00). The port was written with the help of an AI assistant (Claude Code) and tested on a real PS Vita 1000.",
+    "aids": [
+      "vitarchy"
+    ],
+    "cid": "ports",
+    "sids": [
+      "sports"
+    ],
+    "v": "1.0",
+    "vd": "2026-12-23",
+    "req": "- Your own NBA Street Showdown ISO, USA (ULUS-10010) version 1.00, uncompressed, in ux0:data/nbass/ or ux0:pspemu/ISO/\n- libshacccg.suprx in ur0:data/ (extract it with ShaRKBR33D)",
+    "sz": 18674209,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/vitarchy/nba-street-showdown-vita/releases/download/v1.0/nba-street-showdown-vita-1.0.vpk",
+        "sz": 18674209,
+        "rec": true
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/vitarchy/nba-street-showdown-vita"
+      },
+      {
+        "t": "Documentation",
+        "n": "Installation and requirements",
+        "u": "https://github.com/vitarchy/nba-street-showdown-vita#installation"
+      },
+      {
+        "t": "Issues",
+        "n": "Issues",
+        "u": "https://github.com/vitarchy/nba-street-showdown-vita/issues"
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/vitarchy/nba-street-showdown-vita/main/profile/vita/icon0.png",
+    "ss": [
+      "https://raw.githubusercontent.com/vitarchy/nba-street-showdown-vita/main/screenshots/dunk.jpg",
+      "https://raw.githubusercontent.com/vitarchy/nba-street-showdown-vita/main/screenshots/alley-oop.jpg",
+      "https://raw.githubusercontent.com/vitarchy/nba-street-showdown-vita/main/screenshots/gym.jpg",
+      "https://raw.githubusercontent.com/vitarchy/nba-street-showdown-vita/main/screenshots/sunset.jpg"
+    ],
+    "rp": "https://github.com/vitarchy/nba-street-showdown-vita/releases"
+  },
+  {
     "id": "nestfolder",
     "tid": "NESTF0001",
     "n": "nestfolder",
@@ -368,7 +419,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/emrhky/nestfolder/releases/download/v1.1.0/nestfolder.vpk",
+        "u": "https://archive.org/download/psvitaalive-nestfolder/nestfolder%20v1.1.0.vpk",
         "sz": 97256,
         "rec": true
       },
@@ -575,7 +626,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/HenryKun55/punisher-vita/releases/download/v0.5.0/punisher.vpk",
+        "u": "https://archive.org/download/psvitaalive-punisher-vita-punr00001/punisher-vita%20v0.5.0.vpk",
         "rec": true
       }
     ]
@@ -787,6 +838,48 @@
         "u": "https://github.com/disp06/Soccer_Physics_ps_vita"
       }
     ]
+  },
+  {
+    "id": "stardroid-vita",
+    "tid": "STDR00001",
+    "n": "StarDroid Vita",
+    "d": "Unofficial PS Vita port of StarDroid (OpenBW engine) to play classic StarCraft and Brood War. Your own original PC game files are required.",
+    "ld": "StarDroid Vita runs classic StarCraft and Brood War on the PS Vita with the open source OpenBW engine. It is a port of StarDroid for Android.\n\nNo game data is included: you need the files of your own PC copy (see Requirements).\n\nFeatures:\n- StarCraft and Brood War campaigns, with briefings and saves\n- Custom games against the computer, on the original maps\n- Local Wi-Fi multiplayer, up to 8 players, computers included\n- Replays\n- Classic console with animated unit portraits, sound and music\n- Button and touch controls, with quick unit selection\n- Interface in English, French, German and Spanish\n\nCredits: OpenBW and its contributors (engine), ToadWarrior (StarDroid), libsmacker by Greg Kennedy (LGPL 2.1+), Weave map by Alexandre Coderre-Chabot (CC BY 4.0).\n\nUnofficial fan project, not affiliated with or endorsed by Blizzard Entertainment. StarCraft and Brood War are trademarks of Blizzard Entertainment.",
+    "aids": [
+      "azrunrce"
+    ],
+    "cid": "ports",
+    "sids": [
+      "strategy",
+      "engine-port"
+    ],
+    "v": "0.02",
+    "vd": "2026-12-23",
+    "req": "- HENkaku or Enso, with unsafe homebrew enabled, and VitaShell\n- Your own PC copy of StarCraft and Brood War, classic version patched to 1.16.x (StarCraft: Remastered files do not work)\n- Copy StarDat.mpq, BrooDat.mpq and Patch_rt.mpq to ux0:data/StarDroid/\n- Optional, original maps: copy the game's Maps folder to ux0:data/StarDroid/maps/\n- Optional, campaign and music: copy the INSTALL.EXE of each CD to ux0:data/StarDroid/starcraft/ and ux0:data/StarDroid/broodwar/",
+    "sz": 2361569,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/AzRunRCE/stardroid-vita/raw/main/download/StarDroid-Vita.vpk",
+        "rec": true
+      },
+      {
+        "t": "Repository",
+        "n": "Source code",
+        "u": "https://github.com/AzRunRCE/stardroid-vita"
+      }
+    ],
+    "ss": [
+      "https://raw.githubusercontent.com/AzRunRCE/stardroid-vita/main/screenshots/1-protoss.png",
+      "https://raw.githubusercontent.com/AzRunRCE/stardroid-vita/main/screenshots/2-terran.png",
+      "https://raw.githubusercontent.com/AzRunRCE/stardroid-vita/main/screenshots/3-zerg.png",
+      "https://raw.githubusercontent.com/AzRunRCE/stardroid-vita/main/screenshots/4-campaign-briefing.png",
+      "https://raw.githubusercontent.com/AzRunRCE/stardroid-vita/main/screenshots/5-map-selection.png"
+    ],
+    "ic": "https://raw.githubusercontent.com/AzRunRCE/stardroid-vita/main/vita/art/icon0.png",
+    "cl": "0.02: the Zerg mission \"The New Dominion\" starts with the English CDs (its briefing stopped with an error); new icon and LiveArea pictures."
   },
   {
     "id": "tai-zeppelin",
@@ -1869,45 +1962,48 @@
     ]
   },
   {
-    "id": "stardroid-vita",
-    "tid": "STDR00001",
-    "n": "StarDroid Vita",
-    "d": "Unofficial PS Vita port of StarDroid (OpenBW engine) to play classic StarCraft and Brood War. Your own original PC game files are required.",
-    "ld": "StarDroid Vita runs classic StarCraft and Brood War on the PS Vita with the open source OpenBW engine. It is a port of StarDroid for Android.\n\nNo game data is included: you need the files of your own PC copy (see Requirements).\n\nFeatures:\n- StarCraft and Brood War campaigns, with briefings and saves\n- Custom games against the computer, on the original maps\n- Local Wi-Fi multiplayer, up to 8 players, computers included\n- Replays\n- Classic console with animated unit portraits, sound and music\n- Button and touch controls, with quick unit selection\n- Interface in English, French, German and Spanish\n\nCredits: OpenBW and its contributors (engine), ToadWarrior (StarDroid), libsmacker by Greg Kennedy (LGPL 2.1+), Weave map by Alexandre Coderre-Chabot (CC BY 4.0).\n\nUnofficial fan project, not affiliated with or endorsed by Blizzard Entertainment. StarCraft and Brood War are trademarks of Blizzard Entertainment.",
+    "id": "shin-megami-tensei-digital-devil-saga-2",
+    "tid": "DDSPORT02",
+    "n": "Shin Megami Tensei: Digital Devil Saga 2",
+    "d": "Native PS Vita port of Shin Megami Tensei: Digital Devil Saga 2 (USA), built from the game's decompiled code. Bring your own disc image. Test build with GPU drawing, widescreen and 2x upscaling.",
+    "ld": "A native PS Vita port of Shin Megami Tensei: Digital Devil Saga 2 (USA). It does not run an emulator. The game's own code, rebuilt from the community decompilation, is compiled for the Vita.\n\nWhat it does\n- Draws on the Vita's GPU, including the characters.\n- Widescreen and 2x Upscaling options in the port menu, both on by default.\n- Saves and the memory card work like the original.\n- Many scenes run near full speed. Heavy scenes, such as some battles and effects, are slower.\n\nThis is a test build. Bugs are expected. Known issue: with Widescreen on, some menus and text can look stretched sideways.\n\nYou need\n- HENkaku with \"Enable Unsafe Homebrew\" turned on.\n- libshacccg.suprx extracted once on your Vita.\n- Your own Digital Devil Saga (USA) disc image, renamed disc.iso, in ux0:data/dds2.\n- The at3 (music) and movies folders, made from your own disc with the included script (Python 3.8 or newer and ffmpeg on a PC).\n\nNo game files are included. The VPK contains only the app.\n\nSetup steps, updates and the script are in the README of the releases page. To report a problem, say what happened, where in the game, and which build (rp417), and send ux0:data/dds2/log.txt from right after it happens.\n\nCredits: the Megami-Decomps Digital Devil Saga decompilation, vitaGL by Rinnegatamante, and VitaSDK.",
     "aids": [
-      "azrunrce"
+      "zilla416"
     ],
     "cid": "ports",
     "sids": [
-      "strategy",
-      "engine-port"
+      "rpg"
     ],
-    "v": "0.01",
+    "v": "d2g005",
     "vd": "2026-12-22",
-    "req": "- HENkaku or Enso, with unsafe homebrew enabled, and VitaShell\n- Your own PC copy of StarCraft and Brood War, classic version patched to 1.16.x (StarCraft: Remastered files do not work)\n- Copy StarDat.mpq, BrooDat.mpq and Patch_rt.mpq to ux0:data/StarDroid/\n- Optional, original maps: copy the game's Maps folder to ux0:data/StarDroid/maps/\n- Optional, campaign and music: copy the INSTALL.EXE of each CD to ux0:data/StarDroid/starcraft/ and ux0:data/StarDroid/broodwar/",
-    "sz": 1873771,
+    "req": "- HENkaku (or similar) with \"Enable Unsafe Homebrew\" turned on.\n- libshacccg.suprx extracted once on your Vita (the shader compiler).\n- Your own Digital Devil Saga (USA) disc image, renamed disc.iso, in ux0:data/dds2.\n- Two folders made from your own disc with the included script (needs Python 3.8+ and ffmpeg on a PC): at3 (music) and movies. Put them in ux0:data/dds2 too.\n- Free space on ux0: about the size of your disc image plus the converted music and movies (several GB).\n- No game files are included in the VPK.",
+    "sz": 7539261,
     "st": "Verified",
     "l": [
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/AzRunRCE/stardroid-vita/raw/main/download/StarDroid-Vita.vpk",
+        "u": "https://github.com/zilla416/DDS2-port-releases/releases/download/d2g005/dds2_d2g005.vpk",
+        "sz": 7539261,
         "rec": true
       },
       {
-        "t": "Repository",
-        "n": "Source code",
-        "u": "https://github.com/AzRunRCE/stardroid-vita"
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/dds2zipppie/dds2.zip",
+        "sz": 4939212390,
+        "xp": "ux0:data/",
+        "ips": [
+          "dds2"
+        ]
       }
     ],
+    "apr": true,
+    "ic": "https://archive.org/download/dds2_icon/dds2_icon.png",
     "ss": [
-      "https://raw.githubusercontent.com/AzRunRCE/stardroid-vita/main/screenshots/1-protoss.png",
-      "https://raw.githubusercontent.com/AzRunRCE/stardroid-vita/main/screenshots/2-terran.png",
-      "https://raw.githubusercontent.com/AzRunRCE/stardroid-vita/main/screenshots/3-zerg.png",
-      "https://raw.githubusercontent.com/AzRunRCE/stardroid-vita/main/screenshots/4-campaign-briefing.png",
-      "https://raw.githubusercontent.com/AzRunRCE/stardroid-vita/main/screenshots/5-map-selection.png"
+      "https://archive.org/download/dds2_title_16x9/dds2_title_16x9.png"
     ],
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/ports.png"
+    "rp": "https://github.com/zilla416/DDS2-port-releases/releases"
   },
   {
     "id": "umd-player",
