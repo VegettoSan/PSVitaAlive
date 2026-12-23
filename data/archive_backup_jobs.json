@@ -85,24 +85,11 @@
       "title_id": "LOTR00002",
       "sha256": "007e6bcf023fc38d27cb40b52766bc5b9c181fe36a1b9a124caaa3da48d117a2",
       "md5": "e3c7ce4540e3cd18d12dd953c4ee560f",
-      "reconcile_checks": 0,
+      "reconcile_checks": 1,
       "retry_uploads": 0,
-      "last_checked_at": "2026-12-23T20:19:20+00:00"
-    },
-    "punisher-vita": {
-      "version": "0.5.0",
-      "source_url": "https://github.com/HenryKun55/punisher-vita/releases/download/v0.5.0/punisher.vpk",
-      "archive_identifier": "psvitaalive-punisher-vita-punr00001",
-      "filename": "punisher-vita v0.5.0.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-23T20:19:29+00:00",
-      "size_bytes": 11130522,
-      "title_id": "PUNR00001",
-      "sha256": "2b26caf79b778b9fb64faeb7eadc652b66b53bca3b5718079242526b83aea740",
-      "md5": "9d73e82be845ec9c1555870a389cf05e",
-      "reconcile_checks": 0,
-      "retry_uploads": 0,
-      "last_checked_at": "2026-12-23T20:22:08+00:00"
+      "last_checked_at": "2026-12-23T23:34:40+00:00",
+      "recovery_status": "VERIFYING",
+      "recovery_detail": "Archive.org VPK public download unavailable"
     },
     "touhou12-3vita-hisoutensoku": {
       "version": "0.3.6-beta",
@@ -387,22 +374,6 @@
   },
   "deferred": [
     {
-      "app_id": "nestfolder",
-      "version": "1.1.0",
-      "source_url": "https://github.com/emrhky/nestfolder/releases/download/v1.1.0/nestfolder.vpk",
-      "queued_at": "2026-12-23T20:17:59+00:00",
-      "last_deferred_at": "2026-12-23T20:17:59+00:00",
-      "last_status": "VERIFYING"
-    },
-    {
-      "app_id": "towers-rebuilt-vita",
-      "version": "2.0",
-      "source_url": "https://github.com/maxxieheart/towers-rebuilt-vita/releases/download/v2.0/LOTR.vpk",
-      "queued_at": "2026-12-23T20:19:20+00:00",
-      "last_deferred_at": "2026-12-23T20:19:20+00:00",
-      "last_status": "VERIFYING"
-    },
-    {
       "app_id": "punisher-vita",
       "version": "0.5.0",
       "source_url": "https://github.com/HenryKun55/punisher-vita/releases/download/v0.5.0/punisher.vpk",
@@ -425,6 +396,14 @@
       "queued_at": "2026-12-15T17:26:02+00:00",
       "last_deferred_at": "2026-12-23T23:32:42+00:00",
       "last_status": "WAITING_SOURCE"
+    },
+    {
+      "app_id": "towers-rebuilt-vita",
+      "version": "2.0",
+      "source_url": "https://github.com/maxxieheart/towers-rebuilt-vita/releases/download/v2.0/LOTR.vpk",
+      "queued_at": "2026-12-23T20:19:20+00:00",
+      "last_deferred_at": "2026-12-23T23:34:40+00:00",
+      "last_status": "VERIFYING"
     }
   ]
 }
