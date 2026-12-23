@@ -402,14 +402,6 @@
   },
   "deferred": [
     {
-      "app_id": "mofa-vita",
-      "version": "1.23",
-      "source_url": "https://github.com/ATSPwang618/mofa-vita/releases/download/1.23/mofa-vita-1.23.vpk",
-      "queued_at": "2026-12-23T16:28:26+00:00",
-      "last_deferred_at": "2026-12-23T20:27:02+00:00",
-      "last_status": "BATCH_INTERRUPTED"
-    },
-    {
       "app_id": "nestfolder",
       "version": "1.1.0",
       "source_url": "https://github.com/emrhky/nestfolder/releases/download/v1.1.0/nestfolder.vpk",
@@ -438,8 +430,8 @@
       "version": "0.3.6-beta",
       "source_url": "https://github.com/Botarguirix/Touhou123Vita/releases/download/v0.3.6-beta/Touhou123Vita-beta-0.3.6.vpk",
       "queued_at": "2026-12-23T20:27:02+00:00",
-      "last_deferred_at": "2026-12-23T20:27:02+00:00",
-      "last_status": "UPLOAD_RESULT_UNCERTAIN"
+      "last_deferred_at": "2026-12-23T20:42:20+00:00",
+      "last_status": "VERIFYING"
     },
     {
       "app_id": "vitatrophy",
