@@ -1,0 +1,57 @@
+{
+  "id": "egg-of-time-vita",
+  "tid": "EGGT00001",
+  "n": "Egg of Time (Chrono Trigger)",
+  "d": "Native PS Vita static recompilation of Chrono Trigger (Nintendo DS). No ROM or VPK included; build locally with the Windows Portable Builder or VitaSDK.",
+  "ld": "PlayStation Vita port of Egg of Time — a native static recompilation of Chrono Trigger for Nintendo DS, based on power-pudu/egg-of-time (MIT License).\n\n- Not an emulator: ARM/Thumb game code is statically recompiled into C and compiled natively for the PS Vita's Cortex-A9 + NEON CPU.\n- Direct SceGxm renderer, 16-bit ARM NEON pipeline, 3-core SMP PPU/SPU scheduling, and 16 MiB Clock-paged NitroROM cache.\n- Native SceCtrlData + right analog stick controls, front touchscreen support, widescreen 16:9 presentation, and Pixel Perfect 3x gameplay.\n- Experimental Fusion Pixel fonts for Chinese, Japanese, and Korean; supports up to 9 languages when paired with your own Steam resources.bin.\n\nNO ROM, STEAM ASSETS, OR VPK IS INCLUDED. Because recompiled game code is statically linked into the executable, you build your own eggoftime.vpk locally from your own unmodified NDS dump using the zero-install Windows x64 Portable Builder or from source with VitaSDK. The listed size corresponds to the Windows Portable Builder archive (EggOfTime-Vita-Builder-v0.5.1-win64.zip).",
+  "aids": [
+    "hctrrb"
+  ],
+  "cid": "ports",
+  "sids": [
+    "rpg",
+    "source-port"
+  ],
+  "v": "0.5.1",
+  "vd": "2026-12-15",
+  "req": "- Homebrew-enabled PS Vita (HENkaku / Ensō)\n- Your own unmodified Chrono Trigger (Nintendo DS) ROM dump: YQUP (EU), YQUE (USA), or YQUJ (JP), copied to ux0:data/eggoftime/CT.nds\n- Windows x64 PC for the zero-install Portable Builder (or VitaSDK to build from source)\n- Optional: resources.bin from your Steam copy (or trimmed via the Web Hub) for Spanish and 8 more languages",
+  "sz": 91013809,
+  "st": "Verified",
+  "l": [
+    {
+      "t": "Official Website",
+      "n": "Web Hub & Builder",
+      "u": "https://hctrrb.github.io/egg-of-time-vita/"
+    },
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/HctrRB/egg-of-time-vita"
+    },
+    {
+      "t": "Official Website",
+      "n": "Release Page",
+      "u": "https://github.com/HctrRB/egg-of-time-vita/releases/tag/v0.5.1"
+    },
+    {
+      "t": "Documentation",
+      "n": "Vita Documentation",
+      "u": "https://github.com/HctrRB/egg-of-time-vita/blob/main/docs/VITA.md"
+    },
+    {
+      "t": "Issues",
+      "n": "Issues",
+      "u": "https://github.com/HctrRB/egg-of-time-vita/issues"
+    }
+  ],
+  "ic": "https://raw.githubusercontent.com/HctrRB/egg-of-time-vita/main/res/vita/sce_sys/icon0.png",
+  "ss": [
+    "https://raw.githubusercontent.com/HctrRB/egg-of-time-vita/main/web/assets/screenshots/01-title-screen.jpg",
+    "https://raw.githubusercontent.com/HctrRB/egg-of-time-vita/main/web/assets/screenshots/02-millennial-fair.jpg",
+    "https://raw.githubusercontent.com/HctrRB/egg-of-time-vita/main/web/assets/screenshots/03-guardia-battle.jpg"
+  ],
+  "cl": "0.5.1: Experimental Fusion Pixel fonts at native size for Chinese (Traditional/Simplified), Japanese, and Korean dialogue and small text, with Noto Sans CJK fallback.",
+  "sn": "GitHub",
+  "su": "https://github.com/HctrRB/egg-of-time-vita",
+  "rp": "https://github.com/HctrRB/egg-of-time-vita/releases/tag/v0.5.1"
+}
