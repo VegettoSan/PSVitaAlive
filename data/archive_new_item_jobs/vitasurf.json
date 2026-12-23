@@ -13,7 +13,7 @@
   "attempted": [
     "vitasurf Alpha-0.0.6--cc286dafbad57a7b1f82e7ba.vpk"
   ],
-  "status": "CREATING",
+  "status": "PUBLISHED_VERIFIED",
   "created_at": "2026-12-23T01:46:21+00:00",
   "source_spec": {
     "automatic": true,
@@ -36,5 +36,6 @@
       "sha256": "7170ac990f57428c2f84b7443e06c207f12213bf46b575c3215da7434955f951"
     }
   },
-  "existing_item": true
+  "existing_item": true,
+  "completed_at": "2026-12-23T12:00:08+00:00"
 }
