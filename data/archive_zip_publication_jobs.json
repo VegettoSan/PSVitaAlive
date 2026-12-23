@@ -447,8 +447,9 @@
         "pac-n-jump v0.9.4--zip-3390bba7ed3f88ca.vpk",
         "pac-n-jump v0.9.4--zip-3390bba7ed3f88ca-SOURCES.txt"
       ],
-      "status": "TRANSFERRING",
-      "created_at": "2026-12-23T13:52:19+00:00"
+      "status": "PUBLISHED_VERIFIED",
+      "created_at": "2026-12-23T13:52:19+00:00",
+      "completed_at": "2026-12-23T15:02:45+00:00"
     }
   }
 }
