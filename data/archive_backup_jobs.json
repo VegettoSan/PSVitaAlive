@@ -90,20 +90,6 @@
       "last_checked_at": "2026-12-23T10:57:27+00:00",
       "recovery_status": "VERIFYING",
       "recovery_detail": "Archive.org VPK public download unavailable"
-    },
-    "dust-an-elysian-tail-vita": {
-      "version": "0.1.1-alpha",
-      "source_url": "https://github.com/dtwnkhung/dust-an-elysian-tail-vita/releases/download/v0.1.1-alpha/dust_vita.vpk",
-      "archive_identifier": "psvitaalive-dust-an-elysian-tail-vita",
-      "filename": "dust-an-elysian-tail-vita v0.1.1-alpha.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-23T13:47:30+00:00",
-      "size_bytes": 868221,
-      "title_id": "DUST00001",
-      "sha256": "28e46ec340d0270df971068a394906d52fd0b22e77504667f4759c58675cffaf",
-      "md5": "02c4390439e50ee290232deef91a3742",
-      "reconcile_checks": 0,
-      "retry_uploads": 0
     }
   },
   "superseded": {
