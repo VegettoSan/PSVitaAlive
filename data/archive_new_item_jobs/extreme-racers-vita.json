@@ -30,7 +30,8 @@
   },
   "attempted": [
     "extreme-racers-vita v0.6.vpk",
-    "icon0.png"
+    "icon0.png",
+    "shot_01.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-23T20:44:22+00:00",
