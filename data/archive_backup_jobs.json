@@ -374,14 +374,6 @@
   },
   "deferred": [
     {
-      "app_id": "retrovault-vita",
-      "version": "2.19",
-      "source_url": "https://github.com/Humpelfunftel/RetroVault-Vita/releases/download/v2.19/RetroVaultBeta-2.19.vpk",
-      "queued_at": "2026-12-23T00:39:54+00:00",
-      "last_deferred_at": "2026-12-23T00:39:54+00:00",
-      "last_status": "VERIFYING"
-    },
-    {
       "app_id": "amiganexus",
       "version": "1.03",
       "source_url": "https://github.com/theheroGAC/AmigaNexus/releases/download/1.03/AmigaNexus.vpk",
