@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitau2/0515c220ae9be218f3a4fd52c81f7f35350c62f908ed544673d440e3a34acac2.png": "shot_01.png"
   },
   "attempted": [
-    "vitau2 v0.91.4-preview.vpk"
+    "vitau2 v0.91.4-preview.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-23T07:16:58+00:00",
