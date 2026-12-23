@@ -1,0 +1,51 @@
+{
+  "id": "nba-street-showdown-vita",
+  "tid": "NBSS10010",
+  "n": "NBA Street Showdown",
+  "d": "Native PS Vita port of NBA Street Showdown (PSP), statically recompiled: matches shown at 60 fps.",
+  "ld": "A native PS Vita port of NBA Street Showdown (PSP). It is not an emulator: the PSP executable is statically recompiled to ARM with PSPRecomp, the approach behind Burnout Legends Vita. Matches are shown at 60 fps (30 on the PSP; the port draws a picture in between every two of the game's) at native 960x544 with 4x MSAA, with music, sound effects, movies and saves working. A new UNLOCK EVERYTHING row in EA Extras opens every court, legend and reward. No game data is included: you need your own USA ISO (ULUS-10010, version 1.00). The port was written with the help of an AI assistant (Claude Code) and tested on a real PS Vita 1000.",
+  "aids": [
+    "vitarchy"
+  ],
+  "cid": "ports",
+  "sids": [
+    "sports"
+  ],
+  "v": "1.0",
+  "vd": "2026-12-23",
+  "req": "- Your own NBA Street Showdown ISO, USA (ULUS-10010) version 1.00, uncompressed, in ux0:data/nbass/ or ux0:pspemu/ISO/\n- libshacccg.suprx in ur0:data/ (extract it with ShaRKBR33D)",
+  "sz": 18674209,
+  "st": "Verified",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/vitarchy/nba-street-showdown-vita/releases/download/v1.0/nba-street-showdown-vita-1.0.vpk",
+      "sz": 18674209,
+      "rec": true
+    },
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/vitarchy/nba-street-showdown-vita"
+    },
+    {
+      "t": "Documentation",
+      "n": "Installation and requirements",
+      "u": "https://github.com/vitarchy/nba-street-showdown-vita#installation"
+    },
+    {
+      "t": "Issues",
+      "n": "Issues",
+      "u": "https://github.com/vitarchy/nba-street-showdown-vita/issues"
+    }
+  ],
+  "ic": "https://raw.githubusercontent.com/vitarchy/nba-street-showdown-vita/main/profile/vita/icon0.png",
+  "ss": [
+    "https://raw.githubusercontent.com/vitarchy/nba-street-showdown-vita/main/screenshots/dunk.jpg",
+    "https://raw.githubusercontent.com/vitarchy/nba-street-showdown-vita/main/screenshots/alley-oop.jpg",
+    "https://raw.githubusercontent.com/vitarchy/nba-street-showdown-vita/main/screenshots/gym.jpg",
+    "https://raw.githubusercontent.com/vitarchy/nba-street-showdown-vita/main/screenshots/sunset.jpg"
+  ],
+  "rp": "https://github.com/vitarchy/nba-street-showdown-vita/releases"
+}
