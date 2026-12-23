@@ -168,7 +168,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/dtwnkhung/dust-an-elysian-tail-vita/releases/download/v0.1.1-alpha/dust_vita.vpk",
+        "u": "https://archive.org/download/psvitaalive-dust-an-elysian-tail-vita/dust-an-elysian-tail-vita%20v0.1.1-alpha.vpk",
         "rec": true
       }
     ]
@@ -7296,6 +7296,48 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://github.com/usineur/oz/releases/download/v1.0/oz.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "puztrix-embedded",
+    "tid": "JOYR00010",
+    "n": "Puztrix",
+    "d": "A Remake of the gravnic game from inside the NES puzznic game for embedded systems, consoles and handhelds",
+    "ld": "Puztrix is a remake of the Gravnic game from inside the NES Puzznic game. This version runs on the small handhelds and consoles listed below, and on Windows.",
+    "aids": [
+      "joyrider3774"
+    ],
+    "cid": "emulators",
+    "sids": [
+      "nes"
+    ],
+    "req": "- no data",
+    "st": "Archive",
+    "v": "1.1",
+    "vd": "2026-12-11",
+    "sz": 102453,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/puztrix-embedded/cf001ac49639b0902c0b92d2c64e032bd5e561b417135c4762d976157f5bfbce.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/puztrix-embedded/cbc5db3168d203548bb51ac23f1ac6e2cb306142c499090f59aed26e45230b01.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/puztrix-embedded/602ad732b08d2aa13a623b7d9416e7d0c95cd87c887df8864ac4f264e66bd576.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/puztrix-embedded/ebf17057ffdf4fc1c3786f132b00c80989aec789115a09d9881a68e9a69d87cc.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1489322084",
+    "su": "https://github.com/joyrider3774/puztrix_embedded",
+    "rp": "https://github.com/joyrider3774/puztrix_embedded/releases/tag/v1.1",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/joyrider3774/puztrix_embedded"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/joyrider3774/puztrix_embedded/releases/download/v1.1/Vita_Puztrix.vpk",
         "rec": true
       }
     ]
