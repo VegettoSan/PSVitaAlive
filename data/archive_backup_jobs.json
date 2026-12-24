@@ -105,6 +105,20 @@
       "reconcile_checks": 0,
       "retry_uploads": 0,
       "last_checked_at": "2026-12-24T07:58:55+00:00"
+    },
+    "nfs-underground-2": {
+      "version": "0.9.11",
+      "source_url": "https://github.com/danos-x5/NFSUG2_VITA/releases/download/v0.9.11/NFSU2VITA.vpk",
+      "archive_identifier": "NFSUG2_VITA",
+      "filename": "nfs-underground-2 v0.9.11.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-24T08:50:09+00:00",
+      "size_bytes": 15415713,
+      "title_id": "NFSU2VITA",
+      "sha256": "dd679e3b7b056356d432df3c65200e4d3d6d79b321349f8a89d5ca6032cb9962",
+      "md5": "195410ac8a9c5aaf00e38ec30b2aad36",
+      "reconcile_checks": 0,
+      "retry_uploads": 0
     }
   },
   "superseded": {
@@ -388,14 +402,6 @@
       "queued_at": "2026-12-24T07:58:55+00:00",
       "last_deferred_at": "2026-12-24T07:58:55+00:00",
       "last_status": "UPLOAD_RESULT_UNCERTAIN"
-    },
-    {
-      "app_id": "punisher-vita",
-      "version": "0.7.0",
-      "source_url": "https://github.com/HenryKun55/punisher-vita/releases/download/v0.7.0/punisher.vpk",
-      "queued_at": "2026-12-24T07:58:55+00:00",
-      "last_deferred_at": "2026-12-24T07:58:55+00:00",
-      "last_status": "BATCH_INTERRUPTED"
     },
     {
       "app_id": "nfs-underground-2",
