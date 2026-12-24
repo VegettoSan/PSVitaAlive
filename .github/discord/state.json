@@ -1245,6 +1245,9 @@
     "ECDP00001": {
       "version": "v1.0-vita"
     },
+    "ECDS00001": {
+      "version": "1.0.1"
+    },
     "EDGAR0134": {
       "version": "v.1.34"
     },
