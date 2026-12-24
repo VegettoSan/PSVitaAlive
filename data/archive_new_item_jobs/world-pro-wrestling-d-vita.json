@@ -41,7 +41,7 @@
     "shot_02.png",
     "SOURCES.txt"
   ],
-  "status": "CREATING",
+  "status": "PUBLISHED_VERIFIED",
   "created_at": "2026-12-24T01:32:45+00:00",
   "source_spec": {
     "automatic": true,
@@ -56,5 +56,6 @@
     "size": 8521796,
     "sha256": "8a41fcb52c16b8e0298b3bb704e312382fc85a153bc91170bc1ea1e8c9eb3640",
     "creator": "TheFeltedMan"
-  }
+  },
+  "completed_at": "2026-12-24T05:59:17+00:00"
 }

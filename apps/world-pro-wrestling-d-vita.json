@@ -16,10 +16,10 @@
   "v": "1.0",
   "vd": "2026-12-23",
   "sz": 8521796,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/world-pro-wrestling-d-vita/79f40e8c29e99055587686fe94771e595b256b7e92f97d30091f32feda9ff3ea.png",
+  "ic": "https://archive.org/download/psvitaalive-world-pro-wrestling-d-vita-wpdb00001/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/world-pro-wrestling-d-vita/5e664e959a18a814db680600a1b0bf6f4e64825dd59a6096861ac77e99dfd76a.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/world-pro-wrestling-d-vita/0a6cacb7be453bfbfa68116580cfb9a4ce63fd76b1cd56514581fa727d12cfb7.png"
+    "https://archive.org/download/psvitaalive-world-pro-wrestling-d-vita-wpdb00001/shot_01.png",
+    "https://archive.org/download/psvitaalive-world-pro-wrestling-d-vita-wpdb00001/shot_02.png"
   ],
   "sn": "Orbit",
   "si": "gh:1508876488",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/TheFeltedMan/world-pro-wrestling-d-vita/releases/download/v1.0/FirePro_D_Vita.vpk",
+      "u": "https://archive.org/download/psvitaalive-world-pro-wrestling-d-vita-wpdb00001/world-pro-wrestling-d-vita%20v1.0.vpk",
       "rec": true
     }
   ]
