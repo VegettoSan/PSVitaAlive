@@ -41,6 +41,96 @@
     ]
   },
   {
+    "id": "fnaf3-ps-vita",
+    "tid": "FNAF30003",
+    "n": "Five Nights at Freddy's 3",
+    "d": "Unofficial native PS Vita port of Five Nights at Freddy's 3 (Android 2.0.4).",
+    "ld": "An unofficial PS Vita port of **Five Nights at Freddy's 3** (Android version 2.0.4).",
+    "aids": [
+      "noxgp"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- This VPK contains no game files. You need your own copy of the FNaF 3 Android APK (version 2.0.4). If you already have ux0:data/fnaf3/game from v1.0.0, just install the new VPK over the old one.\n- Copy the folder fnaf3_data/game to ux0:data/fnaf3/, so you have ux0:data/fnaf3/game/game.ccn.\n- This repository contains no game files. You need your own legally obtained copy of the FNaF 3 Android APK.\n- You need a Vita with HENkaku/Ensō and VitaShell. You also need a PC with Python 3.8+.\n- Copy the data to the Vita. Copy the game folder to ux0:data/fnaf3/, so you end up with ux0:data/fnaf3/game/game.ccn.",
+    "st": "Archive",
+    "v": "1.0.6",
+    "vd": "2026-12-24",
+    "sz": 2451721,
+    "ic": "https://archive.org/download/psvitaalive-fnaf3-ps-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-fnaf3-ps-vita/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1464770260",
+    "su": "https://github.com/noxgp/fnaf3_ps_vita",
+    "rp": "https://github.com/noxgp/fnaf3_ps_vita/releases/tag/v1.0.1",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/noxgp/fnaf3_ps_vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/noxgp/fnaf3_ps_vita/releases/download/v1.0.6/FNaF3_Vita_v1.0.6.vpk",
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/psvitaalive-fnaf3-ps-vita/Game%20Files%20for%20PSVA%20fnaf3.zip",
+        "sz": 174692762,
+        "xp": "ux0:data/",
+        "ips": [
+          "fnaf3"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kinghts-and-merchants-psvita",
+    "tid": "KAMR00001",
+    "n": "Knights and Merchants",
+    "d": "Knights and Merchants for the PS Vita (and a PC build that plays with it)",
+    "ld": "Releases of the PS Vita port (and its PC build). The game finds them by itself: Settings > Game > Online update. No game data is published here: the game needs your own copy of Knights and Merchants or the KaM Remake.",
+    "aids": [
+      "podlezlpetzr"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- Settings > Game > Online update. No game data is published here: the game needs your own",
+    "st": "Archive",
+    "v": "0.17",
+    "vd": "2026-12-24",
+    "sz": 4194603,
+    "ic": "https://archive.org/download/psvitaalive-kinghts-and-merchants-psvita-kamr00001/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-kinghts-and-merchants-psvita-kamr00001/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1501156053",
+    "su": "https://github.com/podlezlpetzr/Kinghts-and-Merchants-PSVita",
+    "rp": "https://github.com/podlezlpetzr/Kinghts-and-Merchants-PSVita/releases/tag/v0.16",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/podlezlpetzr/Kinghts-and-Merchants-PSVita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/podlezlpetzr/Kinghts-and-Merchants-PSVita/releases/download/v0.17/kam_vita.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "nfs-underground-2",
     "tid": "NFSU2VITA",
     "n": "NFS Underground 2",
@@ -4847,46 +4937,6 @@
     ]
   },
   {
-    "id": "kinghts-and-merchants-psvita",
-    "tid": "KAMR00001",
-    "n": "Knights and Merchants",
-    "d": "Knights and Merchants for the PS Vita (and a PC build that plays with it)",
-    "ld": "Releases of the PS Vita port (and its PC build). The game finds them by itself: Settings > Game > Online update. No game data is published here: the game needs your own copy of Knights and Merchants or the KaM Remake.",
-    "aids": [
-      "podlezlpetzr"
-    ],
-    "cid": "ports",
-    "sids": [
-      "other"
-    ],
-    "req": "- Settings > Game > Online update. No game data is published here: the game needs your own",
-    "st": "Archive",
-    "v": "0.16",
-    "vd": "2026-12-18",
-    "sz": 4022087,
-    "ic": "https://archive.org/download/psvitaalive-kinghts-and-merchants-psvita-kamr00001/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-kinghts-and-merchants-psvita-kamr00001/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1501156053",
-    "su": "https://github.com/podlezlpetzr/Kinghts-and-Merchants-PSVita",
-    "rp": "https://github.com/podlezlpetzr/Kinghts-and-Merchants-PSVita/releases/tag/v0.16",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/podlezlpetzr/Kinghts-and-Merchants-PSVita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-kinghts-and-merchants-psvita-kamr00001/kinghts-and-merchants-psvita%20v0.16.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
     "id": "pijava-vita",
     "tid": "PJAV00001",
     "n": "Pi Java Vita",
@@ -7003,56 +7053,6 @@
         "xp": "ux0:data/",
         "ips": [
           "fnaf2"
-        ]
-      }
-    ]
-  },
-  {
-    "id": "fnaf3-ps-vita",
-    "tid": "FNAF30003",
-    "n": "Five Nights at Freddy's 3",
-    "d": "Unofficial native PS Vita port of Five Nights at Freddy's 3 (Android 2.0.4).",
-    "ld": "An unofficial PS Vita port of **Five Nights at Freddy's 3** (Android version 2.0.4).",
-    "aids": [
-      "noxgp"
-    ],
-    "cid": "ports",
-    "sids": [
-      "other"
-    ],
-    "req": "- This VPK contains no game files. You need your own copy of the FNaF 3 Android APK (version 2.0.4). If you already have ux0:data/fnaf3/game from v1.0.0, just install the new VPK over the old one.\n- Copy the folder fnaf3_data/game to ux0:data/fnaf3/, so you have ux0:data/fnaf3/game/game.ccn.\n- This repository contains no game files. You need your own legally obtained copy of the FNaF 3 Android APK.\n- You need a Vita with HENkaku/Ensō and VitaShell. You also need a PC with Python 3.8+.\n- Copy the data to the Vita. Copy the game folder to ux0:data/fnaf3/, so you end up with ux0:data/fnaf3/game/game.ccn.",
-    "st": "Archive",
-    "v": "1.0.5",
-    "vd": "2026-12-13",
-    "sz": 2451265,
-    "ic": "https://archive.org/download/psvitaalive-fnaf3-ps-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-fnaf3-ps-vita/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1464770260",
-    "su": "https://github.com/noxgp/fnaf3_ps_vita",
-    "rp": "https://github.com/noxgp/fnaf3_ps_vita/releases/tag/v1.0.1",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/noxgp/fnaf3_ps_vita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-fnaf3-ps-vita/fnaf3-ps-vita%20v1.0.5.vpk",
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/psvitaalive-fnaf3-ps-vita/Game%20Files%20for%20PSVA%20fnaf3.zip",
-        "sz": 174692762,
-        "xp": "ux0:data/",
-        "ips": [
-          "fnaf3"
         ]
       }
     ]
