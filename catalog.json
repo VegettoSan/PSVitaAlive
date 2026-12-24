@@ -116,7 +116,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/xob0t/drl-vita/releases/download/v1.2.0/jhcvita.vpk",
+        "u": "https://archive.org/download/psvitaalive-drl-jupiter-hell-classic/drl-jupiter-hell-classic%20v1.2.0.vpk",
         "sz": 5554954,
         "rec": true
       }
@@ -355,7 +355,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/HenryKun55/punisher-vita/releases/download/v0.7.1/punisher.vpk",
+        "u": "https://archive.org/download/psvitaalive-punisher-vita-punr00001/punisher-vita%20v0.7.1.vpk",
         "rec": true
       }
     ]
