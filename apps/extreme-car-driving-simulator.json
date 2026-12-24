@@ -31,7 +31,9 @@
       "u": "https://archive.org/download/ecds-install/ECDS-install.zip",
       "sz": 95630131,
       "xp": "ux0:data/",
-      "ips": ["ecds"]
+      "ips": [
+        "ecds"
+      ]
     },
     {
       "t": "Repository",
