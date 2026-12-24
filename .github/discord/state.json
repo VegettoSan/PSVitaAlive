@@ -675,6 +675,9 @@
     "BUGP00003": {
       "version": "1.0"
     },
+    "BUGP00004": {
+      "version": "1.0"
+    },
     "BULLY0000": {
       "version": "v.1.01"
     },
@@ -4029,6 +4032,9 @@
     "SPCRCKRKR": {
       "version": "v.1"
     },
+    "SPCW00001": {
+      "version": "1.0.4"
+    },
     "SPED85632": {
       "version": "v.1.1"
     },
@@ -5036,6 +5042,9 @@
     },
     "WOWV00001": {
       "version": "0.4.0"
+    },
+    "WPDB00001": {
+      "version": "1.0"
     },
     "WRAP00001": {
       "version": "v.1.00"
