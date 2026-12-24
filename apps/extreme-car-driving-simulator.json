@@ -1,0 +1,48 @@
+{
+  "id": "extreme-car-driving-simulator",
+  "tid": "ECDS00001",
+  "n": "Extreme Car Driving Simulator",
+  "d": "Vita port of Extreme Car Driving Simulator 4.17.6 by AxesInMotion. Free-roam driving with analog stick, buttons, touch or tilt.",
+  "ld": "PS Vita port of the Android game Extreme Car Driving Simulator (version 4.17.6) by AxesInMotion, made with a loader that runs the game's original ARM libraries.\n\nFeatures:\n\nTouch menus\nDriving with the analog stick and buttons, in all three control modes\nTilt steering using the motion sensor\nHold Select to show or hide the on-screen driving buttons\nSound, and around 60 fps while driving\nThe loader builds on work by TheFloW and the Bladeslinger Vita port.",
+  "aids": [
+    "franciscoclou"
+  ],
+  "cid": "ports",
+  "sids": [
+    "racing",
+    "source-port"
+  ],
+  "v": "1.0.1",
+  "vd": "2026-12-23",
+  "req": "kubridge.skprx v0.3.1 or newer under *KERNEL\nlibshacccg.suprx in ur0:data/\nFdFix or rePatch recommended\nData files extracted to ux0:data/ecds/",
+  "sz": 1090519,
+  "st": "Verified",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/franciscoclou/extremecardriving-vita/releases/download/v1.0.1/ECDS.vpk",
+      "sz": 1080033,
+      "rec": true
+    },
+    {
+      "t": "Data Files",
+      "n": "Data Files",
+      "u": "https://archive.org/download/ecds-install/ECDS-install.zip",
+      "sz": 95630131,
+      "xp": "ux0:data/"
+    },
+    {
+      "t": "Repository",
+      "n": "Source code",
+      "u": "https://github.com/franciscoclou/extremecardriving-vita"
+    }
+  ],
+  "dr": 1,
+  "ic": "https://raw.githubusercontent.com/franciscoclou/extremecardriving-vita/main/sce_sys/icon0.png",
+  "ss": [
+    "https://archive.org/download/ecds-install/menu.jpg",
+    "https://archive.org/download/ecds-install/controls.jpg",
+    "https://archive.org/download/ecds-install/traffic.jpg"
+  ]
+}
