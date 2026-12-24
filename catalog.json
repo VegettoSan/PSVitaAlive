@@ -456,7 +456,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/vitarchy/nba-street-showdown-vita/releases/download/v1.0/nba-street-showdown-vita-1.0.vpk",
+        "u": "https://archive.org/download/psvitaalive-nba-street-showdown-vita-nbss10010/nba-street-showdown-vita%20v1.0.vpk",
         "sz": 18674209,
         "rec": true
       },
@@ -476,12 +476,12 @@
         "u": "https://github.com/vitarchy/nba-street-showdown-vita/issues"
       }
     ],
-    "ic": "https://raw.githubusercontent.com/vitarchy/nba-street-showdown-vita/main/profile/vita/icon0.png",
+    "ic": "https://archive.org/download/psvitaalive-nba-street-showdown-vita-nbss10010/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/vitarchy/nba-street-showdown-vita/main/screenshots/dunk.jpg",
-      "https://raw.githubusercontent.com/vitarchy/nba-street-showdown-vita/main/screenshots/alley-oop.jpg",
-      "https://raw.githubusercontent.com/vitarchy/nba-street-showdown-vita/main/screenshots/gym.jpg",
-      "https://raw.githubusercontent.com/vitarchy/nba-street-showdown-vita/main/screenshots/sunset.jpg"
+      "https://archive.org/download/psvitaalive-nba-street-showdown-vita-nbss10010/shot_01.jpg",
+      "https://archive.org/download/psvitaalive-nba-street-showdown-vita-nbss10010/shot_02.jpg",
+      "https://archive.org/download/psvitaalive-nba-street-showdown-vita-nbss10010/shot_03.jpg",
+      "https://archive.org/download/psvitaalive-nba-street-showdown-vita-nbss10010/shot_04.jpg"
     ],
     "rp": "https://github.com/vitarchy/nba-street-showdown-vita/releases"
   },
