@@ -4335,6 +4335,21 @@
     "ic": "https://github.com/Freakler.png"
   },
   {
+    "id": "freshfrenz",
+    "n": "Freshfrenz",
+    "b": "Developer",
+    "av": "https://avatars.githubusercontent.com/u/139358752?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Freshfrenz",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "fridinator1",
     "n": "FridiNaTor1",
     "av": "https://avatars.githubusercontent.com/u/32988388?v=4",
