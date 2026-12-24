@@ -16,10 +16,10 @@
   "v": "1.0",
   "vd": "2026-12-23",
   "sz": 10972953,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bugpanic-vita/17401882adb9d8b3ad831f248faee1d2674a78fc54be78076f9baab3ef2c365d.png",
+  "ic": "https://archive.org/download/psvitaalive-bugpanic-vita-bugp00004/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bugpanic-vita/012b83683f281983bd24909731b956ea1068dfe7d098e04c088b5fa32df17fd5.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bugpanic-vita/9c93cb64804a5e31fbf92851a86ad737134f6c6154190a35ef5c852af0af7fee.png"
+    "https://archive.org/download/psvitaalive-bugpanic-vita-bugp00004/shot_01.png",
+    "https://archive.org/download/psvitaalive-bugpanic-vita-bugp00004/shot_02.png"
   ],
   "sn": "Orbit",
   "si": "gh:1507963186",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/nahucirujano/bugpanic-vita/releases/download/v1.0/MushihimesamaBugPanic_1.0.vpk",
+      "u": "https://archive.org/download/psvitaalive-bugpanic-vita-bugp00004/bugpanic-vita%20v1.0.vpk",
       "rec": true
     }
   ]
