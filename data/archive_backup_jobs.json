@@ -91,21 +91,6 @@
       "recovery_status": "VERIFYING",
       "recovery_detail": "Archive.org VPK public download unavailable"
     },
-    "kinghts-and-merchants-psvita": {
-      "version": "0.17",
-      "source_url": "https://github.com/podlezlpetzr/Kinghts-and-Merchants-PSVita/releases/download/v0.17/kam_vita.vpk",
-      "archive_identifier": "psvitaalive-kinghts-and-merchants-psvita-kamr00001",
-      "filename": "kinghts-and-merchants-psvita v0.17.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-24T16:01:22+00:00",
-      "size_bytes": 4194603,
-      "title_id": "KAMR00001",
-      "sha256": "6a5b9ad197420265cd809c96f9de071439f7410c22af6dfc4a70eded5e95c7da",
-      "md5": "44b73b7db38917c867187614076519b4",
-      "reconcile_checks": 0,
-      "retry_uploads": 0,
-      "last_checked_at": "2026-12-24T16:02:52+00:00"
-    },
     "coverflow-vita": {
       "version": "1.25",
       "source_url": "https://github.com/Swaggheavyy/CoverFlowVita/releases/download/v1.25/CoverFlowVita.vpk",
@@ -439,7 +424,7 @@
       "version": "0.3.0",
       "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
       "queued_at": "2026-12-15T17:26:02+00:00",
-      "last_deferred_at": "2026-12-24T18:55:31+00:00",
+      "last_deferred_at": "2026-12-24T19:15:29+00:00",
       "last_status": "WAITING_SOURCE"
     }
   ]
