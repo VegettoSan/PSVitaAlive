@@ -165,7 +165,8 @@
       "sha256": "d3a313325e73fd870ada7f1e501205ba87e42b2e9479709e59080a6a05597423",
       "md5": "4c0b6f7400c82ea935822425783fa479",
       "reconcile_checks": 0,
-      "retry_uploads": 0
+      "retry_uploads": 0,
+      "last_checked_at": "2026-12-24T01:00:47+00:00"
     }
   },
   "superseded": {
@@ -439,24 +440,24 @@
       "version": "2.0",
       "source_url": "https://github.com/maxxieheart/towers-rebuilt-vita/releases/download/v2.0/LOTR.vpk",
       "queued_at": "2026-12-23T20:19:20+00:00",
-      "last_deferred_at": "2026-12-23T23:34:40+00:00",
-      "last_status": "VERIFYING"
+      "last_deferred_at": "2026-12-24T01:00:47+00:00",
+      "last_status": "BATCH_INTERRUPTED"
     },
     {
       "app_id": "touhou12-3vita-hisoutensoku",
       "version": "0.3.6-beta",
       "source_url": "https://github.com/Botarguirix/Touhou123Vita/releases/download/v0.3.6-beta/Touhou123Vita-beta-0.3.6.vpk",
       "queued_at": "2026-12-23T20:27:02+00:00",
-      "last_deferred_at": "2026-12-23T23:36:47+00:00",
-      "last_status": "VERIFYING"
+      "last_deferred_at": "2026-12-24T01:00:47+00:00",
+      "last_status": "BATCH_INTERRUPTED"
     },
     {
       "app_id": "vitatrophy",
       "version": "0.3.0",
       "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
       "queued_at": "2026-12-15T17:26:02+00:00",
-      "last_deferred_at": "2026-12-23T23:48:30+00:00",
-      "last_status": "WAITING_SOURCE"
+      "last_deferred_at": "2026-12-24T01:00:47+00:00",
+      "last_status": "BATCH_INTERRUPTED"
     },
     {
       "app_id": "top-tennis-game-factory",
@@ -481,6 +482,22 @@
       "queued_at": "2026-12-24T01:00:29+00:00",
       "last_deferred_at": "2026-12-24T01:00:29+00:00",
       "last_status": "VERIFYING"
+    },
+    {
+      "app_id": "coverflow-vita",
+      "version": "1.12",
+      "source_url": "https://github.com/Swaggheavyy/CoverFlowVita/releases/download/v1.12/CoverFlowVita.vpk",
+      "queued_at": "2026-12-24T01:00:47+00:00",
+      "last_deferred_at": "2026-12-24T01:00:47+00:00",
+      "last_status": "UPLOAD_RESULT_UNCERTAIN"
+    },
+    {
+      "app_id": "fear-and-hunger",
+      "version": "0.8.5",
+      "source_url": "https://github.com/sweetpalma/fear-and-hunger-vita/releases/download/v0.8.5/funger.vpk",
+      "queued_at": "2026-12-24T01:00:47+00:00",
+      "last_deferred_at": "2026-12-24T01:00:47+00:00",
+      "last_status": "BATCH_INTERRUPTED"
     }
   ]
 }
