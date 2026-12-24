@@ -1,0 +1,33 @@
+{
+  "id": "couch-commander",
+  "tid": "CCMD00001",
+  "n": "Couch Commander",
+  "d": "Control Smart TVs and smart lights over Wi-Fi from your PS Vita.",
+  "ld": "Universal remote for PS Vita (Vita edition). Control Smart TVs (Roku, LG webOS, Samsung, Fire TV, Android/Google TV) and smart lights (Govee, WiZ, Yeelight, LIFX, Hue, Nanoleaf) over Wi-Fi, plus a Google Home tab (Cast control, Matter view), streaming app launch, rooms, discovery, 14 animated segment themes, OLED/LCD themes, and in-app updates from GitHub releases. The Vita has no IR blaster, so this is the network half of the Couch Commander Android app.",
+  "aids": ["flloyd401-jpg"],
+  "cid": "utilities",
+  "sids": ["other"],
+  "v": "01.68",
+  "vd": "2026-12-24",
+  "req": "Unsafe homebrew enabled; Vita and devices on the same Wi-Fi network.",
+  "sz": 820963,
+  "ic": "https://raw.githubusercontent.com/flloyd401-jpg/couch-commander-vita/main/icon.png",
+  "ss": [
+    "https://raw.githubusercontent.com/flloyd401-jpg/couch-commander-vita/main/screenshots/03-home.png",
+    "https://raw.githubusercontent.com/flloyd401-jpg/couch-commander-vita/main/screenshots/04-tv-pad.png",
+    "https://raw.githubusercontent.com/flloyd401-jpg/couch-commander-vita/main/screenshots/05-themes.png"
+  ],
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/flloyd401-jpg/couch-commander-vita/releases/latest/download/CouchCommander-Vita.vpk",
+      "rec": true
+    },
+    {
+      "t": "Repository",
+      "n": "Source",
+      "u": "https://github.com/flloyd401-jpg/couch-commander-vita"
+    }
+  ]
+}
