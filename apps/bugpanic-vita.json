@@ -1,0 +1,41 @@
+{
+  "id": "bugpanic-vita",
+  "tid": "BUGP00004",
+  "n": "Mushihimesama Bug Panic",
+  "d": "An unofficial PlayStation Vita port of iOS \"Mushihimesama Bug Panic\" (CAVE).",
+  "ld": "An unofficial PlayStation Vita port of iOS **Mushihimesama Bug Panic** (CAVE, 2010, version 1.0.7).",
+  "aids": [
+    "nahucirujano"
+  ],
+  "cid": "ports",
+  "sids": [
+    "shooter"
+  ],
+  "req": "- Install kubridge v0.3.1 Hotfix (by bythos14) and extract libshacccg.suprx to ur0:data/.\n- Extract your own Mushihimesama - Bug Panic v1.0.7.ipa (it is a ZIP) and copy the contents of Payload/BUG PANIC.app/ to ux0:data/bugpanic/app/. If using FTP, use binary transfer mode.\n- This project contains no game files. You need your own copy of the iOS game.\n- A PlayStation Vita with HENkaku / h-encore / Ensō. Tested on PCH-2000 and PCH-1000, both on firmware 3.60 with Ensō.\n- kubridge v0.3.1 Hotfix by bythos14 installed (ur0:tai/kubridge.skprx listed under KERNEL in ur0:tai/config.txt).\n- libshacccg.suprx extracted to ur0:data/ (required by vitaGL).\n- Copy the game data. Copy the whole contents of BUG PANIC.app/ to ux0:data/bugpanic/app/ on your Vita (for example with VitaShell over USB or FTP). Important: if using FTP with apps like FileZilla go to Transfer → Transfer type → Binary (or Settings → Transfers → File Types → uncheck \"Treat files without extension as ASCII file\").\n- The bezel is included in the VPK. To use your own artwork, place a PNG named bezel_menu.png in ux0:data/bugpanic/; it takes priority over the built-in one. It is 960×544; the game covers x 72–887, leaving 72 px of artwork on each side. The image is drawn without transparency, so give it a solid background.\n- Loader. On the first launch the port extracts the iOS executable and converts it into a simple image (game.bin). This executable was built without relocation data, so the port carries its own table of the 68,891 addresses that must be moved, rebuilt from an analysis of the game. The loader maps the image into executable memory through kubridge, applies the relocations and connects every import to a Vita implementation.",
+  "st": "Archive",
+  "v": "1.0",
+  "vd": "2026-12-23",
+  "sz": 10972953,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bugpanic-vita/17401882adb9d8b3ad831f248faee1d2674a78fc54be78076f9baab3ef2c365d.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bugpanic-vita/012b83683f281983bd24909731b956ea1068dfe7d098e04c088b5fa32df17fd5.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bugpanic-vita/9c93cb64804a5e31fbf92851a86ad737134f6c6154190a35ef5c852af0af7fee.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1507963186",
+  "su": "https://github.com/nahucirujano/bugpanic-vita",
+  "rp": "https://github.com/nahucirujano/bugpanic-vita/releases/tag/v1.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/nahucirujano/bugpanic-vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/nahucirujano/bugpanic-vita/releases/download/v1.0/MushihimesamaBugPanic_1.0.vpk",
+      "rec": true
+    }
+  ]
+}

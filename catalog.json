@@ -130,6 +130,47 @@
     "rp": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/releases/tag/v3.0.5"
   },
   {
+    "id": "bugpanic-vita",
+    "tid": "BUGP00004",
+    "n": "Mushihimesama Bug Panic",
+    "d": "An unofficial PlayStation Vita port of iOS \"Mushihimesama Bug Panic\" (CAVE).",
+    "ld": "An unofficial PlayStation Vita port of iOS **Mushihimesama Bug Panic** (CAVE, 2010, version 1.0.7).",
+    "aids": [
+      "nahucirujano"
+    ],
+    "cid": "ports",
+    "sids": [
+      "shooter"
+    ],
+    "req": "- Install kubridge v0.3.1 Hotfix (by bythos14) and extract libshacccg.suprx to ur0:data/.\n- Extract your own Mushihimesama - Bug Panic v1.0.7.ipa (it is a ZIP) and copy the contents of Payload/BUG PANIC.app/ to ux0:data/bugpanic/app/. If using FTP, use binary transfer mode.\n- This project contains no game files. You need your own copy of the iOS game.\n- A PlayStation Vita with HENkaku / h-encore / Ensō. Tested on PCH-2000 and PCH-1000, both on firmware 3.60 with Ensō.\n- kubridge v0.3.1 Hotfix by bythos14 installed (ur0:tai/kubridge.skprx listed under KERNEL in ur0:tai/config.txt).\n- libshacccg.suprx extracted to ur0:data/ (required by vitaGL).\n- Copy the game data. Copy the whole contents of BUG PANIC.app/ to ux0:data/bugpanic/app/ on your Vita (for example with VitaShell over USB or FTP). Important: if using FTP with apps like FileZilla go to Transfer → Transfer type → Binary (or Settings → Transfers → File Types → uncheck \"Treat files without extension as ASCII file\").\n- The bezel is included in the VPK. To use your own artwork, place a PNG named bezel_menu.png in ux0:data/bugpanic/; it takes priority over the built-in one. It is 960×544; the game covers x 72–887, leaving 72 px of artwork on each side. The image is drawn without transparency, so give it a solid background.\n- Loader. On the first launch the port extracts the iOS executable and converts it into a simple image (game.bin). This executable was built without relocation data, so the port carries its own table of the 68,891 addresses that must be moved, rebuilt from an analysis of the game. The loader maps the image into executable memory through kubridge, applies the relocations and connects every import to a Vita implementation.",
+    "st": "Archive",
+    "v": "1.0",
+    "vd": "2026-12-23",
+    "sz": 10972953,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bugpanic-vita/17401882adb9d8b3ad831f248faee1d2674a78fc54be78076f9baab3ef2c365d.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bugpanic-vita/012b83683f281983bd24909731b956ea1068dfe7d098e04c088b5fa32df17fd5.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bugpanic-vita/9c93cb64804a5e31fbf92851a86ad737134f6c6154190a35ef5c852af0af7fee.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1507963186",
+    "su": "https://github.com/nahucirujano/bugpanic-vita",
+    "rp": "https://github.com/nahucirujano/bugpanic-vita/releases/tag/v1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/nahucirujano/bugpanic-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/nahucirujano/bugpanic-vita/releases/download/v1.0/MushihimesamaBugPanic_1.0.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "coverflow-vita",
     "tid": "CFVITA001",
     "n": "CoverFlow Vita",
@@ -1016,6 +1057,46 @@
     "cl": "0.02: the Zerg mission \"The New Dominion\" starts with the English CDs (its briefing stopped with an error); new icon and LiveArea pictures."
   },
   {
+    "id": "supercow-vita",
+    "tid": "SPCW00001",
+    "n": "Supercow",
+    "d": "PS Vita wrapper/port of Supercow (Android Paid release)",
+    "ld": "PS Vita port wrapper for **Supercow** (originally by Nevosoft), built on top of the Marmalade `XE3U` loader from shadowfight2-vita.",
+    "aids": [
+      "lukemcpe"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- Note: This repository contains no copyrighted game assets or binaries. You must supply your own legally obtained Android Paid game files.\n- Make sure kubridge.skprx is loaded and libshacccg.suprx is installed. When updating, keep your game files, saves and settings.\n- Copy your own Android Paid game files into ux0:data/supercow/.",
+    "st": "Archive",
+    "v": "1.0.4",
+    "vd": "2026-12-23",
+    "sz": 1172967,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/supercow-vita/ae905bdbc37318a3995ff215ac2d26b26cc2078ac540a563fa9c8be5725e429e.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/supercow-vita/fafb1674c811eb64196377d119e7f105fe995705db55238235b05020f4885798.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1502051679",
+    "su": "https://github.com/Lukemcpe/supercow-vita",
+    "rp": "https://github.com/Lukemcpe/supercow-vita/releases/tag/1.0.4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Lukemcpe/supercow-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Lukemcpe/supercow-vita/releases/download/1.0.4/Supercow.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "tai-zeppelin",
     "tid": "TAIZEPPELIN",
     "n": "Tai Zeppelin",
@@ -1378,6 +1459,47 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-vibe-ps-vita-music-player/vibe-ps-vita-music-player%20v1.57.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "world-pro-wrestling-d-vita",
+    "tid": "WPDB00001",
+    "n": "Fire Pro Wrestling D",
+    "d": "A native PlayStation Vita port of **Fire Pro Wrestling D** (Spike, Dreamcast, 2001), played with KactusKen's English translation.",
+    "ld": "A native PlayStation Vita port of **Fire Pro Wrestling D** (Spike, Dreamcast, 2001), played with KactusKen's English translation.",
+    "aids": [
+      "thefeltedman"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- No game data is included: you need your own copy of the game.\n- Copy the \"wpd\" folder it writes to your Vita as ux0:data/wpd/\n- Copy the wpd folder to your Vita as ux0:data/wpd/, for example with VitaShell over USB or FTP.\n- and its releases contain no disc image and no game files. You need your own copy of the game.",
+    "st": "Archive",
+    "v": "1.0",
+    "vd": "2026-12-23",
+    "sz": 8521796,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/world-pro-wrestling-d-vita/79f40e8c29e99055587686fe94771e595b256b7e92f97d30091f32feda9ff3ea.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/world-pro-wrestling-d-vita/5e664e959a18a814db680600a1b0bf6f4e64825dd59a6096861ac77e99dfd76a.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/world-pro-wrestling-d-vita/0a6cacb7be453bfbfa68116580cfb9a4ce63fd76b1cd56514581fa727d12cfb7.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1508876488",
+    "su": "https://github.com/TheFeltedMan/world-pro-wrestling-d-vita",
+    "rp": "https://github.com/TheFeltedMan/world-pro-wrestling-d-vita/releases/tag/v1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/TheFeltedMan/world-pro-wrestling-d-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/TheFeltedMan/world-pro-wrestling-d-vita/releases/download/v1.0/FirePro_D_Vita.vpk",
         "rec": true
       }
     ]

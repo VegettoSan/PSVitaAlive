@@ -1,0 +1,41 @@
+{
+  "id": "world-pro-wrestling-d-vita",
+  "tid": "WPDB00001",
+  "n": "Fire Pro Wrestling D",
+  "d": "A native PlayStation Vita port of **Fire Pro Wrestling D** (Spike, Dreamcast, 2001), played with KactusKen's English translation.",
+  "ld": "A native PlayStation Vita port of **Fire Pro Wrestling D** (Spike, Dreamcast, 2001), played with KactusKen's English translation.",
+  "aids": [
+    "thefeltedman"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- No game data is included: you need your own copy of the game.\n- Copy the \"wpd\" folder it writes to your Vita as ux0:data/wpd/\n- Copy the wpd folder to your Vita as ux0:data/wpd/, for example with VitaShell over USB or FTP.\n- and its releases contain no disc image and no game files. You need your own copy of the game.",
+  "st": "Archive",
+  "v": "1.0",
+  "vd": "2026-12-23",
+  "sz": 8521796,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/world-pro-wrestling-d-vita/79f40e8c29e99055587686fe94771e595b256b7e92f97d30091f32feda9ff3ea.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/world-pro-wrestling-d-vita/5e664e959a18a814db680600a1b0bf6f4e64825dd59a6096861ac77e99dfd76a.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/world-pro-wrestling-d-vita/0a6cacb7be453bfbfa68116580cfb9a4ce63fd76b1cd56514581fa727d12cfb7.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1508876488",
+  "su": "https://github.com/TheFeltedMan/world-pro-wrestling-d-vita",
+  "rp": "https://github.com/TheFeltedMan/world-pro-wrestling-d-vita/releases/tag/v1.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/TheFeltedMan/world-pro-wrestling-d-vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/TheFeltedMan/world-pro-wrestling-d-vita/releases/download/v1.0/FirePro_D_Vita.vpk",
+      "rec": true
+    }
+  ]
+}
