@@ -1274,7 +1274,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/figarocool/Top-Tennis-game-Factory/releases/download/v1.5/TopTennis.vpk",
+        "u": "https://archive.org/download/psvitaalive-top-tennis-game-factory-topt00001/top-tennis-game-factory%20v1.5.vpk",
         "rec": true
       }
     ]
@@ -1304,7 +1304,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Botarguirix/Touhou123Vita/releases/download/v0.3.6-beta/Touhou123Vita-beta-0.3.6.vpk",
+        "u": "https://archive.org/download/touhou-12-3-vita/touhou12-3vita-hisoutensoku%20v0.3.6-beta.vpk",
         "sz": 26659456,
         "rec": true
       },
@@ -1364,7 +1364,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/maxxieheart/towers-rebuilt-vita/releases/download/v2.0/LOTR.vpk",
+        "u": "https://archive.org/download/psvitaalive-towers-rebuilt-vita/towers-rebuilt-vita%20v2.0.vpk",
         "rec": true
       }
     ]
@@ -1469,7 +1469,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/xesf/umd-player/releases/download/v1.3.1/umdplayer-v1.3.1.vpk",
+        "u": "https://archive.org/download/psvitaalive-umd-player/umd-player%20v1.3.1.vpk",
         "rec": true
       }
     ]
@@ -1532,10 +1532,10 @@
     "v": "1.0",
     "vd": "2026-12-23",
     "sz": 8521796,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/world-pro-wrestling-d-vita/79f40e8c29e99055587686fe94771e595b256b7e92f97d30091f32feda9ff3ea.png",
+    "ic": "https://archive.org/download/psvitaalive-world-pro-wrestling-d-vita-wpdb00001/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/world-pro-wrestling-d-vita/5e664e959a18a814db680600a1b0bf6f4e64825dd59a6096861ac77e99dfd76a.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/world-pro-wrestling-d-vita/0a6cacb7be453bfbfa68116580cfb9a4ce63fd76b1cd56514581fa727d12cfb7.png"
+      "https://archive.org/download/psvitaalive-world-pro-wrestling-d-vita-wpdb00001/shot_01.png",
+      "https://archive.org/download/psvitaalive-world-pro-wrestling-d-vita-wpdb00001/shot_02.png"
     ],
     "sn": "Orbit",
     "si": "gh:1508876488",
@@ -1550,7 +1550,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/TheFeltedMan/world-pro-wrestling-d-vita/releases/download/v1.0/FirePro_D_Vita.vpk",
+        "u": "https://archive.org/download/psvitaalive-world-pro-wrestling-d-vita-wpdb00001/world-pro-wrestling-d-vita%20v1.0.vpk",
         "rec": true
       }
     ]
