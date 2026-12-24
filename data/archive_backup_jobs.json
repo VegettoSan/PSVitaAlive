@@ -74,21 +74,6 @@
       "retry_uploads": 0,
       "last_checked_at": "2026-12-22T23:09:36+00:00"
     },
-    "project-zero": {
-      "version": "2.1.0",
-      "source_url": "https://github.com/Anezium/MikuPan-PSVita/releases/download/v2.1.0/Project-Zero-EU-25th.vpk",
-      "archive_identifier": "psvitaalive-project-zero",
-      "filename": "project-zero v2.1.0.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-24T00:59:17+00:00",
-      "size_bytes": 11596322,
-      "title_id": "PZEROEU01",
-      "sha256": "ac21b67f734307d89bd5567426b415cfdf8f1a3de0e9f295ed0a799a3a5801ec",
-      "md5": "240c70862a3c0ebb49937dbc00ba10ee",
-      "reconcile_checks": 0,
-      "retry_uploads": 0,
-      "last_checked_at": "2026-12-24T01:00:29+00:00"
-    },
     "coverflow-vita": {
       "version": "1.12",
       "source_url": "https://github.com/Swaggheavyy/CoverFlowVita/releases/download/v1.12/CoverFlowVita.vpk",
@@ -392,7 +377,7 @@
       "version": "0.3.0",
       "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
       "queued_at": "2026-12-15T17:26:02+00:00",
-      "last_deferred_at": "2026-12-24T05:57:59+00:00",
+      "last_deferred_at": "2026-12-24T06:02:28+00:00",
       "last_status": "WAITING_SOURCE"
     }
   ]
