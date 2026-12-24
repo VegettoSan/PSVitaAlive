@@ -74,23 +74,6 @@
       "retry_uploads": 0,
       "last_checked_at": "2026-12-22T23:09:36+00:00"
     },
-    "coverflow-vita": {
-      "version": "1.12",
-      "source_url": "https://github.com/Swaggheavyy/CoverFlowVita/releases/download/v1.12/CoverFlowVita.vpk",
-      "archive_identifier": "psvitaalive-coverflow-vita-cfvita001",
-      "filename": "coverflow-vita v1.12.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-24T01:00:40+00:00",
-      "size_bytes": 35522615,
-      "title_id": "CFVITA001",
-      "sha256": "d3a313325e73fd870ada7f1e501205ba87e42b2e9479709e59080a6a05597423",
-      "md5": "4c0b6f7400c82ea935822425783fa479",
-      "reconcile_checks": 3,
-      "retry_uploads": 0,
-      "last_checked_at": "2026-12-24T16:07:34+00:00",
-      "recovery_status": "RETRY_READY",
-      "recovery_detail": "Manifest and public URL still absent after spaced checks; identical source bytes may be retried in a later upload slot"
-    },
     "vita-dot-hack-imoq": {
       "version": "0.1.3",
       "source_url": "https://github.com/Palidino/vita-dot-hack-imoq/releases/download/v0.1.3/dothack-imoq.vpk",
@@ -386,6 +369,28 @@
         "checks": 0,
         "superseded_at": "2026-12-22T04:20:51+00:00",
         "superseded_by": "0.1.0"
+      }
+    },
+    "coverflow-vita": {
+      "coverflow-vita v1.12.vpk": {
+        "version": "1.12",
+        "source_url": "https://github.com/Swaggheavyy/CoverFlowVita/releases/download/v1.12/CoverFlowVita.vpk",
+        "archive_identifier": "psvitaalive-coverflow-vita-cfvita001",
+        "filename": "coverflow-vita v1.12.vpk",
+        "status": "TRANSFER_PREPARED",
+        "created_at": "2026-12-24T01:00:40+00:00",
+        "size_bytes": 35522615,
+        "title_id": "CFVITA001",
+        "sha256": "d3a313325e73fd870ada7f1e501205ba87e42b2e9479709e59080a6a05597423",
+        "md5": "4c0b6f7400c82ea935822425783fa479",
+        "reconcile_checks": 3,
+        "retry_uploads": 0,
+        "last_checked_at": "2026-12-24T16:07:34+00:00",
+        "recovery_status": "SUPERSEDED_ABANDONED",
+        "recovery_detail": "Superseded by a newer current version; no historical retry",
+        "checks": 0,
+        "superseded_at": "2026-12-24T18:52:43+00:00",
+        "superseded_by": "1.25"
       }
     }
   },
