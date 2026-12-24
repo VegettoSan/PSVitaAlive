@@ -37,18 +37,6 @@
       },
       "created_at": "2026-12-16T22:40:22+00:00"
     },
-    "97d6f17645f428ed8ddba2bf788c34945dd1517cb3fb39474d06ac5b239511d7": {
-      "app_id": "superchix-76",
-      "identifier": "psvitaalive-superchix-76-schix0076",
-      "filename": "media_ef1f6753d7702b814ecc27a96f2c1fad39ed3bf4b6393a11d0e843d06d40a5a8.png",
-      "source_url": "https://raw.githubusercontent.com/mctery/superchix76-vita/main/psvitaalive/media/san-francisco.png",
-      "info": {
-        "size": 248701,
-        "md5": "0042f419f1229e8cec9b008789cacc83",
-        "sha256": "ef1f6753d7702b814ecc27a96f2c1fad39ed3bf4b6393a11d0e843d06d40a5a8"
-      },
-      "created_at": "2026-12-23T23:41:56+00:00"
-    },
     "bf2bd5550a1a38d23e55dc4ef0bb5a042dc6ad6c9c0e75c617d04b87f60a98ef": {
       "app_id": "retrovault-vita",
       "identifier": "psvitaalive-retrovault-vita",
@@ -374,6 +362,14 @@
       "source_url": "https://raw.githubusercontent.com/mctery/superchix76-vita/main/psvitaalive/media/icon0.png",
       "sha256": "ec0e2d384605dd824adbd264a03edb04a761edc7a27d4a1ac7fce454206d6aaa",
       "completed_at": "2026-12-23T23:50:09+00:00"
+    },
+    "97d6f17645f428ed8ddba2bf788c34945dd1517cb3fb39474d06ac5b239511d7": {
+      "app_id": "superchix-76",
+      "identifier": "psvitaalive-superchix-76-schix0076",
+      "filename": "media_ef1f6753d7702b814ecc27a96f2c1fad39ed3bf4b6393a11d0e843d06d40a5a8.png",
+      "source_url": "https://raw.githubusercontent.com/mctery/superchix76-vita/main/psvitaalive/media/san-francisco.png",
+      "sha256": "ef1f6753d7702b814ecc27a96f2c1fad39ed3bf4b6393a11d0e843d06d40a5a8",
+      "completed_at": "2026-12-24T10:25:06+00:00"
     }
   }
 }
