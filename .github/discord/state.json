@@ -1473,6 +1473,9 @@
     "FNAFSCN01": {
       "version": "1.0.9"
     },
+    "FNAFW0001": {
+      "version": "1.0.1"
+    },
     "FNAFW0RLD": {
       "version": "v.1.0"
     },
@@ -4106,6 +4109,9 @@
     },
     "SSSP00001": {
       "version": "1.1.34"
+    },
+    "SSXT00001": {
+      "version": "0.9.0"
     },
     "SSXV00001": {
       "version": "1.1.1"
