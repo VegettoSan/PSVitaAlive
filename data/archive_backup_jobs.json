@@ -105,6 +105,20 @@
       "reconcile_checks": 0,
       "retry_uploads": 0,
       "last_checked_at": "2026-12-24T07:58:55+00:00"
+    },
+    "punisher-vita": {
+      "version": "0.7.0",
+      "source_url": "https://github.com/HenryKun55/punisher-vita/releases/download/v0.7.0/punisher.vpk",
+      "archive_identifier": "psvitaalive-punisher-vita-punr00001",
+      "filename": "punisher-vita v0.7.0.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-24T08:48:43+00:00",
+      "size_bytes": 11141198,
+      "title_id": "PUNR00001",
+      "sha256": "a8cdc3ff58298974c34ef43654cd2cc85978930e2c002b9138cbd394652a38ad",
+      "md5": "6008ffc50af44417c2a429b69ba8c0cc",
+      "reconcile_checks": 0,
+      "retry_uploads": 0
     }
   },
   "superseded": {
@@ -374,14 +388,6 @@
   },
   "deferred": [
     {
-      "app_id": "vitatrophy",
-      "version": "0.3.0",
-      "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
-      "queued_at": "2026-12-15T17:26:02+00:00",
-      "last_deferred_at": "2026-12-24T07:58:55+00:00",
-      "last_status": "BATCH_INTERRUPTED"
-    },
-    {
       "app_id": "coverflow-vita",
       "version": "1.12",
       "source_url": "https://github.com/Swaggheavyy/CoverFlowVita/releases/download/v1.12/CoverFlowVita.vpk",
@@ -420,6 +426,14 @@
       "queued_at": "2026-12-24T07:58:55+00:00",
       "last_deferred_at": "2026-12-24T07:58:55+00:00",
       "last_status": "BATCH_INTERRUPTED"
+    },
+    {
+      "app_id": "vitatrophy",
+      "version": "0.3.0",
+      "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
+      "queued_at": "2026-12-15T17:26:02+00:00",
+      "last_deferred_at": "2026-12-24T08:48:42+00:00",
+      "last_status": "WAITING_SOURCE"
     }
   ]
 }
