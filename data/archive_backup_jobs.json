@@ -122,20 +122,6 @@
       "reconcile_checks": 0,
       "retry_uploads": 0,
       "last_checked_at": "2026-12-24T16:02:52+00:00"
-    },
-    "drl-jupiter-hell-classic": {
-      "version": "1.2.0",
-      "source_url": "https://github.com/xob0t/drl-vita/releases/download/v1.2.0/jhcvita.vpk",
-      "archive_identifier": "psvitaalive-drl-jupiter-hell-classic",
-      "filename": "drl-jupiter-hell-classic v1.2.0.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-24T18:45:52+00:00",
-      "size_bytes": 5554954,
-      "title_id": "JHCV00001",
-      "sha256": "ec30a1be49ad182d38942d4012d8d7c2b5cad6ebba46f5a6f9ef729c8d3bef5c",
-      "md5": "c9187886541aebf7cd7fc30dabaed3ff",
-      "reconcile_checks": 0,
-      "retry_uploads": 0
     }
   },
   "superseded": {
