@@ -1,0 +1,56 @@
+{
+  "app_id": "bugpanic-vita",
+  "identifier": "psvitaalive-bugpanic-vita-bugp00004",
+  "source_url": "https://github.com/nahucirujano/bugpanic-vita/releases/download/v1.0/MushihimesamaBugPanic_1.0.vpk",
+  "files": {
+    "bugpanic-vita v1.0.vpk": {
+      "size": 10972953,
+      "md5": "49cd10ff0c1948aa7a64822265b1519b",
+      "sha256": "ae9d792a564d43e967fd138733c2261b6ac5c734f75a0ec3a8a05a7dba59731a"
+    },
+    "icon0.png": {
+      "size": 11269,
+      "md5": "74a72feafae390d44a1b8895d188d6f5",
+      "sha256": "17401882adb9d8b3ad831f248faee1d2674a78fc54be78076f9baab3ef2c365d"
+    },
+    "shot_01.png": {
+      "size": 108325,
+      "md5": "22115cc7343c3c6ce733aab0dd8b634b",
+      "sha256": "012b83683f281983bd24909731b956ea1068dfe7d098e04c088b5fa32df17fd5"
+    },
+    "shot_02.png": {
+      "size": 257165,
+      "md5": "221a4f0f69a7dd36e7db84fd5788594d",
+      "sha256": "9c93cb64804a5e31fbf92851a86ad737134f6c6154190a35ef5c852af0af7fee"
+    },
+    "SOURCES.txt": {
+      "size": 860,
+      "md5": "61109ffbf45b44acfedd1534d14d0656",
+      "sha256": "44e43269e42c67a8cd385e846e57234d5ad47b9f00d065c818fe22c244b30189"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bugpanic-vita/17401882adb9d8b3ad831f248faee1d2674a78fc54be78076f9baab3ef2c365d.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bugpanic-vita/012b83683f281983bd24909731b956ea1068dfe7d098e04c088b5fa32df17fd5.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bugpanic-vita/9c93cb64804a5e31fbf92851a86ad737134f6c6154190a35ef5c852af0af7fee.png": "shot_02.png"
+  },
+  "attempted": [
+    "bugpanic-vita v1.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-24T01:36:18+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "BUGP00004",
+    "name": "Mushihimesama Bug Panic",
+    "search_title": "Mushihimesama Bug Panic",
+    "version": "1.0",
+    "repo": "nahucirujano/bugpanic-vita",
+    "tag": "v1.0",
+    "asset": "MushihimesamaBugPanic_1.0.vpk",
+    "url": "https://github.com/nahucirujano/bugpanic-vita/releases/download/v1.0/MushihimesamaBugPanic_1.0.vpk",
+    "size": 10972953,
+    "sha256": "ae9d792a564d43e967fd138733c2261b6ac5c734f75a0ec3a8a05a7dba59731a",
+    "creator": "nahucirujano"
+  }
+}
