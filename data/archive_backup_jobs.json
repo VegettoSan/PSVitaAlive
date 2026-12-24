@@ -105,6 +105,20 @@
       "reconcile_checks": 0,
       "retry_uploads": 0,
       "last_checked_at": "2026-12-24T16:02:52+00:00"
+    },
+    "coverflow-vita": {
+      "version": "1.25",
+      "source_url": "https://github.com/Swaggheavyy/CoverFlowVita/releases/download/v1.25/CoverFlowVita.vpk",
+      "archive_identifier": "psvitaalive-coverflow-vita-cfvita001",
+      "filename": "coverflow-vita v1.25.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-24T18:52:44+00:00",
+      "size_bytes": 35967894,
+      "title_id": "CFVITA001",
+      "sha256": "784f2df558fa8ea51a5e481dc4e7c5bb9f715cbe225e7f4eca2eea3bd51070b2",
+      "md5": "9052d3e5770cf26ec2cc9abcb51bd5cf",
+      "reconcile_checks": 0,
+      "retry_uploads": 0
     }
   },
   "superseded": {
