@@ -372,14 +372,6 @@
   },
   "deferred": [
     {
-      "app_id": "umd-player",
-      "version": "1.3.1",
-      "source_url": "https://github.com/xesf/umd-player/releases/download/v1.3.1/umdplayer-v1.3.1.vpk",
-      "queued_at": "2026-12-24T00:59:07+00:00",
-      "last_deferred_at": "2026-12-24T00:59:07+00:00",
-      "last_status": "VERIFYING"
-    },
-    {
       "app_id": "project-zero",
       "version": "2.1.0",
       "source_url": "https://github.com/Anezium/MikuPan-PSVita/releases/download/v2.1.0/Project-Zero-EU-25th.vpk",
