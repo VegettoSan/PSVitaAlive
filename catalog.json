@@ -95,7 +95,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/HenryKun55/punisher-vita/releases/download/v0.7.0/punisher.vpk",
+        "u": "https://archive.org/download/psvitaalive-punisher-vita-punr00001/punisher-vita%20v0.7.0.vpk",
         "rec": true
       }
     ]
@@ -1266,9 +1266,9 @@
     "v": "1.0.4",
     "vd": "2026-12-23",
     "sz": 1172967,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/supercow-vita/ae905bdbc37318a3995ff215ac2d26b26cc2078ac540a563fa9c8be5725e429e.png",
+    "ic": "https://archive.org/download/psvitaalive-supercow-vita-spcw00001/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/supercow-vita/fafb1674c811eb64196377d119e7f105fe995705db55238235b05020f4885798.png"
+      "https://archive.org/download/psvitaalive-supercow-vita-spcw00001/shot_01.png"
     ],
     "sn": "Orbit",
     "si": "gh:1502051679",
@@ -1283,7 +1283,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Lukemcpe/supercow-vita/releases/download/1.0.4/Supercow.vpk",
+        "u": "https://archive.org/download/psvitaalive-supercow-vita-spcw00001/supercow-vita%20v1.0.4.vpk",
         "rec": true
       }
     ]
