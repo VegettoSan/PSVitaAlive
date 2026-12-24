@@ -35,7 +35,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/world-pro-wrestling-d-vita/0a6cacb7be453bfbfa68116580cfb9a4ce63fd76b1cd56514581fa727d12cfb7.png": "shot_02.png"
   },
   "attempted": [
-    "world-pro-wrestling-d-vita v1.0.vpk"
+    "world-pro-wrestling-d-vita v1.0.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-24T01:32:45+00:00",
