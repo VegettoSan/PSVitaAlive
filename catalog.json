@@ -75,7 +75,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/noxgp/fnaf3_ps_vita/releases/download/v1.0.6/FNaF3_Vita_v1.0.6.vpk",
+        "u": "https://archive.org/download/psvitaalive-fnaf3-ps-vita/fnaf3-ps-vita%20v1.0.6.vpk",
         "rec": true
       },
       {
@@ -155,7 +155,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/danos-x5/NFSUG2_VITA/releases/download/v0.9.11/NFSU2VITA.vpk",
+        "u": "https://archive.org/download/NFSUG2_VITA/nfs-underground-2%20v0.9.11.vpk",
         "sz": 15415713,
         "rec": true
       },
@@ -4040,9 +4040,9 @@
     "v": "0.91",
     "vd": "2026-12-20",
     "sz": 17094088,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/metal-cleats-vita/42374a445fb05f74a7c8374c85b1abd54ddc2fbd304c69ad01225a5b6c402374.png",
+    "ic": "https://archive.org/download/psvitaalive-metal-cleats-vita-mclt00001/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/metal-cleats-vita/d5a4a8c194998f014159312bf270a48f0064a70259aaba42f12f2af9ce99fe49.png"
+      "https://archive.org/download/psvitaalive-metal-cleats-vita-mclt00001/shot_01.png"
     ],
     "sn": "Orbit",
     "si": "gh:1504373435",
@@ -4057,7 +4057,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Freshfrenz/metal-cleats-vita/releases/download/v0.91/metalcleats.vpk",
+        "u": "https://archive.org/download/psvitaalive-metal-cleats-vita-mclt00001/metal-cleats-vita%20v0.91.vpk",
         "rec": true
       }
     ]
