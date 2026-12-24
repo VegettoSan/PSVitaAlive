@@ -120,6 +120,20 @@
       "reconcile_checks": 0,
       "retry_uploads": 0,
       "last_checked_at": "2026-12-24T08:51:19+00:00"
+    },
+    "amiganexus": {
+      "version": "1.04",
+      "source_url": "https://github.com/theheroGAC/AmigaNexus/releases/download/1.04/AmigaNexus.vpk",
+      "archive_identifier": "psvitaalive-amiganexus-amgnxs001",
+      "filename": "amiganexus v1.04.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-24T10:19:39+00:00",
+      "size_bytes": 7523421,
+      "title_id": "AMGNXS001",
+      "sha256": "0fea988a84e54395abe4e318069022508e08d1c38e9ef34e254c739f01338b5a",
+      "md5": "ee1946419640249877fe4204cb0e4b23",
+      "reconcile_checks": 0,
+      "retry_uploads": 0
     }
   },
   "superseded": {
