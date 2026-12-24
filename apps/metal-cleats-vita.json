@@ -16,9 +16,9 @@
   "v": "0.91",
   "vd": "2026-12-20",
   "sz": 17094088,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/metal-cleats-vita/42374a445fb05f74a7c8374c85b1abd54ddc2fbd304c69ad01225a5b6c402374.png",
+  "ic": "https://archive.org/download/psvitaalive-metal-cleats-vita-mclt00001/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/metal-cleats-vita/d5a4a8c194998f014159312bf270a48f0064a70259aaba42f12f2af9ce99fe49.png"
+    "https://archive.org/download/psvitaalive-metal-cleats-vita-mclt00001/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:1504373435",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/Freshfrenz/metal-cleats-vita/releases/download/v0.91/metalcleats.vpk",
+      "u": "https://archive.org/download/psvitaalive-metal-cleats-vita-mclt00001/metal-cleats-vita%20v0.91.vpk",
       "rec": true
     }
   ]

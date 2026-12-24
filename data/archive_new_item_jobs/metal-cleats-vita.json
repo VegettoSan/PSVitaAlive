@@ -34,7 +34,7 @@
     "shot_01.png",
     "SOURCES.txt"
   ],
-  "status": "CREATING",
+  "status": "PUBLISHED_VERIFIED",
   "created_at": "2026-12-24T08:53:21+00:00",
   "source_spec": {
     "automatic": true,
@@ -49,5 +49,6 @@
     "size": 17094088,
     "sha256": "4ee1ece0c3cbc9bc80de09a46d6812ca2c89c1694df518adf67765f31faf3a9c",
     "creator": "Freshfrenz"
-  }
+  },
+  "completed_at": "2026-12-24T16:08:56+00:00"
 }
