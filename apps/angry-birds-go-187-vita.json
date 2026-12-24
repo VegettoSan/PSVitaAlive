@@ -1,0 +1,48 @@
+{
+  "id": "angry-birds-go-187-vita",
+  "tid": "ABGO00187",
+  "n": "Angry Birds Go! 1.8.7 Vita",
+  "d": "Port of the Android version of Angry Birds Go! 1.8.7 for PS Vita, with all six worlds, the game installs itself on first launch.",
+  "ld": "A native PS Vita port of the Android release of Angry Birds Go! 1.8.7, built with the so-loader technique: the loader runs the game's own ARM library (libABK.so) as an Android NativeActivity and translates what it needs to Vita equivalents (vitaGL graphics, OpenSL ES audio, FalsoJNI).\n\nThe VPK contains no game files. Build abgo187.apk on a PC from your own Angry Birds Go! 1.8.7 \"Full Assets\" APK and its OBB with tools/make_apk187.py (see the repository), copy it to ux0:data/abgo187/ and start the game: a built-in installer unpacks it with a progress bar, only the first time.\n\nFeatures: worlds 1 to 6, every world unlocks after chapter 1, touch screen plus physical buttons (cursor in menus, steering, abilities, slingshot and pause in races), coins count 1.5x, energy never runs out. Runs fully offline: online features are not available.",
+  "aids": [
+    "masturbeto"
+  ],
+  "cid": "ports",
+  "sids": [
+    "racing"
+  ],
+  "v": "1.0",
+  "vd": "2026-12-24",
+  "req": "- HENkaku / Enso\n- kubridge.skprx installed as a taiHEN plugin (*KERNEL)\n- libshacccg.suprx in ur0:data/ (e.g. ShaRKBR33D)\n- abgo187.apk built from your own Angry Birds Go! 1.8.7 APK and OBB, in ux0:data/abgo187/\n- About 1.5 GB free on ux0:",
+  "sz": 3457378,
+  "st": "Verified",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/Masturbeto/abgo-187-vita/releases/download/v1.0/AngryBirdsGo187.vpk",
+      "sz": 3457378,
+      "rec": true
+    },
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/Masturbeto/abgo-187-vita"
+    },
+    {
+      "t": "Game Files",
+      "n": "Angry Birds GO 1.8.7 Game Files (ZIP)",
+      "u": "https://drive.google.com/uc?export=download&id=1nfUXMfo63ihCgCrLQRo8kfoyM-tUtl5Y",
+      "sz": 437046477,
+      "xp": "ux0:data/",
+      "ips": [
+        "abgo187"
+      ]
+    }
+  ],
+  "ic": "https://github.com/Masturbeto/abgo-187-vita/releases/download/v1.0/icon0.png",
+  "ss": [
+    "https://raw.githubusercontent.com/Masturbeto/abgo-187-vita/main/sce_sys/livearea/contents/bg.png"
+  ],
+  "rp": "https://github.com/Masturbeto/abgo-187-vita/releases"
+}
