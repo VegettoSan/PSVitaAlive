@@ -85,9 +85,11 @@
       "title_id": "CFVITA001",
       "sha256": "d3a313325e73fd870ada7f1e501205ba87e42b2e9479709e59080a6a05597423",
       "md5": "4c0b6f7400c82ea935822425783fa479",
-      "reconcile_checks": 0,
+      "reconcile_checks": 1,
       "retry_uploads": 0,
-      "last_checked_at": "2026-12-24T01:00:47+00:00"
+      "last_checked_at": "2026-12-24T06:04:23+00:00",
+      "recovery_status": "VERIFYING",
+      "recovery_detail": "Archive.org VPK public download unavailable"
     }
   },
   "superseded": {
@@ -357,28 +359,20 @@
   },
   "deferred": [
     {
-      "app_id": "project-zero",
-      "version": "2.1.0",
-      "source_url": "https://github.com/Anezium/MikuPan-PSVita/releases/download/v2.1.0/Project-Zero-EU-25th.vpk",
-      "queued_at": "2026-12-24T01:00:29+00:00",
-      "last_deferred_at": "2026-12-24T01:00:29+00:00",
-      "last_status": "VERIFYING"
-    },
-    {
-      "app_id": "coverflow-vita",
-      "version": "1.12",
-      "source_url": "https://github.com/Swaggheavyy/CoverFlowVita/releases/download/v1.12/CoverFlowVita.vpk",
-      "queued_at": "2026-12-24T01:00:47+00:00",
-      "last_deferred_at": "2026-12-24T01:28:23+00:00",
-      "last_status": "VERIFYING"
-    },
-    {
       "app_id": "vitatrophy",
       "version": "0.3.0",
       "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
       "queued_at": "2026-12-15T17:26:02+00:00",
       "last_deferred_at": "2026-12-24T06:02:28+00:00",
       "last_status": "WAITING_SOURCE"
+    },
+    {
+      "app_id": "coverflow-vita",
+      "version": "1.12",
+      "source_url": "https://github.com/Swaggheavyy/CoverFlowVita/releases/download/v1.12/CoverFlowVita.vpk",
+      "queued_at": "2026-12-24T01:00:47+00:00",
+      "last_deferred_at": "2026-12-24T06:04:23+00:00",
+      "last_status": "VERIFYING"
     }
   ]
 }
