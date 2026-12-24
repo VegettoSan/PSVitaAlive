@@ -440,24 +440,16 @@
       "version": "2.0",
       "source_url": "https://github.com/maxxieheart/towers-rebuilt-vita/releases/download/v2.0/LOTR.vpk",
       "queued_at": "2026-12-23T20:19:20+00:00",
-      "last_deferred_at": "2026-12-24T01:00:47+00:00",
-      "last_status": "BATCH_INTERRUPTED"
+      "last_deferred_at": "2026-12-24T01:28:23+00:00",
+      "last_status": "VERIFYING"
     },
     {
       "app_id": "touhou12-3vita-hisoutensoku",
       "version": "0.3.6-beta",
       "source_url": "https://github.com/Botarguirix/Touhou123Vita/releases/download/v0.3.6-beta/Touhou123Vita-beta-0.3.6.vpk",
       "queued_at": "2026-12-23T20:27:02+00:00",
-      "last_deferred_at": "2026-12-24T01:00:47+00:00",
-      "last_status": "BATCH_INTERRUPTED"
-    },
-    {
-      "app_id": "vitatrophy",
-      "version": "0.3.0",
-      "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
-      "queued_at": "2026-12-15T17:26:02+00:00",
-      "last_deferred_at": "2026-12-24T01:00:47+00:00",
-      "last_status": "BATCH_INTERRUPTED"
+      "last_deferred_at": "2026-12-24T01:28:23+00:00",
+      "last_status": "VERIFYING"
     },
     {
       "app_id": "top-tennis-game-factory",
@@ -488,16 +480,16 @@
       "version": "1.12",
       "source_url": "https://github.com/Swaggheavyy/CoverFlowVita/releases/download/v1.12/CoverFlowVita.vpk",
       "queued_at": "2026-12-24T01:00:47+00:00",
-      "last_deferred_at": "2026-12-24T01:00:47+00:00",
-      "last_status": "UPLOAD_RESULT_UNCERTAIN"
+      "last_deferred_at": "2026-12-24T01:28:23+00:00",
+      "last_status": "VERIFYING"
     },
     {
-      "app_id": "fear-and-hunger",
-      "version": "0.8.5",
-      "source_url": "https://github.com/sweetpalma/fear-and-hunger-vita/releases/download/v0.8.5/funger.vpk",
-      "queued_at": "2026-12-24T01:00:47+00:00",
-      "last_deferred_at": "2026-12-24T01:00:47+00:00",
-      "last_status": "BATCH_INTERRUPTED"
+      "app_id": "vitatrophy",
+      "version": "0.3.0",
+      "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
+      "queued_at": "2026-12-15T17:26:02+00:00",
+      "last_deferred_at": "2026-12-24T01:28:15+00:00",
+      "last_status": "WAITING_SOURCE"
     }
   ]
 }
