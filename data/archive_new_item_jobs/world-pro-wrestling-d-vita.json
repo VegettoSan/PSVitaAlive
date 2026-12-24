@@ -1,0 +1,56 @@
+{
+  "app_id": "world-pro-wrestling-d-vita",
+  "identifier": "psvitaalive-world-pro-wrestling-d-vita-wpdb00001",
+  "source_url": "https://github.com/TheFeltedMan/world-pro-wrestling-d-vita/releases/download/v1.0/FirePro_D_Vita.vpk",
+  "files": {
+    "world-pro-wrestling-d-vita v1.0.vpk": {
+      "size": 8521796,
+      "md5": "79f7a911f23209ad4caaac03ce239962",
+      "sha256": "8a41fcb52c16b8e0298b3bb704e312382fc85a153bc91170bc1ea1e8c9eb3640"
+    },
+    "icon0.png": {
+      "size": 5269,
+      "md5": "f8f5b63407933fd619ffab5c5053002a",
+      "sha256": "79f40e8c29e99055587686fe94771e595b256b7e92f97d30091f32feda9ff3ea"
+    },
+    "shot_01.png": {
+      "size": 205784,
+      "md5": "cf1a5e739ede0c21ad1921e6e060c3ab",
+      "sha256": "5e664e959a18a814db680600a1b0bf6f4e64825dd59a6096861ac77e99dfd76a"
+    },
+    "shot_02.png": {
+      "size": 158663,
+      "md5": "91cdd3de0aa36d0249da84d793a94f34",
+      "sha256": "0a6cacb7be453bfbfa68116580cfb9a4ce63fd76b1cd56514581fa727d12cfb7"
+    },
+    "SOURCES.txt": {
+      "size": 924,
+      "md5": "966d8503eb646d21c99213337db49e9a",
+      "sha256": "3cd6125bf52345f67bdbe8bc01c2bb0f8e038f568c5024335cd70f00ba600468"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/world-pro-wrestling-d-vita/79f40e8c29e99055587686fe94771e595b256b7e92f97d30091f32feda9ff3ea.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/world-pro-wrestling-d-vita/5e664e959a18a814db680600a1b0bf6f4e64825dd59a6096861ac77e99dfd76a.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/world-pro-wrestling-d-vita/0a6cacb7be453bfbfa68116580cfb9a4ce63fd76b1cd56514581fa727d12cfb7.png": "shot_02.png"
+  },
+  "attempted": [
+    "world-pro-wrestling-d-vita v1.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-24T01:32:45+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "WPDB00001",
+    "name": "Fire Pro Wrestling D",
+    "search_title": "Fire Pro Wrestling D",
+    "version": "1.0",
+    "repo": "TheFeltedMan/world-pro-wrestling-d-vita",
+    "tag": "v1.0",
+    "asset": "FirePro_D_Vita.vpk",
+    "url": "https://github.com/TheFeltedMan/world-pro-wrestling-d-vita/releases/download/v1.0/FirePro_D_Vita.vpk",
+    "size": 8521796,
+    "sha256": "8a41fcb52c16b8e0298b3bb704e312382fc85a153bc91170bc1ea1e8c9eb3640",
+    "creator": "TheFeltedMan"
+  }
+}
