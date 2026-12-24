@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/supercow-vita/fafb1674c811eb64196377d119e7f105fe995705db55238235b05020f4885798.png": "shot_01.png"
   },
   "attempted": [
-    "supercow-vita v1.0.4.vpk"
+    "supercow-vita v1.0.4.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-24T01:29:53+00:00",
