@@ -48,6 +48,18 @@
         "sha256": "ef1f6753d7702b814ecc27a96f2c1fad39ed3bf4b6393a11d0e843d06d40a5a8"
       },
       "created_at": "2026-12-23T23:41:56+00:00"
+    },
+    "bf2bd5550a1a38d23e55dc4ef0bb5a042dc6ad6c9c0e75c617d04b87f60a98ef": {
+      "app_id": "retrovault-vita",
+      "identifier": "psvitaalive-retrovault-vita",
+      "filename": "media_362451a615a6edd96f71761b8a74fe4d9ac69876c4a17a6e08a0882f3cb6ceac.png",
+      "source_url": "https://raw.githubusercontent.com/Humpelfunftel/RetroVault-Vita/main/release-media/v2.18/12-game-library.png",
+      "info": {
+        "size": 1170728,
+        "md5": "01e133555aac7b4dbdca8a1cf4ae0b50",
+        "sha256": "362451a615a6edd96f71761b8a74fe4d9ac69876c4a17a6e08a0882f3cb6ceac"
+      },
+      "created_at": "2026-12-24T08:01:09+00:00"
     }
   },
   "completed": {
