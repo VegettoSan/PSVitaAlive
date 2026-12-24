@@ -1,5 +1,187 @@
 [
   {
+    "id": "nfs-underground-2",
+    "tid": "NFSU2VITA",
+    "n": "NFS Underground 2",
+    "d": "Need for Speed Underground 2 port for the PS VITA",
+    "ld": "A fan project that enables you to play your own PC copy of Need For Speed Underground 2 (Version 1.2) on your PS VITA.",
+    "aids": [
+      "danos-x5"
+    ],
+    "cid": "ports",
+    "sids": [
+      "racing",
+      "simulation",
+      "strategy",
+      "source-port"
+    ],
+    "v": "0.9.11",
+    "vd": "2026-12-24",
+    "req": "- PS Vita with HENkaku / Ensō and VitaShell\n- About 2.5 GB free on the memory card\n- CapUnlocker is recommended: it lets the port use the Vita's fourth CPU core.\n- PSVshell is optional but recommended in this playtest state: overclocking the CPU to 500 MHz with it increases performance.",
+    "sz": 15415713,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/danos-x5/NFSUG2_VITA/releases/download/v0.9.11/NFSU2VITA.vpk",
+        "sz": 15415713,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/NFSUG2_VITA/Game%20Files%20for%20PSVA.zip",
+        "sz": 2899102925,
+        "xp": "ux0:data/",
+        "ips": [
+          "NeedForSpeedUnderground2"
+        ]
+      },
+      {
+        "t": "Plugin",
+        "n": "CapUnlocker 1.4 (Recommended)",
+        "u": "https://archive.org/download/plugins-ps-vita/CapUnlocker.skprx",
+        "sz": 5837,
+        "xp": "ur0:tai/",
+        "sec": "*KERNEL",
+        "ln": "ur0:tai/CapUnlocker.skprx",
+        "rq": false
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/danos-x5/NFSUG2_VITA"
+      }
+    ],
+    "ic": "https://archive.org/download/NFSUG2_VITA/icon0.png",
+    "ss": [
+      "https://archive.org/download/NFSUG2_VITA/shot0.png"
+    ]
+  },
+  {
+    "id": "punisher-vita",
+    "tid": "PUNR00001",
+    "n": "The Punisher",
+    "d": "The Punisher (PC, 2005) native PS Vita port - releases (bring your own copy of the game)",
+    "ld": "The Punisher (PC, 2005) running natively on the PS Vita. No emulator.",
+    "aids": [
+      "henrykun55"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- No game files are included. You need your own copy of The Punisher for PC.\n- To install CapUnlocker, copy CapUnlocker.skprx to ur0:tai/, add this line under KERNEL in ur0:tai/config.txt and restart the Vita:\n- Copy your game folder (the PC installation, the folder that has pun.exe and dvd_pc) to ux0:data/punisher/pc/ over USB or FTP with VitaShell.",
+    "st": "Archive",
+    "v": "0.7.0",
+    "vd": "2026-12-24",
+    "sz": 11141198,
+    "ic": "https://archive.org/download/psvitaalive-punisher-vita-punr00001/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-punisher-vita-punr00001/shot_01.png",
+      "https://archive.org/download/psvitaalive-punisher-vita-punr00001/shot_02.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1502482790",
+    "su": "https://github.com/HenryKun55/punisher-vita",
+    "rp": "https://github.com/HenryKun55/punisher-vita/releases/tag/v0.3.1",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/HenryKun55/punisher-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/HenryKun55/punisher-vita/releases/download/v0.7.0/punisher.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "sheep-dog-n-wolf-revitalized",
+    "tid": "SDWR00001",
+    "n": "Sheep, Dog 'n' Wolf reVITAlized",
+    "d": "Unofficial PS Vita port of Sheep, Dog 'n' Wolf, built on Rewooled. No game data included: you need your own copy of the PC game.",
+    "ld": "Sheep, Dog 'n' Wolf reVITAlized** is an unofficial, non-commercial port of *Sheep, Dog 'n' Wolf* (*Sheep Raider*, 1999), the PC game, to the **PS Vita**.",
+    "aids": [
+      "maxxieheart"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- No game data is included. You need your own copy of the PC game. SheepD3D.vpk holds only the port's own program, its own bubble and LiveArea pictures (no game art) and a trophy pack with its own badges. SheepDogWolfVitaInstaller.exe holds only the installer's own code, two of the repository's tools, Python and one open font.\n- Make sure ur0:data/libshacccg.suprx is on the Vita.\n- No game data is in this repository. You need your own, legally owned copy of the PC game. The port reads all\n- levels, pictures, sounds, music and movies from your copy's files. Please don't ask for game files or open issues\n- its own badges: still no game data. You need your own copy of the PC game, copied to the Vita as the wiki's\n- Copy the sheepdogwolf folder it made into ux0:data/ on the Vita, and install SheepD3D.vpk with VitaShell.\n- You need to provide your own files from the original game version, this project does not include any assets",
+    "st": "Archive",
+    "v": "1.3",
+    "vd": "2026-12-24",
+    "sz": 2522590,
+    "ic": "https://archive.org/download/psvitaalive-sheep-dog-n-wolf-revitalized-sdwr00001/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-sheep-dog-n-wolf-revitalized-sdwr00001/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1504833794",
+    "su": "https://github.com/maxxieheart/Sheep-Dog-n-Wolf-reVITAlized",
+    "rp": "https://github.com/maxxieheart/Sheep-Dog-n-Wolf-reVITAlized/releases/tag/v1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/maxxieheart/Sheep-Dog-n-Wolf-reVITAlized"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/maxxieheart/Sheep-Dog-n-Wolf-reVITAlized/releases/download/v1.3/SheepD3D.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "vita-dot-hack-imoq",
+    "tid": "DHACK0003",
+    "n": "Infection",
+    "d": ".Hack IMOQ series ported to PS Vita",
+    "ld": "A native PlayStation Vita port of **.hack//Infection** (PS2, 2002), played from your own copy of the game.",
+    "aids": [
+      "palidino"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- libshacccg.suprx at ur0:data/libshacccg.suprx, which vitaGL needs to\n- Copy your disc image to ux0:data/dothack/infection.iso with VitaShell",
+    "st": "Archive",
+    "v": "0.1.3",
+    "vd": "2026-12-24",
+    "sz": 10054454,
+    "ic": "https://archive.org/download/psvitaalive-vita-dot-hack-imoq/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-vita-dot-hack-imoq/shot_01.png",
+      "https://archive.org/download/psvitaalive-vita-dot-hack-imoq/shot_02.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1488882206",
+    "su": "https://github.com/Palidino/vita-dot-hack-imoq",
+    "rp": "https://github.com/Palidino/vita-dot-hack-imoq/releases/tag/v0.0.2",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Palidino/vita-dot-hack-imoq"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Palidino/vita-dot-hack-imoq/releases/download/v0.1.3/dothack-imoq.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "age-of-empires-ii-the-conquerors",
     "tid": "AOE200002",
     "n": "Age of Empires II - The Conquerors",
@@ -815,47 +997,6 @@
     "su": "https://github.com/Anezium/MikuPan-PSVita",
     "rp": "https://github.com/Anezium/MikuPan-PSVita/releases/tag/v2.0.0",
     "cl": "v2.0.0 Stable (PZEROEU01, APP_VER=02.00): full MikuPan v1.0.0+ (5a11cd66) parity including flashlight starbursts/halos, ghost glow/trails/fade-out, depth focus, cutscene fade fixes, pond clipping, courtyard rope shadows, enlarged 16:9 mini map, and Original Title Screen option. Fixes Nights 2–4 out-of-bounds and pointer crashes (including Night 4 R023_IKESU and Magatoki animation release), repairs multi-slot EU photo album loading/saving with exported PNGs, and delivers hardware-verified locked 30 FPS at native 960 × 544 across all 5 chapters, rooms, and 20 Battle Mode stages (including the fixed Night 1 mirror). Includes optional Japanese voices/movies + Japanese game text (JapaneseText.bin in the updated data pack), runtime 3D resolution scaling, GPU YUV420p FMVs, gyro aiming, borderless ad0 LiveArea, and native PS Vita auto-updater."
-  },
-  {
-    "id": "punisher-vita",
-    "tid": "PUNR00001",
-    "n": "The Punisher",
-    "d": "The Punisher (PC, 2005) native PS Vita port - releases (bring your own copy of the game)",
-    "ld": "The Punisher (PC, 2005) running natively on the PS Vita. No emulator.",
-    "aids": [
-      "henrykun55"
-    ],
-    "cid": "ports",
-    "sids": [
-      "other"
-    ],
-    "req": "- No game files are included. You need your own copy of The Punisher for PC.\n- To install CapUnlocker, copy CapUnlocker.skprx to ur0:tai/, add this line under KERNEL in ur0:tai/config.txt and restart the Vita:\n- Copy your game folder (the PC installation, the folder that has pun.exe and dvd_pc) to ux0:data/punisher/pc/ over USB or FTP with VitaShell.",
-    "st": "Archive",
-    "v": "0.5.0",
-    "vd": "2026-12-23",
-    "sz": 11130522,
-    "ic": "https://archive.org/download/psvitaalive-punisher-vita-punr00001/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-punisher-vita-punr00001/shot_01.png",
-      "https://archive.org/download/psvitaalive-punisher-vita-punr00001/shot_02.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1502482790",
-    "su": "https://github.com/HenryKun55/punisher-vita",
-    "rp": "https://github.com/HenryKun55/punisher-vita/releases/tag/v0.3.1",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/HenryKun55/punisher-vita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-punisher-vita-punr00001/punisher-vita%20v0.5.0.vpk",
-        "rec": true
-      }
-    ]
   },
   {
     "id": "retrovault-vita",
@@ -2393,47 +2534,6 @@
     "rp": "https://github.com/zilla416/DDS2-port-releases/releases"
   },
   {
-    "id": "vita-dot-hack-imoq",
-    "tid": "DHACK0003",
-    "n": "Infection",
-    "d": ".Hack IMOQ series ported to PS Vita",
-    "ld": "A native PlayStation Vita port of **.hack//Infection** (PS2, 2002), played from your own copy of the game.",
-    "aids": [
-      "palidino"
-    ],
-    "cid": "ports",
-    "sids": [
-      "other"
-    ],
-    "req": "- libshacccg.suprx at ur0:data/libshacccg.suprx, which vitaGL needs to\n- Copy your disc image to ux0:data/dothack/infection.iso with VitaShell",
-    "st": "Archive",
-    "v": "0.1.0",
-    "vd": "2026-12-22",
-    "sz": 9873755,
-    "ic": "https://archive.org/download/psvitaalive-vita-dot-hack-imoq/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-vita-dot-hack-imoq/shot_01.png",
-      "https://archive.org/download/psvitaalive-vita-dot-hack-imoq/shot_02.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1488882206",
-    "su": "https://github.com/Palidino/vita-dot-hack-imoq",
-    "rp": "https://github.com/Palidino/vita-dot-hack-imoq/releases/tag/v0.0.2",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/Palidino/vita-dot-hack-imoq"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-vita-dot-hack-imoq/vita-dot-hack-imoq%20v0.1.0.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
     "id": "vita-gb-3d",
     "tid": "VTGB00001",
     "n": "Vita-GB-3D",
@@ -2972,66 +3072,6 @@
     "ic": "https://archive.org/download/nfsmw-vita/icon0.png",
     "ss": [
       "https://archive.org/download/nfsmw-vita/shot0.png"
-    ]
-  },
-  {
-    "id": "nfs-underground-2",
-    "tid": "NFSU2VITA",
-    "n": "NFS Underground 2",
-    "d": "Need for Speed Underground 2 port for the PS VITA",
-    "ld": "A fan project that enables you to play your own PC copy of Need For Speed Underground 2 (Version 1.2) on your PS VITA.",
-    "aids": [
-      "danos-x5"
-    ],
-    "cid": "ports",
-    "sids": [
-      "racing",
-      "simulation",
-      "strategy",
-      "source-port"
-    ],
-    "v": "0.9.10",
-    "vd": "2026-12-21",
-    "req": "- PS Vita with HENkaku / Ensō and VitaShell\n- About 2.5 GB free on the memory card\n- CapUnlocker is recommended: it lets the port use the Vita's fourth CPU core.\n- PSVshell is optional but recommended in this playtest state: overclocking the CPU to 500 MHz with it increases performance.",
-    "sz": 15402049,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/NFSUG2_VITA/nfs-underground-2%20v0.9.10.vpk",
-        "sz": 15402049,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/NFSUG2_VITA/Game%20Files%20for%20PSVA.zip",
-        "sz": 2899102925,
-        "xp": "ux0:data/",
-        "ips": [
-          "NeedForSpeedUnderground2"
-        ]
-      },
-      {
-        "t": "Plugin",
-        "n": "CapUnlocker 1.4 (Recommended)",
-        "u": "https://archive.org/download/plugins-ps-vita/CapUnlocker.skprx",
-        "sz": 5837,
-        "xp": "ur0:tai/",
-        "sec": "*KERNEL",
-        "ln": "ur0:tai/CapUnlocker.skprx",
-        "rq": false
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/danos-x5/NFSUG2_VITA"
-      }
-    ],
-    "ic": "https://archive.org/download/NFSUG2_VITA/icon0.png",
-    "ss": [
-      "https://archive.org/download/NFSUG2_VITA/shot0.png"
     ]
   },
   {
@@ -3967,46 +4007,6 @@
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-phantasy-star-zero/phantasy-star-zero%20v0.9.4.vpk",
         "sz": 4556506,
-        "rec": true
-      }
-    ]
-  },
-  {
-    "id": "sheep-dog-n-wolf-revitalized",
-    "tid": "SDWR00001",
-    "n": "Sheep, Dog 'n' Wolf reVITAlized",
-    "d": "Unofficial PS Vita port of Sheep, Dog 'n' Wolf, built on Rewooled. No game data included: you need your own copy of the PC game.",
-    "ld": "Sheep, Dog 'n' Wolf reVITAlized** is an unofficial, non-commercial port of *Sheep, Dog 'n' Wolf* (*Sheep Raider*, 1999), the PC game, to the **PS Vita**.",
-    "aids": [
-      "maxxieheart"
-    ],
-    "cid": "ports",
-    "sids": [
-      "other"
-    ],
-    "req": "- No game data is included. You need your own copy of the PC game. SheepD3D.vpk holds only the port's own program, its own bubble and LiveArea pictures (no game art) and a trophy pack with its own badges. SheepDogWolfVitaInstaller.exe holds only the installer's own code, two of the repository's tools, Python and one open font.\n- Make sure ur0:data/libshacccg.suprx is on the Vita.\n- No game data is in this repository. You need your own, legally owned copy of the PC game. The port reads all\n- levels, pictures, sounds, music and movies from your copy's files. Please don't ask for game files or open issues\n- its own badges: still no game data. You need your own copy of the PC game, copied to the Vita as the wiki's\n- Copy the sheepdogwolf folder it made into ux0:data/ on the Vita, and install SheepD3D.vpk with VitaShell.\n- You need to provide your own files from the original game version, this project does not include any assets",
-    "st": "Archive",
-    "v": "1.0",
-    "vd": "2026-12-20",
-    "sz": 2518646,
-    "ic": "https://archive.org/download/psvitaalive-sheep-dog-n-wolf-revitalized-sdwr00001/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-sheep-dog-n-wolf-revitalized-sdwr00001/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1504833794",
-    "su": "https://github.com/maxxieheart/Sheep-Dog-n-Wolf-reVITAlized",
-    "rp": "https://github.com/maxxieheart/Sheep-Dog-n-Wolf-reVITAlized/releases/tag/v1.0",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/maxxieheart/Sheep-Dog-n-Wolf-reVITAlized"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-sheep-dog-n-wolf-revitalized-sdwr00001/sheep-dog-n-wolf-revitalized%20v1.0.vpk",
         "rec": true
       }
     ]
