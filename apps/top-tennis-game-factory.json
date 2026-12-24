@@ -13,9 +13,9 @@
   ],
   "req": "- You need a copy of the original game that you have the right to use. Original executables, graphics, sounds,\n- Original files directly: put your original TENNIS.EXE and TENNIS.DAT together in the game's data folder.\n- Install the VPK with VitaShell (HENkaku's \"unsafe homebrew\" mode must be enabled).\n- Copy your prepared TENNIS.DAT to ux0:data/TopTennis/. Alternatively copy both original files there.\n- Unofficial project, not affiliated with or approved by the original game's rightsholders. Use a copy you have the",
   "st": "Archive",
-  "v": "1.4",
-  "vd": "2026-10-04",
-  "sz": 752984,
+  "v": "1.5",
+  "vd": "2026-12-23",
+  "sz": 743528,
   "ic": "https://archive.org/download/psvitaalive-top-tennis-game-factory-topt00001/icon0.png",
   "ss": [
     "https://archive.org/download/psvitaalive-top-tennis-game-factory-topt00001/icon0.png"
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-top-tennis-game-factory-topt00001/top-tennis-game-factory%20v1.4.vpk",
+      "u": "https://github.com/figarocool/Top-Tennis-game-Factory/releases/download/v1.5/TopTennis.vpk",
       "rec": true
     }
   ]

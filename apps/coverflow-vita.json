@@ -12,17 +12,17 @@
     "launcher",
     "file-manager"
   ],
-  "v": "1.1",
-  "vd": "2026-12-21",
+  "v": "1.12",
+  "vd": "2026-12-23",
   "req": "A homebrew-enabled PS Vita or PS TV (HENkaku / Enso). Nothing else. Wi-Fi to download covers.",
-  "sz": 12821303,
+  "sz": 35522615,
   "st": "Verified",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-coverflow-vita-cfvita001/coverflow-vita%20v1.1.vpk",
-      "sz": 12821303,
+      "u": "https://github.com/Swaggheavyy/CoverFlowVita/releases/download/v1.12/CoverFlowVita.vpk",
+      "sz": 35522615,
       "rec": true
     },
     {
