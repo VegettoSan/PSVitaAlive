@@ -90,20 +90,6 @@
       "last_checked_at": "2026-12-24T06:04:23+00:00",
       "recovery_status": "VERIFYING",
       "recovery_detail": "Archive.org VPK public download unavailable"
-    },
-    "sheep-dog-n-wolf-revitalized": {
-      "version": "1.3",
-      "source_url": "https://github.com/maxxieheart/Sheep-Dog-n-Wolf-reVITAlized/releases/download/v1.3/SheepD3D.vpk",
-      "archive_identifier": "psvitaalive-sheep-dog-n-wolf-revitalized-sdwr00001",
-      "filename": "sheep-dog-n-wolf-revitalized v1.3.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-24T07:57:23+00:00",
-      "size_bytes": 2522590,
-      "title_id": "SDWR00001",
-      "sha256": "41faa52c3eb01ab7bebd9cca5ff28ba09ace52e99da296b8b5e49f027487a3a8",
-      "md5": "5e491db409dd34eaf6810a828d1fd660",
-      "reconcile_checks": 0,
-      "retry_uploads": 0
     }
   },
   "superseded": {
