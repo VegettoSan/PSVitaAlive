@@ -74,23 +74,6 @@
       "retry_uploads": 0,
       "last_checked_at": "2026-12-22T23:09:36+00:00"
     },
-    "touhou12-3vita-hisoutensoku": {
-      "version": "0.3.6-beta",
-      "source_url": "https://github.com/Botarguirix/Touhou123Vita/releases/download/v0.3.6-beta/Touhou123Vita-beta-0.3.6.vpk",
-      "archive_identifier": "touhou-12-3-vita",
-      "filename": "touhou12-3vita-hisoutensoku v0.3.6-beta.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-23T20:26:56+00:00",
-      "size_bytes": 26659456,
-      "title_id": "THSV12302",
-      "sha256": "3a7c37046d27cb6dfb0534bc9a2597d60943383d84169b1b4f89602dcc62f3a8",
-      "md5": "19ff95ee30826a9eaf04d717968d7b8e",
-      "reconcile_checks": 1,
-      "retry_uploads": 0,
-      "last_checked_at": "2026-12-23T23:36:47+00:00",
-      "recovery_status": "VERIFYING",
-      "recovery_detail": "Archive.org VPK public download unavailable"
-    },
     "top-tennis-game-factory": {
       "version": "1.5",
       "source_url": "https://github.com/figarocool/Top-Tennis-game-Factory/releases/download/v1.5/TopTennis.vpk",
@@ -418,14 +401,6 @@
     }
   },
   "deferred": [
-    {
-      "app_id": "towers-rebuilt-vita",
-      "version": "2.0",
-      "source_url": "https://github.com/maxxieheart/towers-rebuilt-vita/releases/download/v2.0/LOTR.vpk",
-      "queued_at": "2026-12-23T20:19:20+00:00",
-      "last_deferred_at": "2026-12-24T01:28:23+00:00",
-      "last_status": "VERIFYING"
-    },
     {
       "app_id": "touhou12-3vita-hisoutensoku",
       "version": "0.3.6-beta",
