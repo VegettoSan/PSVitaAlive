@@ -13,9 +13,9 @@
   ],
   "req": "- Settings > Game > Online update. No game data is published here: the game needs your own",
   "st": "Archive",
-  "v": "0.16",
-  "vd": "2026-12-18",
-  "sz": 4022087,
+  "v": "0.17",
+  "vd": "2026-12-24",
+  "sz": 4194603,
   "ic": "https://archive.org/download/psvitaalive-kinghts-and-merchants-psvita-kamr00001/icon0.png",
   "ss": [
     "https://archive.org/download/psvitaalive-kinghts-and-merchants-psvita-kamr00001/shot_01.png"
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-kinghts-and-merchants-psvita-kamr00001/kinghts-and-merchants-psvita%20v0.16.vpk",
+      "u": "https://github.com/podlezlpetzr/Kinghts-and-Merchants-PSVita/releases/download/v0.17/kam_vita.vpk",
       "rec": true
     }
   ]
