@@ -120,6 +120,20 @@
       "reconcile_checks": 0,
       "retry_uploads": 0,
       "last_checked_at": "2026-12-24T08:51:19+00:00"
+    },
+    "kinghts-and-merchants-psvita": {
+      "version": "0.17",
+      "source_url": "https://github.com/podlezlpetzr/Kinghts-and-Merchants-PSVita/releases/download/v0.17/kam_vita.vpk",
+      "archive_identifier": "psvitaalive-kinghts-and-merchants-psvita-kamr00001",
+      "filename": "kinghts-and-merchants-psvita v0.17.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-24T16:01:22+00:00",
+      "size_bytes": 4194603,
+      "title_id": "KAMR00001",
+      "sha256": "6a5b9ad197420265cd809c96f9de071439f7410c22af6dfc4a70eded5e95c7da",
+      "md5": "44b73b7db38917c867187614076519b4",
+      "reconcile_checks": 0,
+      "retry_uploads": 0
     }
   },
   "superseded": {
