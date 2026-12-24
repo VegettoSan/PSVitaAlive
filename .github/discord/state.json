@@ -772,7 +772,7 @@
       "version": "v.1.35"
     },
     "CFVITA001": {
-      "version": "1.12"
+      "version": "1.25"
     },
     "CGEN00001": {
       "version": "v.3.0.9-vita.2"
@@ -1414,7 +1414,7 @@
       "version": "v.1.0.0"
     },
     "FJNS00001": {
-      "version": "0.6.1"
+      "version": "0.7.0"
     },
     "FLAPPY001": {
       "version": "v1.21"
@@ -2029,7 +2029,7 @@
       "version": "v.0.8"
     },
     "JHCV00001": {
-      "version": "1.1.0"
+      "version": "1.2.0"
     },
     "JILLEX001": {
       "version": "1.04"
@@ -3343,7 +3343,7 @@
       "version": "v.1.0.1"
     },
     "PUNR00001": {
-      "version": "0.7.0"
+      "version": "0.7.1"
     },
     "PVZ2VITA1": {
       "version": "v1.1-rc29"
