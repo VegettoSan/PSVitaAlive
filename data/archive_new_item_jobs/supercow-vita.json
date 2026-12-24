@@ -1,0 +1,50 @@
+{
+  "app_id": "supercow-vita",
+  "identifier": "psvitaalive-supercow-vita-spcw00001",
+  "source_url": "https://github.com/Lukemcpe/supercow-vita/releases/download/1.0.4/Supercow.vpk",
+  "files": {
+    "supercow-vita v1.0.4.vpk": {
+      "size": 1172967,
+      "md5": "dee45f3e01d699e60437cd5e00260da4",
+      "sha256": "8adf701cf9e58d6d3c9888399204dd017d25d69ddc872f5a159c8d72a3553497"
+    },
+    "icon0.png": {
+      "size": 8561,
+      "md5": "27f45f006d2cafe8bb805f9eafc6f567",
+      "sha256": "ae905bdbc37318a3995ff215ac2d26b26cc2078ac540a563fa9c8be5725e429e"
+    },
+    "shot_01.png": {
+      "size": 151700,
+      "md5": "6588b3b7ef62e563bb8e98a36ed7f0ab",
+      "sha256": "fafb1674c811eb64196377d119e7f105fe995705db55238235b05020f4885798"
+    },
+    "SOURCES.txt": {
+      "size": 646,
+      "md5": "62b3aa4a4ffd134423ec362995e9d460",
+      "sha256": "f046e161f235b729b160f0308d939e604f1b0d8de8746749c063b070ef901a5b"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/supercow-vita/ae905bdbc37318a3995ff215ac2d26b26cc2078ac540a563fa9c8be5725e429e.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/supercow-vita/fafb1674c811eb64196377d119e7f105fe995705db55238235b05020f4885798.png": "shot_01.png"
+  },
+  "attempted": [
+    "supercow-vita v1.0.4.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-24T01:29:53+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "SPCW00001",
+    "name": "Supercow",
+    "search_title": "Supercow",
+    "version": "1.0.4",
+    "repo": "Lukemcpe/supercow-vita",
+    "tag": "1.0.4",
+    "asset": "Supercow.vpk",
+    "url": "https://github.com/Lukemcpe/supercow-vita/releases/download/1.0.4/Supercow.vpk",
+    "size": 1172967,
+    "sha256": "8adf701cf9e58d6d3c9888399204dd017d25d69ddc872f5a159c8d72a3553497",
+    "creator": "LukeMCPE"
+  }
+}
