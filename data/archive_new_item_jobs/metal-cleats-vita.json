@@ -30,7 +30,8 @@
   },
   "attempted": [
     "metal-cleats-vita v0.91.vpk",
-    "icon0.png"
+    "icon0.png",
+    "shot_01.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-24T08:53:21+00:00",
