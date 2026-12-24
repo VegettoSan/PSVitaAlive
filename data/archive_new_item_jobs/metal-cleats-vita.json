@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/metal-cleats-vita/d5a4a8c194998f014159312bf270a48f0064a70259aaba42f12f2af9ce99fe49.png": "shot_01.png"
   },
   "attempted": [
-    "metal-cleats-vita v0.91.vpk"
+    "metal-cleats-vita v0.91.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-24T08:53:21+00:00",
