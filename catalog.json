@@ -41,6 +41,135 @@
     ]
   },
   {
+    "id": "coverflow-vita",
+    "tid": "CFVITA001",
+    "n": "CoverFlow Vita",
+    "d": "Your whole PS Vita library as real 3D cases, in one app. New: Flow Park, a game of its own with a story, boss fights and mini games.",
+    "ld": "CoverFlow Vita turns your library into real 3D cases: PS Vita, PSP, PS1, DS, 3DS, Game Boy, N64, SNES and around 100 consoles and computers, each in the case it came in. Covers are downloaded right on your Vita.\n\nNEW: FLOW PARK\nThere's a whole game in your launcher now. Make your own character, live on an island, find out who tore it away from Flow State, and fight five bosses. Jet skis, golf, table tennis, arm wrestling, an arcade, two arenas, an old mine, and secrets to find.\n\nALSO NEW\n- Two skins that change everything: Overworld and Desktop 98\n- Emulator Store: emulators, plugins and free homebrew games, installed for you\n- Your own covers, and rename any game\n- Flow Store: optional skins, flow styles, intros and music\n- An optional account that keeps your things\n\nAND\n- Launcher Mode replaces the LiveArea: games start straight from CoverFlow Vita, the PS button brings you back\n- Web browser, file manager with VPK installs and FTP, music, a quick menu on the PS button\n- Twelve flow styles, 21 languages, 60 fps\n\nOnce a week the app sends a few anonymous counts (no names, no accounts, not which games). Settings > System > Share Statistics turns it off.\n\nFree forever. Made by SwaggHeavyy.",
+    "aids": [
+      "swaggheavyy"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "launcher",
+      "file-manager"
+    ],
+    "v": "1.25",
+    "vd": "2026-12-24",
+    "req": "A homebrew-enabled PS Vita or PS TV (HENkaku / Enso). Nothing else. Wi-Fi to download covers.",
+    "sz": 35967894,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Swaggheavyy/CoverFlowVita/releases/download/v1.25/CoverFlowVita.vpk",
+        "sz": 35967894,
+        "rec": true
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Swaggheavyy/CoverFlowVita"
+      },
+      {
+        "t": "Issues",
+        "n": "Bug Reports",
+        "u": "https://github.com/Swaggheavyy/CoverFlowVita/issues"
+      }
+    ],
+    "ic": "https://archive.org/download/psvitaalive-coverflow-vita-cfvita001/icon0.png",
+    "ss": [
+      "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/v1.11-coverflow.png",
+      "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/v1.11-skins.png",
+      "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/v1.11-flow-park-boss.png",
+      "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/v1.11-character.png"
+    ],
+    "sn": "GitHub",
+    "su": "https://github.com/Swaggheavyy/CoverFlowVita",
+    "rp": "https://github.com/Swaggheavyy/CoverFlowVita/releases/tag/v1.0",
+    "cl": "1.12: small bug fix. RetroArch's folder names are recognised (zipped games too), and a game's case follows the category you choose. 1.11, just before it, was the big one: Flow Park, an island for your own character with a story, five bosses, mini games and two arenas; the skins Overworld and Desktop 98; the Emulator Store and the Flow Store; around 100 consoles and computers; your own covers; rename games; accounts; better cover finding; all sounds and music mixed anew."
+  },
+  {
+    "id": "drl-jupiter-hell-classic",
+    "tid": "JHCV00001",
+    "n": "DRL / Jupiter Hell Classic",
+    "d": "Two turn-based roguelikes in one PS Vita port.",
+    "ld": "PS Vita port by xob0t. The same VPK supports DRL and Jupiter Hell Classic and offers a module selector when both are installed.",
+    "aids": [
+      "xob0t"
+    ],
+    "cid": "ports",
+    "sids": [
+      "roguelike",
+      "rpg"
+    ],
+    "req": "- Install the VPK with VitaShell and make sure ur0:data/libshacccg.suprx is installed.\n- Copy data from DRL 0.10.12c or your Steam installation of Jupiter Hell Classic 0.14c (0.14D demo also supported) into ux0:data/jhc/. Game data is not included.",
+    "st": "Verified",
+    "v": "1.2.0",
+    "vd": "2026-12-24",
+    "sz": 5554954,
+    "ic": "https://archive.org/download/psvitaalive-drl-jupiter-hell-classic/icon0.png",
+    "su": "https://github.com/xob0t/drl-vita",
+    "rp": "https://github.com/xob0t/drl-vita/releases/tag/v1.1.0",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/xob0t/drl-vita/releases/download/v1.2.0/jhcvita.vpk",
+        "sz": 5554954,
+        "rec": true
+      }
+    ],
+    "ss": [
+      "https://archive.org/download/psvitaalive-drl-jupiter-hell-classic/media_3ce37d1807b19ad45fa066977e4a710f3ef216b199adb20cb335273106b9452e.jpg"
+    ]
+  },
+  {
+    "id": "fjones",
+    "tid": "FJNS00001",
+    "n": "Frankie Jones 3D",
+    "d": "Frankie Jones 3D",
+    "ld": "Frankie Jones 3D** is a first-person 3D game in 320x200 and 256 colors for MS-DOS, Windows, Linux (x86-64 and ARM64), macOS, FreeBSD, the web browser, Android, and the PSP, PS Vita and Nintendo 3DS, with a Doom-style BSP software renderer. The target machine is a 486DX with 8 MB of RAM and VLB graphics. In the code, files and executables it goes by the short name `fjones` (`FJONES.EXE` on DOS).",
+    "aids": [
+      "axelei"
+    ],
+    "cid": "networking",
+    "sids": [
+      "web-browser"
+    ],
+    "req": "- On the 3DS, sound needs the console's DSP firmware in sdmc:/3ds/dspfirm.cdc: without",
+    "st": "Archive",
+    "v": "0.7.0",
+    "vd": "2026-12-24",
+    "sz": 17056309,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fjones/c71856eb79d28a3af74747ec842e7d5530e42de6943fe221db0f2926cdd73007.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fjones/66528789d0b4b557c7f96c60e77fb8010e2faafa8c37e00f96a4343baae1d836.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fjones/b747c5113228a1cdce9f8bbdd5eeaa14ec9e4d92b5b162c806e373fe172749ce.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fjones/1d027c916feb3177525f743fd1986f429cbb3edffbcdd94a898a97d597e283cb.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fjones/ceb93604afa1ab1590242309e52fa62d4093f5ec09df7f89fa115bc4f734ef26.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fjones/9798c5b736c145264c693623b6835f58a129af105dc8561b6d376be7d59b3e44.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1485585661",
+    "su": "https://github.com/axelei/fjones",
+    "rp": "https://github.com/axelei/fjones/releases/tag/0.4.1",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/axelei/fjones"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/axelei/fjones/releases/download/0.7.0/fjones-0.7.0-vita.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "fnaf3-ps-vita",
     "tid": "FNAF30003",
     "n": "Five Nights at Freddy's 3",
@@ -205,9 +334,9 @@
     ],
     "req": "- No game files are included. You need your own copy of The Punisher for PC.\n- To install CapUnlocker, copy CapUnlocker.skprx to ur0:tai/, add this line under KERNEL in ur0:tai/config.txt and restart the Vita:\n- Copy your game folder (the PC installation, the folder that has pun.exe and dvd_pc) to ux0:data/punisher/pc/ over USB or FTP with VitaShell.",
     "st": "Archive",
-    "v": "0.7.0",
+    "v": "0.7.1",
     "vd": "2026-12-24",
-    "sz": 11141198,
+    "sz": 11168766,
     "ic": "https://archive.org/download/psvitaalive-punisher-vita-punr00001/icon0.png",
     "ss": [
       "https://archive.org/download/psvitaalive-punisher-vita-punr00001/shot_01.png",
@@ -226,7 +355,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-punisher-vita-punr00001/punisher-vita%20v0.7.0.vpk",
+        "u": "https://github.com/HenryKun55/punisher-vita/releases/download/v0.7.1/punisher.vpk",
         "rec": true
       }
     ]
@@ -441,56 +570,6 @@
         "rec": true
       }
     ]
-  },
-  {
-    "id": "coverflow-vita",
-    "tid": "CFVITA001",
-    "n": "CoverFlow Vita",
-    "d": "Your whole PS Vita library as real 3D cases, in one app. New: Flow Park, a game of its own with a story, boss fights and mini games.",
-    "ld": "CoverFlow Vita turns your library into real 3D cases: PS Vita, PSP, PS1, DS, 3DS, Game Boy, N64, SNES and around 100 consoles and computers, each in the case it came in. Covers are downloaded right on your Vita.\n\nNEW: FLOW PARK\nThere's a whole game in your launcher now. Make your own character, live on an island, find out who tore it away from Flow State, and fight five bosses. Jet skis, golf, table tennis, arm wrestling, an arcade, two arenas, an old mine, and secrets to find.\n\nALSO NEW\n- Two skins that change everything: Overworld and Desktop 98\n- Emulator Store: emulators, plugins and free homebrew games, installed for you\n- Your own covers, and rename any game\n- Flow Store: optional skins, flow styles, intros and music\n- An optional account that keeps your things\n\nAND\n- Launcher Mode replaces the LiveArea: games start straight from CoverFlow Vita, the PS button brings you back\n- Web browser, file manager with VPK installs and FTP, music, a quick menu on the PS button\n- Twelve flow styles, 21 languages, 60 fps\n\nOnce a week the app sends a few anonymous counts (no names, no accounts, not which games). Settings > System > Share Statistics turns it off.\n\nFree forever. Made by SwaggHeavyy.",
-    "aids": [
-      "swaggheavyy"
-    ],
-    "cid": "utilities",
-    "sids": [
-      "launcher",
-      "file-manager"
-    ],
-    "v": "1.12",
-    "vd": "2026-12-23",
-    "req": "A homebrew-enabled PS Vita or PS TV (HENkaku / Enso). Nothing else. Wi-Fi to download covers.",
-    "sz": 35522615,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://github.com/Swaggheavyy/CoverFlowVita/releases/download/v1.12/CoverFlowVita.vpk",
-        "sz": 35522615,
-        "rec": true
-      },
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/Swaggheavyy/CoverFlowVita"
-      },
-      {
-        "t": "Issues",
-        "n": "Bug Reports",
-        "u": "https://github.com/Swaggheavyy/CoverFlowVita/issues"
-      }
-    ],
-    "ic": "https://archive.org/download/psvitaalive-coverflow-vita-cfvita001/icon0.png",
-    "ss": [
-      "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/v1.11-coverflow.png",
-      "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/v1.11-skins.png",
-      "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/v1.11-flow-park-boss.png",
-      "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/v1.11-character.png"
-    ],
-    "sn": "GitHub",
-    "su": "https://github.com/Swaggheavyy/CoverFlowVita",
-    "rp": "https://github.com/Swaggheavyy/CoverFlowVita/releases/tag/v1.0",
-    "cl": "1.12: small bug fix. RetroArch's folder names are recognised (zipped games too), and a game's case follows the category you choose. 1.11, just before it, was the big one: Flow Park, an island for your own character with a story, five bosses, mini games and two arenas; the skins Overworld and Desktop 98; the Emulator Store and the Flow Store; around 100 consoles and computers; your own covers; rename games; accounts; better cover finding; all sounds and music mixed anew."
   },
   {
     "id": "duskonvita",
@@ -3976,50 +4055,6 @@
     ],
     "ss": [
       "https://archive.org/download/psvitaalive-engstrom/icon0.png"
-    ]
-  },
-  {
-    "id": "fjones",
-    "tid": "FJNS00001",
-    "n": "Frankie Jones 3D",
-    "d": "Frankie Jones 3D",
-    "ld": "Frankie Jones 3D** is a first-person 3D game in 320x200 and 256 colors for MS-DOS, Windows, Linux (x86-64 and ARM64), macOS, FreeBSD, the web browser, Android, and the PSP, PS Vita and Nintendo 3DS, with a Doom-style BSP software renderer. The target machine is a 486DX with 8 MB of RAM and VLB graphics. In the code, files and executables it goes by the short name `fjones` (`FJONES.EXE` on DOS).",
-    "aids": [
-      "axelei"
-    ],
-    "cid": "networking",
-    "sids": [
-      "web-browser"
-    ],
-    "req": "- On the 3DS, sound needs the console's DSP firmware in sdmc:/3ds/dspfirm.cdc: without",
-    "st": "Archive",
-    "v": "0.6.1",
-    "vd": "2026-12-20",
-    "sz": 16988323,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fjones/c71856eb79d28a3af74747ec842e7d5530e42de6943fe221db0f2926cdd73007.png",
-    "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fjones/66528789d0b4b557c7f96c60e77fb8010e2faafa8c37e00f96a4343baae1d836.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fjones/b747c5113228a1cdce9f8bbdd5eeaa14ec9e4d92b5b162c806e373fe172749ce.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fjones/1d027c916feb3177525f743fd1986f429cbb3edffbcdd94a898a97d597e283cb.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fjones/ceb93604afa1ab1590242309e52fa62d4093f5ec09df7f89fa115bc4f734ef26.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fjones/9798c5b736c145264c693623b6835f58a129af105dc8561b6d376be7d59b3e44.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1485585661",
-    "su": "https://github.com/axelei/fjones",
-    "rp": "https://github.com/axelei/fjones/releases/tag/0.4.1",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/axelei/fjones"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://github.com/axelei/fjones/releases/download/0.6.1/fjones-0.6.1-vita.vpk",
-        "rec": true
-      }
     ]
   },
   {
@@ -10604,41 +10639,6 @@
     "ss": [
       "https://archive.org/download/psvitaalive-achtung-die-kurve-vita/media_2a69f9e43557951309989c93025cc31ba6d1d3c8da880a631e73643ad70ca12c.png",
       "https://archive.org/download/psvitaalive-achtung-die-kurve-vita/media_97e0644252031c1a9aa1025c6e15a0cf098409afc625290d17fa785d3eb7866c.png"
-    ]
-  },
-  {
-    "id": "drl-jupiter-hell-classic",
-    "tid": "JHCV00001",
-    "n": "DRL / Jupiter Hell Classic",
-    "d": "Two turn-based roguelikes in one PS Vita port.",
-    "ld": "PS Vita port by xob0t. The same VPK supports DRL and Jupiter Hell Classic and offers a module selector when both are installed.",
-    "aids": [
-      "xob0t"
-    ],
-    "cid": "ports",
-    "sids": [
-      "roguelike",
-      "rpg"
-    ],
-    "req": "- Install the VPK with VitaShell and make sure ur0:data/libshacccg.suprx is installed.\n- Copy data from DRL 0.10.12c or your Steam installation of Jupiter Hell Classic 0.14c (0.14D demo also supported) into ux0:data/jhc/. Game data is not included.",
-    "st": "Verified",
-    "v": "1.1.0",
-    "vd": "2026-12-06",
-    "sz": 5521311,
-    "ic": "https://archive.org/download/psvitaalive-drl-jupiter-hell-classic/icon0.png",
-    "su": "https://github.com/xob0t/drl-vita",
-    "rp": "https://github.com/xob0t/drl-vita/releases/tag/v1.1.0",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-drl-jupiter-hell-classic/drl-jupiter-hell-classic%20v1.1.0.vpk",
-        "sz": 5521311,
-        "rec": true
-      }
-    ],
-    "ss": [
-      "https://archive.org/download/psvitaalive-drl-jupiter-hell-classic/media_3ce37d1807b19ad45fa066977e4a710f3ef216b199adb20cb335273106b9452e.jpg"
     ]
   },
   {
