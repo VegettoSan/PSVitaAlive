@@ -13,9 +13,9 @@
   ],
   "req": "- No game files are included. You need your own copy of The Punisher for PC.\n- To install CapUnlocker, copy CapUnlocker.skprx to ur0:tai/, add this line under KERNEL in ur0:tai/config.txt and restart the Vita:\n- Copy your game folder (the PC installation, the folder that has pun.exe and dvd_pc) to ux0:data/punisher/pc/ over USB or FTP with VitaShell.",
   "st": "Archive",
-  "v": "0.5.0",
-  "vd": "2026-12-23",
-  "sz": 11130522,
+  "v": "0.7.0",
+  "vd": "2026-12-24",
+  "sz": 11141198,
   "ic": "https://archive.org/download/psvitaalive-punisher-vita-punr00001/icon0.png",
   "ss": [
     "https://archive.org/download/psvitaalive-punisher-vita-punr00001/shot_01.png",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-punisher-vita-punr00001/punisher-vita%20v0.5.0.vpk",
+      "u": "https://github.com/HenryKun55/punisher-vita/releases/download/v0.7.0/punisher.vpk",
       "rec": true
     }
   ]

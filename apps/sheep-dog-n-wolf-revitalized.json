@@ -13,9 +13,9 @@
   ],
   "req": "- No game data is included. You need your own copy of the PC game. SheepD3D.vpk holds only the port's own program, its own bubble and LiveArea pictures (no game art) and a trophy pack with its own badges. SheepDogWolfVitaInstaller.exe holds only the installer's own code, two of the repository's tools, Python and one open font.\n- Make sure ur0:data/libshacccg.suprx is on the Vita.\n- No game data is in this repository. You need your own, legally owned copy of the PC game. The port reads all\n- levels, pictures, sounds, music and movies from your copy's files. Please don't ask for game files or open issues\n- its own badges: still no game data. You need your own copy of the PC game, copied to the Vita as the wiki's\n- Copy the sheepdogwolf folder it made into ux0:data/ on the Vita, and install SheepD3D.vpk with VitaShell.\n- You need to provide your own files from the original game version, this project does not include any assets",
   "st": "Archive",
-  "v": "1.0",
-  "vd": "2026-12-20",
-  "sz": 2518646,
+  "v": "1.3",
+  "vd": "2026-12-24",
+  "sz": 2522590,
   "ic": "https://archive.org/download/psvitaalive-sheep-dog-n-wolf-revitalized-sdwr00001/icon0.png",
   "ss": [
     "https://archive.org/download/psvitaalive-sheep-dog-n-wolf-revitalized-sdwr00001/shot_01.png"
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-sheep-dog-n-wolf-revitalized-sdwr00001/sheep-dog-n-wolf-revitalized%20v1.0.vpk",
+      "u": "https://github.com/maxxieheart/Sheep-Dog-n-Wolf-reVITAlized/releases/download/v1.3/SheepD3D.vpk",
       "rec": true
     }
   ]
