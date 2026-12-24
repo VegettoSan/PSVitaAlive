@@ -107,6 +107,20 @@
       "last_checked_at": "2026-12-23T23:36:47+00:00",
       "recovery_status": "VERIFYING",
       "recovery_detail": "Archive.org VPK public download unavailable"
+    },
+    "top-tennis-game-factory": {
+      "version": "1.5",
+      "source_url": "https://github.com/figarocool/Top-Tennis-game-Factory/releases/download/v1.5/TopTennis.vpk",
+      "archive_identifier": "psvitaalive-top-tennis-game-factory-topt00001",
+      "filename": "top-tennis-game-factory v1.5.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-24T00:56:25+00:00",
+      "size_bytes": 743528,
+      "title_id": "TOPT00001",
+      "sha256": "668a24c7ed193ba28076bd459a1048caeff80e682d52a25ceb09d3d8a7bc44b6",
+      "md5": "be9f982709e472f01785897a2bf9063d",
+      "reconcile_checks": 0,
+      "retry_uploads": 0
     }
   },
   "superseded": {
