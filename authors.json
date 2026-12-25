@@ -1798,6 +1798,21 @@
     "ic": "https://github.com/m-bartlett.png"
   },
   {
+    "id": "bytesilence",
+    "n": "bytesilence",
+    "av": "https://avatars.githubusercontent.com/u/56140123?v=4",
+    "b": "Developer of the unofficial PS Vita port of Star Wars Episode I: Racer.",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/bytesilence",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "bythos",
     "n": "Bythos",
     "av": "https://github.com/Rinnegatamante.png",
@@ -6378,6 +6393,21 @@
         "t": "Other",
         "n": "Buscar autor",
         "u": "https://github.com/search?q=JustBurn&type=users",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
+    "id": "flloyd401-jpg",
+    "n": "Justin Greene",
+    "av": "https://github.com/flloyd401-jpg.png",
+    "b": "Developer of Couch Commander (Android + PS Vita universal remote).",
+    "l": [
+      {
+        "t": "Other",
+        "n": "GitHub",
+        "u": "https://github.com/flloyd401-jpg",
         "rec": true
       }
     ],
