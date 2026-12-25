@@ -1,5 +1,147 @@
 [
   {
+    "id": "metroid-prime",
+    "tid": "MPPT00001",
+    "n": "Metroid Prime",
+    "d": "A port of Metroid Prime for the PS Vita based on Odrannnn's MetroidPrimePort",
+    "ld": "A port of Metroid Prime for the PS Vita based on Odrannnn's MetroidPrimePort",
+    "aids": [
+      "curiousfox446"
+    ],
+    "cid": "ports",
+    "sids": [
+      "action",
+      "adventure",
+      "fps",
+      "shooter",
+      "source-port"
+    ],
+    "v": "1.11",
+    "vd": "2026-12-25",
+    "req": "- libshacccg.suprx in ur0:data/.\n- Recommended: CapUnlocker. It opens the Vita's fourth CPU core to games.\n- Your own Metroid Prime GameCube disc image, as a plain .iso or .gcm.\n- About 1.6 GB free on ux0:",
+    "sz": 14264629,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/CuriousFox446/Metroid-Prime-Vita-Port/releases/download/1.11/MetroidPrimeVita.vpk",
+        "sz": 14264629,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files English",
+        "u": "https://archive.org/download/psvitaalive-metroid-prime-ps-vita/Game%20Files%20English%20for%20PSVA.zip",
+        "sz": 1503238554,
+        "xp": "ux0:data/",
+        "ips": [
+          "MetroidPrime"
+        ]
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files Spanish",
+        "u": "https://archive.org/download/psvitaalive-metroid-prime-ps-vita/Game%20Files%20Spanish%20for%20PSVA.zip",
+        "sz": 1503238554,
+        "xp": "ux0:data/",
+        "ips": [
+          "MetroidPrime"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/CuriousFox446/Metroid-Prime-Vita-Port"
+      }
+    ],
+    "ic": "https://archive.org/download/psvitaalive-metroid-prime-ps-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-metroid-prime-ps-vita/shot0.png"
+    ]
+  },
+  {
+    "id": "nfs4",
+    "tid": "NFS400001",
+    "n": "Need for Speed: High Stakes",
+    "d": "Need for Speed: High Stakes native port for PS3, PS Vita and Windows (static recompilation; bring your own game)",
+    "ld": "A native port of **Need for Speed: High Stakes** (1999; Road Challenge in Europe) with the community Modern Patch v0.1.0**, for **PlayStation 3**, **PS Vita** and **Windows**. The game program is translated to C by this project's own static recompiler. It runs natively with its own renderer, sound and controls. There is no emulator and no Windows compatibility layer.",
+    "aids": [
+      "buyukcaglar"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- The downloads contain no game data. You need your own copy of the game (a PC disc) and the free\n- PS Vita: copy the same four to ux0:data/NFS4/GAME/.\n- NEEDS: a PS Vita or PlayStation TV with HENkaku/Enso and VitaShell, about 550 MB free on ux0:.\n- COPY THE GAME FILES (once)\n- ur0:data/libshacccg.suprx (the usual ShaRKF00D install).",
+    "st": "Archive",
+    "v": "1.0.3",
+    "vd": "2026-12-25",
+    "sz": 4589601,
+    "ic": "https://archive.org/download/psvitaalive-nfs4-nfs400001/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-nfs4-nfs400001/shot_01.jpg",
+      "https://archive.org/download/psvitaalive-nfs4-nfs400001/shot_02.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1504867795",
+    "su": "https://github.com/Buyukcaglar/nfs4",
+    "rp": "https://github.com/Buyukcaglar/nfs4/releases/tag/v1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Buyukcaglar/nfs4"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Buyukcaglar/nfs4/releases/download/v1.0.3/NFS4-v1.0.3-PSVita-nodata.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "p3fes-recompiled",
+    "tid": "P3FES0001",
+    "n": "Persona 3 FES",
+    "d": "AI-Powered Static Recompilation of Persona 3 FES (USA)",
+    "ld": "An attempt at a static recompilation of *Shin Megami Tensei: Persona 3 FES* (NTSC-U `SLUS-21621`) The game's MIPS R5900 code is statically recompiled to C++ and run on a reimplementation of the PS2 hardware. No emulator is involved.",
+    "aids": [
+      "frangarcj"
+    ],
+    "cid": "emulators",
+    "sids": [
+      "other"
+    ],
+    "req": "- USA PS2 executable (SLUS-21621), so it contains no game data: you need your own copy of the disc.\n- A PS Vita or PS TV with HENkaku/Ensō and taiHEN installed (the app imports taiHEN).\n- About 6 GB free on ux0: for the game data, plus the VPK itself.\n- Extract the zip into the root of ux0: (it creates ux0:data/p3fes/).\n- Install the new VPK over the old one. Saves and the data in ux0:data/p3fes/ are kept; you do not need to\n- Attach ux0:data/p3fes/runtime.log (it is rewritten on every launch, so copy it before starting the game again) and\n- You need a PS Vita or PS TV with HENkaku/Ensō and taiHEN, and about 6 GB free on ux0:.\n- Extract the zip at the root of ux0: (it creates ux0:data/p3fes/) and start the game.\n- Updates only need the new VPK; saves (ux0:data/p3fes/memcards/) are kept. For bug reports attach",
+    "st": "Archive",
+    "v": "0.1.0-beta.3",
+    "vd": "2026-12-25",
+    "sz": 11877572,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/emulators.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/emulators.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1468949891",
+    "su": "https://github.com/frangarcj/p3fes-recompiled",
+    "rp": "https://github.com/frangarcj/p3fes-recompiled/releases/tag/v0.1.0-beta.2",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/frangarcj/p3fes-recompiled"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/frangarcj/p3fes-recompiled/releases/download/v0.1.0-beta.3/P3FES-Vita-v0.1.0-beta.3.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "retrovault-vita",
     "tid": "RETROVLT1",
     "n": "RetroVault",
@@ -99,10 +241,10 @@
     "sids": [
       "other"
     ],
-    "v": "01.68",
+    "v": "01.74",
     "vd": "2026-12-24",
     "req": "Unsafe homebrew enabled; Vita and devices on the same Wi-Fi network.",
-    "sz": 820963,
+    "sz": 844022,
     "ic": "https://raw.githubusercontent.com/flloyd401-jpg/couch-commander-vita/main/icon.png",
     "ss": [
       "https://raw.githubusercontent.com/flloyd401-jpg/couch-commander-vita/main/screenshots/03-home.png",
@@ -113,7 +255,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/flloyd401-jpg/couch-commander-vita/releases/latest/download/CouchCommander-Vita.vpk",
+        "u": "https://github.com/flloyd401-jpg/couch-commander-vita/releases/download/v01.74/CouchCommander-Vita-v01.74.vpk",
         "rec": true
       },
       {
@@ -409,9 +551,9 @@
     ],
     "req": "- Settings > Game > Online update. No game data is published here: the game needs your own",
     "st": "Archive",
-    "v": "0.17",
+    "v": "0.18",
     "vd": "2026-12-24",
-    "sz": 4194603,
+    "sz": 4208848,
     "ic": "https://archive.org/download/psvitaalive-kinghts-and-merchants-psvita-kamr00001/icon0.png",
     "ss": [
       "https://archive.org/download/psvitaalive-kinghts-and-merchants-psvita-kamr00001/shot_01.png"
@@ -429,9 +571,48 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-kinghts-and-merchants-psvita-kamr00001/kinghts-and-merchants-psvita%20v0.17.vpk",
+        "u": "https://github.com/podlezlpetzr/Kinghts-and-Merchants-PSVita/releases/download/v0.18/kam_vita.vpk",
         "rec": true
       }
+    ]
+  },
+  {
+    "id": "nestfolder",
+    "tid": "NESTF0001",
+    "n": "nestfolder",
+    "d": "Organize LiveArea bubbles in nested folders.",
+    "ld": "Organize LiveArea bubbles in nested folders.",
+    "aids": [
+      "emrhky"
+    ],
+    "cid": "customization",
+    "sids": [
+      "livearea"
+    ],
+    "req": "The installer includes the required shell plugin. Do not use it with livearea_nolimits.",
+    "st": "Verified",
+    "v": "1.1.1",
+    "vd": "2026-12-24",
+    "sz": 121243,
+    "ic": "https://archive.org/download/psvitaalive-nestfolder/icon0.png",
+    "su": "https://github.com/emrhky/nestfolder",
+    "rp": "https://github.com/emrhky/nestfolder/releases/tag/v1.0.3",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/emrhky/nestfolder/releases/download/v1.1.1/nestfolder.vpk",
+        "sz": 121243,
+        "rec": true
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/emrhky/nestfolder"
+      }
+    ],
+    "ss": [
+      "https://archive.org/download/psvitaalive-nestfolder/icon0.png"
     ]
   },
   {
@@ -492,6 +673,49 @@
     "ic": "https://archive.org/download/NFSUG2_VITA/icon0.png",
     "ss": [
       "https://archive.org/download/NFSUG2_VITA/shot0.png"
+    ]
+  },
+  {
+    "id": "nfspu",
+    "tid": "NFSPU0001",
+    "n": "Need for Speed: Porsche Unleashed",
+    "d": "Need for Speed: Porsche Unleashed (with Verok's patch v1.0.6) native port for Windows, PS3 and PS Vita (static recompilation; bring your own game)",
+    "ld": "A native port of **Need for Speed: Porsche Unleashed** (2000, *Porsche 2000* in Europe) with Verok's unofficial patch v1.0.6**, for **Windows**, **PlayStation 3** and **PS Vita**. The game program, as Verok's patch makes it, is translated to C by this project's own static recompiler and runs natively with its own renderer, sound and controls. There is no emulator and no Windows compatibility layer.",
+    "aids": [
+      "buyukcaglar"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- The release files contain no game data and none of the patch's files: you need your own copy of the game\n- The downloads contain no game data. You need your own copy of the game (a PC disc) and\n- PS Vita: copy the same six to ux0:data/NFSPU/GAME/.\n- NEEDS: a PS Vita or PlayStation TV with HENkaku/Enso and VitaShell, about 600 MB free on ux0:.\n- COPY THE GAME FILES (once)\n- nfs5verok106.zip unpacked over them, replacing files. Copy these from it to ux0:data/NFSPU/GAME/ :",
+    "st": "Archive",
+    "v": "1.0.2",
+    "vd": "2026-12-24",
+    "sz": 5925555,
+    "ic": "https://archive.org/download/psvitaalive-nfspu-nfspu0001/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-nfspu-nfspu0001/shot_01.jpg",
+      "https://archive.org/download/psvitaalive-nfspu-nfspu0001/shot_02.png",
+      "https://archive.org/download/psvitaalive-nfspu-nfspu0001/shot_03.jpg",
+      "https://archive.org/download/psvitaalive-nfspu-nfspu0001/shot_04.jpg"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1504792155",
+    "su": "https://github.com/Buyukcaglar/nfspu",
+    "rp": "https://github.com/Buyukcaglar/nfspu/releases/tag/v1.0.1",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Buyukcaglar/nfspu"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Buyukcaglar/nfspu/releases/download/v1.0.2/NFSPU-v1.0.2-PSVita-nodata.vpk",
+        "rec": true
+      }
     ]
   },
   {
@@ -661,6 +885,122 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://github.com/Palidino/vita-dot-hack-imoq/releases/download/v0.1.3/dothack-imoq.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "vitals-tls-vita",
+    "tid": "VITALS001",
+    "n": "vitals",
+    "d": "Modern TLS, HTTP and DNS support for PS Vita.",
+    "ld": "Updates the network libraries used by supported Vita software and adds an updated certificate store. The installer changes system networking; review the author's instructions before enabling its components.",
+    "aids": [
+      "nyirsh",
+      "devnoname120"
+    ],
+    "cid": "networking",
+    "sids": [
+      "http",
+      "dns"
+    ],
+    "req": "Requires a PS Vita on firmware 3.60 or 3.65 with taiHEN. Follow the developer's installation instructions.",
+    "st": "Verified",
+    "v": "2.6",
+    "vd": "2026-12-24",
+    "sz": 5706648,
+    "ic": "https://archive.org/download/psvitaalive-vitals-tls-vita/icon0.png",
+    "su": "https://github.com/nyirsh/vitals",
+    "rp": "https://github.com/nyirsh/vitals/releases/tag/2.4",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/nyirsh/vitals/releases/download/2.6/psv-vitals-app.vpk",
+        "sz": 5706648,
+        "rec": true
+      }
+    ],
+    "ss": [
+      "https://raw.githubusercontent.com/nyirsh/vitals/7c6fd76a5194ff43b753e2f85a638b9ee212cd9a/psv/vitals-app/sce_sys/pic0.png"
+    ]
+  },
+  {
+    "id": "vitatube",
+    "tid": "VTTB00001",
+    "n": "VitaTube",
+    "d": "Unofficial YouTube homebrew client for PS Vita written in C, featuring video & live stream playback via libmpv/FFmpeg, search, and touch controls.",
+    "ld": "Un cliente homebrew de YouTube para PlayStation Vita escrito en C. Permite explorar tendencias, realizar búsquedas con sugerencias en vivo y reproducir tanto videos bajo demanda como transmisiones en directo directamente en la consola mediante `libmpv` y `FFmpeg` acelerados por GXM sobre `vita2d`.",
+    "aids": [
+      "digp1"
+    ],
+    "cid": "media",
+    "sids": [
+      "video-player"
+    ],
+    "req": "- no data",
+    "st": "Archive",
+    "v": "2.4.0",
+    "vd": "2026-12-24",
+    "sz": 7733034,
+    "ic": "https://archive.org/download/psvitaalive-vitatube/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-vitatube/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1454638217",
+    "su": "https://github.com/DIGP1/VitaTube",
+    "rp": "https://github.com/DIGP1/VitaTube/releases/tag/v1.0.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/DIGP1/VitaTube"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/DIGP1/VitaTube/releases/download/v2.4.0/VitaTube.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "wolffsstore",
+    "tid": "WFFS00042",
+    "n": "Wolff's Store",
+    "d": "Official Wolff's Room client for PSVITA/PSTV.",
+    "ld": "on their existing feed to avoid showing installs without plugin advisories.",
+    "aids": [
+      "wolff"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "homebrew-store"
+    ],
+    "req": "- no data",
+    "st": "Archive",
+    "v": "1.3.30",
+    "vd": "2026-12-24",
+    "sz": 12016332,
+    "ic": "https://archive.org/download/psvitaalive-wolffsstore/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-wolffsstore/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1457798769",
+    "su": "https://github.com/WolffsRoom/WolffsStore",
+    "rp": "https://github.com/WolffsRoom/WolffsStore/releases/tag/v1.1.9",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/WolffsRoom/WolffsStore"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/WolffsRoom/WolffsStore/releases/download/v1.3.30/WolffsStore.vpk",
         "rec": true
       }
     ]
@@ -1110,45 +1450,6 @@
       "https://archive.org/download/psvitaalive-nba-street-showdown-vita-nbss10010/shot_04.jpg"
     ],
     "rp": "https://github.com/vitarchy/nba-street-showdown-vita/releases"
-  },
-  {
-    "id": "nestfolder",
-    "tid": "NESTF0001",
-    "n": "nestfolder",
-    "d": "Organize LiveArea bubbles in nested folders.",
-    "ld": "Organize LiveArea bubbles in nested folders.",
-    "aids": [
-      "emrhky"
-    ],
-    "cid": "customization",
-    "sids": [
-      "livearea"
-    ],
-    "req": "The installer includes the required shell plugin. Do not use it with livearea_nolimits.",
-    "st": "Verified",
-    "v": "1.1.0",
-    "vd": "2026-12-23",
-    "sz": 97256,
-    "ic": "https://archive.org/download/psvitaalive-nestfolder/icon0.png",
-    "su": "https://github.com/emrhky/nestfolder",
-    "rp": "https://github.com/emrhky/nestfolder/releases/tag/v1.0.3",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-nestfolder/nestfolder%20v1.1.0.vpk",
-        "sz": 97256,
-        "rec": true
-      },
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/emrhky/nestfolder"
-      }
-    ],
-    "ss": [
-      "https://archive.org/download/psvitaalive-nestfolder/icon0.png"
-    ]
   },
   {
     "id": "nfs-hot-pursuit-2",
@@ -2797,90 +3098,6 @@
     ]
   },
   {
-    "id": "nfs4",
-    "tid": "NFS400001",
-    "n": "Need for Speed: High Stakes",
-    "d": "Need for Speed: High Stakes native port for PS3, PS Vita and Windows (static recompilation; bring your own game)",
-    "ld": "A native port of **Need for Speed: High Stakes** (1999; Road Challenge in Europe) with the community Modern Patch v0.1.0**, for **PlayStation 3**, **PS Vita** and **Windows**. The game program is translated to C by this project's own static recompiler. It runs natively with its own renderer, sound and controls. There is no emulator and no Windows compatibility layer.",
-    "aids": [
-      "buyukcaglar"
-    ],
-    "cid": "ports",
-    "sids": [
-      "other"
-    ],
-    "req": "- The downloads contain no game data. You need your own copy of the game (a PC disc) and the free\n- PS Vita: copy the same four to ux0:data/NFS4/GAME/.\n- NEEDS: a PS Vita or PlayStation TV with HENkaku/Enso and VitaShell, about 550 MB free on ux0:.\n- COPY THE GAME FILES (once)\n- ur0:data/libshacccg.suprx (the usual ShaRKF00D install).",
-    "st": "Archive",
-    "v": "1.0.1",
-    "vd": "2026-12-22",
-    "sz": 4580769,
-    "ic": "https://archive.org/download/psvitaalive-nfs4-nfs400001/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-nfs4-nfs400001/shot_01.jpg",
-      "https://archive.org/download/psvitaalive-nfs4-nfs400001/shot_02.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1504867795",
-    "su": "https://github.com/Buyukcaglar/nfs4",
-    "rp": "https://github.com/Buyukcaglar/nfs4/releases/tag/v1.0",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/Buyukcaglar/nfs4"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-nfs4-nfs400001/nfs4%20v1.0.1.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
-    "id": "nfspu",
-    "tid": "NFSPU0001",
-    "n": "Need for Speed: Porsche Unleashed",
-    "d": "Need for Speed: Porsche Unleashed (with Verok's patch v1.0.6) native port for Windows, PS3 and PS Vita (static recompilation; bring your own game)",
-    "ld": "A native port of **Need for Speed: Porsche Unleashed** (2000, *Porsche 2000* in Europe) with Verok's unofficial patch v1.0.6**, for **Windows**, **PlayStation 3** and **PS Vita**. The game program, as Verok's patch makes it, is translated to C by this project's own static recompiler and runs natively with its own renderer, sound and controls. There is no emulator and no Windows compatibility layer.",
-    "aids": [
-      "buyukcaglar"
-    ],
-    "cid": "ports",
-    "sids": [
-      "other"
-    ],
-    "req": "- The release files contain no game data and none of the patch's files: you need your own copy of the game\n- The downloads contain no game data. You need your own copy of the game (a PC disc) and\n- PS Vita: copy the same six to ux0:data/NFSPU/GAME/.\n- NEEDS: a PS Vita or PlayStation TV with HENkaku/Enso and VitaShell, about 600 MB free on ux0:.\n- COPY THE GAME FILES (once)\n- nfs5verok106.zip unpacked over them, replacing files. Copy these from it to ux0:data/NFSPU/GAME/ :",
-    "st": "Archive",
-    "v": "1.0.1",
-    "vd": "2026-12-22",
-    "sz": 5140365,
-    "ic": "https://archive.org/download/psvitaalive-nfspu-nfspu0001/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-nfspu-nfspu0001/shot_01.jpg",
-      "https://archive.org/download/psvitaalive-nfspu-nfspu0001/shot_02.png",
-      "https://archive.org/download/psvitaalive-nfspu-nfspu0001/shot_03.jpg",
-      "https://archive.org/download/psvitaalive-nfspu-nfspu0001/shot_04.jpg"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1504792155",
-    "su": "https://github.com/Buyukcaglar/nfspu",
-    "rp": "https://github.com/Buyukcaglar/nfspu/releases/tag/v1.0.1",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/Buyukcaglar/nfspu"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-nfspu-nfspu0001/nfspu%20v1.0.1.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
     "id": "shin-megami-tensei-digital-devil-saga-2",
     "tid": "DDSPORT02",
     "n": "Shin Megami Tensei: Digital Devil Saga 2",
@@ -4034,46 +4251,6 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://github.com/ShadowKingPSV/warband-vita/releases/download/v1.0.2/warband.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
-    "id": "wolffsstore",
-    "tid": "WFFS00042",
-    "n": "Wolff's Store",
-    "d": "Official Wolff's Room client for PSVITA/PSTV.",
-    "ld": "on their existing feed to avoid showing installs without plugin advisories.",
-    "aids": [
-      "wolff"
-    ],
-    "cid": "utilities",
-    "sids": [
-      "homebrew-store"
-    ],
-    "req": "- no data",
-    "st": "Archive",
-    "v": "1.3.29",
-    "vd": "2026-12-21",
-    "sz": 12000179,
-    "ic": "https://archive.org/download/psvitaalive-wolffsstore/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-wolffsstore/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1457798769",
-    "su": "https://github.com/WolffsRoom/WolffsStore",
-    "rp": "https://github.com/WolffsRoom/WolffsStore/releases/tag/v1.1.9",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/WolffsRoom/WolffsStore"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-wolffsstore/wolffsstore%20v1.3.29.vpk",
         "rec": true
       }
     ]
@@ -5704,46 +5881,6 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://github.com/Arterious/VitaLuna/releases/download/v0.63/VitaLuna.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
-    "id": "vitatube",
-    "tid": "VTTB00001",
-    "n": "VitaTube",
-    "d": "Unofficial YouTube homebrew client for PS Vita written in C, featuring video & live stream playback via libmpv/FFmpeg, search, and touch controls.",
-    "ld": "Un cliente homebrew de YouTube para PlayStation Vita escrito en C. Permite explorar tendencias, realizar búsquedas con sugerencias en vivo y reproducir tanto videos bajo demanda como transmisiones en directo directamente en la consola mediante `libmpv` y `FFmpeg` acelerados por GXM sobre `vita2d`.",
-    "aids": [
-      "digp1"
-    ],
-    "cid": "media",
-    "sids": [
-      "video-player"
-    ],
-    "req": "- no data",
-    "st": "Archive",
-    "v": "2.3.0",
-    "vd": "2026-12-17",
-    "sz": 7702766,
-    "ic": "https://archive.org/download/psvitaalive-vitatube/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-vitatube/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1454638217",
-    "su": "https://github.com/DIGP1/VitaTube",
-    "rp": "https://github.com/DIGP1/VitaTube/releases/tag/v1.0.0",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/DIGP1/VitaTube"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-vitatube/vitatube%20v2.3.0.vpk",
         "rec": true
       }
     ]
@@ -9698,42 +9835,6 @@
     ]
   },
   {
-    "id": "vitals-tls-vita",
-    "tid": "VITALS001",
-    "n": "vitals",
-    "d": "Modern TLS, HTTP and DNS support for PS Vita.",
-    "ld": "Updates the network libraries used by supported Vita software and adds an updated certificate store. The installer changes system networking; review the author's instructions before enabling its components.",
-    "aids": [
-      "nyirsh",
-      "devnoname120"
-    ],
-    "cid": "networking",
-    "sids": [
-      "http",
-      "dns"
-    ],
-    "req": "Requires a PS Vita on firmware 3.60 or 3.65 with taiHEN. Follow the developer's installation instructions.",
-    "st": "Verified",
-    "v": "2.5",
-    "vd": "2026-12-08",
-    "sz": 3911529,
-    "ic": "https://archive.org/download/psvitaalive-vitals-tls-vita/icon0.png",
-    "su": "https://github.com/nyirsh/vitals",
-    "rp": "https://github.com/nyirsh/vitals/releases/tag/2.4",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-vitals-tls-vita/vitals-tls-vita%20v2.5.vpk",
-        "sz": 3911529,
-        "rec": true
-      }
-    ],
-    "ss": [
-      "https://raw.githubusercontent.com/nyirsh/vitals/7c6fd76a5194ff43b753e2f85a638b9ee212cd9a/psv/vitals-app/sce_sys/pic0.png"
-    ]
-  },
-  {
     "id": "vitatuner-installer",
     "tid": "VTIN00001",
     "n": "VitaTuner Installer",
@@ -11672,67 +11773,6 @@
         "u": "https://archive.org/download/psvitaalive-gofvita/gofvita%20v01.01.vpk",
         "rec": true
       }
-    ]
-  },
-  {
-    "id": "metroid-prime",
-    "tid": "MPPT00001",
-    "n": "Metroid Prime",
-    "d": "A port of Metroid Prime for the PS Vita based on Odrannnn's MetroidPrimePort",
-    "ld": "A port of Metroid Prime for the PS Vita based on Odrannnn's MetroidPrimePort",
-    "aids": [
-      "curiousfox446"
-    ],
-    "cid": "ports",
-    "sids": [
-      "action",
-      "adventure",
-      "fps",
-      "shooter",
-      "source-port"
-    ],
-    "v": "1.1",
-    "vd": "2026-12-04",
-    "req": "- libshacccg.suprx in ur0:data/.\n- Recommended: CapUnlocker. It opens the Vita's fourth CPU core to games.\n- Your own Metroid Prime GameCube disc image, as a plain .iso or .gcm.\n- About 1.6 GB free on ux0:",
-    "sz": 14133699,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-metroid-prime-ps-vita/metroid-prime%20v1.1.vpk",
-        "sz": 14133699,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files English",
-        "u": "https://archive.org/download/psvitaalive-metroid-prime-ps-vita/Game%20Files%20English%20for%20PSVA.zip",
-        "sz": 1503238554,
-        "xp": "ux0:data/",
-        "ips": [
-          "MetroidPrime"
-        ]
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files Spanish",
-        "u": "https://archive.org/download/psvitaalive-metroid-prime-ps-vita/Game%20Files%20Spanish%20for%20PSVA.zip",
-        "sz": 1503238554,
-        "xp": "ux0:data/",
-        "ips": [
-          "MetroidPrime"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/CuriousFox446/Metroid-Prime-Vita-Port"
-      }
-    ],
-    "ic": "https://archive.org/download/psvitaalive-metroid-prime-ps-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-metroid-prime-ps-vita/shot0.png"
     ]
   },
   {
@@ -14875,46 +14915,6 @@
         "ips": [
           "OpenRCT2/rct2/Scenarios/PSVitaAlive - OpenScenarios"
         ]
-      }
-    ]
-  },
-  {
-    "id": "p3fes-recompiled",
-    "tid": "P3FES0001",
-    "n": "Persona 3 FES",
-    "d": "AI-Powered Static Recompilation of Persona 3 FES (USA)",
-    "ld": "An attempt at a static recompilation of *Shin Megami Tensei: Persona 3 FES* (NTSC-U `SLUS-21621`) The game's MIPS R5900 code is statically recompiled to C++ and run on a reimplementation of the PS2 hardware. No emulator is involved.",
-    "aids": [
-      "frangarcj"
-    ],
-    "cid": "emulators",
-    "sids": [
-      "other"
-    ],
-    "req": "- USA PS2 executable (SLUS-21621), so it contains no game data: you need your own copy of the disc.\n- A PS Vita or PS TV with HENkaku/Ensō and taiHEN installed (the app imports taiHEN).\n- About 6 GB free on ux0: for the game data, plus the VPK itself.\n- Extract the zip into the root of ux0: (it creates ux0:data/p3fes/).\n- Install the new VPK over the old one. Saves and the data in ux0:data/p3fes/ are kept; you do not need to\n- Attach ux0:data/p3fes/runtime.log (it is rewritten on every launch, so copy it before starting the game again) and\n- You need a PS Vita or PS TV with HENkaku/Ensō and taiHEN, and about 6 GB free on ux0:.\n- Extract the zip at the root of ux0: (it creates ux0:data/p3fes/) and start the game.\n- Updates only need the new VPK; saves (ux0:data/p3fes/memcards/) are kept. For bug reports attach",
-    "st": "Archive",
-    "v": "0.1.0-beta.2",
-    "vd": "2026-11-25",
-    "sz": 27538788,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/emulators.png",
-    "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/emulators.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1468949891",
-    "su": "https://github.com/frangarcj/p3fes-recompiled",
-    "rp": "https://github.com/frangarcj/p3fes-recompiled/releases/tag/v0.1.0-beta.2",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/frangarcj/p3fes-recompiled"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-p3fes-recompiled-p3fes0001/p3fes-recompiled%20v0.1.0-beta.2.vpk",
-        "rec": true
       }
     ]
   },
