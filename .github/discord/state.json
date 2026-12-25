@@ -705,6 +705,9 @@
     "BVO000001": {
       "version": "v0.3"
     },
+    "BYTS00001": {
+      "version": "0.9.0-beta.1"
+    },
     "BZERO0001": {
       "version": "v.0.1.0"
     },
@@ -749,6 +752,9 @@
     },
     "CCLESTVIT": {
       "version": "v1.0"
+    },
+    "CCMD00001": {
+      "version": "01.68"
     },
     "CCRV00001": {
       "version": "0.0.2"
@@ -994,7 +1000,7 @@
       "version": "1.0"
     },
     "DDSPORT01": {
-      "version": "rp420"
+      "version": "rp421"
     },
     "DDSPORT02": {
       "version": "d2g005"
@@ -1400,6 +1406,9 @@
     },
     "FHOMM0002": {
       "version": "1.1.18"
+    },
+    "FIFS00001": {
+      "version": "1.0"
     },
     "FIFS00264": {
       "version": "1.0.1"
