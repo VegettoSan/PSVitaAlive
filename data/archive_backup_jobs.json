@@ -90,6 +90,20 @@
       "last_checked_at": "2026-12-24T19:17:48+00:00",
       "recovery_status": "VERIFYING",
       "recovery_detail": "Archive.org VPK public download unavailable"
+    },
+    "retrovault-vita": {
+      "version": "2.21",
+      "source_url": "https://github.com/Humpelfunftel/RetroVault-Vita/releases/download/v2.21/RetroVault.vpk",
+      "archive_identifier": "psvitaalive-retrovault-vita",
+      "filename": "retrovault-vita v2.21.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-25T01:09:00+00:00",
+      "size_bytes": 101381126,
+      "title_id": "RETROVLT1",
+      "sha256": "d2e3937dda4aa792ce158df81eeb5b9169a70ee28a0fd828aea15c8119276c67",
+      "md5": "17346e042c52e5687cb54719e79eb8df",
+      "reconcile_checks": 0,
+      "retry_uploads": 0
     }
   },
   "superseded": {
