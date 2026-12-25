@@ -73,7 +73,7 @@
       "version": "1.0"
     },
     "ABGO00187": {
-      "version": "1.0"
+      "version": "1.1"
     },
     "ABLK00001": {
       "version": "v.1.2"
@@ -2116,7 +2116,7 @@
       "version": "v.1.02"
     },
     "KAMR00001": {
-      "version": "0.18"
+      "version": "0.19"
     },
     "KANA00001": {
       "version": "v.2.0"
@@ -2533,7 +2533,7 @@
       "version": "1.1"
     },
     "MODFLWC01": {
-      "version": "0.6.2"
+      "version": "0.6.3"
     },
     "MODORU000": {
       "version": "v2.3"
@@ -2554,7 +2554,7 @@
       "version": "v.0.2b"
     },
     "MPPT00001": {
-      "version": "1.11"
+      "version": "1.12"
     },
     "MSCN00003": {
       "version": "2.2"
@@ -3898,7 +3898,7 @@
       "version": "1.3.0"
     },
     "SKTV00001": {
-      "version": "0.3.0-beta"
+      "version": "1.0.0"
     },
     "SKYH00001": {
       "version": "2.2.1"
@@ -4987,7 +4987,7 @@
       "version": "v.1.0.1"
     },
     "WFFS00042": {
-      "version": "1.3.30"
+      "version": "1.3.34"
     },
     "WHAP00001": {
       "version": "2.0.4"
