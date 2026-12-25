@@ -48,6 +48,18 @@
         "sha256": "6768358ade05e1638f6a89a6c4b34a20ed5a77bd5ae8bf8e0e3f4386b51b1430"
       },
       "created_at": "2026-12-24T22:07:15+00:00"
+    },
+    "bbebf20f0d5190f77aff8e235cd317bf27035b1063263ee85f82e84b22e2619b": {
+      "app_id": "superchix-76",
+      "identifier": "psvitaalive-superchix-76-schix0076",
+      "filename": "media_2c7440d710933f76ef97e4ac95cb67698f4b004d428fb08cde7a35e9746bd316.png",
+      "source_url": "https://raw.githubusercontent.com/mctery/superchix76-vita/main/psvitaalive/media/amazon.png",
+      "info": {
+        "size": 299836,
+        "md5": "9add16a21989706d77c94b0ed994b520",
+        "sha256": "2c7440d710933f76ef97e4ac95cb67698f4b004d428fb08cde7a35e9746bd316"
+      },
+      "created_at": "2026-12-25T01:24:37+00:00"
     }
   },
   "completed": {
