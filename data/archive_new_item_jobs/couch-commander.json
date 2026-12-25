@@ -41,7 +41,8 @@
     "https://raw.githubusercontent.com/flloyd401-jpg/couch-commander-vita/main/screenshots/05-themes.png": "shot_03.png"
   },
   "attempted": [
-    "couch-commander v01.74.vpk"
+    "couch-commander v01.74.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-25T02:09:16+00:00",
