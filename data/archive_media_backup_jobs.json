@@ -48,18 +48,6 @@
         "sha256": "6768358ade05e1638f6a89a6c4b34a20ed5a77bd5ae8bf8e0e3f4386b51b1430"
       },
       "created_at": "2026-12-24T22:07:15+00:00"
-    },
-    "82d76478ef0d969b5872814e93b9df390a0851279a12c9cd25ce738b6b3881c5": {
-      "app_id": "soccer-physics",
-      "identifier": "psvitaalive-soccer-physics",
-      "filename": "media_3e35fa61d1705dfb43ef6ff0e16405c9c0a66550ebc2b60740e6ffad0a8468ff.png",
-      "source_url": "https://raw.githubusercontent.com/disp06/Soccer_Physics_ps_vita/6dc2c3b24ed125380808a8ab150bb1ea509d4395/screenshots/settings.png",
-      "info": {
-        "size": 62871,
-        "md5": "a0813d19528164cd958c38afbe8dc11f",
-        "sha256": "3e35fa61d1705dfb43ef6ff0e16405c9c0a66550ebc2b60740e6ffad0a8468ff"
-      },
-      "created_at": "2026-12-24T22:07:21+00:00"
     }
   },
   "completed": {
@@ -390,6 +378,14 @@
       "source_url": "https://raw.githubusercontent.com/Humpelfunftel/RetroVault-Vita/main/release-media/v2.18/12-game-library.png",
       "sha256": "362451a615a6edd96f71761b8a74fe4d9ac69876c4a17a6e08a0882f3cb6ceac",
       "completed_at": "2026-12-24T19:19:58+00:00"
+    },
+    "82d76478ef0d969b5872814e93b9df390a0851279a12c9cd25ce738b6b3881c5": {
+      "app_id": "soccer-physics",
+      "identifier": "psvitaalive-soccer-physics",
+      "filename": "media_3e35fa61d1705dfb43ef6ff0e16405c9c0a66550ebc2b60740e6ffad0a8468ff.png",
+      "source_url": "https://raw.githubusercontent.com/disp06/Soccer_Physics_ps_vita/6dc2c3b24ed125380808a8ab150bb1ea509d4395/screenshots/settings.png",
+      "sha256": "3e35fa61d1705dfb43ef6ff0e16405c9c0a66550ebc2b60740e6ffad0a8468ff",
+      "completed_at": "2026-12-25T01:24:35+00:00"
     }
   }
 }
