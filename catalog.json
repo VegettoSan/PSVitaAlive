@@ -279,6 +279,50 @@
     ]
   },
   {
+    "id": "gamenexumvita",
+    "tid": "GNXV00001",
+    "n": "GameNexumVita",
+    "d": "An all-in-one suite and optional LiveArea replacement for the PS Vita, in the design of the GameNexum app.",
+    "ld": "An all-in-one suite and optional LiveArea replacement for the PS Vita, in the design of the GameNexum app.",
+    "aids": [
+      "paxrisen"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "updater"
+    ],
+    "req": "- PS Vita or PS TV with HENkaku / Ensō (taiHEN). Enable unsafe homebrew in the HENkaku settings.",
+    "st": "Archive",
+    "v": "1.4.1",
+    "vd": "2026-12-25",
+    "sz": 36387406,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gamenexumvita/1f095f8e521f60438c754f45a88302930420d48935bacd5cde0f23846ebd3251.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gamenexumvita/9f2fbbe923adf4447cc3768058caf6d0fe19116307a94208f05a4555b3e82aa4.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gamenexumvita/9b88d48bb0b3ad5f6d03ad60045b64ae573aeb88d67fc9c50c3ea01c115e37a2.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gamenexumvita/967d69ee8176e7299f6506af62a8884f0f2d27859d2768005680bb2962138400.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gamenexumvita/5c99e8ac5cff0aad542bf2f5b13ae98ca0bd1890f3ca44887da3eaca5227b1c9.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gamenexumvita/ff5bef0ad986cf56f2391b163a3f9db7e197156ba76587aee5a5ef4027bfc61f.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1492963439",
+    "su": "https://github.com/Paxrisen/GameNexumVita",
+    "rp": "https://github.com/Paxrisen/GameNexumVita/releases/tag/1.4.1",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Paxrisen/GameNexumVita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Paxrisen/GameNexumVita/releases/download/1.4.1/GameNexumVita_v1.4.1.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "implosion-never-lose-hope",
     "tid": "IMPL00001",
     "n": "Implosion: Never Lose Hope",
@@ -303,7 +347,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/dtwnkhung/Implosion_psvita_port/releases/download/v1.0.3/implosion_vita.vpk",
+        "u": "https://archive.org/download/implosion-never-lose-hope-ps-vita/implosion-never-lose-hope%20v1.0.3.vpk",
         "sz": 1164502,
         "rec": true
       },
@@ -653,6 +697,47 @@
     ]
   },
   {
+    "id": "rustedmossvita",
+    "tid": "RMSS00001",
+    "n": "Rusted Moss",
+    "d": "Port del juego RustedMoss con gamemaker 2.3 TEST",
+    "ld": "Runner para PS Vita que ejecuta el `data.win` **original** de Rusted Moss (Steam, App 1772830). Hace falta tu propia copia legal. No es oficial ni está afiliado con los autores del juego. **En pruebas**: en una Vita arranca y se juega el principio; no se ha jugado entero. Ver docs/ROADMAP.md.",
+    "aids": [
+      "botarguirix"
+    ],
+    "cid": "plugins",
+    "sids": [
+      "other"
+    ],
+    "req": "- no data",
+    "st": "Archive",
+    "v": "0.3-preview",
+    "vd": "2026-12-25",
+    "sz": 2277397,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rustedmossvita/c0c780b495d325a5e79f5c77d7ae5c19385608760a7846febb7560d105e65ff6.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rustedmossvita/e4a573980eee065af43dda722c363336a0bdb01eebc5729d6d8f21b714529d06.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rustedmossvita/6fb8ee2ab9de25939636891427c6fd59ca78ca8adcc90a30caf5336664e42c75.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1506669816",
+    "su": "https://github.com/Botarguirix/RustedMossVita",
+    "rp": "https://github.com/Botarguirix/RustedMossVita/releases/tag/v0.3",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Botarguirix/RustedMossVita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Botarguirix/RustedMossVita/releases/download/v0.3/RustedMossVita.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "skate-3-vita",
     "tid": "SKTV00001",
     "n": "Skate 3 Vita",
@@ -783,6 +868,47 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://github.com/WolffsRoom/WolffsStore/releases/download/v1.3.34/WolffsStore.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "z-vita",
+    "tid": "ZVIT00002",
+    "n": "Z-Vita Setup",
+    "d": "An unofficial native PS Vita port of the PC game *Z* by The Bitmap Brothers (GOG version).",
+    "ld": "An unofficial native PS Vita port of the PC game *Z* by The Bitmap Brothers (GOG version).",
+    "aids": [
+      "paxrisen"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- Z-Vita ships no game files and no game code. You need your own copy of the game. A patcher turns\n- Firmware with HENkaku / Ensō, and VitaShell (https://github.com/TheOfficialFloW/VitaShell)\n- Enable Unsafe Homebrew switched on in HENkaku Settings\n- Copy the complete game folder to ux0:data/Z/, so that ux0:data/Z/Z.exe exists.\n- Both players need Z-Vita and their own game files, in the same version.",
+    "st": "Archive",
+    "v": "1.0",
+    "vd": "2026-12-25",
+    "sz": 973952,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/z-vita/842df6b208c7d6bcb42fbe6a9ad2a4d0e82a5734cddbbee85bd478ba019e1600.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/z-vita/41b72b6c5b618a2c7a83af5232a8da287c23b2119097ae0cac8d2eccdd0579d3.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/z-vita/23b2e02ec88525a99c740de91ad92aff8704e19ecb26d6be62dadaf9153d8d96.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1511590575",
+    "su": "https://github.com/Paxrisen/z-vita",
+    "rp": "https://github.com/Paxrisen/z-vita/releases/tag/1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Paxrisen/z-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Paxrisen/z-vita/releases/download/1.0/Z-Vita-Info_1.0.vpk",
         "rec": true
       }
     ]

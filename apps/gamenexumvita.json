@@ -1,0 +1,44 @@
+{
+  "id": "gamenexumvita",
+  "tid": "GNXV00001",
+  "n": "GameNexumVita",
+  "d": "An all-in-one suite and optional LiveArea replacement for the PS Vita, in the design of the GameNexum app.",
+  "ld": "An all-in-one suite and optional LiveArea replacement for the PS Vita, in the design of the GameNexum app.",
+  "aids": [
+    "paxrisen"
+  ],
+  "cid": "utilities",
+  "sids": [
+    "updater"
+  ],
+  "req": "- PS Vita or PS TV with HENkaku / Ensō (taiHEN). Enable unsafe homebrew in the HENkaku settings.",
+  "st": "Archive",
+  "v": "1.4.1",
+  "vd": "2026-12-25",
+  "sz": 36387406,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gamenexumvita/1f095f8e521f60438c754f45a88302930420d48935bacd5cde0f23846ebd3251.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gamenexumvita/9f2fbbe923adf4447cc3768058caf6d0fe19116307a94208f05a4555b3e82aa4.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gamenexumvita/9b88d48bb0b3ad5f6d03ad60045b64ae573aeb88d67fc9c50c3ea01c115e37a2.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gamenexumvita/967d69ee8176e7299f6506af62a8884f0f2d27859d2768005680bb2962138400.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gamenexumvita/5c99e8ac5cff0aad542bf2f5b13ae98ca0bd1890f3ca44887da3eaca5227b1c9.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gamenexumvita/ff5bef0ad986cf56f2391b163a3f9db7e197156ba76587aee5a5ef4027bfc61f.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1492963439",
+  "su": "https://github.com/Paxrisen/GameNexumVita",
+  "rp": "https://github.com/Paxrisen/GameNexumVita/releases/tag/1.4.1",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/Paxrisen/GameNexumVita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/Paxrisen/GameNexumVita/releases/download/1.4.1/GameNexumVita_v1.4.1.vpk",
+      "rec": true
+    }
+  ]
+}

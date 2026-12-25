@@ -1,0 +1,41 @@
+{
+  "id": "rustedmossvita",
+  "tid": "RMSS00001",
+  "n": "Rusted Moss",
+  "d": "Port del juego RustedMoss con gamemaker 2.3 TEST",
+  "ld": "Runner para PS Vita que ejecuta el `data.win` **original** de Rusted Moss (Steam, App 1772830). Hace falta tu propia copia legal. No es oficial ni está afiliado con los autores del juego. **En pruebas**: en una Vita arranca y se juega el principio; no se ha jugado entero. Ver docs/ROADMAP.md.",
+  "aids": [
+    "botarguirix"
+  ],
+  "cid": "plugins",
+  "sids": [
+    "other"
+  ],
+  "req": "- no data",
+  "st": "Archive",
+  "v": "0.3-preview",
+  "vd": "2026-12-25",
+  "sz": 2277397,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rustedmossvita/c0c780b495d325a5e79f5c77d7ae5c19385608760a7846febb7560d105e65ff6.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rustedmossvita/e4a573980eee065af43dda722c363336a0bdb01eebc5729d6d8f21b714529d06.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rustedmossvita/6fb8ee2ab9de25939636891427c6fd59ca78ca8adcc90a30caf5336664e42c75.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1506669816",
+  "su": "https://github.com/Botarguirix/RustedMossVita",
+  "rp": "https://github.com/Botarguirix/RustedMossVita/releases/tag/v0.3",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/Botarguirix/RustedMossVita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/Botarguirix/RustedMossVita/releases/download/v0.3/RustedMossVita.vpk",
+      "rec": true
+    }
+  ]
+}
