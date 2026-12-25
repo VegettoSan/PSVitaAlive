@@ -47,6 +47,57 @@
     "ua": "2026-12-14T14:34:22+00:00"
   },
   {
+    "id": "psv-cleaner",
+    "tid": "CLEAN0000",
+    "n": "Psv Cleaner",
+    "d": "",
+    "ld": "PSV Cleaner is a powerful and user-friendly temporary files cleaner. This tool helps you free up valuable storage space by safely removing temporary files, cache data, and system dumps that accumulate over time.",
+    "aids": [
+      "theherogac"
+    ],
+    "cid": "games",
+    "sids": [
+      "other"
+    ],
+    "v": "1.19",
+    "vd": "2026-12-25",
+    "req": "Not specified",
+    "sz": 272454,
+    "st": "Legacy",
+    "ic": "https://archive.org/download/psvitaalive-psv-cleaner/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-psv-cleaner/shot_01.png"
+    ],
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/theheroGAC/PSV-Cleaner/releases/download/1.19/PSV_Cleaner.vpk",
+        "rec": true
+      },
+      {
+        "t": "Official Website",
+        "n": "Release Page",
+        "u": "https://github.com/theheroGAC/PSV-Cleaner/releases/tag/1.15"
+      },
+      {
+        "t": "Repository",
+        "n": "Repositorio",
+        "u": "https://github.com/theheroGAC/PSV-Cleaner"
+      },
+      {
+        "t": "Official Website",
+        "n": "Release Page",
+        "u": "https://github.com/theheroGAC/PSV-Cleaner/releases/tag/1.16"
+      }
+    ],
+    "sn": "NeoVitaDB",
+    "si": "1454",
+    "su": "https://github.com/theheroGAC/PSV-Cleaner",
+    "rp": "https://github.com/theheroGAC/PSV-Cleaner/releases/tag/1.15",
+    "ua": "2026-08-13T15:34:48.720960+00:00"
+  },
+  {
     "id": "apollo-save-tool",
     "tid": "NP0APOLLO",
     "n": "Apollo Save Tool",
@@ -527,6 +578,46 @@
     ]
   },
   {
+    "id": "nfs3",
+    "tid": "NFS300001",
+    "n": "Need for Speed III: Hot Pursuit",
+    "d": "Need for Speed III: Hot Pursuit native port for PS3, PS Vita and Windows (static recompilation; bring your own game)",
+    "ld": "A native port of **Need for Speed III: Hot Pursuit** (1998) with the community **Modern Patch v1.6.1**, for **PlayStation 3**, **PS Vita** and **Windows**. The game program is translated to C by this project's own static recompiler. It runs natively with its own renderer, sound and controls. There is no emulator and no Windows compatibility layer.",
+    "aids": [
+      "buyukcaglar"
+    ],
+    "cid": "ports",
+    "sids": [
+      "racing"
+    ],
+    "req": "- The downloads contain no game data. You need your own copy of the game (a PC disc) and the free\n- PS Vita: copy the same four to ux0:data/NFS3/GAME/.\n- NEEDS: a PS Vita or PlayStation TV with HENkaku/Enso and VitaShell, about 500 MB free on ux0:.\n- COPY THE GAME FILES (once)",
+    "st": "Archive",
+    "v": "1.3.9",
+    "vd": "2026-12-25",
+    "sz": 5086675,
+    "ic": "https://archive.org/download/psvitaalive-nfs3/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-nfs3/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1481446650",
+    "su": "https://github.com/Buyukcaglar/NFS3",
+    "rp": "https://github.com/Buyukcaglar/NFS3/releases/tag/v1.2",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Buyukcaglar/NFS3"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Buyukcaglar/NFS3/releases/download/v1.3.9/NFS3-v1.3.9-PSVita-nodata.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "nfs4",
     "tid": "NFS400001",
     "n": "Need for Speed: High Stakes",
@@ -711,9 +802,9 @@
     ],
     "req": "- no data",
     "st": "Archive",
-    "v": "0.3-preview",
+    "v": "0.4",
     "vd": "2026-12-25",
-    "sz": 2277397,
+    "sz": 2286349,
     "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rustedmossvita/c0c780b495d325a5e79f5c77d7ae5c19385608760a7846febb7560d105e65ff6.png",
     "ss": [
       "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rustedmossvita/e4a573980eee065af43dda722c363336a0bdb01eebc5729d6d8f21b714529d06.png",
@@ -732,7 +823,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Botarguirix/RustedMossVita/releases/download/v0.3/RustedMossVita.vpk",
+        "u": "https://github.com/Botarguirix/RustedMossVita/releases/download/v0.4/RustedMossVita.vpk",
         "rec": true
       }
     ]
@@ -3423,46 +3514,6 @@
     "ic": "https://archive.org/download/NFSCVita/icon0.png",
     "ss": [
       "https://archive.org/download/NFSCVita/shot0.png"
-    ]
-  },
-  {
-    "id": "nfs3",
-    "tid": "NFS300001",
-    "n": "Need for Speed III: Hot Pursuit",
-    "d": "Need for Speed III: Hot Pursuit native port for PS3, PS Vita and Windows (static recompilation; bring your own game)",
-    "ld": "A native port of **Need for Speed III: Hot Pursuit** (1998) with the community **Modern Patch v1.6.1**, for **PlayStation 3**, **PS Vita** and **Windows**. The game program is translated to C by this project's own static recompiler. It runs natively with its own renderer, sound and controls. There is no emulator and no Windows compatibility layer.",
-    "aids": [
-      "buyukcaglar"
-    ],
-    "cid": "ports",
-    "sids": [
-      "racing"
-    ],
-    "req": "- The downloads contain no game data. You need your own copy of the game (a PC disc) and the free\n- PS Vita: copy the same four to ux0:data/NFS3/GAME/.\n- NEEDS: a PS Vita or PlayStation TV with HENkaku/Enso and VitaShell, about 500 MB free on ux0:.\n- COPY THE GAME FILES (once)",
-    "st": "Archive",
-    "v": "1.3.8",
-    "vd": "2026-12-22",
-    "sz": 5086690,
-    "ic": "https://archive.org/download/psvitaalive-nfs3/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-nfs3/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1481446650",
-    "su": "https://github.com/Buyukcaglar/NFS3",
-    "rp": "https://github.com/Buyukcaglar/NFS3/releases/tag/v1.2",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/Buyukcaglar/NFS3"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-nfs3/nfs3%20v1.3.8.vpk",
-        "rec": true
-      }
     ]
   },
   {
@@ -17725,57 +17776,6 @@
       "https://archive.org/download/ridge-racer-slipstream-vita/shot2.jpg",
       "https://archive.org/download/ridge-racer-slipstream-vita/shot3.jpg"
     ]
-  },
-  {
-    "id": "psv-cleaner",
-    "tid": "CLEAN0000",
-    "n": "Psv Cleaner",
-    "d": "",
-    "ld": "PSV Cleaner is a powerful and user-friendly temporary files cleaner. This tool helps you free up valuable storage space by safely removing temporary files, cache data, and system dumps that accumulate over time.",
-    "aids": [
-      "theherogac"
-    ],
-    "cid": "games",
-    "sids": [
-      "other"
-    ],
-    "v": "1.18",
-    "vd": "2026-11-17",
-    "req": "Not specified",
-    "sz": 223678,
-    "st": "Legacy",
-    "ic": "https://archive.org/download/psvitaalive-psv-cleaner/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-psv-cleaner/shot_01.png"
-    ],
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-psv-cleaner/psv-cleaner%20v1.18.vpk",
-        "rec": true
-      },
-      {
-        "t": "Official Website",
-        "n": "Release Page",
-        "u": "https://github.com/theheroGAC/PSV-Cleaner/releases/tag/1.15"
-      },
-      {
-        "t": "Repository",
-        "n": "Repositorio",
-        "u": "https://github.com/theheroGAC/PSV-Cleaner"
-      },
-      {
-        "t": "Official Website",
-        "n": "Release Page",
-        "u": "https://github.com/theheroGAC/PSV-Cleaner/releases/tag/1.16"
-      }
-    ],
-    "sn": "NeoVitaDB",
-    "si": "1454",
-    "su": "https://github.com/theheroGAC/PSV-Cleaner",
-    "rp": "https://github.com/theheroGAC/PSV-Cleaner/releases/tag/1.15",
-    "ua": "2026-08-13T15:34:48.720960+00:00"
   },
   {
     "id": "vita-moonlight",
