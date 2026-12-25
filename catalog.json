@@ -25,7 +25,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/CuriousFox446/Metroid-Prime-Vita-Port/releases/download/1.11/MetroidPrimeVita.vpk",
+        "u": "https://archive.org/download/psvitaalive-metroid-prime-ps-vita/metroid-prime%20v1.11.vpk",
         "sz": 14264629,
         "rec": true
       },
@@ -96,7 +96,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Buyukcaglar/nfs4/releases/download/v1.0.3/NFS4-v1.0.3-PSVita-nodata.vpk",
+        "u": "https://archive.org/download/psvitaalive-nfs4-nfs400001/nfs4%20v1.0.3.vpk",
         "rec": true
       }
     ]
@@ -136,7 +136,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/frangarcj/p3fes-recompiled/releases/download/v0.1.0-beta.3/P3FES-Vita-v0.1.0-beta.3.vpk",
+        "u": "https://archive.org/download/psvitaalive-p3fes-recompiled-p3fes0001/p3fes-recompiled%20v0.1.0-beta.3.vpk",
         "rec": true
       }
     ]
@@ -571,7 +571,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/podlezlpetzr/Kinghts-and-Merchants-PSVita/releases/download/v0.18/kam_vita.vpk",
+        "u": "https://archive.org/download/psvitaalive-kinghts-and-merchants-psvita-kamr00001/kinghts-and-merchants-psvita%20v0.18.vpk",
         "rec": true
       }
     ]
@@ -713,7 +713,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Buyukcaglar/nfspu/releases/download/v1.0.2/NFSPU-v1.0.2-PSVita-nodata.vpk",
+        "u": "https://archive.org/download/psvitaalive-nfspu-nfspu0001/nfspu%20v1.0.2.vpk",
         "rec": true
       }
     ]
@@ -916,7 +916,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/nyirsh/vitals/releases/download/2.6/psv-vitals-app.vpk",
+        "u": "https://archive.org/download/psvitaalive-vitals-tls-vita/vitals-tls-vita%20v2.6.vpk",
         "sz": 5706648,
         "rec": true
       }
@@ -960,7 +960,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/DIGP1/VitaTube/releases/download/v2.4.0/VitaTube.vpk",
+        "u": "https://archive.org/download/psvitaalive-vitatube/vitatube%20v2.4.0.vpk",
         "rec": true
       }
     ]
@@ -1000,7 +1000,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/WolffsRoom/WolffsStore/releases/download/v1.3.30/WolffsStore.vpk",
+        "u": "https://archive.org/download/psvitaalive-wolffsstore/wolffsstore%20v1.3.30.vpk",
         "rec": true
       }
     ]
