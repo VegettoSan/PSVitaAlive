@@ -1,0 +1,74 @@
+{
+  "app_id": "gamenexumvita",
+  "identifier": "psvitaalive-gamenexumvita-gnxv00001",
+  "source_url": "https://github.com/Paxrisen/GameNexumVita/releases/download/1.4.1/GameNexumVita_v1.4.1.vpk",
+  "files": {
+    "gamenexumvita v1.4.1.vpk": {
+      "size": 36387406,
+      "md5": "7bf0334f0fd85e225465639a046d7ad8",
+      "sha256": "00f74d4d0d63add247c2c0600a6011b5a4706cb46b3369dafdc5867f636a4220"
+    },
+    "icon0.png": {
+      "size": 13902,
+      "md5": "e8b2c7671e1686a2c603454a8c6e28fb",
+      "sha256": "1f095f8e521f60438c754f45a88302930420d48935bacd5cde0f23846ebd3251"
+    },
+    "shot_01.png": {
+      "size": 238914,
+      "md5": "00cd244ef7a0844aec39d24b98879532",
+      "sha256": "9f2fbbe923adf4447cc3768058caf6d0fe19116307a94208f05a4555b3e82aa4"
+    },
+    "shot_02.png": {
+      "size": 130043,
+      "md5": "b40ea6c23034a2dedbb2aea9f7d6f957",
+      "sha256": "9b88d48bb0b3ad5f6d03ad60045b64ae573aeb88d67fc9c50c3ea01c115e37a2"
+    },
+    "shot_03.png": {
+      "size": 133881,
+      "md5": "d71ae214c998fbcaceb40db0f47c44ec",
+      "sha256": "967d69ee8176e7299f6506af62a8884f0f2d27859d2768005680bb2962138400"
+    },
+    "shot_04.png": {
+      "size": 165334,
+      "md5": "eaa54b3e839f62798a6f81a59bac2e6e",
+      "sha256": "5c99e8ac5cff0aad542bf2f5b13ae98ca0bd1890f3ca44887da3eaca5227b1c9"
+    },
+    "shot_05.png": {
+      "size": 175891,
+      "md5": "1a436b00ce845e88f29665d356c382b5",
+      "sha256": "ff5bef0ad986cf56f2391b163a3f9db7e197156ba76587aee5a5ef4027bfc61f"
+    },
+    "SOURCES.txt": {
+      "size": 1339,
+      "md5": "b9d81733916c1089bb3a6ebbf2d9320a",
+      "sha256": "f61193cd51f9445a99c94ec2c7cbe79fda3e1f2dbaf8b6e9d64a19fa4e09b5df"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gamenexumvita/1f095f8e521f60438c754f45a88302930420d48935bacd5cde0f23846ebd3251.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gamenexumvita/9f2fbbe923adf4447cc3768058caf6d0fe19116307a94208f05a4555b3e82aa4.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gamenexumvita/9b88d48bb0b3ad5f6d03ad60045b64ae573aeb88d67fc9c50c3ea01c115e37a2.png": "shot_02.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gamenexumvita/967d69ee8176e7299f6506af62a8884f0f2d27859d2768005680bb2962138400.png": "shot_03.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gamenexumvita/5c99e8ac5cff0aad542bf2f5b13ae98ca0bd1890f3ca44887da3eaca5227b1c9.png": "shot_04.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gamenexumvita/ff5bef0ad986cf56f2391b163a3f9db7e197156ba76587aee5a5ef4027bfc61f.png": "shot_05.png"
+  },
+  "attempted": [
+    "gamenexumvita v1.4.1.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-25T17:49:30+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "GNXV00001",
+    "name": "GameNexumVita",
+    "search_title": "GameNexumVita",
+    "version": "1.4.1",
+    "repo": "Paxrisen/GameNexumVita",
+    "tag": "1.4.1",
+    "asset": "GameNexumVita_v1.4.1.vpk",
+    "url": "https://github.com/Paxrisen/GameNexumVita/releases/download/1.4.1/GameNexumVita_v1.4.1.vpk",
+    "size": 36387406,
+    "sha256": "00f74d4d0d63add247c2c0600a6011b5a4706cb46b3369dafdc5867f636a4220",
+    "creator": "Paxrisen"
+  }
+}
