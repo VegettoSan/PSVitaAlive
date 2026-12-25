@@ -11,10 +11,10 @@
   "sids": [
     "other"
   ],
-  "v": "1.18",
-  "vd": "2026-11-17",
+  "v": "1.19",
+  "vd": "2026-12-25",
   "req": "Not specified",
-  "sz": 223678,
+  "sz": 272454,
   "st": "Legacy",
   "ic": "https://archive.org/download/psvitaalive-psv-cleaner/icon0.png",
   "ss": [
@@ -24,7 +24,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-psv-cleaner/psv-cleaner%20v1.18.vpk",
+      "u": "https://github.com/theheroGAC/PSV-Cleaner/releases/download/1.19/PSV_Cleaner.vpk",
       "rec": true
     },
     {

@@ -13,9 +13,9 @@
   ],
   "req": "- no data",
   "st": "Archive",
-  "v": "0.3-preview",
+  "v": "0.4",
   "vd": "2026-12-25",
-  "sz": 2277397,
+  "sz": 2286349,
   "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rustedmossvita/c0c780b495d325a5e79f5c77d7ae5c19385608760a7846febb7560d105e65ff6.png",
   "ss": [
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rustedmossvita/e4a573980eee065af43dda722c363336a0bdb01eebc5729d6d8f21b714529d06.png",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/Botarguirix/RustedMossVita/releases/download/v0.3/RustedMossVita.vpk",
+      "u": "https://github.com/Botarguirix/RustedMossVita/releases/download/v0.4/RustedMossVita.vpk",
       "rec": true
     }
   ]
