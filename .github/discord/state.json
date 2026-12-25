@@ -1710,6 +1710,9 @@
     "GNS111111": {
       "version": "v.1.0"
     },
+    "GNXV00001": {
+      "version": "1.4.1"
+    },
     "GOFVITA00": {
       "version": "01.01"
     },
@@ -3546,6 +3549,9 @@
     "RLYX00004": {
       "version": "v.1.00"
     },
+    "RMSS00001": {
+      "version": "0.3-preview"
+    },
     "RMTCLI001": {
       "version": "v.1.12"
     },
@@ -5204,6 +5210,9 @@
     },
     "ZUSA42069": {
       "version": "1.01"
+    },
+    "ZVIT00002": {
+      "version": "1.0"
     },
     "ZWWV00001": {
       "version": "1.0.0"
