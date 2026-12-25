@@ -37,18 +37,6 @@
       },
       "created_at": "2026-12-16T22:40:22+00:00"
     },
-    "ac80aeea766a9d30457759bb9218222557a7c1d9bdf3941b299a27ea4abb2c0d": {
-      "app_id": "soccer-physics",
-      "identifier": "psvitaalive-soccer-physics",
-      "filename": "media_6768358ade05e1638f6a89a6c4b34a20ed5a77bd5ae8bf8e0e3f4386b51b1430.png",
-      "source_url": "https://raw.githubusercontent.com/disp06/Soccer_Physics_ps_vita/6dc2c3b24ed125380808a8ab150bb1ea509d4395/screenshots/menu.png",
-      "info": {
-        "size": 124976,
-        "md5": "da84c5a477435f752e91fb0f72b55b93",
-        "sha256": "6768358ade05e1638f6a89a6c4b34a20ed5a77bd5ae8bf8e0e3f4386b51b1430"
-      },
-      "created_at": "2026-12-24T22:07:15+00:00"
-    },
     "bbebf20f0d5190f77aff8e235cd317bf27035b1063263ee85f82e84b22e2619b": {
       "app_id": "superchix-76",
       "identifier": "psvitaalive-superchix-76-schix0076",
@@ -430,6 +418,14 @@
       "source_url": "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/v1.11-coverflow.png",
       "sha256": "b6deb2e9b744d474d929c1c1aee7c18fec717ee4d6846caa502b591ea31ee703",
       "completed_at": "2026-12-25T01:35:45+00:00"
+    },
+    "ac80aeea766a9d30457759bb9218222557a7c1d9bdf3941b299a27ea4abb2c0d": {
+      "app_id": "soccer-physics",
+      "identifier": "psvitaalive-soccer-physics",
+      "filename": "media_6768358ade05e1638f6a89a6c4b34a20ed5a77bd5ae8bf8e0e3f4386b51b1430.png",
+      "source_url": "https://raw.githubusercontent.com/disp06/Soccer_Physics_ps_vita/6dc2c3b24ed125380808a8ab150bb1ea509d4395/screenshots/menu.png",
+      "sha256": "6768358ade05e1638f6a89a6c4b34a20ed5a77bd5ae8bf8e0e3f4386b51b1430",
+      "completed_at": "2026-12-25T01:38:09+00:00"
     }
   }
 }
