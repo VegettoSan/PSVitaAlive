@@ -1,0 +1,68 @@
+{
+  "app_id": "fifa-street-vita",
+  "identifier": "psvitaalive-fifa-street-vita-fifs00001",
+  "source_url": "https://github.com/vitarchy/fifa-street-vita/releases/download/v1.0/fifa-street-vita-1.0.vpk",
+  "files": {
+    "fifa-street-vita v1.0.vpk": {
+      "size": 7629136,
+      "md5": "5ce54fc88cea7691b5a6593a7cd24a8f",
+      "sha256": "fac8e545c8b387310d63a7cdcf14c6d3b4a99238916cba08c8225f3b8d7925d1"
+    },
+    "icon0.png": {
+      "size": 15792,
+      "md5": "1cc20dba8e64fb46fb8659255f904d37",
+      "sha256": "00ffb0f2c94a75f9becbd02137daef78e48f9a2dae1bcac3fe36d3bd594f397f"
+    },
+    "shot_01.jpg": {
+      "size": 199884,
+      "md5": "2479bb01f921d1e83182ce18081c5887",
+      "sha256": "62cace49f53c5a895663d2fdf95a3cd648eef693972d9f7930400c56a6af089e"
+    },
+    "shot_02.jpg": {
+      "size": 180820,
+      "md5": "9a9cb37fe7ff182715473527c0ec5ce1",
+      "sha256": "86adba25baf33482fcfb00ac75b2c78358bd97797fcbbb8fda8831368b8d5297"
+    },
+    "shot_03.jpg": {
+      "size": 208040,
+      "md5": "f7dca63a9798360c889e73c680306c19",
+      "sha256": "6e3d00cf7c4386df5aab4776bb5c8bb40d66d640bc5151d0e48f936d4d262340"
+    },
+    "shot_04.jpg": {
+      "size": 208240,
+      "md5": "e7a8f6b6b5319db09441878324a895fd",
+      "sha256": "aea93829e642ac544e0e46771b488638646032831c582e7e4ddb02395ec3eae4"
+    },
+    "SOURCES.txt": {
+      "size": 849,
+      "md5": "13bcc1229773daa02d3106f32c091018",
+      "sha256": "09f964aba7bbb438d3a2e4da6ed6d4b72da5b61868f8893107bbd0b21ea29ab5"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/vitarchy/fifa-street-vita/main/profile/vita/icon0.png": "icon0.png",
+    "https://raw.githubusercontent.com/vitarchy/fifa-street-vita/main/screenshots/berlin.jpg": "shot_01.jpg",
+    "https://raw.githubusercontent.com/vitarchy/fifa-street-vita/main/screenshots/rio.jpg": "shot_02.jpg",
+    "https://raw.githubusercontent.com/vitarchy/fifa-street-vita/main/screenshots/marseille.jpg": "shot_03.jpg",
+    "https://raw.githubusercontent.com/vitarchy/fifa-street-vita/main/screenshots/barcelona-goal.jpg": "shot_04.jpg"
+  },
+  "attempted": [
+    "fifa-street-vita v1.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-25T01:21:44+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "FIFS00001",
+    "name": "FIFA Street (2005)",
+    "search_title": "FIFA Street (2005)",
+    "version": "1.0",
+    "repo": "vitarchy/fifa-street-vita",
+    "tag": "v1.0",
+    "asset": "fifa-street-vita-1.0.vpk",
+    "url": "https://github.com/vitarchy/fifa-street-vita/releases/download/v1.0/fifa-street-vita-1.0.vpk",
+    "size": 7629136,
+    "sha256": "fac8e545c8b387310d63a7cdcf14c6d3b4a99238916cba08c8225f3b8d7925d1",
+    "creator": "vitarchy"
+  }
+}
