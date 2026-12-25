@@ -13,9 +13,9 @@
   ],
   "req": "- PS Vita or PS TV with HENkaku / Ensō (taiHEN). Enable unsafe homebrew in the HENkaku settings.",
   "st": "Archive",
-  "v": "1.4.1",
+  "v": "1.4.2",
   "vd": "2026-12-25",
-  "sz": 36387406,
+  "sz": 36413821,
   "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gamenexumvita/1f095f8e521f60438c754f45a88302930420d48935bacd5cde0f23846ebd3251.png",
   "ss": [
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gamenexumvita/9f2fbbe923adf4447cc3768058caf6d0fe19116307a94208f05a4555b3e82aa4.png",
@@ -37,7 +37,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/Paxrisen/GameNexumVita/releases/download/1.4.1/GameNexumVita_v1.4.1.vpk",
+      "u": "https://github.com/Paxrisen/GameNexumVita/releases/download/1.4.2/GameNexumVita_v1.4.2.vpk",
       "rec": true
     }
   ]
