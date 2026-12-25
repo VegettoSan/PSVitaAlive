@@ -11,10 +11,10 @@
   "sids": [
     "launcher"
   ],
-  "v": "0.6.3",
+  "v": "0.6.4",
   "vd": "2026-12-25",
   "req": "Not specified",
-  "sz": 14513057,
+  "sz": 14645623,
   "st": "Verified",
   "ic": "https://archive.org/download/psvitaalive-modernflow/icon0.png",
   "ss": [
@@ -28,7 +28,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/Eurycake/Modernflow/releases/download/v0.6.3/modernflow_v0.6.3.vpk",
+      "u": "https://github.com/Eurycake/Modernflow/releases/download/v0.6.4/modernflow_v0.6.4.vpk",
       "rec": true
     },
     {

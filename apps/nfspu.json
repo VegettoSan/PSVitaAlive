@@ -13,9 +13,9 @@
   ],
   "req": "- The release files contain no game data and none of the patch's files: you need your own copy of the game\n- The downloads contain no game data. You need your own copy of the game (a PC disc) and\n- PS Vita: copy the same six to ux0:data/NFSPU/GAME/.\n- NEEDS: a PS Vita or PlayStation TV with HENkaku/Enso and VitaShell, about 600 MB free on ux0:.\n- COPY THE GAME FILES (once)\n- nfs5verok106.zip unpacked over them, replacing files. Copy these from it to ux0:data/NFSPU/GAME/ :",
   "st": "Archive",
-  "v": "1.0.2",
-  "vd": "2026-12-24",
-  "sz": 5925555,
+  "v": "1.0.3",
+  "vd": "2026-12-25",
+  "sz": 5926355,
   "ic": "https://archive.org/download/psvitaalive-nfspu-nfspu0001/icon0.png",
   "ss": [
     "https://archive.org/download/psvitaalive-nfspu-nfspu0001/shot_01.jpg",
@@ -36,7 +36,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-nfspu-nfspu0001/nfspu%20v1.0.2.vpk",
+      "u": "https://github.com/Buyukcaglar/nfspu/releases/download/v1.0.3/NFSPU-v1.0.3-PSVita-nodata.vpk",
       "rec": true
     }
   ]

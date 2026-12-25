@@ -11,10 +11,10 @@
   "sids": [
     "file-manager"
   ],
-  "v": "2.4.0",
-  "vd": "2026-10-17",
+  "v": "2.5.0",
+  "vd": "2026-12-25",
   "req": "Not specified",
-  "sz": 7343637,
+  "sz": 7509529,
   "st": "Legacy",
   "ic": "https://archive.org/download/psvitaalive-apollo-save-tool/icon0.png",
   "ss": [
@@ -28,7 +28,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-apollo-save-tool/apollo-save-tool%20v2.4.0.vpk",
+      "u": "https://github.com/bucanero/apollo-vita/releases/download/v2.5.0/apollo-vita.vpk",
       "rec": true
     },
     {
