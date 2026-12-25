@@ -133,6 +133,20 @@
       "reconcile_checks": 0,
       "retry_uploads": 0,
       "last_checked_at": "2026-12-25T18:58:10+00:00"
+    },
+    "nfspu": {
+      "version": "1.0.3",
+      "source_url": "https://github.com/Buyukcaglar/nfspu/releases/download/v1.0.3/NFSPU-v1.0.3-PSVita-nodata.vpk",
+      "archive_identifier": "psvitaalive-nfspu-nfspu0001",
+      "filename": "nfspu v1.0.3.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-25T19:07:48+00:00",
+      "size_bytes": 5926355,
+      "title_id": "NFSPU0001",
+      "sha256": "aae4a36eba6add254c8e168d3bc966964238ef900a1e75ec2640007a93eb472d",
+      "md5": "3350c8210d0beb26ed37b85437857fa9",
+      "reconcile_checks": 0,
+      "retry_uploads": 0
     }
   },
   "superseded": {
@@ -525,14 +539,6 @@
       "source_url": "https://github.com/xesf/manhunt-releases/releases/download/v0.15.0/manhunt-v0.15.0-vita.vpk",
       "queued_at": "2026-12-25T16:57:11+00:00",
       "last_deferred_at": "2026-12-25T17:44:14+00:00",
-      "last_status": "BATCH_INTERRUPTED"
-    },
-    {
-      "app_id": "nfs4",
-      "version": "1.0.4",
-      "source_url": "https://github.com/Buyukcaglar/nfs4/releases/download/v1.0.4/NFS4-v1.0.4-PSVita-nodata.vpk",
-      "queued_at": "2026-12-25T16:57:11+00:00",
-      "last_deferred_at": "2026-12-25T16:57:11+00:00",
       "last_status": "BATCH_INTERRUPTED"
     },
     {
