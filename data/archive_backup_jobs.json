@@ -44,21 +44,6 @@
       "retry_uploads": 0,
       "last_checked_at": "2026-12-21T15:18:19+00:00"
     },
-    "implosion-never-lose-hope": {
-      "version": "1.0.2",
-      "source_url": "https://github.com/dtwnkhung/Implosion_psvita_port/releases/download/v1.0.2/implosion_vita.vpk",
-      "archive_identifier": "implosion-never-lose-hope-ps-vita",
-      "filename": "implosion-never-lose-hope v1.0.2.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-22T16:47:38+00:00",
-      "size_bytes": 1162892,
-      "title_id": "IMPL00001",
-      "sha256": "b0ee4e63ef92c6e2360853440a48ad0beda0271d333f913bf7aea8ff3961f0e3",
-      "md5": "e89ed88a8d889deeb8f268a376396de3",
-      "reconcile_checks": 0,
-      "retry_uploads": 0,
-      "last_checked_at": "2026-12-22T16:47:43+00:00"
-    },
     "manhunt": {
       "version": "0.14.0",
       "source_url": "https://github.com/xesf/manhunt-releases/releases/download/v0.14.0/manhunt-v0.14.0-vita.vpk",
@@ -404,6 +389,28 @@
         "checks": 0,
         "superseded_at": "2026-12-24T18:52:43+00:00",
         "superseded_by": "1.25"
+      }
+    },
+    "implosion-never-lose-hope": {
+      "implosion-never-lose-hope v1.0.2.vpk": {
+        "version": "1.0.2",
+        "source_url": "https://github.com/dtwnkhung/Implosion_psvita_port/releases/download/v1.0.2/implosion_vita.vpk",
+        "archive_identifier": "implosion-never-lose-hope-ps-vita",
+        "filename": "implosion-never-lose-hope v1.0.2.vpk",
+        "status": "TRANSFER_PREPARED",
+        "created_at": "2026-12-22T16:47:38+00:00",
+        "size_bytes": 1162892,
+        "title_id": "IMPL00001",
+        "sha256": "b0ee4e63ef92c6e2360853440a48ad0beda0271d333f913bf7aea8ff3961f0e3",
+        "md5": "e89ed88a8d889deeb8f268a376396de3",
+        "reconcile_checks": 0,
+        "retry_uploads": 0,
+        "last_checked_at": "2026-12-22T16:47:43+00:00",
+        "recovery_status": "SUPERSEDED_ABANDONED",
+        "checks": 0,
+        "superseded_at": "2026-12-25T16:55:19+00:00",
+        "superseded_by": "1.0.3",
+        "recovery_detail": "Superseded by a newer current version; no historical retry"
       }
     }
   },
