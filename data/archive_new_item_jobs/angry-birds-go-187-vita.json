@@ -1,0 +1,50 @@
+{
+  "app_id": "angry-birds-go-187-vita",
+  "identifier": "psvitaalive-angry-birds-go-187-vita-abgo00187",
+  "source_url": "https://github.com/Masturbeto/abgo-187-vita/releases/download/v1.0/AngryBirdsGo187.vpk",
+  "files": {
+    "angry-birds-go-187-vita v1.0.vpk": {
+      "size": 3457378,
+      "md5": "77f9431097cb0a51907f398cad250f6c",
+      "sha256": "da2bfd895f6db32ea0ffdf6cce49a1d25577410985b49ed9c13cc11e713644ac"
+    },
+    "icon0.png": {
+      "size": 12473,
+      "md5": "f207b19674f358d7dbeb227f7fa14e15",
+      "sha256": "60223a37beec19b1410bf8c79cd6e5398e247f640b180d10c720e101cabe78bf"
+    },
+    "shot_01.png": {
+      "size": 204947,
+      "md5": "0f95aa1c782859a8449cd778a2e20e85",
+      "sha256": "21b219237c9922f6484c65cb56d50bcc9411ce4c58d7dc9cd715846a1789c30b"
+    },
+    "SOURCES.txt": {
+      "size": 538,
+      "md5": "613a9a291cc9f18e009ae2821421e12b",
+      "sha256": "9facb1962161ea8d2a06f0dabdf398597b38f8bc30992b8ce5fde61bbad26920"
+    }
+  },
+  "media": {
+    "https://github.com/Masturbeto/abgo-187-vita/releases/download/v1.0/icon0.png": "icon0.png",
+    "https://raw.githubusercontent.com/Masturbeto/abgo-187-vita/main/sce_sys/livearea/contents/bg.png": "shot_01.png"
+  },
+  "attempted": [
+    "angry-birds-go-187-vita v1.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-25T05:16:13+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "ABGO00187",
+    "name": "Angry Birds Go! 1.8.7 Vita",
+    "search_title": "Angry Birds Go  1.8.7 Vita",
+    "version": "1.0",
+    "repo": "Masturbeto/abgo-187-vita",
+    "tag": "v1.0",
+    "asset": "AngryBirdsGo187.vpk",
+    "url": "https://github.com/Masturbeto/abgo-187-vita/releases/download/v1.0/AngryBirdsGo187.vpk",
+    "size": 3457378,
+    "sha256": "da2bfd895f6db32ea0ffdf6cce49a1d25577410985b49ed9c13cc11e713644ac",
+    "creator": "Masturbeto"
+  }
+}
