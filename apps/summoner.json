@@ -35,5 +35,8 @@
     }
   ],
   "sn": "GitHub",
-  "su": "https://github.com/LordHorizon1/summoner-vita-recomp"
+  "su": "https://github.com/LordHorizon1/summoner-vita-recomp",
+  "ss": [
+    "https://raw.githubusercontent.com/LordHorizon1/summoner-vita-recomp/main/sce_sys/icon0.png"
+  ]
 }

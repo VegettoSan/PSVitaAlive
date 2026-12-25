@@ -374,6 +374,44 @@
     ]
   },
   {
+    "id": "hemaris",
+    "tid": "HEMARIS",
+    "n": "Hemaris",
+    "d": "A native PS Vita client for Colibri Social, the discord like AT Protocol chat app. Sign in with your Atmosphere account.",
+    "ld": "A native PS Vita client for Colibri Social, the discord like AT Protocol chat app. Sign in with your Atmosphere account via user/password on the login screen.\n\nFeatures:\n\nBluetooth keyboard support - when connect on-screen keyboard is invisible\nFull navigation with keyboard, see settings for shortcuts\nNavigate all your servers/channels, message emoji reactions, and send messages.",
+    "aids": [
+      "ashex"
+    ],
+    "cid": "networking",
+    "sids": [
+      "client",
+      "social-networks"
+    ],
+    "v": "0.3.3",
+    "vd": "2026-12-25",
+    "req": "Enough space to install and cache media along with an internet connection.",
+    "sz": 5242880,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "v0.3.1",
+        "u": "https://tangled.org/kandake.africa/Hemaris/artifacts/3n5izn6o5pglx",
+        "sz": 5138022,
+        "rec": true
+      }
+    ],
+    "ic": "https://hemaris.kandake.africa/icon0.png",
+    "ss": [
+      "https://hemaris.kandake.africa/screenshots/sign-in.png",
+      "https://hemaris.kandake.africa/screenshots/rich-text.png",
+      "https://hemaris.kandake.africa/screenshots/chat.png"
+    ],
+    "sn": "Tangled",
+    "su": "https://tangled.org/kandake.africa/Hemaris",
+    "rp": "https://tangled.org/kandake.africa/Hemaris/tags"
+  },
+  {
     "id": "implosion-never-lose-hope",
     "tid": "IMPL00001",
     "n": "Implosion: Never Lose Hope",
@@ -1446,6 +1484,48 @@
         "u": "https://archive.org/download/psvitaalive-sheep-dog-n-wolf-revitalized-sdwr00001/sheep-dog-n-wolf-revitalized%20v1.3.vpk",
         "rec": true
       }
+    ]
+  },
+  {
+    "id": "summoner",
+    "tid": "SUMRECOMP",
+    "n": "Summoner",
+    "d": "Unofficial PS Vita port of Summoner (PC, 2001), locked to 30 FPS. No game files or VPK included; build the VPK yourself from your own GOG copy.",
+    "ld": "Unofficial PS Vita port of the PC version of Summoner, the 2001 role-playing game by Volition. It is a static recompilation: a tool translates the program from your own GOG copy into code that runs directly on the Vita.\n\n- There is no VPK to download. You build it on a Windows PC from your own Sum.exe; the steps are on the project page. The listed size is the size of the VPK you build; the game data needs about 1.5 GB more.\n- Locked to 30 FPS, with dips while loading.\n- Full button controls plus touch: talk, fight, chain attacks, spells, menus, shops and saves.\n- Tested on one Vita at about 500 MHz, from the start of the game to the sewers. Later parts are untested.\n- The intro and other video files are skipped, and multiplayer is not supported.\n\nThis is a free fan project. It is not affiliated with or endorsed by THQ Nordic, Volition, GOG or Sony. Most of the code was written with an AI assistant (Claude).",
+    "aids": [
+      "lordhorizon1"
+    ],
+    "cid": "ports",
+    "sids": [
+      "rpg"
+    ],
+    "v": "1.0",
+    "vd": "2026-12-24",
+    "req": "Your own GOG copy of Summoner (PC)\nA Windows 10 or 11 PC to build the VPK, with Python, Git and VitaSDK\nHENkaku or Enso with unsafe homebrew enabled\nlibshacccg.suprx in ur0:data/\nAbout 1.5 GB free on ux0:",
+    "sz": 4357771,
+    "st": "Verified",
+    "ic": "https://raw.githubusercontent.com/LordHorizon1/summoner-vita-recomp/main/sce_sys/icon0.png",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/LordHorizon1/summoner-vita-recomp"
+      },
+      {
+        "t": "Documentation",
+        "n": "Build guide",
+        "u": "https://github.com/LordHorizon1/summoner-vita-recomp#readme"
+      },
+      {
+        "t": "Issues",
+        "n": "Report a problem",
+        "u": "https://github.com/LordHorizon1/summoner-vita-recomp/issues"
+      }
+    ],
+    "sn": "GitHub",
+    "su": "https://github.com/LordHorizon1/summoner-vita-recomp",
+    "ss": [
+      "https://raw.githubusercontent.com/LordHorizon1/summoner-vita-recomp/main/sce_sys/icon0.png"
     ]
   },
   {

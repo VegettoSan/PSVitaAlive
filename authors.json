@@ -3904,6 +3904,33 @@
     "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
   },
   {
+    "id": "ashex",
+    "n": "Evelyn Osman",
+    "av": "https://avatars.githubusercontent.com/u/4143436?v=4",
+    "b": "I do decentralized tech for social impact projects. \n\n@Eskahlay",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Ashex",
+        "rec": false
+      },
+      {
+        "t": "Repository",
+        "n": "Tangled",
+        "u": "https://tangled.org/kandake.africa",
+        "rec": true
+      },
+      {
+        "t": "Other",
+        "n": "Atmosphere",
+        "u": "https://mu.social/profile/kandake.africa",
+        "rec": false
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "exophase",
     "n": "Exophase",
     "av": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png",
@@ -7544,6 +7571,21 @@
         "t": "Repository",
         "n": "Repositorio",
         "u": "https://github.com"
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
+    "id": "lordhorizon1",
+    "n": "LordHorizon1",
+    "av": "https://avatars.githubusercontent.com/u/330437233?v=4",
+    "b": "Developer of the unofficial Summoner port for PlayStation Vita.",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/LordHorizon1",
+        "rec": true
       }
     ],
     "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
