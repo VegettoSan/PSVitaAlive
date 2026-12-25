@@ -90,6 +90,20 @@
       "last_checked_at": "2026-12-25T01:27:00+00:00",
       "recovery_status": "VERIFYING",
       "recovery_detail": "Identical checkpoint bytes re-uploaded after spaced absence checks"
+    },
+    "p3fes-recompiled": {
+      "version": "0.1.0-beta.3",
+      "source_url": "https://github.com/frangarcj/p3fes-recompiled/releases/download/v0.1.0-beta.3/P3FES-Vita-v0.1.0-beta.3.vpk",
+      "archive_identifier": "psvitaalive-p3fes-recompiled-p3fes0001",
+      "filename": "p3fes-recompiled v0.1.0-beta.3.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-25T01:53:13+00:00",
+      "size_bytes": 11877572,
+      "title_id": "P3FES0001",
+      "sha256": "2c59fe7a6318a299c207a9244ef5e96a60ed55e57c5e1ff2b13ce047a66e3bac",
+      "md5": "adffa180cf427e8c8f9d73c1b78092ac",
+      "reconcile_checks": 0,
+      "retry_uploads": 0
     }
   },
   "superseded": {
