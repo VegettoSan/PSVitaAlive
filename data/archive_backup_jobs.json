@@ -148,6 +148,20 @@
       "reconcile_checks": 0,
       "retry_uploads": 0,
       "last_checked_at": "2026-12-25T19:09:12+00:00"
+    },
+    "amiganexus": {
+      "version": "1.05",
+      "source_url": "https://github.com/theheroGAC/AmigaNexus/releases/download/1.05/AmigaNexus.vpk",
+      "archive_identifier": "psvitaalive-amiganexus-amgnxs001",
+      "filename": "amiganexus v1.05.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-25T19:11:38+00:00",
+      "size_bytes": 7542564,
+      "title_id": "AMGNXS001",
+      "sha256": "cbf4b0f8a61fbbea6274fa65b69813cee20d746c409e581399f2dad86cd2485b",
+      "md5": "d18d24b3e0d3194ac89ab6e155678346",
+      "reconcile_checks": 0,
+      "retry_uploads": 0
     }
   },
   "superseded": {
@@ -540,14 +554,6 @@
       "source_url": "https://github.com/xesf/manhunt-releases/releases/download/v0.15.0/manhunt-v0.15.0-vita.vpk",
       "queued_at": "2026-12-25T16:57:11+00:00",
       "last_deferred_at": "2026-12-25T17:44:14+00:00",
-      "last_status": "BATCH_INTERRUPTED"
-    },
-    {
-      "app_id": "apollo-save-tool",
-      "version": "2.5.0",
-      "source_url": "https://github.com/bucanero/apollo-vita/releases/download/v2.5.0/apollo-vita.vpk",
-      "queued_at": "2026-12-25T16:57:11+00:00",
-      "last_deferred_at": "2026-12-25T16:57:11+00:00",
       "last_status": "BATCH_INTERRUPTED"
     },
     {
