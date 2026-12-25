@@ -3,8 +3,8 @@
     "id": "modernflow",
     "tid": "MODFLWC01",
     "n": "ModernFlow",
-    "d": "Native C PS Vita game launcher with PSish, DECKish, Flixish, Cartridge, Xish, and NSWish views.",
-    "ld": "ModernFlow is a native C game launcher for PlayStation Vita with six customizable view styles (PSish, DECKish, Flixish, Cartridge, Xish, and NSWish), custom-made 3D cartridges and discs, direct Vita/emulator/Adrenaline launching, SteamGridDB and LaunchBox artwork downloading, Crop & Adjust, and built-in plugin management.",
+    "d": "Native C PS Vita game launcher with 6 console layouts, HD backgrounds, DXT1 fast cache, and ReBOX v1.3.0 support.",
+    "ld": "ModernFlow is a standalone native C game launcher for the PlayStation Vita built for smooth 60 FPS browsing, featuring HD backgrounds and hardware DXT1 texture compression, 6 switchable console layouts (Deckish, PSish, Xish, NSWish, Flixish, and 3D Cartridges), keyless artwork scraping (LaunchBox GamesDB, hexflow-covers, and local appmeta, plus optional SteamGridDB), a built-in plugin manager, and full support for PS Vita, PSP/PS1 (Adrenaline), RetroArch, Emu4Vita++, ReBOX v1.3.0, DSVita, Flycast, DaedalusX64, Azahar, ScummVM, FAKE-08, and EasyRPG.",
     "aids": [
       "eurycake"
     ],
@@ -12,10 +12,10 @@
     "sids": [
       "launcher"
     ],
-    "v": "0.6.3",
-    "vd": "2026-12-25",
+    "v": "0.6.4",
+    "vd": "2026-12-26",
     "req": "Not specified",
-    "sz": 14513057,
+    "sz": 14645623,
     "st": "Verified",
     "ic": "https://archive.org/download/psvitaalive-modernflow/icon0.png",
     "ss": [
@@ -29,13 +29,13 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Eurycake/Modernflow/releases/download/v0.6.3/modernflow_v0.6.3.vpk",
+        "u": "https://github.com/Eurycake/Modernflow/releases/download/v0.6.4/modernflow_v0.6.4.vpk",
         "rec": true
       },
       {
         "t": "Official Website",
         "n": "Release Page",
-        "u": "https://github.com/Eurycake/Modernflow/releases/tag/v0.6.2"
+        "u": "https://github.com/Eurycake/Modernflow/releases/tag/v0.6.4"
       },
       {
         "t": "Repository",
