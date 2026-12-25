@@ -127,7 +127,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/bucanero/apollo-vita/releases/download/v2.5.0/apollo-vita.vpk",
+        "u": "https://archive.org/download/psvitaalive-apollo-save-tool/apollo-save-tool%20v2.5.0.vpk",
         "rec": true
       },
       {
@@ -653,7 +653,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Buyukcaglar/nfs4/releases/download/v1.0.4/NFS4-v1.0.4-PSVita-nodata.vpk",
+        "u": "https://archive.org/download/psvitaalive-nfs4-nfs400001/nfs4%20v1.0.4.vpk",
         "rec": true
       }
     ]
@@ -736,7 +736,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/frangarcj/p3fes-recompiled/releases/download/v0.1.0-beta.4/P3FES-Vita-v0.1.0-beta.4.vpk",
+        "u": "https://archive.org/download/psvitaalive-p3fes-recompiled-p3fes0001/p3fes-recompiled%20v0.1.0-beta.4.vpk",
         "rec": true
       }
     ]
