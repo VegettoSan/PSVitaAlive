@@ -20,7 +20,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/vitarchy/fifa-street-vita/releases/download/v1.0/fifa-street-vita-1.0.vpk",
+      "u": "https://archive.org/download/psvitaalive-fifa-street-vita-fifs00001/fifa-street-vita%20v1.0.vpk",
       "sz": 7629136,
       "rec": true
     },
@@ -40,12 +40,12 @@
       "u": "https://github.com/vitarchy/fifa-street-vita/issues"
     }
   ],
-  "ic": "https://raw.githubusercontent.com/vitarchy/fifa-street-vita/main/profile/vita/icon0.png",
+  "ic": "https://archive.org/download/psvitaalive-fifa-street-vita-fifs00001/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/vitarchy/fifa-street-vita/main/screenshots/berlin.jpg",
-    "https://raw.githubusercontent.com/vitarchy/fifa-street-vita/main/screenshots/rio.jpg",
-    "https://raw.githubusercontent.com/vitarchy/fifa-street-vita/main/screenshots/marseille.jpg",
-    "https://raw.githubusercontent.com/vitarchy/fifa-street-vita/main/screenshots/barcelona-goal.jpg"
+    "https://archive.org/download/psvitaalive-fifa-street-vita-fifs00001/shot_01.jpg",
+    "https://archive.org/download/psvitaalive-fifa-street-vita-fifs00001/shot_02.jpg",
+    "https://archive.org/download/psvitaalive-fifa-street-vita-fifs00001/shot_03.jpg",
+    "https://archive.org/download/psvitaalive-fifa-street-vita-fifs00001/shot_04.jpg"
   ],
   "rp": "https://github.com/vitarchy/fifa-street-vita/releases"
 }
