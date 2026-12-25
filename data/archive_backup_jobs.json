@@ -103,6 +103,20 @@
       "reconcile_checks": 0,
       "retry_uploads": 0,
       "last_checked_at": "2026-12-25T17:44:14+00:00"
+    },
+    "psv-cleaner": {
+      "version": "1.19",
+      "source_url": "https://github.com/theheroGAC/PSV-Cleaner/releases/download/1.19/PSV_Cleaner.vpk",
+      "archive_identifier": "psvitaalive-psv-cleaner",
+      "filename": "psv-cleaner v1.19.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-25T18:45:53+00:00",
+      "size_bytes": 272454,
+      "title_id": "CLEAN0000",
+      "sha256": "cac09600387d42eec42b1a0c403202dd6954eaba11beddc1da0676291222d6cc",
+      "md5": "0828007fa00557fdee9dca90ac0dadb0",
+      "reconcile_checks": 0,
+      "retry_uploads": 0
     }
   },
   "superseded": {
