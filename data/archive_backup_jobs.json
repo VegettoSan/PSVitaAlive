@@ -105,6 +105,20 @@
       "reconcile_checks": 0,
       "retry_uploads": 0,
       "last_checked_at": "2026-12-25T01:57:20+00:00"
+    },
+    "vitals-tls-vita": {
+      "version": "2.6",
+      "source_url": "https://github.com/nyirsh/vitals/releases/download/2.6/psv-vitals-app.vpk",
+      "archive_identifier": "psvitaalive-vitals-tls-vita",
+      "filename": "vitals-tls-vita v2.6.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-25T01:58:57+00:00",
+      "size_bytes": 5706648,
+      "title_id": "VITALS001",
+      "sha256": "f779972220e123f94b87d20bf988907c1661d38af4963013c6970c301cbf3336",
+      "md5": "0c2646022df5c580bb060a4a8ca0aaa6",
+      "reconcile_checks": 0,
+      "retry_uploads": 0
     }
   },
   "superseded": {
