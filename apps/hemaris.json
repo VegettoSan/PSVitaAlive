@@ -1,0 +1,38 @@
+{
+  "id": "hemaris",
+  "tid": "HEMARIS",
+  "n": "Hemaris",
+  "d": "A native PS Vita client for Colibri Social, the discord like AT Protocol chat app. Sign in with your Atmosphere account.",
+  "ld": "A native PS Vita client for Colibri Social, the discord like AT Protocol chat app. Sign in with your Atmosphere account via user/password on the login screen.\n\nFeatures:\n\nBluetooth keyboard support - when connect on-screen keyboard is invisible\nFull navigation with keyboard, see settings for shortcuts\nNavigate all your servers/channels, message emoji reactions, and send messages.",
+  "aids": [
+    "ashex"
+  ],
+  "cid": "networking",
+  "sids": [
+    "client",
+    "social-networks"
+  ],
+  "v": "0.3.3",
+  "vd": "2026-12-25",
+  "req": "Enough space to install and cache media along with an internet connection.",
+  "sz": 5242880,
+  "st": "Verified",
+  "l": [
+    {
+      "t": "Download",
+      "n": "v0.3.1",
+      "u": "https://tangled.org/kandake.africa/Hemaris/artifacts/3n5izn6o5pglx",
+      "sz": 5138022,
+      "rec": true
+    }
+  ],
+  "ic": "https://hemaris.kandake.africa/icon0.png",
+  "ss": [
+    "https://hemaris.kandake.africa/screenshots/sign-in.png",
+    "https://hemaris.kandake.africa/screenshots/rich-text.png",
+    "https://hemaris.kandake.africa/screenshots/chat.png"
+  ],
+  "sn": "Tangled",
+  "su": "https://tangled.org/kandake.africa/Hemaris",
+  "rp": "https://tangled.org/kandake.africa/Hemaris/tags"
+}
