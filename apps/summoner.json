@@ -1,0 +1,39 @@
+{
+  "id": "summoner",
+  "tid": "SUMRECOMP",
+  "n": "Summoner",
+  "d": "Unofficial PS Vita port of Summoner (PC, 2001), locked to 30 FPS. No game files or VPK included; build the VPK yourself from your own GOG copy.",
+  "ld": "Unofficial PS Vita port of the PC version of Summoner, the 2001 role-playing game by Volition. It is a static recompilation: a tool translates the program from your own GOG copy into code that runs directly on the Vita.\n\n- There is no VPK to download. You build it on a Windows PC from your own Sum.exe; the steps are on the project page. The listed size is the size of the VPK you build; the game data needs about 1.5 GB more.\n- Locked to 30 FPS, with dips while loading.\n- Full button controls plus touch: talk, fight, chain attacks, spells, menus, shops and saves.\n- Tested on one Vita at about 500 MHz, from the start of the game to the sewers. Later parts are untested.\n- The intro and other video files are skipped, and multiplayer is not supported.\n\nThis is a free fan project. It is not affiliated with or endorsed by THQ Nordic, Volition, GOG or Sony. Most of the code was written with an AI assistant (Claude).",
+  "aids": [
+    "lordhorizon1"
+  ],
+  "cid": "ports",
+  "sids": [
+    "rpg"
+  ],
+  "v": "1.0",
+  "vd": "2026-12-24",
+  "req": "Your own GOG copy of Summoner (PC)\nA Windows 10 or 11 PC to build the VPK, with Python, Git and VitaSDK\nHENkaku or Enso with unsafe homebrew enabled\nlibshacccg.suprx in ur0:data/\nAbout 1.5 GB free on ux0:",
+  "sz": 4357771,
+  "st": "Verified",
+  "ic": "https://raw.githubusercontent.com/LordHorizon1/summoner-vita-recomp/main/sce_sys/icon0.png",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/LordHorizon1/summoner-vita-recomp"
+    },
+    {
+      "t": "Documentation",
+      "n": "Build guide",
+      "u": "https://github.com/LordHorizon1/summoner-vita-recomp#readme"
+    },
+    {
+      "t": "Issues",
+      "n": "Report a problem",
+      "u": "https://github.com/LordHorizon1/summoner-vita-recomp/issues"
+    }
+  ],
+  "sn": "GitHub",
+  "su": "https://github.com/LordHorizon1/summoner-vita-recomp"
+}
