@@ -101,7 +101,8 @@
       "sha256": "88453f3ae96881ae18f63e9c694bb2c9020244ee47d3a6ed914038ab3cc2ff07",
       "md5": "b86071540bf359dcb5a4eee41c9a17b7",
       "reconcile_checks": 0,
-      "retry_uploads": 0
+      "retry_uploads": 0,
+      "last_checked_at": "2026-12-25T10:29:24+00:00"
     }
   },
   "superseded": {
@@ -397,15 +398,7 @@
       "version": "0.19",
       "source_url": "https://github.com/podlezlpetzr/Kinghts-and-Merchants-PSVita/releases/download/v0.19/kam_vita.vpk",
       "queued_at": "2026-12-25T09:35:34+00:00",
-      "last_deferred_at": "2026-12-25T09:35:34+00:00",
-      "last_status": "UPLOAD_RESULT_UNCERTAIN"
-    },
-    {
-      "app_id": "skate-3-vita",
-      "version": "1.0.0",
-      "source_url": "https://github.com/irolup/skate-3-vita/releases/download/v1.0.0/skate-3-vita-1.0.0.vpk",
-      "queued_at": "2026-12-25T09:35:34+00:00",
-      "last_deferred_at": "2026-12-25T09:35:34+00:00",
+      "last_deferred_at": "2026-12-25T10:29:24+00:00",
       "last_status": "BATCH_INTERRUPTED"
     },
     {
@@ -447,6 +440,14 @@
       "queued_at": "2026-12-15T17:26:02+00:00",
       "last_deferred_at": "2026-12-25T10:29:16+00:00",
       "last_status": "WAITING_SOURCE"
+    },
+    {
+      "app_id": "skate-3-vita",
+      "version": "1.0.0",
+      "source_url": "https://github.com/irolup/skate-3-vita/releases/download/v1.0.0/skate-3-vita-1.0.0.vpk",
+      "queued_at": "2026-12-25T09:35:34+00:00",
+      "last_deferred_at": "2026-12-25T10:29:24+00:00",
+      "last_status": "UPLOAD_RESULT_UNCERTAIN"
     }
   ]
 }
