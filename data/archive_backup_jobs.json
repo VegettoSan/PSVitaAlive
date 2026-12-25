@@ -95,21 +95,6 @@
       "recovery_status": "VERIFYING",
       "recovery_detail": "Archive.org VPK public download unavailable"
     },
-    "nfs3": {
-      "version": "1.3.9",
-      "source_url": "https://github.com/Buyukcaglar/NFS3/releases/download/v1.3.9/NFS3-v1.3.9-PSVita-nodata.vpk",
-      "archive_identifier": "psvitaalive-nfs3",
-      "filename": "nfs3 v1.3.9.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-25T18:47:32+00:00",
-      "size_bytes": 5086675,
-      "title_id": "NFS300001",
-      "sha256": "d130396134c632062228d08475ae52d2efb5a33ea405cf090c65df035b422973",
-      "md5": "ebbf81f0993fcb4c4dd2baefbc0eee67",
-      "reconcile_checks": 0,
-      "retry_uploads": 0,
-      "last_checked_at": "2026-12-25T18:49:03+00:00"
-    },
     "chaos-legion-vita-port": {
       "version": "1.2.4",
       "source_url": "https://github.com/dtwnkhung/chaos-legion-vita-port/releases/download/v1.2.4/ChaosLegion_CHLG00002.vpk",
@@ -532,14 +517,6 @@
     }
   },
   "deferred": [
-    {
-      "app_id": "psv-cleaner",
-      "version": "1.19",
-      "source_url": "https://github.com/theheroGAC/PSV-Cleaner/releases/download/1.19/PSV_Cleaner.vpk",
-      "queued_at": "2026-12-25T18:47:23+00:00",
-      "last_deferred_at": "2026-12-25T18:47:23+00:00",
-      "last_status": "VERIFYING"
-    },
     {
       "app_id": "nfs3",
       "version": "1.3.9",
