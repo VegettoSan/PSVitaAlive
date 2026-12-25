@@ -133,20 +133,6 @@
       "reconcile_checks": 0,
       "retry_uploads": 0,
       "last_checked_at": "2026-12-25T18:58:10+00:00"
-    },
-    "nfs4": {
-      "version": "1.0.4",
-      "source_url": "https://github.com/Buyukcaglar/nfs4/releases/download/v1.0.4/NFS4-v1.0.4-PSVita-nodata.vpk",
-      "archive_identifier": "psvitaalive-nfs4-nfs400001",
-      "filename": "nfs4 v1.0.4.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-25T19:06:04+00:00",
-      "size_bytes": 4589616,
-      "title_id": "NFS400001",
-      "sha256": "ef682ff7d6acb8fcb09c04271ce2ee43f37d5f336aca3beeab7f317a63f89575",
-      "md5": "030a0cacafb2cae9810eb5c39537a5ab",
-      "reconcile_checks": 0,
-      "retry_uploads": 0
     }
   },
   "superseded": {
