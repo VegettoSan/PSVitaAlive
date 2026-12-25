@@ -106,24 +106,11 @@
       "title_id": "CHLG00002",
       "sha256": "4c827533370851a845edfa2fdabf170f42b40ac3deed2af6aca9d37eafd26d6b",
       "md5": "599e0cdc7d007830934cd76c217579d3",
-      "reconcile_checks": 0,
+      "reconcile_checks": 1,
       "retry_uploads": 0,
-      "last_checked_at": "2026-12-25T18:58:10+00:00"
-    },
-    "nfspu": {
-      "version": "1.0.3",
-      "source_url": "https://github.com/Buyukcaglar/nfspu/releases/download/v1.0.3/NFSPU-v1.0.3-PSVita-nodata.vpk",
-      "archive_identifier": "psvitaalive-nfspu-nfspu0001",
-      "filename": "nfspu v1.0.3.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-25T19:07:48+00:00",
-      "size_bytes": 5926355,
-      "title_id": "NFSPU0001",
-      "sha256": "aae4a36eba6add254c8e168d3bc966964238ef900a1e75ec2640007a93eb472d",
-      "md5": "3350c8210d0beb26ed37b85437857fa9",
-      "reconcile_checks": 0,
-      "retry_uploads": 0,
-      "last_checked_at": "2026-12-25T19:09:12+00:00"
+      "last_checked_at": "2026-12-25T22:32:52+00:00",
+      "recovery_status": "VERIFYING",
+      "recovery_detail": "Archive.org VPK public download unavailable"
     },
     "amiganexus": {
       "version": "1.05",
@@ -518,14 +505,6 @@
   },
   "deferred": [
     {
-      "app_id": "chaos-legion-vita-port",
-      "version": "1.2.4",
-      "source_url": "https://github.com/dtwnkhung/chaos-legion-vita-port/releases/download/v1.2.4/ChaosLegion_CHLG00002.vpk",
-      "queued_at": "2026-12-25T16:57:11+00:00",
-      "last_deferred_at": "2026-12-25T19:17:37+00:00",
-      "last_status": "VERIFYING"
-    },
-    {
       "app_id": "nfspu",
       "version": "1.0.3",
       "source_url": "https://github.com/Buyukcaglar/nfspu/releases/download/v1.0.3/NFSPU-v1.0.3-PSVita-nodata.vpk",
@@ -550,14 +529,6 @@
       "last_status": "VERIFYING"
     },
     {
-      "app_id": "vitatrophy",
-      "version": "0.3.0",
-      "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
-      "queued_at": "2026-12-15T17:26:02+00:00",
-      "last_deferred_at": "2026-12-25T22:14:57+00:00",
-      "last_status": "WAITING_SOURCE"
-    },
-    {
       "app_id": "manhunt",
       "version": "0.15.0",
       "source_url": "https://github.com/xesf/manhunt-releases/releases/download/v0.15.0/manhunt-v0.15.0-vita.vpk",
@@ -571,6 +542,22 @@
       "source_url": "https://github.com/podlezlpetzr/Kinghts-and-Merchants-PSVita/releases/download/v0.21/kam_vita.vpk",
       "queued_at": "2026-12-25T09:35:34+00:00",
       "last_deferred_at": "2026-12-25T22:18:40+00:00",
+      "last_status": "VERIFYING"
+    },
+    {
+      "app_id": "vitatrophy",
+      "version": "0.3.0",
+      "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
+      "queued_at": "2026-12-15T17:26:02+00:00",
+      "last_deferred_at": "2026-12-25T22:31:05+00:00",
+      "last_status": "WAITING_SOURCE"
+    },
+    {
+      "app_id": "chaos-legion-vita-port",
+      "version": "1.2.4",
+      "source_url": "https://github.com/dtwnkhung/chaos-legion-vita-port/releases/download/v1.2.4/ChaosLegion_CHLG00002.vpk",
+      "queued_at": "2026-12-25T16:57:11+00:00",
+      "last_deferred_at": "2026-12-25T22:32:52+00:00",
       "last_status": "VERIFYING"
     }
   ]
