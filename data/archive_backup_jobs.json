@@ -118,6 +118,20 @@
       "reconcile_checks": 0,
       "retry_uploads": 0,
       "last_checked_at": "2026-12-25T18:49:03+00:00"
+    },
+    "skate-3-vita": {
+      "version": "1.0.1",
+      "source_url": "https://github.com/irolup/skate-3-vita/releases/download/v1.0.1/skate-3-vita-1.0.1.vpk",
+      "archive_identifier": "skate-3-ps-vita-ports",
+      "filename": "skate-3-vita v1.0.1.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-25T18:55:43+00:00",
+      "size_bytes": 8916282,
+      "title_id": "SKTV00001",
+      "sha256": "545adc68acd410746a95f05f9d0aebf336ea615f14a7f9ab8f8fda5b72892042",
+      "md5": "bf644625ffb8c9c272cf499722903c8c",
+      "reconcile_checks": 0,
+      "retry_uploads": 0
     }
   },
   "superseded": {
