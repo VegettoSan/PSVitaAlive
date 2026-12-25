@@ -103,20 +103,6 @@
       "reconcile_checks": 0,
       "retry_uploads": 0,
       "last_checked_at": "2026-12-25T11:06:37+00:00"
-    },
-    "implosion-never-lose-hope": {
-      "version": "1.0.3",
-      "source_url": "https://github.com/dtwnkhung/Implosion_psvita_port/releases/download/v1.0.3/implosion_vita.vpk",
-      "archive_identifier": "implosion-never-lose-hope-ps-vita",
-      "filename": "implosion-never-lose-hope v1.0.3.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-25T16:55:26+00:00",
-      "size_bytes": 1164502,
-      "title_id": "IMPL00001",
-      "sha256": "ab722f259ddcdaa133455afdae4e53e0b46c5b89f373fa81e85cd6859cc30a17",
-      "md5": "b43055b1fe4d145a10a33111968a4842",
-      "reconcile_checks": 0,
-      "retry_uploads": 0
     }
   },
   "superseded": {
