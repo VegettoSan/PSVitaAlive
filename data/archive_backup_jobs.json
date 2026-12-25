@@ -90,6 +90,20 @@
       "last_checked_at": "2026-12-25T01:27:00+00:00",
       "recovery_status": "VERIFYING",
       "recovery_detail": "Identical checkpoint bytes re-uploaded after spaced absence checks"
+    },
+    "nestfolder": {
+      "version": "1.1.1",
+      "source_url": "https://github.com/emrhky/nestfolder/releases/download/v1.1.1/nestfolder.vpk",
+      "archive_identifier": "psvitaalive-nestfolder",
+      "filename": "nestfolder v1.1.1.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-25T01:56:03+00:00",
+      "size_bytes": 121243,
+      "title_id": "NESTF0001",
+      "sha256": "f7e083bb402a93c27235c73ecec3dd9b0c3884aea3364eb8f4bc8cae6db9dcc7",
+      "md5": "e15b60016261341bdf9901056531bfc1",
+      "reconcile_checks": 0,
+      "retry_uploads": 0
     }
   },
   "superseded": {
