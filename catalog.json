@@ -29,7 +29,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Eurycake/Modernflow/releases/download/v0.6.4/modernflow_v0.6.4.vpk",
+        "u": "https://archive.org/download/psvitaalive-modernflow/modernflow%20v0.6.4.vpk",
         "rec": true
       },
       {
@@ -542,7 +542,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/CuriousFox446/Metroid-Prime-Vita-Port/releases/download/1.12/MetroidPrimeVita.vpk",
+        "u": "https://archive.org/download/psvitaalive-metroid-prime-ps-vita/metroid-prime%20v1.12.vpk",
         "sz": 14271776,
         "rec": true
       },
@@ -853,7 +853,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/irolup/skate-3-vita/releases/download/v1.0.1/skate-3-vita-1.0.1.vpk",
+        "u": "https://archive.org/download/skate-3-ps-vita-ports/skate-3-vita%20v1.0.1.vpk",
         "sz": 8916282,
         "rec": true
       },
