@@ -60,6 +60,18 @@
         "sha256": "2c7440d710933f76ef97e4ac95cb67698f4b004d428fb08cde7a35e9746bd316"
       },
       "created_at": "2026-12-25T01:24:37+00:00"
+    },
+    "bc9b981c23107255375713ee5c2a6313fb578fce418a5d520bbc91e507a0fdf0": {
+      "app_id": "superchix-76",
+      "identifier": "psvitaalive-superchix-76-schix0076",
+      "filename": "media_de59adf6c3b3870c129fef84814e2f1548eecdd63e055196560afc97d3f535c4.png",
+      "source_url": "https://raw.githubusercontent.com/mctery/superchix76-vita/main/psvitaalive/media/cop-chase.png",
+      "info": {
+        "size": 319040,
+        "md5": "76adf4a4fb965f6e4f20b196623d5307",
+        "sha256": "de59adf6c3b3870c129fef84814e2f1548eecdd63e055196560afc97d3f535c4"
+      },
+      "created_at": "2026-12-25T01:24:45+00:00"
     }
   },
   "completed": {
