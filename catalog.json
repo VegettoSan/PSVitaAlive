@@ -12,10 +12,10 @@
     "sids": [
       "launcher"
     ],
-    "v": "0.6.3",
+    "v": "0.6.4",
     "vd": "2026-12-25",
     "req": "Not specified",
-    "sz": 14513057,
+    "sz": 14645623,
     "st": "Verified",
     "ic": "https://archive.org/download/psvitaalive-modernflow/icon0.png",
     "ss": [
@@ -29,7 +29,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Eurycake/Modernflow/releases/download/v0.6.3/modernflow_v0.6.3.vpk",
+        "u": "https://github.com/Eurycake/Modernflow/releases/download/v0.6.4/modernflow_v0.6.4.vpk",
         "rec": true
       },
       {
@@ -45,6 +45,102 @@
     ],
     "rp": "https://github.com/Eurycake/Modernflow/releases",
     "ua": "2026-12-14T14:34:22+00:00"
+  },
+  {
+    "id": "apollo-save-tool",
+    "tid": "NP0APOLLO",
+    "n": "Apollo Save Tool",
+    "d": "Save manager for PSVITA.",
+    "ld": "Apollo Save Tool is an application to manage save-game files on the PlayStation Vita.\nThis homebrew allows to download, unlock, patch and resign save-game files directly on your Vita.",
+    "aids": [
+      "bucanero"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "file-manager"
+    ],
+    "v": "2.5.0",
+    "vd": "2026-12-25",
+    "req": "Not specified",
+    "sz": 7509529,
+    "st": "Legacy",
+    "ic": "https://archive.org/download/psvitaalive-apollo-save-tool/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-apollo-save-tool/shot_01.png",
+      "https://archive.org/download/psvitaalive-apollo-save-tool/shot_02.png",
+      "https://archive.org/download/psvitaalive-apollo-save-tool/shot_03.png",
+      "https://archive.org/download/psvitaalive-apollo-save-tool/shot_04.png",
+      "https://archive.org/download/psvitaalive-apollo-save-tool/shot_05.png"
+    ],
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/bucanero/apollo-vita/releases/download/v2.5.0/apollo-vita.vpk",
+        "rec": true
+      },
+      {
+        "t": "Official Website",
+        "n": "Release Page",
+        "u": "https://github.com/bucanero/apollo-vita/releases"
+      },
+      {
+        "t": "Official Website",
+        "n": "Release Page",
+        "u": "https://github.com/bucanero/apollo-vita/releases/tag/v2.3.2"
+      },
+      {
+        "t": "Repository",
+        "n": "Repositorio",
+        "u": "https://github.com/bucanero/apollo-vita"
+      }
+    ],
+    "sn": "VitaHomebrewDB",
+    "si": "831",
+    "su": "https://github.com/bucanero/apollo-vita",
+    "rp": "https://github.com/bucanero/apollo-vita/releases",
+    "ua": "2026-08-13T15:34:48.352888+00:00"
+  },
+  {
+    "id": "amiganexus",
+    "tid": "AMGNXS001",
+    "n": "AmigaNexus",
+    "d": "AmigaNexus is an exclusive PlayStation Vita Amiga emulator and game launcher featuring an **Amiga Vision-inspired dual-pane interface without tabs",
+    "ld": "AmigaNexus** is an exclusive PlayStation Vita Amiga emulator and game launcher featuring an **Amiga Vision-inspired dual-pane interface without tabs**, built on the UAE4ALL2 HD Vita core.",
+    "aids": [
+      "theherogac"
+    ],
+    "cid": "emulators",
+    "sids": [
+      "amiga",
+      "commodore"
+    ],
+    "req": "- Important: No copyrighted Amiga Kickstart ROMs or games are included with AmigaNexus. You must provide your own legally dumped Kickstart ROMs (or Amiga Forever ROMs + rom.key).\n- In order to use UAE4ARM you need an Amiga Bios image (kickstart rom). Place all your roms and the keyfiles (if required)\n- Select the required kickstart ROM for the Amiga you want to emulate.\n- \"Extended ROM File\" is required for CD32 and Cardridge ROM is required for CD32fmv and Action Replay.",
+    "st": "Archive",
+    "v": "1.05",
+    "vd": "2026-12-25",
+    "sz": 7542564,
+    "ic": "https://archive.org/download/psvitaalive-amiganexus-amgnxs001/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-amiganexus-amgnxs001/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1493024320",
+    "su": "https://github.com/theheroGAC/AmigaNexus",
+    "rp": "https://github.com/theheroGAC/AmigaNexus/releases/tag/1.01",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/theheroGAC/AmigaNexus"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/theheroGAC/AmigaNexus/releases/download/1.05/AmigaNexus.vpk",
+        "rec": true
+      }
+    ]
   },
   {
     "id": "angry-birds-go-187-vita",
@@ -95,6 +191,50 @@
     "rp": "https://github.com/Masturbeto/abgo-187-vita/releases"
   },
   {
+    "id": "chaos-legion-vita-port",
+    "tid": "CHLG00002",
+    "n": "Chaos Legion Vita",
+    "d": "This is an unofficial native port of *Chaos Legion* (PC version, 2003) for the **PlayStation Vita / PS TV**.",
+    "ld": "This is an unofficial native port of *Chaos Legion* (PC version, 2003) for the **PlayStation Vita / PS TV**.",
+    "aids": [
+      "dtwnkhung"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- This repository does not contain any original Capcom game assets, executables, textures, audio, or video files. The authors do not promote or condone piracy in any way. To play this port on your PS Vita, you must provide game data from your own legally obtained PC copy of Chaos Legion.\n- Create ux0:data/chaos_legion/ on your PS Vita and copy the staged files and folders into it so the layout looks like:",
+    "st": "Archive",
+    "v": "1.2.4",
+    "vd": "2026-12-25",
+    "sz": 2213853,
+    "ic": "https://archive.org/download/psvitaalive-chaos-legion-vita-port/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-chaos-legion-vita-port/shot_01.png",
+      "https://archive.org/download/psvitaalive-chaos-legion-vita-port/shot_02.png",
+      "https://archive.org/download/psvitaalive-chaos-legion-vita-port/shot_03.png",
+      "https://archive.org/download/psvitaalive-chaos-legion-vita-port/shot_04.png",
+      "https://archive.org/download/psvitaalive-chaos-legion-vita-port/shot_05.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1466499594",
+    "su": "https://github.com/dtwnkhung/chaos-legion-vita-port",
+    "rp": "https://github.com/dtwnkhung/chaos-legion-vita-port/releases/tag/v1.2.3",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/dtwnkhung/chaos-legion-vita-port"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/dtwnkhung/chaos-legion-vita-port/releases/download/v1.2.4/ChaosLegion_CHLG00002.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "fjones",
     "tid": "FJNS00001",
     "n": "Frankie Jones 3D",
@@ -139,6 +279,60 @@
     ]
   },
   {
+    "id": "implosion-never-lose-hope",
+    "tid": "IMPL00001",
+    "n": "Implosion: Never Lose Hope",
+    "d": "An Android → PS Vita loader port of Implosion: Never Lose Hope",
+    "ld": "An Android → PS Vita loader port of Implosion: Never Lose Hope (Rayark, Android v1.5.6, versionCode 200463000, Unity 2018.4.14f1 IL2CPP) using so_loader + vitaGL + FalsoJNI + kubridge.",
+    "aids": [
+      "dtwnkhung"
+    ],
+    "cid": "ports",
+    "sids": [
+      "platformer",
+      "shooter",
+      "strategy",
+      "source-port"
+    ],
+    "v": "1.0.3",
+    "vd": "2026-12-25",
+    "req": "- kubridge.skprx installed under *KERNEL in ur0:tai/config.txt.\n- libshacccg.suprx extracted to ur0:data/libshacccg.suprx (e.g., via ShaRKBR33D).\n- Legally owned Android v1.5.6 (versionCode 200463000, armeabi-v7a) of com.rayark.implosion (APK + main.200463000.com.rayark.implosion.obb).",
+    "sz": 1164502,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/dtwnkhung/Implosion_psvita_port/releases/download/v1.0.3/implosion_vita.vpk",
+        "sz": 1164502,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/implosion-never-lose-hope-ps-vita/Game%20Files%20for%20PSVA%20Implosion%20Never%20Lose%20Hope.zip",
+        "sz": 3221225472,
+        "xp": "ux0:data/",
+        "ips": [
+          "implosion"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/dtwnkhung/Implosion_psvita_port"
+      }
+    ],
+    "ic": "https://archive.org/download/implosion-never-lose-hope-ps-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/implosion-never-lose-hope-ps-vita/shot0.png",
+      "https://archive.org/download/implosion-never-lose-hope-ps-vita/shot1.png",
+      "https://archive.org/download/implosion-never-lose-hope-ps-vita/shot2.png",
+      "https://archive.org/download/implosion-never-lose-hope-ps-vita/shot3.png",
+      "https://archive.org/download/implosion-never-lose-hope-ps-vita/shot4.png"
+    ]
+  },
+  {
     "id": "kinghts-and-merchants-psvita",
     "tid": "KAMR00001",
     "n": "Knights and Merchants",
@@ -153,9 +347,9 @@
     ],
     "req": "- Settings > Game > Online update. No game data is published here: the game needs your own",
     "st": "Archive",
-    "v": "0.19",
+    "v": "0.21",
     "vd": "2026-12-25",
-    "sz": 4337388,
+    "sz": 4491363,
     "ic": "https://archive.org/download/psvitaalive-kinghts-and-merchants-psvita-kamr00001/icon0.png",
     "ss": [
       "https://archive.org/download/psvitaalive-kinghts-and-merchants-psvita-kamr00001/shot_01.png"
@@ -173,9 +367,58 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/podlezlpetzr/Kinghts-and-Merchants-PSVita/releases/download/v0.19/kam_vita.vpk",
+        "u": "https://github.com/podlezlpetzr/Kinghts-and-Merchants-PSVita/releases/download/v0.21/kam_vita.vpk",
         "rec": true
       }
+    ]
+  },
+  {
+    "id": "manhunt",
+    "tid": "MHRE00001",
+    "n": "Manhunt",
+    "d": "Builds of an unofficial, from-scratch reimplementation of the engine of Manhunt (2003) for macOS and the PS Vita.",
+    "ld": "Builds of an unofficial, from-scratch reimplementation of the engine of Manhunt (2003) for macOS and the PS Vita.",
+    "aids": [
+      "xesf"
+    ],
+    "cid": "ports",
+    "sids": [
+      "action",
+      "strategy",
+      "engine-port"
+    ],
+    "v": "0.15.0",
+    "vd": "2026-12-25",
+    "req": "- The first start compiles nothing if the shipped shaders match; otherwise it needs libshacccg.suprx in ur0:data/ (the same file other homebrew ports use).",
+    "sz": 2151650,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/xesf/manhunt-releases/releases/download/v0.15.0/manhunt-v0.15.0-vita.vpk",
+        "sz": 2151650,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/manhunt-1-2-ps-vita-port/Game%20Files%20for%20PSVA.zip",
+        "sz": 2040109466,
+        "xp": "ux0:data/",
+        "ips": [
+          "manhunt"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/xesf/manhunt-releases"
+      }
+    ],
+    "ic": "https://archive.org/download/manhunt-1-2-ps-vita-port/icon0.png",
+    "ss": [
+      "https://archive.org/download/manhunt-1-2-ps-vita-port/shot.png"
     ]
   },
   {
@@ -254,9 +497,9 @@
     ],
     "req": "- The downloads contain no game data. You need your own copy of the game (a PC disc) and the free\n- PS Vita: copy the same four to ux0:data/NFS4/GAME/.\n- NEEDS: a PS Vita or PlayStation TV with HENkaku/Enso and VitaShell, about 550 MB free on ux0:.\n- COPY THE GAME FILES (once)\n- ur0:data/libshacccg.suprx (the usual ShaRKF00D install).",
     "st": "Archive",
-    "v": "1.0.3",
+    "v": "1.0.4",
     "vd": "2026-12-25",
-    "sz": 4589601,
+    "sz": 4589616,
     "ic": "https://archive.org/download/psvitaalive-nfs4-nfs400001/icon0.png",
     "ss": [
       "https://archive.org/download/psvitaalive-nfs4-nfs400001/shot_01.jpg",
@@ -275,7 +518,50 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-nfs4-nfs400001/nfs4%20v1.0.3.vpk",
+        "u": "https://github.com/Buyukcaglar/nfs4/releases/download/v1.0.4/NFS4-v1.0.4-PSVita-nodata.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "nfspu",
+    "tid": "NFSPU0001",
+    "n": "Need for Speed: Porsche Unleashed",
+    "d": "Need for Speed: Porsche Unleashed (with Verok's patch v1.0.6) native port for Windows, PS3 and PS Vita (static recompilation; bring your own game)",
+    "ld": "A native port of **Need for Speed: Porsche Unleashed** (2000, *Porsche 2000* in Europe) with Verok's unofficial patch v1.0.6**, for **Windows**, **PlayStation 3** and **PS Vita**. The game program, as Verok's patch makes it, is translated to C by this project's own static recompiler and runs natively with its own renderer, sound and controls. There is no emulator and no Windows compatibility layer.",
+    "aids": [
+      "buyukcaglar"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- The release files contain no game data and none of the patch's files: you need your own copy of the game\n- The downloads contain no game data. You need your own copy of the game (a PC disc) and\n- PS Vita: copy the same six to ux0:data/NFSPU/GAME/.\n- NEEDS: a PS Vita or PlayStation TV with HENkaku/Enso and VitaShell, about 600 MB free on ux0:.\n- COPY THE GAME FILES (once)\n- nfs5verok106.zip unpacked over them, replacing files. Copy these from it to ux0:data/NFSPU/GAME/ :",
+    "st": "Archive",
+    "v": "1.0.3",
+    "vd": "2026-12-25",
+    "sz": 5926355,
+    "ic": "https://archive.org/download/psvitaalive-nfspu-nfspu0001/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-nfspu-nfspu0001/shot_01.jpg",
+      "https://archive.org/download/psvitaalive-nfspu-nfspu0001/shot_02.png",
+      "https://archive.org/download/psvitaalive-nfspu-nfspu0001/shot_03.jpg",
+      "https://archive.org/download/psvitaalive-nfspu-nfspu0001/shot_04.jpg"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1504792155",
+    "su": "https://github.com/Buyukcaglar/nfspu",
+    "rp": "https://github.com/Buyukcaglar/nfspu/releases/tag/v1.0.1",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Buyukcaglar/nfspu"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Buyukcaglar/nfspu/releases/download/v1.0.3/NFSPU-v1.0.3-PSVita-nodata.vpk",
         "rec": true
       }
     ]
@@ -295,9 +581,9 @@
     ],
     "req": "- USA PS2 executable (SLUS-21621), so it contains no game data: you need your own copy of the disc.\n- A PS Vita or PS TV with HENkaku/Ensō and taiHEN installed (the app imports taiHEN).\n- About 6 GB free on ux0: for the game data, plus the VPK itself.\n- Extract the zip into the root of ux0: (it creates ux0:data/p3fes/).\n- Install the new VPK over the old one. Saves and the data in ux0:data/p3fes/ are kept; you do not need to\n- Attach ux0:data/p3fes/runtime.log (it is rewritten on every launch, so copy it before starting the game again) and\n- You need a PS Vita or PS TV with HENkaku/Ensō and taiHEN, and about 6 GB free on ux0:.\n- Extract the zip at the root of ux0: (it creates ux0:data/p3fes/) and start the game.\n- Updates only need the new VPK; saves (ux0:data/p3fes/memcards/) are kept. For bug reports attach",
     "st": "Archive",
-    "v": "0.1.0-beta.3",
+    "v": "0.1.0-beta.4",
     "vd": "2026-12-25",
-    "sz": 11877572,
+    "sz": 12044917,
     "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/emulators.png",
     "ss": [
       "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/emulators.png"
@@ -315,7 +601,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-p3fes-recompiled-p3fes0001/p3fes-recompiled%20v0.1.0-beta.3.vpk",
+        "u": "https://github.com/frangarcj/p3fes-recompiled/releases/download/v0.1.0-beta.4/P3FES-Vita-v0.1.0-beta.4.vpk",
         "rec": true
       }
     ]
@@ -382,17 +668,17 @@
       "simulation",
       "source-port"
     ],
-    "v": "1.0.0",
+    "v": "1.0.1",
     "vd": "2026-12-25",
     "req": "- No data",
-    "sz": 8915624,
+    "sz": 8916282,
     "st": "Verified",
     "l": [
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/irolup/skate-3-vita/releases/download/v1.0.0/skate-3-vita-1.0.0.vpk",
-        "sz": 8915624,
+        "u": "https://github.com/irolup/skate-3-vita/releases/download/v1.0.1/skate-3-vita-1.0.1.vpk",
+        "sz": 8916282,
         "rec": true
       },
       {
@@ -415,6 +701,50 @@
     "ss": [
       "https://archive.org/download/skate-3-ps-vita-ports/shot0.png",
       "https://archive.org/download/skate-3-ps-vita-ports/shot1.png"
+    ]
+  },
+  {
+    "id": "warband-vita",
+    "tid": "MBWB00001",
+    "n": "Mount & Blade: Warband",
+    "d": "Unofficial native PS Vita port of Mount & Blade: Warband, based on the original Android version (1.071). Calradia is calling...",
+    "ld": "Click the image to watch the release trailer on YouTube.",
+    "aids": [
+      "shadowkingpsv"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- kubridge by bythos14 (https://github.com/bythos14/kubridge/releases), v0.3.1_hotfix or newer.\n- Approximately 1.3 GB of free storage, with additional temporary space if installing from a ZIP archive.\n- The built-in installer prepares the game files directly on the Vita. No manual asset conversion on a PC is required.\n- Original game files are not included. PC, Steam and GOG game files are not supported.\n- This project does not distribute the original game executable, libraries or assets. You must\n- kubridge v0.1 by TheFloW does not work: it lacks kuKernelMemProtect, which the port needs.\n- Copy kubridge.skprx to ur0:tai/ and add its path under the KERNEL line that is already in\n- Your game files, from your own copy of Mount & Blade: Warband 1.071 for Android:\n- Free space on ux0: about 1.3 GB in total. If you copy the zip, it needs about 513 MB more\n- Set up kubridge and libshacccg.suprx first (see [What you need](#what-you-need)). After that, all\n- Start the game once. It creates the folder ux0:data/warband/install/ and shows\n- Copy your game files into ux0:data/warband/install/ with VitaShell (FTP or USB): the APK,",
+    "st": "Archive",
+    "v": "2.0",
+    "vd": "2026-12-25",
+    "sz": 8229563,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/warband-vita/67e15a1294fba4b64e9e2ef384f32744e1203a71a0be3566e267338b8dbe5464.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/warband-vita/296e185bec4955f68db77a218eea6de83468d9a92256a1c70a29e01f54418019.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/warband-vita/7b7c2b3bd156f3ed35487770fb13a72bc5afa4cfe6e1b54f9c04b7585b51eb0b.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/warband-vita/eabb220133d90ad331476700a2e37361bcd76bb993754c297f404eb6aaf3111e.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/warband-vita/6d14db0153a1d877bb68e0bdeaaa0574e14484c5989feb196cfd7d840ee0da11.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/warband-vita/e1139d2643a754eb69179a3418dec9d50323f0e8fc0698e08e0e4e27eb4268a2.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1492684064",
+    "su": "https://github.com/ShadowKingPSV/warband-vita",
+    "rp": "https://github.com/ShadowKingPSV/warband-vita/releases/tag/v1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/ShadowKingPSV/warband-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/ShadowKingPSV/warband-vita/releases/download/v2.0/warband.vpk",
+        "rec": true
+      }
     ]
   },
   {
@@ -453,47 +783,6 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://github.com/WolffsRoom/WolffsStore/releases/download/v1.3.34/WolffsStore.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
-    "id": "amiganexus",
-    "tid": "AMGNXS001",
-    "n": "AmigaNexus",
-    "d": "AmigaNexus is an exclusive PlayStation Vita Amiga emulator and game launcher featuring an **Amiga Vision-inspired dual-pane interface without tabs",
-    "ld": "AmigaNexus** is an exclusive PlayStation Vita Amiga emulator and game launcher featuring an **Amiga Vision-inspired dual-pane interface without tabs**, built on the UAE4ALL2 HD Vita core.",
-    "aids": [
-      "theherogac"
-    ],
-    "cid": "emulators",
-    "sids": [
-      "amiga",
-      "commodore"
-    ],
-    "req": "- Important: No copyrighted Amiga Kickstart ROMs or games are included with AmigaNexus. You must provide your own legally dumped Kickstart ROMs (or Amiga Forever ROMs + rom.key).\n- In order to use UAE4ARM you need an Amiga Bios image (kickstart rom). Place all your roms and the keyfiles (if required)\n- Select the required kickstart ROM for the Amiga you want to emulate.\n- \"Extended ROM File\" is required for CD32 and Cardridge ROM is required for CD32fmv and Action Replay.",
-    "st": "Archive",
-    "v": "1.04",
-    "vd": "2026-12-24",
-    "sz": 7523421,
-    "ic": "https://archive.org/download/psvitaalive-amiganexus-amgnxs001/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-amiganexus-amgnxs001/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1493024320",
-    "su": "https://github.com/theheroGAC/AmigaNexus",
-    "rp": "https://github.com/theheroGAC/AmigaNexus/releases/tag/1.01",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/theheroGAC/AmigaNexus"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-amiganexus-amgnxs001/amiganexus%20v1.04.vpk",
         "rec": true
       }
     ]
@@ -859,49 +1148,6 @@
     "ic": "https://archive.org/download/NFSUG2_VITA/icon0.png",
     "ss": [
       "https://archive.org/download/NFSUG2_VITA/shot0.png"
-    ]
-  },
-  {
-    "id": "nfspu",
-    "tid": "NFSPU0001",
-    "n": "Need for Speed: Porsche Unleashed",
-    "d": "Need for Speed: Porsche Unleashed (with Verok's patch v1.0.6) native port for Windows, PS3 and PS Vita (static recompilation; bring your own game)",
-    "ld": "A native port of **Need for Speed: Porsche Unleashed** (2000, *Porsche 2000* in Europe) with Verok's unofficial patch v1.0.6**, for **Windows**, **PlayStation 3** and **PS Vita**. The game program, as Verok's patch makes it, is translated to C by this project's own static recompiler and runs natively with its own renderer, sound and controls. There is no emulator and no Windows compatibility layer.",
-    "aids": [
-      "buyukcaglar"
-    ],
-    "cid": "ports",
-    "sids": [
-      "other"
-    ],
-    "req": "- The release files contain no game data and none of the patch's files: you need your own copy of the game\n- The downloads contain no game data. You need your own copy of the game (a PC disc) and\n- PS Vita: copy the same six to ux0:data/NFSPU/GAME/.\n- NEEDS: a PS Vita or PlayStation TV with HENkaku/Enso and VitaShell, about 600 MB free on ux0:.\n- COPY THE GAME FILES (once)\n- nfs5verok106.zip unpacked over them, replacing files. Copy these from it to ux0:data/NFSPU/GAME/ :",
-    "st": "Archive",
-    "v": "1.0.2",
-    "vd": "2026-12-24",
-    "sz": 5925555,
-    "ic": "https://archive.org/download/psvitaalive-nfspu-nfspu0001/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-nfspu-nfspu0001/shot_01.jpg",
-      "https://archive.org/download/psvitaalive-nfspu-nfspu0001/shot_02.png",
-      "https://archive.org/download/psvitaalive-nfspu-nfspu0001/shot_03.jpg",
-      "https://archive.org/download/psvitaalive-nfspu-nfspu0001/shot_04.jpg"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1504792155",
-    "su": "https://github.com/Buyukcaglar/nfspu",
-    "rp": "https://github.com/Buyukcaglar/nfspu/releases/tag/v1.0.1",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/Buyukcaglar/nfspu"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-nfspu-nfspu0001/nfspu%20v1.0.2.vpk",
-        "rec": true
-      }
     ]
   },
   {
@@ -2853,60 +3099,6 @@
     "rp": "https://github.com/vitarchy/fifa-street-2-vita/releases"
   },
   {
-    "id": "implosion-never-lose-hope",
-    "tid": "IMPL00001",
-    "n": "Implosion: Never Lose Hope",
-    "d": "An Android → PS Vita loader port of Implosion: Never Lose Hope",
-    "ld": "An Android → PS Vita loader port of Implosion: Never Lose Hope (Rayark, Android v1.5.6, versionCode 200463000, Unity 2018.4.14f1 IL2CPP) using so_loader + vitaGL + FalsoJNI + kubridge.",
-    "aids": [
-      "dtwnkhung"
-    ],
-    "cid": "ports",
-    "sids": [
-      "platformer",
-      "shooter",
-      "strategy",
-      "source-port"
-    ],
-    "v": "1.0.2",
-    "vd": "2026-12-22",
-    "req": "- kubridge.skprx installed under *KERNEL in ur0:tai/config.txt.\n- libshacccg.suprx extracted to ur0:data/libshacccg.suprx (e.g., via ShaRKBR33D).\n- Legally owned Android v1.5.6 (versionCode 200463000, armeabi-v7a) of com.rayark.implosion (APK + main.200463000.com.rayark.implosion.obb).",
-    "sz": 1162892,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/implosion-never-lose-hope-ps-vita/implosion-never-lose-hope%20v1.0.2.vpk",
-        "sz": 1162892,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/implosion-never-lose-hope-ps-vita/Game%20Files%20for%20PSVA%20Implosion%20Never%20Lose%20Hope.zip",
-        "sz": 3221225472,
-        "xp": "ux0:data/",
-        "ips": [
-          "implosion"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/dtwnkhung/Implosion_psvita_port"
-      }
-    ],
-    "ic": "https://archive.org/download/implosion-never-lose-hope-ps-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/implosion-never-lose-hope-ps-vita/shot0.png",
-      "https://archive.org/download/implosion-never-lose-hope-ps-vita/shot1.png",
-      "https://archive.org/download/implosion-never-lose-hope-ps-vita/shot2.png",
-      "https://archive.org/download/implosion-never-lose-hope-ps-vita/shot3.png",
-      "https://archive.org/download/implosion-never-lose-hope-ps-vita/shot4.png"
-    ]
-  },
-  {
     "id": "infinity-blade-vita",
     "tid": "INFB00001",
     "n": "Infinity Blade",
@@ -3046,55 +3238,6 @@
         "u": "https://archive.org/download/psvitaalive-linuxonvita/linuxonvita%20v2.1.0.vpk",
         "rec": true
       }
-    ]
-  },
-  {
-    "id": "manhunt",
-    "tid": "MHRE00001",
-    "n": "Manhunt",
-    "d": "Builds of an unofficial, from-scratch reimplementation of the engine of Manhunt (2003) for macOS and the PS Vita.",
-    "ld": "Builds of an unofficial, from-scratch reimplementation of the engine of Manhunt (2003) for macOS and the PS Vita.",
-    "aids": [
-      "xesf"
-    ],
-    "cid": "ports",
-    "sids": [
-      "action",
-      "strategy",
-      "engine-port"
-    ],
-    "v": "0.14.0",
-    "vd": "2026-12-22",
-    "req": "- The first start compiles nothing if the shipped shaders match; otherwise it needs libshacccg.suprx in ur0:data/ (the same file other homebrew ports use).",
-    "sz": 1995665,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/manhunt-1-2-ps-vita-port/manhunt%20v0.14.0.vpk",
-        "sz": 1995665,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/manhunt-1-2-ps-vita-port/Game%20Files%20for%20PSVA.zip",
-        "sz": 2040109466,
-        "xp": "ux0:data/",
-        "ips": [
-          "manhunt"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/xesf/manhunt-releases"
-      }
-    ],
-    "ic": "https://archive.org/download/manhunt-1-2-ps-vita-port/icon0.png",
-    "ss": [
-      "https://archive.org/download/manhunt-1-2-ps-vita-port/shot.png"
     ]
   },
   {
@@ -4306,50 +4449,6 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-vitau2-nfsu2port/vitau2%20v0.91.4-preview.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
-    "id": "warband-vita",
-    "tid": "MBWB00001",
-    "n": "Mount & Blade: Warband",
-    "d": "Unofficial native PS Vita port of Mount & Blade: Warband, based on the original Android version (1.071). Calradia is calling...",
-    "ld": "Click the image to watch the release trailer on YouTube.",
-    "aids": [
-      "shadowkingpsv"
-    ],
-    "cid": "ports",
-    "sids": [
-      "other"
-    ],
-    "req": "- kubridge by bythos14 (https://github.com/bythos14/kubridge/releases), v0.3.1_hotfix or newer.\n- Approximately 1.3 GB of free storage, with additional temporary space if installing from a ZIP archive.\n- The built-in installer prepares the game files directly on the Vita. No manual asset conversion on a PC is required.\n- Original game files are not included. PC, Steam and GOG game files are not supported.\n- This project does not distribute the original game executable, libraries or assets. You must\n- kubridge v0.1 by TheFloW does not work: it lacks kuKernelMemProtect, which the port needs.\n- Copy kubridge.skprx to ur0:tai/ and add its path under the KERNEL line that is already in\n- Your game files, from your own copy of Mount & Blade: Warband 1.071 for Android:\n- Free space on ux0: about 1.3 GB in total. If you copy the zip, it needs about 513 MB more\n- Set up kubridge and libshacccg.suprx first (see [What you need](#what-you-need)). After that, all\n- Start the game once. It creates the folder ux0:data/warband/install/ and shows\n- Copy your game files into ux0:data/warband/install/ with VitaShell (FTP or USB): the APK,",
-    "st": "Archive",
-    "v": "1.0.2",
-    "vd": "2026-12-21",
-    "sz": 3401591,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/warband-vita/67e15a1294fba4b64e9e2ef384f32744e1203a71a0be3566e267338b8dbe5464.png",
-    "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/warband-vita/296e185bec4955f68db77a218eea6de83468d9a92256a1c70a29e01f54418019.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/warband-vita/7b7c2b3bd156f3ed35487770fb13a72bc5afa4cfe6e1b54f9c04b7585b51eb0b.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/warband-vita/eabb220133d90ad331476700a2e37361bcd76bb993754c297f404eb6aaf3111e.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/warband-vita/6d14db0153a1d877bb68e0bdeaaa0574e14484c5989feb196cfd7d840ee0da11.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/warband-vita/e1139d2643a754eb69179a3418dec9d50323f0e8fc0698e08e0e4e27eb4268a2.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1492684064",
-    "su": "https://github.com/ShadowKingPSV/warband-vita",
-    "rp": "https://github.com/ShadowKingPSV/warband-vita/releases/tag/v1.0",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/ShadowKingPSV/warband-vita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://github.com/ShadowKingPSV/warband-vita/releases/download/v1.0.2/warband.vpk",
         "rec": true
       }
     ]
@@ -7454,50 +7553,6 @@
     ],
     "ss": [
       "https://archive.org/download/psvitaalive-aitd-series-engine-vita/media_c6ea1feec5c77c470d793af3e7a4c757488a11518b72ab7e46911a7ff3853294.png"
-    ]
-  },
-  {
-    "id": "chaos-legion-vita-port",
-    "tid": "CHLG00002",
-    "n": "Chaos Legion Vita",
-    "d": "This is an unofficial native port of *Chaos Legion* (PC version, 2003) for the **PlayStation Vita / PS TV**.",
-    "ld": "This is an unofficial native port of *Chaos Legion* (PC version, 2003) for the **PlayStation Vita / PS TV**.",
-    "aids": [
-      "dtwnkhung"
-    ],
-    "cid": "ports",
-    "sids": [
-      "other"
-    ],
-    "req": "- This repository does not contain any original Capcom game assets, executables, textures, audio, or video files. The authors do not promote or condone piracy in any way. To play this port on your PS Vita, you must provide game data from your own legally obtained PC copy of Chaos Legion.\n- Create ux0:data/chaos_legion/ on your PS Vita and copy the staged files and folders into it so the layout looks like:",
-    "st": "Archive",
-    "v": "1.2.3",
-    "vd": "2026-12-13",
-    "sz": 2212125,
-    "ic": "https://archive.org/download/psvitaalive-chaos-legion-vita-port/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-chaos-legion-vita-port/shot_01.png",
-      "https://archive.org/download/psvitaalive-chaos-legion-vita-port/shot_02.png",
-      "https://archive.org/download/psvitaalive-chaos-legion-vita-port/shot_03.png",
-      "https://archive.org/download/psvitaalive-chaos-legion-vita-port/shot_04.png",
-      "https://archive.org/download/psvitaalive-chaos-legion-vita-port/shot_05.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1466499594",
-    "su": "https://github.com/dtwnkhung/chaos-legion-vita-port",
-    "rp": "https://github.com/dtwnkhung/chaos-legion-vita-port/releases/tag/v1.2.3",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/dtwnkhung/chaos-legion-vita-port"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-chaos-legion-vita-port/chaos-legion-vita-port%20v1.2.3.vpk",
-        "rec": true
-      }
     ]
   },
   {
@@ -25131,61 +25186,6 @@
         "rec": true
       }
     ]
-  },
-  {
-    "id": "apollo-save-tool",
-    "tid": "NP0APOLLO",
-    "n": "Apollo Save Tool",
-    "d": "Save manager for PSVITA.",
-    "ld": "Apollo Save Tool is an application to manage save-game files on the PlayStation Vita.\nThis homebrew allows to download, unlock, patch and resign save-game files directly on your Vita.",
-    "aids": [
-      "bucanero"
-    ],
-    "cid": "utilities",
-    "sids": [
-      "file-manager"
-    ],
-    "v": "2.4.0",
-    "vd": "2026-10-17",
-    "req": "Not specified",
-    "sz": 7343637,
-    "st": "Legacy",
-    "ic": "https://archive.org/download/psvitaalive-apollo-save-tool/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-apollo-save-tool/shot_01.png",
-      "https://archive.org/download/psvitaalive-apollo-save-tool/shot_02.png",
-      "https://archive.org/download/psvitaalive-apollo-save-tool/shot_03.png",
-      "https://archive.org/download/psvitaalive-apollo-save-tool/shot_04.png",
-      "https://archive.org/download/psvitaalive-apollo-save-tool/shot_05.png"
-    ],
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-apollo-save-tool/apollo-save-tool%20v2.4.0.vpk",
-        "rec": true
-      },
-      {
-        "t": "Official Website",
-        "n": "Release Page",
-        "u": "https://github.com/bucanero/apollo-vita/releases"
-      },
-      {
-        "t": "Official Website",
-        "n": "Release Page",
-        "u": "https://github.com/bucanero/apollo-vita/releases/tag/v2.3.2"
-      },
-      {
-        "t": "Repository",
-        "n": "Repositorio",
-        "u": "https://github.com/bucanero/apollo-vita"
-      }
-    ],
-    "sn": "VitaHomebrewDB",
-    "si": "831",
-    "su": "https://github.com/bucanero/apollo-vita",
-    "rp": "https://github.com/bucanero/apollo-vita/releases",
-    "ua": "2026-08-13T15:34:48.352888+00:00"
   },
   {
     "id": "link-s-awakening-dx-hd",
