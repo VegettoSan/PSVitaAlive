@@ -118,6 +118,20 @@
       "reconcile_checks": 0,
       "retry_uploads": 0,
       "last_checked_at": "2026-12-25T18:49:03+00:00"
+    },
+    "chaos-legion-vita-port": {
+      "version": "1.2.4",
+      "source_url": "https://github.com/dtwnkhung/chaos-legion-vita-port/releases/download/v1.2.4/ChaosLegion_CHLG00002.vpk",
+      "archive_identifier": "psvitaalive-chaos-legion-vita-port",
+      "filename": "chaos-legion-vita-port v1.2.4.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-25T18:58:05+00:00",
+      "size_bytes": 2213853,
+      "title_id": "CHLG00002",
+      "sha256": "4c827533370851a845edfa2fdabf170f42b40ac3deed2af6aca9d37eafd26d6b",
+      "md5": "599e0cdc7d007830934cd76c217579d3",
+      "reconcile_checks": 0,
+      "retry_uploads": 0
     }
   },
   "superseded": {
@@ -496,14 +510,6 @@
     }
   },
   "deferred": [
-    {
-      "app_id": "skate-3-vita",
-      "version": "1.0.1",
-      "source_url": "https://github.com/irolup/skate-3-vita/releases/download/v1.0.1/skate-3-vita-1.0.1.vpk",
-      "queued_at": "2026-12-25T09:35:34+00:00",
-      "last_deferred_at": "2026-12-25T16:57:11+00:00",
-      "last_status": "BATCH_INTERRUPTED"
-    },
     {
       "app_id": "wolffsstore",
       "version": "1.3.34",
