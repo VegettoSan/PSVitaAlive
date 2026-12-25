@@ -101,7 +101,8 @@
       "sha256": "fb3139f66c8195dd25a29c7443090311caea0c421832fd76599b996ce1b92815",
       "md5": "1cea77ac58e52012ac2a8b86c66499ea",
       "reconcile_checks": 0,
-      "retry_uploads": 0
+      "retry_uploads": 0,
+      "last_checked_at": "2026-12-25T17:44:14+00:00"
     }
   },
   "superseded": {
@@ -459,14 +460,6 @@
   },
   "deferred": [
     {
-      "app_id": "kinghts-and-merchants-psvita",
-      "version": "0.21",
-      "source_url": "https://github.com/podlezlpetzr/Kinghts-and-Merchants-PSVita/releases/download/v0.21/kam_vita.vpk",
-      "queued_at": "2026-12-25T09:35:34+00:00",
-      "last_deferred_at": "2026-12-25T16:57:11+00:00",
-      "last_status": "BATCH_INTERRUPTED"
-    },
-    {
       "app_id": "metroid-prime",
       "version": "1.12",
       "source_url": "https://github.com/CuriousFox446/Metroid-Prime-Vita-Port/releases/download/1.12/MetroidPrimeVita.vpk",
@@ -511,8 +504,8 @@
       "version": "0.15.0",
       "source_url": "https://github.com/xesf/manhunt-releases/releases/download/v0.15.0/manhunt-v0.15.0-vita.vpk",
       "queued_at": "2026-12-25T16:57:11+00:00",
-      "last_deferred_at": "2026-12-25T16:57:11+00:00",
-      "last_status": "UPLOAD_RESULT_UNCERTAIN"
+      "last_deferred_at": "2026-12-25T17:44:14+00:00",
+      "last_status": "BATCH_INTERRUPTED"
     },
     {
       "app_id": "chaos-legion-vita-port",
@@ -569,6 +562,14 @@
       "queued_at": "2026-12-15T17:26:02+00:00",
       "last_deferred_at": "2026-12-25T17:44:04+00:00",
       "last_status": "WAITING_SOURCE"
+    },
+    {
+      "app_id": "kinghts-and-merchants-psvita",
+      "version": "0.21",
+      "source_url": "https://github.com/podlezlpetzr/Kinghts-and-Merchants-PSVita/releases/download/v0.21/kam_vita.vpk",
+      "queued_at": "2026-12-25T09:35:34+00:00",
+      "last_deferred_at": "2026-12-25T17:44:14+00:00",
+      "last_status": "UPLOAD_RESULT_UNCERTAIN"
     }
   ]
 }
