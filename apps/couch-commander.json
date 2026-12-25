@@ -11,10 +11,10 @@
   "sids": [
     "other"
   ],
-  "v": "01.68",
+  "v": "01.74",
   "vd": "2026-12-24",
   "req": "Unsafe homebrew enabled; Vita and devices on the same Wi-Fi network.",
-  "sz": 820963,
+  "sz": 844022,
   "ic": "https://raw.githubusercontent.com/flloyd401-jpg/couch-commander-vita/main/icon.png",
   "ss": [
     "https://raw.githubusercontent.com/flloyd401-jpg/couch-commander-vita/main/screenshots/03-home.png",
@@ -25,7 +25,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/flloyd401-jpg/couch-commander-vita/releases/latest/download/CouchCommander-Vita.vpk",
+      "u": "https://github.com/flloyd401-jpg/couch-commander-vita/releases/download/v01.74/CouchCommander-Vita-v01.74.vpk",
       "rec": true
     },
     {
