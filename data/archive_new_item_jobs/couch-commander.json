@@ -42,7 +42,8 @@
   },
   "attempted": [
     "couch-commander v01.74.vpk",
-    "icon0.png"
+    "icon0.png",
+    "shot_01.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-25T02:09:16+00:00",
