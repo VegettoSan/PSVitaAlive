@@ -163,20 +163,6 @@
       "reconcile_checks": 0,
       "retry_uploads": 0,
       "last_checked_at": "2026-12-25T19:12:50+00:00"
-    },
-    "p3fes-recompiled": {
-      "version": "0.1.0-beta.4",
-      "source_url": "https://github.com/frangarcj/p3fes-recompiled/releases/download/v0.1.0-beta.4/P3FES-Vita-v0.1.0-beta.4.vpk",
-      "archive_identifier": "psvitaalive-p3fes-recompiled-p3fes0001",
-      "filename": "p3fes-recompiled v0.1.0-beta.4.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-25T19:13:00+00:00",
-      "size_bytes": 12044917,
-      "title_id": "P3FES0001",
-      "sha256": "7e9ea94c0e139126337fb2ac92341b70fb3f3f2abe364dbae581c3c42af85617",
-      "md5": "0ab28c5ca1792381cd5c2bcf25de3a83",
-      "reconcile_checks": 0,
-      "retry_uploads": 0
     }
   },
   "superseded": {
