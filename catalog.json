@@ -1,5 +1,140 @@
 [
   {
+    "id": "modernflow",
+    "tid": "MODFLWC01",
+    "n": "ModernFlow",
+    "d": "Native C PS Vita game launcher with PSish, DECKish, Flixish, Cartridge, Xish, and NSWish views.",
+    "ld": "ModernFlow is a native C game launcher for PlayStation Vita with six customizable view styles (PSish, DECKish, Flixish, Cartridge, Xish, and NSWish), custom-made 3D cartridges and discs, direct Vita/emulator/Adrenaline launching, SteamGridDB and LaunchBox artwork downloading, Crop & Adjust, and built-in plugin management.",
+    "aids": [
+      "eurycake"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "launcher"
+    ],
+    "v": "0.6.3",
+    "vd": "2026-12-25",
+    "req": "Not specified",
+    "sz": 14513057,
+    "st": "Verified",
+    "ic": "https://archive.org/download/psvitaalive-modernflow/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-modernflow/media_ba2084faf150e6806ef04cda60ffcacdf1892a2c5255cd8476cbd8f3e154ecf7.jpg",
+      "https://archive.org/download/psvitaalive-modernflow/shot_03.jpg",
+      "https://archive.org/download/psvitaalive-modernflow/shot_01.jpg",
+      "https://archive.org/download/psvitaalive-modernflow/media_304e5dec8958cbd6f132c7d0fcbf8891bc6139c1a45e6afaf622dc53c0f824f3.jpg",
+      "https://archive.org/download/psvitaalive-modernflow/shot_04.jpg"
+    ],
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Eurycake/Modernflow/releases/download/v0.6.3/modernflow_v0.6.3.vpk",
+        "rec": true
+      },
+      {
+        "t": "Official Website",
+        "n": "Release Page",
+        "u": "https://github.com/Eurycake/Modernflow/releases/tag/v0.6.2"
+      },
+      {
+        "t": "Repository",
+        "n": "Repository",
+        "u": "https://github.com/Eurycake/Modernflow"
+      }
+    ],
+    "rp": "https://github.com/Eurycake/Modernflow/releases",
+    "ua": "2026-12-14T14:34:22+00:00"
+  },
+  {
+    "id": "angry-birds-go-187-vita",
+    "tid": "ABGO00187",
+    "n": "Angry Birds Go! 1.8.7 Vita",
+    "d": "Port of the Android version of Angry Birds Go! 1.8.7 for PS Vita, with all six worlds, the game installs itself on first launch.",
+    "ld": "A native PS Vita port of the Android release of Angry Birds Go! 1.8.7, built with the so-loader technique: the loader runs the game's own ARM library (libABK.so) as an Android NativeActivity and translates what it needs to Vita equivalents (vitaGL graphics, OpenSL ES audio, FalsoJNI).\n\nThe VPK contains no game files. Build abgo187.apk on a PC from your own Angry Birds Go! 1.8.7 \"Full Assets\" APK and its OBB with tools/make_apk187.py (see the repository), copy it to ux0:data/abgo187/ and start the game: a built-in installer unpacks it with a progress bar, only the first time.\n\nFeatures: worlds 1 to 6, every world unlocks after chapter 1, touch screen plus physical buttons (cursor in menus, steering, abilities, slingshot and pause in races), coins count 1.5x, energy never runs out. Runs fully offline: online features are not available.",
+    "aids": [
+      "masturbeto"
+    ],
+    "cid": "ports",
+    "sids": [
+      "racing"
+    ],
+    "v": "1.1",
+    "vd": "2026-12-25",
+    "req": "- HENkaku / Enso\n- kubridge.skprx installed as a taiHEN plugin (*KERNEL)\n- libshacccg.suprx in ur0:data/ (e.g. ShaRKBR33D)\n- abgo187.apk built from your own Angry Birds Go! 1.8.7 APK and OBB, in ux0:data/abgo187/\n- About 1.5 GB free on ux0:",
+    "sz": 3457119,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Masturbeto/abgo-187-vita/releases/download/v1.1/AngryBirdsGo187.vpk",
+        "sz": 3457119,
+        "rec": true
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Masturbeto/abgo-187-vita"
+      },
+      {
+        "t": "Game Files",
+        "n": "Angry Birds GO 1.8.7 Game Files (ZIP)",
+        "u": "https://www.mediafire.com/file/l4wy7vp8cdqwbz1/abgo187.zip/file",
+        "sz": 437046477,
+        "xp": "ux0:data/",
+        "ips": [
+          "abgo187"
+        ]
+      }
+    ],
+    "ic": "https://github.com/Masturbeto/abgo-187-vita/releases/download/v1.0/icon0.png",
+    "ss": [
+      "https://raw.githubusercontent.com/Masturbeto/abgo-187-vita/main/sce_sys/livearea/contents/bg.png"
+    ],
+    "rp": "https://github.com/Masturbeto/abgo-187-vita/releases"
+  },
+  {
+    "id": "kinghts-and-merchants-psvita",
+    "tid": "KAMR00001",
+    "n": "Knights and Merchants",
+    "d": "Knights and Merchants for the PS Vita (and a PC build that plays with it)",
+    "ld": "Releases of the PS Vita port (and its PC build). The game finds them by itself: Settings > Game > Online update. No game data is published here: the game needs your own copy of Knights and Merchants or the KaM Remake.",
+    "aids": [
+      "podlezlpetzr"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- Settings > Game > Online update. No game data is published here: the game needs your own",
+    "st": "Archive",
+    "v": "0.19",
+    "vd": "2026-12-25",
+    "sz": 4337388,
+    "ic": "https://archive.org/download/psvitaalive-kinghts-and-merchants-psvita-kamr00001/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-kinghts-and-merchants-psvita-kamr00001/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1501156053",
+    "su": "https://github.com/podlezlpetzr/Kinghts-and-Merchants-PSVita",
+    "rp": "https://github.com/podlezlpetzr/Kinghts-and-Merchants-PSVita/releases/tag/v0.16",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/podlezlpetzr/Kinghts-and-Merchants-PSVita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/podlezlpetzr/Kinghts-and-Merchants-PSVita/releases/download/v0.19/kam_vita.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "metroid-prime",
     "tid": "MPPT00001",
     "n": "Metroid Prime",
@@ -16,17 +151,17 @@
       "shooter",
       "source-port"
     ],
-    "v": "1.11",
+    "v": "1.12",
     "vd": "2026-12-25",
     "req": "- libshacccg.suprx in ur0:data/.\n- Recommended: CapUnlocker. It opens the Vita's fourth CPU core to games.\n- Your own Metroid Prime GameCube disc image, as a plain .iso or .gcm.\n- About 1.6 GB free on ux0:",
-    "sz": 14264629,
+    "sz": 14271776,
     "st": "Verified",
     "l": [
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-metroid-prime-ps-vita/metroid-prime%20v1.11.vpk",
-        "sz": 14264629,
+        "u": "https://github.com/CuriousFox446/Metroid-Prime-Vita-Port/releases/download/1.12/MetroidPrimeVita.vpk",
+        "sz": 14271776,
         "rec": true
       },
       {
@@ -188,6 +323,97 @@
     ]
   },
   {
+    "id": "skate-3-vita",
+    "tid": "SKTV00001",
+    "n": "Skate 3 Vita",
+    "d": "A PS Vita Skate 3 port of the skate-3-rust-engine from the Xbox 360 Skate 3.",
+    "ld": "A PS Vita Skate 3 port of the skate-3-rust-engine from the Xbox 360 Skate 3.",
+    "aids": [
+      "irolup"
+    ],
+    "cid": "ports",
+    "sids": [
+      "sports",
+      "platformer",
+      "simulation",
+      "source-port"
+    ],
+    "v": "1.0.0",
+    "vd": "2026-12-25",
+    "req": "- No data",
+    "sz": 8915624,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/irolup/skate-3-vita/releases/download/v1.0.0/skate-3-vita-1.0.0.vpk",
+        "sz": 8915624,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/skate-3-ps-vita-ports/Game%20Files%20for%20PSVA.zip",
+        "sz": 1073741824,
+        "xp": "ux0:data/",
+        "ips": [
+          "SKATEVITA"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/irolup/skate-3-vita"
+      }
+    ],
+    "ic": "https://archive.org/download/skate-3-ps-vita-ports/icon0.png",
+    "ss": [
+      "https://archive.org/download/skate-3-ps-vita-ports/shot0.png",
+      "https://archive.org/download/skate-3-ps-vita-ports/shot1.png"
+    ]
+  },
+  {
+    "id": "wolffsstore",
+    "tid": "WFFS00042",
+    "n": "Wolff's Store",
+    "d": "Official Wolff's Room client for PSVITA/PSTV.",
+    "ld": "on their existing feed to avoid showing installs without plugin advisories.",
+    "aids": [
+      "wolff"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "homebrew-store"
+    ],
+    "req": "- no data",
+    "st": "Archive",
+    "v": "1.3.34",
+    "vd": "2026-12-25",
+    "sz": 12169934,
+    "ic": "https://archive.org/download/psvitaalive-wolffsstore/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-wolffsstore/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1457798769",
+    "su": "https://github.com/WolffsRoom/WolffsStore",
+    "rp": "https://github.com/WolffsRoom/WolffsStore/releases/tag/v1.1.9",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/WolffsRoom/WolffsStore"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/WolffsRoom/WolffsStore/releases/download/v1.3.34/WolffsStore.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "amiganexus",
     "tid": "AMGNXS001",
     "n": "AmigaNexus",
@@ -227,54 +453,6 @@
         "rec": true
       }
     ]
-  },
-  {
-    "id": "angry-birds-go-187-vita",
-    "tid": "ABGO00187",
-    "n": "Angry Birds Go! 1.8.7 Vita",
-    "d": "Port of the Android version of Angry Birds Go! 1.8.7 for PS Vita, with all six worlds, the game installs itself on first launch.",
-    "ld": "A native PS Vita port of the Android release of Angry Birds Go! 1.8.7, built with the so-loader technique: the loader runs the game's own ARM library (libABK.so) as an Android NativeActivity and translates what it needs to Vita equivalents (vitaGL graphics, OpenSL ES audio, FalsoJNI).\n\nThe VPK contains no game files. Build abgo187.apk on a PC from your own Angry Birds Go! 1.8.7 \"Full Assets\" APK and its OBB with tools/make_apk187.py (see the repository), copy it to ux0:data/abgo187/ and start the game: a built-in installer unpacks it with a progress bar, only the first time.\n\nFeatures: worlds 1 to 6, every world unlocks after chapter 1, touch screen plus physical buttons (cursor in menus, steering, abilities, slingshot and pause in races), coins count 1.5x, energy never runs out. Runs fully offline: online features are not available.",
-    "aids": [
-      "masturbeto"
-    ],
-    "cid": "ports",
-    "sids": [
-      "racing"
-    ],
-    "v": "1.0",
-    "vd": "2026-12-24",
-    "req": "- HENkaku / Enso\n- kubridge.skprx installed as a taiHEN plugin (*KERNEL)\n- libshacccg.suprx in ur0:data/ (e.g. ShaRKBR33D)\n- abgo187.apk built from your own Angry Birds Go! 1.8.7 APK and OBB, in ux0:data/abgo187/\n- About 1.5 GB free on ux0:",
-    "sz": 3457378,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://github.com/Masturbeto/abgo-187-vita/releases/download/v1.0/AngryBirdsGo187.vpk",
-        "sz": 3457378,
-        "rec": true
-      },
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/Masturbeto/abgo-187-vita"
-      },
-      {
-        "t": "Game Files",
-        "n": "Angry Birds GO 1.8.7 Game Files (ZIP)",
-        "u": "https://www.mediafire.com/file/l4wy7vp8cdqwbz1/abgo187.zip/file",
-        "sz": 437046477,
-        "xp": "ux0:data/",
-        "ips": [
-          "abgo187"
-        ]
-      }
-    ],
-    "ic": "https://github.com/Masturbeto/abgo-187-vita/releases/download/v1.0/icon0.png",
-    "ss": [
-      "https://raw.githubusercontent.com/Masturbeto/abgo-187-vita/main/sce_sys/livearea/contents/bg.png"
-    ],
-    "rp": "https://github.com/Masturbeto/abgo-187-vita/releases"
   },
   {
     "id": "couch-commander",
@@ -580,46 +758,6 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://github.com/noxgp/fnafworld_ps_vita/releases/download/v1.0.1/FNaFWorld_Vita_v1.0.1.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
-    "id": "kinghts-and-merchants-psvita",
-    "tid": "KAMR00001",
-    "n": "Knights and Merchants",
-    "d": "Knights and Merchants for the PS Vita (and a PC build that plays with it)",
-    "ld": "Releases of the PS Vita port (and its PC build). The game finds them by itself: Settings > Game > Online update. No game data is published here: the game needs your own copy of Knights and Merchants or the KaM Remake.",
-    "aids": [
-      "podlezlpetzr"
-    ],
-    "cid": "ports",
-    "sids": [
-      "other"
-    ],
-    "req": "- Settings > Game > Online update. No game data is published here: the game needs your own",
-    "st": "Archive",
-    "v": "0.18",
-    "vd": "2026-12-24",
-    "sz": 4208848,
-    "ic": "https://archive.org/download/psvitaalive-kinghts-and-merchants-psvita-kamr00001/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-kinghts-and-merchants-psvita-kamr00001/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1501156053",
-    "su": "https://github.com/podlezlpetzr/Kinghts-and-Merchants-PSVita",
-    "rp": "https://github.com/podlezlpetzr/Kinghts-and-Merchants-PSVita/releases/tag/v0.16",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/podlezlpetzr/Kinghts-and-Merchants-PSVita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-kinghts-and-merchants-psvita-kamr00001/kinghts-and-merchants-psvita%20v0.18.vpk",
         "rec": true
       }
     ]
@@ -1009,46 +1147,6 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-vitatube/vitatube%20v2.4.0.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
-    "id": "wolffsstore",
-    "tid": "WFFS00042",
-    "n": "Wolff's Store",
-    "d": "Official Wolff's Room client for PSVITA/PSTV.",
-    "ld": "on their existing feed to avoid showing installs without plugin advisories.",
-    "aids": [
-      "wolff"
-    ],
-    "cid": "utilities",
-    "sids": [
-      "homebrew-store"
-    ],
-    "req": "- no data",
-    "st": "Archive",
-    "v": "1.3.30",
-    "vd": "2026-12-24",
-    "sz": 12016332,
-    "ic": "https://archive.org/download/psvitaalive-wolffsstore/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-wolffsstore/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1457798769",
-    "su": "https://github.com/WolffsRoom/WolffsStore",
-    "rp": "https://github.com/WolffsRoom/WolffsStore/releases/tag/v1.1.9",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/WolffsRoom/WolffsStore"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-wolffsstore/wolffsstore%20v1.3.30.vpk",
         "rec": true
       }
     ]
@@ -2435,53 +2533,6 @@
         "rec": true
       }
     ]
-  },
-  {
-    "id": "modernflow",
-    "tid": "MODFLWC01",
-    "n": "ModernFlow",
-    "d": "Native C PS Vita game launcher with PSish, DECKish, Flixish, Cartridge, Xish, and NSWish views.",
-    "ld": "ModernFlow is a native C game launcher for PlayStation Vita with six customizable view styles (PSish, DECKish, Flixish, Cartridge, Xish, and NSWish), custom-made 3D cartridges and discs, direct Vita/emulator/Adrenaline launching, SteamGridDB and LaunchBox artwork downloading, Crop & Adjust, and built-in plugin management.",
-    "aids": [
-      "eurycake"
-    ],
-    "cid": "utilities",
-    "sids": [
-      "launcher"
-    ],
-    "v": "0.6.2",
-    "vd": "2026-12-22",
-    "req": "Not specified",
-    "sz": 14651951,
-    "st": "Verified",
-    "ic": "https://archive.org/download/psvitaalive-modernflow/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-modernflow/media_ba2084faf150e6806ef04cda60ffcacdf1892a2c5255cd8476cbd8f3e154ecf7.jpg",
-      "https://archive.org/download/psvitaalive-modernflow/shot_03.jpg",
-      "https://archive.org/download/psvitaalive-modernflow/shot_01.jpg",
-      "https://archive.org/download/psvitaalive-modernflow/media_304e5dec8958cbd6f132c7d0fcbf8891bc6139c1a45e6afaf622dc53c0f824f3.jpg",
-      "https://archive.org/download/psvitaalive-modernflow/shot_04.jpg"
-    ],
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-modernflow/modernflow%20v0.6.2.vpk",
-        "rec": true
-      },
-      {
-        "t": "Official Website",
-        "n": "Release Page",
-        "u": "https://github.com/Eurycake/Modernflow/releases/tag/v0.6.2"
-      },
-      {
-        "t": "Repository",
-        "n": "Repository",
-        "u": "https://github.com/Eurycake/Modernflow"
-      }
-    ],
-    "rp": "https://github.com/Eurycake/Modernflow/releases",
-    "ua": "2026-12-14T14:34:22+00:00"
   },
   {
     "id": "vitaforge",
@@ -20177,57 +20228,6 @@
           "shrekkart"
         ]
       }
-    ]
-  },
-  {
-    "id": "skate-3-vita",
-    "tid": "SKTV00001",
-    "n": "Skate 3 Vita",
-    "d": "A PS Vita Skate 3 port of the skate-3-rust-engine from the Xbox 360 Skate 3.",
-    "ld": "A PS Vita Skate 3 port of the skate-3-rust-engine from the Xbox 360 Skate 3.",
-    "aids": [
-      "irolup"
-    ],
-    "cid": "ports",
-    "sids": [
-      "sports",
-      "platformer",
-      "simulation",
-      "source-port"
-    ],
-    "v": "0.3.0-beta",
-    "vd": "2026-11-10",
-    "req": "- No data",
-    "sz": 7048330,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/skate-3-ps-vita-ports/skate-3-vita%20v0.3.0-beta.vpk",
-        "sz": 7048330,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/skate-3-ps-vita-ports/Game%20Files%20for%20PSVA.zip",
-        "sz": 1073741824,
-        "xp": "ux0:data/",
-        "ips": [
-          "SKATEVITA"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/irolup/skate-3-vita"
-      }
-    ],
-    "ic": "https://archive.org/download/skate-3-ps-vita-ports/icon0.png",
-    "ss": [
-      "https://archive.org/download/skate-3-ps-vita-ports/shot0.png",
-      "https://archive.org/download/skate-3-ps-vita-ports/shot1.png"
     ]
   },
   {
