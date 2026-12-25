@@ -754,7 +754,7 @@
       "version": "v1.0"
     },
     "CCMD00001": {
-      "version": "01.68"
+      "version": "01.74"
     },
     "CCRV00001": {
       "version": "0.0.2"
@@ -2113,7 +2113,7 @@
       "version": "v.1.02"
     },
     "KAMR00001": {
-      "version": "0.17"
+      "version": "0.18"
     },
     "KANA00001": {
       "version": "v.2.0"
@@ -2551,7 +2551,7 @@
       "version": "v.0.2b"
     },
     "MPPT00001": {
-      "version": "1.1"
+      "version": "1.11"
     },
     "MSCN00003": {
       "version": "2.2"
@@ -2650,7 +2650,7 @@
       "version": "v.2.9.1"
     },
     "NESTF0001": {
-      "version": "1.1.0"
+      "version": "1.1.1"
     },
     "NEVERBALL": {
       "version": "v.1.0"
@@ -2665,7 +2665,7 @@
       "version": "release-1.0"
     },
     "NFS400001": {
-      "version": "1.0.1"
+      "version": "1.0.3"
     },
     "NFSCOLHUB": {
       "version": "1.2.0"
@@ -2683,7 +2683,7 @@
       "version": "1.7.2"
     },
     "NFSPU0001": {
-      "version": "1.0.1"
+      "version": "1.0.2"
     },
     "NFSR00001": {
       "version": "1.00"
@@ -2881,7 +2881,7 @@
       "version": "rolling (pre-release)"
     },
     "P3FES0001": {
-      "version": "0.1.0-beta.2"
+      "version": "0.1.0-beta.3"
     },
     "PANG00001": {
       "version": "v.1.1"
@@ -4711,7 +4711,7 @@
       "version": "v.1.2"
     },
     "VITALS001": {
-      "version": "2.5"
+      "version": "2.6"
     },
     "VITAMIN00": {
       "version": "v.2.0"
@@ -4927,7 +4927,7 @@
       "version": "02-11-25"
     },
     "VTTB00001": {
-      "version": "2.3.0"
+      "version": "2.4.0"
     },
     "VTUB00001": {
       "version": "2.0"
@@ -4984,7 +4984,7 @@
       "version": "v.1.0.1"
     },
     "WFFS00042": {
-      "version": "1.3.29"
+      "version": "1.3.30"
     },
     "WHAP00001": {
       "version": "2.0.4"
