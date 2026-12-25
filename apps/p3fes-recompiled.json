@@ -13,9 +13,9 @@
   ],
   "req": "- USA PS2 executable (SLUS-21621), so it contains no game data: you need your own copy of the disc.\n- A PS Vita or PS TV with HENkaku/Ensō and taiHEN installed (the app imports taiHEN).\n- About 6 GB free on ux0: for the game data, plus the VPK itself.\n- Extract the zip into the root of ux0: (it creates ux0:data/p3fes/).\n- Install the new VPK over the old one. Saves and the data in ux0:data/p3fes/ are kept; you do not need to\n- Attach ux0:data/p3fes/runtime.log (it is rewritten on every launch, so copy it before starting the game again) and\n- You need a PS Vita or PS TV with HENkaku/Ensō and taiHEN, and about 6 GB free on ux0:.\n- Extract the zip at the root of ux0: (it creates ux0:data/p3fes/) and start the game.\n- Updates only need the new VPK; saves (ux0:data/p3fes/memcards/) are kept. For bug reports attach",
   "st": "Archive",
-  "v": "0.1.0-beta.2",
-  "vd": "2026-11-25",
-  "sz": 27538788,
+  "v": "0.1.0-beta.3",
+  "vd": "2026-12-25",
+  "sz": 11877572,
   "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/emulators.png",
   "ss": [
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/emulators.png"
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-p3fes-recompiled-p3fes0001/p3fes-recompiled%20v0.1.0-beta.2.vpk",
+      "u": "https://github.com/frangarcj/p3fes-recompiled/releases/download/v0.1.0-beta.3/P3FES-Vita-v0.1.0-beta.3.vpk",
       "rec": true
     }
   ]
