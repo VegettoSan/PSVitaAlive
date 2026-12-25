@@ -649,7 +649,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/emrhky/nestfolder/releases/download/v1.1.1/nestfolder.vpk",
+        "u": "https://archive.org/download/psvitaalive-nestfolder/nestfolder%20v1.1.1.vpk",
         "sz": 121243,
         "rec": true
       },
@@ -932,7 +932,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Palidino/vita-dot-hack-imoq/releases/download/v0.1.3/dothack-imoq.vpk",
+        "u": "https://archive.org/download/psvitaalive-vita-dot-hack-imoq/vita-dot-hack-imoq%20v0.1.3.vpk",
         "rec": true
       }
     ]
@@ -4132,7 +4132,7 @@
     "ss": [
       "https://raw.githubusercontent.com/mctery/superchix76-vita/main/psvitaalive/media/desert.png",
       "https://archive.org/download/psvitaalive-superchix-76-schix0076/media_ef1f6753d7702b814ecc27a96f2c1fad39ed3bf4b6393a11d0e843d06d40a5a8.png",
-      "https://raw.githubusercontent.com/mctery/superchix76-vita/main/psvitaalive/media/cop-chase.png",
+      "https://archive.org/download/psvitaalive-superchix-76-schix0076/media_de59adf6c3b3870c129fef84814e2f1548eecdd63e055196560afc97d3f535c4.png",
       "https://raw.githubusercontent.com/mctery/superchix76-vita/main/psvitaalive/media/amazon.png",
       "https://raw.githubusercontent.com/mctery/superchix76-vita/main/psvitaalive/media/england.png"
     ]
