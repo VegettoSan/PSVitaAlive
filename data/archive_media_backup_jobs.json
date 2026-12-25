@@ -72,6 +72,18 @@
         "sha256": "de59adf6c3b3870c129fef84814e2f1548eecdd63e055196560afc97d3f535c4"
       },
       "created_at": "2026-12-25T01:24:45+00:00"
+    },
+    "0abf7100e0b5ffd9ddbad7b1bffffd4994569897ba01c622c72d076de674e45a": {
+      "app_id": "coverflow-vita",
+      "identifier": "psvitaalive-coverflow-vita-cfvita001",
+      "filename": "media_5e46b88fae05ac087f9c8ff84d5a13f03518ade17f34da81d0bff5077e711870.png",
+      "source_url": "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/v1.11-character.png",
+      "info": {
+        "size": 252122,
+        "md5": "9ab8b2ff8615a176d2daad676ea5a252",
+        "sha256": "5e46b88fae05ac087f9c8ff84d5a13f03518ade17f34da81d0bff5077e711870"
+      },
+      "created_at": "2026-12-25T01:29:00+00:00"
     }
   },
   "completed": {
