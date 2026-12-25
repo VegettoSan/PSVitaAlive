@@ -85,11 +85,11 @@
       "title_id": "DHACK0003",
       "sha256": "f1fbb729d554dd2356eb393ee888766ff75f0e3b59cb31a4ff21a91e617ff8db",
       "md5": "e19e89decc8665ff4d0fe9d08184cf86",
-      "reconcile_checks": 3,
-      "retry_uploads": 0,
-      "last_checked_at": "2026-12-25T01:18:08+00:00",
-      "recovery_status": "RETRY_READY",
-      "recovery_detail": "Manifest and public URL still absent after spaced checks; identical source bytes may be retried in a later upload slot"
+      "reconcile_checks": 0,
+      "retry_uploads": 1,
+      "last_checked_at": "2026-12-25T01:25:48+00:00",
+      "recovery_status": "VERIFYING",
+      "recovery_detail": "Identical checkpoint bytes re-uploaded after spaced absence checks"
     }
   },
   "superseded": {
