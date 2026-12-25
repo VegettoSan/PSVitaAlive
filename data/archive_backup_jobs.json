@@ -90,20 +90,6 @@
       "last_checked_at": "2026-12-25T01:27:00+00:00",
       "recovery_status": "VERIFYING",
       "recovery_detail": "Identical checkpoint bytes re-uploaded after spaced absence checks"
-    },
-    "nfs4": {
-      "version": "1.0.3",
-      "source_url": "https://github.com/Buyukcaglar/nfs4/releases/download/v1.0.3/NFS4-v1.0.3-PSVita-nodata.vpk",
-      "archive_identifier": "psvitaalive-nfs4-nfs400001",
-      "filename": "nfs4 v1.0.3.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-25T01:51:41+00:00",
-      "size_bytes": 4589601,
-      "title_id": "NFS400001",
-      "sha256": "bd119bdd3ca71bc940c8af93180b957efb5e1d3146147bf86cf883a17cf8337a",
-      "md5": "08dadd896c647d9b9066fbe80d81b7a1",
-      "reconcile_checks": 0,
-      "retry_uploads": 0
     }
   },
   "superseded": {
