@@ -131,7 +131,8 @@
       "sha256": "4c827533370851a845edfa2fdabf170f42b40ac3deed2af6aca9d37eafd26d6b",
       "md5": "599e0cdc7d007830934cd76c217579d3",
       "reconcile_checks": 0,
-      "retry_uploads": 0
+      "retry_uploads": 0,
+      "last_checked_at": "2026-12-25T18:58:10+00:00"
     }
   },
   "superseded": {
@@ -527,14 +528,6 @@
       "last_status": "BATCH_INTERRUPTED"
     },
     {
-      "app_id": "chaos-legion-vita-port",
-      "version": "1.2.4",
-      "source_url": "https://github.com/dtwnkhung/chaos-legion-vita-port/releases/download/v1.2.4/ChaosLegion_CHLG00002.vpk",
-      "queued_at": "2026-12-25T16:57:11+00:00",
-      "last_deferred_at": "2026-12-25T16:57:11+00:00",
-      "last_status": "BATCH_INTERRUPTED"
-    },
-    {
       "app_id": "nfs4",
       "version": "1.0.4",
       "source_url": "https://github.com/Buyukcaglar/nfs4/releases/download/v1.0.4/NFS4-v1.0.4-PSVita-nodata.vpk",
@@ -579,8 +572,8 @@
       "version": "0.21",
       "source_url": "https://github.com/podlezlpetzr/Kinghts-and-Merchants-PSVita/releases/download/v0.21/kam_vita.vpk",
       "queued_at": "2026-12-25T09:35:34+00:00",
-      "last_deferred_at": "2026-12-25T17:44:14+00:00",
-      "last_status": "UPLOAD_RESULT_UNCERTAIN"
+      "last_deferred_at": "2026-12-25T18:58:10+00:00",
+      "last_status": "BATCH_INTERRUPTED"
     },
     {
       "app_id": "psv-cleaner",
@@ -605,6 +598,14 @@
       "queued_at": "2026-12-15T17:26:02+00:00",
       "last_deferred_at": "2026-12-25T18:49:11+00:00",
       "last_status": "WAITING_SOURCE"
+    },
+    {
+      "app_id": "chaos-legion-vita-port",
+      "version": "1.2.4",
+      "source_url": "https://github.com/dtwnkhung/chaos-legion-vita-port/releases/download/v1.2.4/ChaosLegion_CHLG00002.vpk",
+      "queued_at": "2026-12-25T16:57:11+00:00",
+      "last_deferred_at": "2026-12-25T18:58:10+00:00",
+      "last_status": "UPLOAD_RESULT_UNCERTAIN"
     }
   ]
 }
