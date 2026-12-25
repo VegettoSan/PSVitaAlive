@@ -15,17 +15,17 @@
   "vd": "2026-12-24",
   "req": "Unsafe homebrew enabled; Vita and devices on the same Wi-Fi network.",
   "sz": 844022,
-  "ic": "https://raw.githubusercontent.com/flloyd401-jpg/couch-commander-vita/main/icon.png",
+  "ic": "https://archive.org/download/psvitaalive-couch-commander-ccmd00001/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/flloyd401-jpg/couch-commander-vita/main/screenshots/03-home.png",
-    "https://raw.githubusercontent.com/flloyd401-jpg/couch-commander-vita/main/screenshots/04-tv-pad.png",
-    "https://raw.githubusercontent.com/flloyd401-jpg/couch-commander-vita/main/screenshots/05-themes.png"
+    "https://archive.org/download/psvitaalive-couch-commander-ccmd00001/shot_01.png",
+    "https://archive.org/download/psvitaalive-couch-commander-ccmd00001/shot_02.png",
+    "https://archive.org/download/psvitaalive-couch-commander-ccmd00001/shot_03.png"
   ],
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/flloyd401-jpg/couch-commander-vita/releases/download/v01.74/CouchCommander-Vita-v01.74.vpk",
+      "u": "https://archive.org/download/psvitaalive-couch-commander-ccmd00001/couch-commander%20v01.74.vpk",
       "rec": true
     },
     {
