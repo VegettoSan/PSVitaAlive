@@ -14,17 +14,17 @@
     "simulation",
     "source-port"
   ],
-  "v": "0.3.0-beta",
-  "vd": "2026-11-10",
+  "v": "1.0.0",
+  "vd": "2026-12-25",
   "req": "- No data",
-  "sz": 7048330,
+  "sz": 8915624,
   "st": "Verified",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/skate-3-ps-vita-ports/skate-3-vita%20v0.3.0-beta.vpk",
-      "sz": 7048330,
+      "u": "https://github.com/irolup/skate-3-vita/releases/download/v1.0.0/skate-3-vita-1.0.0.vpk",
+      "sz": 8915624,
       "rec": true
     },
     {
