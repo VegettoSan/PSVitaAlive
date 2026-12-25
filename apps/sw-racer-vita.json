@@ -1,0 +1,46 @@
+{
+  "id": "sw-racer-vita",
+  "tid": "BYTS00001",
+  "n": "Star Wars Episode I: Racer",
+  "d": "Unofficial PS Vita port of the GOG PC version with full widescreen at 960x544 and about 30-40 fps in races. No game files or VPK included; build the VPK yourself from your own copy.",
+  "ld": "Unofficial PS Vita port of the Windows PC version of Star Wars Episode I: Racer (1999). It runs the original game executable from your own GOG copy.\n\n- Fully playable single player with full widescreen at 960x544 and the full draw distance of the PC version.\n- About 30-40 fps in races on a Vita at maximum clocks with PSVshell (500 MHz CPU), for example about 40 fps on Boonta Training Course.\n- Not a source port: most of the game code is statically recompiled from x86 to ARM ahead of time, the rest runs in an x86 emulator (Unicorn), and the most expensive paths (transforms, lighting, clipping, collision, drawing) are rewritten natively for the Vita.\n- DirectDraw, Direct3D and DirectSound reimplemented on top of vitaGL. Game logic, 3D scene, rendering and helper work run on separate CPU cores.\n\nBETA (0.9.0-beta.1): some screens outside races are still slow and a few graphics bugs are known, see Known issues in the README. Multiplayer is not supported.\n\nNO GAME FILES OR VPK ARE INCLUDED. The VPK contains code translated from the game's executable, so it is not distributed. Build your own VPK from your own copy of the game with one script (Docker on macOS, Linux or Windows with WSL 2), then copy the prepared SW_RACER folder to ux0:data/. The listed size is the size of the built VPK; the game data needs about 500 MB more.\n\nMade with AI coding assistants (OpenAI Codex, then Claude by Anthropic). The maintainer directed the work and tested it on real PS Vita hardware.",
+  "aids": [
+    "bytesilence"
+  ],
+  "cid": "ports",
+  "sids": [
+    "racing"
+  ],
+  "v": "0.9.0-beta.1",
+  "vd": "2026-12-24",
+  "req": "- Homebrew-enabled PS Vita (HENkaku / Ensō) with VitaShell; tested on PS Vita 1000 and 2000, PS TV not tested yet\n- ur0:data/libshacccg.suprx (extract with ShaRKBR33D)\n- About 550 MB free on ux0:\n- Recommended: PSVshell at maximum clocks (500 MHz CPU, 222 MHz GPU and bus, 166 MHz XBAR; profile included) and CapUnlocker\n- Your own copy of STAR WARS Episode I Racer from GOG, build 51219387389185305 (offline installer 1.0 hotfix3 (20791))\n- A PC with Docker (about 8 GB of memory for containers), git and Python 3.9 or newer; tested on macOS and Windows 10 with WSL 2\n- Game data, saves and logs are stored in ux0:data/SW_RACER/",
+  "sz": 16504828,
+  "st": "Verified",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/bytesilence/sw-racer-vita"
+    },
+    {
+      "t": "Official Website",
+      "n": "Release Page",
+      "u": "https://github.com/bytesilence/sw-racer-vita/releases/tag/v0.9.0-beta.1"
+    },
+    {
+      "t": "Documentation",
+      "n": "Build Guide",
+      "u": "https://github.com/bytesilence/sw-racer-vita#building-the-vpk"
+    },
+    {
+      "t": "Issues",
+      "n": "Issues",
+      "u": "https://github.com/bytesilence/sw-racer-vita/issues"
+    }
+  ],
+  "ic": "https://raw.githubusercontent.com/bytesilence/sw-racer-vita/main/release/artwork/icon-512.png",
+  "cl": "0.9.0-beta.1: First public beta. Full single player, widescreen 960x544, about 30-40 fps in races.",
+  "sn": "GitHub",
+  "su": "https://github.com/bytesilence/sw-racer-vita",
+  "rp": "https://github.com/bytesilence/sw-racer-vita/releases/tag/v0.9.0-beta.1"
+}
