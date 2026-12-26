@@ -760,7 +760,7 @@
       "version": "v1.0"
     },
     "CCMD00001": {
-      "version": "01.74"
+      "version": "01.75"
     },
     "CCRV00001": {
       "version": "0.0.2"
@@ -1492,7 +1492,7 @@
       "version": "1.0.9"
     },
     "FNAFW0001": {
-      "version": "1.0.2"
+      "version": "1.0.3"
     },
     "FNAFW0RLD": {
       "version": "v.1.0"
@@ -2692,7 +2692,7 @@
       "version": "1.2.0"
     },
     "NFSCVITA0": {
-      "version": "0.9.0"
+      "version": "0.9.1"
     },
     "NFSHP0000": {
       "version": "v.1.0"
@@ -3046,7 +3046,7 @@
       "version": "1.0.0"
     },
     "PKRV00001": {
-      "version": "1.4"
+      "version": "1.5"
     },
     "PLEX00001": {
       "version": "01.42"
@@ -3856,7 +3856,7 @@
       "version": "v.1.0"
     },
     "SILH00003": {
-      "version": "0.1.0"
+      "version": "0.2.0"
     },
     "SILH00004": {
       "version": "1.0.1"
@@ -5095,7 +5095,7 @@
       "version": "0.4.0"
     },
     "WPDB00001": {
-      "version": "1.0"
+      "version": "1.1"
     },
     "WRAP00001": {
       "version": "v.1.00"
