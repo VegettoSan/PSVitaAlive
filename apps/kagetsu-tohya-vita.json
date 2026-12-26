@@ -16,9 +16,9 @@
   "v": "1.02",
   "vd": "2026-12-08",
   "sz": 3081664,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/kagetsu-tohya-vita/045dc9f3aeb34adbb39205e8a34cd911b3ae47b45c3c6fb4e179140813bbce75.png",
+  "ic": "https://archive.org/download/psvitaalive-kagetsu-tohya-vita-kaget0001/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/kagetsu-tohya-vita/efd4bc34a78b6a473cf078b742c26c275210eb63d1b758f6e5ccad77951dd04f.png"
+    "https://archive.org/download/psvitaalive-kagetsu-tohya-vita-kaget0001/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:1450145916",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/OZZ0AB/kagetsu-tohya-vita/releases/download/v1.02/KagetsuTohyaVita-audio-fix.vpk",
+      "u": "https://archive.org/download/psvitaalive-kagetsu-tohya-vita-kaget0001/kagetsu-tohya-vita%20v1.02.vpk",
       "rec": true
     }
   ]
