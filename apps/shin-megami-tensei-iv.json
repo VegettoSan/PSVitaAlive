@@ -25,6 +25,16 @@
       "rec": true
     },
     {
+      "t": "Data Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/megatenfourzip/smt4.zip",
+      "sz": 1503238554,
+      "xp": "ux0:data/",
+      "ips": [
+        "smt4"
+      ]
+    },
+    {
       "t": "Repository",
       "n": "Releases and setup",
       "u": "https://github.com/zilla416/SMT4-port-releases"
