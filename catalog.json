@@ -1,5 +1,43 @@
 [
   {
+    "id": "couch-commander",
+    "tid": "CCMD00001",
+    "n": "Couch Commander",
+    "d": "Control Smart TVs and smart lights over Wi-Fi from your PS Vita.",
+    "ld": "Universal remote for PS Vita (Vita edition). Control Smart TVs (Roku, LG webOS, Samsung, Fire TV, Android/Google TV) and smart lights (Govee, WiZ, Yeelight, LIFX, Hue, Nanoleaf) over Wi-Fi, plus a Google Home tab (Cast control, Matter view), streaming app launch, rooms, discovery, 14 animated segment themes, OLED/LCD themes, and in-app updates from GitHub releases. The Vita has no IR blaster, so this is the network half of the Couch Commander Android app.",
+    "aids": [
+      "flloyd401-jpg"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "other"
+    ],
+    "v": "01.75",
+    "vd": "2026-12-26",
+    "req": "Unsafe homebrew enabled; Vita and devices on the same Wi-Fi network.",
+    "sz": 844795,
+    "ic": "https://archive.org/download/psvitaalive-couch-commander-ccmd00001/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-couch-commander-ccmd00001/shot_01.png",
+      "https://archive.org/download/psvitaalive-couch-commander-ccmd00001/shot_02.png",
+      "https://archive.org/download/psvitaalive-couch-commander-ccmd00001/shot_03.png"
+    ],
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/flloyd401-jpg/couch-commander-vita/releases/download/v01.75/CouchCommander-Vita-v01.75.vpk",
+        "rec": true
+      },
+      {
+        "t": "Repository",
+        "n": "Source",
+        "u": "https://github.com/flloyd401-jpg/couch-commander-vita"
+      }
+    ],
+    "st": "Legacy"
+  },
+  {
     "id": "fifa-street-2-xbox-vita",
     "tid": "FIFS00002",
     "n": "FIFA Street 2 (Xbox version)",
@@ -65,9 +103,9 @@
     ],
     "req": "- ⚠️ No game files are included. You need your own copy of the FNaF World Android APK.\n- This repository contains no game files. You need your own legally obtained copy of the FNaF World Android APK (and, optionally, the PC version for its extra animations).\n- You need a Vita with HENkaku/Ensō and VitaShell, Python 3 on a computer (Windows, Mac or Linux) or on an Android phone (Termux), and your own FNaF World Android APK.\n- build_data.py writes fnafworld_data/game/ (the game data) and, with --vpk, fnafworld_data/FNaFWorld_Vita_full.vpk. Instead of the full VPK you can also install FNaFWorld_Vita.vpk and copy the game folder to ux0:data/fnafworld/, so that ux0:data/fnafworld/game/game.ccn exists. If the game says \"Game data not found\", check that path.",
     "st": "Archive",
-    "v": "1.0.2",
+    "v": "1.0.3",
     "vd": "2026-12-26",
-    "sz": 2936996,
+    "sz": 2955673,
     "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fnafworld-ps-vita/4c1f5f6f5cb9332c4c98dbc9f2f6121631b1e457c9b700ed130faae884ee03d3.png",
     "ss": [
       "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fnafworld-ps-vita/26765ef0edda9630ad5375a004f5d080f50ce0e201f8fc3c7d6dc10fcfbcf6d2.png"
@@ -85,7 +123,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/noxgp/fnafworld_ps_vita/releases/download/v1.0.2/FNaFWorld_Vita.vpk",
+        "u": "https://github.com/noxgp/fnafworld_ps_vita/releases/download/v1.0.3/FNaFWorld_Vita.vpk",
         "rec": true
       }
     ]
@@ -221,6 +259,106 @@
     ]
   },
   {
+    "id": "nfs-carbon",
+    "tid": "NFSCVITA0",
+    "n": "NFS Carbon",
+    "d": "Need for Speed Carbon, on the PS Vita",
+    "ld": "Need for Speed Carbon (PC v1.4) on the PS Vita: static recompilation of your own NFSC.exe with a sceGxm renderer. Unofficial fan port.",
+    "aids": [
+      "swisha33"
+    ],
+    "cid": "ports",
+    "sids": [
+      "racing",
+      "simulation",
+      "source-port"
+    ],
+    "v": "0.9.1",
+    "vd": "2026-12-26",
+    "req": "- PS Vita with HENkaku / Ensō and VitaShell\n- About 5.5 GB free on the memory card\n- CapUnlocker is strongly recommended: it lets the port use the Vita's fourth CPU core.",
+    "sz": 16317354,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Swisha33/NFSCVita/releases/download/v0.9.1/NFSCVita.vpk",
+        "sz": 16317354,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/NFSCVita/Game%20Files%20for%20PSVA.zip",
+        "sz": 4187593114,
+        "xp": "ux0:data/",
+        "ips": [
+          "NFSCVITA"
+        ]
+      },
+      {
+        "t": "Plugin",
+        "n": "CapUnlocker 1.4 (Recommended)",
+        "u": "https://archive.org/download/plugins-ps-vita/CapUnlocker.skprx",
+        "sz": 5222,
+        "xp": "ur0:tai/",
+        "sec": "*KERNEL",
+        "ln": "ur0:tai/CapUnlocker.skprx",
+        "rq": false
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/Swisha33/NFSCVita"
+      }
+    ],
+    "ic": "https://archive.org/download/NFSCVita/icon0.png",
+    "ss": [
+      "https://archive.org/download/NFSCVita/shot0.png"
+    ]
+  },
+  {
+    "id": "pokerogue-vita",
+    "tid": "PKRV00001",
+    "n": "PokeRogue",
+    "d": "Unofficial PS Vita homebrew client for PokeRogue (beta): plays the live game online with cloud saves, or offline, in an embedded QuickJS runtime with native rendering",
+    "ld": "An unofficial PlayStation Vita homebrew client for PokeRogue. It runs the **live pokerogue.net game**, which means automatic updates, online accounts and cloud saves, much like the online mode of Admiral-Billy's PokeRogue App on desktop and Android. It can also play an offline build of the game from the memory card.",
+    "aids": [
+      "krappau"
+    ],
+    "cid": "ports",
+    "sids": [
+      "roguelite",
+      "rpg"
+    ],
+    "req": "- Play online: the live game from pokerogue.net, so you always get the current version. You log in with your PokeRogue account and your saves are in the cloud, as in the browser. Needs Wi-Fi.\n- A hacked PS Vita (HENkaku, h-encore or Ensō). Tested on firmware 3.65.\n- Enable Unsafe Homebrew turned on in Settings → HENkaku Settings. The app is marked unsafe so it can raise the CPU clock.\n- Wi-Fi for online mode and for downloading the offline game.\n- For offline mode, about 550 MB free on ux0: (the app checks before downloading).",
+    "st": "Archive",
+    "v": "1.5",
+    "vd": "2026-12-26",
+    "sz": 3739885,
+    "ic": "https://archive.org/download/psvitaalive-pokerogue-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-pokerogue-vita/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1418706879",
+    "su": "https://github.com/krappaU/pokerogue-vita",
+    "rp": "https://github.com/krappaU/pokerogue-vita/releases/tag/v1.1",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/krappaU/pokerogue-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/krappaU/pokerogue-vita/releases/download/v1.5/pokerogue-1.5.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "punisher-vita",
     "tid": "PUNR00001",
     "n": "The Punisher",
@@ -308,6 +446,57 @@
     ]
   },
   {
+    "id": "silent-hill-3",
+    "tid": "SILH00003",
+    "n": "Silent Hill 3",
+    "d": "Experimental recompilation of the PC version of Silent Hill 3 for the PS Vita",
+    "ld": "sh3-vita runs Silent Hill 3 from the PC version's own data. Unlike sh2-vita, which is a native port that rebuilds Silent Hill 2 as native code on the Vita's CPU and GPU, this is a static recompilation: a recompiler translates the game's sh3.exe (x86) to C, and a Win32 / Direct3D 8 / DirectInput / DirectSound compatibility layer runs it over vitaGL on the Vita. It is built on sh4vita by vallfrr, the Silent Hill 4 port that came first, and uses sh3-nx by cutarev as its rendering reference.",
+    "aids": [
+      "angelogalav"
+    ],
+    "cid": "ports",
+    "sids": [
+      "horror",
+      "adventure",
+      "simulation",
+      "strategy",
+      "source-port"
+    ],
+    "v": "0.2.0",
+    "vd": "2026-12-26",
+    "req": "- libshacccg.suprx",
+    "sz": 6587048,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/AngeloGalav/sh3-vita/releases/download/v0.2.0/sh3.vpk",
+        "sz": 6587048,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/sh3-vita/Game%20Files%20for%20PSVA.zip",
+        "sz": 4831838208,
+        "xp": "ux0:data/",
+        "ips": [
+          "sh3-vita"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "Gihub",
+        "u": "https://github.com/AngeloGalav/sh3-vita"
+      }
+    ],
+    "ic": "https://archive.org/download/sh3-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/sh3-vita/shot0.png"
+    ]
+  },
+  {
     "id": "vitatwitch",
     "tid": "VTWI00001",
     "n": "VitaTwitch",
@@ -345,6 +534,47 @@
     "cl": "- 1.32: fixed channels streaming in fMP4/CMAF format (stuck on loading)\n- 1.31: first public release",
     "ss": [
       "https://archive.org/download/psvitaalive-vitatwitch/icon0.png"
+    ]
+  },
+  {
+    "id": "world-pro-wrestling-d-vita",
+    "tid": "WPDB00001",
+    "n": "Fire Pro Wrestling D",
+    "d": "A native PlayStation Vita port of **Fire Pro Wrestling D** (Spike, Dreamcast, 2001), played with KactusKen's English translation.",
+    "ld": "A native PlayStation Vita port of **Fire Pro Wrestling D** (Spike, Dreamcast, 2001), played with KactusKen's English translation.",
+    "aids": [
+      "thefeltedman"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- No game data is included: you need your own copy of the game.\n- Copy the \"wpd\" folder it writes to your Vita as ux0:data/wpd/\n- Copy the wpd folder to your Vita as ux0:data/wpd/, for example with VitaShell over USB or FTP.\n- and its releases contain no disc image and no game files. You need your own copy of the game.",
+    "st": "Archive",
+    "v": "1.1",
+    "vd": "2026-12-26",
+    "sz": 8524801,
+    "ic": "https://archive.org/download/psvitaalive-world-pro-wrestling-d-vita-wpdb00001/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-world-pro-wrestling-d-vita-wpdb00001/shot_01.png",
+      "https://archive.org/download/psvitaalive-world-pro-wrestling-d-vita-wpdb00001/shot_02.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1508876488",
+    "su": "https://github.com/TheFeltedMan/world-pro-wrestling-d-vita",
+    "rp": "https://github.com/TheFeltedMan/world-pro-wrestling-d-vita/releases/tag/v1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/TheFeltedMan/world-pro-wrestling-d-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/TheFeltedMan/world-pro-wrestling-d-vita/releases/download/v1.1/FirePro_D_Vita.vpk",
+        "rec": true
+      }
     ]
   },
   {
@@ -1343,44 +1573,6 @@
         "rec": true
       }
     ]
-  },
-  {
-    "id": "couch-commander",
-    "tid": "CCMD00001",
-    "n": "Couch Commander",
-    "d": "Control Smart TVs and smart lights over Wi-Fi from your PS Vita.",
-    "ld": "Universal remote for PS Vita (Vita edition). Control Smart TVs (Roku, LG webOS, Samsung, Fire TV, Android/Google TV) and smart lights (Govee, WiZ, Yeelight, LIFX, Hue, Nanoleaf) over Wi-Fi, plus a Google Home tab (Cast control, Matter view), streaming app launch, rooms, discovery, 14 animated segment themes, OLED/LCD themes, and in-app updates from GitHub releases. The Vita has no IR blaster, so this is the network half of the Couch Commander Android app.",
-    "aids": [
-      "flloyd401-jpg"
-    ],
-    "cid": "utilities",
-    "sids": [
-      "other"
-    ],
-    "v": "01.74",
-    "vd": "2026-12-24",
-    "req": "Unsafe homebrew enabled; Vita and devices on the same Wi-Fi network.",
-    "sz": 844022,
-    "ic": "https://archive.org/download/psvitaalive-couch-commander-ccmd00001/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-couch-commander-ccmd00001/shot_01.png",
-      "https://archive.org/download/psvitaalive-couch-commander-ccmd00001/shot_02.png",
-      "https://archive.org/download/psvitaalive-couch-commander-ccmd00001/shot_03.png"
-    ],
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-couch-commander-ccmd00001/couch-commander%20v01.74.vpk",
-        "rec": true
-      },
-      {
-        "t": "Repository",
-        "n": "Source",
-        "u": "https://github.com/flloyd401-jpg/couch-commander-vita"
-      }
-    ],
-    "st": "Legacy"
   },
   {
     "id": "coverflow-vita",
@@ -3218,47 +3410,6 @@
     ]
   },
   {
-    "id": "world-pro-wrestling-d-vita",
-    "tid": "WPDB00001",
-    "n": "Fire Pro Wrestling D",
-    "d": "A native PlayStation Vita port of **Fire Pro Wrestling D** (Spike, Dreamcast, 2001), played with KactusKen's English translation.",
-    "ld": "A native PlayStation Vita port of **Fire Pro Wrestling D** (Spike, Dreamcast, 2001), played with KactusKen's English translation.",
-    "aids": [
-      "thefeltedman"
-    ],
-    "cid": "ports",
-    "sids": [
-      "other"
-    ],
-    "req": "- No game data is included: you need your own copy of the game.\n- Copy the \"wpd\" folder it writes to your Vita as ux0:data/wpd/\n- Copy the wpd folder to your Vita as ux0:data/wpd/, for example with VitaShell over USB or FTP.\n- and its releases contain no disc image and no game files. You need your own copy of the game.",
-    "st": "Archive",
-    "v": "1.0",
-    "vd": "2026-12-23",
-    "sz": 8521796,
-    "ic": "https://archive.org/download/psvitaalive-world-pro-wrestling-d-vita-wpdb00001/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-world-pro-wrestling-d-vita-wpdb00001/shot_01.png",
-      "https://archive.org/download/psvitaalive-world-pro-wrestling-d-vita-wpdb00001/shot_02.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1508876488",
-    "su": "https://github.com/TheFeltedMan/world-pro-wrestling-d-vita",
-    "rp": "https://github.com/TheFeltedMan/world-pro-wrestling-d-vita/releases/tag/v1.0",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/TheFeltedMan/world-pro-wrestling-d-vita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-world-pro-wrestling-d-vita-wpdb00001/world-pro-wrestling-d-vita%20v1.0.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
     "id": "vitaforge",
     "tid": "VITAFORGE",
     "n": "VitaForge",
@@ -3757,65 +3908,6 @@
         "u": "https://archive.org/download/psvitaalive-linuxonvita/linuxonvita%20v2.1.0.vpk",
         "rec": true
       }
-    ]
-  },
-  {
-    "id": "nfs-carbon",
-    "tid": "NFSCVITA0",
-    "n": "NFS Carbon",
-    "d": "Need for Speed Carbon, on the PS Vita",
-    "ld": "Need for Speed Carbon (PC v1.4) on the PS Vita: static recompilation of your own NFSC.exe with a sceGxm renderer. Unofficial fan port.",
-    "aids": [
-      "swisha33"
-    ],
-    "cid": "ports",
-    "sids": [
-      "racing",
-      "simulation",
-      "source-port"
-    ],
-    "v": "0.9.0",
-    "vd": "2026-12-22",
-    "req": "- PS Vita with HENkaku / Ensō and VitaShell\n- About 5.5 GB free on the memory card\n- CapUnlocker is strongly recommended: it lets the port use the Vita's fourth CPU core.",
-    "sz": 16251121,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/NFSCVita/nfs-carbon%20v0.9.0.vpk",
-        "sz": 16251121,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/NFSCVita/Game%20Files%20for%20PSVA.zip",
-        "sz": 4187593114,
-        "xp": "ux0:data/",
-        "ips": [
-          "NFSCVITA"
-        ]
-      },
-      {
-        "t": "Plugin",
-        "n": "CapUnlocker 1.4 (Recommended)",
-        "u": "https://archive.org/download/plugins-ps-vita/CapUnlocker.skprx",
-        "sz": 5222,
-        "xp": "ur0:tai/",
-        "sec": "*KERNEL",
-        "ln": "ur0:tai/CapUnlocker.skprx",
-        "rq": false
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/Swisha33/NFSCVita"
-      }
-    ],
-    "ic": "https://archive.org/download/NFSCVita/icon0.png",
-    "ss": [
-      "https://archive.org/download/NFSCVita/shot0.png"
     ]
   },
   {
@@ -4452,47 +4544,6 @@
       "https://i.imgur.com/jRdB9Ql.png",
       "https://i.imgur.com/VIQZWn2.png",
       "https://i.imgur.com/7kP9MkV.png"
-    ]
-  },
-  {
-    "id": "pokerogue-vita",
-    "tid": "PKRV00001",
-    "n": "PokeRogue",
-    "d": "Unofficial PS Vita homebrew client for PokeRogue (beta): plays the live game online with cloud saves, or offline, in an embedded QuickJS runtime with native rendering",
-    "ld": "An unofficial PlayStation Vita homebrew client for PokeRogue. It runs the **live pokerogue.net game**, which means automatic updates, online accounts and cloud saves, much like the online mode of Admiral-Billy's PokeRogue App on desktop and Android. It can also play an offline build of the game from the memory card.",
-    "aids": [
-      "krappau"
-    ],
-    "cid": "ports",
-    "sids": [
-      "roguelite",
-      "rpg"
-    ],
-    "req": "- Play online: the live game from pokerogue.net, so you always get the current version. You log in with your PokeRogue account and your saves are in the cloud, as in the browser. Needs Wi-Fi.\n- A hacked PS Vita (HENkaku, h-encore or Ensō). Tested on firmware 3.65.\n- Enable Unsafe Homebrew turned on in Settings → HENkaku Settings. The app is marked unsafe so it can raise the CPU clock.\n- Wi-Fi for online mode and for downloading the offline game.\n- For offline mode, about 550 MB free on ux0: (the app checks before downloading).",
-    "st": "Archive",
-    "v": "1.4",
-    "vd": "2026-12-21",
-    "sz": 3607889,
-    "ic": "https://archive.org/download/psvitaalive-pokerogue-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-pokerogue-vita/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1418706879",
-    "su": "https://github.com/krappaU/pokerogue-vita",
-    "rp": "https://github.com/krappaU/pokerogue-vita/releases/tag/v1.1",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/krappaU/pokerogue-vita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-pokerogue-vita/pokerogue-vita%20v1.4.vpk",
-        "rec": true
-      }
     ]
   },
   {
@@ -10319,57 +10370,6 @@
     "ic": "https://archive.org/download/sh2-vita/icon0.png",
     "ss": [
       "https://archive.org/download/sh2-vita/icon0.png"
-    ]
-  },
-  {
-    "id": "silent-hill-3",
-    "tid": "SILH00003",
-    "n": "Silent Hill 3",
-    "d": "Experimental recompilation of the PC version of Silent Hill 3 for the PS Vita",
-    "ld": "sh3-vita runs Silent Hill 3 from the PC version's own data. Unlike sh2-vita, which is a native port that rebuilds Silent Hill 2 as native code on the Vita's CPU and GPU, this is a static recompilation: a recompiler translates the game's sh3.exe (x86) to C, and a Win32 / Direct3D 8 / DirectInput / DirectSound compatibility layer runs it over vitaGL on the Vita. It is built on sh4vita by vallfrr, the Silent Hill 4 port that came first, and uses sh3-nx by cutarev as its rendering reference.",
-    "aids": [
-      "angelogalav"
-    ],
-    "cid": "ports",
-    "sids": [
-      "horror",
-      "adventure",
-      "simulation",
-      "strategy",
-      "source-port"
-    ],
-    "v": "0.1.0",
-    "vd": "2026-12-08",
-    "req": "- libshacccg.suprx",
-    "sz": 6807290,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/sh3-vita/silent-hill-3%20v0.1.0.vpk",
-        "sz": 6807290,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/sh3-vita/Game%20Files%20for%20PSVA.zip",
-        "sz": 4831838208,
-        "xp": "ux0:data/",
-        "ips": [
-          "sh3-vita"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "Gihub",
-        "u": "https://github.com/AngeloGalav/sh3-vita"
-      }
-    ],
-    "ic": "https://archive.org/download/sh3-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/sh3-vita/shot0.png"
     ]
   },
   {
