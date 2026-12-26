@@ -450,6 +450,49 @@
       "status": "PUBLISHED_VERIFIED",
       "created_at": "2026-12-23T13:52:19+00:00",
       "completed_at": "2026-12-23T15:02:45+00:00"
+    },
+    "5812cb2b7262aad9c711c2df8153fb1b0d8aa63a71f6680af898bc66b269b742": {
+      "app_id": "fheroes2",
+      "title_id": "FHOMM0002",
+      "identifier": "psvitaalive-fheroes2",
+      "create": false,
+      "asset": {
+        "repo": "ihhub/fheroes2",
+        "tag": "1.1.19",
+        "release_id": 498476031,
+        "asset_id": 946766510,
+        "name": "fheroes2_psv.zip",
+        "url": "https://github.com/ihhub/fheroes2/releases/download/1.1.19/fheroes2_psv.zip",
+        "size": 15149923,
+        "updated_at": "2026-12-26T14:03:29Z",
+        "digest": "sha256:f031d764e6fb530ba73d841b57652ed0f3d1ce0decec43dd639c86107f37606a"
+      },
+      "inner": {
+        "entry": "fheroes2.vpk",
+        "size": 15139047,
+        "sha256": "47b11379626c388c067e261bdca129ab350f1e17c571c851e2add545397d7185",
+        "title_id": "FHOMM0002"
+      },
+      "outer_sha256": "f031d764e6fb530ba73d841b57652ed0f3d1ce0decec43dd639c86107f37606a",
+      "name": "fheroes2 v1.1.19--zip-47b11379626c388c.vpk",
+      "sources": "fheroes2 v1.1.19--zip-47b11379626c388c-SOURCES.txt",
+      "files": {
+        "fheroes2 v1.1.19--zip-47b11379626c388c.vpk": {
+          "size": 15139047,
+          "md5": "c8949f5d052bb435fe95a95ebf2cd345",
+          "sha256": "47b11379626c388c067e261bdca129ab350f1e17c571c851e2add545397d7185"
+        },
+        "fheroes2 v1.1.19--zip-47b11379626c388c-SOURCES.txt": {
+          "size": 504,
+          "md5": "adbcd53cd79b52b4b2af4f7508a94d9d",
+          "sha256": "7ccbbc6f1a3291296ae22a322fd3c345564c14223afb5d4b2af5e1afa76f93d8"
+        }
+      },
+      "attempted": [
+        "fheroes2 v1.1.19--zip-47b11379626c388c.vpk"
+      ],
+      "status": "TRANSFERRING",
+      "created_at": "2026-12-26T16:09:43+00:00"
     }
   }
 }
