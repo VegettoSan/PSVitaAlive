@@ -1,0 +1,68 @@
+{
+  "app_id": "fifa-street-2-xbox-vita",
+  "identifier": "psvitaalive-fifa-street-2-xbox-vita-fifs00002",
+  "source_url": "https://github.com/vitarchy/fifa-street-2-xbox-vita/releases/download/v1.0/fifa-street-2-xbox-vita-1.0.vpk",
+  "files": {
+    "fifa-street-2-xbox-vita v1.0.vpk": {
+      "size": 7051307,
+      "md5": "5cf02d754e8b3fd8682dc2544d933133",
+      "sha256": "b8c5c3e6e3b1b6df1bdb5086eb43e13260fe6aeada3b87dbe35eb8826d13eca3"
+    },
+    "icon0.png": {
+      "size": 16175,
+      "md5": "a3eb05526878cc65f175c167817d1a8a",
+      "sha256": "e3f41d586dcdd3383a640259741ea0b0e8983711d80cc9255bdc1b3bcbbdcbf2"
+    },
+    "shot_01.jpg": {
+      "size": 196192,
+      "md5": "4fd1bbae2510cdc4b4b646383966a480",
+      "sha256": "d01aa6d4434f8b0ef201b2ded8b4949a3b50a9e056406454dcd4dfbaa995b463"
+    },
+    "shot_02.jpg": {
+      "size": 202274,
+      "md5": "348d88a698572939f25dd35027e28ec5",
+      "sha256": "c93a89ad3e6a6cb878aec299107822ea3e3154a7fcb585cf135ab1cc44f3f3bb"
+    },
+    "shot_03.jpg": {
+      "size": 226767,
+      "md5": "ec761ba7c0d988c46665f5825632c9db",
+      "sha256": "e938972237648ea5cde4a71cb985a86a264fe46c6680881f28c619ec6ba8143d"
+    },
+    "shot_04.jpg": {
+      "size": 226473,
+      "md5": "524e532476a7fee7e331729272852665",
+      "sha256": "6cefdcef909fe2942f2806198d25291c806b800a4a278f7dfa8b490f348b794f"
+    },
+    "SOURCES.txt": {
+      "size": 925,
+      "md5": "ffbe98e3a2f23fb6fa7a8729d37c7e28",
+      "sha256": "e99760c56baead1121dfc7166d9f23e73f4451a7932851492b784442c1e072b5"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/vitarchy/fifa-street-2-xbox-vita/main/profile/vita/icon0.png": "icon0.png",
+    "https://raw.githubusercontent.com/vitarchy/fifa-street-2-xbox-vita/main/screenshots/amsterdam.jpg": "shot_01.jpg",
+    "https://raw.githubusercontent.com/vitarchy/fifa-street-2-xbox-vita/main/screenshots/london.jpg": "shot_02.jpg",
+    "https://raw.githubusercontent.com/vitarchy/fifa-street-2-xbox-vita/main/screenshots/marseille.jpg": "shot_03.jpg",
+    "https://raw.githubusercontent.com/vitarchy/fifa-street-2-xbox-vita/main/screenshots/mexico-city.jpg": "shot_04.jpg"
+  },
+  "attempted": [
+    "fifa-street-2-xbox-vita v1.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-26T15:48:08+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "FIFS00002",
+    "name": "FIFA Street 2 (Xbox version)",
+    "search_title": "FIFA Street 2 (Xbox version)",
+    "version": "1.0",
+    "repo": "vitarchy/fifa-street-2-xbox-vita",
+    "tag": "v1.0",
+    "asset": "fifa-street-2-xbox-vita-1.0.vpk",
+    "url": "https://github.com/vitarchy/fifa-street-2-xbox-vita/releases/download/v1.0/fifa-street-2-xbox-vita-1.0.vpk",
+    "size": 7051307,
+    "sha256": "b8c5c3e6e3b1b6df1bdb5086eb43e13260fe6aeada3b87dbe35eb8826d13eca3",
+    "creator": "vitarchy"
+  }
+}
