@@ -2108,6 +2108,21 @@
     "ic": "https://github.com/BenMcLean.png"
   },
   {
+    "id": "chimi6",
+    "n": "chimi6",
+    "b": "Simple processes should be free and private. Check out Limekit.net for a useful ever expanding catalog of tools",
+    "av": "https://avatars.githubusercontent.com/u/43803253?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Chimi6",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "chocodino",
     "n": "Chocodino",
     "av": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png",
