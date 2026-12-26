@@ -125,7 +125,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/vitarchy/fifa-street-2-xbox-vita/releases/download/v1.0/fifa-street-2-xbox-vita-1.0.vpk",
+        "u": "https://archive.org/download/psvitaalive-fifa-street-2-xbox-vita-fifs00002/fifa-street-2-xbox-vita%20v1.0.vpk",
         "sz": 7051307,
         "rec": true
       },
@@ -145,12 +145,12 @@
         "u": "https://github.com/vitarchy/fifa-street-2-xbox-vita/issues"
       }
     ],
-    "ic": "https://raw.githubusercontent.com/vitarchy/fifa-street-2-xbox-vita/main/profile/vita/icon0.png",
+    "ic": "https://archive.org/download/psvitaalive-fifa-street-2-xbox-vita-fifs00002/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/vitarchy/fifa-street-2-xbox-vita/main/screenshots/amsterdam.jpg",
-      "https://raw.githubusercontent.com/vitarchy/fifa-street-2-xbox-vita/main/screenshots/london.jpg",
-      "https://raw.githubusercontent.com/vitarchy/fifa-street-2-xbox-vita/main/screenshots/marseille.jpg",
-      "https://raw.githubusercontent.com/vitarchy/fifa-street-2-xbox-vita/main/screenshots/mexico-city.jpg"
+      "https://archive.org/download/psvitaalive-fifa-street-2-xbox-vita-fifs00002/shot_01.jpg",
+      "https://archive.org/download/psvitaalive-fifa-street-2-xbox-vita-fifs00002/shot_02.jpg",
+      "https://archive.org/download/psvitaalive-fifa-street-2-xbox-vita-fifs00002/shot_03.jpg",
+      "https://archive.org/download/psvitaalive-fifa-street-2-xbox-vita-fifs00002/shot_04.jpg"
     ],
     "rp": "https://github.com/vitarchy/fifa-street-2-xbox-vita/releases"
   },
@@ -712,7 +712,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/nyirsh/vitals/releases/download/2.7/psv-vitals-app.vpk",
+        "u": "https://archive.org/download/psvitaalive-vitals-tls-vita/vitals-tls-vita%20v2.7.vpk",
         "sz": 3449697,
         "rec": true
       }
@@ -2540,10 +2540,10 @@
     "v": "1.0",
     "vd": "2026-12-23",
     "sz": 4158454,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ff2vita/f3eab7e24123541b1a35c87c4204680ce7369e54e59597f7e193842eecfb2ad8.png",
+    "ic": "https://archive.org/download/psvitaalive-ff2vita-fftw00001/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ff2vita/70610bb27c5db65e5db929fd34244e0752c4e5d91f0a10137e162e1b32d83c30.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ff2vita/bb3add19546fe278df6413cb8ef81ad458ee6a2476bfaf98f0158551689bc1f5.png"
+      "https://archive.org/download/psvitaalive-ff2vita-fftw00001/shot_01.png",
+      "https://archive.org/download/psvitaalive-ff2vita-fftw00001/shot_02.png"
     ],
     "sn": "Orbit",
     "si": "gh:1508911364",
@@ -2558,7 +2558,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/PKpro4/FF2Vita/releases/download/v1.0/FF2Vita-v1.0.vpk",
+        "u": "https://archive.org/download/psvitaalive-ff2vita-fftw00001/ff2vita%20v1.0.vpk",
         "rec": true
       }
     ]
@@ -6107,9 +6107,9 @@
     "v": "0.1.0-preview",
     "vd": "2026-12-18",
     "sz": 865549,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/earntodie2vita/c3e970385929af376f26b2aa7847700b8456e2fadde8aa346805cd55d9ee7038.png",
+    "ic": "https://archive.org/download/psvitaalive-earntodie2vita-e2d200001/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/earntodie2vita/d6f9d2431787950455a21b42cacbd0618469bdcf645436a6e63b8f86939084aa.png"
+      "https://archive.org/download/psvitaalive-earntodie2vita-e2d200001/shot_01.png"
     ],
     "sn": "Orbit",
     "si": "gh:1502114166",
@@ -6124,7 +6124,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/PKpro4/EarnToDie2Vita/releases/download/v0.1.0/EarnToDie2Vita_public.vpk",
+        "u": "https://archive.org/download/psvitaalive-earntodie2vita-e2d200001/earntodie2vita%20v0.1.0-preview.vpk",
         "rec": true
       }
     ]
