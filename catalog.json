@@ -3609,7 +3609,7 @@
     "sids": [
       "rpg"
     ],
-    "v": "d2g005",
+    "v": "d2g033",
     "vd": "2026-12-22",
     "req": "- HENkaku (or similar) with \"Enable Unsafe Homebrew\" turned on.\n- libshacccg.suprx extracted once on your Vita (the shader compiler).\n- Your own Digital Devil Saga (USA) disc image, renamed disc.iso, in ux0:data/dds2.\n- Two folders made from your own disc with the included script (needs Python 3.8+ and ffmpeg on a PC): at3 (music) and movies. Put them in ux0:data/dds2 too.\n- Free space on ux0: about the size of your disc image plus the converted music and movies (several GB).\n- No game files are included in the VPK.",
     "sz": 7539261,
@@ -3618,7 +3618,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/zilla416/DDS2-port-releases/releases/download/d2g005/dds2_d2g005.vpk",
+        "u": "https://github.com/zilla416/DDS2-port-releases/releases/download/d2g033/dds2_d2g033.vpk",
         "sz": 7539261,
         "rec": true
       },
@@ -5452,7 +5452,7 @@
     "sids": [
       "rpg"
     ],
-    "v": "rp52",
+    "v": "rp53",
     "vd": "2026-12-18",
     "req": "- HENkaku (or similar) with \"Enable Unsafe Homebrew\" turned on.\n- libshacccg.suprx extracted once on your Vita (the shader compiler).\n- Your own Nocturne (USA) disc image, renamed disc.iso, in ux0:data/smt3.\n- Two folders made from your own disc with the included script (needs Python 3.8+ and ffmpeg on a PC): at3 (music) and movies. Put them in ux0:data/smt3 too.\n- Free space on ux0: about the size of your disc image plus the converted music and movies (several GB).\n- No game files are included in the VPK.",
     "sz": 7025459,
@@ -5461,7 +5461,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/zilla416/SMT3-port-releases/releases/download/rp52/smt3_rp52.vpk",
+        "u": "https://github.com/zilla416/SMT3-port-releases/releases/download/rp53/smt3_rp53.vpk",
         "sz": 7025459,
         "rec": true
       },
@@ -5878,7 +5878,7 @@
     "sids": [
       "rpg"
     ],
-    "v": "rp421",
+    "v": "rp423",
     "vd": "2026-12-18",
     "req": "- HENkaku (or similar) with \"Enable Unsafe Homebrew\" turned on.\n- libshacccg.suprx extracted once on your Vita (the shader compiler).\n- Your own Digital Devil Saga (USA) disc image, renamed disc.iso, in ux0:data/dds1.\n- Two folders made from your own disc with the included script (needs Python 3.8+ and ffmpeg on a PC): at3 (music) and movies. Put them in ux0:data/dds1 too.\n- Free space on ux0: about the size of your disc image plus the converted music and movies (several GB).\n- No game files are included in the VPK.",
     "sz": 5465957,
@@ -5887,7 +5887,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/zilla416/DDS-port-releases/releases/download/rp421/dds1_rp421.vpk",
+        "u": "https://github.com/zilla416/DDS-port-releases/releases/download/rp423/dds1_rp423.vpk",
         "sz": 5465957,
         "rec": true
       },
@@ -10027,9 +10027,9 @@
     "v": "1.02",
     "vd": "2026-12-08",
     "sz": 3081664,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/kagetsu-tohya-vita/045dc9f3aeb34adbb39205e8a34cd911b3ae47b45c3c6fb4e179140813bbce75.png",
+    "ic": "https://archive.org/download/psvitaalive-kagetsu-tohya-vita-kaget0001/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/kagetsu-tohya-vita/efd4bc34a78b6a473cf078b742c26c275210eb63d1b758f6e5ccad77951dd04f.png"
+      "https://archive.org/download/psvitaalive-kagetsu-tohya-vita-kaget0001/shot_01.png"
     ],
     "sn": "Orbit",
     "si": "gh:1450145916",
@@ -10044,7 +10044,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/OZZ0AB/kagetsu-tohya-vita/releases/download/v1.02/KagetsuTohyaVita-audio-fix.vpk",
+        "u": "https://archive.org/download/psvitaalive-kagetsu-tohya-vita-kaget0001/kagetsu-tohya-vita%20v1.02.vpk",
         "rec": true
       }
     ]
