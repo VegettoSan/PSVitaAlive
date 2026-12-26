@@ -1,0 +1,50 @@
+{
+  "app_id": "samorost1-vita",
+  "identifier": "psvitaalive-samorost1-vita-samor0001",
+  "source_url": "https://github.com/PKpro4/samorost1-vita/releases/download/v1.0/samorost1-vita.vpk",
+  "files": {
+    "samorost1-vita v1.0.vpk": {
+      "size": 868660,
+      "md5": "ffbffa1da7a8baa33ab26c38cb58adde",
+      "sha256": "087b90c132f9e6e112c2aed4b416d90fa85fd64dab00a4fda3043ca7390fbe7d"
+    },
+    "icon0.png": {
+      "size": 14061,
+      "md5": "00a8fd95b41c73ca363234ac14fdc625",
+      "sha256": "4cb85ced60c5f4d4f9f3994270c625e4dda2295b300488360e3bde380d6a6d61"
+    },
+    "shot_01.png": {
+      "size": 108268,
+      "md5": "ea4b7c98e750adef116ad1b1c382c869",
+      "sha256": "d6742b1164ad39d95a2d7ac8cd3e7215970381d53777f9d0c459d3ad768cdab2"
+    },
+    "SOURCES.txt": {
+      "size": 648,
+      "md5": "81caafc54caec821a9f8392922ea7bba",
+      "sha256": "c8592e42f64f043269743e94a7085763b37110d368ee63d9d8cebd4a18aa57d8"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/samorost1-vita/4cb85ced60c5f4d4f9f3994270c625e4dda2295b300488360e3bde380d6a6d61.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/samorost1-vita/d6742b1164ad39d95a2d7ac8cd3e7215970381d53777f9d0c459d3ad768cdab2.png": "shot_01.png"
+  },
+  "attempted": [
+    "samorost1-vita v1.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-26T16:32:53+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "SAMOR0001",
+    "name": "Samorost 1",
+    "search_title": "Samorost 1",
+    "version": "1.0",
+    "repo": "PKpro4/samorost1-vita",
+    "tag": "v1.0",
+    "asset": "samorost1-vita.vpk",
+    "url": "https://github.com/PKpro4/samorost1-vita/releases/download/v1.0/samorost1-vita.vpk",
+    "size": 868660,
+    "sha256": "087b90c132f9e6e112c2aed4b416d90fa85fd64dab00a4fda3043ca7390fbe7d",
+    "creator": "PKpro4"
+  }
+}
