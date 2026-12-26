@@ -16,10 +16,10 @@
   "v": "1.0",
   "vd": "2026-12-23",
   "sz": 4158454,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ff2vita/f3eab7e24123541b1a35c87c4204680ce7369e54e59597f7e193842eecfb2ad8.png",
+  "ic": "https://archive.org/download/psvitaalive-ff2vita-fftw00001/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ff2vita/70610bb27c5db65e5db929fd34244e0752c4e5d91f0a10137e162e1b32d83c30.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ff2vita/bb3add19546fe278df6413cb8ef81ad458ee6a2476bfaf98f0158551689bc1f5.png"
+    "https://archive.org/download/psvitaalive-ff2vita-fftw00001/shot_01.png",
+    "https://archive.org/download/psvitaalive-ff2vita-fftw00001/shot_02.png"
   ],
   "sn": "Orbit",
   "si": "gh:1508911364",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/PKpro4/FF2Vita/releases/download/v1.0/FF2Vita-v1.0.vpk",
+      "u": "https://archive.org/download/psvitaalive-ff2vita-fftw00001/ff2vita%20v1.0.vpk",
       "rec": true
     }
   ]
