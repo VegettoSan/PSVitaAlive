@@ -1,0 +1,50 @@
+{
+  "app_id": "khrevita",
+  "identifier": "psvitaalive-khrevita-khrv00001",
+  "source_url": "https://github.com/Chimi6/khrevita/releases/download/v1.3.2/khrevita.vpk",
+  "files": {
+    "khrevita v1.3.2.vpk": {
+      "size": 2446584,
+      "md5": "9ac2939e4084f4595a7780b52bb8c37d",
+      "sha256": "352ffde9aac0518b108e1c7ec49c6226e9caa3a88f001834b1cdd5aec6425292"
+    },
+    "icon0.png": {
+      "size": 7195,
+      "md5": "1f20dd891807c8be50c8c502b0a5e0b7",
+      "sha256": "e8b6243580a600836fede978a0b0f4ed088301bbb638cab0f02fd1ed82d94427"
+    },
+    "shot_01.png": {
+      "size": 91678,
+      "md5": "bf2eb946a3f8cb98c8b029d58b22dbfd",
+      "sha256": "b38e2d25db1acfd2179720f0558492f545cb44afebeb0cc13a6786494bda5f16"
+    },
+    "SOURCES.txt": {
+      "size": 616,
+      "md5": "d32dd38077e3b540fcf90f909008baa3",
+      "sha256": "d74cb38231a8b644f1dc2145bc54582801dd9b3329adb3c517dce5aef16ccbd7"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/khrevita/e8b6243580a600836fede978a0b0f4ed088301bbb638cab0f02fd1ed82d94427.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/khrevita/b38e2d25db1acfd2179720f0558492f545cb44afebeb0cc13a6786494bda5f16.png": "shot_01.png"
+  },
+  "attempted": [
+    "khrevita v1.3.2.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-26T09:54:22+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "KHRV00001",
+    "name": "khReVita",
+    "search_title": "khReVita",
+    "version": "1.3.2",
+    "repo": "Chimi6/khrevita",
+    "tag": "v1.3.2",
+    "asset": "khrevita.vpk",
+    "url": "https://github.com/Chimi6/khrevita/releases/download/v1.3.2/khrevita.vpk",
+    "size": 2446584,
+    "sha256": "352ffde9aac0518b108e1c7ec49c6226e9caa3a88f001834b1cdd5aec6425292",
+    "creator": "chimi6"
+  }
+}
