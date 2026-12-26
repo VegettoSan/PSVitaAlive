@@ -109,20 +109,6 @@
       "reconcile_checks": 0,
       "retry_uploads": 0,
       "last_checked_at": "2026-12-26T14:46:34+00:00"
-    },
-    "nfs-carbon": {
-      "version": "0.9.1",
-      "source_url": "https://github.com/Swisha33/NFSCVita/releases/download/v0.9.1/NFSCVita.vpk",
-      "archive_identifier": "NFSCVita",
-      "filename": "nfs-carbon v0.9.1.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-26T16:04:31+00:00",
-      "size_bytes": 16317354,
-      "title_id": "NFSCVITA0",
-      "sha256": "6416df3b47bb09daf808cb651fff1d730c941dbc0df8885cd40f8fbed1931505",
-      "md5": "c49ebb91f42aa6cfe30469fa1beb4844",
-      "reconcile_checks": 0,
-      "retry_uploads": 0
     }
   },
   "superseded": {
