@@ -1245,6 +1245,9 @@
     "DZZEETHP0": {
       "version": "v.1.2.0"
     },
+    "E2D200001": {
+      "version": "0.1.0-preview"
+    },
     "E2DV00001": {
       "version": "v.1.0"
     },
@@ -1403,6 +1406,9 @@
     },
     "FFSQ00007": {
       "version": "1.3.1"
+    },
+    "FFTW00001": {
+      "version": "1.0"
     },
     "FGEM00001": {
       "version": "26.11"
@@ -2871,6 +2877,9 @@
     "OPTIRYAN2000": {
       "version": "v.3.0.0-SDL3"
     },
+    "ORCT00002": {
+      "version": "0.5.8-vita.1"
+    },
     "ORCV00001": {
       "version": "OpenRCT2Vitav.1.0.3"
     },
@@ -3729,6 +3738,9 @@
     "RXGT00006": {
       "version": "storm2vita"
     },
+    "RXVW00001": {
+      "version": "1.17"
+    },
     "S1SMSR001": {
       "version": "v.1.9.2"
     },
@@ -3740,6 +3752,9 @@
     },
     "SAIR30000": {
       "version": "beta-2"
+    },
+    "SAMOR0001": {
+      "version": "1.0"
     },
     "SAVECLOUD": {
       "version": "v.2026.04.06"
@@ -4265,6 +4280,9 @@
     },
     "SWKK00001": {
       "version": "MOD v.2.0"
+    },
+    "SWMP00001": {
+      "version": "1.1"
     },
     "SWOR00001": {
       "version": "v.1.1"
