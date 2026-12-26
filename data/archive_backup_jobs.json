@@ -109,20 +109,6 @@
       "reconcile_checks": 0,
       "retry_uploads": 0,
       "last_checked_at": "2026-12-26T14:46:34+00:00"
-    },
-    "world-pro-wrestling-d-vita": {
-      "version": "1.1",
-      "source_url": "https://github.com/TheFeltedMan/world-pro-wrestling-d-vita/releases/download/v1.1/FirePro_D_Vita.vpk",
-      "archive_identifier": "psvitaalive-world-pro-wrestling-d-vita-wpdb00001",
-      "filename": "world-pro-wrestling-d-vita v1.1.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-26T16:02:55+00:00",
-      "size_bytes": 8524801,
-      "title_id": "WPDB00001",
-      "sha256": "b5330c389197519bace2fd6cee7ebccce8cf990922e9fa0b7d5785b6658b5ab8",
-      "md5": "c011f3bbbcacbbb8d0d38bae984fc7de",
-      "reconcile_checks": 0,
-      "retry_uploads": 0
     }
   },
   "superseded": {
