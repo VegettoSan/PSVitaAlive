@@ -1,0 +1,51 @@
+{
+  "id": "fifa-street-2-xbox-vita",
+  "tid": "FIFS00002",
+  "n": "FIFA Street 2 (Xbox version)",
+  "d": "Native PS Vita port of FIFA Street 2, statically recompiled from the original Xbox version. Targets 60 fps.",
+  "ld": "A native PS Vita port of the Xbox version of FIFA Street 2 (2006), different from the port of the PSP version. It is not an emulator: the original Xbox executable is statically recompiled to ARM with xboxrecomp. It targets 60 fps at native 960x544 with 2x MSAA, with career, created players, saves and all ten venues. Texts in English, French, German, Spanish, Italian and Dutch, all from the disc. No game data is included: you need your own European Xbox copy. The port was written with the help of an AI assistant (Claude Code) and tested on a real PS Vita 1000.",
+  "aids": [
+    "vitarchy"
+  ],
+  "cid": "ports",
+  "sids": [
+    "sports"
+  ],
+  "v": "1.0",
+  "vd": "2026-12-26",
+  "req": "- The files of your own FIFA Street 2 for the original Xbox, Europe (default.xbe and the data folder), in ux0:data/fifastreet2/\n- libshacccg.suprx in ur0:data/ (extract it with ShaRKBR33D)\n- The HD texture pack, a separate download: the port is meant to be played with it (Google Drive and MEGA links in the release notes)\n- For the best speed: 500 MHz and CapUnlocker",
+  "sz": 7051307,
+  "st": "Verified",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/vitarchy/fifa-street-2-xbox-vita/releases/download/v1.0/fifa-street-2-xbox-vita-1.0.vpk",
+      "sz": 7051307,
+      "rec": true
+    },
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/vitarchy/fifa-street-2-xbox-vita"
+    },
+    {
+      "t": "Documentation",
+      "n": "Installation and requirements",
+      "u": "https://github.com/vitarchy/fifa-street-2-xbox-vita#installation"
+    },
+    {
+      "t": "Issues",
+      "n": "Issues",
+      "u": "https://github.com/vitarchy/fifa-street-2-xbox-vita/issues"
+    }
+  ],
+  "ic": "https://raw.githubusercontent.com/vitarchy/fifa-street-2-xbox-vita/main/profile/vita/icon0.png",
+  "ss": [
+    "https://raw.githubusercontent.com/vitarchy/fifa-street-2-xbox-vita/main/screenshots/amsterdam.jpg",
+    "https://raw.githubusercontent.com/vitarchy/fifa-street-2-xbox-vita/main/screenshots/london.jpg",
+    "https://raw.githubusercontent.com/vitarchy/fifa-street-2-xbox-vita/main/screenshots/marseille.jpg",
+    "https://raw.githubusercontent.com/vitarchy/fifa-street-2-xbox-vita/main/screenshots/mexico-city.jpg"
+  ],
+  "rp": "https://github.com/vitarchy/fifa-street-2-xbox-vita/releases"
+}
