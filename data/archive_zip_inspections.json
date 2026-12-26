@@ -2752,6 +2752,174 @@
         "matches": [],
         "outer_sha256": "eab7ce3e2deb91b55a777a5b23504b6fb86561dbcdea23acf4c1629f9c13a09e"
       }
+    },
+    "9ffd99f6201a43c2ec1243032a17c6d979f7e75d0287f2e9e5d3c64572858b3e": {
+      "app_id": "fheroes2",
+      "title_id": "FHOMM0002",
+      "asset": {
+        "repo": "ihhub/fheroes2",
+        "tag": "1.1.19",
+        "release_id": 498476031,
+        "asset_id": 946766199,
+        "name": "fheroes2_macos_x86-64_SDL2.zip",
+        "url": "https://github.com/ihhub/fheroes2/releases/download/1.1.19/fheroes2_macos_x86-64_SDL2.zip",
+        "size": 5538726,
+        "updated_at": "2026-12-26T14:03:07Z",
+        "digest": "sha256:f0b13225c7c78b463675b241bbd5d14059ac5ed34e88af213948e77362fa5c0a"
+      },
+      "result": {
+        "status": "NO_VPK",
+        "matches": [],
+        "outer_sha256": "f0b13225c7c78b463675b241bbd5d14059ac5ed34e88af213948e77362fa5c0a"
+      }
+    },
+    "2be45465204a0736a1b0a42424c8a079e52a83739e9caf4416c8d3d82f9c3d5e": {
+      "app_id": "fheroes2",
+      "title_id": "FHOMM0002",
+      "asset": {
+        "repo": "ihhub/fheroes2",
+        "tag": "1.1.19",
+        "release_id": 498476031,
+        "asset_id": 946768968,
+        "name": "fheroes2_ubuntu_arm64_SDL2.zip",
+        "url": "https://github.com/ihhub/fheroes2/releases/download/1.1.19/fheroes2_ubuntu_arm64_SDL2.zip",
+        "size": 5847484,
+        "updated_at": "2026-12-26T14:03:41Z",
+        "digest": "sha256:b4d8087ab8275b36bfa3f2d31594ca48ba422c1ba99470157e0e4cce054cab7f"
+      },
+      "result": {
+        "status": "NO_VPK",
+        "matches": [],
+        "outer_sha256": "b4d8087ab8275b36bfa3f2d31594ca48ba422c1ba99470157e0e4cce054cab7f"
+      }
+    },
+    "a772065da6ed4dd0b05a261a4f17bc44d875f8e5a0f7561ba36ab452ec63d0ac": {
+      "app_id": "fheroes2",
+      "title_id": "FHOMM0002",
+      "asset": {
+        "repo": "ihhub/fheroes2",
+        "tag": "1.1.19",
+        "release_id": 498476031,
+        "asset_id": 946769365,
+        "name": "fheroes2_ubuntu_x86-64_SDL2.zip",
+        "url": "https://github.com/ihhub/fheroes2/releases/download/1.1.19/fheroes2_ubuntu_x86-64_SDL2.zip",
+        "size": 6093728,
+        "updated_at": "2026-12-26T14:03:53Z",
+        "digest": "sha256:686d12cc5dae4e15e41e1319ddfccb2aeac9191fca00a3e7559aaf5b9b35dead"
+      },
+      "result": {
+        "status": "NO_VPK",
+        "matches": [],
+        "outer_sha256": "686d12cc5dae4e15e41e1319ddfccb2aeac9191fca00a3e7559aaf5b9b35dead"
+      }
+    },
+    "190d458731a3a8b68c9dfcf8d2cd02c3ae02b661c7119a090a2385ca16471830": {
+      "app_id": "fheroes2",
+      "title_id": "FHOMM0002",
+      "asset": {
+        "repo": "ihhub/fheroes2",
+        "tag": "1.1.19",
+        "release_id": 498476031,
+        "asset_id": 946768282,
+        "name": "fheroes2_switch.zip",
+        "url": "https://github.com/ihhub/fheroes2/releases/download/1.1.19/fheroes2_switch.zip",
+        "size": 9039598,
+        "updated_at": "2026-12-26T14:03:36Z",
+        "digest": "sha256:c563261c82ddbab6b181870f839b6f9dbf891add8b130a57fc87aa2eec2a601f"
+      },
+      "result": {
+        "status": "NO_VPK",
+        "matches": [],
+        "outer_sha256": "c563261c82ddbab6b181870f839b6f9dbf891add8b130a57fc87aa2eec2a601f"
+      }
+    },
+    "aab65721de62d1a7d5eae0c6bc1065f7ae8792e52e6a5750c3410f0fb6095d72": {
+      "app_id": "fheroes2",
+      "title_id": "FHOMM0002",
+      "asset": {
+        "repo": "ihhub/fheroes2",
+        "tag": "1.1.19",
+        "release_id": 498476031,
+        "asset_id": 946774151,
+        "name": "fheroes2_windows_x86_SDL2.zip",
+        "url": "https://github.com/ihhub/fheroes2/releases/download/1.1.19/fheroes2_windows_x86_SDL2.zip",
+        "size": 12428477,
+        "updated_at": "2026-12-26T14:04:59Z",
+        "digest": "sha256:6451cadecf6a5e57c1515bdb302c594be456246b6f3be7174911015205e1b7b6"
+      },
+      "result": {
+        "status": "NO_VPK",
+        "matches": [],
+        "outer_sha256": "6451cadecf6a5e57c1515bdb302c594be456246b6f3be7174911015205e1b7b6"
+      }
+    },
+    "1d0c2aa1c5c99d255081a8622d84e9589aa7f36ec34e619acaabb44562f6803d": {
+      "app_id": "fheroes2",
+      "title_id": "FHOMM0002",
+      "asset": {
+        "repo": "ihhub/fheroes2",
+        "tag": "1.1.19",
+        "release_id": 498476031,
+        "asset_id": 946770220,
+        "name": "fheroes2_windows_x64_SDL2.zip",
+        "url": "https://github.com/ihhub/fheroes2/releases/download/1.1.19/fheroes2_windows_x64_SDL2.zip",
+        "size": 13034496,
+        "updated_at": "2026-12-26T14:04:08Z",
+        "digest": "sha256:5c65c1af6f2c0b8f0ea828c59cad1daf9315a035905ccfc0f576283c5f11dcfc"
+      },
+      "result": {
+        "status": "NO_VPK",
+        "matches": [],
+        "outer_sha256": "5c65c1af6f2c0b8f0ea828c59cad1daf9315a035905ccfc0f576283c5f11dcfc"
+      }
+    },
+    "5812cb2b7262aad9c711c2df8153fb1b0d8aa63a71f6680af898bc66b269b742": {
+      "app_id": "fheroes2",
+      "title_id": "FHOMM0002",
+      "asset": {
+        "repo": "ihhub/fheroes2",
+        "tag": "1.1.19",
+        "release_id": 498476031,
+        "asset_id": 946766510,
+        "name": "fheroes2_psv.zip",
+        "url": "https://github.com/ihhub/fheroes2/releases/download/1.1.19/fheroes2_psv.zip",
+        "size": 15149923,
+        "updated_at": "2026-12-26T14:03:29Z",
+        "digest": "sha256:f031d764e6fb530ba73d841b57652ed0f3d1ce0decec43dd639c86107f37606a"
+      },
+      "result": {
+        "status": "VPK_FOUND",
+        "matches": [
+          {
+            "entry": "fheroes2.vpk",
+            "size": 15139047,
+            "sha256": "47b11379626c388c067e261bdca129ab350f1e17c571c851e2add545397d7185",
+            "title_id": "FHOMM0002"
+          }
+        ],
+        "vpk_entries": 1,
+        "outer_sha256": "f031d764e6fb530ba73d841b57652ed0f3d1ce0decec43dd639c86107f37606a"
+      }
+    },
+    "70b4f1ec9b1dc9ac48e8d95c65fe259bb10124771d971ca5642041f16f649c61": {
+      "app_id": "fheroes2",
+      "title_id": "FHOMM0002",
+      "asset": {
+        "repo": "ihhub/fheroes2",
+        "tag": "1.1.19",
+        "release_id": 498476031,
+        "asset_id": 946764109,
+        "name": "fheroes2_android.zip",
+        "url": "https://github.com/ihhub/fheroes2/releases/download/1.1.19/fheroes2_android.zip",
+        "size": 27897498,
+        "updated_at": "2026-12-26T14:03:03Z",
+        "digest": "sha256:f99a8385430bce47f0638e116b92c285de3790573619a8ed49333ed9e75bd9d4"
+      },
+      "result": {
+        "status": "NO_VPK",
+        "matches": [],
+        "outer_sha256": "f99a8385430bce47f0638e116b92c285de3790573619a8ed49333ed9e75bd9d4"
+      }
     }
   }
 }
