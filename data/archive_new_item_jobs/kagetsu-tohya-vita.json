@@ -1,0 +1,50 @@
+{
+  "app_id": "kagetsu-tohya-vita",
+  "identifier": "psvitaalive-kagetsu-tohya-vita-kaget0001",
+  "source_url": "https://github.com/OZZ0AB/kagetsu-tohya-vita/releases/download/v1.02/KagetsuTohyaVita-audio-fix.vpk",
+  "files": {
+    "kagetsu-tohya-vita v1.02.vpk": {
+      "size": 3081664,
+      "md5": "50fe743f1bea2cdfda67372e61ce95c4",
+      "sha256": "804c71746b18c86e5c6176a3f60a149af11e0ff539166837751cb77d9e3c87dd"
+    },
+    "icon0.png": {
+      "size": 12050,
+      "md5": "3a792398c0074c890c6b03a56518733c",
+      "sha256": "045dc9f3aeb34adbb39205e8a34cd911b3ae47b45c3c6fb4e179140813bbce75"
+    },
+    "shot_01.png": {
+      "size": 130385,
+      "md5": "2f6648b7685f00ba7e3151f0e1cd3a16",
+      "sha256": "efd4bc34a78b6a473cf078b742c26c275210eb63d1b758f6e5ccad77951dd04f"
+    },
+    "SOURCES.txt": {
+      "size": 690,
+      "md5": "eb72486d7372b6df330a82d91fb32d0b",
+      "sha256": "d426697fd4c34fdced24c12be339a78d8b0588ec1b237490d800c55a61bbe959"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/kagetsu-tohya-vita/045dc9f3aeb34adbb39205e8a34cd911b3ae47b45c3c6fb4e179140813bbce75.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/kagetsu-tohya-vita/efd4bc34a78b6a473cf078b742c26c275210eb63d1b758f6e5ccad77951dd04f.png": "shot_01.png"
+  },
+  "attempted": [
+    "kagetsu-tohya-vita v1.02.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-26T03:09:10+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "KAGET0001",
+    "name": "Kagetsu Tohya",
+    "search_title": "Kagetsu Tohya",
+    "version": "1.02",
+    "repo": "OZZ0AB/kagetsu-tohya-vita",
+    "tag": "v1.02",
+    "asset": "KagetsuTohyaVita-audio-fix.vpk",
+    "url": "https://github.com/OZZ0AB/kagetsu-tohya-vita/releases/download/v1.02/KagetsuTohyaVita-audio-fix.vpk",
+    "size": 3081664,
+    "sha256": "804c71746b18c86e5c6176a3f60a149af11e0ff539166837751cb77d9e3c87dd",
+    "creator": "BLAMEBLAME"
+  }
+}
