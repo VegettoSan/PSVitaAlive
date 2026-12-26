@@ -1,0 +1,62 @@
+{
+  "app_id": "swamp-attack-to-vita",
+  "identifier": "psvitaalive-swamp-attack-to-vita-swmp00001",
+  "source_url": "https://github.com/Lukemcpe/Swamp_Attack_to_Vita/releases/download/1.1/SwampAttack.vpk",
+  "files": {
+    "swamp-attack-to-vita v1.1.vpk": {
+      "size": 1183674,
+      "md5": "e04836e286d8bd6fc4ea41edf724778d",
+      "sha256": "dd4001f69b57a8a596798926890073973214469af749cd510ff36d7491ba0d1d"
+    },
+    "icon0.png": {
+      "size": 12037,
+      "md5": "acf13a2c19d8c753ce5713e87fcdf907",
+      "sha256": "caa9a4e055891e9eaf7976a15b99918bd35afc4cd58b7275a5b42cfae1e21390"
+    },
+    "shot_01.png": {
+      "size": 320303,
+      "md5": "1fc979a76402f019df628feefe1de0f4",
+      "sha256": "88cc37715ca29ff14f1121f7a9900a7a4998efa176b3cd71179b2371f0c98a43"
+    },
+    "shot_02.png": {
+      "size": 585363,
+      "md5": "78f7f3534bff13f385d979a43031b414",
+      "sha256": "64fc401b1bb55513d7b9f8e06bb104ef4e4cd759a59277f047d30e37d78f627a"
+    },
+    "shot_03.png": {
+      "size": 567206,
+      "md5": "a09380ef9f5074f78bc207b752741eac",
+      "sha256": "e659d91b7708b2e6f67ad88ed2215bd7ef007f4d078038ddd5601d8a92b03c41"
+    },
+    "SOURCES.txt": {
+      "size": 1034,
+      "md5": "58b1926aeb8f6fc688f5302e431a229e",
+      "sha256": "3a92834541bef39895f24ed63965cd8684d601321ce19c5641c61d8691cceca9"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/swamp-attack-to-vita/caa9a4e055891e9eaf7976a15b99918bd35afc4cd58b7275a5b42cfae1e21390.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/swamp-attack-to-vita/88cc37715ca29ff14f1121f7a9900a7a4998efa176b3cd71179b2371f0c98a43.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/swamp-attack-to-vita/64fc401b1bb55513d7b9f8e06bb104ef4e4cd759a59277f047d30e37d78f627a.png": "shot_02.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/swamp-attack-to-vita/e659d91b7708b2e6f67ad88ed2215bd7ef007f4d078038ddd5601d8a92b03c41.png": "shot_03.png"
+  },
+  "attempted": [
+    "swamp-attack-to-vita v1.1.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-26T16:34:06+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "SWMP00001",
+    "name": "Swamp Attack",
+    "search_title": "Swamp Attack",
+    "version": "1.1",
+    "repo": "Lukemcpe/Swamp_Attack_to_Vita",
+    "tag": "1.1",
+    "asset": "SwampAttack.vpk",
+    "url": "https://github.com/Lukemcpe/Swamp_Attack_to_Vita/releases/download/1.1/SwampAttack.vpk",
+    "size": 1183674,
+    "sha256": "dd4001f69b57a8a596798926890073973214469af749cd510ff36d7491ba0d1d",
+    "creator": "LukeMCPE"
+  }
+}
