@@ -114,7 +114,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/podlezlpetzr/Kinghts-and-Merchants-PSVita/releases/download/v0.22/kam_vita.vpk",
+        "u": "https://archive.org/download/psvitaalive-kinghts-and-merchants-psvita-kamr00001/kinghts-and-merchants-psvita%20v0.22.vpk",
         "rec": true
       }
     ]
@@ -205,8 +205,54 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/HenryKun55/punisher-vita/releases/download/v0.8.0/punisher.vpk",
+        "u": "https://archive.org/download/psvitaalive-punisher-vita-punr00001/punisher-vita%20v0.8.0.vpk",
         "rec": true
+      }
+    ]
+  },
+  {
+    "id": "retrovault-vita",
+    "tid": "RETROVLT1",
+    "n": "RetroVault",
+    "d": "Open-source retro gaming frontend for PS Vita supporting 15 systems, with Retro Arena global leaderboards, a game library, community features and customizable profiles.",
+    "ld": "Project Eclipse 2.22 adds PC Engine / TurboGrafx-16, PC Engine CD and Sega CD / Mega-CD, with integrated emulation, console information, automatic folders, BIOS imports, save states, playtime and Wi-Fi Transfer. For CD games, open the in-game pause menu and select CD audio buffer > Compatibility (128 ms) - Recommended. The selection is saved per game. Retro Arena adds downloadable compatible competition definitions and global score notifications. The Community Hub now displays four counters, including Total Users (installations, with independent privacy options). Updated catalog, cover, description and English/German/Spanish translation packs are available through separate Update Center menus. Improved profiles, chat, leaderboards, library navigation and background connections. No games or BIOS files are included.",
+    "aids": [
+      "humpelfunftel"
+    ],
+    "cid": "emulators",
+    "sids": [
+      "multi-system"
+    ],
+    "req": "Homebrew-enabled PS Vita. Use your own legally obtained game files. Back up ux0:data/RetroVault/ before updating. Nintendo DS support remains experimental and requires kubridge 0.3.1 or newer and libshacccg.suprx.",
+    "st": "Verified",
+    "v": "2.22",
+    "vd": "2026-12-26",
+    "sz": 107452586,
+    "ic": "https://raw.githubusercontent.com/Humpelfunftel/RetroVault-Vita/main/release-media/v2.18/RetroVault-Eclipse-Icon-HD.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-retrovault-vita/media_9d0b54b2d558d95f3b173c691fb374f86351a918c774ebc3bdbd46dd1a809e2a.png",
+      "https://archive.org/download/psvitaalive-retrovault-vita/media_362451a615a6edd96f71761b8a74fe4d9ac69876c4a17a6e08a0882f3cb6ceac.png",
+      "https://archive.org/download/psvitaalive-retrovault-vita/media_acb440bb743807654df40774b820d8528f5da48caf2decaf16f403a2a1663757.png",
+      "https://archive.org/download/psvitaalive-retrovault-vita/media_18747402380817d1a21041c1108f611a291d89a6e050d88d96af168d1415a927.png",
+      "https://archive.org/download/psvitaalive-retrovault-vita/media_74184cbecea9ca8fe780e99225be143690d340bd8b4921ec82c1369cd32013fb.png"
+    ],
+    "cl": "Project Eclipse 2.22 - CD Systems & Retro Arena:\n- Added PC Engine, PC Engine CD and Sega CD / Mega-CD emulation (15 systems total).\n- IMPORTANT CD AUDIO: Open the in-game pause menu and select CD audio buffer > Compatibility (128 ms) - Recommended for smoother sound; saved per game.\n- Retro Arena: global leaderboards, score notifications and downloadable compatible competition definitions.\n- Improved community counters, profile restoration, chat entry, loading times and responsiveness.\n- Separate Game Catalog and Game Descriptions update menus, improved cover lookup and update notifications.\n- New content packs: 920 catalog identities, 804 cover references, 904 descriptions and 2,712 English/German/Spanish records. Install Catalog R13, Descriptions R19, Covers R6 and Translations R4 in that order.\n- Automatic folders, BIOS import, File Manager, Wi-Fi Transfer, save states and playtime integration for new systems.",
+    "sn": "Orbit",
+    "si": "gh:1480403266",
+    "su": "https://github.com/Humpelfunftel/RetroVault-Vita",
+    "rp": "https://github.com/Humpelfunftel/RetroVault-Vita/releases/tag/v2.22",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Humpelfunftel/RetroVault-Vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Humpelfunftel/RetroVault-Vita/releases/download/v2.22/RetroVault.vpk",
+        "rec": true,
+        "sz": 107452586
       }
     ]
   },
@@ -991,52 +1037,6 @@
     ]
   },
   {
-    "id": "retrovault-vita",
-    "tid": "RETROVLT1",
-    "n": "RetroVault",
-    "d": "Open-source retro gaming frontend for PS Vita supporting 12 systems, with global highscores, a game library, community features and customizable profiles.",
-    "ld": "Project Eclipse 2.21 adds global leaderboards for 15 classic game families, automatic tracking of eligible scores and completed race times, a dedicated Highscores section, detailed competition rules and gold trophy markers for compatible games. Guests and registered players can compete. The Community Hub features online, World Chat and In-Game counters, larger chat text, posting times and improved session restoration. News comments and reactions load more efficiently, with cached article artwork. RetroVault retains integrated emulation across 12 supported systems, including PlayStation, achievements, animated companions, Living Artifacts, local profiles, and independently updateable game descriptions, covers, translations and customization packs. No games or BIOS files are included.",
-    "aids": [
-      "humpelfunftel"
-    ],
-    "cid": "emulators",
-    "sids": [
-      "multi-system"
-    ],
-    "req": "Homebrew-enabled PS Vita. Use your own legally obtained game files. Back up ux0:data/RetroVault/ before updating. Nintendo DS support remains experimental and requires kubridge 0.3.1 or newer and libshacccg.suprx.",
-    "st": "Verified",
-    "v": "2.21",
-    "vd": "2026-12-25",
-    "sz": 101381126,
-    "ic": "https://raw.githubusercontent.com/Humpelfunftel/RetroVault-Vita/main/release-media/v2.18/RetroVault-Eclipse-Icon-HD.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-retrovault-vita/media_9d0b54b2d558d95f3b173c691fb374f86351a918c774ebc3bdbd46dd1a809e2a.png",
-      "https://archive.org/download/psvitaalive-retrovault-vita/media_362451a615a6edd96f71761b8a74fe4d9ac69876c4a17a6e08a0882f3cb6ceac.png",
-      "https://archive.org/download/psvitaalive-retrovault-vita/media_acb440bb743807654df40774b820d8528f5da48caf2decaf16f403a2a1663757.png",
-      "https://archive.org/download/psvitaalive-retrovault-vita/media_18747402380817d1a21041c1108f611a291d89a6e050d88d96af168d1415a927.png",
-      "https://archive.org/download/psvitaalive-retrovault-vita/media_74184cbecea9ca8fe780e99225be143690d340bd8b4921ec82c1369cd32013fb.png"
-    ],
-    "cl": "Project Eclipse 2.21 - Highscores & Community Update:\n- Dedicated Highscores section for 15 classic game families with 26 exact compatible ROM/timing definitions.\n- Automatic points and race-time tracking for eligible runs; guest and registered account rankings.\n- Persistent Track All preference and detailed Square-button competition rules.\n- Transparent gold trophy markers in the Library; improved recognition of Donkey Kong and Dr. Mario Rev PRG1.\n- Improved leaderboard refreshing and game-specific submission messages.\n- Separate Online, World Chat and In-Game counts for enabled guest and account sessions.\n- New Community Hub banner, larger chat text and posting timestamps.\n- Faster chat entry/exit, automatic game launch after leaving chat and improved account/profile restoration.\n- Latest News and announcements share a chronological feed; larger comment text and posting times.\n- Improved reaction loading, cached news artwork and smoother background work.\n- Improved startup, library responsiveness and game transitions; existing saves and profiles retained.\n- 12 supported systems with English, German and Spanish UI; independent content packs remain available.",
-    "sn": "Orbit",
-    "si": "gh:1480403266",
-    "su": "https://github.com/Humpelfunftel/RetroVault-Vita",
-    "rp": "https://github.com/Humpelfunftel/RetroVault-Vita/releases/tag/v2.21",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/Humpelfunftel/RetroVault-Vita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-retrovault-vita/retrovault-vita%20v2.21.vpk",
-        "rec": true,
-        "sz": 101381126
-      }
-    ]
-  },
-  {
     "id": "rustedmossvita",
     "tid": "RMSS00001",
     "n": "Rusted Moss",
@@ -1247,7 +1247,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/WolffsRoom/WolffsStore/releases/download/v1.3.34/WolffsStore.vpk",
+        "u": "https://archive.org/download/psvitaalive-wolffsstore/wolffsstore%20v1.3.34.vpk",
         "rec": true
       }
     ]
