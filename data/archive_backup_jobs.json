@@ -122,6 +122,21 @@
       "sha256": "3b9ab249bc2e7aac4acb118e36f1027283b58ca4dc19d8e57060ac002e48eb40",
       "md5": "456fc8be96acb1f2fd9a6d8b0ffbcb18",
       "reconcile_checks": 0,
+      "retry_uploads": 0,
+      "last_checked_at": "2026-12-26T17:43:39+00:00"
+    },
+    "vitals-tls-vita": {
+      "version": "2.7",
+      "source_url": "https://github.com/nyirsh/vitals/releases/download/2.7/psv-vitals-app.vpk",
+      "archive_identifier": "psvitaalive-vitals-tls-vita",
+      "filename": "vitals-tls-vita v2.7.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-26T17:43:48+00:00",
+      "size_bytes": 3449697,
+      "title_id": "VITALS001",
+      "sha256": "f800c0612de8d8897bca84df03de66102bd1f7ffac6e81c54ad746934cc0b5b7",
+      "md5": "6f87a99d27461aa8c2c7fe4556cfa0f8",
+      "reconcile_checks": 0,
       "retry_uploads": 0
     }
   },
@@ -560,6 +575,14 @@
       "queued_at": "2026-12-15T17:26:02+00:00",
       "last_deferred_at": "2026-12-26T16:21:27+00:00",
       "last_status": "WAITING_SOURCE"
+    },
+    {
+      "app_id": "couch-commander",
+      "version": "01.77",
+      "source_url": "https://github.com/flloyd401-jpg/couch-commander-vita/releases/download/v01.77/CouchCommander-Vita-v01.77.vpk",
+      "queued_at": "2026-12-26T17:43:39+00:00",
+      "last_deferred_at": "2026-12-26T17:43:39+00:00",
+      "last_status": "VERIFYING"
     }
   ]
 }
