@@ -7106,6 +7106,21 @@
     "ic": "https://github.com/LaGaipaG.png"
   },
   {
+    "id": "lanc3lt",
+    "n": "LANC3LT",
+    "av": "https://avatars.githubusercontent.com/u/373978516?v=4",
+    "b": "Amateur PS Vita porter. I port the games I love, with a lot of care and within my possibilities — I hope they bring back good memories.",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/LANC3LT",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "laochun",
     "n": "laochun",
     "av": "https://github.com/add-le.png",

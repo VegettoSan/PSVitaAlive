@@ -195,6 +195,49 @@
     ]
   },
   {
+    "id": "fragger",
+    "tid": "FRAG00001",
+    "n": "Fragger",
+    "d": "The classic Miniclip game, running on PS Vita. It's a port of the Android version (so_loader + vitaGL), with touch controls, full music and sound effects.",
+    "ld": "Fragger is the classic Miniclip grenade-physics game, ported to PS Vita from the Android version with so_loader + vitaGL. Aim with the touch screen, drag to set the angle and power of each throw, and blow up every enemy across 370 levels. All 12 worlds come unlocked: worlds 1–9 (Desert Strike, Lost City, Planet X, Atlantis, Arctic Storm, Heart Attack, HorrorVille, Ancient Times and Honey Bunny) play perfectly with their original phone-format graphics, while worlds 10–12 are included but not playable yet, since their original downloadable packs were lost when Miniclip's servers shut down and they currently use adapted art that doesn't match the terrain. The port includes full music and sound effects, the detonator already unlocked, and 20 level skips plus 20 solutions ready to use from the pause menu (the in-game store is dead, so no more can be bought). Medals are not pre-awarded — you earn them by playing. Menus run a little slow, but gameplay runs at a stable 60 FPS. Requires kubridge, fd_fix and libshacccg.suprx.",
+    "aids": [
+      "lanc3lt"
+    ],
+    "cid": "ports",
+    "sids": [
+      "arcade",
+      "puzzle"
+    ],
+    "v": "1.0",
+    "vd": "2026-12-26",
+    "req": "Requires the following plugins (installable via AutoPlugin II):\n- kubridge\n- fd_fix\n- libshacccg.suprx\n\nThe data files must be copied to ux0:data/fragger/",
+    "sz": 2107638,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://archive.org/download/fragger/fragger.vpk",
+        "sz": 2097152,
+        "rec": true
+      },
+      {
+        "t": "Data Files",
+        "n": "Fragger",
+        "u": "https://archive.org/download/fragger/fragger.zip",
+        "sz": 404750336,
+        "xp": "ux0:data/"
+      }
+    ],
+    "ic": "https://archive.org/download/fragger/icon0.png",
+    "ss": [
+      "https://archive.org/download/fragger/2026-12-26-120339.jpg",
+      "https://archive.org/download/fragger/2026-12-26-120400.jpg",
+      "https://archive.org/download/fragger/2026-12-26-120440.jpg",
+      "https://archive.org/download/fragger/2026-12-26-120449.jpg"
+    ]
+  },
+  {
     "id": "khrevita",
     "tid": "KHRV00001",
     "n": "khReVita",
@@ -593,6 +636,54 @@
     ]
   },
   {
+    "id": "shin-megami-tensei-iv",
+    "tid": "SMTV00004",
+    "n": "Shin Megami Tensei IV",
+    "d": "Native PS Vita port of Shin Megami Tensei IV (3DS, USA), built from the game's decompiled code. Bring your own copy. Test build with both 3DS screens on one, HD textures and 2x upscaling.",
+    "ld": "A native PS Vita port of Shin Megami Tensei IV (3DS, USA). It does not run an emulator. The game's own code, rebuilt from the community decompilation, is compiled for the Vita and draws with the Vita's GPU.\n\nWhat it does\n- Both 3DS screens on the Vita's one screen: the menus of the bottom screen are laid out anew.\n- PlayStation button signs, or the Nintendo layout (settings menu, tab Controls).\n- Upscaling at 1.5x or 2x, a Glow switch and an FPS counter.\n- Can use the Citra/Azahar HD texture pack (optional, not included).\n- The right stick turns the camera.\n\nHold L + R and press Select for the settings menu.\n\nThis is a test build. Bugs are expected; known problems are listed with each release. Upscaling 2x can still be slow in some places.\n\nYou need\n- HENkaku with \"Enable Unsafe Homebrew\" turned on.\n- libshacccg.suprx extracted once on your Vita.\n- Your own copy of Shin Megami Tensei IV (USA) with its v1.2.0 update, as decrypted dumps. The included script makes the port's four files from them on a PC (Python 3.8 or newer).\n- For the movies: ffmpeg on the PC. Without them the game skips its animated movies.\n\nThe first start builds the graphics once and takes about 7 minutes. A bar shows how far it is.\n\nNo game files are included. The VPK contains only the app.\n\nSetup steps, updates and the scripts are in the README of the releases page. To report a problem, say what happened, where in the game, and which build (00.34), and send ux0:data/smt4/log.txt from right after it happens.\n\nCredits: the Megami-Decomps Shin Megami Tensei IV decompilation, Masakado and Dagda for the one-screen interface, vitaGL by Rinnegatamante, and VitaSDK.",
+    "aids": [
+      "zilla416"
+    ],
+    "cid": "ports",
+    "sids": [
+      "rpg"
+    ],
+    "v": "00.34",
+    "vd": "2026-12-26",
+    "req": "- HENkaku (or similar) with \"Enable Unsafe Homebrew\" turned on.\n- libshacccg.suprx extracted once on your Vita (the shader compiler).\n- Your own Shin Megami Tensei IV (USA) and its v1.2.0 update, both as decrypted dumps.\n- Four files made from them with the included script (needs Python 3.8+ on a PC): romfs.bin, romfs_update.bin, icon.bin and ngword.bin. Put them in ux0:data/smt4.\n- Optional: the movies folder (needs ffmpeg on the PC) and the textures folder (HD pack), in ux0:data/smt4 too.\n- Free space on ux0: about 2 GB, and about 1 GB more with the HD textures.\n- No game files are included in the VPK.",
+    "sz": 6143099,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/zilla416/SMT4-port-releases/releases/download/00.34/smt4_iv_00.34.vpk",
+        "sz": 6143099,
+        "rec": true
+      },
+      {
+        "t": "Data Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/megatenfourzip/smt4.zip",
+        "sz": 1503238554,
+        "xp": "ux0:data/",
+        "ips": [
+          "smt4"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "Releases and setup",
+        "u": "https://github.com/zilla416/SMT4-port-releases"
+      }
+    ],
+    "ic": "https://archive.org/download/smt4_vita_port/smt4_icon.png",
+    "ss": [
+      "https://archive.org/download/smt4_vita_port/smt4_kagome_tower.png"
+    ],
+    "rp": "https://github.com/zilla416/SMT4-port-releases/releases"
+  },
+  {
     "id": "silent-hill-3",
     "tid": "SILH00003",
     "n": "Silent Hill 3",
@@ -801,6 +892,52 @@
         "rec": true
       }
     ]
+  },
+  {
+    "id": "shin-megami-tensei-iii-nocturne",
+    "tid": "SMT3PORT1",
+    "n": "Shin Megami Tensei III: Nocturne",
+    "d": "Native PS Vita port of Shin Megami Tensei III: Nocturne (USA), built from the game's decompiled code.",
+    "ld": "A native PS Vita port of Shin Megami Tensei III: Nocturne (USA). It does not run an emulator. The game's own code, rebuilt from the community decompilation, is compiled for the Vita and draws with the Vita's GPU.\n\nYou need your own disc image of Shin Megami Tensei III: Nocturne (USA), a plain .iso. Nothing from the game is included. Put it in ux0:data/smt3 as disc.iso, together with the movies folder made from the same disc with tools/player_data.py (see the README on the releases page). The game makes its other folders, including the memory card, by itself.\n\nPort extras (hold L + R and press Select):\n- Widescreen: shows more of the scene; ON 2D 4:3 keeps menus and text in their 4:3 shape.\n- Upscaling at 1.5x or 2x for sharper edges and text (slower).\n- FPS counter, 4x screenshots, Random encounters on or off, Music on or off, Soft reset.\n- Debug switches for testing: Invincible party, Enemies at 1 HP, Skip movies and more.\n\nThis is a test build. Only the start of the game has been played; known problems are listed with each release.\n\nNeeds libshacccg.suprx extracted once (as for other vitaGL ports).",
+    "aids": [
+      "zilla416"
+    ],
+    "cid": "ports",
+    "sids": [
+      "rpg"
+    ],
+    "v": "r53",
+    "vd": "2026-12-25",
+    "req": "- HENkaku (or similar) with \"Enable Unsafe Homebrew\" turned on.\n- libshacccg.suprx extracted once on your Vita (the shader compiler).\n- Your own Nocturne (USA) disc image, renamed disc.iso, in ux0:data/smt3.\n- Two folders made from your own disc with the included script (needs Python 3.8+ and ffmpeg on a PC): at3 (music) and movies. Put them in ux0:data/smt3 too.\n- Free space on ux0: about the size of your disc image plus the converted music and movies (several GB).\n- No game files are included in the VPK.",
+    "sz": 8677176,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/zilla416/SMT3-port-releases/releases/download/rp53/smt3_rp53.vpk",
+        "sz": 8677176,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/smt3psvita/smt3.zip",
+        "sz": 2469606195,
+        "xp": "ux0:data/",
+        "ips": [
+          "smt3"
+        ]
+      }
+    ],
+    "ic": "https://archive.org/download/nocturne_icon/nocturne_icon.png",
+    "ss": [
+      "https://archive.org/download/nocturne_title/nocturne_title.png"
+    ],
+    "sn": "GitHub",
+    "su": "https://github.com/zilla416/SMT3-port-releases",
+    "rp": "https://github.com/zilla416/SMT3-port-releases/releases",
+    "ua": "2026-12-19T05:33"
   },
   {
     "id": "modernflow",
@@ -1582,6 +1719,104 @@
         "rec": true
       }
     ]
+  },
+  {
+    "id": "shin-megami-tensei-digital-devil-saga-1",
+    "tid": "DDSPORT01",
+    "n": "Shin Megami Tensei: Digital Devil Saga 1",
+    "d": "Native PS Vita port of Shin Megami Tensei: Digital Devil Saga (USA), built from the game's decompiled code. Bring your own disc image. Test build with GPU drawing, widescreen and 2x upscaling.",
+    "ld": "A native PS Vita port of Shin Megami Tensei: Digital Devil Saga (USA). It does not run an emulator. The game's own code, rebuilt from the community decompilation, is compiled for the Vita.\n\nWhat it does\n- Draws on the Vita's GPU, including the characters.\n- Widescreen and 2x Upscaling options in the port menu, both on by default.\n- Saves and the memory card work like the original.\n- Many scenes run near full speed. Heavy scenes, such as some battles and effects, are slower.\n\nThis is a test build. Bugs are expected. Known issue: with Widescreen on, some menus and text can look stretched sideways.\n\nYou need\n- HENkaku with \"Enable Unsafe Homebrew\" turned on.\n- libshacccg.suprx extracted once on your Vita.\n- Your own Digital Devil Saga (USA) disc image, renamed disc.iso, in ux0:data/dds1.\n- The at3 (music) and movies folders, made from your own disc with the included script (Python 3.8 or newer and ffmpeg on a PC).\n\nNo game files are included. The VPK contains only the app.\n\nSetup steps, updates and the script are in the README of the releases page. To report a problem, say what happened, where in the game, and which build (rp417), and send ux0:data/dds1/log.txt from right after it happens.\n\nCredits: the Megami-Decomps Digital Devil Saga decompilation, vitaGL by Rinnegatamante, and VitaSDK.",
+    "aids": [
+      "zilla416"
+    ],
+    "cid": "ports",
+    "sids": [
+      "rpg"
+    ],
+    "v": "r423",
+    "vd": "2026-12-25",
+    "req": "- HENkaku (or similar) with \"Enable Unsafe Homebrew\" turned on.\n- libshacccg.suprx extracted once on your Vita (the shader compiler).\n- Your own Digital Devil Saga (USA) disc image, renamed disc.iso, in ux0:data/dds1.\n- Two folders made from your own disc with the included script (needs Python 3.8+ and ffmpeg on a PC): at3 (music) and movies. Put them in ux0:data/dds1 too.\n- Free space on ux0: about the size of your disc image plus the converted music and movies (several GB).\n- No game files are included in the VPK.",
+    "sz": 7341492,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/zilla416/DDS-port-releases/releases/download/rp423/dds1_rp423.vpk",
+        "sz": 7341492,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/dds1zipp/dds1.zip",
+        "sz": 4509715661,
+        "xp": "ux0:data/",
+        "ips": [
+          "dds1"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "Releases and setup",
+        "u": "https://github.com/zilla416/DDS-port-releases"
+      }
+    ],
+    "ic": "https://archive.org/download/dds1_title_16x9/dds1_icon.png",
+    "ss": [
+      "https://archive.org/download/dds1_title_16x9/dds1_title_4x3.png",
+      "https://archive.org/download/dds1_title_16x9/dds1_title_16x9.png"
+    ],
+    "rp": "https://github.com/zilla416/DDS-port-releases/releases"
+  },
+  {
+    "id": "shin-megami-tensei-digital-devil-saga-2",
+    "tid": "DDSPORT02",
+    "n": "Shin Megami Tensei: Digital Devil Saga 2",
+    "d": "Native PS Vita port of Shin Megami Tensei: Digital Devil Saga 2 (USA), built from the game's decompiled code. Bring your own disc image. Test build with GPU drawing, widescreen and 2x upscaling.",
+    "ld": "A native PS Vita port of Shin Megami Tensei: Digital Devil Saga 2 (USA). It does not run an emulator. The game's own code, rebuilt from the community decompilation, is compiled for the Vita.\n\nWhat it does\n- Draws on the Vita's GPU, including the characters.\n- Widescreen and 2x Upscaling options in the port menu, both on by default.\n- Saves and the memory card work like the original.\n- Many scenes run near full speed. Heavy scenes, such as some battles and effects, are slower.\n\nThis is a test build. Bugs are expected. Known issue: with Widescreen on, some menus and text can look stretched sideways.\n\nYou need\n- HENkaku with \"Enable Unsafe Homebrew\" turned on.\n- libshacccg.suprx extracted once on your Vita.\n- Your own Digital Devil Saga (USA) disc image, renamed disc.iso, in ux0:data/dds2.\n- The at3 (music) and movies folders, made from your own disc with the included script (Python 3.8 or newer and ffmpeg on a PC).\n\nNo game files are included. The VPK contains only the app.\n\nSetup steps, updates and the script are in the README of the releases page. To report a problem, say what happened, where in the game, and which build (rp417), and send ux0:data/dds2/log.txt from right after it happens.\n\nCredits: the Megami-Decomps Digital Devil Saga decompilation, vitaGL by Rinnegatamante, and VitaSDK.",
+    "aids": [
+      "zilla416"
+    ],
+    "cid": "ports",
+    "sids": [
+      "rpg"
+    ],
+    "v": "r033",
+    "vd": "2026-12-25",
+    "req": "- HENkaku (or similar) with \"Enable Unsafe Homebrew\" turned on.\n- libshacccg.suprx extracted once on your Vita (the shader compiler).\n- Your own Digital Devil Saga (USA) disc image, renamed disc.iso, in ux0:data/dds2.\n- Two folders made from your own disc with the included script (needs Python 3.8+ and ffmpeg on a PC): at3 (music) and movies. Put them in ux0:data/dds2 too.\n- Free space on ux0: about the size of your disc image plus the converted music and movies (several GB).\n- No game files are included in the VPK.",
+    "sz": 7655834,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/zilla416/DDS2-port-releases/releases/download/d2g033/dds2_d2g033.vpk",
+        "sz": 7655834,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/dds2zipppie/dds2.zip",
+        "sz": 4939212390,
+        "xp": "ux0:data/",
+        "ips": [
+          "dds2"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "Releases and setup",
+        "u": "https://github.com/zilla416/DDS2-port-releases"
+      }
+    ],
+    "apr": true,
+    "ic": "https://archive.org/download/dds2_icon/dds2_icon.png",
+    "ss": [
+      "https://archive.org/download/dds2_title_16x9/dds2_title_16x9.png"
+    ],
+    "rp": "https://github.com/zilla416/DDS2-port-releases/releases"
   },
   {
     "id": "skate-3-vita",
@@ -4141,50 +4376,6 @@
     ]
   },
   {
-    "id": "shin-megami-tensei-digital-devil-saga-2",
-    "tid": "DDSPORT02",
-    "n": "Shin Megami Tensei: Digital Devil Saga 2",
-    "d": "Native PS Vita port of Shin Megami Tensei: Digital Devil Saga 2 (USA), built from the game's decompiled code. Bring your own disc image. Test build with GPU drawing, widescreen and 2x upscaling.",
-    "ld": "A native PS Vita port of Shin Megami Tensei: Digital Devil Saga 2 (USA). It does not run an emulator. The game's own code, rebuilt from the community decompilation, is compiled for the Vita.\n\nWhat it does\n- Draws on the Vita's GPU, including the characters.\n- Widescreen and 2x Upscaling options in the port menu, both on by default.\n- Saves and the memory card work like the original.\n- Many scenes run near full speed. Heavy scenes, such as some battles and effects, are slower.\n\nThis is a test build. Bugs are expected. Known issue: with Widescreen on, some menus and text can look stretched sideways.\n\nYou need\n- HENkaku with \"Enable Unsafe Homebrew\" turned on.\n- libshacccg.suprx extracted once on your Vita.\n- Your own Digital Devil Saga (USA) disc image, renamed disc.iso, in ux0:data/dds2.\n- The at3 (music) and movies folders, made from your own disc with the included script (Python 3.8 or newer and ffmpeg on a PC).\n\nNo game files are included. The VPK contains only the app.\n\nSetup steps, updates and the script are in the README of the releases page. To report a problem, say what happened, where in the game, and which build (rp417), and send ux0:data/dds2/log.txt from right after it happens.\n\nCredits: the Megami-Decomps Digital Devil Saga decompilation, vitaGL by Rinnegatamante, and VitaSDK.",
-    "aids": [
-      "zilla416"
-    ],
-    "cid": "ports",
-    "sids": [
-      "rpg"
-    ],
-    "v": "d2g033",
-    "vd": "2026-12-22",
-    "req": "- HENkaku (or similar) with \"Enable Unsafe Homebrew\" turned on.\n- libshacccg.suprx extracted once on your Vita (the shader compiler).\n- Your own Digital Devil Saga (USA) disc image, renamed disc.iso, in ux0:data/dds2.\n- Two folders made from your own disc with the included script (needs Python 3.8+ and ffmpeg on a PC): at3 (music) and movies. Put them in ux0:data/dds2 too.\n- Free space on ux0: about the size of your disc image plus the converted music and movies (several GB).\n- No game files are included in the VPK.",
-    "sz": 7539261,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://github.com/zilla416/DDS2-port-releases/releases/download/d2g033/dds2_d2g033.vpk",
-        "sz": 7539261,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/dds2zipppie/dds2.zip",
-        "sz": 4939212390,
-        "xp": "ux0:data/",
-        "ips": [
-          "dds2"
-        ]
-      }
-    ],
-    "apr": true,
-    "ic": "https://archive.org/download/dds2_icon/dds2_icon.png",
-    "ss": [
-      "https://archive.org/download/dds2_title_16x9/dds2_title_16x9.png"
-    ],
-    "rp": "https://github.com/zilla416/DDS2-port-releases/releases"
-  },
-  {
     "id": "vita-gb-3d",
     "tid": "VTGB00001",
     "n": "Vita-GB-3D",
@@ -5943,52 +6134,6 @@
     ]
   },
   {
-    "id": "shin-megami-tensei-iii-nocturne",
-    "tid": "SMT3PORT1",
-    "n": "Shin Megami Tensei III: Nocturne",
-    "d": "Native PS Vita port of Shin Megami Tensei III: Nocturne (USA), built from the game's decompiled code.",
-    "ld": "A native PS Vita port of Shin Megami Tensei III: Nocturne (USA). It does not run an emulator. The game's own code, rebuilt from the community decompilation, is compiled for the Vita and draws with the Vita's GPU.\n\nYou need your own disc image of Shin Megami Tensei III: Nocturne (USA), a plain .iso. Nothing from the game is included. Put it in ux0:data/smt3 as disc.iso, together with the movies folder made from the same disc with tools/player_data.py (see the README on the releases page). The game makes its other folders, including the memory card, by itself.\n\nPort extras (hold L + R and press Select):\n- Widescreen: shows more of the scene; ON 2D 4:3 keeps menus and text in their 4:3 shape.\n- Upscaling at 1.5x or 2x for sharper edges and text (slower).\n- FPS counter, 4x screenshots, Random encounters on or off, Music on or off, Soft reset.\n- Debug switches for testing: Invincible party, Enemies at 1 HP, Skip movies and more.\n\nThis is a test build. Only the start of the game has been played; known problems are listed with each release.\n\nNeeds libshacccg.suprx extracted once (as for other vitaGL ports).",
-    "aids": [
-      "zilla416"
-    ],
-    "cid": "ports",
-    "sids": [
-      "rpg"
-    ],
-    "v": "rp53",
-    "vd": "2026-12-18",
-    "req": "- HENkaku (or similar) with \"Enable Unsafe Homebrew\" turned on.\n- libshacccg.suprx extracted once on your Vita (the shader compiler).\n- Your own Nocturne (USA) disc image, renamed disc.iso, in ux0:data/smt3.\n- Two folders made from your own disc with the included script (needs Python 3.8+ and ffmpeg on a PC): at3 (music) and movies. Put them in ux0:data/smt3 too.\n- Free space on ux0: about the size of your disc image plus the converted music and movies (several GB).\n- No game files are included in the VPK.",
-    "sz": 7025459,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://github.com/zilla416/SMT3-port-releases/releases/download/rp53/smt3_rp53.vpk",
-        "sz": 7025459,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/smt3psvita/smt3.zip",
-        "sz": 2469606195,
-        "xp": "ux0:data/",
-        "ips": [
-          "smt3"
-        ]
-      }
-    ],
-    "ic": "https://archive.org/download/nocturne_icon/nocturne_icon.png",
-    "ss": [
-      "https://archive.org/download/nocturne_title/nocturne_title.png"
-    ],
-    "sn": "GitHub",
-    "su": "https://github.com/zilla416/SMT3-port-releases",
-    "rp": "https://github.com/zilla416/SMT3-port-releases/releases",
-    "ua": "2026-12-19T05:33"
-  },
-  {
     "id": "alicehub",
     "tid": "ALHB00001",
     "n": "AliceHub",
@@ -6407,50 +6552,6 @@
         "rec": true
       }
     ]
-  },
-  {
-    "id": "shin-megami-tensei-digital-devil-saga-1",
-    "tid": "DDSPORT01",
-    "n": "Shin Megami Tensei: Digital Devil Saga 1",
-    "d": "Native PS Vita port of Shin Megami Tensei: Digital Devil Saga (USA), built from the game's decompiled code. Bring your own disc image. Test build with GPU drawing, widescreen and 2x upscaling.",
-    "ld": "A native PS Vita port of Shin Megami Tensei: Digital Devil Saga (USA). It does not run an emulator. The game's own code, rebuilt from the community decompilation, is compiled for the Vita.\n\nWhat it does\n- Draws on the Vita's GPU, including the characters.\n- Widescreen and 2x Upscaling options in the port menu, both on by default.\n- Saves and the memory card work like the original.\n- Many scenes run near full speed. Heavy scenes, such as some battles and effects, are slower.\n\nThis is a test build. Bugs are expected. Known issue: with Widescreen on, some menus and text can look stretched sideways.\n\nYou need\n- HENkaku with \"Enable Unsafe Homebrew\" turned on.\n- libshacccg.suprx extracted once on your Vita.\n- Your own Digital Devil Saga (USA) disc image, renamed disc.iso, in ux0:data/dds1.\n- The at3 (music) and movies folders, made from your own disc with the included script (Python 3.8 or newer and ffmpeg on a PC).\n\nNo game files are included. The VPK contains only the app.\n\nSetup steps, updates and the script are in the README of the releases page. To report a problem, say what happened, where in the game, and which build (rp417), and send ux0:data/dds1/log.txt from right after it happens.\n\nCredits: the Megami-Decomps Digital Devil Saga decompilation, vitaGL by Rinnegatamante, and VitaSDK.",
-    "aids": [
-      "zilla416"
-    ],
-    "cid": "ports",
-    "sids": [
-      "rpg"
-    ],
-    "v": "rp423",
-    "vd": "2026-12-18",
-    "req": "- HENkaku (or similar) with \"Enable Unsafe Homebrew\" turned on.\n- libshacccg.suprx extracted once on your Vita (the shader compiler).\n- Your own Digital Devil Saga (USA) disc image, renamed disc.iso, in ux0:data/dds1.\n- Two folders made from your own disc with the included script (needs Python 3.8+ and ffmpeg on a PC): at3 (music) and movies. Put them in ux0:data/dds1 too.\n- Free space on ux0: about the size of your disc image plus the converted music and movies (several GB).\n- No game files are included in the VPK.",
-    "sz": 5465957,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://github.com/zilla416/DDS-port-releases/releases/download/rp423/dds1_rp423.vpk",
-        "sz": 5465957,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/dds1zipp/dds1.zip",
-        "sz": 4509715661,
-        "xp": "ux0:data/",
-        "ips": [
-          "dds1"
-        ]
-      }
-    ],
-    "ic": "https://archive.org/download/dds1_title_16x9/dds1_icon.png",
-    "ss": [
-      "https://archive.org/download/dds1_title_16x9/dds1_title_4x3.png",
-      "https://archive.org/download/dds1_title_16x9/dds1_title_16x9.png"
-    ],
-    "rp": "https://github.com/zilla416/DDS-port-releases/releases"
   },
   {
     "id": "atlas-vita",
