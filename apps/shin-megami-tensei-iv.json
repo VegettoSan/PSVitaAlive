@@ -30,5 +30,9 @@
       "u": "https://github.com/zilla416/SMT4-port-releases"
     }
   ],
+  "ic": "https://archive.org/download/smt4_vita_port/smt4_icon.png",
+  "ss": [
+    "https://archive.org/download/smt4_vita_port/smt4_kagome_tower.png"
+  ],
   "rp": "https://github.com/zilla416/SMT4-port-releases/releases"
 }
