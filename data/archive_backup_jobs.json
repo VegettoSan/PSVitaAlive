@@ -109,20 +109,6 @@
       "reconcile_checks": 0,
       "retry_uploads": 0,
       "last_checked_at": "2026-12-26T14:46:34+00:00"
-    },
-    "pokerogue-vita": {
-      "version": "1.5",
-      "source_url": "https://github.com/krappaU/pokerogue-vita/releases/download/v1.5/pokerogue-1.5.vpk",
-      "archive_identifier": "psvitaalive-pokerogue-vita",
-      "filename": "pokerogue-vita v1.5.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-26T15:59:49+00:00",
-      "size_bytes": 3739885,
-      "title_id": "PKRV00001",
-      "sha256": "2fe41d043933663893e1a2277383d71312ab13ec2e9517b4ee5ccf452355fae9",
-      "md5": "8944fed8635d1aa3871eb0b986544314",
-      "reconcile_checks": 0,
-      "retry_uploads": 0
     }
   },
   "superseded": {
