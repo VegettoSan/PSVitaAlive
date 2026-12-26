@@ -55,11 +55,11 @@
       "title_id": "WFFS00042",
       "sha256": "9066b9f7a910751dcdead649b95a229b7d1bf75015a454818ab3aa2f939f5f02",
       "md5": "61ec704a15e5dd6c3abf678cc8e4f44a",
-      "reconcile_checks": 3,
-      "retry_uploads": 0,
-      "last_checked_at": "2026-12-26T01:54:27+00:00",
-      "recovery_status": "RETRY_READY",
-      "recovery_detail": "Manifest and public URL still absent after spaced checks; identical source bytes may be retried in a later upload slot"
+      "reconcile_checks": 0,
+      "retry_uploads": 1,
+      "last_checked_at": "2026-12-26T02:59:49+00:00",
+      "recovery_status": "VERIFYING",
+      "recovery_detail": "Identical checkpoint bytes re-uploaded after spaced absence checks"
     },
     "manhunt": {
       "version": "0.15.0",
