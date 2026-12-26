@@ -13,9 +13,9 @@
   ],
   "req": "- ⚠️ No game files are included. You need your own copy of the FNaF World Android APK.\n- This repository contains no game files. You need your own legally obtained copy of the FNaF World Android APK (and, optionally, the PC version for its extra animations).\n- You need a Vita with HENkaku/Ensō and VitaShell, Python 3 on a computer (Windows, Mac or Linux) or on an Android phone (Termux), and your own FNaF World Android APK.\n- build_data.py writes fnafworld_data/game/ (the game data) and, with --vpk, fnafworld_data/FNaFWorld_Vita_full.vpk. Instead of the full VPK you can also install FNaFWorld_Vita.vpk and copy the game folder to ux0:data/fnafworld/, so that ux0:data/fnafworld/game/game.ccn exists. If the game says \"Game data not found\", check that path.",
   "st": "Archive",
-  "v": "1.0.1",
-  "vd": "2026-12-24",
-  "sz": 2911520,
+  "v": "1.0.2",
+  "vd": "2026-12-26",
+  "sz": 2936996,
   "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fnafworld-ps-vita/4c1f5f6f5cb9332c4c98dbc9f2f6121631b1e457c9b700ed130faae884ee03d3.png",
   "ss": [
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fnafworld-ps-vita/26765ef0edda9630ad5375a004f5d080f50ce0e201f8fc3c7d6dc10fcfbcf6d2.png"
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/noxgp/fnafworld_ps_vita/releases/download/v1.0.1/FNaFWorld_Vita_v1.0.1.vpk",
+      "u": "https://github.com/noxgp/fnafworld_ps_vita/releases/download/v1.0.2/FNaFWorld_Vita.vpk",
       "rec": true
     }
   ]
