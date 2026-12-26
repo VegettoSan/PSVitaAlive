@@ -20,7 +20,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/vitarchy/fifa-street-2-xbox-vita/releases/download/v1.0/fifa-street-2-xbox-vita-1.0.vpk",
+      "u": "https://archive.org/download/psvitaalive-fifa-street-2-xbox-vita-fifs00002/fifa-street-2-xbox-vita%20v1.0.vpk",
       "sz": 7051307,
       "rec": true
     },
@@ -40,12 +40,12 @@
       "u": "https://github.com/vitarchy/fifa-street-2-xbox-vita/issues"
     }
   ],
-  "ic": "https://raw.githubusercontent.com/vitarchy/fifa-street-2-xbox-vita/main/profile/vita/icon0.png",
+  "ic": "https://archive.org/download/psvitaalive-fifa-street-2-xbox-vita-fifs00002/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/vitarchy/fifa-street-2-xbox-vita/main/screenshots/amsterdam.jpg",
-    "https://raw.githubusercontent.com/vitarchy/fifa-street-2-xbox-vita/main/screenshots/london.jpg",
-    "https://raw.githubusercontent.com/vitarchy/fifa-street-2-xbox-vita/main/screenshots/marseille.jpg",
-    "https://raw.githubusercontent.com/vitarchy/fifa-street-2-xbox-vita/main/screenshots/mexico-city.jpg"
+    "https://archive.org/download/psvitaalive-fifa-street-2-xbox-vita-fifs00002/shot_01.jpg",
+    "https://archive.org/download/psvitaalive-fifa-street-2-xbox-vita-fifs00002/shot_02.jpg",
+    "https://archive.org/download/psvitaalive-fifa-street-2-xbox-vita-fifs00002/shot_03.jpg",
+    "https://archive.org/download/psvitaalive-fifa-street-2-xbox-vita-fifs00002/shot_04.jpg"
   ],
   "rp": "https://github.com/vitarchy/fifa-street-2-xbox-vita/releases"
 }
