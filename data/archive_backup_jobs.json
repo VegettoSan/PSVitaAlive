@@ -55,11 +55,11 @@
       "title_id": "MHRE00001",
       "sha256": "04397291809a76fdef0145e9d47a50daccf5c1736c8fe1c36f100d48f49cbe98",
       "md5": "a7523aa3acadea35327839e0d1da627d",
-      "reconcile_checks": 2,
+      "reconcile_checks": 3,
       "retry_uploads": 1,
-      "last_checked_at": "2026-12-26T17:59:37+00:00",
-      "recovery_status": "VERIFYING",
-      "recovery_detail": "Archive.org VPK public download unavailable"
+      "last_checked_at": "2026-12-26T22:31:01+00:00",
+      "recovery_status": "RETRY_READY",
+      "recovery_detail": "Manifest and public URL still absent after spaced checks; identical source bytes may be retried in a later upload slot"
     },
     "chaos-legion-vita-port": {
       "version": "1.2.4",
@@ -72,11 +72,11 @@
       "title_id": "CHLG00002",
       "sha256": "4c827533370851a845edfa2fdabf170f42b40ac3deed2af6aca9d37eafd26d6b",
       "md5": "599e0cdc7d007830934cd76c217579d3",
-      "reconcile_checks": 2,
+      "reconcile_checks": 3,
       "retry_uploads": 1,
-      "last_checked_at": "2026-12-26T18:01:33+00:00",
-      "recovery_status": "VERIFYING",
-      "recovery_detail": "Archive.org VPK public download unavailable"
+      "last_checked_at": "2026-12-26T22:32:55+00:00",
+      "recovery_status": "RETRY_READY",
+      "recovery_detail": "Manifest and public URL still absent after spaced checks; identical source bytes may be retried in a later upload slot"
     },
     "vitatwitch": {
       "version": "1.41",
@@ -89,11 +89,11 @@
       "title_id": "VTWI00001",
       "sha256": "e07ccb96cde7c87cdb74e891ffe0b6cd4d2b941e9f418cb958ee5e6c2d2ea7d8",
       "md5": "8aae2248e844eb333ea092f2546f8870",
-      "reconcile_checks": 2,
+      "reconcile_checks": 3,
       "retry_uploads": 0,
-      "last_checked_at": "2026-12-26T17:57:41+00:00",
-      "recovery_status": "VERIFYING",
-      "recovery_detail": "Archive.org VPK public download unavailable"
+      "last_checked_at": "2026-12-26T22:29:06+00:00",
+      "recovery_status": "RETRY_READY",
+      "recovery_detail": "Manifest and public URL still absent after spaced checks; identical source bytes may be retried in a later upload slot"
     }
   },
   "superseded": {
@@ -493,19 +493,19 @@
   },
   "deferred": [
     {
-      "app_id": "couch-commander",
-      "version": "01.77",
-      "source_url": "https://github.com/flloyd401-jpg/couch-commander-vita/releases/download/v01.77/CouchCommander-Vita-v01.77.vpk",
-      "queued_at": "2026-12-26T17:43:39+00:00",
-      "last_deferred_at": "2026-12-26T17:43:39+00:00",
-      "last_status": "VERIFYING"
+      "app_id": "vitatrophy",
+      "version": "0.3.0",
+      "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
+      "queued_at": "2026-12-15T17:26:02+00:00",
+      "last_deferred_at": "2026-12-26T22:27:11+00:00",
+      "last_status": "WAITING_SOURCE"
     },
     {
       "app_id": "vitatwitch",
       "version": "1.41",
       "source_url": "https://github.com/Dexlei/VitaTwitch/releases/download/v1.41/VitaTwitch-1.41.vpk",
       "queued_at": "2026-12-26T09:10:16+00:00",
-      "last_deferred_at": "2026-12-26T17:57:41+00:00",
+      "last_deferred_at": "2026-12-26T22:29:06+00:00",
       "last_status": "VERIFYING"
     },
     {
@@ -513,7 +513,7 @@
       "version": "0.15.0",
       "source_url": "https://github.com/xesf/manhunt-releases/releases/download/v0.15.0/manhunt-v0.15.0-vita.vpk",
       "queued_at": "2026-12-25T16:57:11+00:00",
-      "last_deferred_at": "2026-12-26T17:59:37+00:00",
+      "last_deferred_at": "2026-12-26T22:31:01+00:00",
       "last_status": "VERIFYING"
     },
     {
@@ -521,16 +521,8 @@
       "version": "1.2.4",
       "source_url": "https://github.com/dtwnkhung/chaos-legion-vita-port/releases/download/v1.2.4/ChaosLegion_CHLG00002.vpk",
       "queued_at": "2026-12-25T16:57:11+00:00",
-      "last_deferred_at": "2026-12-26T18:01:33+00:00",
+      "last_deferred_at": "2026-12-26T22:32:55+00:00",
       "last_status": "VERIFYING"
-    },
-    {
-      "app_id": "vitatrophy",
-      "version": "0.3.0",
-      "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
-      "queued_at": "2026-12-15T17:26:02+00:00",
-      "last_deferred_at": "2026-12-26T22:27:11+00:00",
-      "last_status": "WAITING_SOURCE"
     }
   ]
 }
