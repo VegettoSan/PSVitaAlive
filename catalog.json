@@ -1,5 +1,45 @@
 [
   {
+    "id": "fnafworld-ps-vita",
+    "tid": "FNAFW0001",
+    "n": "FNaF World",
+    "d": "Unofficial native PS Vita port of FNaF World. Clickteam Fusion runtime written in C++, you supply your own game files.",
+    "ld": "An unofficial PS Vita port of **FNaF World** (Android version 1.0).",
+    "aids": [
+      "noxgp"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- ⚠️ No game files are included. You need your own copy of the FNaF World Android APK.\n- This repository contains no game files. You need your own legally obtained copy of the FNaF World Android APK (and, optionally, the PC version for its extra animations).\n- You need a Vita with HENkaku/Ensō and VitaShell, Python 3 on a computer (Windows, Mac or Linux) or on an Android phone (Termux), and your own FNaF World Android APK.\n- build_data.py writes fnafworld_data/game/ (the game data) and, with --vpk, fnafworld_data/FNaFWorld_Vita_full.vpk. Instead of the full VPK you can also install FNaFWorld_Vita.vpk and copy the game folder to ux0:data/fnafworld/, so that ux0:data/fnafworld/game/game.ccn exists. If the game says \"Game data not found\", check that path.",
+    "st": "Archive",
+    "v": "1.0.2",
+    "vd": "2026-12-26",
+    "sz": 2936996,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fnafworld-ps-vita/4c1f5f6f5cb9332c4c98dbc9f2f6121631b1e457c9b700ed130faae884ee03d3.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fnafworld-ps-vita/26765ef0edda9630ad5375a004f5d080f50ce0e201f8fc3c7d6dc10fcfbcf6d2.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1495237145",
+    "su": "https://github.com/noxgp/fnafworld_ps_vita",
+    "rp": "https://github.com/noxgp/fnafworld_ps_vita/releases/tag/v1.0.1",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/noxgp/fnafworld_ps_vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/noxgp/fnafworld_ps_vita/releases/download/v1.0.2/FNaFWorld_Vita.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "modernflow",
     "tid": "MODFLWC01",
     "n": "ModernFlow",
@@ -188,7 +228,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/theheroGAC/AmigaNexus/releases/download/1.05/AmigaNexus.vpk",
+        "u": "https://archive.org/download/psvitaalive-amiganexus-amgnxs001/amiganexus%20v1.05.vpk",
         "rec": true
       }
     ]
@@ -206,17 +246,17 @@
     "sids": [
       "racing"
     ],
-    "v": "1.1",
+    "v": "1.2",
     "vd": "2026-12-25",
     "req": "- HENkaku / Enso\n- kubridge.skprx installed as a taiHEN plugin (*KERNEL)\n- libshacccg.suprx in ur0:data/ (e.g. ShaRKBR33D)\n- abgo187.apk built from your own Angry Birds Go! 1.8.7 APK and OBB, in ux0:data/abgo187/\n- About 1.5 GB free on ux0:",
-    "sz": 3457119,
+    "sz": 3457974,
     "st": "Verified",
     "l": [
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Masturbeto/abgo-187-vita/releases/download/v1.1/AngryBirdsGo187.vpk",
-        "sz": 3457119,
+        "u": "https://github.com/Masturbeto/abgo-187-vita/releases/download/v1.2/AngryBirdsGo187.vpk",
+        "sz": 3457974,
         "rec": true
       },
       {
@@ -734,7 +774,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Buyukcaglar/nfspu/releases/download/v1.0.3/NFSPU-v1.0.3-PSVita-nodata.vpk",
+        "u": "https://archive.org/download/psvitaalive-nfspu-nfspu0001/nfspu%20v1.0.3.vpk",
         "rec": true
       }
     ]
@@ -952,7 +992,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/DIGP1/VitaTube/releases/download/v2.5.0/VitaTube.vpk",
+        "u": "https://archive.org/download/psvitaalive-vitatube/vitatube%20v2.5.0.vpk",
         "rec": true
       }
     ]
@@ -1163,7 +1203,7 @@
       "https://archive.org/download/psvitaalive-coverflow-vita-cfvita001/media_b6deb2e9b744d474d929c1c1aee7c18fec717ee4d6846caa502b591ea31ee703.png",
       "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/v1.11-skins.png",
       "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/v1.11-flow-park-boss.png",
-      "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/v1.11-character.png"
+      "https://archive.org/download/psvitaalive-coverflow-vita-cfvita001/media_5e46b88fae05ac087f9c8ff84d5a13f03518ade17f34da81d0bff5077e711870.png"
     ],
     "sn": "GitHub",
     "su": "https://github.com/Swaggheavyy/CoverFlowVita",
@@ -1303,46 +1343,6 @@
         "ips": [
           "fnaf3"
         ]
-      }
-    ]
-  },
-  {
-    "id": "fnafworld-ps-vita",
-    "tid": "FNAFW0001",
-    "n": "FNaF World",
-    "d": "Unofficial native PS Vita port of FNaF World. Clickteam Fusion runtime written in C++, you supply your own game files.",
-    "ld": "An unofficial PS Vita port of **FNaF World** (Android version 1.0).",
-    "aids": [
-      "noxgp"
-    ],
-    "cid": "ports",
-    "sids": [
-      "other"
-    ],
-    "req": "- ⚠️ No game files are included. You need your own copy of the FNaF World Android APK.\n- This repository contains no game files. You need your own legally obtained copy of the FNaF World Android APK (and, optionally, the PC version for its extra animations).\n- You need a Vita with HENkaku/Ensō and VitaShell, Python 3 on a computer (Windows, Mac or Linux) or on an Android phone (Termux), and your own FNaF World Android APK.\n- build_data.py writes fnafworld_data/game/ (the game data) and, with --vpk, fnafworld_data/FNaFWorld_Vita_full.vpk. Instead of the full VPK you can also install FNaFWorld_Vita.vpk and copy the game folder to ux0:data/fnafworld/, so that ux0:data/fnafworld/game/game.ccn exists. If the game says \"Game data not found\", check that path.",
-    "st": "Archive",
-    "v": "1.0.1",
-    "vd": "2026-12-24",
-    "sz": 2911520,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fnafworld-ps-vita/4c1f5f6f5cb9332c4c98dbc9f2f6121631b1e457c9b700ed130faae884ee03d3.png",
-    "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fnafworld-ps-vita/26765ef0edda9630ad5375a004f5d080f50ce0e201f8fc3c7d6dc10fcfbcf6d2.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1495237145",
-    "su": "https://github.com/noxgp/fnafworld_ps_vita",
-    "rp": "https://github.com/noxgp/fnafworld_ps_vita/releases/tag/v1.0.1",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/noxgp/fnafworld_ps_vita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://github.com/noxgp/fnafworld_ps_vita/releases/download/v1.0.1/FNaFWorld_Vita_v1.0.1.vpk",
-        "rec": true
       }
     ]
   },
