@@ -1,0 +1,40 @@
+{
+  "id": "earntodie2vita",
+  "tid": "E2D200001",
+  "n": "Earn to Die 2",
+  "d": "PS Vita port loader for Earn to Die 2 (so-loader, vitaGL). Bring your own APK; no game files included.",
+  "ld": "A fan-made PS Vita port of **Earn to Die 2** (Android v1.4.41) built as a so-loader: the port loads the unmodified `libEarnToDie2.so` and libc++_shared.so` from your own APK and supplies the Android runtime layers (bionic libc, FalsoJNI, EGL/GLES via vitaGL, AAssetManager, input bridge and a software audio mixer for the game's `Cocos2dxHelper` audio calls).",
+  "aids": [
+    "pkpro4"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- This VPK contains no game files. It is only the loader. You need your own copy of the Android game (v1.4.41, com.notdoppler.earntodie2).\n- kubridge.skprx under KERNEL in ur0:tai/config.txt\n- libshacccg.suprx in ur0:/data/ (install with ShaRKBR33D)\n- From your own APK, copy lib/armeabi-v7a/.so and the assets/ folder to ux0:data/earntodie2/. See the README for the full layout.\n- PS Vita on firmware 3.60–3.74 with HENkaku / h-encore / Enso.\n- kubridge.skprx enabled in ur0:tai/config.txt under KERNEL.\n- libshacccg.suprx at ur0:/data/libshacccg.suprx (or\n- ur0:/data/external/libshacccg.suprx) — required by vitaGL; ShaRKBR33D is\n- Extract the game data from your APK following\n- game assets. You must own the game to use it.",
+  "st": "Archive",
+  "v": "0.1.0-preview",
+  "vd": "2026-12-18",
+  "sz": 865549,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/earntodie2vita/c3e970385929af376f26b2aa7847700b8456e2fadde8aa346805cd55d9ee7038.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/earntodie2vita/d6f9d2431787950455a21b42cacbd0618469bdcf645436a6e63b8f86939084aa.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1502114166",
+  "su": "https://github.com/PKpro4/EarnToDie2Vita",
+  "rp": "https://github.com/PKpro4/EarnToDie2Vita/releases/tag/v0.1.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/PKpro4/EarnToDie2Vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/PKpro4/EarnToDie2Vita/releases/download/v0.1.0/EarnToDie2Vita_public.vpk",
+      "rec": true
+    }
+  ]
+}

@@ -26,7 +26,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/flloyd401-jpg/couch-commander-vita/releases/download/v01.75/CouchCommander-Vita-v01.75.vpk",
+        "u": "https://archive.org/download/psvitaalive-couch-commander-ccmd00001/couch-commander%20v01.75.vpk",
         "rec": true
       },
       {
@@ -209,6 +209,47 @@
     ]
   },
   {
+    "id": "mx-vs-atv-reflex-ps-vita",
+    "tid": "RXVW00001",
+    "n": "Reflex",
+    "d": "Full MX VS ATV Reflex port for PS Vita with replay saving and wifi transfer to PC.",
+    "ld": "A fan-made port of MX vs. ATV Reflex (2009) to the PlayStation Vita: the game's own riding through the OpenReflex core, drawn by a renderer written for the Vita, with the original menus.",
+    "aids": [
+      "jnavesnow"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- Fixes online play and adds first-person camera options. No game files are included: you need your own copy of MX vs. ATV Reflex for PC.\n- Updating from 1.16: install only the new reflex-vita.vpk over the old one. No data files changed. Everyone who plays together needs 1.17.\n- Installing for the first time: install the .vpk with VitaShell, run the data builder, then copy the folder reflex it makes to ux0:data/ on the Vita.\n- Not affiliated with or endorsed by THQ Nordic, Rainbow Studios or any rights holder. No game files are included. You need your own copy of the PC version, and data files made from it.\n- For online play, make a free app of type PUN at Photon (https://www.photonengine.com) and paste its App ID into the data builder. Everyone who plays together needs the same App ID and the same version. The Online page shows a code such as usw-12AB: it has to be equal on every Vita that wants to meet. It can also be put into ux0:data/reflex/appid.txt by hand.\n- Copy the finished folder reflex to ux0:data/ on the Vita.\n- Start the replay exporter and choose the folder with the data files. On the Vita, open Replays and press Triangle. Both have to be on the same network. Films go to Reflex Replays in Movies or Videos.",
+    "st": "Archive",
+    "v": "1.17",
+    "vd": "2026-12-26",
+    "sz": 11594788,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mx-vs-atv-reflex-ps-vita/6e3e66bdd549aceba5f8fc0e0ace9f32a5156bb8937ab0c26f482adceaf5c779.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mx-vs-atv-reflex-ps-vita/138c39bbc211b8659251d0e95689459fb4e68746271036eeffd5d3bb5dc5dd29.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mx-vs-atv-reflex-ps-vita/ed7ab04e802b66a1b1bcbf41712255e083a323e714794e43edb39b20b4273b99.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1512360457",
+    "su": "https://github.com/jnavesnow/MX-vs-ATV-Reflex-PS-Vita",
+    "rp": "https://github.com/jnavesnow/MX-vs-ATV-Reflex-PS-Vita/releases/tag/v1.17",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/jnavesnow/MX-vs-ATV-Reflex-PS-Vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/jnavesnow/MX-vs-ATV-Reflex-PS-Vita/releases/download/v1.17/reflex-vita.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "nba-2k16",
     "tid": "NBA2K1600",
     "n": "NBA 2K16",
@@ -282,7 +323,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Swisha33/NFSCVita/releases/download/v0.9.1/NFSCVita.vpk",
+        "u": "https://archive.org/download/NFSCVita/nfs-carbon%20v0.9.1.vpk",
         "sz": 16317354,
         "rec": true
       },
@@ -315,6 +356,46 @@
     "ic": "https://archive.org/download/NFSCVita/icon0.png",
     "ss": [
       "https://archive.org/download/NFSCVita/shot0.png"
+    ]
+  },
+  {
+    "id": "openrct2-vita",
+    "tid": "ORCT00002",
+    "n": "OpenRCT2",
+    "d": "OpenRCT2 for the PlayStation Vita",
+    "ld": "A playable port of OpenRCT2 v0.5.8, the open-source re-implementation of RollerCoaster Tycoon 2. You need the files of the original game. They are not included.",
+    "aids": [
+      "nas-t"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- You need the files of the original game. They are not included.\n- Copy OpenRCT2.vpk to the memory card, for example to ux0:data/.\n- 2. Copy the original game\n- Update: install the new VPK over the old one. Parks and settings are in ux0:data/OpenRCT2/ and stay.\n- python vita/pack_objdata.py ObjData and copy it to ux0:data/OpenRCT2/.\n- OpenRCT2 requires original files of RollerCoaster Tycoon 2 to play. It can be bought at either Steam (https://store.steampowered.com/app/285330/RollerCoaster_Tycoon_2_Triple_Thrill_Pack/) or GOG.com (https://www.gog.com/game/rollercoaster_tycoon_2). If you have the original RollerCoaster Tycoon and its expansion packs, you can point OpenRCT2 to these (https://github.com/OpenRCT2/OpenRCT2/wiki/Loading-RCT1-scenarios-and-data) in order to play the original scenarios.",
+    "st": "Archive",
+    "v": "0.5.8-vita.1",
+    "vd": "2026-12-26",
+    "sz": 77396960,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/openrct2-vita/47b38f078f93291924369a482c80105d91d593196415512526023aa204b3fddb.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/openrct2-vita/6cbc5be7bb161eb441630f430762e0e309074bc780d7d64ff6e56905997081c9.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1510748888",
+    "su": "https://github.com/nas-t/OpenRCT2-Vita",
+    "rp": "https://github.com/nas-t/OpenRCT2-Vita/releases/tag/v0.5.8-vita.1",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/nas-t/OpenRCT2-Vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/nas-t/OpenRCT2-Vita/releases/download/v0.5.8-vita.1/OpenRCT2.vpk",
+        "rec": true
+      }
     ]
   },
   {
@@ -353,7 +434,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/krappaU/pokerogue-vita/releases/download/v1.5/pokerogue-1.5.vpk",
+        "u": "https://archive.org/download/psvitaalive-pokerogue-vita/pokerogue-vita%20v1.5.vpk",
         "rec": true
       }
     ]
@@ -471,7 +552,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/AngeloGalav/sh3-vita/releases/download/v0.2.0/sh3.vpk",
+        "u": "https://archive.org/download/sh3-vita/silent-hill-3%20v0.2.0.vpk",
         "sz": 6587048,
         "rec": true
       },
@@ -494,6 +575,48 @@
     "ic": "https://archive.org/download/sh3-vita/icon0.png",
     "ss": [
       "https://archive.org/download/sh3-vita/shot0.png"
+    ]
+  },
+  {
+    "id": "swamp-attack-to-vita",
+    "tid": "SWMP00001",
+    "n": "Swamp Attack",
+    "d": "Unofficial PS Vita wrapper/port of Swamp Attack (Only v3.0.1!, Android) with touchscreen controls and OpenAL audio.",
+    "ld": "Unofficial PS Vita wrapper/port of **Swamp Attack** (v3.0.1, Android / Marmalade SDK).",
+    "aids": [
+      "lukemcpe"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- Note: No copyrighted game files are included in this repository. You must supply your own legitimately obtained Android APK (v3.0.1) of Swamp Attack.\n- PS Vita / PS TV with CFW (HENkaku / h-encore).\n- kubridge.skprx installed and loaded in ur0:tai/config.txt.\n- Copy the game data from your APK's assets/ folder into ux0:data/swampattack/ (you can skip mmadsdk/).\n- Place SwampAttack.s3e into ux0:data/swampattack/ (it is unpacked automatically on first launch).",
+    "st": "Archive",
+    "v": "1.1",
+    "vd": "2026-12-26",
+    "sz": 1183674,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/swamp-attack-to-vita/caa9a4e055891e9eaf7976a15b99918bd35afc4cd58b7275a5b42cfae1e21390.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/swamp-attack-to-vita/88cc37715ca29ff14f1121f7a9900a7a4998efa176b3cd71179b2371f0c98a43.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/swamp-attack-to-vita/64fc401b1bb55513d7b9f8e06bb104ef4e4cd759a59277f047d30e37d78f627a.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/swamp-attack-to-vita/e659d91b7708b2e6f67ad88ed2215bd7ef007f4d078038ddd5601d8a92b03c41.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1504166503",
+    "su": "https://github.com/Lukemcpe/Swamp_Attack_to_Vita",
+    "rp": "https://github.com/Lukemcpe/Swamp_Attack_to_Vita/releases/tag/1.1",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Lukemcpe/Swamp_Attack_to_Vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Lukemcpe/Swamp_Attack_to_Vita/releases/download/1.1/SwampAttack.vpk",
+        "rec": true
+      }
     ]
   },
   {
@@ -572,7 +695,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/TheFeltedMan/world-pro-wrestling-d-vita/releases/download/v1.1/FirePro_D_Vita.vpk",
+        "u": "https://archive.org/download/psvitaalive-world-pro-wrestling-d-vita-wpdb00001/world-pro-wrestling-d-vita%20v1.1.vpk",
         "rec": true
       }
     ]
@@ -2334,6 +2457,47 @@
     ]
   },
   {
+    "id": "ff2vita",
+    "tid": "FFTW00001",
+    "n": "MioPan",
+    "d": "Fatal Frame II: Crimson Butterfly on PS Vita, a native port based on MioPan. Bring your own US disc; no game data included.",
+    "ld": "An unofficial native PS Vita port, not an emulator. Based on MioPan , with its own sceGxm renderer.",
+    "aids": [
+      "pkpro4"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- Copy IMG_BD.BIN from your disc to ux0:data/MioPan/IMG_BD.BIN.\n- MioPan does not include any game data. You must provide your own copy of the\n- Saves and settings are in ux0:data/MioPan/ too. They stay when you install a newer version.",
+    "st": "Archive",
+    "v": "1.0",
+    "vd": "2026-12-23",
+    "sz": 4158454,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ff2vita/f3eab7e24123541b1a35c87c4204680ce7369e54e59597f7e193842eecfb2ad8.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ff2vita/70610bb27c5db65e5db929fd34244e0752c4e5d91f0a10137e162e1b32d83c30.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ff2vita/bb3add19546fe278df6413cb8ef81ad458ee6a2476bfaf98f0158551689bc1f5.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1508911364",
+    "su": "https://github.com/PKpro4/FF2Vita",
+    "rp": "https://github.com/PKpro4/FF2Vita/releases/tag/v1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/PKpro4/FF2Vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/PKpro4/FF2Vita/releases/download/v1.0/FF2Vita-v1.0.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "gangstar-rio",
     "tid": "G4HM00001",
     "n": "Gangstar Rio",
@@ -2894,7 +3058,7 @@
       "https://archive.org/download/psvitaalive-soccer-physics/media_6768358ade05e1638f6a89a6c4b34a20ed5a77bd5ae8bf8e0e3f4386b51b1430.png",
       "https://archive.org/download/psvitaalive-soccer-physics/media_b920fbac6c468d05a012feb4e3a1f4a753c08211114f91c994b0729cacf81370.png",
       "https://archive.org/download/psvitaalive-soccer-physics/media_3e35fa61d1705dfb43ef6ff0e16405c9c0a66550ebc2b60740e6ffad0a8468ff.png",
-      "https://raw.githubusercontent.com/disp06/Soccer_Physics_ps_vita/6dc2c3b24ed125380808a8ab150bb1ea509d4395/screenshots/win.png"
+      "https://archive.org/download/psvitaalive-soccer-physics/media_68a24892307bfbe033f3831114995c8997fecdb6df9a7ddb4d37ddd22a38a1c7.png"
     ],
     "sn": "GitHub",
     "si": "gh:1496755901",
@@ -5860,6 +6024,46 @@
     "dl": 0
   },
   {
+    "id": "earntodie2vita",
+    "tid": "E2D200001",
+    "n": "Earn to Die 2",
+    "d": "PS Vita port loader for Earn to Die 2 (so-loader, vitaGL). Bring your own APK; no game files included.",
+    "ld": "A fan-made PS Vita port of **Earn to Die 2** (Android v1.4.41) built as a so-loader: the port loads the unmodified `libEarnToDie2.so` and libc++_shared.so` from your own APK and supplies the Android runtime layers (bionic libc, FalsoJNI, EGL/GLES via vitaGL, AAssetManager, input bridge and a software audio mixer for the game's `Cocos2dxHelper` audio calls).",
+    "aids": [
+      "pkpro4"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- This VPK contains no game files. It is only the loader. You need your own copy of the Android game (v1.4.41, com.notdoppler.earntodie2).\n- kubridge.skprx under KERNEL in ur0:tai/config.txt\n- libshacccg.suprx in ur0:/data/ (install with ShaRKBR33D)\n- From your own APK, copy lib/armeabi-v7a/.so and the assets/ folder to ux0:data/earntodie2/. See the README for the full layout.\n- PS Vita on firmware 3.60–3.74 with HENkaku / h-encore / Enso.\n- kubridge.skprx enabled in ur0:tai/config.txt under KERNEL.\n- libshacccg.suprx at ur0:/data/libshacccg.suprx (or\n- ur0:/data/external/libshacccg.suprx) — required by vitaGL; ShaRKBR33D is\n- Extract the game data from your APK following\n- game assets. You must own the game to use it.",
+    "st": "Archive",
+    "v": "0.1.0-preview",
+    "vd": "2026-12-18",
+    "sz": 865549,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/earntodie2vita/c3e970385929af376f26b2aa7847700b8456e2fadde8aa346805cd55d9ee7038.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/earntodie2vita/d6f9d2431787950455a21b42cacbd0618469bdcf645436a6e63b8f86939084aa.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1502114166",
+    "su": "https://github.com/PKpro4/EarnToDie2Vita",
+    "rp": "https://github.com/PKpro4/EarnToDie2Vita/releases/tag/v0.1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/PKpro4/EarnToDie2Vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/PKpro4/EarnToDie2Vita/releases/download/v0.1.0/EarnToDie2Vita_public.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "emustation",
     "tid": "EMUS00001",
     "n": "EmuStation",
@@ -6969,6 +7173,46 @@
       "https://raw.githubusercontent.com/tmorache/PSVitaAlive/0a6fca6b1c2e42c30742cd228ec8ad99d9e1c5fb/web/assets/nfs-collection-10-visible-games.jpg",
       "https://raw.githubusercontent.com/tmorache/PSVitaAlive/4f197400adbe90c8a4be89e9747405e480d71179/web/assets/nfs-collection-11-music-setup.jpg",
       "https://raw.githubusercontent.com/tmorache/PSVitaAlive/4f197400adbe90c8a4be89e9747405e480d71179/web/assets/nfs-collection-12-most-wanted-music-controls.jpg"
+    ]
+  },
+  {
+    "id": "samorost1-vita",
+    "tid": "SAMOR0001",
+    "n": "Samorost 1",
+    "d": "Samorost 1 native port for PS Vita (reads your own Android APK) - v1.0 open test",
+    "ld": "This is a filler release: the author is busy with a Gran Turismo 4 port, so this one is released as an open test. Feedback and bug reports are welcome (open an issue).",
+    "aids": [
+      "pkpro4"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- Not affiliated with or endorsed by Amanita Design. Samorost is © Amanita Design. You need your own copy of the game: the port reads the data from the official Android version (v1.14.4, net.amanita_design.Samorost1). The VPK contains no game data; its LiveArea icon and background use the game's own icon art (© Amanita Design).\n- Copy the base.apk of your Android copy to ux0:data/samorost1/base.apk.\n- Copy your own base.apk of the Android version to ux0:data/samorost1/base.apk (VitaShell → USB or",
+    "st": "Archive",
+    "v": "1.0",
+    "vd": "2026-12-16",
+    "sz": 868660,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/samorost1-vita/4cb85ced60c5f4d4f9f3994270c625e4dda2295b300488360e3bde380d6a6d61.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/samorost1-vita/d6742b1164ad39d95a2d7ac8cd3e7215970381d53777f9d0c459d3ad768cdab2.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1499461117",
+    "su": "https://github.com/PKpro4/samorost1-vita",
+    "rp": "https://github.com/PKpro4/samorost1-vita/releases/tag/v1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/PKpro4/samorost1-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/PKpro4/samorost1-vita/releases/download/v1.0/samorost1-vita.vpk",
+        "rec": true
+      }
     ]
   },
   {
@@ -10390,9 +10634,9 @@
     "v": "1.02",
     "vd": "2026-12-08",
     "sz": 3114413,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/tsukihime-plus-disc-vita/e4c511c720cf46c746edaf3d00ad1b73effa6f0cfcac45175872f478bb8e6734.png",
+    "ic": "https://archive.org/download/psvitaalive-tsukihime-plus-disc-vita-tsupl0001/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/tsukihime-plus-disc-vita/3e50d741e2ef5aa6837461040cb26389c9b64ab895e1e39f16765a0aea5f19b0.png"
+      "https://archive.org/download/psvitaalive-tsukihime-plus-disc-vita-tsupl0001/shot_01.png"
     ],
     "sn": "Orbit",
     "si": "gh:1450101715",
@@ -10407,7 +10651,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/OZZ0AB/tsukihime-plus-disc-vita/releases/download/v1.02/TsukihimePlusDiscVita-Release.vpk",
+        "u": "https://archive.org/download/psvitaalive-tsukihime-plus-disc-vita-tsupl0001/tsukihime-plus-disc-vita%20v1.02.vpk",
         "rec": true
       }
     ]

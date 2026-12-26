@@ -1,0 +1,42 @@
+{
+  "id": "swamp-attack-to-vita",
+  "tid": "SWMP00001",
+  "n": "Swamp Attack",
+  "d": "Unofficial PS Vita wrapper/port of Swamp Attack (Only v3.0.1!, Android) with touchscreen controls and OpenAL audio.",
+  "ld": "Unofficial PS Vita wrapper/port of **Swamp Attack** (v3.0.1, Android / Marmalade SDK).",
+  "aids": [
+    "lukemcpe"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- Note: No copyrighted game files are included in this repository. You must supply your own legitimately obtained Android APK (v3.0.1) of Swamp Attack.\n- PS Vita / PS TV with CFW (HENkaku / h-encore).\n- kubridge.skprx installed and loaded in ur0:tai/config.txt.\n- Copy the game data from your APK's assets/ folder into ux0:data/swampattack/ (you can skip mmadsdk/).\n- Place SwampAttack.s3e into ux0:data/swampattack/ (it is unpacked automatically on first launch).",
+  "st": "Archive",
+  "v": "1.1",
+  "vd": "2026-12-26",
+  "sz": 1183674,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/swamp-attack-to-vita/caa9a4e055891e9eaf7976a15b99918bd35afc4cd58b7275a5b42cfae1e21390.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/swamp-attack-to-vita/88cc37715ca29ff14f1121f7a9900a7a4998efa176b3cd71179b2371f0c98a43.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/swamp-attack-to-vita/64fc401b1bb55513d7b9f8e06bb104ef4e4cd759a59277f047d30e37d78f627a.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/swamp-attack-to-vita/e659d91b7708b2e6f67ad88ed2215bd7ef007f4d078038ddd5601d8a92b03c41.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1504166503",
+  "su": "https://github.com/Lukemcpe/Swamp_Attack_to_Vita",
+  "rp": "https://github.com/Lukemcpe/Swamp_Attack_to_Vita/releases/tag/1.1",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/Lukemcpe/Swamp_Attack_to_Vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/Lukemcpe/Swamp_Attack_to_Vita/releases/download/1.1/SwampAttack.vpk",
+      "rec": true
+    }
+  ]
+}

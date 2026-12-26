@@ -1,0 +1,41 @@
+{
+  "id": "ff2vita",
+  "tid": "FFTW00001",
+  "n": "MioPan",
+  "d": "Fatal Frame II: Crimson Butterfly on PS Vita, a native port based on MioPan. Bring your own US disc; no game data included.",
+  "ld": "An unofficial native PS Vita port, not an emulator. Based on MioPan , with its own sceGxm renderer.",
+  "aids": [
+    "pkpro4"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- Copy IMG_BD.BIN from your disc to ux0:data/MioPan/IMG_BD.BIN.\n- MioPan does not include any game data. You must provide your own copy of the\n- Saves and settings are in ux0:data/MioPan/ too. They stay when you install a newer version.",
+  "st": "Archive",
+  "v": "1.0",
+  "vd": "2026-12-23",
+  "sz": 4158454,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ff2vita/f3eab7e24123541b1a35c87c4204680ce7369e54e59597f7e193842eecfb2ad8.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ff2vita/70610bb27c5db65e5db929fd34244e0752c4e5d91f0a10137e162e1b32d83c30.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ff2vita/bb3add19546fe278df6413cb8ef81ad458ee6a2476bfaf98f0158551689bc1f5.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1508911364",
+  "su": "https://github.com/PKpro4/FF2Vita",
+  "rp": "https://github.com/PKpro4/FF2Vita/releases/tag/v1.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/PKpro4/FF2Vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/PKpro4/FF2Vita/releases/download/v1.0/FF2Vita-v1.0.vpk",
+      "rec": true
+    }
+  ]
+}

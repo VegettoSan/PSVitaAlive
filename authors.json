@@ -9079,6 +9079,21 @@
     "ic": "https://github.com/Narwher.png"
   },
   {
+    "id": "nas-t",
+    "n": "nas-t",
+    "b": "Developer",
+    "av": "https://avatars.githubusercontent.com/u/4984051?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/nas-t",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "natexs",
     "n": "NateXS",
     "av": "https://github.com/ScratchEverywhere.png",
@@ -11698,6 +11713,21 @@
         "t": "Other",
         "n": "Buscar autor",
         "u": "https://github.com/search?q=snkilc&type=users",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
+    "id": "jnavesnow",
+    "n": "snØwz",
+    "b": "Made in Canada!",
+    "av": "https://avatars.githubusercontent.com/u/173217756?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/jnavesnow",
         "rec": true
       }
     ],
