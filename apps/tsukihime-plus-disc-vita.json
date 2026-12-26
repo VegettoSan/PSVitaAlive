@@ -16,9 +16,9 @@
   "v": "1.02",
   "vd": "2026-12-08",
   "sz": 3114413,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/tsukihime-plus-disc-vita/e4c511c720cf46c746edaf3d00ad1b73effa6f0cfcac45175872f478bb8e6734.png",
+  "ic": "https://archive.org/download/psvitaalive-tsukihime-plus-disc-vita-tsupl0001/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/tsukihime-plus-disc-vita/3e50d741e2ef5aa6837461040cb26389c9b64ab895e1e39f16765a0aea5f19b0.png"
+    "https://archive.org/download/psvitaalive-tsukihime-plus-disc-vita-tsupl0001/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:1450101715",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/OZZ0AB/tsukihime-plus-disc-vita/releases/download/v1.02/TsukihimePlusDiscVita-Release.vpk",
+      "u": "https://archive.org/download/psvitaalive-tsukihime-plus-disc-vita-tsupl0001/tsukihime-plus-disc-vita%20v1.02.vpk",
       "rec": true
     }
   ]
