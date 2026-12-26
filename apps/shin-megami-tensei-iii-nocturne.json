@@ -11,7 +11,7 @@
   "sids": [
     "rpg"
   ],
-  "v": "rp52",
+  "v": "rp53",
   "vd": "2026-12-18",
   "req": "- HENkaku (or similar) with \"Enable Unsafe Homebrew\" turned on.\n- libshacccg.suprx extracted once on your Vita (the shader compiler).\n- Your own Nocturne (USA) disc image, renamed disc.iso, in ux0:data/smt3.\n- Two folders made from your own disc with the included script (needs Python 3.8+ and ffmpeg on a PC): at3 (music) and movies. Put them in ux0:data/smt3 too.\n- Free space on ux0: about the size of your disc image plus the converted music and movies (several GB).\n- No game files are included in the VPK.",
   "sz": 7025459,
@@ -20,7 +20,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/zilla416/SMT3-port-releases/releases/download/rp52/smt3_rp52.vpk",
+      "u": "https://github.com/zilla416/SMT3-port-releases/releases/download/rp53/smt3_rp53.vpk",
       "sz": 7025459,
       "rec": true
     },

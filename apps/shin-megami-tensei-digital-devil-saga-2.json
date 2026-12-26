@@ -11,7 +11,7 @@
   "sids": [
     "rpg"
   ],
-  "v": "d2g005",
+  "v": "d2g033",
   "vd": "2026-12-22",
   "req": "- HENkaku (or similar) with \"Enable Unsafe Homebrew\" turned on.\n- libshacccg.suprx extracted once on your Vita (the shader compiler).\n- Your own Digital Devil Saga (USA) disc image, renamed disc.iso, in ux0:data/dds2.\n- Two folders made from your own disc with the included script (needs Python 3.8+ and ffmpeg on a PC): at3 (music) and movies. Put them in ux0:data/dds2 too.\n- Free space on ux0: about the size of your disc image plus the converted music and movies (several GB).\n- No game files are included in the VPK.",
   "sz": 7539261,
@@ -20,7 +20,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/zilla416/DDS2-port-releases/releases/download/d2g005/dds2_d2g005.vpk",
+      "u": "https://github.com/zilla416/DDS2-port-releases/releases/download/d2g033/dds2_d2g033.vpk",
       "sz": 7539261,
       "rec": true
     },
