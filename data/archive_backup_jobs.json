@@ -516,14 +516,6 @@
       "last_status": "VERIFYING"
     },
     {
-      "app_id": "vitatrophy",
-      "version": "0.3.0",
-      "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
-      "queued_at": "2026-12-15T17:26:02+00:00",
-      "last_deferred_at": "2026-12-26T14:46:42+00:00",
-      "last_status": "WAITING_SOURCE"
-    },
-    {
       "app_id": "vitatwitch",
       "version": "1.41",
       "source_url": "https://github.com/Dexlei/VitaTwitch/releases/download/v1.41/VitaTwitch-1.41.vpk",
@@ -546,6 +538,14 @@
       "queued_at": "2026-12-25T16:57:11+00:00",
       "last_deferred_at": "2026-12-26T14:55:44+00:00",
       "last_status": "VERIFYING"
+    },
+    {
+      "app_id": "vitatrophy",
+      "version": "0.3.0",
+      "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
+      "queued_at": "2026-12-15T17:26:02+00:00",
+      "last_deferred_at": "2026-12-26T15:44:14+00:00",
+      "last_status": "WAITING_SOURCE"
     }
   ]
 }
