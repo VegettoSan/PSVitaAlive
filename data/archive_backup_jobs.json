@@ -124,20 +124,6 @@
       "reconcile_checks": 0,
       "retry_uploads": 0,
       "last_checked_at": "2026-12-26T14:46:34+00:00"
-    },
-    "punisher-vita": {
-      "version": "0.8.0",
-      "source_url": "https://github.com/HenryKun55/punisher-vita/releases/download/v0.8.0/punisher.vpk",
-      "archive_identifier": "psvitaalive-punisher-vita-punr00001",
-      "filename": "punisher-vita v0.8.0.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-26T14:48:10+00:00",
-      "size_bytes": 11180694,
-      "title_id": "PUNR00001",
-      "sha256": "b58c32dcb69dae706c0f0f6a8759fff83858f9fa303f47c110e245977c7268e1",
-      "md5": "c718c7a55e9f35377aee37854c844981",
-      "reconcile_checks": 0,
-      "retry_uploads": 0
     }
   },
   "superseded": {
