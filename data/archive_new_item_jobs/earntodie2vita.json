@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/earntodie2vita/d6f9d2431787950455a21b42cacbd0618469bdcf645436a6e63b8f86939084aa.png": "shot_01.png"
   },
   "attempted": [
-    "earntodie2vita v0.1.0-preview.vpk"
+    "earntodie2vita v0.1.0-preview.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-26T16:23:35+00:00",
