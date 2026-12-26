@@ -11,16 +11,16 @@
   "sids": [
     "video-player"
   ],
-  "v": "1.32",
-  "vd": "2026-11-20",
+  "v": "1.41",
+  "vd": "2026-12-26",
   "req": "- Wi-Fi connection",
-  "sz": 2221609,
+  "sz": 2822535,
   "st": "Verified",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-vitatwitch/vitatwitch%20v1.32.vpk",
+      "u": "https://github.com/Dexlei/VitaTwitch/releases/download/v1.41/VitaTwitch-1.41.vpk",
       "rec": true
     },
     {
