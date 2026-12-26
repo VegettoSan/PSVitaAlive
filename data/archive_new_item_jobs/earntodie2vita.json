@@ -1,0 +1,50 @@
+{
+  "app_id": "earntodie2vita",
+  "identifier": "psvitaalive-earntodie2vita-e2d200001",
+  "source_url": "https://github.com/PKpro4/EarnToDie2Vita/releases/download/v0.1.0/EarnToDie2Vita_public.vpk",
+  "files": {
+    "earntodie2vita v0.1.0-preview.vpk": {
+      "size": 865549,
+      "md5": "7ef3e2991fdf0c30e0b9dbe2f6c6343d",
+      "sha256": "a87d909f866be8e972dd712ac535ec348b5e36f32e264909a09adaf1e04cc434"
+    },
+    "icon0.png": {
+      "size": 2139,
+      "md5": "2e21943aea26e1bdf350310c03b1d24b",
+      "sha256": "c3e970385929af376f26b2aa7847700b8456e2fadde8aa346805cd55d9ee7038"
+    },
+    "shot_01.png": {
+      "size": 6088,
+      "md5": "f16999a25afa3862fdbc9639b6add2e4",
+      "sha256": "d6f9d2431787950455a21b42cacbd0618469bdcf645436a6e63b8f86939084aa"
+    },
+    "SOURCES.txt": {
+      "size": 664,
+      "md5": "4ff5f03f5a4e5122494634cff0128af1",
+      "sha256": "2944e3d5d36a690cf65eda661263f1ffdaea5d118cf56c6ac15ec31845e9eb84"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/earntodie2vita/c3e970385929af376f26b2aa7847700b8456e2fadde8aa346805cd55d9ee7038.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/earntodie2vita/d6f9d2431787950455a21b42cacbd0618469bdcf645436a6e63b8f86939084aa.png": "shot_01.png"
+  },
+  "attempted": [
+    "earntodie2vita v0.1.0-preview.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-26T16:23:35+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "E2D200001",
+    "name": "Earn to Die 2",
+    "search_title": "Earn to Die 2",
+    "version": "0.1.0-preview",
+    "repo": "PKpro4/EarnToDie2Vita",
+    "tag": "v0.1.0",
+    "asset": "EarnToDie2Vita_public.vpk",
+    "url": "https://github.com/PKpro4/EarnToDie2Vita/releases/download/v0.1.0/EarnToDie2Vita_public.vpk",
+    "size": 865549,
+    "sha256": "a87d909f866be8e972dd712ac535ec348b5e36f32e264909a09adaf1e04cc434",
+    "creator": "PKpro4"
+  }
+}
