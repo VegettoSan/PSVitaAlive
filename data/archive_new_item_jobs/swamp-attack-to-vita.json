@@ -41,7 +41,12 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/swamp-attack-to-vita/e659d91b7708b2e6f67ad88ed2215bd7ef007f4d078038ddd5601d8a92b03c41.png": "shot_03.png"
   },
   "attempted": [
-    "swamp-attack-to-vita v1.1.vpk"
+    "swamp-attack-to-vita v1.1.vpk",
+    "icon0.png",
+    "shot_01.png",
+    "shot_02.png",
+    "shot_03.png",
+    "SOURCES.txt"
   ],
   "status": "CREATING",
   "created_at": "2026-12-26T16:34:06+00:00",
