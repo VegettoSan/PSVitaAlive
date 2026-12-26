@@ -1,0 +1,50 @@
+{
+  "app_id": "tsukihime-plus-disc-vita",
+  "identifier": "psvitaalive-tsukihime-plus-disc-vita-tsupl0001",
+  "source_url": "https://github.com/OZZ0AB/tsukihime-plus-disc-vita/releases/download/v1.02/TsukihimePlusDiscVita-Release.vpk",
+  "files": {
+    "tsukihime-plus-disc-vita v1.02.vpk": {
+      "size": 3114413,
+      "md5": "bdd187642aca5e72095193fa737640ae",
+      "sha256": "dcec1417942094398b419990c9605f51b2384b1de696a8e5baf9dae0433c9553"
+    },
+    "icon0.png": {
+      "size": 13539,
+      "md5": "00b407a3c80ef9a0339f7c43a8abbe72",
+      "sha256": "e4c511c720cf46c746edaf3d00ad1b73effa6f0cfcac45175872f478bb8e6734"
+    },
+    "shot_01.png": {
+      "size": 157013,
+      "md5": "92220d5dfe01d0b674719a97b3f13d7b",
+      "sha256": "3e50d741e2ef5aa6837461040cb26389c9b64ab895e1e39f16765a0aea5f19b0"
+    },
+    "SOURCES.txt": {
+      "size": 729,
+      "md5": "02b75a86cbed8013d50b4d6161c06df2",
+      "sha256": "86b4f9362c4955e8eb719775cfb7dd457afa0b1c5fc4c8743893a3448490c791"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/tsukihime-plus-disc-vita/e4c511c720cf46c746edaf3d00ad1b73effa6f0cfcac45175872f478bb8e6734.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/tsukihime-plus-disc-vita/3e50d741e2ef5aa6837461040cb26389c9b64ab895e1e39f16765a0aea5f19b0.png": "shot_01.png"
+  },
+  "attempted": [
+    "tsukihime-plus-disc-vita v1.02.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-26T03:03:29+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "TSUPL0001",
+    "name": "Tsukihime Plus Disc",
+    "search_title": "Tsukihime Plus Disc",
+    "version": "1.02",
+    "repo": "OZZ0AB/tsukihime-plus-disc-vita",
+    "tag": "v1.02",
+    "asset": "TsukihimePlusDiscVita-Release.vpk",
+    "url": "https://github.com/OZZ0AB/tsukihime-plus-disc-vita/releases/download/v1.02/TsukihimePlusDiscVita-Release.vpk",
+    "size": 3114413,
+    "sha256": "dcec1417942094398b419990c9605f51b2384b1de696a8e5baf9dae0433c9553",
+    "creator": "BLAMEBLAME"
+  }
+}
