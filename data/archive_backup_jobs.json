@@ -74,7 +74,7 @@
       "md5": "599e0cdc7d007830934cd76c217579d3",
       "reconcile_checks": 0,
       "retry_uploads": 2,
-      "last_checked_at": "2026-12-26T23:02:59+00:00",
+      "last_checked_at": "2026-12-26T23:04:30+00:00",
       "recovery_status": "VERIFYING",
       "recovery_detail": "Identical checkpoint bytes re-uploaded after spaced absence checks"
     },
@@ -493,27 +493,11 @@
   },
   "deferred": [
     {
-      "app_id": "vitatrophy",
-      "version": "0.3.0",
-      "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
-      "queued_at": "2026-12-15T17:26:02+00:00",
-      "last_deferred_at": "2026-12-26T22:27:11+00:00",
-      "last_status": "WAITING_SOURCE"
-    },
-    {
       "app_id": "vitatwitch",
       "version": "1.41",
       "source_url": "https://github.com/Dexlei/VitaTwitch/releases/download/v1.41/VitaTwitch-1.41.vpk",
       "queued_at": "2026-12-26T09:10:16+00:00",
       "last_deferred_at": "2026-12-26T22:29:06+00:00",
-      "last_status": "VERIFYING"
-    },
-    {
-      "app_id": "chaos-legion-vita-port",
-      "version": "1.2.4",
-      "source_url": "https://github.com/dtwnkhung/chaos-legion-vita-port/releases/download/v1.2.4/ChaosLegion_CHLG00002.vpk",
-      "queued_at": "2026-12-25T16:57:11+00:00",
-      "last_deferred_at": "2026-12-26T22:32:55+00:00",
       "last_status": "VERIFYING"
     },
     {
@@ -523,6 +507,22 @@
       "queued_at": "2026-12-25T16:57:11+00:00",
       "last_deferred_at": "2026-12-26T23:02:50+00:00",
       "last_status": "VERIFYING"
+    },
+    {
+      "app_id": "chaos-legion-vita-port",
+      "version": "1.2.4",
+      "source_url": "https://github.com/dtwnkhung/chaos-legion-vita-port/releases/download/v1.2.4/ChaosLegion_CHLG00002.vpk",
+      "queued_at": "2026-12-25T16:57:11+00:00",
+      "last_deferred_at": "2026-12-26T23:04:30+00:00",
+      "last_status": "VERIFYING"
+    },
+    {
+      "app_id": "vitatrophy",
+      "version": "0.3.0",
+      "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
+      "queued_at": "2026-12-15T17:26:02+00:00",
+      "last_deferred_at": "2026-12-26T23:04:39+00:00",
+      "last_status": "WAITING_SOURCE"
     }
   ]
 }
