@@ -1003,10 +1003,10 @@
       "version": "1.0"
     },
     "DDSPORT01": {
-      "version": "rp421"
+      "version": "rp423"
     },
     "DDSPORT02": {
-      "version": "d2g005"
+      "version": "d2g033"
     },
     "DEADKNI01": {
       "version": "v.1.0"
@@ -3967,7 +3967,7 @@
       "version": "1.5.0"
     },
     "SMT3PORT1": {
-      "version": "rp52"
+      "version": "rp53"
     },
     "SMTV00001": {
       "version": "v.1.0"
