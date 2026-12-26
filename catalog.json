@@ -40,6 +40,177 @@
     ]
   },
   {
+    "id": "kinghts-and-merchants-psvita",
+    "tid": "KAMR00001",
+    "n": "Knights and Merchants",
+    "d": "Knights and Merchants for the PS Vita (and a PC build that plays with it)",
+    "ld": "Releases of the PS Vita port (and its PC build). The game finds them by itself: Settings > Game > Online update. No game data is published here: the game needs your own copy of Knights and Merchants or the KaM Remake.",
+    "aids": [
+      "podlezlpetzr"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- Settings > Game > Online update. No game data is published here: the game needs your own",
+    "st": "Archive",
+    "v": "0.22",
+    "vd": "2026-12-26",
+    "sz": 4887349,
+    "ic": "https://archive.org/download/psvitaalive-kinghts-and-merchants-psvita-kamr00001/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-kinghts-and-merchants-psvita-kamr00001/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1501156053",
+    "su": "https://github.com/podlezlpetzr/Kinghts-and-Merchants-PSVita",
+    "rp": "https://github.com/podlezlpetzr/Kinghts-and-Merchants-PSVita/releases/tag/v0.16",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/podlezlpetzr/Kinghts-and-Merchants-PSVita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/podlezlpetzr/Kinghts-and-Merchants-PSVita/releases/download/v0.22/kam_vita.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "nba-2k16",
+    "tid": "NBA2K1600",
+    "n": "NBA 2K16",
+    "d": "NBA 2K16 Android port for PlayStation Vita.",
+    "ld": "NBA 2K16 Android port for PlayStation Vita.",
+    "aids": [
+      "spliffcurrybeats"
+    ],
+    "cid": "ports",
+    "sids": [
+      "sports",
+      "simulation",
+      "strategy",
+      "source-port"
+    ],
+    "v": "0.4",
+    "vd": "2026-12-26",
+    "req": "- Homebrew enabled, with VitaShell installed.\n- kubridge.skprx enabled and libshacccg.suprx installed.\n- At least 3 GB free on the PC for preparation, in addition to your original files, and 3 GB free on ux0: for installation. Leave additional room for saves and growing caches.",
+    "sz": 3022482,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://gitlab.com/sexcurrybeats/nba2k16-vita/-/releases/v0.4/downloads/NBA2K16Vita_v0.4.vpk",
+        "sz": 3022482,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/nba-2k16-android-port-for-playstation-vita/Game%20Files%20for%20PSVA.zip",
+        "sz": 2469606195,
+        "xp": "ux0:data/",
+        "ips": [
+          "nba2k16"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "Gitlab",
+        "u": "https://gitlab.com/sexcurrybeats/nba2k16-vita"
+      }
+    ],
+    "ic": "https://archive.org/download/nba-2k16-android-port-for-playstation-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/nba-2k16-android-port-for-playstation-vita/shot0.png"
+    ]
+  },
+  {
+    "id": "punisher-vita",
+    "tid": "PUNR00001",
+    "n": "The Punisher",
+    "d": "The Punisher (PC, 2005) native PS Vita port - releases (bring your own copy of the game)",
+    "ld": "The Punisher (PC, 2005) running natively on the PS Vita. No emulator.",
+    "aids": [
+      "henrykun55"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- No game files are included. You need your own copy of The Punisher for PC.\n- To install CapUnlocker, copy CapUnlocker.skprx to ur0:tai/, add this line under KERNEL in ur0:tai/config.txt and restart the Vita:\n- Copy your game folder (the PC installation, the folder that has pun.exe and dvd_pc) to ux0:data/punisher/pc/ over USB or FTP with VitaShell.",
+    "st": "Archive",
+    "v": "0.8.0",
+    "vd": "2026-12-26",
+    "sz": 11180694,
+    "ic": "https://archive.org/download/psvitaalive-punisher-vita-punr00001/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-punisher-vita-punr00001/shot_01.png",
+      "https://archive.org/download/psvitaalive-punisher-vita-punr00001/shot_02.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1502482790",
+    "su": "https://github.com/HenryKun55/punisher-vita",
+    "rp": "https://github.com/HenryKun55/punisher-vita/releases/tag/v0.3.1",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/HenryKun55/punisher-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/HenryKun55/punisher-vita/releases/download/v0.8.0/punisher.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "vitatwitch",
+    "tid": "VTWI00001",
+    "n": "VitaTwitch",
+    "d": "Twitch client for PS Vita: live streams, login, chat with 7TV emotes.",
+    "ld": "Native Twitch client for PS Vita made with VitaSDK. Watch live streams with the hardware H.264/AAC decoders (480p, 720p and 720p60) with Twitch ads skipped, and log in with your Twitch account using a code on twitch.tv/activate (no password typed on the console).\n\nBrowse your followed channels, the most watched streams and search, with thumbnails. While watching, press Square to show the live chat with Twitch and 7TV emotes and badges (moderator, VIP, subscriber...).\n\nInterface in Spanish. A diagnostic log is written to ux0:data/VitaTwitch/log.txt.",
+    "aids": [
+      "dexlei"
+    ],
+    "cid": "media",
+    "sids": [
+      "video-player"
+    ],
+    "v": "1.41",
+    "vd": "2026-12-26",
+    "req": "- Wi-Fi connection",
+    "sz": 2822535,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Dexlei/VitaTwitch/releases/download/v1.41/VitaTwitch-1.41.vpk",
+        "rec": true
+      },
+      {
+        "t": "Repository",
+        "n": "Source",
+        "u": "https://github.com/Dexlei/VitaTwitch"
+      }
+    ],
+    "ic": "https://archive.org/download/psvitaalive-vitatwitch/icon0.png",
+    "sn": "GitHub",
+    "su": "https://github.com/Dexlei/VitaTwitch",
+    "rp": "https://github.com/Dexlei/VitaTwitch/releases",
+    "cl": "- 1.32: fixed channels streaming in fMP4/CMAF format (stuck on loading)\n- 1.31: first public release",
+    "ss": [
+      "https://archive.org/download/psvitaalive-vitatwitch/icon0.png"
+    ]
+  },
+  {
     "id": "modernflow",
     "tid": "MODFLWC01",
     "n": "ModernFlow",
@@ -503,46 +674,6 @@
       "https://archive.org/download/implosion-never-lose-hope-ps-vita/shot2.png",
       "https://archive.org/download/implosion-never-lose-hope-ps-vita/shot3.png",
       "https://archive.org/download/implosion-never-lose-hope-ps-vita/shot4.png"
-    ]
-  },
-  {
-    "id": "kinghts-and-merchants-psvita",
-    "tid": "KAMR00001",
-    "n": "Knights and Merchants",
-    "d": "Knights and Merchants for the PS Vita (and a PC build that plays with it)",
-    "ld": "Releases of the PS Vita port (and its PC build). The game finds them by itself: Settings > Game > Online update. No game data is published here: the game needs your own copy of Knights and Merchants or the KaM Remake.",
-    "aids": [
-      "podlezlpetzr"
-    ],
-    "cid": "ports",
-    "sids": [
-      "other"
-    ],
-    "req": "- Settings > Game > Online update. No game data is published here: the game needs your own",
-    "st": "Archive",
-    "v": "0.21",
-    "vd": "2026-12-25",
-    "sz": 4491363,
-    "ic": "https://archive.org/download/psvitaalive-kinghts-and-merchants-psvita-kamr00001/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-kinghts-and-merchants-psvita-kamr00001/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1501156053",
-    "su": "https://github.com/podlezlpetzr/Kinghts-and-Merchants-PSVita",
-    "rp": "https://github.com/podlezlpetzr/Kinghts-and-Merchants-PSVita/releases/tag/v0.16",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/podlezlpetzr/Kinghts-and-Merchants-PSVita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://github.com/podlezlpetzr/Kinghts-and-Merchants-PSVita/releases/download/v0.21/kam_vita.vpk",
-        "rec": true
-      }
     ]
   },
   {
@@ -1443,47 +1574,6 @@
     "ic": "https://archive.org/download/NFSUG2_VITA/icon0.png",
     "ss": [
       "https://archive.org/download/NFSUG2_VITA/shot0.png"
-    ]
-  },
-  {
-    "id": "punisher-vita",
-    "tid": "PUNR00001",
-    "n": "The Punisher",
-    "d": "The Punisher (PC, 2005) native PS Vita port - releases (bring your own copy of the game)",
-    "ld": "The Punisher (PC, 2005) running natively on the PS Vita. No emulator.",
-    "aids": [
-      "henrykun55"
-    ],
-    "cid": "ports",
-    "sids": [
-      "other"
-    ],
-    "req": "- No game files are included. You need your own copy of The Punisher for PC.\n- To install CapUnlocker, copy CapUnlocker.skprx to ur0:tai/, add this line under KERNEL in ur0:tai/config.txt and restart the Vita:\n- Copy your game folder (the PC installation, the folder that has pun.exe and dvd_pc) to ux0:data/punisher/pc/ over USB or FTP with VitaShell.",
-    "st": "Archive",
-    "v": "0.7.1",
-    "vd": "2026-12-24",
-    "sz": 11168766,
-    "ic": "https://archive.org/download/psvitaalive-punisher-vita-punr00001/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-punisher-vita-punr00001/shot_01.png",
-      "https://archive.org/download/psvitaalive-punisher-vita-punr00001/shot_02.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1502482790",
-    "su": "https://github.com/HenryKun55/punisher-vita",
-    "rp": "https://github.com/HenryKun55/punisher-vita/releases/tag/v0.3.1",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/HenryKun55/punisher-vita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-punisher-vita-punr00001/punisher-vita%20v0.7.1.vpk",
-        "rec": true
-      }
     ]
   },
   {
@@ -13008,56 +13098,6 @@
     ]
   },
   {
-    "id": "nba-2k16",
-    "tid": "NBA2K1600",
-    "n": "NBA 2K16",
-    "d": "NBA 2K16 Android port for PlayStation Vita.",
-    "ld": "NBA 2K16 Android port for PlayStation Vita.",
-    "aids": [
-      "spliffcurrybeats"
-    ],
-    "cid": "ports",
-    "sids": [
-      "sports",
-      "simulation",
-      "strategy",
-      "source-port"
-    ],
-    "v": "0.3",
-    "vd": "2026-12-02",
-    "req": "- Homebrew enabled, with VitaShell installed.\n- kubridge.skprx enabled and libshacccg.suprx installed.\n- At least 3 GB free on the PC for preparation, in addition to your original files, and 3 GB free on ux0: for installation. Leave additional room for saves and growing caches.",
-    "sz": 2881891,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://gitlab.com/sexcurrybeats/nba2k16-vita/-/releases/v0.3/downloads/NBA2K16Vita_v0.3.vpk",
-        "sz": 2881891,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/nba-2k16-android-port-for-playstation-vita/Game%20Files%20for%20PSVA.zip",
-        "sz": 2469606195,
-        "xp": "ux0:data/",
-        "ips": [
-          "nba2k16"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "Gitlab",
-        "u": "https://gitlab.com/sexcurrybeats/nba2k16-vita"
-      }
-    ],
-    "ic": "https://archive.org/download/nba-2k16-android-port-for-playstation-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/nba-2k16-android-port-for-playstation-vita/shot0.png"
-    ]
-  },
-  {
     "id": "pokefirered-vita",
     "tid": "PKFR00001",
     "n": "Pokémon FireRed Vita",
@@ -16880,46 +16920,6 @@
           "simsmedieval"
         ]
       }
-    ]
-  },
-  {
-    "id": "vitatwitch",
-    "tid": "VTWI00001",
-    "n": "VitaTwitch",
-    "d": "Twitch client for PS Vita: live streams, login, chat with 7TV emotes.",
-    "ld": "Native Twitch client for PS Vita made with VitaSDK. Watch live streams with the hardware H.264/AAC decoders (480p, 720p and 720p60) with Twitch ads skipped, and log in with your Twitch account using a code on twitch.tv/activate (no password typed on the console).\n\nBrowse your followed channels, the most watched streams and search, with thumbnails. While watching, press Square to show the live chat with Twitch and 7TV emotes and badges (moderator, VIP, subscriber...).\n\nInterface in Spanish. A diagnostic log is written to ux0:data/VitaTwitch/log.txt.",
-    "aids": [
-      "dexlei"
-    ],
-    "cid": "media",
-    "sids": [
-      "video-player"
-    ],
-    "v": "1.32",
-    "vd": "2026-11-20",
-    "req": "- Wi-Fi connection",
-    "sz": 2221609,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-vitatwitch/vitatwitch%20v1.32.vpk",
-        "rec": true
-      },
-      {
-        "t": "Repository",
-        "n": "Source",
-        "u": "https://github.com/Dexlei/VitaTwitch"
-      }
-    ],
-    "ic": "https://archive.org/download/psvitaalive-vitatwitch/icon0.png",
-    "sn": "GitHub",
-    "su": "https://github.com/Dexlei/VitaTwitch",
-    "rp": "https://github.com/Dexlei/VitaTwitch/releases",
-    "cl": "- 1.32: fixed channels streaming in fMP4/CMAF format (stuck on loading)\n- 1.31: first public release",
-    "ss": [
-      "https://archive.org/download/psvitaalive-vitatwitch/icon0.png"
     ]
   },
   {
