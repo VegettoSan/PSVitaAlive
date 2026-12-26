@@ -35,7 +35,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ff2vita/bb3add19546fe278df6413cb8ef81ad458ee6a2476bfaf98f0158551689bc1f5.png": "shot_02.png"
   },
   "attempted": [
-    "ff2vita v1.0.vpk"
+    "ff2vita v1.0.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-26T16:25:31+00:00",
