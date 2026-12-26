@@ -89,11 +89,11 @@
       "title_id": "VTWI00001",
       "sha256": "e07ccb96cde7c87cdb74e891ffe0b6cd4d2b941e9f418cb958ee5e6c2d2ea7d8",
       "md5": "8aae2248e844eb333ea092f2546f8870",
-      "reconcile_checks": 3,
-      "retry_uploads": 0,
-      "last_checked_at": "2026-12-26T22:29:06+00:00",
-      "recovery_status": "RETRY_READY",
-      "recovery_detail": "Manifest and public URL still absent after spaced checks; identical source bytes may be retried in a later upload slot"
+      "reconcile_checks": 0,
+      "retry_uploads": 1,
+      "last_checked_at": "2026-12-26T22:57:38+00:00",
+      "recovery_status": "VERIFYING",
+      "recovery_detail": "Identical checkpoint bytes re-uploaded after spaced absence checks"
     }
   },
   "superseded": {
