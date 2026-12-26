@@ -16,9 +16,9 @@
   "v": "0.1.0-preview",
   "vd": "2026-12-18",
   "sz": 865549,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/earntodie2vita/c3e970385929af376f26b2aa7847700b8456e2fadde8aa346805cd55d9ee7038.png",
+  "ic": "https://archive.org/download/psvitaalive-earntodie2vita-e2d200001/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/earntodie2vita/d6f9d2431787950455a21b42cacbd0618469bdcf645436a6e63b8f86939084aa.png"
+    "https://archive.org/download/psvitaalive-earntodie2vita-e2d200001/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:1502114166",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/PKpro4/EarnToDie2Vita/releases/download/v0.1.0/EarnToDie2Vita_public.vpk",
+      "u": "https://archive.org/download/psvitaalive-earntodie2vita-e2d200001/earntodie2vita%20v0.1.0-preview.vpk",
       "rec": true
     }
   ]
