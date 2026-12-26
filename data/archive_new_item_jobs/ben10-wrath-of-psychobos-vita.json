@@ -1,0 +1,56 @@
+{
+  "app_id": "ben10-wrath-of-psychobos-vita",
+  "identifier": "psvitaalive-ben10-wrath-of-psychobos-vita-btwp00001",
+  "source_url": "https://github.com/parindraaa867/Ben10-Wrath-of-Psychobos-Vita/releases/download/v1.0/Ben10_Stub.vpk",
+  "files": {
+    "ben10-wrath-of-psychobos-vita v1.0.vpk": {
+      "size": 16874985,
+      "md5": "b058d7e2606d1d3404f16505549cd107",
+      "sha256": "e82bbad16898985e92aca9164aaedf4d3de7b30c0208cc3aedba4d22d49e269a"
+    },
+    "icon0.png": {
+      "size": 7173,
+      "md5": "6f27fd82ae7cb2aec1f8749e0e7cf3df",
+      "sha256": "96f2fd7a7d5df5fa0953d2f14cfef15ee8f5e68c0dff256c8e656cf74c000d4a"
+    },
+    "shot_01.png": {
+      "size": 10391,
+      "md5": "76d83eabd149f646fdd9c6470b320e32",
+      "sha256": "022e39895b734d8743ea227a8fd1a91249aa7bff6138e06107238fbf41df2e41"
+    },
+    "shot_02.png": {
+      "size": 234595,
+      "md5": "24eb53ff27bd87778d65cd8eccccb121",
+      "sha256": "200fae6dd4413bc09972a9af0ec7a266d4c9b7a9d6e1f8592115a729882cab5f"
+    },
+    "SOURCES.txt": {
+      "size": 945,
+      "md5": "3dd83d373d5e6e0177f1e8f80598d15a",
+      "sha256": "4622bf7644870e6f31426a05650b7559a6a91b6697e3204c46ce282755ded3bd"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ben10-wrath-of-psychobos-vita/96f2fd7a7d5df5fa0953d2f14cfef15ee8f5e68c0dff256c8e656cf74c000d4a.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ben10-wrath-of-psychobos-vita/022e39895b734d8743ea227a8fd1a91249aa7bff6138e06107238fbf41df2e41.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ben10-wrath-of-psychobos-vita/200fae6dd4413bc09972a9af0ec7a266d4c9b7a9d6e1f8592115a729882cab5f.png": "shot_02.png"
+  },
+  "attempted": [
+    "ben10-wrath-of-psychobos-vita v1.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-26T09:56:31+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "BTWP00001",
+    "name": "Ben 10: Wrath of Psychobos",
+    "search_title": "Ben 10  Wrath of Psychobos",
+    "version": "1.0",
+    "repo": "parindraaa867/Ben10-Wrath-of-Psychobos-Vita",
+    "tag": "v1.0",
+    "asset": "Ben10_Stub.vpk",
+    "url": "https://github.com/parindraaa867/Ben10-Wrath-of-Psychobos-Vita/releases/download/v1.0/Ben10_Stub.vpk",
+    "size": 16874985,
+    "sha256": "e82bbad16898985e92aca9164aaedf4d3de7b30c0208cc3aedba4d22d49e269a",
+    "creator": "Parindraaa"
+  }
+}
