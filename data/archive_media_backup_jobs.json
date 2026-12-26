@@ -48,18 +48,6 @@
         "sha256": "8b49e93ed85a7732327f5470813c1e4b0b0720c38c3bfc6c0a2b4f9773be10ad"
       },
       "created_at": "2026-12-25T10:31:36+00:00"
-    },
-    "015730e738d884b29426729076941e06b488d480aa611189707774777e7250a2": {
-      "app_id": "soccer-physics",
-      "identifier": "psvitaalive-soccer-physics",
-      "filename": "media_68a24892307bfbe033f3831114995c8997fecdb6df9a7ddb4d37ddd22a38a1c7.png",
-      "source_url": "https://raw.githubusercontent.com/disp06/Soccer_Physics_ps_vita/6dc2c3b24ed125380808a8ab150bb1ea509d4395/screenshots/win.png",
-      "info": {
-        "size": 148298,
-        "md5": "6c5d654313fa535dbaf5d7830b5fc6fa",
-        "sha256": "68a24892307bfbe033f3831114995c8997fecdb6df9a7ddb4d37ddd22a38a1c7"
-      },
-      "created_at": "2026-12-26T09:56:48+00:00"
     }
   },
   "completed": {
@@ -446,6 +434,14 @@
       "source_url": "https://raw.githubusercontent.com/disp06/Soccer_Physics_ps_vita/6dc2c3b24ed125380808a8ab150bb1ea509d4395/screenshots/match.png",
       "sha256": "b920fbac6c468d05a012feb4e3a1f4a753c08211114f91c994b0729cacf81370",
       "completed_at": "2026-12-26T15:51:28+00:00"
+    },
+    "015730e738d884b29426729076941e06b488d480aa611189707774777e7250a2": {
+      "app_id": "soccer-physics",
+      "identifier": "psvitaalive-soccer-physics",
+      "filename": "media_68a24892307bfbe033f3831114995c8997fecdb6df9a7ddb4d37ddd22a38a1c7.png",
+      "source_url": "https://raw.githubusercontent.com/disp06/Soccer_Physics_ps_vita/6dc2c3b24ed125380808a8ab150bb1ea509d4395/screenshots/win.png",
+      "sha256": "68a24892307bfbe033f3831114995c8997fecdb6df9a7ddb4d37ddd22a38a1c7",
+      "completed_at": "2026-12-26T16:10:05+00:00"
     }
   }
 }
