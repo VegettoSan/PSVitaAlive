@@ -109,6 +109,20 @@
       "reconcile_checks": 0,
       "retry_uploads": 0,
       "last_checked_at": "2026-12-26T14:46:34+00:00"
+    },
+    "silent-hill-3": {
+      "version": "0.2.0",
+      "source_url": "https://github.com/AngeloGalav/sh3-vita/releases/download/v0.2.0/sh3.vpk",
+      "archive_identifier": "sh3-vita",
+      "filename": "silent-hill-3 v0.2.0.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-26T16:01:16+00:00",
+      "size_bytes": 6587048,
+      "title_id": "SILH00003",
+      "sha256": "b550131103d54a9716ffb2035e68628abdfe6f2c10df362245e9fb86dc5a9fac",
+      "md5": "a22429920f2cd4151d4b78ed8972a815",
+      "reconcile_checks": 0,
+      "retry_uploads": 0
     }
   },
   "superseded": {
