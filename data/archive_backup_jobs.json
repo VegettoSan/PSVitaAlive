@@ -555,20 +555,20 @@
       "last_status": "VERIFYING"
     },
     {
-      "app_id": "vitatrophy",
-      "version": "0.3.0",
-      "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
-      "queued_at": "2026-12-15T17:26:02+00:00",
-      "last_deferred_at": "2026-12-26T16:21:27+00:00",
-      "last_status": "WAITING_SOURCE"
-    },
-    {
       "app_id": "couch-commander",
       "version": "01.77",
       "source_url": "https://github.com/flloyd401-jpg/couch-commander-vita/releases/download/v01.77/CouchCommander-Vita-v01.77.vpk",
       "queued_at": "2026-12-26T17:43:39+00:00",
       "last_deferred_at": "2026-12-26T17:43:39+00:00",
       "last_status": "VERIFYING"
+    },
+    {
+      "app_id": "vitatrophy",
+      "version": "0.3.0",
+      "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
+      "queued_at": "2026-12-15T17:26:02+00:00",
+      "last_deferred_at": "2026-12-26T17:45:27+00:00",
+      "last_status": "WAITING_SOURCE"
     }
   ]
 }
