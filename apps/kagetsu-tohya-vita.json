@@ -1,0 +1,40 @@
+{
+  "id": "kagetsu-tohya-vita",
+  "tid": "KAGET0001",
+  "n": "Kagetsu Tohya",
+  "d": "Native PS Vita port of English Kagetsu Tohya using ONScripter-JH, with direct PC data loading, word wrapping, four text sizes, and save fixes.",
+  "ld": "This native Vita port runs compatible English Kagetsu Tohya NScripter data directly with ONScripter-JH. The initial test used English 0.5.3 with the 2022 revision, two NSA archives, a TrueType font, and OGG CD tracks. No conversion, VNDS player, Windows executable, or emulator is required.",
+  "aids": [
+    "ozz0ab"
+  ],
+  "cid": "emulators",
+  "sids": [
+    "other"
+  ],
+  "req": "- Install KagetsuTohyaVita-Release.vpk with VitaShell over the existing Kagetsu Tohya bubble. Existing game data and saves remain in ux0:data/kagetsu_tohya/. The internal app version is 01.02; the public VPK filename remains unnumbered.\n- Download KagetsuTohyaVita-Release.vpk (https://github.com/OZZ0AB/kagetsu-tohya-vita/releases/latest/download/KagetsuTohyaVita-Release.vpk) from the latest release (https://github.com/OZZ0AB/kagetsu-tohya-vita/releases/latest). Corresponding source and checksums accompany the VPK. Supply the game data from your own compatible English PC copy.",
+  "st": "Archive",
+  "v": "1.02",
+  "vd": "2026-12-08",
+  "sz": 3081664,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/kagetsu-tohya-vita/045dc9f3aeb34adbb39205e8a34cd911b3ae47b45c3c6fb4e179140813bbce75.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/kagetsu-tohya-vita/efd4bc34a78b6a473cf078b742c26c275210eb63d1b758f6e5ccad77951dd04f.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1450145916",
+  "su": "https://github.com/OZZ0AB/kagetsu-tohya-vita",
+  "rp": "https://github.com/OZZ0AB/kagetsu-tohya-vita/releases/tag/v1.02",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/OZZ0AB/kagetsu-tohya-vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/OZZ0AB/kagetsu-tohya-vita/releases/download/v1.02/KagetsuTohyaVita-audio-fix.vpk",
+      "rec": true
+    }
+  ]
+}
