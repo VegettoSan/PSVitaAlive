@@ -109,20 +109,6 @@
       "reconcile_checks": 0,
       "retry_uploads": 0,
       "last_checked_at": "2026-12-26T14:46:34+00:00"
-    },
-    "couch-commander": {
-      "version": "01.75",
-      "source_url": "https://github.com/flloyd401-jpg/couch-commander-vita/releases/download/v01.75/CouchCommander-Vita-v01.75.vpk",
-      "archive_identifier": "psvitaalive-couch-commander-ccmd00001",
-      "filename": "couch-commander v01.75.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-26T15:58:11+00:00",
-      "size_bytes": 844795,
-      "title_id": "CCMD00001",
-      "sha256": "6a965e9c73e2f847d59f4a215dfc06443610fcfec9c459b1514dff6af09a0588",
-      "md5": "0384aea80af7d64f2c50743bbb236862",
-      "reconcile_checks": 0,
-      "retry_uploads": 0
     }
   },
   "superseded": {
