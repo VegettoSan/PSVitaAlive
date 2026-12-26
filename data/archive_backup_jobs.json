@@ -106,11 +106,11 @@
       "title_id": "CHLG00002",
       "sha256": "4c827533370851a845edfa2fdabf170f42b40ac3deed2af6aca9d37eafd26d6b",
       "md5": "599e0cdc7d007830934cd76c217579d3",
-      "reconcile_checks": 3,
-      "retry_uploads": 0,
-      "last_checked_at": "2026-12-26T04:59:21+00:00",
-      "recovery_status": "RETRY_READY",
-      "recovery_detail": "Manifest and public URL still absent after spaced checks; identical source bytes may be retried in a later upload slot"
+      "reconcile_checks": 0,
+      "retry_uploads": 1,
+      "last_checked_at": "2026-12-26T10:37:45+00:00",
+      "recovery_status": "VERIFYING",
+      "recovery_detail": "Identical checkpoint bytes re-uploaded after spaced absence checks"
     },
     "vitatwitch": {
       "version": "1.41",
