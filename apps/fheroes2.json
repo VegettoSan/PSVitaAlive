@@ -12,10 +12,10 @@
   "sids": [
     "strategy"
   ],
-  "v": "1.1.18",
-  "vd": "2026-11-08",
+  "v": "1.1.19",
+  "vd": "2026-12-26",
   "req": "- Game Data Files: PC",
-  "sz": 14972179,
+  "sz": 15139047,
   "st": "Legacy",
   "ic": "https://archive.org/download/psvitaalive-fheroes2/media_3c5226edb9e0e6d2f076745dbccb3f89c2c6fd87f0adca96b04fbea48c0f4186.png",
   "ss": [
@@ -44,7 +44,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-fheroes2/fheroes2%20v1.1.18--zip-c5d1669f048e1ac3.vpk",
+      "u": "https://archive.org/download/psvitaalive-fheroes2/fheroes2%20v1.1.19--zip-47b11379626c388c.vpk",
       "rec": true
     },
     {
