@@ -74,7 +74,7 @@
       "md5": "a7523aa3acadea35327839e0d1da627d",
       "reconcile_checks": 0,
       "retry_uploads": 1,
-      "last_checked_at": "2026-12-26T09:51:52+00:00",
+      "last_checked_at": "2026-12-26T09:51:58+00:00",
       "recovery_status": "VERIFYING",
       "recovery_detail": "Identical checkpoint bytes re-uploaded after spaced absence checks"
     },
@@ -521,14 +521,6 @@
       "last_status": "BATCH_INTERRUPTED"
     },
     {
-      "app_id": "manhunt",
-      "version": "0.15.0",
-      "source_url": "https://github.com/xesf/manhunt-releases/releases/download/v0.15.0/manhunt-v0.15.0-vita.vpk",
-      "queued_at": "2026-12-25T16:57:11+00:00",
-      "last_deferred_at": "2026-12-26T09:10:16+00:00",
-      "last_status": "BATCH_INTERRUPTED"
-    },
-    {
       "app_id": "kinghts-and-merchants-psvita",
       "version": "0.22",
       "source_url": "https://github.com/podlezlpetzr/Kinghts-and-Merchants-PSVita/releases/download/v0.22/kam_vita.vpk",
@@ -549,8 +541,8 @@
       "version": "1.41",
       "source_url": "https://github.com/Dexlei/VitaTwitch/releases/download/v1.41/VitaTwitch-1.41.vpk",
       "queued_at": "2026-12-26T09:10:16+00:00",
-      "last_deferred_at": "2026-12-26T09:10:16+00:00",
-      "last_status": "UPLOAD_RESULT_UNCERTAIN"
+      "last_deferred_at": "2026-12-26T09:51:58+00:00",
+      "last_status": "BATCH_INTERRUPTED"
     },
     {
       "app_id": "punisher-vita",
@@ -567,6 +559,14 @@
       "queued_at": "2026-12-26T09:10:16+00:00",
       "last_deferred_at": "2026-12-26T09:10:16+00:00",
       "last_status": "BATCH_INTERRUPTED"
+    },
+    {
+      "app_id": "manhunt",
+      "version": "0.15.0",
+      "source_url": "https://github.com/xesf/manhunt-releases/releases/download/v0.15.0/manhunt-v0.15.0-vita.vpk",
+      "queued_at": "2026-12-25T16:57:11+00:00",
+      "last_deferred_at": "2026-12-26T09:51:58+00:00",
+      "last_status": "UPLOAD_RESULT_UNCERTAIN"
     }
   ]
 }
