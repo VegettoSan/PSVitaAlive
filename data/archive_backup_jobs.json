@@ -72,11 +72,11 @@
       "title_id": "MHRE00001",
       "sha256": "04397291809a76fdef0145e9d47a50daccf5c1736c8fe1c36f100d48f49cbe98",
       "md5": "a7523aa3acadea35327839e0d1da627d",
-      "reconcile_checks": 3,
-      "retry_uploads": 0,
-      "last_checked_at": "2026-12-26T04:55:29+00:00",
-      "recovery_status": "RETRY_READY",
-      "recovery_detail": "Manifest and public URL still absent after spaced checks; identical source bytes may be retried in a later upload slot"
+      "reconcile_checks": 0,
+      "retry_uploads": 1,
+      "last_checked_at": "2026-12-26T09:51:52+00:00",
+      "recovery_status": "VERIFYING",
+      "recovery_detail": "Identical checkpoint bytes re-uploaded after spaced absence checks"
     },
     "kinghts-and-merchants-psvita": {
       "version": "0.21",
