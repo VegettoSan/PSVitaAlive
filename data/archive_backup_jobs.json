@@ -108,7 +108,7 @@
       "md5": "599e0cdc7d007830934cd76c217579d3",
       "reconcile_checks": 0,
       "retry_uploads": 1,
-      "last_checked_at": "2026-12-26T10:37:45+00:00",
+      "last_checked_at": "2026-12-26T10:37:51+00:00",
       "recovery_status": "VERIFYING",
       "recovery_detail": "Identical checkpoint bytes re-uploaded after spaced absence checks"
     },
@@ -529,14 +529,6 @@
       "last_status": "BATCH_INTERRUPTED"
     },
     {
-      "app_id": "chaos-legion-vita-port",
-      "version": "1.2.4",
-      "source_url": "https://github.com/dtwnkhung/chaos-legion-vita-port/releases/download/v1.2.4/ChaosLegion_CHLG00002.vpk",
-      "queued_at": "2026-12-25T16:57:11+00:00",
-      "last_deferred_at": "2026-12-26T09:10:16+00:00",
-      "last_status": "BATCH_INTERRUPTED"
-    },
-    {
       "app_id": "vitatwitch",
       "version": "1.41",
       "source_url": "https://github.com/Dexlei/VitaTwitch/releases/download/v1.41/VitaTwitch-1.41.vpk",
@@ -565,7 +557,15 @@
       "version": "0.15.0",
       "source_url": "https://github.com/xesf/manhunt-releases/releases/download/v0.15.0/manhunt-v0.15.0-vita.vpk",
       "queued_at": "2026-12-25T16:57:11+00:00",
-      "last_deferred_at": "2026-12-26T09:51:58+00:00",
+      "last_deferred_at": "2026-12-26T10:37:51+00:00",
+      "last_status": "BATCH_INTERRUPTED"
+    },
+    {
+      "app_id": "chaos-legion-vita-port",
+      "version": "1.2.4",
+      "source_url": "https://github.com/dtwnkhung/chaos-legion-vita-port/releases/download/v1.2.4/ChaosLegion_CHLG00002.vpk",
+      "queued_at": "2026-12-25T16:57:11+00:00",
+      "last_deferred_at": "2026-12-26T10:37:51+00:00",
       "last_status": "UPLOAD_RESULT_UNCERTAIN"
     }
   ]
