@@ -107,7 +107,8 @@
       "sha256": "89c6c98a3a7f4f6e7d223f07fe6950aac5a6dd05943ac112f2edfcc49f7c2faa",
       "md5": "803989eaaee68208d8d8338021f7045b",
       "reconcile_checks": 0,
-      "retry_uploads": 0
+      "retry_uploads": 0,
+      "last_checked_at": "2026-12-27T00:09:22+00:00"
     }
   },
   "superseded": {
@@ -511,32 +512,96 @@
       "version": "1.41",
       "source_url": "https://github.com/Dexlei/VitaTwitch/releases/download/v1.41/VitaTwitch-1.41.vpk",
       "queued_at": "2026-12-26T09:10:16+00:00",
-      "last_deferred_at": "2026-12-26T22:29:06+00:00",
-      "last_status": "VERIFYING"
+      "last_deferred_at": "2026-12-27T00:09:22+00:00",
+      "last_status": "BATCH_INTERRUPTED"
     },
     {
       "app_id": "manhunt",
       "version": "0.15.0",
       "source_url": "https://github.com/xesf/manhunt-releases/releases/download/v0.15.0/manhunt-v0.15.0-vita.vpk",
       "queued_at": "2026-12-25T16:57:11+00:00",
-      "last_deferred_at": "2026-12-26T23:02:50+00:00",
-      "last_status": "VERIFYING"
+      "last_deferred_at": "2026-12-27T00:09:22+00:00",
+      "last_status": "BATCH_INTERRUPTED"
     },
     {
       "app_id": "chaos-legion-vita-port",
       "version": "1.2.4",
       "source_url": "https://github.com/dtwnkhung/chaos-legion-vita-port/releases/download/v1.2.4/ChaosLegion_CHLG00002.vpk",
       "queued_at": "2026-12-25T16:57:11+00:00",
-      "last_deferred_at": "2026-12-26T23:04:30+00:00",
-      "last_status": "VERIFYING"
+      "last_deferred_at": "2026-12-27T00:09:22+00:00",
+      "last_status": "BATCH_INTERRUPTED"
     },
     {
       "app_id": "vitatrophy",
       "version": "0.3.0",
       "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
       "queued_at": "2026-12-15T17:26:02+00:00",
-      "last_deferred_at": "2026-12-26T23:04:39+00:00",
-      "last_status": "WAITING_SOURCE"
+      "last_deferred_at": "2026-12-27T00:09:22+00:00",
+      "last_status": "BATCH_INTERRUPTED"
+    },
+    {
+      "app_id": "infinity-blade-vita",
+      "version": "1.03",
+      "source_url": "https://github.com/samicocm12/infinity-blade-vita/releases/download/v1.03/InfinityBlade.vpk",
+      "queued_at": "2026-12-27T00:09:22+00:00",
+      "last_deferred_at": "2026-12-27T00:09:22+00:00",
+      "last_status": "UPLOAD_RESULT_UNCERTAIN"
+    },
+    {
+      "app_id": "vitals-tls-vita",
+      "version": "2.8",
+      "source_url": "https://github.com/nyirsh/vitals/releases/download/2.8/psv-vitals-app.vpk",
+      "queued_at": "2026-12-27T00:09:22+00:00",
+      "last_deferred_at": "2026-12-27T00:09:22+00:00",
+      "last_status": "BATCH_INTERRUPTED"
+    },
+    {
+      "app_id": "brewstorevita",
+      "version": "1.10",
+      "source_url": "https://github.com/theheroGAC/BrewStoreVita/releases/download/1.10/BrewStoreVita.vpk",
+      "queued_at": "2026-12-27T00:09:22+00:00",
+      "last_deferred_at": "2026-12-27T00:09:22+00:00",
+      "last_status": "BATCH_INTERRUPTED"
+    },
+    {
+      "app_id": "shin-megami-tensei-iv",
+      "version": "00.34",
+      "source_url": "https://github.com/zilla416/SMT4-port-releases/releases/download/00.34/smt4_iv_00.34.vpk",
+      "queued_at": "2026-12-27T00:09:22+00:00",
+      "last_deferred_at": "2026-12-27T00:09:22+00:00",
+      "last_status": "BATCH_INTERRUPTED"
+    },
+    {
+      "app_id": "marvel-vs-capcom-2-dc-port",
+      "version": "1.0.2",
+      "source_url": "https://github.com/zSamyMan/mvc2-vita/releases/download/v1.0.2/mvc2dc.vpk",
+      "queued_at": "2026-12-27T00:09:22+00:00",
+      "last_deferred_at": "2026-12-27T00:09:22+00:00",
+      "last_status": "BATCH_INTERRUPTED"
+    },
+    {
+      "app_id": "super-mario-galaxy",
+      "version": "3.2.4",
+      "source_url": "https://github.com/CBOC-Vita-Lab/galaxy-vita/releases/download/v3.2.4/Galaxy-Vita.vpk",
+      "queued_at": "2026-12-27T00:09:22+00:00",
+      "last_deferred_at": "2026-12-27T00:09:22+00:00",
+      "last_status": "BATCH_INTERRUPTED"
+    },
+    {
+      "app_id": "shin-megami-tensei-digital-devil-saga-1",
+      "version": "r423",
+      "source_url": "https://github.com/zilla416/DDS-port-releases/releases/download/rp423/dds1_rp423.vpk",
+      "queued_at": "2026-12-27T00:09:22+00:00",
+      "last_deferred_at": "2026-12-27T00:09:22+00:00",
+      "last_status": "BATCH_INTERRUPTED"
+    },
+    {
+      "app_id": "fear-and-hunger",
+      "version": "0.8.5",
+      "source_url": "https://github.com/sweetpalma/fear-and-hunger-vita/releases/download/v0.8.5/funger.vpk",
+      "queued_at": "2026-12-27T00:09:22+00:00",
+      "last_deferred_at": "2026-12-27T00:09:22+00:00",
+      "last_status": "BATCH_INTERRUPTED"
     }
   ]
 }
