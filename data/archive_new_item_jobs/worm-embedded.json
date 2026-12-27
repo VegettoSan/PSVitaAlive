@@ -41,7 +41,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/worm-embedded/b7f7c65a9f78249e8d59a1d5e824e3715b77f75afe299b725f79a27010d7ea9d.png": "shot_03.png"
   },
   "attempted": [
-    "worm-embedded v1.0.0.vpk"
+    "worm-embedded v1.0.0.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-27T07:12:34+00:00",
