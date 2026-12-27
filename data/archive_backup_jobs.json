@@ -78,23 +78,6 @@
       "recovery_status": "VERIFYING",
       "recovery_detail": "Identical checkpoint bytes re-uploaded after spaced absence checks"
     },
-    "vitatwitch": {
-      "version": "1.41",
-      "source_url": "https://github.com/Dexlei/VitaTwitch/releases/download/v1.41/VitaTwitch-1.41.vpk",
-      "archive_identifier": "psvitaalive-vitatwitch",
-      "filename": "vitatwitch v1.41.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-26T09:10:10+00:00",
-      "size_bytes": 2822535,
-      "title_id": "VTWI00001",
-      "sha256": "e07ccb96cde7c87cdb74e891ffe0b6cd4d2b941e9f418cb958ee5e6c2d2ea7d8",
-      "md5": "8aae2248e844eb333ea092f2546f8870",
-      "reconcile_checks": 0,
-      "retry_uploads": 1,
-      "last_checked_at": "2026-12-26T22:57:38+00:00",
-      "recovery_status": "VERIFYING",
-      "recovery_detail": "Identical checkpoint bytes re-uploaded after spaced absence checks"
-    },
     "infinity-blade-vita": {
       "version": "1.03",
       "source_url": "https://github.com/samicocm12/infinity-blade-vita/releases/download/v1.03/InfinityBlade.vpk",
@@ -567,7 +550,7 @@
       "version": "0.3.0",
       "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
       "queued_at": "2026-12-15T17:26:02+00:00",
-      "last_deferred_at": "2026-12-27T00:48:14+00:00",
+      "last_deferred_at": "2026-12-27T05:43:51+00:00",
       "last_status": "WAITING_SOURCE"
     }
   ]
