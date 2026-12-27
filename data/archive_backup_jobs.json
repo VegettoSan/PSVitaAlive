@@ -77,6 +77,20 @@
       "last_checked_at": "2026-12-27T19:18:10+00:00",
       "recovery_status": "VERIFYING",
       "recovery_detail": "Archive.org VPK public download unavailable"
+    },
+    "vitasurf": {
+      "version": "Alpha-0.0.7",
+      "source_url": "https://github.com/Breezyslasher/VitaSurf/releases/download/Alpha-0.0.7/VitaSurf.Alpha-0.0.7.vpk",
+      "archive_identifier": "psvitaalive-vitasurf",
+      "filename": "vitasurf Alpha-0.0.7--97a1e8d39af4370d512b8a67.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-27T19:46:46+00:00",
+      "size_bytes": 22031887,
+      "title_id": "VSRF00001",
+      "sha256": "2bfa047f4b412a7fa9b921726ea6a8892c4654d059334bee42324401260c4826",
+      "md5": "20c768e77740bc956b123c9f78af2bc6",
+      "reconcile_checks": 0,
+      "retry_uploads": 0
     }
   },
   "superseded": {
