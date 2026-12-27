@@ -72,24 +72,11 @@
       "title_id": "VITAFORGE",
       "sha256": "4cc731b298fd0975267613a0235bcc4d5a29af5d531389fd3fcc57397c988861",
       "md5": "64818b29c80f9e98d56756b61e6a4234",
-      "reconcile_checks": 0,
+      "reconcile_checks": 1,
       "retry_uploads": 0,
-      "last_checked_at": "2026-12-27T13:18:22+00:00"
-    },
-    "noboru": {
-      "version": "0.921",
-      "source_url": "https://github.com/Creckeryop/NOBORU/releases/download/0.921/Noboru.vpk",
-      "archive_identifier": "psvitaalive-noboru",
-      "filename": "noboru v0.921.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-27T14:01:02+00:00",
-      "size_bytes": 21484324,
-      "title_id": "NOBOR0001",
-      "sha256": "52ddd225dd3d42ff41980a4c7cffb8a03dd76f7353fa9d6813bb55c1a1a29143",
-      "md5": "af6f82d7e72f148fa59f5dac7c3a0709",
-      "reconcile_checks": 0,
-      "retry_uploads": 0,
-      "last_checked_at": "2026-12-27T14:02:37+00:00"
+      "last_checked_at": "2026-12-27T19:18:10+00:00",
+      "recovery_status": "VERIFYING",
+      "recovery_detail": "Archive.org VPK public download unavailable"
     }
   },
   "superseded": {
@@ -489,22 +476,6 @@
   },
   "deferred": [
     {
-      "app_id": "vitaforge",
-      "version": "0.1.22",
-      "source_url": "https://github.com/josephinoo/vitaForge/releases/download/v0.1.22/vitaforge.vpk",
-      "queued_at": "2026-12-27T13:18:22+00:00",
-      "last_deferred_at": "2026-12-27T14:05:07+00:00",
-      "last_status": "VERIFYING"
-    },
-    {
-      "app_id": "vitatrophy",
-      "version": "0.3.0",
-      "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
-      "queued_at": "2026-12-15T17:26:02+00:00",
-      "last_deferred_at": "2026-12-27T13:59:04+00:00",
-      "last_status": "WAITING_SOURCE"
-    },
-    {
       "app_id": "noboru",
       "version": "0.921",
       "source_url": "https://github.com/Creckeryop/NOBORU/releases/download/0.921/Noboru.vpk",
@@ -518,6 +489,22 @@
       "source_url": "https://github.com/samicocm12/infinity-blade-vita/releases/download/v1.03/InfinityBlade.vpk",
       "queued_at": "2026-12-27T00:09:22+00:00",
       "last_deferred_at": "2026-12-27T14:04:59+00:00",
+      "last_status": "VERIFYING"
+    },
+    {
+      "app_id": "vitatrophy",
+      "version": "0.3.0",
+      "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
+      "queued_at": "2026-12-15T17:26:02+00:00",
+      "last_deferred_at": "2026-12-27T19:16:23+00:00",
+      "last_status": "WAITING_SOURCE"
+    },
+    {
+      "app_id": "vitaforge",
+      "version": "0.1.22",
+      "source_url": "https://github.com/josephinoo/vitaForge/releases/download/v0.1.22/vitaforge.vpk",
+      "queued_at": "2026-12-27T13:18:22+00:00",
+      "last_deferred_at": "2026-12-27T19:18:10+00:00",
       "last_status": "VERIFYING"
     }
   ]
