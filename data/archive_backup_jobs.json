@@ -60,6 +60,20 @@
       "last_checked_at": "2026-12-27T19:18:10+00:00",
       "recovery_status": "VERIFYING",
       "recovery_detail": "Archive.org VPK public download unavailable"
+    },
+    "scratch-everywhere": {
+      "version": "2.0-alpha.1",
+      "source_url": "https://github.com/ScratchEverywhere/ScratchEverywhere/releases/download/2.0-alpha.1/scratch-vita.vpk",
+      "archive_identifier": "psvitaalive-scratch-everywhere",
+      "filename": "scratch-everywhere v2.0-alpha.1.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-27T23:22:07+00:00",
+      "size_bytes": 16997744,
+      "title_id": "NTXS00053",
+      "sha256": "d727137fa8ab78fd0cd648b2fc2f94d33416e8a6bd4b2e51ab2c7b3a27ce47b4",
+      "md5": "60dec54b4ef0f0392448a4d97b0e1963",
+      "reconcile_checks": 0,
+      "retry_uploads": 0
     }
   },
   "superseded": {
