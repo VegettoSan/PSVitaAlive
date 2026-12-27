@@ -42,7 +42,8 @@
   },
   "attempted": [
     "worm-embedded v1.0.0.vpk",
-    "icon0.png"
+    "icon0.png",
+    "shot_01.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-27T07:12:34+00:00",
