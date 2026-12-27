@@ -122,6 +122,21 @@
       "sha256": "87f9e3fc6bd500b94b5b3b530c034b0f93bd949de1f11a1a4d50abb8fef04234",
       "md5": "277b4ddb61c7ff3a97407f197979cd2d",
       "reconcile_checks": 0,
+      "retry_uploads": 0,
+      "last_checked_at": "2026-12-27T00:36:30+00:00"
+    },
+    "brewstorevita": {
+      "version": "1.10",
+      "source_url": "https://github.com/theheroGAC/BrewStoreVita/releases/download/1.10/BrewStoreVita.vpk",
+      "archive_identifier": "psvitaalive-brewstorevita",
+      "filename": "brewstorevita v1.10.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-27T00:36:40+00:00",
+      "size_bytes": 5865452,
+      "title_id": "BREWSVITA",
+      "sha256": "119a035e8e290ca93c39649eb9ba3f111dc6b159386afa9f2c5194f8839a4b67",
+      "md5": "11956d706f02f2c2416e0ba9d8623c0c",
+      "reconcile_checks": 0,
       "retry_uploads": 0
     }
   },
@@ -554,14 +569,6 @@
       "last_status": "UPLOAD_RESULT_UNCERTAIN"
     },
     {
-      "app_id": "vitals-tls-vita",
-      "version": "2.8",
-      "source_url": "https://github.com/nyirsh/vitals/releases/download/2.8/psv-vitals-app.vpk",
-      "queued_at": "2026-12-27T00:09:22+00:00",
-      "last_deferred_at": "2026-12-27T00:09:22+00:00",
-      "last_status": "BATCH_INTERRUPTED"
-    },
-    {
       "app_id": "brewstorevita",
       "version": "1.10",
       "source_url": "https://github.com/theheroGAC/BrewStoreVita/releases/download/1.10/BrewStoreVita.vpk",
@@ -616,6 +623,14 @@
       "queued_at": "2026-12-15T17:26:02+00:00",
       "last_deferred_at": "2026-12-27T00:35:11+00:00",
       "last_status": "WAITING_SOURCE"
+    },
+    {
+      "app_id": "vitals-tls-vita",
+      "version": "2.8",
+      "source_url": "https://github.com/nyirsh/vitals/releases/download/2.8/psv-vitals-app.vpk",
+      "queued_at": "2026-12-27T00:09:22+00:00",
+      "last_deferred_at": "2026-12-27T00:36:30+00:00",
+      "last_status": "VERIFYING"
     }
   ]
 }
