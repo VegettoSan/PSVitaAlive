@@ -124,20 +124,6 @@
       "reconcile_checks": 0,
       "retry_uploads": 0,
       "last_checked_at": "2026-12-27T00:36:30+00:00"
-    },
-    "brewstorevita": {
-      "version": "1.10",
-      "source_url": "https://github.com/theheroGAC/BrewStoreVita/releases/download/1.10/BrewStoreVita.vpk",
-      "archive_identifier": "psvitaalive-brewstorevita",
-      "filename": "brewstorevita v1.10.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-27T00:36:40+00:00",
-      "size_bytes": 5865452,
-      "title_id": "BREWSVITA",
-      "sha256": "119a035e8e290ca93c39649eb9ba3f111dc6b159386afa9f2c5194f8839a4b67",
-      "md5": "11956d706f02f2c2416e0ba9d8623c0c",
-      "reconcile_checks": 0,
-      "retry_uploads": 0
     }
   },
   "superseded": {
