@@ -94,6 +94,20 @@
       "last_checked_at": "2026-12-26T22:57:38+00:00",
       "recovery_status": "VERIFYING",
       "recovery_detail": "Identical checkpoint bytes re-uploaded after spaced absence checks"
+    },
+    "infinity-blade-vita": {
+      "version": "1.03",
+      "source_url": "https://github.com/samicocm12/infinity-blade-vita/releases/download/v1.03/InfinityBlade.vpk",
+      "archive_identifier": "psvitaalive-infinity-blade-vita-infb00001",
+      "filename": "infinity-blade-vita v1.03.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-27T00:09:15+00:00",
+      "size_bytes": 2434686,
+      "title_id": "INFB00001",
+      "sha256": "89c6c98a3a7f4f6e7d223f07fe6950aac5a6dd05943ac112f2edfcc49f7c2faa",
+      "md5": "803989eaaee68208d8d8338021f7045b",
+      "reconcile_checks": 0,
+      "retry_uploads": 0
     }
   },
   "superseded": {
