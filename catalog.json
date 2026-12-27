@@ -101,6 +101,57 @@
     "ua": "2026-08-13T15:34:48.486794+00:00"
   },
   {
+    "id": "scratch-everywhere",
+    "tid": "NTXS00053",
+    "n": "Scratch Everywhere!",
+    "d": "Custom Scratch Runtime made in C++.",
+    "ld": "A work-in-progress runtime made in C++ aimed to bring most Scratch 3 projects over to 6-8th-generation console and handheld platforms (and more).",
+    "aids": [
+      "dogo6647",
+      "natexs"
+    ],
+    "cid": "development",
+    "sids": [
+      "interpreter"
+    ],
+    "v": "2.0-alpha.1",
+    "vd": "2026-12-27",
+    "req": "Not specified",
+    "sz": 16997744,
+    "st": "Legacy",
+    "ic": "https://archive.org/download/psvitaalive-scratch-everywhere/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-scratch-everywhere/shot_01.png",
+      "https://archive.org/download/psvitaalive-scratch-everywhere/shot_02.png",
+      "https://archive.org/download/psvitaalive-scratch-everywhere/shot_03.png",
+      "https://archive.org/download/psvitaalive-scratch-everywhere/shot_04.png",
+      "https://archive.org/download/psvitaalive-scratch-everywhere/shot_05.png"
+    ],
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/ScratchEverywhere/ScratchEverywhere/releases/download/2.0-alpha.1/scratch-vita.vpk",
+        "rec": true
+      },
+      {
+        "t": "Official Website",
+        "n": "Release Page",
+        "u": "https://github.com/ScratchEverywhere/ScratchEverywhere/releases"
+      },
+      {
+        "t": "Repository",
+        "n": "Repositorio",
+        "u": "https://github.com/ScratchEverywhere/ScratchEverywhere"
+      }
+    ],
+    "sn": "VitaHomebrewDB",
+    "si": "1320",
+    "su": "https://github.com/ScratchEverywhere/ScratchEverywhere",
+    "rp": "https://github.com/ScratchEverywhere/ScratchEverywhere/releases",
+    "ua": "2026-08-13T15:34:48.353682+00:00"
+  },
+  {
     "id": "vitaforge",
     "tid": "VITAFORGE",
     "n": "VitaForge",
@@ -155,6 +206,44 @@
     "su": "https://github.com/josephinoo/vitaForge",
     "rp": "https://github.com/josephinoo/vitaForge/releases",
     "ua": "2026-08-13T15:34:48.323857+00:00"
+  },
+  {
+    "id": "couch-commander",
+    "tid": "CCMD00001",
+    "n": "Couch Commander",
+    "d": "Control Smart TVs and smart lights over Wi-Fi from your PS Vita.",
+    "ld": "Universal remote for PS Vita (Vita edition). Control Smart TVs (Roku, LG webOS, Samsung, Fire TV, Android/Google TV) and smart lights (Govee, WiZ, Yeelight, LIFX, Hue, Nanoleaf) over Wi-Fi, plus a Google Home tab (Cast control, Matter view), streaming app launch, rooms, discovery, 14 animated segment themes, OLED/LCD themes, and in-app updates from GitHub releases. The Vita has no IR blaster, so this is the network half of the Couch Commander Android app.",
+    "aids": [
+      "flloyd401-jpg"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "other"
+    ],
+    "v": "01.78",
+    "vd": "2026-12-27",
+    "req": "Unsafe homebrew enabled; Vita and devices on the same Wi-Fi network.",
+    "sz": 852904,
+    "ic": "https://archive.org/download/psvitaalive-couch-commander-ccmd00001/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-couch-commander-ccmd00001/shot_01.png",
+      "https://archive.org/download/psvitaalive-couch-commander-ccmd00001/shot_02.png",
+      "https://archive.org/download/psvitaalive-couch-commander-ccmd00001/shot_03.png"
+    ],
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/flloyd401-jpg/couch-commander-vita/releases/download/v01.78/CouchCommander-Vita.vpk",
+        "rec": true
+      },
+      {
+        "t": "Repository",
+        "n": "Source",
+        "u": "https://github.com/flloyd401-jpg/couch-commander-vita"
+      }
+    ],
+    "st": "Legacy"
   },
   {
     "id": "gamenexumvita",
@@ -295,9 +384,9 @@
     ],
     "req": "- Fixes online play and adds first-person camera options. No game files are included: you need your own copy of MX vs. ATV Reflex for PC.\n- Updating from 1.16: install only the new reflex-vita.vpk over the old one. No data files changed. Everyone who plays together needs 1.17.\n- Installing for the first time: install the .vpk with VitaShell, run the data builder, then copy the folder reflex it makes to ux0:data/ on the Vita.\n- Not affiliated with or endorsed by THQ Nordic, Rainbow Studios or any rights holder. No game files are included. You need your own copy of the PC version, and data files made from it.\n- For online play, make a free app of type PUN at Photon (https://www.photonengine.com) and paste its App ID into the data builder. Everyone who plays together needs the same App ID and the same version. The Online page shows a code such as usw-12AB: it has to be equal on every Vita that wants to meet. It can also be put into ux0:data/reflex/appid.txt by hand.\n- Copy the finished folder reflex to ux0:data/ on the Vita.\n- Start the replay exporter and choose the folder with the data files. On the Vita, open Replays and press Triangle. Both have to be on the same network. Films go to Reflex Replays in Movies or Videos.",
     "st": "Archive",
-    "v": "1.21",
+    "v": "1.22",
     "vd": "2026-12-27",
-    "sz": 11607925,
+    "sz": 11614501,
     "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mx-vs-atv-reflex-ps-vita/6e3e66bdd549aceba5f8fc0e0ace9f32a5156bb8937ab0c26f482adceaf5c779.png",
     "ss": [
       "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mx-vs-atv-reflex-ps-vita/138c39bbc211b8659251d0e95689459fb4e68746271036eeffd5d3bb5dc5dd29.png",
@@ -316,7 +405,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/jnavesnow/MX-vs-ATV-Reflex-PS-Vita/releases/download/v1.21/reflex-vita.vpk",
+        "u": "https://github.com/jnavesnow/MX-vs-ATV-Reflex-PS-Vita/releases/download/v1.22/reflex-vita.vpk",
         "rec": true
       }
     ]
@@ -724,44 +813,6 @@
         "rec": true
       }
     ]
-  },
-  {
-    "id": "couch-commander",
-    "tid": "CCMD00001",
-    "n": "Couch Commander",
-    "d": "Control Smart TVs and smart lights over Wi-Fi from your PS Vita.",
-    "ld": "Universal remote for PS Vita (Vita edition). Control Smart TVs (Roku, LG webOS, Samsung, Fire TV, Android/Google TV) and smart lights (Govee, WiZ, Yeelight, LIFX, Hue, Nanoleaf) over Wi-Fi, plus a Google Home tab (Cast control, Matter view), streaming app launch, rooms, discovery, 14 animated segment themes, OLED/LCD themes, and in-app updates from GitHub releases. The Vita has no IR blaster, so this is the network half of the Couch Commander Android app.",
-    "aids": [
-      "flloyd401-jpg"
-    ],
-    "cid": "utilities",
-    "sids": [
-      "other"
-    ],
-    "v": "01.77",
-    "vd": "2026-12-26",
-    "req": "Unsafe homebrew enabled; Vita and devices on the same Wi-Fi network.",
-    "sz": 845855,
-    "ic": "https://archive.org/download/psvitaalive-couch-commander-ccmd00001/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-couch-commander-ccmd00001/shot_01.png",
-      "https://archive.org/download/psvitaalive-couch-commander-ccmd00001/shot_02.png",
-      "https://archive.org/download/psvitaalive-couch-commander-ccmd00001/shot_03.png"
-    ],
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-couch-commander-ccmd00001/couch-commander%20v01.77.vpk",
-        "rec": true
-      },
-      {
-        "t": "Repository",
-        "n": "Source",
-        "u": "https://github.com/flloyd401-jpg/couch-commander-vita"
-      }
-    ],
-    "st": "Legacy"
   },
   {
     "id": "fifa-street-2-xbox-vita",
@@ -23375,57 +23426,6 @@
         "rec": true
       }
     ]
-  },
-  {
-    "id": "scratch-everywhere",
-    "tid": "NTXS00053",
-    "n": "Scratch Everywhere!",
-    "d": "Custom Scratch Runtime made in C++.",
-    "ld": "A work-in-progress runtime made in C++ aimed to bring most Scratch 3 projects over to 6-8th-generation console and handheld platforms (and more).",
-    "aids": [
-      "dogo6647",
-      "natexs"
-    ],
-    "cid": "development",
-    "sids": [
-      "interpreter"
-    ],
-    "v": "1.3",
-    "vd": "2026-11-01",
-    "req": "Not specified",
-    "sz": 11553368,
-    "st": "Legacy",
-    "ic": "https://archive.org/download/psvitaalive-scratch-everywhere/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-scratch-everywhere/shot_01.png",
-      "https://archive.org/download/psvitaalive-scratch-everywhere/shot_02.png",
-      "https://archive.org/download/psvitaalive-scratch-everywhere/shot_03.png",
-      "https://archive.org/download/psvitaalive-scratch-everywhere/shot_04.png",
-      "https://archive.org/download/psvitaalive-scratch-everywhere/shot_05.png"
-    ],
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-scratch-everywhere/scratch-everywhere%20v1.3.vpk",
-        "rec": true
-      },
-      {
-        "t": "Official Website",
-        "n": "Release Page",
-        "u": "https://github.com/ScratchEverywhere/ScratchEverywhere/releases"
-      },
-      {
-        "t": "Repository",
-        "n": "Repositorio",
-        "u": "https://github.com/ScratchEverywhere/ScratchEverywhere"
-      }
-    ],
-    "sn": "VitaHomebrewDB",
-    "si": "1320",
-    "su": "https://github.com/ScratchEverywhere/ScratchEverywhere",
-    "rp": "https://github.com/ScratchEverywhere/ScratchEverywhere/releases",
-    "ua": "2026-08-13T15:34:48.353682+00:00"
   },
   {
     "id": "vitarps5",
