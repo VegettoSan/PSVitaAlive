@@ -1,5 +1,206 @@
 [
   {
+    "id": "shin-megami-tensei-iii-nocturne",
+    "tid": "SMT3PORT1",
+    "n": "Shin Megami Tensei III: Nocturne",
+    "d": "Native PS Vita port of Shin Megami Tensei III: Nocturne (USA), built from the game's decompiled code.",
+    "ld": "A native PS Vita port of Shin Megami Tensei III: Nocturne (USA). It does not run an emulator. The game's own code, rebuilt from the community decompilation, is compiled for the Vita and draws with the Vita's GPU.\n\nYou need your own disc image of Shin Megami Tensei III: Nocturne (USA), a plain .iso. Nothing from the game is included. Put it in ux0:data/smt3 as disc.iso, together with the movies folder made from the same disc with tools/player_data.py (see the README on the releases page). The game makes its other folders, including the memory card, by itself.\n\nPort extras (hold L + R and press Select):\n- Widescreen: shows more of the scene; ON 2D 4:3 keeps menus and text in their 4:3 shape.\n- Upscaling at 1.5x or 2x for sharper edges and text (slower).\n- FPS counter, 4x screenshots, Random encounters on or off, Music on or off, Soft reset.\n- Debug switches for testing: Invincible party, Enemies at 1 HP, Skip movies and more.\n\nThis is a test build. Only the start of the game has been played; known problems are listed with each release.\n\nNeeds libshacccg.suprx extracted once (as for other vitaGL ports).",
+    "aids": [
+      "zilla416"
+    ],
+    "cid": "ports",
+    "sids": [
+      "rpg"
+    ],
+    "v": "r54",
+    "vd": "2026-12-27",
+    "req": "- HENkaku (or similar) with \"Enable Unsafe Homebrew\" turned on.\n- libshacccg.suprx extracted once on your Vita (the shader compiler).\n- Your own Nocturne (USA) disc image, renamed disc.iso, in ux0:data/smt3.\n- Two folders made from your own disc with the included script (needs Python 3.8+ and ffmpeg on a PC): at3 (music) and movies. Put them in ux0:data/smt3 too.\n- Free space on ux0: about the size of your disc image plus the converted music and movies (several GB).\n- No game files are included in the VPK.",
+    "sz": 7949927,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/zilla416/SMT3-port-releases/releases/download/r54/smt3_rp54.vpk",
+        "sz": 7949927,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/smt3psvita/smt3.zip",
+        "sz": 2469606195,
+        "xp": "ux0:data/",
+        "ips": [
+          "smt3"
+        ]
+      }
+    ],
+    "ic": "https://archive.org/download/nocturne_icon/nocturne_icon.png",
+    "ss": [
+      "https://archive.org/download/nocturne_title/nocturne_title.png"
+    ],
+    "sn": "GitHub",
+    "su": "https://github.com/zilla416/SMT3-port-releases",
+    "rp": "https://github.com/zilla416/SMT3-port-releases/releases",
+    "ua": "2026-12-19T05:33"
+  },
+  {
+    "id": "noboru",
+    "tid": "NOBOR0001",
+    "n": "Noboru",
+    "d": "Manga/Comic reader for PSVITA.",
+    "ld": "A Manga/Comic reader app for PSVITA with both online and offline modes support.",
+    "aids": [
+      "creckeryop"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "ebook-reader"
+    ],
+    "v": "0.921",
+    "vd": "2026-12-27",
+    "req": "Not specified",
+    "sz": 21484324,
+    "st": "Legacy",
+    "ic": "https://archive.org/download/psvitaalive-noboru/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-noboru/shot_01.png",
+      "https://archive.org/download/psvitaalive-noboru/shot_02.png",
+      "https://archive.org/download/psvitaalive-noboru/shot_03.png",
+      "https://archive.org/download/psvitaalive-noboru/shot_04.png",
+      "https://archive.org/download/psvitaalive-noboru/shot_05.png"
+    ],
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Creckeryop/NOBORU/releases/download/0.921/Noboru.vpk",
+        "rec": true
+      },
+      {
+        "t": "Official Website",
+        "n": "Release Page",
+        "u": "https://github.com/Creckeryop/NOBORU/releases"
+      },
+      {
+        "t": "Official Website",
+        "n": "Release Page",
+        "u": "https://github.com/Creckeryop/NOBORU/releases/tag/0.911"
+      },
+      {
+        "t": "Repository",
+        "n": "Repositorio",
+        "u": "https://github.com/Creckeryop/NOBORU"
+      }
+    ],
+    "sn": "VitaHomebrewDB",
+    "si": "534",
+    "su": "https://github.com/Creckeryop/NOBORU",
+    "rp": "https://github.com/Creckeryop/NOBORU/releases",
+    "ua": "2026-08-13T15:34:48.486794+00:00"
+  },
+  {
+    "id": "vitaforge",
+    "tid": "VITAFORGE",
+    "n": "VitaForge",
+    "d": "Homebrew catalog browser, installer and plugin manager for PS Vita.",
+    "ld": "VitaForge is a native PS Vita application written in Rust with egui, SDL2 and vitaGL. It lets users discover and install homebrew, manage installed applications and updates, and manage taiHEN plugins. It includes search and filters, cached artwork, requirement alerts, installation progress, themes, multilingual navigation, and self-updates. The project is open source under GPL-3.0.",
+    "aids": [
+      "josephinoo"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "homebrew-store"
+    ],
+    "v": "0.1.22",
+    "vd": "2026-12-27",
+    "req": "Homebrew-enabled PS Vita. No libshacccg.suprx required (precompiled shaders).",
+    "sz": 9646081,
+    "st": "Legacy",
+    "ic": "https://archive.org/download/psvitaalive-vitaforge/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-vitaforge/icon0.png"
+    ],
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/josephinoo/vitaForge/releases/download/v0.1.22/vitaforge.vpk",
+        "rec": true
+      },
+      {
+        "t": "Official Website",
+        "n": "Release Page",
+        "u": "https://github.com/josephinoo/vitaForge/releases"
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub Repository",
+        "u": "https://github.com/josephinoo/vitaForge"
+      },
+      {
+        "t": "Official Website",
+        "n": "Official Website",
+        "u": "https://vitaforge.josephinoo.dev"
+      },
+      {
+        "t": "Issues",
+        "n": "Report an Issue",
+        "u": "https://github.com/josephinoo/vitaForge/issues"
+      }
+    ],
+    "sn": "VitaHomebrewDB",
+    "si": "1451",
+    "su": "https://github.com/josephinoo/vitaForge",
+    "rp": "https://github.com/josephinoo/vitaForge/releases",
+    "ua": "2026-08-13T15:34:48.323857+00:00"
+  },
+  {
+    "id": "gamenexumvita",
+    "tid": "GNXV00001",
+    "n": "GameNexumVita",
+    "d": "An all-in-one suite and optional LiveArea replacement for the PS Vita, in the design of the GameNexum app.",
+    "ld": "An all-in-one suite and optional LiveArea replacement for the PS Vita, in the design of the GameNexum app.",
+    "aids": [
+      "paxrisen"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "updater"
+    ],
+    "req": "- PS Vita or PS TV with HENkaku / Ensō (taiHEN). Enable unsafe homebrew in the HENkaku settings.",
+    "st": "Archive",
+    "v": "1.4.4",
+    "vd": "2026-12-27",
+    "sz": 36839594,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gamenexumvita/1f095f8e521f60438c754f45a88302930420d48935bacd5cde0f23846ebd3251.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gamenexumvita/9f2fbbe923adf4447cc3768058caf6d0fe19116307a94208f05a4555b3e82aa4.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gamenexumvita/9b88d48bb0b3ad5f6d03ad60045b64ae573aeb88d67fc9c50c3ea01c115e37a2.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gamenexumvita/967d69ee8176e7299f6506af62a8884f0f2d27859d2768005680bb2962138400.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gamenexumvita/5c99e8ac5cff0aad542bf2f5b13ae98ca0bd1890f3ca44887da3eaca5227b1c9.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gamenexumvita/ff5bef0ad986cf56f2391b163a3f9db7e197156ba76587aee5a5ef4027bfc61f.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1492963439",
+    "su": "https://github.com/Paxrisen/GameNexumVita",
+    "rp": "https://github.com/Paxrisen/GameNexumVita/releases/tag/1.4.1",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Paxrisen/GameNexumVita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Paxrisen/GameNexumVita/releases/download/1.4.4/GameNexumVita_v1.4.4.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "khrevita",
     "tid": "KHRV00001",
     "n": "khReVita",
@@ -35,6 +236,211 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://github.com/Chimi6/khrevita/releases/download/v1.3.3/khrevita.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "kvita",
+    "tid": "KVIT00001",
+    "n": "KVita",
+    "d": "Cliente no oficial de Kick para PS Vita (homebrew): Con directos hasta 720p60 con decodificación por hardware, chat en vivo, favoritos, modo podcast, drops y predicciones.",
+    "ld": "Cliente **no oficial** de Kick para **PS Vita** (homebrew): directos hasta 720p60 con decodificación por hardware, chat en vivo, favoritos, modo podcast, drops y predicciones con tu cuenta.",
+    "aids": [
+      "daezepam"
+    ],
+    "cid": "media",
+    "sids": [
+      "video-player"
+    ],
+    "req": "- no data",
+    "st": "Archive",
+    "v": "1.3.0",
+    "vd": "2026-12-27",
+    "sz": 3393603,
+    "ic": "https://archive.org/download/psvitaalive-kvita/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-kvita/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1490219780",
+    "su": "https://github.com/Daezepam/KVita",
+    "rp": "https://github.com/Daezepam/KVita/releases/tag/v1.2.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Daezepam/KVita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Daezepam/KVita/releases/download/v1.3.0/KVita.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "mx-vs-atv-reflex-ps-vita",
+    "tid": "RXVW00001",
+    "n": "Reflex",
+    "d": "Full MX VS ATV Reflex port for PS Vita with replay saving and wifi transfer to PC.",
+    "ld": "A fan-made port of MX vs. ATV Reflex (2009) to the PlayStation Vita: the game's own riding through the OpenReflex core, drawn by a renderer written for the Vita, with the original menus.",
+    "aids": [
+      "jnavesnow"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- Fixes online play and adds first-person camera options. No game files are included: you need your own copy of MX vs. ATV Reflex for PC.\n- Updating from 1.16: install only the new reflex-vita.vpk over the old one. No data files changed. Everyone who plays together needs 1.17.\n- Installing for the first time: install the .vpk with VitaShell, run the data builder, then copy the folder reflex it makes to ux0:data/ on the Vita.\n- Not affiliated with or endorsed by THQ Nordic, Rainbow Studios or any rights holder. No game files are included. You need your own copy of the PC version, and data files made from it.\n- For online play, make a free app of type PUN at Photon (https://www.photonengine.com) and paste its App ID into the data builder. Everyone who plays together needs the same App ID and the same version. The Online page shows a code such as usw-12AB: it has to be equal on every Vita that wants to meet. It can also be put into ux0:data/reflex/appid.txt by hand.\n- Copy the finished folder reflex to ux0:data/ on the Vita.\n- Start the replay exporter and choose the folder with the data files. On the Vita, open Replays and press Triangle. Both have to be on the same network. Films go to Reflex Replays in Movies or Videos.",
+    "st": "Archive",
+    "v": "1.21",
+    "vd": "2026-12-27",
+    "sz": 11607925,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mx-vs-atv-reflex-ps-vita/6e3e66bdd549aceba5f8fc0e0ace9f32a5156bb8937ab0c26f482adceaf5c779.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mx-vs-atv-reflex-ps-vita/138c39bbc211b8659251d0e95689459fb4e68746271036eeffd5d3bb5dc5dd29.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mx-vs-atv-reflex-ps-vita/ed7ab04e802b66a1b1bcbf41712255e083a323e714794e43edb39b20b4273b99.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1512360457",
+    "su": "https://github.com/jnavesnow/MX-vs-ATV-Reflex-PS-Vita",
+    "rp": "https://github.com/jnavesnow/MX-vs-ATV-Reflex-PS-Vita/releases/tag/v1.17",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/jnavesnow/MX-vs-ATV-Reflex-PS-Vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/jnavesnow/MX-vs-ATV-Reflex-PS-Vita/releases/download/v1.21/reflex-vita.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "vitau2",
+    "tid": "NFSU2PORT",
+    "n": "VitaU2",
+    "d": "A PS Vita version of Need for Speed: Underground 2, made from the PC game you own.",
+    "ld": "A PS Vita version of Need for Speed: Underground 2, made from the PC game you own.",
+    "aids": [
+      "badgerfromhell"
+    ],
+    "cid": "ports",
+    "sids": [
+      "engine-port"
+    ],
+    "req": "- You need your own PC copy of Need for Speed Underground 2, patched to 1.2. No game files are included in this release.\n- A PS Vita or PS TV with HENkaku Enso, on any firmware. The guide at\n- \"Enable Unsafe Homebrew\" ticked in HENkaku Settings (Settings on the home\n- run it once on Wi-Fi; it works in stages, asks to be started again between\n- Space on the memory card (ux0:): about 3 GB. The game's files take about\n- 1.2 GB (ux0:data/nfsu2/) and the port's folder about 1.7 GB\n- (ux0:data/NFSU2PORT/), plus a few MB for the app, its saves and its log.\n- memory card shows on the PC as a drive. Copy the contents of the output",
+    "st": "Archive",
+    "v": "0.92.3",
+    "vd": "2026-12-27",
+    "sz": 7325661,
+    "ic": "https://archive.org/download/psvitaalive-vitau2-nfsu2port/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-vitau2-nfsu2port/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1506302543",
+    "su": "https://github.com/badgerfromhell/VitaU2",
+    "rp": "https://github.com/badgerfromhell/VitaU2/releases/tag/v0.91.4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/badgerfromhell/VitaU2"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/badgerfromhell/VitaU2/releases/download/v0.92.3/VitaU2-0.92.3.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "warband-vita",
+    "tid": "MBWB00001",
+    "n": "Mount & Blade: Warband",
+    "d": "Unofficial native PS Vita port of Mount & Blade: Warband, based on the original Android version (1.071). Calradia is calling...",
+    "ld": "Click the image to watch the release trailer on YouTube.",
+    "aids": [
+      "shadowkingpsv"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- kubridge by bythos14 (https://github.com/bythos14/kubridge/releases), v0.3.1_hotfix or newer.\n- Approximately 1.3 GB of free storage, with additional temporary space if installing from a ZIP archive.\n- The built-in installer prepares the game files directly on the Vita. No manual asset conversion on a PC is required.\n- Original game files are not included. PC, Steam and GOG game files are not supported.\n- This project does not distribute the original game executable, libraries or assets. You must\n- kubridge v0.1 by TheFloW does not work: it lacks kuKernelMemProtect, which the port needs.\n- Copy kubridge.skprx to ur0:tai/ and add its path under the KERNEL line that is already in\n- Your game files, from your own copy of Mount & Blade: Warband 1.071 for Android:\n- Free space on ux0: about 1.3 GB in total. If you copy the zip, it needs about 513 MB more\n- Set up kubridge and libshacccg.suprx first (see [What you need](#what-you-need)). After that, all\n- Start the game once. It creates the folder ux0:data/warband/install/ and shows\n- Copy your game files into ux0:data/warband/install/ with VitaShell (FTP or USB): the APK,",
+    "st": "Archive",
+    "v": "2.0.1",
+    "vd": "2026-12-27",
+    "sz": 8408102,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/warband-vita/67e15a1294fba4b64e9e2ef384f32744e1203a71a0be3566e267338b8dbe5464.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/warband-vita/296e185bec4955f68db77a218eea6de83468d9a92256a1c70a29e01f54418019.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/warband-vita/7b7c2b3bd156f3ed35487770fb13a72bc5afa4cfe6e1b54f9c04b7585b51eb0b.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/warband-vita/eabb220133d90ad331476700a2e37361bcd76bb993754c297f404eb6aaf3111e.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/warband-vita/6d14db0153a1d877bb68e0bdeaaa0574e14484c5989feb196cfd7d840ee0da11.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/warband-vita/e1139d2643a754eb69179a3418dec9d50323f0e8fc0698e08e0e4e27eb4268a2.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1492684064",
+    "su": "https://github.com/ShadowKingPSV/warband-vita",
+    "rp": "https://github.com/ShadowKingPSV/warband-vita/releases/tag/v1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/ShadowKingPSV/warband-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/ShadowKingPSV/warband-vita/releases/download/v2.0.1/warband.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "wolffsstore",
+    "tid": "WFFS00042",
+    "n": "Wolff's Store",
+    "d": "Official Wolff's Room client for PSVITA/PSTV.",
+    "ld": "on their existing feed to avoid showing installs without plugin advisories.",
+    "aids": [
+      "wolff"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "homebrew-store"
+    ],
+    "req": "- no data",
+    "st": "Archive",
+    "v": "1.3.36",
+    "vd": "2026-12-27",
+    "sz": 12169295,
+    "ic": "https://archive.org/download/psvitaalive-wolffsstore/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-wolffsstore/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1457798769",
+    "su": "https://github.com/WolffsRoom/WolffsStore",
+    "rp": "https://github.com/WolffsRoom/WolffsStore/releases/tag/v1.1.9",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/WolffsRoom/WolffsStore"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/WolffsRoom/WolffsStore/releases/download/v1.3.36/WolffsStore.vpk",
         "rec": true
       }
     ]
@@ -360,50 +766,6 @@
     ]
   },
   {
-    "id": "gamenexumvita",
-    "tid": "GNXV00001",
-    "n": "GameNexumVita",
-    "d": "An all-in-one suite and optional LiveArea replacement for the PS Vita, in the design of the GameNexum app.",
-    "ld": "An all-in-one suite and optional LiveArea replacement for the PS Vita, in the design of the GameNexum app.",
-    "aids": [
-      "paxrisen"
-    ],
-    "cid": "utilities",
-    "sids": [
-      "updater"
-    ],
-    "req": "- PS Vita or PS TV with HENkaku / Ensō (taiHEN). Enable unsafe homebrew in the HENkaku settings.",
-    "st": "Archive",
-    "v": "1.4.3",
-    "vd": "2026-12-26",
-    "sz": 36765021,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gamenexumvita/1f095f8e521f60438c754f45a88302930420d48935bacd5cde0f23846ebd3251.png",
-    "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gamenexumvita/9f2fbbe923adf4447cc3768058caf6d0fe19116307a94208f05a4555b3e82aa4.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gamenexumvita/9b88d48bb0b3ad5f6d03ad60045b64ae573aeb88d67fc9c50c3ea01c115e37a2.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gamenexumvita/967d69ee8176e7299f6506af62a8884f0f2d27859d2768005680bb2962138400.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gamenexumvita/5c99e8ac5cff0aad542bf2f5b13ae98ca0bd1890f3ca44887da3eaca5227b1c9.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gamenexumvita/ff5bef0ad986cf56f2391b163a3f9db7e197156ba76587aee5a5ef4027bfc61f.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1492963439",
-    "su": "https://github.com/Paxrisen/GameNexumVita",
-    "rp": "https://github.com/Paxrisen/GameNexumVita/releases/tag/1.4.1",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/Paxrisen/GameNexumVita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://github.com/Paxrisen/GameNexumVita/releases/download/1.4.3/GameNexumVita_v1.4.3.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
     "id": "infinity-blade-vita",
     "tid": "INFB00001",
     "n": "Infinity Blade",
@@ -552,47 +914,6 @@
     "ic": "https://archive.org/download/psvitaalive-marvel-vs.-capcom-2-dc/icon0.png",
     "ss": [
       "https://archive.org/download/psvitaalive-marvel-vs.-capcom-2-dc/shot0.png"
-    ]
-  },
-  {
-    "id": "mx-vs-atv-reflex-ps-vita",
-    "tid": "RXVW00001",
-    "n": "Reflex",
-    "d": "Full MX VS ATV Reflex port for PS Vita with replay saving and wifi transfer to PC.",
-    "ld": "A fan-made port of MX vs. ATV Reflex (2009) to the PlayStation Vita: the game's own riding through the OpenReflex core, drawn by a renderer written for the Vita, with the original menus.",
-    "aids": [
-      "jnavesnow"
-    ],
-    "cid": "ports",
-    "sids": [
-      "other"
-    ],
-    "req": "- Fixes online play and adds first-person camera options. No game files are included: you need your own copy of MX vs. ATV Reflex for PC.\n- Updating from 1.16: install only the new reflex-vita.vpk over the old one. No data files changed. Everyone who plays together needs 1.17.\n- Installing for the first time: install the .vpk with VitaShell, run the data builder, then copy the folder reflex it makes to ux0:data/ on the Vita.\n- Not affiliated with or endorsed by THQ Nordic, Rainbow Studios or any rights holder. No game files are included. You need your own copy of the PC version, and data files made from it.\n- For online play, make a free app of type PUN at Photon (https://www.photonengine.com) and paste its App ID into the data builder. Everyone who plays together needs the same App ID and the same version. The Online page shows a code such as usw-12AB: it has to be equal on every Vita that wants to meet. It can also be put into ux0:data/reflex/appid.txt by hand.\n- Copy the finished folder reflex to ux0:data/ on the Vita.\n- Start the replay exporter and choose the folder with the data files. On the Vita, open Replays and press Triangle. Both have to be on the same network. Films go to Reflex Replays in Movies or Videos.",
-    "st": "Archive",
-    "v": "1.17",
-    "vd": "2026-12-26",
-    "sz": 11594788,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mx-vs-atv-reflex-ps-vita/6e3e66bdd549aceba5f8fc0e0ace9f32a5156bb8937ab0c26f482adceaf5c779.png",
-    "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mx-vs-atv-reflex-ps-vita/138c39bbc211b8659251d0e95689459fb4e68746271036eeffd5d3bb5dc5dd29.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mx-vs-atv-reflex-ps-vita/ed7ab04e802b66a1b1bcbf41712255e083a323e714794e43edb39b20b4273b99.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1512360457",
-    "su": "https://github.com/jnavesnow/MX-vs-ATV-Reflex-PS-Vita",
-    "rp": "https://github.com/jnavesnow/MX-vs-ATV-Reflex-PS-Vita/releases/tag/v1.17",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/jnavesnow/MX-vs-ATV-Reflex-PS-Vita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://github.com/jnavesnow/MX-vs-ATV-Reflex-PS-Vita/releases/download/v1.17/reflex-vita.vpk",
-        "rec": true
-      }
     ]
   },
   {
@@ -1237,52 +1558,6 @@
         "rec": true
       }
     ]
-  },
-  {
-    "id": "shin-megami-tensei-iii-nocturne",
-    "tid": "SMT3PORT1",
-    "n": "Shin Megami Tensei III: Nocturne",
-    "d": "Native PS Vita port of Shin Megami Tensei III: Nocturne (USA), built from the game's decompiled code.",
-    "ld": "A native PS Vita port of Shin Megami Tensei III: Nocturne (USA). It does not run an emulator. The game's own code, rebuilt from the community decompilation, is compiled for the Vita and draws with the Vita's GPU.\n\nYou need your own disc image of Shin Megami Tensei III: Nocturne (USA), a plain .iso. Nothing from the game is included. Put it in ux0:data/smt3 as disc.iso, together with the movies folder made from the same disc with tools/player_data.py (see the README on the releases page). The game makes its other folders, including the memory card, by itself.\n\nPort extras (hold L + R and press Select):\n- Widescreen: shows more of the scene; ON 2D 4:3 keeps menus and text in their 4:3 shape.\n- Upscaling at 1.5x or 2x for sharper edges and text (slower).\n- FPS counter, 4x screenshots, Random encounters on or off, Music on or off, Soft reset.\n- Debug switches for testing: Invincible party, Enemies at 1 HP, Skip movies and more.\n\nThis is a test build. Only the start of the game has been played; known problems are listed with each release.\n\nNeeds libshacccg.suprx extracted once (as for other vitaGL ports).",
-    "aids": [
-      "zilla416"
-    ],
-    "cid": "ports",
-    "sids": [
-      "rpg"
-    ],
-    "v": "r53",
-    "vd": "2026-12-25",
-    "req": "- HENkaku (or similar) with \"Enable Unsafe Homebrew\" turned on.\n- libshacccg.suprx extracted once on your Vita (the shader compiler).\n- Your own Nocturne (USA) disc image, renamed disc.iso, in ux0:data/smt3.\n- Two folders made from your own disc with the included script (needs Python 3.8+ and ffmpeg on a PC): at3 (music) and movies. Put them in ux0:data/smt3 too.\n- Free space on ux0: about the size of your disc image plus the converted music and movies (several GB).\n- No game files are included in the VPK.",
-    "sz": 8677176,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://github.com/zilla416/SMT3-port-releases/releases/download/rp53/smt3_rp53.vpk",
-        "sz": 8677176,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/smt3psvita/smt3.zip",
-        "sz": 2469606195,
-        "xp": "ux0:data/",
-        "ips": [
-          "smt3"
-        ]
-      }
-    ],
-    "ic": "https://archive.org/download/nocturne_icon/nocturne_icon.png",
-    "ss": [
-      "https://archive.org/download/nocturne_title/nocturne_title.png"
-    ],
-    "sn": "GitHub",
-    "su": "https://github.com/zilla416/SMT3-port-releases",
-    "rp": "https://github.com/zilla416/SMT3-port-releases/releases",
-    "ua": "2026-12-19T05:33"
   },
   {
     "id": "modernflow",
@@ -2231,90 +2506,6 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-vitatube/vitatube%20v2.5.0.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
-    "id": "warband-vita",
-    "tid": "MBWB00001",
-    "n": "Mount & Blade: Warband",
-    "d": "Unofficial native PS Vita port of Mount & Blade: Warband, based on the original Android version (1.071). Calradia is calling...",
-    "ld": "Click the image to watch the release trailer on YouTube.",
-    "aids": [
-      "shadowkingpsv"
-    ],
-    "cid": "ports",
-    "sids": [
-      "other"
-    ],
-    "req": "- kubridge by bythos14 (https://github.com/bythos14/kubridge/releases), v0.3.1_hotfix or newer.\n- Approximately 1.3 GB of free storage, with additional temporary space if installing from a ZIP archive.\n- The built-in installer prepares the game files directly on the Vita. No manual asset conversion on a PC is required.\n- Original game files are not included. PC, Steam and GOG game files are not supported.\n- This project does not distribute the original game executable, libraries or assets. You must\n- kubridge v0.1 by TheFloW does not work: it lacks kuKernelMemProtect, which the port needs.\n- Copy kubridge.skprx to ur0:tai/ and add its path under the KERNEL line that is already in\n- Your game files, from your own copy of Mount & Blade: Warband 1.071 for Android:\n- Free space on ux0: about 1.3 GB in total. If you copy the zip, it needs about 513 MB more\n- Set up kubridge and libshacccg.suprx first (see [What you need](#what-you-need)). After that, all\n- Start the game once. It creates the folder ux0:data/warband/install/ and shows\n- Copy your game files into ux0:data/warband/install/ with VitaShell (FTP or USB): the APK,",
-    "st": "Archive",
-    "v": "2.0",
-    "vd": "2026-12-25",
-    "sz": 8229563,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/warband-vita/67e15a1294fba4b64e9e2ef384f32744e1203a71a0be3566e267338b8dbe5464.png",
-    "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/warband-vita/296e185bec4955f68db77a218eea6de83468d9a92256a1c70a29e01f54418019.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/warband-vita/7b7c2b3bd156f3ed35487770fb13a72bc5afa4cfe6e1b54f9c04b7585b51eb0b.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/warband-vita/eabb220133d90ad331476700a2e37361bcd76bb993754c297f404eb6aaf3111e.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/warband-vita/6d14db0153a1d877bb68e0bdeaaa0574e14484c5989feb196cfd7d840ee0da11.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/warband-vita/e1139d2643a754eb69179a3418dec9d50323f0e8fc0698e08e0e4e27eb4268a2.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1492684064",
-    "su": "https://github.com/ShadowKingPSV/warband-vita",
-    "rp": "https://github.com/ShadowKingPSV/warband-vita/releases/tag/v1.0",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/ShadowKingPSV/warband-vita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://github.com/ShadowKingPSV/warband-vita/releases/download/v2.0/warband.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
-    "id": "wolffsstore",
-    "tid": "WFFS00042",
-    "n": "Wolff's Store",
-    "d": "Official Wolff's Room client for PSVITA/PSTV.",
-    "ld": "on their existing feed to avoid showing installs without plugin advisories.",
-    "aids": [
-      "wolff"
-    ],
-    "cid": "utilities",
-    "sids": [
-      "homebrew-store"
-    ],
-    "req": "- no data",
-    "st": "Archive",
-    "v": "1.3.34",
-    "vd": "2026-12-25",
-    "sz": 12169934,
-    "ic": "https://archive.org/download/psvitaalive-wolffsstore/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-wolffsstore/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1457798769",
-    "su": "https://github.com/WolffsRoom/WolffsStore",
-    "rp": "https://github.com/WolffsRoom/WolffsStore/releases/tag/v1.1.9",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/WolffsRoom/WolffsStore"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-wolffsstore/wolffsstore%20v1.3.34.vpk",
         "rec": true
       }
     ]
@@ -4201,62 +4392,6 @@
     ]
   },
   {
-    "id": "vitaforge",
-    "tid": "VITAFORGE",
-    "n": "VitaForge",
-    "d": "Homebrew catalog browser, installer and plugin manager for PS Vita.",
-    "ld": "VitaForge is a native PS Vita application written in Rust with egui, SDL2 and vitaGL. It lets users discover and install homebrew, manage installed applications and updates, and manage taiHEN plugins. It includes search and filters, cached artwork, requirement alerts, installation progress, themes, multilingual navigation, and self-updates. The project is open source under GPL-3.0.",
-    "aids": [
-      "josephinoo"
-    ],
-    "cid": "utilities",
-    "sids": [
-      "homebrew-store"
-    ],
-    "v": "0.1.21",
-    "vd": "2026-12-22",
-    "req": "Homebrew-enabled PS Vita. No libshacccg.suprx required (precompiled shaders).",
-    "sz": 8170365,
-    "st": "Legacy",
-    "ic": "https://archive.org/download/psvitaalive-vitaforge/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-vitaforge/icon0.png"
-    ],
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-vitaforge/vitaforge%20v0.1.21.vpk",
-        "rec": true
-      },
-      {
-        "t": "Official Website",
-        "n": "Release Page",
-        "u": "https://github.com/josephinoo/vitaForge/releases"
-      },
-      {
-        "t": "Repository",
-        "n": "GitHub Repository",
-        "u": "https://github.com/josephinoo/vitaForge"
-      },
-      {
-        "t": "Official Website",
-        "n": "Official Website",
-        "u": "https://vitaforge.josephinoo.dev"
-      },
-      {
-        "t": "Issues",
-        "n": "Report an Issue",
-        "u": "https://github.com/josephinoo/vitaForge/issues"
-      }
-    ],
-    "sn": "VitaHomebrewDB",
-    "si": "1451",
-    "su": "https://github.com/josephinoo/vitaForge",
-    "rp": "https://github.com/josephinoo/vitaForge/releases",
-    "ua": "2026-08-13T15:34:48.323857+00:00"
-  },
-  {
     "id": "angry-birds-epic-vita",
     "tid": "EPIC00001",
     "n": "Angry Birds Epic",
@@ -5525,46 +5660,6 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-vita-return-to-launcher/vita-return-to-launcher%20v1.3.0.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
-    "id": "vitau2",
-    "tid": "NFSU2PORT",
-    "n": "VitaU2",
-    "d": "A PS Vita version of Need for Speed: Underground 2, made from the PC game you own.",
-    "ld": "A PS Vita version of Need for Speed: Underground 2, made from the PC game you own.",
-    "aids": [
-      "badgerfromhell"
-    ],
-    "cid": "ports",
-    "sids": [
-      "engine-port"
-    ],
-    "req": "- You need your own PC copy of Need for Speed Underground 2, patched to 1.2. No game files are included in this release.\n- A PS Vita or PS TV with HENkaku Enso, on any firmware. The guide at\n- \"Enable Unsafe Homebrew\" ticked in HENkaku Settings (Settings on the home\n- run it once on Wi-Fi; it works in stages, asks to be started again between\n- Space on the memory card (ux0:): about 3 GB. The game's files take about\n- 1.2 GB (ux0:data/nfsu2/) and the port's folder about 1.7 GB\n- (ux0:data/NFSU2PORT/), plus a few MB for the app, its saves and its log.\n- memory card shows on the PC as a drive. Copy the contents of the output",
-    "st": "Archive",
-    "v": "0.91.4-preview",
-    "vd": "2026-12-21",
-    "sz": 6500632,
-    "ic": "https://archive.org/download/psvitaalive-vitau2-nfsu2port/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-vitau2-nfsu2port/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1506302543",
-    "su": "https://github.com/badgerfromhell/VitaU2",
-    "rp": "https://github.com/badgerfromhell/VitaU2/releases/tag/v0.91.4",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/badgerfromhell/VitaU2"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-vitau2-nfsu2port/vitau2%20v0.91.4-preview.vpk",
         "rec": true
       }
     ]
@@ -10496,46 +10591,6 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-dqvi-vita-dqvin0001/dqvi-vita%20v1.0.0.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
-    "id": "kvita",
-    "tid": "KVIT00001",
-    "n": "KVita",
-    "d": "Cliente no oficial de Kick para PS Vita (homebrew): Con directos hasta 720p60 con decodificación por hardware, chat en vivo, favoritos, modo podcast, drops y predicciones.",
-    "ld": "Cliente **no oficial** de Kick para **PS Vita** (homebrew): directos hasta 720p60 con decodificación por hardware, chat en vivo, favoritos, modo podcast, drops y predicciones con tu cuenta.",
-    "aids": [
-      "daezepam"
-    ],
-    "cid": "media",
-    "sids": [
-      "video-player"
-    ],
-    "req": "- no data",
-    "st": "Archive",
-    "v": "1.2.0",
-    "vd": "2026-12-09",
-    "sz": 3370158,
-    "ic": "https://archive.org/download/psvitaalive-kvita/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-kvita/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1490219780",
-    "su": "https://github.com/Daezepam/KVita",
-    "rp": "https://github.com/Daezepam/KVita/releases/tag/v1.2.0",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/Daezepam/KVita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-kvita/kvita%20v1.2.0.vpk",
         "rec": true
       }
     ]
@@ -53499,61 +53554,6 @@
     "su": "https://github.com/Rinnegatamante/prototype-vita",
     "rp": "",
     "ua": "2026-08-13T15:34:48.486031+00:00"
-  },
-  {
-    "id": "noboru",
-    "tid": "NOBOR0001",
-    "n": "Noboru",
-    "d": "Manga/Comic reader for PSVITA.",
-    "ld": "A Manga/Comic reader app for PSVITA with both online and offline modes support.",
-    "aids": [
-      "creckeryop"
-    ],
-    "cid": "utilities",
-    "sids": [
-      "ebook-reader"
-    ],
-    "v": "v.0.911",
-    "vd": "2023-07-09",
-    "req": "Not specified",
-    "sz": 10066973,
-    "st": "Legacy",
-    "ic": "https://archive.org/download/psvitaalive-noboru/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-noboru/shot_01.png",
-      "https://archive.org/download/psvitaalive-noboru/shot_02.png",
-      "https://archive.org/download/psvitaalive-noboru/shot_03.png",
-      "https://archive.org/download/psvitaalive-noboru/shot_04.png",
-      "https://archive.org/download/psvitaalive-noboru/shot_05.png"
-    ],
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-noboru/noboru.vpk",
-        "rec": true
-      },
-      {
-        "t": "Official Website",
-        "n": "Release Page",
-        "u": "https://github.com/Creckeryop/NOBORU/releases"
-      },
-      {
-        "t": "Official Website",
-        "n": "Release Page",
-        "u": "https://github.com/Creckeryop/NOBORU/releases/tag/0.911"
-      },
-      {
-        "t": "Repository",
-        "n": "Repositorio",
-        "u": "https://github.com/Creckeryop/NOBORU"
-      }
-    ],
-    "sn": "VitaHomebrewDB",
-    "si": "534",
-    "su": "https://github.com/Creckeryop/NOBORU",
-    "rp": "https://github.com/Creckeryop/NOBORU/releases",
-    "ua": "2026-08-13T15:34:48.486794+00:00"
   },
   {
     "id": "superfluous-returnz-vita",
