@@ -459,14 +459,6 @@
   },
   "deferred": [
     {
-      "app_id": "vitatrophy",
-      "version": "0.3.0",
-      "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
-      "queued_at": "2026-12-15T17:26:02+00:00",
-      "last_deferred_at": "2026-12-27T19:16:23+00:00",
-      "last_status": "WAITING_SOURCE"
-    },
-    {
       "app_id": "vitaforge",
       "version": "0.1.22",
       "source_url": "https://github.com/josephinoo/vitaForge/releases/download/v0.1.22/vitaforge.vpk",
@@ -475,12 +467,12 @@
       "last_status": "VERIFYING"
     },
     {
-      "app_id": "infinity-blade-vita",
-      "version": "1.03",
-      "source_url": "https://github.com/samicocm12/infinity-blade-vita/releases/download/v1.03/InfinityBlade.vpk",
-      "queued_at": "2026-12-27T00:09:22+00:00",
-      "last_deferred_at": "2026-12-27T19:20:16+00:00",
-      "last_status": "VERIFYING"
+      "app_id": "vitatrophy",
+      "version": "0.3.0",
+      "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
+      "queued_at": "2026-12-15T17:26:02+00:00",
+      "last_deferred_at": "2026-12-27T19:51:31+00:00",
+      "last_status": "WAITING_SOURCE"
     }
   ]
 }
