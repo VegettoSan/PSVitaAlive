@@ -73,7 +73,8 @@
       "sha256": "4cc731b298fd0975267613a0235bcc4d5a29af5d531389fd3fcc57397c988861",
       "md5": "64818b29c80f9e98d56756b61e6a4234",
       "reconcile_checks": 0,
-      "retry_uploads": 0
+      "retry_uploads": 0,
+      "last_checked_at": "2026-12-27T13:18:22+00:00"
     }
   },
   "superseded": {
@@ -477,16 +478,64 @@
       "version": "1.03",
       "source_url": "https://github.com/samicocm12/infinity-blade-vita/releases/download/v1.03/InfinityBlade.vpk",
       "queued_at": "2026-12-27T00:09:22+00:00",
-      "last_deferred_at": "2026-12-27T05:46:32+00:00",
-      "last_status": "VERIFYING"
+      "last_deferred_at": "2026-12-27T13:18:22+00:00",
+      "last_status": "BATCH_INTERRUPTED"
     },
     {
       "app_id": "vitatrophy",
       "version": "0.3.0",
       "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
       "queued_at": "2026-12-15T17:26:02+00:00",
-      "last_deferred_at": "2026-12-27T07:11:12+00:00",
-      "last_status": "WAITING_SOURCE"
+      "last_deferred_at": "2026-12-27T13:18:22+00:00",
+      "last_status": "BATCH_INTERRUPTED"
+    },
+    {
+      "app_id": "vitaforge",
+      "version": "0.1.22",
+      "source_url": "https://github.com/josephinoo/vitaForge/releases/download/v0.1.22/vitaforge.vpk",
+      "queued_at": "2026-12-27T13:18:22+00:00",
+      "last_deferred_at": "2026-12-27T13:18:22+00:00",
+      "last_status": "UPLOAD_RESULT_UNCERTAIN"
+    },
+    {
+      "app_id": "wolffsstore",
+      "version": "1.3.36",
+      "source_url": "https://github.com/WolffsRoom/WolffsStore/releases/download/v1.3.36/WolffsStore.vpk",
+      "queued_at": "2026-12-27T13:18:22+00:00",
+      "last_deferred_at": "2026-12-27T13:18:22+00:00",
+      "last_status": "BATCH_INTERRUPTED"
+    },
+    {
+      "app_id": "noboru",
+      "version": "0.921",
+      "source_url": "https://github.com/Creckeryop/NOBORU/releases/download/0.921/Noboru.vpk",
+      "queued_at": "2026-12-27T13:18:22+00:00",
+      "last_deferred_at": "2026-12-27T13:18:22+00:00",
+      "last_status": "BATCH_INTERRUPTED"
+    },
+    {
+      "app_id": "shin-megami-tensei-iv",
+      "version": "00.34",
+      "source_url": "https://github.com/zilla416/SMT4-port-releases/releases/download/00.34/smt4_iv_00.34.vpk",
+      "queued_at": "2026-12-27T13:18:22+00:00",
+      "last_deferred_at": "2026-12-27T13:18:22+00:00",
+      "last_status": "BATCH_INTERRUPTED"
+    },
+    {
+      "app_id": "shin-megami-tensei-digital-devil-saga-1",
+      "version": "r423",
+      "source_url": "https://github.com/zilla416/DDS-port-releases/releases/download/rp423/dds1_rp423.vpk",
+      "queued_at": "2026-12-27T13:18:22+00:00",
+      "last_deferred_at": "2026-12-27T13:18:22+00:00",
+      "last_status": "BATCH_INTERRUPTED"
+    },
+    {
+      "app_id": "fear-and-hunger",
+      "version": "0.8.5",
+      "source_url": "https://github.com/sweetpalma/fear-and-hunger-vita/releases/download/v0.8.5/funger.vpk",
+      "queued_at": "2026-12-27T13:18:22+00:00",
+      "last_deferred_at": "2026-12-27T13:18:22+00:00",
+      "last_status": "BATCH_INTERRUPTED"
     }
   ]
 }
