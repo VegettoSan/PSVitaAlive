@@ -13,17 +13,17 @@
     "rpg",
     "fighting"
   ],
-  "v": "1.02",
-  "vd": "2026-12-22",
+  "v": "1.03",
+  "vd": "2026-12-26",
   "req": "- A modified PS Vita (HENkaku / Enso)\n- kubridge.skprx in ur0:tai/, with its line under *KERNEL in ur0:tai/config.txt\n- libshacccg.suprx in ur0:data/ (extract it with ShaRKBR33D)\n- Your own copy of the Android \"Dev Build\" 1.0.12 APK (com.chair.infinityblade.dev). Other versions will not work\n- A Windows PC to convert the game files (see GitHub), then copy the ib1 folder to ux0:data/\n- About 1.5 GB free on ux0:",
-  "sz": 2417438,
+  "sz": 2434686,
   "st": "Verified",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-infinity-blade-vita-infb00001/infinity-blade-vita%20v1.02.vpk",
-      "sz": 2417438,
+      "u": "https://github.com/samicocm12/infinity-blade-vita/releases/download/v1.03/InfinityBlade.vpk",
+      "sz": 2434686,
       "rec": true
     },
     {
