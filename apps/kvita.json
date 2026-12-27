@@ -13,9 +13,9 @@
   ],
   "req": "- no data",
   "st": "Archive",
-  "v": "1.2.0",
-  "vd": "2026-12-09",
-  "sz": 3370158,
+  "v": "1.3.0",
+  "vd": "2026-12-27",
+  "sz": 3393603,
   "ic": "https://archive.org/download/psvitaalive-kvita/icon0.png",
   "ss": [
     "https://archive.org/download/psvitaalive-kvita/shot_01.png"
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-kvita/kvita%20v1.2.0.vpk",
+      "u": "https://github.com/Daezepam/KVita/releases/download/v1.3.0/KVita.vpk",
       "rec": true
     }
   ]
