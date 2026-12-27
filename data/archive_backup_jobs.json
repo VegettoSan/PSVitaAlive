@@ -75,6 +75,20 @@
       "reconcile_checks": 0,
       "retry_uploads": 0,
       "last_checked_at": "2026-12-27T13:18:22+00:00"
+    },
+    "noboru": {
+      "version": "0.921",
+      "source_url": "https://github.com/Creckeryop/NOBORU/releases/download/0.921/Noboru.vpk",
+      "archive_identifier": "psvitaalive-noboru",
+      "filename": "noboru v0.921.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-27T14:01:02+00:00",
+      "size_bytes": 21484324,
+      "title_id": "NOBOR0001",
+      "sha256": "52ddd225dd3d42ff41980a4c7cffb8a03dd76f7353fa9d6813bb55c1a1a29143",
+      "md5": "af6f82d7e72f148fa59f5dac7c3a0709",
+      "reconcile_checks": 0,
+      "retry_uploads": 0
     }
   },
   "superseded": {
@@ -488,14 +502,6 @@
       "queued_at": "2026-12-27T13:18:22+00:00",
       "last_deferred_at": "2026-12-27T13:18:22+00:00",
       "last_status": "UPLOAD_RESULT_UNCERTAIN"
-    },
-    {
-      "app_id": "wolffsstore",
-      "version": "1.3.36",
-      "source_url": "https://github.com/WolffsRoom/WolffsStore/releases/download/v1.3.36/WolffsStore.vpk",
-      "queued_at": "2026-12-27T13:18:22+00:00",
-      "last_deferred_at": "2026-12-27T13:18:22+00:00",
-      "last_status": "BATCH_INTERRUPTED"
     },
     {
       "app_id": "noboru",
