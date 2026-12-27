@@ -60,6 +60,20 @@
       "last_checked_at": "2026-12-27T05:46:32+00:00",
       "recovery_status": "VERIFYING",
       "recovery_detail": "Archive.org VPK public download unavailable"
+    },
+    "vitau2": {
+      "version": "0.92.3",
+      "source_url": "https://github.com/badgerfromhell/VitaU2/releases/download/v0.92.3/VitaU2-0.92.3.vpk",
+      "archive_identifier": "psvitaalive-vitau2-nfsu2port",
+      "filename": "vitau2 v0.92.3.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-27T13:16:06+00:00",
+      "size_bytes": 7325661,
+      "title_id": "NFSU2PORT",
+      "sha256": "f5ca34750a25b01d23b021123214b8624a0d9350f36498e51359631e5cb835c6",
+      "md5": "90ed8a877e54f0dac887356b2300cf13",
+      "reconcile_checks": 0,
+      "retry_uploads": 0
     }
   },
   "superseded": {
