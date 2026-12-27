@@ -60,6 +60,18 @@
         "sha256": "5f5cc951d683de1ff2abf616a1177412759136ddbfb7fd31f28958acbcb71f54"
       },
       "created_at": "2026-12-27T05:49:46+00:00"
+    },
+    "de742072782acc123c3e0b3ab74c0778f0f4eb898d85e731e50bcf9f9d7518df": {
+      "app_id": "turbo-green-vita",
+      "identifier": "psvitaalive-turbo-green-vita",
+      "filename": "media_a81bdefee57e03c10f009d12d9dc3c4f502ebe9d9f5342cafdfbeaf0cbf5762c.png",
+      "source_url": "https://raw.githubusercontent.com/PoissMi/turbo-green-vita/f3f9827dd9f8a836835ac60ed20f69b8e3020d8d/static/sce_sys/livearea/contents/bg0.png",
+      "info": {
+        "size": 13690,
+        "md5": "7c3ac32ef82c25770839cc3cfee7f617",
+        "sha256": "a81bdefee57e03c10f009d12d9dc3c4f502ebe9d9f5342cafdfbeaf0cbf5762c"
+      },
+      "created_at": "2026-12-27T05:49:56+00:00"
     }
   },
   "completed": {
