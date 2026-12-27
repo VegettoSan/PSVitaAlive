@@ -1,0 +1,33 @@
+{
+  "app_id": "marvel-vs-capcom-2-dc-port",
+  "identifier": "psvitaalive-marvel-vs.-capcom-2-dc",
+  "source_url": "https://github.com/zSamyMan/mvc2-vita/releases/download/v1.0.2/mvc2dc.vpk",
+  "files": {
+    "marvel-vs-capcom-2-dc-port v1.0.2.vpk": {
+      "size": 10729562,
+      "md5": "21ae76315a77c18d55156b5d30ee30de",
+      "sha256": "c7158fa7249d6fd52f886b9f98d13d5876359b641112773b1bc61d4e6aa2f296"
+    }
+  },
+  "media": {},
+  "attempted": [
+    "marvel-vs-capcom-2-dc-port v1.0.2.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-27T00:11:35+00:00",
+  "existing_item": true,
+  "source_spec": {
+    "automatic": true,
+    "title_id": "MVC200002",
+    "name": "Marvel vs. Capcom 2 (DC Port)",
+    "search_title": "Marvel vs. Capcom 2 (DC Port)",
+    "version": "1.0.2",
+    "repo": "zSamyMan/mvc2-vita",
+    "tag": "v1.0.2",
+    "asset": "mvc2dc.vpk",
+    "url": "https://github.com/zSamyMan/mvc2-vita/releases/download/v1.0.2/mvc2dc.vpk",
+    "size": 10729562,
+    "sha256": "c7158fa7249d6fd52f886b9f98d13d5876359b641112773b1bc61d4e6aa2f296",
+    "creator": "Samir Herculano"
+  }
+}
