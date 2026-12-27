@@ -55,11 +55,11 @@
       "title_id": "INFB00001",
       "sha256": "89c6c98a3a7f4f6e7d223f07fe6950aac5a6dd05943ac112f2edfcc49f7c2faa",
       "md5": "803989eaaee68208d8d8338021f7045b",
-      "reconcile_checks": 2,
+      "reconcile_checks": 3,
       "retry_uploads": 0,
-      "last_checked_at": "2026-12-27T14:04:59+00:00",
-      "recovery_status": "VERIFYING",
-      "recovery_detail": "Archive.org VPK public download unavailable"
+      "last_checked_at": "2026-12-27T19:20:16+00:00",
+      "recovery_status": "RETRY_READY",
+      "recovery_detail": "Manifest and public URL still absent after spaced checks; identical source bytes may be retried in a later upload slot"
     },
     "vitaforge": {
       "version": "0.1.22",
@@ -476,22 +476,6 @@
   },
   "deferred": [
     {
-      "app_id": "noboru",
-      "version": "0.921",
-      "source_url": "https://github.com/Creckeryop/NOBORU/releases/download/0.921/Noboru.vpk",
-      "queued_at": "2026-12-27T13:18:22+00:00",
-      "last_deferred_at": "2026-12-27T14:02:37+00:00",
-      "last_status": "VERIFYING"
-    },
-    {
-      "app_id": "infinity-blade-vita",
-      "version": "1.03",
-      "source_url": "https://github.com/samicocm12/infinity-blade-vita/releases/download/v1.03/InfinityBlade.vpk",
-      "queued_at": "2026-12-27T00:09:22+00:00",
-      "last_deferred_at": "2026-12-27T14:04:59+00:00",
-      "last_status": "VERIFYING"
-    },
-    {
       "app_id": "vitatrophy",
       "version": "0.3.0",
       "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
@@ -505,6 +489,14 @@
       "source_url": "https://github.com/josephinoo/vitaForge/releases/download/v0.1.22/vitaforge.vpk",
       "queued_at": "2026-12-27T13:18:22+00:00",
       "last_deferred_at": "2026-12-27T19:18:10+00:00",
+      "last_status": "VERIFYING"
+    },
+    {
+      "app_id": "infinity-blade-vita",
+      "version": "1.03",
+      "source_url": "https://github.com/samicocm12/infinity-blade-vita/releases/download/v1.03/InfinityBlade.vpk",
+      "queued_at": "2026-12-27T00:09:22+00:00",
+      "last_deferred_at": "2026-12-27T19:20:16+00:00",
       "last_status": "VERIFYING"
     }
   ]
