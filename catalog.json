@@ -1137,7 +1137,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Dexlei/VitaTwitch/releases/download/v1.41/VitaTwitch-1.41.vpk",
+        "u": "https://archive.org/download/psvitaalive-vitatwitch/vitatwitch%20v1.41.vpk",
         "rec": true
       },
       {
@@ -1523,7 +1523,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/dtwnkhung/chaos-legion-vita-port/releases/download/v1.2.4/ChaosLegion_CHLG00002.vpk",
+        "u": "https://archive.org/download/psvitaalive-chaos-legion-vita-port/chaos-legion-vita-port%20v1.2.4.vpk",
         "rec": true
       }
     ]
@@ -1688,7 +1688,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/xesf/manhunt-releases/releases/download/v0.15.0/manhunt-v0.15.0-vita.vpk",
+        "u": "https://archive.org/download/manhunt-1-2-ps-vita-port/manhunt%20v0.15.0.vpk",
         "sz": 2151650,
         "rec": true
       },
