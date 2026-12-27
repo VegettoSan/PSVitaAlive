@@ -44,23 +44,6 @@
       "retry_uploads": 0,
       "last_checked_at": "2026-12-21T15:18:19+00:00"
     },
-    "infinity-blade-vita": {
-      "version": "1.03",
-      "source_url": "https://github.com/samicocm12/infinity-blade-vita/releases/download/v1.03/InfinityBlade.vpk",
-      "archive_identifier": "psvitaalive-infinity-blade-vita-infb00001",
-      "filename": "infinity-blade-vita v1.03.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-27T00:09:15+00:00",
-      "size_bytes": 2434686,
-      "title_id": "INFB00001",
-      "sha256": "89c6c98a3a7f4f6e7d223f07fe6950aac5a6dd05943ac112f2edfcc49f7c2faa",
-      "md5": "803989eaaee68208d8d8338021f7045b",
-      "reconcile_checks": 0,
-      "retry_uploads": 1,
-      "last_checked_at": "2026-12-27T19:50:03+00:00",
-      "recovery_status": "VERIFYING",
-      "recovery_detail": "Identical checkpoint bytes re-uploaded after spaced absence checks"
-    },
     "vitaforge": {
       "version": "0.1.22",
       "source_url": "https://github.com/josephinoo/vitaForge/releases/download/v0.1.22/vitaforge.vpk",
