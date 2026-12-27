@@ -66,6 +66,46 @@
     "ua": "2026-08-13T15:34:48.355426+00:00"
   },
   {
+    "id": "brewstorevita",
+    "tid": "BREWSVITA",
+    "n": "BrewStore",
+    "d": "A homebrew store front-end for the PlayStation Vita that browses the Brewology catalog directly on the console.",
+    "ld": "A homebrew store front-end for the PlayStation Vita that browses the Brewology catalog directly on the console.",
+    "aids": [
+      "theherogac"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "homebrew-store"
+    ],
+    "req": "- no data",
+    "st": "Archive",
+    "v": "1.10",
+    "vd": "2026-12-26",
+    "sz": 5865452,
+    "ic": "https://archive.org/download/psvitaalive-brewstorevita/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-brewstorevita/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1478153895",
+    "su": "https://github.com/theheroGAC/BrewStoreVita",
+    "rp": "https://github.com/theheroGAC/BrewStoreVita/releases/tag/1.02",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/theheroGAC/BrewStoreVita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/theheroGAC/BrewStoreVita/releases/download/1.10/BrewStoreVita.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "couch-commander",
     "tid": "CCMD00001",
     "n": "Couch Commander",
@@ -238,6 +278,112 @@
     ]
   },
   {
+    "id": "gamenexumvita",
+    "tid": "GNXV00001",
+    "n": "GameNexumVita",
+    "d": "An all-in-one suite and optional LiveArea replacement for the PS Vita, in the design of the GameNexum app.",
+    "ld": "An all-in-one suite and optional LiveArea replacement for the PS Vita, in the design of the GameNexum app.",
+    "aids": [
+      "paxrisen"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "updater"
+    ],
+    "req": "- PS Vita or PS TV with HENkaku / Ensō (taiHEN). Enable unsafe homebrew in the HENkaku settings.",
+    "st": "Archive",
+    "v": "1.4.3",
+    "vd": "2026-12-26",
+    "sz": 36765021,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gamenexumvita/1f095f8e521f60438c754f45a88302930420d48935bacd5cde0f23846ebd3251.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gamenexumvita/9f2fbbe923adf4447cc3768058caf6d0fe19116307a94208f05a4555b3e82aa4.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gamenexumvita/9b88d48bb0b3ad5f6d03ad60045b64ae573aeb88d67fc9c50c3ea01c115e37a2.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gamenexumvita/967d69ee8176e7299f6506af62a8884f0f2d27859d2768005680bb2962138400.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gamenexumvita/5c99e8ac5cff0aad542bf2f5b13ae98ca0bd1890f3ca44887da3eaca5227b1c9.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gamenexumvita/ff5bef0ad986cf56f2391b163a3f9db7e197156ba76587aee5a5ef4027bfc61f.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1492963439",
+    "su": "https://github.com/Paxrisen/GameNexumVita",
+    "rp": "https://github.com/Paxrisen/GameNexumVita/releases/tag/1.4.1",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Paxrisen/GameNexumVita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Paxrisen/GameNexumVita/releases/download/1.4.3/GameNexumVita_v1.4.3.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "infinity-blade-vita",
+    "tid": "INFB00001",
+    "n": "Infinity Blade",
+    "d": "Unofficial PS Vita port of the first Infinity Blade (Android version), with touch screen and button controls. Bring your own game files.",
+    "ld": "An unofficial PS Vita port of the first Infinity Blade. The engine of the Android version runs directly on the console through a loader based on the so-loader method, with vitaGL for the graphics.\n\n- The whole game: castle, God King, dungeon, later generations, Survival arena mode, magic, equipment and treasures.\n- Touch screen and buttons together. A CONTROLS menu added to the game lets you give any button the action you want.\n- Frame limit of your choice: 30, 60, 90 or 120 fps (the Vita's screen shows 60; higher settings make the controls answer faster).\n- Follows the console's language, or the one chosen in the game's options. Voices are in English.\n\nNO GAME FILES ARE INCLUDED. The VPK does not work alone: you need your own copy of the Android \"Dev Build\" 1.0.12 APK, which a Windows script from the GitHub page converts for the Vita. Read the installation steps on GitHub first. Requests for links to the game will not be answered.\n\nNot checked yet: standby and resume, coming back after the PS button, very long sessions, PS TV. No multiplayer and no online leaderboards.\n\nThe first two screenshots were taken on a real Vita (the counter at the top left is PSVshell's); the others come from a test on a PC, with the same program and the same files.\n\nThe code of the port is under the MIT license. Infinity Blade, its name, logo and pictures belong to Epic Games. This is a non-commercial fan project, not linked to Epic Games, Chair Entertainment or Sony.",
+    "aids": [
+      "samicocm12"
+    ],
+    "cid": "ports",
+    "sids": [
+      "action",
+      "rpg",
+      "fighting"
+    ],
+    "v": "1.03",
+    "vd": "2026-12-26",
+    "req": "- A modified PS Vita (HENkaku / Enso)\n- kubridge.skprx in ur0:tai/, with its line under *KERNEL in ur0:tai/config.txt\n- libshacccg.suprx in ur0:data/ (extract it with ShaRKBR33D)\n- Your own copy of the Android \"Dev Build\" 1.0.12 APK (com.chair.infinityblade.dev). Other versions will not work\n- A Windows PC to convert the game files (see GitHub), then copy the ib1 folder to ux0:data/\n- About 1.5 GB free on ux0:",
+    "sz": 2434686,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/samicocm12/infinity-blade-vita/releases/download/v1.03/InfinityBlade.vpk",
+        "sz": 2434686,
+        "rec": true
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/samicocm12/infinity-blade-vita"
+      },
+      {
+        "t": "Documentation",
+        "n": "Installation (English)",
+        "u": "https://github.com/samicocm12/infinity-blade-vita/blob/main/README.md#installation"
+      },
+      {
+        "t": "Documentation",
+        "n": "Installation (Français)",
+        "u": "https://github.com/samicocm12/infinity-blade-vita/blob/main/README.fr.md#installation"
+      },
+      {
+        "t": "Issues",
+        "n": "Issues",
+        "u": "https://github.com/samicocm12/infinity-blade-vita/issues"
+      }
+    ],
+    "ic": "https://archive.org/download/psvitaalive-infinity-blade-vita-infb00001/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-infinity-blade-vita-infb00001/shot_01.jpg",
+      "https://archive.org/download/psvitaalive-infinity-blade-vita-infb00001/shot_02.jpg",
+      "https://archive.org/download/psvitaalive-infinity-blade-vita-infb00001/shot_03.jpg",
+      "https://archive.org/download/psvitaalive-infinity-blade-vita-infb00001/shot_04.jpg",
+      "https://archive.org/download/psvitaalive-infinity-blade-vita-infb00001/shot_05.jpg"
+    ],
+    "cl": "1.02: less to load at start (115 MB read from the memory card instead of 271 MB up to the castle). From 1.00 or 1.01, install the VPK over the old one: the save and settings are kept.",
+    "sn": "GitHub",
+    "su": "https://github.com/samicocm12/infinity-blade-vita",
+    "rp": "https://github.com/samicocm12/infinity-blade-vita/releases/tag/v1.02"
+  },
+  {
     "id": "khrevita",
     "tid": "KHRV00001",
     "n": "khReVita",
@@ -315,6 +461,55 @@
         "u": "https://archive.org/download/psvitaalive-kinghts-and-merchants-psvita-kamr00001/kinghts-and-merchants-psvita%20v0.22.vpk",
         "rec": true
       }
+    ]
+  },
+  {
+    "id": "marvel-vs-capcom-2-dc-port",
+    "tid": "MVC200002",
+    "n": "Marvel vs. Capcom 2 (DC Port)",
+    "d": "A native PS Vita port of Marvel vs. Capcom 2: New Age of Heroes (Dreamcast/NAOMI version).",
+    "ld": "A native PS Vita port of Marvel vs. Capcom 2: New Age of Heroes (Dreamcast/NAOMI version). It is not an emulator: the game's code is natively compiled for the Vita's ARM CPU, and the port supplies what the Dreamcast and Sega's libraries did, with vitaGL drawing on the Vita's GPU.",
+    "aids": [
+      "zsamyman"
+    ],
+    "cid": "ports",
+    "sids": [
+      "fighting",
+      "arcade",
+      "source-port"
+    ],
+    "v": "1.0.2",
+    "vd": "2026-12-26",
+    "req": "- Put the USA image of the disc (.chd, .gdi, .cue, or an .iso of track 3), in ux0:data/mvc_2/disc/.",
+    "sz": 10729562,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/zSamyMan/mvc2-vita/releases/download/v1.0.2/mvc2dc.vpk",
+        "sz": 10729562,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/psvitaalive-marvel-vs.-capcom-2-dc/Game%20Files%20for%20PSVA.zip",
+        "sz": 220096102,
+        "xp": "ux0:data/",
+        "ips": [
+          "mvc_2"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/zSamyMan/mvc2-vita"
+      }
+    ],
+    "ic": "https://archive.org/download/psvitaalive-marvel-vs.-capcom-2-dc/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-marvel-vs.-capcom-2-dc/shot0.png"
     ]
   },
   {
@@ -636,6 +831,55 @@
     ]
   },
   {
+    "id": "shin-megami-tensei-digital-devil-saga-2",
+    "tid": "DDSPORT02",
+    "n": "Shin Megami Tensei: Digital Devil Saga 2",
+    "d": "Native PS Vita port of Shin Megami Tensei: Digital Devil Saga 2 (USA), built from the game's decompiled code. Bring your own disc image. Test build with GPU drawing, widescreen and 2x upscaling.",
+    "ld": "A native PS Vita port of Shin Megami Tensei: Digital Devil Saga 2 (USA). It does not run an emulator. The game's own code, rebuilt from the community decompilation, is compiled for the Vita.\n\nWhat it does\n- Draws on the Vita's GPU, including the characters.\n- Widescreen and 2x Upscaling options in the port menu, both on by default.\n- Saves and the memory card work like the original.\n- Many scenes run near full speed. Heavy scenes, such as some battles and effects, are slower.\n\nThis is a test build. Bugs are expected. Known issue: with Widescreen on, some menus and text can look stretched sideways.\n\nYou need\n- HENkaku with \"Enable Unsafe Homebrew\" turned on.\n- libshacccg.suprx extracted once on your Vita.\n- Your own Digital Devil Saga (USA) disc image, renamed disc.iso, in ux0:data/dds2.\n- The at3 (music) and movies folders, made from your own disc with the included script (Python 3.8 or newer and ffmpeg on a PC).\n\nNo game files are included. The VPK contains only the app.\n\nSetup steps, updates and the script are in the README of the releases page. To report a problem, say what happened, where in the game, and which build (rp417), and send ux0:data/dds2/log.txt from right after it happens.\n\nCredits: the Megami-Decomps Digital Devil Saga decompilation, vitaGL by Rinnegatamante, and VitaSDK.",
+    "aids": [
+      "zilla416"
+    ],
+    "cid": "ports",
+    "sids": [
+      "rpg"
+    ],
+    "v": "r049",
+    "vd": "2026-12-26",
+    "req": "- HENkaku (or similar) with \"Enable Unsafe Homebrew\" turned on.\n- libshacccg.suprx extracted once on your Vita (the shader compiler).\n- Your own Digital Devil Saga (USA) disc image, renamed disc.iso, in ux0:data/dds2.\n- Two folders made from your own disc with the included script (needs Python 3.8+ and ffmpeg on a PC): at3 (music) and movies. Put them in ux0:data/dds2 too.\n- Free space on ux0: about the size of your disc image plus the converted music and movies (several GB).\n- No game files are included in the VPK.",
+    "sz": 7971448,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/zilla416/DDS2-port-releases/releases/download/r049/dds2_d2g049.vpk",
+        "sz": 7971448,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/dds2zipppie/dds2.zip",
+        "sz": 4939212390,
+        "xp": "ux0:data/",
+        "ips": [
+          "dds2"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "Releases and setup",
+        "u": "https://github.com/zilla416/DDS2-port-releases"
+      }
+    ],
+    "apr": true,
+    "ic": "https://archive.org/download/dds2_icon/dds2_icon.png",
+    "ss": [
+      "https://archive.org/download/dds2_title_16x9/dds2_title_16x9.png"
+    ],
+    "rp": "https://github.com/zilla416/DDS2-port-releases/releases"
+  },
+  {
     "id": "shin-megami-tensei-iv",
     "tid": "SMTV00004",
     "n": "Shin Megami Tensei IV",
@@ -735,6 +979,65 @@
     ]
   },
   {
+    "id": "super-mario-galaxy",
+    "tid": "SMGV00001",
+    "n": "Super Mario Galaxy",
+    "d": "Super Mario Galaxy, running natively on PS Vita. Rear touch Star Bit aiming, touch and tilt controls.",
+    "ld": "This is Super Mario Galaxy running natively on a PS Vita. There's no emulator and no streaming involved: the game itself was rebuilt to run on the Vita's own processor and graphics chip.",
+    "aids": [
+      "cboc-vita-lab"
+    ],
+    "cid": "ports",
+    "sids": [
+      "adventure",
+      "platformer",
+      "puzzle",
+      "source-port"
+    ],
+    "v": "3.2.4",
+    "vd": "2026-12-26",
+    "req": "- ur0:data/libshacccg.suprx\n- You'll need your own copy of the game (Wii, USA, RMGE01).",
+    "sz": 14147423,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/CBOC-Vita-Lab/galaxy-vita/releases/download/v3.2.4/Galaxy-Vita.vpk",
+        "sz": 14147423,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files USA",
+        "u": "https://archive.org/download/smg-vita/Game%20Files%20for%20PSVA.zip",
+        "sz": 2469606195,
+        "xp": "ux0:data/",
+        "ips": [
+          "smg"
+        ]
+      },
+      {
+        "t": "Mod",
+        "n": "HD Textures",
+        "u": "https://archive.org/download/smg-vita/hdtex.pack",
+        "sz": 4718592,
+        "xp": "ux0:data/smg/"
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/CBOC-Vita-Lab/galaxy-vita"
+      }
+    ],
+    "ic": "https://archive.org/download/smg-vita/New%20icon0.png",
+    "ss": [
+      "https://archive.org/download/smg-vita/shot0.png",
+      "https://archive.org/download/smg-vita/shot.png",
+      "https://archive.org/download/smg-vita/shot1.png"
+    ]
+  },
+  {
     "id": "swamp-attack-to-vita",
     "tid": "SWMP00001",
     "n": "Swamp Attack",
@@ -793,9 +1096,9 @@
     ],
     "req": "Requires a PS Vita on firmware 3.60 or 3.65 with taiHEN. Follow the developer's installation instructions.",
     "st": "Verified",
-    "v": "2.7",
+    "v": "2.8",
     "vd": "2026-12-26",
-    "sz": 3449697,
+    "sz": 3449474,
     "ic": "https://archive.org/download/psvitaalive-vitals-tls-vita/icon0.png",
     "su": "https://github.com/nyirsh/vitals",
     "rp": "https://github.com/nyirsh/vitals/releases/tag/2.4",
@@ -803,8 +1106,8 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-vitals-tls-vita/vitals-tls-vita%20v2.7.vpk",
-        "sz": 3449697,
+        "u": "https://github.com/nyirsh/vitals/releases/download/2.8/psv-vitals-app.vpk",
+        "sz": 3449474,
         "rec": true
       }
     ],
@@ -1270,50 +1573,6 @@
     ]
   },
   {
-    "id": "gamenexumvita",
-    "tid": "GNXV00001",
-    "n": "GameNexumVita",
-    "d": "An all-in-one suite and optional LiveArea replacement for the PS Vita, in the design of the GameNexum app.",
-    "ld": "An all-in-one suite and optional LiveArea replacement for the PS Vita, in the design of the GameNexum app.",
-    "aids": [
-      "paxrisen"
-    ],
-    "cid": "utilities",
-    "sids": [
-      "updater"
-    ],
-    "req": "- PS Vita or PS TV with HENkaku / Ensō (taiHEN). Enable unsafe homebrew in the HENkaku settings.",
-    "st": "Archive",
-    "v": "1.4.2",
-    "vd": "2026-12-25",
-    "sz": 36413821,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gamenexumvita/1f095f8e521f60438c754f45a88302930420d48935bacd5cde0f23846ebd3251.png",
-    "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gamenexumvita/9f2fbbe923adf4447cc3768058caf6d0fe19116307a94208f05a4555b3e82aa4.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gamenexumvita/9b88d48bb0b3ad5f6d03ad60045b64ae573aeb88d67fc9c50c3ea01c115e37a2.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gamenexumvita/967d69ee8176e7299f6506af62a8884f0f2d27859d2768005680bb2962138400.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gamenexumvita/5c99e8ac5cff0aad542bf2f5b13ae98ca0bd1890f3ca44887da3eaca5227b1c9.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/gamenexumvita/ff5bef0ad986cf56f2391b163a3f9db7e197156ba76587aee5a5ef4027bfc61f.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1492963439",
-    "su": "https://github.com/Paxrisen/GameNexumVita",
-    "rp": "https://github.com/Paxrisen/GameNexumVita/releases/tag/1.4.1",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/Paxrisen/GameNexumVita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://github.com/Paxrisen/GameNexumVita/releases/download/1.4.2/GameNexumVita_v1.4.2.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
     "id": "hemaris",
     "tid": "HEMARIS",
     "n": "Hemaris",
@@ -1768,55 +2027,6 @@
       "https://archive.org/download/dds1_title_16x9/dds1_title_16x9.png"
     ],
     "rp": "https://github.com/zilla416/DDS-port-releases/releases"
-  },
-  {
-    "id": "shin-megami-tensei-digital-devil-saga-2",
-    "tid": "DDSPORT02",
-    "n": "Shin Megami Tensei: Digital Devil Saga 2",
-    "d": "Native PS Vita port of Shin Megami Tensei: Digital Devil Saga 2 (USA), built from the game's decompiled code. Bring your own disc image. Test build with GPU drawing, widescreen and 2x upscaling.",
-    "ld": "A native PS Vita port of Shin Megami Tensei: Digital Devil Saga 2 (USA). It does not run an emulator. The game's own code, rebuilt from the community decompilation, is compiled for the Vita.\n\nWhat it does\n- Draws on the Vita's GPU, including the characters.\n- Widescreen and 2x Upscaling options in the port menu, both on by default.\n- Saves and the memory card work like the original.\n- Many scenes run near full speed. Heavy scenes, such as some battles and effects, are slower.\n\nThis is a test build. Bugs are expected. Known issue: with Widescreen on, some menus and text can look stretched sideways.\n\nYou need\n- HENkaku with \"Enable Unsafe Homebrew\" turned on.\n- libshacccg.suprx extracted once on your Vita.\n- Your own Digital Devil Saga (USA) disc image, renamed disc.iso, in ux0:data/dds2.\n- The at3 (music) and movies folders, made from your own disc with the included script (Python 3.8 or newer and ffmpeg on a PC).\n\nNo game files are included. The VPK contains only the app.\n\nSetup steps, updates and the script are in the README of the releases page. To report a problem, say what happened, where in the game, and which build (rp417), and send ux0:data/dds2/log.txt from right after it happens.\n\nCredits: the Megami-Decomps Digital Devil Saga decompilation, vitaGL by Rinnegatamante, and VitaSDK.",
-    "aids": [
-      "zilla416"
-    ],
-    "cid": "ports",
-    "sids": [
-      "rpg"
-    ],
-    "v": "r033",
-    "vd": "2026-12-25",
-    "req": "- HENkaku (or similar) with \"Enable Unsafe Homebrew\" turned on.\n- libshacccg.suprx extracted once on your Vita (the shader compiler).\n- Your own Digital Devil Saga (USA) disc image, renamed disc.iso, in ux0:data/dds2.\n- Two folders made from your own disc with the included script (needs Python 3.8+ and ffmpeg on a PC): at3 (music) and movies. Put them in ux0:data/dds2 too.\n- Free space on ux0: about the size of your disc image plus the converted music and movies (several GB).\n- No game files are included in the VPK.",
-    "sz": 7655834,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://github.com/zilla416/DDS2-port-releases/releases/download/d2g033/dds2_d2g033.vpk",
-        "sz": 7655834,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/dds2zipppie/dds2.zip",
-        "sz": 4939212390,
-        "xp": "ux0:data/",
-        "ips": [
-          "dds2"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "Releases and setup",
-        "u": "https://github.com/zilla416/DDS2-port-releases"
-      }
-    ],
-    "apr": true,
-    "ic": "https://archive.org/download/dds2_icon/dds2_icon.png",
-    "ss": [
-      "https://archive.org/download/dds2_title_16x9/dds2_title_16x9.png"
-    ],
-    "rp": "https://github.com/zilla416/DDS2-port-releases/releases"
   },
   {
     "id": "skate-3-vita",
@@ -4234,68 +4444,6 @@
     "rp": "https://github.com/vitarchy/fifa-street-2-vita/releases"
   },
   {
-    "id": "infinity-blade-vita",
-    "tid": "INFB00001",
-    "n": "Infinity Blade",
-    "d": "Unofficial PS Vita port of the first Infinity Blade (Android version), with touch screen and button controls. Bring your own game files.",
-    "ld": "An unofficial PS Vita port of the first Infinity Blade. The engine of the Android version runs directly on the console through a loader based on the so-loader method, with vitaGL for the graphics.\n\n- The whole game: castle, God King, dungeon, later generations, Survival arena mode, magic, equipment and treasures.\n- Touch screen and buttons together. A CONTROLS menu added to the game lets you give any button the action you want.\n- Frame limit of your choice: 30, 60, 90 or 120 fps (the Vita's screen shows 60; higher settings make the controls answer faster).\n- Follows the console's language, or the one chosen in the game's options. Voices are in English.\n\nNO GAME FILES ARE INCLUDED. The VPK does not work alone: you need your own copy of the Android \"Dev Build\" 1.0.12 APK, which a Windows script from the GitHub page converts for the Vita. Read the installation steps on GitHub first. Requests for links to the game will not be answered.\n\nNot checked yet: standby and resume, coming back after the PS button, very long sessions, PS TV. No multiplayer and no online leaderboards.\n\nThe first two screenshots were taken on a real Vita (the counter at the top left is PSVshell's); the others come from a test on a PC, with the same program and the same files.\n\nThe code of the port is under the MIT license. Infinity Blade, its name, logo and pictures belong to Epic Games. This is a non-commercial fan project, not linked to Epic Games, Chair Entertainment or Sony.",
-    "aids": [
-      "samicocm12"
-    ],
-    "cid": "ports",
-    "sids": [
-      "action",
-      "rpg",
-      "fighting"
-    ],
-    "v": "1.02",
-    "vd": "2026-12-22",
-    "req": "- A modified PS Vita (HENkaku / Enso)\n- kubridge.skprx in ur0:tai/, with its line under *KERNEL in ur0:tai/config.txt\n- libshacccg.suprx in ur0:data/ (extract it with ShaRKBR33D)\n- Your own copy of the Android \"Dev Build\" 1.0.12 APK (com.chair.infinityblade.dev). Other versions will not work\n- A Windows PC to convert the game files (see GitHub), then copy the ib1 folder to ux0:data/\n- About 1.5 GB free on ux0:",
-    "sz": 2417438,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-infinity-blade-vita-infb00001/infinity-blade-vita%20v1.02.vpk",
-        "sz": 2417438,
-        "rec": true
-      },
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/samicocm12/infinity-blade-vita"
-      },
-      {
-        "t": "Documentation",
-        "n": "Installation (English)",
-        "u": "https://github.com/samicocm12/infinity-blade-vita/blob/main/README.md#installation"
-      },
-      {
-        "t": "Documentation",
-        "n": "Installation (Français)",
-        "u": "https://github.com/samicocm12/infinity-blade-vita/blob/main/README.fr.md#installation"
-      },
-      {
-        "t": "Issues",
-        "n": "Issues",
-        "u": "https://github.com/samicocm12/infinity-blade-vita/issues"
-      }
-    ],
-    "ic": "https://archive.org/download/psvitaalive-infinity-blade-vita-infb00001/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-infinity-blade-vita-infb00001/shot_01.jpg",
-      "https://archive.org/download/psvitaalive-infinity-blade-vita-infb00001/shot_02.jpg",
-      "https://archive.org/download/psvitaalive-infinity-blade-vita-infb00001/shot_03.jpg",
-      "https://archive.org/download/psvitaalive-infinity-blade-vita-infb00001/shot_04.jpg",
-      "https://archive.org/download/psvitaalive-infinity-blade-vita-infb00001/shot_05.jpg"
-    ],
-    "cl": "1.02: less to load at start (115 MB read from the memory card instead of 271 MB up to the castle). From 1.00 or 1.01, install the VPK over the old one: the save and settings are kept.",
-    "sn": "GitHub",
-    "su": "https://github.com/samicocm12/infinity-blade-vita",
-    "rp": "https://github.com/samicocm12/infinity-blade-vita/releases/tag/v1.02"
-  },
-  {
     "id": "j2vita",
     "tid": "JTVA00001",
     "n": "J2Vita",
@@ -4600,46 +4748,6 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-anikio-anik00001/anikio%20v1.0.0.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
-    "id": "brewstorevita",
-    "tid": "BREWSVITA",
-    "n": "BrewStore",
-    "d": "A homebrew store front-end for the PlayStation Vita that browses the Brewology catalog directly on the console.",
-    "ld": "A homebrew store front-end for the PlayStation Vita that browses the Brewology catalog directly on the console.",
-    "aids": [
-      "theherogac"
-    ],
-    "cid": "utilities",
-    "sids": [
-      "homebrew-store"
-    ],
-    "req": "- no data",
-    "st": "Archive",
-    "v": "1.09",
-    "vd": "2026-12-21",
-    "sz": 5742849,
-    "ic": "https://archive.org/download/psvitaalive-brewstorevita/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-brewstorevita/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1478153895",
-    "su": "https://github.com/theheroGAC/BrewStoreVita",
-    "rp": "https://github.com/theheroGAC/BrewStoreVita/releases/tag/1.02",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/theheroGAC/BrewStoreVita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-brewstorevita/brewstorevita%20v1.09.vpk",
         "rec": true
       }
     ]
@@ -5112,65 +5220,6 @@
     "ic": "https://archive.org/download/ShotgunKing2Vita/icon0.png",
     "ss": [
       "https://archive.org/download/ShotgunKing2Vita/shot0.png"
-    ]
-  },
-  {
-    "id": "super-mario-galaxy",
-    "tid": "SMGV00001",
-    "n": "Super Mario Galaxy",
-    "d": "Super Mario Galaxy, running natively on PS Vita. Rear touch Star Bit aiming, touch and tilt controls.",
-    "ld": "This is Super Mario Galaxy running natively on a PS Vita. There's no emulator and no streaming involved: the game itself was rebuilt to run on the Vita's own processor and graphics chip.",
-    "aids": [
-      "cboc-vita-lab"
-    ],
-    "cid": "ports",
-    "sids": [
-      "adventure",
-      "platformer",
-      "puzzle",
-      "source-port"
-    ],
-    "v": "3.2.3",
-    "vd": "2026-12-21",
-    "req": "- ur0:data/libshacccg.suprx\n- You'll need your own copy of the game (Wii, USA, RMGE01).",
-    "sz": 14022717,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/smg-vita/super-mario-galaxy%20v3.2.3.vpk",
-        "sz": 14022717,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files USA",
-        "u": "https://archive.org/download/smg-vita/Game%20Files%20for%20PSVA.zip",
-        "sz": 2469606195,
-        "xp": "ux0:data/",
-        "ips": [
-          "smg"
-        ]
-      },
-      {
-        "t": "Mod",
-        "n": "HD Textures",
-        "u": "https://archive.org/download/smg-vita/hdtex.pack",
-        "sz": 4718592,
-        "xp": "ux0:data/smg/"
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/CBOC-Vita-Lab/galaxy-vita"
-      }
-    ],
-    "ic": "https://archive.org/download/smg-vita/New%20icon0.png",
-    "ss": [
-      "https://archive.org/download/smg-vita/shot0.png",
-      "https://archive.org/download/smg-vita/shot.png",
-      "https://archive.org/download/smg-vita/shot1.png"
     ]
   },
   {
@@ -14754,55 +14803,6 @@
         "u": "https://archive.org/download/psvitaalive-lights-and-sirens-halden-3d/lights-and-sirens-halden-3d%20v0.6.vpk",
         "rec": true
       }
-    ]
-  },
-  {
-    "id": "marvel-vs-capcom-2-dc-port",
-    "tid": "MVC200002",
-    "n": "Marvel vs. Capcom 2 (DC Port)",
-    "d": "A native PS Vita port of Marvel vs. Capcom 2: New Age of Heroes (Dreamcast/NAOMI version).",
-    "ld": "A native PS Vita port of Marvel vs. Capcom 2: New Age of Heroes (Dreamcast/NAOMI version). It is not an emulator: the game's code is natively compiled for the Vita's ARM CPU, and the port supplies what the Dreamcast and Sega's libraries did, with vitaGL drawing on the Vita's GPU.",
-    "aids": [
-      "zsamyman"
-    ],
-    "cid": "ports",
-    "sids": [
-      "fighting",
-      "arcade",
-      "source-port"
-    ],
-    "v": "1.0.1",
-    "vd": "2026-11-29",
-    "req": "- Put the USA image of the disc (.chd, .gdi, .cue, or an .iso of track 3), in ux0:data/mvc_2/disc/.",
-    "sz": 9070606,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-marvel-vs.-capcom-2-dc/marvel-vs-capcom-2-dc-port%20v1.0.1.vpk",
-        "sz": 9070606,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/psvitaalive-marvel-vs.-capcom-2-dc/Game%20Files%20for%20PSVA.zip",
-        "sz": 220096102,
-        "xp": "ux0:data/",
-        "ips": [
-          "mvc_2"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/zSamyMan/mvc2-vita"
-      }
-    ],
-    "ic": "https://archive.org/download/psvitaalive-marvel-vs.-capcom-2-dc/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-marvel-vs.-capcom-2-dc/shot0.png"
     ]
   },
   {
