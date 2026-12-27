@@ -55,9 +55,9 @@
       "title_id": "INFB00001",
       "sha256": "89c6c98a3a7f4f6e7d223f07fe6950aac5a6dd05943ac112f2edfcc49f7c2faa",
       "md5": "803989eaaee68208d8d8338021f7045b",
-      "reconcile_checks": 1,
+      "reconcile_checks": 2,
       "retry_uploads": 0,
-      "last_checked_at": "2026-12-27T05:46:32+00:00",
+      "last_checked_at": "2026-12-27T14:04:59+00:00",
       "recovery_status": "VERIFYING",
       "recovery_detail": "Archive.org VPK public download unavailable"
     },
@@ -88,7 +88,8 @@
       "sha256": "52ddd225dd3d42ff41980a4c7cffb8a03dd76f7353fa9d6813bb55c1a1a29143",
       "md5": "af6f82d7e72f148fa59f5dac7c3a0709",
       "reconcile_checks": 0,
-      "retry_uploads": 0
+      "retry_uploads": 0,
+      "last_checked_at": "2026-12-27T14:02:37+00:00"
     }
   },
   "superseded": {
@@ -488,52 +489,12 @@
   },
   "deferred": [
     {
-      "app_id": "infinity-blade-vita",
-      "version": "1.03",
-      "source_url": "https://github.com/samicocm12/infinity-blade-vita/releases/download/v1.03/InfinityBlade.vpk",
-      "queued_at": "2026-12-27T00:09:22+00:00",
-      "last_deferred_at": "2026-12-27T13:18:22+00:00",
-      "last_status": "BATCH_INTERRUPTED"
-    },
-    {
       "app_id": "vitaforge",
       "version": "0.1.22",
       "source_url": "https://github.com/josephinoo/vitaForge/releases/download/v0.1.22/vitaforge.vpk",
       "queued_at": "2026-12-27T13:18:22+00:00",
-      "last_deferred_at": "2026-12-27T13:18:22+00:00",
-      "last_status": "UPLOAD_RESULT_UNCERTAIN"
-    },
-    {
-      "app_id": "noboru",
-      "version": "0.921",
-      "source_url": "https://github.com/Creckeryop/NOBORU/releases/download/0.921/Noboru.vpk",
-      "queued_at": "2026-12-27T13:18:22+00:00",
-      "last_deferred_at": "2026-12-27T13:18:22+00:00",
-      "last_status": "BATCH_INTERRUPTED"
-    },
-    {
-      "app_id": "shin-megami-tensei-iv",
-      "version": "00.34",
-      "source_url": "https://github.com/zilla416/SMT4-port-releases/releases/download/00.34/smt4_iv_00.34.vpk",
-      "queued_at": "2026-12-27T13:18:22+00:00",
-      "last_deferred_at": "2026-12-27T13:18:22+00:00",
-      "last_status": "BATCH_INTERRUPTED"
-    },
-    {
-      "app_id": "shin-megami-tensei-digital-devil-saga-1",
-      "version": "r423",
-      "source_url": "https://github.com/zilla416/DDS-port-releases/releases/download/rp423/dds1_rp423.vpk",
-      "queued_at": "2026-12-27T13:18:22+00:00",
-      "last_deferred_at": "2026-12-27T13:18:22+00:00",
-      "last_status": "BATCH_INTERRUPTED"
-    },
-    {
-      "app_id": "fear-and-hunger",
-      "version": "0.8.5",
-      "source_url": "https://github.com/sweetpalma/fear-and-hunger-vita/releases/download/v0.8.5/funger.vpk",
-      "queued_at": "2026-12-27T13:18:22+00:00",
-      "last_deferred_at": "2026-12-27T13:18:22+00:00",
-      "last_status": "BATCH_INTERRUPTED"
+      "last_deferred_at": "2026-12-27T14:05:07+00:00",
+      "last_status": "VERIFYING"
     },
     {
       "app_id": "vitatrophy",
@@ -542,6 +503,22 @@
       "queued_at": "2026-12-15T17:26:02+00:00",
       "last_deferred_at": "2026-12-27T13:59:04+00:00",
       "last_status": "WAITING_SOURCE"
+    },
+    {
+      "app_id": "noboru",
+      "version": "0.921",
+      "source_url": "https://github.com/Creckeryop/NOBORU/releases/download/0.921/Noboru.vpk",
+      "queued_at": "2026-12-27T13:18:22+00:00",
+      "last_deferred_at": "2026-12-27T14:02:37+00:00",
+      "last_status": "VERIFYING"
+    },
+    {
+      "app_id": "infinity-blade-vita",
+      "version": "1.03",
+      "source_url": "https://github.com/samicocm12/infinity-blade-vita/releases/download/v1.03/InfinityBlade.vpk",
+      "queued_at": "2026-12-27T00:09:22+00:00",
+      "last_deferred_at": "2026-12-27T14:04:59+00:00",
+      "last_status": "VERIFYING"
     }
   ]
 }
