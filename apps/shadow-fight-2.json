@@ -13,17 +13,17 @@
     "arcade",
     "source-port"
   ],
-  "v": "1.0",
-  "vd": "2026-11-01",
+  "v": "1.1",
+  "vd": "2026-12-27",
   "req": "- No data",
-  "sz": 1258291,
+  "sz": 1245703,
   "st": "Verified",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/shadow-fight-2-for-ps-vita/ShadowFight2%20v1.0.vpk",
-      "sz": 2306867,
+      "u": "https://github.com/franciscoclou/shadowfight2-vita/releases/download/v1.1/ShadowFight2.vpk",
+      "sz": 1245703,
       "rec": true
     },
     {
