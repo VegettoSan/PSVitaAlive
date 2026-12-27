@@ -55,9 +55,11 @@
       "title_id": "INFB00001",
       "sha256": "89c6c98a3a7f4f6e7d223f07fe6950aac5a6dd05943ac112f2edfcc49f7c2faa",
       "md5": "803989eaaee68208d8d8338021f7045b",
-      "reconcile_checks": 0,
+      "reconcile_checks": 1,
       "retry_uploads": 0,
-      "last_checked_at": "2026-12-27T00:09:22+00:00"
+      "last_checked_at": "2026-12-27T05:46:32+00:00",
+      "recovery_status": "VERIFYING",
+      "recovery_detail": "Archive.org VPK public download unavailable"
     },
     "vitals-tls-vita": {
       "version": "2.8",
@@ -472,22 +474,6 @@
   },
   "deferred": [
     {
-      "app_id": "chaos-legion-vita-port",
-      "version": "1.2.4",
-      "source_url": "https://github.com/dtwnkhung/chaos-legion-vita-port/releases/download/v1.2.4/ChaosLegion_CHLG00002.vpk",
-      "queued_at": "2026-12-25T16:57:11+00:00",
-      "last_deferred_at": "2026-12-27T00:40:31+00:00",
-      "last_status": "VERIFYING"
-    },
-    {
-      "app_id": "infinity-blade-vita",
-      "version": "1.03",
-      "source_url": "https://github.com/samicocm12/infinity-blade-vita/releases/download/v1.03/InfinityBlade.vpk",
-      "queued_at": "2026-12-27T00:09:22+00:00",
-      "last_deferred_at": "2026-12-27T00:40:31+00:00",
-      "last_status": "VERIFYING"
-    },
-    {
       "app_id": "vitals-tls-vita",
       "version": "2.8",
       "source_url": "https://github.com/nyirsh/vitals/releases/download/2.8/psv-vitals-app.vpk",
@@ -502,6 +488,14 @@
       "queued_at": "2026-12-15T17:26:02+00:00",
       "last_deferred_at": "2026-12-27T05:43:51+00:00",
       "last_status": "WAITING_SOURCE"
+    },
+    {
+      "app_id": "infinity-blade-vita",
+      "version": "1.03",
+      "source_url": "https://github.com/samicocm12/infinity-blade-vita/releases/download/v1.03/InfinityBlade.vpk",
+      "queued_at": "2026-12-27T00:09:22+00:00",
+      "last_deferred_at": "2026-12-27T05:46:32+00:00",
+      "last_status": "VERIFYING"
     }
   ]
 }
