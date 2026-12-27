@@ -726,6 +726,9 @@
     "CANNONBAL": {
       "version": "1.08switchgit-vita/switch-rsn8887"
     },
+    "CAPRI0001": {
+      "version": "v.1.0"
+    },
     "CARDUNLOK": {
       "version": "v.1.0"
     },
@@ -2117,6 +2120,9 @@
     },
     "JOYR00010": {
       "version": "1.1"
+    },
+    "JOYR00011": {
+      "version": "1.0.0"
     },
     "JTVA00001": {
       "version": "0.9.3"
