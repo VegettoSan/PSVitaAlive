@@ -100,7 +100,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/theheroGAC/BrewStoreVita/releases/download/1.10/BrewStoreVita.vpk",
+        "u": "https://archive.org/download/psvitaalive-brewstorevita/brewstorevita%20v1.10.vpk",
         "rec": true
       }
     ]
@@ -487,7 +487,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/zSamyMan/mvc2-vita/releases/download/v1.0.2/mvc2dc.vpk",
+        "u": "https://archive.org/download/psvitaalive-marvel-vs.-capcom-2-dc/marvel-vs-capcom-2-dc-port%20v1.0.2.vpk",
         "sz": 10729562,
         "rec": true
       },
@@ -1003,7 +1003,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/CBOC-Vita-Lab/galaxy-vita/releases/download/v3.2.4/Galaxy-Vita.vpk",
+        "u": "https://archive.org/download/smg-vita/super-mario-galaxy%20v3.2.4.vpk",
         "sz": 14147423,
         "rec": true
       },
@@ -1055,11 +1055,11 @@
     "v": "1.1",
     "vd": "2026-12-26",
     "sz": 1183674,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/swamp-attack-to-vita/caa9a4e055891e9eaf7976a15b99918bd35afc4cd58b7275a5b42cfae1e21390.png",
+    "ic": "https://archive.org/download/psvitaalive-swamp-attack-to-vita-swmp00001/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/swamp-attack-to-vita/88cc37715ca29ff14f1121f7a9900a7a4998efa176b3cd71179b2371f0c98a43.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/swamp-attack-to-vita/64fc401b1bb55513d7b9f8e06bb104ef4e4cd759a59277f047d30e37d78f627a.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/swamp-attack-to-vita/e659d91b7708b2e6f67ad88ed2215bd7ef007f4d078038ddd5601d8a92b03c41.png"
+      "https://archive.org/download/psvitaalive-swamp-attack-to-vita-swmp00001/shot_01.png",
+      "https://archive.org/download/psvitaalive-swamp-attack-to-vita-swmp00001/shot_02.png",
+      "https://archive.org/download/psvitaalive-swamp-attack-to-vita-swmp00001/shot_03.png"
     ],
     "sn": "Orbit",
     "si": "gh:1504166503",
@@ -1074,7 +1074,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Lukemcpe/Swamp_Attack_to_Vita/releases/download/1.1/SwampAttack.vpk",
+        "u": "https://archive.org/download/psvitaalive-swamp-attack-to-vita-swmp00001/swamp-attack-to-vita%20v1.1.vpk",
         "rec": true
       }
     ]
@@ -8544,6 +8544,51 @@
       "https://archive.org/download/psvitaalive-pokemon-soulsilver-vita/shot_01.png"
     ],
     "dsz": 182430513
+  },
+  {
+    "id": "vitauae-hd",
+    "tid": "UAEA00001",
+    "n": "VitaUAE HD",
+    "d": "Classic Amiga emulator for the PS Vita - JIT, RTG, internet, WHDLoad, game library (port of uae4arm)",
+    "ld": "A classic Amiga emulator for the PS Vita, from A500 games to a Workbench in the Vita's full resolution with internet access. It is a port of uae4arm-rpi, with a frontend written for the Vita.",
+    "aids": [
+      "radi7777"
+    ],
+    "cid": "emulators",
+    "sids": [
+      "amiga",
+      "commodore"
+    ],
+    "req": "- Start it once, then copy your files to ux0:data/uae4arm/: Kickstarts to kickstarts/, floppies to adf/, WHDLoad games to whdload/, hard disks to hdf/.\n- You need a Vita with HENkaku/Ensō and \"Enable Unsafe Homebrew\" switched on.\n- several for the same version, put the model into the name (kick31_a4000.rom). Games and\n- CD32 and CDTV need their ROMs as kick40060.CD32 and kick40060.CD32.ext, or kick13.rom and kick34005.CDTV.\n- image as DH0:. Instead you can put a .uae configuration into ux0:data/uae4arm/, it shows up in the library. The\n- In order to use UAE4ARM you need an Amiga Bios image (kickstart rom). Place all your roms and the keyfiles (if required)\n- Select the required kickstart ROM for the Amiga you want to emulate.\n- \"Extended ROM File\" is required for CD32 and Cardridge ROM is required for CD32fmv and Action Replay.",
+    "st": "Archive",
+    "v": "0.95",
+    "vd": "2026-12-14",
+    "sz": 3785343,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitauae-hd/2b810c050909d976aea21d9f6df29349f9bb0d7b9c75e01d19223135d4cedca2.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitauae-hd/02f689172495e7ff134e6b7d8a82c277ed97164226b1f98cb03f037847efecf2.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitauae-hd/828ff3e065a6f1d5edaacde2f10d29f0783e2fcd8edaeb7955bd45f71db693ce.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitauae-hd/80ffb1025b5529015f325c4d362afede22f3e799bc17f6abe991a321f4156d4a.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitauae-hd/8b281790681e57ce7a0a4529fff52396c78f795ddf7d75546f0ded8a3c74f725.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitauae-hd/548bd84182f6d76b5d8986e0a53f7c637cfc214a73fa0d3c89c5deaa49b58624.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1496513850",
+    "su": "https://github.com/radi7777/VitaUAE-HD",
+    "rp": "https://github.com/radi7777/VitaUAE-HD/releases/tag/v0.95",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/radi7777/VitaUAE-HD"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/radi7777/VitaUAE-HD/releases/download/v0.95/VitaUAE-HD.vpk",
+        "rec": true
+      }
+    ]
   },
   {
     "id": "aitd-series-engine-vita",
