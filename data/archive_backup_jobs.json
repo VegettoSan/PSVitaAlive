@@ -60,6 +60,20 @@
       "last_checked_at": "2026-12-27T05:46:32+00:00",
       "recovery_status": "VERIFYING",
       "recovery_detail": "Archive.org VPK public download unavailable"
+    },
+    "vitaforge": {
+      "version": "0.1.22",
+      "source_url": "https://github.com/josephinoo/vitaForge/releases/download/v0.1.22/vitaforge.vpk",
+      "archive_identifier": "psvitaalive-vitaforge",
+      "filename": "vitaforge v0.1.22.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-27T13:18:12+00:00",
+      "size_bytes": 9646081,
+      "title_id": "VITAFORGE",
+      "sha256": "4cc731b298fd0975267613a0235bcc4d5a29af5d531389fd3fcc57397c988861",
+      "md5": "64818b29c80f9e98d56756b61e6a4234",
+      "reconcile_checks": 0,
+      "retry_uploads": 0
     }
   },
   "superseded": {
