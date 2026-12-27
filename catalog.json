@@ -40,6 +40,48 @@
     ]
   },
   {
+    "id": "worm-embedded",
+    "tid": "JOYR00011",
+    "n": "Worm",
+    "d": "a copter / worm game remake with 5 game modes and a seed system written for embedded systems, consoles and handhelds",
+    "ld": "Worm is a remake of the classic copter / worm game: hold a button to climb, let go to fall, and fly as far as you can through a cave that never ends. This is the 128x128 version of my SDL3 Worm for small handhelds and consoles, with the same five game modes and fixed levels.",
+    "aids": [
+      "joyrider3774"
+    ],
+    "cid": "emulators",
+    "sids": [
+      "other"
+    ],
+    "req": "- no data",
+    "st": "Archive",
+    "v": "1.0.0",
+    "vd": "2026-12-27",
+    "sz": 49845,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/worm-embedded/fb606669613ef468b3e25849a9098874fcf1b142de174318288a3d2f07b21762.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/worm-embedded/8e43750536dc2617983438b951ab6af79e4eb83c80f4a9a5975b69908938f052.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/worm-embedded/0d0b8da2c07f51a1aeebaeb5ad72ab620362122da89fa6e7fd2e9147bb44b250.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/worm-embedded/b7f7c65a9f78249e8d59a1d5e824e3715b77f75afe299b725f79a27010d7ea9d.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1513284024",
+    "su": "https://github.com/joyrider3774/worm_embedded",
+    "rp": "https://github.com/joyrider3774/worm_embedded/releases/tag/v1.0.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/joyrider3774/worm_embedded"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/joyrider3774/worm_embedded/releases/download/v1.0.0/Vita_Worm.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "fheroes2",
     "tid": "FHOMM0002",
     "n": "fheroes2",
@@ -1483,6 +1525,46 @@
       "https://raw.githubusercontent.com/Masturbeto/abgo-187-vita/main/sce_sys/livearea/contents/bg.png"
     ],
     "rp": "https://github.com/Masturbeto/abgo-187-vita/releases"
+  },
+  {
+    "id": "capri2-vita",
+    "tid": "CAPRI0001",
+    "n": "I Misteri di Capri 2",
+    "d": "Port of I Misteri di Capri 2 - The Capri Connection for PSVita.",
+    "ld": "Port of I Misteri di Capri 2 - The Capri Connection for PSVita, the point and click adventure set between Capri, Naples and the Amalfi Coast. The port runs the original game code through an x86 interpreter, on top of a reimplementation of the Visual Basic 6 runtime.",
+    "aids": [
+      "rinnegatamante"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- Download this repository (Code -> Download ZIP), extract it, open a terminal in its folder and launch python tools/prepare_game.py C:\\CAPRI output. The conversion requires 4 GB of free space on your PC and takes some minutes.\n- Copy the resulting output/capri folder in ux0:data (approximately 2.2 GB).",
+    "st": "Archive",
+    "v": "v.1.0",
+    "vd": "2026-12-25",
+    "sz": 1549019,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/capri2-vita/8755180c13d742a0da0d0e12f7e819fc2d9f9fb7254676a4b0a7321e08bdc74d.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/capri2-vita/b06d0a53dd78e9b0bbdfc674d3bdd1a7fda44444a8437c655973b1706a5adc55.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1511613906",
+    "su": "https://github.com/Rinnegatamante/capri2-vita",
+    "rp": "https://github.com/Rinnegatamante/capri2-vita/releases/tag/v.1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Rinnegatamante/capri2-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Rinnegatamante/capri2-vita/releases/download/v.1.0/capri.vpk",
+        "rec": true
+      }
+    ]
   },
   {
     "id": "chaos-legion-vita-port",

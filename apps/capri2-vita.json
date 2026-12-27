@@ -1,0 +1,40 @@
+{
+  "id": "capri2-vita",
+  "tid": "CAPRI0001",
+  "n": "I Misteri di Capri 2",
+  "d": "Port of I Misteri di Capri 2 - The Capri Connection for PSVita.",
+  "ld": "Port of I Misteri di Capri 2 - The Capri Connection for PSVita, the point and click adventure set between Capri, Naples and the Amalfi Coast. The port runs the original game code through an x86 interpreter, on top of a reimplementation of the Visual Basic 6 runtime.",
+  "aids": [
+    "rinnegatamante"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- Download this repository (Code -> Download ZIP), extract it, open a terminal in its folder and launch python tools/prepare_game.py C:\\CAPRI output. The conversion requires 4 GB of free space on your PC and takes some minutes.\n- Copy the resulting output/capri folder in ux0:data (approximately 2.2 GB).",
+  "st": "Archive",
+  "v": "v.1.0",
+  "vd": "2026-12-25",
+  "sz": 1549019,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/capri2-vita/8755180c13d742a0da0d0e12f7e819fc2d9f9fb7254676a4b0a7321e08bdc74d.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/capri2-vita/b06d0a53dd78e9b0bbdfc674d3bdd1a7fda44444a8437c655973b1706a5adc55.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1511613906",
+  "su": "https://github.com/Rinnegatamante/capri2-vita",
+  "rp": "https://github.com/Rinnegatamante/capri2-vita/releases/tag/v.1.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/Rinnegatamante/capri2-vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/Rinnegatamante/capri2-vita/releases/download/v.1.0/capri.vpk",
+      "rec": true
+    }
+  ]
+}
