@@ -12,10 +12,10 @@
   "sids": [
     "interpreter"
   ],
-  "v": "1.3",
-  "vd": "2026-11-01",
+  "v": "2.0-alpha.1",
+  "vd": "2026-12-27",
   "req": "Not specified",
-  "sz": 11553368,
+  "sz": 16997744,
   "st": "Legacy",
   "ic": "https://archive.org/download/psvitaalive-scratch-everywhere/icon0.png",
   "ss": [
@@ -29,7 +29,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-scratch-everywhere/scratch-everywhere%20v1.3.vpk",
+      "u": "https://github.com/ScratchEverywhere/ScratchEverywhere/releases/download/2.0-alpha.1/scratch-vita.vpk",
       "rec": true
     },
     {

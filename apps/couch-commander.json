@@ -11,10 +11,10 @@
   "sids": [
     "other"
   ],
-  "v": "01.77",
-  "vd": "2026-12-26",
+  "v": "01.78",
+  "vd": "2026-12-27",
   "req": "Unsafe homebrew enabled; Vita and devices on the same Wi-Fi network.",
-  "sz": 845855,
+  "sz": 852904,
   "ic": "https://archive.org/download/psvitaalive-couch-commander-ccmd00001/icon0.png",
   "ss": [
     "https://archive.org/download/psvitaalive-couch-commander-ccmd00001/shot_01.png",
@@ -25,7 +25,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-couch-commander-ccmd00001/couch-commander%20v01.77.vpk",
+      "u": "https://github.com/flloyd401-jpg/couch-commander-vita/releases/download/v01.78/CouchCommander-Vita.vpk",
       "rec": true
     },
     {
