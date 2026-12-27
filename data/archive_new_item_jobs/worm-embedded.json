@@ -1,0 +1,62 @@
+{
+  "app_id": "worm-embedded",
+  "identifier": "psvitaalive-worm-embedded-joyr00011",
+  "source_url": "https://github.com/joyrider3774/worm_embedded/releases/download/v1.0.0/Vita_Worm.vpk",
+  "files": {
+    "worm-embedded v1.0.0.vpk": {
+      "size": 49845,
+      "md5": "89469afdb30e44152f0d90a9987fbd1a",
+      "sha256": "14aa1f0f9458e2f37b8c912f50e19f274a53c8001cb98e14b88344ec63ab470a"
+    },
+    "icon0.png": {
+      "size": 545,
+      "md5": "8fe4f0cc859cee14ec4e3d2523a87831",
+      "sha256": "fb606669613ef468b3e25849a9098874fcf1b142de174318288a3d2f07b21762"
+    },
+    "shot_01.png": {
+      "size": 1269,
+      "md5": "6f1a0e1ae50d0bace722db566e91c60c",
+      "sha256": "8e43750536dc2617983438b951ab6af79e4eb83c80f4a9a5975b69908938f052"
+    },
+    "shot_02.png": {
+      "size": 2488,
+      "md5": "f611dfe632fb128610c2e5a16880f197",
+      "sha256": "0d0b8da2c07f51a1aeebaeb5ad72ab620362122da89fa6e7fd2e9147bb44b250"
+    },
+    "shot_03.png": {
+      "size": 1063,
+      "md5": "d314d92961ef7abe371573220d40b9ae",
+      "sha256": "b7f7c65a9f78249e8d59a1d5e824e3715b77f75afe299b725f79a27010d7ea9d"
+    },
+    "SOURCES.txt": {
+      "size": 1000,
+      "md5": "fc8cd4b596513e89c75781b3bb0517f2",
+      "sha256": "891255bc9ec01115eeb26815a53e3be1d65b3054f68ec789ef3ba78065599779"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/worm-embedded/fb606669613ef468b3e25849a9098874fcf1b142de174318288a3d2f07b21762.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/worm-embedded/8e43750536dc2617983438b951ab6af79e4eb83c80f4a9a5975b69908938f052.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/worm-embedded/0d0b8da2c07f51a1aeebaeb5ad72ab620362122da89fa6e7fd2e9147bb44b250.png": "shot_02.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/worm-embedded/b7f7c65a9f78249e8d59a1d5e824e3715b77f75afe299b725f79a27010d7ea9d.png": "shot_03.png"
+  },
+  "attempted": [
+    "worm-embedded v1.0.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-27T07:12:34+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "JOYR00011",
+    "name": "Worm",
+    "search_title": "Worm",
+    "version": "1.0.0",
+    "repo": "joyrider3774/worm_embedded",
+    "tag": "v1.0.0",
+    "asset": "Vita_Worm.vpk",
+    "url": "https://github.com/joyrider3774/worm_embedded/releases/download/v1.0.0/Vita_Worm.vpk",
+    "size": 49845,
+    "sha256": "14aa1f0f9458e2f37b8c912f50e19f274a53c8001cb98e14b88344ec63ab470a",
+    "creator": "Willems Davy"
+  }
+}
