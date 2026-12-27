@@ -322,6 +322,99 @@
     ]
   },
   {
+    "id": "rustedmossvita",
+    "tid": "RMSS00001",
+    "n": "Rusted Moss",
+    "d": "Port del juego RustedMoss con gamemaker 2.3 TEST",
+    "ld": "Runner para PS Vita que ejecuta el `data.win` **original** de Rusted Moss (Steam, App 1772830). Hace falta tu propia copia legal. No es oficial ni está afiliado con los autores del juego. **En pruebas**: en una Vita arranca y se juega el principio; no se ha jugado entero. Ver docs/ROADMAP.md.",
+    "aids": [
+      "botarguirix"
+    ],
+    "cid": "plugins",
+    "sids": [
+      "other"
+    ],
+    "req": "- no data",
+    "st": "Archive",
+    "v": "0.5.0-alpha",
+    "vd": "2026-12-27",
+    "sz": 2290515,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rustedmossvita/c0c780b495d325a5e79f5c77d7ae5c19385608760a7846febb7560d105e65ff6.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rustedmossvita/e4a573980eee065af43dda722c363336a0bdb01eebc5729d6d8f21b714529d06.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rustedmossvita/6fb8ee2ab9de25939636891427c6fd59ca78ca8adcc90a30caf5336664e42c75.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1506669816",
+    "su": "https://github.com/Botarguirix/RustedMossVita",
+    "rp": "https://github.com/Botarguirix/RustedMossVita/releases/tag/v0.3",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Botarguirix/RustedMossVita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Botarguirix/RustedMossVita/releases/download/v0.5.0-alpha/RustedMossVita.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "shadow-fight-2",
+    "tid": "SHDF00002",
+    "n": "Shadow Fight 2",
+    "d": "Loader port of Shadow Fight 2 (Android, 1.9.38) to the PS Vita.",
+    "ld": "An unofficial port of Shadow Fight 2 1.9.38 (Nekki) to the PlayStation Vita.\n\nThis isn't a remake. The game's original ARM code runs unmodified on the Vita, and this project supplies everything underneath it: a loader for the game's executable and a replacement for the Android runtime it was built on. You provide the game from your own copy of the APK. Nothing in this repository or its releases will run without it.",
+    "aids": [
+      "franciscoclou"
+    ],
+    "cid": "ports",
+    "sids": [
+      "fighting",
+      "arcade",
+      "source-port"
+    ],
+    "v": "1.1",
+    "vd": "2026-12-27",
+    "req": "- No data",
+    "sz": 1245703,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/franciscoclou/shadowfight2-vita/releases/download/v1.1/ShadowFight2.vpk",
+        "sz": 1245703,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/shadow-fight-2-for-ps-vita/Game%20Files%20for%20PSVA.zip",
+        "sz": 412509798,
+        "xp": "ux0:data/",
+        "ips": [
+          "shadowfight2"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/franciscoclou/shadowfight2-vita"
+      }
+    ],
+    "ic": "https://archive.org/download/shadow-fight-2-for-ps-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/shadow-fight-2-for-ps-vita/shot.png",
+      "https://archive.org/download/shadow-fight-2-for-ps-vita/shot0.png",
+      "https://archive.org/download/shadow-fight-2-for-ps-vita/shot1.png",
+      "https://archive.org/download/shadow-fight-2-for-ps-vita/shot2.png"
+    ]
+  },
+  {
     "id": "vitau2",
     "tid": "NFSU2PORT",
     "n": "VitaU2",
@@ -2327,47 +2420,6 @@
       "https://archive.org/download/screenshot-2026-12-26-151505/rre-icons/1ab487f0-14b1-4fff-8eaf-7870bd755f7a.png",
       "https://archive.org/download/screenshot-2026-12-26-151505/rre-icons/Screenshot%202026-12-26%20151143.png",
       "https://archive.org/download/screenshot-2026-12-26-151505/rre-icons/Screenshot%202026-12-26%20151505.png"
-    ]
-  },
-  {
-    "id": "rustedmossvita",
-    "tid": "RMSS00001",
-    "n": "Rusted Moss",
-    "d": "Port del juego RustedMoss con gamemaker 2.3 TEST",
-    "ld": "Runner para PS Vita que ejecuta el `data.win` **original** de Rusted Moss (Steam, App 1772830). Hace falta tu propia copia legal. No es oficial ni está afiliado con los autores del juego. **En pruebas**: en una Vita arranca y se juega el principio; no se ha jugado entero. Ver docs/ROADMAP.md.",
-    "aids": [
-      "botarguirix"
-    ],
-    "cid": "plugins",
-    "sids": [
-      "other"
-    ],
-    "req": "- no data",
-    "st": "Archive",
-    "v": "0.4",
-    "vd": "2026-12-25",
-    "sz": 2286349,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rustedmossvita/c0c780b495d325a5e79f5c77d7ae5c19385608760a7846febb7560d105e65ff6.png",
-    "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rustedmossvita/e4a573980eee065af43dda722c363336a0bdb01eebc5729d6d8f21b714529d06.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rustedmossvita/6fb8ee2ab9de25939636891427c6fd59ca78ca8adcc90a30caf5336664e42c75.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1506669816",
-    "su": "https://github.com/Botarguirix/RustedMossVita",
-    "rp": "https://github.com/Botarguirix/RustedMossVita/releases/tag/v0.3",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/Botarguirix/RustedMossVita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://github.com/Botarguirix/RustedMossVita/releases/download/v0.4/RustedMossVita.vpk",
-        "rec": true
-      }
     ]
   },
   {
@@ -23571,58 +23623,6 @@
     "ss": [
       "https://archive.org/download/ff6-vita/shot0.png",
       "https://archive.org/download/ff6-vita/shot1.png"
-    ]
-  },
-  {
-    "id": "shadow-fight-2",
-    "tid": "SHDF00002",
-    "n": "Shadow Fight 2",
-    "d": "Loader port of Shadow Fight 2 (Android, 1.9.38) to the PS Vita.",
-    "ld": "An unofficial port of Shadow Fight 2 1.9.38 (Nekki) to the PlayStation Vita.\n\nThis isn't a remake. The game's original ARM code runs unmodified on the Vita, and this project supplies everything underneath it: a loader for the game's executable and a replacement for the Android runtime it was built on. You provide the game from your own copy of the APK. Nothing in this repository or its releases will run without it.",
-    "aids": [
-      "franciscoclou"
-    ],
-    "cid": "ports",
-    "sids": [
-      "fighting",
-      "arcade",
-      "source-port"
-    ],
-    "v": "1.0",
-    "vd": "2026-11-01",
-    "req": "- No data",
-    "sz": 1258291,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/shadow-fight-2-for-ps-vita/ShadowFight2%20v1.0.vpk",
-        "sz": 2306867,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/shadow-fight-2-for-ps-vita/Game%20Files%20for%20PSVA.zip",
-        "sz": 412509798,
-        "xp": "ux0:data/",
-        "ips": [
-          "shadowfight2"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/franciscoclou/shadowfight2-vita"
-      }
-    ],
-    "ic": "https://archive.org/download/shadow-fight-2-for-ps-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/shadow-fight-2-for-ps-vita/shot.png",
-      "https://archive.org/download/shadow-fight-2-for-ps-vita/shot0.png",
-      "https://archive.org/download/shadow-fight-2-for-ps-vita/shot1.png",
-      "https://archive.org/download/shadow-fight-2-for-ps-vita/shot2.png"
     ]
   },
   {
