@@ -44,23 +44,6 @@
       "retry_uploads": 0,
       "last_checked_at": "2026-12-21T15:18:19+00:00"
     },
-    "chaos-legion-vita-port": {
-      "version": "1.2.4",
-      "source_url": "https://github.com/dtwnkhung/chaos-legion-vita-port/releases/download/v1.2.4/ChaosLegion_CHLG00002.vpk",
-      "archive_identifier": "psvitaalive-chaos-legion-vita-port",
-      "filename": "chaos-legion-vita-port v1.2.4.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-25T18:58:05+00:00",
-      "size_bytes": 2213853,
-      "title_id": "CHLG00002",
-      "sha256": "4c827533370851a845edfa2fdabf170f42b40ac3deed2af6aca9d37eafd26d6b",
-      "md5": "599e0cdc7d007830934cd76c217579d3",
-      "reconcile_checks": 0,
-      "retry_uploads": 2,
-      "last_checked_at": "2026-12-26T23:04:30+00:00",
-      "recovery_status": "VERIFYING",
-      "recovery_detail": "Identical checkpoint bytes re-uploaded after spaced absence checks"
-    },
     "infinity-blade-vita": {
       "version": "1.03",
       "source_url": "https://github.com/samicocm12/infinity-blade-vita/releases/download/v1.03/InfinityBlade.vpk",
@@ -488,14 +471,6 @@
     }
   },
   "deferred": [
-    {
-      "app_id": "manhunt",
-      "version": "0.15.0",
-      "source_url": "https://github.com/xesf/manhunt-releases/releases/download/v0.15.0/manhunt-v0.15.0-vita.vpk",
-      "queued_at": "2026-12-25T16:57:11+00:00",
-      "last_deferred_at": "2026-12-27T00:40:31+00:00",
-      "last_status": "VERIFYING"
-    },
     {
       "app_id": "chaos-legion-vita-port",
       "version": "1.2.4",
