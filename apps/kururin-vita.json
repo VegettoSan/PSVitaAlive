@@ -1,0 +1,33 @@
+{
+  "id": "kururin-vita",
+  "tid": "KURU00001",
+  "n": "Kuru Kuru Kururin",
+  "d": "Native Kururin port with fullscreen play and two-to-four-player Versus.",
+  "ld": "Guide a rotating craft through obstacle courses. The native Vita port loads its game assets from your European GBA cartridge dump. Create a room and share its code with up to three friends. The game supports local Wi-Fi and direct internet connections where the network allows them.",
+  "aids": [
+    "cursedtolonos"
+  ],
+  "cid": "ports",
+  "sids": [
+    "puzzle"
+  ],
+  "v": "1.11",
+  "vd": "2026-12-27",
+  "req": "Supply your own European ROM at ux0:data/kururin/baserom.gba.",
+  "sz": 1775185,
+  "l": [
+    {
+      "rec": true,
+      "t": "Download",
+      "u": "https://github.com/CursedTolonos/kururin-vita/releases/download/v1.11/Kururin-1.11.vpk",
+      "sz": 1775185,
+      "n": "Kururin 1.11 VPK"
+    },
+    {
+      "t": "Repository",
+      "u": "https://github.com/CursedTolonos/kururin-vita/releases/tag/v1.11",
+      "n": "GitHub release"
+    }
+  ],
+  "ic": "https://raw.githubusercontent.com/CursedTolonos/kururin-vita/v1.11/port/shell/icon0.png"
+}
