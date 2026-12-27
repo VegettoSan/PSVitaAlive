@@ -60,6 +60,20 @@
       "last_checked_at": "2026-12-27T05:46:32+00:00",
       "recovery_status": "VERIFYING",
       "recovery_detail": "Archive.org VPK public download unavailable"
+    },
+    "kvita": {
+      "version": "1.3.0",
+      "source_url": "https://github.com/Daezepam/KVita/releases/download/v1.3.0/KVita.vpk",
+      "archive_identifier": "psvitaalive-kvita",
+      "filename": "kvita v1.3.0.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-27T13:14:19+00:00",
+      "size_bytes": 3393603,
+      "title_id": "KVIT00001",
+      "sha256": "2a546ccd1913415bbf16e40dc464d3af3c3483c9b9447c850dd784cf90b4589e",
+      "md5": "cdd1f27c6186e54e7612baf7818e19a1",
+      "reconcile_checks": 0,
+      "retry_uploads": 0
     }
   },
   "superseded": {
