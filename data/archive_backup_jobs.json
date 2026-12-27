@@ -60,20 +60,6 @@
       "last_checked_at": "2026-12-27T19:18:10+00:00",
       "recovery_status": "VERIFYING",
       "recovery_detail": "Archive.org VPK public download unavailable"
-    },
-    "couch-commander": {
-      "version": "01.78",
-      "source_url": "https://github.com/flloyd401-jpg/couch-commander-vita/releases/download/v01.78/CouchCommander-Vita.vpk",
-      "archive_identifier": "psvitaalive-couch-commander-ccmd00001",
-      "filename": "couch-commander v01.78.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-27T23:20:39+00:00",
-      "size_bytes": 852904,
-      "title_id": "CCMD00001",
-      "sha256": "a327302f7fec2d20b27e99dfe2cabdb7daa322b90295a04f9079dc92e375d93e",
-      "md5": "05ffc757fd7c83e910e3212b294fa515",
-      "reconcile_checks": 0,
-      "retry_uploads": 0
     }
   },
   "superseded": {
