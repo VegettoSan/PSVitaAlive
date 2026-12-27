@@ -1,0 +1,50 @@
+{
+  "app_id": "capri2-vita",
+  "identifier": "psvitaalive-capri2-vita-capri0001",
+  "source_url": "https://github.com/Rinnegatamante/capri2-vita/releases/download/v.1.0/capri.vpk",
+  "files": {
+    "capri2-vita v.1.0.vpk": {
+      "size": 1549019,
+      "md5": "a85dabb3f8f17c5ba6e0004b49e8bb16",
+      "sha256": "2e4c9afc5be092fb162a8498ef0bb9773e0b07d1781e071d795e80f823727864"
+    },
+    "icon0.png": {
+      "size": 11577,
+      "md5": "4d467594bf7b7093c303d00151dee4a7",
+      "sha256": "8755180c13d742a0da0d0e12f7e819fc2d9f9fb7254676a4b0a7321e08bdc74d"
+    },
+    "shot_01.png": {
+      "size": 218126,
+      "md5": "fd13fb8d9f6856f6bec33eb1fb6b6ee0",
+      "sha256": "b06d0a53dd78e9b0bbdfc674d3bdd1a7fda44444a8437c655973b1706a5adc55"
+    },
+    "SOURCES.txt": {
+      "size": 669,
+      "md5": "481d4af60ef9f67a233aba04cefdb567",
+      "sha256": "e7f5bc1d3ee93892391520f6c32228e69b4a94b9fbba15384952fa7afcc6a07e"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/capri2-vita/8755180c13d742a0da0d0e12f7e819fc2d9f9fb7254676a4b0a7321e08bdc74d.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/capri2-vita/b06d0a53dd78e9b0bbdfc674d3bdd1a7fda44444a8437c655973b1706a5adc55.png": "shot_01.png"
+  },
+  "attempted": [
+    "capri2-vita v.1.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-27T07:15:32+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "CAPRI0001",
+    "name": "I Misteri di Capri 2",
+    "search_title": "I Misteri di Capri 2",
+    "version": "v.1.0",
+    "repo": "Rinnegatamante/capri2-vita",
+    "tag": "v.1.0",
+    "asset": "capri.vpk",
+    "url": "https://github.com/Rinnegatamante/capri2-vita/releases/download/v.1.0/capri.vpk",
+    "size": 1549019,
+    "sha256": "2e4c9afc5be092fb162a8498ef0bb9773e0b07d1781e071d795e80f823727864",
+    "creator": "Rinnegatamante"
+  }
+}
