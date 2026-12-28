@@ -1,0 +1,50 @@
+{
+  "app_id": "pukey-vita",
+  "identifier": "psvitaalive-pukey-vita-pkgv00001",
+  "source_url": "https://github.com/samicocm12/pukey-vita/releases/download/v1.02/PukeyVita.vpk",
+  "files": {
+    "pukey-vita v1.02.vpk": {
+      "size": 2630064,
+      "md5": "da0e54156ab501221281967b86c198d9",
+      "sha256": "f110bad208bc82fa6012212f4fa614ffe1e67022237e87c945c55576d77c87a7"
+    },
+    "icon0.png": {
+      "size": 13048,
+      "md5": "8db5780e22e839ed141118d11d234184",
+      "sha256": "a9ff663a57b62de1c8634d2fe1d6ac4c703873d831740f23b072a0cb35e1a8c9"
+    },
+    "shot_01.png": {
+      "size": 235303,
+      "md5": "3577624435422fa9d83a3339d3f3671d",
+      "sha256": "bc658e5aa400124fb9fabf49303bb2cd5905aaf5948615513e17ff1590641715"
+    },
+    "SOURCES.txt": {
+      "size": 655,
+      "md5": "624a8b7d997102fc7ac888eafa37209e",
+      "sha256": "7a92f4b9641871c171c0bd17598a1592b1fe4f306645235f0fb3813c4319ef2e"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pukey-vita/a9ff663a57b62de1c8634d2fe1d6ac4c703873d831740f23b072a0cb35e1a8c9.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pukey-vita/bc658e5aa400124fb9fabf49303bb2cd5905aaf5948615513e17ff1590641715.png": "shot_01.png"
+  },
+  "attempted": [
+    "pukey-vita v1.02.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-28T00:22:37+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "PKGV00001",
+    "name": "PUKEY GODDESS SHOT TRICK",
+    "search_title": "PUKEY GODDESS SHOT TRICK",
+    "version": "1.02",
+    "repo": "samicocm12/pukey-vita",
+    "tag": "v1.02",
+    "asset": "PukeyVita.vpk",
+    "url": "https://github.com/samicocm12/pukey-vita/releases/download/v1.02/PukeyVita.vpk",
+    "size": 2630064,
+    "sha256": "f110bad208bc82fa6012212f4fa614ffe1e67022237e87c945c55576d77c87a7",
+    "creator": "SamTheDev"
+  }
+}
