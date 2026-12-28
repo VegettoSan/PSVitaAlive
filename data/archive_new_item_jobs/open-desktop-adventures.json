@@ -35,7 +35,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/open-desktop-adventures/956f4ae81214fd87ccb78f17fa09fa9b4935e45b63367c3f6485fadc0fe9b717.png": "shot_02.png"
   },
   "attempted": [
-    "open-desktop-adventures v1.0.0.vpk"
+    "open-desktop-adventures v1.0.0.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-28T06:17:53+00:00",
