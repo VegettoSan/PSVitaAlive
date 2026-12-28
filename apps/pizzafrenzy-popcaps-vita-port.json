@@ -16,13 +16,13 @@
   "v": "1.0.0",
   "vd": "2026-12-23",
   "sz": 8680538,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pizzafrenzy-popcaps-vita-port/5e3c85ad7d51c743288f26ca89a16e8c3d6c6999fd5a8016cd8eec3d68029cbf.png",
+  "ic": "https://archive.org/download/psvitaalive-pizzafrenzy-popcaps-vita-port-pcpf00001/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pizzafrenzy-popcaps-vita-port/c594747e1bf5dd6a29035e64e63bbb7014d4a52de716671afd5b55ff736ccacc.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pizzafrenzy-popcaps-vita-port/e41561249070352679c4bd9ca5f63a52e7ac81b69f5bfbec2e2d1a44782d128d.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pizzafrenzy-popcaps-vita-port/3da24b2700b9fd82d46d1397ada1e766f245ae5b87ef93dfe650147ff913b6b9.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pizzafrenzy-popcaps-vita-port/ebf8da870d61dd85eb7837e67eb0bd71a1dc268bb9f648a90284cd673b6b9e87.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pizzafrenzy-popcaps-vita-port/e0bfec62b2ff153866ac60c152619c0c4dcf1af4ece84820787de4264bc499c8.png"
+    "https://archive.org/download/psvitaalive-pizzafrenzy-popcaps-vita-port-pcpf00001/shot_01.png",
+    "https://archive.org/download/psvitaalive-pizzafrenzy-popcaps-vita-port-pcpf00001/shot_02.png",
+    "https://archive.org/download/psvitaalive-pizzafrenzy-popcaps-vita-port-pcpf00001/shot_03.png",
+    "https://archive.org/download/psvitaalive-pizzafrenzy-popcaps-vita-port-pcpf00001/shot_04.png",
+    "https://archive.org/download/psvitaalive-pizzafrenzy-popcaps-vita-port-pcpf00001/shot_05.png"
   ],
   "sn": "Orbit",
   "si": "gh:1508138834",
@@ -37,7 +37,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/creeperhat4-del/pizzafrenzy-popcaps-vita-port/releases/download/v1.0.0/pizzafrenzy.vpk",
+      "u": "https://archive.org/download/psvitaalive-pizzafrenzy-popcaps-vita-port-pcpf00001/pizzafrenzy-popcaps-vita-port%20v1.0.0.vpk",
       "rec": true
     }
   ]
