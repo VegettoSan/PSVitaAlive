@@ -116,6 +116,21 @@
       "sha256": "1586c0ed83b9ee1c163f1d0faa0569cb767d4140b31d5308cb58413643226f14",
       "md5": "d7b7bfff08fbf052124d8e8113bd8cc3",
       "reconcile_checks": 0,
+      "retry_uploads": 0,
+      "last_checked_at": "2026-12-28T22:35:00+00:00"
+    },
+    "superchix-76": {
+      "version": "0.5",
+      "source_url": "https://github.com/mctery/superchix76-vita/releases/download/v0.5/SuperChix76.vpk",
+      "archive_identifier": "psvitaalive-superchix-76-schix0076",
+      "filename": "superchix-76 v0.5.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-28T22:35:09+00:00",
+      "size_bytes": 4773308,
+      "title_id": "SCHIX0076",
+      "sha256": "a3d20488f49c7491a467f0cc7d620dd83009ca8846ac42dda38447a09b56dfa9",
+      "md5": "e438cd3e1ae2bc89745177db757a4081",
+      "reconcile_checks": 0,
       "retry_uploads": 0
     }
   },
@@ -553,6 +568,14 @@
       "source_url": "https://github.com/Syncriel/void-trader/releases/download/v1.9.0/voidtrader-v1.9.0.vpk",
       "queued_at": "2026-12-28T22:33:35+00:00",
       "last_deferred_at": "2026-12-28T22:33:35+00:00",
+      "last_status": "VERIFYING"
+    },
+    {
+      "app_id": "kingdom-hearts-vita-remix",
+      "version": "0.4.6",
+      "source_url": "https://github.com/ShayVD/kh1-vita/releases/download/v0.4.6/KH_VITA_REMIX_v0.4.6.vpk",
+      "queued_at": "2026-12-28T22:35:00+00:00",
+      "last_deferred_at": "2026-12-28T22:35:00+00:00",
       "last_status": "VERIFYING"
     }
   ]
