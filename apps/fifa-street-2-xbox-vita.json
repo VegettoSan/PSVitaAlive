@@ -11,17 +11,17 @@
   "sids": [
     "sports"
   ],
-  "v": "1.0",
-  "vd": "2026-12-26",
+  "v": "1.1",
+  "vd": "2026-12-28",
   "req": "- The files of your own FIFA Street 2 for the original Xbox, Europe (default.xbe and the data folder), in ux0:data/fifastreet2/\n- libshacccg.suprx in ur0:data/ (extract it with ShaRKBR33D)\n- The HD texture pack, a separate download: the port is meant to be played with it (Google Drive and MEGA links in the release notes)\n- For the best speed: 500 MHz and CapUnlocker",
-  "sz": 7051307,
+  "sz": 7186455,
   "st": "Verified",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-fifa-street-2-xbox-vita-fifs00002/fifa-street-2-xbox-vita%20v1.0.vpk",
-      "sz": 7051307,
+      "u": "https://github.com/vitarchy/fifa-street-2-xbox-vita/releases/download/v1.1/fifa-street-2-xbox-vita-1.1.vpk",
+      "sz": 7186455,
       "rec": true
     },
     {
