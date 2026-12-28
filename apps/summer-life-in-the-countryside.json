@@ -1,0 +1,42 @@
+{
+  "id": "summer-life-in-the-countryside",
+  "tid": "SUMM3RLCS",
+  "n": "Summer: Life in the Countryside",
+  "d": "The adult simulation game \"Summer~Life in the Countryside~\" by Dieselmine running natively on the PS Vita - +DLC\n\nDISCLAIMER: This game includes explicit adult content.",
+  "ld": "A PlayStation Vita port of Summer ~Life in the Countryside~, the adult slice-of-life adventure and simulation game originally developed by Dieselmine.\n\n-\n\nOriginal Description:\n\"You're spending a boring summer vacation cooped up in your postage stamp-sized apartment, when you receive a call from your relative's mom.\nIt seems she and her husband are going on a trip, so they want you to come back to the countryside, and look after your old childhood friend Hazuki for a while.\nWell, it certainly beats melting here in the city, so you decide to accept the offer.\nSo you start preparing for the journey...​\"\n\n-\n\n18+ Only: This game contains explicit adult content, nudity, and mature themes.",
+  "aids": [
+    "akureyhaha"
+  ],
+  "cid": "ports",
+  "sids": [
+    "adventure",
+    "simulation",
+    "other"
+  ],
+  "v": "0.9.0",
+  "vd": "2026-12-27",
+  "req": "The game files are already inside the .vpk. DMR IS NEEDED, READ BELOW.\n\nDMR Plugin (GrapheneCt), highly recommended:\nThe game asks DMR for extra memory at startup. On your Vita it gets 16 MB more.\nWithout DMR the game still starts and carries on, just with less spare memory. That setup hasn't been tested.\nIt goes in ur0:tai/ under *KERNEL; follow DMR's own readme.\n\nRequired while installing: 3.4 GB free\nTotal size after installed: 2.6 GB",
+  "sz": 788004864,
+  "st": "Verified",
+  "l": [
+    {
+      "t": "Download",
+      "n": ".vpk",
+      "u": "https://archive.org/download/summer-life-vita-v-0.9.0/SummerLife-Vita-v0.9.0.vpk",
+      "sz": 788004864,
+      "rec": true
+    }
+  ],
+  "ic": "https://archive.org/download/icon0_20261228/icon0.png",
+  "ss": [
+    "https://archive.org/download/sc980e/sc980e.jpg",
+    "https://archive.org/download/632044360eda-6de-0a-00b-74e-6-23f-311e-6744e-78de-50223bb-03524c-268/632044360eda6de0a00b74e6_23f311e6744e78de50223bb03524c268.png",
+    "https://archive.org/download/632044360eda-6de-0a-00b-74e-6-4885e-6589b-91c-9e-274f-78b-37247efd-0b/632044360eda6de0a00b74e6_4885e6589b91c9e274f78b37247efd0b.png",
+    "https://archive.org/download/632044360eda-6de-0a-00b-74e-6-243f-0019e-7c-92d-573b-975e-9181ecda-59/632044360eda6de0a00b74e6_243f0019e7c92d573b975e9181ecda59.png"
+  ],
+  "sn": ".vpk",
+  "su": "https://archive.org/download/632044360eda-6de-0a-00b-74e-6-4885e-6589b-91c-9e-274f-78b-37247efd-0b/632044360eda6de0a00b74e6_4885e6589b91c9e274f78b37247efd0b.png",
+  "rp": "https://archive.org/download/sc980e/sc980e.jpg",
+  "du": "https://archive.org/download/632044360eda-6de-0a-00b-74e-6-23f-311e-6744e-78de-50223bb-03524c-268/632044360eda6de0a00b74e6_23f311e6744e78de50223bb03524c268.png",
+  "dl": 751.5
+}
