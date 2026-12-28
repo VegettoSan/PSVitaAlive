@@ -3,7 +3,7 @@
   "tid": "MODFLWC01",
   "n": "ModernFlow",
   "d": "Native C PS Vita game launcher with PSish, DECKish, Flixish, Cartridge, Xish, and NSWish views.",
-  "ld": "ModernFlow is a native C game launcher for PlayStation Vita with six customizable view styles (PSish, DECKish, Flixish, Cartridge, Xish, and NSWish), custom-made 3D cartridges and discs, direct Vita/emulator/Adrenaline launching, SteamGridDB and LaunchBox artwork downloading, Crop & Adjust, and built-in plugin management.",
+  "ld": "ModernFlow is a native C game launcher for PlayStation Vita with six customizable view styles (PSish, DECKish, Flixish, Cartridge, Xish, and NSWish), custom-made 3D cartridges and discs, direct Vita/emulator/Adrenaline launching, Visual Artwork Picker (Libretro, HexFlow, LaunchBox, and SteamGridDB with QR phone key setup), Easy RetroFlow Migration, Crop & Adjust, and built-in plugin management.",
   "aids": [
     "eurycake"
   ],
@@ -34,7 +34,7 @@
     {
       "t": "Official Website",
       "n": "Release Page",
-      "u": "https://github.com/Eurycake/Modernflow/releases/tag/v0.6.2"
+      "u": "https://github.com/Eurycake/Modernflow/releases/tag/v0.6.5"
     },
     {
       "t": "Repository",
@@ -43,5 +43,5 @@
     }
   ],
   "rp": "https://github.com/Eurycake/Modernflow/releases",
-  "ua": "2026-12-14T14:34:22+00:00"
+  "ua": "2026-12-28T01:54:36+00:00"
 }
