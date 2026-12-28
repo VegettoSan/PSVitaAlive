@@ -53,7 +53,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/chex-quest-collection/0089ba6345e630a6bac66bf6620e97c869bef1b163280e5ccf800580d53f0375.png": "shot_05.png"
   },
   "attempted": [
-    "chex-quest-collection v2.0.vpk"
+    "chex-quest-collection v2.0.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-28T00:19:17+00:00",
