@@ -29352,9 +29352,9 @@
     "v": "0.1.1",
     "vd": "2026-09-27",
     "sz": 3517974,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/spotivita/e70b6d175b00c22b483a3d78dc9197e8e8f0352eae085735ace040752a4a07c0.png",
+    "ic": "https://archive.org/download/psvitaalive-spotivita-spotivita/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/spotivita/e70b6d175b00c22b483a3d78dc9197e8e8f0352eae085735ace040752a4a07c0.png"
+      "https://archive.org/download/psvitaalive-spotivita-spotivita/icon0.png"
     ],
     "sn": "Orbit",
     "si": "gh:1389774888",
@@ -29369,7 +29369,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/klNuno/spotivita/releases/download/v0.1.1/spotivita.vpk",
+        "u": "https://archive.org/download/psvitaalive-spotivita-spotivita/spotivita%20v0.1.1.vpk",
         "rec": true
       }
     ]
