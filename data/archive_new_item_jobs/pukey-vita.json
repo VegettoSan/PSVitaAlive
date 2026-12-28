@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pukey-vita/bc658e5aa400124fb9fabf49303bb2cd5905aaf5948615513e17ff1590641715.png": "shot_01.png"
   },
   "attempted": [
-    "pukey-vita v1.02.vpk"
+    "pukey-vita v1.02.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-28T00:22:37+00:00",
