@@ -61,21 +61,6 @@
       "recovery_status": "VERIFYING",
       "recovery_detail": "Identical checkpoint bytes re-uploaded after spaced absence checks"
     },
-    "modernflow": {
-      "version": "0.6.5",
-      "source_url": "https://github.com/Eurycake/Modernflow/releases/download/v0.6.5/modernflow_v0.6.5.vpk",
-      "archive_identifier": "psvitaalive-modernflow",
-      "filename": "modernflow v0.6.5.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-28T11:31:07+00:00",
-      "size_bytes": 14618053,
-      "title_id": "MODFLWC01",
-      "sha256": "3c70df7b3c363d09c7d34e7feca04c9ace5f4332cde1f9a1c35743922c1433c1",
-      "md5": "5ad79c6a23faa794152c68af6ff77131",
-      "reconcile_checks": 0,
-      "retry_uploads": 0,
-      "last_checked_at": "2026-12-28T11:33:14+00:00"
-    },
     "retrovault-vita": {
       "version": "2.23",
       "source_url": "https://github.com/Humpelfunftel/RetroVault-Vita/releases/download/v2.23/RetroVault.vpk",
@@ -488,14 +473,6 @@
     }
   },
   "deferred": [
-    {
-      "app_id": "fifa-street-2-xbox-vita",
-      "version": "1.1",
-      "source_url": "https://github.com/vitarchy/fifa-street-2-xbox-vita/releases/download/v1.1/fifa-street-2-xbox-vita-1.1.vpk",
-      "queued_at": "2026-12-28T11:28:26+00:00",
-      "last_deferred_at": "2026-12-28T11:28:26+00:00",
-      "last_status": "VERIFYING"
-    },
     {
       "app_id": "modernflow",
       "version": "0.6.5",
