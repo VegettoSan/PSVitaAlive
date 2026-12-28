@@ -3,7 +3,7 @@
   "tid": "TAIZEPPELIN",
   "n": "Tai Zeppelin",
   "d": "A recovery menu at start for taiHEN plugins, with a file manager, memories and a report of what loads.",
-  "ld": "Hold Square (graphics) or R + Square (text) while the Vita starts; the buttons can be changed. If a plugin stops the start, the menu opens by itself the next time.\n\n- Start without plugins, leave one out, or turn it off in config.txt\n- File manager before the plugins load\n- Memories and SD: choose what goes on ux0:, check a card that the Vita wants to format, use the memories as a USB drive on a PC\n- Finds plugins that should not be together\n- A report of every start, with the reason next to what failed\n\nMade and tested on a PS Vita 1000 (OLED) with firmware 3.65 Ensō. Still in development: what is new in 2.0 has only passed tests on a PC and has yet to be tried on the console. Written with the help of AI.",
+  "ld": "Hold Square (graphics) or R + Square (text) while the Vita starts; the buttons can be changed. If a plugin stops the start, the menu opens by itself the next time.\n\n- Start without plugins, leave one out, or turn it off in config.txt\n- File manager before the plugins load\n- Memories and SD: choose what goes on ux0:, check a card that the Vita wants to format, use the memories as a USB drive on a PC\n- Finds plugins that should not be together\n- A report of every start, with the reason next to what failed\n\nMade and tested on a PS Vita 1000 (OLED) with firmware 3.65 Ensō. Still in development: what is new in 2.0.1 has only passed tests on a PC and has yet to be tried on the console. Written with the help of AI.",
   "aids": [
     "silvercrow"
   ],
@@ -12,10 +12,10 @@
     "recovery",
     "boot"
   ],
-  "v": "2.0",
+  "v": "2.0.1",
   "vd": "2026-12-28",
   "req": "- This link only copies the file. Add the line ur0:tai/taizeppelin.skprx by hand in ur0:tai/config.txt, as the FIRST line under *KERNEL: it sees only the plugins that come after it\n- Do not use it together with EmergencyMount\n- It does not see the plugins of boot_config.txt\n- On PlayStation TV there is no menu\n- Restart after installing, and keep a copy of config.txt on a PC. If the Vita does not start, turn it on holding L: plugins are skipped.",
-  "sz": 75820,
+  "sz": 76068,
   "st": "Verified",
   "ic": "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/master/AUTOPLUG2/sce_sys/icon0.png",
   "ss": [
@@ -26,8 +26,8 @@
     {
       "t": "Plugin",
       "n": "taizeppelin.skprx",
-      "u": "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/v3.1.0/AUTOPLUG2/resources/plugins/taizeppelin.skprx",
-      "sz": 75820,
+      "u": "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/v3.1.1/AUTOPLUG2/resources/plugins/taizeppelin.skprx",
+      "sz": 76068,
       "xp": "ur0:tai/",
       "sec": "none",
       "rq": true
@@ -48,5 +48,5 @@
       "u": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/issues"
     }
   ],
-  "rp": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/releases/tag/taizeppelin-v2.0"
+  "rp": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/releases/tag/taizeppelin-v2.0.1"
 }

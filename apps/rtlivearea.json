@@ -3,7 +3,7 @@
   "tid": "RTLIVEAREA",
   "n": "RtLiveArea",
   "d": "Another home screen for the PS Vita: Android, VitaFlix, PSVBBN and OSDPS2 styles, widgets and a quick panel. Beta.",
-  "ld": "A taiHEN plugin that changes the whole home screen. Styles: Android, VitaFlix, PSVBBN, OSDPS2 and Custom LiveArea, an app of yours in place of the home screen. Each style has its own options.\n\n- Widgets on Sony's own home screen too: clock, day, battery or free space\n- A quick panel to drag down from the top of the screen, also in games\n- Hidden applications that leave no hole\n- A page of news\n\nIts options are in the Vita's Settings: Theme & Background > Home Screen.\n\nBeta. Made and tested on a PS Vita 1000 (OLED) with firmware 3.65 Ensō. Still in development: what is new in 2.2.0 has only passed tests on a PC and has yet to be tried on the console. Written with the help of AI.",
+  "ld": "A taiHEN plugin that changes the whole home screen. Styles: Android, VitaFlix, PSVBBN, OSDPS2 and Custom LiveArea, an app of yours in place of the home screen. Each style has its own options.\n\n- Widgets on Sony's own home screen too: clock, day, battery or free space\n- A quick panel to drag down from the top of the screen, also in games\n- Hidden applications that leave no hole\n- A page of news\n\nIts options are in the Vita's Settings: Theme & Background > Home Screen.\n\nBeta. Made and tested on a PS Vita 1000 (OLED) with firmware 3.65 Ensō. Still in development: what is new in 2.2.1 has only passed tests on a PC and has yet to be tried on the console. Written with the help of AI.",
   "aids": [
     "silvercrow"
   ],
@@ -12,10 +12,10 @@
     "livearea",
     "interface"
   ],
-  "v": "2.2.0",
+  "v": "2.2.1",
   "vd": "2026-12-28",
   "req": "- Firmware 3.65 only, with Ensō or HENkaku\n- Both links install the same file: the first adds it to *main, the second to *NPXS10015 (Settings)\n- Do not use it together with the line of psp2xmb.suprx or VitaShade in config.txt\n- Restart after installing, and keep a copy of config.txt on a PC. If the Vita does not start, turn it on holding L: plugins are skipped.",
-  "sz": 168728,
+  "sz": 170464,
   "st": "Verified",
   "ic": "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/master/AUTOPLUG2/sce_sys/icon0.png",
   "ss": [
@@ -28,8 +28,8 @@
     {
       "t": "Plugin",
       "n": "rtlivearea.suprx (*main)",
-      "u": "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/v3.1.0/AUTOPLUG2/resources/plugins/rtlivearea.suprx",
-      "sz": 168728,
+      "u": "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/v3.1.1/AUTOPLUG2/resources/plugins/rtlivearea.suprx",
+      "sz": 170464,
       "xp": "ur0:tai/",
       "sec": "*main",
       "ln": "ur0:tai/rtlivearea.suprx",
@@ -38,8 +38,8 @@
     {
       "t": "Plugin",
       "n": "rtlivearea.suprx (*NPXS10015)",
-      "u": "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/v3.1.0/AUTOPLUG2/resources/plugins/rtlivearea.suprx",
-      "sz": 168728,
+      "u": "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/v3.1.1/AUTOPLUG2/resources/plugins/rtlivearea.suprx",
+      "sz": 170464,
       "xp": "ur0:tai/",
       "sec": "*NPXS10015",
       "ln": "ur0:/tai/rtlivearea.suprx",
@@ -61,5 +61,5 @@
       "u": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/issues"
     }
   ],
-  "rp": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/releases/tag/rtlivearea-v2.2.0"
+  "rp": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/releases/tag/rtlivearea-v2.2.1"
 }

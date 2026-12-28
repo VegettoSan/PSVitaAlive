@@ -25,7 +25,7 @@
     {
       "t": "Plugin",
       "n": "settingsdeploy.suprx",
-      "u": "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/v3.1.0/AUTOPLUG2/resources/plugins/settingsdeploy.suprx",
+      "u": "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/v3.1.1/AUTOPLUG2/resources/plugins/settingsdeploy.suprx",
       "sz": 15548,
       "xp": "ur0:tai/",
       "sec": "*NPXS10015",
@@ -35,7 +35,7 @@
     {
       "t": "Plugin",
       "n": "cfgk_v05.skprx (VitaDeploy 1.2.3 by SKGleba)",
-      "u": "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/v3.1.0/AUTOPLUG2/resources/plugins/cfgk_v05.skprx",
+      "u": "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/v3.1.1/AUTOPLUG2/resources/plugins/cfgk_v05.skprx",
       "sz": 5828,
       "xp": "ur0:data/settingsdeploy/",
       "sec": "none",
@@ -44,7 +44,7 @@
     {
       "t": "Plugin",
       "n": "naavls.skprx (VitaDeploy 1.2.3 by SKGleba)",
-      "u": "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/v3.1.0/AUTOPLUG2/resources/plugins/naavls.skprx",
+      "u": "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/v3.1.1/AUTOPLUG2/resources/plugins/naavls.skprx",
       "sz": 3814,
       "xp": "ur0:data/settingsdeploy/",
       "sec": "none",
