@@ -101,6 +101,21 @@
       "sha256": "ab8568daa29f2c05477b28f76dc3f871e62dfe6cd3ba84c7b000edf976bbc20c",
       "md5": "20b227c18025d6b05359ab143d17fdce",
       "reconcile_checks": 0,
+      "retry_uploads": 0,
+      "last_checked_at": "2026-12-28T22:33:35+00:00"
+    },
+    "kingdom-hearts-vita-remix": {
+      "version": "0.4.6",
+      "source_url": "https://github.com/ShayVD/kh1-vita/releases/download/v0.4.6/KH_VITA_REMIX_v0.4.6.vpk",
+      "archive_identifier": "kingdom-hearts-final-mix-ps2-ps-vita",
+      "filename": "kingdom-hearts-vita-remix v0.4.6.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-28T22:33:44+00:00",
+      "size_bytes": 4599266,
+      "title_id": "KHDC00001",
+      "sha256": "1586c0ed83b9ee1c163f1d0faa0569cb767d4140b31d5308cb58413643226f14",
+      "md5": "d7b7bfff08fbf052124d8e8113bd8cc3",
+      "reconcile_checks": 0,
       "retry_uploads": 0
     }
   },
@@ -530,6 +545,14 @@
       "source_url": "https://github.com/nyirsh/vitals/releases/download/2.9/psv-vitals-app.vpk",
       "queued_at": "2026-12-28T22:32:13+00:00",
       "last_deferred_at": "2026-12-28T22:32:13+00:00",
+      "last_status": "VERIFYING"
+    },
+    {
+      "app_id": "void-trader",
+      "version": "1.9.0",
+      "source_url": "https://github.com/Syncriel/void-trader/releases/download/v1.9.0/voidtrader-v1.9.0.vpk",
+      "queued_at": "2026-12-28T22:33:35+00:00",
+      "last_deferred_at": "2026-12-28T22:33:35+00:00",
       "last_status": "VERIFYING"
     }
   ]
