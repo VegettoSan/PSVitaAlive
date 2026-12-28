@@ -16,10 +16,10 @@
   "v": "1.0.0",
   "vd": "2026-12-13",
   "sz": 3278683,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/open-desktop-adventures/85a735cdf1ce4ff0d46f0d748eed4abf29c3e3fa8b31c33f8b81523ad63fd017.png",
+  "ic": "https://archive.org/download/psvitaalive-open-desktop-adventures-odaa00001/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/open-desktop-adventures/8e8c6adf0967638d233c59de1ecb30f43d5ded7f9a76e81b57238deb4fcc54ce.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/open-desktop-adventures/956f4ae81214fd87ccb78f17fa09fa9b4935e45b63367c3f6485fadc0fe9b717.png"
+    "https://archive.org/download/psvitaalive-open-desktop-adventures-odaa00001/shot_01.png",
+    "https://archive.org/download/psvitaalive-open-desktop-adventures-odaa00001/shot_02.png"
   ],
   "sn": "Orbit",
   "si": "gh:1198258913",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/sergiou87/open-desktop-adventures/releases/download/v1.0.0/open-desktop-adventures-v1.0.0-vita.vpk",
+      "u": "https://archive.org/download/psvitaalive-open-desktop-adventures-odaa00001/open-desktop-adventures%20v1.0.0.vpk",
       "rec": true
     }
   ]
