@@ -2958,6 +2958,9 @@
     "PBPIN6610": {
       "version": "1.1"
     },
+    "PCCZ00001": {
+      "version": "1.0.1"
+    },
     "PCEXHUMED": {
       "version": "v.1.0"
     },
@@ -2972,6 +2975,9 @@
     },
     "PCOS21047": {
       "version": "v.1.1"
+    },
+    "PCPF00001": {
+      "version": "1.0.0"
     },
     "PCSB00999": {
       "version": "v.1.0"
@@ -4118,6 +4124,9 @@
     },
     "SPCW00001": {
       "version": "1.0.4"
+    },
+    "SPDWKODI1": {
+      "version": "build-11 (pre-release)"
     },
     "SPED85632": {
       "version": "v.1.1"
