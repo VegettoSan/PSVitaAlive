@@ -37,7 +37,8 @@
   "attempted": [
     "kodi-vita build-11 -pre-release--97ad474bbef0c2b92c7b0dce.vpk",
     "icon0.png",
-    "shot_01.png"
+    "shot_01.png",
+    "shot_02.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-28T16:40:09+00:00",
