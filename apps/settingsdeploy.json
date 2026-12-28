@@ -2,8 +2,8 @@
   "id": "settingsdeploy",
   "tid": "SETTINGSDEPLOY",
   "n": "SettingsDeploy",
-  "d": "The menu of VitaDeploy inside the Vita's Settings. Experimental.",
-  "ld": "Adds the menu of VitaDeploy (by SKGleba, MIT) as the last entry of the Vita's Settings: file manager, install a different OS, app downloader, SD2Vita, formatting, battery, volume limit and more. Install HENkaku opens the browser at jailbreak.psp2.dev.\n\nEntries marked with ! can erase memories or change the firmware. They work only after turning on I Know What I Am Doing, which goes off after each one.\n\nMade and tested on a PS Vita 1000 (OLED) with firmware 3.65 Ensō. Still in development: what is new in 1.1 has only passed tests on a PC and has yet to be tried on the console. Written with the help of AI.",
+  "d": "The menu of VitaDeploy, by SKGleba, inside the Vita's own Settings. Experimental.",
+  "ld": "The menu of VitaDeploy, by SKGleba, inside the Vita's own Settings. Experimental.\n\nHow to use it:\n- Open the Vita's Settings and go to the last entry, VitaDeploy\n- Choose File Manager, Install a Different OS, App Downloader or Miscellaneous\n- Entries marked with ! can erase memories or change the firmware: they work only after you turn on I Know What I Am Doing, which goes off after each one\n\nWhat it does:\n- SD2Vita on grw0:, battery, volume limit and formatting work without the VitaDeploy app\n- Another firmware, App Downloader and internal memory card open VitaDeploy, which has to be installed\n- File Manager opens VitaShell, and Install HENkaku opens the browser at jailbreak.psp2.dev\n\nUsed on a PS Vita 1000 (OLED) with firmware 3.65 Ensō. Still in development: what is new in 1.1 has only passed tests on a PC. Written with the help of AI.",
   "aids": [
     "silvercrow"
   ],
@@ -14,7 +14,7 @@
   ],
   "v": "1.1",
   "vd": "2026-12-28",
-  "req": "- Firmware 3.60 or 3.65, with Ensō or HENkaku\n- Most entries need the VitaDeploy app\n- If you use yamt.suprx, its line has to stay last under *NPXS10015: move this one above it\n- Restart after installing, and keep a copy of config.txt on a PC. If the Vita does not start, turn it on holding L: plugins are skipped.",
+  "req": "- Firmware 3.60 or 3.65, with Ensō or HENkaku\n- Another firmware, App Downloader and internal memory card need the VitaDeploy app\n- If you use yamt.suprx, its line has to stay last under *NPXS10015: move this one above it\n- Restart after installing, and keep a copy of config.txt on a PC. If the Vita does not start, turn it on holding L: plugins are skipped.",
   "sz": 25190,
   "st": "Verified",
   "ic": "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/master/AUTOPLUG2/sce_sys/icon0.png",
