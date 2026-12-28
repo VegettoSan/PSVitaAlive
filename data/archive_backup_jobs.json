@@ -43,21 +43,6 @@
       "reconcile_checks": 0,
       "retry_uploads": 0,
       "last_checked_at": "2026-12-21T15:18:19+00:00"
-    },
-    "retrovault-vita": {
-      "version": "2.23",
-      "source_url": "https://github.com/Humpelfunftel/RetroVault-Vita/releases/download/v2.23/RetroVault.vpk",
-      "archive_identifier": "psvitaalive-retrovault-vita",
-      "filename": "retrovault-vita v2.23.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-28T12:19:53+00:00",
-      "size_bytes": 109778390,
-      "title_id": "RETROVLT1",
-      "sha256": "07d35b098854ae51be56452a6566f7e6643f43d2b2be05c5fc6cbf51b496b1c6",
-      "md5": "dcb5cb0887f6aae72a6e11c55a8c027b",
-      "reconcile_checks": 0,
-      "retry_uploads": 0,
-      "last_checked_at": "2026-12-28T12:22:49+00:00"
     }
   },
   "superseded": {
@@ -456,14 +441,6 @@
     }
   },
   "deferred": [
-    {
-      "app_id": "vitaforge",
-      "version": "0.1.22",
-      "source_url": "https://github.com/josephinoo/vitaForge/releases/download/v0.1.22/vitaforge.vpk",
-      "queued_at": "2026-12-27T13:18:22+00:00",
-      "last_deferred_at": "2026-12-28T11:35:02+00:00",
-      "last_status": "VERIFYING"
-    },
     {
       "app_id": "retrovault-vita",
       "version": "2.23",
