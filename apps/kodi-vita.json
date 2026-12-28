@@ -16,10 +16,10 @@
   "v": "build-11 (pre-release)",
   "vd": "2026-12-25",
   "sz": 51974817,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/kodi-vita/0118083abd39b739c7dae9d329560f9bc23e012056c6e57382416c08c2b2a3a0.png",
+  "ic": "https://archive.org/download/psvitaalive-kodi-vita-spdwkodi1/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/kodi-vita/9e65257c22db724e0ae145d8d232e592343100803d64ac8827602b4167b6527b.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/kodi-vita/066af51e2940e4c33453c43010ae8aa424cc1f3402b4c2dbdc0a118fb54a7e1b.png"
+    "https://archive.org/download/psvitaalive-kodi-vita-spdwkodi1/shot_01.png",
+    "https://archive.org/download/psvitaalive-kodi-vita-spdwkodi1/shot_02.png"
   ],
   "sn": "Orbit",
   "si": "gh:1510656015",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/SilverCrow2323/kodi-vita/releases/download/build-11/Kodi_SPDW_build11_public.vpk",
+      "u": "https://archive.org/download/psvitaalive-kodi-vita-spdwkodi1/kodi-vita%20build-11%20-pre-release--97ad474bbef0c2b92c7b0dce.vpk",
       "rec": true
     }
   ]
