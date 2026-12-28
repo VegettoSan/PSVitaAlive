@@ -2835,6 +2835,9 @@
     "OCTO00000": {
       "version": "v.1.0"
     },
+    "ODAA00001": {
+      "version": "1.0.0"
+    },
     "ODH000001": {
       "version": "v0.0.2"
     },
@@ -4133,6 +4136,9 @@
     },
     "SPORTPACK": {
       "version": "v.1.0"
+    },
+    "SPOTIVITA": {
+      "version": "0.1.1"
     },
     "SPPX12345": {
       "version": "v.1.0"
