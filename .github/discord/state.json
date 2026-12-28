@@ -801,6 +801,9 @@
     "CHEX00001": {
       "version": "v.1.0"
     },
+    "CHEX00004": {
+      "version": "2.0"
+    },
     "CHIAKI001": {
       "version": "0.06d"
     },
@@ -3056,6 +3059,9 @@
     },
     "PKGJ00000": {
       "version": "0.61-test0"
+    },
+    "PKGV00001": {
+      "version": "1.02"
     },
     "PKMNHG001": {
       "version": "1.0.0"
