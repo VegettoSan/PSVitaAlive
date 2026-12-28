@@ -1,0 +1,40 @@
+{
+  "id": "pukey-vita",
+  "tid": "PKGV00001",
+  "n": "PUKEY GODDESS SHOT TRICK",
+  "d": "PUKEY GODDESS SHOT TRICK port for PS Vita (port only, game files not included).",
+  "ld": "An unofficial PS Vita port of **PUKEY GODDESS SHOT TRICK** by **Alliance Arts** and **WHO YOU** (*Drunken Goddess Reflux* on the English Steam page). The program is new, written for the console: it runs the game's own scripts and draws the game with vitaGL.",
+  "aids": [
+    "samicocm12"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- You need a modified Vita (HENkaku / Ensō, see vita.hacks.guide (https://vita.hacks.guide)), with about 1.5 GB free on the memory card.\n- Search data folder on reddit, you can find many links, and put at ux0:data\n- Save files: GameData.sav and ChallengeData.sav, in ux0:data/PukeyVita/. Copy them before an update.",
+  "st": "Archive",
+  "v": "1.02",
+  "vd": "2026-12-25",
+  "sz": 2630064,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pukey-vita/a9ff663a57b62de1c8634d2fe1d6ac4c703873d831740f23b072a0cb35e1a8c9.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pukey-vita/bc658e5aa400124fb9fabf49303bb2cd5905aaf5948615513e17ff1590641715.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1511183772",
+  "su": "https://github.com/samicocm12/pukey-vita",
+  "rp": "https://github.com/samicocm12/pukey-vita/releases/tag/v1.02",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/samicocm12/pukey-vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/samicocm12/pukey-vita/releases/download/v1.02/PukeyVita.vpk",
+      "rec": true
+    }
+  ]
+}
