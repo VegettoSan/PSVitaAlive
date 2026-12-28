@@ -191,7 +191,8 @@
       "sha256": "9f870ac06ca64b22c0837c6947148b2b666bfb0ca2ea5e84e9439afb7207635c",
       "md5": "cc0b2a6d895bb7b0a8488f7f9bf2194c",
       "reconcile_checks": 0,
-      "retry_uploads": 0
+      "retry_uploads": 0,
+      "last_checked_at": "2026-12-28T22:46:09+00:00"
     }
   },
   "superseded": {
@@ -595,8 +596,8 @@
       "version": "0.3.0",
       "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
       "queued_at": "2026-12-15T17:26:02+00:00",
-      "last_deferred_at": "2026-12-28T16:29:12+00:00",
-      "last_status": "WAITING_SOURCE"
+      "last_deferred_at": "2026-12-28T22:46:25+00:00",
+      "last_status": "DEFERRED"
     },
     {
       "app_id": "vita-return-to-launcher",
@@ -669,6 +670,38 @@
       "queued_at": "2026-12-28T22:44:10+00:00",
       "last_deferred_at": "2026-12-28T22:44:10+00:00",
       "last_status": "VERIFYING"
+    },
+    {
+      "app_id": "bejeweled3-xbox360ver-vita-port",
+      "version": "1.2.1",
+      "source_url": "https://github.com/creeperhat4-del/bejeweled3-xbox360ver-vita-port/releases/download/v1.2.1/bejeweled3.vpk",
+      "queued_at": "2026-12-28T22:46:09+00:00",
+      "last_deferred_at": "2026-12-28T22:46:09+00:00",
+      "last_status": "VERIFYING"
+    },
+    {
+      "app_id": "shin-megami-tensei-digital-devil-saga-1",
+      "version": "r423",
+      "source_url": "https://github.com/zilla416/DDS-port-releases/releases/download/rp423/dds1_rp423.vpk",
+      "queued_at": "2026-12-28T22:46:25+00:00",
+      "last_deferred_at": "2026-12-28T22:46:25+00:00",
+      "last_status": "DEFERRED"
+    },
+    {
+      "app_id": "nfs-most-wanted",
+      "version": "1.7.3-beta1",
+      "source_url": "https://github.com/germanalvarez15/nfsmw-vita/releases/download/1.7.3-beta1/nfsmw.vpk",
+      "queued_at": "2026-12-28T22:46:25+00:00",
+      "last_deferred_at": "2026-12-28T22:46:25+00:00",
+      "last_status": "DEFERRED"
+    },
+    {
+      "app_id": "fear-and-hunger",
+      "version": "0.8.5",
+      "source_url": "https://github.com/sweetpalma/fear-and-hunger-vita/releases/download/v0.8.5/funger.vpk",
+      "queued_at": "2026-12-28T22:46:25+00:00",
+      "last_deferred_at": "2026-12-28T22:46:25+00:00",
+      "last_status": "DEFERRED"
     }
   ]
 }
