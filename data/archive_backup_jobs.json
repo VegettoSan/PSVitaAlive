@@ -442,14 +442,6 @@
   },
   "deferred": [
     {
-      "app_id": "retrovault-vita",
-      "version": "2.23",
-      "source_url": "https://github.com/Humpelfunftel/RetroVault-Vita/releases/download/v2.23/RetroVault.vpk",
-      "queued_at": "2026-12-28T12:22:49+00:00",
-      "last_deferred_at": "2026-12-28T12:22:49+00:00",
-      "last_status": "VERIFYING"
-    },
-    {
       "app_id": "vitatrophy",
       "version": "0.3.0",
       "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
