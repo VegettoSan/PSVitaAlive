@@ -57,7 +57,7 @@
       "md5": "64818b29c80f9e98d56756b61e6a4234",
       "reconcile_checks": 0,
       "retry_uploads": 1,
-      "last_checked_at": "2026-12-28T11:33:52+00:00",
+      "last_checked_at": "2026-12-28T11:35:02+00:00",
       "recovery_status": "VERIFYING",
       "recovery_detail": "Identical checkpoint bytes re-uploaded after spaced absence checks"
     },
@@ -489,22 +489,6 @@
   },
   "deferred": [
     {
-      "app_id": "vitatrophy",
-      "version": "0.3.0",
-      "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
-      "queued_at": "2026-12-15T17:26:02+00:00",
-      "last_deferred_at": "2026-12-28T06:13:18+00:00",
-      "last_status": "WAITING_SOURCE"
-    },
-    {
-      "app_id": "vitaforge",
-      "version": "0.1.22",
-      "source_url": "https://github.com/josephinoo/vitaForge/releases/download/v0.1.22/vitaforge.vpk",
-      "queued_at": "2026-12-27T13:18:22+00:00",
-      "last_deferred_at": "2026-12-28T06:15:09+00:00",
-      "last_status": "VERIFYING"
-    },
-    {
       "app_id": "fifa-street-2-xbox-vita",
       "version": "1.1",
       "source_url": "https://github.com/vitarchy/fifa-street-2-xbox-vita/releases/download/v1.1/fifa-street-2-xbox-vita-1.1.vpk",
@@ -519,6 +503,22 @@
       "queued_at": "2026-12-28T11:33:14+00:00",
       "last_deferred_at": "2026-12-28T11:33:14+00:00",
       "last_status": "VERIFYING"
+    },
+    {
+      "app_id": "vitaforge",
+      "version": "0.1.22",
+      "source_url": "https://github.com/josephinoo/vitaForge/releases/download/v0.1.22/vitaforge.vpk",
+      "queued_at": "2026-12-27T13:18:22+00:00",
+      "last_deferred_at": "2026-12-28T11:35:02+00:00",
+      "last_status": "VERIFYING"
+    },
+    {
+      "app_id": "vitatrophy",
+      "version": "0.3.0",
+      "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
+      "queued_at": "2026-12-15T17:26:02+00:00",
+      "last_deferred_at": "2026-12-28T11:35:10+00:00",
+      "last_status": "WAITING_SOURCE"
     }
   ]
 }
