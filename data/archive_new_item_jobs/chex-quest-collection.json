@@ -1,0 +1,74 @@
+{
+  "app_id": "chex-quest-collection",
+  "identifier": "psvitaalive-chex-quest-collection-chex00004",
+  "source_url": "https://github.com/SancioPanza88/chex-quest-collection/releases/download/v2.0/ChexQuestCollection.vpk",
+  "files": {
+    "chex-quest-collection v2.0.vpk": {
+      "size": 2289411,
+      "md5": "a7073e4806736086bd900127127ce79d",
+      "sha256": "e64158b0503b1fc14481f14326df78da03880eff02f63bc7bf8fe5d9dcfb9dc4"
+    },
+    "icon0.png": {
+      "size": 3344,
+      "md5": "c7041b56f9403a214ec10ce7427b94de",
+      "sha256": "32b86ed3a082d9dba074e3574ab0575f65f7860e84632726db110e6d66015348"
+    },
+    "shot_01.png": {
+      "size": 8654,
+      "md5": "e688511e022af91038f28c129fa52998",
+      "sha256": "d911884a34877cbc5c3bddc123933efb4c6df178c1c241e337e61b9d67b9806c"
+    },
+    "shot_02.png": {
+      "size": 52360,
+      "md5": "329eceda56ca2300b26e5a6856d137d2",
+      "sha256": "5c78952ee17e37bdf91341db53770daf759b646ac16eff6c5efeec9aea743a22"
+    },
+    "shot_03.png": {
+      "size": 8716,
+      "md5": "f824654f704bc657783da0034b2905a9",
+      "sha256": "d5b56bb00a6f5a709cc480867ce22739e320a1181447cf0d2e5006dbb1743fd3"
+    },
+    "shot_04.png": {
+      "size": 8651,
+      "md5": "5d9d3a87091f4e9261064531602c0e62",
+      "sha256": "7396e3f22cc588345b723e0a788c034b08dd1745a28c5a23fba7bb85f7e9c54c"
+    },
+    "shot_05.png": {
+      "size": 18110,
+      "md5": "487a3135e1e3c22e504bd34b6fe48082",
+      "sha256": "0089ba6345e630a6bac66bf6620e97c869bef1b163280e5ccf800580d53f0375"
+    },
+    "SOURCES.txt": {
+      "size": 1435,
+      "md5": "393d9f8a7e4f4d9772f7ca39e2891648",
+      "sha256": "da9d67649ab88e514ac371b09ba46171251c398f235153899237b21a6b55a394"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/chex-quest-collection/32b86ed3a082d9dba074e3574ab0575f65f7860e84632726db110e6d66015348.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/chex-quest-collection/d911884a34877cbc5c3bddc123933efb4c6df178c1c241e337e61b9d67b9806c.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/chex-quest-collection/5c78952ee17e37bdf91341db53770daf759b646ac16eff6c5efeec9aea743a22.png": "shot_02.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/chex-quest-collection/d5b56bb00a6f5a709cc480867ce22739e320a1181447cf0d2e5006dbb1743fd3.png": "shot_03.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/chex-quest-collection/7396e3f22cc588345b723e0a788c034b08dd1745a28c5a23fba7bb85f7e9c54c.png": "shot_04.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/chex-quest-collection/0089ba6345e630a6bac66bf6620e97c869bef1b163280e5ccf800580d53f0375.png": "shot_05.png"
+  },
+  "attempted": [
+    "chex-quest-collection v2.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-28T00:19:17+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "CHEX00004",
+    "name": "Chex Quest Collection",
+    "search_title": "Chex Quest Collection",
+    "version": "2.0",
+    "repo": "SancioPanza88/chex-quest-collection",
+    "tag": "v2.0",
+    "asset": "ChexQuestCollection.vpk",
+    "url": "https://github.com/SancioPanza88/chex-quest-collection/releases/download/v2.0/ChexQuestCollection.vpk",
+    "size": 2289411,
+    "sha256": "e64158b0503b1fc14481f14326df78da03880eff02f63bc7bf8fe5d9dcfb9dc4",
+    "creator": "SancioPanza88"
+  }
+}
