@@ -1,0 +1,35 @@
+{
+  "id": "animal-crossing-wild-world",
+  "tid": "ACWW00001",
+  "n": "Animal Crossing: Wild World",
+  "d": "Native Vita port of Animal Crossing : Wild World (DS), based of the decompilation",
+  "ld": "Native port running on 60fps, 960 × 544 pixels, multi-lang,ds save support and with a single screen layout.\nVarious qol features and vita specific ones like a sky camera.\nPut your own PAL acww.nds rom under data/acww\n(US rom also supported but its missing the pal languages)",
+  "aids": [
+    "ayarmz"
+  ],
+  "cid": "ports",
+  "sids": [
+    "simulation",
+    "casual"
+  ],
+  "v": "v0.91",
+  "vd": "2026-12-28",
+  "req": "capunlocker",
+  "sz": 4089446,
+  "st": "Verified",
+  "l": [
+    {
+      "t": "Download",
+      "n": "v0.91",
+      "u": "https://github.com/ayarmz/acww-Vita/releases/download/v0.91/acww_vita.vpk",
+      "sz": 4089446,
+      "rec": true
+    }
+  ],
+  "ic": "https://raw.githubusercontent.com/ayarmz/acww-Vita/main/sce_sys/icon0.png",
+  "ss": [
+    "https://raw.githubusercontent.com/ayarmz/acww-Vita/refs/heads/main/sce_sys/livearea/contents/bg.png"
+  ],
+  "su": "https://github.com/ayarmz/acww-Vita",
+  "cl": "Bug Fixes\n\n    Fixed indoor floor wobble/jitter and outdoor tile seams occurring after entering a house a second time with 60 FPS interpolation enabled (proper display-list cache & interpolation reset on scene transitions).\n\nNew Features & Improvements\n\n    Full 5-Language Native Menu: Added complete German, English, French, Italian, and Spanish (PAL) localizations for the SELECT menu with auto-detection based on Vita system language and an expanded Latin-1 font atlas.\n    Shoe & Sock Changer: Added shoe and sock color customization directly alongside Face & Tan in the Look tab, featuring a redesigned 2-column live-preview bar and .sav persistence (compatible with AC:WW+ / acww-3ds).\n    Visual & Battery Defaults: Set default MSAA to 2x and default GPU clock to 166 MHz for cleaner image quality and better battery life out of the box (existing config.ini files keep their saved settings)."
+}
