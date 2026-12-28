@@ -30,5 +30,8 @@
   "su": "https://github.com/DarthZephyrus",
   "rp": "https://github.com/DarthZephyrus/Cube-Dash-VITA/releases/tag/v1.2",
   "cl": "- Added Endless Mode and a records feature so you can see your best records\n- Added coins and skin customisation\n- Improved visual effects",
-  "dsz": 850000
+  "dsz": 850000,
+  "ss": [
+    "https://archive.org/details/cube-dash-1.1.3"
+  ]
 }

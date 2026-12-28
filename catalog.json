@@ -106,8 +106,8 @@
     "id": "autoplugin-rt3",
     "tid": "RTAP00001",
     "n": "AutoPlugin Rt:3rd",
-    "d": "Installs and manages PS Vita plugins, homebrew and boot settings from one place. Based on AutoPlugin II.",
-    "ld": "Based on AutoPlugin II by theheroGAC and ONElua (CC BY-SA 4.0).\n\n- Plugins by category and by game, with parts, conflicts and firmware checked before config.txt is written, and once more before a restart\n- Release date of each plugin; the outdated ones can be hidden\n- Backup and profiles of config.txt, and an undo for updates that go wrong\n- SD2Vita drivers, screen and speed with plain names and switches, boot animations and sounds with preview, Quick Menu\n- Apps, saves and useless files\n- 11 languages\n\nIt comes with Tai Zeppelin, a recovery menu at start, RtLiveArea, another home screen, and SettingsDeploy.\n\nMade and tested on a PS Vita 1000 (OLED) with firmware 3.65 Ensō. Still in development: what is new in 3.1.0 has only passed tests on a PC and has yet to be tried on the console. Written with the help of AI.",
+    "d": "Installs, updates and repairs the plugins of your PS Vita from one app, with a check before anything is written.",
+    "ld": "Installs, updates and repairs the plugins of your PS Vita from one app, with a check before anything is written.\n\nHow to use it:\n- Copy ur0:tai/config.txt to a PC, then open the app\n- Open Vita plugins, choose one and press Square to install it\n- Press Select on an installed plugin to turn it on or off\n- Restart the Vita when you have finished: the app checks for conflicts first\n- If the Vita does not start, turn it on holding L, open the app and choose Vita plugins > Restore the previous config.txt\n\nWhat it does:\n- Plugins by category and by game, with their date, parts, conflicts and firmware\n- Backup and profiles of config.txt, and an undo for updates\n- SD2Vita, screen and speed, boot animations and sounds, Quick Menu\n- Apps, saves and useless files, in 11 languages\n- Tai Zeppelin, RtLiveArea and SettingsDeploy are in the plugin list\n\nBased on AutoPlugin II by theheroGAC and ONElua (CC BY-SA 4.0). Used on a PS Vita 1000 (OLED) with firmware 3.65 Ensō. Still in development: what is new in 3.1.2 has only passed tests on a PC. Written with the help of AI.",
     "aids": [
       "silvercrow"
     ],
@@ -116,10 +116,10 @@
       "system",
       "quality-of-life"
     ],
-    "v": "3.1.0",
+    "v": "3.1.2",
     "vd": "2026-12-28",
     "req": "- Ensō or HENkaku, with unsafe homebrew enabled\n- Plugin files are downloaded when you install them\n- Plugins can stop the console from starting: keep a copy of config.txt, and hold L at start to skip them",
-    "sz": 8596747,
+    "sz": 9284946,
     "st": "Verified",
     "ic": "https://archive.org/download/psvitaalive-autoplugin-rt3-rtap00001/icon0.png",
     "ss": [
@@ -131,8 +131,8 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-autoplugin-rt3-rtap00001/autoplugin-rt3%20v3.1.0.vpk",
-        "sz": 8596747,
+        "u": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/releases/download/v3.1.2/AutoPluginRt3-v3.1.2-standard.vpk",
+        "sz": 9284946,
         "rec": true
       },
       {
@@ -151,7 +151,7 @@
         "u": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/issues"
       }
     ],
-    "rp": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/releases/tag/v3.1.0"
+    "rp": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/releases/tag/v3.1.2"
   },
   {
     "id": "bejeweled3-xbox360ver-vita-port",
@@ -195,6 +195,43 @@
         "u": "https://github.com/creeperhat4-del/bejeweled3-xbox360ver-vita-port/releases/download/v1.2.1/bejeweled3.vpk",
         "rec": true
       }
+    ]
+  },
+  {
+    "id": "cubedash",
+    "tid": "CDSH00006",
+    "n": "CubeDash",
+    "d": "Port of my unity 2021 game remade with C/C++ for the vita",
+    "ld": "A port i made thanks to OpenAi codex for a game i made originally back in 2021 using unity, now its remade in C/C++ to make it very lightweight for the vita",
+    "aids": [
+      "darthzephyrus"
+    ],
+    "cid": "ports",
+    "sids": [
+      "arcade"
+    ],
+    "v": "1.2",
+    "vd": "2026-12-28",
+    "req": "No kernel plugins required, just install the VPK",
+    "sz": 902144,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "CubeDash",
+        "u": "https://archive.org/details/cube-dash-1.1.3",
+        "sz": 870400,
+        "rec": true
+      }
+    ],
+    "ic": "https://archive.org/details/cube-dash-1.1.3",
+    "sn": "GitHub",
+    "su": "https://github.com/DarthZephyrus",
+    "rp": "https://github.com/DarthZephyrus/Cube-Dash-VITA/releases/tag/v1.2",
+    "cl": "- Added Endless Mode and a records feature so you can see your best records\n- Added coins and skin customisation\n- Improved visual effects",
+    "dsz": 850000,
+    "ss": [
+      "https://archive.org/details/cube-dash-1.1.3"
     ]
   },
   {
@@ -645,8 +682,8 @@
     "id": "rtlivearea",
     "tid": "RTLIVEAREA",
     "n": "RtLiveArea",
-    "d": "Another home screen for the PS Vita: Android, VitaFlix, PSVBBN and OSDPS2 styles, widgets and a quick panel. Beta.",
-    "ld": "A taiHEN plugin that changes the whole home screen. Styles: Android, VitaFlix, PSVBBN, OSDPS2 and Custom LiveArea, an app of yours in place of the home screen. Each style has its own options.\n\n- Widgets on Sony's own home screen too: clock, day, battery or free space\n- A quick panel to drag down from the top of the screen, also in games\n- Hidden applications that leave no hole\n- A page of news\n\nIts options are in the Vita's Settings: Theme & Background > Home Screen.\n\nBeta. Made and tested on a PS Vita 1000 (OLED) with firmware 3.65 Ensō. Still in development: what is new in 2.2.0 has only passed tests on a PC and has yet to be tried on the console. Written with the help of AI.",
+    "d": "Another home screen for the PS Vita, in the style of Android, VitaFlix, PSVBBN or OSDPS2, with widgets and a quick panel. Beta.",
+    "ld": "Another home screen for the PS Vita, in the style of Android, VitaFlix, PSVBBN or OSDPS2, with widgets and a quick panel. Beta.\n\nHow to use it:\n- Open the Vita's Settings > Theme & Background > Home Screen and choose a style: no restart needed\n- On the home screen, SELECT + right or left goes to the next or previous style\n- SELECT + down, or a finger down from the top edge, opens the quick panel. In a game hold PS, then press SELECT\n- SELECT + up opens the news\n- To go back to Sony's home screen, choose Original\n\nWhat it does:\n- Widgets on Sony's own home screen too: clock, day, battery or free space\n- Custom LiveArea: an app of yours in place of the home screen. Hold L on the way back for Sony's\n- Hidden applications that leave no hole\n\nUsed on a PS Vita 1000 (OLED) with firmware 3.65 Ensō. Still in development: what is new in 2.2.1 has only passed tests on a PC. Written with the help of AI.",
     "aids": [
       "silvercrow"
     ],
@@ -655,10 +692,10 @@
       "livearea",
       "interface"
     ],
-    "v": "2.2.0",
+    "v": "2.2.1",
     "vd": "2026-12-28",
     "req": "- Firmware 3.65 only, with Ensō or HENkaku\n- Both links install the same file: the first adds it to *main, the second to *NPXS10015 (Settings)\n- Do not use it together with the line of psp2xmb.suprx or VitaShade in config.txt\n- Restart after installing, and keep a copy of config.txt on a PC. If the Vita does not start, turn it on holding L: plugins are skipped.",
-    "sz": 168728,
+    "sz": 170464,
     "st": "Verified",
     "ic": "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/master/AUTOPLUG2/sce_sys/icon0.png",
     "ss": [
@@ -671,8 +708,8 @@
       {
         "t": "Plugin",
         "n": "rtlivearea.suprx (*main)",
-        "u": "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/v3.1.0/AUTOPLUG2/resources/plugins/rtlivearea.suprx",
-        "sz": 168728,
+        "u": "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/v3.1.1/AUTOPLUG2/resources/plugins/rtlivearea.suprx",
+        "sz": 170464,
         "xp": "ur0:tai/",
         "sec": "*main",
         "ln": "ur0:tai/rtlivearea.suprx",
@@ -681,8 +718,8 @@
       {
         "t": "Plugin",
         "n": "rtlivearea.suprx (*NPXS10015)",
-        "u": "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/v3.1.0/AUTOPLUG2/resources/plugins/rtlivearea.suprx",
-        "sz": 168728,
+        "u": "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/v3.1.1/AUTOPLUG2/resources/plugins/rtlivearea.suprx",
+        "sz": 170464,
         "xp": "ur0:tai/",
         "sec": "*NPXS10015",
         "ln": "ur0:/tai/rtlivearea.suprx",
@@ -704,7 +741,7 @@
         "u": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/issues"
       }
     ],
-    "rp": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/releases/tag/rtlivearea-v2.2.0"
+    "rp": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/releases/tag/rtlivearea-v2.2.1"
   },
   {
     "id": "rustedmossvita",
@@ -751,8 +788,8 @@
     "id": "settingsdeploy",
     "tid": "SETTINGSDEPLOY",
     "n": "SettingsDeploy",
-    "d": "The menu of VitaDeploy inside the Vita's Settings. Experimental.",
-    "ld": "Adds the menu of VitaDeploy (by SKGleba, MIT) as the last entry of the Vita's Settings: file manager, install a different OS, app downloader, SD2Vita, formatting, battery, volume limit and more. Install HENkaku opens the browser at jailbreak.psp2.dev.\n\nEntries marked with ! can erase memories or change the firmware. They work only after turning on I Know What I Am Doing, which goes off after each one.\n\nMade and tested on a PS Vita 1000 (OLED) with firmware 3.65 Ensō. Still in development: what is new in 1.1 has only passed tests on a PC and has yet to be tried on the console. Written with the help of AI.",
+    "d": "The menu of VitaDeploy, by SKGleba, inside the Vita's own Settings. Experimental.",
+    "ld": "The menu of VitaDeploy, by SKGleba, inside the Vita's own Settings. Experimental.\n\nHow to use it:\n- Open the Vita's Settings and go to the last entry, VitaDeploy\n- Choose File Manager, Install a Different OS, App Downloader or Miscellaneous\n- Entries marked with ! can erase memories or change the firmware: they work only after you turn on I Know What I Am Doing, which goes off after each one\n\nWhat it does:\n- SD2Vita on grw0:, battery, volume limit and formatting work without the VitaDeploy app\n- Another firmware, App Downloader and internal memory card open VitaDeploy, which has to be installed\n- File Manager opens VitaShell, and Install HENkaku opens the browser at jailbreak.psp2.dev\n\nUsed on a PS Vita 1000 (OLED) with firmware 3.65 Ensō. Still in development: what is new in 1.1 has only passed tests on a PC. Written with the help of AI.",
     "aids": [
       "silvercrow"
     ],
@@ -763,7 +800,7 @@
     ],
     "v": "1.1",
     "vd": "2026-12-28",
-    "req": "- Firmware 3.60 or 3.65, with Ensō or HENkaku\n- Most entries need the VitaDeploy app\n- If you use yamt.suprx, its line has to stay last under *NPXS10015: move this one above it\n- Restart after installing, and keep a copy of config.txt on a PC. If the Vita does not start, turn it on holding L: plugins are skipped.",
+    "req": "- Firmware 3.60 or 3.65, with Ensō or HENkaku\n- Another firmware, App Downloader and internal memory card need the VitaDeploy app\n- If you use yamt.suprx, its line has to stay last under *NPXS10015: move this one above it\n- Restart after installing, and keep a copy of config.txt on a PC. If the Vita does not start, turn it on holding L: plugins are skipped.",
     "sz": 25190,
     "st": "Verified",
     "ic": "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/master/AUTOPLUG2/sce_sys/icon0.png",
@@ -774,7 +811,7 @@
       {
         "t": "Plugin",
         "n": "settingsdeploy.suprx",
-        "u": "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/v3.1.0/AUTOPLUG2/resources/plugins/settingsdeploy.suprx",
+        "u": "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/v3.1.1/AUTOPLUG2/resources/plugins/settingsdeploy.suprx",
         "sz": 15548,
         "xp": "ur0:tai/",
         "sec": "*NPXS10015",
@@ -784,7 +821,7 @@
       {
         "t": "Plugin",
         "n": "cfgk_v05.skprx (VitaDeploy 1.2.3 by SKGleba)",
-        "u": "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/v3.1.0/AUTOPLUG2/resources/plugins/cfgk_v05.skprx",
+        "u": "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/v3.1.1/AUTOPLUG2/resources/plugins/cfgk_v05.skprx",
         "sz": 5828,
         "xp": "ur0:data/settingsdeploy/",
         "sec": "none",
@@ -793,7 +830,7 @@
       {
         "t": "Plugin",
         "n": "naavls.skprx (VitaDeploy 1.2.3 by SKGleba)",
-        "u": "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/v3.1.0/AUTOPLUG2/resources/plugins/naavls.skprx",
+        "u": "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/v3.1.1/AUTOPLUG2/resources/plugins/naavls.skprx",
         "sz": 3814,
         "xp": "ur0:data/settingsdeploy/",
         "sec": "none",
@@ -908,11 +945,60 @@
     ]
   },
   {
+    "id": "sw-racer-vita",
+    "tid": "BYTS00001",
+    "n": "Star Wars Episode I: Racer",
+    "d": "Unofficial PS Vita port of the GOG PC version with full widescreen at 960x544 and about 30-40 fps in races. No game files or VPK included; build the VPK yourself from your own copy.",
+    "ld": "Unofficial PS Vita port of the Windows PC version of Star Wars Episode I: Racer (1999). It runs the original game executable from your own GOG copy.\n\n- Fully playable single player with full widescreen at 960x544 and the full draw distance of the PC version.\n- About 30-40 fps in races on a Vita at maximum clocks with PSVshell (500 MHz CPU), for example about 42 fps on Boonta Training Course and 35 fps on Spice Mine Run.\n- Not a source port: most of the game code is statically recompiled from x86 to ARM ahead of time, the rest runs in an x86 emulator (Unicorn), and the most expensive paths (transforms, lighting, clipping, collision, drawing) are rewritten natively for the Vita.\n- DirectDraw, Direct3D and DirectSound reimplemented on top of vitaGL. Game logic, 3D scene, rendering and helper work run on separate CPU cores.\n\nBETA (0.9.0-beta.3): some screens outside races are still slow and a few graphics bugs are known, see Known issues in the README. Multiplayer is not supported.\n\nNO GAME FILES OR VPK ARE INCLUDED. The VPK contains code translated from the game's executable, so it is not distributed. Build your own VPK from your own copy of the game with one command, release/build_all.sh (Docker on macOS, Linux or Windows with WSL 2). It finds the game, builds the VPK and prepares the SW_RACER folder for ux0:data/. The listed size is the size of the built VPK; the game data needs about 500 MB more.\n\nMade with AI coding assistants (OpenAI Codex, then Claude by Anthropic). The maintainer directed the work and tested it on real PS Vita hardware.",
+    "aids": [
+      "bytesilence"
+    ],
+    "cid": "ports",
+    "sids": [
+      "racing"
+    ],
+    "v": "0.9.0-beta.3",
+    "vd": "2026-12-28",
+    "req": "- Homebrew-enabled PS Vita (HENkaku / Ensō) with VitaShell; tested on PS Vita 1000 and 2000, PS TV not tested yet\n- ur0:data/libshacccg.suprx (extract with ShaRKBR33D)\n- About 550 MB free on ux0:\n- Recommended: PSVshell at maximum clocks (500 MHz CPU, 222 MHz GPU and bus, 166 MHz XBAR; profile included) and CapUnlocker\n- Your own copy of STAR WARS Episode I Racer from GOG, build 51219387389185305 (offline installer 1.0 hotfix3 (20791))\n- A PC with Docker (at least 4 GB of memory for containers); tested on macOS and Windows 10 with WSL 2\n- Game data, saves and logs are stored in ux0:data/SW_RACER/",
+    "sz": 12253173,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/bytesilence/sw-racer-vita"
+      },
+      {
+        "t": "Official Website",
+        "n": "Release Page",
+        "u": "https://github.com/bytesilence/sw-racer-vita/releases/tag/v0.9.0-beta.3"
+      },
+      {
+        "t": "Documentation",
+        "n": "Build Guide",
+        "u": "https://github.com/bytesilence/sw-racer-vita#building-the-vpk"
+      },
+      {
+        "t": "Issues",
+        "n": "Issues",
+        "u": "https://github.com/bytesilence/sw-racer-vita/issues"
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/bytesilence/sw-racer-vita/main/release/artwork/icon-512.png",
+    "cl": "0.9.0-beta.3: Fixes a rare crash at the start of a race, please update.\n0.9.0-beta.2: Much faster loading (main menu 16 s to 3 s, tracks 13 s to 4 s), faster menus and races, one-command build, smaller VPK.\n0.9.0-beta.1: First public beta. Full single player, widescreen 960x544, about 30-40 fps in races.",
+    "sn": "GitHub",
+    "su": "https://github.com/bytesilence/sw-racer-vita",
+    "rp": "https://github.com/bytesilence/sw-racer-vita/releases/tag/v0.9.0-beta.3",
+    "ss": [
+      "https://raw.githubusercontent.com/bytesilence/sw-racer-vita/main/release/artwork/icon-512.png"
+    ]
+  },
+  {
     "id": "tai-zeppelin",
     "tid": "TAIZEPPELIN",
     "n": "Tai Zeppelin",
-    "d": "A recovery menu at start for taiHEN plugins, with a file manager, memories and a report of what loads.",
-    "ld": "Hold Square (graphics) or R + Square (text) while the Vita starts; the buttons can be changed. If a plugin stops the start, the menu opens by itself the next time.\n\n- Start without plugins, leave one out, or turn it off in config.txt\n- File manager before the plugins load\n- Memories and SD: choose what goes on ux0:, check a card that the Vita wants to format, use the memories as a USB drive on a PC\n- Finds plugins that should not be together\n- A report of every start, with the reason next to what failed\n\nMade and tested on a PS Vita 1000 (OLED) with firmware 3.65 Ensō. Still in development: what is new in 2.0 has only passed tests on a PC and has yet to be tried on the console. Written with the help of AI.",
+    "d": "A recovery menu that opens before the other plugins, so the Vita can start even when one of them stops it.",
+    "ld": "A recovery menu that opens before the other plugins, so the Vita can start even when one of them stops it.\n\nHow to start it:\n- Turn on or restart the Vita and hold Square: the graphic menu opens\n- Hold R + Square instead for the text menu\n- If a plugin stopped the last start, the menu opens by itself and after 20 seconds goes on without that plugin\n- To change the buttons, use Options in the menu, or AutoPlugin Rt:3rd\n\nWhat you can do there:\n- Start without plugins, leave one out, or turn it off in config.txt\n- Files: copy, move, rename and delete before the plugins load\n- Memory and SD: choose what goes on ux0:, check a card that the Vita wants to format, use the memories as a USB drive on a PC\n- Read the report of every start, with the reason next to what failed\n\nUsed on a PS Vita 1000 (OLED) with firmware 3.65 Ensō. Still in development: what is new in 2.0.1 has only passed tests on a PC. Written with the help of AI.",
     "aids": [
       "silvercrow"
     ],
@@ -921,10 +1007,10 @@
       "recovery",
       "boot"
     ],
-    "v": "2.0",
+    "v": "2.0.1",
     "vd": "2026-12-28",
     "req": "- This link only copies the file. Add the line ur0:tai/taizeppelin.skprx by hand in ur0:tai/config.txt, as the FIRST line under *KERNEL: it sees only the plugins that come after it\n- Do not use it together with EmergencyMount\n- It does not see the plugins of boot_config.txt\n- On PlayStation TV there is no menu\n- Restart after installing, and keep a copy of config.txt on a PC. If the Vita does not start, turn it on holding L: plugins are skipped.",
-    "sz": 75820,
+    "sz": 76068,
     "st": "Verified",
     "ic": "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/master/AUTOPLUG2/sce_sys/icon0.png",
     "ss": [
@@ -935,8 +1021,8 @@
       {
         "t": "Plugin",
         "n": "taizeppelin.skprx",
-        "u": "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/v3.1.0/AUTOPLUG2/resources/plugins/taizeppelin.skprx",
-        "sz": 75820,
+        "u": "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/v3.1.1/AUTOPLUG2/resources/plugins/taizeppelin.skprx",
+        "sz": 76068,
         "xp": "ur0:tai/",
         "sec": "none",
         "rq": true
@@ -957,7 +1043,7 @@
         "u": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/issues"
       }
     ],
-    "rp": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/releases/tag/taizeppelin-v2.0"
+    "rp": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/releases/tag/taizeppelin-v2.0.1"
   },
   {
     "id": "vita-return-to-launcher",
@@ -3922,55 +4008,6 @@
     ]
   },
   {
-    "id": "sw-racer-vita",
-    "tid": "BYTS00001",
-    "n": "Star Wars Episode I: Racer",
-    "d": "Unofficial PS Vita port of the GOG PC version with full widescreen at 960x544 and about 30-40 fps in races. No game files or VPK included; build the VPK yourself from your own copy.",
-    "ld": "Unofficial PS Vita port of the Windows PC version of Star Wars Episode I: Racer (1999). It runs the original game executable from your own GOG copy.\n\n- Fully playable single player with full widescreen at 960x544 and the full draw distance of the PC version.\n- About 30-40 fps in races on a Vita at maximum clocks with PSVshell (500 MHz CPU), for example about 40 fps on Boonta Training Course.\n- Not a source port: most of the game code is statically recompiled from x86 to ARM ahead of time, the rest runs in an x86 emulator (Unicorn), and the most expensive paths (transforms, lighting, clipping, collision, drawing) are rewritten natively for the Vita.\n- DirectDraw, Direct3D and DirectSound reimplemented on top of vitaGL. Game logic, 3D scene, rendering and helper work run on separate CPU cores.\n\nBETA (0.9.0-beta.1): some screens outside races are still slow and a few graphics bugs are known, see Known issues in the README. Multiplayer is not supported.\n\nNO GAME FILES OR VPK ARE INCLUDED. The VPK contains code translated from the game's executable, so it is not distributed. Build your own VPK from your own copy of the game with one script (Docker on macOS, Linux or Windows with WSL 2), then copy the prepared SW_RACER folder to ux0:data/. The listed size is the size of the built VPK; the game data needs about 500 MB more.\n\nMade with AI coding assistants (OpenAI Codex, then Claude by Anthropic). The maintainer directed the work and tested it on real PS Vita hardware.",
-    "aids": [
-      "bytesilence"
-    ],
-    "cid": "ports",
-    "sids": [
-      "racing"
-    ],
-    "v": "0.9.0-beta.1",
-    "vd": "2026-12-24",
-    "req": "- Homebrew-enabled PS Vita (HENkaku / Ensō) with VitaShell; tested on PS Vita 1000 and 2000, PS TV not tested yet\n- ur0:data/libshacccg.suprx (extract with ShaRKBR33D)\n- About 550 MB free on ux0:\n- Recommended: PSVshell at maximum clocks (500 MHz CPU, 222 MHz GPU and bus, 166 MHz XBAR; profile included) and CapUnlocker\n- Your own copy of STAR WARS Episode I Racer from GOG, build 51219387389185305 (offline installer 1.0 hotfix3 (20791))\n- A PC with Docker (about 8 GB of memory for containers), git and Python 3.9 or newer; tested on macOS and Windows 10 with WSL 2\n- Game data, saves and logs are stored in ux0:data/SW_RACER/",
-    "sz": 16504828,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/bytesilence/sw-racer-vita"
-      },
-      {
-        "t": "Official Website",
-        "n": "Release Page",
-        "u": "https://github.com/bytesilence/sw-racer-vita/releases/tag/v0.9.0-beta.1"
-      },
-      {
-        "t": "Documentation",
-        "n": "Build Guide",
-        "u": "https://github.com/bytesilence/sw-racer-vita#building-the-vpk"
-      },
-      {
-        "t": "Issues",
-        "n": "Issues",
-        "u": "https://github.com/bytesilence/sw-racer-vita/issues"
-      }
-    ],
-    "ic": "https://raw.githubusercontent.com/bytesilence/sw-racer-vita/main/release/artwork/icon-512.png",
-    "cl": "0.9.0-beta.1: First public beta. Full single player, widescreen 960x544, about 30-40 fps in races.",
-    "sn": "GitHub",
-    "su": "https://github.com/bytesilence/sw-racer-vita",
-    "rp": "https://github.com/bytesilence/sw-racer-vita/releases/tag/v0.9.0-beta.1",
-    "ss": [
-      "https://raw.githubusercontent.com/bytesilence/sw-racer-vita/main/release/artwork/icon-512.png"
-    ]
-  },
-  {
     "id": "vita-dot-hack-imoq",
     "tid": "DHACK0003",
     "n": "Infection",
@@ -4622,13 +4659,13 @@
     "v": "1.0.0",
     "vd": "2026-12-23",
     "sz": 8680538,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pizzafrenzy-popcaps-vita-port/5e3c85ad7d51c743288f26ca89a16e8c3d6c6999fd5a8016cd8eec3d68029cbf.png",
+    "ic": "https://archive.org/download/psvitaalive-pizzafrenzy-popcaps-vita-port-pcpf00001/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pizzafrenzy-popcaps-vita-port/c594747e1bf5dd6a29035e64e63bbb7014d4a52de716671afd5b55ff736ccacc.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pizzafrenzy-popcaps-vita-port/e41561249070352679c4bd9ca5f63a52e7ac81b69f5bfbec2e2d1a44782d128d.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pizzafrenzy-popcaps-vita-port/3da24b2700b9fd82d46d1397ada1e766f245ae5b87ef93dfe650147ff913b6b9.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pizzafrenzy-popcaps-vita-port/ebf8da870d61dd85eb7837e67eb0bd71a1dc268bb9f648a90284cd673b6b9e87.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pizzafrenzy-popcaps-vita-port/e0bfec62b2ff153866ac60c152619c0c4dcf1af4ece84820787de4264bc499c8.png"
+      "https://archive.org/download/psvitaalive-pizzafrenzy-popcaps-vita-port-pcpf00001/shot_01.png",
+      "https://archive.org/download/psvitaalive-pizzafrenzy-popcaps-vita-port-pcpf00001/shot_02.png",
+      "https://archive.org/download/psvitaalive-pizzafrenzy-popcaps-vita-port-pcpf00001/shot_03.png",
+      "https://archive.org/download/psvitaalive-pizzafrenzy-popcaps-vita-port-pcpf00001/shot_04.png",
+      "https://archive.org/download/psvitaalive-pizzafrenzy-popcaps-vita-port-pcpf00001/shot_05.png"
     ],
     "sn": "Orbit",
     "si": "gh:1508138834",
@@ -4643,7 +4680,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/creeperhat4-del/pizzafrenzy-popcaps-vita-port/releases/download/v1.0.0/pizzafrenzy.vpk",
+        "u": "https://archive.org/download/psvitaalive-pizzafrenzy-popcaps-vita-port-pcpf00001/pizzafrenzy-popcaps-vita-port%20v1.0.0.vpk",
         "rec": true
       }
     ]
