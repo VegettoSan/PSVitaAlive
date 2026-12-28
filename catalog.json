@@ -1,5 +1,375 @@
 [
   {
+    "id": "modernflow",
+    "tid": "MODFLWC01",
+    "n": "ModernFlow",
+    "d": "Native C PS Vita game launcher with PSish, DECKish, Flixish, Cartridge, Xish, and NSWish views.",
+    "ld": "ModernFlow is a native C game launcher for PlayStation Vita with six customizable view styles (PSish, DECKish, Flixish, Cartridge, Xish, and NSWish), custom-made 3D cartridges and discs, direct Vita/emulator/Adrenaline launching, SteamGridDB and LaunchBox artwork downloading, Crop & Adjust, and built-in plugin management.",
+    "aids": [
+      "eurycake"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "launcher"
+    ],
+    "v": "0.6.5",
+    "vd": "2026-12-28",
+    "req": "Not specified",
+    "sz": 14618053,
+    "st": "Verified",
+    "ic": "https://archive.org/download/psvitaalive-modernflow/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-modernflow/media_ba2084faf150e6806ef04cda60ffcacdf1892a2c5255cd8476cbd8f3e154ecf7.jpg",
+      "https://archive.org/download/psvitaalive-modernflow/shot_03.jpg",
+      "https://archive.org/download/psvitaalive-modernflow/shot_01.jpg",
+      "https://archive.org/download/psvitaalive-modernflow/media_304e5dec8958cbd6f132c7d0fcbf8891bc6139c1a45e6afaf622dc53c0f824f3.jpg",
+      "https://archive.org/download/psvitaalive-modernflow/shot_04.jpg"
+    ],
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Eurycake/Modernflow/releases/download/v0.6.5/modernflow_v0.6.5.vpk",
+        "rec": true
+      },
+      {
+        "t": "Official Website",
+        "n": "Release Page",
+        "u": "https://github.com/Eurycake/Modernflow/releases/tag/v0.6.2"
+      },
+      {
+        "t": "Repository",
+        "n": "Repository",
+        "u": "https://github.com/Eurycake/Modernflow"
+      }
+    ],
+    "rp": "https://github.com/Eurycake/Modernflow/releases",
+    "ua": "2026-12-14T14:34:22+00:00"
+  },
+  {
+    "id": "fifa-street-2-xbox-vita",
+    "tid": "FIFS00002",
+    "n": "FIFA Street 2 (Xbox version)",
+    "d": "Native PS Vita port of FIFA Street 2, statically recompiled from the original Xbox version. Targets 60 fps.",
+    "ld": "A native PS Vita port of the Xbox version of FIFA Street 2 (2006), different from the port of the PSP version. It is not an emulator: the original Xbox executable is statically recompiled to ARM with xboxrecomp. It targets 60 fps at native 960x544 with 2x MSAA, with career, created players, saves and all ten venues. Texts in English, French, German, Spanish, Italian and Dutch, all from the disc. No game data is included: you need your own European Xbox copy. The port was written with the help of an AI assistant (Claude Code) and tested on a real PS Vita 1000.",
+    "aids": [
+      "vitarchy"
+    ],
+    "cid": "ports",
+    "sids": [
+      "sports"
+    ],
+    "v": "1.1",
+    "vd": "2026-12-28",
+    "req": "- The files of your own FIFA Street 2 for the original Xbox, Europe (default.xbe and the data folder), in ux0:data/fifastreet2/\n- libshacccg.suprx in ur0:data/ (extract it with ShaRKBR33D)\n- The HD texture pack, a separate download: the port is meant to be played with it (Google Drive and MEGA links in the release notes)\n- For the best speed: 500 MHz and CapUnlocker",
+    "sz": 7186455,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/vitarchy/fifa-street-2-xbox-vita/releases/download/v1.1/fifa-street-2-xbox-vita-1.1.vpk",
+        "sz": 7186455,
+        "rec": true
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/vitarchy/fifa-street-2-xbox-vita"
+      },
+      {
+        "t": "Documentation",
+        "n": "Installation and requirements",
+        "u": "https://github.com/vitarchy/fifa-street-2-xbox-vita#installation"
+      },
+      {
+        "t": "Issues",
+        "n": "Issues",
+        "u": "https://github.com/vitarchy/fifa-street-2-xbox-vita/issues"
+      }
+    ],
+    "ic": "https://archive.org/download/psvitaalive-fifa-street-2-xbox-vita-fifs00002/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-fifa-street-2-xbox-vita-fifs00002/shot_01.jpg",
+      "https://archive.org/download/psvitaalive-fifa-street-2-xbox-vita-fifs00002/shot_02.jpg",
+      "https://archive.org/download/psvitaalive-fifa-street-2-xbox-vita-fifs00002/shot_03.jpg",
+      "https://archive.org/download/psvitaalive-fifa-street-2-xbox-vita-fifs00002/shot_04.jpg"
+    ],
+    "rp": "https://github.com/vitarchy/fifa-street-2-xbox-vita/releases"
+  },
+  {
+    "id": "fifa-street-vita",
+    "tid": "FIFS00001",
+    "n": "FIFA Street (2005)",
+    "d": "Native PS Vita port of the first FIFA Street, statically recompiled from the original Xbox version. Targets 60 fps.",
+    "ld": "A native PS Vita port of the first FIFA Street (2005). It is not an emulator: the original Xbox executable is statically recompiled to ARM with xboxrecomp. It targets 60 fps at native 960x544 with 2x MSAA, with music, commentary, movies and saves working and all ten venues; the README has a table with the speed measured in each one, with the processor at 500 MHz. Texts in English, French, German and Spanish (the Spanish ones are the port's own; the commentary is the disc's: English, French or German). No game data is included: you need your own European Xbox copy. The port was written with the help of an AI assistant (Claude Code) and tested on a real PS Vita 1000.",
+    "aids": [
+      "vitarchy"
+    ],
+    "cid": "ports",
+    "sids": [
+      "sports"
+    ],
+    "v": "1.1",
+    "vd": "2026-12-28",
+    "req": "- The files of your own FIFA Street for the original Xbox, Europe (default.xbe and the data folder), in ux0:data/fifastreet/\n- libshacccg.suprx in ur0:data/ (extract it with ShaRKBR33D)\n- For the best speed: 500 MHz and CapUnlocker",
+    "sz": 7839968,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/vitarchy/fifa-street-vita/releases/download/v1.1/fifa-street-vita-1.1.vpk",
+        "sz": 7839968,
+        "rec": true
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/vitarchy/fifa-street-vita"
+      },
+      {
+        "t": "Documentation",
+        "n": "Installation and requirements",
+        "u": "https://github.com/vitarchy/fifa-street-vita#installation"
+      },
+      {
+        "t": "Issues",
+        "n": "Issues",
+        "u": "https://github.com/vitarchy/fifa-street-vita/issues"
+      }
+    ],
+    "ic": "https://archive.org/download/psvitaalive-fifa-street-vita-fifs00001/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-fifa-street-vita-fifs00001/shot_01.jpg",
+      "https://archive.org/download/psvitaalive-fifa-street-vita-fifs00001/shot_02.jpg",
+      "https://archive.org/download/psvitaalive-fifa-street-vita-fifs00001/shot_03.jpg",
+      "https://archive.org/download/psvitaalive-fifa-street-vita-fifs00001/shot_04.jpg"
+    ],
+    "rp": "https://github.com/vitarchy/fifa-street-vita/releases"
+  },
+  {
+    "id": "mx-vs-atv-reflex-ps-vita",
+    "tid": "RXVW00001",
+    "n": "Reflex",
+    "d": "Full MX VS ATV Reflex port for PS Vita with replay saving and wifi transfer to PC.",
+    "ld": "A fan-made port of MX vs. ATV Reflex (2009) to the PlayStation Vita: the game's own riding through the OpenReflex core, drawn by a renderer written for the Vita, with the original menus.",
+    "aids": [
+      "jnavesnow"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- Fixes online play and adds first-person camera options. No game files are included: you need your own copy of MX vs. ATV Reflex for PC.\n- Updating from 1.16: install only the new reflex-vita.vpk over the old one. No data files changed. Everyone who plays together needs 1.17.\n- Installing for the first time: install the .vpk with VitaShell, run the data builder, then copy the folder reflex it makes to ux0:data/ on the Vita.\n- Not affiliated with or endorsed by THQ Nordic, Rainbow Studios or any rights holder. No game files are included. You need your own copy of the PC version, and data files made from it.\n- For online play, make a free app of type PUN at Photon (https://www.photonengine.com) and paste its App ID into the data builder. Everyone who plays together needs the same App ID and the same version. The Online page shows a code such as usw-12AB: it has to be equal on every Vita that wants to meet. It can also be put into ux0:data/reflex/appid.txt by hand.\n- Copy the finished folder reflex to ux0:data/ on the Vita.\n- Start the replay exporter and choose the folder with the data files. On the Vita, open Replays and press Triangle. Both have to be on the same network. Films go to Reflex Replays in Movies or Videos.",
+    "st": "Archive",
+    "v": "1.27",
+    "vd": "2026-12-28",
+    "sz": 11638868,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mx-vs-atv-reflex-ps-vita/6e3e66bdd549aceba5f8fc0e0ace9f32a5156bb8937ab0c26f482adceaf5c779.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mx-vs-atv-reflex-ps-vita/138c39bbc211b8659251d0e95689459fb4e68746271036eeffd5d3bb5dc5dd29.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mx-vs-atv-reflex-ps-vita/ed7ab04e802b66a1b1bcbf41712255e083a323e714794e43edb39b20b4273b99.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1512360457",
+    "su": "https://github.com/jnavesnow/MX-vs-ATV-Reflex-PS-Vita",
+    "rp": "https://github.com/jnavesnow/MX-vs-ATV-Reflex-PS-Vita/releases/tag/v1.17",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/jnavesnow/MX-vs-ATV-Reflex-PS-Vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/jnavesnow/MX-vs-ATV-Reflex-PS-Vita/releases/download/v1.27/reflex-vita.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "nba-2k16",
+    "tid": "NBA2K1600",
+    "n": "NBA 2K16",
+    "d": "NBA 2K16 Android port for PlayStation Vita.",
+    "ld": "NBA 2K16 Android port for PlayStation Vita.",
+    "aids": [
+      "spliffcurrybeats"
+    ],
+    "cid": "ports",
+    "sids": [
+      "sports",
+      "simulation",
+      "strategy",
+      "source-port"
+    ],
+    "v": "0.5",
+    "vd": "2026-12-28",
+    "req": "- Homebrew enabled, with VitaShell installed.\n- kubridge.skprx enabled and libshacccg.suprx installed.\n- At least 3 GB free on the PC for preparation, in addition to your original files, and 3 GB free on ux0: for installation. Leave additional room for saves and growing caches.",
+    "sz": 3037830,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://gitlab.com/sexcurrybeats/nba2k16-vita/-/releases/v0.5/downloads/NBA2K16Vita_v0.5.vpk",
+        "sz": 3037830,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/nba-2k16-android-port-for-playstation-vita/Game%20Files%20for%20PSVA.zip",
+        "sz": 2469606195,
+        "xp": "ux0:data/",
+        "ips": [
+          "nba2k16"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "Gitlab",
+        "u": "https://gitlab.com/sexcurrybeats/nba2k16-vita"
+      }
+    ],
+    "ic": "https://archive.org/download/nba-2k16-android-port-for-playstation-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/nba-2k16-android-port-for-playstation-vita/shot0.png"
+    ]
+  },
+  {
+    "id": "pukey-vita",
+    "tid": "PKGV00001",
+    "n": "PUKEY GODDESS SHOT TRICK",
+    "d": "PUKEY GODDESS SHOT TRICK port for PS Vita (port only, game files not included).",
+    "ld": "An unofficial PS Vita port of **PUKEY GODDESS SHOT TRICK** by **Alliance Arts** and **WHO YOU** (*Drunken Goddess Reflux* on the English Steam page). The program is new, written for the console: it runs the game's own scripts and draws the game with vitaGL.",
+    "aids": [
+      "samicocm12"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- You need a modified Vita (HENkaku / Ensō, see vita.hacks.guide (https://vita.hacks.guide)), with about 1.5 GB free on the memory card.\n- Search data folder on reddit, you can find many links, and put at ux0:data\n- Save files: GameData.sav and ChallengeData.sav, in ux0:data/PukeyVita/. Copy them before an update.",
+    "st": "Archive",
+    "v": "1.03",
+    "vd": "2026-12-28",
+    "sz": 2639725,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pukey-vita/a9ff663a57b62de1c8634d2fe1d6ac4c703873d831740f23b072a0cb35e1a8c9.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pukey-vita/bc658e5aa400124fb9fabf49303bb2cd5905aaf5948615513e17ff1590641715.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1511183772",
+    "su": "https://github.com/samicocm12/pukey-vita",
+    "rp": "https://github.com/samicocm12/pukey-vita/releases/tag/v1.02",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/samicocm12/pukey-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/samicocm12/pukey-vita/releases/download/v1.03/PukeyVita.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "shin-megami-tensei-digital-devil-saga-2",
+    "tid": "DDSPORT02",
+    "n": "Shin Megami Tensei: Digital Devil Saga 2",
+    "d": "Native PS Vita port of Shin Megami Tensei: Digital Devil Saga 2 (USA), built from the game's decompiled code. Bring your own disc image. Test build with GPU drawing, widescreen and 2x upscaling.",
+    "ld": "A native PS Vita port of Shin Megami Tensei: Digital Devil Saga 2 (USA). It does not run an emulator. The game's own code, rebuilt from the community decompilation, is compiled for the Vita.\n\nWhat it does\n- Draws on the Vita's GPU, including the characters.\n- Widescreen and 2x Upscaling options in the port menu, both on by default.\n- Saves and the memory card work like the original.\n- Many scenes run near full speed. Heavy scenes, such as some battles and effects, are slower.\n\nThis is a test build. Bugs are expected. Known issue: with Widescreen on, some menus and text can look stretched sideways.\n\nYou need\n- HENkaku with \"Enable Unsafe Homebrew\" turned on.\n- libshacccg.suprx extracted once on your Vita.\n- Your own Digital Devil Saga (USA) disc image, renamed disc.iso, in ux0:data/dds2.\n- The at3 (music) and movies folders, made from your own disc with the included script (Python 3.8 or newer and ffmpeg on a PC).\n\nNo game files are included. The VPK contains only the app.\n\nSetup steps, updates and the script are in the README of the releases page. To report a problem, say what happened, where in the game, and which build (rp417), and send ux0:data/dds2/log.txt from right after it happens.\n\nCredits: the Megami-Decomps Digital Devil Saga decompilation, vitaGL by Rinnegatamante, and VitaSDK.",
+    "aids": [
+      "zilla416"
+    ],
+    "cid": "ports",
+    "sids": [
+      "rpg"
+    ],
+    "v": "r060",
+    "vd": "2026-12-28",
+    "req": "- HENkaku (or similar) with \"Enable Unsafe Homebrew\" turned on.\n- libshacccg.suprx extracted once on your Vita (the shader compiler).\n- Your own Digital Devil Saga (USA) disc image, renamed disc.iso, in ux0:data/dds2.\n- Two folders made from your own disc with the included script (needs Python 3.8+ and ffmpeg on a PC): at3 (music) and movies. Put them in ux0:data/dds2 too.\n- Free space on ux0: about the size of your disc image plus the converted music and movies (several GB).\n- No game files are included in the VPK.",
+    "sz": 7998217,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/zilla416/DDS2-port-releases/releases/download/r060/dds2_d2g060.vpk",
+        "sz": 7998217,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/dds2zipppie/dds2.zip",
+        "sz": 4939212390,
+        "xp": "ux0:data/",
+        "ips": [
+          "dds2"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "Releases and setup",
+        "u": "https://github.com/zilla416/DDS2-port-releases"
+      }
+    ],
+    "apr": true,
+    "ic": "https://archive.org/download/dds2_icon/dds2_icon.png",
+    "ss": [
+      "https://archive.org/download/dds2_title_16x9/dds2_title_16x9.png"
+    ],
+    "rp": "https://github.com/zilla416/DDS2-port-releases/releases"
+  },
+  {
+    "id": "zerovita",
+    "tid": "DSDSZT003",
+    "n": "ZeroVita",
+    "d": "ZeroTier background client for PS Vita",
+    "ld": "ZeroTier for PS Vita. Join a network from LiveArea and leave the connection running in a background service while you use other apps.",
+    "aids": [
+      "archuserdesu"
+    ],
+    "cid": "plugins",
+    "sids": [
+      "display"
+    ],
+    "req": "- After a reboot, opening ZeroVita starts the saved network again unless you previously chose Disconnect. ZeroVita uses a user-mode background application and needs no taiHEN plugin. The Vita must stay powered on, and manually putting it to sleep pauses networking. The app uses libzt's userspace networking stack. To reach a separately installed VitaAgentBridge, connect your client to the Vita's ZeroTier IPv4 address on TCP port 1348 with your existing Bridge token.",
+    "st": "Archive",
+    "v": "0.2.0",
+    "vd": "2026-12-28",
+    "sz": 1361979,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/zerovita/3e49fcc6854b65bcd51247d61dcc784e72f598c4e7ab7b58e4c061f1fcb56c0c.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/zerovita/fb51d701ecb3cb69f110543128a5815dfcf60d57c0fb7c238a0b534335f29f3b.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/zerovita/e042850ae511aa873bedaec17c85de4cbecfb80e170f95050faf26dfae47310a.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1500077335",
+    "su": "https://github.com/ArchUserDesu/ZeroVita",
+    "rp": "https://github.com/ArchUserDesu/ZeroVita/releases/tag/v0.1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/ArchUserDesu/ZeroVita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/ArchUserDesu/ZeroVita/releases/download/v0.2.0/ZeroVita.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "shin-megami-tensei-iii-nocturne",
     "tid": "SMT3PORT1",
     "n": "Shin Megami Tensei III: Nocturne",
@@ -365,47 +735,6 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-kvita/kvita%20v1.3.0.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
-    "id": "mx-vs-atv-reflex-ps-vita",
-    "tid": "RXVW00001",
-    "n": "Reflex",
-    "d": "Full MX VS ATV Reflex port for PS Vita with replay saving and wifi transfer to PC.",
-    "ld": "A fan-made port of MX vs. ATV Reflex (2009) to the PlayStation Vita: the game's own riding through the OpenReflex core, drawn by a renderer written for the Vita, with the original menus.",
-    "aids": [
-      "jnavesnow"
-    ],
-    "cid": "ports",
-    "sids": [
-      "other"
-    ],
-    "req": "- Fixes online play and adds first-person camera options. No game files are included: you need your own copy of MX vs. ATV Reflex for PC.\n- Updating from 1.16: install only the new reflex-vita.vpk over the old one. No data files changed. Everyone who plays together needs 1.17.\n- Installing for the first time: install the .vpk with VitaShell, run the data builder, then copy the folder reflex it makes to ux0:data/ on the Vita.\n- Not affiliated with or endorsed by THQ Nordic, Rainbow Studios or any rights holder. No game files are included. You need your own copy of the PC version, and data files made from it.\n- For online play, make a free app of type PUN at Photon (https://www.photonengine.com) and paste its App ID into the data builder. Everyone who plays together needs the same App ID and the same version. The Online page shows a code such as usw-12AB: it has to be equal on every Vita that wants to meet. It can also be put into ux0:data/reflex/appid.txt by hand.\n- Copy the finished folder reflex to ux0:data/ on the Vita.\n- Start the replay exporter and choose the folder with the data files. On the Vita, open Replays and press Triangle. Both have to be on the same network. Films go to Reflex Replays in Movies or Videos.",
-    "st": "Archive",
-    "v": "1.22",
-    "vd": "2026-12-27",
-    "sz": 11614501,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mx-vs-atv-reflex-ps-vita/6e3e66bdd549aceba5f8fc0e0ace9f32a5156bb8937ab0c26f482adceaf5c779.png",
-    "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mx-vs-atv-reflex-ps-vita/138c39bbc211b8659251d0e95689459fb4e68746271036eeffd5d3bb5dc5dd29.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mx-vs-atv-reflex-ps-vita/ed7ab04e802b66a1b1bcbf41712255e083a323e714794e43edb39b20b4273b99.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1512360457",
-    "su": "https://github.com/jnavesnow/MX-vs-ATV-Reflex-PS-Vita",
-    "rp": "https://github.com/jnavesnow/MX-vs-ATV-Reflex-PS-Vita/releases/tag/v1.17",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/jnavesnow/MX-vs-ATV-Reflex-PS-Vita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://github.com/jnavesnow/MX-vs-ATV-Reflex-PS-Vita/releases/download/v1.22/reflex-vita.vpk",
         "rec": true
       }
     ]
@@ -815,57 +1144,6 @@
     ]
   },
   {
-    "id": "fifa-street-2-xbox-vita",
-    "tid": "FIFS00002",
-    "n": "FIFA Street 2 (Xbox version)",
-    "d": "Native PS Vita port of FIFA Street 2, statically recompiled from the original Xbox version. Targets 60 fps.",
-    "ld": "A native PS Vita port of the Xbox version of FIFA Street 2 (2006), different from the port of the PSP version. It is not an emulator: the original Xbox executable is statically recompiled to ARM with xboxrecomp. It targets 60 fps at native 960x544 with 2x MSAA, with career, created players, saves and all ten venues. Texts in English, French, German, Spanish, Italian and Dutch, all from the disc. No game data is included: you need your own European Xbox copy. The port was written with the help of an AI assistant (Claude Code) and tested on a real PS Vita 1000.",
-    "aids": [
-      "vitarchy"
-    ],
-    "cid": "ports",
-    "sids": [
-      "sports"
-    ],
-    "v": "1.0",
-    "vd": "2026-12-26",
-    "req": "- The files of your own FIFA Street 2 for the original Xbox, Europe (default.xbe and the data folder), in ux0:data/fifastreet2/\n- libshacccg.suprx in ur0:data/ (extract it with ShaRKBR33D)\n- The HD texture pack, a separate download: the port is meant to be played with it (Google Drive and MEGA links in the release notes)\n- For the best speed: 500 MHz and CapUnlocker",
-    "sz": 7051307,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-fifa-street-2-xbox-vita-fifs00002/fifa-street-2-xbox-vita%20v1.0.vpk",
-        "sz": 7051307,
-        "rec": true
-      },
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/vitarchy/fifa-street-2-xbox-vita"
-      },
-      {
-        "t": "Documentation",
-        "n": "Installation and requirements",
-        "u": "https://github.com/vitarchy/fifa-street-2-xbox-vita#installation"
-      },
-      {
-        "t": "Issues",
-        "n": "Issues",
-        "u": "https://github.com/vitarchy/fifa-street-2-xbox-vita/issues"
-      }
-    ],
-    "ic": "https://archive.org/download/psvitaalive-fifa-street-2-xbox-vita-fifs00002/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-fifa-street-2-xbox-vita-fifs00002/shot_01.jpg",
-      "https://archive.org/download/psvitaalive-fifa-street-2-xbox-vita-fifs00002/shot_02.jpg",
-      "https://archive.org/download/psvitaalive-fifa-street-2-xbox-vita-fifs00002/shot_03.jpg",
-      "https://archive.org/download/psvitaalive-fifa-street-2-xbox-vita-fifs00002/shot_04.jpg"
-    ],
-    "rp": "https://github.com/vitarchy/fifa-street-2-xbox-vita/releases"
-  },
-  {
     "id": "fnafworld-ps-vita",
     "tid": "FNAFW0001",
     "n": "FNaF World",
@@ -1100,56 +1378,6 @@
     ]
   },
   {
-    "id": "nba-2k16",
-    "tid": "NBA2K1600",
-    "n": "NBA 2K16",
-    "d": "NBA 2K16 Android port for PlayStation Vita.",
-    "ld": "NBA 2K16 Android port for PlayStation Vita.",
-    "aids": [
-      "spliffcurrybeats"
-    ],
-    "cid": "ports",
-    "sids": [
-      "sports",
-      "simulation",
-      "strategy",
-      "source-port"
-    ],
-    "v": "0.4",
-    "vd": "2026-12-26",
-    "req": "- Homebrew enabled, with VitaShell installed.\n- kubridge.skprx enabled and libshacccg.suprx installed.\n- At least 3 GB free on the PC for preparation, in addition to your original files, and 3 GB free on ux0: for installation. Leave additional room for saves and growing caches.",
-    "sz": 3022482,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://gitlab.com/sexcurrybeats/nba2k16-vita/-/releases/v0.4/downloads/NBA2K16Vita_v0.4.vpk",
-        "sz": 3022482,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/nba-2k16-android-port-for-playstation-vita/Game%20Files%20for%20PSVA.zip",
-        "sz": 2469606195,
-        "xp": "ux0:data/",
-        "ips": [
-          "nba2k16"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "Gitlab",
-        "u": "https://gitlab.com/sexcurrybeats/nba2k16-vita"
-      }
-    ],
-    "ic": "https://archive.org/download/nba-2k16-android-port-for-playstation-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/nba-2k16-android-port-for-playstation-vita/shot0.png"
-    ]
-  },
-  {
     "id": "nfs-carbon",
     "tid": "NFSCVITA0",
     "n": "NFS Carbon",
@@ -1375,55 +1603,6 @@
         "sz": 107452586
       }
     ]
-  },
-  {
-    "id": "shin-megami-tensei-digital-devil-saga-2",
-    "tid": "DDSPORT02",
-    "n": "Shin Megami Tensei: Digital Devil Saga 2",
-    "d": "Native PS Vita port of Shin Megami Tensei: Digital Devil Saga 2 (USA), built from the game's decompiled code. Bring your own disc image. Test build with GPU drawing, widescreen and 2x upscaling.",
-    "ld": "A native PS Vita port of Shin Megami Tensei: Digital Devil Saga 2 (USA). It does not run an emulator. The game's own code, rebuilt from the community decompilation, is compiled for the Vita.\n\nWhat it does\n- Draws on the Vita's GPU, including the characters.\n- Widescreen and 2x Upscaling options in the port menu, both on by default.\n- Saves and the memory card work like the original.\n- Many scenes run near full speed. Heavy scenes, such as some battles and effects, are slower.\n\nThis is a test build. Bugs are expected. Known issue: with Widescreen on, some menus and text can look stretched sideways.\n\nYou need\n- HENkaku with \"Enable Unsafe Homebrew\" turned on.\n- libshacccg.suprx extracted once on your Vita.\n- Your own Digital Devil Saga (USA) disc image, renamed disc.iso, in ux0:data/dds2.\n- The at3 (music) and movies folders, made from your own disc with the included script (Python 3.8 or newer and ffmpeg on a PC).\n\nNo game files are included. The VPK contains only the app.\n\nSetup steps, updates and the script are in the README of the releases page. To report a problem, say what happened, where in the game, and which build (rp417), and send ux0:data/dds2/log.txt from right after it happens.\n\nCredits: the Megami-Decomps Digital Devil Saga decompilation, vitaGL by Rinnegatamante, and VitaSDK.",
-    "aids": [
-      "zilla416"
-    ],
-    "cid": "ports",
-    "sids": [
-      "rpg"
-    ],
-    "v": "r049",
-    "vd": "2026-12-26",
-    "req": "- HENkaku (or similar) with \"Enable Unsafe Homebrew\" turned on.\n- libshacccg.suprx extracted once on your Vita (the shader compiler).\n- Your own Digital Devil Saga (USA) disc image, renamed disc.iso, in ux0:data/dds2.\n- Two folders made from your own disc with the included script (needs Python 3.8+ and ffmpeg on a PC): at3 (music) and movies. Put them in ux0:data/dds2 too.\n- Free space on ux0: about the size of your disc image plus the converted music and movies (several GB).\n- No game files are included in the VPK.",
-    "sz": 7971448,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://github.com/zilla416/DDS2-port-releases/releases/download/r049/dds2_d2g049.vpk",
-        "sz": 7971448,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/dds2zipppie/dds2.zip",
-        "sz": 4939212390,
-        "xp": "ux0:data/",
-        "ips": [
-          "dds2"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "Releases and setup",
-        "u": "https://github.com/zilla416/DDS2-port-releases"
-      }
-    ],
-    "apr": true,
-    "ic": "https://archive.org/download/dds2_icon/dds2_icon.png",
-    "ss": [
-      "https://archive.org/download/dds2_title_16x9/dds2_title_16x9.png"
-    ],
-    "rp": "https://github.com/zilla416/DDS2-port-releases/releases"
   },
   {
     "id": "shin-megami-tensei-iv",
@@ -1741,53 +1920,6 @@
         "rec": true
       }
     ]
-  },
-  {
-    "id": "modernflow",
-    "tid": "MODFLWC01",
-    "n": "ModernFlow",
-    "d": "Native C PS Vita game launcher with PSish, DECKish, Flixish, Cartridge, Xish, and NSWish views.",
-    "ld": "ModernFlow is a native C game launcher for PlayStation Vita with six customizable view styles (PSish, DECKish, Flixish, Cartridge, Xish, and NSWish), custom-made 3D cartridges and discs, direct Vita/emulator/Adrenaline launching, SteamGridDB and LaunchBox artwork downloading, Crop & Adjust, and built-in plugin management.",
-    "aids": [
-      "eurycake"
-    ],
-    "cid": "utilities",
-    "sids": [
-      "launcher"
-    ],
-    "v": "0.6.4",
-    "vd": "2026-12-25",
-    "req": "Not specified",
-    "sz": 14645623,
-    "st": "Verified",
-    "ic": "https://archive.org/download/psvitaalive-modernflow/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-modernflow/media_ba2084faf150e6806ef04cda60ffcacdf1892a2c5255cd8476cbd8f3e154ecf7.jpg",
-      "https://archive.org/download/psvitaalive-modernflow/shot_03.jpg",
-      "https://archive.org/download/psvitaalive-modernflow/shot_01.jpg",
-      "https://archive.org/download/psvitaalive-modernflow/media_304e5dec8958cbd6f132c7d0fcbf8891bc6139c1a45e6afaf622dc53c0f824f3.jpg",
-      "https://archive.org/download/psvitaalive-modernflow/shot_04.jpg"
-    ],
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-modernflow/modernflow%20v0.6.4.vpk",
-        "rec": true
-      },
-      {
-        "t": "Official Website",
-        "n": "Release Page",
-        "u": "https://github.com/Eurycake/Modernflow/releases/tag/v0.6.2"
-      },
-      {
-        "t": "Repository",
-        "n": "Repository",
-        "u": "https://github.com/Eurycake/Modernflow"
-      }
-    ],
-    "rp": "https://github.com/Eurycake/Modernflow/releases",
-    "ua": "2026-12-14T14:34:22+00:00"
   },
   {
     "id": "psv-cleaner",
@@ -2479,46 +2611,6 @@
     ]
   },
   {
-    "id": "pukey-vita",
-    "tid": "PKGV00001",
-    "n": "PUKEY GODDESS SHOT TRICK",
-    "d": "PUKEY GODDESS SHOT TRICK port for PS Vita (port only, game files not included).",
-    "ld": "An unofficial PS Vita port of **PUKEY GODDESS SHOT TRICK** by **Alliance Arts** and **WHO YOU** (*Drunken Goddess Reflux* on the English Steam page). The program is new, written for the console: it runs the game's own scripts and draws the game with vitaGL.",
-    "aids": [
-      "samicocm12"
-    ],
-    "cid": "ports",
-    "sids": [
-      "other"
-    ],
-    "req": "- You need a modified Vita (HENkaku / Ensō, see vita.hacks.guide (https://vita.hacks.guide)), with about 1.5 GB free on the memory card.\n- Search data folder on reddit, you can find many links, and put at ux0:data\n- Save files: GameData.sav and ChallengeData.sav, in ux0:data/PukeyVita/. Copy them before an update.",
-    "st": "Archive",
-    "v": "1.02",
-    "vd": "2026-12-25",
-    "sz": 2630064,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pukey-vita/a9ff663a57b62de1c8634d2fe1d6ac4c703873d831740f23b072a0cb35e1a8c9.png",
-    "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pukey-vita/bc658e5aa400124fb9fabf49303bb2cd5905aaf5948615513e17ff1590641715.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1511183772",
-    "su": "https://github.com/samicocm12/pukey-vita",
-    "rp": "https://github.com/samicocm12/pukey-vita/releases/tag/v1.02",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/samicocm12/pukey-vita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://github.com/samicocm12/pukey-vita/releases/download/v1.02/PukeyVita.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
     "id": "r-racing-evolution",
     "tid": "RREV00001",
     "n": "R: Racing Evolution",
@@ -2817,57 +2909,6 @@
     "ss": [
       "https://archive.org/download/psvitaalive-drl-jupiter-hell-classic/media_3ce37d1807b19ad45fa066977e4a710f3ef216b199adb20cb335273106b9452e.jpg"
     ]
-  },
-  {
-    "id": "fifa-street-vita",
-    "tid": "FIFS00001",
-    "n": "FIFA Street (2005)",
-    "d": "Native PS Vita port of the first FIFA Street, statically recompiled from the original Xbox version. Targets 60 fps.",
-    "ld": "A native PS Vita port of the first FIFA Street (2005). It is not an emulator: the original Xbox executable is statically recompiled to ARM with xboxrecomp. It targets 60 fps at native 960x544 with 2x MSAA, with music, commentary, movies and saves working and all ten venues; the README has a table with the speed measured in each one, with the processor at 500 MHz. Texts in English, French, German and Spanish (the Spanish ones are the port's own; the commentary is the disc's: English, French or German). No game data is included: you need your own European Xbox copy. The port was written with the help of an AI assistant (Claude Code) and tested on a real PS Vita 1000.",
-    "aids": [
-      "vitarchy"
-    ],
-    "cid": "ports",
-    "sids": [
-      "sports"
-    ],
-    "v": "1.0",
-    "vd": "2026-12-24",
-    "req": "- The files of your own FIFA Street for the original Xbox, Europe (default.xbe and the data folder), in ux0:data/fifastreet/\n- libshacccg.suprx in ur0:data/ (extract it with ShaRKBR33D)\n- For the best speed: 500 MHz and CapUnlocker",
-    "sz": 7629136,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-fifa-street-vita-fifs00001/fifa-street-vita%20v1.0.vpk",
-        "sz": 7629136,
-        "rec": true
-      },
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/vitarchy/fifa-street-vita"
-      },
-      {
-        "t": "Documentation",
-        "n": "Installation and requirements",
-        "u": "https://github.com/vitarchy/fifa-street-vita#installation"
-      },
-      {
-        "t": "Issues",
-        "n": "Issues",
-        "u": "https://github.com/vitarchy/fifa-street-vita/issues"
-      }
-    ],
-    "ic": "https://archive.org/download/psvitaalive-fifa-street-vita-fifs00001/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-fifa-street-vita-fifs00001/shot_01.jpg",
-      "https://archive.org/download/psvitaalive-fifa-street-vita-fifs00001/shot_02.jpg",
-      "https://archive.org/download/psvitaalive-fifa-street-vita-fifs00001/shot_03.jpg",
-      "https://archive.org/download/psvitaalive-fifa-street-vita-fifs00001/shot_04.jpg"
-    ],
-    "rp": "https://github.com/vitarchy/fifa-street-vita/releases"
   },
   {
     "id": "fnaf3-ps-vita",
@@ -7436,47 +7477,6 @@
     "cl": "Fixed slow gameplay on clean installations. New profiles now apply the video settings and performance profile required for accelerated presentation by default (VPK build 02.71).",
     "ss": [
       "https://raw.githubusercontent.com/zenaror/minhocas-armagedom/v0.0.1/vita/livearea/art/icon0.png"
-    ]
-  },
-  {
-    "id": "zerovita",
-    "tid": "DSDSZT003",
-    "n": "ZeroVita",
-    "d": "ZeroTier background client for PS Vita",
-    "ld": "ZeroTier for PS Vita. Join a network from LiveArea and leave the connection running in a background service while you use other apps.",
-    "aids": [
-      "archuserdesu"
-    ],
-    "cid": "plugins",
-    "sids": [
-      "display"
-    ],
-    "req": "- After a reboot, opening ZeroVita starts the saved network again unless you previously chose Disconnect. ZeroVita uses a user-mode background application and needs no taiHEN plugin. The Vita must stay powered on, and manually putting it to sleep pauses networking. The app uses libzt's userspace networking stack. To reach a separately installed VitaAgentBridge, connect your client to the Vita's ZeroTier IPv4 address on TCP port 1348 with your existing Bridge token.",
-    "st": "Archive",
-    "v": "0.1.0",
-    "vd": "2026-12-17",
-    "sz": 1356626,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/zerovita/3e49fcc6854b65bcd51247d61dcc784e72f598c4e7ab7b58e4c061f1fcb56c0c.png",
-    "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/zerovita/fb51d701ecb3cb69f110543128a5815dfcf60d57c0fb7c238a0b534335f29f3b.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/zerovita/e042850ae511aa873bedaec17c85de4cbecfb80e170f95050faf26dfae47310a.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1500077335",
-    "su": "https://github.com/ArchUserDesu/ZeroVita",
-    "rp": "https://github.com/ArchUserDesu/ZeroVita/releases/tag/v0.1.0",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/ArchUserDesu/ZeroVita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://github.com/ArchUserDesu/ZeroVita/releases/download/v0.1.0/ZeroVita.vpk",
-        "rec": true
-      }
     ]
   },
   {
