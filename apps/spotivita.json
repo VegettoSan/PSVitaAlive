@@ -1,0 +1,40 @@
+{
+  "id": "spotivita",
+  "tid": "SPOTIVITA",
+  "n": "Spotivita",
+  "d": "Spotify player for the PS Vita: your playlists, search, playback and Spotify Connect. Fork of cspot_vita.",
+  "ld": "A Spotify player for the PS Vita. Open your playlists, search, browse artists and albums, and play it all on the console. Your phone can also pick the Vita as a speaker from the Spotify app.",
+  "aids": [
+    "klnuno"
+  ],
+  "cid": "emulators",
+  "sids": [
+    "other"
+  ],
+  "req": "- and \"Enable Unsafe Homebrew\" turned on in HENkaku Settings.",
+  "st": "Archive",
+  "v": "0.1.1",
+  "vd": "2026-09-27",
+  "sz": 3517974,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/spotivita/e70b6d175b00c22b483a3d78dc9197e8e8f0352eae085735ace040752a4a07c0.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/spotivita/e70b6d175b00c22b483a3d78dc9197e8e8f0352eae085735ace040752a4a07c0.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1389774888",
+  "su": "https://github.com/klNuno/spotivita",
+  "rp": "https://github.com/klNuno/spotivita/releases/tag/v0.1.1",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/klNuno/spotivita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/klNuno/spotivita/releases/download/v0.1.1/spotivita.vpk",
+      "rec": true
+    }
+  ]
+}

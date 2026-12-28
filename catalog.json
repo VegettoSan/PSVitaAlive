@@ -9075,6 +9075,47 @@
     ]
   },
   {
+    "id": "open-desktop-adventures",
+    "tid": "ODAA00001",
+    "n": "Open Desktop Adventures",
+    "d": "Accurate portable re-implementation of Indiana Jones and his Desktop Adventures and Star Wars: Yoda Stories",
+    "ld": "A highly accurate portable version of **Indiana Jones and his Desktop Adventures** and **Star Wars: Yoda Stories**, based on the byte-matching decompilations in indydesk-decomp and yodesk-decomp.",
+    "aids": [
+      "sergiou87"
+    ],
+    "cid": "games",
+    "sids": [
+      "other"
+    ],
+    "req": "- Original game files are not included. You must supply your own copy of Indiana Jones and his Desktop Adventures and/or Star Wars: Yoda Stories.\n- Nintendo Switch: copy open-desktop-adventures-v1.0.0-switch.nro to sdmc:/switch/ and place original game files in sdmc:/indydesk and/or sdmc:/yodesk.\n- PS Vita: install open-desktop-adventures-v1.0.0-vita.vpk and place original game files in ux0:/data/indydesk and/or ux0:/data/yodesk.\n- PSP: extract open-desktop-adventures-v1.0.0-psp.zip into ms0:/PSP/GAME/ and place original game files in ms0:/indydesk and/or ms0:/yodesk.",
+    "st": "Archive",
+    "v": "1.0.0",
+    "vd": "2026-12-13",
+    "sz": 3278683,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/open-desktop-adventures/85a735cdf1ce4ff0d46f0d748eed4abf29c3e3fa8b31c33f8b81523ad63fd017.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/open-desktop-adventures/8e8c6adf0967638d233c59de1ecb30f43d5ded7f9a76e81b57238deb4fcc54ce.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/open-desktop-adventures/956f4ae81214fd87ccb78f17fa09fa9b4935e45b63367c3f6485fadc0fe9b717.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1198258913",
+    "su": "https://github.com/sergiou87/open-desktop-adventures",
+    "rp": "https://github.com/sergiou87/open-desktop-adventures/releases/tag/v1.0.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/sergiou87/open-desktop-adventures"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/sergiou87/open-desktop-adventures/releases/download/v1.0.0/open-desktop-adventures-v1.0.0-vita.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "princesse-lila",
     "tid": "PRLA00001",
     "n": "Princesse Lila",
@@ -29163,6 +29204,46 @@
     "ic": "https://archive.org/download/shadow-guardian-ps-vita/icon0.png",
     "ss": [
       "https://archive.org/download/shadow-guardian-ps-vita/shot0.png"
+    ]
+  },
+  {
+    "id": "spotivita",
+    "tid": "SPOTIVITA",
+    "n": "Spotivita",
+    "d": "Spotify player for the PS Vita: your playlists, search, playback and Spotify Connect. Fork of cspot_vita.",
+    "ld": "A Spotify player for the PS Vita. Open your playlists, search, browse artists and albums, and play it all on the console. Your phone can also pick the Vita as a speaker from the Spotify app.",
+    "aids": [
+      "klnuno"
+    ],
+    "cid": "emulators",
+    "sids": [
+      "other"
+    ],
+    "req": "- and \"Enable Unsafe Homebrew\" turned on in HENkaku Settings.",
+    "st": "Archive",
+    "v": "0.1.1",
+    "vd": "2026-09-27",
+    "sz": 3517974,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/spotivita/e70b6d175b00c22b483a3d78dc9197e8e8f0352eae085735ace040752a4a07c0.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/spotivita/e70b6d175b00c22b483a3d78dc9197e8e8f0352eae085735ace040752a4a07c0.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1389774888",
+    "su": "https://github.com/klNuno/spotivita",
+    "rp": "https://github.com/klNuno/spotivita/releases/tag/v0.1.1",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/klNuno/spotivita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/klNuno/spotivita/releases/download/v0.1.1/spotivita.vpk",
+        "rec": true
+      }
     ]
   },
   {
