@@ -29,7 +29,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Eurycake/Modernflow/releases/download/v0.6.5/modernflow_v0.6.5.vpk",
+        "u": "https://archive.org/download/psvitaalive-modernflow/modernflow%20v0.6.5.vpk",
         "rec": true
       },
       {
@@ -119,7 +119,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/vitarchy/fifa-street-2-xbox-vita/releases/download/v1.1/fifa-street-2-xbox-vita-1.1.vpk",
+        "u": "https://archive.org/download/psvitaalive-fifa-street-2-xbox-vita-fifs00002/fifa-street-2-xbox-vita%20v1.1.vpk",
         "sz": 7186455,
         "rec": true
       },
@@ -370,7 +370,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Humpelfunftel/RetroVault-Vita/releases/download/v2.23/RetroVault.vpk",
+        "u": "https://archive.org/download/psvitaalive-retrovault-vita/retrovault-vita%20v2.23.vpk",
         "rec": true,
         "sz": 109778390
       }
@@ -831,7 +831,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/josephinoo/vitaForge/releases/download/v0.1.22/vitaforge.vpk",
+        "u": "https://archive.org/download/psvitaalive-vitaforge/vitaforge%20v0.1.22.vpk",
         "rec": true
       },
       {
@@ -11619,7 +11619,7 @@
       "https://archive.org/download/valdis-story-psvita/media_8058d831b8f412ad34c9be72753f6e18b604dba514a16d03092cebb6a3b54260.jpg",
       "https://archive.org/download/valdis-story-psvita/media_185697eb72ca75e8de833a0daef7baf97a6193831c836d7698872eabe7fdeea6.jpg",
       "https://archive.org/download/valdis-story-psvita/media_40e6904a1f242ee9812c17cebc7d6a5aa8d7cb7dad0991111e91dfe723aa641e.png",
-      "https://raw.githubusercontent.com/Botarguirix/ValdisStoryVita/main/docs/arte/image-1796183147896.jpg",
+      "https://archive.org/download/valdis-story-psvita/media_0b5688e90bafd6cc4a5fff545f5de48128307a98ce8eac989bdc7a4eafebeeed.jpg",
       "https://archive.org/download/valdis-story-psvita/media_4d832e368dde49a78326e83403230259adc713841c85e078e65e58aa1e9d4b05.jpg"
     ]
   },
