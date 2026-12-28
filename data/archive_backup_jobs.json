@@ -206,7 +206,8 @@
       "sha256": "b20de2ac951140b8d17f7c7b5d6bfceee76528248cd7e3daf86e1e0f11b546cf",
       "md5": "46d1f422232127f706658786589bf1d8",
       "reconcile_checks": 0,
-      "retry_uploads": 0
+      "retry_uploads": 0,
+      "last_checked_at": "2026-12-28T23:01:15+00:00"
     }
   },
   "superseded": {
@@ -678,28 +679,20 @@
       "last_status": "VERIFYING"
     },
     {
-      "app_id": "nfs-most-wanted",
-      "version": "1.7.3-beta1",
-      "source_url": "https://github.com/germanalvarez15/nfsmw-vita/releases/download/1.7.3-beta1/nfsmw.vpk",
-      "queued_at": "2026-12-28T22:46:25+00:00",
-      "last_deferred_at": "2026-12-28T22:46:25+00:00",
-      "last_status": "DEFERRED"
-    },
-    {
-      "app_id": "fear-and-hunger",
-      "version": "0.8.5",
-      "source_url": "https://github.com/sweetpalma/fear-and-hunger-vita/releases/download/v0.8.5/funger.vpk",
-      "queued_at": "2026-12-28T22:46:25+00:00",
-      "last_deferred_at": "2026-12-28T22:46:25+00:00",
-      "last_status": "DEFERRED"
-    },
-    {
       "app_id": "vitatrophy",
       "version": "0.3.0",
       "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
       "queued_at": "2026-12-15T17:26:02+00:00",
       "last_deferred_at": "2026-12-28T22:59:52+00:00",
       "last_status": "WAITING_SOURCE"
+    },
+    {
+      "app_id": "nfs-most-wanted",
+      "version": "1.7.3-beta1",
+      "source_url": "https://github.com/germanalvarez15/nfsmw-vita/releases/download/1.7.3-beta1/nfsmw.vpk",
+      "queued_at": "2026-12-28T22:46:25+00:00",
+      "last_deferred_at": "2026-12-28T23:01:15+00:00",
+      "last_status": "VERIFYING"
     }
   ]
 }
