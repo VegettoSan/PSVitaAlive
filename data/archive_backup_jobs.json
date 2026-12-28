@@ -161,6 +161,21 @@
       "sha256": "0110720afeefc550de38f9290e5647a9a3264dc608e9424eed3e4574ba863256",
       "md5": "70e813d3a9e8ec32b006842a14c0fb5c",
       "reconcile_checks": 0,
+      "retry_uploads": 0,
+      "last_checked_at": "2026-12-28T22:39:58+00:00"
+    },
+    "engstrom": {
+      "version": "0.2.5",
+      "source_url": "https://github.com/fthdgn-gh/Engstrom/releases/download/v0.2.5/engstrom-0.2.5-vita.vpk",
+      "archive_identifier": "psvitaalive-engstrom",
+      "filename": "engstrom v0.2.5.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-28T22:40:07+00:00",
+      "size_bytes": 9099619,
+      "title_id": "ENGS00001",
+      "sha256": "eb2b1caf772c129d0aad6d9020140b287a5628b985f6f467408748523613da39",
+      "md5": "113b5239e7caab6dd13c6c7940f25981",
+      "reconcile_checks": 0,
       "retry_uploads": 0
     }
   },
@@ -622,6 +637,14 @@
       "source_url": "https://github.com/podlezlpetzr/Kinghts-and-Merchants-PSVita/releases/download/v1.0/kam_vita.vpk",
       "queued_at": "2026-12-28T22:38:31+00:00",
       "last_deferred_at": "2026-12-28T22:38:31+00:00",
+      "last_status": "VERIFYING"
+    },
+    {
+      "app_id": "world-pro-wrestling-d-vita",
+      "version": "1.1.2",
+      "source_url": "https://github.com/TheFeltedMan/world-pro-wrestling-d-vita/releases/download/v1.1.2/FirePro_D_Vita.vpk",
+      "queued_at": "2026-12-28T22:39:58+00:00",
+      "last_deferred_at": "2026-12-28T22:39:58+00:00",
       "last_status": "VERIFYING"
     }
   ]
