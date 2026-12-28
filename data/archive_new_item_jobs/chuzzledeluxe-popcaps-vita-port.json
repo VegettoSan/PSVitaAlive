@@ -53,7 +53,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/chuzzledeluxe-popcaps-vita-port/3b0a31152772b0b2c028fbcc2211d032a30829c3bc5efd7f5496528518ef323b.png": "shot_05.png"
   },
   "attempted": [
-    "chuzzledeluxe-popcaps-vita-port v1.0.1.vpk"
+    "chuzzledeluxe-popcaps-vita-port v1.0.1.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-28T16:36:50+00:00",
