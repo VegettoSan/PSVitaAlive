@@ -1,0 +1,41 @@
+{
+  "id": "kodi-vita",
+  "tid": "SPDWKODI1",
+  "n": "Kodi SPDW",
+  "d": "Kodi 21.3 \"Omega\" on the PlayStation Vita. Unofficial native port.",
+  "ld": "Kodi 21.3 \"Omega\" on the PlayStation Vita. Unofficial native port. Current version: build 15 (experimental). Download | Changelog",
+  "aids": [
+    "silvercrow"
+  ],
+  "cid": "media",
+  "sids": [
+    "video-player"
+  ],
+  "req": "- You need a PS Vita that runs homebrew, and libshacccg.suprx in ur0:data/ (not included).",
+  "st": "Archive",
+  "v": "build-11 (pre-release)",
+  "vd": "2026-12-25",
+  "sz": 51974817,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/kodi-vita/0118083abd39b739c7dae9d329560f9bc23e012056c6e57382416c08c2b2a3a0.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/kodi-vita/9e65257c22db724e0ae145d8d232e592343100803d64ac8827602b4167b6527b.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/kodi-vita/066af51e2940e4c33453c43010ae8aa424cc1f3402b4c2dbdc0a118fb54a7e1b.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1510656015",
+  "su": "https://github.com/SilverCrow2323/kodi-vita",
+  "rp": "https://github.com/SilverCrow2323/kodi-vita/releases/tag/build-11",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/SilverCrow2323/kodi-vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/SilverCrow2323/kodi-vita/releases/download/build-11/Kodi_SPDW_build11_public.vpk",
+      "rec": true
+    }
+  ]
+}
