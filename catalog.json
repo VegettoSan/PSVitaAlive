@@ -47,6 +47,62 @@
     "ua": "2026-12-28T01:54:36+00:00"
   },
   {
+    "id": "retroflow-launcher",
+    "tid": "RETROFLOW",
+    "n": "RetroFlow Launcher",
+    "d": "3D Coverflow launcher for PSVITA.",
+    "ld": "This is a modded version of HexFlow Launcher; a 3d coverflow like launcher for PS Vita.\nThis version includes categories for retro games which can be launched without bubbles for RetroArch and DaedalusX64. Playstation and PSP games can also be launched without having to create bubbles for every game!",
+    "aids": [
+      "jimbob4000",
+      "vitahex-games"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "launcher"
+    ],
+    "v": "8.8.0",
+    "vd": "2026-12-28",
+    "req": "Not specified",
+    "sz": 15106732,
+    "st": "Legacy",
+    "ic": "https://archive.org/download/psvitaalive-retroflow-launcher/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-retroflow-launcher/shot_01.png",
+      "https://archive.org/download/psvitaalive-retroflow-launcher/shot_02.png",
+      "https://archive.org/download/psvitaalive-retroflow-launcher/shot_03.png",
+      "https://archive.org/download/psvitaalive-retroflow-launcher/shot_04.png",
+      "https://archive.org/download/psvitaalive-retroflow-launcher/shot_05.png"
+    ],
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/jimbob4000/RetroFlow-Launcher/releases/download/v8.8.0/RetroFlow_v8.8.0.vpk",
+        "rec": true
+      },
+      {
+        "t": "Official Website",
+        "n": "Release Page",
+        "u": "https://github.com/jimbob4000/RetroFlow-Launcher/releases"
+      },
+      {
+        "t": "Official Website",
+        "n": "Release Page",
+        "u": "https://github.com/jimbob4000/RetroFlow-Launcher/releases/tag/v8.2.0"
+      },
+      {
+        "t": "Repository",
+        "n": "Repositorio",
+        "u": "https://github.com/jimbob4000/RetroFlow-Launcher"
+      }
+    ],
+    "sn": "VitaHomebrewDB",
+    "si": "745",
+    "su": "https://github.com/jimbob4000/RetroFlow-Launcher",
+    "rp": "https://github.com/jimbob4000/RetroFlow-Launcher/releases",
+    "ua": "2026-08-13T15:34:48.332588+00:00"
+  },
+  {
     "id": "autoplugin-rt3",
     "tid": "RTAP00001",
     "n": "AutoPlugin Rt:3rd",
@@ -96,6 +152,125 @@
       }
     ],
     "rp": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/releases/tag/v3.1.0"
+  },
+  {
+    "id": "bejeweled3-xbox360ver-vita-port",
+    "tid": "BJWL00003",
+    "n": "Bejeweled 3",
+    "d": "An unofficial, work-in-progress port of the Xbox 360 (XBLA) release of Bejeweled 3 to the PlayStation Vita.",
+    "ld": "An unofficial, work-in-progress port of the Xbox 360 (XBLA) release of Bejeweled 3 to the PlayStation Vita. It uses static recompilation. The game's PowerPC code is translated to C++ ahead of time and built for the Vita's ARM CPU. It is not emulation.",
+    "aids": [
+      "creeperhat4-del"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- The game's data files are not included. You need your own copy of the Xbox 360 version. The script in this repository makes the game data from it, see Installing (https://github.com/creeperhat4-del/bejeweled3-xbox360ver-vita-port/blob/main/README.md#installing).\n- kubridge.skprx\n- Updating from 1.0.0: install the new VPK over the old one. Your saves and the game data in ux0:data/bejeweled3/ stay; nothing else to copy.\n- is a platinum trophy. This needs the NoTrpDrm plugin, see [Trophies](#trophies).\n- A PS Vita or PS TV on HENkaku/Ensō.\n- kubridge (https://github.com/bythos14/kubridge), the stock release, loaded as a kernel plugin.\n- libshacccg.suprx at ur0:data/libshacccg.suprx. The port uses it once, on the first launch, to prepare the game's\n- About 300 MB of free space on ux0:.\n- To make the game data: a Linux PC with Python 3 (with NumPy and Pillow), ffmpeg and rsvg-convert (from librsvg).\n- Make the game data from your own copy of the game on a Linux PC:\n- Copy the folder release/bejeweled3/ to ux0:data/ on the Vita. Never share it: it is made from your copy of the",
+    "st": "Archive",
+    "v": "1.2.1",
+    "vd": "2026-12-28",
+    "sz": 37822005,
+    "ic": "https://archive.org/download/psvitaalive-bejeweled3-xbox360ver-vita-port-bjwl00003/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-bejeweled3-xbox360ver-vita-port-bjwl00003/shot_01.png",
+      "https://archive.org/download/psvitaalive-bejeweled3-xbox360ver-vita-port-bjwl00003/shot_02.png",
+      "https://archive.org/download/psvitaalive-bejeweled3-xbox360ver-vita-port-bjwl00003/shot_03.png",
+      "https://archive.org/download/psvitaalive-bejeweled3-xbox360ver-vita-port-bjwl00003/shot_04.png",
+      "https://archive.org/download/psvitaalive-bejeweled3-xbox360ver-vita-port-bjwl00003/shot_05.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1499082045",
+    "su": "https://github.com/creeperhat4-del/bejeweled3-xbox360ver-vita-port",
+    "rp": "https://github.com/creeperhat4-del/bejeweled3-xbox360ver-vita-port/releases/tag/v1.1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/creeperhat4-del/bejeweled3-xbox360ver-vita-port"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/creeperhat4-del/bejeweled3-xbox360ver-vita-port/releases/download/v1.2.1/bejeweled3.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "engstrom",
+    "tid": "ENGS00001",
+    "n": "Engstrom",
+    "d": "A reimplementation of the PC racing game Juiced.",
+    "ld": "Race and tune street cars using the original PC game data, which is not included.",
+    "aids": [
+      "fthdgn-gh"
+    ],
+    "cid": "ports",
+    "sids": [
+      "racing",
+      "source-port"
+    ],
+    "req": "Requires your own PC copy of Juiced and libshacccg.suprx in ur0:data/. Copy the contents of the PC installation to ux0:data/Engstrom/.",
+    "st": "Verified",
+    "v": "0.2.5",
+    "vd": "2026-12-28",
+    "sz": 9099619,
+    "ic": "https://archive.org/download/psvitaalive-engstrom/icon0.png",
+    "su": "https://github.com/fthdgn-gh/Engstrom",
+    "rp": "https://github.com/fthdgn-gh/Engstrom/releases/tag/v0.1.1",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/fthdgn-gh/Engstrom/releases/download/v0.2.5/engstrom-0.2.5-vita.vpk",
+        "sz": 9099619,
+        "rec": true
+      }
+    ],
+    "ss": [
+      "https://archive.org/download/psvitaalive-engstrom/icon0.png"
+    ]
+  },
+  {
+    "id": "extreme-racers-vita",
+    "tid": "ERACERS01",
+    "n": "Extreme Racers",
+    "d": "Unofficial PS Vita port of Extreme Racers (GameTop, 2008): the game's x86 code translated to C++ and built for the Vita. Source only: build it from your own copy of the game.",
+    "ld": "An unofficial port of Extreme Racers to the PS Vita.",
+    "aids": [
+      "mctery"
+    ],
+    "cid": "ports",
+    "sids": [
+      "racing"
+    ],
+    "req": "- Copy the game's folder to the Vita as ux0:data/ExtremeRacers/, so that ux0:data/ExtremeRacers/game.exe exists.\n- You need a PS Vita with HENkaku or Enso and VitaShell, and your own copy of the game: GameTop's installer extreme_racers.exe, SHA-256 31f4f1565d4c21dd30fac82d5ad2ca62d4ec282a5b720b749ea0819b3b97b089. GameTop no longer offers it.",
+    "st": "Archive",
+    "v": "0.7",
+    "vd": "2026-12-28",
+    "sz": 3173174,
+    "ic": "https://archive.org/download/psvitaalive-extreme-racers-vita-eracers01/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-extreme-racers-vita-eracers01/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1505279744",
+    "su": "https://github.com/mctery/extreme-racers-vita",
+    "rp": "https://github.com/mctery/extreme-racers-vita/releases/tag/v0.6",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/mctery/extreme-racers-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/mctery/extreme-racers-vita/releases/download/v0.7/ExtremeRacers.vpk",
+        "rec": true
+      }
+    ]
   },
   {
     "id": "fifa-street-2-xbox-vita",
@@ -198,6 +373,96 @@
       "https://archive.org/download/psvitaalive-fifa-street-vita-fifs00001/shot_04.jpg"
     ],
     "rp": "https://github.com/vitarchy/fifa-street-vita/releases"
+  },
+  {
+    "id": "kingdom-hearts-vita-remix",
+    "tid": "KHDC00001",
+    "n": "Kingdom Hearts - VITA REMIX",
+    "d": "A native PS Vita port of Kingdom Hearts Final Mix (PS2)",
+    "ld": "A native PS Vita port of Kingdom Hearts Final Mix (PS2), built from the kh1-decomp matching decompilation.",
+    "aids": [
+      "ggdrn",
+      "shayvd"
+    ],
+    "cid": "ports",
+    "sids": [
+      "adventure",
+      "strategy",
+      "source-port"
+    ],
+    "v": "0.4.6",
+    "vd": "2026-12-28",
+    "req": "- libshacccg.suprx\n- Add your disc image. Copy your own ISO to ux0:data/kh1/kh1.iso. The EN VPK reads the English-patched ISO (or the Japanese one)\n-",
+    "sz": 4599266,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/ShayVD/kh1-vita/releases/download/v0.4.6/KH_VITA_REMIX_v0.4.6.vpk",
+        "sz": 4599266,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/kingdom-hearts-final-mix-ps2-ps-vita/Game%20Files%20for%20PSVA.zip",
+        "sz": 3543348019,
+        "xp": "ux0:data/",
+        "ips": [
+          "kh1"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/ShayVD/kh1-vita"
+      }
+    ],
+    "ic": "https://archive.org/download/kingdom-hearts-final-mix-ps2-ps-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/kingdom-hearts-final-mix-ps2-ps-vita/shot0.png"
+    ]
+  },
+  {
+    "id": "kinghts-and-merchants-psvita",
+    "tid": "KAMR00001",
+    "n": "Knights and Merchants",
+    "d": "Knights and Merchants for the PS Vita (and a PC build that plays with it)",
+    "ld": "Releases of the PS Vita port (and its PC build). The game finds them by itself: Settings > Game > Online update. No game data is published here: the game needs your own copy of Knights and Merchants or the KaM Remake.",
+    "aids": [
+      "podlezlpetzr"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- Settings > Game > Online update. No game data is published here: the game needs your own",
+    "st": "Archive",
+    "v": "1.0",
+    "vd": "2026-12-28",
+    "sz": 4911160,
+    "ic": "https://archive.org/download/psvitaalive-kinghts-and-merchants-psvita-kamr00001/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-kinghts-and-merchants-psvita-kamr00001/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1501156053",
+    "su": "https://github.com/podlezlpetzr/Kinghts-and-Merchants-PSVita",
+    "rp": "https://github.com/podlezlpetzr/Kinghts-and-Merchants-PSVita/releases/tag/v0.16",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/podlezlpetzr/Kinghts-and-Merchants-PSVita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/podlezlpetzr/Kinghts-and-Merchants-PSVita/releases/download/v1.0/kam_vita.vpk",
+        "rec": true
+      }
+    ]
   },
   {
     "id": "mx-vs-atv-reflex-ps-vita",
@@ -442,6 +707,47 @@
     "rp": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/releases/tag/rtlivearea-v2.2.0"
   },
   {
+    "id": "rustedmossvita",
+    "tid": "RMSS00001",
+    "n": "Rusted Moss",
+    "d": "Port del juego RustedMoss con gamemaker 2.3 TEST",
+    "ld": "Runner para PS Vita que ejecuta el `data.win` **original** de Rusted Moss (Steam, App 1772830). Hace falta tu propia copia legal. No es oficial ni está afiliado con los autores del juego. **En pruebas**: en una Vita arranca y se juega el principio; no se ha jugado entero. Ver docs/ROADMAP.md.",
+    "aids": [
+      "botarguirix"
+    ],
+    "cid": "plugins",
+    "sids": [
+      "other"
+    ],
+    "req": "- no data",
+    "st": "Archive",
+    "v": "1.0",
+    "vd": "2026-12-28",
+    "sz": 2314393,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rustedmossvita/c0c780b495d325a5e79f5c77d7ae5c19385608760a7846febb7560d105e65ff6.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rustedmossvita/e4a573980eee065af43dda722c363336a0bdb01eebc5729d6d8f21b714529d06.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rustedmossvita/6fb8ee2ab9de25939636891427c6fd59ca78ca8adcc90a30caf5336664e42c75.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1506669816",
+    "su": "https://github.com/Botarguirix/RustedMossVita",
+    "rp": "https://github.com/Botarguirix/RustedMossVita/releases/tag/v0.3",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Botarguirix/RustedMossVita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Botarguirix/RustedMossVita/releases/download/v1.0/RustedMossVita.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "settingsdeploy",
     "tid": "SETTINGSDEPLOY",
     "n": "SettingsDeploy",
@@ -561,6 +867,47 @@
     "rp": "https://github.com/zilla416/DDS2-port-releases/releases"
   },
   {
+    "id": "superchix-76",
+    "tid": "SCHIX0076",
+    "n": "SuperChix '76",
+    "d": "An unofficial native port of SuperChix '76, a rally-style racing game released for Windows in 2000. The game files from the original CD edition are required.",
+    "ld": "SuperChix '76 is a racing game for Windows that was developed by Fiendish Games and published by Small Rockets in 2000. The player selects one of eight drivers and one of eight American muscle cars, and competes on circuits set in the Amazon jungle, a desert, England and San Francisco at night. Each circuit can be raced in both directions.\n\nThe game has two modes. In Rally Race, eight cars compete in three championships of three races each. Points are awarded in every race, and the driver with the highest total wins the championship. Winning a championship opens the next one and makes further circuits available. In Cop Chase, the player races against a single opponent while police cars try to slow down both drivers. The circuits in this mode are unlocked by winning championships in Rally Race.\n\nControlled slides are an important part of the driving. The handbrake reduces speed, but it also turns the car into a bend much sooner than steering alone. Some circuits contain shortcuts that can be quicker than the main road.\n\nThis version is an unofficial port for PlayStation Vita. The original program code was translated to C++ and compiled for the console, so the game runs natively and without emulation. A new renderer draws the races at 960x544. On a PS Vita, races on the Amazon and Desert circuits ran at an average of 42 to 47 frames per second and loaded in approximately two to three seconds. The original game limits races to 50 frames per second. The England and San Francisco circuits and the Cop Chase mode have so far been tested only in an emulator on a computer.\n\nThe car is steered with the left stick or the directional buttons. Cross or R accelerates, Square or L brakes and reverses, and Circle applies the handbrake. Triangle changes the camera, Select sounds the horn and Start pauses the race. The menus can be operated with the buttons or the touch screen. Music is played from the user's own disc image, and options and progress are saved automatically.\n\nThe game files and the disc image are not included in the download. Only the CD edition is supported, and the original disc check remains in place. This port is a fan project and is not affiliated with or endorsed by the developer or the publisher of the original game.",
+    "aids": [
+      "mctery"
+    ],
+    "cid": "ports",
+    "sids": [
+      "racing"
+    ],
+    "v": "0.5",
+    "vd": "2026-12-28",
+    "req": "A PS Vita with HENkaku or Enso, and VitaShell.\nYour own copy of the CD edition of SuperChix '76. The online edition is not supported.\nThe installed game folder and the disc image (.cue and .bin files) must be copied to ux0:data/SuperChix76/. After copying, the file ux0:data/SuperChix76/HotChix2.exe must exist.\nApproximately 220 MB of free space on the memory card.\nCapUnlocker is optional. It allows the port to use the fourth CPU core.",
+    "sz": 4773308,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/mctery/superchix76-vita/releases/download/v0.5/SuperChix76.vpk",
+        "sz": 4773308,
+        "rec": true
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/mctery/superchix76-vita"
+      }
+    ],
+    "ic": "https://archive.org/download/psvitaalive-superchix-76-schix0076/media_ec0e2d384605dd824adbd264a03edb04a761edc7a27d4a1ac7fce454206d6aaa.png",
+    "ss": [
+      "https://raw.githubusercontent.com/mctery/superchix76-vita/main/psvitaalive/media/desert.png",
+      "https://archive.org/download/psvitaalive-superchix-76-schix0076/media_ef1f6753d7702b814ecc27a96f2c1fad39ed3bf4b6393a11d0e843d06d40a5a8.png",
+      "https://archive.org/download/psvitaalive-superchix-76-schix0076/media_de59adf6c3b3870c129fef84814e2f1548eecdd63e055196560afc97d3f535c4.png",
+      "https://archive.org/download/psvitaalive-superchix-76-schix0076/media_2c7440d710933f76ef97e4ac95cb67698f4b004d428fb08cde7a35e9746bd316.png",
+      "https://archive.org/download/psvitaalive-superchix-76-schix0076/media_5f5cc951d683de1ff2abf616a1177412759136ddbfb7fd31f28958acbcb71f54.png"
+    ]
+  },
+  {
     "id": "tai-zeppelin",
     "tid": "TAIZEPPELIN",
     "n": "Tai Zeppelin",
@@ -611,6 +958,164 @@
       }
     ],
     "rp": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/releases/tag/taizeppelin-v2.0"
+  },
+  {
+    "id": "vita-return-to-launcher",
+    "tid": "RTLCONFIG",
+    "n": "Return to Launcher",
+    "d": "PS Vita taiHEN plugin that reopens your launcher after a game closes, with a companion app for setup",
+    "ld": "A taiHEN plugin for the PS Vita to automatically re-open homebrew launcher apps once a game has been closed. Multiple launchers can be used at once and one app can be launched when the Vita boots up.",
+    "aids": [
+      "jimbob4000"
+    ],
+    "cid": "plugins",
+    "sids": [
+      "other"
+    ],
+    "req": "- Plugin for manual install (return-to-launcher.suprx).\n- App for easy install and configuration (Return to Launcher, RTLCONFIG): installs, updates and removes the plugin, changing only its own line in the tai config with a backup first. Picks your launchers and startup app from the apps on your Vita, and changes the other settings.\n- With the app: install the VPK, open Return to Launcher, choose Install plugin, pick your launchers, then restart the Vita.\n- By hand: copy return-to-launcher.suprx to ur0:tai/, add ur0:tai/return-to-launcher.suprx under main in your tai config, and restart. The plugin creates ux0:data/ReturnToLauncher/config.txt with a short guide; set launchers= there.\n- Requires HENkaku/taiHEN. Tested on firmware 3.65.\n- You can also install the standalone plugin by hand and edit its settings file yourself.\n- Open Return to Launcher and choose Install plugin. It copies the plugin to ur0:tai/return-to-launcher.suprx and adds one line under main in your tai config. A backup, config_rtl_backup.txt, is saved next to the tai config first.\n- Copy return-to-launcher.suprx to ur0:tai/ (another folder works, but keep the file name).\n- In your tai config (ux0:tai/config.txt if you have one, otherwise ur0:tai/config.txt), add the line under main:\n- With the app: install the new VPK and open the app. If its plugin is newer than the installed one, it offers to update it (only the plugin file is replaced). Then restart the Vita.",
+    "st": "Archive",
+    "v": "1.3.1",
+    "vd": "2026-12-28",
+    "sz": 672154,
+    "ic": "https://archive.org/download/psvitaalive-vita-return-to-launcher/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-vita-return-to-launcher/shot_01.jpg",
+      "https://archive.org/download/psvitaalive-vita-return-to-launcher/shot_02.jpg"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1490311801",
+    "su": "https://github.com/jimbob4000/Vita-Return-to-Launcher",
+    "rp": "https://github.com/jimbob4000/Vita-Return-to-Launcher/releases/tag/v1.0.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/jimbob4000/Vita-Return-to-Launcher"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/jimbob4000/Vita-Return-to-Launcher/releases/download/v1.3.1/ReturnToLauncher-1.3.1.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "vitals-tls-vita",
+    "tid": "VITALS001",
+    "n": "vitals",
+    "d": "Modern TLS, HTTP and DNS support for PS Vita.",
+    "ld": "Updates the network libraries used by supported Vita software and adds an updated certificate store. The installer changes system networking; review the author's instructions before enabling its components.",
+    "aids": [
+      "nyirsh",
+      "devnoname120"
+    ],
+    "cid": "networking",
+    "sids": [
+      "http",
+      "dns"
+    ],
+    "req": "Requires a PS Vita on firmware 3.60 or 3.65 with taiHEN. Follow the developer's installation instructions.",
+    "st": "Verified",
+    "v": "2.9",
+    "vd": "2026-12-28",
+    "sz": 3455329,
+    "ic": "https://archive.org/download/psvitaalive-vitals-tls-vita/icon0.png",
+    "su": "https://github.com/nyirsh/vitals",
+    "rp": "https://github.com/nyirsh/vitals/releases/tag/2.4",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/nyirsh/vitals/releases/download/2.9/psv-vitals-app.vpk",
+        "sz": 3455329,
+        "rec": true
+      }
+    ],
+    "ss": [
+      "https://raw.githubusercontent.com/nyirsh/vitals/7c6fd76a5194ff43b753e2f85a638b9ee212cd9a/psv/vitals-app/sce_sys/pic0.png"
+    ]
+  },
+  {
+    "id": "void-trader",
+    "tid": "VTRD00001",
+    "n": "Void Trader",
+    "d": "A space trading game for the PS Vita: trade between real nearby stars, fight pirates, mine asteroids, take missions for the powers and factions of a living galaxy, and dock by hand with spinning stations.",
+    "ld": "A space trading game for the PS Vita: trade between real nearby stars, fight pirates, mine asteroids, take missions for the powers and factions of a living galaxy, and dock by hand with spinning stations. An unofficial fan homage to Elite and Frontier.",
+    "aids": [
+      "syncriel"
+    ],
+    "cid": "games",
+    "sids": [
+      "other"
+    ],
+    "req": "- Your PS Vita needs homebrew enabled (HENkaku or Ensō) and VitaShell.",
+    "st": "Archive",
+    "v": "1.9.0",
+    "vd": "2026-12-28",
+    "sz": 3950379,
+    "ic": "https://archive.org/download/psvitaalive-void-trader/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-void-trader/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1453098380",
+    "su": "https://github.com/Syncriel/void-trader",
+    "rp": "https://github.com/Syncriel/void-trader/releases/tag/v1.8.1",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Syncriel/void-trader"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Syncriel/void-trader/releases/download/v1.9.0/voidtrader-v1.9.0.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "world-pro-wrestling-d-vita",
+    "tid": "WPDB00001",
+    "n": "Fire Pro Wrestling D",
+    "d": "A native PlayStation Vita port of **Fire Pro Wrestling D** (Spike, Dreamcast, 2001), played with KactusKen's English translation.",
+    "ld": "A native PlayStation Vita port of **Fire Pro Wrestling D** (Spike, Dreamcast, 2001), played with KactusKen's English translation.",
+    "aids": [
+      "thefeltedman"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- No game data is included: you need your own copy of the game.\n- Copy the \"wpd\" folder it writes to your Vita as ux0:data/wpd/\n- Copy the wpd folder to your Vita as ux0:data/wpd/, for example with VitaShell over USB or FTP.\n- and its releases contain no disc image and no game files. You need your own copy of the game.",
+    "st": "Archive",
+    "v": "1.1.2",
+    "vd": "2026-12-28",
+    "sz": 8532079,
+    "ic": "https://archive.org/download/psvitaalive-world-pro-wrestling-d-vita-wpdb00001/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-world-pro-wrestling-d-vita-wpdb00001/shot_01.png",
+      "https://archive.org/download/psvitaalive-world-pro-wrestling-d-vita-wpdb00001/shot_02.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1508876488",
+    "su": "https://github.com/TheFeltedMan/world-pro-wrestling-d-vita",
+    "rp": "https://github.com/TheFeltedMan/world-pro-wrestling-d-vita/releases/tag/v1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/TheFeltedMan/world-pro-wrestling-d-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/TheFeltedMan/world-pro-wrestling-d-vita/releases/download/v1.1.2/FirePro_D_Vita.vpk",
+        "rec": true
+      }
+    ]
   },
   {
     "id": "zerovita",
@@ -1090,47 +1595,6 @@
     "sn": "GitHub",
     "su": "https://github.com/hypnomalice/Pokemon-Channel-Vita",
     "rp": "https://github.com/hypnomalice/Pokemon-Channel-Vita/releases/tag/v1.0"
-  },
-  {
-    "id": "rustedmossvita",
-    "tid": "RMSS00001",
-    "n": "Rusted Moss",
-    "d": "Port del juego RustedMoss con gamemaker 2.3 TEST",
-    "ld": "Runner para PS Vita que ejecuta el `data.win` **original** de Rusted Moss (Steam, App 1772830). Hace falta tu propia copia legal. No es oficial ni está afiliado con los autores del juego. **En pruebas**: en una Vita arranca y se juega el principio; no se ha jugado entero. Ver docs/ROADMAP.md.",
-    "aids": [
-      "botarguirix"
-    ],
-    "cid": "plugins",
-    "sids": [
-      "other"
-    ],
-    "req": "- no data",
-    "st": "Archive",
-    "v": "0.5.0-alpha",
-    "vd": "2026-12-27",
-    "sz": 2290515,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rustedmossvita/c0c780b495d325a5e79f5c77d7ae5c19385608760a7846febb7560d105e65ff6.png",
-    "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rustedmossvita/e4a573980eee065af43dda722c363336a0bdb01eebc5729d6d8f21b714529d06.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rustedmossvita/6fb8ee2ab9de25939636891427c6fd59ca78ca8adcc90a30caf5336664e42c75.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1506669816",
-    "su": "https://github.com/Botarguirix/RustedMossVita",
-    "rp": "https://github.com/Botarguirix/RustedMossVita/releases/tag/v0.3",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/Botarguirix/RustedMossVita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://github.com/Botarguirix/RustedMossVita/releases/download/v0.5.0-alpha/RustedMossVita.vpk",
-        "rec": true
-      }
-    ]
   },
   {
     "id": "shadow-fight-2",
@@ -1683,46 +2147,6 @@
     "rp": "https://github.com/samicocm12/infinity-blade-vita/releases/tag/v1.02"
   },
   {
-    "id": "kinghts-and-merchants-psvita",
-    "tid": "KAMR00001",
-    "n": "Knights and Merchants",
-    "d": "Knights and Merchants for the PS Vita (and a PC build that plays with it)",
-    "ld": "Releases of the PS Vita port (and its PC build). The game finds them by itself: Settings > Game > Online update. No game data is published here: the game needs your own copy of Knights and Merchants or the KaM Remake.",
-    "aids": [
-      "podlezlpetzr"
-    ],
-    "cid": "ports",
-    "sids": [
-      "other"
-    ],
-    "req": "- Settings > Game > Online update. No game data is published here: the game needs your own",
-    "st": "Archive",
-    "v": "0.22",
-    "vd": "2026-12-26",
-    "sz": 4887349,
-    "ic": "https://archive.org/download/psvitaalive-kinghts-and-merchants-psvita-kamr00001/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-kinghts-and-merchants-psvita-kamr00001/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1501156053",
-    "su": "https://github.com/podlezlpetzr/Kinghts-and-Merchants-PSVita",
-    "rp": "https://github.com/podlezlpetzr/Kinghts-and-Merchants-PSVita/releases/tag/v0.16",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/podlezlpetzr/Kinghts-and-Merchants-PSVita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-kinghts-and-merchants-psvita-kamr00001/kinghts-and-merchants-psvita%20v0.22.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
     "id": "marvel-vs-capcom-2-dc-port",
     "tid": "MVC200002",
     "n": "Marvel vs. Capcom 2 (DC Port)",
@@ -2153,42 +2577,6 @@
     ]
   },
   {
-    "id": "vitals-tls-vita",
-    "tid": "VITALS001",
-    "n": "vitals",
-    "d": "Modern TLS, HTTP and DNS support for PS Vita.",
-    "ld": "Updates the network libraries used by supported Vita software and adds an updated certificate store. The installer changes system networking; review the author's instructions before enabling its components.",
-    "aids": [
-      "nyirsh",
-      "devnoname120"
-    ],
-    "cid": "networking",
-    "sids": [
-      "http",
-      "dns"
-    ],
-    "req": "Requires a PS Vita on firmware 3.60 or 3.65 with taiHEN. Follow the developer's installation instructions.",
-    "st": "Verified",
-    "v": "2.8",
-    "vd": "2026-12-26",
-    "sz": 3449474,
-    "ic": "https://archive.org/download/psvitaalive-vitals-tls-vita/icon0.png",
-    "su": "https://github.com/nyirsh/vitals",
-    "rp": "https://github.com/nyirsh/vitals/releases/tag/2.4",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-vitals-tls-vita/vitals-tls-vita%20v2.8.vpk",
-        "sz": 3449474,
-        "rec": true
-      }
-    ],
-    "ss": [
-      "https://raw.githubusercontent.com/nyirsh/vitals/7c6fd76a5194ff43b753e2f85a638b9ee212cd9a/psv/vitals-app/sce_sys/pic0.png"
-    ]
-  },
-  {
     "id": "vitatwitch",
     "tid": "VTWI00001",
     "n": "VitaTwitch",
@@ -2226,47 +2614,6 @@
     "cl": "- 1.32: fixed channels streaming in fMP4/CMAF format (stuck on loading)\n- 1.31: first public release",
     "ss": [
       "https://archive.org/download/psvitaalive-vitatwitch/icon0.png"
-    ]
-  },
-  {
-    "id": "world-pro-wrestling-d-vita",
-    "tid": "WPDB00001",
-    "n": "Fire Pro Wrestling D",
-    "d": "A native PlayStation Vita port of **Fire Pro Wrestling D** (Spike, Dreamcast, 2001), played with KactusKen's English translation.",
-    "ld": "A native PlayStation Vita port of **Fire Pro Wrestling D** (Spike, Dreamcast, 2001), played with KactusKen's English translation.",
-    "aids": [
-      "thefeltedman"
-    ],
-    "cid": "ports",
-    "sids": [
-      "other"
-    ],
-    "req": "- No game data is included: you need your own copy of the game.\n- Copy the \"wpd\" folder it writes to your Vita as ux0:data/wpd/\n- Copy the wpd folder to your Vita as ux0:data/wpd/, for example with VitaShell over USB or FTP.\n- and its releases contain no disc image and no game files. You need your own copy of the game.",
-    "st": "Archive",
-    "v": "1.1",
-    "vd": "2026-12-26",
-    "sz": 8524801,
-    "ic": "https://archive.org/download/psvitaalive-world-pro-wrestling-d-vita-wpdb00001/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-world-pro-wrestling-d-vita-wpdb00001/shot_01.png",
-      "https://archive.org/download/psvitaalive-world-pro-wrestling-d-vita-wpdb00001/shot_02.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1508876488",
-    "su": "https://github.com/TheFeltedMan/world-pro-wrestling-d-vita",
-    "rp": "https://github.com/TheFeltedMan/world-pro-wrestling-d-vita/releases/tag/v1.0",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/TheFeltedMan/world-pro-wrestling-d-vita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-world-pro-wrestling-d-vita-wpdb00001/world-pro-wrestling-d-vita%20v1.1.vpk",
-        "rec": true
-      }
     ]
   },
   {
@@ -4958,50 +5305,6 @@
     "rp": "https://github.com/NexArea-Official/AreaPlay/releases/tag/V1.3"
   },
   {
-    "id": "bejeweled3-xbox360ver-vita-port",
-    "tid": "BJWL00003",
-    "n": "Bejeweled 3",
-    "d": "An unofficial, work-in-progress port of the Xbox 360 (XBLA) release of Bejeweled 3 to the PlayStation Vita.",
-    "ld": "An unofficial, work-in-progress port of the Xbox 360 (XBLA) release of Bejeweled 3 to the PlayStation Vita. It uses static recompilation. The game's PowerPC code is translated to C++ ahead of time and built for the Vita's ARM CPU. It is not emulation.",
-    "aids": [
-      "creeperhat4-del"
-    ],
-    "cid": "ports",
-    "sids": [
-      "other"
-    ],
-    "req": "- The game's data files are not included. You need your own copy of the Xbox 360 version. The script in this repository makes the game data from it, see Installing (https://github.com/creeperhat4-del/bejeweled3-xbox360ver-vita-port/blob/main/README.md#installing).\n- kubridge.skprx\n- Updating from 1.0.0: install the new VPK over the old one. Your saves and the game data in ux0:data/bejeweled3/ stay; nothing else to copy.\n- is a platinum trophy. This needs the NoTrpDrm plugin, see [Trophies](#trophies).\n- A PS Vita or PS TV on HENkaku/Ensō.\n- kubridge (https://github.com/bythos14/kubridge), the stock release, loaded as a kernel plugin.\n- libshacccg.suprx at ur0:data/libshacccg.suprx. The port uses it once, on the first launch, to prepare the game's\n- About 300 MB of free space on ux0:.\n- To make the game data: a Linux PC with Python 3 (with NumPy and Pillow), ffmpeg and rsvg-convert (from librsvg).\n- Make the game data from your own copy of the game on a Linux PC:\n- Copy the folder release/bejeweled3/ to ux0:data/ on the Vita. Never share it: it is made from your copy of the",
-    "st": "Archive",
-    "v": "1.2.0",
-    "vd": "2026-12-22",
-    "sz": 37633250,
-    "ic": "https://archive.org/download/psvitaalive-bejeweled3-xbox360ver-vita-port-bjwl00003/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-bejeweled3-xbox360ver-vita-port-bjwl00003/shot_01.png",
-      "https://archive.org/download/psvitaalive-bejeweled3-xbox360ver-vita-port-bjwl00003/shot_02.png",
-      "https://archive.org/download/psvitaalive-bejeweled3-xbox360ver-vita-port-bjwl00003/shot_03.png",
-      "https://archive.org/download/psvitaalive-bejeweled3-xbox360ver-vita-port-bjwl00003/shot_04.png",
-      "https://archive.org/download/psvitaalive-bejeweled3-xbox360ver-vita-port-bjwl00003/shot_05.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1499082045",
-    "su": "https://github.com/creeperhat4-del/bejeweled3-xbox360ver-vita-port",
-    "rp": "https://github.com/creeperhat4-del/bejeweled3-xbox360ver-vita-port/releases/tag/v1.1.0",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/creeperhat4-del/bejeweled3-xbox360ver-vita-port"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-bejeweled3-xbox360ver-vita-port-bjwl00003/bejeweled3-xbox360ver-vita-port%20v1.2.0.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
     "id": "ben10-wrath-of-psychobos-vita",
     "tid": "BTWP00001",
     "n": "Ben 10: Wrath of Psychobos",
@@ -5529,46 +5832,6 @@
     ]
   },
   {
-    "id": "extreme-racers-vita",
-    "tid": "ERACERS01",
-    "n": "Extreme Racers",
-    "d": "Unofficial PS Vita port of Extreme Racers (GameTop, 2008): the game's x86 code translated to C++ and built for the Vita. Source only: build it from your own copy of the game.",
-    "ld": "An unofficial port of Extreme Racers to the PS Vita.",
-    "aids": [
-      "mctery"
-    ],
-    "cid": "ports",
-    "sids": [
-      "racing"
-    ],
-    "req": "- Copy the game's folder to the Vita as ux0:data/ExtremeRacers/, so that ux0:data/ExtremeRacers/game.exe exists.\n- You need a PS Vita with HENkaku or Enso and VitaShell, and your own copy of the game: GameTop's installer extreme_racers.exe, SHA-256 31f4f1565d4c21dd30fac82d5ad2ca62d4ec282a5b720b749ea0819b3b97b089. GameTop no longer offers it.",
-    "st": "Archive",
-    "v": "0.6",
-    "vd": "2026-12-21",
-    "sz": 3153549,
-    "ic": "https://archive.org/download/psvitaalive-extreme-racers-vita-eracers01/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-extreme-racers-vita-eracers01/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1505279744",
-    "su": "https://github.com/mctery/extreme-racers-vita",
-    "rp": "https://github.com/mctery/extreme-racers-vita/releases/tag/v0.6",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/mctery/extreme-racers-vita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-extreme-racers-vita-eracers01/extreme-racers-vita%20v0.6.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
     "id": "kotor",
     "tid": "KOTR00001",
     "n": "KOTOR",
@@ -5682,17 +5945,17 @@
       "racing",
       "source-port"
     ],
-    "v": "1.7.2",
+    "v": "1.7.3-beta1",
     "vd": "2026-12-21",
     "req": "- No Data",
-    "sz": 4803080,
+    "sz": 4805015,
     "st": "Verified",
     "l": [
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://archive.org/download/nfsmw-vita/nfs-most-wanted%20v1.7.2.vpk",
-        "sz": 4803080,
+        "u": "https://github.com/germanalvarez15/nfsmw-vita/releases/download/1.7.3-beta1/nfsmw.vpk",
+        "sz": 4805015,
         "rec": true
       },
       {
@@ -5983,47 +6246,6 @@
     "rp": "https://github.com/hypnomalice/Super-Vita-Ball-2/releases/tag/v1.1"
   },
   {
-    "id": "superchix-76",
-    "tid": "SCHIX0076",
-    "n": "SuperChix '76",
-    "d": "An unofficial native port of SuperChix '76, a rally-style racing game released for Windows in 2000. The game files from the original CD edition are required.",
-    "ld": "SuperChix '76 is a racing game for Windows that was developed by Fiendish Games and published by Small Rockets in 2000. The player selects one of eight drivers and one of eight American muscle cars, and competes on circuits set in the Amazon jungle, a desert, England and San Francisco at night. Each circuit can be raced in both directions.\n\nThe game has two modes. In Rally Race, eight cars compete in three championships of three races each. Points are awarded in every race, and the driver with the highest total wins the championship. Winning a championship opens the next one and makes further circuits available. In Cop Chase, the player races against a single opponent while police cars try to slow down both drivers. The circuits in this mode are unlocked by winning championships in Rally Race.\n\nControlled slides are an important part of the driving. The handbrake reduces speed, but it also turns the car into a bend much sooner than steering alone. Some circuits contain shortcuts that can be quicker than the main road.\n\nThis version is an unofficial port for PlayStation Vita. The original program code was translated to C++ and compiled for the console, so the game runs natively and without emulation. A new renderer draws the races at 960x544. On a PS Vita, races on the Amazon and Desert circuits ran at an average of 42 to 47 frames per second and loaded in approximately two to three seconds. The original game limits races to 50 frames per second. The England and San Francisco circuits and the Cop Chase mode have so far been tested only in an emulator on a computer.\n\nThe car is steered with the left stick or the directional buttons. Cross or R accelerates, Square or L brakes and reverses, and Circle applies the handbrake. Triangle changes the camera, Select sounds the horn and Start pauses the race. The menus can be operated with the buttons or the touch screen. Music is played from the user's own disc image, and options and progress are saved automatically.\n\nThe game files and the disc image are not included in the download. Only the CD edition is supported, and the original disc check remains in place. This port is a fan project and is not affiliated with or endorsed by the developer or the publisher of the original game.",
-    "aids": [
-      "mctery"
-    ],
-    "cid": "ports",
-    "sids": [
-      "racing"
-    ],
-    "v": "0.4",
-    "vd": "2026-12-21",
-    "req": "A PS Vita with HENkaku or Enso, and VitaShell.\nYour own copy of the CD edition of SuperChix '76. The online edition is not supported.\nThe installed game folder and the disc image (.cue and .bin files) must be copied to ux0:data/SuperChix76/. After copying, the file ux0:data/SuperChix76/HotChix2.exe must exist.\nApproximately 220 MB of free space on the memory card.\nCapUnlocker is optional. It allows the port to use the fourth CPU core.",
-    "sz": 4771891,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-superchix-76-schix0076/superchix-76%20v0.4.vpk",
-        "sz": 4771891,
-        "rec": true
-      },
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/mctery/superchix76-vita"
-      }
-    ],
-    "ic": "https://archive.org/download/psvitaalive-superchix-76-schix0076/media_ec0e2d384605dd824adbd264a03edb04a761edc7a27d4a1ac7fce454206d6aaa.png",
-    "ss": [
-      "https://raw.githubusercontent.com/mctery/superchix76-vita/main/psvitaalive/media/desert.png",
-      "https://archive.org/download/psvitaalive-superchix-76-schix0076/media_ef1f6753d7702b814ecc27a96f2c1fad39ed3bf4b6393a11d0e843d06d40a5a8.png",
-      "https://archive.org/download/psvitaalive-superchix-76-schix0076/media_de59adf6c3b3870c129fef84814e2f1548eecdd63e055196560afc97d3f535c4.png",
-      "https://archive.org/download/psvitaalive-superchix-76-schix0076/media_2c7440d710933f76ef97e4ac95cb67698f4b004d428fb08cde7a35e9746bd316.png",
-      "https://archive.org/download/psvitaalive-superchix-76-schix0076/media_5f5cc951d683de1ff2abf616a1177412759136ddbfb7fd31f28958acbcb71f54.png"
-    ]
-  },
-  {
     "id": "the-x-files-game",
     "tid": "XFIL00001",
     "n": "X-Files engine",
@@ -6060,47 +6282,6 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-the-x-files-game/the-x-files-game%20v0.5.1.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
-    "id": "vita-return-to-launcher",
-    "tid": "RTLCONFIG",
-    "n": "Return to Launcher",
-    "d": "PS Vita taiHEN plugin that reopens your launcher after a game closes, with a companion app for setup",
-    "ld": "A taiHEN plugin for the PS Vita to automatically re-open homebrew launcher apps once a game has been closed. Multiple launchers can be used at once and one app can be launched when the Vita boots up.",
-    "aids": [
-      "jimbob4000"
-    ],
-    "cid": "plugins",
-    "sids": [
-      "other"
-    ],
-    "req": "- Plugin for manual install (return-to-launcher.suprx).\n- App for easy install and configuration (Return to Launcher, RTLCONFIG): installs, updates and removes the plugin, changing only its own line in the tai config with a backup first. Picks your launchers and startup app from the apps on your Vita, and changes the other settings.\n- With the app: install the VPK, open Return to Launcher, choose Install plugin, pick your launchers, then restart the Vita.\n- By hand: copy return-to-launcher.suprx to ur0:tai/, add ur0:tai/return-to-launcher.suprx under main in your tai config, and restart. The plugin creates ux0:data/ReturnToLauncher/config.txt with a short guide; set launchers= there.\n- Requires HENkaku/taiHEN. Tested on firmware 3.65.\n- You can also install the standalone plugin by hand and edit its settings file yourself.\n- Open Return to Launcher and choose Install plugin. It copies the plugin to ur0:tai/return-to-launcher.suprx and adds one line under main in your tai config. A backup, config_rtl_backup.txt, is saved next to the tai config first.\n- Copy return-to-launcher.suprx to ur0:tai/ (another folder works, but keep the file name).\n- In your tai config (ux0:tai/config.txt if you have one, otherwise ur0:tai/config.txt), add the line under main:\n- With the app: install the new VPK and open the app. If its plugin is newer than the installed one, it offers to update it (only the plugin file is replaced). Then restart the Vita.",
-    "st": "Archive",
-    "v": "1.3.0",
-    "vd": "2026-12-21",
-    "sz": 668151,
-    "ic": "https://archive.org/download/psvitaalive-vita-return-to-launcher/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-vita-return-to-launcher/shot_01.jpg",
-      "https://archive.org/download/psvitaalive-vita-return-to-launcher/shot_02.jpg"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1490311801",
-    "su": "https://github.com/jimbob4000/Vita-Return-to-Launcher",
-    "rp": "https://github.com/jimbob4000/Vita-Return-to-Launcher/releases/tag/v1.0.0",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/jimbob4000/Vita-Return-to-Launcher"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-vita-return-to-launcher/vita-return-to-launcher%20v1.3.0.vpk",
         "rec": true
       }
     ]
@@ -6269,41 +6450,6 @@
         "u": "https://archive.org/download/psvitaalive-dissidia-012-ps-vita-native-recomp-diss00012/dissidia-012-ps-vita-native-recomp%20dev-build-296--2c1bd8d94a96497376bd6365.vpk",
         "rec": true
       }
-    ]
-  },
-  {
-    "id": "engstrom",
-    "tid": "ENGS00001",
-    "n": "Engstrom",
-    "d": "A reimplementation of the PC racing game Juiced.",
-    "ld": "Race and tune street cars using the original PC game data, which is not included.",
-    "aids": [
-      "fthdgn-gh"
-    ],
-    "cid": "ports",
-    "sids": [
-      "racing",
-      "source-port"
-    ],
-    "req": "Requires your own PC copy of Juiced and libshacccg.suprx in ur0:data/. Copy the contents of the PC installation to ux0:data/Engstrom/.",
-    "st": "Verified",
-    "v": "0.2.4",
-    "vd": "2026-12-20",
-    "sz": 8737844,
-    "ic": "https://archive.org/download/psvitaalive-engstrom/icon0.png",
-    "su": "https://github.com/fthdgn-gh/Engstrom",
-    "rp": "https://github.com/fthdgn-gh/Engstrom/releases/tag/v0.1.1",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-engstrom/engstrom%20v0.2.4.vpk",
-        "sz": 8737844,
-        "rec": true
-      }
-    ],
-    "ss": [
-      "https://archive.org/download/psvitaalive-engstrom/icon0.png"
     ]
   },
   {
@@ -7162,56 +7308,6 @@
     "ss": [
       "https://archive.org/download/kingdom-hearts-recoded-khrc00001/shot0.png",
       "https://archive.org/download/kingdom-hearts-recoded-khrc00001/shot1.png"
-    ]
-  },
-  {
-    "id": "kingdom-hearts-vita-remix",
-    "tid": "KHDC00001",
-    "n": "Kingdom Hearts - VITA REMIX",
-    "d": "A native PS Vita port of Kingdom Hearts Final Mix (PS2)",
-    "ld": "A native PS Vita port of Kingdom Hearts Final Mix (PS2), built from the kh1-decomp matching decompilation.",
-    "aids": [
-      "ggdrn",
-      "shayvd"
-    ],
-    "cid": "ports",
-    "sids": [
-      "adventure",
-      "strategy",
-      "source-port"
-    ],
-    "v": "0.4.5",
-    "vd": "2026-12-18",
-    "req": "- libshacccg.suprx\n- Add your disc image. Copy your own ISO to ux0:data/kh1/kh1.iso. The EN VPK reads the English-patched ISO (or the Japanese one)\n-",
-    "sz": 4491084,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/kingdom-hearts-final-mix-ps2-ps-vita/kingdom-hearts-vita-remix%20v0.4.5.vpk",
-        "sz": 4491084,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/kingdom-hearts-final-mix-ps2-ps-vita/Game%20Files%20for%20PSVA.zip",
-        "sz": 3543348019,
-        "xp": "ux0:data/",
-        "ips": [
-          "kh1"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/ShayVD/kh1-vita"
-      }
-    ],
-    "ic": "https://archive.org/download/kingdom-hearts-final-mix-ps2-ps-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/kingdom-hearts-final-mix-ps2-ps-vita/shot0.png"
     ]
   },
   {
@@ -8724,62 +8820,6 @@
     "su": "https://github.com/dragonflylee/switchfin",
     "rp": "https://github.com/dragonflylee/switchfin/releases/tag/0.9.3",
     "ua": "2026-08-13T15:34:48.366005+00:00"
-  },
-  {
-    "id": "retroflow-launcher",
-    "tid": "RETROFLOW",
-    "n": "RetroFlow Launcher",
-    "d": "3D Coverflow launcher for PSVITA.",
-    "ld": "This is a modded version of HexFlow Launcher; a 3d coverflow like launcher for PS Vita.\nThis version includes categories for retro games which can be launched without bubbles for RetroArch and DaedalusX64. Playstation and PSP games can also be launched without having to create bubbles for every game!",
-    "aids": [
-      "jimbob4000",
-      "vitahex-games"
-    ],
-    "cid": "utilities",
-    "sids": [
-      "launcher"
-    ],
-    "v": "8.6.0",
-    "vd": "2026-12-14",
-    "req": "Not specified",
-    "sz": 14108623,
-    "st": "Legacy",
-    "ic": "https://archive.org/download/psvitaalive-retroflow-launcher/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-retroflow-launcher/shot_01.png",
-      "https://archive.org/download/psvitaalive-retroflow-launcher/shot_02.png",
-      "https://archive.org/download/psvitaalive-retroflow-launcher/shot_03.png",
-      "https://archive.org/download/psvitaalive-retroflow-launcher/shot_04.png",
-      "https://archive.org/download/psvitaalive-retroflow-launcher/shot_05.png"
-    ],
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-retroflow-launcher/retroflow-launcher%20v8.6.0.vpk",
-        "rec": true
-      },
-      {
-        "t": "Official Website",
-        "n": "Release Page",
-        "u": "https://github.com/jimbob4000/RetroFlow-Launcher/releases"
-      },
-      {
-        "t": "Official Website",
-        "n": "Release Page",
-        "u": "https://github.com/jimbob4000/RetroFlow-Launcher/releases/tag/v8.2.0"
-      },
-      {
-        "t": "Repository",
-        "n": "Repositorio",
-        "u": "https://github.com/jimbob4000/RetroFlow-Launcher"
-      }
-    ],
-    "sn": "VitaHomebrewDB",
-    "si": "745",
-    "su": "https://github.com/jimbob4000/RetroFlow-Launcher",
-    "rp": "https://github.com/jimbob4000/RetroFlow-Launcher/releases",
-    "ua": "2026-08-13T15:34:48.332588+00:00"
   },
   {
     "id": "opennow-vita",
@@ -16000,46 +16040,6 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-vita-plex/vita-plex%20Beta-1.4.2--6771d8a990dcad1fc66aea3b.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
-    "id": "void-trader",
-    "tid": "VTRD00001",
-    "n": "Void Trader",
-    "d": "A space trading game for the PS Vita: trade between real nearby stars, fight pirates, mine asteroids, take missions for the powers and factions of a living galaxy, and dock by hand with spinning stations.",
-    "ld": "A space trading game for the PS Vita: trade between real nearby stars, fight pirates, mine asteroids, take missions for the powers and factions of a living galaxy, and dock by hand with spinning stations. An unofficial fan homage to Elite and Frontier.",
-    "aids": [
-      "syncriel"
-    ],
-    "cid": "games",
-    "sids": [
-      "other"
-    ],
-    "req": "- Your PS Vita needs homebrew enabled (HENkaku or Ensō) and VitaShell.",
-    "st": "Archive",
-    "v": "1.8.1",
-    "vd": "2026-11-28",
-    "sz": 3766984,
-    "ic": "https://archive.org/download/psvitaalive-void-trader/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-void-trader/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1453098380",
-    "su": "https://github.com/Syncriel/void-trader",
-    "rp": "https://github.com/Syncriel/void-trader/releases/tag/v1.8.1",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/Syncriel/void-trader"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-void-trader/void-trader%20v1.8.1.vpk",
         "rec": true
       }
     ]
