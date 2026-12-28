@@ -3,7 +3,7 @@
   "tid": "RTAP00001",
   "n": "AutoPlugin Rt:3rd",
   "d": "Installs and manages PS Vita plugins, homebrew and boot settings from one place. Based on AutoPlugin II.",
-  "ld": "Based on AutoPlugin II by theheroGAC and ONElua (CC BY-SA 4.0).\n\n- Plugins by category and by game, with parts, conflicts and firmware checked before config.txt is written\n- Backup and profiles of config.txt, and an undo for updates that go wrong\n- SD2Vita drivers, boot animations and sounds with preview, Quick Menu\n- Apps, saves and useless files\n- 11 languages\n\nIt comes with Tai Zeppelin, a recovery menu at start, and RtLiveArea, another home screen (experimental). Written with the help of AI.",
+  "ld": "Based on AutoPlugin II by theheroGAC and ONElua (CC BY-SA 4.0).\n\n- Plugins by category and by game, with parts, conflicts and firmware checked before config.txt is written, and once more before a restart\n- Release date of each plugin; the outdated ones can be hidden\n- Backup and profiles of config.txt, and an undo for updates that go wrong\n- SD2Vita drivers, screen and speed with plain names and switches, boot animations and sounds with preview, Quick Menu\n- Apps, saves and useless files\n- 11 languages\n\nIt comes with Tai Zeppelin, a recovery menu at start, RtLiveArea, another home screen, and SettingsDeploy.\n\nMade and tested on a PS Vita 1000 (OLED) with firmware 3.65 Ensō. Still in development: what is new in 3.1.0 has only passed tests on a PC and has yet to be tried on the console. Written with the help of AI.",
   "aids": [
     "silvercrow"
   ],
@@ -12,10 +12,10 @@
     "system",
     "quality-of-life"
   ],
-  "v": "3.0.5",
-  "vd": "2026-12-23",
+  "v": "3.1.0",
+  "vd": "2026-12-28",
   "req": "- Ensō or HENkaku, with unsafe homebrew enabled\n- Plugin files are downloaded when you install them\n- Plugins can stop the console from starting: keep a copy of config.txt, and hold L at start to skip them",
-  "sz": 8448100,
+  "sz": 8596747,
   "st": "Verified",
   "ic": "https://archive.org/download/psvitaalive-autoplugin-rt3-rtap00001/icon0.png",
   "ss": [
@@ -27,8 +27,8 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-autoplugin-rt3-rtap00001/autoplugin-rt3%20v3.0.5.vpk",
-      "sz": 8448100,
+      "u": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/releases/download/v3.1.0/AutoPluginRt3-v3.1.0-standard.vpk",
+      "sz": 8596747,
       "rec": true
     },
     {
@@ -47,5 +47,5 @@
       "u": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/issues"
     }
   ],
-  "rp": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/releases/tag/v3.0.5"
+  "rp": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/releases/tag/v3.1.0"
 }
