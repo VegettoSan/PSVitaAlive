@@ -1,0 +1,29 @@
+{
+  "id": "cubedash",
+  "tid": "CDSH00006",
+  "n": "CubeDash",
+  "d": "Port of my unity 2021 game remade with C/C++ for the vita",
+  "ld": "A port i made thanks to OpenAi codex for a game i made originally back in 2021 using unity, now its remade in C/C++ to make it very lightweight for the vita",
+  "aids": [
+    "darthzephyrus"
+  ],
+  "cid": "ports",
+  "sids": [
+    "arcade"
+  ],
+  "v": "1.1.3",
+  "vd": "2026-12-28",
+  "req": "No kernel plugins required, just install the VPK",
+  "sz": 870400,
+  "st": "Verified",
+  "l": [
+    {
+      "t": "Download",
+      "n": "CubeDash",
+      "u": "https://archive.org/details/cube-dash-1.1.3",
+      "sz": 870400,
+      "rec": true
+    }
+  ],
+  "ic": "https://archive.org/details/cube-dash-1.1.3"
+}
