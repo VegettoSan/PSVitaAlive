@@ -146,6 +146,21 @@
       "sha256": "af059a580fb102ff9a3c21ffc83883e846daee63db12d393349407c3098330a5",
       "md5": "bda6bf58a683ef62ab67a371600a8e41",
       "reconcile_checks": 0,
+      "retry_uploads": 0,
+      "last_checked_at": "2026-12-28T22:38:31+00:00"
+    },
+    "world-pro-wrestling-d-vita": {
+      "version": "1.1.2",
+      "source_url": "https://github.com/TheFeltedMan/world-pro-wrestling-d-vita/releases/download/v1.1.2/FirePro_D_Vita.vpk",
+      "archive_identifier": "psvitaalive-world-pro-wrestling-d-vita-wpdb00001",
+      "filename": "world-pro-wrestling-d-vita v1.1.2.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-28T22:38:40+00:00",
+      "size_bytes": 8532079,
+      "title_id": "WPDB00001",
+      "sha256": "0110720afeefc550de38f9290e5647a9a3264dc608e9424eed3e4574ba863256",
+      "md5": "70e813d3a9e8ec32b006842a14c0fb5c",
+      "reconcile_checks": 0,
       "retry_uploads": 0
     }
   },
@@ -599,6 +614,14 @@
       "source_url": "https://github.com/mctery/superchix76-vita/releases/download/v0.5/SuperChix76.vpk",
       "queued_at": "2026-12-28T22:36:49+00:00",
       "last_deferred_at": "2026-12-28T22:36:49+00:00",
+      "last_status": "VERIFYING"
+    },
+    {
+      "app_id": "kinghts-and-merchants-psvita",
+      "version": "1.0",
+      "source_url": "https://github.com/podlezlpetzr/Kinghts-and-Merchants-PSVita/releases/download/v1.0/kam_vita.vpk",
+      "queued_at": "2026-12-28T22:38:31+00:00",
+      "last_deferred_at": "2026-12-28T22:38:31+00:00",
       "last_status": "VERIFYING"
     }
   ]
