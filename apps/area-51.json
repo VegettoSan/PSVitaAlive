@@ -22,7 +22,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/sabaudaniel/Area51-vita/releases/download/v1.3/Area51-Vita.vpk",
+      "u": "https://archive.org/download/psvitaalive-area-51-area51gam/area-51%20v1.3.vpk",
       "sz": 2699109,
       "rec": true
     },
@@ -57,9 +57,9 @@
       "u": "https://github.com/sabaudaniel/Area51-vita/issues"
     }
   ],
-  "ic": "https://raw.githubusercontent.com/sabaudaniel/Area51-vita/main/vita/sce_sys/icon0.png",
+  "ic": "https://archive.org/download/psvitaalive-area-51-area51gam/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/sabaudaniel/Area51-vita/main/assets/screenshot1.png"
+    "https://archive.org/download/psvitaalive-area-51-area51gam/shot_01.png"
   ],
   "rp": "https://github.com/sabaudaniel/Area51-vita/releases",
   "su": "https://github.com/sabaudaniel/Area51-vita",
