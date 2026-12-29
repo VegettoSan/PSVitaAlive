@@ -9379,6 +9379,21 @@
     "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
   },
   {
+    "id": "noaudien3",
+    "n": "NoAudien3",
+    "b": "Developer",
+    "av": "https://avatars.githubusercontent.com/u/30414210?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/NoAudien3",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "nockkyjr",
     "n": "nockkyJR",
     "b": "Developer",
@@ -12219,6 +12234,21 @@
         "t": "Other",
         "n": "Buscar autor",
         "u": "https://github.com/search?q=Superfury1&type=users",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
+    "id": "supervitakdm",
+    "n": "SuperVitaKDM",
+    "b": "Developer",
+    "av": "https://avatars.githubusercontent.com/u/374052925?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/SuperVitaKDM",
         "rec": true
       }
     ],

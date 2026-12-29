@@ -467,7 +467,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/xesf/the-x-files-game/releases/download/v0.5.2/xfiles-v0.5.2-vita.vpk",
+        "u": "https://archive.org/download/psvitaalive-the-x-files-game/the-x-files-game%20v0.5.2.vpk",
         "rec": true
       }
     ]
@@ -491,19 +491,19 @@
     "v": "1.0.3",
     "vd": "2026-12-29",
     "sz": 7574990,
-    "ic": "https://raw.githubusercontent.com/vitaenterprise/youvita/main/sce_sys/icon0.png",
+    "ic": "https://archive.org/download/psvitaalive-youvita-youv00001/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/vitaenterprise/youvita/main/docs/media/player.jpg",
-      "https://raw.githubusercontent.com/vitaenterprise/youvita/main/docs/media/livearea.jpg",
-      "https://raw.githubusercontent.com/vitaenterprise/youvita/main/docs/media/keyboard.jpg",
-      "https://raw.githubusercontent.com/vitaenterprise/youvita/main/docs/media/settings.jpg"
+      "https://archive.org/download/psvitaalive-youvita-youv00001/shot_01.jpg",
+      "https://archive.org/download/psvitaalive-youvita-youv00001/shot_02.jpg",
+      "https://archive.org/download/psvitaalive-youvita-youv00001/shot_03.jpg",
+      "https://archive.org/download/psvitaalive-youvita-youv00001/shot_04.jpg"
     ],
     "rp": "https://github.com/vitaenterprise/youvita/releases/tag/v1.0.3",
     "l": [
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/vitaenterprise/youvita/releases/download/v1.0.3/youvita-1.0.3.vpk",
+        "u": "https://archive.org/download/psvitaalive-youvita-youv00001/youvita%20v1.0.3.vpk",
         "rec": true
       },
       {
@@ -1930,6 +1930,46 @@
     "cl": "- Invisible enemies: enemies and objects no longer stop being drawn in long sessions, most often after turning into a mutant.\n- Black walls: walls no longer turn black or disappear when shots explode near them.\n- Stray grenades: on the Vita, grenades are thrown only from the top right corner of the screen.\n- Aiming: holding L, or L2 on a controller, now counts as one press.\n- DualShock 4 through ds4vita: the touch corners are off while you use the controller.\n- Controller vibration for DualShock 3 and 4 on a PS TV. Not yet tested on a PS TV.\n- Fuller shader cache: over 30 more prepared shaders, for fewer short pauses."
   },
   {
+    "id": "charliemurder-ps-vita-port",
+    "tid": "CMRD00001",
+    "n": "Charlie Murder",
+    "d": "A native PlayStation Vita port of Charlie Murder (Ska Studios), running the PC version's own .NET/XNA code through FNA on a statically compiled Mono runtime, with vitaGL for graphics.",
+    "ld": "A native PlayStation Vita port of **Charlie Murder** (Ska Studios), running the PC version's own .NET/XNA code through FNA on a statically compiled Mono runtime, with vitaGL for graphics.",
+    "aids": [
+      "noaudien3"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- Copy the game folder from your Steam installation to ux0:data/cmport/game (the folder containing\n- Put an env.txt in ux0:data/cmport (runtime settings; see scripts/vita-test/env-base.txt).",
+    "st": "Archive",
+    "v": "1.0.0",
+    "vd": "2026-12-27",
+    "sz": 29354138,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/charliemurder-ps-vita-port/a53d8a0479e9484b412936b5797352116aa703e7d315487dd77a73605a27b57d.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/charliemurder-ps-vita-port/6324c136d9dd09acdac811f999f7af68fcc9783e11d170924d3397f3fcf4c4cd.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1495252539",
+    "su": "https://github.com/NoAudien3/CharlieMurder-PS-Vita-Port",
+    "rp": "https://github.com/NoAudien3/CharlieMurder-PS-Vita-Port/releases/tag/v1.0.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/NoAudien3/CharlieMurder-PS-Vita-Port"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/NoAudien3/CharlieMurder-PS-Vita-Port/releases/download/v1.0.0/CharlieMurder_v1.0.0.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "couch-commander",
     "tid": "CCMD00001",
     "n": "Couch Commander",
@@ -2170,6 +2210,47 @@
     ]
   },
   {
+    "id": "mdk-vita",
+    "tid": "MDKR00001",
+    "n": "MDK Vita",
+    "d": "Unofficial fan port of MDK (1997) to the PS Vita, built on mdk-sdl. Needs your own copy of the game.",
+    "ld": "A free fan port of the 1997 PC game MDK to the PlayStation Vita. It's built on mdk-sdl by Marek Draškaba, with the graphics, sound, buttons and file handling redone for the Vita.",
+    "aids": [
+      "supervitakdm"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- Some enemies had 10 times too much health. They now have the same health as in the original game. The dogs in the World 3 boss fight were the worst case.\n- Enable Unsafe Homebrew turned on in HENkaku Settings, for the setup step. The game uses it only to\n- libshacccg.suprx in ur0:data. Many Vita homebrew games use it, so you may already have it. It\n- Copy these four folders, with everything in them, to ux0:data/MDK on your Vita:\n- It doesn't offer the setup. Turn on Enable Unsafe Homebrew in HENkaku Settings. The game plays",
+    "st": "Archive",
+    "v": "2.0.22",
+    "vd": "2026-12-27",
+    "sz": 2651390,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mdk-vita/50ce1bad8f0bf09b3e97596f2fd767f78be0701f01d6ad0f1fc0e3a39aff4595.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mdk-vita/751974a7b5f47a44b086dcd14680749b3c5a12e99d8c4915fdb692e56b21fb48.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mdk-vita/59f87bbeca9061b8fa875a2ae42444754877b9af0d93a589e732209615bd9d8a.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1513122526",
+    "su": "https://github.com/SuperVitaKDM/mdk-vita",
+    "rp": "https://github.com/SuperVitaKDM/mdk-vita/releases/tag/v2.0.22",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/SuperVitaKDM/mdk-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/SuperVitaKDM/mdk-vita/releases/download/v2.0.22/MDK_Vita.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "pizzatowerxmasbreakvita",
     "tid": "PTXMASPL1",
     "n": "Pizza Tower Xmas Plus",
@@ -2374,6 +2455,86 @@
     "rp": "https://archive.org/download/sc980e/sc980e.jpg",
     "du": "https://archive.org/download/632044360eda-6de-0a-00b-74e-6-23f-311e-6744e-78de-50223bb-03524c-268/632044360eda6de0a00b74e6_23f311e6744e78de50223bb03524c268.png",
     "dl": 751.5
+  },
+  {
+    "id": "tales-of-guybrush-vita",
+    "tid": "TOMI00001",
+    "n": "Tales of Monkey Island",
+    "d": "Unofficial readable C++ rewrite of the engine behind Tales of Monkey Island, for the PS Vita",
+    "ld": "An unofficial, non-commercial fan port of all five chapters of Telltale Games' 2009 adventure Tales of Monkey Island* to the **PS Vita**. Chapter 1 is the furthest along; see Status for what has and has not been tested.",
+    "aids": [
+      "maxxieheart"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- This download contains no game data. You need your own copy of the PC release. The port is made and checked with the GOG version; others, such as Steam's, may work but have not been tested.\n- Your saved games are in ux0:data, apart from the program. A copy of the TOMI00001_pc folders there is still a good idea before any update.\n- reads the data files of the PC release, which you copy from your own copy of the game.\n- This repository contains no game data and no original code. To play, you need your own legally\n- Enable Unsafe Homebrew turned on in Settings → HENkaku Settings, because the port raises the\n- Copy TOMI.vpk (from a release, or built as below) to ux0: and install it in VitaShell (X → Install).",
+    "st": "Archive",
+    "v": "1.2",
+    "vd": "2026-12-27",
+    "sz": 2302014,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/ports.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/ports.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1513053235",
+    "su": "https://github.com/maxxieheart/tales-of-guybrush-vita",
+    "rp": "https://github.com/maxxieheart/tales-of-guybrush-vita/releases/tag/v1.2",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/maxxieheart/tales-of-guybrush-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/maxxieheart/tales-of-guybrush-vita/releases/download/v1.2/TOMI.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "vitanetview",
+    "tid": "VNSF00001",
+    "n": "VitaNetView",
+    "d": "Small, fast web browser for the PS Vita, based on NetSurf",
+    "ld": "A small, fast web browser for the PS Vita (homebrew), based on NetSurf. It is meant for quickly looking something up on the go. There is no JavaScript, so pages that depend on it do not work or are incomplete.",
+    "aids": [
+      "radi7777"
+    ],
+    "cid": "networking",
+    "sids": [
+      "web-browser"
+    ],
+    "req": "- Install: copy VitaNetView.vpk to the Vita and install it with VitaShell (\"Enable unsafe homebrew\" has to be on in the HENkaku settings).\n- to the Vita and install it with VitaShell. \"Enable unsafe homebrew\" has to be on in the HENkaku",
+    "st": "Archive",
+    "v": "0.1",
+    "vd": "2026-12-27",
+    "sz": 11205884,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitanetview/27f48ab0bf2210b92390dd47edde9b8244c5a33e34efd83a5d61f61e6e0409e4.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitanetview/6192a5ea6ed945c285b3e751e0beac0ad258b3f3a0e379bc5904de8cb95f3f83.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1513802199",
+    "su": "https://github.com/radi7777/VitaNetView",
+    "rp": "https://github.com/radi7777/VitaNetView/releases/tag/v0.1",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/radi7777/VitaNetView"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/radi7777/VitaNetView/releases/download/v0.1/VitaNetView.vpk",
+        "rec": true
+      }
+    ]
   },
   {
     "id": "vitasurf",
@@ -3648,6 +3809,46 @@
     "ic": "https://archive.org/download/manhunt-1-2-ps-vita-port/icon0.png",
     "ss": [
       "https://archive.org/download/manhunt-1-2-ps-vita-port/shot.png"
+    ]
+  },
+  {
+    "id": "mediocrelaunchervita",
+    "tid": "MEDL00001",
+    "n": "Mediocre Launcher",
+    "d": "A launcher that runs the Android versions of Mediocre's games on the PS Vita.",
+    "ld": "A launcher that runs the Android versions of Mediocre's games on the PS Vita. It loads a game's ARMv7 library straight out of your own APK and gives it a small imitation of the Android NDK to run against: a native activity and input queue, the asset manager, OpenSL ES, EGL and OpenGL ES 2 (through vitaGL).",
+    "aids": [
+      "swisha33"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "launcher"
+    ],
+    "req": "- the first run on a console to need fixes; ux0:data/mediocre/log.txt is\n- Install kubridge (https://github.com/bythos14/kubridge/releases) (kubridge.skprx\n- Copy your .apk files into ux0:data/mediocre/. Any file names work and",
+    "st": "Archive",
+    "v": "build-19",
+    "vd": "2026-12-25",
+    "sz": 2294581,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mediocrelaunchervita/a112f26620d33b6f8355b318e06d79721476d39e13ee083aa6717ecf73252097.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mediocrelaunchervita/fc917e6b2eb36dfe8a6e0c42cd1dd817edbac4c50f128b0695c2596502ce8a3e.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1510466357",
+    "su": "https://github.com/Swisha33/MediocreLauncherVita",
+    "rp": "https://github.com/Swisha33/MediocreLauncherVita/releases/tag/build-19",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Swisha33/MediocreLauncherVita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Swisha33/MediocreLauncherVita/releases/download/build-19/MediocreLauncher.vpk",
+        "rec": true
+      }
     ]
   },
   {
@@ -16026,7 +16227,7 @@
     "v": "0.2.2",
     "vd": "2026-11-29",
     "sz": 750341,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-auto/716d49073a95ffb4ab446cfb2e98e18b4dce28fc60d0bba153e8ca965ecb24ce.png",
+    "ic": "https://archive.org/download/psvitaalive-vita-auto/media_716d49073a95ffb4ab446cfb2e98e18b4dce28fc60d0bba153e8ca965ecb24ce.png",
     "su": "https://github.com/Gavwalsh15/Vita_Auto",
     "rp": "https://github.com/Gavwalsh15/Vita_Auto/releases/tag/v0.2.2",
     "l": [
@@ -16054,7 +16255,7 @@
       }
     ],
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-auto/716d49073a95ffb4ab446cfb2e98e18b4dce28fc60d0bba153e8ca965ecb24ce.png"
+      "https://archive.org/download/psvitaalive-vita-auto/media_716d49073a95ffb4ab446cfb2e98e18b4dce28fc60d0bba153e8ca965ecb24ce.png"
     ]
   },
   {
