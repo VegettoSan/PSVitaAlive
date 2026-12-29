@@ -1,0 +1,39 @@
+{
+  "id": "metroid-fusion-vita",
+  "tid": "MFSREU001",
+  "n": "Metroid Fusion Vita",
+  "d": "Unofficial native PS Vita port of Metroid Fusion. Requires your own GBA ROM.",
+  "ld": "Unofficial native PS Vita port of Metroid Fusion, based on kalasyan/metroid-fs-recomp and the metroidret/mf decompilation. Features PS Vita button prompts (switchable to GBA icons) and native saving. No ROM or Nintendo assets are included. AI-assisted project.",
+  "aids": [
+    "martir5913"
+  ],
+  "cid": "ports",
+  "sids": [
+    "adventure",
+    "platformer",
+    "shooter",
+    "metroidvania"
+  ],
+  "v": "1.0.0",
+  "vd": "2026-12-29",
+  "req": "HENkaku/Ensō.\nYour own EU Metroid Fusion ROM: ux0:data/metroid_fusion/mf_eu.gba",
+  "sz": 1415578,
+  "st": "Verified",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/martir5913/metroid-fs-vita/releases/download/v1.0.0/MetroidFusion-Vita-v1.0.0-EU.vpk",
+      "sz": 1415578,
+      "rec": true
+    }
+  ],
+  "ic": "https://lh3.googleusercontent.com/d/1QSXJAQvuZG5RfUfGu6px86hdnyoXvNCP",
+  "ss": [
+    "https://drive.google.com/file/d/1g94tYsF2NmRr_l2vOVzf2O2ce-iMY-H4/view?usp=sharing",
+    "https://drive.google.com/file/d/1c27NofH_tSc0AsyKnKJgykNw4EmdtBuc/view?usp=sharing"
+  ],
+  "sn": "GitHub",
+  "su": "https://github.com/martir5913/metroid-fs-vita",
+  "rp": "https://github.com/martir5913/metroid-fs-vita/releases/tag/v1.0.0"
+}
