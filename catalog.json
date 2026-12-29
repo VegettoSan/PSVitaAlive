@@ -233,6 +233,53 @@
     "cl": "Performance:\n- Load the members of a large space with shorter stalls: the list updates after the first page and once at the end, not after every page\n- Keep network handling short: members are regrouped outside it, and answers are taken one at a time\n- Regroup members faster when someone comes online or goes offline, and spread the work over two frames\n\nChanged:\n- In spaces of more than 100 members, nicknames and role colours beyond the first 100 members show once the whole list has loaded"
   },
   {
+    "id": "metroid-fusion-vita",
+    "tid": "MFSREU001",
+    "n": "Metroid Fusion Vita",
+    "d": "Unofficial native PS Vita port of Metroid Fusion. Requires your own GBA ROM.",
+    "ld": "Unofficial native PS Vita port of Metroid Fusion, based on kalasyan/metroid-fs-recomp and the metroidret/mf decompilation. Features PS Vita button prompts (switchable to GBA icons) and native saving. No ROM or Nintendo assets are included. AI-assisted project.",
+    "aids": [
+      "martir5913"
+    ],
+    "cid": "ports",
+    "sids": [
+      "adventure",
+      "platformer",
+      "shooter",
+      "metroidvania"
+    ],
+    "v": "1.0.0",
+    "vd": "2026-12-29",
+    "req": "HENkaku/Ensō.\nYour own EU Metroid Fusion ROM: ux0:data/metroid_fusion/mf_eu.gba",
+    "sz": 1415578,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/martir5913/metroid-fs-vita/releases/download/v1.0.0/MetroidFusion-Vita-v1.0.0-EU.vpk",
+        "sz": 1415578,
+        "rec": true
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/martir5913/metroid-fs-vita"
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/martir5913/metroid-fs-vita/main/docs/images/icon0.png",
+    "ss": [
+      "https://raw.githubusercontent.com/martir5913/metroid-fs-vita/main/docs/images/01_title_screen.png",
+      "https://raw.githubusercontent.com/martir5913/metroid-fs-vita/main/docs/images/02_gameplay_widescreen.png",
+      "https://raw.githubusercontent.com/martir5913/metroid-fs-vita/main/docs/images/03_vita_button_prompts.png",
+      "https://raw.githubusercontent.com/martir5913/metroid-fs-vita/main/docs/images/04_settings_menu.png",
+      "https://raw.githubusercontent.com/martir5913/metroid-fs-vita/main/docs/images/05_map_and_dialogue.png"
+    ],
+    "sn": "GitHub",
+    "su": "https://github.com/martir5913/metroid-fs-vita",
+    "rp": "https://github.com/martir5913/metroid-fs-vita/releases/tag/v1.0.0"
+  },
+  {
     "id": "mx-vs-atv-reflex-ps-vita",
     "tid": "RXVW00001",
     "n": "Reflex",
@@ -2214,6 +2261,54 @@
         "u": "https://github.com/Chimi6/khrevita/releases/download/v1.3.3/khrevita.vpk",
         "rec": true
       }
+    ]
+  },
+  {
+    "id": "killer7",
+    "tid": "KSVP00007",
+    "n": "Killer7",
+    "d": "Port of the GameCube version of Killer7 to the PS Vita. It is a static recompilation: the game's PowerPC code is translated to C on your own computer and runs natively on the Vita",
+    "ld": "1.0: complete and playable from start to finish. The game has been played through to the end credits on a real PS Vita (OLED, firmware 3.65).\n\nThe original game's target is 30 fps, and so is the port's. Dynamic resolution (for scenery only) is set up to slightly down-res busy moments in the game to keep the framerate as consistent as possible.\n\nFeatures:\n- Native code with a GameCube graphics layer written for the Vita's GPU\n- Widescreen at the Vita's full 960 x 544, with 2D elements kept in proportion (movies stay 4:3)\n- Dynamic resolution that lowers only the scenery, never the characters\n- Ready-made shaders, to reduce stutter on first play\n- Invincibility toggle, exclusive to this Vita version\n\nAbout the invincibility toggle\nThis was never in any existing version of the game. I think this game is a magnificent work of art, and it needs to be experienced by anyone of any skill level. This allows anyone to finish the game and get to experience it.\n\nNote: Some sections require you to defeat an enemy without having it blow up on you. If you find yourself unable to proceed in a section, it is because the enemy exploded (which normally would have defeated your character) without you destroying it. If this happens, simply leave the area and re-enter it. This respawns the enemy and gives you another chance.",
+    "aids": [
+      "jsurico656"
+    ],
+    "cid": "ports",
+    "sids": [
+      "action"
+    ],
+    "v": "1.0",
+    "vd": "2026-12-27",
+    "req": "libshacccg.suprx in ur0:/data/\nCapUnlocker plugin\nDMR plugin\nAbout 2.2 GB of free space for the game files\n\nGame data files in ux0:/data/k7vita/disc1 and ux0:/data/k7vita/disc2",
+    "sz": 9437184,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "Killer7-1.0.vpk",
+        "u": "https://archive.org/details/killer-7-1.0",
+        "sz": 9437184
+      },
+      {
+        "t": "Game Files",
+        "n": "K7 Data Files",
+        "u": "https://archive.org/details/k-7-data-files",
+        "sz": 1610612736,
+        "xp": "ux0:data/",
+        "ips": [
+          "k7vita/disc1",
+          "k7vita/disc2"
+        ],
+        "rec": true
+      }
+    ],
+    "dr": 1,
+    "ic": "https://dn711209.ca.archive.org/0/items/K7Images/icon%20border%20cropped.png",
+    "sn": "GitHub",
+    "su": "https://github.com/jsurico656/K7Vita",
+    "rp": "https://github.com/jsurico656/K7Vita/releases",
+    "dl": 58,
+    "ss": [
+      "https://dn711209.ca.archive.org/0/items/K7Images/icon%20border%20cropped.png"
     ]
   },
   {
