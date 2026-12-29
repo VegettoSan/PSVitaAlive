@@ -44,21 +44,6 @@
       "retry_uploads": 0,
       "last_checked_at": "2026-12-21T15:18:19+00:00"
     },
-    "vitals-tls-vita": {
-      "version": "2.9",
-      "source_url": "https://github.com/nyirsh/vitals/releases/download/2.9/psv-vitals-app.vpk",
-      "archive_identifier": "psvitaalive-vitals-tls-vita",
-      "filename": "vitals-tls-vita v2.9.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-28T22:30:50+00:00",
-      "size_bytes": 3455329,
-      "title_id": "VITALS001",
-      "sha256": "00bc72e1b82301150b9e683b5df656490eaf3ac37ac85cf8999d3e414f9d9ffc",
-      "md5": "4b96cf4efc92886f4e96ff2eb09f687a",
-      "reconcile_checks": 0,
-      "retry_uploads": 0,
-      "last_checked_at": "2026-12-28T22:32:13+00:00"
-    },
     "void-trader": {
       "version": "1.9.0",
       "source_url": "https://github.com/Syncriel/void-trader/releases/download/v1.9.0/voidtrader-v1.9.0.vpk",
@@ -615,14 +600,6 @@
     }
   },
   "deferred": [
-    {
-      "app_id": "extreme-racers-vita",
-      "version": "0.7",
-      "source_url": "https://github.com/mctery/extreme-racers-vita/releases/download/v0.7/ExtremeRacers.vpk",
-      "queued_at": "2026-12-28T22:30:41+00:00",
-      "last_deferred_at": "2026-12-28T22:30:41+00:00",
-      "last_status": "VERIFYING"
-    },
     {
       "app_id": "vitals-tls-vita",
       "version": "2.9",
