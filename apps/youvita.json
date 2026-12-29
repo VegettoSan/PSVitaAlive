@@ -17,19 +17,19 @@
   "v": "1.0.3",
   "vd": "2026-12-29",
   "sz": 7574990,
-  "ic": "https://raw.githubusercontent.com/vitaenterprise/youvita/main/sce_sys/icon0.png",
+  "ic": "https://archive.org/download/psvitaalive-youvita-youv00001/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/vitaenterprise/youvita/main/docs/media/player.jpg",
-    "https://raw.githubusercontent.com/vitaenterprise/youvita/main/docs/media/livearea.jpg",
-    "https://raw.githubusercontent.com/vitaenterprise/youvita/main/docs/media/keyboard.jpg",
-    "https://raw.githubusercontent.com/vitaenterprise/youvita/main/docs/media/settings.jpg"
+    "https://archive.org/download/psvitaalive-youvita-youv00001/shot_01.jpg",
+    "https://archive.org/download/psvitaalive-youvita-youv00001/shot_02.jpg",
+    "https://archive.org/download/psvitaalive-youvita-youv00001/shot_03.jpg",
+    "https://archive.org/download/psvitaalive-youvita-youv00001/shot_04.jpg"
   ],
   "rp": "https://github.com/vitaenterprise/youvita/releases/tag/v1.0.3",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/vitaenterprise/youvita/releases/download/v1.0.3/youvita-1.0.3.vpk",
+      "u": "https://archive.org/download/psvitaalive-youvita-youv00001/youvita%20v1.0.3.vpk",
       "rec": true
     },
     {
