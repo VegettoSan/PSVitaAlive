@@ -1,0 +1,56 @@
+{
+  "app_id": "daioujou-vita",
+  "identifier": "psvitaalive-daioujou-vita-ddpd00001",
+  "source_url": "https://github.com/nahucirujano/daioujou-vita/releases/download/v1.0/DoDonPachiBlissfulDeath_1.0.vpk",
+  "files": {
+    "daioujou-vita v1.0.vpk": {
+      "size": 27276181,
+      "md5": "5139a3f91430e1027c489a1e53ecbaf5",
+      "sha256": "c5c621f1af4cee68c1d064c5b18540e50e1edaf10d6e15e25a7c511b95a761c5"
+    },
+    "icon0.png": {
+      "size": 13954,
+      "md5": "785d022377a2b9a793108d80aa2f2ccb",
+      "sha256": "b0c514a2c9a0213b7c48a7117d4fb59893e64bfe273c7e9150dfd2a37f684090"
+    },
+    "shot_01.png": {
+      "size": 388272,
+      "md5": "5724f2e1f5c7c1de6489d3060a9c831f",
+      "sha256": "871717fe841168481dcc845ff55007e1f4657d981fcb29331726365dfb5f13c7"
+    },
+    "shot_02.png": {
+      "size": 208506,
+      "md5": "9c5c35cdc0269109f0a2d41ae758fa98",
+      "sha256": "2932f54d2619961969119ea7e4368dc998a9275f413ffb1a088c6d41ae366874"
+    },
+    "SOURCES.txt": {
+      "size": 864,
+      "md5": "bcdc99774d17c1bc1ddac2cfb2b50284",
+      "sha256": "e37b0675c108777d14889a36c3dc5b73d580424b2d2b926b921feade5ce40cee"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/daioujou-vita/b0c514a2c9a0213b7c48a7117d4fb59893e64bfe273c7e9150dfd2a37f684090.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/daioujou-vita/871717fe841168481dcc845ff55007e1f4657d981fcb29331726365dfb5f13c7.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/daioujou-vita/2932f54d2619961969119ea7e4368dc998a9275f413ffb1a088c6d41ae366874.png": "shot_02.png"
+  },
+  "attempted": [
+    "daioujou-vita v1.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-29T22:51:14+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "DDPD00001",
+    "name": "Dodonpachi Blissful Death",
+    "search_title": "Dodonpachi Blissful Death",
+    "version": "1.0",
+    "repo": "nahucirujano/daioujou-vita",
+    "tag": "v1.0",
+    "asset": "DoDonPachiBlissfulDeath_1.0.vpk",
+    "url": "https://github.com/nahucirujano/daioujou-vita/releases/download/v1.0/DoDonPachiBlissfulDeath_1.0.vpk",
+    "size": 27276181,
+    "sha256": "c5c621f1af4cee68c1d064c5b18540e50e1edaf10d6e15e25a7c511b95a761c5",
+    "creator": "nahucirujano"
+  }
+}
