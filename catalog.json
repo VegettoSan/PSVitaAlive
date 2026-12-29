@@ -144,6 +144,56 @@
     "rp": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/releases/tag/v3.1.6"
   },
   {
+    "id": "coverflow-vita",
+    "tid": "CFVITA001",
+    "n": "CoverFlow Vita",
+    "d": "Your whole PS Vita library as real 3D cases. With RetroArch support, a plugin downloader, an Emulator Store, a file manager, battery and storage tools.",
+    "ld": "CoverFlow Vita 1.28 is here: your game flies out of its case, and the app looks after everything on your Vita.\n\nALL IN ONE APP\n- Your games as real 3D cases: PS Vita, PSP, PS1, DS, 3DS, Game Boy, N64, SNES, around 100 consoles and computers\n- RetroArch support: pick a game and it starts with the right core. Adrenaline, DSVita, DaedalusX64, Flycast and more work too\n- Plugin downloader: Vita plugins, installed for you\n- Emulator Store: emulators and free homebrew games, installed for you\n- File manager: copy, move, rename, delete, unpack archives, install VPKs, FTP\n- Web browser, music, and a quick menu on the PS button\n- Launcher Mode: replaces the LiveArea, games start straight from the app\n- Cleanup, System Optimizer, Battery Health: frees space, finds the right plugins, checks the battery\n- Flow Park: a game inside the app: a story, five bosses, a Wilderness, weapons, armour and mini games\n- Skins: Liquid Glass and Crossbar are free, Overworld and Desktop 98 are optional extras\n- 25 languages, twelve flow styles, 60 frames a second\n- Your own covers and wallpapers, and rename any game\n- Apps and Games: everything on your Vita in one list. Hide it, uninstall it, change its emulator\n- Flow Stats: your favorite game, and how long you've played each one\n- Backup: settings and artwork, on your memory card and with your account\n- An optional account that keeps your things\n\nNEW IN 1.28\n- Start animation: the game flies out of its case at you. You can turn it off\n- Updates install by themselves: Settings > Updates\n- Apps and Games: everything on your Vita in one list. Change its emulator or artwork, hide it, uninstall it\n- Hide or uninstall a game right in the flow: hold it, then the button on its corner\n- Flow Stats: your favorite game, and how long you've played each one. Only you see it\n- Backup: settings, lists and artwork, on your memory card and with your account\n- Your emulator, your core: for a console or for one game. ReBOX works too\n- Get Wallpapers: from the web, or a picture of your own\n- The clock: set it from here, with 12 or 24 hours\n- Japanese, Korean and Chinese (simplified and traditional)\n- Fixed: Game Art shows behind your cases again\n\nOnce a week the app sends a few anonymous counts (country, console, language, card size, games per console, skins, emulators and features used, Flow Park level). No names, no accounts, not which games.\n\nFree forever. Made by SwaggHeavyy.",
+    "aids": [
+      "swaggheavyy"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "launcher",
+      "file-manager"
+    ],
+    "v": "1.28",
+    "vd": "2026-12-29",
+    "req": "A homebrew-enabled PS Vita or PS TV (HENkaku / Enso). Nothing else. Wi-Fi to download covers.",
+    "sz": 101127594,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Swaggheavyy/CoverFlowVita/releases/download/v1.28/CoverFlowVita.vpk",
+        "sz": 101127594,
+        "rec": true
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Swaggheavyy/CoverFlowVita"
+      },
+      {
+        "t": "Issues",
+        "n": "Bug Reports",
+        "u": "https://github.com/Swaggheavyy/CoverFlowVita/issues"
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/icon-round.png",
+    "ss": [
+      "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/store-1-library.png",
+      "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/store-2-skins.png",
+      "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/store-3-open-case.png",
+      "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/store-4-flow-park.png"
+    ],
+    "sn": "GitHub",
+    "su": "https://github.com/Swaggheavyy/CoverFlowVita",
+    "rp": "https://github.com/Swaggheavyy/CoverFlowVita/releases/tag/v1.0",
+    "cl": "1.28: the game flies out of its case, updates that install by themselves, Apps and Games, Flow Stats, Backup, four new languages.\n- Start animation: the game flies out of its case at you. You can turn it off\n- Updates install by themselves: Settings > Updates\n- Apps and Games: everything on your Vita in one list. Change its emulator or artwork, hide it, uninstall it\n- Hide or uninstall a game right in the flow: hold it, then the button on its corner\n- Flow Stats: your favorite game, and how long you've played each one. Only you see it\n- Backup: settings, lists and artwork, on your memory card and with your account\n- Your emulator, your core: for a console or for one game. ReBOX works too\n- Get Wallpapers: from the web, or a picture of your own\n- The clock: set it from here, with 12 or 24 hours\n- Japanese, Korean and Chinese (simplified and traditional)\n- Fixed: Game Art shows behind your cases again"
+  },
+  {
     "id": "hemaris",
     "tid": "HEMARIS",
     "n": "Hemaris",
@@ -283,6 +333,46 @@
     ]
   },
   {
+    "id": "pukey-vita",
+    "tid": "PKGV00001",
+    "n": "PUKEY GODDESS SHOT TRICK",
+    "d": "PUKEY GODDESS SHOT TRICK port for PS Vita (port only, game files not included).",
+    "ld": "An unofficial PS Vita port of **PUKEY GODDESS SHOT TRICK** by **Alliance Arts** and **WHO YOU** (*Drunken Goddess Reflux* on the English Steam page). The program is new, written for the console: it runs the game's own scripts and draws the game with vitaGL.",
+    "aids": [
+      "samicocm12"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- You need a modified Vita (HENkaku / Ensō, see vita.hacks.guide (https://vita.hacks.guide)), with about 1.5 GB free on the memory card.\n- Search data folder on reddit, you can find many links, and put at ux0:data\n- Save files: GameData.sav and ChallengeData.sav, in ux0:data/PukeyVita/. Copy them before an update.",
+    "st": "Archive",
+    "v": "1.04",
+    "vd": "2026-12-29",
+    "sz": 2664394,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pukey-vita/a9ff663a57b62de1c8634d2fe1d6ac4c703873d831740f23b072a0cb35e1a8c9.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pukey-vita/bc658e5aa400124fb9fabf49303bb2cd5905aaf5948615513e17ff1590641715.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1511183772",
+    "su": "https://github.com/samicocm12/pukey-vita",
+    "rp": "https://github.com/samicocm12/pukey-vita/releases/tag/v1.02",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/samicocm12/pukey-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/samicocm12/pukey-vita/releases/download/v1.04/PukeyVita.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "super-mario-galaxy",
     "tid": "SMGV00001",
     "n": "Super Mario Galaxy",
@@ -339,6 +429,47 @@
       "https://archive.org/download/smg-vita/shot0.png",
       "https://archive.org/download/smg-vita/shot.png",
       "https://archive.org/download/smg-vita/shot1.png"
+    ]
+  },
+  {
+    "id": "the-x-files-game",
+    "tid": "XFIL00001",
+    "n": "X-Files engine",
+    "d": "The X-Files Game Reimplementation (episode 3x99)",
+    "ld": "A portable C99 reimplementation of the VirtualCinema engine for The X-Files Game* (HyperBole Studios / Fox Interactive, 1998). It has no third-party dependencies. You need your own copy of the original game data: this project ships none of it.",
+    "aids": [
+      "xesf"
+    ],
+    "cid": "games",
+    "sids": [
+      "other"
+    ],
+    "req": "- third-party dependencies. You need your own copy of the original game\n- game folder. On the Vita, copy the game files to ux0:data/xfiles. The\n- On Android, install the APK, start it once, then copy the game files",
+    "st": "Archive",
+    "v": "0.5.2",
+    "vd": "2026-12-29",
+    "sz": 932197,
+    "ic": "https://archive.org/download/psvitaalive-the-x-files-game/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-the-x-files-game/shot_01.png",
+      "https://archive.org/download/psvitaalive-the-x-files-game/shot_02.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1420562222",
+    "su": "https://github.com/xesf/the-x-files-game",
+    "rp": "https://github.com/xesf/the-x-files-game/releases/tag/v0.5.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/xesf/the-x-files-game"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/xesf/the-x-files-game/releases/download/v0.5.2/xfiles-v0.5.2-vita.vpk",
+        "rec": true
+      }
     ]
   },
   {
@@ -577,56 +708,6 @@
         "rec": true
       }
     ]
-  },
-  {
-    "id": "coverflow-vita",
-    "tid": "CFVITA001",
-    "n": "CoverFlow Vita",
-    "d": "Your whole PS Vita library as real 3D cases. With RetroArch support, a plugin downloader, an Emulator Store, a file manager, battery and storage tools.",
-    "ld": "CoverFlow Vita 1.28 is here: your game flies out of its case, and the app looks after everything on your Vita.\n\nALL IN ONE APP\n- Your games as real 3D cases: PS Vita, PSP, PS1, DS, 3DS, Game Boy, N64, SNES, around 100 consoles and computers\n- RetroArch support: pick a game and it starts with the right core. Adrenaline, DSVita, DaedalusX64, Flycast and more work too\n- Plugin downloader: Vita plugins, installed for you\n- Emulator Store: emulators and free homebrew games, installed for you\n- File manager: copy, move, rename, delete, unpack archives, install VPKs, FTP\n- Web browser, music, and a quick menu on the PS button\n- Launcher Mode: replaces the LiveArea, games start straight from the app\n- Cleanup, System Optimizer, Battery Health: frees space, finds the right plugins, checks the battery\n- Flow Park: a game inside the app: a story, five bosses, a Wilderness, weapons, armour and mini games\n- Skins: Liquid Glass and Crossbar are free, Overworld and Desktop 98 are optional extras\n- 25 languages, twelve flow styles, 60 frames a second\n- Your own covers and wallpapers, and rename any game\n- Apps and Games: everything on your Vita in one list. Hide it, uninstall it, change its emulator\n- Flow Stats: your favorite game, and how long you've played each one\n- Backup: settings and artwork, on your memory card and with your account\n- An optional account that keeps your things\n\nNEW IN 1.28\n- Start animation: the game flies out of its case at you. You can turn it off\n- Updates install by themselves: Settings > Updates\n- Apps and Games: everything on your Vita in one list. Change its emulator or artwork, hide it, uninstall it\n- Hide or uninstall a game right in the flow: hold it, then the button on its corner\n- Flow Stats: your favorite game, and how long you've played each one. Only you see it\n- Backup: settings, lists and artwork, on your memory card and with your account\n- Your emulator, your core: for a console or for one game. ReBOX works too\n- Get Wallpapers: from the web, or a picture of your own\n- The clock: set it from here, with 12 or 24 hours\n- Japanese, Korean and Chinese (simplified and traditional)\n- Fixed: Game Art shows behind your cases again\n\nOnce a week the app sends a few anonymous counts (country, console, language, card size, games per console, skins, emulators and features used, Flow Park level). No names, no accounts, not which games.\n\nFree forever. Made by SwaggHeavyy.",
-    "aids": [
-      "swaggheavyy"
-    ],
-    "cid": "utilities",
-    "sids": [
-      "launcher",
-      "file-manager"
-    ],
-    "v": "1.27",
-    "vd": "2026-12-28",
-    "req": "A homebrew-enabled PS Vita or PS TV (HENkaku / Enso). Nothing else. Wi-Fi to download covers.",
-    "sz": 100423073,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-coverflow-vita-cfvita001/coverflow-vita%20v1.27.vpk",
-        "sz": 100423073,
-        "rec": true
-      },
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/Swaggheavyy/CoverFlowVita"
-      },
-      {
-        "t": "Issues",
-        "n": "Bug Reports",
-        "u": "https://github.com/Swaggheavyy/CoverFlowVita/issues"
-      }
-    ],
-    "ic": "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/icon-round.png",
-    "ss": [
-      "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/store-1-library.png",
-      "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/store-2-skins.png",
-      "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/store-3-open-case.png",
-      "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/store-4-flow-park.png"
-    ],
-    "sn": "GitHub",
-    "su": "https://github.com/Swaggheavyy/CoverFlowVita",
-    "rp": "https://github.com/Swaggheavyy/CoverFlowVita/releases/tag/v1.0",
-    "cl": "1.28: the game flies out of its case, updates that install by themselves, Apps and Games, Flow Stats, Backup, four new languages.\n- Start animation: the game flies out of its case at you. You can turn it off\n- Updates install by themselves: Settings > Updates\n- Apps and Games: everything on your Vita in one list. Change its emulator or artwork, hide it, uninstall it\n- Hide or uninstall a game right in the flow: hold it, then the button on its corner\n- Flow Stats: your favorite game, and how long you've played each one. Only you see it\n- Backup: settings, lists and artwork, on your memory card and with your account\n- Your emulator, your core: for a console or for one game. ReBOX works too\n- Get Wallpapers: from the web, or a picture of your own\n- The clock: set it from here, with 12 or 24 hours\n- Japanese, Korean and Chinese (simplified and traditional)\n- Fixed: Game Art shows behind your cases again"
   },
   {
     "id": "cubedash",
@@ -994,46 +1075,6 @@
     "ic": "https://archive.org/download/nba-2k16-android-port-for-playstation-vita/icon0.png",
     "ss": [
       "https://archive.org/download/nba-2k16-android-port-for-playstation-vita/shot0.png"
-    ]
-  },
-  {
-    "id": "pukey-vita",
-    "tid": "PKGV00001",
-    "n": "PUKEY GODDESS SHOT TRICK",
-    "d": "PUKEY GODDESS SHOT TRICK port for PS Vita (port only, game files not included).",
-    "ld": "An unofficial PS Vita port of **PUKEY GODDESS SHOT TRICK** by **Alliance Arts** and **WHO YOU** (*Drunken Goddess Reflux* on the English Steam page). The program is new, written for the console: it runs the game's own scripts and draws the game with vitaGL.",
-    "aids": [
-      "samicocm12"
-    ],
-    "cid": "ports",
-    "sids": [
-      "other"
-    ],
-    "req": "- You need a modified Vita (HENkaku / Ensō, see vita.hacks.guide (https://vita.hacks.guide)), with about 1.5 GB free on the memory card.\n- Search data folder on reddit, you can find many links, and put at ux0:data\n- Save files: GameData.sav and ChallengeData.sav, in ux0:data/PukeyVita/. Copy them before an update.",
-    "st": "Archive",
-    "v": "1.03",
-    "vd": "2026-12-28",
-    "sz": 2639725,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pukey-vita/a9ff663a57b62de1c8634d2fe1d6ac4c703873d831740f23b072a0cb35e1a8c9.png",
-    "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pukey-vita/bc658e5aa400124fb9fabf49303bb2cd5905aaf5948615513e17ff1590641715.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1511183772",
-    "su": "https://github.com/samicocm12/pukey-vita",
-    "rp": "https://github.com/samicocm12/pukey-vita/releases/tag/v1.02",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/samicocm12/pukey-vita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://github.com/samicocm12/pukey-vita/releases/download/v1.03/PukeyVita.vpk",
-        "rec": true
-      }
     ]
   },
   {
@@ -6587,47 +6628,6 @@
     "sn": "GitHub",
     "su": "https://github.com/hypnomalice/Super-Vita-Ball-2",
     "rp": "https://github.com/hypnomalice/Super-Vita-Ball-2/releases/tag/v1.1"
-  },
-  {
-    "id": "the-x-files-game",
-    "tid": "XFIL00001",
-    "n": "X-Files engine",
-    "d": "The X-Files Game Reimplementation (episode 3x99)",
-    "ld": "A portable C99 reimplementation of the VirtualCinema engine for The X-Files Game* (HyperBole Studios / Fox Interactive, 1998). It has no third-party dependencies. You need your own copy of the original game data: this project ships none of it.",
-    "aids": [
-      "xesf"
-    ],
-    "cid": "games",
-    "sids": [
-      "other"
-    ],
-    "req": "- third-party dependencies. You need your own copy of the original game\n- game folder. On the Vita, copy the game files to ux0:data/xfiles. The\n- On Android, install the APK, start it once, then copy the game files",
-    "st": "Archive",
-    "v": "0.5.1",
-    "vd": "2026-12-21",
-    "sz": 932198,
-    "ic": "https://archive.org/download/psvitaalive-the-x-files-game/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-the-x-files-game/shot_01.png",
-      "https://archive.org/download/psvitaalive-the-x-files-game/shot_02.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1420562222",
-    "su": "https://github.com/xesf/the-x-files-game",
-    "rp": "https://github.com/xesf/the-x-files-game/releases/tag/v0.5.0",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/xesf/the-x-files-game"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-the-x-files-game/the-x-files-game%20v0.5.1.vpk",
-        "rec": true
-      }
-    ]
   },
   {
     "id": "age-of-empires-gold-edition",
