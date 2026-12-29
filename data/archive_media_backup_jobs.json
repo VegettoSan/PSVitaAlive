@@ -60,18 +60,6 @@
         "sha256": "b671fc8365499e3de5dba92e9f22279803cd5c32809b6e6aab4e80c2d126976f"
       },
       "created_at": "2026-12-28T22:50:06+00:00"
-    },
-    "b768f4f5ac00a524646af84fa1527fcf8c2015ba8b1afe28136ed33681868944": {
-      "app_id": "vita-auto",
-      "identifier": "psvitaalive-vita-auto",
-      "filename": "media_716d49073a95ffb4ab446cfb2e98e18b4dce28fc60d0bba153e8ca965ecb24ce.png",
-      "source_url": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-auto/716d49073a95ffb4ab446cfb2e98e18b4dce28fc60d0bba153e8ca965ecb24ce.png",
-      "info": {
-        "size": 1334,
-        "md5": "ebb334dc1f3ec5d3f456447f35ddf3eb",
-        "sha256": "716d49073a95ffb4ab446cfb2e98e18b4dce28fc60d0bba153e8ca965ecb24ce"
-      },
-      "created_at": "2026-12-28T22:50:19+00:00"
     }
   },
   "completed": {
@@ -498,6 +486,14 @@
       "source_url": "https://raw.githubusercontent.com/PoissMi/turbo-green-vita/f3f9827dd9f8a836835ac60ed20f69b8e3020d8d/static/sce_sys/livearea/contents/bg0.png",
       "sha256": "a81bdefee57e03c10f009d12d9dc3c4f502ebe9d9f5342cafdfbeaf0cbf5762c",
       "completed_at": "2026-12-29T03:56:56+00:00"
+    },
+    "b768f4f5ac00a524646af84fa1527fcf8c2015ba8b1afe28136ed33681868944": {
+      "app_id": "vita-auto",
+      "identifier": "psvitaalive-vita-auto",
+      "filename": "media_716d49073a95ffb4ab446cfb2e98e18b4dce28fc60d0bba153e8ca965ecb24ce.png",
+      "source_url": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-auto/716d49073a95ffb4ab446cfb2e98e18b4dce28fc60d0bba153e8ca965ecb24ce.png",
+      "sha256": "716d49073a95ffb4ab446cfb2e98e18b4dce28fc60d0bba153e8ca965ecb24ce",
+      "completed_at": "2026-12-29T14:12:22+00:00"
     }
   }
 }
