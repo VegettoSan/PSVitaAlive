@@ -16,10 +16,10 @@
   "v": "1.01",
   "vd": "2026-12-27",
   "sz": 5076011,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/jsrf-vita/5c36cf5283e3ea460a32cec0117a4d9d6538e74a6176c2a5792d0d5908e4a9ac.png",
+  "ic": "https://archive.org/download/psvitaalive-jsrf-vita-jsrf00001/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/jsrf-vita/85b40d4cc47ff10cc1d8af8c1656c182d2a035f3684ba685f5876ee7b16aff26.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/jsrf-vita/bb0c9bd192c5c6360adae42b53c3916bd2e7e516fd316446b196d45d11902549.png"
+    "https://archive.org/download/psvitaalive-jsrf-vita-jsrf00001/shot_01.png",
+    "https://archive.org/download/psvitaalive-jsrf-vita-jsrf00001/shot_02.png"
   ],
   "sn": "Orbit",
   "si": "gh:1400820724",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/SonicMastr/JSRF-Vita/releases/download/v1.01/JSRF-Vita.vpk",
+      "u": "https://archive.org/download/psvitaalive-jsrf-vita-jsrf00001/jsrf-vita%20v1.01.vpk",
       "rec": true
     }
   ]
