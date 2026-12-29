@@ -88,20 +88,6 @@
       "reconcile_checks": 0,
       "retry_uploads": 0,
       "last_checked_at": "2026-12-29T14:08:22+00:00"
-    },
-    "wolffsstore": {
-      "version": "1.3.37",
-      "source_url": "https://github.com/WolffsRoom/WolffsStore/releases/download/v1.3.37/WolffsStore.vpk",
-      "archive_identifier": "psvitaalive-wolffsstore",
-      "filename": "wolffsstore v1.3.37.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-29T17:16:55+00:00",
-      "size_bytes": 12182908,
-      "title_id": "WFFS00042",
-      "sha256": "d6532e0a7a16d82dff1c359f9d92a09ae47622388408531e69f970af65fbea8d",
-      "md5": "0b32e040725938f2f8c1afacdaae5201",
-      "reconcile_checks": 0,
-      "retry_uploads": 0
     }
   },
   "superseded": {
