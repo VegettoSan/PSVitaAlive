@@ -137,6 +137,152 @@
     "cl": "Performance:\n- Scroll channels of long, heavily formatted messages more smoothly: message layout is spread over frames and waits while the list moves or a panel is open\n- Lay formatted text out faster, and draw only the message rows near the screen\n- Keep message layouts across sidebar folds, channel switches and reactions\n- Fill the emoji picker one row at a time instead of holding up a frame for the whole grid\n- Open the Servers and Users panels at once\n- Write changed settings together, once the changes pause\n\nNavigation:\n- X opens the focused channel, space or thread, folds a category, and opens Settings from the Servers panel; everywhere else it still steps back\n- Fix the list jumping when the d-pad moves through messages while older ones come in"
   },
   {
+    "id": "mx-vs-atv-reflex-ps-vita",
+    "tid": "RXVW00001",
+    "n": "Reflex",
+    "d": "Full MX VS ATV Reflex port for PS Vita with replay saving and wifi transfer to PC.",
+    "ld": "A fan-made port of MX vs. ATV Reflex (2009) to the PlayStation Vita: the game's own riding through the OpenReflex core, drawn by a renderer written for the Vita, with the original menus.",
+    "aids": [
+      "jnavesnow"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- Fixes online play and adds first-person camera options. No game files are included: you need your own copy of MX vs. ATV Reflex for PC.\n- Updating from 1.16: install only the new reflex-vita.vpk over the old one. No data files changed. Everyone who plays together needs 1.17.\n- Installing for the first time: install the .vpk with VitaShell, run the data builder, then copy the folder reflex it makes to ux0:data/ on the Vita.\n- Not affiliated with or endorsed by THQ Nordic, Rainbow Studios or any rights holder. No game files are included. You need your own copy of the PC version, and data files made from it.\n- For online play, make a free app of type PUN at Photon (https://www.photonengine.com) and paste its App ID into the data builder. Everyone who plays together needs the same App ID and the same version. The Online page shows a code such as usw-12AB: it has to be equal on every Vita that wants to meet. It can also be put into ux0:data/reflex/appid.txt by hand.\n- Copy the finished folder reflex to ux0:data/ on the Vita.\n- Start the replay exporter and choose the folder with the data files. On the Vita, open Replays and press Triangle. Both have to be on the same network. Films go to Reflex Replays in Movies or Videos.",
+    "st": "Archive",
+    "v": "1.27.1",
+    "vd": "2026-12-29",
+    "sz": 11638868,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mx-vs-atv-reflex-ps-vita/6e3e66bdd549aceba5f8fc0e0ace9f32a5156bb8937ab0c26f482adceaf5c779.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mx-vs-atv-reflex-ps-vita/138c39bbc211b8659251d0e95689459fb4e68746271036eeffd5d3bb5dc5dd29.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mx-vs-atv-reflex-ps-vita/ed7ab04e802b66a1b1bcbf41712255e083a323e714794e43edb39b20b4273b99.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1512360457",
+    "su": "https://github.com/jnavesnow/MX-vs-ATV-Reflex-PS-Vita",
+    "rp": "https://github.com/jnavesnow/MX-vs-ATV-Reflex-PS-Vita/releases/tag/v1.17",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/jnavesnow/MX-vs-ATV-Reflex-PS-Vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/jnavesnow/MX-vs-ATV-Reflex-PS-Vita/releases/download/v1.27.1/reflex-vita.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "nfs-carbon",
+    "tid": "NFSCVITA0",
+    "n": "NFS Carbon",
+    "d": "Need for Speed Carbon, on the PS Vita",
+    "ld": "Need for Speed Carbon (PC v1.4) on the PS Vita: static recompilation of your own NFSC.exe with a sceGxm renderer. Unofficial fan port.",
+    "aids": [
+      "swisha33"
+    ],
+    "cid": "ports",
+    "sids": [
+      "racing",
+      "simulation",
+      "source-port"
+    ],
+    "v": "0.9.2",
+    "vd": "2026-12-29",
+    "req": "- PS Vita with HENkaku / Ensō and VitaShell\n- About 5.5 GB free on the memory card\n- CapUnlocker is strongly recommended: it lets the port use the Vita's fourth CPU core.",
+    "sz": 16304244,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Swisha33/NFSCVita/releases/download/v0.9.2/NFSCVita.vpk",
+        "sz": 16304244,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/NFSCVita/Game%20Files%20for%20PSVA.zip",
+        "sz": 4187593114,
+        "xp": "ux0:data/",
+        "ips": [
+          "NFSCVITA"
+        ]
+      },
+      {
+        "t": "Plugin",
+        "n": "CapUnlocker 1.4 (Recommended)",
+        "u": "https://archive.org/download/plugins-ps-vita/CapUnlocker.skprx",
+        "sz": 5222,
+        "xp": "ur0:tai/",
+        "sec": "*KERNEL",
+        "ln": "ur0:tai/CapUnlocker.skprx",
+        "rq": false
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/Swisha33/NFSCVita"
+      }
+    ],
+    "ic": "https://archive.org/download/NFSCVita/icon0.png",
+    "ss": [
+      "https://archive.org/download/NFSCVita/shot0.png"
+    ]
+  },
+  {
+    "id": "shin-megami-tensei-iii-nocturne",
+    "tid": "SMT3PORT1",
+    "n": "Shin Megami Tensei III: Nocturne",
+    "d": "Native PS Vita port of Shin Megami Tensei III: Nocturne (USA), built from the game's decompiled code.",
+    "ld": "A native PS Vita port of Shin Megami Tensei III: Nocturne (USA). It does not run an emulator. The game's own code, rebuilt from the community decompilation, is compiled for the Vita and draws with the Vita's GPU.\n\nYou need your own disc image of Shin Megami Tensei III: Nocturne (USA), a plain .iso. Nothing from the game is included. Put it in ux0:data/smt3 as disc.iso, together with the movies folder made from the same disc with tools/player_data.py (see the README on the releases page). The game makes its other folders, including the memory card, by itself.\n\nPort extras (hold L + R and press Select):\n- Widescreen: shows more of the scene; ON 2D 4:3 keeps menus and text in their 4:3 shape.\n- Upscaling at 1.5x or 2x for sharper edges and text (slower).\n- FPS counter, 4x screenshots, Random encounters on or off, Music on or off, Soft reset.\n- Debug switches for testing: Invincible party, Enemies at 1 HP, Skip movies and more.\n\nThis is a test build. Only the start of the game has been played; known problems are listed with each release.\n\nNeeds libshacccg.suprx extracted once (as for other vitaGL ports).",
+    "aids": [
+      "zilla416"
+    ],
+    "cid": "ports",
+    "sids": [
+      "rpg"
+    ],
+    "v": "r55",
+    "vd": "2026-12-28",
+    "req": "- HENkaku (or similar) with \"Enable Unsafe Homebrew\" turned on.\n- libshacccg.suprx extracted once on your Vita (the shader compiler).\n- Your own Nocturne (USA) disc image, renamed disc.iso, in ux0:data/smt3.\n- Two folders made from your own disc with the included script (needs Python 3.8+ and ffmpeg on a PC): at3 (music) and movies. Put them in ux0:data/smt3 too.\n- Free space on ux0: about the size of your disc image plus the converted music and movies (several GB).\n- No game files are included in the VPK.",
+    "sz": 7986260,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/zilla416/SMT3-port-releases/releases/download/r55/smt3_rp55.vpk",
+        "sz": 7986260,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/smt3psvita/smt3.zip",
+        "sz": 2469606195,
+        "xp": "ux0:data/",
+        "ips": [
+          "smt3"
+        ]
+      }
+    ],
+    "ic": "https://archive.org/download/nocturne_icon/nocturne_icon.png",
+    "ss": [
+      "https://archive.org/download/nocturne_title/nocturne_title.png"
+    ],
+    "sn": "GitHub",
+    "su": "https://github.com/zilla416/SMT3-port-releases",
+    "rp": "https://github.com/zilla416/SMT3-port-releases/releases",
+    "ua": "2026-12-19T05:33"
+  },
+  {
     "id": "retroflow-launcher",
     "tid": "RETROFLOW",
     "n": "RetroFlow Launcher",
@@ -280,6 +426,56 @@
         "rec": true
       }
     ]
+  },
+  {
+    "id": "coverflow-vita",
+    "tid": "CFVITA001",
+    "n": "CoverFlow Vita",
+    "d": "Your whole PS Vita library as real 3D cases. With RetroArch support, a plugin downloader, an Emulator Store, a file manager, battery and storage tools.",
+    "ld": "CoverFlow Vita 1.27 is here: Flow Park grows up, and your library gets lists of its own.\n\nALL IN ONE APP\n- Your games as real 3D cases: PS Vita, PSP, PS1, DS, 3DS, Game Boy, N64, SNES, around 100 consoles and computers\n- RetroArch support: pick a game and it starts with the right core. Adrenaline, DSVita, DaedalusX64, Flycast and more work too\n- Plugin downloader: Vita plugins, installed for you\n- Emulator Store: emulators and free homebrew games, installed for you\n- File manager: copy, move, rename, delete, unpack archives, install VPKs, FTP\n- Web browser, music, and a quick menu on the PS button\n- Launcher Mode: replaces the LiveArea, games start straight from the app\n- Cleanup, System Optimizer, Battery Health: frees space, finds the right plugins, checks the battery\n- Flow Park: a game inside the app: a story, five bosses, a Wilderness, weapons, armour and mini games\n- Skins: Liquid Glass and Crossbar are free, Overworld and Desktop 98 are optional extras\n- 21 languages, twelve flow styles, 60 frames a second\n- Your own covers, and rename any game\n- An optional account that keeps your things\n\nNEW IN 1.27\n- New characters: Yung Bella, Swag Soldjah, Bert, Big Gucci, Big Smoke, Captain Marlo and Golden Marlo, with real textures. Mochi, Rex Neon and Vera Vinyl are free now\n- The storyline goes on: what happened to Flow State, and who's behind it\n- The Wilderness: break rocks, forge weapons, explore caves. The deeper you go, the rarer the rock. Get beaten and your things stay where you fell\n- Crash Isle: a crashed saucer, and a new signal every day\n- Armour, shields, shoes: ten of each, and they fit every body\n- Swag meter: your fit gives you power and an aura. Fighting uses it up\n- Hoverboard: over the houses, the sea and the whole Wilderness\n- Jewellery: chains and iced-out glasses. They only do one thing: shine\n- Boosts: coffee, Blink, Ogre, Swagg Juice and more, each in three strengths\n- A new inventory: what you wear, what you carry, what there is to unlock\n- The golden case: Flow Park has a case of its own in your library. Open it\n- The Flow Store, straight from the park: tap your money\n- Lists of your own: and your games in any order you like\n- Choose what shows: in the flow, where, and which emulator starts it\n- Files: unpacks archives, and any folder can be searched for games\n- Power: sleep, restart and power off from the Settings\n- Your balance: top it up once with your phone, then buy with one button\n- Swagg Hub, our Discord: join from the app. Every gamertag is one of a kind now\n- Languages: the story, the achievements and every message are translated now\n\nOnce a week the app sends a few anonymous counts (country, console, language, card size, games per console, skins, emulators and features used, Flow Park level). No names, no accounts, not which games.\n\nFree forever. Made by SwaggHeavyy.",
+    "aids": [
+      "swaggheavyy"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "launcher",
+      "file-manager"
+    ],
+    "v": "1.27",
+    "vd": "2026-12-28",
+    "req": "A homebrew-enabled PS Vita or PS TV (HENkaku / Enso). Nothing else. Wi-Fi to download covers.",
+    "sz": 100423073,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Swaggheavyy/CoverFlowVita/releases/download/v1.27/CoverFlowVita.vpk",
+        "sz": 100423073,
+        "rec": true
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Swaggheavyy/CoverFlowVita"
+      },
+      {
+        "t": "Issues",
+        "n": "Bug Reports",
+        "u": "https://github.com/Swaggheavyy/CoverFlowVita/issues"
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/icon-round.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-coverflow-vita-cfvita001/media_b6deb2e9b744d474d929c1c1aee7c18fec717ee4d6846caa502b591ea31ee703.png",
+      "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/v1.27-characters.png",
+      "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/v1.27-wilderness.png",
+      "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/v1.27-story.png"
+    ],
+    "sn": "GitHub",
+    "su": "https://github.com/Swaggheavyy/CoverFlowVita",
+    "rp": "https://github.com/Swaggheavyy/CoverFlowVita/releases/tag/v1.0",
+    "cl": "1.27: new characters, the storyline goes on, the Wilderness, armour, shoes, jewellery, lists of your own.\n- New characters: Yung Bella, Swag Soldjah, Bert, Big Gucci, Big Smoke, Captain Marlo and Golden Marlo, with real textures. Mochi, Rex Neon and Vera Vinyl are free now\n- The storyline goes on: what happened to Flow State, and who's behind it\n- The Wilderness: break rocks, forge weapons, explore caves. The deeper you go, the rarer the rock. Get beaten and your things stay where you fell\n- Crash Isle: a crashed saucer, and a new signal every day\n- Armour, shields, shoes: ten of each, and they fit every body\n- Swag meter: your fit gives you power and an aura. Fighting uses it up\n- Hoverboard: over the houses, the sea and the whole Wilderness\n- Jewellery: chains and iced-out glasses. They only do one thing: shine\n- Boosts: coffee, Blink, Ogre, Swagg Juice and more, each in three strengths\n- A new inventory: what you wear, what you carry, what there is to unlock\n- The golden case: Flow Park has a case of its own in your library. Open it\n- The Flow Store, straight from the park: tap your money\n- Lists of your own: and your games in any order you like\n- Choose what shows: in the flow, where, and which emulator starts it\n- Files: unpacks archives, and any folder can be searched for games\n- Power: sleep, restart and power off from the Settings\n- Your balance: top it up once with your phone, then buy with one button\n- Swagg Hub, our Discord: join from the app. Every gamertag is one of a kind now\n- Languages: the story, the achievements and every message are translated now"
   },
   {
     "id": "cubedash",
@@ -584,47 +780,6 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://github.com/podlezlpetzr/Kinghts-and-Merchants-PSVita/releases/download/v1.0/kam_vita.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
-    "id": "mx-vs-atv-reflex-ps-vita",
-    "tid": "RXVW00001",
-    "n": "Reflex",
-    "d": "Full MX VS ATV Reflex port for PS Vita with replay saving and wifi transfer to PC.",
-    "ld": "A fan-made port of MX vs. ATV Reflex (2009) to the PlayStation Vita: the game's own riding through the OpenReflex core, drawn by a renderer written for the Vita, with the original menus.",
-    "aids": [
-      "jnavesnow"
-    ],
-    "cid": "ports",
-    "sids": [
-      "other"
-    ],
-    "req": "- Fixes online play and adds first-person camera options. No game files are included: you need your own copy of MX vs. ATV Reflex for PC.\n- Updating from 1.16: install only the new reflex-vita.vpk over the old one. No data files changed. Everyone who plays together needs 1.17.\n- Installing for the first time: install the .vpk with VitaShell, run the data builder, then copy the folder reflex it makes to ux0:data/ on the Vita.\n- Not affiliated with or endorsed by THQ Nordic, Rainbow Studios or any rights holder. No game files are included. You need your own copy of the PC version, and data files made from it.\n- For online play, make a free app of type PUN at Photon (https://www.photonengine.com) and paste its App ID into the data builder. Everyone who plays together needs the same App ID and the same version. The Online page shows a code such as usw-12AB: it has to be equal on every Vita that wants to meet. It can also be put into ux0:data/reflex/appid.txt by hand.\n- Copy the finished folder reflex to ux0:data/ on the Vita.\n- Start the replay exporter and choose the folder with the data files. On the Vita, open Replays and press Triangle. Both have to be on the same network. Films go to Reflex Replays in Movies or Videos.",
-    "st": "Archive",
-    "v": "1.27",
-    "vd": "2026-12-28",
-    "sz": 11638868,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mx-vs-atv-reflex-ps-vita/6e3e66bdd549aceba5f8fc0e0ace9f32a5156bb8937ab0c26f482adceaf5c779.png",
-    "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mx-vs-atv-reflex-ps-vita/138c39bbc211b8659251d0e95689459fb4e68746271036eeffd5d3bb5dc5dd29.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mx-vs-atv-reflex-ps-vita/ed7ab04e802b66a1b1bcbf41712255e083a323e714794e43edb39b20b4273b99.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1512360457",
-    "su": "https://github.com/jnavesnow/MX-vs-ATV-Reflex-PS-Vita",
-    "rp": "https://github.com/jnavesnow/MX-vs-ATV-Reflex-PS-Vita/releases/tag/v1.17",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/jnavesnow/MX-vs-ATV-Reflex-PS-Vita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://github.com/jnavesnow/MX-vs-ATV-Reflex-PS-Vita/releases/download/v1.27/reflex-vita.vpk",
         "rec": true
       }
     ]
@@ -954,17 +1109,17 @@
     "sids": [
       "rpg"
     ],
-    "v": "r060",
+    "v": "r062",
     "vd": "2026-12-28",
     "req": "- HENkaku (or similar) with \"Enable Unsafe Homebrew\" turned on.\n- libshacccg.suprx extracted once on your Vita (the shader compiler).\n- Your own Digital Devil Saga (USA) disc image, renamed disc.iso, in ux0:data/dds2.\n- Two folders made from your own disc with the included script (needs Python 3.8+ and ffmpeg on a PC): at3 (music) and movies. Put them in ux0:data/dds2 too.\n- Free space on ux0: about the size of your disc image plus the converted music and movies (several GB).\n- No game files are included in the VPK.",
-    "sz": 7998217,
+    "sz": 7998575,
     "st": "Verified",
     "l": [
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/zilla416/DDS2-port-releases/releases/download/r060/dds2_d2g060.vpk",
-        "sz": 7998217,
+        "u": "https://github.com/zilla416/DDS2-port-releases/releases/download/r062/dds2_d2g062.vpk",
+        "sz": 7998575,
         "rec": true
       },
       {
@@ -1330,52 +1485,6 @@
         "rec": true
       }
     ]
-  },
-  {
-    "id": "shin-megami-tensei-iii-nocturne",
-    "tid": "SMT3PORT1",
-    "n": "Shin Megami Tensei III: Nocturne",
-    "d": "Native PS Vita port of Shin Megami Tensei III: Nocturne (USA), built from the game's decompiled code.",
-    "ld": "A native PS Vita port of Shin Megami Tensei III: Nocturne (USA). It does not run an emulator. The game's own code, rebuilt from the community decompilation, is compiled for the Vita and draws with the Vita's GPU.\n\nYou need your own disc image of Shin Megami Tensei III: Nocturne (USA), a plain .iso. Nothing from the game is included. Put it in ux0:data/smt3 as disc.iso, together with the movies folder made from the same disc with tools/player_data.py (see the README on the releases page). The game makes its other folders, including the memory card, by itself.\n\nPort extras (hold L + R and press Select):\n- Widescreen: shows more of the scene; ON 2D 4:3 keeps menus and text in their 4:3 shape.\n- Upscaling at 1.5x or 2x for sharper edges and text (slower).\n- FPS counter, 4x screenshots, Random encounters on or off, Music on or off, Soft reset.\n- Debug switches for testing: Invincible party, Enemies at 1 HP, Skip movies and more.\n\nThis is a test build. Only the start of the game has been played; known problems are listed with each release.\n\nNeeds libshacccg.suprx extracted once (as for other vitaGL ports).",
-    "aids": [
-      "zilla416"
-    ],
-    "cid": "ports",
-    "sids": [
-      "rpg"
-    ],
-    "v": "r54",
-    "vd": "2026-12-27",
-    "req": "- HENkaku (or similar) with \"Enable Unsafe Homebrew\" turned on.\n- libshacccg.suprx extracted once on your Vita (the shader compiler).\n- Your own Nocturne (USA) disc image, renamed disc.iso, in ux0:data/smt3.\n- Two folders made from your own disc with the included script (needs Python 3.8+ and ffmpeg on a PC): at3 (music) and movies. Put them in ux0:data/smt3 too.\n- Free space on ux0: about the size of your disc image plus the converted music and movies (several GB).\n- No game files are included in the VPK.",
-    "sz": 7949927,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://github.com/zilla416/SMT3-port-releases/releases/download/r54/smt3_rp54.vpk",
-        "sz": 7949927,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/smt3psvita/smt3.zip",
-        "sz": 2469606195,
-        "xp": "ux0:data/",
-        "ips": [
-          "smt3"
-        ]
-      }
-    ],
-    "ic": "https://archive.org/download/nocturne_icon/nocturne_icon.png",
-    "ss": [
-      "https://archive.org/download/nocturne_title/nocturne_title.png"
-    ],
-    "sn": "GitHub",
-    "su": "https://github.com/zilla416/SMT3-port-releases",
-    "rp": "https://github.com/zilla416/SMT3-port-releases/releases",
-    "ua": "2026-12-19T05:33"
   },
   {
     "id": "noboru",
@@ -2512,65 +2621,6 @@
     "ic": "https://archive.org/download/psvitaalive-marvel-vs.-capcom-2-dc/icon0.png",
     "ss": [
       "https://archive.org/download/psvitaalive-marvel-vs.-capcom-2-dc/shot0.png"
-    ]
-  },
-  {
-    "id": "nfs-carbon",
-    "tid": "NFSCVITA0",
-    "n": "NFS Carbon",
-    "d": "Need for Speed Carbon, on the PS Vita",
-    "ld": "Need for Speed Carbon (PC v1.4) on the PS Vita: static recompilation of your own NFSC.exe with a sceGxm renderer. Unofficial fan port.",
-    "aids": [
-      "swisha33"
-    ],
-    "cid": "ports",
-    "sids": [
-      "racing",
-      "simulation",
-      "source-port"
-    ],
-    "v": "0.9.1",
-    "vd": "2026-12-26",
-    "req": "- PS Vita with HENkaku / Ensō and VitaShell\n- About 5.5 GB free on the memory card\n- CapUnlocker is strongly recommended: it lets the port use the Vita's fourth CPU core.",
-    "sz": 16317354,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/NFSCVita/nfs-carbon%20v0.9.1.vpk",
-        "sz": 16317354,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/NFSCVita/Game%20Files%20for%20PSVA.zip",
-        "sz": 4187593114,
-        "xp": "ux0:data/",
-        "ips": [
-          "NFSCVITA"
-        ]
-      },
-      {
-        "t": "Plugin",
-        "n": "CapUnlocker 1.4 (Recommended)",
-        "u": "https://archive.org/download/plugins-ps-vita/CapUnlocker.skprx",
-        "sz": 5222,
-        "xp": "ur0:tai/",
-        "sec": "*KERNEL",
-        "ln": "ur0:tai/CapUnlocker.skprx",
-        "rq": false
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/Swisha33/NFSCVita"
-      }
-    ],
-    "ic": "https://archive.org/download/NFSCVita/icon0.png",
-    "ss": [
-      "https://archive.org/download/NFSCVita/shot0.png"
     ]
   },
   {
@@ -3885,56 +3935,6 @@
         "rec": true
       }
     ]
-  },
-  {
-    "id": "coverflow-vita",
-    "tid": "CFVITA001",
-    "n": "CoverFlow Vita",
-    "d": "Your whole PS Vita library as real 3D cases. With RetroArch support, a plugin downloader, an Emulator Store, a file manager, battery and storage tools.",
-    "ld": "CoverFlow Vita 1.27 is here: Flow Park grows up, and your library gets lists of its own.\n\nALL IN ONE APP\n- Your games as real 3D cases: PS Vita, PSP, PS1, DS, 3DS, Game Boy, N64, SNES, around 100 consoles and computers\n- RetroArch support: pick a game and it starts with the right core. Adrenaline, DSVita, DaedalusX64, Flycast and more work too\n- Plugin downloader: Vita plugins, installed for you\n- Emulator Store: emulators and free homebrew games, installed for you\n- File manager: copy, move, rename, delete, unpack archives, install VPKs, FTP\n- Web browser, music, and a quick menu on the PS button\n- Launcher Mode: replaces the LiveArea, games start straight from the app\n- Cleanup, System Optimizer, Battery Health: frees space, finds the right plugins, checks the battery\n- Flow Park: a game inside the app: a story, five bosses, a Wilderness, weapons, armour and mini games\n- Skins: Liquid Glass and Crossbar are free, Overworld and Desktop 98 are optional extras\n- 21 languages, twelve flow styles, 60 frames a second\n- Your own covers, and rename any game\n- An optional account that keeps your things\n\nNEW IN 1.27\n- New characters: Yung Bella, Swag Soldjah, Bert, Big Gucci, Big Smoke, Captain Marlo and Golden Marlo, with real textures. Mochi, Rex Neon and Vera Vinyl are free now\n- The storyline goes on: what happened to Flow State, and who's behind it\n- The Wilderness: break rocks, forge weapons, explore caves. The deeper you go, the rarer the rock. Get beaten and your things stay where you fell\n- Crash Isle: a crashed saucer, and a new signal every day\n- Armour, shields, shoes: ten of each, and they fit every body\n- Swag meter: your fit gives you power and an aura. Fighting uses it up\n- Hoverboard: over the houses, the sea and the whole Wilderness\n- Jewellery: chains and iced-out glasses. They only do one thing: shine\n- Boosts: coffee, Blink, Ogre, Swagg Juice and more, each in three strengths\n- A new inventory: what you wear, what you carry, what there is to unlock\n- The golden case: Flow Park has a case of its own in your library. Open it\n- The Flow Store, straight from the park: tap your money\n- Lists of your own: and your games in any order you like\n- Choose what shows: in the flow, where, and which emulator starts it\n- Files: unpacks archives, and any folder can be searched for games\n- Power: sleep, restart and power off from the Settings\n- Your balance: top it up once with your phone, then buy with one button\n- Swagg Hub, our Discord: join from the app. Every gamertag is one of a kind now\n- Languages: the story, the achievements and every message are translated now\n\nOnce a week the app sends a few anonymous counts (country, console, language, card size, games per console, skins, emulators and features used, Flow Park level). No names, no accounts, not which games.\n\nFree forever. Made by SwaggHeavyy.",
-    "aids": [
-      "swaggheavyy"
-    ],
-    "cid": "utilities",
-    "sids": [
-      "launcher",
-      "file-manager"
-    ],
-    "v": "1.25",
-    "vd": "2026-12-24",
-    "req": "A homebrew-enabled PS Vita or PS TV (HENkaku / Enso). Nothing else. Wi-Fi to download covers.",
-    "sz": 35967894,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-coverflow-vita-cfvita001/coverflow-vita%20v1.25.vpk",
-        "sz": 35967894,
-        "rec": true
-      },
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/Swaggheavyy/CoverFlowVita"
-      },
-      {
-        "t": "Issues",
-        "n": "Bug Reports",
-        "u": "https://github.com/Swaggheavyy/CoverFlowVita/issues"
-      }
-    ],
-    "ic": "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/icon-round.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-coverflow-vita-cfvita001/media_b6deb2e9b744d474d929c1c1aee7c18fec717ee4d6846caa502b591ea31ee703.png",
-      "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/v1.27-characters.png",
-      "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/v1.27-wilderness.png",
-      "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/v1.27-story.png"
-    ],
-    "sn": "GitHub",
-    "su": "https://github.com/Swaggheavyy/CoverFlowVita",
-    "rp": "https://github.com/Swaggheavyy/CoverFlowVita/releases/tag/v1.0",
-    "cl": "1.27: new characters, the storyline goes on, the Wilderness, armour, shoes, jewellery, lists of your own.\n- New characters: Yung Bella, Swag Soldjah, Bert, Big Gucci, Big Smoke, Captain Marlo and Golden Marlo, with real textures. Mochi, Rex Neon and Vera Vinyl are free now\n- The storyline goes on: what happened to Flow State, and who's behind it\n- The Wilderness: break rocks, forge weapons, explore caves. The deeper you go, the rarer the rock. Get beaten and your things stay where you fell\n- Crash Isle: a crashed saucer, and a new signal every day\n- Armour, shields, shoes: ten of each, and they fit every body\n- Swag meter: your fit gives you power and an aura. Fighting uses it up\n- Hoverboard: over the houses, the sea and the whole Wilderness\n- Jewellery: chains and iced-out glasses. They only do one thing: shine\n- Boosts: coffee, Blink, Ogre, Swagg Juice and more, each in three strengths\n- A new inventory: what you wear, what you carry, what there is to unlock\n- The golden case: Flow Park has a case of its own in your library. Open it\n- The Flow Store, straight from the park: tap your money\n- Lists of your own: and your games in any order you like\n- Choose what shows: in the flow, where, and which emulator starts it\n- Files: unpacks archives, and any folder can be searched for games\n- Power: sleep, restart and power off from the Settings\n- Your balance: top it up once with your phone, then buy with one button\n- Swagg Hub, our Discord: join from the app. Every gamertag is one of a kind now\n- Languages: the story, the achievements and every message are translated now"
   },
   {
     "id": "drl-jupiter-hell-classic",
