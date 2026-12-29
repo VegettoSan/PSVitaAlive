@@ -59,21 +59,6 @@
       "retry_uploads": 0,
       "last_checked_at": "2026-12-28T22:35:00+00:00"
     },
-    "nfs-most-wanted": {
-      "version": "1.7.3-beta1",
-      "source_url": "https://github.com/germanalvarez15/nfsmw-vita/releases/download/1.7.3-beta1/nfsmw.vpk",
-      "archive_identifier": "nfsmw-vita",
-      "filename": "nfs-most-wanted v1.7.3-beta1.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-28T23:00:02+00:00",
-      "size_bytes": 4805015,
-      "title_id": "NFSMWVITA",
-      "sha256": "b20de2ac951140b8d17f7c7b5d6bfceee76528248cd7e3daf86e1e0f11b546cf",
-      "md5": "46d1f422232127f706658786589bf1d8",
-      "reconcile_checks": 0,
-      "retry_uploads": 0,
-      "last_checked_at": "2026-12-28T23:01:15+00:00"
-    },
     "autoplugin-rt3": {
       "version": "3.1.6",
       "source_url": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/releases/download/v3.1.6/AutoPluginRt3-v3.1.6-standard.vpk",
@@ -525,14 +510,6 @@
     }
   },
   "deferred": [
-    {
-      "app_id": "bejeweled3-xbox360ver-vita-port",
-      "version": "1.2.1",
-      "source_url": "https://github.com/creeperhat4-del/bejeweled3-xbox360ver-vita-port/releases/download/v1.2.1/bejeweled3.vpk",
-      "queued_at": "2026-12-28T22:46:09+00:00",
-      "last_deferred_at": "2026-12-28T22:46:09+00:00",
-      "last_status": "VERIFYING"
-    },
     {
       "app_id": "nfs-most-wanted",
       "version": "1.7.3-beta1",
