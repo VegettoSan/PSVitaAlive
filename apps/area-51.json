@@ -29,8 +29,8 @@
     {
       "t": "Plugin",
       "n": "CapUnlocker 1.4 (Required)",
-      "u": "https://github.com/GrapheneCt/CapUnlocker/releases/download/v1.4/CapUnlocker.skprx",
-      "sz": 5256,
+      "u": "https://archive.org/download/plugins-ps-vita/CapUnlocker.skprx",
+      "sz": 5222,
       "xp": "ur0:tai/",
       "sec": "*KERNEL",
       "ln": "ur0:tai/CapUnlocker.skprx",
