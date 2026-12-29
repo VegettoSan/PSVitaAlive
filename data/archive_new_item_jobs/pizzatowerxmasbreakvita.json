@@ -62,7 +62,7 @@
     "shot_05.png",
     "SOURCES.txt"
   ],
-  "status": "CREATING",
+  "status": "PUBLISHED_VERIFIED",
   "created_at": "2026-12-29T08:23:23+00:00",
   "source_spec": {
     "automatic": true,
@@ -77,5 +77,6 @@
     "size": 1946991,
     "sha256": "8993e7d03d8a4548faa06d4801e78c51e1aec6e3818e5bd9ac4820c42076f221",
     "creator": "WolffsRoom"
-  }
+  },
+  "completed_at": "2026-12-29T12:02:45+00:00"
 }
