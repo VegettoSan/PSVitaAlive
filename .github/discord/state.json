@@ -855,6 +855,9 @@
     "CLST00001": {
       "version": "1.0"
     },
+    "CMRD00001": {
+      "version": "1.0.0"
+    },
     "COCKPIT01": {
       "version": "1.04"
     },
@@ -2463,8 +2466,14 @@
     "MCSS00001": {
       "version": "1.1"
     },
+    "MDKR00001": {
+      "version": "2.0.22"
+    },
     "MDLVIEWER": {
       "version": "v.1.0"
+    },
+    "MEDL00001": {
+      "version": "build-19"
     },
     "MEIR00001": {
       "version": "v.1.2.0"
@@ -4452,6 +4461,9 @@
     "TOMCASTLE": {
       "version": "v.1.0"
     },
+    "TOMI00001": {
+      "version": "1.2"
+    },
     "TOONCUBE1": {
       "version": "v.0.8"
     },
@@ -4892,6 +4904,9 @@
     },
     "VMON00001": {
       "version": "1.3.0-beta.1"
+    },
+    "VNSF00001": {
+      "version": "0.1"
     },
     "VNUV00001": {
       "version": "1.0.2"
