@@ -53,7 +53,8 @@
     "https://raw.githubusercontent.com/martir5913/metroid-fs-vita/main/docs/images/05_map_and_dialogue.png": "shot_05.png"
   },
   "attempted": [
-    "metroid-fusion-vita v1.0.0.vpk"
+    "metroid-fusion-vita v1.0.0.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-29T18:32:47+00:00",
