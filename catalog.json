@@ -75,7 +75,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/releases/download/v3.1.6/AutoPluginRt3-v3.1.6-standard.vpk",
+        "u": "https://archive.org/download/psvitaalive-autoplugin-rt3-rtap00001/autoplugin-rt3%20v3.1.6.vpk",
         "sz": 9350477,
         "rec": true
       },
@@ -261,7 +261,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/CBOC-Vita-Lab/galaxy-vita/releases/download/v3.2.5/Galaxy-Vita.vpk",
+        "u": "https://archive.org/download/smg-vita/super-mario-galaxy%20v3.2.5.vpk",
         "sz": 14136380,
         "rec": true
       },
@@ -481,7 +481,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/creeperhat4-del/bejeweled3-xbox360ver-vita-port/releases/download/v1.2.1/bejeweled3.vpk",
+        "u": "https://archive.org/download/psvitaalive-bejeweled3-xbox360ver-vita-port-bjwl00003/bejeweled3-xbox360ver-vita-port%20v1.2.1.vpk",
         "rec": true
       }
     ]
@@ -6186,7 +6186,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/germanalvarez15/nfsmw-vita/releases/download/1.7.3-beta1/nfsmw.vpk",
+        "u": "https://archive.org/download/nfsmw-vita/nfs-most-wanted%20v1.7.3-beta1.vpk",
         "sz": 4805015,
         "rec": true
       },
