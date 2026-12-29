@@ -220,8 +220,11 @@
       "title_id": "RTAP00001",
       "sha256": "6d45b76dbe68a57f8fd533fe2f1834fb604f9c8fb1aafb2b8c99f801fa00feca",
       "md5": "7de1b3db848735c7147d68ffaa8ceba6",
-      "reconcile_checks": 0,
-      "retry_uploads": 0
+      "reconcile_checks": 1,
+      "retry_uploads": 0,
+      "last_checked_at": "2026-12-29T00:33:47+00:00",
+      "recovery_status": "VERIFYING",
+      "recovery_detail": "Archive.org VPK public download unavailable"
     }
   },
   "superseded": {
@@ -723,20 +726,20 @@
       "last_status": "VERIFYING"
     },
     {
-      "app_id": "autoplugin-rt3",
-      "version": "3.1.2",
-      "source_url": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/releases/download/v3.1.2/AutoPluginRt3-v3.1.2-standard.vpk",
-      "queued_at": "2026-12-28T23:35:59+00:00",
-      "last_deferred_at": "2026-12-28T23:35:59+00:00",
-      "last_status": "VERIFYING"
-    },
-    {
       "app_id": "vitatrophy",
       "version": "0.3.0",
       "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
       "queued_at": "2026-12-15T17:26:02+00:00",
-      "last_deferred_at": "2026-12-29T00:13:19+00:00",
+      "last_deferred_at": "2026-12-29T00:31:59+00:00",
       "last_status": "WAITING_SOURCE"
+    },
+    {
+      "app_id": "autoplugin-rt3",
+      "version": "3.1.6",
+      "source_url": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/releases/download/v3.1.6/AutoPluginRt3-v3.1.6-standard.vpk",
+      "queued_at": "2026-12-28T23:35:59+00:00",
+      "last_deferred_at": "2026-12-29T00:33:47+00:00",
+      "last_status": "VERIFYING"
     }
   ]
 }
