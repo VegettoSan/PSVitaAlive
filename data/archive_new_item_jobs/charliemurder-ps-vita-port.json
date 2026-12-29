@@ -31,7 +31,8 @@
   "attempted": [
     "charliemurder-ps-vita-port v1.0.0.vpk",
     "icon0.png",
-    "shot_01.png"
+    "shot_01.png",
+    "SOURCES.txt"
   ],
   "status": "CREATING",
   "created_at": "2026-12-29T17:46:18+00:00",
