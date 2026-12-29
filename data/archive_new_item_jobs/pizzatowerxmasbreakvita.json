@@ -1,0 +1,74 @@
+{
+  "app_id": "pizzatowerxmasbreakvita",
+  "identifier": "psvitaalive-pizzatowerxmasbreakvita-ptxmaspl1",
+  "source_url": "https://github.com/WolffsRoom/PizzaTowerXmasBreakVita/releases/download/v0.18/PizzaTowerXmasPlus-v0.19.vpk",
+  "files": {
+    "pizzatowerxmasbreakvita v0.18.vpk": {
+      "size": 1946991,
+      "md5": "f8446da53b270870b9832f0b1049edba",
+      "sha256": "8993e7d03d8a4548faa06d4801e78c51e1aec6e3818e5bd9ac4820c42076f221"
+    },
+    "icon0.png": {
+      "size": 7014,
+      "md5": "eade19fcac800ce41b2ef189d3668210",
+      "sha256": "0e61370c43673a07f63ce2e8c6345cc51dbd065511c24783195e2dd87de3566d"
+    },
+    "shot_01.png": {
+      "size": 96359,
+      "md5": "2c9cd22dc87ef5b4ca6d6815a20b3d28",
+      "sha256": "ba301c307bdd63c4773172a53c1ee05b18adc29249d7f98b0b682aa8a86e0625"
+    },
+    "shot_02.png": {
+      "size": 56505,
+      "md5": "1f165fe28f34bbb141b0ab90760d1f4a",
+      "sha256": "9cb745f295daf1c373f4293de250102cccfbcd4044c9993dbc9f5a4e7edc7fac"
+    },
+    "shot_03.png": {
+      "size": 63421,
+      "md5": "56b73afe8062bf555bf821b79219a67e",
+      "sha256": "a3ac66a0903992db42d13a046ca6a7346d4f5efbe7b37af4189191001d7434d5"
+    },
+    "shot_04.png": {
+      "size": 49512,
+      "md5": "a90d5e27cb10640794958cff1ab1f902",
+      "sha256": "dd2c3c9e397ee06324809790581209fcef3a89f0c9cb24748dab669350b442fe"
+    },
+    "shot_05.png": {
+      "size": 24132,
+      "md5": "d2ba171bfdcc2085c1224a29fe7ecea3",
+      "sha256": "f9ef06c2ef06b631cd3bc690c3bd9fd5274a1e86b2fb4c9eaece7f5026624db6"
+    },
+    "SOURCES.txt": {
+      "size": 1449,
+      "md5": "c2b25047a387ae5abdf2342fe96b1f8c",
+      "sha256": "eed775369341473aada21c9525a6545066d83fc3f0a85077a9aa677beaebc9b8"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pizzatowerxmasbreakvita/0e61370c43673a07f63ce2e8c6345cc51dbd065511c24783195e2dd87de3566d.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pizzatowerxmasbreakvita/ba301c307bdd63c4773172a53c1ee05b18adc29249d7f98b0b682aa8a86e0625.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pizzatowerxmasbreakvita/9cb745f295daf1c373f4293de250102cccfbcd4044c9993dbc9f5a4e7edc7fac.png": "shot_02.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pizzatowerxmasbreakvita/a3ac66a0903992db42d13a046ca6a7346d4f5efbe7b37af4189191001d7434d5.png": "shot_03.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pizzatowerxmasbreakvita/dd2c3c9e397ee06324809790581209fcef3a89f0c9cb24748dab669350b442fe.png": "shot_04.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pizzatowerxmasbreakvita/f9ef06c2ef06b631cd3bc690c3bd9fd5274a1e86b2fb4c9eaece7f5026624db6.png": "shot_05.png"
+  },
+  "attempted": [
+    "pizzatowerxmasbreakvita v0.18.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-29T08:23:23+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "PTXMASPL1",
+    "name": "Pizza Tower Xmas Plus",
+    "search_title": "Pizza Tower Xmas Plus",
+    "version": "0.18",
+    "repo": "WolffsRoom/PizzaTowerXmasBreakVita",
+    "tag": "v0.18",
+    "asset": "PizzaTowerXmasPlus-v0.19.vpk",
+    "url": "https://github.com/WolffsRoom/PizzaTowerXmasBreakVita/releases/download/v0.18/PizzaTowerXmasPlus-v0.19.vpk",
+    "size": 1946991,
+    "sha256": "8993e7d03d8a4548faa06d4801e78c51e1aec6e3818e5bd9ac4820c42076f221",
+    "creator": "WolffsRoom"
+  }
+}
