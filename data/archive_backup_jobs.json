@@ -44,21 +44,6 @@
       "retry_uploads": 0,
       "last_checked_at": "2026-12-21T15:18:19+00:00"
     },
-    "extreme-racers-vita": {
-      "version": "0.7",
-      "source_url": "https://github.com/mctery/extreme-racers-vita/releases/download/v0.7/ExtremeRacers.vpk",
-      "archive_identifier": "psvitaalive-extreme-racers-vita-eracers01",
-      "filename": "extreme-racers-vita v0.7.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-28T22:29:32+00:00",
-      "size_bytes": 3173174,
-      "title_id": "ERACERS01",
-      "sha256": "fac4299fba8371f4de2aae75f3d0bcd6ee0e68e7bf5c05c581b215314c66241d",
-      "md5": "131f8444d5716c59d49284b1e997c253",
-      "reconcile_checks": 0,
-      "retry_uploads": 0,
-      "last_checked_at": "2026-12-28T22:30:41+00:00"
-    },
     "vitals-tls-vita": {
       "version": "2.9",
       "source_url": "https://github.com/nyirsh/vitals/releases/download/2.9/psv-vitals-app.vpk",
@@ -630,14 +615,6 @@
     }
   },
   "deferred": [
-    {
-      "app_id": "vita-return-to-launcher",
-      "version": "1.3.1",
-      "source_url": "https://github.com/jimbob4000/Vita-Return-to-Launcher/releases/download/v1.3.1/ReturnToLauncher-1.3.1.vpk",
-      "queued_at": "2026-12-28T22:29:22+00:00",
-      "last_deferred_at": "2026-12-28T22:29:22+00:00",
-      "last_status": "VERIFYING"
-    },
     {
       "app_id": "extreme-racers-vita",
       "version": "0.7",
