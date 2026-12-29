@@ -1,0 +1,50 @@
+{
+  "app_id": "animal-crossing-wild-world",
+  "identifier": "psvitaalive-animal-crossing-wild-world-acww00001",
+  "source_url": "https://github.com/ayarmz/acww-Vita/releases/download/v0.91/acww_vita.vpk",
+  "files": {
+    "animal-crossing-wild-world v0.91.vpk": {
+      "size": 4089461,
+      "md5": "b599bc42beecf04a3e82c4c4c21ae562",
+      "sha256": "a37f56e5d18cbb91a2f6836cbb38a6d70a9bafe2ed598ea0bdae2d19affb25b0"
+    },
+    "icon0.png": {
+      "size": 11364,
+      "md5": "a24b25cc2e736adfc1389811c3cc6c61",
+      "sha256": "2f823b1663d4b70f290b4532c29ab6b83536cc0323e10818c1674a92f8c0120d"
+    },
+    "shot_01.png": {
+      "size": 141357,
+      "md5": "1c76c8bfd40df27d70a6516b6b74700f",
+      "sha256": "5aa093c04944ae6d87d520e5a92bcfe8d6c45f9b9296768df6d36e718c2564e9"
+    },
+    "SOURCES.txt": {
+      "size": 508,
+      "md5": "07d12450d74bac24fba58bb8904e4379",
+      "sha256": "c50ee249f40706fc0c556cf1b7c9810555e758e92d55db4c93aa56b95bf3eb55"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/ayarmz/acww-Vita/main/sce_sys/icon0.png": "icon0.png",
+    "https://raw.githubusercontent.com/ayarmz/acww-Vita/refs/heads/main/sce_sys/livearea/contents/bg.png": "shot_01.png"
+  },
+  "attempted": [
+    "animal-crossing-wild-world v0.91.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-29T00:17:16+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "ACWW00001",
+    "name": "Animal Crossing: Wild World",
+    "search_title": "Animal Crossing  Wild World",
+    "version": "v0.91",
+    "repo": "ayarmz/acww-Vita",
+    "tag": "v0.91",
+    "asset": "acww_vita.vpk",
+    "url": "https://github.com/ayarmz/acww-Vita/releases/download/v0.91/acww_vita.vpk",
+    "size": 4089461,
+    "sha256": "a37f56e5d18cbb91a2f6836cbb38a6d70a9bafe2ed598ea0bdae2d19affb25b0",
+    "creator": "ayarmz"
+  }
+}
