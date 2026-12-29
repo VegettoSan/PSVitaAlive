@@ -2518,6 +2518,21 @@
     "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
   },
   {
+    "id": "cursedtolonos",
+    "n": "CursedTolonos",
+    "b": "Developer",
+    "av": "https://avatars.githubusercontent.com/u/79338525?v=4",
+    "l": [
+      {
+        "rec": true,
+        "t": "Repository",
+        "u": "https://github.com/CursedTolonos",
+        "n": "GitHub"
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "cxziaho",
     "n": "cxziaho",
     "av": "https://github.com/cxziaho.png",
@@ -11028,6 +11043,26 @@
     ],
     "av": "https://github.com/s1zzle5486.png",
     "ic": "https://github.com/s1zzle5486.png"
+  },
+  {
+    "id": "sabaudaniel",
+    "n": "sabaudaniel",
+    "av": "https://avatars.githubusercontent.com/u/14910211?v=4",
+    "b": "Developer of the Area 51 PS Vita port.",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/sabaudaniel",
+        "rec": true
+      },
+      {
+        "t": "Other",
+        "n": "Ko-fi",
+        "u": "https://ko-fi.com/evokeh"
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
   },
   {
     "id": "sadports102",

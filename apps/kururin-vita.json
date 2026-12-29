@@ -29,5 +29,9 @@
       "n": "GitHub release"
     }
   ],
-  "ic": "https://raw.githubusercontent.com/CursedTolonos/kururin-vita/v1.15/port/shell/icon0.png"
+  "ic": "https://raw.githubusercontent.com/CursedTolonos/kururin-vita/v1.15/port/shell/icon0.png",
+  "st": "Legacy",
+  "ss": [
+    "https://raw.githubusercontent.com/CursedTolonos/kururin-vita/v1.15/port/shell/icon0.png"
+  ]
 }
