@@ -12,16 +12,16 @@
     "client",
     "social-networks"
   ],
-  "v": "0.3.3",
-  "vd": "2026-12-25",
+  "v": "0.4.0",
+  "vd": "2026-12-29",
   "req": "Enough space to install and cache media along with an internet connection.",
   "sz": 5242880,
   "st": "Verified",
   "l": [
     {
       "t": "Download",
-      "n": "v0.3.1",
-      "u": "https://tangled.org/kandake.africa/Hemaris/artifacts/3n5izn6o5pglx",
+      "n": "v0.4.0",
+      "u": "https://tangled.org/kandake.africa/Hemaris/artifacts/3n5rdty3kip6j",
       "sz": 5138022,
       "rec": true
     }
@@ -34,5 +34,6 @@
   ],
   "sn": "Tangled",
   "su": "https://tangled.org/kandake.africa/Hemaris",
-  "rp": "https://tangled.org/kandake.africa/Hemaris/tags"
+  "rp": "https://tangled.org/kandake.africa/Hemaris/tags",
+  "cl": "Performance:\n- Scroll channels of long, heavily formatted messages more smoothly: message layout is spread over frames and waits while the list moves or a panel is open\n- Lay formatted text out faster, and draw only the message rows near the screen\n- Keep message layouts across sidebar folds, channel switches and reactions\n- Fill the emoji picker one row at a time instead of holding up a frame for the whole grid\n- Open the Servers and Users panels at once\n- Write changed settings together, once the changes pause\n\nNavigation:\n- X opens the focused channel, space or thread, folds a category, and opens Settings from the Servers panel; everywhere else it still steps back\n- Fix the list jumping when the d-pad moves through messages while older ones come in"
 }
