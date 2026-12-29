@@ -35,7 +35,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/daioujou-vita/2932f54d2619961969119ea7e4368dc998a9275f413ffb1a088c6d41ae366874.png": "shot_02.png"
   },
   "attempted": [
-    "daioujou-vita v1.0.vpk"
+    "daioujou-vita v1.0.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-29T22:51:14+00:00",
