@@ -2,8 +2,8 @@
   "id": "superchix-76",
   "tid": "SCHIX0076",
   "n": "SuperChix '76",
-  "d": "An unofficial native port of SuperChix '76, a racing game for Windows from 2000. The game files are not included: you need an image of your own CD.",
-  "ld": "SuperChix '76 is a racing game for Windows from 2000 by Fiendish Games and Small Rockets. Pick one of eight drivers and one of eight American muscle cars, and race in the Amazon jungle, a desert, England and San Francisco at night. Win three Rally Race championships to open new circuits, or race one rival in Cop Chase while police cars try to slow you both down.",
+  "d": "Unofficial PS Vita port of SuperChix '76 (2000), with CD image (.cue/.bin) included.",
+  "ld": "A 2000 Windows racing game by Fiendish Games and Small Rockets. Choose from 8 drivers and 8 muscle cars to race across the Amazon, desert, England, and San Francisco at night in Rally Race or Cop Chase modes. Game Files include the required .cue/.bin CD image.",
   "aids": [
     "mctery"
   ],
@@ -13,7 +13,7 @@
   ],
   "v": "0.5",
   "vd": "2026-12-28",
-  "req": "A PS Vita with HENkaku or Enso, and VitaShell.\nAn image of your own SuperChix '76 CD (.cue and .bin). The online edition is not supported.\nCopy the .cue and .bin to ux0:data/SuperChix76/. At the first start the port installs the game from them: 1,166 files, 23 MB, each compared with its SHA-256.\nAbout 220 MB of free space on the memory card.\nCapUnlocker is optional: with it the port also uses the fourth CPU core.",
+  "req": "HENkaku/Enso + VitaShell, install VPK, extract Game Files to ux0:data/SuperChix76/ (auto-installs on first launch), ~220 MB free space. Optional: CapUnlocker.",
   "sz": 4773308,
   "st": "Verified",
   "l": [
@@ -23,6 +23,16 @@
       "u": "https://github.com/mctery/superchix76-vita/releases/download/v0.5/SuperChix76.vpk",
       "sz": 4773308,
       "rec": true
+    },
+    {
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/chix76-gs-03_20261222/SuperChix76.zip",
+      "sz": 177419059,
+      "xp": "ux0:data/SuperChix76/",
+      "ips": [
+        "SuperChix76"
+      ]
     },
     {
       "t": "Repository",
