@@ -1,0 +1,50 @@
+{
+  "app_id": "charliemurder-ps-vita-port",
+  "identifier": "psvitaalive-charliemurder-ps-vita-port-cmrd00001",
+  "source_url": "https://github.com/NoAudien3/CharlieMurder-PS-Vita-Port/releases/download/v1.0.0/CharlieMurder_v1.0.0.vpk",
+  "files": {
+    "charliemurder-ps-vita-port v1.0.0.vpk": {
+      "size": 29354138,
+      "md5": "5067173297efcfd482f08e977c0107d4",
+      "sha256": "62c20b90f232e6db6238afcdd7e16479bafe76cc5f1c0b453d8d55e8d610ef58"
+    },
+    "icon0.png": {
+      "size": 5231,
+      "md5": "f60efdae8052651cfce97c5925ed617e",
+      "sha256": "a53d8a0479e9484b412936b5797352116aa703e7d315487dd77a73605a27b57d"
+    },
+    "shot_01.png": {
+      "size": 190955,
+      "md5": "6a3a5aa341f62b8bbf731c1378f44f3d",
+      "sha256": "6324c136d9dd09acdac811f999f7af68fcc9783e11d170924d3397f3fcf4c4cd"
+    },
+    "SOURCES.txt": {
+      "size": 736,
+      "md5": "3424d1786442f73478035623b387257d",
+      "sha256": "8f5f27a2f40d376ed493679d45038f77a08f0cba13543a65165cfdd1ac95d0a3"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/charliemurder-ps-vita-port/a53d8a0479e9484b412936b5797352116aa703e7d315487dd77a73605a27b57d.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/charliemurder-ps-vita-port/6324c136d9dd09acdac811f999f7af68fcc9783e11d170924d3397f3fcf4c4cd.png": "shot_01.png"
+  },
+  "attempted": [
+    "charliemurder-ps-vita-port v1.0.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-29T17:46:18+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "CMRD00001",
+    "name": "Charlie Murder",
+    "search_title": "Charlie Murder",
+    "version": "1.0.0",
+    "repo": "NoAudien3/CharlieMurder-PS-Vita-Port",
+    "tag": "v1.0.0",
+    "asset": "CharlieMurder_v1.0.0.vpk",
+    "url": "https://github.com/NoAudien3/CharlieMurder-PS-Vita-Port/releases/download/v1.0.0/CharlieMurder_v1.0.0.vpk",
+    "size": 29354138,
+    "sha256": "62c20b90f232e6db6238afcdd7e16479bafe76cc5f1c0b453d8d55e8d610ef58",
+    "creator": "NoAudien3"
+  }
+}
