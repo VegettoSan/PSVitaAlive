@@ -586,14 +586,6 @@
   },
   "deferred": [
     {
-      "app_id": "void-trader",
-      "version": "1.9.0",
-      "source_url": "https://github.com/Syncriel/void-trader/releases/download/v1.9.0/voidtrader-v1.9.0.vpk",
-      "queued_at": "2026-12-28T22:33:35+00:00",
-      "last_deferred_at": "2026-12-28T22:33:35+00:00",
-      "last_status": "VERIFYING"
-    },
-    {
       "app_id": "superchix-76",
       "version": "0.5",
       "source_url": "https://github.com/mctery/superchix76-vita/releases/download/v0.5/SuperChix76.vpk",
