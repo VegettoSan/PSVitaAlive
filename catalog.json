@@ -47,6 +47,52 @@
     "ua": "2026-12-29T02:19:31+00:00"
   },
   {
+    "id": "area-play",
+    "tid": "ARPL00001",
+    "n": "Area Play",
+    "d": "A new, modern interface for your Vita: PS Vita, PSP, PS1, homebrews, ports and many more systems in one launcher, customized your way.",
+    "ld": "A new, modern interface for your PS Vita. Area Play brings every system together in one launcher: PS Vita, PSP, PS1, homebrews, ports and many more, whichever ones you choose. Covers and backgrounds are downloaded for you.\n\nMake it yours: pick how your library looks (carousel, grid, list, catalogue or Showcase with SteamGridDB banners and logos), and customize themes, colours, wallpapers and your systems to your taste.\n\nArea Play is an app you launch from its bubble, not a LiveArea replacement.\n\n- Retro games launched directly with RetroArch, Emu4Vita++ or standalone emulators (DaedalusX64, Flycast, DSVita, Azahar, EasyRPG).\n- Automatic covers and backgrounds, preferred region, other versions to choose from.\n- Favourites, collections, recently played, instant search, rename games.\n- Saves: copies of PSP, PS1, PS Vita and RetroArch saves, one-press restore, automatic copy after each game.\n- My stats: play time, top games, trophies and a year in review.\n- Game transfer between Area Play devices over Wi-Fi.\n- Storage view, quick menu, Wi-Fi transfer from a PC, updates from inside the app.\n- Touch screen and buttons; English, French, Spanish, German, Italian and Portuguese.\n\nNo games, BIOS or emulators are included.\nDesigned, drawn and tested by its author on a real PS Vita, developed with the help of an AI. Free, noncommercial licence (PolyForm Noncommercial 1.0.0).",
+    "aids": [
+      "nexarea"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "launcher"
+    ],
+    "v": "1.3.1",
+    "vd": "2026-12-29",
+    "req": "- HENkaku / Enso\n- Wi-Fi for covers and updates (no iTLS-Enso needed: Area Play has its own secure connection)\n- Optional: RetroArch, Emu4Vita++, Adrenaline and the standalone emulators you want to use",
+    "sz": 7531523,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/NexArea-Official/AreaPlay/releases/download/V1.3.1/AreaPlay.vpk",
+        "sz": 7531523,
+        "rec": true
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/NexArea-Official/AreaPlay"
+      },
+      {
+        "t": "Issues",
+        "n": "Bug reports",
+        "u": "https://github.com/NexArea-Official/AreaPlay/issues"
+      }
+    ],
+    "ic": "https://archive.org/download/psvitaalive-area-play/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-area-play/shot_01.png",
+      "https://archive.org/download/psvitaalive-area-play/shot_02.png",
+      "https://archive.org/download/psvitaalive-area-play/shot_03.png",
+      "https://archive.org/download/psvitaalive-area-play/shot_04.png"
+    ],
+    "rp": "https://github.com/NexArea-Official/AreaPlay/releases/tag/V1.3.1"
+  },
+  {
     "id": "autoplugin-rt3",
     "tid": "RTAP00001",
     "n": "AutoPlugin Rt:3",
@@ -111,7 +157,7 @@
       "client",
       "social-networks"
     ],
-    "v": "0.4.0",
+    "v": "0.4.1",
     "vd": "2026-12-29",
     "req": "Enough space to install and cache media along with an internet connection.",
     "sz": 5242880,
@@ -119,8 +165,8 @@
     "l": [
       {
         "t": "Download",
-        "n": "v0.4.0",
-        "u": "https://tangled.org/kandake.africa/Hemaris/artifacts/3n5rdty3kip6j",
+        "n": "v0.4.1",
+        "u": "https://tangled.org/kandake.africa/Hemaris/artifacts/3n5sja6irhv27",
         "sz": 5138022,
         "rec": true
       }
@@ -134,7 +180,7 @@
     "sn": "Tangled",
     "su": "https://tangled.org/kandake.africa/Hemaris",
     "rp": "https://tangled.org/kandake.africa/Hemaris/tags",
-    "cl": "Performance:\n- Scroll channels of long, heavily formatted messages more smoothly: message layout is spread over frames and waits while the list moves or a panel is open\n- Lay formatted text out faster, and draw only the message rows near the screen\n- Keep message layouts across sidebar folds, channel switches and reactions\n- Fill the emoji picker one row at a time instead of holding up a frame for the whole grid\n- Open the Servers and Users panels at once\n- Write changed settings together, once the changes pause\n\nNavigation:\n- X opens the focused channel, space or thread, folds a category, and opens Settings from the Servers panel; everywhere else it still steps back\n- Fix the list jumping when the d-pad moves through messages while older ones come in"
+    "cl": "Performance:\n- Load the members of a large space with shorter stalls: the list updates after the first page and once at the end, not after every page\n- Keep network handling short: members are regrouped outside it, and answers are taken one at a time\n- Regroup members faster when someone comes online or goes offline, and spread the work over two frames\n\nChanged:\n- In spaces of more than 100 members, nicknames and role colours beyond the first 100 members show once the whole list has loaded"
   },
   {
     "id": "mx-vs-atv-reflex-ps-vita",
@@ -491,7 +537,7 @@
     "tid": "CFVITA001",
     "n": "CoverFlow Vita",
     "d": "Your whole PS Vita library as real 3D cases. With RetroArch support, a plugin downloader, an Emulator Store, a file manager, battery and storage tools.",
-    "ld": "CoverFlow Vita 1.27 is here: Flow Park grows up, and your library gets lists of its own.\n\nALL IN ONE APP\n- Your games as real 3D cases: PS Vita, PSP, PS1, DS, 3DS, Game Boy, N64, SNES, around 100 consoles and computers\n- RetroArch support: pick a game and it starts with the right core. Adrenaline, DSVita, DaedalusX64, Flycast and more work too\n- Plugin downloader: Vita plugins, installed for you\n- Emulator Store: emulators and free homebrew games, installed for you\n- File manager: copy, move, rename, delete, unpack archives, install VPKs, FTP\n- Web browser, music, and a quick menu on the PS button\n- Launcher Mode: replaces the LiveArea, games start straight from the app\n- Cleanup, System Optimizer, Battery Health: frees space, finds the right plugins, checks the battery\n- Flow Park: a game inside the app: a story, five bosses, a Wilderness, weapons, armour and mini games\n- Skins: Liquid Glass and Crossbar are free, Overworld and Desktop 98 are optional extras\n- 21 languages, twelve flow styles, 60 frames a second\n- Your own covers, and rename any game\n- An optional account that keeps your things\n\nNEW IN 1.27\n- New characters: Yung Bella, Swag Soldjah, Bert, Big Gucci, Big Smoke, Captain Marlo and Golden Marlo, with real textures. Mochi, Rex Neon and Vera Vinyl are free now\n- The storyline goes on: what happened to Flow State, and who's behind it\n- The Wilderness: break rocks, forge weapons, explore caves. The deeper you go, the rarer the rock. Get beaten and your things stay where you fell\n- Crash Isle: a crashed saucer, and a new signal every day\n- Armour, shields, shoes: ten of each, and they fit every body\n- Swag meter: your fit gives you power and an aura. Fighting uses it up\n- Hoverboard: over the houses, the sea and the whole Wilderness\n- Jewellery: chains and iced-out glasses. They only do one thing: shine\n- Boosts: coffee, Blink, Ogre, Swagg Juice and more, each in three strengths\n- A new inventory: what you wear, what you carry, what there is to unlock\n- The golden case: Flow Park has a case of its own in your library. Open it\n- The Flow Store, straight from the park: tap your money\n- Lists of your own: and your games in any order you like\n- Choose what shows: in the flow, where, and which emulator starts it\n- Files: unpacks archives, and any folder can be searched for games\n- Power: sleep, restart and power off from the Settings\n- Your balance: top it up once with your phone, then buy with one button\n- Swagg Hub, our Discord: join from the app. Every gamertag is one of a kind now\n- Languages: the story, the achievements and every message are translated now\n\nOnce a week the app sends a few anonymous counts (country, console, language, card size, games per console, skins, emulators and features used, Flow Park level). No names, no accounts, not which games.\n\nFree forever. Made by SwaggHeavyy.",
+    "ld": "CoverFlow Vita 1.28 is here: your game flies out of its case, and the app looks after everything on your Vita.\n\nALL IN ONE APP\n- Your games as real 3D cases: PS Vita, PSP, PS1, DS, 3DS, Game Boy, N64, SNES, around 100 consoles and computers\n- RetroArch support: pick a game and it starts with the right core. Adrenaline, DSVita, DaedalusX64, Flycast and more work too\n- Plugin downloader: Vita plugins, installed for you\n- Emulator Store: emulators and free homebrew games, installed for you\n- File manager: copy, move, rename, delete, unpack archives, install VPKs, FTP\n- Web browser, music, and a quick menu on the PS button\n- Launcher Mode: replaces the LiveArea, games start straight from the app\n- Cleanup, System Optimizer, Battery Health: frees space, finds the right plugins, checks the battery\n- Flow Park: a game inside the app: a story, five bosses, a Wilderness, weapons, armour and mini games\n- Skins: Liquid Glass and Crossbar are free, Overworld and Desktop 98 are optional extras\n- 25 languages, twelve flow styles, 60 frames a second\n- Your own covers and wallpapers, and rename any game\n- Apps and Games: everything on your Vita in one list. Hide it, uninstall it, change its emulator\n- Flow Stats: your favorite game, and how long you've played each one\n- Backup: settings and artwork, on your memory card and with your account\n- An optional account that keeps your things\n\nNEW IN 1.28\n- Start animation: the game flies out of its case at you. You can turn it off\n- Updates install by themselves: Settings > Updates\n- Apps and Games: everything on your Vita in one list. Change its emulator or artwork, hide it, uninstall it\n- Hide or uninstall a game right in the flow: hold it, then the button on its corner\n- Flow Stats: your favorite game, and how long you've played each one. Only you see it\n- Backup: settings, lists and artwork, on your memory card and with your account\n- Your emulator, your core: for a console or for one game. ReBOX works too\n- Get Wallpapers: from the web, or a picture of your own\n- The clock: set it from here, with 12 or 24 hours\n- Japanese, Korean and Chinese (simplified and traditional)\n- Fixed: Game Art shows behind your cases again\n\nOnce a week the app sends a few anonymous counts (country, console, language, card size, games per console, skins, emulators and features used, Flow Park level). No names, no accounts, not which games.\n\nFree forever. Made by SwaggHeavyy.",
     "aids": [
       "swaggheavyy"
     ],
@@ -509,7 +555,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Swaggheavyy/CoverFlowVita/releases/download/v1.27/CoverFlowVita.vpk",
+        "u": "https://archive.org/download/psvitaalive-coverflow-vita-cfvita001/coverflow-vita%20v1.27.vpk",
         "sz": 100423073,
         "rec": true
       },
@@ -526,15 +572,15 @@
     ],
     "ic": "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/icon-round.png",
     "ss": [
-      "https://archive.org/download/psvitaalive-coverflow-vita-cfvita001/media_b6deb2e9b744d474d929c1c1aee7c18fec717ee4d6846caa502b591ea31ee703.png",
-      "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/v1.27-characters.png",
-      "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/v1.27-wilderness.png",
-      "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/v1.27-story.png"
+      "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/store-1-library.png",
+      "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/store-2-skins.png",
+      "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/store-3-open-case.png",
+      "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/store-4-flow-park.png"
     ],
     "sn": "GitHub",
     "su": "https://github.com/Swaggheavyy/CoverFlowVita",
     "rp": "https://github.com/Swaggheavyy/CoverFlowVita/releases/tag/v1.0",
-    "cl": "1.27: new characters, the storyline goes on, the Wilderness, armour, shoes, jewellery, lists of your own.\n- New characters: Yung Bella, Swag Soldjah, Bert, Big Gucci, Big Smoke, Captain Marlo and Golden Marlo, with real textures. Mochi, Rex Neon and Vera Vinyl are free now\n- The storyline goes on: what happened to Flow State, and who's behind it\n- The Wilderness: break rocks, forge weapons, explore caves. The deeper you go, the rarer the rock. Get beaten and your things stay where you fell\n- Crash Isle: a crashed saucer, and a new signal every day\n- Armour, shields, shoes: ten of each, and they fit every body\n- Swag meter: your fit gives you power and an aura. Fighting uses it up\n- Hoverboard: over the houses, the sea and the whole Wilderness\n- Jewellery: chains and iced-out glasses. They only do one thing: shine\n- Boosts: coffee, Blink, Ogre, Swagg Juice and more, each in three strengths\n- A new inventory: what you wear, what you carry, what there is to unlock\n- The golden case: Flow Park has a case of its own in your library. Open it\n- The Flow Store, straight from the park: tap your money\n- Lists of your own: and your games in any order you like\n- Choose what shows: in the flow, where, and which emulator starts it\n- Files: unpacks archives, and any folder can be searched for games\n- Power: sleep, restart and power off from the Settings\n- Your balance: top it up once with your phone, then buy with one button\n- Swagg Hub, our Discord: join from the app. Every gamertag is one of a kind now\n- Languages: the story, the achievements and every message are translated now"
+    "cl": "1.28: the game flies out of its case, updates that install by themselves, Apps and Games, Flow Stats, Backup, four new languages.\n- Start animation: the game flies out of its case at you. You can turn it off\n- Updates install by themselves: Settings > Updates\n- Apps and Games: everything on your Vita in one list. Change its emulator or artwork, hide it, uninstall it\n- Hide or uninstall a game right in the flow: hold it, then the button on its corner\n- Flow Stats: your favorite game, and how long you've played each one. Only you see it\n- Backup: settings, lists and artwork, on your memory card and with your account\n- Your emulator, your core: for a console or for one game. ReBOX works too\n- Get Wallpapers: from the web, or a picture of your own\n- The clock: set it from here, with 12 or 24 hours\n- Japanese, Korean and Chinese (simplified and traditional)\n- Fixed: Game Art shows behind your cases again"
   },
   {
     "id": "cubedash",
@@ -5533,52 +5579,6 @@
         "rec": true
       }
     ]
-  },
-  {
-    "id": "area-play",
-    "tid": "ARPL00001",
-    "n": "Area Play",
-    "d": "A new, modern interface for your Vita: PS Vita, PSP, PS1, homebrews, ports and many more systems in one launcher, customized your way.",
-    "ld": "A new, modern interface for your PS Vita. Area Play brings every system together in one launcher: PS Vita, PSP, PS1, homebrews, ports and many more, whichever ones you choose. Covers and backgrounds are downloaded for you.\n\nMake it yours: pick how your library looks (carousel, grid, list, catalogue or Showcase with SteamGridDB banners and logos), and customize themes, colours, wallpapers and your systems to your taste.\n\nArea Play is an app you launch from its bubble, not a LiveArea replacement.\n\n- Retro games launched directly with RetroArch, Emu4Vita++ or standalone emulators (DaedalusX64, Flycast, DSVita, Azahar, EasyRPG).\n- Automatic covers and backgrounds, preferred region, other versions to choose from.\n- Favourites, collections, recently played, instant search, rename games.\n- Saves: copies of PSP, PS1, PS Vita and RetroArch saves, one-press restore, automatic copy after each game.\n- My stats: play time, top games, trophies and a year in review.\n- Game transfer between Area Play devices over Wi-Fi.\n- Storage view, quick menu, Wi-Fi transfer from a PC, updates from inside the app.\n- Touch screen and buttons; English, French, Spanish, German, Italian and Portuguese.\n\nNo games, BIOS or emulators are included.\nDesigned, drawn and tested by its author on a real PS Vita, developed with the help of an AI. Free, noncommercial licence (PolyForm Noncommercial 1.0.0).",
-    "aids": [
-      "nexarea"
-    ],
-    "cid": "utilities",
-    "sids": [
-      "launcher"
-    ],
-    "v": "1.3",
-    "vd": "2026-12-22",
-    "req": "- HENkaku / Enso\n- Wi-Fi for covers and updates (no iTLS-Enso needed: Area Play has its own secure connection)\n- Optional: RetroArch, Emu4Vita++, Adrenaline and the standalone emulators you want to use",
-    "sz": 7312416,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-area-play/area-play%20v1.3.vpk",
-        "sz": 7312416,
-        "rec": true
-      },
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/NexArea-Official/AreaPlay"
-      },
-      {
-        "t": "Issues",
-        "n": "Bug reports",
-        "u": "https://github.com/NexArea-Official/AreaPlay/issues"
-      }
-    ],
-    "ic": "https://archive.org/download/psvitaalive-area-play/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-area-play/shot_01.png",
-      "https://archive.org/download/psvitaalive-area-play/shot_02.png",
-      "https://archive.org/download/psvitaalive-area-play/shot_03.png",
-      "https://archive.org/download/psvitaalive-area-play/shot_04.png"
-    ],
-    "rp": "https://github.com/NexArea-Official/AreaPlay/releases/tag/V1.3"
   },
   {
     "id": "ben10-wrath-of-psychobos-vita",
