@@ -11,21 +11,21 @@
   "sids": [
     "puzzle"
   ],
-  "v": "1.14",
+  "v": "1.15",
   "vd": "2026-12-27",
-  "req": "Supply your own European ROM at ux0:data/kururin/baserom.gba.\n\n30 fps is now the default. Launch normally for 30 fps. For 60 fps, close the game, hold R before tapping Start in LiveArea, and keep R held until the title screen. Relaunch normally to return to 30 fps.",
-  "sz": 1774684,
+  "req": "Supply your own European ROM at ux0:data/kururin/baserom.gba.",
+  "sz": 1774516,
   "l": [
     {
       "rec": true,
       "t": "Download",
-      "u": "https://github.com/CursedTolonos/kururin-vita/releases/download/v1.14/Kururin-1.14.vpk",
-      "sz": 1774684,
-      "n": "Kururin 1.14 VPK"
+      "u": "https://github.com/CursedTolonos/kururin-vita/releases/download/v1.15/Kururin-1.15-stable30.vpk",
+      "sz": 1774516,
+      "n": "Kururin 1.15 VPK"
     },
     {
       "t": "Repository",
-      "u": "https://github.com/CursedTolonos/kururin-vita/releases/tag/v1.14",
+      "u": "https://github.com/CursedTolonos/kururin-vita/releases/tag/v1.15",
       "n": "GitHub release"
     }
   ],
