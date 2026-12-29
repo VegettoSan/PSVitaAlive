@@ -1,5 +1,52 @@
 [
   {
+    "id": "modernflow",
+    "tid": "MODFLWC01",
+    "n": "ModernFlow",
+    "d": "Native C PS Vita game launcher with PSish, DECKish, Flixish, Cartridge, Xish, and NSWish views.",
+    "ld": "ModernFlow is a native C game launcher for PlayStation Vita with six customizable view styles (PSish, DECKish, Flixish, Cartridge, Xish, and NSWish), custom-made 3D cartridges and discs, Hidden Games category with 4-digit PIN lock, direct Vita/emulator/Adrenaline launching, Visual Artwork Picker (Libretro, local RetroArch thumbnails, RetroFlow, HexFlow, LaunchBox, and SteamGridDB with QR phone key setup), Easy RetroFlow Migration, Crop & Adjust, and built-in plugin management.",
+    "aids": [
+      "eurycake"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "launcher"
+    ],
+    "v": "0.6.6",
+    "vd": "2026-12-29",
+    "req": "Not specified",
+    "sz": 14762966,
+    "st": "Verified",
+    "ic": "https://archive.org/download/psvitaalive-modernflow/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-modernflow/media_ba2084faf150e6806ef04cda60ffcacdf1892a2c5255cd8476cbd8f3e154ecf7.jpg",
+      "https://archive.org/download/psvitaalive-modernflow/shot_03.jpg",
+      "https://archive.org/download/psvitaalive-modernflow/shot_01.jpg",
+      "https://archive.org/download/psvitaalive-modernflow/media_304e5dec8958cbd6f132c7d0fcbf8891bc6139c1a45e6afaf622dc53c0f824f3.jpg",
+      "https://archive.org/download/psvitaalive-modernflow/shot_04.jpg"
+    ],
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://archive.org/download/psvitaalive-modernflow/modernflow%20v0.6.6.vpk",
+        "rec": true
+      },
+      {
+        "t": "Official Website",
+        "n": "Release Page",
+        "u": "https://github.com/Eurycake/Modernflow/releases/tag/v0.6.6"
+      },
+      {
+        "t": "Repository",
+        "n": "Repository",
+        "u": "https://github.com/Eurycake/Modernflow"
+      }
+    ],
+    "rp": "https://github.com/Eurycake/Modernflow/releases",
+    "ua": "2026-12-29T02:19:31+00:00"
+  },
+  {
     "id": "autoplugin-rt3",
     "tid": "RTAP00001",
     "n": "AutoPlugin Rt:3",
@@ -90,53 +137,6 @@
     "cl": "Performance:\n- Scroll channels of long, heavily formatted messages more smoothly: message layout is spread over frames and waits while the list moves or a panel is open\n- Lay formatted text out faster, and draw only the message rows near the screen\n- Keep message layouts across sidebar folds, channel switches and reactions\n- Fill the emoji picker one row at a time instead of holding up a frame for the whole grid\n- Open the Servers and Users panels at once\n- Write changed settings together, once the changes pause\n\nNavigation:\n- X opens the focused channel, space or thread, folds a category, and opens Settings from the Servers panel; everywhere else it still steps back\n- Fix the list jumping when the d-pad moves through messages while older ones come in"
   },
   {
-    "id": "modernflow",
-    "tid": "MODFLWC01",
-    "n": "ModernFlow",
-    "d": "Native C PS Vita game launcher with PSish, DECKish, Flixish, Cartridge, Xish, and NSWish views.",
-    "ld": "ModernFlow is a native C game launcher for PlayStation Vita with six customizable view styles (PSish, DECKish, Flixish, Cartridge, Xish, and NSWish), custom-made 3D cartridges and discs, direct Vita/emulator/Adrenaline launching, Visual Artwork Picker (Libretro, HexFlow, LaunchBox, and SteamGridDB with QR phone key setup), Easy RetroFlow Migration, Crop & Adjust, and built-in plugin management.",
-    "aids": [
-      "eurycake"
-    ],
-    "cid": "utilities",
-    "sids": [
-      "launcher"
-    ],
-    "v": "0.6.5",
-    "vd": "2026-12-28",
-    "req": "Not specified",
-    "sz": 14618053,
-    "st": "Verified",
-    "ic": "https://archive.org/download/psvitaalive-modernflow/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-modernflow/media_ba2084faf150e6806ef04cda60ffcacdf1892a2c5255cd8476cbd8f3e154ecf7.jpg",
-      "https://archive.org/download/psvitaalive-modernflow/shot_03.jpg",
-      "https://archive.org/download/psvitaalive-modernflow/shot_01.jpg",
-      "https://archive.org/download/psvitaalive-modernflow/media_304e5dec8958cbd6f132c7d0fcbf8891bc6139c1a45e6afaf622dc53c0f824f3.jpg",
-      "https://archive.org/download/psvitaalive-modernflow/shot_04.jpg"
-    ],
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-modernflow/modernflow%20v0.6.5.vpk",
-        "rec": true
-      },
-      {
-        "t": "Official Website",
-        "n": "Release Page",
-        "u": "https://github.com/Eurycake/Modernflow/releases/tag/v0.6.5"
-      },
-      {
-        "t": "Repository",
-        "n": "Repository",
-        "u": "https://github.com/Eurycake/Modernflow"
-      }
-    ],
-    "rp": "https://github.com/Eurycake/Modernflow/releases",
-    "ua": "2026-12-28T01:54:36+00:00"
-  },
-  {
     "id": "retroflow-launcher",
     "tid": "RETROFLOW",
     "n": "RetroFlow Launcher",
@@ -215,7 +215,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/ayarmz/acww-Vita/releases/download/v0.91/acww_vita.vpk",
+        "u": "https://archive.org/download/psvitaalive-animal-crossing-wild-world-acww00001/animal-crossing-wild-world%20v0.91.vpk",
         "sz": 4089461,
         "rec": true
       },
@@ -230,9 +230,9 @@
         "rq": true
       }
     ],
-    "ic": "https://raw.githubusercontent.com/ayarmz/acww-Vita/main/sce_sys/icon0.png",
+    "ic": "https://archive.org/download/psvitaalive-animal-crossing-wild-world-acww00001/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/ayarmz/acww-Vita/refs/heads/main/sce_sys/livearea/contents/bg.png"
+      "https://archive.org/download/psvitaalive-animal-crossing-wild-world-acww00001/shot_01.png"
     ],
     "su": "https://github.com/ayarmz/acww-Vita",
     "cl": "Bug Fixes\n\n    Fixed indoor floor wobble/jitter and outdoor tile seams occurring after entering a house a second time with 60 FPS interpolation enabled (proper display-list cache & interpolation reset on scene transitions).\n\nNew Features & Improvements\n\n    Full 5-Language Native Menu: Added complete German, English, French, Italian, and Spanish (PAL) localizations for the SELECT menu with auto-detection based on Vita system language and an expanded Latin-1 font atlas.\n    Shoe & Sock Changer: Added shoe and sock color customization directly alongside Face & Tan in the Look tab, featuring a redesigned 2-column live-preview bar and .sav persistence (compatible with AC:WW+ / acww-3ds).\n    Visual & Battery Defaults: Set default MSAA to 2x and default GPU clock to 166 MHz for cleaner image quality and better battery life out of the box (existing config.ini files keep their saved settings)."
@@ -391,7 +391,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/mctery/extreme-racers-vita/releases/download/v0.7/ExtremeRacers.vpk",
+        "u": "https://archive.org/download/psvitaalive-extreme-racers-vita-eracers01/extreme-racers-vita%20v0.7.vpk",
         "rec": true
       }
     ]
@@ -1168,7 +1168,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/jimbob4000/Vita-Return-to-Launcher/releases/download/v1.3.1/ReturnToLauncher-1.3.1.vpk",
+        "u": "https://archive.org/download/psvitaalive-vita-return-to-launcher/vita-return-to-launcher%20v1.3.1.vpk",
         "rec": true
       }
     ]
@@ -1200,7 +1200,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/nyirsh/vitals/releases/download/2.9/psv-vitals-app.vpk",
+        "u": "https://archive.org/download/psvitaalive-vitals-tls-vita/vitals-tls-vita%20v2.9.vpk",
         "sz": 3455329,
         "rec": true
       }
@@ -1244,7 +1244,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Syncriel/void-trader/releases/download/v1.9.0/voidtrader-v1.9.0.vpk",
+        "u": "https://archive.org/download/psvitaalive-void-trader/void-trader%20v1.9.0.vpk",
         "rec": true
       }
     ]
@@ -1707,10 +1707,10 @@
     "v": "1.01",
     "vd": "2026-12-27",
     "sz": 5076011,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/jsrf-vita/5c36cf5283e3ea460a32cec0117a4d9d6538e74a6176c2a5792d0d5908e4a9ac.png",
+    "ic": "https://archive.org/download/psvitaalive-jsrf-vita-jsrf00001/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/jsrf-vita/85b40d4cc47ff10cc1d8af8c1656c182d2a035f3684ba685f5876ee7b16aff26.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/jsrf-vita/bb0c9bd192c5c6360adae42b53c3916bd2e7e516fd316446b196d45d11902549.png"
+      "https://archive.org/download/psvitaalive-jsrf-vita-jsrf00001/shot_01.png",
+      "https://archive.org/download/psvitaalive-jsrf-vita-jsrf00001/shot_02.png"
     ],
     "sn": "Orbit",
     "si": "gh:1400820724",
@@ -1725,7 +1725,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/SonicMastr/JSRF-Vita/releases/download/v1.01/JSRF-Vita.vpk",
+        "u": "https://archive.org/download/psvitaalive-jsrf-vita-jsrf00001/jsrf-vita%20v1.01.vpk",
         "rec": true
       }
     ]
@@ -16399,7 +16399,7 @@
       }
     ],
     "ss": [
-      "https://raw.githubusercontent.com/PoissMi/turbo-green-vita/f3f9827dd9f8a836835ac60ed20f69b8e3020d8d/static/sce_sys/livearea/contents/bg0.png"
+      "https://archive.org/download/psvitaalive-turbo-green-vita/media_a81bdefee57e03c10f009d12d9dc3c4f502ebe9d9f5342cafdfbeaf0cbf5762c.png"
     ]
   },
   {
