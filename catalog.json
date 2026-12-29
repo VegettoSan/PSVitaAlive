@@ -3819,13 +3819,13 @@
     "v": "1.0.1",
     "vd": "2026-12-24",
     "sz": 9466452,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/chuzzledeluxe-popcaps-vita-port/2b0b50d99c7fefd75d2bfa245dce0f744643861e250b134e7093591c35bcd3c0.png",
+    "ic": "https://archive.org/download/psvitaalive-chuzzledeluxe-popcaps-vita-port-pccz00001/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/chuzzledeluxe-popcaps-vita-port/42c9110b363ea2091d11400b89e4598e63b15f3fff66830597597d0df47176f4.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/chuzzledeluxe-popcaps-vita-port/9f5e858132e338864f952c6ab5c3fb38b7f7e66392636ab63067b6f855244191.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/chuzzledeluxe-popcaps-vita-port/eeb41b2a35e950e89645287d7bd694c1983254af844a3a21991e01aae38c6326.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/chuzzledeluxe-popcaps-vita-port/baa252b95d6529a299a7bab8aca23a64c7936230516f38433ffbffa7f5001a45.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/chuzzledeluxe-popcaps-vita-port/3b0a31152772b0b2c028fbcc2211d032a30829c3bc5efd7f5496528518ef323b.png"
+      "https://archive.org/download/psvitaalive-chuzzledeluxe-popcaps-vita-port-pccz00001/shot_01.png",
+      "https://archive.org/download/psvitaalive-chuzzledeluxe-popcaps-vita-port-pccz00001/shot_02.png",
+      "https://archive.org/download/psvitaalive-chuzzledeluxe-popcaps-vita-port-pccz00001/shot_03.png",
+      "https://archive.org/download/psvitaalive-chuzzledeluxe-popcaps-vita-port-pccz00001/shot_04.png",
+      "https://archive.org/download/psvitaalive-chuzzledeluxe-popcaps-vita-port-pccz00001/shot_05.png"
     ],
     "sn": "Orbit",
     "si": "gh:1509930862",
@@ -3840,7 +3840,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/creeperhat4-del/chuzzledeluxe-popcaps-vita-port/releases/download/v1.0.1/chuzzle.vpk",
+        "u": "https://archive.org/download/psvitaalive-chuzzledeluxe-popcaps-vita-port-pccz00001/chuzzledeluxe-popcaps-vita-port%20v1.0.1.vpk",
         "rec": true
       }
     ]
