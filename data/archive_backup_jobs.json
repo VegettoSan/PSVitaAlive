@@ -541,14 +541,6 @@
   },
   "deferred": [
     {
-      "app_id": "retroflow-launcher",
-      "version": "8.8.0",
-      "source_url": "https://github.com/jimbob4000/RetroFlow-Launcher/releases/download/v8.8.0/RetroFlow_v8.8.0.vpk",
-      "queued_at": "2026-12-28T22:44:10+00:00",
-      "last_deferred_at": "2026-12-28T22:44:10+00:00",
-      "last_status": "VERIFYING"
-    },
-    {
       "app_id": "bejeweled3-xbox360ver-vita-port",
       "version": "1.2.1",
       "source_url": "https://github.com/creeperhat4-del/bejeweled3-xbox360ver-vita-port/releases/download/v1.2.1/bejeweled3.vpk",
