@@ -59,21 +59,6 @@
       "retry_uploads": 0,
       "last_checked_at": "2026-12-28T22:35:00+00:00"
     },
-    "bejeweled3-xbox360ver-vita-port": {
-      "version": "1.2.1",
-      "source_url": "https://github.com/creeperhat4-del/bejeweled3-xbox360ver-vita-port/releases/download/v1.2.1/bejeweled3.vpk",
-      "archive_identifier": "psvitaalive-bejeweled3-xbox360ver-vita-port-bjwl00003",
-      "filename": "bejeweled3-xbox360ver-vita-port v1.2.1.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-28T22:44:22+00:00",
-      "size_bytes": 37822005,
-      "title_id": "BJWL00003",
-      "sha256": "9f870ac06ca64b22c0837c6947148b2b666bfb0ca2ea5e84e9439afb7207635c",
-      "md5": "cc0b2a6d895bb7b0a8488f7f9bf2194c",
-      "reconcile_checks": 0,
-      "retry_uploads": 0,
-      "last_checked_at": "2026-12-28T22:46:09+00:00"
-    },
     "nfs-most-wanted": {
       "version": "1.7.3-beta1",
       "source_url": "https://github.com/germanalvarez15/nfsmw-vita/releases/download/1.7.3-beta1/nfsmw.vpk",
@@ -577,7 +562,7 @@
       "version": "0.3.0",
       "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
       "queued_at": "2026-12-15T17:26:02+00:00",
-      "last_deferred_at": "2026-12-29T05:09:55+00:00",
+      "last_deferred_at": "2026-12-29T07:07:51+00:00",
       "last_status": "WAITING_SOURCE"
     }
   ]
