@@ -2146,13 +2146,13 @@
     "v": "0.18",
     "vd": "2026-12-27",
     "sz": 1946991,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pizzatowerxmasbreakvita/0e61370c43673a07f63ce2e8c6345cc51dbd065511c24783195e2dd87de3566d.png",
+    "ic": "https://archive.org/download/psvitaalive-pizzatowerxmasbreakvita-ptxmaspl1/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pizzatowerxmasbreakvita/ba301c307bdd63c4773172a53c1ee05b18adc29249d7f98b0b682aa8a86e0625.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pizzatowerxmasbreakvita/9cb745f295daf1c373f4293de250102cccfbcd4044c9993dbc9f5a4e7edc7fac.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pizzatowerxmasbreakvita/a3ac66a0903992db42d13a046ca6a7346d4f5efbe7b37af4189191001d7434d5.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pizzatowerxmasbreakvita/dd2c3c9e397ee06324809790581209fcef3a89f0c9cb24748dab669350b442fe.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pizzatowerxmasbreakvita/f9ef06c2ef06b631cd3bc690c3bd9fd5274a1e86b2fb4c9eaece7f5026624db6.png"
+      "https://archive.org/download/psvitaalive-pizzatowerxmasbreakvita-ptxmaspl1/shot_01.png",
+      "https://archive.org/download/psvitaalive-pizzatowerxmasbreakvita-ptxmaspl1/shot_02.png",
+      "https://archive.org/download/psvitaalive-pizzatowerxmasbreakvita-ptxmaspl1/shot_03.png",
+      "https://archive.org/download/psvitaalive-pizzatowerxmasbreakvita-ptxmaspl1/shot_04.png",
+      "https://archive.org/download/psvitaalive-pizzatowerxmasbreakvita-ptxmaspl1/shot_05.png"
     ],
     "sn": "Orbit",
     "si": "gh:1511678153",
@@ -2167,7 +2167,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/WolffsRoom/PizzaTowerXmasBreakVita/releases/download/v0.18/PizzaTowerXmasPlus-v0.19.vpk",
+        "u": "https://archive.org/download/psvitaalive-pizzatowerxmasbreakvita-ptxmaspl1/pizzatowerxmasbreakvita%20v0.18.vpk",
         "rec": true
       }
     ]
