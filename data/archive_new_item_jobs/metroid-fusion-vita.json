@@ -1,0 +1,74 @@
+{
+  "app_id": "metroid-fusion-vita",
+  "identifier": "psvitaalive-metroid-fusion-vita-mfsreu001",
+  "source_url": "https://github.com/martir5913/metroid-fs-vita/releases/download/v1.0.0/MetroidFusion-Vita-v1.0.0-EU.vpk",
+  "files": {
+    "metroid-fusion-vita v1.0.0.vpk": {
+      "size": 1414405,
+      "md5": "179eb4d121e3a5cca0b1fbe76f48a58e",
+      "sha256": "64b34dff57e39621228c20aac5e924dff012c52b0682da9456d6f97ba186c326"
+    },
+    "icon0.png": {
+      "size": 7633,
+      "md5": "26a78a662f55bd4992068581d0f975e9",
+      "sha256": "4717cf2a5101190a873f609b582fbbeddafecaa0475eb0c2da0ac646f6bbf643"
+    },
+    "shot_01.png": {
+      "size": 532226,
+      "md5": "33fa9ada62f6ab7e4efdcbf70074719d",
+      "sha256": "4e37ad0f44e54c94f0f2365ea94f2b2f706d39701e6eb25b37861e20b2b79905"
+    },
+    "shot_02.png": {
+      "size": 508775,
+      "md5": "cddc0d4dac15471161af74f640f2833f",
+      "sha256": "26df5dd74a70b1625214b1c022b56b6dead01517e1dd41e819b53d147d100e61"
+    },
+    "shot_03.png": {
+      "size": 441204,
+      "md5": "d07553a6fb6fb077841782e09d1e3016",
+      "sha256": "381ee5af1f763ae3eaea6fd8562a8dfab10241bd6a5035448f0c651f80583864"
+    },
+    "shot_04.png": {
+      "size": 222997,
+      "md5": "cff63b8f004c56411d42480153b5da66",
+      "sha256": "254c49820a4e6a0f7fd716daf5233734e2393722146c1261cb71c0f817847f80"
+    },
+    "shot_05.png": {
+      "size": 562031,
+      "md5": "1247da5b2056ff68202c2d682617eaec",
+      "sha256": "d8b0fa45720acf614b46c20b063619a1324fc305f998e2cc435c17bf5572aba6"
+    },
+    "SOURCES.txt": {
+      "size": 1033,
+      "md5": "ce9cf2d2016668d678f39b6c6ac03f62",
+      "sha256": "a568bacbddeaf09b4358e3f8449638218f803b522371c727b229198543c03178"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/martir5913/metroid-fs-vita/main/docs/images/icon0.png": "icon0.png",
+    "https://raw.githubusercontent.com/martir5913/metroid-fs-vita/main/docs/images/01_title_screen.png": "shot_01.png",
+    "https://raw.githubusercontent.com/martir5913/metroid-fs-vita/main/docs/images/02_gameplay_widescreen.png": "shot_02.png",
+    "https://raw.githubusercontent.com/martir5913/metroid-fs-vita/main/docs/images/03_vita_button_prompts.png": "shot_03.png",
+    "https://raw.githubusercontent.com/martir5913/metroid-fs-vita/main/docs/images/04_settings_menu.png": "shot_04.png",
+    "https://raw.githubusercontent.com/martir5913/metroid-fs-vita/main/docs/images/05_map_and_dialogue.png": "shot_05.png"
+  },
+  "attempted": [
+    "metroid-fusion-vita v1.0.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-29T18:32:47+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "MFSREU001",
+    "name": "Metroid Fusion Vita",
+    "search_title": "Metroid Fusion Vita",
+    "version": "1.0.0",
+    "repo": "martir5913/metroid-fs-vita",
+    "tag": "v1.0.0",
+    "asset": "MetroidFusion-Vita-v1.0.0-EU.vpk",
+    "url": "https://github.com/martir5913/metroid-fs-vita/releases/download/v1.0.0/MetroidFusion-Vita-v1.0.0-EU.vpk",
+    "size": 1414405,
+    "sha256": "64b34dff57e39621228c20aac5e924dff012c52b0682da9456d6f97ba186c326",
+    "creator": "Fredy Martir"
+  }
+}
