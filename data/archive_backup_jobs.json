@@ -165,6 +165,20 @@
       "last_checked_at": "2026-12-29T00:33:47+00:00",
       "recovery_status": "VERIFYING",
       "recovery_detail": "Archive.org VPK public download unavailable"
+    },
+    "coverflow-vita": {
+      "version": "1.27",
+      "source_url": "https://github.com/Swaggheavyy/CoverFlowVita/releases/download/v1.27/CoverFlowVita.vpk",
+      "archive_identifier": "psvitaalive-coverflow-vita-cfvita001",
+      "filename": "coverflow-vita v1.27.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-29T05:05:01+00:00",
+      "size_bytes": 100423073,
+      "title_id": "CFVITA001",
+      "sha256": "62524ba415a8165694bc457c030476f0a9e5041981ecceedc715718c3d9ae2a9",
+      "md5": "685ac019ef88a7faf35c813ca1d69537",
+      "reconcile_checks": 0,
+      "retry_uploads": 0
     }
   },
   "superseded": {
