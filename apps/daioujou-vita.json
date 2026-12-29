@@ -1,0 +1,41 @@
+{
+  "id": "daioujou-vita",
+  "tid": "DDPD00001",
+  "n": "Dodonpachi Blissful Death",
+  "d": "An unofficial PlayStation Vita port of iOS \"Dodonpachi Blissful Death\" (CAVE).",
+  "ld": "An unofficial PlayStation Vita port of iOS **DoDonPachi Blissful Death** (DoDonPachi Dai-Ou-Jou, CAVE, version 1.0.8).",
+  "aids": [
+    "nahucirujano"
+  ],
+  "cid": "ports",
+  "sids": [
+    "arcade"
+  ],
+  "req": "- You need your own copy of the iOS game, version 1.0.8 (32-bit, decrypted). No game files or Xbox 360 music are included. See the README for installation.\n- This project contains no game files and no Xbox 360 music. You need your own copy of the iOS game.\n- A PlayStation Vita with HENkaku / h-encore / Ensō. Tested on PCH-2000 and PCH-1000, both on firmware 3.60 with Ensō.\n- kubridge v0.3.1 Hotfix by bythos14 installed (ur0:tai/kubridge.skprx listed under KERNEL in ur0:tai/config.txt).\n- libshacccg.suprx extracted to ur0:data/ (required by vitaGL).\n- Copy the game data. Copy the whole contents of daioujou.app/ to ux0:data/daioujou/app/ on your Vita (for example with VitaShell over USB or FTP). Important: if using FTP with apps like FileZilla go to Transfer → Transfer type → Binary (or Settings → Transfers → File Types → uncheck \"Treat files without extension as ASCII file\").\n- The tool creates DOJ_Music_X360.xwb next to the original, which is not changed. Copy the new file to ux0:data/daioujou/.\n- Without the tool. Copy the original ddo_bgm_WaveBank.xwb to ux0:data/daioujou/. It works the same and only takes more space.\n- The bezels are included in the VPK. To use your own artwork, place a PNG with the same name in ux0:data/daioujou/; it takes priority over the built-in one.\n- Save data. Saves are written atomically, with a backup copy, to ux0:data/daioujou/Documents/.",
+  "st": "Archive",
+  "v": "1.0",
+  "vd": "2026-12-26",
+  "sz": 27276181,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/daioujou-vita/b0c514a2c9a0213b7c48a7117d4fb59893e64bfe273c7e9150dfd2a37f684090.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/daioujou-vita/871717fe841168481dcc845ff55007e1f4657d981fcb29331726365dfb5f13c7.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/daioujou-vita/2932f54d2619961969119ea7e4368dc998a9275f413ffb1a088c6d41ae366874.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1512105867",
+  "su": "https://github.com/nahucirujano/daioujou-vita",
+  "rp": "https://github.com/nahucirujano/daioujou-vita/releases/tag/v1.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/nahucirujano/daioujou-vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/nahucirujano/daioujou-vita/releases/download/v1.0/DoDonPachiBlissfulDeath_1.0.vpk",
+      "rec": true
+    }
+  ]
+}
