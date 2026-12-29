@@ -35,7 +35,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mdk-vita/59f87bbeca9061b8fa875a2ae42444754877b9af0d93a589e732209615bd9d8a.png": "shot_02.png"
   },
   "attempted": [
-    "mdk-vita v2.0.22.vpk"
+    "mdk-vita v2.0.22.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-29T17:51:10+00:00",
