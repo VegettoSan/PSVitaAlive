@@ -59,23 +59,6 @@
       "retry_uploads": 0,
       "last_checked_at": "2026-12-28T22:35:00+00:00"
     },
-    "autoplugin-rt3": {
-      "version": "3.1.6",
-      "source_url": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/releases/download/v3.1.6/AutoPluginRt3-v3.1.6-standard.vpk",
-      "archive_identifier": "psvitaalive-autoplugin-rt3-rtap00001",
-      "filename": "autoplugin-rt3 v3.1.6.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-29T00:23:29+00:00",
-      "size_bytes": 9350477,
-      "title_id": "RTAP00001",
-      "sha256": "6d45b76dbe68a57f8fd533fe2f1834fb604f9c8fb1aafb2b8c99f801fa00feca",
-      "md5": "7de1b3db848735c7147d68ffaa8ceba6",
-      "reconcile_checks": 1,
-      "retry_uploads": 0,
-      "last_checked_at": "2026-12-29T00:33:47+00:00",
-      "recovery_status": "VERIFYING",
-      "recovery_detail": "Archive.org VPK public download unavailable"
-    },
     "coverflow-vita": {
       "version": "1.27",
       "source_url": "https://github.com/Swaggheavyy/CoverFlowVita/releases/download/v1.27/CoverFlowVita.vpk",
@@ -510,14 +493,6 @@
     }
   },
   "deferred": [
-    {
-      "app_id": "nfs-most-wanted",
-      "version": "1.7.3-beta1",
-      "source_url": "https://github.com/germanalvarez15/nfsmw-vita/releases/download/1.7.3-beta1/nfsmw.vpk",
-      "queued_at": "2026-12-28T22:46:25+00:00",
-      "last_deferred_at": "2026-12-28T23:01:15+00:00",
-      "last_status": "VERIFYING"
-    },
     {
       "app_id": "autoplugin-rt3",
       "version": "3.1.6",
