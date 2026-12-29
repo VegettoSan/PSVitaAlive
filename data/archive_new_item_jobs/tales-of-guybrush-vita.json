@@ -1,0 +1,37 @@
+{
+  "app_id": "tales-of-guybrush-vita",
+  "identifier": "psvitaalive-tales-of-guybrush-vita-tomi00001",
+  "source_url": "https://github.com/maxxieheart/tales-of-guybrush-vita/releases/download/v1.2/TOMI.vpk",
+  "files": {
+    "tales-of-guybrush-vita v1.2.vpk": {
+      "size": 2302014,
+      "md5": "541cde9ed89bb5b9dd88b7bcc5afbc6d",
+      "sha256": "e488af829d98f214eb03369a5539334eb3e8f5a1af76bf0c86a0e23e5b7b5502"
+    },
+    "SOURCES.txt": {
+      "size": 356,
+      "md5": "30e755051b452875f5eb52fa43dbcacc",
+      "sha256": "d4e431e3ddebd10ccff707c226a07b982e95d241799ab8c9400b47425e65724e"
+    }
+  },
+  "media": {},
+  "attempted": [
+    "tales-of-guybrush-vita v1.2.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-29T17:38:57+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "TOMI00001",
+    "name": "Tales of Monkey Island",
+    "search_title": "Tales of Monkey Island",
+    "version": "1.2",
+    "repo": "maxxieheart/tales-of-guybrush-vita",
+    "tag": "v1.2",
+    "asset": "TOMI.vpk",
+    "url": "https://github.com/maxxieheart/tales-of-guybrush-vita/releases/download/v1.2/TOMI.vpk",
+    "size": 2302014,
+    "sha256": "e488af829d98f214eb03369a5539334eb3e8f5a1af76bf0c86a0e23e5b7b5502",
+    "creator": "maxxieheart"
+  }
+}
