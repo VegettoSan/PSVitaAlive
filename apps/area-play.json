@@ -11,17 +11,17 @@
   "sids": [
     "launcher"
   ],
-  "v": "1.3",
-  "vd": "2026-12-22",
+  "v": "1.3.1",
+  "vd": "2026-12-29",
   "req": "- HENkaku / Enso\n- Wi-Fi for covers and updates (no iTLS-Enso needed: Area Play has its own secure connection)\n- Optional: RetroArch, Emu4Vita++, Adrenaline and the standalone emulators you want to use",
-  "sz": 7312416,
+  "sz": 7531523,
   "st": "Verified",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-area-play/area-play%20v1.3.vpk",
-      "sz": 7312416,
+      "u": "https://github.com/NexArea-Official/AreaPlay/releases/download/V1.3.1/AreaPlay.vpk",
+      "sz": 7531523,
       "rec": true
     },
     {
@@ -42,5 +42,5 @@
     "https://archive.org/download/psvitaalive-area-play/shot_03.png",
     "https://archive.org/download/psvitaalive-area-play/shot_04.png"
   ],
-  "rp": "https://github.com/NexArea-Official/AreaPlay/releases/tag/V1.3"
+  "rp": "https://github.com/NexArea-Official/AreaPlay/releases/tag/V1.3.1"
 }
