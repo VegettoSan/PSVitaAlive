@@ -1,0 +1,44 @@
+{
+  "id": "pizzatowerxmasbreakvita",
+  "tid": "PTXMASPL1",
+  "n": "Pizza Tower Xmas Plus",
+  "d": "Pizza Tower - Xmas Break Plus port to Playstation Vita.",
+  "ld": "An unofficial port of Pizza Tower: Peppino's Xmas Break Plus (MOD) for the PlayStation Vita.",
+  "aids": [
+    "wolff"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- Prepare your game data (ptxmas_data.pak and ptxmas_tex.pak) by dragging the extracted PC mod folder onto patcher/Patch-XmasBreak-Vita.bat (or following the README instructions) and copy both .pak files to ux0:data/ptxmas/.\n- A PlayStation Vita running HENkaku / Enso on firmware 3.60 or 3.65;\n- kubridge (https://github.com/bythos14/kubridge) plugin installed;\n- FdFix (https://github.com/TheOfficialFloW/FdFix) plugin installed (or equivalent rePatch file-descriptor handling);\n- You will need both the Vita port VPK and the prepared game data from the free PC mod:\n- Copy the game data: Connect your PS Vita to your PC (via USB or FTP in VitaShell) and copy the generated ptxmas folder to ux0:data/ptxmas/:\n- This repository and its releases do not include the proprietary game assets of Pizza Tower or Pizza Tower: Peppino's Xmas Break Plus. You must obtain the free PC release from the official Pizza Tower: Peppino's Xmas Break Plus (MOD) (https://angrybirdcooler.itch.io/pizza-tower-peppinos-xmas-break-plus) page on itch.io. The VPK cannot run by itself: the user's game data must be prepared and copied to ux0:data/ptxmas/.",
+  "st": "Archive",
+  "v": "0.18",
+  "vd": "2026-12-27",
+  "sz": 1946991,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pizzatowerxmasbreakvita/0e61370c43673a07f63ce2e8c6345cc51dbd065511c24783195e2dd87de3566d.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pizzatowerxmasbreakvita/ba301c307bdd63c4773172a53c1ee05b18adc29249d7f98b0b682aa8a86e0625.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pizzatowerxmasbreakvita/9cb745f295daf1c373f4293de250102cccfbcd4044c9993dbc9f5a4e7edc7fac.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pizzatowerxmasbreakvita/a3ac66a0903992db42d13a046ca6a7346d4f5efbe7b37af4189191001d7434d5.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pizzatowerxmasbreakvita/dd2c3c9e397ee06324809790581209fcef3a89f0c9cb24748dab669350b442fe.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pizzatowerxmasbreakvita/f9ef06c2ef06b631cd3bc690c3bd9fd5274a1e86b2fb4c9eaece7f5026624db6.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1511678153",
+  "su": "https://github.com/WolffsRoom/PizzaTowerXmasBreakVita",
+  "rp": "https://github.com/WolffsRoom/PizzaTowerXmasBreakVita/releases/tag/v0.18",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/WolffsRoom/PizzaTowerXmasBreakVita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/WolffsRoom/PizzaTowerXmasBreakVita/releases/download/v0.18/PizzaTowerXmasPlus-v0.19.vpk",
+      "rec": true
+    }
+  ]
+}
