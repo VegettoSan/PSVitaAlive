@@ -13,17 +13,17 @@
     "simulation",
     "source-port"
   ],
-  "v": "0.9.1",
-  "vd": "2026-12-26",
+  "v": "0.9.2",
+  "vd": "2026-12-29",
   "req": "- PS Vita with HENkaku / Ensō and VitaShell\n- About 5.5 GB free on the memory card\n- CapUnlocker is strongly recommended: it lets the port use the Vita's fourth CPU core.",
-  "sz": 16317354,
+  "sz": 16304244,
   "st": "Verified",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/NFSCVita/nfs-carbon%20v0.9.1.vpk",
-      "sz": 16317354,
+      "u": "https://github.com/Swisha33/NFSCVita/releases/download/v0.9.2/NFSCVita.vpk",
+      "sz": 16304244,
       "rec": true
     },
     {

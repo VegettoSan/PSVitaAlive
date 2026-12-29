@@ -13,8 +13,8 @@
   ],
   "req": "- Fixes online play and adds first-person camera options. No game files are included: you need your own copy of MX vs. ATV Reflex for PC.\n- Updating from 1.16: install only the new reflex-vita.vpk over the old one. No data files changed. Everyone who plays together needs 1.17.\n- Installing for the first time: install the .vpk with VitaShell, run the data builder, then copy the folder reflex it makes to ux0:data/ on the Vita.\n- Not affiliated with or endorsed by THQ Nordic, Rainbow Studios or any rights holder. No game files are included. You need your own copy of the PC version, and data files made from it.\n- For online play, make a free app of type PUN at Photon (https://www.photonengine.com) and paste its App ID into the data builder. Everyone who plays together needs the same App ID and the same version. The Online page shows a code such as usw-12AB: it has to be equal on every Vita that wants to meet. It can also be put into ux0:data/reflex/appid.txt by hand.\n- Copy the finished folder reflex to ux0:data/ on the Vita.\n- Start the replay exporter and choose the folder with the data files. On the Vita, open Replays and press Triangle. Both have to be on the same network. Films go to Reflex Replays in Movies or Videos.",
   "st": "Archive",
-  "v": "1.27",
-  "vd": "2026-12-28",
+  "v": "1.27.1",
+  "vd": "2026-12-29",
   "sz": 11638868,
   "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mx-vs-atv-reflex-ps-vita/6e3e66bdd549aceba5f8fc0e0ace9f32a5156bb8937ab0c26f482adceaf5c779.png",
   "ss": [
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/jnavesnow/MX-vs-ATV-Reflex-PS-Vita/releases/download/v1.27/reflex-vita.vpk",
+      "u": "https://github.com/jnavesnow/MX-vs-ATV-Reflex-PS-Vita/releases/download/v1.27.1/reflex-vita.vpk",
       "rec": true
     }
   ]
