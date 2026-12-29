@@ -2031,9 +2031,9 @@
     "v": "1.0.0",
     "vd": "2026-12-27",
     "sz": 29354138,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/charliemurder-ps-vita-port/a53d8a0479e9484b412936b5797352116aa703e7d315487dd77a73605a27b57d.png",
+    "ic": "https://archive.org/download/psvitaalive-charliemurder-ps-vita-port-cmrd00001/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/charliemurder-ps-vita-port/6324c136d9dd09acdac811f999f7af68fcc9783e11d170924d3397f3fcf4c4cd.png"
+      "https://archive.org/download/psvitaalive-charliemurder-ps-vita-port-cmrd00001/shot_01.png"
     ],
     "sn": "Orbit",
     "si": "gh:1495252539",
@@ -2048,7 +2048,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/NoAudien3/CharlieMurder-PS-Vita-Port/releases/download/v1.0.0/CharlieMurder_v1.0.0.vpk",
+        "u": "https://archive.org/download/psvitaalive-charliemurder-ps-vita-port-cmrd00001/charliemurder-ps-vita-port%20v1.0.0.vpk",
         "rec": true
       }
     ]
