@@ -1,0 +1,50 @@
+{
+  "app_id": "mediocrelaunchervita",
+  "identifier": "psvitaalive-mediocrelaunchervita-medl00001",
+  "source_url": "https://github.com/Swisha33/MediocreLauncherVita/releases/download/build-19/MediocreLauncher.vpk",
+  "files": {
+    "mediocrelaunchervita build-19--83fa4bed534302b61a34751f.vpk": {
+      "size": 2294581,
+      "md5": "13c455922909611196a7945336e6ea8b",
+      "sha256": "140e6db15dc9a996eff5c8ed1ac7afd8b46fa8682ec53702ccfcfe19804a3179"
+    },
+    "icon0.png": {
+      "size": 716,
+      "md5": "0b5b9550329431ac0f7b32a2221b74d2",
+      "sha256": "a112f26620d33b6f8355b318e06d79721476d39e13ee083aa6717ecf73252097"
+    },
+    "shot_01.png": {
+      "size": 7037,
+      "md5": "cb4afff0b71d9bf6416a6953329fbeeb",
+      "sha256": "fc917e6b2eb36dfe8a6e0c42cd1dd817edbac4c50f128b0695c2596502ce8a3e"
+    },
+    "SOURCES.txt": {
+      "size": 707,
+      "md5": "4f22aad2c9eca473709b887728911148",
+      "sha256": "7ab9a0fcf4fc8c7331af0fcaec88eb6c0d609c991de04f505ead30fbdf774a83"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mediocrelaunchervita/a112f26620d33b6f8355b318e06d79721476d39e13ee083aa6717ecf73252097.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mediocrelaunchervita/fc917e6b2eb36dfe8a6e0c42cd1dd817edbac4c50f128b0695c2596502ce8a3e.png": "shot_01.png"
+  },
+  "attempted": [
+    "mediocrelaunchervita build-19--83fa4bed534302b61a34751f.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-29T17:35:50+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "MEDL00001",
+    "name": "Mediocre Launcher",
+    "search_title": "Mediocre Launcher",
+    "version": "build-19",
+    "repo": "Swisha33/MediocreLauncherVita",
+    "tag": "build-19",
+    "asset": "MediocreLauncher.vpk",
+    "url": "https://github.com/Swisha33/MediocreLauncherVita/releases/download/build-19/MediocreLauncher.vpk",
+    "size": 2294581,
+    "sha256": "140e6db15dc9a996eff5c8ed1ac7afd8b46fa8682ec53702ccfcfe19804a3179",
+    "creator": "Swisha33"
+  }
+}
