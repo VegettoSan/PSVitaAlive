@@ -2,8 +2,8 @@
   "id": "extreme-racers-vita",
   "tid": "ERACERS01",
   "n": "Extreme Racers",
-  "d": "An unofficial port of Extreme Racers, a racing game for Windows from 2008 that GameTop gave away for free. It holds none of the game's files: your own copy of the game is required.",
-  "ld": "Extreme Racers is a racing game for Windows from GameTop, released in 2008. Race three laps against five rivals on five tracks, with five cars to choose from and a nitro boost for extra speed. Winning races in the championship of ten races unlocks new tracks and cars.",
+  "d": "Unofficial PS Vita port of Extreme Racers (2008), with GameTop installer included.",
+  "ld": "A 2008 Windows racing game from GameTop. Race three laps against five rivals across five tracks with five cars and nitro boost, unlocking new tracks and cars in a ten-race championship. Game Files include the extreme_racers.exe installer required for setup.",
   "aids": [
     "mctery"
   ],
@@ -11,7 +11,7 @@
   "sids": [
     "racing"
   ],
-  "req": "A PS Vita with HENkaku or Enso, and VitaShell.\nYour own copy of the game: GameTop's installer extreme_racers.exe, SHA-256 31f4f1565d4c21dd30fac82d5ad2ca62d4ec282a5b720b749ea0819b3b97b089. GameTop no longer offers it.\n1. Copy extreme_racers.exe to the Vita as ux0:data/ExtremeRacers/extreme_racers.exe.\n2. Install the VPK.\n3. Start the game. The first start unpacks the game from the installer into ux0:data/ExtremeRacers/. This needs about 45 MB more on the memory card; the installer can be deleted afterwards.\nThe folder of the game installed on a Windows PC works as well: copy it to ux0:data/ExtremeRacers/, so that ux0:data/ExtremeRacers/game.exe exists. The settings and the progress are kept in ux0:data/ExtremeRacers/. CapUnlocker is optional: with it the port also uses the fourth core.",
+  "req": "HENkaku/Enso + VitaShell, install VPK, put extreme_racers.exe in ux0:data/ExtremeRacers/ (auto-unpacks on first run, ~45 MB extra free space; PC folder with game.exe also works). Optional: CapUnlocker.",
   "st": "Archive",
   "v": "0.7",
   "vd": "2026-12-28",
@@ -29,15 +29,26 @@
   "rp": "https://github.com/mctery/extreme-racers-vita/releases/tag/v0.7",
   "l": [
     {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/mctery/extreme-racers-vita/releases/download/v0.7/ExtremeRacers.vpk",
+      "sz": 3173174,
+      "rec": true
+    },
+    {
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/extreme-racers_202612/extreme_racers.exe",
+      "sz": 41751216,
+      "xp": "ux0:data/ExtremeRacers/",
+      "ips": [
+        "ExtremeRacers"
+      ]
+    },
+    {
       "t": "Repository",
       "n": "GitHub",
       "u": "https://github.com/mctery/extreme-racers-vita"
-    },
-    {
-      "t": "Download",
-      "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-extreme-racers-vita-eracers01/extreme-racers-vita%20v0.7.vpk",
-      "rec": true
     }
   ]
 }
