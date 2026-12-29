@@ -16,10 +16,10 @@
   "v": "2.0.22",
   "vd": "2026-12-27",
   "sz": 2651390,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mdk-vita/50ce1bad8f0bf09b3e97596f2fd767f78be0701f01d6ad0f1fc0e3a39aff4595.png",
+  "ic": "https://archive.org/download/psvitaalive-mdk-vita-mdkr00001/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mdk-vita/751974a7b5f47a44b086dcd14680749b3c5a12e99d8c4915fdb692e56b21fb48.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mdk-vita/59f87bbeca9061b8fa875a2ae42444754877b9af0d93a589e732209615bd9d8a.png"
+    "https://archive.org/download/psvitaalive-mdk-vita-mdkr00001/shot_01.png",
+    "https://archive.org/download/psvitaalive-mdk-vita-mdkr00001/shot_02.png"
   ],
   "sn": "Orbit",
   "si": "gh:1513122526",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/SuperVitaKDM/mdk-vita/releases/download/v2.0.22/MDK_Vita.vpk",
+      "u": "https://archive.org/download/psvitaalive-mdk-vita-mdkr00001/mdk-vita%20v2.0.22.vpk",
       "rec": true
     }
   ]
