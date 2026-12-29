@@ -58,21 +58,6 @@
       "reconcile_checks": 0,
       "retry_uploads": 0,
       "last_checked_at": "2026-12-28T22:35:00+00:00"
-    },
-    "coverflow-vita": {
-      "version": "1.27",
-      "source_url": "https://github.com/Swaggheavyy/CoverFlowVita/releases/download/v1.27/CoverFlowVita.vpk",
-      "archive_identifier": "psvitaalive-coverflow-vita-cfvita001",
-      "filename": "coverflow-vita v1.27.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-29T05:05:01+00:00",
-      "size_bytes": 100423073,
-      "title_id": "CFVITA001",
-      "sha256": "62524ba415a8165694bc457c030476f0a9e5041981ecceedc715718c3d9ae2a9",
-      "md5": "685ac019ef88a7faf35c813ca1d69537",
-      "reconcile_checks": 0,
-      "retry_uploads": 0,
-      "last_checked_at": "2026-12-29T05:09:21+00:00"
     }
   },
   "superseded": {
@@ -506,7 +491,7 @@
       "version": "0.3.0",
       "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
       "queued_at": "2026-12-15T17:26:02+00:00",
-      "last_deferred_at": "2026-12-29T07:41:05+00:00",
+      "last_deferred_at": "2026-12-29T08:19:51+00:00",
       "last_status": "WAITING_SOURCE"
     }
   ]
